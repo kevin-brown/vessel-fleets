@@ -39,7 +39,18 @@ uv run scrapy crawl vesselfinder -a operator="Explorer"
 
 **Important limitation:** VesselFinder's public search is by **ship name / MMSI / IMO only** — there is **no operator filter**. Passing an operator name matches it against ship names, so results are a best-effort subset of that operator's fleet, not a complete enumeration. For example, `operator="Royal Caribbean"` returns 0 results because no ship name contains "Royal Caribbean"; searching `operator="SEAS"` finds Royal Caribbean ships such as *Star of the Seas* and *Icon of the Seas* among others.
 
-VesselFinder is a commercial site, so the spider crawls politely (`DOWNLOAD_DELAY=2s`, low concurrency). To keep runs bounded, it stops after 50 search result pages.
+VesselFinder is a commercial site, so the spider crawls politely (`DOWNLOAD_DELAY=5s`, low concurrency). To keep runs bounded, it stops after 50 search result pages.
+
+### 3. `imwo` — open snapshot CSV from imwo.org
+
+Downloads a static vessel registry snapshot from https://imwo.org/vessels/vessels.csv (workboats, port/service vessels, dredgers, etc.) and filters rows whose **Owner or operator** contains the given operator name. This is a one-shot download rather than a live crawl, so it's fast and well suited to bulk fleet lookups.
+
+```bash
+uv run scrapy crawl imwo -a operator="NMDC"
+uv run scrapy crawl imwo -a operator="Milaha"
+```
+
+**Caveat:** The snapshot covers mostly commercial/service/work vessels — it does **not** include cruise fleets such as Royal Caribbean (confirmed: 0 matches for "royal caribbean", "seas", or "cruise" in the snapshot).
 
 ## Output
 
@@ -58,8 +69,8 @@ VesselFinder is a commercial site, so the spider crawls politely (`DOWNLOAD_DELA
 | `year_built` | year built / year of build |
 | `length_overall` | length overall (m) |
 | `gross_tonnage` | gross tonnage |
-| `deadweight` | deadweight (t) (vesselfinder spider only) |
-| `vessel_type` | ship type (vesselfinder spider only) |
+| `deadweight` | deadweight (t) (vesselfinder / imwo spiders) |
+| `vessel_type` | ship type (vesselfinder / imwo spiders) |
 | `instance_of_qid` | instance of as a Wikidata QID (wikidata spider only) |
 | `source_url` | source page URL |
 
