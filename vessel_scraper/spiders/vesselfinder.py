@@ -39,7 +39,7 @@ class VesselFinderSpider(scrapy.Spider):
 
     custom_settings = {  # noqa: RUF012  # Scrapy reads this dict; never mutates it
         # VesselFinder is a commercial site; crawl politely.
-        "DOWNLOAD_DELAY": 2.0,
+        "DOWNLOAD_DELAY": 5.0,
         "CONCURRENT_REQUESTS_PER_DOMAIN": 1,
         "AUTOTHROTTLE_TARGET_CONCURRENCY": 0.3,
     }
