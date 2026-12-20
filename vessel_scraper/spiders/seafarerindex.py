@@ -9,25 +9,27 @@ SEAFARER_COMPANIES_URL = "https://seafarerindex.com/api/data/companies"
 
 
 class SeafarerIndexSpider(scrapy.Spider):
-    """Filter the Seafarer Index open vessel snapshot by operator.
+    """Filter the Seafarer Index open vessel snapshot by operator and/or name.
 
     Seafarer Index publishes open JSON dumps (CC BY 4.0) of ships and
     companies/operators. Each ship carries ``owner_slug`` and
-    ``manager_slug`` that reference a company slug, so we can resolve an
-    operator name to its fleet without any live crawling — just two polite
-    snapshot downloads (companies to resolve the slug, then ships to filter).
+    ``manager_slug`` that reference a company slug.
+
+    You can filter by operator name, by ship name pattern, or both:
+        uv run scrapy crawl seafarerindex -a operator="Royal Caribbean"
+        uv run scrapy crawl seafarerindex -a pattern="SEAS"
+        uv run scrapy crawl seafarerindex -a operator="Maersk" -a pattern="MAERSK"
 
     Ships covered include container, cruise, tanker, bulk, ferry, offshore
     and more. Royal Caribbean, Maersk, MSC, CMA CGM, COSCO, Carnival, etc.
     are all present.
 
     Caveat: this is a static snapshot (regenerated daily), so it reflects the
-    index at dump time, not live AIS. Operator coverage depends on what the
-    index has indexed.
+    index at dump time, not live AIS. The ships dataset is capped at 1,000
+    rows, so large fleets (e.g. Maersk's 900+) will be incomplete.
 
     Run:
         uv run scrapy crawl seafarerindex -a operator="Royal Caribbean"
-        uv run scrapy crawl seafarerindex -a operator="Maersk"
     """
 
     name = "seafarerindex"
@@ -39,33 +41,63 @@ class SeafarerIndexSpider(scrapy.Spider):
         "AUTOTHROTTLE_ENABLED": False,
     }
 
-    def __init__(self, operator=None, operators=None, *args, **kwargs):
+    def __init__(self, operator=None, operators=None, pattern=None, *args, **kwargs):
         super().__init__(*args, **kwargs)
         if operators:
             self.operators = [o.strip() for o in operators.split(",") if o.strip()]
         elif operator:
             self.operators = [operator.strip()]
         else:
-            raise ValueError("Provide -a operator=<name> or -a operators='a,b,c'")
+            self.operators = []
+        if pattern:
+            self.pattern = pattern.strip()
+            self.pattern_re = re.compile(pattern.strip(), re.IGNORECASE)
+        else:
+            self.pattern = None
+            self.pattern_re = None
         if len(self.operators) > 1:
             self.logger.warning(
                 "One operator per crawl; using %r (%d more given)",
                 self.operators[0], len(self.operators) - 1,
             )
-        self.fleet_slug = self._slug(self.operators[0])
-        self.operator_name_lc = self.operators[0].lower()
+        if self.operators:
+            self.fleet_slug = self._slug(self.operators[0])
+        elif self.pattern:
+            self.fleet_slug = self._slug(self.pattern)
+        else:
+            raise ValueError(
+                "Provide -a operator=<name>, -a pattern=<substring>, or both"
+            )
+        self.operator_name_lc = self.operators[0].lower() if self.operators else None
 
     @staticmethod
     def _slug(name):
         return re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_")
 
+    def _name_matches(self, name):
+        if not self.pattern_re:
+            return True
+        return bool(self.pattern_re.search(name or ""))
+
     async def start(self):
-        # Step 1: resolve operator name -> company slug(s).
-        self.logger.info("Resolving operator %r via Seafarer Index companies", self.operators[0])
-        yield Request(
-            url=SEAFARER_COMPANIES_URL,
-            callback=self.parse_companies,
-        )
+        if self.operators:
+            # Step 1: resolve operator name -> company slug(s).
+            self.logger.info(
+                "Resolving operator %r via Seafarer Index companies", self.operators[0]
+            )
+            yield Request(
+                url=SEAFARER_COMPANIES_URL,
+                callback=self.parse_companies,
+            )
+        else:
+            # No operator filter; go straight to ships and filter by name pattern.
+            self.logger.info(
+                "Downloading ships and filtering by name pattern %r", self.pattern
+            )
+            yield Request(
+                url=SEAFARER_SHIPS_URL,
+                callback=self.parse_ships,
+            )
 
     def parse_companies(self, response):
         try:
@@ -96,10 +128,11 @@ class SeafarerIndexSpider(scrapy.Spider):
 
         self.company_slugs = slugs
         self.logger.info(
-            "Resolved operator %r -> company slug(s) %r", self.operators[0], sorted(slugs)
+            "Resolved operator %r -> company slug(s) %r",
+            self.operators[0], sorted(slugs),
         )
 
-        # Step 2: download ships and filter by owner/manager slug.
+        # Step 2: download ships and filter by owner/manager slug (and name pattern).
         yield Request(
             url=SEAFARER_SHIPS_URL,
             callback=self.parse_ships,
@@ -116,25 +149,35 @@ class SeafarerIndexSpider(scrapy.Spider):
         matched = 0
         for s in ships:
             total += 1
-            owner_slug = s.get("owner_slug")
-            manager_slug = s.get("manager_slug")
-            if owner_slug not in self.company_slugs and manager_slug not in self.company_slugs:
+
+            # Operator filter (if operators given).
+            if self.operators:
+                owner_slug = s.get("owner_slug")
+                manager_slug = s.get("manager_slug")
+                if owner_slug not in self.company_slugs and manager_slug not in self.company_slugs:
+                    continue
+
+            # Name pattern filter (if pattern given).
+            if self.pattern_re and not self._name_matches(s.get("name")):
                 continue
+
             matched += 1
             yield self._ship_to_item(s)
 
         self.logger.info(
-            "Seafarer Index: %d ships scanned, %d matched operator %r",
-            total, matched, self.operators[0],
+            "Seafarer Index: %d ships scanned, %d matched",
+            total, matched,
         )
 
     def _ship_to_item(self, s):
         dims = s.get("dimensions") or {}
         loa = dims.get("loa_m") if isinstance(dims, dict) else None
 
+        fleet_name = self.operators[0] if self.operators else self.pattern
+
         return {
-            "fleet": self.operators[0],
-            "operator": self.operators[0],
+            "fleet": fleet_name,
+            "operator": fleet_name,
             "operator_qid": None,
             "ship_name": s.get("name"),
             "ship_qid": s.get("wikidata_qid"),

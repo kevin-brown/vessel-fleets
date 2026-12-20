@@ -27,9 +27,18 @@ class VesselFinderSpider(scrapy.Spider):
     """Search VesselFinder's vessel database by name and scrape details.
 
     VesselFinder's public search is by ship name / MMSI / IMO only — there is
-    no operator filter. Pass the operator name as ``-a operator`` and the
-    spider will match it against ship names; results are a best-effort subset
-    of that operator's fleet, not a complete enumeration.
+    no operator filter. Pass a name or operator name as ``-a operator`` or
+    ``-a pattern`` and the spider will match it against ship names; results are
+    a best-effort subset, not a complete enumeration.
+
+    You can filter by operator/name search term, by ship name pattern, or both:
+        uv run scrapy crawl vesselfinder -a operator="Royal Caribbean"
+        uv run scrapy crawl vesselfinder -a pattern="SEAS"
+        uv run scrapy crawl vesselfinder -a operator="SEAS" -a pattern="SEAS"
+
+    VesselFinder is a commercial site, so the spider crawls politely
+    (5s delay, low concurrency). To keep runs bounded, it stops after 50
+    search result pages.
 
     Run:
         uv run scrapy crawl vesselfinder -a operator="Royal Caribbean"
@@ -44,40 +53,61 @@ class VesselFinderSpider(scrapy.Spider):
         "AUTOTHROTTLE_TARGET_CONCURRENCY": 0.3,
     }
 
-    def __init__(self, operator=None, operators=None, *args, **kwargs):
+    def __init__(self, operator=None, operators=None, pattern=None, *args, **kwargs):
         super().__init__(*args, **kwargs)
         if operators:
             self.operators = [o.strip() for o in operators.split(",") if o.strip()]
         elif operator:
             self.operators = [operator.strip()]
         else:
-            raise ValueError("Provide -a operator=<name> or -a operators='a,b,c'")
+            self.operators = []
+        if pattern:
+            self.pattern = pattern.strip()
+            self.pattern_re = re.compile(pattern.strip(), re.IGNORECASE)
+        else:
+            self.pattern = None
+            self.pattern_re = None
         if len(self.operators) > 1:
             self.logger.warning(
                 "One operator per crawl; using %r (%d more given)",
                 self.operators[0], len(self.operators) - 1,
             )
-        self.fleet_slug = self._slug(self.operators[0])
+        if self.operators:
+            self.fleet_slug = self._slug(self.operators[0])
+        elif self.pattern:
+            self.fleet_slug = self._slug(self.pattern)
+        else:
+            raise ValueError(
+                "Provide -a operator=<name>, -a pattern=<substring>, or both"
+            )
+        self.search_term = self.operators[0] if self.operators else self.pattern
 
     @staticmethod
     def _slug(name):
         return re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_")
 
+    def _name_matches(self, name):
+        if not self.pattern_re:
+            return True
+        return bool(self.pattern_re.search(name or ""))
+
     async def start(self):
-        operator = self.operators[0]
-        params = urlencode({"name": operator})
+        """Yield the initial VesselFinder search request; the callback chain
+        (parse_search -> parse_detail) does the rest."""
+        search_term = self.search_term
+        params = urlencode({"name": search_term})
         url = f"{SEARCH_URL}?{params}"
-        self.logger.info("Searching VesselFinder for %r", operator)
+        self.logger.info("Searching VesselFinder for %r", search_term)
         yield Request(
             url=url,
             callback=self.parse_search,
-            cb_kwargs={"operator": operator, "page": 1},
+            cb_kwargs={"search_term": search_term, "page": 1},
         )
 
-    def parse_search(self, response, operator, page):
+    def parse_search(self, response, search_term, page):
         rows = response.css("table.results tbody tr")
         self.logger.info(
-            "Page %d: %d result rows for %r", page, len(rows), operator
+            "Page %d: %d result rows for %r", page, len(rows), search_term
         )
 
         for row in rows:
@@ -87,24 +117,30 @@ class VesselFinderSpider(scrapy.Spider):
             yield Request(
                 url=response.urljoin(href),
                 callback=self.parse_detail,
-                cb_kwargs={"operator": operator},
+                cb_kwargs={"search_term": search_term},
             )
 
         # Pagination: VesselFinder's "next" link drops the search params, so
         # rebuild the URL preserving the name filter.
         next_page = response.css("a.pagination-next::attr(href)").get()
         if next_page and page < MAX_PAGES:
-            params = urlencode({"name": operator, "page": page + 1})
+            params = urlencode({"name": search_term, "page": page + 1})
             yield Request(
                 url=f"{SEARCH_URL}?{params}",
                 callback=self.parse_search,
-                cb_kwargs={"operator": operator, "page": page + 1},
+                cb_kwargs={"search_term": search_term, "page": page + 1},
             )
 
-    def parse_detail(self, response, operator):
+    def parse_detail(self, response, search_term):
         item = self._extract_detail(response)
-        item["fleet"] = operator
-        item["operator"] = operator
+
+        # Name pattern filter (if pattern given).
+        if self.pattern_re and not self._name_matches(item.get("ship_name")):
+            return
+
+        fleet_name = self.operators[0] if self.operators else self.pattern
+        item["fleet"] = fleet_name
+        item["operator"] = fleet_name
         item["operator_qid"] = None
         item["source_url"] = response.url
 

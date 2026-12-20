@@ -41,21 +41,35 @@ class WikidataOperatorSpider(scrapy.Spider):
 
     name = "wikidata"
 
-    def __init__(self, operator=None, operators=None, *args, **kwargs):
+    def __init__(self, operator=None, operators=None, pattern=None, *args, **kwargs):
         super().__init__(*args, **kwargs)
         if operators:
             self.operators = [o.strip() for o in operators.split(",") if o.strip()]
         elif operator:
             self.operators = [operator.strip()]
         else:
-            raise ValueError("Provide -a operator=<name> or -a operators='a,b,c'")
+            self.operators = []
+        if pattern:
+            self.pattern = pattern.strip()
+            self.pattern_re = re.compile(pattern.strip(), re.IGNORECASE)
+        else:
+            self.pattern = None
+            self.pattern_re = None
         # Scrapy runs one operator per crawl; use the first given and warn on extras.
         if len(self.operators) > 1:
             self.logger.warning(
                 "One operator per crawl; using %r (%d more given)",
                 self.operators[0], len(self.operators) - 1,
             )
-        self.fleet_slug = self._slug(self.operators[0])
+        if self.operators:
+            self.fleet_slug = self._slug(self.operators[0])
+        elif self.pattern:
+            self.fleet_slug = self._slug(self.pattern)
+        else:
+            raise ValueError(
+                "Provide -a operator=<name>, -a pattern=<substring>, or both"
+            )
+        self.operator_name_lc = self.operators[0].lower() if self.operators else None
 
     @staticmethod
     def _slug(name):
@@ -63,7 +77,16 @@ class WikidataOperatorSpider(scrapy.Spider):
 
     async def start(self):
         """Yield the initial operator search request; the callback chain
-        (parse_search -> parse_sparql -> parse_enrichment) does the rest."""
+        (parse_search -> parse_sparql -> parse_enrichment) does the rest.
+
+        Wikidata requires an operator QID for the SPARQL query, so -a operator
+        is mandatory. -a pattern is an optional additional filter on ship names.
+        """
+        if not self.operators:
+            raise ValueError(
+                "Wikidata spider requires -a operator=<name> (use -a pattern "
+                "with the vesselfinder, imwo, or seafarerindex spiders instead)"
+            )
         operator = self.operators[0]
         params = {
             "action": "wbsearchentities",
@@ -135,9 +158,13 @@ class WikidataOperatorSpider(scrapy.Spider):
 
         for b in bindings:
             ship_qid = b["ship"]["value"].rsplit("/", 1)[-1]
+            ship_name = b.get("shipLabel", {}).get("value")
+            # Name pattern filter (if pattern given).
+            if self.pattern_re and not self.pattern_re.search(ship_name or ""):
+                continue
             partial = {
                 "ship_qid": ship_qid,
-                "ship_name": b.get("shipLabel", {}).get("value"),
+                "ship_name": ship_name,
                 "imo": b.get("imo", {}).get("value"),
                 "mmsi": b.get("mmsi", {}).get("value"),
             }
@@ -173,8 +200,9 @@ class WikidataOperatorSpider(scrapy.Spider):
 
             merged = dict(partial)
             merged.update(self._extract_claims(entity))
-            merged["fleet"] = self.operator_label
-            merged["operator"] = self.operator_label
+            fleet_name = self.operators[0] if self.operators else self.pattern
+            merged["fleet"] = self.operator_label or fleet_name
+            merged["operator"] = self.operator_label or fleet_name
             merged["operator_qid"] = self.operator_qid
             merged["source_url"] = f"https://www.wikidata.org/wiki/{qid}"
 

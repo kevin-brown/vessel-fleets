@@ -27,6 +27,51 @@ uv run scrapy crawl wikidata -a operator="Mediterranean Shipping Company"
 
 * Wikidata coverage is incomplete — not every vessel has a Wikidata item, and not every item has IMO/MMSI populated. Treat output as a starting point, not a complete manifest.
 * The Wikidata Query Service (WDQS) is rate-limited. The spider is polite (`DOWNLOAD_DELAY`, `AUTOTHROTTLE`, low concurrency, descriptive `User-Agent`) and retries empty SPARQL responses a few times, but heavy/frequent runs may be throttled or return partial data.
+* Wikidata requires `-a operator=<name>`; use `-a pattern` with the other spiders for name-only searches.
+
+### Name pattern matching (all spiders except Wikidata)
+
+All spiders except Wikidata also accept `-a pattern=<substring>` for case-insensitive substring matching on ship names. This is often more useful than operator lookup since open datasets rarely have complete operator fleets:
+
+```bash
+# Find all Royal Caribbean ships (name contains "SEAS")
+uv run scrapy crawl seafarerindex -a pattern="SEAS"
+uv run scrapy crawl vesselfinder -a pattern="SEAS"
+
+# Find all Maersk ships (name contains "MAERSK")
+uv run scrapy crawl seafarerindex -a pattern="MAERSK"
+
+# Find tugs in the imwo workboat snapshot
+uv run scrapy crawl imwo -a pattern="TUG"
+
+# Combine operator + pattern (AND logic)
+uv run scrapy crawl imwo -a operator="NMDC" -a pattern="AL"
+uv run scrapy crawl seafarerindex -a operator="Maersk" -a pattern="MAERSK"
+```
+
+The pattern is a regular expression (case-insensitive), so you can use `^` and `$` anchors or `|` for alternation:
+```bash
+# Ships starting with "Queen"
+uv run scrapy crawl seafarerindex -a pattern="^Queen"
+
+# Ships named "SEAS" or "SEA"
+uv run scrapy crawl seafarerindex -a pattern="SEA(S)?"
+```
+
+### 1. `wikidata` — operator → ships via Wikidata (recommended starting point)
+
+Looks up the operator by name on Wikidata, then queries the Wikidata Query Service for all ships where `operator (P137)` matches the operator's QID. Enriches each ship via the Wikidata API (IMO, MMSI, flag, year built, length, tonnage).
+
+```bash
+uv run scrapy crawl wikidata -a operator="Maersk"
+uv run scrapy crawl wikidata -a operator="Mediterranean Shipping Company"
+```
+
+**Caveats:**
+
+* Wikidata coverage is incomplete — not every vessel has a Wikidata item, and not every item has IMO/MMSI populated. Treat output as a starting point, not a complete manifest.
+* The Wikidata Query Service (WDQS) is rate-limited. The spider is polite (`DOWNLOAD_DELAY`, `AUTOTHROTTLE`, low concurrency, descriptive `User-Agent`) and retries empty SPARQL responses a few times, but heavy/frequent runs may be throttled or return partial data.
+* Wikidata requires `-a operator=<name>`; use `-a pattern` with the other spiders for name-only searches.
 
 ### 2. `vesselfinder` — vessel name search + detail pages
 
@@ -34,10 +79,11 @@ Searches VesselFinder's vessel database by name and scrapes each matching vessel
 
 ```bash
 uv run scrapy crawl vesselfinder -a operator="Royal Caribbean"
-uv run scrapy crawl vesselfinder -a operator="Explorer"
+uv run scrapy crawl vesselfinder -a pattern="SEAS"
+uv run scrapy crawl vesselfinder -a operator="SEAS"
 ```
 
-**Important limitation:** VesselFinder's public search is by **ship name / MMSI / IMO only** — there is **no operator filter**. Passing an operator name matches it against ship names, so results are a best-effort subset of that operator's fleet, not a complete enumeration. For example, `operator="Royal Caribbean"` returns 0 results because no ship name contains "Royal Caribbean"; searching `operator="SEAS"` finds Royal Caribbean ships such as *Star of the Seas* and *Icon of the Seas* among others.
+**Important limitation:** VesselFinder's public search is by **ship name / MMSI / IMO only** — there is **no operator filter**. Passing an operator name matches it against ship names, so results are a best-effort subset of that operator's fleet, not a complete enumeration. For example, `operator="Royal Caribbean"` returns 0 results because no ship name contains "Royal Caribbean"; searching `operator="SEAS"` or `pattern="SEAS"` finds Royal Caribbean ships such as *Star of the Seas* and *Icon of the Seas* among others.
 
 VesselFinder is a commercial site, so the spider crawls politely (`DOWNLOAD_DELAY=5s`, low concurrency). To keep runs bounded, it stops after 50 search result pages.
 
@@ -48,6 +94,7 @@ Downloads a static vessel registry snapshot from https://imwo.org/vessels/vessel
 ```bash
 uv run scrapy crawl imwo -a operator="NMDC"
 uv run scrapy crawl imwo -a operator="Milaha"
+uv run scrapy crawl imwo -a pattern="TUG"
 ```
 
 **Caveat:** The snapshot covers mostly commercial/service/work vessels — it does **not** include cruise fleets such as Royal Caribbean (confirmed: 0 matches for "royal caribbean", "seas", or "cruise" in the snapshot).
@@ -59,10 +106,11 @@ Downloads open JSON dumps (CC BY 4.0) from https://seafarerindex.com — a ships
 ```bash
 uv run scrapy crawl seafarerindex -a operator="Royal Caribbean"
 uv run scrapy crawl seafarerindex -a operator="Maersk"
+uv run scrapy crawl seafarerindex -a pattern="SEAS"
 uv run scrapy crawl seafarerindex -a operator="MSC"
 ```
 
-**Caveat:** This is a static snapshot (regenerated daily), so it reflects the index at dump time rather than live AIS. Operator coverage depends on what the index has indexed. Example company slugs include `royal-caribbean`, `maersk`, `msc`, `cma-cgm`, `hapag-lloyd`, `evergreen`, `cosco`, `carnival-corporation`, `norwegian-cruise-line`.
+**Caveat:** This is a static snapshot (regenerated daily), so it reflects the index at dump time rather than live AIS. Operator coverage depends on what the index has indexed. The ships dataset is capped at 1,000 rows, so large fleets (e.g. Maersk's 900+) will be incomplete. Example company slugs include `royal-caribbean`, `maersk`, `msc`, `cma-cgm`, `hapag-lloyd`, `evergreen`, `cosco`, `carnival-corporation`, `norwegian-cruise-line`.
 
 ## Output
 
