@@ -52,6 +52,18 @@ uv run scrapy crawl imwo -a operator="Milaha"
 
 **Caveat:** The snapshot covers mostly commercial/service/work vessels — it does **not** include cruise fleets such as Royal Caribbean (confirmed: 0 matches for "royal caribbean", "seas", or "cruise" in the snapshot).
 
+### 4. `seafarerindex` — open JSON snapshot from Seafarer Index
+
+Downloads open JSON dumps (CC BY 4.0) from https://seafarerindex.com — a ships dataset plus a companies/operators dataset. Each ship carries `owner_slug` / `manager_slug` referencing a company, so the spider resolves the operator name to a company slug, then filters the ships belonging to that operator. Covers container, cruise, tanker, bulk, ferry, offshore and more.
+
+```bash
+uv run scrapy crawl seafarerindex -a operator="Royal Caribbean"
+uv run scrapy crawl seafarerindex -a operator="Maersk"
+uv run scrapy crawl seafarerindex -a operator="MSC"
+```
+
+**Caveat:** This is a static snapshot (regenerated daily), so it reflects the index at dump time rather than live AIS. Operator coverage depends on what the index has indexed. Example company slugs include `royal-caribbean`, `maersk`, `msc`, `cma-cgm`, `hapag-lloyd`, `evergreen`, `cosco`, `carnival-corporation`, `norwegian-cruise-line`.
+
 ## Output
 
 `data/<operator-slug>.csv` with one row per vessel:
@@ -65,12 +77,12 @@ uv run scrapy crawl imwo -a operator="Milaha"
 | `imo` | IMO ship number |
 | `mmsi` | MMSI |
 | `flag_qid` | country of registry as a Wikidata QID (wikidata spider only) |
-| `flag` | flag name (vesselfinder spider only) |
-| `year_built` | year built / year of build |
-| `length_overall` | length overall (m) |
-| `gross_tonnage` | gross tonnage |
-| `deadweight` | deadweight (t) (vesselfinder / imwo spiders) |
-| `vessel_type` | ship type (vesselfinder / imwo spiders) |
+| `flag` | flag name/ISO3 (vesselfinder / seafarerindex spiders) |
+| `year_built` | year built / year of build (all spiders) |
+| `length_overall` | length overall (m) (all spiders) |
+| `gross_tonnage` | gross tonnage (all spiders) |
+| `deadweight` | deadweight (t) (vesselfinder / imwo / seafarerindex spiders) |
+| `vessel_type` | ship type (vesselfinder / imwo / seafarerindex spiders) |
 | `instance_of_qid` | instance of as a Wikidata QID (wikidata spider only) |
 | `source_url` | source page URL |
 
