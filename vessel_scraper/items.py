@@ -15,5 +15,7 @@ class VesselItem(scrapy.Item):
     year_built = scrapy.Field()
     length_overall = scrapy.Field()
     gross_tonnage = scrapy.Field()
+    deadweight = scrapy.Field()
+    vessel_type = scrapy.Field()
     instance_of_qid = scrapy.Field()
     source_url = scrapy.Field()

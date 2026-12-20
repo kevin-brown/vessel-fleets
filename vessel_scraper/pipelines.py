@@ -19,6 +19,8 @@ class FleetCsvPipeline:
         "year_built",
         "length_overall",
         "gross_tonnage",
+        "deadweight",
+        "vessel_type",
         "instance_of_qid",
         "source_url",
     )
