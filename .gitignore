@@ -1,0 +1,40 @@
+# Byte-compiled / optimized
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Python
+.Python
+venv/
+.venv/
+env/
+ENV/
+
+# Build/dist
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Editor/OS
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+.ruff_cache/
+
+# Generated output (one CSV per fleet, created at runtime)
+data/
+!data/.gitkeep

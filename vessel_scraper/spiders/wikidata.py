@@ -1,0 +1,210 @@
+import json
+import re
+from urllib.parse import urlencode
+
+import scrapy
+from scrapy import Request
+
+from vessel_scraper.items import VesselItem
+
+WIKIDATA_API = "https://www.wikidata.org/w/api.php"
+WDQS_ENDPOINT = "https://query.wikidata.org/sparql"
+
+SPARQL_QUERY = """
+SELECT ?ship ?shipLabel ?imo ?mmsi WHERE {
+  ?ship wdt:P137 wd:Q{operator_qid} .
+  OPTIONAL { ?ship wdt:P458 ?imo. }
+  OPTIONAL { ?ship wdt:P587 ?mmsi. }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+}
+""".strip()
+
+# Wikidata property IDs -> item fields pulled during enrichment.
+ENRICH_PROPS = {
+    "P8047": "flag_qid",        # country of registry (wikibase-item -> stored as QID)
+    "P2043": "length_overall",  # length (quantity)
+    "P1093": "gross_tonnage",   # gross tonnage (quantity)
+    "P571": "year_built",       # inception (time -> year)
+    "P31": "instance_of_qid",   # instance of (wikibase-item -> stored as QID)
+}
+
+BATCH_SIZE = 50
+MAX_SPARQL_RETRIES = 3
+
+
+class WikidataOperatorSpider(scrapy.Spider):
+    """Look up an operator by name on Wikidata, then list its ships.
+
+    Run:
+        uv run scrapy crawl wikidata -a operator="Maersk"
+    """
+
+    name = "wikidata"
+
+    def __init__(self, operator=None, operators=None, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        if operators:
+            self.operators = [o.strip() for o in operators.split(",") if o.strip()]
+        elif operator:
+            self.operators = [operator.strip()]
+        else:
+            raise ValueError("Provide -a operator=<name> or -a operators='a,b,c'")
+        # Scrapy runs one operator per crawl; use the first given and warn on extras.
+        if len(self.operators) > 1:
+            self.logger.warning(
+                "One operator per crawl; using %r (%d more given)",
+                self.operators[0], len(self.operators) - 1,
+            )
+        self.fleet_slug = self._slug(self.operators[0])
+
+    @staticmethod
+    def _slug(name):
+        return re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_")
+
+    async def start(self):
+        """Yield the initial operator search request; the callback chain
+        (parse_search -> parse_sparql -> parse_enrichment) does the rest."""
+        operator = self.operators[0]
+        params = {
+            "action": "wbsearchentities",
+            "search": operator,
+            "language": "en",
+            "format": "json",
+            "limit": "5",
+            "type": "item",
+        }
+        url = f"{WIKIDATA_API}?{urlencode(params)}"
+        self.logger.info("Looking up operator %r on Wikidata", operator)
+        yield Request(
+            url=url,
+            callback=self.parse_search,
+            cb_kwargs={"operator": operator},
+        )
+
+    def parse_search(self, response, operator):
+        data = json.loads(response.text)
+        results = data.get("search", [])
+        if not results:
+            self.logger.error("No Wikidata entity found for operator %r", operator)
+            return
+
+        chosen = results[0]
+        qid = chosen["id"]
+        label = (
+            chosen.get("display", {}).get("label", {}).get("value")
+            or chosen.get("label", operator)
+        )
+        self.logger.info(
+            "Resolved operator %r -> %s (%s). %d additional candidates skipped.",
+            operator, label, qid, len(results) - 1,
+        )
+        self.operator_qid = qid
+        self.operator_label = label
+        self.fleet_slug = self._slug(operator)
+
+        self._partial_items = {}
+        self._ship_order = []
+        yield from self._sparql_requests()
+
+    def _sparql_requests(self, retries=0):
+        query = SPARQL_QUERY.replace("{operator_qid}", self.operator_qid)
+        params = {"format": "json", "query": query}
+        yield Request(
+            url=f"{WDQS_ENDPOINT}?{urlencode(params)}",
+            callback=self.parse_sparql,
+            cb_kwargs={"sparql_retries": retries},
+            dont_filter=retries > 0,
+            headers={"Accept": "application/sparql-results+json"},
+        )
+
+    def parse_sparql(self, response, sparql_retries=0):
+        data = json.loads(response.text)
+        bindings = data.get("results", {}).get("bindings", [])
+        if not bindings and sparql_retries < MAX_SPARQL_RETRIES:
+            # WDQS is rate-limit-prone and can return an empty result set on a
+            # transient overload; retry the same query a few times.
+            self.logger.warning(
+                "SPARQL returned 0 ships for operator %s, retrying (%d/%d)",
+                self.operator_qid, sparql_retries + 1, MAX_SPARQL_RETRIES,
+            )
+            yield from self._sparql_requests(sparql_retries + 1)
+            return
+        self.logger.info(
+            "SPARQL returned %d ships for operator %s", len(bindings), self.operator_qid
+        )
+
+        for b in bindings:
+            ship_qid = b["ship"]["value"].rsplit("/", 1)[-1]
+            partial = {
+                "ship_qid": ship_qid,
+                "ship_name": b.get("shipLabel", {}).get("value"),
+                "imo": b.get("imo", {}).get("value"),
+                "mmsi": b.get("mmsi", {}).get("value"),
+            }
+            self._partial_items[ship_qid] = partial
+            self._ship_order.append(ship_qid)
+
+        # Enrich in batches via wbgetentities (fewer requests, better rate-limit
+        # behavior than one request per ship).
+        for i in range(0, len(self._ship_order), BATCH_SIZE):
+            chunk = self._ship_order[i : i + BATCH_SIZE]
+            partials = [self._partial_items[q] for q in chunk]
+            params = {
+                "action": "wbgetentities",
+                "ids": "|".join(chunk),
+                "format": "json",
+                "props": "claims|labels",
+                "languages": "en",
+            }
+            yield Request(
+                url=f"{WIKIDATA_API}?{urlencode(params)}",
+                callback=self.parse_enrichment,
+                cb_kwargs={"partials": partials},
+            )
+
+    def parse_enrichment(self, response, partials):
+        data = json.loads(response.text)
+        entities = data.get("entities", {}) or {}
+
+        for qid, entity in entities.items():
+            partial = self._partial_items.get(qid)
+            if partial is None:
+                continue
+
+            merged = dict(partial)
+            merged.update(self._extract_claims(entity))
+            merged["fleet"] = self.operator_label
+            merged["operator"] = self.operator_label
+            merged["operator_qid"] = self.operator_qid
+            merged["source_url"] = f"https://www.wikidata.org/wiki/{qid}"
+
+            item = VesselItem(**merged)
+            if item.get("ship_name") or item.get("imo"):
+                yield item
+
+    @staticmethod
+    def _extract_claims(entity):
+        out = {}
+        claims = entity.get("claims") or {}
+        for prop, field in ENRICH_PROPS.items():
+            vals = claims.get(prop)
+            if not vals:
+                continue
+            datavalue = vals[0].get("mainsnak", {}).get("datavalue", {})
+            value = datavalue.get("value")
+            if value is None:
+                continue
+
+            if prop == "P571":
+                # time value like "+2005-03-15T00:00:00Z" -> keep the year
+                raw = str(value).lstrip("+")
+                out["year_built"] = raw[:4] if raw else value
+            elif prop in ("P2043", "P1093"):
+                # quantity: {"amount": "...", "unit": "..."}
+                out[field] = value.get("amount") if isinstance(value, dict) else value
+            elif prop in ("P8047", "P31"):
+                # wikibase-item: keep the QID
+                out[field] = value if isinstance(value, str) else value.get("id")
+            else:
+                out[field] = value
+        return out
