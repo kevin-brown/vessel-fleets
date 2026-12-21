@@ -47,134 +47,57 @@ MAX_SPARQL_RETRIES = 3
 
 
 class WikidataOperatorSpider(scrapy.Spider):
-    """Look up an operator by name on Wikidata, then list its ships.
+    """List the ships operated or owned by a set of Wikidata entities.
 
-    Generic spider; operator-specific spiders subclass it and override the
-    class attributes below (see ``wikidata_operators.py``).
+    Ships are matched when any of the given QIDs is their operator (P137) or
+    owner (P127). Generic spider; operator-specific spiders subclass it and
+    override the class attributes below (see ``wikidata_operators.py``).
 
     Run:
-        uv run scrapy crawl wikidata -a operator="Maersk"
+        uv run scrapy crawl wikidata -a qids=Q446750,Q18224 -a operator=Maersk
     """
 
     name = "wikidata"
 
     # Overridable defaults for subclasses; -a arguments still take precedence.
     output_subdir = "wikidata"  # CSVs are written to data/wikidata/
-    default_operator = None   # name searched on Wikidata
+    default_operator = None   # display name used for the fleet/operator columns
     default_pattern = None    # optional regex filter on ship names
-    # Operator/owner QIDs; if set, skip the name search. Ships are matched when
-    # any of these is their operator (P137) or owner (P127).
-    default_entity_qids = ()
-    default_fleet_slug = None  # output CSV slug (defaults to the spider's operator)
+    default_entity_qids = ()  # operator/owner QIDs to match
+    default_fleet_slug = None  # output CSV slug (defaults to the display name)
 
-    def __init__(self, operator=None, operators=None, pattern=None, qids=None, *args, **kwargs):
+    def __init__(self, operator=None, pattern=None, qids=None, *args, **kwargs):
         super().__init__(*args, **kwargs)
-        operator = operator or self.default_operator
-        pattern = pattern or self.default_pattern
         if qids:
             self.entity_qids = [q.strip().upper() for q in qids.split(",") if q.strip()]
         else:
             self.entity_qids = list(self.default_entity_qids)
-        if operators:
-            self.operators = [o.strip() for o in operators.split(",") if o.strip()]
-        elif operator:
-            self.operators = [operator.strip()]
-        else:
-            self.operators = []
-        if pattern:
-            self.pattern = pattern.strip()
-            self.pattern_re = re.compile(pattern.strip(), re.IGNORECASE)
-        else:
-            self.pattern = None
-            self.pattern_re = None
-        # Scrapy runs one operator per crawl; use the first given and warn on extras.
-        if len(self.operators) > 1:
-            self.logger.warning(
-                "One operator per crawl; using %r (%d more given)",
-                self.operators[0], len(self.operators) - 1,
-            )
-        if self.operators:
-            self.fleet_slug = self._slug(self.operators[0])
-        elif self.pattern:
-            self.fleet_slug = self._slug(self.pattern)
-        else:
-            raise ValueError(
-                "Provide -a operator=<name>, -a pattern=<substring>, or both"
-            )
-        if self.default_fleet_slug:
-            self.fleet_slug = self.default_fleet_slug
-        self.operator_name_lc = self.operators[0].lower() if self.operators else None
+        if not self.entity_qids:
+            raise ValueError("Provide -a qids=<QID>[,<QID>...] (operator/owner entities)")
+
+        pattern = (pattern or self.default_pattern or "").strip()
+        self.pattern = pattern or None
+        self.pattern_re = re.compile(pattern, re.IGNORECASE) if pattern else None
+
+        self.operator_label = (
+            (operator or self.default_operator or "").strip() or ",".join(self.entity_qids)
+        )
+        self.operator_qid = ",".join(self.entity_qids)
+        self.fleet_slug = self.default_fleet_slug or self._slug(self.operator_label)
 
     @staticmethod
     def _slug(name):
         return re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_")
 
     async def start(self):
-        """Yield the initial operator search request; the callback chain
-        (parse_search -> parse_sparql -> parse_enrichment) does the rest.
-
-        Wikidata requires an operator QID for the SPARQL query, so -a operator
-        is mandatory. -a pattern is an optional additional filter on ship names.
-        """
-        if not self.operators:
-            raise ValueError(
-                "Wikidata spider requires -a operator=<name> (use -a pattern "
-                "with the vesselfinder, imwo, or seafarerindex spiders instead)"
-            )
-        operator = self.operators[0]
-        if self.entity_qids:
-            # Known QIDs: skip the search round-trip.
-            self.logger.info("Using configured QIDs %s for %r", self.entity_qids, operator)
-            for request in self._begin(self.entity_qids, operator, operator):
-                yield request
-            return
-        params = {
-            "action": "wbsearchentities",
-            "search": operator,
-            "language": "en",
-            "format": "json",
-            "limit": "5",
-            "type": "item",
-        }
-        url = f"{WIKIDATA_API}?{urlencode(params)}"
-        self.logger.info("Looking up operator %r on Wikidata", operator)
-        yield Request(
-            url=url,
-            callback=self.parse_search,
-            cb_kwargs={"operator": operator},
-        )
-
-    def parse_search(self, response, operator):
-        data = json.loads(response.text)
-        results = data.get("search", [])
-        if not results:
-            self.logger.error("No Wikidata entity found for operator %r", operator)
-            return
-
-        chosen = results[0]
-        qid = chosen["id"]
-        label = (
-            chosen.get("display", {}).get("label", {}).get("value")
-            or chosen.get("label", operator)
-        )
-        self.logger.info(
-            "Resolved operator %r -> %s (%s). %d additional candidates skipped.",
-            operator, label, qid, len(results) - 1,
-        )
-        yield from self._begin([qid], label, operator)
-
-    def _begin(self, qids, label, operator):
-        self.entity_qids = list(qids)
-        self.operator_qid = ",".join(qids)
-        self.operator_label = label
-        if not self.default_fleet_slug:
-            self.fleet_slug = self._slug(operator)
-
+        """Kick off the SPARQL query; parse_sparql -> parse_enrichment do the rest."""
+        self.logger.info("Querying ships for %s (%s)", self.operator_label, self.entity_qids)
         self._partial_items = {}
         self._op_periods = {}
         self._flag_labels = {}
         self._ship_order = []
-        yield from self._sparql_requests()
+        for request in self._sparql_requests():
+            yield request
 
     def _sparql_requests(self, retries=0):
         values = " ".join(f"wd:{q}" for q in self.entity_qids)
@@ -270,9 +193,8 @@ class WikidataOperatorSpider(scrapy.Spider):
             if not merged.get("ship_name"):
                 merged["ship_name"] = self._pick_label(entity)
             merged.update(self._extract_claims(entity))
-            fleet_name = self.operators[0] if self.operators else self.pattern
-            merged["fleet"] = self.operator_label or fleet_name
-            merged["operator"] = self.operator_label or fleet_name
+            merged["fleet"] = self.operator_label
+            merged["operator"] = self.operator_label
             merged["operator_qid"] = self.operator_qid
             merged["source_url"] = f"https://www.wikidata.org/wiki/{qid}"
 

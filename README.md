@@ -14,30 +14,29 @@ uv sync
 
 Two spiders are available. Both take `-a operator=<name>` (one operator per crawl) and write `data/<slug>.csv` (wikidata spiders write to `data/wikidata/<slug>.csv`).
 
-### 1. `wikidata` — operator → ships via Wikidata (recommended starting point)
+### 1. `wikidata` — operator/owner QIDs → ships via Wikidata (recommended starting point)
 
-Looks up the operator by name on Wikidata, then queries the Wikidata Query Service for all ships where `operator (P137)` matches the operator's QID. Enriches each ship via the Wikidata API (IMO, MMSI, flag, year built, length, tonnage).
+Queries the Wikidata Query Service for all ships whose `operator (P137)` or `owner (P127)` is any of the given entity QIDs (there is no name lookup; you supply the QIDs). Enriches each ship via the Wikidata API (IMO, MMSI, flag, year built, length, tonnage).
 
 ```bash
-uv run scrapy crawl wikidata -a operator="Maersk"
-uv run scrapy crawl wikidata -a operator="Mediterranean Shipping Company"
+uv run scrapy crawl wikidata -a qids=Q446750,Q18224 -a operator="Maersk"
 ```
 
-Pass `-a qids=Q446750,Q18224` (with `-a operator=<display name>`) to match a set of operator/owner entities directly.
+`-a qids` is required (comma-separated); `-a operator` is only the display name used for the `fleet`/`operator` columns and the CSV name.
 
 **Caveats:**
 
 * Wikidata coverage is incomplete — not every vessel has a Wikidata item, and not every item has IMO/MMSI populated. Treat output as a starting point, not a complete manifest.
 * The Wikidata Query Service (WDQS) is rate-limited. The spider is polite (`DOWNLOAD_DELAY`, `AUTOTHROTTLE`, low concurrency, descriptive `User-Agent`) and retries empty SPARQL responses a few times, but heavy/frequent runs may be throttled or return partial data.
-* Wikidata requires `-a operator=<name>`; use `-a pattern` with the other spiders for name-only searches.
+* Wikidata requires `-a qids=<QID,...>`; use `-a pattern` with the other spiders for name-only searches.
 
-**Per-operator spiders:** `wikidata_maersk`, `wikidata_msc` and `wikidata_royal_caribbean` subclass the generic spider with the operator preset (see `vessel_scraper/spiders/wikidata_operators.py`), so no `-a` arguments are needed:
+**Per-operator spiders:** `wikidata_maersk`, `wikidata_msc`, `wikidata_msc_cruises` and `wikidata_royal_caribbean` subclass the generic spider with the operator preset (see `vessel_scraper/spiders/wikidata_operators.py`), so no `-a` arguments are needed:
 
 ```bash
 uv run scrapy crawl wikidata_maersk
 ```
 
-To add a fleet, add a subclass there with a unique `name` and `default_operator`; optionally set `default_pattern` (ship-name regex), `default_entity_qids` (a set of operator/owner QIDs; ships whose operator `P137` or owner `P127` is any of them are matched, and the name search is skipped) and `default_fleet_slug` (CSV name).
+To add a fleet, add a subclass there with a unique `name`, `default_operator` (display name) and `default_entity_qids` (the operator/owner QIDs to match: ships whose operator `P137` or owner `P127` is any of them); optionally set `default_pattern` (ship-name regex) and `default_fleet_slug` (CSV name).
 
 ### Name pattern matching (all spiders except Wikidata)
 
