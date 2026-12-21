@@ -111,3 +111,12 @@ class WikidataPOCruisesSpider(WikidataOperatorSpider):
     default_entity_qids = ("Q1759468",)
     default_instance_of = ("Q39804",)  # cruise ship
     default_fleet_slug = "po_cruises"
+
+
+class WikidataCarnivalSpider(WikidataOperatorSpider):
+    name = "wikidata_carnival"
+    default_operator = "Carnival Cruise Line"
+    default_entity_qids = ("Q656554",)
+    default_instance_of = ("Q39804",)  # cruise ship
+    match_owners = False  # operator statements only
+    default_fleet_slug = "carnival"
