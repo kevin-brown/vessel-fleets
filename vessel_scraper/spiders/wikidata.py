@@ -12,7 +12,7 @@ WDQS_ENDPOINT = "https://query.wikidata.org/sparql"
 
 SPARQL_QUERY = """
 SELECT ?ship ?shipLabel ?imo ?mmsi WHERE {
-  ?ship wdt:P137 wd:Q{operator_qid} .
+  ?ship wdt:P137 wd:{operator_qid} .
   OPTIONAL { ?ship wdt:P458 ?imo. }
   OPTIONAL { ?ship wdt:P587 ?mmsi. }
   SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
@@ -25,6 +25,8 @@ ENRICH_PROPS = {
     "P2043": "length_overall",  # length (quantity)
     "P1093": "gross_tonnage",   # gross tonnage (quantity)
     "P571": "year_built",       # inception (time -> year)
+    "P729": "year_service_entry",  # service entry (time -> year); fallback for year_built
+    "P576": "year_demolished",  # dissolved/abolished/demolished date (time -> year)
     "P31": "instance_of_qid",   # instance of (wikibase-item -> stored as QID)
 }
 
@@ -162,6 +164,9 @@ class WikidataOperatorSpider(scrapy.Spider):
         for b in bindings:
             ship_qid = b["ship"]["value"].rsplit("/", 1)[-1]
             ship_name = b.get("shipLabel", {}).get("value")
+            if ship_name == ship_qid:
+                # Label service falls back to the QID when it has no label.
+                ship_name = None
             # Name pattern filter (if pattern given).
             if self.pattern_re and not self.pattern_re.search(ship_name or ""):
                 continue
@@ -184,7 +189,6 @@ class WikidataOperatorSpider(scrapy.Spider):
                 "ids": "|".join(chunk),
                 "format": "json",
                 "props": "claims|labels",
-                "languages": "en",
             }
             yield Request(
                 url=f"{WIKIDATA_API}?{urlencode(params)}",
@@ -202,6 +206,8 @@ class WikidataOperatorSpider(scrapy.Spider):
                 continue
 
             merged = dict(partial)
+            if not merged.get("ship_name"):
+                merged["ship_name"] = self._pick_label(entity)
             merged.update(self._extract_claims(entity))
             fleet_name = self.operators[0] if self.operators else self.pattern
             merged["fleet"] = self.operator_label or fleet_name
@@ -212,6 +218,16 @@ class WikidataOperatorSpider(scrapy.Spider):
             item = VesselItem(**merged)
             if item.get("ship_name") or item.get("imo"):
                 yield item
+
+    @staticmethod
+    def _pick_label(entity):
+        labels = entity.get("labels") or {}
+        for lang in ("en", "mul"):
+            if lang in labels:
+                return labels[lang]["value"]
+        for label in labels.values():
+            return label["value"]
+        return None
 
     @staticmethod
     def _extract_claims(entity):
@@ -226,16 +242,22 @@ class WikidataOperatorSpider(scrapy.Spider):
             if value is None:
                 continue
 
-            if prop == "P571":
+            if prop in ("P571", "P576", "P729"):
                 # time value like "+2005-03-15T00:00:00Z" -> keep the year
-                raw = str(value).lstrip("+")
-                out["year_built"] = raw[:4] if raw else value
+                raw = value.get("time", "") if isinstance(value, dict) else str(value)
+                raw = raw.lstrip("+")
+                out[field] = raw[:4] if raw else None
             elif prop in ("P2043", "P1093"):
                 # quantity: {"amount": "...", "unit": "..."}
-                out[field] = value.get("amount") if isinstance(value, dict) else value
+                amount = value.get("amount") if isinstance(value, dict) else value
+                out[field] = str(amount).lstrip("+") if amount is not None else None
             elif prop in ("P8047", "P31"):
                 # wikibase-item: keep the QID
                 out[field] = value if isinstance(value, str) else value.get("id")
             else:
                 out[field] = value
+        # Fall back to service entry when there is no inception date.
+        service_entry = out.pop("year_service_entry", None)
+        if not out.get("year_built") and service_entry:
+            out["year_built"] = service_entry
         return out

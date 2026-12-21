@@ -17,6 +17,7 @@ class FleetCsvPipeline:
         "mmsi",
         "flag_qid",
         "year_built",
+        "year_demolished",
         "length_overall",
         "gross_tonnage",
         "deadweight",
