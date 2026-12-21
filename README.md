@@ -28,6 +28,7 @@ uv run scrapy crawl wikidata -a qids=Q446750,Q18224 -a operator="Maersk"
 
 * Wikidata coverage is incomplete — not every vessel has a Wikidata item, and not every item has IMO/MMSI populated. Treat output as a starting point, not a complete manifest.
 * The Wikidata Query Service (WDQS) is rate-limited. The spider is polite (`DOWNLOAD_DELAY`, `AUTOTHROTTLE`, low concurrency, descriptive `User-Agent`) and retries empty SPARQL responses a few times, but heavy/frequent runs may be throttled or return partial data.
+* By default only ships currently operated by the given entities are returned (no past `P582` end date, not deprecated, no `P730` retirement or `P576` demolition date); pass `-a current_only=false` to include former ships.
 * Wikidata requires `-a qids=<QID,...>`; use `-a pattern` with the other spiders for name-only searches.
 
 **Per-operator spiders:** `wikidata_maersk`, `wikidata_msc`, `wikidata_msc_cruises`, `wikidata_cunard`, `wikidata_norwegian_cruise_line`, `wikidata_princess_cruises` and `wikidata_royal_caribbean` subclass the generic spider with the operator preset (see `vessel_scraper/spiders/wikidata_operators.py`), so no `-a` arguments are needed:

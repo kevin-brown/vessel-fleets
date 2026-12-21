@@ -1,19 +1,15 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
-Norwegian Cruise Line,Norwegian Cruise Line,MS Windward,9008421,308273000,The Bahamas,,,1993,2022,,190.04,39127,,,https://www.wikidata.org/wiki/Q115499
 Norwegian Cruise Line,Norwegian Cruise Line,Norwegian Sky,9128532,308865000,The Bahamas,,,1999,,,258.60,77104,,,https://www.wikidata.org/wiki/Q488605
 Norwegian Cruise Line,Norwegian Cruise Line,Norwegian Gem,9355733,309951000,Germany,,,2007,,,294.13,93530,,,https://www.wikidata.org/wiki/Q528406
-Norwegian Cruise Line,Norwegian Cruise Line,SS France,5119143,,France,,,,2007,,315.53,76049,,,https://www.wikidata.org/wiki/Q546607
 Norwegian Cruise Line,Norwegian Cruise Line,Norwegian Jewel,9304045,311827000,Germany,,,2005,,,294.13,93502,,,https://www.wikidata.org/wiki/Q1423345
 Norwegian Cruise Line,Norwegian Cruise Line,Pride of America,9209221,366994450,United States,,,2005,,,280.59,80439,,,https://www.wikidata.org/wiki/Q1457774
 Norwegian Cruise Line,Norwegian Cruise Line,Norwegian Spirit,9141065,311746000,The Bahamas,2004,,1998,,,268.6,75904,,,https://www.wikidata.org/wiki/Q1457799
 Norwegian Cruise Line,Norwegian Cruise Line,Norwegian Sun,9218131,311109000,The Bahamas,,,2001,,,258.06,78309,,,https://www.wikidata.org/wiki/Q1458212
 Norwegian Cruise Line,Norwegian Cruise Line,Norwegian Pearl,9342281,309653000,Germany,,,2006,,,295,93530,,,https://www.wikidata.org/wiki/Q1464959
 Norwegian Cruise Line,Norwegian Cruise Line,Norwegian Epic,9410569,311018500,The Bahamas,,,2010,,,329.45,155873,,,https://www.wikidata.org/wiki/Q1670349
-Norwegian Cruise Line,Norwegian Cruise Line,MS Crown iris,8814744,370610000,Panama,1997,2004,1992,,,216,32396,,,https://www.wikidata.org/wiki/Q1678044
 Norwegian Cruise Line,Norwegian Cruise Line,Norwegian Dawn,9195169,311307000,Germany,,,2001,,,294.13,92250,,,https://www.wikidata.org/wiki/Q1754531
 Norwegian Cruise Line,Norwegian Cruise Line,Norwegian Jade,9304057,308416000,The Bahamas,,,2006,,,294.13,93558,,,https://www.wikidata.org/wiki/Q1759038
 Norwegian Cruise Line,Norwegian Cruise Line,Norwegian Star,9195157,311082000,The Bahamas,,,2001,,,294.13,91740,,,https://www.wikidata.org/wiki/Q1760407
-Norwegian Cruise Line,Norwegian Cruise Line,Ocean Dream,7211517,671326000,Panama,,,1972,,2016,163.30,17042,,,https://www.wikidata.org/wiki/Q3010560
 Norwegian Cruise Line,Norwegian Cruise Line,Norwegian Breakaway,9606912,311050800,The Bahamas,,,2013,,,325.64,145655,,,https://www.wikidata.org/wiki/Q5437535
 Norwegian Cruise Line,Norwegian Cruise Line,Norwegian Getaway,9606924,311050900,The Bahamas,,,2014,,,325.65,145655,,,https://www.wikidata.org/wiki/Q11713334
 Norwegian Cruise Line,Norwegian Cruise Line,Norwegian Escape,9677076,311000341,The Bahamas,,,2015,,,325.90,165157,,,https://www.wikidata.org/wiki/Q16223577

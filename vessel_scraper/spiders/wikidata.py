@@ -18,6 +18,7 @@ SELECT ?ship ?shipLabel ?entity ?imo ?mmsi ?opStart ?opEnd WHERE {
   ?ship ?stmtProp ?opStmt .
   ?opStmt ?valueProp ?entity .
   {instance_filter}
+  {current_filter}
   OPTIONAL { ?opStmt pq:P580 ?opStart. }
   OPTIONAL { ?opStmt pq:P582 ?opEnd. }
   # Exclude non-vessel items: ship classes (Q559026) and fleets (Q66049437).
@@ -29,6 +30,16 @@ SELECT ?ship ?shipLabel ?entity ?imo ?mmsi ?opStart ?opEnd WHERE {
   OPTIONAL { ?ship wdt:P587 ?mmsi. }
   SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
 }
+""".strip()
+
+CURRENT_FILTER = """
+  FILTER NOT EXISTS { ?opStmt wikibase:rank wikibase:DeprecatedRank. }
+  FILTER NOT EXISTS {
+    ?opStmt pq:P582 ?opEndAny.
+    FILTER(!isLiteral(?opEndAny) || ?opEndAny <= NOW())
+  }
+  FILTER NOT EXISTS { ?ship wdt:P730 ?retired. }
+  FILTER NOT EXISTS { ?ship wdt:P576 ?demolished. }
 """.strip()
 
 # Wikidata property IDs -> item fields pulled during enrichment.
@@ -69,9 +80,16 @@ class WikidataOperatorSpider(scrapy.Spider):
     # If set, keep only ships whose instance of (P31) is one of these classes or
     # a subclass of one (P279*), e.g. ("Q39804",) for cruise ships.
     default_instance_of = ()
+    # Only return ships currently operated/owned by the entities: drops ended
+    # statements (P582 end time in the past or unknown), deprecated statements,
+    # and ships with a service-retirement (P730) or demolition (P576) date.
+    # Override per run with -a current_only=false.
+    current_only = True
 
-    def __init__(self, operator=None, pattern=None, qids=None, *args, **kwargs):
+    def __init__(self, operator=None, pattern=None, qids=None, current_only=None, *args, **kwargs):
         super().__init__(*args, **kwargs)
+        if current_only is not None:
+            self.current_only = str(current_only).strip().lower() not in ("0", "false", "no")
         self.instance_of = list(self.default_instance_of)
         if qids:
             self.entity_qids = [q.strip().upper() for q in qids.split(",") if q.strip()]
@@ -114,8 +132,11 @@ class WikidataOperatorSpider(scrapy.Spider):
             )
         else:
             instance_filter = ""
-        query = SPARQL_QUERY.replace("{entity_values}", values).replace(
-            "{instance_filter}", instance_filter
+        current_filter = CURRENT_FILTER if self.current_only else ""
+        query = (
+            SPARQL_QUERY.replace("{entity_values}", values)
+            .replace("{instance_filter}", instance_filter)
+            .replace("{current_filter}", current_filter)
         )
         params = {"format": "json", "query": query}
         yield Request(
