@@ -34,7 +34,3 @@ var/
 *.swo
 .DS_Store
 .ruff_cache/
-
-# Generated output (one CSV per fleet, created at runtime)
-data/
-!data/.gitkeep

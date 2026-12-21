@@ -1,0 +1,28 @@
+fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
+MSC Cruises,MSC Cruises,MSC Musica,9320087,352003000,Panama,,,2006,,,293.80,92409,,,https://www.wikidata.org/wiki/Q116335
+MSC Cruises,MSC Cruises,MS Achille Lauro,5390008,,,1965,1994,1947,,1994,196,,,,https://www.wikidata.org/wiki/Q340233
+MSC Cruises,MSC Cruises,MSC Divina,9585285,373178000,Panama,,,2012,,,333.33,139072,,,https://www.wikidata.org/wiki/Q661177
+MSC Cruises,MSC Cruises,MSC Sinfonia,9210153,356716000,Panama,,,2002,,,251.25,65542,,,https://www.wikidata.org/wiki/Q1254259
+MSC Cruises,MSC Cruises,MSC Splendida,9359806,357698000,Panama,,,2009,,,333.3,137936,,,https://www.wikidata.org/wiki/Q1519401
+MSC Cruises,MSC Cruises,MSC Armonia,9210141,357281000,Panama,,,1999,,,251,65542,,,https://www.wikidata.org/wiki/Q1881845
+MSC Cruises,MSC Cruises,MSC Lirica,9246102,356042000,Panama,,,2003,,,251.25,65591,,,https://www.wikidata.org/wiki/Q1881850
+MSC Cruises,MSC Cruises,MSC Fantasia,9359791,370648000,Panama,,,2008,,,333.3,137936,,,https://www.wikidata.org/wiki/Q1881852
+MSC Cruises,MSC Cruises,MSC Magnifica,9387085,352594000,Panama,,,2010,,,293.8,95128,,,https://www.wikidata.org/wiki/Q1881854
+MSC Cruises,MSC Cruises,MSC Poesia,9387073,355931000,Panama,,,2008,,,293.8,92627,,,https://www.wikidata.org/wiki/Q1881875
+MSC Cruises,MSC Cruises,MSC Opera,9250464,357627000,Panama,,,2004,,,251.25,65591,,,https://www.wikidata.org/wiki/Q1881877
+MSC Cruises,MSC Cruises,MSC Orchestra,9320099,372497000,Panama,,,2007,,,293.8,92409,,,https://www.wikidata.org/wiki/Q1881879
+MSC Cruises,MSC Cruises,MS Oranje,5264077,,Netherlands,,,1939,,1979,204.9,,,,https://www.wikidata.org/wiki/Q2296540
+MSC Cruises,MSC Cruises,MSC Preziosa,9595321,371861000,Panama,,,2013,,,333.3,139072,,,https://www.wikidata.org/wiki/Q3273178
+MSC Cruises,MSC Cruises,MSC Meraviglia,9760512,249973000,Malta,,,2017,,,315,171589,,,https://www.wikidata.org/wiki/Q19823148
+MSC Cruises,MSC Cruises,MSC Seaside,9745366,248392000,Malta,,,2017,,,323.3,154000,,,https://www.wikidata.org/wiki/Q20010359
+MSC Cruises,MSC Cruises,MSC Seaview,9745378,248717000,Malta,,,2018,,,323,154000,,,https://www.wikidata.org/wiki/Q25391887
+MSC Cruises,MSC Cruises,MSC Bellissima,9760524,248992000,,,,2019,,,315,171500,,,https://www.wikidata.org/wiki/Q27921898
+MSC Cruises,MSC Cruises,MSC Grandiosa,9803613,215325000,Malta,,,2019,,,332,181541,,,https://www.wikidata.org/wiki/Q46700733
+MSC Cruises,MSC Cruises,MSC Virtuosa,9803625,,,,,2020,,,,,,,https://www.wikidata.org/wiki/Q60833675
+MSC Cruises,MSC Cruises,Costa Smeralda,9781889,247391900,Italy,,,2019,,,337,183,,,https://www.wikidata.org/wiki/Q65057205
+MSC Cruises,MSC Cruises,MSC Seashore,9843792,,Malta,,,2021,,,,,,,https://www.wikidata.org/wiki/Q97174779
+MSC Cruises,MSC Cruises,MSC Euribia,9901544,,Malta,,,2023,,,331.43,184011,,,https://www.wikidata.org/wiki/Q109045578
+MSC Cruises,MSC Cruises,MSC Seascape,9843807,,,,,2022,,,,,,,https://www.wikidata.org/wiki/Q115951907
+MSC Cruises,MSC Cruises,Explora II,9869887,256798000,Malta,,,2024,,,249,63900,,,https://www.wikidata.org/wiki/Q124057964
+MSC Cruises,MSC Cruises,MSC World America,9837432,249193000,Malta,,,2025,,,333.3,205700,,,https://www.wikidata.org/wiki/Q130004631
+MSC Cruises,MSC Cruises,MSC World Asia,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q141919560

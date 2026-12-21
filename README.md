@@ -129,7 +129,7 @@ uv run scrapy crawl seafarerindex -a operator="MSC"
 
 Rows are deduplicated within a fleet on IMO. Re-running a fleet overwrites its CSV.
 
-`data/` is gitignored — generated CSVs are not committed.
+`data/` is not gitignored: generated CSVs can be committed when you want to keep a snapshot (only some are currently tracked).
 
 ## Adding more sources
 
