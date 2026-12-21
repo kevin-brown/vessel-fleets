@@ -43,6 +43,7 @@ class WikidataMSCCruisesSpider(WikidataOperatorSpider):
     default_entity_qids = ("Q663626",)
     default_instance_of = ("Q39804",)  # cruise ship
     default_fleet_slug = "msc_cruises"
+    match_owners = False  # owner statements would pull in Explora Journeys' ships
 
 
 class WikidataRoyalCaribbeanSpider(WikidataOperatorSpider):
