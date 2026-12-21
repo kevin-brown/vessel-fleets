@@ -1,0 +1,10 @@
+fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
+Tallink Silja,Tallink Silja,MS Isabelle,8700723,275430000,Latvia,,,1989,,,169.40,35154,,,https://www.wikidata.org/wiki/Q5416
+Tallink Silja,Tallink Silja,Baltic Queen,9443255,276779000,Estonia,,,2009,,,212.1,48300,,,https://www.wikidata.org/wiki/Q94727
+Tallink Silja,Tallink Silja,Oscar Wilde,9364722,276672000,Estonia,,,2007,,,186.00,36249,,,https://www.wikidata.org/wiki/Q133606
+Tallink Silja,Tallink Silja,Baltic Princess,9354284,230639000,Finland,,,2008,,,212.1,48915,,,https://www.wikidata.org/wiki/Q805722
+Tallink Silja,Tallink Silja,Silja Serenade,8715259,230184000,Finland,,,1990,,,203.03,58376,,,https://www.wikidata.org/wiki/Q2062899
+Tallink Silja,Tallink Silja,Romantika,9237589,276486000,Latvia,,,2002,,,192.9,40803,,,https://www.wikidata.org/wiki/Q2576348
+Tallink Silja,Tallink Silja,M/S Sea Wind,7128332,276815000,Estonia,http,,1972,,,155,15879,,,https://www.wikidata.org/wiki/Q3742278
+Tallink Silja,Tallink Silja,MS Megastar,9773064,276829000,Estonia,,,2016,,,212,49000,,,https://www.wikidata.org/wiki/Q23137888
+Tallink Silja,Tallink Silja,MyStar,9892690,276859000,Estonia,,,2022,,,212,50000,,,https://www.wikidata.org/wiki/Q97203939

@@ -1,0 +1,25 @@
+fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
+Stena Line,Stena Line,MS Skåne,9133915,265463000,Sweden,,,1998,,,199.0,42800,,,https://www.wikidata.org/wiki/Q64846
+Stena Line,Stena Line,MS Stena Spirit,7907661,311058100,The Bahamas,,,1983,,,175.37,39178,,,https://www.wikidata.org/wiki/Q553675
+Stena Line,Stena Line,Nearchos K,7826855,219000776,Denmark,,,1981,,,171.05,13144,,,https://www.wikidata.org/wiki/Q656867
+Stena Line,Stena Line,MS Marko Polo,7230599,238144000,Norway,,,1973,,,126,10325,,,https://www.wikidata.org/wiki/Q681227
+Stena Line,Stena Line,Sardinia,9138800,345040012,Denmark,,,2004,,,182.771,21171,,,https://www.wikidata.org/wiki/Q848194
+Stena Line,Stena Line,Stena Vinga,9323699,220378000,Sweden,,,2005,,,129.90,14551,,,https://www.wikidata.org/wiki/Q1452488
+Stena Line,Stena Line,Stena Nautica,8317954,265859000,Sweden,,,1986,,,134.00,11602,,,https://www.wikidata.org/wiki/Q1776384
+Stena Line,Stena Line,MS Stena Danica,7907245,265177000,Sweden,,,1983,,,155,28727,,,https://www.wikidata.org/wiki/Q1776460
+Stena Line,Stena Line,MS Stena Jutlandica,9125944,265410000,Sweden,,,1996,,,184.3,29691,,,https://www.wikidata.org/wiki/Q1777359
+Stena Line,Stena Line,MS Stena Nordica,9215505,235070241,Sweden,,,2000,,,169.8,24206,,,https://www.wikidata.org/wiki/Q3355946
+Stena Line,Stena Line,MV Wickersham,6717148,,,,,1967,,,110.8,,,,https://www.wikidata.org/wiki/Q3859754
+Stena Line,Stena Line,Stena Forerunner,9227259,244030593,United Kingdom,,,2003,,,195.3,24688,,,https://www.wikidata.org/wiki/Q5392602
+Stena Line,Stena Line,MS Stena Europe,7901760,235004539,United Kingdom,,,1981,,,149.02,24828,,,https://www.wikidata.org/wiki/Q6718224
+Stena Line,Stena Line,GNV Sealand,9435454,247265800,Italy,,,2009,,,186.36,26904,,,https://www.wikidata.org/wiki/Q10573153
+Stena Line,Stena Line,Stena Gothica,7826867,266442000,Denmark,,,1982,,,171.06,13294,,,https://www.wikidata.org/wiki/Q15223840
+Stena Line,Stena Line,Stena Foreteller,9214666,219195000,United Kingdom,,,2002,,,195.3,24688,,,https://www.wikidata.org/wiki/Q18763139
+Stena Line,Stena Line,MV Stena Britannica,9419175,235080274,United Kingdom,,,2010,,,240,64039,,,https://www.wikidata.org/wiki/Q21182022
+Stena Line,Stena Line,IMO 7119836,7119836,311298000,The Bahamas,,,1972,,,142,12087,,,https://www.wikidata.org/wiki/Q52314678
+Stena Line,Stena Line,IMO 9807293,9807293,209878000,Cyprus,,,2019,,,215,40500,,,https://www.wikidata.org/wiki/Q104378467
+Stena Line,Stena Line,Galicia,9856189,228392900,France,,,2020,,,214.5,41671,,,https://www.wikidata.org/wiki/Q104380377
+Stena Line,Stena Line,Salamanca,9867592,228408900,,,,2021,,,,,,,https://www.wikidata.org/wiki/Q111211498
+Stena Line,Stena Line,IMO 9863003,9863003,,Denmark,,,2022,,,239.7,48035,,,https://www.wikidata.org/wiki/Q133208053
+Stena Line,Stena Line,IMO 1033054,1033054,212363000,Cyprus,,,2025,,,147,20835,,,https://www.wikidata.org/wiki/Q136402279
+Stena Line,Stena Line,IMO 9862994,9862994,,Denmark,,,2022,,,239.7,48035,,,https://www.wikidata.org/wiki/Q138901597

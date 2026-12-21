@@ -19,6 +19,7 @@ SELECT ?ship ?shipLabel ?entity ?imo ?mmsi ?opStart ?opEnd WHERE {
   ?opStmt ?valueProp ?entity .
   {instance_filter}
   {current_filter}
+  {imo_filter}
   OPTIONAL { ?opStmt pq:P580 ?opStart. }
   OPTIONAL { ?opStmt pq:P582 ?opEnd. }
   # Exclude non-vessel items: ship classes (Q559026) and fleets (Q66049437).
@@ -83,6 +84,9 @@ class WikidataOperatorSpider(scrapy.Spider):
     # Also match owner (P127) statements, not just operator (P137). Set False for
     # entities whose subsidiaries' ships would otherwise appear as owned.
     match_owners = True
+    # Keep only items with an IMO number (P458): ships have one, ports, routes
+    # and companies do not. A class-agnostic alternative to default_instance_of.
+    require_imo = False
     # Only return ships currently operated/owned by the entities: drops ended
     # statements (P582 end time in the past or unknown), deprecated statements,
     # and ships with a service-retirement (P730) or demolition (P576) date.
@@ -137,11 +141,13 @@ class WikidataOperatorSpider(scrapy.Spider):
             instance_filter = ""
         pairs = "(p:P137 ps:P137)" + (" (p:P127 ps:P127)" if self.match_owners else "")
         current_filter = CURRENT_FILTER if self.current_only else ""
+        imo_filter = "?ship wdt:P458 ?requiredImo ." if self.require_imo else ""
         query = (
             SPARQL_QUERY.replace("{entity_values}", values)
             .replace("{property_pairs}", pairs)
             .replace("{instance_filter}", instance_filter)
             .replace("{current_filter}", current_filter)
+            .replace("{imo_filter}", imo_filter)
         )
         params = {"format": "json", "query": query}
         yield Request(

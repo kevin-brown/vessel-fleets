@@ -1,0 +1,5 @@
+fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
+Viking Line,Viking Line,Viking XPRS,9375654,276813000,Estonia,,,2007,,,329,35918,,,https://www.wikidata.org/wiki/Q2301456
+Viking Line,Viking Line,Viking Grace,9606900,230629000,Finland,,,2013,,,218,57565,,,https://www.wikidata.org/wiki/Q3024816
+Viking Line,Viking Line,MS Viking 1,7018599,,Honduras,,,1970,,,108.69,,,,https://www.wikidata.org/wiki/Q6718282
+Viking Line,Viking Line,Viking Glory,9827877,230041000,Finland,,,2022,,,218,63000,,,https://www.wikidata.org/wiki/Q56401963

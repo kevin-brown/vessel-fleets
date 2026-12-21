@@ -10,6 +10,11 @@ Run:
 
 from vessel_scraper.spiders.wikidata import WikidataOperatorSpider
 
+# Wikidata types ferries inconsistently, so match any of these classes (or a
+# subclass): ferry, ro-pax (roll-on/roll-off passenger ship), cruiseferry and
+# roll-on/roll-off ship.
+FERRY_CLASSES = ("Q25653", "Q1760328", "Q3276983", "Q473932")
+
 
 class WikidataMaerskSpider(WikidataOperatorSpider):
     name = "wikidata_maersk"
@@ -120,3 +125,43 @@ class WikidataCarnivalSpider(WikidataOperatorSpider):
     default_instance_of = ("Q39804",)  # cruise ship
     match_owners = False  # operator statements only
     default_fleet_slug = "carnival"
+
+
+class WikidataStenaLineSpider(WikidataOperatorSpider):
+    name = "wikidata_stena_line"
+    default_operator = "Stena Line"
+    default_entity_qids = ("Q833903",)
+    require_imo = True  # ferries are typed inconsistently; use the IMO number
+    default_fleet_slug = "stena_line"
+
+
+class WikidataDFDSSpider(WikidataOperatorSpider):
+    name = "wikidata_dfds"
+    default_operator = "DFDS"
+    default_entity_qids = ("Q1243964", "Q15410089")  # DFDS, DFDS Seaways
+    require_imo = True  # ferries are typed inconsistently; use the IMO number
+    default_fleet_slug = "dfds"
+
+
+class WikidataTallinkSiljaSpider(WikidataOperatorSpider):
+    name = "wikidata_tallink_silja"
+    default_operator = "Tallink Silja"
+    default_entity_qids = ("Q1536909", "Q1755621")  # Tallink, Silja Line
+    require_imo = True  # ferries are typed inconsistently; use the IMO number
+    default_fleet_slug = "tallink_silja"
+
+
+class WikidataVikingLineSpider(WikidataOperatorSpider):
+    name = "wikidata_viking_line"
+    default_operator = "Viking Line"
+    default_entity_qids = ("Q1544900",)
+    require_imo = True  # ferries are typed inconsistently; use the IMO number
+    default_fleet_slug = "viking_line"
+
+
+class WikidataColorLineSpider(WikidataOperatorSpider):
+    name = "wikidata_color_line"
+    default_operator = "Color Line"
+    default_entity_qids = ("Q702833",)
+    require_imo = True  # ferries are typed inconsistently; use the IMO number
+    default_fleet_slug = "color_line"
