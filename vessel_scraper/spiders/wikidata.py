@@ -46,14 +46,25 @@ MAX_SPARQL_RETRIES = 3
 class WikidataOperatorSpider(scrapy.Spider):
     """Look up an operator by name on Wikidata, then list its ships.
 
+    Generic spider; operator-specific spiders subclass it and override the
+    class attributes below (see ``wikidata_operators.py``).
+
     Run:
         uv run scrapy crawl wikidata -a operator="Maersk"
     """
 
     name = "wikidata"
 
+    # Overridable defaults for subclasses; -a arguments still take precedence.
+    default_operator = None   # name searched on Wikidata
+    default_pattern = None    # optional regex filter on ship names
+    default_operator_qid = None  # if set, skip the name search entirely
+    default_fleet_slug = None  # output CSV slug (defaults to the spider's operator)
+
     def __init__(self, operator=None, operators=None, pattern=None, *args, **kwargs):
         super().__init__(*args, **kwargs)
+        operator = operator or self.default_operator
+        pattern = pattern or self.default_pattern
         if operators:
             self.operators = [o.strip() for o in operators.split(",") if o.strip()]
         elif operator:
@@ -80,6 +91,8 @@ class WikidataOperatorSpider(scrapy.Spider):
             raise ValueError(
                 "Provide -a operator=<name>, -a pattern=<substring>, or both"
             )
+        if self.default_fleet_slug:
+            self.fleet_slug = self.default_fleet_slug
         self.operator_name_lc = self.operators[0].lower() if self.operators else None
 
     @staticmethod
@@ -99,6 +112,12 @@ class WikidataOperatorSpider(scrapy.Spider):
                 "with the vesselfinder, imwo, or seafarerindex spiders instead)"
             )
         operator = self.operators[0]
+        if self.default_operator_qid and operator == self.default_operator:
+            # Known QID: skip the search round-trip.
+            self.logger.info("Using configured QID %s for %r", self.default_operator_qid, operator)
+            for request in self._begin(self.default_operator_qid, operator, operator):
+                yield request
+            return
         params = {
             "action": "wbsearchentities",
             "search": operator,
@@ -132,9 +151,13 @@ class WikidataOperatorSpider(scrapy.Spider):
             "Resolved operator %r -> %s (%s). %d additional candidates skipped.",
             operator, label, qid, len(results) - 1,
         )
+        yield from self._begin(qid, label, operator)
+
+    def _begin(self, qid, label, operator):
         self.operator_qid = qid
         self.operator_label = label
-        self.fleet_slug = self._slug(operator)
+        if not self.default_fleet_slug:
+            self.fleet_slug = self._slug(operator)
 
         self._partial_items = {}
         self._op_periods = {}

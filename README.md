@@ -29,6 +29,14 @@ uv run scrapy crawl wikidata -a operator="Mediterranean Shipping Company"
 * The Wikidata Query Service (WDQS) is rate-limited. The spider is polite (`DOWNLOAD_DELAY`, `AUTOTHROTTLE`, low concurrency, descriptive `User-Agent`) and retries empty SPARQL responses a few times, but heavy/frequent runs may be throttled or return partial data.
 * Wikidata requires `-a operator=<name>`; use `-a pattern` with the other spiders for name-only searches.
 
+**Per-operator spiders:** `wikidata_maersk`, `wikidata_msc` and `wikidata_royal_caribbean` subclass the generic spider with the operator preset (see `vessel_scraper/spiders/wikidata_operators.py`), so no `-a` arguments are needed:
+
+```bash
+uv run scrapy crawl wikidata_maersk
+```
+
+To add a fleet, add a subclass there with a unique `name` and `default_operator`; optionally set `default_pattern` (ship-name regex), `default_operator_qid` (skips the name search) and `default_fleet_slug` (CSV name).
+
 ### Name pattern matching (all spiders except Wikidata)
 
 All spiders except Wikidata also accept `-a pattern=<substring>` for case-insensitive substring matching on ship names. This is often more useful than operator lookup since open datasets rarely have complete operator fleets:
@@ -57,21 +65,6 @@ uv run scrapy crawl seafarerindex -a pattern="^Queen"
 # Ships named "SEAS" or "SEA"
 uv run scrapy crawl seafarerindex -a pattern="SEA(S)?"
 ```
-
-### 1. `wikidata` — operator → ships via Wikidata (recommended starting point)
-
-Looks up the operator by name on Wikidata, then queries the Wikidata Query Service for all ships where `operator (P137)` matches the operator's QID. Enriches each ship via the Wikidata API (IMO, MMSI, flag, year built, length, tonnage).
-
-```bash
-uv run scrapy crawl wikidata -a operator="Maersk"
-uv run scrapy crawl wikidata -a operator="Mediterranean Shipping Company"
-```
-
-**Caveats:**
-
-* Wikidata coverage is incomplete — not every vessel has a Wikidata item, and not every item has IMO/MMSI populated. Treat output as a starting point, not a complete manifest.
-* The Wikidata Query Service (WDQS) is rate-limited. The spider is polite (`DOWNLOAD_DELAY`, `AUTOTHROTTLE`, low concurrency, descriptive `User-Agent`) and retries empty SPARQL responses a few times, but heavy/frequent runs may be throttled or return partial data.
-* Wikidata requires `-a operator=<name>`; use `-a pattern` with the other spiders for name-only searches.
 
 ### 2. `vesselfinder` — vessel name search + detail pages
 
