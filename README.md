@@ -125,8 +125,9 @@ uv run scrapy crawl seafarerindex -a operator="MSC"
 | `imo` | IMO ship number |
 | `mmsi` | MMSI |
 | `flag_qid` | country of registry as a Wikidata QID (wikidata spider only) |
-| `flag` | flag name/ISO3 (vesselfinder / seafarerindex spiders) |
+| `flag` | flag name (English name from Wikidata for the wikidata spider; name/ISO3 for vesselfinder / seafarerindex) |
 | `year_built` | year built / year of build (all spiders); wikidata spider uses inception (`P571`), falling back to service entry (`P729`) |
+| `year_out_of_service` | year taken out of service, from Wikidata `P730` service retirement (wikidata spider only; blank if none) |
 | `year_demolished` | year demolished / dissolved, from Wikidata `P576` (wikidata spider only; blank if none) |
 | `length_overall` | length overall (m) (all spiders) |
 | `gross_tonnage` | gross tonnage (all spiders) |

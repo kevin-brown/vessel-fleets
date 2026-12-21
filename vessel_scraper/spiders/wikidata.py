@@ -13,6 +13,11 @@ WDQS_ENDPOINT = "https://query.wikidata.org/sparql"
 SPARQL_QUERY = """
 SELECT ?ship ?shipLabel ?imo ?mmsi WHERE {
   ?ship wdt:P137 wd:{operator_qid} .
+  # Exclude non-vessel items: ship classes (Q559026) and fleets (Q66049437).
+  FILTER NOT EXISTS {
+    VALUES ?excluded { wd:Q559026 wd:Q66049437 }
+    ?ship wdt:P31 ?excluded.
+  }
   OPTIONAL { ?ship wdt:P458 ?imo. }
   OPTIONAL { ?ship wdt:P587 ?mmsi. }
   SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
@@ -26,6 +31,7 @@ ENRICH_PROPS = {
     "P1093": "gross_tonnage",   # gross tonnage (quantity)
     "P571": "year_built",       # inception (time -> year)
     "P729": "year_service_entry",  # service entry (time -> year); fallback for year_built
+    "P730": "year_out_of_service",  # service retirement (time -> year)
     "P576": "year_demolished",  # dissolved/abolished/demolished date (time -> year)
     "P31": "instance_of_qid",   # instance of (wikibase-item -> stored as QID)
 }
@@ -128,6 +134,7 @@ class WikidataOperatorSpider(scrapy.Spider):
         self.fleet_slug = self._slug(operator)
 
         self._partial_items = {}
+        self._flag_labels = {}
         self._ship_order = []
         yield from self._sparql_requests()
 
@@ -199,6 +206,7 @@ class WikidataOperatorSpider(scrapy.Spider):
     def parse_enrichment(self, response, partials):
         data = json.loads(response.text)
         entities = data.get("entities", {}) or {}
+        items = []
 
         for qid, entity in entities.items():
             partial = self._partial_items.get(qid)
@@ -217,7 +225,38 @@ class WikidataOperatorSpider(scrapy.Spider):
 
             item = VesselItem(**merged)
             if item.get("ship_name") or item.get("imo"):
-                yield item
+                items.append(item)
+
+        # Resolve flag QIDs to English names before emitting the items.
+        flag_qids = sorted(
+            {i["flag_qid"] for i in items if i.get("flag_qid")} - self._flag_labels.keys()
+        )
+        if flag_qids:
+            params = {
+                "action": "wbgetentities",
+                "ids": "|".join(flag_qids),
+                "format": "json",
+                "props": "labels",
+            }
+            yield Request(
+                url=f"{WIKIDATA_API}?{urlencode(params)}",
+                callback=self.parse_flag_labels,
+                cb_kwargs={"items": items},
+                dont_filter=True,
+            )
+        else:
+            yield from self._emit(items)
+
+    def parse_flag_labels(self, response, items):
+        entities = json.loads(response.text).get("entities", {}) or {}
+        for qid, entity in entities.items():
+            self._flag_labels[qid] = self._pick_label(entity)
+        yield from self._emit(items)
+
+    def _emit(self, items):
+        for item in items:
+            item["flag"] = self._flag_labels.get(item.get("flag_qid"))
+            yield item
 
     @staticmethod
     def _pick_label(entity):
@@ -242,7 +281,7 @@ class WikidataOperatorSpider(scrapy.Spider):
             if value is None:
                 continue
 
-            if prop in ("P571", "P576", "P729"):
+            if prop in ("P571", "P576", "P729", "P730"):
                 # time value like "+2005-03-15T00:00:00Z" -> keep the year
                 raw = value.get("time", "") if isinstance(value, dict) else str(value)
                 raw = raw.lstrip("+")
