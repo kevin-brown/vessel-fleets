@@ -27,6 +27,8 @@ class WikidataMSCSpider(WikidataOperatorSpider):
     name = "wikidata_msc"
     default_operator = "Mediterranean Shipping Company"
     default_entity_qids = ("Q869570",)
+    # Cargo ship (Q105999) or container ship (Q17210); either class matches.
+    default_instance_of = ("Q105999", "Q17210")
     default_fleet_slug = "msc"
 
 
