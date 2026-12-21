@@ -1,4 +1,5 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
+Princess Cruises,Princess Cruises,Crown Princess,9293399,310500000,Bermuda,,,2006,,,289.9,113561,,,https://www.wikidata.org/wiki/Q494191
 Princess Cruises,Princess Cruises,Grand Princess,9104005,310327000,Bermuda,,,1998,,,289,108806,,,https://www.wikidata.org/wiki/Q747465
 Princess Cruises,Princess Cruises,Caribbean Princess,9215490,310423000,Bermuda,,,2004,,,289.6,112894,,,https://www.wikidata.org/wiki/Q1036101
 Princess Cruises,Princess Cruises,Diamond Princess,9228198,235103359,United Kingdom,,,2004,,,290.0,115906,,,https://www.wikidata.org/wiki/Q1208722
@@ -14,3 +15,4 @@ Princess Cruises,Princess Cruises,Sky Princess,9802396,310780000,Bermuda,,,2019,
 Princess Cruises,Princess Cruises,Enchanted Princess,9807126,310791000,Bermuda,,,2020,,,329.92,145281,,,https://www.wikidata.org/wiki/Q85759250
 Princess Cruises,Princess Cruises,Discovery Princess,9837468,310812000,Bermuda,,,2022,,,,145000,,,https://www.wikidata.org/wiki/Q97179447
 Princess Cruises,Princess Cruises,"Sun Princess (ship, 2024)",9863118,310841000,,,,2024,,,345,,,,https://www.wikidata.org/wiki/Q124485572
+Princess Cruises,Princess Cruises,Star Princess,9863120,310869000,Bermuda,,,2025,,,,,,,https://www.wikidata.org/wiki/Q138330515
