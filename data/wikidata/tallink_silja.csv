@@ -1,7 +1,8 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
 Tallink Silja,Tallink Silja,MS Isabelle,8700723,275430000,Latvia,,,1989,,,169.40,35154,,,https://www.wikidata.org/wiki/Q5416
 Tallink Silja,Tallink Silja,Baltic Queen,9443255,276779000,Estonia,,,2009,,,212.1,48300,,,https://www.wikidata.org/wiki/Q94727
-Tallink Silja,Tallink Silja,MS Silja Europa,8919805,276807000,Estonia,2006,,1993,,,201.78,59912,,,https://www.wikidata.org/wiki/Q167491
+Tallink Silja,Tallink Silja,Victoria I,9281281,276519000,Estonia,,,2004,,,193,40975,,,https://www.wikidata.org/wiki/Q115464
+Tallink Silja,Tallink Silja,MS Silja Europa,8919805,276807000,Estonia,2013,,1993,,,201.78,59912,,,https://www.wikidata.org/wiki/Q167491
 Tallink Silja,Tallink Silja,Baltic Princess,9354284,230639000,Finland,,,2008,,,212.1,48915,,,https://www.wikidata.org/wiki/Q805722
 Tallink Silja,Tallink Silja,Silja Symphony,8803769,265004000,Sweden,,,1991,,,203.03,58377,,,https://www.wikidata.org/wiki/Q1537258
 Tallink Silja,Tallink Silja,Silja Serenade,8715259,230184000,Finland,,,1990,,,203.03,58376,,,https://www.wikidata.org/wiki/Q2062899

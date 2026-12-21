@@ -147,6 +147,7 @@ class WikidataTallinkSiljaSpider(WikidataOperatorSpider):
     name = "wikidata_tallink_silja"
     default_operator = "Tallink Silja"
     default_entity_qids = ("Q1536909", "Q1755621")  # Tallink, Silja Line
+    match_owners = False  # operator statements only (owner statements are stale)
     require_imo = True  # ferries are typed inconsistently; use the IMO number
     default_fleet_slug = "tallink_silja"
 
