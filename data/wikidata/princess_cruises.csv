@@ -1,0 +1,21 @@
+fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
+Princess Cruises,Princess Cruises,Pacific Encounter,9192363,310361000,Bermuda,,,2002,,,289.51,108977,,,https://www.wikidata.org/wiki/Q488014
+Princess Cruises,Princess Cruises,Ambience,8521232,311001109,United Kingdom,1991,2007,1991,,,245.1,70285,,,https://www.wikidata.org/wiki/Q510710
+Princess Cruises,Princess Cruises,Grand Princess,9104005,310327000,Bermuda,,,1998,,,289,108806,,,https://www.wikidata.org/wiki/Q747465
+Princess Cruises,Princess Cruises,Diamond Princess,9228198,235103359,United Kingdom,,,2004,,,290.0,115906,,,https://www.wikidata.org/wiki/Q1208722
+Princess Cruises,Princess Cruises,Ruby Princess,9378462,310567000,Bermuda,,,2008,,,288.59,113561,,,https://www.wikidata.org/wiki/Q1626933
+Princess Cruises,Princess Cruises,Pacific,7018563,311245000,The Bahamas,,,1971,2013,,168.74,20636,,,https://www.wikidata.org/wiki/Q1814395
+Princess Cruises,Princess Cruises,Azamara Pursuit,9210220,310530000,Bermuda,2007,2011,2001,,,180.45,30277,,,https://www.wikidata.org/wiki/Q2710722
+Princess Cruises,Princess Cruises,Coral Princess,9229659,310376000,Bermuda,,,2002,,,294,91627,,,https://www.wikidata.org/wiki/Q2713889
+Princess Cruises,Princess Cruises,Emerald Princess,9333151,310531000,Bermuda,,,2007,,,289,113561,,,https://www.wikidata.org/wiki/Q2714441
+Princess Cruises,Princess Cruises,Royal Princess,9584712,310661000,Bermuda,,,2013,,,330.0,142714,,,https://www.wikidata.org/wiki/Q3014295
+Princess Cruises,Princess Cruises,IMO 9103996,9103996,,The Bahamas,1997,2017,1997,,,261,77441,,,https://www.wikidata.org/wiki/Q3019252
+Princess Cruises,Princess Cruises,Pacific Adventure,9192351,235113472,United Kingdom,,,2001,,,289,108806,,,https://www.wikidata.org/wiki/Q3110094
+Princess Cruises,Princess Cruises,Island Princess,9230402,310384000,Bermuda,,,2003,,,294,92822,,,https://www.wikidata.org/wiki/Q3155383
+Princess Cruises,Princess Cruises,MS Sirena,9187899,538006842,Marshall Islands,2002,2016,1999,,,179,30277,,,https://www.wikidata.org/wiki/Q3348666
+Princess Cruises,Princess Cruises,Azamara Onward,9187887,538012042,Bermuda,,,1999,,,181.0,30277,,,https://www.wikidata.org/wiki/Q3360193
+Princess Cruises,Princess Cruises,Regal Princess,9584724,310674000,Bermuda,,,2014,,,330.0,142714,,,https://www.wikidata.org/wiki/Q11713507
+Princess Cruises,Princess Cruises,Majestic Princess,9614141,232002990,United Kingdom,,,2017,,,330,144216,,,https://www.wikidata.org/wiki/Q21540478
+Princess Cruises,Princess Cruises,Sky Princess,9802396,310780000,Bermuda,,,2019,,,330.0,145000,,,https://www.wikidata.org/wiki/Q65064228
+Princess Cruises,Princess Cruises,Enchanted Princess,9807126,310791000,Bermuda,,,2020,,,329.92,145281,,,https://www.wikidata.org/wiki/Q85759250
+Princess Cruises,Princess Cruises,Discovery Princess,9837468,310812000,Bermuda,,,2022,,,,145000,,,https://www.wikidata.org/wiki/Q97179447

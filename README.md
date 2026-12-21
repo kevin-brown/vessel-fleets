@@ -30,7 +30,7 @@ uv run scrapy crawl wikidata -a qids=Q446750,Q18224 -a operator="Maersk"
 * The Wikidata Query Service (WDQS) is rate-limited. The spider is polite (`DOWNLOAD_DELAY`, `AUTOTHROTTLE`, low concurrency, descriptive `User-Agent`) and retries empty SPARQL responses a few times, but heavy/frequent runs may be throttled or return partial data.
 * Wikidata requires `-a qids=<QID,...>`; use `-a pattern` with the other spiders for name-only searches.
 
-**Per-operator spiders:** `wikidata_maersk`, `wikidata_msc`, `wikidata_msc_cruises` and `wikidata_royal_caribbean` subclass the generic spider with the operator preset (see `vessel_scraper/spiders/wikidata_operators.py`), so no `-a` arguments are needed:
+**Per-operator spiders:** `wikidata_maersk`, `wikidata_msc`, `wikidata_msc_cruises`, `wikidata_princess_cruises` and `wikidata_royal_caribbean` subclass the generic spider with the operator preset (see `vessel_scraper/spiders/wikidata_operators.py`), so no `-a` arguments are needed:
 
 ```bash
 uv run scrapy crawl wikidata_maersk
