@@ -1,9 +1,6 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
-Color Line,Color Line,SuperStar II,8317942,259278000,Norway,,,1985,,,134.02,11602,,,https://www.wikidata.org/wiki/Q200633
-Color Line,Color Line,MS Bahamas Celebration,7904891,,Germany,,,1981,,,205.25,35483,,,https://www.wikidata.org/wiki/Q427865
 Color Line,Color Line,Color Fantasy,9278234,257182000,Norway,,,2004,,,223.75,75027,,,https://www.wikidata.org/wiki/Q683673
 Color Line,Color Line,Color Magic,9349863,259222000,Norway,,,2007,,,223.75,75156,,,https://www.wikidata.org/wiki/Q688991
 Color Line,Color Line,Superspeed 1,9374519,259490000,Norway,,,2008,,,211.30,34231,,,https://www.wikidata.org/wiki/Q820913
 Color Line,Color Line,Superspeed 2,9378682,258092000,Norway,,,2008,,,211.30,34231,,,https://www.wikidata.org/wiki/Q1392025
 Color Line,Color Line,MS Color Hybrid,9824289,257465000,Norway,,,2019,,,160,30000,,,https://www.wikidata.org/wiki/Q59421357
-Color Line,Color Line,El Camino Español,9132002,257653000,Norway,,,1998,,,154.5,12433,,,https://www.wikidata.org/wiki/Q66086178
