@@ -54,3 +54,11 @@ class WikidataPrincessCruisesSpider(WikidataOperatorSpider):
     default_entity_qids = ("Q745700",)
     default_instance_of = ("Q39804",)  # cruise ship
     default_fleet_slug = "princess_cruises"
+
+
+class WikidataNorwegianCruiseLineSpider(WikidataOperatorSpider):
+    name = "wikidata_norwegian_cruise_line"
+    default_operator = "Norwegian Cruise Line"
+    default_entity_qids = ("Q130309",)
+    default_instance_of = ("Q39804",)  # cruise ship
+    default_fleet_slug = "norwegian_cruise_line"
