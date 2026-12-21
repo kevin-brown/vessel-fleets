@@ -13,7 +13,9 @@ from vessel_scraper.spiders.wikidata import WikidataOperatorSpider
 
 class WikidataMaerskSpider(WikidataOperatorSpider):
     name = "wikidata_maersk"
-    default_operator = "A.P. Moller-Maersk"
+    default_operator = "Maersk"  # display name; ships are matched by QID below
+    # Operator/owner entities: Q18224 (Maersk) and Q446750.
+    default_entity_qids = ("Q446750", "Q18224")
     default_fleet_slug = "maersk"
 
 
@@ -22,16 +24,19 @@ class WikidataMSCSpider(WikidataOperatorSpider):
 
     name = "wikidata_msc"
     default_operator = "Mediterranean Shipping Company"
+    default_entity_qids = ("Q869570",)
     default_fleet_slug = "msc"
 
 
 class WikidataMSCCruisesSpider(WikidataOperatorSpider):
     name = "wikidata_msc_cruises"
     default_operator = "MSC Cruises"
+    default_entity_qids = ("Q663626",)
     default_fleet_slug = "msc_cruises"
 
 
 class WikidataRoyalCaribbeanSpider(WikidataOperatorSpider):
     name = "wikidata_royal_caribbean"
-    default_operator = "Royal Caribbean Group"
+    default_operator = "Royal Caribbean Group"  # display name; ships matched by QID
+    default_entity_qids = ("Q929872",)
     default_fleet_slug = "royal_caribbean"

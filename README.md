@@ -23,6 +23,8 @@ uv run scrapy crawl wikidata -a operator="Maersk"
 uv run scrapy crawl wikidata -a operator="Mediterranean Shipping Company"
 ```
 
+Pass `-a qids=Q446750,Q18224` (with `-a operator=<display name>`) to match a set of operator/owner entities directly.
+
 **Caveats:**
 
 * Wikidata coverage is incomplete — not every vessel has a Wikidata item, and not every item has IMO/MMSI populated. Treat output as a starting point, not a complete manifest.
@@ -35,7 +37,7 @@ uv run scrapy crawl wikidata -a operator="Mediterranean Shipping Company"
 uv run scrapy crawl wikidata_maersk
 ```
 
-To add a fleet, add a subclass there with a unique `name` and `default_operator`; optionally set `default_pattern` (ship-name regex), `default_operator_qid` (skips the name search) and `default_fleet_slug` (CSV name).
+To add a fleet, add a subclass there with a unique `name` and `default_operator`; optionally set `default_pattern` (ship-name regex), `default_entity_qids` (a set of operator/owner QIDs; ships whose operator `P137` or owner `P127` is any of them are matched, and the name search is skipped) and `default_fleet_slug` (CSV name).
 
 ### Name pattern matching (all spiders except Wikidata)
 

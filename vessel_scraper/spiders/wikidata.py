@@ -11,9 +11,12 @@ WIKIDATA_API = "https://www.wikidata.org/w/api.php"
 WDQS_ENDPOINT = "https://query.wikidata.org/sparql"
 
 SPARQL_QUERY = """
-SELECT ?ship ?shipLabel ?imo ?mmsi ?opStart ?opEnd WHERE {
-  ?ship p:P137 ?opStmt .
-  ?opStmt ps:P137 wd:{operator_qid} .
+SELECT ?ship ?shipLabel ?entity ?imo ?mmsi ?opStart ?opEnd WHERE {
+  # Ships operated (P137) or owned (P127) by any of the given entities.
+  VALUES ?entity { {entity_values} }
+  VALUES (?stmtProp ?valueProp) { (p:P137 ps:P137) (p:P127 ps:P127) }
+  ?ship ?stmtProp ?opStmt .
+  ?opStmt ?valueProp ?entity .
   OPTIONAL { ?opStmt pq:P580 ?opStart. }
   OPTIONAL { ?opStmt pq:P582 ?opEnd. }
   # Exclude non-vessel items: ship classes (Q559026) and fleets (Q66049437).
@@ -59,13 +62,19 @@ class WikidataOperatorSpider(scrapy.Spider):
     output_subdir = "wikidata"  # CSVs are written to data/wikidata/
     default_operator = None   # name searched on Wikidata
     default_pattern = None    # optional regex filter on ship names
-    default_operator_qid = None  # if set, skip the name search entirely
+    # Operator/owner QIDs; if set, skip the name search. Ships are matched when
+    # any of these is their operator (P137) or owner (P127).
+    default_entity_qids = ()
     default_fleet_slug = None  # output CSV slug (defaults to the spider's operator)
 
-    def __init__(self, operator=None, operators=None, pattern=None, *args, **kwargs):
+    def __init__(self, operator=None, operators=None, pattern=None, qids=None, *args, **kwargs):
         super().__init__(*args, **kwargs)
         operator = operator or self.default_operator
         pattern = pattern or self.default_pattern
+        if qids:
+            self.entity_qids = [q.strip().upper() for q in qids.split(",") if q.strip()]
+        else:
+            self.entity_qids = list(self.default_entity_qids)
         if operators:
             self.operators = [o.strip() for o in operators.split(",") if o.strip()]
         elif operator:
@@ -113,10 +122,10 @@ class WikidataOperatorSpider(scrapy.Spider):
                 "with the vesselfinder, imwo, or seafarerindex spiders instead)"
             )
         operator = self.operators[0]
-        if self.default_operator_qid and operator == self.default_operator:
-            # Known QID: skip the search round-trip.
-            self.logger.info("Using configured QID %s for %r", self.default_operator_qid, operator)
-            for request in self._begin(self.default_operator_qid, operator, operator):
+        if self.entity_qids:
+            # Known QIDs: skip the search round-trip.
+            self.logger.info("Using configured QIDs %s for %r", self.entity_qids, operator)
+            for request in self._begin(self.entity_qids, operator, operator):
                 yield request
             return
         params = {
@@ -152,10 +161,11 @@ class WikidataOperatorSpider(scrapy.Spider):
             "Resolved operator %r -> %s (%s). %d additional candidates skipped.",
             operator, label, qid, len(results) - 1,
         )
-        yield from self._begin(qid, label, operator)
+        yield from self._begin([qid], label, operator)
 
-    def _begin(self, qid, label, operator):
-        self.operator_qid = qid
+    def _begin(self, qids, label, operator):
+        self.entity_qids = list(qids)
+        self.operator_qid = ",".join(qids)
         self.operator_label = label
         if not self.default_fleet_slug:
             self.fleet_slug = self._slug(operator)
@@ -167,7 +177,8 @@ class WikidataOperatorSpider(scrapy.Spider):
         yield from self._sparql_requests()
 
     def _sparql_requests(self, retries=0):
-        query = SPARQL_QUERY.replace("{operator_qid}", self.operator_qid)
+        values = " ".join(f"wd:{q}" for q in self.entity_qids)
+        query = SPARQL_QUERY.replace("{entity_values}", values)
         params = {"format": "json", "query": query}
         yield Request(
             url=f"{WDQS_ENDPOINT}?{urlencode(params)}",
