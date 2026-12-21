@@ -103,3 +103,11 @@ class WikidataCostaSpider(WikidataOperatorSpider):
     match_owners = False  # owner statements would pull in AIDA's ships
     default_instance_of = ("Q39804",)  # cruise ship
     default_fleet_slug = "costa"
+
+
+class WikidataPOCruisesSpider(WikidataOperatorSpider):
+    name = "wikidata_po_cruises"
+    default_operator = "P&O Cruises"
+    default_entity_qids = ("Q1759468",)
+    default_instance_of = ("Q39804",)  # cruise ship
+    default_fleet_slug = "po_cruises"
