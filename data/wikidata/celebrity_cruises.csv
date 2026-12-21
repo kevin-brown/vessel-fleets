@@ -1,6 +1,5 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
 Celebrity Cruises,Celebrity Cruises,Celebrity Solstice,9362530,249409000,Malta,,,2008,,,317.2,121878,,,https://www.wikidata.org/wiki/Q2371
-Celebrity Cruises,Celebrity Cruises,Marella Explorer 2,9072446,249054000,Malta,,,1995,,,246.50,72458,,,https://www.wikidata.org/wiki/Q655030
 Celebrity Cruises,Celebrity Cruises,Celebrity Constellation,9192399,249046000,Liberia,,,2002,,,294,91000,,,https://www.wikidata.org/wiki/Q1052806
 Celebrity Cruises,Celebrity Cruises,Celebrity Eclipse,9404314,249666000,Malta,,,2010,,,317.14,121878,,,https://www.wikidata.org/wiki/Q1052819
 Celebrity Cruises,Celebrity Cruises,Celebrity Equinox,9372456,249667000,Malta,,,2009,,,317.2,121878,,,https://www.wikidata.org/wiki/Q1052827
@@ -9,12 +8,9 @@ Celebrity Cruises,Celebrity Cruises,Celebrity Infinity,9189421,249048000,Malta,,
 Celebrity Cruises,Celebrity Cruises,Celebrity Summit,9192387,249047000,Liberia,,,2001,,,294.0,90940,,,https://www.wikidata.org/wiki/Q1052838
 Celebrity Cruises,Celebrity Cruises,Celebrity Silhouette,9451094,248939000,Malta,,,2011,,,315.00,122210,,,https://www.wikidata.org/wiki/Q1052839
 Celebrity Cruises,Celebrity Cruises,Celebrity Reflection,9506459,229074000,Malta,,,2012,,,319,125366,,,https://www.wikidata.org/wiki/Q5057758
-Celebrity Cruises,Celebrity Cruises,SS Galileo Galilei,5411254,,Panama,,,1963,,,213.65,,,,https://www.wikidata.org/wiki/Q7393731
-Celebrity Cruises,Celebrity Cruises,Mein Schiff 3,9641730,229090000,Malta,,,2014,,,293.20,99526,,,https://www.wikidata.org/wiki/Q16323072
-Celebrity Cruises,Celebrity Cruises,Mein Schiff 4,9678408,229678000,Malta,,,2015,,,293.2,99526,,,https://www.wikidata.org/wiki/Q16854668
-Celebrity Cruises,Celebrity Cruises,Mein Schiff 5,9753193,256235000,Malta,,,2016,,,295.261,98785,,,https://www.wikidata.org/wiki/Q20827495
 Celebrity Cruises,Celebrity Cruises,Celebrity Apex,9838383,215105000,,,,2020,,,306,,,,https://www.wikidata.org/wiki/Q28494959
 Celebrity Cruises,Celebrity Cruises,Celebrity Edge,9812705,248325000,Malta,,,2018,,,306,130818,,,https://www.wikidata.org/wiki/Q28494961
-Celebrity Cruises,Celebrity Cruises,IMO 9837925,9837925,,Ecuador,,,2019,,,101.5,5922,,,https://www.wikidata.org/wiki/Q65063485
+Celebrity Cruises,Celebrity Cruises,Celebrity Flora,9837925,735059945,Ecuador,,,2019,,,101.5,5922,,,https://www.wikidata.org/wiki/Q65063485
 Celebrity Cruises,Celebrity Cruises,Celebrity Beyond,9838395,215808000,,,,2018,,,326.5,141420,,,https://www.wikidata.org/wiki/Q97174237
 Celebrity Cruises,Celebrity Cruises,Celebrity Ascent,9838400,,Malta,,,2023,,,326.5,141420,,,https://www.wikidata.org/wiki/Q133837129
+Celebrity Cruises,Celebrity Cruises,Celebrity Xcel,9884136,249457000,Malta,,,2025,,,326.5,141420,,,https://www.wikidata.org/wiki/Q137168318
