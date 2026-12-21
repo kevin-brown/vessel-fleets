@@ -16,6 +16,8 @@ class WikidataMaerskSpider(WikidataOperatorSpider):
     default_operator = "Maersk"  # display name; ships are matched by QID below
     # Operator/owner entities: Q18224 (Maersk) and Q446750.
     default_entity_qids = ("Q446750", "Q18224")
+    # Cargo ship (Q105999) or container ship (Q17210); either class matches.
+    default_instance_of = ("Q105999", "Q17210")
     default_fleet_slug = "maersk"
 
 

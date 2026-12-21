@@ -1,0 +1,26 @@
+fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
+Maersk,Maersk,Emma Mærsk,9321483,220417000,Denmark,,,2006,,,397,170793,,,https://www.wikidata.org/wiki/Q477173
+Maersk,Maersk,Estelle Mærsk,9321495,220478000,Denmark,,,2006,,,397,170794,,,https://www.wikidata.org/wiki/Q1982699
+Maersk,Maersk,Svendborg Mærsk,9146467,219145000,Denmark,,,1998,,,261.20,92198,,,https://www.wikidata.org/wiki/Q2371487
+Maersk,Maersk,Elly Maersk,9321536,220499000,Denmark,,,2007,,,397,170794,,,https://www.wikidata.org/wiki/Q2386046
+Maersk,Maersk,Ebba Mærsk,9321524,220497000,Denmark,,,2007,,,397.71,170794,,,https://www.wikidata.org/wiki/Q4037895
+Maersk,Maersk,Clementine Maersk,9245770,220164000,Denmark,,,2002,,,347,91921,,,https://www.wikidata.org/wiki/Q5131501
+Maersk,Maersk,Edith Maersk,9321548,220501000,Denmark,,,2007,,,397.71,170794,,,https://www.wikidata.org/wiki/Q5338632
+Maersk,Maersk,Eugen Maersk,9321550,220503000,Denmark,,,2008,,,398,171542,,,https://www.wikidata.org/wiki/Q5406961
+Maersk,Maersk,Evelyn Mærsk,9321512,220496000,Denmark,,,2007,,,397.71,170794,,,https://www.wikidata.org/wiki/Q5416388
+Maersk,Maersk,Gudrun Mærsk,9302877,220379000,Denmark,,,2005,,,368,98648,,,https://www.wikidata.org/wiki/Q5614694
+Maersk,Maersk,Mærsk Mc-Kinney Møller,9619907,219018271,Denmark,,,2013,,,399.00,194849,,,https://www.wikidata.org/wiki/Q14493958
+Maersk,Maersk,MV Tygra,9164263,636017404,Denmark,,,1998,,,155.00,14120,,,https://www.wikidata.org/wiki/Q15296439
+Maersk,Maersk,Olga Mærsk,9251614,220198000,Denmark,,,2003,,,237,34202,,,https://www.wikidata.org/wiki/Q18356903
+Maersk,Maersk,MV Maersk Tigris,9694581,565196000,Singapore,,,2014,,,255.0,51872,,,https://www.wikidata.org/wiki/Q19844572
+Maersk,Maersk,Madrid Maersk,9778791,219836000,Denmark,,,2017,,,399,214286,,,https://www.wikidata.org/wiki/Q30179719
+Maersk,Maersk,Charlotte Maersk,9245744,220059000,Denmark,,,2002,,,347,92198,,,https://www.wikidata.org/wiki/Q52351881
+Maersk,Maersk,Maersk Kansas,9311701,,United States,,,2007,,,292.08,50686,,,https://www.wikidata.org/wiki/Q83637609
+Maersk,Maersk,Maersk Evora,9458080,,Denmark,,,2011,,,366.47,141716,,,https://www.wikidata.org/wiki/Q83644959
+Maersk,Maersk,IMO 9356165,9356165,,Singapore,,,2009,,,210.54,25888,,,https://www.wikidata.org/wiki/Q84256843
+Maersk,Maersk,IMO 9775763,9775763,219115000,Denmark,,,2018,,,200,34882,,,https://www.wikidata.org/wiki/Q104377618
+Maersk,Maersk,Maersk Chambal,9525376,,Hong Kong,,,2012,,,249,50869,,,https://www.wikidata.org/wiki/Q117025687
+Maersk,Maersk,Maersk Hangzhou,9784300,563042200,Singapore,,,2018,,,353,153774,,,https://www.wikidata.org/wiki/Q124098312
+Maersk,Maersk,IMO 9991214,9991214,,Panama,,,2024,,,,,,,https://www.wikidata.org/wiki/Q141259195
+Maersk,Maersk,IMO 9936408,9936408,,Singapore,,,2023,,,365.98,155545,,,https://www.wikidata.org/wiki/Q141806259
+Maersk,Maersk,IMO 9984601,9984601,,Denmark,,,2025,,,350.59,180849,,,https://www.wikidata.org/wiki/Q142346894
