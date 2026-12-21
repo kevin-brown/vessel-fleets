@@ -31,13 +31,13 @@ uv run scrapy crawl wikidata -a qids=Q446750,Q18224 -a operator="Maersk"
 * By default only ships currently operated by the given entities are returned (no past `P582` end date, not deprecated, no `P730` retirement or `P576` demolition date); pass `-a current_only=false` to include former ships.
 * Wikidata requires `-a qids=<QID,...>`; use `-a pattern` with the other spiders for name-only searches.
 
-**Per-operator spiders:** `wikidata_maersk`, `wikidata_msc`, `wikidata_msc_cruises`, `wikidata_aida`, `wikidata_celebrity_cruises`, `wikidata_cunard`, `wikidata_holland_america`, `wikidata_norwegian_cruise_line`, `wikidata_princess_cruises` and `wikidata_royal_caribbean` subclass the generic spider with the operator preset (see `vessel_scraper/spiders/wikidata_operators.py`), so no `-a` arguments are needed:
+**Per-operator spiders:** `wikidata_maersk`, `wikidata_msc`, `wikidata_msc_cruises`, `wikidata_aida`, `wikidata_celebrity_cruises`, `wikidata_costa`, `wikidata_cunard`, `wikidata_holland_america`, `wikidata_norwegian_cruise_line`, `wikidata_princess_cruises` and `wikidata_royal_caribbean` subclass the generic spider with the operator preset (see `vessel_scraper/spiders/wikidata_operators.py`), so no `-a` arguments are needed:
 
 ```bash
 uv run scrapy crawl wikidata_maersk
 ```
 
-To add a fleet, add a subclass there with a unique `name`, `default_operator` (display name) and `default_entity_qids` (the operator/owner QIDs to match: ships whose operator `P137` or owner `P127` is any of them); optionally set `default_instance_of` (class QIDs; keeps only ships that are an instance of one of them or a subclass, e.g. `Q39804` cruise ship, as used by `wikidata_royal_caribbean`), `default_pattern` (ship-name regex) and `default_fleet_slug` (CSV name).
+To add a fleet, add a subclass there with a unique `name`, `default_operator` (display name) and `default_entity_qids` (the operator/owner QIDs to match: ships whose operator `P137` or owner `P127` is any of them); optionally set `match_owners = False` (operator `P137` statements only, ignoring owner `P127`, as in `wikidata_costa`), `default_instance_of` (class QIDs; keeps only ships that are an instance of one of them or a subclass, e.g. `Q39804` cruise ship, as used by `wikidata_royal_caribbean`), `default_pattern` (ship-name regex) and `default_fleet_slug` (CSV name).
 
 ### Name pattern matching (all spiders except Wikidata)
 

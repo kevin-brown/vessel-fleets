@@ -14,7 +14,7 @@ SPARQL_QUERY = """
 SELECT ?ship ?shipLabel ?entity ?imo ?mmsi ?opStart ?opEnd WHERE {
   # Ships operated (P137) or owned (P127) by any of the given entities.
   VALUES ?entity { {entity_values} }
-  VALUES (?stmtProp ?valueProp) { (p:P137 ps:P137) (p:P127 ps:P127) }
+  VALUES (?stmtProp ?valueProp) { {property_pairs} }
   ?ship ?stmtProp ?opStmt .
   ?opStmt ?valueProp ?entity .
   {instance_filter}
@@ -80,6 +80,9 @@ class WikidataOperatorSpider(scrapy.Spider):
     # If set, keep only ships whose instance of (P31) is one of these classes or
     # a subclass of one (P279*), e.g. ("Q39804",) for cruise ships.
     default_instance_of = ()
+    # Also match owner (P127) statements, not just operator (P137). Set False for
+    # entities whose subsidiaries' ships would otherwise appear as owned.
+    match_owners = True
     # Only return ships currently operated/owned by the entities: drops ended
     # statements (P582 end time in the past or unknown), deprecated statements,
     # and ships with a service-retirement (P730) or demolition (P576) date.
@@ -132,9 +135,11 @@ class WikidataOperatorSpider(scrapy.Spider):
             )
         else:
             instance_filter = ""
+        pairs = "(p:P137 ps:P137)" + (" (p:P127 ps:P127)" if self.match_owners else "")
         current_filter = CURRENT_FILTER if self.current_only else ""
         query = (
             SPARQL_QUERY.replace("{entity_values}", values)
+            .replace("{property_pairs}", pairs)
             .replace("{instance_filter}", instance_filter)
             .replace("{current_filter}", current_filter)
         )
