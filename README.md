@@ -12,7 +12,7 @@ uv sync
 
 ## Spiders
 
-Two spiders are available. Both take `-a operator=<name>` (one operator per crawl) and write `data/<slug>.csv`.
+Two spiders are available. Both take `-a operator=<name>` (one operator per crawl) and write `data/<slug>.csv` (wikidata spiders write to `data/wikidata/<slug>.csv`).
 
 ### 1. `wikidata` — operator → ships via Wikidata (recommended starting point)
 
@@ -107,7 +107,7 @@ uv run scrapy crawl seafarerindex -a operator="MSC"
 
 ## Output
 
-`data/<operator-slug>.csv` with one row per vessel:
+`data/<operator-slug>.csv` (`data/wikidata/<operator-slug>.csv` for the wikidata spiders) with one row per vessel:
 
 | Field | Meaning |
 |---|---|

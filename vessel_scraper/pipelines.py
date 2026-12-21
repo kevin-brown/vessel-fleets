@@ -5,7 +5,7 @@ from scrapy.exceptions import DropItem
 
 
 class FleetCsvPipeline:
-    """Write each operator's vessels to data/<slug>.csv, deduplicating on IMO."""
+    """Write each operator's vessels to data/[<subdir>/]<slug>.csv, deduplicating on IMO."""
 
     FIELDS = (
         "fleet",
@@ -27,9 +27,11 @@ class FleetCsvPipeline:
     )
 
     def open_spider(self, spider):
-        os.makedirs("data", exist_ok=True)
+        # Spiders may set output_subdir to write under data/<subdir>/.
+        out_dir = os.path.join("data", getattr(spider, "output_subdir", None) or "")
+        os.makedirs(out_dir, exist_ok=True)
         slug = getattr(spider, "fleet_slug", None) or spider.name
-        self.path = os.path.join("data", f"{slug}.csv")
+        self.path = os.path.join(out_dir, f"{slug}.csv")
         self.file = open(  # noqa: SIM115  # kept open for the spider lifetime; closed in close_spider()
             self.path, "w", newline="", encoding="utf-8"
         )

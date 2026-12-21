@@ -56,6 +56,7 @@ class WikidataOperatorSpider(scrapy.Spider):
     name = "wikidata"
 
     # Overridable defaults for subclasses; -a arguments still take precedence.
+    output_subdir = "wikidata"  # CSVs are written to data/wikidata/
     default_operator = None   # name searched on Wikidata
     default_pattern = None    # optional regex filter on ship names
     default_operator_qid = None  # if set, skip the name search entirely
