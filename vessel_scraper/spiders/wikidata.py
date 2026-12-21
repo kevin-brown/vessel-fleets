@@ -11,8 +11,11 @@ WIKIDATA_API = "https://www.wikidata.org/w/api.php"
 WDQS_ENDPOINT = "https://query.wikidata.org/sparql"
 
 SPARQL_QUERY = """
-SELECT ?ship ?shipLabel ?imo ?mmsi WHERE {
-  ?ship wdt:P137 wd:{operator_qid} .
+SELECT ?ship ?shipLabel ?imo ?mmsi ?opStart ?opEnd WHERE {
+  ?ship p:P137 ?opStmt .
+  ?opStmt ps:P137 wd:{operator_qid} .
+  OPTIONAL { ?opStmt pq:P580 ?opStart. }
+  OPTIONAL { ?opStmt pq:P582 ?opEnd. }
   # Exclude non-vessel items: ship classes (Q559026) and fleets (Q66049437).
   FILTER NOT EXISTS {
     VALUES ?excluded { wd:Q559026 wd:Q66049437 }
@@ -134,6 +137,7 @@ class WikidataOperatorSpider(scrapy.Spider):
         self.fleet_slug = self._slug(operator)
 
         self._partial_items = {}
+        self._op_periods = {}
         self._flag_labels = {}
         self._ship_order = []
         yield from self._sparql_requests()
@@ -177,14 +181,28 @@ class WikidataOperatorSpider(scrapy.Spider):
             # Name pattern filter (if pattern given).
             if self.pattern_re and not self.pattern_re.search(ship_name or ""):
                 continue
-            partial = {
-                "ship_qid": ship_qid,
-                "ship_name": ship_name,
-                "imo": b.get("imo", {}).get("value"),
-                "mmsi": b.get("mmsi", {}).get("value"),
-            }
-            self._partial_items[ship_qid] = partial
-            self._ship_order.append(ship_qid)
+            start = b.get("opStart", {}).get("value", "")[:4] or None
+            end = b.get("opEnd", {}).get("value", "")[:4] or None
+            if ship_qid not in self._partial_items:
+                self._partial_items[ship_qid] = {
+                    "ship_qid": ship_qid,
+                    "ship_name": ship_name,
+                    "imo": b.get("imo", {}).get("value"),
+                    "mmsi": b.get("mmsi", {}).get("value"),
+                }
+                self._ship_order.append(ship_qid)
+            # A ship can have several operator statements for the same operator
+            # (separate periods); collect them and merge below.
+            self._op_periods.setdefault(ship_qid, []).append((start, end))
+
+        for ship_qid, periods in self._op_periods.items():
+            starts = [s for s, _ in periods if s]
+            ends = [e for _, e in periods]
+            self._partial_items[ship_qid]["operator_start"] = min(starts) if starts else None
+            # An open-ended period means the operator is still (or unknown) current.
+            self._partial_items[ship_qid]["operator_end"] = (
+                max(ends) if all(ends) else None
+            )
 
         # Enrich in batches via wbgetentities (fewer requests, better rate-limit
         # behavior than one request per ship).

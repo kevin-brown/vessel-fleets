@@ -13,6 +13,8 @@ class VesselItem(scrapy.Item):
     mmsi = scrapy.Field()
     flag_qid = scrapy.Field()
     flag = scrapy.Field()
+    operator_start = scrapy.Field()
+    operator_end = scrapy.Field()
     year_built = scrapy.Field()
     year_demolished = scrapy.Field()
     year_out_of_service = scrapy.Field()

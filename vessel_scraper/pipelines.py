@@ -10,13 +10,12 @@ class FleetCsvPipeline:
     FIELDS = (
         "fleet",
         "operator",
-        "operator_qid",
         "ship_name",
-        "ship_qid",
         "imo",
         "mmsi",
-        "flag_qid",
         "flag",
+        "operator_start",
+        "operator_end",
         "year_built",
         "year_demolished",
         "year_out_of_service",
@@ -24,7 +23,6 @@ class FleetCsvPipeline:
         "gross_tonnage",
         "deadweight",
         "vessel_type",
-        "instance_of_qid",
         "source_url",
     )
 

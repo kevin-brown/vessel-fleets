@@ -119,13 +119,11 @@ uv run scrapy crawl seafarerindex -a operator="MSC"
 | Field | Meaning |
 |---|---|
 | `fleet` / `operator` | operator name the vessel was listed under |
-| `operator_qid` | Wikidata QID for the operator (wikidata spider only) |
 | `ship_name` | vessel name |
-| `ship_qid` | Wikidata QID for the vessel (wikidata spider only) |
 | `imo` | IMO ship number |
 | `mmsi` | MMSI |
-| `flag_qid` | country of registry as a Wikidata QID (wikidata spider only) |
 | `flag` | flag name (English name from Wikidata for the wikidata spider; name/ISO3 for vesselfinder / seafarerindex) |
+| `operator_start` / `operator_end` | year the operator started / stopped operating the vessel, from the `P580` / `P582` qualifiers on its Wikidata operator statement (wikidata spider only; blank if none; `operator_end` blank if any listed period is ongoing) |
 | `year_built` | year built / year of build (all spiders); wikidata spider uses inception (`P571`), falling back to service entry (`P729`) |
 | `year_out_of_service` | year taken out of service, from Wikidata `P730` service retirement (wikidata spider only; blank if none) |
 | `year_demolished` | year demolished / dissolved, from Wikidata `P576` (wikidata spider only; blank if none) |
@@ -133,7 +131,6 @@ uv run scrapy crawl seafarerindex -a operator="MSC"
 | `gross_tonnage` | gross tonnage (all spiders) |
 | `deadweight` | deadweight (t) (vesselfinder / imwo / seafarerindex spiders) |
 | `vessel_type` | ship type (vesselfinder / imwo / seafarerindex spiders) |
-| `instance_of_qid` | instance of as a Wikidata QID (wikidata spider only) |
 | `source_url` | source page URL |
 
 Rows are deduplicated within a fleet on IMO. Re-running a fleet overwrites its CSV.
