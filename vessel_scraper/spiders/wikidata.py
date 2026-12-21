@@ -137,7 +137,10 @@ class WikidataOperatorSpider(scrapy.Spider):
             callback=self.parse_sparql,
             cb_kwargs={"sparql_retries": retries},
             dont_filter=retries > 0,
-            headers={"Accept": "application/sparql-results+json"},
+            headers={
+                "Accept": "application/sparql-results+json",
+                "User-Agent": self.settings.get("USER_AGENT"),
+            },
         )
 
     def parse_sparql(self, response, sparql_retries=0):
