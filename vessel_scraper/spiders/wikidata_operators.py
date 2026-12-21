@@ -134,6 +134,7 @@ class WikidataStenaLineSpider(WikidataOperatorSpider):
     default_entity_qids = ("Q833903",)
     require_imo = True  # ferries are typed inconsistently; use the IMO number
     default_fleet_slug = "stena_line"
+    match_owners = False  # operator statements only (owner statements are stale)
 
 
 class WikidataDFDSSpider(WikidataOperatorSpider):
