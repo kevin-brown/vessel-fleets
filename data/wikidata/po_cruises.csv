@@ -1,6 +1,6 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
 P&O Cruises,P&O Cruises,Arcadia,9226906,310459000,Bermuda,,,2005,,,285.11,84342,,,https://www.wikidata.org/wiki/Q631464
-P&O Cruises,P&O Cruises,MV Queen of the Oceans,9169550,310473000,Bermuda,,,2000,,,261,77499,,,https://www.wikidata.org/wiki/Q762432
+P&O Cruises,P&O Cruises,Ventura,9333175,310562000,Bermuda,,,2008,,,288,116017,,,https://www.wikidata.org/wiki/Q636666
 P&O Cruises,P&O Cruises,Aurora,9169524,310556000,Bermuda,,,2000,,,270.00,76152,,,https://www.wikidata.org/wiki/Q777179
 P&O Cruises,P&O Cruises,MS Azura,9424883,310610000,Bermuda,,,2010,,,289.61,115055,,,https://www.wikidata.org/wiki/Q2596850
 P&O Cruises,P&O Cruises,MV Britannia,9614036,235106595,United Kingdom,,,2015,,,330,143730,,,https://www.wikidata.org/wiki/Q16223165
