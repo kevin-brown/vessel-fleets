@@ -39,4 +39,5 @@ class WikidataRoyalCaribbeanSpider(WikidataOperatorSpider):
     name = "wikidata_royal_caribbean"
     default_operator = "Royal Caribbean Group"  # display name; ships matched by QID
     default_entity_qids = ("Q929872",)
+    default_instance_of = ("Q39804",)  # cruise ship
     default_fleet_slug = "royal_caribbean"

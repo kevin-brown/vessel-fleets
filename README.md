@@ -36,7 +36,7 @@ uv run scrapy crawl wikidata -a qids=Q446750,Q18224 -a operator="Maersk"
 uv run scrapy crawl wikidata_maersk
 ```
 
-To add a fleet, add a subclass there with a unique `name`, `default_operator` (display name) and `default_entity_qids` (the operator/owner QIDs to match: ships whose operator `P137` or owner `P127` is any of them); optionally set `default_pattern` (ship-name regex) and `default_fleet_slug` (CSV name).
+To add a fleet, add a subclass there with a unique `name`, `default_operator` (display name) and `default_entity_qids` (the operator/owner QIDs to match: ships whose operator `P137` or owner `P127` is any of them); optionally set `default_instance_of` (class QIDs; keeps only ships that are an instance of one of them or a subclass, e.g. `Q39804` cruise ship, as used by `wikidata_royal_caribbean`), `default_pattern` (ship-name regex) and `default_fleet_slug` (CSV name).
 
 ### Name pattern matching (all spiders except Wikidata)
 

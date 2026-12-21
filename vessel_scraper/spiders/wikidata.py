@@ -17,6 +17,7 @@ SELECT ?ship ?shipLabel ?entity ?imo ?mmsi ?opStart ?opEnd WHERE {
   VALUES (?stmtProp ?valueProp) { (p:P137 ps:P137) (p:P127 ps:P127) }
   ?ship ?stmtProp ?opStmt .
   ?opStmt ?valueProp ?entity .
+  {instance_filter}
   OPTIONAL { ?opStmt pq:P580 ?opStart. }
   OPTIONAL { ?opStmt pq:P582 ?opEnd. }
   # Exclude non-vessel items: ship classes (Q559026) and fleets (Q66049437).
@@ -65,9 +66,13 @@ class WikidataOperatorSpider(scrapy.Spider):
     default_pattern = None    # optional regex filter on ship names
     default_entity_qids = ()  # operator/owner QIDs to match
     default_fleet_slug = None  # output CSV slug (defaults to the display name)
+    # If set, keep only ships whose instance of (P31) is one of these classes or
+    # a subclass of one (P279*), e.g. ("Q39804",) for cruise ships.
+    default_instance_of = ()
 
     def __init__(self, operator=None, pattern=None, qids=None, *args, **kwargs):
         super().__init__(*args, **kwargs)
+        self.instance_of = list(self.default_instance_of)
         if qids:
             self.entity_qids = [q.strip().upper() for q in qids.split(",") if q.strip()]
         else:
@@ -101,7 +106,17 @@ class WikidataOperatorSpider(scrapy.Spider):
 
     def _sparql_requests(self, retries=0):
         values = " ".join(f"wd:{q}" for q in self.entity_qids)
-        query = SPARQL_QUERY.replace("{entity_values}", values)
+        if self.instance_of:
+            classes = " ".join(f"wd:{q}" for q in self.instance_of)
+            instance_filter = (
+                f"VALUES ?shipClass {{ {classes} }}\n"
+                "  ?ship wdt:P31/wdt:P279* ?shipClass ."
+            )
+        else:
+            instance_filter = ""
+        query = SPARQL_QUERY.replace("{entity_values}", values).replace(
+            "{instance_filter}", instance_filter
+        )
         params = {"format": "json", "query": query}
         yield Request(
             url=f"{WDQS_ENDPOINT}?{urlencode(params)}",
