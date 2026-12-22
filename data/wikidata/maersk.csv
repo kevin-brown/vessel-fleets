@@ -1,17 +1,209 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
-Maersk,Maersk,Emma Mærsk,9321483,220417000,Denmark,,,2006,,,397,170793,,,https://www.wikidata.org/wiki/Q477173
-Maersk,Maersk,Svendborg Mærsk,9146467,219145000,Denmark,,,1998,,,261.20,92198,,,https://www.wikidata.org/wiki/Q2371487
-Maersk,Maersk,Clementine Maersk,9245770,220164000,Denmark,,,2002,,,347,91921,,,https://www.wikidata.org/wiki/Q5131501
-Maersk,Maersk,Edith Maersk,9321548,220501000,Denmark,,,2007,,,397.71,170794,,,https://www.wikidata.org/wiki/Q5338632
-Maersk,Maersk,Gudrun Mærsk,9302877,220379000,Denmark,,,2005,,,368,98648,,,https://www.wikidata.org/wiki/Q5614694
-Maersk,Maersk,MV Maersk Tigris,9694581,565196000,Singapore,,,2014,,,255.0,51872,,,https://www.wikidata.org/wiki/Q19844572
+Maersk,Maersk,Maersk Emden,9456769,,Marshall Islands,,,2010,,,366.47,141716,,,https://www.wikidata.org/wiki/Q83631086
+Maersk,Maersk,Maersk Brownsville,9313955,,Denmark,,,2007,,,294.1,48788,,,https://www.wikidata.org/wiki/Q83631098
+Maersk,Maersk,San Marco Mærsk,9622215,219101000,Denmark,,,2013,,,333.20,118938,,,https://www.wikidata.org/wiki/Q83631453
+Maersk,Maersk,Maersk Lins,9527025,,Hong Kong,,,2012,,,299.9,89505,,,https://www.wikidata.org/wiki/Q83631542
+Maersk,Maersk,Maersk Londrina,9527037,,Hong Kong,,,2012,,,299.9,90107,,,https://www.wikidata.org/wiki/Q83631554
+Maersk,Maersk,Mayview Maersk,9619995,,Denmark,,,2014,,,399.90,194849,,,https://www.wikidata.org/wiki/Q83631608
+Maersk,Maersk,Mogens Maersk,9632090,,Denmark,,,2014,,,399.00,183500,,,https://www.wikidata.org/wiki/Q83631801
+Maersk,Maersk,Maribo Maersk,9619969,,,,,2014,,,399.20,194849,,,https://www.wikidata.org/wiki/Q83631827
+Maersk,Maersk,Arnold Maersk,9260433,220206000,Denmark,,,2003,,,352,93496,,,https://www.wikidata.org/wiki/Q52353098
+Maersk,Maersk,Maersk Monte Rosa,9283215,,Singapore,,,2005,,,272,69132,,,https://www.wikidata.org/wiki/Q52354174
+Maersk,Maersk,Maersk Monte Alto,9283227,,Brazil,,,2005,,,272,69132,,,https://www.wikidata.org/wiki/Q52354181
+Maersk,Maersk,Maersk Nokwanda,9294393,477552200,Hong Kong,,,2005,,,265.84,50624,,,https://www.wikidata.org/wiki/Q52354764
 Maersk,Maersk,Frisia Rotterdam,9299032,236111804,Gibraltar,,,2004,,,208,25406,,,https://www.wikidata.org/wiki/Q52355003
-Maersk,Maersk,Maersk Kansas,9311701,,United States,,,2007,,,292.08,50686,,,https://www.wikidata.org/wiki/Q83637609
-Maersk,Maersk,Maersk Evora,9458080,,Denmark,,,2011,,,366.47,141716,,,https://www.wikidata.org/wiki/Q83644959
-Maersk,Maersk,IMO 9356165,9356165,,Singapore,,,2009,,,210.54,25888,,,https://www.wikidata.org/wiki/Q84256843
-Maersk,Maersk,IMO 9775763,9775763,219115000,Denmark,,,2018,,,200,34882,,,https://www.wikidata.org/wiki/Q104377618
+Maersk,Maersk,Gunvor Maersk,9302891,220413000,Denmark,2005,,2005,,,366.93,98648,,,https://www.wikidata.org/wiki/Q52375094
+Maersk,Maersk,Maersk Senang,9315240,565482000,Singapore,,,2007,,,319,79702,,,https://www.wikidata.org/wiki/Q52375495
+Maersk,Maersk,Maersk Makutu,9318319,,Singapore,,,2007,,,292,50686,,,https://www.wikidata.org/wiki/Q52375555
+Maersk,Maersk,Maersk Tukang,9334686,565825000,Singapore,,,2008,,,332,94193,,,https://www.wikidata.org/wiki/Q52375904
+Maersk,Maersk,Maersk Salalah,9352016,219229000,Denmark,,,2008,,,334,92293,,,https://www.wikidata.org/wiki/Q52377268
+Maersk,Maersk,Maersk Benguela,9355367,477552400,Hong Kong,,,2009,,,223,35835,,,https://www.wikidata.org/wiki/Q52377356
+Maersk,Maersk,Gerner Maersk,9359002,220593000,Denmark,2008,,2008,,,366.89,99002,,,https://www.wikidata.org/wiki/Q52377505
+Maersk,Maersk,Santa Rita Mærsk,9425382,218670000,Denmark,,,2011,,,300,85676,,,https://www.wikidata.org/wiki/Q52378897
+Maersk,Maersk,Santa Teresa Mærsk,9430375,636092317,Liberia,,,2011,,,300,85676,,,https://www.wikidata.org/wiki/Q52378975
+Maersk,Maersk,Santa Isabel Mærsk,9444728,211580000,Germany,,,2010,,,299,85676,,,https://www.wikidata.org/wiki/Q52379178
+Maersk,Maersk,Santa Cruz Mærsk,9444742,253011000,Luxembourg,,,2011,,,299,85676,,,https://www.wikidata.org/wiki/Q52379184
+Maersk,Maersk,Maersk Edmonton,9458030,538004171,Marshall Islands,,,2011,,,366,141716,,,https://www.wikidata.org/wiki/Q52379295
+Maersk,Maersk,Maersk Elba,9458078,538003576,Marshall Islands,,,2011,,,366,141716,,,https://www.wikidata.org/wiki/Q52379305
+Maersk,Maersk,Mary Maersk,9619921,219018692,Denmark,,,2013,,,399,35835,,,https://www.wikidata.org/wiki/Q52380428
+Maersk,Maersk,Marie Maersk,9619933,219018765,Denmark,,,2013,,,399,35835,,,https://www.wikidata.org/wiki/Q52380434
+Maersk,Maersk,San Antonio Mærsk,9622241,636092547,Liberia,,,2014,,,333,118938,,,https://www.wikidata.org/wiki/Q52380438
+Maersk,Maersk,Merete Maersk,9632064,219581000,Denmark,,,2014,,,399.90,183500,,,https://www.wikidata.org/wiki/Q52380539
+Maersk,Maersk,Maren Maersk,9632129,219620000,Denmark,,,2014,,,399,182000,,,https://www.wikidata.org/wiki/Q52380543
+Maersk,Maersk,Marchen Maersk,9632143,219630000,Denmark,,,2015,,,399.20,182000,,,https://www.wikidata.org/wiki/Q52380544
+Maersk,Maersk,Mathilde Maersk,9632179,219646000,Denmark,,,2015,,,399,182000,,,https://www.wikidata.org/wiki/Q52380548
+Maersk,Maersk,Maersk Monte Olivia,9283198,,Singapore,,,2004,,,272.02,69132,,,https://www.wikidata.org/wiki/Q60760631
+Maersk,Maersk,Carsten Maersk,9219795,,Denmark,,,2000,,,346.98,92198,,,https://www.wikidata.org/wiki/Q83487518
+Maersk,Maersk,Gunhilde Maersk,9359026,,Denmark,2008,,2008,,,366.89,98268,,,https://www.wikidata.org/wiki/Q83489220
+Maersk,Maersk,Cornelia Maersk,9245756,,Denmark,,,2002,,,346.98,91921,,,https://www.wikidata.org/wiki/Q83489244
+Maersk,Maersk,Moscow Mærsk,9778818,,,,,2017,,,399,214286,,,https://www.wikidata.org/wiki/Q83492908
+Maersk,Maersk,Munich Mærsk,9778806,,Denmark,,,2017,,,399.00,196000,,,https://www.wikidata.org/wiki/Q83492923
+Maersk,Maersk,Marseille Maersk,9778844,,Denmark,,,2018,,,399.00,196000,,,https://www.wikidata.org/wiki/Q83492997
+Maersk,Maersk,Manchester Maersk,9780445,,Denmark,,,2018,,,399.00,196000,,,https://www.wikidata.org/wiki/Q83493014
+Maersk,Maersk,Mumbai Maersk,9780471,,Denmark,2018,,2018,,,399.00,212400,,,https://www.wikidata.org/wiki/Q83493118
+Maersk,Maersk,Milan Maersk,9778820,,Denmark,,,2017,,,399.00,214286,,,https://www.wikidata.org/wiki/Q83493513
+Maersk,Maersk,Munkebo Mærsk,9632117,,Denmark,,,2014,,,399.2,194849,,,https://www.wikidata.org/wiki/Q83493516
+Maersk,Maersk,Mette Maersk,9632155,,Denmark,,,2015,,,399.20,183400,,,https://www.wikidata.org/wiki/Q83493519
+Maersk,Maersk,Maersk Monte Linzor,9283186,,Singapore,,,2004,,,272.08,69132,,,https://www.wikidata.org/wiki/Q83570190
+Maersk,Maersk,Maersk Monte Pascoal,9283203,,Singapore,,,2005,,,272.02,69132,,,https://www.wikidata.org/wiki/Q83572208
+Maersk,Maersk,Maersk Newcastle,9215878,,Singapore,,,2001,,,210.00,26626,,,https://www.wikidata.org/wiki/Q83589846
+Maersk,Maersk,Anna Maersk,9260421,,Denmark,,,2003,,,352.60,93496,,,https://www.wikidata.org/wiki/Q83601270
+Maersk,Maersk,Arthur Maersk,9260445,,Denmark,,,2003,,,352.60,93496,,,https://www.wikidata.org/wiki/Q83601336
+Maersk,Maersk,Georg Maersk,9320257,,Denmark,,,2006,,,366.93,97933,,,https://www.wikidata.org/wiki/Q83603227
+Maersk,Maersk,Grete Maersk,9302889,,,,,2005,,,366.93,97933,,,https://www.wikidata.org/wiki/Q83603356
+Maersk,Maersk,Laust Maersk,9190743,,Denmark,2001,,2001,,,266.30,50688,,,https://www.wikidata.org/wiki/Q83604642
+Maersk,Maersk,Maersk Nomazwe,9294381,,Hong Kong,,,2004,,,265.84,50657,,,https://www.wikidata.org/wiki/Q83608052
+Maersk,Maersk,Santa Clara Mærsk,9444716,,Germany,,,2010,,,299.95,85676,,,https://www.wikidata.org/wiki/Q83627449
+Maersk,Maersk,Maersk Batam,9355331,,Singapore,,,2008,,,223.5,35835,,,https://www.wikidata.org/wiki/Q83628227
+Maersk,Maersk,Maersk Leticia,9526916,,Hong Kong,,,2011,,,299.9,89097,,,https://www.wikidata.org/wiki/Q83631058
+Maersk,Maersk,Maersk Conakry,9525285,,Singapore,,,2011,,,249.12,50869,,,https://www.wikidata.org/wiki/Q83631085
+Maersk,Maersk,Maersk Utah,9305300,563757000,Singapore,,,2006,,,292.0,50686,,,https://www.wikidata.org/wiki/Q105321529
+Maersk,Maersk,Maersk Sembawang,9315226,565448000,Singapore,,,2007,,,318.4,79702,,,https://www.wikidata.org/wiki/Q105333877
+Maersk,Maersk,Gjertrud Maersk,9320233,220414000,Denmark,,,2005,,,366.9,98648,,,https://www.wikidata.org/wiki/Q105764408
+Maersk,Maersk,Maersk Izmir,9348168,566780000,Singapore,,,2008,,,232.3,35491,,,https://www.wikidata.org/wiki/Q105765386
+Maersk,Maersk,Maersk Memphis,9348651,563073700,Singapore,,,2007,,,299.4,74642,,,https://www.wikidata.org/wiki/Q105765409
+Maersk,Maersk,Maersk Narmada,9356098,477552700,Hong Kong,,,2008,,,210.5,25904,,,https://www.wikidata.org/wiki/Q105765736
+Maersk,Maersk,Maersk Nakuru,9356103,477552900,Hong Kong,,,2008,,,210.4,25904,,,https://www.wikidata.org/wiki/Q105765737
+Maersk,Maersk,Maersk Nuba,9356115,477552100,Hong Kong,,,2008,,,210.5,25904,,,https://www.wikidata.org/wiki/Q105765739
+Maersk,Maersk,Gustav Maersk,9359038,220596000,Denmark,2008,,2008,,,366.8,99002,,,https://www.wikidata.org/wiki/Q105765801
+Maersk,Maersk,Guthorm Maersk,9359040,477922100,Denmark,2009,,2009,,,366.8,99002,,,https://www.wikidata.org/wiki/Q105765803
+Maersk,Maersk,Maersk Batur,9402029,564398000,Singapore,,,2009,,,223.3,35835,,,https://www.wikidata.org/wiki/Q105767089
+Maersk,Maersk,Maersk Herrera,9784324,,Singapore,2018,,2018,,,,153744,,,https://www.wikidata.org/wiki/Q106680384
+Maersk,Maersk,Maersk Cap Carmel,9273923,,Singapore,,,2003,,,,,,,https://www.wikidata.org/wiki/Q115949071
+Maersk,Maersk,Maersk Bintan,9355288,,Hong Kong,,,2008,,,223.5,,,,https://www.wikidata.org/wiki/Q116951711
+Maersk,Maersk,Maersk Karachi,9162215,477728400,Hong Kong,,,1998,,,299,80942,,,https://www.wikidata.org/wiki/Q117019757
+Maersk,Maersk,Lexa Maersk,9190767,477665200,Hong Kong,2001,,2001,,,265,50688,,,https://www.wikidata.org/wiki/Q117021332
+Maersk,Maersk,Nora Maersk,9192478,477642600,Hong Kong,2000,,2000,,,198,27733,,,https://www.wikidata.org/wiki/Q117021349
+Maersk,Maersk,Caroline Maersk,9214903,563084600,Singapore,,,2000,,,346,92198,,,https://www.wikidata.org/wiki/Q117022852
+Maersk,Maersk,Johannes Maersk,9215189,219982000,Denmark,2001,,2001,,,216,30166,,,https://www.wikidata.org/wiki/Q117022861
+Maersk,Maersk,Chastine Maersk,9219800,563084400,Singapore,,,2001,,,346,92198,,,https://www.wikidata.org/wiki/Q117022935
+Maersk,Maersk,Adrian Maersk,9260457,220245000,Denmark,,,2004,,,352,93496,,,https://www.wikidata.org/wiki/Q117024061
+Maersk,Maersk,Maersk Jalan,9294161,563538000,Singapore,,,2005,,,222,28592,,,https://www.wikidata.org/wiki/Q117024633
+Maersk,Maersk,Maersk Calabar,9525302,564360000,Singapore,,,2011,,,249,50869,,,https://www.wikidata.org/wiki/Q117025682
+Maersk,Maersk,Maersk Congo,9525340,566145000,Singapore,,,2011,,,249,50869,,,https://www.wikidata.org/wiki/Q117025684
+Maersk,Maersk,Maersk Chilka,9525364,477083700,Hong Kong,,,2012,,,249,50869,,,https://www.wikidata.org/wiki/Q117025686
 Maersk,Maersk,Maersk Chambal,9525376,,Hong Kong,,,2012,,,249,50869,,,https://www.wikidata.org/wiki/Q117025687
+Maersk,Maersk,Maersk Colombo,9525390,566492000,Singapore,,,2012,,,249,50869,,,https://www.wikidata.org/wiki/Q117025689
+Maersk,Maersk,Maersk Copenhagen,9525405,566493000,Singapore,,,2012,,,249,50869,,,https://www.wikidata.org/wiki/Q117025690
+Maersk,Maersk,Maersk Cubango,9525481,477174700,Hong Kong,,,2012,,,249,50714,,,https://www.wikidata.org/wiki/Q117025693
+Maersk,Maersk,Maersk Laguna,9526942,566338000,Singapore,,,2012,,,299,89097,,,https://www.wikidata.org/wiki/Q117025714
+Maersk,Maersk,Maersk Lota,9526954,566383000,Singapore,,,2012,,,299,89505,,,https://www.wikidata.org/wiki/Q117025715
+Maersk,Maersk,Maersk Leon,9526966,566405000,Singapore,,,2012,,,299,90107,,,https://www.wikidata.org/wiki/Q117025716
+Maersk,Maersk,Maersk Labrea,9527063,477017600,Hong Kong,,,2013,,,299,89505,,,https://www.wikidata.org/wiki/Q117025717
+Maersk,Maersk,Maersk Cunene,9561485,566158000,Singapore,,,2011,,,249,50869,,,https://www.wikidata.org/wiki/Q117026299
+Maersk,Maersk,Margrethe Maersk,9632131,219629000,Denmark,,,2015,,,399,194849,,,https://www.wikidata.org/wiki/Q117028063
+Maersk,Maersk,Columbine Maersk,9245768,220129000,Denmark,,,2002,,,346,91921,,,https://www.wikidata.org/wiki/Q117046326
+Maersk,Maersk,Maersk Danube,9694579,564726000,Singapore,,,2014,,,255,51872,,,https://www.wikidata.org/wiki/Q117110866
+Maersk,Maersk,Laura Mærsk,9944546,,Denmark,2023,,2023,,,172,25750,,,https://www.wikidata.org/wiki/Q122530328
 Maersk,Maersk,Maersk Hangzhou,9784300,563042200,Singapore,,,2018,,,353,153774,,,https://www.wikidata.org/wiki/Q124098312
-Maersk,Maersk,IMO 9991214,9991214,,Panama,,,2024,,,,,,,https://www.wikidata.org/wiki/Q141259195
-Maersk,Maersk,IMO 9936408,9936408,,Singapore,,,2023,,,365.98,155545,,,https://www.wikidata.org/wiki/Q141806259
-Maersk,Maersk,IMO 9984601,9984601,,Denmark,,,2025,,,350.59,180849,,,https://www.wikidata.org/wiki/Q142346894
+Maersk,Maersk,Maersk Hanoi,9784295,,Singapore,,,2018,,,353.02,153744,,,https://www.wikidata.org/wiki/Q124373175
+Maersk,Maersk,Maersk Bayete,9355355,,Hong Kong,,,2009,,,223.3,35835,,,https://www.wikidata.org/wiki/Q130741395
+Maersk,Maersk,Maersk Bulan,9355343,,Singapore,,,2008,,,223.5,35835,,,https://www.wikidata.org/wiki/Q131763735
+Maersk,Maersk,Santa Ines,9444845,,Germany,,,,,,,,,,https://www.wikidata.org/wiki/Q133190597
+Maersk,Maersk,Maersk Champlain,1029338,,Denmark,2026,,,,,,,,,https://www.wikidata.org/wiki/Q138005403
+Maersk,Maersk,Polar Ecuador,9786774,,Singapore,,,,,,,,,,https://www.wikidata.org/wiki/Q141254946
+Maersk,Maersk,Maersk Valletta,9833369,,Singapore,,,,,,,,,,https://www.wikidata.org/wiki/Q141255241
+Maersk,Maersk,Ane Maersk,9948748,,Denmark,2024,,,,,,,,,https://www.wikidata.org/wiki/Q141256371
+Maersk,Maersk,Astrid Maersk,9948750,,Denmark,2024,,,,,,,,,https://www.wikidata.org/wiki/Q141256372
+Maersk,Maersk,Antonia Maersk,9948762,,Denmark,2024,,,,,,,,,https://www.wikidata.org/wiki/Q141256373
+Maersk,Maersk,Alette Maersk,9948774,,Denmark,2024,,,,,,,,,https://www.wikidata.org/wiki/Q141256375
+Maersk,Maersk,Alexandra Maersk,9948786,,Denmark,2024,,,,,,,,,https://www.wikidata.org/wiki/Q141256377
+Maersk,Maersk,Angelica Maersk,9948798,,Denmark,2024,,,,,,,,,https://www.wikidata.org/wiki/Q141256380
+Maersk,Maersk,A.P. Møller,9948803,,Denmark,2024,,,,,,,,,https://www.wikidata.org/wiki/Q141256381
+Maersk,Maersk,Adrian Maersk,9948815,,Denmark,2025,,,,,,,,,https://www.wikidata.org/wiki/Q141256382
+Maersk,Maersk,Albert Maersk,9961805,,Denmark,2025,,,,,,,,,https://www.wikidata.org/wiki/Q141256454
+Maersk,Maersk,Alva Maersk,9961817,,Denmark,2025,,,,,,,,,https://www.wikidata.org/wiki/Q141256456
+Maersk,Maersk,Arthur Maersk,9961829,,Denmark,2025,,,,,,,,,https://www.wikidata.org/wiki/Q141256458
+Maersk,Maersk,Axel Maersk,9961831,,Denmark,2025,,,,,,,,,https://www.wikidata.org/wiki/Q141256459
+Maersk,Maersk,Berlin Mærsk,9984560,,Denmark,2025,,,,,,,,,https://www.wikidata.org/wiki/Q141258503
+Maersk,Maersk,Beijing Mærsk,9984572,,Denmark,2025,,,,,,,,,https://www.wikidata.org/wiki/Q141258634
+Maersk,Maersk,Bangkok Mærsk,9984584,,Denmark,2025,,,,,,,,,https://www.wikidata.org/wiki/Q141258653
+Maersk,Maersk,Brisbane Mærsk,9984596,,Denmark,2025,,,,,,,,,https://www.wikidata.org/wiki/Q141258661
+Maersk,Maersk,Maersk Fremantle,9991214,,Panama,2024,,2024,,,,,,,https://www.wikidata.org/wiki/Q141259195
+Maersk,Maersk,Maersk Mead,1029352,,Denmark,2026,,,,,,,,,https://www.wikidata.org/wiki/Q141620595
+Maersk,Maersk,Maersk Cleveland,9936408,,Singapore,2023,,2023,,,365.98,155545,,,https://www.wikidata.org/wiki/Q141806259
+Maersk,Maersk,Brussels Mærsk,9984601,,Denmark,2025,,2025,,,350.59,180849,,,https://www.wikidata.org/wiki/Q142346894
+Maersk,Maersk,Emma Mærsk,9321483,220417000,Denmark,2006,,2006,,,397,170793,,,https://www.wikidata.org/wiki/Q477173
+Maersk,Maersk,San Nicolas Mærsk,9622203,,Denmark,,,2013,,,333.00,118938,,,https://www.wikidata.org/wiki/Q1034118
+Maersk,Maersk,Gerd Mærsk,9320245,220415000,Denmark,,,2006,,,366.93,98648,,,https://www.wikidata.org/wiki/Q1510694
+Maersk,Maersk,Estelle Mærsk,9321495,220478000,Denmark,2006,,2006,,,397,170794,,,https://www.wikidata.org/wiki/Q1982699
+Maersk,Maersk,Svendborg Mærsk,9146467,219145000,Denmark,,,1998,,,261.20,92198,,,https://www.wikidata.org/wiki/Q2371487
+Maersk,Maersk,Elly Maersk,9321536,220499000,Denmark,2007,,2007,,,397,170794,,,https://www.wikidata.org/wiki/Q2386046
+Maersk,Maersk,Ebba Mærsk,9321524,220497000,Denmark,2007,,2007,,,397.71,170794,,,https://www.wikidata.org/wiki/Q4037895
+Maersk,Maersk,Axel Mærsk,9260419,220187000,Denmark,,,2003,,,352.10,93496,,,https://www.wikidata.org/wiki/Q4830330
+Maersk,Maersk,Clementine Maersk,9245770,220164000,Denmark,,,2002,,,347,91921,,,https://www.wikidata.org/wiki/Q5131501
+Maersk,Maersk,Edith Maersk,9321548,220501000,Denmark,2007,,2007,,,397.71,170794,,,https://www.wikidata.org/wiki/Q5338632
+Maersk,Maersk,Eleonora Mærsk,9321500,220477000,Denmark,2007,,2007,,,398,171542,,,https://www.wikidata.org/wiki/Q5359248
+Maersk,Maersk,Eugen Maersk,9321550,220503000,Denmark,2008,,2008,,,398,171542,,,https://www.wikidata.org/wiki/Q5406961
+Maersk,Maersk,Evelyn Mærsk,9321512,220496000,Denmark,2007,,2007,,,397.71,170794,,,https://www.wikidata.org/wiki/Q5416388
+Maersk,Maersk,Gudrun Mærsk,9302877,220379000,Denmark,,,2005,,,368,98648,,,https://www.wikidata.org/wiki/Q5614694
+Maersk,Maersk,MV Mærsk Boston,9313905,219216000,United Kingdom,,,2006,,,294,48853,,,https://www.wikidata.org/wiki/Q6719845
+Maersk,Maersk,Maersk Cape Coast,9525314,566055000,Singapore,,,2011,,,249.12,50869,,,https://www.wikidata.org/wiki/Q6729267
+Maersk,Maersk,Maersk Eindhoven,9456771,538004006,Denmark,,,2010,,,366,141716,,,https://www.wikidata.org/wiki/Q6729270
+Maersk,Maersk,Gunde Maersk,9359014,220594000,Denmark,2008,,2008,,,367.00,98268,,,https://www.wikidata.org/wiki/Q11708074
+Maersk,Maersk,Mærsk Mc-Kinney Møller,9619907,219018271,Denmark,,,2013,,,399.00,194849,,,https://www.wikidata.org/wiki/Q14493958
+Maersk,Maersk,Olga Mærsk,9251614,220198000,Denmark,,,2003,,,237,34202,,,https://www.wikidata.org/wiki/Q18356903
+Maersk,Maersk,Majestic Mærsk,9619919,219018501,Denmark,,,2013,,,399,35835,,,https://www.wikidata.org/wiki/Q18654851
+Maersk,Maersk,Magleby Maersk,9619957,219018986,Denmark,,,2014,,,399,194849,,,https://www.wikidata.org/wiki/Q18888443
+Maersk,Maersk,Maersk Ganges,9694581,565196000,Singapore,,,2014,,,255.0,51872,,,https://www.wikidata.org/wiki/Q19844572
+Maersk,Maersk,Madison Maersk,9619945,219018864,Denmark,2014,,2014,,,399,,,,https://www.wikidata.org/wiki/Q20010355
+Maersk,Maersk,Madrid Maersk,9778791,219836000,Denmark,,,2017,,,399,214286,,,https://www.wikidata.org/wiki/Q30179719
+Maersk,Maersk,San Lorenzo Mærsk,9622227,255805699,Denmark,,,2013,,,333,118938,,,https://www.wikidata.org/wiki/Q48699092
+Maersk,Maersk,Louis Maersk,9190731,219947000,Denmark,2001,,2001,,,266.30,50688,,,https://www.wikidata.org/wiki/Q52347260
+Maersk,Maersk,Lica Maersk,9190779,219981000,Denmark,2001,,2001,,,266,50688,,,https://www.wikidata.org/wiki/Q52347269
+Maersk,Maersk,Luna Maersk,9190781,220005000,Denmark,2001,,2002,,,266,50688,,,https://www.wikidata.org/wiki/Q52347281
+Maersk,Maersk,Maersk Kentucky,9193240,303417000,United States,1999,,1999,,,292,50698,,,https://www.wikidata.org/wiki/Q52347436
+Maersk,Maersk,Maersk Idaho,9193264,368660000,United States,2000,,2000,,,292,50698,,,https://www.wikidata.org/wiki/Q52347447
+Maersk,Maersk,Maersk Neston,9215907,477830500,Singapore,,,2001,,,210,26718,,,https://www.wikidata.org/wiki/Q52349921
+Maersk,Maersk,Nexo Maersk,9220885,219955000,Denmark,2001,,2001,,,198,27733,,,https://www.wikidata.org/wiki/Q52350320
+Maersk,Maersk,Charlotte Maersk,9245744,220059000,Denmark,,,2002,,,347,92198,,,https://www.wikidata.org/wiki/Q52351881
+Maersk,Maersk,Maersk Lanco,9527049,,Hong Kong,,,2013,,,300.00,89505,,,https://www.wikidata.org/wiki/Q83631934
+Maersk,Maersk,Maersk Bali,9394870,,Singapore,,,2008,,,223.5,35835,,,https://www.wikidata.org/wiki/Q83632060
+Maersk,Maersk,Maersk Savannah,9352028,,Netherlands,,,2008,,,334.07,91427,,,https://www.wikidata.org/wiki/Q83632093
+Maersk,Maersk,Maersk Essen,9456783,,Marshall Islands,2010,,2010,,,366.00,141716,,,https://www.wikidata.org/wiki/Q83632194
+Maersk,Maersk,Marstal Maersk,9619971,,Denmark,,,2014,,,399.2,194849,,,https://www.wikidata.org/wiki/Q83637182
+Maersk,Maersk,Matz Maersk,9619983,,Denmark,,,2014,,,399.20,194849,,,https://www.wikidata.org/wiki/Q83637183
+Maersk,Maersk,Maersk Lamanai,9527051,,Hong Kong,,,2013,,,299.9,89505,,,https://www.wikidata.org/wiki/Q83637593
+Maersk,Maersk,Maersk Kansas,9311701,,United States,,,2007,,,292.08,50686,,,https://www.wikidata.org/wiki/Q83637609
+Maersk,Maersk,Maersk Bogor,9394882,,Singapore,,,2009,,,223.30,35835,,,https://www.wikidata.org/wiki/Q83638051
+Maersk,Maersk,San Augustin Mærsk,9622239,219100000,Germany,,,2013,,,333.20,118938,,,https://www.wikidata.org/wiki/Q83638818
+Maersk,Maersk,Maersk Bahamas,9697026,,Singapore,,,2016,,,194.95,28316,,,https://www.wikidata.org/wiki/Q83639523
+Maersk,Maersk,Morten Maersk,9632105,,Denmark,,,2014,,,399.2,194849,,,https://www.wikidata.org/wiki/Q83641358
+Maersk,Maersk,Maersk Newbury,9231470,,Singapore,,,2001,,,210.00,26582,,,https://www.wikidata.org/wiki/Q83641527
+Maersk,Maersk,Maersk La Paz,9526899,,Hong Kong,,,2011,,,299.9,89097,,,https://www.wikidata.org/wiki/Q83641531
+Maersk,Maersk,Maersk Edison,9463011,,United Kingdom,,,2011,,,349.00,108000,,,https://www.wikidata.org/wiki/Q83641537
+Maersk,Maersk,Marit Maersk,9632167,,,,,2015,,,399.20,182000,,,https://www.wikidata.org/wiki/Q83641773
+Maersk,Maersk,Lars Maersk,9294379,,Denmark,2004,,2004,,,266.84,50657,,,https://www.wikidata.org/wiki/Q83642929
+Maersk,Maersk,Maersk Evora,9458080,,Denmark,2011,,2011,,,366.47,141716,,,https://www.wikidata.org/wiki/Q83644959
+Maersk,Maersk,Maersk Namibia,9289180,,Singapore,,,2004,,,195,24488,,,https://www.wikidata.org/wiki/Q83645171
+Maersk,Maersk,Maersk Newport,9356127,,Denmark,,,2008,,,210.49,25888,,,https://www.wikidata.org/wiki/Q83645489
+Maersk,Maersk,Nysted Maersk,9220897,,Denmark,2001,,2001,,,198.60,27733,,,https://www.wikidata.org/wiki/Q83646104
+Maersk,Maersk,Maersk Norfolk,9356139,,Denmark,,,2008,,,210.49,25888,,,https://www.wikidata.org/wiki/Q83646998
+Maersk,Maersk,Vistula Mærsk,9775737,,Denmark,,,2018,,,200,34882,,,https://www.wikidata.org/wiki/Q83648633
+Maersk,Maersk,Vilnia Mærsk,9778533,,Denmark,2019,,2019,,,200,34882,,,https://www.wikidata.org/wiki/Q83652085
+Maersk,Maersk,San Raphael Mærsk,9622253,,Denmark,,,2014,,,333.20,119938,,,https://www.wikidata.org/wiki/Q83652595
+Maersk,Maersk,Maastricht Mærsk,9780483,,Denmark,2019,,2019,,,399,214286,,,https://www.wikidata.org/wiki/Q83653104
+Maersk,Maersk,Rhine Mærsk,9456991,,Denmark,,,2012,,,,,,,https://www.wikidata.org/wiki/Q84173500
+Maersk,Maersk,Maersk Nairobi,9356165,,Singapore,,,2009,,,210.54,25888,,,https://www.wikidata.org/wiki/Q84256843
+Maersk,Maersk,Maersk Edinburgh,9456757,,Marshall Islands,,,2010,,,366.46,141716,,,https://www.wikidata.org/wiki/Q84262490
+Maersk,Maersk,Maersk Essex,9458092,,Marshall Islands,,,2011,,,366.44,141716,,,https://www.wikidata.org/wiki/Q84262491
+Maersk,Maersk,Maersk Bratan,9394894,,Singapore,,,2009,,,223.3,35835,,,https://www.wikidata.org/wiki/Q85979862
+Maersk,Maersk,Santa Rosa Mærsk,9430363,,Denmark,,,2011,,,299.95,85676,,,https://www.wikidata.org/wiki/Q85990456
+Maersk,Maersk,Santa Ursula,9430387,,Denmark,,,2012,,,299.95,86601,,,https://www.wikidata.org/wiki/Q85990461
+Maersk,Maersk,Vuoksi Mærsk,9775775,,Denmark,2018,,2018,,,,,,,https://www.wikidata.org/wiki/Q97750272
+Maersk,Maersk,Leda Mærsk,9190755,,Hong Kong,2001,,2001,,,,50688,,,https://www.wikidata.org/wiki/Q101844640
+Maersk,Maersk,Albert Mærsk,9260469,,Denmark,,,2004,,,352.6,93496,,,https://www.wikidata.org/wiki/Q101852896
+Maersk,Maersk,Gerda Maersk,9359052,,Denmark,2009,,2009,,,366.89,98268,,,https://www.wikidata.org/wiki/Q101900410
+Maersk,Maersk,Santa Catarina Mærsk,9444730,,Denmark,,,2011,,,332,85676,,,https://www.wikidata.org/wiki/Q101908009
+Maersk,Maersk,Maersk Superior,9699189,,Singapore,,,2014,,,300,94930,,,https://www.wikidata.org/wiki/Q101922513
+Maersk,Maersk,Murcia Mærsk,9780457,,Denmark,,,2018,,,399,212400,,,https://www.wikidata.org/wiki/Q101928059
+Maersk,Maersk,Manila Maersk,9780469,,Denmark,,,2018,,,399,212400,,,https://www.wikidata.org/wiki/Q101928089
+Maersk,Maersk,Maersk Hidalgo,9784283,,Singapore,,,2017,,,,153744,,,https://www.wikidata.org/wiki/Q101928456
+Maersk,Maersk,Volga Maersk,9775749,219053000,Denmark,,,2018,,,200,34882,,,https://www.wikidata.org/wiki/Q104377616
+Maersk,Maersk,Vayenga Maersk,9775751,219110000,Denmark,2018,,2018,,,200,34882,,,https://www.wikidata.org/wiki/Q104377617
+Maersk,Maersk,Venta Maersk,9775763,219115000,Denmark,2018,,2018,,,200,34882,,,https://www.wikidata.org/wiki/Q104377618
+Maersk,Maersk,Vaga Maersk,9778545,219170000,Denmark,2019,,2019,,,200,34882,,,https://www.wikidata.org/wiki/Q104377696
+Maersk,Maersk,Monaco Maersk,9778832,219863000,Denmark,,,2017,,,399,214286,,,https://www.wikidata.org/wiki/Q104377699
+Maersk,Maersk,Maersk Huacho,9848948,563078200,Singapore,2019,,2019,,,353.0,153744,,,https://www.wikidata.org/wiki/Q104380078
+Maersk,Maersk,Maersk Houston,9848950,563078300,Singapore,2019,,2019,,,353.0,153744,,,https://www.wikidata.org/wiki/Q104380079
+Maersk,Maersk,Maersk Honam,9784271,,Singapore,,,2017,,,353.02,153744,,,https://www.wikidata.org/wiki/Q104789456
