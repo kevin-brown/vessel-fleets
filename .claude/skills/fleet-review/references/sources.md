@@ -1,0 +1,67 @@
+# Where to find ship facts
+
+Search by IMO number first: names change and repeat. Then search former names, and the local language (Swedish, Danish, Finnish, Italian, Greek and so on).
+
+"Browser only" means the site has refused automated requests. Do not retry it; ask the user to open it, or use another source.
+
+## Registries and official records
+
+| Source | Gives | Access |
+|---|---|---|
+| [Equasis](https://www.equasis.org) | Name, flag, class and company history with dates. The best single source | Free login. Ask the user for screenshots |
+| [IMO GISIS](https://gisis.imo.org/Public/Default.aspx) | Ship and company particulars | Free login. Ask the user |
+| [EU THETIS-MRV](https://mrv.emsa.europa.eu/#public/emission-report) | Name, port of registry and company per reporting year. Ships over 5,000 GT calling in the EEA | `registries.py mrv` |
+| [US Coast Guard PSIX](https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx) | Name, flag, certificates. Ships that have called at US ports | `registries.py uscg`. Old records stay |
+| [Paris MoU inspections](https://parismou.org/inspection-search) | Flag at each port inspection in Europe, which brackets a change | Web search form |
+| [Tokyo MoU APCIS](https://apcis.tmou.org/public/) | The same for Asia and the Pacific | Web search form |
+
+## Classification societies
+
+Current class, flag or port of registry, former names, build details. Each covers only the ships it classes.
+
+[DNV](https://vesselregister.dnv.com), [Lloyd's Register](https://www.lr.org), [ABS](https://ww2.eagle.org), [Bureau Veritas](https://marine-offshore.bureauveritas.com), [RINA](https://www.rina.org), [ClassNK](https://www.classnk.or.jp)
+
+## Company statements and filings
+
+The best evidence for who operates a ship, and since when.
+
+- The operator's fleet page, press room and annual report.
+- Release wires, which carry most Nordic and listed-company notices: [Cision](https://news.cision.com), [GlobeNewswire](https://www.globenewswire.com), [PR Newswire](https://www.prnewswire.com).
+- Cruise groups: [Carnival Corporation](https://www.carnivalcorp.com), [Royal Caribbean Group](https://www.rclinvestor.com), [Norwegian Cruise Line Holdings](https://www.nclhltd.com).
+- Container tonnage providers, whose fleet lists and quarterly reports name charterers and expiry dates: [Seaspan](https://www.seaspancorp.com), [Costamare](https://www.costamare.com), [MPC Container Ships](https://www.mpc-container.com), [Global Ship Lease](https://www.globalshiplease.com) and [Danaos](https://www.danaos.com) (both may be browser only).
+- [SEC EDGAR](https://www.sec.gov/edgar/search/): annual reports (20-F, 10-K) with fleet tables. It asks automated clients for contact details; use a generic client name or a browser.
+- Shipbuilders' releases, for newbuild deliveries.
+
+## Trade press and reference sites
+
+Ferries and ro-ro:
+
+- [The Ferry Site](https://www.ferry-site.dk): histories of names, owners and charters. A ship's page is `ferry.php?id=<IMO>&lang=en`.
+- [Fakta om Fartyg](https://www.faktaomfartyg.se): detailed histories of Baltic ferries, in Swedish.
+- [Ferry Shipping News](https://ferryshippingnews.com): charters, sales, route changes.
+- [Shippax](https://www.shippax.com/en/news.aspx): the same. Browser only.
+- [Sjöfartstidningen](https://www.sjofartstidningen.se): Swedish shipping news.
+
+Cruise:
+
+- [CruiseMapper](https://www.cruisemapper.com): fleet lists and ship histories.
+- [Cruise Industry News](https://cruiseindustrynews.com) and [Seatrade Cruise News](https://www.seatrade-cruise.com): transfers, sales, charters. Browser only.
+
+Cargo:
+
+- [Alphaliner Top 100](https://alphaliner.axsmarine.com/PublicTop100/): each container line's owned and chartered ship counts, to check a roster's size.
+- Line schedules and service notices show deployment only, not who operates the ship.
+
+Any type:
+
+- [NGO Shipbreaking Platform](https://shipbreakingplatform.org): ships sold for scrap, and their last names and flags.
+- [UK MAIB reports](https://www.gov.uk/maib-reports) and other accident reports: operator and manager on a given date.
+
+## Leads only, never the reference
+
+| Source | Useful for |
+|---|---|
+| Wikipedia fleet tables and ship articles | Finding candidate ships and the sources they cite |
+| [MarineTraffic](https://www.marinetraffic.com) (browser only), [VesselFinder](https://www.vesselfinder.com) | Current name and flag |
+| [Wikimedia Commons](https://commons.wikimedia.org), [ShipSpotting](https://www.shipspotting.com) | Dated photos: the stern shows name and port of registry |
+| The repo's `seafarerindex` and `imwo` spiders | Open snapshots for spotting ships a roster lacks |
