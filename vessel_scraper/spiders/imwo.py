@@ -29,8 +29,8 @@ class ImwoSpider(scrapy.Spider):
     imwo.org publishes a machine-readable vessel registry (CSV) covering
     workboats, port/service vessels, dredgers and similar — complemented by
     owner/operator, flag, type, year built, tonnage and dimensions. Unlike the
-    Wikidata and VesselFinder spiders this is a one-shot snapshot download
-    rather than a live crawl, so it is well suited to bulk fleet lookups.
+    Wikidata spiders this is a one-shot snapshot download rather than a live
+    crawl, so it is well suited to bulk fleet lookups.
 
     You can filter by operator name, by ship name pattern, or both:
         uv run scrapy crawl imwo -a operator="NMDC"

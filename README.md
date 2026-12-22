@@ -12,7 +12,7 @@ uv sync
 
 ## Spiders
 
-Two spiders are available. Both take `-a operator=<name>` (one operator per crawl) and write `data/<slug>.csv` (wikidata spiders write to `data/wikidata/<slug>.csv`).
+Three spiders are available. All take `-a operator=<name>` (one operator per crawl) and write `data/<slug>.csv` (wikidata spiders write to `data/wikidata/<slug>.csv`).
 
 ### 1. `wikidata` — operator/owner QIDs → ships via Wikidata (recommended starting point)
 
@@ -46,7 +46,6 @@ All spiders except Wikidata also accept `-a pattern=<substring>` for case-insens
 ```bash
 # Find all Royal Caribbean ships (name contains "SEAS")
 uv run scrapy crawl seafarerindex -a pattern="SEAS"
-uv run scrapy crawl vesselfinder -a pattern="SEAS"
 
 # Find all Maersk ships (name contains "MAERSK")
 uv run scrapy crawl seafarerindex -a pattern="MAERSK"
@@ -68,21 +67,7 @@ uv run scrapy crawl seafarerindex -a pattern="^Queen"
 uv run scrapy crawl seafarerindex -a pattern="SEA(S)?"
 ```
 
-### 2. `vesselfinder` — vessel name search + detail pages
-
-Searches VesselFinder's vessel database by name and scrapes each matching vessel's detail page for full particulars (IMO, MMSI, flag, year built, length, beam, GT, DWT).
-
-```bash
-uv run scrapy crawl vesselfinder -a operator="Royal Caribbean"
-uv run scrapy crawl vesselfinder -a pattern="SEAS"
-uv run scrapy crawl vesselfinder -a operator="SEAS"
-```
-
-**Important limitation:** VesselFinder's public search is by **ship name / MMSI / IMO only** — there is **no operator filter**. Passing an operator name matches it against ship names, so results are a best-effort subset of that operator's fleet, not a complete enumeration. For example, `operator="Royal Caribbean"` returns 0 results because no ship name contains "Royal Caribbean"; searching `operator="SEAS"` or `pattern="SEAS"` finds Royal Caribbean ships such as *Star of the Seas* and *Icon of the Seas* among others.
-
-VesselFinder is a commercial site, so the spider crawls politely (`DOWNLOAD_DELAY=5s`, low concurrency). To keep runs bounded, it stops after 50 search result pages.
-
-### 3. `imwo` — open snapshot CSV from imwo.org
+### 2. `imwo` — open snapshot CSV from imwo.org
 
 Downloads a static vessel registry snapshot from https://imwo.org/vessels/vessels.csv (workboats, port/service vessels, dredgers, etc.) and filters rows whose **Owner or operator** contains the given operator name. This is a one-shot download rather than a live crawl, so it's fast and well suited to bulk fleet lookups.
 
@@ -94,7 +79,7 @@ uv run scrapy crawl imwo -a pattern="TUG"
 
 **Caveat:** The snapshot covers mostly commercial/service/work vessels — it does **not** include cruise fleets such as Royal Caribbean (confirmed: 0 matches for "royal caribbean", "seas", or "cruise" in the snapshot).
 
-### 4. `seafarerindex` — open JSON snapshot from Seafarer Index
+### 3. `seafarerindex` — open JSON snapshot from Seafarer Index
 
 Downloads open JSON dumps (CC BY 4.0) from https://seafarerindex.com — a ships dataset plus a companies/operators dataset. Each ship carries `owner_slug` / `manager_slug` referencing a company, so the spider resolves the operator name to a company slug, then filters the ships belonging to that operator. Covers container, cruise, tanker, bulk, ferry, offshore and more.
 
@@ -117,15 +102,15 @@ uv run scrapy crawl seafarerindex -a operator="MSC"
 | `ship_name` | vessel name |
 | `imo` | IMO ship number |
 | `mmsi` | MMSI |
-| `flag` | flag name (English name from Wikidata for the wikidata spider; name/ISO3 for vesselfinder / seafarerindex) |
+| `flag` | flag name (English name from Wikidata for the wikidata spider; name/ISO3 for seafarerindex) |
 | `operator_start` / `operator_end` | year the operator started / stopped operating the vessel, from the `P580` / `P582` qualifiers on its Wikidata operator statement (wikidata spider only; blank if none; `operator_end` blank if any listed period is ongoing) |
 | `year_built` | year built / year of build (all spiders); wikidata spider uses inception (`P571`), falling back to service entry (`P729`) |
 | `year_out_of_service` | year taken out of service, from Wikidata `P730` service retirement (wikidata spider only; blank if none) |
 | `year_demolished` | year demolished / dissolved, from Wikidata `P576` (wikidata spider only; blank if none) |
 | `length_overall` | length overall (m) (all spiders) |
 | `gross_tonnage` | gross tonnage (all spiders) |
-| `deadweight` | deadweight (t) (vesselfinder / imwo / seafarerindex spiders) |
-| `vessel_type` | ship type (vesselfinder / imwo / seafarerindex spiders) |
+| `deadweight` | deadweight (t) (imwo / seafarerindex spiders) |
+| `vessel_type` | ship type (imwo / seafarerindex spiders) |
 | `source_url` | source page URL |
 
 Rows are deduplicated within a fleet on IMO. Re-running a fleet overwrites its CSV.
