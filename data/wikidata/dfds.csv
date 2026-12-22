@@ -1,4 +1,5 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
+DFDS,DFDS,Gallipoli Seaways,9215476,,,2018,,2001,,,,,,,https://www.wikidata.org/wiki/Q112861863
 DFDS,DFDS,Pergamon Seaways,9506277,271043303,Turkey,,,2013,,,208,31595,,,https://www.wikidata.org/wiki/Q117025437
 DFDS,DFDS,Assos Seaways,9293416,271000747,Turkey,,,2005,,,193,29060,,,https://www.wikidata.org/wiki/Q117102277
 DFDS,DFDS,Luna Seaways,9851048,219028115,Denmark,,,2022,,,230,56043,,,https://www.wikidata.org/wiki/Q133933500
@@ -26,6 +27,7 @@ DFDS,DFDS,Petunia Seaways,9259501,220223000,Denmark,2010,,2004,,,200,32289,,,htt
 DFDS,DFDS,Primula Seaways,9259513,220253000,Denmark,2010,,2004,,,231,37985,,,https://www.wikidata.org/wiki/Q52353028
 DFDS,DFDS,Freesia Seaways,9274848,219435000,Denmark,,,2005,,,230,37939,,,https://www.wikidata.org/wiki/Q52353707
 DFDS,DFDS,Marhaba Seaways,9281322,224093000,Spain,,,2004,,,142,17343,,,https://www.wikidata.org/wiki/Q52354091
+DFDS,DFDS,Côte d'Albâtre,9320128,228233600,France,2015,,2006,,,143,18940,,,https://www.wikidata.org/wiki/Q52375628
 DFDS,DFDS,Seven Sisters,9320130,228244700,France,,,2006,,,142.7,18940,,,https://www.wikidata.org/wiki/Q52375632
 DFDS,DFDS,Ficaria Seaways,9320568,220464000,Denmark,2010,,2006,,,229,37939,,,https://www.wikidata.org/wiki/Q52375650
 DFDS,DFDS,Victoria Seaways,9350721,277408000,Lithuania,,,2009,,,199,25675,,,https://www.wikidata.org/wiki/Q52377252
@@ -53,4 +55,3 @@ DFDS,DFDS,Myra Seaways,9422122,271002676,Turkey,,,2009,,,223.3,34236,,,https://w
 DFDS,DFDS,Côte d'Opale,9858321,,,,,2021,,,215,40617,,,https://www.wikidata.org/wiki/Q109045576
 DFDS,DFDS,Aura Seaways,9851036,219028116,Denmark,,,2021,,,230,54900,,,https://www.wikidata.org/wiki/Q110549114
 DFDS,DFDS,Lysblink Seaways,9197313,,,,,2000,,,101.9,5656,,,https://www.wikidata.org/wiki/Q111462609
-DFDS,DFDS,Gallipoli Seaways,9215476,,,2018,,2001,,,,,,,https://www.wikidata.org/wiki/Q112861863
