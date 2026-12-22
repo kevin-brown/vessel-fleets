@@ -1,5 +1,6 @@
 import json
 import re
+from datetime import datetime, timezone
 from urllib.parse import urlencode
 
 import scrapy
@@ -291,14 +292,48 @@ class WikidataOperatorSpider(scrapy.Spider):
         return None
 
     @staticmethod
-    def _extract_claims(entity):
+    def _current_statement(statements):
+        """Pick the statement that applies today, or None if they have all ended.
+
+        Skips deprecated statements and those with an end time (P582) that is in
+        the past or unknown. Prefers the preferred rank, then the latest start
+        time (P580); undated statements sort before dated ones.
+        """
+        today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+
+        def times(statement, prop):
+            for snak in (statement.get("qualifiers") or {}).get(prop, []):
+                if snak.get("snaktype") == "value":
+                    yield snak["datavalue"]["value"]["time"].lstrip("+")[:10]
+                elif snak.get("snaktype") == "somevalue":
+                    yield ""  # known to exist, date unknown
+
+        current = [
+            s for s in statements
+            if s.get("rank") != "deprecated"
+            and "datavalue" in s.get("mainsnak", {})
+            and not any(end <= today for end in times(s, "P582"))
+        ]
+        # max() keeps the first statement on ties.
+        return max(
+            current,
+            key=lambda s: (s.get("rank") == "preferred", max(times(s, "P580"), default="")),
+            default=None,
+        )
+
+    @classmethod
+    def _extract_claims(cls, entity):
         out = {}
         claims = entity.get("claims") or {}
         for prop, field in ENRICH_PROPS.items():
             vals = claims.get(prop)
             if not vals:
                 continue
-            datavalue = vals[0].get("mainsnak", {}).get("datavalue", {})
+            # Ships change flag, so use the current one, not the first listed.
+            statement = cls._current_statement(vals) if prop == "P8047" else vals[0]
+            if statement is None:
+                continue
+            datavalue = statement.get("mainsnak", {}).get("datavalue", {})
             value = datavalue.get("value")
             if value is None:
                 continue
