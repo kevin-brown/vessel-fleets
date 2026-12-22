@@ -19,10 +19,12 @@ FERRY_CLASSES = ("Q25653", "Q1760328", "Q3276983", "Q473932")
 class WikidataMaerskSpider(WikidataOperatorSpider):
     name = "wikidata_maersk"
     default_operator = "Maersk"  # display name; ships are matched by QID below
-    # Operator/owner entities: Q18224 (Maersk) and Q446750.
+    # Operator entities: Q18224 (Maersk) and Q446750 (Maersk Line).
     default_entity_qids = ("Q446750", "Q18224")
-    # Cargo ship (Q105999) or container ship (Q17210); either class matches.
-    default_instance_of = ("Q105999", "Q17210")
+    require_imo = True  # many ships are typed only as "ship"; use the IMO number
+    # Owner statements would pull in Maersk Line itself (it has an IMO company
+    # number) and ships run by other operators.
+    match_owners = False
     default_fleet_slug = "maersk"
 
 
