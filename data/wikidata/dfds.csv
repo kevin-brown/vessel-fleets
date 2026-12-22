@@ -1,8 +1,15 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
+DFDS,DFDS,Pergamon Seaways,9506277,271043303,Turkey,,,2013,,,208,31595,,,https://www.wikidata.org/wiki/Q117025437
+DFDS,DFDS,Assos Seaways,9293416,271000747,Turkey,,,2005,,,193,29060,,,https://www.wikidata.org/wiki/Q117102277
+DFDS,DFDS,Luna Seaways,9851048,219028115,Denmark,,,2022,,,230,56043,,,https://www.wikidata.org/wiki/Q133933500
+DFDS,DFDS,Artemis Seaways,9293428,271000748,Turkey,2018,,2005,,,,,,,https://www.wikidata.org/wiki/Q142865492
+DFDS,DFDS,Begonia Seaways,9262089,219437000,,2010,,2004,,,,,,,https://www.wikidata.org/wiki/Q142865618
+DFDS,DFDS,Corbière Seaways,9323699,220378000,Sweden,2026,,2005,,,129.90,14551,,,https://www.wikidata.org/wiki/Q1452488
 DFDS,DFDS,MS Princess Seaways,8502391,220489000,Germany,2006,,1986,,,161.53,31356,,,https://www.wikidata.org/wiki/Q1465479
 DFDS,DFDS,MS King Seaways,8502406,220449000,Sweden,2006,,1987,,,161.0,31360,,,https://www.wikidata.org/wiki/Q1742079
 DFDS,DFDS,Côte des Flandres,9305843,228085000,France,,,2005,,,187,33796,,,https://www.wikidata.org/wiki/Q2555166
 DFDS,DFDS,MS Côte des Dunes,9232527,227022800,France,,,2001,,,186,33796,,,https://www.wikidata.org/wiki/Q3438194
+DFDS,DFDS,Dardanelles Seaways,9322437,271000793,Turkey,2018,,2006,,,193,29004,,,https://www.wikidata.org/wiki/Q5408277
 DFDS,DFDS,MS Delft Seaways,9293088,235009590,United Kingdom,,,2006,,,186,35293,,,https://www.wikidata.org/wiki/Q6718029
 DFDS,DFDS,MS Winston Churchill,6718233,,North Korea,,,1967,,,140.65,8657,,,https://www.wikidata.org/wiki/Q6718292
 DFDS,DFDS,Sirena Seaways,9212163,226338000,France,2020,,2002,,,199.10,22382,,,https://www.wikidata.org/wiki/Q10622464
@@ -29,8 +36,12 @@ DFDS,DFDS,Lysbris Seaways,9144263,259538000,Norway,,,1999,,,129,7409,,,https://w
 DFDS,DFDS,Athena Seaways,9350680,277504000,,2013,,2007,,,198.99,26141,,,https://www.wikidata.org/wiki/Q83569368
 DFDS,DFDS,Lysvik Seaways,9144251,259468000,Norway,,,1998,,,129,7409,,,https://www.wikidata.org/wiki/Q83572473
 DFDS,DFDS,Selandia Seaways,9157284,,Denmark,,,1999,,,197.02,24803,,,https://www.wikidata.org/wiki/Q83588690
+DFDS,DFDS,Suecia Seaways,9153020,,Denmark,2010,,1999,,,197.02,24613,,,https://www.wikidata.org/wiki/Q83627187
+DFDS,DFDS,Zeugma Seaways,9356737,,Turkey,2018,,2008,,,223.3,34182,,,https://www.wikidata.org/wiki/Q83632203
 DFDS,DFDS,Fionia Seaways,9395343,,United Kingdom,,,2009,,,187,25609,,,https://www.wikidata.org/wiki/Q83632479
+DFDS,DFDS,Galata Seaways,9422134,,Turkey,2018,,2010,,,193.3,29004,,,https://www.wikidata.org/wiki/Q83637268
 DFDS,DFDS,Jutlandia Seaways,9395355,,Sweden,,,2010,,,187,25609,,,https://www.wikidata.org/wiki/Q83639502
+DFDS,DFDS,Olympos Seaways,9242390,,Turkey,2018,,2002,,,193,26469,,,https://www.wikidata.org/wiki/Q83646969
 DFDS,DFDS,Tulipa Seaways,9809100,,,,,2017,,,209.6,32336,,,https://www.wikidata.org/wiki/Q83652134
 DFDS,DFDS,Sumela Seaways,9356749,271002571,,,,2008,,,223.3,,,,https://www.wikidata.org/wiki/Q100566586
 DFDS,DFDS,Humbria Seaways,9832597,,Denmark,,,2020,,,237.4,,,,https://www.wikidata.org/wiki/Q100926285
@@ -42,7 +53,4 @@ DFDS,DFDS,Myra Seaways,9422122,271002676,Turkey,,,2009,,,223.3,34236,,,https://w
 DFDS,DFDS,Côte d'Opale,9858321,,,,,2021,,,215,40617,,,https://www.wikidata.org/wiki/Q109045576
 DFDS,DFDS,Aura Seaways,9851036,219028116,Denmark,,,2021,,,230,54900,,,https://www.wikidata.org/wiki/Q110549114
 DFDS,DFDS,Lysblink Seaways,9197313,,,,,2000,,,101.9,5656,,,https://www.wikidata.org/wiki/Q111462609
-DFDS,DFDS,Pergamon Seaways,9506277,271043303,Turkey,,,2013,,,208,31595,,,https://www.wikidata.org/wiki/Q117025437
-DFDS,DFDS,Assos Seaways,9293416,271000747,Turkey,,,2005,,,193,29060,,,https://www.wikidata.org/wiki/Q117102277
-DFDS,DFDS,Luna Seaways,9851048,219028115,Denmark,,,2022,,,230,56043,,,https://www.wikidata.org/wiki/Q133933500
-DFDS,DFDS,Artemis Seaways,9293428,271000748,Turkey,2018,,2005,,,,,,,https://www.wikidata.org/wiki/Q142865492
+DFDS,DFDS,Gallipoli Seaways,9215476,,,2018,,2001,,,,,,,https://www.wikidata.org/wiki/Q112861863
