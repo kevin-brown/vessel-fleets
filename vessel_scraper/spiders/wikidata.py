@@ -13,11 +13,10 @@ WDQS_ENDPOINT = "https://query.wikidata.org/sparql"
 
 SPARQL_QUERY = """
 SELECT ?ship ?shipLabel ?entity ?imo ?mmsi ?opStart ?opEnd WHERE {
-  # Ships operated (P137) or owned (P127) by any of the given entities.
+  # Ships operated (P137) by any of the given entities.
   VALUES ?entity { {entity_values} }
-  VALUES (?stmtProp ?valueProp) { {property_pairs} }
-  ?ship ?stmtProp ?opStmt .
-  ?opStmt ?valueProp ?entity .
+  ?ship p:P137 ?opStmt .
+  ?opStmt ps:P137 ?entity .
   {instance_filter}
   {current_filter}
   {imo_filter}
@@ -61,11 +60,12 @@ MAX_SPARQL_RETRIES = 3
 
 
 class WikidataOperatorSpider(scrapy.Spider):
-    """List the ships operated or owned by a set of Wikidata entities.
+    """List the ships operated by a set of Wikidata entities.
 
-    Ships are matched when any of the given QIDs is their operator (P137) or
-    owner (P127). Generic spider; operator-specific spiders subclass it and
-    override the class attributes below (see ``wikidata_operators.py``).
+    Ships are matched when any of the given QIDs is their operator (P137). Owner
+    (P127) is ignored: an owner can charter a ship to someone else. Generic
+    spider; operator-specific spiders subclass it and override the class
+    attributes below (see ``wikidata_operators.py``).
 
     Run:
         uv run scrapy crawl wikidata -a qids=Q446750,Q18224 -a operator=Maersk
@@ -77,18 +77,15 @@ class WikidataOperatorSpider(scrapy.Spider):
     output_subdir = "wikidata"  # CSVs are written to data/wikidata/
     default_operator = None   # display name used for the fleet/operator columns
     default_pattern = None    # optional regex filter on ship names
-    default_entity_qids = ()  # operator/owner QIDs to match
+    default_entity_qids = ()  # operator QIDs to match
     default_fleet_slug = None  # output CSV slug (defaults to the display name)
     # If set, keep only ships whose instance of (P31) is one of these classes or
     # a subclass of one (P279*), e.g. ("Q39804",) for cruise ships.
     default_instance_of = ()
-    # Also match owner (P127) statements, not just operator (P137). Set False for
-    # entities whose subsidiaries' ships would otherwise appear as owned.
-    match_owners = True
     # Keep only items with an IMO number (P458): ships have one, ports, routes
     # and companies do not. A class-agnostic alternative to default_instance_of.
     require_imo = False
-    # Only return ships currently operated/owned by the entities: drops ended
+    # Only return ships currently operated by the entities: drops ended
     # statements (P582 end time in the past or unknown), deprecated statements,
     # and ships with a service-retirement (P730) or demolition (P576) date.
     # Override per run with -a current_only=false.
@@ -104,7 +101,7 @@ class WikidataOperatorSpider(scrapy.Spider):
         else:
             self.entity_qids = list(self.default_entity_qids)
         if not self.entity_qids:
-            raise ValueError("Provide -a qids=<QID>[,<QID>...] (operator/owner entities)")
+            raise ValueError("Provide -a qids=<QID>[,<QID>...] (operator entities)")
 
         pattern = (pattern or self.default_pattern or "").strip()
         self.pattern = pattern or None
@@ -140,12 +137,10 @@ class WikidataOperatorSpider(scrapy.Spider):
             )
         else:
             instance_filter = ""
-        pairs = "(p:P137 ps:P137)" + (" (p:P127 ps:P127)" if self.match_owners else "")
         current_filter = CURRENT_FILTER if self.current_only else ""
         imo_filter = "?ship wdt:P458 ?requiredImo ." if self.require_imo else ""
         query = (
             SPARQL_QUERY.replace("{entity_values}", values)
-            .replace("{property_pairs}", pairs)
             .replace("{instance_filter}", instance_filter)
             .replace("{current_filter}", current_filter)
             .replace("{imo_filter}", imo_filter)

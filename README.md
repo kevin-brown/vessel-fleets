@@ -14,9 +14,9 @@ uv sync
 
 Three spiders are available. All take `-a operator=<name>` (one operator per crawl) and write `data/<slug>.csv` (wikidata spiders write to `data/wikidata/<slug>.csv`).
 
-### 1. `wikidata` — operator/owner QIDs → ships via Wikidata (recommended starting point)
+### 1. `wikidata` — operator QIDs → ships via Wikidata (recommended starting point)
 
-Queries the Wikidata Query Service for all ships whose `operator (P137)` or `owner (P127)` is any of the given entity QIDs (there is no name lookup; you supply the QIDs). Enriches each ship via the Wikidata API (IMO, MMSI, flag, year built, length, tonnage).
+Queries the Wikidata Query Service for all ships whose `operator (P137)` is any of the given entity QIDs (there is no name lookup; you supply the QIDs). `owner (P127)` is ignored, so a ship its owner has chartered to someone else is not listed under the owner. Enriches each ship via the Wikidata API (IMO, MMSI, flag, year built, length, tonnage).
 
 ```bash
 uv run scrapy crawl wikidata -a qids=Q446750,Q18224 -a operator="Maersk"
@@ -37,7 +37,7 @@ uv run scrapy crawl wikidata -a qids=Q446750,Q18224 -a operator="Maersk"
 uv run scrapy crawl wikidata_maersk
 ```
 
-To add a fleet, add a subclass there with a unique `name`, `default_operator` (display name) and `default_entity_qids` (the operator/owner QIDs to match: ships whose operator `P137` or owner `P127` is any of them); optionally set `require_imo = True` (keep only items with an IMO number; used by the ferry spiders instead of a class filter), `match_owners = False` (operator `P137` statements only, ignoring owner `P127`, as in `wikidata_costa`), `default_instance_of` (class QIDs; keeps only ships that are an instance of one of them or a subclass, e.g. `Q39804` cruise ship, as used by `wikidata_royal_caribbean`), `default_pattern` (ship-name regex) and `default_fleet_slug` (CSV name).
+To add a fleet, add a subclass there with a unique `name`, `default_operator` (display name) and `default_entity_qids` (the operator QIDs to match: ships whose operator `P137` is any of them); optionally set `require_imo = True` (keep only items with an IMO number; used by the ferry spiders instead of a class filter), `default_instance_of` (class QIDs; keeps only ships that are an instance of one of them or a subclass, e.g. `Q39804` cruise ship, as used by `wikidata_royal_caribbean`), `default_pattern` (ship-name regex) and `default_fleet_slug` (CSV name).
 
 ### Name pattern matching (all spiders except Wikidata)
 

@@ -22,9 +22,6 @@ class WikidataMaerskSpider(WikidataOperatorSpider):
     # Operator entities: Q18224 (Maersk) and Q446750 (Maersk Line).
     default_entity_qids = ("Q446750", "Q18224")
     require_imo = True  # many ships are typed only as "ship"; use the IMO number
-    # Owner statements would pull in Maersk Line itself (it has an IMO company
-    # number) and ships run by other operators.
-    match_owners = False
     default_fleet_slug = "maersk"
 
 
@@ -45,7 +42,6 @@ class WikidataMSCCruisesSpider(WikidataOperatorSpider):
     default_entity_qids = ("Q663626",)
     default_instance_of = ("Q39804",)  # cruise ship
     default_fleet_slug = "msc_cruises"
-    match_owners = False  # owner statements would pull in Explora Journeys' ships
 
 
 class WikidataRoyalCaribbeanSpider(WikidataOperatorSpider):
@@ -108,7 +104,6 @@ class WikidataCostaSpider(WikidataOperatorSpider):
     name = "wikidata_costa"
     default_operator = "Costa Cruises"
     default_entity_qids = ("Q1136349",)
-    match_owners = False  # owner statements would pull in AIDA's ships
     default_instance_of = ("Q39804",)  # cruise ship
     default_fleet_slug = "costa"
 
@@ -126,7 +121,6 @@ class WikidataCarnivalSpider(WikidataOperatorSpider):
     default_operator = "Carnival Cruise Line"
     default_entity_qids = ("Q656554",)
     default_instance_of = ("Q39804",)  # cruise ship
-    match_owners = False  # operator statements only
     default_fleet_slug = "carnival"
 
 
@@ -136,7 +130,6 @@ class WikidataStenaLineSpider(WikidataOperatorSpider):
     default_entity_qids = ("Q833903",)
     require_imo = True  # ferries are typed inconsistently; use the IMO number
     default_fleet_slug = "stena_line"
-    match_owners = False  # operator statements only (owner statements are stale)
 
 
 class WikidataDFDSSpider(WikidataOperatorSpider):
@@ -151,7 +144,6 @@ class WikidataTallinkSiljaSpider(WikidataOperatorSpider):
     name = "wikidata_tallink_silja"
     default_operator = "Tallink Silja"
     default_entity_qids = ("Q1536909", "Q1755621")  # Tallink, Silja Line
-    match_owners = False  # operator statements only (owner statements are stale)
     require_imo = True  # ferries are typed inconsistently; use the IMO number
     default_fleet_slug = "tallink_silja"
 
