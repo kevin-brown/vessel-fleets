@@ -397,7 +397,12 @@ def apply(items, command):
     return None
 
 
-def is_live(command, item, later):
+def relabelled(commands):
+    """The (item, language) pairs whose label the batch changes."""
+    return {(c["item"], c["lang"]) for c in commands if c["op"] == "label"}
+
+
+def is_live(command, item, later, renamed=frozenset()):
     """Is this command's effect present on the item?"""
     op = command["op"]
     same_lang = [c for c in later if c["item"] == command["item"] and c["op"] == op
@@ -407,7 +412,10 @@ def is_live(command, item, later):
     if op == "description":
         return bool(same_lang) or item["descriptions"].get(command["lang"]) == command["texts"][0]
     if op == "alias":
-        have = item["aliases"].get(command["lang"], []) + [item["labels"].get(command["lang"])]
+        have = list(item["aliases"].get(command["lang"], []))
+        # The label stands in for an alias only if the batch leaves it alone.
+        if (command["item"], command["lang"]) not in renamed:
+            have.append(item["labels"].get(command["lang"]))
         return set(command["texts"]) <= set(have)
     if op == "delete":
         return not any(s["id"] == command["sid"] for v in item["claims"].values() for s in v)
@@ -571,7 +579,8 @@ def cmd_preview(args):
     commands, items = load_batch(args.file)
     done = [c["line"] for i, c in enumerate(commands)
             if c["item"] in items and c["op"] != "create"
-            and is_live(c, items[c["item"]], [] if c["op"] == "unqualify" else commands[i + 1:])]
+            and is_live(c, items[c["item"]], [] if c["op"] == "unqualify" else commands[i + 1:],
+                        relabelled(commands))]
     if done:
         print(f"! {len(done)} lines already hold on Wikidata (first: {done[:8]}). "
               "Running a line twice can double its dates.\n")
@@ -627,7 +636,8 @@ def cmd_verify(args):
         if c["op"] == "create":
             ok = c["item"] in items
         else:
-            ok = c["item"] in items and is_live(c, items[c["item"]], commands[i + 1:])
+            ok = c["item"] in items and is_live(c, items[c["item"]], commands[i + 1:],
+                                                relabelled(commands))
         if not ok:
             missing.append(c)
     print(f"{len(commands)} commands: {len(commands) - len(missing)} on Wikidata, "
