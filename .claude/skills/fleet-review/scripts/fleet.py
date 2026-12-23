@@ -36,7 +36,6 @@ from vessel_scraper.spiders.wikidata import WikidataOperatorSpider
 
 UA = "fleet-review/1.0 (generic research client)"
 API = "https://www.wikidata.org/w/api.php"
-SPARQL = "https://query.wikidata.org/sparql"
 TODAY = "+" + datetime.date.today().isoformat()
 PROPS = {"P8047": "flag", "P137": "operator", "P127": "owner", "P1448": "name"}
 RANKS = {"R-": "deprecated", "R0": "normal", "R+": "preferred", "Rdeprecated": "deprecated",
@@ -229,6 +228,12 @@ def date_text(found):
     return day[1:{9: 5, 10: 8}.get(precision, 11)]
 
 
+def plain_name(name):
+    """A name without case, punctuation or the spellings registries lose (æ, ø, å)."""
+    name = name.casefold().translate(str.maketrans({"æ": "ae", "ø": "o", "å": "a"}))
+    return "".join(c for c in name.replace("oe", "o") if c.isalnum())
+
+
 def problems(item):
     """Things that are wrong or ambiguous on an item, as sentences."""
     found = []
@@ -252,7 +257,7 @@ def problems(item):
         found.append(f"{len(flags)} flags have no end date")
     official = {s["value"][2] for s in current(item, "P1448") if s["value"][0] == "mono"}
     label = item["labels"].get("en") or item["labels"].get("mul")
-    if official and label and not any(n.casefold() in label.casefold() for n in official):
+    if official and label and not any(plain_name(n) in plain_name(label) for n in official):
         found.append(f"label {label!r} does not match official name {sorted(official)}")
     return found
 
@@ -468,6 +473,25 @@ def fleet_spider(slug):
     sys.exit(f"no spider has the fleet slug {slug!r}; see spiders/wikidata_operators.py")
 
 
+_parents = {}
+
+
+def is_instance(item, classes):
+    """True if the item's class is one of these, or a subclass of one (P279)."""
+    seen, pending = set(), {s["value"][1] for s in item["claims"].get("P31", [])
+                           if s["value"][0] == "item"}
+    while pending:
+        if pending & set(classes):
+            return True
+        seen |= pending
+        unknown = sorted(pending - _parents.keys())
+        for qid, found in entities(unknown).items() if unknown else ():
+            _parents[qid] = {s["value"][1] for s in found["claims"].get("P279", [])
+                             if s["value"][0] == "item"}
+        pending = set().union(*(_parents.get(q, set()) for q in pending)) - seen
+    return False
+
+
 def why_missing(qid, item, spider):
     """Why the fleet's spider would not list this item."""
     reasons = []
@@ -481,15 +505,9 @@ def why_missing(qid, item, spider):
     for prop, word in (("P730", "retirement"), ("P576", "demolition")):
         if item["claims"].get(prop):
             reasons.append(f"has a {word} date")
-    if spider.default_instance_of:
-        classes = " ".join(f"wd:{q}" for q in spider.default_instance_of)
-        query = f"ASK {{ VALUES ?c {{ {classes} }} wd:{qid} wdt:P31/wdt:P279* ?c . }}"
-        reply = json.loads(fetch(SPARQL, {"query": query, "format": "json"},
-                                 "application/sparql-results+json"))
-        if not reply["boolean"]:
-            need = ", ".join(names(spider.default_instance_of)[q] for q in spider.default_instance_of)
-            reasons.append(f"class is not one of: {need}")
-        time.sleep(2)
+    if spider.default_instance_of and not is_instance(item, spider.default_instance_of):
+        need = ", ".join(names(spider.default_instance_of)[q] for q in spider.default_instance_of)
+        reasons.append(f"class is not one of: {need}")
     return reasons or ["matches the spider now, so the CSV is out of date"]
 
 
@@ -553,7 +571,7 @@ def cmd_preview(args):
     commands, items = load_batch(args.file)
     done = [c["line"] for i, c in enumerate(commands)
             if c["item"] in items and c["op"] != "create"
-            and is_live(c, items[c["item"]], commands[i + 1:])]
+            and is_live(c, items[c["item"]], [] if c["op"] == "unqualify" else commands[i + 1:])]
     if done:
         print(f"! {len(done)} lines already hold on Wikidata (first: {done[:8]}). "
               "Running a line twice can double its dates.\n")
@@ -578,6 +596,11 @@ def cmd_preview(args):
             if was != now:
                 show = lambda qs: ", ".join(sorted(names(qs)[q] for q in qs)) or "none"
                 changes.append(f"current {what}: {show(was)} -> {show(now)}")
+        was, now = ({s["value"][2] for s in current(i, "P1448") if s["value"][0] == "mono"
+                     and not dates(s, "P582")} for i in (old, item))
+        if was != now:
+            changes.append(f"official name: {', '.join(sorted(was)) or 'none'} -> "
+                           f"{', '.join(sorted(now)) or 'none'}")
         if old["labels"].get("en") != item["labels"].get("en"):
             changes.append(f"label: {old['labels'].get('en')} -> {item['labels'].get('en')}")
         fresh = [p for p in problems(item) if p not in problems(old)]
