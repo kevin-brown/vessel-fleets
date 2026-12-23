@@ -5,7 +5,11 @@ from scrapy.exceptions import DropItem
 
 
 class FleetCsvPipeline:
-    """Write each operator's vessels to data/[<subdir>/]<slug>.csv, deduplicating on IMO."""
+    """Write each operator's vessels to data/[<subdir>/]<slug>.csv, deduplicating on IMO.
+
+    Rows are written in ascending IMO order when the spider closes, whatever
+    order the items arrive in, so re-runs only differ where the data does.
+    """
 
     FIELDS = (
         "fleet",
@@ -39,10 +43,16 @@ class FleetCsvPipeline:
             self.file, fieldnames=self.FIELDS, extrasaction="ignore"
         )
         self.writer.writeheader()
+        self.rows = []
         self.seen_imos = set()
         self.logger = spider.logger
 
     def close_spider(self, spider):
+        # Ships without an IMO number go last, ordered by their source page.
+        self.rows.sort(
+            key=lambda r: (not r["imo"], str(r["imo"] or ""), str(r["source_url"] or ""))
+        )
+        self.writer.writerows(self.rows)
         self.file.close()
         self.logger.info("Wrote fleet CSV to %s", self.path)
 
@@ -55,5 +65,5 @@ class FleetCsvPipeline:
                 raise DropItem(f"Duplicate IMO {imo} within fleet")
             self.seen_imos.add(imo)
 
-        self.writer.writerow(row)
+        self.rows.append(row)
         return item

@@ -113,7 +113,7 @@ uv run scrapy crawl seafarerindex -a operator="MSC"
 | `vessel_type` | ship type (imwo / seafarerindex spiders) |
 | `source_url` | source page URL |
 
-Rows are deduplicated within a fleet on IMO. Re-running a fleet overwrites its CSV.
+Rows are deduplicated within a fleet on IMO and written in ascending IMO order, so re-runs only differ where the data does. Re-running a fleet overwrites its CSV.
 
 `data/` is not gitignored: generated CSVs can be committed when you want to keep a snapshot (only some are currently tracked).
 

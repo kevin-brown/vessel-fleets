@@ -31,6 +31,9 @@ SELECT ?ship ?shipLabel ?entity ?imo ?mmsi ?opStart ?opEnd WHERE {
   OPTIONAL { ?ship wdt:P587 ?mmsi. }
   SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
 }
+# A ship with several IMO, MMSI or operator values returns several rows. The
+# first one is kept, so a fixed order makes each run pick the same one.
+ORDER BY ?imo ?ship ?mmsi ?opStart ?opEnd
 """.strip()
 
 CURRENT_FILTER = """
