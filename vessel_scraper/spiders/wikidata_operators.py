@@ -25,6 +25,16 @@ class WikidataMaerskSpider(WikidataOperatorSpider):
     default_fleet_slug = "maersk"
 
 
+class WikidataMaerskTankersSpider(WikidataOperatorSpider):
+    """Maersk Tankers. Sold by A.P. Moller - Maersk in 2017; a separate fleet."""
+
+    name = "wikidata_maersk_tankers"
+    default_operator = "Maersk Tankers"
+    default_entity_qids = ("Q4164062",)
+    require_imo = True  # many ships are typed only as "ship"
+    default_fleet_slug = "maersk_tankers"
+
+
 class WikidataMSCSpider(WikidataOperatorSpider):
     """MSC container ships (the cruise line is a separate operator item)."""
 
