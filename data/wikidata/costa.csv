@@ -1,9 +1,9 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
+Costa Cruises,Costa Cruises,Costa Serena,9343132,247187600,Italy,,,2007,,,289.6,114147,,,https://www.wikidata.org/wiki/Q1136377
 Costa Cruises,Costa Cruises,Costa Pacifica,9378498,247258100,Italy,,,2009,,,290.2,114425,,,https://www.wikidata.org/wiki/Q631681
 Costa Cruises,Costa Cruises,Costa Deliziosa,9398917,247282900,Italy,,,2010,,,294.0,92720,,,https://www.wikidata.org/wiki/Q1120643
-Costa Cruises,Costa Cruises,Costa Fascinosa,9479864,247313500,Italy,,,2012,,,290,113321,,,https://www.wikidata.org/wiki/Q1136350
 Costa Cruises,Costa Cruises,Costa Favolosa,9479852,247311100,Italy,,,2011,,,290,113216,,,https://www.wikidata.org/wiki/Q1136360
-Costa Cruises,Costa Cruises,Costa Serena,9343132,247187600,Italy,,,2007,,,289.6,114147,,,https://www.wikidata.org/wiki/Q1136377
+Costa Cruises,Costa Cruises,Costa Fascinosa,9479864,247313500,Italy,,,2012,,,290,113321,,,https://www.wikidata.org/wiki/Q1136350
 Costa Cruises,Costa Cruises,Costa Diadema,9636888,247353700,Italy,,,2014,,,306.0,133019,,,https://www.wikidata.org/wiki/Q3208908
 Costa Cruises,Costa Cruises,Costa Smeralda,9781889,247391900,Italy,,,2019,,,337,183,,,https://www.wikidata.org/wiki/Q65057205
 Costa Cruises,Costa Cruises,Costa Toscana,9781891,247431200,Italy,,,2021,,,337,186364,,,https://www.wikidata.org/wiki/Q110787838

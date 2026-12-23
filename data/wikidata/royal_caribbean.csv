@@ -1,32 +1,32 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
-Royal Caribbean Group,Royal Caribbean Group,Allure of the Seas,9383948,311020700,The Bahamas,,,2010,,,362,225282,,,https://www.wikidata.org/wiki/Q83257
-Royal Caribbean Group,Royal Caribbean Group,Oasis of the Seas,9383936,311020600,The Bahamas,,,2009,,,360,226838,,,https://www.wikidata.org/wiki/Q192381
-Royal Caribbean Group,Royal Caribbean Group,Freedom of the Seas,9304033,309906000,The Bahamas,,,2006,,,338.77,154407,,,https://www.wikidata.org/wiki/Q194109
-Royal Caribbean Group,Royal Caribbean Group,Adventure of the Seas,9167227,311263000,The Bahamas,,,2001,,,311.0,137276,,,https://www.wikidata.org/wiki/Q379973
-Royal Caribbean Group,Royal Caribbean Group,Explorer of the Seas,9161728,311316000,The Bahamas,,,2000,,,311,138194,,,https://www.wikidata.org/wiki/Q606959
-Royal Caribbean Group,Royal Caribbean Group,Navigator of the Seas,9227508,210662000,Cyprus,,,2002,,,311,139999,,,https://www.wikidata.org/wiki/Q780076
-Royal Caribbean Group,Royal Caribbean Group,Brilliance of the Seas,9195200,311361000,The Bahamas,,,2002,,,293.95,90090,,,https://www.wikidata.org/wiki/Q917188
-Royal Caribbean Group,Royal Caribbean Group,Mariner of the Seas,9227510,311493000,The Bahamas,,,2003,,,311.12,139863,,,https://www.wikidata.org/wiki/Q1152178
-Royal Caribbean Group,Royal Caribbean Group,Liberty of the Seas,9330032,309436000,The Bahamas,,,2007,,,338.92,154407,,,https://www.wikidata.org/wiki/Q1324068
+Royal Caribbean Group,Royal Caribbean Group,Hero of the Seas,1083023,,The Bahamas,,,2027,,,365,250800,,,https://www.wikidata.org/wiki/Q139546221
+Royal Caribbean Group,Royal Caribbean Group,Grandeur of the Seas,9102978,311315000,The Bahamas,,,1996,,,279.0,73817,,,https://www.wikidata.org/wiki/Q2635563
 Royal Caribbean Group,Royal Caribbean Group,Enchantment of the Seas,9111802,311733000,The Bahamas,,,1997,,,279.60,82910,,,https://www.wikidata.org/wiki/Q1340017
-Royal Caribbean Group,Royal Caribbean Group,Independence of the Seas,9349681,309374000,The Bahamas,,,2008,,,338.72,155889,,,https://www.wikidata.org/wiki/Q1359020
+Royal Caribbean Group,Royal Caribbean Group,Rhapsody of the Seas,9116864,311805000,The Bahamas,,,1997,,,279,78878,,,https://www.wikidata.org/wiki/Q2016648
+Royal Caribbean Group,Royal Caribbean Group,Vision of the Seas,9116876,311321000,The Bahamas,,,1998,,,279.00,78717,,,https://www.wikidata.org/wiki/Q1866407
 Royal Caribbean Group,Royal Caribbean Group,Voyager of the Seas,9161716,311317000,The Bahamas,,,1999,,,311.1,138194,,,https://www.wikidata.org/wiki/Q1752985
-Royal Caribbean Group,Royal Caribbean Group,MS Vision of the Seas,9116876,311321000,The Bahamas,,,1998,,,279.00,78717,,,https://www.wikidata.org/wiki/Q1866407
-Royal Caribbean Group,Royal Caribbean Group,MS Rhapsody of the Seas,9116864,311805000,The Bahamas,,,1997,,,279,78878,,,https://www.wikidata.org/wiki/Q2016648
+Royal Caribbean Group,Royal Caribbean Group,Explorer of the Seas,9161728,311316000,The Bahamas,,,2000,,,311,138194,,,https://www.wikidata.org/wiki/Q606959
+Royal Caribbean Group,Royal Caribbean Group,Adventure of the Seas,9167227,311263000,The Bahamas,,,2001,,,311.0,137276,,,https://www.wikidata.org/wiki/Q379973
+Royal Caribbean Group,Royal Caribbean Group,Radiance of the Seas,9195195,311319000,The Bahamas,,,2001,,,293.2,90090,,,https://www.wikidata.org/wiki/Q2125712
+Royal Caribbean Group,Royal Caribbean Group,Brilliance of the Seas,9195200,311361000,The Bahamas,,,2002,,,293.95,90090,,,https://www.wikidata.org/wiki/Q917188
+Royal Caribbean Group,Royal Caribbean Group,Navigator of the Seas,9227508,210662000,Cyprus,,,2002,,,311,139999,,,https://www.wikidata.org/wiki/Q780076
+Royal Caribbean Group,Royal Caribbean Group,Mariner of the Seas,9227510,311493000,The Bahamas,,,2003,,,311.12,139863,,,https://www.wikidata.org/wiki/Q1152178
+Royal Caribbean Group,Royal Caribbean Group,Serenade of the Seas,9228344,311492000,The Bahamas,,,2002,,,293.20,90090,,,https://www.wikidata.org/wiki/Q2447056
 Royal Caribbean Group,Royal Caribbean Group,Jewel of the Seas,9228356,311583000,The Bahamas,,,2004,,,293,90090,,,https://www.wikidata.org/wiki/Q2072116
-Royal Caribbean Group,Royal Caribbean Group,MS Radiance of the Seas,9195195,311319000,The Bahamas,,,2001,,,293.2,90090,,,https://www.wikidata.org/wiki/Q2125712
-Royal Caribbean Group,Royal Caribbean Group,MS Serenade of the Seas,9228344,311492000,The Bahamas,,,2002,,,293.20,90090,,,https://www.wikidata.org/wiki/Q2447056
-Royal Caribbean Group,Royal Caribbean Group,MS Grandeur of the Seas,9102978,311315000,The Bahamas,,,1996,,,279.0,73817,,,https://www.wikidata.org/wiki/Q2635563
+Royal Caribbean Group,Royal Caribbean Group,Freedom of the Seas,9304033,309906000,The Bahamas,,,2006,,,338.77,154407,,,https://www.wikidata.org/wiki/Q194109
+Royal Caribbean Group,Royal Caribbean Group,Liberty of the Seas,9330032,309436000,The Bahamas,,,2007,,,338.92,154407,,,https://www.wikidata.org/wiki/Q1324068
+Royal Caribbean Group,Royal Caribbean Group,Independence of the Seas,9349681,309374000,The Bahamas,,,2008,,,338.72,155889,,,https://www.wikidata.org/wiki/Q1359020
+Royal Caribbean Group,Royal Caribbean Group,Oasis of the Seas,9383936,311020600,The Bahamas,,,2009,,,360,226838,,,https://www.wikidata.org/wiki/Q192381
+Royal Caribbean Group,Royal Caribbean Group,Allure of the Seas,9383948,311020700,The Bahamas,,,2010,,,362,225282,,,https://www.wikidata.org/wiki/Q83257
 Royal Caribbean Group,Royal Caribbean Group,Quantum of the Seas,9549463,311000267,The Bahamas,,,2014,,,348,158350,,,https://www.wikidata.org/wiki/Q18128240
 Royal Caribbean Group,Royal Caribbean Group,Anthem of the Seas,9656101,311000274,The Bahamas,,,2015,,,347.78,158350,,,https://www.wikidata.org/wiki/Q18213370
-Royal Caribbean Group,Royal Caribbean Group,Ovation of the Seas,9697753,311000397,The Bahamas,,,2016,,,348.00,168666,,,https://www.wikidata.org/wiki/Q19877077
 Royal Caribbean Group,Royal Caribbean Group,Harmony of the Seas,9682875,311000396,The Bahamas,,,2016,,,362.12,226963,,,https://www.wikidata.org/wiki/Q20489530
+Royal Caribbean Group,Royal Caribbean Group,Ovation of the Seas,9697753,311000397,The Bahamas,,,2016,,,348.00,168666,,,https://www.wikidata.org/wiki/Q19877077
 Royal Caribbean Group,Royal Caribbean Group,Symphony of the Seas,9744001,311000660,The Bahamas,,,2018,,,361.011,228081,,,https://www.wikidata.org/wiki/Q30125043
 Royal Caribbean Group,Royal Caribbean Group,Spectrum of the Seas,9778856,210563000,Cyprus,,,2019,,,347,169379,,,https://www.wikidata.org/wiki/Q62112735
 Royal Caribbean Group,Royal Caribbean Group,Odyssey of the Seas,9795737,311000912,The Bahamas,,,2021,,,348,,,,https://www.wikidata.org/wiki/Q62112747
-Royal Caribbean Group,Royal Caribbean Group,Wonder of the Seas,9838345,311001033,The Bahamas,,,2022,,,362.04,235600,,,https://www.wikidata.org/wiki/Q101936512
 Royal Caribbean Group,Royal Caribbean Group,Icon of the Seas,9829930,311001178,The Bahamas,,,2024,,,364.754,248663,,,https://www.wikidata.org/wiki/Q111169252
-Royal Caribbean Group,Royal Caribbean Group,Utopia of the Seas,9880001,311001259,The Bahamas,,,2024,,,362.12,236473,,,https://www.wikidata.org/wiki/Q111936667
 Royal Caribbean Group,Royal Caribbean Group,Star of the Seas,9829942,311001551,The Bahamas,,,2025,,,364.832,248663,,,https://www.wikidata.org/wiki/Q123134298
+Royal Caribbean Group,Royal Caribbean Group,Wonder of the Seas,9838345,311001033,The Bahamas,,,2022,,,362.04,235600,,,https://www.wikidata.org/wiki/Q101936512
+Royal Caribbean Group,Royal Caribbean Group,Utopia of the Seas,9880001,311001259,The Bahamas,,,2024,,,362.12,236473,,,https://www.wikidata.org/wiki/Q111936667
 Royal Caribbean Group,Royal Caribbean Group,Legend of the Seas,9888560,311001716,The Bahamas,,,2026,,,364.84,248663,,,https://www.wikidata.org/wiki/Q134470234
-Royal Caribbean Group,Royal Caribbean Group,Hero of the Seas,1083023,,The Bahamas,,,2027,,,365,250800,,,https://www.wikidata.org/wiki/Q139546221

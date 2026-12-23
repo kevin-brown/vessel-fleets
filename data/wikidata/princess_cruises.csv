@@ -1,18 +1,18 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
-Princess Cruises,Princess Cruises,Crown Princess,9293399,310500000,Bermuda,,,2006,,,289.9,113561,,,https://www.wikidata.org/wiki/Q494191
 Princess Cruises,Princess Cruises,Grand Princess,9104005,310327000,Bermuda,,,1998,,,289,108806,,,https://www.wikidata.org/wiki/Q747465
 Princess Cruises,Princess Cruises,Caribbean Princess,9215490,310423000,Bermuda,,,2004,,,289.6,112894,,,https://www.wikidata.org/wiki/Q1036101
-Princess Cruises,Princess Cruises,Diamond Princess,9228198,235103359,Bermuda,,,2004,,,290.0,115906,,,https://www.wikidata.org/wiki/Q1208722
 Princess Cruises,Princess Cruises,Sapphire Princess,9228186,310867000,Bermuda,,,2004,,,290,115875,,,https://www.wikidata.org/wiki/Q1514518
-Princess Cruises,Princess Cruises,Ruby Princess,9378462,310567000,Bermuda,,,2008,,,288.59,113561,,,https://www.wikidata.org/wiki/Q1626933
+Princess Cruises,Princess Cruises,Diamond Princess,9228198,235103359,Bermuda,,,2004,,,290.0,115906,,,https://www.wikidata.org/wiki/Q1208722
 Princess Cruises,Princess Cruises,Coral Princess,9229659,310376000,Bermuda,,,2002,,,294,91627,,,https://www.wikidata.org/wiki/Q2713889
-Princess Cruises,Princess Cruises,Emerald Princess,9333151,310531000,Bermuda,,,2007,,,289,113561,,,https://www.wikidata.org/wiki/Q2714441
-Princess Cruises,Princess Cruises,Royal Princess,9584712,310661000,Bermuda,,,2013,,,330.0,142714,,,https://www.wikidata.org/wiki/Q3014295
 Princess Cruises,Princess Cruises,Island Princess,9230402,310384000,Bermuda,,,2003,,,294,92822,,,https://www.wikidata.org/wiki/Q3155383
+Princess Cruises,Princess Cruises,Crown Princess,9293399,310500000,Bermuda,,,2006,,,289.9,113561,,,https://www.wikidata.org/wiki/Q494191
+Princess Cruises,Princess Cruises,Emerald Princess,9333151,310531000,Bermuda,,,2007,,,289,113561,,,https://www.wikidata.org/wiki/Q2714441
+Princess Cruises,Princess Cruises,Ruby Princess,9378462,310567000,Bermuda,,,2008,,,288.59,113561,,,https://www.wikidata.org/wiki/Q1626933
+Princess Cruises,Princess Cruises,Royal Princess,9584712,310661000,Bermuda,,,2013,,,330.0,142714,,,https://www.wikidata.org/wiki/Q3014295
 Princess Cruises,Princess Cruises,Regal Princess,9584724,310674000,Bermuda,,,2014,,,330.0,142714,,,https://www.wikidata.org/wiki/Q11713507
 Princess Cruises,Princess Cruises,Majestic Princess,9614141,232002990,Bermuda,,,2017,,,330,144216,,,https://www.wikidata.org/wiki/Q21540478
 Princess Cruises,Princess Cruises,Sky Princess,9802396,310780000,Bermuda,,,2019,,,330.0,145000,,,https://www.wikidata.org/wiki/Q65064228
 Princess Cruises,Princess Cruises,Enchanted Princess,9807126,310791000,Bermuda,,,2020,,,329.92,145281,,,https://www.wikidata.org/wiki/Q85759250
 Princess Cruises,Princess Cruises,Discovery Princess,9837468,310812000,Bermuda,,,2022,,,,145000,,,https://www.wikidata.org/wiki/Q97179447
-Princess Cruises,Princess Cruises,"Sun Princess (ship, 2024)",9863118,310841000,Bermuda,,,2024,,,345,,,,https://www.wikidata.org/wiki/Q124485572
+Princess Cruises,Princess Cruises,Sun Princess,9863118,310841000,Bermuda,,,2024,,,345,,,,https://www.wikidata.org/wiki/Q124485572
 Princess Cruises,Princess Cruises,Star Princess,9863120,310869000,Bermuda,,,2025,,,,,,,https://www.wikidata.org/wiki/Q138330515
