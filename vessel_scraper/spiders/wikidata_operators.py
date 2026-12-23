@@ -255,3 +255,29 @@ class WikidataHapagLloydCruisesSpider(WikidataOperatorSpider):
     default_entity_qids = ("Q1576783", "Q120568026")
     default_instance_of = ("Q39804",)  # cruise ship
     default_fleet_slug = "hapag_lloyd_cruises"
+
+
+class WikidataVikingRiverCruisesSpider(WikidataOperatorSpider):
+    name = "wikidata_viking_river_cruises"
+    default_operator = "Viking River Cruises"
+    default_entity_qids = ("Q2524174",)
+    # Cruise ship, which covers river cruise ships. Not require_imo: most river
+    # ships have no IMO number.
+    default_instance_of = ("Q39804",)
+    default_fleet_slug = "viking_river_cruises"
+
+
+class WikidataVikingOceanCruisesSpider(WikidataOperatorSpider):
+    name = "wikidata_viking_ocean_cruises"
+    default_operator = "Viking Ocean Cruises"
+    default_entity_qids = ("Q17091043",)
+    default_instance_of = ("Q39804",)  # cruise ship
+    default_fleet_slug = "viking_ocean_cruises"
+
+
+class WikidataVikingExpeditionsSpider(WikidataOperatorSpider):
+    name = "wikidata_viking_expeditions"
+    default_operator = "Viking Expeditions"
+    default_entity_qids = ("Q142911514",)
+    default_instance_of = ("Q39804",)  # cruise ship
+    default_fleet_slug = "viking_expeditions"

@@ -1,0 +1,5 @@
+fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
+Viking Ocean Cruises,Viking Ocean Cruises,Viking Star,9650418,257903000,Norway,,,2015,,,228.30,47800,,,https://www.wikidata.org/wiki/Q14950169
+Viking Ocean Cruises,Viking Ocean Cruises,Viking Sky,9650420,259186000,Norway,,,2017,,,228.28,47842,,,https://www.wikidata.org/wiki/Q17014761
+Viking Ocean Cruises,Viking Ocean Cruises,Viking Sea,9725421,258215000,Norway,,,2016,,,227.20,47800,,,https://www.wikidata.org/wiki/Q17014753
+Viking Ocean Cruises,Viking Ocean Cruises,Viking Vesta,9852444,,Norway,,,2025,,,,,,,https://www.wikidata.org/wiki/Q136171542
