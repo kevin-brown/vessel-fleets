@@ -12,7 +12,7 @@ WIKIDATA_API = "https://www.wikidata.org/w/api.php"
 WDQS_ENDPOINT = "https://query.wikidata.org/sparql"
 
 SPARQL_QUERY = """
-SELECT ?ship ?shipLabel ?entity ?imo ?mmsi ?opStart ?opEnd WHERE {
+SELECT ?ship ?shipLabel ?entity ?imo ?opStart ?opEnd WHERE {
   # Ships operated (P137) by any of the given entities.
   VALUES ?entity { {entity_values} }
   ?ship p:P137 ?opStmt .
@@ -28,12 +28,11 @@ SELECT ?ship ?shipLabel ?entity ?imo ?mmsi ?opStart ?opEnd WHERE {
     ?ship wdt:P31 ?excluded.
   }
   OPTIONAL { ?ship wdt:P458 ?imo. }
-  OPTIONAL { ?ship wdt:P587 ?mmsi. }
   SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
 }
-# A ship with several IMO, MMSI or operator values returns several rows. The
+# A ship with several IMO or operator values returns several rows. The
 # first one is kept, so a fixed order makes each run pick the same one.
-ORDER BY ?imo ?ship ?mmsi ?opStart ?opEnd
+ORDER BY ?imo ?ship ?opStart ?opEnd
 """.strip()
 
 CURRENT_FILTER = """
@@ -48,6 +47,7 @@ CURRENT_FILTER = """
 
 # Wikidata property IDs -> item fields pulled during enrichment.
 ENRICH_PROPS = {
+    "P587": "mmsi",             # MMSI (string)
     "P8047": "flag_qid",        # country of registry (wikibase-item -> stored as QID)
     "P2043": "length_overall",  # length (quantity)
     "P1093": "gross_tonnage",   # gross tonnage (quantity)
@@ -57,6 +57,10 @@ ENRICH_PROPS = {
     "P576": "year_demolished",  # dissolved/abolished/demolished date (time -> year)
     "P31": "instance_of_qid",   # instance of (wikibase-item -> stored as QID)
 }
+
+# Properties that change over a ship's life: a new flag brings a new MMSI, and a
+# remeasurement a new tonnage. Use the current value, not the first one listed.
+CURRENT_VALUE_PROPS = {"P587", "P8047", "P2043", "P1093"}
 
 BATCH_SIZE = 50
 MAX_SPARQL_RETRIES = 3
@@ -189,7 +193,6 @@ class WikidataOperatorSpider(scrapy.Spider):
                     "ship_qid": ship_qid,
                     "ship_name": ship_name,
                     "imo": b.get("imo", {}).get("value"),
-                    "mmsi": b.get("mmsi", {}).get("value"),
                 }
                 self._ship_order.append(ship_qid)
             # A ship can have several operator statements for the same operator
@@ -347,8 +350,9 @@ class WikidataOperatorSpider(scrapy.Spider):
             vals = claims.get(prop)
             if not vals:
                 continue
-            # Ships change flag, so use the current one, not the first listed.
-            statement = cls._current_statement(vals) if prop == "P8047" else vals[0]
+            statement = (
+                cls._current_statement(vals) if prop in CURRENT_VALUE_PROPS else vals[0]
+            )
             if statement is None:
                 continue
             datavalue = statement.get("mainsnak", {}).get("datavalue", {})
