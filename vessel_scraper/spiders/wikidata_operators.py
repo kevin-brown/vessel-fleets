@@ -246,3 +246,12 @@ class WikidataOOCLSpider(WikidataOperatorSpider):
     default_entity_qids = ("Q727161", "Q142275670")
     require_imo = True
     default_fleet_slug = "oocl"
+
+
+class WikidataHapagLloydCruisesSpider(WikidataOperatorSpider):
+    name = "wikidata_hapag_lloyd_cruises"
+    default_operator = "Hapag-Lloyd Cruises"
+    # Two items carry the company's name.
+    default_entity_qids = ("Q1576783", "Q120568026")
+    default_instance_of = ("Q39804",)  # cruise ship
+    default_fleet_slug = "hapag_lloyd_cruises"

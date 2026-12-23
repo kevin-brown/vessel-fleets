@@ -1,0 +1,6 @@
+fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
+Hapag-Lloyd Cruises,Hapag-Lloyd Cruises,Bremen,8907424,308429000,The Bahamas,,,1990,,,111.51,6752,,,https://www.wikidata.org/wiki/Q907340
+Hapag-Lloyd Cruises,Hapag-Lloyd Cruises,Europa,9183855,215767000,Malta,,,1999,,,198.6,28890,,,https://www.wikidata.org/wiki/Q1129332
+Hapag-Lloyd Cruises,Hapag-Lloyd Cruises,Europa 2,9616230,229378000,Malta,,,2013,,,225.62,42830,,,https://www.wikidata.org/wiki/Q1375203
+Hapag-Lloyd Cruises,Hapag-Lloyd Cruises,Hanseatic Nature,9817133,,The Bahamas,,,2019,,,138.2,15651,,,https://www.wikidata.org/wiki/Q63479735
+Hapag-Lloyd Cruises,Hapag-Lloyd Cruises,Hanseatic spirit,9857640,,Malta,,,2021,,,138.78,,,,https://www.wikidata.org/wiki/Q109382161
