@@ -1,6 +1,6 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
 Mediterranean Shipping Company,Mediterranean Shipping Company,IMO 9315379,9315379,,Liberia,,,2006,,,317.80,89776,,,https://www.wikidata.org/wiki/Q634581
-Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Geneva,9320427,255805618,Germany,,,2006,,,283,62702,,,https://www.wikidata.org/wiki/Q6717728
+Mediterranean Shipping Company,Mediterranean Shipping Company,Jolly Bianco,9320427,255805618,Germany,,,2006,,,283,62702,,,https://www.wikidata.org/wiki/Q6717728
 Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Oscar,9703291,355906000,Panama,,,2014,,,395.40,192237,,,https://www.wikidata.org/wiki/Q18759253
 Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Oliver,9703306,356289000,Panama,,,2015,,,396,193000,,,https://www.wikidata.org/wiki/Q20010356
 Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Jade,9762326,636017506,Liberia,,,2016,,,398.45,194308,,,https://www.wikidata.org/wiki/Q26882673
@@ -8,7 +8,7 @@ Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Nederland,8918
 Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Gülsün,9839430,,Panama,,,2019,,,,210000,,,https://www.wikidata.org/wiki/Q77265550
 Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Leandra V,9313943,,Portugal,2022,,2007,,,293.86,48788,,,https://www.wikidata.org/wiki/Q83631002
 Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Fabienne,9279965,,Panama,,,2004,,,294.00,54774,,,https://www.wikidata.org/wiki/Q83631371
-Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Mandy,8918966,,Panama,,,1993,,,237.00,,,,https://www.wikidata.org/wiki/Q83631525
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Mandy III,8918966,,Panama,,,1993,,,237.00,,,,https://www.wikidata.org/wiki/Q83631525
 Mediterranean Shipping Company,Mediterranean Shipping Company,Celina Star,9210086,,Liberia,,,2001,,,243.00,37113,,,https://www.wikidata.org/wiki/Q83637122
 Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Kim,9351581,,Panama,,,2008,,,265.15,41225,,,https://www.wikidata.org/wiki/Q83637579
 Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Suez,8918978,,Panama,,,1993,,,237.00,,,,https://www.wikidata.org/wiki/Q83641777
