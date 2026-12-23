@@ -1,0 +1,13 @@
+fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
+HMM,HMM,HMM Algeciras,9863297,351297000,Panama,,,2020,,,400,228283,,,https://www.wikidata.org/wiki/Q96085062
+HMM,HMM,HMM Copenhagen,9863302,356712000,Panama,,,2020,,,400,228263,,,https://www.wikidata.org/wiki/Q101934811
+HMM,HMM,HMM Dublin,9863314,356429000,Panama,,,2020,,,399.9,228283,,,https://www.wikidata.org/wiki/Q101934864
+HMM,HMM,HMM Gdansk,9863326,374241000,Panama,,,2020,,,400,215000,,,https://www.wikidata.org/wiki/Q104380655
+HMM,HMM,HMM Hamburg,9863338,374102000,Panama,,,2020,,,400,228283,,,https://www.wikidata.org/wiki/Q104380656
+HMM,HMM,HMM Helsinki,9863340,357992000,Panama,,,2020,,,400,228283,,,https://www.wikidata.org/wiki/Q104380657
+HMM,HMM,HMM Le Havre,9868314,352260000,Panama,,,2020,,,399.9,228283,,,https://www.wikidata.org/wiki/Q110994745
+HMM,HMM,HMM Oslo,9868326,371319000,Panama,,,2020,,,399.9,232311,,,https://www.wikidata.org/wiki/Q101934970
+HMM,HMM,HMM Rotterdam,9868338,351246000,Panama,,,2020,,,399.9,232311,,,https://www.wikidata.org/wiki/Q106680469
+HMM,HMM,HMM Southampton,9868340,357770000,Panama,,,2020,,,399.9,232311,,,https://www.wikidata.org/wiki/Q116445480
+HMM,HMM,HMM Stockholm,9868352,351127000,Panama,,,2020,,,400,232311,,,https://www.wikidata.org/wiki/Q104380821
+HMM,HMM,HMM St Petersburg,9868364,440486000,Panama,,,2020,,,400,232311,,,https://www.wikidata.org/wiki/Q104380822

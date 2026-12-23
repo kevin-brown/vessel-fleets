@@ -1,0 +1,57 @@
+fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
+CMA CGM,CMA CGM,IMO 1028059,1028059,,France,,,2026,,,399.9,236463,,,https://www.wikidata.org/wiki/Q142289146
+CMA CGM,CMA CGM,Marion Dufresne,7208388,,Malta,,,1973,,,112.5,,,,https://www.wikidata.org/wiki/Q15833995
+CMA CGM,CMA CGM,President Truman,8616283,,,,,1988,,,275,61926,,,https://www.wikidata.org/wiki/Q52332709
+CMA CGM,CMA CGM,Stena Forecaster,9214678,219027065,Denmark,2022,,2003,,,195.3,24688,,,https://www.wikidata.org/wiki/Q10573165
+CMA CGM,CMA CGM,APL Cairo,9234109,,Singapore,,,2001,,,207.4,25305,,,https://www.wikidata.org/wiki/Q84266010
+CMA CGM,CMA CGM,APL Pusan,9234123,,Singapore,,,2002,,,207.4,25305,,,https://www.wikidata.org/wiki/Q84266014
+CMA CGM,CMA CGM,CMA CGM Agadir,9265586,,Morocco,,,2003,,,148,9966,,,https://www.wikidata.org/wiki/Q85214874
+CMA CGM,CMA CGM,CMA CGM Samson,9436379,256687000,Malta,,,2011,,,334.91,91498,,,https://www.wikidata.org/wiki/Q83638082
+CMA CGM,CMA CGM,CMA CGM Christophe Colomb,9453559,215965000,France,,,2009,,,365.5,153022,,,https://www.wikidata.org/wiki/Q1023858
+CMA CGM,CMA CGM,CMA CGM Amerigo Vespucci,9454395,215992000,France,,,2010,,,365.50,107000,,,https://www.wikidata.org/wiki/Q2931715
+CMA CGM,CMA CGM,CMA CGM Corte Real,9454400,215154000,United Kingdom,,,2010,,,365.50,107000,,,https://www.wikidata.org/wiki/Q1593454
+CMA CGM,CMA CGM,CMA CGM Laperouse,9454412,215930000,France,,,2010,,,365,152991,,,https://www.wikidata.org/wiki/Q5012850
+CMA CGM,CMA CGM,CMA CGM Magellan,9454424,215158000,United Kingdom,,,2010,,,365.50,153022,,,https://www.wikidata.org/wiki/Q5012849
+CMA CGM,CMA CGM,CMA CGM Marco Polo,9454436,311000923,United Kingdom,,,2012,,,396,175343,,,https://www.wikidata.org/wiki/Q761593
+CMA CGM,CMA CGM,CMA CGM Alexander von Humboldt,9454448,215219000,United Kingdom,,,2013,,,396,175343,,,https://www.wikidata.org/wiki/Q5012846
+CMA CGM,CMA CGM,IMO 9461879,9461879,,Singapore,,,2011,,,349.27,113735,,,https://www.wikidata.org/wiki/Q84257075
+CMA CGM,CMA CGM,APL Le Havre,9461881,,Singapore,,,2012,,,349,113735,,,https://www.wikidata.org/wiki/Q84257078
+CMA CGM,CMA CGM,APL Qingdao,9461893,,Singapore,,,2012,,,349,113735,,,https://www.wikidata.org/wiki/Q84257076
+CMA CGM,CMA CGM,APL Southampton,9462017,,,,,2012,,,349.00,128929,,,https://www.wikidata.org/wiki/Q83638404
+CMA CGM,CMA CGM,APL Salalah,9462029,,Singapore,,,2012,,,347.03,128929,,,https://www.wikidata.org/wiki/Q84262277
+CMA CGM,CMA CGM,APL Yangshan,9462031,,Singapore,,,2012,,,347.09,128929,,,https://www.wikidata.org/wiki/Q84262279
+CMA CGM,CMA CGM,IMO 9462043,9462043,,Singapore,,,2012,,,347.38,128929,,,https://www.wikidata.org/wiki/Q84262282
+CMA CGM,CMA CGM,Edison,9463011,,United Kingdom,2017,,2011,,,349.00,108000,,,https://www.wikidata.org/wiki/Q83641537
+CMA CGM,CMA CGM,APL Paris,9601302,,,,,2012,,,347.00,128929,,,https://www.wikidata.org/wiki/Q83631877
+CMA CGM,CMA CGM,APL Dublin,9601314,,Singapore,,,2012,,,347.29,128929,,,https://www.wikidata.org/wiki/Q84262774
+CMA CGM,CMA CGM,APL Temasek,9631955,,Singapore,,,2013,,,398.00,166253,,,https://www.wikidata.org/wiki/Q83493216
+CMA CGM,CMA CGM,IMO 9631967,9631967,566880000,Singapore,,,2013,,,397.56,169423,,,https://www.wikidata.org/wiki/Q52380522
+CMA CGM,CMA CGM,APL Raffles,9631979,566881000,Singapore,,,2013,,,369,151963,,,https://www.wikidata.org/wiki/Q29378806
+CMA CGM,CMA CGM,Mol Quality,9631981,566882000,Singapore,,,2013,,,369,151963,,,https://www.wikidata.org/wiki/Q52380526
+CMA CGM,CMA CGM,APL Vanda,9631993,,,,,2013,,,368.50,151963,,,https://www.wikidata.org/wiki/Q83489266
+CMA CGM,CMA CGM,APL Merlion,9632014,563231000,Singapore,,,2014,,,369,151015,,,https://www.wikidata.org/wiki/Q52380536
+CMA CGM,CMA CGM,APL Fullerton,9632026,,,,,2014,,,368.50,151963,,,https://www.wikidata.org/wiki/Q83490438
+CMA CGM,CMA CGM,MOL Quintet,9632038,,Singapore,,,2014,,,368.50,151963,,,https://www.wikidata.org/wiki/Q83490519
+CMA CGM,CMA CGM,APL Sentosa,9632040,563251000,Singapore,,,2014,,,369,151015,,,https://www.wikidata.org/wiki/Q52380537
+CMA CGM,CMA CGM,IMO 9632208,9632208,,Singapore,,,2014,,,328.2,109712,,,https://www.wikidata.org/wiki/Q112161591
+CMA CGM,CMA CGM,IMO 9674529,9674529,,Malta,,,2014,,,299.95,,,,https://www.wikidata.org/wiki/Q141437618
+CMA CGM,CMA CGM,CMA CGM Kerguelen,9702132,215207000,Malta,,,2015,,,398,175688,,,https://www.wikidata.org/wiki/Q19922161
+CMA CGM,CMA CGM,CMA CGM Georg Forster,9702144,215221000,Malta,,,2015,,,398,175688,,,https://www.wikidata.org/wiki/Q21512813
+CMA CGM,CMA CGM,CMA CGM Bougainville,9702156,215857000,Malta,,,2015,,,398,175688,,,https://www.wikidata.org/wiki/Q21008053
+CMA CGM,CMA CGM,CMA CGM Vasco de Gama,9706889,215173000,Malta,,,2015,,,399.20,179922,,,https://www.wikidata.org/wiki/Q21168542
+CMA CGM,CMA CGM,CMA CGM Benjamin Franklin,9706891,215195000,Malta,,,2015,,,399.20,178228,,,https://www.wikidata.org/wiki/Q22248113
+CMA CGM,CMA CGM,CMA CGM Zheng He,9706906,215199000,Malta,,,2015,,,399.20,178228,,,https://www.wikidata.org/wiki/Q21657725
+CMA CGM,CMA CGM,IMO 9709207,9709207,,Malta,,,2015,,,190.1,26645,,,https://www.wikidata.org/wiki/Q104034960
+CMA CGM,CMA CGM,CMA CGM Carl Antoine,9729087,,Malta,,,2017,,,299.82,95256,,,https://www.wikidata.org/wiki/Q84264160
+CMA CGM,CMA CGM,CMA CGM Jacques Joseph,9729104,,Malta,,,2017,,,299.91,95256,,,https://www.wikidata.org/wiki/Q84264166
+CMA CGM,CMA CGM,IMO 9729116,9729116,,Malta,,,2018,,,299.84,96223,,,https://www.wikidata.org/wiki/Q84264171
+CMA CGM,CMA CGM,CMA CGM Jean Gabriel,9729128,,Malta,,,2018,,,299,95256,,,https://www.wikidata.org/wiki/Q84264173
+CMA CGM,CMA CGM,IMO 9763710,9763710,,United Kingdom,,,2016,,,177.56,25715,,,https://www.wikidata.org/wiki/Q57313725
+CMA CGM,CMA CGM,Kuo Long,9796509,,Hong Kong,,,2017,,,169.93,18826,,,https://www.wikidata.org/wiki/Q84264267
+CMA CGM,CMA CGM,Kuo Lin,9796511,,The Bahamas,,,2017,,,169.946,18826,,,https://www.wikidata.org/wiki/Q84264270
+CMA CGM,CMA CGM,IMO 9839208,9839208,,France,,,2021,,,399.9,236583,,,https://www.wikidata.org/wiki/Q140701241
+CMA CGM,CMA CGM,IMO 9895006,9895006,,France,,,2022,,,366,153907,,,https://www.wikidata.org/wiki/Q138027004
+CMA CGM,CMA CGM,IMO 9925837,9925837,,Malta,,,2023,,,240.05,60284,,,https://www.wikidata.org/wiki/Q136745427
+CMA CGM,CMA CGM,IMO 9938418,9938418,,Malta,,,2025,,,255,59052,,,https://www.wikidata.org/wiki/Q136745445
+CMA CGM,CMA CGM,IMO 9961283,9961283,,Malta,,,2024,,,204.2,28468,,,https://www.wikidata.org/wiki/Q125946647
+CMA CGM,CMA CGM,IMO 9961312,9961312,,Malta,,,2024,,,204.20,,,,https://www.wikidata.org/wiki/Q134561444

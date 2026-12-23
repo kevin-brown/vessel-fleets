@@ -162,3 +162,87 @@ class WikidataColorLineSpider(WikidataOperatorSpider):
     default_entity_qids = ("Q702833",)
     require_imo = True  # ferries are typed inconsistently; use the IMO number
     default_fleet_slug = "color_line"
+
+
+class WikidataCMACGMSpider(WikidataOperatorSpider):
+    name = "wikidata_cma_cgm"
+    default_operator = "CMA CGM"
+    # CMA CGM, and its container lines APL (American President Lines) and
+    # Mercosul Line.
+    default_entity_qids = ("Q1023867", "Q466438", "Q138792895")
+    require_imo = True  # many ships are typed only as "ship"; use the IMO number
+    default_fleet_slug = "cma_cgm"
+
+
+class WikidataHapagLloydSpider(WikidataOperatorSpider):
+    """Hapag-Lloyd container ships (Hapag-Lloyd Cruises is a separate item)."""
+
+    name = "wikidata_hapag_lloyd"
+    default_operator = "Hapag-Lloyd"
+    default_entity_qids = ("Q819094",)
+    require_imo = True
+    default_fleet_slug = "hapag_lloyd"
+
+
+class WikidataONESpider(WikidataOperatorSpider):
+    """Ocean Network Express, not the NYK, MOL or K Line fleets behind it."""
+
+    name = "wikidata_one"
+    default_operator = "ONE"
+    default_entity_qids = ("Q30642747",)
+    require_imo = True
+    default_fleet_slug = "one"
+
+
+class WikidataEvergreenSpider(WikidataOperatorSpider):
+    name = "wikidata_evergreen"
+    default_operator = "Evergreen"
+    # Evergreen Marine, and a second item for Evergreen Marine Corp. (Taiwan).
+    default_entity_qids = ("Q706946", "Q131882719")
+    require_imo = True
+    default_fleet_slug = "evergreen"
+
+
+class WikidataHMMSpider(WikidataOperatorSpider):
+    name = "wikidata_hmm"
+    default_operator = "HMM"  # formerly Hyundai Merchant Marine
+    default_entity_qids = ("Q486923",)
+    require_imo = True
+    default_fleet_slug = "hmm"
+
+
+class WikidataYangMingSpider(WikidataOperatorSpider):
+    name = "wikidata_yang_ming"
+    default_operator = "Yang Ming"
+    default_entity_qids = ("Q710318",)
+    require_imo = True
+    default_fleet_slug = "yang_ming"
+
+
+class WikidataZIMSpider(WikidataOperatorSpider):
+    name = "wikidata_zim"
+    default_operator = "ZIM"
+    default_entity_qids = ("Q203386",)
+    require_imo = True
+    default_fleet_slug = "zim"
+
+
+class WikidataCOSCOSpider(WikidataOperatorSpider):
+    """COSCO Shipping. OOCL, its subsidiary, is a separate fleet."""
+
+    name = "wikidata_cosco"
+    default_operator = "COSCO"
+    # China COSCO Shipping (group), China Ocean Shipping, COSCO Shipping Lines
+    # and China Shipping Container Lines (merged into the group in 2016).
+    default_entity_qids = ("Q26263180", "Q117286", "Q2677734", "Q1013412")
+    require_imo = True
+    default_fleet_slug = "cosco"
+
+
+class WikidataOOCLSpider(WikidataOperatorSpider):
+    name = "wikidata_oocl"
+    default_operator = "OOCL"
+    # Orient Overseas Container Line, and a second item labelled "OOCL".
+    default_entity_qids = ("Q727161", "Q142275670")
+    require_imo = True
+    default_fleet_slug = "oocl"

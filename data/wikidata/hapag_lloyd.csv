@@ -1,0 +1,23 @@
+fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
+Hapag-Lloyd,Hapag-Lloyd,Seoul Express,9193305,,Germany,,,2000,,,294.05,54465,,,https://www.wikidata.org/wiki/Q84225857
+Hapag-Lloyd,Hapag-Lloyd,Rio Barrow,9216999,,,,,2001,,,274.67,65059,,,https://www.wikidata.org/wiki/Q84054609
+Hapag-Lloyd,Hapag-Lloyd,IMO 9232565,9232565,,Bermuda,,,2002,,,281,46009,,,https://www.wikidata.org/wiki/Q83489947
+Hapag-Lloyd,Hapag-Lloyd,Osaka Express,9320697,,Liberia,,,2007,,,335.47,93750,,,https://www.wikidata.org/wiki/Q2377208
+Hapag-Lloyd,Hapag-Lloyd,IMO 9349526,9349526,636017672,United States,,,2009,,,306,75579,,,https://www.wikidata.org/wiki/Q105765430
+Hapag-Lloyd,Hapag-Lloyd,Hudson Express,9349564,,United States,,,2008,,,306.10,75579,,,https://www.wikidata.org/wiki/Q83489303
+Hapag-Lloyd,Hapag-Lloyd,Frankfurt Express,9450442,218364000,Germany,,,2010,,,335,93750,,,https://www.wikidata.org/wiki/Q52379246
+Hapag-Lloyd,Hapag-Lloyd,Manila Express,9540120,,Germany,,,2024,,,400,229376,,,https://www.wikidata.org/wiki/Q124857316
+Hapag-Lloyd,Hapag-Lloyd,Hanoi Express,9540132,,Germany,,,2023,,,399.9,229376,,,https://www.wikidata.org/wiki/Q124528032
+Hapag-Lloyd,Hapag-Lloyd,IMO 9540144,9540144,,Germany,,,2024,,,399.9,229376,,,https://www.wikidata.org/wiki/Q140701310
+Hapag-Lloyd,Hapag-Lloyd,IMO 9543093,9543093,,Germany,,,2024,,,399.9,229376,,,https://www.wikidata.org/wiki/Q137856497
+Hapag-Lloyd,Hapag-Lloyd,Savannah Express,9665607,,Liberia,,,2013,,,368.47,149475,,,https://www.wikidata.org/wiki/Q83489254
+Hapag-Lloyd,Hapag-Lloyd,Oakland Express,9667174,,Liberia,,,2014,,,368.50,149475,,,https://www.wikidata.org/wiki/Q83489355
+Hapag-Lloyd,Hapag-Lloyd,Copiapo,9687526,636092775,Liberia,,,2014,,,299.9,93685,,,https://www.wikidata.org/wiki/Q84257838
+Hapag-Lloyd,Hapag-Lloyd,Cautin,9687538,636092792,Liberia,,,2014,,,299.9,93685,,,https://www.wikidata.org/wiki/Q84258041
+Hapag-Lloyd,Hapag-Lloyd,Cochrane,9687540,636092793,Liberia,,,2015,,,299.9,93685,,,https://www.wikidata.org/wiki/Q84258098
+Hapag-Lloyd,Hapag-Lloyd,Cauquenes,9687552,636092786,Liberia,,,2015,,,299.9,93685,,,https://www.wikidata.org/wiki/Q83637376
+Hapag-Lloyd,Hapag-Lloyd,Corcovado,9687564,636092798,Liberia,,,2015,,,299.9,93685,,,https://www.wikidata.org/wiki/Q84258150
+Hapag-Lloyd,Hapag-Lloyd,Cisnes,9687576,636092799,Liberia,,,2015,,,299.9,93685,,,https://www.wikidata.org/wiki/Q84258143
+Hapag-Lloyd,Hapag-Lloyd,Coyhaique,9687588,636092814,Liberia,,,2015,,,299.9,93685,,,https://www.wikidata.org/wiki/Q57313991
+Hapag-Lloyd,Hapag-Lloyd,IMO 9943865,9943865,,Germany,,,2024,,,399.9,229376,,,https://www.wikidata.org/wiki/Q133863653
+Hapag-Lloyd,Hapag-Lloyd,IMO 9943889,9943889,,Germany,,,2025,,,399.9,229376,,,https://www.wikidata.org/wiki/Q134303958
