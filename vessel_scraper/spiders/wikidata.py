@@ -179,9 +179,6 @@ class WikidataOperatorSpider(scrapy.Spider):
             if ship_name == ship_qid:
                 # Label service falls back to the QID when it has no label.
                 ship_name = None
-            # Name pattern filter (if pattern given).
-            if self.pattern_re and not self.pattern_re.search(ship_name or ""):
-                continue
             start = b.get("opStart", {}).get("value", "")[:4] or None
             end = b.get("opEnd", {}).get("value", "")[:4] or None
             if ship_qid not in self._partial_items:
@@ -233,8 +230,14 @@ class WikidataOperatorSpider(scrapy.Spider):
                 continue
 
             merged = dict(partial)
-            if not merged.get("ship_name"):
-                merged["ship_name"] = self._pick_label(entity)
+            merged["ship_name"] = (
+                self._official_name(entity)
+                or merged.get("ship_name")
+                or self._pick_label(entity)
+            )
+            # Name pattern filter (if pattern given).
+            if self.pattern_re and not self.pattern_re.search(merged["ship_name"] or ""):
+                continue
             merged.update(self._extract_claims(entity))
             merged["fleet"] = self.operator_label
             merged["operator"] = self.operator_label
@@ -275,6 +278,23 @@ class WikidataOperatorSpider(scrapy.Spider):
         for item in items:
             item["flag"] = self._flag_labels.get(item.get("flag_qid"))
             yield item
+
+    @classmethod
+    def _official_name(cls, entity):
+        """The official name (P1448) that applies today, or None.
+
+        An English or multilingual name wins over one in another language.
+        """
+        statements = (entity.get("claims") or {}).get("P1448", [])
+
+        def language(statement):
+            value = statement.get("mainsnak", {}).get("datavalue", {}).get("value", {})
+            return value.get("language")
+
+        chosen = cls._current_statement(
+            [s for s in statements if language(s) in ("en", "mul")]
+        ) or cls._current_statement(statements)
+        return chosen["mainsnak"]["datavalue"]["value"]["text"] if chosen else None
 
     @staticmethod
     def _pick_label(entity):

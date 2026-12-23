@@ -33,6 +33,7 @@
 
 - **Listed:** some operator statement for the fleet's QIDs is not deprecated and has not ended, the item has no retirement or demolition date, and it passes the class or IMO filter. Owner is ignored.
 - **Flag:** among statements not deprecated or ended, preferred rank first, then the latest start date, then the first listed.
+- **Name:** the official name (P1448), chosen the same way, English or multilingual first. The label is used only when there is no current official name. So a rename needs the old official name ended and the new one added, and a wrong official name shows up in the CSV.
 
 ## Reference formats
 

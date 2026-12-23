@@ -99,7 +99,7 @@ uv run scrapy crawl seafarerindex -a operator="MSC"
 | Field | Meaning |
 |---|---|
 | `fleet` / `operator` | operator name the vessel was listed under |
-| `ship_name` | vessel name |
+| `ship_name` | vessel name. The wikidata spiders use the current official name (`P1448`, chosen like the flag, preferring English or multilingual), and the item's label when there is none |
 | `imo` | IMO ship number |
 | `mmsi` | MMSI |
 | `flag` | flag name (English name from Wikidata for the wikidata spider; name/ISO3 for seafarerindex) |
