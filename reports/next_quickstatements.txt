@@ -47,3 +47,5 @@ Q6718239|P137|Q833903|S854|"https://stenaline.com/about-us/our-ships/stena-scand
 Q10573207|P137|Q833903|S854|"https://stenaline.com/about-us/our-ships/stena-flavia/"|S1476|en:"Stena Flavia - StenaLine.com"|S813|+2026-12-24T00:00:00Z/11
 Q11707872|P137|Q833903|S854|"https://stenaline.com/about-us/our-ships/stena-horizon/"|S1476|en:"Stena Horizon - StenaLine.com"|S813|+2026-12-24T00:00:00Z/11
 Q123166682|P137|Q833903|S854|"https://stenaline.com/about-us/our-ships/stena-forwarder/"|S1476|en:"Stena Forwarder - StenaLine.com"|S813|+2026-12-24T00:00:00Z/11
+Q6718243|P137|Q833903|R0|P580|+1987-04-07T00:00:00Z/11|P582|+2025-11-17T00:00:00Z/11|S854|"https://www.faktaomfartyg.se/stena_germanica_1987.htm"|S1476|sv:"M/S STENA GERMANICA (1987)"|S813|+2026-12-24T00:00:00Z/11
+REMOVE_QUAL|Q6718243|P137|Q833903|P2241|Q107356532
