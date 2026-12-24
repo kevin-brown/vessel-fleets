@@ -100,20 +100,12 @@ Added to your Default environment during this review: `www.dfds.com`, `assets.ct
 
 ## IMO GISIS lookups
 
-[GISIS](https://gisis.imo.org) is the IMO's ship database (free login). It is worth pulling mainly for **flag history**, which the class registers mostly lack: 47 ships have no start date on their current flag. It also shows call sign, MMSI, registered owner, gross tonnage and month of build. Name, flag and owner have a dropdown arrow, which I take to open their history. **Open it before taking the screenshot.** Each IMO number links to the ship's page.
+[GISIS](https://gisis.imo.org) is the IMO's ship database (free login). It is worth pulling mainly for **flag history**, which the class registers mostly lack: 39 of the other ships have no start date on their current flag. It also shows call sign, MMSI, registered owner, gross tonnage and month of build. Name, flag and owner have a dropdown arrow that opens their dated history. **Open those before taking the screenshot.** Already looked up, with changes in the pending batch: Ark Futura, Aspendos, Assos, Britannia, Côte des Dunes, Côte des Flandres, Dardanelles and Dunkerque. Each IMO number links to the ship's page.
 
-### 1. No flag date, and a former name to confirm (16)
+### 1. No flag date, and a former name to confirm (8)
 
 | Ship | IMO | Former names not on Wikidata |
 |---|---|---|
-| Ark Futura (history not yet seen) | [9129598](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9129598) | Dana Futura, Tor Futura |
-| Aspendos Seaways (history not yet seen) | [9322425](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9322425) | UN Pendik |
-| Assos Seaways | [9293416](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9293416) | Saffet Ulusoy |
-| Britannia Seaways | [9153032](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9153032) | Tor Britannia |
-| Côte des Dunes | [9232527](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9232527) | Rodin |
-| Côte des Flandres | [9305843](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9305843) | Berlioz |
-| Dardanelles Seaways | [9322437](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9322437) | UN Trieste |
-| Dunkerque Seaways | [9293076](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9293076) | Maersk Dunkerque |
 | Ephesus Seaways | [9816830](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9816830) | Gothia Seaways |
 | Galata Seaways | [9422134](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9422134) | Cemil Bayülgen |
 | Myra Seaways | [9422122](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9422122) | Cüneyt Solakoglu |
@@ -172,3 +164,4 @@ The last column lists other gaps GISIS could fill.
 | Tarifa Jet | [9150999](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9150999) | former names (Sicilia Jet, Pescara Jet) |
 
 The other 14 ships have a dated flag and nothing else that GISIS would add, apart from owner or build date.
+
