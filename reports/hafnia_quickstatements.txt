@@ -1,0 +1,8 @@
+Q52377449|P571|+2008-04-24T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: HAFNIA SEA (IMO 9357602, class number 08213526)"|S813|+2026-12-24T00:00:00Z/11
+Q52377449|P176|Q13553160|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: HAFNIA SEA (IMO 9357602, class number 08213526)"|S813|+2026-12-24T00:00:00Z/11
+Q52377449|P617|"0403"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: HAFNIA SEA (IMO 9357602, class number 08213526)"|S813|+2026-12-24T00:00:00Z/11
+Q52377449|P8047|Q45|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: HAFNIA SEA (IMO 9357602, class number 08213526)"|S813|+2026-12-24T00:00:00Z/11
+Q52377449|P532|Q26253|P580|+2023-05-11T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: HAFNIA SEA (IMO 9357602, class number 08213526)"|S813|+2026-12-24T00:00:00Z/11
+Q52377449|P532|Q84|P582|+2023-05-11T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: HAFNIA SEA (IMO 9357602, class number 08213526)"|S813|+2026-12-24T00:00:00Z/11
+Q52377449|P2317|"CQUV"|P580|+2023-05-11T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: HAFNIA SEA (IMO 9357602, class number 08213526)"|S813|+2026-12-24T00:00:00Z/11
+Q52377449|P2317|"2AMH9"|P582|+2023-05-11T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: HAFNIA SEA (IMO 9357602, class number 08213526)"|S813|+2026-12-24T00:00:00Z/11
