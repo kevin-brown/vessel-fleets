@@ -1,210 +1,87 @@
-# MSC container fleet: findings
+# MSC container fleet: what is left to find
 
-Updated 24 December 2026. Batches [91056](https://qs-dev.toolforge.org/batch/91056/), [91080](https://qs-dev.toolforge.org/batch/91080/) and [91272](https://qs-dev.toolforge.org/batch/91272/) have run, and a new `next_quickstatements.txt` for 9 ships is waiting to be run. Batch 91272 (693 commands, the register and scrapping records below) is confirmed on Wikidata.
+Updated 24 December 2026. This lists open questions only. `next_quickstatements.txt` (9 ships) is waiting to be run.
 
-## How complete the list is
+In priority order:
 
-[Alphaliner's Top 100](https://alphaliner.axsmarine.com/PublicTop100/) on 24 December 2026 gives MSC **1,037 ships: 792 owned and 245 chartered**, including WEC Lines and Log-In Logistica. The pull of `data/wikidata/msc.csv` made after batch 91080 has **899** ships, so roughly **138** are still missing. The two counts are not exactly like for like: ours includes a few ro-ro and general cargo ships and excludes WEC.
+1. About 138 ships missing from the MSC pull
+2. 23 ships with MSC names whose operator needs a source
+3. 4 ships whose status is unknown or unrecorded
+4. Wikidata problems with no source yet
+5. Dates for old flags, names and operators
 
-[Costamare's containership fleet list](https://www.costamare.com/fleet/containership-fleet-list) names its charterers. It added 23 MSC-chartered ships to batch 91080. KOWLOON (2005, 7,471 TEU) is also listed as chartered to MSC but could not be matched to an IMO number. Other lessors added nothing:
+## 1. Missing ships
 
-- [Seaspan](https://www.seaspancorp.com/operating-fleet/): all 22 ships with MSC names are already covered.
-- [Danaos](https://www.danaos.com): reports 10 charters with MSC (annual report, February 2026) but does not say which ships.
-- [MPC Container Ships](https://www.mpc-container.com/fleet/our-fleet/): the fleet page names no MSC ship or charterer.
-- Global Ship Lease: the site refuses automated requests.
+[Alphaliner](https://alphaliner.axsmarine.com/PublicTop100/) gives MSC 1,037 ships (792 owned, 245 chartered), including WEC Lines and Log-In Logistica. Our pull made after batch 91080 has 899, so roughly 138 are missing. The counts are not exactly like for like: ours includes a few ro-ro and general cargo ships and excludes WEC.
 
-In that pull there are no duplicate or invalid IMO numbers, and every ship batch 91080 gave MSC as operator is there. 22 have names without "MSC". Three have no flag: Etoile (9301469), MSC Athens (9618305) and MSC Athos (9618317); their Equasis histories would settle it.
+What would help: a list naming MSC's chartered ships, or further Equasis fleet lists.
 
-## Register records received
+- **KOWLOON** (2005, 7,471 TEU): Costamare lists it as chartered to MSC, but its IMO number is not known.
+- **Danaos:** reports 10 charters with MSC without naming the ships.
+- **Ships without an MSC name:** WEC Boumeester, Jolly Express, Jolly Blue, Mayar, WEC Vermeer, WEC Van Gogh, WEC Van Ruysdael, WEC Van Rijn, WEC De Hoogh, WEC Corneille, WEC Frans Hals, WEC Mondriaan, WEC Jan Steen, WEC Van Eyck, Gold Kochav, WEC De Kooning and Gold Hoshi. Does MSC operate them, or only manage them?
+- **Not yet delivered (due 2027), to create once in service:** MSC Iskra X, Sneiddon X, Dora, Maria Luisa XXI, Lola XXI, Dora XXI and United Arab Emirates XXI.
 
-The [DNV Vessel Register](https://vesselregister.dnv.com) shows MSC Bari, Genova, La Spezia, Livorno, Rapallo, Ravenna, Savona, Taranto, Trieste and Vigo in operation under those names, in DNV class, managed by CPO Containerschiffreederei. It does not name a charterer, so their operator on Wikidata is unchanged: MSC for Genova, CPO Containerschiffreederei for the other nine, which therefore stay out of the MSC pull. A public source naming MSC as charterer would settle them.
+## 2. MSC names, operator not confirmed
 
-Batch 91272 adds the register as a reference to their DNV register ID, IMO number, flag and call sign, adds classes, official names and referenced tonnage where missing, and moves MSC Savona from the Liberian to the German flag.
+Each needs a public source naming MSC as operator or charterer. Class registers have been checked and do not say.
 
-DNV shows the former MSC Alessia (9225653) as ALESSIA, managed by NSB, under the Liberian flag. Batch 91272 renames it and replaces its Portuguese flag and call sign. It has no operator on Wikidata, and none is added.
+### Managed by CPO Containerschiffreederei
 
-Ten more DNV records came in. Seven of those ships have dropped their MSC names: Navios Nerine (was MSC Atlanta), Santa Loretta (MSC Bruxelles), Matson Waikiki (MSC Cordoba), Madrid Express (MSC Fabiola), Southampton Express (MSC Faustina), Ilona (MSC Ilona) and Santa Vanessa (MSC Tokyo). Batch 91272 renames them in labels and official names. None has MSC as operator on Wikidata. DNV shows only the new name, so where Wikidata had no official name statement for the old one, the ended statement rests on the old label. Etoile, MSC Athens and MSC Athos gain flags.
+One source naming MSC as charterer of this series could settle all ten.
 
-Where Wikidata differed from DNV, batch 91272 now replaces the value and cites DNV. The values replaced had no source, or came from the Port of Hamburg's ship database or German Wikipedia. It changes gross tonnage on 8 ships, length on 10, width on 6 and draught on 14, and ends and replaces the port of registry on 6.
-
-MSC Elsa 3 sank on 25 May 2025 ([gCaptain](https://gcaptain.com/containership-msc-elsa-3-sinks-off-indias-coast-all-24-crew-rescued/)). Wikidata already recorded the sinking, dated 23 May, the day it left port. Batch 91272 corrects the date, adds its retirement and ends MSC Shipmanagement as operator.
-
-Five RINA Register Book records came in (MSC Albany, Altamira, Apollo, Roma and Aurelia). All five trade under MSC names, and batch 91272 adds RINA's flag, call sign, port of registry and other details. RINA shows the owner but no operator or charterer, and none of the five has an operator on Wikidata, so that is unchanged and they stay out of the MSC pull.
-
-- MSC Aurelia is the ro-ro ship formerly named Aurelia. It is now under the Portuguese flag (Madeira), and its owner is Marinvest SRL. Batch 91272 renames it and ends the Italian flag and old call sign.
-- RINA differs from Wikidata on MSC Altamira's tonnage, length and draught, and on the lengths of MSC Apollo and MSC Roma. Batch 91272 replaces those values.
-
-Six more RINA records came in.
-
-- MSC Bosphorus (was NYK Artemis), MSC Calista II (was Calisto) and MSC Tianjin (was GSL Tianjin) trade under MSC names. Batch 91272 renames them and updates flag, call sign and port. Wikidata has other companies as their operators (Columbia Shipmanagement, Peter Döhle and Anglo-Eastern), and RINA names no operator or charterer, so those are unchanged and the three stay out of the MSC pull.
-- MSC Dardanelles is now Maria H. Batch 91272 renames it and ends the old name.
-- MSC Carouge and MSC Geneva are now Jolly Verde and Jolly Bianco, owned by Ignazio Messina. Batch 91272 adds Messina as owner and ends the previous owners on Wikidata (MSC and NSB); RINA gives no dates for that change. Wikidata already has Messina as their operator.
-
-Four Korean Register records came in. The register's ship pages share one address, so all four references point to it, with the ship named in the reference title.
-
-- MSC Agadir and MSC Antigua are now Joel Schulte and Julius Schulte, under the Singapore flag. Batch 91272 renames them and ends the old names.
-- MSC Elba III (was APL Sydney) and MSC Prosperity II (was Hong Prosperity, earlier Easline Ningbo) trade under MSC names. Batch 91272 renames them. The register shows third-party managers (Bernhard Schulte and NSB) and no operator or charterer, so their operator is unchanged and they stay out of the MSC pull.
-
-Both Bureau Veritas ships are settled.
-
-- MSC Qingdao (was OOCL Qingdao) trades under its MSC name. Batch 91272 renames it and replaces its length and draught. BV names no operator or charterer, so it stays out of the MSC pull. The reference points to the BV Fleet search page, which has no address per ship.
-- MSC Texas (IMO 9286243) is not in the BV database, but the IACS file and VesselFinder show it as Conti Makalu. Our pull has a newer MSC Texas (IMO 9318058). Batch 91272 renames the old ship, citing IACS. Its flag is unchanged.
-
-The ABS record for Maersk Boston came in. MSC is not its current operator: it traded as Boston from 2010 to 2012, and Wikidata already records MSC's operation then as ended. The ABS owner page shows Maersk A/S as owner. The new file adds exact dates from ABS for the name and flag changes, the two earlier periods as Maersk Boston, and ABS's length.
-
-Lloyd's Register pulls were not working, so its seven ships were settled from [EU MRV](https://mrv.emsa.europa.eu/#public/emission-report) reports and US Coast Guard records instead.
-
-| IMO | Now | Before | MRV company, 2025 |
-|---|---|---|---|
-| 9085558 | Karlskrona | MSC Karlskrona | (2024: Selden Marine) |
-| 9304734 | MSC Agata III | Saint Nikolaos, then Cindy | Darina Oceanway |
-| 9246346 | MSC Erminia III | E.R. Elsfleth, then Elizabeth | Dorota Oceanway |
-| 9618276 | Ruby Tower | MSC Agrigento | Zodiac Maritime |
-| 9618288 | Emerald Tower | MSC Alghero | Zodiac Maritime |
-| 9135638 | Med Mersin | MSC Jeanne | Medlog Shipping |
-| 9256365 | Med Cesme | Durande, then MSC Turin II | Medlog Shipping |
-
-MSC Agata III and MSC Erminia III carry MSC names, but their companies are single-ship firms and no source seen names MSC as operator, so their operator is unchanged. Med Mersin and Med Cesme are with Medlog, which belongs to the MSC group; their operator is also unchanged. Name change years come from the MRV reporting year.
-
-## Class register pulls
-
-**1 ship** to pull, grouped by class society. The class comes from [IACS Vessels in Class](https://iacs.org.uk/membership/vessels-in-class), snapshot of 17 December 2026. Some are new leads: they have MSC names in that file but are not in our pull. Cruise ships are left out, but a lead may still be a car carrier or another non-cargo ship, or carry an out-of-date name.
-
-For each ship, send whatever the register shows: current and former names, flag and port of registry, owner and manager, class status, and any dates. Search by IMO number. Within each register, ships are in priority order. "Name in IACS file" is shown only where it differs; some of those are older names.
-
-### ClassNK (1)
-
-| IMO | Ship | To settle | Name in IACS file | Class status |
-|---|---|---|---|---|
-| 9286449 | MSC HOGGAR | Still under an MSC name? |  |  |
-
-### Not in the IACS list (1)
-
-No member society lists these, and the scrapping lists do not name them.
-
-| IMO | Ship |
-|---|---|
-| 9000601 | MSC Napoli |
-
-### Settled by the NGO Shipbreaking Platform lists, no pull needed
-
-| IMO | Name when scrapped | Arrived at the breakers |
+| IMO | Ship | Operator on Wikidata |
 |---|---|---|
-| 9003483 | MSC Amy | 2012 |
-| 9007506 | MSC Brooke | 2012 |
-| 9008548 | Palermo | 2012 |
-| 9057135 | MSC Prospect | 2012 |
-| 9030723 | MSC Antwerp | 2013 |
-| 9073995 | MSC Catania | 2013 |
-| 9103697 | MSC Venezuela | 2013 |
-| 9122411 | MSE | 2013-03 |
-| 9003304 | MSC Anafi | 2014 |
-| 9005546 | Leuc | 2014 |
-| 9074004 | MSC Socotra | 2014 |
-| 9128207 | Fuji | 2014 |
-| 9231781 | MSC Panama | 2016-11 |
-| 9275634 | Roman | 2017-02 |
-| 9236547 | Florida 1 | 2017-10 |
-| 9062960 | MSC KERRY | 2023-06 |
-| 8608200 | MSC LEVINA | 2023-10 |
-| 8521402 | MSC ANNAMARIA | 2024-08 |
-| 8413875 | MSC GABRIELLA | 2024-09 |
-| 8512906 | MSC ADELE | 2024-10 |
-| 9129873 | MSC ALEXA | 2024-10 |
-| 8201636 | MSC MALIN | 2024-11 |
-| 9129885 | MSC RAFAELA | 2024-11 |
-| 8512891 | MSC AUGUSTA | 2024-12 |
-| 9004231 | MSC ESHA F | 2025-01 |
+| 9461386 | MSC Genova | MSC, but DNV shows only CPO |
+| 9461441 | MSC Bari | CPO |
+| 9461403 | MSC La Spezia | CPO |
+| 9461427 | MSC Livorno | CPO |
+| 9484455 | MSC Rapallo | CPO |
+| 9484431 | MSC Ravenna | CPO |
+| 9460356 | MSC Savona | CPO |
+| 9475258 | MSC Taranto | CPO |
+| 9484479 | MSC Trieste | CPO |
+| 9480227 | MSC Vigo | CPO |
 
-MSC Gabriella (8413875) had no Wikidata item; batch 91272 created it ([Q142973692](https://www.wikidata.org/wiki/Q142973692)). Seven container ships on the Equasis lists also have none, but are not yet delivered (due 2027): MSC Iskra X, Sneiddon X, Dora, Maria Luisa XXI, Lola XXI, Dora XXI and United Arab Emirates XXI. Create them once delivered. MSC Rita (9289116) is not in the DNV register or these lists; its fate is unknown and Wikidata is unchanged.
+### Others
 
-### Settled by the IACS file, no pull needed
+| IMO | Ship | Operator on Wikidata |
+|---|---|---|
+| 9619438 | MSC Albany | none |
+| 9619426 | MSC Altamira | none |
+| 9247730 | MSC Apollo | none |
+| 9304447 | MSC Roma | none |
+| 9256470 | MSC Qingdao | none |
+| 9247742 | MSC Bosphorus | Columbia Shipmanagement |
+| 9285471 | MSC Tianjin | Anglo-Eastern |
+| 9306067 | MSC Calista II | Peter Döhle |
+| 9328493 | MSC Elba III | none |
+| 9256418 | MSC Prosperity II | none |
+| 9304734 | MSC Agata III | none |
+| 9246346 | MSC Erminia III | Zeaborn |
+| 7602120 | MSC Aurelia (ro-ro) | none |
 
-| IMO | Ship | Class society | Class withdrawn | Reason |
-|---|---|---|---|---|
-| 9241475 | MSC BALTIC III | Lloyd's Register | 2026-05-05 | Sold for recycling (scrap) |
-| 9123221 | MSC Elsa 3 | Bureau Veritas | 2025-10-16 | Casualty |
-| 8918057 | MSC Grace | Bureau Veritas | 2024-06-25 | Sold for recycling (scrap) |
-| 8201624 | MSC IRIS | Bureau Veritas | 2024-08-08 | Sold for recycling (scrap) |
-| 8413887 | MSC LUCIA | DNV | 2023-06-02 | Sold for recycling (scrap) |
+## 3. Status unknown or unrecorded
 
-## Equasis lookups needed
-
-Ordered by how much each would change the list. Search by IMO number at [equasis.org](https://www.equasis.org). For each ship, send the Ship History page (names, flags and companies with dates). None of these ships is on the four company fleet lists received so far, so a history showing another MSC company as manager would also point to a fleet list worth sending.
-
-[VesselFinder](https://www.vesselfinder.com) was checked on 24 December 2026 for 48 ships then unconfirmed (MSC Kleven is since confirmed by Costamare). It is a lead, not a reference, so nothing here has been added to Wikidata.
-
-### 1. Still trading under an MSC name (16)
-
-The most likely to be missing from Wikidata's MSC fleet. A history confirms it.
-
-| IMO | Ship | Flag | Last position | Company previously in record |
-|---|---|---|---|---|
-| 9247730 | MSC APOLLO | Cyprus | 4 days ago |  |
-| 9241475 | MSC BALTIC III | Liberia | 55 days ago |  |
-| 9461386 | MSC GENOVA | Germany | 2 days ago | Wikidata says MSC operates it |
-| 9461403 | MSC LA SPEZIA | Germany | 3 min ago |  |
-| 9461427 | MSC LIVORNO | Germany | 2 min ago |  |
-| 9619438 | MSC ALBANY | Liberia | 0 min ago | ASM Maritime BV |
-| 9619426 | MSC ALTAMIRA | Liberia | 2 min ago | ASM Maritime BV |
-| 9461441 | MSC BARI | Liberia | 2 days ago | Kommanditgesellschaft MS "CPO NAPOLI" Offen Reederei UG (haftungsbeschraenkt) & Co. |
-| 9286449 | MSC HOGGAR | Turkey | 1 min ago | BAYRAKTAR GEMI ISLETMECILIGI VE KIRALAMA A.S |
-| 9484455 | MSC RAPALLO | Liberia | 2 hours ago | Kommanditgesellschaft MS "CPO VENEZIA" Offen Reederei GmbH & Co. |
-| 9484431 | MSC RAVENNA | Liberia | 9 days ago | Kommanditgesellschaft MS "CPO ANCONA" Offen Reederei GmbH & Co. |
-| 9304447 | MSC ROMA | Liberia | 4 hours ago | TECHNOMAR SHIPPING INC-LIB |
-| 9460356 | MSC SAVONA | Germany | 4 hours ago | Kommanditgesellschaft MS "2. CPO Savona" Offen Reederei UG (haftungsbeschraenkt) & Co. |
-| 9475258 | MSC TARANTO | Liberia | 6 hours ago | Kommanditgesellschaft MS "CPO PALERMO" Offen Reederei GmbH & Co. |
-| 9484479 | MSC TRIESTE | Malta | 14 days ago | Kommanditgesellschaft MS "CPO TRIESTE" Offen Reederei GmbH & Co. |
-| 9480227 | MSC VIGO | Germany | 41 hours ago | Kommanditgesellschaft MS "CPO VIGO" Offen Reederei UG (haftungsbeschraenkt) & Co. |
-
-### 2. Trading under another name (13)
-
-Some may have left MSC; others may still be chartered. A history shows which.
-
-| IMO | Was | Now | Flag | Last position |
-|---|---|---|---|---|
-| 9225653 | MSC Alessia | ALESSIA | Liberia | 2 days ago |
-| 9345972 | MSC Atlanta | NAVIOS NERINE | Cyprus | 47 min ago |
-| 9290567 | MSC Bruxelles | SANTA LORETTA | Germany | 6 days ago |
-| 9349801 | MSC Cordoba | MATSON WAIKIKI | Liberia | 1 min ago |
-| 9447847 | MSC Fabiola | MADRID EXPRESS | Singapore | 2 hours ago |
-| 9447885 | MSC Faustina | SOUTHAMPTON EXPRESS | Portugal | 2 days ago |
-| 9225641 | MSC Ilona | ILONA | Liberia | 2 days ago |
-| 9085558 | MSC Karlskrona | KARLSKRONA | Liberia | 16 hours ago |
-| 9286243 | MSC Texas | CONTI MAKALU | Liberia | 2 min ago |
-| 9295361 | MSC Tokyo | SANTA VANESSA | Liberia | 3 days ago |
-| 9313905 | MV Mærsk Boston | MAERSK BOSTON | Denmark | 2 min ago |
-| 9619464 | Msc Agadir | JOEL SCHULTE | Singapore | 40 hours ago |
-| 9619476 | Msc Antigua | JULIUS SCHULTE | Singapore | 10 days ago |
-
-### 3. Shown as not in service, or with no page (18)
-
-Probably scrapped or lost. Lowest priority for the fleet list.
-
-| IMO | Ship | Name on VesselFinder | Last flag |
+| IMO | Ship | What is known | What is needed |
 |---|---|---|---|
-| 9003483 | MSC Amy | MSC AMY | Panama |
-| 9003304 | MSC Anafi | MSC ANAFI | Liberia |
-| 9030723 | MSC Antwerp | MSC ANTWERP | Hong Kong |
-| 9007506 | MSC Brooke | MSC BROOKE | Panama |
-| 9073995 | MSC Catania | MSC CATANIA | United Kingdom |
-| 9122411 | MSC China | MSE | Comoros |
-| 9005546 | MSC Dalton | LEUC | United Kingdom |
-| 9123221 | MSC Elsa 3 | MSC ELSA 3 | Liberia |
-| 9236547 | MSC Florida | FLORIDA 1 | Saint Kitts & Nevis |
-| 9128207 | MSC Fuji | FUJI | Togo |
-| 9000601 | MSC Napoli | no page |  |
-| 9008548 | MSC Palermo | PALERMO | Liberia |
-| 9231781 | MSC Panama | MSC PANAMA | United Kingdom |
-| 9057135 | MSC Prospect | MSC PROSPECT | Antigua & Barbuda |
-| 9289116 | MSC Rita | ERICA | Comoros |
-| 9275634 | MSC Romanos | ROMAN | Comoros |
-| 9074004 | MSC Socotra | MSC SOCOTRA | Panama |
-| 9103697 | MSC Venezuela | MSC VENEZUELA | United Kingdom |
+| 9286449 | MSC Hoggar | ClassNK class in the IACS list; VesselFinder shows the Turkish flag | ClassNK register record, and who operates it |
+| 9289116 | MSC Rita | Not in the DNV register or scrapping lists. Wikidata has MSC SRL as operator. VesselFinder shows the name Erica, not in service | Whether it was renamed, scrapped or lost |
+| 9241475 | MSC Baltic III | IACS: class withdrawn 5 May 2026, sold for recycling. Wikidata records no scrapping and has Reederei Nord as operator | A source that it was scrapped, and whether MSC operated it |
+| 9000601 | MSC Napoli | In no class society's list. Two Wikidata items share the IMO number ([MSC Napoli](https://www.wikidata.org/wiki/Q257257) and [CMA CGM Normandie](https://www.wikidata.org/wiki/Q83564833)), and neither records what became of it | A source for its loss, and a check that the two items are one ship |
 
-### 4. Flags: dates only (209)
+## 4. Wikidata problems with no source yet
 
-Batch 91080 ended the old flag with an unknown date. The EU emissions reports for 2018-2025 give each ship's port of registry by reporting year, which narrows some changes but gives no dates: 37 ships have the old flag in one year and the new flag in a later one, 120 have only one side, and 52 have neither. Ships with the least information are listed first.
+- **Conti Makalu** (9286243, formerly MSC Texas) has two current flags, Malta and Germany. VesselFinder shows Liberia.
+- **[MSC Malin](https://www.wikidata.org/wiki/Q52326497)** has one official name statement (Tavira) holding two periods, and **[Fuji](https://www.wikidata.org/wiki/Q52343958)** has one (Conti Albany) holding three.
+- **Labels in other scripts** (144) still show old names.
+- **Manager as operator:** some MSC operator statements rest on a Shipmanagement or SRL fleet list where Equasis shows MSC only as safety (ISM) manager.
+
+## 5. Dates only
+
+The current values are recorded; only the dates of change are missing. Equasis ship histories would give them.
+
+- **Renames** (392) and **previous operators** (58) ended with no date.
+- **Flags** (209), below. EU emissions reports give the port of registry by reporting year, which narrows some changes but gives no date. Ships with the least information are first.
 
 | IMO | Ship | New flag | Old flag last reported | New flag first reported |
 |---|---|---|---|---|
@@ -419,36 +296,3 @@ Batch 91080 ended the old flag with an unknown date. The EU emissions reports fo
 | 9337444 | MSC Uberty VIII | Cyprus | 2024 | 2025 |
 
 [Paris MoU](https://parismou.org/inspection-search) and [Tokyo MoU](https://apcis.tmou.org/public/) record the flag at each port inspection, which would narrow these much further. Both were tried on 24 December 2026 and neither can be searched automatically: Tokyo MoU needs a CAPTCHA, and the Paris MoU search (THETIS) sends its files to an EMSA sign-in. Search them by hand in a browser.
-
-### 5. Lowest value
-
-- **Renames (392) and previous operators (58):** dates only.
-- **Ships without an MSC name, left out of batch 91080:** WEC BOUMEESTER, JOLLY EXPRESS, JOLLY BLUE, MAYAR, WEC VERMEER, WEC VAN GOGH, WEC VAN RUYSDAEL, WEC VAN RIJN, WEC DE HOOGH, WEC CORNEILLE, WEC FRANS HALS, WEC MONDRIAAN, WEC JAN STEEN, WEC VAN EYCK, GOLD KOCHAV, WEC DE KOONING, GOLD HOSHI. A history would show whether MSC operates them or only manages them.
-
-## What batch 91080 did
-
-- **Sources:** four Equasis fleet lists (MSC Mediterranean Shipping Co, Geneva; MSC Shipmanagement Ltd; Mediterranean Shipping Co SRL; MSC Ship Management HK Ltd), 11 ship histories, and Costamare's fleet list.
-- **Coverage:** 892 ships from the lists plus the ship histories, with 53 new items.
-- **Changes:** 392 renames, 210 flags ended and replaced, 58 previous operators ended.
-- **Hong Kong list:** 6 entries. Five MSC ships are in batch 91080; GOLD HOSHI, a car carrier, is not.
-
-## Judgement calls made in batch 91080
-
-- **Manager as operator:** ships on a Shipmanagement or SRL list with an MSC name are treated as MSC-operated, though Equasis shows MSC only as safety (ISM) manager for some.
-- **Ranks:** on MSC Acapulco IV, MSC Nassau IV, MSC Rachel F and Sardinia, batch 91080 set the ended preferred name (and Nassau's ended preferred flag) to normal.
-- **Conti Lyon:** on MSC Suape VII batch 91080 removed the unsourced 2015 English name statement by its ID and recreated it, ended.
-- **Unknown dates:** fleet lists show only what is true now, so old names, flags and operators are ended with no date.
-- **Left out:** 8 ships dated after today, and GNV CRISTAL, GNV ATLAS, MSC DRAGON, MSC ORCHESTRA, MSC OCEAN ONE (not cargo ships). The future ones are worth adding once delivered.
-- **Labels in other scripts** (144) still show old names.
-- **Container loss of MSC Zoe in 2019** (Q60553742) has MSC as operator on Wikidata. It is an event, not a ship. It is unchanged.
-
-## Left for later
-
-[MSC Malin](https://www.wikidata.org/wiki/Q52326497) has one official name statement (Tavira) holding two periods, and [Fuji](https://www.wikidata.org/wiki/Q52343958) has one (Conti Albany) holding three. Both predate batch 91272. Neither statement has a source, so they were not split.
-
-## Sources
-
-- [EU THETIS-MRV emission reports](https://mrv.emsa.europa.eu/#public/emission-report), 2024 and 2025, published 23 December 2026
-- [US Coast Guard PSIX](https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx)
-- NGO Shipbreaking Platform annual lists, 2018-2020 and 2022-2025 (2021 could not be downloaded)
-- Equasis company fleet lists and ship histories supplied on 24 December 2026.
