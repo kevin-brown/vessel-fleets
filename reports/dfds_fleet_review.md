@@ -108,11 +108,11 @@ The column lists what Wikidata lacks and a class register usually holds. Fields 
 | RINA | Athena Seaways | 9350680 | — |
 | RINA | Belgia Seaways | 9188233 | Port of registry |
 | RINA | Ciudad de Valencia | 9869722 | Yard number |
-| RINA | Eos | 9132014 | **Current name (IACS still had Eurocargo Sicilia)**; yard number, port of registry |
+| RINA | Eos | 9132014 | Checked on 24 December; changes are in the pending batch |
 | RINA | King Seaways | 8502406 | — |
 | RINA | Princess Seaways | 8502391 | — |
 | RINA | Regina Seaways | 9458535 | — |
-| RINA | Sirena Seaways | 9212163 | **Whether it is still in class (IACS shows it withdrawn)**; former names (Dana Sirena, Baie de Seine) |
+| RINA | Sirena Seaways | 9212163 | Checked on 24 December; changes are in the pending batch |
 | RINA | Victoria Seaways | 9350721 | — |
 | Bureau Veritas | Caesarea Trader | 9117985 | Former names (Commodore Goodwill); yard number |
 | Bureau Veritas | Côte d'Albâtre | 9320128 | — |
