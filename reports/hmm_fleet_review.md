@@ -2,12 +2,11 @@
 
 ## Ships that would benefit from a class register pull
 
-88 ships, grouped by the register to search. Within each, the ships missing the most come first. "Everything" means all of: call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date.
+82 ships, grouped by the register to search. Within each, the ships missing the most come first. "Everything" means all of: call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date.
 
 | Register | Ships |
 |---|--:|
 | Korean Register | 78 |
-| DNV | 6 |
 | Lloyd's Register | 4 |
 
 ### Korean Register
@@ -92,17 +91,6 @@
 | Hyundai Forward | 9330707 | beam |
 | Hyundai Goodwill | 9347607 | beam |
 | Hyundai Unity | 9330719 | beam |
-
-### DNV
-
-| Ship | IMO | Missing |
-|---|---|---|
-| Seaspan Beauty | 9713349 | beam |
-| Seaspan Bellwether | 9713363 | beam |
-| Seaspan Bravo | 9685322 | beam |
-| Seaspan Breeze | 9685358 | beam |
-| Seaspan Brightness | 9685346 | beam |
-| Seaspan Brilliance | 9685334 | beam |
 
 ### Lloyd's Register
 
@@ -368,6 +356,16 @@ Already pulled, or not shown there. These need a statement from the company or a
 - The same pages list 63 non-container ships, not reviewed.
 - HMM Mombasa was reported sold to PanStar in 2026. Ex Hyundai Honour (9473731) and ex Hyundai Ambition (9475703) trade under other names. None was in the batch.
 
+## DNV ID and measurement batch
+
+`next_quickstatements.txt`: 81 lines on the 13 ships with register screenshots. Previewed with no failures, not yet run.
+
+- **DNV IDs** for HMM Ivy, Leaf, Ocean and Sky. The six Seaspan ships and Marina One already had theirs.
+- **Net tonnage, depth, draft** from the register records, and **TEU** from HMM's list.
+- **Seaspan port of registry:** Hong Kong is ended in the month the flag changed, which is inferred, and Singapore added.
+- **Seaspan build dates:** DNV's exact date is added beside the year-only value cited to ONE's fleet list, which stays.
+- **Not added:** existing draft and length values that differ slightly from the register, owners and managers.
+
 ## Class register batch
 
 Run as [batch 91244](https://qs-dev.toolforge.org/batch/91244/): 61 lines on seven ships, from the screenshots of ABS, ClassNK, DNV and RINA records. All verified on Wikidata.
@@ -495,9 +493,9 @@ The last column is what Wikidata still lacks and a classification society's regi
 | LORRAINE | 9311763 | 2,741 | Liberia | 2006 | Q83585154 | operator, flag | Lloyd's Register | call sign, deadweight, beam |
 | MARINA ONE | 9360269 | 2,741 | Liberia | 2007 | Q84261360 | operator, flag, name, history | RINA | — |
 | SEABREEZE | 9472579 | 2,553 | Liberia | 2010 | Q105768781 | operator, flag, name | ClassNK | — |
-| SEASPAN BEAUTY | 9713349 | 10,100 | Singapore | 2015 | Q84254158 | operator, flag, history | DNV | beam |
-| SEASPAN BELLWETHER | 9713363 | 10,100 | Singapore | 2015 | Q84254164 | operator, flag, history | DNV | beam |
-| SEASPAN BRAVO | 9685322 | 10,100 | Singapore | 2014 | Q84253617 | operator, owner, flag, history | DNV | beam |
-| SEASPAN BREEZE | 9685358 | 10,100 | Singapore | 2014 | Q83632067 | operator, owner, flag, history | DNV | beam |
-| SEASPAN BRIGHTNESS | 9685346 | 10,100 | Singapore | 2014 | Q84253619 | operator, owner, flag, history | DNV | beam |
-| SEASPAN BRILLIANCE | 9685334 | 10,000 | Singapore | 2013 | Q83638053 | operator, flag, history | DNV | beam |
+| SEASPAN BEAUTY | 9713349 | 10,100 | Singapore | 2015 | Q84254158 | operator, flag, history | DNV | in next batch |
+| SEASPAN BELLWETHER | 9713363 | 10,100 | Singapore | 2015 | Q84254164 | operator, flag, history | DNV | in next batch |
+| SEASPAN BRAVO | 9685322 | 10,100 | Singapore | 2014 | Q84253617 | operator, owner, flag, history | DNV | in next batch |
+| SEASPAN BREEZE | 9685358 | 10,100 | Singapore | 2014 | Q83632067 | operator, owner, flag, history | DNV | in next batch |
+| SEASPAN BRIGHTNESS | 9685346 | 10,100 | Singapore | 2014 | Q84253619 | operator, owner, flag, history | DNV | in next batch |
+| SEASPAN BRILLIANCE | 9685334 | 10,000 | Singapore | 2013 | Q83638053 | operator, flag, history | DNV | in next batch |
