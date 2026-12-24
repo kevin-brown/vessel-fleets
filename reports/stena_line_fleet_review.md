@@ -101,21 +101,25 @@ These ships are no longer in the fleet.
 
 ## Class register batch
 
-`reports/next_quickstatements.txt` has 42 lines for seven ships, from DNV (Mistral, Stena Connecta, Ebba, Danica) and RINA (Mega Serena, Stena Forwarder, Horizon) register pages. It has **not** been run.
+`reports/next_quickstatements.txt` has 55 lines for seven ships, from DNV (Mistral, Stena Connecta, Ebba, Danica) and RINA (Mega Serena, Stena Forwarder, Horizon) register pages. It has **not** been run.
 
 - **Builders:** Stena Connecta and Danica get the Wikidata items for the Weihai shipyard and for Normed (Chantiers du Nord et de la Méditerranée). Both are my matching of DNV's wording.
 - **Mega Serena's old Swedish call sign and MMSI** get an end date of June 2021. I inferred it from when the Swedish flag ended. RINA gives no current MMSI.
 - **Stena Horizon:** the RINA page is the November 2026 edition and shows Cyprus, port Limassol and call sign 5BPH6. Wikidata has the Danish flag from December 2026, so these are left out. Its call sign on Wikidata, IBPT, is an old Italian one.
 - **RINA links:** matched to ships by the order you sent them.
-- **Gross tonnage is unchanged** where the register differs from Wikidata's unreferenced figure. It needs your decision.
+- **Figures replaced:** the batch removes these unreferenced values and adds the register's, with its reference.
 
-| Ship | Register | Wikidata |
-|---|---|---|
-| Stena Danica | 29,289 | 28,727 |
-| Mega Serena | 39,196 | 39,191 |
-| Stena Forwarder | 21,966 | 21,970 |
-| Stena Horizon | 27,522 | 27,552 |
+| Ship | Value | Wikidata | Register |
+|---|---|---|---|
+| Stena Danica | gross tonnage | 28,727 | 29,289 (DNV) |
+| Stena Danica | length (m) | 155 | 154.89 (DNV) |
+| Mega Serena | gross tonnage | 39,191 | 39,196 (RINA) |
+| Stena Forwarder | gross tonnage | 21,970 | 21,966 (RINA) |
+| Stena Horizon | gross tonnage | 27,552 | 27,522 (RINA) |
+| Stena Horizon | length (m) | 186 | 186.54 (RINA) |
 
+- **Kept:** the Mega Serena and Forwarder lengths, which already have references and differ from RINA by a few centimetres.
+- **Stena Danica** also gets DNV's build date, 11 February 1983.
 - **Yard numbers:** an earlier version of the list said Ebba, Estelle and Futura lacked one. It is on their builder statement.
 
 ## Next
