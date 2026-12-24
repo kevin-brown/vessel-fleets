@@ -1,0 +1,82 @@
+# Stena Line fleet review, 24 December 2026
+
+## Ships that would benefit from an Equasis pull
+
+For each ship, the useful screenshot is its Equasis ship history (flag and name, with dates).
+
+**Worth doing first.** The flag history has a real gap.
+
+| Ship | IMO | What is unknown |
+|---|---|---|
+| Stena Germanica | 9145176 | Flag before it moved to Gothenburg in 2010, and the date it became Swedish. Wikidata has one undated Swedish flag |
+| Stena Forwarder | 9645396 | Flags through its charters from 2016 to 2023. Wikidata has one undated Danish flag |
+| Stena Hibernia | 9121637 | Start of the Dutch period (1996 delivery or later) |
+| Skåne | 9133915 | Whether it was always Swedish. It was delivered to an owner "c/o" a US trust company |
+
+**Lower value.** Probably one flag all along, so Equasis would mostly add a start date.
+
+| Ship | IMO | Note |
+|---|---|---|
+| Stena Ebba | 9863003 | Danish from December 2022. It was delivered to a Cyprus company in September, so there may be an earlier Cyprus flag |
+| Stena Danica | 7907245 | Undated Swedish flag |
+| Stena Jutlandica | 9125944 | Undated Swedish flag |
+| Stena Transporter | 9469376 | Undated Dutch flag |
+| Mistral | 9183788 | Undated Finnish flag. The charter is about to end |
+
+## Result
+
+- The current list (32 ships) matches the ships on Stena Line's own [fleet page](https://stenaline.com/about-us/our-ships/) except for one: **Mistral** (IMO 9183788), chartered from Godby Shipping, is missing.
+- I found no ship on the list that should come off, and no current flag that needs changing.
+- The batch is in `reports/next_quickstatements.txt`: 49 lines on 17 ships. It has **not** been run.
+
+## What the batch does
+
+| Change | Ships |
+|---|---|
+| Adds Stena Line as operator | Mistral |
+| Adds or dates flag periods | Stena Hollandica, Britannica, Transit, Adventurer, Estrid, Estelle, Ebba, Scandinavica, Flavia, Hibernia, Mecklenburg-Vorpommern |
+| Adds or dates official names, including former names | Stena Flavia, Horizon, Scandinavica, Germanica, Spirit, Hibernia |
+| Adds a company-page reference to unreferenced operator statements | Stena Transporter, Transit, Estrid, Estelle, Ebba, Hollandica, Scandinavica, Flavia, Horizon, Forwarder |
+| Adds an EU MRV reference to the flag | Mistral |
+
+It lints with no errors, and the preview shows no failing lines. It changes no current flag. The only change of current operator is Mistral's.
+
+## Judgement calls
+
+- **Mistral is added although it is leaving.** Stena Line [said on 15 October](https://news.cision.com/stena-line/r/stena-line-to-acquire-vessel-and-make-changes-to-its-network,c4408974) it goes back at the end of the year. It is still on the company's route page today. Once it has left, its operator statement needs an end date.
+- **Flag dates come mostly from [Fakta om Fartyg](https://www.faktaomfartyg.se)**, a Swedish ship register, not from Equasis. If Equasis disagrees, Equasis wins.
+- **Inferences from that source:**
+  - Stena Adventurer's UK start date rests on "home port London" at delivery.
+  - Stena Estrid's first flag is given as Welsh, home port Cardiff, which I recorded as the United Kingdom.
+  - Mecklenburg-Vorpommern's German period and Stena Hibernia's Dutch period have an end date only.
+- **Source typo:** the Stena Transit page gives IMO 9469398. The ship is 9469388. The name, build date and Dutch flag match.
+- **Company pages were not used for flags.** Some are out of date (Stena Foreteller shows Danish, Stena Horizon Italian).
+- **Stena Horizon's Danish flag from December 2026** is already sourced to Equasis on Wikidata. The Ferry Site still shows Cyprus. I left it as it is.
+
+## Left out of the fleet
+
+| Ship | Why |
+|---|---|
+| Aurora Botnia | Run by Wasaline, which Stena Line bought in February 2026 and keeps as its own brand. See the question below |
+| Morocco Star, Morocco Sun, Stena Europe | Africa Morocco Link, where Stena Line holds [49 percent](https://news.cision.com/stena-line/r/new-managing-director-for-aml-appointed,c4127177) |
+| Thuleland | Charter ended; The Ferry Site gives 6 December |
+| Drotten | [Chartered](https://news.cision.com/stena-line/r/stena-line-charters-ms-drotten-from-gotlandsbolaget,c4438663) from early January 2027, so not yet |
+| Stena Forecaster, Stena Shipper | Stena RoRo ships working for CMA CGM and CoTuNav |
+| Stena Nautica, Stena Vinga | Sold in 2026 |
+| Color Line's ships | The purchase awaits regulatory approval, and Color Line is to stay a separate business |
+
+## Questions for you
+
+1. **Should Wasaline count as Stena Line?** If yes, the simplest fix is to add the Wasaline operator item to the Stena Line spider, which would bring in Aurora Botnia (IMO 9878319). I changed nothing.
+
+## Noticed but not changed
+
+These are outside this fleet.
+
+- Stena Shipper (IMO 9503639) still shows an Italian flag on Wikidata. EU MRV for 2025 gives Odense.
+- Stena Europe (IMO 7901760) shows a UK flag. EU MRV gives Limassol.
+- Mega Serena (IMO 7907659, ex Stena Vision) has its past Stena Line statements deprecated instead of ended.
+
+## Next
+
+Run the batch in QuickStatements 3 and send me the batch number, and I will verify it and re-run the spider.
