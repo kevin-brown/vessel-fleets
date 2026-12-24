@@ -1,7 +1,3 @@
 # Stena Line fleet: still to source, 24 December 2026
 
-## Other sources
-
-| Ship | IMO | Needed |
-|---|---|---|
-| Stena Horizon | 9332559 | Danish port of registry (RINA's November 2026 edition still shows Cyprus) |
+Nothing is left to source. The last items are sourced in `next_quickstatements.txt`, waiting to be run.
