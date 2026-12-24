@@ -6,9 +6,6 @@ Highest priority first. For each, a screenshot of the ship history page: names, 
 
 | Priority | Ship | IMO | What it settles |
 |--:|---|---|---|
-| 1 | Hyundai Goodwill | 9347607 | HMM calls it Hyundai Goodwill, Equasis HMM Goodwill: name history |
-| 1 | HMM Lime | 9998511 | Not on HMM's list; added on HMM as commercial manager alone |
-| 1 | Hyundai (HMM) Integral | 9347592 | Owned by HMM but not on its list: history and whether it still trades for HMM |
 | 2 | Hyundai Respect | 9475674 | Not on HMM list or company pages: current name, flag and manager |
 | 2 | Hyundai Smart | 9475686 | Not on HMM list or company pages: current name, flag and manager |
 | 2 | Hyundai Speed | 9475698 | Not on HMM list or company pages: current name, flag and manager |
@@ -85,7 +82,7 @@ Highest priority first. For each, a screenshot of the ship history page: names, 
 | 5 | HMM Vancouver | 9463085 | New item: no flag history, MMSI or tonnage |
 | 5 | Hyundai Grace | 9330721 | New item: no flag history, MMSI or tonnage |
 
-Priority 1 and 2 decide which ships belong in the fleet or what they are called. 3 and 4 date changes the batch leaves undated. 5 fills in new items.
+Priority 2 decides which ships belong in the fleet. 3 and 4 date changes the batch leaves undated. 5 fills in new items.
 
 ## Questions Equasis cannot answer
 
@@ -112,13 +109,14 @@ Already pulled, or not shown there. These need a statement from the company or a
 
 - [HMM's vessel fleet page](https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do), printed 23 December 2026, lists **95 ships and 994,444 TEU**, chartered ships included. `data/wikidata/hmm.csv` holds 12.
 - Equasis company pages for HMM Co Ltd and HMM Ocean Service list 85 container ships, 82 of them on HMM's list. Flags agree on all shared ships.
-- Three are not on the list: HMM Integral, HMM Lime and Inferro. The batch adds the first two.
+- Three are not on the list: HMM Integral, HMM Lime and Inferro. The batch adds the first two; their ship folders confirm HMM as manager.
+- Hyundai Goodwill and Hyundai Integral became HMM Goodwill (May 2026) and HMM Integral (April 2026). HMM's list still says Hyundai Goodwill.
 - The same pages list 63 non-container ships, not reviewed.
 - HMM Mombasa was reported sold to PanStar in 2026. Ex Hyundai Honour (9473731) and ex Hyundai Ambition (9475703) trade under other names. None is in the batch.
 
 ## What the batch does
 
-`next_quickstatements.txt`: 779 lines, not yet run.
+`next_quickstatements.txt`: 805 lines, not yet run.
 
 | Change | Ships |
 |---|--:|
@@ -220,7 +218,7 @@ Already pulled, or not shown there. These need a statement from the company or a
 | HYUNDAI FAITH | 9347554 | 8,566 | Marshall Islands | 2008 | Q83639875 | operator |
 | HYUNDAI FORCE | 9347566 | 8,566 | Marshall Islands | 2008 | Q83601761 | operator |
 | HYUNDAI FORWARD | 9330707 | 4,467 | Marshall Islands | 2007 | Q105764737 | operator |
-| HYUNDAI GOODWILL | 9347607 | 4,479 | South Korea | 2008 | Q105765374 | operator, owner |
+| HYUNDAI GOODWILL | 9347607 | 4,479 | South Korea | 2008 | Q105765374 | operator, owner, flag, name, history |
 | HYUNDAI GRACE | 9330721 | 4,571 | Marshall Islands | 2007 | new | create |
 | HYUNDAI HONGKONG | 9305661 | 6,999 | Cyprus | 2006 | Q105321535 | operator |
 | HYUNDAI SHANGHAI | 9305647 | 6,987 | Cyprus | 2006 | Q83604134 | operator |
