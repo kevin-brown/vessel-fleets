@@ -1,0 +1,81 @@
+Q142936473|P5006|"46026"|S854|"https://vesselregister.dnv.com/vesselregister/details/46026"|S1476|en:"DNV Vessel Register: HMM IVY (IMO 1015961)"|S813|+2026-12-24T00:00:00Z/11
+Q142936473|P2790|43513|S854|"https://vesselregister.dnv.com/vesselregister/details/46026"|S1476|en:"DNV Vessel Register: HMM IVY (IMO 1015961)"|S813|+2026-12-24T00:00:00Z/11
+Q142936473|P2262|14.6U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/46026"|S1476|en:"DNV Vessel Register: HMM IVY (IMO 1015961)"|S813|+2026-12-24T00:00:00Z/11
+Q142936473|P4511|24.8U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/46026"|S1476|en:"DNV Vessel Register: HMM IVY (IMO 1015961)"|S813|+2026-12-24T00:00:00Z/11
+Q142936473|P1083|8524U488021|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q142936476|P5006|"46025"|S854|"https://vesselregister.dnv.com/vesselregister/details/46025"|S1476|en:"DNV Vessel Register: HMM LEAF (IMO 1015959)"|S813|+2026-12-24T00:00:00Z/11
+Q142936476|P2790|43513|S854|"https://vesselregister.dnv.com/vesselregister/details/46025"|S1476|en:"DNV Vessel Register: HMM LEAF (IMO 1015959)"|S813|+2026-12-24T00:00:00Z/11
+Q142936476|P2262|14.6U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/46025"|S1476|en:"DNV Vessel Register: HMM LEAF (IMO 1015959)"|S813|+2026-12-24T00:00:00Z/11
+Q142936476|P4511|24.8U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/46025"|S1476|en:"DNV Vessel Register: HMM LEAF (IMO 1015959)"|S813|+2026-12-24T00:00:00Z/11
+Q142936476|P1083|8524U488021|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q142936483|P5006|"44949"|S854|"https://vesselregister.dnv.com/vesselregister/details/44949"|S1476|en:"DNV Vessel Register: HMM OCEAN (IMO 9976587)"|S813|+2026-12-24T00:00:00Z/11
+Q142936483|P2790|40847|S854|"https://vesselregister.dnv.com/vesselregister/details/44949"|S1476|en:"DNV Vessel Register: HMM OCEAN (IMO 9976587)"|S813|+2026-12-24T00:00:00Z/11
+Q142936483|P2262|15U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44949"|S1476|en:"DNV Vessel Register: HMM OCEAN (IMO 9976587)"|S813|+2026-12-24T00:00:00Z/11
+Q142936483|P4511|24.6U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44949"|S1476|en:"DNV Vessel Register: HMM OCEAN (IMO 9976587)"|S813|+2026-12-24T00:00:00Z/11
+Q142936483|P1083|7718U488021|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q142936504|P5006|"44950"|S854|"https://vesselregister.dnv.com/vesselregister/details/44950"|S1476|en:"DNV Vessel Register: HMM SKY (IMO 9976599)"|S813|+2026-12-24T00:00:00Z/11
+Q142936504|P2790|40847|S854|"https://vesselregister.dnv.com/vesselregister/details/44950"|S1476|en:"DNV Vessel Register: HMM SKY (IMO 9976599)"|S813|+2026-12-24T00:00:00Z/11
+Q142936504|P2262|15U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44950"|S1476|en:"DNV Vessel Register: HMM SKY (IMO 9976599)"|S813|+2026-12-24T00:00:00Z/11
+Q142936504|P4511|24.6U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44950"|S1476|en:"DNV Vessel Register: HMM SKY (IMO 9976599)"|S813|+2026-12-24T00:00:00Z/11
+Q142936504|P1083|7718U488021|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q84254158|P2261|48.196U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/33805"|S1476|en:"DNV Vessel Register: SEASPAN BEAUTY (IMO 9713349)"|S813|+2026-12-24T00:00:00Z/11
+Q84254158|P2790|59440|S854|"https://vesselregister.dnv.com/vesselregister/details/33805"|S1476|en:"DNV Vessel Register: SEASPAN BEAUTY (IMO 9713349)"|S813|+2026-12-24T00:00:00Z/11
+Q84254158|P4511|27.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/33805"|S1476|en:"DNV Vessel Register: SEASPAN BEAUTY (IMO 9713349)"|S813|+2026-12-24T00:00:00Z/11
+Q84254158|P1083|10100U488021|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q84254158|P532|Q8646|P582|+2025-09-00T00:00:00Z/10|S854|"https://vesselregister.dnv.com/vesselregister/details/33805"|S1476|en:"DNV Vessel Register: SEASPAN BEAUTY (IMO 9713349)"|S813|+2026-12-24T00:00:00Z/11
+Q84254158|P532|Q334|P580|+2025-09-00T00:00:00Z/10|S854|"https://vesselregister.dnv.com/vesselregister/details/33805"|S1476|en:"DNV Vessel Register: SEASPAN BEAUTY (IMO 9713349)"|S813|+2026-12-24T00:00:00Z/11
++Q84254158|P729|+2015-04-29T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/33805"|S1476|en:"DNV Vessel Register: SEASPAN BEAUTY (IMO 9713349)"|S813|+2026-12-24T00:00:00Z/11
+Q84254158|P4519|119106U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/33805"|S1476|en:"DNV Vessel Register: SEASPAN BEAUTY (IMO 9713349)"|S813|+2026-12-24T00:00:00Z/11
+Q84254158|P2043|336.935U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/33805"|S1476|en:"DNV Vessel Register: SEASPAN BEAUTY (IMO 9713349)"|S813|+2026-12-24T00:00:00Z/11
+Q84254164|P2261|48.195U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/33807"|S1476|en:"DNV Vessel Register: SEASPAN BELLWETHER (IMO 9713363)"|S813|+2026-12-24T00:00:00Z/11
+Q84254164|P2790|59440|S854|"https://vesselregister.dnv.com/vesselregister/details/33807"|S1476|en:"DNV Vessel Register: SEASPAN BELLWETHER (IMO 9713363)"|S813|+2026-12-24T00:00:00Z/11
+Q84254164|P4511|27.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/33807"|S1476|en:"DNV Vessel Register: SEASPAN BELLWETHER (IMO 9713363)"|S813|+2026-12-24T00:00:00Z/11
+Q84254164|P1083|10100U488021|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q84254164|P532|Q8646|P582|+2025-09-00T00:00:00Z/10|S854|"https://vesselregister.dnv.com/vesselregister/details/33807"|S1476|en:"DNV Vessel Register: SEASPAN BELLWETHER (IMO 9713363)"|S813|+2026-12-24T00:00:00Z/11
+Q84254164|P532|Q334|P580|+2025-09-00T00:00:00Z/10|S854|"https://vesselregister.dnv.com/vesselregister/details/33807"|S1476|en:"DNV Vessel Register: SEASPAN BELLWETHER (IMO 9713363)"|S813|+2026-12-24T00:00:00Z/11
+Q84254164|P729|+2015-07-22T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/33807"|S1476|en:"DNV Vessel Register: SEASPAN BELLWETHER (IMO 9713363)"|S813|+2026-12-24T00:00:00Z/11
+Q84254164|P4519|119241U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/33807"|S1476|en:"DNV Vessel Register: SEASPAN BELLWETHER (IMO 9713363)"|S813|+2026-12-24T00:00:00Z/11
+Q84254164|P2043|337U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/33807"|S1476|en:"DNV Vessel Register: SEASPAN BELLWETHER (IMO 9713363)"|S813|+2026-12-24T00:00:00Z/11
+Q84253617|P2261|48.192U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/33177"|S1476|en:"DNV Vessel Register: SEASPAN BRAVO (IMO 9685322)"|S813|+2026-12-24T00:00:00Z/11
+Q84253617|P2790|59440|S854|"https://vesselregister.dnv.com/vesselregister/details/33177"|S1476|en:"DNV Vessel Register: SEASPAN BRAVO (IMO 9685322)"|S813|+2026-12-24T00:00:00Z/11
+Q84253617|P4511|27.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/33177"|S1476|en:"DNV Vessel Register: SEASPAN BRAVO (IMO 9685322)"|S813|+2026-12-24T00:00:00Z/11
+Q84253617|P1083|10100U488021|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q84253617|P532|Q8646|P582|+2025-09-00T00:00:00Z/10|S854|"https://vesselregister.dnv.com/vesselregister/details/33177"|S1476|en:"DNV Vessel Register: SEASPAN BRAVO (IMO 9685322)"|S813|+2026-12-24T00:00:00Z/11
+Q84253617|P532|Q334|P580|+2025-09-00T00:00:00Z/10|S854|"https://vesselregister.dnv.com/vesselregister/details/33177"|S1476|en:"DNV Vessel Register: SEASPAN BRAVO (IMO 9685322)"|S813|+2026-12-24T00:00:00Z/11
++Q84253617|P729|+2014-07-16T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/33177"|S1476|en:"DNV Vessel Register: SEASPAN BRAVO (IMO 9685322)"|S813|+2026-12-24T00:00:00Z/11
+Q84253617|P1093|113042|S854|"https://vesselregister.dnv.com/vesselregister/details/33177"|S1476|en:"DNV Vessel Register: SEASPAN BRAVO (IMO 9685322)"|S813|+2026-12-24T00:00:00Z/11
+Q84253617|P2043|336.925U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/33177"|S1476|en:"DNV Vessel Register: SEASPAN BRAVO (IMO 9685322)"|S813|+2026-12-24T00:00:00Z/11
+Q83632067|P2261|48.201U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/33180"|S1476|en:"DNV Vessel Register: SEASPAN BREEZE (IMO 9685358)"|S813|+2026-12-24T00:00:00Z/11
+Q83632067|P2790|59440|S854|"https://vesselregister.dnv.com/vesselregister/details/33180"|S1476|en:"DNV Vessel Register: SEASPAN BREEZE (IMO 9685358)"|S813|+2026-12-24T00:00:00Z/11
+Q83632067|P4511|27.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/33180"|S1476|en:"DNV Vessel Register: SEASPAN BREEZE (IMO 9685358)"|S813|+2026-12-24T00:00:00Z/11
+Q83632067|P1083|10100U488021|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q83632067|P532|Q8646|P582|+2025-08-00T00:00:00Z/10|S854|"https://vesselregister.dnv.com/vesselregister/details/33180"|S1476|en:"DNV Vessel Register: SEASPAN BREEZE (IMO 9685358)"|S813|+2026-12-24T00:00:00Z/11
+Q83632067|P532|Q334|P580|+2025-08-00T00:00:00Z/10|S854|"https://vesselregister.dnv.com/vesselregister/details/33180"|S1476|en:"DNV Vessel Register: SEASPAN BREEZE (IMO 9685358)"|S813|+2026-12-24T00:00:00Z/11
++Q83632067|P729|+2014-11-12T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/33180"|S1476|en:"DNV Vessel Register: SEASPAN BREEZE (IMO 9685358)"|S813|+2026-12-24T00:00:00Z/11
+Q84253619|P2261|48.207U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/33179"|S1476|en:"DNV Vessel Register: SEASPAN BRIGHTNESS (IMO 9685346)"|S813|+2026-12-24T00:00:00Z/11
+Q84253619|P2790|59440|S854|"https://vesselregister.dnv.com/vesselregister/details/33179"|S1476|en:"DNV Vessel Register: SEASPAN BRIGHTNESS (IMO 9685346)"|S813|+2026-12-24T00:00:00Z/11
+Q84253619|P4511|27.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/33179"|S1476|en:"DNV Vessel Register: SEASPAN BRIGHTNESS (IMO 9685346)"|S813|+2026-12-24T00:00:00Z/11
+Q84253619|P1083|10100U488021|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q84253619|P532|Q8646|P582|+2025-08-00T00:00:00Z/10|S854|"https://vesselregister.dnv.com/vesselregister/details/33179"|S1476|en:"DNV Vessel Register: SEASPAN BRIGHTNESS (IMO 9685346)"|S813|+2026-12-24T00:00:00Z/11
+Q84253619|P532|Q334|P580|+2025-08-00T00:00:00Z/10|S854|"https://vesselregister.dnv.com/vesselregister/details/33179"|S1476|en:"DNV Vessel Register: SEASPAN BRIGHTNESS (IMO 9685346)"|S813|+2026-12-24T00:00:00Z/11
++Q84253619|P729|+2014-10-29T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/33179"|S1476|en:"DNV Vessel Register: SEASPAN BRIGHTNESS (IMO 9685346)"|S813|+2026-12-24T00:00:00Z/11
+Q84253619|P2043|336.947U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/33179"|S1476|en:"DNV Vessel Register: SEASPAN BRIGHTNESS (IMO 9685346)"|S813|+2026-12-24T00:00:00Z/11
+Q83638053|P2261|48.202U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/33178"|S1476|en:"DNV Vessel Register: SEASPAN BRILLIANCE (IMO 9685334)"|S813|+2026-12-24T00:00:00Z/11
+Q83638053|P2790|59440|S854|"https://vesselregister.dnv.com/vesselregister/details/33178"|S1476|en:"DNV Vessel Register: SEASPAN BRILLIANCE (IMO 9685334)"|S813|+2026-12-24T00:00:00Z/11
+Q83638053|P4511|27.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/33178"|S1476|en:"DNV Vessel Register: SEASPAN BRILLIANCE (IMO 9685334)"|S813|+2026-12-24T00:00:00Z/11
+Q83638053|P1083|10000U488021|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q83638053|P532|Q8646|P582|+2025-09-00T00:00:00Z/10|S854|"https://vesselregister.dnv.com/vesselregister/details/33178"|S1476|en:"DNV Vessel Register: SEASPAN BRILLIANCE (IMO 9685334)"|S813|+2026-12-24T00:00:00Z/11
+Q83638053|P532|Q334|P580|+2025-09-00T00:00:00Z/10|S854|"https://vesselregister.dnv.com/vesselregister/details/33178"|S1476|en:"DNV Vessel Register: SEASPAN BRILLIANCE (IMO 9685334)"|S813|+2026-12-24T00:00:00Z/11
++Q83638053|P729|+2014-10-15T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/33178"|S1476|en:"DNV Vessel Register: SEASPAN BRILLIANCE (IMO 9685334)"|S813|+2026-12-24T00:00:00Z/11
+Q142936455|P2790|8093|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record vessel details: HAIAN OPUS (IMO 1019113)"|S813|+2026-12-24T00:00:00Z/11
+Q142936455|P4511|14.5U11573|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record vessel details: HAIAN OPUS (IMO 1019113)"|S813|+2026-12-24T00:00:00Z/11
+Q142936455|P1083|1781U488021|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record vessel details: HAIAN OPUS (IMO 1019113)"|S813|+2026-12-24T00:00:00Z/11
+Q84261360|P2790|13574|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/28716/202611"|S1476|en:"RINA Register Book: MARINA ONE (IMO 9360269)"|S813|+2026-12-24T00:00:00Z/11
+Q84261360|P1093|28007|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/28716/202611"|S1476|en:"RINA Register Book: MARINA ONE (IMO 9360269)"|S813|+2026-12-24T00:00:00Z/11
+Q84261360|P2262|11.4U11573|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/28716/202611"|S1476|en:"RINA Register Book: MARINA ONE (IMO 9360269)"|S813|+2026-12-24T00:00:00Z/11
+Q84261360|P1083|2741U488021|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q105768781|P2790|11856|S854|"https://www.classnk.or.jp/register/regships/one.aspx"|S1476|en:"ClassNK Register of Ships: SEABREEZE (IMO 9472579)"|S813|+2026-12-24T00:00:00Z/11
+Q105768781|P4511|16.6U11573|S854|"https://www.classnk.or.jp/register/regships/one.aspx"|S1476|en:"ClassNK Register of Ships: SEABREEZE (IMO 9472579)"|S813|+2026-12-24T00:00:00Z/11
+Q105768781|P1083|2553U488021|S854|"https://www.classnk.or.jp/register/regships/one.aspx"|S1476|en:"ClassNK Register of Ships: SEABREEZE (IMO 9472579)"|S813|+2026-12-24T00:00:00Z/11
+Q105768781|P1093|27104|S854|"https://www.classnk.or.jp/register/regships/one.aspx"|S1476|en:"ClassNK Register of Ships: SEABREEZE (IMO 9472579)"|S813|+2026-12-24T00:00:00Z/11
+Q105768781|P4519|33508U191118|S854|"https://www.classnk.or.jp/register/regships/one.aspx"|S1476|en:"ClassNK Register of Ships: SEABREEZE (IMO 9472579)"|S813|+2026-12-24T00:00:00Z/11
