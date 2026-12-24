@@ -67,8 +67,8 @@ It changed no current flag. The only change of current operator was Mistral's.
 ## Judgement calls
 
 - **Mistral is added although it is leaving.** Stena Line [said on 15 October](https://news.cision.com/stena-line/r/stena-line-to-acquire-vessel-and-make-changes-to-its-network,c4408974) it goes back at the end of the year. It is still on the company's route page today. Once it has left, its operator statement needs an end date.
-- **Stena Germanica's Swedish flag of 2001 is left out.** Equasis lists it, but the ship register shows it was registered and struck off the same day.
-- **Flag dates otherwise come mostly from [Fakta om Fartyg](https://www.faktaomfartyg.se)**, a Swedish ship register, not from Equasis. If Equasis disagrees, Equasis wins.
+- **Stena Germanica's Swedish flag of 2001 is left out.** Equasis lists it, but Fakta om Fartyg shows it was registered and struck off the same day.
+- **Flag dates otherwise come mostly from [Fakta om Fartyg](https://www.faktaomfartyg.se)**, a Swedish ship history site, not from Equasis. If Equasis disagrees, Equasis wins.
 - **Inferences from that source:**
   - Stena Adventurer's UK start date rests on "home port London" at delivery.
   - Stena Estrid's first flag is given as Welsh, home port Cardiff, which I recorded as the United Kingdom.
