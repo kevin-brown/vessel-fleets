@@ -1,6 +1,6 @@
 # MSC container fleet: findings
 
-Updated 24 December 2026. Batches [91056](https://qs-dev.toolforge.org/batch/91056/), [91080](https://qs-dev.toolforge.org/batch/91080/) and [91272](https://qs-dev.toolforge.org/batch/91272/) have run, and no QuickStatements are waiting. Batch 91272 (693 commands, the register and scrapping records below) is confirmed on Wikidata.
+Updated 24 December 2026. Batches [91056](https://qs-dev.toolforge.org/batch/91056/), [91080](https://qs-dev.toolforge.org/batch/91080/) and [91272](https://qs-dev.toolforge.org/batch/91272/) have run, and a new `next_quickstatements.txt` for Maersk Boston is waiting to be run. Batch 91272 (693 commands, the register and scrapping records below) is confirmed on Wikidata.
 
 ## How complete the list is
 
@@ -50,9 +50,11 @@ Both Bureau Veritas ships are settled.
 - MSC Qingdao (was OOCL Qingdao) trades under its MSC name. Batch 91272 renames it and replaces its length and draught. BV names no operator or charterer, so it stays out of the MSC pull. The reference points to the BV Fleet search page, which has no address per ship.
 - MSC Texas (IMO 9286243) is not in the BV database, but the IACS file and VesselFinder show it as Conti Makalu. Our pull has a newer MSC Texas (IMO 9318058). Batch 91272 renames the old ship, citing IACS. Its flag is unchanged.
 
+The ABS record for Maersk Boston came in. MSC is not its current operator: it traded as Boston from 2010 to 2012, and Wikidata already records MSC's operation then as ended. The ABS owner page shows Maersk A/S as owner. The new file adds exact dates from ABS for the name and flag changes, the two earlier periods as Maersk Boston, and ABS's length.
+
 ## Class register pulls
 
-**9 ships** to pull, grouped by class society. The class comes from [IACS Vessels in Class](https://iacs.org.uk/membership/vessels-in-class), snapshot of 17 December 2026. Some are new leads: they have MSC names in that file but are not in our pull. Cruise ships are left out, but a lead may still be a car carrier or another non-cargo ship, or carry an out-of-date name.
+**8 ships** to pull, grouped by class society. The class comes from [IACS Vessels in Class](https://iacs.org.uk/membership/vessels-in-class), snapshot of 17 December 2026. Some are new leads: they have MSC names in that file but are not in our pull. Cruise ships are left out, but a lead may still be a car carrier or another non-cargo ship, or carry an out-of-date name.
 
 For each ship, send whatever the register shows: current and former names, flag and port of registry, owner and manager, class status, and any dates. Search by IMO number. Within each register, ships are in priority order. "Name in IACS file" is shown only where it differs; some of those are older names.
 
@@ -67,12 +69,6 @@ For each ship, send whatever the register shows: current and former names, flag 
 | 9618288 | MSC Alghero | Had an MSC name: still MSC? | EMERALD TOWER |  |
 | 9135638 | MSC Jeanne | Had an MSC name: still MSC? | MED MERSIN |  |
 | 9256365 | MSC Turin II | Had an MSC name: still MSC? | Durande |  |
-
-### American Bureau of Shipping (1)
-
-| IMO | Ship | To settle | Name in IACS file | Class status |
-|---|---|---|---|---|
-| 9313905 | MV Mærsk Boston | Still MSC under another name? | MAERSK BOSTON |  |
 
 ### ClassNK (1)
 
