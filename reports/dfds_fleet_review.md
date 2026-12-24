@@ -100,11 +100,11 @@ Added to your Default environment during this review: `www.dfds.com`, `assets.ct
 
 ## IMO GISIS lookups
 
-[GISIS](https://gisis.imo.org) is the IMO's ship database (free login). It is worth pulling mainly for **flag history**, which the class registers mostly lack: 16 ships still have no start date on their current flag. It also shows call sign, MMSI, registered owner, gross tonnage and month of build. Name, flag and owner have a dropdown arrow that opens their dated history. **Open those before taking the screenshot.** Already looked up, with changes in the pending batch: Ark Futura, Aspendos, Assos, Britannia, Côte des Dunes, Côte des Flandres, Dardanelles, Dunkerque, Ephesus, Galata, Myra, Olympos, Pergamon, Selandia, Suecia, Zeugma, Ark Dania, Ark Germania, Artemis, Flandria, Troy, Tulipa, Gallipoli, Humbria, Kattegat, Côte d'Opale, Fadiq, Paqize, Tarifa Jet, Levante Jet, Acacia, Athena, Aura, Begonia, Ciudad de Valencia and Côte d'Albâtre. Each IMO number links to the ship's page.
+[GISIS](https://gisis.imo.org) is the IMO's ship database (free login). It is worth pulling mainly for **flag history**, which the class registers mostly lack: 9 ships still have no start date on their current flag. It also shows call sign, MMSI, registered owner, gross tonnage and month of build. Name, flag and owner have a dropdown arrow that opens their dated history. **Open those before taking the screenshot.** Already looked up, with changes in the pending batch: Ark Futura, Aspendos, Assos, Britannia, Côte des Dunes, Côte des Flandres, Dardanelles, Dunkerque, Ephesus, Galata, Myra, Olympos, Pergamon, Selandia, Suecia, Zeugma, Ark Dania, Ark Germania, Artemis, Flandria, Troy, Tulipa, Gallipoli, Humbria, Kattegat, Côte d'Opale, Fadiq, Paqize, Tarifa Jet, Levante Jet, Acacia, Athena, Aura, Begonia, Ciudad de Valencia Côte d'Albâtre, Victoria, Tanger Express, Sumela, Seven Sisters, Scandia, Primula and Petunia. Each IMO number links to the ship's page.
 
 **Seen on GISIS, worth checking:** Fadiq and Paqize have new registered owners (SY RoRo 6 and 7 Pte Ltd of Singapore, from 15 December and 30 November 2026, care of Siem Ship Management), so confirm that DFDS still operates them. Côte d'Opale's registered owner is Hai Feng 1713 DAC, while Wikidata gives Stena RoRo.
 
-### 1. No flag date (16)
+### 1. No flag date (9)
 
 The last column lists other gaps GISIS could fill.
 
@@ -119,10 +119,4 @@ The last column lists other gaps GISIS could fill.
 | Lysbris Seaways | [9144263](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9144263) | owner |
 | Lysvik Seaways | [9144251](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9144251) | owner |
 | Magnolia Seaways | [9259496](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9259496) | owner |
-| Petunia Seaways | [9259501](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9259501) | owner |
-| Primula Seaways | [9259513](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9259513) | owner |
-| Scandia Seaways | [9864681](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9864681) | owner |
-| Seven Sisters | [9320130](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9320130) | owner |
-| Sumela Seaways | [9356749](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9356749) | owner |
-| Tanger Express | [9112777](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9112777) | owner |
-| Victoria Seaways | [9350721](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9350721) | owner |
+
