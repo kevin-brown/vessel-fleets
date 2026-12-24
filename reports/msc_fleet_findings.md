@@ -311,14 +311,11 @@ The batch ends the old flag with an unknown date. A history gives the date.
 
 - **Manager as operator:** ships on a Shipmanagement or SRL list with an MSC name are treated as MSC-operated, though Equasis shows MSC only as safety (ISM) manager for some.
 - **Ranks:** on MSC Acapulco IV, MSC Nassau IV, MSC Rachel F and Sardinia, the batch sets the ended preferred name (and Nassau's ended preferred flag) to normal.
+- **Conti Lyon:** on MSC Suape VII the batch removes the unsourced 2015 English name statement by its ID and recreates it, ended.
 - **Unknown dates:** fleet lists show only what is true now, so old names, flags and operators are ended with no date.
 - **Left out:** 8 ships dated after today, and GNV CRISTAL, GNV ATLAS, MSC DRAGON, MSC ORCHESTRA, MSC OCEAN ONE (not cargo ships). The future ones are worth adding once delivered.
 - **Labels in other scripts** (144) still show old names.
 - **Container loss of MSC Zoe in 2019** (Q60553742) has MSC as operator on Wikidata. It is an event, not a ship. It is unchanged.
-
-## To do by hand after running
-
-- **MSC Suape VII** (Q52350391): end the 2015 English "Conti Lyon" name statement. QuickStatements would edit the older one instead.
 
 ## Sources
 
