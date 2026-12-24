@@ -1,0 +1,19 @@
+Q84262646|P5006|"G115565"|S854|"https://vesselregister.dnv.com/vesselregister/details/G115565"|S1476|en:"DNV Vessel Register: MSC BARI (IMO 9461441)"|S813|+2026-12-24T00:00:00Z/11
+Q84262646|P458|"9461441"|S854|"https://vesselregister.dnv.com/vesselregister/details/G115565"|S1476|en:"DNV Vessel Register: MSC BARI (IMO 9461441)"|S813|+2026-12-24T00:00:00Z/11
+Q84262646|P8047|Q1014|S854|"https://vesselregister.dnv.com/vesselregister/details/G115565"|S1476|en:"DNV Vessel Register: MSC BARI (IMO 9461441)"|S813|+2026-12-24T00:00:00Z/11
+Q84262646|P2317|"A8YD3"|S854|"https://vesselregister.dnv.com/vesselregister/details/G115565"|S1476|en:"DNV Vessel Register: MSC BARI (IMO 9461441)"|S813|+2026-12-24T00:00:00Z/11
+Q84262646|P1093|153115|S854|"https://vesselregister.dnv.com/vesselregister/details/G115565"|S1476|en:"DNV Vessel Register: MSC BARI (IMO 9461441)"|S813|+2026-12-24T00:00:00Z/11
+Q84262646|P31|Q17210|S854|"https://vesselregister.dnv.com/vesselregister/details/G115565"|S1476|en:"DNV Vessel Register: MSC BARI (IMO 9461441)"|S813|+2026-12-24T00:00:00Z/11
+Q84262646|P1448|en:"MSC Bari"|S854|"https://vesselregister.dnv.com/vesselregister/details/G115565"|S1476|en:"DNV Vessel Register: MSC BARI (IMO 9461441)"|S813|+2026-12-24T00:00:00Z/11
+Q141898608|P5006|"G114699"|S854|"https://vesselregister.dnv.com/vesselregister/details/G114699"|S1476|en:"DNV Vessel Register: MSC GENOVA (IMO 9461386)"|S813|+2026-12-24T00:00:00Z/11
+Q141898608|P458|"9461386"|S854|"https://vesselregister.dnv.com/vesselregister/details/G114699"|S1476|en:"DNV Vessel Register: MSC GENOVA (IMO 9461386)"|S813|+2026-12-24T00:00:00Z/11
+Q141898608|P8047|Q183|S854|"https://vesselregister.dnv.com/vesselregister/details/G114699"|S1476|en:"DNV Vessel Register: MSC GENOVA (IMO 9461386)"|S813|+2026-12-24T00:00:00Z/11
+Q141898608|P2317|"DIDK2"|S854|"https://vesselregister.dnv.com/vesselregister/details/G114699"|S1476|en:"DNV Vessel Register: MSC GENOVA (IMO 9461386)"|S813|+2026-12-24T00:00:00Z/11
+Q52379346|P5006|"G114701"|S854|"https://vesselregister.dnv.com/vesselregister/details/G114701"|S1476|en:"DNV Vessel Register: MSC LA SPEZIA (IMO 9461403)"|S813|+2026-12-24T00:00:00Z/11
+Q52379346|P458|"9461403"|S854|"https://vesselregister.dnv.com/vesselregister/details/G114701"|S1476|en:"DNV Vessel Register: MSC LA SPEZIA (IMO 9461403)"|S813|+2026-12-24T00:00:00Z/11
+Q52379346|P8047|Q183|S854|"https://vesselregister.dnv.com/vesselregister/details/G114701"|S1476|en:"DNV Vessel Register: MSC LA SPEZIA (IMO 9461403)"|S813|+2026-12-24T00:00:00Z/11
+Q52379346|P2317|"DIGX2"|S854|"https://vesselregister.dnv.com/vesselregister/details/G114701"|S1476|en:"DNV Vessel Register: MSC LA SPEZIA (IMO 9461403)"|S813|+2026-12-24T00:00:00Z/11
+Q52379352|P5006|"G115563"|S854|"https://vesselregister.dnv.com/vesselregister/details/G115563"|S1476|en:"DNV Vessel Register: MSC LIVORNO (IMO 9461427)"|S813|+2026-12-24T00:00:00Z/11
+Q52379352|P458|"9461427"|S854|"https://vesselregister.dnv.com/vesselregister/details/G115563"|S1476|en:"DNV Vessel Register: MSC LIVORNO (IMO 9461427)"|S813|+2026-12-24T00:00:00Z/11
+Q52379352|P8047|Q183|S854|"https://vesselregister.dnv.com/vesselregister/details/G115563"|S1476|en:"DNV Vessel Register: MSC LIVORNO (IMO 9461427)"|S813|+2026-12-24T00:00:00Z/11
+Q52379352|P2317|"DIGY2"|S854|"https://vesselregister.dnv.com/vesselregister/details/G115563"|S1476|en:"DNV Vessel Register: MSC LIVORNO (IMO 9461427)"|S813|+2026-12-24T00:00:00Z/11

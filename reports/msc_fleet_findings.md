@@ -1,6 +1,6 @@
 # MSC container fleet: findings
 
-Updated 24 December 2026. Batches [91056](https://qs-dev.toolforge.org/batch/91056/) and [91080](https://qs-dev.toolforge.org/batch/91080/) have run. No QuickStatements file is waiting to be run.
+Updated 24 December 2026. Batches [91056](https://qs-dev.toolforge.org/batch/91056/) and [91080](https://qs-dev.toolforge.org/batch/91080/) have run. A new `next_quickstatements.txt` for four ships is waiting to be run.
 
 ## How complete the list is
 
@@ -15,20 +15,22 @@ Updated 24 December 2026. Batches [91056](https://qs-dev.toolforge.org/batch/910
 
 In that pull there are no duplicate or invalid IMO numbers, and every ship batch 91080 gave MSC as operator is there. 22 have names without "MSC". Three have no flag: Etoile (9301469), MSC Athens (9618305) and MSC Athos (9618317); their Equasis histories would settle it.
 
+## Register records received
+
+The [DNV Vessel Register](https://vesselregister.dnv.com) shows MSC Bari, Genova, La Spezia and Livorno in operation under those names, in DNV class, managed by CPO Containerschiffreederei. It does not name a charterer, so their operator on Wikidata is unchanged: MSC for Genova, CPO Containerschiffreederei for the other three, which therefore stay out of the MSC pull. A public source naming MSC as charterer would settle them.
+
+`next_quickstatements.txt` adds the register as a reference to their DNV register ID, IMO number, flag and call sign, and gives MSC Bari a class, official name and referenced tonnage. DNV gives 153,733 GT for Genova, La Spezia and Livorno; Wikidata has 153,115, unsourced, and is unchanged.
+
 ## Class register pulls
 
-**58 ships** to pull, grouped by class society. The class comes from [IACS Vessels in Class](https://iacs.org.uk/membership/vessels-in-class), snapshot of 17 December 2026. 29 of the ships are new leads: they have MSC names in that file but are not in our pull. Cruise ships are left out, but a lead may still be a car carrier or another non-cargo ship, or carry an out-of-date name. 28 of the 29 already have a Wikidata item without MSC as current operator.
+**54 ships** to pull, grouped by class society. The class comes from [IACS Vessels in Class](https://iacs.org.uk/membership/vessels-in-class), snapshot of 17 December 2026. 29 of the ships are new leads: they have MSC names in that file but are not in our pull. Cruise ships are left out, but a lead may still be a car carrier or another non-cargo ship, or carry an out-of-date name. 28 of the 29 already have a Wikidata item without MSC as current operator.
 
 For each ship, send whatever the register shows: current and former names, flag and port of registry, owner and manager, class status, and any dates. Search by IMO number. Within each register, ships are in priority order. "Name in IACS file" is shown only where it differs; some of those are older names.
 
-### DNV (28)
+### DNV (24)
 
 | IMO | Ship | To settle | Name in IACS file | Class status |
 |---|---|---|---|---|
-| 9461441 | MSC BARI | Still under an MSC name? | MSC Napoli |  |
-| 9461386 | MSC GENOVA | Still under an MSC name? | Cpo Genova |  |
-| 9461403 | MSC LA SPEZIA | Still under an MSC name? | Cpo La Spezia |  |
-| 9461427 | MSC LIVORNO | Still under an MSC name? |  |  |
 | 9484455 | MSC RAPALLO | Still under an MSC name? |  |  |
 | 9484431 | MSC RAVENNA | Still under an MSC name? | MSC Baltic |  |
 | 9460356 | MSC SAVONA | Still under an MSC name? |  |  |
