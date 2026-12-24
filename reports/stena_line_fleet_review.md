@@ -57,17 +57,13 @@ It lints with no errors, and the preview shows no failing lines. It changes no c
 
 | Ship | Why |
 |---|---|
-| Aurora Botnia | Run by Wasaline, which Stena Line bought in February 2026 and keeps as its own brand. See the question below |
+| Aurora Botnia | Run by Wasaline, which Stena Line bought in February 2026 and keeps as its own brand. It stays a separate operator, as you decided |
 | Morocco Star, Morocco Sun, Stena Europe | Africa Morocco Link, where Stena Line holds [49 percent](https://news.cision.com/stena-line/r/new-managing-director-for-aml-appointed,c4127177) |
 | Thuleland | Charter ended; The Ferry Site gives 6 December |
 | Drotten | [Chartered](https://news.cision.com/stena-line/r/stena-line-charters-ms-drotten-from-gotlandsbolaget,c4438663) from early January 2027, so not yet |
 | Stena Forecaster, Stena Shipper | Stena RoRo ships working for CMA CGM and CoTuNav |
 | Stena Nautica, Stena Vinga | Sold in 2026 |
 | Color Line's ships | The purchase awaits regulatory approval, and Color Line is to stay a separate business |
-
-## Questions for you
-
-1. **Should Wasaline count as Stena Line?** If yes, the simplest fix is to add the Wasaline operator item to the Stena Line spider, which would bring in Aurora Botnia (IMO 9878319). I changed nothing.
 
 ## Noticed but not changed
 
