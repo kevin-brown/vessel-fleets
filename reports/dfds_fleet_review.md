@@ -95,11 +95,10 @@ Not yet looked up on [GISIS](https://gisis.imo.org). Open the name, flag and own
 | Patria Seaways | 8917390 | – | name |
 | Regina Seaways | 9458535 | – | owner, name, flag |
 | Ceuta Jet | 9174323 | – | MMSI |
-| Caesarea Trader | 9117985 | build date | MMSI |
+| Caesarea Trader | 9117985 | – | MMSI |
 
 ## Looked up, still unsettled
 
-- **Caesarea Trader** (9117985): BV shows no builder or yard number. Try [The Ferry Site](https://www.ferry-site.dk/ferry.php?id=9117985&lang=en) in your browser; it blocks automated reading.
 - **Côte d'Opale** (9858321): DNV shows no builder or yard number. The batch removes the unsourced owner, Stena RoRo, leaving none.
 
 ## No lookup needed from you
