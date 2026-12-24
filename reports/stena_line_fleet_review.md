@@ -4,5 +4,4 @@
 
 | Ship | IMO | Needed |
 |---|---|---|
-| Mecklenburg-Vorpommern | 9131797 | current MMSI (GISIS shows none) |
 | Stena Horizon | 9332559 | Danish port of registry (RINA's November 2026 edition still shows Cyprus) |
