@@ -1,14 +1,13 @@
 # MSC container fleet: what is left to find
 
-Updated 24 December 2026. This lists open questions only. `next_quickstatements.txt` (MSC Hoggar) is waiting to be run.
+Updated 24 December 2026. This lists open questions only. `next_quickstatements.txt` (4 ships) is waiting to be run.
 
 In priority order:
 
 1. About 138 ships missing from the MSC pull
 2. 24 ships with MSC names whose operator needs a source
-3. 3 ships whose status is unknown or unrecorded
-4. Wikidata problems with no source yet
-5. Dates for old flags, names and operators
+3. Wikidata problems with no source yet
+4. Dates for old flags, names and operators
 
 ## 1. Missing ships
 
@@ -61,22 +60,15 @@ One source naming MSC as charterer of this series could settle all ten.
 | 7602120 | MSC Aurelia (ro-ro) | none |
 | 9286449 | MSC Hoggar (manager: Bayraktar) | none |
 
-## 3. Status unknown or unrecorded
+## 3. Wikidata problems
 
-| IMO | Ship | What is known | What is needed |
-|---|---|---|---|
-| 9289116 | MSC Rita | Not in the DNV register or scrapping lists. Wikidata has MSC SRL as operator. VesselFinder shows the name Erica, not in service | Whether it was renamed, scrapped or lost |
-| 9241475 | MSC Baltic III | IACS: class withdrawn 5 May 2026, sold for recycling. Wikidata records no scrapping and has Reederei Nord as operator | A source that it was scrapped, and whether MSC operated it |
-| 9000601 | MSC Napoli | In no class society's list. Two Wikidata items share the IMO number ([MSC Napoli](https://www.wikidata.org/wiki/Q257257) and [CMA CGM Normandie](https://www.wikidata.org/wiki/Q83564833)), and neither records what became of it | A source for its loss, and a check that the two items are one ship |
-
-## 4. Wikidata problems with no source yet
-
+- **Merge needed:** [CMA CGM Normandie](https://www.wikidata.org/wiki/Q83564833) is the same ship as [MSC Napoli](https://www.wikidata.org/wiki/Q257257) (Equasis, IMO 9000601). Merge it into MSC Napoli.
 - **Conti Makalu** (9286243, formerly MSC Texas) has two current flags, Malta and Germany. VesselFinder shows Liberia.
 - **[MSC Malin](https://www.wikidata.org/wiki/Q52326497)** has one official name statement (Tavira) holding two periods, **[Fuji](https://www.wikidata.org/wiki/Q52343958)** has one (Conti Albany) holding three, and **[MSC Agata III](https://www.wikidata.org/wiki/Q52375116)** has one (Rio Alster) holding two.
 - **Labels in other scripts** (144) still show old names.
 - **Manager as operator:** some MSC operator statements rest on a Shipmanagement or SRL fleet list where Equasis shows MSC only as safety (ISM) manager.
 
-## 5. Dates only
+## 4. Dates only
 
 The current values are recorded; only the dates of change are missing. Equasis ship histories would give them.
 
