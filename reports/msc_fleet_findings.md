@@ -1,6 +1,6 @@
 # MSC container fleet: findings
 
-Updated 24 December 2026. Batches [91056](https://qs-dev.toolforge.org/batch/91056/) and [91080](https://qs-dev.toolforge.org/batch/91080/) have run. A new `next_quickstatements.txt` for 52 ships is waiting to be run.
+Updated 24 December 2026. Batches [91056](https://qs-dev.toolforge.org/batch/91056/) and [91080](https://qs-dev.toolforge.org/batch/91080/) have run. A new `next_quickstatements.txt` for 58 ships is waiting to be run.
 
 ## How complete the list is
 
@@ -34,22 +34,17 @@ Five RINA Register Book records came in (MSC Albany, Altamira, Apollo, Roma and 
 - MSC Aurelia is the ro-ro ship formerly named Aurelia. It is now under the Portuguese flag (Madeira), and its owner is Marinvest SRL. The file renames it and ends the Italian flag and old call sign.
 - RINA differs from Wikidata on MSC Altamira's tonnage, length and draught, and on the lengths of MSC Apollo and MSC Roma. The file replaces those values.
 
+Six more RINA records came in.
+
+- MSC Bosphorus (was NYK Artemis), MSC Calista II (was Calisto) and MSC Tianjin (was GSL Tianjin) trade under MSC names. The file renames them and updates flag, call sign and port. Wikidata has other companies as their operators (Columbia Shipmanagement, Peter Döhle and Anglo-Eastern), and RINA names no operator or charterer, so those are unchanged and the three stay out of the MSC pull.
+- MSC Dardanelles is now Maria H. The file renames it and ends the old name.
+- MSC Carouge and MSC Geneva are now Jolly Verde and Jolly Bianco, owned by Ignazio Messina. The file adds Messina as owner and ends the previous owners on Wikidata (MSC and NSB); RINA gives no dates for that change. Wikidata already has Messina as their operator.
+
 ## Class register pulls
 
-**21 ships** to pull, grouped by class society. The class comes from [IACS Vessels in Class](https://iacs.org.uk/membership/vessels-in-class), snapshot of 17 December 2026. Some are new leads: they have MSC names in that file but are not in our pull. Cruise ships are left out, but a lead may still be a car carrier or another non-cargo ship, or carry an out-of-date name.
+**15 ships** to pull, grouped by class society. The class comes from [IACS Vessels in Class](https://iacs.org.uk/membership/vessels-in-class), snapshot of 17 December 2026. Some are new leads: they have MSC names in that file but are not in our pull. Cruise ships are left out, but a lead may still be a car carrier or another non-cargo ship, or carry an out-of-date name.
 
 For each ship, send whatever the register shows: current and former names, flag and port of registry, owner and manager, class status, and any dates. Search by IMO number. Within each register, ships are in priority order. "Name in IACS file" is shown only where it differs; some of those are older names.
-
-### RINA (6)
-
-| IMO | Ship | To settle | Name in IACS file | Class status |
-|---|---|---|---|---|
-| 9247742 | MSC BOSPHORUS | Not in our pull: an MSC ship? |  |  |
-| 9306067 | MSC CALISTA II | Not in our pull: an MSC ship? |  |  |
-| 9247754 | MSC Dardanelles | Not in our pull: an MSC ship? |  |  |
-| 9285471 | MSC TIANJIN | Not in our pull: an MSC ship? |  |  |
-| 9320441 | MSC Carouge | Had an MSC name: still MSC? | JOLLY VERDE |  |
-| 9320427 | MSC Geneva | Had an MSC name: still MSC? | JOLLY BIANCO |  |
 
 ### Lloyd's Register (7)
 

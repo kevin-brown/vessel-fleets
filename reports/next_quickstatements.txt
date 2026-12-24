@@ -466,3 +466,127 @@ Q775211|P2317|"IBIE"|P582|somevalue|S854|"https://www.leonardoinfo.com/libroRegi
 Q84264459|Len|"MSC Roma"
 Q84264459|Lde|"MSC Roma"
 Q84264459|Ade|"IMO 9304447"
+Q84266153|P458|"9247742"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26568/202611"|S1476|en:"RINA Register Book: MSC BOSPHORUS (IMO 9247742)"|S813|+2026-12-24T00:00:00Z/11
+Q84266153|P8047|Q229|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26568/202611"|S1476|en:"RINA Register Book: MSC BOSPHORUS (IMO 9247742)"|S813|+2026-12-24T00:00:00Z/11
+Q84266153|P2317|"5BDF5"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26568/202611"|S1476|en:"RINA Register Book: MSC BOSPHORUS (IMO 9247742)"|S813|+2026-12-24T00:00:00Z/11
+Q84266153|P532|Q185632|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26568/202611"|S1476|en:"RINA Register Book: MSC BOSPHORUS (IMO 9247742)"|S813|+2026-12-24T00:00:00Z/11
+Q84266153|P31|Q17210|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26568/202611"|S1476|en:"RINA Register Book: MSC BOSPHORUS (IMO 9247742)"|S813|+2026-12-24T00:00:00Z/11
+Q84266153|P1093|75484|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26568/202611"|S1476|en:"RINA Register Book: MSC BOSPHORUS (IMO 9247742)"|S813|+2026-12-24T00:00:00Z/11
+Q84266153|P8047|Q804|P582|somevalue|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26568/202611"|S1476|en:"RINA Register Book: MSC BOSPHORUS (IMO 9247742)"|S813|+2026-12-24T00:00:00Z/11
+Q84266153|P2317|"HOVU"|P582|somevalue|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26568/202611"|S1476|en:"RINA Register Book: MSC BOSPHORUS (IMO 9247742)"|S813|+2026-12-24T00:00:00Z/11
+Q84266153|P532|Q3306|P582|somevalue|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26568/202611"|S1476|en:"RINA Register Book: MSC BOSPHORUS (IMO 9247742)"|S813|+2026-12-24T00:00:00Z/11
+Q84266153|Len|"MSC Bosphorus"
+Q84266153|Aen|"NYK Artemis"
+Q84266153|Lde|"MSC Bosphorus"
+Q84266153|Ade|"NYK Artemis"
+Q84266153|Lnb|"«MSC Bosphorus»"
+Q84266153|Anb|"NYK Artemis"
+Q84266153|Lpap|"MSC Bosphorus"
+Q84266153|Apap|"NYK Artemis"
+Q84266153|Lhi|"MSC Bosphorus"
+Q84266153|Ahi|"NYK आर्टेमिस"
+Q84266153|P1448|en:"MSC Bosphorus"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26568/202611"|S1476|en:"RINA Register Book: MSC BOSPHORUS (IMO 9247742)"|S813|+2026-12-24T00:00:00Z/11
+Q84266153|P1448|en:"NYK Artemis"|P582|somevalue|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26568/202611"|S1476|en:"RINA Register Book: MSC BOSPHORUS (IMO 9247742)"|S813|+2026-12-24T00:00:00Z/11
+Q84266153|Aen|"NYK Artemis"
+-STATEMENT|Q84266153$D8730FE5-1D51-43FB-86A1-18B51E01CF3D
+Q84266153|P2043|299.9U11573|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26568/202611"|S1476|en:"RINA Register Book: MSC BOSPHORUS (IMO 9247742)"|S813|+2026-12-24T00:00:00Z/11
+-STATEMENT|Q84266153$4EFDAB56-B13D-46D0-97F4-451F7558F78D
+Q84266153|P2262|14U11573|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26568/202611"|S1476|en:"RINA Register Book: MSC BOSPHORUS (IMO 9247742)"|S813|+2026-12-24T00:00:00Z/11
+Q84260858|P458|"9306067"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/29202/202611"|S1476|en:"RINA Register Book: MSC CALISTA II (IMO 9306067)"|S813|+2026-12-24T00:00:00Z/11
+Q84260858|P8047|Q26253|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/29202/202611"|S1476|en:"RINA Register Book: MSC CALISTA II (IMO 9306067)"|S813|+2026-12-24T00:00:00Z/11
+Q84260858|P2317|"CQEX6"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/29202/202611"|S1476|en:"RINA Register Book: MSC CALISTA II (IMO 9306067)"|S813|+2026-12-24T00:00:00Z/11
+Q84260858|P532|Q26253|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/29202/202611"|S1476|en:"RINA Register Book: MSC CALISTA II (IMO 9306067)"|S813|+2026-12-24T00:00:00Z/11
+Q84260858|P31|Q17210|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/29202/202611"|S1476|en:"RINA Register Book: MSC CALISTA II (IMO 9306067)"|S813|+2026-12-24T00:00:00Z/11
+Q84260858|P1093|15487|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/29202/202611"|S1476|en:"RINA Register Book: MSC CALISTA II (IMO 9306067)"|S813|+2026-12-24T00:00:00Z/11
+Q84260858|Len|"MSC Calista II"
+Q84260858|Lmul|"MSC Calista II"
+Q84260858|Amul|"IMO 9306067"
+Q84260858|Lnb|"«MSC Calista II»"
+Q84260858|Anb|"Calisto"
+Q84260858|Lpap|"MSC Calista II"
+Q84260858|Apap|"Calisto"
+Q84260858|P1448|en:"MSC Calista II"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/29202/202611"|S1476|en:"RINA Register Book: MSC CALISTA II (IMO 9306067)"|S813|+2026-12-24T00:00:00Z/11
+Q84260858|P1448|en:"Calisto"|P582|somevalue|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/29202/202611"|S1476|en:"RINA Register Book: MSC CALISTA II (IMO 9306067)"|S813|+2026-12-24T00:00:00Z/11
+Q84260858|Aen|"Calisto"
+-STATEMENT|Q84260858$6ECB320D-9F0A-4DC7-B29C-FD31066FB727
+Q84260858|P2049|25.3U11573|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/29202/202611"|S1476|en:"RINA Register Book: MSC CALISTA II (IMO 9306067)"|S813|+2026-12-24T00:00:00Z/11
+Q84260858|P2043|167.98U11573|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/29202/202611"|S1476|en:"RINA Register Book: MSC CALISTA II (IMO 9306067)"|S813|+2026-12-24T00:00:00Z/11
+Q84260858|P2262|10.2U11573|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/29202/202611"|S1476|en:"RINA Register Book: MSC CALISTA II (IMO 9306067)"|S813|+2026-12-24T00:00:00Z/11
+Q52352014|P458|"9247754"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26386/202611"|S1476|en:"RINA Register Book: MARIA H (IMO 9247754)"|S813|+2026-12-24T00:00:00Z/11
+Q52352014|P8047|Q229|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26386/202611"|S1476|en:"RINA Register Book: MARIA H (IMO 9247754)"|S813|+2026-12-24T00:00:00Z/11
+Q52352014|P2317|"5BCQ5"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26386/202611"|S1476|en:"RINA Register Book: MARIA H (IMO 9247754)"|S813|+2026-12-24T00:00:00Z/11
+Q52352014|P532|Q185632|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26386/202611"|S1476|en:"RINA Register Book: MARIA H (IMO 9247754)"|S813|+2026-12-24T00:00:00Z/11
+Q52352014|P31|Q17210|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26386/202611"|S1476|en:"RINA Register Book: MARIA H (IMO 9247754)"|S813|+2026-12-24T00:00:00Z/11
+Q52352014|P1093|75484|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26386/202611"|S1476|en:"RINA Register Book: MARIA H (IMO 9247754)"|S813|+2026-12-24T00:00:00Z/11
+Q52352014|P8047|Q804|P582|somevalue|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26386/202611"|S1476|en:"RINA Register Book: MARIA H (IMO 9247754)"|S813|+2026-12-24T00:00:00Z/11
+Q52352014|P2317|"HPAZ"|P582|somevalue|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26386/202611"|S1476|en:"RINA Register Book: MARIA H (IMO 9247754)"|S813|+2026-12-24T00:00:00Z/11
+Q52352014|P532|Q3306|P582|somevalue|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26386/202611"|S1476|en:"RINA Register Book: MARIA H (IMO 9247754)"|S813|+2026-12-24T00:00:00Z/11
+Q52352014|Len|"Maria H"
+Q52352014|Aen|"NYK Aphrodite"
+Q52352014|Lde|"Maria H"
+Q52352014|Ade|"NYK Aphrodite"
+Q52352014|Lnb|"«Maria H»"
+Q52352014|Anb|"NYK Aphrodite"
+Q52352014|P1448|en:"Maria H"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26386/202611"|S1476|en:"RINA Register Book: MARIA H (IMO 9247754)"|S813|+2026-12-24T00:00:00Z/11
+Q52352014|P1448|mul:"MSC Dardanelles"|P582|somevalue|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26386/202611"|S1476|en:"RINA Register Book: MARIA H (IMO 9247754)"|S813|+2026-12-24T00:00:00Z/11
+Q52352014|Aen|"MSC Dardanelles"
+Q52352014|P1448|en:"NYK Aphrodite"|P582|somevalue|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26386/202611"|S1476|en:"RINA Register Book: MARIA H (IMO 9247754)"|S813|+2026-12-24T00:00:00Z/11
+Q52352014|Aen|"NYK Aphrodite"
+-STATEMENT|Q52352014$B20A7B80-F92A-415A-98EB-30C1B3D35F2B
+Q52352014|P2043|299.9U11573|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26386/202611"|S1476|en:"RINA Register Book: MARIA H (IMO 9247754)"|S813|+2026-12-24T00:00:00Z/11
+-STATEMENT|Q52352014$7F8FBC70-5645-4743-A79F-5DCEBD96A697
+Q52352014|P2262|14U11573|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26386/202611"|S1476|en:"RINA Register Book: MARIA H (IMO 9247754)"|S813|+2026-12-24T00:00:00Z/11
+Q84254934|P458|"9285471"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26894/202611"|S1476|en:"RINA Register Book: MSC TIANJIN (IMO 9285471)"|S813|+2026-12-24T00:00:00Z/11
+Q84254934|P8047|Q1014|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26894/202611"|S1476|en:"RINA Register Book: MSC TIANJIN (IMO 9285471)"|S813|+2026-12-24T00:00:00Z/11
+Q84254934|P2317|"D5UA6"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26894/202611"|S1476|en:"RINA Register Book: MSC TIANJIN (IMO 9285471)"|S813|+2026-12-24T00:00:00Z/11
+Q84254934|P532|Q3748|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26894/202611"|S1476|en:"RINA Register Book: MSC TIANJIN (IMO 9285471)"|S813|+2026-12-24T00:00:00Z/11
+Q84254934|P31|Q17210|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26894/202611"|S1476|en:"RINA Register Book: MSC TIANJIN (IMO 9285471)"|S813|+2026-12-24T00:00:00Z/11
+Q84254934|P1093|89097|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26894/202611"|S1476|en:"RINA Register Book: MSC TIANJIN (IMO 9285471)"|S813|+2026-12-24T00:00:00Z/11
+Q84254934|P8047|Q8646|P582|somevalue|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26894/202611"|S1476|en:"RINA Register Book: MSC TIANJIN (IMO 9285471)"|S813|+2026-12-24T00:00:00Z/11
+Q84254934|P2317|"VRAR7"|P582|somevalue|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26894/202611"|S1476|en:"RINA Register Book: MSC TIANJIN (IMO 9285471)"|S813|+2026-12-24T00:00:00Z/11
+Q84254934|P532|Q8646|P582|somevalue|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26894/202611"|S1476|en:"RINA Register Book: MSC TIANJIN (IMO 9285471)"|S813|+2026-12-24T00:00:00Z/11
+Q84254934|Len|"MSC Tianjin"
+Q84254934|Aen|"GSL Tianjin"
+Q84254934|Lnb|"«MSC Tianjin»"
+Q84254934|Anb|"GSL Tianjin"
+Q84254934|Lpap|"MSC Tianjin"
+Q84254934|Apap|"GSL Tianjin"
+Q84254934|Lhi|"MSC Tianjin"
+Q84254934|Ahi|"GSL तियानजिन"
+Q84254934|P1448|en:"MSC Tianjin"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26894/202611"|S1476|en:"RINA Register Book: MSC TIANJIN (IMO 9285471)"|S813|+2026-12-24T00:00:00Z/11
+Q84254934|P1448|en:"GSL Tianjin"|P582|somevalue|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26894/202611"|S1476|en:"RINA Register Book: MSC TIANJIN (IMO 9285471)"|S813|+2026-12-24T00:00:00Z/11
+Q84254934|Aen|"GSL Tianjin"
+-STATEMENT|Q84254934$98A20BCB-04B2-4D37-B6BB-B4DD54718BD4
+Q84254934|P2043|322.97U11573|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26894/202611"|S1476|en:"RINA Register Book: MSC TIANJIN (IMO 9285471)"|S813|+2026-12-24T00:00:00Z/11
+Q6717717|P458|"9320441"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/35369/202611"|S1476|en:"RINA Register Book: JOLLY VERDE (IMO 9320441)"|S813|+2026-12-24T00:00:00Z/11
+Q6717717|P8047|Q38|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/35369/202611"|S1476|en:"RINA Register Book: JOLLY VERDE (IMO 9320441)"|S813|+2026-12-24T00:00:00Z/11
+Q6717717|P2317|"IBLO"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/35369/202611"|S1476|en:"RINA Register Book: JOLLY VERDE (IMO 9320441)"|S813|+2026-12-24T00:00:00Z/11
+Q6717717|P532|Q1449|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/35369/202611"|S1476|en:"RINA Register Book: JOLLY VERDE (IMO 9320441)"|S813|+2026-12-24T00:00:00Z/11
+Q6717717|P31|Q17210|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/35369/202611"|S1476|en:"RINA Register Book: JOLLY VERDE (IMO 9320441)"|S813|+2026-12-24T00:00:00Z/11
+Q6717717|P1093|62702|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/35369/202611"|S1476|en:"RINA Register Book: JOLLY VERDE (IMO 9320441)"|S813|+2026-12-24T00:00:00Z/11
+Q6717717|P2317|"CQFP"|P582|somevalue|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/35369/202611"|S1476|en:"RINA Register Book: JOLLY VERDE (IMO 9320441)"|S813|+2026-12-24T00:00:00Z/11
+Q6717717|P532|Q26253|P582|somevalue|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/35369/202611"|S1476|en:"RINA Register Book: JOLLY VERDE (IMO 9320441)"|S813|+2026-12-24T00:00:00Z/11
+Q6717717|P1448|en:"Jolly Verde"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/35369/202611"|S1476|en:"RINA Register Book: JOLLY VERDE (IMO 9320441)"|S813|+2026-12-24T00:00:00Z/11
+-STATEMENT|Q6717717$044DE7CD-B6D6-46B0-8D24-3BCFF90A7E92
+Q6717717|P2043|283U11573|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/35369/202611"|S1476|en:"RINA Register Book: JOLLY VERDE (IMO 9320441)"|S813|+2026-12-24T00:00:00Z/11
+Q6717717|P2262|13.5U11573|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/35369/202611"|S1476|en:"RINA Register Book: JOLLY VERDE (IMO 9320441)"|S813|+2026-12-24T00:00:00Z/11
+Q6717717|P127|Q3792355|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/35369/202611"|S1476|en:"RINA Register Book: JOLLY VERDE (IMO 9320441)"|S813|+2026-12-24T00:00:00Z/11
+Q6717717|P127|Q869570|P582|somevalue|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/35369/202611"|S1476|en:"RINA Register Book: JOLLY VERDE (IMO 9320441)"|S813|+2026-12-24T00:00:00Z/11
+Q6717728|P458|"9320427"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/35538/202611"|S1476|en:"RINA Register Book: JOLLY BIANCO (IMO 9320427)"|S813|+2026-12-24T00:00:00Z/11
+Q6717728|P8047|Q38|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/35538/202611"|S1476|en:"RINA Register Book: JOLLY BIANCO (IMO 9320427)"|S813|+2026-12-24T00:00:00Z/11
+Q6717728|P2317|"IBMS"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/35538/202611"|S1476|en:"RINA Register Book: JOLLY BIANCO (IMO 9320427)"|S813|+2026-12-24T00:00:00Z/11
+Q6717728|P532|Q1449|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/35538/202611"|S1476|en:"RINA Register Book: JOLLY BIANCO (IMO 9320427)"|S813|+2026-12-24T00:00:00Z/11
+Q6717728|P31|Q17210|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/35538/202611"|S1476|en:"RINA Register Book: JOLLY BIANCO (IMO 9320427)"|S813|+2026-12-24T00:00:00Z/11
+Q6717728|P1093|62702|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/35538/202611"|S1476|en:"RINA Register Book: JOLLY BIANCO (IMO 9320427)"|S813|+2026-12-24T00:00:00Z/11
+Q6717728|P2317|"CQFQ"|P582|somevalue|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/35538/202611"|S1476|en:"RINA Register Book: JOLLY BIANCO (IMO 9320427)"|S813|+2026-12-24T00:00:00Z/11
+Q6717728|P532|Q26253|P582|somevalue|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/35538/202611"|S1476|en:"RINA Register Book: JOLLY BIANCO (IMO 9320427)"|S813|+2026-12-24T00:00:00Z/11
+Q6717728|P532|Q1055|P582|somevalue|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/35538/202611"|S1476|en:"RINA Register Book: JOLLY BIANCO (IMO 9320427)"|S813|+2026-12-24T00:00:00Z/11
+Q6717728|P1448|mul:"Jolly Bianco"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/35538/202611"|S1476|en:"RINA Register Book: JOLLY BIANCO (IMO 9320427)"|S813|+2026-12-24T00:00:00Z/11
+Q6717728|P1448|en:"Buxwave"|P582|somevalue|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/35538/202611"|S1476|en:"RINA Register Book: JOLLY BIANCO (IMO 9320427)"|S813|+2026-12-24T00:00:00Z/11
+Q6717728|Aen|"Buxwave"
+-STATEMENT|Q6717728$0CEB49E1-808B-4060-8BB4-CBF168F03605
+Q6717728|P2043|283U11573|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/35538/202611"|S1476|en:"RINA Register Book: JOLLY BIANCO (IMO 9320427)"|S813|+2026-12-24T00:00:00Z/11
+Q6717728|P2262|13.5U11573|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/35538/202611"|S1476|en:"RINA Register Book: JOLLY BIANCO (IMO 9320427)"|S813|+2026-12-24T00:00:00Z/11
+Q6717728|P127|Q3792355|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/35538/202611"|S1476|en:"RINA Register Book: JOLLY BIANCO (IMO 9320427)"|S813|+2026-12-24T00:00:00Z/11
+Q6717728|P127|Q612771|P582|somevalue|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/35538/202611"|S1476|en:"RINA Register Book: JOLLY BIANCO (IMO 9320427)"|S813|+2026-12-24T00:00:00Z/11
+-STATEMENT|Q6717717$8850B518-EF37-43AB-9373-400A1DF9149E
