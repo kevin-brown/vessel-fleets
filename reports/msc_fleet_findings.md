@@ -1,6 +1,6 @@
 # MSC container fleet: findings
 
-Updated 24 December 2026. Batches [91056](https://qs-dev.toolforge.org/batch/91056/), [91080](https://qs-dev.toolforge.org/batch/91080/) and [91272](https://qs-dev.toolforge.org/batch/91272/) have run, and a new `next_quickstatements.txt` for Maersk Boston is waiting to be run. Batch 91272 (693 commands, the register and scrapping records below) is confirmed on Wikidata.
+Updated 24 December 2026. Batches [91056](https://qs-dev.toolforge.org/batch/91056/), [91080](https://qs-dev.toolforge.org/batch/91080/) and [91272](https://qs-dev.toolforge.org/batch/91272/) have run, and a new `next_quickstatements.txt` for 9 ships is waiting to be run. Batch 91272 (693 commands, the register and scrapping records below) is confirmed on Wikidata.
 
 ## How complete the list is
 
@@ -52,23 +52,25 @@ Both Bureau Veritas ships are settled.
 
 The ABS record for Maersk Boston came in. MSC is not its current operator: it traded as Boston from 2010 to 2012, and Wikidata already records MSC's operation then as ended. The ABS owner page shows Maersk A/S as owner. The new file adds exact dates from ABS for the name and flag changes, the two earlier periods as Maersk Boston, and ABS's length.
 
+Lloyd's Register pulls were not working, so its seven ships were settled from [EU MRV](https://mrv.emsa.europa.eu/#public/emission-report) reports and US Coast Guard records instead.
+
+| IMO | Now | Before | MRV company, 2025 |
+|---|---|---|---|
+| 9085558 | Karlskrona | MSC Karlskrona | (2024: Selden Marine) |
+| 9304734 | MSC Agata III | Saint Nikolaos, then Cindy | Darina Oceanway |
+| 9246346 | MSC Erminia III | E.R. Elsfleth, then Elizabeth | Dorota Oceanway |
+| 9618276 | Ruby Tower | MSC Agrigento | Zodiac Maritime |
+| 9618288 | Emerald Tower | MSC Alghero | Zodiac Maritime |
+| 9135638 | Med Mersin | MSC Jeanne | Medlog Shipping |
+| 9256365 | Med Cesme | Durande, then MSC Turin II | Medlog Shipping |
+
+MSC Agata III and MSC Erminia III carry MSC names, but their companies are single-ship firms and no source seen names MSC as operator, so their operator is unchanged. Med Mersin and Med Cesme are with Medlog, which belongs to the MSC group; their operator is also unchanged. Name change years come from the MRV reporting year.
+
 ## Class register pulls
 
-**8 ships** to pull, grouped by class society. The class comes from [IACS Vessels in Class](https://iacs.org.uk/membership/vessels-in-class), snapshot of 17 December 2026. Some are new leads: they have MSC names in that file but are not in our pull. Cruise ships are left out, but a lead may still be a car carrier or another non-cargo ship, or carry an out-of-date name.
+**1 ship** to pull, grouped by class society. The class comes from [IACS Vessels in Class](https://iacs.org.uk/membership/vessels-in-class), snapshot of 17 December 2026. Some are new leads: they have MSC names in that file but are not in our pull. Cruise ships are left out, but a lead may still be a car carrier or another non-cargo ship, or carry an out-of-date name.
 
 For each ship, send whatever the register shows: current and former names, flag and port of registry, owner and manager, class status, and any dates. Search by IMO number. Within each register, ships are in priority order. "Name in IACS file" is shown only where it differs; some of those are older names.
-
-### Lloyd's Register (7)
-
-| IMO | Ship | To settle | Name in IACS file | Class status |
-|---|---|---|---|---|
-| 9085558 | MSC Karlskrona | Still MSC under another name? | KARLSKRONA | Suspended 2026-04-01 |
-| 9304734 | MSC AGATA III | Not in our pull: an MSC ship? |  |  |
-| 9246346 | MSC ERMINIA III | Not in our pull: an MSC ship? |  |  |
-| 9618276 | MSC Agrigento | Had an MSC name: still MSC? | RUBY TOWER |  |
-| 9618288 | MSC Alghero | Had an MSC name: still MSC? | EMERALD TOWER |  |
-| 9135638 | MSC Jeanne | Had an MSC name: still MSC? | MED MERSIN |  |
-| 9256365 | MSC Turin II | Had an MSC name: still MSC? | Durande |  |
 
 ### ClassNK (1)
 
