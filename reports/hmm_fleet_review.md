@@ -14,8 +14,8 @@
 | Ship | IMO | Missing |
 |---|---|---|
 | HMM Amethyst | 9944467 | Everything |
-| HMM Aquamarine | 9944479 | Everything |
-| HMM Blessing | 9742170 | Everything |
+| HMM Aquamarine | 9944479 | deadweight, length, beam, builder, yard number |
+| HMM Blessing | 9742170 | deadweight, length, beam, builder, yard number |
 | HMM Clover | 9998494 | Everything |
 | HMM Daon | 9869227 | Everything |
 | HMM Diamond | 9944481 | Everything |
@@ -145,9 +145,6 @@ Highest priority first. For each, a screenshot of the ship history page: names, 
 | 3 | HMM Premium | 9625530 | Confirm the VesselFinder date |
 | 3 | HMM Prestige | 9625528 | Confirm the VesselFinder date |
 | 3 | HMM Privilege | 9625554 | Confirm the VesselFinder date |
-| 4 | Haian Opus | 1019113 | No MMSI, or Panama start date |
-| 4 | HMM Aquamarine | 9944479 | New item: no flag history, MMSI or tonnage |
-| 4 | HMM Blessing | 9742170 | New item: no flag history, MMSI or tonnage |
 | 4 | HMM Clover | 9998494 | New item: no flag history, MMSI or tonnage |
 | 4 | HMM Daon | 9869227 | New item: no flag history, MMSI or tonnage |
 | 4 | HMM Diamond | 9944481 | New item: no flag history, MMSI or tonnage |
@@ -359,13 +356,14 @@ Already pulled, or not shown there. These need a statement from the company or a
 
 ## DNV ID and measurement batch
 
-`next_quickstatements.txt`: 90 lines on the 13 ships with register screenshots, plus Lorraine from IMO GISIS. Previewed with no failures, not yet run.
+`next_quickstatements.txt`: 108 lines on the 13 ships with register screenshots, plus Lorraine, HMM Aquamarine and HMM Blessing from IMO GISIS. Previewed with no failures, not yet run.
 
 - **DNV IDs** for HMM Ivy, Leaf, Ocean and Sky. The six Seaspan ships and Marina One already had theirs.
 - **Net tonnage, depth, draft** from the register records, and **TEU** from HMM's list.
 - **Seaspan port of registry:** Hong Kong is ended in the month the flag changed, which is inferred, and Singapore added.
 - **Seaspan build dates:** DNV's exact date is added beside the year-only value cited to ONE's fleet list, which stays.
 - **Lorraine (GISIS):** Liberia and the name dated June 2006, former name Cape Mayor (2006), call sign and MMSI. An unreferenced 2006 service entry is replaced by June 2006.
+- **GISIS:** also dates Haian Opus's Panama flag from July 2024 and adds its MMSI. HMM Blessing gets its Marshall Islands period (May 2018 to February 2022); its pre-delivery name Monet is an alias only. HMM Aquamarine's build month is April 2024, though HMM's list says August 2023.
 - **Not added:** existing draft and length values that differ slightly from the register, owners and managers.
 
 ## Class register batch
@@ -409,9 +407,9 @@ The last column is what Wikidata still lacks and a classification society's regi
 | HAIAN OPUS | 1019113 | 1,781 | Liberia | 2024 | new | create | ABS | — |
 | HMM ALGECIRAS | 9863297 | 23,964 | South Korea | 2019 | Q96085062 | owner, flag | Korean Register | deadweight, beam |
 | HMM AMETHYST | 9944467 | 13,792 | Liberia | 2023 | Q141256356 | operator, flag, name | Korean Register | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
-| HMM AQUAMARINE | 9944479 | 13,792 | Liberia | 2023 | new | create | Korean Register | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
+| HMM AQUAMARINE | 9944479 | 13,792 | Liberia | 2023 | new | create | Korean Register | deadweight, length, beam, builder, yard number |
 | HMM BANGKOK | 9323510 | 6,999 | South Korea | 2007 | Q52375716 | operator, owner, flag, name | Korean Register | deadweight, beam, yard number |
-| HMM BLESSING | 9742170 | 11,000 | South Korea | 2018 | new | create | Korean Register | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
+| HMM BLESSING | 9742170 | 11,000 | South Korea | 2018 | new | create | Korean Register | deadweight, length, beam, builder, yard number |
 | HMM CEBU | 9312418 | 2,478 | South Korea | 2005 | Q105333739 | operator, owner, flag, name | Korean Register | beam |
 | HMM CHITTAGONG | 9701293 | 2,194 | South Korea | 2014 | Q84264182 | operator, owner, flag, name, history | Korean Register | beam |
 | HMM CLOVER | 9998494 | 8,540 | Panama | 2025 | new | create | Korean Register | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
