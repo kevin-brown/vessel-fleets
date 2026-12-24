@@ -47,24 +47,15 @@ Look up on [LR ships in class](https://www.lr.org/en/about-us/who-we-are/lr-ship
 | Suecia Seaways | 9153020 | – | port, builder |
 | Sumela Seaways | 9356749 | – | port, yard no., builder, length |
 
-## DNV (12)
+## DNV (1)
 
-Look up on [DNV Vessel Register](https://vesselregister.dnv.com/).
+Look up on [DNV Vessel Register](https://vesselregister.dnv.com/) with **Yard** and **Dimensions** open.
 
 | Ship | IMO | Missing | Needs a source |
 |---|---|---|---|
-| Ceuta Jet | 9174323 | – | MMSI, tonnage, length |
-| Côte d'Opale | 9858321 | – | yard no., builder, length |
 | Côte des Dunes | 9232527 | – | yard no., builder, length |
-| Côte des Flandres | 9305843 | – | yard no., length |
-| Fadiq | 9809590 | – | port, yard no., builder, length |
-| Levante Jet | 9722819 | – | port, yard no., builder, length |
-| Lysbris Seaways | 9144263 | – | port, yard no., builder |
-| Lysvik Seaways | 9144251 | – | port, yard no., builder, length |
-| Paqize | 9457206 | – | length |
-| Tarifa Jet | 9150999 | – | yard no., builder, length |
-| Transporter | 8820858 | – | MMSI |
-| Tulipa Seaways | 9809100 | – | length |
+
+The other 11 DNV ships are in the batch in `reports/next_quickstatements.txt`, not yet run.
 
 ## Bureau Veritas (5)
 
@@ -102,7 +93,7 @@ Look up on [ABS Record](https://absrecord.eagle.org/#/absrecord/details).
 |---|---|---|---|
 | Hafnia Sea | 9357602 | – | MMSI, length |
 
-## IMO GISIS (7)
+## IMO GISIS (8)
 
 Not yet looked up on [GISIS](https://gisis.imo.org). Open the name, flag and owner dropdowns.
 
@@ -112,9 +103,14 @@ Not yet looked up on [GISIS](https://gisis.imo.org). Open the name, flag and own
 | King Seaways | 8502406 | owner | flag |
 | Marhaba Seaways | 9281322 | owner | – |
 | Princess Seaways | 8502391 | owner | name, flag |
-| Transporter | 8820858 | owner | – |
+| Transporter | 8820858 | owner | MMSI |
 | Patria Seaways | 8917390 | – | name |
 | Regina Seaways | 9458535 | – | owner, name, flag |
+| Ceuta Jet | 9174323 | – | MMSI |
+
+## Looked up, still unsettled
+
+- **Côte d'Opale** (9858321): DNV shows no builder or yard number. It names Hai Feng 1713 DAC as owner, while Wikidata has Stena RoRo with no source.
 
 ## No lookup needed from you
 

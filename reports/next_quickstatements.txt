@@ -1,0 +1,37 @@
+Q18763092|P1093|2273|S854|"https://vesselregister.dnv.com/vesselregister/details/20122"|S1476|en:"DNV Vessel Register: CEUTA JET (IMO 9174323)"|S813|+2026-12-24T00:00:00Z/11
+Q18763092|P2043|60U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/20122"|S1476|en:"DNV Vessel Register: CEUTA JET (IMO 9174323)"|S813|+2026-12-24T00:00:00Z/11
+Q109045576|P1093|40331|S854|"https://vesselregister.dnv.com/vesselregister/details/37926"|S1476|en:"DNV Vessel Register: CÔTE D'OPALE (IMO 9858321)"|S813|+2026-12-24T00:00:00Z/11
+Q109045576|P2043|215.867U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/37926"|S1476|en:"DNV Vessel Register: CÔTE D'OPALE (IMO 9858321)"|S813|+2026-12-24T00:00:00Z/11
+-STATEMENT|Q109045576$724c455a-4754-c25d-c4ce-e72cd53d8953
+Q2555166|P2043|186U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/43939"|S1476|en:"DNV Vessel Register: COTE DES FLANDRES (IMO 9305843)"|S813|+2026-12-24T00:00:00Z/11
+Q2555166|P617|"O32"|S854|"https://vesselregister.dnv.com/vesselregister/details/43939"|S1476|en:"DNV Vessel Register: COTE DES FLANDRES (IMO 9305843)"|S813|+2026-12-24T00:00:00Z/11
+-STATEMENT|Q2555166$8E308EE6-1BAD-44EC-8862-2E85C95722C6
+Q84256572|P532|Q23800|P580|+2022-11-00T00:00:00Z/10|S854|"https://vesselregister.dnv.com/vesselregister/details/36769"|S1476|en:"DNV Vessel Register: FADIQ (IMO 9809590)"|S813|+2026-12-24T00:00:00Z/11
+Q84256572|P617|"770"|S854|"https://vesselregister.dnv.com/vesselregister/details/36769"|S1476|en:"DNV Vessel Register: FADIQ (IMO 9809590)"|S813|+2026-12-24T00:00:00Z/11
+Q84256572|P176|Q323531|S854|"https://vesselregister.dnv.com/vesselregister/details/36769"|S1476|en:"DNV Vessel Register: FADIQ (IMO 9809590)"|S813|+2026-12-24T00:00:00Z/11
+Q84256572|P1093|32770|S854|"https://vesselregister.dnv.com/vesselregister/details/36769"|S1476|en:"DNV Vessel Register: FADIQ (IMO 9809590)"|S813|+2026-12-24T00:00:00Z/11
+Q84256572|P2043|209.84U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/36769"|S1476|en:"DNV Vessel Register: FADIQ (IMO 9809590)"|S813|+2026-12-24T00:00:00Z/11
+Q84256572|P532|Q406|P582|+2022-11-00T00:00:00Z/10|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9809590"|S1476|en:"IMO GISIS: Ship Particulars, FADIQ (IMO 9809590)"|S813|+2026-12-24T00:00:00Z/11
+Q84256572|P2317|"TCA4835"|P582|+2022-11-00T00:00:00Z/10|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9809590"|S1476|en:"IMO GISIS: Ship Particulars, FADIQ (IMO 9809590)"|S813|+2026-12-24T00:00:00Z/11
+Q18987802|P532|Q179224|S854|"https://vesselregister.dnv.com/vesselregister/details/31027"|S1476|en:"DNV Vessel Register: LEVANTE JET (IMO 9722819)"|S813|+2026-12-24T00:00:00Z/11
+Q18987802|P617|"068"|S854|"https://vesselregister.dnv.com/vesselregister/details/31027"|S1476|en:"DNV Vessel Register: LEVANTE JET (IMO 9722819)"|S813|+2026-12-24T00:00:00Z/11
+Q18987802|P176|Q913741|S854|"https://vesselregister.dnv.com/vesselregister/details/31027"|S1476|en:"DNV Vessel Register: LEVANTE JET (IMO 9722819)"|S813|+2026-12-24T00:00:00Z/11
+Q18987802|P1093|5537|S854|"https://vesselregister.dnv.com/vesselregister/details/31027"|S1476|en:"DNV Vessel Register: LEVANTE JET (IMO 9722819)"|S813|+2026-12-24T00:00:00Z/11
+Q18987802|P2043|85U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/31027"|S1476|en:"DNV Vessel Register: LEVANTE JET (IMO 9722819)"|S813|+2026-12-24T00:00:00Z/11
+Q62463399|P532|Q585|S854|"https://vesselregister.dnv.com/vesselregister/details/20316"|S1476|en:"DNV Vessel Register: LYSBRIS SEAWAYS (IMO 9144263)"|S813|+2026-12-24T00:00:00Z/11
+Q62463399|P2317|"LJLN3"|S854|"https://vesselregister.dnv.com/vesselregister/details/20316"|S1476|en:"DNV Vessel Register: LYSBRIS SEAWAYS (IMO 9144263)"|S813|+2026-12-24T00:00:00Z/11
+Q62463399|P617|"154"|S854|"https://vesselregister.dnv.com/vesselregister/details/20316"|S1476|en:"DNV Vessel Register: LYSBRIS SEAWAYS (IMO 9144263)"|S813|+2026-12-24T00:00:00Z/11
+Q62463399|P176|Q4650301|S854|"https://vesselregister.dnv.com/vesselregister/details/20316"|S1476|en:"DNV Vessel Register: LYSBRIS SEAWAYS (IMO 9144263)"|S813|+2026-12-24T00:00:00Z/11
+Q83572473|P532|Q585|S854|"https://vesselregister.dnv.com/vesselregister/details/19520"|S1476|en:"DNV Vessel Register: LYSVIK SEAWAYS (IMO 9144251)"|S813|+2026-12-24T00:00:00Z/11
+Q83572473|P2317|"LAYV5"|S854|"https://vesselregister.dnv.com/vesselregister/details/19520"|S1476|en:"DNV Vessel Register: LYSVIK SEAWAYS (IMO 9144251)"|S813|+2026-12-24T00:00:00Z/11
+Q83572473|P617|"153"|S854|"https://vesselregister.dnv.com/vesselregister/details/19520"|S1476|en:"DNV Vessel Register: LYSVIK SEAWAYS (IMO 9144251)"|S813|+2026-12-24T00:00:00Z/11
+Q83572473|P176|Q4650301|S854|"https://vesselregister.dnv.com/vesselregister/details/19520"|S1476|en:"DNV Vessel Register: LYSVIK SEAWAYS (IMO 9144251)"|S813|+2026-12-24T00:00:00Z/11
+Q83572473|P1093|7409|S854|"https://vesselregister.dnv.com/vesselregister/details/19520"|S1476|en:"DNV Vessel Register: LYSVIK SEAWAYS (IMO 9144251)"|S813|+2026-12-24T00:00:00Z/11
+Q83572473|P2043|129U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/19520"|S1476|en:"DNV Vessel Register: LYSVIK SEAWAYS (IMO 9144251)"|S813|+2026-12-24T00:00:00Z/11
+Q83637864|P1093|29429|S854|"https://vesselregister.dnv.com/vesselregister/details/28612"|S1476|en:"DNV Vessel Register: PAQIZE (IMO 9457206)"|S813|+2026-12-24T00:00:00Z/11
+Q83637864|P2043|193U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/28612"|S1476|en:"DNV Vessel Register: PAQIZE (IMO 9457206)"|S813|+2026-12-24T00:00:00Z/11
+Q5635933|P1093|4995|S854|"https://vesselregister.dnv.com/vesselregister/details/19455"|S1476|en:"DNV Vessel Register: TARIFA JET (IMO 9150999)"|S813|+2026-12-24T00:00:00Z/11
+Q5635933|P2043|86.62U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/19455"|S1476|en:"DNV Vessel Register: TARIFA JET (IMO 9150999)"|S813|+2026-12-24T00:00:00Z/11
+-STATEMENT|Q5635933$065670E5-D34B-4292-8DBB-F8CE82A8484C
+Q83652134|P1093|32391|S854|"https://vesselregister.dnv.com/vesselregister/details/36952"|S1476|en:"DNV Vessel Register: TULIPA SEAWAYS (IMO 9809100)"|S813|+2026-12-24T00:00:00Z/11
+Q83652134|P2043|209.6U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/36952"|S1476|en:"DNV Vessel Register: TULIPA SEAWAYS (IMO 9809100)"|S813|+2026-12-24T00:00:00Z/11
