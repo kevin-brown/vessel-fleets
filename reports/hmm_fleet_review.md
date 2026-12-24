@@ -78,21 +78,18 @@ Highest priority first. For each, a screenshot of the ship history page: names, 
 | 4 | HMM Turquoise | 9955296 | New item: no flag history, MMSI or tonnage |
 | 4 | HMM Vancouver | 9463085 | New item: no flag history, MMSI or tonnage |
 | 4 | Hyundai Grace | 9330721 | New item: no flag history, MMSI or tonnage |
-| 5 | Hyundai Respect | 9475674 | Likely Kota Primrose, chartered elsewhere: a screenshot would only confirm it |
-| 5 | Hyundai Smart | 9475686 | Likely Kota Plumbago, chartered elsewhere: a screenshot would only confirm it |
-| 5 | Hyundai Speed | 9475698 | Trading as Speed for Danaos: a screenshot would only confirm it |
 
-Priority 1 decides which ships belong in the fleet. 2 and 3 date changes the batch leaves undated. 4 fills in new items. 5 only confirms what other sources show.
+Priority 1 decides which ships belong in the fleet. 2 and 3 date changes the batch leaves undated. 4 fills in new items.
 
 ## What other sources show
 
-Checked 24 December 2026. Trackers give leads, not references, so none of this is in the batch.
+Checked 24 December 2026. None of this is in the batch. Trackers give leads, not references; the annual report is a reference. It names no charterer for these ships.
 
 | Ship | IMO | Finding | Source |
 |---|---|---|---|
-| Hyundai Respect | 9475674 | Now Kota Primrose, Danaos owned | [VesselFinder](https://www.vesselfinder.com/vessels/details/9475674) |
-| Hyundai Smart | 9475686 | Now Kota Plumbago, Danaos managed | [VesselFinder](https://www.vesselfinder.com/vessels/HYUNDAI-SMART-IMO-9475686-MMSI-241312000) |
-| Hyundai Speed | 9475698 | Speed, Danaos, Piraeus in 2024 and 2025 | [EU MRV](https://mrv.emsa.europa.eu/#public/emission-report) |
+| Hyundai Respect | 9475674 | Kota Primrose, Danaos owned, charter runs to at least April 2027 | [Danaos annual report 2025](https://s2.q4cdn.com/951507448/files/doc_downloads/2026/06/Danaos-Corporation-Annual-Report-2025.pdf) |
+| Hyundai Smart | 9475686 | Kota Plumbago, Danaos owned, charter runs to at least July 2027 | [Danaos annual report 2025](https://s2.q4cdn.com/951507448/files/doc_downloads/2026/06/Danaos-Corporation-Annual-Report-2025.pdf) |
+| Hyundai Speed | 9475698 | Speed, Danaos owned, charter runs to at least March 2027 | [Danaos annual report 2025](https://s2.q4cdn.com/951507448/files/doc_downloads/2026/06/Danaos-Corporation-Annual-Report-2025.pdf) |
 | Inferro | 9825415 | Owner Continent Maritime, HMM commercial manager only | [MagicPort](https://magicport.ai/vessels/container/inferro-mmsi-538008946) |
 | HMM Algeciras | 9863297 | Reflag date not found. Possibly October 2023, when HMM became registered owner | [VesselFinder](https://www.vesselfinder.com/vessels/details/9863297), Equasis company page |
 
@@ -139,18 +136,18 @@ Port of registry by reporting year, for ships on the Equasis list that have one.
 | Source | What it could add | Status |
 |---|---|---|
 | Paris MOU and Tokyo MOU inspection records | Flag and name on each inspection date | Reachable, searches not tried |
-| SEC annual reports (Danaos, Seaspan, Navios) | Charterers and charter expiry dates | Needs network access |
-| Seaspan and Danaos fleet pages and filings | Charterers for the Seaspan and Together class ships | Needs network access |
-| VesselFinder, MagicPort | Current names and owners, as leads only | Needs network access |
+| SEC annual reports (Seaspan, Navios) | Charterers and charter expiry dates | SEC refused the request |
+| Seaspan operating fleet page | Charterer for each ship listed | Read; the six ships were not in the part read |
+| VesselFinder, MagicPort | Current names and owners, as leads only | Allowed, not yet tried directly |
 
 ## Equasis lookups requested
 
 | Ship | IMO | Screenshot |
 |---|---|---|
 | HMM Algeciras | 9863297 | **Outstanding** |
-| Hyundai Respect | 9475674 | **Outstanding** |
-| Hyundai Smart | 9475686 | **Outstanding** |
-| Hyundai Speed | 9475698 | **Outstanding** |
+| Hyundai Respect | 9475674 | Not needed |
+| Hyundai Smart | 9475686 | Not needed |
+| Hyundai Speed | 9475698 | Not needed |
 | Inferro | 9825415 | **Outstanding** |
 | Hyundai Earth | 9725110 | Received |
 | Hyundai Mars | 9725122 | Received |
