@@ -1,163 +1,536 @@
-Q141256356|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-Q141256356|P8047|Q1014|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HMM AMETHYST (IMO 9944467)"|S813|+2026-12-24T00:00:00Z/11
+CREATE
+LAST|Len|"Haian Opus"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P458|"1019113"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P8047|Q804|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P1448|en:"Haian Opus"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q96085062|P8047|Q804|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q96085062|P8047|Q884|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q141256356|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q141256356|P8047|Q1014|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
 Q141256356|Len|"HMM Amethyst"
-Q141256356|P1448|en:"HMM Amethyst"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-Q83603796|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q141256356|P1448|en:"HMM Amethyst"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+CREATE
+LAST|Len|"HMM Aquamarine"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P458|"9944479"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P8047|Q1014|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P1448|en:"HMM Aquamarine"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q52375716|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q52375716|P8047|Q804|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q52375716|P8047|Q884|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q52375716|Lnb|"«HMM Bangkok»"
+Q52375716|Len|"HMM Bangkok"
+Q52375716|Lde|"HMM Bangkok"
+Q52375716|Aen|"Hyundai Bangkok"
+Q52375716|P1448|mul:"Hyundai Bangkok"|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q52375716|P1448|en:"HMM Bangkok"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+CREATE
+LAST|Len|"HMM Blessing"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P458|"9742170"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P8047|Q884|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P1448|en:"HMM Blessing"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q105333739|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q105333739|P8047|Q1014|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q105333739|P8047|Q884|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q105333739|Lnb|"«HMM Cebu»"
+Q105333739|Len|"HMM Cebu"
+Q105333739|Lde|"HMM Cebu"
+Q105333739|Lpap|"HMM Cebu"
+Q105333739|Aen|"As Paola"
+Q105333739|P1448|en:"HMM Cebu"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q84264182|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q84264182|P8047|Q233|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q84264182|P8047|Q884|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q84264182|Lnb|"«HMM Chittagong»"
+Q84264182|Len|"HMM Chittagong"
+Q84264182|Lpap|"HMM Chittagong"
+Q84264182|Aen|"Kalamata Trader"
+Q84264182|P1448|en:"HMM Chittagong"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+CREATE
+LAST|Len|"HMM Clover"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P458|"9998494"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P8047|Q804|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P1448|en:"HMM Clover"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q83603796|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q83603796|P8047|Q804|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q83603796|P8047|Q884|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
 Q83603796|Len|"HMM Colombo"
 Q83603796|Lnb|"«HMM Colombo»"
 Q83603796|Lpap|"HMM Colombo"
 Q83603796|Aen|"Hyundai Colombo"
-Q83603796|P1448|en:"HMM Colombo"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-Q83603769|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-Q83603769|Lnb|"«HMM Jakarta»"
-Q83603769|Lpap|"HMM Jakarta"
-Q83603769|Lmul|"HMM Jakarta"
-Q83603769|Aen|"Hyundai Jakarta"
-Q83603769|P1448|en:"HMM Jakarta"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-Q83489318|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-Q83489318|Len|"HMM Tacoma"
-Q83489318|Lnb|"«HMM Tacoma»"
-Q83489318|Aen|"Hyundai Tacoma"
-Q83489318|P1448|en:"HMM Tacoma"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-Q85976754|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-Q85976754|Lnb|"«HMM Oakland»"
-Q85976754|Len|"HMM Oakland"
-Q85976754|Lpap|"HMM Oakland"
-Q85976754|Aen|"Hyundai Oakland"
-Q85976754|P1448|mul:"Hyundai Oakland"|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-Q85976754|P1448|en:"HMM Oakland"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-Q52380564|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83603796|P1448|en:"HMM Colombo"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q101934811|P8047|Q804|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q101934811|P8047|Q884|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+CREATE
+LAST|Len|"HMM Daon"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P458|"9869227"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P8047|Q884|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P1448|en:"HMM Daon"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q105321650|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q105321650|P8047|Q869|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q105321650|P8047|Q884|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q105321650|Lnb|"«HMM Davao»"
+Q105321650|Len|"HMM Davao"
+Q105321650|Lde|"HMM Davao"
+Q105321650|Lpap|"HMM Davao"
+Q105321650|Aen|"Xutra Bhum"
+Q105321650|P1448|en:"HMM Davao"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q84263899|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q84263899|P8047|Q334|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q84263899|P8047|Q884|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q84263899|Lnb|"«HMM Dhaka»"
+Q84263899|Len|"HMM Dhaka"
+Q84263899|Lpap|"HMM Dhaka"
+Q84263899|Aen|"Kimolos Trader"
+Q84263899|P1448|en:"HMM Dhaka"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+CREATE
+LAST|Len|"HMM Diamond"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P458|"9944481"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P8047|Q1014|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P1448|en:"HMM Diamond"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q52380564|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q52380564|P8047|Q709|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q52380564|P8047|Q884|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
 Q52380564|Lnb|"«HMM Dream»"
 Q52380564|Len|"HMM Dream"
 Q52380564|Lde|"HMM Dream"
 Q52380564|Aen|"Hyundai Dream"
-Q52380564|P1448|mul:"Hyundai Dream"|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-Q52380564|P1448|en:"HMM Dream"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-Q52380567|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q52380564|P1448|mul:"Hyundai Dream"|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q52380564|P1448|en:"HMM Dream"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q52380567|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q52380567|P8047|Q709|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q52380567|P8047|Q884|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
 Q52380567|Lnb|"«HMM Drive»"
 Q52380567|Len|"HMM Drive"
 Q52380567|Lde|"HMM Drive"
 Q52380567|Aen|"Hyundai Drive"
-Q52380567|P1448|mul:"Hyundai Drive"|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-Q52380567|P1448|en:"HMM Drive"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-Q83632343|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-Q83632343|P8047|Q884|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HMM HOPE (IMO 9637234)"|S813|+2026-12-24T00:00:00Z/11
+Q52380567|P1448|mul:"Hyundai Drive"|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q52380567|P1448|en:"HMM Drive"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q101934864|P8047|Q804|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q101934864|P8047|Q884|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+CREATE
+LAST|Len|"HMM Emerald"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P458|"9944493"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P8047|Q1014|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P1448|en:"HMM Emerald"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+CREATE
+LAST|Len|"HMM Forest"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P458|"9998470"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P8047|Q804|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P1448|en:"HMM Forest"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+CREATE
+LAST|Len|"HMM Gaon"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P458|"9869174"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P8047|Q884|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P1448|en:"HMM Gaon"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+CREATE
+LAST|Len|"HMM Garam"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P458|"9869186"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P8047|Q884|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P1448|en:"HMM Garam"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+CREATE
+LAST|Len|"HMM Garnet"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P458|"9944455"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P8047|Q1014|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P1448|en:"HMM Garnet"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q104380655|P8047|Q804|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q104380655|P8047|Q884|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+CREATE
+LAST|Len|"HMM Green"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P458|"9998468"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P8047|Q804|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P1448|en:"HMM Green"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q104380656|P8047|Q804|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q104380656|P8047|Q884|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q111413194|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q111413194|P8047|Q884|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q113382998|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q113382998|P8047|Q884|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+CREATE
+LAST|Len|"HMM Harmony"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P458|"9981142"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P8047|Q804|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P1448|en:"HMM Harmony"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q104035131|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q104035131|P8047|Q8646|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q104035131|P8047|Q884|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q104035131|Lnb|"«HMM Harvest»"
+Q104035131|Len|"HMM Harvest"
+Q104035131|Lde|"HMM Harvest"
+Q104035131|Lpap|"HMM Harvest"
+Q104035131|Aen|"SITC Hebei"
+Q104035131|P1448|en:"HMM Harvest"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q104380657|P8047|Q804|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q104380657|P8047|Q884|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q104035130|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q104035130|P8047|Q8646|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q104035130|P8047|Q884|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q104035130|Lnb|"«HMM Heritage»"
+Q104035130|Len|"HMM Heritage"
+Q104035130|Lde|"HMM Heritage"
+Q104035130|Lpap|"HMM Heritage"
+Q104035130|Aen|"SITC Liaoning"
+Q104035130|P1448|en:"HMM Heritage"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q83632343|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q83632343|P8047|Q884|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
 Q83632343|Len|"HMM Hope"
 Q83632343|Lde|"HMM Hope"
 Q83632343|Aen|"Hyundai Hope"
-Q83632343|P1448|mul:"Hyundai Hope"|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-Q83632343|P1448|en:"HMM Hope"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-Q17513516|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-Q17513516|Len|"HMM Pride"
-Q17513516|Lde|"HMM Pride"
-Q17513516|Aen|"Hyundai Pride"
-Q17513516|P1448|mul:"Hyundai Pride"|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-Q17513516|P1448|en:"HMM Pride"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-Q117028162|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83632343|P1448|mul:"Hyundai Hope"|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q83632343|P1448|en:"HMM Hope"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+CREATE
+LAST|Len|"HMM Ivy"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P458|"1015961"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P8047|Q804|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P1448|en:"HMM Ivy"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+CREATE
+LAST|Len|"HMM Jade"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P458|"9998523"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P8047|Q804|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P1448|en:"HMM Jade"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q83603769|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q83603769|Lmul|"HMM Jakarta"
+Q83603769|P1448|en:"HMM Jakarta"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+CREATE
+LAST|Len|"HMM Juniper"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P458|"9998482"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P8047|Q804|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P1448|en:"HMM Juniper"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q110994745|P8047|Q804|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q110994745|P8047|Q884|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+CREATE
+LAST|Len|"HMM Leaf"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P458|"1015959"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P8047|Q804|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P1448|en:"HMM Leaf"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q105321649|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q105321649|P8047|Q869|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q105321649|P8047|Q884|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q105321649|Lnb|"«HMM Manila»"
+Q105321649|Len|"HMM Manila"
+Q105321649|Lde|"HMM Manila"
+Q105321649|Lpap|"HMM Manila"
+Q105321649|Aen|"Wana Bhum"
+Q105321649|P1448|en:"HMM Manila"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+CREATE
+LAST|Len|"HMM Master"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P458|"9981166"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P8047|Q804|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P1448|en:"HMM Master"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+CREATE
+LAST|Len|"HMM Mir"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P458|"9869198"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P8047|Q884|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P1448|en:"HMM Mir"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+CREATE
+LAST|Len|"HMM Miracle"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P458|"9981154"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P8047|Q804|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P1448|en:"HMM Miracle"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q84263896|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q84263896|P8047|Q334|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q84263896|P8047|Q884|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q84263896|Lnb|"«HMM Mongla»"
+Q84263896|Len|"HMM Mongla"
+Q84263896|Lpap|"HMM Mongla"
+Q84263896|Aen|"Barry Trader"
+Q84263896|P1448|en:"HMM Mongla"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q107073476|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q107073476|P8047|Q1014|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q107073476|P8047|Q884|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q85976754|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q85976754|P8047|Q145|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q85976754|P8047|Q884|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q85976754|Lnb|"«HMM Oakland»"
+Q85976754|Len|"HMM Oakland"
+Q85976754|Lpap|"HMM Oakland"
+Q85976754|Aen|"Hyundai Oakland"
+Q85976754|P1448|mul:"Hyundai Oakland"|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q85976754|P1448|en:"HMM Oakland"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+CREATE
+LAST|Len|"HMM Ocean"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P458|"9976587"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P8047|Q1014|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P1448|en:"HMM Ocean"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+CREATE
+LAST|Len|"HMM Opal"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P458|"9955272"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P8047|Q1014|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P1448|en:"HMM Opal"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q101934970|P8047|Q804|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q101934970|P8047|Q884|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q117027908|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q117027908|Lnb|"«HMM Paramount»"
+Q117027908|Len|"HMM Paramount"
+Q117027908|Lde|"HMM Paramount"
+Q117027908|Aen|"Hyundai Paramount"
+Q117027908|P1448|en:"HMM Paramount"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+CREATE
+LAST|Len|"HMM Pearl"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P458|"9944508"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P8047|Q1014|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P1448|en:"HMM Pearl"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+CREATE
+LAST|Len|"HMM Peridot"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P458|"9955258"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P8047|Q1014|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P1448|en:"HMM Peridot"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q117028162|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
 Q117028162|Lnb|"«HMM Platinum»"
 Q117028162|Len|"HMM Platinum"
 Q117028162|Lde|"HMM Platinum"
 Q117028162|Aen|"Hyundai Platinum"
-Q117028162|P1448|en:"HMM Platinum"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-Q5962552|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-Q105765372|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-Q83601761|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-Q107073476|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-Q111413194|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-Q111413194|P8047|Q884|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HMM HANBADA (IMO 9869203)"|S813|+2026-12-24T00:00:00Z/11
-Q113382998|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-Q113382998|P8047|Q884|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HMM HANUL (IMO 9869239)"|S813|+2026-12-24T00:00:00Z/11
-Q112160843|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-CREATE
-LAST|Len|"HMM Daon"
-LAST|Den|"container ship"
-LAST|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-LAST|P458|"9869227"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-LAST|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-LAST|P1448|en:"HMM Daon"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-LAST|P8047|Q884|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HMM DAON (IMO 9869227)"|S813|+2026-12-24T00:00:00Z/11
-CREATE
-LAST|Len|"HMM Gaon"
-LAST|Den|"container ship"
-LAST|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-LAST|P458|"9869174"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-LAST|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-LAST|P1448|en:"HMM Gaon"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-LAST|P8047|Q884|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HMM GAON (IMO 9869174)"|S813|+2026-12-24T00:00:00Z/11
-CREATE
-LAST|Len|"HMM Garam"
-LAST|Den|"container ship"
-LAST|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-LAST|P458|"9869186"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-LAST|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-LAST|P1448|en:"HMM Garam"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-LAST|P8047|Q884|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HMM GARAM (IMO 9869186)"|S813|+2026-12-24T00:00:00Z/11
-CREATE
-LAST|Len|"HMM Mir"
-LAST|Den|"container ship"
-LAST|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-LAST|P458|"9869198"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-LAST|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-LAST|P1448|en:"HMM Mir"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-LAST|P8047|Q884|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HMM MIR (IMO 9869198)"|S813|+2026-12-24T00:00:00Z/11
-CREATE
-LAST|Len|"HMM Aquamarine"
-LAST|Den|"container ship"
-LAST|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-LAST|P458|"9944479"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-LAST|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-LAST|P1448|en:"HMM Aquamarine"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-LAST|P8047|Q1014|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HMM AQUAMARINE (IMO 9944479)"|S813|+2026-12-24T00:00:00Z/11
-CREATE
-LAST|Len|"HMM Diamond"
-LAST|Den|"container ship"
-LAST|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-LAST|P458|"9944481"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-LAST|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-LAST|P1448|en:"HMM Diamond"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-LAST|P8047|Q1014|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HMM DIAMOND (IMO 9944481)"|S813|+2026-12-24T00:00:00Z/11
-CREATE
-LAST|Len|"HMM Garnet"
-LAST|Den|"container ship"
-LAST|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-LAST|P458|"9944455"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-LAST|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-LAST|P1448|en:"HMM Garnet"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-LAST|P8047|Q1014|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HMM GARNET (IMO 9944455)"|S813|+2026-12-24T00:00:00Z/11
-CREATE
-LAST|Len|"HMM Peridot"
-LAST|Den|"container ship"
-LAST|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-LAST|P458|"9955258"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-LAST|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-LAST|P1448|en:"HMM Peridot"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-LAST|P8047|Q1014|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HMM PERIDOT (IMO 9955258)"|S813|+2026-12-24T00:00:00Z/11
+Q117028162|P1448|en:"HMM Platinum"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q117027907|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q117027907|Lnb|"«HMM Premium»"
+Q117027907|Len|"HMM Premium"
+Q117027907|Lde|"HMM Premium"
+Q117027907|Aen|"Hyundai Premium"
+Q117027907|P1448|en:"HMM Premium"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q117027906|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q117027906|Lnb|"«HMM Prestige»"
+Q117027906|Len|"HMM Prestige"
+Q117027906|Lde|"HMM Prestige"
+Q117027906|Aen|"Hyundai Prestige"
+Q117027906|P1448|en:"HMM Prestige"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q17513516|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q17513516|P8047|Q709|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q17513516|P8047|Q884|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q17513516|Len|"HMM Pride"
+Q17513516|Lde|"HMM Pride"
+Q17513516|Aen|"Hyundai Pride"
+Q17513516|P1448|mul:"Hyundai Pride"|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q17513516|P1448|en:"HMM Pride"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q117027909|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q117027909|Lnb|"«HMM Privilege»"
+Q117027909|Len|"HMM Privilege"
+Q117027909|Lde|"HMM Privilege"
+Q117027909|Aen|"Hyundai Privilege"
+Q117027909|P1448|en:"HMM Privilege"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
 CREATE
 LAST|Len|"HMM Promise"
 LAST|Den|"container ship"
-LAST|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-LAST|P458|"9742168"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-LAST|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-LAST|P1448|en:"HMM Promise"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-LAST|P8047|Q884|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HMM PROMISE (IMO 9742168)"|S813|+2026-12-24T00:00:00Z/11
+LAST|P31|Q17210|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P458|"9742168"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P8047|Q884|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P1448|en:"HMM Promise"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q112160843|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q112160843|P8047|Q1014|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q112160843|P8047|Q884|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q106680469|P8047|Q804|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q106680469|P8047|Q884|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
 CREATE
-LAST|Len|"HMM Forest"
+LAST|Len|"HMM Ruby"
 LAST|Den|"container ship"
-LAST|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-LAST|P458|"9998470"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-LAST|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-LAST|P1448|en:"HMM Forest"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+LAST|P31|Q17210|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P458|"9955246"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P8047|Q1014|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P1448|en:"HMM Ruby"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
 CREATE
-LAST|Len|"HMM Green"
+LAST|Len|"HMM Sage"
 LAST|Den|"container ship"
-LAST|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-LAST|P458|"9998468"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-LAST|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-LAST|P1448|en:"HMM Green"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+LAST|P31|Q17210|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P458|"9998509"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P8047|Q804|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P1448|en:"HMM Sage"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
 CREATE
-LAST|Len|"HMM Leaf"
+LAST|Len|"HMM Sapphire"
 LAST|Den|"container ship"
-LAST|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-LAST|P458|"1015959"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-LAST|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
-LAST|P1448|en:"HMM Leaf"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+LAST|P31|Q17210|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P458|"9955260"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P8047|Q1014|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P1448|en:"HMM Sapphire"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+CREATE
+LAST|Len|"HMM Sky"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P458|"9976599"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P8047|Q1014|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P1448|en:"HMM Sky"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q116445480|P8047|Q804|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q116445480|P8047|Q884|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q104380822|P8047|Q804|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q104380822|P8047|Q884|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q104380821|P8047|Q804|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q104380821|P8047|Q884|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q83489318|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q83489318|P8047|Q709|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q83489318|P8047|Q884|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q83489318|Len|"HMM Tacoma"
+Q83489318|Lnb|"«HMM Tacoma»"
+Q83489318|Aen|"Hyundai Tacoma"
+Q83489318|P1448|en:"HMM Tacoma"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+CREATE
+LAST|Len|"HMM Topaz"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P458|"9955284"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P8047|Q1014|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P1448|en:"HMM Topaz"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+CREATE
+LAST|Len|"HMM Turquoise"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P458|"9955296"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P8047|Q1014|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P1448|en:"HMM Turquoise"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+CREATE
+LAST|Len|"HMM Vancouver"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P458|"9463085"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P8047|Q884|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P1448|en:"HMM Vancouver"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q117028164|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q117028164|P8047|Q709|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q117028164|P8047|Q884|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q117028164|Lnb|"«HMM Victory»"
+Q117028164|Len|"HMM Victory"
+Q117028164|Lde|"HMM Victory"
+Q117028164|Aen|"Hyundai Victory"
+Q117028164|P1448|en:"HMM Victory"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q5962552|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q105765372|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q101899355|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q83639875|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q83601761|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q105764737|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q105765374|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+CREATE
+LAST|Len|"Hyundai Grace"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P458|"9330721"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P8047|Q709|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P1448|en:"Hyundai Grace"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q105321535|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q83604134|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q83652266|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q83652266|P8047|Q709|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q83604124|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q105764738|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q105765373|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q83585154|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q83585154|P8047|Q1014|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q84261360|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q84261360|P8047|Q229|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q84261360|P8047|Q1014|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q84261360|Lnb|"«Marina One»"
+Q84261360|Len|"Marina One"
+Q84261360|Lpap|"Marina One"
+Q84261360|Aen|"Fred"
+Q84261360|P1448|en:"Marina One"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q105768781|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q105768781|P8047|Q804|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q105768781|P8047|Q1014|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q105768781|Lnb|"«Seabreeze»"
+Q105768781|Len|"Seabreeze"
+Q105768781|Lde|"Seabreeze"
+Q105768781|Lpap|"Seabreeze"
+Q105768781|Aen|"Mol Seabreeze"
+Q105768781|P1448|en:"Seabreeze"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q84254158|P137|Q30642747|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q84254158|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q84254158|P8047|Q148|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q84254158|P8047|Q334|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q84254164|P137|Q30642747|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q84254164|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q84254164|P8047|Q148|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q84254164|P8047|Q334|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q84253617|P137|Q30642747|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q84253617|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q84253617|P8047|Q148|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q84253617|P8047|Q334|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q83632067|P137|Q30642747|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q83632067|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q83632067|P8047|Q148|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q83632067|P8047|Q334|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q84253619|P137|Q30642747|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q84253619|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q84253619|P8047|Q148|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q84253619|P8047|Q334|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q83638053|P137|Q30642747|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q83638053|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q83638053|P8047|Q8646|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q83638053|P8047|Q148|P582|somevalue|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q83638053|P8047|Q334|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11

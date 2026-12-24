@@ -2,75 +2,135 @@
 
 ## Ships that would benefit from an Equasis data pull
 
-**First, if you can:** open [HMM's vessel fleet page](https://www.hmm21.com/cms/company/engn/container/vessel/index.jsp) and paste the list. The site does not answer automated requests, and that one list could settle most of priorities 2 to 5.
+Highest priority first. A screenshot of each ship's name, flag and company history.
 
-For each ship, a screenshot of the name, flag and company history. Highest priority first; priority 1 is enough for one sitting.
-
-| Priority | IMO | Ship | What it settles |
-|--:|---|---|---|
-| 1 | 9637222 | HMM Dream | Wikidata flag Marshall Islands, Coast Guard says South Korea. Dates of the change |
-| 1 | 9637246 | HMM Drive | Same flag conflict |
-| 1 | 9637260 | HMM Pride | Same flag conflict |
-| 1 | 9385013 | HMM Oakland | Flag: United Kingdom against South Korea |
-| 1 | 9323508 | HMM Colombo | Flag: Panama against South Korea |
-| 1 | 9869162 | HMM Nuri | Flag: Liberia against South Korea |
-| 1 | 9869215 | HMM Raon | Flag: Liberia against South Korea |
-| 2 | 9944493 | HMM Emerald | Operator. Only a US record of an HMM name so far (2024) |
-| 2 | 9944508 | HMM Pearl | Same (2024) |
-| 2 | 9955246 | HMM Ruby | Same (2024) |
-| 2 | 9955260 | HMM Sapphire | Same (2024) |
-| 2 | 9955272 | HMM Opal | Same (2024) |
-| 2 | 9955284 | HMM Topaz | Same (2024) |
-| 2 | 9955296 | HMM Turquoise | Same (2024) |
-| 2 | 9463085 | HMM Vancouver | Same (2025) |
-| 2 | 9637258 | HMM Victory | Same (2024), and a flag conflict |
-| 3 | 9725110 | Hyundai Earth | Whether the charter from Zodiac is current |
-| 3 | 9725122 | Hyundai Mars | Same |
-| 3 | 9725134 | Hyundai Jupiter | Same |
-| 3 | 9725146 | Hyundai Saturn | Same |
-| 3 | 9725158 | Hyundai Neptune | Same |
-| 3 | 9725160 | Hyundai Pluto | Same |
-| 3 | 9305647 | Hyundai Shanghai | Whether the charter (Navios managed) is current |
-| 3 | 9305673 | Hyundai Tokyo | Same |
-| 3 | 9305685 | Hyundai Singapore | Same |
-| 4 | 9976587 | HMM Ocean | Operator: managed by G-Marine Service |
-| 4 | 9976599 | HMM Sky | Same |
-| 4 | 9625530 | HMM Premium | US record has no certificate date |
-| 4 | 9742170 | HMM Blessing | Newest US certificate is 2023 |
-| 5 | 9625528 | Hyundai Prestige | In EU data for part of 2024 only |
-| 5 | 9625542 | Hyundai Paramount | Same |
-| 5 | 9625554 | Hyundai Privilege | EU record ends 10 January 2025 |
-| 5 | 9305659 | Hyundai Busan | In EU data for 2024, not 2025 |
-| 5 | 9305661 | Hyundai Hongkong | Same. A [sale by Navios](https://www.marinelink.com/news/navios-maritime-partners-sells-hyundai-438608) is reported (headline only seen) |
-| 6 | 9347607, 9347619, 9469895, 9330707 | Hyundai Goodwill, Supreme, Ulsan, Forward | US certificates from 2024 or 2025, no EU record in 2025 |
-
-Not worth a pull yet: older Hyundai names with US certificates of 2023 or earlier.
-
-## What the batch does
-
-`next_quickstatements.txt` covers 29 ships: 17 existing items and 12 new ones. After you run it, the HMM list should go from 12 ships to 41.
-
-- **Operator:** all 29 get HMM, from the EU 2025 emissions report, where an HMM company is listed for each.
-- **Renames:** Hyundai Colombo, Tacoma, Oakland, Dream, Drive, Hope, Pride and Platinum, and the unnamed items for Jakarta and Amethyst.
-- **Flags:** added only where a US record exists and Wikidata had none (and on new items that have one). HMM Forest, Green and Leaf get no flag.
-
-Judgement calls to check before running:
-
-- **Operator from the EU company field.** That field names the ship's manager, which is not always the operator. I accepted it only for HMM's own companies on HMM or Hyundai named ships.
-- **Old official names** are ended with an unknown date, sourced to the 2025 report that shows the new name.
-- **No start dates** on new operator, flag or name statements.
-- **Translated labels** (Chinese, Persian, Hindi) still show the old names.
+| Priority | Ships (IMO) | What it settles |
+|--:|---|---|
+| 1 | Hyundai Earth (9725110), Mars (9725122), Jupiter (9725134), Saturn (9725146), Neptune (9725158), Pluto (9725160) | In the EU 2025 data but not on HMM's list. If still chartered, they are missing from the batch |
+| 2 | Hyundai Singapore (9305685), Hyundai Busan (9305659) | Not on HMM's list, although their sister ships are |
+| 3 | Seaspan Beauty (9713349), Bellwether (9713363), Bravo (9685322), Breeze (9685358), Brightness (9685346), Brilliance (9685334) | Date Ocean Network Express stopped operating them |
+| 4 | Marina One (9360269), HMM Chittagong (9701293) | Whether Columbia Shipmanagement's operator statement should be ended |
+| 5 | HMM Algeciras (9863297), standing for its 12-ship class | Date of the flag change from Panama to South Korea |
+| 6 | HMM Dream (9637222), Oakland (9385013), Colombo (9323508), Nuri (9869162) | Dates of other flag changes |
 
 ## Current state
 
-| Group | Ships |
+[HMM's vessel fleet page](https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do), printed 23 December 2026, lists **95 ships and 994,444 TEU**. It includes chartered ships. `data/wikidata/hmm.csv` holds 12 of them.
+
+| What the batch does | Ships |
 |---|--:|
-| Already in `data/wikidata/hmm.csv` | 12 |
-| Added by this batch | 29 |
-| Probably in the fleet, held back (priorities 2 to 4) | 22 |
+| Create a new item | 33 |
+| Add HMM as operator to an existing item | 50 |
+| Add or correct a flag on an existing item | 44 |
+| Rename an existing item | 26 |
 
-**Left the HMM name**, with nothing to end on Wikidata: 9323510 (Bangkok), 9312418 (AS Paola), 9473731 (Kota Peony, ex Hyundai Honour), 9475703 (Ambition), 9475698 (Speed, managed by Danaos in the EU reports), 9571313 (ex HMM Mombasa, reported sold in 2026).
+## Before you run `next_quickstatements.txt`
 
-**Not settled:** Hyundai Respect (9475674) and Smart (9475686) are probably gone too, like their sisters. HMM Clover, HMM Lime and other new ships have no IMO number yet.
+- **It replaces the earlier 163-line batch.** Do not run that one.
+- **Ocean Network Express** is ended as operator of the six Seaspan ships, so they leave its list too. The only evidence is that HMM lists them.
+- **Old flags, operators and official names** are ended with an unknown date, sourced to HMM's page. No statement gets a start date.
+- **Algeciras class flags** change from Panama to South Korea on HMM's page alone; their D7 call signs are Korean.
+- **Seaspan Brilliance** will have an ended flag (China) that is still preferred. Plain queries will keep returning it until the rank is changed.
+- **Columbia Shipmanagement** stays on Marina One and HMM Chittagong. It looks like a manager, not an operator.
+- **Translated labels** in non-Latin scripts still show old names.
+- **Not checked:** Wikidata item Q623562, labelled "Hyundai Grace" with no IMO number, could be a duplicate of the new Hyundai Grace item.
 
-**Unchecked:** the 12 Algeciras-class flags (Panama, mostly unreferenced) could not be confirmed or contradicted.
+## All 95 ships
+
+| Ship | IMO | TEU | Flag | Built | Wikidata | Batch changes |
+|---|---|--:|---|--:|---|---|
+| HAIAN OPUS | 1019113 | 1,781 | Panama | 2024 | new | create |
+| HMM ALGECIRAS | 9863297 | 23,964 | South Korea | 2019 | Q96085062 | flag |
+| HMM AMETHYST | 9944467 | 13,792 | Liberia | 2023 | Q141256356 | operator, flag, name |
+| HMM AQUAMARINE | 9944479 | 13,792 | Liberia | 2023 | new | create |
+| HMM BANGKOK | 9323510 | 6,999 | South Korea | 2007 | Q52375716 | operator, flag, name |
+| HMM BLESSING | 9742170 | 11,000 | South Korea | 2018 | new | create |
+| HMM CEBU | 9312418 | 2,478 | South Korea | 2005 | Q105333739 | operator, flag, name |
+| HMM CHITTAGONG | 9701293 | 2,194 | South Korea | 2014 | Q84264182 | operator, flag, name |
+| HMM CLOVER | 9998494 | 8,540 | Panama | 2025 | new | create |
+| HMM COLOMBO | 9323508 | 6,987 | South Korea | 2007 | Q83603796 | operator, flag, name |
+| HMM COPENHAGEN | 9863302 | 23,964 | South Korea | 2019 | Q101934811 | flag |
+| HMM DAON | 9869227 | 16,010 | South Korea | 2021 | new | create |
+| HMM DAVAO | 9308675 | 2,378 | South Korea | 2005 | Q105321650 | operator, flag, name |
+| HMM DHAKA | 9658458 | 2,194 | South Korea | 2013 | Q84263899 | operator, flag, name |
+| HMM DIAMOND | 9944481 | 13,792 | Liberia | 2024 | new | create |
+| HMM DREAM | 9637222 | 13,154 | South Korea | 2014 | Q52380564 | operator, flag, name |
+| HMM DRIVE | 9637246 | 13,154 | South Korea | 2014 | Q52380567 | operator, flag, name |
+| HMM DUBLIN | 9863314 | 23,964 | South Korea | 2019 | Q101934864 | flag |
+| HMM EMERALD | 9944493 | 13,792 | Liberia | 2023 | new | create |
+| HMM FOREST | 9998470 | 8,540 | Panama | 2025 | new | create |
+| HMM GAON | 9869174 | 16,010 | South Korea | 2021 | new | create |
+| HMM GARAM | 9869186 | 16,010 | South Korea | 2021 | new | create |
+| HMM GARNET | 9944455 | 13,792 | Liberia | 2024 | new | create |
+| HMM GDANSK | 9863326 | 23,964 | South Korea | 2019 | Q104380655 | flag |
+| HMM GREEN | 9998468 | 8,540 | Panama | 2024 | new | create |
+| HMM HAMBURG | 9863338 | 23,964 | South Korea | 2019 | Q104380656 | flag |
+| HMM HANBADA | 9869203 | 16,010 | South Korea | 2021 | Q111413194 | operator, flag |
+| HMM HANUL | 9869239 | 16,010 | South Korea | 2021 | Q113382998 | operator, flag |
+| HMM HARMONY | 9981142 | 1,875 | Panama | 2024 | new | create |
+| HMM HARVEST | 9712371 | 1,808 | South Korea | 2015 | Q104035131 | operator, flag, name |
+| HMM HELSINKI | 9863340 | 23,964 | South Korea | 2020 | Q104380657 | flag |
+| HMM HERITAGE | 9712369 | 1,800 | South Korea | 2015 | Q104035130 | operator, flag, name |
+| HMM HOPE | 9637234 | 13,154 | South Korea | 2014 | Q83632343 | operator, flag, name |
+| HMM IVY | 1015961 | 8,524 | Panama | 2025 | new | create |
+| HMM JADE | 9998523 | 8,688 | Panama | 2025 | new | create |
+| HMM JAKARTA | 9323522 | 6,987 | South Korea | 2007 | Q83603769 | operator, name |
+| HMM JUNIPER | 9998482 | 8,548 | Panama | 2025 | new | create |
+| HMM LE HAVRE | 9868314 | 23,964 | South Korea | 2020 | Q110994745 | flag |
+| HMM LEAF | 1015959 | 8,524 | Panama | 2025 | new | create |
+| HMM MANILA | 9308663 | 2,378 | South Korea | 2005 | Q105321649 | operator, flag, name |
+| HMM MASTER | 9981166 | 1,875 | Panama | 2024 | new | create |
+| HMM MIR | 9869198 | 16,010 | South Korea | 2021 | new | create |
+| HMM MIRACLE | 9981154 | 1,875 | Panama | 2024 | new | create |
+| HMM MONGLA | 9658446 | 2,194 | South Korea | 2013 | Q84263896 | operator, flag, name |
+| HMM NURI | 9869162 | 16,010 | South Korea | 2021 | Q107073476 | operator, flag |
+| HMM OAKLAND | 9385013 | 6,266 | South Korea | 2009 | Q85976754 | operator, flag, name |
+| HMM OCEAN | 9976587 | 7,718 | Liberia | 2025 | new | create |
+| HMM OPAL | 9955272 | 13,253 | Liberia | 2023 | new | create |
+| HMM OSLO | 9868326 | 23,820 | South Korea | 2019 | Q101934970 | flag |
+| HMM PARAMOUNT | 9625542 | 5,023 | Liberia | 2013 | Q117027908 | operator, name |
+| HMM PEARL | 9944508 | 13,792 | Liberia | 2023 | new | create |
+| HMM PERIDOT | 9955258 | 13,253 | Liberia | 2024 | new | create |
+| HMM PLATINUM | 9637155 | 5,023 | Liberia | 2013 | Q117028162 | operator, name |
+| HMM PREMIUM | 9625530 | 5,023 | Liberia | 2013 | Q117027907 | operator, name |
+| HMM PRESTIGE | 9625528 | 5,023 | Liberia | 2013 | Q117027906 | operator, name |
+| HMM PRIDE | 9637260 | 13,154 | South Korea | 2014 | Q17513516 | operator, flag, name |
+| HMM PRIVILEGE | 9625554 | 5,023 | Liberia | 2013 | Q117027909 | operator, name |
+| HMM PROMISE | 9742168 | 11,167 | South Korea | 2018 | new | create |
+| HMM RAON | 9869215 | 16,010 | South Korea | 2021 | Q112160843 | operator, flag |
+| HMM ROTTERDAM | 9868338 | 23,820 | South Korea | 2020 | Q106680469 | flag |
+| HMM RUBY | 9955246 | 13,253 | Liberia | 2023 | new | create |
+| HMM SAGE | 9998509 | 8,688 | Panama | 2025 | new | create |
+| HMM SAPPHIRE | 9955260 | 13,253 | Liberia | 2023 | new | create |
+| HMM SKY | 9976599 | 7,718 | Liberia | 2024 | new | create |
+| HMM SOUTHAMPTON | 9868340 | 23,820 | South Korea | 2020 | Q116445480 | flag |
+| HMM ST PETERSBURG | 9868364 | 23,820 | South Korea | 2020 | Q104380822 | flag |
+| HMM STOCKHOLM | 9868352 | 23,820 | South Korea | 2020 | Q104380821 | flag |
+| HMM TACOMA | 9385001 | 6,266 | South Korea | 2009 | Q83489318 | operator, flag, name |
+| HMM TOPAZ | 9955284 | 13,253 | Liberia | 2023 | new | create |
+| HMM TURQUOISE | 9955296 | 13,253 | Liberia | 2023 | new | create |
+| HMM VANCOUVER | 9463085 | 6,258 | South Korea | 2010 | new | create |
+| HMM VICTORY | 9637258 | 13,154 | South Korea | 2014 | Q117028164 | operator, flag, name |
+| HYUNDAI BRAVE | 9346304 | 8,566 | Marshall Islands | 2008 | Q5962552 | operator |
+| HYUNDAI COURAGE | 9347542 | 8,566 | Marshall Islands | 2008 | Q105765372 | operator |
+| HYUNDAI DYNASTY | 9347578 | 4,571 | Marshall Islands | 2008 | Q101899355 | operator |
+| HYUNDAI FAITH | 9347554 | 8,566 | Marshall Islands | 2008 | Q83639875 | operator |
+| HYUNDAI FORCE | 9347566 | 8,566 | Marshall Islands | 2008 | Q83601761 | operator |
+| HYUNDAI FORWARD | 9330707 | 4,467 | Marshall Islands | 2007 | Q105764737 | operator |
+| HYUNDAI GOODWILL | 9347607 | 4,479 | South Korea | 2008 | Q105765374 | operator |
+| HYUNDAI GRACE | 9330721 | 4,571 | Marshall Islands | 2007 | new | create |
+| HYUNDAI HONGKONG | 9305661 | 6,999 | Cyprus | 2006 | Q105321535 | operator |
+| HYUNDAI SHANGHAI | 9305647 | 6,987 | Cyprus | 2006 | Q83604134 | operator |
+| HYUNDAI SUPREME | 9347619 | 4,571 | Marshall Islands | 2008 | Q83652266 | operator, flag |
+| HYUNDAI TOKYO | 9305673 | 6,987 | Cyprus | 2006 | Q83604124 | operator |
+| HYUNDAI UNITY | 9330719 | 4,571 | Marshall Islands | 2007 | Q105764738 | operator |
+| HYUNDAI VOYAGER | 9347580 | 4,571 | Marshall Islands | 2008 | Q105765373 | operator |
+| LORRAINE | 9311763 | 2,741 | Liberia | 2006 | Q83585154 | operator, flag |
+| MARINA ONE | 9360269 | 2,741 | Liberia | 2007 | Q84261360 | operator, flag, name |
+| SEABREEZE | 9472579 | 2,553 | Liberia | 2010 | Q105768781 | operator, flag, name |
+| SEASPAN BEAUTY | 9713349 | 10,100 | Singapore | 2015 | Q84254158 | operator, flag |
+| SEASPAN BELLWETHER | 9713363 | 10,100 | Singapore | 2015 | Q84254164 | operator, flag |
+| SEASPAN BRAVO | 9685322 | 10,100 | Singapore | 2014 | Q84253617 | operator, flag |
+| SEASPAN BREEZE | 9685358 | 10,100 | Singapore | 2014 | Q83632067 | operator, flag |
+| SEASPAN BRIGHTNESS | 9685346 | 10,100 | Singapore | 2014 | Q84253619 | operator, flag |
+| SEASPAN BRILLIANCE | 9685334 | 10,000 | Singapore | 2013 | Q83638053 | operator, flag |
