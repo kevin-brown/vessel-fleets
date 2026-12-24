@@ -743,3 +743,31 @@ Q83489318|P617|"2246"|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|
 Q83489318|P729|+2009-02-23T00:00:00Z/11|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM TACOMA (IMO 9385001)"|S813|+2026-12-24T00:00:00Z/11
 Q83489318|P532|Q42142|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM TACOMA (IMO 9385001)"|S813|+2026-12-24T00:00:00Z/11
 Q83489318|Lko|"에이치엠엠 타코마"
+Q105321535|P2317|"5BZL3"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HYUNDAI HONGKONG (IMO 9305661)"|S813|+2026-12-24T00:00:00Z/11
+Q105321535|P1093|74651|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HYUNDAI HONGKONG (IMO 9305661)"|S813|+2026-12-24T00:00:00Z/11
+Q105321535|P2790|43151|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HYUNDAI HONGKONG (IMO 9305661)"|S813|+2026-12-24T00:00:00Z/11
+Q105321535|P2262|14.02U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HYUNDAI HONGKONG (IMO 9305661)"|S813|+2026-12-24T00:00:00Z/11
+Q105321535|P2261|39.99U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HYUNDAI HONGKONG (IMO 9305661)"|S813|+2026-12-24T00:00:00Z/11
+Q105321535|P4511|24.2U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HYUNDAI HONGKONG (IMO 9305661)"|S813|+2026-12-24T00:00:00Z/11
+Q105321535|P617|"H1663"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HYUNDAI HONGKONG (IMO 9305661)"|S813|+2026-12-24T00:00:00Z/11
+Q83604134|P2317|"MLLT3"|P582|somevalue|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HYUNDAI SHANGHAI (IMO 9305647)"|S813|+2026-12-24T00:00:00Z/11
+Q83604134|P2317|"5BZM3"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HYUNDAI SHANGHAI (IMO 9305647)"|S813|+2026-12-24T00:00:00Z/11
+Q83604134|P1093|74651|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HYUNDAI SHANGHAI (IMO 9305647)"|S813|+2026-12-24T00:00:00Z/11
+Q83604134|P2790|43151|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HYUNDAI SHANGHAI (IMO 9305647)"|S813|+2026-12-24T00:00:00Z/11
+Q83604134|P4519|80102U191118|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HYUNDAI SHANGHAI (IMO 9305647)"|S813|+2026-12-24T00:00:00Z/11
+Q83604134|P2262|14.02U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HYUNDAI SHANGHAI (IMO 9305647)"|S813|+2026-12-24T00:00:00Z/11
+Q83604134|P2261|39.99U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HYUNDAI SHANGHAI (IMO 9305647)"|S813|+2026-12-24T00:00:00Z/11
+Q83604134|P4511|24.2U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HYUNDAI SHANGHAI (IMO 9305647)"|S813|+2026-12-24T00:00:00Z/11
+Q83604124|P2317|"5BZK3"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HYUNDAI TOKYO (IMO 9305673)"|S813|+2026-12-24T00:00:00Z/11
+Q83604124|P1093|74651|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HYUNDAI TOKYO (IMO 9305673)"|S813|+2026-12-24T00:00:00Z/11
+Q83604124|P2790|43151|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HYUNDAI TOKYO (IMO 9305673)"|S813|+2026-12-24T00:00:00Z/11
+Q83604124|P4519|80059U191118|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HYUNDAI TOKYO (IMO 9305673)"|S813|+2026-12-24T00:00:00Z/11
+Q83604124|P2262|14.02U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HYUNDAI TOKYO (IMO 9305673)"|S813|+2026-12-24T00:00:00Z/11
+Q83604124|P2261|39.99U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HYUNDAI TOKYO (IMO 9305673)"|S813|+2026-12-24T00:00:00Z/11
+Q83604124|P617|"H1664"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HYUNDAI TOKYO (IMO 9305673)"|S813|+2026-12-24T00:00:00Z/11
+Q83585154|P2317|"A8IZ3"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: LORRAINE (IMO 9311763)"|S813|+2026-12-24T00:00:00Z/11
+Q83585154|P1093|27786|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: LORRAINE (IMO 9311763)"|S813|+2026-12-24T00:00:00Z/11
+Q83585154|P2790|13574|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: LORRAINE (IMO 9311763)"|S813|+2026-12-24T00:00:00Z/11
+Q83585154|P4519|37800U191118|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: LORRAINE (IMO 9311763)"|S813|+2026-12-24T00:00:00Z/11
+Q83585154|P2261|29.81U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: LORRAINE (IMO 9311763)"|S813|+2026-12-24T00:00:00Z/11
+Q83585154|P4511|16.7U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: LORRAINE (IMO 9311763)"|S813|+2026-12-24T00:00:00Z/11

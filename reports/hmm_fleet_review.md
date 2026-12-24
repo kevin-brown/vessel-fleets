@@ -2,12 +2,12 @@
 
 ## Ships that would benefit from a class register pull
 
-16 ships, grouped by the register to search. Within each, the ships missing the most come first. "Everything" means all of: call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date.
+14 ships, grouped by the register to search. Within each, the ships missing the most come first. "Everything" means all of: call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date.
 
 | Register | Ships |
 |---|--:|
 | Korean Register | 12 |
-| Lloyd's Register | 4 |
+| Lloyd's Register | 2 |
 
 ### Korean Register
 
@@ -30,10 +30,8 @@
 
 | Ship | IMO | Missing |
 |---|---|---|
-| Hyundai Hongkong | 9305661 | beam, builder, yard number |
-| Hyundai Shanghai | 9305647 | deadweight, beam, yard number |
-| Hyundai Tokyo | 9305673 | deadweight, beam, yard number |
-| Lorraine | 9311763 | deadweight, beam |
+| Hyundai Hongkong | 9305661 | builder |
+| Hyundai Shanghai | 9305647 | yard number |
 
 ## Ships that would benefit from an Equasis data pull
 
@@ -303,7 +301,7 @@ Run as [batch 91273](https://qs-dev.toolforge.org/batch/91273/): 260 lines on 26
 
 ## Korean Register batch, pending
 
-`next_quickstatements.txt`: 745 lines on 54 ships: HMM Harmony, Jade, Juniper, Master, Mir, Miracle, Opal, Pearl, Peridot, Promise, Ruby, Sage, Sapphire, Topaz, Turquoise, Vancouver, Hyundai Grace, Hanul, Hanbada, Nuri, Paramount, Platinum, Premium, Prestige, Hyundai Dynasty, Privilege, Bangkok, Colombo, Davao, Harvest, Heritage, Hope, Jakarta, Manila, Southampton, St Petersburg, Stockholm, Victory, Algeciras, Copenhagen, Dream, Drive, Dublin, Helsinki, Oslo, Pride, Rotterdam, Tacoma and Hyundai Brave, Courage, Faith, Force, Supreme and Voyager. Not yet run.
+`next_quickstatements.txt`: 773 lines on 58 ships: HMM Harmony, Jade, Juniper, Master, Mir, Miracle, Opal, Pearl, Peridot, Promise, Ruby, Sage, Sapphire, Topaz, Turquoise, Vancouver, Hyundai Grace, Hanul, Hanbada, Nuri, Paramount, Platinum, Premium, Prestige, Hyundai Dynasty, Privilege, Bangkok, Colombo, Davao, Harvest, Heritage, Hope, Jakarta, Manila, Southampton, St Petersburg, Stockholm, Victory, Algeciras, Copenhagen, Dream, Drive, Dublin, Helsinki, Oslo, Pride, Rotterdam, Tacoma and Hyundai Brave, Courage, Faith, Force, Supreme and Voyager. Not yet run; and Hyundai Hongkong, Shanghai, Tokyo and Lorraine.
 
 - **Depth** is left out for HMM Ruby and Sapphire (the register gives 22.34 m as moulded depth, the registered figure; sister ships show 27.90 m) and HMM Vancouver (moulded 19.40 m against a registered 24.30 m).
 - **Older items:** unreferenced year-only build dates are replaced on six ships; the referenced ones on Nuri and Hyundai Dynasty stay beside the exact date. Old call signs on Nuri and Dynasty, and Nuri's Monrovia registry, are ended with unknown dates. Slightly different lengths, drafts and Platinum's deadweight are left alone.
@@ -311,6 +309,7 @@ Run as [batch 91273](https://qs-dev.toolforge.org/batch/91273/): 260 lines on 26
 - **Conflicting older values:** sourced ones stay with the register's figure added beside them; unsourced ones that are clearly wrong are replaced; slight differences are left alone. Former call signs and ports of registry are ended with unknown dates.
 - **HMM Hope length:** the register shows 356.50 m, but sister ship Victory shows 365.50 m and Wikidata has 366 m, so Hope's figure looks like a typo and is left out.
 - **Depth** is also left out for HMM Algeciras, Copenhagen, Dublin and Helsinki (the register repeats the registered 25.63 m as moulded depth) and HMM Tacoma (moulded 19.40 m against a registered 24.30 m).
+- **Lloyd's Register ships** (Hyundai Hongkong, Shanghai, Tokyo, Lorraine) are cited to US Coast Guard PSIX, as the register was unavailable. Newest certificates: 2025, 2020, 2025 and 2021. Its draft is the design draft. Hyundai Tokyo's depth (20.18 m against 24.2 m on two sister ships) is left out. Hyundai Shanghai's build year there (2005) differs from Wikidata's 2006 and is not added. PSIX gives no builder.
 - **HMM Master:** the register shows net tonnage 0, so none is added.
 - **TEU** is from HMM's list, which gives Jade 8,688 and Juniper 8,548 against 8,540 for other ships of the class.
 
@@ -432,13 +431,13 @@ The last column is what Wikidata still lacks and a classification society's regi
 | HYUNDAI FORWARD | 9330707 | 4,467 | Marshall Islands | 2007 | Q105764737 | operator | Korean Register | beam |
 | HYUNDAI GOODWILL | 9347607 | 4,479 | South Korea | 2008 | Q105765374 | operator, owner, flag, name, history | Korean Register | beam |
 | HYUNDAI GRACE | 9330721 | 4,571 | Marshall Islands | 2007 | new | create | Korean Register | in next batch |
-| HYUNDAI HONGKONG | 9305661 | 6,999 | Cyprus | 2006 | Q105321535 | operator | Lloyd's Register | beam, builder, yard number |
-| HYUNDAI SHANGHAI | 9305647 | 6,987 | Cyprus | 2006 | Q83604134 | operator | Lloyd's Register | deadweight, beam, yard number |
+| HYUNDAI HONGKONG | 9305661 | 6,999 | Cyprus | 2006 | Q105321535 | operator | Lloyd's Register | builder (rest in next batch) |
+| HYUNDAI SHANGHAI | 9305647 | 6,987 | Cyprus | 2006 | Q83604134 | operator | Lloyd's Register | yard number (rest in next batch) |
 | HYUNDAI SUPREME | 9347619 | 4,571 | Marshall Islands | 2008 | Q83652266 | operator, flag | Korean Register | in next batch |
-| HYUNDAI TOKYO | 9305673 | 6,987 | Cyprus | 2006 | Q83604124 | operator | Lloyd's Register | deadweight, beam, yard number |
+| HYUNDAI TOKYO | 9305673 | 6,987 | Cyprus | 2006 | Q83604124 | operator | Lloyd's Register | in next batch |
 | HYUNDAI UNITY | 9330719 | 4,571 | Marshall Islands | 2007 | Q105764738 | operator | Korean Register | beam |
 | HYUNDAI VOYAGER | 9347580 | 4,571 | Marshall Islands | 2008 | Q105765373 | operator | Korean Register | in next batch |
-| LORRAINE | 9311763 | 2,741 | Liberia | 2006 | Q83585154 | operator, flag | Lloyd's Register | deadweight, beam |
+| LORRAINE | 9311763 | 2,741 | Liberia | 2006 | Q83585154 | operator, flag | Lloyd's Register | in next batch |
 | MARINA ONE | 9360269 | 2,741 | Liberia | 2007 | Q84261360 | operator, flag, name, history | RINA | — |
 | SEABREEZE | 9472579 | 2,553 | Liberia | 2010 | Q105768781 | operator, flag, name | ClassNK | — |
 | SEASPAN BEAUTY | 9713349 | 10,100 | Singapore | 2015 | Q84254158 | operator, flag, history | DNV | — |
