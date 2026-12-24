@@ -2,47 +2,46 @@
 
 ## Ship list
 
-9 ships have a gap that a flag country's ship register may fill; they are listed first. A register may not show a ship that has left it.
+23 of these 34 ships lack something on Wikidata that a classification society register (DNV, Lloyd's Register, ABS, Bureau Veritas, RINA, ClassNK) could supply. I have not checked which society classes each ship.
 
-- **Current flag has no start date:** Stena Danica, Stena Jutlandica, Skåne, Stena Transporter and Mistral, plus the former ship Mega Serena.
-- **Only an earlier period is incomplete:** Stena Ebba, Stena Hibernia and Mecklenburg-Vorpommern.
+These registers generally do not date flag changes, so they are unlikely to fill the flag date gaps: the start of the current flag for Stena Danica, Stena Jutlandica, Skåne, Stena Transporter, Mistral and Mega Serena, and earlier periods for Stena Ebba, Stena Hibernia and Mecklenburg-Vorpommern.
 
-| Ship | IMO | Flag | To look up in a register |
-|---|---|---|---|
-| Stena Danica | 7907245 | Sweden | **Swedish:** date of registration |
-| Stena Jutlandica | 9125944 | Sweden | **Swedish:** date of registration |
-| Skåne | 9133915 | Sweden | **Swedish:** date of registration, and any earlier flag from its 1998 delivery |
-| Stena Transporter | 9469376 | Netherlands | **Dutch:** date of registration |
-| Mistral | 9183788 | Finland | **Finnish:** date of registration |
-| Mega Serena (former) | 7907659 | Italy | **Italian:** date of registration. **Cyprus:** dates of entry and removal. **Swedish:** date of first registration |
-| Stena Ebba | 9863003 | Denmark | **Cyprus:** whether it was registered in 2022 before moving to Denmark, and the dates |
-| Stena Hibernia | 9121637 | United Kingdom | **Dutch:** date of first registration (Wikidata starts at March 2008; built 1996) |
-| Mecklenburg-Vorpommern | 9131797 | Sweden | **German:** date of first registration |
-| Stena Adventurer | 9235529 | United Kingdom | – |
-| Stena Baltica | 9329851 | Denmark | – |
-| Stena Britannica | 9419175 | United Kingdom | – |
-| Stena Connecta | 1033133 | Cyprus | – |
-| Stena Edda | 9807308 | Cyprus | – |
-| Stena Embla | 9807322 | Cyprus | – |
-| Stena Estelle | 9862994 | Denmark | – |
-| Stena Estrid | 9807293 | Cyprus | – |
-| Stena Flavia | 9417919 | Denmark | – |
-| Stena Forerunner | 9227259 | Netherlands | – |
-| Stena Foreteller | 9214666 | Netherlands | – |
-| Stena Forwarder | 9645396 | Denmark | – |
-| Stena Freighter | 9188221 | Netherlands | – |
-| Stena Futura | 1033054 | Cyprus | – |
-| Stena Germanica | 9145176 | Sweden | – |
-| Stena Hollandica | 9419163 | Netherlands | – |
-| Stena Horizon | 9332559 | Denmark | – |
-| Stena Nordica | 9215505 | Cyprus | – |
-| Stena Scandica | 9329849 | Denmark | – |
-| Stena Scandinavica | 9235517 | Sweden | – |
-| Stena Scotia | 9121625 | Isle of Man | – |
-| Stena Spirit | 7907661 | Denmark | – |
-| Stena Superfast VII | 9198941 | United Kingdom | – |
-| Stena Superfast VIII | 9198953 | United Kingdom | – |
-| Stena Transit | 9469388 | Netherlands | – |
+| Ship | IMO | To look up in its class register |
+|---|---|---|
+| Mecklenburg-Vorpommern | 9131797 | yard number |
+| Mega Serena (former) | 7907659 | official name |
+| Mistral | 9183788 | official name, port of registry |
+| Stena Britannica | 9419175 | port of registry |
+| Stena Connecta | 1033133 | call sign, port of registry, builder, yard number, gross tonnage, length |
+| Stena Danica | 7907245 | builder |
+| Stena Ebba | 9863003 | official name, call sign, MMSI, yard number |
+| Stena Edda | 9807308 | official name, builder, yard number |
+| Stena Embla | 9807322 | port of registry, yard number |
+| Stena Estelle | 9862994 | official name, call sign, MMSI, yard number |
+| Stena Estrid | 9807293 | official name, builder, yard number |
+| Stena Flavia | 9417919 | port of registry |
+| Stena Forwarder | 9645396 | call sign, MMSI |
+| Stena Futura | 1033054 | official name, call sign, yard number |
+| Stena Hibernia | 9121637 | yard number |
+| Stena Hollandica | 9419163 | official name |
+| Stena Horizon | 9332559 | port of registry |
+| Stena Jutlandica | 9125944 | port of registry |
+| Stena Scotia | 9121625 | port of registry, builder |
+| Stena Superfast VII | 9198941 | port of registry |
+| Stena Superfast VIII | 9198953 | port of registry |
+| Stena Transit | 9469388 | official name |
+| Stena Transporter | 9469376 | official name |
+| Skåne | 9133915 | – |
+| Stena Adventurer | 9235529 | – |
+| Stena Baltica | 9329851 | – |
+| Stena Forerunner | 9227259 | – |
+| Stena Foreteller | 9214666 | – |
+| Stena Freighter | 9188221 | – |
+| Stena Germanica | 9145176 | – |
+| Stena Nordica | 9215505 | – |
+| Stena Scandica | 9329849 | – |
+| Stena Scandinavica | 9235517 | – |
+| Stena Spirit | 7907661 | – |
 
 ## Result
 
