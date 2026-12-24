@@ -6,7 +6,7 @@
 
 ## Result
 
-- The CSV has 65 ships. I found **one missing: Ciudad de Valencia** (IMO 9869722), chartered in for Karlshamn–Klaipėda. With it the fleet is 66.
+- The CSV had 65 ships and was **missing one: Ciudad de Valencia** (IMO 9869722), chartered in for Karlshamn–Klaipėda. A later spider run added it, so the CSV now has all 66.
 - I found no ship in the CSV that should come off it.
 - One history error: **Hafnia Sea** was shown as DFDS-operated continuously since 2011. DFDS's charter ended on 31 December 2017, Transfennica had it until December 2025, and DFDS took it back in January 2026 ([Fakta om Fartyg](https://www.faktaomfartyg.se/tor_hafnia_2008.htm)).
 - Where I compared current flags (EU MRV 2025, and VesselFinder for 12 ships) I found no conflict with Wikidata.
