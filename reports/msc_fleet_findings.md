@@ -294,7 +294,7 @@ The batch ends the old flag with an unknown date. The EU emissions reports for 2
 | 9223904 | MSC Sun F | Panama | 2022 | 2023 |
 | 9337444 | MSC Uberty VIII | Cyprus | 2024 | 2025 |
 
-[Paris MoU](https://parismou.org/inspection-search) and [Tokyo MoU](https://apcis.tmou.org/public/) record the flag at each port inspection, which would narrow these much further. This session cannot reach either site.
+[Paris MoU](https://parismou.org/inspection-search) and [Tokyo MoU](https://apcis.tmou.org/public/) record the flag at each port inspection, which would narrow these much further. Both were tried on 24 December 2026 and neither can be searched automatically: Tokyo MoU needs a CAPTCHA, and the Paris MoU search (THETIS) sends its files to an EMSA sign-in. Search them by hand in a browser.
 
 ### 5. Lowest value
 
