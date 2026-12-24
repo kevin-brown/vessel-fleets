@@ -76,3 +76,4 @@ Q83632205|P2317|"D5YJ5"|S854|"https://vesselregister.dnv.com/vesselregister/deta
 Q83632205|P1448|mul:"MSC Alessia"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G94796"|S1476|en:"DNV Vessel Register: ALESSIA (IMO 9225653)"|S813|+2026-12-24T00:00:00Z/11
 Q83632205|P8047|Q45|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G94796"|S1476|en:"DNV Vessel Register: ALESSIA (IMO 9225653)"|S813|+2026-12-24T00:00:00Z/11
 Q83632205|P2317|"CQIH5"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G94796"|S1476|en:"DNV Vessel Register: ALESSIA (IMO 9225653)"|S813|+2026-12-24T00:00:00Z/11
+Q84255717|P1448|en:"MSC Elsa 3"|S854|"https://gcaptain.com/containership-msc-elsa-3-sinks-off-indias-coast-all-24-crew-rescued/"|S1476|en:"Containership MSC ELSA 3 Sinks Off Indian Coast, All 24 Crew Rescued"|S577|+2025-05-25T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
