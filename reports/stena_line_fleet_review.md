@@ -2,7 +2,7 @@
 
 ## To look up in class registers
 
-12 of the 34 ships still need something from the register of their classification society. Classes are from the [IACS vessels in class](https://iacs.org.uk/membership/vessels-in-class) file of 17 December 2026. The DNV and RINA pages read so far show no MMSI, so a missing MMSI is noted but not counted.
+11 of the 34 ships still need something from the register of their classification society. Classes are from the [IACS vessels in class](https://iacs.org.uk/membership/vessels-in-class) file of 17 December 2026. The DNV and RINA pages read so far show no MMSI, so a missing MMSI is noted but not counted.
 
 These registers generally do not date flag changes, so they are unlikely to fill the flag date gaps: the start of the current flag for Stena Danica, Stena Jutlandica, Skåne, Stena Transporter, Mistral and Mega Serena, and earlier periods for Stena Ebba, Stena Hibernia and Mecklenburg-Vorpommern.
 
@@ -22,12 +22,6 @@ These registers generally do not date flag changes, so they are unlikely to fill
 | Stena Transit | 9469388 | official name |
 | Stena Transporter | 9469376 | official name |
 
-### DNV (1)
-
-| Ship | IMO | To look up |
-|---|---|---|
-| Stena Edda | 9807308 | builder, yard number (open the Yard section) |
-
 ## Other ships
 
 | Ship | IMO | Class | Status |
@@ -37,6 +31,7 @@ These registers generally do not date flag changes, so they are unlikely to fill
 | Stena Connecta | 1033133 | DNV | read, in the batch |
 | Stena Danica | 7907245 | DNV | read, in the batch |
 | Stena Ebba | 9863003 | DNV | read, in the batch; MMSI still missing |
+| Stena Edda | 9807308 | DNV | read, in the batch |
 | Stena Embla | 9807322 | DNV | read, in the batch |
 | Stena Estelle | 9862994 | DNV | read, in the batch; MMSI still missing |
 | Stena Estrid | 9807293 | DNV | read, in the batch |
@@ -113,11 +108,11 @@ These ships are no longer in the fleet.
 
 ## Class register batch
 
-`reports/next_quickstatements.txt` has 97 lines for twelve ships, from DNV (Mistral, Stena Connecta, Ebba, Danica, Edda, Embla, Estelle, Estrid, Futura) and RINA (Mega Serena, Stena Forwarder, Horizon) register pages. It has **not** been run.
+`reports/next_quickstatements.txt` has 102 lines for twelve ships, from DNV (Mistral, Stena Connecta, Ebba, Danica, Edda, Embla, Estelle, Estrid, Futura) and RINA (Mega Serena, Stena Forwarder, Horizon) register pages. It has **not** been run.
 
-- **Builders:** Normed (Chantiers du Nord et de la Méditerranée) for Stena Danica, and the Weihai shipyard item for Connecta, Embla, Estrid and Futura. These are my matching of DNV's wording.
+- **Builders:** Normed (Chantiers du Nord et de la Méditerranée) for Stena Danica, and the Weihai shipyard item for Connecta, Edda, Embla, Estrid and Futura. These are my matching of DNV's wording.
 - **Mega Serena's old Swedish call sign and MMSI** get an end date of June 2021. I inferred it from when the Swedish flag ended. RINA gives no current MMSI.
-- **Stena Horizon:** the RINA page is the November 2026 edition and shows Cyprus, port Limassol and call sign 5BPH6. Wikidata has the Danish flag from December 2026, so these are left out. Its call sign on Wikidata, IBPT, is an old Italian one.
+- **Stena Horizon:** the RINA page is the November 2026 edition and shows the Cyprus registry. Port Limassol and call sign 5BPH6 are added as past values, September 2024 to December 2026, and the old Italian call sign IBPT is ended at September 2024. The dates come from the flag history, not from RINA.
 - **RINA links:** matched to ships by the order you sent them.
 - **Figures replaced:** the batch removes these unreferenced values and adds the register's, with its reference.
 
