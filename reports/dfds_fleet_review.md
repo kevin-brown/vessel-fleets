@@ -1,36 +1,33 @@
-# DFDS fleet: lookups left
+# DFDS fleet: what is left
 
-From Wikidata on 24 December 2026, after [batch 91265](https://qs-dev.toolforge.org/batch/91265/). "Missing" has no value; "Needs a source" has a value with no reference. Lookups covered by the pending batch in `reports/next_quickstatements.txt` are left out.
+## 1. Run the batch
 
-## Formerly on the Lloyd's list (21)
+`reports/next_quickstatements.txt` has not been run yet. Everything below assumes it will be. Send me the batch link afterwards and I will verify it.
 
-Lloyd's Register is not usable. The batch takes ports from [EU MRV](https://mrv.emsa.europa.eu/#public/emission-report) and yard details from [Fakta om Fartyg](https://www.faktaomfartyg.se/dfds_seaways.htm). This is what those did not settle; nothing here needs you.
+## 2. GISIS lookups (14)
 
-| Ship | IMO | Missing | Needs a source |
-|---|---|---|---|
-| Artemis Seaways | 9293428 | length | – |
-| Ark Germania | 9609952 | yard no. | length |
-| Hollandia Seaways | 9832585 | – | length |
-| Humbria Seaways | 9832597 | – | length |
-| Patria Seaways | 8917390 | – | call sign, MMSI, builder, tonnage |
-| Scandia Seaways | 9864681 | – | length |
-| Selandia Seaways | 9157284 | – | length |
-| Begonia Seaways | 9262089 | – | length |
-| Botnia Seaways | 9192129 | – | port, call sign, MMSI, yard no., tonnage, length |
-| Corbière Seaways | 9323699 | port | call sign, MMSI, build date, builder, tonnage, length |
-| Delft Seaways | 9293088 | – | length |
-| Dunkerque Seaways | 9293076 | – | length |
-| Ficaria Seaways | 9320568 | – | length |
-| Gallipoli Seaways | 9215476 | length | – |
-| Magnolia Seaways | 9259496 | – | length |
-| Petunia Seaways | 9259501 | – | length |
-| Primula Seaways | 9259513 | – | length |
-| Britannia Seaways | 9153032 | – | length |
-| Luna Seaways | 9851048 | – | yard no., builder |
-| Myra Seaways | 9422122 | – | length |
-| Sumela Seaways | 9356749 | – | length |
+Sign in to GISIS, then open each IMO link. Open the name, flag and owner dropdowns.
 
-**Lengths that differ, left as they are** (several of these ships were lengthened, and the page may show an old figure):
+| Ship | IMO | Needed |
+|---|---|---|
+| Princess Seaways | [8502391](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8502391) | name, flag, MMSI |
+| King Seaways | [8502406](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8502406) | flag, MMSI |
+| Transporter | [8820858](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8820858) | owner, MMSI |
+| Patria Seaways | [8917390](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8917390) | name, call sign, MMSI, tonnage |
+| Caesarea Trader | [9117985](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9117985) | MMSI |
+| Eos | [9132014](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9132014) | MMSI |
+| Ceuta Jet | [9174323](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9174323) | MMSI |
+| Belgia Seaways | [9188233](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9188233) | MMSI |
+| Botnia Seaways | [9192129](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9192129) | call sign, MMSI, tonnage |
+| Sirena Seaways | [9212163](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9212163) | MMSI |
+| Marhaba Seaways | [9281322](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9281322) | owner, MMSI |
+| Corbière Seaways | [9323699](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9323699) | call sign, MMSI, build date, tonnage |
+| Hafnia Sea | [9357602](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9357602) | owner, MMSI |
+| Regina Seaways | [9458535](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9458535) | flag, owner, call sign, MMSI |
+
+## 3. Your decision: lengths that differ
+
+Wikidata's figure has no source. Fakta om Fartyg gives another, but may predate a lengthening, so I have left these alone. Say which to replace.
 
 | Ship | Wikidata, no source (m) | Fakta om Fartyg (m) |
 |---|---|---|
@@ -51,11 +48,6 @@ Lloyd's Register is not usable. The batch takes ports from [EU MRV](https://mrv.
 | Primula Seaways | 231 | 229.8 |
 | Selandia Seaways | 197.02 | 195 |
 | Sumela Seaways | 223.3 | 193 |
-
-## IMO GISIS (12)
-
-Not yet looked up on [GISIS](https://gisis.imo.org). Open the name, flag and owner dropdowns.
-
 | Ship | IMO | Missing | Needs a source |
 |---|---|---|---|
 | Hafnia Sea | 9357602 | owner | MMSI |
@@ -71,15 +63,16 @@ Not yet looked up on [GISIS](https://gisis.imo.org). Open the name, flag and own
 | Sirena Seaways | 9212163 | – | MMSI |
 | Caesarea Trader | 9117985 | – | MMSI |
 
-## Looked up, still unsettled
+## 4. Still for me to do
 
-- **Regina Seaways** (9458535): RINA names Grifin S.r.l. as owner, which I take to be a Grimaldi company. Wikidata has Grimaldi Group with no source.
-- **King and Princess Seaways**: RINA shows only the current port, so their former ports still have no source.
-- **Côte des Dunes** (9232527): DNV names the builder STX Finland, a later name for Aker Finnyards, which Wikidata has with no real source.
-- **Côte d'Opale** (9858321): DNV shows no builder or yard number. The batch removes the unsourced owner, Stena RoRo, leaving none.
+- Source values from the GISIS screenshots you already sent (42 ships, mostly MMSI, call sign and tonnage).
+- Source the operator from DFDS publications: Patria Seaways, Britannia Seaways, Botnia Seaways, Sirena Seaways, Artemis Seaways, Ficaria Seaways, Corbière Seaways, Begonia Seaways.
 
-## No lookup needed from you
+## 5. No source found yet
 
-- **I can source these from your GISIS screenshots** where the values match (call sign, MMSI, names, build date, tonnage): Kattegat, Tanger Express, Ark Futura, Lysvik Seaways, Lysbris Seaways, Tarifa Jet, Suecia Seaways, Britannia Seaways, Gallipoli Seaways, Côte des Dunes, Magnolia Seaways, Petunia Seaways, Primula Seaways, Freesia Seaways, Dunkerque Seaways, Delft Seaways, Artemis Seaways, Côte des Flandres, Dover Seaways, Côte d'Albâtre, Seven Sisters, Ficaria Seaways, Aspendos Seaways, Dardanelles Seaways, Athena Seaways, Victoria Seaways, Zeugma Seaways, Sumela Seaways, Myra Seaways, Paqize, Ark Germania, Ark Dania, Levante Jet, Tulipa Seaways, Acacia Seaways, Fadiq, Ephesus Seaways, Troy Seaways, Hollandia Seaways, Humbria Seaways, Aura Seaways, Luna Seaways, Côte d'Opale, Flandria Seaways, Scandia Seaways, Begonia Seaways, Ciudad de Valencia.
-- **I can source the operator** from DFDS publications: Patria Seaways, Britannia Seaways, Botnia Seaways, Sirena Seaways, Artemis Seaways, Ficaria Seaways, Corbière Seaways, Begonia Seaways.
-- **Owner not added**, as the company GISIS shows has no Wikidata item: Kattegat, Tanger Express, Lysvik Seaways, Lysbris Seaways, Selandia Seaways, Gallipoli Seaways, Olympos Seaways, Magnolia Seaways, Freesia Seaways, Assos Seaways, Artemis Seaways, Côte d'Albâtre, Seven Sisters, Aspendos Seaways, Dardanelles Seaways, Zeugma Seaways, Sumela Seaways, Myra Seaways, Galata Seaways, Paqize, Pergamon Seaways, Fadiq, Ephesus Seaways, Troy Seaways, Humbria Seaways, Flandria Seaways, Scandia Seaways, Begonia Seaways, Ciudad de Valencia.
+| Missing or unsourced | Ships |
+|---|---|
+| Port (former ports for King and Princess) | Princess Seaways, King Seaways, Botnia Seaways, Corbière Seaways |
+| Builder | Patria Seaways, Tarifa Jet, Côte des Dunes, Corbière Seaways, Luna Seaways, Côte d'Opale |
+| Yard number | Tarifa Jet, Botnia Seaways, Ark Germania, Luna Seaways, Côte d'Opale |
+| Length | Gallipoli Seaways, Artemis Seaways |
