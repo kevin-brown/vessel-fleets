@@ -486,6 +486,203 @@ Probably sold or returned. None is in the old list.
 
 These Wikidata items carry an MSC name or MSC manager but were not confirmed. Many are old and may be scrapped or sold; others may simply not have called in Europe.
 
+## Ships that would benefit from an Equasis lookup
+
+Ordered by how much a lookup would change the list, most first. Equasis gives the name, flag and company history with dates. Search by IMO number at [equasis.org](https://www.equasis.org) (free login). Screenshots of the name, flag and company history are enough; 10 ships at a time is a manageable batch.
+
+### 1. Listed now, but unconfirmed (3)
+
+These could be wrong entries in the list.
+
+| IMO | Ship | Why |
+|---|---|---|
+| 9857169 | MSC Aries | Chartered from Zodiac and seized in 2024; confirm it is still with MSC |
+| 9311737 | MSC Capetown III | No EU or US record to confirm it is still with MSC |
+| 9060637 | MSC Martina | Built 1993; may be sold or scrapped |
+
+### 2. Probably missing: MSC-managed in 2024, no 2025 record (36)
+
+A lookup would likely add most of these.
+
+| IMO | Ship |
+|---|---|
+| 9857171 | MSC Virgo |
+| 9778105 | MSC Shreya B |
+| 9770751 | MSC Aino |
+| 9767388 | MSC Rifaya |
+| 9756731 | MSC Carlotta |
+| 9756729 | MSC Avni |
+| 9755957 | MSC Eloane |
+| 9745665 | MSC Desiree |
+| 9720512 | MSC Michela |
+| 9720495 | MSC Branka |
+| 9708693 | MSC Clara |
+| 9708681 | MSC Sveva |
+| 9703318 | MSC Zoe |
+| 9695028 | MSC Sofia Paz |
+| 9467445 | MSC Katrina |
+| 9465318 | CMA CGM Margrit |
+| 9404663 | MSC Sonia |
+| 9401130 | MSC Eva |
+| 9398228 | MSC Noa |
+| 9299551 | MSC Vittoria |
+| 9290282 | MSC Rachele |
+| 9285691 | MSC Vancouver |
+| 9280861 | MSC Pratiti |
+| 9279989 | MSC Stella |
+| 9278155 | MSC Nerissa |
+| 9250983 | MSC Damla |
+| 9235050 | MSC Alyssa |
+| 9230488 | MSC Michaela |
+| 9226918 | MSC Melissa |
+| 9181675 | MSC Sarah |
+| 9149328 | CCNI Guayas |
+| 9146467 | MSC Yukta X |
+| 9141297 | MSC Rochelle |
+| 9103685 | MSC Brianna |
+| 9038907 | MSC Roberta |
+| 8714205 | MSC Sabrina |
+
+### 3. MSC name, but another company in the record (25)
+
+Each may be a charter to add. Equasis shows the owner and manager, not always the charterer, so a tonnage provider's fleet list may also be needed.
+
+| IMO | Ship | Company in record |
+|---|---|---|
+| 9619426 | Msc Altamira | ASM Maritime BV |
+| 9619438 | Msc Albany | ASM Maritime BV |
+| 9619440 | Msc Anchorage | ASM Maritime BV |
+| 9286449 | Msc Hoggar | BAYRAKTAR GEMI ISLETMECILIGI VE KIRALAMA A.S |
+| 9605255 | Msc Azov | COSTAMARE SHIPPING COMPANY S.A |
+| 9605267 | Msc Ajaccio | COSTAMARE SHIPPING COMPANY S.A |
+| 9605279 | Msc Amalfi | COSTAMARE SHIPPING COMPANY S.A |
+| 9618305 | Msc Athens | COSTAMARE SHIPPING COMPANY S.A |
+| 9618317 | Msc Athos | COSTAMARE SHIPPING COMPANY S.A |
+| 9605231 | Msc Dakar X | JOHANNA OCEANWAY LIMITED |
+| 9605152 | Msc Lagos X | Judith Oceanway Limited |
+| 9460356 | Msc Savona | Kommanditgesellschaft MS "2. CPO Savona" Offen Reederei UG (haftungsbeschraenkt) & Co. |
+| 9480174 | Msc Alicante Vi | Kommanditgesellschaft MS "CPO ALICANTE" Offen Reederei GmbH & Co. |
+| 9484431 | Msc Ravenna | Kommanditgesellschaft MS "CPO ANCONA" Offen Reederei GmbH & Co. |
+| 9480198 | Msc Madrid | Kommanditgesellschaft MS "CPO BILBAO" Offen Reederei GmbH & Co. |
+| 9480203 | Msc Cadiz | Kommanditgesellschaft MS "CPO CADIZ" Offen Reederei UG (haftungsbeschraenkt) & Co. |
+| 9461441 | Msc Bari | Kommanditgesellschaft MS "CPO NAPOLI" Offen Reederei UG (haftungsbeschraenkt) & Co. |
+| 9475258 | Msc Taranto | Kommanditgesellschaft MS "CPO PALERMO" Offen Reederei GmbH & Co. |
+| 9484479 | Msc Trieste | Kommanditgesellschaft MS "CPO TRIESTE" Offen Reederei GmbH & Co. |
+| 9480215 | Msc Coruna | Kommanditgesellschaft MS "CPO VALENCIA" Offen Reederei GmbH & Co. |
+| 9484455 | Msc Rapallo | Kommanditgesellschaft MS "CPO VENEZIA" Offen Reederei GmbH & Co. |
+| 9480227 | Msc Vigo | Kommanditgesellschaft MS "CPO VIGO" Offen Reederei UG (haftungsbeschraenkt) & Co. |
+| 9619476 | Msc Antigua | MANDAI PARK SHIPPING PTE. LTD. |
+| 9304447 | Msc Roma | TECHNOMAR SHIPPING INC-LIB |
+| 9619464 | Msc Agadir | Waterorchid Hill Limited |
+
+### 4. No recent record, but Wikidata names an MSC ship manager (30)
+
+| IMO | Ship |
+|---|---|
+| 9778088 | MSC Madhu B |
+| 9778076 | MSC Shuba B |
+| 9767390 | MSC Leanne |
+| 9720457 | MSC Silvia |
+| 9625970 | Anastasia |
+| 9625932 | MSC Magali |
+| 9471226 | MSC Nassau |
+| 9449869 | MSC Riccarda II |
+| 9401776 | MSC Acapulco |
+| 9399026 | MSC Kalina |
+| 9309459 | MSC Silvana |
+| 9295397 | MSC Carolina |
+| 9289116 | MSC Rita |
+| 9275971 | MSC Marina |
+| 9263344 | MSC Astrid |
+| 9251690 | MSC Ludovica |
+| 9251688 | MSC Vanessa |
+| 9226932 | MSC Barbara |
+| 9202651 | MSC Regina |
+| 9202649 | MSC Diego |
+| 9161297 | MSC Paola |
+| 9154191 | MSC Positano |
+| 9139505 | MSC Rebecca |
+| 9124366 | MSC Imma |
+| 9123221 | MSC Elsa 3 |
+| 9123166 | IMO 9123166 |
+| 9123154 | MSC Korea |
+| 9110975 | MSC Japan |
+| 9102746 | MSC Don Giovanni |
+| 9036002 | MSC Shaula |
+
+### 5. No recent record, MSC name only, built about 1990 or later (58)
+
+Many may be sold, renamed or scrapped.
+
+| IMO | Ship |
+|---|---|
+| 9480186 | MSC Barcelona |
+| 9461427 | MSC Livorno |
+| 9461403 | MSC La Spezia |
+| 9447885 | MSC Faustina |
+| 9447847 | MSC Fabiola |
+| 9349801 | MSC Cordoba |
+| 9345972 | MSC Atlanta |
+| 9313905 | MV Mærsk Boston |
+| 9299537 | MSC Charleston |
+| 9295361 | MSC Tokyo |
+| 9290567 | MSC Bruxelles |
+| 9286243 | MSC Texas |
+| 9275634 | MSC Romanos |
+| 9275397 | MSC Manya |
+| 9267649 | MSC Phoenix |
+| 9267637 | MSC Pegasus |
+| 9262560 | MSC Diamond II |
+| 9259393 | MSC Sotiria III |
+| 9247730 | MSC Apollo |
+| 9241475 | MSC Baltic III |
+| 9238789 | MSC Manu |
+| 9236690 | MSC Weser |
+| 9236547 | MSC Florida |
+| 9235581 | MSC Aditi |
+| 9232632 | MSC Alice |
+| 9232395 | MSC Flosta III |
+| 9231781 | MSC Panama |
+| 9225653 | MSC Alessia |
+| 9225641 | MSC Ilona |
+| 9224049 | MSC Shirley |
+| 9222273 | MSC Brasilia VII |
+| 9219795 | MSC Denisse X |
+| 9214903 | MSC Jasmine X |
+| 9203942 | MSC Aniello |
+| 9202663 | MSC Gina |
+| 9200689 | MSC Darwin VI |
+| 9160982 | MSC Dhantia |
+| 9139086 | MSC Polo II |
+| 9128207 | MSC Fuji |
+| 9122411 | MSC China |
+| 9103697 | MSC Venezuela |
+| 9102722 | MSC Canberra |
+| 9102710 | MSC Mediterranean |
+| 9085558 | MSC Karlskrona |
+| 9085546 | MSC Kleven |
+| 9074004 | MSC Socotra |
+| 9073995 | MSC Catania |
+| 9062984 | MSC Hina |
+| 9057135 | MSC Prospect |
+| 9030723 | MSC Antwerp |
+| 9008603 | MSC America |
+| 9008574 | MSC Tasmania |
+| 9008548 | MSC Palermo |
+| 9007506 | MSC Brooke |
+| 9005546 | MSC Dalton |
+| 9003483 | MSC Amy |
+| 9003304 | MSC Anafi |
+| 9000601 | MSC Napoli |
+
+### 6. Older ships with no recent record (117)
+
+The least likely to be in the fleet. They are not listed individually.
+
+### Lower value: dates only
+
+Equasis would also date the changes the batch records as "unknown value" (renames, flag changes and Jolly Bianco's move to Messina). This would not change which ships are listed.
+
 ## Sources
 
 - [EU THETIS-MRV emission reports](https://mrv.emsa.europa.eu/#public/emission-report), 2024 and 2025, published 23 December 2026
