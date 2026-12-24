@@ -4,7 +4,7 @@
 
 11 of the 34 ships still need something from the register of their classification society. Classes are from the [IACS vessels in class](https://iacs.org.uk/membership/vessels-in-class) file of 17 December 2026. The DNV and RINA pages read so far show no MMSI, so a missing MMSI is noted but not counted.
 
-These registers generally do not date flag changes, so they are unlikely to fill the flag date gaps: an earlier period for Stena Hibernia (the other gaps are filled by the pending GISIS batch).
+These registers generally do not date flag changes, so they are unlikely to fill the flag date gaps: an earlier period for Stena Hibernia (the GISIS batch filled the other gaps).
 
 ### Lloyd's Register (11)
 
@@ -103,7 +103,7 @@ It changed no current flag. The only change of current operator was Mistral's.
 
 These ships are no longer in the fleet.
 
-- Stena Shipper and Stena Europe showed out-of-date flags. The pending GISIS batch corrects both.
+- Stena Shipper and Stena Europe showed out-of-date flags. The GISIS batch corrected both.
 
 ## Class register batch
 
@@ -137,7 +137,7 @@ A batch of 102 lines for twelve ships, from DNV (Mistral, Stena Connecta, Ebba, 
 
 ## IMO GISIS batch
 
-`reports/next_quickstatements.txt` has 144 lines: fifteen ships from their IMO GISIS records, plus the Stena Embla name fix below. It has **not** been run.
+A batch of 144 lines, covering fifteen ships from their IMO GISIS records, plus the Stena Embla name fix below, was run as [batch 91266](https://qs-dev.toolforge.org/batch/91266/). All 144 are on Wikidata.
 
 | Ship | Main change |
 |---|---|
@@ -151,12 +151,12 @@ A batch of 102 lines for twelve ships, from DNV (Mistral, Stena Connecta, Ebba, 
 
 Judgement calls:
 
-- **Dates GISIS does not state** are inferred: the end of each flag or name from the start of the next, and the end of old call signs and MMSIs from the flag change.
-- **Mega Serena's Cyprus flag** now ends December 2025, when GISIS starts the Italian one. Wikidata had November.
-- **Entries replaced within the same month are left out:** Mega Serena's "Stena Scandinavica", a Swedish entry for Stena Hollandica, a Marshall Islands entry and a Malta entry for Stena Shipper.
-- **Mecklenburg-Vorpommern:** GISIS shows no MMSI. The old German one is ended at July 2021 and no new one is added.
+- **Dates GISIS does not state** were inferred: the end of each flag or name from the start of the next, and the end of old call signs and MMSIs from the flag change.
+- **Mega Serena's Cyprus flag** was moved to end December 2025, when GISIS starts the Italian one. Wikidata had November.
+- **Entries replaced within the same month were left out:** Mega Serena's "Stena Scandinavica", a Swedish entry for Stena Hollandica, a Marshall Islands entry and a Malta entry for Stena Shipper.
+- **Mecklenburg-Vorpommern:** GISIS shows no MMSI. The old German one was ended at July 2021 and no new one was added.
 - **Skåne's gross tonnage** goes from 42,800, sourced only to Wikipedia, to 42,705.
-- **Duplicate names:** the earlier DNV batch gave Stena Danica and Stena Embla a second copy of their name. This batch removes it.
+- **Duplicate names:** the earlier DNV batch gave Stena Danica and Stena Embla a second copy of their name. This batch removed it.
 - **Owners are unchanged.**
 - **Links:** the addresses follow the pattern of the one you sent for Skåne.
 
