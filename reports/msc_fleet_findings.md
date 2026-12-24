@@ -17,72 +17,76 @@ Updated 24 December 2026. Batch 91056 has run. The new `next_quickstatements.txt
 
 Ordered by how much each would change the list. Search by IMO number at [equasis.org](https://www.equasis.org). For each ship, send the Ship History page (names, flags and companies with dates). None of these ships is on the four company fleet lists received so far, so a history showing another MSC company as manager would also point to a fleet list worth sending.
 
-### 1. MSC name, but another company in the record (13)
+[VesselFinder](https://www.vesselfinder.com) was checked on 24 December 2026 for the 48 ships that no list confirms. It is a lead, not a reference, so nothing here is in the batch.
 
-Could be MSC charters that should be listed.
+### 1. Still trading under an MSC name (16)
 
-| IMO | Ship | Company in record |
-|---|---|---|
-| 9619426 | Msc Altamira | ASM Maritime BV |
-| 9619438 | Msc Albany | ASM Maritime BV |
-| 9286449 | Msc Hoggar | BAYRAKTAR GEMI ISLETMECILIGI VE KIRALAMA A.S |
-| 9460356 | Msc Savona | Kommanditgesellschaft MS "2. CPO Savona" Offen Reederei UG (haftungsbeschraenkt) & Co. |
-| 9484431 | Msc Ravenna | Kommanditgesellschaft MS "CPO ANCONA" Offen Reederei GmbH & Co. |
-| 9461441 | Msc Bari | Kommanditgesellschaft MS "CPO NAPOLI" Offen Reederei UG (haftungsbeschraenkt) & Co. |
-| 9475258 | Msc Taranto | Kommanditgesellschaft MS "CPO PALERMO" Offen Reederei GmbH & Co. |
-| 9484479 | Msc Trieste | Kommanditgesellschaft MS "CPO TRIESTE" Offen Reederei GmbH & Co. |
-| 9484455 | Msc Rapallo | Kommanditgesellschaft MS "CPO VENEZIA" Offen Reederei GmbH & Co. |
-| 9480227 | Msc Vigo | Kommanditgesellschaft MS "CPO VIGO" Offen Reederei UG (haftungsbeschraenkt) & Co. |
-| 9619476 | Msc Antigua | MANDAI PARK SHIPPING PTE. LTD. |
-| 9304447 | Msc Roma | TECHNOMAR SHIPPING INC-LIB |
-| 9619464 | Msc Agadir | Waterorchid Hill Limited |
+The most likely to be missing from Wikidata's MSC fleet. A history confirms it.
 
-### 2. Wikidata points to MSC, but no list has them (3)
+| IMO | Ship | Flag | Last position | Company previously in record |
+|---|---|---|---|---|
+| 9247730 | MSC APOLLO | Cyprus | 4 days ago |  |
+| 9241475 | MSC BALTIC III | Liberia | 55 days ago |  |
+| 9461386 | MSC GENOVA | Germany | 2 days ago | Wikidata says MSC operates it |
+| 9461403 | MSC LA SPEZIA | Germany | 3 min ago |  |
+| 9461427 | MSC LIVORNO | Germany | 2 min ago |  |
+| 9619438 | MSC ALBANY | Liberia | 0 min ago | ASM Maritime BV |
+| 9619426 | MSC ALTAMIRA | Liberia | 2 min ago | ASM Maritime BV |
+| 9461441 | MSC BARI | Liberia | 2 days ago | Kommanditgesellschaft MS "CPO NAPOLI" Offen Reederei UG (haftungsbeschraenkt) & Co. |
+| 9286449 | MSC HOGGAR | Turkey | 1 min ago | BAYRAKTAR GEMI ISLETMECILIGI VE KIRALAMA A.S |
+| 9484455 | MSC RAPALLO | Liberia | 2 hours ago | Kommanditgesellschaft MS "CPO VENEZIA" Offen Reederei GmbH & Co. |
+| 9484431 | MSC RAVENNA | Liberia | 9 days ago | Kommanditgesellschaft MS "CPO ANCONA" Offen Reederei GmbH & Co. |
+| 9304447 | MSC ROMA | Liberia | 4 hours ago | TECHNOMAR SHIPPING INC-LIB |
+| 9460356 | MSC SAVONA | Germany | 4 hours ago | Kommanditgesellschaft MS "2. CPO Savona" Offen Reederei UG (haftungsbeschraenkt) & Co. |
+| 9475258 | MSC TARANTO | Liberia | 6 hours ago | Kommanditgesellschaft MS "CPO PALERMO" Offen Reederei GmbH & Co. |
+| 9484479 | MSC TRIESTE | Malta | 14 days ago | Kommanditgesellschaft MS "CPO TRIESTE" Offen Reederei GmbH & Co. |
+| 9480227 | MSC VIGO | Germany | 41 hours ago | Kommanditgesellschaft MS "CPO VIGO" Offen Reederei UG (haftungsbeschraenkt) & Co. |
 
-| IMO | Ship | Why |
-|---|---|---|
-| 9461386 | MSC Genova | Wikidata says MSC operates it |
-| 9289116 | MSC Rita | Wikidata names an MSC ship manager |
-| 9123221 | MSC Elsa 3 | Wikidata names an MSC ship manager |
+### 2. Trading under another name (14)
 
-### 3. MSC name only, built about 1990 or later (32)
+Some may have left MSC; others may still be chartered. A history shows which.
 
-Many may be sold, renamed or scrapped.
+| IMO | Was | Now | Flag | Last position |
+|---|---|---|---|---|
+| 9225653 | MSC Alessia | ALESSIA | Liberia | 2 days ago |
+| 9345972 | MSC Atlanta | NAVIOS NERINE | Cyprus | 47 min ago |
+| 9290567 | MSC Bruxelles | SANTA LORETTA | Germany | 6 days ago |
+| 9349801 | MSC Cordoba | MATSON WAIKIKI | Liberia | 1 min ago |
+| 9447847 | MSC Fabiola | MADRID EXPRESS | Singapore | 2 hours ago |
+| 9447885 | MSC Faustina | SOUTHAMPTON EXPRESS | Portugal | 2 days ago |
+| 9225641 | MSC Ilona | ILONA | Liberia | 2 days ago |
+| 9085558 | MSC Karlskrona | KARLSKRONA | Liberia | 16 hours ago |
+| 9085546 | MSC Kleven | KLEVEN | Liberia | 41 hours ago |
+| 9286243 | MSC Texas | CONTI MAKALU | Liberia | 2 min ago |
+| 9295361 | MSC Tokyo | SANTA VANESSA | Liberia | 3 days ago |
+| 9313905 | MV Mærsk Boston | MAERSK BOSTON | Denmark | 2 min ago |
+| 9619464 | Msc Agadir | JOEL SCHULTE | Singapore | 40 hours ago |
+| 9619476 | Msc Antigua | JULIUS SCHULTE | Singapore | 10 days ago |
 
-| IMO | Ship |
-|---|---|
-| 9461427 | MSC Livorno |
-| 9461403 | MSC La Spezia |
-| 9447885 | MSC Faustina |
-| 9447847 | MSC Fabiola |
-| 9349801 | MSC Cordoba |
-| 9345972 | MSC Atlanta |
-| 9313905 | MV Mærsk Boston |
-| 9295361 | MSC Tokyo |
-| 9290567 | MSC Bruxelles |
-| 9286243 | MSC Texas |
-| 9275634 | MSC Romanos |
-| 9247730 | MSC Apollo |
-| 9241475 | MSC Baltic III |
-| 9236547 | MSC Florida |
-| 9231781 | MSC Panama |
-| 9225653 | MSC Alessia |
-| 9225641 | MSC Ilona |
-| 9128207 | MSC Fuji |
-| 9122411 | MSC China |
-| 9103697 | MSC Venezuela |
-| 9085558 | MSC Karlskrona |
-| 9085546 | MSC Kleven |
-| 9074004 | MSC Socotra |
-| 9073995 | MSC Catania |
-| 9057135 | MSC Prospect |
-| 9030723 | MSC Antwerp |
-| 9008548 | MSC Palermo |
-| 9007506 | MSC Brooke |
-| 9005546 | MSC Dalton |
-| 9003483 | MSC Amy |
-| 9003304 | MSC Anafi |
-| 9000601 | MSC Napoli |
+### 3. Shown as not in service, or with no page (18)
+
+Probably scrapped or lost. Lowest priority for the fleet list.
+
+| IMO | Ship | Name on VesselFinder | Last flag |
+|---|---|---|---|
+| 9003483 | MSC Amy | MSC AMY | Panama |
+| 9003304 | MSC Anafi | MSC ANAFI | Liberia |
+| 9030723 | MSC Antwerp | MSC ANTWERP | Hong Kong |
+| 9007506 | MSC Brooke | MSC BROOKE | Panama |
+| 9073995 | MSC Catania | MSC CATANIA | United Kingdom |
+| 9122411 | MSC China | MSE | Comoros |
+| 9005546 | MSC Dalton | LEUC | United Kingdom |
+| 9123221 | MSC Elsa 3 | MSC ELSA 3 | Liberia |
+| 9236547 | MSC Florida | FLORIDA 1 | Saint Kitts & Nevis |
+| 9128207 | MSC Fuji | FUJI | Togo |
+| 9000601 | MSC Napoli | no page |  |
+| 9008548 | MSC Palermo | PALERMO | Liberia |
+| 9231781 | MSC Panama | MSC PANAMA | United Kingdom |
+| 9057135 | MSC Prospect | MSC PROSPECT | Antigua & Barbuda |
+| 9289116 | MSC Rita | ERICA | Comoros |
+| 9275634 | MSC Romanos | ROMAN | Comoros |
+| 9074004 | MSC Socotra | MSC SOCOTRA | Panama |
+| 9103697 | MSC Venezuela | MSC VENEZUELA | United Kingdom |
 
 ### 4. Flags: dates only (209)
 
