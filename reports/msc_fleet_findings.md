@@ -1,6 +1,6 @@
 # MSC container fleet: what is left to find
 
-Updated 24 December 2026. This lists open questions only. `next_quickstatements.txt` (9 ships) is waiting to be run.
+Updated 24 December 2026. This lists open questions only. No QuickStatements are waiting to be run.
 
 In priority order:
 
@@ -72,7 +72,7 @@ One source naming MSC as charterer of this series could settle all ten.
 ## 4. Wikidata problems with no source yet
 
 - **Conti Makalu** (9286243, formerly MSC Texas) has two current flags, Malta and Germany. VesselFinder shows Liberia.
-- **[MSC Malin](https://www.wikidata.org/wiki/Q52326497)** has one official name statement (Tavira) holding two periods, and **[Fuji](https://www.wikidata.org/wiki/Q52343958)** has one (Conti Albany) holding three.
+- **[MSC Malin](https://www.wikidata.org/wiki/Q52326497)** has one official name statement (Tavira) holding two periods, **[Fuji](https://www.wikidata.org/wiki/Q52343958)** has one (Conti Albany) holding three, and **[MSC Agata III](https://www.wikidata.org/wiki/Q52375116)** has one (Rio Alster) holding two.
 - **Labels in other scripts** (144) still show old names.
 - **Manager as operator:** some MSC operator statements rest on a Shipmanagement or SRL fleet list where Equasis shows MSC only as safety (ISM) manager.
 
