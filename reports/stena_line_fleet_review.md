@@ -1,27 +1,48 @@
 # Stena Line fleet review, 24 December 2026
 
-## Ships that would benefit from an Equasis pull
+## Ship list
 
-For each ship, the useful screenshot is its Equasis ship history (flag and name, with dates).
+9 ships have a gap that a flag country's ship register may fill; they are listed first. A register may not show a ship that has left it.
 
-**Worth doing first.** The flag history has a real gap.
+- **Current flag has no start date:** Stena Danica, Stena Jutlandica, Skåne, Stena Transporter and Mistral, plus the former ship Mega Serena.
+- **Only an earlier period is incomplete:** Stena Ebba, Stena Hibernia and Mecklenburg-Vorpommern.
 
-| Ship | IMO | What is unknown |
-|---|---|---|
-| Skåne | 9133915 | Whether it was always Swedish. It was delivered to an owner "c/o" a US trust company |
-
-Stena Germanica, Forwarder and Hibernia have been pulled, and their flag histories are in the batch.
-
-**Lower value.** Probably one flag all along, so Equasis would mostly add a start date.
-
-| Ship | IMO | Note |
-|---|---|---|
-| Stena Ebba | 9863003 | Danish from December 2022. It was delivered to a Cyprus company in September, so there may be an earlier Cyprus flag |
-| Stena Danica | 7907245 | Undated Swedish flag |
-| Stena Jutlandica | 9125944 | Undated Swedish flag |
-| Stena Transporter | 9469376 | Undated Dutch flag |
-| Mistral | 9183788 | Undated Finnish flag. The charter is about to end |
-| Mega Serena | 7907659 | Would confirm the two inferred flag dates below |
+| Ship | IMO | Flag | To look up in a register |
+|---|---|---|---|
+| Stena Danica | 7907245 | Sweden | **Swedish:** date of registration |
+| Stena Jutlandica | 9125944 | Sweden | **Swedish:** date of registration |
+| Skåne | 9133915 | Sweden | **Swedish:** date of registration, and any earlier flag from its 1998 delivery |
+| Stena Transporter | 9469376 | Netherlands | **Dutch:** date of registration |
+| Mistral | 9183788 | Finland | **Finnish:** date of registration |
+| Mega Serena (former) | 7907659 | Italy | **Italian:** date of registration. **Cyprus:** dates of entry and removal. **Swedish:** date of first registration |
+| Stena Ebba | 9863003 | Denmark | **Cyprus:** whether it was registered in 2022 before moving to Denmark, and the dates |
+| Stena Hibernia | 9121637 | United Kingdom | **Dutch:** date of first registration (Wikidata starts at March 2008; built 1996) |
+| Mecklenburg-Vorpommern | 9131797 | Sweden | **German:** date of first registration |
+| Stena Adventurer | 9235529 | United Kingdom | – |
+| Stena Baltica | 9329851 | Denmark | – |
+| Stena Britannica | 9419175 | United Kingdom | – |
+| Stena Connecta | 1033133 | Cyprus | – |
+| Stena Edda | 9807308 | Cyprus | – |
+| Stena Embla | 9807322 | Cyprus | – |
+| Stena Estelle | 9862994 | Denmark | – |
+| Stena Estrid | 9807293 | Cyprus | – |
+| Stena Flavia | 9417919 | Denmark | – |
+| Stena Forerunner | 9227259 | Netherlands | – |
+| Stena Foreteller | 9214666 | Netherlands | – |
+| Stena Forwarder | 9645396 | Denmark | – |
+| Stena Freighter | 9188221 | Netherlands | – |
+| Stena Futura | 1033054 | Cyprus | – |
+| Stena Germanica | 9145176 | Sweden | – |
+| Stena Hollandica | 9419163 | Netherlands | – |
+| Stena Horizon | 9332559 | Denmark | – |
+| Stena Nordica | 9215505 | Cyprus | – |
+| Stena Scandica | 9329849 | Denmark | – |
+| Stena Scandinavica | 9235517 | Sweden | – |
+| Stena Scotia | 9121625 | Isle of Man | – |
+| Stena Spirit | 7907661 | Denmark | – |
+| Stena Superfast VII | 9198941 | United Kingdom | – |
+| Stena Superfast VIII | 9198953 | United Kingdom | – |
+| Stena Transit | 9469388 | Netherlands | – |
 
 ## Result
 
