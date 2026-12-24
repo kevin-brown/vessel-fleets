@@ -9,7 +9,7 @@ Highest priority first. A screenshot of each ship's name, flag and company histo
 | 1 | Hyundai Earth class (9725110 to 9725160), seen in Equasis | Equasis names no charterer. A current statement from HMM or Zodiac would settle whether HMM still operates them |
 | 2 | Hyundai Singapore (9305685), Hyundai Busan (9305659), seen in Equasis | Managed by Navios, no charterer named. A current statement from HMM or Navios would settle whether HMM operates them |
 | 3 | Six Seaspan ships, seen in Equasis | Equasis does not show charterers, so the date Ocean Network Express stopped operating them is still unknown |
-| 4 | Marina One (9360269), HMM Chittagong (9701293) | Whether Columbia Shipmanagement's operator statement should be ended |
+| 4 | HMM Chittagong (9701293) | Whether Columbia Shipmanagement's operator statement should be ended |
 | 5 | HMM Algeciras (9863297), standing for its 12-ship class | Date of the flag change from Panama to South Korea |
 | 6 | HMM Dream (9637222), Oakland (9385013), Colombo (9323508), Nuri (9869162) | Dates of other flag changes |
 
@@ -35,9 +35,9 @@ Highest priority first. A screenshot of each ship's name, flag and company histo
 - **Ocean Network Express** is ended as operator of the six Seaspan ships, so they leave its list too. The only evidence is that HMM lists them.
 - **Old flags, operators and official names** are ended with an unknown date, sourced to HMM's page. No statement gets a start date.
 - **Algeciras class flags** change from Panama to South Korea on HMM's page alone; their D7 call signs are Korean.
-- **Columbia Shipmanagement** stays on Marina One and HMM Chittagong. It looks like a manager, not an operator.
+- **Columbia Shipmanagement:** ended as operator on Marina One, where Equasis shows it only as manager. It stays on HMM Chittagong until checked.
+- **Marina One:** the batch adds its flag and name history from Equasis. The German flag and the CMA CGM Kepler name, each replaced within a month, get no statement (Kepler is kept as an alias).
 - **Translated labels** in non-Latin scripts still show old names.
-- **Not checked:** Wikidata item Q623562, labelled "Hyundai Grace" with no IMO number, could be a duplicate of the new Hyundai Grace item.
 
 ## All 95 ships
 
