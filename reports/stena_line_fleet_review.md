@@ -4,7 +4,7 @@
 
 11 of the 34 ships still need something from the register of their classification society. Classes are from the [IACS vessels in class](https://iacs.org.uk/membership/vessels-in-class) file of 17 December 2026. The DNV and RINA pages read so far show no MMSI, so a missing MMSI is noted but not counted.
 
-These registers generally do not date flag changes, so they are unlikely to fill the flag date gaps: the start of the current flag for Stena Danica, Stena Jutlandica, Skåne, Stena Transporter, Mistral and Mega Serena, and earlier periods for Stena Ebba, Stena Hibernia and Mecklenburg-Vorpommern.
+These registers generally do not date flag changes, so they are unlikely to fill the flag date gaps: the start of the current flag for Stena Danica, Stena Jutlandica, Stena Transporter and Mega Serena, and earlier periods for Stena Ebba, Stena Hibernia and Mecklenburg-Vorpommern.
 
 ### Lloyd's Register (11)
 
@@ -135,6 +135,16 @@ A batch of 102 lines for twelve ships, from DNV (Mistral, Stena Connecta, Ebba, 
 - **Kept:** the Mega Serena and Forwarder lengths, which already have references and differ from RINA by a few centimetres.
 - **Stena Danica** also got DNV's build date, 11 February 1983.
 - **Yard numbers:** an earlier version of the list said Ebba, Estelle and Futura lacked one. It is on their builder statement.
+
+## IMO GISIS batch
+
+`reports/next_quickstatements.txt` has 27 lines for Skåne, Mistral and Stena Forwarder, from their IMO GISIS records. It has **not** been run.
+
+- **Filled:** Skåne's Swedish flag from June 1998, Mistral's Finnish flag from January 1999, Stena Forwarder's MMSI (219559000) and three build months.
+- **Skåne's gross tonnage** goes from 42,800, sourced only to Wikipedia, to 42,705.
+- **Stena Forwarder's names** move from years to months. The end of each former name is inferred from the start of the next.
+- **Owners are unchanged.** GISIS gives Kollsholmen Shipping AB for Skåne, Trailer Link AB for Mistral and Stena Rederi AS for Stena Forwarder, where Wikidata has Stena Line, no owner and Stena RoRo.
+- **Links:** you sent Skåne's. The other two follow the same address pattern.
 
 ## Next
 
