@@ -1,9 +1,9 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
 Maersk,Maersk,Maersk Finisterre,1013353,563307600,Singapore,2026,,2026,,,265,56585,,,https://www.wikidata.org/wiki/Q142911457
 Maersk,Maersk,Maersk Frio,1013365,563325900,Singapore,2026,,2026,,,265,56585,,,https://www.wikidata.org/wiki/Q142911460
-Maersk,Maersk,Maersk Champlain,1029338,,United States,2026,,2026,,,,83862,,,https://www.wikidata.org/wiki/Q138005403
+Maersk,Maersk,Maersk Champlain,1029338,338166000,United States,2026,,2026,,,,83862,,,https://www.wikidata.org/wiki/Q138005403
 Maersk,Maersk,Tema Mærsk,1029340,,Denmark,2026,,2026,,,,83862,,,https://www.wikidata.org/wiki/Q142879153
-Maersk,Maersk,Maersk Mead,1029352,,United States,2026,,2026,,,,83862,,,https://www.wikidata.org/wiki/Q141620595
+Maersk,Maersk,Maersk Mead,1029352,369327000,United States,2026,,2026,,,,83862,,,https://www.wikidata.org/wiki/Q141620595
 Maersk,Maersk,Maersk Huron,1029364,,United States,2026,,2026,,,,83862,,,https://www.wikidata.org/wiki/Q142879152
 Maersk,Maersk,Tianjin Mærsk,1029376,219885000,Denmark,2026,,2026,,,,83862,,,https://www.wikidata.org/wiki/Q142884924
 Maersk,Maersk,Maersk Namsos,1036109,352005547,Panama,2025,,2025,,,172,25723,,,https://www.wikidata.org/wiki/Q142911511
@@ -61,11 +61,11 @@ Maersk,Maersk,Olga Mærsk,9251614,220198000,Denmark,,,2003,,,237,34202,,,https:/
 Maersk,Maersk,Oluf Mærsk,9251626,,Denmark,,,2003,,,237.36,34202,,,https://www.wikidata.org/wiki/Q83609581
 Maersk,Maersk,Olivia Maersk,9251638,220216000,Denmark,,,2003,,,237,34202,,,https://www.wikidata.org/wiki/Q117103360
 Maersk,Maersk,Methoni,9256755,,Liberia,2021,,2003,,,304.00,73819,,,https://www.wikidata.org/wiki/Q83489238
-Maersk,Maersk,GSL Lydia,9260419,220187000,Liberia,,,2003,,,352.10,93496,,,https://www.wikidata.org/wiki/Q4830330
+Maersk,Maersk,GSL Lydia,9260419,636023063,Liberia,2003,,2003,,,352.10,93496,,,https://www.wikidata.org/wiki/Q4830330
 Maersk,Maersk,GSL Sofia,9260421,636023061,Liberia,2003,,2003,,,352.60,93496,,,https://www.wikidata.org/wiki/Q83601270
-Maersk,Maersk,GSL Effie,9260433,220206000,Denmark,,,2003,,,352,93496,,,https://www.wikidata.org/wiki/Q52353098
+Maersk,Maersk,GSL Effie,9260433,636023059,Liberia,2003,,2003,,,352,93496,,,https://www.wikidata.org/wiki/Q52353098
 Maersk,Maersk,Maria Y,9260445,636023058,Liberia,,,2003,,,352.60,93496,,,https://www.wikidata.org/wiki/Q83601336
-Maersk,Maersk,GSL Alexandra,9260457,220245000,Denmark,,,2004,,,352,93496,,,https://www.wikidata.org/wiki/Q117024061
+Maersk,Maersk,GSL Alexandra,9260457,636023060,Liberia,2004,,2004,,,352,93496,,,https://www.wikidata.org/wiki/Q117024061
 Maersk,Maersk,Kostas K,9260469,636023062,Liberia,,,2004,,,352.6,93496,,,https://www.wikidata.org/wiki/Q101852896
 Maersk,Maersk,Maersk Cap Carmel,9273923,563050100,Singapore,2018,,2003,,,,25709,,,https://www.wikidata.org/wiki/Q115949071
 Maersk,Maersk,Maersk Manaus,9273961,710000430,Singapore,,,2004,,,207,25709,,,https://www.wikidata.org/wiki/Q52353668
@@ -90,7 +90,7 @@ Maersk,Maersk,Maersk Sydney,9289958,563000500,Singapore,,,2005,,,335,93511,,,htt
 Maersk,Maersk,Alianca Leblon,9292137,710003483,Brazil,2013,,2005,,,175.54,18334,,,https://www.wikidata.org/wiki/Q84258671
 Maersk,Maersk,Maersk Jalan,9294161,563538000,Singapore,,,2005,,,222,28592,,,https://www.wikidata.org/wiki/Q117024633
 Maersk,Maersk,Lars Maersk,9294379,,Denmark,2004,,2004,,,266.84,50624,,,https://www.wikidata.org/wiki/Q83642929
-Maersk,Maersk,Maersk Nomazwe,9294381,,Hong Kong,,,2004,,,265.84,50624,,,https://www.wikidata.org/wiki/Q83608052
+Maersk,Maersk,Maersk Nomazwe,9294381,477552800,Hong Kong,,,2004,,,265.84,50624,,,https://www.wikidata.org/wiki/Q83608052
 Maersk,Maersk,Maersk Nokwanda,9294393,477552200,Hong Kong,,,2005,,,265.84,50624,,,https://www.wikidata.org/wiki/Q52354764
 Maersk,Maersk,JPO Libra,9297840,636090862,Liberia,,,2005,,,264.04,41359,,,https://www.wikidata.org/wiki/Q83647587
 Maersk,Maersk,Maersk Iowa,9298686,,United States,,,2006,,,292.08,50686,,,https://www.wikidata.org/wiki/Q83607646
@@ -113,10 +113,10 @@ Maersk,Maersk,Scorpius,9307279,636020202,Liberia,,,2007,,,,,,,https://www.wikida
 Maersk,Maersk,GSL Elizabeth,9308429,255805614,Liberia,2024,,2006,,,221.6,27786,,,https://www.wikidata.org/wiki/Q105321640
 Maersk,Maersk,Maersk Sofia,9308637,,Singapore,,,2007,,,335.00,93511,,,https://www.wikidata.org/wiki/Q83607516
 Maersk,Maersk,Maersk Singapore,9308649,636091305,Singapore,,,2007,,,334,93511,,,https://www.wikidata.org/wiki/Q52375188
-Maersk,Maersk,Maersk Kansas,9311701,,United States,,,2007,,,292.08,50442,,,https://www.wikidata.org/wiki/Q83637609
+Maersk,Maersk,Maersk Kansas,9311701,368053000,United States,2012,,2007,,,292.08,50442,,,https://www.wikidata.org/wiki/Q83637609
 Maersk,Maersk,Maersk Boston,9313905,219216000,Denmark,,,2006,,,294,48788,,,https://www.wikidata.org/wiki/Q6719845
 Maersk,Maersk,Maersk Baltimore,9313917,219196000,Denmark,,,2006,,,294,48788,,,https://www.wikidata.org/wiki/Q52375413
-Maersk,Maersk,Maersk Brownsville,9313955,,Denmark,,,2007,,,294.1,48788,,,https://www.wikidata.org/wiki/Q83631098
+Maersk,Maersk,Maersk Brownsville,9313955,219117000,Denmark,2007,,2007,,,294.1,48788,,,https://www.wikidata.org/wiki/Q83631098
 Maersk,Maersk,Maersk Tennessee,9314210,,United States,,,2007,,,292.0,50442,,,https://www.wikidata.org/wiki/Q105333813
 Maersk,Maersk,Maersk Seletar,9315197,369309000,Hong Kong,2007,,2007,,,318.4,80503,,,https://www.wikidata.org/wiki/Q105333876
 Maersk,Maersk,Maersk Sentosa,9315202,477267900,Hong Kong,,,2007,,,319,80503,,,https://www.wikidata.org/wiki/Q142911434
@@ -367,7 +367,7 @@ Maersk,Maersk,San Felipe,9698628,538005732,Marshall Islands,2017,,2014,,,299.9,,
 Maersk,Maersk,San Felix,9698630,538005733,Marshall Islands,2017,,2014,,,,97367,,,https://www.wikidata.org/wiki/Q142879053
 Maersk,Maersk,San Fernando,9698642,538005734,Marshall Islands,2017,,2015,,,,97367,,,https://www.wikidata.org/wiki/Q142879054
 Maersk,Maersk,San Francisca,9698654,,Marshall Islands,2017,,2015,,,299.95,96386,,,https://www.wikidata.org/wiki/Q131065804
-Maersk,Maersk,Maersk Superior,9699189,,United States,,,2014,,,300,94930,,,https://www.wikidata.org/wiki/Q101922513
+Maersk,Maersk,Maersk Superior,9699189,338133000,United States,2018,,2014,,,300,94930,,,https://www.wikidata.org/wiki/Q101922513
 Maersk,Maersk,Maersk San Christobal,9699191,563051100,Singapore,,,2014,,,300,94930,,,https://www.wikidata.org/wiki/Q142911426
 Maersk,Maersk,Maersk Seneca,9699206,338713000,United States,,,2014,,,300,94930,,,https://www.wikidata.org/wiki/Q142911423
 Maersk,Maersk,Maersk Guatemala,9713375,,Singapore,2015,,2015,,,337,113042,,,https://www.wikidata.org/wiki/Q84254165
@@ -460,7 +460,7 @@ Maersk,Maersk,Maersk Everglades,9928205,352002391,Panama,,,2023,,,200,42799,,,ht
 Maersk,Maersk,Maersk Glacier,9928217,352002625,Panama,,,2023,,,200,42799,,,https://www.wikidata.org/wiki/Q142911495
 Maersk,Maersk,Maersk Mammoth,9928229,352002997,Panama,,,2023,,,200,42799,,,https://www.wikidata.org/wiki/Q142911471
 Maersk,Maersk,Maersk Charleston,9936379,563297800,Singapore,,,2023,,,,,,,https://www.wikidata.org/wiki/Q142879055
-Maersk,Maersk,Maersk Cleveland,9936408,,Singapore,2023,,2023,,,365.98,155545,,,https://www.wikidata.org/wiki/Q141806259
+Maersk,Maersk,Maersk Cleveland,9936408,563297700,Singapore,2023,,2023,,,365.98,155545,,,https://www.wikidata.org/wiki/Q141806259
 Maersk,Maersk,Maersk Cincinnati,9936410,563297600,Singapore,,,2024,,,,,,,https://www.wikidata.org/wiki/Q142879056
 Maersk,Maersk,Maersk Phuket,9936446,,Liberia,2022,,2022,,,,,,,https://www.wikidata.org/wiki/Q142879051
 Maersk,Maersk,Maersk Pelepas,9936458,,Liberia,2022,,2022,,,,,,,https://www.wikidata.org/wiki/Q142879050
@@ -503,4 +503,4 @@ Maersk,Maersk,Brussels Mærsk,9984601,,Denmark,2025,,2025,,,350.59,180849,,,http
 Maersk,Maersk,Barcelona Mærsk,9984613,,Denmark,2026,,2026,,,,180849,,,https://www.wikidata.org/wiki/Q141043590
 Maersk,Maersk,Maersk Fukuoka,9991147,352004646,Panama,2025,,2025,,,255,57907,,,https://www.wikidata.org/wiki/Q142911449
 Maersk,Maersk,Maersk Freeport,9991202,352004280,Panama,2024,,2024,,,255,57872,,,https://www.wikidata.org/wiki/Q142911447
-Maersk,Maersk,Maersk Fremantle,9991214,,Panama,2024,,2024,,,,,,,https://www.wikidata.org/wiki/Q141259195
+Maersk,Maersk,Maersk Fremantle,9991214,352004608,Panama,2024,,2024,,,,57872,,,https://www.wikidata.org/wiki/Q141259195
