@@ -7,8 +7,8 @@ Highest priority first. A screenshot of each ship's name, flag and company histo
 | Priority | Ships (IMO) | What it settles |
 |--:|---|---|
 | 1 | Hyundai Earth class (9725110 to 9725160), seen in Equasis | Equasis names no charterer. A current statement from HMM or Zodiac would settle whether HMM still operates them |
-| 2 | Hyundai Singapore (9305685), Hyundai Busan (9305659) | Not on HMM's list, although their sister ships are |
-| 3 | Seaspan Beauty (9713349), Bellwether (9713363), Bravo (9685322), Breeze (9685358), Brightness (9685346), Brilliance (9685334) | Date Ocean Network Express stopped operating them |
+| 2 | Hyundai Singapore (9305685), Hyundai Busan (9305659), seen in Equasis | Managed by Navios, no charterer named. A current statement from HMM or Navios would settle whether HMM operates them |
+| 3 | Six Seaspan ships, seen in Equasis | Equasis does not show charterers, so the date Ocean Network Express stopped operating them is still unknown |
 | 4 | Marina One (9360269), HMM Chittagong (9701293) | Whether Columbia Shipmanagement's operator statement should be ended |
 | 5 | HMM Algeciras (9863297), standing for its 12-ship class | Date of the flag change from Panama to South Korea |
 | 6 | HMM Dream (9637222), Oakland (9385013), Colombo (9323508), Nuri (9869162) | Dates of other flag changes |
@@ -27,11 +27,14 @@ Highest priority first. A screenshot of each ship's name, flag and company histo
 ## Before you run `next_quickstatements.txt`
 
 - **It replaces the earlier 163-line batch.** Do not run that one.
+- **Seaspan six:** the batch replaces their unreferenced China flag statements with dated Hong Kong ones, sharpens rename dates, updates call sign and tonnages, adds MMSI, and adds Seaspan Corporation as owner of Bravo, Breeze and Brightness.
+- **Inferred dates:** an earlier flag or tonnage ends where the next begins.
+- **Left as they are:** five Seaspan service entry years that carry a reference; ship managers.
+- **Hyundai Singapore and Busan:** the batch creates their items, with no operator. Singapore's service entry month is taken from its name and flag history.
 - **Hyundai Earth class:** the batch adds their flag and name histories from Equasis (month precision), adds the container ship class, and replaces the year-only service entry with the exact date. Call sign, MMSI and tonnages already match. It does not add HMM as operator: Equasis shows Zodiac Maritime as manager and no charterer, and HMM does not list them.
 - **Ocean Network Express** is ended as operator of the six Seaspan ships, so they leave its list too. The only evidence is that HMM lists them.
 - **Old flags, operators and official names** are ended with an unknown date, sourced to HMM's page. No statement gets a start date.
 - **Algeciras class flags** change from Panama to South Korea on HMM's page alone; their D7 call signs are Korean.
-- **Seaspan Brilliance** will have an ended flag (China) that is still preferred. Plain queries will keep returning it until the rank is changed.
 - **Columbia Shipmanagement** stays on Marina One and HMM Chittagong. It looks like a manager, not an operator.
 - **Translated labels** in non-Latin scripts still show old names.
 - **Not checked:** Wikidata item Q623562, labelled "Hyundai Grace" with no IMO number, could be a duplicate of the new Hyundai Grace item.
