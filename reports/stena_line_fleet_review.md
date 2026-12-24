@@ -13,18 +13,6 @@
 | Stena Superfast VII | 9198941 | port of registry |
 | Stena Superfast VIII | 9198953 | port of registry |
 
-## IMO GISIS
-
-The flag history on Wikidata starts some years after the ship was built. The links need a GISIS login.
-
-| Ship | IMO | Needed |
-|---|---|---|
-| [Stena Freighter](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9188221) | 9188221 | flags from 1999 to 2015 |
-| [Stena Hibernia](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9121637) | 9121637 | flags from 1996 to 2008 |
-| [Stena Nordica](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9215505) | 9215505 | flags from 2000 to 2004 |
-| [Stena Scotia](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9121625) | 9121625 | flags from 1996 to 2008 |
-| [Stena Spirit](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7907661) | 7907661 | flags from 1983 to 2011 |
-
 ## Other sources
 
 | Ship | IMO | Needed |
