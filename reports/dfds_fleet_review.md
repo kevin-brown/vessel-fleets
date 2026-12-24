@@ -99,7 +99,7 @@ Not yet looked up on [GISIS](https://gisis.imo.org). Open the name, flag and own
 
 ## Looked up, still unsettled
 
-- **Côte d'Opale** (9858321): DNV shows no builder or yard number. It names Hai Feng 1713 DAC as owner, while Wikidata has Stena RoRo with no source.
+- **Côte d'Opale** (9858321): DNV shows no builder or yard number. The batch removes the unsourced owner, Stena RoRo, leaving none.
 
 ## No lookup needed from you
 
