@@ -2,7 +2,7 @@
 
 ## Ship list
 
-19 of these 34 ships still need something on Wikidata that a classification society register (DNV, Lloyd's Register, ABS, Bureau Veritas, RINA, ClassNK) could supply. Classes are from the [IACS vessels in class](https://iacs.org.uk/membership/vessels-in-class) file of 17 December 2026. Ships with something to look up are listed first, grouped by society.
+17 of these 34 ships still need something on Wikidata that a classification society register (DNV, Lloyd's Register, ABS, Bureau Veritas, RINA, ClassNK) could supply. Classes are from the [IACS vessels in class](https://iacs.org.uk/membership/vessels-in-class) file of 17 December 2026. Ships with something to look up are listed first, grouped by society.
 
 These registers generally do not date flag changes, so they are unlikely to fill the flag date gaps: the start of the current flag for Stena Danica, Stena Jutlandica, Skåne, Stena Transporter, Mistral and Mega Serena, and earlier periods for Stena Ebba, Stena Hibernia and Mecklenburg-Vorpommern.
 
@@ -28,9 +28,9 @@ These registers generally do not date flag changes, so they are unlikely to fill
 | Stena Superfast VIII | 9198953 | Lloyd's Register | port of registry |
 | Stena Transit | 9469388 | Lloyd's Register | official name |
 | Stena Transporter | 9469376 | Lloyd's Register | official name |
-| Mega Serena (former) | 7907659 | RINA | official name |
-| Stena Forwarder | 9645396 | RINA | call sign, MMSI |
-| Stena Horizon | 9332559 | RINA | port of registry |
+| Mega Serena (former) | 7907659 | RINA | Read from RINA, in the batch |
+| Stena Forwarder | 9645396 | RINA | Read from RINA, in the batch; MMSI still missing |
+| Stena Horizon | 9332559 | RINA | port of registry (RINA page predates the Danish flag) |
 | Stena Freighter | 9188221 | Bureau Veritas | – |
 | Stena Foreteller | 9214666 | DNV | – |
 | Skåne | 9133915 | Lloyd's Register | – |
@@ -99,12 +99,23 @@ These ships are no longer in the fleet.
 - Stena Shipper (IMO 9503639) still shows an Italian flag on Wikidata. EU MRV for 2025 gives Odense.
 - Stena Europe (IMO 7901760) shows a UK flag. EU MRV gives Limassol.
 
-## DNV batch
+## Class register batch
 
-`reports/next_quickstatements.txt` has 28 lines for Mistral, Stena Connecta, Stena Ebba and Stena Danica, from their DNV register pages. It has **not** been run. It adds missing values and puts DNV references on values that had none.
+`reports/next_quickstatements.txt` has 42 lines for seven ships, from DNV (Mistral, Stena Connecta, Ebba, Danica) and RINA (Mega Serena, Stena Forwarder, Horizon) register pages. It has **not** been run.
 
 - **Builders:** Stena Connecta and Danica get the Wikidata items for the Weihai shipyard and for Normed (Chantiers du Nord et de la Méditerranée). Both are my matching of DNV's wording.
-- **Stena Danica's tonnage is unchanged:** DNV gives 29,289, Wikidata has 28,727 with no reference. It needs your decision.
+- **Mega Serena's old Swedish call sign and MMSI** get an end date of June 2021. I inferred it from when the Swedish flag ended. RINA gives no current MMSI.
+- **Stena Horizon:** the RINA page is the November 2026 edition and shows Cyprus, port Limassol and call sign 5BPH6. Wikidata has the Danish flag from December 2026, so these are left out. Its call sign on Wikidata, IBPT, is an old Italian one.
+- **RINA links:** matched to ships by the order you sent them.
+- **Gross tonnage is unchanged** where the register differs from Wikidata's unreferenced figure. It needs your decision.
+
+| Ship | Register | Wikidata |
+|---|---|---|
+| Stena Danica | 29,289 | 28,727 |
+| Mega Serena | 39,196 | 39,191 |
+| Stena Forwarder | 21,966 | 21,970 |
+| Stena Horizon | 27,522 | 27,552 |
+
 - **Yard numbers:** an earlier version of the list said Ebba, Estelle and Futura lacked one. It is on their builder statement.
 
 ## Next

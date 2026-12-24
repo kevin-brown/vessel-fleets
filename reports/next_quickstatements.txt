@@ -26,3 +26,17 @@ Q1776460|P532|Q25287|S854|"https://vesselregister.dnv.com/vesselregister/details
 Q1776460|P617|"309"|S854|"https://vesselregister.dnv.com/vesselregister/details/12488"|S1476|en:"DNV Vessel Register: STENA DANICA (IMO 7907245)"|S813|+2026-12-24T00:00:00Z/11
 Q1776460|P8047|Q34|S854|"https://vesselregister.dnv.com/vesselregister/details/12488"|S1476|en:"DNV Vessel Register: STENA DANICA (IMO 7907245)"|S813|+2026-12-24T00:00:00Z/11
 Q1776460|P1448|en:"Stena Danica"|S854|"https://vesselregister.dnv.com/vesselregister/details/12488"|S1476|en:"DNV Vessel Register: STENA DANICA (IMO 7907245)"|S813|+2026-12-24T00:00:00Z/11
+Q6718243|P1448|en:"Mega Serena"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/38194/202611"|S1476|en:"RINA Register Book: MEGA SERENA (IMO 7907659)"|S813|+2026-12-24T00:00:00Z/11
+Q6718243|P8047|Q38|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/38194/202611"|S1476|en:"RINA Register Book: MEGA SERENA (IMO 7907659)"|S813|+2026-12-24T00:00:00Z/11
+Q6718243|P2317|"IBOL"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/38194/202611"|S1476|en:"RINA Register Book: MEGA SERENA (IMO 7907659)"|S813|+2026-12-24T00:00:00Z/11
+Q6718243|P532|Q1449|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/38194/202611"|S1476|en:"RINA Register Book: MEGA SERENA (IMO 7907659)"|S813|+2026-12-24T00:00:00Z/11
+Q6718243|P176|Q4978195|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/38194/202611"|S1476|en:"RINA Register Book: MEGA SERENA (IMO 7907659)"|S813|+2026-12-24T00:00:00Z/11
+Q6718243|P2317|"SKPZ"|P582|+2021-06-00T00:00:00Z/10|S854|"https://www.faktaomfartyg.se/stena_germanica_1987.htm"|S1476|sv:"M/S STENA GERMANICA (1987)"|S813|+2026-12-24T00:00:00Z/11
+Q6718243|P587|"265292000"|P582|+2021-06-00T00:00:00Z/10|S854|"https://www.faktaomfartyg.se/stena_germanica_1987.htm"|S1476|sv:"M/S STENA GERMANICA (1987)"|S813|+2026-12-24T00:00:00Z/11
+Q123166682|P2317|"OUWT2"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/22039/202611"|S1476|en:"RINA Register Book: STENA FORWARDER (IMO 9645396)"|S813|+2026-12-24T00:00:00Z/11
+Q123166682|P532|Q1748|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/22039/202611"|S1476|en:"RINA Register Book: STENA FORWARDER (IMO 9645396)"|S813|+2026-12-24T00:00:00Z/11
+Q123166682|P8047|Q35|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/22039/202611"|S1476|en:"RINA Register Book: STENA FORWARDER (IMO 9645396)"|S813|+2026-12-24T00:00:00Z/11
+Q123166682|P176|Q3655776|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/22039/202611"|S1476|en:"RINA Register Book: STENA FORWARDER (IMO 9645396)"|S813|+2026-12-24T00:00:00Z/11
+Q123166682|P617|"231"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/22039/202611"|S1476|en:"RINA Register Book: STENA FORWARDER (IMO 9645396)"|S813|+2026-12-24T00:00:00Z/11
+Q11707872|P176|Q3655776|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/14011/202611"|S1476|en:"RINA Register Book: STENA HORIZON (IMO 9332559)"|S813|+2026-12-24T00:00:00Z/11
+Q11707872|P617|"214"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/14011/202611"|S1476|en:"RINA Register Book: STENA HORIZON (IMO 9332559)"|S813|+2026-12-24T00:00:00Z/11
