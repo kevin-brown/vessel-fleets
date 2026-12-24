@@ -24,7 +24,7 @@ The roster is DFDS's [fleet list at year-end 2025](https://assets.ctfassets.net/
 
 - **First batch (42 lines):** run as [batch 91221](https://qs-dev.toolforge.org/batch/91221/) and verified, all 42 lines are on Wikidata.
 - **Duplicates:** merged by hand. Q83568182 now redirects to Q5635933 (Tarifa Jet), and Q142865618 to Q83631322 (Begonia Seaways).
-- **Follow-up, `next_quickstatements.txt` (5 lines, not yet run):** restore the *Begonia Seaways* label (the merge left *Tor Begonia*), add its official name and an operator source, and remove an unsourced, undated Cyprus flag that the merge added to Tarifa Jet.
+- **Follow-up (5 lines):** run as [batch 91222](https://qs-dev.toolforge.org/batch/91222/) and confirmed through the Wikidata Query Service. The *Begonia Seaways* label is restored and the undated Cyprus flag on Tarifa Jet is gone.
 
 ## Optional
 

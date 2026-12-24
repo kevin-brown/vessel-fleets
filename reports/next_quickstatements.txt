@@ -1,5 +1,0 @@
-Q83631322|Len|"Begonia Seaways"
-Q83631322|Aen|"Tor Begonia"
-Q83631322|P1448|en:"Begonia Seaways"|S854|"https://assets.ctfassets.net/mivicpf5zews/5ESFZPK5x1Jg9BfITjXyOx/18e3e2ec06d7ae7a4d95ff8d41af7095/DFDS_Annual_Report_2025.pdf"|S1476|en:"DFDS Annual Report 2025"|S813|+2026-12-24T00:00:00Z/11
-Q83631322|P137|Q15410089|S854|"https://assets.ctfassets.net/mivicpf5zews/5ESFZPK5x1Jg9BfITjXyOx/18e3e2ec06d7ae7a4d95ff8d41af7095/DFDS_Annual_Report_2025.pdf"|S1476|en:"DFDS Annual Report 2025"|S813|+2026-12-24T00:00:00Z/11
--STATEMENT|Q5635933$30F85337-3887-4C07-B7B9-080D8D575BED
