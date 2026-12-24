@@ -2,23 +2,17 @@
 
 ## Ships that would benefit from a class register pull
 
-82 ships, grouped by the register to search. Within each, the ships missing the most come first. "Everything" means all of: call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date.
+76 ships, grouped by the register to search. Within each, the ships missing the most come first. "Everything" means all of: call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date.
 
 | Register | Ships |
 |---|--:|
-| Korean Register | 78 |
+| Korean Register | 72 |
 | Lloyd's Register | 4 |
 
 ### Korean Register
 
 | Ship | IMO | Missing |
 |---|---|---|
-| HMM Amethyst | 9944467 | Everything |
-| HMM Aquamarine | 9944479 | deadweight, length, beam, builder, yard number |
-| HMM Blessing | 9742170 | deadweight, length, beam, builder, yard number |
-| HMM Clover | 9998494 | Everything |
-| HMM Daon | 9869227 | Everything |
-| HMM Diamond | 9944481 | Everything |
 | HMM Emerald | 9944493 | Everything |
 | HMM Forest | 9998470 | Everything |
 | HMM Gaon | 9869174 | Everything |
@@ -356,7 +350,7 @@ Already pulled, or not shown there. These need a statement from the company or a
 
 ## DNV ID and measurement batch
 
-`next_quickstatements.txt`: 108 lines on the 13 ships with register screenshots, plus Lorraine, HMM Aquamarine and HMM Blessing from IMO GISIS. Previewed with no failures, not yet run.
+`next_quickstatements.txt`: 180 lines: the 13 ships with register screenshots, Lorraine, HMM Aquamarine and HMM Blessing from IMO GISIS, and HMM Amethyst, Aquamarine, Blessing, Clover, Daon and Diamond from the Korean Register. Previewed with no failures, not yet run.
 
 - **DNV IDs** for HMM Ivy, Leaf, Ocean and Sky. The six Seaspan ships and Marina One already had theirs.
 - **Net tonnage, depth, draft** from the register records, and **TEU** from HMM's list.
@@ -364,6 +358,7 @@ Already pulled, or not shown there. These need a statement from the company or a
 - **Seaspan build dates:** DNV's exact date is added beside the year-only value cited to ONE's fleet list, which stays.
 - **Lorraine (GISIS):** Liberia and the name dated June 2006, former name Cape Mayor (2006), call sign and MMSI. An unreferenced 2006 service entry is replaced by June 2006.
 - **GISIS:** also dates Haian Opus's Panama flag from July 2024 and adds its MMSI. HMM Blessing gets its Marshall Islands period (May 2018 to February 2022); its pre-delivery name Monet is an alias only. HMM Aquamarine's build month is April 2024, though HMM's list says August 2023.
+- **Korean Register:** moulded depth is taken from the rule dimensions (27.90 m), and its exact build dates replace the GISIS months for Aquamarine and Blessing. Blessing and Daon also get their Korean names as labels.
 - **Not added:** existing draft and length values that differ slightly from the register, owners and managers.
 
 ## Class register batch
@@ -406,19 +401,19 @@ The last column is what Wikidata still lacks and a classification society's regi
 |---|---|--:|---|--:|---|---|---|---|
 | HAIAN OPUS | 1019113 | 1,781 | Liberia | 2024 | new | create | ABS | — |
 | HMM ALGECIRAS | 9863297 | 23,964 | South Korea | 2019 | Q96085062 | owner, flag | Korean Register | deadweight, beam |
-| HMM AMETHYST | 9944467 | 13,792 | Liberia | 2023 | Q141256356 | operator, flag, name | Korean Register | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
-| HMM AQUAMARINE | 9944479 | 13,792 | Liberia | 2023 | new | create | Korean Register | deadweight, length, beam, builder, yard number |
+| HMM AMETHYST | 9944467 | 13,792 | Liberia | 2023 | Q141256356 | operator, flag, name | Korean Register | in next batch |
+| HMM AQUAMARINE | 9944479 | 13,792 | Liberia | 2023 | new | create | Korean Register | in next batch |
 | HMM BANGKOK | 9323510 | 6,999 | South Korea | 2007 | Q52375716 | operator, owner, flag, name | Korean Register | deadweight, beam, yard number |
-| HMM BLESSING | 9742170 | 11,000 | South Korea | 2018 | new | create | Korean Register | deadweight, length, beam, builder, yard number |
+| HMM BLESSING | 9742170 | 11,000 | South Korea | 2018 | new | create | Korean Register | in next batch |
 | HMM CEBU | 9312418 | 2,478 | South Korea | 2005 | Q105333739 | operator, owner, flag, name | Korean Register | beam |
 | HMM CHITTAGONG | 9701293 | 2,194 | South Korea | 2014 | Q84264182 | operator, owner, flag, name, history | Korean Register | beam |
-| HMM CLOVER | 9998494 | 8,540 | Panama | 2025 | new | create | Korean Register | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
+| HMM CLOVER | 9998494 | 8,540 | Panama | 2025 | new | create | Korean Register | in next batch |
 | HMM COLOMBO | 9323508 | 6,987 | South Korea | 2007 | Q83603796 | operator, owner, flag, name | Korean Register | deadweight, beam, yard number |
 | HMM COPENHAGEN | 9863302 | 23,964 | South Korea | 2019 | Q101934811 | owner, flag | Korean Register | deadweight, beam |
-| HMM DAON | 9869227 | 16,010 | South Korea | 2021 | new | create | Korean Register | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
+| HMM DAON | 9869227 | 16,010 | South Korea | 2021 | new | create | Korean Register | in next batch |
 | HMM DAVAO | 9308675 | 2,378 | South Korea | 2005 | Q105321650 | operator, owner, flag, name | Korean Register | beam, builder, yard number |
 | HMM DHAKA | 9658458 | 2,194 | South Korea | 2013 | Q84263899 | operator, owner, flag, name | Korean Register | beam |
-| HMM DIAMOND | 9944481 | 13,792 | Liberia | 2024 | new | create | Korean Register | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
+| HMM DIAMOND | 9944481 | 13,792 | Liberia | 2024 | new | create | Korean Register | in next batch |
 | HMM DREAM | 9637222 | 13,154 | South Korea | 2014 | Q52380564 | operator, owner, flag, name | Korean Register | deadweight, beam |
 | HMM DRIVE | 9637246 | 13,154 | South Korea | 2014 | Q52380567 | operator, owner, flag, name | Korean Register | deadweight, beam |
 | HMM DUBLIN | 9863314 | 23,964 | South Korea | 2019 | Q101934864 | owner, flag | Korean Register | deadweight, beam |
