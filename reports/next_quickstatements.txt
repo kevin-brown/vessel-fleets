@@ -75,7 +75,7 @@ Q3438194|P1093|33796|S854|"https://vesselregister.dnv.com/vesselregister/details
 Q3438194|P2043|185U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/43940"|S1476|en:"DNV Vessel Register: COTE DES DUNES (IMO 9232527)"|S813|+2026-12-24T00:00:00Z/11
 -STATEMENT|Q3438194$B2E1C783-E86C-4E0F-BFE2-C492305F81D2
 Q52377449|P1448|en:"Tor Hafnia"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: HAFNIA SEA (IMO 9357602, class number 08213526)"|S813|+2026-12-24T00:00:00Z/11
-Q11880186|P571|+2000-00-00T00:00:00Z/9|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/30497/202611"|S1476|en:"RINA Register Book: BELGIA SEAWAYS (IMO 9188233)"|S813|+2026-12-24T00:00:00Z/11
+Q11880186|P571|+2000-04-00T00:00:00Z/10|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9188233"|S1476|en:"IMO GISIS: Ship Particulars, BELGIA SEAWAYS (IMO 9188233)"|S813|+2026-12-24T00:00:00Z/11
 Q11880186|P1093|21005|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/30497/202611"|S1476|en:"RINA Register Book: BELGIA SEAWAYS (IMO 9188233)"|S813|+2026-12-24T00:00:00Z/11
 Q11880186|P2043|183.4U11573|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/30497/202611"|S1476|en:"RINA Register Book: BELGIA SEAWAYS (IMO 9188233)"|S813|+2026-12-24T00:00:00Z/11
 -STATEMENT|Q11880186$5E5405E5-C7B4-418E-9270-A422308BB077
@@ -162,7 +162,7 @@ Q15621889|P617|"179"|S854|"https://www.faktaomfartyg.se/dana_futura_1996.htm"|S1
 Q15621889|P176|Q3655776|S854|"https://www.faktaomfartyg.se/dana_futura_1996.htm"|S1476|sv:"M/S DANA FUTURA (1996)"|S813|+2026-12-24T00:00:00Z/11
 Q15621889|P2043|183.1U11573|S854|"https://www.faktaomfartyg.se/dana_futura_1996.htm"|S1476|sv:"M/S DANA FUTURA (1996)"|S813|+2026-12-24T00:00:00Z/11
 Q11880210|P176|Q13553160|S854|"https://www.faktaomfartyg.se/finnmaster_2000.htm"|S1476|sv:"M/S FINNMASTER (2000)"|S813|+2026-12-24T00:00:00Z/11
-Q11880210|P571|+2000-00-00T00:00:00Z/9|S854|"https://www.faktaomfartyg.se/finnmaster_2000.htm"|S1476|sv:"M/S FINNMASTER (2000)"|S813|+2026-12-24T00:00:00Z/11
+Q11880210|P571|+2000-05-00T00:00:00Z/10|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9192129"|S1476|en:"IMO GISIS: Ship Particulars, BOTNIA SEAWAYS (IMO 9192129)"|S813|+2026-12-24T00:00:00Z/11
 Q141174838|P532|Q1748|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
 Q141174838|P617|"JLZ9160412"|S854|"https://www.faktaomfartyg.se/flandria_seaways_2020.htm"|S1476|sv:"M/S FLANDRIA SEAWAYS (2020)"|S813|+2026-12-24T00:00:00Z/11
 Q141174838|P176|Q13553160|S854|"https://www.faktaomfartyg.se/flandria_seaways_2020.htm"|S1476|sv:"M/S FLANDRIA SEAWAYS (2020)"|S813|+2026-12-24T00:00:00Z/11
@@ -433,3 +433,31 @@ Q18763092|P8047|Q229|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?I
 Q18763092|P2317|"5BKM2"|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9174323"|S1476|en:"IMO GISIS: Ship Particulars, CEUTA JET (IMO 9174323)"|S813|+2026-12-24T00:00:00Z/11
 Q18763092|P587|"212561000"|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9174323"|S1476|en:"IMO GISIS: Ship Particulars, CEUTA JET (IMO 9174323)"|S813|+2026-12-24T00:00:00Z/11
 Q18763092|P127|Q15410089|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9174323"|S1476|en:"IMO GISIS: Ship Particulars, CEUTA JET (IMO 9174323)"|S813|+2026-12-24T00:00:00Z/11
+Q11880186|P1448|en:"Schieborg"|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9188233"|S1476|en:"IMO GISIS: Ship Particulars, BELGIA SEAWAYS (IMO 9188233)"|S813|+2026-12-24T00:00:00Z/11
+Q11880186|P1448|en:"Belgia Seaways"|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9188233"|S1476|en:"IMO GISIS: Ship Particulars, BELGIA SEAWAYS (IMO 9188233)"|S813|+2026-12-24T00:00:00Z/11
+Q11880186|P8047|Q55|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9188233"|S1476|en:"IMO GISIS: Ship Particulars, BELGIA SEAWAYS (IMO 9188233)"|S813|+2026-12-24T00:00:00Z/11
+Q11880186|P8047|Q37|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9188233"|S1476|en:"IMO GISIS: Ship Particulars, BELGIA SEAWAYS (IMO 9188233)"|S813|+2026-12-24T00:00:00Z/11
+Q11880186|P2317|"LYBM"|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9188233"|S1476|en:"IMO GISIS: Ship Particulars, BELGIA SEAWAYS (IMO 9188233)"|S813|+2026-12-24T00:00:00Z/11
+Q11880186|P587|"277561000"|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9188233"|S1476|en:"IMO GISIS: Ship Particulars, BELGIA SEAWAYS (IMO 9188233)"|S813|+2026-12-24T00:00:00Z/11
+Q11880186|P127|Q15410089|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9188233"|S1476|en:"IMO GISIS: Ship Particulars, BELGIA SEAWAYS (IMO 9188233)"|S813|+2026-12-24T00:00:00Z/11
+Q11880210|P1448|en:"Finnmaster"|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9192129"|S1476|en:"IMO GISIS: Ship Particulars, BOTNIA SEAWAYS (IMO 9192129)"|S813|+2026-12-24T00:00:00Z/11
+Q11880210|P1448|en:"Tor Botnia"|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9192129"|S1476|en:"IMO GISIS: Ship Particulars, BOTNIA SEAWAYS (IMO 9192129)"|S813|+2026-12-24T00:00:00Z/11
+Q11880210|P1448|en:"Botnia Seaways"|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9192129"|S1476|en:"IMO GISIS: Ship Particulars, BOTNIA SEAWAYS (IMO 9192129)"|S813|+2026-12-24T00:00:00Z/11
+Q11880210|P8047|Q145|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9192129"|S1476|en:"IMO GISIS: Ship Particulars, BOTNIA SEAWAYS (IMO 9192129)"|S813|+2026-12-24T00:00:00Z/11
+Q11880210|P8047|Q37|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9192129"|S1476|en:"IMO GISIS: Ship Particulars, BOTNIA SEAWAYS (IMO 9192129)"|S813|+2026-12-24T00:00:00Z/11
+Q11880210|P8047|Q35|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9192129"|S1476|en:"IMO GISIS: Ship Particulars, BOTNIA SEAWAYS (IMO 9192129)"|S813|+2026-12-24T00:00:00Z/11
+Q11880210|P2317|"OVSE2"|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9192129"|S1476|en:"IMO GISIS: Ship Particulars, BOTNIA SEAWAYS (IMO 9192129)"|S813|+2026-12-24T00:00:00Z/11
+Q11880210|P587|"219737000"|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9192129"|S1476|en:"IMO GISIS: Ship Particulars, BOTNIA SEAWAYS (IMO 9192129)"|S813|+2026-12-24T00:00:00Z/11
+Q11880210|P1093|11530|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9192129"|S1476|en:"IMO GISIS: Ship Particulars, BOTNIA SEAWAYS (IMO 9192129)"|S813|+2026-12-24T00:00:00Z/11
+Q11880210|P127|Q1243964|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9192129"|S1476|en:"IMO GISIS: Ship Particulars, BOTNIA SEAWAYS (IMO 9192129)"|S813|+2026-12-24T00:00:00Z/11
+Q10622464|P1448|en:"Golfo dei Delfini"|P580|+2001-04-00T00:00:00Z/10|P582|+2002-11-00T00:00:00Z/10|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9212163"|S1476|en:"IMO GISIS: Ship Particulars, SIRENA SEAWAYS (IMO 9212163)"|S813|+2026-12-24T00:00:00Z/11
+Q10622464|P1448|en:"Dana Sirena"|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9212163"|S1476|en:"IMO GISIS: Ship Particulars, SIRENA SEAWAYS (IMO 9212163)"|S813|+2026-12-24T00:00:00Z/11
+Q10622464|P1448|en:"Sirena Seaways"|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9212163"|S1476|en:"IMO GISIS: Ship Particulars, SIRENA SEAWAYS (IMO 9212163)"|S813|+2026-12-24T00:00:00Z/11
+Q10622464|P1448|en:"Baie de Seine"|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9212163"|S1476|en:"IMO GISIS: Ship Particulars, SIRENA SEAWAYS (IMO 9212163)"|S813|+2026-12-24T00:00:00Z/11
+Q10622464|P8047|Q35|P580|+2003-06-00T00:00:00Z/10|P582|+2015-03-00T00:00:00Z/10|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9212163"|S1476|en:"IMO GISIS: Ship Particulars, SIRENA SEAWAYS (IMO 9212163)"|S813|+2026-12-24T00:00:00Z/11
+Q10622464|P8047|Q142|P580|+2015-03-00T00:00:00Z/10|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9212163"|S1476|en:"IMO GISIS: Ship Particulars, SIRENA SEAWAYS (IMO 9212163)"|S813|+2026-12-24T00:00:00Z/11
+Q10622464|P8047|Q37|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9212163"|S1476|en:"IMO GISIS: Ship Particulars, SIRENA SEAWAYS (IMO 9212163)"|S813|+2026-12-24T00:00:00Z/11
+Q10622464|P2317|"LYBR"|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9212163"|S1476|en:"IMO GISIS: Ship Particulars, SIRENA SEAWAYS (IMO 9212163)"|S813|+2026-12-24T00:00:00Z/11
+Q10622464|P587|"277569000"|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9212163"|S1476|en:"IMO GISIS: Ship Particulars, SIRENA SEAWAYS (IMO 9212163)"|S813|+2026-12-24T00:00:00Z/11
+Q10622464|P571|+2003-06-00T00:00:00Z/10|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9212163"|S1476|en:"IMO GISIS: Ship Particulars, SIRENA SEAWAYS (IMO 9212163)"|S813|+2026-12-24T00:00:00Z/11
+Q10622464|P127|Q15410089|P580|+2020-04-27T00:00:00Z/11|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9212163"|S1476|en:"IMO GISIS: Ship Particulars, SIRENA SEAWAYS (IMO 9212163)"|S813|+2026-12-24T00:00:00Z/11
