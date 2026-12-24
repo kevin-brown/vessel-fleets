@@ -100,9 +100,11 @@ Added to your Default environment during this review: `www.dfds.com`, `assets.ct
 
 ## IMO GISIS lookups
 
-[GISIS](https://gisis.imo.org) is the IMO's ship database (free login). It is worth pulling mainly for **flag history**, which the class registers mostly lack: 22 ships still have no start date on their current flag. It also shows call sign, MMSI, registered owner, gross tonnage and month of build. Name, flag and owner have a dropdown arrow that opens their dated history. **Open those before taking the screenshot.** Already looked up, with changes in the pending batch: Ark Futura, Aspendos, Assos, Britannia, Côte des Dunes, Côte des Flandres, Dardanelles, Dunkerque, Ephesus, Galata, Myra, Olympos, Pergamon, Selandia, Suecia, Zeugma, Ark Dania, Ark Germania, Artemis, Flandria, Troy, Tulipa, Gallipoli, Humbria and Kattegat. Each IMO number links to the ship's page.
+[GISIS](https://gisis.imo.org) is the IMO's ship database (free login). It is worth pulling mainly for **flag history**, which the class registers mostly lack: 21 ships still have no start date on their current flag. It also shows call sign, MMSI, registered owner, gross tonnage and month of build. Name, flag and owner have a dropdown arrow that opens their dated history. **Open those before taking the screenshot.** Already looked up, with changes in the pending batch: Ark Futura, Aspendos, Assos, Britannia, Côte des Dunes, Côte des Flandres, Dardanelles, Dunkerque, Ephesus, Galata, Myra, Olympos, Pergamon, Selandia, Suecia, Zeugma, Ark Dania, Ark Germania, Artemis, Flandria, Troy, Tulipa, Gallipoli, Humbria, Kattegat, Côte d'Opale, Fadiq, Paqize and Tarifa Jet. Each IMO number links to the ship's page.
 
-### 1. No flag date (22)
+**Seen on GISIS, worth checking:** Fadiq and Paqize have new registered owners (SY RoRo 6 and 7 Pte Ltd of Singapore, from 15 December and 30 November 2026, care of Siem Ship Management), so confirm that DFDS still operates them. Côte d'Opale's registered owner is Hai Feng 1713 DAC, while Wikidata gives Stena RoRo.
+
+### 1. No flag date (21)
 
 The last column lists other gaps GISIS could fill.
 
@@ -113,7 +115,6 @@ The last column lists other gaps GISIS could fill.
 | Begonia Seaways | [9262089](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9262089) | owner |
 | Ciudad de Valencia | [9869722](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9869722) | owner |
 | Côte d'Albâtre | [9320128](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9320128) | owner |
-| Côte d'Opale | [9858321](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9858321) | MMSI |
 | Delft Seaways | [9293088](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9293088) | owner |
 | Dover Seaways | [9318345](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9318345) | owner |
 | Ficaria Seaways | [9320568](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9320568) | owner |
@@ -131,17 +132,15 @@ The last column lists other gaps GISIS could fill.
 | Tanger Express | [9112777](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9112777) | owner |
 | Victoria Seaways | [9350721](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9350721) | owner |
 
-### 2. Flag already dated, other gaps (5)
+### 2. Flag already dated, other gaps (2)
 
 | Ship | IMO | Missing |
 |---|---|---|
 | Acacia Seaways | [9809112](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9809112) | MMSI |
-| Fadiq | [9809590](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9809590) | MMSI, owner |
 | Levante Jet | [9722819](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9722819) | call sign |
-| Paqize | [9457206](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9457206) | former names (Mercia) |
-| Tarifa Jet | [9150999](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9150999) | former names (Sicilia Jet, Pescara Jet) |
 
 The other 14 ships have a dated flag and nothing else that GISIS would add, apart from owner or build date.
+
 
 
 
