@@ -6,7 +6,12 @@ Updated 24 December 2026. Batch 91056 has run. The new `next_quickstatements.txt
 
 [Alphaliner's Top 100](https://alphaliner.axsmarine.com/PublicTop100/) on 24 December 2026 gives MSC **1,037 ships: 792 owned and 245 chartered**, including WEC Lines and Log-In Logistica. After the batch, Wikidata will have about **899** ships with MSC as operator, so roughly **138** are still missing. The two counts are not exactly like for like: ours includes a few ro-ro and general cargo ships and excludes WEC.
 
-[Costamare's containership fleet list](https://www.costamare.com/fleet/containership-fleet-list) names its charterers. It added 23 MSC-chartered ships to the batch. KOWLOON (2005, 7,471 TEU) is also listed as chartered to MSC but could not be matched to an IMO number. Other lessors' fleet lists are the next place to look for the rest.
+[Costamare's containership fleet list](https://www.costamare.com/fleet/containership-fleet-list) names its charterers. It added 23 MSC-chartered ships to the batch. KOWLOON (2005, 7,471 TEU) is also listed as chartered to MSC but could not be matched to an IMO number. Other lessors added nothing:
+
+- [Seaspan](https://www.seaspancorp.com/operating-fleet/): all 22 ships with MSC names are already covered.
+- [Danaos](https://www.danaos.com): reports 10 charters with MSC (annual report, February 2026) but does not say which ships.
+- [MPC Container Ships](https://www.mpc-container.com/fleet/our-fleet/): the fleet page names no MSC ship or charterer.
+- Global Ship Lease: the site refuses automated requests.
 
 ## Equasis lookups needed
 
