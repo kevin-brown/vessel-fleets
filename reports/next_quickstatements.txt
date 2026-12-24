@@ -35,3 +35,26 @@ Q5635933|P2043|86.62U11573|S854|"https://vesselregister.dnv.com/vesselregister/d
 -STATEMENT|Q5635933$065670E5-D34B-4292-8DBB-F8CE82A8484C
 Q83652134|P1093|32391|S854|"https://vesselregister.dnv.com/vesselregister/details/36952"|S1476|en:"DNV Vessel Register: TULIPA SEAWAYS (IMO 9809100)"|S813|+2026-12-24T00:00:00Z/11
 Q83652134|P2043|209.6U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/36952"|S1476|en:"DNV Vessel Register: TULIPA SEAWAYS (IMO 9809100)"|S813|+2026-12-24T00:00:00Z/11
+Q52343374|P1093|11166|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/#/"|S1476|en:"Bureau Veritas register: CAESAREA TRADER (IMO 9117985, register number 40886T)"|S813|+2026-12-24T00:00:00Z/11
+Q52343374|P2043|126.4U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/#/"|S1476|en:"Bureau Veritas register: CAESAREA TRADER (IMO 9117985, register number 40886T)"|S813|+2026-12-24T00:00:00Z/11
+-STATEMENT|Q52343374$894CFA76-69B5-4C36-82EC-F92B3DB6C889
+Q83606353|P1093|14379|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/#/"|S1476|en:"Bureau Veritas register: KATTEGAT (IMO 9112765, register number 39N480)"|S813|+2026-12-24T00:00:00Z/11
+Q83606353|P2043|136.4U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/#/"|S1476|en:"Bureau Veritas register: KATTEGAT (IMO 9112765, register number 39N480)"|S813|+2026-12-24T00:00:00Z/11
+Q52354091|P1093|17343|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/#/"|S1476|en:"Bureau Veritas register: VOLCAN DE TAMASITE (IMO 9281322, register number 03721W)"|S813|+2026-12-24T00:00:00Z/11
+Q52354091|P617|"1625"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/#/"|S1476|en:"Bureau Veritas register: VOLCAN DE TAMASITE (IMO 9281322, register number 03721W)"|S813|+2026-12-24T00:00:00Z/11
+Q52354091|P2043|142.45U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/#/"|S1476|en:"Bureau Veritas register: VOLCAN DE TAMASITE (IMO 9281322, register number 03721W)"|S813|+2026-12-24T00:00:00Z/11
+-STATEMENT|Q52354091$52508832-0603-4AF7-8905-E34FCAD88318
+Q52343117|P532|Q126148|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/#/"|S1476|en:"Bureau Veritas register: TANGER EXPRESS (IMO 9112777, register number 39U624)"|S813|+2026-12-24T00:00:00Z/11
+Q52343117|P2317|"CNA4608"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/#/"|S1476|en:"Bureau Veritas register: TANGER EXPRESS (IMO 9112777, register number 39U624)"|S813|+2026-12-24T00:00:00Z/11
+Q52343117|P176|Q19827622|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/#/"|S1476|en:"Bureau Veritas register: TANGER EXPRESS (IMO 9112777, register number 39U624)"|S813|+2026-12-24T00:00:00Z/11
+Q52343117|P617|"192"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/#/"|S1476|en:"Bureau Veritas register: TANGER EXPRESS (IMO 9112777, register number 39U624)"|S813|+2026-12-24T00:00:00Z/11
+Q52343117|P1093|14379|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/#/"|S1476|en:"Bureau Veritas register: TANGER EXPRESS (IMO 9112777, register number 39U624)"|S813|+2026-12-24T00:00:00Z/11
+Q52343117|P2043|136.4U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/#/"|S1476|en:"Bureau Veritas register: TANGER EXPRESS (IMO 9112777, register number 39U624)"|S813|+2026-12-24T00:00:00Z/11
+-STATEMENT|Q52343117$510C7369-60E1-4FF9-B0BC-1D0B40F9F47E
+Q52375628|P532|Q30974|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/#/"|S1476|en:"Bureau Veritas register: COTE D'ALBATRE (IMO 9320128, register number 06809D)"|S813|+2026-12-24T00:00:00Z/11
+Q52375628|P2317|"FMHO"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/#/"|S1476|en:"Bureau Veritas register: COTE D'ALBATRE (IMO 9320128, register number 06809D)"|S813|+2026-12-24T00:00:00Z/11
+Q52375628|P176|Q16575033|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/#/"|S1476|en:"Bureau Veritas register: COTE D'ALBATRE (IMO 9320128, register number 06809D)"|S813|+2026-12-24T00:00:00Z/11
+Q52375628|P617|"1645"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/#/"|S1476|en:"Bureau Veritas register: COTE D'ALBATRE (IMO 9320128, register number 06809D)"|S813|+2026-12-24T00:00:00Z/11
+Q52375628|P1093|18951|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/#/"|S1476|en:"Bureau Veritas register: COTE D'ALBATRE (IMO 9320128, register number 06809D)"|S813|+2026-12-24T00:00:00Z/11
+Q52375628|P2043|142.63U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/#/"|S1476|en:"Bureau Veritas register: COTE D'ALBATRE (IMO 9320128, register number 06809D)"|S813|+2026-12-24T00:00:00Z/11
+-STATEMENT|Q52375628$16F03C60-37B6-4A3B-9DD7-18EF9AD5D9A0

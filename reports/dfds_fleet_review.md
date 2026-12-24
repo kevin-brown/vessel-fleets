@@ -55,19 +55,7 @@ Look up on [DNV Vessel Register](https://vesselregister.dnv.com/) with **Yard** 
 |---|---|---|---|
 | Côte des Dunes | 9232527 | – | yard no., builder, length |
 
-Ten other DNV ships are in the batch in `reports/next_quickstatements.txt`, not yet run. Transporter needed nothing from DNV.
-
-## Bureau Veritas (5)
-
-Look up on [BV fleet search](https://marine-offshore.bureauveritas.com/bv-fleet/#/).
-
-| Ship | IMO | Missing | Needs a source |
-|---|---|---|---|
-| Caesarea Trader | 9117985 | build date, yard no. | MMSI, builder, tonnage, length |
-| Côte d'Albâtre | 9320128 | – | port, yard no., builder, length |
-| Kattegat | 9112765 | – | length |
-| Marhaba Seaways | 9281322 | – | MMSI, yard no., tonnage, length |
-| Tanger Express | 9112777 | – | port, yard no., builder, length |
+Ten other DNV ships and the five Bureau Veritas ships are in the batch in `reports/next_quickstatements.txt`, not yet run. Transporter needed nothing from DNV.
 
 ## RINA (9)
 
@@ -93,7 +81,7 @@ Look up on [ABS Record](https://absrecord.eagle.org/#/absrecord/details).
 |---|---|---|---|
 | Hafnia Sea | 9357602 | – | MMSI, length |
 
-## IMO GISIS (8)
+## IMO GISIS (9)
 
 Not yet looked up on [GISIS](https://gisis.imo.org). Open the name, flag and owner dropdowns.
 
@@ -101,12 +89,13 @@ Not yet looked up on [GISIS](https://gisis.imo.org). Open the name, flag and own
 |---|---|---|---|
 | Hafnia Sea | 9357602 | owner | name |
 | King Seaways | 8502406 | owner | flag |
-| Marhaba Seaways | 9281322 | owner | – |
+| Marhaba Seaways | 9281322 | owner | MMSI |
 | Princess Seaways | 8502391 | owner | name, flag |
 | Transporter | 8820858 | owner | MMSI |
 | Patria Seaways | 8917390 | – | name |
 | Regina Seaways | 9458535 | – | owner, name, flag |
 | Ceuta Jet | 9174323 | – | MMSI |
+| Caesarea Trader | 9117985 | build date, yard no. | MMSI, builder |
 
 ## Looked up, still unsettled
 
