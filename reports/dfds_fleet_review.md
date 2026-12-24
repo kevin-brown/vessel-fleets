@@ -115,10 +115,10 @@ The column lists what Wikidata lacks and a class register usually holds. Fields 
 | RINA | Regina Seaways | 9458535 | — |
 | RINA | Sirena Seaways | 9212163 | Done ([batch 91240](https://qs-dev.toolforge.org/batch/91240/)) |
 | RINA | Victoria Seaways | 9350721 | — |
-| Bureau Veritas | Caesarea Trader | 9117985 | Former names (Commodore Goodwill); yard number |
+| Bureau Veritas | Caesarea Trader | 9117985 | Checked on 24 December; changes are in the pending batch |
 | Bureau Veritas | Côte d'Albâtre | 9320128 | — |
 | Bureau Veritas | Kattegat | 9112765 | Former names (Maren Mols) |
-| Bureau Veritas | Marhaba Seaways | 9281322 | Checked on 24 December: the register still shows the pre-sale name, flag and owner |
-| Bureau Veritas | Seven Sisters | 9320130 | Yard number, port of registry |
+| Bureau Veritas | Marhaba Seaways | 9281322 | Checked on 24 December: the register still shows the pre-sale name, flag and owner; changes are in the pending batch |
+| Bureau Veritas | Seven Sisters | 9320130 | Checked on 24 December; changes are in the pending batch |
 | Bureau Veritas | Tanger Express | 9112777 | — |
 | ABS | Hafnia Sea | 9357602 | Yard number |
