@@ -2,26 +2,17 @@
 
 ## Ships that would benefit from a class register pull
 
-70 ships, grouped by the register to search. Within each, the ships missing the most come first. "Everything" means all of: call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date.
+61 ships, grouped by the register to search. Within each, the ships missing the most come first. "Everything" means all of: call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date.
 
 | Register | Ships |
 |---|--:|
-| Korean Register | 66 |
+| Korean Register | 57 |
 | Lloyd's Register | 4 |
 
 ### Korean Register
 
 | Ship | IMO | Missing |
 |---|---|---|
-| HMM Harmony | 9981142 | Everything |
-| HMM Jade | 9998523 | Everything |
-| HMM Juniper | 9998482 | Everything |
-| HMM Master | 9981166 | Everything |
-| HMM Mir | 9869198 | Everything |
-| HMM Miracle | 9981154 | Everything |
-| HMM Opal | 9955272 | Everything |
-| HMM Pearl | 9944508 | Everything |
-| HMM Peridot | 9955258 | Everything |
 | HMM Promise | 9742168 | Everything |
 | HMM Ruby | 9955246 | Everything |
 | HMM Sage | 9998509 | Everything |
@@ -355,6 +346,13 @@ Run as [batch 91273](https://qs-dev.toolforge.org/batch/91273/): 260 lines on 26
 - **Korean Register:** moulded depth is taken from the rule dimensions (27.90 m), and its exact build dates replace the GISIS months for Aquamarine and Blessing. Blessing, Daon, Gaon and Garam also get their Korean names as labels.
 - **Not added:** existing draft and length values that differ slightly from the register, owners and managers.
 
+## Korean Register batch, pending
+
+`next_quickstatements.txt`: 117 lines on nine ships: HMM Harmony, Jade, Juniper, Master, Mir, Miracle, Opal, Pearl and Peridot. Not yet run.
+
+- **HMM Master:** the register shows net tonnage 0, so none is added.
+- **TEU** is from HMM's list, which gives Jade 8,688 and Juniper 8,548 against 8,540 for other ships of the class.
+
 ## Class register batch
 
 Run as [batch 91244](https://qs-dev.toolforge.org/batch/91244/): 61 lines on seven ships, from the screenshots of ABS, ClassNK, DNV and RINA records. All verified on Wikidata.
@@ -421,30 +419,30 @@ The last column is what Wikidata still lacks and a classification society's regi
 | HMM HAMBURG | 9863338 | 23,964 | South Korea | 2019 | Q104380656 | owner, flag | Korean Register | beam |
 | HMM HANBADA | 9869203 | 16,010 | South Korea | 2021 | Q111413194 | operator, owner, flag | Korean Register | call sign, gross tonnage, deadweight, beam, yard number |
 | HMM HANUL | 9869239 | 16,010 | South Korea | 2021 | Q113382998 | operator, owner, flag | Korean Register | call sign, gross tonnage, deadweight, length, beam, builder, yard number |
-| HMM HARMONY | 9981142 | 1,875 | Panama | 2024 | new | create | Korean Register | Everything |
+| HMM HARMONY | 9981142 | 1,875 | Panama | 2024 | new | create | Korean Register | in next batch |
 | HMM HARVEST | 9712371 | 1,808 | South Korea | 2015 | Q104035131 | operator, owner, flag, name | Korean Register | beam, builder, yard number |
 | HMM HELSINKI | 9863340 | 23,964 | South Korea | 2020 | Q104380657 | owner, flag | Korean Register | beam, yard number |
 | HMM HERITAGE | 9712369 | 1,800 | South Korea | 2015 | Q104035130 | operator, owner, flag, name | Korean Register | beam, builder, yard number |
 | HMM HOPE | 9637234 | 13,154 | South Korea | 2014 | Q83632343 | operator, owner, flag, name | Korean Register | deadweight, beam, yard number |
 | HMM IVY | 1015961 | 8,524 | Panama | 2025 | new | create | Korean Register and DNV | — |
-| HMM JADE | 9998523 | 8,688 | Panama | 2025 | new | create | Korean Register | Everything |
+| HMM JADE | 9998523 | 8,688 | Panama | 2025 | new | create | Korean Register | in next batch |
 | HMM JAKARTA | 9323522 | 6,987 | South Korea | 2007 | Q83603769 | operator, owner, name | Korean Register | deadweight, beam, yard number |
-| HMM JUNIPER | 9998482 | 8,548 | Panama | 2025 | new | create | Korean Register | Everything |
+| HMM JUNIPER | 9998482 | 8,548 | Panama | 2025 | new | create | Korean Register | in next batch |
 | HMM LE HAVRE | 9868314 | 23,964 | South Korea | 2020 | Q110994745 | owner, flag | Korean Register | beam |
 | HMM LEAF | 1015959 | 8,524 | Panama | 2025 | new | create | Korean Register and DNV | — |
 | HMM MANILA | 9308663 | 2,378 | South Korea | 2005 | Q105321649 | operator, owner, flag, name | Korean Register | beam, builder, yard number |
-| HMM MASTER | 9981166 | 1,875 | Panama | 2024 | new | create | Korean Register | Everything |
-| HMM MIR | 9869198 | 16,010 | South Korea | 2021 | new | create | Korean Register | Everything |
-| HMM MIRACLE | 9981154 | 1,875 | Panama | 2024 | new | create | Korean Register | Everything |
+| HMM MASTER | 9981166 | 1,875 | Panama | 2024 | new | create | Korean Register | in next batch |
+| HMM MIR | 9869198 | 16,010 | South Korea | 2021 | new | create | Korean Register | in next batch |
+| HMM MIRACLE | 9981154 | 1,875 | Panama | 2024 | new | create | Korean Register | in next batch |
 | HMM MONGLA | 9658446 | 2,194 | South Korea | 2013 | Q84263896 | operator, owner, flag, name | Korean Register | beam |
 | HMM NURI | 9869162 | 16,010 | South Korea | 2021 | Q107073476 | operator, owner, flag | Korean Register | deadweight, beam, builder, yard number |
 | HMM OAKLAND | 9385013 | 6,266 | South Korea | 2009 | Q85976754 | operator, owner, flag, name | Korean Register | beam |
 | HMM OCEAN | 9976587 | 7,718 | Liberia | 2025 | new | create | DNV | — |
-| HMM OPAL | 9955272 | 13,253 | Liberia | 2023 | new | create | Korean Register | Everything |
+| HMM OPAL | 9955272 | 13,253 | Liberia | 2023 | new | create | Korean Register | in next batch |
 | HMM OSLO | 9868326 | 23,820 | South Korea | 2019 | Q101934970 | owner, flag | Korean Register | deadweight, beam |
 | HMM PARAMOUNT | 9625542 | 5,023 | Liberia | 2013 | Q117027908 | operator, name | Korean Register | call sign, beam, builder, yard number |
-| HMM PEARL | 9944508 | 13,792 | Liberia | 2023 | new | create | Korean Register | Everything |
-| HMM PERIDOT | 9955258 | 13,253 | Liberia | 2024 | new | create | Korean Register | Everything |
+| HMM PEARL | 9944508 | 13,792 | Liberia | 2023 | new | create | Korean Register | in next batch |
+| HMM PERIDOT | 9955258 | 13,253 | Liberia | 2024 | new | create | Korean Register | in next batch |
 | HMM PLATINUM | 9637155 | 5,023 | Liberia | 2013 | Q117028162 | operator, name | Korean Register | call sign, beam, builder, yard number |
 | HMM PREMIUM | 9625530 | 5,023 | Liberia | 2013 | Q117027907 | operator, name | Korean Register and Lloyd's Register | call sign, beam, builder, yard number |
 | HMM PRESTIGE | 9625528 | 5,023 | Liberia | 2013 | Q117027906 | operator, name | Korean Register and Lloyd's Register | call sign, beam, builder, yard number |
