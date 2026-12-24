@@ -50,7 +50,7 @@ Added to your Default environment during this review: `www.dfds.com`, `assets.ct
 
 ## Register lookups still to do
 
-44 of 66 ships, grouped by class register. The society comes from the [IACS ships-in-class file](https://iacs.org.uk/membership/vessels-in-class/) dated 17 December 2026. Within each register, ships missing a former name come first. The last column is what Wikidata lacks; I have not checked what each register shows. Registers are unlikely to give flag dates or earlier flags.
+36 of 66 ships, grouped by class register. The society comes from the [IACS ships-in-class file](https://iacs.org.uk/membership/vessels-in-class/) dated 17 December 2026. Within each register, ships missing a former name come first. The last column is what Wikidata lacks; I have not checked what each register shows. Registers are unlikely to give flag dates or earlier flags.
 
 ### Lloyd's Register (36)
 
@@ -93,20 +93,7 @@ Added to your Default environment during this review: `www.dfds.com`, `assets.ct
 | Sumela Seaways | 9356749 | Gross tonnage |
 | Troy Seaways | 9816842 | Builder, yard number, gross tonnage, length, port of registry |
 
-### DNV (8)
-
-| Ship | IMO | Missing from Wikidata |
-|---|---|---|
-| Côte des Dunes | 9232527 | Former names (Rodin) |
-| Côte des Flandres | 9305843 | Former names (Berlioz) |
-| Paqize | 9457206 | Former names (Mercia); yard number |
-| Tarifa Jet | 9150999 | Former names (Sicilia Jet, Pescara Jet) |
-| Ceuta Jet | 9174323 | Yard number |
-| Côte d'Opale | 9858321 | Port of registry |
-| Transporter | 8820858 | Yard number, port of registry |
-| Tulipa Seaways | 9809100 | Yard number |
-
 ### No lookup needed
 
-- **Already looked up (9):** Belgia Seaways, Ciudad de Valencia, Hafnia Sea, Kattegat, Eos, Sirena Seaways, Caesarea Trader, Marhaba Seaways, Seven Sisters. Changes for all but Eos and Sirena Seaways are in the pending batch.
+- **Already looked up (17):** Ceuta Jet, Côte d'Opale, Côte des Dunes, Côte des Flandres, Paqize, Tarifa Jet, Transporter, Tulipa Seaways, Belgia Seaways, Ciudad de Valencia, Hafnia Sea, Kattegat, Eos, Sirena Seaways, Caesarea Trader, Marhaba Seaways, Seven Sisters. Changes for all but Eos and Sirena Seaways are in the pending batch.
 - **Nothing missing (13):** Botnia Seaways, Luna Seaways, Fadiq, Levante Jet, Lysbris Seaways, Lysvik Seaways, Athena Seaways, King Seaways, Princess Seaways, Regina Seaways, Victoria Seaways, Côte d'Albâtre, Tanger Express.
