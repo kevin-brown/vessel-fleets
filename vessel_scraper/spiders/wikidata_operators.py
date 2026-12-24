@@ -194,6 +194,24 @@ class WikidataColorLineSpider(WikidataOperatorSpider):
     default_fleet_slug = "color_line"
 
 
+class WikidataWasalineSpider(WikidataOperatorSpider):
+    name = "wikidata_wasaline"
+    default_operator = "Wasaline"
+    # Q65240814 is NLC Ferry, which trades as Wasaline. Aurora Botnia is filed
+    # under Q3463109, the item for the former Wasa Line.
+    default_entity_qids = ("Q65240814", "Q3463109")
+    require_imo = True  # ferries are typed inconsistently; use the IMO number
+    default_fleet_slug = "wasaline"
+
+
+class WikidataAfricaMoroccoLinkSpider(WikidataOperatorSpider):
+    name = "wikidata_africa_morocco_link"
+    default_operator = "Africa Morocco Link"
+    default_entity_qids = ("Q43445487",)
+    require_imo = True  # ferries are typed inconsistently; use the IMO number
+    default_fleet_slug = "africa_morocco_link"
+
+
 class WikidataCMACGMSpider(WikidataOperatorSpider):
     name = "wikidata_cma_cgm"
     default_operator = "CMA CGM"
