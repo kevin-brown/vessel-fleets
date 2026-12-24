@@ -22,6 +22,22 @@ These registers generally do not date flag changes, so they are unlikely to fill
 | Stena Transit | 9469388 | official name |
 | Stena Transporter | 9469376 | official name |
 
+## Worth pulling from IMO GISIS
+
+GISIS gives name and flag history by month, call sign, MMSI, build date and tonnage, so these ships would gain from a pull. It does not give a port of registry, builder or yard number. The links need a GISIS login.
+
+| Ship | IMO | What it could supply |
+|---|---|---|
+| [Mega Serena (former)](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7907659) | 7907659 | start of the Italian flag, start of the earlier Swedish flag, current MMSI |
+| [Stena Shipper (former)](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9503639) | 9503639 | Wikidata still shows an Italian flag; EU MRV gives Odense |
+| [Stena Europe (former)](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7901760) | 7901760 | Wikidata shows a UK flag; EU MRV gives Limassol |
+| [Stena Transporter](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9469376) | 9469376 | start of the Dutch flag, official name |
+| [Stena Danica](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7907245) | 7907245 | start of the Swedish flag |
+| [Stena Jutlandica](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9125944) | 9125944 | start of the Swedish flag |
+| [Mecklenburg-Vorpommern](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9131797) | 9131797 | start of the earlier German flag |
+| [Stena Hollandica](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9419163) | 9419163 | official name |
+| [Stena Transit](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9469388) | 9469388 | official name |
+
 ## Other ships
 
 | Ship | IMO | Class | Status |
