@@ -96,6 +96,53 @@ Checked 24 December 2026. Trackers give leads, not references, so none of this i
 | Inferro | 9825415 | Owner Continent Maritime, HMM commercial manager only | [MagicPort](https://magicport.ai/vessels/container/inferro-mmsi-538008946) |
 | HMM Algeciras | 9863297 | Reflag date not found. Possibly October 2023, when HMM became registered owner | [VesselFinder](https://www.vesselfinder.com/vessels/details/9863297), Equasis company page |
 
+## EU emissions data, 2018 to 2025
+
+Port of registry by reporting year, for ships on the Equasis list that have one. It shows where a ship was registered in a year, not when that changed, so the batch is unchanged. Blank years are not evidence.
+
+| Ship | IMO | Port of registry and years |
+|---|---|---|
+| HMM ALGECIRAS | 9863297 | Panama 2020, 2021, 2022 |
+| HMM BANGKOK | 9323510 | Jeju 2019, 2024 |
+| HMM CEBU | 9312418 | Monrovia 2020, 2021, 2023, 2024 |
+| HMM COPENHAGEN | 9863302 | Panama 2020, 2021, 2022 |
+| HMM DUBLIN | 9863314 | Panama 2020, 2021, 2022 |
+| HMM GDANSK | 9863326 | Panama 2020, 2021, 2022 |
+| HMM HAMBURG | 9863338 | Panama 2020, 2021, 2022 |
+| HMM HELSINKI | 9863340 | Panama 2020, 2021, 2022 |
+| HMM LE HAVRE | 9868314 | Panama 2020, 2021, 2022 |
+| HMM NURI | 9869162 | Jeju 2025 |
+| HMM OAKLAND | 9385013 | Jeju 2024 |
+| HMM OSLO | 9868326 | Panama 2020, 2021, 2022 |
+| HMM RAON | 9869215 | Jeju 2025 |
+| HMM ROTTERDAM | 9868338 | Panama 2020, 2021, 2022 |
+| HMM SOUTHAMPTON | 9868340 | Panama 2020, 2021, 2022 |
+| HMM ST PETERSBURG | 9868364 | Panama 2020, 2021, 2022 |
+| HMM STOCKHOLM | 9868352 | Panama 2020, 2021, 2022 |
+| HMM TACOMA | 9385001 | Majuro 2020, 2021 |
+| HMM JAKARTA | 9323522 | Jeju 2024 |
+| HMM PARAMOUNT | 9625542 | Monrovia 2024 |
+| HMM PLATINUM | 9637155 | Monrovia 2024, 2025 |
+| HMM PREMIUM | 9625530 | Monrovia 2024 |
+| HMM PRESTIGE | 9625528 | Monrovia 2021, 2024 |
+| HMM PRIVILEGE | 9625554 | Monrovia 2024, 2025 |
+| HMM DIAMOND | 9944481 | Monrovia 2024, 2025 |
+| HMM GARAM | 9869186 | Jeju 2025 |
+| HMM OCEAN | 9976587 | Monrovia 2025 |
+| HMM PROMISE | 9742168 | Jeju 2024 |
+| HMM SKY | 9976599 | Monrovia 2025 |
+| MAERSK ENPING | 9475686 | Piraeus 2018, 2019, 2020 |
+| MAERSK EXETER | 9475698 | Piraeus 2018, 2019, 2020, 2024, 2025 |
+
+## Other sources to try
+
+| Source | What it could add | Status |
+|---|---|---|
+| Paris MOU and Tokyo MOU inspection records | Flag and name on each inspection date | Reachable, searches not tried |
+| SEC annual reports (Danaos, Seaspan, Navios) | Charterers and charter expiry dates | Needs network access |
+| Seaspan and Danaos fleet pages and filings | Charterers for the Seaspan and Together class ships | Needs network access |
+| VesselFinder, MagicPort | Current names and owners, as leads only | Needs network access |
+
 ## Equasis lookups requested
 
 | Ship | IMO | Screenshot |
