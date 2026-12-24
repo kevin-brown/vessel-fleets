@@ -27,7 +27,7 @@ Highest priority first. A screenshot of each ship's name, flag and company histo
 ## Before you run `next_quickstatements.txt`
 
 - **It replaces the earlier 163-line batch.** Do not run that one.
-- **Hyundai Earth class:** the batch adds their flag and name histories from Equasis (month precision). It does not add HMM as operator: Equasis shows Zodiac Maritime as manager and no charterer, and HMM does not list them.
+- **Hyundai Earth class:** the batch adds their flag and name histories from Equasis (month precision), adds the container ship class, and replaces the year-only service entry with the exact date. Call sign, MMSI and tonnages already match. It does not add HMM as operator: Equasis shows Zodiac Maritime as manager and no charterer, and HMM does not list them.
 - **Ocean Network Express** is ended as operator of the six Seaspan ships, so they leave its list too. The only evidence is that HMM lists them.
 - **Old flags, operators and official names** are ended with an unknown date, sourced to HMM's page. No statement gets a start date.
 - **Algeciras class flags** change from Panama to South Korea on HMM's page alone; their D7 call signs are Korean.
