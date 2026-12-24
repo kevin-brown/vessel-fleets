@@ -1,6 +1,6 @@
 # MSC container fleet: findings
 
-Updated 24 December 2026. Batches [91056](https://qs-dev.toolforge.org/batch/91056/) and [91080](https://qs-dev.toolforge.org/batch/91080/) have run. A new `next_quickstatements.txt` for 22 ships is waiting to be run.
+Updated 24 December 2026. Batches [91056](https://qs-dev.toolforge.org/batch/91056/) and [91080](https://qs-dev.toolforge.org/batch/91080/) have run. A new `next_quickstatements.txt` for 46 ships is waiting to be run.
 
 ## How complete the list is
 
@@ -31,23 +31,11 @@ MSC Elsa 3 sank on 25 May 2025 ([gCaptain](https://gcaptain.com/containership-ms
 
 ## Class register pulls
 
-**37 ships** to pull, grouped by class society. The class comes from [IACS Vessels in Class](https://iacs.org.uk/membership/vessels-in-class), snapshot of 17 December 2026. 29 of the ships are new leads: they have MSC names in that file but are not in our pull. Cruise ships are left out, but a lead may still be a car carrier or another non-cargo ship, or carry an out-of-date name. 28 of the 29 already have a Wikidata item without MSC as current operator.
+**26 ships** to pull, grouped by class society. The class comes from [IACS Vessels in Class](https://iacs.org.uk/membership/vessels-in-class), snapshot of 17 December 2026. Some are new leads: they have MSC names in that file but are not in our pull. Cruise ships are left out, but a lead may still be a car carrier or another non-cargo ship, or carry an out-of-date name.
 
 For each ship, send whatever the register shows: current and former names, flag and port of registry, owner and manager, class status, and any dates. Search by IMO number. Within each register, ships are in priority order. "Name in IACS file" is shown only where it differs; some of those are older names.
 
-### DNV (7)
-
-| IMO | Ship | To settle | Name in IACS file | Class status |
-|---|---|---|---|---|
-| 9289116 | MSC Rita | Fate: scrapped or lost? |  |  |
-| 8512906 | MSC ADELE | Not in our pull: an MSC ship? |  |  |
-| 8521402 | MSC ANNAMARIA | Not in our pull: an MSC ship? |  |  |
-| 8512891 | MSC AUGUSTA | Not in our pull: an MSC ship? |  |  |
-| 9004231 | MSC ESHA F | Not in our pull: an MSC ship? |  |  |
-| 8413875 | MSC GABRIELLA | Not in our pull: an MSC ship? |  |  |
-| 9062960 | MSC KERRY | Not in our pull: an MSC ship? |  |  |
-
-### RINA (14)
+### RINA (11)
 
 | IMO | Ship | To settle | Name in IACS file | Class status |
 |---|---|---|---|---|
@@ -59,10 +47,7 @@ For each ship, send whatever the register shows: current and former names, flag 
 | 9247742 | MSC BOSPHORUS | Not in our pull: an MSC ship? |  |  |
 | 9306067 | MSC CALISTA II | Not in our pull: an MSC ship? |  |  |
 | 9247754 | MSC Dardanelles | Not in our pull: an MSC ship? |  |  |
-| 9129885 | MSC RAFAELA | Not in our pull: an MSC ship? |  |  |
 | 9285471 | MSC TIANJIN | Not in our pull: an MSC ship? |  |  |
-| 9129873 | MSC ALEXA | Not in our pull: an MSC ship? |  | Class withdrawn 2024-10-31 |
-| 8608200 | MSC LEVINA | Not in our pull: an MSC ship? |  | Class withdrawn 2023-10-20 |
 | 9320441 | MSC Carouge | Had an MSC name: still MSC? | JOLLY VERDE |  |
 | 9320427 | MSC Geneva | Had an MSC name: still MSC? | JOLLY BIANCO |  |
 
@@ -87,13 +72,12 @@ For each ship, send whatever the register shows: current and former names, flag 
 | 9328493 | MSC ELBA III | Not in our pull: an MSC ship? |  |  |
 | 9256418 | MSC PROSPERITY II | Not in our pull: an MSC ship? |  |  |
 
-### Bureau Veritas (3)
+### Bureau Veritas (2)
 
 | IMO | Ship | To settle | Name in IACS file | Class status |
 |---|---|---|---|---|
 | 9286243 | MSC Texas | Still MSC under another name? | CONTI MAKALU |  |
 | 9256470 | MSC QINGDAO | Not in our pull: an MSC ship? |  |  |
-| 8201636 | MSC MALIN | Not in our pull: an MSC ship? |  | Class withdrawn 2025-07-12 |
 
 ### American Bureau of Shipping (1)
 
@@ -107,28 +91,45 @@ For each ship, send whatever the register shows: current and former names, flag 
 |---|---|---|---|---|
 | 9286449 | MSC HOGGAR | Still under an MSC name? |  |  |
 
-### Not in the IACS list (16)
+### Not in the IACS list (1)
 
-No member society lists these, so there is no register to pull. Most are older ships that VesselFinder shows as not in service.
+No member society lists these, and the scrapping lists do not name them.
 
 | IMO | Ship |
 |---|---|
-| 9003483 | MSC Amy |
-| 9003304 | MSC Anafi |
-| 9030723 | MSC Antwerp |
-| 9007506 | MSC Brooke |
-| 9073995 | MSC Catania |
-| 9122411 | MSC China |
-| 9005546 | MSC Dalton |
-| 9236547 | MSC Florida |
-| 9128207 | MSC Fuji |
 | 9000601 | MSC Napoli |
-| 9008548 | MSC Palermo |
-| 9231781 | MSC Panama |
-| 9057135 | MSC Prospect |
-| 9275634 | MSC Romanos |
-| 9074004 | MSC Socotra |
-| 9103697 | MSC Venezuela |
+
+### Settled by the NGO Shipbreaking Platform lists, no pull needed
+
+| IMO | Name when scrapped | Arrived at the breakers |
+|---|---|---|
+| 9003483 | MSC Amy | 2012 |
+| 9007506 | MSC Brooke | 2012 |
+| 9008548 | Palermo | 2012 |
+| 9057135 | MSC Prospect | 2012 |
+| 9030723 | MSC Antwerp | 2013 |
+| 9073995 | MSC Catania | 2013 |
+| 9103697 | MSC Venezuela | 2013 |
+| 9122411 | MSE | 2013-03 |
+| 9003304 | MSC Anafi | 2014 |
+| 9005546 | Leuc | 2014 |
+| 9074004 | MSC Socotra | 2014 |
+| 9128207 | Fuji | 2014 |
+| 9231781 | MSC Panama | 2016-11 |
+| 9275634 | Roman | 2017-02 |
+| 9236547 | Florida 1 | 2017-10 |
+| 9062960 | MSC KERRY | 2023-06 |
+| 8608200 | MSC LEVINA | 2023-10 |
+| 8521402 | MSC ANNAMARIA | 2024-08 |
+| 8413875 | MSC GABRIELLA | 2024-09 |
+| 8512906 | MSC ADELE | 2024-10 |
+| 9129873 | MSC ALEXA | 2024-10 |
+| 8201636 | MSC MALIN | 2024-11 |
+| 9129885 | MSC RAFAELA | 2024-11 |
+| 8512891 | MSC AUGUSTA | 2024-12 |
+| 9004231 | MSC ESHA F | 2025-01 |
+
+MSC Gabriella (8413875) has no Wikidata item, so nothing is added for it. MSC Rita (9289116) is not in the DNV register or these lists; its fate is unknown and Wikidata is unchanged.
 
 ### Settled by the IACS file, no pull needed
 

@@ -290,3 +290,107 @@ Q83632006|P1093|96262|S854|"https://vesselregister.dnv.com/vesselregister/detail
 Q83632006|P2043|299.95U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G116684"|S1476|en:"DNV Vessel Register: MSC ATHOS (IMO 9618317)"|S813|+2026-12-24T00:00:00Z/11
 -STATEMENT|Q83632006$FDC78BF9-C485-49A7-A74F-6FD4630161BC
 Q83632006|P2262|15U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G116684"|S1476|en:"DNV Vessel Register: MSC ATHOS (IMO 9618317)"|S813|+2026-12-24T00:00:00Z/11
+Q117049810|P576|+2012-00-00T00:00:00Z/9|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2012"|S813|+2026-12-24T00:00:00Z/11
+Q117049810|P1448|en:"MSC Amy"|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2012"|S813|+2026-12-24T00:00:00Z/11
+Q117049810|P137|Q869570|P582|+2012-00-00T00:00:00Z/9|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2012"|S813|+2026-12-24T00:00:00Z/11
+Q117049811|P576|+2012-00-00T00:00:00Z/9|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2012"|S813|+2026-12-24T00:00:00Z/11
+Q117049811|P1448|en:"MSC Brooke"|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2012"|S813|+2026-12-24T00:00:00Z/11
+Q117049811|P137|Q869570|P582|+2012-00-00T00:00:00Z/9|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2012"|S813|+2026-12-24T00:00:00Z/11
+Q83489992|P576|+2012-00-00T00:00:00Z/9|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2012"|S813|+2026-12-24T00:00:00Z/11
+Q83489992|Len|"Palermo"
+Q83489992|Aen|"MSC Palermo"
+Q83489992|Lga|"Palermo"
+Q83489992|Aga|"MSC Palermo"
+Q83489992|Lnb|"«Palermo»"
+Q83489992|Anb|"MSC Palermo"
+Q83489992|P1448|en:"Palermo"|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2012"|S813|+2026-12-24T00:00:00Z/11
+Q83489992|P1448|mul:"MSC Palermo"|P582|somevalue|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2012"|S813|+2026-12-24T00:00:00Z/11
+Q117049813|P576|+2012-00-00T00:00:00Z/9|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2012"|S813|+2026-12-24T00:00:00Z/11
+Q117049813|P1448|en:"MSC Prospect"|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2012"|S813|+2026-12-24T00:00:00Z/11
+Q83632070|P576|+2013-00-00T00:00:00Z/9|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2013"|S813|+2026-12-24T00:00:00Z/11
+Q11236273|P576|+2013-00-00T00:00:00Z/9|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2013"|S813|+2026-12-24T00:00:00Z/11
+Q52342654|P576|+2013-00-00T00:00:00Z/9|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2013"|S813|+2026-12-24T00:00:00Z/11
+Q83632171|P576|+2013-03-00T00:00:00Z/10|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2013"|S813|+2026-12-24T00:00:00Z/11
+Q83632171|Len|"MSE"
+Q83632171|Aen|"MSC China"
+Q83632171|Lga|"MSE"
+Q83632171|Aga|"MSC China"
+Q83632171|P1448|en:"MSE"|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2013"|S813|+2026-12-24T00:00:00Z/11
+Q83632171|P1448|mul:"MSC China"|P582|somevalue|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2013"|S813|+2026-12-24T00:00:00Z/11
+Q117049808|P576|+2014-00-00T00:00:00Z/9|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2014"|S813|+2026-12-24T00:00:00Z/11
+Q117049808|P1448|en:"MSC Anafi"|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2014"|S813|+2026-12-24T00:00:00Z/11
+Q106319383|P576|+2014-00-00T00:00:00Z/9|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2014"|S813|+2026-12-24T00:00:00Z/11
+Q106319383|Len|"Leuc"
+Q106319383|Aen|"MSC Dalton"
+Q106319383|P1448|en:"Leuc"|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2014"|S813|+2026-12-24T00:00:00Z/11
+Q106319383|P1448|mul:"MSC Dalton"|P582|somevalue|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2014"|S813|+2026-12-24T00:00:00Z/11
+Q117049817|P576|+2014-00-00T00:00:00Z/9|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2014"|S813|+2026-12-24T00:00:00Z/11
+Q117049817|P1448|en:"MSC Socotra"|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2014"|S813|+2026-12-24T00:00:00Z/11
+Q52343958|P576|+2014-00-00T00:00:00Z/9|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2014"|S813|+2026-12-24T00:00:00Z/11
+Q52343958|Lde|"Fuji"
+Q52343958|Ade|"MSC Fuji"
+Q52343958|Len|"Fuji"
+Q52343958|Aen|"MSC Fuji"
+Q52343958|Lga|"Fuji"
+Q52343958|Aga|"MSC Fuji"
+Q52343958|Lnb|"«Fuji»"
+Q52343958|Anb|"MSC Fuji"
+Q52343958|P1448|en:"Fuji"|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2014"|S813|+2026-12-24T00:00:00Z/11
+Q83638074|P576|+2016-11-00T00:00:00Z/10|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2016"|S813|+2026-12-24T00:00:00Z/11
+Q83638074|P1448|en:"MSC Panama"|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2016"|S813|+2026-12-24T00:00:00Z/11
+Q42314374|P576|+2017-10-00T00:00:00Z/10|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2017"|S813|+2026-12-24T00:00:00Z/11
+Q42314374|Len|"Florida 1"
+Q42314374|Aen|"MSC Florida"
+Q42314374|Lde|"Florida 1"
+Q42314374|Ade|"MSC Florida"
+Q42314374|Lga|"Florida 1"
+Q42314374|Aga|"MSC Florida"
+Q42314374|Lnb|"«Florida 1»"
+Q42314374|Anb|"MSC Florida"
+Q42314374|P1448|en:"Florida 1"|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2017"|S813|+2026-12-24T00:00:00Z/11
+Q42314374|P1448|mul:"MSC Florida"|P582|somevalue|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2017"|S813|+2026-12-24T00:00:00Z/11
+Q83589908|P576|+2017-02-00T00:00:00Z/10|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2017"|S813|+2026-12-24T00:00:00Z/11
+Q83589908|Len|"Roman"
+Q83589908|Aen|"MSC Romanos"
+Q83589908|Lde|"Roman"
+Q83589908|Ade|"MSC Romanos"
+Q83589908|Lga|"Roman"
+Q83589908|Aga|"MSC Romanos"
+Q83589908|P1448|en:"Roman"|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2017"|S813|+2026-12-24T00:00:00Z/11
+Q83589908|P1448|mul:"MSC Romanos"|P582|somevalue|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2017"|S813|+2026-12-24T00:00:00Z/11
+Q83637331|P576|+2023-10-00T00:00:00Z/10|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2023"|S813|+2026-12-24T00:00:00Z/11
+Q83637331|Lmul|"MSC Levina"
+Q83637331|Amul|"IMO 8608200"
+Q83637331|Len|"MSC Levina"
+Q83637331|P1448|en:"MSC Levina"|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2023"|S813|+2026-12-24T00:00:00Z/11
+Q83637331|P137|Q869570|P582|+2023-10-00T00:00:00Z/10|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2023"|S813|+2026-12-24T00:00:00Z/11
+Q117049814|P576|+2023-06-01T00:00:00Z/10|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2023"|S813|+2026-12-24T00:00:00Z/11
+Q117049814|P1448|en:"MSC Kerry"|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2023"|S813|+2026-12-24T00:00:00Z/11
+Q117049814|P137|Q57315584|P582|+2023-06-00T00:00:00Z/10|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2023"|S813|+2026-12-24T00:00:00Z/11
+Q52326497|P576|+2024-11-01T00:00:00Z/10|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2024"|S813|+2026-12-24T00:00:00Z/11
+Q52326497|P137|Q869570|P582|+2024-11-00T00:00:00Z/10|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2024"|S813|+2026-12-24T00:00:00Z/11
+Q131628628|P576|+2024-12-00T00:00:00Z/10|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2024"|S813|+2026-12-24T00:00:00Z/11
+Q131628628|Len|"MSC Augusta"
+Q131628628|Aen|"IMO 8512891"
+Q131628628|P137|Q869570|P582|+2024-12-00T00:00:00Z/10|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2024"|S813|+2026-12-24T00:00:00Z/11
+Q85943193|P576|+2024-10-00T00:00:00Z/10|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2024"|S813|+2026-12-24T00:00:00Z/11
+Q85943193|Lde|"MSC Adele"
+Q85943193|Ade|"IMO 8512906"
+Q85943193|Len|"MSC Adele"
+Q85943193|Aen|"IMO 8512906"
+Q85943193|P1448|en:"MSC Adele"|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2024"|S813|+2026-12-24T00:00:00Z/11
+Q85943193|P137|Q869570|P582|+2024-10-00T00:00:00Z/10|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2024"|S813|+2026-12-24T00:00:00Z/11
+Q83640524|P576|+2024-08-01T00:00:00Z/10|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2024"|S813|+2026-12-24T00:00:00Z/11
+Q83640524|P1448|en:"MSC Annamaria"|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2024"|S813|+2026-12-24T00:00:00Z/11
+Q83640524|P137|Q869570|P582|+2024-08-00T00:00:00Z/10|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2024"|S813|+2026-12-24T00:00:00Z/11
+Q52344037|P576|+2024-10-01T00:00:00Z/10|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2024"|S813|+2026-12-24T00:00:00Z/11
+Q52344037|P137|Q869570|P582|+2024-10-00T00:00:00Z/10|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2024"|S813|+2026-12-24T00:00:00Z/11
+Q83637391|P576|+2024-11-01T00:00:00Z/10|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2024"|S813|+2026-12-24T00:00:00Z/11
+Q83637391|P137|Q869570|P582|+2024-11-00T00:00:00Z/10|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2024"|S813|+2026-12-24T00:00:00Z/11
+Q83632212|P576|+2025-01-00T00:00:00Z/10|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2025"|S813|+2026-12-24T00:00:00Z/11
+Q83632212|Len|"MSC Esha F"
+Q83632212|Aen|"IMO 9004231"
+Q83632212|Lmul|"MSC Esha F"
+Q83632212|Amul|"IMO 9004231"
+Q83632212|P1448|en:"MSC Esha F"|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2025"|S813|+2026-12-24T00:00:00Z/11
+Q83632212|P137|Q869570|P582|+2025-01-00T00:00:00Z/10|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2025"|S813|+2026-12-24T00:00:00Z/11
