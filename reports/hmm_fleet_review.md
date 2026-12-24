@@ -2,21 +2,17 @@
 
 ## Ships that would benefit from a class register pull
 
-36 ships, grouped by the register to search. Within each, the ships missing the most come first. "Everything" means all of: call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date.
+32 ships, grouped by the register to search. Within each, the ships missing the most come first. "Everything" means all of: call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date.
 
 | Register | Ships |
 |---|--:|
-| Korean Register | 32 |
+| Korean Register | 28 |
 | Lloyd's Register | 4 |
 
 ### Korean Register
 
 | Ship | IMO | Missing |
 |---|---|---|
-| HMM Southampton | 9868340 | deadweight, beam, yard number |
-| HMM St Petersburg | 9868364 | beam, builder, yard number |
-| HMM Stockholm | 9868352 | beam, builder, yard number |
-| HMM Victory | 9637258 | call sign, beam, yard number |
 | Hyundai Courage | 9347542 | beam, builder, yard number |
 | Hyundai Faith | 9347554 | deadweight, beam, yard number |
 | Hyundai Force | 9347566 | deadweight, beam, yard number |
@@ -323,12 +319,13 @@ Run as [batch 91273](https://qs-dev.toolforge.org/batch/91273/): 260 lines on 26
 
 ## Korean Register batch, pending
 
-`next_quickstatements.txt`: 468 lines on 34 ships: HMM Harmony, Jade, Juniper, Master, Mir, Miracle, Opal, Pearl, Peridot, Promise, Ruby, Sage, Sapphire, Topaz, Turquoise, Vancouver, Hyundai Grace, Hanul, Hanbada, Nuri, Paramount, Platinum, Premium, Prestige, Hyundai Dynasty, Privilege, Bangkok, Colombo, Davao, Harvest, Heritage, Hope, Jakarta and Manila. Not yet run.
+`next_quickstatements.txt`: 526 lines on 38 ships: HMM Harmony, Jade, Juniper, Master, Mir, Miracle, Opal, Pearl, Peridot, Promise, Ruby, Sage, Sapphire, Topaz, Turquoise, Vancouver, Hyundai Grace, Hanul, Hanbada, Nuri, Paramount, Platinum, Premium, Prestige, Hyundai Dynasty, Privilege, Bangkok, Colombo, Davao, Harvest, Heritage, Hope, Jakarta, Manila, Southampton, St Petersburg, Stockholm and Victory. Not yet run.
 
 - **Depth** is left out for HMM Ruby and Sapphire (the register gives 22.34 m as moulded depth, the registered figure; sister ships show 27.90 m) and HMM Vancouver (moulded 19.40 m against a registered 24.30 m).
 - **Older items:** unreferenced year-only build dates are replaced on six ships; the referenced ones on Nuri and Hyundai Dynasty stay beside the exact date. Old call signs on Nuri and Dynasty, and Nuri's Monrovia registry, are ended with unknown dates. Slightly different lengths, drafts and Platinum's deadweight are left alone.
 - **HMM Nuri gross tonnage:** Wikidata has 113,000, cited to a port website; the register's 152,003 is added beside it.
 - **Conflicting older values:** sourced ones stay with the register's figure added beside them; unsourced ones that are clearly wrong are replaced; slight differences are left alone. Former call signs and ports of registry are ended with unknown dates.
+- **HMM Hope length:** the register shows 356.50 m, but sister ship Victory shows 365.50 m and Wikidata has 366 m, so Hope's figure looks like a typo and is left out.
 - **HMM Master:** the register shows net tonnage 0, so none is added.
 - **TEU** is from HMM's list, which gives Jade 8,688 and Juniper 8,548 against 8,540 for other ships of the class.
 
@@ -434,14 +431,14 @@ The last column is what Wikidata still lacks and a classification society's regi
 | HMM SAGE | 9998509 | 8,688 | Panama | 2025 | new | create | Korean Register | in next batch |
 | HMM SAPPHIRE | 9955260 | 13,253 | Liberia | 2023 | new | create | Korean Register | in next batch |
 | HMM SKY | 9976599 | 7,718 | Liberia | 2024 | new | create | DNV | — |
-| HMM SOUTHAMPTON | 9868340 | 23,820 | South Korea | 2020 | Q116445480 | owner, flag | Korean Register | deadweight, beam, yard number |
-| HMM ST PETERSBURG | 9868364 | 23,820 | South Korea | 2020 | Q104380822 | owner, flag | Korean Register | beam, builder, yard number |
-| HMM STOCKHOLM | 9868352 | 23,820 | South Korea | 2020 | Q104380821 | owner, flag | Korean Register | beam, builder, yard number |
+| HMM SOUTHAMPTON | 9868340 | 23,820 | South Korea | 2020 | Q116445480 | owner, flag | Korean Register | in next batch |
+| HMM ST PETERSBURG | 9868364 | 23,820 | South Korea | 2020 | Q104380822 | owner, flag | Korean Register | in next batch |
+| HMM STOCKHOLM | 9868352 | 23,820 | South Korea | 2020 | Q104380821 | owner, flag | Korean Register | in next batch |
 | HMM TACOMA | 9385001 | 6,266 | South Korea | 2009 | Q83489318 | operator, owner, flag, name | Korean Register | deadweight, beam |
 | HMM TOPAZ | 9955284 | 13,253 | Liberia | 2023 | new | create | Korean Register | in next batch |
 | HMM TURQUOISE | 9955296 | 13,253 | Liberia | 2023 | new | create | Korean Register | in next batch |
 | HMM VANCOUVER | 9463085 | 6,258 | South Korea | 2010 | new | create | Korean Register | in next batch |
-| HMM VICTORY | 9637258 | 13,154 | South Korea | 2014 | Q117028164 | operator, owner, flag, name | Korean Register | call sign, beam, yard number |
+| HMM VICTORY | 9637258 | 13,154 | South Korea | 2014 | Q117028164 | operator, owner, flag, name | Korean Register | in next batch |
 | HYUNDAI BRAVE | 9346304 | 8,566 | Marshall Islands | 2008 | Q5962552 | operator | Korean Register | deadweight, beam |
 | HYUNDAI COURAGE | 9347542 | 8,566 | Marshall Islands | 2008 | Q105765372 | operator | Korean Register | beam, builder, yard number |
 | HYUNDAI DYNASTY | 9347578 | 4,571 | Marshall Islands | 2008 | Q101899355 | operator | Korean Register | in next batch |
