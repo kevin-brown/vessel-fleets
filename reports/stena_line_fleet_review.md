@@ -27,7 +27,7 @@ For each ship, the useful screenshot is its Equasis ship history (flag and name,
 
 - The current list (32 ships) matches the ships on Stena Line's own [fleet page](https://stenaline.com/about-us/our-ships/) except for one: **Mistral** (IMO 9183788), chartered from Godby Shipping, is missing.
 - I found no ship on the list that should come off, and no current flag that needs changing.
-- The batch is in `reports/next_quickstatements.txt`: 51 lines on 18 ships. It has **not** been run.
+- The batch is in `reports/next_quickstatements.txt`: 56 lines on 18 ships. It has **not** been run.
 
 ## What the batch does
 
@@ -38,7 +38,8 @@ For each ship, the useful screenshot is its Equasis ship history (flag and name,
 | Adds or dates official names, including former names | Stena Flavia, Horizon, Scandinavica, Germanica, Spirit, Hibernia |
 | Adds a company-page reference to unreferenced operator statements | Stena Transporter, Transit, Estrid, Estelle, Ebba, Hollandica, Scandinavica, Flavia, Horizon, Forwarder |
 | Adds an EU MRV reference to the flag | Mistral |
-| Changes the deprecated Stena Line operator statement to normal rank, ended 17 November 2025 | Mega Serena (ex Stena Vision) |
+| Changes the deprecated Stena Line operator and owner statements to normal rank, ended 17 November 2025 | Mega Serena (ex Stena Vision) |
+| Changes the deprecated Swedish flag to normal rank, ended June 2021, and adds the Cyprus period that followed | Mega Serena |
 
 It lints with no errors, and the preview shows no failing lines. It changes no current flag. The only change of current operator is Mistral's.
 
@@ -51,7 +52,10 @@ It lints with no errors, and the preview shows no failing lines. It changes no c
   - Stena Estrid's first flag is given as Welsh, home port Cardiff, which I recorded as the United Kingdom.
   - Mecklenburg-Vorpommern's German period and Stena Hibernia's Dutch period have an end date only.
 - **Source typo:** the Stena Transit page gives IMO 9469398. The ship is 9469388. The name, build date and Dutch flag match.
-- **Mega Serena (IMO 7907659)** is the only ship with a deprecated Stena Line operator statement. The batch dates it from 7 April 1987, when the ship entered service, to 17 November 2025, the [sale to Corsica Ferries](https://www.faktaomfartyg.se/stena_germanica_1987.htm), and removes the "obsolete" reason for deprecation.
+- **Mega Serena (IMO 7907659)** is the only ship with a deprecated Stena Line operator statement. The batch removes the "obsolete" reason from its three deprecated statements. Sources are [Fakta om Fartyg](https://www.faktaomfartyg.se/stena_germanica_1987.htm) and EU MRV.
+  - The operator dates run from 7 April 1987, when the ship entered service, to the sale to Corsica Ferries on 17 November 2025.
+  - The June 2021 flag change is inferred: the register gives the move to a Cyprus company that month, and EU MRV shows Karlskrona for 2020 and Limassol from 2021.
+  - The Cyprus period ending in November 2025 is inferred from the sale. The Italian flag keeps no start date.
 - **Company pages were not used for flags.** Some are out of date (Stena Foreteller shows Danish, Stena Horizon Italian).
 - **Stena Horizon's Danish flag from December 2026** is already sourced to Equasis on Wikidata. The Ferry Site still shows Cyprus. I left it as it is.
 
@@ -73,7 +77,6 @@ These ships are no longer in the fleet.
 
 - Stena Shipper (IMO 9503639) still shows an Italian flag on Wikidata. EU MRV for 2025 gives Odense.
 - Stena Europe (IMO 7901760) shows a UK flag. EU MRV gives Limassol.
-- Mega Serena (IMO 7907659) also has its Stena Line owner statement and its Swedish flag deprecated instead of ended.
 
 ## Next
 
