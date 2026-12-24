@@ -949,3 +949,9 @@ Q105764738|P729|+2007-05-14T00:00:00Z/11|S854|"https://www.krs.co.kr/Eng/Exclusi
 Q105764738|P532|Q3306|P582|somevalue|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HYUNDAI UNITY (IMO 9330719)"|S813|+2026-12-24T00:00:00Z/11
 Q105764738|P532|Q12919|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HYUNDAI UNITY (IMO 9330719)"|S813|+2026-12-24T00:00:00Z/11
 Q105764738|Aen|"APL Unity"
+Q105321535|P2317|"5BZL3"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/464352"|S1476|en:"ITU MARS ship station particulars: HYUNDAI HONGKONG (IMO 9305661)"|S813|+2026-12-24T00:00:00Z/11
+Q105321535|P587|"212348000"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/464352"|S1476|en:"ITU MARS ship station particulars: HYUNDAI HONGKONG (IMO 9305661)"|S813|+2026-12-24T00:00:00Z/11
+Q105321535|P1093|74651|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/464352"|S1476|en:"ITU MARS ship station particulars: HYUNDAI HONGKONG (IMO 9305661)"|S813|+2026-12-24T00:00:00Z/11
+Q83604134|P2317|"5BZM3"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/471438"|S1476|en:"ITU MARS ship station particulars: HYUNDAI SHANGHAI (IMO 9305647)"|S813|+2026-12-24T00:00:00Z/11
+Q83604134|P587|"212353000"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/471438"|S1476|en:"ITU MARS ship station particulars: HYUNDAI SHANGHAI (IMO 9305647)"|S813|+2026-12-24T00:00:00Z/11
+Q83604134|P1093|74651|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/471438"|S1476|en:"ITU MARS ship station particulars: HYUNDAI SHANGHAI (IMO 9305647)"|S813|+2026-12-24T00:00:00Z/11

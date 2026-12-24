@@ -283,7 +283,7 @@ Run as [batch 91273](https://qs-dev.toolforge.org/batch/91273/): 260 lines on 26
 
 ## Korean Register batch, pending
 
-`next_quickstatements.txt`: 951 lines on 70 ships: HMM Harmony, Jade, Juniper, Master, Mir, Miracle, Opal, Pearl, Peridot, Promise, Ruby, Sage, Sapphire, Topaz, Turquoise, Vancouver, Hyundai Grace, Hanul, Hanbada, Nuri, Paramount, Platinum, Premium, Prestige, Hyundai Dynasty, Privilege, Bangkok, Colombo, Davao, Harvest, Heritage, Hope, Jakarta, Manila, Southampton, St Petersburg, Stockholm, Victory, Algeciras, Copenhagen, Dream, Drive, Dublin, Helsinki, Oslo, Pride, Rotterdam, Tacoma and Hyundai Brave, Courage, Faith, Force, Supreme and Voyager. Not yet run; and Hyundai Hongkong, Shanghai, Tokyo and Lorraine; and HMM Cebu, Chittagong, Dhaka, Gdansk, Hamburg, Le Havre, Mongla, Oakland, Raon, Goodwill and Hyundai Forward and Unity.
+`next_quickstatements.txt`: 957 lines on 70 ships: HMM Harmony, Jade, Juniper, Master, Mir, Miracle, Opal, Pearl, Peridot, Promise, Ruby, Sage, Sapphire, Topaz, Turquoise, Vancouver, Hyundai Grace, Hanul, Hanbada, Nuri, Paramount, Platinum, Premium, Prestige, Hyundai Dynasty, Privilege, Bangkok, Colombo, Davao, Harvest, Heritage, Hope, Jakarta, Manila, Southampton, St Petersburg, Stockholm, Victory, Algeciras, Copenhagen, Dream, Drive, Dublin, Helsinki, Oslo, Pride, Rotterdam, Tacoma and Hyundai Brave, Courage, Faith, Force, Supreme and Voyager. Not yet run; and Hyundai Hongkong, Shanghai, Tokyo and Lorraine; and HMM Cebu, Chittagong, Dhaka, Gdansk, Hamburg, Le Havre, Mongla, Oakland, Raon, Goodwill and Hyundai Forward and Unity.
 
 - **Depth** is left out for HMM Ruby and Sapphire (the register gives 22.34 m as moulded depth, the registered figure; sister ships show 27.90 m) and HMM Vancouver (moulded 19.40 m against a registered 24.30 m).
 - **Older items:** unreferenced year-only build dates are replaced on six ships; the referenced ones on Nuri and Hyundai Dynasty stay beside the exact date. Old call signs on Nuri and Dynasty, and Nuri's Monrovia registry, are ended with unknown dates. Slightly different lengths, drafts and Platinum's deadweight are left alone.
@@ -293,6 +293,7 @@ Run as [batch 91273](https://qs-dev.toolforge.org/batch/91273/): 260 lines on 26
 - **Depth** is also left out for HMM Algeciras, Copenhagen, Dublin and Helsinki (the register repeats the registered 25.63 m as moulded depth) and HMM Tacoma (moulded 19.40 m against a registered 24.30 m).
 - **Lloyd's Register ships** (Hyundai Hongkong, Shanghai, Tokyo, Lorraine) are cited to US Coast Guard PSIX, as the register was unavailable. Newest certificates: 2025, 2020, 2025 and 2021. Its draft is the design draft. Hyundai Tokyo's depth (20.18 m against 24.2 m on two sister ships) is left out. Hyundai Shanghai's build year there (2005) differs from Wikidata's 2006 and is not added. PSIX gives no builder.
 - **Depth** is also left out for HMM Gdansk and Hamburg (registered 25.63 m repeated) and HMM Oakland (moulded 19.40 m against a registered 24.30 m).
+- **ITU MARS** ship station records add call sign, MMSI and gross tonnage references for Hyundai Hongkong and Shanghai.
 - **HMM Master:** the register shows net tonnage 0, so none is added.
 - **TEU** is from HMM's list, which gives Jade 8,688 and Juniper 8,548 against 8,540 for other ships of the class.
 
