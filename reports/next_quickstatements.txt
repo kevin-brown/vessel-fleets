@@ -1,0 +1,3 @@
+Q52354091|P571|+2004-06-18T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/#/"|S1476|en:"Bureau Veritas register: VOLCAN DE TAMASITE (IMO 9281322, register number 03721W)"|S813|+2026-12-24T00:00:00Z/11
+Q52354091|P2317|"ECFE"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/#/"|S1476|en:"Bureau Veritas register: VOLCAN DE TAMASITE (IMO 9281322, register number 03721W)"|S813|+2026-12-24T00:00:00Z/11
+Q52354091|P532|Q11974|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/#/"|S1476|en:"Bureau Veritas register: VOLCAN DE TAMASITE (IMO 9281322, register number 03721W)"|S813|+2026-12-24T00:00:00Z/11
