@@ -1,6 +1,6 @@
 # MSC container fleet: findings
 
-Updated 24 December 2026. Batches [91056](https://qs-dev.toolforge.org/batch/91056/) and [91080](https://qs-dev.toolforge.org/batch/91080/) have run. A new `next_quickstatements.txt` for 64 ships is waiting to be run.
+Updated 24 December 2026. Batches [91056](https://qs-dev.toolforge.org/batch/91056/), [91080](https://qs-dev.toolforge.org/batch/91080/) and [91272](https://qs-dev.toolforge.org/batch/91272/) have run, and no QuickStatements are waiting. Batch 91272 (693 commands, the register and scrapping records below) is confirmed on Wikidata.
 
 ## How complete the list is
 
@@ -19,36 +19,36 @@ In that pull there are no duplicate or invalid IMO numbers, and every ship batch
 
 The [DNV Vessel Register](https://vesselregister.dnv.com) shows MSC Bari, Genova, La Spezia, Livorno, Rapallo, Ravenna, Savona, Taranto, Trieste and Vigo in operation under those names, in DNV class, managed by CPO Containerschiffreederei. It does not name a charterer, so their operator on Wikidata is unchanged: MSC for Genova, CPO Containerschiffreederei for the other nine, which therefore stay out of the MSC pull. A public source naming MSC as charterer would settle them.
 
-`next_quickstatements.txt` adds the register as a reference to their DNV register ID, IMO number, flag and call sign, adds classes, official names and referenced tonnage where missing, and moves MSC Savona from the Liberian to the German flag.
+Batch 91272 adds the register as a reference to their DNV register ID, IMO number, flag and call sign, adds classes, official names and referenced tonnage where missing, and moves MSC Savona from the Liberian to the German flag.
 
-DNV shows the former MSC Alessia (9225653) as ALESSIA, managed by NSB, under the Liberian flag. The file renames it and replaces its Portuguese flag and call sign. It has no operator on Wikidata, and none is added.
+DNV shows the former MSC Alessia (9225653) as ALESSIA, managed by NSB, under the Liberian flag. Batch 91272 renames it and replaces its Portuguese flag and call sign. It has no operator on Wikidata, and none is added.
 
-Ten more DNV records came in. Seven of those ships have dropped their MSC names: Navios Nerine (was MSC Atlanta), Santa Loretta (MSC Bruxelles), Matson Waikiki (MSC Cordoba), Madrid Express (MSC Fabiola), Southampton Express (MSC Faustina), Ilona (MSC Ilona) and Santa Vanessa (MSC Tokyo). The file renames them in labels and official names. None has MSC as operator on Wikidata. DNV shows only the new name, so where Wikidata had no official name statement for the old one, the ended statement rests on the old label. Etoile, MSC Athens and MSC Athos gain flags.
+Ten more DNV records came in. Seven of those ships have dropped their MSC names: Navios Nerine (was MSC Atlanta), Santa Loretta (MSC Bruxelles), Matson Waikiki (MSC Cordoba), Madrid Express (MSC Fabiola), Southampton Express (MSC Faustina), Ilona (MSC Ilona) and Santa Vanessa (MSC Tokyo). Batch 91272 renames them in labels and official names. None has MSC as operator on Wikidata. DNV shows only the new name, so where Wikidata had no official name statement for the old one, the ended statement rests on the old label. Etoile, MSC Athens and MSC Athos gain flags.
 
-Where Wikidata differed from DNV, the file now replaces the value and cites DNV. The values replaced had no source, or came from the Port of Hamburg's ship database or German Wikipedia. It changes gross tonnage on 8 ships, length on 10, width on 6 and draught on 14, and ends and replaces the port of registry on 6.
+Where Wikidata differed from DNV, batch 91272 now replaces the value and cites DNV. The values replaced had no source, or came from the Port of Hamburg's ship database or German Wikipedia. It changes gross tonnage on 8 ships, length on 10, width on 6 and draught on 14, and ends and replaces the port of registry on 6.
 
-MSC Elsa 3 sank on 25 May 2025 ([gCaptain](https://gcaptain.com/containership-msc-elsa-3-sinks-off-indias-coast-all-24-crew-rescued/)). Wikidata already recorded the sinking, dated 23 May, the day it left port. The file corrects the date, adds its retirement and ends MSC Shipmanagement as operator.
+MSC Elsa 3 sank on 25 May 2025 ([gCaptain](https://gcaptain.com/containership-msc-elsa-3-sinks-off-indias-coast-all-24-crew-rescued/)). Wikidata already recorded the sinking, dated 23 May, the day it left port. Batch 91272 corrects the date, adds its retirement and ends MSC Shipmanagement as operator.
 
-Five RINA Register Book records came in (MSC Albany, Altamira, Apollo, Roma and Aurelia). All five trade under MSC names, and the file adds RINA's flag, call sign, port of registry and other details. RINA shows the owner but no operator or charterer, and none of the five has an operator on Wikidata, so that is unchanged and they stay out of the MSC pull.
+Five RINA Register Book records came in (MSC Albany, Altamira, Apollo, Roma and Aurelia). All five trade under MSC names, and batch 91272 adds RINA's flag, call sign, port of registry and other details. RINA shows the owner but no operator or charterer, and none of the five has an operator on Wikidata, so that is unchanged and they stay out of the MSC pull.
 
-- MSC Aurelia is the ro-ro ship formerly named Aurelia. It is now under the Portuguese flag (Madeira), and its owner is Marinvest SRL. The file renames it and ends the Italian flag and old call sign.
-- RINA differs from Wikidata on MSC Altamira's tonnage, length and draught, and on the lengths of MSC Apollo and MSC Roma. The file replaces those values.
+- MSC Aurelia is the ro-ro ship formerly named Aurelia. It is now under the Portuguese flag (Madeira), and its owner is Marinvest SRL. Batch 91272 renames it and ends the Italian flag and old call sign.
+- RINA differs from Wikidata on MSC Altamira's tonnage, length and draught, and on the lengths of MSC Apollo and MSC Roma. Batch 91272 replaces those values.
 
 Six more RINA records came in.
 
-- MSC Bosphorus (was NYK Artemis), MSC Calista II (was Calisto) and MSC Tianjin (was GSL Tianjin) trade under MSC names. The file renames them and updates flag, call sign and port. Wikidata has other companies as their operators (Columbia Shipmanagement, Peter Döhle and Anglo-Eastern), and RINA names no operator or charterer, so those are unchanged and the three stay out of the MSC pull.
-- MSC Dardanelles is now Maria H. The file renames it and ends the old name.
-- MSC Carouge and MSC Geneva are now Jolly Verde and Jolly Bianco, owned by Ignazio Messina. The file adds Messina as owner and ends the previous owners on Wikidata (MSC and NSB); RINA gives no dates for that change. Wikidata already has Messina as their operator.
+- MSC Bosphorus (was NYK Artemis), MSC Calista II (was Calisto) and MSC Tianjin (was GSL Tianjin) trade under MSC names. Batch 91272 renames them and updates flag, call sign and port. Wikidata has other companies as their operators (Columbia Shipmanagement, Peter Döhle and Anglo-Eastern), and RINA names no operator or charterer, so those are unchanged and the three stay out of the MSC pull.
+- MSC Dardanelles is now Maria H. Batch 91272 renames it and ends the old name.
+- MSC Carouge and MSC Geneva are now Jolly Verde and Jolly Bianco, owned by Ignazio Messina. Batch 91272 adds Messina as owner and ends the previous owners on Wikidata (MSC and NSB); RINA gives no dates for that change. Wikidata already has Messina as their operator.
 
 Four Korean Register records came in. The register's ship pages share one address, so all four references point to it, with the ship named in the reference title.
 
-- MSC Agadir and MSC Antigua are now Joel Schulte and Julius Schulte, under the Singapore flag. The file renames them and ends the old names.
-- MSC Elba III (was APL Sydney) and MSC Prosperity II (was Hong Prosperity, earlier Easline Ningbo) trade under MSC names. The file renames them. The register shows third-party managers (Bernhard Schulte and NSB) and no operator or charterer, so their operator is unchanged and they stay out of the MSC pull.
+- MSC Agadir and MSC Antigua are now Joel Schulte and Julius Schulte, under the Singapore flag. Batch 91272 renames them and ends the old names.
+- MSC Elba III (was APL Sydney) and MSC Prosperity II (was Hong Prosperity, earlier Easline Ningbo) trade under MSC names. Batch 91272 renames them. The register shows third-party managers (Bernhard Schulte and NSB) and no operator or charterer, so their operator is unchanged and they stay out of the MSC pull.
 
 Both Bureau Veritas ships are settled.
 
-- MSC Qingdao (was OOCL Qingdao) trades under its MSC name. The file renames it and replaces its length and draught. BV names no operator or charterer, so it stays out of the MSC pull. The reference points to the BV Fleet search page, which has no address per ship.
-- MSC Texas (IMO 9286243) is not in the BV database, but the IACS file and VesselFinder show it as Conti Makalu. Our pull has a newer MSC Texas (IMO 9318058). The file renames the old ship, citing IACS. Its flag is unchanged.
+- MSC Qingdao (was OOCL Qingdao) trades under its MSC name. Batch 91272 renames it and replaces its length and draught. BV names no operator or charterer, so it stays out of the MSC pull. The reference points to the BV Fleet search page, which has no address per ship.
+- MSC Texas (IMO 9286243) is not in the BV database, but the IACS file and VesselFinder show it as Conti Makalu. Our pull has a newer MSC Texas (IMO 9318058). Batch 91272 renames the old ship, citing IACS. Its flag is unchanged.
 
 ## Class register pulls
 
@@ -118,7 +118,7 @@ No member society lists these, and the scrapping lists do not name them.
 | 8512891 | MSC AUGUSTA | 2024-12 |
 | 9004231 | MSC ESHA F | 2025-01 |
 
-MSC Gabriella (8413875) had no Wikidata item; the file creates one. Seven container ships on the Equasis lists also have none, but are not yet delivered (due 2027): MSC Iskra X, Sneiddon X, Dora, Maria Luisa XXI, Lola XXI, Dora XXI and United Arab Emirates XXI. Create them once delivered. MSC Rita (9289116) is not in the DNV register or these lists; its fate is unknown and Wikidata is unchanged.
+MSC Gabriella (8413875) had no Wikidata item; batch 91272 created it ([Q142973692](https://www.wikidata.org/wiki/Q142973692)). Seven container ships on the Equasis lists also have none, but are not yet delivered (due 2027): MSC Iskra X, Sneiddon X, Dora, Maria Luisa XXI, Lola XXI, Dora XXI and United Arab Emirates XXI. Create them once delivered. MSC Rita (9289116) is not in the DNV register or these lists; its fate is unknown and Wikidata is unchanged.
 
 ### Settled by the IACS file, no pull needed
 
@@ -443,6 +443,10 @@ Batch 91080 ended the old flag with an unknown date. The EU emissions reports fo
 - **Left out:** 8 ships dated after today, and GNV CRISTAL, GNV ATLAS, MSC DRAGON, MSC ORCHESTRA, MSC OCEAN ONE (not cargo ships). The future ones are worth adding once delivered.
 - **Labels in other scripts** (144) still show old names.
 - **Container loss of MSC Zoe in 2019** (Q60553742) has MSC as operator on Wikidata. It is an event, not a ship. It is unchanged.
+
+## Left for later
+
+[MSC Malin](https://www.wikidata.org/wiki/Q52326497) has one official name statement (Tavira) holding two periods, and [Fuji](https://www.wikidata.org/wiki/Q52343958) has one (Conti Albany) holding three. Both predate batch 91272. Neither statement has a source, so they were not split.
 
 ## Sources
 
