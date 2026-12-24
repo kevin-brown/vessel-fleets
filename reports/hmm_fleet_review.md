@@ -84,6 +84,35 @@ Highest priority first. For each, a screenshot of the ship history page: names, 
 
 Priority 1 decides which ships belong in the fleet. 2 and 3 date changes the batch leaves undated. 4 fills in new items.
 
+## Equasis lookups requested
+
+| Ship | IMO | Screenshot |
+|---|---|---|
+| HMM Algeciras | 9863297 | **Outstanding** |
+| Hyundai Respect | 9475674 | **Outstanding** |
+| Hyundai Smart | 9475686 | **Outstanding** |
+| Hyundai Speed | 9475698 | **Outstanding** |
+| Inferro | 9825415 | **Outstanding** |
+| Hyundai Earth | 9725110 | Received |
+| Hyundai Mars | 9725122 | Received |
+| Hyundai Jupiter | 9725134 | Received |
+| Hyundai Saturn | 9725146 | Received |
+| Hyundai Neptune | 9725158 | Received |
+| Hyundai Pluto | 9725160 | Received |
+| Hyundai Singapore | 9305685 | Received |
+| Hyundai Busan | 9305659 | Received |
+| Seaspan Beauty | 9713349 | Received |
+| Seaspan Bellwether | 9713363 | Received |
+| Seaspan Bravo | 9685322 | Received |
+| Seaspan Breeze | 9685358 | Received |
+| Seaspan Brightness | 9685346 | Received |
+| Seaspan Brilliance | 9685334 | Received |
+| Marina One | 9360269 | Received |
+| HMM Chittagong | 9701293 | Received |
+| HMM Goodwill | 9347607 | Received |
+| HMM Lime | 9998511 | Received |
+| HMM Integral | 9347592 | Received |
+
 ## Questions Equasis cannot answer
 
 Already pulled, or not shown there. These need a statement from the company or a charter report.
