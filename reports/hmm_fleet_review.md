@@ -128,8 +128,8 @@ Port of registry by reporting year, for ships on the Equasis list that have one.
 | HMM OCEAN | 9976587 | Monrovia 2025 |
 | HMM PROMISE | 9742168 | Jeju 2024 |
 | HMM SKY | 9976599 | Monrovia 2025 |
-| MAERSK ENPING | 9475686 | Piraeus 2018, 2019, 2020 |
-| MAERSK EXETER | 9475698 | Piraeus 2018, 2019, 2020, 2024, 2025 |
+| Hyundai Smart | 9475686 | Piraeus 2018, 2019, 2020 |
+| Hyundai Speed | 9475698 | Piraeus 2018, 2019, 2020, 2024, 2025 |
 
 ## Other sources to try
 
