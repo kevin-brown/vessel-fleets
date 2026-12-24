@@ -6,7 +6,7 @@ Highest priority first. A screenshot of each ship's name, flag and company histo
 
 | Priority | Ships (IMO) | What it settles |
 |--:|---|---|
-| 1 | Hyundai Earth (9725110), Mars (9725122), Jupiter (9725134), Saturn (9725146), Neptune (9725158), Pluto (9725160) | In the EU 2025 data but not on HMM's list. If still chartered, they are missing from the batch |
+| 1 | Hyundai Earth class (9725110 to 9725160), seen in Equasis | Equasis names no charterer. A current statement from HMM or Zodiac would settle whether HMM still operates them |
 | 2 | Hyundai Singapore (9305685), Hyundai Busan (9305659) | Not on HMM's list, although their sister ships are |
 | 3 | Seaspan Beauty (9713349), Bellwether (9713363), Bravo (9685322), Breeze (9685358), Brightness (9685346), Brilliance (9685334) | Date Ocean Network Express stopped operating them |
 | 4 | Marina One (9360269), HMM Chittagong (9701293) | Whether Columbia Shipmanagement's operator statement should be ended |
@@ -27,6 +27,7 @@ Highest priority first. A screenshot of each ship's name, flag and company histo
 ## Before you run `next_quickstatements.txt`
 
 - **It replaces the earlier 163-line batch.** Do not run that one.
+- **Hyundai Earth class:** the batch adds their flag and name histories from Equasis (month precision). It does not add HMM as operator: Equasis shows Zodiac Maritime as manager and no charterer, and HMM does not list them.
 - **Ocean Network Express** is ended as operator of the six Seaspan ships, so they leave its list too. The only evidence is that HMM lists them.
 - **Old flags, operators and official names** are ended with an unknown date, sourced to HMM's page. No statement gets a start date.
 - **Algeciras class flags** change from Panama to South Korea on HMM's page alone; their D7 call signs are Korean.
