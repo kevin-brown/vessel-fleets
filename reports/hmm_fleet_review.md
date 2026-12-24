@@ -79,11 +79,11 @@ Highest priority first. For each, a screenshot of the ship history page: names, 
 | 4 | HMM Vancouver | 9463085 | New item: no flag history, MMSI or tonnage |
 | 4 | Hyundai Grace | 9330721 | New item: no flag history, MMSI or tonnage |
 
-Priority 1 decides which ships belong in the fleet. 2 and 3 date changes the batch leaves undated. 4 fills in new items.
+Priority 1 decides which ships belong in the fleet. 2 and 3 date changes the batch left undated. 4 fills in new items.
 
 ## What other sources show
 
-Checked 24 December 2026. None of this is in the batch. Trackers give leads, not references; the annual report is a reference. It names no charterer for these ships.
+Checked 24 December 2026. None of this was in the batch. Trackers give leads, not references; the annual report is a reference. It names no charterer for these ships.
 
 | Ship | IMO | Finding | Source |
 |---|---|---|---|
@@ -95,7 +95,7 @@ Checked 24 December 2026. None of this is in the batch. Trackers give leads, not
 
 ## EU emissions data, 2018 to 2025
 
-Port of registry by reporting year, for ships on the Equasis list that have one. It shows where a ship was registered in a year, not when that changed, so the batch is unchanged. Blank years are not evidence.
+Port of registry by reporting year, for ships on the Equasis list that have one. It shows where a ship was registered in a year, not when that changed, so none of it was added. Blank years are not evidence.
 
 | Ship | IMO | Port of registry and years |
 |---|---|---|
@@ -133,7 +133,7 @@ Port of registry by reporting year, for ships on the Equasis list that have one.
 
 ## Change dates from VesselFinder
 
-Leads only, so they are not in the batch. An Equasis ship history would confirm them.
+Leads only, so they were not added. An Equasis ship history would confirm them.
 
 | Ship | IMO | Current flag | HMM name shown from | Source |
 |---|---|---|---|---|
@@ -250,14 +250,14 @@ Already pulled, or not shown there. These need a statement from the company or a
 
 - [HMM's vessel fleet page](https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do), printed 23 December 2026, lists **95 ships and 994,444 TEU**, chartered ships included. `data/wikidata/hmm.csv` holds 12.
 - Equasis company pages for HMM Co Ltd and HMM Ocean Service list 85 container ships, 82 of them on HMM's list. Flags agree on all shared ships.
-- Three are not on the list: HMM Integral, HMM Lime and Inferro. The batch adds the first two; their ship folders confirm HMM as manager.
+- Three are not on the list: HMM Integral, HMM Lime and Inferro. The batch added the first two; their ship folders confirm HMM as manager.
 - Hyundai Goodwill and Hyundai Integral became HMM Goodwill (May 2026) and HMM Integral (April 2026). HMM's list still says Hyundai Goodwill.
 - The same pages list 63 non-container ships, not reviewed.
-- HMM Mombasa was reported sold to PanStar in 2026. Ex Hyundai Honour (9473731) and ex Hyundai Ambition (9475703) trade under other names. None is in the batch.
+- HMM Mombasa was reported sold to PanStar in 2026. Ex Hyundai Honour (9473731) and ex Hyundai Ambition (9475703) trade under other names. None was in the batch.
 
 ## What the batch does
 
-`next_quickstatements.txt`: 805 lines, not yet run.
+Run as [batch 91082](https://qs-dev.toolforge.org/batch/91082/). All 805 lines were verified on Wikidata, and `data/wikidata/hmm.csv` on `main` now lists 97 ships.
 
 | Change | Ships |
 |---|--:|
@@ -265,9 +265,8 @@ Already pulled, or not shown there. These need a statement from the company or a
 | HMM added as operator to an existing item | 51 |
 | HMM added as registered owner | 43 |
 
-## Before you run it
+## Judgement calls in the batch
 
-- **Run it once only,** and no earlier version.
 - **Ocean Network Express** is ended as operator of the six Seaspan ships, on the evidence that HMM lists them.
 - **Columbia Shipmanagement** is ended on Marina One and HMM Chittagong: Equasis shows it only as manager.
 - **Removed statements:** unreferenced China flags and year-only service entries, replaced by sourced ones.
