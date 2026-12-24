@@ -35,6 +35,26 @@ class WikidataMaerskTankersSpider(WikidataOperatorSpider):
     default_fleet_slug = "maersk_tankers"
 
 
+class WikidataFarrellLinesSpider(WikidataOperatorSpider):
+    """Farrell Lines. Maersk Line, Limited's US-flag ro-ro arm."""
+
+    name = "wikidata_farrell_lines"
+    default_operator = "Farrell Lines"
+    default_entity_qids = ("Q1397107",)
+    require_imo = True  # leaves out the old company's ships
+    default_fleet_slug = "farrell_lines"
+
+
+class WikidataAliancaSpider(WikidataOperatorSpider):
+    """Aliança Navegação e Logística. Maersk's Brazilian coastal shipping arm."""
+
+    name = "wikidata_alianca"
+    default_operator = "Aliança"
+    default_entity_qids = ("Q1378087",)
+    require_imo = True
+    default_fleet_slug = "alianca"
+
+
 class WikidataMSCSpider(WikidataOperatorSpider):
     """MSC container ships (the cruise line is a separate operator item)."""
 
