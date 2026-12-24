@@ -20,26 +20,15 @@ For each, please screenshot the ship's **name history** and **flag history** (Sh
 
 The roster is DFDS's [fleet list at year-end 2025](https://assets.ctfassets.net/mivicpf5zews/5ESFZPK5x1Jg9BfITjXyOx/18e3e2ec06d7ae7a4d95ff8d41af7095/DFDS_Annual_Report_2025.pdf) (annual report, p. 209–210), updated for 2026 changes from DFDS releases and trade press.
 
-## The batch: `next_quickstatements.txt` (42 lines)
+## Batches
 
-| Lines | Change |
-|---|---|
-| 3 | Hafnia Sea: end the first DFDS period, add Transfennica, add the 2026 DFDS period |
-| 2 | Ciudad de Valencia: add DFDS Seaways as operator from 2026, and a source for the Italian flag |
-| 37 | Add the annual report as a source to current operator statements that had none. No values change |
+- **First batch (42 lines):** run as [batch 91221](https://qs-dev.toolforge.org/batch/91221/) and verified, all 42 lines are on Wikidata.
+- **Duplicates:** merged by hand. Q83568182 now redirects to Q5635933 (Tarifa Jet), and Q142865618 to Q83631322 (Begonia Seaways).
+- **Follow-up, `next_quickstatements.txt` (5 lines, not yet run):** restore the *Begonia Seaways* label (the merge left *Tor Begonia*), add its official name and an operator source, and remove an unsourced, undated Cyprus flag that the merge added to Tarifa Jet.
 
-The preview shows one change of current operator (Ciudad de Valencia: none → DFDS Seaways), no change of current flag, and no failing lines.
+## Optional
 
-## For you to do
-
-Merge these duplicates. I left both ships out of the batch.
-
-| Ship | IMO | Keep | Merge in |
-|---|---|---|---|
-| Tarifa Jet | 9150999 | Q5635933 | Q83568182 |
-| Begonia Seaways | 9262089 | Q142865618 | Q83631322 (labelled *Tor Begonia*) |
-
-Also, the Wikimedia category item [Q83945050](https://www.wikidata.org/wiki/Q83945050) carries Caesarea Trader's IMO number (9117985). Removing that statement by hand would stop IMO searches returning two items.
+The Wikimedia category item [Q83945050](https://www.wikidata.org/wiki/Q83945050) carries Caesarea Trader's IMO number (9117985). Removing that statement by hand would stop IMO searches returning two items.
 
 ## Judgement calls
 
