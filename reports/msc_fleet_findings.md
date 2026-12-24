@@ -129,7 +129,7 @@ No member society lists these, and the scrapping lists do not name them.
 | 8512891 | MSC AUGUSTA | 2024-12 |
 | 9004231 | MSC ESHA F | 2025-01 |
 
-MSC Gabriella (8413875) has no Wikidata item, so nothing is added for it. MSC Rita (9289116) is not in the DNV register or these lists; its fate is unknown and Wikidata is unchanged.
+MSC Gabriella (8413875) had no Wikidata item; the file creates one. Seven container ships on the Equasis lists also have none, but are not yet delivered (due 2027): MSC Iskra X, Sneiddon X, Dora, Maria Luisa XXI, Lola XXI, Dora XXI and United Arab Emirates XXI. Create them once delivered. MSC Rita (9289116) is not in the DNV register or these lists; its fate is unknown and Wikidata is unchanged.
 
 ### Settled by the IACS file, no pull needed
 

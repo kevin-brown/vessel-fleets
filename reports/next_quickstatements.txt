@@ -394,3 +394,14 @@ Q83632212|Lmul|"MSC Esha F"
 Q83632212|Amul|"IMO 9004231"
 Q83632212|P1448|en:"MSC Esha F"|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2025"|S813|+2026-12-24T00:00:00Z/11
 Q83632212|P137|Q869570|P582|+2025-01-00T00:00:00Z/10|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2025"|S813|+2026-12-24T00:00:00Z/11
+CREATE
+LAST|Len|"MSC Gabriella"
+LAST|Den|"container ship built in 1985"
+LAST|P31|Q17210|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2024"|S813|+2026-12-24T00:00:00Z/11
+LAST|P458|"8413875"|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2024"|S813|+2026-12-24T00:00:00Z/11
+LAST|P1448|en:"MSC Gabriella"|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2024"|S813|+2026-12-24T00:00:00Z/11
+LAST|P8047|Q804|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2024"|S813|+2026-12-24T00:00:00Z/11
+LAST|P1093|21887|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2024"|S813|+2026-12-24T00:00:00Z/11
+LAST|P729|+1985-00-00T00:00:00Z/9|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2024"|S813|+2026-12-24T00:00:00Z/11
+LAST|P137|Q869570|P582|+2024-09-00T00:00:00Z/10|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2024"|S813|+2026-12-24T00:00:00Z/11
+LAST|P576|+2024-09-00T00:00:00Z/10|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2024"|S813|+2026-12-24T00:00:00Z/11
