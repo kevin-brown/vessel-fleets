@@ -310,7 +310,7 @@ The batch ends the old flag with an unknown date. A history gives the date.
 ## Judgement calls to check before running
 
 - **Manager as operator:** ships on a Shipmanagement or SRL list with an MSC name are treated as MSC-operated, though Equasis shows MSC only as safety (ISM) manager for some.
-- **Ranks:** on MSC Acapulco IV, MSC Nassau IV, MSC Rachel F and Sardinia, the batch sets the ended name (and Nassau's ended flag) to normal and the new one to preferred.
+- **Ranks:** on MSC Acapulco IV, MSC Nassau IV, MSC Rachel F and Sardinia, the batch sets the ended preferred name (and Nassau's ended preferred flag) to normal.
 - **Unknown dates:** fleet lists show only what is true now, so old names, flags and operators are ended with no date.
 - **Left out:** 8 ships dated after today, and GNV CRISTAL, GNV ATLAS, MSC DRAGON, MSC ORCHESTRA, MSC OCEAN ONE (not cargo ships). The future ones are worth adding once delivered.
 - **Labels in other scripts** (144) still show old names.
