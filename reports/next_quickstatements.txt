@@ -261,3 +261,21 @@ Q112861863|P617|"713"|S854|"https://www.faktaomfartyg.se/und_ege_2001.htm"|S1476
 Q112861863|P176|Q323531|S854|"https://www.faktaomfartyg.se/und_ege_2001.htm"|S1476|sv:"M/S UND EGE (2001)"|S813|+2026-12-24T00:00:00Z/11
 Q5635933|P617|"043"|S854|"https://vesselregister.dnv.com/vesselregister/details/19455"|S1476|en:"DNV Vessel Register: TARIFA JET (IMO 9150999)"|S813|+2026-12-24T00:00:00Z/11
 Q5635933|P176|Q913741|S854|"https://vesselregister.dnv.com/vesselregister/details/19455"|S1476|en:"DNV Vessel Register: TARIFA JET (IMO 9150999)"|S813|+2026-12-24T00:00:00Z/11
+Q52380373|P2043|195.2U11573|S854|"https://www.faktaomfartyg.se/ark_germania_2014.htm"|S1476|sv:"M/S ARK GERMANIA (2014)"|S813|+2026-12-24T00:00:00Z/11
+Q105767490|P2043|193U11573|S854|"https://www.faktaomfartyg.se/cuneyt_solakoglu_2009.htm"|S1476|sv:"M/S CÜNEYT SOLAKOGLU (2009)"|S813|+2026-12-24T00:00:00Z/11
+Q11880210|P2043|162.58U11573|S854|"https://www.faktaomfartyg.se/finnmaster_2000.htm"|S1476|sv:"M/S FINNMASTER (2000)"|S813|+2026-12-24T00:00:00Z/11
+Q1452488|P2043|124.9U11573|S854|"https://www.faktaomfartyg.se/hammerodde_2005.htm"|S1476|sv:"M/S HAMMERODDE (2005)"|S813|+2026-12-24T00:00:00Z/11
+Q104379385|P2043|235U11573|S854|"https://www.faktaomfartyg.se/hollandia_seaways_2019.htm"|S1476|sv:"M/S HOLLANDIA SEAWAYS(2019)"|S813|+2026-12-24T00:00:00Z/11
+Q100926285|P2043|235U11573|S854|"https://www.faktaomfartyg.se/humbria_seaways_2020.htm"|S1476|sv:"M/S HUMBRIA SEAWAYS (2020)"|S813|+2026-12-24T00:00:00Z/11
+Q6718029|P2043|186.65U11573|S854|"https://www.faktaomfartyg.se/maersk_delft_2006.htm"|S1476|sv:"M/S MAERSK DELFT (2006)"|S813|+2026-12-24T00:00:00Z/11
+Q11680190|P2043|186.65U11573|S854|"https://www.faktaomfartyg.se/maersk_dunkerque_2005.htm"|S1476|sv:"M/S MAERSK DUNKERQUE (2005)"|S813|+2026-12-24T00:00:00Z/11
+Q104380699|P2043|237.4U11573|S854|"https://www.faktaomfartyg.se/scandia_seaways_2021.htm"|S1476|sv:"M/S SCANDIA SEAWAYS (2021)"|S813|+2026-12-24T00:00:00Z/11
+Q83631322|P2043|230U11573|S854|"https://www.faktaomfartyg.se/tor_begonia_2004.htm"|S1476|sv:"M/S TOR BEGONIA (2004)"|S813|+2026-12-24T00:00:00Z/11
+Q18386008|P2043|197.5U11573|S854|"https://www.faktaomfartyg.se/tor_britannia_2000.htm"|S1476|sv:"M/S TOR BRITANNIA (2000)"|S813|+2026-12-24T00:00:00Z/11
+Q52375650|P2043|229.8U11573|S854|"https://www.faktaomfartyg.se/tor_ficaria_2006.htm"|S1476|sv:"M/S TOR FICARIA (2006)"|S813|+2026-12-24T00:00:00Z/11
+Q52353004|P2043|199.8U11573|S854|"https://www.faktaomfartyg.se/tor_magnolia_2003.htm"|S1476|sv:"M/S TOR MAGNOLIA (2003)"|S813|+2026-12-24T00:00:00Z/11
+Q52353018|P2043|199.8U11573|S854|"https://www.faktaomfartyg.se/tor_petunia_2004.htm"|S1476|sv:"M/S TOR PETUNIA (2003)"|S813|+2026-12-24T00:00:00Z/11
+Q52353028|P2043|229.8U11573|S854|"https://www.faktaomfartyg.se/tor_primula_2004.htm"|S1476|sv:"M/S TOR PRIMULA (2004)"|S813|+2026-12-24T00:00:00Z/11
+Q83588690|P2043|195U11573|S854|"https://www.faktaomfartyg.se/tor_selandia_1998.htm"|S1476|sv:"M/S TOR SELANDIA (1998)"|S813|+2026-12-24T00:00:00Z/11
+Q100566586|P2043|193U11573|S854|"https://www.faktaomfartyg.se/un_karadeniz_2008.htm"|S1476|sv:"M/S UN KARADENÍZ (2008)"|S813|+2026-12-24T00:00:00Z/11
+Q52343374|P2043|126.3U11573|S854|"https://www.ferry-site.dk/ferry.php?id=9117985&lang=en"|S1476|en:"M/F Caesarea Trader — The Ferry Site"|S813|+2026-12-24T00:00:00Z/11

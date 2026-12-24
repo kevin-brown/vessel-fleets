@@ -25,36 +25,12 @@ Sign in to GISIS, then open each IMO link. Open the name, flag and owner dropdow
 | Hafnia Sea | [9357602](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9357602) | owner, MMSI |
 | Regina Seaways | [9458535](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9458535) | flag, owner, call sign, MMSI |
 
-## 3. Your decision: lengths that differ
-
-Wikidata's figure has no source. Fakta om Fartyg gives another, but may predate a lengthening, so I have left these alone. Say which to replace.
-
-| Ship | Wikidata, no source (m) | Fakta om Fartyg (m) |
-|---|---|---|
-| Ark Germania | 196 | 195.2 |
-| Myra Seaways | 223.3 | 193 |
-| Botnia Seaways | 162 | 162.58 |
-| Corbière Seaways | 129.9 | 124.9 |
-| Hollandia Seaways | 238 | 235 |
-| Humbria Seaways | 237.4 | 235 |
-| Delft Seaways | 186 | 186.65 |
-| Dunkerque Seaways | 186 | 186.65 |
-| Scandia Seaways | 238 | 237.4 |
-| Begonia Seaways | 230.3 | 230 |
-| Britannia Seaways | 198 | 197.5 |
-| Ficaria Seaways | 229 | 229.8 |
-| Magnolia Seaways | 200 | 199.8 |
-| Petunia Seaways | 200 | 199.8 |
-| Primula Seaways | 231 | 229.8 |
-| Selandia Seaways | 197.02 | 195 |
-| Sumela Seaways | 223.3 | 193 |
-
-## 4. Still for me to do
+## 3. Still for me to do
 
 - Source values from the GISIS screenshots you already sent (42 ships, mostly MMSI, call sign and tonnage).
 - Source the operator from DFDS publications: Patria Seaways, Britannia Seaways, Botnia Seaways, Sirena Seaways, Artemis Seaways, Ficaria Seaways, Corbière Seaways, Begonia Seaways.
 
-## 5. No source found yet
+## 4. No source found yet
 
 | Missing or unsourced | Ships |
 |---|---|
