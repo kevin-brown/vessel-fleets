@@ -2,7 +2,7 @@
 
 ## Class register lookups
 
-The [fleet list](#fleet-list-and-class-registers) at the end shows each ship's class society and what its register could fill in. Entries in **bold** are the ones to do first.
+[Register lookups still to do](#register-lookups-still-to-do), at the end, groups the ships by class register.
 
 ## Result
 
@@ -48,77 +48,84 @@ Already correctly off the list: Optima Seaways (sold, now *Pan Mariam*), Cappado
 
 Added to your Default environment during this review: `www.dfds.com`, `assets.ctfassets.net` (DFDS reports), `ferryshippingnews.com`, `www.ferry-site.dk`, `www.faktaomfartyg.se`, `news.cision.com` and `www.globenewswire.com`. The last two gave nothing here (GlobeNewswire refused the request, and the Cision page I tried did not exist), so you can remove them. The Ferry Site began showing a bot check partway through; I stopped querying it then, apart from two single lookups later.
 
-## Fleet list and class registers
+## Register lookups still to do
 
-All 66 ships, grouped by class society: Lloyd's Register 38, DNV 12, RINA 9, Bureau Veritas 6, ABS 1. The society comes from the [IACS ships-in-class file](https://iacs.org.uk/membership/vessels-in-class/) dated 17 December 2026.
+48 of 66 ships, grouped by class register. The society comes from the [IACS ships-in-class file](https://iacs.org.uk/membership/vessels-in-class/) dated 17 December 2026. Within each register, ships missing a former name come first. The last column is what Wikidata lacks; I have not checked what each register shows. Registers are unlikely to give flag dates or earlier flags.
 
-The column lists what Wikidata lacks and a class register usually holds. Fields differ between registers, and I have not opened these ones. They are unlikely to give flag registration dates or earlier flags.
+### Lloyd's Register (36)
 
-| Class | Ship | IMO | From the class register |
-|---|---|---|---|
-| Lloyd's Register | Acacia Seaways | 9809112 | Yard number |
-| Lloyd's Register | Ark Dania | 9609964 | Yard number, length, port of registry |
-| Lloyd's Register | Ark Futura | 9129598 | Former names (Dana Futura, Tor Futura); port of registry |
-| Lloyd's Register | Ark Germania | 9609952 | Yard number, port of registry |
-| Lloyd's Register | Artemis Seaways | 9293428 | Builder, yard number, gross tonnage, length |
-| Lloyd's Register | Aspendos Seaways | 9322425 | Former names (UN Pendik) |
-| Lloyd's Register | Assos Seaways | 9293416 | Former names (Saffet Ulusoy); yard number, port of registry |
-| Lloyd's Register | Aura Seaways | 9851036 | Yard number |
-| Lloyd's Register | Begonia Seaways | 9262089 | Yard number |
-| Lloyd's Register | Botnia Seaways | 9192129 | — |
-| Lloyd's Register | Britannia Seaways | 9153032 | Former names (Tor Britannia) |
-| Lloyd's Register | Corbière Seaways | 9323699 | Port of registry |
-| Lloyd's Register | Dardanelles Seaways | 9322437 | Former names (UN Trieste); yard number |
-| Lloyd's Register | Delft Seaways | 9293088 | Port of registry |
-| Lloyd's Register | Dover Seaways | 9318345 | Port of registry |
-| Lloyd's Register | Dunkerque Seaways | 9293076 | Former names (Maersk Dunkerque); port of registry |
-| Lloyd's Register | Ephesus Seaways | 9816830 | Former names (Gothia Seaways); yard number, gross tonnage, length, port of registry |
-| Lloyd's Register | Ficaria Seaways | 9320568 | Yard number |
-| Lloyd's Register | Flandria Seaways | 9860142 | Builder, yard number, gross tonnage, length, port of registry |
-| Lloyd's Register | Freesia Seaways | 9274848 | Yard number |
-| Lloyd's Register | Galata Seaways | 9422134 | Former names (Cemil Bayülgen); yard number |
-| Lloyd's Register | Gallipoli Seaways | 9215476 | Gross tonnage, length |
-| Lloyd's Register | Hollandia Seaways | 9832585 | Builder, yard number |
-| Lloyd's Register | Humbria Seaways | 9832597 | Builder, yard number, gross tonnage |
-| Lloyd's Register | Luna Seaways | 9851048 | — |
-| Lloyd's Register | Magnolia Seaways | 9259496 | Yard number |
-| Lloyd's Register | Myra Seaways | 9422122 | Former names (Cüneyt Solakoglu) |
-| Lloyd's Register | Olympos Seaways | 9242390 | Former names (UND Birlik); yard number |
-| Lloyd's Register | Patria Seaways | 8917390 | Yard number |
-| Lloyd's Register | Pergamon Seaways | 9506277 | Former names (UN Istanbul); yard number, port of registry |
-| Lloyd's Register | Petunia Seaways | 9259501 | Yard number |
-| Lloyd's Register | Primula Seaways | 9259513 | Yard number |
-| Lloyd's Register | Scandia Seaways | 9864681 | Builder, yard number |
-| Lloyd's Register | Selandia Seaways | 9157284 | Former names (Tor Selandia); builder, yard number |
-| Lloyd's Register | Suecia Seaways | 9153020 | Former names (Tor Suecia) |
-| Lloyd's Register | Sumela Seaways | 9356749 | Gross tonnage |
-| Lloyd's Register | Troy Seaways | 9816842 | Builder, yard number, gross tonnage, length, port of registry |
-| Lloyd's Register | Zeugma Seaways | 9356737 | Former names (UN Akdeniz); yard number |
-| DNV | Ceuta Jet | 9174323 | Yard number |
-| DNV | Côte d'Opale | 9858321 | Port of registry |
-| DNV | Côte des Dunes | 9232527 | Former names (Rodin) |
-| DNV | Côte des Flandres | 9305843 | Former names (Berlioz) |
-| DNV | Fadiq | 9809590 | — |
-| DNV | Levante Jet | 9722819 | — |
-| DNV | Lysbris Seaways | 9144263 | — |
-| DNV | Lysvik Seaways | 9144251 | — |
-| DNV | Paqize | 9457206 | Former names (Mercia); yard number |
-| DNV | Tarifa Jet | 9150999 | Former names (Sicilia Jet, Pescara Jet) |
-| DNV | Transporter | 8820858 | Yard number, port of registry |
-| DNV | Tulipa Seaways | 9809100 | Yard number |
-| RINA | Athena Seaways | 9350680 | — |
-| RINA | Belgia Seaways | 9188233 | Port of registry |
-| RINA | Ciudad de Valencia | 9869722 | Yard number |
-| RINA | Eos | 9132014 | Done ([batch 91240](https://qs-dev.toolforge.org/batch/91240/)) |
-| RINA | King Seaways | 8502406 | — |
-| RINA | Princess Seaways | 8502391 | — |
-| RINA | Regina Seaways | 9458535 | — |
-| RINA | Sirena Seaways | 9212163 | Done ([batch 91240](https://qs-dev.toolforge.org/batch/91240/)) |
-| RINA | Victoria Seaways | 9350721 | — |
-| Bureau Veritas | Caesarea Trader | 9117985 | Checked on 24 December; changes are in the pending batch |
-| Bureau Veritas | Côte d'Albâtre | 9320128 | — |
-| Bureau Veritas | Kattegat | 9112765 | Former names (Maren Mols) |
-| Bureau Veritas | Marhaba Seaways | 9281322 | Checked on 24 December: the register still shows the pre-sale name, flag and owner; changes are in the pending batch |
-| Bureau Veritas | Seven Sisters | 9320130 | Checked on 24 December; changes are in the pending batch |
-| Bureau Veritas | Tanger Express | 9112777 | — |
-| ABS | Hafnia Sea | 9357602 | Yard number |
+| Ship | IMO | Missing from Wikidata |
+|---|---|---|
+| Ark Futura | 9129598 | Former names (Dana Futura, Tor Futura); port of registry |
+| Aspendos Seaways | 9322425 | Former names (UN Pendik) |
+| Assos Seaways | 9293416 | Former names (Saffet Ulusoy); yard number, port of registry |
+| Britannia Seaways | 9153032 | Former names (Tor Britannia) |
+| Dardanelles Seaways | 9322437 | Former names (UN Trieste); yard number |
+| Dunkerque Seaways | 9293076 | Former names (Maersk Dunkerque); port of registry |
+| Ephesus Seaways | 9816830 | Former names (Gothia Seaways); yard number, gross tonnage, length, port of registry |
+| Galata Seaways | 9422134 | Former names (Cemil Bayülgen); yard number |
+| Myra Seaways | 9422122 | Former names (Cüneyt Solakoglu) |
+| Olympos Seaways | 9242390 | Former names (UND Birlik); yard number |
+| Pergamon Seaways | 9506277 | Former names (UN Istanbul); yard number, port of registry |
+| Selandia Seaways | 9157284 | Former names (Tor Selandia); builder, yard number |
+| Suecia Seaways | 9153020 | Former names (Tor Suecia) |
+| Zeugma Seaways | 9356737 | Former names (UN Akdeniz); yard number |
+| Acacia Seaways | 9809112 | Yard number |
+| Ark Dania | 9609964 | Yard number, length, port of registry |
+| Ark Germania | 9609952 | Yard number, port of registry |
+| Artemis Seaways | 9293428 | Builder, yard number, gross tonnage, length |
+| Aura Seaways | 9851036 | Yard number |
+| Begonia Seaways | 9262089 | Yard number |
+| Corbière Seaways | 9323699 | Port of registry |
+| Delft Seaways | 9293088 | Port of registry |
+| Dover Seaways | 9318345 | Port of registry |
+| Ficaria Seaways | 9320568 | Yard number |
+| Flandria Seaways | 9860142 | Builder, yard number, gross tonnage, length, port of registry |
+| Freesia Seaways | 9274848 | Yard number |
+| Gallipoli Seaways | 9215476 | Gross tonnage, length |
+| Hollandia Seaways | 9832585 | Builder, yard number |
+| Humbria Seaways | 9832597 | Builder, yard number, gross tonnage |
+| Magnolia Seaways | 9259496 | Yard number |
+| Patria Seaways | 8917390 | Yard number |
+| Petunia Seaways | 9259501 | Yard number |
+| Primula Seaways | 9259513 | Yard number |
+| Scandia Seaways | 9864681 | Builder, yard number |
+| Sumela Seaways | 9356749 | Gross tonnage |
+| Troy Seaways | 9816842 | Builder, yard number, gross tonnage, length, port of registry |
+
+### DNV (8)
+
+| Ship | IMO | Missing from Wikidata |
+|---|---|---|
+| Côte des Dunes | 9232527 | Former names (Rodin) |
+| Côte des Flandres | 9305843 | Former names (Berlioz) |
+| Paqize | 9457206 | Former names (Mercia); yard number |
+| Tarifa Jet | 9150999 | Former names (Sicilia Jet, Pescara Jet) |
+| Ceuta Jet | 9174323 | Yard number |
+| Côte d'Opale | 9858321 | Port of registry |
+| Transporter | 8820858 | Yard number, port of registry |
+| Tulipa Seaways | 9809100 | Yard number |
+
+### RINA (2)
+
+| Ship | IMO | Missing from Wikidata |
+|---|---|---|
+| Belgia Seaways | 9188233 | Port of registry |
+| Ciudad de Valencia | 9869722 | Yard number |
+
+### Bureau Veritas (1)
+
+| Ship | IMO | Missing from Wikidata |
+|---|---|---|
+| Kattegat | 9112765 | Former names (Maren Mols) |
+
+### ABS (1)
+
+| Ship | IMO | Missing from Wikidata |
+|---|---|---|
+| Hafnia Sea | 9357602 | Yard number |
+
+### No lookup needed
+
+- **Already looked up (5):** Eos, Sirena Seaways, Caesarea Trader, Marhaba Seaways, Seven Sisters. Changes for all but Eos and Sirena Seaways are in the pending batch.
+- **Nothing missing (13):** Botnia Seaways, Luna Seaways, Fadiq, Levante Jet, Lysbris Seaways, Lysvik Seaways, Athena Seaways, King Seaways, Princess Seaways, Regina Seaways, Victoria Seaways, Côte d'Albâtre, Tanger Express.
