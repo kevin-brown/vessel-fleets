@@ -55,7 +55,7 @@ Look up on [DNV Vessel Register](https://vesselregister.dnv.com/) with **Yard** 
 |---|---|---|---|
 | Côte des Dunes | 9232527 | – | yard no., builder, length |
 
-The other 11 DNV ships are in the batch in `reports/next_quickstatements.txt`, not yet run.
+Ten other DNV ships are in the batch in `reports/next_quickstatements.txt`, not yet run. Transporter needed nothing from DNV.
 
 ## Bureau Veritas (5)
 
