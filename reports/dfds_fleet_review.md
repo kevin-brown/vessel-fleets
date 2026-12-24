@@ -106,8 +106,8 @@ Added to your Default environment during this review: `www.dfds.com`, `assets.ct
 
 | Ship | IMO | Former names not on Wikidata |
 |---|---|---|
-| Ark Futura (screenshot received) | [9129598](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9129598) | Dana Futura, Tor Futura |
-| Aspendos Seaways (screenshot received) | [9322425](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9322425) | UN Pendik |
+| Ark Futura (history not yet seen) | [9129598](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9129598) | Dana Futura, Tor Futura |
+| Aspendos Seaways (history not yet seen) | [9322425](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9322425) | UN Pendik |
 | Assos Seaways | [9293416](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9293416) | Saffet Ulusoy |
 | Britannia Seaways | [9153032](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9153032) | Tor Britannia |
 | Côte des Dunes | [9232527](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9232527) | Rodin |
@@ -137,7 +137,7 @@ The last column lists other gaps GISIS could fill.
 | Begonia Seaways | [9262089](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9262089) | owner |
 | Ciudad de Valencia | [9869722](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9869722) | owner |
 | Côte d'Albâtre | [9320128](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9320128) | owner |
-| Côte d'Opale | [9858321](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9858321) | call sign, MMSI |
+| Côte d'Opale | [9858321](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9858321) | MMSI |
 | Delft Seaways | [9293088](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9293088) | owner |
 | Dover Seaways | [9318345](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9318345) | owner |
 | Ficaria Seaways | [9320568](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9320568) | owner |
@@ -161,7 +161,7 @@ The last column lists other gaps GISIS could fill.
 | Tulipa Seaways | [9809100](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9809100) | MMSI, owner |
 | Victoria Seaways | [9350721](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9350721) | owner |
 
-### 3. Flag already dated, other gaps (6)
+### 3. Flag already dated, other gaps (5)
 
 | Ship | IMO | Missing |
 |---|---|---|
@@ -169,7 +169,6 @@ The last column lists other gaps GISIS could fill.
 | Fadiq | [9809590](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9809590) | MMSI, owner |
 | Levante Jet | [9722819](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9722819) | call sign |
 | Paqize | [9457206](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9457206) | former names (Mercia) |
-| Sirena Seaways | [9212163](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9212163) | former names (Dana Sirena, Baie de Seine) |
 | Tarifa Jet | [9150999](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9150999) | former names (Sicilia Jet, Pescara Jet) |
 
-The other 13 ships have a dated flag and nothing else that GISIS would add, apart from owner or build date.
+The other 14 ships have a dated flag and nothing else that GISIS would add, apart from owner or build date.
