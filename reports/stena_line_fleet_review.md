@@ -2,21 +2,21 @@
 
 ## Ship list
 
-23 of these 34 ships lack something on Wikidata that a classification society register (DNV, Lloyd's Register, ABS, Bureau Veritas, RINA, ClassNK) could supply. Classes are from the [IACS vessels in class](https://iacs.org.uk/membership/vessels-in-class) file of 17 December 2026. Ships with something to look up are listed first, grouped by society.
+19 of these 34 ships still need something on Wikidata that a classification society register (DNV, Lloyd's Register, ABS, Bureau Veritas, RINA, ClassNK) could supply. Classes are from the [IACS vessels in class](https://iacs.org.uk/membership/vessels-in-class) file of 17 December 2026. Ships with something to look up are listed first, grouped by society.
 
 These registers generally do not date flag changes, so they are unlikely to fill the flag date gaps: the start of the current flag for Stena Danica, Stena Jutlandica, Skåne, Stena Transporter, Mistral and Mega Serena, and earlier periods for Stena Ebba, Stena Hibernia and Mecklenburg-Vorpommern.
 
 | Ship | IMO | Class | To look up in the class register |
 |---|---|---|---|
-| Mistral | 9183788 | DNV | official name, port of registry |
-| Stena Connecta | 1033133 | DNV | call sign, port of registry, builder, yard number, gross tonnage, length |
-| Stena Danica | 7907245 | DNV | builder |
-| Stena Ebba | 9863003 | DNV | official name, call sign, MMSI, yard number |
+| Mistral | 9183788 | DNV | Read from DNV, in the batch |
+| Stena Connecta | 1033133 | DNV | Read from DNV, in the batch |
+| Stena Danica | 7907245 | DNV | Read from DNV, in the batch |
+| Stena Ebba | 9863003 | DNV | Read from DNV, in the batch; MMSI still missing |
 | Stena Edda | 9807308 | DNV | official name, builder, yard number |
 | Stena Embla | 9807322 | DNV | port of registry, yard number |
-| Stena Estelle | 9862994 | DNV | official name, call sign, MMSI, yard number |
+| Stena Estelle | 9862994 | DNV | official name, call sign, MMSI |
 | Stena Estrid | 9807293 | DNV | official name, builder, yard number |
-| Stena Futura | 1033054 | DNV | official name, call sign, yard number |
+| Stena Futura | 1033054 | DNV | official name, call sign, yard number (Wikidata has "WO320", likely W0320) |
 | Mecklenburg-Vorpommern | 9131797 | Lloyd's Register | yard number |
 | Stena Britannica | 9419175 | Lloyd's Register | port of registry |
 | Stena Flavia | 9417919 | Lloyd's Register | port of registry |
@@ -98,6 +98,14 @@ These ships are no longer in the fleet.
 
 - Stena Shipper (IMO 9503639) still shows an Italian flag on Wikidata. EU MRV for 2025 gives Odense.
 - Stena Europe (IMO 7901760) shows a UK flag. EU MRV gives Limassol.
+
+## DNV batch
+
+`reports/next_quickstatements.txt` has 28 lines for Mistral, Stena Connecta, Stena Ebba and Stena Danica, from their DNV register pages. It has **not** been run. It adds missing values and puts DNV references on values that had none.
+
+- **Builders:** Stena Connecta and Danica get the Wikidata items for the Weihai shipyard and for Normed (Chantiers du Nord et de la Méditerranée). Both are my matching of DNV's wording.
+- **Stena Danica's tonnage is unchanged:** DNV gives 29,289, Wikidata has 28,727 with no reference. It needs your decision.
+- **Yard numbers:** an earlier version of the list said Ebba, Estelle and Futura lacked one. It is on their builder statement.
 
 ## Next
 
