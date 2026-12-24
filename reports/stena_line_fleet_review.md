@@ -1,14 +1,8 @@
-# Stena Line fleet review, 24 December 2026
+# Stena Line fleet: still to source, 24 December 2026
 
-## To look up in class registers
+## Lloyd's Register
 
-8 of the 34 ships still need something from the register of their classification society. Classes are from the [IACS vessels in class](https://iacs.org.uk/membership/vessels-in-class) file of 17 December 2026. The DNV and RINA pages read so far show no MMSI, so a missing MMSI is noted but not counted.
-
-These registers generally do not date flag changes, so they are unlikely to fill the flag date gaps: an earlier period for Stena Hibernia (the GISIS batch filled the other gaps).
-
-### Lloyd's Register (8)
-
-| Ship | IMO | To look up |
+| Ship | IMO | Needed |
 |---|---|---|
 | Mecklenburg-Vorpommern | 9131797 | yard number |
 | Stena Britannica | 9419175 | port of registry |
@@ -19,147 +13,22 @@ These registers generally do not date flag changes, so they are unlikely to fill
 | Stena Superfast VII | 9198941 | port of registry |
 | Stena Superfast VIII | 9198953 | port of registry |
 
-## Other ships
+## IMO GISIS
 
-| Ship | IMO | Class | Status |
-|---|---|---|---|
-| Stena Freighter | 9188221 | Bureau Veritas | nothing missing |
-| Mistral | 9183788 | DNV | updated from the register |
-| Stena Connecta | 1033133 | DNV | updated from the register |
-| Stena Danica | 7907245 | DNV | updated from the register |
-| Stena Ebba | 9863003 | DNV | updated from the register |
-| Stena Edda | 9807308 | DNV | updated from the register |
-| Stena Embla | 9807322 | DNV | updated from the register |
-| Stena Estelle | 9862994 | DNV | updated from the register |
-| Stena Estrid | 9807293 | DNV | updated from the register |
-| Stena Foreteller | 9214666 | DNV | nothing missing |
-| Stena Futura | 1033054 | DNV | updated from the register |
-| Skåne | 9133915 | Lloyd's Register | nothing missing |
-| Stena Adventurer | 9235529 | Lloyd's Register | nothing missing |
-| Stena Baltica | 9329851 | Lloyd's Register | nothing missing |
-| Stena Forerunner | 9227259 | Lloyd's Register | nothing missing |
-| Stena Germanica | 9145176 | Lloyd's Register | nothing missing |
-| Stena Hollandica | 9419163 | Lloyd's Register | nothing missing |
-| Stena Nordica | 9215505 | Lloyd's Register | nothing missing |
-| Stena Scandica | 9329849 | Lloyd's Register | nothing missing |
-| Stena Scandinavica | 9235517 | Lloyd's Register | nothing missing |
-| Stena Spirit | 7907661 | Lloyd's Register | nothing missing |
-| Stena Transit | 9469388 | Lloyd's Register | nothing missing |
-| Stena Transporter | 9469376 | Lloyd's Register | nothing missing |
-| Mega Serena (former) | 7907659 | RINA | updated from the register |
-| Stena Forwarder | 9645396 | RINA | updated from the register |
-| Stena Horizon | 9332559 | RINA | updated from the register; Danish port of registry not on RINA yet |
+The flag history on Wikidata starts some years after the ship was built. The links need a GISIS login.
 
-## Result
+| Ship | IMO | Needed |
+|---|---|---|
+| [Stena Freighter](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9188221) | 9188221 | flags from 1999 to 2015 |
+| [Stena Hibernia](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9121637) | 9121637 | flags from 1996 to 2008 |
+| [Stena Nordica](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9215505) | 9215505 | flags from 2000 to 2004 |
+| [Stena Scotia](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9121625) | 9121625 | flags from 1996 to 2008 |
+| [Stena Spirit](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7907661) | 7907661 | flags from 1983 to 2011 |
 
-- The current list (32 ships) matches the ships on Stena Line's own [fleet page](https://stenaline.com/about-us/our-ships/) except for one: **Mistral** (IMO 9183788), chartered from Godby Shipping, is missing.
-- I found no ship on the list that should come off, and no current flag that needs changing.
-- The batch of 60 lines on 18 ships has been run as [batch 91219](https://qs-dev.toolforge.org/batch/91219/) and verified: all 60 lines are on Wikidata.
+## Other sources
 
-## What the batch did
-
-| Change | Ships |
-|---|---|
-| Adds Stena Line as operator | Mistral |
-| Adds or dates flag periods | Stena Hollandica, Britannica, Transit, Adventurer, Estrid, Estelle, Ebba, Scandinavica, Flavia, Hibernia, Mecklenburg-Vorpommern, Germanica, Forwarder |
-| Adds or dates official names, including former names | Stena Flavia, Horizon, Scandinavica, Germanica, Spirit, Hibernia |
-| Adds a company-page reference to unreferenced operator statements | Stena Transporter, Transit, Estrid, Estelle, Ebba, Hollandica, Scandinavica, Flavia, Horizon, Forwarder |
-| Adds an EU MRV reference to the flag | Mistral |
-| Changes the deprecated Stena Line operator and owner statements to normal rank, ended 17 November 2025 | Mega Serena (ex Stena Vision) |
-| Changes the deprecated Swedish flag to normal rank, ended June 2021, and adds the Cyprus period that followed | Mega Serena |
-
-It changed no current flag. The only change of current operator was Mistral's.
-
-## Judgement calls
-
-- **Mistral is added although it is leaving.** Stena Line [said on 15 October](https://news.cision.com/stena-line/r/stena-line-to-acquire-vessel-and-make-changes-to-its-network,c4408974) it goes back at the end of the year. It is still on the company's route page today. Once it has left, its operator statement needs an end date.
-- **Stena Germanica's Swedish flag of 2001 is left out.** Equasis lists it, but Fakta om Fartyg shows it was registered and struck off the same day.
-- **Flag dates otherwise come mostly from [Fakta om Fartyg](https://www.faktaomfartyg.se)**, a Swedish ship history site, not from Equasis. If Equasis disagrees, Equasis wins.
-- **Inferences from that source:**
-  - Stena Adventurer's UK start date rests on "home port London" at delivery.
-  - Stena Estrid's first flag is given as Welsh, home port Cardiff, which I recorded as the United Kingdom.
-  - Mecklenburg-Vorpommern's German period has an end date only.
-- **Source typo:** the Stena Transit page gives IMO 9469398. The ship is 9469388. The name, build date and Dutch flag match.
-- **Mega Serena (IMO 7907659)** is the only ship with a deprecated Stena Line operator statement. The batch removes the "obsolete" reason from its three deprecated statements. Sources are [Fakta om Fartyg](https://www.faktaomfartyg.se/stena_germanica_1987.htm) and EU MRV.
-  - The operator dates run from 7 April 1987, when the ship entered service, to the sale to Corsica Ferries on 17 November 2025.
-  - The June 2021 flag change is inferred: the register gives the move to a Cyprus company that month, and EU MRV shows Karlskrona for 2020 and Limassol from 2021.
-  - The Cyprus period ending in November 2025 is inferred from the sale. The Italian flag keeps no start date.
-- **Company pages were not used for flags.** Some are out of date (Stena Foreteller shows Danish, Stena Horizon Italian).
-- **Stena Horizon's Danish flag from December 2026** is already sourced to Equasis on Wikidata. The Ferry Site still shows Cyprus. I left it as it is.
-
-## Left out of the fleet
-
-| Ship | Why |
-|---|---|
-| Aurora Botnia | Run by Wasaline, which Stena Line bought in February 2026 and keeps as its own brand. It stays a separate operator, as you decided |
-| Morocco Star, Morocco Sun, Stena Europe | Africa Morocco Link, where Stena Line holds [49 percent](https://news.cision.com/stena-line/r/new-managing-director-for-aml-appointed,c4127177) |
-| Thuleland | Charter ended; The Ferry Site gives 6 December |
-| Drotten | [Chartered](https://news.cision.com/stena-line/r/stena-line-charters-ms-drotten-from-gotlandsbolaget,c4438663) from early January 2027, so not yet |
-| Stena Forecaster, Stena Shipper | Stena RoRo ships working for CMA CGM and CoTuNav |
-| Stena Nautica, Stena Vinga | Sold in 2026 |
-| Color Line's ships | The purchase awaits regulatory approval, and Color Line is to stay a separate business |
-
-## Noticed but not changed
-
-These ships are no longer in the fleet.
-
-- Stena Shipper and Stena Europe showed out-of-date flags. The GISIS batch corrected both.
-
-## Class register batch
-
-A batch of 102 lines for twelve ships, from DNV (Mistral, Stena Connecta, Ebba, Danica, Edda, Embla, Estelle, Estrid, Futura) and RINA (Mega Serena, Stena Forwarder, Horizon) register pages, was run as [batch 91241](https://qs-dev.toolforge.org/batch/91241/). All 102 are on Wikidata.
-
-- **Builders:** Normed (Chantiers du Nord et de la Méditerranée) for Stena Danica, and the Weihai shipyard item for Connecta, Edda, Embla, Estrid and Futura. These are my matching of DNV's wording.
-- **Mega Serena's old Swedish call sign and MMSI** got an end date of June 2021. I inferred it from when the Swedish flag ended. RINA gives no current MMSI.
-- **Stena Horizon:** the RINA page is the November 2026 edition and shows the Cyprus registry. Port Limassol and call sign 5BPH6 were added as past values, September 2024 to December 2026, and the old Italian call sign IBPT was ended at September 2024. The dates come from the flag history, not from RINA.
-- **RINA links:** matched to ships by the order you sent them.
-- **Figures replaced:** the batch removed these unreferenced values and added the register's, with its reference.
-
-| Ship | Value | Wikidata | Register |
-|---|---|---|---|
-| Stena Danica | gross tonnage | 28,727 | 29,289 (DNV) |
-| Stena Danica | length (m) | 155 | 154.89 (DNV) |
-| Mega Serena | gross tonnage | 39,191 | 39,196 (RINA) |
-| Stena Forwarder | gross tonnage | 21,970 | 21,966 (RINA) |
-| Stena Horizon | gross tonnage | 27,552 | 27,522 (RINA) |
-| Stena Horizon | length (m) | 186 | 186.54 (RINA) |
-| Stena Edda | length (m) | 214.4 | 214.45 (DNV) |
-| Stena Embla | gross tonnage | 40500 | 41671 (DNV) |
-| Stena Embla | length (m) | 215 | 214.481 (DNV) |
-| Stena Embla | builder | China Merchants Group | China Merchants Jinling Shipyard (Weihai), yard no. W0266 (DNV) |
-| Stena Estrid | gross tonnage | 40500 | 41671 (DNV) |
-| Stena Estrid | length (m) | 215 | 214.5 (DNV) |
-| Stena Futura | builder | China Merchants Shipbuilding Industry Group, yard no. WO320 | China Merchants Jinling Shipyard (Weihai), yard no. W0320 (DNV) |
-
-- **Kept:** the Mega Serena and Forwarder lengths, which already have references and differ from RINA by a few centimetres.
-- **Stena Danica** also got DNV's build date, 11 February 1983.
-- **Yard numbers:** an earlier version of the list said Ebba, Estelle and Futura lacked one. It is on their builder statement.
-
-## IMO GISIS batch
-
-A batch of 144 lines, covering fifteen ships from their IMO GISIS records, plus the Stena Embla name fix below, was run as [batch 91266](https://qs-dev.toolforge.org/batch/91266/). All 144 are on Wikidata.
-
-| Ship | Main change |
-|---|---|
-| Skåne, Mistral, Stena Danica, Stena Jutlandica, Stena Transporter | Dates the current flag. Transporter also gets its earlier UK flag |
-| Stena Ebba, Mecklenburg-Vorpommern | Adds or dates the earlier flag |
-| Stena Forwarder, Stena Jutlandica, Stena Hollandica | Former names by month |
-| Stena Estelle, Stena Horizon, Stena Transit | References, identifiers and build month |
-| Mega Serena | Name history, Italian flag from December 2025, current MMSI |
-| Stena Shipper | Full flag and name history. The current flag becomes Danish |
-| Stena Europe | Full flag and name history. The current flag becomes Cyprus |
-
-Judgement calls:
-
-- **Dates GISIS does not state** were inferred: the end of each flag or name from the start of the next, and the end of old call signs and MMSIs from the flag change.
-- **Mega Serena's Cyprus flag** was moved to end December 2025, when GISIS starts the Italian one. Wikidata had November.
-- **Entries replaced within the same month were left out:** Mega Serena's "Stena Scandinavica", a Swedish entry for Stena Hollandica, a Marshall Islands entry and a Malta entry for Stena Shipper.
-- **Mecklenburg-Vorpommern:** GISIS shows no MMSI. The old German one was ended at July 2021 and no new one was added.
-- **Skåne's gross tonnage** goes from 42,800, sourced only to Wikipedia, to 42,705.
-- **Duplicate names:** the earlier DNV batch gave Stena Danica and Stena Embla a second copy of their name. This batch removed it.
-- **Owners are unchanged.**
-- **Links:** the addresses follow the pattern of the one you sent for Skåne.
-
-## Next
-
-- After 31 December, end Mistral's Stena Line operator statement once its return is confirmed.
+| Ship | IMO | Needed |
+|---|---|---|
+| Mecklenburg-Vorpommern | 9131797 | current MMSI (GISIS shows none) |
+| Mistral | 9183788 | confirmation of its return to Godby Shipping after 31 December, to end the Stena Line operator statement |
+| Stena Horizon | 9332559 | Danish port of registry (RINA's November 2026 edition still shows Cyprus) |
