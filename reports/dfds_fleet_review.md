@@ -12,7 +12,7 @@ Sign in to GISIS, then open each IMO link. Open the name, flag and owner dropdow
 |---|---|---|
 | Princess Seaways | [8502391](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8502391) | name, flag, MMSI |
 | King Seaways | [8502406](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8502406) | flag, MMSI |
-| Transporter | [8820858](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8820858) | owner, MMSI |
+| Transporter | [8820858](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8820858) | MMSI |
 | Patria Seaways | [8917390](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8917390) | name, call sign, MMSI, tonnage |
 | Caesarea Trader | [9117985](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9117985) | MMSI |
 | Eos | [9132014](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9132014) | MMSI |
@@ -48,20 +48,6 @@ Wikidata's figure has no source. Fakta om Fartyg gives another, but may predate 
 | Primula Seaways | 231 | 229.8 |
 | Selandia Seaways | 197.02 | 195 |
 | Sumela Seaways | 223.3 | 193 |
-| Ship | IMO | Missing | Needs a source |
-|---|---|---|---|
-| Hafnia Sea | 9357602 | owner | MMSI |
-| King Seaways | 8502406 | – | flag, MMSI |
-| Marhaba Seaways | 9281322 | owner | MMSI |
-| Princess Seaways | 8502391 | – | name, flag, MMSI |
-| Transporter | 8820858 | owner | MMSI |
-| Patria Seaways | 8917390 | – | name |
-| Regina Seaways | 9458535 | – | flag, call sign, MMSI |
-| Ceuta Jet | 9174323 | – | MMSI |
-| Belgia Seaways | 9188233 | – | MMSI |
-| Eos | 9132014 | – | MMSI |
-| Sirena Seaways | 9212163 | – | MMSI |
-| Caesarea Trader | 9117985 | – | MMSI |
 
 ## 4. Still for me to do
 
@@ -73,6 +59,6 @@ Wikidata's figure has no source. Fakta om Fartyg gives another, but may predate 
 | Missing or unsourced | Ships |
 |---|---|
 | Port (former ports for King and Princess) | Princess Seaways, King Seaways, Botnia Seaways, Corbière Seaways |
-| Builder | Patria Seaways, Tarifa Jet, Côte des Dunes, Corbière Seaways, Luna Seaways, Côte d'Opale |
-| Yard number | Tarifa Jet, Botnia Seaways, Ark Germania, Luna Seaways, Côte d'Opale |
+| Builder | Patria Seaways, Côte des Dunes, Corbière Seaways, Luna Seaways, Côte d'Opale |
+| Yard number | Botnia Seaways, Ark Germania, Luna Seaways, Côte d'Opale |
 | Length | Gallipoli Seaways, Artemis Seaways |

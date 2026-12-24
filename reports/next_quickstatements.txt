@@ -259,3 +259,5 @@ Q83646969|P2043|193U11573|S854|"https://www.faktaomfartyg.se/und_birlik_2002.htm
 Q112861863|P532|Q406|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
 Q112861863|P617|"713"|S854|"https://www.faktaomfartyg.se/und_ege_2001.htm"|S1476|sv:"M/S UND EGE (2001)"|S813|+2026-12-24T00:00:00Z/11
 Q112861863|P176|Q323531|S854|"https://www.faktaomfartyg.se/und_ege_2001.htm"|S1476|sv:"M/S UND EGE (2001)"|S813|+2026-12-24T00:00:00Z/11
+Q5635933|P617|"043"|S854|"https://vesselregister.dnv.com/vesselregister/details/19455"|S1476|en:"DNV Vessel Register: TARIFA JET (IMO 9150999)"|S813|+2026-12-24T00:00:00Z/11
+Q5635933|P176|Q913741|S854|"https://vesselregister.dnv.com/vesselregister/details/19455"|S1476|en:"DNV Vessel Register: TARIFA JET (IMO 9150999)"|S813|+2026-12-24T00:00:00Z/11
