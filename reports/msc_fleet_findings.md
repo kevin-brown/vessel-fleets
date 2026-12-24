@@ -59,6 +59,8 @@ A lookup would likely add most of these.
 | 9038907 | MSC Roberta |
 | 8714205 | MSC Sabrina |
 
+Also in this group, with no Wikidata item: MSC Maputo (IMO 9967263).
+
 ### 3. MSC name, but another company in the record (25)
 
 Each may be a charter to add. Equasis shows the owner and manager, not always the charterer, so a tonnage provider's fleet list may also be needed.
@@ -201,11 +203,10 @@ Equasis would also date the changes the batch records as "unknown value" (rename
 
 ## Summary
 
-- The scraper listed 35 ships. Reports citing Alphaliner put MSC's fleet at [about 1,030](https://www.elestrechodigital.com/en/carrier-ranking/msc), so most of it is missing.
-- The batch adds MSC as operator to **238 ships** already on Wikidata.
-- It records **23 ships** as scrapped, renames **53**, and corrects or adds flags.
-- After the batch runs, the spider should list about **269 ships**.
-- Even then, roughly three quarters of the fleet will still be missing. Most of those probably have no Wikidata item; creating items is not part of this batch.
+- The scraper listed 35 ships. Reports citing Alphaliner put MSC's fleet at [about 1,030](https://www.elestrechodigital.com/en/carrier-ranking/msc).
+- The batch adds MSC as operator to **238 existing items** and creates **108 new ones**.
+- It records **23 ships** as scrapped, renames ships, corrects flags and updates **12 former ships**.
+- After the batch runs, the spider should list about **377 ships**, still well under half of the reported fleet. EU reports only cover ships calling in Europe, and many chartered ships don't carry MSC names.
 
 The batch passes `fleet.py lint`. It was previewed against data from the Wikidata query service, because the item API was rate-limiting: 0 failing lines, no new problems.
 
@@ -682,6 +683,142 @@ Probably sold or returned. None is in the old list.
 ### No 2025 EU record and no other evidence (241)
 
 These Wikidata items carry an MSC name or MSC manager but were not confirmed. Many are old and may be scrapped or sold; others may simply not have called in Europe.
+
+## Ships with no Wikidata item (108 to create)
+
+Each is a container ship in the 2025 EU report with an MSC name and an MSC ship manager, with no Wikidata item under its IMO number. The batch creates them. The operator evidence has the same limit as judgement call 1.
+
+| IMO | Ship | Flag | Source |
+|---|---|---|---|
+| 1013169 | MSC Serena | Monrovia | EU report 2025 |
+| 1016654 | MSC Leila | Monrovia | EU report 2025 |
+| 1016666 | MSC Insa | Monrovia | EU report 2025 |
+| 1016680 | MSC Edna | Monrovia | EU report 2025 |
+| 1016692 | MSC Adele | Monrovia | EU report 2025 |
+| 9308625 | MSC Luna F | Madeira | EU report 2025 |
+| 9330226 | MSC Abigail F | Monrovia | EU report 2025 |
+| 9540065 | MSC Audrey | Monrovia | EU report 2025 |
+| 9540077 | MSC Martina Maria | Monrovia | EU report 2025 |
+| 9785445 | MSC Carole | Monrovia | EU report 2025 |
+| 9785457 | MSC Rayshmi | Monrovia | EU report 2025 |
+| 9785469 | MSC Eugenia | Liberia | US Coast Guard 2026 |
+| 9785471 | MSC Cassandre | Monrovia | EU report 2025 |
+| 9785483 | MSC Alanya | Monrovia | EU report 2025 |
+| 9839466 | MSC Mia | Panama | EU report 2025 |
+| 9842102 | MSC Kanoko | Monrovia | EU report 2025 |
+| 9857157 | MSC Orion | Madeira | EU report 2025 |
+| 9896983 | MSC Apolline | Monrovia | EU report 2025 |
+| 9896995 | MSC Amelia | Monrovia | EU report 2025 |
+| 9897016 | MSC Michelle | Monrovia | EU report 2025 |
+| 9897028 | MSC Allegra | Monrovia | EU report 2025 |
+| 9908059 | MSC Virginia | Monrovia | EU report 2025 |
+| 9927251 | MSC Fatma | Liberia | US Coast Guard 2026 |
+| 9927275 | MSC Sofia | Monrovia | EU report 2025 |
+| 9927287 | MSC Daria | Monrovia | EU report 2025 |
+| 9927299 | MSC Kayley | Monrovia | EU report 2025 |
+| 9929431 | MSC Michel Cappellini | Monrovia | EU report 2025 |
+| 9930052 | MSC Raya | Monrovia | EU report 2025 |
+| 9930064 | MSC Nicola Mastro | Monrovia | EU report 2025 |
+| 9930947 | MSC Berangere | Monrovia | EU report 2025 |
+| 9930959 | MSC Darlene | Monrovia | EU report 2025 |
+| 9930961 | MSC C. Montaine | Monrovia | EU report 2025 |
+| 9931288 | MSC Turkiye | Monrovia | EU report 2025 |
+| 9931290 | MSC Micol | Monrovia | EU report 2025 |
+| 9932036 | MSC Calypso | Monrovia | EU report 2025 |
+| 9932048 | MSC Taylor | Liberia | US Coast Guard 2026 |
+| 9932050 | MSC Monica Cristina | Monrovia | EU report 2025 |
+| 9932062 | MSC Freya | Monrovia | EU report 2025 |
+| 9932919 | MSC Azra | Madeira | EU report 2025 |
+| 9932921 | MSC Adya | Madeira | EU report 2025 |
+| 9934747 | MSC Mariella | Monrovia | EU report 2025 |
+| 9936616 | MSC Gemma | Monrovia | EU report 2025 |
+| 9936630 | MSC Mette | Monrovia | EU report 2025 |
+| 9936642 | MSC China | Monrovia | EU report 2025 |
+| 9946726 | MSC Orsola | Monrovia | EU report 2025 |
+| 9946738 | MSC Gioia Tauro | Monrovia | EU report 2025 |
+| 9946879 | MSC Carmelita | Liberia | US Coast Guard 2026 |
+| 9947134 | MSC Giusy | Monrovia | EU report 2025 |
+| 9947146 | MSC Anita | Monrovia | EU report 2025 |
+| 9947172 | MSC Viola | Liberia | US Coast Guard 2026 |
+| 9954735 | MSC Eleonore | Monrovia | EU report 2025 |
+| 9954759 | MSC Stacey | Monrovia | EU report 2025 |
+| 9954761 | MSC Olivia | Monrovia | EU report 2025 |
+| 9955789 | MSC Nahara | Monrovia | EU report 2025 |
+| 9957347 | MSC Thais | Monrovia | EU report 2025 |
+| 9957359 | MSC Rose | Monrovia | EU report 2025 |
+| 9962536 | MSC Maura | Monrovia | EU report 2025 |
+| 9962548 | MSC Ilenia | Monrovia | EU report 2025 |
+| 9962550 | MSC Iva | Monrovia | EU report 2025 |
+| 9962574 | MSC Marie | Monrovia | EU report 2025 |
+| 9962586 | MSC Ilaria | Monrovia | EU report 2025 |
+| 9962598 | MSC Lorenza | Monrovia | EU report 2025 |
+| 9962603 | MSC Elenoire | Monrovia | EU report 2025 |
+| 9962615 | MSC Simona | Monrovia | EU report 2025 |
+| 9963592 | MSC Annabella | Monrovia | EU report 2025 |
+| 9963607 | MSC Nerano | Monrovia | EU report 2025 |
+| 9963633 | MSC Ischia | Monrovia | EU report 2025 |
+| 9964194 | MSC Mariagrazia | Monrovia | EU report 2025 |
+| 9964209 | MSC Napoli | Monrovia | EU report 2025 |
+| 9964211 | MSC Rome | Monrovia | EU report 2025 |
+| 9964235 | MSC Milan | Monrovia | EU report 2025 |
+| 9964247 | MSC Catania | Monrovia | EU report 2025 |
+| 9966934 | MSC Jiani | Monrovia | EU report 2025 |
+| 9966946 | MSC Yuxin | Monrovia | EU report 2025 |
+| 9967005 | MSC Kyungmin | Monrovia | EU report 2025 |
+| 9968279 | MSC Mariacristina | Monrovia | EU report 2025 |
+| 9968281 | MSC Carmela | Monrovia | EU report 2025 |
+| 9968293 | MSC Dolette | Monrovia | EU report 2025 |
+| 9968308 | MSC Josefina | Monrovia | EU report 2025 |
+| 9968310 | MSC Marie Leslie | Monrovia | EU report 2025 |
+| 9968322 | MSC Salerno | Monrovia | EU report 2025 |
+| 9974474 | MSC Cote D'Ivoire | Liberia | US Coast Guard 2026 |
+| 9974498 | MSC Cameroon | Monrovia | EU report 2025 |
+| 9974503 | MSC Ghana | Monrovia | EU report 2025 |
+| 9974539 | MSC Gabon | Liberia | US Coast Guard 2026 |
+| 9974541 | MSC Nigeria | Monrovia | EU report 2025 |
+| 9974565 | MSC Benin | Monrovia | EU report 2025 |
+| 9975557 | MSC Pantera | Monrovia | EU report 2025 |
+| 9975569 | MSC Lyon | Liberia | US Coast Guard 2026 |
+| 9975583 | MSC Le Havre | Monrovia | EU report 2025 |
+| 9975595 | MSC Marseille | Liberia | US Coast Guard 2026 |
+| 9975600 | MSC Calais | Liberia | US Coast Guard 2026 |
+| 9978729 | MSC Angola | Monrovia | EU report 2025 |
+| 9978731 | MSC Tanzania | Liberia | US Coast Guard 2026 |
+| 9978937 | MSC Flora | Monrovia | EU report 2025 |
+| 9978949 | MSC Muge | Monrovia | EU report 2025 |
+| 9978951 | MSC Hortense | Liberia | US Coast Guard 2026 |
+| 9983669 | MSC Tema VIII | Monrovia | EU report 2025 |
+| 9983683 | MSC Takoradi VIII | Madeira | EU report 2025 |
+| 9987275 | MSC Siena | Monrovia | EU report 2025 |
+| 9987287 | MSC Verona | Monrovia | EU report 2025 |
+| 9987299 | MSC Olbia | Monrovia | EU report 2025 |
+| 9987316 | MSC Germany | Monrovia | EU report 2025 |
+| 9987328 | MSC San Francisco | Liberia | US Coast Guard 2026 |
+| 9987330 | MSC Alessia | Monrovia | EU report 2025 |
+| 9987342 | MSC Savannah | Monrovia | EU report 2025 |
+| 9987354 | MSC Linzie | Monrovia | EU report 2025 |
+| 9987366 | MSC Grace | Monrovia | EU report 2025 |
+
+Left out, as only seen in 2024: MSC Maputo (IMO 9967263).
+
+## Former ships updated
+
+| IMO | Was | Now | Company in 2025 | MSC operator statement |
+|---|---|---|---|---|
+| 9064748 | MSC Lara | Med Beykoz | MEDLOG SHIPPING S.A. | no MSC statement to end |
+| 9135638 | MSC Jeanne | Med Mersin | MEDLOG SHIPPING S.A. | no MSC statement to end |
+| 9141780 | MSC Giannina | Med Trabzon | MEDLOG SHIPPING S.A. | no MSC statement to end |
+| 9148025 | MSC Anahita | Med Aydin | MEDLOG SHIPPING S.A. | no MSC statement to end |
+| 9295373 | MSC Shanghai | Santa Viola | Kommanditgesellschaft MS "SANTA VIOLA" Offen Reederei GmbH & Co. | no MSC statement to end |
+| 9320441 | MSC Carouge | Jolly Verde | Ignazio Messina & C. S.p.A. | no MSC statement to end |
+| 9447861 | MSC Filomena | Rome Express | Ernst Russ Schiff VI GmbH & Co. KG | no MSC statement to end |
+| 9453298 | MSC Cristiana | Gold Hoshi | MSC SHIPMANAGEMENT LIMITED | kept: still MSC-managed |
+| 9463205 | MSC Immacolata | Gold Kochav | MSC Shipmanagement Ltd | kept: still MSC-managed |
+| 9618276 | MSC Agrigento | Ruby Tower | Zodiac Maritime Ltd | MSC statement ended |
+| 9618288 | MSC Alghero | Emerald Tower | Zodiac Maritime Ltd | MSC statement ended |
+| 9618290 | MSC Adelaide | Sapphire Tower | Zodiac Maritime Ltd | MSC statement ended |
+
+MSC operator statements are also ended on 10 scrapped ships. All end dates are "unknown value".
 
 ## Sources
 
