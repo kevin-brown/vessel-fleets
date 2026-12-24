@@ -951,7 +951,6 @@ Q52350391|Len|"MSC Suape VII"
 Q52350391|Lga|"MSC Suape VII"
 Q52350391|Lnb|"«MSC Suape VII»"
 Q52350391|Aen|"CMA CGM Baudelaire"
-Q52350391|P1448|en:"Conti Lyon"|P582|somevalue|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: MSC SHIPMANAGEMENT LTD (company number 1535947)"|S813|+2026-12-24T00:00:00Z/11
 Q52350391|P1448|mul:"Conti Lyon"|P582|somevalue|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: MSC SHIPMANAGEMENT LTD (company number 1535947)"|S813|+2026-12-24T00:00:00Z/11
 Q52350391|P1448|en:"MSC Suape VII"|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: MSC SHIPMANAGEMENT LTD (company number 1535947)"|S813|+2026-12-24T00:00:00Z/11
 Q52350391|P137|Q869570|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: MSC SHIPMANAGEMENT LTD (company number 1535947)"|S813|+2026-12-24T00:00:00Z/11
@@ -4204,7 +4203,6 @@ Q141255330|P1448|en:"MSC Sixin"|S248|Q3055889|S854|"https://www.equasis.org"|S14
 Q141255330|P137|Q869570|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: MSC MEDITERRANEAN SHIPPING CO (company number 0152944)"|S813|+2026-12-24T00:00:00Z/11
 Q141255330|P8047|Q1014|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: MSC MEDITERRANEAN SHIPPING CO (company number 0152944)"|S813|+2026-12-24T00:00:00Z/11
 Q141255330|P31|Q17210|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: MSC MEDITERRANEAN SHIPPING CO (company number 0152944)"|S813|+2026-12-24T00:00:00Z/11
-Q77265550|P1448|en:"MSC Gulsun"|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: MSC MEDITERRANEAN SHIPPING CO (company number 0152944)"|S813|+2026-12-24T00:00:00Z/11
 Q77265550|P137|Q869570|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: MSC MEDITERRANEAN SHIPPING CO (company number 0152944)"|S813|+2026-12-24T00:00:00Z/11
 Q77265550|P8047|Q804|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: MSC MEDITERRANEAN SHIPPING CO (company number 0152944)"|S813|+2026-12-24T00:00:00Z/11
 Q88358422|P137|Q869570|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: MSC MEDITERRANEAN SHIPPING CO (company number 0152944)"|S813|+2026-12-24T00:00:00Z/11

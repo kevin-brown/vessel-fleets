@@ -1,6 +1,6 @@
 # MSC container fleet: findings
 
-Updated 24 December 2026. Batch 91056 has run. The new `next_quickstatements.txt` has not been run.
+Updated 24 December 2026. Batch 91056 has run. The new `next_quickstatements.txt` has not been run. It has been previewed against Wikidata with no failing lines.
 
 ## Equasis lookups needed
 
@@ -314,6 +314,11 @@ The batch ends the old flag with an unknown date. A history gives the date.
 - **Left out:** 8 ships dated after today, and GNV CRISTAL, GNV ATLAS, MSC DRAGON, MSC ORCHESTRA, MSC OCEAN ONE (not cargo ships). The future ones are worth adding once delivered.
 - **Labels in other scripts** (144) still show old names.
 - **Container loss of MSC Zoe in 2019** (Q60553742) has MSC as operator on Wikidata. It is an event, not a ship. It is unchanged.
+
+## To do by hand after running
+
+- **MSC Suape VII** (Q52350391): end the 2015 English "Conti Lyon" name statement. QuickStatements would edit the older one instead.
+- **Preferred ranks:** MSC Acapulco IV, MSC Nassau IV, MSC Rachel F and Sardinia keep a preferred rank on an ended name (Nassau IV also on an ended flag), so plain queries still return it. The batch does not change ranks.
 
 ## Sources
 
