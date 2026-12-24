@@ -4765,3 +4765,24 @@ LAST|P137|Q869570|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis
 LAST|P8047|Q1014|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: MSC MEDITERRANEAN SHIPPING CO (company number 0152944)"|S813|+2026-12-24T00:00:00Z/11
 LAST|P1448|en:"MSC Sahara XVI"|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: MSC MEDITERRANEAN SHIPPING CO (company number 0152944)"|S813|+2026-12-24T00:00:00Z/11
 LAST|P1093|155104|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: MSC MEDITERRANEAN SHIPPING CO (company number 0152944)"|S813|+2026-12-24T00:00:00Z/11
+Q84265755|P1448|en:"MSC Paola"|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: MSC SHIP MANAGEMENT HK LTD (company number 1932716)"|S813|+2026-12-24T00:00:00Z/11
+Q84265755|P137|Q869570|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: MSC SHIP MANAGEMENT HK LTD (company number 1932716)"|S813|+2026-12-24T00:00:00Z/11
+Q84265755|P8047|Q1014|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: MSC SHIP MANAGEMENT HK LTD (company number 1932716)"|S813|+2026-12-24T00:00:00Z/11
+Q84265755|P31|Q17210|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: MSC SHIP MANAGEMENT HK LTD (company number 1932716)"|S813|+2026-12-24T00:00:00Z/11
+Q83589833|P137|Q869570|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: MSC SHIP MANAGEMENT HK LTD (company number 1932716)"|S813|+2026-12-24T00:00:00Z/11
+Q83589833|P8047|Q804|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: MSC SHIP MANAGEMENT HK LTD (company number 1932716)"|S813|+2026-12-24T00:00:00Z/11
+Q52346744|P137|Q869570|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: MSC SHIP MANAGEMENT HK LTD (company number 1932716)"|S813|+2026-12-24T00:00:00Z/11
+Q52346744|P8047|Q804|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: MSC SHIP MANAGEMENT HK LTD (company number 1932716)"|S813|+2026-12-24T00:00:00Z/11
+Q83637375|P137|Q869570|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: MSC SHIP MANAGEMENT HK LTD (company number 1932716)"|S813|+2026-12-24T00:00:00Z/11
+Q83637375|P8047|Q804|P582|somevalue|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: MSC SHIP MANAGEMENT HK LTD (company number 1932716)"|S813|+2026-12-24T00:00:00Z/11
+Q83637375|P8047|Q1014|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: MSC SHIP MANAGEMENT HK LTD (company number 1932716)"|S813|+2026-12-24T00:00:00Z/11
+Q52353190|Len|"MSC Astrid III"
+Q52353190|Lde|"MSC Astrid III"
+Q52353190|Lga|"MSC Astrid III"
+Q52353190|Lnb|"«MSC Astrid III»"
+Q52353190|Aen|"MSC Astrid"
+Q52353190|P1448|en:"MSC Astrid"|P582|somevalue|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: MSC SHIP MANAGEMENT HK LTD (company number 1932716)"|S813|+2026-12-24T00:00:00Z/11
+Q52353190|P1448|mul:"MSC Astrid"|P582|somevalue|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: MSC SHIP MANAGEMENT HK LTD (company number 1932716)"|S813|+2026-12-24T00:00:00Z/11
+Q52353190|P1448|en:"MSC Astrid III"|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: MSC SHIP MANAGEMENT HK LTD (company number 1932716)"|S813|+2026-12-24T00:00:00Z/11
+Q52353190|P137|Q869570|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: MSC SHIP MANAGEMENT HK LTD (company number 1932716)"|S813|+2026-12-24T00:00:00Z/11
+Q52353190|P8047|Q804|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: MSC SHIP MANAGEMENT HK LTD (company number 1932716)"|S813|+2026-12-24T00:00:00Z/11
