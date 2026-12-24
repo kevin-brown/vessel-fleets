@@ -4,19 +4,12 @@
 
 `reports/next_quickstatements.txt` has not been run yet. Everything below assumes it will be. Send me the batch link afterwards and I will verify it.
 
-## 2. GISIS lookups (14)
+## 2. GISIS lookups (7)
 
 Sign in to GISIS, then open each IMO link. Open the name, flag and owner dropdowns.
 
 | Ship | IMO | Needed |
 |---|---|---|
-| Princess Seaways | [8502391](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8502391) | name, flag, MMSI |
-| King Seaways | [8502406](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8502406) | flag, MMSI |
-| Transporter | [8820858](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8820858) | MMSI |
-| Patria Seaways | [8917390](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8917390) | name, call sign, MMSI, tonnage |
-| Caesarea Trader | [9117985](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9117985) | MMSI |
-| Eos | [9132014](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9132014) | MMSI |
-| Ceuta Jet | [9174323](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9174323) | MMSI |
 | Belgia Seaways | [9188233](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9188233) | MMSI |
 | Botnia Seaways | [9192129](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9192129) | call sign, MMSI, tonnage |
 | Sirena Seaways | [9212163](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9212163) | MMSI |
@@ -34,5 +27,5 @@ Sign in to GISIS, then open each IMO link. Open the name, flag and owner dropdow
 | Yard number | Botnia Seaways, Ark Germania, Luna Seaways, Côte d'Opale |
 | Length | Gallipoli Seaways, Artemis Seaways |
 | Former operators | Patria, Britannia, Botnia, Sirena, Artemis, Ficaria, Corbière and Begonia Seaways |
-| Former call signs or MMSI | Begonia Seaways, Acacia Seaways, Tarifa Jet, Levante Jet |
+| Former call signs or MMSI | Begonia Seaways, Acacia Seaways, Tarifa Jet, Levante Jet, Transporter, Caesarea Trader, Eos |
 | Former owners | Côte des Dunes, Côte des Flandres |
