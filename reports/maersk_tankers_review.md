@@ -32,7 +32,7 @@ Equasis manager history may date these. A manager date is a guide, not proof of 
 
 | Ships | Gap | Action |
 |---|---|---|
-| Sea Cumulus, Altus, Caelum, Navigator, Fractus, Cirrus, Nimbus, Stratus (not on the list) | Maersk-operated period from the 2019 deal is not recorded as operator. Nimbus, Stratus and Cirrus still have their British names on Wikidata | Cirrus not yet pulled. A batch for Nimbus and Stratus is in `reports/next_quickstatements.txt`. The list is unaffected |
+| Sea Cumulus, Altus, Caelum, Navigator, Fractus, Cirrus, Nimbus, Stratus (not on the list) | Maersk-operated period from the 2019 deal is not recorded as operator. Cirrus still has its British name on Wikidata | Nimbus and Stratus names and flags were fixed in batch 91084. Cirrus needs an Equasis pull. The list is unaffected |
 | Maersk Cancun to Cyprus (9 ships) | Owner statements ended in 2020 or 2021 with no successor | Likely [sale and leaseback to CDB Leasing](https://gcaptain.com/maersk-tankers-sells-14-product-tankers-for-422-million/). We do not add leasing companies, so no action |
 
 ## Judgement calls and limits
