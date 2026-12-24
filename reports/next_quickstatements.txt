@@ -665,3 +665,29 @@ Q117023989|Aen|"Easline Ningbo"
 Q117023989|P2043|172.2U11573|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: MSC PROSPERITY II (IMO 9256418)"|S813|+2026-12-24T00:00:00Z/11
 -STATEMENT|Q117023989$C00E2C39-6D3A-410F-B459-021B2FF8939C
 Q117023989|P2049|25.1U11573|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: MSC PROSPERITY II (IMO 9256418)"|S813|+2026-12-24T00:00:00Z/11
+Q52352940|P458|"9256470"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/#/"|S1476|en:"Bureau Veritas BV Fleet: MSC QINGDAO (IMO 9256470)"|S813|+2026-12-24T00:00:00Z/11
+Q52352940|P8047|Q1014|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/#/"|S1476|en:"Bureau Veritas BV Fleet: MSC QINGDAO (IMO 9256470)"|S813|+2026-12-24T00:00:00Z/11
+Q52352940|P2317|"D5UA5"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/#/"|S1476|en:"Bureau Veritas BV Fleet: MSC QINGDAO (IMO 9256470)"|S813|+2026-12-24T00:00:00Z/11
+Q52352940|P532|Q3748|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/#/"|S1476|en:"Bureau Veritas BV Fleet: MSC QINGDAO (IMO 9256470)"|S813|+2026-12-24T00:00:00Z/11
+Q52352940|P31|Q17210|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/#/"|S1476|en:"Bureau Veritas BV Fleet: MSC QINGDAO (IMO 9256470)"|S813|+2026-12-24T00:00:00Z/11
+Q52352940|P1093|89097|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/#/"|S1476|en:"Bureau Veritas BV Fleet: MSC QINGDAO (IMO 9256470)"|S813|+2026-12-24T00:00:00Z/11
+Q52352940|P1448|en:"MSC Qingdao"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/#/"|S1476|en:"Bureau Veritas BV Fleet: MSC QINGDAO (IMO 9256470)"|S813|+2026-12-24T00:00:00Z/11
+Q52352940|P1448|en:"OOCL Qingdao"|P582|somevalue|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/#/"|S1476|en:"Bureau Veritas BV Fleet: MSC QINGDAO (IMO 9256470)"|S813|+2026-12-24T00:00:00Z/11
+Q52352940|Aen|"OOCL Qingdao"
+Q52352940|Len|"MSC Qingdao"
+Q52352940|Lmul|"MSC Qingdao"
+Q52352940|Amul|"IMO 9256470"
+Q52352940|Lnb|"«MSC Qingdao»"
+Q52352940|Anb|"OOCL Qingdao"
+-STATEMENT|Q52352940$57AC5809-39CF-46D0-93AC-83E672072240
+Q52352940|P2043|322.97U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/#/"|S1476|en:"Bureau Veritas BV Fleet: MSC QINGDAO (IMO 9256470)"|S813|+2026-12-24T00:00:00Z/11
+-STATEMENT|Q52352940$7C06AE8D-68C2-491F-846C-736438D017E1
+Q52352940|P2262|15U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/#/"|S1476|en:"Bureau Veritas BV Fleet: MSC QINGDAO (IMO 9256470)"|S813|+2026-12-24T00:00:00Z/11
+Q52354423|P1448|mul:"Conti Makalu"|S854|"https://iacs.org.uk/membership/vessels-in-class"|S1476|en:"IACS Vessels in Class, 17 December 2026: CONTI MAKALU (IMO 9286243)"|S813|+2026-12-24T00:00:00Z/11
+Q52354423|P1448|en:"MSC Texas"|P582|somevalue|S854|"https://iacs.org.uk/membership/vessels-in-class"|S1476|en:"IACS Vessels in Class, 17 December 2026: CONTI MAKALU (IMO 9286243)"|S813|+2026-12-24T00:00:00Z/11
+Q52354423|Aen|"MSC Texas"
+Q52354423|Len|"Conti Makalu"
+Q52354423|Lga|"Conti Makalu"
+Q52354423|Aga|"MSC Texas"
+Q52354423|Lnb|"«Conti Makalu»"
+Q52354423|Anb|"MSC Texas"
