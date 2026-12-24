@@ -2,46 +2,46 @@
 
 ## Ship list
 
-23 of these 34 ships lack something on Wikidata that a classification society register (DNV, Lloyd's Register, ABS, Bureau Veritas, RINA, ClassNK) could supply. I have not checked which society classes each ship.
+23 of these 34 ships lack something on Wikidata that a classification society register (DNV, Lloyd's Register, ABS, Bureau Veritas, RINA, ClassNK) could supply. Classes are from the [IACS vessels in class](https://iacs.org.uk/membership/vessels-in-class) file of 17 December 2026. Ships with something to look up are listed first, grouped by society.
 
 These registers generally do not date flag changes, so they are unlikely to fill the flag date gaps: the start of the current flag for Stena Danica, Stena Jutlandica, Skåne, Stena Transporter, Mistral and Mega Serena, and earlier periods for Stena Ebba, Stena Hibernia and Mecklenburg-Vorpommern.
 
-| Ship | IMO | To look up in its class register |
-|---|---|---|
-| Mecklenburg-Vorpommern | 9131797 | yard number |
-| Mega Serena (former) | 7907659 | official name |
-| Mistral | 9183788 | official name, port of registry |
-| Stena Britannica | 9419175 | port of registry |
-| Stena Connecta | 1033133 | call sign, port of registry, builder, yard number, gross tonnage, length |
-| Stena Danica | 7907245 | builder |
-| Stena Ebba | 9863003 | official name, call sign, MMSI, yard number |
-| Stena Edda | 9807308 | official name, builder, yard number |
-| Stena Embla | 9807322 | port of registry, yard number |
-| Stena Estelle | 9862994 | official name, call sign, MMSI, yard number |
-| Stena Estrid | 9807293 | official name, builder, yard number |
-| Stena Flavia | 9417919 | port of registry |
-| Stena Forwarder | 9645396 | call sign, MMSI |
-| Stena Futura | 1033054 | official name, call sign, yard number |
-| Stena Hibernia | 9121637 | yard number |
-| Stena Hollandica | 9419163 | official name |
-| Stena Horizon | 9332559 | port of registry |
-| Stena Jutlandica | 9125944 | port of registry |
-| Stena Scotia | 9121625 | port of registry, builder |
-| Stena Superfast VII | 9198941 | port of registry |
-| Stena Superfast VIII | 9198953 | port of registry |
-| Stena Transit | 9469388 | official name |
-| Stena Transporter | 9469376 | official name |
-| Skåne | 9133915 | – |
-| Stena Adventurer | 9235529 | – |
-| Stena Baltica | 9329851 | – |
-| Stena Forerunner | 9227259 | – |
-| Stena Foreteller | 9214666 | – |
-| Stena Freighter | 9188221 | – |
-| Stena Germanica | 9145176 | – |
-| Stena Nordica | 9215505 | – |
-| Stena Scandica | 9329849 | – |
-| Stena Scandinavica | 9235517 | – |
-| Stena Spirit | 7907661 | – |
+| Ship | IMO | Class | To look up in the class register |
+|---|---|---|---|
+| Mistral | 9183788 | DNV | official name, port of registry |
+| Stena Connecta | 1033133 | DNV | call sign, port of registry, builder, yard number, gross tonnage, length |
+| Stena Danica | 7907245 | DNV | builder |
+| Stena Ebba | 9863003 | DNV | official name, call sign, MMSI, yard number |
+| Stena Edda | 9807308 | DNV | official name, builder, yard number |
+| Stena Embla | 9807322 | DNV | port of registry, yard number |
+| Stena Estelle | 9862994 | DNV | official name, call sign, MMSI, yard number |
+| Stena Estrid | 9807293 | DNV | official name, builder, yard number |
+| Stena Futura | 1033054 | DNV | official name, call sign, yard number |
+| Mecklenburg-Vorpommern | 9131797 | Lloyd's Register | yard number |
+| Stena Britannica | 9419175 | Lloyd's Register | port of registry |
+| Stena Flavia | 9417919 | Lloyd's Register | port of registry |
+| Stena Hibernia | 9121637 | Lloyd's Register | yard number |
+| Stena Hollandica | 9419163 | Lloyd's Register | official name |
+| Stena Jutlandica | 9125944 | Lloyd's Register | port of registry |
+| Stena Scotia | 9121625 | Lloyd's Register | port of registry, builder |
+| Stena Superfast VII | 9198941 | Lloyd's Register | port of registry |
+| Stena Superfast VIII | 9198953 | Lloyd's Register | port of registry |
+| Stena Transit | 9469388 | Lloyd's Register | official name |
+| Stena Transporter | 9469376 | Lloyd's Register | official name |
+| Mega Serena (former) | 7907659 | RINA | official name |
+| Stena Forwarder | 9645396 | RINA | call sign, MMSI |
+| Stena Horizon | 9332559 | RINA | port of registry |
+| Stena Freighter | 9188221 | Bureau Veritas | – |
+| Stena Foreteller | 9214666 | DNV | – |
+| Skåne | 9133915 | Lloyd's Register | – |
+| Stena Adventurer | 9235529 | Lloyd's Register | – |
+| Stena Baltica | 9329851 | Lloyd's Register | – |
+| Stena Forerunner | 9227259 | Lloyd's Register | – |
+| Stena Germanica | 9145176 | Lloyd's Register | – |
+| Stena Nordica | 9215505 | Lloyd's Register | – |
+| Stena Scandica | 9329849 | Lloyd's Register | – |
+| Stena Scandinavica | 9235517 | Lloyd's Register | – |
+| Stena Spirit | 7907661 | Lloyd's Register | – |
 
 ## Result
 
