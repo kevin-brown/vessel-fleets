@@ -6,9 +6,6 @@ Highest priority first. For each, a screenshot of the ship history page: names, 
 
 | Priority | Ship | IMO | What it settles |
 |--:|---|---|---|
-| 1 | Hyundai Respect | 9475674 | Not on HMM list or company pages: current name, flag and manager |
-| 1 | Hyundai Smart | 9475686 | Not on HMM list or company pages: current name, flag and manager |
-| 1 | Hyundai Speed | 9475698 | Not on HMM list or company pages: current name, flag and manager |
 | 1 | Inferro | 9825415 | HMM is commercial manager only: owner and history |
 | 2 | HMM Algeciras | 9863297 | Flag change date |
 | 2 | HMM Bangkok | 9323510 | Flag change date and rename date |
@@ -81,8 +78,23 @@ Highest priority first. For each, a screenshot of the ship history page: names, 
 | 4 | HMM Turquoise | 9955296 | New item: no flag history, MMSI or tonnage |
 | 4 | HMM Vancouver | 9463085 | New item: no flag history, MMSI or tonnage |
 | 4 | Hyundai Grace | 9330721 | New item: no flag history, MMSI or tonnage |
+| 5 | Hyundai Respect | 9475674 | Likely Kota Primrose, chartered elsewhere: a screenshot would only confirm it |
+| 5 | Hyundai Smart | 9475686 | Likely Kota Plumbago, chartered elsewhere: a screenshot would only confirm it |
+| 5 | Hyundai Speed | 9475698 | Trading as Speed for Danaos: a screenshot would only confirm it |
 
-Priority 1 decides which ships belong in the fleet. 2 and 3 date changes the batch leaves undated. 4 fills in new items.
+Priority 1 decides which ships belong in the fleet. 2 and 3 date changes the batch leaves undated. 4 fills in new items. 5 only confirms what other sources show.
+
+## What other sources show
+
+Checked 24 December 2026. Trackers give leads, not references, so none of this is in the batch.
+
+| Ship | IMO | Finding | Source |
+|---|---|---|---|
+| Hyundai Respect | 9475674 | Now Kota Primrose, Danaos owned | [VesselFinder](https://www.vesselfinder.com/vessels/details/9475674) |
+| Hyundai Smart | 9475686 | Now Kota Plumbago, Danaos managed | [VesselFinder](https://www.vesselfinder.com/vessels/HYUNDAI-SMART-IMO-9475686-MMSI-241312000) |
+| Hyundai Speed | 9475698 | Speed, Danaos, Piraeus in 2024 and 2025 | [EU MRV](https://mrv.emsa.europa.eu/#public/emission-report) |
+| Inferro | 9825415 | Owner Continent Maritime, HMM commercial manager only | [MagicPort](https://magicport.ai/vessels/container/inferro-mmsi-538008946) |
+| HMM Algeciras | 9863297 | Reflag date not found. Possibly October 2023, when HMM became registered owner | [VesselFinder](https://www.vesselfinder.com/vessels/details/9863297), Equasis company page |
 
 ## Equasis lookups requested
 
