@@ -63,21 +63,13 @@ Look up on [RINA register](https://www.leonardoinfo.com/).
 | Ciudad de Valencia | 9869722 | – | length |
 | Victoria Seaways | 9350721 | – | port, yard no., builder, length |
 
-## ABS (1)
-
-Look up on [ABS Record](https://absrecord.eagle.org/#/absrecord/details).
-
-| Ship | IMO | Missing | Needs a source |
-|---|---|---|---|
-| Hafnia Sea | 9357602 | – | MMSI, length |
-
 ## IMO GISIS (9)
 
 Not yet looked up on [GISIS](https://gisis.imo.org). Open the name, flag and owner dropdowns.
 
 | Ship | IMO | Missing | Needs a source |
 |---|---|---|---|
-| Hafnia Sea | 9357602 | owner | name |
+| Hafnia Sea | 9357602 | owner | MMSI |
 | King Seaways | 8502406 | owner | flag |
 | Marhaba Seaways | 9281322 | owner | MMSI |
 | Princess Seaways | 8502391 | owner | name, flag |

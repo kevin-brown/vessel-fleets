@@ -74,3 +74,4 @@ Q3438194|P617|"437"|S854|"https://vesselregister.dnv.com/vesselregister/details/
 Q3438194|P1093|33796|S854|"https://vesselregister.dnv.com/vesselregister/details/43940"|S1476|en:"DNV Vessel Register: COTE DES DUNES (IMO 9232527)"|S813|+2026-12-24T00:00:00Z/11
 Q3438194|P2043|185U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/43940"|S1476|en:"DNV Vessel Register: COTE DES DUNES (IMO 9232527)"|S813|+2026-12-24T00:00:00Z/11
 -STATEMENT|Q3438194$B2E1C783-E86C-4E0F-BFE2-C492305F81D2
+Q52377449|P1448|en:"Tor Hafnia"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: HAFNIA SEA (IMO 9357602, class number 08213526)"|S813|+2026-12-24T00:00:00Z/11
