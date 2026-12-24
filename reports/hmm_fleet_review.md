@@ -278,102 +278,102 @@ Run as [batch 91082](https://qs-dev.toolforge.org/batch/91082/). All 805 lines w
 
 ## All 95 ships
 
-The last column is what Wikidata still lacks and a flag register may show, using the register of the country in the Flag column. It covers 86 of the 95 ships: South Korea 40, Liberia 21, Panama 12, Marshall Islands 10, Cyprus 3. The flag date is the day the ship joined that register. MMSI is left out.
+The last column is what Wikidata still lacks and a classification society's register should show. 95 of the 95 ships lack something: call sign 43, gross tonnage 36, deadweight 60, length 35, beam 94, builder 52, yard number 65, build date 34. Which society classes each ship is not listed here: the trackers checked hide it.
 
-| Ship | IMO | TEU | Flag | Built | Wikidata | Batch changes | Needed from flag register |
+| Ship | IMO | TEU | Flag | Built | Wikidata | Batch changes | Needed from class register |
 |---|---|--:|---|--:|---|---|---|
-| HAIAN OPUS | 1019113 | 1,781 | Panama | 2024 | new | create | flag date, name date, call sign, tonnage |
-| HMM ALGECIRAS | 9863297 | 23,964 | South Korea | 2019 | Q96085062 | owner, flag | flag date, name and its date |
-| HMM AMETHYST | 9944467 | 13,792 | Liberia | 2023 | Q141256356 | operator, flag, name | flag date, name date, call sign, tonnage |
-| HMM AQUAMARINE | 9944479 | 13,792 | Liberia | 2023 | new | create | flag date, name date, call sign, tonnage |
-| HMM BANGKOK | 9323510 | 6,999 | South Korea | 2007 | Q52375716 | operator, owner, flag, name | flag date, name date |
-| HMM BLESSING | 9742170 | 11,000 | South Korea | 2018 | new | create | flag date, name date, call sign, tonnage |
-| HMM CEBU | 9312418 | 2,478 | South Korea | 2005 | Q105333739 | operator, owner, flag, name | flag date, name date |
-| HMM CHITTAGONG | 9701293 | 2,194 | South Korea | 2014 | Q84264182 | operator, owner, flag, name, history | — |
-| HMM CLOVER | 9998494 | 8,540 | Panama | 2025 | new | create | flag date, name date, call sign, tonnage |
-| HMM COLOMBO | 9323508 | 6,987 | South Korea | 2007 | Q83603796 | operator, owner, flag, name | flag date, name date |
-| HMM COPENHAGEN | 9863302 | 23,964 | South Korea | 2019 | Q101934811 | owner, flag | flag date, name and its date |
-| HMM DAON | 9869227 | 16,010 | South Korea | 2021 | new | create | flag date, name date, call sign, tonnage |
-| HMM DAVAO | 9308675 | 2,378 | South Korea | 2005 | Q105321650 | operator, owner, flag, name | flag date, name date |
-| HMM DHAKA | 9658458 | 2,194 | South Korea | 2013 | Q84263899 | operator, owner, flag, name | flag date, name date |
-| HMM DIAMOND | 9944481 | 13,792 | Liberia | 2024 | new | create | flag date, name date, call sign, tonnage |
-| HMM DREAM | 9637222 | 13,154 | South Korea | 2014 | Q52380564 | operator, owner, flag, name | flag date, name date |
-| HMM DRIVE | 9637246 | 13,154 | South Korea | 2014 | Q52380567 | operator, owner, flag, name | flag date, name date |
-| HMM DUBLIN | 9863314 | 23,964 | South Korea | 2019 | Q101934864 | owner, flag | flag date, name and its date |
-| HMM EMERALD | 9944493 | 13,792 | Liberia | 2023 | new | create | flag date, name date, call sign, tonnage |
-| HMM FOREST | 9998470 | 8,540 | Panama | 2025 | new | create | flag date, name date, call sign, tonnage |
-| HMM GAON | 9869174 | 16,010 | South Korea | 2021 | new | create | flag date, name date, call sign, tonnage |
-| HMM GARAM | 9869186 | 16,010 | South Korea | 2021 | new | create | flag date, name date, call sign, tonnage |
-| HMM GARNET | 9944455 | 13,792 | Liberia | 2024 | new | create | flag date, name date, call sign, tonnage |
-| HMM GDANSK | 9863326 | 23,964 | South Korea | 2019 | Q104380655 | owner, flag | flag date, name and its date |
-| HMM GREEN | 9998468 | 8,540 | Panama | 2024 | new | create | flag date, name date, call sign, tonnage |
-| HMM HAMBURG | 9863338 | 23,964 | South Korea | 2019 | Q104380656 | owner, flag | flag date, name and its date |
-| HMM HANBADA | 9869203 | 16,010 | South Korea | 2021 | Q111413194 | operator, owner, flag | flag date, name and its date, call sign, tonnage |
-| HMM HANUL | 9869239 | 16,010 | South Korea | 2021 | Q113382998 | operator, owner, flag | flag date, name and its date, call sign, tonnage |
-| HMM HARMONY | 9981142 | 1,875 | Panama | 2024 | new | create | flag date, name date, call sign, tonnage |
-| HMM HARVEST | 9712371 | 1,808 | South Korea | 2015 | Q104035131 | operator, owner, flag, name | flag date, name date |
-| HMM HELSINKI | 9863340 | 23,964 | South Korea | 2020 | Q104380657 | owner, flag | flag date, name and its date |
-| HMM HERITAGE | 9712369 | 1,800 | South Korea | 2015 | Q104035130 | operator, owner, flag, name | flag date, name date |
-| HMM HOPE | 9637234 | 13,154 | South Korea | 2014 | Q83632343 | operator, owner, flag, name | flag date, name date |
-| HMM IVY | 1015961 | 8,524 | Panama | 2025 | new | create | flag date, name date, call sign, tonnage |
-| HMM JADE | 9998523 | 8,688 | Panama | 2025 | new | create | flag date, name date, call sign, tonnage |
-| HMM JAKARTA | 9323522 | 6,987 | South Korea | 2007 | Q83603769 | operator, owner, name | flag date, name date |
-| HMM JUNIPER | 9998482 | 8,548 | Panama | 2025 | new | create | flag date, name date, call sign, tonnage |
-| HMM LE HAVRE | 9868314 | 23,964 | South Korea | 2020 | Q110994745 | owner, flag | flag date, name and its date |
-| HMM LEAF | 1015959 | 8,524 | Panama | 2025 | new | create | flag date, name date, call sign, tonnage |
-| HMM MANILA | 9308663 | 2,378 | South Korea | 2005 | Q105321649 | operator, owner, flag, name | flag date, name date |
-| HMM MASTER | 9981166 | 1,875 | Panama | 2024 | new | create | flag date, name date, call sign, tonnage |
-| HMM MIR | 9869198 | 16,010 | South Korea | 2021 | new | create | flag date, name date, call sign, tonnage |
-| HMM MIRACLE | 9981154 | 1,875 | Panama | 2024 | new | create | flag date, name date, call sign, tonnage |
-| HMM MONGLA | 9658446 | 2,194 | South Korea | 2013 | Q84263896 | operator, owner, flag, name | flag date, name date |
-| HMM NURI | 9869162 | 16,010 | South Korea | 2021 | Q107073476 | operator, owner, flag | flag date, name and its date |
-| HMM OAKLAND | 9385013 | 6,266 | South Korea | 2009 | Q85976754 | operator, owner, flag, name | flag date, name date |
-| HMM OCEAN | 9976587 | 7,718 | Liberia | 2025 | new | create | flag date, name date, call sign, tonnage |
-| HMM OPAL | 9955272 | 13,253 | Liberia | 2023 | new | create | flag date, name date, call sign, tonnage |
-| HMM OSLO | 9868326 | 23,820 | South Korea | 2019 | Q101934970 | owner, flag | flag date, name and its date |
-| HMM PARAMOUNT | 9625542 | 5,023 | Liberia | 2013 | Q117027908 | operator, name | flag date, name date, call sign |
-| HMM PEARL | 9944508 | 13,792 | Liberia | 2023 | new | create | flag date, name date, call sign, tonnage |
-| HMM PERIDOT | 9955258 | 13,253 | Liberia | 2024 | new | create | flag date, name date, call sign, tonnage |
-| HMM PLATINUM | 9637155 | 5,023 | Liberia | 2013 | Q117028162 | operator, name | flag date, name date, call sign |
-| HMM PREMIUM | 9625530 | 5,023 | Liberia | 2013 | Q117027907 | operator, name | flag date, name date, call sign |
-| HMM PRESTIGE | 9625528 | 5,023 | Liberia | 2013 | Q117027906 | operator, name | flag date, name date, call sign |
-| HMM PRIDE | 9637260 | 13,154 | South Korea | 2014 | Q17513516 | operator, owner, flag, name | flag date, name date |
-| HMM PRIVILEGE | 9625554 | 5,023 | Liberia | 2013 | Q117027909 | operator, name | flag date, name date, call sign |
-| HMM PROMISE | 9742168 | 11,167 | South Korea | 2018 | new | create | flag date, name date, call sign, tonnage |
-| HMM RAON | 9869215 | 16,010 | South Korea | 2021 | Q112160843 | operator, owner, flag | flag date, name and its date |
-| HMM ROTTERDAM | 9868338 | 23,820 | South Korea | 2020 | Q106680469 | owner, flag | flag date, name and its date |
-| HMM RUBY | 9955246 | 13,253 | Liberia | 2023 | new | create | flag date, name date, call sign, tonnage |
-| HMM SAGE | 9998509 | 8,688 | Panama | 2025 | new | create | flag date, name date, call sign, tonnage |
-| HMM SAPPHIRE | 9955260 | 13,253 | Liberia | 2023 | new | create | flag date, name date, call sign, tonnage |
-| HMM SKY | 9976599 | 7,718 | Liberia | 2024 | new | create | flag date, name date, call sign, tonnage |
-| HMM SOUTHAMPTON | 9868340 | 23,820 | South Korea | 2020 | Q116445480 | owner, flag | flag date, name and its date |
-| HMM ST PETERSBURG | 9868364 | 23,820 | South Korea | 2020 | Q104380822 | owner, flag | flag date, name and its date |
-| HMM STOCKHOLM | 9868352 | 23,820 | South Korea | 2020 | Q104380821 | owner, flag | flag date, name and its date |
-| HMM TACOMA | 9385001 | 6,266 | South Korea | 2009 | Q83489318 | operator, owner, flag, name | flag date, name date |
-| HMM TOPAZ | 9955284 | 13,253 | Liberia | 2023 | new | create | flag date, name date, call sign, tonnage |
-| HMM TURQUOISE | 9955296 | 13,253 | Liberia | 2023 | new | create | flag date, name date, call sign, tonnage |
-| HMM VANCOUVER | 9463085 | 6,258 | South Korea | 2010 | new | create | flag date, name date, call sign, tonnage |
-| HMM VICTORY | 9637258 | 13,154 | South Korea | 2014 | Q117028164 | operator, owner, flag, name | flag date, name date, call sign |
-| HYUNDAI BRAVE | 9346304 | 8,566 | Marshall Islands | 2008 | Q5962552 | operator | flag date, name date |
-| HYUNDAI COURAGE | 9347542 | 8,566 | Marshall Islands | 2008 | Q105765372 | operator | flag date, name and its date |
-| HYUNDAI DYNASTY | 9347578 | 4,571 | Marshall Islands | 2008 | Q101899355 | operator | flag date, name and its date |
-| HYUNDAI FAITH | 9347554 | 8,566 | Marshall Islands | 2008 | Q83639875 | operator | flag date, name date |
-| HYUNDAI FORCE | 9347566 | 8,566 | Marshall Islands | 2008 | Q83601761 | operator | flag date, name date |
-| HYUNDAI FORWARD | 9330707 | 4,467 | Marshall Islands | 2007 | Q105764737 | operator | flag date, name and its date |
-| HYUNDAI GOODWILL | 9347607 | 4,479 | South Korea | 2008 | Q105765374 | operator, owner, flag, name, history | — |
-| HYUNDAI GRACE | 9330721 | 4,571 | Marshall Islands | 2007 | new | create | flag date, name date, call sign, tonnage |
-| HYUNDAI HONGKONG | 9305661 | 6,999 | Cyprus | 2006 | Q105321535 | operator | flag date, name and its date |
-| HYUNDAI SHANGHAI | 9305647 | 6,987 | Cyprus | 2006 | Q83604134 | operator | flag date, name and its date |
-| HYUNDAI SUPREME | 9347619 | 4,571 | Marshall Islands | 2008 | Q83652266 | operator, flag | flag date, name date |
-| HYUNDAI TOKYO | 9305673 | 6,987 | Cyprus | 2006 | Q83604124 | operator | flag date, name and its date |
-| HYUNDAI UNITY | 9330719 | 4,571 | Marshall Islands | 2007 | Q105764738 | operator | flag date, name and its date |
-| HYUNDAI VOYAGER | 9347580 | 4,571 | Marshall Islands | 2008 | Q105765373 | operator | flag date, name and its date |
-| LORRAINE | 9311763 | 2,741 | Liberia | 2006 | Q83585154 | operator, flag | flag date, name date, call sign |
-| MARINA ONE | 9360269 | 2,741 | Liberia | 2007 | Q84261360 | operator, flag, name, history | — |
-| SEABREEZE | 9472579 | 2,553 | Liberia | 2010 | Q105768781 | operator, flag, name | flag date, name date |
-| SEASPAN BEAUTY | 9713349 | 10,100 | Singapore | 2015 | Q84254158 | operator, flag, history | — |
-| SEASPAN BELLWETHER | 9713363 | 10,100 | Singapore | 2015 | Q84254164 | operator, flag, history | — |
-| SEASPAN BRAVO | 9685322 | 10,100 | Singapore | 2014 | Q84253617 | operator, owner, flag, history | — |
-| SEASPAN BREEZE | 9685358 | 10,100 | Singapore | 2014 | Q83632067 | operator, owner, flag, history | — |
-| SEASPAN BRIGHTNESS | 9685346 | 10,100 | Singapore | 2014 | Q84253619 | operator, owner, flag, history | — |
-| SEASPAN BRILLIANCE | 9685334 | 10,000 | Singapore | 2013 | Q83638053 | operator, flag, history | — |
+| HAIAN OPUS | 1019113 | 1,781 | Panama | 2024 | new | create | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
+| HMM ALGECIRAS | 9863297 | 23,964 | South Korea | 2019 | Q96085062 | owner, flag | deadweight, beam |
+| HMM AMETHYST | 9944467 | 13,792 | Liberia | 2023 | Q141256356 | operator, flag, name | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
+| HMM AQUAMARINE | 9944479 | 13,792 | Liberia | 2023 | new | create | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
+| HMM BANGKOK | 9323510 | 6,999 | South Korea | 2007 | Q52375716 | operator, owner, flag, name | deadweight, beam, yard number |
+| HMM BLESSING | 9742170 | 11,000 | South Korea | 2018 | new | create | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
+| HMM CEBU | 9312418 | 2,478 | South Korea | 2005 | Q105333739 | operator, owner, flag, name | beam |
+| HMM CHITTAGONG | 9701293 | 2,194 | South Korea | 2014 | Q84264182 | operator, owner, flag, name, history | beam |
+| HMM CLOVER | 9998494 | 8,540 | Panama | 2025 | new | create | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
+| HMM COLOMBO | 9323508 | 6,987 | South Korea | 2007 | Q83603796 | operator, owner, flag, name | deadweight, beam, yard number |
+| HMM COPENHAGEN | 9863302 | 23,964 | South Korea | 2019 | Q101934811 | owner, flag | deadweight, beam |
+| HMM DAON | 9869227 | 16,010 | South Korea | 2021 | new | create | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
+| HMM DAVAO | 9308675 | 2,378 | South Korea | 2005 | Q105321650 | operator, owner, flag, name | beam, builder, yard number |
+| HMM DHAKA | 9658458 | 2,194 | South Korea | 2013 | Q84263899 | operator, owner, flag, name | beam |
+| HMM DIAMOND | 9944481 | 13,792 | Liberia | 2024 | new | create | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
+| HMM DREAM | 9637222 | 13,154 | South Korea | 2014 | Q52380564 | operator, owner, flag, name | deadweight, beam |
+| HMM DRIVE | 9637246 | 13,154 | South Korea | 2014 | Q52380567 | operator, owner, flag, name | deadweight, beam |
+| HMM DUBLIN | 9863314 | 23,964 | South Korea | 2019 | Q101934864 | owner, flag | deadweight, beam |
+| HMM EMERALD | 9944493 | 13,792 | Liberia | 2023 | new | create | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
+| HMM FOREST | 9998470 | 8,540 | Panama | 2025 | new | create | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
+| HMM GAON | 9869174 | 16,010 | South Korea | 2021 | new | create | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
+| HMM GARAM | 9869186 | 16,010 | South Korea | 2021 | new | create | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
+| HMM GARNET | 9944455 | 13,792 | Liberia | 2024 | new | create | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
+| HMM GDANSK | 9863326 | 23,964 | South Korea | 2019 | Q104380655 | owner, flag | beam |
+| HMM GREEN | 9998468 | 8,540 | Panama | 2024 | new | create | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
+| HMM HAMBURG | 9863338 | 23,964 | South Korea | 2019 | Q104380656 | owner, flag | beam |
+| HMM HANBADA | 9869203 | 16,010 | South Korea | 2021 | Q111413194 | operator, owner, flag | call sign, gross tonnage, deadweight, beam, yard number |
+| HMM HANUL | 9869239 | 16,010 | South Korea | 2021 | Q113382998 | operator, owner, flag | call sign, gross tonnage, deadweight, length, beam, builder, yard number |
+| HMM HARMONY | 9981142 | 1,875 | Panama | 2024 | new | create | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
+| HMM HARVEST | 9712371 | 1,808 | South Korea | 2015 | Q104035131 | operator, owner, flag, name | beam, builder, yard number |
+| HMM HELSINKI | 9863340 | 23,964 | South Korea | 2020 | Q104380657 | owner, flag | beam, yard number |
+| HMM HERITAGE | 9712369 | 1,800 | South Korea | 2015 | Q104035130 | operator, owner, flag, name | beam, builder, yard number |
+| HMM HOPE | 9637234 | 13,154 | South Korea | 2014 | Q83632343 | operator, owner, flag, name | deadweight, beam, yard number |
+| HMM IVY | 1015961 | 8,524 | Panama | 2025 | new | create | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
+| HMM JADE | 9998523 | 8,688 | Panama | 2025 | new | create | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
+| HMM JAKARTA | 9323522 | 6,987 | South Korea | 2007 | Q83603769 | operator, owner, name | deadweight, beam, yard number |
+| HMM JUNIPER | 9998482 | 8,548 | Panama | 2025 | new | create | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
+| HMM LE HAVRE | 9868314 | 23,964 | South Korea | 2020 | Q110994745 | owner, flag | beam |
+| HMM LEAF | 1015959 | 8,524 | Panama | 2025 | new | create | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
+| HMM MANILA | 9308663 | 2,378 | South Korea | 2005 | Q105321649 | operator, owner, flag, name | beam, builder, yard number |
+| HMM MASTER | 9981166 | 1,875 | Panama | 2024 | new | create | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
+| HMM MIR | 9869198 | 16,010 | South Korea | 2021 | new | create | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
+| HMM MIRACLE | 9981154 | 1,875 | Panama | 2024 | new | create | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
+| HMM MONGLA | 9658446 | 2,194 | South Korea | 2013 | Q84263896 | operator, owner, flag, name | beam |
+| HMM NURI | 9869162 | 16,010 | South Korea | 2021 | Q107073476 | operator, owner, flag | deadweight, beam, builder, yard number |
+| HMM OAKLAND | 9385013 | 6,266 | South Korea | 2009 | Q85976754 | operator, owner, flag, name | beam |
+| HMM OCEAN | 9976587 | 7,718 | Liberia | 2025 | new | create | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
+| HMM OPAL | 9955272 | 13,253 | Liberia | 2023 | new | create | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
+| HMM OSLO | 9868326 | 23,820 | South Korea | 2019 | Q101934970 | owner, flag | deadweight, beam |
+| HMM PARAMOUNT | 9625542 | 5,023 | Liberia | 2013 | Q117027908 | operator, name | call sign, beam, builder, yard number |
+| HMM PEARL | 9944508 | 13,792 | Liberia | 2023 | new | create | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
+| HMM PERIDOT | 9955258 | 13,253 | Liberia | 2024 | new | create | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
+| HMM PLATINUM | 9637155 | 5,023 | Liberia | 2013 | Q117028162 | operator, name | call sign, beam, builder, yard number |
+| HMM PREMIUM | 9625530 | 5,023 | Liberia | 2013 | Q117027907 | operator, name | call sign, beam, builder, yard number |
+| HMM PRESTIGE | 9625528 | 5,023 | Liberia | 2013 | Q117027906 | operator, name | call sign, beam, builder, yard number |
+| HMM PRIDE | 9637260 | 13,154 | South Korea | 2014 | Q17513516 | operator, owner, flag, name | deadweight, beam |
+| HMM PRIVILEGE | 9625554 | 5,023 | Liberia | 2013 | Q117027909 | operator, name | call sign, beam, builder, yard number |
+| HMM PROMISE | 9742168 | 11,167 | South Korea | 2018 | new | create | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
+| HMM RAON | 9869215 | 16,010 | South Korea | 2021 | Q112160843 | operator, owner, flag | deadweight |
+| HMM ROTTERDAM | 9868338 | 23,820 | South Korea | 2020 | Q106680469 | owner, flag | deadweight, beam |
+| HMM RUBY | 9955246 | 13,253 | Liberia | 2023 | new | create | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
+| HMM SAGE | 9998509 | 8,688 | Panama | 2025 | new | create | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
+| HMM SAPPHIRE | 9955260 | 13,253 | Liberia | 2023 | new | create | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
+| HMM SKY | 9976599 | 7,718 | Liberia | 2024 | new | create | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
+| HMM SOUTHAMPTON | 9868340 | 23,820 | South Korea | 2020 | Q116445480 | owner, flag | deadweight, beam, yard number |
+| HMM ST PETERSBURG | 9868364 | 23,820 | South Korea | 2020 | Q104380822 | owner, flag | beam, builder, yard number |
+| HMM STOCKHOLM | 9868352 | 23,820 | South Korea | 2020 | Q104380821 | owner, flag | beam, builder, yard number |
+| HMM TACOMA | 9385001 | 6,266 | South Korea | 2009 | Q83489318 | operator, owner, flag, name | deadweight, beam |
+| HMM TOPAZ | 9955284 | 13,253 | Liberia | 2023 | new | create | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
+| HMM TURQUOISE | 9955296 | 13,253 | Liberia | 2023 | new | create | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
+| HMM VANCOUVER | 9463085 | 6,258 | South Korea | 2010 | new | create | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
+| HMM VICTORY | 9637258 | 13,154 | South Korea | 2014 | Q117028164 | operator, owner, flag, name | call sign, beam, yard number |
+| HYUNDAI BRAVE | 9346304 | 8,566 | Marshall Islands | 2008 | Q5962552 | operator | deadweight, beam |
+| HYUNDAI COURAGE | 9347542 | 8,566 | Marshall Islands | 2008 | Q105765372 | operator | beam, builder, yard number |
+| HYUNDAI DYNASTY | 9347578 | 4,571 | Marshall Islands | 2008 | Q101899355 | operator | deadweight, beam, builder, yard number |
+| HYUNDAI FAITH | 9347554 | 8,566 | Marshall Islands | 2008 | Q83639875 | operator | deadweight, beam, yard number |
+| HYUNDAI FORCE | 9347566 | 8,566 | Marshall Islands | 2008 | Q83601761 | operator | deadweight, beam, yard number |
+| HYUNDAI FORWARD | 9330707 | 4,467 | Marshall Islands | 2007 | Q105764737 | operator | beam |
+| HYUNDAI GOODWILL | 9347607 | 4,479 | South Korea | 2008 | Q105765374 | operator, owner, flag, name, history | beam |
+| HYUNDAI GRACE | 9330721 | 4,571 | Marshall Islands | 2007 | new | create | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
+| HYUNDAI HONGKONG | 9305661 | 6,999 | Cyprus | 2006 | Q105321535 | operator | beam, builder, yard number |
+| HYUNDAI SHANGHAI | 9305647 | 6,987 | Cyprus | 2006 | Q83604134 | operator | deadweight, beam, yard number |
+| HYUNDAI SUPREME | 9347619 | 4,571 | Marshall Islands | 2008 | Q83652266 | operator, flag | deadweight, beam, yard number |
+| HYUNDAI TOKYO | 9305673 | 6,987 | Cyprus | 2006 | Q83604124 | operator | deadweight, beam, yard number |
+| HYUNDAI UNITY | 9330719 | 4,571 | Marshall Islands | 2007 | Q105764738 | operator | beam |
+| HYUNDAI VOYAGER | 9347580 | 4,571 | Marshall Islands | 2008 | Q105765373 | operator | beam, builder, yard number |
+| LORRAINE | 9311763 | 2,741 | Liberia | 2006 | Q83585154 | operator, flag | call sign, deadweight, beam |
+| MARINA ONE | 9360269 | 2,741 | Liberia | 2007 | Q84261360 | operator, flag, name, history | beam |
+| SEABREEZE | 9472579 | 2,553 | Liberia | 2010 | Q105768781 | operator, flag, name | beam, builder, yard number |
+| SEASPAN BEAUTY | 9713349 | 10,100 | Singapore | 2015 | Q84254158 | operator, flag, history | beam |
+| SEASPAN BELLWETHER | 9713363 | 10,100 | Singapore | 2015 | Q84254164 | operator, flag, history | beam |
+| SEASPAN BRAVO | 9685322 | 10,100 | Singapore | 2014 | Q84253617 | operator, owner, flag, history | beam |
+| SEASPAN BREEZE | 9685358 | 10,100 | Singapore | 2014 | Q83632067 | operator, owner, flag, history | beam |
+| SEASPAN BRIGHTNESS | 9685346 | 10,100 | Singapore | 2014 | Q84253619 | operator, owner, flag, history | beam |
+| SEASPAN BRILLIANCE | 9685334 | 10,000 | Singapore | 2013 | Q83638053 | operator, flag, history | beam |
