@@ -1,0 +1,4 @@
+fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
+Farrell Lines,Farrell Lines,Alliance St. Louis,9285500,367093000,United States,,,2005,,,199.9,57280,,,https://www.wikidata.org/wiki/Q83588313
+Farrell Lines,Farrell Lines,Alliance Fairfax,9303546,366771000,United States,,,2005,,,199,59705,,,https://www.wikidata.org/wiki/Q52375099
+Farrell Lines,Farrell Lines,Alliance Norfolk,9332547,338619000,United States,,,2007,,,199.9,57280,,,https://www.wikidata.org/wiki/Q105764813
