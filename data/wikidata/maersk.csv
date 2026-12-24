@@ -54,7 +54,7 @@ Maersk,Maersk,Maersk Gironde,9235555,563076300,Singapore,,,2002,,,292,50686,,,ht
 Maersk,Maersk,Maersk Gairloch,9235567,,Singapore,2003,,2003,,,292.08,50686,,,https://www.wikidata.org/wiki/Q83637706
 Maersk,Maersk,Maersk Garonne,9235579,,Singapore,2003,,2003,,,,50686,,,https://www.wikidata.org/wiki/Q101849710
 Maersk,Maersk,Charlotte Maersk,9245744,220059000,Denmark,,,2002,,,347,92198,,,https://www.wikidata.org/wiki/Q52351881
-Maersk,Maersk,Cornelia Maersk,9245756,,Denmark,,,2002,,,346.98,91921,,,https://www.wikidata.org/wiki/Q83489244
+Maersk,Maersk,Cornelia Maersk,9245756,220061000,Denmark,2002,,2002,,,346.98,91921,,,https://www.wikidata.org/wiki/Q83489244
 Maersk,Maersk,Columbine Maersk,9245768,220129000,Denmark,,,2002,,,346,91921,,,https://www.wikidata.org/wiki/Q117046326
 Maersk,Maersk,Clementine Maersk,9245770,220164000,Denmark,,,2002,,,347,91921,,,https://www.wikidata.org/wiki/Q5131501
 Maersk,Maersk,Olga Mærsk,9251614,220198000,Denmark,,,2003,,,237,34202,,,https://www.wikidata.org/wiki/Q18356903
@@ -64,7 +64,7 @@ Maersk,Maersk,Methoni,9256755,,Liberia,2021,,2003,,,304.00,73819,,,https://www.w
 Maersk,Maersk,GSL Lydia,9260419,220187000,Liberia,,,2003,,,352.10,93496,,,https://www.wikidata.org/wiki/Q4830330
 Maersk,Maersk,GSL Sofia,9260421,636023061,Liberia,2003,,2003,,,352.60,93496,,,https://www.wikidata.org/wiki/Q83601270
 Maersk,Maersk,GSL Effie,9260433,220206000,Denmark,,,2003,,,352,93496,,,https://www.wikidata.org/wiki/Q52353098
-Maersk,Maersk,Maria Y,9260445,,Denmark,,,2003,,,352.60,93496,,,https://www.wikidata.org/wiki/Q83601336
+Maersk,Maersk,Maria Y,9260445,636023058,Liberia,,,2003,,,352.60,93496,,,https://www.wikidata.org/wiki/Q83601336
 Maersk,Maersk,GSL Alexandra,9260457,220245000,Denmark,,,2004,,,352,93496,,,https://www.wikidata.org/wiki/Q117024061
 Maersk,Maersk,Kostas K,9260469,636023062,Liberia,,,2004,,,352.6,93496,,,https://www.wikidata.org/wiki/Q101852896
 Maersk,Maersk,Maersk Cap Carmel,9273923,563050100,Singapore,2018,,2003,,,,25709,,,https://www.wikidata.org/wiki/Q115949071
@@ -101,7 +101,7 @@ Maersk,Maersk,Maersk Sheerness,9299939,563001100,Singapore,,,2006,,,335.41,93511
 Maersk,Maersk,Silk Jakarta,9301794,,Marshall Islands,,,2006,,,260.05,39941,,,https://www.wikidata.org/wiki/Q83571511
 Maersk,Maersk,Seaspan Rio de Janeiro,9301847,,Singapore,2017,,2007,,,260.00,39941,,,https://www.wikidata.org/wiki/Q83649763
 Maersk,Maersk,Gudrun Maersk,9302877,220379000,Denmark,,,2005,,,368,98648,,,https://www.wikidata.org/wiki/Q5614694
-Maersk,Maersk,Grete Maersk,9302889,,Denmark,,,2005,,,366.93,98648,,,https://www.wikidata.org/wiki/Q83603356
+Maersk,Maersk,Grete Maersk,9302889,220397000,Denmark,2005,,2005,,,366.93,98648,,,https://www.wikidata.org/wiki/Q83603356
 Maersk,Maersk,Gunvor Maersk,9302891,220413000,Hong Kong,2005,,2005,,,366.93,98648,,,https://www.wikidata.org/wiki/Q52375094
 Maersk,Maersk,Maersk Stralsund,9303522,,Singapore,,,2005,,,332.01,94483,,,https://www.wikidata.org/wiki/Q84264470
 Maersk,Maersk,Maersk Saigon,9303534,,Singapore,,,2006,,,332,94483,,,https://www.wikidata.org/wiki/Q84264475
@@ -109,7 +109,7 @@ Maersk,Maersk,Maersk Utah,9305300,563757000,Singapore,,,2006,,,292.0,50686,,,htt
 Maersk,Maersk,Maersk Montana,9305312,,United States,,,2006,,,292.08,50686,,,https://www.wikidata.org/wiki/Q83641631
 Maersk,Maersk,Maersk Puelo,9306172,,Marshall Islands,2017,,2006,,,304.1,,,,https://www.wikidata.org/wiki/Q104626570
 Maersk,Maersk,Maersk Seoul,9306550,,Singapore,,,2006,,,332.01,94483,,,https://www.wikidata.org/wiki/Q84264482
-Maersk,Maersk,Scorpius,9307279,,Liberia,,,2007,,,,,,,https://www.wikidata.org/wiki/Q142879049
+Maersk,Maersk,Scorpius,9307279,636020202,Liberia,,,2007,,,,,,,https://www.wikidata.org/wiki/Q142879049
 Maersk,Maersk,GSL Elizabeth,9308429,255805614,Liberia,2024,,2006,,,221.6,27786,,,https://www.wikidata.org/wiki/Q105321640
 Maersk,Maersk,Maersk Sofia,9308637,,Singapore,,,2007,,,335.00,93511,,,https://www.wikidata.org/wiki/Q83607516
 Maersk,Maersk,Maersk Singapore,9308649,636091305,Singapore,,,2007,,,334,93511,,,https://www.wikidata.org/wiki/Q52375188
@@ -128,7 +128,7 @@ Maersk,Maersk,Maersk Semakau,9315252,,Singapore,,,2007,,,318.41,79702,,,https://
 Maersk,Maersk,Maersk Makutu,9318319,,Hong Kong,,,2007,,,292,50686,,,https://www.wikidata.org/wiki/Q52375555
 Maersk,Maersk,Gjertrud Maersk,9320233,220414000,Denmark,,,2005,,,366.9,98648,,,https://www.wikidata.org/wiki/Q105764408
 Maersk,Maersk,Gerd Maersk,9320245,220415000,Denmark,,,2006,,,366.93,98648,,,https://www.wikidata.org/wiki/Q1510694
-Maersk,Maersk,Georg Maersk,9320257,,Denmark,,,2006,,,366.93,98648,,,https://www.wikidata.org/wiki/Q83603227
+Maersk,Maersk,Georg Maersk,9320257,220416000,Denmark,2006,,2006,,,366.93,98648,,,https://www.wikidata.org/wiki/Q83603227
 Maersk,Maersk,Emma Maersk,9321483,220417000,Singapore,2006,,2006,,,397,171542,,,https://www.wikidata.org/wiki/Q477173
 Maersk,Maersk,Estelle Maersk,9321495,220478000,Singapore,2006,,2006,,,397,171542,,,https://www.wikidata.org/wiki/Q1982699
 Maersk,Maersk,Eleonora Mærsk,9321500,220477000,Singapore,2007,,2007,,,398,171542,,,https://www.wikidata.org/wiki/Q5359248
@@ -363,7 +363,7 @@ Maersk,Maersk,Maersk Danube,9694579,564726000,Singapore,,,2014,,,255,51872,,,htt
 Maersk,Maersk,Maersk Ganges,9694581,565196000,Brazil,,,2014,,,255.0,51872,,,https://www.wikidata.org/wiki/Q19844572
 Maersk,Maersk,Maersk Bermuda,9697014,,Singapore,,,2016,,,194.93,28316,,,https://www.wikidata.org/wiki/Q84263993
 Maersk,Maersk,Maersk Bahamas,9697026,563096500,Singapore,2019,,2016,,,194.95,28316,,,https://www.wikidata.org/wiki/Q83639523
-Maersk,Maersk,San Felipe,9698628,,Marshall Islands,2017,,2014,,,299.9,,,,https://www.wikidata.org/wiki/Q108272492
+Maersk,Maersk,San Felipe,9698628,538005732,Marshall Islands,2017,,2014,,,299.9,,,,https://www.wikidata.org/wiki/Q108272492
 Maersk,Maersk,San Felix,9698630,538005733,Marshall Islands,2017,,2014,,,,97367,,,https://www.wikidata.org/wiki/Q142879053
 Maersk,Maersk,San Fernando,9698642,538005734,Marshall Islands,2017,,2015,,,,97367,,,https://www.wikidata.org/wiki/Q142879054
 Maersk,Maersk,San Francisca,9698654,,Marshall Islands,2017,,2015,,,299.95,96386,,,https://www.wikidata.org/wiki/Q131065804

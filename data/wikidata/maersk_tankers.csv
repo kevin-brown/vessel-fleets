@@ -1,7 +1,7 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
 Maersk Tankers,Maersk Tankers,Jane Maersk,1044974,219792000,Denmark,2026,,2026,,,,53197,,,https://www.wikidata.org/wiki/Q142919642
 Maersk Tankers,Maersk Tankers,Jessie Maersk,1044986,219887000,Denmark,2026,,2026,,,,53197,,,https://www.wikidata.org/wiki/Q142919647
-Maersk Tankers,Maersk Tankers,Bro Anna,9344435,,Singapore,,,2008,,,144.05,12164,,,https://www.wikidata.org/wiki/Q83649200
+Maersk Tankers,Maersk Tankers,Bro Anna,9344435,564066000,Singapore,2010,,2008,,,144.05,12164,,,https://www.wikidata.org/wiki/Q83649200
 Maersk Tankers,Maersk Tankers,Helene Maersk,9389514,219852000,Denmark,2019,,2010,,,180,25722,,,https://www.wikidata.org/wiki/Q85978539
 Maersk Tankers,Maersk Tankers,Henning Maersk,9389526,219277000,Denmark,2020,,2010,,,180,25710,,,https://www.wikidata.org/wiki/Q105766900
 Maersk Tankers,Maersk Tankers,Henriette Maersk,9399349,563097900,Singapore,2019,,2010,,,180,25723,,,https://www.wikidata.org/wiki/Q105767057
@@ -32,4 +32,4 @@ Maersk Tankers,Maersk Tankers,Maersk Corsica,9786188,563321400,Singapore,2019,,2
 Maersk Tankers,Maersk Tankers,Maersk Crete,9786190,563321500,Singapore,2019,,2019,,,,29816,,,https://www.wikidata.org/wiki/Q142919621
 Maersk Tankers,Maersk Tankers,Maersk Curacao,9786205,219377000,Denmark,2019,,2019,,,,29816,,,https://www.wikidata.org/wiki/Q142919626
 Maersk Tankers,Maersk Tankers,Maersk Cyprus,9786217,219382000,Denmark,2020,,2020,,,,29816,,,https://www.wikidata.org/wiki/Q142919631
-Maersk Tankers,Maersk Tankers,Primeway,9817626,,Liberia,2024,,2018,,,277.17,81394,,,https://www.wikidata.org/wiki/Q84257391
+Maersk Tankers,Maersk Tankers,Primeway,9817626,636019117,Liberia,2024,,2018,,,277.17,81394,,,https://www.wikidata.org/wiki/Q84257391
