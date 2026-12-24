@@ -1,5 +1,125 @@
 # HMM container fleet review, 24 December 2026
 
+## Ships that would benefit from a class register pull
+
+89 ships, grouped by the register to search. Within each, the ships missing the most come first. "Everything" means all of: call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date.
+
+| Register | Ships |
+|---|--:|
+| Korean Register | 78 |
+| DNV | 6 |
+| Lloyd's Register | 4 |
+| ClassNK | 1 |
+
+### Korean Register
+
+| Ship | IMO | Missing |
+|---|---|---|
+| HMM Amethyst | 9944467 | Everything |
+| HMM Aquamarine | 9944479 | Everything |
+| HMM Blessing | 9742170 | Everything |
+| HMM Clover | 9998494 | Everything |
+| HMM Daon | 9869227 | Everything |
+| HMM Diamond | 9944481 | Everything |
+| HMM Emerald | 9944493 | Everything |
+| HMM Forest | 9998470 | Everything |
+| HMM Gaon | 9869174 | Everything |
+| HMM Garam | 9869186 | Everything |
+| HMM Garnet | 9944455 | Everything |
+| HMM Green | 9998468 | Everything |
+| HMM Harmony | 9981142 | Everything |
+| HMM Jade | 9998523 | Everything |
+| HMM Juniper | 9998482 | Everything |
+| HMM Master | 9981166 | Everything |
+| HMM Mir | 9869198 | Everything |
+| HMM Miracle | 9981154 | Everything |
+| HMM Opal | 9955272 | Everything |
+| HMM Pearl | 9944508 | Everything |
+| HMM Peridot | 9955258 | Everything |
+| HMM Promise | 9742168 | Everything |
+| HMM Ruby | 9955246 | Everything |
+| HMM Sage | 9998509 | Everything |
+| HMM Sapphire | 9955260 | Everything |
+| HMM Topaz | 9955284 | Everything |
+| HMM Turquoise | 9955296 | Everything |
+| HMM Vancouver | 9463085 | Everything |
+| Hyundai Grace | 9330721 | Everything |
+| HMM Hanul | 9869239 | call sign, gross tonnage, deadweight, length, beam, builder, yard number |
+| HMM Hanbada | 9869203 | call sign, gross tonnage, deadweight, beam, yard number |
+| HMM Nuri | 9869162 | deadweight, beam, builder, yard number |
+| HMM Paramount | 9625542 | call sign, beam, builder, yard number |
+| HMM Platinum | 9637155 | call sign, beam, builder, yard number |
+| HMM Premium | 9625530 | call sign, beam, builder, yard number (also classed by Lloyd's Register) |
+| HMM Prestige | 9625528 | call sign, beam, builder, yard number (also classed by Lloyd's Register) |
+| HMM Privilege | 9625554 | call sign, beam, builder, yard number |
+| Hyundai Dynasty | 9347578 | deadweight, beam, builder, yard number |
+| HMM Bangkok | 9323510 | deadweight, beam, yard number |
+| HMM Colombo | 9323508 | deadweight, beam, yard number |
+| HMM Davao | 9308675 | beam, builder, yard number |
+| HMM Harvest | 9712371 | beam, builder, yard number |
+| HMM Heritage | 9712369 | beam, builder, yard number |
+| HMM Hope | 9637234 | deadweight, beam, yard number |
+| HMM Jakarta | 9323522 | deadweight, beam, yard number |
+| HMM Manila | 9308663 | beam, builder, yard number |
+| HMM Southampton | 9868340 | deadweight, beam, yard number |
+| HMM St Petersburg | 9868364 | beam, builder, yard number |
+| HMM Stockholm | 9868352 | beam, builder, yard number |
+| HMM Victory | 9637258 | call sign, beam, yard number |
+| Hyundai Courage | 9347542 | beam, builder, yard number |
+| Hyundai Faith | 9347554 | deadweight, beam, yard number |
+| Hyundai Force | 9347566 | deadweight, beam, yard number |
+| Hyundai Supreme | 9347619 | deadweight, beam, yard number |
+| Hyundai Voyager | 9347580 | beam, builder, yard number |
+| HMM Algeciras | 9863297 | deadweight, beam |
+| HMM Copenhagen | 9863302 | deadweight, beam |
+| HMM Dream | 9637222 | deadweight, beam |
+| HMM Drive | 9637246 | deadweight, beam |
+| HMM Dublin | 9863314 | deadweight, beam |
+| HMM Helsinki | 9863340 | beam, yard number |
+| HMM Oslo | 9868326 | deadweight, beam |
+| HMM Pride | 9637260 | deadweight, beam |
+| HMM Rotterdam | 9868338 | deadweight, beam |
+| HMM Tacoma | 9385001 | deadweight, beam |
+| Hyundai Brave | 9346304 | deadweight, beam |
+| HMM Cebu | 9312418 | beam |
+| HMM Chittagong | 9701293 | beam |
+| HMM Dhaka | 9658458 | beam |
+| HMM Gdansk | 9863326 | beam |
+| HMM Hamburg | 9863338 | beam |
+| HMM Le Havre | 9868314 | beam |
+| HMM Mongla | 9658446 | beam |
+| HMM Oakland | 9385013 | beam |
+| HMM Raon | 9869215 | deadweight |
+| Hyundai Forward | 9330707 | beam |
+| Hyundai Goodwill | 9347607 | beam |
+| Hyundai Unity | 9330719 | beam |
+
+### DNV
+
+| Ship | IMO | Missing |
+|---|---|---|
+| Seaspan Beauty | 9713349 | beam |
+| Seaspan Bellwether | 9713363 | beam |
+| Seaspan Bravo | 9685322 | beam |
+| Seaspan Breeze | 9685358 | beam |
+| Seaspan Brightness | 9685346 | beam |
+| Seaspan Brilliance | 9685334 | beam |
+
+### Lloyd's Register
+
+| Ship | IMO | Missing |
+|---|---|---|
+| Hyundai Hongkong | 9305661 | beam, builder, yard number |
+| Hyundai Shanghai | 9305647 | deadweight, beam, yard number |
+| Hyundai Tokyo | 9305673 | deadweight, beam, yard number |
+| Lorraine | 9311763 | call sign, deadweight, beam |
+
+### ClassNK
+
+| Ship | IMO | Missing |
+|---|---|---|
+| Seabreeze | 9472579 | beam, builder, yard number |
+
 ## Ships that would benefit from an Equasis data pull
 
 Highest priority first. For each, a screenshot of the ship history page: names, flags and companies.
