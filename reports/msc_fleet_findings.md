@@ -17,7 +17,7 @@ Updated 24 December 2026. Batch 91056 has run. The new `next_quickstatements.txt
 
 Ordered by how much each would change the list. Search by IMO number at [equasis.org](https://www.equasis.org). For each ship, send the Ship History page (names, flags and companies with dates). None of these ships is on the four company fleet lists received so far, so a history showing another MSC company as manager would also point to a fleet list worth sending.
 
-[VesselFinder](https://www.vesselfinder.com) was checked on 24 December 2026 for the 48 ships that no list confirms. It is a lead, not a reference, so nothing here is in the batch.
+[VesselFinder](https://www.vesselfinder.com) was checked on 24 December 2026 for 48 ships then unconfirmed (MSC Kleven is since confirmed by Costamare). It is a lead, not a reference, so nothing here is in the batch.
 
 ### 1. Still trading under an MSC name (16)
 
@@ -42,7 +42,7 @@ The most likely to be missing from Wikidata's MSC fleet. A history confirms it.
 | 9484479 | MSC TRIESTE | Malta | 14 days ago | Kommanditgesellschaft MS "CPO TRIESTE" Offen Reederei GmbH & Co. |
 | 9480227 | MSC VIGO | Germany | 41 hours ago | Kommanditgesellschaft MS "CPO VIGO" Offen Reederei UG (haftungsbeschraenkt) & Co. |
 
-### 2. Trading under another name (14)
+### 2. Trading under another name (13)
 
 Some may have left MSC; others may still be chartered. A history shows which.
 
@@ -56,7 +56,6 @@ Some may have left MSC; others may still be chartered. A history shows which.
 | 9447885 | MSC Faustina | SOUTHAMPTON EXPRESS | Portugal | 2 days ago |
 | 9225641 | MSC Ilona | ILONA | Liberia | 2 days ago |
 | 9085558 | MSC Karlskrona | KARLSKRONA | Liberia | 16 hours ago |
-| 9085546 | MSC Kleven | KLEVEN | Liberia | 41 hours ago |
 | 9286243 | MSC Texas | CONTI MAKALU | Liberia | 2 min ago |
 | 9295361 | MSC Tokyo | SANTA VANESSA | Liberia | 3 days ago |
 | 9313905 | MV Mærsk Boston | MAERSK BOSTON | Denmark | 2 min ago |
