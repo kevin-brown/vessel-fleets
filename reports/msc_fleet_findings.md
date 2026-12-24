@@ -6,35 +6,22 @@ Checked 24 December 2026. Corrections are in `next_quickstatements.txt`. Nothing
 
 Ordered by how much a lookup would change the list, most first. Equasis gives the name, flag and company history with dates. Search by IMO number at [equasis.org](https://www.equasis.org) (free login). Screenshots of the name, flag and company history are enough; 10 ships at a time is a manageable batch.
 
-### 2. Probably missing: MSC-managed in 2024, no 2025 record (30)
+### 2. Probably missing: MSC-managed in 2024, no 2025 record (17)
 
 A lookup would likely add most of these.
 
 | IMO | Ship |
 |---|---|
-| 9755957 | MSC Eloane |
-| 9745665 | MSC Desiree |
 | 9720512 | MSC Michela |
 | 9720495 | MSC Branka |
-| 9708693 | MSC Clara |
-| 9708681 | MSC Sveva |
-| 9703318 | MSC Zoe |
 | 9695028 | MSC Sofia Paz |
 | 9467445 | MSC Katrina |
 | 9465318 | CMA CGM Margrit |
-| 9404663 | MSC Sonia |
-| 9401130 | MSC Eva |
 | 9398228 | MSC Noa |
-| 9299551 | MSC Vittoria |
-| 9290282 | MSC Rachele |
 | 9285691 | MSC Vancouver |
 | 9280861 | MSC Pratiti |
-| 9279989 | MSC Stella |
 | 9278155 | MSC Nerissa |
 | 9250983 | MSC Damla |
-| 9235050 | MSC Alyssa |
-| 9230488 | MSC Michaela |
-| 9226918 | MSC Melissa |
 | 9181675 | MSC Sarah |
 | 9149328 | CCNI Guayas |
 | 9146467 | MSC Yukta X |
@@ -77,30 +64,25 @@ Each may be a charter to add. Equasis shows the owner and manager, not always th
 | 9304447 | Msc Roma | TECHNOMAR SHIPPING INC-LIB |
 | 9619464 | Msc Agadir | Waterorchid Hill Limited |
 
-### 4. No recent record, but Wikidata names an MSC ship manager (30)
+### 4. No recent record, but Wikidata names an MSC ship manager (25)
 
 | IMO | Ship |
 |---|---|
 | 9778088 | MSC Madhu B |
 | 9778076 | MSC Shuba B |
-| 9767390 | MSC Leanne |
 | 9720457 | MSC Silvia |
 | 9625970 | Anastasia |
 | 9625932 | MSC Magali |
 | 9471226 | MSC Nassau |
 | 9449869 | MSC Riccarda II |
 | 9401776 | MSC Acapulco |
-| 9399026 | MSC Kalina |
 | 9309459 | MSC Silvana |
 | 9295397 | MSC Carolina |
 | 9289116 | MSC Rita |
-| 9275971 | MSC Marina |
 | 9263344 | MSC Astrid |
 | 9251690 | MSC Ludovica |
 | 9251688 | MSC Vanessa |
 | 9226932 | MSC Barbara |
-| 9202651 | MSC Regina |
-| 9202649 | MSC Diego |
 | 9161297 | MSC Paola |
 | 9154191 | MSC Positano |
 | 9139505 | MSC Rebecca |
@@ -112,7 +94,7 @@ Each may be a charter to add. Equasis shows the owner and manager, not always th
 | 9102746 | MSC Don Giovanni |
 | 9036002 | MSC Shaula |
 
-### 5. No recent record, MSC name only, built about 1990 or later (58)
+### 5. No recent record, MSC name only, built about 1990 or later (56)
 
 Many may be sold, renamed or scrapped.
 
@@ -151,8 +133,6 @@ Many may be sold, renamed or scrapped.
 | 9222273 | MSC Brasilia VII |
 | 9219795 | MSC Denisse X |
 | 9214903 | MSC Jasmine X |
-| 9203942 | MSC Aniello |
-| 9202663 | MSC Gina |
 | 9200689 | MSC Darwin VI |
 | 9160982 | MSC Dhantia |
 | 9139086 | MSC Polo II |
@@ -189,6 +169,9 @@ Equasis would also date the changes the batch records as "unknown value" (rename
 
 - **Batch 91056 has run** (24 December 2026). All 1,691 commands are on Wikidata, and the 108 new items exist with no duplicate IMO numbers. The sections below describe that batch.
 - **Equasis lookups for 9 ships** are in the new `next_quickstatements.txt`. MSC Capetown III, MSC Aries and MSC Martina are confirmed in the fleet. MSC Virgo, MSC Shreya B, MSC Aino, MSC Rifaya, MSC Carlotta and MSC Avni were unconfirmed and are now added.
+- **Equasis fleet page of Mediterranean Shipping Co SRL** (143 entries: 142 cargo ships and one yacht, RADIAL, left out) is also in the new batch, with MSC Maputo and MSC Eloane. It adds 11 missing items (10 from the fleet page, plus Maputo).
+- **Flags to date:** MSC Stella, Judith, Ines, Kim, Katie and Clorinda show Panama on Wikidata but Liberia on Equasis. The batch ends Panama with an unknown date and adds Liberia. Their Equasis histories would give the dates.
+- **Next most useful lookup:** the Equasis fleet page of MSC Shipmanagement Ltd.
 
 ## Summary
 
