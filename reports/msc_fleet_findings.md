@@ -62,7 +62,7 @@ One source naming MSC as charterer of this series could settle all ten.
 
 ## 3. Wikidata problems
 
-- **Merge needed:** [CMA CGM Normandie](https://www.wikidata.org/wiki/Q83564833) is the same ship as [MSC Napoli](https://www.wikidata.org/wiki/Q257257) (Equasis, IMO 9000601). Merge it into MSC Napoli.
+- **[MSC Napoli](https://www.wikidata.org/wiki/Q257257)** has two service entry years after the merge, 1991 and 1992. Equasis gives 1991 as the year built, which does not settle when it entered service.
 - **Conti Makalu** (9286243, formerly MSC Texas) has two current flags, Malta and Germany. VesselFinder shows Liberia.
 - **[MSC Malin](https://www.wikidata.org/wiki/Q52326497)** has one official name statement (Tavira) holding two periods, **[Fuji](https://www.wikidata.org/wiki/Q52343958)** has one (Conti Albany) holding three, and **[MSC Agata III](https://www.wikidata.org/wiki/Q52375116)** has one (Rio Alster) holding two.
 - **Labels in other scripts** (144) still show old names.
