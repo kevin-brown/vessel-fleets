@@ -2,14 +2,13 @@
 
 ## Ships that would benefit from a class register pull
 
-89 ships, grouped by the register to search. Within each, the ships missing the most come first. "Everything" means all of: call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date.
+88 ships, grouped by the register to search. Within each, the ships missing the most come first. "Everything" means all of: call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date.
 
 | Register | Ships |
 |---|--:|
 | Korean Register | 78 |
 | DNV | 6 |
 | Lloyd's Register | 4 |
-| ClassNK | 1 |
 
 ### Korean Register
 
@@ -113,12 +112,6 @@
 | Hyundai Shanghai | 9305647 | deadweight, beam, yard number |
 | Hyundai Tokyo | 9305673 | deadweight, beam, yard number |
 | Lorraine | 9311763 | call sign, deadweight, beam |
-
-### ClassNK
-
-| Ship | IMO | Missing |
-|---|---|---|
-| Seabreeze | 9472579 | beam, builder, yard number |
 
 ## Ships that would benefit from an Equasis data pull
 
@@ -377,12 +370,13 @@ Already pulled, or not shown there. These need a statement from the company or a
 
 ## Class register batch
 
-`next_quickstatements.txt`: 51 lines on six ships, from the screenshots of ABS, DNV and RINA records. Not yet run.
+`next_quickstatements.txt`: 61 lines on seven ships, from the screenshots of ABS, ClassNK, DNV and RINA records. Not yet run.
 
 - **Haian Opus** moves from Panama to Liberia on 23 September 2026. ABS gives the date; VesselFinder's AIS data agrees. HMM's list still shows Panama.
 - **Build dates** are entered as service entry. DNV differs from HMM's list for HMM Leaf (5 September 2025, not 17 February), HMM Sky and HMM Ocean. DNV is used.
 - **Marina One:** Limassol is ended with an unknown date and Monrovia added. Its length on Wikidata (221.75 m) differs slightly from RINA (221.62 m) and is left alone.
-- **ABS has no direct link,** so its reference gives the ABS Record front page and the ship's IMO number.
+- **ABS and ClassNK have no direct ship link,** so their references give the register's page and the ship's IMO number.
+- **Seabreeze:** the old call sign 3FHF2 and former name MOL Seabreeze are ended with unknown dates. An unreferenced 2010 service entry is replaced by 25 March 2010.
 - **Not added:** owners (single-ship companies), managers, and MMSI.
 
 ## What the batch does
@@ -500,7 +494,7 @@ The last column is what Wikidata still lacks and a classification society's regi
 | HYUNDAI VOYAGER | 9347580 | 4,571 | Marshall Islands | 2008 | Q105765373 | operator | Korean Register | beam, builder, yard number |
 | LORRAINE | 9311763 | 2,741 | Liberia | 2006 | Q83585154 | operator, flag | Lloyd's Register | call sign, deadweight, beam |
 | MARINA ONE | 9360269 | 2,741 | Liberia | 2007 | Q84261360 | operator, flag, name, history | RINA | in next batch |
-| SEABREEZE | 9472579 | 2,553 | Liberia | 2010 | Q105768781 | operator, flag, name | ClassNK | beam, builder, yard number |
+| SEABREEZE | 9472579 | 2,553 | Liberia | 2010 | Q105768781 | operator, flag, name | ClassNK | in next batch |
 | SEASPAN BEAUTY | 9713349 | 10,100 | Singapore | 2015 | Q84254158 | operator, flag, history | DNV | beam |
 | SEASPAN BELLWETHER | 9713363 | 10,100 | Singapore | 2015 | Q84254164 | operator, flag, history | DNV | beam |
 | SEASPAN BRAVO | 9685322 | 10,100 | Singapore | 2014 | Q84253617 | operator, owner, flag, history | DNV | beam |

@@ -49,3 +49,13 @@ Q142936504|P532|Q3748|S854|"https://vesselregister.dnv.com/vesselregister/detail
 Q84261360|P2261|29.8U11573|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/28716/202611"|S1476|en:"RINA Register Book: MARINA ONE (IMO 9360269)"|S813|+2026-12-24T00:00:00Z/11
 Q84261360|P532|Q185632|P582|somevalue|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/28716/202611"|S1476|en:"RINA Register Book: MARINA ONE (IMO 9360269)"|S813|+2026-12-24T00:00:00Z/11
 Q84261360|P532|Q3748|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/28716/202611"|S1476|en:"RINA Register Book: MARINA ONE (IMO 9360269)"|S813|+2026-12-24T00:00:00Z/11
+Q105768781|P2261|32.2U11573|S854|"https://www.classnk.or.jp/register/regships/one.aspx"|S1476|en:"ClassNK Register of Ships: SEABREEZE (IMO 9472579)"|S813|+2026-12-24T00:00:00Z/11
+Q105768781|P176|Q11394144|S854|"https://www.classnk.or.jp/register/regships/one.aspx"|S1476|en:"ClassNK Register of Ships: SEABREEZE (IMO 9472579)"|S813|+2026-12-24T00:00:00Z/11
+Q105768781|P617|"732"|S854|"https://www.classnk.or.jp/register/regships/one.aspx"|S1476|en:"ClassNK Register of Ships: SEABREEZE (IMO 9472579)"|S813|+2026-12-24T00:00:00Z/11
+Q105768781|P532|Q3748|S854|"https://www.classnk.or.jp/register/regships/one.aspx"|S1476|en:"ClassNK Register of Ships: SEABREEZE (IMO 9472579)"|S813|+2026-12-24T00:00:00Z/11
+Q105768781|P2317|"3FHF2"|P582|somevalue|S854|"https://www.classnk.or.jp/register/regships/one.aspx"|S1476|en:"ClassNK Register of Ships: SEABREEZE (IMO 9472579)"|S813|+2026-12-24T00:00:00Z/11
+Q105768781|P2317|"5LCI2"|S854|"https://www.classnk.or.jp/register/regships/one.aspx"|S1476|en:"ClassNK Register of Ships: SEABREEZE (IMO 9472579)"|S813|+2026-12-24T00:00:00Z/11
++Q105768781|P1448|en:"MOL Seabreeze"|P582|somevalue|S854|"https://www.classnk.or.jp/register/regships/one.aspx"|S1476|en:"ClassNK Register of Ships: SEABREEZE (IMO 9472579)"|S813|+2026-12-24T00:00:00Z/11
+Q105768781|Aen|"MOL Seabreeze"
+-STATEMENT|Q105768781$F682FD2F-6E03-4CDC-A5D3-E63DCA214276
++Q105768781|P729|+2010-03-25T00:00:00Z/11|S854|"https://www.classnk.or.jp/register/regships/one.aspx"|S1476|en:"ClassNK Register of Ships: SEABREEZE (IMO 9472579)"|S813|+2026-12-24T00:00:00Z/11
