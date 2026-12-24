@@ -1,12 +1,12 @@
 # MSC container fleet: what is left to find
 
-Updated 24 December 2026. This lists open questions only. No QuickStatements are waiting to be run.
+Updated 24 December 2026. This lists open questions only. `next_quickstatements.txt` (MSC Hoggar) is waiting to be run.
 
 In priority order:
 
 1. About 138 ships missing from the MSC pull
-2. 23 ships with MSC names whose operator needs a source
-3. 4 ships whose status is unknown or unrecorded
+2. 24 ships with MSC names whose operator needs a source
+3. 3 ships whose status is unknown or unrecorded
 4. Wikidata problems with no source yet
 5. Dates for old flags, names and operators
 
@@ -59,12 +59,12 @@ One source naming MSC as charterer of this series could settle all ten.
 | 9304734 | MSC Agata III | none |
 | 9246346 | MSC Erminia III | Zeaborn |
 | 7602120 | MSC Aurelia (ro-ro) | none |
+| 9286449 | MSC Hoggar (manager: Bayraktar) | none |
 
 ## 3. Status unknown or unrecorded
 
 | IMO | Ship | What is known | What is needed |
 |---|---|---|---|
-| 9286449 | MSC Hoggar | ClassNK class in the IACS list; VesselFinder shows the Turkish flag | ClassNK register record, and who operates it |
 | 9289116 | MSC Rita | Not in the DNV register or scrapping lists. Wikidata has MSC SRL as operator. VesselFinder shows the name Erica, not in service | Whether it was renamed, scrapped or lost |
 | 9241475 | MSC Baltic III | IACS: class withdrawn 5 May 2026, sold for recycling. Wikidata records no scrapping and has Reederei Nord as operator | A source that it was scrapped, and whether MSC operated it |
 | 9000601 | MSC Napoli | In no class society's list. Two Wikidata items share the IMO number ([MSC Napoli](https://www.wikidata.org/wiki/Q257257) and [CMA CGM Normandie](https://www.wikidata.org/wiki/Q83564833)), and neither records what became of it | A source for its loss, and a check that the two items are one ship |
