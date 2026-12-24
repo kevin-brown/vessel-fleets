@@ -100,9 +100,9 @@ Added to your Default environment during this review: `www.dfds.com`, `assets.ct
 
 ## IMO GISIS lookups
 
-[GISIS](https://gisis.imo.org) is the IMO's ship database (free login). It is worth pulling mainly for **flag history**, which the class registers mostly lack: 25 ships still have no start date on their current flag. It also shows call sign, MMSI, registered owner, gross tonnage and month of build. Name, flag and owner have a dropdown arrow that opens their dated history. **Open those before taking the screenshot.** Already looked up, with changes in the pending batch: Ark Futura, Aspendos, Assos, Britannia, Côte des Dunes, Côte des Flandres, Dardanelles, Dunkerque, Ephesus, Galata, Myra, Olympos, Pergamon, Selandia, Suecia, Zeugma, Ark Dania, Ark Germania, Artemis, Flandria, Troy and Tulipa. Each IMO number links to the ship's page.
+[GISIS](https://gisis.imo.org) is the IMO's ship database (free login). It is worth pulling mainly for **flag history**, which the class registers mostly lack: 22 ships still have no start date on their current flag. It also shows call sign, MMSI, registered owner, gross tonnage and month of build. Name, flag and owner have a dropdown arrow that opens their dated history. **Open those before taking the screenshot.** Already looked up, with changes in the pending batch: Ark Futura, Aspendos, Assos, Britannia, Côte des Dunes, Côte des Flandres, Dardanelles, Dunkerque, Ephesus, Galata, Myra, Olympos, Pergamon, Selandia, Suecia, Zeugma, Ark Dania, Ark Germania, Artemis, Flandria, Troy, Tulipa, Gallipoli, Humbria and Kattegat. Each IMO number links to the ship's page.
 
-### 1. No flag date (25)
+### 1. No flag date (22)
 
 The last column lists other gaps GISIS could fill.
 
@@ -118,10 +118,7 @@ The last column lists other gaps GISIS could fill.
 | Dover Seaways | [9318345](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9318345) | owner |
 | Ficaria Seaways | [9320568](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9320568) | owner |
 | Freesia Seaways | [9274848](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9274848) | owner |
-| Gallipoli Seaways | [9215476](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9215476) | MMSI, owner |
 | Hollandia Seaways | [9832585](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9832585) | owner |
-| Humbria Seaways | [9832597](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9832597) | MMSI, owner |
-| Kattegat | [9112765](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9112765) | MMSI, owner |
 | Luna Seaways | [9851048](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9851048) | owner |
 | Lysbris Seaways | [9144263](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9144263) | owner |
 | Lysvik Seaways | [9144251](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9144251) | owner |
@@ -145,6 +142,7 @@ The last column lists other gaps GISIS could fill.
 | Tarifa Jet | [9150999](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9150999) | former names (Sicilia Jet, Pescara Jet) |
 
 The other 14 ships have a dated flag and nothing else that GISIS would add, apart from owner or build date.
+
 
 
 
