@@ -487,7 +487,6 @@ Q84266153|Lhi|"MSC Bosphorus"
 Q84266153|Ahi|"NYK आर्टेमिस"
 Q84266153|P1448|en:"MSC Bosphorus"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26568/202611"|S1476|en:"RINA Register Book: MSC BOSPHORUS (IMO 9247742)"|S813|+2026-12-24T00:00:00Z/11
 Q84266153|P1448|en:"NYK Artemis"|P582|somevalue|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26568/202611"|S1476|en:"RINA Register Book: MSC BOSPHORUS (IMO 9247742)"|S813|+2026-12-24T00:00:00Z/11
-Q84266153|Aen|"NYK Artemis"
 -STATEMENT|Q84266153$D8730FE5-1D51-43FB-86A1-18B51E01CF3D
 Q84266153|P2043|299.9U11573|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26568/202611"|S1476|en:"RINA Register Book: MSC BOSPHORUS (IMO 9247742)"|S813|+2026-12-24T00:00:00Z/11
 -STATEMENT|Q84266153$4EFDAB56-B13D-46D0-97F4-451F7558F78D
@@ -531,7 +530,6 @@ Q52352014|P1448|en:"Maria H"|S854|"https://www.leonardoinfo.com/libroRegistro/in
 Q52352014|P1448|mul:"MSC Dardanelles"|P582|somevalue|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26386/202611"|S1476|en:"RINA Register Book: MARIA H (IMO 9247754)"|S813|+2026-12-24T00:00:00Z/11
 Q52352014|Aen|"MSC Dardanelles"
 Q52352014|P1448|en:"NYK Aphrodite"|P582|somevalue|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26386/202611"|S1476|en:"RINA Register Book: MARIA H (IMO 9247754)"|S813|+2026-12-24T00:00:00Z/11
-Q52352014|Aen|"NYK Aphrodite"
 -STATEMENT|Q52352014$B20A7B80-F92A-415A-98EB-30C1B3D35F2B
 Q52352014|P2043|299.9U11573|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26386/202611"|S1476|en:"RINA Register Book: MARIA H (IMO 9247754)"|S813|+2026-12-24T00:00:00Z/11
 -STATEMENT|Q52352014$7F8FBC70-5645-4743-A79F-5DCEBD96A697
@@ -555,7 +553,6 @@ Q84254934|Lhi|"MSC Tianjin"
 Q84254934|Ahi|"GSL तियानजिन"
 Q84254934|P1448|en:"MSC Tianjin"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26894/202611"|S1476|en:"RINA Register Book: MSC TIANJIN (IMO 9285471)"|S813|+2026-12-24T00:00:00Z/11
 Q84254934|P1448|en:"GSL Tianjin"|P582|somevalue|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26894/202611"|S1476|en:"RINA Register Book: MSC TIANJIN (IMO 9285471)"|S813|+2026-12-24T00:00:00Z/11
-Q84254934|Aen|"GSL Tianjin"
 -STATEMENT|Q84254934$98A20BCB-04B2-4D37-B6BB-B4DD54718BD4
 Q84254934|P2043|322.97U11573|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26894/202611"|S1476|en:"RINA Register Book: MSC TIANJIN (IMO 9285471)"|S813|+2026-12-24T00:00:00Z/11
 Q6717717|P458|"9320441"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/35369/202611"|S1476|en:"RINA Register Book: JOLLY VERDE (IMO 9320441)"|S813|+2026-12-24T00:00:00Z/11
@@ -590,3 +587,81 @@ Q6717728|P2262|13.5U11573|S854|"https://www.leonardoinfo.com/libroRegistro/infos
 Q6717728|P127|Q3792355|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/35538/202611"|S1476|en:"RINA Register Book: JOLLY BIANCO (IMO 9320427)"|S813|+2026-12-24T00:00:00Z/11
 Q6717728|P127|Q612771|P582|somevalue|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/35538/202611"|S1476|en:"RINA Register Book: JOLLY BIANCO (IMO 9320427)"|S813|+2026-12-24T00:00:00Z/11
 -STATEMENT|Q6717717$8850B518-EF37-43AB-9373-400A1DF9149E
+Q83645165|P458|"9619464"|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: JOEL SCHULTE (IMO 9619464)"|S813|+2026-12-24T00:00:00Z/11
+Q83645165|P8047|Q334|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: JOEL SCHULTE (IMO 9619464)"|S813|+2026-12-24T00:00:00Z/11
+Q83645165|P2317|"S6TJ7"|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: JOEL SCHULTE (IMO 9619464)"|S813|+2026-12-24T00:00:00Z/11
+Q83645165|P532|Q334|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: JOEL SCHULTE (IMO 9619464)"|S813|+2026-12-24T00:00:00Z/11
+Q83645165|P31|Q17210|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: JOEL SCHULTE (IMO 9619464)"|S813|+2026-12-24T00:00:00Z/11
+Q83645165|P1093|94453|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: JOEL SCHULTE (IMO 9619464)"|S813|+2026-12-24T00:00:00Z/11
+Q83645165|P8047|Q8646|P582|somevalue|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: JOEL SCHULTE (IMO 9619464)"|S813|+2026-12-24T00:00:00Z/11
+Q83645165|P2317|"VRLC2"|P582|somevalue|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: JOEL SCHULTE (IMO 9619464)"|S813|+2026-12-24T00:00:00Z/11
+Q83645165|Len|"Joel Schulte"
+Q83645165|Aen|"MSC Agadir"
+Q83645165|Lde|"Joel Schulte"
+Q83645165|Ade|"MSC Agadir"
+Q83645165|Lga|"Joel Schulte"
+Q83645165|Aga|"MSC Agadir"
+Q83645165|P1448|en:"Joel Schulte"|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: JOEL SCHULTE (IMO 9619464)"|S813|+2026-12-24T00:00:00Z/11
+Q83645165|P1448|mul:"MSC Agadir"|P582|somevalue|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: JOEL SCHULTE (IMO 9619464)"|S813|+2026-12-24T00:00:00Z/11
+-STATEMENT|Q83645165$71430171-A894-4A45-BD94-CDAF564C8CEA
+-STATEMENT|Q83645165$AD5D5E7F-FD38-41C8-BC7F-1705B058C9FF
+Q83645165|P2043|299.18U11573|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: JOEL SCHULTE (IMO 9619464)"|S813|+2026-12-24T00:00:00Z/11
+-STATEMENT|Q83645165$52AB62ED-39C0-4922-B95B-81DAF8FAFF7D
+Q83645165|P2262|14.521U11573|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: JOEL SCHULTE (IMO 9619464)"|S813|+2026-12-24T00:00:00Z/11
+Q83638078|P458|"9619476"|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: JULIUS SCHULTE (IMO 9619476)"|S813|+2026-12-24T00:00:00Z/11
+Q83638078|P8047|Q334|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: JULIUS SCHULTE (IMO 9619476)"|S813|+2026-12-24T00:00:00Z/11
+Q83638078|P2317|"9V6730"|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: JULIUS SCHULTE (IMO 9619476)"|S813|+2026-12-24T00:00:00Z/11
+Q83638078|P532|Q334|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: JULIUS SCHULTE (IMO 9619476)"|S813|+2026-12-24T00:00:00Z/11
+Q83638078|P31|Q17210|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: JULIUS SCHULTE (IMO 9619476)"|S813|+2026-12-24T00:00:00Z/11
+Q83638078|P1093|94453|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: JULIUS SCHULTE (IMO 9619476)"|S813|+2026-12-24T00:00:00Z/11
+Q83638078|P8047|Q8646|P582|somevalue|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: JULIUS SCHULTE (IMO 9619476)"|S813|+2026-12-24T00:00:00Z/11
+Q83638078|P2317|"VRLC3"|P582|somevalue|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: JULIUS SCHULTE (IMO 9619476)"|S813|+2026-12-24T00:00:00Z/11
+Q83638078|Len|"Julius Schulte"
+Q83638078|Aen|"MSC Antigua"
+Q83638078|Lde|"Julius Schulte"
+Q83638078|Ade|"MSC Antigua"
+Q83638078|Lga|"Julius Schulte"
+Q83638078|Aga|"MSC Antigua"
+Q83638078|P1448|en:"Julius Schulte"|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: JULIUS SCHULTE (IMO 9619476)"|S813|+2026-12-24T00:00:00Z/11
+Q83638078|P1448|mul:"MSC Antigua"|P582|somevalue|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: JULIUS SCHULTE (IMO 9619476)"|S813|+2026-12-24T00:00:00Z/11
+-STATEMENT|Q83638078$8C886186-DC85-4EA2-A0EC-F57448338A81
+-STATEMENT|Q83638078$AFE66E76-274D-4329-857B-28025310CB4F
+Q83638078|P2043|299.18U11573|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: JULIUS SCHULTE (IMO 9619476)"|S813|+2026-12-24T00:00:00Z/11
+-STATEMENT|Q83638078$3EEEDCB3-B76D-4FDE-959B-1ECD92144BD0
+Q83638078|P2262|14.521U11573|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: JULIUS SCHULTE (IMO 9619476)"|S813|+2026-12-24T00:00:00Z/11
+Q83632197|P458|"9328493"|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: MSC ELBA III (IMO 9328493)"|S813|+2026-12-24T00:00:00Z/11
+Q83632197|P8047|Q1014|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: MSC ELBA III (IMO 9328493)"|S813|+2026-12-24T00:00:00Z/11
+Q83632197|P2317|"5LWS8"|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: MSC ELBA III (IMO 9328493)"|S813|+2026-12-24T00:00:00Z/11
+Q83632197|P532|Q3748|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: MSC ELBA III (IMO 9328493)"|S813|+2026-12-24T00:00:00Z/11
+Q83632197|P31|Q17210|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: MSC ELBA III (IMO 9328493)"|S813|+2026-12-24T00:00:00Z/11
+Q83632197|P1093|35991|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: MSC ELBA III (IMO 9328493)"|S813|+2026-12-24T00:00:00Z/11
+Q83632197|P8047|Q8646|P582|somevalue|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: MSC ELBA III (IMO 9328493)"|S813|+2026-12-24T00:00:00Z/11
+Q83632197|P2317|"VRCF5"|P582|somevalue|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: MSC ELBA III (IMO 9328493)"|S813|+2026-12-24T00:00:00Z/11
+Q83632197|P532|Q8646|P582|somevalue|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: MSC ELBA III (IMO 9328493)"|S813|+2026-12-24T00:00:00Z/11
+Q83632197|Len|"MSC Elba III"
+Q83632197|Aen|"APL Sydney"
+Q83632197|P1448|en:"MSC Elba III"|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: MSC ELBA III (IMO 9328493)"|S813|+2026-12-24T00:00:00Z/11
+Q83632197|P1448|en:"APL Sydney"|P582|somevalue|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: MSC ELBA III (IMO 9328493)"|S813|+2026-12-24T00:00:00Z/11
+Q83632197|P2043|230.98U11573|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: MSC ELBA III (IMO 9328493)"|S813|+2026-12-24T00:00:00Z/11
+Q117023989|P458|"9256418"|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: MSC PROSPERITY II (IMO 9256418)"|S813|+2026-12-24T00:00:00Z/11
+Q117023989|P8047|Q1014|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: MSC PROSPERITY II (IMO 9256418)"|S813|+2026-12-24T00:00:00Z/11
+Q117023989|P2317|"5LVR5"|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: MSC PROSPERITY II (IMO 9256418)"|S813|+2026-12-24T00:00:00Z/11
+Q117023989|P532|Q3748|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: MSC PROSPERITY II (IMO 9256418)"|S813|+2026-12-24T00:00:00Z/11
+Q117023989|P31|Q17210|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: MSC PROSPERITY II (IMO 9256418)"|S813|+2026-12-24T00:00:00Z/11
+Q117023989|P1093|16122|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: MSC PROSPERITY II (IMO 9256418)"|S813|+2026-12-24T00:00:00Z/11
+Q117023989|P8047|Q804|P582|somevalue|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: MSC PROSPERITY II (IMO 9256418)"|S813|+2026-12-24T00:00:00Z/11
+Q117023989|Len|"MSC Prosperity II"
+Q117023989|Aen|"Hong Prosperity"
+Q117023989|Lde|"MSC Prosperity II"
+Q117023989|Ade|"Hong Prosperity"
+Q117023989|Lnb|"«MSC Prosperity II»"
+Q117023989|Anb|"Hong Prosperity"
+Q117023989|P1448|en:"MSC Prosperity II"|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: MSC PROSPERITY II (IMO 9256418)"|S813|+2026-12-24T00:00:00Z/11
+Q117023989|P1448|en:"Hong Prosperity"|P582|somevalue|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: MSC PROSPERITY II (IMO 9256418)"|S813|+2026-12-24T00:00:00Z/11
+Q117023989|P1448|en:"Easline Ningbo"|P582|somevalue|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: MSC PROSPERITY II (IMO 9256418)"|S813|+2026-12-24T00:00:00Z/11
+Q117023989|Aen|"Easline Ningbo"
+-STATEMENT|Q117023989$EE91E56D-BCAD-495B-8F2C-0A0073991D94
+-STATEMENT|Q117023989$7389F137-F420-4375-BD55-71D90754DFDD
+Q117023989|P2043|172.2U11573|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: MSC PROSPERITY II (IMO 9256418)"|S813|+2026-12-24T00:00:00Z/11
+-STATEMENT|Q117023989$C00E2C39-6D3A-410F-B459-021B2FF8939C
+Q117023989|P2049|25.1U11573|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register, Register of Ships: MSC PROSPERITY II (IMO 9256418)"|S813|+2026-12-24T00:00:00Z/11
