@@ -27,16 +27,16 @@ These registers generally do not date flag changes, so they are unlikely to fill
 | Ship | IMO | Class | Status |
 |---|---|---|---|
 | Stena Freighter | 9188221 | Bureau Veritas | nothing missing |
-| Mistral | 9183788 | DNV | read, in the batch |
-| Stena Connecta | 1033133 | DNV | read, in the batch |
-| Stena Danica | 7907245 | DNV | read, in the batch |
-| Stena Ebba | 9863003 | DNV | read, in the batch; MMSI still missing |
-| Stena Edda | 9807308 | DNV | read, in the batch |
-| Stena Embla | 9807322 | DNV | read, in the batch |
-| Stena Estelle | 9862994 | DNV | read, in the batch; MMSI still missing |
-| Stena Estrid | 9807293 | DNV | read, in the batch |
+| Mistral | 9183788 | DNV | updated from the register |
+| Stena Connecta | 1033133 | DNV | updated from the register |
+| Stena Danica | 7907245 | DNV | updated from the register |
+| Stena Ebba | 9863003 | DNV | updated from the register; MMSI still missing |
+| Stena Edda | 9807308 | DNV | updated from the register |
+| Stena Embla | 9807322 | DNV | updated from the register |
+| Stena Estelle | 9862994 | DNV | updated from the register; MMSI still missing |
+| Stena Estrid | 9807293 | DNV | updated from the register |
 | Stena Foreteller | 9214666 | DNV | nothing missing |
-| Stena Futura | 1033054 | DNV | read, in the batch |
+| Stena Futura | 1033054 | DNV | updated from the register |
 | Skåne | 9133915 | Lloyd's Register | nothing missing |
 | Stena Adventurer | 9235529 | Lloyd's Register | nothing missing |
 | Stena Baltica | 9329851 | Lloyd's Register | nothing missing |
@@ -46,9 +46,9 @@ These registers generally do not date flag changes, so they are unlikely to fill
 | Stena Scandica | 9329849 | Lloyd's Register | nothing missing |
 | Stena Scandinavica | 9235517 | Lloyd's Register | nothing missing |
 | Stena Spirit | 7907661 | Lloyd's Register | nothing missing |
-| Mega Serena (former) | 7907659 | RINA | read, in the batch |
-| Stena Forwarder | 9645396 | RINA | read, in the batch; MMSI still missing |
-| Stena Horizon | 9332559 | RINA | read, in the batch; Danish port of registry not on RINA yet |
+| Mega Serena (former) | 7907659 | RINA | updated from the register |
+| Stena Forwarder | 9645396 | RINA | updated from the register; MMSI still missing |
+| Stena Horizon | 9332559 | RINA | updated from the register; Danish port of registry not on RINA yet |
 
 ## Result
 
@@ -108,13 +108,13 @@ These ships are no longer in the fleet.
 
 ## Class register batch
 
-`reports/next_quickstatements.txt` has 102 lines for twelve ships, from DNV (Mistral, Stena Connecta, Ebba, Danica, Edda, Embla, Estelle, Estrid, Futura) and RINA (Mega Serena, Stena Forwarder, Horizon) register pages. It has **not** been run.
+A batch of 102 lines for twelve ships, from DNV (Mistral, Stena Connecta, Ebba, Danica, Edda, Embla, Estelle, Estrid, Futura) and RINA (Mega Serena, Stena Forwarder, Horizon) register pages, was run as [batch 91241](https://qs-dev.toolforge.org/batch/91241/). All 102 are on Wikidata.
 
 - **Builders:** Normed (Chantiers du Nord et de la Méditerranée) for Stena Danica, and the Weihai shipyard item for Connecta, Edda, Embla, Estrid and Futura. These are my matching of DNV's wording.
-- **Mega Serena's old Swedish call sign and MMSI** get an end date of June 2021. I inferred it from when the Swedish flag ended. RINA gives no current MMSI.
-- **Stena Horizon:** the RINA page is the November 2026 edition and shows the Cyprus registry. Port Limassol and call sign 5BPH6 are added as past values, September 2024 to December 2026, and the old Italian call sign IBPT is ended at September 2024. The dates come from the flag history, not from RINA.
+- **Mega Serena's old Swedish call sign and MMSI** got an end date of June 2021. I inferred it from when the Swedish flag ended. RINA gives no current MMSI.
+- **Stena Horizon:** the RINA page is the November 2026 edition and shows the Cyprus registry. Port Limassol and call sign 5BPH6 were added as past values, September 2024 to December 2026, and the old Italian call sign IBPT was ended at September 2024. The dates come from the flag history, not from RINA.
 - **RINA links:** matched to ships by the order you sent them.
-- **Figures replaced:** the batch removes these unreferenced values and adds the register's, with its reference.
+- **Figures replaced:** the batch removed these unreferenced values and added the register's, with its reference.
 
 | Ship | Value | Wikidata | Register |
 |---|---|---|---|
@@ -133,7 +133,7 @@ These ships are no longer in the fleet.
 | Stena Futura | builder | China Merchants Shipbuilding Industry Group, yard no. WO320 | China Merchants Jinling Shipyard (Weihai), yard no. W0320 (DNV) |
 
 - **Kept:** the Mega Serena and Forwarder lengths, which already have references and differ from RINA by a few centimetres.
-- **Stena Danica** also gets DNV's build date, 11 February 1983.
+- **Stena Danica** also got DNV's build date, 11 February 1983.
 - **Yard numbers:** an earlier version of the list said Ebba, Estelle and Futura lacked one. It is on their builder statement.
 
 ## Next
