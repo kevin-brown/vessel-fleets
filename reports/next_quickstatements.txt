@@ -1,0 +1,163 @@
+Q141256356|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q141256356|P8047|Q1014|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HMM AMETHYST (IMO 9944467)"|S813|+2026-12-24T00:00:00Z/11
+Q141256356|Len|"HMM Amethyst"
+Q141256356|P1448|en:"HMM Amethyst"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83603796|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83603796|Len|"HMM Colombo"
+Q83603796|Lnb|"«HMM Colombo»"
+Q83603796|Lpap|"HMM Colombo"
+Q83603796|Aen|"Hyundai Colombo"
+Q83603796|P1448|en:"HMM Colombo"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83603769|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83603769|Lnb|"«HMM Jakarta»"
+Q83603769|Lpap|"HMM Jakarta"
+Q83603769|Lmul|"HMM Jakarta"
+Q83603769|Aen|"Hyundai Jakarta"
+Q83603769|P1448|en:"HMM Jakarta"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83489318|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83489318|Len|"HMM Tacoma"
+Q83489318|Lnb|"«HMM Tacoma»"
+Q83489318|Aen|"Hyundai Tacoma"
+Q83489318|P1448|en:"HMM Tacoma"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q85976754|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q85976754|Lnb|"«HMM Oakland»"
+Q85976754|Len|"HMM Oakland"
+Q85976754|Lpap|"HMM Oakland"
+Q85976754|Aen|"Hyundai Oakland"
+Q85976754|P1448|mul:"Hyundai Oakland"|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q85976754|P1448|en:"HMM Oakland"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q52380564|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q52380564|Lnb|"«HMM Dream»"
+Q52380564|Len|"HMM Dream"
+Q52380564|Lde|"HMM Dream"
+Q52380564|Aen|"Hyundai Dream"
+Q52380564|P1448|mul:"Hyundai Dream"|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q52380564|P1448|en:"HMM Dream"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q52380567|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q52380567|Lnb|"«HMM Drive»"
+Q52380567|Len|"HMM Drive"
+Q52380567|Lde|"HMM Drive"
+Q52380567|Aen|"Hyundai Drive"
+Q52380567|P1448|mul:"Hyundai Drive"|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q52380567|P1448|en:"HMM Drive"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83632343|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83632343|P8047|Q884|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HMM HOPE (IMO 9637234)"|S813|+2026-12-24T00:00:00Z/11
+Q83632343|Len|"HMM Hope"
+Q83632343|Lde|"HMM Hope"
+Q83632343|Aen|"Hyundai Hope"
+Q83632343|P1448|mul:"Hyundai Hope"|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83632343|P1448|en:"HMM Hope"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q17513516|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q17513516|Len|"HMM Pride"
+Q17513516|Lde|"HMM Pride"
+Q17513516|Aen|"Hyundai Pride"
+Q17513516|P1448|mul:"Hyundai Pride"|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q17513516|P1448|en:"HMM Pride"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q117028162|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q117028162|Lnb|"«HMM Platinum»"
+Q117028162|Len|"HMM Platinum"
+Q117028162|Lde|"HMM Platinum"
+Q117028162|Aen|"Hyundai Platinum"
+Q117028162|P1448|en:"HMM Platinum"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q5962552|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q105765372|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83601761|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q107073476|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q111413194|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q111413194|P8047|Q884|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HMM HANBADA (IMO 9869203)"|S813|+2026-12-24T00:00:00Z/11
+Q113382998|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q113382998|P8047|Q884|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HMM HANUL (IMO 9869239)"|S813|+2026-12-24T00:00:00Z/11
+Q112160843|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+CREATE
+LAST|Len|"HMM Daon"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+LAST|P458|"9869227"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+LAST|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+LAST|P1448|en:"HMM Daon"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+LAST|P8047|Q884|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HMM DAON (IMO 9869227)"|S813|+2026-12-24T00:00:00Z/11
+CREATE
+LAST|Len|"HMM Gaon"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+LAST|P458|"9869174"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+LAST|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+LAST|P1448|en:"HMM Gaon"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+LAST|P8047|Q884|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HMM GAON (IMO 9869174)"|S813|+2026-12-24T00:00:00Z/11
+CREATE
+LAST|Len|"HMM Garam"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+LAST|P458|"9869186"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+LAST|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+LAST|P1448|en:"HMM Garam"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+LAST|P8047|Q884|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HMM GARAM (IMO 9869186)"|S813|+2026-12-24T00:00:00Z/11
+CREATE
+LAST|Len|"HMM Mir"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+LAST|P458|"9869198"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+LAST|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+LAST|P1448|en:"HMM Mir"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+LAST|P8047|Q884|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HMM MIR (IMO 9869198)"|S813|+2026-12-24T00:00:00Z/11
+CREATE
+LAST|Len|"HMM Aquamarine"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+LAST|P458|"9944479"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+LAST|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+LAST|P1448|en:"HMM Aquamarine"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+LAST|P8047|Q1014|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HMM AQUAMARINE (IMO 9944479)"|S813|+2026-12-24T00:00:00Z/11
+CREATE
+LAST|Len|"HMM Diamond"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+LAST|P458|"9944481"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+LAST|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+LAST|P1448|en:"HMM Diamond"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+LAST|P8047|Q1014|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HMM DIAMOND (IMO 9944481)"|S813|+2026-12-24T00:00:00Z/11
+CREATE
+LAST|Len|"HMM Garnet"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+LAST|P458|"9944455"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+LAST|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+LAST|P1448|en:"HMM Garnet"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+LAST|P8047|Q1014|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HMM GARNET (IMO 9944455)"|S813|+2026-12-24T00:00:00Z/11
+CREATE
+LAST|Len|"HMM Peridot"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+LAST|P458|"9955258"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+LAST|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+LAST|P1448|en:"HMM Peridot"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+LAST|P8047|Q1014|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HMM PERIDOT (IMO 9955258)"|S813|+2026-12-24T00:00:00Z/11
+CREATE
+LAST|Len|"HMM Promise"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+LAST|P458|"9742168"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+LAST|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+LAST|P1448|en:"HMM Promise"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+LAST|P8047|Q884|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HMM PROMISE (IMO 9742168)"|S813|+2026-12-24T00:00:00Z/11
+CREATE
+LAST|Len|"HMM Forest"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+LAST|P458|"9998470"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+LAST|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+LAST|P1448|en:"HMM Forest"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+CREATE
+LAST|Len|"HMM Green"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+LAST|P458|"9998468"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+LAST|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+LAST|P1448|en:"HMM Green"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+CREATE
+LAST|Len|"HMM Leaf"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+LAST|P458|"1015959"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+LAST|P137|Q486923|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+LAST|P1448|en:"HMM Leaf"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
