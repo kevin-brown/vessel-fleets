@@ -1,3 +1,3 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
-ZIM,ZIM,Four Star,9280835,428010000,,,,2004,,,294,53453,,,https://www.wikidata.org/wiki/Q52354063
-ZIM,ZIM,ZIM China,9389382,636021739,Liberia,2022,,2008,,,261.4,40487,,,https://www.wikidata.org/wiki/Q84258118
+ZIM,ZIM,Four Star,9280835,428010000,,,,2004,,,294,53453,66597,,https://www.wikidata.org/wiki/Q52354063
+ZIM,ZIM,ZIM China,9389382,636021739,Liberia,2022,,2008,,,261.4,40487,51773,,https://www.wikidata.org/wiki/Q84258118

@@ -1,2 +1,2 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
-Wasaline,Wasaline,Aurora Botnia,9878319,230040000,Finland,,,2021,,,150,24300,,,https://www.wikidata.org/wiki/Q89910646
+Wasaline,Wasaline,Aurora Botnia,9878319,230040000,Finland,,,2021,,,150,24300,3500,,https://www.wikidata.org/wiki/Q89910646

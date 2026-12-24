@@ -1,37 +1,31 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
 ONE,ONE,ONE Hannover,9302138,372104000,Panama,,,2006,,,336,98747,,,https://www.wikidata.org/wiki/Q5649230
 ONE,ONE,IMO 9302164,9302164,,Singapore,,,2007,,,336.00,98747,,,https://www.wikidata.org/wiki/Q83632420
-ONE,ONE,Seaspan Bravo,9685322,,People's Republic of China,,,2014,,,336.925,113042,,,https://www.wikidata.org/wiki/Q84253617
-ONE,ONE,Seaspan Brilliance,9685334,,People's Republic of China,,,2014,,,337.00,113042,,,https://www.wikidata.org/wiki/Q83638053
-ONE,ONE,Seaspan Brightness,9685346,,People's Republic of China,,,2014,,,336.947,113042,,,https://www.wikidata.org/wiki/Q84253619
-ONE,ONE,Seaspan Breeze,9685358,,People's Republic of China,,,2014,,,337.00,113042,,,https://www.wikidata.org/wiki/Q83632067
 ONE,ONE,Seaspan Beacon,9713337,,,,,2015,,,337.00,113042,,,https://www.wikidata.org/wiki/Q83639107
-ONE,ONE,Seaspan Beauty,9713349,,People's Republic of China,,,2015,,,336.935,113042,,,https://www.wikidata.org/wiki/Q84254158
-ONE,ONE,Seaspan Belief,9713351,,People's Republic of China,,,2015,,,337,113042,,,https://www.wikidata.org/wiki/Q84254161
-ONE,ONE,Seaspan Bellwether,9713363,,People's Republic of China,,,2015,,,337,113042,,,https://www.wikidata.org/wiki/Q84254164
+ONE,ONE,Seaspan Belief,9713351,,People's Republic of China,,,2015,,,337,113042,119137,,https://www.wikidata.org/wiki/Q84254161
 ONE,ONE,Seaspan Benefactor,9739666,,People's Republic of China,,,2016,,,337,113042,,,https://www.wikidata.org/wiki/Q83643085
-ONE,ONE,Seaspan Beyond,9739678,,Hong Kong,,,2016,,,336.941,113042,,,https://www.wikidata.org/wiki/Q84254757
+ONE,ONE,Seaspan Beyond,9739678,,Hong Kong,,,2016,,,336.941,113042,119368,,https://www.wikidata.org/wiki/Q84254757
 ONE,ONE,ONE Trust,9769283,,Marshall Islands,,,2017,,,400.00,210678,,,https://www.wikidata.org/wiki/Q83641854
 ONE,ONE,ONE Truth,9773210,,Panama,,,2017,,,400.00,210691,,,https://www.wikidata.org/wiki/Q83492988
-ONE,ONE,RDO Ace,9779771,,Liberia,2024,,2018,,,335.76,112967,,,https://www.wikidata.org/wiki/Q84255300
+ONE,ONE,RDO Ace,9779771,,Liberia,2024,,2018,,,335.76,112967,119262,,https://www.wikidata.org/wiki/Q84255300
 ONE,ONE,ONE Wren,9784776,,Japan,,,2018,,,364.00,150000,,,https://www.wikidata.org/wiki/Q83493596
 ONE,ONE,Seaspan Osprey,9786736,,People's Republic of China,,,2017,,,,113976,,,https://www.wikidata.org/wiki/Q136124013
-ONE,ONE,Seaspan Falcon,9793909,477154200,People's Republic of China,,,2018,,,330,113828,,,https://www.wikidata.org/wiki/Q104378035
-ONE,ONE,Seaspan Harrier,9793923,477159600,People's Republic of China,,,2018,,,330,113828,,,https://www.wikidata.org/wiki/Q104378037
-ONE,ONE,Zenith Lumos,9864215,636023645,Liberia,,,2020,,,366,149525,,,https://www.wikidata.org/wiki/Q104380683
+ONE,ONE,Seaspan Falcon,9793909,477154200,People's Republic of China,,,2018,,,330,113828,132712,,https://www.wikidata.org/wiki/Q104378035
+ONE,ONE,Seaspan Harrier,9793923,477159600,People's Republic of China,,,2018,,,330,113828,132789,,https://www.wikidata.org/wiki/Q104378037
+ONE,ONE,Zenith Lumos,9864215,636023645,Liberia,,,2020,,,366,149525,157097,,https://www.wikidata.org/wiki/Q104380683
 ONE,ONE,Zephyr Lumos,9864227,,United Kingdom,,,2021,,,366,149525,,,https://www.wikidata.org/wiki/Q124937599
 ONE,ONE,Zeus Lumos,9864239,,Liberia,,,2021,,,366,149525,,,https://www.wikidata.org/wiki/Q124883124
 ONE,ONE,IMO 9933004,9933004,,Liberia,,,2023,,,399.95,235311,,,https://www.wikidata.org/wiki/Q140698722
 ONE,ONE,IMO 9933016,9933016,,Liberia,,,2023,,,399.95,235311,,,https://www.wikidata.org/wiki/Q140698771
 ONE,ONE,ONE Integrity,9933119,,Liberia,,,2023,,,399.95,235311,,,https://www.wikidata.org/wiki/Q124857754
 ONE,ONE,ONE Intelligence,9933121,636023310,Liberia,,,2023,,,399,235311,,,https://www.wikidata.org/wiki/Q133291142
-ONE,ONE,ONE Future,9936393,,People's Republic of China,,,2024,,,366,155545,,,https://www.wikidata.org/wiki/Q136193289
-ONE,ONE,ONE Forward,9936422,,People's Republic of China,,,2024,,,366,155545,,,https://www.wikidata.org/wiki/Q136193226
+ONE,ONE,ONE Future,9936393,,People's Republic of China,,,2024,,,366,155545,171947,,https://www.wikidata.org/wiki/Q136193289
+ONE,ONE,ONE Forward,9936422,,People's Republic of China,,,2024,,,366,155545,172058,,https://www.wikidata.org/wiki/Q136193226
 ONE,ONE,IMO 9939137,9939137,,Liberia,,,2023,,,399.95,235311,,,https://www.wikidata.org/wiki/Q124857601
 ONE,ONE,IMO 9939149,9939149,,Liberia,,,2023,,,399.99,235311,,,https://www.wikidata.org/wiki/Q140692816
 ONE,ONE,ONE Focus,9944792,,People's Republic of China,,,2024,,,366,154724,,,https://www.wikidata.org/wiki/Q136141426
 ONE,ONE,ONE Forever,9944807,,People's Republic of China,,,2024,,,366,154724,,,https://www.wikidata.org/wiki/Q136142110
-ONE,ONE,ONE Fortune,9944819,,People's Republic of China,,,2024,,,366,154724,,,https://www.wikidata.org/wiki/Q136193141
+ONE,ONE,ONE Fortune,9944819,,People's Republic of China,,,2024,,,366,154724,156101,,https://www.wikidata.org/wiki/Q136193141
 ONE,ONE,IMO 9952701,9952701,,Hong Kong,,,2024,,,272,74063,,,https://www.wikidata.org/wiki/Q125564336
 ONE,ONE,IMO 9952737,9952737,,Hong Kong,,,2024,,,272.5,74063,,,https://www.wikidata.org/wiki/Q137766984
 ONE,ONE,ONE Sparkle,9975612,,Singapore,,,2025,,,,139588,,,https://www.wikidata.org/wiki/Q136135806
@@ -39,5 +33,5 @@ ONE,ONE,ONE Sphere,9975624,,Singapore,,,2025,,,,139588,,,https://www.wikidata.or
 ONE,ONE,ONE Spirit,9975636,,Singapore,,,2025,,,,139588,,,https://www.wikidata.org/wiki/Q136138629
 ONE,ONE,ONE Splendour,9975648,,Singapore,,,2025,,,,139588,,,https://www.wikidata.org/wiki/Q136140754
 ONE,ONE,ONE Sprinter,9975650,,Singapore,,,2025,,,,139588,,,https://www.wikidata.org/wiki/Q136140819
-ONE,ONE,ONE Singapore,9976173,563263200,Singapore,,,2025,,,336,140233,,,https://www.wikidata.org/wiki/Q136135774
-ONE,ONE,ONE Sapphire,9976707,,Singapore,,,2025,,,335.94,140233,,,https://www.wikidata.org/wiki/Q136135317
+ONE,ONE,ONE Singapore,9976173,563263200,Singapore,,,2025,,,336,140233,161576,,https://www.wikidata.org/wiki/Q136135774
+ONE,ONE,ONE Sapphire,9976707,,Singapore,,,2025,,,335.94,140233,161626,,https://www.wikidata.org/wiki/Q136135317
