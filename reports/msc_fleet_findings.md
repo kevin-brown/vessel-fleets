@@ -1,12 +1,12 @@
 # MSC container fleet: findings
 
-Updated 24 December 2026. Batch 91056 has run. The new `next_quickstatements.txt` has not been run. It has been previewed against Wikidata with no failing lines.
+Updated 24 December 2026. Batches [91056](https://qs-dev.toolforge.org/batch/91056/) and [91080](https://qs-dev.toolforge.org/batch/91080/) have run. No QuickStatements file is waiting to be run.
 
 ## How complete the list is
 
-[Alphaliner's Top 100](https://alphaliner.axsmarine.com/PublicTop100/) on 24 December 2026 gives MSC **1,037 ships: 792 owned and 245 chartered**, including WEC Lines and Log-In Logistica. After the batch, Wikidata will have about **899** ships with MSC as operator, so roughly **138** are still missing. The two counts are not exactly like for like: ours includes a few ro-ro and general cargo ships and excludes WEC.
+[Alphaliner's Top 100](https://alphaliner.axsmarine.com/PublicTop100/) on 24 December 2026 gives MSC **1,037 ships: 792 owned and 245 chartered**, including WEC Lines and Log-In Logistica. After batch 91080, Wikidata should have about **899** ships with MSC as operator, so roughly **138** are still missing. The two counts are not exactly like for like: ours includes a few ro-ro and general cargo ships and excludes WEC.
 
-[Costamare's containership fleet list](https://www.costamare.com/fleet/containership-fleet-list) names its charterers. It added 23 MSC-chartered ships to the batch. KOWLOON (2005, 7,471 TEU) is also listed as chartered to MSC but could not be matched to an IMO number. Other lessors added nothing:
+[Costamare's containership fleet list](https://www.costamare.com/fleet/containership-fleet-list) names its charterers. It added 23 MSC-chartered ships to batch 91080. KOWLOON (2005, 7,471 TEU) is also listed as chartered to MSC but could not be matched to an IMO number. Other lessors added nothing:
 
 - [Seaspan](https://www.seaspancorp.com/operating-fleet/): all 22 ships with MSC names are already covered.
 - [Danaos](https://www.danaos.com): reports 10 charters with MSC (annual report, February 2026) but does not say which ships.
@@ -17,7 +17,7 @@ Updated 24 December 2026. Batch 91056 has run. The new `next_quickstatements.txt
 
 Ordered by how much each would change the list. Search by IMO number at [equasis.org](https://www.equasis.org). For each ship, send the Ship History page (names, flags and companies with dates). None of these ships is on the four company fleet lists received so far, so a history showing another MSC company as manager would also point to a fleet list worth sending.
 
-[VesselFinder](https://www.vesselfinder.com) was checked on 24 December 2026 for 48 ships then unconfirmed (MSC Kleven is since confirmed by Costamare). It is a lead, not a reference, so nothing here is in the batch.
+[VesselFinder](https://www.vesselfinder.com) was checked on 24 December 2026 for 48 ships then unconfirmed (MSC Kleven is since confirmed by Costamare). It is a lead, not a reference, so nothing here has been added to Wikidata.
 
 ### 1. Still trading under an MSC name (16)
 
@@ -89,7 +89,7 @@ Probably scrapped or lost. Lowest priority for the fleet list.
 
 ### 4. Flags: dates only (209)
 
-The batch ends the old flag with an unknown date. The EU emissions reports for 2018-2025 give each ship's port of registry by reporting year, which narrows some changes but gives no dates: 37 ships have the old flag in one year and the new flag in a later one, 120 have only one side, and 52 have neither. Ships with the least information are listed first.
+Batch 91080 ended the old flag with an unknown date. The EU emissions reports for 2018-2025 give each ship's port of registry by reporting year, which narrows some changes but gives no dates: 37 ships have the old flag in one year and the new flag in a later one, 120 have only one side, and 52 have neither. Ships with the least information are listed first.
 
 | IMO | Ship | New flag | Old flag last reported | New flag first reported |
 |---|---|---|---|---|
@@ -308,20 +308,20 @@ The batch ends the old flag with an unknown date. The EU emissions reports for 2
 ### 5. Lowest value
 
 - **Renames (392) and previous operators (58):** dates only.
-- **Ships without an MSC name, left out of the batch:** WEC BOUMEESTER, JOLLY EXPRESS, JOLLY BLUE, MAYAR, WEC VERMEER, WEC VAN GOGH, WEC VAN RUYSDAEL, WEC VAN RIJN, WEC DE HOOGH, WEC CORNEILLE, WEC FRANS HALS, WEC MONDRIAAN, WEC JAN STEEN, WEC VAN EYCK, GOLD KOCHAV, WEC DE KOONING, GOLD HOSHI. A history would show whether MSC operates them or only manages them.
+- **Ships without an MSC name, left out of batch 91080:** WEC BOUMEESTER, JOLLY EXPRESS, JOLLY BLUE, MAYAR, WEC VERMEER, WEC VAN GOGH, WEC VAN RUYSDAEL, WEC VAN RIJN, WEC DE HOOGH, WEC CORNEILLE, WEC FRANS HALS, WEC MONDRIAAN, WEC JAN STEEN, WEC VAN EYCK, GOLD KOCHAV, WEC DE KOONING, GOLD HOSHI. A history would show whether MSC operates them or only manages them.
 
-## What the batch does
+## What batch 91080 did
 
 - **Sources:** four Equasis fleet lists (MSC Mediterranean Shipping Co, Geneva; MSC Shipmanagement Ltd; Mediterranean Shipping Co SRL; MSC Ship Management HK Ltd), 11 ship histories, and Costamare's fleet list.
 - **Coverage:** 892 ships from the lists plus the ship histories, with 53 new items.
 - **Changes:** 392 renames, 210 flags ended and replaced, 58 previous operators ended.
-- **Hong Kong list:** 6 entries. Five MSC ships are in the batch; GOLD HOSHI, a car carrier, is not.
+- **Hong Kong list:** 6 entries. Five MSC ships are in batch 91080; GOLD HOSHI, a car carrier, is not.
 
-## Judgement calls to check before running
+## Judgement calls made in batch 91080
 
 - **Manager as operator:** ships on a Shipmanagement or SRL list with an MSC name are treated as MSC-operated, though Equasis shows MSC only as safety (ISM) manager for some.
-- **Ranks:** on MSC Acapulco IV, MSC Nassau IV, MSC Rachel F and Sardinia, the batch sets the ended preferred name (and Nassau's ended preferred flag) to normal.
-- **Conti Lyon:** on MSC Suape VII the batch removes the unsourced 2015 English name statement by its ID and recreates it, ended.
+- **Ranks:** on MSC Acapulco IV, MSC Nassau IV, MSC Rachel F and Sardinia, batch 91080 set the ended preferred name (and Nassau's ended preferred flag) to normal.
+- **Conti Lyon:** on MSC Suape VII batch 91080 removed the unsourced 2015 English name statement by its ID and recreated it, ended.
 - **Unknown dates:** fleet lists show only what is true now, so old names, flags and operators are ended with no date.
 - **Left out:** 8 ships dated after today, and GNV CRISTAL, GNV ATLAS, MSC DRAGON, MSC ORCHESTRA, MSC OCEAN ONE (not cargo ships). The future ones are worth adding once delivered.
 - **Labels in other scripts** (144) still show old names.
