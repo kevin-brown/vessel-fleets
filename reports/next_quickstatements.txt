@@ -771,3 +771,181 @@ Q83585154|P2790|13574|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|e
 Q83585154|P4519|37800U191118|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: LORRAINE (IMO 9311763)"|S813|+2026-12-24T00:00:00Z/11
 Q83585154|P2261|29.81U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: LORRAINE (IMO 9311763)"|S813|+2026-12-24T00:00:00Z/11
 Q83585154|P4511|16.7U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: LORRAINE (IMO 9311763)"|S813|+2026-12-24T00:00:00Z/11
+Q105333739|P2317|"D5RA4"|P582|somevalue|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM CEBU (IMO 9312418)"|S813|+2026-12-24T00:00:00Z/11
+Q105333739|P2317|"D7LR"|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM CEBU (IMO 9312418)"|S813|+2026-12-24T00:00:00Z/11
+Q105333739|P1093|25406|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM CEBU (IMO 9312418)"|S813|+2026-12-24T00:00:00Z/11
+Q105333739|P1083|2478U488021|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q105333739|P2790|12540|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM CEBU (IMO 9312418)"|S813|+2026-12-24T00:00:00Z/11
+Q105333739|P2262|11.42U11573|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM CEBU (IMO 9312418)"|S813|+2026-12-24T00:00:00Z/11
+Q105333739|P2043|207.4U11573|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM CEBU (IMO 9312418)"|S813|+2026-12-24T00:00:00Z/11
+Q105333739|P2261|29.8U11573|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM CEBU (IMO 9312418)"|S813|+2026-12-24T00:00:00Z/11
+Q105333739|P4511|16.4U11573|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM CEBU (IMO 9312418)"|S813|+2026-12-24T00:00:00Z/11
+Q105333739|P176|Q884303|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM CEBU (IMO 9312418)"|S813|+2026-12-24T00:00:00Z/11
+Q105333739|P617|"111"|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM CEBU (IMO 9312418)"|S813|+2026-12-24T00:00:00Z/11
+-STATEMENT|Q105333739$7DC42833-E1BF-48BC-9EC0-1FE7B60207B2
+Q105333739|P729|+2005-07-06T00:00:00Z/11|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM CEBU (IMO 9312418)"|S813|+2026-12-24T00:00:00Z/11
+Q105333739|P532|Q185632|P582|somevalue|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM CEBU (IMO 9312418)"|S813|+2026-12-24T00:00:00Z/11
+Q105333739|P532|Q42142|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM CEBU (IMO 9312418)"|S813|+2026-12-24T00:00:00Z/11
+Q105333739|Lko|"에이치엠엠 세부"
+Q84264182|P2317|"D7AN"|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM CHITTAGONG (IMO 9701293)"|S813|+2026-12-24T00:00:00Z/11
+Q84264182|P1093|25145|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM CHITTAGONG (IMO 9701293)"|S813|+2026-12-24T00:00:00Z/11
+Q84264182|P1083|2194U488021|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q84264182|P2790|8016|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM CHITTAGONG (IMO 9701293)"|S813|+2026-12-24T00:00:00Z/11
+-STATEMENT|Q84264182$27BE5489-5F51-441C-9CD5-8EAE2D0A50D5
+Q84264182|P4519|25257U191118|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM CHITTAGONG (IMO 9701293)"|S813|+2026-12-24T00:00:00Z/11
+Q84264182|P2261|30U11573|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM CHITTAGONG (IMO 9701293)"|S813|+2026-12-24T00:00:00Z/11
+Q84264182|P4511|16.5U11573|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM CHITTAGONG (IMO 9701293)"|S813|+2026-12-24T00:00:00Z/11
+Q84264182|P176|Q8637936|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM CHITTAGONG (IMO 9701293)"|S813|+2026-12-24T00:00:00Z/11
+Q84264182|P617|"GWS430"|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM CHITTAGONG (IMO 9701293)"|S813|+2026-12-24T00:00:00Z/11
+Q84264182|P729|+2015-09-30T00:00:00Z/11|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM CHITTAGONG (IMO 9701293)"|S813|+2026-12-24T00:00:00Z/11
+Q84264182|P532|Q23800|P582|somevalue|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM CHITTAGONG (IMO 9701293)"|S813|+2026-12-24T00:00:00Z/11
+Q84264182|P532|Q42142|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM CHITTAGONG (IMO 9701293)"|S813|+2026-12-24T00:00:00Z/11
+Q84264182|Lko|"에이치엠엠 치타공"
+Q84263899|P2317|"9V2209"|P582|somevalue|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM DHAKA (IMO 9658458)"|S813|+2026-12-24T00:00:00Z/11
+Q84263899|P2317|"D7FN"|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM DHAKA (IMO 9658458)"|S813|+2026-12-24T00:00:00Z/11
+Q84263899|P1093|25145|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM DHAKA (IMO 9658458)"|S813|+2026-12-24T00:00:00Z/11
+Q84263899|P1083|2194U488021|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q84263899|P2790|8016|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM DHAKA (IMO 9658458)"|S813|+2026-12-24T00:00:00Z/11
+Q84263899|P2261|30U11573|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM DHAKA (IMO 9658458)"|S813|+2026-12-24T00:00:00Z/11
+Q84263899|P4511|16.5U11573|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM DHAKA (IMO 9658458)"|S813|+2026-12-24T00:00:00Z/11
+Q84263899|P176|Q8637936|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM DHAKA (IMO 9658458)"|S813|+2026-12-24T00:00:00Z/11
+Q84263899|P617|"GWS439"|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM DHAKA (IMO 9658458)"|S813|+2026-12-24T00:00:00Z/11
+-STATEMENT|Q84263899$88C89093-AF6A-4446-849C-6019F44CA62F
+Q84263899|P729|+2014-08-13T00:00:00Z/11|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM DHAKA (IMO 9658458)"|S813|+2026-12-24T00:00:00Z/11
+Q84263899|P532|Q334|P582|somevalue|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM DHAKA (IMO 9658458)"|S813|+2026-12-24T00:00:00Z/11
+Q84263899|P532|Q42142|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM DHAKA (IMO 9658458)"|S813|+2026-12-24T00:00:00Z/11
+Q84263899|Lko|"에이치엠엠 다카"
+Q84263896|P2317|"9V2208"|P582|somevalue|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM MONGLA (IMO 9658446)"|S813|+2026-12-24T00:00:00Z/11
+Q84263896|P2317|"D7IJ"|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM MONGLA (IMO 9658446)"|S813|+2026-12-24T00:00:00Z/11
+Q84263896|P1083|2194U488021|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q84263896|P2790|8016|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM MONGLA (IMO 9658446)"|S813|+2026-12-24T00:00:00Z/11
+-STATEMENT|Q84263896$A6F4953E-0CC6-4EA0-8525-7B31C7AFD7A5
+Q84263896|P4519|25002U191118|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM MONGLA (IMO 9658446)"|S813|+2026-12-24T00:00:00Z/11
+Q84263896|P2261|30U11573|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM MONGLA (IMO 9658446)"|S813|+2026-12-24T00:00:00Z/11
+Q84263896|P4511|16.5U11573|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM MONGLA (IMO 9658446)"|S813|+2026-12-24T00:00:00Z/11
+Q84263896|P176|Q8637936|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM MONGLA (IMO 9658446)"|S813|+2026-12-24T00:00:00Z/11
+Q84263896|P617|"GWS438"|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM MONGLA (IMO 9658446)"|S813|+2026-12-24T00:00:00Z/11
+-STATEMENT|Q84263896$5D42B30E-B1C7-42E3-857B-FABD77640C00
+Q84263896|P729|+2014-06-20T00:00:00Z/11|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM MONGLA (IMO 9658446)"|S813|+2026-12-24T00:00:00Z/11
+Q84263896|P532|Q334|P582|somevalue|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM MONGLA (IMO 9658446)"|S813|+2026-12-24T00:00:00Z/11
+Q84263896|P532|Q42142|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM MONGLA (IMO 9658446)"|S813|+2026-12-24T00:00:00Z/11
+Q84263896|Lko|"에이치엠엠 몽글라"
+Q104380655|P2317|"3FXA4"|P582|somevalue|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM GDANSK (IMO 9863326)"|S813|+2026-12-24T00:00:00Z/11
+Q104380655|P2317|"D7JL"|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM GDANSK (IMO 9863326)"|S813|+2026-12-24T00:00:00Z/11
+-STATEMENT|Q104380655$87D75FA0-DA75-4FBA-8162-7935997E4D4D
+Q104380655|P1093|228283|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM GDANSK (IMO 9863326)"|S813|+2026-12-24T00:00:00Z/11
+Q104380655|P1083|23964U488021|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q104380655|P2790|117312|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM GDANSK (IMO 9863326)"|S813|+2026-12-24T00:00:00Z/11
+-STATEMENT|Q104380655$584C20CA-8740-49A9-A444-E5075770375C
+Q104380655|P4519|232606U191118|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM GDANSK (IMO 9863326)"|S813|+2026-12-24T00:00:00Z/11
+Q104380655|P2261|61U11573|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM GDANSK (IMO 9863326)"|S813|+2026-12-24T00:00:00Z/11
+Q104380655|P176|Q497860|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM GDANSK (IMO 9863326)"|S813|+2026-12-24T00:00:00Z/11
+Q104380655|P617|"4321"|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM GDANSK (IMO 9863326)"|S813|+2026-12-24T00:00:00Z/11
+-STATEMENT|Q104380655$8F822496-BEDA-4DD9-B723-7314A97E5182
+Q104380655|P729|+2020-06-12T00:00:00Z/11|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM GDANSK (IMO 9863326)"|S813|+2026-12-24T00:00:00Z/11
+Q104380655|P532|Q3306|P582|somevalue|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM GDANSK (IMO 9863326)"|S813|+2026-12-24T00:00:00Z/11
+Q104380655|P532|Q42142|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM GDANSK (IMO 9863326)"|S813|+2026-12-24T00:00:00Z/11
+Q104380655|Lko|"에이치엠엠 그단스크"
+Q104380656|P2317|"3EWN5"|P582|somevalue|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM HAMBURG (IMO 9863338)"|S813|+2026-12-24T00:00:00Z/11
+Q104380656|P2317|"D7JM"|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM HAMBURG (IMO 9863338)"|S813|+2026-12-24T00:00:00Z/11
+Q104380656|P1093|228283|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM HAMBURG (IMO 9863338)"|S813|+2026-12-24T00:00:00Z/11
+Q104380656|P1083|23964U488021|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q104380656|P2790|117312|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM HAMBURG (IMO 9863338)"|S813|+2026-12-24T00:00:00Z/11
+Q104380656|P4519|232606U191118|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM HAMBURG (IMO 9863338)"|S813|+2026-12-24T00:00:00Z/11
+Q104380656|P2261|61U11573|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM HAMBURG (IMO 9863338)"|S813|+2026-12-24T00:00:00Z/11
+Q104380656|P176|Q497860|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM HAMBURG (IMO 9863338)"|S813|+2026-12-24T00:00:00Z/11
+Q104380656|P617|"4322"|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM HAMBURG (IMO 9863338)"|S813|+2026-12-24T00:00:00Z/11
+-STATEMENT|Q104380656$C75C552E-7EB4-47C2-8A8A-74E5FC5DA247
+Q104380656|P729|+2020-07-03T00:00:00Z/11|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM HAMBURG (IMO 9863338)"|S813|+2026-12-24T00:00:00Z/11
+Q104380656|P532|Q3306|P582|somevalue|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM HAMBURG (IMO 9863338)"|S813|+2026-12-24T00:00:00Z/11
+Q104380656|P532|Q42142|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM HAMBURG (IMO 9863338)"|S813|+2026-12-24T00:00:00Z/11
+Q104380656|Lko|"에이치엠엠 함부르크"
+Q110994745|P2317|"HOLL"|P582|somevalue|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM LE HAVRE (IMO 9868314)"|S813|+2026-12-24T00:00:00Z/11
+Q110994745|P2317|"D7JQ"|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM LE HAVRE (IMO 9868314)"|S813|+2026-12-24T00:00:00Z/11
+Q110994745|P1093|228283|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM LE HAVRE (IMO 9868314)"|S813|+2026-12-24T00:00:00Z/11
+Q110994745|P1083|23964U488021|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q110994745|P2790|117312|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM LE HAVRE (IMO 9868314)"|S813|+2026-12-24T00:00:00Z/11
+Q110994745|P4519|232606U191118|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM LE HAVRE (IMO 9868314)"|S813|+2026-12-24T00:00:00Z/11
+Q110994745|P2262|16.525U11573|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM LE HAVRE (IMO 9868314)"|S813|+2026-12-24T00:00:00Z/11
+Q110994745|P2043|399.9U11573|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM LE HAVRE (IMO 9868314)"|S813|+2026-12-24T00:00:00Z/11
+Q110994745|P2261|61U11573|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM LE HAVRE (IMO 9868314)"|S813|+2026-12-24T00:00:00Z/11
+Q110994745|P4511|33.2U11573|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM LE HAVRE (IMO 9868314)"|S813|+2026-12-24T00:00:00Z/11
+Q110994745|P176|Q497860|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM LE HAVRE (IMO 9868314)"|S813|+2026-12-24T00:00:00Z/11
+Q110994745|P617|"4324"|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM LE HAVRE (IMO 9868314)"|S813|+2026-12-24T00:00:00Z/11
+-STATEMENT|Q110994745$2196FFED-EFF3-4759-9FB6-FB1FE698E754
+Q110994745|P729|+2020-08-28T00:00:00Z/11|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM LE HAVRE (IMO 9868314)"|S813|+2026-12-24T00:00:00Z/11
+Q110994745|P532|Q3306|P582|somevalue|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM LE HAVRE (IMO 9868314)"|S813|+2026-12-24T00:00:00Z/11
+Q110994745|P532|Q42142|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM LE HAVRE (IMO 9868314)"|S813|+2026-12-24T00:00:00Z/11
+Q110994745|Lko|"에이치엠엠 르아브르"
+Q85976754|P2317|"D5UO2"|P582|somevalue|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM OAKLAND (IMO 9385013)"|S813|+2026-12-24T00:00:00Z/11
+Q85976754|P2317|"D7DS"|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM OAKLAND (IMO 9385013)"|S813|+2026-12-24T00:00:00Z/11
+-STATEMENT|Q85976754$C950D97E-0A31-43B8-9F56-6CEDED7F6EAA
+Q85976754|P1093|72597|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM OAKLAND (IMO 9385013)"|S813|+2026-12-24T00:00:00Z/11
+Q85976754|P1083|6266U488021|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q85976754|P2790|26914|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM OAKLAND (IMO 9385013)"|S813|+2026-12-24T00:00:00Z/11
+Q85976754|P4519|72982U191118|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM OAKLAND (IMO 9385013)"|S813|+2026-12-24T00:00:00Z/11
+Q85976754|P2262|14.021U11573|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM OAKLAND (IMO 9385013)"|S813|+2026-12-24T00:00:00Z/11
+Q85976754|P2043|293.18U11573|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM OAKLAND (IMO 9385013)"|S813|+2026-12-24T00:00:00Z/11
+Q85976754|P2261|40U11573|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM OAKLAND (IMO 9385013)"|S813|+2026-12-24T00:00:00Z/11
+Q85976754|P176|Q11484094|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM OAKLAND (IMO 9385013)"|S813|+2026-12-24T00:00:00Z/11
+Q85976754|P617|"2247"|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM OAKLAND (IMO 9385013)"|S813|+2026-12-24T00:00:00Z/11
+-STATEMENT|Q85976754$B343CD80-DE6C-4DE2-91CB-9240587D257F
+Q85976754|P729|+2009-06-22T00:00:00Z/11|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM OAKLAND (IMO 9385013)"|S813|+2026-12-24T00:00:00Z/11
+Q85976754|P532|Q42142|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM OAKLAND (IMO 9385013)"|S813|+2026-12-24T00:00:00Z/11
+Q85976754|Lko|"에이치엠엠 오클랜드"
+Q112160843|P2317|"5LAM9"|P582|somevalue|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM RAON (IMO 9869215)"|S813|+2026-12-24T00:00:00Z/11
+Q112160843|P2317|"D7NK"|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM RAON (IMO 9869215)"|S813|+2026-12-24T00:00:00Z/11
+Q112160843|P1093|152003|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM RAON (IMO 9869215)"|S813|+2026-12-24T00:00:00Z/11
+Q112160843|P1083|16010U488021|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q112160843|P2790|70268|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM RAON (IMO 9869215)"|S813|+2026-12-24T00:00:00Z/11
+Q112160843|P4519|160927U191118|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM RAON (IMO 9869215)"|S813|+2026-12-24T00:00:00Z/11
+Q112160843|P2043|366U11573|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM RAON (IMO 9869215)"|S813|+2026-12-24T00:00:00Z/11
+Q112160843|P2261|51U11573|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM RAON (IMO 9869215)"|S813|+2026-12-24T00:00:00Z/11
+Q112160843|P4511|29.85U11573|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM RAON (IMO 9869215)"|S813|+2026-12-24T00:00:00Z/11
+Q112160843|P176|Q483231|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM RAON (IMO 9869215)"|S813|+2026-12-24T00:00:00Z/11
+Q112160843|P617|"3102"|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM RAON (IMO 9869215)"|S813|+2026-12-24T00:00:00Z/11
+Q112160843|P729|+2021-05-28T00:00:00Z/11|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM RAON (IMO 9869215)"|S813|+2026-12-24T00:00:00Z/11
+Q112160843|P532|Q3748|P582|somevalue|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM RAON (IMO 9869215)"|S813|+2026-12-24T00:00:00Z/11
+Q112160843|P532|Q42142|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM RAON (IMO 9869215)"|S813|+2026-12-24T00:00:00Z/11
+Q112160843|Lko|"에이치엠엠 라온"
+Q105764737|P2317|"V7PX2"|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HYUNDAI FORWARD (IMO 9330707)"|S813|+2026-12-24T00:00:00Z/11
+Q105764737|P1093|52581|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HYUNDAI FORWARD (IMO 9330707)"|S813|+2026-12-24T00:00:00Z/11
+Q105764737|P1083|4467U488021|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q105764737|P2790|31157|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HYUNDAI FORWARD (IMO 9330707)"|S813|+2026-12-24T00:00:00Z/11
+Q105764737|P4519|63439U191118|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HYUNDAI FORWARD (IMO 9330707)"|S813|+2026-12-24T00:00:00Z/11
+Q105764737|P2043|294.1U11573|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HYUNDAI FORWARD (IMO 9330707)"|S813|+2026-12-24T00:00:00Z/11
+Q105764737|P2261|32.2U11573|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HYUNDAI FORWARD (IMO 9330707)"|S813|+2026-12-24T00:00:00Z/11
+Q105764737|P4511|21.8U11573|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HYUNDAI FORWARD (IMO 9330707)"|S813|+2026-12-24T00:00:00Z/11
+Q105764737|P176|Q489251|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HYUNDAI FORWARD (IMO 9330707)"|S813|+2026-12-24T00:00:00Z/11
+Q105764737|P617|"S294"|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HYUNDAI FORWARD (IMO 9330707)"|S813|+2026-12-24T00:00:00Z/11
+-STATEMENT|Q105764737$3A03BD2E-51FE-41DE-A634-78983EF51295
+Q105764737|P729|+2007-04-13T00:00:00Z/11|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HYUNDAI FORWARD (IMO 9330707)"|S813|+2026-12-24T00:00:00Z/11
+Q105764737|P532|Q3306|P582|somevalue|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HYUNDAI FORWARD (IMO 9330707)"|S813|+2026-12-24T00:00:00Z/11
+Q105764737|P532|Q12919|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HYUNDAI FORWARD (IMO 9330707)"|S813|+2026-12-24T00:00:00Z/11
+Q105765374|P2317|"D7GW"|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM GOODWILL (IMO 9347607)"|S813|+2026-12-24T00:00:00Z/11
+Q105765374|P1093|53100|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM GOODWILL (IMO 9347607)"|S813|+2026-12-24T00:00:00Z/11
+Q105765374|P1083|4479U488021|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q105765374|P2790|31099|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM GOODWILL (IMO 9347607)"|S813|+2026-12-24T00:00:00Z/11
+Q105765374|P2043|294.1U11573|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM GOODWILL (IMO 9347607)"|S813|+2026-12-24T00:00:00Z/11
+Q105765374|P2261|32.2U11573|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM GOODWILL (IMO 9347607)"|S813|+2026-12-24T00:00:00Z/11
+Q105765374|P4511|21.8U11573|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM GOODWILL (IMO 9347607)"|S813|+2026-12-24T00:00:00Z/11
+Q105765374|P176|Q489251|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM GOODWILL (IMO 9347607)"|S813|+2026-12-24T00:00:00Z/11
+Q105765374|P617|"S310"|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM GOODWILL (IMO 9347607)"|S813|+2026-12-24T00:00:00Z/11
+Q105765374|P729|+2008-04-24T00:00:00Z/11|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM GOODWILL (IMO 9347607)"|S813|+2026-12-24T00:00:00Z/11
+Q105765374|P532|Q3306|P582|somevalue|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM GOODWILL (IMO 9347607)"|S813|+2026-12-24T00:00:00Z/11
+Q105765374|P532|Q42142|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HMM GOODWILL (IMO 9347607)"|S813|+2026-12-24T00:00:00Z/11
+Q105765374|Lko|"에이치엠엠 굿윌"
+Q105764738|P2317|"V7PX6"|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HYUNDAI UNITY (IMO 9330719)"|S813|+2026-12-24T00:00:00Z/11
+Q105764738|P1093|52581|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HYUNDAI UNITY (IMO 9330719)"|S813|+2026-12-24T00:00:00Z/11
+Q105764738|P1083|4571U488021|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+Q105764738|P2790|31157|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HYUNDAI UNITY (IMO 9330719)"|S813|+2026-12-24T00:00:00Z/11
+Q105764738|P2043|294.1U11573|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HYUNDAI UNITY (IMO 9330719)"|S813|+2026-12-24T00:00:00Z/11
+Q105764738|P2261|32.2U11573|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HYUNDAI UNITY (IMO 9330719)"|S813|+2026-12-24T00:00:00Z/11
+Q105764738|P4511|21.8U11573|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HYUNDAI UNITY (IMO 9330719)"|S813|+2026-12-24T00:00:00Z/11
+Q105764738|P176|Q489251|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HYUNDAI UNITY (IMO 9330719)"|S813|+2026-12-24T00:00:00Z/11
+Q105764738|P617|"S295"|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HYUNDAI UNITY (IMO 9330719)"|S813|+2026-12-24T00:00:00Z/11
+-STATEMENT|Q105764738$B8C43DBB-1094-4AB0-9F16-2AE740178EE9
+Q105764738|P729|+2007-05-14T00:00:00Z/11|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HYUNDAI UNITY (IMO 9330719)"|S813|+2026-12-24T00:00:00Z/11
+Q105764738|P532|Q3306|P582|somevalue|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HYUNDAI UNITY (IMO 9330719)"|S813|+2026-12-24T00:00:00Z/11
+Q105764738|P532|Q12919|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx"|S1476|en:"Korean Register ship details: HYUNDAI UNITY (IMO 9330719)"|S813|+2026-12-24T00:00:00Z/11
+Q105764738|Aen|"APL Unity"
