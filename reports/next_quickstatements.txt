@@ -1,0 +1,735 @@
+Q115573964|P576|+2018-10-00T00:00:00Z/10|S854|"https://shipbreakingplatform.org/platform-publishes-list-2018/"|S1476|en:"Platform publishes list of ships dismantled worldwide in 2018"|S813|+2026-12-24T00:00:00Z/11
+Q116562396|P576|+2023-02-00T00:00:00Z/10|S854|"https://shipbreakingplatform.org/platform-publishes-list-2023/"|S1476|en:"Platform publishes list of ships dismantled worldwide in 2023"|S813|+2026-12-24T00:00:00Z/11
+Q117049807|P576|+2019-05-00T00:00:00Z/10|S854|"https://shipbreakingplatform.org/platform-publishes-list-2019/"|S1476|en:"Platform publishes list of ships dismantled worldwide in 2019"|S813|+2026-12-24T00:00:00Z/11
+Q117049812|P576|+2024-01-00T00:00:00Z/10|S854|"https://shipbreakingplatform.org/platform-publishes-list-2024/"|S1476|en:"Platform publishes list of ships dismantled worldwide in 2024"|S813|+2026-12-24T00:00:00Z/11
+Q117049814|P576|+2023-06-00T00:00:00Z/10|S854|"https://shipbreakingplatform.org/platform-publishes-list-2023/"|S1476|en:"Platform publishes list of ships dismantled worldwide in 2023"|S813|+2026-12-24T00:00:00Z/11
+Q52326478|P576|+2024-07-00T00:00:00Z/10|S854|"https://shipbreakingplatform.org/platform-publishes-list-2024/"|S1476|en:"Platform publishes list of ships dismantled worldwide in 2024"|S813|+2026-12-24T00:00:00Z/11
+Q52326497|P576|+2024-11-00T00:00:00Z/10|S854|"https://shipbreakingplatform.org/platform-publishes-list-2024/"|S1476|en:"Platform publishes list of ships dismantled worldwide in 2024"|S813|+2026-12-24T00:00:00Z/11
+Q52345448|P576|+2018-06-00T00:00:00Z/10|S854|"https://shipbreakingplatform.org/platform-publishes-list-2018/"|S1476|en:"Platform publishes list of ships dismantled worldwide in 2018"|S813|+2026-12-24T00:00:00Z/11
+Q83607948|P576|+2024-04-00T00:00:00Z/10|S854|"https://shipbreakingplatform.org/platform-publishes-list-2024/"|S1476|en:"Platform publishes list of ships dismantled worldwide in 2024"|S813|+2026-12-24T00:00:00Z/11
+Q52344037|P576|+2024-10-00T00:00:00Z/10|S854|"https://shipbreakingplatform.org/platform-publishes-list-2024/"|S1476|en:"Platform publishes list of ships dismantled worldwide in 2024"|S813|+2026-12-24T00:00:00Z/11
+Q83637391|P576|+2024-11-00T00:00:00Z/10|S854|"https://shipbreakingplatform.org/platform-publishes-list-2024/"|S1476|en:"Platform publishes list of ships dismantled worldwide in 2024"|S813|+2026-12-24T00:00:00Z/11
+Q83640524|P576|+2024-08-00T00:00:00Z/10|S854|"https://shipbreakingplatform.org/platform-publishes-list-2024/"|S1476|en:"Platform publishes list of ships dismantled worldwide in 2024"|S813|+2026-12-24T00:00:00Z/11
+Q83640892|P576|+2019-12-00T00:00:00Z/10|S854|"https://shipbreakingplatform.org/platform-publishes-list-2019/"|S1476|en:"Platform publishes list of ships dismantled worldwide in 2019"|S813|+2026-12-24T00:00:00Z/11
+Q83492899|P576|+2023-08-00T00:00:00Z/10|S854|"https://shipbreakingplatform.org/platform-publishes-list-2023/"|S1476|en:"Platform publishes list of ships dismantled worldwide in 2023"|S813|+2026-12-24T00:00:00Z/11
+Q52333828|P576|+2023-05-00T00:00:00Z/10|S854|"https://shipbreakingplatform.org/platform-publishes-list-2023/"|S1476|en:"Platform publishes list of ships dismantled worldwide in 2023"|S813|+2026-12-24T00:00:00Z/11
+Q84265254|P576|+2023-03-00T00:00:00Z/10|S854|"https://shipbreakingplatform.org/platform-publishes-list-2023/"|S1476|en:"Platform publishes list of ships dismantled worldwide in 2023"|S813|+2026-12-24T00:00:00Z/11
+Q84265330|P576|+2024-09-00T00:00:00Z/10|S854|"https://shipbreakingplatform.org/platform-publishes-list-2024/"|S1476|en:"Platform publishes list of ships dismantled worldwide in 2024"|S813|+2026-12-24T00:00:00Z/11
+Q52345690|P576|+2024-01-00T00:00:00Z/10|S854|"https://shipbreakingplatform.org/platform-publishes-list-2024/"|S1476|en:"Platform publishes list of ships dismantled worldwide in 2024"|S813|+2026-12-24T00:00:00Z/11
+Q83490233|P576|+2024-06-00T00:00:00Z/10|S854|"https://shipbreakingplatform.org/platform-publishes-list-2024/"|S1476|en:"Platform publishes list of ships dismantled worldwide in 2024"|S813|+2026-12-24T00:00:00Z/11
+Q83638479|P576|+2023-08-00T00:00:00Z/10|S854|"https://shipbreakingplatform.org/platform-publishes-list-2023/"|S1476|en:"Platform publishes list of ships dismantled worldwide in 2023"|S813|+2026-12-24T00:00:00Z/11
+Q83487928|P576|+2023-04-00T00:00:00Z/10|S854|"https://shipbreakingplatform.org/platform-publishes-list-2023/"|S1476|en:"Platform publishes list of ships dismantled worldwide in 2023"|S813|+2026-12-24T00:00:00Z/11
+Q84260279|P576|+2023-04-00T00:00:00Z/10|S854|"https://shipbreakingplatform.org/platform-publishes-list-2023/"|S1476|en:"Platform publishes list of ships dismantled worldwide in 2023"|S813|+2026-12-24T00:00:00Z/11
+Q95688917|P576|+2023-07-00T00:00:00Z/10|S854|"https://shipbreakingplatform.org/platform-publishes-list-2023/"|S1476|en:"Platform publishes list of ships dismantled worldwide in 2023"|S813|+2026-12-24T00:00:00Z/11
+Q52333814|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q52333814|P1448|mul:"Msc Sariska"|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q52333814|P1448|en:"MSC Sariska V"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q52333814|Lde|"MSC Sariska V"
+Q52333814|Len|"MSC Sariska V"
+Q52333814|Lga|"MSC Sariska V"
+Q52333814|Lnb|"MSC Sariska V"
+Q52333814|Aen|"MSC Sariska"
+Q83651721|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83651721|P8047|Q804|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83652736|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83652736|P1448|en:"MSC Shannon III"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83652736|Lde|"MSC Shannon III"
+Q83652736|Len|"MSC Shannon III"
+Q83652736|Lga|"MSC Shannon III"
+Q83652736|Lnb|"MSC Shannon III"
+Q83652736|Aen|"MSC Shannon"
+Q83626630|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83626630|P1448|mul:"MSC Atlantic"|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83626630|P1448|en:"MSC Atlantic III"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83626630|Lde|"MSC Atlantic III"
+Q83626630|Len|"MSC Atlantic III"
+Q83626630|Lga|"MSC Atlantic III"
+Q83626630|Aen|"MSC Atlantic"
+Q86085398|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q86085398|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q31198397|P1448|en:"MSC Nederland III"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q31198397|Lde|"MSC Nederland III"
+Q31198397|Len|"MSC Nederland III"
+Q31198397|Lga|"MSC Nederland III"
+Q31198397|Lhr|"MSC Nederland III"
+Q31198397|Aen|"MSC Nederland"
+Q83487979|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83487979|P1448|en:"MSC Jordan III"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83487979|Lde|"MSC Jordan III"
+Q83487979|Len|"MSC Jordan III"
+Q83487979|Lga|"MSC Jordan III"
+Q83487979|Lnb|"MSC Jordan III"
+Q83487979|Aen|"MSC Jordan"
+Q52338448|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83632284|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83637658|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83637658|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q117049816|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q110376129|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q110376129|P1448|en:"MSC Eleonora III"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q110376129|Len|"MSC Eleonora III"
+Q110376129|Lga|"MSC Eleonora III"
+Q110376129|Aen|"MSC Eleonora"
+Q101827077|P1448|en:"MSC Polaris"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q101827077|Len|"MSC Polaris"
+Q101827077|Lga|"MSC Polaris"
+Q101827077|Lnb|"MSC Polaris"
+Q101827077|Lpap|"MSC Polaris"
+Q101827077|Aen|"MSC Messina"
+Q83631536|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83631536|P1448|mul:"San Fernando"|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83631536|P1448|en:"MSC Nita"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83631536|Lde|"MSC Nita"
+Q83631536|Len|"MSC Nita"
+Q83631536|Aen|"San Fernando"
+Q117049818|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83631976|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83631976|P1448|mul:"MSC Samantha"|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83631976|P1448|en:"MSC Samantha VI"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83631976|Lde|"MSC Samantha VI"
+Q83631976|Len|"MSC Samantha VI"
+Q83631976|Lga|"MSC Samantha VI"
+Q83631976|Aen|"MSC Samantha"
+Q52342937|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q52342937|P1448|en:"Msc Katyayni"|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q52342937|P1448|mul:"MSC Katyayni"|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q52342937|P1448|en:"MSC Katyayni VI"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q52342937|Lde|"MSC Katyayni VI"
+Q52342937|Len|"MSC Katyayni VI"
+Q52342937|Lga|"MSC Katyayni VI"
+Q52342937|Lnb|"MSC Katyayni VI"
+Q52342937|Aen|"MSC Katyayni"
+Q83603789|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83603789|P8047|Q804|P582|somevalue|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC DYMPHNA VI (IMO 9110391)"|S813|+2026-12-24T00:00:00Z/11
+Q83603789|P8047|Q1014|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC DYMPHNA VI (IMO 9110391)"|S813|+2026-12-24T00:00:00Z/11
+Q83603789|P1448|mul:"MSC Dymphna"|P582|somevalue|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC DYMPHNA VI (IMO 9110391)"|S813|+2026-12-24T00:00:00Z/11
+Q83603789|P1448|en:"MSC Dymphna VI"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC DYMPHNA VI (IMO 9110391)"|S813|+2026-12-24T00:00:00Z/11
+Q83603789|Lde|"MSC Dymphna VI"
+Q83603789|Len|"MSC Dymphna VI"
+Q83603789|Lga|"MSC Dymphna VI"
+Q83603789|Aen|"MSC Dymphna"
+Q84265505|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84265474|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84265474|P1448|en:"MSC Sena"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84265474|Len|"MSC Sena"
+Q84265474|Lmul|"MSC Sena"
+Q84265695|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84265695|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q7276528|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83570288|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83570288|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83570288|P8047|Q148|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83570288|P8047|Q1014|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83570288|P1448|en:"MSC Yuvika V"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83570288|Len|"MSC Yuvika V"
+Q83570288|Lga|"MSC Yuvika V"
+Q83570288|Lnb|"MSC Yuvika V"
+Q83570288|Lpap|"MSC Yuvika V"
+Q83570288|Aen|"MSC Uganda"
+Q84265694|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84265694|P1448|en:"MSC Sao Paulo V"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84265694|Len|"MSC Sao Paulo V"
+Q84265694|Lmul|"MSC Sao Paulo V"
+Q83601879|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83601879|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83601879|P1448|en:"MSC Gianna III"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83601879|Len|"MSC Gianna III"
+Q83601879|Lga|"MSC Gianna III"
+Q83601879|Lpap|"MSC Gianna III"
+Q83601879|Aen|"CMA CGM Turkey"
+Q83640885|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83640885|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83640885|P8047|Q1014|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84265725|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84265725|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83607957|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83607957|P8047|Q804|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83487973|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q117049821|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q117049821|P1448|en:"MSC Lea II"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q117049821|Lde|"MSC Lea II"
+Q117049821|Len|"MSC Lea II"
+Q117049821|Lnb|"MSC Lea II"
+Q117049821|Aen|"MSC Lea"
+Q83638347|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83638347|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83638347|P8047|Q1014|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83638347|P1448|en:"MSC Alix 3"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83638347|Len|"MSC Alix 3"
+Q83638347|Aen|"Thasos"
+Q83488727|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83488727|P1448|mul:"MSC Edith"|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83488727|P1448|en:"MSC Edith II"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83488727|Lde|"MSC Edith II"
+Q83488727|Len|"MSC Edith II"
+Q83488727|Lga|"MSC Edith II"
+Q83488727|Aen|"MSC Edith"
+Q83487983|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83487983|P8047|Q26253|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83487983|P8047|Q1014|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83487983|P1448|en:"MSC Marylena II"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83487983|Len|"MSC Marylena II"
+Q83487983|Lga|"MSC Marylena II"
+Q83487983|Lnb|"MSC Marylena II"
+Q83487983|Aen|"MSC Marylena"
+Q84265766|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84265766|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84265766|P1448|en:"MSC Caitlin II"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84265766|Len|"MSC Caitlin II"
+Q84265766|Lga|"MSC Caitlin II"
+Q84265766|Lnb|"MSC Caitlin II"
+Q84265766|Lpap|"MSC Caitlin II"
+Q84265766|Aen|"MSC Caitlin"
+Q83487971|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83487971|P1448|en:"MSC Adriana II"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83487971|Len|"MSC Adriana II"
+Q83487971|Lga|"MSC Adriana II"
+Q83487971|Lnb|"MSC Adriana II"
+Q83487971|Aen|"MSC Adriana"
+Q83490531|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83490531|P1448|en:"MSC Mia Summer II"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83490531|Len|"MSC Mia Summer II"
+Q83490531|Lga|"MSC Mia Summer II"
+Q83490531|Lnb|"MSC Mia Summer II"
+Q83490531|Aen|"MSC Mia Summer"
+Q52346030|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q52346030|P8047|Q804|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q52346030|P8047|Q1014|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84266051|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84266051|P1448|en:"MSC Sheila F"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84266051|Len|"MSC Sheila F"
+Q84266051|Lga|"MSC Sheila F"
+Q84266051|Lnb|"MSC Sheila F"
+Q84266051|Lpap|"MSC Sheila F"
+Q84266051|Aen|"MSC Sheila"
+Q83589833|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83589833|P8047|Q804|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC INGRID (IMO 9181651)"|S813|+2026-12-24T00:00:00Z/11
+Q52346744|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q52346744|P1448|mul:"MSC Matilde"|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q52346744|P1448|en:"MSC Matilde"|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q52346744|P1448|en:"MSC Matilde V"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q52346744|Lde|"MSC Matilde V"
+Q52346744|Len|"MSC Matilde V"
+Q52346744|Lga|"MSC Matilde V"
+Q52346744|Lnb|"MSC Matilde V"
+Q52346744|Aen|"MSC Matilde"
+Q84265803|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84265803|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q117021848|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84265742|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84265742|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83570274|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83570274|P8047|Q804|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83637122|P1448|en:"MSC Capucine R"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC CAPUCINE R (IMO 9210086)"|S813|+2026-12-24T00:00:00Z/11
+Q83637122|Lde|"MSC Capucine R"
+Q83637122|Len|"MSC Capucine R"
+Q83637122|Lfr|"MSC Capucine R"
+Q83637122|Llv|"MSC Capucine R"
+Q83637122|Lnl|"MSC Capucine R"
+Q83637122|Lpt|"MSC Capucine R"
+Q83637122|Aen|"Celina Star"
+Q105215008|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q105215008|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q117049824|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q117049825|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83628485|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84265953|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84265953|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q52350639|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264333|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264333|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83493104|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83493104|P8047|Q1014|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83493509|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83487959|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83492902|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q52350647|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q52350848|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q52350972|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q117049827|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q117049827|P1448|en:"MSC Nikoleta II"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q117049827|Lde|"MSC Nikoleta II"
+Q117049827|Len|"MSC Nikoleta II"
+Q117049827|Lnb|"MSC Nikoleta II"
+Q117049827|Aen|"MSC Nikoleta"
+Q117049828|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q117049828|P1448|en:"MSC Elbe III"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q117049828|Lde|"MSC Elbe III"
+Q117049828|Len|"MSC Elbe III"
+Q117049828|Lnb|"MSC Elbe III"
+Q117049828|Aen|"MSC Elbe"
+Q83637375|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83637375|P8047|Q804|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q117023678|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q117023678|P8047|Q3748|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q117023678|P8047|Q1014|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83638158|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83627578|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83627578|P8047|Q1014|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83652464|P1448|en:"MSC Sandy III"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83652464|Lde|"MSC Sandy III"
+Q83652464|Len|"MSC Sandy III"
+Q83652464|Llv|"MSC Sandy III"
+Q83652464|Lnl|"MSC Sandy III"
+Q83652464|Lpap|"MSC Sandy III"
+Q83652464|Aen|"Milan Trader"
+Q83489977|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264356|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264356|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83632292|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q52352655|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q52352655|P8047|Q183|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q52352655|P8047|Q1014|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q52352655|P1448|en:"Los Angeles Express"|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q52352655|P1448|mul:"Northern Magnum"|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q52352655|P1448|en:"MSC Magnum VII"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q117049832|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q117049834|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q117049834|P1448|en:"MSC Aquarius VII"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q117049834|Lde|"MSC Aquarius VII"
+Q117049834|Len|"MSC Aquarius VII"
+Q117049834|Lnb|"MSC Aquarius VII"
+Q117049834|Aen|"MSC Aquarius"
+Q83581422|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83581422|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83581422|P1448|en:"MSC Banu III"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83581422|Len|"MSC Banu III"
+Q83581422|Lga|"MSC Banu III"
+Q83581422|Lnb|"MSC Banu III"
+Q83581422|Lpap|"MSC Banu III"
+Q83581422|Aen|"MSC Banu"
+Q84264372|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264372|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q52353952|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q52353952|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264376|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264376|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264379|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264379|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83589373|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83589373|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84260727|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84260727|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264404|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264404|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264404|P8047|Q183|P582|somevalue|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC BUSAN VIII (IMO 9289087)"|S813|+2026-12-24T00:00:00Z/11
+Q84264404|P8047|Q45|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC BUSAN VIII (IMO 9289087)"|S813|+2026-12-24T00:00:00Z/11
+Q84264404|P1448|en:"MSC Busan VIII"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC BUSAN VIII (IMO 9289087)"|S813|+2026-12-24T00:00:00Z/11
+Q84264404|Len|"MSC Busan VIII"
+Q84264404|Lga|"MSC Busan VIII"
+Q84264404|Lnb|"MSC Busan VIII"
+Q84264404|Lpap|"MSC Busan VIII"
+Q84264404|Aen|"MSC Busan"
+Q83631306|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83631306|P8047|Q183|P582|somevalue|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC BEIJING VIII (IMO 9289099)"|S813|+2026-12-24T00:00:00Z/11
+Q83631306|P8047|Q45|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC BEIJING VIII (IMO 9289099)"|S813|+2026-12-24T00:00:00Z/11
+Q83631306|P1448|mul:"MSC Beijing"|P582|somevalue|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC BEIJING VIII (IMO 9289099)"|S813|+2026-12-24T00:00:00Z/11
+Q83631306|P1448|en:"MSC Beijing VIII"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC BEIJING VIII (IMO 9289099)"|S813|+2026-12-24T00:00:00Z/11
+Q83631306|Lde|"MSC Beijing VIII"
+Q83631306|Len|"MSC Beijing VIII"
+Q83631306|Lga|"MSC Beijing VIII"
+Q83631306|Aen|"MSC Beijing"
+Q83574500|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83574500|P8047|Q804|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264399|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264399|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q111802665|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q3022259|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83607891|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q2453017|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q2453017|P8047|Q1014|P582|somevalue|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC MUNDRA VIII (IMO 9294989)"|S813|+2026-12-24T00:00:00Z/11
+Q2453017|P8047|Q183|P582|somevalue|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC MUNDRA VIII (IMO 9294989)"|S813|+2026-12-24T00:00:00Z/11
+Q2453017|P8047|Q229|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC MUNDRA VIII (IMO 9294989)"|S813|+2026-12-24T00:00:00Z/11
+Q2453017|P1448|en:"MSC Mundra VIII"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC MUNDRA VIII (IMO 9294989)"|S813|+2026-12-24T00:00:00Z/11
+Q2453017|Len|"MSC Mundra VIII"
+Q2453017|Lmul|"MSC Mundra VIII"
+Q2453017|Aen|"MSC Mundra VII"
+Q11674191|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q11674191|P8047|Q1014|P582|somevalue|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC MUMBAI VIII (IMO 9294991)"|S813|+2026-12-24T00:00:00Z/11
+Q11674191|P8047|Q183|P582|somevalue|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC MUMBAI VIII (IMO 9294991)"|S813|+2026-12-24T00:00:00Z/11
+Q11674191|P8047|Q229|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC MUMBAI VIII (IMO 9294991)"|S813|+2026-12-24T00:00:00Z/11
+Q83641914|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83607703|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83607703|P1448|mul:"MSC Anya"|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83607703|P1448|en:"MSC Anya V"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83607703|Lde|"MSC Anya V"
+Q83607703|Len|"MSC Anya V"
+Q83607703|Lga|"MSC Anya V"
+Q83607703|Aen|"MSC Anya"
+Q84264448|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264448|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264448|P1448|en:"MSC Bhavya V"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264448|Len|"MSC Bhavya V"
+Q84264448|Lga|"MSC Bhavya V"
+Q84264448|Lnb|"MSC Bhavya V"
+Q84264448|Lpap|"MSC Bhavya V"
+Q84264448|Aen|"MSC Bhavya"
+Q52355003|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q52355003|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q52355003|P8047|Q334|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q52355003|P8047|Q1014|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264451|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264451|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264451|P8047|Q183|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264451|P8047|Q45|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83632139|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q52375062|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q52375062|P8047|Q26253|P582|somevalue|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC LUANDA VIII (IMO 9301471)"|S813|+2026-12-24T00:00:00Z/11
+Q52375062|P8047|Q1014|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC LUANDA VIII (IMO 9301471)"|S813|+2026-12-24T00:00:00Z/11
+Q52375062|P1448|mul:"MSC Valencia"|P582|somevalue|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC LUANDA VIII (IMO 9301471)"|S813|+2026-12-24T00:00:00Z/11
+Q52375062|P1448|en:"MSC Luanda VIII"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC LUANDA VIII (IMO 9301471)"|S813|+2026-12-24T00:00:00Z/11
+Q52375062|Lde|"MSC Luanda VIII"
+Q52375062|Len|"MSC Luanda VIII"
+Q52375062|Lga|"MSC Luanda VIII"
+Q52375062|Lnb|"MSC Luanda VIII"
+Q52375062|Aen|"MSC Valencia"
+Q83632334|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83632334|P8047|Q45|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC PARIS (IMO 9301483)"|S813|+2026-12-24T00:00:00Z/11
+Q84264443|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264443|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264443|P8047|Q26253|P582|somevalue|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC DORADO VIII (IMO 9301495)"|S813|+2026-12-24T00:00:00Z/11
+Q84264443|P8047|Q1014|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC DORADO VIII (IMO 9301495)"|S813|+2026-12-24T00:00:00Z/11
+Q84264443|P1448|en:"MSC Dorado VIII"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC DORADO VIII (IMO 9301495)"|S813|+2026-12-24T00:00:00Z/11
+Q84264443|Len|"MSC Dorado VIII"
+Q84264443|Lga|"MSC Dorado VIII"
+Q84264443|Lnb|"MSC Dorado VIII"
+Q84264443|Lpap|"MSC Dorado VIII"
+Q84264443|Aen|"MSC Bilbao"
+Q83607990|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264457|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264457|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83638507|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83638507|P8047|Q804|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264460|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264460|P8047|Q1014|P582|somevalue|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC LISBON IX (IMO 9304459)"|S813|+2026-12-24T00:00:00Z/11
+Q84264460|P8047|Q229|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC LISBON IX (IMO 9304459)"|S813|+2026-12-24T00:00:00Z/11
+Q84264460|P1448|en:"MSC Lisbon IX"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC LISBON IX (IMO 9304459)"|S813|+2026-12-24T00:00:00Z/11
+Q84264460|Len|"MSC Lisbon IX"
+Q84264460|Lga|"MSC Lisbon IX"
+Q84264460|Lnb|"MSC Lisbon IX"
+Q84264460|Lpap|"MSC Lisbon IX"
+Q84264460|Aen|"MSC Lisbon"
+Q84264468|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q6717733|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83631937|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83631937|P8047|Q804|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q105321645|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q105321645|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83590896|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83590896|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83590896|P8047|Q709|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83590896|P8047|Q45|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83590896|P1448|en:"MSC Talia F"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83590896|Len|"MSC Talia F"
+Q83590896|Lpap|"MSC Talia F"
+Q83590896|Aen|"Maersk Fukuoka"
+Q83642752|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83642752|P1448|mul:"Harmony N"|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83642752|P1448|en:"MSC Harmony III"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83607940|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83607940|P8047|Q229|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC RANIA VIII (IMO 9309447)"|S813|+2026-12-24T00:00:00Z/11
+Q83607940|P1448|mul:"MSC Rania"|P582|somevalue|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC RANIA VIII (IMO 9309447)"|S813|+2026-12-24T00:00:00Z/11
+Q83607940|P1448|en:"MSC Rania VIII"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC RANIA VIII (IMO 9309447)"|S813|+2026-12-24T00:00:00Z/11
+Q83607940|Lde|"MSC Rania VIII"
+Q83607940|Len|"MSC Rania VIII"
+Q83607940|Lga|"MSC Rania VIII"
+Q83607940|Aen|"MSC Rania"
+Q52375206|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264506|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264506|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q52375434|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q634581|P8047|Q1014|P582|somevalue|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC ARCHIMIDIS VIII (IMO 9315379)"|S813|+2026-12-24T00:00:00Z/11
+Q634581|P8047|Q229|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC ARCHIMIDIS VIII (IMO 9315379)"|S813|+2026-12-24T00:00:00Z/11
+Q634581|P1448|en:"MSC Archimidis VIII"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC ARCHIMIDIS VIII (IMO 9315379)"|S813|+2026-12-24T00:00:00Z/11
+Q634581|Lde|"MSC Archimidis VIII"
+Q634581|Len|"MSC Archimidis VIII"
+Q634581|Lfr|"MSC Archimidis VIII"
+Q83651819|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83651819|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84260995|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83631901|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83631901|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83631901|P1448|en:"MSC Texas"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83631901|Len|"MSC Texas"
+Q83631901|Lga|"MSC Texas"
+Q83631901|Aen|"MSC Bengal"
+Q105764396|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83652125|P1448|en:"MSC Lausanne VI"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83652125|Len|"MSC Lausanne VI"
+Q83652125|Lmul|"MSC Lausanne VI"
+Q52375644|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q6717728|P137|Q869570|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q6717728|P137|Q3792355|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q6717728|P8047|Q183|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q6717728|P8047|Q38|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q6717730|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q6717744|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q6717747|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264537|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264537|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83631943|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83631943|P8047|Q804|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC CANDICE (IMO 9339284)"|S813|+2026-12-24T00:00:00Z/11
+Q83570236|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q105765377|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83579585|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83579585|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q6717718|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q6717740|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83631046|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83646898|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q52377857|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83631903|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83631903|P8047|Q804|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83577793|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83577793|P8047|Q804|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83590038|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83590038|P8047|Q804|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC ORIANE (IMO 9372482)"|S813|+2026-12-24T00:00:00Z/11
+Q83631942|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83631942|P8047|Q804|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC SORAYA (IMO 9372494)"|S813|+2026-12-24T00:00:00Z/11
+Q83632051|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83632051|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83632051|P1448|en:"MSC Antonia"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83632051|Len|"MSC Antonia"
+Q83632051|Aen|"APL Washington"
+Q83642762|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83642762|P8047|Q804|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83589972|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q6717723|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q2658744|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84261913|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84261913|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q52378220|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84261915|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84261915|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q52378254|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84262206|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84262206|P1448|en:"MSC Francesca"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84262206|Len|"MSC Francesca"
+Q84262206|Lmul|"MSC Francesca"
+Q52378257|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q6717727|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q6717714|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84262045|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84262045|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84262047|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84262047|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84262404|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84262404|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q141898608|P1448|en:"MSC Genova"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q141898608|Len|"MSC Genova"
+Q141898608|Lmul|"MSC Genova"
+Q84262409|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84262409|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84262642|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84262642|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84262644|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84262644|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q123272171|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83589856|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83589856|P8047|Q1014|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q105768381|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q105768381|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q105768381|P8047|Q709|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q105768381|P8047|Q45|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83652167|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83652167|P8047|Q1014|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83632192|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83632192|P1448|mul:"MSC Benedetta"|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83632192|P1448|en:"MSC Benedetta XIII"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83641545|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83641545|P8047|Q1014|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83632240|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84262201|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84262201|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q52379402|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83641551|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83641551|P8047|Q8646|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83641551|P8047|Q45|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83641551|P1448|mul:"MSC Renee"|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83641551|P1448|en:"MSC Renee XIII"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83641551|Lde|"MSC Renee XIII"
+Q83641551|Len|"MSC Renee XIII"
+Q83641551|Lga|"MSC Renee XIII"
+Q83641551|Aen|"MSC Renee"
+Q84262400|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84262400|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q52379464|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q52379472|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83641544|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83638077|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83638079|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83638079|P8047|Q804|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC KATIE (IMO 9467457)"|S813|+2026-12-24T00:00:00Z/11
+Q84262648|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84262648|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q52379658|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83489229|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84262669|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84262669|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83489857|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83489857|P8047|Q804|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q52379791|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83631616|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83631616|P8047|Q1014|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83631616|P1448|mul:"MSC Algeciras"|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83631616|P1448|en:"MSC Nairobi X"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83631616|Lde|"MSC Nairobi X"
+Q83631616|Len|"MSC Nairobi X"
+Q83631616|Lga|"MSC Nairobi X"
+Q83631616|Lhi|"MSC Nairobi X"
+Q83631616|Aen|"MSC Algeciras"
+Q52380362|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83645671|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q117049251|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q117049252|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83632294|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83632294|P8047|Q45|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83639180|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83639180|P8047|Q804|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q52380596|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q52380601|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q117049840|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264028|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264028|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264028|P8047|Q804|P582|somevalue|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC LETIZIA (IMO 9702065)"|S813|+2026-12-24T00:00:00Z/11
+Q84264028|P8047|Q45|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC LETIZIA (IMO 9702065)"|S813|+2026-12-24T00:00:00Z/11
+Q83652578|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83652578|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83652578|P8047|Q804|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83652578|P8047|Q45|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264033|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264033|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264033|P8047|Q804|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264033|P8047|Q45|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83641553|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83641553|P8047|Q804|P582|somevalue|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC SOFIA CELESTE (IMO 9702091)"|S813|+2026-12-24T00:00:00Z/11
+Q83641553|P8047|Q45|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC SOFIA CELESTE (IMO 9702091)"|S813|+2026-12-24T00:00:00Z/11
+Q83641775|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83641775|P8047|Q804|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83641775|P8047|Q45|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264037|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264037|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264037|P8047|Q804|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264037|P8047|Q45|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264041|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264041|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264017|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264017|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264017|P8047|Q804|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264017|P8047|Q45|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84263999|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84263999|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84263999|P8047|Q804|P582|somevalue|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC ELODIE (IMO 9704972)"|S813|+2026-12-24T00:00:00Z/11
+Q84263999|P8047|Q45|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC ELODIE (IMO 9704972)"|S813|+2026-12-24T00:00:00Z/11
+Q84264002|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264002|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264002|P8047|Q804|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264002|P8047|Q45|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264004|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264004|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264004|P8047|Q804|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264004|P8047|Q45|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264009|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264009|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264009|P8047|Q804|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264009|P8047|Q45|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q25172073|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264011|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264011|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264011|P8047|Q804|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264011|P8047|Q45|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264012|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264012|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83641674|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83641674|P8047|Q804|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83641674|P8047|Q45|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83641524|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83641524|P8047|Q45|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC DOMITILLE (IMO 9720201)"|S813|+2026-12-24T00:00:00Z/11
+Q84264019|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264019|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264019|P8047|Q804|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264019|P8047|Q45|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264022|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264022|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264026|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264026|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83638468|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264102|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264102|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83652137|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83652137|P8047|Q45|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83650401|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264043|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q57462310|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q57462310|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83490546|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83492892|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q57459467|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q57459467|P8047|Q155|P582|somevalue|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC DIANA (IMO 9755933)"|S813|+2026-12-24T00:00:00Z/11
+Q57459467|P8047|Q1014|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC DIANA (IMO 9755933)"|S813|+2026-12-24T00:00:00Z/11
+Q57459627|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83490739|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83490760|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q57461095|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264055|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264055|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83653106|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83652169|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83652169|P8047|Q1014|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83641548|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83645877|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264314|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264314|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84264313|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q104379697|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q104379697|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q104379697|P8047|Q804|P582|somevalue|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC MINA (IMO 9839260)"|S813|+2026-12-24T00:00:00Z/11
+Q104379697|P8047|Q1014|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC MINA (IMO 9839260)"|S813|+2026-12-24T00:00:00Z/11
+Q104379699|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q104379699|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q101933815|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q101933815|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q101933815|P8047|Q1014|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC NELA (IMO 9839296)"|S813|+2026-12-24T00:00:00Z/11
+Q88358422|P1448|en:"MSC Samar"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q88358422|Lde|"MSC Samar"
+Q88358422|Len|"MSC Samar"
+Q88358422|Lga|"MSC Samar"
+Q104379709|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q104379709|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q104379712|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q104379712|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q104379713|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q104379713|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q104379812|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q104379812|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q104379813|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q104379813|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q104379814|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q104379814|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q104379815|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q104379815|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q104380419|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q104380419|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q137582179|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q137582179|P8047|Q1014|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q117230166|P1448|en:"MSC Irina"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q117230166|Len|"MSC Irina"
+Q117230166|Lmul|"MSC Irina"
+Q133307087|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q124402978|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q124402978|P8047|Q1014|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q130851334|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q133278217|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q139591147|P1448|en:"MSC Ieranto"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q139591147|Len|"MSC Ieranto"
+Q139591147|Lmul|"MSC Ieranto"
+Q138900163|P8047|Q1014|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC CRAPOLLA (IMO 9963621)"|S813|+2026-12-24T00:00:00Z/11
+Q137709304|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q137709304|P8047|Q1014|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q141946527|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q141912885|P137|Q869570|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q138720620|P1448|en:"MSC Cotonou VIII"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MSC COTONOU VIII (IMO 9983671)"|S813|+2026-12-24T00:00:00Z/11
+Q138720620|Len|"MSC Cotonou VIII"
+Q138720620|Lmul|"MSC Cotonou VIII"
+Q140627383|P1448|en:"MSC Annamaria"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v119-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q140627383|Len|"MSC Annamaria"
+Q140627383|Lmul|"MSC Annamaria"
