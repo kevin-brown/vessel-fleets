@@ -15,6 +15,102 @@ Updated 24 December 2026. Batches [91056](https://qs-dev.toolforge.org/batch/910
 
 In that pull there are no duplicate or invalid IMO numbers, and every ship batch 91080 gave MSC as operator is there. 22 have names without "MSC". Three have no flag: Etoile (9301469), MSC Athens (9618305) and MSC Athos (9618317); their Equasis histories would settle it.
 
+## Class register pulls
+
+50 ships need confirming. They are grouped by the organisation that issued their most recent certificate in [US Coast Guard records](https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx). That is usually the class society, but not always, and a ship may have changed class since the year shown. If a register has no record, try DNV or Lloyd's Register next. Ships certified by Germanischer Lloyd are listed under DNV, which it merged into.
+
+For each ship, send whatever the register shows: current and former names, flag and port of registry, owner and manager, class status, and any dates. Search by IMO number. Within each register, ships are in priority order. IACS's combined list is not used: its site rules exclude Claude's crawlers.
+
+### DNV (31)
+
+| IMO | Ship | To settle | Certificate year |
+|---|---|---|---|
+| 9461386 | MSC GENOVA | Still under an MSC name? | 2025 |
+| 9461403 | MSC LA SPEZIA | Still under an MSC name? | 2024 |
+| 9461427 | MSC LIVORNO | Still under an MSC name? | 2021 |
+| 9484455 | MSC RAPALLO | Still under an MSC name? | 2019 |
+| 9484431 | MSC RAVENNA | Still under an MSC name? | 2026 |
+| 9460356 | MSC SAVONA | Still under an MSC name? | 2021 |
+| 9475258 | MSC TARANTO | Still under an MSC name? | 2022 |
+| 9484479 | MSC TRIESTE | Still under an MSC name? | 2024 |
+| 9480227 | MSC VIGO | Still under an MSC name? | 2025 |
+| 9225653 | MSC Alessia | Still MSC under another name? | 2024 |
+| 9345972 | MSC Atlanta | Still MSC under another name? | 2014 |
+| 9290567 | MSC Bruxelles | Still MSC under another name? | 2024 |
+| 9349801 | MSC Cordoba | Still MSC under another name? | 2028 |
+| 9447847 | MSC Fabiola | Still MSC under another name? | 2025 |
+| 9447885 | MSC Faustina | Still MSC under another name? | 2019 |
+| 9225641 | MSC Ilona | Still MSC under another name? | 2022 |
+| 9295361 | MSC Tokyo | Still MSC under another name? | 2025 |
+| 9003483 | MSC Amy | Fate: scrapped or lost? | 1996 |
+| 9030723 | MSC Antwerp | Fate: scrapped or lost? | 2005 |
+| 9007506 | MSC Brooke | Fate: scrapped or lost? | 1997 |
+| 9122411 | MSC China | Fate: scrapped or lost? | 2007 |
+| 9005546 | MSC Dalton | Fate: scrapped or lost? | 2009 |
+| 9123221 | MSC Elsa 3 | Fate: scrapped or lost? | 2009 |
+| 9128207 | MSC Fuji | Fate: scrapped or lost? | 2002 |
+| 9008548 | MSC Palermo | Fate: scrapped or lost? | 2002 |
+| 9057135 | MSC Prospect | Fate: scrapped or lost? | 2009 |
+| 9289116 | MSC Rita | Fate: scrapped or lost? | 2021 |
+| 9275634 | MSC Romanos | Fate: scrapped or lost? | 2015 |
+| 9301469 | Etoile | Flag | 2025 |
+| 9618305 | MSC Athens | Flag | 2020 |
+| 9618317 | MSC Athos | Flag | 2022 |
+
+### Lloyd's Register (7)
+
+| IMO | Ship | To settle | Certificate year |
+|---|---|---|---|
+| 9619438 | MSC ALBANY | Still under an MSC name? | 2016 |
+| 9241475 | MSC BALTIC III | Still under an MSC name? | 2023 |
+| 9085558 | MSC Karlskrona | Still MSC under another name? | 2025 |
+| 9286243 | MSC Texas | Still MSC under another name? | 2025 |
+| 9236547 | MSC Florida | Fate: scrapped or lost? | 2016 |
+| 9231781 | MSC Panama | Fate: scrapped or lost? | 2012 |
+| 9103697 | MSC Venezuela | Fate: scrapped or lost? | 2011 |
+
+### RINA (3)
+
+| IMO | Ship | To settle | Certificate year |
+|---|---|---|---|
+| 9619426 | MSC ALTAMIRA | Still under an MSC name? | 2024 |
+| 9247730 | MSC APOLLO | Still under an MSC name? | 2024 |
+| 9304447 | MSC ROMA | Still under an MSC name? | 2022 |
+
+### ClassNK (2)
+
+| IMO | Ship | To settle | Certificate year |
+|---|---|---|---|
+| 9073995 | MSC Catania | Fate: scrapped or lost? | 2012 |
+| 9074004 | MSC Socotra | Fate: scrapped or lost? | 2013 |
+
+### Korean Register (2)
+
+| IMO | Ship | To settle | Certificate year |
+|---|---|---|---|
+| 9619464 | Msc Agadir | Still MSC under another name? | 2026 |
+| 9619476 | Msc Antigua | Still MSC under another name? | 2022 |
+
+### American Bureau of Shipping (1)
+
+| IMO | Ship | To settle | Certificate year |
+|---|---|---|---|
+| 9313905 | MV Mærsk Boston | Still MSC under another name? | 2026 |
+
+### Bureau Veritas (1)
+
+| IMO | Ship | To settle | Certificate year |
+|---|---|---|---|
+| 9003304 | MSC Anafi | Fate: scrapped or lost? | 2008 |
+
+### No class society in the records (3)
+
+| IMO | Ship | To settle | Certificate year |
+|---|---|---|---|
+| 9461441 | MSC BARI | Still under an MSC name? | none |
+| 9286449 | MSC HOGGAR | Still under an MSC name? | none |
+| 9000601 | MSC Napoli | Fate: scrapped or lost? | none |
+
 ## Equasis lookups needed
 
 Ordered by how much each would change the list. Search by IMO number at [equasis.org](https://www.equasis.org). For each ship, send the Ship History page (names, flags and companies with dates). None of these ships is on the four company fleet lists received so far, so a history showing another MSC company as manager would also point to a fleet list worth sending.
