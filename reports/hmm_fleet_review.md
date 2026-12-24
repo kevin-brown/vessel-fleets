@@ -2,33 +2,17 @@
 
 ## Ships that would benefit from a class register pull
 
-32 ships, grouped by the register to search. Within each, the ships missing the most come first. "Everything" means all of: call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date.
+16 ships, grouped by the register to search. Within each, the ships missing the most come first. "Everything" means all of: call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date.
 
 | Register | Ships |
 |---|--:|
-| Korean Register | 28 |
+| Korean Register | 12 |
 | Lloyd's Register | 4 |
 
 ### Korean Register
 
 | Ship | IMO | Missing |
 |---|---|---|
-| Hyundai Courage | 9347542 | beam, builder, yard number |
-| Hyundai Faith | 9347554 | deadweight, beam, yard number |
-| Hyundai Force | 9347566 | deadweight, beam, yard number |
-| Hyundai Supreme | 9347619 | deadweight, beam, yard number |
-| Hyundai Voyager | 9347580 | beam, builder, yard number |
-| HMM Algeciras | 9863297 | deadweight, beam |
-| HMM Copenhagen | 9863302 | deadweight, beam |
-| HMM Dream | 9637222 | deadweight, beam |
-| HMM Drive | 9637246 | deadweight, beam |
-| HMM Dublin | 9863314 | deadweight, beam |
-| HMM Helsinki | 9863340 | beam, yard number |
-| HMM Oslo | 9868326 | deadweight, beam |
-| HMM Pride | 9637260 | deadweight, beam |
-| HMM Rotterdam | 9868338 | deadweight, beam |
-| HMM Tacoma | 9385001 | deadweight, beam |
-| Hyundai Brave | 9346304 | deadweight, beam |
 | HMM Cebu | 9312418 | beam |
 | HMM Chittagong | 9701293 | beam |
 | HMM Dhaka | 9658458 | beam |
@@ -319,13 +303,14 @@ Run as [batch 91273](https://qs-dev.toolforge.org/batch/91273/): 260 lines on 26
 
 ## Korean Register batch, pending
 
-`next_quickstatements.txt`: 526 lines on 38 ships: HMM Harmony, Jade, Juniper, Master, Mir, Miracle, Opal, Pearl, Peridot, Promise, Ruby, Sage, Sapphire, Topaz, Turquoise, Vancouver, Hyundai Grace, Hanul, Hanbada, Nuri, Paramount, Platinum, Premium, Prestige, Hyundai Dynasty, Privilege, Bangkok, Colombo, Davao, Harvest, Heritage, Hope, Jakarta, Manila, Southampton, St Petersburg, Stockholm and Victory. Not yet run.
+`next_quickstatements.txt`: 745 lines on 54 ships: HMM Harmony, Jade, Juniper, Master, Mir, Miracle, Opal, Pearl, Peridot, Promise, Ruby, Sage, Sapphire, Topaz, Turquoise, Vancouver, Hyundai Grace, Hanul, Hanbada, Nuri, Paramount, Platinum, Premium, Prestige, Hyundai Dynasty, Privilege, Bangkok, Colombo, Davao, Harvest, Heritage, Hope, Jakarta, Manila, Southampton, St Petersburg, Stockholm, Victory, Algeciras, Copenhagen, Dream, Drive, Dublin, Helsinki, Oslo, Pride, Rotterdam, Tacoma and Hyundai Brave, Courage, Faith, Force, Supreme and Voyager. Not yet run.
 
 - **Depth** is left out for HMM Ruby and Sapphire (the register gives 22.34 m as moulded depth, the registered figure; sister ships show 27.90 m) and HMM Vancouver (moulded 19.40 m against a registered 24.30 m).
 - **Older items:** unreferenced year-only build dates are replaced on six ships; the referenced ones on Nuri and Hyundai Dynasty stay beside the exact date. Old call signs on Nuri and Dynasty, and Nuri's Monrovia registry, are ended with unknown dates. Slightly different lengths, drafts and Platinum's deadweight are left alone.
 - **HMM Nuri gross tonnage:** Wikidata has 113,000, cited to a port website; the register's 152,003 is added beside it.
 - **Conflicting older values:** sourced ones stay with the register's figure added beside them; unsourced ones that are clearly wrong are replaced; slight differences are left alone. Former call signs and ports of registry are ended with unknown dates.
 - **HMM Hope length:** the register shows 356.50 m, but sister ship Victory shows 365.50 m and Wikidata has 366 m, so Hope's figure looks like a typo and is left out.
+- **Depth** is also left out for HMM Algeciras, Copenhagen, Dublin and Helsinki (the register repeats the registered 25.63 m as moulded depth) and HMM Tacoma (moulded 19.40 m against a registered 24.30 m).
 - **HMM Master:** the register shows net tonnage 0, so none is added.
 - **TEU** is from HMM's list, which gives Jade 8,688 and Juniper 8,548 against 8,540 for other ships of the class.
 
@@ -368,7 +353,7 @@ The last column is what Wikidata still lacks and a classification society's regi
 | Ship | IMO | TEU | Flag | Built | Wikidata | Batch changes | Class society | Needed from class register |
 |---|---|--:|---|--:|---|---|---|---|
 | HAIAN OPUS | 1019113 | 1,781 | Liberia | 2024 | new | create | ABS | — |
-| HMM ALGECIRAS | 9863297 | 23,964 | South Korea | 2019 | Q96085062 | owner, flag | Korean Register | deadweight, beam |
+| HMM ALGECIRAS | 9863297 | 23,964 | South Korea | 2019 | Q96085062 | owner, flag | Korean Register | in next batch |
 | HMM AMETHYST | 9944467 | 13,792 | Liberia | 2023 | Q141256356 | operator, flag, name | Korean Register | — |
 | HMM AQUAMARINE | 9944479 | 13,792 | Liberia | 2023 | new | create | Korean Register | — |
 | HMM BANGKOK | 9323510 | 6,999 | South Korea | 2007 | Q52375716 | operator, owner, flag, name | Korean Register | in next batch |
@@ -377,14 +362,14 @@ The last column is what Wikidata still lacks and a classification society's regi
 | HMM CHITTAGONG | 9701293 | 2,194 | South Korea | 2014 | Q84264182 | operator, owner, flag, name, history | Korean Register | beam |
 | HMM CLOVER | 9998494 | 8,540 | Panama | 2025 | new | create | Korean Register | — |
 | HMM COLOMBO | 9323508 | 6,987 | South Korea | 2007 | Q83603796 | operator, owner, flag, name | Korean Register | in next batch |
-| HMM COPENHAGEN | 9863302 | 23,964 | South Korea | 2019 | Q101934811 | owner, flag | Korean Register | deadweight, beam |
+| HMM COPENHAGEN | 9863302 | 23,964 | South Korea | 2019 | Q101934811 | owner, flag | Korean Register | in next batch |
 | HMM DAON | 9869227 | 16,010 | South Korea | 2021 | new | create | Korean Register | — |
 | HMM DAVAO | 9308675 | 2,378 | South Korea | 2005 | Q105321650 | operator, owner, flag, name | Korean Register | in next batch |
 | HMM DHAKA | 9658458 | 2,194 | South Korea | 2013 | Q84263899 | operator, owner, flag, name | Korean Register | beam |
 | HMM DIAMOND | 9944481 | 13,792 | Liberia | 2024 | new | create | Korean Register | — |
-| HMM DREAM | 9637222 | 13,154 | South Korea | 2014 | Q52380564 | operator, owner, flag, name | Korean Register | deadweight, beam |
-| HMM DRIVE | 9637246 | 13,154 | South Korea | 2014 | Q52380567 | operator, owner, flag, name | Korean Register | deadweight, beam |
-| HMM DUBLIN | 9863314 | 23,964 | South Korea | 2019 | Q101934864 | owner, flag | Korean Register | deadweight, beam |
+| HMM DREAM | 9637222 | 13,154 | South Korea | 2014 | Q52380564 | operator, owner, flag, name | Korean Register | in next batch |
+| HMM DRIVE | 9637246 | 13,154 | South Korea | 2014 | Q52380567 | operator, owner, flag, name | Korean Register | in next batch |
+| HMM DUBLIN | 9863314 | 23,964 | South Korea | 2019 | Q101934864 | owner, flag | Korean Register | in next batch |
 | HMM EMERALD | 9944493 | 13,792 | Liberia | 2023 | new | create | Korean Register | — |
 | HMM FOREST | 9998470 | 8,540 | Panama | 2025 | new | create | Korean Register | — |
 | HMM GAON | 9869174 | 16,010 | South Korea | 2021 | new | create | Korean Register | — |
@@ -397,7 +382,7 @@ The last column is what Wikidata still lacks and a classification society's regi
 | HMM HANUL | 9869239 | 16,010 | South Korea | 2021 | Q113382998 | operator, owner, flag | Korean Register | in next batch |
 | HMM HARMONY | 9981142 | 1,875 | Panama | 2024 | new | create | Korean Register | in next batch |
 | HMM HARVEST | 9712371 | 1,808 | South Korea | 2015 | Q104035131 | operator, owner, flag, name | Korean Register | in next batch |
-| HMM HELSINKI | 9863340 | 23,964 | South Korea | 2020 | Q104380657 | owner, flag | Korean Register | beam, yard number |
+| HMM HELSINKI | 9863340 | 23,964 | South Korea | 2020 | Q104380657 | owner, flag | Korean Register | in next batch |
 | HMM HERITAGE | 9712369 | 1,800 | South Korea | 2015 | Q104035130 | operator, owner, flag, name | Korean Register | in next batch |
 | HMM HOPE | 9637234 | 13,154 | South Korea | 2014 | Q83632343 | operator, owner, flag, name | Korean Register | in next batch |
 | HMM IVY | 1015961 | 8,524 | Panama | 2025 | new | create | Korean Register and DNV | — |
@@ -415,18 +400,18 @@ The last column is what Wikidata still lacks and a classification society's regi
 | HMM OAKLAND | 9385013 | 6,266 | South Korea | 2009 | Q85976754 | operator, owner, flag, name | Korean Register | beam |
 | HMM OCEAN | 9976587 | 7,718 | Liberia | 2025 | new | create | DNV | — |
 | HMM OPAL | 9955272 | 13,253 | Liberia | 2023 | new | create | Korean Register | in next batch |
-| HMM OSLO | 9868326 | 23,820 | South Korea | 2019 | Q101934970 | owner, flag | Korean Register | deadweight, beam |
+| HMM OSLO | 9868326 | 23,820 | South Korea | 2019 | Q101934970 | owner, flag | Korean Register | in next batch |
 | HMM PARAMOUNT | 9625542 | 5,023 | Liberia | 2013 | Q117027908 | operator, name | Korean Register | in next batch |
 | HMM PEARL | 9944508 | 13,792 | Liberia | 2023 | new | create | Korean Register | in next batch |
 | HMM PERIDOT | 9955258 | 13,253 | Liberia | 2024 | new | create | Korean Register | in next batch |
 | HMM PLATINUM | 9637155 | 5,023 | Liberia | 2013 | Q117028162 | operator, name | Korean Register | in next batch |
 | HMM PREMIUM | 9625530 | 5,023 | Liberia | 2013 | Q117027907 | operator, name | Korean Register and Lloyd's Register | in next batch |
 | HMM PRESTIGE | 9625528 | 5,023 | Liberia | 2013 | Q117027906 | operator, name | Korean Register and Lloyd's Register | in next batch |
-| HMM PRIDE | 9637260 | 13,154 | South Korea | 2014 | Q17513516 | operator, owner, flag, name | Korean Register | deadweight, beam |
+| HMM PRIDE | 9637260 | 13,154 | South Korea | 2014 | Q17513516 | operator, owner, flag, name | Korean Register | in next batch |
 | HMM PRIVILEGE | 9625554 | 5,023 | Liberia | 2013 | Q117027909 | operator, name | Korean Register | in next batch |
 | HMM PROMISE | 9742168 | 11,167 | South Korea | 2018 | new | create | Korean Register | in next batch |
 | HMM RAON | 9869215 | 16,010 | South Korea | 2021 | Q112160843 | operator, owner, flag | Korean Register | deadweight |
-| HMM ROTTERDAM | 9868338 | 23,820 | South Korea | 2020 | Q106680469 | owner, flag | Korean Register | deadweight, beam |
+| HMM ROTTERDAM | 9868338 | 23,820 | South Korea | 2020 | Q106680469 | owner, flag | Korean Register | in next batch |
 | HMM RUBY | 9955246 | 13,253 | Liberia | 2023 | new | create | Korean Register | in next batch |
 | HMM SAGE | 9998509 | 8,688 | Panama | 2025 | new | create | Korean Register | in next batch |
 | HMM SAPPHIRE | 9955260 | 13,253 | Liberia | 2023 | new | create | Korean Register | in next batch |
@@ -434,25 +419,25 @@ The last column is what Wikidata still lacks and a classification society's regi
 | HMM SOUTHAMPTON | 9868340 | 23,820 | South Korea | 2020 | Q116445480 | owner, flag | Korean Register | in next batch |
 | HMM ST PETERSBURG | 9868364 | 23,820 | South Korea | 2020 | Q104380822 | owner, flag | Korean Register | in next batch |
 | HMM STOCKHOLM | 9868352 | 23,820 | South Korea | 2020 | Q104380821 | owner, flag | Korean Register | in next batch |
-| HMM TACOMA | 9385001 | 6,266 | South Korea | 2009 | Q83489318 | operator, owner, flag, name | Korean Register | deadweight, beam |
+| HMM TACOMA | 9385001 | 6,266 | South Korea | 2009 | Q83489318 | operator, owner, flag, name | Korean Register | in next batch |
 | HMM TOPAZ | 9955284 | 13,253 | Liberia | 2023 | new | create | Korean Register | in next batch |
 | HMM TURQUOISE | 9955296 | 13,253 | Liberia | 2023 | new | create | Korean Register | in next batch |
 | HMM VANCOUVER | 9463085 | 6,258 | South Korea | 2010 | new | create | Korean Register | in next batch |
 | HMM VICTORY | 9637258 | 13,154 | South Korea | 2014 | Q117028164 | operator, owner, flag, name | Korean Register | in next batch |
-| HYUNDAI BRAVE | 9346304 | 8,566 | Marshall Islands | 2008 | Q5962552 | operator | Korean Register | deadweight, beam |
-| HYUNDAI COURAGE | 9347542 | 8,566 | Marshall Islands | 2008 | Q105765372 | operator | Korean Register | beam, builder, yard number |
+| HYUNDAI BRAVE | 9346304 | 8,566 | Marshall Islands | 2008 | Q5962552 | operator | Korean Register | in next batch |
+| HYUNDAI COURAGE | 9347542 | 8,566 | Marshall Islands | 2008 | Q105765372 | operator | Korean Register | in next batch |
 | HYUNDAI DYNASTY | 9347578 | 4,571 | Marshall Islands | 2008 | Q101899355 | operator | Korean Register | in next batch |
-| HYUNDAI FAITH | 9347554 | 8,566 | Marshall Islands | 2008 | Q83639875 | operator | Korean Register | deadweight, beam, yard number |
-| HYUNDAI FORCE | 9347566 | 8,566 | Marshall Islands | 2008 | Q83601761 | operator | Korean Register | deadweight, beam, yard number |
+| HYUNDAI FAITH | 9347554 | 8,566 | Marshall Islands | 2008 | Q83639875 | operator | Korean Register | in next batch |
+| HYUNDAI FORCE | 9347566 | 8,566 | Marshall Islands | 2008 | Q83601761 | operator | Korean Register | in next batch |
 | HYUNDAI FORWARD | 9330707 | 4,467 | Marshall Islands | 2007 | Q105764737 | operator | Korean Register | beam |
 | HYUNDAI GOODWILL | 9347607 | 4,479 | South Korea | 2008 | Q105765374 | operator, owner, flag, name, history | Korean Register | beam |
 | HYUNDAI GRACE | 9330721 | 4,571 | Marshall Islands | 2007 | new | create | Korean Register | in next batch |
 | HYUNDAI HONGKONG | 9305661 | 6,999 | Cyprus | 2006 | Q105321535 | operator | Lloyd's Register | beam, builder, yard number |
 | HYUNDAI SHANGHAI | 9305647 | 6,987 | Cyprus | 2006 | Q83604134 | operator | Lloyd's Register | deadweight, beam, yard number |
-| HYUNDAI SUPREME | 9347619 | 4,571 | Marshall Islands | 2008 | Q83652266 | operator, flag | Korean Register | deadweight, beam, yard number |
+| HYUNDAI SUPREME | 9347619 | 4,571 | Marshall Islands | 2008 | Q83652266 | operator, flag | Korean Register | in next batch |
 | HYUNDAI TOKYO | 9305673 | 6,987 | Cyprus | 2006 | Q83604124 | operator | Lloyd's Register | deadweight, beam, yard number |
 | HYUNDAI UNITY | 9330719 | 4,571 | Marshall Islands | 2007 | Q105764738 | operator | Korean Register | beam |
-| HYUNDAI VOYAGER | 9347580 | 4,571 | Marshall Islands | 2008 | Q105765373 | operator | Korean Register | beam, builder, yard number |
+| HYUNDAI VOYAGER | 9347580 | 4,571 | Marshall Islands | 2008 | Q105765373 | operator | Korean Register | in next batch |
 | LORRAINE | 9311763 | 2,741 | Liberia | 2006 | Q83585154 | operator, flag | Lloyd's Register | deadweight, beam |
 | MARINA ONE | 9360269 | 2,741 | Liberia | 2007 | Q84261360 | operator, flag, name, history | RINA | — |
 | SEABREEZE | 9472579 | 2,553 | Liberia | 2010 | Q105768781 | operator, flag, name | ClassNK | — |
