@@ -1,5 +1,5 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
-Maersk Tankers,Maersk Tankers,Jane Maersk,1044974,219792000,Denmark,2026,,2026,,,,53197,,,https://www.wikidata.org/wiki/Q142919642
+Maersk Tankers,Maersk Tankers,Jane Maersk,1044974,219792000,Denmark,2026,,2026,,,230,53197,,,https://www.wikidata.org/wiki/Q142919642
 Maersk Tankers,Maersk Tankers,Jessie Maersk,1044986,219887000,Denmark,2026,,2026,,,,53197,,,https://www.wikidata.org/wiki/Q142919647
 Maersk Tankers,Maersk Tankers,Bro Anna,9344435,564066000,Singapore,2010,,2008,,,144.05,12164,,,https://www.wikidata.org/wiki/Q83649200
 Maersk Tankers,Maersk Tankers,Helene Maersk,9389514,219852000,Denmark,2019,,2010,,,180,25722,,,https://www.wikidata.org/wiki/Q85978539
@@ -19,7 +19,7 @@ Maersk Tankers,Maersk Tankers,Maersk Aegean,9636644,219682000,Denmark,2015,,2013
 Maersk Tankers,Maersk Tankers,Maersk Trieste,9708617,219179000,Denmark,,,2015,,,183,29459,,,https://www.wikidata.org/wiki/Q83637775
 Maersk Tankers,Maersk Tankers,Maersk Tampa,9708629,219180000,Denmark,,,2015,,,183,29445,,,https://www.wikidata.org/wiki/Q104034939
 Maersk Tankers,Maersk Tankers,CL Yingdu,9718064,538009230,Marshall Islands,2016,,2016,,,183,29455,,,https://www.wikidata.org/wiki/Q83653020
-Maersk Tankers,Maersk Tankers,Maersk Timaru,9718076,566833000,Singapore,,,2016,,,,29455,,,https://www.wikidata.org/wiki/Q142919637
+Maersk Tankers,Maersk Tankers,Maersk Timaru,9718076,566833000,Singapore,,,2016,,,183,29455,,,https://www.wikidata.org/wiki/Q142919637
 Maersk Tankers,Maersk Tankers,CL Zhaoge,9718090,538009222,Marshall Islands,2016,,2016,,,183,29455,,,https://www.wikidata.org/wiki/Q104035391
 Maersk Tankers,Maersk Tankers,Maersk Tahiti,9726451,563329200,Singapore,,,2016,,,183,29459,,,https://www.wikidata.org/wiki/Q104035755
 Maersk Tankers,Maersk Tankers,Maersk Teesport,9726463,219190000,Denmark,,,2016,,,183,29445,,,https://www.wikidata.org/wiki/Q104035756

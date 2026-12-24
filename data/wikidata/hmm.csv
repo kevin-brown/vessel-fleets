@@ -1,7 +1,7 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
-HMM,HMM,HMM Leaf,1015959,,Panama,,,,,,,,,,https://www.wikidata.org/wiki/Q142936476
-HMM,HMM,HMM Ivy,1015961,,Panama,,,,,,,,,,https://www.wikidata.org/wiki/Q142936473
-HMM,HMM,Haian Opus,1019113,,Panama,,,,,,,,,,https://www.wikidata.org/wiki/Q142936455
+HMM,HMM,HMM Leaf,1015959,,Panama,,,2025,,,282,86290,,,https://www.wikidata.org/wiki/Q142936476
+HMM,HMM,HMM Ivy,1015961,,Panama,,,2025,,,282,86290,,,https://www.wikidata.org/wiki/Q142936473
+HMM,HMM,Haian Opus,1019113,,Liberia,,,2024,,,171.9,18852,,,https://www.wikidata.org/wiki/Q142936455
 HMM,HMM,Hyundai Shanghai,9305647,,Cyprus,,,2006,,,303.83,74651,,,https://www.wikidata.org/wiki/Q83604134
 HMM,HMM,Hyundai Hongkong,9305661,212348000,Cyprus,,,2006,,,304,74651,,,https://www.wikidata.org/wiki/Q105321535
 HMM,HMM,Hyundai Tokyo,9305673,212347000,Cyprus,,,2006,,,303.83,74651,,,https://www.wikidata.org/wiki/Q83604124
@@ -84,8 +84,8 @@ HMM,HMM,HMM Sapphire,9955260,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q14
 HMM,HMM,HMM Opal,9955272,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142936484
 HMM,HMM,HMM Topaz,9955284,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142936511
 HMM,HMM,HMM Turquoise,9955296,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142936513
-HMM,HMM,HMM Ocean,9976587,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142936483
-HMM,HMM,HMM Sky,9976599,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142936504
+HMM,HMM,HMM Ocean,9976587,,Liberia,,,2025,,,272,75861,,,https://www.wikidata.org/wiki/Q142936483
+HMM,HMM,HMM Sky,9976599,,Liberia,,,2025,,,272,75861,,,https://www.wikidata.org/wiki/Q142936504
 HMM,HMM,HMM Harmony,9981142,,Panama,,,,,,,,,,https://www.wikidata.org/wiki/Q142936471
 HMM,HMM,HMM Miracle,9981154,,Panama,,,,,,,,,,https://www.wikidata.org/wiki/Q142936480
 HMM,HMM,HMM Master,9981166,,Panama,,,,,,,,,,https://www.wikidata.org/wiki/Q142936478
