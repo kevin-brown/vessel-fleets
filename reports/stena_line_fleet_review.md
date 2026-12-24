@@ -4,7 +4,7 @@
 
 11 of the 34 ships still need something from the register of their classification society. Classes are from the [IACS vessels in class](https://iacs.org.uk/membership/vessels-in-class) file of 17 December 2026. The DNV and RINA pages read so far show no MMSI, so a missing MMSI is noted but not counted.
 
-These registers generally do not date flag changes, so they are unlikely to fill the flag date gaps: the start of the current flag for Stena Danica, Stena Jutlandica, Stena Transporter and Mega Serena, and earlier periods for Stena Hibernia and Mecklenburg-Vorpommern.
+These registers generally do not date flag changes, so they are unlikely to fill the flag date gaps: an earlier period for Stena Hibernia (the other gaps are filled by the pending GISIS batch).
 
 ### Lloyd's Register (11)
 
@@ -21,22 +21,6 @@ These registers generally do not date flag changes, so they are unlikely to fill
 | Stena Superfast VIII | 9198953 | port of registry |
 | Stena Transit | 9469388 | official name |
 | Stena Transporter | 9469376 | official name |
-
-## Worth pulling from IMO GISIS
-
-GISIS gives name and flag history by month, call sign, MMSI, build date and tonnage, so these ships would gain from a pull. It does not give a port of registry, builder or yard number. The links need a GISIS login.
-
-| Ship | IMO | What it could supply |
-|---|---|---|
-| [Mega Serena (former)](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7907659) | 7907659 | start of the Italian flag, start of the earlier Swedish flag, current MMSI |
-| [Stena Shipper (former)](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9503639) | 9503639 | Wikidata still shows an Italian flag; EU MRV gives Odense |
-| [Stena Europe (former)](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7901760) | 7901760 | Wikidata shows a UK flag; EU MRV gives Limassol |
-| [Stena Transporter](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9469376) | 9469376 | start of the Dutch flag, official name |
-| [Stena Danica](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7907245) | 7907245 | start of the Swedish flag |
-| [Stena Jutlandica](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9125944) | 9125944 | start of the Swedish flag |
-| [Mecklenburg-Vorpommern](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9131797) | 9131797 | start of the earlier German flag |
-| [Stena Hollandica](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9419163) | 9419163 | official name |
-| [Stena Transit](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9469388) | 9469388 | official name |
 
 ## Other ships
 
@@ -119,8 +103,7 @@ It changed no current flag. The only change of current operator was Mistral's.
 
 These ships are no longer in the fleet.
 
-- Stena Shipper (IMO 9503639) still shows an Italian flag on Wikidata. EU MRV for 2025 gives Odense.
-- Stena Europe (IMO 7901760) shows a UK flag. EU MRV gives Limassol.
+- Stena Shipper and Stena Europe showed out-of-date flags. The pending GISIS batch corrects both.
 
 ## Class register batch
 
@@ -154,16 +137,28 @@ A batch of 102 lines for twelve ships, from DNV (Mistral, Stena Connecta, Ebba, 
 
 ## IMO GISIS batch
 
-`reports/next_quickstatements.txt` has 52 lines for Skåne, Mistral, Stena Forwarder, Ebba, Estelle and Horizon, from their IMO GISIS records. It has **not** been run.
+`reports/next_quickstatements.txt` has 144 lines for fifteen ships, from their IMO GISIS records. It has **not** been run.
 
-- **Filled:** Skåne's Swedish flag from June 1998, Mistral's Finnish flag from January 1999, Stena Forwarder's MMSI (219559000) and three build months.
+| Ship | Main change |
+|---|---|
+| Skåne, Mistral, Stena Danica, Stena Jutlandica, Stena Transporter | Dates the current flag. Transporter also gets its earlier UK flag |
+| Stena Ebba, Mecklenburg-Vorpommern | Adds or dates the earlier flag |
+| Stena Forwarder, Stena Jutlandica, Stena Hollandica | Former names by month |
+| Stena Estelle, Stena Horizon, Stena Transit | References, identifiers and build month |
+| Mega Serena | Name history, Italian flag from December 2025, current MMSI |
+| Stena Shipper | Full flag and name history. The current flag becomes Danish |
+| Stena Europe | Full flag and name history. The current flag becomes Cyprus |
+
+Judgement calls:
+
+- **Dates GISIS does not state** are inferred: the end of each flag or name from the start of the next, and the end of old call signs and MMSIs from the flag change.
+- **Mega Serena's Cyprus flag** now ends December 2025, when GISIS starts the Italian one. Wikidata had November.
+- **Entries replaced within the same month are left out:** Mega Serena's "Stena Scandinavica", a Swedish entry for Stena Hollandica, a Marshall Islands entry and a Malta entry for Stena Shipper.
+- **Mecklenburg-Vorpommern:** GISIS shows no MMSI. The old German one is ended at July 2021 and no new one is added.
 - **Skåne's gross tonnage** goes from 42,800, sourced only to Wikipedia, to 42,705.
-- **Stena Forwarder's names** move from years to months. The end of each former name is inferred from the start of the next.
-- **Owners are unchanged.** GISIS gives Kollsholmen Shipping AB for Skåne, Trailer Link AB for Mistral and Stena Rederi AS for Stena Forwarder, where Wikidata has Stena Line, no owner and Stena RoRo.
-- **MMSIs:** Stena Ebba 219031310, Stena Estelle 219030885 and Stena Horizon 219034711.
-- **Stena Ebba's** Cyprus flag, September to 27 December 2022, is added. The end date is the existing start of the Danish flag.
-- **Stena Horizon** gets the Danish call sign OVRX2. It and the MMSI are dated December 2026, and the old Italian MMSI is ended at September 2024, all inferred from the flag history.
-- **Links:** you sent Skåne's. The other five follow the same address pattern.
+- **Duplicate names:** the earlier DNV batch gave Stena Danica and Stena Embla a second copy of their name. This batch removes it.
+- **Owners are unchanged.**
+- **Links:** the addresses follow the pattern of the one you sent for Skåne.
 
 ## Next
 
