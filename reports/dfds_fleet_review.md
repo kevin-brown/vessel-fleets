@@ -100,20 +100,6 @@ Added to your Default environment during this review: `www.dfds.com`, `assets.ct
 
 ## IMO GISIS lookups
 
-[GISIS](https://gisis.imo.org) is the IMO's ship database (free login). It is worth pulling mainly for **flag history**, which the class registers mostly lack: 5 ships still have no start date on their current flag. It also shows call sign, MMSI, registered owner, gross tonnage and month of build. Name, flag and owner have a dropdown arrow that opens their dated history. **Open those before taking the screenshot.** Already looked up, with changes in the pending batch: Ark Futura, Aspendos, Assos, Britannia, Côte des Dunes, Côte des Flandres, Dardanelles, Dunkerque, Ephesus, Galata, Myra, Olympos, Pergamon, Selandia, Suecia, Zeugma, Ark Dania, Ark Germania, Artemis, Flandria, Troy, Tulipa, Gallipoli, Humbria, Kattegat, Côte d'Opale, Fadiq, Paqize, Tarifa Jet, Levante Jet, Acacia, Athena, Aura, Begonia, Ciudad de Valencia Côte d'Albâtre, Victoria, Tanger Express, Sumela, Seven Sisters, Scandia, Primula, Petunia, Delft, Dover, Ficaria, Freesia and Hollandia (all but the flag date). Each IMO number links to the ship's page.
+All the lookups are done. Flag history, names, numbers and registered owners from [GISIS](https://gisis.imo.org) are in the pending batch.
 
-**Seen on GISIS, worth checking:** Fadiq and Paqize have new registered owners (SY RoRo 6 and 7 Pte Ltd of Singapore, from 15 December and 30 November 2026, care of Siem Ship Management), so confirm that DFDS still operates them. Côte d'Opale's registered owner is Hai Feng 1713 DAC, while Wikidata gives Stena RoRo.
-
-### 1. No flag date (5)
-
-The last column lists other gaps GISIS could fill.
-
-| Ship | IMO | Also missing |
-|---|---|---|
-| Hollandia Seaways (flag dropdown not yet opened) | [9832585](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9832585) | flag date only |
-| Luna Seaways | [9851048](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9851048) | owner |
-| Lysbris Seaways | [9144263](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9144263) | owner |
-| Lysvik Seaways | [9144251](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9144251) | owner |
-| Magnolia Seaways | [9259496](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9259496) | owner |
-
-
+**Seen on GISIS, worth checking:** Fadiq and Paqize have new registered owners (SY RoRo 6 and 7 Pte Ltd of Singapore, from 15 December and 30 November 2026, care of Siem Ship Management), so confirm that DFDS still operates them. Côte d'Opale's registered owner is Hai Feng 1713 DAC, while Wikidata gives Stena RoRo. Lysbris and Lysvik Seaways are registered to Trailer Link AB (care of Godby Shipping), so DFDS may only charter them.
