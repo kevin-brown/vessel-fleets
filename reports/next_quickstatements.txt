@@ -30,3 +30,12 @@ Q52377449|P2317|"CQUV"|P580|+2023-05-11T00:00:00Z/11|S854|"https://absrecord.eag
 Q52377449|P2317|"2AMH9"|P582|+2023-05-11T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: HAFNIA SEA (IMO 9357602, class number 08213526)"|S813|+2026-12-24T00:00:00Z/11
 -STATEMENT|Q52377449$E72698A8-0385-4A63-97D8-D11244BA2EB8
 Q52377449|P1448|en:"Hafnia Seaways"|S854|"https://www.hafen-hamburg.de/de/schiffe/roro-conro-schiffe"|S813|+2020-01-23T00:00:00Z/11
+Q11880186|P127|Q15410089|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/30497/202611"|S1476|en:"RINA Register Book: BELGIA SEAWAYS (IMO 9188233)"|S813|+2026-12-24T00:00:00Z/11
+Q11880186|P176|Q320012|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/30497/202611"|S1476|en:"RINA Register Book: BELGIA SEAWAYS (IMO 9188233)"|S813|+2026-12-24T00:00:00Z/11
+Q11880186|P617|"677"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/30497/202611"|S1476|en:"RINA Register Book: BELGIA SEAWAYS (IMO 9188233)"|S813|+2026-12-24T00:00:00Z/11
+Q11880186|P2317|"LYBM"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/30497/202611"|S1476|en:"RINA Register Book: BELGIA SEAWAYS (IMO 9188233)"|S813|+2026-12-24T00:00:00Z/11
+Q11880186|P532|Q776965|P580|+2019-06-00T00:00:00Z/10|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/30497/202611"|S1476|en:"RINA Register Book: BELGIA SEAWAYS (IMO 9188233)"|S813|+2026-12-24T00:00:00Z/11
+Q97165073|P176|Q3655776|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/25543/202611"|S1476|en:"RINA Register Book: CIUDAD DE VALENCIA (IMO 9869722)"|S813|+2026-12-24T00:00:00Z/11
+Q97165073|P617|"229"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/25543/202611"|S1476|en:"RINA Register Book: CIUDAD DE VALENCIA (IMO 9869722)"|S813|+2026-12-24T00:00:00Z/11
+Q97165073|P2317|"IBZX"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/25543/202611"|S1476|en:"RINA Register Book: CIUDAD DE VALENCIA (IMO 9869722)"|S813|+2026-12-24T00:00:00Z/11
+Q97165073|P532|Q641|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/25543/202611"|S1476|en:"RINA Register Book: CIUDAD DE VALENCIA (IMO 9869722)"|S813|+2026-12-24T00:00:00Z/11

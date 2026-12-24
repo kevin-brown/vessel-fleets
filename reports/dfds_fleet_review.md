@@ -50,7 +50,7 @@ Added to your Default environment during this review: `www.dfds.com`, `assets.ct
 
 ## Register lookups still to do
 
-46 of 66 ships, grouped by class register. The society comes from the [IACS ships-in-class file](https://iacs.org.uk/membership/vessels-in-class/) dated 17 December 2026. Within each register, ships missing a former name come first. The last column is what Wikidata lacks; I have not checked what each register shows. Registers are unlikely to give flag dates or earlier flags.
+44 of 66 ships, grouped by class register. The society comes from the [IACS ships-in-class file](https://iacs.org.uk/membership/vessels-in-class/) dated 17 December 2026. Within each register, ships missing a former name come first. The last column is what Wikidata lacks; I have not checked what each register shows. Registers are unlikely to give flag dates or earlier flags.
 
 ### Lloyd's Register (36)
 
@@ -106,14 +106,7 @@ Added to your Default environment during this review: `www.dfds.com`, `assets.ct
 | Transporter | 8820858 | Yard number, port of registry |
 | Tulipa Seaways | 9809100 | Yard number |
 
-### RINA (2)
-
-| Ship | IMO | Missing from Wikidata |
-|---|---|---|
-| Belgia Seaways | 9188233 | Port of registry |
-| Ciudad de Valencia | 9869722 | Yard number |
-
 ### No lookup needed
 
-- **Already looked up (7):** Hafnia Sea, Kattegat, Eos, Sirena Seaways, Caesarea Trader, Marhaba Seaways, Seven Sisters. Changes for all but Eos and Sirena Seaways are in the pending batch.
+- **Already looked up (9):** Belgia Seaways, Ciudad de Valencia, Hafnia Sea, Kattegat, Eos, Sirena Seaways, Caesarea Trader, Marhaba Seaways, Seven Sisters. Changes for all but Eos and Sirena Seaways are in the pending batch.
 - **Nothing missing (13):** Botnia Seaways, Luna Seaways, Fadiq, Levante Jet, Lysbris Seaways, Lysvik Seaways, Athena Seaways, King Seaways, Princess Seaways, Regina Seaways, Victoria Seaways, Côte d'Albâtre, Tanger Express.
