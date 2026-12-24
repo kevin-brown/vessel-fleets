@@ -115,5 +115,5 @@ Added to your Default environment during this review: `www.dfds.com`, `assets.ct
 
 ### No lookup needed
 
-- **Already looked up (7):** Hafnia Sea, Kattegat, Eos, Sirena Seaways, Caesarea Trader, Marhaba Seaways, Seven Sisters. Changes for all but Eos and Sirena Seaways are in pending batches.
+- **Already looked up (7):** Hafnia Sea, Kattegat, Eos, Sirena Seaways, Caesarea Trader, Marhaba Seaways, Seven Sisters. Changes for all but Eos and Sirena Seaways are in the pending batch.
 - **Nothing missing (13):** Botnia Seaways, Luna Seaways, Fadiq, Levante Jet, Lysbris Seaways, Lysvik Seaways, Athena Seaways, King Seaways, Princess Seaways, Regina Seaways, Victoria Seaways, Côte d'Albâtre, Tanger Express.
