@@ -2,11 +2,17 @@
 
 Updated 24 December 2026. Batch 91056 has run. The new `next_quickstatements.txt` has not been run. It has been previewed against Wikidata with no failing lines.
 
+## How complete the list is
+
+[Alphaliner's Top 100](https://alphaliner.axsmarine.com/PublicTop100/) on 24 December 2026 gives MSC **1,037 ships: 792 owned and 245 chartered**, including WEC Lines and Log-In Logistica. After the batch, Wikidata will have about **899** ships with MSC as operator, so roughly **138** are still missing. The two counts are not exactly like for like: ours includes a few ro-ro and general cargo ships and excludes WEC.
+
+[Costamare's containership fleet list](https://www.costamare.com/fleet/containership-fleet-list) names its charterers. It added 23 MSC-chartered ships to the batch. KOWLOON (2005, 7,471 TEU) is also listed as chartered to MSC but could not be matched to an IMO number. Other lessors' fleet lists are the next place to look for the rest.
+
 ## Equasis lookups needed
 
 Ordered by how much each would change the list. Search by IMO number at [equasis.org](https://www.equasis.org). For each ship, send the Ship History page (names, flags and companies with dates). None of these ships is on the four company fleet lists received so far, so a history showing another MSC company as manager would also point to a fleet list worth sending.
 
-### 1. MSC name, but another company in the record (18)
+### 1. MSC name, but another company in the record (13)
 
 Could be MSC charters that should be listed.
 
@@ -15,11 +21,6 @@ Could be MSC charters that should be listed.
 | 9619426 | Msc Altamira | ASM Maritime BV |
 | 9619438 | Msc Albany | ASM Maritime BV |
 | 9286449 | Msc Hoggar | BAYRAKTAR GEMI ISLETMECILIGI VE KIRALAMA A.S |
-| 9605255 | Msc Azov | COSTAMARE SHIPPING COMPANY S.A |
-| 9605267 | Msc Ajaccio | COSTAMARE SHIPPING COMPANY S.A |
-| 9605279 | Msc Amalfi | COSTAMARE SHIPPING COMPANY S.A |
-| 9618305 | Msc Athens | COSTAMARE SHIPPING COMPANY S.A |
-| 9618317 | Msc Athos | COSTAMARE SHIPPING COMPANY S.A |
 | 9460356 | Msc Savona | Kommanditgesellschaft MS "2. CPO Savona" Offen Reederei UG (haftungsbeschraenkt) & Co. |
 | 9484431 | Msc Ravenna | Kommanditgesellschaft MS "CPO ANCONA" Offen Reederei GmbH & Co. |
 | 9461441 | Msc Bari | Kommanditgesellschaft MS "CPO NAPOLI" Offen Reederei UG (haftungsbeschraenkt) & Co. |
@@ -303,7 +304,7 @@ The batch ends the old flag with an unknown date. The EU emissions reports for 2
 
 ## What the batch does
 
-- **Sources:** four Equasis fleet lists (MSC Mediterranean Shipping Co, Geneva; MSC Shipmanagement Ltd; Mediterranean Shipping Co SRL; MSC Ship Management HK Ltd) and 11 ship histories.
+- **Sources:** four Equasis fleet lists (MSC Mediterranean Shipping Co, Geneva; MSC Shipmanagement Ltd; Mediterranean Shipping Co SRL; MSC Ship Management HK Ltd) 11 ship histories, and Costamare's fleet list.
 - **Coverage:** 869 ships from the lists plus the ship histories, with 53 new items.
 - **Changes:** 392 renames, 210 flags ended and replaced, 58 previous operators ended.
 - **Hong Kong list:** 6 entries. Five MSC ships are in the batch; GOLD HOSHI, a car carrier, is not.

@@ -4791,3 +4791,81 @@ Q84265891|P1448|mul:"Rachel Borchard"|R0
 Q848194|P1448|mul:"Mexico Star"|R0
 -STATEMENT|Q52350391$7fb6f0cb-49d6-3f42-521d-25eba95ae3ca
 +Q52350391|P1448|en:"Conti Lyon"|P580|+2015-06-00T00:00:00Z/10|P582|somevalue|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: MSC SHIPMANAGEMENT LTD (company number 1535947)"|S813|+2026-12-24T00:00:00Z/11
+Q52341263|Lde|"Kure"
+Q52341263|Llv|"Kure"
+Q52341263|Lnb|"«Kure»"
+Q52341263|Lnl|"Kure"
+Q83581269|Lde|"Etoile"
+Q83581269|Lga|"Etoile"
+Q83648434|Lde|"Kleven"
+Q83648434|Lga|"Kleven"
+Q84265172|Lde|"Kotka"
+Q84265172|Lnb|"«Kotka»"
+Q84265172|Lpap|"Kotka"
+Q84264106|P137|Q869570|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q84264106|P1448|en:"Cape Akritas"|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q84264106|P31|Q17210|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q84264108|P137|Q869570|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q84264108|P1448|en:"Cape Tainaro"|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q84264108|P31|Q17210|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q84264151|P137|Q869570|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q84264151|P1448|en:"Cape Kortia"|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q84264151|P31|Q17210|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q84264153|P137|Q869570|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q84264153|P1448|en:"Cape Sounio"|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q84264153|P31|Q17210|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q84264302|P137|Q869570|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q84264302|P1448|en:"Cape Artemisio"|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q84264302|P31|Q17210|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q83641563|P137|Q869570|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q84263723|P137|Q869570|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q84263723|P1448|en:"MSC Amalfi"|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q84263723|P31|Q17210|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q84262788|P137|Q869570|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q84262788|P1448|en:"MSC Ajaccio"|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q84262788|P31|Q17210|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q83632286|P137|Q869570|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q83632006|P137|Q869570|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q84263785|P137|Q869570|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q84263785|P1448|en:"Valor"|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q84263785|P31|Q17210|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q84263787|P137|Q869570|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q84263787|P1448|en:"Value"|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q84263787|P31|Q17210|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q84263788|P137|Q869570|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q84263788|P1448|en:"Valiant"|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q84263789|P137|Q869570|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q84263789|P1448|en:"Valence"|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q84263789|P31|Q17210|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q84263792|P137|Q869570|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q84263792|P1448|en:"Vantage"|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q84263792|P31|Q17210|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q84261918|P137|Q869570|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q84261918|P1448|en:"Navarino"|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q84261918|P31|Q17210|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q83648434|Len|"Kleven"
+Q83648434|Aen|"MSC Kleven"
+Q83648434|P137|Q869570|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q83648434|P1448|mul:"MSC Kleven"|P582|somevalue|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q83648434|P1448|en:"Kleven"|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q84265172|Len|"Kotka"
+Q84265172|Aen|"Maersk Kotka"
+Q84265172|P137|Q869570|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q84265172|P1448|en:"Kotka"|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q52341263|Len|"Kure"
+Q52341263|Aen|"Maersk Kure"
+Q52341263|P137|Q869570|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q83581269|Len|"Etoile"
+Q83581269|Aen|"CMA CGM Letoile"
+Q83581269|P137|Q869570|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q83581269|P1448|mul:"CMA CGM Letoile"|P582|somevalue|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q83581269|P1448|en:"Etoile"|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q84261520|P137|Q869570|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q84261520|P1448|en:"Michigan"|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q84261520|P31|Q17210|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q84261527|P137|Q869570|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q84261527|P1448|en:"Trader"|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q84261527|P31|Q17210|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q84264995|P137|Q869570|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q84264995|P1448|en:"Luebeck"|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
+Q84264995|P31|Q17210|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S813|+2026-12-24T00:00:00Z/11
