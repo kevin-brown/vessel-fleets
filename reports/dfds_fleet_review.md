@@ -47,40 +47,29 @@ Look up on [LR ships in class](https://www.lr.org/en/about-us/who-we-are/lr-ship
 | Suecia Seaways | 9153020 | – | port, builder |
 | Sumela Seaways | 9356749 | – | port, yard no., builder, length |
 
-## RINA (9)
-
-Look up on [RINA register](https://www.leonardoinfo.com/).
-
-| Ship | IMO | Missing | Needs a source |
-|---|---|---|---|
-| Belgia Seaways | 9188233 | build date | MMSI, tonnage, length |
-| Eos | 9132014 | build date | MMSI, builder, tonnage, length |
-| King Seaways | 8502406 | build date | port, call sign, MMSI, yard no., builder, tonnage, length |
-| Princess Seaways | 8502391 | build date | port, call sign, MMSI, yard no., builder, tonnage, length |
-| Regina Seaways | 9458535 | build date | port, call sign, MMSI, yard no., builder, tonnage, length |
-| Sirena Seaways | 9212163 | build date | MMSI, yard no., builder, tonnage, length |
-| Athena Seaways | 9350680 | – | port, yard no., builder, length |
-| Ciudad de Valencia | 9869722 | – | length |
-| Victoria Seaways | 9350721 | – | port, yard no., builder, length |
-
-## IMO GISIS (9)
+## IMO GISIS (12)
 
 Not yet looked up on [GISIS](https://gisis.imo.org). Open the name, flag and owner dropdowns.
 
 | Ship | IMO | Missing | Needs a source |
 |---|---|---|---|
 | Hafnia Sea | 9357602 | owner | MMSI |
-| King Seaways | 8502406 | owner | flag |
+| King Seaways | 8502406 | – | flag, MMSI |
 | Marhaba Seaways | 9281322 | owner | MMSI |
-| Princess Seaways | 8502391 | owner | name, flag |
+| Princess Seaways | 8502391 | – | name, flag, MMSI |
 | Transporter | 8820858 | owner | MMSI |
 | Patria Seaways | 8917390 | – | name |
-| Regina Seaways | 9458535 | – | owner, name, flag |
+| Regina Seaways | 9458535 | – | flag, call sign, MMSI |
 | Ceuta Jet | 9174323 | – | MMSI |
+| Belgia Seaways | 9188233 | – | MMSI |
+| Eos | 9132014 | – | MMSI |
+| Sirena Seaways | 9212163 | – | MMSI |
 | Caesarea Trader | 9117985 | – | MMSI |
 
 ## Looked up, still unsettled
 
+- **Regina Seaways** (9458535): RINA names Grifin S.r.l. as owner, which I take to be a Grimaldi company. Wikidata has Grimaldi Group with no source.
+- **King and Princess Seaways**: RINA shows only the current port, so their former ports still have no source.
 - **Côte des Dunes** (9232527): DNV names the builder STX Finland, a later name for Aker Finnyards, which Wikidata has with no real source.
 - **Côte d'Opale** (9858321): DNV shows no builder or yard number. The batch removes the unsourced owner, Stena RoRo, leaving none.
 
