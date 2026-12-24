@@ -8,10 +8,9 @@ For each ship, the useful screenshot is its Equasis ship history (flag and name,
 
 | Ship | IMO | What is unknown |
 |---|---|---|
-| Stena Germanica | 9145176 | Flag before it moved to Gothenburg in 2010, and the date it became Swedish. Wikidata has one undated Swedish flag |
-| Stena Forwarder | 9645396 | Flags through its charters from 2016 to 2023. Wikidata has one undated Danish flag |
-| Stena Hibernia | 9121637 | Start of the Dutch period (1996 delivery or later) |
 | Skåne | 9133915 | Whether it was always Swedish. It was delivered to an owner "c/o" a US trust company |
+
+Stena Germanica, Forwarder and Hibernia have been pulled, and their flag histories are in the batch.
 
 **Lower value.** Probably one flag all along, so Equasis would mostly add a start date.
 
@@ -22,19 +21,20 @@ For each ship, the useful screenshot is its Equasis ship history (flag and name,
 | Stena Jutlandica | 9125944 | Undated Swedish flag |
 | Stena Transporter | 9469376 | Undated Dutch flag |
 | Mistral | 9183788 | Undated Finnish flag. The charter is about to end |
+| Mega Serena | 7907659 | Would confirm the two inferred flag dates below |
 
 ## Result
 
 - The current list (32 ships) matches the ships on Stena Line's own [fleet page](https://stenaline.com/about-us/our-ships/) except for one: **Mistral** (IMO 9183788), chartered from Godby Shipping, is missing.
 - I found no ship on the list that should come off, and no current flag that needs changing.
-- The batch is in `reports/next_quickstatements.txt`: 56 lines on 18 ships. It has **not** been run.
+- The batch is in `reports/next_quickstatements.txt`: 60 lines on 18 ships. It has **not** been run.
 
 ## What the batch does
 
 | Change | Ships |
 |---|---|
 | Adds Stena Line as operator | Mistral |
-| Adds or dates flag periods | Stena Hollandica, Britannica, Transit, Adventurer, Estrid, Estelle, Ebba, Scandinavica, Flavia, Hibernia, Mecklenburg-Vorpommern |
+| Adds or dates flag periods | Stena Hollandica, Britannica, Transit, Adventurer, Estrid, Estelle, Ebba, Scandinavica, Flavia, Hibernia, Mecklenburg-Vorpommern, Germanica, Forwarder |
 | Adds or dates official names, including former names | Stena Flavia, Horizon, Scandinavica, Germanica, Spirit, Hibernia |
 | Adds a company-page reference to unreferenced operator statements | Stena Transporter, Transit, Estrid, Estelle, Ebba, Hollandica, Scandinavica, Flavia, Horizon, Forwarder |
 | Adds an EU MRV reference to the flag | Mistral |
@@ -46,11 +46,12 @@ It lints with no errors, and the preview shows no failing lines. It changes no c
 ## Judgement calls
 
 - **Mistral is added although it is leaving.** Stena Line [said on 15 October](https://news.cision.com/stena-line/r/stena-line-to-acquire-vessel-and-make-changes-to-its-network,c4408974) it goes back at the end of the year. It is still on the company's route page today. Once it has left, its operator statement needs an end date.
-- **Flag dates come mostly from [Fakta om Fartyg](https://www.faktaomfartyg.se)**, a Swedish ship register, not from Equasis. If Equasis disagrees, Equasis wins.
+- **Stena Germanica's Swedish flag of 2001 is left out.** Equasis lists it, but the ship register shows it was registered and struck off the same day.
+- **Flag dates otherwise come mostly from [Fakta om Fartyg](https://www.faktaomfartyg.se)**, a Swedish ship register, not from Equasis. If Equasis disagrees, Equasis wins.
 - **Inferences from that source:**
   - Stena Adventurer's UK start date rests on "home port London" at delivery.
   - Stena Estrid's first flag is given as Welsh, home port Cardiff, which I recorded as the United Kingdom.
-  - Mecklenburg-Vorpommern's German period and Stena Hibernia's Dutch period have an end date only.
+  - Mecklenburg-Vorpommern's German period has an end date only.
 - **Source typo:** the Stena Transit page gives IMO 9469398. The ship is 9469388. The name, build date and Dutch flag match.
 - **Mega Serena (IMO 7907659)** is the only ship with a deprecated Stena Line operator statement. The batch removes the "obsolete" reason from its three deprecated statements. Sources are [Fakta om Fartyg](https://www.faktaomfartyg.se/stena_germanica_1987.htm) and EU MRV.
   - The operator dates run from 7 April 1987, when the ship entered service, to the sale to Corsica Ferries on 17 November 2025.
