@@ -17,99 +17,135 @@ In that pull there are no duplicate or invalid IMO numbers, and every ship batch
 
 ## Class register pulls
 
-50 ships need confirming. They are grouped by the organisation that issued their most recent certificate in [US Coast Guard records](https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx). That is usually the class society, but not always, and a ship may have changed class since the year shown. If a register has no record, try DNV or Lloyd's Register next. Ships certified by Germanischer Lloyd are listed under DNV, which it merged into.
+**58 ships** to pull, grouped by class society. The class comes from [IACS Vessels in Class](https://iacs.org.uk/membership/vessels-in-class), snapshot of 17 December 2026. 29 of the ships are new leads: they have MSC names in that file but are not in our pull. Cruise ships are left out, but a lead may still be a car carrier or another non-cargo ship, or carry an out-of-date name. 28 of the 29 already have a Wikidata item without MSC as current operator.
 
-For each ship, send whatever the register shows: current and former names, flag and port of registry, owner and manager, class status, and any dates. Search by IMO number. Within each register, ships are in priority order. IACS's combined list is not used: its site rules exclude Claude's crawlers.
+For each ship, send whatever the register shows: current and former names, flag and port of registry, owner and manager, class status, and any dates. Search by IMO number. Within each register, ships are in priority order. "Name in IACS file" is shown only where it differs; some of those are older names.
 
-### DNV (31)
+### DNV (28)
 
-| IMO | Ship | To settle | Certificate year |
-|---|---|---|---|
-| 9461386 | MSC GENOVA | Still under an MSC name? | 2025 |
-| 9461403 | MSC LA SPEZIA | Still under an MSC name? | 2024 |
-| 9461427 | MSC LIVORNO | Still under an MSC name? | 2021 |
-| 9484455 | MSC RAPALLO | Still under an MSC name? | 2019 |
-| 9484431 | MSC RAVENNA | Still under an MSC name? | 2026 |
-| 9460356 | MSC SAVONA | Still under an MSC name? | 2021 |
-| 9475258 | MSC TARANTO | Still under an MSC name? | 2022 |
-| 9484479 | MSC TRIESTE | Still under an MSC name? | 2024 |
-| 9480227 | MSC VIGO | Still under an MSC name? | 2025 |
-| 9225653 | MSC Alessia | Still MSC under another name? | 2024 |
-| 9345972 | MSC Atlanta | Still MSC under another name? | 2014 |
-| 9290567 | MSC Bruxelles | Still MSC under another name? | 2024 |
-| 9349801 | MSC Cordoba | Still MSC under another name? | 2028 |
-| 9447847 | MSC Fabiola | Still MSC under another name? | 2025 |
-| 9447885 | MSC Faustina | Still MSC under another name? | 2019 |
-| 9225641 | MSC Ilona | Still MSC under another name? | 2022 |
-| 9295361 | MSC Tokyo | Still MSC under another name? | 2025 |
-| 9003483 | MSC Amy | Fate: scrapped or lost? | 1996 |
-| 9030723 | MSC Antwerp | Fate: scrapped or lost? | 2005 |
-| 9007506 | MSC Brooke | Fate: scrapped or lost? | 1997 |
-| 9122411 | MSC China | Fate: scrapped or lost? | 2007 |
-| 9005546 | MSC Dalton | Fate: scrapped or lost? | 2009 |
-| 9123221 | MSC Elsa 3 | Fate: scrapped or lost? | 2009 |
-| 9128207 | MSC Fuji | Fate: scrapped or lost? | 2002 |
-| 9008548 | MSC Palermo | Fate: scrapped or lost? | 2002 |
-| 9057135 | MSC Prospect | Fate: scrapped or lost? | 2009 |
-| 9289116 | MSC Rita | Fate: scrapped or lost? | 2021 |
-| 9275634 | MSC Romanos | Fate: scrapped or lost? | 2015 |
-| 9301469 | Etoile | Flag | 2025 |
-| 9618305 | MSC Athens | Flag | 2020 |
-| 9618317 | MSC Athos | Flag | 2022 |
+| IMO | Ship | To settle | Name in IACS file | Class status |
+|---|---|---|---|---|
+| 9461441 | MSC BARI | Still under an MSC name? | MSC Napoli |  |
+| 9461386 | MSC GENOVA | Still under an MSC name? | Cpo Genova |  |
+| 9461403 | MSC LA SPEZIA | Still under an MSC name? | Cpo La Spezia |  |
+| 9461427 | MSC LIVORNO | Still under an MSC name? |  |  |
+| 9484455 | MSC RAPALLO | Still under an MSC name? |  |  |
+| 9484431 | MSC RAVENNA | Still under an MSC name? | MSC Baltic |  |
+| 9460356 | MSC SAVONA | Still under an MSC name? |  |  |
+| 9475258 | MSC TARANTO | Still under an MSC name? |  |  |
+| 9484479 | MSC TRIESTE | Still under an MSC name? |  |  |
+| 9480227 | MSC VIGO | Still under an MSC name? |  |  |
+| 9225653 | MSC Alessia | Still MSC under another name? | ALESSIA |  |
+| 9345972 | MSC Atlanta | Still MSC under another name? | NAVIOS NERINE |  |
+| 9290567 | MSC Bruxelles | Still MSC under another name? | SANTA LORETTA |  |
+| 9349801 | MSC Cordoba | Still MSC under another name? | Conti Cordoba |  |
+| 9447847 | MSC Fabiola | Still MSC under another name? | MADRID EXPRESS |  |
+| 9447885 | MSC Faustina | Still MSC under another name? | SOUTHAMPTON EXPRESS |  |
+| 9225641 | MSC Ilona | Still MSC under another name? | ILONA |  |
+| 9295361 | MSC Tokyo | Still MSC under another name? | SANTA VANESSA |  |
+| 9289116 | MSC Rita | Fate: scrapped or lost? |  |  |
+| 9301469 | Etoile | Flag |  |  |
+| 9618305 | MSC Athens | Flag |  |  |
+| 9618317 | MSC Athos | Flag |  |  |
+| 8512906 | MSC ADELE | Not in our pull: an MSC ship? |  |  |
+| 8521402 | MSC ANNAMARIA | Not in our pull: an MSC ship? |  |  |
+| 8512891 | MSC AUGUSTA | Not in our pull: an MSC ship? |  |  |
+| 9004231 | MSC ESHA F | Not in our pull: an MSC ship? |  |  |
+| 8413875 | MSC GABRIELLA | Not in our pull: an MSC ship? |  |  |
+| 9062960 | MSC KERRY | Not in our pull: an MSC ship? |  |  |
+
+### RINA (14)
+
+| IMO | Ship | To settle | Name in IACS file | Class status |
+|---|---|---|---|---|
+| 9619438 | MSC ALBANY | Still under an MSC name? |  |  |
+| 9619426 | MSC ALTAMIRA | Still under an MSC name? |  |  |
+| 9247730 | MSC APOLLO | Still under an MSC name? |  |  |
+| 9304447 | MSC ROMA | Still under an MSC name? |  |  |
+| 7602120 | MSC AURELIA | Not in our pull: an MSC ship? |  |  |
+| 9247742 | MSC BOSPHORUS | Not in our pull: an MSC ship? |  |  |
+| 9306067 | MSC CALISTA II | Not in our pull: an MSC ship? |  |  |
+| 9247754 | MSC Dardanelles | Not in our pull: an MSC ship? |  |  |
+| 9129885 | MSC RAFAELA | Not in our pull: an MSC ship? |  |  |
+| 9285471 | MSC TIANJIN | Not in our pull: an MSC ship? |  |  |
+| 9129873 | MSC ALEXA | Not in our pull: an MSC ship? |  | Class withdrawn 2024-10-31 |
+| 8608200 | MSC LEVINA | Not in our pull: an MSC ship? |  | Class withdrawn 2023-10-20 |
+| 9320441 | MSC Carouge | Had an MSC name: still MSC? | JOLLY VERDE |  |
+| 9320427 | MSC Geneva | Had an MSC name: still MSC? | JOLLY BIANCO |  |
 
 ### Lloyd's Register (7)
 
-| IMO | Ship | To settle | Certificate year |
-|---|---|---|---|
-| 9619438 | MSC ALBANY | Still under an MSC name? | 2016 |
-| 9241475 | MSC BALTIC III | Still under an MSC name? | 2023 |
-| 9085558 | MSC Karlskrona | Still MSC under another name? | 2025 |
-| 9286243 | MSC Texas | Still MSC under another name? | 2025 |
-| 9236547 | MSC Florida | Fate: scrapped or lost? | 2016 |
-| 9231781 | MSC Panama | Fate: scrapped or lost? | 2012 |
-| 9103697 | MSC Venezuela | Fate: scrapped or lost? | 2011 |
+| IMO | Ship | To settle | Name in IACS file | Class status |
+|---|---|---|---|---|
+| 9085558 | MSC Karlskrona | Still MSC under another name? | KARLSKRONA | Suspended 2026-04-01 |
+| 9304734 | MSC AGATA III | Not in our pull: an MSC ship? |  |  |
+| 9246346 | MSC ERMINIA III | Not in our pull: an MSC ship? |  |  |
+| 9618276 | MSC Agrigento | Had an MSC name: still MSC? | RUBY TOWER |  |
+| 9618288 | MSC Alghero | Had an MSC name: still MSC? | EMERALD TOWER |  |
+| 9135638 | MSC Jeanne | Had an MSC name: still MSC? | MED MERSIN |  |
+| 9256365 | MSC Turin II | Had an MSC name: still MSC? | Durande |  |
 
-### RINA (3)
+### Korean Register (4)
 
-| IMO | Ship | To settle | Certificate year |
-|---|---|---|---|
-| 9619426 | MSC ALTAMIRA | Still under an MSC name? | 2024 |
-| 9247730 | MSC APOLLO | Still under an MSC name? | 2024 |
-| 9304447 | MSC ROMA | Still under an MSC name? | 2022 |
+| IMO | Ship | To settle | Name in IACS file | Class status |
+|---|---|---|---|---|
+| 9619464 | Msc Agadir | Still MSC under another name? | JOEL SCHULTE |  |
+| 9619476 | Msc Antigua | Still MSC under another name? | JULIUS SCHULTE |  |
+| 9328493 | MSC ELBA III | Not in our pull: an MSC ship? |  |  |
+| 9256418 | MSC PROSPERITY II | Not in our pull: an MSC ship? |  |  |
 
-### ClassNK (2)
+### Bureau Veritas (3)
 
-| IMO | Ship | To settle | Certificate year |
-|---|---|---|---|
-| 9073995 | MSC Catania | Fate: scrapped or lost? | 2012 |
-| 9074004 | MSC Socotra | Fate: scrapped or lost? | 2013 |
-
-### Korean Register (2)
-
-| IMO | Ship | To settle | Certificate year |
-|---|---|---|---|
-| 9619464 | Msc Agadir | Still MSC under another name? | 2026 |
-| 9619476 | Msc Antigua | Still MSC under another name? | 2022 |
+| IMO | Ship | To settle | Name in IACS file | Class status |
+|---|---|---|---|---|
+| 9286243 | MSC Texas | Still MSC under another name? | CONTI MAKALU |  |
+| 9256470 | MSC QINGDAO | Not in our pull: an MSC ship? |  |  |
+| 8201636 | MSC MALIN | Not in our pull: an MSC ship? |  | Class withdrawn 2025-07-12 |
 
 ### American Bureau of Shipping (1)
 
-| IMO | Ship | To settle | Certificate year |
-|---|---|---|---|
-| 9313905 | MV Mærsk Boston | Still MSC under another name? | 2026 |
+| IMO | Ship | To settle | Name in IACS file | Class status |
+|---|---|---|---|---|
+| 9313905 | MV Mærsk Boston | Still MSC under another name? | MAERSK BOSTON |  |
 
-### Bureau Veritas (1)
+### ClassNK (1)
 
-| IMO | Ship | To settle | Certificate year |
-|---|---|---|---|
-| 9003304 | MSC Anafi | Fate: scrapped or lost? | 2008 |
+| IMO | Ship | To settle | Name in IACS file | Class status |
+|---|---|---|---|---|
+| 9286449 | MSC HOGGAR | Still under an MSC name? |  |  |
 
-### No class society in the records (3)
+### Not in the IACS list (16)
 
-| IMO | Ship | To settle | Certificate year |
-|---|---|---|---|
-| 9461441 | MSC BARI | Still under an MSC name? | none |
-| 9286449 | MSC HOGGAR | Still under an MSC name? | none |
-| 9000601 | MSC Napoli | Fate: scrapped or lost? | none |
+No member society lists these, so there is no register to pull. Most are older ships that VesselFinder shows as not in service.
+
+| IMO | Ship |
+|---|---|
+| 9003483 | MSC Amy |
+| 9003304 | MSC Anafi |
+| 9030723 | MSC Antwerp |
+| 9007506 | MSC Brooke |
+| 9073995 | MSC Catania |
+| 9122411 | MSC China |
+| 9005546 | MSC Dalton |
+| 9236547 | MSC Florida |
+| 9128207 | MSC Fuji |
+| 9000601 | MSC Napoli |
+| 9008548 | MSC Palermo |
+| 9231781 | MSC Panama |
+| 9057135 | MSC Prospect |
+| 9275634 | MSC Romanos |
+| 9074004 | MSC Socotra |
+| 9103697 | MSC Venezuela |
+
+### Settled by the IACS file, no pull needed
+
+| IMO | Ship | Class society | Class withdrawn | Reason |
+|---|---|---|---|---|
+| 9241475 | MSC BALTIC III | Lloyd's Register | 2026-05-05 | Sold for recycling (scrap) |
+| 9123221 | MSC Elsa 3 | Bureau Veritas | 2025-10-16 | Casualty |
+| 8918057 | MSC Grace | Bureau Veritas | 2024-06-25 | Sold for recycling (scrap) |
+| 8201624 | MSC IRIS | Bureau Veritas | 2024-08-08 | Sold for recycling (scrap) |
+| 8413887 | MSC LUCIA | DNV | 2023-06-02 | Sold for recycling (scrap) |
 
 ## Equasis lookups needed
 
