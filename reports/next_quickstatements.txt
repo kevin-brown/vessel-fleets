@@ -17,3 +17,35 @@ Q52379352|P5006|"G115563"|S854|"https://vesselregister.dnv.com/vesselregister/de
 Q52379352|P458|"9461427"|S854|"https://vesselregister.dnv.com/vesselregister/details/G115563"|S1476|en:"DNV Vessel Register: MSC LIVORNO (IMO 9461427)"|S813|+2026-12-24T00:00:00Z/11
 Q52379352|P8047|Q183|S854|"https://vesselregister.dnv.com/vesselregister/details/G115563"|S1476|en:"DNV Vessel Register: MSC LIVORNO (IMO 9461427)"|S813|+2026-12-24T00:00:00Z/11
 Q52379352|P2317|"DIGY2"|S854|"https://vesselregister.dnv.com/vesselregister/details/G115563"|S1476|en:"DNV Vessel Register: MSC LIVORNO (IMO 9461427)"|S813|+2026-12-24T00:00:00Z/11
+Q84262667|P5006|"G115920"|S854|"https://vesselregister.dnv.com/vesselregister/details/G115920"|S1476|en:"DNV Vessel Register: MSC RAPALLO (IMO 9484455)"|S813|+2026-12-24T00:00:00Z/11
+Q84262667|P458|"9484455"|S854|"https://vesselregister.dnv.com/vesselregister/details/G115920"|S1476|en:"DNV Vessel Register: MSC RAPALLO (IMO 9484455)"|S813|+2026-12-24T00:00:00Z/11
+Q84262667|P8047|Q1014|S854|"https://vesselregister.dnv.com/vesselregister/details/G115920"|S1476|en:"DNV Vessel Register: MSC RAPALLO (IMO 9484455)"|S813|+2026-12-24T00:00:00Z/11
+Q84262667|P2317|"A8ZV3"|S854|"https://vesselregister.dnv.com/vesselregister/details/G115920"|S1476|en:"DNV Vessel Register: MSC RAPALLO (IMO 9484455)"|S813|+2026-12-24T00:00:00Z/11
+Q84262667|P1093|143521|S854|"https://vesselregister.dnv.com/vesselregister/details/G115920"|S1476|en:"DNV Vessel Register: MSC RAPALLO (IMO 9484455)"|S813|+2026-12-24T00:00:00Z/11
+Q84262667|P31|Q17210|S854|"https://vesselregister.dnv.com/vesselregister/details/G115920"|S1476|en:"DNV Vessel Register: MSC RAPALLO (IMO 9484455)"|S813|+2026-12-24T00:00:00Z/11
+Q84262667|P1448|en:"MSC Rapallo"|S854|"https://vesselregister.dnv.com/vesselregister/details/G115920"|S1476|en:"DNV Vessel Register: MSC RAPALLO (IMO 9484455)"|S813|+2026-12-24T00:00:00Z/11
+Q84262651|P5006|"G115569"|S854|"https://vesselregister.dnv.com/vesselregister/details/G115569"|S1476|en:"DNV Vessel Register: MSC RAVENNA (IMO 9484431)"|S813|+2026-12-24T00:00:00Z/11
+Q84262651|P458|"9484431"|S854|"https://vesselregister.dnv.com/vesselregister/details/G115569"|S1476|en:"DNV Vessel Register: MSC RAVENNA (IMO 9484431)"|S813|+2026-12-24T00:00:00Z/11
+Q84262651|P8047|Q1014|S854|"https://vesselregister.dnv.com/vesselregister/details/G115569"|S1476|en:"DNV Vessel Register: MSC RAVENNA (IMO 9484431)"|S813|+2026-12-24T00:00:00Z/11
+Q84262651|P2317|"A8ZU8"|S854|"https://vesselregister.dnv.com/vesselregister/details/G115569"|S1476|en:"DNV Vessel Register: MSC RAVENNA (IMO 9484431)"|S813|+2026-12-24T00:00:00Z/11
+Q84262651|P1093|153115|S854|"https://vesselregister.dnv.com/vesselregister/details/G115569"|S1476|en:"DNV Vessel Register: MSC RAVENNA (IMO 9484431)"|S813|+2026-12-24T00:00:00Z/11
+Q84262651|P1448|en:"MSC Ravenna"|S854|"https://vesselregister.dnv.com/vesselregister/details/G115569"|S1476|en:"DNV Vessel Register: MSC RAVENNA (IMO 9484431)"|S813|+2026-12-24T00:00:00Z/11
+Q84262402|P5006|"G114697"|S854|"https://vesselregister.dnv.com/vesselregister/details/G114697"|S1476|en:"DNV Vessel Register: MSC SAVONA (IMO 9460356)"|S813|+2026-12-24T00:00:00Z/11
+Q84262402|P458|"9460356"|S854|"https://vesselregister.dnv.com/vesselregister/details/G114697"|S1476|en:"DNV Vessel Register: MSC SAVONA (IMO 9460356)"|S813|+2026-12-24T00:00:00Z/11
+Q84262402|P8047|Q183|S854|"https://vesselregister.dnv.com/vesselregister/details/G114697"|S1476|en:"DNV Vessel Register: MSC SAVONA (IMO 9460356)"|S813|+2026-12-24T00:00:00Z/11
+Q84262402|P2317|"DGSV2"|S854|"https://vesselregister.dnv.com/vesselregister/details/G114697"|S1476|en:"DNV Vessel Register: MSC SAVONA (IMO 9460356)"|S813|+2026-12-24T00:00:00Z/11
+Q84262402|P31|Q17210|S854|"https://vesselregister.dnv.com/vesselregister/details/G114697"|S1476|en:"DNV Vessel Register: MSC SAVONA (IMO 9460356)"|S813|+2026-12-24T00:00:00Z/11
+Q84262402|P1448|en:"MSC Savona"|S854|"https://vesselregister.dnv.com/vesselregister/details/G114697"|S1476|en:"DNV Vessel Register: MSC SAVONA (IMO 9460356)"|S813|+2026-12-24T00:00:00Z/11
+Q84262402|P8047|Q1014|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G114697"|S1476|en:"DNV Vessel Register: MSC SAVONA (IMO 9460356)"|S813|+2026-12-24T00:00:00Z/11
+Q84262402|P2317|"A8UX4"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G114697"|S1476|en:"DNV Vessel Register: MSC SAVONA (IMO 9460356)"|S813|+2026-12-24T00:00:00Z/11
+Q84262649|P5006|"G115567"|S854|"https://vesselregister.dnv.com/vesselregister/details/G115567"|S1476|en:"DNV Vessel Register: MSC TARANTO (IMO 9475258)"|S813|+2026-12-24T00:00:00Z/11
+Q84262649|P458|"9475258"|S854|"https://vesselregister.dnv.com/vesselregister/details/G115567"|S1476|en:"DNV Vessel Register: MSC TARANTO (IMO 9475258)"|S813|+2026-12-24T00:00:00Z/11
+Q84262649|P8047|Q1014|S854|"https://vesselregister.dnv.com/vesselregister/details/G115567"|S1476|en:"DNV Vessel Register: MSC TARANTO (IMO 9475258)"|S813|+2026-12-24T00:00:00Z/11
+Q84262649|P2317|"A8ZE4"|S854|"https://vesselregister.dnv.com/vesselregister/details/G115567"|S1476|en:"DNV Vessel Register: MSC TARANTO (IMO 9475258)"|S813|+2026-12-24T00:00:00Z/11
+Q84262649|P1093|153115|S854|"https://vesselregister.dnv.com/vesselregister/details/G115567"|S1476|en:"DNV Vessel Register: MSC TARANTO (IMO 9475258)"|S813|+2026-12-24T00:00:00Z/11
+Q84262649|P31|Q17210|S854|"https://vesselregister.dnv.com/vesselregister/details/G115567"|S1476|en:"DNV Vessel Register: MSC TARANTO (IMO 9475258)"|S813|+2026-12-24T00:00:00Z/11
+Q84262649|P1448|en:"MSC Taranto"|S854|"https://vesselregister.dnv.com/vesselregister/details/G115567"|S1476|en:"DNV Vessel Register: MSC TARANTO (IMO 9475258)"|S813|+2026-12-24T00:00:00Z/11
+REMOVE_QUAL|Q84255717|P793|Q30880545|P585|+2025-05-23T00:00:00Z/11
+Q84255717|P793|Q30880545|P585|+2025-05-25T00:00:00Z/11|S854|"https://gcaptain.com/containership-msc-elsa-3-sinks-off-indias-coast-all-24-crew-rescued/"|S1476|en:"Containership MSC ELSA 3 Sinks Off Indian Coast, All 24 Crew Rescued"|S577|+2025-05-25T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84255717|P730|+2025-05-25T00:00:00Z/11|S854|"https://gcaptain.com/containership-msc-elsa-3-sinks-off-indias-coast-all-24-crew-rescued/"|S1476|en:"Containership MSC ELSA 3 Sinks Off Indian Coast, All 24 Crew Rescued"|S577|+2025-05-25T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q84255717|P137|Q57315556|P582|+2025-05-25T00:00:00Z/11|S854|"https://gcaptain.com/containership-msc-elsa-3-sinks-off-indias-coast-all-24-crew-rescued/"|S1476|en:"Containership MSC ELSA 3 Sinks Off Indian Coast, All 24 Crew Rescued"|S577|+2025-05-25T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11

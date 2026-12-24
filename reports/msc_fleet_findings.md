@@ -1,6 +1,6 @@
 # MSC container fleet: findings
 
-Updated 24 December 2026. Batches [91056](https://qs-dev.toolforge.org/batch/91056/) and [91080](https://qs-dev.toolforge.org/batch/91080/) have run. A new `next_quickstatements.txt` for four ships is waiting to be run.
+Updated 24 December 2026. Batches [91056](https://qs-dev.toolforge.org/batch/91056/) and [91080](https://qs-dev.toolforge.org/batch/91080/) have run. A new `next_quickstatements.txt` for nine ships is waiting to be run.
 
 ## How complete the list is
 
@@ -17,24 +17,22 @@ In that pull there are no duplicate or invalid IMO numbers, and every ship batch
 
 ## Register records received
 
-The [DNV Vessel Register](https://vesselregister.dnv.com) shows MSC Bari, Genova, La Spezia and Livorno in operation under those names, in DNV class, managed by CPO Containerschiffreederei. It does not name a charterer, so their operator on Wikidata is unchanged: MSC for Genova, CPO Containerschiffreederei for the other three, which therefore stay out of the MSC pull. A public source naming MSC as charterer would settle them.
+The [DNV Vessel Register](https://vesselregister.dnv.com) shows MSC Bari, Genova, La Spezia, Livorno, Rapallo, Ravenna, Savona and Taranto in operation under those names, in DNV class, managed by CPO Containerschiffreederei. It does not name a charterer, so their operator on Wikidata is unchanged: MSC for Genova, CPO Containerschiffreederei for the other seven, which therefore stay out of the MSC pull. A public source naming MSC as charterer would settle them.
 
-`next_quickstatements.txt` adds the register as a reference to their DNV register ID, IMO number, flag and call sign, and gives MSC Bari a class, official name and referenced tonnage. DNV gives 153,733 GT for Genova, La Spezia and Livorno; Wikidata has 153,115, unsourced, and is unchanged.
+`next_quickstatements.txt` adds the register as a reference to their DNV register ID, IMO number, flag and call sign, adds classes, official names and referenced tonnage where missing, and moves MSC Savona from the Liberian to the German flag. DNV gives 153,733 GT for Genova, La Spezia, Livorno and Savona; Wikidata has 153,115, unsourced, and is unchanged.
+
+MSC Elsa 3 sank on 25 May 2025 ([gCaptain](https://gcaptain.com/containership-msc-elsa-3-sinks-off-indias-coast-all-24-crew-rescued/)). Wikidata already recorded the sinking, dated 23 May, the day it left port. The file corrects the date, adds its retirement and ends MSC Shipmanagement as operator.
 
 ## Class register pulls
 
-**54 ships** to pull, grouped by class society. The class comes from [IACS Vessels in Class](https://iacs.org.uk/membership/vessels-in-class), snapshot of 17 December 2026. 29 of the ships are new leads: they have MSC names in that file but are not in our pull. Cruise ships are left out, but a lead may still be a car carrier or another non-cargo ship, or carry an out-of-date name. 28 of the 29 already have a Wikidata item without MSC as current operator.
+**50 ships** to pull, grouped by class society. The class comes from [IACS Vessels in Class](https://iacs.org.uk/membership/vessels-in-class), snapshot of 17 December 2026. 29 of the ships are new leads: they have MSC names in that file but are not in our pull. Cruise ships are left out, but a lead may still be a car carrier or another non-cargo ship, or carry an out-of-date name. 28 of the 29 already have a Wikidata item without MSC as current operator.
 
 For each ship, send whatever the register shows: current and former names, flag and port of registry, owner and manager, class status, and any dates. Search by IMO number. Within each register, ships are in priority order. "Name in IACS file" is shown only where it differs; some of those are older names.
 
-### DNV (24)
+### DNV (20)
 
 | IMO | Ship | To settle | Name in IACS file | Class status |
 |---|---|---|---|---|
-| 9484455 | MSC RAPALLO | Still under an MSC name? |  |  |
-| 9484431 | MSC RAVENNA | Still under an MSC name? | MSC Baltic |  |
-| 9460356 | MSC SAVONA | Still under an MSC name? |  |  |
-| 9475258 | MSC TARANTO | Still under an MSC name? |  |  |
 | 9484479 | MSC TRIESTE | Still under an MSC name? |  |  |
 | 9480227 | MSC VIGO | Still under an MSC name? |  |  |
 | 9225653 | MSC Alessia | Still MSC under another name? | ALESSIA |  |
