@@ -2,7 +2,7 @@
 
 ## To look up in class registers
 
-13 of the 34 ships still need something from the register of their classification society. Classes are from the [IACS vessels in class](https://iacs.org.uk/membership/vessels-in-class) file of 17 December 2026. The DNV and RINA pages read so far show no MMSI, so a missing MMSI is noted but not counted.
+12 of the 34 ships still need something from the register of their classification society. Classes are from the [IACS vessels in class](https://iacs.org.uk/membership/vessels-in-class) file of 17 December 2026. The DNV and RINA pages read so far show no MMSI, so a missing MMSI is noted but not counted.
 
 These registers generally do not date flag changes, so they are unlikely to fill the flag date gaps: the start of the current flag for Stena Danica, Stena Jutlandica, Skåne, Stena Transporter, Mistral and Mega Serena, and earlier periods for Stena Ebba, Stena Hibernia and Mecklenburg-Vorpommern.
 
@@ -27,12 +27,6 @@ These registers generally do not date flag changes, so they are unlikely to fill
 | Ship | IMO | To look up |
 |---|---|---|
 | Stena Edda | 9807308 | builder, yard number (open the Yard section) |
-
-### RINA (1)
-
-| Ship | IMO | To look up |
-|---|---|---|
-| Stena Horizon | 9332559 | port of registry (Danish; the RINA page read still showed Cyprus) |
 
 ## Other ships
 
@@ -59,6 +53,7 @@ These registers generally do not date flag changes, so they are unlikely to fill
 | Stena Spirit | 7907661 | Lloyd's Register | nothing missing |
 | Mega Serena (former) | 7907659 | RINA | read, in the batch |
 | Stena Forwarder | 9645396 | RINA | read, in the batch; MMSI still missing |
+| Stena Horizon | 9332559 | RINA | read, in the batch; Danish port of registry not on RINA yet |
 
 ## Result
 
