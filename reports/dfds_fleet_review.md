@@ -1,9 +1,5 @@
 # DFDS fleet: what is left
 
-## Run the batch
-
-`reports/next_quickstatements.txt` has 43 commands. The tables below assume it has been run. Send me the batch link afterwards.
-
 ## Ships missing information
 
 Values shown are already on Wikidata but have no source. Entries with no value are missing.
@@ -18,14 +14,14 @@ Values shown are already on Wikidata but have no source. Entries with no value a
 | Eos | [9132014](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9132014) | former MMSI 230368000 |
 | Tarifa Jet | [9150999](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9150999) | former MMSI 209375000 |
 | Britannia Seaways | [9153032](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9153032) | former operator DFDS Tor Line |
-| Botnia Seaways | [9192129](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9192129) | former call sign LYTB; former MMSI 277399000; yard no. JLZ98-0701; former operator DFDS Tor Line, Finnlines |
+| Botnia Seaways | [9192129](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9192129) | port; former call sign LYTB; former MMSI 277399000; yard no. JLZ98-0701; former operator DFDS Tor Line, Finnlines |
 | Sirena Seaways | [9212163](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9212163) | former MMSI 226338000; former operator Brittany Ferries, DFDS Seaways, DFDS Tor Line |
 | Gallipoli Seaways | [9215476](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9215476) | length |
 | Côte des Dunes | [9232527](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9232527) | builder Aker Finnyards; former owner SeaFrance |
 | Artemis Seaways | [9293428](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9293428) | length; former operator U.N. Ro-Ro |
 | Côte des Flandres | [9305843](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9305843) | former owner MyFerryLink, SeaFrance |
 | Ficaria Seaways | [9320568](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9320568) | former operator DFDS Tor Line |
-| Corbière Seaways | [9323699](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9323699) | port; former call sign SBCT; former MMSI 220378000; builder Royal IHC; former operator Bornholmertrafikken A/S; check call sign: ITU has MUAB5, Equasis MAUB5 |
+| Corbière Seaways | [9323699](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9323699) | former call sign SBCT; former MMSI 220378000; former operator Bornholmertrafikken A/S; check call sign: ITU has MUAB5, Equasis MAUB5 |
 | Sumela Seaways | [9356749](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9356749) | length 223.3 |
 | Myra Seaways | [9422122](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9422122) | length 223.3 |
 | Regina Seaways | [9458535](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9458535) | former call sign ICMO |
