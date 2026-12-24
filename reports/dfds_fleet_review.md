@@ -100,24 +100,15 @@ Added to your Default environment during this review: `www.dfds.com`, `assets.ct
 
 ## IMO GISIS lookups
 
-[GISIS](https://gisis.imo.org) is the IMO's ship database (free login). It is worth pulling mainly for **flag history**, which the class registers mostly lack: 36 ships still have no start date on their current flag. It also shows call sign, MMSI, registered owner, gross tonnage and month of build. Name, flag and owner have a dropdown arrow that opens their dated history. **Open those before taking the screenshot.** Already looked up, with changes in the pending batch: Ark Futura, Aspendos, Assos, Britannia, Côte des Dunes, Côte des Flandres, Dardanelles, Dunkerque, Ephesus, Galata and Myra. Each IMO number links to the ship's page.
+[GISIS](https://gisis.imo.org) is the IMO's ship database (free login). It is worth pulling mainly for **flag history**, which the class registers mostly lack: 32 ships still have no start date on their current flag. It also shows call sign, MMSI, registered owner, gross tonnage and month of build. Name, flag and owner have a dropdown arrow that opens their dated history. **Open those before taking the screenshot.** Already looked up, with changes in the pending batch: Ark Futura, Aspendos, Assos, Britannia, Côte des Dunes, Côte des Flandres, Dardanelles, Dunkerque, Ephesus, Galata, Myra, Olympos, Pergamon (all but the flag date), Selandia, Suecia and Zeugma. Each IMO number links to the ship's page.
 
-### 1. No flag date, and a former name to confirm (5)
-
-| Ship | IMO | Former names not on Wikidata |
-|---|---|---|
-| Olympos Seaways | [9242390](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9242390) | UND Birlik |
-| Pergamon Seaways | [9506277](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9506277) | UN Istanbul |
-| Selandia Seaways | [9157284](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9157284) | Tor Selandia |
-| Suecia Seaways | [9153020](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9153020) | Tor Suecia |
-| Zeugma Seaways | [9356737](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9356737) | UN Akdeniz |
-
-### 2. No flag date (31)
+### 1. No flag date (32)
 
 The last column lists other gaps GISIS could fill.
 
 | Ship | IMO | Also missing |
 |---|---|---|
+| Pergamon Seaways (flag dropdown not yet opened) | [9506277](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9506277) | flag date only |
 | Ark Dania | [9609964](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9609964) | call sign, MMSI, owner |
 | Ark Germania | [9609952](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9609952) | owner |
 | Artemis Seaways | [9293428](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9293428) | call sign, owner |
@@ -150,7 +141,7 @@ The last column lists other gaps GISIS could fill.
 | Tulipa Seaways | [9809100](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9809100) | MMSI, owner |
 | Victoria Seaways | [9350721](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9350721) | owner |
 
-### 3. Flag already dated, other gaps (5)
+### 2. Flag already dated, other gaps (5)
 
 | Ship | IMO | Missing |
 |---|---|---|
@@ -161,5 +152,6 @@ The last column lists other gaps GISIS could fill.
 | Tarifa Jet | [9150999](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9150999) | former names (Sicilia Jet, Pescara Jet) |
 
 The other 14 ships have a dated flag and nothing else that GISIS would add, apart from owner or build date.
+
 
 
