@@ -137,7 +137,7 @@ A batch of 102 lines for twelve ships, from DNV (Mistral, Stena Connecta, Ebba, 
 
 ## IMO GISIS batch
 
-`reports/next_quickstatements.txt` has 144 lines for fifteen ships, from their IMO GISIS records. It has **not** been run.
+`reports/next_quickstatements.txt` has 144 lines: fifteen ships from their IMO GISIS records, plus the Stena Embla name fix below. It has **not** been run.
 
 | Ship | Main change |
 |---|---|
