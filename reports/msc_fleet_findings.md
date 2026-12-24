@@ -6,28 +6,12 @@ Checked 24 December 2026. Corrections are in `next_quickstatements.txt`. Nothing
 
 Ordered by how much a lookup would change the list, most first. Equasis gives the name, flag and company history with dates. Search by IMO number at [equasis.org](https://www.equasis.org) (free login). Screenshots of the name, flag and company history are enough; 10 ships at a time is a manageable batch.
 
-### 1. Listed now, but unconfirmed (3)
-
-These could be wrong entries in the list.
-
-| IMO | Ship | Why |
-|---|---|---|
-| 9857169 | MSC Aries | Chartered from Zodiac and seized in 2024; confirm it is still with MSC |
-| 9311737 | MSC Capetown III | No EU or US record to confirm it is still with MSC |
-| 9060637 | MSC Martina | Built 1993; may be sold or scrapped |
-
-### 2. Probably missing: MSC-managed in 2024, no 2025 record (36)
+### 2. Probably missing: MSC-managed in 2024, no 2025 record (30)
 
 A lookup would likely add most of these.
 
 | IMO | Ship |
 |---|---|
-| 9857171 | MSC Virgo |
-| 9778105 | MSC Shreya B |
-| 9770751 | MSC Aino |
-| 9767388 | MSC Rifaya |
-| 9756731 | MSC Carlotta |
-| 9756729 | MSC Avni |
 | 9755957 | MSC Eloane |
 | 9745665 | MSC Desiree |
 | 9720512 | MSC Michela |
@@ -200,6 +184,11 @@ The least likely to be in the fleet. They are not listed individually.
 ### Lower value: dates only
 
 Equasis would also date the changes the batch records as "unknown value" (renames, flag changes and Jolly Bianco's move to Messina). This would not change which ships are listed.
+
+## Updates since the first batch
+
+- **Batch 91056 has run** (24 December 2026). All 1,691 commands are on Wikidata, and the 108 new items exist with no duplicate IMO numbers. The sections below describe that batch.
+- **Equasis lookups for 9 ships** are in the new `next_quickstatements.txt`. MSC Capetown III, MSC Aries and MSC Martina are confirmed in the fleet. MSC Virgo, MSC Shreya B, MSC Aino, MSC Rifaya, MSC Carlotta and MSC Avni were unconfirmed and are now added.
 
 ## Summary
 
