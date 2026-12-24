@@ -9,8 +9,8 @@ Highest priority first. A screenshot of each ship's name, flag and company histo
 | 1 | Hyundai Earth class (9725110 to 9725160), seen in Equasis | Equasis names no charterer. A current statement from HMM or Zodiac would settle whether HMM still operates them |
 | 2 | Hyundai Singapore (9305685), Hyundai Busan (9305659), seen in Equasis | Managed by Navios, no charterer named. A current statement from HMM or Navios would settle whether HMM operates them |
 | 3 | Six Seaspan ships, seen in Equasis | Equasis does not show charterers, so the date Ocean Network Express stopped operating them is still unknown |
-| 5 | HMM Algeciras (9863297), standing for its 12-ship class | Date of the flag change from Panama to South Korea |
-| 6 | HMM Dream (9637222), Oakland (9385013), Colombo (9323508), Nuri (9869162) | Dates of other flag changes |
+| 4 | HMM Algeciras (9863297), standing for its 12-ship class | Date of the flag change from Panama to South Korea |
+| 5 | HMM Dream (9637222), Oakland (9385013), Colombo (9323508), Nuri (9869162) | Dates of other flag changes |
 
 ## Current state
 
