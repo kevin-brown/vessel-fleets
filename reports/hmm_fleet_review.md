@@ -6,83 +6,83 @@ Highest priority first. For each, a screenshot of the ship history page: names, 
 
 | Priority | Ship | IMO | What it settles |
 |--:|---|---|---|
-| 2 | Hyundai Respect | 9475674 | Not on HMM list or company pages: current name, flag and manager |
-| 2 | Hyundai Smart | 9475686 | Not on HMM list or company pages: current name, flag and manager |
-| 2 | Hyundai Speed | 9475698 | Not on HMM list or company pages: current name, flag and manager |
-| 2 | Inferro | 9825415 | HMM is commercial manager only: owner and history |
-| 3 | HMM Algeciras | 9863297 | Flag change date |
-| 3 | HMM Bangkok | 9323510 | Flag change date and rename date |
-| 3 | HMM Cebu | 9312418 | Flag change date and rename date |
-| 3 | HMM Colombo | 9323508 | Flag change date and rename date |
-| 3 | HMM Copenhagen | 9863302 | Flag change date |
-| 3 | HMM Davao | 9308675 | Flag change date and rename date |
-| 3 | HMM Dhaka | 9658458 | Flag change date and rename date |
-| 3 | HMM Dream | 9637222 | Flag change date and rename date |
-| 3 | HMM Drive | 9637246 | Flag change date and rename date |
-| 3 | HMM Dublin | 9863314 | Flag change date |
-| 3 | HMM Gdansk | 9863326 | Flag change date |
-| 3 | HMM Hamburg | 9863338 | Flag change date |
-| 3 | HMM Harvest | 9712371 | Flag change date and rename date |
-| 3 | HMM Helsinki | 9863340 | Flag change date |
-| 3 | HMM Heritage | 9712369 | Flag change date and rename date |
-| 3 | HMM Le Havre | 9868314 | Flag change date |
-| 3 | HMM Manila | 9308663 | Flag change date and rename date |
-| 3 | HMM Mongla | 9658446 | Flag change date and rename date |
-| 3 | HMM Nuri | 9869162 | Flag change date |
-| 3 | HMM Oakland | 9385013 | Flag change date and rename date |
-| 3 | HMM Oslo | 9868326 | Flag change date |
-| 3 | HMM Pride | 9637260 | Flag change date and rename date |
-| 3 | HMM Raon | 9869215 | Flag change date |
-| 3 | HMM Rotterdam | 9868338 | Flag change date |
-| 3 | HMM Southampton | 9868340 | Flag change date |
-| 3 | HMM St Petersburg | 9868364 | Flag change date |
-| 3 | HMM Stockholm | 9868352 | Flag change date |
-| 3 | HMM Tacoma | 9385001 | Flag change date and rename date |
-| 3 | HMM Victory | 9637258 | Flag change date and rename date |
-| 3 | Seabreeze | 9472579 | Flag change date and rename date |
-| 4 | HMM Amethyst | 9944467 | Rename date |
-| 4 | HMM Hope | 9637234 | Rename date |
-| 4 | HMM Jakarta | 9323522 | Rename date |
-| 4 | HMM Paramount | 9625542 | Rename date |
-| 4 | HMM Platinum | 9637155 | Rename date |
-| 4 | HMM Premium | 9625530 | Rename date |
-| 4 | HMM Prestige | 9625528 | Rename date |
-| 4 | HMM Privilege | 9625554 | Rename date |
-| 5 | Haian Opus | 1019113 | New item: no flag history, MMSI or tonnage |
-| 5 | HMM Aquamarine | 9944479 | New item: no flag history, MMSI or tonnage |
-| 5 | HMM Blessing | 9742170 | New item: no flag history, MMSI or tonnage |
-| 5 | HMM Clover | 9998494 | New item: no flag history, MMSI or tonnage |
-| 5 | HMM Daon | 9869227 | New item: no flag history, MMSI or tonnage |
-| 5 | HMM Diamond | 9944481 | New item: no flag history, MMSI or tonnage |
-| 5 | HMM Emerald | 9944493 | New item: no flag history, MMSI or tonnage |
-| 5 | HMM Forest | 9998470 | New item: no flag history, MMSI or tonnage |
-| 5 | HMM Gaon | 9869174 | New item: no flag history, MMSI or tonnage |
-| 5 | HMM Garam | 9869186 | New item: no flag history, MMSI or tonnage |
-| 5 | HMM Garnet | 9944455 | New item: no flag history, MMSI or tonnage |
-| 5 | HMM Green | 9998468 | New item: no flag history, MMSI or tonnage |
-| 5 | HMM Harmony | 9981142 | New item: no flag history, MMSI or tonnage |
-| 5 | HMM Ivy | 1015961 | New item: no flag history, MMSI or tonnage |
-| 5 | HMM Jade | 9998523 | New item: no flag history, MMSI or tonnage |
-| 5 | HMM Juniper | 9998482 | New item: no flag history, MMSI or tonnage |
-| 5 | HMM Leaf | 1015959 | New item: no flag history, MMSI or tonnage |
-| 5 | HMM Master | 9981166 | New item: no flag history, MMSI or tonnage |
-| 5 | HMM Mir | 9869198 | New item: no flag history, MMSI or tonnage |
-| 5 | HMM Miracle | 9981154 | New item: no flag history, MMSI or tonnage |
-| 5 | HMM Ocean | 9976587 | New item: no flag history, MMSI or tonnage |
-| 5 | HMM Opal | 9955272 | New item: no flag history, MMSI or tonnage |
-| 5 | HMM Pearl | 9944508 | New item: no flag history, MMSI or tonnage |
-| 5 | HMM Peridot | 9955258 | New item: no flag history, MMSI or tonnage |
-| 5 | HMM Promise | 9742168 | New item: no flag history, MMSI or tonnage |
-| 5 | HMM Ruby | 9955246 | New item: no flag history, MMSI or tonnage |
-| 5 | HMM Sage | 9998509 | New item: no flag history, MMSI or tonnage |
-| 5 | HMM Sapphire | 9955260 | New item: no flag history, MMSI or tonnage |
-| 5 | HMM Sky | 9976599 | New item: no flag history, MMSI or tonnage |
-| 5 | HMM Topaz | 9955284 | New item: no flag history, MMSI or tonnage |
-| 5 | HMM Turquoise | 9955296 | New item: no flag history, MMSI or tonnage |
-| 5 | HMM Vancouver | 9463085 | New item: no flag history, MMSI or tonnage |
-| 5 | Hyundai Grace | 9330721 | New item: no flag history, MMSI or tonnage |
+| 1 | Hyundai Respect | 9475674 | Not on HMM list or company pages: current name, flag and manager |
+| 1 | Hyundai Smart | 9475686 | Not on HMM list or company pages: current name, flag and manager |
+| 1 | Hyundai Speed | 9475698 | Not on HMM list or company pages: current name, flag and manager |
+| 1 | Inferro | 9825415 | HMM is commercial manager only: owner and history |
+| 2 | HMM Algeciras | 9863297 | Flag change date |
+| 2 | HMM Bangkok | 9323510 | Flag change date and rename date |
+| 2 | HMM Cebu | 9312418 | Flag change date and rename date |
+| 2 | HMM Colombo | 9323508 | Flag change date and rename date |
+| 2 | HMM Copenhagen | 9863302 | Flag change date |
+| 2 | HMM Davao | 9308675 | Flag change date and rename date |
+| 2 | HMM Dhaka | 9658458 | Flag change date and rename date |
+| 2 | HMM Dream | 9637222 | Flag change date and rename date |
+| 2 | HMM Drive | 9637246 | Flag change date and rename date |
+| 2 | HMM Dublin | 9863314 | Flag change date |
+| 2 | HMM Gdansk | 9863326 | Flag change date |
+| 2 | HMM Hamburg | 9863338 | Flag change date |
+| 2 | HMM Harvest | 9712371 | Flag change date and rename date |
+| 2 | HMM Helsinki | 9863340 | Flag change date |
+| 2 | HMM Heritage | 9712369 | Flag change date and rename date |
+| 2 | HMM Le Havre | 9868314 | Flag change date |
+| 2 | HMM Manila | 9308663 | Flag change date and rename date |
+| 2 | HMM Mongla | 9658446 | Flag change date and rename date |
+| 2 | HMM Nuri | 9869162 | Flag change date |
+| 2 | HMM Oakland | 9385013 | Flag change date and rename date |
+| 2 | HMM Oslo | 9868326 | Flag change date |
+| 2 | HMM Pride | 9637260 | Flag change date and rename date |
+| 2 | HMM Raon | 9869215 | Flag change date |
+| 2 | HMM Rotterdam | 9868338 | Flag change date |
+| 2 | HMM Southampton | 9868340 | Flag change date |
+| 2 | HMM St Petersburg | 9868364 | Flag change date |
+| 2 | HMM Stockholm | 9868352 | Flag change date |
+| 2 | HMM Tacoma | 9385001 | Flag change date and rename date |
+| 2 | HMM Victory | 9637258 | Flag change date and rename date |
+| 2 | Seabreeze | 9472579 | Flag change date and rename date |
+| 3 | HMM Amethyst | 9944467 | Rename date |
+| 3 | HMM Hope | 9637234 | Rename date |
+| 3 | HMM Jakarta | 9323522 | Rename date |
+| 3 | HMM Paramount | 9625542 | Rename date |
+| 3 | HMM Platinum | 9637155 | Rename date |
+| 3 | HMM Premium | 9625530 | Rename date |
+| 3 | HMM Prestige | 9625528 | Rename date |
+| 3 | HMM Privilege | 9625554 | Rename date |
+| 4 | Haian Opus | 1019113 | New item: no flag history, MMSI or tonnage |
+| 4 | HMM Aquamarine | 9944479 | New item: no flag history, MMSI or tonnage |
+| 4 | HMM Blessing | 9742170 | New item: no flag history, MMSI or tonnage |
+| 4 | HMM Clover | 9998494 | New item: no flag history, MMSI or tonnage |
+| 4 | HMM Daon | 9869227 | New item: no flag history, MMSI or tonnage |
+| 4 | HMM Diamond | 9944481 | New item: no flag history, MMSI or tonnage |
+| 4 | HMM Emerald | 9944493 | New item: no flag history, MMSI or tonnage |
+| 4 | HMM Forest | 9998470 | New item: no flag history, MMSI or tonnage |
+| 4 | HMM Gaon | 9869174 | New item: no flag history, MMSI or tonnage |
+| 4 | HMM Garam | 9869186 | New item: no flag history, MMSI or tonnage |
+| 4 | HMM Garnet | 9944455 | New item: no flag history, MMSI or tonnage |
+| 4 | HMM Green | 9998468 | New item: no flag history, MMSI or tonnage |
+| 4 | HMM Harmony | 9981142 | New item: no flag history, MMSI or tonnage |
+| 4 | HMM Ivy | 1015961 | New item: no flag history, MMSI or tonnage |
+| 4 | HMM Jade | 9998523 | New item: no flag history, MMSI or tonnage |
+| 4 | HMM Juniper | 9998482 | New item: no flag history, MMSI or tonnage |
+| 4 | HMM Leaf | 1015959 | New item: no flag history, MMSI or tonnage |
+| 4 | HMM Master | 9981166 | New item: no flag history, MMSI or tonnage |
+| 4 | HMM Mir | 9869198 | New item: no flag history, MMSI or tonnage |
+| 4 | HMM Miracle | 9981154 | New item: no flag history, MMSI or tonnage |
+| 4 | HMM Ocean | 9976587 | New item: no flag history, MMSI or tonnage |
+| 4 | HMM Opal | 9955272 | New item: no flag history, MMSI or tonnage |
+| 4 | HMM Pearl | 9944508 | New item: no flag history, MMSI or tonnage |
+| 4 | HMM Peridot | 9955258 | New item: no flag history, MMSI or tonnage |
+| 4 | HMM Promise | 9742168 | New item: no flag history, MMSI or tonnage |
+| 4 | HMM Ruby | 9955246 | New item: no flag history, MMSI or tonnage |
+| 4 | HMM Sage | 9998509 | New item: no flag history, MMSI or tonnage |
+| 4 | HMM Sapphire | 9955260 | New item: no flag history, MMSI or tonnage |
+| 4 | HMM Sky | 9976599 | New item: no flag history, MMSI or tonnage |
+| 4 | HMM Topaz | 9955284 | New item: no flag history, MMSI or tonnage |
+| 4 | HMM Turquoise | 9955296 | New item: no flag history, MMSI or tonnage |
+| 4 | HMM Vancouver | 9463085 | New item: no flag history, MMSI or tonnage |
+| 4 | Hyundai Grace | 9330721 | New item: no flag history, MMSI or tonnage |
 
-Priority 2 decides which ships belong in the fleet. 3 and 4 date changes the batch leaves undated. 5 fills in new items.
+Priority 1 decides which ships belong in the fleet. 2 and 3 date changes the batch leaves undated. 4 fills in new items.
 
 ## Questions Equasis cannot answer
 
