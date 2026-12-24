@@ -100,16 +100,14 @@ Added to your Default environment during this review: `www.dfds.com`, `assets.ct
 
 ## IMO GISIS lookups
 
-[GISIS](https://gisis.imo.org) is the IMO's ship database (free login). It is worth pulling mainly for **flag history**, which the class registers mostly lack: 30 ships still have no start date on their current flag. It also shows call sign, MMSI, registered owner, gross tonnage and month of build. Name, flag and owner have a dropdown arrow that opens their dated history. **Open those before taking the screenshot.** Already looked up, with changes in the pending batch: Ark Futura, Aspendos, Assos, Britannia, Côte des Dunes, Côte des Flandres, Dardanelles, Dunkerque, Ephesus, Galata, Myra, Olympos, Pergamon, Selandia, Suecia, Zeugma and Ark Dania. Each IMO number links to the ship's page.
+[GISIS](https://gisis.imo.org) is the IMO's ship database (free login). It is worth pulling mainly for **flag history**, which the class registers mostly lack: 28 ships still have no start date on their current flag. It also shows call sign, MMSI, registered owner, gross tonnage and month of build. Name, flag and owner have a dropdown arrow that opens their dated history. **Open those before taking the screenshot.** Already looked up, with changes in the pending batch: Ark Futura, Aspendos, Assos, Britannia, Côte des Dunes, Côte des Flandres, Dardanelles, Dunkerque, Ephesus, Galata, Myra, Olympos, Pergamon, Selandia, Suecia, Zeugma, Ark Dania, Ark Germania and Artemis. Each IMO number links to the ship's page.
 
-### 1. No flag date (30)
+### 1. No flag date (28)
 
 The last column lists other gaps GISIS could fill.
 
 | Ship | IMO | Also missing |
 |---|---|---|
-| Ark Germania | [9609952](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9609952) | owner |
-| Artemis Seaways | [9293428](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9293428) | call sign, owner |
 | Athena Seaways | [9350680](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9350680) | owner |
 | Aura Seaways | [9851036](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9851036) | owner |
 | Begonia Seaways | [9262089](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9262089) | owner |
@@ -150,6 +148,7 @@ The last column lists other gaps GISIS could fill.
 | Tarifa Jet | [9150999](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9150999) | former names (Sicilia Jet, Pescara Jet) |
 
 The other 14 ships have a dated flag and nothing else that GISIS would add, apart from owner or build date.
+
 
 
 
