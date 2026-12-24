@@ -27,9 +27,9 @@ Stena Germanica, Forwarder and Hibernia have been pulled, and their flag histori
 
 - The current list (32 ships) matches the ships on Stena Line's own [fleet page](https://stenaline.com/about-us/our-ships/) except for one: **Mistral** (IMO 9183788), chartered from Godby Shipping, is missing.
 - I found no ship on the list that should come off, and no current flag that needs changing.
-- The batch is in `reports/next_quickstatements.txt`: 60 lines on 18 ships. It has **not** been run.
+- The batch of 60 lines on 18 ships has been run as [batch 91219](https://qs-dev.toolforge.org/batch/91219/) and verified: all 60 lines are on Wikidata.
 
-## What the batch does
+## What the batch did
 
 | Change | Ships |
 |---|---|
@@ -41,7 +41,7 @@ Stena Germanica, Forwarder and Hibernia have been pulled, and their flag histori
 | Changes the deprecated Stena Line operator and owner statements to normal rank, ended 17 November 2025 | Mega Serena (ex Stena Vision) |
 | Changes the deprecated Swedish flag to normal rank, ended June 2021, and adds the Cyprus period that followed | Mega Serena |
 
-It lints with no errors, and the preview shows no failing lines. It changes no current flag. The only change of current operator is Mistral's.
+It changed no current flag. The only change of current operator was Mistral's.
 
 ## Judgement calls
 
@@ -81,4 +81,5 @@ These ships are no longer in the fleet.
 
 ## Next
 
-Run the batch in QuickStatements 3 and send me the batch number, and I will verify it and re-run the spider.
+- Re-run the Stena Line spider so `data/wikidata/stena_line.csv` picks up Mistral.
+- After 31 December, end Mistral's Stena Line operator statement once its return is confirmed.
