@@ -1,6 +1,6 @@
 # MSC container fleet: what is left to find
 
-Updated 24 December 2026. This lists open questions only. `next_quickstatements.txt` (4 ships) is waiting to be run.
+Updated 24 December 2026. This lists open questions only. No QuickStatements are waiting to be run.
 
 In priority order:
 
