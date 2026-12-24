@@ -118,7 +118,7 @@ The column lists what Wikidata lacks and a class register usually holds. Fields 
 | Bureau Veritas | Caesarea Trader | 9117985 | Former names (Commodore Goodwill); yard number |
 | Bureau Veritas | Côte d'Albâtre | 9320128 | — |
 | Bureau Veritas | Kattegat | 9112765 | Former names (Maren Mols) |
-| Bureau Veritas | Marhaba Seaways | 9281322 | **Current name and flag (IACS still had the old name)**; port of registry |
+| Bureau Veritas | Marhaba Seaways | 9281322 | Checked on 24 December: the register still shows the pre-sale name, flag and owner |
 | Bureau Veritas | Seven Sisters | 9320130 | Yard number, port of registry |
 | Bureau Veritas | Tanger Express | 9112777 | — |
 | ABS | Hafnia Sea | 9357602 | Yard number |
