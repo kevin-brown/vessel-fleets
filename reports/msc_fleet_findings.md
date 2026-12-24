@@ -304,8 +304,8 @@ The batch ends the old flag with an unknown date. The EU emissions reports for 2
 
 ## What the batch does
 
-- **Sources:** four Equasis fleet lists (MSC Mediterranean Shipping Co, Geneva; MSC Shipmanagement Ltd; Mediterranean Shipping Co SRL; MSC Ship Management HK Ltd) 11 ship histories, and Costamare's fleet list.
-- **Coverage:** 869 ships from the lists plus the ship histories, with 53 new items.
+- **Sources:** four Equasis fleet lists (MSC Mediterranean Shipping Co, Geneva; MSC Shipmanagement Ltd; Mediterranean Shipping Co SRL; MSC Ship Management HK Ltd), 11 ship histories, and Costamare's fleet list.
+- **Coverage:** 892 ships from the lists plus the ship histories, with 53 new items.
 - **Changes:** 392 renames, 210 flags ended and replaced, 58 previous operators ended.
 - **Hong Kong list:** 6 entries. Five MSC ships are in the batch; GOLD HOSHI, a car carrier, is not.
 
