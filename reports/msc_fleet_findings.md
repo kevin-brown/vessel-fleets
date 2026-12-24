@@ -1,6 +1,6 @@
 # MSC container fleet: findings
 
-Updated 24 December 2026. Batches [91056](https://qs-dev.toolforge.org/batch/91056/) and [91080](https://qs-dev.toolforge.org/batch/91080/) have run. A new `next_quickstatements.txt` for twelve ships is waiting to be run.
+Updated 24 December 2026. Batches [91056](https://qs-dev.toolforge.org/batch/91056/) and [91080](https://qs-dev.toolforge.org/batch/91080/) have run. A new `next_quickstatements.txt` for 22 ships is waiting to be run.
 
 ## How complete the list is
 
@@ -23,29 +23,21 @@ The [DNV Vessel Register](https://vesselregister.dnv.com) shows MSC Bari, Genova
 
 DNV shows the former MSC Alessia (9225653) as ALESSIA, managed by NSB, under the Liberian flag. The file renames it and replaces its Portuguese flag and call sign. It has no operator on Wikidata, and none is added.
 
+Ten more DNV records came in. Seven of those ships have dropped their MSC names: Navios Nerine (was MSC Atlanta), Santa Loretta (MSC Bruxelles), Matson Waikiki (MSC Cordoba), Madrid Express (MSC Fabiola), Southampton Express (MSC Faustina), Ilona (MSC Ilona) and Santa Vanessa (MSC Tokyo). The file renames them in labels and official names. None has MSC as operator on Wikidata. DNV shows only the new name, so where Wikidata had no official name statement for the old one, the ended statement rests on the old label. Etoile, MSC Athens and MSC Athos gain flags. DNV's tonnage differs from Wikidata's for MSC Fabiola, MSC Faustina (141,328 against 140,259), MSC Athens and MSC Athos (96,262 against 95,390), which are unchanged.
+
 MSC Elsa 3 sank on 25 May 2025 ([gCaptain](https://gcaptain.com/containership-msc-elsa-3-sinks-off-indias-coast-all-24-crew-rescued/)). Wikidata already recorded the sinking, dated 23 May, the day it left port. The file corrects the date, adds its retirement and ends MSC Shipmanagement as operator.
 
 ## Class register pulls
 
-**47 ships** to pull, grouped by class society. The class comes from [IACS Vessels in Class](https://iacs.org.uk/membership/vessels-in-class), snapshot of 17 December 2026. 29 of the ships are new leads: they have MSC names in that file but are not in our pull. Cruise ships are left out, but a lead may still be a car carrier or another non-cargo ship, or carry an out-of-date name. 28 of the 29 already have a Wikidata item without MSC as current operator.
+**37 ships** to pull, grouped by class society. The class comes from [IACS Vessels in Class](https://iacs.org.uk/membership/vessels-in-class), snapshot of 17 December 2026. 29 of the ships are new leads: they have MSC names in that file but are not in our pull. Cruise ships are left out, but a lead may still be a car carrier or another non-cargo ship, or carry an out-of-date name. 28 of the 29 already have a Wikidata item without MSC as current operator.
 
 For each ship, send whatever the register shows: current and former names, flag and port of registry, owner and manager, class status, and any dates. Search by IMO number. Within each register, ships are in priority order. "Name in IACS file" is shown only where it differs; some of those are older names.
 
-### DNV (17)
+### DNV (7)
 
 | IMO | Ship | To settle | Name in IACS file | Class status |
 |---|---|---|---|---|
-| 9345972 | MSC Atlanta | Still MSC under another name? | NAVIOS NERINE |  |
-| 9290567 | MSC Bruxelles | Still MSC under another name? | SANTA LORETTA |  |
-| 9349801 | MSC Cordoba | Still MSC under another name? | Conti Cordoba |  |
-| 9447847 | MSC Fabiola | Still MSC under another name? | MADRID EXPRESS |  |
-| 9447885 | MSC Faustina | Still MSC under another name? | SOUTHAMPTON EXPRESS |  |
-| 9225641 | MSC Ilona | Still MSC under another name? | ILONA |  |
-| 9295361 | MSC Tokyo | Still MSC under another name? | SANTA VANESSA |  |
 | 9289116 | MSC Rita | Fate: scrapped or lost? |  |  |
-| 9301469 | Etoile | Flag |  |  |
-| 9618305 | MSC Athens | Flag |  |  |
-| 9618317 | MSC Athos | Flag |  |  |
 | 8512906 | MSC ADELE | Not in our pull: an MSC ship? |  |  |
 | 8521402 | MSC ANNAMARIA | Not in our pull: an MSC ship? |  |  |
 | 8512891 | MSC AUGUSTA | Not in our pull: an MSC ship? |  |  |
