@@ -1,6 +1,6 @@
 # DFDS fleet: lookups left
 
-From Wikidata on 24 December 2026, after [batch 91265](https://qs-dev.toolforge.org/batch/91265/). "Missing" has no value; "Needs a source" has a value with no reference.
+From Wikidata on 24 December 2026, after [batch 91265](https://qs-dev.toolforge.org/batch/91265/). "Missing" has no value; "Needs a source" has a value with no reference. Lookups covered by the pending batch in `reports/next_quickstatements.txt` are left out.
 
 ## Lloyd's Register (38)
 
