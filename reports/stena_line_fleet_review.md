@@ -2,11 +2,11 @@
 
 ## To look up in class registers
 
-11 of the 34 ships still need something from the register of their classification society. Classes are from the [IACS vessels in class](https://iacs.org.uk/membership/vessels-in-class) file of 17 December 2026. The DNV and RINA pages read so far show no MMSI, so a missing MMSI is noted but not counted.
+8 of the 34 ships still need something from the register of their classification society. Classes are from the [IACS vessels in class](https://iacs.org.uk/membership/vessels-in-class) file of 17 December 2026. The DNV and RINA pages read so far show no MMSI, so a missing MMSI is noted but not counted.
 
 These registers generally do not date flag changes, so they are unlikely to fill the flag date gaps: an earlier period for Stena Hibernia (the GISIS batch filled the other gaps).
 
-### Lloyd's Register (11)
+### Lloyd's Register (8)
 
 | Ship | IMO | To look up |
 |---|---|---|
@@ -14,13 +14,10 @@ These registers generally do not date flag changes, so they are unlikely to fill
 | Stena Britannica | 9419175 | port of registry |
 | Stena Flavia | 9417919 | port of registry |
 | Stena Hibernia | 9121637 | yard number |
-| Stena Hollandica | 9419163 | official name |
 | Stena Jutlandica | 9125944 | port of registry |
 | Stena Scotia | 9121625 | port of registry, builder |
 | Stena Superfast VII | 9198941 | port of registry |
 | Stena Superfast VIII | 9198953 | port of registry |
-| Stena Transit | 9469388 | official name |
-| Stena Transporter | 9469376 | official name |
 
 ## Other ships
 
@@ -42,10 +39,13 @@ These registers generally do not date flag changes, so they are unlikely to fill
 | Stena Baltica | 9329851 | Lloyd's Register | nothing missing |
 | Stena Forerunner | 9227259 | Lloyd's Register | nothing missing |
 | Stena Germanica | 9145176 | Lloyd's Register | nothing missing |
+| Stena Hollandica | 9419163 | Lloyd's Register | nothing missing |
 | Stena Nordica | 9215505 | Lloyd's Register | nothing missing |
 | Stena Scandica | 9329849 | Lloyd's Register | nothing missing |
 | Stena Scandinavica | 9235517 | Lloyd's Register | nothing missing |
 | Stena Spirit | 7907661 | Lloyd's Register | nothing missing |
+| Stena Transit | 9469388 | Lloyd's Register | nothing missing |
+| Stena Transporter | 9469376 | Lloyd's Register | nothing missing |
 | Mega Serena (former) | 7907659 | RINA | updated from the register |
 | Stena Forwarder | 9645396 | RINA | updated from the register |
 | Stena Horizon | 9332559 | RINA | updated from the register; Danish port of registry not on RINA yet |
