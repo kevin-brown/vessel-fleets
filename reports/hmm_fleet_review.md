@@ -2,26 +2,18 @@
 
 ## Ships that would benefit from a class register pull
 
-53 ships, grouped by the register to search. Within each, the ships missing the most come first. "Everything" means all of: call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date.
+45 ships, grouped by the register to search. Within each, the ships missing the most come first. "Everything" means all of: call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date.
 
 | Register | Ships |
 |---|--:|
-| Korean Register | 49 |
+| Korean Register | 41 |
 | Lloyd's Register | 4 |
 
 ### Korean Register
 
 | Ship | IMO | Missing |
 |---|---|---|
-| HMM Hanul | 9869239 | call sign, gross tonnage, deadweight, length, beam, builder, yard number |
-| HMM Hanbada | 9869203 | call sign, gross tonnage, deadweight, beam, yard number |
-| HMM Nuri | 9869162 | deadweight, beam, builder, yard number |
-| HMM Paramount | 9625542 | call sign, beam, builder, yard number |
-| HMM Platinum | 9637155 | call sign, beam, builder, yard number |
-| HMM Premium | 9625530 | call sign, beam, builder, yard number (also classed by Lloyd's Register) |
-| HMM Prestige | 9625528 | call sign, beam, builder, yard number (also classed by Lloyd's Register) |
 | HMM Privilege | 9625554 | call sign, beam, builder, yard number |
-| Hyundai Dynasty | 9347578 | deadweight, beam, builder, yard number |
 | HMM Bangkok | 9323510 | deadweight, beam, yard number |
 | HMM Colombo | 9323508 | deadweight, beam, yard number |
 | HMM Davao | 9308675 | beam, builder, yard number |
@@ -340,9 +332,11 @@ Run as [batch 91273](https://qs-dev.toolforge.org/batch/91273/): 260 lines on 26
 
 ## Korean Register batch, pending
 
-`next_quickstatements.txt`: 220 lines on 17 ships: HMM Harmony, Jade, Juniper, Master, Mir, Miracle, Opal, Pearl, Peridot, Promise, Ruby, Sage, Sapphire, Topaz, Turquoise, Vancouver and Hyundai Grace. Not yet run.
+`next_quickstatements.txt`: 327 lines on 25 ships: HMM Harmony, Jade, Juniper, Master, Mir, Miracle, Opal, Pearl, Peridot, Promise, Ruby, Sage, Sapphire, Topaz, Turquoise, Vancouver, Hyundai Grace, Hanul, Hanbada, Nuri, Paramount, Platinum, Premium, Prestige and Hyundai Dynasty. Not yet run.
 
 - **Depth** is left out for HMM Ruby and Sapphire (the register gives 22.34 m as moulded depth, the registered figure; sister ships show 27.90 m) and HMM Vancouver (moulded 19.40 m against a registered 24.30 m).
+- **Older items:** unreferenced year-only build dates are replaced on six ships; the referenced ones on Nuri and Hyundai Dynasty stay beside the exact date. Old call signs on Nuri and Dynasty, and Nuri's Monrovia registry, are ended with unknown dates. Slightly different lengths, drafts and Platinum's deadweight are left alone.
+- **HMM Nuri gross tonnage:** Wikidata has 113,000, cited to a port website; the register's 152,003 is added beside it.
 - **HMM Master:** the register shows net tonnage 0, so none is added.
 - **TEU** is from HMM's list, which gives Jade 8,688 and Juniper 8,548 against 8,540 for other ships of the class.
 
@@ -410,8 +404,8 @@ The last column is what Wikidata still lacks and a classification society's regi
 | HMM GDANSK | 9863326 | 23,964 | South Korea | 2019 | Q104380655 | owner, flag | Korean Register | beam |
 | HMM GREEN | 9998468 | 8,540 | Panama | 2024 | new | create | Korean Register | — |
 | HMM HAMBURG | 9863338 | 23,964 | South Korea | 2019 | Q104380656 | owner, flag | Korean Register | beam |
-| HMM HANBADA | 9869203 | 16,010 | South Korea | 2021 | Q111413194 | operator, owner, flag | Korean Register | call sign, gross tonnage, deadweight, beam, yard number |
-| HMM HANUL | 9869239 | 16,010 | South Korea | 2021 | Q113382998 | operator, owner, flag | Korean Register | call sign, gross tonnage, deadweight, length, beam, builder, yard number |
+| HMM HANBADA | 9869203 | 16,010 | South Korea | 2021 | Q111413194 | operator, owner, flag | Korean Register | in next batch |
+| HMM HANUL | 9869239 | 16,010 | South Korea | 2021 | Q113382998 | operator, owner, flag | Korean Register | in next batch |
 | HMM HARMONY | 9981142 | 1,875 | Panama | 2024 | new | create | Korean Register | in next batch |
 | HMM HARVEST | 9712371 | 1,808 | South Korea | 2015 | Q104035131 | operator, owner, flag, name | Korean Register | beam, builder, yard number |
 | HMM HELSINKI | 9863340 | 23,964 | South Korea | 2020 | Q104380657 | owner, flag | Korean Register | beam, yard number |
@@ -428,17 +422,17 @@ The last column is what Wikidata still lacks and a classification society's regi
 | HMM MIR | 9869198 | 16,010 | South Korea | 2021 | new | create | Korean Register | in next batch |
 | HMM MIRACLE | 9981154 | 1,875 | Panama | 2024 | new | create | Korean Register | in next batch |
 | HMM MONGLA | 9658446 | 2,194 | South Korea | 2013 | Q84263896 | operator, owner, flag, name | Korean Register | beam |
-| HMM NURI | 9869162 | 16,010 | South Korea | 2021 | Q107073476 | operator, owner, flag | Korean Register | deadweight, beam, builder, yard number |
+| HMM NURI | 9869162 | 16,010 | South Korea | 2021 | Q107073476 | operator, owner, flag | Korean Register | in next batch |
 | HMM OAKLAND | 9385013 | 6,266 | South Korea | 2009 | Q85976754 | operator, owner, flag, name | Korean Register | beam |
 | HMM OCEAN | 9976587 | 7,718 | Liberia | 2025 | new | create | DNV | — |
 | HMM OPAL | 9955272 | 13,253 | Liberia | 2023 | new | create | Korean Register | in next batch |
 | HMM OSLO | 9868326 | 23,820 | South Korea | 2019 | Q101934970 | owner, flag | Korean Register | deadweight, beam |
-| HMM PARAMOUNT | 9625542 | 5,023 | Liberia | 2013 | Q117027908 | operator, name | Korean Register | call sign, beam, builder, yard number |
+| HMM PARAMOUNT | 9625542 | 5,023 | Liberia | 2013 | Q117027908 | operator, name | Korean Register | in next batch |
 | HMM PEARL | 9944508 | 13,792 | Liberia | 2023 | new | create | Korean Register | in next batch |
 | HMM PERIDOT | 9955258 | 13,253 | Liberia | 2024 | new | create | Korean Register | in next batch |
-| HMM PLATINUM | 9637155 | 5,023 | Liberia | 2013 | Q117028162 | operator, name | Korean Register | call sign, beam, builder, yard number |
-| HMM PREMIUM | 9625530 | 5,023 | Liberia | 2013 | Q117027907 | operator, name | Korean Register and Lloyd's Register | call sign, beam, builder, yard number |
-| HMM PRESTIGE | 9625528 | 5,023 | Liberia | 2013 | Q117027906 | operator, name | Korean Register and Lloyd's Register | call sign, beam, builder, yard number |
+| HMM PLATINUM | 9637155 | 5,023 | Liberia | 2013 | Q117028162 | operator, name | Korean Register | in next batch |
+| HMM PREMIUM | 9625530 | 5,023 | Liberia | 2013 | Q117027907 | operator, name | Korean Register and Lloyd's Register | in next batch |
+| HMM PRESTIGE | 9625528 | 5,023 | Liberia | 2013 | Q117027906 | operator, name | Korean Register and Lloyd's Register | in next batch |
 | HMM PRIDE | 9637260 | 13,154 | South Korea | 2014 | Q17513516 | operator, owner, flag, name | Korean Register | deadweight, beam |
 | HMM PRIVILEGE | 9625554 | 5,023 | Liberia | 2013 | Q117027909 | operator, name | Korean Register | call sign, beam, builder, yard number |
 | HMM PROMISE | 9742168 | 11,167 | South Korea | 2018 | new | create | Korean Register | in next batch |
@@ -458,7 +452,7 @@ The last column is what Wikidata still lacks and a classification society's regi
 | HMM VICTORY | 9637258 | 13,154 | South Korea | 2014 | Q117028164 | operator, owner, flag, name | Korean Register | call sign, beam, yard number |
 | HYUNDAI BRAVE | 9346304 | 8,566 | Marshall Islands | 2008 | Q5962552 | operator | Korean Register | deadweight, beam |
 | HYUNDAI COURAGE | 9347542 | 8,566 | Marshall Islands | 2008 | Q105765372 | operator | Korean Register | beam, builder, yard number |
-| HYUNDAI DYNASTY | 9347578 | 4,571 | Marshall Islands | 2008 | Q101899355 | operator | Korean Register | deadweight, beam, builder, yard number |
+| HYUNDAI DYNASTY | 9347578 | 4,571 | Marshall Islands | 2008 | Q101899355 | operator | Korean Register | in next batch |
 | HYUNDAI FAITH | 9347554 | 8,566 | Marshall Islands | 2008 | Q83639875 | operator | Korean Register | deadweight, beam, yard number |
 | HYUNDAI FORCE | 9347566 | 8,566 | Marshall Islands | 2008 | Q83601761 | operator | Korean Register | deadweight, beam, yard number |
 | HYUNDAI FORWARD | 9330707 | 4,467 | Marshall Islands | 2007 | Q105764737 | operator | Korean Register | beam |
