@@ -19,6 +19,8 @@ The roster is DFDS's [fleet list at year-end 2025](https://assets.ctfassets.net/
 - **Duplicates:** merged by hand. Q83568182 now redirects to Q5635933 (Tarifa Jet), and Q142865618 to Q83631322 (Begonia Seaways).
 - **Follow-up (5 lines):** run as [batch 91222](https://qs-dev.toolforge.org/batch/91222/) and confirmed through the Wikidata Query Service. The *Begonia Seaways* label is restored and the undated Cyprus flag on Tarifa Jet is gone.
 
+- **Eos and Sirena Seaways (17 lines):** from the RINA register, run as [batch 91240](https://qs-dev.toolforge.org/batch/91240/) and confirmed through the Wikidata Query Service.
+
 ## Optional
 
 The Wikimedia category item [Q83945050](https://www.wikidata.org/wiki/Q83945050) carries Caesarea Trader's IMO number (9117985). Removing that statement by hand would stop IMO searches returning two items.
@@ -39,7 +41,6 @@ Already correctly off the list: Optima Seaways (sold, now *Pan Mariam*), Cappado
 ## Not done
 
 - **Flag and owner history** was not checked ship by ship. Many current flags on Wikidata have no start date.
-- **Sirena Seaways:** its current operator statement still has no source. It shares a value with an older statement, so a batch line would land on the wrong one.
 - **Hafnia Sea** started with DFDS Tor Line in May 2008; Wikidata starts DFDS in 2011. Left as is.
 - **Former ships:** Nordic Pearl still has *Pearl Seaways* as its official name, and the ex-Cappadocia Seaways item is still called *Und Atilim*. Neither affects the DFDS list.
 
@@ -108,11 +109,11 @@ The column lists what Wikidata lacks and a class register usually holds. Fields 
 | RINA | Athena Seaways | 9350680 | — |
 | RINA | Belgia Seaways | 9188233 | Port of registry |
 | RINA | Ciudad de Valencia | 9869722 | Yard number |
-| RINA | Eos | 9132014 | Checked on 24 December; changes are in the pending batch |
+| RINA | Eos | 9132014 | Done ([batch 91240](https://qs-dev.toolforge.org/batch/91240/)) |
 | RINA | King Seaways | 8502406 | — |
 | RINA | Princess Seaways | 8502391 | — |
 | RINA | Regina Seaways | 9458535 | — |
-| RINA | Sirena Seaways | 9212163 | Checked on 24 December; changes are in the pending batch |
+| RINA | Sirena Seaways | 9212163 | Done ([batch 91240](https://qs-dev.toolforge.org/batch/91240/)) |
 | RINA | Victoria Seaways | 9350721 | — |
 | Bureau Veritas | Caesarea Trader | 9117985 | Former names (Commodore Goodwill); yard number |
 | Bureau Veritas | Côte d'Albâtre | 9320128 | — |
