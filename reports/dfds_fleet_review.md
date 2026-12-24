@@ -1,10 +1,6 @@
 # DFDS fleet: what is left
 
-## 1. Run the batch
-
-`reports/next_quickstatements.txt` removes 16 unsourced lengths that differ from a sourced one. Send me the batch link afterwards.
-
-## 2. GISIS lookups (4)
+## 1. GISIS lookups (4)
 
 Sign in to GISIS, then open each IMO link. Open the name, flag and owner dropdowns.
 
@@ -15,7 +11,7 @@ Sign in to GISIS, then open each IMO link. Open the name, flag and owner dropdow
 | Hafnia Sea | [9357602](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9357602) | owner, MMSI |
 | Regina Seaways | [9458535](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9458535) | flag, owner, call sign, MMSI |
 
-## 3. No source found yet
+## 2. No source found yet
 
 | Missing or unsourced | Ships |
 |---|---|
