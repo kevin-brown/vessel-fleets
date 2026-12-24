@@ -2,23 +2,17 @@
 
 ## Ships that would benefit from a class register pull
 
-76 ships, grouped by the register to search. Within each, the ships missing the most come first. "Everything" means all of: call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date.
+70 ships, grouped by the register to search. Within each, the ships missing the most come first. "Everything" means all of: call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date.
 
 | Register | Ships |
 |---|--:|
-| Korean Register | 72 |
+| Korean Register | 66 |
 | Lloyd's Register | 4 |
 
 ### Korean Register
 
 | Ship | IMO | Missing |
 |---|---|---|
-| HMM Emerald | 9944493 | Everything |
-| HMM Forest | 9998470 | Everything |
-| HMM Gaon | 9869174 | Everything |
-| HMM Garam | 9869186 | Everything |
-| HMM Garnet | 9944455 | Everything |
-| HMM Green | 9998468 | Everything |
 | HMM Harmony | 9981142 | Everything |
 | HMM Jade | 9998523 | Everything |
 | HMM Juniper | 9998482 | Everything |
@@ -350,7 +344,7 @@ Already pulled, or not shown there. These need a statement from the company or a
 
 ## DNV ID and measurement batch
 
-`next_quickstatements.txt`: 180 lines: the 13 ships with register screenshots, Lorraine, HMM Aquamarine and HMM Blessing from IMO GISIS, and HMM Amethyst, Aquamarine, Blessing, Clover, Daon and Diamond from the Korean Register. Previewed with no failures, not yet run.
+`next_quickstatements.txt`: 260 lines: the 13 ships with register screenshots, Lorraine, HMM Aquamarine and HMM Blessing from IMO GISIS, and HMM Amethyst, Aquamarine, Blessing, Clover, Daon, Diamond, Emerald, Forest, Gaon, Garam, Garnet and Green from the Korean Register. Previewed with no failures, not yet run.
 
 - **DNV IDs** for HMM Ivy, Leaf, Ocean and Sky. The six Seaspan ships and Marina One already had theirs.
 - **Net tonnage, depth, draft** from the register records, and **TEU** from HMM's list.
@@ -358,7 +352,7 @@ Already pulled, or not shown there. These need a statement from the company or a
 - **Seaspan build dates:** DNV's exact date is added beside the year-only value cited to ONE's fleet list, which stays.
 - **Lorraine (GISIS):** Liberia and the name dated June 2006, former name Cape Mayor (2006), call sign and MMSI. An unreferenced 2006 service entry is replaced by June 2006.
 - **GISIS:** also dates Haian Opus's Panama flag from July 2024 and adds its MMSI. HMM Blessing gets its Marshall Islands period (May 2018 to February 2022); its pre-delivery name Monet is an alias only. HMM Aquamarine's build month is April 2024, though HMM's list says August 2023.
-- **Korean Register:** moulded depth is taken from the rule dimensions (27.90 m), and its exact build dates replace the GISIS months for Aquamarine and Blessing. Blessing and Daon also get their Korean names as labels.
+- **Korean Register:** moulded depth is taken from the rule dimensions (27.90 m), and its exact build dates replace the GISIS months for Aquamarine and Blessing. Blessing, Daon, Gaon and Garam also get their Korean names as labels.
 - **Not added:** existing draft and length values that differ slightly from the register, owners and managers.
 
 ## Class register batch
@@ -417,13 +411,13 @@ The last column is what Wikidata still lacks and a classification society's regi
 | HMM DREAM | 9637222 | 13,154 | South Korea | 2014 | Q52380564 | operator, owner, flag, name | Korean Register | deadweight, beam |
 | HMM DRIVE | 9637246 | 13,154 | South Korea | 2014 | Q52380567 | operator, owner, flag, name | Korean Register | deadweight, beam |
 | HMM DUBLIN | 9863314 | 23,964 | South Korea | 2019 | Q101934864 | owner, flag | Korean Register | deadweight, beam |
-| HMM EMERALD | 9944493 | 13,792 | Liberia | 2023 | new | create | Korean Register | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
-| HMM FOREST | 9998470 | 8,540 | Panama | 2025 | new | create | Korean Register | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
-| HMM GAON | 9869174 | 16,010 | South Korea | 2021 | new | create | Korean Register | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
-| HMM GARAM | 9869186 | 16,010 | South Korea | 2021 | new | create | Korean Register | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
-| HMM GARNET | 9944455 | 13,792 | Liberia | 2024 | new | create | Korean Register | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
+| HMM EMERALD | 9944493 | 13,792 | Liberia | 2023 | new | create | Korean Register | in next batch |
+| HMM FOREST | 9998470 | 8,540 | Panama | 2025 | new | create | Korean Register | in next batch |
+| HMM GAON | 9869174 | 16,010 | South Korea | 2021 | new | create | Korean Register | in next batch |
+| HMM GARAM | 9869186 | 16,010 | South Korea | 2021 | new | create | Korean Register | in next batch |
+| HMM GARNET | 9944455 | 13,792 | Liberia | 2024 | new | create | Korean Register | in next batch |
 | HMM GDANSK | 9863326 | 23,964 | South Korea | 2019 | Q104380655 | owner, flag | Korean Register | beam |
-| HMM GREEN | 9998468 | 8,540 | Panama | 2024 | new | create | Korean Register | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
+| HMM GREEN | 9998468 | 8,540 | Panama | 2024 | new | create | Korean Register | in next batch |
 | HMM HAMBURG | 9863338 | 23,964 | South Korea | 2019 | Q104380656 | owner, flag | Korean Register | beam |
 | HMM HANBADA | 9869203 | 16,010 | South Korea | 2021 | Q111413194 | operator, owner, flag | Korean Register | call sign, gross tonnage, deadweight, beam, yard number |
 | HMM HANUL | 9869239 | 16,010 | South Korea | 2021 | Q113382998 | operator, owner, flag | Korean Register | call sign, gross tonnage, deadweight, length, beam, builder, yard number |
