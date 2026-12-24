@@ -49,3 +49,30 @@ REMOVE_QUAL|Q84255717|P793|Q30880545|P585|+2025-05-23T00:00:00Z/11
 Q84255717|P793|Q30880545|P585|+2025-05-25T00:00:00Z/11|S854|"https://gcaptain.com/containership-msc-elsa-3-sinks-off-indias-coast-all-24-crew-rescued/"|S1476|en:"Containership MSC ELSA 3 Sinks Off Indian Coast, All 24 Crew Rescued"|S577|+2025-05-25T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
 Q84255717|P730|+2025-05-25T00:00:00Z/11|S854|"https://gcaptain.com/containership-msc-elsa-3-sinks-off-indias-coast-all-24-crew-rescued/"|S1476|en:"Containership MSC ELSA 3 Sinks Off Indian Coast, All 24 Crew Rescued"|S577|+2025-05-25T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
 Q84255717|P137|Q57315556|P582|+2025-05-25T00:00:00Z/11|S854|"https://gcaptain.com/containership-msc-elsa-3-sinks-off-indias-coast-all-24-crew-rescued/"|S1476|en:"Containership MSC ELSA 3 Sinks Off Indian Coast, All 24 Crew Rescued"|S577|+2025-05-25T00:00:00Z/11|S813|+2026-12-24T00:00:00Z/11
+Q83490464|P5006|"G115922"|S854|"https://vesselregister.dnv.com/vesselregister/details/G115922"|S1476|en:"DNV Vessel Register: MSC TRIESTE (IMO 9484479)"|S813|+2026-12-24T00:00:00Z/11
+Q83490464|P458|"9484479"|S854|"https://vesselregister.dnv.com/vesselregister/details/G115922"|S1476|en:"DNV Vessel Register: MSC TRIESTE (IMO 9484479)"|S813|+2026-12-24T00:00:00Z/11
+Q83490464|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/G115922"|S1476|en:"DNV Vessel Register: MSC TRIESTE (IMO 9484479)"|S813|+2026-12-24T00:00:00Z/11
+Q83490464|P2317|"9HA3459"|S854|"https://vesselregister.dnv.com/vesselregister/details/G115922"|S1476|en:"DNV Vessel Register: MSC TRIESTE (IMO 9484479)"|S813|+2026-12-24T00:00:00Z/11
+Q83490464|P1093|143521|S854|"https://vesselregister.dnv.com/vesselregister/details/G115922"|S1476|en:"DNV Vessel Register: MSC TRIESTE (IMO 9484479)"|S813|+2026-12-24T00:00:00Z/11
+Q83490464|P1448|mul:"MSC Trieste"|S854|"https://vesselregister.dnv.com/vesselregister/details/G115922"|S1476|en:"DNV Vessel Register: MSC TRIESTE (IMO 9484479)"|S813|+2026-12-24T00:00:00Z/11
+Q83631047|P5006|"G115396"|S854|"https://vesselregister.dnv.com/vesselregister/details/G115396"|S1476|en:"DNV Vessel Register: MSC VIGO (IMO 9480227)"|S813|+2026-12-24T00:00:00Z/11
+Q83631047|P458|"9480227"|S854|"https://vesselregister.dnv.com/vesselregister/details/G115396"|S1476|en:"DNV Vessel Register: MSC VIGO (IMO 9480227)"|S813|+2026-12-24T00:00:00Z/11
+Q83631047|P8047|Q183|S854|"https://vesselregister.dnv.com/vesselregister/details/G115396"|S1476|en:"DNV Vessel Register: MSC VIGO (IMO 9480227)"|S813|+2026-12-24T00:00:00Z/11
+Q83631047|P2317|"DITL2"|S854|"https://vesselregister.dnv.com/vesselregister/details/G115396"|S1476|en:"DNV Vessel Register: MSC VIGO (IMO 9480227)"|S813|+2026-12-24T00:00:00Z/11
+Q83631047|P1093|61870|S854|"https://vesselregister.dnv.com/vesselregister/details/G115396"|S1476|en:"DNV Vessel Register: MSC VIGO (IMO 9480227)"|S813|+2026-12-24T00:00:00Z/11
+Q83631047|P1448|mul:"MSC Vigo"|S854|"https://vesselregister.dnv.com/vesselregister/details/G115396"|S1476|en:"DNV Vessel Register: MSC VIGO (IMO 9480227)"|S813|+2026-12-24T00:00:00Z/11
+Q83632205|Len|"Alessia"
+Q83632205|Lde|"Alessia"
+Q83632205|Lga|"Alessia"
+Q83632205|Aen|"MSC Alessia"
+Q83632205|Ade|"MSC Alessia"
+Q83632205|Aga|"MSC Alessia"
+Q83632205|P5006|"G94796"|S854|"https://vesselregister.dnv.com/vesselregister/details/G94796"|S1476|en:"DNV Vessel Register: ALESSIA (IMO 9225653)"|S813|+2026-12-24T00:00:00Z/11
+Q83632205|P458|"9225653"|S854|"https://vesselregister.dnv.com/vesselregister/details/G94796"|S1476|en:"DNV Vessel Register: ALESSIA (IMO 9225653)"|S813|+2026-12-24T00:00:00Z/11
+Q83632205|P1093|75590|S854|"https://vesselregister.dnv.com/vesselregister/details/G94796"|S1476|en:"DNV Vessel Register: ALESSIA (IMO 9225653)"|S813|+2026-12-24T00:00:00Z/11
+Q83632205|P1448|en:"Alessia"|S854|"https://vesselregister.dnv.com/vesselregister/details/G94796"|S1476|en:"DNV Vessel Register: ALESSIA (IMO 9225653)"|S813|+2026-12-24T00:00:00Z/11
+Q83632205|P8047|Q1014|S854|"https://vesselregister.dnv.com/vesselregister/details/G94796"|S1476|en:"DNV Vessel Register: ALESSIA (IMO 9225653)"|S813|+2026-12-24T00:00:00Z/11
+Q83632205|P2317|"D5YJ5"|S854|"https://vesselregister.dnv.com/vesselregister/details/G94796"|S1476|en:"DNV Vessel Register: ALESSIA (IMO 9225653)"|S813|+2026-12-24T00:00:00Z/11
+Q83632205|P1448|mul:"MSC Alessia"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G94796"|S1476|en:"DNV Vessel Register: ALESSIA (IMO 9225653)"|S813|+2026-12-24T00:00:00Z/11
+Q83632205|P8047|Q45|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G94796"|S1476|en:"DNV Vessel Register: ALESSIA (IMO 9225653)"|S813|+2026-12-24T00:00:00Z/11
+Q83632205|P2317|"CQIH5"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G94796"|S1476|en:"DNV Vessel Register: ALESSIA (IMO 9225653)"|S813|+2026-12-24T00:00:00Z/11
