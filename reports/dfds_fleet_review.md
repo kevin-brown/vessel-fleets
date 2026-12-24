@@ -47,16 +47,6 @@ Look up on [LR ships in class](https://www.lr.org/en/about-us/who-we-are/lr-ship
 | Suecia Seaways | 9153020 | – | port, builder |
 | Sumela Seaways | 9356749 | – | port, yard no., builder, length |
 
-## DNV (1)
-
-Look up on [DNV Vessel Register](https://vesselregister.dnv.com/) with **Yard** and **Dimensions** open.
-
-| Ship | IMO | Missing | Needs a source |
-|---|---|---|---|
-| Côte des Dunes | 9232527 | – | yard no., builder, length |
-
-Ten other DNV ships and the five Bureau Veritas ships are in the batch in `reports/next_quickstatements.txt`, not yet run. Transporter needed nothing from DNV.
-
 ## RINA (9)
 
 Look up on [RINA register](https://www.leonardoinfo.com/).
@@ -99,6 +89,7 @@ Not yet looked up on [GISIS](https://gisis.imo.org). Open the name, flag and own
 
 ## Looked up, still unsettled
 
+- **Côte des Dunes** (9232527): DNV names the builder STX Finland, a later name for Aker Finnyards, which Wikidata has with no real source.
 - **Côte d'Opale** (9858321): DNV shows no builder or yard number. The batch removes the unsourced owner, Stena RoRo, leaving none.
 
 ## No lookup needed from you

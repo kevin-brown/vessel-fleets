@@ -70,3 +70,7 @@ Q2555166|P1093|33940|S854|"https://vesselregister.dnv.com/vesselregister/details
 Q52343374|P617|"378"|S854|"https://www.ferry-site.dk/ferry.php?id=9117985&lang=en"|S1476|en:"M/F Caesarea Trader — The Ferry Site"|S813|+2026-12-24T00:00:00Z/11
 Q52343374|P176|Q18688137|S854|"https://www.ferry-site.dk/ferry.php?id=9117985&lang=en"|S1476|en:"M/F Caesarea Trader — The Ferry Site"|S813|+2026-12-24T00:00:00Z/11
 Q52343374|P571|+1996-00-00T00:00:00Z/9|S854|"https://www.ferry-site.dk/ferry.php?id=9117985&lang=en"|S1476|en:"M/F Caesarea Trader — The Ferry Site"|S813|+2026-12-24T00:00:00Z/11
+Q3438194|P617|"437"|S854|"https://vesselregister.dnv.com/vesselregister/details/43940"|S1476|en:"DNV Vessel Register: COTE DES DUNES (IMO 9232527)"|S813|+2026-12-24T00:00:00Z/11
+Q3438194|P1093|33796|S854|"https://vesselregister.dnv.com/vesselregister/details/43940"|S1476|en:"DNV Vessel Register: COTE DES DUNES (IMO 9232527)"|S813|+2026-12-24T00:00:00Z/11
+Q3438194|P2043|185U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/43940"|S1476|en:"DNV Vessel Register: COTE DES DUNES (IMO 9232527)"|S813|+2026-12-24T00:00:00Z/11
+-STATEMENT|Q3438194$B2E1C783-E86C-4E0F-BFE2-C492305F81D2
