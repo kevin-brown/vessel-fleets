@@ -2,50 +2,55 @@
 
 From Wikidata on 24 December 2026, after [batch 91265](https://qs-dev.toolforge.org/batch/91265/). "Missing" has no value; "Needs a source" has a value with no reference. Lookups covered by the pending batch in `reports/next_quickstatements.txt` are left out.
 
-## Lloyd's Register (38)
+## Formerly on the Lloyd's list (21)
 
-Look up on [LR ships in class](https://www.lr.org/en/about-us/who-we-are/lr-ships-in-class/) (I have not checked which fields it shows).
+Lloyd's Register is not usable. The batch takes ports from [EU MRV](https://mrv.emsa.europa.eu/#public/emission-report) and yard details from [Fakta om Fartyg](https://www.faktaomfartyg.se/dfds_seaways.htm). This is what those did not settle; nothing here needs you.
 
 | Ship | IMO | Missing | Needs a source |
 |---|---|---|---|
-| Flandria Seaways | 9860142 | port, yard no., builder, length | – |
-| Troy Seaways | 9816842 | port, yard no., builder, length | – |
-| Ark Dania | 9609964 | port, yard no., length | – |
-| Artemis Seaways | 9293428 | yard no., builder, length | port |
-| Ephesus Seaways | 9816830 | port, yard no., length | builder |
-| Ark Germania | 9609952 | port, yard no. | builder, length |
-| Assos Seaways | 9293416 | port, yard no. | builder |
-| Hollandia Seaways | 9832585 | yard no., builder | port, length |
-| Humbria Seaways | 9832597 | yard no., builder | port, length |
-| Patria Seaways | 8917390 | build date, yard no. | port, call sign, MMSI, builder, tonnage, length |
-| Pergamon Seaways | 9506277 | port, yard no. | builder |
-| Scandia Seaways | 9864681 | yard no., builder | port, length |
-| Selandia Seaways | 9157284 | yard no., builder | port, length |
-| Acacia Seaways | 9809112 | yard no. | port, builder |
-| Ark Futura | 9129598 | port | yard no., builder, length |
-| Aura Seaways | 9851036 | yard no. | port |
-| Begonia Seaways | 9262089 | yard no. | port, builder, length |
-| Botnia Seaways | 9192129 | build date | port, call sign, MMSI, yard no., builder, tonnage, length |
-| Corbière Seaways | 9323699 | port | call sign, MMSI, build date, yard no., builder, tonnage, length |
-| Dardanelles Seaways | 9322437 | yard no. | port, builder, length |
-| Delft Seaways | 9293088 | port | yard no., builder, length |
-| Dover Seaways | 9318345 | port | yard no., builder, length |
-| Dunkerque Seaways | 9293076 | port | yard no., builder, length |
-| Ficaria Seaways | 9320568 | yard no. | port, builder, length |
-| Freesia Seaways | 9274848 | yard no. | port, builder, length |
-| Galata Seaways | 9422134 | yard no. | port, builder |
-| Gallipoli Seaways | 9215476 | length | port, yard no., builder |
-| Magnolia Seaways | 9259496 | yard no. | port, builder, length |
-| Olympos Seaways | 9242390 | yard no. | port, builder, length |
-| Petunia Seaways | 9259501 | yard no. | port, builder, length |
-| Primula Seaways | 9259513 | yard no. | port, builder, length |
-| Zeugma Seaways | 9356737 | yard no. | port, builder |
-| Aspendos Seaways | 9322425 | – | port, yard no., builder, length |
-| Britannia Seaways | 9153032 | – | port, yard no., builder, length |
-| Luna Seaways | 9851048 | – | port, yard no., builder, length |
-| Myra Seaways | 9422122 | – | port, yard no., builder, length |
-| Suecia Seaways | 9153020 | – | port, builder |
-| Sumela Seaways | 9356749 | – | port, yard no., builder, length |
+| Artemis Seaways | 9293428 | length | – |
+| Ark Germania | 9609952 | yard no. | length |
+| Hollandia Seaways | 9832585 | – | length |
+| Humbria Seaways | 9832597 | – | length |
+| Patria Seaways | 8917390 | – | call sign, MMSI, builder, tonnage |
+| Scandia Seaways | 9864681 | – | length |
+| Selandia Seaways | 9157284 | – | length |
+| Begonia Seaways | 9262089 | – | length |
+| Botnia Seaways | 9192129 | – | port, call sign, MMSI, yard no., tonnage, length |
+| Corbière Seaways | 9323699 | port | call sign, MMSI, build date, builder, tonnage, length |
+| Delft Seaways | 9293088 | – | length |
+| Dunkerque Seaways | 9293076 | – | length |
+| Ficaria Seaways | 9320568 | – | length |
+| Gallipoli Seaways | 9215476 | length | – |
+| Magnolia Seaways | 9259496 | – | length |
+| Petunia Seaways | 9259501 | – | length |
+| Primula Seaways | 9259513 | – | length |
+| Britannia Seaways | 9153032 | – | length |
+| Luna Seaways | 9851048 | – | yard no., builder |
+| Myra Seaways | 9422122 | – | length |
+| Sumela Seaways | 9356749 | – | length |
+
+**Lengths that differ, left as they are** (several of these ships were lengthened, and the page may show an old figure):
+
+| Ship | Wikidata, no source (m) | Fakta om Fartyg (m) |
+|---|---|---|
+| Ark Germania | 196 | 195.2 |
+| Myra Seaways | 223.3 | 193 |
+| Botnia Seaways | 162 | 162.58 |
+| Corbière Seaways | 129.9 | 124.9 |
+| Hollandia Seaways | 238 | 235 |
+| Humbria Seaways | 237.4 | 235 |
+| Delft Seaways | 186 | 186.65 |
+| Dunkerque Seaways | 186 | 186.65 |
+| Scandia Seaways | 238 | 237.4 |
+| Begonia Seaways | 230.3 | 230 |
+| Britannia Seaways | 198 | 197.5 |
+| Ficaria Seaways | 229 | 229.8 |
+| Magnolia Seaways | 200 | 199.8 |
+| Petunia Seaways | 200 | 199.8 |
+| Primula Seaways | 231 | 229.8 |
+| Selandia Seaways | 197.02 | 195 |
+| Sumela Seaways | 223.3 | 193 |
 
 ## IMO GISIS (12)
 
