@@ -25,12 +25,7 @@ Sign in to GISIS, then open each IMO link. Open the name, flag and owner dropdow
 | Hafnia Sea | [9357602](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9357602) | owner, MMSI |
 | Regina Seaways | [9458535](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9458535) | flag, owner, call sign, MMSI |
 
-## 3. Still for me to do
-
-- Source values from the GISIS screenshots you already sent (42 ships, mostly MMSI, call sign and tonnage).
-- Source the operator from DFDS publications: Patria Seaways, Britannia Seaways, Botnia Seaways, Sirena Seaways, Artemis Seaways, Ficaria Seaways, Corbière Seaways, Begonia Seaways.
-
-## 4. No source found yet
+## 3. No source found yet
 
 | Missing or unsourced | Ships |
 |---|---|
@@ -38,3 +33,6 @@ Sign in to GISIS, then open each IMO link. Open the name, flag and owner dropdow
 | Builder | Patria Seaways, Côte des Dunes, Corbière Seaways, Luna Seaways, Côte d'Opale |
 | Yard number | Botnia Seaways, Ark Germania, Luna Seaways, Côte d'Opale |
 | Length | Gallipoli Seaways, Artemis Seaways |
+| Former operators | Patria, Britannia, Botnia, Sirena, Artemis, Ficaria, Corbière and Begonia Seaways |
+| Former call signs or MMSI | Begonia Seaways, Acacia Seaways, Tarifa Jet, Levante Jet |
+| Former owners | Côte des Dunes, Côte des Flandres |
