@@ -20,6 +20,7 @@ The roster is DFDS's [fleet list at year-end 2025](https://assets.ctfassets.net/
 - **Follow-up (5 lines):** run as [batch 91222](https://qs-dev.toolforge.org/batch/91222/) and confirmed through the Wikidata Query Service. The *Begonia Seaways* label is restored and the undated Cyprus flag on Tarifa Jet is gone.
 
 - **Eos and Sirena Seaways (17 lines):** from the RINA register, run as [batch 91240](https://qs-dev.toolforge.org/batch/91240/) and confirmed through the Wikidata Query Service.
+- **Registers and IMO GISIS (360 lines, 58 ships):** run as [batch 91265](https://qs-dev.toolforge.org/batch/91265/) and verified, all 360 lines are on Wikidata. It adds flag and name history, call signs, MMSI numbers, owners and build dates, and fixes Hafnia Sea's history.
 
 ## Optional
 
@@ -40,7 +41,7 @@ Already correctly off the list: Optima Seaways (sold, now *Pan Mariam*), Cappado
 
 ## Not done
 
-- **Flag and owner history** was not checked ship by ship. Many current flags on Wikidata have no start date.
+- **Flag history:** no ship's current flag is left without a start date. Owners with no Wikidata item (DFDS Denizcilik, DFDS Iberia, DFDS AB and lessors) were not added.
 - **Hafnia Sea** started with DFDS Tor Line in May 2008; Wikidata starts DFDS in 2011. Left as is.
 - **Former ships:** Nordic Pearl still has *Pearl Seaways* as its official name, and the ex-Cappadocia Seaways item is still called *Und Atilim*. Neither affects the DFDS list.
 
@@ -50,7 +51,7 @@ Added to your Default environment during this review: `www.dfds.com`, `assets.ct
 
 ## Register lookups still to do
 
-32 of 66 ships, grouped by class register. The society comes from the [IACS ships-in-class file](https://iacs.org.uk/membership/vessels-in-class/) dated 17 December 2026. The last column is what Wikidata will still lack once the pending batch has run; I have not checked what each register shows. Registers are unlikely to give flag dates or earlier flags.
+32 of 66 ships, grouped by class register. The society comes from the [IACS ships-in-class file](https://iacs.org.uk/membership/vessels-in-class/) dated 17 December 2026. The last column is what Wikidata still lacks; I have not checked what each register shows. Registers are unlikely to give flag dates or earlier flags.
 
 ### Lloyd's Register (32)
 
@@ -91,11 +92,11 @@ Added to your Default environment during this review: `www.dfds.com`, `assets.ct
 
 ### No lookup needed
 
-- **Already looked up (17):** Ceuta Jet, Côte d'Opale, Côte des Dunes, Côte des Flandres, Paqize, Tarifa Jet, Transporter, Tulipa Seaways, Belgia Seaways, Ciudad de Valencia, Hafnia Sea, Kattegat, Eos, Sirena Seaways, Caesarea Trader, Marhaba Seaways, Seven Sisters. Changes for all but Eos and Sirena Seaways are in the pending batch.
+- **Already looked up (17):** Ceuta Jet, Côte d'Opale, Côte des Dunes, Côte des Flandres, Paqize, Tarifa Jet, Transporter, Tulipa Seaways, Belgia Seaways, Ciudad de Valencia, Hafnia Sea, Kattegat, Eos, Sirena Seaways, Caesarea Trader, Marhaba Seaways, Seven Sisters. Their changes are on Wikidata.
 - **Nothing missing (17):** Botnia Seaways, Luna Seaways, Fadiq, Levante Jet, Lysbris Seaways, Lysvik Seaways, Athena Seaways, King Seaways, Princess Seaways, Regina Seaways, Victoria Seaways, Côte d'Albâtre, Tanger Express, Aspendos Seaways, Britannia Seaways, Myra Seaways, Suecia Seaways.
 
 ## IMO GISIS lookups
 
-All the lookups are done. Flag history, names, numbers and registered owners from [GISIS](https://gisis.imo.org) are in the pending batch.
+All the lookups are done, and what they showed from [GISIS](https://gisis.imo.org) is on Wikidata.
 
 **Seen on GISIS, worth checking:** Fadiq and Paqize have new registered owners (SY RoRo 6 and 7 Pte Ltd of Singapore, from 15 December and 30 November 2026, care of Siem Ship Management), so confirm that DFDS still operates them. Côte d'Opale's registered owner is Hai Feng 1713 DAC, while Wikidata gives Stena RoRo. Lysbris and Lysvik Seaways are registered to Trailer Link AB (care of Godby Shipping), so DFDS may only charter them.
