@@ -2,25 +2,17 @@
 
 ## Ships that would benefit from a class register pull
 
-61 ships, grouped by the register to search. Within each, the ships missing the most come first. "Everything" means all of: call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date.
+53 ships, grouped by the register to search. Within each, the ships missing the most come first. "Everything" means all of: call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date.
 
 | Register | Ships |
 |---|--:|
-| Korean Register | 57 |
+| Korean Register | 49 |
 | Lloyd's Register | 4 |
 
 ### Korean Register
 
 | Ship | IMO | Missing |
 |---|---|---|
-| HMM Promise | 9742168 | Everything |
-| HMM Ruby | 9955246 | Everything |
-| HMM Sage | 9998509 | Everything |
-| HMM Sapphire | 9955260 | Everything |
-| HMM Topaz | 9955284 | Everything |
-| HMM Turquoise | 9955296 | Everything |
-| HMM Vancouver | 9463085 | Everything |
-| Hyundai Grace | 9330721 | Everything |
 | HMM Hanul | 9869239 | call sign, gross tonnage, deadweight, length, beam, builder, yard number |
 | HMM Hanbada | 9869203 | call sign, gross tonnage, deadweight, beam, yard number |
 | HMM Nuri | 9869162 | deadweight, beam, builder, yard number |
@@ -348,8 +340,9 @@ Run as [batch 91273](https://qs-dev.toolforge.org/batch/91273/): 260 lines on 26
 
 ## Korean Register batch, pending
 
-`next_quickstatements.txt`: 117 lines on nine ships: HMM Harmony, Jade, Juniper, Master, Mir, Miracle, Opal, Pearl and Peridot. Not yet run.
+`next_quickstatements.txt`: 220 lines on 17 ships: HMM Harmony, Jade, Juniper, Master, Mir, Miracle, Opal, Pearl, Peridot, Promise, Ruby, Sage, Sapphire, Topaz, Turquoise, Vancouver and Hyundai Grace. Not yet run.
 
+- **Depth** is left out for HMM Ruby and Sapphire (the register gives 22.34 m as moulded depth, the registered figure; sister ships show 27.90 m) and HMM Vancouver (moulded 19.40 m against a registered 24.30 m).
 - **HMM Master:** the register shows net tonnage 0, so none is added.
 - **TEU** is from HMM's list, which gives Jade 8,688 and Juniper 8,548 against 8,540 for other ships of the class.
 
@@ -448,20 +441,20 @@ The last column is what Wikidata still lacks and a classification society's regi
 | HMM PRESTIGE | 9625528 | 5,023 | Liberia | 2013 | Q117027906 | operator, name | Korean Register and Lloyd's Register | call sign, beam, builder, yard number |
 | HMM PRIDE | 9637260 | 13,154 | South Korea | 2014 | Q17513516 | operator, owner, flag, name | Korean Register | deadweight, beam |
 | HMM PRIVILEGE | 9625554 | 5,023 | Liberia | 2013 | Q117027909 | operator, name | Korean Register | call sign, beam, builder, yard number |
-| HMM PROMISE | 9742168 | 11,167 | South Korea | 2018 | new | create | Korean Register | Everything |
+| HMM PROMISE | 9742168 | 11,167 | South Korea | 2018 | new | create | Korean Register | in next batch |
 | HMM RAON | 9869215 | 16,010 | South Korea | 2021 | Q112160843 | operator, owner, flag | Korean Register | deadweight |
 | HMM ROTTERDAM | 9868338 | 23,820 | South Korea | 2020 | Q106680469 | owner, flag | Korean Register | deadweight, beam |
-| HMM RUBY | 9955246 | 13,253 | Liberia | 2023 | new | create | Korean Register | Everything |
-| HMM SAGE | 9998509 | 8,688 | Panama | 2025 | new | create | Korean Register | Everything |
-| HMM SAPPHIRE | 9955260 | 13,253 | Liberia | 2023 | new | create | Korean Register | Everything |
+| HMM RUBY | 9955246 | 13,253 | Liberia | 2023 | new | create | Korean Register | in next batch |
+| HMM SAGE | 9998509 | 8,688 | Panama | 2025 | new | create | Korean Register | in next batch |
+| HMM SAPPHIRE | 9955260 | 13,253 | Liberia | 2023 | new | create | Korean Register | in next batch |
 | HMM SKY | 9976599 | 7,718 | Liberia | 2024 | new | create | DNV | — |
 | HMM SOUTHAMPTON | 9868340 | 23,820 | South Korea | 2020 | Q116445480 | owner, flag | Korean Register | deadweight, beam, yard number |
 | HMM ST PETERSBURG | 9868364 | 23,820 | South Korea | 2020 | Q104380822 | owner, flag | Korean Register | beam, builder, yard number |
 | HMM STOCKHOLM | 9868352 | 23,820 | South Korea | 2020 | Q104380821 | owner, flag | Korean Register | beam, builder, yard number |
 | HMM TACOMA | 9385001 | 6,266 | South Korea | 2009 | Q83489318 | operator, owner, flag, name | Korean Register | deadweight, beam |
-| HMM TOPAZ | 9955284 | 13,253 | Liberia | 2023 | new | create | Korean Register | Everything |
-| HMM TURQUOISE | 9955296 | 13,253 | Liberia | 2023 | new | create | Korean Register | Everything |
-| HMM VANCOUVER | 9463085 | 6,258 | South Korea | 2010 | new | create | Korean Register | Everything |
+| HMM TOPAZ | 9955284 | 13,253 | Liberia | 2023 | new | create | Korean Register | in next batch |
+| HMM TURQUOISE | 9955296 | 13,253 | Liberia | 2023 | new | create | Korean Register | in next batch |
+| HMM VANCOUVER | 9463085 | 6,258 | South Korea | 2010 | new | create | Korean Register | in next batch |
 | HMM VICTORY | 9637258 | 13,154 | South Korea | 2014 | Q117028164 | operator, owner, flag, name | Korean Register | call sign, beam, yard number |
 | HYUNDAI BRAVE | 9346304 | 8,566 | Marshall Islands | 2008 | Q5962552 | operator | Korean Register | deadweight, beam |
 | HYUNDAI COURAGE | 9347542 | 8,566 | Marshall Islands | 2008 | Q105765372 | operator | Korean Register | beam, builder, yard number |
@@ -470,7 +463,7 @@ The last column is what Wikidata still lacks and a classification society's regi
 | HYUNDAI FORCE | 9347566 | 8,566 | Marshall Islands | 2008 | Q83601761 | operator | Korean Register | deadweight, beam, yard number |
 | HYUNDAI FORWARD | 9330707 | 4,467 | Marshall Islands | 2007 | Q105764737 | operator | Korean Register | beam |
 | HYUNDAI GOODWILL | 9347607 | 4,479 | South Korea | 2008 | Q105765374 | operator, owner, flag, name, history | Korean Register | beam |
-| HYUNDAI GRACE | 9330721 | 4,571 | Marshall Islands | 2007 | new | create | Korean Register | Everything |
+| HYUNDAI GRACE | 9330721 | 4,571 | Marshall Islands | 2007 | new | create | Korean Register | in next batch |
 | HYUNDAI HONGKONG | 9305661 | 6,999 | Cyprus | 2006 | Q105321535 | operator | Lloyd's Register | beam, builder, yard number |
 | HYUNDAI SHANGHAI | 9305647 | 6,987 | Cyprus | 2006 | Q83604134 | operator | Lloyd's Register | deadweight, beam, yard number |
 | HYUNDAI SUPREME | 9347619 | 4,571 | Marshall Islands | 2008 | Q83652266 | operator, flag | Korean Register | deadweight, beam, yard number |
