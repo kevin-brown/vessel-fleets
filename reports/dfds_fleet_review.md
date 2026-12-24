@@ -1,102 +1,123 @@
-# DFDS fleet review, 24 December 2026
+# DFDS fleet: lookups left
 
-## Class register lookups
+From Wikidata on 24 December 2026, after [batch 91265](https://qs-dev.toolforge.org/batch/91265/). "Missing" has no value; "Needs a source" has a value with no reference.
 
-[Register lookups still to do](#register-lookups-still-to-do), at the end, groups the ships by class register.
+## Lloyd's Register (38)
 
-## Result
+Look up on [LR ships in class](https://www.lr.org/en/about-us/who-we-are/lr-ships-in-class/) (I have not checked which fields it shows).
 
-- The CSV had 65 ships and was **missing one: Ciudad de Valencia** (IMO 9869722), chartered in for Karlshamn–Klaipėda. A later spider run added it, so the CSV now has all 66.
-- I found no ship in the CSV that should come off it.
-- One history error: **Hafnia Sea** was shown as DFDS-operated continuously since 2011. DFDS's charter ended on 31 December 2017, Transfennica had it until December 2025, and DFDS took it back in January 2026 ([Fakta om Fartyg](https://www.faktaomfartyg.se/tor_hafnia_2008.htm)).
-- Where I compared current flags (EU MRV 2025, and VesselFinder for 12 ships) I found no conflict with Wikidata.
+| Ship | IMO | Missing | Needs a source |
+|---|---|---|---|
+| Flandria Seaways | 9860142 | port, yard no., builder, length | – |
+| Troy Seaways | 9816842 | port, yard no., builder, length | – |
+| Ark Dania | 9609964 | port, yard no., length | – |
+| Artemis Seaways | 9293428 | yard no., builder, length | port |
+| Ephesus Seaways | 9816830 | port, yard no., length | builder |
+| Ark Germania | 9609952 | port, yard no. | builder, length |
+| Assos Seaways | 9293416 | port, yard no. | builder |
+| Hollandia Seaways | 9832585 | yard no., builder | port, length |
+| Humbria Seaways | 9832597 | yard no., builder | port, length |
+| Patria Seaways | 8917390 | build date, yard no. | port, call sign, MMSI, builder, tonnage, length |
+| Pergamon Seaways | 9506277 | port, yard no. | builder |
+| Scandia Seaways | 9864681 | yard no., builder | port, length |
+| Selandia Seaways | 9157284 | yard no., builder | port, length |
+| Acacia Seaways | 9809112 | yard no. | port, builder |
+| Ark Futura | 9129598 | port | yard no., builder, length |
+| Aura Seaways | 9851036 | yard no. | port |
+| Begonia Seaways | 9262089 | yard no. | port, builder, length |
+| Botnia Seaways | 9192129 | build date | port, call sign, MMSI, yard no., builder, tonnage, length |
+| Corbière Seaways | 9323699 | port | call sign, MMSI, build date, yard no., builder, tonnage, length |
+| Dardanelles Seaways | 9322437 | yard no. | port, builder, length |
+| Delft Seaways | 9293088 | port | yard no., builder, length |
+| Dover Seaways | 9318345 | port | yard no., builder, length |
+| Dunkerque Seaways | 9293076 | port | yard no., builder, length |
+| Ficaria Seaways | 9320568 | yard no. | port, builder, length |
+| Freesia Seaways | 9274848 | yard no. | port, builder, length |
+| Galata Seaways | 9422134 | yard no. | port, builder |
+| Gallipoli Seaways | 9215476 | length | port, yard no., builder |
+| Magnolia Seaways | 9259496 | yard no. | port, builder, length |
+| Olympos Seaways | 9242390 | yard no. | port, builder, length |
+| Petunia Seaways | 9259501 | yard no. | port, builder, length |
+| Primula Seaways | 9259513 | yard no. | port, builder, length |
+| Zeugma Seaways | 9356737 | yard no. | port, builder |
+| Aspendos Seaways | 9322425 | – | port, yard no., builder, length |
+| Britannia Seaways | 9153032 | – | port, yard no., builder, length |
+| Luna Seaways | 9851048 | – | port, yard no., builder, length |
+| Myra Seaways | 9422122 | – | port, yard no., builder, length |
+| Suecia Seaways | 9153020 | – | port, builder |
+| Sumela Seaways | 9356749 | – | port, yard no., builder, length |
 
-The roster is DFDS's [fleet list at year-end 2025](https://assets.ctfassets.net/mivicpf5zews/5ESFZPK5x1Jg9BfITjXyOx/18e3e2ec06d7ae7a4d95ff8d41af7095/DFDS_Annual_Report_2025.pdf) (annual report, p. 209–210), updated for 2026 changes from DFDS releases and trade press.
+## DNV (12)
 
-## Batches
+Look up on [DNV Vessel Register](https://vesselregister.dnv.com/).
 
-- **First batch (42 lines):** run as [batch 91221](https://qs-dev.toolforge.org/batch/91221/) and verified, all 42 lines are on Wikidata.
-- **Duplicates:** merged by hand. Q83568182 now redirects to Q5635933 (Tarifa Jet), and Q142865618 to Q83631322 (Begonia Seaways).
-- **Follow-up (5 lines):** run as [batch 91222](https://qs-dev.toolforge.org/batch/91222/) and confirmed through the Wikidata Query Service. The *Begonia Seaways* label is restored and the undated Cyprus flag on Tarifa Jet is gone.
+| Ship | IMO | Missing | Needs a source |
+|---|---|---|---|
+| Ceuta Jet | 9174323 | – | MMSI, tonnage, length |
+| Côte d'Opale | 9858321 | – | yard no., builder, length |
+| Côte des Dunes | 9232527 | – | yard no., builder, length |
+| Côte des Flandres | 9305843 | – | yard no., length |
+| Fadiq | 9809590 | – | port, yard no., builder, length |
+| Levante Jet | 9722819 | – | port, yard no., builder, length |
+| Lysbris Seaways | 9144263 | – | port, yard no., builder |
+| Lysvik Seaways | 9144251 | – | port, yard no., builder, length |
+| Paqize | 9457206 | – | length |
+| Tarifa Jet | 9150999 | – | yard no., builder, length |
+| Transporter | 8820858 | – | MMSI |
+| Tulipa Seaways | 9809100 | – | length |
 
-- **Eos and Sirena Seaways (17 lines):** from the RINA register, run as [batch 91240](https://qs-dev.toolforge.org/batch/91240/) and confirmed through the Wikidata Query Service.
-- **Registers and IMO GISIS (360 lines, 58 ships):** run as [batch 91265](https://qs-dev.toolforge.org/batch/91265/) and verified, all 360 lines are on Wikidata. It adds flag and name history, call signs, MMSI numbers, owners and build dates, and fixes Hafnia Sea's history.
+## Bureau Veritas (5)
 
-## Optional
+Look up on [BV fleet search](https://marine-offshore.bureauveritas.com/bv-fleet/#/).
 
-The Wikimedia category item [Q83945050](https://www.wikidata.org/wiki/Q83945050) carries Caesarea Trader's IMO number (9117985). Removing that statement by hand would stop IMO searches returning two items.
+| Ship | IMO | Missing | Needs a source |
+|---|---|---|---|
+| Caesarea Trader | 9117985 | build date, yard no. | MMSI, builder, tonnage, length |
+| Côte d'Albâtre | 9320128 | – | port, yard no., builder, length |
+| Kattegat | 9112765 | – | length |
+| Marhaba Seaways | 9281322 | – | MMSI, yard no., tonnage, length |
+| Tanger Express | 9112777 | – | port, yard no., builder, length |
 
-## Judgement calls
+## RINA (9)
 
-| Ship | Decision | Why |
-|---|---|---|
-| Kaunas (8311924) | Not added | Time-chartered to DFDS at year-end 2025, but a later [DFDS release](https://www.dfds.com/en/about/media/news/dfds-expands-capacity-on-Strait-of-gibraltar-route) counts only two ferries on the Strait before Marhaba. That it has left is my inference |
-| Arrow (9119414) | Not added | Listed as not allocated at year-end 2025. Trade press puts the end of the charter at March 2026 |
-| Francesco Nullo (9457189) | Not added | Listed under a vessel-sharing agreement, so DFDS does not operate it |
-| Britannia Seaways, Patria Seaways | Kept | Listed as chartered out or not allocated at year-end 2025, but DFDS-owned and I found no lasting charter to another operator. Patria had short Stena Line charters in early 2026 |
-| Eos | Kept | Time-chartered by DFDS; capacity is shared with other operators |
-| Ciudad de Valencia | Start given as 2026 only | Announced for mid-September; a [December report](https://ferryshippingnews.com/former-optima-seaways-heads-to-egypt-as-pan-mariam/) shows it has taken over, but I saw no exact date |
+Look up on [RINA register](https://www.leonardoinfo.com/).
 
-Already correctly off the list: Optima Seaways (sold, now *Pan Mariam*), Cappadocia Seaways, Pearl Seaways and Crown Seaways.
+| Ship | IMO | Missing | Needs a source |
+|---|---|---|---|
+| Belgia Seaways | 9188233 | build date | MMSI, tonnage, length |
+| Eos | 9132014 | build date | MMSI, builder, tonnage, length |
+| King Seaways | 8502406 | build date | port, call sign, MMSI, yard no., builder, tonnage, length |
+| Princess Seaways | 8502391 | build date | port, call sign, MMSI, yard no., builder, tonnage, length |
+| Regina Seaways | 9458535 | build date | port, call sign, MMSI, yard no., builder, tonnage, length |
+| Sirena Seaways | 9212163 | build date | MMSI, yard no., builder, tonnage, length |
+| Athena Seaways | 9350680 | – | port, yard no., builder, length |
+| Ciudad de Valencia | 9869722 | – | length |
+| Victoria Seaways | 9350721 | – | port, yard no., builder, length |
 
-## Not done
+## ABS (1)
 
-- **Flag history:** no ship's current flag is left without a start date. Owners with no Wikidata item (DFDS Denizcilik, DFDS Iberia, DFDS AB and lessors) were not added.
-- **Hafnia Sea** started with DFDS Tor Line in May 2008; Wikidata starts DFDS in 2011. Left as is.
-- **Former ships:** Nordic Pearl still has *Pearl Seaways* as its official name, and the ex-Cappadocia Seaways item is still called *Und Atilim*. Neither affects the DFDS list.
+Look up on [ABS Record](https://absrecord.eagle.org/#/absrecord/details).
 
-## Sources and access
+| Ship | IMO | Missing | Needs a source |
+|---|---|---|---|
+| Hafnia Sea | 9357602 | – | MMSI, length |
 
-Added to your Default environment during this review: `www.dfds.com`, `assets.ctfassets.net` (DFDS reports), `ferryshippingnews.com`, `www.ferry-site.dk`, `www.faktaomfartyg.se`, `news.cision.com` and `www.globenewswire.com`. The last two gave nothing here (GlobeNewswire refused the request, and the Cision page I tried did not exist), so you can remove them. The Ferry Site began showing a bot check partway through; I stopped querying it then, apart from two single lookups later.
+## IMO GISIS (7)
 
-## Register lookups still to do
+Not yet looked up on [GISIS](https://gisis.imo.org). Open the name, flag and owner dropdowns.
 
-32 of 66 ships, grouped by class register. The society comes from the [IACS ships-in-class file](https://iacs.org.uk/membership/vessels-in-class/) dated 17 December 2026. The last column is what Wikidata still lacks; I have not checked what each register shows. Registers are unlikely to give flag dates or earlier flags.
+| Ship | IMO | Missing | Needs a source |
+|---|---|---|---|
+| Hafnia Sea | 9357602 | owner | name |
+| King Seaways | 8502406 | owner | flag |
+| Marhaba Seaways | 9281322 | owner | – |
+| Princess Seaways | 8502391 | owner | name, flag |
+| Transporter | 8820858 | owner | – |
+| Patria Seaways | 8917390 | – | name |
+| Regina Seaways | 9458535 | – | owner, name, flag |
 
-### Lloyd's Register (32)
+## No lookup needed from you
 
-| Ship | IMO | Missing from Wikidata |
-|---|---|---|
-| Ark Futura | 9129598 | Port of registry |
-| Assos Seaways | 9293416 | Yard number, port of registry |
-| Dardanelles Seaways | 9322437 | Yard number |
-| Dunkerque Seaways | 9293076 | Port of registry |
-| Ephesus Seaways | 9816830 | Yard number, gross tonnage, length, port of registry |
-| Galata Seaways | 9422134 | Yard number |
-| Olympos Seaways | 9242390 | Yard number |
-| Pergamon Seaways | 9506277 | Yard number, port of registry |
-| Selandia Seaways | 9157284 | Builder, yard number |
-| Zeugma Seaways | 9356737 | Yard number |
-| Acacia Seaways | 9809112 | Yard number |
-| Ark Dania | 9609964 | Yard number, length, port of registry |
-| Ark Germania | 9609952 | Yard number, port of registry |
-| Artemis Seaways | 9293428 | Builder, yard number, gross tonnage, length |
-| Aura Seaways | 9851036 | Yard number |
-| Begonia Seaways | 9262089 | Yard number |
-| Corbière Seaways | 9323699 | Port of registry |
-| Delft Seaways | 9293088 | Port of registry |
-| Dover Seaways | 9318345 | Port of registry |
-| Ficaria Seaways | 9320568 | Yard number |
-| Flandria Seaways | 9860142 | Builder, yard number, gross tonnage, length, port of registry |
-| Freesia Seaways | 9274848 | Yard number |
-| Gallipoli Seaways | 9215476 | Gross tonnage, length |
-| Hollandia Seaways | 9832585 | Builder, yard number |
-| Humbria Seaways | 9832597 | Builder, yard number, gross tonnage |
-| Magnolia Seaways | 9259496 | Yard number |
-| Patria Seaways | 8917390 | Yard number |
-| Petunia Seaways | 9259501 | Yard number |
-| Primula Seaways | 9259513 | Yard number |
-| Scandia Seaways | 9864681 | Builder, yard number |
-| Sumela Seaways | 9356749 | Gross tonnage |
-| Troy Seaways | 9816842 | Builder, yard number, gross tonnage, length, port of registry |
-
-### No lookup needed
-
-- **Already looked up (17):** Ceuta Jet, Côte d'Opale, Côte des Dunes, Côte des Flandres, Paqize, Tarifa Jet, Transporter, Tulipa Seaways, Belgia Seaways, Ciudad de Valencia, Hafnia Sea, Kattegat, Eos, Sirena Seaways, Caesarea Trader, Marhaba Seaways, Seven Sisters. Their changes are on Wikidata.
-- **Nothing missing (17):** Botnia Seaways, Luna Seaways, Fadiq, Levante Jet, Lysbris Seaways, Lysvik Seaways, Athena Seaways, King Seaways, Princess Seaways, Regina Seaways, Victoria Seaways, Côte d'Albâtre, Tanger Express, Aspendos Seaways, Britannia Seaways, Myra Seaways, Suecia Seaways.
-
-## IMO GISIS lookups
-
-All the lookups are done, and what they showed from [GISIS](https://gisis.imo.org) is on Wikidata.
-
-**Seen on GISIS, worth checking:** Fadiq and Paqize have new registered owners (SY RoRo 6 and 7 Pte Ltd of Singapore, from 15 December and 30 November 2026, care of Siem Ship Management), so confirm that DFDS still operates them. Côte d'Opale's registered owner is Hai Feng 1713 DAC, while Wikidata gives Stena RoRo. Lysbris and Lysvik Seaways are registered to Trailer Link AB (care of Godby Shipping), so DFDS may only charter them.
+- **I can source these from your GISIS screenshots** where the values match (call sign, MMSI, names, build date, tonnage): Kattegat, Tanger Express, Ark Futura, Lysvik Seaways, Lysbris Seaways, Tarifa Jet, Suecia Seaways, Britannia Seaways, Gallipoli Seaways, Côte des Dunes, Magnolia Seaways, Petunia Seaways, Primula Seaways, Freesia Seaways, Dunkerque Seaways, Delft Seaways, Artemis Seaways, Côte des Flandres, Dover Seaways, Côte d'Albâtre, Seven Sisters, Ficaria Seaways, Aspendos Seaways, Dardanelles Seaways, Athena Seaways, Victoria Seaways, Zeugma Seaways, Sumela Seaways, Myra Seaways, Paqize, Ark Germania, Ark Dania, Levante Jet, Tulipa Seaways, Acacia Seaways, Fadiq, Ephesus Seaways, Troy Seaways, Hollandia Seaways, Humbria Seaways, Aura Seaways, Luna Seaways, Côte d'Opale, Flandria Seaways, Scandia Seaways, Begonia Seaways, Ciudad de Valencia.
+- **I can source the operator** from DFDS publications: Patria Seaways, Britannia Seaways, Botnia Seaways, Sirena Seaways, Artemis Seaways, Ficaria Seaways, Corbière Seaways, Begonia Seaways.
+- **Owner not added**, as the company GISIS shows has no Wikidata item: Kattegat, Tanger Express, Lysvik Seaways, Lysbris Seaways, Selandia Seaways, Gallipoli Seaways, Olympos Seaways, Magnolia Seaways, Freesia Seaways, Assos Seaways, Artemis Seaways, Côte d'Albâtre, Seven Sisters, Aspendos Seaways, Dardanelles Seaways, Zeugma Seaways, Sumela Seaways, Myra Seaways, Galata Seaways, Paqize, Pergamon Seaways, Fadiq, Ephesus Seaways, Troy Seaways, Humbria Seaways, Flandria Seaways, Scandia Seaways, Begonia Seaways, Ciudad de Valencia.
