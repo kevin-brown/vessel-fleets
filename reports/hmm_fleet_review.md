@@ -139,7 +139,7 @@ Leads only, so they are not in the batch. An Equasis ship history would confirm 
 |---|---|---|---|---|
 | HMM Algeciras | 9863297 | South Korea since 2023 Oct, from Panama | 2020 Apr | [VesselFinder](https://www.vesselfinder.com/vessels/details/9863297) |
 | HMM Bangkok | 9323510 | South Korea since 2019 Aug, from Panama | 2024 Mar | [VesselFinder](https://www.vesselfinder.com/vessels/details/9323510) |
-| HMM Cebu | 9312418 | Germany since 2024 Dec, from Korea | 2024 Dec | [VesselFinder](https://www.vesselfinder.com/vessels/details/9312418) |
+| HMM Cebu | 9312418 | South Korea since 2024 Dec, from Liberia (also lists Germany that month) | 2024 Dec | [VesselFinder](https://www.vesselfinder.com/vessels/details/9312418) |
 | HMM Colombo | 9323508 | South Korea since 2019 Aug, from Panama | 2025 Mar | [VesselFinder](https://www.vesselfinder.com/vessels/details/9323508) |
 | HMM Copenhagen | 9863302 | South Korea since 2024 Jan, from Panama | 2020 May | [VesselFinder](https://www.vesselfinder.com/vessels/details/9863302) |
 | HMM Davao | 9308675 | South Korea since 2025 Jan, from Thailand | 2025 Jan | [VesselFinder](https://www.vesselfinder.com/vessels/details/9308675) |
@@ -168,7 +168,7 @@ Leads only, so they are not in the batch. An Equasis ship history would confirm 
 | HMM Victory | 9637258 | South Korea since 2020 Aug, from Marshall Islands | 2024 Aug | [VesselFinder](https://www.vesselfinder.com/vessels/details/9637258) |
 | Seabreeze | 9472579 | Liberia since 2021 Oct, from Panama | not shown | [VesselFinder](https://www.vesselfinder.com/vessels/details/9472579) |
 | HMM Amethyst | 9944467 | Liberia since 2024 Apr | 2024 Apr | [VesselFinder](https://www.vesselfinder.com/vessels/details/9944467) |
-| HMM Hope | 9637234 | Marshall Islands since 2014 Mar, from Korea | 2024 May | [VesselFinder](https://www.vesselfinder.com/vessels/details/9637234) |
+| HMM Hope | 9637234 | South Korea since 2014 Mar (also lists Marshall Islands that month) | 2024 May | [VesselFinder](https://www.vesselfinder.com/vessels/details/9637234) |
 | HMM Jakarta | 9323522 | South Korea since 2019 Aug, from Panama | 2025 Jul | [VesselFinder](https://www.vesselfinder.com/vessels/details/9323522) |
 | HMM Paramount | 9625542 | Liberia since 2013 Apr | 2026 Feb | [VesselFinder](https://www.vesselfinder.com/vessels/details/9625542) |
 | HMM Platinum | 9637155 | Liberia since 2013 Jun | 2026 Feb | [VesselFinder](https://www.vesselfinder.com/vessels/details/9637155) |
