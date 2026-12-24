@@ -1,0 +1,51 @@
+Q142936455|P8047|Q804|P582|+2026-09-23T00:00:00Z/11|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record vessel details: HAIAN OPUS (IMO 1019113)"|S813|+2026-12-24T00:00:00Z/11
+Q142936455|P8047|Q1014|P580|+2026-09-23T00:00:00Z/11|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record vessel details: HAIAN OPUS (IMO 1019113)"|S813|+2026-12-24T00:00:00Z/11
+Q142936455|P1448|en:"Haian Opus"|P580|+2024-07-25T00:00:00Z/11|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record vessel details: HAIAN OPUS (IMO 1019113)"|S813|+2026-12-24T00:00:00Z/11
+Q142936455|P2317|"D5DT6"|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record vessel details: HAIAN OPUS (IMO 1019113)"|S813|+2026-12-24T00:00:00Z/11
+Q142936455|P1093|18852|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record vessel details: HAIAN OPUS (IMO 1019113)"|S813|+2026-12-24T00:00:00Z/11
+Q142936455|P4519|24432U191118|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record vessel details: HAIAN OPUS (IMO 1019113)"|S813|+2026-12-24T00:00:00Z/11
+Q142936455|P2043|171.9U11573|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record vessel details: HAIAN OPUS (IMO 1019113)"|S813|+2026-12-24T00:00:00Z/11
+Q142936455|P2261|28.4U11573|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record vessel details: HAIAN OPUS (IMO 1019113)"|S813|+2026-12-24T00:00:00Z/11
+Q142936455|P176|Q124418673|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record vessel details: HAIAN OPUS (IMO 1019113)"|S813|+2026-12-24T00:00:00Z/11
+Q142936455|P617|"HCY-268"|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record vessel details: HAIAN OPUS (IMO 1019113)"|S813|+2026-12-24T00:00:00Z/11
+Q142936455|P729|+2024-07-23T00:00:00Z/11|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record vessel details: HAIAN OPUS (IMO 1019113)"|S813|+2026-12-24T00:00:00Z/11
+Q142936455|P532|Q3748|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record vessel details: HAIAN OPUS (IMO 1019113)"|S813|+2026-12-24T00:00:00Z/11
+Q142936473|P2317|"3E8508"|S854|"https://vesselregister.dnv.com/vesselregister/details/46026"|S1476|en:"DNV Vessel Register: HMM IVY (IMO 1015961)"|S813|+2026-12-24T00:00:00Z/11
+Q142936473|P1093|86290|S854|"https://vesselregister.dnv.com/vesselregister/details/46026"|S1476|en:"DNV Vessel Register: HMM IVY (IMO 1015961)"|S813|+2026-12-24T00:00:00Z/11
+Q142936473|P4519|99725.7U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/46026"|S1476|en:"DNV Vessel Register: HMM IVY (IMO 1015961)"|S813|+2026-12-24T00:00:00Z/11
+Q142936473|P2043|282U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/46026"|S1476|en:"DNV Vessel Register: HMM IVY (IMO 1015961)"|S813|+2026-12-24T00:00:00Z/11
+Q142936473|P2261|45.6U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/46026"|S1476|en:"DNV Vessel Register: HMM IVY (IMO 1015961)"|S813|+2026-12-24T00:00:00Z/11
+Q142936473|P176|Q489195|S854|"https://vesselregister.dnv.com/vesselregister/details/46026"|S1476|en:"DNV Vessel Register: HMM IVY (IMO 1015961)"|S813|+2026-12-24T00:00:00Z/11
+Q142936473|P617|"SN00285"|S854|"https://vesselregister.dnv.com/vesselregister/details/46026"|S1476|en:"DNV Vessel Register: HMM IVY (IMO 1015961)"|S813|+2026-12-24T00:00:00Z/11
+Q142936473|P729|+2025-11-03T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/46026"|S1476|en:"DNV Vessel Register: HMM IVY (IMO 1015961)"|S813|+2026-12-24T00:00:00Z/11
+Q142936473|P532|Q3306|S854|"https://vesselregister.dnv.com/vesselregister/details/46026"|S1476|en:"DNV Vessel Register: HMM IVY (IMO 1015961)"|S813|+2026-12-24T00:00:00Z/11
+Q142936476|P2317|"3E8944"|S854|"https://vesselregister.dnv.com/vesselregister/details/46025"|S1476|en:"DNV Vessel Register: HMM LEAF (IMO 1015959)"|S813|+2026-12-24T00:00:00Z/11
+Q142936476|P1093|86290|S854|"https://vesselregister.dnv.com/vesselregister/details/46025"|S1476|en:"DNV Vessel Register: HMM LEAF (IMO 1015959)"|S813|+2026-12-24T00:00:00Z/11
+Q142936476|P4519|99725.7U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/46025"|S1476|en:"DNV Vessel Register: HMM LEAF (IMO 1015959)"|S813|+2026-12-24T00:00:00Z/11
+Q142936476|P2043|282U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/46025"|S1476|en:"DNV Vessel Register: HMM LEAF (IMO 1015959)"|S813|+2026-12-24T00:00:00Z/11
+Q142936476|P2261|45.6U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/46025"|S1476|en:"DNV Vessel Register: HMM LEAF (IMO 1015959)"|S813|+2026-12-24T00:00:00Z/11
+Q142936476|P176|Q489195|S854|"https://vesselregister.dnv.com/vesselregister/details/46025"|S1476|en:"DNV Vessel Register: HMM LEAF (IMO 1015959)"|S813|+2026-12-24T00:00:00Z/11
+Q142936476|P617|"SN00284"|S854|"https://vesselregister.dnv.com/vesselregister/details/46025"|S1476|en:"DNV Vessel Register: HMM LEAF (IMO 1015959)"|S813|+2026-12-24T00:00:00Z/11
+Q142936476|P729|+2025-09-05T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/46025"|S1476|en:"DNV Vessel Register: HMM LEAF (IMO 1015959)"|S813|+2026-12-24T00:00:00Z/11
+Q142936476|P532|Q3306|S854|"https://vesselregister.dnv.com/vesselregister/details/46025"|S1476|en:"DNV Vessel Register: HMM LEAF (IMO 1015959)"|S813|+2026-12-24T00:00:00Z/11
+Q142936483|P2317|"5LRX4"|S854|"https://vesselregister.dnv.com/vesselregister/details/44949"|S1476|en:"DNV Vessel Register: HMM OCEAN (IMO 9976587)"|S813|+2026-12-24T00:00:00Z/11
+Q142936483|P1093|75861|S854|"https://vesselregister.dnv.com/vesselregister/details/44949"|S1476|en:"DNV Vessel Register: HMM OCEAN (IMO 9976587)"|S813|+2026-12-24T00:00:00Z/11
+Q142936483|P4519|85516U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/44949"|S1476|en:"DNV Vessel Register: HMM OCEAN (IMO 9976587)"|S813|+2026-12-24T00:00:00Z/11
+Q142936483|P2043|272U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44949"|S1476|en:"DNV Vessel Register: HMM OCEAN (IMO 9976587)"|S813|+2026-12-24T00:00:00Z/11
+Q142936483|P2261|42.8U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44949"|S1476|en:"DNV Vessel Register: HMM OCEAN (IMO 9976587)"|S813|+2026-12-24T00:00:00Z/11
+Q142936483|P176|Q489195|S854|"https://vesselregister.dnv.com/vesselregister/details/44949"|S1476|en:"DNV Vessel Register: HMM OCEAN (IMO 9976587)"|S813|+2026-12-24T00:00:00Z/11
+Q142936483|P617|"SN00282"|S854|"https://vesselregister.dnv.com/vesselregister/details/44949"|S1476|en:"DNV Vessel Register: HMM OCEAN (IMO 9976587)"|S813|+2026-12-24T00:00:00Z/11
+Q142936483|P729|+2025-01-20T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/44949"|S1476|en:"DNV Vessel Register: HMM OCEAN (IMO 9976587)"|S813|+2026-12-24T00:00:00Z/11
+Q142936483|P532|Q3748|S854|"https://vesselregister.dnv.com/vesselregister/details/44949"|S1476|en:"DNV Vessel Register: HMM OCEAN (IMO 9976587)"|S813|+2026-12-24T00:00:00Z/11
+Q142936504|P2317|"5LRX3"|S854|"https://vesselregister.dnv.com/vesselregister/details/44950"|S1476|en:"DNV Vessel Register: HMM SKY (IMO 9976599)"|S813|+2026-12-24T00:00:00Z/11
+Q142936504|P1093|75861|S854|"https://vesselregister.dnv.com/vesselregister/details/44950"|S1476|en:"DNV Vessel Register: HMM SKY (IMO 9976599)"|S813|+2026-12-24T00:00:00Z/11
+Q142936504|P4519|85516U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/44950"|S1476|en:"DNV Vessel Register: HMM SKY (IMO 9976599)"|S813|+2026-12-24T00:00:00Z/11
+Q142936504|P2043|272U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44950"|S1476|en:"DNV Vessel Register: HMM SKY (IMO 9976599)"|S813|+2026-12-24T00:00:00Z/11
+Q142936504|P2261|42.8U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44950"|S1476|en:"DNV Vessel Register: HMM SKY (IMO 9976599)"|S813|+2026-12-24T00:00:00Z/11
+Q142936504|P176|Q489195|S854|"https://vesselregister.dnv.com/vesselregister/details/44950"|S1476|en:"DNV Vessel Register: HMM SKY (IMO 9976599)"|S813|+2026-12-24T00:00:00Z/11
+Q142936504|P617|"SN00283"|S854|"https://vesselregister.dnv.com/vesselregister/details/44950"|S1476|en:"DNV Vessel Register: HMM SKY (IMO 9976599)"|S813|+2026-12-24T00:00:00Z/11
+Q142936504|P729|+2025-02-17T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/44950"|S1476|en:"DNV Vessel Register: HMM SKY (IMO 9976599)"|S813|+2026-12-24T00:00:00Z/11
+Q142936504|P532|Q3748|S854|"https://vesselregister.dnv.com/vesselregister/details/44950"|S1476|en:"DNV Vessel Register: HMM SKY (IMO 9976599)"|S813|+2026-12-24T00:00:00Z/11
+Q84261360|P2261|29.8U11573|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/28716/202611"|S1476|en:"RINA Register Book: MARINA ONE (IMO 9360269)"|S813|+2026-12-24T00:00:00Z/11
+Q84261360|P532|Q185632|P582|somevalue|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/28716/202611"|S1476|en:"RINA Register Book: MARINA ONE (IMO 9360269)"|S813|+2026-12-24T00:00:00Z/11
+Q84261360|P532|Q3748|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/28716/202611"|S1476|en:"RINA Register Book: MARINA ONE (IMO 9360269)"|S813|+2026-12-24T00:00:00Z/11

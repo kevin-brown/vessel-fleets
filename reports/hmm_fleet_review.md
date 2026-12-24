@@ -45,7 +45,7 @@ Highest priority first. For each, a screenshot of the ship history page: names, 
 | 3 | HMM Premium | 9625530 | Confirm the VesselFinder date |
 | 3 | HMM Prestige | 9625528 | Confirm the VesselFinder date |
 | 3 | HMM Privilege | 9625554 | Confirm the VesselFinder date |
-| 4 | Haian Opus | 1019113 | New item: no flag history, MMSI or tonnage |
+| 4 | Haian Opus | 1019113 | No MMSI, or Panama start date |
 | 4 | HMM Aquamarine | 9944479 | New item: no flag history, MMSI or tonnage |
 | 4 | HMM Blessing | 9742170 | New item: no flag history, MMSI or tonnage |
 | 4 | HMM Clover | 9998494 | New item: no flag history, MMSI or tonnage |
@@ -58,14 +58,14 @@ Highest priority first. For each, a screenshot of the ship history page: names, 
 | 4 | HMM Garnet | 9944455 | New item: no flag history, MMSI or tonnage |
 | 4 | HMM Green | 9998468 | New item: no flag history, MMSI or tonnage |
 | 4 | HMM Harmony | 9981142 | New item: no flag history, MMSI or tonnage |
-| 4 | HMM Ivy | 1015961 | New item: no flag history, MMSI or tonnage |
+| 4 | HMM Ivy | 1015961 | New item: no flag history or MMSI |
 | 4 | HMM Jade | 9998523 | New item: no flag history, MMSI or tonnage |
 | 4 | HMM Juniper | 9998482 | New item: no flag history, MMSI or tonnage |
-| 4 | HMM Leaf | 1015959 | New item: no flag history, MMSI or tonnage |
+| 4 | HMM Leaf | 1015959 | New item: no flag history or MMSI |
 | 4 | HMM Master | 9981166 | New item: no flag history, MMSI or tonnage |
 | 4 | HMM Mir | 9869198 | New item: no flag history, MMSI or tonnage |
 | 4 | HMM Miracle | 9981154 | New item: no flag history, MMSI or tonnage |
-| 4 | HMM Ocean | 9976587 | New item: no flag history, MMSI or tonnage |
+| 4 | HMM Ocean | 9976587 | New item: no flag history or MMSI |
 | 4 | HMM Opal | 9955272 | New item: no flag history, MMSI or tonnage |
 | 4 | HMM Pearl | 9944508 | New item: no flag history, MMSI or tonnage |
 | 4 | HMM Peridot | 9955258 | New item: no flag history, MMSI or tonnage |
@@ -73,7 +73,7 @@ Highest priority first. For each, a screenshot of the ship history page: names, 
 | 4 | HMM Ruby | 9955246 | New item: no flag history, MMSI or tonnage |
 | 4 | HMM Sage | 9998509 | New item: no flag history, MMSI or tonnage |
 | 4 | HMM Sapphire | 9955260 | New item: no flag history, MMSI or tonnage |
-| 4 | HMM Sky | 9976599 | New item: no flag history, MMSI or tonnage |
+| 4 | HMM Sky | 9976599 | New item: no flag history or MMSI |
 | 4 | HMM Topaz | 9955284 | New item: no flag history, MMSI or tonnage |
 | 4 | HMM Turquoise | 9955296 | New item: no flag history, MMSI or tonnage |
 | 4 | HMM Vancouver | 9463085 | New item: no flag history, MMSI or tonnage |
@@ -255,6 +255,16 @@ Already pulled, or not shown there. These need a statement from the company or a
 - The same pages list 63 non-container ships, not reviewed.
 - HMM Mombasa was reported sold to PanStar in 2026. Ex Hyundai Honour (9473731) and ex Hyundai Ambition (9475703) trade under other names. None was in the batch.
 
+## Class register batch
+
+`next_quickstatements.txt`: 51 lines on six ships, from the screenshots of ABS, DNV and RINA records. Not yet run.
+
+- **Haian Opus** moves from Panama to Liberia on 23 September 2026. ABS gives the date; VesselFinder's AIS data agrees. HMM's list still shows Panama.
+- **Build dates** are entered as service entry. DNV differs from HMM's list for HMM Leaf (5 September 2025, not 17 February), HMM Sky and HMM Ocean. DNV is used.
+- **Marina One:** Limassol is ended with an unknown date and Monrovia added. Its length on Wikidata (221.75 m) differs slightly from RINA (221.62 m) and is left alone.
+- **ABS has no direct link,** so its reference gives the ABS Record front page and the ship's IMO number.
+- **Not added:** owners (single-ship companies), managers, and MMSI.
+
 ## What the batch does
 
 Run as [batch 91082](https://qs-dev.toolforge.org/batch/91082/). All 805 lines were verified on Wikidata, and `data/wikidata/hmm.csv` on `main` now lists 97 ships.
@@ -282,7 +292,7 @@ The last column is what Wikidata still lacks and a classification society's regi
 
 | Ship | IMO | TEU | Flag | Built | Wikidata | Batch changes | Class society | Needed from class register |
 |---|---|--:|---|--:|---|---|---|---|
-| HAIAN OPUS | 1019113 | 1,781 | Panama | 2024 | new | create | ABS | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
+| HAIAN OPUS | 1019113 | 1,781 | Liberia | 2024 | new | create | ABS | in next batch |
 | HMM ALGECIRAS | 9863297 | 23,964 | South Korea | 2019 | Q96085062 | owner, flag | Korean Register | deadweight, beam |
 | HMM AMETHYST | 9944467 | 13,792 | Liberia | 2023 | Q141256356 | operator, flag, name | Korean Register | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
 | HMM AQUAMARINE | 9944479 | 13,792 | Liberia | 2023 | new | create | Korean Register | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
@@ -315,12 +325,12 @@ The last column is what Wikidata still lacks and a classification society's regi
 | HMM HELSINKI | 9863340 | 23,964 | South Korea | 2020 | Q104380657 | owner, flag | Korean Register | beam, yard number |
 | HMM HERITAGE | 9712369 | 1,800 | South Korea | 2015 | Q104035130 | operator, owner, flag, name | Korean Register | beam, builder, yard number |
 | HMM HOPE | 9637234 | 13,154 | South Korea | 2014 | Q83632343 | operator, owner, flag, name | Korean Register | deadweight, beam, yard number |
-| HMM IVY | 1015961 | 8,524 | Panama | 2025 | new | create | Korean Register and DNV | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
+| HMM IVY | 1015961 | 8,524 | Panama | 2025 | new | create | Korean Register and DNV | in next batch |
 | HMM JADE | 9998523 | 8,688 | Panama | 2025 | new | create | Korean Register | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
 | HMM JAKARTA | 9323522 | 6,987 | South Korea | 2007 | Q83603769 | operator, owner, name | Korean Register | deadweight, beam, yard number |
 | HMM JUNIPER | 9998482 | 8,548 | Panama | 2025 | new | create | Korean Register | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
 | HMM LE HAVRE | 9868314 | 23,964 | South Korea | 2020 | Q110994745 | owner, flag | Korean Register | beam |
-| HMM LEAF | 1015959 | 8,524 | Panama | 2025 | new | create | Korean Register and DNV | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
+| HMM LEAF | 1015959 | 8,524 | Panama | 2025 | new | create | Korean Register and DNV | in next batch |
 | HMM MANILA | 9308663 | 2,378 | South Korea | 2005 | Q105321649 | operator, owner, flag, name | Korean Register | beam, builder, yard number |
 | HMM MASTER | 9981166 | 1,875 | Panama | 2024 | new | create | Korean Register | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
 | HMM MIR | 9869198 | 16,010 | South Korea | 2021 | new | create | Korean Register | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
@@ -328,7 +338,7 @@ The last column is what Wikidata still lacks and a classification society's regi
 | HMM MONGLA | 9658446 | 2,194 | South Korea | 2013 | Q84263896 | operator, owner, flag, name | Korean Register | beam |
 | HMM NURI | 9869162 | 16,010 | South Korea | 2021 | Q107073476 | operator, owner, flag | Korean Register | deadweight, beam, builder, yard number |
 | HMM OAKLAND | 9385013 | 6,266 | South Korea | 2009 | Q85976754 | operator, owner, flag, name | Korean Register | beam |
-| HMM OCEAN | 9976587 | 7,718 | Liberia | 2025 | new | create | DNV | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
+| HMM OCEAN | 9976587 | 7,718 | Liberia | 2025 | new | create | DNV | in next batch |
 | HMM OPAL | 9955272 | 13,253 | Liberia | 2023 | new | create | Korean Register | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
 | HMM OSLO | 9868326 | 23,820 | South Korea | 2019 | Q101934970 | owner, flag | Korean Register | deadweight, beam |
 | HMM PARAMOUNT | 9625542 | 5,023 | Liberia | 2013 | Q117027908 | operator, name | Korean Register | call sign, beam, builder, yard number |
@@ -345,7 +355,7 @@ The last column is what Wikidata still lacks and a classification society's regi
 | HMM RUBY | 9955246 | 13,253 | Liberia | 2023 | new | create | Korean Register | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
 | HMM SAGE | 9998509 | 8,688 | Panama | 2025 | new | create | Korean Register | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
 | HMM SAPPHIRE | 9955260 | 13,253 | Liberia | 2023 | new | create | Korean Register | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
-| HMM SKY | 9976599 | 7,718 | Liberia | 2024 | new | create | DNV | call sign, gross tonnage, deadweight, length, beam, builder, yard number, build date |
+| HMM SKY | 9976599 | 7,718 | Liberia | 2024 | new | create | DNV | in next batch |
 | HMM SOUTHAMPTON | 9868340 | 23,820 | South Korea | 2020 | Q116445480 | owner, flag | Korean Register | deadweight, beam, yard number |
 | HMM ST PETERSBURG | 9868364 | 23,820 | South Korea | 2020 | Q104380822 | owner, flag | Korean Register | beam, builder, yard number |
 | HMM STOCKHOLM | 9868352 | 23,820 | South Korea | 2020 | Q104380821 | owner, flag | Korean Register | beam, builder, yard number |
@@ -369,7 +379,7 @@ The last column is what Wikidata still lacks and a classification society's regi
 | HYUNDAI UNITY | 9330719 | 4,571 | Marshall Islands | 2007 | Q105764738 | operator | Korean Register | beam |
 | HYUNDAI VOYAGER | 9347580 | 4,571 | Marshall Islands | 2008 | Q105765373 | operator | Korean Register | beam, builder, yard number |
 | LORRAINE | 9311763 | 2,741 | Liberia | 2006 | Q83585154 | operator, flag | Lloyd's Register | call sign, deadweight, beam |
-| MARINA ONE | 9360269 | 2,741 | Liberia | 2007 | Q84261360 | operator, flag, name, history | RINA | beam |
+| MARINA ONE | 9360269 | 2,741 | Liberia | 2007 | Q84261360 | operator, flag, name, history | RINA | in next batch |
 | SEABREEZE | 9472579 | 2,553 | Liberia | 2010 | Q105768781 | operator, flag, name | ClassNK | beam, builder, yard number |
 | SEASPAN BEAUTY | 9713349 | 10,100 | Singapore | 2015 | Q84254158 | operator, flag, history | DNV | beam |
 | SEASPAN BELLWETHER | 9713363 | 10,100 | Singapore | 2015 | Q84254164 | operator, flag, history | DNV | beam |
