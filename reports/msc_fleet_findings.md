@@ -1,6 +1,6 @@
 # MSC container fleet: findings
 
-Updated 24 December 2026. Batches [91056](https://qs-dev.toolforge.org/batch/91056/) and [91080](https://qs-dev.toolforge.org/batch/91080/) have run. A new `next_quickstatements.txt` for 46 ships is waiting to be run.
+Updated 24 December 2026. Batches [91056](https://qs-dev.toolforge.org/batch/91056/) and [91080](https://qs-dev.toolforge.org/batch/91080/) have run. A new `next_quickstatements.txt` for 52 ships is waiting to be run.
 
 ## How complete the list is
 
@@ -29,21 +29,21 @@ Where Wikidata differed from DNV, the file now replaces the value and cites DNV.
 
 MSC Elsa 3 sank on 25 May 2025 ([gCaptain](https://gcaptain.com/containership-msc-elsa-3-sinks-off-indias-coast-all-24-crew-rescued/)). Wikidata already recorded the sinking, dated 23 May, the day it left port. The file corrects the date, adds its retirement and ends MSC Shipmanagement as operator.
 
+Five RINA Register Book records came in (MSC Albany, Altamira, Apollo, Roma and Aurelia). All five trade under MSC names, and the file adds RINA's flag, call sign, port of registry and other details. RINA shows the owner but no operator or charterer, and none of the five has an operator on Wikidata, so that is unchanged and they stay out of the MSC pull.
+
+- MSC Aurelia is the ro-ro ship formerly named Aurelia. It is now under the Portuguese flag (Madeira), and its owner is Marinvest SRL. The file renames it and ends the Italian flag and old call sign.
+- RINA differs from Wikidata on MSC Altamira's tonnage, length and draught, and on the lengths of MSC Apollo and MSC Roma. The file replaces those values.
+
 ## Class register pulls
 
-**26 ships** to pull, grouped by class society. The class comes from [IACS Vessels in Class](https://iacs.org.uk/membership/vessels-in-class), snapshot of 17 December 2026. Some are new leads: they have MSC names in that file but are not in our pull. Cruise ships are left out, but a lead may still be a car carrier or another non-cargo ship, or carry an out-of-date name.
+**21 ships** to pull, grouped by class society. The class comes from [IACS Vessels in Class](https://iacs.org.uk/membership/vessels-in-class), snapshot of 17 December 2026. Some are new leads: they have MSC names in that file but are not in our pull. Cruise ships are left out, but a lead may still be a car carrier or another non-cargo ship, or carry an out-of-date name.
 
 For each ship, send whatever the register shows: current and former names, flag and port of registry, owner and manager, class status, and any dates. Search by IMO number. Within each register, ships are in priority order. "Name in IACS file" is shown only where it differs; some of those are older names.
 
-### RINA (11)
+### RINA (6)
 
 | IMO | Ship | To settle | Name in IACS file | Class status |
 |---|---|---|---|---|
-| 9619438 | MSC ALBANY | Still under an MSC name? |  |  |
-| 9619426 | MSC ALTAMIRA | Still under an MSC name? |  |  |
-| 9247730 | MSC APOLLO | Still under an MSC name? |  |  |
-| 9304447 | MSC ROMA | Still under an MSC name? |  |  |
-| 7602120 | MSC AURELIA | Not in our pull: an MSC ship? |  |  |
 | 9247742 | MSC BOSPHORUS | Not in our pull: an MSC ship? |  |  |
 | 9306067 | MSC CALISTA II | Not in our pull: an MSC ship? |  |  |
 | 9247754 | MSC Dardanelles | Not in our pull: an MSC ship? |  |  |

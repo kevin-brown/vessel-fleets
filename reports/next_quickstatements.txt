@@ -405,3 +405,64 @@ LAST|P1093|21887|S854|"https://shipbreakingplatform.org/resources/annual-lists/"
 LAST|P729|+1985-00-00T00:00:00Z/9|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2024"|S813|+2026-12-24T00:00:00Z/11
 LAST|P137|Q869570|P582|+2024-09-00T00:00:00Z/10|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2024"|S813|+2026-12-24T00:00:00Z/11
 LAST|P576|+2024-09-00T00:00:00Z/10|S854|"https://shipbreakingplatform.org/resources/annual-lists/"|S1476|en:"NGO Shipbreaking Platform: List of all ships dismantled all over the world 2024"|S813|+2026-12-24T00:00:00Z/11
+Q83639830|P458|"9619438"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/34574/202611"|S1476|en:"RINA Register Book: MSC ALBANY (IMO 9619438)"|S813|+2026-12-24T00:00:00Z/11
+Q83639830|P8047|Q1014|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/34574/202611"|S1476|en:"RINA Register Book: MSC ALBANY (IMO 9619438)"|S813|+2026-12-24T00:00:00Z/11
+Q83639830|P2317|"D5CC8"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/34574/202611"|S1476|en:"RINA Register Book: MSC ALBANY (IMO 9619438)"|S813|+2026-12-24T00:00:00Z/11
+Q83639830|P532|Q3748|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/34574/202611"|S1476|en:"RINA Register Book: MSC ALBANY (IMO 9619438)"|S813|+2026-12-24T00:00:00Z/11
+Q83639830|P31|Q17210|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/34574/202611"|S1476|en:"RINA Register Book: MSC ALBANY (IMO 9619438)"|S813|+2026-12-24T00:00:00Z/11
+Q83639830|P1448|en:"MSC Albany"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/34574/202611"|S1476|en:"RINA Register Book: MSC ALBANY (IMO 9619438)"|S813|+2026-12-24T00:00:00Z/11
+Q83639830|P1093|94017|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/34574/202611"|S1476|en:"RINA Register Book: MSC ALBANY (IMO 9619438)"|S813|+2026-12-24T00:00:00Z/11
+Q83641543|P458|"9619426"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/32842/202611"|S1476|en:"RINA Register Book: MSC ALTAMIRA (IMO 9619426)"|S813|+2026-12-24T00:00:00Z/11
+Q83641543|P8047|Q1014|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/32842/202611"|S1476|en:"RINA Register Book: MSC ALTAMIRA (IMO 9619426)"|S813|+2026-12-24T00:00:00Z/11
+Q83641543|P2317|"D5CC7"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/32842/202611"|S1476|en:"RINA Register Book: MSC ALTAMIRA (IMO 9619426)"|S813|+2026-12-24T00:00:00Z/11
+Q83641543|P532|Q3748|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/32842/202611"|S1476|en:"RINA Register Book: MSC ALTAMIRA (IMO 9619426)"|S813|+2026-12-24T00:00:00Z/11
+Q83641543|P31|Q17210|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/32842/202611"|S1476|en:"RINA Register Book: MSC ALTAMIRA (IMO 9619426)"|S813|+2026-12-24T00:00:00Z/11
+Q83641543|P1448|mul:"MSC Altamira"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/32842/202611"|S1476|en:"RINA Register Book: MSC ALTAMIRA (IMO 9619426)"|S813|+2026-12-24T00:00:00Z/11
+Q117049830|P458|"9247730"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26872/202611"|S1476|en:"RINA Register Book: MSC APOLLO (IMO 9247730)"|S813|+2026-12-24T00:00:00Z/11
+Q117049830|P8047|Q229|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26872/202611"|S1476|en:"RINA Register Book: MSC APOLLO (IMO 9247730)"|S813|+2026-12-24T00:00:00Z/11
+Q117049830|P2317|"5BFA5"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26872/202611"|S1476|en:"RINA Register Book: MSC APOLLO (IMO 9247730)"|S813|+2026-12-24T00:00:00Z/11
+Q117049830|P532|Q185632|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26872/202611"|S1476|en:"RINA Register Book: MSC APOLLO (IMO 9247730)"|S813|+2026-12-24T00:00:00Z/11
+Q117049830|P31|Q17210|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26872/202611"|S1476|en:"RINA Register Book: MSC APOLLO (IMO 9247730)"|S813|+2026-12-24T00:00:00Z/11
+Q117049830|P1448|en:"MSC Apollo"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26872/202611"|S1476|en:"RINA Register Book: MSC APOLLO (IMO 9247730)"|S813|+2026-12-24T00:00:00Z/11
+Q117049830|P1093|75484|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26872/202611"|S1476|en:"RINA Register Book: MSC APOLLO (IMO 9247730)"|S813|+2026-12-24T00:00:00Z/11
+Q84264459|P458|"9304447"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/30262/202611"|S1476|en:"RINA Register Book: MSC ROMA (IMO 9304447)"|S813|+2026-12-24T00:00:00Z/11
+Q84264459|P8047|Q1014|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/30262/202611"|S1476|en:"RINA Register Book: MSC ROMA (IMO 9304447)"|S813|+2026-12-24T00:00:00Z/11
+Q84264459|P2317|"D5OB2"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/30262/202611"|S1476|en:"RINA Register Book: MSC ROMA (IMO 9304447)"|S813|+2026-12-24T00:00:00Z/11
+Q84264459|P532|Q3748|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/30262/202611"|S1476|en:"RINA Register Book: MSC ROMA (IMO 9304447)"|S813|+2026-12-24T00:00:00Z/11
+Q84264459|P31|Q17210|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/30262/202611"|S1476|en:"RINA Register Book: MSC ROMA (IMO 9304447)"|S813|+2026-12-24T00:00:00Z/11
+Q84264459|P1448|en:"MSC Roma"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/30262/202611"|S1476|en:"RINA Register Book: MSC ROMA (IMO 9304447)"|S813|+2026-12-24T00:00:00Z/11
+Q84264459|P1093|107849|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/30262/202611"|S1476|en:"RINA Register Book: MSC ROMA (IMO 9304447)"|S813|+2026-12-24T00:00:00Z/11
+Q775211|P458|"7602120"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/4804/202611"|S1476|en:"RINA Register Book: MSC AURELIA (IMO 7602120)"|S813|+2026-12-24T00:00:00Z/11
+Q775211|P8047|Q26253|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/4804/202611"|S1476|en:"RINA Register Book: MSC AURELIA (IMO 7602120)"|S813|+2026-12-24T00:00:00Z/11
+Q775211|P2317|"CQ3070"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/4804/202611"|S1476|en:"RINA Register Book: MSC AURELIA (IMO 7602120)"|S813|+2026-12-24T00:00:00Z/11
+Q775211|P532|Q26253|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/4804/202611"|S1476|en:"RINA Register Book: MSC AURELIA (IMO 7602120)"|S813|+2026-12-24T00:00:00Z/11
+Q775211|P1448|en:"MSC Aurelia"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/4804/202611"|S1476|en:"RINA Register Book: MSC AURELIA (IMO 7602120)"|S813|+2026-12-24T00:00:00Z/11
+Q775211|P1093|21518|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/4804/202611"|S1476|en:"RINA Register Book: MSC AURELIA (IMO 7602120)"|S813|+2026-12-24T00:00:00Z/11
+-STATEMENT|Q83641543$062A4A0A-E3D5-41B9-B3CD-FBDB766E9643
+Q83641543|P1093|94659|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/32842/202611"|S1476|en:"RINA Register Book: MSC ALTAMIRA (IMO 9619426)"|S813|+2026-12-24T00:00:00Z/11
+-STATEMENT|Q83641543$87590686-1C60-40CC-8719-416B463E8A2C
+Q83641543|P2043|299.18U11573|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/32842/202611"|S1476|en:"RINA Register Book: MSC ALTAMIRA (IMO 9619426)"|S813|+2026-12-24T00:00:00Z/11
+-STATEMENT|Q83641543$4824312A-D2DE-4B53-A3A8-7DA0D22228E1
+Q83641543|P2262|15U11573|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/32842/202611"|S1476|en:"RINA Register Book: MSC ALTAMIRA (IMO 9619426)"|S813|+2026-12-24T00:00:00Z/11
+-STATEMENT|Q117049830$B5E7EE36-4D44-4FB5-83A4-C0CD5BA8B021
+Q117049830|P2043|299.9U11573|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26872/202611"|S1476|en:"RINA Register Book: MSC APOLLO (IMO 9247730)"|S813|+2026-12-24T00:00:00Z/11
+Q117049830|P1448|en:"NYK Apollo"|P582|somevalue|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26872/202611"|S1476|en:"RINA Register Book: MSC APOLLO (IMO 9247730)"|S813|+2026-12-24T00:00:00Z/11
+Q117049830|Aen|"NYK Apollo"
+-STATEMENT|Q84264459$81CDC9D0-1FC8-418C-A815-50C921C984BD
+Q84264459|P2043|336.67U11573|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/30262/202611"|S1476|en:"RINA Register Book: MSC ROMA (IMO 9304447)"|S813|+2026-12-24T00:00:00Z/11
+Q775211|Len|"MSC Aurelia"
+Q775211|Aen|"Aurelia"
+Q775211|Lnl|"MSC Aurelia"
+Q775211|Anl|"Aurelia"
+Q775211|Lit|"MSC Aurelia"
+Q775211|Ait|"Aurelia"
+Q775211|Lde|"MSC Aurelia"
+Q775211|Ade|"Aurelia (Schiff, 1979)"
+Q775211|Lhr|"MSC Aurelia"
+Q775211|Ahr|"M/F Aurelia"
+Q775211|P1448|en:"Aurelia"|P582|somevalue|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/4804/202611"|S1476|en:"RINA Register Book: MSC AURELIA (IMO 7602120)"|S813|+2026-12-24T00:00:00Z/11
+Q775211|P8047|Q38|P582|somevalue|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/4804/202611"|S1476|en:"RINA Register Book: MSC AURELIA (IMO 7602120)"|S813|+2026-12-24T00:00:00Z/11
+Q775211|P2317|"IBIE"|P582|somevalue|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/4804/202611"|S1476|en:"RINA Register Book: MSC AURELIA (IMO 7602120)"|S813|+2026-12-24T00:00:00Z/11
+Q84264459|Len|"MSC Roma"
+Q84264459|Lde|"MSC Roma"
+Q84264459|Ade|"IMO 9304447"
