@@ -1,67 +1,67 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
-DFDS,DFDS,Princess Seaways,8502391,220489000,Denmark,2006,,1986,,,161.53,31356,,,https://www.wikidata.org/wiki/Q1465479
-DFDS,DFDS,King Seaways,8502406,220449000,Denmark,2006,,1987,,,161.0,31360,,,https://www.wikidata.org/wiki/Q1742079
+DFDS,DFDS,Princess Seaways,8502391,220489000,Denmark,2006,,1986,,,161,31356,,,https://www.wikidata.org/wiki/Q1465479
+DFDS,DFDS,King Seaways,8502406,220449000,Denmark,2006,,1987,,,162.73,31788,,,https://www.wikidata.org/wiki/Q1742079
 DFDS,DFDS,Transporter,8820858,225456000,Finland,,,1991,,,122,6620,,,https://www.wikidata.org/wiki/Q15621494
 DFDS,DFDS,Patria Seaways,8917390,277291000,Lithuania,2012,,1991,,,154,18332,,,https://www.wikidata.org/wiki/Q52336781
-DFDS,DFDS,Kattegat,9112765,,Cyprus,2024,,1996,,,136.4,14379,4030,,https://www.wikidata.org/wiki/Q83606353
-DFDS,DFDS,Tanger Express,9112777,242127100,Morocco,,,1996,,,136,14221,,,https://www.wikidata.org/wiki/Q52343117
-DFDS,DFDS,Caesarea Trader,9117985,309536000,United Kingdom,2025,,1996,,,126,11166,,,https://www.wikidata.org/wiki/Q52343374
-DFDS,DFDS,Ark Futura,9129598,219927000,Denmark,,,1996,,,183.10,18725,,,https://www.wikidata.org/wiki/Q15621889
-DFDS,DFDS,Eos,9132014,230368000,Cyprus,,,1998,,,155,12433,,,https://www.wikidata.org/wiki/Q11880111
+DFDS,DFDS,Kattegat,9112765,209405000,Cyprus,2024,,1996,,,136.4,14379,4030,,https://www.wikidata.org/wiki/Q83606353
+DFDS,DFDS,Tanger Express,9112777,242127100,Morocco,,,1996,,,136.4,14379,,,https://www.wikidata.org/wiki/Q52343117
+DFDS,DFDS,Caesarea Trader,9117985,309536000,United Kingdom,2025,,1996,,,126.4,11166,,,https://www.wikidata.org/wiki/Q52343374
+DFDS,DFDS,Ark Futura,9129598,219927000,Denmark,,,1996,,,183.1,18725,,,https://www.wikidata.org/wiki/Q15621889
+DFDS,DFDS,Eos,9132014,230368000,Cyprus,,,1998,,,154.5,12433,,,https://www.wikidata.org/wiki/Q11880111
 DFDS,DFDS,Lysvik Seaways,9144251,259468000,Norway,,,1998,,,129,7409,,,https://www.wikidata.org/wiki/Q83572473
 DFDS,DFDS,Lysbris Seaways,9144263,259538000,Norway,,,1999,,,129,7409,7500,,https://www.wikidata.org/wiki/Q62463399
-DFDS,DFDS,Tarifa Jet,9150999,209375000,United Kingdom,2024,,1997,,,86,4995,,,https://www.wikidata.org/wiki/Q5635933
-DFDS,DFDS,Suecia Seaways,9153020,,Denmark,2010,,1999,,,197.02,24613,,,https://www.wikidata.org/wiki/Q83627187
-DFDS,DFDS,Britannia Seaways,9153032,219825000,Denmark,2011,,1999,,,198,24196,,,https://www.wikidata.org/wiki/Q18386008
-DFDS,DFDS,Selandia Seaways,9157284,,Denmark,,,1999,,,197.02,24803,,,https://www.wikidata.org/wiki/Q83588690
+DFDS,DFDS,Tarifa Jet,9150999,209375000,United Kingdom,2024,,1997,,,86.62,4995,,,https://www.wikidata.org/wiki/Q5635933
+DFDS,DFDS,Suecia Seaways,9153020,220284000,Denmark,2010,,1999,,,197.02,24613,,,https://www.wikidata.org/wiki/Q83627187
+DFDS,DFDS,Britannia Seaways,9153032,219825000,Denmark,2011,,2000,,,197.5,24613,,,https://www.wikidata.org/wiki/Q18386008
+DFDS,DFDS,Selandia Seaways,9157284,219458000,Denmark,,,1998,,,195,24803,,,https://www.wikidata.org/wiki/Q83588690
 DFDS,DFDS,Ceuta Jet,9174323,212561000,Cyprus,,,1998,,,60,2273,,,https://www.wikidata.org/wiki/Q18763092
-DFDS,DFDS,Belgia Seaways,9188233,277561000,Lithuania,2019,,2000,,,184,21005,,,https://www.wikidata.org/wiki/Q11880186
-DFDS,DFDS,Botnia Seaways,9192129,277399000,Denmark,2010,,2000,,,162,11530,,,https://www.wikidata.org/wiki/Q11880210
-DFDS,DFDS,Sirena Seaways,9212163,226338000,Lithuania,2020,,2002,,,199.10,22382,,,https://www.wikidata.org/wiki/Q10622464
-DFDS,DFDS,Gallipoli Seaways,9215476,,Turkey,2018,,2001,,,,,,,https://www.wikidata.org/wiki/Q112861863
-DFDS,DFDS,Côte des Dunes,9232527,227022800,France,,,2001,,,186,33796,,,https://www.wikidata.org/wiki/Q3438194
-DFDS,DFDS,Olympos Seaways,9242390,,Turkey,2018,,2002,,,193,26469,,,https://www.wikidata.org/wiki/Q83646969
-DFDS,DFDS,Magnolia Seaways,9259496,219455000,Denmark,2010,,2003,,,200,32523,,,https://www.wikidata.org/wiki/Q52353004
-DFDS,DFDS,Petunia Seaways,9259501,220223000,Denmark,2010,,2004,,,200,32289,,,https://www.wikidata.org/wiki/Q52353018
-DFDS,DFDS,Primula Seaways,9259513,220253000,Denmark,2010,,2004,,,231,37985,,,https://www.wikidata.org/wiki/Q52353028
-DFDS,DFDS,Begonia Seaways,9262089,219437000,Denmark,2010,,2004,,,230.3,37939,,,https://www.wikidata.org/wiki/Q83631322
+DFDS,DFDS,Belgia Seaways,9188233,277561000,Lithuania,2019,,2000,,,183.4,21005,,,https://www.wikidata.org/wiki/Q11880186
+DFDS,DFDS,Botnia Seaways,9192129,277399000,Denmark,2010,,2000,,,162.58,11530,,,https://www.wikidata.org/wiki/Q11880210
+DFDS,DFDS,Sirena Seaways,9212163,226338000,Lithuania,2020,,2002,,,199,22382,,,https://www.wikidata.org/wiki/Q10622464
+DFDS,DFDS,Gallipoli Seaways,9215476,271000623,Turkey,2018,,2001,,,,26525,,,https://www.wikidata.org/wiki/Q112861863
+DFDS,DFDS,Côte des Dunes,9232527,227022800,France,,,2001,,,185,33796,,,https://www.wikidata.org/wiki/Q3438194
+DFDS,DFDS,Olympos Seaways,9242390,271000662,Turkey,2018,,2002,,,193,26469,,,https://www.wikidata.org/wiki/Q83646969
+DFDS,DFDS,Magnolia Seaways,9259496,219455000,Denmark,2010,,2003,,,199.8,32523,,,https://www.wikidata.org/wiki/Q52353004
+DFDS,DFDS,Petunia Seaways,9259501,220223000,Denmark,2010,,2004,,,199.8,32523,,,https://www.wikidata.org/wiki/Q52353018
+DFDS,DFDS,Primula Seaways,9259513,220253000,Denmark,2010,,2004,,,229.8,37985,,,https://www.wikidata.org/wiki/Q52353028
+DFDS,DFDS,Begonia Seaways,9262089,219437000,Denmark,2010,,2004,,,230,37939,,,https://www.wikidata.org/wiki/Q83631322
 DFDS,DFDS,Freesia Seaways,9274848,219435000,Denmark,,,2005,,,230,37939,,,https://www.wikidata.org/wiki/Q52353707
-DFDS,DFDS,Marhaba Seaways,9281322,224093000,Spain,2026,,2004,,,142,17343,,,https://www.wikidata.org/wiki/Q52354091
-DFDS,DFDS,Dunkerque Seaways,9293076,235028825,United Kingdom,,,2005,,,186,35923,,,https://www.wikidata.org/wiki/Q11680190
-DFDS,DFDS,Delft Seaways,9293088,235009590,United Kingdom,,,2006,,,186,35293,,,https://www.wikidata.org/wiki/Q6718029
+DFDS,DFDS,Marhaba Seaways,9281322,224093000,Spain,2026,,2004,,,142.45,17343,,,https://www.wikidata.org/wiki/Q52354091
+DFDS,DFDS,Dunkerque Seaways,9293076,235028825,United Kingdom,,,2005,,,186.65,35923,,,https://www.wikidata.org/wiki/Q11680190
+DFDS,DFDS,Delft Seaways,9293088,235009590,United Kingdom,,,2006,,,186.65,35923,,,https://www.wikidata.org/wiki/Q6718029
 DFDS,DFDS,Assos Seaways,9293416,271000747,Turkey,,,2005,,,193,29060,11636,,https://www.wikidata.org/wiki/Q117102277
-DFDS,DFDS,Artemis Seaways,9293428,271000748,Turkey,2018,,2005,,,,,,,https://www.wikidata.org/wiki/Q142865492
-DFDS,DFDS,Côte des Flandres,9305843,228085000,France,,,2005,,,187,33796,,,https://www.wikidata.org/wiki/Q2555166
+DFDS,DFDS,Artemis Seaways,9293428,271000748,Turkey,2018,,2005,,,,29060,,,https://www.wikidata.org/wiki/Q142865492
+DFDS,DFDS,Côte des Flandres,9305843,228085000,France,,,2005,,,186,33940,,,https://www.wikidata.org/wiki/Q2555166
 DFDS,DFDS,Dover Seaways,9318345,235010500,United Kingdom,,,2006,,,186,35923,,,https://www.wikidata.org/wiki/Q16773619
-DFDS,DFDS,Côte d'Albâtre,9320128,228233600,France,2015,,2006,,,143,18940,,,https://www.wikidata.org/wiki/Q52375628
-DFDS,DFDS,Seven Sisters,9320130,228244700,France,,,2006,,,142.7,18940,,,https://www.wikidata.org/wiki/Q52375632
-DFDS,DFDS,Ficaria Seaways,9320568,220464000,Denmark,2010,,2006,,,229,37939,,,https://www.wikidata.org/wiki/Q52375650
+DFDS,DFDS,Côte d'Albâtre,9320128,228233600,France,2015,,2006,,,142.63,18951,,,https://www.wikidata.org/wiki/Q52375628
+DFDS,DFDS,Seven Sisters,9320130,228244700,France,,,2006,,,142.7,18951,,,https://www.wikidata.org/wiki/Q52375632
+DFDS,DFDS,Ficaria Seaways,9320568,220464000,Denmark,2010,,2006,,,229.8,37939,,,https://www.wikidata.org/wiki/Q52375650
 DFDS,DFDS,Aspendos Seaways,9322425,271000792,Turkey,,,2005,,,193,29060,11636,,https://www.wikidata.org/wiki/Q105764483
-DFDS,DFDS,Dardanelles Seaways,9322437,271000793,Turkey,2018,,2006,,,193,29004,,,https://www.wikidata.org/wiki/Q5408277
-DFDS,DFDS,Corbière Seaways,9323699,220378000,United Kingdom,2026,,2005,,,129.90,14551,,,https://www.wikidata.org/wiki/Q1452488
+DFDS,DFDS,Dardanelles Seaways,9322437,271000793,Turkey,2018,,2006,,,193,29060,,,https://www.wikidata.org/wiki/Q5408277
+DFDS,DFDS,Corbière Seaways,9323699,220378000,United Kingdom,2026,,2005,,,124.9,14551,,,https://www.wikidata.org/wiki/Q1452488
 DFDS,DFDS,Athena Seaways,9350680,277504000,Lithuania,2013,,2007,,,198.99,26141,,,https://www.wikidata.org/wiki/Q83569368
-DFDS,DFDS,Victoria Seaways,9350721,277408000,Lithuania,,,2009,,,199,25675,,,https://www.wikidata.org/wiki/Q52377252
-DFDS,DFDS,Zeugma Seaways,9356737,,Turkey,2018,,2008,,,223.3,34182,,,https://www.wikidata.org/wiki/Q83632203
-DFDS,DFDS,Sumela Seaways,9356749,271002571,Turkey,,,2008,,,223.3,,,,https://www.wikidata.org/wiki/Q100566586
-DFDS,DFDS,Hafnia Sea,9357602,235060989,Portugal,2026,,2008,,,187,25609,11300,,https://www.wikidata.org/wiki/Q52377449
+DFDS,DFDS,Victoria Seaways,9350721,277408000,Lithuania,,,2009,,,198.99,25675,,,https://www.wikidata.org/wiki/Q52377252
+DFDS,DFDS,Zeugma Seaways,9356737,271002572,Turkey,2018,,2008,,,223.3,34236,,,https://www.wikidata.org/wiki/Q83632203
+DFDS,DFDS,Sumela Seaways,9356749,271002571,Turkey,,,2008,,,223.3,34236,,,https://www.wikidata.org/wiki/Q100566586
+DFDS,DFDS,Hafnia Sea,9357602,235060989,Portugal,2026,,2008,,,187.06,25609,11300,,https://www.wikidata.org/wiki/Q52377449
 DFDS,DFDS,Myra Seaways,9422122,271002676,Turkey,,,2009,,,223.3,34236,15391,,https://www.wikidata.org/wiki/Q105767490
-DFDS,DFDS,Galata Seaways,9422134,,Turkey,2018,,2010,,,193.3,29004,,,https://www.wikidata.org/wiki/Q83637268
-DFDS,DFDS,Paqize,9457206,,Malta,,,2010,,,193,29429,,,https://www.wikidata.org/wiki/Q83637864
-DFDS,DFDS,Regina Seaways,9458535,277466000,Lithuania,,,2010,,,199.14,25666,7500,,https://www.wikidata.org/wiki/Q52379315
+DFDS,DFDS,Galata Seaways,9422134,271040948,Turkey,2018,,2010,,,193.3,29004,,,https://www.wikidata.org/wiki/Q83637268
+DFDS,DFDS,Paqize,9457206,256263000,Malta,,,2010,,,193,29429,,,https://www.wikidata.org/wiki/Q83637864
+DFDS,DFDS,Regina Seaways,9458535,277466000,Lithuania,,,2010,,,198.99,25666,7500,,https://www.wikidata.org/wiki/Q52379315
 DFDS,DFDS,Pergamon Seaways,9506277,271043303,Turkey,,,2013,,,208,31595,13230,,https://www.wikidata.org/wiki/Q117025437
-DFDS,DFDS,Ark Germania,9609952,219551000,Denmark,,,2014,,,196,33313,,,https://www.wikidata.org/wiki/Q52380373
-DFDS,DFDS,Ark Dania,9609964,,Denmark,,,2014,,,,33313,,,https://www.wikidata.org/wiki/Q106679720
+DFDS,DFDS,Ark Germania,9609952,219551000,Denmark,,,2014,,,195.2,33313,,,https://www.wikidata.org/wiki/Q52380373
+DFDS,DFDS,Ark Dania,9609964,219596000,Denmark,,,2014,,,195.2,33313,,,https://www.wikidata.org/wiki/Q106679720
 DFDS,DFDS,Levante Jet,9722819,431006416,United Kingdom,2024,,2015,,,85,5537,,,https://www.wikidata.org/wiki/Q18987802
-DFDS,DFDS,Tulipa Seaways,9809100,,Lithuania,,,2017,,,209.6,32336,,,https://www.wikidata.org/wiki/Q83652134
-DFDS,DFDS,Acacia Seaways,9809112,,Lithuania,2021,,2017,,,209.79,32770,,,https://www.wikidata.org/wiki/Q83652156
-DFDS,DFDS,Fadiq,9809590,,Malta,,,2017,,,209.84,32770,11978,,https://www.wikidata.org/wiki/Q84256572
-DFDS,DFDS,Ephesus Seaways,9816830,,Turkey,,,2019,,,,,,,https://www.wikidata.org/wiki/Q101931390
-DFDS,DFDS,Troy Seaways,9816842,,Turkey,,,2019,,,,,,,https://www.wikidata.org/wiki/Q142880665
-DFDS,DFDS,Hollandia Seaways,9832585,219234000,Denmark,,,2019,,,238,60500,17000,,https://www.wikidata.org/wiki/Q104379385
-DFDS,DFDS,Humbria Seaways,9832597,,Denmark,,,2020,,,237.4,,,,https://www.wikidata.org/wiki/Q100926285
+DFDS,DFDS,Tulipa Seaways,9809100,277548000,Lithuania,,,2017,,,209.6,32391,,,https://www.wikidata.org/wiki/Q83652134
+DFDS,DFDS,Acacia Seaways,9809112,277574000,Lithuania,2021,,2017,,,209.79,32835,,,https://www.wikidata.org/wiki/Q83652156
+DFDS,DFDS,Fadiq,9809590,248592000,Malta,,,2017,,,209.84,32770,11978,,https://www.wikidata.org/wiki/Q84256572
+DFDS,DFDS,Ephesus Seaways,9816830,271046489,Turkey,,,2019,,,237.4,60465,,,https://www.wikidata.org/wiki/Q101931390
+DFDS,DFDS,Troy Seaways,9816842,271046601,Turkey,,,2019,,,235,60465,,,https://www.wikidata.org/wiki/Q142880665
+DFDS,DFDS,Hollandia Seaways,9832585,219234000,Denmark,,,2019,,,235,60465,17000,,https://www.wikidata.org/wiki/Q104379385
+DFDS,DFDS,Humbria Seaways,9832597,219281000,Denmark,,,2020,,,235,60465,,,https://www.wikidata.org/wiki/Q100926285
 DFDS,DFDS,Aura Seaways,9851036,219028116,Denmark,,,2021,,,230,54900,12000,,https://www.wikidata.org/wiki/Q110549114
 DFDS,DFDS,Luna Seaways,9851048,219028115,Denmark,,,2022,,,230,56043,,,https://www.wikidata.org/wiki/Q133933500
-DFDS,DFDS,Côte d'Opale,9858321,,France,,,2021,,,215,40617,,,https://www.wikidata.org/wiki/Q109045576
-DFDS,DFDS,Flandria Seaways,9860142,,Denmark,,,,,,,,,,https://www.wikidata.org/wiki/Q141174838
-DFDS,DFDS,Scandia Seaways,9864681,219027776,Denmark,,,2020,,,238,60500,17000,,https://www.wikidata.org/wiki/Q104380699
-DFDS,DFDS,Ciudad de Valencia,9869722,247432300,Italy,2026,,2020,,,203.28,32581,,,https://www.wikidata.org/wiki/Q97165073
+DFDS,DFDS,Côte d'Opale,9858321,228417600,France,,,2021,,,215.867,40331,,,https://www.wikidata.org/wiki/Q109045576
+DFDS,DFDS,Flandria Seaways,9860142,219358000,Denmark,,,2020,,,235,60465,,,https://www.wikidata.org/wiki/Q141174838
+DFDS,DFDS,Scandia Seaways,9864681,219027776,Denmark,,,2021,,,237.4,60465,17000,,https://www.wikidata.org/wiki/Q104380699
+DFDS,DFDS,Ciudad de Valencia,9869722,247432300,Italy,2026,,2020,,,203.2,32581,,,https://www.wikidata.org/wiki/Q97165073

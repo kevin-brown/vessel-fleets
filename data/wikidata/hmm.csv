@@ -1,13 +1,13 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
 HMM,HMM,HMM Leaf,1015959,,Panama,,,2025,,,282,86290,99725.7,,https://www.wikidata.org/wiki/Q142936476
 HMM,HMM,HMM Ivy,1015961,,Panama,,,2025,,,282,86290,99725.7,,https://www.wikidata.org/wiki/Q142936473
-HMM,HMM,Haian Opus,1019113,,Liberia,,,2024,,,171.9,18852,24432,,https://www.wikidata.org/wiki/Q142936455
+HMM,HMM,Haian Opus,1019113,636026985,Liberia,,,2024,,,171.9,18852,24432,,https://www.wikidata.org/wiki/Q142936455
 HMM,HMM,Hyundai Shanghai,9305647,,Cyprus,,,2006,,,303.83,74651,,,https://www.wikidata.org/wiki/Q83604134
 HMM,HMM,Hyundai Hongkong,9305661,212348000,Cyprus,,,2006,,,304,74651,80102,,https://www.wikidata.org/wiki/Q105321535
 HMM,HMM,Hyundai Tokyo,9305673,212347000,Cyprus,,,2006,,,303.83,74651,,,https://www.wikidata.org/wiki/Q83604124
 HMM,HMM,HMM Manila,9308663,567317000,South Korea,,,2005,,,194.9,24181,30832,,https://www.wikidata.org/wiki/Q105321649
 HMM,HMM,HMM Davao,9308675,567318000,South Korea,,,2005,,,194.9,24181,30832,,https://www.wikidata.org/wiki/Q105321650
-HMM,HMM,Lorraine,9311763,,Liberia,,,2006,,,221.60,27786,,,https://www.wikidata.org/wiki/Q83585154
+HMM,HMM,Lorraine,9311763,636012905,Liberia,,,2006,,,221.60,27786,,,https://www.wikidata.org/wiki/Q83585154
 HMM,HMM,HMM Cebu,9312418,636092860,South Korea,,,2005,,,207.4,25406,33900,,https://www.wikidata.org/wiki/Q105333739
 HMM,HMM,HMM Colombo,9323508,,South Korea,,,2007,,,303.83,74651,,,https://www.wikidata.org/wiki/Q83603796
 HMM,HMM,HMM Bangkok,9323510,,South Korea,,,2007,,,303,74651,,,https://www.wikidata.org/wiki/Q52375716
@@ -51,7 +51,7 @@ HMM,HMM,HMM Harvest,9712371,477301900,South Korea,,,2015,,,171.9,17119,21355,,ht
 HMM,HMM,Seaspan Beauty,9713349,563286100,Singapore,,,2015,,,336.935,113496,119106,,https://www.wikidata.org/wiki/Q84254158
 HMM,HMM,Seaspan Bellwether,9713363,563285600,Singapore,,,2015,,,337,113496,119241,,https://www.wikidata.org/wiki/Q84254164
 HMM,HMM,HMM Promise,9742168,,South Korea,,,,,,,,,,https://www.wikidata.org/wiki/Q142936493
-HMM,HMM,HMM Blessing,9742170,,South Korea,,,,,,,,,,https://www.wikidata.org/wiki/Q142936458
+HMM,HMM,HMM Blessing,9742170,440117000,South Korea,,,2018,,,330,114023,134455,,https://www.wikidata.org/wiki/Q142936458
 HMM,HMM,HMM Algeciras,9863297,351297000,South Korea,,,2020,,,400,228283,,,https://www.wikidata.org/wiki/Q96085062
 HMM,HMM,HMM Copenhagen,9863302,356712000,South Korea,,,2020,,,400,228263,,,https://www.wikidata.org/wiki/Q101934811
 HMM,HMM,HMM Dublin,9863314,356429000,South Korea,,,2020,,,399.9,228283,,,https://www.wikidata.org/wiki/Q101934864
@@ -65,18 +65,18 @@ HMM,HMM,HMM Southampton,9868340,357770000,South Korea,,,2020,,,399.9,232311,,,ht
 HMM,HMM,HMM Stockholm,9868352,351127000,South Korea,,,2020,,,400,232311,229039,,https://www.wikidata.org/wiki/Q104380821
 HMM,HMM,HMM St Petersburg,9868364,440486000,South Korea,,,2020,,,400,232311,229039,,https://www.wikidata.org/wiki/Q104380822
 HMM,HMM,HMM Nuri,9869162,,South Korea,,,2021,,,366,113000,,,https://www.wikidata.org/wiki/Q107073476
-HMM,HMM,HMM Gaon,9869174,,South Korea,,,,,,,,,,https://www.wikidata.org/wiki/Q142936466
-HMM,HMM,HMM Garam,9869186,,South Korea,,,,,,,,,,https://www.wikidata.org/wiki/Q142936467
+HMM,HMM,HMM Gaon,9869174,,South Korea,,,2021,,,365.16,152003,160927,,https://www.wikidata.org/wiki/Q142936466
+HMM,HMM,HMM Garam,9869186,,South Korea,,,2021,,,365.16,152003,160927,,https://www.wikidata.org/wiki/Q142936467
 HMM,HMM,HMM Mir,9869198,,South Korea,,,,,,,,,,https://www.wikidata.org/wiki/Q142936479
 HMM,HMM,HMM Hanbada,9869203,,South Korea,,,2021,,,365.16,,,,https://www.wikidata.org/wiki/Q111413194
 HMM,HMM,HMM Raon,9869215,,South Korea,,,2021,,,366,152003,,,https://www.wikidata.org/wiki/Q112160843
-HMM,HMM,HMM Daon,9869227,,South Korea,,,,,,,,,,https://www.wikidata.org/wiki/Q142936461
+HMM,HMM,HMM Daon,9869227,,South Korea,,,2021,,,365.16,152003,160927,,https://www.wikidata.org/wiki/Q142936461
 HMM,HMM,HMM Hanul,9869239,,South Korea,,,2021,,,,,,,https://www.wikidata.org/wiki/Q113382998
-HMM,HMM,HMM Garnet,9944455,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142936468
-HMM,HMM,HMM Amethyst,9944467,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q141256356
-HMM,HMM,HMM Aquamarine,9944479,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142936456
-HMM,HMM,HMM Diamond,9944481,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142936462
-HMM,HMM,HMM Emerald,9944493,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142936464
+HMM,HMM,HMM Garnet,9944455,,Liberia,,,2024,,,335.06,126995,141231,,https://www.wikidata.org/wiki/Q142936468
+HMM,HMM,HMM Amethyst,9944467,,Liberia,,,2024,,,335.06,126995,141231,,https://www.wikidata.org/wiki/Q141256356
+HMM,HMM,HMM Aquamarine,9944479,636023891,Liberia,,,2024,,,335.06,126995,141231,,https://www.wikidata.org/wiki/Q142936456
+HMM,HMM,HMM Diamond,9944481,,Liberia,,,2024,,,335.07,126995,141231,,https://www.wikidata.org/wiki/Q142936462
+HMM,HMM,HMM Emerald,9944493,,Liberia,,,2024,,,335.06,126995,141231,,https://www.wikidata.org/wiki/Q142936464
 HMM,HMM,HMM Pearl,9944508,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142936485
 HMM,HMM,HMM Ruby,9955246,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142936498
 HMM,HMM,HMM Peridot,9955258,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142936486
@@ -89,10 +89,10 @@ HMM,HMM,HMM Sky,9976599,,Liberia,,,2025,,,272,75861,85516,,https://www.wikidata.
 HMM,HMM,HMM Harmony,9981142,,Panama,,,,,,,,,,https://www.wikidata.org/wiki/Q142936471
 HMM,HMM,HMM Miracle,9981154,,Panama,,,,,,,,,,https://www.wikidata.org/wiki/Q142936480
 HMM,HMM,HMM Master,9981166,,Panama,,,,,,,,,,https://www.wikidata.org/wiki/Q142936478
-HMM,HMM,HMM Green,9998468,,Panama,,,,,,,,,,https://www.wikidata.org/wiki/Q142936469
-HMM,HMM,HMM Forest,9998470,,Panama,,,,,,,,,,https://www.wikidata.org/wiki/Q142936465
+HMM,HMM,HMM Green,9998468,,Panama,,,2025,,,274,82335,100902,,https://www.wikidata.org/wiki/Q142936469
+HMM,HMM,HMM Forest,9998470,,Panama,,,2025,,,274,82335,100902,,https://www.wikidata.org/wiki/Q142936465
 HMM,HMM,HMM Juniper,9998482,,Panama,,,,,,,,,,https://www.wikidata.org/wiki/Q142936475
-HMM,HMM,HMM Clover,9998494,,Panama,,,,,,,,,,https://www.wikidata.org/wiki/Q142936459
+HMM,HMM,HMM Clover,9998494,,Panama,,,2025,,,274.76,82335,100902,,https://www.wikidata.org/wiki/Q142936459
 HMM,HMM,HMM Sage,9998509,,Panama,,,,,,,,,,https://www.wikidata.org/wiki/Q142936500
 HMM,HMM,HMM Lime,9998511,352006289,Panama,,,2026,,,,82335,100902,,https://www.wikidata.org/wiki/Q142936558
 HMM,HMM,HMM Jade,9998523,,Panama,,,,,,,,,,https://www.wikidata.org/wiki/Q142936474
