@@ -53,3 +53,45 @@ Q11707872|P1093|27522|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/
 -STATEMENT|Q11707872$42B396B7-08A5-4A34-8342-26811288A0D5
 Q11707872|P2043|186.54U11573|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/14011/202611"|S1476|en:"RINA Register Book: STENA HORIZON (IMO 9332559)"|S813|+2026-12-24T00:00:00Z/11
 Q1776460|P571|+1983-02-11T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/12488"|S1476|en:"DNV Vessel Register: STENA DANICA (IMO 7907245)"|S813|+2026-12-24T00:00:00Z/11
+Q101930547|P1448|en:"Stena Edda"|S854|"https://vesselregister.dnv.com/vesselregister/details/36954"|S1476|en:"DNV Vessel Register: STENA EDDA (IMO 9807308)"|S813|+2026-12-24T00:00:00Z/11
+Q101930547|P2317|"5BLE5"|S854|"https://vesselregister.dnv.com/vesselregister/details/36954"|S1476|en:"DNV Vessel Register: STENA EDDA (IMO 9807308)"|S813|+2026-12-24T00:00:00Z/11
+Q101930547|P532|Q185632|S854|"https://vesselregister.dnv.com/vesselregister/details/36954"|S1476|en:"DNV Vessel Register: STENA EDDA (IMO 9807308)"|S813|+2026-12-24T00:00:00Z/11
+Q101930547|P8047|Q229|S854|"https://vesselregister.dnv.com/vesselregister/details/36954"|S1476|en:"DNV Vessel Register: STENA EDDA (IMO 9807308)"|S813|+2026-12-24T00:00:00Z/11
+Q101930547|P1093|41671|S854|"https://vesselregister.dnv.com/vesselregister/details/36954"|S1476|en:"DNV Vessel Register: STENA EDDA (IMO 9807308)"|S813|+2026-12-24T00:00:00Z/11
+-STATEMENT|Q101930547$4C6E019B-12DC-4F82-963E-B5B6E149CDAC
+Q101930547|P2043|214.45U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/36954"|S1476|en:"DNV Vessel Register: STENA EDDA (IMO 9807308)"|S813|+2026-12-24T00:00:00Z/11
+Q106075300|P1448|en:"Stena Embla"|S854|"https://vesselregister.dnv.com/vesselregister/details/36956"|S1476|en:"DNV Vessel Register: STENA EMBLA (IMO 9807322)"|S813|+2026-12-24T00:00:00Z/11
+Q106075300|P2317|"5BQA5"|S854|"https://vesselregister.dnv.com/vesselregister/details/36956"|S1476|en:"DNV Vessel Register: STENA EMBLA (IMO 9807322)"|S813|+2026-12-24T00:00:00Z/11
+Q106075300|P532|Q185632|S854|"https://vesselregister.dnv.com/vesselregister/details/36956"|S1476|en:"DNV Vessel Register: STENA EMBLA (IMO 9807322)"|S813|+2026-12-24T00:00:00Z/11
+Q106075300|P8047|Q229|S854|"https://vesselregister.dnv.com/vesselregister/details/36956"|S1476|en:"DNV Vessel Register: STENA EMBLA (IMO 9807322)"|S813|+2026-12-24T00:00:00Z/11
+-STATEMENT|Q106075300$2293071e-4626-d5d5-c0df-b364516252b8
+Q106075300|P1093|41671|S854|"https://vesselregister.dnv.com/vesselregister/details/36956"|S1476|en:"DNV Vessel Register: STENA EMBLA (IMO 9807322)"|S813|+2026-12-24T00:00:00Z/11
+-STATEMENT|Q106075300$991edde9-45e3-58b3-40bb-2b6f67c03c03
+Q106075300|P2043|214.481U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/36956"|S1476|en:"DNV Vessel Register: STENA EMBLA (IMO 9807322)"|S813|+2026-12-24T00:00:00Z/11
+-STATEMENT|Q106075300$2613f70f-4118-e4cd-9cb8-bd34453eb9fd
+Q106075300|P176|Q124423258|P617|"W0266"|S854|"https://vesselregister.dnv.com/vesselregister/details/36956"|S1476|en:"DNV Vessel Register: STENA EMBLA (IMO 9807322)"|S813|+2026-12-24T00:00:00Z/11
+Q138901597|P1448|en:"Stena Estelle"|S854|"https://vesselregister.dnv.com/vesselregister/details/40550"|S1476|en:"DNV Vessel Register: STENA ESTELLE (IMO 9862994)"|S813|+2026-12-24T00:00:00Z/11
+Q138901597|P2317|"OZXB2"|S854|"https://vesselregister.dnv.com/vesselregister/details/40550"|S1476|en:"DNV Vessel Register: STENA ESTELLE (IMO 9862994)"|S813|+2026-12-24T00:00:00Z/11
+Q138901597|P532|Q1544563|S854|"https://vesselregister.dnv.com/vesselregister/details/40550"|S1476|en:"DNV Vessel Register: STENA ESTELLE (IMO 9862994)"|S813|+2026-12-24T00:00:00Z/11
+Q138901597|P8047|Q35|S854|"https://vesselregister.dnv.com/vesselregister/details/40550"|S1476|en:"DNV Vessel Register: STENA ESTELLE (IMO 9862994)"|S813|+2026-12-24T00:00:00Z/11
+Q138901597|P1093|48035|S854|"https://vesselregister.dnv.com/vesselregister/details/40550"|S1476|en:"DNV Vessel Register: STENA ESTELLE (IMO 9862994)"|S813|+2026-12-24T00:00:00Z/11
+Q138901597|P2043|239.7U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/40550"|S1476|en:"DNV Vessel Register: STENA ESTELLE (IMO 9862994)"|S813|+2026-12-24T00:00:00Z/11
+Q104378467|P1448|en:"Stena Estrid"|S854|"https://vesselregister.dnv.com/vesselregister/details/36953"|S1476|en:"DNV Vessel Register: STENA ESTRID (IMO 9807293)"|S813|+2026-12-24T00:00:00Z/11
+Q104378467|P2317|"5BLA5"|S854|"https://vesselregister.dnv.com/vesselregister/details/36953"|S1476|en:"DNV Vessel Register: STENA ESTRID (IMO 9807293)"|S813|+2026-12-24T00:00:00Z/11
+Q104378467|P532|Q185632|S854|"https://vesselregister.dnv.com/vesselregister/details/36953"|S1476|en:"DNV Vessel Register: STENA ESTRID (IMO 9807293)"|S813|+2026-12-24T00:00:00Z/11
+Q104378467|P8047|Q229|S854|"https://vesselregister.dnv.com/vesselregister/details/36953"|S1476|en:"DNV Vessel Register: STENA ESTRID (IMO 9807293)"|S813|+2026-12-24T00:00:00Z/11
+-STATEMENT|Q104378467$2AD14BEE-D124-4F49-A355-06FCCBC28CED
+Q104378467|P1093|41671|S854|"https://vesselregister.dnv.com/vesselregister/details/36953"|S1476|en:"DNV Vessel Register: STENA ESTRID (IMO 9807293)"|S813|+2026-12-24T00:00:00Z/11
+-STATEMENT|Q104378467$40FBDE1C-66C7-481B-9348-DA1E16839D80
+Q104378467|P2043|214.5U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/36953"|S1476|en:"DNV Vessel Register: STENA ESTRID (IMO 9807293)"|S813|+2026-12-24T00:00:00Z/11
+Q104378467|P176|Q124423258|P617|"W0263"|S854|"https://vesselregister.dnv.com/vesselregister/details/36953"|S1476|en:"DNV Vessel Register: STENA ESTRID (IMO 9807293)"|S813|+2026-12-24T00:00:00Z/11
+Q104378467|P571|+2019-11-15T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/36953"|S1476|en:"DNV Vessel Register: STENA ESTRID (IMO 9807293)"|S813|+2026-12-24T00:00:00Z/11
+Q136402279|P1448|en:"Stena Futura"|S854|"https://vesselregister.dnv.com/vesselregister/details/45761"|S1476|en:"DNV Vessel Register: STENA FUTURA (IMO 1033054)"|S813|+2026-12-24T00:00:00Z/11
+Q136402279|P2317|"5BPR6"|S854|"https://vesselregister.dnv.com/vesselregister/details/45761"|S1476|en:"DNV Vessel Register: STENA FUTURA (IMO 1033054)"|S813|+2026-12-24T00:00:00Z/11
+Q136402279|P532|Q185632|S854|"https://vesselregister.dnv.com/vesselregister/details/45761"|S1476|en:"DNV Vessel Register: STENA FUTURA (IMO 1033054)"|S813|+2026-12-24T00:00:00Z/11
+Q136402279|P8047|Q229|S854|"https://vesselregister.dnv.com/vesselregister/details/45761"|S1476|en:"DNV Vessel Register: STENA FUTURA (IMO 1033054)"|S813|+2026-12-24T00:00:00Z/11
+Q136402279|P1093|20835|S854|"https://vesselregister.dnv.com/vesselregister/details/45761"|S1476|en:"DNV Vessel Register: STENA FUTURA (IMO 1033054)"|S813|+2026-12-24T00:00:00Z/11
+Q136402279|P2043|147U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/45761"|S1476|en:"DNV Vessel Register: STENA FUTURA (IMO 1033054)"|S813|+2026-12-24T00:00:00Z/11
+-STATEMENT|Q136402279$433a51ce-4581-ac81-2ed9-d9087b7d5884
+Q136402279|P176|Q124423258|P617|"W0320"|S854|"https://vesselregister.dnv.com/vesselregister/details/45761"|S1476|en:"DNV Vessel Register: STENA FUTURA (IMO 1033054)"|S813|+2026-12-24T00:00:00Z/11
+Q136402279|P571|+2025-07-18T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/45761"|S1476|en:"DNV Vessel Register: STENA FUTURA (IMO 1033054)"|S813|+2026-12-24T00:00:00Z/11

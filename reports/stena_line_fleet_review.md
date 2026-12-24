@@ -2,7 +2,7 @@
 
 ## To look up in class registers
 
-17 of the 34 ships still need something from the register of their classification society. Classes are from the [IACS vessels in class](https://iacs.org.uk/membership/vessels-in-class) file of 17 December 2026. The DNV and RINA pages read so far show no MMSI, so a missing MMSI is noted but not counted.
+13 of the 34 ships still need something from the register of their classification society. Classes are from the [IACS vessels in class](https://iacs.org.uk/membership/vessels-in-class) file of 17 December 2026. The DNV and RINA pages read so far show no MMSI, so a missing MMSI is noted but not counted.
 
 These registers generally do not date flag changes, so they are unlikely to fill the flag date gaps: the start of the current flag for Stena Danica, Stena Jutlandica, Skåne, Stena Transporter, Mistral and Mega Serena, and earlier periods for Stena Ebba, Stena Hibernia and Mecklenburg-Vorpommern.
 
@@ -22,15 +22,11 @@ These registers generally do not date flag changes, so they are unlikely to fill
 | Stena Transit | 9469388 | official name |
 | Stena Transporter | 9469376 | official name |
 
-### DNV (5)
+### DNV (1)
 
 | Ship | IMO | To look up |
 |---|---|---|
-| Stena Edda | 9807308 | official name, builder, yard number |
-| Stena Embla | 9807322 | port of registry, yard number |
-| Stena Estelle | 9862994 | official name, call sign. MMSI also missing |
-| Stena Estrid | 9807293 | official name, builder, yard number |
-| Stena Futura | 1033054 | official name, call sign, yard number (Wikidata has "WO320", likely W0320) |
+| Stena Edda | 9807308 | builder, yard number (open the Yard section) |
 
 ### RINA (1)
 
@@ -47,7 +43,11 @@ These registers generally do not date flag changes, so they are unlikely to fill
 | Stena Connecta | 1033133 | DNV | read, in the batch |
 | Stena Danica | 7907245 | DNV | read, in the batch |
 | Stena Ebba | 9863003 | DNV | read, in the batch; MMSI still missing |
+| Stena Embla | 9807322 | DNV | read, in the batch |
+| Stena Estelle | 9862994 | DNV | read, in the batch; MMSI still missing |
+| Stena Estrid | 9807293 | DNV | read, in the batch |
 | Stena Foreteller | 9214666 | DNV | nothing missing |
+| Stena Futura | 1033054 | DNV | read, in the batch |
 | Skåne | 9133915 | Lloyd's Register | nothing missing |
 | Stena Adventurer | 9235529 | Lloyd's Register | nothing missing |
 | Stena Baltica | 9329851 | Lloyd's Register | nothing missing |
@@ -118,9 +118,9 @@ These ships are no longer in the fleet.
 
 ## Class register batch
 
-`reports/next_quickstatements.txt` has 55 lines for seven ships, from DNV (Mistral, Stena Connecta, Ebba, Danica) and RINA (Mega Serena, Stena Forwarder, Horizon) register pages. It has **not** been run.
+`reports/next_quickstatements.txt` has 97 lines for twelve ships, from DNV (Mistral, Stena Connecta, Ebba, Danica, Edda, Embla, Estelle, Estrid, Futura) and RINA (Mega Serena, Stena Forwarder, Horizon) register pages. It has **not** been run.
 
-- **Builders:** Stena Connecta and Danica get the Wikidata items for the Weihai shipyard and for Normed (Chantiers du Nord et de la Méditerranée). Both are my matching of DNV's wording.
+- **Builders:** Normed (Chantiers du Nord et de la Méditerranée) for Stena Danica, and the Weihai shipyard item for Connecta, Embla, Estrid and Futura. These are my matching of DNV's wording.
 - **Mega Serena's old Swedish call sign and MMSI** get an end date of June 2021. I inferred it from when the Swedish flag ended. RINA gives no current MMSI.
 - **Stena Horizon:** the RINA page is the November 2026 edition and shows Cyprus, port Limassol and call sign 5BPH6. Wikidata has the Danish flag from December 2026, so these are left out. Its call sign on Wikidata, IBPT, is an old Italian one.
 - **RINA links:** matched to ships by the order you sent them.
@@ -134,6 +134,13 @@ These ships are no longer in the fleet.
 | Stena Forwarder | gross tonnage | 21,970 | 21,966 (RINA) |
 | Stena Horizon | gross tonnage | 27,552 | 27,522 (RINA) |
 | Stena Horizon | length (m) | 186 | 186.54 (RINA) |
+| Stena Edda | length (m) | 214.4 | 214.45 (DNV) |
+| Stena Embla | gross tonnage | 40500 | 41671 (DNV) |
+| Stena Embla | length (m) | 215 | 214.481 (DNV) |
+| Stena Embla | builder | China Merchants Group | China Merchants Jinling Shipyard (Weihai), yard no. W0266 (DNV) |
+| Stena Estrid | gross tonnage | 40500 | 41671 (DNV) |
+| Stena Estrid | length (m) | 215 | 214.5 (DNV) |
+| Stena Futura | builder | China Merchants Shipbuilding Industry Group, yard no. WO320 | China Merchants Jinling Shipyard (Weihai), yard no. W0320 (DNV) |
 
 - **Kept:** the Mega Serena and Forwarder lengths, which already have references and differ from RINA by a few centimetres.
 - **Stena Danica** also gets DNV's build date, 11 February 1983.
