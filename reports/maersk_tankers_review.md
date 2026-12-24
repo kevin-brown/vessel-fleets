@@ -1,6 +1,6 @@
 # Maersk Tankers fleet review (24 December 2026)
 
-The list holds 34 ships. Every current name and flag matches what VesselFinder shows today. The open questions are about **which ships belong on the list**: 3 look to be missing and 5 listed ships are doubtful. No Wikidata changes are proposed yet.
+The list holds 34 ships. Every current name and flag matches what VesselFinder shows today. The open questions are about **which ships belong on the list**: 3 look to be missing and 5 listed ships are doubtful. No Wikidata changes to the list are proposed yet.
 
 ## Equasis data pull
 
@@ -46,7 +46,7 @@ These are on the list correctly as far as I can tell, but their operator stateme
 
 | Ships | Gap | Action |
 |---|---|---|
-| Sea Cumulus, Altus, Caelum, Navigator, Fractus, Cirrus, Nimbus, Stratus (not on the list) | Maersk-operated period from the 2019 deal is not recorded as operator. Nimbus and Stratus still have their British names on Wikidata | History only. The list is unaffected |
+| Sea Cumulus, Altus, Caelum, Navigator, Fractus, Cirrus, Nimbus, Stratus (not on the list) | Maersk-operated period from the 2019 deal is not recorded as operator. Nimbus, Stratus and Cirrus still have their British names on Wikidata | A batch for Nimbus and Stratus is in `reports/next_quickstatements.txt`. The list is unaffected |
 | Maersk Cancun to Cyprus (9 ships) | Owner statements ended in 2020 or 2021 with no successor | Likely [sale and leaseback to CDB Leasing](https://gcaptain.com/maersk-tankers-sells-14-product-tankers-for-422-million/). We do not add leasing companies, so no action |
 
 ## No pull needed (16 ships)
