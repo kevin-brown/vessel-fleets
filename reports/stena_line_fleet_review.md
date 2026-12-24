@@ -138,5 +138,4 @@ A batch of 102 lines for twelve ships, from DNV (Mistral, Stena Connecta, Ebba, 
 
 ## Next
 
-- Re-run the Stena Line spider so `data/wikidata/stena_line.csv` picks up Mistral.
 - After 31 December, end Mistral's Stena Line operator statement once its return is confirmed.
