@@ -34,6 +34,7 @@ LAST|Len|"HMM Blessing"
 LAST|Den|"container ship"
 LAST|P31|Q17210|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
 LAST|P458|"9742170"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P127|Q486923|P580|+2022-02-20T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
 LAST|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
 LAST|P8047|Q884|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
 LAST|P1448|en:"HMM Blessing"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
@@ -76,6 +77,7 @@ LAST|Len|"HMM Daon"
 LAST|Den|"container ship"
 LAST|P31|Q17210|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
 LAST|P458|"9869227"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P127|Q486923|P580|+2025-06-25T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
 LAST|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
 LAST|P8047|Q884|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
 LAST|P1448|en:"HMM Daon"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
@@ -145,6 +147,7 @@ LAST|Len|"HMM Gaon"
 LAST|Den|"container ship"
 LAST|P31|Q17210|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
 LAST|P458|"9869174"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P127|Q486923|P580|+2025-06-16T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
 LAST|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
 LAST|P8047|Q884|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
 LAST|P1448|en:"HMM Gaon"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
@@ -153,6 +156,7 @@ LAST|Len|"HMM Garam"
 LAST|Den|"container ship"
 LAST|P31|Q17210|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
 LAST|P458|"9869186"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P127|Q486923|P580|+2025-05-26T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
 LAST|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
 LAST|P8047|Q884|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
 LAST|P1448|en:"HMM Garam"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
@@ -274,6 +278,7 @@ LAST|Len|"HMM Mir"
 LAST|Den|"container ship"
 LAST|P31|Q17210|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
 LAST|P458|"9869198"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P127|Q486923|P580|+2025-04-15T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
 LAST|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
 LAST|P8047|Q884|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
 LAST|P1448|en:"HMM Mir"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
@@ -382,6 +387,7 @@ LAST|Len|"HMM Promise"
 LAST|Den|"container ship"
 LAST|P31|Q17210|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
 LAST|P458|"9742168"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P127|Q486923|P580|+2022-03-04T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
 LAST|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
 LAST|P8047|Q884|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
 LAST|P1448|en:"HMM Promise"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
@@ -456,6 +462,7 @@ LAST|Len|"HMM Vancouver"
 LAST|Den|"container ship"
 LAST|P31|Q17210|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
 LAST|P458|"9463085"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
+LAST|P127|Q486923|P580|+2022-01-05T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
 LAST|P137|Q486923|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
 LAST|P8047|Q884|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
 LAST|P1448|en:"HMM Vancouver"|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
@@ -719,3 +726,54 @@ Q84264182|P587|"440061000"|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en
 Q84264182|P31|Q17210|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: HMM CHITTAGONG (IMO 9701293)"|S813|+2026-12-24T00:00:00Z/11
 -STATEMENT|Q84264182$83FABA39-02B4-45BE-85F2-6A5C6591240A
 Q84264182|P729|+2015-09-30T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: HMM CHITTAGONG (IMO 9701293)"|S813|+2026-12-24T00:00:00Z/11
+Q105321649|P127|Q486923|P580|+2024-12-22T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
+Q105321650|P127|Q486923|P580|+2025-01-09T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
+Q105333739|P127|Q486923|P580|+2024-12-17T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
+Q83603796|P127|Q486923|P580|+2019-08-27T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
+Q52375716|P127|Q486923|P580|+2019-08-27T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
+Q83603769|P127|Q486923|P580|+2019-08-27T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
+Q101899406|P127|Q486923|P580|+2020-08-00T00:00:00Z/10|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
+Q105765374|P127|Q486923|P580|+2020-06-22T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
+Q83489318|P127|Q486923|P580|+2024-02-20T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
+Q85976754|P127|Q486923|P580|+2024-09-19T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
+Q52380564|P127|Q486923|P580|+2020-03-19T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
+Q83632343|P127|Q486923|P580|+2020-03-00T00:00:00Z/10|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
+Q52380567|P127|Q486923|P580|+2020-09-00T00:00:00Z/10|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
+Q117028164|P127|Q486923|P580|+2020-08-00T00:00:00Z/10|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
+Q17513516|P127|Q486923|P580|+2020-09-00T00:00:00Z/10|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
+Q84263896|P127|Q486923|P580|+2023-05-30T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
+Q84263899|P127|Q486923|P580|+2022-05-03T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
+Q104035130|P127|Q486923|P580|+2025-09-24T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
+Q104035131|P127|Q486923|P580|+2025-05-16T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
+Q96085062|P127|Q486923|P580|+2023-10-04T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
+Q101934811|P127|Q486923|P580|+2024-01-22T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
+Q101934864|P127|Q486923|P580|+2023-11-10T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
+Q104380655|P127|Q486923|P580|+2023-10-13T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
+Q104380656|P127|Q486923|P580|+2023-11-06T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
+Q104380657|P127|Q486923|P580|+2023-11-15T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
+Q110994745|P127|Q486923|P580|+2023-12-18T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
+Q101934970|P127|Q486923|P580|+2023-12-25T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
+Q106680469|P127|Q486923|P580|+2023-09-27T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
+Q116445480|P127|Q486923|P580|+2023-12-04T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
+Q104380821|P127|Q486923|P580|+2023-12-12T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
+Q104380822|P127|Q486923|P580|+2023-12-28T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
+Q107073476|P127|Q486923|P580|+2025-06-06T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
+Q111413194|P127|Q486923|P580|+2025-05-19T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
+Q112160843|P127|Q486923|P580|+2025-05-19T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
+Q113382998|P127|Q486923|P580|+2025-05-15T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
+Q101899406|P137|Q486923|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
+Q101899406|P31|Q17210|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
+Q101899406|P1448|en:"HMM Integral"|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
+Q101899406|Len|"HMM Integral"
+Q101899406|Lnb|"«HMM Integral»"
+Q101899406|Lpap|"HMM Integral"
+Q101899406|Aen|"Hyundai Integral"
+CREATE
+LAST|Len|"HMM Lime"
+LAST|Den|"container ship built in 2026"
+LAST|P31|Q17210|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
+LAST|P458|"9998511"|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
+LAST|P137|Q486923|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
+LAST|P1448|en:"HMM Lime"|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
+LAST|P8047|Q804|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11
+LAST|P1093|82335|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis fleet info: HMM CO LTD (company 0186314)"|S813|+2026-12-24T00:00:00Z/11

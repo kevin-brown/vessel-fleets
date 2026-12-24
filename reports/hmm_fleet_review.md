@@ -36,6 +36,9 @@ Highest priority first. A screenshot of each ship's name, flag and company histo
 - **Algeciras class flags** change from Panama to South Korea on HMM's page alone; their D7 call signs are Korean.
 - **Columbia Shipmanagement:** ended as operator on Marina One and HMM Chittagong, where Equasis shows it only as manager.
 - **HMM Chittagong:** the batch adds flag and name history, HMM as owner, and an April 2022 start for HMM as operator. Equasis lists Germany, Malta and Germany all in September 2015; only the last (Germany) is used.
+- **Equasis company pages:** all flags agree with HMM's list. The batch adds HMM as registered owner where shown, and adds HMM Integral and HMM Lime, which HMM's list omits. Lime rests on HMM being commercial manager.
+- **Not added:** Inferro (9825415), where HMM is only commercial manager, and the 63 tankers, bulk carriers, general cargo ships and car carriers on those pages.
+- **Name to check:** HMM's list says Hyundai Goodwill (9347607); Equasis says HMM Goodwill.
 - **Marina One:** the batch adds its flag and name history from Equasis. The German flag and the CMA CGM Kepler name, each replaced within a month, get no statement (Kepler is kept as an alias).
 - **Translated labels** in non-Latin scripts still show old names.
 
