@@ -99,7 +99,7 @@
 | Hyundai Hongkong | 9305661 | beam, builder, yard number |
 | Hyundai Shanghai | 9305647 | deadweight, beam, yard number |
 | Hyundai Tokyo | 9305673 | deadweight, beam, yard number |
-| Lorraine | 9311763 | call sign, deadweight, beam |
+| Lorraine | 9311763 | deadweight, beam |
 
 ## Ships that would benefit from an Equasis data pull
 
@@ -107,7 +107,6 @@ Highest priority first. For each, a screenshot of the ship history page: names, 
 
 | Priority | Ship | IMO | What it settles |
 |--:|---|---|---|
-| 1 | Inferro | 9825415 | HMM is commercial manager only: owner and history |
 | 2 | HMM Algeciras | 9863297 | Confirm the VesselFinder date |
 | 2 | HMM Bangkok | 9323510 | Confirm the VesselFinder date |
 | 2 | HMM Cebu | 9312418 | Confirm the VesselFinder date |
@@ -180,7 +179,9 @@ Highest priority first. For each, a screenshot of the ship history page: names, 
 | 4 | HMM Vancouver | 9463085 | New item: no flag history, MMSI or tonnage |
 | 4 | Hyundai Grace | 9330721 | New item: no flag history, MMSI or tonnage |
 
-Priority 1 decides which ships belong in the fleet. 2 and 3 date changes the batch left undated. 4 fills in new items.
+2 and 3 date changes the batch left undated. 4 fills in new items.
+
+[IMO GISIS](https://gisis.imo.org) ship particulars also give dated name and flag history, so it can stand in for Equasis here. It shows Inferro's registered owner as Continent Maritime and no link to HMM, so Inferro stays out.
 
 ## What other sources show
 
@@ -305,7 +306,7 @@ Leads only, so they were not added. An Equasis ship history would confirm them.
 | Hyundai Respect | 9475674 | Not needed |
 | Hyundai Smart | 9475686 | Not needed |
 | Hyundai Speed | 9475698 | Not needed |
-| Inferro | 9825415 | **Outstanding** |
+| Inferro | 9825415 | Not needed: IMO GISIS |
 | Hyundai Earth | 9725110 | Received |
 | Hyundai Mars | 9725122 | Received |
 | Hyundai Jupiter | 9725134 | Received |
@@ -358,12 +359,13 @@ Already pulled, or not shown there. These need a statement from the company or a
 
 ## DNV ID and measurement batch
 
-`next_quickstatements.txt`: 81 lines on the 13 ships with register screenshots. Previewed with no failures, not yet run.
+`next_quickstatements.txt`: 90 lines on the 13 ships with register screenshots, plus Lorraine from IMO GISIS. Previewed with no failures, not yet run.
 
 - **DNV IDs** for HMM Ivy, Leaf, Ocean and Sky. The six Seaspan ships and Marina One already had theirs.
 - **Net tonnage, depth, draft** from the register records, and **TEU** from HMM's list.
 - **Seaspan port of registry:** Hong Kong is ended in the month the flag changed, which is inferred, and Singapore added.
 - **Seaspan build dates:** DNV's exact date is added beside the year-only value cited to ONE's fleet list, which stays.
+- **Lorraine (GISIS):** Liberia and the name dated June 2006, former name Cape Mayor (2006), call sign and MMSI. An unreferenced 2006 service entry is replaced by June 2006.
 - **Not added:** existing draft and length values that differ slightly from the register, owners and managers.
 
 ## Class register batch

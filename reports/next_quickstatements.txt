@@ -79,3 +79,12 @@ Q105768781|P4511|16.6U11573|S854|"https://www.classnk.or.jp/register/regships/on
 Q105768781|P1083|2553U488021|S854|"https://www.classnk.or.jp/register/regships/one.aspx"|S1476|en:"ClassNK Register of Ships: SEABREEZE (IMO 9472579)"|S813|+2026-12-24T00:00:00Z/11
 Q105768781|P1093|27104|S854|"https://www.classnk.or.jp/register/regships/one.aspx"|S1476|en:"ClassNK Register of Ships: SEABREEZE (IMO 9472579)"|S813|+2026-12-24T00:00:00Z/11
 Q105768781|P4519|33508U191118|S854|"https://www.classnk.or.jp/register/regships/one.aspx"|S1476|en:"ClassNK Register of Ships: SEABREEZE (IMO 9472579)"|S813|+2026-12-24T00:00:00Z/11
+Q83585154|P8047|Q1014|P580|+2006-06-00T00:00:00Z/10|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9311763"|S1476|en:"IMO GISIS Ship Particulars: LORRAINE (IMO 9311763)"|S813|+2026-12-24T00:00:00Z/11
+Q83585154|P1448|en:"Lorraine"|P580|+2006-06-00T00:00:00Z/10|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9311763"|S1476|en:"IMO GISIS Ship Particulars: LORRAINE (IMO 9311763)"|S813|+2026-12-24T00:00:00Z/11
++Q83585154|P1448|en:"Cape Mayor"|P580|+2006-00-00T00:00:00Z/9|P582|+2006-06-00T00:00:00Z/10|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9311763"|S1476|en:"IMO GISIS Ship Particulars: LORRAINE (IMO 9311763)"|S813|+2026-12-24T00:00:00Z/11
+Q83585154|Aen|"Cape Mayor"
+Q83585154|P2317|"A8IZ3"|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9311763"|S1476|en:"IMO GISIS Ship Particulars: LORRAINE (IMO 9311763)"|S813|+2026-12-24T00:00:00Z/11
+Q83585154|P587|"636012905"|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9311763"|S1476|en:"IMO GISIS Ship Particulars: LORRAINE (IMO 9311763)"|S813|+2026-12-24T00:00:00Z/11
+-STATEMENT|Q83585154$14F21743-2B65-4175-A13C-6D974F38AE21
++Q83585154|P729|+2006-06-00T00:00:00Z/10|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9311763"|S1476|en:"IMO GISIS Ship Particulars: LORRAINE (IMO 9311763)"|S813|+2026-12-24T00:00:00Z/11
+Q83585154|P1083|2741U488021|S854|"https://www.hmm21.com/e-service/information/vesselFleets/VesselFleets.do"|S1476|en:"HMM Vessel Fleet"|S813|+2026-12-23T00:00:00Z/11
