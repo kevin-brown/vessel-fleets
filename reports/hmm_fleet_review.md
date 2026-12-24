@@ -7,44 +7,44 @@ Highest priority first. For each, a screenshot of the ship history page: names, 
 | Priority | Ship | IMO | What it settles |
 |--:|---|---|---|
 | 1 | Inferro | 9825415 | HMM is commercial manager only: owner and history |
-| 2 | HMM Algeciras | 9863297 | Flag change date |
-| 2 | HMM Bangkok | 9323510 | Flag change date and rename date |
-| 2 | HMM Cebu | 9312418 | Flag change date and rename date |
-| 2 | HMM Colombo | 9323508 | Flag change date and rename date |
-| 2 | HMM Copenhagen | 9863302 | Flag change date |
-| 2 | HMM Davao | 9308675 | Flag change date and rename date |
-| 2 | HMM Dhaka | 9658458 | Flag change date and rename date |
-| 2 | HMM Dream | 9637222 | Flag change date and rename date |
-| 2 | HMM Drive | 9637246 | Flag change date and rename date |
-| 2 | HMM Dublin | 9863314 | Flag change date |
-| 2 | HMM Gdansk | 9863326 | Flag change date |
-| 2 | HMM Hamburg | 9863338 | Flag change date |
-| 2 | HMM Harvest | 9712371 | Flag change date and rename date |
-| 2 | HMM Helsinki | 9863340 | Flag change date |
-| 2 | HMM Heritage | 9712369 | Flag change date and rename date |
-| 2 | HMM Le Havre | 9868314 | Flag change date |
-| 2 | HMM Manila | 9308663 | Flag change date and rename date |
-| 2 | HMM Mongla | 9658446 | Flag change date and rename date |
-| 2 | HMM Nuri | 9869162 | Flag change date |
-| 2 | HMM Oakland | 9385013 | Flag change date and rename date |
-| 2 | HMM Oslo | 9868326 | Flag change date |
-| 2 | HMM Pride | 9637260 | Flag change date and rename date |
-| 2 | HMM Raon | 9869215 | Flag change date |
-| 2 | HMM Rotterdam | 9868338 | Flag change date |
-| 2 | HMM Southampton | 9868340 | Flag change date |
-| 2 | HMM St Petersburg | 9868364 | Flag change date |
-| 2 | HMM Stockholm | 9868352 | Flag change date |
-| 2 | HMM Tacoma | 9385001 | Flag change date and rename date |
-| 2 | HMM Victory | 9637258 | Flag change date and rename date |
-| 2 | Seabreeze | 9472579 | Flag change date and rename date |
-| 3 | HMM Amethyst | 9944467 | Rename date |
-| 3 | HMM Hope | 9637234 | Rename date |
-| 3 | HMM Jakarta | 9323522 | Rename date |
-| 3 | HMM Paramount | 9625542 | Rename date |
-| 3 | HMM Platinum | 9637155 | Rename date |
-| 3 | HMM Premium | 9625530 | Rename date |
-| 3 | HMM Prestige | 9625528 | Rename date |
-| 3 | HMM Privilege | 9625554 | Rename date |
+| 2 | HMM Algeciras | 9863297 | Confirm the VesselFinder date |
+| 2 | HMM Bangkok | 9323510 | Confirm the VesselFinder date |
+| 2 | HMM Cebu | 9312418 | Confirm the VesselFinder date |
+| 2 | HMM Colombo | 9323508 | Confirm the VesselFinder date |
+| 2 | HMM Copenhagen | 9863302 | Confirm the VesselFinder date |
+| 2 | HMM Davao | 9308675 | Confirm the VesselFinder date |
+| 2 | HMM Dhaka | 9658458 | Confirm the VesselFinder date |
+| 2 | HMM Dream | 9637222 | Confirm the VesselFinder date |
+| 2 | HMM Drive | 9637246 | Confirm the VesselFinder date |
+| 2 | HMM Dublin | 9863314 | Confirm the VesselFinder date |
+| 2 | HMM Gdansk | 9863326 | Confirm the VesselFinder date |
+| 2 | HMM Hamburg | 9863338 | Confirm the VesselFinder date |
+| 2 | HMM Harvest | 9712371 | Confirm the VesselFinder date |
+| 2 | HMM Helsinki | 9863340 | Confirm the VesselFinder date |
+| 2 | HMM Heritage | 9712369 | Confirm the VesselFinder date |
+| 2 | HMM Le Havre | 9868314 | Confirm the VesselFinder date |
+| 2 | HMM Manila | 9308663 | Confirm the VesselFinder date |
+| 2 | HMM Mongla | 9658446 | Confirm the VesselFinder date |
+| 2 | HMM Nuri | 9869162 | Confirm the VesselFinder date |
+| 2 | HMM Oakland | 9385013 | Confirm the VesselFinder date |
+| 2 | HMM Oslo | 9868326 | Confirm the VesselFinder date |
+| 2 | HMM Pride | 9637260 | Confirm the VesselFinder date |
+| 2 | HMM Raon | 9869215 | Confirm the VesselFinder date |
+| 2 | HMM Rotterdam | 9868338 | Confirm the VesselFinder date |
+| 2 | HMM Southampton | 9868340 | Confirm the VesselFinder date |
+| 2 | HMM St Petersburg | 9868364 | Confirm the VesselFinder date |
+| 2 | HMM Stockholm | 9868352 | Confirm the VesselFinder date |
+| 2 | HMM Tacoma | 9385001 | Confirm the VesselFinder date |
+| 2 | HMM Victory | 9637258 | Confirm the VesselFinder date |
+| 2 | Seabreeze | 9472579 | Confirm the VesselFinder date |
+| 3 | HMM Amethyst | 9944467 | Confirm the VesselFinder date |
+| 3 | HMM Hope | 9637234 | Confirm the VesselFinder date |
+| 3 | HMM Jakarta | 9323522 | Confirm the VesselFinder date |
+| 3 | HMM Paramount | 9625542 | Confirm the VesselFinder date |
+| 3 | HMM Platinum | 9637155 | Confirm the VesselFinder date |
+| 3 | HMM Premium | 9625530 | Confirm the VesselFinder date |
+| 3 | HMM Prestige | 9625528 | Confirm the VesselFinder date |
+| 3 | HMM Privilege | 9625554 | Confirm the VesselFinder date |
 | 4 | Haian Opus | 1019113 | New item: no flag history, MMSI or tonnage |
 | 4 | HMM Aquamarine | 9944479 | New item: no flag history, MMSI or tonnage |
 | 4 | HMM Blessing | 9742170 | New item: no flag history, MMSI or tonnage |
@@ -131,14 +131,70 @@ Port of registry by reporting year, for ships on the Equasis list that have one.
 | Hyundai Smart | 9475686 | Piraeus 2018, 2019, 2020 |
 | Hyundai Speed | 9475698 | Piraeus 2018, 2019, 2020, 2024, 2025 |
 
+## Change dates from VesselFinder
+
+Leads only, so they are not in the batch. An Equasis ship history would confirm them.
+
+| Ship | IMO | Current flag | HMM name shown from | Source |
+|---|---|---|---|---|
+| HMM Algeciras | 9863297 | South Korea since 2023 Oct, from Panama | 2020 Apr | [VesselFinder](https://www.vesselfinder.com/vessels/details/9863297) |
+| HMM Bangkok | 9323510 | South Korea since 2019 Aug, from Panama | 2024 Mar | [VesselFinder](https://www.vesselfinder.com/vessels/details/9323510) |
+| HMM Cebu | 9312418 | Germany since 2024 Dec, from Korea | 2024 Dec | [VesselFinder](https://www.vesselfinder.com/vessels/details/9312418) |
+| HMM Colombo | 9323508 | South Korea since 2019 Aug, from Panama | 2025 Mar | [VesselFinder](https://www.vesselfinder.com/vessels/details/9323508) |
+| HMM Copenhagen | 9863302 | South Korea since 2024 Jan, from Panama | 2020 May | [VesselFinder](https://www.vesselfinder.com/vessels/details/9863302) |
+| HMM Davao | 9308675 | South Korea since 2025 Jan, from Thailand | 2025 Jan | [VesselFinder](https://www.vesselfinder.com/vessels/details/9308675) |
+| HMM Dhaka | 9658458 | South Korea since 2022 May, from Panama | 2022 May | [VesselFinder](https://www.vesselfinder.com/vessels/details/9658458) |
+| HMM Dream | 9637222 | South Korea since 2020 Mar, from Marshall Islands | 2024 May | [VesselFinder](https://www.vesselfinder.com/vessels/details/9637222) |
+| HMM Drive | 9637246 | South Korea since 2020 Aug, from Marshall Islands | 2024 Aug | [VesselFinder](https://www.vesselfinder.com/vessels/details/9637246) |
+| HMM Dublin | 9863314 | South Korea since 2023 Nov, from Panama | 2020 May | [VesselFinder](https://www.vesselfinder.com/vessels/details/9863314) |
+| HMM Gdansk | 9863326 | South Korea since 2023 Oct, from Panama | 2020 Jun | [VesselFinder](https://www.vesselfinder.com/vessels/details/9863326) |
+| HMM Hamburg | 9863338 | South Korea since 2023 Nov, from Panama | 2020 Jul | [VesselFinder](https://www.vesselfinder.com/vessels/details/9863338) |
+| HMM Harvest | 9712371 | South Korea since 2025 May, from Hong Kong | 2025 May | [VesselFinder](https://www.vesselfinder.com/vessels/details/9712371) |
+| HMM Helsinki | 9863340 | South Korea since 2023 Nov, from Panama | 2020 Jul | [VesselFinder](https://www.vesselfinder.com/vessels/details/9863340) |
+| HMM Heritage | 9712369 | South Korea since 2025 Sep, from Hong Kong | 2025 Sep | [VesselFinder](https://www.vesselfinder.com/vessels/details/9712369) |
+| HMM Le Havre | 9868314 | South Korea since 2023 Dec, from Panama | 2020 Aug | [VesselFinder](https://www.vesselfinder.com/vessels/details/9868314) |
+| HMM Manila | 9308663 | South Korea since 2024 Dec, from Thailand | 2024 Dec | [VesselFinder](https://www.vesselfinder.com/vessels/details/9308663) |
+| HMM Mongla | 9658446 | South Korea since 2023 May, from Marshall Islands | 2023 May | [VesselFinder](https://www.vesselfinder.com/vessels/details/9658446) |
+| HMM Nuri | 9869162 | South Korea since 2025 Jun, from Liberia | 2021 Mar | [VesselFinder](https://www.vesselfinder.com/vessels/details/9869162) |
+| HMM Oakland | 9385013 | South Korea since 2021 Sep, from Liberia | 2024 Sep | [VesselFinder](https://www.vesselfinder.com/vessels/details/9385013) |
+| HMM Oslo | 9868326 | South Korea since 2023 Dec, from Panama | 2020 May | [VesselFinder](https://www.vesselfinder.com/vessels/details/9868326) |
+| HMM Pride | 9637260 | South Korea since 2020 Sep, from Marshall Islands | 2024 Aug | [VesselFinder](https://www.vesselfinder.com/vessels/details/9637260) |
+| HMM Raon | 9869215 | South Korea since 2025 May, from Liberia | 2021 May | [VesselFinder](https://www.vesselfinder.com/vessels/details/9869215) |
+| HMM Rotterdam | 9868338 | South Korea since 2023 Oct, from Panama | 2020 Jun | [VesselFinder](https://www.vesselfinder.com/vessels/details/9868338) |
+| HMM Southampton | 9868340 | South Korea since 2023 Dec, from Panama | 2020 Jul | [VesselFinder](https://www.vesselfinder.com/vessels/details/9868340) |
+| HMM St Petersburg | 9868364 | South Korea since 2023 Dec, from Panama | 2020 Sep | [VesselFinder](https://www.vesselfinder.com/vessels/details/9868364) |
+| HMM Stockholm | 9868352 | South Korea since 2023 Dec, from Panama | 2020 Aug | [VesselFinder](https://www.vesselfinder.com/vessels/details/9868352) |
+| HMM Tacoma | 9385001 | South Korea since 2024 Feb, from Marshall Islands | 2024 May | [VesselFinder](https://www.vesselfinder.com/vessels/details/9385001) |
+| HMM Victory | 9637258 | South Korea since 2020 Aug, from Marshall Islands | 2024 Aug | [VesselFinder](https://www.vesselfinder.com/vessels/details/9637258) |
+| Seabreeze | 9472579 | Liberia since 2021 Oct, from Panama | not shown | [VesselFinder](https://www.vesselfinder.com/vessels/details/9472579) |
+| HMM Amethyst | 9944467 | Liberia since 2024 Apr | 2024 Apr | [VesselFinder](https://www.vesselfinder.com/vessels/details/9944467) |
+| HMM Hope | 9637234 | Marshall Islands since 2014 Mar, from Korea | 2024 May | [VesselFinder](https://www.vesselfinder.com/vessels/details/9637234) |
+| HMM Jakarta | 9323522 | South Korea since 2019 Aug, from Panama | 2025 Jul | [VesselFinder](https://www.vesselfinder.com/vessels/details/9323522) |
+| HMM Paramount | 9625542 | Liberia since 2013 Apr | 2026 Feb | [VesselFinder](https://www.vesselfinder.com/vessels/details/9625542) |
+| HMM Platinum | 9637155 | Liberia since 2013 Jun | 2026 Feb | [VesselFinder](https://www.vesselfinder.com/vessels/details/9637155) |
+| HMM Premium | 9625530 | Liberia since 2013 Mar | 2025 Nov | [VesselFinder](https://www.vesselfinder.com/vessels/details/9625530) |
+| HMM Prestige | 9625528 | Liberia since 2013 Feb | 2025 Dec | [VesselFinder](https://www.vesselfinder.com/vessels/details/9625528) |
+| HMM Privilege | 9625554 | Liberia since 2013 May | 2026 Jan | [VesselFinder](https://www.vesselfinder.com/vessels/details/9625554) |
+
+## Navios charter dates
+
+[Navios Partners' fleet page](https://www.navios-mlp.com/fleet/) gives each charter's expiry and names no charterer. Hyundai Tokyo and Hongkong are on HMM's list; their sisters Singapore and Busan are not.
+
+| Ship | IMO | Charter expires | On HMM list |
+|---|---|---|---|
+| Hyundai Tokyo | 9305673 | Dec 2028 | Yes |
+| Hyundai Hongkong | 9305661 | Dec 2028 | Yes |
+| Hyundai Singapore | 9305685 | Dec 2028 | No |
+| Hyundai Busan | 9305659 | Aug 2029 | No |
+
 ## Other sources to try
 
 | Source | What it could add | Status |
 |---|---|---|
-| Paris MOU and Tokyo MOU inspection records | Flag and name on each inspection date | Reachable, searches not tried |
 | SEC annual reports (Seaspan, Navios) | Charterers and charter expiry dates | SEC refused the request |
 | Seaspan operating fleet page | Charterer for each ship listed | Read; the six ships were not in the part read |
-| VesselFinder, MagicPort | Current names and owners, as leads only | Allowed, not yet tried directly |
+| VesselFinder | Month of flag and name changes, as leads | Used, see below |
+| MagicPort | Owner and manager, as leads | Used for Inferro |
 
 ## Equasis lookups requested
 
