@@ -4,14 +4,73 @@ Scope is the spider's: CMA CGM, APL and Mercosul Line.
 
 ## The batch: `next_quickstatements.txt`
 
-385 commands:
+939 commands:
 
 - **123 existing ships** get CMA CGM as operator. Before this they either had no current operator (111) or only another company (12).
 - **31 new items** are created for ships with no Wikidata item found by IMO number or name.
-- **Flags** are added to 14 existing ships that had none, and to most new ships.
+- **Ship details** are filled in where an item lacked them and a citable source had them (see below).
+- **25 labels** replace an "IMO 1234567" placeholder with the ship's name.
 - **One wrong flag** is fixed: CMA CGM Jacques Saadé (Q103459981) had "Nazism" as its country of registry. It is removed and France added.
 
+**Sources:** every statement the batch adds has a reference (811 lines). The other 97 are labels, descriptions and the one removal, which cannot carry one.
+
 Lint passes with no errors. The preview shows no failing lines and no new problems. It ran against a copy of the items downloaded earlier in the session, because Wikidata was rate-limiting fresh bulk requests.
+
+## Ship details
+
+Sources are the DNV Vessel Register (class society), US Coast Guard PSIX and EU MRV. This covers 208 existing and new ships. The new ships get the same details; the middle column counts existing items only.
+
+| Detail | Added to existing items | Still missing |
+|---|---|---|
+| Date built | 107 | 100 |
+| Beam | 108 | 82 |
+| Official name | 73 | 44 |
+| Owner (only where it is CMA CGM) | 53 | 140 |
+| Port of registry | 44 | 9 |
+| Yard number | 39 | 80 |
+| Call sign | 34 | 32 |
+| Length | 20 | 19 |
+| Draught | 18 | not counted |
+| Gross tonnage | 10 | 32 |
+| Builder | 10 | 55 |
+| MMSI | 0 | 140 |
+
+- **MMSI:** I found no citable source. The ITU register did not answer scripted searches, and trackers are not used as references. Equasis would give it.
+- **Container capacity (TEU)** was not found in these sources and is not filled.
+- **Owner:** single-ship and leasing companies are not added.
+- **Bureau Veritas** was not used: its search needs a key from its own web page. Its ships rely on the Coast Guard and EU records.
+- **Builder:** yards without a clear Wikidata item are left out.
+
+### Where DNV disagrees with Wikidata
+
+Nothing was changed. DNV is the more authoritative source, so these are worth a look.
+
+| IMO | Item | Ship | Detail | Wikidata | DNV |
+|---|---|---|---|---|---|
+| 9214678 | Q10573165 | Stena Forecaster | length | 179.2 | 195.3 |
+| 9461881 | Q84257078 | APL Le Havre | length | 349 | 354.24 |
+| 9461893 | Q84257076 | APL Qingdao | length | 349 | 354.24 |
+| 9631955 | Q83493216 | APL Temasek | gross tonnage | 166253 | 169423 |
+| 9631979 | Q29378806 | APL Raffles | length | 369 | 397.56 |
+| 9631979 | Q29378806 | APL Raffles | length | 368.5 | 397.56 |
+| 9631979 | Q29378806 | APL Raffles | gross tonnage | 151963 | 169423 |
+| 9631981 | Q52380526 | APL Changi | length | 369 | 397.88 |
+| 9631981 | Q52380526 | APL Changi | gross tonnage | 151963 | 169423 |
+| 9631993 | Q83489266 | APL Vanda | length | 368.5 | 397.88 |
+| 9631993 | Q83489266 | APL Vanda | gross tonnage | 151963 | 169423 |
+| 9632002 | Q52380532 | APL Singapura | length | 368.5 | 397.56 |
+| 9632002 | Q52380532 | APL Singapura | gross tonnage | 151963 | 169423 |
+| 9632014 | Q52380536 | APL Merlion | length | 369 | 397.88 |
+| 9632014 | Q52380536 | APL Merlion | length | 368.5 | 397.88 |
+| 9632014 | Q52380536 | APL Merlion | gross tonnage | 151015 | 168423 |
+| 9632026 | Q83490438 | APL Fullerton | length | 368.5 | 397.88 |
+| 9632026 | Q83490438 | APL Fullerton | gross tonnage | 151963 | 168423 |
+| 9632040 | Q52380537 | APL Sentosa | gross tonnage | 151015 | 152350 |
+| 9729075 | Q84264158 | CMA CGM Rodolphe | gross tonnage | 95256 | 96223 |
+| 9729087 | Q84264160 | CMA CGM Carl Antoine | gross tonnage | 95256 | 96223 |
+| 9729099 | Q84264165 | CMA CGM Lisa Marie | gross tonnage | 95256 | 96223 |
+| 9729104 | Q84264166 | CMA CGM Jacques Joseph | gross tonnage | 95256 | 96223 |
+| 9729128 | Q84264173 | CMA CGM Jean Gabriel | gross tonnage | 95256 | 96223 |
 
 ## Judgement calls
 
@@ -20,8 +79,9 @@ Lint passes with no errors. The preview shows no failing lines and no new proble
 - **APL ships** in this batch get CMA CGM as operator, because that is the company the source names.
 - **12 ships keep a second operator** (CPO, Reederei Nord, Columbia, Seatrade, Zeaborn). These look like former managers or owners, but I have no end dates, so I left them.
 - **No start dates** on the new operator statements: the source gives none.
-- **Flags added** come from the EU MRV port of registry. Zephyr, Kimberley and Galapagos use US Coast Guard records, whose newest certificates date from 2022 to 2024.
-- **Left out:** Mont Ventoux (9129586) and Aknoul (8917883), which are under CMA companies but carry other names. CMA CGM Everglade, Trocadero and Sorbonne get no flag.
+- **Flags added** come from the EU MRV port of registry, DNV or the US Coast Guard.
+- **Coast Guard records** are used only where the newest certificate is from 2020 or later.
+- **Left out:** Mont Ventoux (9129586) and Aknoul (8917883), which are under CMA companies but carry other names. 
 - **Stena Forecaster** stays as CMA CGM's: The Ferry Site and Stena RoRo's fleet page both say so.
 
 ## Not covered yet

@@ -136,6 +136,427 @@ Q83652490|P137|Q1023867|S854|"https://mrv.emsa.europa.eu/#public/emission-report
 Q84262071|P137|Q1023867|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q52379498|P137|Q1023867|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q108377129|P137|Q1023867|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q10573165|P571|+2003-04-28T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/22315"|S1476|en:"DNV Vessel Register: STENA FORECASTER (IMO 9214678)"|S813|+2026-12-25T00:00:00Z/11
+Q114988068|Lmul|"CMA CGM Chiwan"
+Q114988068|P2317|"C6FN9"|S854|"https://vesselregister.dnv.com/vesselregister/details/23544"|S1476|en:"DNV Vessel Register: CMA CGM CHIWAN (IMO 9224312)"|S813|+2026-12-25T00:00:00Z/11
+Q114988068|P2261|32.25U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/23544"|S1476|en:"DNV Vessel Register: CMA CGM CHIWAN (IMO 9224312)"|S813|+2026-12-25T00:00:00Z/11
+Q114988068|P2262|12.739U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/23544"|S1476|en:"DNV Vessel Register: CMA CGM CHIWAN (IMO 9224312)"|S813|+2026-12-25T00:00:00Z/11
+Q114988068|P571|+2001-09-20T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/23544"|S1476|en:"DNV Vessel Register: CMA CGM CHIWAN (IMO 9224312)"|S813|+2026-12-25T00:00:00Z/11
+Q114988068|P617|"1343"|S854|"https://vesselregister.dnv.com/vesselregister/details/23544"|S1476|en:"DNV Vessel Register: CMA CGM CHIWAN (IMO 9224312)"|S813|+2026-12-25T00:00:00Z/11
+Q114988068|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/23544"|S1476|en:"DNV Vessel Register: CMA CGM CHIWAN (IMO 9224312)"|S813|+2026-12-25T00:00:00Z/11
+Q114988068|P1448|en:"CMA CGM Chiwan"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84266010|P2261|29.8U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G94958"|S1476|en:"DNV Vessel Register: APL CAIRO (IMO 9234109)"|S813|+2026-12-25T00:00:00Z/11
+Q84266010|P571|+2001-08-24T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G94958"|S1476|en:"DNV Vessel Register: APL CAIRO (IMO 9234109)"|S813|+2026-12-25T00:00:00Z/11
+Q84266010|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G94958"|S1476|en:"DNV Vessel Register: APL CAIRO (IMO 9234109)"|S813|+2026-12-25T00:00:00Z/11
+Q84266010|P1448|en:"APL Cairo"|S854|"https://vesselregister.dnv.com/vesselregister/details/G94958"|S1476|en:"DNV Vessel Register: APL CAIRO (IMO 9234109)"|S813|+2026-12-25T00:00:00Z/11
+Q84266014|P2261|29.8U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G94960"|S1476|en:"DNV Vessel Register: APL PUSAN (IMO 9234123)"|S813|+2026-12-25T00:00:00Z/11
+Q84266014|P571|+2002-06-01T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G94960"|S1476|en:"DNV Vessel Register: APL PUSAN (IMO 9234123)"|S813|+2026-12-25T00:00:00Z/11
+Q84266014|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G94960"|S1476|en:"DNV Vessel Register: APL PUSAN (IMO 9234123)"|S813|+2026-12-25T00:00:00Z/11
+Q84266014|P1448|en:"APL Pusan"|S854|"https://vesselregister.dnv.com/vesselregister/details/G94960"|S1476|en:"DNV Vessel Register: APL PUSAN (IMO 9234123)"|S813|+2026-12-25T00:00:00Z/11
+Q84266016|P2261|29.8U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G94961"|S1476|en:"DNV Vessel Register: CMA CGM GUARANI (IMO 9234135)"|S813|+2026-12-25T00:00:00Z/11
+Q84266016|P571|+2002-09-01T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G94961"|S1476|en:"DNV Vessel Register: CMA CGM GUARANI (IMO 9234135)"|S813|+2026-12-25T00:00:00Z/11
+Q84266016|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G94961"|S1476|en:"DNV Vessel Register: CMA CGM GUARANI (IMO 9234135)"|S813|+2026-12-25T00:00:00Z/11
+Q84260670|P2261|32.24U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G110521"|S1476|en:"DNV Vessel Register: CMA CGM PARANAGUA (IMO 9246683)"|S813|+2026-12-25T00:00:00Z/11
+Q84260670|P571|+2005-01-06T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G110521"|S1476|en:"DNV Vessel Register: CMA CGM PARANAGUA (IMO 9246683)"|S813|+2026-12-25T00:00:00Z/11
+Q84260670|P617|"B178-I/11"|S854|"https://vesselregister.dnv.com/vesselregister/details/G110521"|S1476|en:"DNV Vessel Register: CMA CGM PARANAGUA (IMO 9246683)"|S813|+2026-12-25T00:00:00Z/11
+Q84260670|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G110521"|S1476|en:"DNV Vessel Register: CMA CGM PARANAGUA (IMO 9246683)"|S813|+2026-12-25T00:00:00Z/11
+Q106319806|P1448|en:"CMA CGM Eiffel"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83631968|P2261|32.2U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM PUGET (IMO 9248124)"|S813|+2026-12-25T00:00:00Z/11
+Q83631968|P571|+2002-00-00T00:00:00Z/9|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM PUGET (IMO 9248124)"|S813|+2026-12-25T00:00:00Z/11
+Q83631968|P1448|en:"CMA CGM Puget"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52354029|P571|+2004-00-00T00:00:00Z/9|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM MOZART (IMO 9280615)"|S813|+2026-12-25T00:00:00Z/11
+Q84264432|P2261|30U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G130193"|S1476|en:"DNV Vessel Register: CMA CGM SAN ANTONIO (IMO 9294173)"|S813|+2026-12-25T00:00:00Z/11
+Q84264432|P571|+2005-10-26T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G130193"|S1476|en:"DNV Vessel Register: CMA CGM SAN ANTONIO (IMO 9294173)"|S813|+2026-12-25T00:00:00Z/11
+Q84264432|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G130193"|S1476|en:"DNV Vessel Register: CMA CGM SAN ANTONIO (IMO 9294173)"|S813|+2026-12-25T00:00:00Z/11
+Q84264430|P2261|42.8U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G130174"|S1476|en:"DNV Vessel Register: CMA CGM NINGBO (IMO 9295218)"|S813|+2026-12-25T00:00:00Z/11
+Q84264430|P571|+2005-11-29T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G130174"|S1476|en:"DNV Vessel Register: CMA CGM NINGBO (IMO 9295218)"|S813|+2026-12-25T00:00:00Z/11
+Q84264430|P617|"H1583"|S854|"https://vesselregister.dnv.com/vesselregister/details/G130174"|S1476|en:"DNV Vessel Register: CMA CGM NINGBO (IMO 9295218)"|S813|+2026-12-25T00:00:00Z/11
+Q84264430|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G130174"|S1476|en:"DNV Vessel Register: CMA CGM NINGBO (IMO 9295218)"|S813|+2026-12-25T00:00:00Z/11
+Q52355062|P2261|42.8U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM NABUCCO (IMO 9299630)"|S813|+2026-12-25T00:00:00Z/11
+Q52355062|P571|+2006-00-00T00:00:00Z/9|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM NABUCCO (IMO 9299630)"|S813|+2026-12-25T00:00:00Z/11
+Q2931717|P2261|42.8U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/34701"|S1476|en:"DNV Vessel Register: CMA CGM FIDELIO (IMO 9299642)"|S813|+2026-12-25T00:00:00Z/11
+Q2931717|P571|+2006-05-26T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/34701"|S1476|en:"DNV Vessel Register: CMA CGM FIDELIO (IMO 9299642)"|S813|+2026-12-25T00:00:00Z/11
+Q2931717|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/34701"|S1476|en:"DNV Vessel Register: CMA CGM FIDELIO (IMO 9299642)"|S813|+2026-12-25T00:00:00Z/11
+Q2116458|P2317|"FMFT"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM LA TRAVIATA (IMO 9299795)"|S813|+2026-12-25T00:00:00Z/11
+Q2116458|P2261|42.8U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM LA TRAVIATA (IMO 9299795)"|S813|+2026-12-25T00:00:00Z/11
+Q2116458|P571|+2005-00-00T00:00:00Z/9|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM LA TRAVIATA (IMO 9299795)"|S813|+2026-12-25T00:00:00Z/11
+Q84260816|P2261|30.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G111086"|S1476|en:"DNV Vessel Register: CMA CGM MALTA (IMO 9301433)"|S813|+2026-12-25T00:00:00Z/11
+Q84260816|P571|+2004-10-27T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G111086"|S1476|en:"DNV Vessel Register: CMA CGM MALTA (IMO 9301433)"|S813|+2026-12-25T00:00:00Z/11
+Q84260816|P617|"H1624"|S854|"https://vesselregister.dnv.com/vesselregister/details/G111086"|S1476|en:"DNV Vessel Register: CMA CGM MALTA (IMO 9301433)"|S813|+2026-12-25T00:00:00Z/11
+Q84260816|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G111086"|S1476|en:"DNV Vessel Register: CMA CGM MALTA (IMO 9301433)"|S813|+2026-12-25T00:00:00Z/11
+Q105303571|P571|+2006-00-00T00:00:00Z/9|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM NAVEGANTES (IMO 9303780)"|S813|+2026-12-25T00:00:00Z/11
+Q84261029|P2261|27.4U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G111635"|S1476|en:"DNV Vessel Register: CMA CGM SUEZ (IMO 9312652)"|S813|+2026-12-25T00:00:00Z/11
+Q84261029|P571|+2006-07-07T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G111635"|S1476|en:"DNV Vessel Register: CMA CGM SUEZ (IMO 9312652)"|S813|+2026-12-25T00:00:00Z/11
+Q84261029|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G111635"|S1476|en:"DNV Vessel Register: CMA CGM SUEZ (IMO 9312652)"|S813|+2026-12-25T00:00:00Z/11
+Q84264489|P1448|en:"CMA CGM Sydney"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83641264|P2043|294.1U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM BLUE WHALE (IMO 9317963)"|S813|+2026-12-25T00:00:00Z/11
+Q83641264|P2261|32.2U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM BLUE WHALE (IMO 9317963)"|S813|+2026-12-25T00:00:00Z/11
+Q83641264|P571|+2007-00-00T00:00:00Z/9|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM BLUE WHALE (IMO 9317963)"|S813|+2026-12-25T00:00:00Z/11
+Q83641264|P1448|en:"CMA CGM Blue Whale"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84264535|P2317|"9HA5480"|S854|"https://vesselregister.dnv.com/vesselregister/details/G130281"|S1476|en:"DNV Vessel Register: CMA CGM ISKENDERUN (IMO 9321902)"|S813|+2026-12-25T00:00:00Z/11
+Q84264535|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/G130281"|S1476|en:"DNV Vessel Register: CMA CGM ISKENDERUN (IMO 9321902)"|S813|+2026-12-25T00:00:00Z/11
+Q84264535|P2261|32.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G130281"|S1476|en:"DNV Vessel Register: CMA CGM ISKENDERUN (IMO 9321902)"|S813|+2026-12-25T00:00:00Z/11
+Q84264535|P571|+2007-07-12T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G130281"|S1476|en:"DNV Vessel Register: CMA CGM ISKENDERUN (IMO 9321902)"|S813|+2026-12-25T00:00:00Z/11
+Q84264535|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G130281"|S1476|en:"DNV Vessel Register: CMA CGM ISKENDERUN (IMO 9321902)"|S813|+2026-12-25T00:00:00Z/11
+Q105764487|P1448|en:"CMA CGM Barracuda"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83631953|P2261|32.2U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM DOLPHIN (IMO 9322487)"|S813|+2026-12-25T00:00:00Z/11
+Q83631953|P571|+2007-00-00T00:00:00Z/9|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM DOLPHIN (IMO 9322487)"|S813|+2026-12-25T00:00:00Z/11
+Q83631953|P532|Q23800|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52375687|P2261|32.2U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM MANTA RAY (IMO 9322499)"|S813|+2026-12-25T00:00:00Z/11
+Q52375687|P571|+2007-00-00T00:00:00Z/9|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM MANTA RAY (IMO 9322499)"|S813|+2026-12-25T00:00:00Z/11
+Q52375687|P532|Q23800|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83631960|P2261|32.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G130284"|S1476|en:"DNV Vessel Register: CMA CGM ALIAGA (IMO 9323039)"|S813|+2026-12-25T00:00:00Z/11
+Q83631960|P571|+2008-04-14T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G130284"|S1476|en:"DNV Vessel Register: CMA CGM ALIAGA (IMO 9323039)"|S813|+2026-12-25T00:00:00Z/11
+Q83631960|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G130284"|S1476|en:"DNV Vessel Register: CMA CGM ALIAGA (IMO 9323039)"|S813|+2026-12-25T00:00:00Z/11
+Q83638316|P571|+2006-03-02T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G111120"|S1476|en:"DNV Vessel Register: CMA CGM ABIDJAN (IMO 9323481)"|S813|+2026-12-25T00:00:00Z/11
+Q83638316|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G111120"|S1476|en:"DNV Vessel Register: CMA CGM ABIDJAN (IMO 9323481)"|S813|+2026-12-25T00:00:00Z/11
+Q84261011|P1448|en:"CMA CGM Kailas"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84261227|P2261|27.6U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G112045"|S1476|en:"DNV Vessel Register: CMA CGM BALBOA (IMO 9344655)"|S813|+2026-12-25T00:00:00Z/11
+Q84261227|P571|+2007-10-09T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G112045"|S1476|en:"DNV Vessel Register: CMA CGM BALBOA (IMO 9344655)"|S813|+2026-12-25T00:00:00Z/11
+Q84261227|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G112045"|S1476|en:"DNV Vessel Register: CMA CGM BALBOA (IMO 9344655)"|S813|+2026-12-25T00:00:00Z/11
+Q84261241|P2261|27.59U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G112054"|S1476|en:"DNV Vessel Register: CMA CGM DAVAO (IMO 9347293)"|S813|+2026-12-25T00:00:00Z/11
+Q84261241|P571|+2008-04-22T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G112054"|S1476|en:"DNV Vessel Register: CMA CGM DAVAO (IMO 9347293)"|S813|+2026-12-25T00:00:00Z/11
+Q84261241|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G112054"|S1476|en:"DNV Vessel Register: CMA CGM DAVAO (IMO 9347293)"|S813|+2026-12-25T00:00:00Z/11
+Q105765396|P2261|32.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/26410"|S1476|en:"DNV Vessel Register: CMA CGM SAVANNAH (IMO 9348431)"|S813|+2026-12-25T00:00:00Z/11
+Q105765396|P571|+2008-08-19T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/26410"|S1476|en:"DNV Vessel Register: CMA CGM SAVANNAH (IMO 9348431)"|S813|+2026-12-25T00:00:00Z/11
+Q105765396|P617|"4025"|S854|"https://vesselregister.dnv.com/vesselregister/details/26410"|S1476|en:"DNV Vessel Register: CMA CGM SAVANNAH (IMO 9348431)"|S813|+2026-12-25T00:00:00Z/11
+Q105765396|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/26410"|S1476|en:"DNV Vessel Register: CMA CGM SAVANNAH (IMO 9348431)"|S813|+2026-12-25T00:00:00Z/11
+Q105765397|Lde|"CMA CGM Montoir"
+Q105765397|Len|"CMA CGM Montoir"
+Q105765397|P2317|"9HA5322"|S854|"https://vesselregister.dnv.com/vesselregister/details/26411"|S1476|en:"DNV Vessel Register: CMA CGM MONTOIR (IMO 9348443)"|S813|+2026-12-25T00:00:00Z/11
+Q105765397|P2261|32.2115U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/26411"|S1476|en:"DNV Vessel Register: CMA CGM MONTOIR (IMO 9348443)"|S813|+2026-12-25T00:00:00Z/11
+Q105765397|P2262|12.75U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/26411"|S1476|en:"DNV Vessel Register: CMA CGM MONTOIR (IMO 9348443)"|S813|+2026-12-25T00:00:00Z/11
+Q105765397|P571|+2008-08-25T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/26411"|S1476|en:"DNV Vessel Register: CMA CGM MONTOIR (IMO 9348443)"|S813|+2026-12-25T00:00:00Z/11
+Q105765397|P617|"4026"|S854|"https://vesselregister.dnv.com/vesselregister/details/26411"|S1476|en:"DNV Vessel Register: CMA CGM MONTOIR (IMO 9348443)"|S813|+2026-12-25T00:00:00Z/11
+Q105765397|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/26411"|S1476|en:"DNV Vessel Register: CMA CGM MONTOIR (IMO 9348443)"|S813|+2026-12-25T00:00:00Z/11
+Q105765397|P1448|en:"CMA CGM Montoir"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52377431|P532|Q23800|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84261635|P2261|27.6U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G112868"|S1476|en:"DNV Vessel Register: CMA CGM CEBU (IMO 9362736)"|S813|+2026-12-25T00:00:00Z/11
+Q84261635|P571|+2008-10-07T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G112868"|S1476|en:"DNV Vessel Register: CMA CGM CEBU (IMO 9362736)"|S813|+2026-12-25T00:00:00Z/11
+Q84261635|P617|"KA509"|S854|"https://vesselregister.dnv.com/vesselregister/details/G112868"|S1476|en:"DNV Vessel Register: CMA CGM CEBU (IMO 9362736)"|S813|+2026-12-25T00:00:00Z/11
+Q84261635|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G112868"|S1476|en:"DNV Vessel Register: CMA CGM CEBU (IMO 9362736)"|S813|+2026-12-25T00:00:00Z/11
+Q105765964|P2261|32.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44412"|S1476|en:"DNV Vessel Register: CMA CGM MONTREAL (IMO 9363417)"|S813|+2026-12-25T00:00:00Z/11
+Q105765964|P2262|11.254U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44412"|S1476|en:"DNV Vessel Register: CMA CGM MONTREAL (IMO 9363417)"|S813|+2026-12-25T00:00:00Z/11
+Q105765964|P571|+2007-07-19T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/44412"|S1476|en:"DNV Vessel Register: CMA CGM MONTREAL (IMO 9363417)"|S813|+2026-12-25T00:00:00Z/11
+Q105765964|P617|"707"|S854|"https://vesselregister.dnv.com/vesselregister/details/44412"|S1476|en:"DNV Vessel Register: CMA CGM MONTREAL (IMO 9363417)"|S813|+2026-12-25T00:00:00Z/11
+Q105765964|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/44412"|S1476|en:"DNV Vessel Register: CMA CGM MONTREAL (IMO 9363417)"|S813|+2026-12-25T00:00:00Z/11
+Q83601901|P2261|42.8U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G112724"|S1476|en:"DNV Vessel Register: CMA CGM PELLEAS (IMO 9365788)"|S813|+2026-12-25T00:00:00Z/11
+Q83601901|P571|+2008-08-22T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G112724"|S1476|en:"DNV Vessel Register: CMA CGM PELLEAS (IMO 9365788)"|S813|+2026-12-25T00:00:00Z/11
+Q83601901|P617|"H1891"|S854|"https://vesselregister.dnv.com/vesselregister/details/G112724"|S1476|en:"DNV Vessel Register: CMA CGM PELLEAS (IMO 9365788)"|S813|+2026-12-25T00:00:00Z/11
+Q83601901|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G112724"|S1476|en:"DNV Vessel Register: CMA CGM PELLEAS (IMO 9365788)"|S813|+2026-12-25T00:00:00Z/11
+Q5012847|P2261|42.8U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G112725"|S1476|en:"DNV Vessel Register: CMA CGM BUTTERFLY (IMO 9365790)"|S813|+2026-12-25T00:00:00Z/11
+Q5012847|P571|+2008-11-17T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G112725"|S1476|en:"DNV Vessel Register: CMA CGM BUTTERFLY (IMO 9365790)"|S813|+2026-12-25T00:00:00Z/11
+Q5012847|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G112725"|S1476|en:"DNV Vessel Register: CMA CGM BUTTERFLY (IMO 9365790)"|S813|+2026-12-25T00:00:00Z/11
+Q83578120|P2261|42.8U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G112726"|S1476|en:"DNV Vessel Register: CMA CGM IVANHOE (IMO 9365805)"|S813|+2026-12-25T00:00:00Z/11
+Q83578120|P571|+2008-12-30T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G112726"|S1476|en:"DNV Vessel Register: CMA CGM IVANHOE (IMO 9365805)"|S813|+2026-12-25T00:00:00Z/11
+Q83578120|P617|"H1893"|S854|"https://vesselregister.dnv.com/vesselregister/details/G112726"|S1476|en:"DNV Vessel Register: CMA CGM IVANHOE (IMO 9365805)"|S813|+2026-12-25T00:00:00Z/11
+Q83578120|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G112726"|S1476|en:"DNV Vessel Register: CMA CGM IVANHOE (IMO 9365805)"|S813|+2026-12-25T00:00:00Z/11
+Q83641655|P2261|25U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G107111"|S1476|en:"DNV Vessel Register: CMA CGM NOUADHIBOU (IMO 9376892)"|S813|+2026-12-25T00:00:00Z/11
+Q83641655|P2262|9.5U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G107111"|S1476|en:"DNV Vessel Register: CMA CGM NOUADHIBOU (IMO 9376892)"|S813|+2026-12-25T00:00:00Z/11
+Q83641655|P571|+2007-05-08T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G107111"|S1476|en:"DNV Vessel Register: CMA CGM NOUADHIBOU (IMO 9376892)"|S813|+2026-12-25T00:00:00Z/11
+Q83641655|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G107111"|S1476|en:"DNV Vessel Register: CMA CGM NOUADHIBOU (IMO 9376892)"|S813|+2026-12-25T00:00:00Z/11
+Q84261344|P2261|29.8U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G112302"|S1476|en:"DNV Vessel Register: CMA CGM SEMARANG (IMO 9377133)"|S813|+2026-12-25T00:00:00Z/11
+Q84261344|P571|+2007-09-07T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G112302"|S1476|en:"DNV Vessel Register: CMA CGM SEMARANG (IMO 9377133)"|S813|+2026-12-25T00:00:00Z/11
+Q84261344|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G112302"|S1476|en:"DNV Vessel Register: CMA CGM SEMARANG (IMO 9377133)"|S813|+2026-12-25T00:00:00Z/11
+Q85980835|P2261|45.6U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM PEGASUS (IMO 9399210)"|S813|+2026-12-25T00:00:00Z/11
+Q83638036|P2261|45.6U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM TITAN (IMO 9399222)"|S813|+2026-12-25T00:00:00Z/11
+Q83638036|P571|+2009-00-00T00:00:00Z/9|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM TITAN (IMO 9399222)"|S813|+2026-12-25T00:00:00Z/11
+Q83637668|P2261|40.0U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM LAMARTINE (IMO 9409194)"|S813|+2026-12-25T00:00:00Z/11
+Q83637668|P571|+2010-00-00T00:00:00Z/9|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM LAMARTINE (IMO 9409194)"|S813|+2026-12-25T00:00:00Z/11
+Q2388024|P2261|45.6U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM ANDROMEDA (IMO 9410727)"|S813|+2026-12-25T00:00:00Z/11
+Q83638403|P2261|45.6U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM CALLISTO (IMO 9410753)"|S813|+2026-12-25T00:00:00Z/11
+Q83638403|P571|+2010-00-00T00:00:00Z/9|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM CALLISTO (IMO 9410753)"|S813|+2026-12-25T00:00:00Z/11
+Q83631982|P2261|45.6U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM CENTAURUS (IMO 9410777)"|S813|+2026-12-25T00:00:00Z/11
+Q83631369|P2261|45.6U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM COLUMBA (IMO 9410789)"|S813|+2026-12-25T00:00:00Z/11
+Q83631369|P571|+2011-00-00T00:00:00Z/9|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM COLUMBA (IMO 9410789)"|S813|+2026-12-25T00:00:00Z/11
+Q83597654|P2261|45.6U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM GEMINI (IMO 9410791)"|S813|+2026-12-25T00:00:00Z/11
+Q83597654|P571|+2011-00-00T00:00:00Z/9|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM GEMINI (IMO 9410791)"|S813|+2026-12-25T00:00:00Z/11
+Q86059980|P2261|27.6U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44561"|S1476|en:"DNV Vessel Register: CMA CGM SURABAYA (IMO 9412830)"|S813|+2026-12-25T00:00:00Z/11
+Q86059980|P2262|9.5U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44561"|S1476|en:"DNV Vessel Register: CMA CGM SURABAYA (IMO 9412830)"|S813|+2026-12-25T00:00:00Z/11
+Q86059980|P571|+2007-07-19T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/44561"|S1476|en:"DNV Vessel Register: CMA CGM SURABAYA (IMO 9412830)"|S813|+2026-12-25T00:00:00Z/11
+Q86059980|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/44561"|S1476|en:"DNV Vessel Register: CMA CGM SURABAYA (IMO 9412830)"|S813|+2026-12-25T00:00:00Z/11
+Q83638082|P2261|42.75U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G114276"|S1476|en:"DNV Vessel Register: CMA CGM SAMSON (IMO 9436379)"|S813|+2026-12-25T00:00:00Z/11
+Q83638082|P571|+2011-12-15T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G114276"|S1476|en:"DNV Vessel Register: CMA CGM SAMSON (IMO 9436379)"|S813|+2026-12-25T00:00:00Z/11
+Q83638082|P617|"z00004"|S854|"https://vesselregister.dnv.com/vesselregister/details/G114276"|S1476|en:"DNV Vessel Register: CMA CGM SAMSON (IMO 9436379)"|S813|+2026-12-25T00:00:00Z/11
+Q83652490|P2317|"9HA3788"|S854|"https://vesselregister.dnv.com/vesselregister/details/G112960"|S1476|en:"DNV Vessel Register: CMA CGM AMBARLI (IMO 9436422)"|S813|+2026-12-25T00:00:00Z/11
+Q83652490|P2261|32.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G112960"|S1476|en:"DNV Vessel Register: CMA CGM AMBARLI (IMO 9436422)"|S813|+2026-12-25T00:00:00Z/11
+Q83652490|P2262|12U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G112960"|S1476|en:"DNV Vessel Register: CMA CGM AMBARLI (IMO 9436422)"|S813|+2026-12-25T00:00:00Z/11
+Q83652490|P571|+2008-03-10T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G112960"|S1476|en:"DNV Vessel Register: CMA CGM AMBARLI (IMO 9436422)"|S813|+2026-12-25T00:00:00Z/11
+Q83652490|P617|"SS1130"|S854|"https://vesselregister.dnv.com/vesselregister/details/G112960"|S1476|en:"DNV Vessel Register: CMA CGM AMBARLI (IMO 9436422)"|S813|+2026-12-25T00:00:00Z/11
+Q83652490|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G112960"|S1476|en:"DNV Vessel Register: CMA CGM AMBARLI (IMO 9436422)"|S813|+2026-12-25T00:00:00Z/11
+Q84262116|P2261|32.25U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G113935"|S1476|en:"DNV Vessel Register: CMA CGM LEBU (IMO 9443463)"|S813|+2026-12-25T00:00:00Z/11
+Q84262116|P571|+2010-06-04T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G113935"|S1476|en:"DNV Vessel Register: CMA CGM LEBU (IMO 9443463)"|S813|+2026-12-25T00:00:00Z/11
+Q84262116|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G113935"|S1476|en:"DNV Vessel Register: CMA CGM LEBU (IMO 9443463)"|S813|+2026-12-25T00:00:00Z/11
+Q84262061|P2261|32.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G113747"|S1476|en:"DNV Vessel Register: CMA CGM MENDELSSOHN (IMO 9449106)"|S813|+2026-12-25T00:00:00Z/11
+Q84262061|P571|+2012-04-26T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G113747"|S1476|en:"DNV Vessel Register: CMA CGM MENDELSSOHN (IMO 9449106)"|S813|+2026-12-25T00:00:00Z/11
+Q84262061|P617|"SS1144"|S854|"https://vesselregister.dnv.com/vesselregister/details/G113747"|S1476|en:"DNV Vessel Register: CMA CGM MENDELSSOHN (IMO 9449106)"|S813|+2026-12-25T00:00:00Z/11
+Q84262061|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G113747"|S1476|en:"DNV Vessel Register: CMA CGM MENDELSSOHN (IMO 9449106)"|S813|+2026-12-25T00:00:00Z/11
+Q83638589|P2261|42.8U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM CENDRILLON (IMO 9449819)"|S813|+2026-12-25T00:00:00Z/11
+Q83638589|P571|+2009-00-00T00:00:00Z/9|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM CENDRILLON (IMO 9449819)"|S813|+2026-12-25T00:00:00Z/11
+Q83638589|P1448|en:"CMA CGM Cendrillon"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105767912|P2261|42.8U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM DALILA (IMO 9450624)"|S813|+2026-12-25T00:00:00Z/11
+Q105767912|P571|+2010-00-00T00:00:00Z/9|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM DALILA (IMO 9450624)"|S813|+2026-12-25T00:00:00Z/11
+Q105767912|P1448|en:"Cma Cgm Dalila"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105767913|P532|Q23800|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105767913|P1448|en:"Cma Cgm Titus"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105767960|P1448|en:"Cma Cgm Africa One"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83632235|P1448|en:"CMA CGM Africa Two"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52379277|P1448|en:"CMA CGM Africa Three"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105767961|P2261|37.3U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM AFRICA FOUR (IMO 9451965)"|S813|+2026-12-25T00:00:00Z/11
+Q105767961|P1448|en:"Cma Cgm Africa Four"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q1593454|P571|+2009-00-00T00:00:00Z/9|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM CORTE REAL (IMO 9454400)"|S813|+2026-12-25T00:00:00Z/11
+Q5012850|P571|+2009-00-00T00:00:00Z/9|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM LAPEROUSE (IMO 9454412)"|S813|+2026-12-25T00:00:00Z/11
+Q5012846|P532|Q23800|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q5012848|P2261|53.6U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM JULES VERNE (IMO 9454450)"|S813|+2026-12-25T00:00:00Z/11
+Q5012848|P571|+2012-00-00T00:00:00Z/9|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM JULES VERNE (IMO 9454450)"|S813|+2026-12-25T00:00:00Z/11
+Q84257075|Lde|"APL Gwangyang"
+Q84257075|Lmul|"APL Gwangyang"
+Q84257075|P2261|45.6U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/37110"|S1476|en:"DNV Vessel Register: APL GWANGYANG (IMO 9461879)"|S813|+2026-12-25T00:00:00Z/11
+Q84257075|P571|+2011-12-14T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/37110"|S1476|en:"DNV Vessel Register: APL GWANGYANG (IMO 9461879)"|S813|+2026-12-25T00:00:00Z/11
+Q84257075|P617|"2159"|S854|"https://vesselregister.dnv.com/vesselregister/details/37110"|S1476|en:"DNV Vessel Register: APL GWANGYANG (IMO 9461879)"|S813|+2026-12-25T00:00:00Z/11
+Q84257075|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/37110"|S1476|en:"DNV Vessel Register: APL GWANGYANG (IMO 9461879)"|S813|+2026-12-25T00:00:00Z/11
+Q84257075|P1448|en:"APL Gwangyang"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84257078|P2261|45.6U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/37112"|S1476|en:"DNV Vessel Register: APL LE HAVRE (IMO 9461881)"|S813|+2026-12-25T00:00:00Z/11
+Q84257078|P571|+2012-04-16T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/37112"|S1476|en:"DNV Vessel Register: APL LE HAVRE (IMO 9461881)"|S813|+2026-12-25T00:00:00Z/11
+Q84257078|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/37112"|S1476|en:"DNV Vessel Register: APL LE HAVRE (IMO 9461881)"|S813|+2026-12-25T00:00:00Z/11
+Q84257078|P1448|en:"APL Le Havre"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84257076|P2261|45.6U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/37111"|S1476|en:"DNV Vessel Register: APL QINGDAO (IMO 9461893)"|S813|+2026-12-25T00:00:00Z/11
+Q84257076|P571|+2012-05-21T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/37111"|S1476|en:"DNV Vessel Register: APL QINGDAO (IMO 9461893)"|S813|+2026-12-25T00:00:00Z/11
+Q84257076|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/37111"|S1476|en:"DNV Vessel Register: APL QINGDAO (IMO 9461893)"|S813|+2026-12-25T00:00:00Z/11
+Q84257076|P1448|en:"APL Qingdao"|S854|"https://vesselregister.dnv.com/vesselregister/details/37111"|S1476|en:"DNV Vessel Register: APL QINGDAO (IMO 9461893)"|S813|+2026-12-25T00:00:00Z/11
+Q83638404|P8047|Q334|S854|"https://vesselregister.dnv.com/vesselregister/details/G114337"|S1476|en:"DNV Vessel Register: APL SOUTHAMPTON (IMO 9462017)"|S813|+2026-12-25T00:00:00Z/11
+Q83638404|P2261|45.19U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G114337"|S1476|en:"DNV Vessel Register: APL SOUTHAMPTON (IMO 9462017)"|S813|+2026-12-25T00:00:00Z/11
+Q83638404|P571|+2012-04-23T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G114337"|S1476|en:"DNV Vessel Register: APL SOUTHAMPTON (IMO 9462017)"|S813|+2026-12-25T00:00:00Z/11
+Q83638404|P617|"4191"|S854|"https://vesselregister.dnv.com/vesselregister/details/G114337"|S1476|en:"DNV Vessel Register: APL SOUTHAMPTON (IMO 9462017)"|S813|+2026-12-25T00:00:00Z/11
+Q84262277|P2261|45.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G114338"|S1476|en:"DNV Vessel Register: APL SALALAH (IMO 9462029)"|S813|+2026-12-25T00:00:00Z/11
+Q84262277|P571|+2012-06-22T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G114338"|S1476|en:"DNV Vessel Register: APL SALALAH (IMO 9462029)"|S813|+2026-12-25T00:00:00Z/11
+Q84262277|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G114338"|S1476|en:"DNV Vessel Register: APL SALALAH (IMO 9462029)"|S813|+2026-12-25T00:00:00Z/11
+Q84262277|P1448|en:"APL Salalah"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84262279|P2261|45.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G114339"|S1476|en:"DNV Vessel Register: APL YANGSHAN (IMO 9462031)"|S813|+2026-12-25T00:00:00Z/11
+Q84262279|P571|+2012-09-03T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G114339"|S1476|en:"DNV Vessel Register: APL YANGSHAN (IMO 9462031)"|S813|+2026-12-25T00:00:00Z/11
+Q84262279|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G114339"|S1476|en:"DNV Vessel Register: APL YANGSHAN (IMO 9462031)"|S813|+2026-12-25T00:00:00Z/11
+Q84262279|P1448|en:"APL Yangshan"|S854|"https://vesselregister.dnv.com/vesselregister/details/G114339"|S1476|en:"DNV Vessel Register: APL YANGSHAN (IMO 9462031)"|S813|+2026-12-25T00:00:00Z/11
+Q84262282|Lmul|"APL Barcelona"
+Q84262282|P2261|45.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G114340"|S1476|en:"DNV Vessel Register: APL BARCELONA (IMO 9462043)"|S813|+2026-12-25T00:00:00Z/11
+Q84262282|P571|+2012-10-29T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G114340"|S1476|en:"DNV Vessel Register: APL BARCELONA (IMO 9462043)"|S813|+2026-12-25T00:00:00Z/11
+Q84262282|P617|"4194"|S854|"https://vesselregister.dnv.com/vesselregister/details/G114340"|S1476|en:"DNV Vessel Register: APL BARCELONA (IMO 9462043)"|S813|+2026-12-25T00:00:00Z/11
+Q84262282|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G114340"|S1476|en:"DNV Vessel Register: APL BARCELONA (IMO 9462043)"|S813|+2026-12-25T00:00:00Z/11
+Q84262282|P1448|en:"APL Barcelona"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83641537|P2261|48.2U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: EDISON (IMO 9463011)"|S813|+2026-12-25T00:00:00Z/11
+Q126202898|Lde|"CMA CGM Constanza"
+Q126202898|Len|"CMA CGM Constanza"
+Q126202898|P1448|en:"CMA CGM Constanza"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84262120|P532|Q23800|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52379498|P2261|48.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G114956"|S1476|en:"DNV Vessel Register: CMA CGM NEVADA (IMO 9471408)"|S813|+2026-12-25T00:00:00Z/11
+Q52379498|P571|+2011-11-04T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G114956"|S1476|en:"DNV Vessel Register: CMA CGM NEVADA (IMO 9471408)"|S813|+2026-12-25T00:00:00Z/11
+Q52379498|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G114956"|S1476|en:"DNV Vessel Register: CMA CGM NEVADA (IMO 9471408)"|S813|+2026-12-25T00:00:00Z/11
+Q105769553|P2261|27.4U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM MAPUTO (IMO 9491628)"|S813|+2026-12-25T00:00:00Z/11
+Q105769553|P571|+2011-00-00T00:00:00Z/9|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM MAPUTO (IMO 9491628)"|S813|+2026-12-25T00:00:00Z/11
+Q117026164|P2317|"9HA5704"|S854|"https://vesselregister.dnv.com/vesselregister/details/44560"|S1476|en:"DNV Vessel Register: CMA CGM NACALA (IMO 9550307)"|S813|+2026-12-25T00:00:00Z/11
+Q117026164|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/44560"|S1476|en:"DNV Vessel Register: CMA CGM NACALA (IMO 9550307)"|S813|+2026-12-25T00:00:00Z/11
+Q117026164|P2261|27.6U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44560"|S1476|en:"DNV Vessel Register: CMA CGM NACALA (IMO 9550307)"|S813|+2026-12-25T00:00:00Z/11
+Q117026164|P2262|9.5U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44560"|S1476|en:"DNV Vessel Register: CMA CGM NACALA (IMO 9550307)"|S813|+2026-12-25T00:00:00Z/11
+Q117026164|P571|+2009-12-24T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/44560"|S1476|en:"DNV Vessel Register: CMA CGM NACALA (IMO 9550307)"|S813|+2026-12-25T00:00:00Z/11
+Q117026164|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/44560"|S1476|en:"DNV Vessel Register: CMA CGM NACALA (IMO 9550307)"|S813|+2026-12-25T00:00:00Z/11
+Q84262771|P2261|27.4U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G116469"|S1476|en:"DNV Vessel Register: CMA CGM FUZHOU (IMO 9596313)"|S813|+2026-12-25T00:00:00Z/11
+Q84262771|P571|+2014-04-28T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G116469"|S1476|en:"DNV Vessel Register: CMA CGM FUZHOU (IMO 9596313)"|S813|+2026-12-25T00:00:00Z/11
+Q84262771|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G116469"|S1476|en:"DNV Vessel Register: CMA CGM FUZHOU (IMO 9596313)"|S813|+2026-12-25T00:00:00Z/11
+Q117046832|Lmul|"APL Vancouver"
+Q117046832|P2317|"9V9915"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: APL VANCOUVER (IMO 9597472)"|S813|+2026-12-25T00:00:00Z/11
+Q117046832|P2261|45.2U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: APL VANCOUVER (IMO 9597472)"|S813|+2026-12-25T00:00:00Z/11
+Q117046832|P1448|en:"APL Vancouver"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q107071875|P532|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q107071875|P1448|en:"APL New York"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q117046834|P2317|"9V9917"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: APL BOSTON (IMO 9597496)"|S813|+2026-12-25T00:00:00Z/11
+Q117046834|P2261|45.2U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: APL BOSTON (IMO 9597496)"|S813|+2026-12-25T00:00:00Z/11
+Q117046834|P571|+2013-00-00T00:00:00Z/9|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: APL BOSTON (IMO 9597496)"|S813|+2026-12-25T00:00:00Z/11
+Q117046834|P532|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q117046834|P1448|en:"APL Boston"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83651781|P1448|en:"APL Savannah"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q117046837|P2317|"9V9920"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: APL COLUMBUS (IMO 9597525)"|S813|+2026-12-25T00:00:00Z/11
+Q117046837|P532|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q117046837|P1448|en:"APL Columbus"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83641591|P1448|en:"APL Miami"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83631877|P8047|Q334|S854|"https://vesselregister.dnv.com/vesselregister/details/G116470"|S1476|en:"DNV Vessel Register: APL PARIS (IMO 9601302)"|S813|+2026-12-25T00:00:00Z/11
+Q83631877|P2261|45.21U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G116470"|S1476|en:"DNV Vessel Register: APL PARIS (IMO 9601302)"|S813|+2026-12-25T00:00:00Z/11
+Q83631877|P571|+2012-11-05T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G116470"|S1476|en:"DNV Vessel Register: APL PARIS (IMO 9601302)"|S813|+2026-12-25T00:00:00Z/11
+Q83631877|P617|"4238"|S854|"https://vesselregister.dnv.com/vesselregister/details/G116470"|S1476|en:"DNV Vessel Register: APL PARIS (IMO 9601302)"|S813|+2026-12-25T00:00:00Z/11
+Q84262774|P2261|45.21U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G116471"|S1476|en:"DNV Vessel Register: APL DUBLIN (IMO 9601314)"|S813|+2026-12-25T00:00:00Z/11
+Q84262774|P571|+2012-12-21T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G116471"|S1476|en:"DNV Vessel Register: APL DUBLIN (IMO 9601314)"|S813|+2026-12-25T00:00:00Z/11
+Q84262774|P1448|en:"APL Dublin"|S854|"https://vesselregister.dnv.com/vesselregister/details/G116471"|S1476|en:"DNV Vessel Register: APL DUBLIN (IMO 9601314)"|S813|+2026-12-25T00:00:00Z/11
+Q83642608|Lde|"CMA CGM Tokyo"
+Q83642608|Len|"CMA CGM Tokyo"
+Q83642608|P1448|en:"CMA CGM Tokyo"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83493216|P2317|"S6LT9"|S854|"https://vesselregister.dnv.com/vesselregister/details/32169"|S1476|en:"DNV Vessel Register: APL TEMASEK (IMO 9631955)"|S813|+2026-12-25T00:00:00Z/11
+Q83493216|P2261|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/32169"|S1476|en:"DNV Vessel Register: APL TEMASEK (IMO 9631955)"|S813|+2026-12-25T00:00:00Z/11
+Q83493216|P571|+2013-03-13T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/32169"|S1476|en:"DNV Vessel Register: APL TEMASEK (IMO 9631955)"|S813|+2026-12-25T00:00:00Z/11
+Q83493216|P617|"S630"|S854|"https://vesselregister.dnv.com/vesselregister/details/32169"|S1476|en:"DNV Vessel Register: APL TEMASEK (IMO 9631955)"|S813|+2026-12-25T00:00:00Z/11
+Q83493216|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/32169"|S1476|en:"DNV Vessel Register: APL TEMASEK (IMO 9631955)"|S813|+2026-12-25T00:00:00Z/11
+Q52380522|Lmul|"APL Lion City"
+Q52380522|P2261|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/32170"|S1476|en:"DNV Vessel Register: APL LION CITY (IMO 9631967)"|S813|+2026-12-25T00:00:00Z/11
+Q52380522|P571|+2013-04-10T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/32170"|S1476|en:"DNV Vessel Register: APL LION CITY (IMO 9631967)"|S813|+2026-12-25T00:00:00Z/11
+Q52380522|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/32170"|S1476|en:"DNV Vessel Register: APL LION CITY (IMO 9631967)"|S813|+2026-12-25T00:00:00Z/11
+Q52380522|P1448|en:"APL Lion City"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q29378806|P2261|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/32171"|S1476|en:"DNV Vessel Register: APL RAFFLES (IMO 9631979)"|S813|+2026-12-25T00:00:00Z/11
+Q29378806|P571|+2013-05-20T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/32171"|S1476|en:"DNV Vessel Register: APL RAFFLES (IMO 9631979)"|S813|+2026-12-25T00:00:00Z/11
+Q29378806|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/32171"|S1476|en:"DNV Vessel Register: APL RAFFLES (IMO 9631979)"|S813|+2026-12-25T00:00:00Z/11
+Q52380526|P2261|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/32172"|S1476|en:"DNV Vessel Register: APL CHANGI (IMO 9631981)"|S813|+2026-12-25T00:00:00Z/11
+Q52380526|P571|+2013-06-26T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/32172"|S1476|en:"DNV Vessel Register: APL CHANGI (IMO 9631981)"|S813|+2026-12-25T00:00:00Z/11
+Q52380526|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/32172"|S1476|en:"DNV Vessel Register: APL CHANGI (IMO 9631981)"|S813|+2026-12-25T00:00:00Z/11
+Q83489266|P8047|Q334|S854|"https://vesselregister.dnv.com/vesselregister/details/32173"|S1476|en:"DNV Vessel Register: APL VANDA (IMO 9631993)"|S813|+2026-12-25T00:00:00Z/11
+Q83489266|P2261|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/32173"|S1476|en:"DNV Vessel Register: APL VANDA (IMO 9631993)"|S813|+2026-12-25T00:00:00Z/11
+Q83489266|P571|+2013-07-22T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/32173"|S1476|en:"DNV Vessel Register: APL VANDA (IMO 9631993)"|S813|+2026-12-25T00:00:00Z/11
+Q83489266|P617|"S634"|S854|"https://vesselregister.dnv.com/vesselregister/details/32173"|S1476|en:"DNV Vessel Register: APL VANDA (IMO 9631993)"|S813|+2026-12-25T00:00:00Z/11
+Q83489266|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/32173"|S1476|en:"DNV Vessel Register: APL VANDA (IMO 9631993)"|S813|+2026-12-25T00:00:00Z/11
+Q52380532|Lmul|"APL Singapura"
+Q52380532|P2261|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/32174"|S1476|en:"DNV Vessel Register: APL SINGAPURA (IMO 9632002)"|S813|+2026-12-25T00:00:00Z/11
+Q52380532|P571|+2013-09-10T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/32174"|S1476|en:"DNV Vessel Register: APL SINGAPURA (IMO 9632002)"|S813|+2026-12-25T00:00:00Z/11
+Q52380532|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/32174"|S1476|en:"DNV Vessel Register: APL SINGAPURA (IMO 9632002)"|S813|+2026-12-25T00:00:00Z/11
+Q52380536|P2261|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/32175"|S1476|en:"DNV Vessel Register: APL MERLION (IMO 9632014)"|S813|+2026-12-25T00:00:00Z/11
+Q52380536|P571|+2014-02-15T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/32175"|S1476|en:"DNV Vessel Register: APL MERLION (IMO 9632014)"|S813|+2026-12-25T00:00:00Z/11
+Q52380536|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/32175"|S1476|en:"DNV Vessel Register: APL MERLION (IMO 9632014)"|S813|+2026-12-25T00:00:00Z/11
+Q83490438|P8047|Q334|S854|"https://vesselregister.dnv.com/vesselregister/details/32176"|S1476|en:"DNV Vessel Register: APL FULLERTON (IMO 9632026)"|S813|+2026-12-25T00:00:00Z/11
+Q83490438|P2261|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/32176"|S1476|en:"DNV Vessel Register: APL FULLERTON (IMO 9632026)"|S813|+2026-12-25T00:00:00Z/11
+Q83490438|P571|+2014-03-15T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/32176"|S1476|en:"DNV Vessel Register: APL FULLERTON (IMO 9632026)"|S813|+2026-12-25T00:00:00Z/11
+Q83490438|P617|"S637"|S854|"https://vesselregister.dnv.com/vesselregister/details/32176"|S1476|en:"DNV Vessel Register: APL FULLERTON (IMO 9632026)"|S813|+2026-12-25T00:00:00Z/11
+Q83490438|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/32176"|S1476|en:"DNV Vessel Register: APL FULLERTON (IMO 9632026)"|S813|+2026-12-25T00:00:00Z/11
+Q83490519|P2261|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/32177"|S1476|en:"DNV Vessel Register: APL ESPLANADE (IMO 9632038)"|S813|+2026-12-25T00:00:00Z/11
+Q83490519|P571|+2014-04-10T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/32177"|S1476|en:"DNV Vessel Register: APL ESPLANADE (IMO 9632038)"|S813|+2026-12-25T00:00:00Z/11
+Q83490519|P617|"S638"|S854|"https://vesselregister.dnv.com/vesselregister/details/32177"|S1476|en:"DNV Vessel Register: APL ESPLANADE (IMO 9632038)"|S813|+2026-12-25T00:00:00Z/11
+Q83490519|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/32177"|S1476|en:"DNV Vessel Register: APL ESPLANADE (IMO 9632038)"|S813|+2026-12-25T00:00:00Z/11
+Q52380537|P2261|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/32178"|S1476|en:"DNV Vessel Register: APL SENTOSA (IMO 9632040)"|S813|+2026-12-25T00:00:00Z/11
+Q52380537|P571|+2014-04-22T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/32178"|S1476|en:"DNV Vessel Register: APL SENTOSA (IMO 9632040)"|S813|+2026-12-25T00:00:00Z/11
+Q52380537|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/32178"|S1476|en:"DNV Vessel Register: APL SENTOSA (IMO 9632040)"|S813|+2026-12-25T00:00:00Z/11
+Q141437618|Lmul|"CMA CGM Elbe"
+Q141437618|P2317|"9HA3731"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM ELBE (IMO 9674529)"|S813|+2026-12-25T00:00:00Z/11
+Q141437618|P2261|48.2U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM ELBE (IMO 9674529)"|S813|+2026-12-25T00:00:00Z/11
+Q141437618|P571|+2014-00-00T00:00:00Z/9|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM ELBE (IMO 9674529)"|S813|+2026-12-25T00:00:00Z/11
+Q141437618|P1448|en:"CMA CGM Elbe"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM ELBE (IMO 9674529)"|S813|+2026-12-25T00:00:00Z/11
+Q102159323|P2043|300.0U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM LOIRE (IMO 9674531)"|S813|+2026-12-25T00:00:00Z/11
+Q102159323|P2261|48.2U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM LOIRE (IMO 9674531)"|S813|+2026-12-25T00:00:00Z/11
+Q102159323|P1448|en:"CMA CGM Loire"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q124067568|P2317|"9HA3777"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM TAGE (IMO 9674555)"|S813|+2026-12-25T00:00:00Z/11
+Q124067568|P2043|300.0U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM TAGE (IMO 9674555)"|S813|+2026-12-25T00:00:00Z/11
+Q124067568|P2261|48.2U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM TAGE (IMO 9674555)"|S813|+2026-12-25T00:00:00Z/11
+Q124067568|P571|+2015-00-00T00:00:00Z/9|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM TAGE (IMO 9674555)"|S813|+2026-12-25T00:00:00Z/11
+Q124067568|P532|Q23800|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q124067568|P1448|en:"CMA CGM Tage"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83638591|P2317|"9HA6119"|S854|"https://vesselregister.dnv.com/vesselregister/details/G117696"|S1476|en:"DNV Vessel Register: CMA CGM CONGO (IMO 9679892)"|S813|+2026-12-25T00:00:00Z/11
+Q83638591|P2261|48.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G117696"|S1476|en:"DNV Vessel Register: CMA CGM CONGO (IMO 9679892)"|S813|+2026-12-25T00:00:00Z/11
+Q83638591|P2262|15U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G117696"|S1476|en:"DNV Vessel Register: CMA CGM CONGO (IMO 9679892)"|S813|+2026-12-25T00:00:00Z/11
+Q83638591|P571|+2015-08-14T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G117696"|S1476|en:"DNV Vessel Register: CMA CGM CONGO (IMO 9679892)"|S813|+2026-12-25T00:00:00Z/11
+Q83638591|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G117696"|S1476|en:"DNV Vessel Register: CMA CGM CONGO (IMO 9679892)"|S813|+2026-12-25T00:00:00Z/11
+Q83638591|P1448|en:"CMA CGM Congo"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q108769779|P2261|30.0U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM ORANGE (IMO 9690092)"|S813|+2026-12-25T00:00:00Z/11
+Q108377129|Len|"CMA CGM Red"
+Q108377129|Lmul|"CMA CGM Red"
+Q108377129|P571|+2016-00-00T00:00:00Z/9|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM RED (IMO 9690107)"|S813|+2026-12-25T00:00:00Z/11
+Q108377129|P1448|en:"CMA CGM Red"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q19922161|P532|Q23800|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q101922824|P2043|300.0U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM URAL (IMO 9705079)"|S813|+2026-12-25T00:00:00Z/11
+Q101922824|P2261|48.2U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM URAL (IMO 9705079)"|S813|+2026-12-25T00:00:00Z/11
+Q101922824|P571|+2015-00-00T00:00:00Z/9|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM URAL (IMO 9705079)"|S813|+2026-12-25T00:00:00Z/11
+Q101922824|P1448|en:"CMA CGM Ural"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q104034827|P2261|48.4U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM AMAZON (IMO 9706308)"|S813|+2026-12-25T00:00:00Z/11
+Q104034827|P571|+2014-00-00T00:00:00Z/9|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM AMAZON (IMO 9706308)"|S813|+2026-12-25T00:00:00Z/11
+Q104034959|P1448|en:"CMA CGM Cayenne"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q104034960|Lmul|"CMA CGM Marseille"
+Q104034960|P1448|en:"CMA CGM Marseille"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q104035593|P1448|en:"CMA CGM Columbia"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83492904|P2261|48.2U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM NIAGARA (IMO 9722675)"|S813|+2026-12-25T00:00:00Z/11
+Q84264158|P2261|48.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G117919"|S1476|en:"DNV Vessel Register: CMA CGM RODOLPHE (IMO 9729075)"|S813|+2026-12-25T00:00:00Z/11
+Q84264158|P571|+2017-05-22T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G117919"|S1476|en:"DNV Vessel Register: CMA CGM RODOLPHE (IMO 9729075)"|S813|+2026-12-25T00:00:00Z/11
+Q84264158|P617|"CIS9400C-01"|S854|"https://vesselregister.dnv.com/vesselregister/details/G117919"|S1476|en:"DNV Vessel Register: CMA CGM RODOLPHE (IMO 9729075)"|S813|+2026-12-25T00:00:00Z/11
+Q84264158|P1448|en:"CMA CGM Rodolphe"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84264160|P2261|48.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G117920"|S1476|en:"DNV Vessel Register: CMA CGM CARL ANTOINE (IMO 9729087)"|S813|+2026-12-25T00:00:00Z/11
+Q84264160|P571|+2017-06-12T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G117920"|S1476|en:"DNV Vessel Register: CMA CGM CARL ANTOINE (IMO 9729087)"|S813|+2026-12-25T00:00:00Z/11
+Q84264160|P617|"CIS9400C-02"|S854|"https://vesselregister.dnv.com/vesselregister/details/G117920"|S1476|en:"DNV Vessel Register: CMA CGM CARL ANTOINE (IMO 9729087)"|S813|+2026-12-25T00:00:00Z/11
+Q84264160|P1448|en:"CMA CGM Carl Antoine"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84264165|P2261|48.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G117921"|S1476|en:"DNV Vessel Register: CMA CGM LISA MARIE (IMO 9729099)"|S813|+2026-12-25T00:00:00Z/11
+Q84264165|P571|+2017-11-24T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G117921"|S1476|en:"DNV Vessel Register: CMA CGM LISA MARIE (IMO 9729099)"|S813|+2026-12-25T00:00:00Z/11
+Q84264165|P1448|en:"CMA CGM Lisa Marie"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84264171|Lmul|"CMA CGM Estelle"
+Q84264171|P2261|48.19U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G117923"|S1476|en:"DNV Vessel Register: CMA CGM ESTELLE (IMO 9729116)"|S813|+2026-12-25T00:00:00Z/11
+Q84264171|P571|+2018-03-23T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G117923"|S1476|en:"DNV Vessel Register: CMA CGM ESTELLE (IMO 9729116)"|S813|+2026-12-25T00:00:00Z/11
+Q84264171|P617|"CIS9400C-05"|S854|"https://vesselregister.dnv.com/vesselregister/details/G117923"|S1476|en:"DNV Vessel Register: CMA CGM ESTELLE (IMO 9729116)"|S813|+2026-12-25T00:00:00Z/11
+Q84264171|P1448|en:"CMA CGM Estelle"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84264173|P2261|48.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G117924"|S1476|en:"DNV Vessel Register: CMA CGM JEAN GABRIEL (IMO 9729128)"|S813|+2026-12-25T00:00:00Z/11
+Q84264173|P571|+2018-05-09T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G117924"|S1476|en:"DNV Vessel Register: CMA CGM JEAN GABRIEL (IMO 9729128)"|S813|+2026-12-25T00:00:00Z/11
+Q84264173|P617|"CIS9400C-06"|S854|"https://vesselregister.dnv.com/vesselregister/details/G117924"|S1476|en:"DNV Vessel Register: CMA CGM JEAN GABRIEL (IMO 9729128)"|S813|+2026-12-25T00:00:00Z/11
+Q84264173|P1448|en:"CMA CGM Jean Gabriel"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q104036003|P2261|48.2U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM YUKON (IMO 9732606)"|S813|+2026-12-25T00:00:00Z/11
+Q84264220|P2261|32.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G118010"|S1476|en:"DNV Vessel Register: CMA CGM PREGOLIA (IMO 9745500)"|S813|+2026-12-25T00:00:00Z/11
+Q84264220|P571|+2018-03-22T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G118010"|S1476|en:"DNV Vessel Register: CMA CGM PREGOLIA (IMO 9745500)"|S813|+2026-12-25T00:00:00Z/11
+Q84264220|P617|"J0259"|S854|"https://vesselregister.dnv.com/vesselregister/details/G118010"|S1476|en:"DNV Vessel Register: CMA CGM PREGOLIA (IMO 9745500)"|S813|+2026-12-25T00:00:00Z/11
+Q84264220|P1448|en:"CMA CGM Pregolia"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84264223|P2261|32.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G118011"|S1476|en:"DNV Vessel Register: CMA CGM NEVA (IMO 9745548)"|S813|+2026-12-25T00:00:00Z/11
+Q84264223|P571|+2018-05-30T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G118011"|S1476|en:"DNV Vessel Register: CMA CGM NEVA (IMO 9745548)"|S813|+2026-12-25T00:00:00Z/11
+Q84264223|P617|"J0260"|S854|"https://vesselregister.dnv.com/vesselregister/details/G118011"|S1476|en:"DNV Vessel Register: CMA CGM NEVA (IMO 9745548)"|S813|+2026-12-25T00:00:00Z/11
+Q84264223|P1448|en:"CMA CGM Neva"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83651955|P571|+2018-07-25T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G118012"|S1476|en:"DNV Vessel Register: CMA CGM LOUGA (IMO 9745550)"|S813|+2026-12-25T00:00:00Z/11
+Q83651955|P617|"J0261"|S854|"https://vesselregister.dnv.com/vesselregister/details/G118012"|S1476|en:"DNV Vessel Register: CMA CGM LOUGA (IMO 9745550)"|S813|+2026-12-25T00:00:00Z/11
+Q107073206|P2261|30.0U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM WHITE (IMO 9756092)"|S813|+2026-12-25T00:00:00Z/11
+Q107073206|P571|+2016-00-00T00:00:00Z/9|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM WHITE (IMO 9756092)"|S813|+2026-12-25T00:00:00Z/11
+Q57313725|Lmul|"CMA CGM Hamlet"
+Q57313725|P2317|"MSAV4"|S854|"https://vesselregister.dnv.com/vesselregister/details/34703"|S1476|en:"DNV Vessel Register: CMA CGM HAMLET (IMO 9763710)"|S813|+2026-12-25T00:00:00Z/11
+Q57313725|P571|+2016-08-29T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/34703"|S1476|en:"DNV Vessel Register: CMA CGM HAMLET (IMO 9763710)"|S813|+2026-12-25T00:00:00Z/11
+Q57313725|P617|"263"|S854|"https://vesselregister.dnv.com/vesselregister/details/34703"|S1476|en:"DNV Vessel Register: CMA CGM HAMLET (IMO 9763710)"|S813|+2026-12-25T00:00:00Z/11
+Q57313725|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/34703"|S1476|en:"DNV Vessel Register: CMA CGM HAMLET (IMO 9763710)"|S813|+2026-12-25T00:00:00Z/11
+Q57313725|P1448|en:"CMA CGM Hamlet"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q106322080|P1448|en:"CMA CGM Louis Bleriot"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84264267|P2261|28.1U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G118038"|S1476|en:"DNV Vessel Register: KUO LONG (IMO 9796509)"|S813|+2026-12-25T00:00:00Z/11
+Q84264267|P571|+2017-01-09T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G118038"|S1476|en:"DNV Vessel Register: KUO LONG (IMO 9796509)"|S813|+2026-12-25T00:00:00Z/11
+Q84264267|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G118038"|S1476|en:"DNV Vessel Register: KUO LONG (IMO 9796509)"|S813|+2026-12-25T00:00:00Z/11
+Q84264267|P1448|en:"Kuo Long"|S854|"https://vesselregister.dnv.com/vesselregister/details/G118038"|S1476|en:"DNV Vessel Register: KUO LONG (IMO 9796509)"|S813|+2026-12-25T00:00:00Z/11
+Q84264270|P2261|28.1U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G118039"|S1476|en:"DNV Vessel Register: KUO LIN (IMO 9796511)"|S813|+2026-12-25T00:00:00Z/11
+Q84264270|P571|+2017-04-19T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G118039"|S1476|en:"DNV Vessel Register: KUO LIN (IMO 9796511)"|S813|+2026-12-25T00:00:00Z/11
+Q84264270|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G118039"|S1476|en:"DNV Vessel Register: KUO LIN (IMO 9796511)"|S813|+2026-12-25T00:00:00Z/11
+Q84264270|P1448|en:"Kuo Lin"|S854|"https://vesselregister.dnv.com/vesselregister/details/G118039"|S1476|en:"DNV Vessel Register: KUO LIN (IMO 9796511)"|S813|+2026-12-25T00:00:00Z/11
+Q104378299|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/40299"|S1476|en:"DNV Vessel Register: CMA CGM ABU DHABI (IMO 9802499)"|S813|+2026-12-25T00:00:00Z/11
+Q104378299|P2261|32.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/40299"|S1476|en:"DNV Vessel Register: CMA CGM ABU DHABI (IMO 9802499)"|S813|+2026-12-25T00:00:00Z/11
+Q104378299|P571|+2018-04-25T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/40299"|S1476|en:"DNV Vessel Register: CMA CGM ABU DHABI (IMO 9802499)"|S813|+2026-12-25T00:00:00Z/11
+Q104378299|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/40299"|S1476|en:"DNV Vessel Register: CMA CGM ABU DHABI (IMO 9802499)"|S813|+2026-12-25T00:00:00Z/11
+Q104378566|P1448|en:"CMA CGM Fort De France"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q104378567|P1448|en:"CMA CGM Fort Royal"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q104379690|P1448|en:"CMA CGM Louvre"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q104379692|P1448|en:"CMA CGM Montmartre"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q109061900|P1448|en:"CMA CGM Trocadero"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q104379694|P1448|en:"CMA CGM Palais Royal"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q104379696|P1448|en:"CMA CGM Rivoli"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q140701241|Lmul|"CMA CGM Concorde"
+Q140701241|P1448|en:"CMA CGM Concorde"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q110471341|P1448|en:"CMA CGM Sorbonne"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q101934185|P1448|en:"CMA CGM Kou Rou"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q141255687|Len|"CMA CGM Hermes"
+Q141255687|P2317|"9HA5498"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM HERMES (IMO 9882499)"|S813|+2026-12-25T00:00:00Z/11
+Q141255687|P2043|366.0U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM HERMES (IMO 9882499)"|S813|+2026-12-25T00:00:00Z/11
+Q141255687|P2261|51.0U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM HERMES (IMO 9882499)"|S813|+2026-12-25T00:00:00Z/11
+Q141255687|P532|Q23800|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q141255687|P1448|en:"CMA CGM Hermes"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q138027004|Lmul|"CMA CGM Greenland"
+Q138027004|P1448|en:"CMA CGM Greenland"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q136745427|Lmul|"CMA CGM Khao Sok"
+Q136745427|P1448|en:"CMA CGM Khao Sok"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q136745445|Lmul|"CMA CGM Tiga"
+Q136745445|P1448|en:"CMA CGM Tiga"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q125946647|Lde|"CMA CGM Mermaid"
+Q125946647|Len|"CMA CGM Mermaid"
+Q125946647|P1448|en:"CMA CGM Mermaid"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q130361050|Lde|"CMA CGM Ermitage"
+Q130361050|Len|"CMA CGM Ermitage"
+Q130361050|P1448|en:"CMA CGM Ermitage"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q131183110|Lmul|"CMA CGM Rundale"
+Q131183110|P1448|en:"CMA CGM Rundale"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q134561444|Lmul|"CMA CGM Tivoli"
+Q134561444|P1448|en:"CMA CGM Tivoli"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q134822879|Len|"CMA CGM Seine"
+Q134822879|Lmul|"CMA CGM Seine"
+Q134822879|P532|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q134822879|P1448|en:"CMA CGM Seine"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q136205526|Len|"CMA CGM Saint Germain"
+Q136205526|Lmul|"CMA CGM Saint Germain"
+Q136205526|P532|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q136205526|P1448|en:"CMA CGM Saint Germain"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 CREATE
 LAST|Len|"APL Saipan"
 LAST|Den|"container ship"
@@ -144,6 +565,10 @@ LAST|P458|"9239850"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1
 LAST|P137|Q1023867|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"APL Saipan"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P8047|Q233|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"WDJ2573"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: APL SAIPAN (IMO 9239850)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2043|159.6U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: APL SAIPAN (IMO 9239850)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2261|27.2U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: APL SAIPAN (IMO 9239850)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Gulf Express"
 LAST|Den|"container ship"
@@ -152,6 +577,7 @@ LAST|P458|"9239874"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1
 LAST|P137|Q1023867|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"CMA CGM Gulf Express"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P8047|Q233|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Mombasa"
 LAST|Den|"container ship"
@@ -160,6 +586,7 @@ LAST|P458|"9367815"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1
 LAST|P137|Q1023867|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"CMA CGM Mombasa"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P8047|Q233|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Ganges"
 LAST|Den|"container ship"
@@ -168,6 +595,10 @@ LAST|P458|"9718117"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1
 LAST|P137|Q1023867|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"CMA CGM Ganges"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P8047|Q233|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"OXZO2"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM GANGES (IMO 9718117)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2043|299.9U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM GANGES (IMO 9718117)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2261|48.2U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM GANGES (IMO 9718117)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Sinnamary"
 LAST|Den|"container ship"
@@ -176,6 +607,7 @@ LAST|P458|"9845673"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1
 LAST|P137|Q1023867|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"CMA CGM Sinnamary"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P8047|Q142|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P532|Q23482|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Zephyr"
 LAST|Den|"container ship"
@@ -184,6 +616,10 @@ LAST|P458|"9882487"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1
 LAST|P137|Q1023867|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"CMA CGM Zephyr"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P8047|Q233|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM ZEPHYR (IMO 9882487)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"9HA5465"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM ZEPHYR (IMO 9882487)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2043|366.0U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM ZEPHYR (IMO 9882487)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2261|51.0U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM ZEPHYR (IMO 9882487)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P571|+2021-00-00T00:00:00Z/9|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM ZEPHYR (IMO 9882487)"|S813|+2026-12-25T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Osiris"
 LAST|Den|"container ship"
@@ -192,6 +628,8 @@ LAST|P458|"9882504"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1
 LAST|P137|Q1023867|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"CMA CGM Osiris"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P8047|Q233|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"9HA5531"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM OSIRIS (IMO 9882504)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Apollon"
 LAST|Den|"container ship"
@@ -200,6 +638,9 @@ LAST|P458|"9882516"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1
 LAST|P137|Q1023867|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"CMA CGM Apollon"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P8047|Q233|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"9HA5560"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM APOLLON (IMO 9882516)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P571|+2022-00-00T00:00:00Z/9|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM APOLLON (IMO 9882516)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Adonis"
 LAST|Den|"container ship"
@@ -208,6 +649,9 @@ LAST|P458|"9882528"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1
 LAST|P137|Q1023867|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"CMA CGM Adonis"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P8047|Q233|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"9HA5583"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM ADONIS (IMO 9882528)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P571|+2022-00-00T00:00:00Z/9|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM ADONIS (IMO 9882528)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Kimberley"
 LAST|Den|"container ship"
@@ -216,6 +660,8 @@ LAST|P458|"9894973"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1
 LAST|P137|Q1023867|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"CMA CGM Kimberley"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P8047|Q142|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM KIMBERLEY (IMO 9894973)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"FMPR"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM KIMBERLEY (IMO 9894973)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P571|+2021-00-00T00:00:00Z/9|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM KIMBERLEY (IMO 9894973)"|S813|+2026-12-25T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Everglade"
 LAST|Den|"container ship"
@@ -231,6 +677,10 @@ LAST|P458|"9894997"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1
 LAST|P137|Q1023867|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"CMA CGM Galapagos"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P8047|Q142|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM GALAPAGOS (IMO 9894997)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"FMPT"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM GALAPAGOS (IMO 9894997)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2043|366.0U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM GALAPAGOS (IMO 9894997)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2261|51.0U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM GALAPAGOS (IMO 9894997)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P571|+2022-00-00T00:00:00Z/9|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM GALAPAGOS (IMO 9894997)"|S813|+2026-12-25T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Cedrus"
 LAST|Den|"container ship"
@@ -239,6 +689,11 @@ LAST|P458|"9938121"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1
 LAST|P137|Q1023867|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"CMA CGM Cedrus"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P8047|Q233|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"9HA5905"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM CEDRUS (IMO 9938121)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2043|366.0U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM CEDRUS (IMO 9938121)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2261|51.0U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM CEDRUS (IMO 9938121)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P571|+2023-00-00T00:00:00Z/9|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM CEDRUS (IMO 9938121)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Cape Cod"
 LAST|Den|"container ship"
@@ -247,6 +702,7 @@ LAST|P458|"9938133"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1
 LAST|P137|Q1023867|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"CMA CGM Cape Cod"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P8047|Q233|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Grace Bay"
 LAST|Den|"container ship"
@@ -255,6 +711,7 @@ LAST|P458|"9938145"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1
 LAST|P137|Q1023867|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"CMA CGM Grace Bay"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P8047|Q233|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Maui"
 LAST|Den|"container ship"
@@ -263,6 +720,7 @@ LAST|P458|"9938157"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1
 LAST|P137|Q1023867|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"CMA CGM Maui"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P8047|Q142|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P532|Q23482|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Big Sur"
 LAST|Den|"container ship"
@@ -271,6 +729,7 @@ LAST|P458|"9938169"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1
 LAST|P137|Q1023867|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"CMA CGM Big Sur"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P8047|Q142|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P532|Q23482|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Innovation"
 LAST|Den|"container ship"
@@ -279,6 +738,16 @@ LAST|P458|"9951525"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1
 LAST|P137|Q1023867|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"CMA CGM Innovation"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P8047|Q233|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"9HA5896"|S854|"https://vesselregister.dnv.com/vesselregister/details/44043"|S1476|en:"DNV Vessel Register: CMA CGM INNOVATION (IMO 9951525)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/44043"|S1476|en:"DNV Vessel Register: CMA CGM INNOVATION (IMO 9951525)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2043|268.013U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44043"|S1476|en:"DNV Vessel Register: CMA CGM INNOVATION (IMO 9951525)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2261|43U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44043"|S1476|en:"DNV Vessel Register: CMA CGM INNOVATION (IMO 9951525)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2262|15U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44043"|S1476|en:"DNV Vessel Register: CMA CGM INNOVATION (IMO 9951525)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1093|73133|S854|"https://vesselregister.dnv.com/vesselregister/details/44043"|S1476|en:"DNV Vessel Register: CMA CGM INNOVATION (IMO 9951525)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P571|+2023-10-31T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/44043"|S1476|en:"DNV Vessel Register: CMA CGM INNOVATION (IMO 9951525)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P617|"SN2586"|S854|"https://vesselregister.dnv.com/vesselregister/details/44043"|S1476|en:"DNV Vessel Register: CMA CGM INNOVATION (IMO 9951525)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P176|Q489243|S854|"https://vesselregister.dnv.com/vesselregister/details/44043"|S1476|en:"DNV Vessel Register: CMA CGM INNOVATION (IMO 9951525)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/44043"|S1476|en:"DNV Vessel Register: CMA CGM INNOVATION (IMO 9951525)"|S813|+2026-12-25T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Endurance"
 LAST|Den|"container ship"
@@ -287,6 +756,15 @@ LAST|P458|"9951549"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1
 LAST|P137|Q1023867|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"CMA CGM Endurance"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P8047|Q233|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"9HA5974"|S854|"https://vesselregister.dnv.com/vesselregister/details/44045"|S1476|en:"DNV Vessel Register: CMA CGM ENDURANCE (IMO 9951549)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/44045"|S1476|en:"DNV Vessel Register: CMA CGM ENDURANCE (IMO 9951549)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2043|268.013U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44045"|S1476|en:"DNV Vessel Register: CMA CGM ENDURANCE (IMO 9951549)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2261|43U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44045"|S1476|en:"DNV Vessel Register: CMA CGM ENDURANCE (IMO 9951549)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2262|15U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44045"|S1476|en:"DNV Vessel Register: CMA CGM ENDURANCE (IMO 9951549)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1093|73133|S854|"https://vesselregister.dnv.com/vesselregister/details/44045"|S1476|en:"DNV Vessel Register: CMA CGM ENDURANCE (IMO 9951549)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P571|+2024-04-08T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/44045"|S1476|en:"DNV Vessel Register: CMA CGM ENDURANCE (IMO 9951549)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P617|"SN2588"|S854|"https://vesselregister.dnv.com/vesselregister/details/44045"|S1476|en:"DNV Vessel Register: CMA CGM ENDURANCE (IMO 9951549)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P176|Q489243|S854|"https://vesselregister.dnv.com/vesselregister/details/44045"|S1476|en:"DNV Vessel Register: CMA CGM ENDURANCE (IMO 9951549)"|S813|+2026-12-25T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Ambition"
 LAST|Den|"container ship"
@@ -295,6 +773,15 @@ LAST|P458|"9951551"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1
 LAST|P137|Q1023867|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"CMA CGM Ambition"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P8047|Q233|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"9HA5973"|S854|"https://vesselregister.dnv.com/vesselregister/details/44048"|S1476|en:"DNV Vessel Register: CMA CGM AMBITION (IMO 9951551)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/44048"|S1476|en:"DNV Vessel Register: CMA CGM AMBITION (IMO 9951551)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2043|268.013U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44048"|S1476|en:"DNV Vessel Register: CMA CGM AMBITION (IMO 9951551)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2261|43U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44048"|S1476|en:"DNV Vessel Register: CMA CGM AMBITION (IMO 9951551)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2262|15U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44048"|S1476|en:"DNV Vessel Register: CMA CGM AMBITION (IMO 9951551)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1093|73133|S854|"https://vesselregister.dnv.com/vesselregister/details/44048"|S1476|en:"DNV Vessel Register: CMA CGM AMBITION (IMO 9951551)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P571|+2024-04-29T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/44048"|S1476|en:"DNV Vessel Register: CMA CGM AMBITION (IMO 9951551)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P617|"SN2589"|S854|"https://vesselregister.dnv.com/vesselregister/details/44048"|S1476|en:"DNV Vessel Register: CMA CGM AMBITION (IMO 9951551)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P176|Q489243|S854|"https://vesselregister.dnv.com/vesselregister/details/44048"|S1476|en:"DNV Vessel Register: CMA CGM AMBITION (IMO 9951551)"|S813|+2026-12-25T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Salamanque"
 LAST|Den|"container ship"
@@ -303,6 +790,7 @@ LAST|P458|"9961348"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1
 LAST|P137|Q1023867|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"CMA CGM Salamanque"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P8047|Q233|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Altamira"
 LAST|Den|"container ship"
@@ -311,6 +799,7 @@ LAST|P458|"9961350"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1
 LAST|P137|Q1023867|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"CMA CGM Altamira"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P8047|Q233|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Sintra"
 LAST|Den|"container ship"
@@ -319,6 +808,7 @@ LAST|P458|"9961362"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1
 LAST|P137|Q1023867|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"CMA CGM Sintra"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P8047|Q233|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Fort Bourbon"
 LAST|Den|"container ship"
@@ -327,6 +817,15 @@ LAST|P458|"9966752"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1
 LAST|P137|Q1023867|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"CMA CGM Fort Bourbon"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P8047|Q142|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"FMZV"|S854|"https://vesselregister.dnv.com/vesselregister/details/44619"|S1476|en:"DNV Vessel Register: CMA CGM FORT BOURBON (IMO 9966752)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P532|Q23482|S854|"https://vesselregister.dnv.com/vesselregister/details/44619"|S1476|en:"DNV Vessel Register: CMA CGM FORT BOURBON (IMO 9966752)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2043|268.013U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44619"|S1476|en:"DNV Vessel Register: CMA CGM FORT BOURBON (IMO 9966752)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2261|43U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44619"|S1476|en:"DNV Vessel Register: CMA CGM FORT BOURBON (IMO 9966752)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2262|15U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44619"|S1476|en:"DNV Vessel Register: CMA CGM FORT BOURBON (IMO 9966752)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1093|73133|S854|"https://vesselregister.dnv.com/vesselregister/details/44619"|S1476|en:"DNV Vessel Register: CMA CGM FORT BOURBON (IMO 9966752)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P571|+2024-07-02T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/44619"|S1476|en:"DNV Vessel Register: CMA CGM FORT BOURBON (IMO 9966752)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P617|"SN2613"|S854|"https://vesselregister.dnv.com/vesselregister/details/44619"|S1476|en:"DNV Vessel Register: CMA CGM FORT BOURBON (IMO 9966752)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P176|Q489243|S854|"https://vesselregister.dnv.com/vesselregister/details/44619"|S1476|en:"DNV Vessel Register: CMA CGM FORT BOURBON (IMO 9966752)"|S813|+2026-12-25T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Fort James"
 LAST|Den|"container ship"
@@ -335,6 +834,15 @@ LAST|P458|"9966764"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1
 LAST|P137|Q1023867|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"CMA CGM Fort James"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P8047|Q142|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"FNAC"|S854|"https://vesselregister.dnv.com/vesselregister/details/44620"|S1476|en:"DNV Vessel Register: CMA CGM FORT JAMES (IMO 9966764)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P532|Q23482|S854|"https://vesselregister.dnv.com/vesselregister/details/44620"|S1476|en:"DNV Vessel Register: CMA CGM FORT JAMES (IMO 9966764)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2043|268.03U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44620"|S1476|en:"DNV Vessel Register: CMA CGM FORT JAMES (IMO 9966764)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2261|43U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44620"|S1476|en:"DNV Vessel Register: CMA CGM FORT JAMES (IMO 9966764)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2262|15U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44620"|S1476|en:"DNV Vessel Register: CMA CGM FORT JAMES (IMO 9966764)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1093|73133|S854|"https://vesselregister.dnv.com/vesselregister/details/44620"|S1476|en:"DNV Vessel Register: CMA CGM FORT JAMES (IMO 9966764)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P571|+2024-08-14T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/44620"|S1476|en:"DNV Vessel Register: CMA CGM FORT JAMES (IMO 9966764)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P617|"SN2614"|S854|"https://vesselregister.dnv.com/vesselregister/details/44620"|S1476|en:"DNV Vessel Register: CMA CGM FORT JAMES (IMO 9966764)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P176|Q489243|S854|"https://vesselregister.dnv.com/vesselregister/details/44620"|S1476|en:"DNV Vessel Register: CMA CGM FORT JAMES (IMO 9966764)"|S813|+2026-12-25T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Vendome"
 LAST|Den|"container ship"
@@ -343,6 +851,7 @@ LAST|P458|"9987213"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1
 LAST|P137|Q1023867|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"CMA CGM Vendome"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P532|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Iron"
 LAST|Den|"container ship"
@@ -351,6 +860,15 @@ LAST|P458|"9996678"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1
 LAST|P137|Q1023867|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"CMA CGM Iron"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P8047|Q233|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"9HA6237"|S854|"https://vesselregister.dnv.com/vesselregister/details/45782"|S1476|en:"DNV Vessel Register: CMA CGM IRON (IMO 9996678)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/45782"|S1476|en:"DNV Vessel Register: CMA CGM IRON (IMO 9996678)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2043|335.23U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/45782"|S1476|en:"DNV Vessel Register: CMA CGM IRON (IMO 9996678)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2261|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/45782"|S1476|en:"DNV Vessel Register: CMA CGM IRON (IMO 9996678)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2262|15.5U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/45782"|S1476|en:"DNV Vessel Register: CMA CGM IRON (IMO 9996678)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1093|128060|S854|"https://vesselregister.dnv.com/vesselregister/details/45782"|S1476|en:"DNV Vessel Register: CMA CGM IRON (IMO 9996678)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P571|+2025-02-13T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/45782"|S1476|en:"DNV Vessel Register: CMA CGM IRON (IMO 9996678)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P617|"8211"|S854|"https://vesselregister.dnv.com/vesselregister/details/45782"|S1476|en:"DNV Vessel Register: CMA CGM IRON (IMO 9996678)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P176|Q489251|S854|"https://vesselregister.dnv.com/vesselregister/details/45782"|S1476|en:"DNV Vessel Register: CMA CGM IRON (IMO 9996678)"|S813|+2026-12-25T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Cobalt"
 LAST|Den|"container ship"
@@ -359,6 +877,15 @@ LAST|P458|"9996680"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1
 LAST|P137|Q1023867|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"CMA CGM Cobalt"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P8047|Q233|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"9HA6238"|S854|"https://vesselregister.dnv.com/vesselregister/details/45783"|S1476|en:"DNV Vessel Register: CMA CGM COBALT (IMO 9996680)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/45783"|S1476|en:"DNV Vessel Register: CMA CGM COBALT (IMO 9996680)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2043|335.23U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/45783"|S1476|en:"DNV Vessel Register: CMA CGM COBALT (IMO 9996680)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2261|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/45783"|S1476|en:"DNV Vessel Register: CMA CGM COBALT (IMO 9996680)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2262|15.5U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/45783"|S1476|en:"DNV Vessel Register: CMA CGM COBALT (IMO 9996680)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1093|128060|S854|"https://vesselregister.dnv.com/vesselregister/details/45783"|S1476|en:"DNV Vessel Register: CMA CGM COBALT (IMO 9996680)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P571|+2025-03-21T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/45783"|S1476|en:"DNV Vessel Register: CMA CGM COBALT (IMO 9996680)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P617|"8212"|S854|"https://vesselregister.dnv.com/vesselregister/details/45783"|S1476|en:"DNV Vessel Register: CMA CGM COBALT (IMO 9996680)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P176|Q489251|S854|"https://vesselregister.dnv.com/vesselregister/details/45783"|S1476|en:"DNV Vessel Register: CMA CGM COBALT (IMO 9996680)"|S813|+2026-12-25T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Argon"
 LAST|Den|"container ship"
@@ -367,6 +894,15 @@ LAST|P458|"9996692"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1
 LAST|P137|Q1023867|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"CMA CGM Argon"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P8047|Q233|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"9HA6287"|S854|"https://vesselregister.dnv.com/vesselregister/details/45784"|S1476|en:"DNV Vessel Register: CMA CGM ARGON (IMO 9996692)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/45784"|S1476|en:"DNV Vessel Register: CMA CGM ARGON (IMO 9996692)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2043|335.23U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/45784"|S1476|en:"DNV Vessel Register: CMA CGM ARGON (IMO 9996692)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2261|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/45784"|S1476|en:"DNV Vessel Register: CMA CGM ARGON (IMO 9996692)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2262|15.5U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/45784"|S1476|en:"DNV Vessel Register: CMA CGM ARGON (IMO 9996692)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1093|128060|S854|"https://vesselregister.dnv.com/vesselregister/details/45784"|S1476|en:"DNV Vessel Register: CMA CGM ARGON (IMO 9996692)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P571|+2025-05-15T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/45784"|S1476|en:"DNV Vessel Register: CMA CGM ARGON (IMO 9996692)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P617|"8213"|S854|"https://vesselregister.dnv.com/vesselregister/details/45784"|S1476|en:"DNV Vessel Register: CMA CGM ARGON (IMO 9996692)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P176|Q489251|S854|"https://vesselregister.dnv.com/vesselregister/details/45784"|S1476|en:"DNV Vessel Register: CMA CGM ARGON (IMO 9996692)"|S813|+2026-12-25T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Platinum"
 LAST|Den|"container ship"
@@ -375,6 +911,15 @@ LAST|P458|"9996707"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1
 LAST|P137|Q1023867|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"CMA CGM Platinum"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P8047|Q233|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"9HA6318"|S854|"https://vesselregister.dnv.com/vesselregister/details/45785"|S1476|en:"DNV Vessel Register: CMA CGM PLATINUM (IMO 9996707)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/45785"|S1476|en:"DNV Vessel Register: CMA CGM PLATINUM (IMO 9996707)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2043|335.23U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/45785"|S1476|en:"DNV Vessel Register: CMA CGM PLATINUM (IMO 9996707)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2261|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/45785"|S1476|en:"DNV Vessel Register: CMA CGM PLATINUM (IMO 9996707)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2262|15.5U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/45785"|S1476|en:"DNV Vessel Register: CMA CGM PLATINUM (IMO 9996707)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1093|128060|S854|"https://vesselregister.dnv.com/vesselregister/details/45785"|S1476|en:"DNV Vessel Register: CMA CGM PLATINUM (IMO 9996707)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P571|+2025-06-27T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/45785"|S1476|en:"DNV Vessel Register: CMA CGM PLATINUM (IMO 9996707)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P617|"8214"|S854|"https://vesselregister.dnv.com/vesselregister/details/45785"|S1476|en:"DNV Vessel Register: CMA CGM PLATINUM (IMO 9996707)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P176|Q489251|S854|"https://vesselregister.dnv.com/vesselregister/details/45785"|S1476|en:"DNV Vessel Register: CMA CGM PLATINUM (IMO 9996707)"|S813|+2026-12-25T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Helium"
 LAST|Den|"container ship"
@@ -383,3 +928,12 @@ LAST|P458|"9996721"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1
 LAST|P137|Q1023867|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"CMA CGM Helium"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P8047|Q233|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"9HA6383"|S854|"https://vesselregister.dnv.com/vesselregister/details/45787"|S1476|en:"DNV Vessel Register: CMA CGM HELIUM (IMO 9996721)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/45787"|S1476|en:"DNV Vessel Register: CMA CGM HELIUM (IMO 9996721)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2043|335.23U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/45787"|S1476|en:"DNV Vessel Register: CMA CGM HELIUM (IMO 9996721)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2261|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/45787"|S1476|en:"DNV Vessel Register: CMA CGM HELIUM (IMO 9996721)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2262|15.5U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/45787"|S1476|en:"DNV Vessel Register: CMA CGM HELIUM (IMO 9996721)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1093|128060|S854|"https://vesselregister.dnv.com/vesselregister/details/45787"|S1476|en:"DNV Vessel Register: CMA CGM HELIUM (IMO 9996721)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P571|+2025-10-14T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/45787"|S1476|en:"DNV Vessel Register: CMA CGM HELIUM (IMO 9996721)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P617|"8216"|S854|"https://vesselregister.dnv.com/vesselregister/details/45787"|S1476|en:"DNV Vessel Register: CMA CGM HELIUM (IMO 9996721)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P176|Q489251|S854|"https://vesselregister.dnv.com/vesselregister/details/45787"|S1476|en:"DNV Vessel Register: CMA CGM HELIUM (IMO 9996721)"|S813|+2026-12-25T00:00:00Z/11
