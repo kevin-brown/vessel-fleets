@@ -6,6 +6,8 @@ Search by IMO number first: names change and repeat. Then search former names, a
 
 Pace ITU and VesselFinder at one request every 10 seconds, each.
 
+Also check ships' USCG (PSIX) and EU (THETIS-MRV) certificates. A certificate's date shows how recent the record is.
+
 ## Registries and official records
 
 | Source | Gives | Access |
