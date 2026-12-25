@@ -38,5 +38,5 @@ ended with an unknown date.
 
 - Q84727200 (Samson, a 1900 dredger) carries IMO 1094187, which VesselFinder gives to
   OOCL Chile. One of the two is probably wrong.
-- `www.oocl.com` and `www.ooilgroup.com` are now allowed in your Default environment, but both
-  answer with a bot check, so they did not help. You can remove them.
+- `www.oocl.com` and `www.ooilgroup.com` answered with a bot check, so they did not help. Both have
+  since been removed from the Default environment.
