@@ -80,7 +80,6 @@ Q84262091|P4519|50420.12U191118|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.asp
 Q84264842|P2043|349U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel particulars: ANTWERP (IMO 9398448)"|S813|+2026-12-25T00:00:00Z/11
 Q84264842|P2049|45.6U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel particulars: ANTWERP (IMO 9398448)"|S813|+2026-12-25T00:00:00Z/11
 Q84264842|P1093|114044|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel particulars: ANTWERP (IMO 9398448)"|S813|+2026-12-25T00:00:00Z/11
-Q84264842|P571|+2009-00-00T00:00:00Z/9|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel particulars: ANTWERP (IMO 9398448)"|S813|+2026-12-25T00:00:00Z/11
 Q84264845|P2043|334U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel particulars: NINGBO (IMO 9398400)"|S813|+2026-12-25T00:00:00Z/11
 Q84264845|P2049|42.8U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel particulars: NINGBO (IMO 9398400)"|S813|+2026-12-25T00:00:00Z/11
 Q84264845|P1093|91092|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel particulars: NINGBO (IMO 9398400)"|S813|+2026-12-25T00:00:00Z/11
@@ -89,7 +88,6 @@ Q84264850|P2043|334U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S14
 Q84264850|P2049|42.8U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel particulars: SAN DIEGO (IMO 9398412)"|S813|+2026-12-25T00:00:00Z/11
 Q84264850|P2262|15U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel particulars: SAN DIEGO (IMO 9398412)"|S813|+2026-12-25T00:00:00Z/11
 Q84264850|P1093|91092|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel particulars: SAN DIEGO (IMO 9398412)"|S813|+2026-12-25T00:00:00Z/11
-Q84264850|P571|+2010-00-00T00:00:00Z/9|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel particulars: SAN DIEGO (IMO 9398412)"|S813|+2026-12-25T00:00:00Z/11
 Q52354063|P1448|mul:"Four Star"|R0
 Q52354063|P8047|Q695|R0
 Q84258118|P8047|Q1014|R0
@@ -98,3 +96,29 @@ Q84258118|P2043|261.4U11573|R0|S854|"https://vesselregister.dnv.com/vesselregist
 Q84260493|P2043|303.82U11573|R0|S854|"https://vesselregister.dnv.com/vesselregister/details/G110060"|S1476|en:"DNV Vessel Register: ZIM AMERICA (IMO 9244934)"|S813|+2026-12-25T00:00:00Z/11
 Q84260493|P8047|Q1014|R0
 Q84260493|P1448|mul:"ZIM America"|R0
+Q84264842|P458|"9398448"|S854|"https://www.krs.co.kr/eng/"|S1476|en:"Korean Register ship particulars: ANTWERP (IMO 9398448)"|S813|+2026-12-25T00:00:00Z/11
+Q84264842|P2317|"A8SI6"|S854|"https://www.krs.co.kr/eng/"|S1476|en:"Korean Register ship particulars: ANTWERP (IMO 9398448)"|S813|+2026-12-25T00:00:00Z/11
+Q84264842|P8047|Q1014|S854|"https://www.krs.co.kr/eng/"|S1476|en:"Korean Register ship particulars: ANTWERP (IMO 9398448)"|S813|+2026-12-25T00:00:00Z/11
+Q84264842|P532|Q3748|S854|"https://www.krs.co.kr/eng/"|S1476|en:"Korean Register ship particulars: ANTWERP (IMO 9398448)"|S813|+2026-12-25T00:00:00Z/11
+Q84264842|P1448|mul:"Antwerp"|S854|"https://www.krs.co.kr/eng/"|S1476|en:"Korean Register ship particulars: ANTWERP (IMO 9398448)"|S813|+2026-12-25T00:00:00Z/11
+Q84264842|P1093|113980|S854|"https://www.krs.co.kr/eng/"|S1476|en:"Korean Register ship particulars: ANTWERP (IMO 9398448)"|S813|+2026-12-25T00:00:00Z/11
+Q84264842|P4519|116440U191118|S854|"https://www.krs.co.kr/eng/"|S1476|en:"Korean Register ship particulars: ANTWERP (IMO 9398448)"|S813|+2026-12-25T00:00:00Z/11
+Q84264842|P2262|15.021U11573|S854|"https://www.krs.co.kr/eng/"|S1476|en:"Korean Register ship particulars: ANTWERP (IMO 9398448)"|S813|+2026-12-25T00:00:00Z/11
+Q84264842|P2043|349U11573|S854|"https://www.krs.co.kr/eng/"|S1476|en:"Korean Register ship particulars: ANTWERP (IMO 9398448)"|S813|+2026-12-25T00:00:00Z/11
+Q84264842|P2049|45.6U11573|S854|"https://www.krs.co.kr/eng/"|S1476|en:"Korean Register ship particulars: ANTWERP (IMO 9398448)"|S813|+2026-12-25T00:00:00Z/11
+Q84264842|P176|Q489251|S854|"https://www.krs.co.kr/eng/"|S1476|en:"Korean Register ship particulars: ANTWERP (IMO 9398448)"|S813|+2026-12-25T00:00:00Z/11
+Q84264842|P571|+2009-12-16T00:00:00Z/11|S854|"https://www.krs.co.kr/eng/"|S1476|en:"Korean Register ship particulars: ANTWERP (IMO 9398448)"|S813|+2026-12-25T00:00:00Z/11
+Q84264842|P617|"S346"|S854|"https://www.krs.co.kr/eng/"|S1476|en:"Korean Register ship particulars: ANTWERP (IMO 9398448)"|S813|+2026-12-25T00:00:00Z/11
+Q84264850|P458|"9398412"|S854|"https://www.krs.co.kr/eng/"|S1476|en:"Korean Register ship particulars: SAN DIEGO (IMO 9398412)"|S813|+2026-12-25T00:00:00Z/11
+Q84264850|P2317|"A8SI7"|S854|"https://www.krs.co.kr/eng/"|S1476|en:"Korean Register ship particulars: SAN DIEGO (IMO 9398412)"|S813|+2026-12-25T00:00:00Z/11
+Q84264850|P8047|Q1014|S854|"https://www.krs.co.kr/eng/"|S1476|en:"Korean Register ship particulars: SAN DIEGO (IMO 9398412)"|S813|+2026-12-25T00:00:00Z/11
+Q84264850|P532|Q3748|S854|"https://www.krs.co.kr/eng/"|S1476|en:"Korean Register ship particulars: SAN DIEGO (IMO 9398412)"|S813|+2026-12-25T00:00:00Z/11
+Q84264850|P1448|mul:"San Diego"|S854|"https://www.krs.co.kr/eng/"|S1476|en:"Korean Register ship particulars: SAN DIEGO (IMO 9398412)"|S813|+2026-12-25T00:00:00Z/11
+Q84264850|P1093|91092|S854|"https://www.krs.co.kr/eng/"|S1476|en:"Korean Register ship particulars: SAN DIEGO (IMO 9398412)"|S813|+2026-12-25T00:00:00Z/11
+Q84264850|P4519|108574U191118|S854|"https://www.krs.co.kr/eng/"|S1476|en:"Korean Register ship particulars: SAN DIEGO (IMO 9398412)"|S813|+2026-12-25T00:00:00Z/11
+Q84264850|P2262|15U11573|S854|"https://www.krs.co.kr/eng/"|S1476|en:"Korean Register ship particulars: SAN DIEGO (IMO 9398412)"|S813|+2026-12-25T00:00:00Z/11
+Q84264850|P2043|333.97U11573|S854|"https://www.krs.co.kr/eng/"|S1476|en:"Korean Register ship particulars: SAN DIEGO (IMO 9398412)"|S813|+2026-12-25T00:00:00Z/11
+Q84264850|P2049|42.8U11573|S854|"https://www.krs.co.kr/eng/"|S1476|en:"Korean Register ship particulars: SAN DIEGO (IMO 9398412)"|S813|+2026-12-25T00:00:00Z/11
+Q84264850|P176|Q489251|S854|"https://www.krs.co.kr/eng/"|S1476|en:"Korean Register ship particulars: SAN DIEGO (IMO 9398412)"|S813|+2026-12-25T00:00:00Z/11
+Q84264850|P571|+2010-01-31T00:00:00Z/11|S854|"https://www.krs.co.kr/eng/"|S1476|en:"Korean Register ship particulars: SAN DIEGO (IMO 9398412)"|S813|+2026-12-25T00:00:00Z/11
+Q84264850|P617|"S351"|S854|"https://www.krs.co.kr/eng/"|S1476|en:"Korean Register ship particulars: SAN DIEGO (IMO 9398412)"|S813|+2026-12-25T00:00:00Z/11

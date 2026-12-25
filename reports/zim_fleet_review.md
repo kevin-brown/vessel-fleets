@@ -10,12 +10,13 @@ On all 45, the English label, official name, current flag and ZIM operator state
 
 ## Follow-up batch
 
-`reports/next_quickstatements.txt` has 100 commands for what the audit found:
+`reports/next_quickstatements.txt` has 124 commands for what the audit found:
 
 - **Old names in other languages:** Norwegian, German and Papiamento labels still showed former names.
 - **Home ports:** ZIM Australia, ZIM New Zealand and ZIM Asia still showed Singapore or Majuro, and ZIM Virginia had none. Sources for Monrovia are also added to Tianjin, Antwerp, Ningbo and San Diego. All from EU MRV.
 - **Ranks:** eight preferred statements on Four Star, ZIM China and ZIM America go back to normal. Nothing in the batch is set to preferred. The overall lengths of ZIM China and ZIM America also get a dated DNV reference, so the fleet CSV still picks them.
 - **Conflicting figures:** sourced figures that differ from Wikidata's, listed below.
+- **Korean Register:** particulars, build dates and yard numbers for Antwerp and San Diego, from your screenshots.
 - **Coast Guard particulars:** length, beam, tonnage, build year and some references the earlier batch missed.
 
 ## Missing information
@@ -38,11 +39,9 @@ As Wikidata will stand after the follow-up batch. "No reference" means Wikidata 
 | ZIM Iberia | 9431719 | – | builder |
 | ZIM Pacific | 9440837 | – | builder |
 | Vela | 9406180 | builder | – |
-| Antwerp | 9398448 | yard number | draught, deadweight, builder |
 | Ningbo | 9398400 | yard number | draught, deadweight, builder |
-| San Diego | 9398412 | yard number | deadweight, builder |
 
-The other 28 ships have every field below, with references.
+The other 30 ships have every field below, with references.
 
 The fields checked are flag, official name, call sign, MMSI, length, beam, draught, gross tonnage, deadweight, build year, yard number, builder and home port.
 
@@ -75,7 +74,12 @@ Where Wikidata's figure has no reference, the sourced one is added beside it, bo
 | ZIM Virginia | length (m) | 293 | 294.13 | Coast Guard |
 | ZIM Australia | length (m) | 148.53 | 149.6 | Coast Guard |
 | Ningbo | gross tonnage | 91,158 | 91,092 | Coast Guard |
-| San Diego | gross tonnage | 91,158 | 91,092 | Coast Guard |
+| San Diego | gross tonnage | 91,158 | 91,092 | Coast Guard, Korean Register |
+| San Diego | deadweight | 108,464 | 108,574 | Korean Register, Coast Guard |
+| San Diego | length (m) | 334 | 333.97 | Korean Register |
+| Antwerp | deadweight | 116,294.9 | 116,440 | Korean Register |
+| Antwerp | draught (m) | 15 | 15.021 | Korean Register |
+| Antwerp | gross tonnage | 114,044 (matches the Coast Guard) | 113,980 | Korean Register |
 
 Where both figures have a reference, both stay at normal rank:
 
@@ -105,7 +109,6 @@ The Coast Guard gives a *design* draught, and its deadweight often seems to be t
 | ZIM Asia | 9464716 | 11 (12.6) | 52360 (54308) |
 | Antwerp | 9398448 | 13.01 (15) | 90269 (116295) |
 | Ningbo | 9398400 | 13.01 (15) | 84500 (108427) |
-| San Diego | 9398412 | – | 108574 (108464) |
 
 Also left out, as they look wrong or measure a different length: a 13.05 m beam on ZIM Emerald, and a 266.82 m length on ZIM Coral and ZIM Diamond.
 
@@ -130,7 +133,7 @@ The ships listed against a register have certificates issued by that society, ac
 | [Bureau Veritas](https://marine-offshore.bureauveritas.com/bv-fleet/) | Used: particulars and former names for Shenzhen and Charleston. The other ten non-DNV ships are not listed | – |
 | [ABS Record](https://absrecord.eagle.org) | Needs a CAPTCHA, so open it in a browser | ZIM Virginia, ZIM Australia, ZIM New Zealand, Tianjin |
 | [Lloyd's Register](https://www.lr.org/en/about-us/who-we-are/lr-ships-in-class/) | The page loads a CAPTCHA, so I did not search it | ZIM USA, ZIM Canada, ZIM Asia |
-| [Korean Register](https://www.krs.co.kr/eng/) | The ship search asks for a member login | Antwerp, San Diego |
+| [Korean Register](https://www.krs.co.kr/eng/) | Used: your screenshots for Antwerp and San Diego | – |
 | [RINA](https://www.rina.org) | I found no public register | Ningbo, Antwerp, Tianjin, ZIM Asia |
 | [ClassNK](https://www.classnk.or.jp/register/regships/regships.aspx) | Inconclusive: my searches returned no results even as a test | ZIM Virginia, Antwerp |
 
@@ -141,6 +144,8 @@ An Equasis screenshot of the name, flag and company history would settle this on
 - **Four Star (IMO 9280835, ex ZIM Barcelona):** Wikidata still lists ZIM as operator although the ship was broken up. When did ZIM stop operating it?
 
 ## Class register lookups
+
+Antwerp and San Diego are done, from your Korean Register screenshots.
 
 Look each ship up in the register it is listed under. If it is not classed there, try the next one. The grouping is a best guess from who issued each ship's certificates (US Coast Guard records).
 
@@ -153,15 +158,6 @@ Look each ship up in the register it is listed under. If it is not classed there
 | ZIM Virginia | 9231808 | draught, deadweight, yard number | MMSI, builder | [ClassNK](https://www.classnk.or.jp/register/regships/regships.aspx) |
 | ZIM Australia | 9366445 | draught, deadweight, yard number, builder | – | – |
 | ZIM New Zealand | 9366471 | draught, yard number, builder | deadweight | – |
-
-### Korean Register
-
-[Korean Register](https://www.krs.co.kr/eng/). The ship search asked me for a member login.
-
-| Ship | IMO | To fill | To confirm | If not there |
-|---|---|---|---|---|
-| Antwerp | 9398448 | yard number | draught, deadweight, builder | [RINA](https://www.rina.org), then [ClassNK](https://www.classnk.or.jp/register/regships/regships.aspx) |
-| San Diego | 9398412 | yard number | deadweight, builder | – |
 
 ### RINA
 
@@ -191,6 +187,8 @@ Most statements in the batch have a single source, so these are the ones to stre
 | 13 self-managed: ZIM New Zealand (9366471), Charleston (9461506), ZIM Virginia (9231808), ZIM Atlantic (9440801), Shenzhen (9461491), Tianjin (9398462), ZIM Australia (9366445), ZIM Asia (9464716), ZIM Iberia (9431719), ZIM Pacific (9440837), Antwerp (9398448), Ningbo (9398400), San Diego (9398412) | EU MRV, which shows the managing company, not the operator | ZIM's 20-F fleet and charter notes on sec.gov (open it in a browser); Equasis company history |
 | 27 Seaspan ships (added as new items) | Seaspan's fleet page | Seaspan's annual report and charter releases; ZIM's releases; Equasis |
 | ZIM Vietnam (9244922), Vulpecula (9430789), ZIM America (9244934), Vela (9406180) | Costamare's fleet list | Costamare's 20-F and quarterly reports; Equasis |
+
+The Korean Register also shows ZIM as manager of Antwerp and San Diego. Like EU MRV, that shows management, not operation.
 
 ### Other facts
 
