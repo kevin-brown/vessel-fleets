@@ -10,11 +10,12 @@ On all 45, the English label, official name, current flag and ZIM operator state
 
 ## Follow-up batch
 
-`reports/next_quickstatements.txt` has 65 commands for what the audit found:
+`reports/next_quickstatements.txt` has 104 commands for what the audit found:
 
 - **Old names in other languages:** Norwegian, German, Papiamento and Hindi labels still showed former names. The Hindi spellings are my own transliterations, so check them if you read Hindi.
 - **Home ports:** ZIM Australia, ZIM New Zealand and ZIM Asia still showed Singapore or Majuro, and ZIM Virginia had none. Sources for Monrovia are also added to Tianjin, Antwerp, Ningbo and San Diego. All from EU MRV.
-- **Conflicting figures:** 15 sourced figures that differ from Wikidata's, listed below.
+- **Conflicting figures:** sourced figures that differ from Wikidata's, listed below.
+- **Coast Guard particulars:** length, beam, tonnage, build year and some references the earlier batch missed.
 
 ## Missing information
 
@@ -22,27 +23,25 @@ As Wikidata will stand after the follow-up batch. "No reference" means Wikidata 
 
 | Ship | IMO | Missing | No reference |
 |---|---|---|---|
-| ZIM New Zealand | 9366471 | draught, yard number, builder | length, beam, gross tonnage, deadweight, build year |
-| Charleston | 9461506 | – | build year |
+| ZIM New Zealand | 9366471 | draught, yard number, builder | deadweight |
 | ZIM USA | 9945473 | draught, yard number, builder, home port | – |
 | ZIM Canada | 9945485 | beam, draught, deadweight, yard number, builder, home port | – |
-| ZIM Virginia | 9231808 | beam, draught, deadweight, yard number | call sign, MMSI, length, gross tonnage, build year, builder |
+| ZIM Virginia | 9231808 | draught, deadweight, yard number | MMSI, builder |
 | ZIM Atlantic | 9440801 | – | builder |
 | ZIM Vietnam | 9244922 | – | builder |
-| Shenzhen | 9461491 | – | build year |
-| Tianjin | 9398462 | beam, deadweight, yard number | build year, builder |
-| ZIM Australia | 9366445 | beam, draught, deadweight, yard number, builder | length, gross tonnage, build year |
+| Tianjin | 9398462 | deadweight, yard number | builder |
+| ZIM Australia | 9366445 | draught, deadweight, yard number, builder | – |
 | Vulpecula | 9430789 | builder | – |
-| ZIM Asia | 9464716 | beam | length, draught, gross tonnage, deadweight, build year, yard number, builder |
+| ZIM Asia | 9464716 | – | draught, deadweight, yard number, builder |
 | ZIM China | 9389382 | yard number | – |
 | ZIM Iberia | 9431719 | – | builder |
 | ZIM Pacific | 9440837 | – | builder |
 | Vela | 9406180 | builder | – |
-| Antwerp | 9398448 | yard number | length, beam, draught, gross tonnage, deadweight, build year, builder |
-| Ningbo | 9398400 | yard number | length, beam, draught, gross tonnage, deadweight, build year, builder |
-| San Diego | 9398412 | yard number | length, beam, draught, gross tonnage, deadweight, build year, builder |
+| Antwerp | 9398448 | yard number | draught, deadweight, builder |
+| Ningbo | 9398400 | yard number | draught, deadweight, builder |
+| San Diego | 9398412 | yard number | deadweight, builder |
 
-The other 26 ships have every field below, with references.
+The other 28 ships have every field below, with references.
 
 The fields checked are flag, official name, call sign, MMSI, length, beam, draught, gross tonnage, deadweight, build year, yard number, builder and home port.
 
@@ -70,7 +69,12 @@ Where Wikidata's figure has no reference, the sourced one is ranked preferred:
 | Vela | deadweight | 50,420.12 | 56,535 | DNV |
 | Vela | beam (m) | 32.31 | 32.25 | DNV |
 | ZIM Iberia | beam (m) | 32.35 | 32.25 | DNV |
-| ZIM Pacific | beam (m) | 32.25 | 32.2 | DNV |
+| ZIM Pacific | beam (m) | 32.25 | 32.2 and 32 | DNV, Coast Guard |
+| ZIM New Zealand | length (m) | 148.5 | 149.6 | Coast Guard |
+| ZIM Virginia | length (m) | 293 | 294.13 | Coast Guard |
+| ZIM Australia | length (m) | 148.53 | 149.6 | Coast Guard |
+| Ningbo | gross tonnage | 91,158 | 91,092 | Coast Guard |
+| San Diego | gross tonnage | 91,158 | 91,092 | Coast Guard |
 
 Where both figures have a reference, both stay at normal rank:
 
@@ -81,9 +85,30 @@ Where both figures have a reference, both stay at normal rank:
 | ZIM China | deadweight | 51,773 (DNV) | 51,733 (DNV) |
 | ZIM America | draught (m) | 14 (DNV) | 16 (DNV) |
 | ZIM America | deadweight | 81,142 (DNV) | 101,872 (DNV) |
+| Tianjin | gross tonnage | 107,940 (already referenced) | 113,980 (Coast Guard) |
 
 - **Two DNV figures for one field:** on ZIM China and ZIM America the older statement cites the same DNV page that now shows a different figure. You may want to deprecate the older one.
 - **Lengths:** ZIM China and ZIM America already hold several sourced lengths with the overall length preferred, so nothing changes there.
+
+### Coast Guard figures left out
+
+The Coast Guard gives a *design* draught, and its deadweight often seems to be the figure at that draught, not the maximum. These are not in the batch. Wikidata's current value is in brackets. Say if you want any added.
+
+| Ship | IMO | Design draught, m | Deadweight |
+|---|---|---|---|
+| ZIM New Zealand | 9366471 | 7.8 (blank) | 12595 (12900) |
+| ZIM USA | 9945473 | 16 (blank) | – |
+| ZIM Virginia | 9231808 | 12.01 (blank) | 54570 (blank) |
+| Tianjin | 9398462 | – | 91000 (blank) |
+| ZIM Australia | 9366445 | 7.8 (blank) | 12477 (blank) |
+| ZIM Asia | 9464716 | 11 (12.6) | 52360 (54308) |
+| Antwerp | 9398448 | 13.01 (15) | 90269 (116295) |
+| Ningbo | 9398400 | 13.01 (15) | 84500 (108427) |
+| San Diego | 9398412 | – | 108574 (108464) |
+
+Also left out, as they look wrong or measure a different length: a 13.05 m beam on ZIM Emerald, and a 266.82 m length on ZIM Coral and ZIM Diamond.
+
+EU MRV has no dimensions, and does not list ZIM USA or ZIM Canada, so their home ports stay blank.
 
 ### Where to fill them
 
@@ -120,14 +145,14 @@ Eight ships would benefit. Try the registers in the order given and stop at the 
 
 | Ship | IMO | Where to look | To fill | To confirm |
 |---|---|---|---|---|
-| Tianjin | 9398462 | [RINA](https://www.rina.org), then [ABS](https://absrecord.eagle.org), then [Korean Register](https://www.krs.co.kr/eng/) | beam, deadweight, yard number | build year, builder |
-| Ningbo | 9398400 | [RINA](https://www.rina.org), then [Korean Register](https://www.krs.co.kr/eng/), then [ClassNK](https://www.classnk.or.jp/register/regships/regships.aspx) | yard number | length, beam, draught, gross tonnage, deadweight, build year, builder |
-| Antwerp | 9398448 | [Korean Register](https://www.krs.co.kr/eng/), then [RINA](https://www.rina.org), then [ClassNK](https://www.classnk.or.jp/register/regships/regships.aspx) | yard number | length, beam, draught, gross tonnage, deadweight, build year, builder |
-| San Diego | 9398412 | [Korean Register](https://www.krs.co.kr/eng/) | yard number | length, beam, draught, gross tonnage, deadweight, build year, builder |
-| ZIM Virginia | 9231808 | [ABS](https://absrecord.eagle.org), then [ClassNK](https://www.classnk.or.jp/register/regships/regships.aspx) | beam, draught, deadweight, yard number | call sign, MMSI, length, gross tonnage, build year, builder |
-| ZIM Australia | 9366445 | [ABS](https://absrecord.eagle.org) | beam, draught, deadweight, yard number, builder | length, gross tonnage, build year |
-| ZIM New Zealand | 9366471 | [ABS](https://absrecord.eagle.org) | draught, yard number, builder | length, beam, gross tonnage, deadweight, build year |
-| ZIM Asia | 9464716 | [RINA](https://www.rina.org), then [ABS](https://absrecord.eagle.org) | beam | length, draught, gross tonnage, deadweight, build year, yard number, builder |
+| Tianjin | 9398462 | [RINA](https://www.rina.org), then [ABS](https://absrecord.eagle.org), then [Korean Register](https://www.krs.co.kr/eng/) | deadweight, yard number | builder |
+| Ningbo | 9398400 | [RINA](https://www.rina.org), then [Korean Register](https://www.krs.co.kr/eng/), then [ClassNK](https://www.classnk.or.jp/register/regships/regships.aspx) | yard number | draught, deadweight, builder |
+| Antwerp | 9398448 | [Korean Register](https://www.krs.co.kr/eng/), then [RINA](https://www.rina.org), then [ClassNK](https://www.classnk.or.jp/register/regships/regships.aspx) | yard number | draught, deadweight, builder |
+| San Diego | 9398412 | [Korean Register](https://www.krs.co.kr/eng/) | yard number | deadweight, builder |
+| ZIM Virginia | 9231808 | [ABS](https://absrecord.eagle.org), then [ClassNK](https://www.classnk.or.jp/register/regships/regships.aspx) | draught, deadweight, yard number | MMSI, builder |
+| ZIM Australia | 9366445 | [ABS](https://absrecord.eagle.org) | draught, deadweight, yard number, builder | – |
+| ZIM New Zealand | 9366471 | [ABS](https://absrecord.eagle.org) | draught, yard number, builder | deadweight |
+| ZIM Asia | 9464716 | [RINA](https://www.rina.org), then [ABS](https://absrecord.eagle.org) | – | draught, deadweight, yard number, builder |
 
 For each ship found, a copy or screenshot of the whole particulars page is best, with the register's name, the page address and the date you looked. Former names, flag, call sign and port of registry are worth including.
 
