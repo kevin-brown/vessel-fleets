@@ -1,8 +1,8 @@
 # Hapag-Lloyd fleet review (container line), 2026-12-25
 
-The company reported [301 ships at end-2025](https://www.hapag-lloyd.com/content/dam/website/downloads/ir/HLAG_Investor_Report_FY_2025.pdf) (135 owned, 166 chartered). The CSV has 22.
+The company reported [301 ships at end-2025](https://www.hapag-lloyd.com/content/dam/website/downloads/ir/HLAG_Investor_Report_FY_2025.pdf) (135 owned, 166 chartered). The CSV had 22 before this batch.
 
-## The batch: `next_quickstatements.txt`
+## Batch 91461 (run and verified: 809 of 809 lines on Wikidata)
 
 Covers 97 ships: those Hapag-Lloyd manages or owns, plus the ones already in the CSV. It creates 7 new items and adds or updates operator, owner, names, flags, DNV vessel ID, call sign, port of registry, builder, yard number, tonnage and dimensions.
 
