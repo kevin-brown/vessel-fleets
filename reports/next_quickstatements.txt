@@ -1,0 +1,319 @@
+Q52379533|P137|Q2677734|S854|"https://www.seaspancorp.com/operating-fleet/"|S1476|en:"Seaspan Corp: Operating Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q52379533|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52379517|P137|Q2677734|S854|"https://www.seaspancorp.com/operating-fleet/"|S1476|en:"Seaspan Corp: Operating Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q52379517|P8047|Q334|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: COSCO FAITH (IMO 9472141)"|S813|+2026-12-25T00:00:00Z/11
+Q52379507|P137|Q2677734|S854|"https://www.seaspancorp.com/operating-fleet/"|S1476|en:"Seaspan Corp: Operating Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q52379529|P137|Q2677734|S854|"https://www.seaspancorp.com/operating-fleet/"|S1476|en:"Seaspan Corp: Operating Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q52379529|P8047|Q334|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: SEASPAN HARMONY (IMO 9472177)"|S813|+2026-12-25T00:00:00Z/11
+Q52379523|P137|Q2677734|S854|"https://www.seaspancorp.com/operating-fleet/"|S1476|en:"Seaspan Corp: Operating Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q52379523|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83632160|P137|Q2677734|S854|"https://www.seaspancorp.com/operating-fleet/"|S1476|en:"Seaspan Corp: Operating Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q83631971|P137|Q2677734|S854|"https://www.seaspancorp.com/operating-fleet/"|S1476|en:"Seaspan Corp: Operating Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q83639222|P137|Q2677734|S854|"https://www.seaspancorp.com/operating-fleet/"|S1476|en:"Seaspan Corp: Operating Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q86062331|P137|Q2677734|S854|"https://www.seaspancorp.com/operating-fleet/"|S1476|en:"Seaspan Corp: Operating Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q86062329|P137|Q2677734|S854|"https://www.seaspancorp.com/operating-fleet/"|S1476|en:"Seaspan Corp: Operating Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q83592432|P137|Q2677734|S854|"https://www.seaspancorp.com/operating-fleet/"|S1476|en:"Seaspan Corp: Operating Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q52379238|P137|Q2677734|S854|"https://www.seaspancorp.com/operating-fleet/"|S1476|en:"Seaspan Corp: Operating Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q52379238|P8047|Q8646|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: COSCO THAILAND (IMO 9448798)"|S813|+2026-12-25T00:00:00Z/11
+Q83641795|P137|Q2677734|S854|"https://www.seaspancorp.com/operating-fleet/"|S1476|en:"Seaspan Corp: Operating Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q83641795|P8047|Q334|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: COSCO VIETNAM (IMO 9448815)"|S813|+2026-12-25T00:00:00Z/11
+Q84262595|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q84262595|P1448|en:"COSCO Aden"|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q52376217|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q52376205|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q117025580|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q117025580|P1448|en:"COSCO Aqaba"|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q117025578|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q117025578|P1448|en:"COSCO Ashdod"|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105765296|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105765296|P1448|en:"COSCO Asia"|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q84262597|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q84262597|P1448|en:"COSCO Auckland"|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q52379880|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q52379880|Lmul|"COSCO Belgium"
+Q52375920|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q52375920|P1448|en:"COSCO Boston"|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q84262602|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q84262602|P1448|en:"COSCO Colombo"|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83490957|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q84262603|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q84262603|P1448|en:"COSCO Durban"|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q52379894|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83570198|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q84262605|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q84262605|P1448|en:"COSCO Fos"|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q52379888|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q84262606|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q84262606|P1448|en:"COSCO Genoa"|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83640150|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83640150|P1448|en:"COSCO Haifa"|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q84262599|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q84262599|P1448|en:"COSCO Houston"|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105769277|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105769277|P1448|en:"COSCO Istanbul"|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q52379900|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105769285|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105769285|P1448|en:"COSCO Izmir"|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105769278|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105769278|P1448|en:"COSCO Jeddah"|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q52377384|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q117103303|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/4"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q117103303|P1448|en:"COSCO Kiku"|S854|"https://lines.coscoshipping.com/home/Services/ship/4"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83489287|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83632015|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83632015|P8047|Q804|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83632015|P1448|en:"COSCO New York"|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83632211|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83632211|P8047|Q8646|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105765722|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105765722|P1448|en:"COSCO Pacific"|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83490575|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105769279|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105769279|P1448|en:"COSCO Santos"|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105769280|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105769280|P1448|en:"COSCO Sao Paulo"|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83493255|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83651959|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83651959|P8047|Q8646|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q125258030|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q125258030|P8047|Q8646|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q125258030|P1448|en:"COSCO Shipping Aquarius"|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q125258030|Len|"COSCO Shipping Aquarius"
+Q83492965|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83493608|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83493177|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83651939|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83651939|P8047|Q8646|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83648421|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83648421|P8047|Q8646|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q136929228|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q136929228|P8047|Q8646|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q136929228|P1448|en:"COSCO Shipping Galaxy"|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q136929228|Lde|"COSCO Shipping Galaxy"
+Q83648424|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83648424|P8047|Q8646|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83492888|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83492888|P1448|en:"COSCO Shipping Himalayas"|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83492888|P1448|mul:"COSCO Himalayas"|P582|somevalue|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83492888|Len|"COSCO Shipping Himalayas"
+Q83492888|Lde|"COSCO Shipping Himalayas"
+Q83492888|Ade|"COSCO Himalayas"
+Q83492888|Aen|"COSCO Himalayas"
+Q84255107|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q84255107|P1448|en:"COSCO Shipping Kilimanjaro"|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83493265|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83648427|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"COSCO Shipping Lotus"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9785811"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q8646|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"COSCO Shipping Lotus"|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83493340|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83493578|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q104378072|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q104378072|P1448|en:"COSCO Shipping Planet"|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q101925008|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q101925008|P1448|en:"COSCO Shipping Rhine"|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83493498|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q63384636|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q63384636|P8047|Q8646|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q63384636|P1448|en:"COSCO Shipping Sagittarius"|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q63384636|P1448|mul:"Cosco Sagittarius"|P582|somevalue|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q63384636|Lde|"COSCO Shipping Sagittarius"
+Q63384636|Ade|"Cosco Sagittarius"
+CREATE
+LAST|Len|"COSCO Shipping Sakura"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9785794"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q8646|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"COSCO Shipping Sakura"|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83648431|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83648431|Lde|"COSCO Shipping Scorpio"
+Q83648431|Lfr|"COSCO Shipping Scorpio"
+Q104035969|P1448|en:"COSCO Shipping Seine"|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q104035969|Lmul|"COSCO Shipping Seine"
+Q104378070|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q104378071|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q104378071|P1448|en:"COSCO Shipping Star"|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83493063|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83493201|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83493137|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q104035968|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q104035968|P1448|en:"COSCO Shipping Volga"|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q52379896|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q117025579|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q117025579|P1448|en:"COSCO Surabaya"|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83638049|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83638049|P8047|Q8646|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105769281|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105769281|P1448|en:"COSCO Valencia"|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105769282|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105769282|P1448|en:"COSCO Venice"|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105769283|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105769283|P1448|en:"COSCO Wellington"|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q30688907|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q30688907|P8047|Q8646|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q2027712|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q52380781|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q52380781|P8047|Q8646|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q84263862|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q84263862|P1448|en:"CSCL Autumn"|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q84263886|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q84263886|P1448|en:"CSCL Bohai Sea"|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q84263865|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q84263865|P1448|en:"CSCL East China Sea"|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q18018931|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q30688904|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q30688904|P8047|Q8646|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q65441135|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q52379445|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q52379439|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q84262450|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q84262450|P1448|en:"CSCL Neptune"|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q84262450|Lmul|"CSCL Neptune"
+Q52380776|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q52379448|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q52379448|P8047|Q8646|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q84263867|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q84263867|P1448|en:"CSCL South China Sea"|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q84263881|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q84263881|P1448|en:"CSCL Spring"|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q52379429|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83631997|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83631997|P8047|Q8646|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83631997|P1448|en:"CSCL Summer"|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q52379457|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q52379457|P8047|Q8646|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q52379437|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q84263884|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q84263884|P1448|en:"CSCL Winter"|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q84263863|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q84263863|P1448|en:"CSCL Yellow Sea"|S854|"https://lines.coscoshipping.com/home/Services/ship/0"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q85981183|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q52378104|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q52378104|P1448|en:"Tian Bao He"|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105303324|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105303324|P1448|en:"Tian Chang He"|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105767635|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105767635|P1448|en:"Tian Fu He"|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q86061184|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q85981188|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q86059405|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83631883|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83631883|P1448|en:"Tian Long He"|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q86061189|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q86061186|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105303321|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105303321|P1448|en:"Tian Shun He"|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105767074|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105767074|P1448|en:"Tian Xing He"|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q86059403|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105767073|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105767073|P1448|en:"Tian Yun He"|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105321701|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105321701|P1448|en:"Xin Bei Lun"|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q8044473|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q8044473|P8047|Q8646|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q117025648|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q117025648|P1448|en:"Xin Cang Zhou"|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83489388|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83489388|P8047|Q148|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83607213|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105321514|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105321514|P1448|en:"Xin Chi Wan"|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q117024080|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q117024080|P1448|en:"Xin Chong Qing"|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q117023624|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q117023624|P1448|en:"Xin Da Lian"|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83631262|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105333751|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105333751|P1448|en:"Xin Dan Dong"|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105321698|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105321698|P1448|en:"Xin Fang Cheng"|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105765028|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105765028|P1448|en:"Xin Fei Zhou"|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q52375125|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q52375125|P1448|en:"Xin Fu Zhou"|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105321700|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105321700|P1448|en:"Xin Hai Kou"|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q117025643|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q117025643|P1448|en:"Xin Hang Zhou"|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83575873|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83639931|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83639931|P8047|Q148|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q117025649|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q117025649|P1448|en:"Xin Hui Zhou"|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q117025645|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q117025645|P1448|en:"Xin Lan Zhou"|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83626433|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83626433|P1448|en:"Xin Lian Yun Gang"|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83626433|Lde|"Xin Lian Yun Gang"
+Q4053391|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q4053391|P8047|Q8646|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83631986|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83631986|P8047|Q148|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105333652|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105333652|P1448|en:"Xin Nan Sha"|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83632012|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83632012|P8047|Q148|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83632012|P1448|en:"Xin Nan Tong"|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83632012|Len|"Xin Nan Tong"
+Q83632012|Aen|"Xin Nang Tong"
+Q117024187|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q117024187|P1448|en:"Xin Ning Bo"|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105765027|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105765027|P1448|en:"Xin Ou Zhou"|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q117024186|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q117024186|P1448|en:"Xin Pu Dong"|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q26884315|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q117025642|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q117025642|P1448|en:"Xin Qin Zhou"|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q52353549|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q52353549|P1448|en:"Nrc Quest"|P582|somevalue|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105333651|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105333651|P1448|en:"Xin Quan Zhou"|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105333746|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105333746|P1448|en:"Xin Ri Zhao"|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105321699|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105321699|P1448|en:"Xin Shan Tou"|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83632216|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83632216|P1448|en:"Xin Su Zhou"|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105764415|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105764415|P1448|en:"Xin Tai Cang"|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q52351103|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q52351103|P1448|en:"Xin Tian Jin"|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105333749|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105333749|P1448|en:"Xin Wei Hai"|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q117025646|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q117025646|P1448|en:"Xin Wen Zhou"|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105764682|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105764682|P1448|en:"Xin Wu Han"|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q117024189|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q117024189|P1448|en:"Xin Xia Men"|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q117025647|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q117025647|P1448|en:"Xin Xu Zhou"|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q52375909|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105321515|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105321515|P1448|en:"Xin Yan Tai"|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83626430|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83626430|P1448|en:"Xin Yan Tian"|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q11082034|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q11082034|Len|"Xin Yang Pu"
+Q11082034|Aen|"Xin Pu Yang"
+Q11082034|P31|Q17210|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105333650|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105333650|P1448|en:"Xin Yang Shan"|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83637073|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83637073|P1448|en:"Xin Yang Zhou"|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105333750|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q105333750|P1448|en:"Xin Ying Kou"|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q85974098|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83490074|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q83490074|P1448|en:"Xin Zhang Zhou"|S854|"https://lines.coscoshipping.com/home/Services/ship/2"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q117025644|P137|Q2677734|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
+Q117025644|P1448|en:"Xin Zheng Zhou"|S854|"https://lines.coscoshipping.com/home/Services/ship/1"|S1476|en:"COSCO Shipping Lines: Vessels"|S813|+2026-12-25T00:00:00Z/11
