@@ -1,2 +1,3 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
-Africa Morocco Link,Africa Morocco Link,MS Stena Europe,7901760,235004539,United Kingdom,2024,,1981,,,149.02,24828,,,https://www.wikidata.org/wiki/Q6718224
+Africa Morocco Link,Africa Morocco Link,IMO 7803190,7803190,,Morocco,,,1980,,,152.00,16071,,,https://www.wikidata.org/wiki/Q10573136
+Africa Morocco Link,Africa Morocco Link,Stena Europe,7901760,209649000,Cyprus,2024,,1981,,,149.02,24828,,,https://www.wikidata.org/wiki/Q6718224
