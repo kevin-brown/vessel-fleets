@@ -3,6 +3,8 @@
 ## The batch: next_quickstatements.txt
 
 **Run it once only**: a second run would create the new items again.
+Hull numbers (P879) are set on all new items and on 78 existing cutters (3 already had one):
+full form for cutters (WLM-551), number only for boats.
 
 | Part | Count | Source |
 |---|---|---|
