@@ -1,67 +1,86 @@
 # OOCL fleet review, 25 December 2026
 
-`next_quickstatements.txt` covers 91 ships: 72 items already on Wikidata and 19 new ones.
+`next_quickstatements.txt` covers 97 ships: 72 items already on Wikidata and 25 new ones (1395 lines).
 It passes `lint`, and `preview` shows no failing lines and no new problems. It has not been run.
 
 ## What it does
 
-- Adds OOCL as operator to 62 existing items that lacked it (the CSV now has 11 ships).
-- Creates 19 ships.
-- Adds a referenced flag to every ship.
-- Renames NYK Helios, Hermes and Hercules to OOCL Poland, Egypt and France, and Shanghai Trader to OOCL St. Lawrence.
-- Fixes placeholder ("IMO 9198109") and mis-cased ("Oocl Texas") labels.
+- Adds OOCL as operator, and a referenced flag, to every ship; creates the missing ones.
+- Renames NYK Helios, Hermes and Hercules to OOCL Poland, Egypt and France, and Shanghai Trader to OOCL St. Lawrence. Fixes placeholder and mis-cased labels.
+- Adds or sources IMO, MMSI, call sign, official name, class, tonnage, dimensions, capacity, build year, builder, port of registry and owner, where a source gives them.
 
-Current flags that change: OOCL Kuala Lumpur (Singapore to Hong Kong), OOCL Oakland
-(Panama to Hong Kong) and OOCL St. Lawrence (Malta to Marshall Islands). The old flags are
-ended with an unknown date.
+Current flags that change: OOCL Kuala Lumpur (Singapore to Hong Kong), OOCL Oakland (Panama to Hong Kong) and OOCL St. Lawrence (Malta to Marshall Islands).
+Their old flags, call signs and port are ended with an unknown date.
 
-## Judgement calls
+## Sources and judgement calls
 
-- The source for operator and flag is the fleet table in OOIL's 2025 Annual Report, which is
-  dated 31 December 2025. VesselFinder showed the same names today; it is not cited for those.
-- IMO numbers come from matching ship names across the report, registries and VesselFinder.
-  New items cite EU MRV or US Coast Guard for the number.
-- No start dates and no owner statements were added.
+- Operator, flag, capacity, year and ownership: OOIL's 2025 Annual Report (as of 31 December 2025).
+- ITU MARS, the DNV and CCS registers and EU MRV supply second references and particulars. ITU records can be a few years old.
+- **203 statements rest on VesselFinder alone** (mostly deadweight, beam and length). It is a ship tracker, which the review rules treat as a lead, not a reference. To leave them out, delete the lines containing `vesselfinder` before running.
+- The four Seaspan ships (Chancay, Chile, Ecuador, Peru): the 2026 Interim Report says OOCL takes four chartered Seaspan ships in the second half of 2026 without naming them; DNV names them, with Seaspan as manager.
+- OOCL Grace and Wisdom: operator from a naming release and the Interim Report; IMO from DNV or ITU.
+- Owner is Orient Overseas (International) Limited (Q7102304), only for ships the report lists as owned. The single-ship companies in the registers were not used.
+- No operator or flag start dates.
 
 ## Left out
 
-- **62 chartered ships under other names** (43 long-term, 19 short-term, many from COSCO) are
-  in the annual report. By the usual rule they belong to OOCL's fleet, but I did not confirm
-  that any charter is still running, so Wikidata is left as it is. This is the main gap.
-- **OOCL Brazil and OOCL Durban** were chartered in at the end of 2025 and now show as
-  ONE Brazil and ONE Durban.
-- **OOCL Rauma** now shows as Elbspring. Its item (Q52379368) is unchanged.
+- **62 chartered ships under other names** (43 long-term, 19 short-term) are in the annual report. I did not confirm that any charter is still running. This is the main gap.
+- **OOCL Brazil and OOCL Durban** now show as ONE Brazil and ONE Durban. **OOCL Rauma** now shows as Elbspring.
 - **OOCL Faith** was named in November, but I found no report of delivery.
-- **Six 2026 ships** are not in the batch: see the first table below.
 
-## Also noticed
+## To check
 
-- Q84727200 (Samson, a 1900 dredger) carries IMO 1094187, which VesselFinder gives to
-  OOCL Chile. One of the two is probably wrong.
-- `www.oocl.com` and `www.ooilgroup.com` answered with a bot check, so they did not help. Both have
-  since been removed from the Default environment.
+- Q84727200 (Samson, a 1900 dredger) carries IMO 1094187, which DNV gives to OOCL Chile. The batch creates OOCL Chile; Samson's IMO needs removing or deprecating, which I have left to you.
 
-## Ships not in the batch
+## Sources that disagree with Wikidata
 
-| IMO | Ship (per VesselFinder) | Missing | Where to get it |
-|---|---|---|---|
-| 9986324 | OOCL Wisdom | A citable source for the IMO number (no Wikidata item) | Equasis; Lloyd's Register or CCS register; EU MRV for 2026, once published |
-| 9986336 | OOCL Grace | The same | The same |
-| 1094151 | OOCL Chancay | A source for the operator; US Coast Guard PSIX lists it by name | Equasis company history; Seaspan releases and filings; OOIL's 2026 annual report; trade press |
-| 1094175 | OOCL Peru | A source for the operator | Equasis company history; Seaspan releases and filings; OOIL's 2026 annual report; trade press |
-| 1094163 | OOCL Ecuador | A source for the operator; US Coast Guard PSIX lists it by name | Equasis company history; Seaspan releases and filings; OOIL's 2026 annual report; trade press |
-| 1094187 | OOCL Chile | A source for the operator; also see Samson (Q84727200) above | Equasis company history; Seaspan releases and filings; OOIL's 2026 annual report; trade press |
+The existing value was kept and nothing added.
 
-Equasis (https://www.equasis.org) needs your login: search by IMO number and send screenshots of the ship's name, flag and company history.
+| Ship | IMO | Field | On Wikidata | Source says |
+|---|---|---|---|---|
+| OOCL Asia | 9300790 | gross tonnage | 89097 | 89010 (ITU) |
+| OOCL Bangkok | 9627978 | length | 365.5 m | 366.47 (VesselFinder) |
+| OOCL Beijing | 9477878 | gross tonnage | 91563 | 92131 (DNV) |
+| OOCL Brisbane | 9445502 | length | 260 m | 260.05 (VesselFinder) |
+| OOCL Busan | 9329540 | service entry | 2007 | 2008 (Annual report) |
+| OOCL Canada | 9477880 | gross tonnage | 91563 | 92131 (DNV) |
+| OOCL Canada | 9477880 | beam | 42.9 m | 42.82 (DNV) |
+| OOCL Egypt | 9622631 | length | 366 m, 365.5 m | 366.47 (VesselFinder) |
+| OOCL Europe | 9300805 | gross tonnage | 89010 | 89097 (ITU) |
+| OOCL France | 9622617 | length | 366 m | 366.47 (VesselFinder) |
+| OOCL Genoa | 9613587 | gross tonnage | 91499 | 92111 (DNV) |
+| OOCL Genoa | 9613587 | beam | 42.9 m | 42.78 (DNV) |
+| OOCL Germany | 9776183 | gross tonnage | 199000 | 210890 (ITU) |
+| OOCL Germany | 9776183 | length | 400 m | 399.87 (VesselFinder) |
+| OOCL Guangzhou | 9404869 | length | 260 m | 260.05 (VesselFinder) |
+| OOCL Ho Chi Minh City | 9613599 | gross tonnage | 91499 | 92111 (DNV) |
+| OOCL Ho Chi Minh City | 9613599 | beam | 42.91 m | 42.8 (DNV) |
+| OOCL Kapok | 9949792 | length | 366 | 366.99 (DNV) |
+| OOCL Korea | 9627992 | length | 366 m | 366.47 (VesselFinder) |
+| OOCL Korea | 9627992 | beam | 48 m | 48.2 (VesselFinder) |
+| OOCL Kuala Lumpur | 9367176 | length | 281 m | 280.54 (VesselFinder) |
+| OOCL Malaysia | 9627980 | length | 356.5 m | 366.47 (VesselFinder) |
+| OOCL Memphis | 9486075 | beam | 42.91 m | 42.8 (DNV) |
+| OOCL Miami | 9477892 | beam | 42.93 m | 42.81 (DNV) |
+| OOCL New Zealand | 9445514 | length | 260 m | 260.05 (VesselFinder) |
+| OOCL Norfolk | 9440045 | length | 260.1 m | 260.05 (VesselFinder) |
+| OOCL Panama | 9355769 | length | 260 m | 260.05 (VesselFinder) |
+| OOCL Poland | 9622588 | length | 366 m, 365.5 m | 366.47 (VesselFinder) |
+| OOCL Seoul | 9417244 | gross tonnage | 89097 | 89010 (ITU) |
+| OOCL Shanghai | 9198111 | beam | 40.35 m | 40 (DNV) |
+| OOCL Singapore | 9628001 | length | 366 m, 365.5 m | 366.47 (VesselFinder) |
+| OOCL St. Lawrence | 9290414 | beam | 32.3 m | 32.2 (DNV) |
+| OOCL Taipei | 9477907 | gross tonnage | 91499 | 91953 (DNV) |
+| OOCL Taipei | 9477907 | beam | 42.92 m | 42.8 (DNV) |
+| OOCL Texas | 9329552 | length | 260 m | 260.05 (VesselFinder) |
+| OOCL Tokyo | 9310238 | gross tonnage | 89010 | 89097 (ITU) |
+| OOCL Utah | 9486087 | gross tonnage | 91499 | 92111 (DNV) |
+| OOCL Utah | 9486087 | beam | 42.91 m | 42.8 (DNV) |
 
 ## Ships needing a second source
 
-- **Operator:** 63 ships rest only on the annual report of 31 December 2025. The others are also in EU MRV 2025 with OOCL as the company (not yet cited in the batch).
-  Sources: Equasis company history; the Tokyo MoU (https://apcis.tmou.org/public/) and Paris MoU (https://parismou.org/inspection-search) inspection records, which name the ISM company; OOIL's interim and annual reports.
-- **Flag:** 42 ships have neither an EU MRV 2025 entry nor a US Coast Guard certificate from 2025 or later.
-  Sources: Equasis flag history; class registers; Tokyo and Paris MoU inspections.
-
-They are marked in the "Second source" column below.
+50 ships have one operator reference and 6 have one flag reference; they are marked in the last column of the table below.
+Sources: Equasis (needs your login); Tokyo MoU (https://apcis.tmou.org/public/) and Paris MoU (https://parismou.org/inspection-search) inspection records; OOIL's 2026 annual report when published.
 
 ## Missing information
 
@@ -69,117 +88,119 @@ Counted after the batch is applied. "Unsourced" means Wikidata has a value with 
 
 | Field | Ships missing it | Unsourced | Where it may come from |
 |---|---|---|---|
-| year | 23 | 65 | Annual report ("date placed in service"), already in hand |
-| TEU | 88 | 3 | Annual report, already in hand |
-| GT | 26 | 44 | Class registers (ABS, DNV, LR, CCS, ClassNK); Equasis |
-| DWT | 70 | 20 | Class registers; Equasis |
-| length | 25 | 41 | Class registers |
-| beam | 89 | 1 | Class registers |
-| call sign | 31 | 59 | US Coast Guard PSIX (in hand for ships calling at US ports); ITU MARS; Equasis |
-| MMSI | 68 | 21 | ITU MARS (https://www.itu.int/en/ITU-R/terrestrial/mars); class registers; Equasis |
-| builder | 32 | 57 | Class registers; shipbuilder releases (Samsung Heavy, NACKS, DACKS, Hudong-Zhonghua); trade press |
-| port | 36 | 55 | EU MRV (in hand for ships calling in the EEA); class registers |
-| owner | 91 | 0 | Annual report for owned or long-term lease (the legal owner is a group subsidiary or lessor); Equasis registered owner |
+| year | 1 | 1 | Delivery releases; trade press; Equasis |
+| TEU | 6 | 0 | CCS or other class registers; OOIL annual report for 2026 (due spring 2027) |
+| GT | 0 | 9 | Class registers; Equasis |
+| DWT | 0 | 0 | Class registers (ABS, LR, CCS); Equasis |
+| length | 0 | 8 | Class registers |
+| beam | 0 | 9 | Class registers |
+| draught | 53 | 3 | Class registers (DNV covers only the ships it classes) |
+| call sign | 0 | 0 | ITU MARS; Equasis |
+| MMSI | 0 | 0 | ITU MARS; Equasis |
+| builder | 34 | 46 | ABS or Lloyd's Register (not open to automated requests; open in a browser); shipbuilder releases |
+| port | 19 | 28 | EU MRV; class registers |
+| owner | 19 | 0 | Equasis registered owner; company filings (the other ships are leased) |
 
-Also missing for every ship:
-
-- **Flag start dates and earlier flags:** Equasis flag history; Tokyo and Paris MoU inspections bracket a change.
-- **Operator start dates:** OOIL annual reports for earlier years (on https://www.hkexnews.hk), which carry the same fleet table; delivery releases for newer ships.
-
-Class registers have not been checked yet for what they return, so treat those entries as likely rather than confirmed.
+Also missing for every ship: flag start dates and earlier flags (Equasis flag history; MoU inspections), and operator start dates (earlier OOIL annual reports on https://www.hkexnews.hk).
 
 ## Gaps by ship
 
 | Ship | IMO | Item | Missing | Unsourced | Second source |
 |---|---|---|---|---|---|
-| OOCL Abu Dhabi | 9922524 | Q131747494 | TEU, DWT, beam, call sign, MMSI, owner | year, GT, length, builder, port, class, IMO | – |
-| OOCL America | 9102291 | Q83489190 | TEU, DWT, beam, call sign, MMSI, port, owner | year, GT, length, builder, IMO | operator, flag |
-| OOCL Asia | 9300790 | Q83641557 | TEU, DWT, beam, MMSI, port, owner | year, call sign, builder | operator |
-| OOCL Atlanta | 9285005 | Q103310402 | TEU, DWT, length, beam, MMSI, builder, owner | year, GT, call sign, port, class, IMO | operator |
-| OOCL Australia | 9332200 | Q83632115 | TEU, DWT, beam, MMSI, builder, owner | year, GT, call sign, port | operator, flag |
-| OOCL Bangkok | 9627978 | Q83490517 | TEU, DWT, beam, MMSI, owner | year, GT, length, call sign, builder, port | operator, flag |
-| OOCL Bauhinia | 9949716 | new | year, TEU, GT, DWT, length, beam, call sign, MMSI, builder, port, owner | – | operator, flag |
-| OOCL Beijing | 9477878 | Q84262513 | TEU, beam, MMSI, owner | year, GT, DWT, length, call sign, builder, port, class, IMO | operator, flag |
-| OOCL Belgium | 9169419 | Q83609655 | TEU, DWT, beam, MMSI, owner | year, GT, length, builder, port, class, IMO | operator, flag |
-| OOCL Berlin | 9622605 | Q52380450 | TEU, DWT, beam, owner | year, length, call sign, MMSI, builder, port | operator, flag |
-| OOCL Bremerhaven | 9979254 | new | year, TEU, GT, DWT, length, beam, call sign, MMSI, builder, port, owner | – | operator |
-| OOCL Brisbane | 9445502 | Q105767813 | TEU, beam, owner | year, GT, DWT, length, call sign, MMSI, builder, port, class, IMO | operator, flag |
-| OOCL Brussels | 9622590 | Q52380446 | TEU, beam, owner | year, DWT, length, call sign, MMSI, builder, port | operator, flag |
-| OOCL Busan | 9329540 | Q83632017 | TEU, DWT, beam, MMSI, owner | year, GT, call sign, builder, port | operator, flag |
-| OOCL California | 9102289 | Q52342595 | TEU, DWT, beam, owner | year, call sign, MMSI, builder, port | operator, flag |
-| OOCL Canada | 9477880 | Q84262515 | TEU, beam, MMSI, owner | year, GT, DWT, length, call sign, builder, port, class, IMO | operator, flag |
-| OOCL Charleston | 9461790 | Q83640393 | TEU, DWT, beam, call sign, MMSI, owner | year, GT, builder, port | operator, flag |
-| OOCL Chennai | 9984429 | new | year, TEU, GT, DWT, length, beam, call sign, MMSI, builder, port, owner | – | operator, flag |
-| OOCL Chicago | 9199270 | Q52347756 | TEU, DWT, beam, owner | year, call sign, MMSI, builder, port | operator, flag |
-| OOCL Chongqing | 9622629 | Q52380458 | TEU, DWT, beam, owner | year, length, call sign, MMSI, builder, port | – |
-| OOCL Daffodil | 9949730 | new | year, TEU, GT, DWT, length, beam, call sign, MMSI, builder, port, owner | – | operator |
-| OOCL Dalian | 9445526 | Q83639177 | TEU, DWT, beam, MMSI, owner | GT, call sign, builder, port | operator, flag |
-| OOCL Denmark | 9922548 | Q135237869 | TEU, GT, DWT, beam, call sign, MMSI, port, owner | year, length, builder, class, IMO | – |
-| OOCL Egypt | 9622631 | Q52380463 | TEU, DWT, beam, port, owner | year, call sign, MMSI, builder | operator, flag |
-| OOCL Europe | 9300805 | Q52375039 | TEU, DWT, beam, owner | year, GT, length, call sign, MMSI, builder, port, class, IMO | – |
-| OOCL Felixstowe | 9922512 | new | year, TEU, GT, DWT, length, beam, call sign, MMSI, builder, port, owner | – | – |
-| OOCL Finland | 9922536 | new | year, TEU, GT, DWT, length, beam, call sign, MMSI, builder, port, owner | – | – |
-| OOCL France | 9622617 | Q52380453 | TEU, DWT, beam, port, owner | year, call sign, MMSI, builder | – |
-| OOCL Gdynia | 9908102 | new | year, TEU, GT, DWT, length, beam, call sign, MMSI, builder, port, owner | – | – |
-| OOCL Genoa | 9613587 | Q84263855 | TEU, beam, MMSI, owner | year, GT, DWT, length, call sign, builder, port, class, IMO | operator |
-| OOCL Germany | 9776183 | Q41715153 | TEU, DWT, beam, owner | GT, length, call sign, port, class | – |
-| OOCL Guangzhou | 9404869 | Q52378330 | TEU, DWT, beam, owner | year, GT, length, call sign, MMSI, builder, port, class, IMO | – |
-| OOCL Hamburg | 9252008 | Q83489967 | TEU, DWT, beam, MMSI, port, owner | year, GT, length, call sign, builder, class | operator, flag |
-| OOCL Ho Chi Minh City | 9613599 | Q84263857 | TEU, beam, MMSI, owner | year, GT, DWT, length, call sign, builder, port, class, IMO | operator, flag |
-| OOCL Hong Kong | 9776171 | Q30095850 | TEU, DWT, owner | GT, call sign, port, class | – |
-| OOCL Houston | 9355757 | Q83637503 | TEU, DWT, beam, MMSI, owner | year, GT, call sign, builder, port | operator, flag |
-| OOCL Indonesia | 9776224 | Q101927833 | TEU, DWT, length, beam, MMSI, owner | year, GT, call sign, builder, port, class, IMO | – |
-| OOCL Iris | 9949766 | new | year, TEU, GT, DWT, length, beam, call sign, MMSI, builder, port, owner | – | operator |
-| OOCL Italy | 9367205 | Q121084622 | year, TEU, GT, DWT, length, beam, call sign, MMSI, builder, port, owner | class, IMO | operator, flag |
-| OOCL Jakarta | 9404883 | Q85982494 | beam, MMSI, owner | year, TEU, GT, DWT, length, call sign, builder, port, class, IMO | operator, flag |
-| OOCL Japan | 9776195 | Q83492944 | TEU, DWT, beam, MMSI, owner | year, GT, length, call sign, builder, port, class, IMO | – |
-| OOCL Kapok | 9949792 | Q138381982 | year, TEU, GT, DWT, beam, call sign, MMSI, builder, port, owner | length, class, IMO | operator |
-| OOCL Kobe | 9329526 | Q112245853 | TEU, DWT, MMSI, owner | year, GT, length, beam, call sign, builder, port, class, IMO | – |
-| OOCL Korea | 9627992 | Q117108980 | TEU, beam, call sign, builder, port, owner | year, MMSI, class, IMO | – |
-| OOCL Kuala Lumpur | 9367176 | Q83631367 | TEU, DWT, beam, MMSI, port, owner | year, call sign, builder | operator, flag |
-| OOCL Lavender | 9949807 | new | year, TEU, GT, DWT, length, beam, call sign, MMSI, builder, port, owner | – | operator |
-| OOCL Le Havre | 9404857 | Q83638071 | TEU, DWT, beam, MMSI, owner | year, call sign, builder, port | operator, flag |
-| OOCL Lilac | 9949742 | new | year, TEU, GT, DWT, length, beam, call sign, MMSI, builder, port, owner | – | operator |
-| OOCL London | 9417268 | Q86060133 | beam, MMSI, owner | year, TEU, GT, DWT, length, call sign, builder, port, class, IMO | operator |
-| OOCL Luxembourg | 9417270 | Q85986135 | beam, MMSI, owner | year, TEU, GT, DWT, length, call sign, builder, port, class, IMO | – |
-| OOCL Magnolia | 9949780 | new | year, TEU, GT, DWT, length, beam, call sign, MMSI, builder, port, owner | – | operator |
-| OOCL Malaysia | 9627980 | Q83643359 | TEU, DWT, beam, MMSI, owner | year, call sign, builder, port | – |
-| OOCL Memphis | 9486075 | Q84262522 | TEU, beam, MMSI, owner | year, GT, DWT, length, call sign, builder, port, class, IMO | operator, flag |
-| OOCL Miami | 9477892 | Q84262517 | TEU, beam, MMSI, owner | year, GT, DWT, length, call sign, builder, port, class, IMO | operator, flag |
-| OOCL Montreal | 9253739 | Q52352799 | TEU, DWT, beam, owner | year, call sign, MMSI, builder, port | – |
-| OOCL Nagoya | 9445538 | Q83632158 | TEU, DWT, beam, MMSI, owner | year, call sign, builder, port | operator, flag |
-| OOCL New York | 9198109 | Q84265883 | TEU, beam, MMSI, owner | year, GT, DWT, length, call sign, builder, port, class, IMO | operator, flag |
-| OOCL New Zealand | 9445514 | Q105767814 | TEU, beam, owner | year, GT, DWT, length, call sign, MMSI, builder, port, class, IMO | operator, flag |
-| OOCL Norfolk | 9440045 | Q83632100 | TEU, DWT, beam, MMSI, port, owner | year, call sign, builder | operator, flag |
-| OOCL Oakland | 9367190 | Q83642445 | TEU, DWT, beam, MMSI, owner | year, GT, length, call sign, builder, port | operator, flag |
-| OOCL Panama | 9355769 | Q52377396 | TEU, DWT, beam, owner | year, GT, length, call sign, MMSI, builder, port, class, IMO | operator, flag |
-| OOCL Piraeus | 9908097 | new | year, TEU, GT, DWT, length, beam, call sign, MMSI, builder, port, owner | – | – |
-| OOCL Poland | 9622588 | Q52380442 | TEU, DWT, beam, port, owner | year, call sign, MMSI, builder | operator, flag |
-| OOCL Portugal | 9922615 | Q141256004 | year, TEU, GT, DWT, length, beam, call sign, MMSI, builder, port, owner | class, IMO | – |
-| OOCL Rotterdam | 9251999 | new | year, TEU, GT, DWT, length, beam, call sign, MMSI, builder, port, owner | – | operator |
-| OOCL San Francisco | 9199268 | Q52347747 | TEU, DWT, beam, owner | year, call sign, MMSI, builder, port | operator |
-| OOCL Savannah | 9404871 | Q83642932 | TEU, DWT, beam, MMSI, owner | year, call sign, builder, port | operator, flag |
-| OOCL Scandinavia | 9776212 | Q83642589 | TEU, DWT, beam, MMSI, port, owner | year, GT, length, call sign, builder | – |
-| OOCL Seattle | 9984431 | new | year, TEU, GT, DWT, length, beam, call sign, MMSI, builder, port, owner | – | operator |
-| OOCL Seoul | 9417244 | Q83631984 | TEU, DWT, beam, MMSI, port, owner | year, call sign, builder | – |
-| OOCL Shanghai | 9198111 | Q84265884 | TEU, beam, MMSI, owner | year, GT, DWT, length, call sign, builder, port, class, IMO | operator, flag |
-| OOCL Singapore | 9628001 | Q52380490 | TEU, DWT, beam, owner | year, call sign, MMSI, builder, port | operator, flag |
-| OOCL Southampton | 9310240 | new | year, TEU, GT, DWT, length, beam, call sign, MMSI, builder, port, owner | – | operator, flag |
-| OOCL Spain | 9908126 | Q131675012 | TEU, DWT, beam, MMSI, builder, owner | year, GT, length, call sign, port, class, IMO | – |
-| OOCL St. Lawrence | 9290414 | Q84264395 | TEU, beam, MMSI, owner | year, GT, DWT, length, call sign, builder, port, class, IMO | operator |
-| OOCL Sunflower | 9949728 | new | year, TEU, GT, DWT, length, beam, call sign, MMSI, builder, port, owner | – | operator |
-| OOCL Sweden | 9922603 | Q141968195 | year, TEU, GT, DWT, length, beam, call sign, MMSI, builder, port, owner | class, IMO | – |
-| OOCL Taipei | 9477907 | Q84262520 | TEU, beam, MMSI, owner | year, GT, DWT, length, call sign, builder, port, class, IMO | operator, flag |
-| OOCL Texas | 9329552 | Q105764698 | TEU, beam, builder, owner | year, GT, DWT, length, call sign, MMSI, port, class, IMO | operator, flag |
-| OOCL Tokyo | 9310238 | Q105333662 | TEU, beam, builder, owner | year, GT, DWT, length, call sign, MMSI, port, class, IMO | operator, flag |
-| OOCL Tulip | 9949754 | new | year, TEU, GT, DWT, length, beam, call sign, MMSI, builder, port, owner | – | operator |
-| OOCL Turkiye | 9908138 | new | year, TEU, GT, DWT, length, beam, call sign, MMSI, builder, port, owner | – | – |
-| OOCL United Kingdom | 9776200 | Q83492975 | TEU, DWT, beam, MMSI, owner | year, length, call sign, builder, port, class, IMO | – |
-| OOCL Utah | 9486087 | Q84262525 | TEU, beam, MMSI, owner | year, GT, DWT, length, call sign, builder, port, class, IMO | operator |
-| OOCL Valencia | 9922598 | Q137773578 | TEU, DWT, beam, call sign, MMSI, builder, owner | year, GT, length, port, class, IMO | – |
-| OOCL Veracruz | 9979266 | Q141257163 | TEU, GT, DWT, length, beam, call sign, MMSI, owner | year, builder, port, class, IMO | operator |
-| OOCL Violet | 9949778 | new | year, TEU, GT, DWT, length, beam, call sign, MMSI, builder, port, owner | – | operator |
-| OOCL Washington | 9417256 | Q52378770 | TEU, DWT, beam, owner | year, GT, call sign, MMSI, builder, port | operator |
-| OOCL Yokohama | 9329538 | Q83638069 | TEU, DWT, beam, MMSI, owner | year, GT, call sign, builder, port | operator, flag |
-| OOCL Zeebrugge | 9908140 | Q125447349 | TEU, GT, DWT, beam, call sign, MMSI, builder, port, owner | year, length, class, IMO | – |
-| OOCL Zhoushan | 9332195 | Q105764801 | TEU, beam, builder, owner | year, GT, DWT, length, call sign, MMSI, port, class, IMO | operator, flag |
+| OOCL Abu Dhabi | 9922524 | Q131747494 | draught | builder | – |
+| OOCL America | 9102291 | Q83489190 | port | builder | operator |
+| OOCL Asia | 9300790 | Q83641557 | port | builder | operator |
+| OOCL Atlanta | 9285005 | Q103310402 | draught, builder | port | operator |
+| OOCL Australia | 9332200 | Q83632115 | draught, builder | port | operator |
+| OOCL Bangkok | 9627978 | Q83490517 | – | length, draught, builder, port | operator |
+| OOCL Bauhinia | 9949716 | new | draught, builder, port | – | operator |
+| OOCL Beijing | 9477878 | Q84262513 | – | GT | – |
+| OOCL Belgium | 9169419 | Q83609655 | – | builder, port | operator |
+| OOCL Berlin | 9622605 | Q52380450 | – | builder, port | operator |
+| OOCL Bremerhaven | 9979254 | new | draught, builder, owner | – | operator |
+| OOCL Brisbane | 9445502 | Q105767813 | draught | length, builder, port | operator |
+| OOCL Brussels | 9622590 | Q52380446 | – | builder, port | operator |
+| OOCL Busan | 9329540 | Q83632017 | draught | year, builder, port | operator |
+| OOCL California | 9102289 | Q52342595 | – | builder, port | operator |
+| OOCL Canada | 9477880 | Q84262515 | – | GT, beam | – |
+| OOCL Chancay | 1094151 | new | TEU, owner | – | – |
+| OOCL Charleston | 9461790 | Q83640393 | draught | builder, port | operator |
+| OOCL Chennai | 9984429 | new | draught, builder, port, owner | – | operator |
+| OOCL Chicago | 9199270 | Q52347756 | – | builder, port | operator |
+| OOCL Chile | 1094187 | new | TEU, owner | – | flag |
+| OOCL Chongqing | 9622629 | Q52380458 | – | builder | – |
+| OOCL Daffodil | 9949730 | new | draught, builder, port | – | operator |
+| OOCL Dalian | 9445526 | Q83639177 | draught | builder, port | operator |
+| OOCL Denmark | 9922548 | Q135237869 | draught | builder | – |
+| OOCL Ecuador | 1094163 | new | TEU, owner | – | flag |
+| OOCL Egypt | 9622631 | Q52380463 | port, owner | builder | operator |
+| OOCL Europe | 9300805 | Q52375039 | draught | GT, builder | – |
+| OOCL Felixstowe | 9922512 | new | draught, builder | – | – |
+| OOCL Finland | 9922536 | new | draught, builder | – | – |
+| OOCL France | 9622617 | Q52380453 | owner | builder | – |
+| OOCL Gdynia | 9908102 | new | draught, builder | – | – |
+| OOCL Genoa | 9613587 | Q84263855 | – | GT, beam | – |
+| OOCL Germany | 9776183 | Q41715153 | draught, owner | GT, length | – |
+| OOCL Grace | 9986336 | new | TEU, builder, owner | – | flag |
+| OOCL Guangzhou | 9404869 | Q52378330 | draught | length, builder | – |
+| OOCL Hamburg | 9252008 | Q83489967 | draught, port | builder | operator |
+| OOCL Ho Chi Minh City | 9613599 | Q84263857 | – | GT, beam | – |
+| OOCL Hong Kong | 9776171 | Q30095850 | owner | – | – |
+| OOCL Houston | 9355757 | Q83637503 | draught | builder, port | operator |
+| OOCL Indonesia | 9776224 | Q101927833 | draught, owner | builder | – |
+| OOCL Iris | 9949766 | new | draught, builder, port | – | operator |
+| OOCL Italy | 9367205 | Q121084622 | draught, builder, port | – | operator |
+| OOCL Jakarta | 9404883 | Q85982494 | draught | builder, port | operator |
+| OOCL Japan | 9776195 | Q83492944 | draught, owner | builder | – |
+| OOCL Kapok | 9949792 | Q138381982 | builder | length | – |
+| OOCL Kobe | 9329526 | Q112245853 | – | draught, builder | – |
+| OOCL Korea | 9627992 | Q117108980 | draught, builder | – | – |
+| OOCL Kuala Lumpur | 9367176 | Q83631367 | port | builder | operator |
+| OOCL Lavender | 9949807 | new | draught, builder | – | – |
+| OOCL Le Havre | 9404857 | Q83638071 | draught | builder, port | operator |
+| OOCL Lilac | 9949742 | new | draught, builder, port | – | operator, flag |
+| OOCL London | 9417268 | Q86060133 | – | builder, port | operator |
+| OOCL Luxembourg | 9417270 | Q85986135 | – | builder | – |
+| OOCL Magnolia | 9949780 | new | builder | – | – |
+| OOCL Malaysia | 9627980 | Q83643359 | – | builder | – |
+| OOCL Memphis | 9486075 | Q84262522 | owner | beam | – |
+| OOCL Miami | 9477892 | Q84262517 | owner | beam | – |
+| OOCL Montreal | 9253739 | Q52352799 | – | – | – |
+| OOCL Nagoya | 9445538 | Q83632158 | – | builder, port | operator |
+| OOCL New York | 9198109 | Q84265883 | – | – | – |
+| OOCL New Zealand | 9445514 | Q105767814 | draught | length, builder, port | operator |
+| OOCL Norfolk | 9440045 | Q83632100 | port | builder | operator |
+| OOCL Oakland | 9367190 | Q83642445 | draught | builder, port | operator |
+| OOCL Panama | 9355769 | Q52377396 | draught | length, builder, port | operator |
+| OOCL Peru | 1094175 | new | TEU, owner | – | flag |
+| OOCL Piraeus | 9908097 | new | draught, builder | – | – |
+| OOCL Poland | 9622588 | Q52380442 | port | builder | operator |
+| OOCL Portugal | 9922615 | Q141256004 | draught, builder | – | – |
+| OOCL Rotterdam | 9251999 | new | draught, builder, port | – | operator |
+| OOCL San Francisco | 9199268 | Q52347747 | – | builder, port | operator |
+| OOCL Savannah | 9404871 | Q83642932 | draught | builder, port | operator |
+| OOCL Scandinavia | 9776212 | Q83642589 | draught | builder | – |
+| OOCL Seattle | 9984431 | new | draught, builder, port, owner | – | operator |
+| OOCL Seoul | 9417244 | Q83631984 | – | builder | – |
+| OOCL Shanghai | 9198111 | Q84265884 | – | beam | – |
+| OOCL Singapore | 9628001 | Q52380490 | – | builder, port | operator |
+| OOCL Southampton | 9310240 | new | draught, builder, port | – | operator |
+| OOCL Spain | 9908126 | Q131675012 | builder | draught | – |
+| OOCL St. Lawrence | 9290414 | Q84264395 | owner | beam, builder | operator |
+| OOCL Sunflower | 9949728 | new | draught, builder, port | – | operator |
+| OOCL Sweden | 9922603 | Q141968195 | draught, builder | – | – |
+| OOCL Taipei | 9477907 | Q84262520 | – | GT, beam | – |
+| OOCL Texas | 9329552 | Q105764698 | draught, builder | length, port | operator |
+| OOCL Tokyo | 9310238 | Q105333662 | draught, builder | GT, port | operator |
+| OOCL Tulip | 9949754 | new | draught, builder, port | – | operator |
+| OOCL Turkiye | 9908138 | new | draught, builder | – | – |
+| OOCL United Kingdom | 9776200 | Q83492975 | draught | builder | – |
+| OOCL Utah | 9486087 | Q84262525 | – | GT, beam | – |
+| OOCL Valencia | 9922598 | Q137773578 | draught, builder | – | – |
+| OOCL Veracruz | 9979266 | Q141257163 | draught, owner | builder | operator |
+| OOCL Violet | 9949778 | new | draught, builder | – | – |
+| OOCL Washington | 9417256 | Q52378770 | – | builder, port | operator |
+| OOCL Wisdom | 9986324 | new | year, TEU, draught, builder, port, owner | – | operator, flag |
+| OOCL Yokohama | 9329538 | Q83638069 | draught | builder, port | operator |
+| OOCL Zeebrugge | 9908140 | Q125447349 | draught, builder | – | – |
+| OOCL Zhoushan | 9332195 | Q105764801 | draught, builder | port | operator |
