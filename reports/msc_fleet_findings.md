@@ -11,7 +11,7 @@ In priority order:
 
 ## 1. Missing ships
 
-[Alphaliner](https://alphaliner.axsmarine.com/PublicTop100/) gives MSC 1,037 ships (792 owned, 245 chartered), including WEC Lines and Log-In Logistica. Our pull made after batch 91080 has 899, so roughly 138 are missing. The counts are not exactly like for like: ours includes a few ro-ro and general cargo ships and excludes WEC.
+[Alphaliner](https://alphaliner.axsmarine.com/PublicTop100/) gives MSC 1,037 ships (792 owned, 245 chartered), including WEC Lines and Log-In Logistica. Our latest pull (24 December) has 899, so roughly 138 are missing. The counts are not exactly like for like: ours includes a few ro-ro and general cargo ships and excludes WEC.
 
 What would help: a list naming MSC's chartered ships, or further Equasis fleet lists.
 
