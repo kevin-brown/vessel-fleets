@@ -49,250 +49,224 @@ These are existing Wikidata values that a batch line cannot cleanly fix, or that
 
 The counts and tables below assume batch 2 has run.
 
-## Where to fill the gaps
+## Screenshots needed, by class register
 
-DNV, US Coast Guard PSIX and EU MRV were already queried by script, ClassNK refused scripted searches, and ITU was checked for 23 ships only. The other sources are untried. Each ship table below adds its class society's register.
+176 ships need more information. Start at the top of a table: ships with the most missing fields come first. Any number per message is fine, as long as each screenshot shows the IMO number.
 
-| Missing or unsourced | Ships missing / unsourced | Where to look |
-|---|---|---|
-| flag | 2 / 24 | [Equasis](https://www.equasis.org) history; Paris or Tokyo MoU inspections |
-| call sign | 35 / 13 | [ITU ship stations](https://www.itu.int/mmsapp/ShipStation/list), by name; Equasis |
-| port | 7 / 15 | Class register; EU MRV; ONE certificate |
-| MMSI | 137 / 31 | ITU ship stations, by name or call sign (not IMO), in a browser; Equasis |
-| GT | 0 / 25 | Equasis; class register |
-| NT | 3 / 0 | Class register |
-| TEU | 3 / 7 | ONE fleet list; owner fleet list |
-| length | 13 / 43 | Class register; US Coast Guard PSIX |
-| width/beam | 100 / 50 | Class register; shipbuilder release |
-| deadweight | 49 / 33 | Equasis; class register; PSIX |
-| built | 0 / 0 | Class register; Equasis |
-| builder | 64 / 95 | Class register; shipbuilder or owner delivery release |
-| yard no. | 109 / 52 | Class register; shipbuilder release |
+Capture the general particulars, dimensions, tonnage and builder details. I have not checked which of these fields each register shows. **Missing** has no value on Wikidata; **Confirm** has a value with no source.
 
-## Ships with gaps (183 of 184)
-
-"No reference" is a value on Wikidata that no source was found to confirm. Service entry dates (P729) are not listed; most are unsourced, and class registers or delivery releases may give them.
-Operator rests on ONE's own list for every ship added, and TEU and most net tonnages do too.
+MMSI is left out of these tables. For that, send [ITU ship station](https://www.itu.int/mmsapp/ShipStation/list) results (search by ship name, not IMO) or Equasis pages.
 
 ### ClassNK (111)
 
-[ClassNK Register of Ships](https://www.classnk.or.jp/register/regships/regships.aspx), search by IMO in a browser.
+[ClassNK Register of Ships](https://www.classnk.or.jp/register/regships/regships.aspx), search by IMO.
 
-| Ship | IMO | Missing | No reference | Needs second source |
-|---|---|---|---|---|
-| Alexandria Bridge | 9409039 | MMSI, yard no. | TEU, length, width/beam, deadweight, builder |  |
-| Arica Bridge | 9451484 | call sign, MMSI, builder, yard no. | length, width/beam, deadweight |  |
-| Athens Bridge | 9409053 | builder, yard no. | flag, MMSI, length, width/beam, deadweight |  |
-| Bai Chay Bridge | 9463346 | MMSI, width/beam, yard no. | flag, call sign, builder |  |
-| Bangkok Bridge | 9463279 | builder, yard no. | flag, MMSI, width/beam, deadweight |  |
-| Bay Bridge | 9463267 | builder, yard no. | MMSI, width/beam |  |
-| Bear Mountain Bridge | 9463293 | yard no. | flag, MMSI, length, width/beam, builder |  |
-| Brooklyn Bridge | 9458999 | call sign, MMSI, yard no. | GT, width/beam, builder |  |
-| Callao Bridge | 9451496 | call sign, MMSI, builder, yard no. | length, width/beam, deadweight |  |
-| Los Andes Bridge | 9451472 | port, builder, yard no. | flag, call sign, MMSI, length, width/beam, deadweight |  |
-| MOL Charisma | 9321249 | width/beam, yard no. | MMSI, builder |  |
-| MOL Courage | 9321263 | MMSI, width/beam, yard no. | builder |  |
-| MOL Endowment | 9333852 | call sign, MMSI, width/beam, deadweight, yard no. | length, builder |  |
-| MOL Experience | 9333838 | call sign, MMSI, width/beam, yard no. | builder |  |
-| MOL Explorer | 9333826 | call sign, MMSI, width/beam, yard no. | length, builder |  |
-| MOL Proficiency | 9403619 | MMSI, width/beam, deadweight | builder, yard no. |  |
-| Mol Celebration | 9321251 | builder, yard no. | MMSI, width/beam |  |
-| Mol Creation | 9321237 | builder, yard no. | MMSI, width/beam, deadweight |  |
-| Mol Earnest | 9333840 | builder, yard no. | flag, MMSI, width/beam, deadweight | flag: ONE says Liberia |
-| NYK Constellation | 9337626 | call sign, MMSI, width/beam, yard no. | builder |  |
-| NYK Daedalus | 9337614 | MMSI, width/beam, deadweight, yard no. | builder |  |
-| NYK Demeter | 9337664 | MMSI, width/beam | length, deadweight, builder, yard no. |  |
-| NYK Diana | 9337688 | width/beam, yard no. | MMSI, length, builder |  |
-| NYK Fuji | 9482938 | width/beam, deadweight, yard no. | flag, call sign, MMSI, length, builder |  |
-| NYK Fushimi | 9487964 | MMSI, width/beam | flag, length, deadweight, builder, yard no. |  |
-| NYK Futago | 9487524 | MMSI, width/beam | flag, length, deadweight, builder, yard no. |  |
-| NYK Isabel | 9387437 | MMSI, width/beam, deadweight, builder, yard no. |  | flag (ONE only) |
-| NYK Meteor | 9337638 | width/beam, yard no. | MMSI, builder |  |
-| NYK Nebula | 9337640 | MMSI, width/beam, yard no. | builder |  |
-| NYK Oceanus | 9312975 | width/beam | builder, yard no. |  |
-| NYK Orion | 9312999 | width/beam | builder, yard no. |  |
-| NYK Paula | 9419632 | MMSI, builder, yard no. | call sign, port, TEU, width/beam, deadweight |  |
-| NYK Remus | 9416965 | MMSI, width/beam, deadweight, yard no. | builder |  |
-| NYK Rigel | 9416977 | MMSI, width/beam, yard no. | builder | flag (ONE only) |
-| NYK Romulus | 9416989 | MMSI, width/beam, yard no. | builder |  |
-| NYK Rumina | 9416991 | MMSI, yard no. | TEU, length, width/beam, builder |  |
-| NYK Silvia | 9419656 | call sign, MMSI, width/beam | length, deadweight, builder, yard no. |  |
-| NYK Vega | 9312781 | width/beam, yard no. | builder |  |
-| NYK Venus | 9312793 | width/beam |  |  |
-| NYK Vesta | 9312808 | width/beam | MMSI, builder |  |
-| NYK Virgo | 9312810 | width/beam |  |  |
-| Nyk Furano | 9487952 | port, builder, yard no. | flag, call sign, MMSI, length, width/beam, deadweight |  |
-| Nyk Joanna | 9387449 | builder, yard no. | port, MMSI, width/beam |  |
-| Nyk Laura | 9406752 | MMSI, builder, yard no. | GT, width/beam |  |
-| ONE Altair | 9468308 | MMSI, width/beam, yard no. | builder |  |
-| ONE Aquila | 9806043 | call sign, MMSI, width/beam | port, builder, yard no. |  |
-| ONE Blue Jay | 9741372 | MMSI, width/beam | port, GT, length, builder, yard no. |  |
-| ONE Brazil | 9495038 | call sign, MMSI, builder, yard no. | width/beam, deadweight |  |
-| ONE Clara | 9355408 | builder, yard no. | MMSI, width/beam |  |
-| ONE Columba | 9806055 | call sign, MMSI, width/beam | builder, yard no. |  |
-| ONE Competence | 9339662 | MMSI, width/beam, yard no. | port, builder |  |
-| ONE Continuity | 9388352 | MMSI, width/beam | builder, yard no. |  |
-| ONE Contribution | 9629914 | MMSI, width/beam, yard no. | builder | flag (ONE only) |
-| ONE Cygnus | 9806081 | MMSI, width/beam | port, GT, builder, yard no. |  |
-| ONE Daniella | 9355410 | builder, yard no. | flag, call sign, MMSI, GT, width/beam |  |
-| ONE Diamond | 9360609 | builder, yard no. | MMSI, width/beam, deadweight |  |
-| ONE Durban | 9567673 | MMSI, deadweight, builder, yard no. | GT, width/beam |  |
-| ONE Eagle | 9741396 | call sign, MMSI, width/beam | GT, length, builder, yard no. |  |
-| ONE Falcon | 9741425 |  | port, MMSI, width/beam, builder, yard no. |  |
-| ONE George Washington | 9302073 | call sign, MMSI, width/beam, yard no. | builder | flag (ONE only) |
-| ONE Grus | 9806067 | MMSI, width/beam | port, GT, length, builder, yard no. |  |
-| ONE Hamburg | 9395159 | MMSI, width/beam, deadweight | builder, yard no. |  |
-| ONE Hannover | 9302138 | call sign, MMSI, width/beam | builder |  |
-| ONE Harbour | 9302152 | width/beam, deadweight | builder, yard no. |  |
-| ONE Hawk | 9741413 | MMSI, width/beam | flag, GT, length, deadweight, builder, yard no. | flag: ONE says Liberia |
-| ONE Helsinki | 9588081 | MMSI, width/beam, deadweight, builder, yard no. |  | flag (ONE only) |
-| ONE Hong Kong | 9395161 | MMSI, yard no. | TEU, width/beam |  |
-| ONE Honolulu | 9588079 | MMSI, deadweight, yard no. | length, width/beam, builder |  |
-| ONE Humen | 9302164 | call sign, MMSI, width/beam | builder, yard no. |  |
-| ONE Mackinac | 9689603 | MMSI, width/beam, deadweight, builder, yard no. |  | flag (ONE only) |
-| ONE Madrid | 9805453 | MMSI, width/beam, builder, yard no. |  | flag (ONE only) |
-| ONE Maestro | 9415727 | call sign, MMSI, builder, yard no. | GT, width/beam |  |
-| ONE Magnificence | 9424900 | MMSI, width/beam, deadweight, builder, yard no. |  |  |
-| ONE Manchester | 9706748 | MMSI, width/beam, builder, yard no. |  |  |
-| ONE Maneuver | 9475648 | call sign, MMSI, builder, yard no. | GT, length, width/beam, deadweight |  |
-| ONE Manhattan | 9689615 | MMSI, width/beam, yard no. | GT, builder |  |
-| ONE Marvel | 9475612 | call sign, MMSI, width/beam, yard no. | builder |  |
-| ONE Matrix | 9424924 | MMSI, width/beam, deadweight, builder, yard no. |  | flag (ONE only) |
-| ONE Maxim | 9424936 | MMSI, builder, yard no. | GT, TEU, width/beam |  |
-| ONE Meishan | 9805465 | builder, yard no. | MMSI, GT, width/beam, deadweight |  |
-| ONE Milano | 9757187 | call sign, MMSI, builder, yard no. | width/beam, deadweight |  |
-| ONE Modern | 9475636 | MMSI, width/beam, yard no. | builder | flag (ONE only) |
-| ONE Monaco | 9757204 |  | MMSI, width/beam, deadweight, builder, yard no. |  |
-| ONE Munchen | 9706750 | call sign, MMSI, width/beam, deadweight, builder, yard no. | GT, length |  |
-| ONE Olympus | 9312987 | width/beam | builder, yard no. |  |
-| ONE Orpheus | 9313008 | MMSI, width/beam | builder, yard no. |  |
-| ONE Owl | 9741449 | call sign, MMSI, width/beam, builder, yard no. |  | flag (ONE only) |
-| ONE Pearl River | 9444986 | call sign, MMSI | length, width/beam, deadweight, builder, yard no. |  |
-| ONE Premium | 9444261 | MMSI | GT, TEU, length, width/beam, deadweight, builder, yard no. |  |
-| ONE Presence | 9444273 | width/beam, deadweight | flag, call sign, MMSI, GT, length, builder, yard no. |  |
-| ONE San Diego | 9560376 | MMSI, width/beam | builder, yard no. | flag (ONE only) |
-| ONE Theseus | 9356701 | call sign, MMSI, width/beam, yard no. | builder |  |
-| ONE Triton | 9356713 | MMSI, width/beam | length, builder, yard no. |  |
-| ONE Wren | 9784776 | MMSI, width/beam, deadweight | GT, length, builder, yard no. |  |
-| One Apus | 9806079 |  | port, MMSI, width/beam, deadweight, builder, yard no. |  |
-| One Arcadia | 9468310 | call sign, MMSI, builder, yard no. | port, width/beam |  |
-| One Commitment | 9629902 | builder, yard no. | MMSI |  |
-| One Cosmos | 9388340 | MMSI | call sign, port, TEU, length, width/beam, deadweight, builder, yard no. | flag: ONE says Singapore |
-| One Hammersmith | 9395147 | MMSI, width/beam, yard no. | builder |  |
-| One Hangzhou Bay | 9566394 | MMSI, yard no. |  |  |
-| One Hanoi | 9588093 | MMSI, builder, yard no. |  |  |
-| One Henry Hudson | 9302176 | MMSI, width/beam, yard no. | builder | flag (ONE only) |
-| One Houston | 9566382 | MMSI, yard no. | builder |  |
-| One Humber | 9302140 | call sign, MMSI, width/beam | builder, yard no. |  |
-| One Majesty | 9424912 | MMSI, width/beam, yard no. | builder |  |
-| One Minato | 9805477 | MMSI, width/beam, deadweight, builder, yard no. |  | flag (ONE only) |
-| One Stork | 9784788 | MMSI, width/beam | builder, yard no. |  |
-| Penang Bridge | 9470753 |  | MMSI, length, width/beam, deadweight, builder, yard no. |  |
-| San Francisco Bridge | 9560364 | port | MMSI, builder, yard no. |  |
-| Seattle Bridge | 9560352 | call sign, MMSI | builder, yard no. |  |
-| Swan River Bridge | 9550395 | MMSI, width/beam, deadweight, yard no. | flag, call sign, builder |  |
+| Ship | IMO | Missing | Confirm |
+|---|---|---|---|
+| ONE Munchen | 9706750 | call sign, width/beam, deadweight, builder, yard no. | GT, length |
+| MOL Endowment | 9333852 | call sign, width/beam, deadweight, yard no. | length, builder |
+| NYK Isabel | 9387437 | width/beam, deadweight, builder, yard no. | flag |
+| ONE Helsinki | 9588081 | width/beam, deadweight, builder, yard no. | flag |
+| ONE Mackinac | 9689603 | width/beam, deadweight, builder, yard no. | flag |
+| ONE Matrix | 9424924 | width/beam, deadweight, builder, yard no. | flag |
+| ONE Owl | 9741449 | call sign, width/beam, builder, yard no. | flag |
+| One Minato | 9805477 | width/beam, deadweight, builder, yard no. | flag |
+| ONE Magnificence | 9424900 | width/beam, deadweight, builder, yard no. |  |
+| Los Andes Bridge | 9451472 | port, builder, yard no. | flag, call sign, length, width/beam, deadweight |
+| Nyk Furano | 9487952 | port, builder, yard no. | flag, call sign, length, width/beam, deadweight |
+| NYK Fuji | 9482938 | width/beam, deadweight, yard no. | flag, call sign, length, builder |
+| ONE Maneuver | 9475648 | call sign, builder, yard no. | GT, length, width/beam, deadweight |
+| Arica Bridge | 9451484 | call sign, builder, yard no. | length, width/beam, deadweight |
+| Callao Bridge | 9451496 | call sign, builder, yard no. | length, width/beam, deadweight |
+| Swan River Bridge | 9550395 | width/beam, deadweight, yard no. | flag, call sign, builder |
+| MOL Explorer | 9333826 | call sign, width/beam, yard no. | length, builder |
+| ONE Brazil | 9495038 | call sign, builder, yard no. | width/beam, deadweight |
+| ONE Durban | 9567673 | deadweight, builder, yard no. | GT, width/beam |
+| ONE George Washington | 9302073 | call sign, width/beam, yard no. | flag, builder |
+| ONE Maestro | 9415727 | call sign, builder, yard no. | GT, width/beam |
+| ONE Milano | 9757187 | call sign, builder, yard no. | width/beam, deadweight |
+| One Arcadia | 9468310 | call sign, builder, yard no. | port, width/beam |
+| MOL Experience | 9333838 | call sign, width/beam, yard no. | builder |
+| NYK Constellation | 9337626 | call sign, width/beam, yard no. | builder |
+| NYK Daedalus | 9337614 | width/beam, deadweight, yard no. | builder |
+| NYK Remus | 9416965 | width/beam, deadweight, yard no. | builder |
+| ONE Madrid | 9805453 | width/beam, builder, yard no. | flag |
+| ONE Marvel | 9475612 | call sign, width/beam, yard no. | builder |
+| ONE Theseus | 9356701 | call sign, width/beam, yard no. | builder |
+| ONE Manchester | 9706748 | width/beam, builder, yard no. |  |
+| ONE Presence | 9444273 | width/beam, deadweight | flag, call sign, GT, length, builder, yard no. |
+| NYK Paula | 9419632 | builder, yard no. | call sign, port, width/beam, deadweight, TEU |
+| Athens Bridge | 9409053 | builder, yard no. | flag, length, width/beam, deadweight |
+| NYK Silvia | 9419656 | call sign, width/beam | length, deadweight, builder, yard no. |
+| ONE Daniella | 9355410 | builder, yard no. | flag, call sign, GT, width/beam |
+| ONE Eagle | 9741396 | call sign, width/beam | GT, length, builder, yard no. |
+| ONE Wren | 9784776 | width/beam, deadweight | GT, length, builder, yard no. |
+| Bai Chay Bridge | 9463346 | width/beam, yard no. | flag, call sign, builder |
+| Bangkok Bridge | 9463279 | builder, yard no. | flag, width/beam, deadweight |
+| Brooklyn Bridge | 9458999 | call sign, yard no. | GT, width/beam, builder |
+| Mol Earnest | 9333840 | builder, yard no. | flag, width/beam, deadweight |
+| ONE Aquila | 9806043 | call sign, width/beam | port, builder, yard no. |
+| ONE Honolulu | 9588079 | deadweight, yard no. | length, width/beam, builder |
+| ONE Maxim | 9424936 | builder, yard no. | GT, width/beam, TEU |
+| ONE Meishan | 9805465 | builder, yard no. | GT, width/beam, deadweight |
+| MOL Proficiency | 9403619 | width/beam, deadweight | builder, yard no. |
+| Mol Creation | 9321237 | builder, yard no. | width/beam, deadweight |
+| NYK Diana | 9337688 | width/beam, yard no. | length, builder |
+| NYK Rigel | 9416977 | width/beam, yard no. | flag, builder |
+| Nyk Joanna | 9387449 | builder, yard no. | port, width/beam |
+| Nyk Laura | 9406752 | builder, yard no. | GT, width/beam |
+| ONE Columba | 9806055 | call sign, width/beam | builder, yard no. |
+| ONE Competence | 9339662 | width/beam, yard no. | port, builder |
+| ONE Contribution | 9629914 | width/beam, yard no. | flag, builder |
+| ONE Diamond | 9360609 | builder, yard no. | width/beam, deadweight |
+| ONE Hamburg | 9395159 | width/beam, deadweight | builder, yard no. |
+| ONE Harbour | 9302152 | width/beam, deadweight | builder, yard no. |
+| ONE Humen | 9302164 | call sign, width/beam | builder, yard no. |
+| ONE Manhattan | 9689615 | width/beam, yard no. | GT, builder |
+| ONE Modern | 9475636 | width/beam, yard no. | flag, builder |
+| One Henry Hudson | 9302176 | width/beam, yard no. | flag, builder |
+| One Humber | 9302140 | call sign, width/beam | builder, yard no. |
+| Bay Bridge | 9463267 | builder, yard no. | width/beam |
+| MOL Charisma | 9321249 | width/beam, yard no. | builder |
+| MOL Courage | 9321263 | width/beam, yard no. | builder |
+| Mol Celebration | 9321251 | builder, yard no. | width/beam |
+| NYK Meteor | 9337638 | width/beam, yard no. | builder |
+| NYK Nebula | 9337640 | width/beam, yard no. | builder |
+| NYK Romulus | 9416989 | width/beam, yard no. | builder |
+| NYK Vega | 9312781 | width/beam, yard no. | builder |
+| ONE Altair | 9468308 | width/beam, yard no. | builder |
+| ONE Clara | 9355408 | builder, yard no. | width/beam |
+| ONE Hannover | 9302138 | call sign, width/beam | builder |
+| One Hammersmith | 9395147 | width/beam, yard no. | builder |
+| One Majesty | 9424912 | width/beam, yard no. | builder |
+| One Commitment | 9629902 | builder, yard no. |  |
+| One Hanoi | 9588093 | builder, yard no. |  |
+| ONE Hawk | 9741413 | width/beam | flag, GT, length, deadweight, builder, yard no. |
+| Alexandria Bridge | 9409039 | yard no. | length, width/beam, deadweight, builder, TEU |
+| NYK Fushimi | 9487964 | width/beam | flag, length, deadweight, builder, yard no. |
+| NYK Futago | 9487524 | width/beam | flag, length, deadweight, builder, yard no. |
+| ONE Blue Jay | 9741372 | width/beam | port, GT, length, builder, yard no. |
+| ONE Grus | 9806067 | width/beam | port, GT, length, builder, yard no. |
+| ONE Pearl River | 9444986 | call sign | length, width/beam, deadweight, builder, yard no. |
+| Bear Mountain Bridge | 9463293 | yard no. | flag, length, width/beam, builder |
+| NYK Demeter | 9337664 | width/beam | length, deadweight, builder, yard no. |
+| NYK Rumina | 9416991 | yard no. | length, width/beam, builder, TEU |
+| ONE Cygnus | 9806081 | width/beam | port, GT, builder, yard no. |
+| ONE San Diego | 9560376 | width/beam | flag, builder, yard no. |
+| ONE Triton | 9356713 | width/beam | length, builder, yard no. |
+| NYK Oceanus | 9312975 | width/beam | builder, yard no. |
+| NYK Orion | 9312999 | width/beam | builder, yard no. |
+| ONE Continuity | 9388352 | width/beam | builder, yard no. |
+| ONE Hong Kong | 9395161 | yard no. | width/beam, TEU |
+| ONE Olympus | 9312987 | width/beam | builder, yard no. |
+| ONE Orpheus | 9313008 | width/beam | builder, yard no. |
+| One Stork | 9784788 | width/beam | builder, yard no. |
+| San Francisco Bridge | 9560364 | port | builder, yard no. |
+| Seattle Bridge | 9560352 | call sign | builder, yard no. |
+| NYK Vesta | 9312808 | width/beam | builder |
+| One Houston | 9566382 | yard no. | builder |
+| NYK Venus | 9312793 | width/beam |  |
+| NYK Virgo | 9312810 | width/beam |  |
+| One Hangzhou Bay | 9566394 | yard no. |  |
+| One Cosmos | 9388340 |  | flag, call sign, port, length, width/beam, deadweight, builder, yard no., TEU |
+| ONE Premium | 9444261 |  | GT, length, width/beam, deadweight, builder, yard no., TEU |
+| One Apus | 9806079 |  | port, width/beam, deadweight, builder, yard no. |
+| Penang Bridge | 9470753 |  | length, width/beam, deadweight, builder, yard no. |
+| ONE Falcon | 9741425 |  | port, width/beam, builder, yard no. |
+| ONE Monaco | 9757204 |  | width/beam, deadweight, builder, yard no. |
 
 ### Lloyd's Register (29)
 
-[Lloyd's Register](https://www.lr.org) ship search, in a browser.
+[Lloyd's Register](https://www.lr.org) ship search, search by IMO.
 
-| Ship | IMO | Missing | No reference | Needs second source |
-|---|---|---|---|---|
-| ONE Amazon | 9937323 | port, MMSI, width/beam, deadweight, builder, yard no. |  | flag (ONE only) |
-| ONE Crane | 9741401 | MMSI, width/beam | length, deadweight, builder, yard no. |  |
-| ONE Ibis | 9741384 | MMSI, width/beam | length, builder, yard no. |  |
-| ONE Magdalena | 9937347 | MMSI, width/beam, builder, yard no. |  | flag (ONE only) |
-| ONE Millau | 9706736 | MMSI, width/beam, deadweight, builder, yard no. |  |  |
-| ONE Mission | 9475650 | MMSI, width/beam, builder, yard no. |  | flag (ONE only) |
-| ONE Orinoco | 9937311 | flag, call sign, port, MMSI, length, width/beam, deadweight, builder, yard no. |  |  |
-| ONE Parana | 9937335 | flag, call sign, port, MMSI, width/beam, deadweight, builder, yard no. |  |  |
-| ONE Sapphire | 9976707 | MMSI | flag, length, width/beam, deadweight, builder, yard no. |  |
-| ONE Satisfaction | 1023035 | length, width/beam, deadweight, builder, yard no. |  |  |
-| ONE Serenity | 1023102 | length, width/beam, deadweight, builder, yard no. |  |  |
-| ONE Shine | 1023047 | length, width/beam, deadweight, builder, yard no. |  |  |
-| ONE Simplicity | 1023114 | MMSI, length, width/beam, deadweight, builder, yard no. |  | flag (ONE only) |
-| ONE Sincerity | 9976185 | MMSI | flag, length, width/beam, deadweight, builder, yard no. |  |
-| ONE Singapore | 9976173 |  | MMSI, width/beam, builder, yard no. |  |
-| ONE Solidarity | 1023059 | width/beam, builder, yard no. |  |  |
-| ONE Strength | 9976719 | MMSI, width/beam, deadweight, builder, yard no. |  | flag (ONE only) |
-| ONE Success | 1023061 | length, width/beam, deadweight, builder, yard no. |  |  |
-| ONE Summit | 1023126 | width/beam, deadweight, builder, yard no. |  |  |
-| ONE Superior | 1023073 | length, width/beam, deadweight, builder, yard no. |  |  |
-| ONE Symphony | 1023138 | length, width/beam, deadweight, builder, yard no. |  |  |
-| ONE Synergy | 9976197 | MMSI, length, width/beam, deadweight, builder, yard no. |  | flag (ONE only) |
-| ONE Treasure | 9773222 | MMSI, width/beam, deadweight, yard no. | flag, length, builder | flag: ONE says Liberia |
-| ONE Triumph | 9769271 | call sign, MMSI, width/beam, deadweight, yard no. | GT, builder |  |
-| ONE Trust | 9769283 | call sign, MMSI, width/beam, deadweight, yard no. | builder |  |
-| ONE Truth | 9773210 | MMSI, deadweight | width/beam, builder, yard no. |  |
-| Zenith Lumos | 9864215 | builder, yard no. | MMSI, width/beam, deadweight |  |
-| Zephyr Lumos | 9864227 | MMSI, deadweight, builder, yard no. | width/beam |  |
-| Zeus Lumos | 9864239 | MMSI, deadweight, yard no. | length, width/beam, builder |  |
+| Ship | IMO | Missing | Confirm |
+|---|---|---|---|
+| ONE Orinoco | 9937311 | flag, call sign, port, length, width/beam, deadweight, builder, yard no. |  |
+| ONE Parana | 9937335 | flag, call sign, port, width/beam, deadweight, builder, yard no. |  |
+| ONE Amazon | 9937323 | port, width/beam, deadweight, builder, yard no. | flag |
+| ONE Simplicity | 1023114 | length, width/beam, deadweight, builder, yard no. | flag |
+| ONE Synergy | 9976197 | length, width/beam, deadweight, builder, yard no. | flag |
+| ONE Satisfaction | 1023035 | length, width/beam, deadweight, builder, yard no. |  |
+| ONE Serenity | 1023102 | length, width/beam, deadweight, builder, yard no. |  |
+| ONE Shine | 1023047 | length, width/beam, deadweight, builder, yard no. |  |
+| ONE Success | 1023061 | length, width/beam, deadweight, builder, yard no. |  |
+| ONE Superior | 1023073 | length, width/beam, deadweight, builder, yard no. |  |
+| ONE Symphony | 1023138 | length, width/beam, deadweight, builder, yard no. |  |
+| ONE Triumph | 9769271 | call sign, width/beam, deadweight, yard no. | GT, builder |
+| ONE Strength | 9976719 | width/beam, deadweight, builder, yard no. | flag |
+| ONE Trust | 9769283 | call sign, width/beam, deadweight, yard no. | builder |
+| ONE Millau | 9706736 | width/beam, deadweight, builder, yard no. |  |
+| ONE Summit | 1023126 | width/beam, deadweight, builder, yard no. |  |
+| ONE Treasure | 9773222 | width/beam, deadweight, yard no. | flag, length, builder |
+| ONE Magdalena | 9937347 | width/beam, builder, yard no. | flag |
+| ONE Mission | 9475650 | width/beam, builder, yard no. | flag |
+| Zephyr Lumos | 9864227 | deadweight, builder, yard no. | width/beam |
+| ONE Solidarity | 1023059 | width/beam, builder, yard no. |  |
+| Zeus Lumos | 9864239 | deadweight, yard no. | length, width/beam, builder |
+| Zenith Lumos | 9864215 | builder, yard no. | width/beam, deadweight |
+| ONE Crane | 9741401 | width/beam | length, deadweight, builder, yard no. |
+| ONE Ibis | 9741384 | width/beam | length, builder, yard no. |
+| ONE Truth | 9773210 | deadweight | width/beam, builder, yard no. |
+| ONE Sapphire | 9976707 |  | flag, length, width/beam, deadweight, builder, yard no. |
+| ONE Sincerity | 9976185 |  | flag, length, width/beam, deadweight, builder, yard no. |
+| ONE Singapore | 9976173 |  | width/beam, builder, yard no. |
 
-### DNV (31)
+### DNV-classed: use Equasis (24)
 
-[DNV Vessel Register](https://vesselregister.dnv.com). Already queried; try the shipbuilder or Equasis for the rest.
+The DNV register was already read by script, so send the [Equasis](https://www.equasis.org) ship page (free login), searched by IMO.
 
-| Ship | IMO | Missing | No reference | Needs second source |
-|---|---|---|---|---|
-| ONE Fantastic | 9936381 | MMSI |  | flag (ONE only) |
-| ONE Focus | 9944792 | MMSI | builder, yard no. |  |
-| ONE Forever | 9944807 | MMSI | builder, yard no. |  |
-| ONE Fortune | 9944819 | MMSI | builder, yard no. |  |
-| ONE Forward | 9936422 | MMSI | yard no. |  |
-| ONE Freedom | 9934357 | MMSI | builder, yard no. |  |
-| ONE Friendship | 9934369 | MMSI, builder, yard no. |  | flag (ONE only) |
-| ONE Frontier | 9934383 | MMSI, builder, yard no. |  | flag (ONE only) |
-| ONE Fruition | 9934371 | MMSI, builder, yard no. |  | flag (ONE only) |
-| ONE Future | 9936393 | MMSI | length |  |
-| ONE Infinity | 9933004 | MMSI |  |  |
-| ONE Innovation | 9939137 | MMSI | width/beam |  |
-| ONE Integrity | 9933119 | MMSI |  |  |
-| ONE Intelligence | 9933121 | deadweight | call sign, MMSI, length, width/beam, builder, yard no. |  |
-| ONE Readiness | 9952684 | MMSI |  | flag (ONE only) |
-| ONE Reassurance | 9952696 | MMSI |  | flag (ONE only) |
-| ONE Recognition | 9952701 | MMSI |  |  |
-| ONE Recommendation | 9952713 | MMSI | length |  |
-| ONE Reinforcement | 9952725 | MMSI |  | flag (ONE only) |
-| ONE Reliability | 9952737 | MMSI | length |  |
-| ONE Reputation | 9952749 | MMSI |  |  |
-| ONE Resilience | 9952751 | MMSI |  | flag (ONE only) |
-| ONE Resolution | 9952763 | MMSI |  | flag (ONE only) |
-| ONE Responsibility | 9952775 | MMSI |  |  |
-| ONE Tradition | 9769300 | call sign, MMSI, width/beam, deadweight, yard no. | builder |  |
-| ONE Tribute | 9769295 | call sign, MMSI, width/beam, deadweight, yard no. | builder |  |
-| RDO Ace | 9779771 | call sign, MMSI | builder, yard no. |  |
-| Seaspan Beacon | 9713337 | MMSI |  |  |
-| Seaspan Belief | 9713351 | MMSI | GT |  |
-| Seaspan Benefactor | 9739666 | MMSI |  |  |
-| Seaspan Beyond | 9739678 | MMSI | GT, deadweight, yard no. |  |
+| Ship | IMO | Missing | Confirm |
+|---|---|---|---|
+| ONE Tradition | 9769300 | call sign, width/beam, deadweight, yard no. | builder |
+| ONE Tribute | 9769295 | call sign, width/beam, deadweight, yard no. | builder |
+| ONE Friendship | 9934369 | builder, yard no. | flag |
+| ONE Frontier | 9934383 | builder, yard no. | flag |
+| ONE Fruition | 9934371 | builder, yard no. | flag |
+| ONE Intelligence | 9933121 | deadweight | call sign, length, width/beam, builder, yard no. |
+| RDO Ace | 9779771 | call sign | builder, yard no. |
+| Seaspan Beyond | 9739678 |  | GT, deadweight, yard no. |
+| ONE Focus | 9944792 |  | builder, yard no. |
+| ONE Forever | 9944807 |  | builder, yard no. |
+| ONE Fortune | 9944819 |  | builder, yard no. |
+| ONE Freedom | 9934357 |  | builder, yard no. |
+| ONE Fantastic | 9936381 |  | flag |
+| ONE Forward | 9936422 |  | yard no. |
+| ONE Future | 9936393 |  | length |
+| ONE Innovation | 9939137 |  | width/beam |
+| ONE Readiness | 9952684 |  | flag |
+| ONE Reassurance | 9952696 |  | flag |
+| ONE Recommendation | 9952713 |  | length |
+| ONE Reinforcement | 9952725 |  | flag |
+| ONE Reliability | 9952737 |  | length |
+| ONE Resilience | 9952751 |  | flag |
+| ONE Resolution | 9952763 |  | flag |
+| Seaspan Belief | 9713351 |  | GT |
 
 ### ABS (7)
 
-[ABS Record](https://ww2.eagle.org), in a browser.
+[ABS Record](https://ww2.eagle.org), search by IMO.
 
-| Ship | IMO | Missing | No reference | Needs second source |
-|---|---|---|---|---|
-| ONE Ingenuity | 9933016 | MMSI, deadweight, yard no. | length, width/beam, builder |  |
-| ONE Inspiration | 9939149 | call sign, MMSI, deadweight, yard no. | length, width/beam, builder |  |
-| ONE Sparkle | 9975612 | MMSI, length, width/beam, deadweight, builder, yard no. | flag |  |
-| ONE Sphere | 9975624 | MMSI, length, width/beam, deadweight, builder, yard no. | flag |  |
-| ONE Spirit | 9975636 | MMSI, length, width/beam, deadweight, builder, yard no. | flag |  |
-| ONE Splendour | 9975648 | MMSI, length, width/beam, deadweight, builder, yard no. | flag |  |
-| ONE Sprinter | 9975650 | MMSI, width/beam, builder, yard no. |  |  |
+| Ship | IMO | Missing | Confirm |
+|---|---|---|---|
+| ONE Sparkle | 9975612 | length, width/beam, deadweight, builder, yard no. | flag |
+| ONE Sphere | 9975624 | length, width/beam, deadweight, builder, yard no. | flag |
+| ONE Spirit | 9975636 | length, width/beam, deadweight, builder, yard no. | flag |
+| ONE Splendour | 9975648 | length, width/beam, deadweight, builder, yard no. | flag |
+| ONE Inspiration | 9939149 | call sign, deadweight, yard no. | length, width/beam, builder |
+| ONE Sprinter | 9975650 | width/beam, builder, yard no. |  |
+| ONE Ingenuity | 9933016 | deadweight, yard no. | length, width/beam, builder |
 
-### Class not given (5)
+### Class not given: use Equasis (5)
 
-Equasis names the class society.
+[Equasis](https://www.equasis.org) ship page, which also names the class society.
 
-| Ship | IMO | Missing | No reference | Needs second source |
-|---|---|---|---|---|
-| ONE Motivator | 9475624 | call sign, port, MMSI, width/beam, yard no. | builder | flag (ONE only) |
-| ONE Swan | 9741437 | MMSI, width/beam | port, GT, length, deadweight, builder, yard no. |  |
-| Seaspan Falcon | 9793909 | NT, TEU | flag, call sign, port, MMSI, GT, width/beam, deadweight, builder, yard no. |  |
-| Seaspan Harrier | 9793923 | NT, TEU | flag, call sign, port, MMSI, GT, width/beam, builder, yard no. |  |
-| Seaspan Osprey | 9786736 | MMSI, NT, TEU, width/beam, deadweight, builder, yard no. | flag, call sign, port, GT |  |
-
-No gaps (1): ONE Atlas.
+| Ship | IMO | Missing | Confirm |
+|---|---|---|---|
+| Seaspan Osprey | 9786736 | NT, width/beam, deadweight, builder, yard no., TEU | flag, call sign, port, GT |
+| ONE Motivator | 9475624 | call sign, port, width/beam, yard no. | flag, builder |
+| Seaspan Falcon | 9793909 | NT, TEU | flag, call sign, port, GT, width/beam, deadweight, builder, yard no. |
+| Seaspan Harrier | 9793923 | NT, TEU | flag, call sign, port, GT, width/beam, builder, yard no. |
+| ONE Swan | 9741437 | width/beam | port, GT, length, deadweight, builder, yard no. |
 
 ## Ships needing a charter source before they can be added (115)
 
