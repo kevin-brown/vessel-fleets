@@ -10,10 +10,11 @@ On all 45, the English label, official name, current flag and ZIM operator state
 
 ## Follow-up batch
 
-`reports/next_quickstatements.txt` has 50 commands for what the audit found:
+`reports/next_quickstatements.txt` has 65 commands for what the audit found:
 
 - **Old names in other languages:** Norwegian, German, Papiamento and Hindi labels still showed former names. The Hindi spellings are my own transliterations, so check them if you read Hindi.
 - **Home ports:** ZIM Australia, ZIM New Zealand and ZIM Asia still showed Singapore or Majuro, and ZIM Virginia had none. Sources for Monrovia are also added to Tianjin, Antwerp, Ningbo and San Diego. All from EU MRV.
+- **Conflicting figures:** 15 sourced figures that differ from Wikidata's, listed below.
 
 ## Missing information
 
@@ -22,27 +23,26 @@ As Wikidata will stand after the follow-up batch. "No reference" means Wikidata 
 | Ship | IMO | Missing | No reference |
 |---|---|---|---|
 | ZIM New Zealand | 9366471 | draught, yard number, builder | length, beam, gross tonnage, deadweight, build year |
-| Charleston | 9461506 | – | length, deadweight, build year |
+| Charleston | 9461506 | – | build year |
 | ZIM USA | 9945473 | draught, yard number, builder, home port | – |
 | ZIM Canada | 9945485 | beam, draught, deadweight, yard number, builder, home port | – |
 | ZIM Virginia | 9231808 | beam, draught, deadweight, yard number | call sign, MMSI, length, gross tonnage, build year, builder |
-| ZIM Atlantic | 9440801 | – | length, build year, builder |
-| ZIM Vietnam | 9244922 | – | draught, deadweight, build year, builder |
+| ZIM Atlantic | 9440801 | – | builder |
+| ZIM Vietnam | 9244922 | – | builder |
 | Shenzhen | 9461491 | – | build year |
 | Tianjin | 9398462 | beam, deadweight, yard number | build year, builder |
 | ZIM Australia | 9366445 | beam, draught, deadweight, yard number, builder | length, gross tonnage, build year |
-| Vulpecula | 9430789 | builder | build year |
+| Vulpecula | 9430789 | builder | – |
 | ZIM Asia | 9464716 | beam | length, draught, gross tonnage, deadweight, build year, yard number, builder |
-| ZIM China | 9389382 | yard number | build year |
-| ZIM America | 9244934 | – | build year |
-| ZIM Iberia | 9431719 | – | beam, build year, builder |
-| ZIM Pacific | 9440837 | – | beam, build year, builder |
-| Vela | 9406180 | builder | beam, draught, deadweight, build year |
+| ZIM China | 9389382 | yard number | – |
+| ZIM Iberia | 9431719 | – | builder |
+| ZIM Pacific | 9440837 | – | builder |
+| Vela | 9406180 | builder | – |
 | Antwerp | 9398448 | yard number | length, beam, draught, gross tonnage, deadweight, build year, builder |
 | Ningbo | 9398400 | yard number | length, beam, draught, gross tonnage, deadweight, build year, builder |
 | San Diego | 9398412 | yard number | length, beam, draught, gross tonnage, deadweight, build year, builder |
 
-The other 25 ships have every field below, with references.
+The other 26 ships have every field below, with references.
 
 The fields checked are flag, official name, call sign, MMSI, length, beam, draught, gross tonnage, deadweight, build year, yard number, builder and home port.
 
@@ -55,7 +55,35 @@ Also open:
 
 ### Figures that disagree
 
-Wikidata's figure was kept where a register differs: deadweight (ZIM Vietnam, ZIM America, ZIM China, Vela, Charleston), draught (ZIM Vietnam, ZIM America, Vela, Vulpecula), beam (ZIM Iberia, ZIM Pacific, Vela), length (ZIM Atlantic, Charleston) and gross tonnage (Shenzhen).
+The follow-up batch adds each sourced figure with its reference. Nothing is removed.
+
+Where Wikidata's figure has no reference, the sourced one is ranked preferred:
+
+| Ship | Field | Unsourced | Sourced (preferred) | Source |
+|---|---|---|---|---|
+| Charleston | length (m) | 335.6 | 335.63 | Bureau Veritas |
+| Charleston | deadweight | 102,376 | 102,517 | Bureau Veritas |
+| ZIM Atlantic | length (m) | 262 | 262.06 | DNV |
+| ZIM Vietnam | draught (m) | 14 | 16 | DNV |
+| ZIM Vietnam | deadweight | 81,353 | 101,939 | DNV |
+| Vela | draught (m) | 12.6 | 13.44 | DNV |
+| Vela | deadweight | 50,420.12 | 56,535 | DNV |
+| Vela | beam (m) | 32.31 | 32.25 | DNV |
+| ZIM Iberia | beam (m) | 32.35 | 32.25 | DNV |
+| ZIM Pacific | beam (m) | 32.25 | 32.2 | DNV |
+
+Where both figures have a reference, both stay at normal rank:
+
+| Ship | Field | On Wikidata (its source) | Added (source) |
+|---|---|---|---|
+| Shenzhen | gross tonnage | 91,621 (Port of Hamburg) | 91,761 (Bureau Veritas) |
+| Vulpecula | draught (m) | 12.6 (Port of Hamburg) | 13.44 (DNV) |
+| ZIM China | deadweight | 51,773 (DNV) | 51,733 (DNV) |
+| ZIM America | draught (m) | 14 (DNV) | 16 (DNV) |
+| ZIM America | deadweight | 81,142 (DNV) | 101,872 (DNV) |
+
+- **Two DNV figures for one field:** on ZIM China and ZIM America the older statement cites the same DNV page that now shows a different figure. You may want to deprecate the older one.
+- **Lengths:** ZIM China and ZIM America already hold several sourced lengths with the overall length preferred, so nothing changes there.
 
 ### Where to fill them
 

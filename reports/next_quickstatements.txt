@@ -48,3 +48,18 @@ Q83632377|P532|Q3748|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S
 Q84264842|P532|Q3748|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q84264845|P532|Q3748|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q84264850|P532|Q3748|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105768286|P2043|335.63U11573|R+|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet ship particulars: CHARLESTON (IMO 9461506, register 33624A)"|S813|+2026-12-25T00:00:00Z/11
+Q105768286|P4519|102517U191118|R+|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet ship particulars: CHARLESTON (IMO 9461506, register 33624A)"|S813|+2026-12-25T00:00:00Z/11
+Q52379110|P2043|262.06U11573|R+|S854|"https://vesselregister.dnv.com/vesselregister/details/G113587"|S1476|en:"DNV Vessel Register: ZIM ATLANTIC (IMO 9440801)"|S813|+2026-12-25T00:00:00Z/11
+Q83488333|P2262|16U11573|R+|S854|"https://vesselregister.dnv.com/vesselregister/details/G110059"|S1476|en:"DNV Vessel Register: ZIM VIETNAM (IMO 9244922)"|S813|+2026-12-25T00:00:00Z/11
+Q83488333|P4519|101939U191118|R+|S854|"https://vesselregister.dnv.com/vesselregister/details/G110059"|S1476|en:"DNV Vessel Register: ZIM VIETNAM (IMO 9244922)"|S813|+2026-12-25T00:00:00Z/11
+Q84262091|P2262|13.44U11573|R+|S854|"https://vesselregister.dnv.com/vesselregister/details/G113863"|S1476|en:"DNV Vessel Register: VELA (IMO 9406180)"|S813|+2026-12-25T00:00:00Z/11
+Q84262091|P4519|56535U191118|R+|S854|"https://vesselregister.dnv.com/vesselregister/details/G113863"|S1476|en:"DNV Vessel Register: VELA (IMO 9406180)"|S813|+2026-12-25T00:00:00Z/11
+Q84262091|P2049|32.25U11573|R+|S854|"https://vesselregister.dnv.com/vesselregister/details/G113863"|S1476|en:"DNV Vessel Register: VELA (IMO 9406180)"|S813|+2026-12-25T00:00:00Z/11
+Q84261751|P2049|32.25U11573|R+|S854|"https://vesselregister.dnv.com/vesselregister/details/G113062"|S1476|en:"DNV Vessel Register: ZIM IBERIA (IMO 9431719)"|S813|+2026-12-25T00:00:00Z/11
+Q84262001|P2049|32.2U11573|R+|S854|"https://vesselregister.dnv.com/vesselregister/details/G113590"|S1476|en:"DNV Vessel Register: ZIM PACIFIC (IMO 9440837)"|S813|+2026-12-25T00:00:00Z/11
+Q83632016|P1093|91761|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet ship particulars: SHENZHEN (IMO 9461491, register 33623Y)"|S813|+2026-12-25T00:00:00Z/11
+Q83641665|P2262|13.44U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G113866"|S1476|en:"DNV Vessel Register: VULPECULA (IMO 9430789)"|S813|+2026-12-25T00:00:00Z/11
+Q84258118|P4519|51733U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/38529"|S1476|en:"DNV Vessel Register: ZIM CHINA (IMO 9389382)"|S813|+2026-12-25T00:00:00Z/11
+Q84260493|P2262|16U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G110060"|S1476|en:"DNV Vessel Register: ZIM AMERICA (IMO 9244934)"|S813|+2026-12-25T00:00:00Z/11
+Q84260493|P4519|101872U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/G110060"|S1476|en:"DNV Vessel Register: ZIM AMERICA (IMO 9244934)"|S813|+2026-12-25T00:00:00Z/11
