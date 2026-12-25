@@ -144,7 +144,10 @@ class WikidataOperatorSpider(scrapy.Spider):
             classes = " ".join(f"wd:{q}" for q in self.instance_of)
             instance_filter = (
                 f"VALUES ?shipClass {{ {classes} }}\n"
-                "  ?ship wdt:P31/wdt:P279* ?shipClass ."
+                "  ?ship wdt:P31/wdt:P279* ?shipClass .\n"
+                # Walk up from each ship's class. Starting from a broad class
+                # such as watercraft times out.
+                '  hint:Prior hint:gearing "forward".'
             )
         else:
             instance_filter = ""
