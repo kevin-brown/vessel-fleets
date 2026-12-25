@@ -2,13 +2,14 @@
 
 ## Where things stand
 - Batch [91465](https://qs-dev.toolforge.org/batch/91465/) ran: all 442 lines are on Wikidata.
-- Next batch: `next_quickstatements.txt` (88 lines on 22 items). Not yet run.
+- Batch [91689](https://qs-dev.toolforge.org/batch/91689/) ran: all 88 lines are on Wikidata.
+- No batch is waiting.
 - `data/wikidata/evergreen.csv` (from `main`) has 65 ships. The five Italia Marittima ships
   (Ital Bonny, Ital Bonus, Ital Way, Ital Wit, Ever Cozy) appear once it is re-pulled with this
   branch's spider, which adds Italia Marittima (Q1675041).
 
-## What the next batch does
-- **Flags:** ends the old flag, call sign, MMSI and port, and adds the new values, for
+## What batch 91689 changed
+- **Flags:** ended the old flag, call sign, MMSI and port, and adds the new values, for
   Ever Forward and Ever Fortune (Hong Kong to Singapore), Ever Genius (Panama to Singapore),
   Ever Gentle (Liberia to Singapore), Ever Given 9811000 (Panama to Liberia) and Ever Ally
   (Palau to Singapore).
@@ -30,7 +31,8 @@
 
 ## Check these first
 - **9202170 Uni-Phoenix:** VesselFinder now calls it Cairo Pyramid. It has probably left the
-  fleet, although batch 91465 added Evergreen as operator from the 2024 EU report.
+  fleet, although batch 91465 added Evergreen as operator from the 2024 EU report. The IACS file shows
+  it left ClassNK in June 2022 and is classed by ABS as Cairo Pyramid, which points to a sale then.
 - **8204523 Ever Greet:** now "Greet", Marshall Islands, on VesselFinder.
 - **7900819 Ever Level and 8320901 Ever Given:** VesselFinder has no page, so likely scrapped.
 
@@ -80,7 +82,7 @@ Where to look: Evergreen's vessel list, Equasis, or owners' and Evergreen's anno
 
 ## Ships with missing information
 
-65 of the 70 ships will still lack something after the next batch. "Name" means the
+65 of the 70 ships still lack something. "Name" means the
 official name. Counts: DWT 52, Yard no. 45, Builder 26, Port 15, Length 14, Built 10, Call sign 10, MMSI 10, GT 8, Name 3, Flag 1.
 
 | Ship | IMO | Item | Missing |
@@ -273,7 +275,7 @@ name, flag and company history.
 
 ## Leads for the gaps
 
-### VesselFinder values (leads, not in the batch)
+### VesselFinder values (leads, not added to Wikidata)
 Checked 2026-12-25. This repository's rules treat trackers as leads, not references.
 It showed no builder, yard number or port.
 
