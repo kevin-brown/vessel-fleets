@@ -1600,7 +1600,6 @@ Q104380683|P8047|Q1014|S854|"https://mrv.emsa.europa.eu/#public/emission-report"
 Q104380683|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q104380683|P1093|149525|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q104380683|P2043|366U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZENITH LUMOS (IMO 9864215)"|S813|+2026-12-25T00:00:00Z/11
-Q104380683|P2317|"MHVR6"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZENITH LUMOS (IMO 9864215)"|S813|+2026-12-25T00:00:00Z/11
 Q104380683|P2317|"5LOS7"|S854|"https://www.one-line.com/sites/oneglobal/files/vessels-certificates/ZENITH%20LUMOS%20-%20SMC.pdf"|S1476|en:"Safety Management Certificate: ZENITH LUMOS (IMO 9864215)"|S813|+2026-12-25T00:00:00Z/11
 Q104380683|P532|Q3748|S854|"https://www.one-line.com/sites/oneglobal/files/vessels-certificates/ZENITH%20LUMOS%20-%20SMC.pdf"|S1476|en:"Safety Management Certificate: ZENITH LUMOS (IMO 9864215)"|S813|+2026-12-25T00:00:00Z/11
 Q124937599|P2790|68669|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
@@ -2417,3 +2416,8 @@ LAST|P1083|13932U488021|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"
 LAST|P571|+2025-00-00T00:00:00Z/9|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P532|Q334|S854|"https://www.one-line.com/sites/oneglobal/files/vessels-certificates/ONE%20SYNERGY%20-%20SMC%20%28valid%20till%2028%20Mar%202031%29.pdf"|S1476|en:"Safety Management Certificate: ONE SYNERGY (IMO 9976197)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P2317|"9V9623"|S854|"https://www.one-line.com/sites/oneglobal/files/vessels-certificates/ONE%20SYNERGY%20-%20SMC%20%28valid%20till%2028%20Mar%202031%29.pdf"|S1476|en:"Safety Management Certificate: ONE SYNERGY (IMO 9976197)"|S813|+2026-12-25T00:00:00Z/11
+Q104380683|P8047|Q145|P582|somevalue|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|!S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q104380683|P8047|Q1014|R0
+Q104380683|P2317|"MHVR6"|P582|somevalue|S854|"https://www.one-line.com/sites/oneglobal/files/vessels-certificates/ZENITH%20LUMOS%20-%20SMC.pdf"|S1476|en:"Safety Management Certificate: ZENITH LUMOS (IMO 9864215)"|S813|+2026-12-25T00:00:00Z/11
+Q104380683|P2317|"5LOS7"|R0
+Q83643085|P8047|Q148|R0

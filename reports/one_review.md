@@ -6,7 +6,7 @@
 - 249 of the 288 already have a Wikidata item. Most lack only the operator.
 
 ## What the batch does (`next_quickstatements.txt`)
-2,419 lines on 184 ships: the ones in `one.csv` plus those on ONE's list named ONE, NYK or MOL, or ending in "Bridge". Run it once.
+2,423 lines on 184 ships: the ones in `one.csv` plus those on ONE's list named ONE, NYK or MOL, or ending in "Bridge". Run it once.
 
 - Adds ONE as operator to 120 existing items and creates 28.
 - Relabels 64 items, adds 62 official names and ends 19 (end date unknown).
@@ -27,7 +27,7 @@ Gross tonnage 184, build year 184, flag 182, build date (P571) 182, net tonnage 
 - Old call signs and ports are ended where the flag changed. Old MMSIs may now be stale.
 - Ship managers recorded as operator (Anglo-Eastern, Columbia and others) are left in place, as are NYK and K Line statements.
 - ONE's certificate for NYK Rigel carries NYK Remus's IMO, and the one for Seaspan Bravo carries Seaspan Beyond's. The registry numbers were used.
-- Seaspan Benefactor's old "People's Republic of China" flag is preferred rank. It is ended but plain queries will still return it until the rank is lowered.
+- Preferred ranks are lowered to normal where they conflict: Seaspan Benefactor's ended "People's Republic of China" flag, and Zenith Lumos's Liberia flag and call sign. Zenith Lumos's old UK flag and call sign were never ended, so the batch ends them (date unknown).
 - Owners were added only where DNV names ONE.
 
 ## Not in this batch
