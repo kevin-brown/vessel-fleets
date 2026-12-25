@@ -25,6 +25,72 @@ Where Wikidata already has a figure that differs from DNV, no second value is ad
 
 Owners are not added: DNV names single-ship or leasing companies.
 
+## Missing information
+
+As Wikidata will stand after the batch. "No reference" means Wikidata has a value that I could not match to a source.
+
+| Ship | IMO | Missing | No reference |
+|---|---|---|---|
+| ZIM New Zealand | 9366471 | draught, yard number, builder | length, beam, gross tonnage, deadweight, build year, home port |
+| Charleston | 9461506 | draught | length, beam, gross tonnage, deadweight, build year, yard number, builder, home port |
+| ZIM Virginia | 9231808 | beam, draught, deadweight, yard number, home port | call sign, MMSI, length, gross tonnage, build year, builder |
+| ZIM Atlantic | 9440801 | – | length, build year, builder |
+| ZIM Vietnam | 9244922 | – | draught, deadweight, build year, builder |
+| Shenzhen | 9461491 | beam, deadweight, yard number | build year, home port |
+| Tianjin | 9398462 | beam, deadweight, yard number | build year, builder, home port |
+| ZIM Australia | 9366445 | beam, draught, deadweight, yard number, builder | length, gross tonnage, build year, home port |
+| Vulpecula | 9430789 | builder | build year |
+| ZIM Asia | 9464716 | beam | length, draught, gross tonnage, deadweight, build year, yard number, builder, home port |
+| ZIM China | 9389382 | yard number | build year |
+| ZIM America | 9244934 | – | build year |
+| ZIM Iberia | 9431719 | – | beam, build year, builder |
+| ZIM Pacific | 9440837 | – | beam, build year, builder |
+| Vela | 9406180 | builder | beam, draught, deadweight, build year |
+| Antwerp | 9398448 | yard number | length, beam, draught, gross tonnage, deadweight, build year, builder, home port |
+| Ningbo | 9398400 | yard number | length, beam, draught, gross tonnage, deadweight, build year, builder, home port |
+| San Diego | 9398412 | yard number | length, beam, draught, gross tonnage, deadweight, build year, builder, home port |
+| ZIM USA | 9945473 | draught, yard number, builder, home port | – |
+| ZIM Canada | 9945485 | beam, draught, deadweight, yard number, builder, home port | – |
+
+The other 25 ships have every field below, with references: Jade I, Jasper, Sapphire, Aquamarine, ZIM Alexandrite, ZIM Amber, ZIM Coral, ZIM Emerald, ZIM Pearl, ZIM Opal, ZIM Ruby, ZIM Topaz, ZIM Spinel, ZIM Diamond, Moonstone, ZIM Sammy Ofer, ZIM Mount Everest, ZIM Mount Blanc, ZIM Mount Denali, ZIM Mount Rainier, ZIM Mount Kilimanjaro, ZIM Mount Olympus, ZIM Mount Fuji, ZIM Mount Elbrus, ZIM Mount Vinson.
+
+The fields checked are flag, call sign, MMSI, length, beam, draught, gross tonnage, deadweight, build year, yard number, builder and home port.
+
+No ship but ZIM China has a date for when ZIM began operating it. Owners are left out on purpose.
+
+### Where to fill them
+
+I have not tried the sources marked "untried".
+
+| Missing | Where to look |
+|---|---|
+| Call sign, MMSI | [ITU ship stations](https://mmsapp.itu.int/mmsapp/ShipStation/list), by name or call sign; Equasis |
+| Length, beam, draught, tonnage, deadweight, build year | For ships not in DNV: [ABS Record](https://ww2.eagle.org) (untried), [ClassNK](https://www.classnk.or.jp) (untried), Lloyd's Register and Bureau Veritas registers (untried, may need network access); [US Coast Guard PSIX](https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx) for length, beam and tonnage |
+| Builder, yard number | The ship's classification society; shipbuilder delivery releases; IMO GISIS (login) |
+| Home port | [EU MRV](https://mrv.emsa.europa.eu/#public/emission-report) gives it by reporting year (Haifa for ZIM Virginia); the classification society |
+| ZIM start date | ZIM releases on [investors.zim.com](https://investors.zim.com) and GlobeNewswire; Equasis company history; for chartered ships, the owner's quarterly reports |
+
+## Facts that need a second source
+
+Each reference in the batch is a single source, so these are the ones to strengthen.
+
+### Operator
+
+| Ships | Only source now | Where to confirm |
+|---|---|---|
+| 13 self-managed: ZIM New Zealand (9366471), Charleston (9461506), ZIM Virginia (9231808), ZIM Atlantic (9440801), Shenzhen (9461491), Tianjin (9398462), ZIM Australia (9366445), ZIM Asia (9464716), ZIM Iberia (9431719), ZIM Pacific (9440837), Antwerp (9398448), Ningbo (9398400), San Diego (9398412) | EU MRV, which shows the managing company, not the operator | ZIM's 20-F fleet and charter notes on sec.gov (open it in a browser); Equasis company history |
+| 27 Seaspan ships (the new items) | Seaspan's fleet page | Seaspan's annual report and charter releases; ZIM's releases; Equasis |
+| ZIM Vietnam (9244922), Vulpecula (9430789), ZIM America (9244934), Vela (9406180) | Costamare's fleet list | Costamare's 20-F and quarterly reports; Equasis |
+
+### Other facts
+
+| Fact | Weakness | Where to confirm |
+|---|---|---|
+| Vela (9406180) and Vulpecula (9430789) being Costamare's ships | Matched by name, build year and former JPO name; the list has no IMO numbers | Equasis company history; Costamare's 20-F |
+| Old flags and names ended with an unknown date (ZIM Australia, ZIM New Zealand, ZIM Iberia, ZIM Asia, Shenzhen, Charleston, Vela and the other renames) | The dates of the changes are not known, nor are all earlier flag periods | Equasis flag and name history; [Paris MoU](https://parismou.org/inspection-search) and [Tokyo MoU](https://apcis.tmou.org/public/) inspections to narrow a date |
+| Hong Kong flag on ZIM Amber, ZIM Ruby, Moonstone and Jade I | One year's MRV port of registry, no dates | Equasis flag history |
+| ZIM USA and ZIM Canada: Marshall Islands flag, call sign, MMSI | ITU only; US Coast Guard still shows older Hong Kong or other call signs | Equasis; the classification society |
+
 ## Not covered
 
 This is a first batch. ZIM reported about 112 container ships and 13 car carriers in its Q3 2026 results; after the run Wikidata will have 45.
@@ -32,5 +98,14 @@ This is a first batch. ZIM reported about 112 container ships and 13 car carrier
 - **Navios:** Zim Baltimore (9395953), Zim Eagle (9960502), Zim Falcon (9960514) and Zim Albatross (9960540) are on Navios's list under those names, but it states no charterer.
 - **Name only so far:** ZIM Shanghai (9305570), ZIM Yantian (9305582), ZIM Norfolk (9710220), ZIM Xiamen (9710232), ZIM Thailand (9936513), ZIM Yangtze (9954175).
 - **The rest**, including all the car carriers, I have not identified.
+
+### Where to identify them
+
+| Ships | Where to look |
+|---|---|
+| The four Navios ships | Navios Partners' 20-F and 6-K charter tables on sec.gov (open in a browser); ZIM's 13-ship charter announcement of 2021; Equasis |
+| The six with only a name | Equasis company history; the owner's fleet list; US Coast Guard PSIX for the latest name |
+| Unidentified container ships | Fleet lists of Global Ship Lease, Danaos, MPC Container Ships, Euroseas and other tonnage providers (only Seaspan's, Costamare's and Navios's gave ZIM names so far); ZIM's charter releases |
+| Car carriers | ZIM's releases and 20-F; car-carrier owners' fleet lists; EU MRV to check names |
 
 Hapag-Lloyd's purchase of ZIM had not closed according to the latest report found (14 December 2026).
