@@ -1,0 +1,122 @@
+Q137969857|P137|Q706946|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q137969857|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q137969857|Len|"Ever Eco"
+Q137969857|P1448|en:"Ever Eco"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q117021857|P137|Q706946|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2024-v259-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83632074|P137|Q706946|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52375015|P137|Q706946|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83489984|P137|Q706946|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2024-v259-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83489984|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2024-v259-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83631876|P137|Q706946|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q117027414|P137|Q706946|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2024-v259-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q117027417|P137|Q706946|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83639869|P137|Q706946|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q117027983|P137|Q706946|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q117027983|Lmul|"Ever Loading"
+Q117027983|P1448|en:"Ever Loading"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q117027987|P137|Q706946|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83490528|P137|Q706946|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83490528|P8047|Q804|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83490528|Len|"Ever Top"
+Q83490528|Lde|"Ever Top"
+Q83490528|Aen|"Thalassa Pistis"
+Q83490528|P1448|mul:"Thalassa Pistis"|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83490528|P1448|en:"Ever Top"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q110378441|P137|Q1675041|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q110378441|Len|"Ital Bonny"
+Q110378441|Aen|"Ever Bonny"
+Q110378441|P1448|en:"Ital Bonny"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"Ital Bonus"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2024-v259-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9786994"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2024-v259-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q1675041|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2024-v259-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q38|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2024-v259-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"Ital Bonus"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2024-v259-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q104380143|P137|Q706946|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q135511809|Lmul|"Ever Frank"
+Q135511809|P1448|en:"Ever Frank"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q108770098|P137|Q706946|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q112144968|P137|Q706946|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q112152795|P137|Q706946|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"Ever Cozy"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9904510"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q1675041|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q38|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"Ever Cozy"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q130547431|Len|"Ever Mass"
+Q130547431|Lde|"Ever Mass"
+Q130547431|P1448|en:"Ever Mass"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"Ever Meed"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9935258"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q706946|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"Ever Meed"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q137991036|Lmul|"Ever Mega"
+Q137991036|P1448|en:"Ever Mega"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q137149079|Lmul|"Ever Mercy"
+Q137149079|P1448|en:"Ever Mercy"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"Ever Muse"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9935349"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q706946|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"Ever Muse"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q124343136|P137|Q706946|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q141256346|P137|Q706946|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q141256346|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q141256346|Len|"Ever Aeon"
+Q141256346|P1448|en:"Ever Aeon"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"Ever Champ"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9950765"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q706946|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"Ever Champ"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"Ever Chart"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9950777"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q706946|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"Ever Chart"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"Ital Way"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9950789"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q1675041|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q38|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"Ital Way"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"Ital Wit"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9950791"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q1675041|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q38|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"Ital Wit"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q117011858|P137|Q706946|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83639869|P8047|Q334|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: EVER LUCENT (IMO 9629067)"|S813|+2026-12-25T00:00:00Z/11
+Q104380146|Len|"Ever Forward"
+Q104380146|Lde|"Ever Forward"
+Q104380146|Lfr|"Ever Forward"
+Q104380146|P1448|en:"Ever Forward"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: EVER FORWARD (IMO 9850551)"|S813|+2026-12-25T00:00:00Z/11
+Q52380920|P137|Q706946|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52380925|P137|Q706946|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83490704|P137|Q706946|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83649413|P137|Q706946|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84255085|P137|Q706946|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84265990|P137|Q706946|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare containership fleet list"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
