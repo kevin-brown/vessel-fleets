@@ -6,7 +6,7 @@ Batch: `next_quickstatements.txt` (122 lines, 39 existing items and 8 new ones).
 - Names 8 items that only had "IMO ..." labels, and renames Ever Bonny to Ital Bonny
   and Thalassa Pistis to Ever Top.
 - Adds missing flags.
-- Spider: added Italia Marittima (Q1675041). Not committed.
+- Spider: added Italia Marittima (Q1675041).
 
 ## Judgement calls
 - Operator for most ships rests on EU MRV, where "company" is the safety (ISM) manager:
