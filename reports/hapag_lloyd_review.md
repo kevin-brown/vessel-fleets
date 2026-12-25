@@ -4,20 +4,22 @@
 
 Batch 91461 ran and verified (809 of 809 lines).
 
-## Follow-up batch: `next_quickstatements.txt` (175 lines)
+## Follow-up batch: `next_quickstatements.txt` (278 lines)
 
-- Replaces call signs and ports of registry left over from before a reflagging.
-- Ends 19 MMSI numbers whose country prefix does not match the current flag.
-- Adds register values for tonnage and deadweight that differ by more than 1%, and removes one unsourced deadweight that was a container count.
-- Moves 11 labels in Hindi, German, Norwegian and Papiamento off old names.
-- Adds Germany as the flag of Buenos Aires Express.
+- **MMSI:** adds or replaces numbers from ITU (75 ships checked) and VesselFinder (21), ending outdated ones.
+- **Renames:** Al Dahna Express to Salzburg Express, and Rio Barrow to Tonsberg.
+- **Flags:** Matadi Express from Gibraltar to Liberia, Tonsberg to Liberia, Buenos Aires Express to Germany.
+- **Call signs and ports:** replaces values left over from before a reflagging, and adds missing call signs.
+- **Tonnage and deadweight:** adds register values that differ by more than 1%, and removes one unsourced deadweight that was a container count.
+- **Labels:** moves labels in other languages off old names.
 
 ## Judgement calls
 
-- **Ended MMSIs** are an inference from the prefix and the DNV flag. No source states the ship lost the number.
-- **Call signs and ports** end with an unknown date.
-- **Buenos Aires Express:** MRV 2025 (Hamburg) supports Germany. An undated Coast Guard record says Marshall Islands.
-- **Old measurements** with a reference are kept. The spider picks the newer source.
+- **Salzburg Express:** ITU (updated 26 October 2026) and VesselFinder show the new name. DNV still says Al Dahna Express.
+- **Tonsberg:** renamed, so it has probably left Hapag-Lloyd. I did not end its operator statement, since a new name alone does not prove it.
+- **ITU before VesselFinder.** VesselFinder is used where ITU had no record or refused the request (HTTP 403 after about 80 lookups).
+- **Hudson Express:** the ITU record dates from 2021 (as Al Rawdah), so VesselFinder is used.
+- **Old values** end with an unknown date.
 - **Operator** is inferred from Hapag-Lloyd managing or owning the ship.
 
 ## Questions
@@ -28,13 +30,10 @@ Open https://www.hapag-lloyd.com in your browser, find the vessel fleet list (ow
 
 ### 2. Equasis (optional): dates and MMSI
 
-Name and flag history (https://www.equasis.org) would date the renames and reflaggings. Start with 9461051, 9229855, 9708813, 9332858, 9732345.
+Name and flag history (https://www.equasis.org) would date the renames and reflaggings. Start with 9216999 (Tonsberg: is it still with Hapag-Lloyd?), 9708825, 9461051, 9229855, 9708813, 9332858, 9732345.
 
 ## Gaps left after this batch
 
-- **MMSI: 80 of 97 ships have none.** No source used here gives it. An ITU ship station search by call sign would: https://www.itu.int/mmsapp/shipstation/list
-- **MMSIs ended by this batch:** Barzan 9708851 (229930000), London Express 9143568 (211262630), Tokyo Express 9193290 (211327410), Kiel Express 9229855 (211387390), Toronto Express 9253727 (235666000), Montreal Express 9253741 (235707000), Prague Express 9450399 (218361000), Vienna Express 9450416 (218355000), Frankfurt Express 9450442 (218364000), Dortmund Express 9461051 (218774000), Shanghai Express 9501368 (218427000), Essen Express 9501370 (218474000), Salahuddin 9708796 (538005840), Bonn Express 9708813 (229926000), Al Dahna Express 9708825 (229927000), Rijeka Express 9708849 (538005842), Al Muraykh 9708863 (229928000), Al Jmeliyah 9732357 (538005848), Sofia Express 9450404 (218366000).
-- **No flag:** Rio Barrow 9216999. The only record is a Coast Guard one last certified in 2018.
 - **No build year:** Rio de Janeiro Express 9508902, Montevideo Express 9520041, Buenos Aires Express 9932476.
 - **No gross tonnage or length:** Rio de Janeiro Express 9508902, Montevideo Express 9520041, Buenos Aires Express 9932476.
 - **No deadweight:** Hudson Express 9349564, Rio de Janeiro Express 9508902, Montevideo Express 9520041, Singapore Express 9543093, Buenos Aires Express 9932476.
@@ -43,7 +42,8 @@ Name and flag history (https://www.equasis.org) would date the renames and refla
 - **Draught and beam** differ slightly from DNV on some ships. These may be different measures, so they are unchanged.
 - **Prague Express** has an old builder name that ends (2009) before it starts (2010).
 - **Chartered ships under other names** are not identified.
-- **Rio Barrow, Cautin, Cochrane** are not in MRV 2025. Nothing shows they left.
+- **Cautin and Cochrane** are not in MRV 2025. Nothing shows they left.
+- **Operator of Tonsberg** (9216999) is unconfirmed.
 
 ## Held ships (IMO)
 
