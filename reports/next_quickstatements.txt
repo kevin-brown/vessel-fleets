@@ -1,0 +1,866 @@
+Q85983707|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105767944|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105767230|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q114810305|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q114810305|Lde|"Bai Chay Bridge"
+Q114810305|Len|"Bai Chay Bridge"
+Q114810305|P1448|mul:"Bai Chay Bridge"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105768379|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105768378|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105768383|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105768182|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105768182|Lmul|"Brooklyn Bridge"
+Q105768182|Len|"Brooklyn Bridge"
+Q105768182|P1448|mul:"Brooklyn Bridge"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105767945|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105767943|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105764442|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52375662|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52375668|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105764441|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105764873|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52375887|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83632224|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83632019|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83489275|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q103314914|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83649166|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84256821|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52375979|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52379653|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52379653|Lmul|"NYK Fuji"
+Q52379653|Len|"NYK Fuji"
+Q52379653|P1448|mul:"NYK Fuji"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105769391|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84253103|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84252432|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"NYK Isabel"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9387437"|S854|"https://www.one-line.com/sites/oneglobal/files/vessels-certificates/NYK%20ISABEL-%20SMC.pdf"|S1476|en:"Safety Management Certificate: NYK Isabel (IMO 9387437)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"NYK Isabel"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105766860|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105767176|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52375971|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83644945|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83590239|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83649171|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q86060221|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83643362|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83642742|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83642742|P8047|Q804|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83652822|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q86060118|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84228544|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q11705768|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q6956069|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q11708076|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q6956072|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83528892|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83528892|Lde|"ONE Altair"
+Q83528892|Laa|"ONE Altair"
+Q83528892|Lace|"ONE Altair"
+Q83528892|Laeb-latn|"ONE Altair"
+Q83528892|Laf|"ONE Altair"
+Q83528892|Lak|"ONE Altair"
+Q83528892|Lan|"ONE Altair"
+Q83528892|Lang|"ONE Altair"
+Q83528892|Last|"ONE Altair"
+Q83528892|Lay|"ONE Altair"
+Q83528892|Laz|"ONE Altair"
+Q83528892|Lbar|"ONE Altair"
+Q83528892|Lbbc-latn|"ONE Altair"
+Q83528892|Lbcl|"ONE Altair"
+Q83528892|Lbi|"ONE Altair"
+Q83528892|Lbjn|"ONE Altair"
+Q83528892|Lbm|"ONE Altair"
+Q83528892|Lbr|"ONE Altair"
+Q83528892|Lbs|"ONE Altair"
+Q83528892|Lbug|"ONE Altair"
+Q83528892|Lca|"ONE Altair"
+Q83528892|Lcbk-zam|"ONE Altair"
+Q83528892|Lcdo|"ONE Altair"
+Q83528892|Lceb|"ONE Altair"
+Q83528892|Lch|"ONE Altair"
+Q83528892|Lcho|"ONE Altair"
+Q83528892|Lchy|"ONE Altair"
+Q83528892|Lco|"ONE Altair"
+Q83528892|Lcr|"ONE Altair"
+Q83528892|Lcrh-latn|"ONE Altair"
+Q83528892|Lcs|"ONE Altair"
+Q83528892|Lcsb|"ONE Altair"
+Q83528892|Lcy|"ONE Altair"
+Q83528892|Lda|"ONE Altair"
+Q83528892|Lde-at|"ONE Altair"
+Q83528892|Lde-ch|"ONE Altair"
+Q83528892|Ldiq|"ONE Altair"
+Q83528892|Ldsb|"ONE Altair"
+Q83528892|Leml|"ONE Altair"
+Q83528892|Len|"ONE Altair"
+Q83528892|Len-ca|"ONE Altair"
+Q83528892|Len-gb|"ONE Altair"
+Q83528892|Leo|"ONE Altair"
+Q83528892|Les|"ONE Altair"
+Q83528892|Let|"ONE Altair"
+Q83528892|Leu|"ONE Altair"
+Q83528892|Lext|"ONE Altair"
+Q83528892|Lff|"ONE Altair"
+Q83528892|Lfi|"ONE Altair"
+Q83528892|Lfj|"ONE Altair"
+Q83528892|Lfo|"ONE Altair"
+Q83528892|Lfr|"ONE Altair"
+Q83528892|Lfrp|"ONE Altair"
+Q83528892|Lfrr|"ONE Altair"
+Q83528892|Lfur|"ONE Altair"
+Q83528892|Lfy|"ONE Altair"
+Q83528892|Lga|"ONE Altair"
+Q83528892|Lgag|"ONE Altair"
+Q83528892|Lgd|"ONE Altair"
+Q83528892|Lgl|"ONE Altair"
+Q83528892|Lgn|"ONE Altair"
+Q83528892|Lgom-latn|"ONE Altair"
+Q83528892|Lgor|"ONE Altair"
+Q83528892|Lgv|"ONE Altair"
+Q83528892|Lhaw|"ONE Altair"
+Q83528892|Lhif|"ONE Altair"
+Q83528892|Lhif-latn|"ONE Altair"
+Q83528892|Lho|"ONE Altair"
+Q83528892|Lhr|"ONE Altair"
+Q83528892|Lhrx|"ONE Altair"
+Q83528892|Lhsb|"ONE Altair"
+Q83528892|Lht|"ONE Altair"
+Q83528892|Lhu|"ONE Altair"
+Q83528892|Lhz|"ONE Altair"
+Q83528892|Lia|"ONE Altair"
+Q83528892|Lid|"ONE Altair"
+Q83528892|Lie|"ONE Altair"
+Q83528892|Lig|"ONE Altair"
+Q83528892|Lik|"ONE Altair"
+Q83528892|Like-latn|"ONE Altair"
+Q83528892|Lilo|"ONE Altair"
+Q83528892|Lio|"ONE Altair"
+Q83528892|Lis|"ONE Altair"
+Q83528892|Lit|"ONE Altair"
+Q83528892|Ljam|"ONE Altair"
+Q83528892|Ljbo|"ONE Altair"
+Q83528892|Ljv|"ONE Altair"
+Q83528892|Lkaa|"ONE Altair"
+Q83528892|Lkab|"ONE Altair"
+Q83528892|Lkg|"ONE Altair"
+Q83528892|Lki|"ONE Altair"
+Q83528892|Lkj|"ONE Altair"
+Q83528892|Lkk-latn|"ONE Altair"
+Q83528892|Lkl|"ONE Altair"
+Q83528892|Lkr|"ONE Altair"
+Q83528892|Lksh|"ONE Altair"
+Q83528892|Lku-latn|"ONE Altair"
+Q83528892|Lkw|"ONE Altair"
+Q83528892|Lla|"ONE Altair"
+Q83528892|Llad|"ONE Altair"
+Q83528892|Llb|"ONE Altair"
+Q83528892|Llfn|"ONE Altair"
+Q83528892|Llg|"ONE Altair"
+Q83528892|Lli|"ONE Altair"
+Q83528892|Llij|"ONE Altair"
+Q83528892|Lliv|"ONE Altair"
+Q83528892|Llmo|"ONE Altair"
+Q83528892|Lln|"ONE Altair"
+Q83528892|Llt|"ONE Altair"
+Q83528892|Lltg|"ONE Altair"
+Q83528892|Llv|"ONE Altair"
+Q83528892|Lmap-bms|"ONE Altair"
+Q83528892|Lmg|"ONE Altair"
+Q83528892|Lmh|"ONE Altair"
+Q83528892|Lmi|"ONE Altair"
+Q83528892|Lmin|"ONE Altair"
+Q83528892|Lms|"ONE Altair"
+Q83528892|Lmt|"ONE Altair"
+Q83528892|Lmus|"ONE Altair"
+Q83528892|Lmwl|"ONE Altair"
+Q83528892|Lmyv|"ONE Altair"
+Q83528892|Lna|"ONE Altair"
+Q83528892|Lnah|"ONE Altair"
+Q83528892|Lnap|"ONE Altair"
+Q83528892|Lnb|"ONE Altair"
+Q83528892|Lnds|"ONE Altair"
+Q83528892|Lnds-nl|"ONE Altair"
+Q83528892|Lng|"ONE Altair"
+Q83528892|Lnl|"ONE Altair"
+Q83528892|Lnn|"ONE Altair"
+Q83528892|Lnov|"ONE Altair"
+Q83528892|Lnrm|"ONE Altair"
+Q83528892|Lnso|"ONE Altair"
+Q83528892|Lnv|"ONE Altair"
+Q83528892|Lny|"ONE Altair"
+Q83528892|Loc|"ONE Altair"
+Q83528892|Lolo|"ONE Altair"
+Q83528892|Lom|"ONE Altair"
+Q83528892|Lpag|"ONE Altair"
+Q83528892|Lpam|"ONE Altair"
+Q83528892|Lpap|"ONE Altair"
+Q83528892|Lpcd|"ONE Altair"
+Q83528892|Lpdc|"ONE Altair"
+Q83528892|Lpfl|"ONE Altair"
+Q83528892|Lpi|"ONE Altair"
+Q83528892|Lpih|"ONE Altair"
+Q83528892|Lpl|"ONE Altair"
+Q83528892|Lpms|"ONE Altair"
+Q83528892|Lprg|"ONE Altair"
+Q83528892|Lpt|"ONE Altair"
+Q83528892|Lpt-br|"ONE Altair"
+Q83528892|Lqu|"ONE Altair"
+Q83528892|Lrgn|"ONE Altair"
+Q83528892|Lrm|"ONE Altair"
+Q83528892|Lrmy|"ONE Altair"
+Q83528892|Lrn|"ONE Altair"
+Q83528892|Lro|"ONE Altair"
+Q83528892|Lroa-tara|"ONE Altair"
+Q83528892|Lruq-latn|"ONE Altair"
+Q83528892|Lrw|"ONE Altair"
+Q83528892|Lsc|"ONE Altair"
+Q83528892|Lscn|"ONE Altair"
+Q83528892|Lsco|"ONE Altair"
+Q83528892|Lse|"ONE Altair"
+Q83528892|Lsg|"ONE Altair"
+Q83528892|Lshi-latn|"ONE Altair"
+Q83528892|Lsk|"ONE Altair"
+Q83528892|Lsl|"ONE Altair"
+Q83528892|Lsm|"ONE Altair"
+Q83528892|Lsma|"ONE Altair"
+Q83528892|Lsmj|"ONE Altair"
+Q83528892|Lsn|"ONE Altair"
+Q83528892|Lso|"ONE Altair"
+Q83528892|Lsq|"ONE Altair"
+Q83528892|Lsr-el|"ONE Altair"
+Q83528892|Lsrn|"ONE Altair"
+Q83528892|Lss|"ONE Altair"
+Q83528892|Lst|"ONE Altair"
+Q83528892|Lstq|"ONE Altair"
+Q83528892|Lsu|"ONE Altair"
+Q83528892|Lsv|"ONE Altair"
+Q83528892|Lsw|"ONE Altair"
+Q83528892|Lszl|"ONE Altair"
+Q83528892|Ltet|"ONE Altair"
+Q83528892|Ltg-latn|"ONE Altair"
+Q83528892|Ltl|"ONE Altair"
+Q83528892|Ltn|"ONE Altair"
+Q83528892|Lto|"ONE Altair"
+Q83528892|Ltpi|"ONE Altair"
+Q83528892|Ltr|"ONE Altair"
+Q83528892|Lts|"ONE Altair"
+Q83528892|Ltt-latn|"ONE Altair"
+Q83528892|Ltum|"ONE Altair"
+Q83528892|Ltw|"ONE Altair"
+Q83528892|Lty|"ONE Altair"
+Q83528892|Lug-latn|"ONE Altair"
+Q83528892|Luz|"ONE Altair"
+Q83528892|Lve|"ONE Altair"
+Q83528892|Lvec|"ONE Altair"
+Q83528892|Lvep|"ONE Altair"
+Q83528892|Lvi|"ONE Altair"
+Q83528892|Lvls|"ONE Altair"
+Q83528892|Lvmf|"ONE Altair"
+Q83528892|Lvo|"ONE Altair"
+Q83528892|Lvot|"ONE Altair"
+Q83528892|Lvro|"ONE Altair"
+Q83528892|Lwa|"ONE Altair"
+Q83528892|Lwar|"ONE Altair"
+Q83528892|Lwo|"ONE Altair"
+Q83528892|Lxh|"ONE Altair"
+Q83528892|Lyo|"ONE Altair"
+Q83528892|Lza|"ONE Altair"
+Q83528892|Lzea|"ONE Altair"
+Q83528892|Lzu|"ONE Altair"
+Q83528892|Aen|"NYK Altair"
+Q83528892|P1448|mul:"NYK Altair"|P582|somevalue|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83528892|P1448|mul:"ONE Altair"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"ONE Amazon"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9937323"|S854|"https://www.one-line.com/sites/oneglobal/files/vessels-certificates/ONE%20Amazon%20-%20SMS%20Safety%20Management%20Certificate.pdf"|S1476|en:"Safety Management Certificate: ONE Amazon (IMO 9937323)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ONE Amazon"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q104378422|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83493371|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105768560|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q117024529|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q117024529|Lnb|"ONE Atlas"
+Q117024529|Len|"ONE Atlas"
+Q117024529|Lde|"ONE Atlas"
+Q117024529|Aen|"Seaspan New York"
+Q117024529|P1448|mul:"ONE Atlas"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83492911|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105769769|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105769769|Lnb|"ONE Brazil"
+Q105769769|Len|"ONE Brazil"
+Q105769769|Lde|"ONE Brazil"
+Q105769769|Lpap|"ONE Brazil"
+Q105769769|Aen|"Seroja Tiga"
+Q105769769|P1448|mul:"ONE Brazil"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105765717|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105765717|Lnb|"ONE Clara"
+Q105765717|Len|"ONE Clara"
+Q105765717|Lde|"ONE Clara"
+Q105765717|Lpap|"ONE Clara"
+Q105765717|Aen|"Nyk Clara"
+Q105765717|P1448|mul:"ONE Clara"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q101930310|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q101930310|Len|"ONE Columba"
+Q101930310|Lnb|"ONE Columba"
+Q101930310|Lpap|"ONE Columba"
+Q101930310|Aen|"One Columbia"
+Q101930310|P1448|mul:"ONE Columba"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q117028002|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83489281|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83489281|Len|"ONE Competence"
+Q83489281|Lde|"ONE Competence"
+Q83489281|Aen|"MOL Competence"
+Q83489281|P1448|mul:"MOL Competence"|P582|somevalue|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83489281|P1448|mul:"ONE Competence"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52378060|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52378060|Lmul|"ONE Continuity"
+Q52378060|Len|"ONE Continuity"
+Q83489838|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83489838|Len|"ONE Contribution"
+Q83489838|Lnb|"ONE Contribution"
+Q83489838|Aen|"MOL Contribution"
+Q83489838|P1448|mul:"ONE Contribution"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83489838|P8047|Q17|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q85978273|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84257360|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84257360|Lnb|"ONE Crane"
+Q84257360|Len|"ONE Crane"
+Q84257360|Lde|"ONE Crane"
+Q84257360|Lpap|"ONE Crane"
+Q84257360|Aen|"NYK Crane"
+Q84257360|P1448|mul:"ONE Crane"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83493491|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105765718|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105765718|Lnb|"ONE Daniella"
+Q105765718|Len|"ONE Daniella"
+Q105765718|Lde|"ONE Daniella"
+Q105765718|Lpap|"ONE Daniella"
+Q105765718|Aen|"Nyk Daniella"
+Q105765718|P1448|mul:"ONE Daniella"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105765858|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105765858|Lnb|"ONE Diamond"
+Q105765858|Len|"ONE Diamond"
+Q105765858|Lde|"ONE Diamond"
+Q105765858|Lpap|"ONE Diamond"
+Q105765858|Aen|"Acx Diamond"
+Q105765858|P1448|mul:"ONE Diamond"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q101914614|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q101914614|P137|Q727161|P582|somevalue|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q101914614|Len|"ONE Durban"
+Q101914614|Aen|"OOCL Durban"
+Q101914614|P1448|mul:"ONE Durban"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83492919|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83492919|Len|"ONE Eagle"
+Q83492919|Lnb|"ONE Eagle"
+Q83492919|Aen|"NYK Eagle"
+Q83492919|P1448|mul:"ONE Eagle"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q104097890|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q104097890|Len|"ONE Falcon"
+Q104097890|Aen|"NYK Falcon"
+Q104097890|P1448|mul:"ONE Falcon"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"ONE Fantastic"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9936381"|S854|"https://www.one-line.com/sites/oneglobal/files/vessels-certificates/ONE%20FANTASTIC%20ISM-VE_ISMV%20103__Final.pdf"|S1476|en:"Safety Management Certificate: ONE Fantastic (IMO 9936381)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ONE Fantastic"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q124403062|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"ONE Friendship"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9934369"|S854|"https://www.one-line.com/sites/oneglobal/files/vessels-certificates/ONE%20Friendship%20Safety%20Management%20Certificate.pdf"|S1476|en:"Safety Management Certificate: ONE Friendship (IMO 9934369)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ONE Friendship"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"ONE Frontier"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9934383"|S854|"https://www.one-line.com/sites/oneglobal/files/vessels-certificates/ONE%20Frontier%20-%20Safety%20Management%20Certificate.pdf"|S1476|en:"Safety Management Certificate: ONE Frontier (IMO 9934383)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ONE Frontier"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"ONE Fruition"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9934371"|S854|"https://www.one-line.com/sites/oneglobal/files/vessels-certificates/ONE%20Fruition%20-%20Safety%20Management%20Certificate%20-%202023-10-24.pdf"|S1476|en:"Safety Management Certificate: ONE Fruition (IMO 9934371)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ONE Fruition"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83630945|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83630945|Len|"ONE George Washington"
+Q83630945|Lde|"ONE George Washington"
+Q83630945|Aen|"George Washington Bridge"
+Q83630945|P1448|mul:"George Washington Bridge"|P582|somevalue|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83630945|P1448|mul:"ONE George Washington"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83630945|P8047|Q334|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83493312|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83582148|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83582148|Lde|"ONE Hamburg"
+Q83582148|P1448|mul:"Hamburg Bridge"|P582|somevalue|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83582148|P1448|mul:"ONE Hamburg"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83632059|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q117026378|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q117027084|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q4324604|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q4324604|Lmul|"ONE Harbour"
+Q4324604|Len|"ONE Harbour"
+Q4324604|P1448|mul:"ONE Harbour"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84257674|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84257674|Lnb|"ONE Hawk"
+Q84257674|Len|"ONE Hawk"
+Q84257674|Lde|"ONE Hawk"
+Q84257674|Lpap|"ONE Hawk"
+Q84257674|Aen|"NYK Hawk"
+Q84257674|P1448|mul:"ONE Hawk"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83631858|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83631858|Len|"ONE Helsinki"
+Q83631858|Lde|"ONE Helsinki"
+Q83631858|Aen|"Helsinki Bridge"
+Q83631858|P1448|mul:"Helsinki Bridge"|P582|somevalue|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83631858|P1448|mul:"ONE Helsinki"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83631858|P8047|Q17|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q115518066|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q115518066|P8047|Q804|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q85979885|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q85979885|Lnb|"ONE Hong Kong"
+Q85979885|Len|"ONE Hong Kong"
+Q85979885|Aen|"Hong Kong Bridge"
+Q85979885|P1448|mul:"Hong Kong Bridge"|P582|somevalue|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q85979885|P1448|mul:"ONE Hong Kong"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q104626835|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q104626835|Len|"ONE Honolulu"
+Q104626835|Lpap|"ONE Honolulu"
+Q104626835|Lde|"ONE Honolulu"
+Q117026377|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q11327144|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83632420|Lmul|"ONE Humen"
+Q83632420|Len|"ONE Humen"
+Q83632420|P1448|mul:"ONE Humen"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84256744|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84256744|Lnb|"ONE Ibis"
+Q84256744|Len|"ONE Ibis"
+Q84256744|Lde|"ONE Ibis"
+Q84256744|Lpap|"ONE Ibis"
+Q84256744|Aen|"NYK Ibis"
+Q84256744|P1448|mul:"ONE Ibis"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q140698722|Lmul|"ONE Infinity"
+Q140698722|Len|"ONE Infinity"
+Q140698722|P1448|mul:"ONE Infinity"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q140698771|Lmul|"ONE Ingenuity"
+Q140698771|Len|"ONE Ingenuity"
+Q140698771|P1448|mul:"ONE Ingenuity"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q124857601|Len|"ONE Innovation"
+Q124857601|Lde|"ONE Innovation"
+Q124857601|P1448|mul:"ONE Innovation"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q140692816|Lmul|"ONE Inspiration"
+Q140692816|Len|"ONE Inspiration"
+Q140692816|P1448|mul:"ONE Inspiration"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83490659|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83490659|Len|"ONE Mackinac"
+Q83490659|Lnb|"ONE Mackinac"
+Q83490659|Aen|"Mackinac Bridge"
+Q83490659|P1448|mul:"ONE Mackinac"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83490659|P8047|Q17|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q101930143|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q101930143|Len|"ONE Madrid"
+Q101930143|Lnb|"ONE Madrid"
+Q101930143|Lpap|"ONE Madrid"
+Q101930143|Aen|"Madrid Bridge"
+Q101930143|P1448|mul:"ONE Madrid"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q101930143|P8047|Q17|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105767395|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105767395|Lnb|"ONE Maestro"
+Q105767395|Len|"ONE Maestro"
+Q105767395|Lde|"ONE Maestro"
+Q105767395|Lpap|"ONE Maestro"
+Q105767395|Aen|"Mol Maestro"
+Q105767395|P1448|mul:"ONE Maestro"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"ONE Magdalena"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9937347"|S854|"https://www.one-line.com/sites/oneglobal/files/vessels-certificates/ONE%20Magdalena%20Safety%20Management%20Certificate_2317348_08102506053005.pdf"|S1476|en:"Safety Management Certificate: ONE Magdalena (IMO 9937347)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ONE Magdalena"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83631987|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83631987|Len|"ONE Magnificence"
+Q83631987|Lde|"ONE Magnificence"
+Q83631987|Aen|"MOL Magnificence"
+Q83631987|P1448|mul:"MOL Magnificence"|P582|somevalue|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83631987|P1448|mul:"ONE Magnificence"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52378894|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52378894|Lnb|"ONE Majesty"
+Q52378894|Lde|"ONE Majesty"
+Q52378894|P1448|mul:"MOL Majesty"|P582|somevalue|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52378894|P1448|mul:"ONE Majesty"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83490534|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83490534|Len|"ONE Manchester"
+Q83490534|Lde|"ONE Manchester"
+Q83490534|Aen|"Manchester Bridge"
+Q83490534|P1448|mul:"Manchester Bridge"|P582|somevalue|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83490534|P1448|mul:"ONE Manchester"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105768958|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105768958|Lnb|"ONE Maneuver"
+Q105768958|Len|"ONE Maneuver"
+Q105768958|Lde|"ONE Maneuver"
+Q105768958|Lpap|"ONE Maneuver"
+Q105768958|Aen|"Mol Maneuver"
+Q105768958|P1448|mul:"ONE Maneuver"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52380755|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52380755|Len|"ONE Manhattan"
+Q52380755|Lde|"ONE Manhattan"
+Q52380755|Lfr|"ONE Manhattan"
+Q52380755|P1448|mul:"ONE Manhattan"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52379553|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52379553|Lnb|"ONE Marvel"
+Q52379553|Len|"ONE Marvel"
+Q52379553|Lde|"ONE Marvel"
+Q52379553|Aen|"MOL Marvel"
+Q52379553|P1448|mul:"MOL Marvel"|P582|somevalue|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52379553|P1448|mul:"ONE Marvel"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83632087|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83632087|Len|"ONE Matrix"
+Q83632087|Lde|"ONE Matrix"
+Q83632087|Aen|"MOL Matrix"
+Q83632087|P1448|mul:"MOL Matrix"|P582|somevalue|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83632087|P1448|mul:"ONE Matrix"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83632087|P8047|Q17|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q85988646|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q85988646|Lnb|"ONE Maxim"
+Q85988646|Len|"ONE Maxim"
+Q85988646|Lde|"ONE Maxim"
+Q85988646|Lpap|"ONE Maxim"
+Q85988646|Aen|"MOL Maxim"|"Mol Maxim"
+Q85988646|P1448|mul:"Mol Maxim"|P582|somevalue|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q85988646|P1448|mul:"ONE Maxim"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q104378403|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q104378403|Lnb|"ONE Meishan"
+Q104378403|Len|"ONE Meishan"
+Q104378403|Lde|"ONE Meishan"
+Q104378403|Lpap|"ONE Meishan"
+Q104378403|Aen|"Meishan Bridge"
+Q104378403|P1448|mul:"ONE Meishan"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q104098617|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q104098617|Lnb|"ONE Milano"
+Q104098617|Len|"ONE Milano"
+Q104098617|Lde|"ONE Milano"
+Q104098617|Lpap|"ONE Milano"
+Q104098617|Aen|"Milano Bridge"
+Q104098617|P1448|mul:"ONE Milano"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52380846|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52380846|Lnb|"ONE Millau"
+Q52380846|Len|"ONE Millau"
+Q52380846|Lde|"ONE Millau"
+Q52380846|Aen|"Imabari Hiroshima 2531"|"Millau Bridge"
+Q52380846|P1448|mul:"Millau Bridge"|P582|somevalue|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52380846|P1448|mul:"ONE Millau"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83653109|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83653109|P8047|Q17|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83632086|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83632086|Len|"ONE Mission"
+Q83632086|Lde|"ONE Mission"
+Q83632086|Lhi|"ONE Mission"
+Q83632086|Aen|"MOL Mission"
+Q83632086|P1448|mul:"MOL Mission"|P582|somevalue|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83632086|P1448|mul:"ONE Mission"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83632086|P8047|Q709|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83631988|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83631988|Len|"ONE Modern"
+Q83631988|Lde|"ONE Modern"
+Q83631988|Aen|"MOL Modern"
+Q83631988|P1448|mul:"MOL Modern"|P582|somevalue|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83631988|P1448|mul:"ONE Modern"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83631988|P8047|Q709|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q104098619|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q104098619|Lnb|"ONE Monaco"
+Q104098619|Len|"ONE Monaco"
+Q104098619|Lde|"ONE Monaco"
+Q104098619|Lpap|"ONE Monaco"
+Q104098619|Aen|"Monaco Bridge"
+Q104098619|P1448|mul:"ONE Monaco"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83631989|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83631989|Lmul|"ONE Motivator"
+Q83631989|Len|"ONE Motivator"
+Q83631989|P1448|mul:"ONE Motivator"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83631989|P8047|Q17|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83490523|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83490523|Len|"ONE Munchen"
+Q83490523|Lde|"ONE Munchen"
+Q83490523|Aen|"Munchen Bridge"
+Q83490523|P1448|mul:"Munchen Bridge"|P582|somevalue|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83490523|P1448|mul:"ONE Munchen"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83646140|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83646140|P8047|Q334|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"ONE Orinoco"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9937311"|S854|"https://www.one-line.com/sites/oneglobal/files/vessels-certificates/ONE%20Orinoco%20-%20SMC.pdf"|S1476|en:"Safety Management Certificate: ONE Orinoco (IMO 9937311)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ONE Orinoco"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52375319|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52375319|Lnb|"ONE Orpheus"
+Q52375319|Len|"ONE Orpheus"
+Q52375319|Lde|"ONE Orpheus"
+Q52375319|Aen|"NYK Orpheus"
+Q52375319|P1448|mul:"NYK Orpheus"|P582|somevalue|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52375319|P1448|mul:"ONE Orpheus"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"ONE Owl"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9741449"|S854|"https://www.one-line.com/sites/oneglobal/files/vessels-certificates/ONE%20OWL%20ISSC.PDF"|S1476|en:"Safety Management Certificate: ONE Owl (IMO 9741449)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ONE Owl"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q17|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"ONE Parana"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9937335"|S854|"https://www.one-line.com/sites/oneglobal/files/vessels-certificates/ONE%20Parana%20-%20Safety%20Management%20Certificate.pdf"|S1476|en:"Safety Management Certificate: ONE Parana (IMO 9937335)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ONE Parana"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105767788|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105767788|Lnb|"ONE Pearl River"
+Q105767788|Len|"ONE Pearl River"
+Q105767788|Lde|"ONE Pearl River"
+Q105767788|Lpap|"ONE Pearl River"
+Q105767788|Aen|"Pearl River Bridge"
+Q105767788|P1448|mul:"ONE Pearl River"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q86061903|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q86061903|Lnb|"ONE Premium"
+Q86061903|Len|"ONE Premium"
+Q86061903|Lde|"ONE Premium"
+Q86061903|Lpap|"ONE Premium"
+Q86061903|Aen|"MOL Premium"|"Mol Premium"
+Q86061903|P1448|mul:"Mol Premium"|P582|somevalue|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q86061903|P1448|mul:"ONE Premium"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q18208797|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q18208797|Len|"ONE Presence"
+Q18208797|Lde|"ONE Presence"
+Q18208797|Aen|"MOL Presence"
+Q18208797|P1448|mul:"ONE Presence"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"ONE Readiness"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9952684"|S854|"https://www.one-line.com/sites/oneglobal/files/vessels-certificates/ONE%20Readiness%20-%20Interim%20Safety%20Management%20Certificate%20-%202023-11-06_0.pdf"|S1476|en:"Safety Management Certificate: ONE Readiness (IMO 9952684)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ONE Readiness"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"ONE Reassurance"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9952696"|S854|"https://www.one-line.com/sites/oneglobal/files/vessels-certificates/ONE%20REASSURANCE%20Safety%20Management%20Certificate%20-%202026-03-12.pdf"|S1476|en:"Safety Management Certificate: ONE Reassurance (IMO 9952696)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ONE Reassurance"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q125564336|Lmul|"ONE Recognition"
+Q125564336|Len|"ONE Recognition"
+Q125564336|P1448|mul:"ONE Recognition"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q140050739|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"ONE Reinforcement"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9952725"|S854|"https://www.one-line.com/sites/oneglobal/files/vessels-certificates/ONE%20Reinforcement%20Safety%20Management%20Certificate%20-%202026-01-28.pdf"|S1476|en:"Safety Management Certificate: ONE Reinforcement (IMO 9952725)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ONE Reinforcement"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q137766984|Lmul|"ONE Reliability"
+Q137766984|Len|"ONE Reliability"
+Q137766984|P1448|mul:"ONE Reliability"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"ONE Reputation"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9952749"|S854|"https://www.one-line.com/sites/oneglobal/files/vessels-certificates/8.%20SMC.pdf"|S1476|en:"Safety Management Certificate: ONE Reputation (IMO 9952749)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ONE Reputation"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"ONE Resilience"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9952751"|S854|"https://www.one-line.com/sites/oneglobal/files/vessels-certificates/8.%20SMC%20ONE%20Resilience.pdf"|S1476|en:"Safety Management Certificate: ONE Resilience (IMO 9952751)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ONE Resilience"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"ONE Resolution"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9952763"|S854|"https://www.one-line.com/sites/oneglobal/files/vessels-certificates/8.%20ONE%20Resolution%20-%20SMC.pdf"|S1476|en:"Safety Management Certificate: ONE Resolution (IMO 9952763)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ONE Resolution"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"ONE Responsibility"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9952775"|S854|"https://www.one-line.com/sites/oneglobal/files/vessels-certificates/8.%20ONE%20Responsibility%20-%20SMC.pdf"|S1476|en:"Safety Management Certificate: ONE Responsibility (IMO 9952775)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ONE Responsibility"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83645675|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83645675|Len|"ONE San Diego"
+Q83645675|Lde|"ONE San Diego"
+Q83645675|Aen|"San Diego Bridge"
+Q83645675|P1448|mul:"San Diego Bridge"|P582|somevalue|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83645675|P1448|mul:"ONE San Diego"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83645675|P8047|Q334|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"ONE Satisfaction"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"1023035"|S854|"https://www.one-line.com/sites/oneglobal/files/vessels-certificates/ONE%20SATISFACTION%20-%20SMC.pdf"|S1476|en:"Safety Management Certificate: ONE Satisfaction (IMO 1023035)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ONE Satisfaction"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"ONE Serenity"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"1023102"|S854|"https://www.one-line.com/sites/oneglobal/files/vessels-certificates/ONE%20SERENITY%20-%20Interim%20Safety%20Management%20Certificate.pdf"|S1476|en:"Safety Management Certificate: ONE Serenity (IMO 1023102)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ONE Serenity"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"ONE Shine"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"1023047"|S854|"https://www.one-line.com/sites/oneglobal/files/vessels-certificates/ONE%20SHINE_Safety%20Management%20Certificate.pdf"|S1476|en:"Safety Management Certificate: ONE Shine (IMO 1023047)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ONE Shine"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"ONE Simplicity"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"1023114"|S854|"https://www.one-line.com/sites/oneglobal/files/vessels-certificates/ONE%20SIMPLICITY%20-%20SMC.pdf"|S1476|en:"Safety Management Certificate: ONE Simplicity (IMO 1023114)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ONE Simplicity"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q136135382|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"ONE Solidarity"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"1023059"|S854|"https://www.one-line.com/sites/oneglobal/files/vessels-certificates/ONE%20SOLIDARITY%20-%20SMC.pdf"|S1476|en:"Safety Management Certificate: ONE Solidarity (IMO 1023059)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ONE Solidarity"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q101928488|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"ONE Strength"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9976719"|S854|"https://www.one-line.com/sites/oneglobal/files/vessels-certificates/ONE%20STRENGTH%20-%20Safety%20Management%20Certificate%20%2820%20Jan%202031%29.pdf"|S1476|en:"Safety Management Certificate: ONE Strength (IMO 9976719)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ONE Strength"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"ONE Success"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"1023061"|S854|"https://www.one-line.com/sites/oneglobal/files/vessels-certificates/ONE%20SUCCEESS%20-%20Interim%20SMC%20%28valid%20till%2029%20Jan%202027%29.pdf"|S1476|en:"Safety Management Certificate: ONE Success (IMO 1023061)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ONE Success"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"ONE Summit"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"1023126"|S854|"https://www.one-line.com/sites/oneglobal/files/vessels-certificates/ONE%20SUMMIT%20-%20SMC.pdf"|S1476|en:"Safety Management Certificate: ONE Summit (IMO 1023126)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ONE Summit"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"ONE Superior"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"1023073"|S854|"https://www.one-line.com/sites/oneglobal/files/vessels-certificates/ONE%20SUPERIOR%20-%20SMC.pdf"|S1476|en:"Safety Management Certificate: ONE Superior (IMO 1023073)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ONE Superior"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84258133|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84258133|Lnb|"ONE Swan"
+Q84258133|Len|"ONE Swan"
+Q84258133|Lde|"ONE Swan"
+Q84258133|Lpap|"ONE Swan"
+Q84258133|Aen|"NYK Swan"
+Q84258133|P1448|mul:"ONE Swan"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"ONE Symphony"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"1023138"|S854|"https://www.one-line.com/sites/oneglobal/files/vessels-certificates/ONE%20SYMPHONY%20-%20Interim%20SMC.pdf"|S1476|en:"Safety Management Certificate: ONE Symphony (IMO 1023138)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ONE Symphony"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"ONE Synergy"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9976197"|S854|"https://www.one-line.com/sites/oneglobal/files/vessels-certificates/ONE%20SYNERGY%20-%20SMC%20%28valid%20till%2028%20Mar%202031%29.pdf"|S1476|en:"Safety Management Certificate: ONE Synergy (IMO 9976197)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ONE Synergy"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83566151|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83566151|Len|"ONE Theseus"
+Q83566151|Lnb|"ONE Theseus"
+Q83566151|Lpap|"ONE Theseus"
+Q83566151|Aen|"NYK Theseus"
+Q83566151|P1448|mul:"ONE Theseus"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83493500|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83493500|Len|"ONE Tradition"
+Q83493500|Lmul|"ONE Tradition"
+Q83493500|Aen|"MOL Tradition"
+Q83493500|P1448|mul:"ONE Tradition"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q101927722|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q101927722|Lnb|"ONE Treasure"
+Q101927722|Lpap|"ONE Treasure"
+Q101927722|Len|"ONE Treasure"
+Q101927722|Lmul|"ONE Treasure"
+Q101927722|Aen|"MOL Treasure"
+Q101927722|P1448|mul:"ONE Treasure"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83490979|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83490979|Len|"ONE Tribute"
+Q83490979|Lmul|"ONE Tribute"
+Q83490979|Aen|"MOL Tribute"
+Q83490979|P1448|mul:"ONE Tribute"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84265225|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84265225|Lnb|"ONE Triton"
+Q84265225|Len|"ONE Triton"
+Q84265225|Lde|"ONE Triton"
+Q84265225|Lpap|"ONE Triton"
+Q84265225|Aen|"NYK Triton"
+Q84265225|P1448|mul:"ONE Triton"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q20030124|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q20030124|Len|"ONE Triumph"
+Q20030124|Luk|"ONE Triumph"
+Q20030124|Lmul|"ONE Triumph"
+Q20030124|Aen|"MOL Triumph"
+Q20030124|P1448|mul:"ONE Triumph"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105768674|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105768674|Lmul|"Penang Bridge"
+Q105768674|Len|"Penang Bridge"
+Q105768674|P1448|mul:"Penang Bridge"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q117026288|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q117026287|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83642426|P137|Q30642747|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
