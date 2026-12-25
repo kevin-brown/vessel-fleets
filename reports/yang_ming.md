@@ -1,7 +1,7 @@
 # Yang Ming fleet review, 25 December 2026
 
 ## Done
-Batch 91463 ran with all 975 commands done and no errors. Wikidata's query service now shows 102 ships with Yang Ming as operator, up from 2. The CSV on main was pulled before that reached the query service, so it still has 2. Re-run `wikidata_yang_ming` to update it.
+Batch 91463 ran with no errors, and all 975 lines are verified on Wikidata. Wikidata's query service now shows 102 ships with Yang Ming as operator, up from 2. The CSV on main was pulled before that reached the query service, so it still has 2. Re-run `wikidata_yang_ming` to update it.
 
 ## Next batch (next_quickstatements.txt, 156 lines)
 - Adds the current value: 20 flags, 22 call signs, 12 ports of registry, 3 MMSI numbers.
