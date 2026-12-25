@@ -1,37 +1,66 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
+Evergreen,Evergreen,Ever Eco,1025203,,Singapore,,,,,,,,,,https://www.wikidata.org/wiki/Q137969857
 Evergreen,Evergreen,IMO 1025215,1025215,,Singapore,,,2025,,,369,170795,,,https://www.wikidata.org/wiki/Q138511186
 Evergreen,Evergreen,IMO 1025239,1025239,,Singapore,,,2026,,,369,,,,https://www.wikidata.org/wiki/Q141540970
 Evergreen,Evergreen,Ever Level,7900819,,Panama,,,1980,,,202.60,,,,https://www.wikidata.org/wiki/Q1381937
 Evergreen,Evergreen,Ever Greet,8204523,,,,,1984,,,,,,,https://www.wikidata.org/wiki/Q106223133
 Evergreen,Evergreen,Ever Given,8320901,,Panama,,,1986,,,269.67,46410,53239,,https://www.wikidata.org/wiki/Q83606957
+Evergreen,Evergreen,Uni-Phoenix,9202170,357962000,Panama,,,2000,,,181,17887,19309,,https://www.wikidata.org/wiki/Q117021857
+Evergreen,Evergreen,Arkadia,9226815,636017164,Liberia,,,2001,,,170.15,15988,20444,,https://www.wikidata.org/wiki/Q84265990
 Evergreen,Evergreen,Ever Elite,9241281,235554000,United Kingdom,,,2002,,,299.99,76067,,,https://www.wikidata.org/wiki/Q83638081
 Evergreen,Evergreen,Ever Envoy,9241308,235414000,United Kingdom,,,2002,,,299.99,76067,,,https://www.wikidata.org/wiki/Q83637537
 Evergreen,Evergreen,Ever Excel,9241322,235479000,United Kingdom,,,2002,,,300.00,76067,,,https://www.wikidata.org/wiki/Q83571147
-Evergreen,Evergreen,Ever Logic,9604081,416482000,Taiwan,,,2013,,,335,98882,,,https://www.wikidata.org/wiki/Q52380352
+Evergreen,Evergreen,Ever Pride,9249233,235612000,United Kingdom,,,2003,,,181.76,17887,,,https://www.wikidata.org/wiki/Q83632074
+Evergreen,Evergreen,Ever Smile,9300415,235010710,United Kingdom,,,2006,,,299.99,75246,,,https://www.wikidata.org/wiki/Q52375015
+Evergreen,Evergreen,Ever Strong,9300441,,Singapore,,,2007,,,299.99,75246,,,https://www.wikidata.org/wiki/Q83489984
+Evergreen,Evergreen,Ever Lawful,9595498,566732000,Singapore,,,2012,,,334.80,98882,,,https://www.wikidata.org/wiki/Q83631876
+Evergreen,Evergreen,Ever Logic,9604081,416482000,Taiwan,,,2013,,,334.80,98882,,,https://www.wikidata.org/wiki/Q52380352
+Evergreen,Evergreen,Ever Legion,9604110,566970000,Singapore,,,2013,,,334,99995,104216,,https://www.wikidata.org/wiki/Q117027414
+Evergreen,Evergreen,Ever Lenient,9604146,235102677,United Kingdom,,,2014,,,334,99995,104103,,https://www.wikidata.org/wiki/Q117027417
 Evergreen,Evergreen,Ever Living,9629031,563143000,Singapore,,,2013,,,335,100254,,,https://www.wikidata.org/wiki/Q52380494
+Evergreen,Evergreen,Ever Lucent,9629067,,Singapore,,,2014,,,335.00,100254,,,https://www.wikidata.org/wiki/Q83639869
+Evergreen,Evergreen,Ever Loading,9629081,235102681,United Kingdom,,,2014,,,334,101063,104300,,https://www.wikidata.org/wiki/Q117027983
+Evergreen,Evergreen,Ever Lifting,9629122,235110737,United Kingdom,,,2015,,,335,99946,104620,,https://www.wikidata.org/wiki/Q117027987
+Evergreen,Evergreen,Ever Top,9665619,,Panama,,,2014,,,368.00,148667,,,https://www.wikidata.org/wiki/Q83490528
+Evergreen,Evergreen,Triton,9728916,249515000,Malta,,,2016,,,369,148401,153520,,https://www.wikidata.org/wiki/Q52380920
+Evergreen,Evergreen,Titan,9728928,249558000,Malta,,,2016,,,369,148386,153708,,https://www.wikidata.org/wiki/Q52380925
+Evergreen,Evergreen,Talos,9728930,249769000,Malta,,,2016,,,369.00,148386,153803,,https://www.wikidata.org/wiki/Q83490704
+Evergreen,Evergreen,Taurus,9728942,,Malta,,,2016,,,369.00,148386,165312,,https://www.wikidata.org/wiki/Q83649413
+Evergreen,Evergreen,Theseus,9728954,249808000,Malta,,,2016,,,369.078,148386,131600,,https://www.wikidata.org/wiki/Q84255085
 Evergreen,Evergreen,Ever Genius,9786815,370121000,Panama,,,2018,,,400.00,217600,,,https://www.wikidata.org/wiki/Q83493354
 Evergreen,Evergreen,Ever Glory,9786839,636019234,Liberia,,,2019,,,400.00,217600,,,https://www.wikidata.org/wiki/Q83651789
 Evergreen,Evergreen,Ever Globe,9786841,354977000,Panama,,,2019,,,400.00,217600,,,https://www.wikidata.org/wiki/Q83652151
-Evergreen,Evergreen,Ever Birth,9786956,,Panama,,,2017,,,,,,,https://www.wikidata.org/wiki/Q107398693
+Evergreen,Evergreen,Ever Birth,9786956,374898000,Panama,,,2017,,,,32659,,,https://www.wikidata.org/wiki/Q107398693
 Evergreen,Evergreen,IMO 9787003,9787003,,Taiwan,,,2018,,,211.9,33266,,,https://www.wikidata.org/wiki/Q142833469
 Evergreen,Evergreen,Ever Goods,9810991,371308000,Panama,,,2018,,,400.00,217600,,,https://www.wikidata.org/wiki/Q83493163
 Evergreen,Evergreen,Ever Given,9811000,353136000,Panama,,,2018,,,399.94,219079,199692,,https://www.wikidata.org/wiki/Q104378621
 Evergreen,Evergreen,Ever Golden,9811012,354654000,Panama,,,2018,,,400,219079,199692,,https://www.wikidata.org/wiki/Q104378622
 Evergreen,Evergreen,Ever Grade,9820855,357463000,Panama,,,2019,,,400,217600,,,https://www.wikidata.org/wiki/Q101932038
 Evergreen,Evergreen,Ever Gentle,9820922,,Liberia,,,2019,,,400.00,217600,,,https://www.wikidata.org/wiki/Q83651834
-Evergreen,Evergreen,IMO 9850551,9850551,477624800,Hong Kong,,,2020,,,334,117340,127076,,https://www.wikidata.org/wiki/Q104380146
+Evergreen,Evergreen,Ever Faith,9850525,355623000,Panama,,,2020,,,334,117340,127076,,https://www.wikidata.org/wiki/Q104380143
+Evergreen,Evergreen,Ever Forward,9850551,477624800,Hong Kong,,,2020,,,334,117340,127076,,https://www.wikidata.org/wiki/Q104380146
 Evergreen,Evergreen,Ever Fortune,9850563,477630100,Hong Kong,,,2020,,,334,117340,127076,,https://www.wikidata.org/wiki/Q104380147
-Evergreen,Evergreen,Ever Forever,9850575,,Panama,,,2020,,,333.9,117340,,,https://www.wikidata.org/wiki/Q131681402
-Evergreen,Evergreen,IMO 9850587,9850587,,Singapore,,,2021,,,333.96,117340,,,https://www.wikidata.org/wiki/Q135511809
+Evergreen,Evergreen,Ever Forever,9850575,351571000,Panama,,,2020,,,333.9,117340,,,https://www.wikidata.org/wiki/Q131681402
+Evergreen,Evergreen,Ever Frank,9850587,563163400,Singapore,,,2021,,,333.96,117340,,,https://www.wikidata.org/wiki/Q135511809
 Evergreen,Evergreen,Ever Core,9875070,351753000,Panama,,,2020,,,171.98,18658,,,https://www.wikidata.org/wiki/Q104380985
+Evergreen,Evergreen,Ever Ace,9893890,352986146,Panama,,,2021,,,399.9,235579,,,https://www.wikidata.org/wiki/Q108770098
+Evergreen,Evergreen,Ever Act,9893905,352978199,Panama,,,2021,,,399.97,235579,,,https://www.wikidata.org/wiki/Q112144968
 Evergreen,Evergreen,Ever Aim,9893917,352980788,Panama,,,2021,,,399.9,235579,,,https://www.wikidata.org/wiki/Q116444524
 Evergreen,Evergreen,Ever Alp,9893929,352898717,Panama,,,2021,,,399.9,235579,,,https://www.wikidata.org/wiki/Q116444567
+Evergreen,Evergreen,Ever Arm,9893931,416070000,Taiwan,,,2022,,,399.97,235579,,,https://www.wikidata.org/wiki/Q112152795
 Evergreen,Evergreen,Ever Art,9893943,416071000,Taiwan,,,2022,,,399.9,235579,,,https://www.wikidata.org/wiki/Q116444604
 Evergreen,Evergreen,Ever Alot,9893955,352001259,Panama,,,2022,,,399.9,236228,,,https://www.wikidata.org/wiki/Q113635374
 Evergreen,Evergreen,Ever Apex,9893979,563155500,Singapore,,,2022,,,399.9,230757,,,https://www.wikidata.org/wiki/Q116444986
 Evergreen,Evergreen,Ever Atop,9893993,563166100,Singapore,,,2022,,,399.9,236228,,,https://www.wikidata.org/wiki/Q116444171
 Evergreen,Evergreen,Ever Aria,9909132,352001747,Panama,,,2022,,,399.9,236228,,,https://www.wikidata.org/wiki/Q116444079
 Evergreen,Evergreen,IMO 9913810,9913810,,Panama,,,2021,,,,,,,https://www.wikidata.org/wiki/Q142551419
-Evergreen,Evergreen,IMO 9935234,9935234,,Singapore,,,2024,,,366.11,165350,,,https://www.wikidata.org/wiki/Q130547431
-Evergreen,Evergreen,IMO 9935260,9935260,,Singapore,,,2024,,,366,165350,,,https://www.wikidata.org/wiki/Q137991036
-Evergreen,Evergreen,IMO 9935325,9935325,,Singapore,,,2024,,,366,,,,https://www.wikidata.org/wiki/Q137149079
+Evergreen,Evergreen,Ever Mass,9935234,563224500,Singapore,,,2024,,,366.11,165350,,,https://www.wikidata.org/wiki/Q130547431
+Evergreen,Evergreen,Ever Meed,9935258,,Singapore,,,,,,,,,,https://www.wikidata.org/wiki/Q143002702
+Evergreen,Evergreen,Ever Mega,9935260,563229400,Singapore,,,2024,,,366,165350,,,https://www.wikidata.org/wiki/Q137991036
+Evergreen,Evergreen,Ever Mercy,9935325,563240100,Singapore,,,2024,,,366,165350,,,https://www.wikidata.org/wiki/Q137149079
+Evergreen,Evergreen,Ever Muse,9935349,563247500,Singapore,,,,,,366.1,165350,,,https://www.wikidata.org/wiki/Q143002704
+Evergreen,Evergreen,Ever Acme,9943267,,Singapore,,,2022,,,,,,,https://www.wikidata.org/wiki/Q124343136
+Evergreen,Evergreen,Ever Aeon,9943279,563233700,Singapore,,,,,,,236680,,,https://www.wikidata.org/wiki/Q141256346
+Evergreen,Evergreen,Ever Champ,9950765,,Singapore,,,,,,,,,,https://www.wikidata.org/wiki/Q143002707
+Evergreen,Evergreen,Ever Chart,9950777,,Singapore,,,,,,,,,,https://www.wikidata.org/wiki/Q143002708
+Evergreen,Evergreen,Ever Ally,9975791,563272300,Palau,,,1996,,,165,14807,15606,,https://www.wikidata.org/wiki/Q117011858
