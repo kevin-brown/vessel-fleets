@@ -6,7 +6,7 @@
 - `one.csv` on `main` (re-pulled after the batch) has 156 of the 184. The 28 missing and 7 names still shown as "IMO n" look like the query service lagging behind the batch. Re-pull after batch 2.
 
 ## Batch 2 (`next_quickstatements.txt`)
-361 lines on 96 ships. It passes lint and preview. Run it once.
+359 lines on 96 ships. It passes lint and preview. Run it once.
 
 - **17 flag changes, Panama to:** Singapore, Liberia, Japan, Marshall Islands or Cayman Islands. Each rests on the ship's safety certificate (issued for the flag state, published by ONE) and ONE's list. Old flag and port end, date unknown.
 - **Old call signs and MMSIs:** ends 28 call signs and 21 MMSIs that belong to another flag's number range. New numbers are mostly unknown, so MMSI coverage drops from 68 ships to 47.
@@ -19,7 +19,7 @@
 ## Judgement calls
 - ClassNK replaces gross tonnage on ONE Munchen, ONE Helsinki and ONE Mackinac, and draught on ONE Helsinki (14.5 to 14.038 m). The old values are ended.
 - Four values are removed, not ended: rounded lengths and a draught on ONE Munchen and MOL Endowment, and NYK Isabel's 200.3 m length. That 200.3 came from batch 1: US Coast Guard labels it "overall", but it matches ClassNK's shorter Lf figure. ClassNK gives 210 m.
-- Also replaced from ClassNK: gross tonnage on ONE Matrix, Minato (154,000 to 152,208) and Magnificence; draught on ONE Matrix (12.7 to 14.232 m) and Magnificence; deadweight on ONE Owl and Los Andes Bridge. A rounded length is removed on Los Andes Bridge.
+- Also replaced from ClassNK: gross tonnage on ONE Matrix, Minato (154,000 to 152,208) and Magnificence; draught on ONE Matrix (12.7 to 14.232 m); deadweight on ONE Owl and Los Andes Bridge. A rounded length is removed on Los Andes Bridge.
 - ClassNK's TEU also differs on ONE Owl (14,026) and Los Andes Bridge (2,450 against 2,527).
 - TEU is left as ONE lists it. ClassNK differs slightly on ONE Munchen (13,894), MOL Endowment (4,803) and ONE Helsinki (8,930).
 - Call signs and MMSIs are ended on the strength of their number range. The reference attached shows the current flag, not the old number's end.
