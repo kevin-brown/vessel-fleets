@@ -4,17 +4,82 @@ Scope is the spider's: CMA CGM, APL and Mercosul Line.
 
 ## The batch: `next_quickstatements.txt`
 
-939 commands:
+1352 commands:
 
-- **123 existing ships** get CMA CGM as operator. Before this they either had no current operator (111) or only another company (12).
+- **123 existing ships** get CMA CGM as operator.
 - **31 new items** are created for ships with no Wikidata item found by IMO number or name.
 - **Ship details** are filled in where an item lacked them and a citable source had them (see below).
-- **25 labels** replace an "IMO 1234567" placeholder with the ship's name.
-- **One wrong flag** is fixed: CMA CGM Jacques Saadé (Q103459981) had "Nazism" as its country of registry. It is removed and France added.
+- **180 statements are removed** where a sourced fact disagrees with an unsourced one: 54 ports of registry, 43 flags, 43 call signs, 12 operators, 12 lengths, 7 gross tonnages, 4 official names, 4 draughts and 1 yard number. One of the flags is "Nazism" on CMA CGM Jacques Saadé (Q103459981).
+- **Labels** replace "IMO 1234567" placeholders and old names, and the old names are kept as aliases.
+- **No ranks** are set. No preferred statement on these items was in the way, so none is changed.
 
-**Sources:** every statement the batch adds has a reference (811 lines). The other 97 are labels, descriptions and the one removal, which cannot carry one.
+The preview changes the current flag of 43 existing ships and gives 17 ships a first one.
 
-Lint passes with no errors. The preview shows no failing lines and no new problems. It ran against a copy of the items downloaded earlier in the session, because Wikidata was rate-limiting fresh bulk requests.
+**Sources:** 1013 lines carry a reference. The rest create items, set labels, aliases and descriptions, or remove statements.
+
+Lint passes with no errors. The preview shows no failing lines. It does report four items with two flags and no end date, which is expected from the rule below. It ran against item copies taken earlier on 25 December; a query showed none of the cached items had changed since.
+
+## How disagreements are handled
+
+- **Sourced** means a reference with a URL or "stated in". "Imported from Wikipedia" alone counts as unsourced.
+- **One side unsourced:** the unsourced statement is removed and the sourced value kept or added.
+- **Both sourced:** both stay, each with its source. See the table below.
+- **Small differences** are not disagreements: under 0.5 m in length, 0.2 m in beam or draught, or a yard number that differs only by a yard prefix or leading zeros.
+- **Removed operators:** the 12 other operators (CPO, Reederei Nord, Columbia, Seatrade, Zeaborn) had no source. What replaces them rests on EU MRV, which names the ship manager. Check you are content with that.
+- **Removed flags:** 16 of them are replaced on a US Coast Guard record, which can lag.
+- **Not touched:** Stena Forecaster's length and beam (Q10573165) carry a "determination method" qualifier, so they may measure something else.
+
+### Sourced on both sides
+
+The spider cannot tell which is current without dates or ranks. **For the flags and names below it will go on reading the old value.** A dated history (Equasis) would let us end the old statement. Several of the old sources are a tracker or a 2020 harbour listing.
+
+| IMO | Item | Ship | Detail | Already there | Added |
+|---|---|---|---|---|---|
+| 9323481 | Q83638316 | Hansa Limburg | flag | Liberia | Malta |
+| 9365805 | Q83578120 | CMA CGM Ivanhoe | flag | Germany | Malta |
+| 9400291 | Q85981109 | Cosco Osaka | flag | Panama | Malta |
+| 9412830 | Q86059980 | Sunshine Bandama | flag | Panama | Malta |
+| 9220861 | Q52350310 | Nicolas Delmas | official name | Nicolas Delmas | CMA CGM Sahara |
+| 9261906 | Q22248256 | CMA CGM Fort Ste Marie | official name | CMA CGM Fort St Marie | CMA CGM Fort Ste Marie |
+| 9323481 | Q83638316 | Hansa Limburg | official name | Hansa Limburg | CMA CGM Abidjan |
+| 9365790 | Q5012847 | CMA CGM Butterfly | official name | Butterfly | CMA CGM Butterfly |
+| 9461594 | Q52379356 | CMA CGM Murcia | official name | Stefan Sibum | CMA CGM Dakhla |
+| 9632038 | Q83490519 | MOL Quintet | official name | MOL Quintet | APL Esplanade |
+| 9323039 | Q83631960 | Nordautumn | call sign | CQAF3 | 9HA5518 |
+| 9376892 | Q83641655 | Pocahontas | call sign | D5PJ2 | 9HA5451 |
+| 9299642 | Q2931717 | CMA CGM Fidelio | draught | 14.5 | 15 |
+| 9365788 | Q83601901 | CMA CGM Pelleas | draught | 15 | 16.4 |
+| 9365790 | Q5012847 | CMA CGM Butterfly | draught | 15 | 16.4 |
+| 9365805 | Q83578120 | CMA CGM Ivanhoe | draught | 15 | 16.4 |
+| 9399222 | Q83638036 | CMA CGM Titan | length | 363 | 363.6 |
+| 9409194 | Q83637668 | CMA CGM Lamartine | length | 299 | 300.0 |
+| 9410727 | Q2388024 | CMA CGM Andromeda | length | 363 | 363.6 |
+| 9410753 | Q83638403 | CMA CGM Callisto | length | 363 | 363.6 |
+| 9410777 | Q83631982 | CMA CGM Centaurus | length | 363 | 363.6 |
+| 9410789 | Q83631369 | CMA CGM Columba | length | 363 | 363.6 |
+| 9410791 | Q83597654 | CMA CGM Gemini | length | 363 | 363.6 |
+| 9436379 | Q83638082 | CMA CGM Samson | draught | 14.65 | 14.95 |
+| 9454400 | Q1593454 | CMA CGM Corte Real | beam | 52 | 51.2 |
+| 9454450 | Q5012848 | CMA CGM Jacques Cartier | length | 394.4 | 396.0 |
+| 9462017 | Q83638404 | APL Southampton | length | 349 | 347.05 |
+| 9462017 | Q83638404 | APL Southampton | draught | 14.5 | 15.81 |
+| 9463011 | Q83641537 | Edison | length | 349 | 366.0 |
+| 9471408 | Q52379498 | CMA CGM Nevada | draught | 15.5 | 16 |
+| 9550307 | Q117026164 | Stellar Windsor | length | 171 | 171.99 |
+| 9601302 | Q83631877 | APL Paris | draught | 15.5 | 15.81 |
+| 9631955 | Q83493216 | APL Temasek | gross tonnage | 166253 | 169423 |
+| 9631979 | Q29378806 | APL Raffles | draught | 15.5 | 16 |
+| 9631979 | Q29378806 | APL Raffles | gross tonnage | 151963 | 169423 |
+| 9631993 | Q83489266 | APL Vanda | draught | 15.5 | 16 |
+| 9631993 | Q83489266 | APL Vanda | gross tonnage | 151963 | 169423 |
+| 9632002 | Q52380532 | APL Singapura | draught | 15.5 | 16 |
+| 9632002 | Q52380532 | APL Singapura | gross tonnage | 151963 | 169423 |
+| 9632014 | Q52380536 | APL Merlion | length | 368.5 | 397.88 |
+| 9632014 | Q52380536 | APL Merlion | draught | 15.5 | 16 |
+| 9632026 | Q83490438 | APL Fullerton | draught | 15.5 | 16 |
+| 9632026 | Q83490438 | APL Fullerton | gross tonnage | 151963 | 168423 |
+| 9632038 | Q83490519 | MOL Quintet | draught | 15.5 | 15.764 |
+| 9632038 | Q83490519 | MOL Quintet | gross tonnage | 151963 | 152350 |
 
 ## Ship details
 
@@ -41,43 +106,11 @@ Sources are the DNV Vessel Register (class society), US Coast Guard PSIX and EU 
 - **Bureau Veritas** was not used: its search needs a key from its own web page. Its ships rely on the Coast Guard and EU records.
 - **Builder:** yards without a clear Wikidata item are left out.
 
-### Where DNV disagrees with Wikidata
-
-Nothing was changed. DNV is the more authoritative source, so these are worth a look.
-
-| IMO | Item | Ship | Detail | Wikidata | DNV |
-|---|---|---|---|---|---|
-| 9214678 | Q10573165 | Stena Forecaster | length | 179.2 | 195.3 |
-| 9461881 | Q84257078 | APL Le Havre | length | 349 | 354.24 |
-| 9461893 | Q84257076 | APL Qingdao | length | 349 | 354.24 |
-| 9631955 | Q83493216 | APL Temasek | gross tonnage | 166253 | 169423 |
-| 9631979 | Q29378806 | APL Raffles | length | 369 | 397.56 |
-| 9631979 | Q29378806 | APL Raffles | length | 368.5 | 397.56 |
-| 9631979 | Q29378806 | APL Raffles | gross tonnage | 151963 | 169423 |
-| 9631981 | Q52380526 | APL Changi | length | 369 | 397.88 |
-| 9631981 | Q52380526 | APL Changi | gross tonnage | 151963 | 169423 |
-| 9631993 | Q83489266 | APL Vanda | length | 368.5 | 397.88 |
-| 9631993 | Q83489266 | APL Vanda | gross tonnage | 151963 | 169423 |
-| 9632002 | Q52380532 | APL Singapura | length | 368.5 | 397.56 |
-| 9632002 | Q52380532 | APL Singapura | gross tonnage | 151963 | 169423 |
-| 9632014 | Q52380536 | APL Merlion | length | 369 | 397.88 |
-| 9632014 | Q52380536 | APL Merlion | length | 368.5 | 397.88 |
-| 9632014 | Q52380536 | APL Merlion | gross tonnage | 151015 | 168423 |
-| 9632026 | Q83490438 | APL Fullerton | length | 368.5 | 397.88 |
-| 9632026 | Q83490438 | APL Fullerton | gross tonnage | 151963 | 168423 |
-| 9632040 | Q52380537 | APL Sentosa | gross tonnage | 151015 | 152350 |
-| 9729075 | Q84264158 | CMA CGM Rodolphe | gross tonnage | 95256 | 96223 |
-| 9729087 | Q84264160 | CMA CGM Carl Antoine | gross tonnage | 95256 | 96223 |
-| 9729099 | Q84264165 | CMA CGM Lisa Marie | gross tonnage | 95256 | 96223 |
-| 9729104 | Q84264166 | CMA CGM Jacques Joseph | gross tonnage | 95256 | 96223 |
-| 9729128 | Q84264173 | CMA CGM Jean Gabriel | gross tonnage | 95256 | 96223 |
-
 ## Judgement calls
 
 - **Which ships.** Those the EU MRV 2025 report lists under a CMA CGM company (CMA CGM SA, CMA Ships, CMA CGM International Shipping, CMA CGM Asia Shipping) and that carry a CMA CGM or APL name. That company is the ship manager in the ISM sense. I took it, together with the name, as enough for operator.
 - **Age of the evidence.** The report covers 2025. A tracker was used to check current names, but a ship could have left since.
 - **APL ships** in this batch get CMA CGM as operator, because that is the company the source names.
-- **12 ships keep a second operator** (CPO, Reederei Nord, Columbia, Seatrade, Zeaborn). These look like former managers or owners, but I have no end dates, so I left them.
 - **No start dates** on the new operator statements: the source gives none.
 - **Flags added** come from the EU MRV port of registry, DNV or the US Coast Guard.
 - **Coast Guard records** are used only where the newest certificate is from 2020 or later.
@@ -332,55 +365,28 @@ Equasis screenshots of the name, flag and company history (https://www.equasis.o
 | 8616283 | President Truman (Q52332709) | US Coast Guard says scrapped. The APL operator statement has no end date |
 | 9632038 | MOL Quintet (Q83490519) | Now APL Esplanade. Date of the rename |
 | 9597501 | APL Phoenix (Q116980528) | A tracker shows CMA CGM Phoenix, US flag. Date of the rename and flag change |
-| 9454436 | CMA CGM Marco Polo (Q761593) | Wikidata says United Kingdom, now Bahamas. Flag periods |
+| 9454436 | CMA CGM Marco Polo (Q761593) | The batch replaces United Kingdom with Bahamas on a Coast Guard record. Flag periods |
 
 ## Flags that look out of date
 
-Nothing in the batch changes these. A tracker (VesselFinder, a lead only) shows a different flag from Wikidata. Each needs a dated history (Equasis) before a new period can be written.
+The batch brings 34 of the 57 flags that looked out of date into line. A tracker (VesselFinder, a lead only) still shows a different flag for these. Each needs a dated history (Equasis).
 
-| IMO | Item | Current name | Wikidata flag | Tracker flag | EU MRV 2025 port |
+| IMO | Item | Current name | Wikidata flag after the batch | Tracker flag | EU MRV 2025 port |
 |---|---|---|---|---|---|
 | 9220861 | Q52350310 | CMA CGM SAHARA | The Bahamas | Morocco | TANGER |
-| 9234135 | Q84266016 | CMA CGM GUARANI | Brazil | Singapore | SINGAPORE |
-| 9246683 | Q84260670 | CMA CGM PARANAGUA | Liberia | Malta | Valletta |
-| 9294173 | Q84264432 | CMA CGM SAN ANTONIO | Marshall Islands | Malta | VALLETTA |
-| 9295218 | Q84264430 | CMA CGM NINGBO | United States | Malta | Valletta |
-| 9299630 | Q52355062 | CMA CGM NABUCCO | France | Cyprus | Limassol |
-| 9299642 | Q2931717 | CMA CGM FIDELIO | France | Malta | Valetta |
-| 9303780 | Q105303571 | CMA CGM NAVEGANTES | Liberia | Malta | Valetta |
 | 9315953 | Q84264489 | CMA CGM SYDNEY | Panama | Malta | Valletta |
 | 9322463 | Q105764485 | CMA CGM MARLIN | Italy | Malta | Valetta |
 | 9322475 | Q105764487 | CMA CGM BARRACUDA | Italy | Malta | – |
-| 9322487 | Q83631953 | CMA CGM DOLPHIN | Italy | Malta | Valletta |
-| 9322499 | Q52375687 | CMA CGM MANTA RAY | Italy | Malta | Valletta |
 | 9323481 | Q83638316 | CMA CGM ABIDJAN | Liberia | Malta | – |
-| 9348431 | Q105765396 | CMA CGM SAVANNAH | People's Republic of China | Malta | Valletta |
 | 9356696 | Q52377431 | CMA CGM F.SAGAN | Panama | Malta | VALLETTA |
 | 9357547 | Q84260098 | CMA CGM SAIGON | Liberia | Malta | VALLETTA |
-| 9362736 | Q84261635 | CMA CGM CEBU | Liberia | Malta | – |
-| 9363417 | Q105765964 | CMA CGM MONTREAL | The Bahamas | Malta | Valletta |
-| 9376892 | Q83641655 | CMA CGM NOUADHIBOU | Liberia | Malta | Valetta |
-| 9377133 | Q84261344 | CMA CGM SEMARANG | Panama | India | Valletta |
 | 9400291 | Q85981109 | CMA CGM OSAKA | Panama | Malta | Valetta |
-| 9410727 | Q2388024 | CMA CGM ANDROMEDA | United Kingdom | Malta | Valletta |
 | 9412830 | Q86059980 | CMA CGM SURABAYA | Panama | Malta | Valletta |
-| 9443463 | Q84262116 | CMA CGM LEBU | Hong Kong | Malta | Valletta |
-| 9449106 | Q84262061 | CMA CGM MENDELSSOHN | Liberia | India | Valletta |
-| 9450624 | Q105767912 | CMA CGM DALILA | France | Malta | VALLETTA |
 | 9450636 | Q105767913 | CMA CGM TITUS | France | Malta | VALLETTA |
-| 9454450 | Q5012848 | CMA CGM JULES VERNE | France | Malta | valletta |
 | 9461594 | Q52379356 | CMA CGM DAKHLA | Cyprus | Morocco | CASABLANCA |
 | 9471214 | Q84262120 | CMA CGM TARRAGONA | Israel | Malta | Valletta |
-| 9491628 | Q105769553 | CMA CGM MAPUTO | Liberia | Malta | VALLETTA |
-| 9550307 | Q117026164 | CMA CGM NACALA | Panama | Malta | Valletta |
-| 9596313 | Q84262771 | CMA CGM FUZHOU | Singapore | Malta | VALLETTA |
-| 9629380 | Q83642608 | CMA CGM TOKYO | Liberia | Malta | VALLETTA |
 | 9635652 | Q83638031 | CMA CGM VOLTAIRE | Liberia | Malta | – |
-| 9679892 | Q83638591 | CMA CGM CONGO | Liberia | Malta | – |
-| 9690092 | Q108769779 | CMA CGM ORANGE | Liberia | Malta | Valletta |
 | 9709192 | Q104034959 | CMA CGM CAYENNE | France | Malta | VALLETTA |
-| 9732606 | Q104036003 | CMA CGM YUKON | Marshall Islands | Malta | Valletta |
-| 9756092 | Q107073206 | CMA CGM WHITE | Liberia | Malta | Valletta |
 | 9776418 | Q50016014 | CMA CGM ST EXUPERY | France | Malta | Valetta |
 | 9809825 | Q104378566 | CMA CGM FORTDEFRANCE | France | Malta | VALLETTA |
 | 9809837 | Q104378567 | CMA CGM FORT ROYAL | France | Malta | VALLETTA |
@@ -388,12 +394,5 @@ Nothing in the batch changes these. A tracker (VesselFinder, a lead only) shows 
 | 9261906 | Q22248256 | CMACGM FORTSTE MARIE | France | Malta | VALLETTA |
 | 9809849 | Q104378568 | CCFORT SAINT CHARLES | France | Malta | – |
 | 9809851 | Q104378569 | CC FORT FLEUR DEPEE | France | Malta | VALLETTA |
-| 9301433 | Q84260816 | CMA CGM MALTA | Madeira | Malta | Valletta |
-| 9321902 | Q84264535 | CMA CGM ISKENDERUN | Madeira | Malta | Valetta |
-| 9344655 | Q84261227 | CMA CGM BALBOA | Liberia | Malta | Valletta |
-| 9347293 | Q84261241 | CMA CGM DAVAO | Liberia | Malta | Valletta |
-| 9365790 | Q5012847 | CMA CGM BUTTERFLY | Germany | Bahamas | Nassau |
 | 9365805 | Q83578120 | CMA CGM IVANHOE | Germany | Malta | VALLETTA |
-| 9445576 | Q84262071 | CMA CGM DEBUSSY | Liberia | Malta | Valletta |
-| 9690107 | Q108377129 | CMA CGM RED | Liberia | Malta | Valletta |
 | 9454448 | Q5012846 | CMA CGM VON HUMBOLD | United Kingdom | Malta | valletta |
