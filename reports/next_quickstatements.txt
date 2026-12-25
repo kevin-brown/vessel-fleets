@@ -1,3 +1,0 @@
-Q18763139|P587|"244110544"|P580|+2023-11-07T00:00:00Z/11|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1745871"|S1476|en:"ITU MARS Ship Station Particulars: STENA FORETELLER (call sign PHCS)"|S813|+2026-12-25T00:00:00Z/11
-Q6718232|P587|"219029263"|P580|+2021-07-00T00:00:00Z/10|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1424118"|S1476|en:"ITU MARS Ship Station Particulars: STENA SCANDICA (call sign OZNO2)"|S813|+2026-12-25T00:00:00Z/11
-Q6718229|P587|"219029947"|P580|+2022-01-00T00:00:00Z/10|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1482392"|S1476|en:"ITU MARS Ship Station Particulars: STENA BALTICA (call sign OZDR2)"|S813|+2026-12-25T00:00:00Z/11
