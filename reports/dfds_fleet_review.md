@@ -1,5 +1,9 @@
 # DFDS fleet: what is left
 
+## Run the batch
+
+`reports/next_quickstatements.txt` has 13 commands. The tables below assume it has been run. Send me the batch link afterwards.
+
 ## Ships missing information
 
 Values shown are already on Wikidata but have no source. Entries with no value are missing.
@@ -8,29 +12,22 @@ Values shown are already on Wikidata but have no source. Entries with no value a
 |---|---|---|
 | Princess Seaways | [8502391](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8502391) | port Hamburg, Devonport, Bergen |
 | King Seaways | [8502406](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8502406) | port Trelleborg, Morlaix |
-| Transporter | [8820858](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8820858) | former MMSI 225456000 |
 | Patria Seaways | [8917390](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8917390) | builder Fosen Yard; former operator Stena Line |
-| Caesarea Trader | [9117985](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9117985) | former MMSI 309536000 |
-| Eos | [9132014](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9132014) | former MMSI 230368000 |
-| Tarifa Jet | [9150999](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9150999) | former MMSI 209375000 |
 | Britannia Seaways | [9153032](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9153032) | former operator DFDS Tor Line |
-| Botnia Seaways | [9192129](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9192129) | port; former call sign LYTB; former MMSI 277399000; yard no. JLZ98-0701; former operator DFDS Tor Line, Finnlines |
-| Sirena Seaways | [9212163](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9212163) | former MMSI 226338000; former operator Brittany Ferries, DFDS Seaways, DFDS Tor Line |
+| Botnia Seaways | [9192129](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9192129) | port; yard no. JLZ98-0701; former operator DFDS Tor Line, Finnlines |
+| Sirena Seaways | [9212163](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9212163) | former operator Brittany Ferries, DFDS Seaways, DFDS Tor Line |
 | Gallipoli Seaways | [9215476](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9215476) | length |
 | Côte des Dunes | [9232527](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9232527) | builder Aker Finnyards; former owner SeaFrance |
 | Artemis Seaways | [9293428](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9293428) | length; former operator U.N. Ro-Ro |
 | Côte des Flandres | [9305843](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9305843) | former owner MyFerryLink, SeaFrance |
 | Ficaria Seaways | [9320568](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9320568) | former operator DFDS Tor Line |
-| Corbière Seaways | [9323699](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9323699) | former call sign SBCT; former MMSI 220378000; former operator Bornholmertrafikken A/S; check call sign: ITU has MUAB5, Equasis MAUB5 |
+| Corbière Seaways | [9323699](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9323699) | former operator Bornholmertrafikken A/S; check call sign: ITU has MUAB5, Equasis MAUB5 |
 | Sumela Seaways | [9356749](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9356749) | length 223.3 |
 | Myra Seaways | [9422122](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9422122) | length 223.3 |
-| Regina Seaways | [9458535](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9458535) | former call sign ICMO |
 | Ark Germania | [9609952](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9609952) | yard no. |
-| Levante Jet | [9722819](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9722819) | former MMSI 431006416 |
-| Acacia Seaways | [9809112](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9809112) | former call sign TCA4440 |
 | Luna Seaways | [9851048](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9851048) | yard no. 18121010; builder CSSC Offshore & Marine Engineering Company |
 | Côte d'Opale | [9858321](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9858321) | yard no. W0268; builder China Merchants Jinling Shipyard (Weihai) |
-| Begonia Seaways | [9262089](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9262089) | former call sign SCDH; former operator DFDS Tor Line |
+| Begonia Seaways | [9262089](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9262089) | former operator DFDS Tor Line |
 
 ## Owner not added
 
