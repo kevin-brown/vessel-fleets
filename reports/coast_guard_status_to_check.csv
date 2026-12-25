@@ -1,0 +1,116 @@
+qid,name,hull,class,why
+Q7866228,USCGC Reliance,,210-ft Reliance class,in service or retired not known
+Q7866283,USCGC Vigilant,,210-ft Reliance class,in service or retired not known
+Q7865992,USCGC Active,,210-ft Reliance class,in service or retired not known
+Q7866230,USCGC Resolute,,210-ft Reliance class,in service or retired not known
+Q7866279,USCGC Valiant,,210-ft Reliance class,in service or retired not known
+Q7866046,USCGC Courageous,,210-ft Reliance class,in service or retired not known
+Q7866252,USCGC Steadfast,,210-ft Reliance class,in service or retired not known
+Q7866053,USCGC Dauntless,,210-ft Reliance class,in service or retired not known
+Q7866280,USCGC Venturous,,210-ft Reliance class,in service or retired not known
+Q7866057,USCGC Dependable,,210-ft Reliance class,in service or retired not known
+Q7866285,USCGC Vigorous,,210-ft Reliance class,in service or retired not known
+Q7866073,USCGC Durable,,210-ft Reliance class,in service or retired not known
+Q7866056,USCGC Decisive,,210-ft Reliance class,in service or retired not known
+Q11679940,USCGC Alert,,210-ft Reliance class,in service or retired not known
+Q7866135,USCGC Manowar,,87-ft Marine Protector class,in service or retired not known
+Q7866272,USCGC Tern,,87-ft Marine Protector class,in service or retired not known
+Q18148683,USCGC Halibut,,87-ft Marine Protector class,in service or retired not known
+Q30602468,USCGC Sea Otter,,87-ft Marine Protector class,in service or retired not known
+Q65059235,USCGC Yellowfin,,87-ft Marine Protector class,in service or retired not known
+Q7866016,USCGC Blue Shark,,87-ft Marine Protector class,in service or retired not known
+Q7866064,USCGC Dorado,,87-ft Marine Protector class,in service or retired not known
+Q22059300,USCGC Marlin,,87-ft Marine Protector class,in service or retired not known
+Q22935785,USCGC Sockeye,,87-ft Marine Protector class,in service or retired not known
+Q30602556,USCGC Sea Devil,,87-ft Marine Protector class,in service or retired not known
+Q60746878,USCGC Sea Dragon,,87-ft Marine Protector class,"reported retired 2024, not recorded"
+Q75341022,USCGC Cochito,,87-ft Marine Protector class,in service or retired not known
+Q107630654,USCGC Terrapin,,87-ft Marine Protector class,in service or retired not known
+Q7866258,USCGC Swivel,,65-ft small harbor tug,in service or retired not known
+Q7866032,USCGC Catenary,,65-ft small harbor tug,in service or retired not known
+Q16199627,USCGC Bitt,,65-ft small harbor tug,in service or retired not known
+Q7866015,USCGC Bollard,,65-ft small harbor tug,in service or retired not known
+new,USCGC Capstan,WYTL-65601,65-ft small harbor tug,in service or retired not known
+new,USCGC Chock,WYTL-65602,65-ft small harbor tug,in service or retired not known
+new,USCGC Tackle,WYTL-65604,65-ft small harbor tug,in service or retired not known
+new,USCGC Towline,WYTL-65605,65-ft small harbor tug,in service or retired not known
+new,USCGC Bridle,WYTL-65607,65-ft small harbor tug,in service or retired not known
+new,USCGC Pendant,WYTL-65608,65-ft small harbor tug,in service or retired not known
+new,USCGC Shackle,WYTL-65609,65-ft small harbor tug,in service or retired not known
+new,USCGC Hawser,WYTL-65610,65-ft small harbor tug,in service or retired not known
+new,USCGC Line,WYTL-65611,65-ft small harbor tug,in service or retired not known
+new,USCGC Wire,WYTL-65612,65-ft small harbor tug,in service or retired not known
+new,USCGC Cleat,WYTL-65615,65-ft small harbor tug,in service or retired not known
+new,USCGC Cimarron,WLR-65502,65-ft river buoy tender,in service or retired not known
+new,USCGC Obion,WLR-65503,65-ft river buoy tender,in service or retired not known
+new,USCGC Scioto,WLR-65504,65-ft river buoy tender,in service or retired not known
+new,USCGC Osage,WLR-65505,65-ft river buoy tender,in service or retired not known
+new,USCGC Sangamon,WLR-65506,65-ft river buoy tender,in service or retired not known
+new,USCGC Bayberry,WLI-65400,65-ft inland buoy tender,in service or retired not known
+new,USCGC Blackberry,WLI-65303,65-ft inland buoy tender,in service or retired not known
+new,USCGC Chokeberry,WLI-65304,65-ft inland buoy tender,in service or retired not known
+new,USCGC Loganberry,WLI-65305,65-ft inland buoy tender,in service or retired not known
+new,USCGC Anvil,WLIC-75301,75-ft inland construction tender,in service or retired not known
+new,USCGC Hammer,WLIC-75302,75-ft inland construction tender,in service or retired not known
+new,USCGC Sledge,WLIC-75303,75-ft inland construction tender,in service or retired not known
+new,USCGC Mallet,WLIC-75304,75-ft inland construction tender,in service or retired not known
+new,USCGC Vise,WLIC-75305,75-ft inland construction tender,in service or retired not known
+new,USCGC Clamp,WLIC-75306,75-ft inland construction tender,in service or retired not known
+new,USCGC Wedge,WLIC-75307,75-ft inland construction tender,in service or retired not known
+new,USCGC Spike,WLIC-75308,75-ft inland construction tender,in service or retired not known
+new,USCGC Hatchet,WLIC-75309,75-ft inland construction tender,in service or retired not known
+new,USCGC Axe,WLIC-75310,75-ft inland construction tender,in service or retired not known
+new,CG 25357,25357,boat,"only in PSIX, which keeps old records"
+new,CG 25468,25468,boat,"only in PSIX, which keeps old records"
+new,CG 25469,25469,boat,"only in PSIX, which keeps old records"
+new,CG 25639,25639,boat,"only in PSIX, which keeps old records"
+new,CG 25657,25657,boat,"only in PSIX, which keeps old records"
+new,CG 25692,25692,boat,"only in PSIX, which keeps old records"
+new,CG 25695,25695,boat,"only in PSIX, which keeps old records"
+new,CG 25704,25704,boat,"only in PSIX, which keeps old records"
+new,CG 25728,25728,boat,"only in PSIX, which keeps old records"
+new,CG 25737,25737,boat,"only in PSIX, which keeps old records"
+new,CG 25838,25838,boat,"only in PSIX, which keeps old records"
+new,CG 29141,29141,boat,"only in PSIX, which keeps old records"
+new,CG 29221,29221,boat,"only in PSIX, which keeps old records"
+new,CG 29225,29225,boat,"only in PSIX, which keeps old records"
+new,CG 29265,29265,boat,"only in PSIX, which keeps old records"
+new,CG 29357,29357,boat,"only in PSIX, which keeps old records"
+new,CG 29358,29358,boat,"only in PSIX, which keeps old records"
+new,CG 29444,29444,boat,"only in PSIX, which keeps old records"
+new,CG 29446,29446,boat,"only in PSIX, which keeps old records"
+new,CG 29462,29462,boat,"only in PSIX, which keeps old records"
+new,CG 33122,33122,boat,"only in PSIX, which keeps old records"
+new,CG 33124,33124,boat,"only in PSIX, which keeps old records"
+new,CG 33135,33135,boat,"only in PSIX, which keeps old records"
+new,CG 33137,33137,boat,"only in PSIX, which keeps old records"
+new,CG 45610,45610,boat,"only in PSIX, which keeps old records"
+new,CG 45611,45611,boat,"only in PSIX, which keeps old records"
+new,CG 45644,45644,boat,"only in PSIX, which keeps old records"
+new,CG 45741,45741,boat,"only in PSIX, which keeps old records"
+new,CG 45748,45748,boat,"only in PSIX, which keeps old records"
+new,CG 47228,47228,boat,"only in PSIX, which keeps old records"
+new,CG 47291,47291,boat,"only in PSIX, which keeps old records"
+new,CG 47301,47301,boat,"only in PSIX, which keeps old records"
+new,CG 47316,47316,boat,"only in PSIX, which keeps old records"
+new,CG 49401,49401,boat,"only in PSIX, which keeps old records"
+new,CG 49403,49403,boat,"only in PSIX, which keeps old records"
+new,CG 49404,49404,boat,"only in PSIX, which keeps old records"
+new,CG 49413,49413,boat,"only in PSIX, which keeps old records"
+new,CG 55106,55106,boat,"only in PSIX, which keeps old records"
+new,CG 55107,55107,boat,"only in PSIX, which keeps old records"
+new,CG 55114,55114,boat,"only in PSIX, which keeps old records"
+new,CG 55117,55117,boat,"only in PSIX, which keeps old records"
+new,CG 255001,255001,boat,"only in PSIX, which keeps old records"
+new,CG 255002,255002,boat,"only in PSIX, which keeps old records"
+new,CG 255004,255004,boat,"only in PSIX, which keeps old records"
+new,CG 255021,255021,boat,"only in PSIX, which keeps old records"
+new,CG 255031,255031,boat,"only in PSIX, which keeps old records"
+new,CG 255091,255091,boat,"only in PSIX, which keeps old records"
+new,CG 255903,255903,boat,"only in PSIX, which keeps old records"
+new,CG 33120,33120,boat,"only in PSIX, which keeps old records"
+new,CG 33139,33139,boat,"only in PSIX, which keeps old records"
+new,CG 33142,33142,boat,"only in PSIX, which keeps old records"
+new,CG 47205,47205,boat,"only in PSIX, which keeps old records"
+Q7866161,USCGC Mustang,WPB-1310,110-ft Island class,"reported retired 2025, not recorded"
+Q16202112,USCGC Liberty,WPB-1334,110-ft Island class,"reported retired 2025, not recorded"

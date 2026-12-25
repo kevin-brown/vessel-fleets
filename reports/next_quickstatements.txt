@@ -4539,3 +4539,274 @@ LAST|P137|Q11224|S854|"https://www.vesselfinder.com/vessels?name=CG+49"|S1476|en
 LAST|P8047|Q30|S854|"https://www.vesselfinder.com/vessels?name=CG+49"|S1476|en:"VesselFinder vessel search: CG 49423 (MMSI 369494423)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"CG 49423"|S854|"https://www.vesselfinder.com/vessels?name=CG+49"|S1476|en:"VesselFinder vessel search: CG 49423 (MMSI 369494423)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P587|"369494423"|S854|"https://www.vesselfinder.com/vessels?name=CG+49"|S1476|en:"VesselFinder vessel search: CG 49423 (MMSI 369494423)"|S813|+2026-12-25T00:00:00Z/11
+Q7866228|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+Q7866283|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+Q7865992|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+Q7866230|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+Q7866279|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+Q7866046|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+Q7866252|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+Q7866053|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+Q7866280|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+Q7866057|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+Q7866285|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+Q7866073|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+Q7866056|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+Q11679940|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+Q7866135|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+Q7866272|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+Q18148683|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+Q30602468|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+Q65059235|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+Q7866016|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+Q7866064|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+Q22059300|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+Q22935785|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+Q30602556|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+Q60746878|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+Q75341022|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+Q107630654|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+Q7866258|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+Q7866032|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+Q16199627|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+Q7866015|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"USCGC Capstan"
+LAST|Den|"United States Coast Guard cutter WYTL-65601"
+LAST|Aen|"USCGC Capstan (WYTL-65601)"
+LAST|P31|Q683363|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"USCGC Capstan"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"USCGC Chock"
+LAST|Den|"United States Coast Guard cutter WYTL-65602"
+LAST|Aen|"USCGC Chock (WYTL-65602)"
+LAST|P31|Q683363|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"USCGC Chock"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"USCGC Tackle"
+LAST|Den|"United States Coast Guard cutter WYTL-65604"
+LAST|Aen|"USCGC Tackle (WYTL-65604)"
+LAST|P31|Q683363|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"USCGC Tackle"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"USCGC Towline"
+LAST|Den|"United States Coast Guard cutter WYTL-65605"
+LAST|Aen|"USCGC Towline (WYTL-65605)"
+LAST|P31|Q683363|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"USCGC Towline"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"USCGC Bridle"
+LAST|Den|"United States Coast Guard cutter WYTL-65607"
+LAST|Aen|"USCGC Bridle (WYTL-65607)"
+LAST|P31|Q683363|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"USCGC Bridle"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"USCGC Pendant"
+LAST|Den|"United States Coast Guard cutter WYTL-65608"
+LAST|Aen|"USCGC Pendant (WYTL-65608)"
+LAST|P31|Q683363|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"USCGC Pendant"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"USCGC Shackle"
+LAST|Den|"United States Coast Guard cutter WYTL-65609"
+LAST|Aen|"USCGC Shackle (WYTL-65609)"
+LAST|P31|Q683363|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"USCGC Shackle"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"USCGC Hawser"
+LAST|Den|"United States Coast Guard cutter WYTL-65610"
+LAST|Aen|"USCGC Hawser (WYTL-65610)"
+LAST|P31|Q683363|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"USCGC Hawser"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"USCGC Line"
+LAST|Den|"United States Coast Guard cutter WYTL-65611"
+LAST|Aen|"USCGC Line (WYTL-65611)"
+LAST|P31|Q683363|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"USCGC Line"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"USCGC Wire"
+LAST|Den|"United States Coast Guard cutter WYTL-65612"
+LAST|Aen|"USCGC Wire (WYTL-65612)"
+LAST|P31|Q683363|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"USCGC Wire"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"USCGC Cleat"
+LAST|Den|"United States Coast Guard cutter WYTL-65615"
+LAST|Aen|"USCGC Cleat (WYTL-65615)"
+LAST|P31|Q683363|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"USCGC Cleat"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"USCGC Cimarron"
+LAST|Den|"United States Coast Guard cutter WLR-65502"
+LAST|Aen|"USCGC Cimarron (WLR-65502)"
+LAST|P31|Q683363|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"USCGC Cimarron"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"USCGC Obion"
+LAST|Den|"United States Coast Guard cutter WLR-65503"
+LAST|Aen|"USCGC Obion (WLR-65503)"
+LAST|P31|Q683363|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"USCGC Obion"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"USCGC Scioto"
+LAST|Den|"United States Coast Guard cutter WLR-65504"
+LAST|Aen|"USCGC Scioto (WLR-65504)"
+LAST|P31|Q683363|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"USCGC Scioto"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"USCGC Osage"
+LAST|Den|"United States Coast Guard cutter WLR-65505"
+LAST|Aen|"USCGC Osage (WLR-65505)"
+LAST|P31|Q683363|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"USCGC Osage"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"USCGC Sangamon"
+LAST|Den|"United States Coast Guard cutter WLR-65506"
+LAST|Aen|"USCGC Sangamon (WLR-65506)"
+LAST|P31|Q683363|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"USCGC Sangamon"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"USCGC Bayberry"
+LAST|Den|"United States Coast Guard cutter WLI-65400"
+LAST|Aen|"USCGC Bayberry (WLI-65400)"
+LAST|P31|Q683363|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"USCGC Bayberry"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"USCGC Blackberry"
+LAST|Den|"United States Coast Guard cutter WLI-65303"
+LAST|Aen|"USCGC Blackberry (WLI-65303)"
+LAST|P31|Q683363|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"USCGC Blackberry"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"USCGC Chokeberry"
+LAST|Den|"United States Coast Guard cutter WLI-65304"
+LAST|Aen|"USCGC Chokeberry (WLI-65304)"
+LAST|P31|Q683363|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"USCGC Chokeberry"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"USCGC Loganberry"
+LAST|Den|"United States Coast Guard cutter WLI-65305"
+LAST|Aen|"USCGC Loganberry (WLI-65305)"
+LAST|P31|Q683363|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"USCGC Loganberry"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"USCGC Anvil"
+LAST|Den|"United States Coast Guard cutter WLIC-75301"
+LAST|Aen|"USCGC Anvil (WLIC-75301)"
+LAST|P31|Q683363|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"USCGC Anvil"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"USCGC Hammer"
+LAST|Den|"United States Coast Guard cutter WLIC-75302"
+LAST|Aen|"USCGC Hammer (WLIC-75302)"
+LAST|P31|Q683363|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"USCGC Hammer"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"USCGC Sledge"
+LAST|Den|"United States Coast Guard cutter WLIC-75303"
+LAST|Aen|"USCGC Sledge (WLIC-75303)"
+LAST|P31|Q683363|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"USCGC Sledge"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"USCGC Mallet"
+LAST|Den|"United States Coast Guard cutter WLIC-75304"
+LAST|Aen|"USCGC Mallet (WLIC-75304)"
+LAST|P31|Q683363|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"USCGC Mallet"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"USCGC Vise"
+LAST|Den|"United States Coast Guard cutter WLIC-75305"
+LAST|Aen|"USCGC Vise (WLIC-75305)"
+LAST|P31|Q683363|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"USCGC Vise"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"USCGC Clamp"
+LAST|Den|"United States Coast Guard cutter WLIC-75306"
+LAST|Aen|"USCGC Clamp (WLIC-75306)"
+LAST|P31|Q683363|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"USCGC Clamp"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"USCGC Wedge"
+LAST|Den|"United States Coast Guard cutter WLIC-75307"
+LAST|Aen|"USCGC Wedge (WLIC-75307)"
+LAST|P31|Q683363|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"USCGC Wedge"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"USCGC Spike"
+LAST|Den|"United States Coast Guard cutter WLIC-75308"
+LAST|Aen|"USCGC Spike (WLIC-75308)"
+LAST|P31|Q683363|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"USCGC Spike"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"USCGC Hatchet"
+LAST|Den|"United States Coast Guard cutter WLIC-75309"
+LAST|Aen|"USCGC Hatchet (WLIC-75309)"
+LAST|P31|Q683363|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"USCGC Hatchet"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"USCGC Axe"
+LAST|Den|"United States Coast Guard cutter WLIC-75310"
+LAST|Aen|"USCGC Axe (WLIC-75310)"
+LAST|P31|Q683363|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"USCGC Axe"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11

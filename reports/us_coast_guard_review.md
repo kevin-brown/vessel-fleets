@@ -6,8 +6,8 @@
 
 | Part | Count | Source |
 |---|---|---|
-| Coast Guard added as operator, existing cutters | 50 | PSIX 22; Coast Guard history office cutter list 28 |
-| New cutter items | 10 | Cutter list |
+| Coast Guard added as operator, existing cutters | 81 | PSIX 22; Coast Guard history office cutter list 59 |
+| New cutter items | 40 | Cutter list |
 | New boat items | 496 | VesselFinder 402 (you approved it as a reference); PSIX 94 |
 
 - The cutter list mixes retired and serving ships without marking which. Current service rests
@@ -50,12 +50,14 @@ Thunder Bay, most 75-ft and 65-ft tenders, and most 65-ft tugs.
 Flags, owners, names and history. Decommissioned 210-ft and 87-ft cutters were not sorted
 from active ones.
 
-## Left out
+## Retired or not
 
-- 210-ft Reliance, 87-ft Marine Protector and 65-ft tugs: some are retired and the sources
-  do not say which.
-- 65-ft tenders.
-- Boats with no record in PSIX or on VesselFinder.
+Ships of unknown status are included, at your request, and will show as current.
+`coast_guard_status_to_check.csv` lists the 115 to verify: the classes with known or
+likely retirements, the PSIX-only boats, and Mustang and Liberty.
+
+Still left out: cutter classes that are long retired (for example the Hamilton and Island
+classes), and boats with no record in PSIX or on VesselFinder.
 
 ## Scraper
 
@@ -65,5 +67,5 @@ later commissioning.
 
 ## Questions for you
 
-1. Which 87-ft, 210-ft and 65-ft cutters are still in service? A current Coast Guard list, or
-   screenshots of its unit pages, would settle it.
+1. A current Coast Guard list, or screenshots of its unit pages, would settle the statuses
+   in coast_guard_status_to_check.csv.
