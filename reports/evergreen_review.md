@@ -153,6 +153,110 @@ official name. Counts: DWT 52, Yard no. 45, Builder 26, Port 15, Length 14, Buil
 | Taurus | 9728942 | Q83649413 | MMSI |
 | Uni-Phoenix | 9202170 | Q117021857 | Call sign, Builder, Yard no. |
 
+## Class register for each ship
+Matched by IMO number against the IACS "ships in class" files of 2026-12-04, 11 and 17. None of
+these ships is classed by Bureau Veritas.
+
+### Fleet (70)
+| Ship | IMO | Class register |
+|---|---|---|
+| Ever Acme | 9943267 | ABS |
+| Ever Aeon | 9943279 | ABS |
+| Ever Ally | 9975791 | ABS |
+| Ever Alot | 9893955 | ABS |
+| Ever Aria | 9909132 | ABS |
+| Ever Birth | 9786956 | ABS |
+| Ever Eco | 1025203 | ABS |
+| Ever Edit | 1025239 | ABS |
+| Ever Elite | 9241281 | ABS |
+| Ever Envoy | 9241308 | ABS |
+| Ever Eon | 1025215 | ABS |
+| Ever Excel | 9241322 | ABS |
+| Ever Faith | 9850525 | ABS |
+| Ever Forever | 9850575 | ABS |
+| Ever Gentle | 9820922 | ABS |
+| Ever Given | 9811000 | ABS |
+| Ever Golden | 9811012 | ABS |
+| Ever Goods | 9810991 | ABS |
+| Ever Lawful | 9595498 | ABS |
+| Ever Legion | 9604110 | ABS |
+| Ever Living | 9629031 | ABS |
+| Ever Lucent | 9629067 | ABS |
+| Ever Mega | 9935260 | ABS |
+| Ever Mercy | 9935325 | ABS |
+| Ever Strong | 9300441 | ABS |
+| Ital Bonny | 9786970 | ABS |
+| Ital Bonus | 9786994 | ABS |
+| Ital Way | 9950789 | ABS |
+| Ital Wit | 9950791 | ABS |
+| Uni-Phoenix | 9202170 | ABS |
+| Ever Aim | 9893917 | ClassNK |
+| Ever Alp | 9893929 | ClassNK |
+| Ever Arm | 9893931 | ClassNK |
+| Ever Art | 9893943 | ClassNK |
+| Ever Champ | 9950765 | ClassNK |
+| Ever Chart | 9950777 | ClassNK |
+| Ever Compose | 9913810 | ClassNK |
+| Ever Core | 9875070 | ClassNK |
+| Ever Globe | 9786841 | ClassNK |
+| Ever Grade | 9820855 | ClassNK |
+| Ever Logic | 9604081 | ClassNK |
+| Ever Meed | 9935258 | ClassNK |
+| Ever Muse | 9935349 | ClassNK |
+| Ever Pride | 9249233 | ClassNK |
+| Ever Top | 9665619 | ClassNK |
+| IMO 9787003 | 9787003 | ClassNK |
+| Ever Cozy | 9904510 | ClassNK, RINA |
+| Arkadia | 9226815 | DNV |
+| Talos | 9728930 | DNV |
+| Taurus | 9728942 | DNV |
+| Theseus | 9728954 | DNV |
+| Titan | 9728928 | DNV |
+| Triton | 9728916 | DNV |
+| Ever Ace | 9893890 | Lloyd's Register |
+| Ever Act | 9893905 | Lloyd's Register |
+| Ever Apex | 9893979 | Lloyd's Register |
+| Ever Atop | 9893993 | Lloyd's Register |
+| Ever Fortune | 9850563 | Lloyd's Register |
+| Ever Forward | 9850551 | Lloyd's Register |
+| Ever Frank | 9850587 | Lloyd's Register |
+| Ever Genius | 9786815 | Lloyd's Register |
+| Ever Glory | 9786839 | Lloyd's Register |
+| Ever Lenient | 9604146 | Lloyd's Register |
+| Ever Lifting | 9629122 | Lloyd's Register |
+| Ever Loading | 9629081 | Lloyd's Register |
+| Ever Mass | 9935234 | Lloyd's Register |
+| Ever Smile | 9300415 | Lloyd's Register |
+| Ever Given | 8320901 | Not in IACS class |
+| Ever Greet | 8204523 | Not in IACS class |
+| Ever Level | 7900819 | Not in IACS class |
+
+### Left out of the fleet (22)
+| Ship | IMO | Class register |
+|---|---|---|
+| Ever Eagle | 9241310 | ABS |
+| Ever Focus | 9850537 | ABS |
+| Ever Govern | 9832717 | ABS |
+| Ever Legend | 9604093 | ABS |
+| Ever Lively | 9604134 | ABS |
+| Ever Lovely | 9629110 | ABS |
+| Ever Salute | 9300477 | ABS |
+| Ever Steady | 9300439 | ABS |
+| Ever Summit | 9300453 | ABS |
+| Ever Gifted | 9786827 | ClassNK |
+| Ever Greet | 9832729 | ClassNK |
+| Ever Laden | 9595448 | ClassNK |
+| Ever Lotus | 9604122 | ClassNK |
+| Ever Loyal | 9604158 | ClassNK |
+| Ever Lucky | 9604172 | ClassNK |
+| Ever Safety | 9300465 | ClassNK |
+| Ever Superb | 9300427 | ClassNK |
+| Ever Useful | 9168879 | ClassNK |
+| Ever Liberal | 9604160 | Lloyd's Register |
+| Ever Linking | 9629043 | Lloyd's Register |
+| Ever Shine | 9300386 | Lloyd's Register |
+| Ever Sigma | 9300398 | Lloyd's Register |
+
 ## Screenshot list, by register
 Capture each ship's particulars page: name, IMO, flag, port, call sign, tonnage, deadweight,
 length, build date, builder and yard number. Search by IMO number. A register may not show
