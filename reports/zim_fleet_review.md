@@ -10,12 +10,12 @@ On all 45, the English label, official name, current flag and ZIM operator state
 
 ## Follow-up batch
 
-`reports/next_quickstatements.txt` has 124 commands for what the audit found:
+`reports/next_quickstatements.txt` has 139 commands for what the audit found:
 
 - **Old names in other languages:** Norwegian, German and Papiamento labels still showed former names.
 - **Home ports:** ZIM Australia, ZIM New Zealand and ZIM Asia still showed Singapore or Majuro, and ZIM Virginia had none. Sources for Monrovia are also added to Tianjin, Antwerp, Ningbo and San Diego. All from EU MRV.
 - **Ranks:** eight preferred statements on Four Star, ZIM China and ZIM America go back to normal. Nothing in the batch is set to preferred. The overall lengths of ZIM China and ZIM America also get a dated DNV reference, so the fleet CSV still picks them.
-- **Conflicting figures:** sourced figures that differ from Wikidata's, listed below.
+- **Conflicting figures:** sourced figures that differ from Wikidata's are added, and 15 unsourced ones they disagree with are removed. All are listed below.
 - **Korean Register:** particulars, build dates and yard numbers for Antwerp and San Diego, from your screenshots.
 - **Coast Guard particulars:** length, beam, tonnage, build year and some references the earlier batch missed.
 
@@ -54,45 +54,44 @@ Also open:
 
 ### Figures that disagree
 
-The follow-up batch adds each sourced figure with its reference. Nothing is removed.
+Where a figure with a source disagrees with one without, the follow-up batch removes the unsourced one:
 
-Where Wikidata's figure has no reference, the sourced one is added beside it, both at normal rank:
-
-| Ship | Field | Unsourced | Sourced | Source |
-|---|---|---|---|---|
-| Charleston | length (m) | 335.6 | 335.63 | Bureau Veritas |
-| Charleston | deadweight | 102,376 | 102,517 | Bureau Veritas |
-| ZIM Atlantic | length (m) | 262 | 262.06 | DNV |
-| ZIM Vietnam | draught (m) | 14 | 16 | DNV |
-| ZIM Vietnam | deadweight | 81,353 | 101,939 | DNV |
-| Vela | draught (m) | 12.6 | 13.44 | DNV |
-| Vela | deadweight | 50,420.12 | 56,535 | DNV |
-| Vela | beam (m) | 32.31 | 32.25 | DNV |
-| ZIM Iberia | beam (m) | 32.35 | 32.25 | DNV |
-| ZIM Pacific | beam (m) | 32.25 | 32.2 and 32 | DNV, Coast Guard |
-| ZIM New Zealand | length (m) | 148.5 | 149.6 | Coast Guard |
-| ZIM Virginia | length (m) | 293 | 294.13 | Coast Guard |
-| ZIM Australia | length (m) | 148.53 | 149.6 | Coast Guard |
-| Ningbo | gross tonnage | 91,158 | 91,092 | Coast Guard |
-| San Diego | gross tonnage | 91,158 | 91,092 | Coast Guard, Korean Register |
-| San Diego | deadweight | 108,464 | 108,574 | Korean Register, Coast Guard |
-| San Diego | length (m) | 334 | 333.97 | Korean Register |
-| Antwerp | deadweight | 116,294.9 | 116,440 | Korean Register |
-| Antwerp | draught (m) | 15 | 15.021 | Korean Register |
-| Antwerp | gross tonnage | 114,044 (matches the Coast Guard) | 113,980 | Korean Register |
-
-Where both figures have a reference, both stay at normal rank:
-
-| Ship | Field | On Wikidata (its source) | Added (source) |
+| Ship | Field | Removed (no source) | Kept (source) |
 |---|---|---|---|
-| Shenzhen | gross tonnage | 91,621 (Port of Hamburg) | 91,761 (Bureau Veritas) |
-| Vulpecula | draught (m) | 12.6 (Port of Hamburg) | 13.44 (DNV) |
-| ZIM China | deadweight | 51,773 (DNV) | 51,733 (DNV) |
-| ZIM America | draught (m) | 14 (DNV) | 16 (DNV) |
-| ZIM America | deadweight | 81,142 (DNV) | 101,872 (DNV) |
-| Tianjin | gross tonnage | 107,940 (already referenced) | 113,980 (Coast Guard) |
+| ZIM New Zealand | length (m) | 148.5 | 149.6 (Coast Guard) |
+| Charleston | length (m) | 335.6 | 335.63 (Bureau Veritas) |
+| Charleston | deadweight | 102,376 | 102,517 (Bureau Veritas) |
+| ZIM Virginia | length (m) | 293 | 294.13 (Coast Guard) |
+| ZIM Atlantic | length (m) | 262 | 262.06 (DNV) |
+| ZIM Vietnam | deadweight | 81,353 | 101,939 (DNV) |
+| ZIM Australia | length (m) | 148.53 | 149.6 (Coast Guard) |
+| ZIM Iberia | beam (m) | 32.35 | 32.25 (DNV) |
+| ZIM Pacific | beam (m) | 32.25 | 32.2 (DNV); 32 (Coast Guard) |
+| Vela | beam (m) | 32.31 | 32.25 (DNV) |
+| Antwerp | draught (m) | 15 | 15.021 (Korean Register) |
+| Antwerp | deadweight | 116,294.9 | 116,440 (Korean Register) |
+| Ningbo | gross tonnage | 91,158 | 91,092 (Coast Guard) |
+| San Diego | gross tonnage | 91,158 | 91,092 (Coast Guard, Korean Register) |
+| San Diego | deadweight | 108,464 | 108,574 (Korean Register) |
 
-- **Two DNV figures for one field:** on ZIM China and ZIM America the older statement cites the same DNV page that now shows a different figure. You may want to deprecate the older one.
+Where both figures have a source, both stay:
+
+| Ship | Field | Figures (source) |
+|---|---|---|
+| ZIM Vietnam | draught (m) | 14 (Coast Guard); 16 (DNV) |
+| Shenzhen | gross tonnage | 91,621 (Port of Hamburg); 91,761 (Bureau Veritas) |
+| Tianjin | gross tonnage | 107,940 (Port of Hamburg); 113,980 (Coast Guard) |
+| Vulpecula | draught (m) | 12.6 (Port of Hamburg); 13.44 (DNV) |
+| ZIM China | deadweight | 51,773 (DNV); 51,733 (DNV) |
+| ZIM America | draught (m) | 14 (DNV); 16 (DNV) |
+| ZIM America | deadweight | 81,142 (DNV); 101,872 (DNV) |
+| ZIM Pacific | beam (m) | 32.2 (DNV); 32 (Coast Guard) |
+| Vela | draught (m) | 12.6 (Coast Guard); 13.44 (DNV) |
+| Vela | deadweight | 50,420.12 (Coast Guard); 56,535 (DNV) |
+| Antwerp | gross tonnage | 114,044 (Coast Guard); 113,980 (Korean Register) |
+| San Diego | length (m) | 334 (Coast Guard); 333.97 (Korean Register) |
+
+- **Two DNV figures for one field:** on ZIM China and ZIM America the older statement cites the same DNV page that now shows a different figure. Both are kept.
 - **Lengths:** ZIM China and ZIM America already hold several sourced lengths, so no new figure is added.
 
 ### Coast Guard figures left out
