@@ -9,8 +9,8 @@ HMM,HMM,HMM Manila,9308663,567317000,South Korea,,,2005,,,194.9,24181,30832,,htt
 HMM,HMM,HMM Davao,9308675,567318000,South Korea,,,2005,,,194.9,24181,30832,,https://www.wikidata.org/wiki/Q105321650
 HMM,HMM,Lorraine,9311763,636012905,Liberia,,,2006,,,221.60,27786,37800,,https://www.wikidata.org/wiki/Q83585154
 HMM,HMM,HMM Cebu,9312418,636092860,South Korea,,,2005,,,207.4,25406,33900,,https://www.wikidata.org/wiki/Q105333739
-HMM,HMM,HMM Colombo,9323508,,South Korea,,,2007,,,303.83,75308,80108,,https://www.wikidata.org/wiki/Q83603796
-HMM,HMM,HMM Bangkok,9323510,,South Korea,,,2007,,,303,75308,80108,,https://www.wikidata.org/wiki/Q52375716
+HMM,HMM,HMM Colombo,9323508,441399000,South Korea,,,2007,,,303.83,75308,80108,,https://www.wikidata.org/wiki/Q83603796
+HMM,HMM,HMM Bangkok,9323510,441343000,South Korea,,,2007,,,303,75308,80108,,https://www.wikidata.org/wiki/Q52375716
 HMM,HMM,HMM Jakarta,9323522,,South Korea,,,2007,,,303.83,75308,80108,,https://www.wikidata.org/wiki/Q83603769
 HMM,HMM,Hyundai Forward,9330707,538007482,Marshall Islands,,,2007,,,294.1,52581,63439,,https://www.wikidata.org/wiki/Q105764737
 HMM,HMM,Hyundai Unity,9330719,538007483,Marshall Islands,,,2007,,,294.1,52581,63439,,https://www.wikidata.org/wiki/Q105764738
@@ -26,7 +26,7 @@ HMM,HMM,HMM Goodwill,9347607,440559000,South Korea,,,2008,,,294.1,53100,63071,,h
 HMM,HMM,Hyundai Supreme,9347619,,Marshall Islands,,,2008,,,295.00,52581,63384,,https://www.wikidata.org/wiki/Q83652266
 HMM,HMM,Marina One,9360269,636025358,Liberia,,,2007,,,221.75,28007,37937.9,,https://www.wikidata.org/wiki/Q84261360
 HMM,HMM,HMM Tacoma,9385001,,South Korea,,,2009,,,293.18,72597,72982,,https://www.wikidata.org/wiki/Q83489318
-HMM,HMM,HMM Oakland,9385013,,South Korea,,,2009,,,293.18,72597,72982,,https://www.wikidata.org/wiki/Q85976754
+HMM,HMM,HMM Oakland,9385013,440062000,South Korea,,,2009,,,293.18,72597,72982,,https://www.wikidata.org/wiki/Q85976754
 HMM,HMM,HMM Vancouver,9463085,,South Korea,,,2010,,,293.18,72634,71987,,https://www.wikidata.org/wiki/Q142936515
 HMM,HMM,Seabreeze,9472579,370433000,Liberia,,,2010,,,199.9,27104,33508,,https://www.wikidata.org/wiki/Q105768781
 HMM,HMM,HMM Prestige,9625528,636015806,Liberia,,,2013,,,255,52467,63010,,https://www.wikidata.org/wiki/Q117027906
@@ -39,8 +39,8 @@ HMM,HMM,HMM Hope,9637234,,South Korea,,,2014,,,366.00,142620,146046,,https://www
 HMM,HMM,HMM Drive,9637246,538005627,South Korea,,,2014,,,366,141868,146046,,https://www.wikidata.org/wiki/Q52380567
 HMM,HMM,HMM Victory,9637258,538005628,South Korea,,,2014,,,365,141868,146046,,https://www.wikidata.org/wiki/Q117028164
 HMM,HMM,HMM Pride,9637260,538005629,South Korea,,,2014,,,366,141868,146046,,https://www.wikidata.org/wiki/Q17513516
-HMM,HMM,HMM Mongla,9658446,,South Korea,,,2014,,,184.93,25145,25002,,https://www.wikidata.org/wiki/Q84263896
-HMM,HMM,HMM Dhaka,9658458,,South Korea,,,2014,,,184.9,25145,25301.1,,https://www.wikidata.org/wiki/Q84263899
+HMM,HMM,HMM Mongla,9658446,440313000,South Korea,,,2014,,,184.93,25145,25002,,https://www.wikidata.org/wiki/Q84263896
+HMM,HMM,HMM Dhaka,9658458,440185000,South Korea,,,2014,,,184.9,25145,25301.1,,https://www.wikidata.org/wiki/Q84263899
 HMM,HMM,Seaspan Bravo,9685322,563279400,Singapore,,,2014,,,336.925,113042,119332,,https://www.wikidata.org/wiki/Q84253617
 HMM,HMM,Seaspan Brilliance,9685334,563289400,Singapore,,,2014,,,337.00,113042,119274,,https://www.wikidata.org/wiki/Q83638053
 HMM,HMM,Seaspan Brightness,9685346,563279600,Singapore,,,2014,,,336.947,113496,119409,,https://www.wikidata.org/wiki/Q84253619
