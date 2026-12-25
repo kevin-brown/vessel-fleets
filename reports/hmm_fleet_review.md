@@ -274,9 +274,9 @@ Run as [batch 91273](https://qs-dev.toolforge.org/batch/91273/): 260 lines on 26
 - **Korean Register:** moulded depth is taken from the rule dimensions (27.90 m), and its exact build dates replace the GISIS months for Aquamarine and Blessing. Blessing, Daon, Gaon and Garam also get their Korean names as labels.
 - **Not added:** existing draft and length values that differ slightly from the register, owners and managers.
 
-## Equasis batch, pending
+## Equasis batch 91695
 
-`next_quickstatements.txt`, 44 lines on six ships, not yet run. From Equasis ship histories.
+Run as [batch 91695](https://qs-dev.toolforge.org/batch/91695/): 44 lines on six ships, all 44 verified on Wikidata. From Equasis ship histories.
 
 Hyundai Hongkong: United Kingdom flag July 2006 to December 2013, Cyprus from December 2013, the name from July 2006, MMSI, and service entry 27 July 2006 in place of an unreferenced year. The single-ship owner and the managers are not added.
 
