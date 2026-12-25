@@ -4,7 +4,7 @@ Scope is the spider's: CMA CGM, APL and Mercosul Line.
 
 ## The batch: `next_quickstatements.txt`
 
-1354 commands:
+1359 commands:
 
 - **123 existing ships** get CMA CGM as operator.
 - **31 new items** are created for ships with no Wikidata item found by IMO number or name.
@@ -15,7 +15,7 @@ Scope is the spider's: CMA CGM, APL and Mercosul Line.
 
 The preview changes the current flag of 43 existing ships and gives 17 ships a first one.
 
-**Sources:** 1015 lines carry a reference. The rest create items, set labels, aliases and descriptions, or remove statements.
+**Sources:** 1020 lines carry a reference. The rest create items, set labels, aliases and descriptions, or remove statements.
 
 Lint passes with no errors. The preview shows no failing lines. It does report four items with two flags and no end date, which is expected from the rule below. It ran against item copies taken earlier on 25 December; a query showed none of the cached items had changed since.
 
@@ -98,9 +98,9 @@ Sources are the DNV Vessel Register (class society), US Coast Guard PSIX and EU 
 | Draught | 18 | not counted |
 | Gross tonnage | 10 | 32 |
 | Builder | 10 | 55 |
-| MMSI | 2 | 138 |
+| MMSI | 7 | 133 |
 
-- **MMSI:** the ITU register (MARS) is citable. I searched it at one request per 15 seconds, and it refused further requests (HTTP 403) after a handful. Only APL Barcelona and APL Cairo were added. To finish by hand, search by call sign: MARS's ship ID is often a national number, not the IMO number.
+- **MMSI:** from the ITU register (MARS). It refused further requests (HTTP 403) after a handful, at both 15 and 20 seconds apart, so only seven are added. The rest are listed by call sign at the end of this report.
 - **Container capacity (TEU)** was not found in these sources and is not filled.
 - **Owner:** single-ship and leasing companies are not added.
 - **Bureau Veritas** was not used: its search needs a key from its own web page. Its ships rely on the Coast Guard and EU records.
@@ -131,13 +131,13 @@ A sensible next batch is the chartered ships, starting with Seaspan, Costamare, 
 
 ## Gaps ship by ship
 
-190 of the 208 ships are missing something, rest on a weak single source, or both.
+187 of the 208 ships are missing something, rest on a weak single source, or both.
 
 ### Where to look
 
 | Gap | Ships missing it | Possible sources | Access |
 |---|---|---|---|
-| MMSI | 138 | [Equasis](https://www.equasis.org), [IMO GISIS](https://gisis.imo.org), [ITU MARS](https://www.itu.int/mmsapp/ShipStation/list) | Equasis and GISIS need your login. Search MARS in your browser, by call sign |
+| MMSI | 133 | [Equasis](https://www.equasis.org), [IMO GISIS](https://gisis.imo.org), [ITU MARS](https://www.itu.int/mmsapp/ShipStation/list) | Equasis and GISIS need your login. Search MARS in your browser, by call sign |
 | Call sign | 32 | Equasis, ITU MARS, the ship's class register | As above |
 | Owner | 140 | Equasis registered owner, CMA CGM releases | Login. Leave out single-ship and leasing companies |
 | Build date, size, tonnage | 16 build date, 82 beam, 19 length, 32 tonnage | [Bureau Veritas](https://marine-offshore.bureauveritas.com/bv-fleet), [Lloyd's Register](https://www.lr.org), [ABS](https://ww2.eagle.org), [ClassNK](https://www.classnk.or.jp), [RINA](https://www.rina.org); Equasis names the class society | Mostly browser search |
@@ -164,11 +164,8 @@ Ships where DNV names a CMA CGM company as owner or manager are not listed for o
 |---|---|---|---|---|---|
 | APL Boston | 9597496 | Q117046834 | owner, yard no. | operator, size or build year | USCG |
 | APL Columbus | 9597525 | Q117046837 | owner, beam, yard no. | operator | USCG |
-| APL DETROIT | 9632208 | Q112161591 | MMSI, owner, beam, yard no., official name | – | USCG |
-| APL Dublin | 9601314 | Q84262774 | MMSI, owner | – | DNV |
-| APL Fullerton | 9632026 | Q83490438 | MMSI | – | DNV |
-| APL Gwangyang | 9461879 | Q84257075 | MMSI | – | DNV |
-| APL Le Havre | 9461881 | Q84257078 | MMSI | – | DNV |
+| APL DETROIT | 9632208 | Q112161591 | owner, beam, yard no., official name | – | USCG |
+| APL Dublin | 9601314 | Q84262774 | owner | – | DNV |
 | APL Miami | 9597549 | Q83641591 | MMSI, owner, beam, yard no. | operator | USCG |
 | APL New York | 9597484 | Q107071875 | MMSI, owner, beam, yard no., length | operator | USCG |
 | APL Paris | 9601302 | Q83631877 | MMSI, owner | – | DNV |
@@ -394,3 +391,143 @@ The batch brings 34 of the 57 flags that looked out of date into line. A tracker
 | 9809851 | Q104378569 | CC FORT FLEUR DEPEE | France | Malta | VALLETTA |
 | 9365805 | Q83578120 | CMA CGM IVANHOE | Germany | Malta | VALLETTA |
 | 9454448 | Q5012846 | CMA CGM VON HUMBOLD | United Kingdom | Malta | valletta |
+
+## MMSI lookup list
+
+Search [MARS](https://www.itu.int/mmsapp/ShipStation/list) by call sign. Where two are shown, the sources differ, so try both. Where none is shown, search by name.
+
+| Ship | IMO | Call sign |
+|---|---|---|
+| APL Miami | 9597549 | 9V9922 |
+| APL New York | 9597484 | 9V9916 |
+| APL Paris | 9601302 | 9V9403 |
+| APL Pheonix | 9597501 | – |
+| APL Pusan | 9234123 | S6HU5 |
+| APL Qingdao | 9461893 | 9HA5178, 9V9376 |
+| APL Saipan | 9239850 | WDJ2573 |
+| APL Salalah | 9462029 | 9V9400 |
+| APL Savannah | 9597513 | 9V9919 |
+| APL Southampton | 9462017 | 9V9399 |
+| APL Temasek | 9631955 | S6LT9 |
+| APL Vanda | 9631993 | S6LT8 |
+| APL Yangshan | 9462031 | 9V9401 |
+| Anassa | 9312652 | 9HA4587 |
+| Bomar Caen | 9301433 | 9HA5471, CQGR |
+| CMA CGM Adonis | 9882528 | 9HA5583 |
+| CMA CGM Africa Two | 9451927 | C6YR9 |
+| CMA CGM Altamira | 9961350 | – |
+| CMA CGM Ambition | 9951551 | 9HA5973 |
+| CMA CGM Apollon | 9882516 | 9HA5560 |
+| CMA CGM Aquila | 9410741 | 2CBJ6 |
+| CMA CGM Argon | 9996692 | 9HA6287 |
+| CMA CGM Big Sur | 9938169 | – |
+| CMA CGM Blue Whale | 9317963 | 9HA4994, MPXW4 |
+| CMA CGM Callisto | 9410753 | 9HA5006, 2CKM8 |
+| CMA CGM Cape Cod | 9938133 | – |
+| CMA CGM Carl Antoine | 9729087 | 9HA4484 |
+| CMA CGM Cedrus | 9938121 | 9HA5905 |
+| CMA CGM Cendrillon | 9449819 | 9HA4971, 2BYZ6 |
+| CMA CGM Centaurus | 9410777 | 2CXY9 |
+| CMA CGM Chiwan | 9224312 | C6FN9 |
+| CMA CGM Chopin | 9280603 | FZQF |
+| CMA CGM Cobalt | 9996680 | 9HA6238 |
+| CMA CGM Columba | 9410789 | 2DBC9, 9HA5028 |
+| CMA CGM Concorde | 9839208 | – |
+| CMA CGM Congo | 9679892 | 9HA6119 |
+| CMA CGM Constanza | 9471202 | – |
+| CMA CGM Eiffel | 9248112 | – |
+| CMA CGM Elbe | 9674529 | 9HA3731 |
+| CMA CGM Endurance | 9951549 | 9HA5974 |
+| CMA CGM Ermitage | 9961295 | – |
+| CMA CGM Estelle | 9729116 | 9HA4743 |
+| CMA CGM Everglade | 9894985 | – |
+| CMA CGM Fort Bourbon | 9966752 | FMZV |
+| CMA CGM Fort James | 9966764 | FNAC |
+| CMA CGM Galapagos | 9894997 | FMPT |
+| CMA CGM Ganges | 9718117 | OXZO2 |
+| CMA CGM Gemini | 9410791 | 9HA4974 |
+| CMA CGM Grace Bay | 9938145 | – |
+| CMA CGM Greenland | 9895006 | – |
+| CMA CGM Gulf Express | 9239874 | – |
+| CMA CGM Hamlet | 9763710 | MSAV4 |
+| CMA CGM Helium | 9996721 | 9HA6383 |
+| CMA CGM Hermes | 9882499 | 9HA5498 |
+| CMA CGM Innovation | 9951525 | 9HA5896 |
+| CMA CGM Iron | 9996678 | 9HA6237 |
+| CMA CGM Ivanhoe | 9365805 | 9HA5951, A8NO9 |
+| CMA CGM Jacques Joseph | 9729104 | 9HA4667 |
+| CMA CGM Jean Gabriel | 9729128 | 9HA4767 |
+| CMA CGM Jean Mermoz | 9776420 | 9HA4798 |
+| CMA CGM Kailas | 9339545 | 3ECM4 |
+| CMA CGM Khao Sok | 9925837 | – |
+| CMA CGM Kimberley | 9894973 | FMPR |
+| CMA CGM Kou Rou | 9845659 | VRRM8 |
+| CMA CGM Lamartine | 9409194 | 9HA5001 |
+| CMA CGM Lisa Marie | 9729099 | 9HA4652 |
+| CMA CGM Loire | 9674531 | 9HA3739 |
+| CMA CGM Louga | 9745550 | 9HA4747 |
+| CMA CGM Louis Bleriot | 9776432 | 9HA4811 |
+| CMA CGM Marseille | 9709207 | – |
+| CMA CGM Maui | 9938157 | – |
+| CMA CGM Mermaid | 9961283 | – |
+| CMA CGM Mombasa | 9367815 | – |
+| CMA CGM Montoir | 9348443 | 9HA5322 |
+| CMA CGM Neva | 9745548 | 9HA4749 |
+| CMA CGM Niagara | 9722675 | 9HA4133 |
+| CMA CGM ORSAY | 1028059 | – |
+| CMA CGM Osiris | 9882504 | 9HA5531 |
+| CMA CGM Pelleas | 9365788 | 9HA3489, A8NO7 |
+| CMA CGM Platinum | 9996707 | 9HA6318 |
+| CMA CGM Pregolia | 9745500 | 9HA4748 |
+| CMA CGM Puget | 9248124 | C6SR7, CQIZ8 |
+| CMA CGM Red | 9690107 | 9HA6161, D5LR9 |
+| CMA CGM Rodolphe | 9729075 | 9HA4412 |
+| CMA CGM Rundale | 9961300 | – |
+| CMA CGM Saint Germain | 9987201 | – |
+| CMA CGM Saint Laurent | 9709219 | – |
+| CMA CGM Salamanque | 9961348 | – |
+| CMA CGM Seine | 9987196 | – |
+| CMA CGM Sinnamary | 9845673 | – |
+| CMA CGM Sintra | 9961362 | – |
+| CMA CGM Sorbonne | 9839210 | – |
+| CMA CGM Sydney | 9315953 | 3ETJ4 |
+| CMA CGM Tage | 9674555 | 9HA3777 |
+| CMA CGM Tiga | 9938418 | – |
+| CMA CGM Titan | 9399222 | 9HA2146 |
+| CMA CGM Tivoli | 9961312 | – |
+| CMA CGM Tokyo | 9629380 | D5EG8 |
+| CMA CGM Trocadero | 9839167 | – |
+| CMA CGM Ural | 9705079 | 9HA3845 |
+| CMA CGM Vendome | 9987213 | – |
+| CMA CGM Zephyr | 9882487 | 9HA5465 |
+| CMA Cgm Pegasus | 9399210 | 9HA2126 |
+| CPO Jacksonville | 9445576 | A8UL5 |
+| Cap Pasley | 9344655 | 9HA5511, A8NQ6 |
+| Cartagena Trader | 9436422 | 9HA3788 |
+| Cosco Osaka | 9400291 | 3ETG9 |
+| Edison | 9463011 | 2DXY2 |
+| Hansa Limburg | 9323481 | 9HA5661, A8IH6 |
+| Ital Lirica | 9322487 | ICEI |
+| Kuo Lin | 9796511 | 9HA6212, C6DB5 |
+| Kuo Long | 9796509 | 9HA6211, VRQF2 |
+| Letavia | 9246683 | 9HA5542, A8GX4 |
+| Lilly Schulte | 9449106 | ATEQ2, A8XS2 |
+| MCC Kyoto | 9357547 | D5QC6 |
+| MOL Quintet | 9632038 | S6LT4 |
+| Maersk Langkloof | 9635652 | D5DF2 |
+| Marion Dufresne | 7208388 | FRES |
+| Melbourne Strait | 9362736 | 9HA5611, D5GX2 |
+| Mercosul Guarani | 9234135 | S6HU6, PPXT |
+| Moen Island | 9294173 | 9HA5576, V7ES7 |
+| Nordautumn | 9323039 | 9HA5518, CQAF3 |
+| Nordsummer | 9321902 | 9HA5480 |
+| Pocahontas | 9376892 | 9HA5451, D5PJ2 |
+| President Kennedy | 9295218 | 9HA6171, WPKW |
+| SITC Semarang | 9377133 | ATIP2, HPFX |
+| San Alessio | 9347293 | 9HA5617, A8PG8 |
+| Seaspan Lebu | 9443463 | 9HA5595, VRGT2 |
+| Seatrade Orange | 9690092 | 9HA6162, D5LJ7 |
+| Seatrade White | 9756092 | D5LS2, V7JB8 |
+| Sunshine Bandama | 9412830 | 9HA5723, 9V6445 |
+| Viking Merlin | 9596313 | 9HA5608, 9V5029 |
+| Zim Tarragona | 9471214 | 4XFA |
