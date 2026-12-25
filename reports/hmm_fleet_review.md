@@ -274,6 +274,10 @@ Run as [batch 91273](https://qs-dev.toolforge.org/batch/91273/): 260 lines on 26
 - **Korean Register:** moulded depth is taken from the rule dimensions (27.90 m), and its exact build dates replace the GISIS months for Aquamarine and Blessing. Blessing, Daon, Gaon and Garam also get their Korean names as labels.
 - **Not added:** existing draft and length values that differ slightly from the register, owners and managers.
 
+## HMM Mongla tonnage batch, pending
+
+`next_quickstatements.txt`, 3 lines, not yet run. Adds 25,321 gross tonnage from July 2024 (Equasis, also in the Korean Register) and ends 25,145 in the same month.
+
 ## Equasis batch 91695
 
 Run as [batch 91695](https://qs-dev.toolforge.org/batch/91695/): 44 lines on six ships, all 44 verified on Wikidata. From Equasis ship histories.
