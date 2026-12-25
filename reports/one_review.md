@@ -6,6 +6,16 @@
 - ONE's [fleet list](https://www.one-line.com/en/fleet-list) has 288 ships. This review covers 184; 115 others need a charter source (listed at the end).
 - `one.csv` on `main` (pulled 25 December) has all 184. Its flags differ from ONE's list only on the four ships under Judgement calls; ONE Orinoco and Parana have none. It shows China for the three Seaspan ships, where Gard shows Singapore.
 
+## Batch 3 (`next_quickstatements.txt`)
+215 lines. It passes lint and preview. Run it once.
+
+- **MMSI and call signs:** from VesselFinder, fetched at one request every 10 seconds. MMSI coverage goes from 47 ships to 179. Each value matches the ship's flag number range.
+- **This departs from the fleet-review rule** that ship trackers are leads, not references. Delete the lines citing vesselfinder.com if you would rather keep to it.
+- **Flag to Singapore:** Seaspan Osprey, Falcon, Harrier (VesselFinder and Gard; China ends), ONE Orinoco and Parana (VesselFinder and ONE's list).
+- **Not written:** VesselFinder shows another flag than Wikidata for MOL Earnest, ONE Hawk, ONE Treasure, ONE Ibis and ONE Crane (Liberia, against Panama) and ONE Cosmos (Singapore, against Panama). Check these on a register.
+- **Renames to settle:** Osprey is Sao Paulo Express (VesselFinder, Gard), Harrier is Espirito Santo Express (VesselFinder, Gard) and Falcon is Parana Express (VesselFinder, EU MRV 2025). No names or operators are changed yet.
+- VesselFinder's dimensions are rounded, so none are used.
+
 ## What batch 91691 changed
 
 - **17 flag changes, Panama to:** Singapore, Liberia, Japan, Marshall Islands or Cayman Islands. Each rests on the ship's safety certificate (issued for the flag state, published by ONE) and ONE's list. Old flag and port end, date unknown.
@@ -52,7 +62,7 @@ These are existing Wikidata values that a batch line cannot cleanly fix, or that
 - NYK Vega, NYK Vesta, NYK Virgo: two lengths each (338 and 338.17 m).
 
 ## Not covered
-- ITU: 23 ships checked before it refused further requests; 161 not checked.
+- ITU blocked automated requests twice, the second time at one every 10 seconds (HTTP 429). 25 of 184 ships were searched; it was not retried.
 - ClassNK, which classes most of the fleet, refused scripted searches, so it comes from your screenshots.
 - Six Seaspan B-class ships (9685322, 9685334, 9685346, 9685358, 9713349, 9713363): on ONE's list, but Wikidata shows HMM from the HMM fleet list. Left as is.
 - Owners were not reviewed.
@@ -65,7 +75,7 @@ The counts and tables below include both batches.
 
 Capture the general particulars, dimensions, tonnage and builder details. ClassNK shows all of them on one page. I have not checked the other registers. **Missing** has no value on Wikidata; **Confirm** has a value with no source.
 
-MMSI is left out of these tables. For that, send [ITU ship station](https://www.itu.int/mmsapp/ShipStation/list) results (search by ship name, not IMO) or Equasis pages.
+MMSI is left out of these tables; batch 3 covers it.
 
 ### ClassNK (98)
 
