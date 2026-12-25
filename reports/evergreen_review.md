@@ -3,7 +3,7 @@
 ## Where things stand
 - Batch [91465](https://qs-dev.toolforge.org/batch/91465/) ran: all 442 lines are on Wikidata.
 - Batch [91689](https://qs-dev.toolforge.org/batch/91689/) ran: all 88 lines are on Wikidata.
-- No batch is waiting.
+- Next batch: `next_quickstatements.txt` (Taurus's MMSI, one line). Not yet run.
 - `data/wikidata/evergreen.csv` (from `main`) has 65 ships. The five Italia Marittima ships
   (Ital Bonny, Ital Bonus, Ital Way, Ital Wit, Ever Cozy) appear once it is re-pulled with this
   branch's spider, which adds Italia Marittima (Q1675041).
@@ -82,8 +82,8 @@ Where to look: Evergreen's vessel list, Equasis, or owners' and Evergreen's anno
 
 ## Ships with missing information
 
-65 of the 70 ships still lack something. "Name" means the
-official name. Counts: DWT 52, Yard no. 45, Builder 26, Port 15, Length 14, Built 10, Call sign 10, MMSI 10, GT 8, Name 3, Flag 1.
+64 of the 70 ships will still lack something. "Name" means the
+official name. Counts: DWT 52, Yard no. 45, Builder 26, Port 15, Length 14, Built 10, Call sign 10, MMSI 9, GT 8, Name 3, Flag 1.
 
 | Ship | IMO | Item | Missing |
 |---|---|---|---|
@@ -150,7 +150,6 @@ official name. Counts: DWT 52, Yard no. 45, Builder 26, Port 15, Length 14, Buil
 | Ital Bonus | 9786994 | Q143002696 | Call sign, MMSI, GT, Length, Built, Builder, Yard no., DWT |
 | Ital Way | 9950789 | Q143002709 | GT, Length, Built, Builder, Yard no., DWT |
 | Ital Wit | 9950791 | Q143002710 | GT, Length, Built, Builder, Yard no., DWT |
-| Taurus | 9728942 | Q83649413 | MMSI |
 | Uni-Phoenix | 9202170 | Q117021857 | Call sign, Builder, Yard no. |
 
 ## Class register for each ship
@@ -351,7 +350,7 @@ https://www.equasis.org (free login)
 | Ever Given | 8320901 | Port |
 | Ever Greet | 8204523 | Flag, Name, GT, Length, Port, Yard no., DWT |
 
-### ITU MARS: call sign and MMSI (15)
+### ITU MARS: call sign and MMSI (14)
 https://mmsapp.itu.int/mmsapp/ShipStation/list. Search by name, then open the matching record.
 It refused my requests, so search by hand.
 
@@ -370,7 +369,6 @@ It refused my requests, so search by hand.
 | IMO 9787003 | 9787003 | Call sign, MMSI |
 | Ital Bonny | 9786970 | Call sign, MMSI |
 | Ital Bonus | 9786994 | Call sign, MMSI |
-| Taurus | 9728942 | MMSI |
 | Uni-Phoenix | 9202170 | Call sign |
 
 ### Equasis history: operator, flag and name questions
@@ -436,7 +434,6 @@ It showed no builder, yard number or port.
 | Ital Bonus | 9786994 | Call sign IBIE; MMSI 247437900; GT 33266; Length 211.90; Built 2018; DWT 37541 |
 | Ital Way | 9950789 | GT 27145; Length 172.00; Built 2024; DWT 27948 |
 | Ital Wit | 9950791 | GT 27145; Length 172.00; Built 2024; DWT 28038 |
-| Taurus | 9728942 | MMSI 249773000 |
 | Uni-Phoenix | 9202170 | Call sign 3FYQ9 |
 
 ## Ships left out of the fleet, as seen on VesselFinder

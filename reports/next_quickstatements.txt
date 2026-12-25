@@ -1,0 +1,1 @@
+Q83649413|P587|"249773000"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/710497"|S1476|en:"ITU MARS ship station particulars: TAURUS (MMSI 249773000)"|S577|+2026-11-02T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
