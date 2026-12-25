@@ -68,6 +68,19 @@ The batch creates **81** of about 1,400 boats (the Wikipedia figure):
 - "USCG wooden-hulled 52-foot Motor Lifeboat" (Q141429178) is a type listed as a vessel.
   Its class on Wikidata should be a boat class.
 
+## Other sources tried for the boats
+
+- **45-ft Response Boats:** Wikipedia says they run from 45601 to 45774, with a partial
+  station table. That is 174 numbers, matching the 174 boats in the DHS report. The report
+  gives the count, not the numbers. https://en.wikipedia.org/wiki/Response_Boat_%E2%80%93_Medium
+- **47-ft lifeboats:** search results show numbering starts at 47200; no end found.
+- Refused my requests: media.defense.gov, apps.dtic.mil, radioreference.com,
+  shipspotting.com, globalsecurity.org. The blog (mt-milcom) did not resolve.
+- USASpending answers, but the contract entries I saw give no hull numbers.
+- Not tested further: GSA Auctions (retired boats only), Wikimedia Commons (rate limited;
+  dated photos could show single hulls, as leads).
+- Not tried yet: a FOIA request to the Coast Guard for its boat list.
+
 ## Scraper
 
 No change needed: it already accepts boats. Do not turn on `exclude_decommissioned` for the
