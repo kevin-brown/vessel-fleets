@@ -1,0 +1,303 @@
+Q83488333|P137|Q203386|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Containership Fleet List"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84260493|P137|Q203386|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Containership Fleet List"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52350963|P137|Q203386|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83637752|P137|Q203386|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105766101|P137|Q203386|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84261751|P137|Q203386|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52379110|P137|Q203386|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84262001|P137|Q203386|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83632016|P137|Q203386|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105768286|P137|Q203386|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84257824|P137|Q203386|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84264845|P137|Q203386|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84264850|P137|Q203386|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84264842|P137|Q203386|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83632377|P137|Q203386|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84262091|P137|Q203386|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Containership Fleet List"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83641665|P137|Q203386|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Containership Fleet List"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83637752|Len|"ZIM Australia"
+Q83637752|Aen|"Kaptan Ergun"
+Q83637752|P1448|mul:"ZIM Australia"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105766101|Len|"ZIM New Zealand"
+Q105766101|Lde|"ZIM New Zealand"
+Q105766101|Lpap|"ZIM New Zealand"
+Q105766101|Lmul|"ZIM New Zealand"
+Q105766101|Ltr|"ZIM New Zealand"
+Q105766101|Les|"ZIM New Zealand"
+Q105766101|Lfr|"ZIM New Zealand"
+Q105766101|Lnl|"ZIM New Zealand"
+Q105766101|Lpl|"ZIM New Zealand"
+Q105766101|Lro|"ZIM New Zealand"
+Q105766101|Lsl|"ZIM New Zealand"
+Q105766101|Aen|"Asiatic Liberty"
+Q105766101|P1448|mul:"ZIM New Zealand"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84261751|Len|"ZIM Iberia"
+Q84261751|Aen|"ALS Juno"
+Q84261751|P1448|mul:"ZIM Iberia"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52379110|P1448|en:"Cap Harvey"|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52379110|P1448|mul:"Heron Hunter"|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52379110|P1448|mul:"ZIM Atlantic"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84262001|Len|"ZIM Pacific"
+Q84262001|Lpap|"ZIM Pacific"
+Q84262001|Aen|"Harpy Hunter"
+Q84262001|P1448|mul:"ZIM Pacific"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83632016|Len|"Shenzhen"
+Q83632016|Lde|"Shenzhen"
+Q83632016|Aen|"Hanjin Hamburg"
+Q83632016|P1448|mul:"Hanjin Hamburg"|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83632016|P1448|mul:"Shenzhen"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105768286|Len|"Charleston"
+Q105768286|Lde|"Charleston"
+Q105768286|Lpap|"Charleston"
+Q105768286|Aen|"Mediterranean Bridge"
+Q105768286|P1448|mul:"Charleston"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84257824|Len|"ZIM Asia"
+Q84257824|Lpap|"ZIM Asia"
+Q84257824|Aen|"ALS Ceres"
+Q84257824|P1448|mul:"ZIM Asia"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84262091|Len|"Vela"
+Q84262091|Lpap|"Vela"
+Q84262091|Aen|"JPO Vela"
+Q84262091|P1448|mul:"Vela"|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Containership Fleet List"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83641665|Len|"Vulpecula"
+Q83641665|Lde|"Vulpecula"
+Q83641665|Aen|"Jpo Vulpecula"
+Q83641665|P1448|mul:"Jpo Vulpecula"|P582|somevalue|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Containership Fleet List"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83641665|P1448|mul:"Vulpecula"|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Containership Fleet List"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83637752|P8047|Q334|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83637752|P8047|Q1014|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105766101|P8047|Q334|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105766101|P8047|Q1014|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84261751|P8047|Q334|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84261751|P8047|Q1014|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83632016|P8047|Q709|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83632016|P8047|Q1014|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105768286|P8047|Q709|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105768286|P8047|Q1014|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84257824|P8047|Q709|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84257824|P8047|Q1014|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84262091|P8047|Q183|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84262091|P8047|Q1014|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83632016|P8047|Q8646|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2024-v259-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105768286|P8047|Q8646|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2024-v259-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52379110|P137|Q57315799|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84262001|P137|Q57315799|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"Jade I"
+LAST|Den|"container ship built in 2024"
+LAST|Aen|"ZIM Jade"
+LAST|P31|Q17210|S854|"https://www.seaspancorp.com/operating-fleet/page/2/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9968059"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"Jade I"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q203386|S854|"https://www.seaspancorp.com/operating-fleet/page/2/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q8646|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2024-v259-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"Jasper"
+LAST|Den|"container ship built in 2024"
+LAST|P31|Q17210|S854|"https://www.seaspancorp.com/operating-fleet/page/2/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9968061"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"Jasper"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q203386|S854|"https://www.seaspancorp.com/operating-fleet/page/2/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"Sapphire"
+LAST|Den|"container ship built in 2024"
+LAST|P31|Q17210|S854|"https://www.seaspancorp.com/operating-fleet/page/5/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9968011"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: SAPPHIRE (IMO 9968011)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"Sapphire"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: SAPPHIRE (IMO 9968011)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q203386|S854|"https://www.seaspancorp.com/operating-fleet/page/5/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: SAPPHIRE (IMO 9968011)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"Aquamarine"
+LAST|Den|"container ship built in 2025"
+LAST|P31|Q17210|S854|"https://www.seaspancorp.com/operating-fleet/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9968097"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"Aquamarine"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q203386|S854|"https://www.seaspancorp.com/operating-fleet/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"ZIM Alexandrite"
+LAST|Den|"container ship built in 2024"
+LAST|P31|Q17210|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9968085"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ZIM Alexandrite"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q203386|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"ZIM Amber"
+LAST|Den|"container ship built in 2023"
+LAST|P31|Q17210|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9967952"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM AMBER (IMO 9967952)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ZIM Amber"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM AMBER (IMO 9967952)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q203386|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM AMBER (IMO 9967952)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q8646|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2024-v259-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"ZIM Coral"
+LAST|Den|"container ship built in 2023"
+LAST|P31|Q17210|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9967964"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM CORAL (IMO 9967964)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ZIM Coral"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM CORAL (IMO 9967964)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q203386|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM CORAL (IMO 9967964)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"ZIM Emerald"
+LAST|Den|"container ship built in 2023"
+LAST|P31|Q17210|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9967976"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM EMERALD (IMO 9967976)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ZIM Emerald"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM EMERALD (IMO 9967976)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q203386|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM EMERALD (IMO 9967976)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"ZIM Pearl"
+LAST|Den|"container ship built in 2024"
+LAST|P31|Q17210|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9967990"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM PEARL (IMO 9967990)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ZIM Pearl"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM PEARL (IMO 9967990)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q203386|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM PEARL (IMO 9967990)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"ZIM Opal"
+LAST|Den|"container ship built in 2024"
+LAST|P31|Q17210|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9967988"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM OPAL (IMO 9967988)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ZIM Opal"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM OPAL (IMO 9967988)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q203386|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM OPAL (IMO 9967988)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"ZIM Ruby"
+LAST|Den|"container ship built in 2024"
+LAST|P31|Q17210|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9968009"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ZIM Ruby"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q203386|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q8646|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2024-v259-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"ZIM Topaz"
+LAST|Den|"container ship built in 2024"
+LAST|P31|Q17210|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9968023"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ZIM Topaz"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q203386|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"ZIM Spinel"
+LAST|Den|"container ship built in 2024"
+LAST|P31|Q17210|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9968035"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ZIM Spinel"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q203386|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"ZIM Diamond"
+LAST|Den|"container ship built in 2024"
+LAST|P31|Q17210|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9968047"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM DIAMOND (IMO 9968047)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ZIM Diamond"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM DIAMOND (IMO 9968047)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q203386|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM DIAMOND (IMO 9968047)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"ZIM Moonstone"
+LAST|Den|"container ship built in 2024"
+LAST|P31|Q17210|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9968073"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ZIM Moonstone"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q203386|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q8646|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2024-v259-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"ZIM Sammy Ofer"
+LAST|Den|"container ship built in 2023"
+LAST|P31|Q17210|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9931094"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM SAMMY OFER (IMO 9931094)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ZIM Sammy Ofer"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM SAMMY OFER (IMO 9931094)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q203386|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM SAMMY OFER (IMO 9931094)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"ZIM Mount Everest"
+LAST|Den|"container ship built in 2023"
+LAST|P31|Q17210|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9931109"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM MOUNT EVEREST (IMO 9931109)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ZIM Mount Everest"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM MOUNT EVEREST (IMO 9931109)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q203386|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM MOUNT EVEREST (IMO 9931109)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"ZIM Mount Blanc"
+LAST|Den|"container ship built in 2023"
+LAST|P31|Q17210|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9931111"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM MOUNT BLANC (IMO 9931111)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ZIM Mount Blanc"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM MOUNT BLANC (IMO 9931111)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q203386|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM MOUNT BLANC (IMO 9931111)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"ZIM Mount Denali"
+LAST|Den|"container ship built in 2023"
+LAST|P31|Q17210|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9931123"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM MOUNT DENALI (IMO 9931123)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ZIM Mount Denali"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM MOUNT DENALI (IMO 9931123)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q203386|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"ZIM Mount Rainier"
+LAST|Den|"container ship built in 2023"
+LAST|P31|Q17210|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9931135"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM MOUNT RAINIER (IMO 9931135)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ZIM Mount Rainier"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM MOUNT RAINIER (IMO 9931135)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q203386|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM MOUNT RAINIER (IMO 9931135)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"ZIM Mount Kilimanjaro"
+LAST|Den|"container ship built in 2023"
+LAST|P31|Q17210|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9932490"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM MOUNT KILIMANJARO (IMO 9932490)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ZIM Mount Kilimanjaro"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM MOUNT KILIMANJARO (IMO 9932490)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q203386|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM MOUNT KILIMANJARO (IMO 9932490)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"ZIM Mount Olympus"
+LAST|Den|"container ship built in 2024"
+LAST|P31|Q17210|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9932505"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM MOUNT OLYMPUS (IMO 9932505)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ZIM Mount Olympus"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM MOUNT OLYMPUS (IMO 9932505)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q203386|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM MOUNT OLYMPUS (IMO 9932505)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"ZIM Mount Fuji"
+LAST|Den|"container ship built in 2023"
+LAST|P31|Q17210|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9932517"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM MOUNT FUJI (IMO 9932517)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ZIM Mount Fuji"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM MOUNT FUJI (IMO 9932517)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q203386|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM MOUNT FUJI (IMO 9932517)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"ZIM Mount Elbrus"
+LAST|Den|"container ship built in 2024"
+LAST|P31|Q17210|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9932529"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM MOUNT ELBRUS (IMO 9932529)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ZIM Mount Elbrus"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM MOUNT ELBRUS (IMO 9932529)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q203386|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM MOUNT ELBRUS (IMO 9932529)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"ZIM Mount Vinson"
+LAST|Den|"container ship built in 2024"
+LAST|P31|Q17210|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9932531"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM MOUNT VINSON (IMO 9932531)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ZIM Mount Vinson"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM MOUNT VINSON (IMO 9932531)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q203386|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM MOUNT VINSON (IMO 9932531)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"ZIM USA"
+LAST|Den|"container ship built in 2022"
+LAST|P31|Q17210|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9945473"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM USA (IMO 9945473)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ZIM USA"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM USA (IMO 9945473)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q203386|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"ZIM Canada"
+LAST|Den|"container ship built in 2022"
+LAST|P31|Q17210|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9945485"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM CANADA (IMO 9945485)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|mul:"ZIM Canada"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM CANADA (IMO 9945485)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q203386|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet - Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q709|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM CANADA (IMO 9945485)"|S813|+2026-12-25T00:00:00Z/11
