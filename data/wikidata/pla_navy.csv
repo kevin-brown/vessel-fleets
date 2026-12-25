@@ -1,0 +1,183 @@
+fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
+People's Liberation Army Navy,People's Liberation Army Navy,Daishan Dao,4908470,412000812,People's Republic of China,,,2008,,,,,,,https://www.wikidata.org/wiki/Q7810315
+People's Liberation Army Navy,People's Liberation Army Navy,Lian You 7,8705503,412002050,People's Republic of China,,,1988,,,75,1372,1634,,https://www.wikidata.org/wiki/Q117071702
+People's Liberation Army Navy,People's Liberation Army Navy,Qing You 1,8830748,412024510,People's Republic of China,,,1972,,,67,825,1192,,https://www.wikidata.org/wiki/Q117073651
+People's Liberation Army Navy,People's Liberation Army Navy,Qing You 2,8830750,412024520,People's Republic of China,,,1973,,,,825,1192,,https://www.wikidata.org/wiki/Q117073652
+People's Liberation Army Navy,People's Liberation Army Navy,Qing You 3,8830762,412024530,People's Republic of China,,,1973,,,67,825,1192,,https://www.wikidata.org/wiki/Q117073653
+People's Liberation Army Navy,People's Liberation Army Navy,Lian You 2,8831144,,People's Republic of China,,,1972,,,,819,1237,,https://www.wikidata.org/wiki/Q117073658
+People's Liberation Army Navy,People's Liberation Army Navy,Yuan Wang 3,8887935,412962000,People's Republic of China,,,1995,,,180,14128,,,https://www.wikidata.org/wiki/Q52336103
+People's Liberation Army Navy,People's Liberation Army Navy,Golets,8923600,413256211,People's Republic of China,,,1979,,,60,950,1621,,https://www.wikidata.org/wiki/Q117077341
+People's Liberation Army Navy,People's Liberation Army Navy,Zhan You 7,9152715,412058050,People's Republic of China,,,1996,,,74,998,1740,,https://www.wikidata.org/wiki/Q117082384
+People's Liberation Army Navy,People's Liberation Army Navy,Chang Ran 39,9157038,,People's Republic of China,,,1996,,,62,890,1179,,https://www.wikidata.org/wiki/Q117082406
+People's Liberation Army Navy,People's Liberation Army Navy,Yuan Wang 5,9413054,413289000,People's Republic of China,,,2007,,,222,22686,11000,,https://www.wikidata.org/wiki/Q105767338
+People's Liberation Army Navy,People's Liberation Army Navy,Zhong Ran 37,9674696,413470920,People's Republic of China,,,2012,,,87,2537,3546,,https://www.wikidata.org/wiki/Q117110315
+People's Liberation Army Navy,People's Liberation Army Navy,Guang Hui 318,9683568,413477910,People's Republic of China,,,2014,,,90,2882,4212,,https://www.wikidata.org/wiki/Q117110528
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese sail training ship Po Lang,9798181,413495780,People's Republic of China,,,2017,,,85,,,,https://www.wikidata.org/wiki/Q109283517
+People's Liberation Army Navy,People's Liberation Army Navy,USS LST-1008,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q10386195
+People's Liberation Army Navy,People's Liberation Army Navy,USS Achilles,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q10386604
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Fuzhou,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q104790250
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Nanchang,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q104791127
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Taiyuan,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q104791142
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Hohhot,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q104791144
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Yinchuan,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q104791181
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Nanjing,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q104791182
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Jinan,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q104791185
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Xining,,,People's Republic of China,,,,,,,,,,https://www.wikidata.org/wiki/Q104791186
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Nanchang,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q104791188
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Chongqing,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q104791190
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Zhuhai,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q104791192
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Chengdu,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q104791238
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Qiqihar,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q104791239
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Zibo,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q104791240
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Tangshan,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q104791241
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Taizhou,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q104791253
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Ningbo,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q104791254
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Guiyang,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q10552148
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Xi'an,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q105772963
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Changsha,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q105773306
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Nanning,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q105773500
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Guangzhou,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q105774207
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Kaifeng,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q105776523
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Hefei,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q105778318
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Guilin,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q105798094
+People's Liberation Army Navy,People's Liberation Army Navy,Japanese escort ship CD-142,,,Japan,,,,,,,,,,https://www.wikidata.org/wiki/Q105972704
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Lhasa,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q106237694
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese ship Taihu,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q106514698
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese ship Chaohu,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q106515112
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese ship Qiandaohu,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q106517004
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese ship Weishanhu,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q106517007
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese ship Dongpinghu,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q106517022
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese ship Gaoyouhu,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q106517029
+People's Liberation Army Navy,People's Liberation Army Navy,Honghu,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q106517793
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese ship Luomahu,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q106517797
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese ship Kekexilihu,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q106517858
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese frigate Xiamen,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q106522262
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese landing ship Changbai Shan,,,People's Republic of China,,,,,,,,,,https://www.wikidata.org/wiki/Q106541924
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese frigate Huaiyin,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q106592979
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese landing helicopter dock Hainan,,,,,,2021,,,,,,,https://www.wikidata.org/wiki/Q106618804
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Suzhou,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q106652386
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Huainan,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q106652411
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese ship Chaganhu,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q106688224
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese landing ship Yimeng Shan,,,People's Republic of China,,,,,,,,,,https://www.wikidata.org/wiki/Q106688436
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese ship Hulunhu,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q106688620
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese submarine Changcheng 349,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q106707212
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Dalian,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q106741919
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese frigate Lushun,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q106764135
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Dalian,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q106771138
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Harbin,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q106778610
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Qingdao,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q106778612
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese frigate Ji'an,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q106920306
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese frigate Sanming,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q106920407
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese landing helicopter dock Anhui,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q106994051
+People's Liberation Army Navy,People's Liberation Army Navy,Polaris,,,People's Republic of China,,,,,,,,,,https://www.wikidata.org/wiki/Q107564331
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Nanning,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q107564448
+People's Liberation Army Navy,People's Liberation Army Navy,Japanese escort ship Shisaka,,,Empire of Japan,,,,,,,,,,https://www.wikidata.org/wiki/Q11073360
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Kaifeng,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q111938099
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese landing helicopter dock Guangxi,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q112939598
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Guilin,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q113654875
+People's Liberation Army Navy,People's Liberation Army Navy,Deep Sea Warrior,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q114496228
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese gunboat Fuxing,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q11593834
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese landing ship Kunlun Shan,,,People's Republic of China,,,,,,,,,,https://www.wikidata.org/wiki/Q11707534
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Zhanjiang,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q117581205
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese landing ship Longhu Shan,,,People's Republic of China,,,,,,,,,,https://www.wikidata.org/wiki/Q117581457
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese landing ship Wuzhi Shan,,,People's Republic of China,,,,,,,,,,https://www.wikidata.org/wiki/Q117581574
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese landing ship Siming Shan,,,People's Republic of China,,,,,,,,,,https://www.wikidata.org/wiki/Q117581671
+People's Liberation Army Navy,People's Liberation Army Navy,Qilianshan,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q117581787
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Baotou,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q118899652
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Shaoxing,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q118957378
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Jiaozuo,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q119086149
+People's Liberation Army Navy,People's Liberation Army Navy,Yingtan,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q123702206
+People's Liberation Army Navy,People's Liberation Army Navy,Soviet destroyer Retivy,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q12508678
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Lishui,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q131625643
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Zunyi,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q133846573
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Anshan,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137438187
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Wuxi,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q139452497
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese landing helicopter dock Sichuan,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q140031718
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Yan'an,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q140573008
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Xianyang,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q140573137
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Dongguan,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q140573548
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Anqing,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q140573893
+People's Liberation Army Navy,People's Liberation Army Navy,Great Wall,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q151229
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese training ship Zheng He,,,People's Republic of China,,,,,,,,,,https://www.wikidata.org/wiki/Q15926497
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese landing ship Jinggang Shan,,,People's Republic of China,,,,,,,,,,https://www.wikidata.org/wiki/Q15978951
+People's Liberation Army Navy,People's Liberation Army Navy,Zhuanghe,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q16924308
+People's Liberation Army Navy,People's Liberation Army Navy,Xiangyanghong 5,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q16924309
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese sonar trials ship Beidiao 993,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q16924310
+People's Liberation Army Navy,People's Liberation Army Navy,Type 210 icebreaker,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q16924691
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Changchun,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q17500661
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Zhengzhou,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q17500824
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Kunming,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q17500857
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese frigate Wenzhou (526),,,,,,,,,,,,,https://www.wikidata.org/wiki/Q17500906
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese frigate Ma'anshan,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q17500989
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese frigate Xuzhou (530),,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18111877
+People's Liberation Army Navy,People's Liberation Army Navy,Zhoushan,,,,,,,,,132,,,,https://www.wikidata.org/wiki/Q18119056
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese frigate Hengyang (568),,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18119146
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese frigate Yuncheng (571),,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18119241
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese frigate Huangshan (570),,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18119530
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese frigate Yulin (569),,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18165272
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese frigate Changzhou (549),,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18233384
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese frigate Yiyang (548),,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18233387
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese frigate Yantai (538),,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18384336
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese frigate Yancheng (546),,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18384337
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese frigate Sanya,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18651225
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese frigate Linyi,,412000047,People's Republic of China,,,2012,,,134,,,,https://www.wikidata.org/wiki/Q18651425
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese frigate Yueyang (575),,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18653040
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese frigate Liuzhou (573),,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18653978
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese frigate Weifang (550),,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18654374
+People's Liberation Army Navy,People's Liberation Army Navy,Hengshui,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18659008
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Guangzhou,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q19376036
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Wuhan,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q19376038
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese frigate Huanggang (577),,,,,,,,,,,,,https://www.wikidata.org/wiki/Q19854211
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese frigate Daqing (576),,,,,,,,,,,,,https://www.wikidata.org/wiki/Q19854213
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Xi'an,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q19854215
+People's Liberation Army Navy,People's Liberation Army Navy,Xu Xiake,,,People's Republic of China,,,,,,,,,,https://www.wikidata.org/wiki/Q20063344
+People's Liberation Army Navy,People's Liberation Army Navy,HMS Gannet,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q20870372
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese frigate Handan (579),,,,,,,,,,,,,https://www.wikidata.org/wiki/Q22098898
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Changsha,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q22099180
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Hefei,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q22099554
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese frigate Jingzhou (532),,,,,,,,,,,,,https://www.wikidata.org/wiki/Q22100307
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Jinan,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q22101065
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese frigate Yangzhou (578),,,People's Republic of China,,,,,,,,,,https://www.wikidata.org/wiki/Q22101543
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese frigate Xiangtan (531),,,,,,,,,,,,,https://www.wikidata.org/wiki/Q24836877
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Yinchuan,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q28409183
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese frigate Binzhou,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q28417298
+People's Liberation Army Navy,People's Liberation Army Navy,Japanese escort Manju,,,Empire of Japan,,,,,,,,,,https://www.wikidata.org/wiki/Q28721710
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Xining,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q30942565
+People's Liberation Army Navy,People's Liberation Army Navy,Qi Jiguang,,,People's Republic of China,,,2017,,,,,,,https://www.wikidata.org/wiki/Q30946098
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese frigate Xuchang,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q30950762
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese landing helicopter dock Hubei,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q31063334
+People's Liberation Army Navy,People's Liberation Army Navy,Soviet destroyer Rezky,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3411131
+People's Liberation Army Navy,People's Liberation Army Navy,Haiyang Shan,,,People's Republic of China,,,,,,,,,,https://www.wikidata.org/wiki/Q48816812
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese frigate Wuhu (539),,,,,,,,,,,,,https://www.wikidata.org/wiki/Q48881796
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Xiamen,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q48881799
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese frigate Rizhao (598),,,,,,,,,,,,,https://www.wikidata.org/wiki/Q48928846
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese aviation training ship Shichang,,,People's Republic of China,,,1996,,,,,,,https://www.wikidata.org/wiki/Q5100705
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese corvette Yangwu,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q5100739
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese cruiser Yangwei,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q5100746
+People's Liberation Army Navy,People's Liberation Army Navy,Soviet destroyer Rekordny,,,People's Republic of China,,,,,,,,,,https://www.wikidata.org/wiki/Q5100750
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Haikou,,,People's Republic of China,,,,,,,,,,https://www.wikidata.org/wiki/Q5100752
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Lanzhou,,,People's Republic of China,,,,,,,,,,https://www.wikidata.org/wiki/Q5100753
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese frigate Dongguan,,,People's Republic of China,,,,,,,,,,https://www.wikidata.org/wiki/Q5100793
+People's Liberation Army Navy,People's Liberation Army Navy,Soviet destroyer Reshitelny,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q55522372
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese cruiser Nan Chen,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q55607437
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese frigate Anyang (599),,,,,,,,,,,,,https://www.wikidata.org/wiki/Q55708010
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese cruiser Hai Chen,,,Qing dynasty,,,,,,,,,,https://www.wikidata.org/wiki/Q55708041
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese cruiser Hai Shew,,,Qing dynasty,,,,,,,,,,https://www.wikidata.org/wiki/Q55708042
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Fu Bo,,,Republic of China,,,,,,,,,,https://www.wikidata.org/wiki/Q56271629
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Ürümqi,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q56272400
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese frigate Xianning (500),,,,,,,,,,,,,https://www.wikidata.org/wiki/Q60989211
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Nanjing,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q60995424
+People's Liberation Army Navy,People's Liberation Army Navy,Japanese gunboat Atami,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q6158663
+People's Liberation Army Navy,People's Liberation Army Navy,Japanese gunboat Ataka,,,Empire of Japan,,,,,,,,,,https://www.wikidata.org/wiki/Q6158665
+People's Liberation Army Navy,People's Liberation Army Navy,Japanese gunboat Fushimi,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q6158680
+People's Liberation Army Navy,People's Liberation Army Navy,Japanese gunboat Futami,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q6158681
+People's Liberation Army Navy,People's Liberation Army Navy,Japanese gunboat Seta,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q6158706
+People's Liberation Army Navy,People's Liberation Army Navy,Japanese gunboat Sumida,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q6158711
+People's Liberation Army Navy,People's Liberation Army Navy,Japanese gunboat Toba,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q6158714
+People's Liberation Army Navy,People's Liberation Army Navy,Japanese gunboat Uji,,,Empire of Japan,,,,,,,,,,https://www.wikidata.org/wiki/Q6158722
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese frigate Nantong (533),,,,,,,,,,,,,https://www.wikidata.org/wiki/Q65046167
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese destroyer Zhanjiang,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q65052895
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese frigate Zaozhuang (542),,,,,,,,,,,,,https://www.wikidata.org/wiki/Q65061173
+People's Liberation Army Navy,People's Liberation Army Navy,HMS Aurora,,,United Kingdom,,,1937,,,154.23,,,,https://www.wikidata.org/wiki/Q705231
+People's Liberation Army Navy,People's Liberation Army Navy,Chinese cruiser Nan Shui,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q85752075
+People's Liberation Army Navy,People's Liberation Army Navy,Hadal 1 ARV,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q97178497

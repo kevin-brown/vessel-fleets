@@ -1,0 +1,430 @@
+fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
+Russian Navy,Russian Navy,Admiral Grigorovich,4612540,,Russia,,,2016,,,124.8,,,,https://www.wikidata.org/wiki/Q18396307
+Russian Navy,Russian Navy,Liven,4615176,,,,,1991,,,59.3,,,,https://www.wikidata.org/wiki/Q99198666
+Russian Navy,Russian Navy,Yantar,4617863,273546520,Russia,,,2010,,,107.8,,,,https://www.wikidata.org/wiki/Q32362626
+Russian Navy,Russian Navy,Georgy Kozmin,4619330,,Russia,,,1979,,,130.3,,,,https://www.wikidata.org/wiki/Q140715210
+Russian Navy,Russian Navy,Генерал Рябиков,4622260,,,,,1979,,,,,,,https://www.wikidata.org/wiki/Q131555127
+Russian Navy,Russian Navy,Vsevolod Bobrov,4726999,,Russia,,,2021,,,,,,,https://www.wikidata.org/wiki/Q115142072
+Russian Navy,Russian Navy,Иман (танкер),6617427,,Soviet Union,,,1966,,,105.4,,,,https://www.wikidata.org/wiki/Q131520089
+Russian Navy,Russian Navy,RFA Black Rover,7329338,,,,,1974,,,,,,,https://www.wikidata.org/wiki/Q83579226
+Russian Navy,Russian Navy,Siziman,8711875,273334330,Russia,,,1989,,,77,1905,2644,,https://www.wikidata.org/wiki/Q117071802
+Russian Navy,Russian Navy,Desna,8711887,273130600,Russia,,,1989,,,77,1908,3112,,https://www.wikidata.org/wiki/Q117071803
+Russian Navy,Russian Navy,Mariza,8711930,273449410,Russia,,,1990,,,77,1908,2698,,https://www.wikidata.org/wiki/Q117066900
+Russian Navy,Russian Navy,Vega,8724822,273424010,Russia,,,1987,,,53,702,473,,https://www.wikidata.org/wiki/Q117072495
+Russian Navy,Russian Navy,Lilaste,8846876,273314040,Russia,,,1972,,,101,885,1634,,https://www.wikidata.org/wiki/Q117076329
+Russian Navy,Russian Navy,Hilda,8857590,273444560,Russia,,,1983,,,72,792,1178,,https://www.wikidata.org/wiki/Q117076414
+Russian Navy,Russian Navy,Pavino,8870918,274481646,Russia,,,1978,,,60,949,1621,,https://www.wikidata.org/wiki/Q117076720
+Russian Navy,Russian Navy,KIL-158,8922503,,,,,1989,,,,,,,https://www.wikidata.org/wiki/Q131540033
+Russian Navy,Russian Navy,Narva,8923557,273430960,Russia,,,1978,,,60,950,1621,,https://www.wikidata.org/wiki/Q117077337
+Russian Navy,Russian Navy,Oktopus,8923569,273448340,Russia,,,1973,,,59,868,1621,,https://www.wikidata.org/wiki/Q117077338
+Russian Navy,Russian Navy,Novitskiy,8923636,273434760,Russia,,,1976,,,60,950,1621,,https://www.wikidata.org/wiki/Q117077342
+Russian Navy,Russian Navy,Obespechivayushchiy,8923648,,Russia,,,1979,,,60,950,1621,,https://www.wikidata.org/wiki/Q117077343
+Russian Navy,Russian Navy,Oktyabrskiy,8923650,,Russia,,,1971,,,59,950,1634,,https://www.wikidata.org/wiki/Q117077344
+Russian Navy,Russian Navy,Dalnegorsk,8923662,273428830,Russia,,,1976,,,60,882,1428,,https://www.wikidata.org/wiki/Q117077345
+Russian Navy,Russian Navy,Plavunets,8923686,412440494,Russia,,,1977,,,60,868,1621,,https://www.wikidata.org/wiki/Q117077346
+Russian Navy,Russian Navy,Raisa Onuchina,8923703,273133700,Russia,,,1978,,,60,950,1621,,https://www.wikidata.org/wiki/Q117077347
+Russian Navy,Russian Navy,Aksioma,8923727,273430910,Russia,,,1972,,,60,824,599,,https://www.wikidata.org/wiki/Q115573675
+Russian Navy,Russian Navy,Yug,8923739,,Russia,,,1971,,,59,950,1634,,https://www.wikidata.org/wiki/Q117077349
+Russian Navy,Russian Navy,Zelenets,8923741,,Russia,,,1974,,,60,889,1634,,https://www.wikidata.org/wiki/Q117077350
+Russian Navy,Russian Navy,Shipka,8923935,273428160,Russia,,,1967,,,53,853,1240,,https://www.wikidata.org/wiki/Q117077353
+Russian Navy,Russian Navy,Severyanka,8929472,273449020,Russia,,,1978,,,60,950,1621,,https://www.wikidata.org/wiki/Q117077424
+Russian Navy,Russian Navy,Araks,8933227,,Russia,,,1980,,,60,950,1304,,https://www.wikidata.org/wiki/Q117077436
+Russian Navy,Russian Navy,Damanskiy,8934764,,Russia,,,1968,,,52,749,599,,https://www.wikidata.org/wiki/Q117077459
+Russian Navy,Russian Navy,Yenisey,8956475,,Russia,,,1981,,,152.6,,,,https://www.wikidata.org/wiki/Q1686860
+Russian Navy,Russian Navy,Don,8974049,273445810,Russia,,,1966,,,52,853,1266,,https://www.wikidata.org/wiki/Q117077948
+Russian Navy,Russian Navy,Gerkules,8977508,273440280,Russia,,,1979,,,97,2117,1650,,https://www.wikidata.org/wiki/Q117077991
+Russian Navy,Russian Navy,Transbunker,9037795,273317910,Russia,,,1992,,,77,1908,2616,,https://www.wikidata.org/wiki/Q117080045
+Russian Navy,Russian Navy,Fortuna 1,9066409,273337720,Russia,,,1993,,,73,1117,2020,,https://www.wikidata.org/wiki/Q117066548
+Russian Navy,Russian Navy,Academic Pashin,9778193,,Russia,,,2016,,,130,7508,,,https://www.wikidata.org/wiki/Q65086077
+Russian Navy,Russian Navy,Ilya Muromets,9820233,273392020,Russia,,,2017,,,84,4530,,,https://www.wikidata.org/wiki/Q25973082
+Russian Navy,Russian Navy,B-588 Ufa,,,Russia,,,,,,,,,,https://www.wikidata.org/wiki/Q10001676
+Russian Navy,Russian Navy,B-602 Magadan,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q10001687
+Russian Navy,Russian Navy,B-608 Mozhaysk,,,Russia,,,,,,,,,,https://www.wikidata.org/wiki/Q10001689
+Russian Navy,Russian Navy,B-610 Yakutsk,,,Russia,,,,,,,,,,https://www.wikidata.org/wiki/Q10001709
+Russian Navy,Russian Navy,Naro-Fominsk,,,,,,,,,74.1,,,,https://www.wikidata.org/wiki/Q10002107
+Russian Navy,Russian Navy,Vasilevskiy,,,Russia,,,,,,,,,,https://www.wikidata.org/wiki/Q100605212
+Russian Navy,Russian Navy,Krasnodar,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q1035479
+Russian Navy,Russian Navy,K-157 Vepr,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q1043224
+Russian Navy,Russian Navy,Svir,,,Russia,,,1988,,,145.7,,,,https://www.wikidata.org/wiki/Q104789760
+Russian Navy,Russian Navy,Russian corvette Hero of the Russian Federation Aldar Tsydenzhapov,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q105758661
+Russian Navy,Russian Navy,Skoryy,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q105972697
+Russian Navy,Russian Navy,Sderzhanny,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q105985981
+Russian Navy,Russian Navy,Amethyst,,,Russia,,,,,,,,,,https://www.wikidata.org/wiki/Q107362180
+Russian Navy,Russian Navy,Russian corvette Kalmykia,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q108597862
+Russian Navy,Russian Navy,Russian corvette Kazanets,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q108598012
+Russian Navy,Russian Navy,Russian corvette Zelenodolsk,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q108598121
+Russian Navy,Russian Navy,Urengoy,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q108598220
+Russian Navy,Russian Navy,Russian corvette Aleksin,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q108598365
+Russian Navy,Russian Navy,Kabardino-Balkariya,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q108598448
+Russian Navy,Russian Navy,Russian corvette MPK-105,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q108616378
+Russian Navy,Russian Navy,Russian corvette MPK-213,,,,,,1988,,,,,,,https://www.wikidata.org/wiki/Q108617835
+Russian Navy,Russian Navy,Russian corvette MPK-216,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q108617856
+Russian Navy,Russian Navy,MPK-67,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q108795305
+Russian Navy,Russian Navy,Ust-Bolsheretsk,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q109279833
+Russian Navy,Russian Navy,Soviet frigate Razyashchiy,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q109537799
+Russian Navy,Russian Navy,Chesma,,,Russia,,,,,,331,,,,https://www.wikidata.org/wiki/Q1098150
+Russian Navy,Russian Navy,Orsk,,,Russia,,,,,,113.1,,,,https://www.wikidata.org/wiki/Q111353711
+Russian Navy,Russian Navy,Azov,,,Russia,1992,,1990,,,112.5,,,,https://www.wikidata.org/wiki/Q111431031
+Russian Navy,Russian Navy,B-603 Volkhov,,,Russia,,,,,,,,,,https://www.wikidata.org/wiki/Q112274812
+Russian Navy,Russian Navy,Spasatel Vasiliy Bekh,,273542830,Russia,,,,,,57,,,,https://www.wikidata.org/wiki/Q112610479
+Russian Navy,Russian Navy,Oryol,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q11292695
+Russian Navy,Russian Navy,Olenegorsky gornyak,,,Russia,,,1976,,,112.5,,,,https://www.wikidata.org/wiki/Q11292908
+Russian Navy,Russian Navy,Ivan Golubets,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q114961963
+Russian Navy,Russian Navy,Orekhovo-Zuevo,,,,,,,,,74.1,,,,https://www.wikidata.org/wiki/Q115254339
+Russian Navy,Russian Navy,Grayvoron,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q115254340
+Russian Navy,Russian Navy,"Professor Nikolay Muru (tugboat, 2014)",,,,,,,,,,,,,https://www.wikidata.org/wiki/Q115254486
+Russian Navy,Russian Navy,TK-17 Arkhangelsk,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q1168537
+Russian Navy,Russian Navy,Kaliningrad,,,,,,,,,112.5,,,,https://www.wikidata.org/wiki/Q11733790
+Russian Navy,Russian Navy,Degop,,,,,,1719,,,,,,,https://www.wikidata.org/wiki/Q122331555
+Russian Navy,Russian Navy,Minsk,,,Russia,,,1983,,,112.5,,,,https://www.wikidata.org/wiki/Q122460753
+Russian Navy,Russian Navy,Askold,,,,,,,,,67,,,,https://www.wikidata.org/wiki/Q123336626
+Russian Navy,Russian Navy,Pantera,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q12371945
+Russian Navy,Russian Navy,Ivanovets,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q124412274
+Russian Navy,Russian Navy,Shuya,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q124417713
+Russian Navy,Russian Navy,Sergey Kotov,,,Russia,,,2022,,,91.3,,,,https://www.wikidata.org/wiki/Q124739948
+Russian Navy,Russian Navy,Dmitry Rogachev,,,Russia,,,2019,,,,,,,https://www.wikidata.org/wiki/Q124749852
+Russian Navy,Russian Navy,Pavel Derzhavin,,,Russia,,,2020,,,,,,,https://www.wikidata.org/wiki/Q124812347
+Russian Navy,Russian Navy,Yamal,,,,,,,,,112.5,,,,https://www.wikidata.org/wiki/Q125122045
+Russian Navy,Russian Navy,Tayfun,,,Russia,,,,,,,,,,https://www.wikidata.org/wiki/Q125181693
+Russian Navy,Russian Navy,Russian border patrol ship Volga,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q125372428
+Russian Navy,Russian Navy,Russian border patrol ship Neva,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q125372449
+Russian Navy,Russian Navy,S-56,,,,,,1942,,,,,,,https://www.wikidata.org/wiki/Q1254559
+Russian Navy,Russian Navy,Russian border patrol ship Anadyr,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q125635181
+Russian Navy,Russian Navy,Kovrovets,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q125981002
+Russian Navy,Russian Navy,Tsiklon,,,Russia,,,,,,,,,,https://www.wikidata.org/wiki/Q126002862
+Russian Navy,Russian Navy,U-2353,,,Nazi Germany,,,,,,,,,,https://www.wikidata.org/wiki/Q12804645
+Russian Navy,Russian Navy,Russian destroyer Krasny Krym,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q131312688
+Russian Navy,Russian Navy,INS Tushil,,,India,,,,,,,,,,https://www.wikidata.org/wiki/Q131325031
+Russian Navy,Russian Navy,Kildin,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q131342002
+Russian Navy,Russian Navy,Снайпер,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q131405622
+Russian Navy,Russian Navy,Турбинист (тральщик),,,,,,,,,,,,,https://www.wikidata.org/wiki/Q131414109
+Russian Navy,Russian Navy,Valentin Pikul,,,Russia,,,,,,,,,,https://www.wikidata.org/wiki/Q131429750
+Russian Navy,Russian Navy,Крым (разведывательный корабль),,,,,,1969,,,,,,,https://www.wikidata.org/wiki/Q131447925
+Russian Navy,Russian Navy,Кавказ (разведывательный корабль),,,,,,,,,,,,,https://www.wikidata.org/wiki/Q131448250
+Russian Navy,Russian Navy,Приазовье (разведывательный корабль),,,,,,1987,,,,,,,https://www.wikidata.org/wiki/Q131453927
+Russian Navy,Russian Navy,Экватор (разведывательный корабль),,,,,,,,,,,,,https://www.wikidata.org/wiki/Q131460026
+Russian Navy,Russian Navy,Океан (разведывательный корабль),,,,,,,,,,,,,https://www.wikidata.org/wiki/Q131472811
+Russian Navy,Russian Navy,Ivan Bubnov,,,,,,1975,,,,,,,https://www.wikidata.org/wiki/Q131523033
+Russian Navy,Russian Navy,INS Tamal,,,India,,,,,,,,,,https://www.wikidata.org/wiki/Q132861417
+Russian Navy,Russian Navy,Владимир Андреев,,,Russia,,,,,,,,,,https://www.wikidata.org/wiki/Q134704073
+Russian Navy,Russian Navy,базовый тральщик Сергей Преминин,,,Russia,,,2025,,,,,,,https://www.wikidata.org/wiki/Q137565570
+Russian Navy,Russian Navy,Varyag,,,,,,1989,,,187,,,,https://www.wikidata.org/wiki/Q1406880
+Russian Navy,Russian Navy,Oleg,,,Russia,,,,,,134.2,,,,https://www.wikidata.org/wiki/Q1502804
+Russian Navy,Russian Navy,K-335 Gepard,,,,,,,,,113.0,,,,https://www.wikidata.org/wiki/Q1514921
+Russian Navy,Russian Navy,S-13,,,Soviet Union,,,,,,77.8,,,,https://www.wikidata.org/wiki/Q1564225
+Russian Navy,Russian Navy,Alexandr Shabalin,,,Russia,,,,,,369,,,,https://www.wikidata.org/wiki/Q16010234
+Russian Navy,Russian Navy,B-340,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q16486588
+Russian Navy,Russian Navy,B-806 Dmitrov,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q16534906
+Russian Navy,Russian Navy,Russian ship Rozhdestwo Khristovo,,,Russia,,,,,,,,,,https://www.wikidata.org/wiki/Q16656055
+Russian Navy,Russian Navy,M-172,,,Soviet Union,,,,,,,,,,https://www.wikidata.org/wiki/Q16672978
+Russian Navy,Russian Navy,M-296,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q16672980
+Russian Navy,Russian Navy,M-77,,,Soviet Union,,,,,,,,,,https://www.wikidata.org/wiki/Q16672990
+Russian Navy,Russian Navy,Novosibirsk,,,,,,,,,120,,,,https://www.wikidata.org/wiki/Q16681510
+Russian Navy,Russian Navy,Petrozavodsk,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q16686173
+Russian Navy,Russian Navy,K-44 Riazan,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q16693449
+Russian Navy,Russian Navy,C-382,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q16693468
+Russian Navy,Russian Navy,Samum,,,Russia,,,1991,,,,,,,https://www.wikidata.org/wiki/Q16694254
+Russian Navy,Russian Navy,Yuri Ivanov,,,Russia,,,,,,95,,,,https://www.wikidata.org/wiki/Q16722771
+Russian Navy,Russian Navy,Soviet submarine K-219,,,Soviet Union,,,,,,128,11500,,,https://www.wikidata.org/wiki/Q1718019
+Russian Navy,Russian Navy,Soviet submarine K-279,,,,,,,,,139,,,,https://www.wikidata.org/wiki/Q1718025
+Russian Navy,Russian Navy,Soviet submarine K-8,,,Soviet Union,,,,,,107.4,,,,https://www.wikidata.org/wiki/Q1718032
+Russian Navy,Russian Navy,Tyulen,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q17266193
+Russian Navy,Russian Navy,Goto Predestinatsia,,,Russia,,,,,,,,,,https://www.wikidata.org/wiki/Q17483996
+Russian Navy,Russian Navy,S-7,,,Soviet Union,,,,,,,,,,https://www.wikidata.org/wiki/Q17510803
+Russian Navy,Russian Navy,K-222,,,Soviet Union,,,,,,,,,,https://www.wikidata.org/wiki/Q1754034
+Russian Navy,Russian Navy,K-571 Krasnoyarsk,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q17562947
+Russian Navy,Russian Navy,Soviet submarine TK-202,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q1786800
+Russian Navy,Russian Navy,S-101,,,Soviet Union,,,,,,,,,,https://www.wikidata.org/wiki/Q18164307
+Russian Navy,Russian Navy,Triton-NN,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18327589
+Russian Navy,Russian Navy,Admiral Essen,,,Russia,,,2016,,,124.8,,,,https://www.wikidata.org/wiki/Q18396308
+Russian Navy,Russian Navy,Generalissimus Suvorov,,,Russia,,,,,,,,,,https://www.wikidata.org/wiki/Q18399120
+Russian Navy,Russian Navy,B-237 Rostov-na-Donu,,,Russia,,,2014,,,76.2,,,,https://www.wikidata.org/wiki/Q18399867
+Russian Navy,Russian Navy,B-261 Novorossiysk,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18399870
+Russian Navy,Russian Navy,Stariy Oskol,,,Russia,,,,,,73.8,,,,https://www.wikidata.org/wiki/Q18399873
+Russian Navy,Russian Navy,B-265 Krasnodar,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18399878
+Russian Navy,Russian Navy,Velikiy Novgorod,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18399881
+Russian Navy,Russian Navy,B-271 Kolpino,,,Russia,,,,,,,,,,https://www.wikidata.org/wiki/Q18399883
+Russian Navy,Russian Navy,Svyatoy Georgiy,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18400067
+Russian Navy,Russian Navy,Десантные катера проекта CTM NG,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18406528
+Russian Navy,Russian Navy,Admiral Makarov,,,Russia,,,2017,,,125,,,,https://www.wikidata.org/wiki/Q18543254
+Russian Navy,Russian Navy,Russian landing ship Nikolay Vilkov,,,Russia,,,,,,113.1,,,,https://www.wikidata.org/wiki/Q18816894
+Russian Navy,Russian Navy,Alexander Nevsky,,,Russia,,,,,,,,,,https://www.wikidata.org/wiki/Q1953934
+Russian Navy,Russian Navy,Knyaz Oleg,,,Russia,,,,,,,,,,https://www.wikidata.org/wiki/Q19563383
+Russian Navy,Russian Navy,Arkhangelsk,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q19741915
+Russian Navy,Russian Navy,Velikiye Luki,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q19741935
+Russian Navy,Russian Navy,Goto Predestinatsia,,,Russia,,,,,,,,,,https://www.wikidata.org/wiki/Q1979665
+Russian Navy,Russian Navy,Krab,,,Russia,,,,,,,,,,https://www.wikidata.org/wiki/Q1981670
+Russian Navy,Russian Navy,Sinop,,,Russia,,,,,,331,,,,https://www.wikidata.org/wiki/Q1985769
+Russian Navy,Russian Navy,Delfin,,,Russia,,,,,,,,,,https://www.wikidata.org/wiki/Q1988511
+Russian Navy,Russian Navy,"B-586 Kronstadt (submarine, 2018)",,,,,,,,,57,,,,https://www.wikidata.org/wiki/Q19906456
+Russian Navy,Russian Navy,Kholmsk,,,Russia,1991,,1986,,,,,,,https://www.wikidata.org/wiki/Q19907022
+Russian Navy,Russian Navy,Pochtovy,,,Russian Empire,,,,,,,,,,https://www.wikidata.org/wiki/Q1991045
+Russian Navy,Russian Navy,Kostroma,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q1995696
+Russian Navy,Russian Navy,Admiral Ushakov,,,Russia,,,,,,156,,,,https://www.wikidata.org/wiki/Q20052556
+Russian Navy,Russian Navy,Rurik,,,Russia,,,,,,,,,,https://www.wikidata.org/wiki/Q2032907
+Russian Navy,Russian Navy,Sankt Peterburg,,,,,,,,,120,,,,https://www.wikidata.org/wiki/Q2038001
+Russian Navy,Russian Navy,Rostislav,,,Russia,,,,,,107.2,,,,https://www.wikidata.org/wiki/Q2065996
+Russian Navy,Russian Navy,Novocherkassk,,,Russia,,,1987,,,112.5,,,,https://www.wikidata.org/wiki/Q21002417
+Russian Navy,Russian Navy,S-99,,,,,,,,,62.2,,,,https://www.wikidata.org/wiki/Q2117776
+Russian Navy,Russian Navy,Zelyonyy Dol,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q21639776
+Russian Navy,Russian Navy,Kareliya,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q21640111
+Russian Navy,Russian Navy,Communist,,,Russian Empire,,,1891,,,83.96,,,,https://www.wikidata.org/wiki/Q21640433
+Russian Navy,Russian Navy,Serpukhov,,,Russia,,,,,,74.1,,,,https://www.wikidata.org/wiki/Q21644379
+Russian Navy,Russian Navy,Soviet submarine S-178,,,Soviet Union,,,,,,76,,,,https://www.wikidata.org/wiki/Q2204400
+Russian Navy,Russian Navy,TK-12 Simbirsk,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q2384467
+Russian Navy,Russian Navy,Pamiat Merkuria,,,Russia,,,,,,,,,,https://www.wikidata.org/wiki/Q2424120
+Russian Navy,Russian Navy,Yury Dolgorukiy,,,Russia,,,2013,,,170,,,,https://www.wikidata.org/wiki/Q2454760
+Russian Navy,Russian Navy,Imperator Aleksandr III,,,,,,,,,170,,,,https://www.wikidata.org/wiki/Q25393992
+Russian Navy,Russian Navy,Uglich,,,,,,,,,74.1,,,,https://www.wikidata.org/wiki/Q25394566
+Russian Navy,Russian Navy,Veliky Ystyug,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q25395759
+Russian Navy,Russian Navy,Admiral Ushakov,,,Soviet Union,,,1974,,,252,,,,https://www.wikidata.org/wiki/Q2573281
+Russian Navy,Russian Navy,TK-210,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q2577372
+Russian Navy,Russian Navy,M-118,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q2585863
+Russian Navy,Russian Navy,Vladimir Monomakh,,,Russia,,,,,,,,,,https://www.wikidata.org/wiki/Q2603581
+Russian Navy,Russian Navy,Moskva,,,Soviet Union,,,,,,189,,,,https://www.wikidata.org/wiki/Q2638679
+Russian Navy,Russian Navy,Admiral Kuznetsov,,,Russia,1992,,1990,,,306.45,,,,https://www.wikidata.org/wiki/Q274924
+Russian Navy,Russian Navy,Russian corvette Sovershennyy,,,Russia,,,,,,104.5,,,,https://www.wikidata.org/wiki/Q28127155
+Russian Navy,Russian Navy,Vyshni Volochyok,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q28667516
+Russian Navy,Russian Navy,Minsk,,,,,,,,,273.1,,,,https://www.wikidata.org/wiki/Q288365
+Russian Navy,Russian Navy,Knyaz Vladimir,,,Russia,,,,,,170,,,,https://www.wikidata.org/wiki/Q2907528
+Russian Navy,Russian Navy,Pyotr Velikiy,,,,,,1998,,,252,,,,https://www.wikidata.org/wiki/Q3052778
+Russian Navy,Russian Navy,K-152 Nerpa,,,,,,,,,113.0,,,,https://www.wikidata.org/wiki/Q306111
+Russian Navy,Russian Navy,Ulyanovsk,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q30891273
+Russian Navy,Russian Navy,Perm,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q30891277
+Russian Navy,Russian Navy,Soviet submarine K-171,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3191262
+Russian Navy,Russian Navy,K-50,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3191267
+Russian Navy,Russian Navy,U-1231,,,Nazi Germany,,,,,,,,,,https://www.wikidata.org/wiki/Q3551961
+Russian Navy,Russian Navy,Orenburg,,,,1991,,,,,,,,,https://www.wikidata.org/wiki/Q3811848
+Russian Navy,Russian Navy,Irkutsk,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3811849
+Russian Navy,Russian Navy,K-140,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3811850
+Russian Navy,Russian Navy,Krasnoyarsk,,,Russia,,,,,,,,,,https://www.wikidata.org/wiki/Q3811853
+Russian Navy,Russian Navy,Omsk,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3811855
+Russian Navy,Russian Navy,Smolensk,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3811864
+Russian Navy,Russian Navy,Chelyabinsk,,,Russia,,,,,,,,,,https://www.wikidata.org/wiki/Q3811869
+Russian Navy,Russian Navy,Tver,,,,,,,,,154,,,,https://www.wikidata.org/wiki/Q3811870
+Russian Navy,Russian Navy,KS-411 Orenburg,,,Soviet Union,,,,,,,,,,https://www.wikidata.org/wiki/Q3812185
+Russian Navy,Russian Navy,Losharik,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3837436
+Russian Navy,Russian Navy,Severodvinsk,,,Russia,,,,,,120,,,,https://www.wikidata.org/wiki/Q387941
+Russian Navy,Russian Navy,Tsezar Kunikov,,,Russia,,,1986,,,112.5,,,,https://www.wikidata.org/wiki/Q3920219
+Russian Navy,Russian Navy,Uragan,,,Russia,,,2018,,,65,,,,https://www.wikidata.org/wiki/Q4006282
+Russian Navy,Russian Navy,U-1057,,,Nazi Germany,,,,,,,,,,https://www.wikidata.org/wiki/Q4051916
+Russian Navy,Russian Navy,U-1064,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4051917
+Russian Navy,Russian Navy,U-1058,,,Nazi Germany,,,,,,,,,,https://www.wikidata.org/wiki/Q4051918
+Russian Navy,Russian Navy,U-1305,,,Nazi Germany,,,,,,,,,,https://www.wikidata.org/wiki/Q4051927
+Russian Navy,Russian Navy,AG-21,,,Soviet Union,,,1918,,,,,,,https://www.wikidata.org/wiki/Q4053928
+Russian Navy,Russian Navy,Admiral Golovko,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4057850
+Russian Navy,Russian Navy,Admiral Vinogradov,,,Russia,,,,,,,,,,https://www.wikidata.org/wiki/Q4057851
+Russian Navy,Russian Navy,Admiral Zakharov,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4057854
+Russian Navy,Russian Navy,RFS Admiral Levchenko,,,Russia,,,,,,,,,,https://www.wikidata.org/wiki/Q4057864
+Russian Navy,Russian Navy,Admiral Panteleyev,,,Russia,,,,,,163,,,,https://www.wikidata.org/wiki/Q4057871
+Russian Navy,Russian Navy,Admiral Tributs,,,Russia,,,,,,,,,,https://www.wikidata.org/wiki/Q4057873
+Russian Navy,Russian Navy,Admiral Spiridonov,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4057874
+Russian Navy,Russian Navy,Admiral Kasatonov,,,Russia,,,,,,,,,,https://www.wikidata.org/wiki/Q4057883
+Russian Navy,Russian Navy,Admiral Gorshkov,,,Russia,,,,,,135,,,,https://www.wikidata.org/wiki/Q4057885
+Russian Navy,Russian Navy,Azov,,,Russia,,,,,,,,,,https://www.wikidata.org/wiki/Q4058395
+Russian Navy,Russian Navy,Aysberg,,,Russia,,,,,,59.3,,,,https://www.wikidata.org/wiki/Q4058987
+Russian Navy,Russian Navy,Akula,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4060185
+Russian Navy,Russian Navy,Alexey,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4061953
+Russian Navy,Russian Navy,Alligator,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4062638
+Russian Navy,Russian Navy,Lipetsk,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4073803
+Russian Navy,Russian Navy,B-125,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4073806
+Russian Navy,Russian Navy,B-227,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4073811
+Russian Navy,Russian Navy,K-247,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4073813
+Russian Navy,Russian Navy,B-260 Chita,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4073815
+Russian Navy,Russian Navy,K-255,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4073816
+Russian Navy,Russian Navy,B-251,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4073819
+Russian Navy,Russian Navy,B-307,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4073821
+Russian Navy,Russian Navy,B-380,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4073828
+Russian Navy,Russian Navy,B-396,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4073829
+Russian Navy,Russian Navy,Novosibirsk,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4073832
+Russian Navy,Russian Navy,B-402 Vologda,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4073833
+Russian Navy,Russian Navy,K-412,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4073834
+Russian Navy,Russian Navy,B-413,,,Russia,,,2000,,,,,,,https://www.wikidata.org/wiki/Q4073835
+Russian Navy,Russian Navy,B-440,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4073836
+Russian Navy,Russian Navy,K-492,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4073837
+Russian Navy,Russian Navy,K-502,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4073839
+Russian Navy,Russian Navy,K-507,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4073840
+Russian Navy,Russian Navy,B-524,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4073841
+Russian Navy,Russian Navy,B-808 Yaroslavl,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4073845
+Russian Navy,Russian Navy,B-92,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4073848
+Russian Navy,Russian Navy,BS-64,,,Russia,,,,,,,,,,https://www.wikidata.org/wiki/Q4074028
+Russian Navy,Russian Navy,Soviet destroyer leader Baku,,,Soviet Union,,,,,,,,,,https://www.wikidata.org/wiki/Q4076081
+Russian Navy,Russian Navy,Bespokoyny,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4085717
+Russian Navy,Russian Navy,Boikiy,,,Russia,,,,,,104.5,,,,https://www.wikidata.org/wiki/Q4090368
+Russian Navy,Russian Navy,Bryansk,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4097520
+Russian Navy,Russian Navy,Goby,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4101333
+Russian Navy,Russian Navy,Verkhoturye,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4109199
+Russian Navy,Russian Navy,Vitse-Admiral Zakharyin,,,,,,,,,61,,,,https://www.wikidata.org/wiki/Q4112584
+Russian Navy,Russian Navy,Vice-Admiral Kulakov,,,Russia,,,1982,,,163,,,,https://www.wikidata.org/wiki/Q4112585
+Russian Navy,Russian Navy,Grad Sviyazhsk,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4147370
+Russian Navy,Russian Navy,Russian corvette Gremyashchiy,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4148612
+Russian Navy,Russian Navy,Russian submarine Daniil Moskovsky,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4154549
+Russian Navy,Russian Navy,Ekaterinburg,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4174298
+Russian Navy,Russian Navy,K-506 Zelenograd,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4190338
+Russian Navy,Russian Navy,Ivan Gren,,,,,,2018,,,135,,,,https://www.wikidata.org/wiki/Q4195584
+Russian Navy,Russian Navy,K-102,,,Soviet Union,,,,,,,,,,https://www.wikidata.org/wiki/Q4206064
+Russian Navy,Russian Navy,K-115,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206065
+Russian Navy,Russian Navy,Soviet submarine K-11,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206068
+Russian Navy,Russian Navy,Voronezh,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206070
+Russian Navy,Russian Navy,K-133,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206074
+Russian Navy,Russian Navy,K-14,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206076
+Russian Navy,Russian Navy,Russian submarine K-329 Belgorod,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206077
+Russian Navy,Russian Navy,K-145,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206079
+Russian Navy,Russian Navy,Russian submarine Tigr (K-154),,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206080
+Russian Navy,Russian Navy,Tomsk,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206081
+Russian Navy,Russian Navy,K-16,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206083
+Russian Navy,Russian Navy,K-181,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206086
+Russian Navy,Russian Navy,K-193,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206087
+Russian Navy,Russian Navy,Petropavlovsk-Kamchatskiy,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206097
+Russian Navy,Russian Navy,K-21,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206099
+Russian Navy,Russian Navy,Russian submarine Barnaul (K-263),,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206105
+Russian Navy,Russian Navy,K-253,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206106
+Russian Navy,Russian Navy,K-292,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206107
+Russian Navy,Russian Navy,Russian submarine Samara,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206108
+Russian Navy,Russian Navy,K-284 Akula,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206111
+Russian Navy,Russian Navy,Russian submarine Pantera (K-317),,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206112
+Russian Navy,Russian Navy,K-322 Kashalot,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206113
+Russian Navy,Russian Navy,Russian submarine Leopard (K-328),,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206114
+Russian Navy,Russian Navy,K-314,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206115
+Russian Navy,Russian Navy,K-331 Magadan,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206116
+Russian Navy,Russian Navy,Soviet submarine K-324,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206117
+Russian Navy,Russian Navy,K-367,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206118
+Russian Navy,Russian Navy,K-385,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206122
+Russian Navy,Russian Navy,Soviet submarine K-33,,,Soviet Union,,,,,,,,,,https://www.wikidata.org/wiki/Q4206123
+Russian Navy,Russian Navy,K-387,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206124
+Russian Navy,Russian Navy,Russian submarine Bratsk (K-391),,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206125
+Russian Navy,Russian Navy,K-40,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206127
+Russian Navy,Russian Navy,K-403,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206128
+Russian Navy,Russian Navy,K-408,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206130
+Russian Navy,Russian Navy,K-419 Kuzbass,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206132
+Russian Navy,Russian Navy,K-42,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206133
+Russian Navy,Russian Navy,K-424,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206134
+Russian Navy,Russian Navy,Soviet submarine K-43,,,Soviet Union,,,,,,,,,,https://www.wikidata.org/wiki/Q4206135
+Russian Navy,Russian Navy,K-438,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206137
+Russian Navy,Russian Navy,K-441,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206138
+Russian Navy,Russian Navy,K-447,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206139
+Russian Navy,Russian Navy,K-448,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206140
+Russian Navy,Russian Navy,K-450,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206141
+Russian Navy,Russian Navy,K-431,,,,,,,,,115.4,,,,https://www.wikidata.org/wiki/Q4206142
+Russian Navy,Russian Navy,K-457,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206143
+Russian Navy,Russian Navy,K-458,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206145
+Russian Navy,Russian Navy,K-452,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206146
+Russian Navy,Russian Navy,K-460,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206148
+Russian Navy,Russian Navy,K-461 Volk,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206149
+Russian Navy,Russian Navy,K-469,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206150
+Russian Navy,Russian Navy,K-472,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206151
+Russian Navy,Russian Navy,K-475,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206152
+Russian Navy,Russian Navy,Russian submarine Ak Bars (K-480),,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206153
+Russian Navy,Russian Navy,K-500,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206154
+Russian Navy,Russian Navy,K-523,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206159
+Russian Navy,Russian Navy,K-52,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206161
+Russian Navy,Russian Navy,K-530,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206163
+Russian Navy,Russian Navy,K-55,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206167
+Russian Navy,Russian Navy,K-5,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4206171
+Russian Navy,Russian Navy,K-561 Kazan,,,,,,,,,120,,,,https://www.wikidata.org/wiki/Q4207931
+Russian Navy,Russian Navy,Kambala,,,Russia,,,,,,,,,,https://www.wikidata.org/wiki/Q4210747
+Russian Navy,Russian Navy,Kapitan Belli,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4212937
+Russian Navy,Russian Navy,Karas,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4214253
+Russian Navy,Russian Navy,Karelia,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4214900
+Russian Navy,Russian Navy,Karp,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4215621
+Russian Navy,Russian Navy,Kasatka,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4216508
+Russian Navy,Russian Navy,Keta,,,Russian Empire,,,,,,,,,,https://www.wikidata.org/wiki/Q4219809
+Russian Navy,Russian Navy,Keffal,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4219862
+Russian Navy,Russian Navy,Kommuna,,,,,,,,,96,,,,https://www.wikidata.org/wiki/Q4229819
+Russian Navy,Russian Navy,Koreyets,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4232812
+Russian Navy,Russian Navy,Korolyov,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4233900
+Russian Navy,Russian Navy,L-10 Menzhinets,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4251498
+Russian Navy,Russian Navy,L-11,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4251501
+Russian Navy,Russian Navy,L-12,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4251503
+Russian Navy,Russian Navy,L-20,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4251520
+Russian Navy,Russian Navy,L-7 Voroshilovets,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4251534
+Russian Navy,Russian Navy,L-8 Dzerzhinets,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4251538
+Russian Navy,Russian Navy,L-9 Kirovets,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4251539
+Russian Navy,Russian Navy,Ladny,,,,,,,,,123,,,,https://www.wikidata.org/wiki/Q4252573
+Russian Navy,Russian Navy,Leytenant Zatsarenni,,,Russia,,,1909,,,,,,,https://www.wikidata.org/wiki/Q4257546
+Russian Navy,Russian Navy,L'vitsa,,,Russia,,,,,,,,,,https://www.wikidata.org/wiki/Q4270925
+Russian Navy,Russian Navy,M-261,,,Russia,,,,,,,,,,https://www.wikidata.org/wiki/Q4273188
+Russian Navy,Russian Navy,M-96,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4273232
+Russian Navy,Russian Navy,Russian corvette Bashkortostan,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4273546
+Russian Navy,Russian Navy,Makrel,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4275976
+Russian Navy,Russian Navy,K-123 Mars,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4282419
+Russian Navy,Russian Navy,Marshal Ustinov,,,,,,1978,,,186.5,,,,https://www.wikidata.org/wiki/Q4283248
+Russian Navy,Russian Navy,Marshal Shaposhnikov,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4283250
+Russian Navy,Russian Navy,Minoga,,,Russia,,,,,,,,,,https://www.wikidata.org/wiki/Q4295050
+Russian Navy,Russian Navy,Morzh,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4302675
+Russian Navy,Russian Navy,Burbot,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4312619
+Russian Navy,Russian Navy,Nastoychivyy,,,,,,1988,,,,,,,https://www.wikidata.org/wiki/Q4314023
+Russian Navy,Russian Navy,B-534,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4319172
+Russian Navy,Russian Navy,Novomoskovsk,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4324578
+Russian Navy,Russian Navy,Obninsk,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4329410
+Russian Navy,Russian Navy,Okun,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4333371
+Russian Navy,Russian Navy,Osyotr,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4339297
+Russian Navy,Russian Navy,Ochakov,,,Russia,,,,,,,,,,https://www.wikidata.org/wiki/Q4340626
+Russian Navy,Russian Navy,Paltus,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4342773
+Russian Navy,Russian Navy,Roach,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4365312
+Russian Navy,Russian Navy,Drzewiecki,,,Russia,,,,,,,,,,https://www.wikidata.org/wiki/Q4367145
+Russian Navy,Russian Navy,K-223 Podolsk,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4368038
+Russian Navy,Russian Navy,Poltava,,,Russia,,,,,,,,,,https://www.wikidata.org/wiki/Q4370765
+Russian Navy,Russian Navy,Pskov,,,,,,1993,,,,,,,https://www.wikidata.org/wiki/Q4382971
+Russian Navy,Russian Navy,S-10,,,Soviet Union,,,,,,,,,,https://www.wikidata.org/wiki/Q4402850
+Russian Navy,Russian Navy,S-11,,,Soviet Union,,,,,,,,,,https://www.wikidata.org/wiki/Q4402856
+Russian Navy,Russian Navy,S-12,,,Soviet Union,,,,,,,,,,https://www.wikidata.org/wiki/Q4402858
+Russian Navy,Russian Navy,C-15,,,Soviet Union,,,,,,,,,,https://www.wikidata.org/wiki/Q4402859
+Russian Navy,Russian Navy,C-14,,,Soviet Union,,,,,,,,,,https://www.wikidata.org/wiki/Q4402860
+Russian Navy,Russian Navy,C-16,,,Soviet Union,,,,,,,,,,https://www.wikidata.org/wiki/Q4402861
+Russian Navy,Russian Navy,Soviet submarine S-189,,,,,,2007,,,,,,,https://www.wikidata.org/wiki/Q4402864
+Russian Navy,Russian Navy,C-17,,,Soviet Union,,,,,,,,,,https://www.wikidata.org/wiki/Q4402866
+Russian Navy,Russian Navy,С-273,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4402875
+Russian Navy,Russian Navy,С-360,,,Soviet Union,,,,,,,,,,https://www.wikidata.org/wiki/Q4402885
+Russian Navy,Russian Navy,S-4,,,Soviet Union,,,,,,,,,,https://www.wikidata.org/wiki/Q4402889
+Russian Navy,Russian Navy,S-5,,,Soviet Union,,,,,,,,,,https://www.wikidata.org/wiki/Q4402895
+Russian Navy,Russian Navy,S-6,,,Soviet Union,,,,,,,,,,https://www.wikidata.org/wiki/Q4402897
+Russian Navy,Russian Navy,S-8,,,Soviet Union,,,,,,,,,,https://www.wikidata.org/wiki/Q4402903
+Russian Navy,Russian Navy,S-9,,,Soviet Union,,,,,,,,,,https://www.wikidata.org/wiki/Q4402905
+Russian Navy,Russian Navy,Svyatoy Georgiy Pobedonosets,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4411559
+Russian Navy,Russian Navy,Severomorsk,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4412598
+Russian Navy,Russian Navy,Severyanka,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4412649
+Russian Navy,Russian Navy,Sig,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4418547
+Russian Navy,Russian Navy,Skat,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4421627
+Russian Navy,Russian Navy,Smetlivyy,,,,1992,,1969,,,,,,,https://www.wikidata.org/wiki/Q4424465
+Russian Navy,Russian Navy,Som,,,,,,,,,19.3,,,,https://www.wikidata.org/wiki/Q4428646
+Russian Navy,Russian Navy,Soobrazitelny,,,Russia,,,,,,,,,,https://www.wikidata.org/wiki/Q4428879
+Russian Navy,Russian Navy,Tula,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4465085
+Russian Navy,Russian Navy,Utka,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4478864
+Russian Navy,Russian Navy,Feldmarshal graf Sheremetev,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4482523
+Russian Navy,Russian Navy,Sch-216,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4528352
+Russian Navy,Russian Navy,Schuka,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4529165
+Russian Navy,Russian Navy,Yaroslav Mudry,,,,,,2009,,,130,,,,https://www.wikidata.org/wiki/Q4538778
+Russian Navy,Russian Navy,Russian corvette Gromky,,,Russia,,,,,,,,,,https://www.wikidata.org/wiki/Q48941252
+Russian Navy,Russian Navy,K-278 Komsomolets,,,,,,,,,110,,,,https://www.wikidata.org/wiki/Q499298
+Russian Navy,Russian Navy,Admiral Nakhimov,,,,,,1983,,,250.1,,,,https://www.wikidata.org/wiki/Q504292
+Russian Navy,Russian Navy,Sovetsk,,,Russia,,,,,,65,,,,https://www.wikidata.org/wiki/Q52280243
+Russian Navy,Russian Navy,Forel,,,,,,1902,,,13.00,,,,https://www.wikidata.org/wiki/Q542483
+Russian Navy,Russian Navy,Russian frigate Dzerzhinskiy,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q55657770
+Russian Navy,Russian Navy,Pyotr Morgunov,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q55659223
+Russian Navy,Russian Navy,Russian submarine Severstal,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q56289963
+Russian Navy,Russian Navy,Schkwal,,,Russia,,,,,,65,,,,https://www.wikidata.org/wiki/Q56295003
+Russian Navy,Russian Navy,Admiral Flota Issakow,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q56312897
+Russian Navy,Russian Navy,Kiev,,,Russia,,,,,,273.1,,,,https://www.wikidata.org/wiki/Q576829
+Russian Navy,Russian Navy,K-19,,,Soviet Union,,,,,,114.1,,,,https://www.wikidata.org/wiki/Q580124
+Russian Navy,Russian Navy,INS Sindhurakshak,,,India,,,,,,72.6,,,,https://www.wikidata.org/wiki/Q5972691
+Russian Navy,Russian Navy,Neustrashimyy,,,,,,,,,129.8,,,,https://www.wikidata.org/wiki/Q60036238
+Russian Navy,Russian Navy,M-35,,,Soviet Union,,,,,,,,,,https://www.wikidata.org/wiki/Q60745237
+Russian Navy,Russian Navy,Nikolai Filchenkov,,,,,,1975,,,,,,,https://www.wikidata.org/wiki/Q60853432
+Russian Navy,Russian Navy,Orel,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q611409
+Russian Navy,Russian Navy,Ingushetia,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q65124415
+Russian Navy,Russian Navy,Petropavlovsk-Kamchatskiy,,,Russia,,,,,,,,,,https://www.wikidata.org/wiki/Q65131881
+Russian Navy,Russian Navy,Rossia,,,Russia,,,,,,,,,,https://www.wikidata.org/wiki/Q690108
+Russian Navy,Russian Navy,Bogatyr,,,Russia,,,,,,134,,,,https://www.wikidata.org/wiki/Q690516
+Russian Navy,Russian Navy,Soviet submarine TK-13,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q695023
+Russian Navy,Russian Navy,Steregushchiy,,,Russia,,,,,,104.5,,,,https://www.wikidata.org/wiki/Q7382186
+Russian Navy,Russian Navy,Lefort,,,Russia,,,1835,,,,,,,https://www.wikidata.org/wiki/Q7382270
+Russian Navy,Russian Navy,Dmitri Donskoi,,,Russia,,,1982,,,172,,,,https://www.wikidata.org/wiki/Q749820
+Russian Navy,Russian Navy,Sarov,,,,,,,,,98,,,,https://www.wikidata.org/wiki/Q794995
+Russian Navy,Russian Navy,Soviet submarine B-871,,,Russia,,,,,,76.2,,,,https://www.wikidata.org/wiki/Q855953
+Russian Navy,Russian Navy,B-515,,,Germany,,,1976,,,92,,,,https://www.wikidata.org/wiki/Q882620
+Russian Navy,Russian Navy,Sterlyad,,,,,,1905,,,,,,,https://www.wikidata.org/wiki/Q89162922
+Russian Navy,Russian Navy,Wsadnik,,,,,,1890,,,,,,,https://www.wikidata.org/wiki/Q9378255
+Russian Navy,Russian Navy,Admiral Lazarev,,,,,,1978,,,,,,,https://www.wikidata.org/wiki/Q945572
+Russian Navy,Russian Navy,Admiral Kharlamov,,,,,,1988,,,,,,,https://www.wikidata.org/wiki/Q97204246
+Russian Navy,Russian Navy,Vasily Bykov,,,,,,,,,94.0,1800,,,https://www.wikidata.org/wiki/Q99202570
