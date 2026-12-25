@@ -6,7 +6,7 @@
 - `one.csv` on `main` (re-pulled after the batch) has 156 of the 184. The 28 missing and 7 names still shown as "IMO n" look like the query service lagging behind the batch. Re-pull after batch 2.
 
 ## Batch 2 (`next_quickstatements.txt`)
-359 lines on 96 ships. It passes lint and preview. Run it once.
+427 lines on 96 ships. It passes lint and preview. Run it once.
 
 - **17 flag changes, Panama to:** Singapore, Liberia, Japan, Marshall Islands or Cayman Islands. Each rests on the ship's safety certificate (issued for the flag state, published by ONE) and ONE's list. Old flag and port end, date unknown.
 - **Old call signs and MMSIs:** ends 28 call signs and 21 MMSIs that belong to another flag's number range. New numbers are mostly unknown, so MMSI coverage drops from 68 ships to 47.
@@ -14,13 +14,14 @@
 - **Labels:** 44 in other languages still showed a former name, a builder's name or "IMO n". The old name is kept as an alias.
 - **Operator:** ends Nippon Yusen, K Line and Yang Ming on 6 ships.
 
-- **ClassNK screenshots (10 ships):** ONE Munchen, MOL Endowment, NYK Isabel, ONE Helsinki, ONE Mackinac, ONE Matrix, ONE Owl, ONE Minato, ONE Magnificence, Los Andes Bridge. Adds call sign, tonnages, deadweight, dimensions, builder, hull number and build date.
+- **ClassNK screenshots (15 ships):** NYK Furano, NYK Fuji, ONE Maneuver, Arica Bridge, Callao Bridge, ONE Munchen, MOL Endowment, NYK Isabel, ONE Helsinki, ONE Mackinac, ONE Matrix, ONE Owl, ONE Minato, ONE Magnificence, Los Andes Bridge. Adds call sign, tonnages, deadweight, dimensions, builder, hull number and build date.
 
 ## Judgement calls
 - ClassNK replaces gross tonnage on ONE Munchen, ONE Helsinki and ONE Mackinac, and draught on ONE Helsinki (14.5 to 14.038 m). The old values are ended.
 - Four values are removed, not ended: rounded lengths and a draught on ONE Munchen and MOL Endowment, and NYK Isabel's 200.3 m length. That 200.3 came from batch 1: US Coast Guard labels it "overall", but it matches ClassNK's shorter Lf figure. ClassNK gives 210 m.
 - Also replaced from ClassNK: gross tonnage on ONE Matrix, Minato (154,000 to 152,208) and Magnificence; draught on ONE Matrix (12.7 to 14.232 m); deadweight on ONE Owl and Los Andes Bridge. A rounded length is removed on Los Andes Bridge.
-- ClassNK's TEU also differs on ONE Owl (14,026) and Los Andes Bridge (2,450 against 2,527).
+- Also replaced: gross tonnage on ONE Maneuver (78,316 to 78,449); deadweight on Arica Bridge and Callao Bridge. NYK Fuji's 266 m length becomes 266.65 m.
+- ClassNK's TEU also differs on ONE Owl (14,026) and Los Andes, Arica and Callao Bridge (2,450 against 2,527).
 - TEU is left as ONE lists it. ClassNK differs slightly on ONE Munchen (13,894), MOL Endowment (4,803) and ONE Helsinki (8,930).
 - Call signs and MMSIs are ended on the strength of their number range. The reference attached shows the current flag, not the old number's end.
 - Kept Panama or left alone despite ONE's list (`one_flag_differences.csv`): MOL Earnest (9333840), ONE Hawk (9741413) and ONE Treasure (9773222) have Panama certificates. ONE Cosmos (9388340) has a Singapore certificate of October 2025, but US Coast Guard shows Hong Kong in January 2026.
@@ -58,23 +59,18 @@ The counts and tables below assume batch 2 has run.
 
 ## Screenshots needed, by class register
 
-166 ships need more information. Start at the top of a table: ships with the most missing fields come first. Any number per message is fine, as long as each screenshot shows the IMO number.
+161 ships need more information. Start at the top of a table: ships with the most missing fields come first. Any number per message is fine, as long as each screenshot shows the IMO number.
 
 Capture the general particulars, dimensions, tonnage and builder details. ClassNK shows all of them on one page. I have not checked the other registers. **Missing** has no value on Wikidata; **Confirm** has a value with no source.
 
 MMSI is left out of these tables. For that, send [ITU ship station](https://www.itu.int/mmsapp/ShipStation/list) results (search by ship name, not IMO) or Equasis pages.
 
-### ClassNK (101)
+### ClassNK (96)
 
 [ClassNK Register of Ships](https://www.classnk.or.jp/register/regships/regships.aspx), search by IMO.
 
 | Ship | IMO | Missing | Confirm |
 |---|---|---|---|
-| Nyk Furano | 9487952 | port, builder, yard no. | flag, call sign, length, width/beam, deadweight |
-| NYK Fuji | 9482938 | width/beam, deadweight, yard no. | flag, call sign, length, builder |
-| ONE Maneuver | 9475648 | call sign, builder, yard no. | GT, length, width/beam, deadweight |
-| Arica Bridge | 9451484 | call sign, builder, yard no. | length, width/beam, deadweight |
-| Callao Bridge | 9451496 | call sign, builder, yard no. | length, width/beam, deadweight |
 | Swan River Bridge | 9550395 | width/beam, deadweight, yard no. | flag, call sign, builder |
 | MOL Explorer | 9333826 | call sign, width/beam, yard no. | length, builder |
 | ONE Brazil | 9495038 | call sign, builder, yard no. | width/beam, deadweight |
