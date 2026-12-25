@@ -1,34 +1,40 @@
-# COSCO container fleet review, batch 1 (2026-12-25)
+# COSCO container fleet review (2026-12-25)
 
-Batch: `next_quickstatements.txt` (1547 lines, 168 ships, 2 of them new items).
+## Where it stands
+- Batch [91464](https://qs-dev.toolforge.org/batch/91464/) ran: all 1547 lines are on Wikidata.
+- `data/wikidata/cosco.csv` (pulled from `main` afterwards) lists 170 ships, up from 7. All names match the sources, as do the flags of the ships on COSCO's own list.
+- `next_quickstatements.txt` is a **new** follow-up: 32 lines on 13 ships. It has not been run.
 
-## Sources
-- [COSCO Shipping Lines vessel list](https://lines.coscoshipping.com/home/Services/ship/0): 187 ships in five size pages. The company says it operated 466 at the end of October 2026, so this list is partial.
-- [Seaspan operating fleet](https://www.seaspancorp.com/operating-fleet/): ships chartered to COSCO.
-- EU MRV and US Coast Guard PSIX: IMO numbers and some flags.
+## What the follow-up does
+- Moves Cosco Fortune, Indonesia and Philippines from the Hong Kong to the Singapore flag (EU MRV 2025; Coast Guard for Philippines). Ports of registry for Fortune, Excellence and Hope go to Singapore too.
+- Replaces 6 call signs (Faith, Vietnam, Philippines, Harmony, Universe, Virgo).
+- Cosco Japan: replaces the "IMO 9448748" label and adds MMSI and call sign. The ITU record has no IMO number, so it is matched by name.
+- Adds official names to COSCO Thailand and Tian You.
 
-## What the batch does
-- Operator COSCO Shipping Lines, flags, official names and label fixes.
-- Fills empty particulars: TEU, service speed, beam, length (COSCO list); MMSI and call sign (ITU); call sign, yard number, tonnage and deadweight (US Coast Guard); port of registry (EU MRV).
-- Adds "container ship" to 68 items typed only as "ship", and Chinese labels from COSCO's list.
-- References existing unsourced values where a source gives exactly the same value.
-- Every statement has a reference. Labels, aliases and descriptions cannot take one.
+The old flag, port and call sign statements are ended with an unknown date. No source gives the date they ended.
 
-## Still empty
-- Builder (66 ships) and yard number (112): no source I could query gives them for most ships.
-- Deadweight (51), port of registry (31), MMSI (29), call sign (18).
-- Owner: not researched. Equasis would be needed.
-- ITU began refusing requests part way through, so some MMSIs may be obtainable later.
+## Gaps
+- **Out-of-date MMSI (9 ships).** Flag is Singapore but the MMSI is still a Hong Kong number: Faith, Harmony, Excellence, Hope, Fortune, Philippines, Glory, Development, Pride. ITU refused further requests, so they are left as they are.
+- **Empty in the CSV:** deadweight 55, MMSI 30, year built 3, gross tonnage 2, length 1. Operator start dates are empty for every ship.
+- **Empty on Wikidata:** builder and yard number on many ships. Owner was not researched.
+- **Full City (IMO 9073672)** is still listed under COSCO. It appears to have been renamed Rising Eagle under new owners in 2011, but I only found that on a ship-photo site, so nothing is changed. Wikidata also records a 2025 scrapping, sourced to a forum.
+- **Cosco Excellence and Hope** may have newer Singapore call signs; the Coast Guard still shows the old ones.
+- **Old names on COSCO Boston, America and Africa** carry two start or end dates on one statement. This predates the review and there is no source for the correct periods.
+- Four ships still have an older China Ocean Shipping or China Shipping Container Lines operator statement open.
+- Earlier flags and start dates need Equasis histories.
 
-## Judgement calls
-- Ships were matched to IMO numbers by name, then checked against build year and length.
-- The older China Ocean Shipping and China Shipping Container Lines operator statements on 4 ships stay open: I have no dated source for ending them.
-- Ended with an unknown date: "Nrc Quest" (Xin Qing Dao), "Cosco Sagittarius", "COSCO Himalayas".
-- Xin Yang Pu (IMO 9320477) is typed as an oil tanker. The batch adds container ship and keeps the old class.
-- Chartered ships get the operator only, not Seaspan's spelling of the name.
-- Earlier flags and start dates were not researched. That needs Equasis histories.
+## Open questions
+Equasis ship folder screenshots (name, flag and company history), when convenient:
 
-## Not covered yet
+| IMO | Ship | Why |
+|---|---|---|
+| 9472139 | Cosco / Seaspan Development | Seaspan lists COSCO as charterer; Wikidata says Maersk |
+| 9466245 | Cosco / Seaspan Glory | Same |
+| 9472153 | Cosco / Seaspan Pride | Same |
+| 9472177 | COSCO Harmony | Newest Coast Guard record (2026-08) calls it Seaspan Harmony |
+| 9073672 | Full City / Rising Eagle | When did COSCO stop operating it, and was it scrapped? |
+
+## Ships not covered yet
 - About 280 of the company's 466 ships are not on its public list, mostly charters.
 - 32 listed ships have no confirmed IMO number:
   - COSCO SHIPPING YANGPU (2025, 16136 TEU, Hong Kong)
@@ -69,21 +75,13 @@ Batch: `next_quickstatements.txt` (1547 lines, 168 ships, 2 of them new items).
 | IMO | Ship | Field | Wikidata | Source says | Source |
 |---|---|---|---|---|---|
 | 9472189 | COSCO Excellence | gross tonnage | 141823 | 141832 | USCG |
-| 9472189 | COSCO Excellence | port | Hong Kong | Singapore | MRV |
-| 9472141 | COSCO Faith | call sign | VRJL6 | 9V6245 | USCG |
-| 9472127 | COSCO Fortune | port | Hong Kong | Singapore | MRV |
-| 9472165 | COSCO Hope | port | Hong Kong | Singapore | MRV |
 | 9448750 | COSCO Korea | gross tonnage | 88600 | 91051 | USCG |
-| 9448762 | COSCO Philippines | call sign | VRGM7 | 9VMV7 | USCG |
-| 9448815 | COSCO Vietnam | call sign | VRID5 | 9VMW4 | USCG |
 | 9448815 | COSCO Vietnam | gross tonnage | 88600 | 91051 | USCG |
 | 9516428 | COSCO England | gross tonnage | 153666 | 154592 | USCG |
 | 9516454 | COSCO Italy | gross tonnage | 153666 | 154592 | USCG |
 | 9355563 | COSCO Kaohsiung | gross tonnage | 115776 | 116739 | USCG |
 | 9334923 | COSCO Oceania | gross tonnage | 115776 | 116739 | USCG |
 | 9785809 | COSCO Shipping Rose | gross tonnage | 148500 | 143179 | USCG |
-| 9795610 | COSCO Shipping Universe | call sign | VRQQ9 | VRRP4 | ITU |
-| 9783461 | COSCO Shipping Virgo | call sign | VRRE2 | VRRT2 | ITU |
 | 9516442 | COSCO Spain | TEU | 13350 | 13386 | COSCO |
 | 9355575 | COSCO Taicang | gross tonnage | 115933 | 116897 | USCG |
 | 9695145 | CSCL Atlantic Ocean | gross tonnage | 187541 | 188638 | USCG |
@@ -92,17 +90,7 @@ Batch: `next_quickstatements.txt` (1547 lines, 168 ships, 2 of them new items).
 | 9304813 | Xin Chang Shu | gross tonnage | 69229 | 66452 | USCG |
 | 9334935 | Xin Ya Zhou | gross tonnage | 90757 | 90644 | USCG |
 
-Length (79), beam (42), deadweight (12) and speed (10) also differ, mostly by rounding or design figures. The existing values were kept.
+Length, beam, deadweight and speed also differ on some ships, mostly by rounding or design figures. The existing values were kept.
 
-## Open questions
-
-Equasis ship folder screenshots (name, flag and company history), when convenient:
-
-| IMO | Ship | Why |
-|---|---|---|
-| 9472139 | Cosco / Seaspan Development | Seaspan lists COSCO as charterer; Wikidata says Maersk |
-| 9466245 | Cosco / Seaspan Glory | Same |
-| 9472153 | Cosco / Seaspan Pride | Same |
-| 9472127 | Cosco Fortune | Wikidata flag Hong Kong; EU MRV 2025 says Singapore |
-| 9448786 | Cosco Indonesia | Same |
-| 9448762 | Cosco Philippines | Wikidata flag Hong Kong; Coast Guard gives a Singapore-format call sign (9VMV7) |
+## How ships were found
+[COSCO Shipping Lines' vessel list](https://lines.coscoshipping.com/home/Services/ship/0) and [Seaspan's fleet page](https://www.seaspancorp.com/operating-fleet/), matched to IMO numbers by name and checked against build year and length. Particulars came from ITU, US Coast Guard and EU MRV records.
