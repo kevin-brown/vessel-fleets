@@ -2,7 +2,7 @@
 
 ## The batch: next_quickstatements.txt
 
-Two parts: 22 lines for existing cutters, then 81 new boat items. Preview: nothing fails.
+Two parts: 22 lines for existing cutters, then 94 new boat items. Preview: nothing fails.
 **Run it once only**: a second run would create the boats again.
 
 ### 22 cutter lines
@@ -52,8 +52,8 @@ from active ones.
 
 ## Boats (under 65 ft)
 
-The batch creates **81** of about 1,400 boats (the Wikipedia figure):
-25-ft 11, 29-ft 23, 33-ft 4, 45-ft 17, 47-ft 18, 49-ft 4, 55-ft 4.
+The batch creates **94** of about 1,400 boats (the Wikipedia figure):
+Mostly 25, 29, 45 and 47-ft types.
 
 - Source: US Coast Guard PSIX, searched by hull number. It never clears old records, so
   **none of these is confirmed to be still in service**. The 25-ft boats are the most
@@ -80,6 +80,16 @@ The batch creates **81** of about 1,400 boats (the Wikipedia figure):
 - Not tested further: GSA Auctions (retired boats only), Wikimedia Commons (rate limited;
   dated photos could show single hulls, as leads).
 - Not tried yet: a FOIA request to the Coast Guard for its boat list.
+
+## Tracking site and the links you sent
+
+- **VesselFinder** shows 413 boat hull numbers: 29-ft 201, 45-ft 114, 47-ft 95, 49-ft 2,
+  33-ft 1. It shows only 10 pages per search, so there are more. With the database and the
+  Wikipedia table that makes 485 numbers. The fleet-review rules treat tracking sites as
+  leads, not references, so none are in the batch from it.
+- **Duramax reference list:** a parts maker's list of cutters; no boat hull numbers.
+- **Naval Cover Museum:** an index of designations for postal covers; I found no boat list.
+- **Together We Served** and the **Coast Guard history page**: refused automated requests.
 
 ## Scraper
 

@@ -668,3 +668,107 @@ LAST|P31|Q35872|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US 
 LAST|P137|Q11224|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CG-55117 (vessel ID 433653)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CG-55117 (vessel ID 433653)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"CG 55117"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CG-55117 (vessel ID 433653)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"CG 255001"
+LAST|Den|"United States Coast Guard boat"
+LAST|Aen|"CG255001"
+LAST|P31|Q35872|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CG255001 (vessel ID 774462)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q11224|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CG255001 (vessel ID 774462)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CG255001 (vessel ID 774462)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"CG 255001"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CG255001 (vessel ID 774462)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"CG 255002"
+LAST|Den|"United States Coast Guard boat"
+LAST|Aen|"CG255002"
+LAST|P31|Q35872|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CG 255002 (vessel ID 786772)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q11224|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CG 255002 (vessel ID 786772)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CG 255002 (vessel ID 786772)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"CG 255002"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CG 255002 (vessel ID 786772)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"CG 255004"
+LAST|Den|"United States Coast Guard boat"
+LAST|Aen|"CG255004"
+LAST|P31|Q35872|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CG 255004 (vessel ID 818821)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q11224|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CG 255004 (vessel ID 818821)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CG 255004 (vessel ID 818821)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"CG 255004"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CG 255004 (vessel ID 818821)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"CG 255021"
+LAST|Den|"United States Coast Guard boat"
+LAST|Aen|"CG255021"
+LAST|P31|Q35872|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: COAST GUARD RBS 255021 (vessel ID 918470)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q11224|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: COAST GUARD RBS 255021 (vessel ID 918470)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: COAST GUARD RBS 255021 (vessel ID 918470)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"CG 255021"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: COAST GUARD RBS 255021 (vessel ID 918470)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"CG 255031"
+LAST|Den|"United States Coast Guard boat"
+LAST|Aen|"CG255031"
+LAST|P31|Q35872|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CG 255031 (vessel ID 688923)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q11224|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CG 255031 (vessel ID 688923)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CG 255031 (vessel ID 688923)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"CG 255031"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CG 255031 (vessel ID 688923)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"CG 255091"
+LAST|Den|"United States Coast Guard boat"
+LAST|Aen|"CG255091"
+LAST|P31|Q35872|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CG255091 (vessel ID 866238)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q11224|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CG255091 (vessel ID 866238)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CG255091 (vessel ID 866238)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"CG 255091"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CG255091 (vessel ID 866238)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"CG 255903"
+LAST|Den|"United States Coast Guard boat"
+LAST|Aen|"CG255903"
+LAST|P31|Q35872|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CG255903 (vessel ID 866239)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q11224|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CG255903 (vessel ID 866239)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CG255903 (vessel ID 866239)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"CG 255903"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CG255903 (vessel ID 866239)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"CG 33120"
+LAST|Den|"United States Coast Guard boat"
+LAST|Aen|"CG33120"
+LAST|P31|Q35872|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: USCG 33120 (vessel ID 1355762)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q11224|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: USCG 33120 (vessel ID 1355762)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: USCG 33120 (vessel ID 1355762)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"CG 33120"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: USCG 33120 (vessel ID 1355762)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"CG 33139"
+LAST|Den|"United States Coast Guard boat"
+LAST|Aen|"CG33139"
+LAST|P31|Q35872|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: USCG 33139 (vessel ID 1541908)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q11224|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: USCG 33139 (vessel ID 1541908)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: USCG 33139 (vessel ID 1541908)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"CG 33139"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: USCG 33139 (vessel ID 1541908)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"CG 33142"
+LAST|Den|"United States Coast Guard boat"
+LAST|Aen|"CG33142"
+LAST|P31|Q35872|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: USCG 33142 (vessel ID 1379009)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q11224|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: USCG 33142 (vessel ID 1379009)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: USCG 33142 (vessel ID 1379009)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"CG 33142"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: USCG 33142 (vessel ID 1379009)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"CG 47205"
+LAST|Den|"United States Coast Guard boat"
+LAST|Aen|"CG47205"
+LAST|P31|Q35872|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MLB 47205 (vessel ID 403096)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q11224|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MLB 47205 (vessel ID 403096)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MLB 47205 (vessel ID 403096)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"CG 47205"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MLB 47205 (vessel ID 403096)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"CG 47257"
+LAST|Den|"United States Coast Guard boat"
+LAST|Aen|"CG47257"
+LAST|P31|Q35872|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MLB 47257 (vessel ID 994825)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q11224|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MLB 47257 (vessel ID 994825)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MLB 47257 (vessel ID 994825)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"CG 47257"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MLB 47257 (vessel ID 994825)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"CG 47278"
+LAST|Den|"United States Coast Guard boat"
+LAST|Aen|"CG47278"
+LAST|P31|Q35872|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MLB47278 (vessel ID 643177)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q11224|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MLB47278 (vessel ID 643177)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MLB47278 (vessel ID 643177)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"CG 47278"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MLB47278 (vessel ID 643177)"|S813|+2026-12-25T00:00:00Z/11
