@@ -1,8 +1,17 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
+ONE,ONE,ONE Satisfaction,1023035,563341700,Singapore,,,2026,,,,140233,,,https://www.wikidata.org/wiki/Q143002403
+ONE,ONE,ONE Shine,1023047,563316400,Singapore,,,2026,,,,140233,,,https://www.wikidata.org/wiki/Q143002406
+ONE,ONE,ONE Solidarity,1023059,563316500,Singapore,,,2026,,,336,140233,161587,,https://www.wikidata.org/wiki/Q143002408
+ONE,ONE,ONE Success,1023061,563332200,Singapore,,,2026,,,,140233,,,https://www.wikidata.org/wiki/Q143002412
+ONE,ONE,ONE Superior,1023073,563334100,Singapore,,,2026,,,,140233,,,https://www.wikidata.org/wiki/Q143002415
+ONE,ONE,ONE Serenity,1023102,563348700,Singapore,,,2025,,,,140233,,,https://www.wikidata.org/wiki/Q143002405
+ONE,ONE,ONE Simplicity,1023114,,Singapore,,,2026,,,,140233,,,https://www.wikidata.org/wiki/Q143002407
+ONE,ONE,ONE Summit,1023126,563332300,Singapore,,,2026,,,335,140233,,,https://www.wikidata.org/wiki/Q143002414
+ONE,ONE,ONE Symphony,1023138,563334300,Singapore,,,2026,,,,140233,,,https://www.wikidata.org/wiki/Q143002416
 ONE,ONE,ONE Atlas,9290115,563191300,Singapore,,,2005,,,260,39941,50500,,https://www.wikidata.org/wiki/Q117024529
 ONE,ONE,ONE George Washington,9302073,,Singapore,,,2005,,,284.60,68570,71309,,https://www.wikidata.org/wiki/Q83630945
-ONE,ONE,ONE Hannover,9302138,372104000,Panama,,,2006,,,336,98747,98849,,https://www.wikidata.org/wiki/Q5649230
-ONE,ONE,One Humber,9302140,372038000,Panama,,,2006,,,336,98747,99214,,https://www.wikidata.org/wiki/Q11327144
+ONE,ONE,ONE Hannover,9302138,,Singapore,,,2006,,,336,98747,98849,,https://www.wikidata.org/wiki/Q5649230
+ONE,ONE,One Humber,9302140,,Singapore,,,2006,,,336,98747,99214,,https://www.wikidata.org/wiki/Q11327144
 ONE,ONE,ONE Harbour,9302152,563244800,Singapore,,,2007,,,336,98747,,,https://www.wikidata.org/wiki/Q4324604
 ONE,ONE,ONE Humen,9302164,,Singapore,,,2007,,,336.00,98747,98849,,https://www.wikidata.org/wiki/Q83632420
 ONE,ONE,One Henry Hudson,9302176,,Panama,,,2008,,,336,98747,99214,,https://www.wikidata.org/wiki/Q115518066
@@ -13,16 +22,16 @@ ONE,ONE,NYK Virgo,9312810,563025600,Singapore,,,2007,,,338.17,97825,103283,,http
 ONE,ONE,NYK Oceanus,9312975,636026714,Liberia,,,2007,,,336.00,98799,104525,,https://www.wikidata.org/wiki/Q83590239
 ONE,ONE,ONE Olympus,9312987,563048400,Singapore,,,2008,,,336.00,98799,104525,,https://www.wikidata.org/wiki/Q83646140
 ONE,ONE,NYK Orion,9312999,352822000,Panama,,,2008,,,336.00,98799,104525,,https://www.wikidata.org/wiki/Q83649171
-ONE,ONE,ONE Orpheus,9313008,432657000,Singapore,,,2008,,,336,99543,104525,,https://www.wikidata.org/wiki/Q52375319
+ONE,ONE,ONE Orpheus,9313008,,Singapore,,,2008,,,336,99543,104525,,https://www.wikidata.org/wiki/Q52375319
 ONE,ONE,Mol Creation,9321237,309046000,The Bahamas,,,2007,,,316,86692,90438,,https://www.wikidata.org/wiki/Q105764441
 ONE,ONE,MOL Charisma,9321249,308015000,The Bahamas,,,2007,,,316,86692,90390,,https://www.wikidata.org/wiki/Q52375662
 ONE,ONE,Mol Celebration,9321251,309901000,The Bahamas,,,2008,,,316,86692,90409,,https://www.wikidata.org/wiki/Q105764442
-ONE,ONE,Mol Courage,9321263,311001700,Japan,,,2008,,,316,87013,90394,,https://www.wikidata.org/wiki/Q52375668
-ONE,ONE,MOL Explorer,9333826,,Panama,,,2007,,,294.12,54098,62964,,https://www.wikidata.org/wiki/Q83632019
+ONE,ONE,Mol Courage,9321263,,Japan,,,2008,,,316,87013,90394,,https://www.wikidata.org/wiki/Q52375668
+ONE,ONE,MOL Explorer,9333826,,Liberia,,,2007,,,294.12,54098,62964,,https://www.wikidata.org/wiki/Q83632019
 ONE,ONE,MOL Experience,9333838,,Liberia,,,2007,,,293.00,54098,62964,,https://www.wikidata.org/wiki/Q83632224
 ONE,ONE,Mol Earnest,9333840,351496000,Panama,,,2007,,,294.1,54098,62964,,https://www.wikidata.org/wiki/Q105764873
-ONE,ONE,MOL Endowment,9333852,371836000,Panama,,,2007,,,294,54098,,,https://www.wikidata.org/wiki/Q52375887
-ONE,ONE,NYK Daedalus,9337614,,Panama,,,2007,,,294.00,55487,,,https://www.wikidata.org/wiki/Q83649166
+ONE,ONE,MOL Endowment,9333852,,Liberia,,,2007,,,294.12,54098,62949,,https://www.wikidata.org/wiki/Q52375887
+ONE,ONE,NYK Daedalus,9337614,,Cayman Islands,,,2007,,,294.00,55487,,,https://www.wikidata.org/wiki/Q83649166
 ONE,ONE,NYK Constellation,9337626,,Panama,,,2007,,,294.1,55534,65919,,https://www.wikidata.org/wiki/Q103314914
 ONE,ONE,NYK Meteor,9337638,354212000,Panama,,,2007,,,294,55534,65935,,https://www.wikidata.org/wiki/Q52375971
 ONE,ONE,NYK Nebula,9337640,,Panama,,,2007,,,294.00,55534,65921,,https://www.wikidata.org/wiki/Q83644945
@@ -31,9 +40,10 @@ ONE,ONE,NYK Diana,9337688,372319000,Panama,,,2008,,,294,55487,65976,,https://www
 ONE,ONE,ONE Competence,9339662,,Japan,,,2008,,,316.00,86692,90613,,https://www.wikidata.org/wiki/Q83489281
 ONE,ONE,ONE Clara,9355408,565807000,Singapore,,,2007,,,210,27051,34578,,https://www.wikidata.org/wiki/Q105765717
 ONE,ONE,ONE Daniella,9355410,565963000,Singapore,,,2008,,,210,27051,34536,,https://www.wikidata.org/wiki/Q105765718
-ONE,ONE,ONE Theseus,9356701,,Panama,,,2008,,,304.06,76789,80219,,https://www.wikidata.org/wiki/Q83566151
-ONE,ONE,ONE Triton,9356713,,Panama,,,2008,,,295.38,76499,80246,,https://www.wikidata.org/wiki/Q84265225
+ONE,ONE,ONE Theseus,9356701,,Japan,,,2008,,,304.06,76789,80219,,https://www.wikidata.org/wiki/Q83566151
+ONE,ONE,ONE Triton,9356713,,Cayman Islands,,,2008,,,295.38,76499,80246,,https://www.wikidata.org/wiki/Q84265225
 ONE,ONE,ONE Diamond,9360609,565887000,Singapore,,,2008,,,222.6,29060,39598,,https://www.wikidata.org/wiki/Q105765858
+ONE,ONE,NYK Isabel,9387437,,Singapore,,,2008,,,210,27003,34577,,https://www.wikidata.org/wiki/Q143002379
 ONE,ONE,Nyk Joanna,9387449,563119000,Singapore,,,2009,,,210,27003,34532,,https://www.wikidata.org/wiki/Q105766860
 ONE,ONE,One Cosmos,9388340,,Panama,,,2008,,,320.37,88089,90466,,https://www.wikidata.org/wiki/Q85978273
 ONE,ONE,ONE Continuity,9388352,,Singapore,,,2008,,,320,88089,90466,,https://www.wikidata.org/wiki/Q52378060
@@ -41,61 +51,61 @@ ONE,ONE,One Hammersmith,9395147,,Panama,,,2009,,,336.00,98747,98849,,https://www
 ONE,ONE,ONE Hamburg,9395159,,Panama,,,2009,,,336.00,98747,,,https://www.wikidata.org/wiki/Q83582148
 ONE,ONE,ONE Hong Kong,9395161,,Panama,,,2009,,,336,98747,98849,,https://www.wikidata.org/wiki/Q85979885
 ONE,ONE,MOL Proficiency,9403619,,Marshall Islands,,,2007,,,293.18,71906,,,https://www.wikidata.org/wiki/Q83489275
-ONE,ONE,Nyk Laura,9406752,352375000,Marshall Islands,,,2009,,,210,27051,34576,,https://www.wikidata.org/wiki/Q105767176
+ONE,ONE,Nyk Laura,9406752,,Marshall Islands,,,2009,,,210,27051,34576,,https://www.wikidata.org/wiki/Q105767176
 ONE,ONE,Alexandria Bridge,9409039,,Panama,,,2009,,,261.49,40839,51314,,https://www.wikidata.org/wiki/Q85983707
 ONE,ONE,Athens Bridge,9409053,356554000,Panama,,,2009,,,261.4,40839,51314,,https://www.wikidata.org/wiki/Q105767230
-ONE,ONE,ONE Maestro,9415727,373457000,Singapore,,,2010,,,302,78316,79423,,https://www.wikidata.org/wiki/Q105767395
+ONE,ONE,ONE Maestro,9415727,,Singapore,,,2010,,,302,78316,79423,,https://www.wikidata.org/wiki/Q105767395
 ONE,ONE,NYK Remus,9416965,,Panama,,,2009,,,293.00,55534,,,https://www.wikidata.org/wiki/Q83643362
 ONE,ONE,NYK Rigel,9416977,,Panama,,,2009,,,294.10,55487,65882,,https://www.wikidata.org/wiki/Q83642742
 ONE,ONE,NYK Romulus,9416989,,Singapore,,,2010,,,294.12,55487,65883,,https://www.wikidata.org/wiki/Q83652822
 ONE,ONE,NYK Rumina,9416991,,Singapore,,,2010,,,294.12,55487,66171,,https://www.wikidata.org/wiki/Q86060118
 ONE,ONE,NYK Paula,9419632,,Panama,,,2009,,,210,27051,34532,,https://www.wikidata.org/wiki/Q86060221
-ONE,ONE,NYK Silvia,9419656,,Panama,,,2009,,,212,27003,36000,,https://www.wikidata.org/wiki/Q84228544
-ONE,ONE,ONE Magnificence,9424900,,Japan,,,2010,,,302.00,78316,,,https://www.wikidata.org/wiki/Q83631987
-ONE,ONE,ONE Majesty,9424912,538003729,Japan,,,2009,,,302,78316,79443,,https://www.wikidata.org/wiki/Q52378894
-ONE,ONE,ONE Matrix,9424924,,Japan,,,2010,,,302.00,78316,,,https://www.wikidata.org/wiki/Q83632087
+ONE,ONE,NYK Silvia,9419656,,Marshall Islands,,,2009,,,212,27003,36000,,https://www.wikidata.org/wiki/Q84228544
+ONE,ONE,ONE Magnificence,9424900,,Japan,,,2010,,,302,78663,79417,,https://www.wikidata.org/wiki/Q83631987
+ONE,ONE,ONE Majesty,9424912,,Japan,,,2009,,,302,78316,79443,,https://www.wikidata.org/wiki/Q52378894
+ONE,ONE,ONE Matrix,9424924,,Japan,,,2010,,,302,78661,79312,,https://www.wikidata.org/wiki/Q83632087
 ONE,ONE,ONE Maxim,9424936,,Japan,,,2010,,,302,78316,79373,,https://www.wikidata.org/wiki/Q85988646
 ONE,ONE,ONE Premium,9444261,,Singapore,,,2008,,,293.18,71776,72912,,https://www.wikidata.org/wiki/Q86061903
 ONE,ONE,ONE Presence,9444273,564803000,Singapore,,,2008,,,293,71884,,,https://www.wikidata.org/wiki/Q18208797
-ONE,ONE,ONE Pearl River,9444986,356367000,Panama,,,2008,,,171.9,17211,21976,,https://www.wikidata.org/wiki/Q105767788
-ONE,ONE,Los Andes Bridge,9451472,354118000,Panama,,,2009,,,199.9,27094,33003,,https://www.wikidata.org/wiki/Q105767943
-ONE,ONE,Arica Bridge,9451484,357848000,Panama,,,2010,,,199.9,27094,32997,,https://www.wikidata.org/wiki/Q105767944
-ONE,ONE,Callao Bridge,9451496,354106000,Panama,,,2010,,,199.9,27094,33008,,https://www.wikidata.org/wiki/Q105767945
+ONE,ONE,ONE Pearl River,9444986,,Singapore,,,2008,,,171.9,17211,21976,,https://www.wikidata.org/wiki/Q105767788
+ONE,ONE,Los Andes Bridge,9451472,354118000,Panama,,,2009,,,199.93,27094,33335,,https://www.wikidata.org/wiki/Q105767943
+ONE,ONE,Arica Bridge,9451484,,Liberia,,,2010,,,199.93,27094,33304,,https://www.wikidata.org/wiki/Q105767944
+ONE,ONE,Callao Bridge,9451496,,Marshall Islands,,,2010,,,199.93,27094,33443,,https://www.wikidata.org/wiki/Q105767945
 ONE,ONE,Brooklyn Bridge,9458999,,Japan,,,2010,,,266.6,44459,52055,,https://www.wikidata.org/wiki/Q105768182
 ONE,ONE,Bay Bridge,9463267,354120000,Panama,,,2010,,,266.6,44234,52118,,https://www.wikidata.org/wiki/Q105768378
 ONE,ONE,Bangkok Bridge,9463279,353368000,Panama,,,2010,,,266.6,44234,52089,,https://www.wikidata.org/wiki/Q105768379
 ONE,ONE,Bear Mountain Bridge,9463293,354942000,Panama,,,2011,,,266.6,44234,52118,,https://www.wikidata.org/wiki/Q105768383
 ONE,ONE,Bai Chay Bridge,9463346,,Panama,,,2011,,,266.6,44234,52452,,https://www.wikidata.org/wiki/Q114810305
 ONE,ONE,ONE Altair,9468308,,Japan,,,2010,,,332.15,105900,95660,,https://www.wikidata.org/wiki/Q83528892
-ONE,ONE,One Arcadia,9468310,353524000,Cayman Islands,,,2011,,,332.1,105644,95660,,https://www.wikidata.org/wiki/Q105768560
+ONE,ONE,One Arcadia,9468310,,Cayman Islands,,,2011,,,332.1,105644,95660,,https://www.wikidata.org/wiki/Q105768560
 ONE,ONE,Penang Bridge,9470753,351639000,Panama,,,2009,,,171.9,17211,21927,,https://www.wikidata.org/wiki/Q105768674
-ONE,ONE,ONE Marvel,9475612,538003993,Japan,,,2010,,,302,78316,79460,,https://www.wikidata.org/wiki/Q52379553
+ONE,ONE,ONE Marvel,9475612,,Japan,,,2010,,,302,78316,79460,,https://www.wikidata.org/wiki/Q52379553
 ONE,ONE,ONE Motivator,9475624,,Japan,,,2011,,,302.00,78000,79278,,https://www.wikidata.org/wiki/Q83631989
 ONE,ONE,ONE Modern,9475636,,Marshall Islands,,,2011,,,302.00,78000,79283,,https://www.wikidata.org/wiki/Q83631988
-ONE,ONE,ONE Maneuver,9475648,538004086,Japan,,,2011,,,301.9,78316,79423,,https://www.wikidata.org/wiki/Q105768958
+ONE,ONE,ONE Maneuver,9475648,,Japan,,,2011,,,301.967,78449,79423,,https://www.wikidata.org/wiki/Q105768958
 ONE,ONE,ONE Mission,9475650,,Marshall Islands,,,2011,,,302.00,78316,79491,,https://www.wikidata.org/wiki/Q83632086
-ONE,ONE,NYK Fuji,9482938,563589000,Singapore,,,2011,,,266,44854,,,https://www.wikidata.org/wiki/Q52379653
+ONE,ONE,NYK Fuji,9482938,563589000,Singapore,,,2011,,,266.65,44854,52190,,https://www.wikidata.org/wiki/Q52379653
 ONE,ONE,NYK Futago,9487524,,Singapore,,,2011,,,266.65,44925,52190,,https://www.wikidata.org/wiki/Q84252432
-ONE,ONE,Nyk Furano,9487952,566259000,Singapore,,,2012,,,266.6,44854,52190,,https://www.wikidata.org/wiki/Q105769391
+ONE,ONE,Nyk Furano,9487952,566259000,Singapore,,,2012,,,266.65,44854,52190,,https://www.wikidata.org/wiki/Q105769391
 ONE,ONE,NYK Fushimi,9487964,,Singapore,,,2012,,,266.65,44854,52190,,https://www.wikidata.org/wiki/Q84253103
-ONE,ONE,ONE Brazil,9495038,355443000,Panama,,,2010,,,316,87697,90013,,https://www.wikidata.org/wiki/Q105769769
+ONE,ONE,ONE Brazil,9495038,,Singapore,,,2010,,,316,87697,90013,,https://www.wikidata.org/wiki/Q105769769
 ONE,ONE,Swan River Bridge,9550395,,Singapore,,,2010,,,171.99,17237,,,https://www.wikidata.org/wiki/Q83642426
-ONE,ONE,Seattle Bridge,9560352,353903000,Panama,,,2010,,,293,71787,72890,,https://www.wikidata.org/wiki/Q117026287
+ONE,ONE,Seattle Bridge,9560352,,Liberia,,,2010,,,293,71787,72890,,https://www.wikidata.org/wiki/Q117026287
 ONE,ONE,San Francisco Bridge,9560364,355400000,Panama,,,2010,,,293,71787,72890,,https://www.wikidata.org/wiki/Q117026288
 ONE,ONE,ONE San Diego,9560376,,Singapore,,,2010,,,293.18,71787,72912,,https://www.wikidata.org/wiki/Q83645675
-ONE,ONE,One Houston,9566382,373485000,Japan,,,2012,,,334,96801,96980,,https://www.wikidata.org/wiki/Q117026377
-ONE,ONE,One Hangzhou Bay,9566394,373932000,Japan,,,2012,,,334,96790,96980,,https://www.wikidata.org/wiki/Q117026378
+ONE,ONE,One Houston,9566382,,Japan,,,2012,,,334,96801,96980,,https://www.wikidata.org/wiki/Q117026377
+ONE,ONE,One Hangzhou Bay,9566394,,Japan,,,2012,,,334,96790,96980,,https://www.wikidata.org/wiki/Q117026378
 ONE,ONE,ONE Durban,9567673,,Singapore,,,2011,,,316,87697,,,https://www.wikidata.org/wiki/Q101914614
 ONE,ONE,ONE Honolulu,9588079,,Japan,,,2011,,,334.55,96790,,,https://www.wikidata.org/wiki/Q104626835
-ONE,ONE,ONE Helsinki,9588081,,Japan,,,2012,,,335.00,98747,,,https://www.wikidata.org/wiki/Q83631858
-ONE,ONE,One Hanoi,9588093,353592000,Japan,,,2013,,,334,96790,96980,,https://www.wikidata.org/wiki/Q117027084
+ONE,ONE,ONE Helsinki,9588081,,Japan,,,2012,,,335.00,96898,96980,,https://www.wikidata.org/wiki/Q83631858
+ONE,ONE,One Hanoi,9588093,,Japan,,,2013,,,334,96790,96980,,https://www.wikidata.org/wiki/Q117027084
 ONE,ONE,One Commitment,9629902,431332000,Japan,,,2013,,,316,87022,89880,,https://www.wikidata.org/wiki/Q117028002
 ONE,ONE,ONE Contribution,9629914,,Japan,,,2014,,,316,87023,89880,,https://www.wikidata.org/wiki/Q83489838
-ONE,ONE,ONE Mackinac,9689603,,Japan,,,2015,,,365.94,152297,,,https://www.wikidata.org/wiki/Q83490659
+ONE,ONE,ONE Mackinac,9689603,,Japan,,,2015,,,365.94,153467,146204,,https://www.wikidata.org/wiki/Q83490659
 ONE,ONE,ONE Manhattan,9689615,,Japan,,,2015,,,366,152297,153453,,https://www.wikidata.org/wiki/Q52380755
-ONE,ONE,ONE Millau,9706736,371215000,Panama,,,2014,,,366,150709,,,https://www.wikidata.org/wiki/Q52380846
+ONE,ONE,ONE Millau,9706736,,Liberia,,,2014,,,366,150709,,,https://www.wikidata.org/wiki/Q52380846
 ONE,ONE,ONE Manchester,9706748,,Singapore,,,2015,,,366.00,150000,146906,,https://www.wikidata.org/wiki/Q83490534
-ONE,ONE,ONE Munchen,9706750,,Singapore,,,2014,,,365.90,150709,,,https://www.wikidata.org/wiki/Q83490523
+ONE,ONE,ONE Munchen,9706750,,Singapore,,,2014,,,365.94,151687,146854,,https://www.wikidata.org/wiki/Q83490523
 ONE,ONE,Seaspan Beacon,9713337,,Singapore,,,2015,,,337.00,113042,119137,,https://www.wikidata.org/wiki/Q83639107
 ONE,ONE,Seaspan Belief,9713351,,Singapore,,,2015,,,337,113042,119137,,https://www.wikidata.org/wiki/Q84254161
 ONE,ONE,Seaspan Benefactor,9739666,,Singapore,,,2016,,,337,113042,119031,,https://www.wikidata.org/wiki/Q83643085
@@ -107,13 +117,14 @@ ONE,ONE,ONE Crane,9741401,,Panama,,,2016,,,364,144285,155000,,https://www.wikida
 ONE,ONE,ONE Hawk,9741413,,Panama,,,2017,,,351.57,144277,139335,,https://www.wikidata.org/wiki/Q84257674
 ONE,ONE,ONE Falcon,9741425,431792000,Japan,,,2017,,,364.1,146287,138907,,https://www.wikidata.org/wiki/Q104097890
 ONE,ONE,ONE Swan,9741437,,Liberia,,,2017,,,364,144277,139500,,https://www.wikidata.org/wiki/Q84258133
-ONE,ONE,ONE Milano,9757187,371076000,Panama,,,2018,,,365.9,150706,146931,,https://www.wikidata.org/wiki/Q104098617
+ONE,ONE,ONE Owl,9741449,,Japan,,,2017,,,364,146412,138907,,https://www.wikidata.org/wiki/Q143002391
+ONE,ONE,ONE Milano,9757187,,Liberia,,,2018,,,365.9,150706,146931,,https://www.wikidata.org/wiki/Q104098617
 ONE,ONE,ONE Monaco,9757204,353997000,Panama,,,2018,,,365.9,150706,147021,,https://www.wikidata.org/wiki/Q104098619
 ONE,ONE,ONE Triumph,9769271,,Marshall Islands,,,2017,,,400,210678,,,https://www.wikidata.org/wiki/Q20030124
 ONE,ONE,ONE Trust,9769283,,Marshall Islands,,,2017,,,400.00,210678,,,https://www.wikidata.org/wiki/Q83641854
 ONE,ONE,ONE Tribute,9769295,,Japan,,,2017,,,400.00,210678,,,https://www.wikidata.org/wiki/Q83490979
 ONE,ONE,ONE Tradition,9769300,,Japan,,,2017,,,400.00,210678,,,https://www.wikidata.org/wiki/Q83493500
-ONE,ONE,ONE Truth,9773210,,Panama,,,2017,,,400.00,210691,,,https://www.wikidata.org/wiki/Q83492988
+ONE,ONE,ONE Truth,9773210,,Liberia,,,2017,,,400.00,210691,,,https://www.wikidata.org/wiki/Q83492988
 ONE,ONE,ONE Treasure,9773222,,Panama,,,2018,,,400,210691,,,https://www.wikidata.org/wiki/Q101927722
 ONE,ONE,RDO Ace,9779771,,Liberia,2024,,2018,,,335.76,112967,119262,,https://www.wikidata.org/wiki/Q84255300
 ONE,ONE,ONE Wren,9784776,,Japan,,,2018,,,364.00,150000,,,https://www.wikidata.org/wiki/Q83493596
@@ -123,9 +134,9 @@ ONE,ONE,Seaspan Falcon,9793909,477154200,People's Republic of China,,,2018,,,330
 ONE,ONE,Seaspan Harrier,9793923,477159600,People's Republic of China,,,2018,,,330,113828,132789,,https://www.wikidata.org/wiki/Q104378037
 ONE,ONE,ONE Madrid,9805453,,Japan,,,2018,,,365,152068,146781,,https://www.wikidata.org/wiki/Q101930143
 ONE,ONE,ONE Meishan,9805465,431989000,Japan,,,2018,,,365.9,154000,144735,,https://www.wikidata.org/wiki/Q104378403
-ONE,ONE,One Minato,9805477,,Japan,,,2018,,,365.90,154000,,,https://www.wikidata.org/wiki/Q83653109
+ONE,ONE,One Minato,9805477,,Japan,,,2018,,,365.90,152208,146696,,https://www.wikidata.org/wiki/Q83653109
 ONE,ONE,One Aquila,9806043,,Liberia,,,2018,,,364.00,150000,138611,,https://www.wikidata.org/wiki/Q83493371
-ONE,ONE,ONE Columba,9806055,,Panama,,,2018,,,364.15,145647,138611,,https://www.wikidata.org/wiki/Q101930310
+ONE,ONE,ONE Columba,9806055,,Japan,,,2018,,,364.15,145647,138611,,https://www.wikidata.org/wiki/Q101930310
 ONE,ONE,One Grus,9806067,,Japan,,,2019,,,364.00,145647,138611,,https://www.wikidata.org/wiki/Q83493312
 ONE,ONE,One Apus,9806079,431003000,Japan,,,2019,,,364.1,146694,138611,,https://www.wikidata.org/wiki/Q104378422
 ONE,ONE,ONE Cygnus,9806081,,Japan,,,2019,,,364.00,145647,138611,,https://www.wikidata.org/wiki/Q83493491
@@ -133,25 +144,42 @@ ONE,ONE,Zenith Lumos,9864215,636023645,Liberia,,,2020,,,366,149525,157097,,https
 ONE,ONE,Zephyr Lumos,9864227,,United Kingdom,,,2021,,,366,149525,,,https://www.wikidata.org/wiki/Q124937599
 ONE,ONE,Zeus Lumos,9864239,,Liberia,,,2021,,,366,149525,,,https://www.wikidata.org/wiki/Q124883124
 ONE,ONE,ONE Infinity,9933004,,Liberia,,,2023,,,399.95,235311,225219,,https://www.wikidata.org/wiki/Q140698722
-ONE,ONE,ONE Ingenuity,9933016,,Liberia,,,2023,,,399.95,235311,,,https://www.wikidata.org/wiki/Q140698771
+ONE,ONE,ONE Ingenuity,9933016,,Liberia,,,2023,,,399.95,235311,224986,,https://www.wikidata.org/wiki/Q140698771
 ONE,ONE,ONE Integrity,9933119,,Liberia,,,2023,,,399.95,235311,225219,,https://www.wikidata.org/wiki/Q124857754
 ONE,ONE,ONE Intelligence,9933121,636023310,Liberia,,,2023,,,399,235311,,,https://www.wikidata.org/wiki/Q133291142
 ONE,ONE,ONE Freedom,9934357,,Singapore,,,2022,,,366,154724,155928,,https://www.wikidata.org/wiki/Q124403062
+ONE,ONE,ONE Friendship,9934369,,Singapore,,,2023,,,366,154724,156114,,https://www.wikidata.org/wiki/Q143002383
+ONE,ONE,ONE Fruition,9934371,,Singapore,,,2023,,,365.93,154724,156083,,https://www.wikidata.org/wiki/Q143002386
+ONE,ONE,ONE Frontier,9934383,,Singapore,,,2023,,,366,154724,156001,,https://www.wikidata.org/wiki/Q143002385
+ONE,ONE,ONE Fantastic,9936381,,Singapore,,,2023,,,366.027,155545,171899,,https://www.wikidata.org/wiki/Q143002381
 ONE,ONE,ONE Future,9936393,,Singapore,,,2024,,,366,155545,171947,,https://www.wikidata.org/wiki/Q136193289
 ONE,ONE,ONE Forward,9936422,,Singapore,,,2024,,,366,155545,172058,,https://www.wikidata.org/wiki/Q136193226
+ONE,ONE,ONE Orinoco,9937311,,,,,2022,,,,114643,,,https://www.wikidata.org/wiki/Q143002389
+ONE,ONE,ONE Amazon,9937323,,Singapore,,,2022,,,329,114643,,,https://www.wikidata.org/wiki/Q143002380
+ONE,ONE,ONE Parana,9937335,,,,,2022,,,330,114643,,,https://www.wikidata.org/wiki/Q143002392
+ONE,ONE,ONE Magdalena,9937347,,Singapore,,,2022,,,330,114643,132235,,https://www.wikidata.org/wiki/Q143002387
 ONE,ONE,ONE Innovation,9939137,,Liberia,,,2023,,,399.95,235311,225405,,https://www.wikidata.org/wiki/Q124857601
-ONE,ONE,ONE Inspiration,9939149,,Liberia,,,2023,,,399.99,235311,,,https://www.wikidata.org/wiki/Q140692816
+ONE,ONE,ONE Inspiration,9939149,,Liberia,,,2023,,,399.95,235311,224983,,https://www.wikidata.org/wiki/Q140692816
 ONE,ONE,ONE Focus,9944792,,Singapore,,,2024,,,366,154724,155932,,https://www.wikidata.org/wiki/Q136141426
 ONE,ONE,ONE Forever,9944807,,Singapore,,,2024,,,366,154724,156102,,https://www.wikidata.org/wiki/Q136142110
 ONE,ONE,ONE Fortune,9944819,,Singapore,,,2024,,,366,154724,156101,,https://www.wikidata.org/wiki/Q136193141
+ONE,ONE,ONE Readiness,9952684,,Singapore,,,2023,,,272,74063,83555,,https://www.wikidata.org/wiki/Q143002393
+ONE,ONE,ONE Reassurance,9952696,,Singapore,,,2023,,,272,74063,83812,,https://www.wikidata.org/wiki/Q143002394
 ONE,ONE,ONE Recognition,9952701,,Singapore,,,2024,,,272,74063,83558,,https://www.wikidata.org/wiki/Q125564336
 ONE,ONE,ONE Recommendation,9952713,,Singapore,,,2024,,,272.5,74063,83706,,https://www.wikidata.org/wiki/Q140050739
+ONE,ONE,ONE Reinforcement,9952725,,Singapore,,,2024,,,272,74063,83667,,https://www.wikidata.org/wiki/Q143002396
 ONE,ONE,ONE Reliability,9952737,,Singapore,,,2024,,,272.5,74063,83659,,https://www.wikidata.org/wiki/Q137766984
-ONE,ONE,ONE Sparkle,9975612,,Singapore,,,2025,,,,139588,,,https://www.wikidata.org/wiki/Q136135806
-ONE,ONE,ONE Sphere,9975624,,Singapore,,,2025,,,,139588,,,https://www.wikidata.org/wiki/Q136136031
-ONE,ONE,ONE Spirit,9975636,,Singapore,,,2025,,,,139588,,,https://www.wikidata.org/wiki/Q136138629
-ONE,ONE,ONE Splendour,9975648,,Singapore,,,2025,,,,139588,,,https://www.wikidata.org/wiki/Q136140754
+ONE,ONE,ONE Reputation,9952749,,Singapore,,,2024,,,272,74063,83674,,https://www.wikidata.org/wiki/Q143002398
+ONE,ONE,ONE Resilience,9952751,,Singapore,,,2024,,,272,74063,83306,,https://www.wikidata.org/wiki/Q143002399
+ONE,ONE,ONE Resolution,9952763,,Singapore,,,2024,,,272,74063,83127,,https://www.wikidata.org/wiki/Q143002400
+ONE,ONE,ONE Responsibility,9952775,,Singapore,,,2024,,,272,74063,83402,,https://www.wikidata.org/wiki/Q143002401
+ONE,ONE,ONE Sparkle,9975612,,Singapore,,,2025,,,335.19,139588,150937,,https://www.wikidata.org/wiki/Q136135806
+ONE,ONE,ONE Sphere,9975624,,Singapore,,,2025,,,335.19,139588,150641,,https://www.wikidata.org/wiki/Q136136031
+ONE,ONE,ONE Spirit,9975636,,Singapore,,,2025,,,335.19,139588,150643,,https://www.wikidata.org/wiki/Q136138629
+ONE,ONE,ONE Splendour,9975648,,Singapore,,,2025,,,335.19,139588,150835,,https://www.wikidata.org/wiki/Q136140754
 ONE,ONE,ONE Sprinter,9975650,,Singapore,,,2025,,,335.2,139588,150789,,https://www.wikidata.org/wiki/Q136140819
 ONE,ONE,ONE Singapore,9976173,563263200,Singapore,,,2025,,,336,140233,161576,,https://www.wikidata.org/wiki/Q136135774
 ONE,ONE,ONE Sincerity,9976185,,Singapore,,,2025,,,336,140233,160200,,https://www.wikidata.org/wiki/Q136135382
+ONE,ONE,ONE Synergy,9976197,,Singapore,,,2025,,,,140233,,,https://www.wikidata.org/wiki/Q143002417
 ONE,ONE,ONE Sapphire,9976707,,Singapore,,,2025,,,335.94,140233,161626,,https://www.wikidata.org/wiki/Q136135317
+ONE,ONE,ONE Strength,9976719,,Singapore,,,2025,,,335,140233,,,https://www.wikidata.org/wiki/Q143002410
