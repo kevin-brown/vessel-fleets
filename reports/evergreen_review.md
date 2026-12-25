@@ -2,7 +2,7 @@
 
 ## Where things stand
 - Batch [91465](https://qs-dev.toolforge.org/batch/91465/) ran: all 442 lines are on Wikidata.
-- Next batch: `next_quickstatements.txt` (64 lines on 15 items). Not yet run.
+- Next batch: `next_quickstatements.txt` (88 lines on 22 items). Not yet run.
 - `data/wikidata/evergreen.csv` (from `main`) has 65 ships. The five Italia Marittima ships
   (Ital Bonny, Ital Bonus, Ital Way, Ital Wit, Ever Cozy) appear once it is re-pulled with this
   branch's spider, which adds Italia Marittima (Q1675041).
@@ -16,28 +16,41 @@
   Ever Elite gets its official name.
 - **Labels:** replaces IMO-number or wrong labels in other languages (Polish called Ever Given
   "Ever Green").
+- **Ever Golden** (9811012): Panama to Liberia, from an ITU record dated 2026-08-04.
+- **Call signs and MMSI:** adds those ITU confirms. Ever Top's call sign becomes 3E4046, per the
+  US Coast Guard (Wikidata had 9V2230).
 
 ## Judgement calls
 - **Flag changes** rest on ITU's register; a tracker (VesselFinder) agrees on flag, call sign and
-  MMSI for all six, and the US Coast Guard agrees for Forward and Fortune. No source gives the
+  MMSI for all of them, and the US Coast Guard agrees for Forward and Fortune. No source gives the
   change dates, so the old statements end at an unknown date. Equasis would give the dates.
 - **Operator** for most added ships rests on EU MRV, where "company" is the safety (ISM) manager.
 - **Costamare ships:** "Evergreen/(*)" is read as Evergreen now, then an undisclosed charterer.
   Arkadia was matched on name, build year and size.
+
+## Check these first
+- **9202170 Uni-Phoenix:** VesselFinder now calls it Cairo Pyramid. It has probably left the
+  fleet, although batch 91465 added Evergreen as operator from the 2024 EU report.
+- **8204523 Ever Greet:** now "Greet", Marshall Islands, on VesselFinder.
+- **7900819 Ever Level and 8320901 Ever Given:** VesselFinder has no page, so likely scrapped.
 
 ## Questions only you can answer
 1. **Evergreen's vessel list** (the site refuses Claude's agents). Please open
    https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp and paste or save it.
 2. **Equasis screenshots** (name, flag and company history):
    - 7900819 Ever Level, 8204523 Ever Greet, 8320901 Ever Given (built 1980s): when did each leave?
+   - 9202170 Uni-Phoenix: when did it leave?
    - 9787003: the tracker calls it Ever Beamy, but ITU has no record to cite.
    - The six reflagged ships above, for the change dates.
 
 ## Differences not changed
-- Ever Ally: Wikidata gross tonnage 14,807 and length 165 m look wrong for this ship. The batch
+- Ever Ally: Wikidata gross tonnage 14,807, length 165 m and deadweight 15,606 look wrong for this ship. The batch
   adds ITU's 236,680 alongside; the old value has a reference, so check it before removing it.
 - Triton class: Wikidata gross tonnage 148,386 to 148,401, DNV 149,210.
-- Theseus: Wikidata deadweight 131,600, DNV 165,318.
+- Theseus: Wikidata deadweight 131,600; DNV and VesselFinder 165,318.
+- Taurus: deadweight 165,312 (from DNV), VesselFinder 153,593 (close to its sisters).
+- Gross tonnage differs from VesselFinder by 0.5-2% on Ever Smile, Strong, Lawful, Living,
+  Lucent, Lifting, Top, Genius, Glory, Globe, Birth, Goods, Grade and Apex.
 
 ## Ships that need a source for the operator
 
@@ -68,27 +81,13 @@ Where to look: Evergreen's vessel list, Equasis, or owners' and Evergreen's anno
 ## Ships with missing information
 
 65 of the 70 ships will still lack something after the next batch. "Name" means the
-official name. Counts: DWT 52, Yard no. 45, Builder 26, MMSI 16, Call sign 15, Length 14, Port 14, GT 12, Built 10, Name 3, Flag 1.
-
-| Missing | Where it may come from |
-|---|---|
-| Flag, name | Equasis; Evergreen's vessel list |
-| Call sign, MMSI | ITU MARS searched by hand, including former names; IMO GISIS (login) |
-| GT, deadweight, build year | Equasis; the ship's class register |
-| Length, builder, yard number | The ship's class register (Equasis names the society); shipbuilder releases |
-| Port of registry | Class register; dated photos of the stern as a lead only |
-
-Class registers: DNV (already used, only the six Costamare ships are in it), ABS (refuses
-automated use, so by hand), ClassNK (my queries failed), Lloyd's Register and Bureau Veritas
-(not tried), CR Classification Society in Taiwan (not allowed by this session's network).
-Evergreen Marine's annual report may give deadweight and builders (not tried). Which of these
-fills a given gap is untested.
+official name. Counts: DWT 52, Yard no. 45, Builder 26, Port 15, Length 14, Built 10, Call sign 10, MMSI 10, GT 8, Name 3, Flag 1.
 
 | Ship | IMO | Item | Missing |
 |---|---|---|---|
 | 7900819 | 7900819 | Q1381937 | Name, Call sign, MMSI, GT, Port, DWT |
 | Ever Ace | 9893890 | Q108770098 | DWT |
-| Ever Acme | 9943267 | Q124343136 | Call sign, MMSI, GT, Length, Port, DWT |
+| Ever Acme | 9943267 | Q124343136 | Length, Port, DWT |
 | Ever Act | 9893905 | Q112144968 | DWT |
 | Ever Aeon | 9943279 | Q141256346 | Length, Built, Builder, Yard no., DWT |
 | Ever Aim | 9893917 | Q116444524 | Call sign, DWT |
@@ -101,12 +100,12 @@ fills a given gap is untested.
 | Ever Art | 9893943 | Q116444604 | Call sign, DWT |
 | Ever Atop | 9893993 | Q116444171 | DWT |
 | Ever Birth | 9786956 | Q107398693 | Length, Yard no., DWT |
-| Ever Champ | 9950765 | Q143002707 | Call sign, MMSI, GT, Length, Built, Builder, Yard no., DWT |
-| Ever Chart | 9950777 | Q143002708 | Call sign, MMSI, GT, Length, Built, Builder, Yard no., DWT |
+| Ever Champ | 9950765 | Q143002707 | Length, Built, Builder, Yard no., DWT |
+| Ever Chart | 9950777 | Q143002708 | Length, Built, Builder, Yard no., DWT |
 | Ever Compose | 9913810 | Q142551419 | Length, Port, Yard no., DWT |
 | Ever Core | 9875070 | Q104380985 | Port, DWT |
 | Ever Cozy | 9904510 | Q143002700 | Call sign, MMSI, GT, Length, Built, Builder, Yard no., DWT |
-| Ever Eco | 1025203 | Q137969857 | Call sign, MMSI, GT, Length, Built, Builder, Yard no., DWT |
+| Ever Eco | 1025203 | Q137969857 | GT, Length, Built, Builder, Yard no., DWT |
 | Ever Edit | 1025239 | Q141540970 | GT, Yard no., DWT |
 | Ever Elite | 9241281 | Q83638081 | Builder, Yard no., DWT |
 | Ever Envoy | 9241308 | Q83637537 | Builder, Yard no., DWT |
@@ -123,7 +122,7 @@ fills a given gap is untested.
 | Ever Given | 9811000 | Q104378621 | Port |
 | Ever Globe | 9786841 | Q83652151 | Builder, Yard no., DWT |
 | Ever Glory | 9786839 | Q83651789 | Builder, Yard no., DWT |
-| Ever Golden | 9811012 | Q104378622 | Builder, Yard no. |
+| Ever Golden | 9811012 | Q104378622 | Port, Builder, Yard no. |
 | Ever Goods | 9810991 | Q83493163 | Yard no., DWT |
 | Ever Grade | 9820855 | Q101932038 | DWT |
 | Ever Greet | 8204523 | Q106223133 | Flag, Name, MMSI, GT, Length, Port, Yard no., DWT |
@@ -136,13 +135,13 @@ fills a given gap is untested.
 | Ever Logic | 9604081 | Q52380352 | Port, Yard no., DWT |
 | Ever Lucent | 9629067 | Q83639869 | MMSI, Port, Builder, Yard no., DWT |
 | Ever Mass | 9935234 | Q130547431 | Yard no., DWT |
-| Ever Meed | 9935258 | Q143002702 | Call sign, MMSI, GT, Length, Built, Builder, Yard no., DWT |
+| Ever Meed | 9935258 | Q143002702 | Length, Built, Builder, Yard no., DWT |
 | Ever Mega | 9935260 | Q137991036 | Yard no., DWT |
 | Ever Mercy | 9935325 | Q137149079 | Yard no., DWT |
 | Ever Muse | 9935349 | Q143002704 | Built, Builder, Yard no., DWT |
 | Ever Pride | 9249233 | Q83632074 | Builder, Yard no., DWT |
 | Ever Smile | 9300415 | Q52375015 | Yard no., DWT |
-| Ever Strong | 9300441 | Q83489984 | MMSI, Builder, Yard no., DWT |
+| Ever Strong | 9300441 | Q83489984 | Builder, Yard no., DWT |
 | Ever Top | 9665619 | Q83490528 | MMSI, Yard no., DWT |
 | IMO 9787003 | 9787003 | Q142833469 | Name, Call sign, MMSI, Yard no., DWT |
 | Ital Bonny | 9786970 | Q110378441 | Call sign, MMSI, Length, Builder, Yard no., DWT |
@@ -151,3 +150,100 @@ fills a given gap is untested.
 | Ital Wit | 9950791 | Q143002710 | GT, Length, Built, Builder, Yard no., DWT |
 | Taurus | 9728942 | Q83649413 | MMSI |
 | Uni-Phoenix | 9202170 | Q117021857 | Call sign, Builder, Yard no. |
+
+## Where the gaps might be filled
+
+### VesselFinder values (leads, not in the batch)
+Checked 2026-12-25. This repository's rules treat trackers as leads, not references.
+It showed no builder, yard number or port.
+
+| Ship | IMO | Values for missing fields |
+|---|---|---|
+| Ever Ace | 9893890 | DWT 241960 |
+| Ever Acme | 9943267 | Length 399.99; DWT 241816 |
+| Ever Act | 9893905 | DWT 241960 |
+| Ever Aeon | 9943279 | Length 399.90; Built 2024; DWT 241638 |
+| Ever Aim | 9893917 | Call sign 3E3532; DWT 241960 |
+| Ever Alot | 9893955 | DWT 224982 |
+| Ever Alp | 9893929 | Call sign 3E2012; DWT 241960 |
+| Ever Apex | 9893979 | DWT 241816 |
+| Ever Aria | 9909132 | Call sign 3E2585; DWT 241816 |
+| Ever Arm | 9893931 | DWT 241960 |
+| Ever Art | 9893943 | Call sign BHJH; DWT 241960 |
+| Ever Atop | 9893993 | DWT 241816 |
+| Ever Birth | 9786956 | Length 211.90; DWT 37534 |
+| Ever Champ | 9950765 | Length 172.00; Built 2023; DWT 24594 |
+| Ever Chart | 9950777 | Length 172.00; Built 2024; DWT 24570 |
+| Ever Compose | 9913810 | Length 171.98; DWT 22377 |
+| Ever Core | 9875070 | DWT 22217 |
+| Ever Cozy | 9904510 | Call sign IBFZ; MMSI 247439600; GT 17970; Length 172.07; Built 2021; DWT 22149 |
+| Ever Eco | 1025203 | GT 170795; Length 369.00; Built 2025; DWT 184268 |
+| Ever Edit | 1025239 | GT 172405; DWT 183784 |
+| Ever Elite | 9241281 | DWT 75898 |
+| Ever Envoy | 9241308 | DWT 75898 |
+| Ever Eon | 1025215 | DWT 184494 |
+| Ever Excel | 9241322 | DWT 75898 |
+| Ever Forever | 9850575 | DWT 127076 |
+| Ever Frank | 9850587 | DWT 127076 |
+| Ever Genius | 9786815 | DWT 199089 |
+| Ever Gentle | 9820922 | DWT 199489 |
+| Ever Globe | 9786841 | DWT 198937 |
+| Ever Glory | 9786839 | DWT 198937 |
+| Ever Goods | 9810991 | DWT 199692 |
+| Ever Grade | 9820855 | DWT 198886 |
+| Ever Greet | 8204523 | Name GREET; GT 37479; Length 230.80; DWT 43293 |
+| Ever Lawful | 9595498 | DWT 103668 |
+| Ever Living | 9629031 | DWT 104652 |
+| Ever Logic | 9604081 | DWT 103518 |
+| Ever Lucent | 9629067 | MMSI 564345000; DWT 104397 |
+| Ever Mass | 9935234 | DWT 156278 |
+| Ever Meed | 9935258 | Length 366.11; Built 2024; DWT 156349 |
+| Ever Mega | 9935260 | DWT 156160 |
+| Ever Mercy | 9935325 | DWT 156256 |
+| Ever Muse | 9935349 | Built 2025; DWT 155950 |
+| Ever Pride | 9249233 | DWT 19309 |
+| Ever Smile | 9300415 | DWT 78268 |
+| Ever Strong | 9300441 | DWT 78715 |
+| Ever Top | 9665619 | MMSI 352001313; DWT 150207 |
+| IMO 9787003 | 9787003 | Name EVER BEAMY; Call sign BKLK; MMSI 416034000; DWT 37568 |
+| Ital Bonny | 9786970 | Call sign ICAP; MMSI 247437600; Length 211.90; DWT 37539 |
+| Ital Bonus | 9786994 | Call sign IBIE; MMSI 247437900; GT 33266; Length 211.90; Built 2018; DWT 37541 |
+| Ital Way | 9950789 | GT 27145; Length 172.00; Built 2024; DWT 27948 |
+| Ital Wit | 9950791 | GT 27145; Length 172.00; Built 2024; DWT 28038 |
+| Taurus | 9728942 | MMSI 249773000 |
+| Uni-Phoenix | 9202170 | Call sign 3FYQ9 |
+
+### Other sources
+- **ITU MARS:** stopped answering (403) during this check, so some ships are unchecked there.
+- **Builder, yard number:** the ship's class register (Equasis names the society) or shipbuilder
+  releases. DNV covers only the six Costamare ships. ABS refuses automated use, ClassNK queries
+  failed, and Lloyd's Register, Bureau Veritas and CR (Taiwan) are untried.
+- **Port:** class register.
+
+## Ships left out of the fleet, as seen on VesselFinder
+No source names their operator. The name alone does not prove it.
+
+| Name | IMO | Flag | MMSI | Call sign |
+|---|---|---|---|---|
+| EVER USEFUL | 9168879 | Panama | 357874000 | 3FCC9 |
+| EVER EAGLE | 9241310 | United Kingdom | 235335000 | ZNZH6 |
+| EVER SHINE | 9300386 | United Kingdom | 235009240 | MJKZ4 |
+| EVER SIGMA | 9300398 | United Kingdom | 235009850 | MKKZ7 |
+| EVER SUPERB | 9300427 | Singapore | 563077800 | 9V6256 |
+| EVER STEADY | 9300439 | Singapore | 563084800 | 9V6386 |
+| EVER SUMMIT | 9300453 | Singapore | 563142100 | 9V7524 |
+| EVER SAFETY | 9300465 | Singapore | 563096700 | 9V2792 |
+| EVER SALUTE | 9300477 | Singapore | 563102400 | 9V2791 |
+| EVER LADEN | 9595448 | Panama | 373721000 | 3FXM3 |
+| EVER LEGEND | 9604093 | Singapore | 566949000 | 9V9724 |
+| EVER LOTUS | 9604122 | Panama | 352135000 | 3FWH8 |
+| EVER LIVELY | 9604134 | Singapore | 563982000 | 9V9726 |
+| EVER LOYAL | 9604158 | Taiwan | 416495000 | BKIZ |
+| EVER LIBERAL | 9604160 | United Kingdom | 235102678 | 2HDG2 |
+| EVER LUCKY | 9604172 | Panama | 356407000 | 3FAE4 |
+| EVER LINKING | 9629043 | United Kingdom | 235098383 | 2GLI9 |
+| EVER LOVELY | 9629110 | Singapore | 563033000 | 9V9793 |
+| EVER FOCUS | 9850537 | Panama | 374158000 | H9DU |
+| EVER GIFTED | 9786827 | Singapore | 563068900 | 9V5825 |
+| EVER GOVERN | 9832717 | Singapore | 563339300 | 9VEM2 |
+| EVER GREET | 9832729 | Panama | 563339600 | 9VEM3 |
