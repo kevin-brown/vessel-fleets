@@ -4,7 +4,7 @@ Scope is the spider's: CMA CGM, APL and Mercosul Line.
 
 ## The batch: `next_quickstatements.txt`
 
-1352 commands:
+1354 commands:
 
 - **123 existing ships** get CMA CGM as operator.
 - **31 new items** are created for ships with no Wikidata item found by IMO number or name.
@@ -15,7 +15,7 @@ Scope is the spider's: CMA CGM, APL and Mercosul Line.
 
 The preview changes the current flag of 43 existing ships and gives 17 ships a first one.
 
-**Sources:** 1013 lines carry a reference. The rest create items, set labels, aliases and descriptions, or remove statements.
+**Sources:** 1015 lines carry a reference. The rest create items, set labels, aliases and descriptions, or remove statements.
 
 Lint passes with no errors. The preview shows no failing lines. It does report four items with two flags and no end date, which is expected from the rule below. It ran against item copies taken earlier on 25 December; a query showed none of the cached items had changed since.
 
@@ -98,9 +98,9 @@ Sources are the DNV Vessel Register (class society), US Coast Guard PSIX and EU 
 | Draught | 18 | not counted |
 | Gross tonnage | 10 | 32 |
 | Builder | 10 | 55 |
-| MMSI | 0 | 140 |
+| MMSI | 2 | 138 |
 
-- **MMSI:** I found no citable source. The ITU register did not answer scripted searches, and trackers are not used as references. Equasis would give it.
+- **MMSI:** the ITU register (MARS) is citable. I searched it at one request per 15 seconds, and it refused further requests (HTTP 403) after a handful. Only APL Barcelona and APL Cairo were added. To finish by hand, search by call sign: MARS's ship ID is often a national number, not the IMO number.
 - **Container capacity (TEU)** was not found in these sources and is not filled.
 - **Owner:** single-ship and leasing companies are not added.
 - **Bureau Veritas** was not used: its search needs a key from its own web page. Its ships rely on the Coast Guard and EU records.
@@ -131,13 +131,13 @@ A sensible next batch is the chartered ships, starting with Seaspan, Costamare, 
 
 ## Gaps ship by ship
 
-192 of the 208 ships are missing something, rest on a weak single source, or both.
+190 of the 208 ships are missing something, rest on a weak single source, or both.
 
 ### Where to look
 
 | Gap | Ships missing it | Possible sources | Access |
 |---|---|---|---|
-| MMSI | 140 | [Equasis](https://www.equasis.org), [IMO GISIS](https://gisis.imo.org), [ITU MARS](https://www.itu.int/mmsapp/ShipStation/list) | Equasis and GISIS need your login. Search MARS in a browser |
+| MMSI | 138 | [Equasis](https://www.equasis.org), [IMO GISIS](https://gisis.imo.org), [ITU MARS](https://www.itu.int/mmsapp/ShipStation/list) | Equasis and GISIS need your login. Search MARS in your browser, by call sign |
 | Call sign | 32 | Equasis, ITU MARS, the ship's class register | As above |
 | Owner | 140 | Equasis registered owner, CMA CGM releases | Login. Leave out single-ship and leasing companies |
 | Build date, size, tonnage | 16 build date, 82 beam, 19 length, 32 tonnage | [Bureau Veritas](https://marine-offshore.bureauveritas.com/bv-fleet), [Lloyd's Register](https://www.lr.org), [ABS](https://ww2.eagle.org), [ClassNK](https://www.classnk.or.jp), [RINA](https://www.rina.org); Equasis names the class society | Mostly browser search |
@@ -162,9 +162,7 @@ Ships where DNV names a CMA CGM company as owner or manager are not listed for o
 
 | Ship | IMO | Item | Missing | Needs a second source | Register |
 |---|---|---|---|---|---|
-| APL Barcelona | 9462043 | Q84262282 | MMSI | – | DNV |
 | APL Boston | 9597496 | Q117046834 | owner, yard no. | operator, size or build year | USCG |
-| APL Cairo | 9234109 | Q84266010 | MMSI | – | DNV |
 | APL Columbus | 9597525 | Q117046837 | owner, beam, yard no. | operator | USCG |
 | APL DETROIT | 9632208 | Q112161591 | MMSI, owner, beam, yard no., official name | – | USCG |
 | APL Dublin | 9601314 | Q84262774 | MMSI, owner | – | DNV |
