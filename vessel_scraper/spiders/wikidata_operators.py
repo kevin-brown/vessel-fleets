@@ -371,6 +371,7 @@ class WikidataPLANavySpider(WikidataOperatorSpider):
     default_entity_qids = ("Q755179",)
     default_instance_of = WATERCRAFT_CLASSES
     default_fleet_slug = "pla_navy"
+    exclude_decommissioned = True
 
 
 class WikidataRussianNavySpider(WikidataOperatorSpider):
@@ -379,16 +380,34 @@ class WikidataRussianNavySpider(WikidataOperatorSpider):
     default_entity_qids = ("Q465283",)
     default_instance_of = WATERCRAFT_CLASSES
     default_fleet_slug = "russian_navy"
+    exclude_decommissioned = True
 
 
 class WikidataUSNavySpider(WikidataOperatorSpider):
-    """Military Sealift Command is a separate operator item and not included."""
+    """Military Sealift Command is a separate operator item and not included.
+
+    The Coast Guard is a separate fleet, though many of its cutters also name the
+    Navy as operator.
+    """
+
+    exclude_operator_qids = ("Q11224",)  # United States Coast Guard
+    exclude_name_pattern = r"(USCGC|USCGD|USRC|USLHT)\b"
 
     name = "wikidata_us_navy"
     default_operator = "United States Navy"
     default_entity_qids = ("Q11220",)
     default_instance_of = WATERCRAFT_CLASSES
     default_fleet_slug = "us_navy"
+    exclude_decommissioned = True
+
+
+class WikidataUSCoastGuardSpider(WikidataOperatorSpider):
+    name = "wikidata_us_coast_guard"
+    default_operator = "United States Coast Guard"
+    default_entity_qids = ("Q11224",)
+    default_instance_of = WATERCRAFT_CLASSES
+    default_fleet_slug = "us_coast_guard"
+    exclude_decommissioned = True
 
 
 class WikidataKoreanPeoplesNavySpider(WikidataOperatorSpider):
@@ -399,6 +418,7 @@ class WikidataKoreanPeoplesNavySpider(WikidataOperatorSpider):
     default_entity_qids = ("Q1363476",)
     default_instance_of = WATERCRAFT_CLASSES
     default_fleet_slug = "korean_peoples_navy"
+    exclude_decommissioned = True
 
 
 class WikidataIDOSpider(WikidataOperatorSpider):

@@ -66,6 +66,11 @@ CURRENT_VALUE_PROPS = {"P587", "P8047", "P2043", "P1093", "P4519"}
 # Mass units for deadweight, as a factor to tonnes. "1" is a bare number.
 TONNE_FACTORS = {"Q191118": 1, "1": 1, "Q11570": 0.001}
 
+# Significant events (P793) that take a ship out of service, or put it back.
+DECOMMISSIONING = "Q7497952"
+COMMISSIONING = "Q14475832"
+RECOMMISSIONING = "Q52681713"
+
 BATCH_SIZE = 50
 MAX_SPARQL_RETRIES = 3
 
@@ -96,6 +101,13 @@ class WikidataOperatorSpider(scrapy.Spider):
     # Keep only items with an IMO number (P458): ships have one, ports, routes
     # and companies do not. A class-agnostic alternative to default_instance_of.
     require_imo = False
+    # Leave out another service's ships: those it currently operates, and those
+    # whose name matches the regex (e.g. a hull prefix).
+    exclude_operator_qids = ()
+    exclude_name_pattern = None
+    # With current_only, also drop ships whose last decommissioning (P793) has no
+    # later commissioning. Many warships record no other end of service.
+    exclude_decommissioned = False
     # Only return ships currently operated by the entities: drops ended
     # statements (P582 end time in the past or unknown), deprecated statements,
     # and ships with a service-retirement (P730) or demolition (P576) date.
@@ -152,6 +164,12 @@ class WikidataOperatorSpider(scrapy.Spider):
         else:
             instance_filter = ""
         current_filter = CURRENT_FILTER if self.current_only else ""
+        if self.exclude_operator_qids:
+            others = " ".join(f"wd:{q}" for q in self.exclude_operator_qids)
+            instance_filter += (
+                f"\n  FILTER NOT EXISTS {{ VALUES ?other {{ {others} }} "
+                "?ship wdt:P137 ?other . }"
+            )
         imo_filter = "?ship wdt:P458 ?requiredImo ." if self.require_imo else ""
         query = (
             SPARQL_QUERY.replace("{entity_values}", values)
@@ -251,6 +269,14 @@ class WikidataOperatorSpider(scrapy.Spider):
             # Name pattern filter (if pattern given).
             if self.pattern_re and not self.pattern_re.search(merged["ship_name"] or ""):
                 continue
+            if self.exclude_name_pattern and any(
+                re.match(self.exclude_name_pattern, name or "")
+                for name in (merged["ship_name"], self._pick_label(entity))
+            ):
+                continue
+            if (self.current_only and self.exclude_decommissioned
+                    and self._is_decommissioned(entity)):
+                continue
             merged.update(self._extract_claims(entity))
             merged["fleet"] = self.operator_label
             merged["operator"] = self.operator_label
@@ -318,6 +344,32 @@ class WikidataOperatorSpider(scrapy.Spider):
         for label in labels.values():
             return label["value"]
         return None
+
+    @staticmethod
+    def _is_decommissioned(entity):
+        """Whether the ship was decommissioned and not commissioned again."""
+        today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+        events = {}
+        for statement in (entity.get("claims") or {}).get("P793", []):
+            if statement.get("rank") == "deprecated":
+                continue
+            event = statement.get("mainsnak", {}).get("datavalue", {}).get("value", {}).get("id")
+            date = ""
+            for snak in (statement.get("qualifiers") or {}).get("P585", []):
+                if snak.get("snaktype") == "value":
+                    date = snak["datavalue"]["value"]["time"].lstrip("+")[:10]
+            if date <= today:  # a planned event has not happened yet
+                events.setdefault(event, []).append(date)
+
+        if DECOMMISSIONING not in events:
+            return False
+        ended = max(events[DECOMMISSIONING])
+        if not ended:  # undated: trust any recommissioning
+            return RECOMMISSIONING not in events
+        return not (
+            any(date >= ended for date in events.get(RECOMMISSIONING, []))
+            or any(date > ended for date in events.get(COMMISSIONING, []))
+        )
 
     @staticmethod
     def _current_statement(statements):
