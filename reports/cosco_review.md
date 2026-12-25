@@ -93,3 +93,16 @@ Batch: `next_quickstatements.txt` (1547 lines, 168 ships, 2 of them new items).
 | 9334935 | Xin Ya Zhou | gross tonnage | 90757 | 90644 | USCG |
 
 Length (79), beam (42), deadweight (12) and speed (10) also differ, mostly by rounding or design figures. The existing values were kept.
+
+## Open questions
+
+Equasis ship folder screenshots (name, flag and company history), when convenient:
+
+| IMO | Ship | Why |
+|---|---|---|
+| 9472139 | Cosco / Seaspan Development | Seaspan lists COSCO as charterer; Wikidata says Maersk |
+| 9466245 | Cosco / Seaspan Glory | Same |
+| 9472153 | Cosco / Seaspan Pride | Same |
+| 9472127 | Cosco Fortune | Wikidata flag Hong Kong; EU MRV 2025 says Singapore |
+| 9448786 | Cosco Indonesia | Same |
+| 9448762 | Cosco Philippines | Wikidata flag Hong Kong; Coast Guard gives a Singapore-format call sign (9VMV7) |
