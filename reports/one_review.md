@@ -6,7 +6,7 @@
 - `one.csv` on `main` (re-pulled after the batch) has 156 of the 184. The 28 missing and 7 names still shown as "IMO n" look like the query service lagging behind the batch. Re-pull after batch 2.
 
 ## Batch 2 (`next_quickstatements.txt`)
-427 lines on 96 ships. It passes lint and preview. Run it once.
+504 lines on 96 ships. It passes lint and preview. Run it once.
 
 - **17 flag changes, Panama to:** Singapore, Liberia, Japan, Marshall Islands or Cayman Islands. Each rests on the ship's safety certificate (issued for the flag state, published by ONE) and ONE's list. Old flag and port end, date unknown.
 - **Old call signs and MMSIs:** ends 28 call signs and 21 MMSIs that belong to another flag's number range. New numbers are mostly unknown, so MMSI coverage drops from 68 ships to 47.
@@ -16,7 +16,10 @@
 
 - **ClassNK screenshots (15 ships):** NYK Furano, NYK Fuji, ONE Maneuver, Arica Bridge, Callao Bridge, ONE Munchen, MOL Endowment, NYK Isabel, ONE Helsinki, ONE Mackinac, ONE Matrix, ONE Owl, ONE Minato, ONE Magnificence, Los Andes Bridge. Adds call sign, tonnages, deadweight, dimensions, builder, hull number and build date.
 
+- **ABS screenshots (all 7 ABS ships):** ONE Sparkle, Sphere, Spirit, Splendour, Sprinter, Inspiration and Ingenuity.
+
 ## Judgement calls
+- ABS: registered (ITC) tonnages and the active-freeboard deadweight are used. Draught is left out, since ABS gives design (13.5 m) and scantling (16.9 m) figures and no summer draught. ABS's design TEU differs from ONE's and is not used. An unsourced 399.99 m length on ONE Inspiration is removed for ABS's 399.95 m.
 - ClassNK replaces gross tonnage on ONE Munchen, ONE Helsinki and ONE Mackinac, and draught on ONE Helsinki (14.5 to 14.038 m). The old values are ended.
 - Four values are removed, not ended: rounded lengths and a draught on ONE Munchen and MOL Endowment, and NYK Isabel's 200.3 m length. That 200.3 came from batch 1: US Coast Guard labels it "overall", but it matches ClassNK's shorter Lf figure. ClassNK gives 210 m.
 - Also replaced from ClassNK: gross tonnage on ONE Matrix, Minato (154,000 to 152,208) and Magnificence; draught on ONE Matrix (12.7 to 14.232 m); deadweight on ONE Owl and Los Andes Bridge. A rounded length is removed on Los Andes Bridge.
@@ -59,7 +62,7 @@ The counts and tables below assume batch 2 has run.
 
 ## Screenshots needed, by class register
 
-161 ships need more information. Start at the top of a table: ships with the most missing fields come first. Any number per message is fine, as long as each screenshot shows the IMO number.
+154 ships need more information. Start at the top of a table: ships with the most missing fields come first. Any number per message is fine, as long as each screenshot shows the IMO number.
 
 Capture the general particulars, dimensions, tonnage and builder details. ClassNK shows all of them on one page. I have not checked the other registers. **Missing** has no value on Wikidata; **Confirm** has a value with no source.
 
@@ -234,20 +237,6 @@ The DNV register was already read by script, so send the [Equasis](https://www.e
 | ONE Resilience | 9952751 |  | flag |
 | ONE Resolution | 9952763 |  | flag |
 | Seaspan Belief | 9713351 |  | GT |
-
-### ABS (7)
-
-[ABS Record](https://ww2.eagle.org), search by IMO.
-
-| Ship | IMO | Missing | Confirm |
-|---|---|---|---|
-| ONE Sparkle | 9975612 | length, width/beam, deadweight, builder, yard no. | flag |
-| ONE Sphere | 9975624 | length, width/beam, deadweight, builder, yard no. | flag |
-| ONE Spirit | 9975636 | length, width/beam, deadweight, builder, yard no. | flag |
-| ONE Splendour | 9975648 | length, width/beam, deadweight, builder, yard no. | flag |
-| ONE Inspiration | 9939149 | call sign, deadweight, yard no. | length, width/beam, builder |
-| ONE Sprinter | 9975650 | width/beam, builder, yard no. |  |
-| ONE Ingenuity | 9933016 | deadweight, yard no. | length, width/beam, builder |
 
 ### Class not given: use Equasis (5)
 
