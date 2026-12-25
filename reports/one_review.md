@@ -2,11 +2,11 @@
 
 ## Where the fleet stands
 - Batch [91460](https://qs-dev.toolforge.org/batch/91460/) ran: 2,423 lines, no errors, all found on Wikidata.
+- Batch [91691](https://qs-dev.toolforge.org/batch/91691/) ran: 504 lines on 102 ships, no errors, all found on Wikidata.
 - ONE's [fleet list](https://www.one-line.com/en/fleet-list) has 288 ships. This review covers 184; 115 others need a charter source (listed at the end).
-- `one.csv` on `main` (re-pulled after the batch) has 156 of the 184. The 28 missing and 7 names still shown as "IMO n" look like the query service lagging behind the batch. Re-pull after batch 2.
+- `one.csv` on `main` (re-pulled after the batch) has 156 of the 184. The 28 missing and 7 names still shown as "IMO n" look like the query service lagging behind batch 91460. A new pull would pick up both batches.
 
-## Batch 2 (`next_quickstatements.txt`)
-504 lines on 96 ships. It passes lint and preview. Run it once.
+## What batch 91691 changed
 
 - **17 flag changes, Panama to:** Singapore, Liberia, Japan, Marshall Islands or Cayman Islands. Each rests on the ship's safety certificate (issued for the flag state, published by ONE) and ONE's list. Old flag and port end, date unknown.
 - **Old call signs and MMSIs:** ends 28 call signs and 21 MMSIs that belong to another flag's number range. New numbers are mostly unknown, so MMSI coverage drops from 68 ships to 47.
@@ -15,7 +15,6 @@
 - **Operator:** ends Nippon Yusen, K Line and Yang Ming on 6 ships.
 
 - **ClassNK screenshots (15 ships):** NYK Furano, NYK Fuji, ONE Maneuver, Arica Bridge, Callao Bridge, ONE Munchen, MOL Endowment, NYK Isabel, ONE Helsinki, ONE Mackinac, ONE Matrix, ONE Owl, ONE Minato, ONE Magnificence, Los Andes Bridge. Adds call sign, tonnages, deadweight, dimensions, builder, hull number and build date.
-
 - **ABS screenshots (all 7 ABS ships):** ONE Sparkle, Sphere, Spirit, Splendour, Sprinter, Inspiration and Ingenuity.
 
 ## Judgement calls
@@ -58,7 +57,7 @@ These are existing Wikidata values that a batch line cannot cleanly fix, or that
 - Six Seaspan B-class ships (9685322, 9685334, 9685346, 9685358, 9713349, 9713363): on ONE's list, but Wikidata shows HMM from the HMM fleet list. Left as is.
 - Owners were not reviewed.
 
-The counts and tables below assume batch 2 has run.
+The counts and tables below include both batches.
 
 ## Screenshots needed, by class register
 
