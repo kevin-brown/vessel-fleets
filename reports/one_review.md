@@ -37,9 +37,9 @@ On [Equasis](https://www.equasis.org), search by IMO and open the ship history (
 
 | IMO | Ship | What it settles |
 |---|---|---|
-| 9786736 | Seaspan Osprey | Still with ONE? Not on ONE's list |
-| 9793909 | Seaspan Falcon | Current name and operator |
-| 9793923 | Seaspan Harrier | Still with ONE? Not on ONE's list |
+| 9786736 | Seaspan Osprey | Gard names it Sao Paulo Express, Singapore. Operator and rename date? |
+| 9793909 | Seaspan Falcon | Gard: Seaspan Falcon, Singapore. EU MRV 2025: Parana Express. Which name is current, and who operates it? |
+| 9793923 | Seaspan Harrier | Gard names it Espirito Santo Express, Singapore. Operator and rename date? |
 | 9388340 | ONE Cosmos | Flag: Singapore or Hong Kong |
 | 9937311 | ONE Orinoco | Current flag (none on Wikidata) |
 | 9937335 | ONE Parana | Current flag (none on Wikidata) |
@@ -242,7 +242,7 @@ The DNV register was already read by script, so send the [Equasis](https://www.e
 
 ### ABS (3)
 
-[ABS Record](https://ww2.eagle.org), search by IMO. ABS comes from [Gard](https://gard.no/vessels/79280/) (Falcon) and a Gard listing for Harrier, read through web search. Osprey is a guess from its sister ships; if ABS has no record, use Equasis.
+[ABS Record](https://ww2.eagle.org), search by IMO. ABS comes from Gard's pages for [Osprey](https://gard.no/vessels/79285/), [Falcon](https://gard.no/vessels/79280/) and [Harrier](https://gard.no/vessels/79278/).
 
 | Ship | IMO | Missing | Confirm |
 |---|---|---|---|
