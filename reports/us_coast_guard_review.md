@@ -1,9 +1,14 @@
 # US Coast Guard fleet review, 2026-12-25 (partial)
 
-## The batch: next_quickstatements.txt (22 lines)
+## The batch: next_quickstatements.txt
+
+Two parts: 22 lines for existing cutters, then 81 new boat items. Preview: nothing fails.
+**Run it once only**: a second run would create the boats again.
+
+### 22 cutter lines
 
 Adds "operator: United States Coast Guard" to 22 cutters that exist on Wikidata
-but are not in the Coast Guard list. Preview: 0 lines would fail.
+but are not in the Coast Guard list. 
 
 - 14 of them list only the US Navy as operator; 8 list no Coast Guard or Navy operator.
 - Navy statements are left in place. The Navy spider skips ships that also name the Coast Guard.
@@ -47,16 +52,27 @@ from active ones.
 
 ## Boats (under 65 ft)
 
-Not covered by the batch. Wikipedia's equipment list (a lead only) gives about 1,400 boats.
+The batch creates **81** of about 1,400 boats (the Wikipedia figure):
+25-ft 11, 29-ft 23, 33-ft 4, 45-ft 17, 47-ft 18, 49-ft 4, 55-ft 4.
 
-- I searched Wikidata and found boat **classes** (47-ft and 52-ft Motor Lifeboat, Response
-  Boat - Medium and others) but no item for an individual boat in current service.
-  CG 36500 is an individual boat, a preserved one.
-- The four 52-ft lifeboats (Victory, Invincible, Triumph, Intrepid) were individually named.
-  Search results say they were retired in 2021; Wikipedia's equipment list still counts them.
-- The list includes a class item as if it were a vessel: "USCG wooden-hulled 52-foot Motor
-  Lifeboat" (Q141429178). Its class should be a boat class, not a motor lifeboat.
-- The spider already accepts any watercraft, so boats would appear once they have items.
+- Source: US Coast Guard PSIX, searched by hull number. It never clears old records, so
+  **none of these is confirmed to be still in service**. The 25-ft boats are the most
+  doubtful, as that type is being replaced.
+- Left out: types I believe are retired, records marked inactive or scrapped, and the
+  64-ft and 65-ft records, none of which passed those filters.
+- Each item gets a label, "boat" class, operator, US flag and name. No boat-type link
+  (P289): the source does not state the type.
+- For scale, a 2021 DHS report gives 117 47-ft lifeboats; PSIX yielded 18.
+  https://www.dhs.gov/sites/default/files/publications/uscg_-_motor_lifeboat_assessment.pdf
+- I found no list of the other boats. Coast Guard sites and DVIDS refuse automated requests.
+- "USCG wooden-hulled 52-foot Motor Lifeboat" (Q141429178) is a type listed as a vessel.
+  Its class on Wikidata should be a boat class.
+
+## Scraper
+
+No change needed: it already accepts boats. Do not turn on `exclude_decommissioned` for the
+Coast Guard yet: it would drop Eagle, whose item records a 1939 decommissioning and no
+later commissioning.
 
 ## Questions for you
 
@@ -70,5 +86,5 @@ Could you open these and paste the text or screenshots?
 3. Atlantic Area cutter list: https://www.atlanticarea.uscg.mil/AtlanticAreaCutters/
    (and the Pacific Area equivalent), which would source most of the rest.
 
-4. Boats: should the fleet have one item per hull number (about 1,400, each needing a
-   source), only named or notable boats, or classes left as they are?
+4. Do you have, or can you request, a Coast Guard boat list by hull number? It is the
+   only way I see to reach the other boats.
