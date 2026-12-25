@@ -4,7 +4,7 @@ Scope is the spider's: CMA CGM, APL and Mercosul Line.
 
 ## The batch: `next_quickstatements.txt`
 
-1359 commands:
+1381 commands:
 
 - **123 existing ships** get CMA CGM as operator.
 - **31 new items** are created for ships with no Wikidata item found by IMO number or name.
@@ -15,7 +15,7 @@ Scope is the spider's: CMA CGM, APL and Mercosul Line.
 
 The preview changes the current flag of 43 existing ships and gives 17 ships a first one.
 
-**Sources:** 1020 lines carry a reference. The rest create items, set labels, aliases and descriptions, or remove statements.
+**Sources:** 1042 lines carry a reference. The rest create items, set labels, aliases and descriptions, or remove statements.
 
 Lint passes with no errors. The preview shows no failing lines. It does report four items with two flags and no end date, which is expected from the rule below. It ran against item copies taken earlier on 25 December; a query showed none of the cached items had changed since.
 
@@ -98,9 +98,9 @@ Sources are the DNV Vessel Register (class society), US Coast Guard PSIX and EU 
 | Draught | 18 | not counted |
 | Gross tonnage | 10 | 32 |
 | Builder | 10 | 55 |
-| MMSI | 7 | 133 |
+| MMSI | 29 | 111 |
 
-- **MMSI:** from the ITU register (MARS). It refused further requests (HTTP 403) after a handful, at both 15 and 20 seconds apart, so only seven are added. The rest are listed by call sign at the end of this report.
+- **MMSI:** 29 from the ITU register (MARS). It refused further requests (HTTP 403) several times, so the rest are listed by call sign at the end of this report. Records for APL Saipan (US, 2022) and CMA CGM Aquila (UK, 2018) are left out: both ships are now under the Malta flag, so those numbers are probably obsolete.
 - **Container capacity (TEU)** was not found in these sources and is not filled.
 - **Owner:** single-ship and leasing companies are not added.
 - **Bureau Veritas** was not used: its search needs a key from its own web page. Its ships rely on the Coast Guard and EU records.
@@ -131,13 +131,13 @@ A sensible next batch is the chartered ships, starting with Seaspan, Costamare, 
 
 ## Gaps ship by ship
 
-187 of the 208 ships are missing something, rest on a weak single source, or both.
+181 of the 208 ships are missing something, rest on a weak single source, or both.
 
 ### Where to look
 
 | Gap | Ships missing it | Possible sources | Access |
 |---|---|---|---|
-| MMSI | 133 | [Equasis](https://www.equasis.org), [IMO GISIS](https://gisis.imo.org), [ITU MARS](https://www.itu.int/mmsapp/ShipStation/list) | Equasis and GISIS need your login. Search MARS in your browser, by call sign |
+| MMSI | 111 | [Equasis](https://www.equasis.org), [IMO GISIS](https://gisis.imo.org), [ITU MARS](https://www.itu.int/mmsapp/ShipStation/list) | Equasis and GISIS need your login. Search MARS in your browser, by call sign |
 | Call sign | 32 | Equasis, ITU MARS, the ship's class register | As above |
 | Owner | 140 | Equasis registered owner, CMA CGM releases | Login. Leave out single-ship and leasing companies |
 | Build date, size, tonnage | 16 build date, 82 beam, 19 length, 32 tonnage | [Bureau Veritas](https://marine-offshore.bureauveritas.com/bv-fleet), [Lloyd's Register](https://www.lr.org), [ABS](https://ww2.eagle.org), [ClassNK](https://www.classnk.or.jp), [RINA](https://www.rina.org); Equasis names the class society | Mostly browser search |
@@ -166,40 +166,34 @@ Ships where DNV names a CMA CGM company as owner or manager are not listed for o
 | APL Columbus | 9597525 | Q117046837 | owner, beam, yard no. | operator | USCG |
 | APL DETROIT | 9632208 | Q112161591 | owner, beam, yard no., official name | – | USCG |
 | APL Dublin | 9601314 | Q84262774 | owner | – | DNV |
-| APL Miami | 9597549 | Q83641591 | MMSI, owner, beam, yard no. | operator | USCG |
-| APL New York | 9597484 | Q107071875 | MMSI, owner, beam, yard no., length | operator | USCG |
-| APL Paris | 9601302 | Q83631877 | MMSI, owner | – | DNV |
+| APL Miami | 9597549 | Q83641591 | owner, beam, yard no. | operator | USCG |
+| APL New York | 9597484 | Q107071875 | owner, beam, yard no., length | operator | USCG |
+| APL Paris | 9601302 | Q83631877 | owner | – | DNV |
 | APL Pheonix | 9597501 | Q116980528 | MMSI, owner, beam, yard no., official name, call sign, tonnage, home port | operator, flag | neither |
-| APL Pusan | 9234123 | Q84266014 | MMSI | – | DNV |
-| APL Qingdao | 9461893 | Q84257076 | MMSI | – | DNV |
 | APL Saipan | 9239850 | new | MMSI, owner, build date, yard no., builder, tonnage | operator, flag, size or build year | USCG |
-| APL Salalah | 9462029 | Q84262277 | MMSI | – | DNV |
-| APL Savannah | 9597513 | Q83651781 | MMSI, owner, beam, yard no. | operator | USCG |
-| APL Southampton | 9462017 | Q83638404 | MMSI, owner | – | DNV |
-| APL Temasek | 9631955 | Q83493216 | MMSI | – | DNV |
+| APL Savannah | 9597513 | Q83651781 | owner, beam, yard no. | operator | USCG |
+| APL Southampton | 9462017 | Q83638404 | owner | – | DNV |
 | APL Vancouver | 9597472 | Q117046832 | owner, yard no. | operator, size or build year | USCG |
-| APL Vanda | 9631993 | Q83489266 | MMSI | – | DNV |
-| APL Yangshan | 9462031 | Q84262279 | MMSI | – | DNV |
 | Akadimos | 9706308 | Q104034827 | owner, official name | operator, size or build year | USCG |
-| Anassa | 9312652 | Q84261029 | MMSI, official name | – | DNV |
-| Bomar Caen | 9301433 | Q84260816 | MMSI, official name | – | DNV |
+| Anassa | 9312652 | Q84261029 | official name | – | DNV |
+| Bomar Caen | 9301433 | Q84260816 | official name | – | DNV |
 | CC CHAMPS ELYSEES | 9839131 | Q104379689 | owner, beam, builder, official name | operator | neither |
-| CMA CGM Adonis | 9882528 | new | MMSI, owner, beam, yard no., builder, tonnage, length | operator, flag, size or build year | USCG |
+| CMA CGM Adonis | 9882528 | new | owner, beam, yard no., builder, tonnage, length | operator, flag, size or build year | USCG |
 | CMA CGM Africa Three | 9451939 | Q52379277 | owner, beam, yard no. | operator | USCG |
-| CMA CGM Africa Two | 9451927 | Q83632235 | MMSI, owner, beam | operator | neither |
-| CMA CGM Altamira | 9961350 | new | MMSI, owner, build date, beam, yard no., builder, call sign, tonnage, length | operator, flag | neither |
-| CMA CGM Ambition | 9951551 | new | MMSI, owner | flag | DNV |
+| CMA CGM Africa Two | 9451927 | Q83632235 | owner, beam | operator | neither |
+| CMA CGM Altamira | 9961350 | new | owner, build date, beam, yard no., builder, call sign, tonnage, length | operator, flag | neither |
+| CMA CGM Ambition | 9951551 | new | owner | flag | DNV |
 | CMA CGM Amerigo Vespucci | 9454395 | Q2931715 | home port | – | USCG |
 | CMA CGM Andromeda | 9410727 | Q2388024 | owner, yard no. | operator, size or build year | USCG |
 | CMA CGM Antoine de Saint Exupery | 9776418 | Q50016014 | owner, yard no., call sign | operator | neither |
-| CMA CGM Apollon | 9882516 | new | MMSI, owner, beam, yard no., builder, tonnage, length | operator, flag, size or build year | USCG |
+| CMA CGM Apollon | 9882516 | new | owner, beam, yard no., builder, tonnage, length | operator, flag, size or build year | USCG |
 | CMA CGM Aquila | 9410741 | Q83631926 | MMSI, owner, beam, yard no. | operator, flag | USCG |
-| CMA CGM Argon | 9996692 | new | MMSI, owner | flag | DNV |
+| CMA CGM Argon | 9996692 | new | owner | flag | DNV |
 | CMA CGM Barracuda | 9322475 | Q105764487 | owner, beam | operator | USCG |
 | CMA CGM Benjamin Franklin | 9706891 | Q22248113 | beam, builder | – | USCG |
-| CMA CGM Big Sur | 9938169 | new | MMSI, owner, build date, beam, yard no., builder, call sign, tonnage, length | operator, flag | neither |
-| CMA CGM Blue Whale | 9317963 | Q83641264 | MMSI, owner, yard no. | operator, flag, size or build year | USCG |
-| CMA CGM Callisto | 9410753 | Q83638403 | MMSI, owner, yard no. | operator, flag, size or build year | USCG |
+| CMA CGM Big Sur | 9938169 | new | owner, build date, beam, yard no., builder, call sign, tonnage, length | operator, flag | neither |
+| CMA CGM Blue Whale | 9317963 | Q83641264 | owner, yard no. | operator, flag, size or build year | USCG |
+| CMA CGM Callisto | 9410753 | Q83638403 | owner, yard no. | operator, flag, size or build year | USCG |
 | CMA CGM Cape Cod | 9938133 | new | MMSI, owner, build date, beam, yard no., builder, call sign, tonnage, length | operator, flag | neither |
 | CMA CGM Carl Antoine | 9729087 | Q84264160 | MMSI, owner | – | DNV |
 | CMA CGM Cayenne | 9709192 | Q104034959 | owner, beam | operator | USCG |
@@ -398,31 +392,7 @@ Search [MARS](https://www.itu.int/mmsapp/ShipStation/list) by call sign. Where t
 
 | Ship | IMO | Call sign |
 |---|---|---|
-| APL Miami | 9597549 | 9V9922 |
-| APL New York | 9597484 | 9V9916 |
-| APL Paris | 9601302 | 9V9403 |
 | APL Pheonix | 9597501 | – |
-| APL Pusan | 9234123 | S6HU5 |
-| APL Qingdao | 9461893 | 9HA5178, 9V9376 |
-| APL Saipan | 9239850 | WDJ2573 |
-| APL Salalah | 9462029 | 9V9400 |
-| APL Savannah | 9597513 | 9V9919 |
-| APL Southampton | 9462017 | 9V9399 |
-| APL Temasek | 9631955 | S6LT9 |
-| APL Vanda | 9631993 | S6LT8 |
-| APL Yangshan | 9462031 | 9V9401 |
-| Anassa | 9312652 | 9HA4587 |
-| Bomar Caen | 9301433 | 9HA5471, CQGR |
-| CMA CGM Adonis | 9882528 | 9HA5583 |
-| CMA CGM Africa Two | 9451927 | C6YR9 |
-| CMA CGM Altamira | 9961350 | – |
-| CMA CGM Ambition | 9951551 | 9HA5973 |
-| CMA CGM Apollon | 9882516 | 9HA5560 |
-| CMA CGM Aquila | 9410741 | 2CBJ6 |
-| CMA CGM Argon | 9996692 | 9HA6287 |
-| CMA CGM Big Sur | 9938169 | – |
-| CMA CGM Blue Whale | 9317963 | 9HA4994, MPXW4 |
-| CMA CGM Callisto | 9410753 | 9HA5006, 2CKM8 |
 | CMA CGM Cape Cod | 9938133 | – |
 | CMA CGM Carl Antoine | 9729087 | 9HA4484 |
 | CMA CGM Cedrus | 9938121 | 9HA5905 |
@@ -531,3 +501,5 @@ Search [MARS](https://www.itu.int/mmsapp/ShipStation/list) by call sign. Where t
 | Sunshine Bandama | 9412830 | 9HA5723, 9V6445 |
 | Viking Merlin | 9596313 | 9HA5608, 9V5029 |
 | Zim Tarragona | 9471214 | 4XFA |
+| APL Saipan | 9239850 | – |
+| CMA CGM Aquila | 9410741 | – |
