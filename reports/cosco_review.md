@@ -3,22 +3,26 @@
 ## Where it stands
 - Batch [91464](https://qs-dev.toolforge.org/batch/91464/) ran: all 1547 lines are on Wikidata.
 - `data/wikidata/cosco.csv` (pulled from `main` afterwards) lists 170 ships, up from 7. All names match the sources, as do the flags of the ships on COSCO's own list.
-- `next_quickstatements.txt` is a **new** follow-up: 32 lines on 13 ships. It has not been run.
+- `next_quickstatements.txt` is a **new** follow-up: 123 lines on 39 ships. It has not been run.
 
 ## What the follow-up does
-- Moves Cosco Fortune, Indonesia and Philippines from the Hong Kong to the Singapore flag (EU MRV 2025; Coast Guard for Philippines). Ports of registry for Fortune, Excellence and Hope go to Singapore too.
-- Replaces 6 call signs (Faith, Vietnam, Philippines, Harmony, Universe, Virgo).
-- Cosco Japan: replaces the "IMO 9448748" label and adds MMSI and call sign. The ITU record has no IMO number, so it is matched by name.
-- Adds official names to COSCO Thailand and Tian You.
+- Moves the chartered Seaspan ships that Wikidata still shows under Hong Kong to Singapore, and gives the Singapore ships their new MMSI and call sign (ITU, records updated 20 October 2026).
+- Renames COSCO Harmony to Seaspan Harmony and Cosco Hope to Seaspan Hope.
+- Adds MMSI numbers to the mainland-flagged ships that had none.
+- Replaces the call signs of COSCO Shipping Universe and Virgo, and ports of registry where EU MRV reports Singapore.
+- Adds official names to COSCO Thailand and Tian You, and a proper label to Cosco Japan.
 
-The old flag, port and call sign statements are ended with an unknown date. No source gives the date they ended.
+Replaced values are ended with an unknown date, because no source gives the date they ended.
+
+The Singapore and mainland ITU records carry no IMO number. Those ships are matched by name, and by call sign where the Coast Guard has the same one.
 
 ## Gaps
-- **Out-of-date MMSI (9 ships).** Flag is Singapore but the MMSI is still a Hong Kong number: Faith, Harmony, Excellence, Hope, Fortune, Philippines, Glory, Development, Pride. ITU refused further requests, so they are left as they are.
-- **Empty in the CSV:** deadweight 55, MMSI 30, year built 3, gross tonnage 2, length 1. Operator start dates are empty for every ship.
+- **Charters.** Seaspan's page still names COSCO as charterer, but ITU has Seaspan names for Harmony, Hope, Glory, Development and Pride. Their operator is not changed.
+- **Port of registry** may still say Hong Kong on some ships that moved to Singapore. ITU does not give a port.
+- **MMSI** not found for Xin Nan Tong and COSCO Shipping Danube.
+- **Empty in the CSV:** deadweight 55, MMSI 30 (before the follow-up), year built 3, gross tonnage 2, length 1. Operator start dates are empty for every ship.
 - **Empty on Wikidata:** builder and yard number on many ships. Owner was not researched.
 - **Full City (IMO 9073672)** is still listed under COSCO. It appears to have been renamed Rising Eagle under new owners in 2011, but I only found that on a ship-photo site, so nothing is changed. Wikidata also records a 2025 scrapping, sourced to a forum.
-- **Cosco Excellence and Hope** may have newer Singapore call signs; the Coast Guard still shows the old ones.
 - **Old names on COSCO Boston, America and Africa** carry two start or end dates on one statement. This predates the review and there is no source for the correct periods.
 - Four ships still have an older China Ocean Shipping or China Shipping Container Lines operator statement open.
 - Earlier flags and start dates need Equasis histories.
@@ -31,7 +35,8 @@ Equasis ship folder screenshots (name, flag and company history), when convenien
 | 9472139 | Cosco / Seaspan Development | Seaspan lists COSCO as charterer; Wikidata says Maersk |
 | 9466245 | Cosco / Seaspan Glory | Same |
 | 9472153 | Cosco / Seaspan Pride | Same |
-| 9472177 | COSCO Harmony | Newest Coast Guard record (2026-08) calls it Seaspan Harmony |
+| 9472177 | Seaspan Harmony | Is COSCO still the charterer? |
+| 9472165 | Seaspan Hope | Same |
 | 9073672 | Full City / Rising Eagle | When did COSCO stop operating it, and was it scrapped? |
 
 ## Ships not covered yet
