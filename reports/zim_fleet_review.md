@@ -119,23 +119,10 @@ EU MRV has no dimensions, and does not list ZIM USA or ZIM Canada, so their home
 | Missing | Where to look |
 |---|---|
 | Call sign, MMSI | [ITU ship stations](https://mmsapp.itu.int/mmsapp/ShipStation/list), by name or call sign; Equasis |
-| Length, beam, draught, tonnage, deadweight, build year | For ships not in DNV or Bureau Veritas: the registers below, in a browser; [US Coast Guard PSIX](https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx) for length, beam and tonnage |
+| Length, beam, draught, tonnage, deadweight, build year | The ship's class register (see Class register lookups); [US Coast Guard PSIX](https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx) for length, beam and tonnage |
 | Builder, yard number | The ship's classification society; shipbuilder delivery releases; IMO GISIS (login) |
 | Home port | [EU MRV](https://mrv.emsa.europa.eu/#public/emission-report) gives it by reporting year (Haifa for ZIM Virginia); the classification society |
 | ZIM start date | ZIM releases on [investors.zim.com](https://investors.zim.com) and GlobeNewswire; Equasis company history; for chartered ships, the owner's quarterly reports |
-
-### Class registers tried
-
-The ships listed against a register have certificates issued by that society, according to the US Coast Guard. That does not prove the society classes them.
-
-| Register | Result | Ships to look up |
-|---|---|---|
-| [Bureau Veritas](https://marine-offshore.bureauveritas.com/bv-fleet/) | Used: particulars and former names for Shenzhen and Charleston. The other ten non-DNV ships are not listed | – |
-| [ABS Record](https://absrecord.eagle.org) | Needs a CAPTCHA, so open it in a browser | Tianjin, ZIM Virginia, ZIM Australia, ZIM New Zealand |
-| [Lloyd's Register](https://www.lr.org/en/about-us/who-we-are/lr-ships-in-class/) | The page loads a CAPTCHA, so I did not search it | ZIM USA, ZIM Canada, ZIM Asia |
-| [Korean Register](https://www.krs.co.kr/eng/) | Used: your screenshots for Antwerp and San Diego | Ningbo |
-| [RINA](https://www.rina.org) | You found none of Tianjin, Ningbo or ZIM Asia | – |
-| [ClassNK](https://www.classnk.or.jp/register/regships/regships.aspx) | Inconclusive: my searches returned no results even as a test | – |
 
 ## Open question
 
@@ -145,43 +132,41 @@ An Equasis screenshot of the name, flag and company history would settle this on
 
 ## Class register lookups
 
-Antwerp and San Diego are done, from your Korean Register screenshots.
+The class of each ship is taken from [IACS Vessels in Class](https://iacs.org.uk/membership/vessels-in-class), file of 17 December 2026. This replaces my earlier guesses from certificate issuers, several of which were wrong.
 
-The grouping follows who issued each ship's class and load line certificates (US Coast Guard records). I had Tianjin, Ningbo and ZIM Asia under RINA before, which was wrong: RINA only issued their safety management certificates, and you found none of them in its register.
+| Class society | Ships |
+|---|---|
+| DNV | The 27 Seaspan ships, ZIM America, ZIM Atlantic, ZIM China, ZIM Iberia, ZIM Pacific, ZIM Vietnam, Vela, Vulpecula |
+| Lloyd's Register | ZIM Asia, ZIM Australia, ZIM Canada, ZIM New Zealand, ZIM USA |
+| ABS | Ningbo, Tianjin, ZIM Virginia |
+| Bureau Veritas | Charleston, Shenzhen |
+| Korean Register | Antwerp, San Diego |
 
-### Korean Register
+Four Star is not listed.
 
-[Korean Register](https://www.krs.co.kr/eng/). Ningbo's class certificate is from January 2025.
+### To look up: ABS Record
+
+[ABS](https://absrecord.eagle.org). The page asks for a CAPTCHA. Ningbo and Tianjin both transferred from the Korean Register.
 
 | Ship | IMO | To fill | To confirm |
 |---|---|---|---|
 | Ningbo | 9398400 | yard number | draught, deadweight, builder |
-
-### ABS Record
-
-[ABS](https://absrecord.eagle.org). The page asks for a CAPTCHA. Tianjin moved from the Korean Register to ABS (class certificate September 2026). ZIM Australia's and ZIM New Zealand's ABS certificates are from 2007 and have expired, so ABS may no longer class them.
-
-| Ship | IMO | To fill | To confirm |
-|---|---|---|---|
 | Tianjin | 9398462 | deadweight, yard number | builder |
 | ZIM Virginia | 9231808 | draught, deadweight, yard number | MMSI, builder |
-| ZIM Australia | 9366445 | draught, deadweight, yard number, builder | – |
-| ZIM New Zealand | 9366471 | draught, yard number, builder | deadweight |
 
-### Lloyd's Register
+A screenshot of the whole particulars page is enough, as long as it shows the ship's name and IMO number. Include the page address and the date if the screenshot does not show them.
 
-ZIM Asia's load line and safety construction certificates are from Lloyd's (May 2025), so it has most likely moved there. An Equasis screenshot of its classification history would confirm it.
+### Classed by Lloyd's Register
+
+You can't look these up, so their gaps stay open unless another source turns up.
 
 | Ship | IMO | To fill | To confirm |
 |---|---|---|---|
 | ZIM Asia | 9464716 | – | draught, deadweight, yard number, builder |
-
-A screenshot of the whole particulars page is enough, as long as it shows the ship's name and IMO number. Include the page address and the date if the screenshot does not show them.
-
-Not listed:
-
-- **ZIM USA (9945473) and ZIM Canada (9945485):** Lloyd's classes them.
-- **Ships in DNV or Bureau Veritas:** I can already read those registers.
+| ZIM Australia | 9366445 | draught, deadweight, yard number, builder | – |
+| ZIM New Zealand | 9366471 | draught, yard number, builder | deadweight |
+| ZIM USA | 9945473 | draught, yard number, builder, home port | – |
+| ZIM Canada | 9945485 | beam, draught, deadweight, yard number, builder, home port | – |
 
 ## Facts that need a second source
 
