@@ -3,13 +3,30 @@
 ## Before
 The CSV has 2 ships. Yang Ming's fleet page ("Yang Ming Operation Vessels") lists 104.
 
-## The batch (next_quickstatements.txt, 301 lines)
+## The batch (next_quickstatements.txt, 975 lines)
 - 102 ships get Yang Ming as operator, 2 of which already had it. 21 of them are new items.
-- 15 existing items with no current flag get one.
+- Gaps in ship details are filled. Nothing an item already states is added again or overwritten.
 - Anbien Bay (was Putnam), Argus (was NYK Argus) and ONE Theseus (was NYK Theseus) are renamed, with the old names kept as aliases.
-- Items labelled only by IMO number get names, and "Ym" capitals are fixed.
 
 Run it once. Afterwards the CSV should hold 102 ships.
+
+## Sources
+Every property statement has a reference: Yang Ming's fleet page, EU MRV, the Seaspan and Costamare fleet lists, the DNV Vessel Register, the ITU ship station database and US Coast Guard PSIX. Labels, descriptions and aliases cannot carry references on Wikidata.
+
+## Coverage after the batch (of 102 ships)
+| Field | Ships | Field | Ships |
+|---|---|---|---|
+| Call sign | 102 | Gross tonnage | 93 |
+| Deadweight | 101 | Port of registry | 92 |
+| Capacity (TEU) | 101 | MMSI | 73 |
+| Build date | 101 | Builder | 61 |
+| Length | 96 | Width | 56 |
+| Yard number | 42 | Owner | 20 |
+
+Why some are missing:
+- DNV covers 66 of the 104 ships on the page, so builder, width and yard number are thin. Other class societies were not searched.
+- MMSI is added only where the ITU record has the ship's current call sign. The ITU site refused 9 lookups.
+- Owner is added only for Seaspan and Costamare ships. Registered single-ship companies are left out.
 
 ## Judgement calls
 - The fleet page was supplied as pasted text. Its reference URL is https://www.yangming.com/service/service_network/fleet_information.aspx. If you copied it from a different address, change that URL in the batch before running it.
