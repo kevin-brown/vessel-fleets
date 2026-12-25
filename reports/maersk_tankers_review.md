@@ -10,7 +10,7 @@ The eight ships were checked on Equasis (screenshots of 24 December 2026). None 
 
 | IMO | Ship | What Equasis shows | What is still needed |
 |---|---|---|---|
-| 9718064, 9718090 | CL Yingdu, CL Zhaoge | Maersk Tankers is commercial manager since November 2021. Leasing companies own them since January 2024 | Whether this is more than commercial management. Left on the list |
+| 9718064, 9718090 | CL Yingdu, CL Zhaoge | Maersk Tankers is commercial manager since November 2021. Leasing companies own them since January 2024 | You agreed to take them off: `reports/next_quickstatements.txt` ends Maersk Tankers as operator in 2020, on the inference that they are not among the nine ships chartered back in the [CDB Leasing sale](https://gcaptain.com/maersk-tankers-sells-14-product-tankers-for-422-million/) |
 
 **The three suezmaxes** are probably the ones in the 2019 deal under which Maersk Tankers [bareboat chartered 11 tankers](https://gcaptain.com/maersk-tankers-to-add-eleven-vessels-to-its-managed-fleet/) and hired them to BP for three years. The timing, builder country and BP history fit, but the article names no ships. You accepted that match, so batch 91430 added Maersk Tankers as their operator from 2020.
 
