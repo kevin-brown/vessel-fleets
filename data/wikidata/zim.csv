@@ -1,3 +1,47 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
+ZIM,ZIM,ZIM Virginia,9231808,428002000,Israel,,,2002,,,293,53453,,,https://www.wikidata.org/wiki/Q52350963
+ZIM,ZIM,ZIM Vietnam,9244922,636022113,Liberia,,,2003,,,303.84,74656,81353,,https://www.wikidata.org/wiki/Q83488333
+ZIM,ZIM,ZIM America,9244934,636022112,Liberia,,,2003,,,303.82,74656,81142,,https://www.wikidata.org/wiki/Q84260493
 ZIM,ZIM,Four Star,9280835,428010000,,,,2004,,,294,53453,66597,,https://www.wikidata.org/wiki/Q52354063
+ZIM,ZIM,ZIM Australia,9366445,636021396,Liberia,,,2007,,,148.53,10308,,,https://www.wikidata.org/wiki/Q83637752
+ZIM,ZIM,ZIM New Zealand,9366471,636021506,Liberia,,,2007,,,148.5,10308,12900,,https://www.wikidata.org/wiki/Q105766101
 ZIM,ZIM,ZIM China,9389382,636021739,Liberia,2022,,2008,,,261.4,40487,51773,,https://www.wikidata.org/wiki/Q84258118
+ZIM,ZIM,Ningbo,9398400,636014219,Liberia,,,2009,,,334,91158,108427,,https://www.wikidata.org/wiki/Q84264845
+ZIM,ZIM,San Diego,9398412,636014221,Liberia,,,2010,,,334,91158,108464,,https://www.wikidata.org/wiki/Q84264850
+ZIM,ZIM,Antwerp,9398448,636014220,Liberia,,,2009,,,349,114044,116294.9,,https://www.wikidata.org/wiki/Q84264842
+ZIM,ZIM,Tianjin,9398462,636014224,Liberia,,,2010,,,349.00,107940,,,https://www.wikidata.org/wiki/Q83632377
+ZIM,ZIM,Vela,9406180,636019716,Liberia,,,2009,,,265.03,41225,50420.12,,https://www.wikidata.org/wiki/Q84262091
+ZIM,ZIM,Vulpecula,9430789,636019718,Liberia,,,2010,,,265.00,41225,56360,,https://www.wikidata.org/wiki/Q83641665
+ZIM,ZIM,ZIM Iberia,9431719,636020648,Liberia,,,2009,,,261.05,40541,50300,,https://www.wikidata.org/wiki/Q84261751
+ZIM,ZIM,ZIM Atlantic,9440801,636021472,Liberia,,,2009,,,262,41358,51744,,https://www.wikidata.org/wiki/Q52379110
+ZIM,ZIM,ZIM Pacific,9440837,636021362,Liberia,,,2009,,,262.07,41358,51701,,https://www.wikidata.org/wiki/Q84262001
+ZIM,ZIM,Shenzhen,9461491,636024949,Liberia,,,2011,,,335,91621,102517,,https://www.wikidata.org/wiki/Q83632016
+ZIM,ZIM,Charleston,9461506,636025061,Liberia,,,2011,,,335.6,91761,102376,,https://www.wikidata.org/wiki/Q105768286
+ZIM,ZIM,ZIM Asia,9464716,636021664,Liberia,,,2010,,,260,42110,54308,,https://www.wikidata.org/wiki/Q84257824
+ZIM,ZIM,ZIM Sammy Ofer,9931094,563293600,Singapore,,,2023,,,366.08,152204,160978,,https://www.wikidata.org/wiki/Q143002991
+ZIM,ZIM,ZIM Mount Everest,9931109,563292600,Singapore,,,2023,,,366.08,152204,160978,,https://www.wikidata.org/wiki/Q143002992
+ZIM,ZIM,ZIM Mount Blanc,9931111,563292300,Singapore,,,2023,,,366.08,152204,160978,,https://www.wikidata.org/wiki/Q143002994
+ZIM,ZIM,ZIM Mount Denali,9931123,563292400,Singapore,,,2023,,,366.08,152204,160978,,https://www.wikidata.org/wiki/Q143002995
+ZIM,ZIM,ZIM Mount Rainier,9931135,563293100,Singapore,,,2023,,,366.08,152204,160978,,https://www.wikidata.org/wiki/Q143002997
+ZIM,ZIM,ZIM Mount Kilimanjaro,9932490,563292800,Singapore,,,2023,,,366.08,152204,161069,,https://www.wikidata.org/wiki/Q143002998
+ZIM,ZIM,ZIM Mount Olympus,9932505,563292900,Singapore,,,2024,,,366.08,152204,161070,,https://www.wikidata.org/wiki/Q143002999
+ZIM,ZIM,ZIM Mount Fuji,9932517,563292700,Singapore,,,2023,,,366.08,152204,160978,,https://www.wikidata.org/wiki/Q143003001
+ZIM,ZIM,ZIM Mount Elbrus,9932529,563292500,Singapore,,,2024,,,366.08,152204,160978,,https://www.wikidata.org/wiki/Q143003002
+ZIM,ZIM,ZIM Mount Vinson,9932531,563293200,Singapore,,,2024,,,366.08,152204,161070,,https://www.wikidata.org/wiki/Q143003004
+ZIM,ZIM,ZIM USA,9945473,538012001,Marshall Islands,,,2022,,,329.85,114643,132313,,https://www.wikidata.org/wiki/Q143003005
+ZIM,ZIM,ZIM Canada,9945485,538012002,Marshall Islands,,,2022,,,329.85,114643,,,https://www.wikidata.org/wiki/Q143003006
+ZIM,ZIM,ZIM Amber,9967952,563291500,Singapore,,,2023,,,272,74693,81816,,https://www.wikidata.org/wiki/Q143002971
+ZIM,ZIM,ZIM Coral,9967964,563291700,Singapore,,,2023,,,272,74693,81643,,https://www.wikidata.org/wiki/Q143002975
+ZIM,ZIM,ZIM Emerald,9967976,563291900,Singapore,,,2023,,,271.93,74693,81784,,https://www.wikidata.org/wiki/Q143002979
+ZIM,ZIM,ZIM Opal,9967988,563293300,Singapore,,,2024,,,272.01,74693,81770,,https://www.wikidata.org/wiki/Q143002983
+ZIM,ZIM,ZIM Pearl,9967990,563293400,Singapore,,,2024,,,271.94,74693,81612,,https://www.wikidata.org/wiki/Q143002982
+ZIM,ZIM,ZIM Ruby,9968009,563293500,Singapore,,,2024,,,271.98,74693,81583,,https://www.wikidata.org/wiki/Q143002984
+ZIM,ZIM,Sapphire,9968011,563293700,Singapore,,,2024,,,271.94,74693,81643,,https://www.wikidata.org/wiki/Q143002959
+ZIM,ZIM,ZIM Topaz,9968023,563293900,Singapore,,,2024,,,271.95,74693,81950,,https://www.wikidata.org/wiki/Q143002985
+ZIM,ZIM,ZIM Spinel,9968035,563293800,Singapore,,,2024,,,271.94,74693,81609,,https://www.wikidata.org/wiki/Q143002987
+ZIM,ZIM,ZIM Diamond,9968047,563291800,Singapore,,,2024,,,271.98,74693,81593,,https://www.wikidata.org/wiki/Q143002988
+ZIM,ZIM,Jade I,9968059,563290300,Singapore,,,2024,,,271.96,74693,81591,,https://www.wikidata.org/wiki/Q143002950
+ZIM,ZIM,Jasper,9968061,563292100,Singapore,,,2024,,,272,74693,82012,,https://www.wikidata.org/wiki/Q143002955
+ZIM,ZIM,Moonstone,9968073,563292200,Singapore,,,2024,,,271.96,74693,81855,,https://www.wikidata.org/wiki/Q143002990
+ZIM,ZIM,ZIM Alexandrite,9968085,563291400,Singapore,,,2024,,,271.98,74693,81664,,https://www.wikidata.org/wiki/Q143002967
+ZIM,ZIM,Aquamarine,9968097,563291600,Singapore,,,2025,,,271.95,74693,81681,,https://www.wikidata.org/wiki/Q143002963
