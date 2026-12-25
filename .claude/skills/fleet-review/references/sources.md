@@ -4,11 +4,14 @@ Search by IMO number first: names change and repeat. Then search former names, a
 
 "Browser only" means the site has refused automated requests. Do not retry it; ask the user to open it, or use another source.
 
+Pace ITU and VesselFinder at one request every 10 seconds, each.
+
 ## Registries and official records
 
 | Source | Gives | Access |
 |---|---|---|
 | [Equasis](https://www.equasis.org) | Name, flag, class and company history with dates. The best single source | Free login. Ask the user for screenshots |
+| [ITU MARS ship stations](https://mmsapp.itu.int/mmsapp/ShipStation/list) | Current flag and MMSI | Web search form. One request every 10 seconds |
 | [IMO GISIS](https://gisis.imo.org/Public/Default.aspx) | Ship and company particulars | Free login. Ask the user |
 | [EU THETIS-MRV](https://mrv.emsa.europa.eu/#public/emission-report) | Name, port of registry and company per reporting year. Ships over 5,000 GT calling in the EEA | `registries.py mrv` |
 | [US Coast Guard PSIX](https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx) | Name, flag, certificates. Ships that have called at US ports | `registries.py uscg`. Old records stay |
@@ -18,6 +21,8 @@ Search by IMO number first: names change and repeat. Then search former names, a
 ## Classification societies
 
 Current class, flag or port of registry, former names, build details. Each covers only the ships it classes.
+
+DNV and Bureau Veritas can also be requested in the browser. For the other class registers, ask the user for screenshots.
 
 [DNV](https://vesselregister.dnv.com), [Lloyd's Register](https://www.lr.org), [ABS](https://ww2.eagle.org), [Bureau Veritas](https://marine-offshore.bureauveritas.com), [RINA](https://www.rina.org), [ClassNK](https://www.classnk.or.jp)
 
@@ -62,6 +67,6 @@ Any type:
 | Source | Useful for |
 |---|---|
 | Wikipedia fleet tables and ship articles | Finding candidate ships and the sources they cite |
-| [MarineTraffic](https://www.marinetraffic.com) (browser only), [VesselFinder](https://www.vesselfinder.com) | Current name and flag |
+| [MarineTraffic](https://www.marinetraffic.com) (browser only), [VesselFinder](https://www.vesselfinder.com) | Current name, flag, MMSI and other up-to-date details. One request every 10 seconds |
 | [Wikimedia Commons](https://commons.wikimedia.org), [ShipSpotting](https://www.shipspotting.com) | Dated photos: the stern shows name and port of registry |
 | The repo's `seafarerindex` and `imwo` spiders | Open snapshots for spotting ships a roster lacks |
