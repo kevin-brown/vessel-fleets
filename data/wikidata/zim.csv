@@ -1,22 +1,22 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
-ZIM,ZIM,ZIM Virginia,9231808,428002000,Israel,,,2002,,,293,53453,,,https://www.wikidata.org/wiki/Q52350963
-ZIM,ZIM,ZIM Vietnam,9244922,636022113,Liberia,,,2003,,,303.84,74656,81353,,https://www.wikidata.org/wiki/Q83488333
-ZIM,ZIM,ZIM America,9244934,636022112,Liberia,,,2003,,,303.82,74656,81142,,https://www.wikidata.org/wiki/Q84260493
+ZIM,ZIM,ZIM Virginia,9231808,428002000,Israel,,,2002,,,294.13,53453,,,https://www.wikidata.org/wiki/Q52350963
+ZIM,ZIM,ZIM Vietnam,9244922,636022113,Liberia,,,2003,,,303.84,74656,101939,,https://www.wikidata.org/wiki/Q83488333
+ZIM,ZIM,ZIM America,9244934,636022112,Liberia,,,2003,,,303.82,74656,101872,,https://www.wikidata.org/wiki/Q84260493
 ZIM,ZIM,Four Star,9280835,428010000,,,,2004,,,294,53453,66597,,https://www.wikidata.org/wiki/Q52354063
-ZIM,ZIM,ZIM Australia,9366445,636021396,Liberia,,,2007,,,148.53,10308,,,https://www.wikidata.org/wiki/Q83637752
-ZIM,ZIM,ZIM New Zealand,9366471,636021506,Liberia,,,2007,,,148.5,10308,12900,,https://www.wikidata.org/wiki/Q105766101
-ZIM,ZIM,ZIM China,9389382,636021739,Liberia,2022,,2008,,,261.4,40487,51773,,https://www.wikidata.org/wiki/Q84258118
-ZIM,ZIM,Ningbo,9398400,636014219,Liberia,,,2009,,,334,91158,108427,,https://www.wikidata.org/wiki/Q84264845
-ZIM,ZIM,San Diego,9398412,636014221,Liberia,,,2010,,,334,91158,108464,,https://www.wikidata.org/wiki/Q84264850
-ZIM,ZIM,Antwerp,9398448,636014220,Liberia,,,2009,,,349,114044,116294.9,,https://www.wikidata.org/wiki/Q84264842
-ZIM,ZIM,Tianjin,9398462,636014224,Liberia,,,2010,,,349.00,107940,,,https://www.wikidata.org/wiki/Q83632377
+ZIM,ZIM,ZIM Australia,9366445,636021396,Liberia,,,2007,,,149.6,10308,,,https://www.wikidata.org/wiki/Q83637752
+ZIM,ZIM,ZIM New Zealand,9366471,636021506,Liberia,,,2007,,,149.6,10308,12900,,https://www.wikidata.org/wiki/Q105766101
+ZIM,ZIM,ZIM China,9389382,636021739,Liberia,2022,,2008,,,261.4,40487,51733,,https://www.wikidata.org/wiki/Q84258118
+ZIM,ZIM,Ningbo,9398400,636014219,Liberia,,,2009,,,334,91092,108427,,https://www.wikidata.org/wiki/Q84264845
+ZIM,ZIM,San Diego,9398412,636014221,Liberia,,,2010,,,334,91092,108574,,https://www.wikidata.org/wiki/Q84264850
+ZIM,ZIM,Antwerp,9398448,636014220,Liberia,,,2009,,,349,114044,116440,,https://www.wikidata.org/wiki/Q84264842
+ZIM,ZIM,Tianjin,9398462,636014224,Liberia,,,2010,,,349.00,113980,,,https://www.wikidata.org/wiki/Q83632377
 ZIM,ZIM,Vela,9406180,636019716,Liberia,,,2009,,,265.03,41225,50420.12,,https://www.wikidata.org/wiki/Q84262091
 ZIM,ZIM,Vulpecula,9430789,636019718,Liberia,,,2010,,,265.00,41225,56360,,https://www.wikidata.org/wiki/Q83641665
 ZIM,ZIM,ZIM Iberia,9431719,636020648,Liberia,,,2009,,,261.05,40541,50300,,https://www.wikidata.org/wiki/Q84261751
-ZIM,ZIM,ZIM Atlantic,9440801,636021472,Liberia,,,2009,,,262,41358,51744,,https://www.wikidata.org/wiki/Q52379110
+ZIM,ZIM,ZIM Atlantic,9440801,636021472,Liberia,,,2009,,,262.06,41358,51744,,https://www.wikidata.org/wiki/Q52379110
 ZIM,ZIM,ZIM Pacific,9440837,636021362,Liberia,,,2009,,,262.07,41358,51701,,https://www.wikidata.org/wiki/Q84262001
-ZIM,ZIM,Shenzhen,9461491,636024949,Liberia,,,2011,,,335,91621,102517,,https://www.wikidata.org/wiki/Q83632016
-ZIM,ZIM,Charleston,9461506,636025061,Liberia,,,2011,,,335.6,91761,102376,,https://www.wikidata.org/wiki/Q105768286
+ZIM,ZIM,Shenzhen,9461491,636024949,Liberia,,,2011,,,335,91761,102517,,https://www.wikidata.org/wiki/Q83632016
+ZIM,ZIM,Charleston,9461506,636025061,Liberia,,,2010,,,335.63,91761,102517,,https://www.wikidata.org/wiki/Q105768286
 ZIM,ZIM,ZIM Asia,9464716,636021664,Liberia,,,2010,,,260,42110,54308,,https://www.wikidata.org/wiki/Q84257824
 ZIM,ZIM,ZIM Sammy Ofer,9931094,563293600,Singapore,,,2023,,,366.08,152204,160978,,https://www.wikidata.org/wiki/Q143002991
 ZIM,ZIM,ZIM Mount Everest,9931109,563292600,Singapore,,,2023,,,366.08,152204,160978,,https://www.wikidata.org/wiki/Q143002992
