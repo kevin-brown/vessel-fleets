@@ -1,0 +1,371 @@
+Q131747494|Lde|"OOCL Abu Dhabi"
+Q131747494|Len|"OOCL Abu Dhabi"
+Q131747494|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q131747494|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q131747494|P1448|en:"OOCL Abu Dhabi"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83489190|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83489190|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83641557|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83641557|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q103310402|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q103310402|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83632115|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83632115|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83490517|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83490517|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"OOCL Bauhinia"
+LAST|Den|"container ship built in 2024"
+LAST|P31|Q17210|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9949716"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: OOCL BAUHINIA (IMO 9949716)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"OOCL Bauhinia"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84262513|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84262513|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83609655|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83609655|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52380450|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52380450|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"OOCL Bremerhaven"
+LAST|Den|"container ship built in 2024"
+LAST|P31|Q17210|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9979254"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q1014|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"OOCL Bremerhaven"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105767813|Lnb|"«OOCL Brisbane»"
+Q105767813|Len|"OOCL Brisbane"
+Q105767813|Lde|"OOCL Brisbane"
+Q105767813|Lpap|"OOCL Brisbane"
+Q105767813|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105767813|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105767813|P1448|en:"OOCL Brisbane"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52380446|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52380446|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83632017|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83632017|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52342595|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52342595|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84262515|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84262515|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83640393|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83640393|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"OOCL Chennai"
+LAST|Den|"container ship built in 2024"
+LAST|P31|Q17210|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9984429"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: OOCL CHENNAI (IMO 9984429)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q1014|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"OOCL Chennai"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52347756|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52347756|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52380458|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52380458|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"OOCL Daffodil"
+LAST|Den|"container ship built in 2025"
+LAST|P31|Q17210|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9949730"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: OOCL DAFFODIL (IMO 9949730)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"OOCL Daffodil"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83639177|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83639177|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q135237869|Lde|"OOCL Denmark"
+Q135237869|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q135237869|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q135237869|P1448|en:"OOCL Denmark"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52380463|Lnb|"«OOCL Egypt»"
+Q52380463|Len|"OOCL Egypt"
+Q52380463|Lde|"OOCL Egypt"
+Q52380463|Anb|"NYK Hermes"
+Q52380463|Aen|"NYK Hermes"
+Q52380463|Ade|"NYK Hermes"
+Q52380463|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52380463|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52375039|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52375039|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"OOCL Felixstowe"
+LAST|Den|"container ship built in 2023"
+LAST|P31|Q17210|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9922512"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"OOCL Felixstowe"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"OOCL Finland"
+LAST|Den|"container ship built in 2024"
+LAST|P31|Q17210|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9922536"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"OOCL Finland"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52380453|Lnb|"«OOCL France»"
+Q52380453|Len|"OOCL France"
+Q52380453|Lde|"OOCL France"
+Q52380453|Anb|"NYK Hercules"
+Q52380453|Aen|"NYK Hercules"
+Q52380453|Ade|"NYK Hercules"
+Q52380453|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52380453|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"OOCL Gdynia"
+LAST|Den|"container ship built in 2023"
+LAST|P31|Q17210|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9908102"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"OOCL Gdynia"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84263855|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84263855|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q41715153|Lde|"OOCL Germany"
+Q41715153|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q41715153|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q41715153|P1448|en:"OOCL Germany"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52378330|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52378330|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83489967|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83489967|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84263857|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84263857|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q30095850|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q30095850|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q30095850|P1448|en:"OOCL Hong Kong"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83637503|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83637503|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q101927833|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q101927833|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"OOCL Iris"
+LAST|Den|"container ship built in 2025"
+LAST|P31|Q17210|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9949766"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: OOCL IRIS (IMO 9949766)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"OOCL Iris"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q121084622|Len|"OOCL Italy"
+Q121084622|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q121084622|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q121084622|P1448|en:"OOCL Italy"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q85982494|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q85982494|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83492944|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83492944|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q138381982|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q138381982|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q112245853|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q112245853|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q117108980|Lnb|"«OOCL Korea»"
+Q117108980|Len|"OOCL Korea"
+Q117108980|Lde|"OOCL Korea"
+Q117108980|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q117108980|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q117108980|P1448|en:"OOCL Korea"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83631367|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83631367|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83631367|P8047|Q334|P582|somevalue|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"OOCL Lavender"
+LAST|Den|"container ship built in 2025"
+LAST|P31|Q17210|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9949807"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: OOCL LAVENDER (IMO 9949807)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"OOCL Lavender"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83638071|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83638071|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"OOCL Lilac"
+LAST|Den|"container ship built in 2025"
+LAST|P31|Q17210|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9949742"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: OOCL LILAC (IMO 9949742)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"OOCL Lilac"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q86060133|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q86060133|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q85986135|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q85986135|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"OOCL Magnolia"
+LAST|Den|"container ship built in 2025"
+LAST|P31|Q17210|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9949780"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: OOCL MAGNOLIA (IMO 9949780)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"OOCL Magnolia"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83643359|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83643359|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84262522|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84262522|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84262517|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84262517|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52352799|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52352799|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83632158|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83632158|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84265883|Len|"OOCL New York"
+Q84265883|Lde|"OOCL New York"
+Q84265883|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84265883|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84265883|P1448|en:"OOCL New York"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105767814|Lnb|"«OOCL New Zealand»"
+Q105767814|Lpap|"OOCL New Zealand"
+Q105767814|Lmul|"OOCL New Zealand"
+Q105767814|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105767814|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105767814|P1448|en:"OOCL New Zealand"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83632100|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83632100|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83642445|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83642445|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83642445|P8047|Q804|P582|somevalue|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52377396|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52377396|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"OOCL Piraeus"
+LAST|Den|"container ship built in 2023"
+LAST|P31|Q17210|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9908097"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"OOCL Piraeus"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52380442|Lnb|"«OOCL Poland»"
+Q52380442|Len|"OOCL Poland"
+Q52380442|Lde|"OOCL Poland"
+Q52380442|Anb|"NYK Helios"
+Q52380442|Aen|"NYK Helios"
+Q52380442|Ade|"NYK Helios"
+Q52380442|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52380442|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q141256004|Len|"OOCL Portugal"
+Q141256004|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q141256004|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q141256004|P1448|en:"OOCL Portugal"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"OOCL Rotterdam"
+LAST|Den|"container ship built in 2004"
+LAST|P31|Q17210|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9251999"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: OOCL ROTTERDAM (IMO 9251999)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"OOCL Rotterdam"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52347747|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52347747|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83642932|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83642932|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83642589|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83642589|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"OOCL Seattle"
+LAST|Den|"container ship built in 2024"
+LAST|P31|Q17210|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9984431"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: OOCL SEATTLE (IMO 9984431)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q1014|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"OOCL Seattle"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83631984|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83631984|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84265884|Lmul|"OOCL Shanghai"
+Q84265884|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84265884|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84265884|P1448|en:"OOCL Shanghai"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52380490|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52380490|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"OOCL Southampton"
+LAST|Den|"container ship built in 2007"
+LAST|P31|Q17210|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9310240"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: OOCL SOUTHAMPTON (IMO 9310240)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"OOCL Southampton"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q131675012|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q131675012|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84264395|Lnb|"«OOCL St. Lawrence»"
+Q84264395|Len|"OOCL St. Lawrence"
+Q84264395|Lpap|"OOCL St. Lawrence"
+Q84264395|Aen|"Shanghai Trader"
+Q84264395|Apap|"Shanghai Trader"
+Q84264395|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84264395|P8047|Q709|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84264395|P8047|Q233|P582|somevalue|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84264395|P1448|en:"OOCL St. Lawrence"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"OOCL Sunflower"
+LAST|Den|"container ship built in 2025"
+LAST|P31|Q17210|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9949728"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: OOCL SUNFLOWER (IMO 9949728)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"OOCL Sunflower"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q141968195|Len|"OOCL Sweden"
+Q141968195|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q141968195|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q141968195|P1448|en:"OOCL Sweden"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84262520|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84262520|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105764698|Lnb|"«OOCL Texas»"
+Q105764698|Len|"OOCL Texas"
+Q105764698|Lde|"OOCL Texas"
+Q105764698|Lpap|"OOCL Texas"
+Q105764698|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105764698|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105764698|P1448|en:"OOCL Texas"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105333662|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105333662|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"OOCL Tulip"
+LAST|Den|"container ship built in 2025"
+LAST|P31|Q17210|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9949754"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: OOCL TULIP (IMO 9949754)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"OOCL Tulip"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"OOCL Turkiye"
+LAST|Den|"container ship built in 2023"
+LAST|P31|Q17210|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9908138"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"OOCL Turkiye"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83492975|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83492975|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84262525|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84262525|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q137773578|Lmul|"OOCL Valencia"
+Q137773578|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q137773578|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q137773578|P1448|en:"OOCL Valencia"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q141257163|Lmul|"OOCL Veracruz"
+Q141257163|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q141257163|P8047|Q1014|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q141257163|P1448|en:"OOCL Veracruz"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"OOCL Violet"
+LAST|Den|"container ship built in 2025"
+LAST|P31|Q17210|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9949778"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: OOCL VIOLET (IMO 9949778)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"OOCL Violet"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52378770|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52378770|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83638069|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83638069|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q125447349|Lde|"OOCL Zeebrugge"
+Q125447349|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q125447349|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q125447349|P1448|en:"OOCL Zeebrugge"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105764801|Lnb|"«OOCL Zhoushan»"
+Q105764801|Len|"OOCL Zhoushan"
+Q105764801|Lde|"OOCL Zhoushan"
+Q105764801|Lpap|"OOCL Zhoushan"
+Q105764801|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105764801|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105764801|P1448|en:"OOCL Zhoushan"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
