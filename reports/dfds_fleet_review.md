@@ -1,5 +1,9 @@
 # DFDS fleet: what is left
 
+## Run the batch
+
+`reports/next_quickstatements.txt` has 2 commands. The tables below assume it has been run.
+
 ## Ships missing information
 
 Values shown are already on Wikidata but have no source. Entries with no value are missing.
@@ -11,7 +15,7 @@ Values shown are already on Wikidata but have no source. Entries with no value a
 | Patria Seaways | [8917390](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8917390) | builder Fosen Yard; former operator Stena Line |
 | Britannia Seaways | [9153032](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9153032) | former operator DFDS Tor Line |
 | Botnia Seaways | [9192129](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9192129) | port; yard no. JLZ98-0701; former operator DFDS Tor Line, Finnlines |
-| Sirena Seaways | [9212163](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9212163) | former operator Brittany Ferries, DFDS Seaways, DFDS Tor Line |
+| Sirena Seaways | [9212163](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9212163) | former operator DFDS Seaways, DFDS Tor Line |
 | Gallipoli Seaways | [9215476](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9215476) | length |
 | Côte des Dunes | [9232527](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9232527) | builder Aker Finnyards; former owner SeaFrance |
 | Artemis Seaways | [9293428](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9293428) | length; former operator U.N. Ro-Ro |
