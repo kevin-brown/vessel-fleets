@@ -1,35 +1,35 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
-Maersk Tankers,Maersk Tankers,Jane Maersk,1044974,219792000,Denmark,2026,,2026,,,230,53197,,,https://www.wikidata.org/wiki/Q142919642
+Maersk Tankers,Maersk Tankers,Jane Maersk,1044974,219792000,Denmark,2026,,2026,,,230,53197,59937,,https://www.wikidata.org/wiki/Q142919642
 Maersk Tankers,Maersk Tankers,Jessie Maersk,1044986,219887000,Denmark,2026,,2026,,,,53197,,,https://www.wikidata.org/wiki/Q142919647
-Maersk Tankers,Maersk Tankers,Bro Anna,9344435,564066000,Singapore,2010,,2008,,,144.05,12164,,,https://www.wikidata.org/wiki/Q83649200
-Maersk Tankers,Maersk Tankers,Helene Maersk,9389514,219852000,Denmark,2019,,2010,,,180,25722,,,https://www.wikidata.org/wiki/Q85978539
-Maersk Tankers,Maersk Tankers,Henning Maersk,9389526,219277000,Denmark,2020,,2010,,,180,25710,,,https://www.wikidata.org/wiki/Q105766900
-Maersk Tankers,Maersk Tankers,Henriette Maersk,9399349,563097900,Singapore,2019,,2010,,,180,25723,,,https://www.wikidata.org/wiki/Q105767057
-Maersk Tankers,Maersk Tankers,Henry Maersk,9399351,219280000,Denmark,2020,,2010,,,180,25723,,,https://www.wikidata.org/wiki/Q85980874
-Maersk Tankers,Maersk Tankers,Hulda Maersk,9399363,219278000,Denmark,2019,,2010,,,180,25723,,,https://www.wikidata.org/wiki/Q105767058
-Maersk Tankers,Maersk Tankers,Karen Maersk,9423712,220529000,Denmark,,,2010,,,183.2,24463,,,https://www.wikidata.org/wiki/Q83639989
-Maersk Tankers,Maersk Tankers,Maersk Kaya,9431288,566030000,Singapore,,,2011,,,183,24481,,,https://www.wikidata.org/wiki/Q83626969
-Maersk Tankers,Maersk Tankers,Maersk Katarina,9431290,566141000,Singapore,,,2011,,,183,24481,,,https://www.wikidata.org/wiki/Q85990679
-Maersk Tankers,Maersk Tankers,Maersk Kiera,9431305,566234000,Singapore,,,2011,,,183.2,24481,,,https://www.wikidata.org/wiki/Q122767022
+Maersk Tankers,Maersk Tankers,Bro Anna,9344435,564066000,Singapore,2010,,2008,,,144.05,12164,16979,,https://www.wikidata.org/wiki/Q83649200
+Maersk Tankers,Maersk Tankers,Helene Maersk,9389514,219852000,Denmark,2019,,2010,,,180,25722,37961,,https://www.wikidata.org/wiki/Q85978539
+Maersk Tankers,Maersk Tankers,Henning Maersk,9389526,219277000,Denmark,2020,,2010,,,180,25710,38001,,https://www.wikidata.org/wiki/Q105766900
+Maersk Tankers,Maersk Tankers,Henriette Maersk,9399349,563097900,Singapore,2019,,2010,,,180,25723,38001,,https://www.wikidata.org/wiki/Q105767057
+Maersk Tankers,Maersk Tankers,Henry Maersk,9399351,219280000,Denmark,2020,,2010,,,180,25723,37933,,https://www.wikidata.org/wiki/Q85980874
+Maersk Tankers,Maersk Tankers,Hulda Maersk,9399363,219278000,Denmark,2019,,2010,,,180,25723,37959,,https://www.wikidata.org/wiki/Q105767058
+Maersk Tankers,Maersk Tankers,Karen Maersk,9423712,220529000,Denmark,,,2010,,,183.2,24463,39708,,https://www.wikidata.org/wiki/Q83639989
+Maersk Tankers,Maersk Tankers,Maersk Kaya,9431288,566030000,Singapore,,,2011,,,183,24481,39738,,https://www.wikidata.org/wiki/Q83626969
+Maersk Tankers,Maersk Tankers,Maersk Katarina,9431290,566141000,Singapore,,,2011,,,183,24481,39724,,https://www.wikidata.org/wiki/Q85990679
+Maersk Tankers,Maersk Tankers,Maersk Kiera,9431305,566234000,Singapore,,,2011,,,183.2,24481,39724,,https://www.wikidata.org/wiki/Q122767022
 Maersk Tankers,Maersk Tankers,Maersk Katalin,9431317,566351000,Singapore,,,2012,,,183,24481,,,https://www.wikidata.org/wiki/Q103320672
-Maersk Tankers,Maersk Tankers,Maersk Magellan,9447732,566549000,Singapore,,,2010,,,183,29683,,,https://www.wikidata.org/wiki/Q83649168
-Maersk Tankers,Maersk Tankers,Maersk Malaga,9447768,563068000,Singapore,,,2012,,,183.3,29669,,,https://www.wikidata.org/wiki/Q105767861
-Maersk Tankers,Maersk Tankers,Maersk Adriatic,9636632,219733000,Denmark,,,2012,,,184,23297,,,https://www.wikidata.org/wiki/Q84254703
-Maersk Tankers,Maersk Tankers,Maersk Aegean,9636644,219682000,Denmark,2015,,2013,,,184,23297,,,https://www.wikidata.org/wiki/Q117028154
-Maersk Tankers,Maersk Tankers,Maersk Trieste,9708617,219179000,Denmark,,,2015,,,183,29459,,,https://www.wikidata.org/wiki/Q83637775
-Maersk Tankers,Maersk Tankers,Maersk Tampa,9708629,219180000,Denmark,,,2015,,,183,29445,,,https://www.wikidata.org/wiki/Q104034939
-Maersk Tankers,Maersk Tankers,CL Yingdu,9718064,538009230,Marshall Islands,2016,,2016,,,183,29455,,,https://www.wikidata.org/wiki/Q83653020
-Maersk Tankers,Maersk Tankers,Maersk Timaru,9718076,566833000,Singapore,,,2016,,,183,29455,,,https://www.wikidata.org/wiki/Q142919637
-Maersk Tankers,Maersk Tankers,CL Zhaoge,9718090,538009222,Marshall Islands,2016,,2016,,,183,29455,,,https://www.wikidata.org/wiki/Q104035391
-Maersk Tankers,Maersk Tankers,Maersk Tahiti,9726451,563329200,Singapore,,,2016,,,183,29459,,,https://www.wikidata.org/wiki/Q104035755
-Maersk Tankers,Maersk Tankers,Maersk Teesport,9726463,219190000,Denmark,,,2016,,,183,29445,,,https://www.wikidata.org/wiki/Q104035756
-Maersk Tankers,Maersk Tankers,Maersk Cancun,9786138,219407000,Denmark,2018,,2018,,,,29816,,,https://www.wikidata.org/wiki/Q142919605
-Maersk Tankers,Maersk Tankers,Maersk Capri,9786140,219406000,Denmark,2018,,2018,,,,29816,,,https://www.wikidata.org/wiki/Q142919607
+Maersk Tankers,Maersk Tankers,Maersk Magellan,9447732,566549000,Singapore,,,2010,,,183,29683,51551,,https://www.wikidata.org/wiki/Q83649168
+Maersk Tankers,Maersk Tankers,Maersk Malaga,9447768,563068000,Singapore,,,2012,,,183.3,29669,51551,,https://www.wikidata.org/wiki/Q105767861
+Maersk Tankers,Maersk Tankers,Maersk Adriatic,9636632,219733000,Denmark,,,2012,,,184,23297,37538,,https://www.wikidata.org/wiki/Q84254703
+Maersk Tankers,Maersk Tankers,Maersk Aegean,9636644,219682000,Denmark,2015,,2013,,,184,23297,37538,,https://www.wikidata.org/wiki/Q117028154
+Maersk Tankers,Maersk Tankers,Maersk Trieste,9708617,219179000,Denmark,,,2015,,,183,29459,49990,,https://www.wikidata.org/wiki/Q83637775
+Maersk Tankers,Maersk Tankers,Maersk Tampa,9708629,219180000,Denmark,,,2015,,,183,29445,49834,,https://www.wikidata.org/wiki/Q104034939
+Maersk Tankers,Maersk Tankers,CL Yingdu,9718064,538009230,Marshall Islands,2016,,2016,,,183,29455,50000,,https://www.wikidata.org/wiki/Q83653020
+Maersk Tankers,Maersk Tankers,Maersk Timaru,9718076,566833000,Singapore,,,2016,,,183,29455,50000,,https://www.wikidata.org/wiki/Q142919637
+Maersk Tankers,Maersk Tankers,CL Zhaoge,9718090,538009222,Marshall Islands,2016,,2016,,,183,29455,49709,,https://www.wikidata.org/wiki/Q104035391
+Maersk Tankers,Maersk Tankers,Maersk Tahiti,9726451,563329200,Singapore,,,2016,,,183,29459,49835,,https://www.wikidata.org/wiki/Q104035755
+Maersk Tankers,Maersk Tankers,Maersk Teesport,9726463,219190000,Denmark,,,2016,,,183,29445,49796,,https://www.wikidata.org/wiki/Q104035756
+Maersk Tankers,Maersk Tankers,Maersk Cancun,9786138,219407000,Denmark,2018,,2018,,,183.2,29816,,,https://www.wikidata.org/wiki/Q142919605
+Maersk Tankers,Maersk Tankers,Maersk Capri,9786140,219406000,Denmark,2018,,2018,,,183.0,29816,,,https://www.wikidata.org/wiki/Q142919607
 Maersk Tankers,Maersk Tankers,Maersk Callao,9786152,219401000,Denmark,2018,,2018,,,183.15,29816,,,https://www.wikidata.org/wiki/Q101928523
-Maersk Tankers,Maersk Tankers,Maersk Cayman,9786164,219394000,Denmark,2018,,2018,,,,29816,,,https://www.wikidata.org/wiki/Q142919610
-Maersk Tankers,Maersk Tankers,Maersk Cebu,9786176,219393000,Denmark,2019,,2019,,,,29816,,,https://www.wikidata.org/wiki/Q142919613
-Maersk Tankers,Maersk Tankers,Maersk Corsica,9786188,563321400,Singapore,2019,,2019,,,,29816,,,https://www.wikidata.org/wiki/Q142919616
-Maersk Tankers,Maersk Tankers,Maersk Crete,9786190,563321500,Singapore,2019,,2019,,,,29816,,,https://www.wikidata.org/wiki/Q142919621
-Maersk Tankers,Maersk Tankers,Maersk Curacao,9786205,219377000,Denmark,2019,,2019,,,,29816,,,https://www.wikidata.org/wiki/Q142919626
-Maersk Tankers,Maersk Tankers,Maersk Cyprus,9786217,219382000,Denmark,2020,,2020,,,,29816,,,https://www.wikidata.org/wiki/Q142919631
-Maersk Tankers,Maersk Tankers,Primeway,9817626,636019117,Liberia,2024,,2018,,,277.17,81394,,,https://www.wikidata.org/wiki/Q84257391
+Maersk Tankers,Maersk Tankers,Maersk Cayman,9786164,219394000,Denmark,2018,,2018,,,183.2,29816,,,https://www.wikidata.org/wiki/Q142919610
+Maersk Tankers,Maersk Tankers,Maersk Cebu,9786176,219393000,Denmark,2019,,2019,,,183.1,29816,,,https://www.wikidata.org/wiki/Q142919613
+Maersk Tankers,Maersk Tankers,Maersk Corsica,9786188,563321400,Singapore,2019,,2019,,,183.2,29816,,,https://www.wikidata.org/wiki/Q142919616
+Maersk Tankers,Maersk Tankers,Maersk Crete,9786190,563321500,Singapore,2019,,2019,,,183.2,29816,,,https://www.wikidata.org/wiki/Q142919621
+Maersk Tankers,Maersk Tankers,Maersk Curacao,9786205,219377000,Denmark,2019,,2019,,,183.0,29816,,,https://www.wikidata.org/wiki/Q142919626
+Maersk Tankers,Maersk Tankers,Maersk Cyprus,9786217,219382000,Denmark,2020,,2020,,,182.0,29816,,,https://www.wikidata.org/wiki/Q142919631
+Maersk Tankers,Maersk Tankers,Primeway,9817626,636019117,Liberia,2024,,2018,,,277.17,81394,157470,,https://www.wikidata.org/wiki/Q84257391

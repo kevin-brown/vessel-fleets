@@ -1,5 +1,5 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
 Cunard,Cunard,Queen Mary 2,9241061,310627000,Bermuda,,,2004,,,345.03,149215,,,https://www.wikidata.org/wiki/Q191888
-Cunard,Cunard,Queen Victoria,9320556,310624000,Bermuda,,,2007,,,294.0,90049,,,https://www.wikidata.org/wiki/Q587594
-Cunard,Cunard,Queen Elizabeth,9477438,310625000,Bermuda,,,2010,,,294.0,90901,,,https://www.wikidata.org/wiki/Q606002
+Cunard,Cunard,Queen Victoria,9320556,310624000,Bermuda,,,2007,,,294.0,90049,7685,,https://www.wikidata.org/wiki/Q587594
+Cunard,Cunard,Queen Elizabeth,9477438,310625000,Bermuda,,,2010,,,294.0,90901,7685,,https://www.wikidata.org/wiki/Q606002
 Cunard,Cunard,Queen Anne,9839399,310835000,Bermuda,,,2024,,,322.15,,,,https://www.wikidata.org/wiki/Q85760924
