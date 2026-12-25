@@ -1,3 +1,3 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
-Yang Ming,Yang Ming,YM Witness,9704609,477524100,Hong Kong,,,2015,,,368,144651,,,https://www.wikidata.org/wiki/Q52380824
-Yang Ming,Yang Ming,IMO 9864564,9864564,,Liberia,,,2021,,,209.75,,,,https://www.wikidata.org/wiki/Q137946101
+Yang Ming,Yang Ming,YM Witness,9704609,477524100,Hong Kong,,,2015,,,368,144651,150468,,https://www.wikidata.org/wiki/Q52380824
+Yang Ming,Yang Ming,YM Credibility,9864564,636019898,Liberia,,,2020,,,209.75,,37435,,https://www.wikidata.org/wiki/Q137946101

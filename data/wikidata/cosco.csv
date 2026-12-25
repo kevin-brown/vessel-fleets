@@ -1,8 +1,171 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
 COSCO,COSCO,IMO 9073672,9073672,376369000,Saint Vincent and the Grenadines,,,1995,,,167.20,15873,,,https://www.wikidata.org/wiki/Q1473675
-COSCO,COSCO,Xin Los Angeles,9307217,477158700,,,,2006,,,336.70,,,,https://www.wikidata.org/wiki/Q4053391
-COSCO,COSCO,Cosco Japan,9448748,,Singapore,,,2010,,,334.00,91051,,,https://www.wikidata.org/wiki/Q83631971
-COSCO,COSCO,IMO 9467316,9467316,,Hong Kong,,,2012,,,366.1,150853,155263.7,,https://www.wikidata.org/wiki/Q84262450
-COSCO,COSCO,IMO 9731949,9731949,477057100,Hong Kong,,,2017,,,299.9,94623,111401,,https://www.wikidata.org/wiki/Q104035969
-COSCO,COSCO,Cosco Sagittarius,9783473,,,,,2018,,,399.80,194864,,,https://www.wikidata.org/wiki/Q63384636
+COSCO,COSCO,Xin Da Lian,9234331,413050000,People's Republic of China,,,2003,,,279,66433,69023,,https://www.wikidata.org/wiki/Q117023624
+COSCO,COSCO,Xin Tian Jin,9234343,413053000,People's Republic of China,,,2003,,,280,66433,69023,,https://www.wikidata.org/wiki/Q52351103
+COSCO,COSCO,Xin Lian Yun Gang,9234355,,People's Republic of China,,,2003,,,279.9,66433,,,https://www.wikidata.org/wiki/Q83626433
+COSCO,COSCO,Xin Yan Tian,9234367,,People's Republic of China,,,2004,,,279.9,66433,,,https://www.wikidata.org/wiki/Q83626430
+COSCO,COSCO,COSCO Kiku,9247871,354358000,Panama,,,2002,,,138,8917,9290,,https://www.wikidata.org/wiki/Q117103303
+COSCO,COSCO,Xin Chong Qing,9262118,413055000,People's Republic of China,,,2003,,,263,41482,50188,,https://www.wikidata.org/wiki/Q117024080
+COSCO,COSCO,Xin Yang Zhou,9262120,,People's Republic of China,,,2004,,,263.23,41482,,,https://www.wikidata.org/wiki/Q83637073
+COSCO,COSCO,Xin Nan Tong,9262132,,People's Republic of China,,,2003,,,263.23,41482,,,https://www.wikidata.org/wiki/Q83632012
+COSCO,COSCO,Xin Su Zhou,9262144,,People's Republic of China,,,2004,,,263.23,41482,,,https://www.wikidata.org/wiki/Q83632216
+COSCO,COSCO,Xin Pu Dong,9270440,413060000,People's Republic of China,,,2003,,,279,66433,69303,,https://www.wikidata.org/wiki/Q117024186
+COSCO,COSCO,Xin Qing Dao,9270452,413054000,People's Republic of China,,,2003,,,279,66433,,,https://www.wikidata.org/wiki/Q52353549
+COSCO,COSCO,Xin Ning Bo,9270464,413057000,People's Republic of China,,,2003,,,279,66433,69303,,https://www.wikidata.org/wiki/Q117024187
+COSCO,COSCO,Xin Xia Men,9270476,413065000,People's Republic of China,,,2004,,,279,66433,69259,,https://www.wikidata.org/wiki/Q117024189
+COSCO,COSCO,CSCL Asia,9285976,477360800,Hong Kong,,,2004,,,334,90645,,,https://www.wikidata.org/wiki/Q2027712
+COSCO,COSCO,Tian Shun He,9300312,414304000,People's Republic of China,,,2005,,,278.9,66380,67209,,https://www.wikidata.org/wiki/Q105303321
+COSCO,COSCO,Tian Chang He,9300324,414310000,People's Republic of China,,,2005,,,278.9,66380,67209,,https://www.wikidata.org/wiki/Q105303324
+COSCO,COSCO,Xin Chi Wan,9304772,413072000,People's Republic of China,,,2004,,,279.9,66452,69271,,https://www.wikidata.org/wiki/Q105321514
+COSCO,COSCO,Xin Qin Huang Dao,9304784,413073000,People's Republic of China,,,2004,,,279.9,66452,,,https://www.wikidata.org/wiki/Q26884315
+COSCO,COSCO,Xin Fu Zhou,9304796,413076000,People's Republic of China,,,2004,,,280,66452,,,https://www.wikidata.org/wiki/Q52375125
+COSCO,COSCO,Xin Yan Tai,9304801,413125000,People's Republic of China,,,2005,,,279.9,66452,69225,,https://www.wikidata.org/wiki/Q105321515
+COSCO,COSCO,Xin Chang Shu,9304813,,People's Republic of China,,,2005,,,279.90,69229,,,https://www.wikidata.org/wiki/Q83607213
+COSCO,COSCO,Xin Los Angeles,9307217,477158700,Hong Kong,,,2006,,,337,108069,,,https://www.wikidata.org/wiki/Q4053391
+COSCO,COSCO,Xin Fang Cheng,9309930,413138000,People's Republic of China,,,2005,,,263.2,41482,52160,,https://www.wikidata.org/wiki/Q105321698
+COSCO,COSCO,Xin Shan Tou,9309942,413141000,People's Republic of China,,,2005,,,263.2,41482,52157,,https://www.wikidata.org/wiki/Q105321699
+COSCO,COSCO,Xin Hai Kou,9309954,413144000,People's Republic of China,,,2005,,,263.2,41482,52212,,https://www.wikidata.org/wiki/Q105321700
+COSCO,COSCO,Xin Bei Lun,9309966,413145000,People's Republic of China,,,2005,,,263.2,41482,52223,,https://www.wikidata.org/wiki/Q105321701
+COSCO,COSCO,Xin Yang Shan,9310020,413131000,People's Republic of China,,,2005,,,263.2,41482,52242,,https://www.wikidata.org/wiki/Q105333650
+COSCO,COSCO,Xin Quan Zhou,9310032,413132000,People's Republic of China,,,2005,,,263.2,41482,52216,,https://www.wikidata.org/wiki/Q105333651
+COSCO,COSCO,Xin Huang Pu,9310044,,People's Republic of China,,,2005,,,263.23,41482,,,https://www.wikidata.org/wiki/Q83639931
+COSCO,COSCO,Xin Nan Sha,9310056,413147000,People's Republic of China,,,2005,,,263.2,41482,52191,,https://www.wikidata.org/wiki/Q105333652
+COSCO,COSCO,Xin Chang Sha,9312559,,People's Republic of China,,,2005,,,263.23,41482,,,https://www.wikidata.org/wiki/Q83489388
+COSCO,COSCO,Xin Ri Zhao,9312561,413148000,People's Republic of China,,,2005,,,263.2,41482,52191,,https://www.wikidata.org/wiki/Q105333746
+COSCO,COSCO,Xin Wei Hai,9312573,413149000,People's Republic of China,,,2006,,,263.2,41482,52219,,https://www.wikidata.org/wiki/Q105333749
+COSCO,COSCO,Xin Ying Kou,9312585,413151000,People's Republic of China,,,2006,,,263.2,41482,52186,,https://www.wikidata.org/wiki/Q105333750
+COSCO,COSCO,Xin Dan Dong,9312597,413153000,People's Republic of China,,,2006,,,263.2,41482,52210,,https://www.wikidata.org/wiki/Q105333751
+COSCO,COSCO,Xin Hong Kong,9314222,477593600,Hong Kong,,,2007,,,336.70,108069,111747,,https://www.wikidata.org/wiki/Q83575873
+COSCO,COSCO,Xin Beijing,9314246,477768100,Hong Kong,,,2007,,,336,108069,,,https://www.wikidata.org/wiki/Q8044473
+COSCO,COSCO,Xin Tai Cang,9320465,413166000,People's Republic of China,,,2008,,,263.2,41482,52245,,https://www.wikidata.org/wiki/Q105764415
+COSCO,COSCO,Xin Yang Pu,9320477,,People's Republic of China,,,2008,,,263.23,41482,,,https://www.wikidata.org/wiki/Q11082034
+COSCO,COSCO,Xin Wu Han,9328596,413169000,People's Republic of China,,,2008,,,263.2,41482,52233,,https://www.wikidata.org/wiki/Q105764682
+COSCO,COSCO,Xin Zhang Zhou,9328601,,People's Republic of China,,,2008,,,263.23,41482,,,https://www.wikidata.org/wiki/Q83490074
+COSCO,COSCO,COSCO Oceania,9334923,477056400,Hong Kong,,,2008,,,348.50,115776,111385,,https://www.wikidata.org/wiki/Q83632211
+COSCO,COSCO,Xin Ya Zhou,9334935,413161000,People's Republic of China,,,2007,,,335,90757,102460,,https://www.wikidata.org/wiki/Q52375909
+COSCO,COSCO,COSCO Boston,9335173,372934000,Panama,,,2007,,,294,54778,68240,,https://www.wikidata.org/wiki/Q52375920
+COSCO,COSCO,COSCO New York,9335185,355808000,Panama,,,2007,,,294.08,54778,,,https://www.wikidata.org/wiki/Q83632015
+COSCO,COSCO,Xin Ou Zhou,9337913,413159000,People's Republic of China,,,2007,,,335,90757,102460,,https://www.wikidata.org/wiki/Q105765027
+COSCO,COSCO,Xin Mei Zhou,9337925,,People's Republic of China,,,2008,,,335.00,90757,,,https://www.wikidata.org/wiki/Q83631986
+COSCO,COSCO,Xin Fei Zhou,9337937,413171000,People's Republic of China,,,2008,,,335,90757,102379,,https://www.wikidata.org/wiki/Q105765028
+COSCO,COSCO,Xin Da Yang Zhou,9337949,,People's Republic of China,,,2009,,,335.00,90757,102461,,https://www.wikidata.org/wiki/Q83631262
+COSCO,COSCO,COSCO Asia,9345403,356581000,Panama,,,2007,,,349.0,114394,109968,,https://www.wikidata.org/wiki/Q105765296
+COSCO,COSCO,COSCO Europe,9345415,354886000,Panama,,,2008,,,349.07,114394,109968,,https://www.wikidata.org/wiki/Q83570198
+COSCO,COSCO,COSCO America,9345427,352631000,Panama,,,2008,,,349.07,114394,109968,,https://www.wikidata.org/wiki/Q52376205
+COSCO,COSCO,COSCO Africa,9345439,370188000,Panama,,,2008,,,349.07,114394,109968,,https://www.wikidata.org/wiki/Q52376217
+COSCO,COSCO,COSCO Pacific,9355551,477107200,Hong Kong,,,2008,,,348.5,115776,111315,,https://www.wikidata.org/wiki/Q105765722
+COSCO,COSCO,Cosco Kaohsiung,9355563,477136800,Hong Kong,,,2008,,,349,115776,111414,,https://www.wikidata.org/wiki/Q52377384
+COSCO,COSCO,COSCO Taicang,9355575,477189300,Hong Kong,,,2009,,,348.50,115933,,,https://www.wikidata.org/wiki/Q83638049
+COSCO,COSCO,Xin Zhan Jiang,9378814,,People's Republic of China,,,2006,,,263.23,41482,52279,,https://www.wikidata.org/wiki/Q85974098
+COSCO,COSCO,Tian Bao He,9390616,413760000,People's Republic of China,,,2009,,,294,54005,,,https://www.wikidata.org/wiki/Q52378104
+COSCO,COSCO,Tian Yun He,9400514,413763000,People's Republic of China,,,2009,,,294,54005,63142,,https://www.wikidata.org/wiki/Q105767073
+COSCO,COSCO,Tian Xing He,9400526,413762000,People's Republic of China,,,2009,,,294,54005,63001,,https://www.wikidata.org/wiki/Q105767074
+COSCO,COSCO,Tian Long He,9400538,,People's Republic of China,,,2010,,,294,54005,,,https://www.wikidata.org/wiki/Q83631883
+COSCO,COSCO,Tian Xiu He,9400540,,People's Republic of China,,,2010,,,294,54005,63188,,https://www.wikidata.org/wiki/Q86059403
+COSCO,COSCO,Tian Li He,9400552,,People's Republic of China,,,2010,,,294,54005,63253,,https://www.wikidata.org/wiki/Q86059405
+COSCO,COSCO,Tian An He,9400564,,People's Republic of China,,,2010,,,294,54005,63165,,https://www.wikidata.org/wiki/Q85981183
+COSCO,COSCO,Tian Kang He,9400576,,People's Republic of China,,,2010,,,294,54005,63296,,https://www.wikidata.org/wiki/Q85981188
+COSCO,COSCO,Tian Jin He,9437531,,People's Republic of China,,,2010,,,294,54005,63187,,https://www.wikidata.org/wiki/Q86061184
+COSCO,COSCO,Tian Sheng He,9437543,,People's Republic of China,,,2010,,,294,54005,63292,,https://www.wikidata.org/wiki/Q86061186
+COSCO,COSCO,Tian Qing He,9437555,,People's Republic of China,,,2010,,,294,54005,63259,,https://www.wikidata.org/wiki/Q86061189
+COSCO,COSCO,Tian Fu He,9437567,412746000,People's Republic of China,,,2010,,,294,54005,63143,,https://www.wikidata.org/wiki/Q105767635
+COSCO,COSCO,Cosco Japan,9448748,,Singapore,,,2010,,,334.00,91051,102834,,https://www.wikidata.org/wiki/Q83631971
+COSCO,COSCO,COSCO Korea,9448750,477685300,Hong Kong,,,2010,,,334.00,88600,,,https://www.wikidata.org/wiki/Q83639222
+COSCO,COSCO,Cosco Philippines,9448762,,Hong Kong,,,2010,,,334,91051,101200,,https://www.wikidata.org/wiki/Q86062329
+COSCO,COSCO,Cosco Malaysia,9448774,,Hong Kong,,,2010,,,334,91051,102834,,https://www.wikidata.org/wiki/Q86062331
+COSCO,COSCO,Cosco Indonesia,9448786,,Hong Kong,,,2010,,,334.00,91051,,,https://www.wikidata.org/wiki/Q83632160
+COSCO,COSCO,COSCO Thailand,9448798,,Hong Kong,,,2010,,,334,91051,,,https://www.wikidata.org/wiki/Q52379238
+COSCO,COSCO,Cosco Prince Rupert,9448803,,Hong Kong,,,2011,,,325.00,91051,102741,,https://www.wikidata.org/wiki/Q83592432
+COSCO,COSCO,COSCO Vietnam,9448815,,Singapore,,,2011,,,334.00,88600,108691,,https://www.wikidata.org/wiki/Q83641795
+COSCO,COSCO,CSCL Star,9466867,477963800,Hong Kong,,,2011,,,366,150853,,,https://www.wikidata.org/wiki/Q52379429
+COSCO,COSCO,CSCL Venus,9467251,477266800,Hong Kong,,,2011,,,366,150853,,,https://www.wikidata.org/wiki/Q52379437
+COSCO,COSCO,CSCL Jupiter,9467263,477213400,Hong Kong,,,2011,,,365.50,158000,,,https://www.wikidata.org/wiki/Q65441135
+COSCO,COSCO,CSCL Mercury,9467275,477229400,Hong Kong,,,2011,,,366,150853,,,https://www.wikidata.org/wiki/Q52379439
+COSCO,COSCO,CSCL Mars,9467287,477424600,Hong Kong,,,2011,,,366.07,150853,,,https://www.wikidata.org/wiki/Q52379445
+COSCO,COSCO,CSCL Saturn,9467299,477274400,Hong Kong,,,2011,,,366,150853,155426,,https://www.wikidata.org/wiki/Q52379448
+COSCO,COSCO,CSCL Uranus,9467304,477423800,Hong Kong,,,2012,,,366,150853,,,https://www.wikidata.org/wiki/Q52379457
+COSCO,COSCO,CSCL Neptune,9467316,477598400,Hong Kong,,,2012,,,366.1,150853,155263.7,,https://www.wikidata.org/wiki/Q84262450
+COSCO,COSCO,Cosco Fortune,9472127,477065200,Hong Kong,,,2012,,,366,141823,140637,,https://www.wikidata.org/wiki/Q52379507
+COSCO,COSCO,COSCO Faith,9472141,477108100,Singapore,,,2012,,,366,141823,144555,,https://www.wikidata.org/wiki/Q52379517
+COSCO,COSCO,Cosco Hope,9472165,477598800,Singapore,,,2012,,,366,141823,141823,,https://www.wikidata.org/wiki/Q52379523
+COSCO,COSCO,COSCO Harmony,9472177,477397800,Singapore,,,2011,,,366.00,141823,140453,,https://www.wikidata.org/wiki/Q52379529
+COSCO,COSCO,COSCO Excellence,9472189,477135600,Singapore,,,2012,,,366,141823,144622,,https://www.wikidata.org/wiki/Q52379533
+COSCO,COSCO,COSCO Aden,9484003,477765900,Hong Kong,,,2012,,,261.09,40447,49963,,https://www.wikidata.org/wiki/Q84262595
+COSCO,COSCO,COSCO Auckland,9484261,477765800,Hong Kong,,,2012,,,261.03,40447,49955,,https://www.wikidata.org/wiki/Q84262597
+COSCO,COSCO,COSCO Houston,9484273,477311500,Hong Kong,,,2012,,,261.09,40447,49920.9,,https://www.wikidata.org/wiki/Q84262599
+COSCO,COSCO,COSCO Colombo,9484285,477311600,Hong Kong,,,2012,,,261.11,40447,49971,,https://www.wikidata.org/wiki/Q84262602
+COSCO,COSCO,COSCO Durban,9484297,477947600,Hong Kong,,,2012,,,261.04,40447,50006,,https://www.wikidata.org/wiki/Q84262603
+COSCO,COSCO,COSCO Fos,9484302,477947700,Hong Kong,,,2012,,,260.97,40447,49954,,https://www.wikidata.org/wiki/Q84262605
+COSCO,COSCO,COSCO Genoa,9484326,477077800,Hong Kong,,,2012,,,261.04,40447,49944,,https://www.wikidata.org/wiki/Q84262606
+COSCO,COSCO,COSCO Haifa,9484338,477077700,Hong Kong,,,2012,,,261.1,40465,,,https://www.wikidata.org/wiki/Q83640150
+COSCO,COSCO,COSCO Istanbul,9484340,477464400,Hong Kong,,,2012,,,261.1,40465,49945,,https://www.wikidata.org/wiki/Q105769277
+COSCO,COSCO,COSCO Jeddah,9484352,477464500,Hong Kong,,,2012,,,261.1,40465,49948,,https://www.wikidata.org/wiki/Q105769278
+COSCO,COSCO,COSCO Santos,9484376,477319300,Hong Kong,,,2013,,,261.1,40465,49959,,https://www.wikidata.org/wiki/Q105769279
+COSCO,COSCO,COSCO Sao Paulo,9484388,477832200,Hong Kong,,,2013,,,261.1,40465,49962,,https://www.wikidata.org/wiki/Q105769280
+COSCO,COSCO,COSCO Valencia,9484390,477832300,Hong Kong,,,2013,,,261.1,40465,49985,,https://www.wikidata.org/wiki/Q105769281
+COSCO,COSCO,COSCO Venice,9484405,477004700,Hong Kong,,,2013,,,261.1,40465,49973,,https://www.wikidata.org/wiki/Q105769282
+COSCO,COSCO,COSCO Wellington,9484417,477004600,Hong Kong,,,2013,,,261.1,40465,49959,,https://www.wikidata.org/wiki/Q105769283
+COSCO,COSCO,COSCO Izmir,9484508,477463400,Hong Kong,,,2013,,,261.1,40465,49952,,https://www.wikidata.org/wiki/Q105769285
+COSCO,COSCO,COSCO Belgium,9516404,477427500,Hong Kong,,,2013,,,366,153666,156605,,https://www.wikidata.org/wiki/Q52379880
+COSCO,COSCO,Cosco France,9516416,477030700,Hong Kong,,,2013,,,366,153666,156596,,https://www.wikidata.org/wiki/Q52379888
+COSCO,COSCO,Cosco England,9516428,477652300,Hong Kong,,,2013,,,366,153666,156618,,https://www.wikidata.org/wiki/Q52379894
+COSCO,COSCO,Cosco Netherlands,9516430,477219900,Hong Kong,,,2013,,,366.00,153666,156618,,https://www.wikidata.org/wiki/Q83489287
+COSCO,COSCO,COSCO Spain,9516442,477776200,Hong Kong,,,2014,,,366,153666,156572,,https://www.wikidata.org/wiki/Q52379896
+COSCO,COSCO,COSCO Italy,9516454,477845600,Hong Kong,,,2014,,,366,153666,156610,,https://www.wikidata.org/wiki/Q52379900
+COSCO,COSCO,COSCO Portugal,9516466,477271400,Hong Kong,,,2014,,,366.00,153666,156610,,https://www.wikidata.org/wiki/Q83490575
+COSCO,COSCO,COSCO Denmark,9516478,477698600,Hong Kong,,,2014,,,366.00,153666,156618,,https://www.wikidata.org/wiki/Q83490957
+COSCO,COSCO,COSCO Ashdod,9518335,477463500,Hong Kong,,,2013,,,261,40465,49956,,https://www.wikidata.org/wiki/Q117025578
+COSCO,COSCO,COSCO Surabaya,9518347,477752300,Hong Kong,,,2013,,,261,40465,49961,,https://www.wikidata.org/wiki/Q117025579
+COSCO,COSCO,COSCO Aqaba,9518359,477752400,Hong Kong,,,2013,,,261,40465,49980,,https://www.wikidata.org/wiki/Q117025580
+COSCO,COSCO,Xin Qin Zhou,9523005,414700000,People's Republic of China,,,2012,,,255,47917,66904,,https://www.wikidata.org/wiki/Q117025642
+COSCO,COSCO,Xin Hang Zhou,9523017,414713000,People's Republic of China,,,2012,,,255,47917,67040,,https://www.wikidata.org/wiki/Q117025643
+COSCO,COSCO,Xin Zheng Zhou,9523029,414714000,People's Republic of China,,,2012,,,255,47917,67041,,https://www.wikidata.org/wiki/Q117025644
+COSCO,COSCO,Xin Lan Zhou,9523031,414721000,People's Republic of China,,,2012,,,255,47917,67061,,https://www.wikidata.org/wiki/Q117025645
+COSCO,COSCO,Xin Wen Zhou,9523043,414736000,People's Republic of China,,,2013,,,255,47917,67052,,https://www.wikidata.org/wiki/Q117025646
+COSCO,COSCO,Xin Xu Zhou,9523081,414752000,People's Republic of China,,,2013,,,255,47917,66926,,https://www.wikidata.org/wiki/Q117025647
+COSCO,COSCO,Xin Cang Zhou,9523093,414758000,People's Republic of China,,,2013,,,255,47917,67001,,https://www.wikidata.org/wiki/Q117025648
+COSCO,COSCO,Xin Hui Zhou,9523108,414760000,People's Republic of China,,,2013,,,255,47917,66967,,https://www.wikidata.org/wiki/Q117025649
+COSCO,COSCO,CSCL Spring,9645853,477257100,Hong Kong,,,2014,,,335.35,116603,121849,,https://www.wikidata.org/wiki/Q84263881
+COSCO,COSCO,CSCL Summer,9645865,477293900,Hong Kong,,,2014,,,335.35,116603,121805,,https://www.wikidata.org/wiki/Q83631997
+COSCO,COSCO,CSCL Winter,9645877,477117400,Hong Kong,,,2014,,,335.32,116603,121839.1,,https://www.wikidata.org/wiki/Q84263884
+COSCO,COSCO,CSCL Bohai Sea,9645889,477441800,Hong Kong,,,2014,,,335.36,116603,121824,,https://www.wikidata.org/wiki/Q84263886
+COSCO,COSCO,CSCL Autumn,9645891,477117900,Hong Kong,,,2014,,,334.94,116568,121269.9,,https://www.wikidata.org/wiki/Q84263862
+COSCO,COSCO,CSCL Yellow Sea,9645906,477271300,Hong Kong,,,2014,,,334.96,116568,121193.6,,https://www.wikidata.org/wiki/Q84263863
+COSCO,COSCO,CSCL East China Sea,9645918,477848700,Hong Kong,,,2014,,,335,116568,121185.5,,https://www.wikidata.org/wiki/Q84263865
+COSCO,COSCO,CSCL South China Sea,9645920,477637600,Hong Kong,,,2014,,,335,116568,121147.1,,https://www.wikidata.org/wiki/Q84263867
+COSCO,COSCO,CSCL Globe,9695121,477712400,Hong Kong,,,2014,,,399.67,187541,,,https://www.wikidata.org/wiki/Q18018931
+COSCO,COSCO,CSCL Pacific Ocean,9695133,477712800,Hong Kong,,,2014,,,400,187541,,,https://www.wikidata.org/wiki/Q52380776
+COSCO,COSCO,CSCL Atlantic Ocean,9695145,477967800,Hong Kong,,,2015,,,400,187541,,,https://www.wikidata.org/wiki/Q52380781
+COSCO,COSCO,CSCL Indian Ocean,9695157,477476800,Hong Kong,,,2015,,,400,187541,,,https://www.wikidata.org/wiki/Q30688904
+COSCO,COSCO,CSCL Arctic Ocean,9695169,477967700,Hong Kong,,,2015,,,400,187541,,,https://www.wikidata.org/wiki/Q30688907
+COSCO,COSCO,Cosco Shipping Danube,9731913,,Hong Kong,,,2016,,,299.90,94623,,,https://www.wikidata.org/wiki/Q83651939
+COSCO,COSCO,COSCO Shipping Volga,9731925,477043200,Hong Kong,,,2017,,,299.9,94623,111244,,https://www.wikidata.org/wiki/Q104035968
+COSCO,COSCO,COSCO Shipping Seine,9731949,477057100,Hong Kong,,,2017,,,299.9,94623,111401,,https://www.wikidata.org/wiki/Q104035969
+COSCO,COSCO,COSCO Shipping Rhine,9731951,477118600,Hong Kong,,,2017,,,299.9,94623,,,https://www.wikidata.org/wiki/Q101925008
+COSCO,COSCO,COSCO Shipping Himalayas,9757840,477100300,Hong Kong,,,2017,,,366.00,154300,154520,,https://www.wikidata.org/wiki/Q83492888
+COSCO,COSCO,COSCO Shipping Kilimanjaro,9757852,477139900,Hong Kong,,,2017,,,366,154300,153500,,https://www.wikidata.org/wiki/Q84255107
+COSCO,COSCO,COSCO Shipping Alps,9757864,477148700,Hong Kong,,,2018,,,366.00,154300,153679,,https://www.wikidata.org/wiki/Q83493255
+COSCO,COSCO,Cosco Shipping Denali,9757876,477166600,Hong Kong,,,2018,,,366.00,154300,153949,,https://www.wikidata.org/wiki/Q83648421
+COSCO,COSCO,Cosco Shipping Andes,9757888,477194600,Hong Kong,,,2018,,,366.00,154300,153987,,https://www.wikidata.org/wiki/Q83651959
+COSCO,COSCO,COSCO Shipping Taurus,9783459,477139100,Hong Kong,,,2018,,,399.82,194864,,,https://www.wikidata.org/wiki/Q83493063
+COSCO,COSCO,COSCO Shipping Virgo,9783461,477166500,Hong Kong,,,2018,,,399.82,194864,,,https://www.wikidata.org/wiki/Q83493137
+COSCO,COSCO,COSCO Shipping Sagittarius,9783473,477194100,Hong Kong,,,2018,,,399.8,194864,,,https://www.wikidata.org/wiki/Q63384636
+COSCO,COSCO,COSCO Shipping Aries,9783497,477148800,Hong Kong,,,2018,,,400.00,196670,,,https://www.wikidata.org/wiki/Q83492965
+COSCO,COSCO,COSCO Shipping Leo,9783502,477157800,Hong Kong,,,2018,,,400.00,199000,,,https://www.wikidata.org/wiki/Q83493265
+COSCO,COSCO,COSCO Shipping Capricorn,9783514,477168900,Hong Kong,,,2018,,,400.00,199000,,,https://www.wikidata.org/wiki/Q83493177
+COSCO,COSCO,COSCO Shipping Gemini,9783526,477154700,Hong Kong,,,2018,,,399.82,194852,,,https://www.wikidata.org/wiki/Q83648424
+COSCO,COSCO,COSCO Shipping Libra,9783538,477172700,Hong Kong,,,2018,,,399.72,194864,,,https://www.wikidata.org/wiki/Q83648427
+COSCO,COSCO,Cosco Shipping Azalea,9785756,477233300,Hong Kong,,,2019,,,366.60,143179,146513,,https://www.wikidata.org/wiki/Q83493608
+COSCO,COSCO,COSCO Shipping Sakura,9785794,477232200,Hong Kong,,,,,,366,143179,,,https://www.wikidata.org/wiki/Q143002616
+COSCO,COSCO,Cosco Shipping Rose,9785809,477194800,Hong Kong,,,2018,,,366.00,148500,146713,,https://www.wikidata.org/wiki/Q83493498
+COSCO,COSCO,COSCO Shipping Lotus,9785811,477269400,Hong Kong,,,,,,366,143179,,,https://www.wikidata.org/wiki/Q143002608
+COSCO,COSCO,COSCO Shipping Aquarius,9789623,477308100,Hong Kong,,,,,,400,196670,197049,,https://www.wikidata.org/wiki/Q125258030
+COSCO,COSCO,COSCO Shipping Scorpio,9789635,477183800,Hong Kong,,,2018,,,395.00,198500,,,https://www.wikidata.org/wiki/Q83648431
+COSCO,COSCO,Cosco Shipping Pisces,9789647,477232800,Hong Kong,,,2019,,,400.00,196670,,,https://www.wikidata.org/wiki/Q83493578
+COSCO,COSCO,COSCO Shipping Universe,9795610,477157400,Hong Kong,,,2018,,,399.80,215553,,,https://www.wikidata.org/wiki/Q83493201
+COSCO,COSCO,Cosco Shipping Nebula,9795622,477194400,Hong Kong,,,2018,,,399.80,215553,,,https://www.wikidata.org/wiki/Q83493340
+COSCO,COSCO,COSCO Shipping Galaxy,9795634,477269300,Hong Kong,,,2019,,,399.9,,,,https://www.wikidata.org/wiki/Q136929228
+COSCO,COSCO,COSCO Shipping Solar,9795646,477302900,Hong Kong,,,2019,,,399.8,216359,196000,,https://www.wikidata.org/wiki/Q104378070
+COSCO,COSCO,COSCO Shipping Star,9795658,477318200,Hong Kong,,,2019,,,399.8,215553,197976,,https://www.wikidata.org/wiki/Q104378071
+COSCO,COSCO,COSCO Shipping Planet,9795660,477345900,Hong Kong,,,2019,,,399.8,215553,198195,,https://www.wikidata.org/wiki/Q104378072
 COSCO,COSCO,Tian You,9823625,,People's Republic of China,,,2018,,,,,,,https://www.wikidata.org/wiki/Q97578340
