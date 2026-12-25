@@ -1,42 +1,67 @@
-# Maersk Tankers fleet review (24 December 2026)
+# Maersk Tankers: data pulls still needed (25 December 2026)
 
-The review started with 34 ships. Batch 91430 added 3 suezmaxes and batch 91436 took off 2 commercially managed ships, so the next spider run should list 35. The names and flags of the original 34 matched VesselFinder.
+Nothing below is a known error. These are the ships where more data would confirm the list or fill a gap.
 
-## Equasis data pull
+## Equasis
 
-Eight ships were checked on Equasis (screenshots of 24 December 2026). Their names and flags agree with Wikidata, which already cites Equasis for them.
+[Equasis](https://www.equasis.org), free login. Search the IMO number and screenshot the **Ship History** tab (names, flags and companies).
 
-### Decided by inference (2 ships)
+### 1. Possible sale (3 ships)
 
-| IMO | Ship | What Equasis shows | Outcome |
-|---|---|---|---|
-| 9718064, 9718090 | CL Yingdu, CL Zhaoge | Maersk Tankers is commercial manager since November 2021. Leasing companies own them since January 2024 | You agreed to take them off: batch 91436 ended Maersk Tankers as operator in 2020, on the inference that they are not among the nine ships chartered back in the [CDB Leasing sale](https://gcaptain.com/maersk-tankers-sells-14-product-tankers-for-422-million/) |
+[TradeWinds](https://www.tradewindsnews.com/tankers/maersk-tankers-lands-33m-profit-from-offloading-product-carriers-into-nigeria/2-1-2072604) reports two 2010-built tankers sold into Nigeria without naming them in what I could read. Equasis showed no sale for Helene or Henning Maersk, so check the other 2010 sisters.
 
-**The three suezmaxes** are probably the ones in the 2019 deal under which Maersk Tankers [bareboat chartered 11 tankers](https://gcaptain.com/maersk-tankers-to-add-eleven-vessels-to-its-managed-fleet/) and hired them to BP for three years. The timing, builder country and BP history fit, but the article names no ships. You accepted that match, so batch 91430 added Maersk Tankers as their operator from 2020.
-
-### Settled
-
-| Ships | Result |
+| IMO | Ship |
 |---|---|
-| Helene and Henning Maersk | No sale recorded as of 22 December 2026. Both stay |
-| Primeway | Maersk Tankers is commercial manager since December 2024; Eastern Pacific is ISM manager. That may be pool management only. Its existing operator statement is left as it is |
+| 9399349 | Henriette Maersk |
+| 9399351 | Henry Maersk |
+| 9399363 | Hulda Maersk |
 
-### Operator start dates (13 ships, not yet pulled)
+Karen Maersk and Maersk Magellan, also built in 2010, are in the next group.
 
-Equasis manager history may date these. A manager date is a guide, not proof of when Maersk Tankers became operator.
+### 2. No operator start date (13 ships)
 
-9423712, 9431288, 9431290, 9431305, 9431317, 9447732, 9447768, 9636632, 9708617, 9708629, 9718076, 9726451, 9726463
+A manager date is a guide, not proof of when Maersk Tankers became operator.
 
-## Other information gaps
+| IMO | Ship | IMO | Ship |
+|---|---|---|---|
+| 9423712 | Karen Maersk | 9636632 | Maersk Adriatic |
+| 9431288 | Maersk Kaya | 9708617 | Maersk Trieste |
+| 9431290 | Maersk Katarina | 9708629 | Maersk Tampa |
+| 9431305 | Maersk Kiera | 9718076 | Maersk Timaru |
+| 9431317 | Maersk Katalin | 9726451 | Maersk Tahiti |
+| 9447732 | Maersk Magellan | 9726463 | Maersk Teesport |
+| 9447768 | Maersk Malaga | | |
 
-| Ships | Gap | Action |
+### 3. Check on the CL Yingdu and CL Zhaoge decision (9 ships)
+
+Those two were taken off on the inference that these nine are the ships chartered back in the [2020 CDB Leasing sale](https://gcaptain.com/maersk-tankers-sells-14-product-tankers-for-422-million/). A Chinese leasing owner from late 2020 or 2021 would support that.
+
+| IMO | Ship | IMO | Ship |
+|---|---|---|---|
+| 9786138 | Maersk Cancun | 9786188 | Maersk Corsica |
+| 9786140 | Maersk Capri | 9786190 | Maersk Crete |
+| 9786152 | Maersk Callao | 9786205 | Maersk Curacao |
+| 9786164 | Maersk Cayman | 9786217 | Maersk Cyprus |
+| 9786176 | Maersk Cebu | | |
+
+### 4. Outside the list (1 ship)
+
+| IMO | Ship | Why |
 |---|---|---|
-| Sea Cumulus, Altus, Caelum, Navigator, Fractus, Cirrus, Nimbus, Stratus (not on the list) | Maersk-operated period from the 2019 deal is not recorded as operator. Cirrus still has its British name on Wikidata | Nimbus and Stratus names and flags were fixed in batch 91084. Cirrus needs an Equasis pull. The list is unaffected |
-| Maersk Cancun to Cyprus (9 ships) | Owner statements ended in 2020 or 2021 with no successor | Likely [sale and leaseback to CDB Leasing](https://gcaptain.com/maersk-tankers-sells-14-product-tankers-for-422-million/). We do not add leasing companies, so no action |
+| 9724568 | Sea Cirrus | Still under its old name, British Cirrus, on Wikidata |
 
-## Judgement calls and limits
+## Company statements or trade press
 
-- **Scope:** ships that Maersk Tankers only manages commercially, such as pool tonnage, are left off.
-- **No official roster:** I found no current fleet list on the company's site. The list was checked against US Coast Guard, EU MRV, VesselFinder and press reports, so a missing ship without a Maersk name could have slipped through.
-- **Leads not read in full:** the TradeWinds, broker and vessel-site claims come from search result summaries. None is used as a Wikidata reference.
-- **Wikidata reads:** its main API was rate limiting, so I read through the query service, which can lag by a few minutes.
+Equasis has been checked for these and cannot settle them. The sources would be a Maersk Tankers release or annual report, or a TradeWinds or Lloyd's List article that names the ship (both are largely paywalled).
+
+| IMO | Ship | Question |
+|---|---|---|
+| 9817626 | Primeway | Operated, or only commercially managed (pool)? Left on the list |
+| 9682978, 9682980, 9682992 | Effie, Elisabeth, Eva Maersk | Added by matching them to a [2019 deal](https://gcaptain.com/maersk-tankers-to-add-eleven-vessels-to-its-managed-fleet/) that names no ships. Are they still operated by Maersk Tankers? |
+| 9389514, 9389526 | Helene, Henning Maersk | A [broker report](https://frelsea.com/insights/2026-week-45-market-commentary/) says they were sold in November 2026; Equasis showed no sale on 22 December. Worth another Equasis look in a few weeks |
+
+## Where the list stands
+
+- Batch 91430 added the three suezmaxes and batch 91436 ended CL Yingdu and CL Zhaoge. Sea Nimbus and Sea Stratus were corrected in batch 91084.
+- `maersk_tankers.csv` on `main` has 37 ships and still includes the CL pair. The next spider run should give 35.
+- Ships that Maersk Tankers only manages commercially are left off. There is no current company fleet list, so a missing ship without a Maersk name could have slipped through.
