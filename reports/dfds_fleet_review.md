@@ -1,9 +1,5 @@
 # DFDS fleet: what is left
 
-## Run the batch
-
-`reports/next_quickstatements.txt` has 13 commands. The tables below assume it has been run. Send me the batch link afterwards.
-
 ## Ships missing information
 
 Values shown are already on Wikidata but have no source. Entries with no value are missing.
