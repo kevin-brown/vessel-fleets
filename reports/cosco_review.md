@@ -8,7 +8,7 @@ Batch: `next_quickstatements.txt` (1547 lines, 168 ships, 2 of them new items).
 - EU MRV and US Coast Guard PSIX: IMO numbers and some flags.
 
 ## What the batch does
-- Operator COSCO Shipping Lines, flags, official names and label fixes, as before.
+- Operator COSCO Shipping Lines, flags, official names and label fixes.
 - Fills empty particulars: TEU, service speed, beam, length (COSCO list); MMSI and call sign (ITU); call sign, yard number, tonnage and deadweight (US Coast Guard); port of registry (EU MRV).
 - Adds "container ship" to 68 items typed only as "ship", and Chinese labels from COSCO's list.
 - References existing unsourced values where a source gives exactly the same value.
@@ -69,10 +69,10 @@ Batch: `next_quickstatements.txt` (1547 lines, 168 ships, 2 of them new items).
 | IMO | Ship | Field | Wikidata | Source says | Source |
 |---|---|---|---|---|---|
 | 9472189 | COSCO Excellence | gross tonnage | 141823 | 141832 | USCG |
-| 9472189 | COSCO Excellence | port | Q8646 | Q334 | MRV |
+| 9472189 | COSCO Excellence | port | Hong Kong | Singapore | MRV |
 | 9472141 | COSCO Faith | call sign | VRJL6 | 9V6245 | USCG |
-| 9472127 | COSCO Fortune | port | Q8646 | Q334 | MRV |
-| 9472165 | COSCO Hope | port | Q8646 | Q334 | MRV |
+| 9472127 | COSCO Fortune | port | Hong Kong | Singapore | MRV |
+| 9472165 | COSCO Hope | port | Hong Kong | Singapore | MRV |
 | 9448750 | COSCO Korea | gross tonnage | 88600 | 91051 | USCG |
 | 9448762 | COSCO Philippines | call sign | VRGM7 | 9VMV7 | USCG |
 | 9448815 | COSCO Vietnam | call sign | VRID5 | 9VMW4 | USCG |
