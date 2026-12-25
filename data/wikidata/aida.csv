@@ -1,12 +1,12 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
-AIDA Cruises,AIDA Cruises,AIDAdiva,9334856,247187700,Italy,,,2007,,,251.89,69203,,,https://www.wikidata.org/wiki/Q293486
-AIDA Cruises,AIDA Cruises,AIDAluna,9334868,247255400,Italy,,,2009,,,251.89,69203,,,https://www.wikidata.org/wiki/Q293485
-AIDA Cruises,AIDA Cruises,AIDAbella,9362542,247229700,Italy,,,2008,,,251.89,69203,,,https://www.wikidata.org/wiki/Q293478
-AIDA Cruises,AIDA Cruises,AIDAblu,9398888,247282500,Italy,,,2010,,,253.33,71304,,,https://www.wikidata.org/wiki/Q293475
-AIDA Cruises,AIDA Cruises,AIDAsol,9490040,247302900,Italy,,,2011,,,253.33,71304,,,https://www.wikidata.org/wiki/Q293491
-AIDA Cruises,AIDA Cruises,AIDAmar,9490052,247312900,Italy,,,2012,,,253.22,71304,,,https://www.wikidata.org/wiki/Q293487
-AIDA Cruises,AIDA Cruises,AIDAstella,9601132,247322800,Italy,,,2013,,,253,71304,,,https://www.wikidata.org/wiki/Q293488
-AIDA Cruises,AIDA Cruises,AIDAprima,9636955,247353800,Italy,,,2016,,,299.95,125572,,,https://www.wikidata.org/wiki/Q22344473
-AIDA Cruises,AIDA Cruises,AIDAperla,9636967,247385300,Italy,,,2017,,,299.95,125572,,,https://www.wikidata.org/wiki/Q29378808
-AIDA Cruises,AIDA Cruises,AIDAnova,9781865,247389200,Italy,,,2018,,,337,183200,,,https://www.wikidata.org/wiki/Q42619076
+AIDA Cruises,AIDA Cruises,AIDAdiva,9334856,247187700,Italy,,,2007,,,251.89,69203,6100,,https://www.wikidata.org/wiki/Q293486
+AIDA Cruises,AIDA Cruises,AIDAluna,9334868,247255400,Italy,,,2009,,,251.89,69203,8654,,https://www.wikidata.org/wiki/Q293485
+AIDA Cruises,AIDA Cruises,AIDAbella,9362542,247229700,Italy,,,2008,,,251.89,69203,6100,,https://www.wikidata.org/wiki/Q293478
+AIDA Cruises,AIDA Cruises,AIDAblu,9398888,247282500,Italy,,,2010,,,253.33,71304,7889,,https://www.wikidata.org/wiki/Q293475
+AIDA Cruises,AIDA Cruises,AIDAsol,9490040,247302900,Italy,,,2011,,,253.33,71304,7889,,https://www.wikidata.org/wiki/Q293491
+AIDA Cruises,AIDA Cruises,AIDAmar,9490052,247312900,Italy,,,2012,,,253.22,71304,7757,,https://www.wikidata.org/wiki/Q293487
+AIDA Cruises,AIDA Cruises,AIDAstella,9601132,247322800,Italy,,,2013,,,253,71304,7889,,https://www.wikidata.org/wiki/Q293488
+AIDA Cruises,AIDA Cruises,AIDAprima,9636955,247353800,Italy,,,2016,,,299.95,125572,9200,,https://www.wikidata.org/wiki/Q22344473
+AIDA Cruises,AIDA Cruises,AIDAperla,9636967,247385300,Italy,,,2017,,,299.95,125572,9200,,https://www.wikidata.org/wiki/Q29378808
+AIDA Cruises,AIDA Cruises,AIDAnova,9781865,247389200,Italy,,,2018,,,337,183200,200000,,https://www.wikidata.org/wiki/Q42619076
 AIDA Cruises,AIDA Cruises,AIDAcosma,9781877,247435300,Italy,,,2021,,,337,,,,https://www.wikidata.org/wiki/Q101928282

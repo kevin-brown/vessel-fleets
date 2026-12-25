@@ -51,6 +51,7 @@ ENRICH_PROPS = {
     "P8047": "flag_qid",        # country of registry (wikibase-item -> stored as QID)
     "P2043": "length_overall",  # length (quantity)
     "P1093": "gross_tonnage",   # gross tonnage (quantity)
+    "P4519": "deadweight",      # payload mass (quantity, tonnes)
     "P571": "year_built",       # inception (time -> year)
     "P729": "year_service_entry",  # service entry (time -> year); fallback for year_built
     "P730": "year_out_of_service",  # service retirement (time -> year)
@@ -60,7 +61,10 @@ ENRICH_PROPS = {
 
 # Properties that change over a ship's life: a new flag brings a new MMSI, and a
 # remeasurement a new tonnage. Use the current value, not the first one listed.
-CURRENT_VALUE_PROPS = {"P587", "P8047", "P2043", "P1093"}
+CURRENT_VALUE_PROPS = {"P587", "P8047", "P2043", "P1093", "P4519"}
+
+# Mass units for deadweight, as a factor to tonnes. "1" is a bare number.
+TONNE_FACTORS = {"Q191118": 1, "1": 1, "Q11570": 0.001}
 
 BATCH_SIZE = 50
 MAX_SPARQL_RETRIES = 3
@@ -369,6 +373,11 @@ class WikidataOperatorSpider(scrapy.Spider):
                 # quantity: {"amount": "...", "unit": "..."}
                 amount = value.get("amount") if isinstance(value, dict) else value
                 out[field] = str(amount).lstrip("+") if amount is not None else None
+            elif prop == "P4519":
+                unit = value.get("unit", "1").rsplit("/", 1)[-1]
+                if unit in TONNE_FACTORS:
+                    tonnes = float(value["amount"]) * TONNE_FACTORS[unit]
+                    out[field] = f"{tonnes:.3f}".rstrip("0").rstrip(".")
             elif prop in ("P8047", "P31"):
                 # wikibase-item: keep the QID
                 out[field] = value if isinstance(value, str) else value.get("id")

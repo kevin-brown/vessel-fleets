@@ -1,9 +1,9 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
-OOCL,OOCL,IMO 9198109,9198109,,Hong Kong,,,1999,,,277.23,66289,,,https://www.wikidata.org/wiki/Q84265883
-OOCL,OOCL,IMO 9198111,9198111,,Hong Kong,,,1999,,,277.28,66289,,,https://www.wikidata.org/wiki/Q84265884
+OOCL,OOCL,IMO 9198109,9198109,,Hong Kong,,,1999,,,277.23,66289,67660,,https://www.wikidata.org/wiki/Q84265883
+OOCL,OOCL,IMO 9198111,9198111,,Hong Kong,,,1999,,,277.28,66289,67584,,https://www.wikidata.org/wiki/Q84265884
 OOCL,OOCL,OOCL Kobe,9329526,,,,,2007,,,259.80,40168,,,https://www.wikidata.org/wiki/Q112245853
-OOCL,OOCL,IMO 9445502,9445502,477541100,Hong Kong,,,2009,,,260.0,40168,,,https://www.wikidata.org/wiki/Q105767813
-OOCL,OOCL,IMO 9445514,9445514,477612200,Hong Kong,,,2009,,,260.0,40168,,,https://www.wikidata.org/wiki/Q105767814
+OOCL,OOCL,IMO 9445502,9445502,477541100,Hong Kong,,,2009,,,260.0,40168,50575,,https://www.wikidata.org/wiki/Q105767813
+OOCL,OOCL,IMO 9445514,9445514,477612200,Hong Kong,,,2009,,,260.0,40168,50554,,https://www.wikidata.org/wiki/Q105767814
 OOCL,OOCL,OOCL Durban,9567673,,Panama,,,2011,,,316,87697,,,https://www.wikidata.org/wiki/Q101914614
 OOCL,OOCL,OOCL Hong Kong,9776171,477333500,Hong Kong,,,2017,,,399.87,210890,,,https://www.wikidata.org/wiki/Q30095850
 OOCL,OOCL,OOCL Spain,9908126,,Hong Kong,,,2023,,,399.9,235341,,,https://www.wikidata.org/wiki/Q131675012
