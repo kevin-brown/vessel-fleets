@@ -1,81 +1,49 @@
 # Hapag-Lloyd fleet review (container line), 2026-12-25
 
-The company reported [301 ships at end-2025](https://www.hapag-lloyd.com/content/dam/website/downloads/ir/HLAG_Investor_Report_FY_2025.pdf) (135 owned, 166 chartered). The CSV had 22 before this batch.
+`data/wikidata/hapag_lloyd.csv` now has 97 ships (22 before batch 91461). The company reported [301 ships at end-2025](https://www.hapag-lloyd.com/content/dam/website/downloads/ir/HLAG_Investor_Report_FY_2025.pdf) (135 owned, 166 chartered).
 
-## Batch 91461 (run and verified: 809 of 809 lines on Wikidata)
+Batch 91461 ran and verified (809 of 809 lines).
 
-Covers 97 ships: those Hapag-Lloyd manages or owns, plus the ones already in the CSV. It creates 7 new items and adds or updates operator, owner, names, flags, DNV vessel ID, call sign, port of registry, builder, yard number, tonnage and dimensions.
+## Follow-up batch: `next_quickstatements.txt` (175 lines)
 
-Every statement has a reference (DNV Vessel Register, US Coast Guard PSIX or EU MRV). Labels, aliases and descriptions cannot carry one.
+- Replaces call signs and ports of registry left over from before a reflagging.
+- Ends 19 MMSI numbers whose country prefix does not match the current flag.
+- Adds register values for tonnage and deadweight that differ by more than 1%, and removes one unsourced deadweight that was a container count.
+- Moves 11 labels in Hindi, German, Norwegian and Papiamento off old names.
+- Adds Germany as the flag of Buenos Aires Express.
 
 ## Judgement calls
 
-- **Operator** is inferred from Hapag-Lloyd being the manager (MRV) or owner (DNV), not from a commercial fleet list.
-- **Owner** is added only where DNV names Hapag-Lloyd or a subsidiary; leasing companies are left out.
-- **Renames and reflaggings** end the old statement with an unknown end date, because no source gives the date.
-- **Names** follow DNV where it has a full record. It is newer than MRV: Al Nefud is now Bonn Express, Al Murabba is Koper Express.
-- **Existing values are not overwritten.** Properties an item already has are left alone, apart from names and flags.
-- **DNV build date** is used for inception (P571).
+- **Ended MMSIs** are an inference from the prefix and the DNV flag. No source states the ship lost the number.
+- **Call signs and ports** end with an unknown date.
+- **Buenos Aires Express:** MRV 2025 (Hamburg) supports Germany. An undated Coast Guard record says Marshall Islands.
+- **Old measurements** with a reference are kept. The spider picks the newer source.
+- **Operator** is inferred from Hapag-Lloyd managing or owning the ship.
 
 ## Questions
 
 ### 1. Hapag-Lloyd's fleet list
 
-Open https://www.hapag-lloyd.com in your browser, find the vessel fleet list (owned and chartered), and save or paste it here with names and IMO numbers. This settles most of the held and unidentified ships.
+Open https://www.hapag-lloyd.com in your browser, find the vessel fleet list (owned and chartered), and save or paste it here with IMO numbers.
 
-### 2. Equasis (optional): dates
+### 2. Equasis (optional): dates and MMSI
 
-The batch records renames and reflaggings without dates. A screenshot of the name and flag history (https://www.equasis.org) would let me add them. Start with:
+Name and flag history (https://www.equasis.org) would date the renames and reflaggings. Start with 9461051, 9229855, 9708813, 9332858, 9732345.
 
-| IMO | Ship |
-|---|---|
-| 9461051 | Dortmund Express (was Hamburg Express) |
-| 9229855 | Kiel Express (was Berlin Express) |
-| 9708813 | Bonn Express (was Al Nefud) |
-| 9332858 | Suape Express (was Rotterdam) |
-| 9732345 | Milan Express (was Afif) |
+## Gaps left after this batch
 
-## Renames (17)
-
-- Thuringia Express → Tema Express (9238765)
-- Al Nefud → Bonn Express (9708813)
-- Rotterdam → Suape Express (9332858)
-- Morobe Chief → San Vicente Express (9766047)
-- Sag Good Timing → Douala Express (9403463)
-- Afif → Milan Express (9732345)
-- Indian Express → Matadi Express (9405112)
-- Linah → Warsaw Express (9708801)
-- RHL Constantia → Arica Express (9495765)
-- RHL Concordia → Jakarta Express (9539688)
-- RHL Calliditas → Mombasa Express (9495777)
-- Berlin Express → Kiel Express (9229855)
-- Al Murabba → Koper Express (9708837)
-- Tihama → Aalborg Express (9736107)
-- Hamburg Express → Dortmund Express (9461051)
-- Al Dahna → Al Dahna Express (9708825)
-- Al Nasriyah → Rijeka Express (9708849)
-
-## Existing values that look wrong (not changed)
-
-More than 5% from the register. 9543093 has what looks like container capacity as deadweight; 9501356 has net tonnage as gross tonnage.
-
-| IMO | Item | Property | Wikidata | Register |
-|---|---|---|---|---|
-| 9543093 | Q137856497 | P4519 | 23664 | 229348 |
-| 9229843 | Q52350799 | P2262 | 14.52 | 16.399 |
-| 9732345 | Q84254557 | P4519 | 149360 | 157375 |
-| 9732307 | Q84254551 | P4519 | 149360 | 157375 |
-| 9732333 | Q84254554 | P4519 | 149360 | 157375 |
-| 9501356 | Q22293753 | P1093 | 60481 | 143262 |
-
-## Not filled or not done
-
-- **MMSI and container capacity:** none of the sources used gives them.
-- **Some builders:** yards without a confirmed Wikidata item are left out.
-- **Chartered ships trading under other names** are not identified.
-- **63 "Express" ships** where neither management nor ownership points to Hapag-Lloyd (list below).
-- **Rio Barrow, Cautin, Cochrane** are in the CSV but not in MRV 2025. Nothing shows they left.
-- hapag-lloyd.com refuses automated requests (HTTP 403), so its fleet list was not read.
+- **MMSI: 80 of 97 ships have none.** No source used here gives it. An ITU ship station search by call sign would: https://www.itu.int/mmsapp/shipstation/list
+- **MMSIs ended by this batch:** Barzan 9708851 (229930000), London Express 9143568 (211262630), Tokyo Express 9193290 (211327410), Kiel Express 9229855 (211387390), Toronto Express 9253727 (235666000), Montreal Express 9253741 (235707000), Prague Express 9450399 (218361000), Vienna Express 9450416 (218355000), Frankfurt Express 9450442 (218364000), Dortmund Express 9461051 (218774000), Shanghai Express 9501368 (218427000), Essen Express 9501370 (218474000), Salahuddin 9708796 (538005840), Bonn Express 9708813 (229926000), Al Dahna Express 9708825 (229927000), Rijeka Express 9708849 (538005842), Al Muraykh 9708863 (229928000), Al Jmeliyah 9732357 (538005848), Sofia Express 9450404 (218366000).
+- **No flag:** Rio Barrow 9216999. The only record is a Coast Guard one last certified in 2018.
+- **No build year:** Rio de Janeiro Express 9508902, Montevideo Express 9520041, Buenos Aires Express 9932476.
+- **No gross tonnage or length:** Rio de Janeiro Express 9508902, Montevideo Express 9520041, Buenos Aires Express 9932476.
+- **No deadweight:** Hudson Express 9349564, Rio de Janeiro Express 9508902, Montevideo Express 9520041, Singapore Express 9543093, Buenos Aires Express 9932476.
+- **Container capacity:** not filled for any ship.
+- **Start dates:** no operator statement has one.
+- **Draught and beam** differ slightly from DNV on some ships. These may be different measures, so they are unchanged.
+- **Prague Express** has an old builder name that ends (2009) before it starts (2010).
+- **Chartered ships under other names** are not identified.
+- **Rio Barrow, Cautin, Cochrane** are not in MRV 2025. Nothing shows they left.
 
 ## Held ships (IMO)
 

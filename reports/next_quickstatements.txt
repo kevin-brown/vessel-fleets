@@ -1,0 +1,175 @@
+Q101923184|P532|Q23800|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/33831"|S1476|en:"DNV Vessel Register: Al Zubara (IMO 9708875)"|S813|+2026-12-25T00:00:00Z/11
+Q101923184|P532|Q1055|S854|"https://vesselregister.dnv.com/vesselregister/details/33831"|S1476|en:"DNV Vessel Register: Al Zubara (IMO 9708875)"|S813|+2026-12-25T00:00:00Z/11
+Q101923184|P2317|"9HA3726"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/33831"|S1476|en:"DNV Vessel Register: Al Zubara (IMO 9708875)"|S813|+2026-12-25T00:00:00Z/11
+Q101923184|P2317|"DDXA2"|S854|"https://vesselregister.dnv.com/vesselregister/details/33831"|S1476|en:"DNV Vessel Register: Al Zubara (IMO 9708875)"|S813|+2026-12-25T00:00:00Z/11
+Q105764828|Lnb|"Le Havre Express"
+Q105764828|Lde|"Le Havre Express"
+Q105764828|Ade|"Hamburg Bay"
+Q105764828|Lpap|"Le Havre Express"
+Q105764828|Apap|"Hamburg Bay"
+Q105765430|Lnb|"Potomac Express"
+Q105765430|Lpap|"Potomac Express"
+Q105765430|Apap|"Mayssan"
+Q120162505|P8047|Q183|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q137856497|P4519|229348U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/43315"|S1476|en:"DNV Vessel Register: Singapore Express (IMO 9543093)"|S813|+2026-12-25T00:00:00Z/11
+-STATEMENT|Q137856497$aed9f0f3-4a52-c23c-9af1-fe2872369cc2
+Q22293753|P1093|143262|S854|"https://vesselregister.dnv.com/vesselregister/details/G116660"|S1476|en:"DNV Vessel Register: Hong Kong Express (IMO 9501356)"|S813|+2026-12-25T00:00:00Z/11
+Q48658654|P532|Q23800|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/33829"|S1476|en:"DNV Vessel Register: Barzan (IMO 9708851)"|S813|+2026-12-25T00:00:00Z/11
+Q48658654|P532|Q1055|S854|"https://vesselregister.dnv.com/vesselregister/details/33829"|S1476|en:"DNV Vessel Register: Barzan (IMO 9708851)"|S813|+2026-12-25T00:00:00Z/11
+Q48658654|P2317|"9HA3727"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/33829"|S1476|en:"DNV Vessel Register: Barzan (IMO 9708851)"|S813|+2026-12-25T00:00:00Z/11
+Q48658654|P2317|"DDAS2"|S854|"https://vesselregister.dnv.com/vesselregister/details/33829"|S1476|en:"DNV Vessel Register: Barzan (IMO 9708851)"|S813|+2026-12-25T00:00:00Z/11
+Q48658654|P587|"229930000"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/33829"|S1476|en:"DNV Vessel Register: Barzan (IMO 9708851)"|S813|+2026-12-25T00:00:00Z/11
+Q52344854|P532|Q36262|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G93311"|S1476|en:"DNV Vessel Register: London Express (IMO 9143568)"|S813|+2026-12-25T00:00:00Z/11
+Q52344854|P587|"211262630"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G93311"|S1476|en:"DNV Vessel Register: London Express (IMO 9143568)"|S813|+2026-12-25T00:00:00Z/11
+Q52347469|P532|Q1055|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G94309"|S1476|en:"DNV Vessel Register: Tokyo Express (IMO 9193290)"|S813|+2026-12-25T00:00:00Z/11
+Q52347469|P532|Q3748|S854|"https://vesselregister.dnv.com/vesselregister/details/G94309"|S1476|en:"DNV Vessel Register: Tokyo Express (IMO 9193290)"|S813|+2026-12-25T00:00:00Z/11
+Q52347469|P2317|"DGTX"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G94309"|S1476|en:"DNV Vessel Register: Tokyo Express (IMO 9193290)"|S813|+2026-12-25T00:00:00Z/11
+Q52347469|P2317|"5LJE6"|S854|"https://vesselregister.dnv.com/vesselregister/details/G94309"|S1476|en:"DNV Vessel Register: Tokyo Express (IMO 9193290)"|S813|+2026-12-25T00:00:00Z/11
+Q52347469|P587|"211327410"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G94309"|S1476|en:"DNV Vessel Register: Tokyo Express (IMO 9193290)"|S813|+2026-12-25T00:00:00Z/11
+Q52350810|Lhi|"Kiel Express"
+Q52350810|Ahi|"बर्लिन एक्सप्रेस"
+Q52350810|P532|Q1055|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G130041"|S1476|en:"DNV Vessel Register: Kiel Express (IMO 9229855)"|S813|+2026-12-25T00:00:00Z/11
+Q52350810|P532|Q3748|S854|"https://vesselregister.dnv.com/vesselregister/details/G130041"|S1476|en:"DNV Vessel Register: Kiel Express (IMO 9229855)"|S813|+2026-12-25T00:00:00Z/11
+Q52350810|P2317|"DGHX"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G130041"|S1476|en:"DNV Vessel Register: Kiel Express (IMO 9229855)"|S813|+2026-12-25T00:00:00Z/11
+Q52350810|P2317|"5LKX4"|S854|"https://vesselregister.dnv.com/vesselregister/details/G130041"|S1476|en:"DNV Vessel Register: Kiel Express (IMO 9229855)"|S813|+2026-12-25T00:00:00Z/11
+Q52350810|P587|"211387390"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G130041"|S1476|en:"DNV Vessel Register: Kiel Express (IMO 9229855)"|S813|+2026-12-25T00:00:00Z/11
+Q52352780|P587|"235666000"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/23822"|S1476|en:"DNV Vessel Register: Toronto Express (IMO 9253727)"|S813|+2026-12-25T00:00:00Z/11
+Q52352809|P532|Q2467|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/23824"|S1476|en:"DNV Vessel Register: Montreal Express (IMO 9253741)"|S813|+2026-12-25T00:00:00Z/11
+Q52352809|P532|Q30985|S854|"https://vesselregister.dnv.com/vesselregister/details/23824"|S1476|en:"DNV Vessel Register: Montreal Express (IMO 9253741)"|S813|+2026-12-25T00:00:00Z/11
+Q52352809|P587|"235707000"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/23824"|S1476|en:"DNV Vessel Register: Montreal Express (IMO 9253741)"|S813|+2026-12-25T00:00:00Z/11
+Q52379241|P532|Q1055|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G114157"|S1476|en:"DNV Vessel Register: Prague Express (IMO 9450399)"|S813|+2026-12-25T00:00:00Z/11
+Q52379241|P532|Q3748|S854|"https://vesselregister.dnv.com/vesselregister/details/G114157"|S1476|en:"DNV Vessel Register: Prague Express (IMO 9450399)"|S813|+2026-12-25T00:00:00Z/11
+Q52379241|P2317|"DGZR2"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G114157"|S1476|en:"DNV Vessel Register: Prague Express (IMO 9450399)"|S813|+2026-12-25T00:00:00Z/11
+Q52379241|P2317|"5LRS5"|S854|"https://vesselregister.dnv.com/vesselregister/details/G114157"|S1476|en:"DNV Vessel Register: Prague Express (IMO 9450399)"|S813|+2026-12-25T00:00:00Z/11
+Q52379241|P587|"218361000"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G114157"|S1476|en:"DNV Vessel Register: Prague Express (IMO 9450399)"|S813|+2026-12-25T00:00:00Z/11
+Q52379243|P532|Q1055|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G114159"|S1476|en:"DNV Vessel Register: Vienna Express (IMO 9450416)"|S813|+2026-12-25T00:00:00Z/11
+Q52379243|P532|Q3748|S854|"https://vesselregister.dnv.com/vesselregister/details/G114159"|S1476|en:"DNV Vessel Register: Vienna Express (IMO 9450416)"|S813|+2026-12-25T00:00:00Z/11
+Q52379243|P587|"218355000"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G114159"|S1476|en:"DNV Vessel Register: Vienna Express (IMO 9450416)"|S813|+2026-12-25T00:00:00Z/11
+Q52379246|P532|Q1055|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G114162"|S1476|en:"DNV Vessel Register: Frankfurt Express (IMO 9450442)"|S813|+2026-12-25T00:00:00Z/11
+Q52379246|P532|Q3748|S854|"https://vesselregister.dnv.com/vesselregister/details/G114162"|S1476|en:"DNV Vessel Register: Frankfurt Express (IMO 9450442)"|S813|+2026-12-25T00:00:00Z/11
+Q52379246|P2317|"DGZS2"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G114162"|S1476|en:"DNV Vessel Register: Frankfurt Express (IMO 9450442)"|S813|+2026-12-25T00:00:00Z/11
+Q52379246|P2317|"5LPK5"|S854|"https://vesselregister.dnv.com/vesselregister/details/G114162"|S1476|en:"DNV Vessel Register: Frankfurt Express (IMO 9450442)"|S813|+2026-12-25T00:00:00Z/11
+Q52379246|P587|"218364000"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G114162"|S1476|en:"DNV Vessel Register: Frankfurt Express (IMO 9450442)"|S813|+2026-12-25T00:00:00Z/11
+Q52379342|P532|Q1055|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G116657"|S1476|en:"DNV Vessel Register: Dortmund Express (IMO 9461051)"|S813|+2026-12-25T00:00:00Z/11
+Q52379342|P532|Q3748|S854|"https://vesselregister.dnv.com/vesselregister/details/G116657"|S1476|en:"DNV Vessel Register: Dortmund Express (IMO 9461051)"|S813|+2026-12-25T00:00:00Z/11
+Q52379342|P2317|"DFKM2"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G116657"|S1476|en:"DNV Vessel Register: Dortmund Express (IMO 9461051)"|S813|+2026-12-25T00:00:00Z/11
+Q52379342|P2317|"5LUP8"|S854|"https://vesselregister.dnv.com/vesselregister/details/G116657"|S1476|en:"DNV Vessel Register: Dortmund Express (IMO 9461051)"|S813|+2026-12-25T00:00:00Z/11
+Q52379342|P587|"218774000"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G116657"|S1476|en:"DNV Vessel Register: Dortmund Express (IMO 9461051)"|S813|+2026-12-25T00:00:00Z/11
+Q52379756|P532|Q1055|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G116661"|S1476|en:"DNV Vessel Register: Shanghai Express (IMO 9501368)"|S813|+2026-12-25T00:00:00Z/11
+Q52379756|P532|Q3748|S854|"https://vesselregister.dnv.com/vesselregister/details/G116661"|S1476|en:"DNV Vessel Register: Shanghai Express (IMO 9501368)"|S813|+2026-12-25T00:00:00Z/11
+Q52379756|P2317|"DJBF2"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G116661"|S1476|en:"DNV Vessel Register: Shanghai Express (IMO 9501368)"|S813|+2026-12-25T00:00:00Z/11
+Q52379756|P2317|"5LVY5"|S854|"https://vesselregister.dnv.com/vesselregister/details/G116661"|S1476|en:"DNV Vessel Register: Shanghai Express (IMO 9501368)"|S813|+2026-12-25T00:00:00Z/11
+Q52379756|P587|"218427000"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G116661"|S1476|en:"DNV Vessel Register: Shanghai Express (IMO 9501368)"|S813|+2026-12-25T00:00:00Z/11
+Q52379760|P532|Q1055|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G116662"|S1476|en:"DNV Vessel Register: Essen Express (IMO 9501370)"|S813|+2026-12-25T00:00:00Z/11
+Q52379760|P532|Q3748|S854|"https://vesselregister.dnv.com/vesselregister/details/G116662"|S1476|en:"DNV Vessel Register: Essen Express (IMO 9501370)"|S813|+2026-12-25T00:00:00Z/11
+Q52379760|P2317|"DCQP2"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G116662"|S1476|en:"DNV Vessel Register: Essen Express (IMO 9501370)"|S813|+2026-12-25T00:00:00Z/11
+Q52379760|P2317|"5LVY4"|S854|"https://vesselregister.dnv.com/vesselregister/details/G116662"|S1476|en:"DNV Vessel Register: Essen Express (IMO 9501370)"|S813|+2026-12-25T00:00:00Z/11
+Q52379760|P587|"218474000"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G116662"|S1476|en:"DNV Vessel Register: Essen Express (IMO 9501370)"|S813|+2026-12-25T00:00:00Z/11
+Q52380859|P532|Q12919|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/33778"|S1476|en:"DNV Vessel Register: Salahuddin (IMO 9708796)"|S813|+2026-12-25T00:00:00Z/11
+Q52380859|P532|Q3748|S854|"https://vesselregister.dnv.com/vesselregister/details/33778"|S1476|en:"DNV Vessel Register: Salahuddin (IMO 9708796)"|S813|+2026-12-25T00:00:00Z/11
+Q52380859|P2317|"V7HL5"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/33778"|S1476|en:"DNV Vessel Register: Salahuddin (IMO 9708796)"|S813|+2026-12-25T00:00:00Z/11
+Q52380859|P2317|"5LKX3"|S854|"https://vesselregister.dnv.com/vesselregister/details/33778"|S1476|en:"DNV Vessel Register: Salahuddin (IMO 9708796)"|S813|+2026-12-25T00:00:00Z/11
+Q52380859|P587|"538005840"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/33778"|S1476|en:"DNV Vessel Register: Salahuddin (IMO 9708796)"|S813|+2026-12-25T00:00:00Z/11
+Q52380864|P532|Q23800|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/33789"|S1476|en:"DNV Vessel Register: Bonn Express (IMO 9708813)"|S813|+2026-12-25T00:00:00Z/11
+Q52380864|P532|Q1055|S854|"https://vesselregister.dnv.com/vesselregister/details/33789"|S1476|en:"DNV Vessel Register: Bonn Express (IMO 9708813)"|S813|+2026-12-25T00:00:00Z/11
+Q52380864|P2317|"9HA3723"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/33789"|S1476|en:"DNV Vessel Register: Bonn Express (IMO 9708813)"|S813|+2026-12-25T00:00:00Z/11
+Q52380864|P2317|"DPAK"|S854|"https://vesselregister.dnv.com/vesselregister/details/33789"|S1476|en:"DNV Vessel Register: Bonn Express (IMO 9708813)"|S813|+2026-12-25T00:00:00Z/11
+Q52380864|P587|"229926000"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/33789"|S1476|en:"DNV Vessel Register: Bonn Express (IMO 9708813)"|S813|+2026-12-25T00:00:00Z/11
+Q52380871|P532|Q23800|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/33790"|S1476|en:"DNV Vessel Register: Al Dahna Express (IMO 9708825)"|S813|+2026-12-25T00:00:00Z/11
+Q52380871|P532|Q1055|S854|"https://vesselregister.dnv.com/vesselregister/details/33790"|S1476|en:"DNV Vessel Register: Al Dahna Express (IMO 9708825)"|S813|+2026-12-25T00:00:00Z/11
+Q52380871|P2317|"9HA3724"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/33790"|S1476|en:"DNV Vessel Register: Al Dahna Express (IMO 9708825)"|S813|+2026-12-25T00:00:00Z/11
+Q52380871|P2317|"DPAI"|S854|"https://vesselregister.dnv.com/vesselregister/details/33790"|S1476|en:"DNV Vessel Register: Al Dahna Express (IMO 9708825)"|S813|+2026-12-25T00:00:00Z/11
+Q52380871|P587|"229927000"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/33790"|S1476|en:"DNV Vessel Register: Al Dahna Express (IMO 9708825)"|S813|+2026-12-25T00:00:00Z/11
+Q52380873|P532|Q12919|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/33819"|S1476|en:"DNV Vessel Register: Rijeka Express (IMO 9708849)"|S813|+2026-12-25T00:00:00Z/11
+Q52380873|P532|Q1055|S854|"https://vesselregister.dnv.com/vesselregister/details/33819"|S1476|en:"DNV Vessel Register: Rijeka Express (IMO 9708849)"|S813|+2026-12-25T00:00:00Z/11
+Q52380873|P2317|"V7HL7"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/33819"|S1476|en:"DNV Vessel Register: Rijeka Express (IMO 9708849)"|S813|+2026-12-25T00:00:00Z/11
+Q52380873|P2317|"DFGA2"|S854|"https://vesselregister.dnv.com/vesselregister/details/33819"|S1476|en:"DNV Vessel Register: Rijeka Express (IMO 9708849)"|S813|+2026-12-25T00:00:00Z/11
+Q52380873|P587|"538005842"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/33819"|S1476|en:"DNV Vessel Register: Rijeka Express (IMO 9708849)"|S813|+2026-12-25T00:00:00Z/11
+Q52380873|P1093|153148|S854|"https://vesselregister.dnv.com/vesselregister/details/33819"|S1476|en:"DNV Vessel Register: Rijeka Express (IMO 9708849)"|S813|+2026-12-25T00:00:00Z/11
+Q52380879|P532|Q23800|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/33830"|S1476|en:"DNV Vessel Register: Al Muraykh (IMO 9708863)"|S813|+2026-12-25T00:00:00Z/11
+Q52380879|P532|Q1055|S854|"https://vesselregister.dnv.com/vesselregister/details/33830"|S1476|en:"DNV Vessel Register: Al Muraykh (IMO 9708863)"|S813|+2026-12-25T00:00:00Z/11
+Q52380879|P2317|"9HA3725"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/33830"|S1476|en:"DNV Vessel Register: Al Muraykh (IMO 9708863)"|S813|+2026-12-25T00:00:00Z/11
+Q52380879|P2317|"DPAN"|S854|"https://vesselregister.dnv.com/vesselregister/details/33830"|S1476|en:"DNV Vessel Register: Al Muraykh (IMO 9708863)"|S813|+2026-12-25T00:00:00Z/11
+Q52380879|P587|"229928000"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/33830"|S1476|en:"DNV Vessel Register: Al Muraykh (IMO 9708863)"|S813|+2026-12-25T00:00:00Z/11
+Q52380931|P532|Q12919|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/34186"|S1476|en:"DNV Vessel Register: Al Jmeliyah  (IMO 9732357)"|S813|+2026-12-25T00:00:00Z/11
+Q52380931|P532|Q1055|S854|"https://vesselregister.dnv.com/vesselregister/details/34186"|S1476|en:"DNV Vessel Register: Al Jmeliyah  (IMO 9732357)"|S813|+2026-12-25T00:00:00Z/11
+Q52380931|P587|"538005848"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/34186"|S1476|en:"DNV Vessel Register: Al Jmeliyah  (IMO 9732357)"|S813|+2026-12-25T00:00:00Z/11
+Q83489248|P532|Q1055|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G116666"|S1476|en:"DNV Vessel Register: Ulsan Express (IMO 9613020)"|S813|+2026-12-25T00:00:00Z/11
+Q83489248|P532|Q3748|S854|"https://vesselregister.dnv.com/vesselregister/details/G116666"|S1476|en:"DNV Vessel Register: Ulsan Express (IMO 9613020)"|S813|+2026-12-25T00:00:00Z/11
+Q83489252|P532|Q1055|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G116664"|S1476|en:"DNV Vessel Register: Leverkusen Express (IMO 9613006)"|S813|+2026-12-25T00:00:00Z/11
+Q83489252|P532|Q3748|S854|"https://vesselregister.dnv.com/vesselregister/details/G116664"|S1476|en:"DNV Vessel Register: Leverkusen Express (IMO 9613006)"|S813|+2026-12-25T00:00:00Z/11
+Q83489252|P2317|"DJDS2"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G116664"|S1476|en:"DNV Vessel Register: Leverkusen Express (IMO 9613006)"|S813|+2026-12-25T00:00:00Z/11
+Q83489252|P2317|"5LVB6"|S854|"https://vesselregister.dnv.com/vesselregister/details/G116664"|S1476|en:"DNV Vessel Register: Leverkusen Express (IMO 9613006)"|S813|+2026-12-25T00:00:00Z/11
+Q83489252|P1093|143262|S854|"https://vesselregister.dnv.com/vesselregister/details/G116664"|S1476|en:"DNV Vessel Register: Leverkusen Express (IMO 9613006)"|S813|+2026-12-25T00:00:00Z/11
+Q83489285|P2317|"VREH4"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/29514"|S1476|en:"DNV Vessel Register: Suape Express (IMO 9332858)"|S813|+2026-12-25T00:00:00Z/11
+Q83489285|P2317|"5LFL8"|S854|"https://vesselregister.dnv.com/vesselregister/details/29514"|S1476|en:"DNV Vessel Register: Suape Express (IMO 9332858)"|S813|+2026-12-25T00:00:00Z/11
+Q83490089|P532|Q12919|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/33777"|S1476|en:"DNV Vessel Register: Brussels Express (IMO 9708784)"|S813|+2026-12-25T00:00:00Z/11
+Q83490089|P532|Q1055|S854|"https://vesselregister.dnv.com/vesselregister/details/33777"|S1476|en:"DNV Vessel Register: Brussels Express (IMO 9708784)"|S813|+2026-12-25T00:00:00Z/11
+Q83490089|P2317|"V7HL4"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/33777"|S1476|en:"DNV Vessel Register: Brussels Express (IMO 9708784)"|S813|+2026-12-25T00:00:00Z/11
+Q83490089|P2317|"DIGO2"|S854|"https://vesselregister.dnv.com/vesselregister/details/33777"|S1476|en:"DNV Vessel Register: Brussels Express (IMO 9708784)"|S813|+2026-12-25T00:00:00Z/11
+Q83490285|P2317|"V7HK9"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/33818"|S1476|en:"DNV Vessel Register: Koper Express (IMO 9708837)"|S813|+2026-12-25T00:00:00Z/11
+Q83490285|P2317|"5LLA7"|S854|"https://vesselregister.dnv.com/vesselregister/details/33818"|S1476|en:"DNV Vessel Register: Koper Express (IMO 9708837)"|S813|+2026-12-25T00:00:00Z/11
+Q83490349|P532|Q1055|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G116658"|S1476|en:"DNV Vessel Register: New York Express (IMO 9501332)"|S813|+2026-12-25T00:00:00Z/11
+Q83490349|P532|Q3748|S854|"https://vesselregister.dnv.com/vesselregister/details/G116658"|S1476|en:"DNV Vessel Register: New York Express (IMO 9501332)"|S813|+2026-12-25T00:00:00Z/11
+Q83490349|P2317|"DIXJ2"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G116658"|S1476|en:"DNV Vessel Register: New York Express (IMO 9501332)"|S813|+2026-12-25T00:00:00Z/11
+Q83490349|P2317|"5LVY6"|S854|"https://vesselregister.dnv.com/vesselregister/details/G116658"|S1476|en:"DNV Vessel Register: New York Express (IMO 9501332)"|S813|+2026-12-25T00:00:00Z/11
+Q83490515|P2317|"V7HL6"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/33779"|S1476|en:"DNV Vessel Register: Warsaw Express (IMO 9708801)"|S813|+2026-12-25T00:00:00Z/11
+Q83490515|P2317|"DCOD2"|S854|"https://vesselregister.dnv.com/vesselregister/details/33779"|S1476|en:"DNV Vessel Register: Warsaw Express (IMO 9708801)"|S813|+2026-12-25T00:00:00Z/11
+Q83490690|P532|Q12919|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/34182"|S1476|en:"DNV Vessel Register: Al Mashrab (IMO 9732319)"|S813|+2026-12-25T00:00:00Z/11
+Q83490690|P532|Q3748|S854|"https://vesselregister.dnv.com/vesselregister/details/34182"|S1476|en:"DNV Vessel Register: Al Mashrab (IMO 9732319)"|S813|+2026-12-25T00:00:00Z/11
+Q83490690|P2317|"V7HL9"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/34182"|S1476|en:"DNV Vessel Register: Al Mashrab (IMO 9732319)"|S813|+2026-12-25T00:00:00Z/11
+Q83490690|P2317|"5LLM4"|S854|"https://vesselregister.dnv.com/vesselregister/details/34182"|S1476|en:"DNV Vessel Register: Al Mashrab (IMO 9732319)"|S813|+2026-12-25T00:00:00Z/11
+Q83490716|P2317|"D5JH7"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/35119"|S1476|en:"DNV Vessel Register: Valparaiso Express (IMO 9777589)"|S813|+2026-12-25T00:00:00Z/11
+Q83490716|P2317|"DJPZ2"|S854|"https://vesselregister.dnv.com/vesselregister/details/35119"|S1476|en:"DNV Vessel Register: Valparaiso Express (IMO 9777589)"|S813|+2026-12-25T00:00:00Z/11
+Q83490775|P1093|118945|S854|"https://vesselregister.dnv.com/vesselregister/details/35122"|S1476|en:"DNV Vessel Register: Guayaquil Express (IMO 9777620)"|S813|+2026-12-25T00:00:00Z/11
+Q83490789|P2317|"VQEN3"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/24936"|S1476|en:"DNV Vessel Register: Dublin Express (IMO 9232577)"|S813|+2026-12-25T00:00:00Z/11
+Q83490789|P2317|"ZCHC7"|S854|"https://vesselregister.dnv.com/vesselregister/details/24936"|S1476|en:"DNV Vessel Register: Dublin Express (IMO 9232577)"|S813|+2026-12-25T00:00:00Z/11
+Q83639111|P532|Q23800|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/34453"|S1476|en:"DNV Vessel Register: Aalborg Express (IMO 9736107)"|S813|+2026-12-25T00:00:00Z/11
+Q83639111|P532|Q1055|S854|"https://vesselregister.dnv.com/vesselregister/details/34453"|S1476|en:"DNV Vessel Register: Aalborg Express (IMO 9736107)"|S813|+2026-12-25T00:00:00Z/11
+Q83639111|P2317|"9HA3852"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/34453"|S1476|en:"DNV Vessel Register: Aalborg Express (IMO 9736107)"|S813|+2026-12-25T00:00:00Z/11
+Q83639111|P2317|"DGLM"|S854|"https://vesselregister.dnv.com/vesselregister/details/34453"|S1476|en:"DNV Vessel Register: Aalborg Express (IMO 9736107)"|S813|+2026-12-25T00:00:00Z/11
+Q83641276|P532|Q1055|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G114161"|S1476|en:"DNV Vessel Register: Budapest Express (IMO 9450430)"|S813|+2026-12-25T00:00:00Z/11
+Q83641276|P532|Q3748|S854|"https://vesselregister.dnv.com/vesselregister/details/G114161"|S1476|en:"DNV Vessel Register: Budapest Express (IMO 9450430)"|S813|+2026-12-25T00:00:00Z/11
+Q83649059|P1093|118945|S854|"https://vesselregister.dnv.com/vesselregister/details/35120"|S1476|en:"DNV Vessel Register: Callao Express (IMO 9777606)"|S813|+2026-12-25T00:00:00Z/11
+Q84186368|P532|Q12919|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/34183"|S1476|en:"DNV Vessel Register: Al Jasrah (IMO 9732321)"|S813|+2026-12-25T00:00:00Z/11
+Q84186368|P532|Q3748|S854|"https://vesselregister.dnv.com/vesselregister/details/34183"|S1476|en:"DNV Vessel Register: Al Jasrah (IMO 9732321)"|S813|+2026-12-25T00:00:00Z/11
+Q84186368|P2317|"V7HM2"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/34183"|S1476|en:"DNV Vessel Register: Al Jasrah (IMO 9732321)"|S813|+2026-12-25T00:00:00Z/11
+Q84186368|P2317|"5LIJ8"|S854|"https://vesselregister.dnv.com/vesselregister/details/34183"|S1476|en:"DNV Vessel Register: Al Jasrah (IMO 9732321)"|S813|+2026-12-25T00:00:00Z/11
+Q84225857|P532|Q1055|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G94310"|S1476|en:"DNV Vessel Register: Seoul Express (IMO 9193305)"|S813|+2026-12-25T00:00:00Z/11
+Q84225857|P532|Q3748|S854|"https://vesselregister.dnv.com/vesselregister/details/G94310"|S1476|en:"DNV Vessel Register: Seoul Express (IMO 9193305)"|S813|+2026-12-25T00:00:00Z/11
+Q84225857|P2317|"DHBN"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G94310"|S1476|en:"DNV Vessel Register: Seoul Express (IMO 9193305)"|S813|+2026-12-25T00:00:00Z/11
+Q84225857|P2317|"5LHX2"|S854|"https://vesselregister.dnv.com/vesselregister/details/G94310"|S1476|en:"DNV Vessel Register: Seoul Express (IMO 9193305)"|S813|+2026-12-25T00:00:00Z/11
+Q84254551|P532|Q12919|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/34181"|S1476|en:"DNV Vessel Register: Al Dhail (IMO 9732307)"|S813|+2026-12-25T00:00:00Z/11
+Q84254551|P532|Q3748|S854|"https://vesselregister.dnv.com/vesselregister/details/34181"|S1476|en:"DNV Vessel Register: Al Dhail (IMO 9732307)"|S813|+2026-12-25T00:00:00Z/11
+Q84254551|P2317|"V7HL8"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/34181"|S1476|en:"DNV Vessel Register: Al Dhail (IMO 9732307)"|S813|+2026-12-25T00:00:00Z/11
+Q84254551|P2317|"5LKT9"|S854|"https://vesselregister.dnv.com/vesselregister/details/34181"|S1476|en:"DNV Vessel Register: Al Dhail (IMO 9732307)"|S813|+2026-12-25T00:00:00Z/11
+Q84254551|P4519|157375U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/34181"|S1476|en:"DNV Vessel Register: Al Dhail (IMO 9732307)"|S813|+2026-12-25T00:00:00Z/11
+Q84254554|P532|Q12919|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/34184"|S1476|en:"DNV Vessel Register: Umm Qarn (IMO 9732333)"|S813|+2026-12-25T00:00:00Z/11
+Q84254554|P532|Q1055|S854|"https://vesselregister.dnv.com/vesselregister/details/34184"|S1476|en:"DNV Vessel Register: Umm Qarn (IMO 9732333)"|S813|+2026-12-25T00:00:00Z/11
+Q84254554|P2317|"V7HM3"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/34184"|S1476|en:"DNV Vessel Register: Umm Qarn (IMO 9732333)"|S813|+2026-12-25T00:00:00Z/11
+Q84254554|P2317|"DIKI2"|S854|"https://vesselregister.dnv.com/vesselregister/details/34184"|S1476|en:"DNV Vessel Register: Umm Qarn (IMO 9732333)"|S813|+2026-12-25T00:00:00Z/11
+Q84254554|P4519|157375U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/34184"|S1476|en:"DNV Vessel Register: Umm Qarn (IMO 9732333)"|S813|+2026-12-25T00:00:00Z/11
+Q84254557|P532|Q12919|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/34185"|S1476|en:"DNV Vessel Register: Milan Express (IMO 9732345)"|S813|+2026-12-25T00:00:00Z/11
+Q84254557|P532|Q1055|S854|"https://vesselregister.dnv.com/vesselregister/details/34185"|S1476|en:"DNV Vessel Register: Milan Express (IMO 9732345)"|S813|+2026-12-25T00:00:00Z/11
+Q84254557|P2317|"V7HM4"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/34185"|S1476|en:"DNV Vessel Register: Milan Express (IMO 9732345)"|S813|+2026-12-25T00:00:00Z/11
+Q84254557|P2317|"DINY2"|S854|"https://vesselregister.dnv.com/vesselregister/details/34185"|S1476|en:"DNV Vessel Register: Milan Express (IMO 9732345)"|S813|+2026-12-25T00:00:00Z/11
+Q84254557|P4519|157375U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/34185"|S1476|en:"DNV Vessel Register: Milan Express (IMO 9732345)"|S813|+2026-12-25T00:00:00Z/11
+Q84257942|Lhi|"Jakarta Express"
+Q84257942|Ahi|"RHL कॉनकॉर्डिया"
+Q84262197|P532|Q1055|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G114158"|S1476|en:"DNV Vessel Register: Sofia Express (IMO 9450404)"|S813|+2026-12-25T00:00:00Z/11
+Q84262197|P532|Q3748|S854|"https://vesselregister.dnv.com/vesselregister/details/G114158"|S1476|en:"DNV Vessel Register: Sofia Express (IMO 9450404)"|S813|+2026-12-25T00:00:00Z/11
+Q84262197|P2317|"DGZT2"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G114158"|S1476|en:"DNV Vessel Register: Sofia Express (IMO 9450404)"|S813|+2026-12-25T00:00:00Z/11
+Q84262197|P2317|"5LQE3"|S854|"https://vesselregister.dnv.com/vesselregister/details/G114158"|S1476|en:"DNV Vessel Register: Sofia Express (IMO 9450404)"|S813|+2026-12-25T00:00:00Z/11
+Q84262197|P587|"218366000"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G114158"|S1476|en:"DNV Vessel Register: Sofia Express (IMO 9450404)"|S813|+2026-12-25T00:00:00Z/11
+Q84262200|P532|Q1055|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G114160"|S1476|en:"DNV Vessel Register: Nagoya Express (IMO 9450428)"|S813|+2026-12-25T00:00:00Z/11
+Q84262200|P532|Q3748|S854|"https://vesselregister.dnv.com/vesselregister/details/G114160"|S1476|en:"DNV Vessel Register: Nagoya Express (IMO 9450428)"|S813|+2026-12-25T00:00:00Z/11
+Q84262200|P2317|"DGWD2"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G114160"|S1476|en:"DNV Vessel Register: Nagoya Express (IMO 9450428)"|S813|+2026-12-25T00:00:00Z/11
+Q84262200|P2317|"5LMU7"|S854|"https://vesselregister.dnv.com/vesselregister/details/G114160"|S1476|en:"DNV Vessel Register: Nagoya Express (IMO 9450428)"|S813|+2026-12-25T00:00:00Z/11
+Q84262711|Lhi|"Arica Express"
+Q84262711|Ahi|"RHL कॉन्स्टेंशिया"
+Q84262714|Lhi|"Mombasa Express"
+Q84262714|Ahi|"RHL कैलिडिटास"
+Q84264290|Lhi|"San Vicente Express"
+Q84264290|Ahi|"मोरोबे मुखिया"
+Q86059622|Lhi|"Matadi Express"
+Q86059622|Ahi|"भारतीय एक्सप्रेस"
