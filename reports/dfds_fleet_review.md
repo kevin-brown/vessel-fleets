@@ -2,7 +2,7 @@
 
 ## Run the batch
 
-`reports/next_quickstatements.txt` has 43 commands. The tables below assume it has been run. Send me the batch link afterwards.
+`reports/next_quickstatements.txt` has 47 commands. The tables below assume it has been run. Send me the batch link afterwards.
 
 ## Ships missing information
 
