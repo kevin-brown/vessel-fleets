@@ -17,15 +17,10 @@
 
 ## Ships that would benefit from an Equasis data pull
 
-Most useful first: a screenshot of the ship history page (names, flags and companies) settles more for the ships near the top. None of the 68 ships has a start date for its current flag on Wikidata, and 41 have no MMSI. The order counts what each ship still lacks, including an end date for a previous flag, and puts ships whose previous flag disagrees with VesselFinder higher. ITU MARS ship station records can supply an MMSI without a history pull, but give no dates.
+Most useful first: a screenshot of the ship history page (names, flags and companies) settles more for the ships near the top. None of the 63 ships has a start date for its current flag on Wikidata, and 36 have no MMSI. The order counts what each ship still lacks, including an end date for a previous flag. ITU MARS ship station records can supply an MMSI without a history pull, but give no dates.
 
 | Ship | IMO | Still needed | VesselFinder lead |
 |---|---|---|---|
-| HMM Dhaka | 9658458 | South Korea flag start date (from Singapore); date of current name; MMSI | flag 2022 May; name 2022 May (from Panama; Wikidata has Singapore) |
-| HMM Mongla | 9658446 | South Korea flag start date (from Singapore); date of current name; MMSI | flag 2023 May; name 2023 May (from Marshall Islands; Wikidata has Singapore) |
-| HMM Oakland | 9385013 | South Korea flag start date (from United Kingdom); date of current name; MMSI | flag 2021 Sep; name 2024 Sep (from Liberia; Wikidata has United Kingdom) |
-| HMM Bangkok | 9323510 | South Korea flag start date (from Panama); date of current name; MMSI | flag 2019 Aug; name 2024 Mar |
-| HMM Colombo | 9323508 | South Korea flag start date (from Panama); date of current name; MMSI | flag 2019 Aug; name 2025 Mar |
 | HMM Tacoma | 9385001 | South Korea flag start date (from Marshall Islands); date of current name; MMSI | flag 2024 Feb; name 2024 May |
 | HMM Cebu | 9312418 | South Korea flag start date (from Liberia); date of current name | flag 2024 Dec; name 2024 Dec |
 | HMM Davao | 9308675 | South Korea flag start date (from Thailand); date of current name | flag 2025 Jan; name 2025 Jan |
@@ -279,9 +274,18 @@ Run as [batch 91273](https://qs-dev.toolforge.org/batch/91273/): 260 lines on 26
 - **Korean Register:** moulded depth is taken from the rule dimensions (27.90 m), and its exact build dates replace the GISIS months for Aquamarine and Blessing. Blessing, Daon, Gaon and Garam also get their Korean names as labels.
 - **Not added:** existing draft and length values that differ slightly from the register, owners and managers.
 
-## Equasis batch for Hyundai Hongkong, pending
+## Equasis batch, pending
 
-`next_quickstatements.txt`, 6 lines, not yet run. From the Equasis ship history: United Kingdom flag July 2006 to December 2013, Cyprus from December 2013, the name from July 2006, MMSI, and service entry 27 July 2006 in place of an unreferenced year. The single-ship owner and the managers are not added.
+`next_quickstatements.txt`, 44 lines on six ships, not yet run. From Equasis ship histories.
+
+Hyundai Hongkong: United Kingdom flag July 2006 to December 2013, Cyprus from December 2013, the name from July 2006, MMSI, and service entry 27 July 2006 in place of an unreferenced year. The single-ship owner and the managers are not added.
+
+HMM Dhaka, Mongla, Oakland, Bangkok and Colombo:
+
+- **Flags and names** are dated to the month, each ending when the next begins. Old values that ended on an unknown date get the date.
+- **In-between flags:** Dhaka and Mongla also flew Panama, and Oakland Liberia, which Wikidata lacked.
+- **Marshall Islands** appears on Dhaka and Mongla only in months where another flag replaced it, so it is left out.
+- **MMSI** is added to all five. HMM as owner is already on Wikidata.
 
 ## Register batch 91405
 
