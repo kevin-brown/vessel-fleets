@@ -322,7 +322,8 @@ class WikidataOperatorSpider(scrapy.Spider):
 
         Skips deprecated statements and those with an end time (P582) that is in
         the past or unknown. Prefers the preferred rank, then the latest start
-        time (P580); undated statements sort before dated ones.
+        time (P580), then the newest reference date (P813 retrieved or P577
+        published); undated statements sort before dated ones.
         """
         today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
 
@@ -333,6 +334,13 @@ class WikidataOperatorSpider(scrapy.Spider):
                 elif snak.get("snaktype") == "somevalue":
                     yield ""  # known to exist, date unknown
 
+        def reference_dates(statement):
+            for reference in statement.get("references") or []:
+                for prop in ("P813", "P577"):
+                    for snak in (reference.get("snaks") or {}).get(prop, []):
+                        if snak.get("snaktype") == "value":
+                            yield snak["datavalue"]["value"]["time"].lstrip("+")[:10]
+
         current = [
             s for s in statements
             if s.get("rank") != "deprecated"
@@ -342,7 +350,11 @@ class WikidataOperatorSpider(scrapy.Spider):
         # max() keeps the first statement on ties.
         return max(
             current,
-            key=lambda s: (s.get("rank") == "preferred", max(times(s, "P580"), default="")),
+            key=lambda s: (
+                s.get("rank") == "preferred",
+                max(times(s, "P580"), default=""),
+                max(reference_dates(s), default=""),
+            ),
             default=None,
         )
 
