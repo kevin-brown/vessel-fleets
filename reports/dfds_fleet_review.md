@@ -4,6 +4,21 @@
 
 `reports/next_quickstatements.txt` has 50 commands. The tables below assume it has been run. Send me the batch link afterwards.
 
+## Ferry Site screenshots wanted
+
+The site blocks automated access. Listed most useful first. Full-size screenshots read best.
+
+| # | Ship | IMO | What the page may settle |
+|---|---|---|---|
+| 1 | Côte d'Opale | [9858321](https://www.ferry-site.dk/ferry.php?id=9858321&lang=en) | builder, yard number |
+| 2 | Luna Seaways | [9851048](https://www.ferry-site.dk/ferry.php?id=9851048&lang=en) | builder, yard number |
+| 3 | Sumela Seaways | [9356749](https://www.ferry-site.dk/ferry.php?id=9356749&lang=en) | current length |
+| 4 | Myra Seaways | [9422122](https://www.ferry-site.dk/ferry.php?id=9422122&lang=en) | current length |
+| 5 | Artemis Seaways | [9293428](https://www.ferry-site.dk/ferry.php?id=9293428&lang=en) | length (none on Wikidata) |
+| 6 | Côte des Dunes | [9232527](https://www.ferry-site.dk/ferry.php?id=9232527&lang=en) | builder |
+| 7 | Ark Germania | [9609952](https://www.ferry-site.dk/ferry.php?id=9609952&lang=en) | yard number |
+| 8 | Côte des Flandres | [9305843](https://www.ferry-site.dk/ferry.php?id=9305843&lang=en) | former owner MyFerryLink (the page may name a different company) |
+
 ## Ships missing information
 
 Values shown are already on Wikidata but have no source. Entries with no value are missing.
