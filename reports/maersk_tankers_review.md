@@ -13,7 +13,7 @@ The eight ships were checked on Equasis (screenshots of 24 December 2026). None 
 | 9682978, 9682980, 9682992 | [Effie](https://www.wikidata.org/wiki/Q117028803), [Elisabeth](https://www.wikidata.org/wiki/Q117028804) and [Eva Maersk](https://www.wikidata.org/wiki/Q117028805) | Renamed from BP names in 2020, Synergy Denmark as ISM manager, BP Shipping still listed as commercial manager. Maersk Tankers is not listed | A source naming these ships as operated by Maersk Tankers |
 | 9718064, 9718090 | CL Yingdu, CL Zhaoge | Maersk Tankers is commercial manager since November 2021. Leasing companies own them since January 2024 | Whether this is more than commercial management. Left on the list |
 
-**The three suezmaxes** are probably the ones in the 2019 deal under which Maersk Tankers [bareboat chartered 11 tankers](https://gcaptain.com/maersk-tankers-to-add-eleven-vessels-to-its-managed-fleet/) and hired them to BP for three years. The timing, builder country and BP history fit, but the article names no ships, so no operator statement is written.
+**The three suezmaxes** are probably the ones in the 2019 deal under which Maersk Tankers [bareboat chartered 11 tankers](https://gcaptain.com/maersk-tankers-to-add-eleven-vessels-to-its-managed-fleet/) and hired them to BP for three years. The timing, builder country and BP history fit, but the article names no ships. You accepted that match, so `reports/next_quickstatements.txt` adds Maersk Tankers as their operator from 2020.
 
 ### Settled
 
