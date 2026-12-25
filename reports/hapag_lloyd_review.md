@@ -1,50 +1,48 @@
 # Hapag-Lloyd fleet review (container line), 2026-12-25
 
-`data/wikidata/hapag_lloyd.csv` now has 97 ships (22 before batch 91461). The company reported [301 ships at end-2025](https://www.hapag-lloyd.com/content/dam/website/downloads/ir/HLAG_Investor_Report_FY_2025.pdf) (135 owned, 166 chartered).
+Batches 91461 and 91688 ran and verified. `data/wikidata/hapag_lloyd.csv` has 97 ships.
 
-Batch 91461 ran and verified (809 of 809 lines).
+The company's fleet pages (as of 30 September 2026) say 301 container ships. The names on them: 131 on its own list and 151 with charter certificates.
 
-## Follow-up batch: `next_quickstatements.txt` (278 lines)
+## Next batch: `next_quickstatements.txt` (1156 lines)
 
-- **MMSI:** adds or replaces numbers from ITU (75 ships checked) and VesselFinder (21), ending outdated ones.
-- **Renames:** Al Dahna Express to Salzburg Express, and Rio Barrow to Tonsberg.
-- **Flags:** Matadi Express from Gibraltar to Liberia, Tonsberg to Liberia, Buenos Aires Express to Germany.
-- **Call signs and ports:** replaces values left over from before a reflagging, and adds missing call signs.
-- **Tonnage and deadweight:** adds register values that differ by more than 1%, and removes one unsourced deadweight that was a container count.
-- **Labels:** moves labels in other languages off old names.
+- Adds Hapag-Lloyd as operator to 95 more ships from the fleet pages, creating 6 items.
+- Adds the company page as a source to the operator statement of the ships already listed.
+- Fills in names, flags, MMSI, call signs, owner and register particulars for the added ships.
+- Ends other current operators on 11 chartered ships, and ends Hapag-Lloyd's on Tonsberg (not on either list, and renamed).
+
+After it runs, the list should have about 191 ships.
 
 ## Judgement calls
 
-- **Salzburg Express:** ITU (updated 26 October 2026) and VesselFinder show the new name. DNV still says Al Dahna Express.
-- **Tonsberg:** renamed, so it has probably left Hapag-Lloyd. I did not end its operator statement, since a new name alone does not prove it.
-- **ITU before VesselFinder.** VesselFinder is used where ITU had no record or refused the request (HTTP 403 after about 80 lookups).
-- **Hudson Express:** the ITU record dates from 2021 (as Al Rawdah), so VesselFinder is used.
-- **Old values** end with an unknown date.
-- **Operator** is inferred from Hapag-Lloyd managing or owning the ship.
+- **Names:** where VesselFinder differs from the company page, VesselFinder wins: Alula is now Athens Express, Tayma is Zurich Express, Unayzah is Malmo Express, and Al Qibla is Al Qibla Express.
+- **IMO numbers** were matched by name through EU MRV, DNV, Wikidata and the Coast Guard, then checked against VesselFinder.
+- **Charter ships:** only those with "Express" names are included.
+- **Flags** of ships without a DNV record come from VesselFinder.
+- **FOS Express:** one Germany statement is removed and recreated with an end, keeping its reference.
 
 ## Questions
 
-### 1. Hapag-Lloyd's fleet list
+### 1. Charter certificate links
 
-Open https://www.hapag-lloyd.com in your browser, find the vessel fleet list (owned and chartered), and save or paste it here with IMO numbers.
+On https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html, open the browser console and run this, then paste the result here. Each link holds the IMO number.
 
-### 2. Equasis (optional): dates and MMSI
+```
+copy([...document.querySelectorAll('a[href*="vessel_certificates"]')].map(a=>a.href).join('\n'))
+```
 
-Name and flag history (https://www.equasis.org) would date the renames and reflaggings. Start with 9216999 (Tonsberg: is it still with Hapag-Lloyd?), 9708825, 9461051, 9229855, 9708813, 9332858, 9732345.
+### 2. Three own ships with no IMO number
 
-## Gaps left after this batch
+Humboldt Express, Iquique Express and Düsseldorf Express. Open each ship's page from the fleet list and paste the IMO number.
 
-- **No build year:** Rio de Janeiro Express 9508902, Montevideo Express 9520041, Buenos Aires Express 9932476.
-- **No gross tonnage or length:** Rio de Janeiro Express 9508902, Montevideo Express 9520041, Buenos Aires Express 9932476.
-- **No deadweight:** Hudson Express 9349564, Rio de Janeiro Express 9508902, Montevideo Express 9520041, Singapore Express 9543093, Buenos Aires Express 9932476.
-- **Container capacity:** not filled for any ship.
-- **Start dates:** no operator statement has one.
-- **Draught and beam** differ slightly from DNV on some ships. These may be different measures, so they are unchanged.
-- **Prague Express** has an old builder name that ends (2009) before it starts (2010).
-- **Chartered ships under other names** are not identified.
-- **Cautin and Cochrane** are not in MRV 2025. Nothing shows they left.
-- **Operator of Tonsberg** (9216999) is unconfirmed.
+### 3. Equasis (optional)
 
-## Held ships (IMO)
+Name and flag history (https://www.equasis.org) would date the renames and reflaggings.
 
-Algeciras Express 9227015, Cma Cgm Gulf Express 9239874, Antibes Express 9243186, Ontario Express 9290816, Quebec Express 9294836, Rio Grande Express 9301823, Chiquita Express 9304758, Chennai Express 9306158, Samskip Express 9323479, Atlantic Express 9330850, Canarias Express 9331191, Andalucia Express 9331206, Fos Express 9348699, Colorado Express 9349502, Delaware Express 9349514, Missouri Express 9349552, Kalahari Express 9400095, Nhava Sheva Express 9406738, Altamira Express 9407146, Mundra Express 9408865, Caucedo Express 9434931, Puerto Limon Express 9434943, Santa Marta Express 9446104, Rome Express 9447861, Manzanillo Express 9520039, Itajai Express 9520053, Livorno Express 9610157, Detroit Express 9610169, Mediterranean Express 9622019, Genoa Express 9626041, Barcelona Express 9626053, Yokohama Express 9630418, Colombia Express 9635664, Nicaragua Express 9635676, Panama Express 9641223, Los Angeles Express 9665633, Charleston Express 9665645, Houston Express 9667150, Atlanta Express 9667162, Mexico Express 9686900, Jamaica Express 9686912, Bremerhaven Express 9723253, Istanbul Express 9723277, Mersin Express 9740653, Izmit Express 9740665, Gemlik Express 9751107, Vung Tau Express 9767998, Laem Chabang Express 9768007, Haiphong Express 9778129, Buenaventura Express 9932488, Paris Express 9447902, Ain Snan Express 9525869, Alula Express 9525883, Tayma Express 9525895, Al Qibla Express 9525924, Xiamen Express 9630420, Norfolk Express 9665592, Baltimore Express 9665621, Vancouver Express 9667186, Nansha Express 9778131, Parana Express 9793909, Santa Catarina Express 9793911, Aliaga Express 9751092
+## Gaps
+
+- **68 charter ships held** until question 1 (likely IMO in brackets): Acastos (9973004), Amalthea (9397913), Api Bhum (9292149), As Carelia (9309409), As Claudia (9330549), As Cypria (9315812), As Penelope (9294537), Cali (9631101), Cape Altius (9848730), Cape Bruno (9950076), Cape Byron (9950090), Cape Corfu (9857432), Cape Pioneer (9719874), Cape Sable (9950131), Cape Scott (9950117), Cape Skagen (9969857), Cape Spencer (9950129), Czech (9723241), Dimitra C (9250995), Durande (1025540), Elbmaster (1127582), Elbmoon (9359258), Elbocean (9387425), Esl Khor Fakkan (9406738), Esl Mundra (9200706), Euphrates (9694567), Express Argentina (9443011), Gh Foehn (9377559), Green Bay (9983437), Green Hope (9629160), Ionikos (9397614), Ipios (9359117), Irenes Remedy (9315850), Irenes Reward (9964168), Irenes Rule (9953561), Irenes Wisdom (9953391), Little Athina (9980368), Little Emma (9980356), Lori (9631125), Maliakos (9464247), Matilde A (9292448), Merkur Fjord (9620607), Navios Constellation (9408877), Navios Unison (9408853), Nordia (9423035), Osaka (9670834), Page (9215660), Santa Vanessa (9295361), Santa Viola (9295373), Seaspan Amazon (9630391), Seaspan Emissary (9407158), Seaspan Empire (9407160), Seaspan Ganges (9630365), Seaspan Lumaco (9443487), Seaspan Thames (9630377), Seaspan Yangtze (9630389), Seaspan Zambezi (9630406), Spectrum N (9429314), Spica J (9355460), Stadt Dresden (9320049), Stephanie C (9694531), Venetia (9400203), W Kampala (9215311), W Klaipeda (9211482), W Kyrenia (9211494), Wide India (9698252), Wide Juliet (9698264), Wieland (9654464).
+- **23 names with no IMO number:** Cape Town Express, Cusco Express, Dammam Express, Düsseldorf Express, Espirito Santo Express, Humboldt Express, Iquique Express, Kartika, Little Concert, Little Grace, Marti Link, Nordatlantic, Nordbaltic, Nordseraphina, Salvador Express, Sao Paulo Express, Savannah, Seaspan Rio De Janeiro, Subic Bay Express, Tss Amber, Tw Poorna, Ulanga, Velika.
+- **The fleet pages lag renames.** They still show Al Dahna, Al Nefud, Al Murabba, Linah, Afif and Tihama.
+- **Added ships without a full DNV record**, so without builder or dimensions: Ain Snan Express 9525869, Alula 9525883, Al Qibla 9525924, Al Riffa 9525912, Jebel Ali 9525936, Tayma 9525895, Tangier Express 9525900, Umm Salal 9525857, Unayzah 9525871, Maipo 9400083, Mehuin 9400100, Kalahari Express 9400095, Al Manamah 9349538, Al Safat 9349497, Jazan 9349540, Missouri Express 9349552, Delaware Express 9349514, Colorado Express 9349502, Quebec Express 9294836, Ontario Express 9290816, Chacabuco 9295957, Cabinda Express 9578347, Algeciras Express 9227015, Antibes Express 9243186, Brisbane Express 1071977, Buenaventura Express 9932488, Cat Lai Express 9555230, Chennai Express 9306158, Colombia Express 9635664, Costa Rica Express 9641235, Fos Express 9348699, Hazira Express 9301809, Itajai Express 9520053, Long Beach Express 9348675, Manzanillo Express 9520039, Mirador Express 9243174, Mundra Express 9408865, Nicaragua Express 9635676, Panama Express 9641223, Parana Express 9793909, Port Kelang Express 9294874, Puerto Limon Express 9434943, Rio Grande Express 9301823, Santa Catarina Express 9793911, Santa Marta Express 9446104, Seattle Express 9348687.
+- **Container capacity and operator start dates** are not filled.
