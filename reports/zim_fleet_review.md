@@ -10,9 +10,9 @@ On all 45, the English label, official name, current flag and ZIM operator state
 
 ## Follow-up batch
 
-`reports/next_quickstatements.txt` has 104 commands for what the audit found:
+`reports/next_quickstatements.txt` has 92 commands for what the audit found:
 
-- **Old names in other languages:** Norwegian, German, Papiamento and Hindi labels still showed former names. The Hindi spellings are my own transliterations, so check them if you read Hindi.
+- **Old names in other languages:** Norwegian, German and Papiamento labels still showed former names.
 - **Home ports:** ZIM Australia, ZIM New Zealand and ZIM Asia still showed Singapore or Majuro, and ZIM Virginia had none. Sources for Monrovia are also added to Tianjin, Antwerp, Ningbo and San Diego. All from EU MRV.
 - **Conflicting figures:** sourced figures that differ from Wikidata's, listed below.
 - **Coast Guard particulars:** length, beam, tonnage, build year and some references the earlier batch missed.
@@ -50,6 +50,7 @@ Also open:
 - **Start dates:** only ZIM China and ZIM America have a dated current official name, and only ZIM China a date for when ZIM began operating it. Old flags and names are ended with an unknown date.
 - **ZIM Virginia:** ITU returned no record by IMO, name or call sign, so its call sign and MMSI stay unconfirmed.
 - **Four Star:** it also has ended flag and name statements still ranked preferred, so plain queries return them. I have not changed ranks.
+- **Hindi labels:** ZIM Asia, ZIM Pacific, Vela, Antwerp, Ningbo and San Diego still show former names in Hindi. They are unchanged, as I have no source for the Hindi spellings of the new names.
 - **Owners:** left out on purpose, as the registers name single-ship or leasing companies.
 
 ### Figures that disagree
