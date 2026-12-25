@@ -1,36 +1,900 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
-Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Federica,8715869,,Panama,,,1990,,,294.12,52181,,,https://www.wikidata.org/wiki/Q95688917
-Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Nederland,8918954,,Panama,,,1992,,,237,37071,,,https://www.wikidata.org/wiki/Q31198397
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Serena,1013169,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922508
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Eliana,1013171,,Liberia,,,,,,,107062,,,https://www.wikidata.org/wiki/Q142935801
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Emilia,1013183,,Liberia,,,,,,,107062,,,https://www.wikidata.org/wiki/Q142935803
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Leila,1016654,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922509
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Insa,1016666,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922510
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Edna,1016680,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922511
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Adele,1016692,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922513
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Samia,1016707,,Liberia,,,,,,,107062,,,https://www.wikidata.org/wiki/Q142935804
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Zivana,1016719,,Liberia,,,,,,,107062,,,https://www.wikidata.org/wiki/Q142935805
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Migsan,1016721,,Liberia,,,,,,,107062,,,https://www.wikidata.org/wiki/Q142935807
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Maria Renata,1031147,,Liberia,,,,,,,95465,,,https://www.wikidata.org/wiki/Q142935808
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Maria Laura,1031159,,Liberia,,,,,,,95465,,,https://www.wikidata.org/wiki/Q142935809
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Maria Marilyn X,1031173,,Liberia,,,,,,,95465,,,https://www.wikidata.org/wiki/Q142935810
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Stella M X,1031185,,Liberia,,,,,,,95465,,,https://www.wikidata.org/wiki/Q142935811
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Leticia X,1031197,,Liberia,,,,,,,95528,,,https://www.wikidata.org/wiki/Q142935812
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Clelia X,1031214,,Portugal,,,,,,,95528,,,https://www.wikidata.org/wiki/Q142935813
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Licia X,1031226,,Portugal,,,,,,,95528,,,https://www.wikidata.org/wiki/Q142935814
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Ilana X,1031238,,Liberia,,,,,,,95698,,,https://www.wikidata.org/wiki/Q142935816
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Florence XV,1075911,,Liberia,,,,,,,140436,,,https://www.wikidata.org/wiki/Q142935817
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Maria Laura II,8616520,,Panama,,,1988,,,228.85,36389,,,https://www.wikidata.org/wiki/Q83640525
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Sabrina III,8714205,356101000,Panama,,,1989,,,242,35598,,,https://www.wikidata.org/wiki/Q6717746
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Colombo V,8715857,351356000,Panama,,,1990,,,294.12,52181,,,https://www.wikidata.org/wiki/Q52333814
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Santhya III,8913411,,Liberia,,,1991,,,237.00,,,,https://www.wikidata.org/wiki/Q83651721
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Shannon III,8913423,,Panama,,,1991,,,237,37071,,,https://www.wikidata.org/wiki/Q83652736
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Atlantic III,8913447,,Liberia,,,1991,,,237.00,37071,,,https://www.wikidata.org/wiki/Q83626630
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Eloise,8917778,,Liberia,,,1991,,,240.77,37902,44541,,https://www.wikidata.org/wiki/Q86085398
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Nederland III,8918954,,Panama,,,1992,,,237,37071,,,https://www.wikidata.org/wiki/Q31198397
 Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Mandy III,8918966,,Panama,,,1993,,,237.00,,,,https://www.wikidata.org/wiki/Q83631525
 Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Suez,8918978,,Panama,,,1993,,,237.00,,,,https://www.wikidata.org/wiki/Q83641777
-Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Martina,9060637,,Panama,,,1993,,,,,,,https://www.wikidata.org/wiki/Q101045602
-Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Messina,9074042,,Liberia,,,1995,,,,,,,https://www.wikidata.org/wiki/Q101827077
-Mediterranean Shipping Company,Mediterranean Shipping Company,Celina Star,9210086,,Liberia,,,2001,,,243.00,37113,,,https://www.wikidata.org/wiki/Q83637122
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Jordan III,8918980,,Liberia,,,1993,,,237,37071,,,https://www.wikidata.org/wiki/Q83487979
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Jenny II,9000742,710045000,Madeira,,,1995,,,200.05,28397,,,https://www.wikidata.org/wiki/Q52338448
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Tasmania III,9008574,,Liberia,,,1993,,,,,,,https://www.wikidata.org/wiki/Q116569983
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Oran III,9008603,355028000,Liberia,,,1993,,,216,34231,,,https://www.wikidata.org/wiki/Q52338629
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Shaula,9036002,,Liberia,,,1992,,,275.04,51836,,,https://www.wikidata.org/wiki/Q83647804
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Roberta V,9038907,,Liberia,,,1993,,,294.00,53815,,,https://www.wikidata.org/wiki/Q83571011
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Joy,9039250,,Panama,,,1992,,,202.00,30567,,,https://www.wikidata.org/wiki/Q83632284
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Krittika,9051507,,Panama,,,1994,,,202,30971,,,https://www.wikidata.org/wiki/Q83637658
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Martina,9060637,351738000,Panama,,,1993,,,,37398,,,https://www.wikidata.org/wiki/Q101045602
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Monica III,9060649,,Liberia,,,1993,,,243.3,37398,,,https://www.wikidata.org/wiki/Q83652558
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Hina,9062984,636017056,Liberia,,,1994,,,187,23540,30328,,https://www.wikidata.org/wiki/Q117049815
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Mila 3,9062996,636017055,Liberia,,,1995,,,187,23540,30600,,https://www.wikidata.org/wiki/Q117049816
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Eleonora III,9064750,,Panama,,,1994,,,,28892,,,https://www.wikidata.org/wiki/Q110376129
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Polaris,9074042,,Liberia,,,1995,,,,,,,https://www.wikidata.org/wiki/Q101827077
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Nita,9084607,,Liberia,,,1996,,,166.62,15859,20100,,https://www.wikidata.org/wiki/Q83631536
+Mediterranean Shipping Company,Mediterranean Shipping Company,Kure,9085522,240722000,Liberia,,,1996,,,318,81488,,,https://www.wikidata.org/wiki/Q52341263
+Mediterranean Shipping Company,Mediterranean Shipping Company,Kotka,9085534,,Liberia,,,1996,,,318.24,81488,90457,,https://www.wikidata.org/wiki/Q84265172
+Mediterranean Shipping Company,Mediterranean Shipping Company,Kleven,9085546,,Liberia,,,1996,,,318.24,81488,,,https://www.wikidata.org/wiki/Q83648434
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Mediterranean III,9102710,,Panama,,,1995,,,,,,,https://www.wikidata.org/wiki/Q101830359
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Canberra III,9102722,,Panama,,,1995,,,202.8,29181,,,https://www.wikidata.org/wiki/Q83638080
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Don Giovanni,9102746,,Liberia,,,1996,,,202.8,29181,41590,,https://www.wikidata.org/wiki/Q84265627
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Brianna V,9103685,,Panama,,,1996,,,293.00,51931,,,https://www.wikidata.org/wiki/Q83631048
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Tiana F,9108398,636020919,Liberia,,,1996,,,158,14241,18423,,https://www.wikidata.org/wiki/Q117049818
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Samantha VI,9110377,356249000,Liberia,,,1996,,,274.67,64054,,,https://www.wikidata.org/wiki/Q83631976
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Katyayni VI,9110389,351675000,Panama,,,1996,,,275,64054,,,https://www.wikidata.org/wiki/Q52342937
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Dymphna VI,9110391,373517000,Liberia,,,1996,,,274.67,64054,,,https://www.wikidata.org/wiki/Q83603789
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Japan III,9110975,371443000,Liberia,,,1996,,,243,37518,,,https://www.wikidata.org/wiki/Q52342974
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Claudia,9113446,,Liberia,,,1996,,,159.08,14473,18335,,https://www.wikidata.org/wiki/Q84265505
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Sena,9116369,,Liberia,,,1996,,,201.53,30280,35966,,https://www.wikidata.org/wiki/Q84265474
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Unite VI,9116589,,Liberia,,,1996,,,285.00,69218,,,https://www.wikidata.org/wiki/Q83632551
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Domna X,9120841,,Liberia,,,1997,,,346.98,92198,,,https://www.wikidata.org/wiki/Q83487452
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Fie X,9120853,,Liberia,,,1997,,,,92198,,,https://www.wikidata.org/wiki/Q110785231
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Korea III,9123154,,Liberia,,,1996,,,242.8,37518,42980,,https://www.wikidata.org/wiki/Q83600594
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Alabama III,9123166,,Panama,,,1996,,,242.8,37518,42966,,https://www.wikidata.org/wiki/Q84265494
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Imma III,9124366,,Panama,,,1996,,,201.47,30280,35980,,https://www.wikidata.org/wiki/Q84265551
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Carla III,9124512,,Liberia,,,1997,,,192.29,31730,,,https://www.wikidata.org/wiki/Q83489233
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Izmir F,9127021,,Liberia,,,1996,,,157.15,12029,,,https://www.wikidata.org/wiki/Q83630907
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Himanshi II,9127540,,Liberia,,,1997,,,188.12,23896,30600,,https://www.wikidata.org/wiki/Q84265695
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Janis 3,9134490,,Liberia,,,1997,,,205.72,24053,,,https://www.wikidata.org/wiki/Q83641429
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Bridge,9138783,212184000,Cyprus,,,1998,,,182.6,21104,12350,,https://www.wikidata.org/wiki/Q7276528
+Mediterranean Shipping Company,Mediterranean Shipping Company,Sardinia,9138800,345040012,Cyprus,,,2004,,,182.771,21171,12350,,https://www.wikidata.org/wiki/Q848194
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Polo II,9139086,563132000,Liberia,,,2002,,,184.70,16661,,,https://www.wikidata.org/wiki/Q52344624
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Rebecca III,9139505,,Liberia,,,1997,,,242.81,37579,,,https://www.wikidata.org/wiki/Q83646039
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Yuvika V,9141285,,Liberia,,,1997,,,294.13,53324,,,https://www.wikidata.org/wiki/Q83570288
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Rochelle V,9141297,,Liberia,,,1997,,,294.13,53324,,,https://www.wikidata.org/wiki/Q83637555
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Riona,9144134,,Liberia,,,1998,,,183.87,16801,23026,,https://www.wikidata.org/wiki/Q83492955
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Yukta X,9146467,219145000,Liberia,,,1998,,,261.20,92198,,,https://www.wikidata.org/wiki/Q2371487
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Vilda X,9146479,,Liberia,,,1998,,,346.98,91560,,,https://www.wikidata.org/wiki/Q83490143
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Sao Paulo V,9147071,,Liberia,,,1998,,,294.12,53324,63537,,https://www.wikidata.org/wiki/Q84265694
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Suparna F,9147227,,Panama,,,1999,,,146,9528,,,https://www.wikidata.org/wiki/Q3496302
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Nadriely,9149328,,Liberia,,,1998,,,208.11,25608,,,https://www.wikidata.org/wiki/Q83632138
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Gianna III,9152856,,Panama,,,1998,,,201.56,30280,35848,,https://www.wikidata.org/wiki/Q83601879
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Giovanna VII,9153850,477711600,Liberia,,,1998,,,285,80942,94769,,https://www.wikidata.org/wiki/Q117018358
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Positano III,9154191,,Liberia,,,1997,,,208,25713,34083,,https://www.wikidata.org/wiki/Q84265722
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Ishyka III,9154206,,Liberia,,,1997,,,208,25713,,,https://www.wikidata.org/wiki/Q83640885
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Capri,9154220,,Liberia,,,1998,,,208,25713,34051,,https://www.wikidata.org/wiki/Q84265725
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Maria Pia,9155107,,Panama,,,1997,,,196.00,29115,,,https://www.wikidata.org/wiki/Q83607957
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Dar Es Salaam III,9158525,,Liberia,,,1999,,,207.39,25637,33751,,https://www.wikidata.org/wiki/Q84265712
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Dhantia F,9160982,636020811,Liberia,,,1999,,,149,9978,12012,,https://www.wikidata.org/wiki/Q117049820
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Paola,9161297,,Liberia,,,1998,,,242.83,37579,42960,,https://www.wikidata.org/wiki/Q84265755
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Sky II,9162277,,Liberia,,,1999,,,183.71,21583,30135,,https://www.wikidata.org/wiki/Q84265729
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Asli II,9162631,,Liberia,,,2000,,,217.11,24836,22898.46,,https://www.wikidata.org/wiki/Q83487973
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Lea II,9162643,636018325,Liberia,,,2000,,,217,24836,23825,,https://www.wikidata.org/wiki/Q117049821
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Alix 3,9166651,,Liberia,,,1998,,,199.93,25499,,,https://www.wikidata.org/wiki/Q83638347
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Aby X,9166778,219791000,Liberia,,,1999,,,346,92198,110387,,https://www.wikidata.org/wiki/Q117020302
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Ellen X,9166780,,Liberia,,,1999,,,346.98,92198,,,https://www.wikidata.org/wiki/Q7563613
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Floriana VI,9168831,,Liberia,,,1999,,,285,69246,,,https://www.wikidata.org/wiki/Q83647018
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Unific VI,9168843,564071000,Liberia,,,1999,,,285,69246,,,https://www.wikidata.org/wiki/Q52346011
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Ursula VI,9168867,,Panama,,,1999,,,285.00,69246,,,https://www.wikidata.org/wiki/Q83644912
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Edith II,9169029,,Liberia,,,1998,,,215.98,25219,,,https://www.wikidata.org/wiki/Q83488727
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Marylena II,9169031,,Liberia,,,1998,,,215.98,25219,23487.1,,https://www.wikidata.org/wiki/Q83487983
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Caitlin II,9169043,,Liberia,,,1998,,,215.98,25219,23487.1,,https://www.wikidata.org/wiki/Q84265766
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Adriana II,9169055,,Liberia,,,1998,,,215.98,25219,23487.1,,https://www.wikidata.org/wiki/Q83487971
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Mia Summer II,9169067,,Liberia,,,1999,,,215.98,25219,23487.1,,https://www.wikidata.org/wiki/Q83490531
+Mediterranean Shipping Company,Mediterranean Shipping Company,Msc Annick,9169122,372098000,Liberia,,,1998,,,260,40306,,,https://www.wikidata.org/wiki/Q52346030
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Unity VI,9169158,,Liberia,,,,,,,69246,,,https://www.wikidata.org/wiki/Q142935834
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Wind II,9173135,,Liberia,,,1999,,,183.65,21583,30046,,https://www.wikidata.org/wiki/Q84265786
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Shivalika III,9179828,,Liberia,,,1999,,,208.28,25705,33843,,https://www.wikidata.org/wiki/Q84265797
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Sheila F,9180968,,Panama,,,1999,,,149.5,12396,16211,,https://www.wikidata.org/wiki/Q84266051
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Ingrid,9181651,,Panama,,,1999,,,294.06,53208,,,https://www.wikidata.org/wiki/Q83589833
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Matilde V,9181663,353719000,Panama,,,1999,,,294,53208,,,https://www.wikidata.org/wiki/Q52346744
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Sarah V,9181675,,Liberia,,,2000,,,294.00,53208,,,https://www.wikidata.org/wiki/Q83607929
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Masha 3,9188219,,Madeira,,,1998,,,183.63,21583,30029,,https://www.wikidata.org/wiki/Q84265803
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Tasman VI,9189342,232965000,Liberia,,,2000,,,278,66526,,,https://www.wikidata.org/wiki/Q52347119
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Matera VI,9189354,232613000,Liberia,,,2000,,,278,66526,,,https://www.wikidata.org/wiki/Q52347133
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Tavvishi VI,9189366,246491000,Liberia,,,2000,,,278,66526,,,https://www.wikidata.org/wiki/Q52347144
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Ada F,9190119,,Panama,,,2000,,,139.86,9772,12342,,https://www.wikidata.org/wiki/Q83637381
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Cheryl 3,9194866,,Liberia,,,1999,,,207.4,25630,33700,,https://www.wikidata.org/wiki/Q84257874
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC York VII,9196838,636018964,Liberia,,,2000,,,304.16,74661,,,https://www.wikidata.org/wiki/Q83488382
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Alma VII,9196852,477318400,Liberia,,,2000,,,304,74586,81556,,https://www.wikidata.org/wiki/Q117021388
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Michigan VII,9196864,,Liberia,,,2000,,,304.00,74583,,,https://www.wikidata.org/wiki/Q83488480
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Illinois VII,9197545,,Liberia,,,2000,,,303.98,74583,,,https://www.wikidata.org/wiki/Q83493563
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Chiara X,9198587,,Liberia,,,2000,,,346.98,92198,,,https://www.wikidata.org/wiki/Q83488089
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Sydney VI,9200677,636092888,Liberia,,,1999,,,278.91,66278,68824,,https://www.wikidata.org/wiki/Q117021848
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Darwin VI,9200689,,Liberia,,,1999,,,278.82,66278,,,https://www.wikidata.org/wiki/Q83631888
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Diego,9202649,357106000,Panama,,,1999,,,260,40631,,,https://www.wikidata.org/wiki/Q52349248
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Regina,9202651,,Panama,,,1999,,,259.54,40631,56880,,https://www.wikidata.org/wiki/Q84265818
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Gina,9202663,357542000,Panama,,,1999,,,259,40631,56904,,https://www.wikidata.org/wiki/Q117049822
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Malena III,9203538,538004019,Liberia,,,2000,,,207,25294,,,https://www.wikidata.org/wiki/Q52349323
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Belle,9203904,,Panama,,,1998,,,148.58,12004,14065,,https://www.wikidata.org/wiki/Q84265742
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Aniello,9203942,357506000,Panama,,,2000,,,259,40631,56903,,https://www.wikidata.org/wiki/Q117049823
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Sandra,9203954,,Panama,,,2000,,,273.70,43575,,,https://www.wikidata.org/wiki/Q83570274
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Star R,9210050,,Liberia,,,2000,,,243.15,37113,40017,,https://www.wikidata.org/wiki/Q84264317
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Glory R,9210062,,Liberia,,,2000,,,243.15,37113,,,https://www.wikidata.org/wiki/Q83640861
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Capucine R,9210086,,Liberia,,,2001,,,243.00,37113,,,https://www.wikidata.org/wiki/Q83637122
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Sines R,9210098,,Liberia,,,2001,,,243.12,37113,39978,,https://www.wikidata.org/wiki/Q84264325
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Rachel F,9212010,538005064,Liberia,,,2000,,,158.7,14278,15317,,https://www.wikidata.org/wiki/Q84265891
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Ruth F,9212034,,Liberia,,,2000,,,158.72,14278,,,https://www.wikidata.org/wiki/Q83632226
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Nicole X,9214898,563084700,Liberia,,,2000,,,346,92198,110387,,https://www.wikidata.org/wiki/Q117022850
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Jasmine X,9214903,563084600,Liberia,,,2000,,,346,92198,110387,,https://www.wikidata.org/wiki/Q117022852
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Jessenia R,9215672,,Liberia,,,2001,,,257.33,40085,,,https://www.wikidata.org/wiki/Q105215008
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Lana IV,9215696,,Liberia,,,2001,,,257.37,40085,51087,,https://www.wikidata.org/wiki/Q83488706
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Elizabeth III,9215892,636020953,Liberia,,,2001,,,210,26718,34677,,https://www.wikidata.org/wiki/Q117049824
+Mediterranean Shipping Company,Mediterranean Shipping Company,Luebeck,9216092,,Liberia,,,2001,,,154,13764,16794,,https://www.wikidata.org/wiki/Q84264995
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Panaya,9217565,,Liberia,,,2000,,,183.98,16803,22967,,https://www.wikidata.org/wiki/Q84265900
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Polonia III,9219379,,Liberia,,,2003,,,220,35881,,,https://www.wikidata.org/wiki/Q52350176
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Helena III,9219393,,Panama,,,2003,,,220.35,35824,42062,,https://www.wikidata.org/wiki/Q84265956
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Denisse X,9219795,,Liberia,,,2000,,,346.98,92198,,,https://www.wikidata.org/wiki/Q83487518
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Somya III,9220328,,Liberia,,,2001,,,207.33,25361,33937,,https://www.wikidata.org/wiki/Q84265906
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Akiteta II,9220847,,Liberia,,,2002,,,195,26061,,,https://www.wikidata.org/wiki/Q52350302
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Avya II,9220859,,Liberia,,,2002,,,195.6,26061,30453,,https://www.wikidata.org/wiki/Q83608590
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Qingdao F,9221059,636090758,Panama,,,2001,,,170,15988,,,https://www.wikidata.org/wiki/Q52350344
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Kerry VII,9221815,,Liberia,,,2001,,,300.00,72760,,,https://www.wikidata.org/wiki/Q83642384
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Sophie VII,9221827,,Liberia,,,2001,,,300.00,72760,,,https://www.wikidata.org/wiki/Q83641334
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Samu,9222106,,Liberia,,,2001,,,207.00,30047,,,https://www.wikidata.org/wiki/Q83640873
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Andriana III,9222120,,Liberia,,,2001,,,210.00,26582,,,https://www.wikidata.org/wiki/Q83632277
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Brasilia VII,9222273,211378810,Liberia,,,2001,,,300,73172,,,https://www.wikidata.org/wiki/Q2931713
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Suape VII,9222285,211378830,Liberia,,,2001,,,300,73172,,,https://www.wikidata.org/wiki/Q52350391
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Petra,9222302,636014644,Liberia,,,2001,,,300,73157,,,https://www.wikidata.org/wiki/Q52350400
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Sun F,9223904,209141000,Panama,,,2003,,,143,,17451,,https://www.wikidata.org/wiki/Q52350496
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Shirley II,9224049,,Liberia,,,2000,,,188.09,23652,,,https://www.wikidata.org/wiki/Q83640903
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Rhiannon II,9224051,636017023,Liberia,,,2001,,,188,23652,29840,,https://www.wikidata.org/wiki/Q117049825
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Cairo IV,9224324,,Liberia,,,2001,,,259.00,39941,,,https://www.wikidata.org/wiki/Q83631916
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Jeanne IV,9224336,538005686,Liberia,,,2001,,,260,39941,50954,,https://www.wikidata.org/wiki/Q117023019
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Singapore IV,9224348,538005649,Liberia,,,2002,,,260,39941,,,https://www.wikidata.org/wiki/Q52350522
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Ida II,9224946,,Liberia,,,2001,,,195.6,26050,30442,,https://www.wikidata.org/wiki/Q84258373
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Zambezi II,9224958,,Liberia,,,2001,,,195.6,26050,30442,,https://www.wikidata.org/wiki/Q84258381
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Silver II,9225249,538090564,Liberia,,,2002,,,185,27828,37548,,https://www.wikidata.org/wiki/Q117023038
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Haiti II,9225251,,Liberia,,,2002,,,185.5,,37450,,https://www.wikidata.org/wiki/Q83645167
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Laura,9225665,,Panama,,,2002,,,300.00,75590,,,https://www.wikidata.org/wiki/Q83628485
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Luisa,9225677,,Panama,,,2002,,,299.99,75590,85927,,https://www.wikidata.org/wiki/Q84265953
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Keta II,9225782,,Liberia,,,2003,,,195.6,26061,30450,,https://www.wikidata.org/wiki/Q83600560
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Kuwait III,9226413,,Liberia,,,2001,,,208.31,25703,33715,,https://www.wikidata.org/wiki/Q83578915
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Melissa,9226918,,Panama,,,2002,,,304.00,73819,,,https://www.wikidata.org/wiki/Q83490536
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Marianna,9226920,352335000,Panama,,,2002,,,303,73819,,,https://www.wikidata.org/wiki/Q52350639
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Barbara,9226932,,Liberia,,,2002,,,304.00,73819,,,https://www.wikidata.org/wiki/Q83487476
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Resolve IV,9227273,,Liberia,,,2001,,,257.38,40085,,,https://www.wikidata.org/wiki/Q83490823
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Yang R,9227285,,Liberia,,,2002,,,257.35,40085,,,https://www.wikidata.org/wiki/Q83488840
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Anisha R.,9227297,,Liberia,,,2002,,,281.03,45803,53328,,https://www.wikidata.org/wiki/Q84264333
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Katya R.,9227302,,Liberia,,,2002,,,281.00,45803,,,https://www.wikidata.org/wiki/Q83493104
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Zlata R.,9227314,,Liberia,,,2002,,,281,45803,53452,,https://www.wikidata.org/wiki/Q83493509
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Vidisha R.,9227326,,Liberia,,,2002,,,281.00,45803,,,https://www.wikidata.org/wiki/Q83487959
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Julia R,9227338,,Liberia,,,2002,,,281.00,45803,,,https://www.wikidata.org/wiki/Q83492902
+Mediterranean Shipping Company,Mediterranean Shipping Company,Msc Vaishnavi R.,9227340,636016431,Liberia,,,2002,,,281,45803,,,https://www.wikidata.org/wiki/Q52350647
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Nila II,9228576,,Liberia,,,2001,,,188.02,23652,,,https://www.wikidata.org/wiki/Q83580889
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Catherine VI,9229300,,Liberia,,,2001,,,299.8,75201,,,https://www.wikidata.org/wiki/Q112039396
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Leo VI,9229312,352751000,Liberia,,,2002,,,299.80,75201,,,https://www.wikidata.org/wiki/Q52350768
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Michaela,9230488,,Panama,,,2002,,,303.93,73819,,,https://www.wikidata.org/wiki/Q83487430
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Loretta,9230490,352140000,Panama,,,2002,,,304,73819,,,https://www.wikidata.org/wiki/Q52350848
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Trader II,9230775,,Liberia,,,2001,,,184.04,16803,22968,,https://www.wikidata.org/wiki/Q84260484
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Cedar II,9231092,538090070,Liberia,,,2001,,,192.9,23132,30538,,https://www.wikidata.org/wiki/Q72053090
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Madison II,9231119,,Liberia,,,2002,,,192.92,23132,30396,,https://www.wikidata.org/wiki/Q84265963
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC India,9231248,,Portugal,,,2002,,,277,65792,,,https://www.wikidata.org/wiki/Q83489451
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Denmark VI,9231250,636091157,Liberia,,,2002,,,277,65792,,,https://www.wikidata.org/wiki/Q52350910
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Sweden VI,9231262,,Liberia,,,2002,,,277.20,66257,,,https://www.wikidata.org/wiki/Q52350928
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Navika III,9231482,,Liberia,,,2001,,,210.07,26582,,,https://www.wikidata.org/wiki/Q83602378
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Mexico V,9231779,,Liberia,,,2002,,,294.1,53453,,,https://www.wikidata.org/wiki/Q83641924
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Hong Kong V,9231810,636021161,Liberia,,,2002,,,294.1,53453,66685,,https://www.wikidata.org/wiki/Q52350972
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Shanghai V,9231822,,Liberia,,,2002,,,300,53453,78989,,https://www.wikidata.org/wiki/Q84266096
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Tia V,9232113,,Liberia,,,2002,,,282.14,50242,,,https://www.wikidata.org/wiki/Q83632002
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Flosta III,9232395,,Panama,,,2002,,,,,,,https://www.wikidata.org/wiki/Q112861915
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Wave F,9232462,,Liberia,,,2001,,,142.85,11894,17520,,https://www.wikidata.org/wiki/Q84256536
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Alice II,9232632,636018026,Liberia,,,2003,,,184,16803,22900,,https://www.wikidata.org/wiki/Q117049826
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Nikoleta II,9232644,636020902,Liberia,,,2002,,,184,16802,22968,,https://www.wikidata.org/wiki/Q117049827
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Katalin II,9232656,,Liberia,,,2002,,,184.1,16661,22967,,https://www.wikidata.org/wiki/Q83493038
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Colette III,9232761,,Liberia,,,2002,,,210.9,32284,39216,,https://www.wikidata.org/wiki/Q84260553
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Giada III,9232773,,Liberia,,,2002,,,210.93,32284,39307,,https://www.wikidata.org/wiki/Q84260555
 Mediterranean Shipping Company,Mediterranean Shipping Company,MSC England,9232890,,Liberia,,,2001,,,258,39812,,,https://www.wikidata.org/wiki/Q83646404
-Mediterranean Shipping Company,Mediterranean Shipping Company,Milan Trader,9239733,,Panama,,,2002,,,201.05,25580,,,https://www.wikidata.org/wiki/Q83652464
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Ocean II,9233636,,Liberia,,,2002,,,198,18872,23648,,https://www.wikidata.org/wiki/Q84253821
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Alyssa,9235050,351473000,Panama,,,2001,,,274,43575,,,https://www.wikidata.org/wiki/Q52351158
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Radiant III,9235402,,Liberia,,,2001,,,208,25713,33836,,https://www.wikidata.org/wiki/Q84264340
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Aditi,9235581,,Liberia,,,2002,,,222.17,27779,,,https://www.wikidata.org/wiki/Q83647501
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Juanita F,9235608,,Liberia,,,2003,,,146.45,9528,12895,,https://www.wikidata.org/wiki/Q84265979
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Vera F,9235610,,Liberia,,,2003,,,146.45,9528,12895,,https://www.wikidata.org/wiki/Q83601032
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Makoto II,9236212,,Panama,,,2002,,,175.49,18283,,,https://www.wikidata.org/wiki/Q83643217
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Reet II,9236224,,Liberia,,,2002,,,175.49,18334,23538,,https://www.wikidata.org/wiki/Q84260519
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Potomac F,9236274,,Liberia,,,2002,,,149,10308,12457,,https://www.wikidata.org/wiki/Q83609514
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Emily II,9236444,,Liberia,,,2003,,,184.06,16802,22981.1,,https://www.wikidata.org/wiki/Q84260506
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Kanu F,9236585,,Liberia,,,2001,,,158.8,14241,18409,,https://www.wikidata.org/wiki/Q84260532
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Elbe III,9236688,255805922,Portugal,,,2001,,,208,25703,33691,,https://www.wikidata.org/wiki/Q117049828
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Weser,9236690,255805923,Portugal,,,2001,,,208,25703,33691,,https://www.wikidata.org/wiki/Q117049829
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Donata,9237151,,Liberia,,,2002,,,258.00,40108,,,https://www.wikidata.org/wiki/Q83637375
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Lipsia III,9237498,636022812,Liberia,,,2004,,,220,34851,41994,,https://www.wikidata.org/wiki/Q117023678
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Vidhi VI,9238739,,Liberia,,,2001,,,277.30,66500,,,https://www.wikidata.org/wiki/Q83638158
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Margarita,9238741,,Liberia,,,2002,,,277.00,66500,,,https://www.wikidata.org/wiki/Q83627578
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Conakry IV,9238753,,Liberia,,,2003,,,260.1,39941,,,https://www.wikidata.org/wiki/Q105215241
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Bay IV,9238777,,Liberia,,,2003,,,260.05,39941,,,https://www.wikidata.org/wiki/Q83632227
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Manu IV,9238789,,Liberia,,,2003,,,259.8,39941,,,https://www.wikidata.org/wiki/Q105215257
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Manasa F,9238882,248174000,Liberia,,,2002,,,154,13764,16742,,https://www.wikidata.org/wiki/Q117023704
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Sandy III,9239733,,Panama,,,2002,,,201.05,25580,,,https://www.wikidata.org/wiki/Q83652464
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Pamira III,9239903,,Liberia,,,2002,,,211.85,27322,35414,,https://www.wikidata.org/wiki/Q83572248
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Patnaree III,9240328,,Liberia,,,2002,,,207.00,30047,,,https://www.wikidata.org/wiki/Q83589735
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Resilient III,9240873,,Liberia,,,2002,,,210,27093,34622.1,,https://www.wikidata.org/wiki/Q84266197
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Lara III,9241205,,Liberia,,,2003,,,222.16,28596,39386,,https://www.wikidata.org/wiki/Q84264342
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Sarya III,9241451,,Liberia,,,2003,,,207.3,25407,33853,,https://www.wikidata.org/wiki/Q84260709
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Corcovado III,9241463,,Liberia,,,2003,,,207.3,25407,,,https://www.wikidata.org/wiki/Q83640541
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Vanquish II,9242625,,Liberia,,,2001,,,178.57,17189,,,https://www.wikidata.org/wiki/Q52351613
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Kayla,9242637,538005466,Liberia,,,2002,,,178.57,17189,,,https://www.wikidata.org/wiki/Q52351628
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Amy,9242651,236173000,Portugal,,,2002,,,178,17189,,,https://www.wikidata.org/wiki/Q52351657
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Alizee III,9243239,,Liberia,,,,,,,25703,,,https://www.wikidata.org/wiki/Q142935894
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Davao III,9243241,,Panama,,,,,,,25703,,,https://www.wikidata.org/wiki/Q142935896
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Darien,9243394,,Portugal,,,2003,,,332.97,89097,,,https://www.wikidata.org/wiki/Q83487847
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Bridgeport,9243409,477316000,Portugal,,,2003,,,322.97,89097,,,https://www.wikidata.org/wiki/Q52351738
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Assunta III,9243590,,Liberia,,,2004,,,207.96,30024,35925.5,,https://www.wikidata.org/wiki/Q84260569
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Arushi R.,9244881,,Liberia,,,2002,,,281,45803,53115,,https://www.wikidata.org/wiki/Q83489977
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Kalamata VII,9244946,229454000,Liberia,,,2003,,,304,74656,,,https://www.wikidata.org/wiki/Q52351845
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Folegandros VI,9247560,,Liberia,,,2001,,,278.94,66332,,,https://www.wikidata.org/wiki/Q83571437
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Taurus VII,9247766,,Cyprus,,,2003,,,299.9,75484,81171,,https://www.wikidata.org/wiki/Q84266175
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Pilar VI,9248148,,Liberia,,,2003,,,278.88,65918,67979,,https://www.wikidata.org/wiki/Q83603453
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Tiger F,9248928,,Panama,,,2003,,,154.51,14308,16421,,https://www.wikidata.org/wiki/Q84260629
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Damla,9250983,,Panama,,,2002,,,293.87,74071,,,https://www.wikidata.org/wiki/Q83608093
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Vanessa,9251688,,Liberia,,,2003,,,299.98,75590,85844,,https://www.wikidata.org/wiki/Q84264353
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Ludovica,9251690,,Liberia,,,2003,,,300.00,75590,,,https://www.wikidata.org/wiki/Q83631907
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Florentina,9251705,,Panama,,,2003,,,299.99,75590,85832,,https://www.wikidata.org/wiki/Q84264356
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Maureen,9251717,,Panama,,,2003,,,300.00,75590,,,https://www.wikidata.org/wiki/Q83632292
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Ren V,9252230,414189000,Liberia,,,2002,,,265,41834,57240,,https://www.wikidata.org/wiki/Q117023880
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Johannesburg V,9252242,414257000,Liberia,,,2002,,,265,41834,53511,,https://www.wikidata.org/wiki/Q117023881
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Magnum VII,9252541,211781000,Liberia,,,2003,,,301,75590,,,https://www.wikidata.org/wiki/Q52352655
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Magnitude VII,9252553,,Liberia,,,2003,,,300,75590,,,https://www.wikidata.org/wiki/Q52352674
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Cordelia III,9253014,636021150,Liberia,,,2003,,,222.13,28596,39422,,https://www.wikidata.org/wiki/Q84260592
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Carpathia III,9253038,636090899,Liberia,,,2003,,,222,28596,,,https://www.wikidata.org/wiki/Q52352749
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Banjul IV,9253296,,Liberia,,,2003,,,260.15,41078,,,https://www.wikidata.org/wiki/Q83632024
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Anshika VI,9254848,,Portugal,,,2003,,,274.67,64845,,,https://www.wikidata.org/wiki/Q83631288
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Norderoog F,9256315,236262000,Liberia,,,2004,,,162,15633,16921,,https://www.wikidata.org/wiki/Q52352910
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Suederoog F,9256327,236300000,Liberia,,,2005,,,161.35,15633,16939,,https://www.wikidata.org/wiki/Q52352924
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Paxi II,9256391,563056700,Liberia,,,2004,,,175,18334,23311,,https://www.wikidata.org/wiki/Q117023988
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Ancona III,9259379,,Liberia,,,2003,,,199.93,27227,33216,,https://www.wikidata.org/wiki/Q84266157
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Tara III,9259381,525113010,Liberia,,,2003,,,199,27227,33232,,https://www.wikidata.org/wiki/Q117024046
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Sotiria III,9259393,636021154,Liberia,,,2002,,,226,28676,37087,,https://www.wikidata.org/wiki/Q117049831
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Ikaria VI,9261449,636014573,Liberia,,,2002,,,279,66332,,,https://www.wikidata.org/wiki/Q52353128
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Hailey Ann III,9261815,,Liberia,,,2003,,,208.24,25703,33673,,https://www.wikidata.org/wiki/Q83608719
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Ana Camila III,9261827,,Liberia,,,2003,,,208.24,25703,33716,,https://www.wikidata.org/wiki/Q84260658
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Caledonia II,9262546,636021518,Liberia,,,2002,,,188,24918,35079,,https://www.wikidata.org/wiki/Q117049832
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Diamond II,9262560,636021415,Liberia,,,2004,,,188,24918,32000,,https://www.wikidata.org/wiki/Q117049833
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Aquarius VII,9262704,209716000,Cyprus,,,2003,,,299,75484,81171,,https://www.wikidata.org/wiki/Q117049834
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Banu III,9263332,,Panama,,,2004,,,230.9,35954,42186.22,,https://www.wikidata.org/wiki/Q83581422
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Astrid III,9263344,351285000,Panama,,,2004,,,231,35954,,,https://www.wikidata.org/wiki/Q52353190
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Pegasus VII,9267637,,Liberia,,,2003,,,299.95,76199,,,https://www.wikidata.org/wiki/Q83632303
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Phoenix VII,9267649,636016672,Liberia,,,2003,,,299.9,77048,80270,,https://www.wikidata.org/wiki/Q113553722
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Tiphaine II,9270828,,Liberia,,,2004,,,196.82,21932,24279,,https://www.wikidata.org/wiki/Q84260625
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Sheffield III,9275024,,Liberia,,,2003,,,210.07,26833,34315,,https://www.wikidata.org/wiki/Q84264382
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Juliana III,9275036,,Liberia,,,2003,,,210.05,26833,34273.1,,https://www.wikidata.org/wiki/Q84264385
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Grenada III,9275373,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q116951575
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Manya,9275397,,Liberia,,,2003,,,234.62,34610,,,https://www.wikidata.org/wiki/Q83646188
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Marina,9275971,354972000,Panama,,,2003,,,303.92,73819,,,https://www.wikidata.org/wiki/Q52353790
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Eleni,9278143,,Panama,,,2004,,,294.09,54881,68254.2,,https://www.wikidata.org/wiki/Q84264372
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Nerissa V,9278155,,Liberia,,,2004,,,294.08,54881,,,https://www.wikidata.org/wiki/Q83631904
 Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Fabienne,9279965,,Panama,,,2004,,,294.00,54774,,,https://www.wikidata.org/wiki/Q83631371
-Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Capetown III,9311737,566836000,Portugal,2023,,2006,,,220,28911,,,https://www.wikidata.org/wiki/Q52375269
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Poh Lin,9279977,357405000,Panama,,,2004,,,294,54774,,,https://www.wikidata.org/wiki/Q52353952
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Stella,9279989,,Liberia,,,2004,,,303.92,73819,,,https://www.wikidata.org/wiki/Q83488341
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Pratiti,9280861,,Liberia,,,2004,,,294.1,53453,,,https://www.wikidata.org/wiki/Q83632023
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Ornella,9281267,,Panama,,,2004,,,294.1,54304,68372,,https://www.wikidata.org/wiki/Q84264376
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Lisa,9281279,,Panama,,,2004,,,294.1,54304,68578,,https://www.wikidata.org/wiki/Q84264379
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Ela,9282259,,Panama,,,2004,,,294.06,54304,68307.4,,https://www.wikidata.org/wiki/Q83589373
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Ans V,9282261,,Liberia,,,2004,,,294.1,54304,68599,,https://www.wikidata.org/wiki/Q84260727
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Hanisha III,9283708,,Liberia,,,2004,,,210.06,26833,,,https://www.wikidata.org/wiki/Q83600660
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Yokohama,9285665,,Liberia,,,2004,,,299.99,83133,,,https://www.wikidata.org/wiki/Q83631972
+Mediterranean Shipping Company,Mediterranean Shipping Company,Msc Vancouver,9285691,253406000,Liberia,,,2004,,,300.06,83133,,,https://www.wikidata.org/wiki/Q52354382
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Everest VIII,9286231,,Cyprus,,,2004,,,334.08,90745,,,https://www.wikidata.org/wiki/Q83574516
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Greenwich,9286267,,Portugal,,,2004,,,334.00,91038,,,https://www.wikidata.org/wiki/Q83631535
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Lucia III,9286774,,Liberia,,,2004,,,210.07,26833,34287.2,,https://www.wikidata.org/wiki/Q84260707
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Maria Clara,9287900,,Liberia,,,2004,,,294.05,54214,,,https://www.wikidata.org/wiki/Q83632241
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Veracruz V,9287924,,Madeira,,,2005,,,294.10,54214,,,https://www.wikidata.org/wiki/Q83632236
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Yamuna VI,9288409,,Portugal,,,2004,,,280.54,66462,,,https://www.wikidata.org/wiki/Q62082998
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Giannina II,9289051,373579000,Liberia,,,2004,,,175,18334,23679,,https://www.wikidata.org/wiki/Q117024514
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Busan VIII,9289087,,Portugal,,,2005,,,324.86,89954,104904.1,,https://www.wikidata.org/wiki/Q84264404
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Beijing VIII,9289099,,Portugal,,,2005,,,324.89,89954,,,https://www.wikidata.org/wiki/Q83631306
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Lucy,9289104,,Panama,,,2005,,,324.85,89954,,,https://www.wikidata.org/wiki/Q83574500
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Maeva,9289128,,Panama,,,2005,,,324.83,89954,105007.65,,https://www.wikidata.org/wiki/Q84264399
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Barbados,9289544,352001367,Panama,,,2005,,,294,54626,66939,,https://www.wikidata.org/wiki/Q111802665
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Manhattan V,9289556,,Liberia,,,,,,,54592,,,https://www.wikidata.org/wiki/Q142935936
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Manzanillo V,9289960,,Portugal,,,2005,,,294.08,54214,,,https://www.wikidata.org/wiki/Q83632056
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Tuxpan V,9289972,,Madeira,,,2005,,,294.05,54214,,,https://www.wikidata.org/wiki/Q83639140
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Rachele,9290282,,Panama,,,2005,,,334.04,90745,,,https://www.wikidata.org/wiki/Q83651614
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Felixstowe,9290402,,Liberia,,,2005,,,294.10,54809,,,https://www.wikidata.org/wiki/Q83607671
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Santa Maria,9290426,,Panama,,,2005,,,294,54809,,,https://www.wikidata.org/wiki/Q101892107
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Shina V,9290452,,Liberia,,,2005,,,294,53807,66501,,https://www.wikidata.org/wiki/Q84264413
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Niovi VIII,9290488,538007404,Liberia,,,2005,,,300,83011,93570,,https://www.wikidata.org/wiki/Q117024542
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Pamela,9290531,371228000,Panama,,,2005,,,337,107849,,,https://www.wikidata.org/wiki/Q3022259
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Susanna,9290543,,Panama,,,2005,,,336.67,107849,,,https://www.wikidata.org/wiki/Q83607891
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Shanelle V,9292175,,Panama,,,2004,,,294.12,54519,,,https://www.wikidata.org/wiki/Q83632161
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Shrinika V,9292230,371484000,Liberia,,,2005,,,294,54519,65002,,https://www.wikidata.org/wiki/Q117024578
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Mira V,9292266,351968000,Liberia,,,2005,,,294,54519,,,https://www.wikidata.org/wiki/Q52354692
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Ronit R,9293167,636091050,Liberia,,,2005,,,294,58289,,,https://www.wikidata.org/wiki/Q52354718
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Mirella R,9293179,,Liberia,,,2005,,,294.10,58289,,,https://www.wikidata.org/wiki/Q83641771
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Shristi,9293442,,Liberia,,,2005,,,294.12,54519,,,https://www.wikidata.org/wiki/Q83641147
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Adu V,9293466,,Portugal,,,,,,,54730,,,https://www.wikidata.org/wiki/Q142935952
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC New Haven VIII,9293777,,Portugal,,,2005,,,335.00,90449,,,https://www.wikidata.org/wiki/Q83602939
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Maritina V,9294408,,Portugal,,,2005,,,266,50736,,,https://www.wikidata.org/wiki/Q83574912
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Montserrat III,9294549,,Liberia,,,2006,,,210,26611,,,https://www.wikidata.org/wiki/Q83631978
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Durban IV,9294824,636015181,Liberia,,,2006,,,267,42382,52683,,https://www.wikidata.org/wiki/Q117024654
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Mundra VIII,9294989,211693000,Cyprus,,,2005,,,331,94483,,,https://www.wikidata.org/wiki/Q2453017
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Mumbai VIII,9294991,211744000,Cyprus,,,2005,,,331,94483,,,https://www.wikidata.org/wiki/Q11674191
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Daisy,9295165,,Liberia,,,2005,,,295.00,54271,,,https://www.wikidata.org/wiki/Q83637334
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Tracy V,9295177,414286000,Liberia,,,2005,,,294,54271,67529,,https://www.wikidata.org/wiki/Q117024670
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Marta,9295385,,Panama,,,2005,,,274.68,65483,,,https://www.wikidata.org/wiki/Q83641914
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Carolina,9295397,371475000,Panama,,,2005,,,275,65483,,,https://www.wikidata.org/wiki/Q52354811
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Miraya V,9297527,,Liberia,,,2005,,,,54592,,,https://www.wikidata.org/wiki/Q106678615
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Anya V,9297864,,Liberia,,,2005,,,294.12,54771,,,https://www.wikidata.org/wiki/Q83607703
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Bhavya V,9297876,,Liberia,,,2005,,,294.14,54771,66799,,https://www.wikidata.org/wiki/Q84264448
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Porto III,9299020,,Liberia,,,2004,,,207.54,25406,33828.6,,https://www.wikidata.org/wiki/Q84260803
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Falcon III,9299032,236111804,Liberia,,,2004,,,208,25406,,,https://www.wikidata.org/wiki/Q52355003
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Toronto VIII,9299525,,Portugal,,,2006,,,324.82,89954,105084.4,,https://www.wikidata.org/wiki/Q84264451
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Charleston VIII,9299537,218582000,Portugal,,,2006,,,324.80,89954,,,https://www.wikidata.org/wiki/Q52355055
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Judith,9299549,,Liberia,,,2006,,,324.84,89954,,,https://www.wikidata.org/wiki/Q83632139
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Vittoria,9299551,,Panama,,,2006,,,324.84,89954,,,https://www.wikidata.org/wiki/Q83642756
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Clarita III,9300972,,Liberia,,,2006,,,212.84,32968,38608.6,,https://www.wikidata.org/wiki/Q84264462
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Dorine V,9301328,414298000,Liberia,,,2006,,,294.0,54193,68483,,https://www.wikidata.org/wiki/Q105303377
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Freeport V,9301330,414306000,Liberia,,,2006,,,294.0,54193,68383,,https://www.wikidata.org/wiki/Q105303378
+Mediterranean Shipping Company,Mediterranean Shipping Company,Etoile,9301469,,Malta,,,2005,,,210.06,26836,,,https://www.wikidata.org/wiki/Q83581269
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Luanda VIII,9301471,255805558,Liberia,,,2006,,,334,89941,,,https://www.wikidata.org/wiki/Q52375062
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Paris,9301483,,Portugal,,,2006,,,334.07,89941,,,https://www.wikidata.org/wiki/Q83632334
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Dorado VIII,9301495,,Liberia,,,2006,,,334.07,89941,102759,,https://www.wikidata.org/wiki/Q84264443
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Clementina F,9301550,,Liberia,,,,,,,9956,,,https://www.wikidata.org/wiki/Q142935985
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Nile III,9301926,,Liberia,,,2006,,,210.00,26671,,,https://www.wikidata.org/wiki/Q10575187
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Turin III,9301938,565222000,Cyprus,,,2006,,,210,26671,34704,,https://www.wikidata.org/wiki/Q105303432
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Aldebaran III,9301990,636092983,Liberia,,,2008,,,207.3,32903,37274,,https://www.wikidata.org/wiki/Q105303436
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Anahita,9302085,371961000,Liberia,,,2006,,,284.7,68570,71270,,https://www.wikidata.org/wiki/Q105303444
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Eagle III,9302449,563035200,Liberia,,,2004,,,207.5,25406,33781,,https://www.wikidata.org/wiki/Q105303464
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC United VIII,9302619,,Cyprus,,,2006,,,335.00,90389,,,https://www.wikidata.org/wiki/Q83628298
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Utmost VIII,9302621,636012808,Cyprus,,,2006,,,335.7,90389,101597,,https://www.wikidata.org/wiki/Q105303476
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Fairfield,9302633,,Portugal,,,2006,,,335.69,90389,,,https://www.wikidata.org/wiki/Q83645701
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Zanzibar III,9302944,,Liberia,,,2006,,,,,,,https://www.wikidata.org/wiki/Q125733467
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Augusta III,9303792,,Portugal,,,2006,,,222.17,28592,,,https://www.wikidata.org/wiki/Q83632151
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Esthi,9304411,,Panama,,,2006,,,336.67,107849,,,https://www.wikidata.org/wiki/Q83607990
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Maria Elena,9304423,355919000,Panama,,,2006,,,336.63,107849,117205.7,,https://www.wikidata.org/wiki/Q84264457
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Joanna,9304435,,Panama,,,2006,,,336.67,107849,,,https://www.wikidata.org/wiki/Q83638507
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Lisbon IX,9304459,,Cyprus,,,2007,,,336.67,107849,110697.3,,https://www.wikidata.org/wiki/Q84264460
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Vigour III,9304708,,Madeira,,,2005,,,221.72,27437,37901.4,,https://www.wikidata.org/wiki/Q84260886
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Antwerp III,9304746,,Liberia,,,2005,,,211.85,27059,34444.4,,https://www.wikidata.org/wiki/Q84260870
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Ulsan III,9305001,,Panama,,,2004,,,215.08,27915,37978,,https://www.wikidata.org/wiki/Q84256890
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Chulai III,9305013,,Liberia,,,2005,,,215.13,27915,38103.5,,https://www.wikidata.org/wiki/Q84260851
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Tianshan,9305477,,Liberia,,,2006,,,334.08,91649,101532,,https://www.wikidata.org/wiki/Q84264465
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Tianping,9305489,636020495,Liberia,,,2006,,,334.08,91649,101491,,https://www.wikidata.org/wiki/Q84264468
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Kumsal,9305506,,Liberia,,,2006,,,334.08,91649,,,https://www.wikidata.org/wiki/Q83601729
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Madeleine,9305702,353728000,Panama,,,2006,,,349,107551,,,https://www.wikidata.org/wiki/Q6717733
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Ines,9305714,,Liberia,,,2006,,,348.51,107551,,,https://www.wikidata.org/wiki/Q83631937
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Gaeta II,9306213,,Liberia,,,2007,,,168.02,15345,20993.6,,https://www.wikidata.org/wiki/Q84260860
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Anzio II,9306237,,Liberia,,,2007,,,168.06,15345,20955.4,,https://www.wikidata.org/wiki/Q84260863
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Diya F,9306263,,Liberia,,,2005,,,147.83,9957,,,https://www.wikidata.org/wiki/Q83632298
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Andrea F,9306275,,Liberia,,,2005,,,147.82,9957,13779.34,,https://www.wikidata.org/wiki/Q84260875
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Abuja VI,9307059,,Cyprus,,,2005,,,293.19,71892,,,https://www.wikidata.org/wiki/Q83488402
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Corinna III,9307267,370437000,Liberia,,,2006,,,210,27469,34496,,https://www.wikidata.org/wiki/Q105321588
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Naisha III,9307839,,Liberia,,,2005,,,207.46,25756,33074,,https://www.wikidata.org/wiki/Q84260903
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Tiger III,9307841,636092140,Liberia,,,2005,,,207.4,25756,33082,,https://www.wikidata.org/wiki/Q105321618
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Nina F,9308584,255805969,Portugal,,,2005,,,139.1,9981,11798,,https://www.wikidata.org/wiki/Q105321645
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Talia F,9308601,,Portugal,,,2005,,,139,9981,11815.9,,https://www.wikidata.org/wiki/Q83590896
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Luna F,9308625,,Portugal,,,,,,,,,,https://www.wikidata.org/wiki/Q142922514
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Ace II,9309162,636019697,Liberia,,,2005,,,175.4,18327,23579,,https://www.wikidata.org/wiki/Q105321672
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Belmonte III,9309289,,Cyprus,,,2006,,,231,35975,42141.1,,https://www.wikidata.org/wiki/Q84261033
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Harmony III,9309411,,Liberia,,,2006,,,222.14,28592,39383,,https://www.wikidata.org/wiki/Q83642752
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Rania VIII,9309447,,Cyprus,,,2005,,,332.00,94489,,,https://www.wikidata.org/wiki/Q83607940
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Silvana VIII,9309459,,Cyprus,,,2006,,,331.99,94489,114175,,https://www.wikidata.org/wiki/Q84264503
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Tomoko,9309461,354315000,Panama,,,2006,,,332,94489,,,https://www.wikidata.org/wiki/Q52375206
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Heidi,9309473,,Panama,,,2006,,,331.99,94489,114106,,https://www.wikidata.org/wiki/Q84264506
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Capetown III,9311737,255983000,Portugal,2023,,2006,,,220,28911,,,https://www.wikidata.org/wiki/Q52375269
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Vulcano II,9313228,636092237,Liberia,,,2005,,,169,16324,15956,,https://www.wikidata.org/wiki/Q52375374
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Rita V,9313929,219204000,Liberia,,,2006,,,294,48788,,,https://www.wikidata.org/wiki/Q52375422
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Iniya V,9313931,,Cyprus,,,2007,,,,48853,,,https://www.wikidata.org/wiki/Q101895121
 Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Leandra V,9313943,,Portugal,2022,,2007,,,293.86,48788,,,https://www.wikidata.org/wiki/Q83631002
-Mediterranean Shipping Company,Mediterranean Shipping Company,IMO 9315379,9315379,,Liberia,,,2006,,,317.80,89776,,,https://www.wikidata.org/wiki/Q634581
-Mediterranean Shipping Company,Mediterranean Shipping Company,IMO 9320398,9320398,,Liberia,,,2005,,,283,62702,,,https://www.wikidata.org/wiki/Q83652125
-Mediterranean Shipping Company,Mediterranean Shipping Company,Jolly Bianco,9320427,255805618,Germany,,,2006,,,283,62702,,,https://www.wikidata.org/wiki/Q6717728
-Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Kim,9351581,,Panama,,,2008,,,265.15,41225,,,https://www.wikidata.org/wiki/Q83637579
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Bremerhaven V,9313967,219118000,Portugal,2022,,2007,,,294,48788,,,https://www.wikidata.org/wiki/Q52375434
+Mediterranean Shipping Company,Mediterranean Shipping Company,Clementina,9314959,,Madeira,,,2006,,,222.16,28927,39159,,https://www.wikidata.org/wiki/Q84260930
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Archimidis VIII,9315379,,Cyprus,,,2006,,,317.80,89776,,,https://www.wikidata.org/wiki/Q634581
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Agamemnon VIII,9315381,,Portugal,,,2007,,,317.87,89776,,,https://www.wikidata.org/wiki/Q83601670
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Vaiga III,9315836,,Liberia,,,2005,,,222.17,28927,,,https://www.wikidata.org/wiki/Q83603853
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Nimisha III,9315886,538006384,Liberia,,,2005,,,222.1,28927,39200,,https://www.wikidata.org/wiki/Q105333909
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Mattina,9315915,538008047,Liberia,,,2007,,,264.2,42020,53644,,https://www.wikidata.org/wiki/Q105333911
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Panda V,9315965,,Cyprus,,,2007,,,264.21,42020,53697.1,,https://www.wikidata.org/wiki/Q84264491
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Hannah III,9316347,,Panama,,,2006,,,210.85,32060,,,https://www.wikidata.org/wiki/Q83651819
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Spring III,9316359,,Liberia,,,2006,,,210.84,32200,39063.6,,https://www.wikidata.org/wiki/Q84260995
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Celine III,9316361,636091159,Liberia,,,2007,,,210,32060,,,https://www.wikidata.org/wiki/Q52375524
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Tania,9316373,636018603,Liberia,,,2006,,,210.9,32200,38975,,https://www.wikidata.org/wiki/Q105764264
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Tampa V,9317925,636091083,Liberia,,,2006,,,294,53481,,,https://www.wikidata.org/wiki/Q52375539
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Tampico V,9317937,636091078,Portugal,,,2006,,,294.1,54150,53911,,https://www.wikidata.org/wiki/Q105764339
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Tokyo,9318046,,Liberia,,,2006,,,344.00,91649,,,https://www.wikidata.org/wiki/Q83568890
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Texas,9318058,,Liberia,,,2006,,,334.07,91649,,,https://www.wikidata.org/wiki/Q83631901
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Kilimanjaro IV,9318175,636013001,Liberia,,,2006,,,260.6,39906,50689,,https://www.wikidata.org/wiki/Q105764352
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Cagliari IV,9318187,636013143,Liberia,,,2007,,,260.5,39906,50532,,https://www.wikidata.org/wiki/Q105764354
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Elke F,9318773,,Cyprus,,,2005,,,140.39,9701,11023.3,,https://www.wikidata.org/wiki/Q83589946
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Amanda F,9319600,255805966,Portugal,,,2006,,,139.0,9981,11842,,https://www.wikidata.org/wiki/Q105764396
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Rossella III,9320025,477537400,Portugal,,,2006,,,221.6,27971,37786,,https://www.wikidata.org/wiki/Q105764404
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Lausanne VI,9320398,,Liberia,,,2005,,,283,62702,,,https://www.wikidata.org/wiki/Q83652125
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Lorena,9320403,371860000,Panama,,,2006,,,275,50963,,,https://www.wikidata.org/wiki/Q52375644
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Leigh,9320439,372123000,Panama,,,2006,,,274.98,50963,,,https://www.wikidata.org/wiki/Q6717730
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Rosaria,9320453,372737000,Panama,,,2007,,,275,50963,,,https://www.wikidata.org/wiki/Q6717744
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Nadia IV,9321897,,Cyprus,,,2007,,,246.86,38332,46269.83,,https://www.wikidata.org/wiki/Q84264534
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Yosheen,9322011,,Cyprus,,,2008,,,183.00,16803,,,https://www.wikidata.org/wiki/Q83490563
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Ningbo IV,9322310,,Liberia,,,,,,,39906,,,https://www.wikidata.org/wiki/Q142936069
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Anusha III,9323041,,Madeira,,,2008,,,246.87,38332,,,https://www.wikidata.org/wiki/Q83631668
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Ira II,9323493,,Liberia,,,2007,,,176.9,18480,,,https://www.wikidata.org/wiki/Q83594210
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Esha III,9326706,,Liberia,,,2007,,,215.29,27915,38130.8,,https://www.wikidata.org/wiki/Q84261008
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Nisha V,9326768,,Liberia,,,2006,,,264.11,41899,,,https://www.wikidata.org/wiki/Q83629312
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Emden III,9326823,,Liberia,,,2006,,,210.11,26836,34248.2,,https://www.wikidata.org/wiki/Q84264531
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Husum III,9326835,,Liberia,,,2006,,,210.09,26836,34253.7,,https://www.wikidata.org/wiki/Q84264532
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Nora III,9327671,636090973,Portugal,,,2006,,,210.8,32161,38600,,https://www.wikidata.org/wiki/Q105764664
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Makalu III,9327683,,Liberia,,,,,,,32161,,,https://www.wikidata.org/wiki/Q142936078
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Los Angeles,9327798,,Liberia,,,2007,,,276.2,66199,,,https://www.wikidata.org/wiki/Q83647052
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Long Beach VI,9327803,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q141252032
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Brisbane III,9328481,477214400,Liberia,,,2006,,,230.9,35991,42201,,https://www.wikidata.org/wiki/Q105764680
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Rabat IV,9329643,,Portugal,,,2007,,,231,35975,42121.1,,https://www.wikidata.org/wiki/Q84261037
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Surabaya VIII,9330068,,Cyprus,,,2006,,,332.58,94322,108350.5,,https://www.wikidata.org/wiki/Q84264546
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Abigail F,9330226,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922515
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Charlotte,9330238,636092525,Liberia,,,2007,,,147.7,9940,13619,,https://www.wikidata.org/wiki/Q105764723
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Sigma F,9330240,636092527,Liberia,,,2007,,,147.8,9940,13689,,https://www.wikidata.org/wiki/Q105764724
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Levante F,9330264,,Panama,,,2006,,,147.81,9957,13633.89,,https://www.wikidata.org/wiki/Q83575771
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Levina III,9330513,,Liberia,,,2006,,,222.11,28616,,,https://www.wikidata.org/wiki/Q83632209
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Magnolia V,9332250,,Cyprus,,,2008,,,267.17,43071,55476.8,,https://www.wikidata.org/wiki/Q84261204
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Lila F,9332717,236677000,Liberia,,,2006,,,147.8,9957,13797,,https://www.wikidata.org/wiki/Q105764819
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Fortune F,9332729,,Liberia,,,2006,,,147.84,9928,13979.3,,https://www.wikidata.org/wiki/Q84261108
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Lilou III,9334349,,Cyprus,,,2007,,,220.32,35824,41850,,https://www.wikidata.org/wiki/Q84260675
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Zaina III,9334519,,Cyprus,,,2006,,,213,28270,,,https://www.wikidata.org/wiki/Q83600476
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Emilie,9334832,,Liberia,,,2006,,,176.96,18480,23685.03,,https://www.wikidata.org/wiki/Q84261044
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Kymea II,9334844,,Liberia,,,2006,,,176.97,18480,23639.9,,https://www.wikidata.org/wiki/Q84261045
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Sindy,9336048,372736000,Panama,,,2007,,,337,107849,,,https://www.wikidata.org/wiki/Q6717747
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Palatium III,9336165,,Liberia,,,2006,,,208.93,26435,34304.8,,https://www.wikidata.org/wiki/Q84261022
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Chiquita III,9336189,,Portugal,,,2007,,,208.9,26435,34281.8,,https://www.wikidata.org/wiki/Q83566651
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Independent III,9336191,,Portugal,,,2007,,,208.93,26435,,,https://www.wikidata.org/wiki/Q83637879
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Olga F,9336359,211313330,Liberia,,,2006,,,147.8,9957,13775,,https://www.wikidata.org/wiki/Q105764953
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Uberty VIII,9337444,636013689,Cyprus,,,2008,,,333.2,90507,103614,,https://www.wikidata.org/wiki/Q105765007
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Roshney V,9337676,,Liberia,,,2007,,,294.00,55487,,,https://www.wikidata.org/wiki/Q83632189
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Key F,9338278,,Cyprus,,,2007,,,147.9,9954,13709.9,,https://www.wikidata.org/wiki/Q84260793
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Pina,9339272,,Panama,,,2007,,,336.69,107849,117236.2,,https://www.wikidata.org/wiki/Q84264537
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Candice,9339284,,Panama,,,2007,,,336.67,107849,,,https://www.wikidata.org/wiki/Q83631943
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Asya,9339296,,Panama,,,2008,,,336.68,107849,,,https://www.wikidata.org/wiki/Q83570236
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Aldi III,9341122,,Liberia,,,2008,,,222.17,28616,,,https://www.wikidata.org/wiki/Q83574830
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Yurida III,9344564,,Liberia,,,2006,,,211.85,27059,34409.8,,https://www.wikidata.org/wiki/Q84261223
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Pretoria II,9344679,636091478,Liberia,,,2007,,,187,22914,,,https://www.wikidata.org/wiki/Q52376186
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC General IV,9344708,636091381,Liberia,,,2008,,,264.2,41835,53870,,https://www.wikidata.org/wiki/Q105765278
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Vala II,9344722,,Portugal,,,2007,,,178.57,17360,22263,,https://www.wikidata.org/wiki/Q83490260
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Araina III,9345984,,Liberia,,,2008,,,231,36007,42019.1,,https://www.wikidata.org/wiki/Q84261383
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Devika IV,9345996,,Liberia,,,2008,,,231,36007,41964,,https://www.wikidata.org/wiki/Q84261385
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Ameera III,9346017,,Liberia,,,2008,,,230.94,36007,42011.34,,https://www.wikidata.org/wiki/Q84261389
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Delhi II,9347255,,Liberia,,,2008,,,186.34,22914,28156,,https://www.wikidata.org/wiki/Q84261231
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Manasvi II,9347724,,Liberia,,,2006,,,170.07,15995,20311.9,,https://www.wikidata.org/wiki/Q84261303
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Lena F,9347762,255805967,Portugal,,,2006,,,139.0,9981,11797,,https://www.wikidata.org/wiki/Q105765377
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Anne F,9347803,,Portugal,,,2006,,,139.14,9981,,,https://www.wikidata.org/wiki/Q83579585
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Tokata F,9347970,,Liberia,,,2006,,,147.84,9948,,,https://www.wikidata.org/wiki/Q83637930
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Guard V,9348455,636091384,Liberia,,,2008,,,264.1,41835,53860,,https://www.wikidata.org/wiki/Q105765398
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Kavya II,9348986,236671000,Liberia,,,2007,,,182.4,18017,23896,,https://www.wikidata.org/wiki/Q105765412
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Monterey V,9349796,636092391,Madeira,,,2007,,,275,50963,,,https://www.wikidata.org/wiki/Q6717735
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Carmen,9349813,354530000,Panama,,,2008,,,275,50963,,,https://www.wikidata.org/wiki/Q6717718
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Nuria,9349825,370273000,Panama,,,2008,,,274.95,50963,,,https://www.wikidata.org/wiki/Q6717740
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Hermes III,9350317,,Liberia,,,2006,,,212.2,27061,34365,,https://www.wikidata.org/wiki/Q84261220
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Strait II,9351218,,Liberia,,,2008,,,175.1,18123,,,https://www.wikidata.org/wiki/Q83637466
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Tamara IV,9351579,,Liberia,,,2008,,,264.96,41225,,,https://www.wikidata.org/wiki/Q83631046
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Kim,9351581,,Liberia,,,2008,,,265.15,41225,,,https://www.wikidata.org/wiki/Q83637579
 Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Angela,9351593,,Panama,,,2008,,,265.06,41225,,,https://www.wikidata.org/wiki/Q83642884
-Mediterranean Shipping Company,Mediterranean Shipping Company,IMO 9461386,9461386,,Germany,,,2010,,,365.83,153115,,,https://www.wikidata.org/wiki/Q141898608
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Georgia II,9357107,,Liberia,,,2007,,,204.00,22801,,,https://www.wikidata.org/wiki/Q83581259
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Ayat II,9357808,,Madeira,,,2008,,,182.43,17964,24092.8,,https://www.wikidata.org/wiki/Q84261551
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Aggeliki II,9357846,,Liberia,,,2007,,,176.94,18480,23744.8,,https://www.wikidata.org/wiki/Q84261162
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Renaissance III,9358436,,Liberia,,,2006,,,222.54,35574,44174.4,,https://www.wikidata.org/wiki/Q84264547
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Tamishka F,9358905,,Liberia,,,2007,,,161.1,15633,16960,,https://www.wikidata.org/wiki/Q83646898
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Bahrain II,9359301,,Portugal,,,2006,,,170.03,15995,20322.18,,https://www.wikidata.org/wiki/Q84261466
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Ferrol II,9359325,,Portugal,,,2008,,,170.07,15995,20346.6,,https://www.wikidata.org/wiki/Q84261894
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Cape III,9360271,,Portugal,,,2007,,,221.62,28007,,,https://www.wikidata.org/wiki/Q83575148
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Aube F,9360283,352001323,Panama,,,2005,,,147,12679,15220,,https://www.wikidata.org/wiki/Q105765847
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Basel V,9360764,,Portugal,,,2008,,,260.89,40807,,,https://www.wikidata.org/wiki/Q83632054
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Bern V,9362449,,Portugal,,,2008,,,260.89,40807,,,https://www.wikidata.org/wiki/Q83631621
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Moon F,9366421,,Liberia,,,,,,,9978,,,https://www.wikidata.org/wiki/Q142936147
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Bremen,9369734,636091270,Liberia,,,2007,,,294,54605,,,https://www.wikidata.org/wiki/Q52377857
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Fiammetta,9369758,,Panama,,,2008,,,277.30,66399,,,https://www.wikidata.org/wiki/Q83631903
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Krystal,9372470,,Panama,,,2008,,,260.93,66399,,,https://www.wikidata.org/wiki/Q83577793
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Oriane,9372482,,Panama,,,2008,,,277.30,66399,,,https://www.wikidata.org/wiki/Q83590038
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Soraya,9372494,,Panama,,,2008,,,277.30,66399,,,https://www.wikidata.org/wiki/Q83631942
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Wolf II,9373498,,Liberia,,,2007,,,176.96,18480,23732.86,,https://www.wikidata.org/wiki/Q84261270
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Oak F,9373917,,Liberia,,,2007,,,147.87,9957,13781.11,,https://www.wikidata.org/wiki/Q84261340
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Express III,9374571,,Liberia,,,2007,,,215.29,28050,38096.3,,https://www.wikidata.org/wiki/Q84261274
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Aria III,9374595,,Liberia,,,2008,,,215.29,28097,,,https://www.wikidata.org/wiki/Q83632025
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Polina,9376141,,Liberia,,,2008,,,208.95,26435,34330.8,,https://www.wikidata.org/wiki/Q84261583
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Nagoya V,9380271,370320000,Liberia,,,2008,,,259.8,40165,50687,,https://www.wikidata.org/wiki/Q105766742
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Lidia III,9383223,,Liberia,,,2008,,,208.97,26435,34362.8,,https://www.wikidata.org/wiki/Q84261585
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Marti F,9386976,,Liberia,,,2008,,,161.09,15597,17083.14,,https://www.wikidata.org/wiki/Q83604828
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Richika F,9386988,,Portugal,,,2008,,,161.09,15633,16975.3,,https://www.wikidata.org/wiki/Q83596732
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Shanvi III,9392561,,Liberia,,,2010,,,230.99,35981,41989.2,,https://www.wikidata.org/wiki/Q84261707
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Shay,9393022,373021000,Liberia,,,2009,,,339.6,95681,99086,,https://www.wikidata.org/wiki/Q105766964
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Rida VIII,9393307,,Portugal,,,2009,,,339.62,94511,95810,,https://www.wikidata.org/wiki/Q85979442
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Rikku,9393319,,Portugal,,,2009,,,339.60,94511,,,https://www.wikidata.org/wiki/Q83606755
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Elaine,9393321,,Panama,,,2009,,,339.60,94511,,,https://www.wikidata.org/wiki/Q83627195
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Antonia,9398216,,Liberia,,,2009,,,304.15,75582,,,https://www.wikidata.org/wiki/Q83632051
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Noa,9398228,,Liberia,,,2009,,,304.16,75582,85713,,https://www.wikidata.org/wiki/Q84261749
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Ivana,9398371,,Panama,,,2008,,,363.57,131771,,,https://www.wikidata.org/wiki/Q83642762
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Luciana,9398383,,Panama,,,2009,,,363.57,131771,,,https://www.wikidata.org/wiki/Q83589972
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Daniela,9399002,370892000,Panama,,,2008,,,366,151559,,,https://www.wikidata.org/wiki/Q6717723
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Beatrice,9399014,353162000,Panama,,,2009,,,366,151.559,,,https://www.wikidata.org/wiki/Q2658744
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Kalina,9399026,351361000,Panama,,,2009,,,366,151559,,,https://www.wikidata.org/wiki/Q52378213
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Bettina,9399038,,Panama,,,2010,,,366.07,151559,162867,,https://www.wikidata.org/wiki/Q84261913
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Irene,9399040,355233000,Panama,,,2010,,,365,151559,,,https://www.wikidata.org/wiki/Q52378220
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Emanuela,9399052,,Panama,,,2010,,,366.07,151559,162867,,https://www.wikidata.org/wiki/Q84261915
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Melani III,9399741,,Liberia,,,2007,,,225.04,32901,,,https://www.wikidata.org/wiki/Q83649436
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Passion III,9399765,,Liberia,,,2008,,,225.04,32984,,,https://www.wikidata.org/wiki/Q83601174
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Lyse V,9400148,,Liberia,,,2010,,,275,50963,,,https://www.wikidata.org/wiki/Q83632145
+Mediterranean Shipping Company,Mediterranean Shipping Company,Navarino,9400289,,Hong Kong,,,2010,,,335.07,91354,102302.68,,https://www.wikidata.org/wiki/Q84261918
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Sola,9401104,370894000,Panama,,,2008,,,364,131771,,,https://www.wikidata.org/wiki/Q52378254
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Francesca,9401116,,Panama,,,2008,,,363.57,131771,138377,,https://www.wikidata.org/wiki/Q84262206
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Eva,9401130,,Panama,,,2010,,,366.06,151559,162867,,https://www.wikidata.org/wiki/Q84261916
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Gaia,9401142,353051000,Panama,,,2010,,,366,151559,,,https://www.wikidata.org/wiki/Q52378257
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Sagitta III,9401166,538003988,Cyprus,,,2009,,,228.50,36087,,,https://www.wikidata.org/wiki/Q52378261
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Ortolan II,9401685,,Liberia,,,2009,,,175.53,18326,23263.16,,https://www.wikidata.org/wiki/Q84261675
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Acapulco IV,9401776,255793000,Madeira,,,2009,,,258.91,41322,52316,,https://www.wikidata.org/wiki/Q83640871
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Cancun IV,9403396,,Liberia,,,2009,,,258.91,40741,52316,,https://www.wikidata.org/wiki/Q84264550
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Azurit F,9403437,,Liberia,,,2008,,,147.74,9957,13684,,https://www.wikidata.org/wiki/Q86059527
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Accra IV,9404209,,Cyprus,,,2009,,,261.03,40541,50466,,https://www.wikidata.org/wiki/Q84261757
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Danit,9404649,357051000,Panama,,,2009,,,365.50,153092,,,https://www.wikidata.org/wiki/Q6717727
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Camille,9404651,354625000,Panama,,,2009,,,366,153092,,,https://www.wikidata.org/wiki/Q6717714
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Sonia,9404663,,Panama,,,2010,,,365.59,153092,165691.4,,https://www.wikidata.org/wiki/Q84262043
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Melatilde,9404675,,Panama,,,2010,,,365.58,153092,165477.6,,https://www.wikidata.org/wiki/Q84262045
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Olia,9408774,,Liberia,,,2007,,,230.99,35991,,,https://www.wikidata.org/wiki/Q83637456
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC West V,9409041,,Cyprus,,,2009,,,261.49,40839,51314,,https://www.wikidata.org/wiki/Q85983723
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Greta III,9415296,,Liberia,,,2008,,,210.86,32269,38635.7,,https://www.wikidata.org/wiki/Q84261945
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Rini III,9419644,,Liberia,,,2009,,,210,27051,34528,,https://www.wikidata.org/wiki/Q84255484
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Cornelia V,9426817,,Liberia,,,2010,,,293.89,54182,63069.09,,https://www.wikidata.org/wiki/Q84261927
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Mili F,9430155,,Liberia,,,2009,,,161.26,15636,16855.21,,https://www.wikidata.org/wiki/Q84262052
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Jennifer II,9433157,,Liberia,,,2009,,,179.75,21018,25775,,https://www.wikidata.org/wiki/Q86060854
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Samira III,9434462,,Liberia,,,2009,,,211.85,26936,34295.59,,https://www.wikidata.org/wiki/Q84261298
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Eyra II,9435222,,Cyprus,,,2008,,,175,18321,23350,,https://www.wikidata.org/wiki/Q86061027
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Malin II,9435686,,Cyprus,,,2008,,,175.48,18321,23175,,https://www.wikidata.org/wiki/Q83647818
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Manon,9435820,,Portugal,,,2008,,,139.1,9996,11775.1,,https://www.wikidata.org/wiki/Q83575616
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Zonda III,9436472,,Portugal,,,2008,,,231,36007,41973,,https://www.wikidata.org/wiki/Q84261711
+Mediterranean Shipping Company,Mediterranean Shipping Company,Michigan,9437139,,Liberia,,,2008,,,166.15,15334,18414,,https://www.wikidata.org/wiki/Q84261520
+Mediterranean Shipping Company,Mediterranean Shipping Company,Trader,9437189,,Liberia,,,2008,,,166.13,15334,18471.71,,https://www.wikidata.org/wiki/Q84261527
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Langsar,9439735,563258000,Liberia,,,2010,,,260.4,40474,50595,,https://www.wikidata.org/wiki/Q105767687
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Salina III,9440150,,Portugal,,,2009,,,212.51,35878,41411.3,,https://www.wikidata.org/wiki/Q84262028
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Meltemi III,9440306,,Madeira,,,2010,,,212.59,35878,41253.4,,https://www.wikidata.org/wiki/Q84262031
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Paloma,9441001,,Panama,,,2010,,,365.49,153092,165564.2,,https://www.wikidata.org/wiki/Q84262047
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Dubai VII,9444285,,Madeira,,,2007,,,295.18,71867,72807,,https://www.wikidata.org/wiki/Q86061906
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Calidris III,9445899,,Cyprus,,,2012,,,212.5,35878,41107.7,,https://www.wikidata.org/wiki/Q84262035
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Moss III,9445916,,Portugal,,,2011,,,212.51,35878,41411.3,,https://www.wikidata.org/wiki/Q84262037
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Nordic F,9448671,,Cyprus,,,2011,,,158.08,12514,14230,,https://www.wikidata.org/wiki/Q83632344
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Pioneer IV,9449120,,Marshall Islands,,,2012,,,239.51,38364,46954.7,,https://www.wikidata.org/wiki/Q84262065
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Amihan F,9449687,,Liberia,,,2008,,,139.17,9996,,,https://www.wikidata.org/wiki/Q83628425
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Romina II,9449821,,Madeira,,,2009,,,180.43,17068,21281.27,,https://www.wikidata.org/wiki/Q84261720
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Eras II,9449833,,Portugal,,,2009,,,180.36,17068,21146.08,,https://www.wikidata.org/wiki/Q84261722
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Riccarda II,9449869,,Madeira,,,2012,,,180.35,17068,21800,,https://www.wikidata.org/wiki/Q84261729
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Precision V,9450296,,Portugal,,,2009,,,264.36,47855,,,https://www.wikidata.org/wiki/Q83632033
+Mediterranean Shipping Company,Mediterranean Shipping Company,Northern Practise,9450301,,Liberia,,,2009,,,264.35,47855,,,https://www.wikidata.org/wiki/Q83632157
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Prelude V,9450325,,Liberia,,,2009,,,264.29,47855,59404.3,,https://www.wikidata.org/wiki/Q84262088
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Jubilee IX,9450337,,Liberia,,,2009,,,333.57,94419,108770.7,,https://www.wikidata.org/wiki/Q84262259
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Justice VIII,9450351,,Portugal,,,2010,,,332.85,94419,,,https://www.wikidata.org/wiki/Q83639793
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Jamboree IX,9450363,,Madeira,,,2010,,,332.76,94419,108827.7,,https://www.wikidata.org/wiki/Q84262263
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Odessa V,9456965,255805661,Portugal,,,2010,,,262.0,41331,51687,,https://www.wikidata.org/wiki/Q105768122
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Alexandra,9461374,,Panama,,,2010,,,365.8,153115,165908.3,,https://www.wikidata.org/wiki/Q84262404
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Genova,9461386,,Germany,,,2010,,,365.83,153733,166041.4,,https://www.wikidata.org/wiki/Q141898608
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Rosa M,9461398,,Panama,,,2010,,,365.81,153115,165991.1,,https://www.wikidata.org/wiki/Q84262409
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Deila,9461415,,Panama,,,2012,,,365.79,153115,166093.3,,https://www.wikidata.org/wiki/Q84262642
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Valeria,9461439,,Panama,,,2012,,,365.8,153115,165966.9,,https://www.wikidata.org/wiki/Q84262644
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Natasha XIII,9463035,,Liberia,,,2011,,,366.0,141649,,,https://www.wikidata.org/wiki/Q123272171
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Emma,9463047,,Liberia,,,2011,,,349.00,108000,,,https://www.wikidata.org/wiki/Q83589856
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Elisa XIII,9463059,,Liberia,,,2011,,,366.00,126456,,,https://www.wikidata.org/wiki/Q83637169
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Houston V,9463281,538008564,Portugal,,,2010,,,266.6,44234,52184,,https://www.wikidata.org/wiki/Q105768381
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Javelin IX,9465095,,Madeira,,,2009,,,333.58,94407,108677.4,,https://www.wikidata.org/wiki/Q84262267
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Cristina,9465241,,Liberia,,,2011,,,366.00,141635,,,https://www.wikidata.org/wiki/Q83652167
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Benedetta XIII,9465253,,Liberia,,,2011,,,366.46,141635,,,https://www.wikidata.org/wiki/Q83632192
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Vega,9465265,,Liberia,,,2012,,,366.00,141635,,,https://www.wikidata.org/wiki/Q83641545
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Altair,9465277,,Liberia,,,2012,,,366.36,141635,,,https://www.wikidata.org/wiki/Q83632240
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Capella,9465289,,Panama,,,2012,,,366.43,141635,141103,,https://www.wikidata.org/wiki/Q84262201
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Regulus,9465291,373068000,Panama,,,2012,,,366,141635,,,https://www.wikidata.org/wiki/Q52379402
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Renee XIII,9465306,,Portugal,,,2012,,,366.45,141635,,,https://www.wikidata.org/wiki/Q83641551
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Margrit XIII,9465318,636092211,Portugal,,,2012,,,366,141635,,,https://www.wikidata.org/wiki/Q52379409
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Jasper VIII,9466960,,Portugal,,,2009,,,333.00,94407,,,https://www.wikidata.org/wiki/Q83631981
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Jaguar IX,9466972,636091805,Portugal,,,2009,,,333,94407,,,https://www.wikidata.org/wiki/Q52379433
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Beryl,9467392,,Panama,,,2010,,,365.8,140096,139418.6,,https://www.wikidata.org/wiki/Q84262400
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Lauren,9467407,353428000,Panama,,,2011,,,366,140096,,,https://www.wikidata.org/wiki/Q52379464
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Laurence,9467419,371582000,Panama,,,2011,,,366,140096,,,https://www.wikidata.org/wiki/Q52379472
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Maria Saveria,9467421,,Panama,,,2011,,,366.00,140096,,,https://www.wikidata.org/wiki/Q83641544
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Flavia,9467433,,Panama,,,2012,,,365.80,140096,,,https://www.wikidata.org/wiki/Q83638077
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Katrina,9467445,,Liberia,,,2012,,,365.74,,,,https://www.wikidata.org/wiki/Q22968498
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Katie,9467457,,Liberia,,,2012,,,365.80,140096,,,https://www.wikidata.org/wiki/Q83638079
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Teresa,9469560,,Panama,,,2011,,,365.8,153115,166101.4,,https://www.wikidata.org/wiki/Q84262648
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Nassau IV,9471226,636021128,Portugal,,,2010,,,261.08,40542,53050,,https://www.wikidata.org/wiki/Q83643032
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Shahar,9471238,,Liberia,,,2011,,,261.03,40542,50133.9,,https://www.wikidata.org/wiki/Q84262117
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Sparkle III,9472567,,Cyprus,,,2009,,,199.93,27104,,,https://www.wikidata.org/wiki/Q83631917
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Beira IV,9477309,,Liberia,,,2010,,,261.10,40351,,,https://www.wikidata.org/wiki/Q83649077
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Rowan,9477610,,Liberia,,,2012,,,261.00,40542,,,https://www.wikidata.org/wiki/Q83628205
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Alicante VI,9480174,,Portugal,,,2011,,,270.33,61870,74477.24,,https://www.wikidata.org/wiki/Q84262614
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Barcelona VI,9480186,636092269,Liberia,,,2011,,,270,61870,,,https://www.wikidata.org/wiki/Q52379633
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Madrid,9480198,,Portugal,,,2011,,,270.40,61870,,,https://www.wikidata.org/wiki/Q83640110
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Cadiz VI,9480203,,Portugal,,,2011,,,270.4,61870,74526.31,,https://www.wikidata.org/wiki/Q84262616
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Coruna VI,9480215,,Portugal,,,2011,,,270.41,61870,,,https://www.wikidata.org/wiki/Q83632079
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Clorinda,9484429,373233000,Liberia,,,2012,,,366,153115,,,https://www.wikidata.org/wiki/Q52379658
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Ariane,9484443,,Panama,,,2012,,,365.50,154503,,,https://www.wikidata.org/wiki/Q83489229
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Vandya,9484467,,Panama,,,2012,,,365.8,143521,154185.4,,https://www.wikidata.org/wiki/Q84262669
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Aurora,9484481,,Panama,,,2012,,,365.80,143521,,,https://www.wikidata.org/wiki/Q83489857
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Lome V,9484558,477639500,Portugal,,,2010,,,264,47877,58350,,https://www.wikidata.org/wiki/Q105769287
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Sagittarius F,9491616,636091667,Liberia,,,2012,,,139.1,9999,11811,,https://www.wikidata.org/wiki/Q105769551
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Alba F,9499010,,Liberia,,,2008,,,147.79,9954,,,https://www.wikidata.org/wiki/Q83626465
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Topaz,9502908,235092304,Liberia,,,2012,,,366,141754,,,https://www.wikidata.org/wiki/Q52379775
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Ruby,9502960,235096684,Liberia,,,2013,,,366,141754,,,https://www.wikidata.org/wiki/Q52379780
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Perle,9503732,636017921,Liberia,,,2013,,,366,141754,,,https://www.wikidata.org/wiki/Q52379791
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Agna II,9509774,,Madeira,,,2009,,,180.42,17068,21120.56,,https://www.wikidata.org/wiki/Q84262130
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Marithea II,9516739,,Liberia,,,2011,,,175.47,18358,23369.82,,https://www.wikidata.org/wiki/Q84262374
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Audrey,9540065,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922516
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Martina Maria,9540077,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922518
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC New Jersey III,9571301,,Cyprus,,,2011,,,212.51,35708,41636.3,,https://www.wikidata.org/wiki/Q84262589
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Lagos X,9605152,,Portugal,,,2013,,,299.00,94000,,,https://www.wikidata.org/wiki/Q83631944
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Dakar X,9605231,,Portugal,,,2013,,,299.90,94402,,,https://www.wikidata.org/wiki/Q83638473
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Nairobi X,9605243,,Liberia,,,2013,,,299.92,94402,,,https://www.wikidata.org/wiki/Q83631616
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Azov,9605255,,Malta,,,2014,,,299.87,94402,,,https://www.wikidata.org/wiki/Q83641563
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Ajaccio,9605267,,Malta,,,2014,,,299.84,94402,112230.2,,https://www.wikidata.org/wiki/Q84262788
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Amalfi,9605279,,Malta,,,2014,,,299.91,94402,112359.3,,https://www.wikidata.org/wiki/Q84263723
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC London,9606302,352853000,Panama,,,2014,,,399,176490,,,https://www.wikidata.org/wiki/Q52380362
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC New York,9606314,,Panama,,,2014,,,399.00,176490,,,https://www.wikidata.org/wiki/Q83645671
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Istanbul,9606326,636017537,Liberia,,,2015,,,399,176490,186650,,https://www.wikidata.org/wiki/Q117049251
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Amsterdam,9606338,373598000,Panama,,,2015,,,399,176490,186541,,https://www.wikidata.org/wiki/Q117049252
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Abidjan,9618264,,Portugal,,,2013,,,300.00,95390,,,https://www.wikidata.org/wiki/Q83632294
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Athens,9618305,,Liberia,,,2013,,,299.95,96262,,,https://www.wikidata.org/wiki/Q83632286
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Athos,9618317,256871000,Malta,,,2013,,,299.95,96262,,,https://www.wikidata.org/wiki/Q83632006
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Anchorage,9619440,,Liberia,,,2013,,,299.18,94017,,,https://www.wikidata.org/wiki/Q83631908
 Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Arica,9619452,,Liberia,,,2012,,,299,,,,https://www.wikidata.org/wiki/Q108147346
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Jersey V,9622007,,Portugal,,,2014,,,249.93,47873,56592.5,,https://www.wikidata.org/wiki/Q84263807
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Magali,9625932,,Panama,,,2013,,,253.54,62704,104229.22,,https://www.wikidata.org/wiki/Q84263743
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Carina,9625944,,Panama,,,2013,,,253.51,62704,,,https://www.wikidata.org/wiki/Q83639180
+Mediterranean Shipping Company,Mediterranean Shipping Company,Anastasia,9625970,,Panama,,,2012,,,229.9,51168,92214.14,,https://www.wikidata.org/wiki/Q84262779
+Mediterranean Shipping Company,Mediterranean Shipping Company,Valor,9628154,,Malta,,,2013,,,299.95,95390,110679.4,,https://www.wikidata.org/wiki/Q84263785
+Mediterranean Shipping Company,Mediterranean Shipping Company,Value,9628166,,Malta,,,2013,,,299.95,95390,110643.3,,https://www.wikidata.org/wiki/Q84263787
+Mediterranean Shipping Company,Mediterranean Shipping Company,Valiant,9628178,,Malta,,,2013,,,299.95,95390,110876,,https://www.wikidata.org/wiki/Q84263788
+Mediterranean Shipping Company,Mediterranean Shipping Company,Valence,9628180,,Malta,,,2013,,,299.95,95390,110692,,https://www.wikidata.org/wiki/Q84263789
+Mediterranean Shipping Company,Mediterranean Shipping Company,Vantage,9628192,,Malta,,,2013,,,299.95,95390,110544,,https://www.wikidata.org/wiki/Q84263792
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Guernsey V,9631876,,Portugal,,,2015,,,251.02,48438,60149,,https://www.wikidata.org/wiki/Q84263834
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Hamburg,9647461,374886000,Panama,,,2015,,,399,176490,,,https://www.wikidata.org/wiki/Q52380596
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Venice,9647473,636017408,Liberia,,,2016,,,399,176490,,,https://www.wikidata.org/wiki/Q52380601
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Alina,9695016,636016305,Liberia,,,2014,,,299,94930,112171,,https://www.wikidata.org/wiki/Q117049840
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Sofia Paz,9695028,636016306,Liberia,,,2014,,,299,94930,112171,,https://www.wikidata.org/wiki/Q117049842
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Letizia,9702065,,Portugal,,,2015,,,299.79,95497,110800,,https://www.wikidata.org/wiki/Q84264028
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Meline,9702077,,Portugal,,,2015,,,299.96,95497,,,https://www.wikidata.org/wiki/Q83652578
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Vita,9702089,,Portugal,,,2015,,,299.89,95497,110800,,https://www.wikidata.org/wiki/Q84264033
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Sofia Celeste,9702091,,Portugal,,,2015,,,299.95,95497,,,https://www.wikidata.org/wiki/Q83641553
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Brunella,9702106,,Portugal,,,2015,,,301.00,95497,,,https://www.wikidata.org/wiki/Q83641775
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Sara Elena,9702261,,Portugal,,,2015,,,300,95497,109778.1,,https://www.wikidata.org/wiki/Q84264037
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Antonella,9702273,,Madeira,,,2016,,,299.92,95497,110800,,https://www.wikidata.org/wiki/Q84264041
 Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Oscar,9703291,355906000,Panama,,,2014,,,395.40,192237,,,https://www.wikidata.org/wiki/Q18759253
 Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Oliver,9703306,356289000,Panama,,,2015,,,396,193000,,,https://www.wikidata.org/wiki/Q20010356
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Zoe,9703318,352757000,Panama,,,2015,,,394.40,192237,,,https://www.wikidata.org/wiki/Q20744270
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Lily,9704960,,Portugal,,,2015,,,299.95,95403,109541.9,,https://www.wikidata.org/wiki/Q84264017
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Elodie,9704972,,Portugal,,,2015,,,299.97,95403,109576.5,,https://www.wikidata.org/wiki/Q84263999
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Naomi,9704984,,Portugal,,,2015,,,299.97,95403,109510.4,,https://www.wikidata.org/wiki/Q84264002
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Julie,9704996,,Portugal,,,2015,,,299.96,95403,109587.4,,https://www.wikidata.org/wiki/Q84264004
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Caterina,9705005,,Portugal,,,2015,,,300,95403,109581,,https://www.wikidata.org/wiki/Q84264009
+Mediterranean Shipping Company,Mediterranean Shipping Company,Cape Akritas,9706190,,Malta,,,2016,,,330,112836,134869,,https://www.wikidata.org/wiki/Q84264106
+Mediterranean Shipping Company,Mediterranean Shipping Company,Cape Tainaro,9706205,,Malta,,,2017,,,329.966,112836,134869,,https://www.wikidata.org/wiki/Q84264108
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Adonis,9706310,,Liberia,,,2015,,,300.00,96424,,,https://www.wikidata.org/wiki/Q83638038
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Maya,9708679,374859000,Panama,,,2015,,,395.49,192237,,,https://www.wikidata.org/wiki/Q25172073
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Sveva,9708681,,Panama,,,2015,,,395.45,192237,,,https://www.wikidata.org/wiki/Q83638270
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Clara,9708693,,Panama,,,2015,,,395.40,192237,,,https://www.wikidata.org/wiki/Q83638268
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Anzu,9710426,,Portugal,,,2015,,,299.98,95403,109619.32,,https://www.wikidata.org/wiki/Q84264011
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Channe,9710438,,Madeira,,,2015,,,299.97,95403,109495.6,,https://www.wikidata.org/wiki/Q84264012
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Giselle,9720196,,Portugal,,,2015,,,299.82,91883,,,https://www.wikidata.org/wiki/Q83641674
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Domitille,9720201,,Portugal,,,2015,,,299.93,94469,,,https://www.wikidata.org/wiki/Q83641524
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Maxine,9720287,,Portugal,,,2015,,,299.84,94469,110628.7,,https://www.wikidata.org/wiki/Q84264019
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Silvia,9720457,,Portugal,,,2015,,,299.88,94469,,,https://www.wikidata.org/wiki/Q83645083
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Jeongmin,9720471,,Madeira,,,2016,,,299.89,94469,110481.6,,https://www.wikidata.org/wiki/Q84264022
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Chloe,9720483,,Madeira,,,2016,,,299.87,94469,110442.1,,https://www.wikidata.org/wiki/Q84264026
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Branka,9720495,,Portugal,,,2016,,,299.90,91883,,,https://www.wikidata.org/wiki/Q83638478
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Sasha,9720500,,Portugal,,,2016,,,299.90,94469,,,https://www.wikidata.org/wiki/Q83638468
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Michela,9720512,,Madeira,,,2016,,,299.87,94469,110531,,https://www.wikidata.org/wiki/Q84264097
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Clea,9720524,,Madeira,,,2016,,,299.84,94469,110593,,https://www.wikidata.org/wiki/Q84264102
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Brittany,9724049,215492000,Portugal,,,2016,,,300,96424,115583,,https://www.wikidata.org/wiki/Q104035670
+Mediterranean Shipping Company,Mediterranean Shipping Company,Cape Kortia,9727613,,Malta,,,2017,,,330.037,112836,134869,,https://www.wikidata.org/wiki/Q84264151
+Mediterranean Shipping Company,Mediterranean Shipping Company,Cape Sounio,9727625,,Malta,,,2017,,,330.029,112836,134869,,https://www.wikidata.org/wiki/Q84264153
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Palak,9735206,,Portugal,,,2016,,,300.00,96816,,,https://www.wikidata.org/wiki/Q83652137
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Elma,9735218,,Portugal,,,2016,,,299.95,96816,,,https://www.wikidata.org/wiki/Q83650401
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Romane,9745653,,Madeira,,,2017,,,299.89,96816,109802,,https://www.wikidata.org/wiki/Q84264043
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Desiree,9745665,,Portugal,,,2017,,,299.92,96816,,,https://www.wikidata.org/wiki/Q83641713
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Ditte,9754953,,Liberia,,,2016,,,398.45,194308,198700,,https://www.wikidata.org/wiki/Q57462310
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Reef,9754965,,Liberia,,,2016,,,398.4,194308,200148,,https://www.wikidata.org/wiki/Q83490546
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Erica,9755191,,Liberia,,,2016,,,398.40,194308,,,https://www.wikidata.org/wiki/Q83492892
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Diana,9755933,,Liberia,,,2016,,,399.994,193489,202036,,https://www.wikidata.org/wiki/Q57459467
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Ingy,9755945,,Liberia,,,2016,,,399.97,193489,202347,,https://www.wikidata.org/wiki/Q57459627
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Eloane,9755957,636017435,Liberia,2016,,2016,,,399.995,193489,201792,,https://www.wikidata.org/wiki/Q57459833
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Avni,9756729,636018068,Liberia,,,2017,,,314.314,103515,120500,,https://www.wikidata.org/wiki/Q84264046
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Carlotta,9756731,636018106,Liberia,,,2017,,,314.361,103515,120500,,https://www.wikidata.org/wiki/Q84264051
 Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Jade,9762326,636017506,Liberia,,,2016,,,398.45,194308,,,https://www.wikidata.org/wiki/Q26882673
-Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Isabella,9839272,,Panama,,,2019,,,,,,,https://www.wikidata.org/wiki/Q101933760
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Mirja,9762338,,Liberia,,,2016,,,398.49,194308,200148,,https://www.wikidata.org/wiki/Q83490739
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Tina,9762340,,Liberia,,,2017,,,398.5,194308,,,https://www.wikidata.org/wiki/Q83490760
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Mirjam,9767376,,Liberia,,,2016,,,399.993,193489,202376,,https://www.wikidata.org/wiki/Q57461095
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Rifaya,9767388,636017685,Liberia,2017,,2017,,,399.997,193489,202338,,https://www.wikidata.org/wiki/Q57461206
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Leanne,9767390,,Liberia,,,2017,,,399.965,193489,202461,,https://www.wikidata.org/wiki/Q57462097
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Giulia,9770737,,Madeira,,,2017,,,299.9,96816,,,https://www.wikidata.org/wiki/Q84264055
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Bianca,9770749,,Liberia,,,2019,,,328.46,112695,,,https://www.wikidata.org/wiki/Q83653106
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Aino,9770751,636019348,Liberia,2019,,2019,,,328.46,112695,,,https://www.wikidata.org/wiki/Q83652166
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Gayane,9770763,,Liberia,,,2018,,,314.33,102492,,,https://www.wikidata.org/wiki/Q83652169
+Mediterranean Shipping Company,Mediterranean Shipping Company,Cape Artemisio,9777175,,Malta,,,2017,,,330.026,112836,134869,,https://www.wikidata.org/wiki/Q84264302
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Anna,9777204,,Liberia,,,2016,,,400.00,174500,,,https://www.wikidata.org/wiki/Q83641548
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Viviana,9777216,,Liberia,,,2017,,,399.98,187587,,,https://www.wikidata.org/wiki/Q83645877
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Shuba B,9778076,,Portugal,,,2017,,,330.00,113112,,,https://www.wikidata.org/wiki/Q83645698
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Madhu B,9778088,,Madeira,,,2017,,,330.08,113112,134007,,https://www.wikidata.org/wiki/Q84264309
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Yashi B,9778090,,Madeira,,,2018,,,330.04,113112,134007,,https://www.wikidata.org/wiki/Q84264314
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Shreya B,9778105,255806028,Madeira,2017,,2017,,,330.03,113112,,,https://www.wikidata.org/wiki/Q84264305
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Nitya B,9778117,,Madeira,,,2017,,,330,113112,134007,,https://www.wikidata.org/wiki/Q84264313
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Carole,9785445,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922519
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Rayshmi,9785457,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922520
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Eugenia,9785469,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922521
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Cassandre,9785471,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922522
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Alanya,9785483,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922525
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Siya B,9793947,477202900,Portugal,,,2018,,,330,113828,132000,,https://www.wikidata.org/wiki/Q104378039
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Mina,9839260,351862000,Liberia,,,2019,,,399.7,228741,224983,,https://www.wikidata.org/wiki/Q104379697
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Isabella,9839272,,Liberia,,,2019,,,,,,,https://www.wikidata.org/wiki/Q101933760
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Arina,9839284,374607000,Liberia,,,2019,,,399.8,228741,224983,,https://www.wikidata.org/wiki/Q104379699
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Nela,9839296,,Liberia,,,2019,,,,,,,https://www.wikidata.org/wiki/Q101933815
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Sixin,9839301,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q141255330
 Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Gülsün,9839430,,Panama,,,2019,,,,210000,,,https://www.wikidata.org/wiki/Q77265550
-Mediterranean Shipping Company,Mediterranean Shipping Company,IMO 9839442,9839442,,Panama,,,2019,,,,,,,https://www.wikidata.org/wiki/Q88358422
-Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Aries,9857169,255806335,Portugal,,,2020,,,366,149525,,,https://www.wikidata.org/wiki/Q125461639
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Samar,9839442,,Panama,,,2019,,,,,,,https://www.wikidata.org/wiki/Q88358422
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Leni,9839454,356432000,Panama,,,2019,,,399.9,232618,228149,,https://www.wikidata.org/wiki/Q104379709
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Mia,9839466,,Panama,,,,,,,,,,https://www.wikidata.org/wiki/Q142922526
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Febe,9839478,372729000,Panama,,,2019,,,400,232618,228149,,https://www.wikidata.org/wiki/Q104379712
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Ambra,9839480,352269000,Panama,,,2020,,,399.9,232618,228149,,https://www.wikidata.org/wiki/Q104379713
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Josseline,9842061,636019206,Liberia,,,2019,,,366,140976,150893,,https://www.wikidata.org/wiki/Q104379812
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Jewel,9842073,636019207,Liberia,,,2019,,,365.8,140976,150893,,https://www.wikidata.org/wiki/Q104379813
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Faith,9842085,636019213,Liberia,,,2019,,,366,141000,149831,,https://www.wikidata.org/wiki/Q104379814
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Aliya,9842097,636019215,Liberia,,,2019,,,366,141000,149831,,https://www.wikidata.org/wiki/Q104379815
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Kanoko,9842102,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922527
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Orion,9857157,,Portugal,,,,,,,,,,https://www.wikidata.org/wiki/Q142922528
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Aries,9857169,255806335,Portugal,2020,,2020,,,366,149525,,,https://www.wikidata.org/wiki/Q125461639
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Virgo,9857171,255806340,Portugal,2020,,2020,,,366,149525,157585,,https://www.wikidata.org/wiki/Q104380417
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Auriga,9857183,255806338,Portugal,,,2020,,,366,149525,158097,,https://www.wikidata.org/wiki/Q104380419
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Apolline,9896983,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922529
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Amelia,9896995,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922531
 Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Diletta,9897004,636020598,Liberia,,,,,,399.77,,,,https://www.wikidata.org/wiki/Q113134973
-Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Washington,9908047,,Liberia,,,2022,,,335,,,,https://www.wikidata.org/wiki/Q124880621
-Mediterranean Shipping Company,Mediterranean Shipping Company,IMO 9929429,9929429,636022601,Liberia,,,2023,,,399.93,236184,,,https://www.wikidata.org/wiki/Q117230166
-Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Loreto,9934735,636022600,Liberia,,,2023,,,399.9,233328,,,https://www.wikidata.org/wiki/Q117230124
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Michelle,9897016,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922532
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Allegra,9897028,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922533
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Washington,9908047,,Liberia,,,2022,,,335,,150000,,https://www.wikidata.org/wiki/Q124880621
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Virginia,9908059,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922534
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Fatma,9927251,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922535
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Aaya,9927263,,Liberia,,,2022,,,366,,,,https://www.wikidata.org/wiki/Q137582179
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Sofia,9927275,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922538
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Daria,9927287,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922539
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Kayley,9927299,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922540
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Irina,9929429,636022601,Liberia,,,2023,,,399.93,236184,281456,,https://www.wikidata.org/wiki/Q117230166
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Michel Cappellini,9929431,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922541
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Tessa,9930038,636022102,Liberia,,,2023,,,399,236078,,,https://www.wikidata.org/wiki/Q133307087
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Celestino Maresca,9930040,,Liberia,,,2023,,,,,,,https://www.wikidata.org/wiki/Q124402978
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Raya,9930052,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922542
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Nicola Mastro,9930064,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922544
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Bianca Silvia,9930935,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q141256178
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Berangere,9930947,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922545
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Darlene,9930959,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922546
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC C. Montaine,9930961,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922547
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Turkiye,9931288,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922549
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Micol,9931290,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922551
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Calypso,9932036,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922552
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Taylor,9932048,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922553
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Monica Cristina,9932050,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922554
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Freya,9932062,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922555
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Mara,9932892,,Liberia,,,2023,,,364,152165,,,https://www.wikidata.org/wiki/Q130851334
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Victoria,9932907,,Liberia,,,,,,,152165,,,https://www.wikidata.org/wiki/Q142936394
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Azra,9932919,,Portugal,,,,,,,,,,https://www.wikidata.org/wiki/Q142922557
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Adya,9932921,,Portugal,,,,,,,,,,https://www.wikidata.org/wiki/Q142922558
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Loreto,9934735,636022600,Liberia,,,2023,,,399.9,233328,240000,,https://www.wikidata.org/wiki/Q117230124
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Mariella,9934747,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922559
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Gemma,9936616,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922561
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Claude Girardet,9936628,636022921,Liberia,,,2023,,,399,235651,,,https://www.wikidata.org/wiki/Q133278217
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Mette,9936630,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922562
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC China,9936642,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922563
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Candida,9946714,,Liberia,,,,,,,155492,,,https://www.wikidata.org/wiki/Q142936402
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Orsola,9946726,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922565
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Gioia Tauro,9946738,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922566
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Claire,9946740,,Liberia,,,,,,,155996,,,https://www.wikidata.org/wiki/Q142936403
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Noa Ariela,9946843,,Liberia,,,,,,,155492,,,https://www.wikidata.org/wiki/Q142936404
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Valentina,9946855,,Liberia,,,,,,,155492,,,https://www.wikidata.org/wiki/Q142936406
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Victorine,9946867,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q141968210
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Carmelita,9946879,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922567
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Quitterie,9946881,,Liberia,,,2024,,,366,155492,,,https://www.wikidata.org/wiki/Q126948086
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Juliette,9946893,,Liberia,,,,,,,155492,,,https://www.wikidata.org/wiki/Q142936407
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Chiyo,9947110,,Liberia,,,,,,,155492,,,https://www.wikidata.org/wiki/Q142936408
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Vivienne,9947122,,Liberia,,,,,,,155492,,,https://www.wikidata.org/wiki/Q142936409
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Giusy,9947134,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922568
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Anita,9947146,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922569
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Lella,9947158,,Liberia,,,,,,,155492,,,https://www.wikidata.org/wiki/Q142936411
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Marianna D XVI,9947160,,Liberia,,,,,,,155996,,,https://www.wikidata.org/wiki/Q142936412
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Viola,9947172,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922571
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Eleonore,9954735,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922572
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Elisabetta,9954747,,Liberia,,,2025,,,365.9,,,,https://www.wikidata.org/wiki/Q135006617
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Stacey,9954759,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922574
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Olivia,9954761,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922575
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Nahara,9955789,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922576
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Nurya G,9955791,,Liberia,,,,,,,45387,,,https://www.wikidata.org/wiki/Q142936414
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Thais,9957347,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922578
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Rose,9957359,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922579
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Maura,9962536,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922580
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Ilenia,9962548,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922581
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Iva,9962550,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922582
 Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Idania,9962562,636023021,Liberia,,,2024,,,366,155084,,,https://www.wikidata.org/wiki/Q132887200
-Mediterranean Shipping Company,Mediterranean Shipping Company,IMO 9963619,9963619,,Liberia,,,2025,,,367.5,150587,,,https://www.wikidata.org/wiki/Q139591147
-Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Crapolla,9963621,,,,,2025,,,365.9,150587,,,https://www.wikidata.org/wiki/Q138900163
-Mediterranean Shipping Company,Mediterranean Shipping Company,IMO 9983671,9983671,,Liberia,,,2024,,,272.21,75448,,,https://www.wikidata.org/wiki/Q138720620
-Mediterranean Shipping Company,Mediterranean Shipping Company,IMO 9987304,9987304,,Liberia,,,2025,,,366,155104,,,https://www.wikidata.org/wiki/Q140627383
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Marie,9962574,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922584
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Ilaria,9962586,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922586
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Lorenza,9962598,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922587
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Elenoire,9962603,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922588
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Simona,9962615,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922589
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC America,9963580,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q141256479
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Annabella,9963592,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922591
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Nerano,9963607,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922592
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Ieranto,9963619,,Liberia,,,2025,,,367.5,150587,,,https://www.wikidata.org/wiki/Q139591147
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Crapolla,9963621,,Liberia,,,2025,,,365.9,150587,,,https://www.wikidata.org/wiki/Q138900163
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Ischia,9963633,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922593
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Mariagrazia,9964194,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922594
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Napoli,9964209,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922595
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Rome,9964211,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922598
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Palermo,9964223,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q141256522
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Milan,9964235,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922599
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Catania,9964247,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922600
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Jiani,9966934,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922601
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Yuxin,9966946,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922602
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Sujin,9966958,,Liberia,,,,,,,21979,,,https://www.wikidata.org/wiki/Q142936419
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Jenna,9966960,,Liberia,,,,,,,21979,,,https://www.wikidata.org/wiki/Q142936420
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Chaewon,9966972,,Liberia,,,,,,,21979,,,https://www.wikidata.org/wiki/Q142936421
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Taerim,9966984,,Liberia,,,2024,,,171.9,21979,,,https://www.wikidata.org/wiki/Q135488691
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Aebin,9966996,,Liberia,,,,,,,21979,,,https://www.wikidata.org/wiki/Q142936422
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Kyungmin,9967005,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922604
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Sijing,9967017,,Liberia,,,,,,,21979,,,https://www.wikidata.org/wiki/Q142936423
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Somin,9967029,,Liberia,,,,,,,21979,,,https://www.wikidata.org/wiki/Q142936427
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Maputo,9967263,636023023,Liberia,2024,,,,,,75154,,,https://www.wikidata.org/wiki/Q142935800
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Mombasa,9967275,,Liberia,,,2024,,,272,,,,https://www.wikidata.org/wiki/Q137709304
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Mariacristina,9968279,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922605
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Carmela,9968281,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922606
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Dolette,9968293,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922607
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Josefina,9968308,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922608
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Marie Leslie,9968310,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922610
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Salerno,9968322,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922612
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Cote D'Ivoire,9974474,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922613
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Togo,9974486,,Liberia,,,2025,,,260.00,79103,,,https://www.wikidata.org/wiki/Q141946527
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Cameroon,9974498,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922614
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Ghana,9974503,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922615
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Uganda,9974515,,Liberia,,,,,,,79181,,,https://www.wikidata.org/wiki/Q142936430
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Senegal,9974527,,Liberia,,,,,,,79181,,,https://www.wikidata.org/wiki/Q142936432
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Gabon,9974539,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922616
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Nigeria,9974541,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922618
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Namibia,9974553,636024939,Liberia,,,2025,,,260,79181,,,https://www.wikidata.org/wiki/Q141912885
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Benin,9974565,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922619
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Pantera,9975557,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922620
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Lyon,9975569,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922621
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Rouen,9975571,,Liberia,,,2025,,,272,,,,https://www.wikidata.org/wiki/Q135006582
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Le Havre,9975583,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922623
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Marseille,9975595,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922625
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Calais,9975600,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922626
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Angola,9978729,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922627
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Tanzania,9978731,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922628
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Flora,9978937,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922629
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Muge,9978949,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922631
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Hortense,9978951,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922632
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Procida,9978963,,Liberia,,,,,,,101311,,,https://www.wikidata.org/wiki/Q142936435
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Gabriella,9978975,,Liberia,,,,,,,101311,,,https://www.wikidata.org/wiki/Q142936436
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Firenze,9978987,,Liberia,,,,,,,101311,,,https://www.wikidata.org/wiki/Q142936437
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Pisa,9978999,,Liberia,,,,,,,101311,,,https://www.wikidata.org/wiki/Q142936438
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Sary,9979008,,Liberia,,,,,,,101311,,,https://www.wikidata.org/wiki/Q142936439
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Boston,9979010,,Liberia,,,,,,,101311,,,https://www.wikidata.org/wiki/Q142936441
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Sabrina,9979022,,Liberia,,,,,,,101311,,,https://www.wikidata.org/wiki/Q142936442
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Tema VIII,9983669,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922633
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Cotonou VIII,9983671,,Liberia,,,2024,,,272.21,75448,,,https://www.wikidata.org/wiki/Q138720620
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Takoradi VIII,9983683,,Portugal,,,,,,,,,,https://www.wikidata.org/wiki/Q142922635
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Douala VIII,9983695,,Portugal,,,,,,,75448,,,https://www.wikidata.org/wiki/Q142936443
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Siena,9987275,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922636
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Verona,9987287,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922638
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Olbia,9987299,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922639
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Annamaria,9987304,,Liberia,,,2025,,,366,155104,,,https://www.wikidata.org/wiki/Q140627383
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Germany,9987316,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922640
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC San Francisco,9987328,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922641
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Alessia,9987330,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922642
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Savannah,9987342,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922643
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Linzie,9987354,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922645
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Grace,9987366,,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q142922646
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Iris,9987378,,Liberia,,,,,,,155104,,,https://www.wikidata.org/wiki/Q142936446
+Mediterranean Shipping Company,Mediterranean Shipping Company,MSC Sahara XVI,9987380,,Liberia,,,,,,,155104,,,https://www.wikidata.org/wiki/Q142936447

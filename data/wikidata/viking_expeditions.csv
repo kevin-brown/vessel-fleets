@@ -1,3 +1,3 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
 Viking Expeditions,Viking Expeditions,Viking Octantis,9863194,259070000,Norway,,,2021,,,,,,,https://www.wikidata.org/wiki/Q111948626
-Viking Expeditions,Viking Expeditions,Viking Polaris,9863209,259144000,Norway,,,2022,,,205.00,30114,,,https://www.wikidata.org/wiki/Q115555988
+Viking Expeditions,Viking Expeditions,Viking Polaris,9863209,259144000,Norway,,,2022,,,205.00,30114,4059,,https://www.wikidata.org/wiki/Q115555988
