@@ -25,7 +25,6 @@ Q86061968|P8047|Q1014|P582|somevalue|S854|"https://www.yangming.com/service/serv
 Q52380631|P8047|Q1014|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
 Q52380631|P8047|Q804|P582|somevalue|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
 Q83566151|P8047|Q17|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83566151|P8047|Q804|P582|somevalue|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
 Q52380824|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q52380824|P8047|Q8646|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q52353183|P8047|Q1014|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
@@ -154,3 +153,45 @@ Q117028832|Lnb|"«YM World»"
 Q83640173|Lde|"YM Essence"
 Q83649412|Lde|"YM Enlightenment"
 Q84253471|Lde|"YM Express"
+Q143002510|P587|"563234400"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM CONTINUITY (IMO 9864590)"|S813|+2026-12-25T00:00:00Z/11
+Q104378997|P587|"563226100"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM WELLBEING (IMO 9820908)"|S813|+2026-12-25T00:00:00Z/11
+Q104378997|P587|"355563000"|P582|somevalue|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM WELLBEING (IMO 9820908)"|S813|+2026-12-25T00:00:00Z/11
+Q143002474|P587|"563343800"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM WEIGHT (IMO 1019814)"|S813|+2026-12-25T00:00:00Z/11
+Q83631620|P587|"636014557"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM MANDATE (IMO 9438523)"|S813|+2026-12-25T00:00:00Z/11
+Q101923101|P587|"563281600"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM WELCOME (IMO 9708459)"|S813|+2026-12-25T00:00:00Z/11
+Q104034928|P587|"563281900"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM WINDOW (IMO 9708435)"|S813|+2026-12-25T00:00:00Z/11
+Q104034928|P587|"477769600"|P582|somevalue|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM WINDOW (IMO 9708435)"|S813|+2026-12-25T00:00:00Z/11
+Q104034930|P587|"563289200"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM WREATH (IMO 9708473)"|S813|+2026-12-25T00:00:00Z/11
+Q104034930|P587|"477096300"|P582|somevalue|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM WREATH (IMO 9708473)"|S813|+2026-12-25T00:00:00Z/11
+Q104098621|P587|"563226200"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM WARRANTY (IMO 9757228)"|S813|+2026-12-25T00:00:00Z/11
+Q104098621|P587|"356941000"|P582|somevalue|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM WARRANTY (IMO 9757228)"|S813|+2026-12-25T00:00:00Z/11
+Q104380695|P587|"563234700"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM CAPACITY (IMO 9864540)"|S813|+2026-12-25T00:00:00Z/11
+Q104380695|P587|"636019896"|P582|somevalue|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM CAPACITY (IMO 9864540)"|S813|+2026-12-25T00:00:00Z/11
+Q83493191|P587|"563291300"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM WIND (IMO 9708461)"|S813|+2026-12-25T00:00:00Z/11
+Q117028832|P587|"563286900"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM WORLD (IMO 9684653)"|S813|+2026-12-25T00:00:00Z/11
+Q117028832|P587|"477478800"|P582|somevalue|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM WORLD (IMO 9684653)"|S813|+2026-12-25T00:00:00Z/11
+Q83566151|P587|"431027000"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: ONE THESEUS (IMO 9356701)"|S813|+2026-12-25T00:00:00Z/11
+Q52380852|P587|"563281800"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM WIDTH (IMO 9708447)"|S813|+2026-12-25T00:00:00Z/11
+Q52380852|P587|"477129300"|P582|somevalue|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM WIDTH (IMO 9708447)"|S813|+2026-12-25T00:00:00Z/11
+Q52380824|P587|"563288500"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM WITNESS (IMO 9704609)"|S813|+2026-12-25T00:00:00Z/11
+Q52380824|P587|"477524100"|P582|somevalue|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM WITNESS (IMO 9704609)"|S813|+2026-12-25T00:00:00Z/11
+Q52380738|P587|"563286300"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM WISH (IMO 9684641)"|S813|+2026-12-25T00:00:00Z/11
+Q52380738|P587|"477006500"|P582|somevalue|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM WISH (IMO 9684641)"|S813|+2026-12-25T00:00:00Z/11
+Q52380828|P587|"563287100"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM WHOLESOME (IMO 9704611)"|S813|+2026-12-25T00:00:00Z/11
+Q52380828|P587|"477524700"|P582|somevalue|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM WHOLESOME (IMO 9704611)"|S813|+2026-12-25T00:00:00Z/11
+Q52380834|P587|"563281500"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM WARMTH (IMO 9704647)"|S813|+2026-12-25T00:00:00Z/11
+Q52380834|P587|"477948800"|P582|somevalue|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM WARMTH (IMO 9704647)"|S813|+2026-12-25T00:00:00Z/11
+Q143002505|P587|"533132851"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: MTT LABUAN (IMO 9984986)"|S813|+2026-12-25T00:00:00Z/11
+Q143002484|P587|"563246400"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM TOPMOST (IMO 9878515)"|S813|+2026-12-25T00:00:00Z/11
+Q83490214|P587|"563286800"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM WELLHEAD (IMO 9684665)"|S813|+2026-12-25T00:00:00Z/11
+Q83490525|P587|"563286400"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM WONDROUS (IMO 9684677)"|S813|+2026-12-25T00:00:00Z/11
+Q83490404|P587|"563282100"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM WINNER (IMO 9684689)"|S813|+2026-12-25T00:00:00Z/11
+Q83490520|P587|"563281700"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM WELLNESS (IMO 9704623)"|S813|+2026-12-25T00:00:00Z/11
+Q83490609|P587|"563282200"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM WORTH (IMO 9704635)"|S813|+2026-12-25T00:00:00Z/11
+Q83632018|P587|"636018262"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM PLUM (IMO 9198264)"|S813|+2026-12-25T00:00:00Z/11
+Q83632196|P587|"563250800"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM INCREMENT (IMO 9319143)"|S813|+2026-12-25T00:00:00Z/11
+Q84252458|P587|"636014996"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM MUTUALITY (IMO 9455870)"|S813|+2026-12-25T00:00:00Z/11
+Q143002489|P587|"563232300"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM TRAVEL (IMO 9878503)"|S813|+2026-12-25T00:00:00Z/11
+Q143002492|P587|"563155200"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM TROPHY (IMO 9789996)"|S813|+2026-12-25T00:00:00Z/11
+Q143002493|P587|"563141200"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM TRUST (IMO 9789972)"|S813|+2026-12-25T00:00:00Z/11
+Q143002507|P587|"563259400"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM CELEBRITY (IMO 9864502)"|S813|+2026-12-25T00:00:00Z/11
