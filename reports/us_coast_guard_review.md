@@ -45,6 +45,19 @@ Thunder Bay, most 75-ft and 65-ft tenders, and most 65-ft tugs.
 Flags, owners, names and history. Decommissioned 210-ft and 87-ft cutters were not sorted
 from active ones.
 
+## Boats (under 65 ft)
+
+Not covered by the batch. Wikipedia's equipment list (a lead only) gives about 1,400 boats.
+
+- I searched Wikidata and found boat **classes** (47-ft and 52-ft Motor Lifeboat, Response
+  Boat - Medium and others) but no item for an individual boat in current service.
+  CG 36500 is an individual boat, a preserved one.
+- The four 52-ft lifeboats (Victory, Invincible, Triumph, Intrepid) were individually named.
+  Search results say they were retired in 2021; Wikipedia's equipment list still counts them.
+- The list includes a class item as if it were a vessel: "USCG wooden-hulled 52-foot Motor
+  Lifeboat" (Q141429178). Its class should be a boat class, not a motor lifeboat.
+- The spider already accepts any watercraft, so boats would appear once they have items.
+
 ## Questions for you
 
 The Coast Guard websites refuse automated requests, even with network access allowed.
@@ -56,3 +69,6 @@ Could you open these and paste the text or screenshots?
    https://www.news.uscg.mil/Press-Releases/Article/4170932/
 3. Atlantic Area cutter list: https://www.atlanticarea.uscg.mil/AtlanticAreaCutters/
    (and the Pacific Area equivalent), which would source most of the rest.
+
+4. Boats: should the fleet have one item per hull number (about 1,400, each needing a
+   source), only named or notable boats, or classes left as they are?
