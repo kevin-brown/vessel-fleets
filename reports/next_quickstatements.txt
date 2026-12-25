@@ -1,0 +1,116 @@
+Q83632174|P137|Q710318|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105764387|Len|"YM Ideals"
+Q105764388|Len|"YM Immense"
+Q105764383|Len|"YM Image"
+Q105764384|Len|"YM Initiative"
+Q105764749|Len|"YM Instruction"
+Q105765613|Len|"YM Efficiency"
+Q117028560|Len|"YM Modesty"
+Q117028561|Len|"YM Moderation"
+Q105768363|Len|"YM Upsurgence"
+Q141252600|Len|"YM Ubiquity"
+Q141252600|P1448|en:"YM Ubiquity"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: YM UBIQUITY (IMO 9462706)"|S813|+2026-12-25T00:00:00Z/11
+Q105769845|P137|Q710318|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83490525|P137|Q710318|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet, Page 7, Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+Q104378997|P137|Q710318|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q104098621|P137|Q710318|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q117028832|P137|Q710318|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet, Page 7, Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+Q83493191|P137|Q710318|S854|"https://www.seaspancorp.com/operating-fleet/page/6/"|S1476|en:"Operating Fleet, Page 6, Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+Q52380834|P137|Q710318|S854|"https://www.seaspancorp.com/operating-fleet/page/6/"|S1476|en:"Operating Fleet, Page 6, Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+Q52380834|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83493287|P137|Q710318|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83493287|P8047|Q1014|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q101926575|P137|Q710318|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q104098620|P137|Q710318|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52380852|P137|Q710318|S854|"https://www.seaspancorp.com/operating-fleet/page/6/"|S1476|en:"Operating Fleet, Page 6, Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+Q52380852|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83490520|P137|Q710318|S854|"https://www.seaspancorp.com/operating-fleet/page/6/"|S1476|en:"Operating Fleet, Page 6, Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+Q104034930|P137|Q710318|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet, Page 7, Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+Q83490214|P137|Q710318|S854|"https://www.seaspancorp.com/operating-fleet/page/6/"|S1476|en:"Operating Fleet, Page 6, Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+Q83490214|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52380828|P137|Q710318|S854|"https://www.seaspancorp.com/operating-fleet/page/6/"|S1476|en:"Operating Fleet, Page 6, Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+Q52380828|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q104380584|P137|Q710318|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Containership Fleet List - Costamare IR"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q104380583|P137|Q710318|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Containership Fleet List - Costamare IR"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"YM Totality"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Containership Fleet List - Costamare IR"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9860922"|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Containership Fleet List - Costamare IR"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q710318|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Containership Fleet List - Costamare IR"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"YM Totality"|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Containership Fleet List - Costamare IR"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q1014|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"YM Target"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Containership Fleet List - Costamare IR"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9860934"|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Containership Fleet List - Costamare IR"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q710318|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Containership Fleet List - Costamare IR"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"YM Target"|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Containership Fleet List - Costamare IR"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q1014|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"YM Tiptop"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Containership Fleet List - Costamare IR"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9860946"|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Containership Fleet List - Costamare IR"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q710318|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Containership Fleet List - Costamare IR"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"YM Tiptop"|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Containership Fleet List - Costamare IR"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q1014|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"YM Travel"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9878503"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q710318|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"YM Travel"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"YM Topmost"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9878515"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q710318|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"YM Topmost"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"YM Together"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9789984"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q710318|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"YM Together"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q1014|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"YM Trophy"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9789996"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q710318|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"YM Trophy"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83490609|P137|Q710318|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet, Page 7, Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+Q101923101|P137|Q710318|S854|"https://www.seaspancorp.com/operating-fleet/page/6/"|S1476|en:"Operating Fleet, Page 6, Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+Q104034928|P137|Q710318|S854|"https://www.seaspancorp.com/operating-fleet/page/6/"|S1476|en:"Operating Fleet, Page 6, Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+Q52380738|P137|Q710318|S854|"https://www.seaspancorp.com/operating-fleet/page/6/"|S1476|en:"Operating Fleet, Page 6, Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+Q52380738|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q138510025|P8047|Q1014|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: YM WILLPOWER (IMO 1019785)"|S813|+2026-12-25T00:00:00Z/11
+Q138510025|Len|"YM Willpower"
+Q138510025|P1448|en:"YM Willpower"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: YM WILLPOWER (IMO 1019785)"|S813|+2026-12-25T00:00:00Z/11
+Q138510025|P31|Q17210|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: YM WILLPOWER (IMO 1019785)"|S813|+2026-12-25T00:00:00Z/11
+Q140027012|P8047|Q334|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: YM WORTHINESS (IMO 1019797)"|S813|+2026-12-25T00:00:00Z/11
+Q140027012|Len|"YM Worthiness"
+Q140027012|P1448|en:"YM Worthiness"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: YM WORTHINESS (IMO 1019797)"|S813|+2026-12-25T00:00:00Z/11
+Q83490404|P137|Q710318|S854|"https://www.seaspancorp.com/operating-fleet/page/6/"|S1476|en:"Operating Fleet, Page 6, Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
+Q141620592|Len|"YM Wayfinder"
+Q105764385|P137|Q710318|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q137946101|Lmul|"YM Credibility"
+Q137946101|P1448|en:"YM Credibility"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"YM Continuity"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9864590"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q710318|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"YM Continuity"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q105764879|Len|"YM Inauguration"
