@@ -972,6 +972,11 @@ Q101934185|P532|Q23482|S854|"https://mrv.emsa.europa.eu/#public/emission-report"
 Q52380536|P2043|397.6U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/32175"|S1476|en:"DNV Vessel Register: APL MERLION (IMO 9632014)"|S813|+2026-12-25T00:00:00Z/11
 Q84262282|P587|"566483000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: APL BARCELONA, call sign 9V9402 (updated 20 October 2026)"|S813|+2026-12-25T00:00:00Z/11
 Q84266010|P587|"563266000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: APL CAIRO, call sign S6HU3 (updated 20 October 2026)"|S813|+2026-12-25T00:00:00Z/11
+Q112161591|P587|"566960000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: APL DETROIT, call sign 9V9925 (updated 20 October 2026)"|S813|+2026-12-25T00:00:00Z/11
+Q84262774|P587|"566705000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: APL DUBLIN, call sign 9V9404 (updated 20 October 2026)"|S813|+2026-12-25T00:00:00Z/11
+Q83490438|P587|"563234000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: APL FULLERTON, call sign S6NQ (updated 20 October 2026)"|S813|+2026-12-25T00:00:00Z/11
+Q84257075|P587|"566319000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: APL GWANGYANG, call sign 9V9374 (updated 20 October 2026)"|S813|+2026-12-25T00:00:00Z/11
+Q84257078|P587|"566407000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: APL LE HAVRE, call sign 9V9375 (updated 20 October 2026)"|S813|+2026-12-25T00:00:00Z/11
 CREATE
 LAST|Len|"APL Saipan"
 LAST|Den|"container ship"
