@@ -1,9 +1,5 @@
 # DFDS fleet: what is left
 
-## Run the batch
-
-`reports/next_quickstatements.txt` has 50 commands. The tables below assume it has been run. Send me the batch link afterwards.
-
 ## Ferry Site screenshots wanted
 
 The site blocks automated access. Listed most useful first. Full-size screenshots read best.
