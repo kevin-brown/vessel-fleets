@@ -10,18 +10,13 @@ On all 45, the English label, official name, current flag and ZIM operator state
 
 ## Follow-up batch
 
-`reports/next_quickstatements.txt` has 139 commands for what the audit found:
+[Batch 91690](https://qs-dev.toolforge.org/batch/91690/) ran in full. All 139 commands are on Wikidata, and no statement on a ZIM item is ranked preferred.
 
-- **Old names in other languages:** Norwegian, German and Papiamento labels still showed former names.
-- **Home ports:** ZIM Australia, ZIM New Zealand and ZIM Asia still showed Singapore or Majuro, and ZIM Virginia had none. Sources for Monrovia are also added to Tianjin, Antwerp, Ningbo and San Diego. All from EU MRV.
-- **Ranks:** eight preferred statements on Four Star, ZIM China and ZIM America go back to normal. Nothing in the batch is set to preferred. The overall lengths of ZIM China and ZIM America also get a dated DNV reference, so the fleet CSV still picks them.
-- **Conflicting figures:** sourced figures that differ from Wikidata's are added, and 15 unsourced ones they disagree with are removed. All are listed below.
-- **Korean Register:** particulars, build dates and yard numbers for Antwerp and San Diego, from your screenshots.
-- **Coast Guard particulars:** length, beam, tonnage, build year and some references the earlier batch missed.
+It corrected old names in Norwegian, German and Papiamento and four home ports, added Coast Guard and Korean Register particulars, reset eight preferred ranks, and removed 15 unsourced figures that disagreed with sourced ones.
 
 ## Missing information
 
-As Wikidata will stand after the follow-up batch. "No reference" means Wikidata has a value that I could not match to a source.
+As Wikidata stands now. "No reference" means Wikidata has a value that I could not match to a source.
 
 | Ship | IMO | Missing | No reference |
 |---|---|---|---|
@@ -54,7 +49,7 @@ Also open:
 
 ### Figures that disagree
 
-Where a figure with a source disagrees with one without, the follow-up batch removes the unsourced one:
+Where a figure with a source disagreed with one without, the unsourced one was removed:
 
 | Ship | Field | Removed (no source) | Kept (source) |
 |---|---|---|---|
