@@ -81,6 +81,12 @@ The ships listed against a register have certificates issued by that society, ac
 | [RINA](https://www.rina.org) | I found no public register | Ningbo, Antwerp, Tianjin, ZIM Asia |
 | [ClassNK](https://www.classnk.or.jp/register/regships/regships.aspx) | Inconclusive: my searches returned no results even as a test | ZIM Virginia, Antwerp |
 
+## Open question
+
+An Equasis screenshot of the name, flag and company history would settle this one.
+
+- **Four Star (IMO 9280835, ex ZIM Barcelona):** Wikidata still lists ZIM as operator although the ship was broken up. When did ZIM stop operating it?
+
 ## Register lookups to send back
 
 Eight ships would benefit. Try the registers in the order given and stop at the first that lists the ship as classed. The order comes from which societies have issued the ship certificates (US Coast Guard records), so a ship may not be listed.
