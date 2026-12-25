@@ -4,7 +4,7 @@
 - Batch [91460](https://qs-dev.toolforge.org/batch/91460/) ran: 2,423 lines, no errors, all found on Wikidata.
 - Batch [91691](https://qs-dev.toolforge.org/batch/91691/) ran: 504 lines on 102 ships, no errors, all found on Wikidata.
 - ONE's [fleet list](https://www.one-line.com/en/fleet-list) has 288 ships. This review covers 184; 115 others need a charter source (listed at the end).
-- `one.csv` on `main` (re-pulled after the batch) has 156 of the 184. The 28 missing and 7 names still shown as "IMO n" look like the query service lagging behind batch 91460. A new pull would pick up both batches.
+- `one.csv` on `main` (pulled 25 December) has all 184. Its flags differ from ONE's list only on the four ships under Judgement calls; ONE Orinoco and Parana have none. It shows China for the three Seaspan ships, where Gard shows Singapore.
 
 ## What batch 91691 changed
 
