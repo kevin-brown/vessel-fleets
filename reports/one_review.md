@@ -10,7 +10,7 @@
 
 - Adds ONE as operator to 120 existing items and creates 28.
 - Relabels 64 items, adds 62 official names and ends 19 (end date unknown).
-- Sets the flag on 39 ships: 5 had none or are new, the rest replace a flag that ONE's list and a registry both contradict. The old flag ends with date unknown.
+- Replaces the current flag on 34 existing items where ONE's list and a registry both contradict it (old flag ends, date unknown), and adds one to 17 that had none.
 - Fills in tonnages, TEU capacity, build date, call sign, port of registry, dimensions, deadweight, builder and yard number.
 - Adds references to existing unreferenced statements where a source gives the same value.
 - Every statement has a reference. Labels, aliases and descriptions cannot carry one on Wikidata.
