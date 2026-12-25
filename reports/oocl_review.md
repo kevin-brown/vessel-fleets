@@ -1,6 +1,6 @@
 # OOCL fleet review, 25 December 2026
 
-`next_quickstatements.txt` covers 97 ships: 72 items already on Wikidata and 25 new ones (1395 lines).
+`next_quickstatements.txt` covers 97 ships: 72 items already on Wikidata and 25 new ones (1402 lines).
 It passes `lint`, and `preview` shows no failing lines and no new problems. It has not been run.
 
 ## What it does
@@ -28,9 +28,17 @@ Their old flags, call signs and port are ended with an unknown date.
 - **OOCL Brazil and OOCL Durban** now show as ONE Brazil and ONE Durban. **OOCL Rauma** now shows as Elbspring.
 - **OOCL Faith** was named in November, but I found no report of delivery.
 
-## To check
+## Statements the batch removes
 
-- Q84727200 (Samson, a 1900 dredger) carries IMO 1094187, which DNV gives to OOCL Chile. The batch creates OOCL Chile; Samson's IMO needs removing or deprecating, which I have left to you.
+All had no reference.
+
+- Samson (Q84727200), a 1900 dredger: IMO 1094187, which DNV gives to OOCL Chile.
+- OOCL Germany: gross tonnage 199,000. ITU and VesselFinder give 210,890.
+- OOCL Busan: service entry 2007. The annual report gives 2008.
+- OOCL Kapok: length 366 with no unit, replaced by DNV's 366.99 m.
+- OOCL Norfolk: call sign 9HIY9, a Maltese one, replaced by VREX4 from ITU.
+
+One to look at: OOCL Malaysia's length of 356.5 m looks like a typo for 366.5 m (VesselFinder gives 366.47, and its sister ships agree). It has a reference, so I left it.
 
 ## Sources that disagree with Wikidata
 
@@ -42,7 +50,6 @@ The existing value was kept and nothing added.
 | OOCL Bangkok | 9627978 | length | 365.5 m | 366.47 (VesselFinder) |
 | OOCL Beijing | 9477878 | gross tonnage | 91563 | 92131 (DNV) |
 | OOCL Brisbane | 9445502 | length | 260 m | 260.05 (VesselFinder) |
-| OOCL Busan | 9329540 | service entry | 2007 | 2008 (Annual report) |
 | OOCL Canada | 9477880 | gross tonnage | 91563 | 92131 (DNV) |
 | OOCL Canada | 9477880 | beam | 42.9 m | 42.82 (DNV) |
 | OOCL Egypt | 9622631 | length | 366 m, 365.5 m | 366.47 (VesselFinder) |
@@ -50,12 +57,10 @@ The existing value was kept and nothing added.
 | OOCL France | 9622617 | length | 366 m | 366.47 (VesselFinder) |
 | OOCL Genoa | 9613587 | gross tonnage | 91499 | 92111 (DNV) |
 | OOCL Genoa | 9613587 | beam | 42.9 m | 42.78 (DNV) |
-| OOCL Germany | 9776183 | gross tonnage | 199000 | 210890 (ITU) |
 | OOCL Germany | 9776183 | length | 400 m | 399.87 (VesselFinder) |
 | OOCL Guangzhou | 9404869 | length | 260 m | 260.05 (VesselFinder) |
 | OOCL Ho Chi Minh City | 9613599 | gross tonnage | 91499 | 92111 (DNV) |
 | OOCL Ho Chi Minh City | 9613599 | beam | 42.91 m | 42.8 (DNV) |
-| OOCL Kapok | 9949792 | length | 366 | 366.99 (DNV) |
 | OOCL Korea | 9627992 | length | 366 m | 366.47 (VesselFinder) |
 | OOCL Korea | 9627992 | beam | 48 m | 48.2 (VesselFinder) |
 | OOCL Kuala Lumpur | 9367176 | length | 281 m | 280.54 (VesselFinder) |
@@ -88,11 +93,11 @@ Counted after the batch is applied. "Unsourced" means Wikidata has a value with 
 
 | Field | Ships missing it | Unsourced | Where it may come from |
 |---|---|---|---|
-| year | 1 | 1 | Delivery releases; trade press; Equasis |
+| year | 1 | 0 | Delivery releases; trade press; Equasis |
 | TEU | 6 | 0 | CCS or other class registers; OOIL annual report for 2026 (due spring 2027) |
-| GT | 0 | 9 | Class registers; Equasis |
+| GT | 0 | 8 | Class registers; Equasis |
 | DWT | 0 | 0 | Class registers (ABS, LR, CCS); Equasis |
-| length | 0 | 8 | Class registers |
+| length | 0 | 7 | Class registers |
 | beam | 0 | 9 | Class registers |
 | draught | 53 | 3 | Class registers (DNV covers only the ships it classes) |
 | call sign | 0 | 0 | ITU MARS; Equasis |
@@ -120,7 +125,7 @@ Also missing for every ship: flag start dates and earlier flags (Equasis flag hi
 | OOCL Bremerhaven | 9979254 | new | draught, builder, owner | – | operator |
 | OOCL Brisbane | 9445502 | Q105767813 | draught | length, builder, port | operator |
 | OOCL Brussels | 9622590 | Q52380446 | – | builder, port | operator |
-| OOCL Busan | 9329540 | Q83632017 | draught | year, builder, port | operator |
+| OOCL Busan | 9329540 | Q83632017 | draught | builder, port | operator |
 | OOCL California | 9102289 | Q52342595 | – | builder, port | operator |
 | OOCL Canada | 9477880 | Q84262515 | – | GT, beam | – |
 | OOCL Chancay | 1094151 | new | TEU, owner | – | – |
@@ -140,7 +145,7 @@ Also missing for every ship: flag start dates and earlier flags (Equasis flag hi
 | OOCL France | 9622617 | Q52380453 | owner | builder | – |
 | OOCL Gdynia | 9908102 | new | draught, builder | – | – |
 | OOCL Genoa | 9613587 | Q84263855 | – | GT, beam | – |
-| OOCL Germany | 9776183 | Q41715153 | draught, owner | GT, length | – |
+| OOCL Germany | 9776183 | Q41715153 | draught, owner | length | – |
 | OOCL Grace | 9986336 | new | TEU, builder, owner | – | flag |
 | OOCL Guangzhou | 9404869 | Q52378330 | draught | length, builder | – |
 | OOCL Hamburg | 9252008 | Q83489967 | draught, port | builder | operator |
@@ -152,7 +157,7 @@ Also missing for every ship: flag start dates and earlier flags (Equasis flag hi
 | OOCL Italy | 9367205 | Q121084622 | draught, builder, port | – | operator |
 | OOCL Jakarta | 9404883 | Q85982494 | draught | builder, port | operator |
 | OOCL Japan | 9776195 | Q83492944 | draught, owner | builder | – |
-| OOCL Kapok | 9949792 | Q138381982 | builder | length | – |
+| OOCL Kapok | 9949792 | Q138381982 | builder | – | – |
 | OOCL Kobe | 9329526 | Q112245853 | – | draught, builder | – |
 | OOCL Korea | 9627992 | Q117108980 | draught, builder | – | – |
 | OOCL Kuala Lumpur | 9367176 | Q83631367 | port | builder | operator |
