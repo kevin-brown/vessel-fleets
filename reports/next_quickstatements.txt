@@ -45,3 +45,6 @@ Q2555166|P127|Q15410089|P580|+2017-06-23T00:00:00Z/11|S854|"https://www.faktaomf
 +Q1452488|P137|Q833903|P580|+2018-09-00T00:00:00Z/10|P582|+2025-03-00T00:00:00Z/10|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: CORBIERE SEAWAYS (IMO 9323699)"|S813|+2026-12-22T00:00:00Z/11|!S854|"https://www.faktaomfartyg.se/hammerodde_2005.htm"|S1476|sv:"M/S HAMMERODDE (2005)"|S813|+2026-12-25T00:00:00Z/11
 -STATEMENT|Q1452488$0ec0c462-4fae-676e-ba79-703735ade8b2
 +Q1452488|P137|Q15410089|P580|+2025-03-00T00:00:00Z/10|S854|"https://www.faktaomfartyg.se/hammerodde_2005.htm"|S1476|sv:"M/S HAMMERODDE (2005)"|S813|+2026-12-25T00:00:00Z/11
+Q52336781|P176|Q1439358|S854|"https://www.ferry-site.dk/ferry.php?id=8917390&lang=en"|S1476|en:"M/F Patria Seaways — The Ferry Site"|S813|+2026-12-25T00:00:00Z/11
+Q11880210|P532|Q1748|S854|"https://www.ferry-site.dk/ferry.php?id=9192129&lang=en"|S1476|en:"M/F Botnia Seaways — The Ferry Site"|S813|+2026-12-25T00:00:00Z/11
+Q112861863|P2043|193U11573|S854|"https://www.ferry-site.dk/ferry.php?id=9215476&lang=en"|S1476|en:"M/F Gallipoli Seaways — The Ferry Site"|S813|+2026-12-25T00:00:00Z/11

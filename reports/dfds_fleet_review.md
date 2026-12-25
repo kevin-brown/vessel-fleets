@@ -2,7 +2,7 @@
 
 ## Run the batch
 
-`reports/next_quickstatements.txt` has 47 commands. The tables below assume it has been run. Send me the batch link afterwards.
+`reports/next_quickstatements.txt` has 50 commands. The tables below assume it has been run. Send me the batch link afterwards.
 
 ## Ships missing information
 
@@ -12,9 +12,7 @@ Values shown are already on Wikidata but have no source. Entries with no value a
 |---|---|---|
 | Princess Seaways | [8502391](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8502391) | port Hamburg, Devonport, Bergen |
 | King Seaways | [8502406](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8502406) | port Trelleborg, Morlaix |
-| Patria Seaways | [8917390](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=8917390) | builder Fosen Yard |
-| Botnia Seaways | [9192129](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9192129) | port; yard no. JLZ98-0701 |
-| Gallipoli Seaways | [9215476](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9215476) | length |
+| Botnia Seaways | [9192129](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9192129) | yard no. JLZ98-0701 |
 | Côte des Dunes | [9232527](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9232527) | builder Aker Finnyards |
 | Artemis Seaways | [9293428](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9293428) | length |
 | Côte des Flandres | [9305843](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9305843) | former owner MyFerryLink |
