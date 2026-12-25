@@ -20,3 +20,10 @@ Also chartered ships known only by name so far, for example 9786827 Ever Gifted,
 - 7900819 Ever Level, 8204523 Ever Greet, 8320901 Ever Given (built 1980s): Wikidata
   still shows Evergreen as current operator. When did each leave?
 - 9975791 Ever Ally: Wikidata gives the flag as Palau, which looks doubtful.
+
+## 3. Equasis: reflagged? (current flag and date)
+No flag, call sign or MMSI change is in the batch for these.
+- 9850551 Ever Forward, 9850563 Ever Fortune: Wikidata says Hong Kong; ITU and USCG say Singapore.
+- 9786815 Ever Genius: Wikidata says Panama; ITU says Singapore.
+- 9811000 Ever Given: Wikidata says Panama; ITU says Liberia.
+- 9820922 Ever Gentle: Wikidata says Liberia; ITU (2026-10-20) says Singapore.
