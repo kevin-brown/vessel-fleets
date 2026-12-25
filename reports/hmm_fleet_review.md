@@ -17,78 +17,78 @@
 
 ## Ships that would benefit from an Equasis data pull
 
-Highest priority first. For each, a screenshot of the ship history page: names, flags and companies. None of the 68 ships has a start date for its current flag on Wikidata, and 41 have no MMSI. Priority 2 (30 ships) changed flag, 3 (8) have a VesselFinder date to confirm, and 4 (30) have neither. Within a priority, renamed ships come first. ITU MARS ship station records can supply an MMSI without a history pull, but give no dates.
+Most useful first: a screenshot of the ship history page (names, flags and companies) settles more for the ships near the top. None of the 68 ships has a start date for its current flag on Wikidata, and 41 have no MMSI. The order counts what each ship still lacks, including an end date for a previous flag, and puts ships whose previous flag disagrees with VesselFinder higher. ITU MARS ship station records can supply an MMSI without a history pull, but give no dates.
 
-| Priority | Ship | IMO | Still needed | VesselFinder lead |
-|--:|---|---|---|---|
-| 2 | HMM Bangkok | 9323510 | South Korea flag start date (from Panama); date of current name; MMSI | flag 2019 Aug; name 2024 Mar |
-| 2 | HMM Cebu | 9312418 | South Korea flag start date (from Liberia); date of current name | flag 2024 Dec; name 2024 Dec |
-| 2 | HMM Colombo | 9323508 | South Korea flag start date (from Panama); date of current name; MMSI | flag 2019 Aug; name 2025 Mar |
-| 2 | HMM Davao | 9308675 | South Korea flag start date (from Thailand); date of current name | flag 2025 Jan; name 2025 Jan |
-| 2 | HMM Dhaka | 9658458 | South Korea flag start date (from Singapore); date of current name; MMSI | flag 2022 May; name 2022 May (from Panama; Wikidata has Singapore) |
-| 2 | HMM Dream | 9637222 | South Korea flag start date (from Marshall Islands); date of current name | flag 2020 Mar; name 2024 May |
-| 2 | HMM Drive | 9637246 | South Korea flag start date (from Marshall Islands); date of current name | flag 2020 Aug; name 2024 Aug |
-| 2 | HMM Harvest | 9712371 | South Korea flag start date (from Hong Kong); date of current name | flag 2025 May; name 2025 May |
-| 2 | HMM Heritage | 9712369 | South Korea flag start date (from Hong Kong); date of current name | flag 2025 Sep; name 2025 Sep |
-| 2 | HMM Manila | 9308663 | South Korea flag start date (from Thailand); date of current name | flag 2024 Dec; name 2024 Dec |
-| 2 | HMM Mongla | 9658446 | South Korea flag start date (from Singapore); date of current name; MMSI | flag 2023 May; name 2023 May (from Marshall Islands; Wikidata has Singapore) |
-| 2 | HMM Oakland | 9385013 | South Korea flag start date (from United Kingdom); date of current name; MMSI | flag 2021 Sep; name 2024 Sep (from Liberia; Wikidata has United Kingdom) |
-| 2 | HMM Pride | 9637260 | South Korea flag start date (from Marshall Islands); date of current name | flag 2020 Sep; name 2024 Aug |
-| 2 | HMM Tacoma | 9385001 | South Korea flag start date (from Marshall Islands); date of current name; MMSI | flag 2024 Feb; name 2024 May |
-| 2 | HMM Victory | 9637258 | South Korea flag start date (from Marshall Islands); date of current name | flag 2020 Aug; name 2024 Aug |
-| 2 | Seabreeze | 9472579 | Liberia flag start date (from Panama); date of current name | flag 2021 Oct |
-| 2 | HMM Algeciras | 9863297 | South Korea flag start date (from Panama) | flag 2023 Oct; name 2020 Apr |
-| 2 | HMM Copenhagen | 9863302 | South Korea flag start date (from Panama) | flag 2024 Jan; name 2020 May |
-| 2 | HMM Dublin | 9863314 | South Korea flag start date (from Panama) | flag 2023 Nov; name 2020 May |
-| 2 | HMM Gdansk | 9863326 | South Korea flag start date (from Panama) | flag 2023 Oct; name 2020 Jun |
-| 2 | HMM Hamburg | 9863338 | South Korea flag start date (from Panama) | flag 2023 Nov; name 2020 Jul |
-| 2 | HMM Helsinki | 9863340 | South Korea flag start date (from Panama) | flag 2023 Nov; name 2020 Jul |
-| 2 | HMM Le Havre | 9868314 | South Korea flag start date (from Panama) | flag 2023 Dec; name 2020 Aug |
-| 2 | HMM Nuri | 9869162 | South Korea flag start date (from Liberia); MMSI | flag 2025 Jun; name 2021 Mar |
-| 2 | HMM Oslo | 9868326 | South Korea flag start date (from Panama) | flag 2023 Dec; name 2020 May |
-| 2 | HMM Raon | 9869215 | South Korea flag start date (from Liberia); MMSI | flag 2025 May; name 2021 May |
-| 2 | HMM Rotterdam | 9868338 | South Korea flag start date (from Panama) | flag 2023 Oct; name 2020 Jun |
-| 2 | HMM Southampton | 9868340 | South Korea flag start date (from Panama) | flag 2023 Dec; name 2020 Jul |
-| 2 | HMM St Petersburg | 9868364 | South Korea flag start date (from Panama) | flag 2023 Dec; name 2020 Sep |
-| 2 | HMM Stockholm | 9868352 | South Korea flag start date (from Panama) | flag 2023 Dec; name 2020 Aug |
-| 3 | HMM Hope | 9637234 | South Korea flag start date; date of current name; MMSI | flag 2014 Mar; name 2024 May |
-| 3 | HMM Jakarta | 9323522 | South Korea flag start date; date of current name; MMSI | flag 2019 Aug; name 2025 Jul |
-| 3 | HMM Paramount | 9625542 | Liberia flag start date; date of current name | flag 2013 Apr; name 2026 Feb |
-| 3 | HMM Platinum | 9637155 | Liberia flag start date; date of current name | flag 2013 Jun; name 2026 Feb |
-| 3 | HMM Premium | 9625530 | Liberia flag start date; date of current name | flag 2013 Mar; name 2025 Nov |
-| 3 | HMM Prestige | 9625528 | Liberia flag start date; date of current name | flag 2013 Feb; name 2025 Dec |
-| 3 | HMM Privilege | 9625554 | Liberia flag start date; date of current name | flag 2013 May; name 2026 Jan |
-| 3 | HMM Amethyst | 9944467 | Liberia flag start date; MMSI | flag 2024 Apr; name 2024 Apr |
-| 4 | HMM Clover | 9998494 | Panama flag start date; MMSI | — |
-| 4 | HMM Daon | 9869227 | South Korea flag start date; MMSI | — |
-| 4 | HMM Diamond | 9944481 | Liberia flag start date; MMSI | — |
-| 4 | HMM Emerald | 9944493 | Liberia flag start date; MMSI | — |
-| 4 | HMM Forest | 9998470 | Panama flag start date; MMSI | — |
-| 4 | HMM Gaon | 9869174 | South Korea flag start date; MMSI | — |
-| 4 | HMM Garam | 9869186 | South Korea flag start date; MMSI | — |
-| 4 | HMM Garnet | 9944455 | Liberia flag start date; MMSI | — |
-| 4 | HMM Green | 9998468 | Panama flag start date; MMSI | — |
-| 4 | HMM Harmony | 9981142 | Panama flag start date; MMSI | — |
-| 4 | HMM Ivy | 1015961 | Panama flag start date; MMSI | — |
-| 4 | HMM Jade | 9998523 | Panama flag start date; MMSI | — |
-| 4 | HMM Juniper | 9998482 | Panama flag start date; MMSI | — |
-| 4 | HMM Leaf | 1015959 | Panama flag start date; MMSI | — |
-| 4 | HMM Master | 9981166 | Panama flag start date; MMSI | — |
-| 4 | HMM Mir | 9869198 | South Korea flag start date; MMSI | — |
-| 4 | HMM Miracle | 9981154 | Panama flag start date; MMSI | — |
-| 4 | HMM Ocean | 9976587 | Liberia flag start date; MMSI | — |
-| 4 | HMM Opal | 9955272 | Liberia flag start date; MMSI | — |
-| 4 | HMM Pearl | 9944508 | Liberia flag start date; MMSI | — |
-| 4 | HMM Peridot | 9955258 | Liberia flag start date; MMSI | — |
-| 4 | HMM Promise | 9742168 | South Korea flag start date; MMSI | — |
-| 4 | HMM Ruby | 9955246 | Liberia flag start date; MMSI | — |
-| 4 | HMM Sage | 9998509 | Panama flag start date; MMSI | — |
-| 4 | HMM Sapphire | 9955260 | Liberia flag start date; MMSI | — |
-| 4 | HMM Sky | 9976599 | Liberia flag start date; MMSI | — |
-| 4 | HMM Topaz | 9955284 | Liberia flag start date; MMSI | — |
-| 4 | HMM Turquoise | 9955296 | Liberia flag start date; MMSI | — |
-| 4 | HMM Vancouver | 9463085 | South Korea flag start date; MMSI | — |
-| 4 | Hyundai Grace | 9330721 | Marshall Islands flag start date; MMSI | — |
+| Ship | IMO | Still needed | VesselFinder lead |
+|---|---|---|---|
+| HMM Dhaka | 9658458 | South Korea flag start date (from Singapore); date of current name; MMSI | flag 2022 May; name 2022 May (from Panama; Wikidata has Singapore) |
+| HMM Mongla | 9658446 | South Korea flag start date (from Singapore); date of current name; MMSI | flag 2023 May; name 2023 May (from Marshall Islands; Wikidata has Singapore) |
+| HMM Oakland | 9385013 | South Korea flag start date (from United Kingdom); date of current name; MMSI | flag 2021 Sep; name 2024 Sep (from Liberia; Wikidata has United Kingdom) |
+| HMM Bangkok | 9323510 | South Korea flag start date (from Panama); date of current name; MMSI | flag 2019 Aug; name 2024 Mar |
+| HMM Colombo | 9323508 | South Korea flag start date (from Panama); date of current name; MMSI | flag 2019 Aug; name 2025 Mar |
+| HMM Tacoma | 9385001 | South Korea flag start date (from Marshall Islands); date of current name; MMSI | flag 2024 Feb; name 2024 May |
+| HMM Cebu | 9312418 | South Korea flag start date (from Liberia); date of current name | flag 2024 Dec; name 2024 Dec |
+| HMM Davao | 9308675 | South Korea flag start date (from Thailand); date of current name | flag 2025 Jan; name 2025 Jan |
+| HMM Dream | 9637222 | South Korea flag start date (from Marshall Islands); date of current name | flag 2020 Mar; name 2024 May |
+| HMM Drive | 9637246 | South Korea flag start date (from Marshall Islands); date of current name | flag 2020 Aug; name 2024 Aug |
+| HMM Harvest | 9712371 | South Korea flag start date (from Hong Kong); date of current name | flag 2025 May; name 2025 May |
+| HMM Heritage | 9712369 | South Korea flag start date (from Hong Kong); date of current name | flag 2025 Sep; name 2025 Sep |
+| HMM Manila | 9308663 | South Korea flag start date (from Thailand); date of current name | flag 2024 Dec; name 2024 Dec |
+| HMM Nuri | 9869162 | South Korea flag start date (from Liberia); MMSI | flag 2025 Jun; name 2021 Mar |
+| HMM Pride | 9637260 | South Korea flag start date (from Marshall Islands); date of current name | flag 2020 Sep; name 2024 Aug |
+| HMM Raon | 9869215 | South Korea flag start date (from Liberia); MMSI | flag 2025 May; name 2021 May |
+| HMM Victory | 9637258 | South Korea flag start date (from Marshall Islands); date of current name | flag 2020 Aug; name 2024 Aug |
+| Seabreeze | 9472579 | Liberia flag start date (from Panama); date of current name | flag 2021 Oct |
+| HMM Hope | 9637234 | South Korea flag start date; date of current name; MMSI | flag 2014 Mar; name 2024 May |
+| HMM Jakarta | 9323522 | South Korea flag start date; date of current name; MMSI | flag 2019 Aug; name 2025 Jul |
+| HMM Algeciras | 9863297 | South Korea flag start date (from Panama) | flag 2023 Oct; name 2020 Apr |
+| HMM Copenhagen | 9863302 | South Korea flag start date (from Panama) | flag 2024 Jan; name 2020 May |
+| HMM Dublin | 9863314 | South Korea flag start date (from Panama) | flag 2023 Nov; name 2020 May |
+| HMM Gdansk | 9863326 | South Korea flag start date (from Panama) | flag 2023 Oct; name 2020 Jun |
+| HMM Hamburg | 9863338 | South Korea flag start date (from Panama) | flag 2023 Nov; name 2020 Jul |
+| HMM Helsinki | 9863340 | South Korea flag start date (from Panama) | flag 2023 Nov; name 2020 Jul |
+| HMM Le Havre | 9868314 | South Korea flag start date (from Panama) | flag 2023 Dec; name 2020 Aug |
+| HMM Oslo | 9868326 | South Korea flag start date (from Panama) | flag 2023 Dec; name 2020 May |
+| HMM Rotterdam | 9868338 | South Korea flag start date (from Panama) | flag 2023 Oct; name 2020 Jun |
+| HMM Southampton | 9868340 | South Korea flag start date (from Panama) | flag 2023 Dec; name 2020 Jul |
+| HMM St Petersburg | 9868364 | South Korea flag start date (from Panama) | flag 2023 Dec; name 2020 Sep |
+| HMM Stockholm | 9868352 | South Korea flag start date (from Panama) | flag 2023 Dec; name 2020 Aug |
+| HMM Amethyst | 9944467 | Liberia flag start date; MMSI | flag 2024 Apr; name 2024 Apr |
+| HMM Clover | 9998494 | Panama flag start date; MMSI | — |
+| HMM Daon | 9869227 | South Korea flag start date; MMSI | — |
+| HMM Diamond | 9944481 | Liberia flag start date; MMSI | — |
+| HMM Emerald | 9944493 | Liberia flag start date; MMSI | — |
+| HMM Forest | 9998470 | Panama flag start date; MMSI | — |
+| HMM Gaon | 9869174 | South Korea flag start date; MMSI | — |
+| HMM Garam | 9869186 | South Korea flag start date; MMSI | — |
+| HMM Garnet | 9944455 | Liberia flag start date; MMSI | — |
+| HMM Green | 9998468 | Panama flag start date; MMSI | — |
+| HMM Harmony | 9981142 | Panama flag start date; MMSI | — |
+| HMM Ivy | 1015961 | Panama flag start date; MMSI | — |
+| HMM Jade | 9998523 | Panama flag start date; MMSI | — |
+| HMM Juniper | 9998482 | Panama flag start date; MMSI | — |
+| HMM Leaf | 1015959 | Panama flag start date; MMSI | — |
+| HMM Master | 9981166 | Panama flag start date; MMSI | — |
+| HMM Mir | 9869198 | South Korea flag start date; MMSI | — |
+| HMM Miracle | 9981154 | Panama flag start date; MMSI | — |
+| HMM Ocean | 9976587 | Liberia flag start date; MMSI | — |
+| HMM Opal | 9955272 | Liberia flag start date; MMSI | — |
+| HMM Paramount | 9625542 | Liberia flag start date; date of current name | flag 2013 Apr; name 2026 Feb |
+| HMM Pearl | 9944508 | Liberia flag start date; MMSI | — |
+| HMM Peridot | 9955258 | Liberia flag start date; MMSI | — |
+| HMM Platinum | 9637155 | Liberia flag start date; date of current name | flag 2013 Jun; name 2026 Feb |
+| HMM Premium | 9625530 | Liberia flag start date; date of current name | flag 2013 Mar; name 2025 Nov |
+| HMM Prestige | 9625528 | Liberia flag start date; date of current name | flag 2013 Feb; name 2025 Dec |
+| HMM Privilege | 9625554 | Liberia flag start date; date of current name | flag 2013 May; name 2026 Jan |
+| HMM Promise | 9742168 | South Korea flag start date; MMSI | — |
+| HMM Ruby | 9955246 | Liberia flag start date; MMSI | — |
+| HMM Sage | 9998509 | Panama flag start date; MMSI | — |
+| HMM Sapphire | 9955260 | Liberia flag start date; MMSI | — |
+| HMM Sky | 9976599 | Liberia flag start date; MMSI | — |
+| HMM Topaz | 9955284 | Liberia flag start date; MMSI | — |
+| HMM Turquoise | 9955296 | Liberia flag start date; MMSI | — |
+| HMM Vancouver | 9463085 | South Korea flag start date; MMSI | — |
+| Hyundai Grace | 9330721 | Marshall Islands flag start date; MMSI | — |
 
 [IMO GISIS](https://gisis.imo.org) ship particulars also give dated name and flag history, so it can stand in for Equasis here. It shows Inferro's registered owner as Continent Maritime and no link to HMM, so Inferro stays out.
 
@@ -278,6 +278,10 @@ Run as [batch 91273](https://qs-dev.toolforge.org/batch/91273/): 260 lines on 26
 - **GISIS:** also dates Haian Opus's Panama flag from July 2024 and adds its MMSI. HMM Blessing gets its Marshall Islands period (May 2018 to February 2022); its pre-delivery name Monet is an alias only. HMM Aquamarine's build month is April 2024, though HMM's list says August 2023.
 - **Korean Register:** moulded depth is taken from the rule dimensions (27.90 m), and its exact build dates replace the GISIS months for Aquamarine and Blessing. Blessing, Daon, Gaon and Garam also get their Korean names as labels.
 - **Not added:** existing draft and length values that differ slightly from the register, owners and managers.
+
+## Equasis batch for Hyundai Hongkong, pending
+
+`next_quickstatements.txt`, 6 lines, not yet run. From the Equasis ship history: United Kingdom flag July 2006 to December 2013, Cyprus from December 2013, the name from July 2006, MMSI, and service entry 27 July 2006 in place of an unreferenced year. The single-ship owner and the managers are not added.
 
 ## Register batch 91405
 
