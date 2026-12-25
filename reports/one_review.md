@@ -15,6 +15,21 @@
 - Adds references to existing unreferenced statements where a source gives the same value.
 - Every statement has a reference. Labels, aliases and descriptions cannot carry one on Wikidata.
 
+## Open questions: Equasis screenshots
+
+On [Equasis](https://www.equasis.org), search by IMO and open the ship history (names, flags, companies).
+
+First set:
+
+| IMO | Ship | What it settles |
+|---|---|---|
+| 9786736 | Seaspan Osprey | Still with ONE? |
+| 9793909 | Seaspan Falcon | Current name and operator |
+| 9793923 | Seaspan Harrier | Still with ONE? |
+| 9302138 | ONE Hannover | Flag: ONE says Singapore, EU MRV 2025 Panama, US Coast Guard Liberia |
+| 9937311 | ONE Orinoco | Current flag |
+| 9937335 | ONE Parana | Current flag |
+
 ## Coverage after the batch (of 184)
 Gross tonnage 184, build year 184, flag 182, build date (P571) 182, net tonnage and TEU 181, port 174, call sign 173, length 171, deadweight 135, builder 120, width or beam 84, yard number 75, MMSI 68.
 
@@ -33,7 +48,7 @@ Gross tonnage 184, build year 184, flag 182, build date (P571) 182, net tonnage 
 ## Not in this batch
 - **115 ships with other names**: listed at the end.
 - **Six Seaspan B-class ships** (9685322, 9685334, 9685346, 9685358, 9713349, 9713363): ONE's list still has them, but Wikidata shows HMM from the HMM fleet list. Left as is.
-- **21 flag differences** (`one_flag_differences.csv`): no second source backs ONE's list. Marked in the ship tables. Marked in the ship tables.
+- **21 flag differences** (`one_flag_differences.csv`): no second source backs ONE's list. Marked in the ship tables.
 - **Seaspan Osprey, Falcon, Harrier** (9786736, 9793909, 9793923): in `one.csv` but not on ONE's list. Falcon reported to EU MRV in 2025 as Parana Express. Left as is.
 - Owners were not reviewed beyond that.
 
