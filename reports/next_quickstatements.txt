@@ -1,975 +1,156 @@
-Q52380834|P137|Q710318|S854|"https://www.seaspancorp.com/operating-fleet/page/6/"|S1476|en:"Operating Fleet, Page 6, Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
-Q52380834|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-Q104098621|P137|Q710318|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-CREATE
-LAST|Len|"YM Waverider"
-LAST|Den|"container ship"
-LAST|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P458|"1019826"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P1448|en:"YM Waverider"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P8047|Q865|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P2317|"BHLY"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P532|Q249996|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P4519|159373.6U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P1083|15600U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P571|+2026-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q141620592|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q141620592|P8047|Q334|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q141620592|Len|"YM Wayfinder"
-Q141620592|P1448|en:"YM Wayfinder"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-CREATE
-LAST|Len|"YM Weight"
-LAST|Den|"container ship"
-LAST|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P458|"1019814"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P1448|en:"YM Weight"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P8047|Q334|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P2317|"S6UN2"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P532|Q334|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P4519|159373.6U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P1083|15600U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P571|+2026-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P5006|"58086"|S854|"https://vesselregister.dnv.com/vesselregister/details/58086"|S1476|en:"DNV Vessel Register: YM WEIGHT (IMO 1019814)"|S813|+2026-12-25T00:00:00Z/11
-Q101923101|P137|Q710318|S854|"https://www.seaspancorp.com/operating-fleet/page/6/"|S1476|en:"Operating Fleet, Page 6, Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
-Q104378997|P137|Q710318|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-Q83490214|P137|Q710318|S854|"https://www.seaspancorp.com/operating-fleet/page/6/"|S1476|en:"Operating Fleet, Page 6, Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
-Q83490214|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-Q83490520|P137|Q710318|S854|"https://www.seaspancorp.com/operating-fleet/page/6/"|S1476|en:"Operating Fleet, Page 6, Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
-Q101926575|P137|Q710318|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-Q52380828|P137|Q710318|S854|"https://www.seaspancorp.com/operating-fleet/page/6/"|S1476|en:"Operating Fleet, Page 6, Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
-Q52380828|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-Q52380852|P137|Q710318|S854|"https://www.seaspancorp.com/operating-fleet/page/6/"|S1476|en:"Operating Fleet, Page 6, Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
-Q52380852|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-Q138510025|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q138510025|P8047|Q1014|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q138510025|Len|"YM Willpower"
-Q138510025|P1448|en:"YM Willpower"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q138510025|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83493191|P137|Q710318|S854|"https://www.seaspancorp.com/operating-fleet/page/6/"|S1476|en:"Operating Fleet, Page 6, Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
-Q104034928|P137|Q710318|S854|"https://www.seaspancorp.com/operating-fleet/page/6/"|S1476|en:"Operating Fleet, Page 6, Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
-Q83490404|P137|Q710318|S854|"https://www.seaspancorp.com/operating-fleet/page/6/"|S1476|en:"Operating Fleet, Page 6, Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
-Q104098620|P137|Q710318|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-Q52380738|P137|Q710318|S854|"https://www.seaspancorp.com/operating-fleet/page/6/"|S1476|en:"Operating Fleet, Page 6, Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
-Q52380738|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-Q83493287|P137|Q710318|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-Q83493287|P8047|Q1014|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-Q83490525|P137|Q710318|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet, Page 7, Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
-Q117028832|P137|Q710318|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet, Page 7, Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
-Q83490609|P137|Q710318|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet, Page 7, Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
-Q140027012|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q140027012|P8047|Q334|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q140027012|Len|"YM Worthiness"
-Q140027012|P1448|en:"YM Worthiness"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q104034930|P137|Q710318|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet, Page 7, Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
-CREATE
-LAST|Len|"YM Target"
-LAST|Den|"container ship"
-LAST|P31|Q17210|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Containership Fleet List - Costamare IR"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-LAST|P458|"9860934"|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Containership Fleet List - Costamare IR"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-LAST|P127|Q1136433|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Containership Fleet List - Costamare IR"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-LAST|P137|Q710318|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Containership Fleet List - Costamare IR"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-LAST|P1448|en:"YM Target"|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Containership Fleet List - Costamare IR"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-LAST|P8047|Q1014|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-LAST|P2317|"D5XC6"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P587|"636019985"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM TARGET (IMO 9860934)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P4519|132587.1U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P1083|12726U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P2043|331.923U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/35163"|S1476|en:"DNV Vessel Register: YM TARGET (IMO 9860934)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P2049|48.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/35163"|S1476|en:"DNV Vessel Register: YM TARGET (IMO 9860934)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P2262|16U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/35163"|S1476|en:"DNV Vessel Register: YM TARGET (IMO 9860934)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P1093|115761|S854|"https://vesselregister.dnv.com/vesselregister/details/35163"|S1476|en:"DNV Vessel Register: YM TARGET (IMO 9860934)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P176|Q115162051|S854|"https://vesselregister.dnv.com/vesselregister/details/35163"|S1476|en:"DNV Vessel Register: YM TARGET (IMO 9860934)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P617|"YZJ2015-2060"|S854|"https://vesselregister.dnv.com/vesselregister/details/35163"|S1476|en:"DNV Vessel Register: YM TARGET (IMO 9860934)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P571|+2021-02-04T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/35163"|S1476|en:"DNV Vessel Register: YM TARGET (IMO 9860934)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P5006|"35163"|S854|"https://vesselregister.dnv.com/vesselregister/details/35163"|S1476|en:"DNV Vessel Register: YM TARGET (IMO 9860934)"|S813|+2026-12-25T00:00:00Z/11
-CREATE
-LAST|Len|"YM Throne"
-LAST|Den|"container ship"
-LAST|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P458|"9792694"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P1448|en:"YM Throne"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P8047|Q1014|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P2317|"5LFF8"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P587|"636021693"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM THRONE (IMO 9792694)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P4519|136899U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P1083|11714U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P2043|333.9U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: YM THRONE (IMO 9792694)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P571|+2022-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-CREATE
-LAST|Len|"YM Tiptop"
-LAST|Den|"container ship"
-LAST|P31|Q17210|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Containership Fleet List - Costamare IR"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-LAST|P458|"9860946"|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Containership Fleet List - Costamare IR"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-LAST|P127|Q1136433|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Containership Fleet List - Costamare IR"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-LAST|P137|Q710318|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Containership Fleet List - Costamare IR"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-LAST|P1448|en:"YM Tiptop"|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Containership Fleet List - Costamare IR"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-LAST|P8047|Q1014|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-LAST|P2317|"D5XC7"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P587|"636019986"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM TIPTOP (IMO 9860946)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P532|Q3748|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P4519|132651.2U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P1083|12726U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P2043|331.93U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/35164"|S1476|en:"DNV Vessel Register: YM TIPTOP (IMO 9860946)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P2049|48.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/35164"|S1476|en:"DNV Vessel Register: YM TIPTOP (IMO 9860946)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P2262|16U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/35164"|S1476|en:"DNV Vessel Register: YM TIPTOP (IMO 9860946)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P1093|115761|S854|"https://vesselregister.dnv.com/vesselregister/details/35164"|S1476|en:"DNV Vessel Register: YM TIPTOP (IMO 9860946)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P176|Q115162051|S854|"https://vesselregister.dnv.com/vesselregister/details/35164"|S1476|en:"DNV Vessel Register: YM TIPTOP (IMO 9860946)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P617|"YZJ2015-2061"|S854|"https://vesselregister.dnv.com/vesselregister/details/35164"|S1476|en:"DNV Vessel Register: YM TIPTOP (IMO 9860946)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P571|+2021-05-27T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/35164"|S1476|en:"DNV Vessel Register: YM TIPTOP (IMO 9860946)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P5006|"35164"|S854|"https://vesselregister.dnv.com/vesselregister/details/35164"|S1476|en:"DNV Vessel Register: YM TIPTOP (IMO 9860946)"|S813|+2026-12-25T00:00:00Z/11
-CREATE
-LAST|Len|"YM Together"
-LAST|Den|"container ship"
-LAST|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-LAST|P458|"9789984"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-LAST|P137|Q710318|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-LAST|P1448|en:"YM Together"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-LAST|P8047|Q1014|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-LAST|P2317|"5LCZ4"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P587|"636021244"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM TOGETHER (IMO 9789984)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P4519|136899U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P1083|11714U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P2043|333.9U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: YM TOGETHER (IMO 9789984)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P1093|118524|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: YM TOGETHER (IMO 9789984)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P571|+2021-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P5006|"103643"|S854|"https://vesselregister.dnv.com/vesselregister/details/103643"|S1476|en:"DNV Vessel Register: YM TOGETHER (IMO 9789984)"|S813|+2026-12-25T00:00:00Z/11
-CREATE
-LAST|Len|"YM Topmost"
-LAST|Den|"container ship"
-LAST|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-LAST|P458|"9878515"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-LAST|P137|Q710318|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-LAST|P1448|en:"YM Topmost"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-LAST|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-LAST|P2317|"9VAJ6"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P532|Q334|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P4519|136899U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P1083|11714U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P2043|333.9U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: YM TOPMOST (IMO 9878515)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P1093|118523|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: YM TOPMOST (IMO 9878515)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P571|+2021-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-CREATE
-LAST|Len|"YM Totality"
-LAST|Den|"container ship"
-LAST|P31|Q17210|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Containership Fleet List - Costamare IR"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-LAST|P458|"9860922"|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Containership Fleet List - Costamare IR"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-LAST|P127|Q1136433|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Containership Fleet List - Costamare IR"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-LAST|P137|Q710318|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Containership Fleet List - Costamare IR"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-LAST|P1448|en:"YM Totality"|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Containership Fleet List - Costamare IR"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-LAST|P8047|Q1014|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-LAST|P2317|"D5XC5"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P587|"636019984"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM TOTALITY (IMO 9860922)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P4519|132718.9U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P1083|12726U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P2043|332U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/35162"|S1476|en:"DNV Vessel Register: YM TOTALITY (IMO 9860922)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P2049|48.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/35162"|S1476|en:"DNV Vessel Register: YM TOTALITY (IMO 9860922)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P2262|16U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/35162"|S1476|en:"DNV Vessel Register: YM TOTALITY (IMO 9860922)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P1093|115761|S854|"https://vesselregister.dnv.com/vesselregister/details/35162"|S1476|en:"DNV Vessel Register: YM TOTALITY (IMO 9860922)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P176|Q115162051|S854|"https://vesselregister.dnv.com/vesselregister/details/35162"|S1476|en:"DNV Vessel Register: YM TOTALITY (IMO 9860922)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P617|"YZJ2015-2059"|S854|"https://vesselregister.dnv.com/vesselregister/details/35162"|S1476|en:"DNV Vessel Register: YM TOTALITY (IMO 9860922)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P571|+2020-09-25T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/35162"|S1476|en:"DNV Vessel Register: YM TOTALITY (IMO 9860922)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P5006|"35162"|S854|"https://vesselregister.dnv.com/vesselregister/details/35162"|S1476|en:"DNV Vessel Register: YM TOTALITY (IMO 9860922)"|S813|+2026-12-25T00:00:00Z/11
-CREATE
-LAST|Len|"YM Tranquility"
-LAST|Den|"container ship"
-LAST|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P458|"9792682"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P1448|en:"YM Tranquility"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P8047|Q1014|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P2317|"5LEQ6"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P587|"636021578"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM TRANQUILITY (IMO 9792682)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P4519|136899U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P1083|11714U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P2043|333.9U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: YM TRANQUILITY (IMO 9792682)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P1093|118524|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: YM TRANQUILITY (IMO 9792682)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P571|+2022-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-CREATE
-LAST|Len|"YM Travel"
-LAST|Den|"container ship"
-LAST|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-LAST|P458|"9878503"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-LAST|P137|Q710318|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-LAST|P1448|en:"YM Travel"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-LAST|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-LAST|P2317|"9V9758"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P532|Q334|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P4519|136899U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P1083|11714U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P2043|333.9U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: YM TRAVEL (IMO 9878503)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P1093|118523|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: YM TRAVEL (IMO 9878503)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P571|+2021-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-CREATE
-LAST|Len|"YM Trillion"
-LAST|Den|"container ship"
-LAST|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P458|"9792709"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P1448|en:"YM Trillion"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P8047|Q1014|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P2317|"5LGV4"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P587|"636022027"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM TRILLION (IMO 9792709)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P532|Q3748|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P4519|136899U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P1083|11714U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P2043|333.9U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: YM TRILLION (IMO 9792709)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P1093|118524|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: YM TRILLION (IMO 9792709)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P571|+2022-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q104380583|P137|Q710318|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Containership Fleet List - Costamare IR"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-CREATE
-LAST|Len|"YM Trophy"
-LAST|Den|"container ship"
-LAST|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-LAST|P458|"9789996"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-LAST|P137|Q710318|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-LAST|P1448|en:"YM Trophy"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-LAST|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-LAST|P2317|"9V6598"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P532|Q334|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P4519|136899U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P1083|11714U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P2043|333.9U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: YM TROPHY (IMO 9789996)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P1093|118524|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: YM TROPHY (IMO 9789996)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P571|+2022-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P5006|"103644"|S854|"https://vesselregister.dnv.com/vesselregister/details/103644"|S1476|en:"DNV Vessel Register: YM TROPHY (IMO 9789996)"|S813|+2026-12-25T00:00:00Z/11
-CREATE
-LAST|Len|"YM Trust"
-LAST|Den|"container ship"
-LAST|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P458|"9789972"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P1448|en:"YM Trust"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P8047|Q334|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P2317|"9V6597"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P532|Q334|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P4519|136899U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P1083|11714U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P2043|333.8U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: YM TRUST (IMO 9789972)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P1093|118524|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: YM TRUST (IMO 9789972)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P571|+2021-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q104380584|P137|Q710318|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Containership Fleet List - Costamare IR"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-CREATE
-LAST|Len|"YM Tutorial"
-LAST|Den|"container ship"
-LAST|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P458|"9792618"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P1448|en:"YM Tutorial"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P8047|Q1014|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P2317|"5LFF5"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P587|"636021690"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM TUTORIAL (IMO 9792618)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P4519|136899U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P1083|11714U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P2043|334.0U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: YM TUTORIAL (IMO 9792618)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P1093|118523|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: YM TUTORIAL (IMO 9792618)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P571|+2022-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q141252600|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q141252600|P8047|Q865|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q141252600|Len|"YM Ubiquity"
-Q141252600|P1448|en:"YM Ubiquity"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q52379363|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-CREATE
-LAST|Len|"YM Unicorn"
-LAST|Den|"container ship"
-LAST|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P458|"9462732"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P1448|en:"YM Unicorn"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P8047|Q865|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P2317|"BLHI"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P532|Q249996|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P4519|103235U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P1083|8626U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P2043|333.2U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: YM UNICORN (IMO 9462732)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P1093|91586|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: YM UNICORN (IMO 9462732)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P571|+2013-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83576011|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83576011|P8047|Q1014|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83629487|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83629487|P8047|Q865|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105768363|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105768363|Len|"YM Upsurgence"
-Q101898332|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83637469|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q52353183|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q52353183|Lde|"Argus"
-Q52353183|Len|"Argus"
-Q52353183|Lnb|"Argus"
-Q52353183|Lpap|"Argus"
-Q52353183|Aen|"NYK Argus"
-Q52353183|P1448|en:"Argus"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83566151|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83566151|Len|"ONE Theseus"
-Q83566151|Lnb|"ONE Theseus"
-Q83566151|Lpap|"ONE Theseus"
-Q83566151|Aen|"NYK Theseus"
-Q83566151|P1448|en:"ONE Theseus"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q117063605|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83632174|P137|Q710318|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-Q83631620|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q84253177|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q86061297|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83639760|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q84252508|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q117028561|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q117028561|Len|"YM Moderation"
-Q117028560|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q117028560|Len|"YM Modesty"
-Q52380631|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q84252458|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83632186|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83632018|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83631948|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83631939|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105765613|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105765613|Len|"YM Efficiency"
-Q83649412|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83640173|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83640173|P8047|Q865|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q84225077|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105769845|P137|Q710318|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-Q84255143|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q84253471|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q86061968|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q86061968|Len|"Anbien Bay"
-Q86061968|Lnb|"Anbien Bay"
-Q86061968|Lpap|"Anbien Bay"
-Q86061968|Aen|"Putnam"
-Q86061968|P1448|mul:"Putnam"|P582|somevalue|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q86061968|P1448|en:"Anbien Bay"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q84261524|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q84261890|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q117025537|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-CREATE
-LAST|Len|"MTT Labuan"
-LAST|Den|"container ship"
-LAST|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P458|"9984986"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P1448|en:"MTT Labuan"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P8047|Q833|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P2317|"9M2999"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q117021369|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q104380695|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-CREATE
-LAST|Len|"YM Celebrity"
-LAST|Den|"container ship"
-LAST|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P458|"9864502"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P1448|en:"YM Celebrity"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P8047|Q334|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P2317|"9V9752"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P532|Q334|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P4519|37435U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P1083|2940U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P571|+2020-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P5006|"42088"|S854|"https://vesselregister.dnv.com/vesselregister/details/42088"|S1476|en:"DNV Vessel Register: YM CELEBRITY (IMO 9864502)"|S813|+2026-12-25T00:00:00Z/11
-Q104380694|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-CREATE
-LAST|Len|"YM Certainty"
-LAST|Den|"container ship"
-LAST|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P458|"9864552"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P1448|en:"YM Certainty"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P8047|Q1014|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P2317|"D5WR3"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P587|"636019897"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM CERTAINTY (IMO 9864552)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P532|Q3748|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P4519|37435U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P1083|2940U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P571|+2020-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P5006|"42805"|S854|"https://vesselregister.dnv.com/vesselregister/details/42805"|S1476|en:"DNV Vessel Register: YM CERTAINTY (IMO 9864552)"|S813|+2026-12-25T00:00:00Z/11
-Q104380692|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-CREATE
-LAST|Len|"YM Continuity"
-LAST|Den|"container ship"
-LAST|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-LAST|P458|"9864590"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-LAST|P137|Q710318|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-LAST|P1448|en:"YM Continuity"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-LAST|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-LAST|P2317|"9V9754"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P532|Q334|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P4519|37435U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P1083|2940U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P571|+2021-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P5006|"43485"|S854|"https://vesselregister.dnv.com/vesselregister/details/43485"|S1476|en:"DNV Vessel Register: YM CONTINUITY (IMO 9864590)"|S813|+2026-12-25T00:00:00Z/11
-CREATE
-LAST|Len|"YM Cooperation"
-LAST|Den|"container ship"
-LAST|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P458|"9864588"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P1448|en:"YM Cooperation"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P8047|Q1014|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P2317|"D5WR6"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P587|"636019900"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM COOPERATION (IMO 9864588)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P532|Q3748|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P4519|37435U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P1083|2940U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P2043|209.75U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/40173"|S1476|en:"DNV Vessel Register: YM COOPERATION (IMO 9864588)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P2049|32.8U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/40173"|S1476|en:"DNV Vessel Register: YM COOPERATION (IMO 9864588)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P2262|11.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/40173"|S1476|en:"DNV Vessel Register: YM COOPERATION (IMO 9864588)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P1093|32720|S854|"https://vesselregister.dnv.com/vesselregister/details/40173"|S1476|en:"DNV Vessel Register: YM COOPERATION (IMO 9864588)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P176|Q703928|S854|"https://vesselregister.dnv.com/vesselregister/details/40173"|S1476|en:"DNV Vessel Register: YM COOPERATION (IMO 9864588)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P617|"1121"|S854|"https://vesselregister.dnv.com/vesselregister/details/40173"|S1476|en:"DNV Vessel Register: YM COOPERATION (IMO 9864588)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P571|+2021-10-01T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/40173"|S1476|en:"DNV Vessel Register: YM COOPERATION (IMO 9864588)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P5006|"40173"|S854|"https://vesselregister.dnv.com/vesselregister/details/40173"|S1476|en:"DNV Vessel Register: YM COOPERATION (IMO 9864588)"|S813|+2026-12-25T00:00:00Z/11
-Q104380693|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q137946101|Lmul|"YM Credibility"
-Q137946101|P1448|en:"YM Credibility"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-Q117063609|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q112862178|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q112862178|P8047|Q865|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105303374|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105303373|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105764387|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105764387|Len|"YM Ideals"
-Q105764383|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105764383|Len|"YM Image"
-Q105764388|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105764388|Len|"YM Immense"
-Q83632198|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105764879|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105764879|Len|"YM Inauguration"
-Q52375590|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83632196|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83632196|P8047|Q334|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105764384|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105764384|Len|"YM Initiative"
-Q105764749|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105764749|Len|"YM Instruction"
-Q105764386|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105764386|Len|"YM Intelligent"
-CREATE
-LAST|Len|"YM Interaction"
-LAST|Den|"container ship"
-LAST|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P458|"9333993"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P137|Q710318|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P1448|en:"YM Interaction"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P8047|Q1014|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P2317|"A8KS7"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P587|"636013119"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM INTERACTION (IMO 9333993)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P532|Q3748|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P4519|21700U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P1083|1805U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P2043|172.7U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: YM INTERACTION (IMO 9333993)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P1093|16488|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: YM INTERACTION (IMO 9333993)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P571|+2007-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-LAST|P5006|"28319"|S854|"https://vesselregister.dnv.com/vesselregister/details/28319"|S1476|en:"DNV Vessel Register: YM INTERACTION (IMO 9333993)"|S813|+2026-12-25T00:00:00Z/11
-Q105764385|P137|Q710318|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-Q105303374|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105303374|P1083|1500U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105303374|P571|+2005-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105303374|P1448|en:"YM Heights"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q104378997|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q104378997|P1083|14574U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q104378997|P571|+2018-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q104378997|P1448|en:"YM Wellbeing"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q141620592|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q141620592|P2317|"S6UN3"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q141620592|P532|Q334|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q141620592|P4519|159373.6U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q141620592|P1083|15600U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q141620592|P2043|364.97U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/48674"|S1476|en:"DNV Vessel Register: YM WAYFINDER (IMO 1019802)"|S813|+2026-12-25T00:00:00Z/11
-Q141620592|P2049|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/48674"|S1476|en:"DNV Vessel Register: YM WAYFINDER (IMO 1019802)"|S813|+2026-12-25T00:00:00Z/11
-Q141620592|P2262|16U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/48674"|S1476|en:"DNV Vessel Register: YM WAYFINDER (IMO 1019802)"|S813|+2026-12-25T00:00:00Z/11
-Q141620592|P1093|151354|S854|"https://vesselregister.dnv.com/vesselregister/details/48674"|S1476|en:"DNV Vessel Register: YM WAYFINDER (IMO 1019802)"|S813|+2026-12-25T00:00:00Z/11
-Q141620592|P176|Q483231|S854|"https://vesselregister.dnv.com/vesselregister/details/48674"|S1476|en:"DNV Vessel Register: YM WAYFINDER (IMO 1019802)"|S813|+2026-12-25T00:00:00Z/11
-Q141620592|P617|"3447"|S854|"https://vesselregister.dnv.com/vesselregister/details/48674"|S1476|en:"DNV Vessel Register: YM WAYFINDER (IMO 1019802)"|S813|+2026-12-25T00:00:00Z/11
-Q141620592|P571|+2026-06-26T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/48674"|S1476|en:"DNV Vessel Register: YM WAYFINDER (IMO 1019802)"|S813|+2026-12-25T00:00:00Z/11
-Q141620592|P5006|"48674"|S854|"https://vesselregister.dnv.com/vesselregister/details/48674"|S1476|en:"DNV Vessel Register: YM WAYFINDER (IMO 1019802)"|S813|+2026-12-25T00:00:00Z/11
-Q141620592|Den|"container ship"
-Q86061297|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q86061297|P587|"636014558"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM MATURITY (IMO 9438535)"|S813|+2026-12-25T00:00:00Z/11
-Q86061297|P617|"N-215"|S854|"https://vesselregister.dnv.com/vesselregister/details/29314"|S1476|en:"DNV Vessel Register: YM MATURITY (IMO 9438535)"|S813|+2026-12-25T00:00:00Z/11
-Q86061297|P571|+2010-07-30T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/29314"|S1476|en:"DNV Vessel Register: YM MATURITY (IMO 9438535)"|S813|+2026-12-25T00:00:00Z/11
-Q86061297|P5006|"29314"|S854|"https://vesselregister.dnv.com/vesselregister/details/29314"|S1476|en:"DNV Vessel Register: YM MATURITY (IMO 9438535)"|S813|+2026-12-25T00:00:00Z/11
-Q84261524|P587|"305313000"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: ANNALISA P (IMO 9437141)"|S813|+2026-12-25T00:00:00Z/11
-Q84261524|P1083|1300U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q84261524|P571|+2008-07-09T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G112635"|S1476|en:"DNV Vessel Register: ANNALISA P (IMO 9437141)"|S813|+2026-12-25T00:00:00Z/11
-Q84261524|P1448|en:"Annalisa P"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83493287|P2317|"5LOK2"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83493287|P587|"636023581"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM WONDERLAND (IMO 9820910)"|S813|+2026-12-25T00:00:00Z/11
-Q83493287|P532|Q3748|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83493287|P4519|146432U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83493287|P1083|14574U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83493287|P571|+2019-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83493287|P5006|"49090"|S854|"https://vesselregister.dnv.com/vesselregister/details/49090"|S1476|en:"DNV Vessel Register: YM WONDERLAND (IMO 9820910)"|S813|+2026-12-25T00:00:00Z/11
-Q140027012|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q140027012|P2317|"S6UN4"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q140027012|P532|Q334|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q140027012|P4519|159373.6U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q140027012|P1083|15600U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q140027012|P2043|347.0U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: YM WORTHINESS (IMO 1019797)"|S813|+2026-12-25T00:00:00Z/11
-Q140027012|P1093|151354|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: YM WORTHINESS (IMO 1019797)"|S813|+2026-12-25T00:00:00Z/11
-Q140027012|P571|+2026-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q140027012|Den|"container ship"
-Q138510025|P2317|"5LTA4"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q138510025|P587|"636024525"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM WILLPOWER (IMO 1019785)"|S813|+2026-12-25T00:00:00Z/11
-Q138510025|P532|Q3748|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q138510025|P4519|159373.6U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q138510025|P1083|15600U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q138510025|P2043|345.0U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: YM WILLPOWER (IMO 1019785)"|S813|+2026-12-25T00:00:00Z/11
-Q138510025|P571|+2026-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q138510025|Den|"container ship"
-Q83631620|P532|Q3748|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83631620|P4519|85869.4U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83631620|P1083|6572U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83631620|P2049|40U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/29313"|S1476|en:"DNV Vessel Register: YM MANDATE (IMO 9438523)"|S813|+2026-12-25T00:00:00Z/11
-Q83631620|P617|"N-214"|S854|"https://vesselregister.dnv.com/vesselregister/details/29313"|S1476|en:"DNV Vessel Register: YM MANDATE (IMO 9438523)"|S813|+2026-12-25T00:00:00Z/11
-Q83631620|P571|+2010-05-19T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/29313"|S1476|en:"DNV Vessel Register: YM MANDATE (IMO 9438523)"|S813|+2026-12-25T00:00:00Z/11
-Q83631620|P5006|"29313"|S854|"https://vesselregister.dnv.com/vesselregister/details/29313"|S1476|en:"DNV Vessel Register: YM MANDATE (IMO 9438523)"|S813|+2026-12-25T00:00:00Z/11
-Q101898332|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q101898332|P2317|"A8OR6"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q101898332|P587|"636013691"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM UPWARD (IMO 9337468)"|S813|+2026-12-25T00:00:00Z/11
-Q101898332|P4519|103614U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q101898332|P1083|8626U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q101898332|P571|+2008-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q101898332|P5006|"29690"|S854|"https://vesselregister.dnv.com/vesselregister/details/29690"|S1476|en:"DNV Vessel Register: YM UPWARD (IMO 9337468)"|S813|+2026-12-25T00:00:00Z/11
-Q101898332|P1448|en:"YM Upward"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q101923101|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q101923101|P2317|"9VMX8"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q101923101|P4519|146073U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q101923101|P1083|14198U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q101923101|P2049|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/38761"|S1476|en:"DNV Vessel Register: YM WELCOME (IMO 9708459)"|S813|+2026-12-25T00:00:00Z/11
-Q101923101|P2262|16U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/38761"|S1476|en:"DNV Vessel Register: YM WELCOME (IMO 9708459)"|S813|+2026-12-25T00:00:00Z/11
-Q101923101|P176|Q703928|S854|"https://vesselregister.dnv.com/vesselregister/details/38761"|S1476|en:"DNV Vessel Register: YM WELCOME (IMO 9708459)"|S813|+2026-12-25T00:00:00Z/11
-Q101923101|P617|"1038"|S854|"https://vesselregister.dnv.com/vesselregister/details/38761"|S1476|en:"DNV Vessel Register: YM WELCOME (IMO 9708459)"|S813|+2026-12-25T00:00:00Z/11
-Q101923101|P571|+2016-08-12T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/38761"|S1476|en:"DNV Vessel Register: YM WELCOME (IMO 9708459)"|S813|+2026-12-25T00:00:00Z/11
-Q101923101|P5006|"38761"|S854|"https://vesselregister.dnv.com/vesselregister/details/38761"|S1476|en:"DNV Vessel Register: YM WELCOME (IMO 9708459)"|S813|+2026-12-25T00:00:00Z/11
-Q101923101|P1448|en:"YM Welcome"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q101926575|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q101926575|P2317|"5LMT7"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q101926575|P587|"636023250"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM WELLSPRING (IMO 9757230)"|S813|+2026-12-25T00:00:00Z/11
-Q101926575|P532|Q3748|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q101926575|P4519|146432U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q101926575|P1083|14574U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q101926575|P571|+2019-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q101926575|P1448|en:"YM Wellspring"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q104034928|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q104034928|P1083|14198U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q104034928|P176|Q703928|S854|"https://vesselregister.dnv.com/vesselregister/details/38757"|S1476|en:"DNV Vessel Register: YM WINDOW (IMO 9708435)"|S813|+2026-12-25T00:00:00Z/11
-Q104034928|P617|"1036"|S854|"https://vesselregister.dnv.com/vesselregister/details/38757"|S1476|en:"DNV Vessel Register: YM WINDOW (IMO 9708435)"|S813|+2026-12-25T00:00:00Z/11
-Q104034928|P571|+2016-05-06T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/38757"|S1476|en:"DNV Vessel Register: YM WINDOW (IMO 9708435)"|S813|+2026-12-25T00:00:00Z/11
-Q104034928|P5006|"38757"|S854|"https://vesselregister.dnv.com/vesselregister/details/38757"|S1476|en:"DNV Vessel Register: YM WINDOW (IMO 9708435)"|S813|+2026-12-25T00:00:00Z/11
-Q104034928|P1448|en:"YM Window"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q104034930|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q104034930|P1083|14078U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q104034930|P176|Q703928|S854|"https://vesselregister.dnv.com/vesselregister/details/38765"|S1476|en:"DNV Vessel Register: YM WREATH (IMO 9708473)"|S813|+2026-12-25T00:00:00Z/11
-Q104034930|P617|"1040"|S854|"https://vesselregister.dnv.com/vesselregister/details/38765"|S1476|en:"DNV Vessel Register: YM WREATH (IMO 9708473)"|S813|+2026-12-25T00:00:00Z/11
-Q104034930|P571|+2017-06-26T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/38765"|S1476|en:"DNV Vessel Register: YM WREATH (IMO 9708473)"|S813|+2026-12-25T00:00:00Z/11
-Q104034930|P5006|"38765"|S854|"https://vesselregister.dnv.com/vesselregister/details/38765"|S1476|en:"DNV Vessel Register: YM WREATH (IMO 9708473)"|S813|+2026-12-25T00:00:00Z/11
-Q104034930|P1448|en:"YM Wreath"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q104098620|P2317|"5LOK3"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q104098620|P587|"636023582"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM WISDOM (IMO 9757216)"|S813|+2026-12-25T00:00:00Z/11
-Q104098620|P1083|14574U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q104098620|P571|+2019-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q104098620|P5006|"48611"|S854|"https://vesselregister.dnv.com/vesselregister/details/48611"|S1476|en:"DNV Vessel Register: YM WISDOM (IMO 9757216)"|S813|+2026-12-25T00:00:00Z/11
-Q104098620|P1448|en:"YM Wisdom"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q104098621|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q104098621|P532|Q334|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q104098621|P1083|14574U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q104098621|P571|+2019-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q104098621|P1448|en:"YM Warranty"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q104380583|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q104380583|P532|Q3748|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q104380583|P1083|12726U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q104380583|P2262|16U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/35160"|S1476|en:"DNV Vessel Register: YM TRIUMPH (IMO 9860908)"|S813|+2026-12-25T00:00:00Z/11
-Q104380583|P571|+2020-07-24T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/35160"|S1476|en:"DNV Vessel Register: YM TRIUMPH (IMO 9860908)"|S813|+2026-12-25T00:00:00Z/11
-Q104380583|P5006|"35160"|S854|"https://vesselregister.dnv.com/vesselregister/details/35160"|S1476|en:"DNV Vessel Register: YM TRIUMPH (IMO 9860908)"|S813|+2026-12-25T00:00:00Z/11
-Q104380583|P1448|en:"YM Triumph"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q104380584|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q104380584|P532|Q3748|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q104380584|P1083|12726U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q104380584|P2262|16U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/35161"|S1476|en:"DNV Vessel Register: YM TRUTH (IMO 9860910)"|S813|+2026-12-25T00:00:00Z/11
-Q104380584|P571|+2020-08-07T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/35161"|S1476|en:"DNV Vessel Register: YM TRUTH (IMO 9860910)"|S813|+2026-12-25T00:00:00Z/11
-Q104380584|P5006|"35161"|S854|"https://vesselregister.dnv.com/vesselregister/details/35161"|S1476|en:"DNV Vessel Register: YM TRUTH (IMO 9860910)"|S813|+2026-12-25T00:00:00Z/11
-Q104380584|P1448|en:"YM Truth"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q104380692|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q104380692|P532|Q3748|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q104380692|P1083|2940U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q104380692|P571|+2020-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q104380692|P5006|"42087"|S854|"https://vesselregister.dnv.com/vesselregister/details/42087"|S1476|en:"DNV Vessel Register: YM CONTINENT (IMO 9864514)"|S813|+2026-12-25T00:00:00Z/11
-Q104380692|P1448|en:"YM Continent"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q104380693|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q104380693|P1083|2940U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q104380693|P571|+2020-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q104380693|P5006|"42269"|S854|"https://vesselregister.dnv.com/vesselregister/details/42269"|S1476|en:"DNV Vessel Register: YM CREDENTIAL (IMO 9864526)"|S813|+2026-12-25T00:00:00Z/11
-Q104380693|P1448|en:"YM Credential"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q104380694|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q104380694|P532|Q3748|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q104380694|P1083|2940U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q104380694|P2262|11.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/40171"|S1476|en:"DNV Vessel Register: YM CENTENNIAL (IMO 9864538)"|S813|+2026-12-25T00:00:00Z/11
-Q104380694|P176|Q703928|S854|"https://vesselregister.dnv.com/vesselregister/details/40171"|S1476|en:"DNV Vessel Register: YM CENTENNIAL (IMO 9864538)"|S813|+2026-12-25T00:00:00Z/11
-Q104380694|P617|"1116"|S854|"https://vesselregister.dnv.com/vesselregister/details/40171"|S1476|en:"DNV Vessel Register: YM CENTENNIAL (IMO 9864538)"|S813|+2026-12-25T00:00:00Z/11
-Q104380694|P571|+2020-09-07T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/40171"|S1476|en:"DNV Vessel Register: YM CENTENNIAL (IMO 9864538)"|S813|+2026-12-25T00:00:00Z/11
-Q104380694|P5006|"40171"|S854|"https://vesselregister.dnv.com/vesselregister/details/40171"|S1476|en:"DNV Vessel Register: YM CENTENNIAL (IMO 9864538)"|S813|+2026-12-25T00:00:00Z/11
-Q104380694|P1448|en:"YM Centennial"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q104380695|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q104380695|P532|Q334|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q104380695|P1083|2940U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q104380695|P2262|11.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/40172"|S1476|en:"DNV Vessel Register: YM CAPACITY (IMO 9864540)"|S813|+2026-12-25T00:00:00Z/11
-Q104380695|P176|Q703928|S854|"https://vesselregister.dnv.com/vesselregister/details/40172"|S1476|en:"DNV Vessel Register: YM CAPACITY (IMO 9864540)"|S813|+2026-12-25T00:00:00Z/11
-Q104380695|P617|"1117"|S854|"https://vesselregister.dnv.com/vesselregister/details/40172"|S1476|en:"DNV Vessel Register: YM CAPACITY (IMO 9864540)"|S813|+2026-12-25T00:00:00Z/11
-Q104380695|P571|+2020-10-28T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/40172"|S1476|en:"DNV Vessel Register: YM CAPACITY (IMO 9864540)"|S813|+2026-12-25T00:00:00Z/11
-Q104380695|P5006|"40172"|S854|"https://vesselregister.dnv.com/vesselregister/details/40172"|S1476|en:"DNV Vessel Register: YM CAPACITY (IMO 9864540)"|S813|+2026-12-25T00:00:00Z/11
-Q104380695|P1448|en:"YM Capacity"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105303373|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105303373|P1083|1500U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105303373|P571|+2005-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105303373|P5006|"26610"|S854|"https://vesselregister.dnv.com/vesselregister/details/26610"|S1476|en:"DNV Vessel Register: YM HORIZON (IMO 9301263)"|S813|+2026-12-25T00:00:00Z/11
-Q105303373|P1448|en:"YM Horizon"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105764383|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105764383|P1083|1805U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105764383|P571|+2006-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105764383|P5006|"27748"|S854|"https://vesselregister.dnv.com/vesselregister/details/27748"|S1476|en:"DNV Vessel Register: YM IMAGE (IMO 9319088)"|S813|+2026-12-25T00:00:00Z/11
-Q105764383|P1448|en:"YM Image"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105764384|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105764384|P1083|1805U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105764384|P571|+2007-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105764384|P5006|"27899"|S854|"https://vesselregister.dnv.com/vesselregister/details/27899"|S1476|en:"DNV Vessel Register: YM INITIATIVE (IMO 9319090)"|S813|+2026-12-25T00:00:00Z/11
-Q105764384|P1448|en:"YM Initiative"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105764385|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105764385|P1083|1805U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105764385|P571|+2007-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105764385|P5006|"28119"|S854|"https://vesselregister.dnv.com/vesselregister/details/28119"|S1476|en:"DNV Vessel Register: YM INVENTIVE (IMO 9319105)"|S813|+2026-12-25T00:00:00Z/11
-Q105764385|P1448|en:"YM Inventive"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105764386|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105764386|P1083|1805U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105764386|P571|+2006-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105764386|P1448|en:"YM Intelligent"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105764387|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105764387|P1083|1805U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105764387|P571|+2006-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105764387|P1448|en:"YM Ideals"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105764388|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105764388|P1083|1805U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105764388|P571|+2006-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105764388|P1448|en:"YM Immense"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105764749|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105764749|P1083|1805U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105764749|P571|+2007-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105764749|P5006|"28121"|S854|"https://vesselregister.dnv.com/vesselregister/details/28121"|S1476|en:"DNV Vessel Register: YM INSTRUCTION (IMO 9331086)"|S813|+2026-12-25T00:00:00Z/11
-Q105764749|P1448|en:"YM Instruction"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105764879|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105764879|P532|Q249996|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105764879|P1083|1805U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105764879|P571|+2007-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105764879|P1448|en:"YM Inauguration"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105765613|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105765613|P1083|4250U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105765613|P571|+2009-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105765613|P5006|"29947"|S854|"https://vesselregister.dnv.com/vesselregister/details/29947"|S1476|en:"DNV Vessel Register: YM EFFICIENCY (IMO 9353280)"|S813|+2026-12-25T00:00:00Z/11
-Q105765613|P1448|en:"YM Efficiency"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105768363|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105768363|P1083|8626U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105768363|P571|+2012-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105768363|P1448|en:"YM Upsurgence"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105769845|P1083|4662U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105769845|P571|+2014-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q105769845|P1448|en:"YM Evolution"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q112862178|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q112862178|P2317|"BLIF"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q112862178|P532|Q249996|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q112862178|P4519|19104U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q112862178|P1083|1500U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q112862178|P2043|160.1U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: YM HAWK (IMO 9299317)"|S813|+2026-12-25T00:00:00Z/11
-Q112862178|P1093|15167|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: YM HAWK (IMO 9299317)"|S813|+2026-12-25T00:00:00Z/11
-Q112862178|P571|+2005-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q112862178|P1448|en:"YM Hawk"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83493191|P2317|"9V3313"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83493191|P532|Q334|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83493191|P4519|146072.7U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83493191|P1083|14078U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83493191|P2049|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/38763"|S1476|en:"DNV Vessel Register: YM WIND (IMO 9708461)"|S813|+2026-12-25T00:00:00Z/11
-Q83493191|P176|Q703928|S854|"https://vesselregister.dnv.com/vesselregister/details/38763"|S1476|en:"DNV Vessel Register: YM WIND (IMO 9708461)"|S813|+2026-12-25T00:00:00Z/11
-Q83493191|P617|"1039"|S854|"https://vesselregister.dnv.com/vesselregister/details/38763"|S1476|en:"DNV Vessel Register: YM WIND (IMO 9708461)"|S813|+2026-12-25T00:00:00Z/11
-Q83493191|P571|+2017-05-26T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/38763"|S1476|en:"DNV Vessel Register: YM WIND (IMO 9708461)"|S813|+2026-12-25T00:00:00Z/11
-Q83493191|P5006|"38763"|S854|"https://vesselregister.dnv.com/vesselregister/details/38763"|S1476|en:"DNV Vessel Register: YM WIND (IMO 9708461)"|S813|+2026-12-25T00:00:00Z/11
-Q117021369|P2317|"T2LJ6"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q117021369|P1083|1560U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q117021369|P571|+1998-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q117021369|P1448|en:"Taichung"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q117025537|P2317|"3FOB4"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q117025537|P1083|1708U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q117025537|P571|+2009-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q117025537|P1448|en:"Horai Bridge"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q117028560|P2317|"D5FE7"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q117028560|P532|Q3748|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q117028560|P1083|6258U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q117028560|P571|+2013-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q117028560|P1448|en:"YM Modesty"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q117028561|P2317|"A8OF4"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q117028561|P532|Q3748|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q117028561|P1083|6258U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q117028561|P571|+2014-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q117028561|P1448|en:"YM Moderation"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q117028832|P2317|"9V3784"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q117028832|P532|Q334|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q117028832|P1083|14080U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q117028832|P2262|16.35U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/38768"|S1476|en:"DNV Vessel Register: YM WORLD (IMO 9684653)"|S813|+2026-12-25T00:00:00Z/11
-Q117028832|P617|"2639"|S854|"https://vesselregister.dnv.com/vesselregister/details/38768"|S1476|en:"DNV Vessel Register: YM WORLD (IMO 9684653)"|S813|+2026-12-25T00:00:00Z/11
-Q117028832|P571|+2015-04-10T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/38768"|S1476|en:"DNV Vessel Register: YM WORLD (IMO 9684653)"|S813|+2026-12-25T00:00:00Z/11
-Q117028832|P5006|"38768"|S854|"https://vesselregister.dnv.com/vesselregister/details/38768"|S1476|en:"DNV Vessel Register: YM WORLD (IMO 9684653)"|S813|+2026-12-25T00:00:00Z/11
-Q117028832|P1448|en:"YM World"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q117063605|P2317|"D5OX7"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q117063605|P532|Q3748|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q117063605|P1083|5551U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q117063605|P2262|14.02U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/22031"|S1476|en:"DNV Vessel Register: YM COSMOS (IMO 9198288)"|S813|+2026-12-25T00:00:00Z/11
-Q117063605|P617|"1224"|S854|"https://vesselregister.dnv.com/vesselregister/details/22031"|S1476|en:"DNV Vessel Register: YM COSMOS (IMO 9198288)"|S813|+2026-12-25T00:00:00Z/11
-Q117063605|P571|+2001-03-21T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/22031"|S1476|en:"DNV Vessel Register: YM COSMOS (IMO 9198288)"|S813|+2026-12-25T00:00:00Z/11
-Q117063605|P5006|"22031"|S854|"https://vesselregister.dnv.com/vesselregister/details/22031"|S1476|en:"DNV Vessel Register: YM COSMOS (IMO 9198288)"|S813|+2026-12-25T00:00:00Z/11
-Q117063605|P1448|en:"YM Cosmos"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q117063609|P2317|"BLIG"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q117063609|P532|Q249996|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q117063609|P1083|1500U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q117063609|P571|+2005-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q117063609|P5006|"26469"|S854|"https://vesselregister.dnv.com/vesselregister/details/26469"|S1476|en:"DNV Vessel Register: YM HARMONY (IMO 9299329)"|S813|+2026-12-25T00:00:00Z/11
-Q117063609|P1448|en:"YM Harmony"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q86061968|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q86061968|P571|+2008-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83640173|P532|Q249996|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83640173|P4519|57320U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83640173|P1083|4662U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83640173|P571|+2014-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q137946101|P2317|"D5WR4"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q137946101|P587|"636019898"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM CREDIBILITY (IMO 9864564)"|S813|+2026-12-25T00:00:00Z/11
-Q137946101|P4519|37435U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q137946101|P1083|2940U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q137946101|P571|+2020-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q137946101|P5006|"43092"|S854|"https://vesselregister.dnv.com/vesselregister/details/43092"|S1476|en:"DNV Vessel Register: YM CREDIBILITY (IMO 9864564)"|S813|+2026-12-25T00:00:00Z/11
-Q84252508|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q84252508|P587|"636014997"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM MOBILITY (IMO 9457737)"|S813|+2026-12-25T00:00:00Z/11
-Q84252508|P1083|6589U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q84252508|P571|+2011-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q84252508|P1448|en:"YM Mobility"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83632198|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83632198|P2317|"A8KS9"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83632198|P587|"636013121"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM IMPROVEMENT (IMO 9334014)"|S813|+2026-12-25T00:00:00Z/11
-Q83632198|P4519|21835U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83632198|P1083|1805U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83632198|P571|+2007-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83632198|P5006|"28752"|S854|"https://vesselregister.dnv.com/vesselregister/details/28752"|S1476|en:"DNV Vessel Register: YM IMPROVEMENT (IMO 9334014)"|S813|+2026-12-25T00:00:00Z/11
-Q83632198|P1448|en:"YM Improvement"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q84261890|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q84261890|P587|"538003181"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: CAPE FELTON (IMO 9379375)"|S813|+2026-12-25T00:00:00Z/11
-Q84261890|P1083|1440U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q84261890|P571|+2008-04-23T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G113309"|S1476|en:"DNV Vessel Register: CAPE FELTON (IMO 9379375)"|S813|+2026-12-25T00:00:00Z/11
-Q84261890|P1448|en:"Cape Felton"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q52380631|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q52380631|P4519|72370U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q52380631|P1083|6258U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q52380631|P571|+2013-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q52380631|P1448|en:"YM Movement"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q84225077|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q84225077|P587|"636013699"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM ETERNITY (IMO 9353292)"|S813|+2026-12-25T00:00:00Z/11
-Q84225077|P1083|4250U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q84225077|P571|+2009-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q84225077|P1448|en:"YM Eternity"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83566151|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83566151|P4519|80282.4U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83566151|P1083|5704U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83566151|P571|+2008-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83649412|P2317|"D5HJ2"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83649412|P587|"636016703"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM ENLIGHTENMENT (IMO 9496604)"|S813|+2026-12-25T00:00:00Z/11
-Q83649412|P4519|57320U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83649412|P1083|4662U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83649412|P571|+2015-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q52380852|P4519|146073U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q52380852|P1083|14198U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q52380852|P2049|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/38759"|S1476|en:"DNV Vessel Register: YM WIDTH (IMO 9708447)"|S813|+2026-12-25T00:00:00Z/11
-Q52380852|P571|+2016-05-27T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/38759"|S1476|en:"DNV Vessel Register: YM WIDTH (IMO 9708447)"|S813|+2026-12-25T00:00:00Z/11
-Q52380852|P5006|"38759"|S854|"https://vesselregister.dnv.com/vesselregister/details/38759"|S1476|en:"DNV Vessel Register: YM WIDTH (IMO 9708447)"|S813|+2026-12-25T00:00:00Z/11
-Q52380824|P4519|150468U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q52380824|P1083|14080U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q52380824|P2049|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/38772"|S1476|en:"DNV Vessel Register: YM WITNESS (IMO 9704609)"|S813|+2026-12-25T00:00:00Z/11
-Q52380824|P617|"2643"|S854|"https://vesselregister.dnv.com/vesselregister/details/38772"|S1476|en:"DNV Vessel Register: YM WITNESS (IMO 9704609)"|S813|+2026-12-25T00:00:00Z/11
-Q52380824|P571|+2015-06-29T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/38772"|S1476|en:"DNV Vessel Register: YM WITNESS (IMO 9704609)"|S813|+2026-12-25T00:00:00Z/11
-Q52380824|P5006|"38772"|S854|"https://vesselregister.dnv.com/vesselregister/details/38772"|S1476|en:"DNV Vessel Register: YM WITNESS (IMO 9704609)"|S813|+2026-12-25T00:00:00Z/11
-Q83631939|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83631939|P587|"636012252"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM WEALTH (IMO 9278088)"|S813|+2026-12-25T00:00:00Z/11
-Q83631939|P4519|68615U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83631939|P1083|5551U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83631939|P571|+2004-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83631939|P5006|"25666"|S854|"https://vesselregister.dnv.com/vesselregister/details/25666"|S1476|en:"DNV Vessel Register: YM WEALTH (IMO 9278088)"|S813|+2026-12-25T00:00:00Z/11
-Q83631939|P1448|en:"YM Wealth"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q52353183|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q52353183|P4519|81171U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q52353183|P1083|5704U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q52353183|P571|+2004-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q52353183|P5006|"47195"|S854|"https://vesselregister.dnv.com/vesselregister/details/47195"|S1476|en:"DNV Vessel Register: ARGUS (IMO 9262716)"|S813|+2026-12-25T00:00:00Z/11
-Q52375590|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q52375590|P4519|22027U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q52375590|P1083|1805U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q52375590|P2049|27.3U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/25719"|S1476|en:"DNV Vessel Register: YM INCEPTION (IMO 9319155)"|S813|+2026-12-25T00:00:00Z/11
-Q52375590|P2262|9.525U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/25719"|S1476|en:"DNV Vessel Register: YM INCEPTION (IMO 9319155)"|S813|+2026-12-25T00:00:00Z/11
-Q52375590|P617|"853"|S854|"https://vesselregister.dnv.com/vesselregister/details/25719"|S1476|en:"DNV Vessel Register: YM INCEPTION (IMO 9319155)"|S813|+2026-12-25T00:00:00Z/11
-Q52375590|P571|+2006-10-02T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/25719"|S1476|en:"DNV Vessel Register: YM INCEPTION (IMO 9319155)"|S813|+2026-12-25T00:00:00Z/11
-Q52375590|P1448|en:"YM Inception"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q52379363|P532|Q249996|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q52379363|P4519|103235U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q52379363|P1083|8626U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q52379363|P571|+2012-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q52380738|P4519|150427U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q52380738|P1083|14080U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q52380738|P2049|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/38767"|S1476|en:"DNV Vessel Register: YM WISH (IMO 9684641)"|S813|+2026-12-25T00:00:00Z/11
-Q52380738|P617|"2638"|S854|"https://vesselregister.dnv.com/vesselregister/details/38767"|S1476|en:"DNV Vessel Register: YM WISH (IMO 9684641)"|S813|+2026-12-25T00:00:00Z/11
-Q52380738|P571|+2015-04-01T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/38767"|S1476|en:"DNV Vessel Register: YM WISH (IMO 9684641)"|S813|+2026-12-25T00:00:00Z/11
-Q52380738|P5006|"38767"|S854|"https://vesselregister.dnv.com/vesselregister/details/38767"|S1476|en:"DNV Vessel Register: YM WISH (IMO 9684641)"|S813|+2026-12-25T00:00:00Z/11
-Q52380828|P4519|150583U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q52380828|P1083|14080U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q52380828|P2049|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/38751"|S1476|en:"DNV Vessel Register: YM WHOLESOME (IMO 9704611)"|S813|+2026-12-25T00:00:00Z/11
-Q52380828|P617|"2644"|S854|"https://vesselregister.dnv.com/vesselregister/details/38751"|S1476|en:"DNV Vessel Register: YM WHOLESOME (IMO 9704611)"|S813|+2026-12-25T00:00:00Z/11
-Q52380828|P571|+2015-07-20T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/38751"|S1476|en:"DNV Vessel Register: YM WHOLESOME (IMO 9704611)"|S813|+2026-12-25T00:00:00Z/11
-Q52380828|P5006|"38751"|S854|"https://vesselregister.dnv.com/vesselregister/details/38751"|S1476|en:"DNV Vessel Register: YM WHOLESOME (IMO 9704611)"|S813|+2026-12-25T00:00:00Z/11
-Q52380834|P4519|150641U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q52380834|P1083|14080U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q52380834|P2049|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/38726"|S1476|en:"DNV Vessel Register: YM WARMTH (IMO 9704647)"|S813|+2026-12-25T00:00:00Z/11
-Q52380834|P617|"2647"|S854|"https://vesselregister.dnv.com/vesselregister/details/38726"|S1476|en:"DNV Vessel Register: YM WARMTH (IMO 9704647)"|S813|+2026-12-25T00:00:00Z/11
-Q52380834|P571|+2015-10-08T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/38726"|S1476|en:"DNV Vessel Register: YM WARMTH (IMO 9704647)"|S813|+2026-12-25T00:00:00Z/11
-Q52380834|P5006|"38726"|S854|"https://vesselregister.dnv.com/vesselregister/details/38726"|S1476|en:"DNV Vessel Register: YM WARMTH (IMO 9704647)"|S813|+2026-12-25T00:00:00Z/11
-Q83490214|P532|Q334|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83490214|P4519|150602U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83490214|P1083|14080U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83490214|P2049|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/38769"|S1476|en:"DNV Vessel Register: YM WELLHEAD (IMO 9684665)"|S813|+2026-12-25T00:00:00Z/11
-Q83490214|P617|"2640"|S854|"https://vesselregister.dnv.com/vesselregister/details/38769"|S1476|en:"DNV Vessel Register: YM WELLHEAD (IMO 9684665)"|S813|+2026-12-25T00:00:00Z/11
-Q83490214|P571|+2015-04-17T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/38769"|S1476|en:"DNV Vessel Register: YM WELLHEAD (IMO 9684665)"|S813|+2026-12-25T00:00:00Z/11
-Q83490214|P5006|"38769"|S854|"https://vesselregister.dnv.com/vesselregister/details/38769"|S1476|en:"DNV Vessel Register: YM WELLHEAD (IMO 9684665)"|S813|+2026-12-25T00:00:00Z/11
-Q83490214|P1448|en:"YM Wellhead"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83490525|P532|Q334|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83490525|P4519|150439U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83490525|P1083|14080U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83490525|P2049|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/38770"|S1476|en:"DNV Vessel Register: YM WONDROUS (IMO 9684677)"|S813|+2026-12-25T00:00:00Z/11
-Q83490525|P2262|16.35U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/38770"|S1476|en:"DNV Vessel Register: YM WONDROUS (IMO 9684677)"|S813|+2026-12-25T00:00:00Z/11
-Q83490525|P617|"2641"|S854|"https://vesselregister.dnv.com/vesselregister/details/38770"|S1476|en:"DNV Vessel Register: YM WONDROUS (IMO 9684677)"|S813|+2026-12-25T00:00:00Z/11
-Q83490525|P571|+2015-05-22T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/38770"|S1476|en:"DNV Vessel Register: YM WONDROUS (IMO 9684677)"|S813|+2026-12-25T00:00:00Z/11
-Q83490525|P5006|"38770"|S854|"https://vesselregister.dnv.com/vesselregister/details/38770"|S1476|en:"DNV Vessel Register: YM WONDROUS (IMO 9684677)"|S813|+2026-12-25T00:00:00Z/11
-Q83490404|P532|Q334|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83490404|P4519|150424U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83490404|P1083|14080U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83490404|P2049|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/38771"|S1476|en:"DNV Vessel Register: YM WINNER (IMO 9684689)"|S813|+2026-12-25T00:00:00Z/11
-Q83490404|P617|"2642"|S854|"https://vesselregister.dnv.com/vesselregister/details/38771"|S1476|en:"DNV Vessel Register: YM WINNER (IMO 9684689)"|S813|+2026-12-25T00:00:00Z/11
-Q83490404|P571|+2015-06-05T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/38771"|S1476|en:"DNV Vessel Register: YM WINNER (IMO 9684689)"|S813|+2026-12-25T00:00:00Z/11
-Q83490404|P5006|"38771"|S854|"https://vesselregister.dnv.com/vesselregister/details/38771"|S1476|en:"DNV Vessel Register: YM WINNER (IMO 9684689)"|S813|+2026-12-25T00:00:00Z/11
-Q83490520|P4519|150638U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83490520|P1083|14080U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83490520|P2049|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/38753"|S1476|en:"DNV Vessel Register: YM WELLNESS (IMO 9704623)"|S813|+2026-12-25T00:00:00Z/11
-Q83490520|P617|"2645"|S854|"https://vesselregister.dnv.com/vesselregister/details/38753"|S1476|en:"DNV Vessel Register: YM WELLNESS (IMO 9704623)"|S813|+2026-12-25T00:00:00Z/11
-Q83490520|P571|+2015-08-17T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/38753"|S1476|en:"DNV Vessel Register: YM WELLNESS (IMO 9704623)"|S813|+2026-12-25T00:00:00Z/11
-Q83490520|P5006|"38753"|S854|"https://vesselregister.dnv.com/vesselregister/details/38753"|S1476|en:"DNV Vessel Register: YM WELLNESS (IMO 9704623)"|S813|+2026-12-25T00:00:00Z/11
-Q83490609|P532|Q334|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83490609|P4519|150482U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83490609|P1083|14080U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83490609|P2049|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/38755"|S1476|en:"DNV Vessel Register: YM WORTH (IMO 9704635)"|S813|+2026-12-25T00:00:00Z/11
-Q83490609|P2262|16.35U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/38755"|S1476|en:"DNV Vessel Register: YM WORTH (IMO 9704635)"|S813|+2026-12-25T00:00:00Z/11
-Q83490609|P617|"2646"|S854|"https://vesselregister.dnv.com/vesselregister/details/38755"|S1476|en:"DNV Vessel Register: YM WORTH (IMO 9704635)"|S813|+2026-12-25T00:00:00Z/11
-Q83490609|P571|+2015-09-14T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/38755"|S1476|en:"DNV Vessel Register: YM WORTH (IMO 9704635)"|S813|+2026-12-25T00:00:00Z/11
-Q83490609|P5006|"38755"|S854|"https://vesselregister.dnv.com/vesselregister/details/38755"|S1476|en:"DNV Vessel Register: YM WORTH (IMO 9704635)"|S813|+2026-12-25T00:00:00Z/11
-Q83576011|P587|"636013693"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM UNIFORM (IMO 9337482)"|S813|+2026-12-25T00:00:00Z/11
-Q83576011|P4519|103600U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83576011|P1083|8626U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83576011|P571|+2009-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83632018|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83632018|P4519|68300U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83632018|P1083|5551U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83632018|P571|+2000-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83632018|P5006|"23024"|S854|"https://vesselregister.dnv.com/vesselregister/details/23024"|S1476|en:"DNV Vessel Register: YM PLUM (IMO 9198264)"|S813|+2026-12-25T00:00:00Z/11
-Q83632018|P1448|en:"YM Plum"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83631948|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83631948|P2317|"A8EI6"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83631948|P587|"636012254"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM SUCCESS (IMO 9294800)"|S813|+2026-12-25T00:00:00Z/11
-Q83631948|P4519|68615U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83631948|P1083|5551U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83631948|P571|+2004-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83631948|P5006|"25945"|S854|"https://vesselregister.dnv.com/vesselregister/details/25945"|S1476|en:"DNV Vessel Register: YM SUCCESS (IMO 9294800)"|S813|+2026-12-25T00:00:00Z/11
-Q83631948|P1448|en:"YM Success"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83629487|P2317|"BLHQ"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83629487|P532|Q249996|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83629487|P4519|103235U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83629487|P1083|8626U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83629487|P571|+2012-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83632186|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83632186|P587|"636018263"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM ORCHID (IMO 9198276)"|S813|+2026-12-25T00:00:00Z/11
-Q83632186|P4519|68413U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83632186|P1083|5551U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83632186|P571|+2000-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83632186|P1448|en:"YM Orchid"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83632174|P2317|"A8EI5"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83632174|P587|"636012253"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM FOUNTAIN (IMO 9278090)"|S813|+2026-12-25T00:00:00Z/11
-Q83632174|P532|Q3748|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83632174|P4519|68615U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83632174|P1083|5551U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83632174|P571|+2004-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83632196|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83632196|P4519|22027U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83632196|P1083|1805U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83632196|P2049|27.3U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/25718"|S1476|en:"DNV Vessel Register: YM INCREMENT (IMO 9319143)"|S813|+2026-12-25T00:00:00Z/11
-Q83632196|P2262|9.5U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/25718"|S1476|en:"DNV Vessel Register: YM INCREMENT (IMO 9319143)"|S813|+2026-12-25T00:00:00Z/11
-Q83632196|P176|Q703928|S854|"https://vesselregister.dnv.com/vesselregister/details/25718"|S1476|en:"DNV Vessel Register: YM INCREMENT (IMO 9319143)"|S813|+2026-12-25T00:00:00Z/11
-Q83632196|P617|"852"|S854|"https://vesselregister.dnv.com/vesselregister/details/25718"|S1476|en:"DNV Vessel Register: YM INCREMENT (IMO 9319143)"|S813|+2026-12-25T00:00:00Z/11
-Q83632196|P571|+2006-08-07T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/25718"|S1476|en:"DNV Vessel Register: YM INCREMENT (IMO 9319143)"|S813|+2026-12-25T00:00:00Z/11
-Q83632196|P5006|"25718"|S854|"https://vesselregister.dnv.com/vesselregister/details/25718"|S1476|en:"DNV Vessel Register: YM INCREMENT (IMO 9319143)"|S813|+2026-12-25T00:00:00Z/11
-Q83632196|P1448|en:"YM Increment"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83637469|P587|"636013692"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM UTILITY (IMO 9337470)"|S813|+2026-12-25T00:00:00Z/11
-Q83637469|P4519|103614U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83637469|P1083|8626U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83637469|P571|+2009-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83637469|P5006|"29945"|S854|"https://vesselregister.dnv.com/vesselregister/details/29945"|S1476|en:"DNV Vessel Register: YM UTILITY (IMO 9337470)"|S813|+2026-12-25T00:00:00Z/11
-Q83639760|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83639760|P2317|"A8ZC9"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83639760|P587|"636015182"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM MILESTONE (IMO 9484998)"|S813|+2026-12-25T00:00:00Z/11
-Q83639760|P4519|81145U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83639760|P1083|6589U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83639760|P571|+2011-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q83639760|P1448|en:"YM Milestone"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q84252458|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q84252458|P1083|6589U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q84252458|P571|+2011-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q84252458|P1448|en:"YM Mutuality"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q84253177|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q84253177|P587|"636015183"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM MASCULINITY (IMO 9485007)"|S813|+2026-12-25T00:00:00Z/11
-Q84253177|P1083|6589U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q84253177|P571|+2012-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q84253177|P1448|en:"YM Masculinity"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q84253471|P587|"636016705"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM EXPRESS (IMO 9496628)"|S813|+2026-12-25T00:00:00Z/11
-Q84253471|P1083|4662U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q84253471|P571|+2015-05-20T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/32923"|S1476|en:"DNV Vessel Register: YM EXPRESS (IMO 9496628)"|S813|+2026-12-25T00:00:00Z/11
-Q84253471|P1448|en:"YM Express"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q84255143|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q84255143|P587|"636016704"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM EXCELLENCE (IMO 9496616)"|S813|+2026-12-25T00:00:00Z/11
-Q84255143|P1083|4662U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q84255143|P571|+2015-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q84255143|P1448|en:"YM Excellence"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q141252600|P31|Q17210|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q141252600|P2317|"BLHM"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q141252600|P532|Q249996|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q141252600|P4519|103235U191118|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q141252600|P1083|8626U488021|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q141252600|P2043|333.2U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: YM UBIQUITY (IMO 9462706)"|S813|+2026-12-25T00:00:00Z/11
-Q141252600|P1093|91586|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: YM UBIQUITY (IMO 9462706)"|S813|+2026-12-25T00:00:00Z/11
-Q141252600|P571|+2012-00-00T00:00:00Z/9|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q141252600|Den|"container ship"
-Q52380834|P127|Q117378256|S854|"https://www.seaspancorp.com/operating-fleet/page/6/"|S1476|en:"Operating Fleet, Page 6, Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
-Q101923101|P127|Q117378256|S854|"https://www.seaspancorp.com/operating-fleet/page/6/"|S1476|en:"Operating Fleet, Page 6, Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
-Q83490214|P127|Q117378256|S854|"https://www.seaspancorp.com/operating-fleet/page/6/"|S1476|en:"Operating Fleet, Page 6, Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
-Q83490520|P127|Q117378256|S854|"https://www.seaspancorp.com/operating-fleet/page/6/"|S1476|en:"Operating Fleet, Page 6, Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
-Q52380828|P127|Q117378256|S854|"https://www.seaspancorp.com/operating-fleet/page/6/"|S1476|en:"Operating Fleet, Page 6, Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
-Q52380852|P127|Q117378256|S854|"https://www.seaspancorp.com/operating-fleet/page/6/"|S1476|en:"Operating Fleet, Page 6, Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
-Q83493191|P127|Q117378256|S854|"https://www.seaspancorp.com/operating-fleet/page/6/"|S1476|en:"Operating Fleet, Page 6, Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
-Q104034928|P127|Q117378256|S854|"https://www.seaspancorp.com/operating-fleet/page/6/"|S1476|en:"Operating Fleet, Page 6, Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
-Q83490404|P127|Q117378256|S854|"https://www.seaspancorp.com/operating-fleet/page/6/"|S1476|en:"Operating Fleet, Page 6, Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
-Q52380738|P127|Q117378256|S854|"https://www.seaspancorp.com/operating-fleet/page/6/"|S1476|en:"Operating Fleet, Page 6, Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
-Q52380824|P127|Q117378256|S854|"https://www.seaspancorp.com/operating-fleet/page/6/"|S1476|en:"Operating Fleet, Page 6, Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
-Q83490525|P127|Q117378256|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet, Page 7, Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
-Q117028832|P127|Q117378256|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet, Page 7, Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
-Q83490609|P127|Q117378256|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet, Page 7, Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
-Q104034930|P127|Q117378256|S854|"https://www.seaspancorp.com/operating-fleet/page/7/"|S1476|en:"Operating Fleet, Page 7, Seaspan Corp"|S813|+2026-12-25T00:00:00Z/11
-Q104380583|P127|Q1136433|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Containership Fleet List - Costamare IR"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-Q104380584|P127|Q1136433|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Containership Fleet List - Costamare IR"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q104378997|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q104378997|P8047|Q804|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q101923101|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q101923101|P8047|Q8646|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q101926575|P8047|Q1014|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q101926575|P8047|Q804|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q104034928|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q104034928|P8047|Q8646|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q104034930|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q104034930|P8047|Q8646|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q104098621|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q104098621|P8047|Q804|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q104380695|P8047|Q334|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q104380695|P8047|Q1014|P582|somevalue|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q83493191|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83493191|P8047|Q8646|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q117021369|P8047|Q672|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q117021369|P8047|Q804|P582|somevalue|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q117028561|P8047|Q1014|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q117028561|P8047|Q804|P582|somevalue|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q117028832|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q117028832|P8047|Q8646|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q86061968|P8047|Q881|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q86061968|P8047|Q1014|P582|somevalue|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q52380631|P8047|Q1014|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q52380631|P8047|Q804|P582|somevalue|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q83566151|P8047|Q17|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q83566151|P8047|Q804|P582|somevalue|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q52380824|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52380824|P8047|Q8646|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52353183|P8047|Q1014|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q52353183|P8047|Q804|P582|somevalue|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q83490525|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83490525|P8047|Q8646|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83490404|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83490404|P8047|Q8646|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83490520|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83490520|P8047|Q8646|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83490609|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83490609|P8047|Q8646|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q104378997|P2317|"9V9755"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q104378997|P2317|"HPFB"|P582|somevalue|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q104034928|P2317|"9VMZ3"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q104034928|P2317|"VRPF7"|P582|somevalue|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q104034930|P2317|"9V3240"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q104034930|P2317|"VRPF9"|P582|somevalue|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q104098621|P2317|"9V9757"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q104098621|P2317|"3EDZ7"|P582|somevalue|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q104380695|P2317|"9V9753"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q104380695|P2317|"D5WR2"|P582|somevalue|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q86061968|P2317|"XVKM7"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q86061968|P2317|"D5QW5"|P582|somevalue|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q52380631|P2317|"A8KK6"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q52380631|P2317|"3FVL4"|P582|somevalue|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q83566151|P2317|"7KIL"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q83566151|P2317|"3FOG4"|P582|somevalue|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q52380852|P2317|"9VMZ4"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q52380852|P2317|"VRPE5"|P582|somevalue|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q52380824|P2317|"9V5795"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q52380824|P2317|"VROL6"|P582|somevalue|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q52353183|P2317|"D5ZK3"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q52353183|P2317|"HPZA"|P582|somevalue|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q52380738|P2317|"9V9075"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q52380738|P2317|"VROC3"|P582|somevalue|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q52380828|P2317|"9V2602"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q52380828|P2317|"VROO4"|P582|somevalue|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q52380834|P2317|"9VMY4"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q52380834|P2317|"VROO5"|P582|somevalue|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q83490214|P2317|"9V5010"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q83490214|P2317|"VROH8"|P582|somevalue|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q83490525|P2317|"9V5218"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q83490525|P2317|"VROH9"|P582|somevalue|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q83490404|P2317|"9VMY2"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q83490404|P2317|"VROL7"|P582|somevalue|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q83490520|P2317|"9VMY3"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q83490520|P2317|"VROO3"|P582|somevalue|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q83490609|P2317|"9VMX9"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q83490609|P2317|"VROO6"|P582|somevalue|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q83632018|P2317|"D5OX5"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q83632018|P2317|"H3NM"|P582|somevalue|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q83632186|P2317|"D5OX6"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q83632186|P2317|"H3TM"|P582|somevalue|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q83632196|P2317|"9V9750"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q83632196|P2317|"A8HW9"|P582|somevalue|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q104378997|P532|Q334|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q104378997|P532|Q3306|P582|somevalue|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q101923101|P532|Q334|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q101923101|P532|Q8646|P582|somevalue|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q104034928|P532|Q334|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q104034928|P532|Q8646|P582|somevalue|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q104034930|P532|Q334|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q104034930|P532|Q8646|P582|somevalue|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q86061968|P532|Q72818|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q86061968|P532|Q3748|P582|somevalue|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q52380631|P532|Q3748|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q52380631|P532|Q3306|P582|somevalue|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q52380852|P532|Q334|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q52380852|P532|Q8646|P582|somevalue|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q52380824|P532|Q334|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q52380824|P532|Q8646|P582|somevalue|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q52380834|P532|Q334|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q52380834|P532|Q8646|P582|somevalue|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q83490520|P532|Q334|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q83490520|P532|Q8646|P582|somevalue|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q83632018|P532|Q3748|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q83632018|P532|Q3306|P582|somevalue|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q83632196|P532|Q334|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q83632196|P532|Q3748|P582|somevalue|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+Q117028561|P587|"636026611"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM MODERATION (IMO 9664897)"|S813|+2026-12-25T00:00:00Z/11
+Q117028561|P587|"371633000"|P582|somevalue|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM MODERATION (IMO 9664897)"|S813|+2026-12-25T00:00:00Z/11
+Q52380631|P587|"636026610"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM MOVEMENT (IMO 9660011)"|S813|+2026-12-25T00:00:00Z/11
+Q52380631|P587|"356189000"|P582|somevalue|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM MOVEMENT (IMO 9660011)"|S813|+2026-12-25T00:00:00Z/11
+Q52353183|P587|"636020476"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: ARGUS (IMO 9262716)"|S813|+2026-12-25T00:00:00Z/11
+Q52353183|P587|"356872000"|P582|somevalue|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: ARGUS (IMO 9262716)"|S813|+2026-12-25T00:00:00Z/11
+Q105764383|Lde|"YM Image"
+Q105764383|Lnb|"«YM Image»"
+Q105764383|Lpap|"YM Image"
+Q105764384|Lde|"YM Initiative"
+Q105764384|Lnb|"«YM Initiative»"
+Q105764384|Lpap|"YM Initiative"
+Q105764385|Lde|"YM Inventive"
+Q105764385|Lnb|"«YM Inventive»"
+Q105764385|Lpap|"YM Inventive"
+Q105764386|Lde|"YM Intelligent"
+Q105764386|Lnb|"«YM Intelligent»"
+Q105764386|Lpap|"YM Intelligent"
+Q105764387|Lde|"YM Ideals"
+Q105764387|Lnb|"«YM Ideals»"
+Q105764387|Lpap|"YM Ideals"
+Q105764388|Lde|"YM Immense"
+Q105764388|Lnb|"«YM Immense»"
+Q105764388|Lpap|"YM Immense"
+Q105764749|Lde|"YM Instruction"
+Q105764749|Lnb|"«YM Instruction»"
+Q105764749|Lpap|"YM Instruction"
+Q105764879|Lde|"YM Inauguration"
+Q105764879|Lnb|"«YM Inauguration»"
+Q105764879|Lpap|"YM Inauguration"
+Q105765613|Lde|"YM Efficiency"
+Q105765613|Lnb|"«YM Efficiency»"
+Q105765613|Lpap|"YM Efficiency"
+Q105768363|Lde|"YM Upsurgence"
+Q105768363|Lnb|"«YM Upsurgence»"
+Q105768363|Lpap|"YM Upsurgence"
+Q105769845|Lde|"YM Evolution"
+Q105769845|Lnb|"«YM Evolution»"
+Q105769845|Lpap|"YM Evolution"
+Q117028560|Lde|"YM Modesty"
+Q117028560|Lnb|"«YM Modesty»"
+Q117028561|Lde|"YM Moderation"
+Q117028561|Lnb|"«YM Moderation»"
+Q117028832|Lde|"YM World"
+Q117028832|Lnb|"«YM World»"
+Q83640173|Lde|"YM Essence"
+Q83649412|Lde|"YM Enlightenment"
+Q84253471|Lde|"YM Express"
