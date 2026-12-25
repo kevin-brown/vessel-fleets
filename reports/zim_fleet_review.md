@@ -10,10 +10,11 @@ On all 45, the English label, official name, current flag and ZIM operator state
 
 ## Follow-up batch
 
-`reports/next_quickstatements.txt` has 92 commands for what the audit found:
+`reports/next_quickstatements.txt` has 100 commands for what the audit found:
 
 - **Old names in other languages:** Norwegian, German and Papiamento labels still showed former names.
 - **Home ports:** ZIM Australia, ZIM New Zealand and ZIM Asia still showed Singapore or Majuro, and ZIM Virginia had none. Sources for Monrovia are also added to Tianjin, Antwerp, Ningbo and San Diego. All from EU MRV.
+- **Ranks:** eight preferred statements on Four Star, ZIM China and ZIM America go back to normal. Nothing in the batch is set to preferred. The overall lengths of ZIM China and ZIM America also get a dated DNV reference, so the fleet CSV still picks them.
 - **Conflicting figures:** sourced figures that differ from Wikidata's, listed below.
 - **Coast Guard particulars:** length, beam, tonnage, build year and some references the earlier batch missed.
 
@@ -49,7 +50,6 @@ Also open:
 
 - **Start dates:** only ZIM China and ZIM America have a dated current official name, and only ZIM China a date for when ZIM began operating it. Old flags and names are ended with an unknown date.
 - **ZIM Virginia:** ITU returned no record by IMO, name or call sign, so its call sign and MMSI stay unconfirmed.
-- **Four Star:** it also has ended flag and name statements still ranked preferred, so plain queries return them. I have not changed ranks.
 - **Hindi labels:** ZIM Asia, ZIM Pacific, Vela, Antwerp, Ningbo and San Diego still show former names in Hindi. They are unchanged, as I have no source for the Hindi spellings of the new names.
 - **Owners:** left out on purpose, as the registers name single-ship or leasing companies.
 
@@ -57,9 +57,9 @@ Also open:
 
 The follow-up batch adds each sourced figure with its reference. Nothing is removed.
 
-Where Wikidata's figure has no reference, the sourced one is ranked preferred:
+Where Wikidata's figure has no reference, the sourced one is added beside it, both at normal rank:
 
-| Ship | Field | Unsourced | Sourced (preferred) | Source |
+| Ship | Field | Unsourced | Sourced | Source |
 |---|---|---|---|---|
 | Charleston | length (m) | 335.6 | 335.63 | Bureau Veritas |
 | Charleston | deadweight | 102,376 | 102,517 | Bureau Veritas |
@@ -89,7 +89,7 @@ Where both figures have a reference, both stay at normal rank:
 | Tianjin | gross tonnage | 107,940 (already referenced) | 113,980 (Coast Guard) |
 
 - **Two DNV figures for one field:** on ZIM China and ZIM America the older statement cites the same DNV page that now shows a different figure. You may want to deprecate the older one.
-- **Lengths:** ZIM China and ZIM America already hold several sourced lengths with the overall length preferred, so nothing changes there.
+- **Lengths:** ZIM China and ZIM America already hold several sourced lengths, so no new figure is added.
 
 ### Coast Guard figures left out
 
