@@ -21,7 +21,7 @@
 
 ## Left as it was
 
-Where Wikidata already has a figure that differs from DNV, no second value is added: deadweight (ZIM Vietnam, ZIM America, ZIM China, Vela), draught (ZIM Vietnam, ZIM America, Vela, Vulpecula), beam (ZIM Iberia, ZIM Pacific, Vela) and length (ZIM Atlantic, by 6 cm). The big deadweight gaps (about 81,000 against 102,000 t for ZIM Vietnam and ZIM America) may mean the ships were modified.
+Where Wikidata already has a figure that differs from DNV, no second value is added: deadweight (ZIM Vietnam, ZIM America, ZIM China, Vela), draught (ZIM Vietnam, ZIM America, Vela, Vulpecula), beam (ZIM Iberia, ZIM Pacific, Vela) and length (ZIM Atlantic, by 6 cm; Charleston, by 3 cm). Bureau Veritas also differs on gross tonnage for Shenzhen (91,761 against 91,621) and deadweight for Charleston (102,517 against 102,376 t). The big deadweight gaps (about 81,000 against 102,000 t for ZIM Vietnam and ZIM America) may mean the ships were modified.
 
 Owners are not added: DNV names single-ship or leasing companies.
 
@@ -32,11 +32,11 @@ As Wikidata will stand after the batch. "No reference" means Wikidata has a valu
 | Ship | IMO | Missing | No reference |
 |---|---|---|---|
 | ZIM New Zealand | 9366471 | draught, yard number, builder | length, beam, gross tonnage, deadweight, build year, home port |
-| Charleston | 9461506 | draught | length, beam, gross tonnage, deadweight, build year, yard number, builder, home port |
+| Charleston | 9461506 | – | length, deadweight, build year |
 | ZIM Virginia | 9231808 | beam, draught, deadweight, yard number, home port | call sign, MMSI, length, gross tonnage, build year, builder |
 | ZIM Atlantic | 9440801 | – | length, build year, builder |
 | ZIM Vietnam | 9244922 | – | draught, deadweight, build year, builder |
-| Shenzhen | 9461491 | beam, deadweight, yard number | build year, home port |
+| Shenzhen | 9461491 | – | build year |
 | Tianjin | 9398462 | beam, deadweight, yard number | build year, builder, home port |
 | ZIM Australia | 9366445 | beam, draught, deadweight, yard number, builder | length, gross tonnage, build year, home port |
 | Vulpecula | 9430789 | builder | build year |
@@ -60,19 +60,30 @@ No ship but ZIM China has a date for when ZIM began operating it. Owners are lef
 
 ### Where to fill them
 
-I have not tried the sources marked "untried".
-
 | Missing | Where to look |
 |---|---|
 | Call sign, MMSI | [ITU ship stations](https://mmsapp.itu.int/mmsapp/ShipStation/list), by name or call sign; Equasis |
-| Length, beam, draught, tonnage, deadweight, build year | For ships not in DNV: [ABS Record](https://ww2.eagle.org) (untried), [ClassNK](https://www.classnk.or.jp) (untried), Lloyd's Register and Bureau Veritas registers (untried, may need network access); [US Coast Guard PSIX](https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx) for length, beam and tonnage |
+| Length, beam, draught, tonnage, deadweight, build year | For ships not in DNV or Bureau Veritas: the registers below, in a browser; [US Coast Guard PSIX](https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx) for length, beam and tonnage |
 | Builder, yard number | The ship's classification society; shipbuilder delivery releases; IMO GISIS (login) |
 | Home port | [EU MRV](https://mrv.emsa.europa.eu/#public/emission-report) gives it by reporting year (Haifa for ZIM Virginia); the classification society |
 | ZIM start date | ZIM releases on [investors.zim.com](https://investors.zim.com) and GlobeNewswire; Equasis company history; for chartered ships, the owner's quarterly reports |
 
+### Class registers tried
+
+The ships listed against a register have certificates issued by that society, according to the US Coast Guard. That does not prove the society classes them.
+
+| Register | Result | Ships to look up |
+|---|---|---|
+| [Bureau Veritas](https://marine-offshore.bureauveritas.com/bv-fleet/) | Used: particulars and former names for Shenzhen and Charleston. The other ten non-DNV ships are not listed | – |
+| [ABS Record](https://absrecord.eagle.org) | Needs a CAPTCHA, so open it in a browser | ZIM Virginia, ZIM Australia, ZIM New Zealand, Tianjin |
+| [Lloyd's Register](https://www.lr.org/en/about-us/who-we-are/lr-ships-in-class/) | The page loads a CAPTCHA, so I did not search it | ZIM USA, ZIM Canada, ZIM Asia |
+| [Korean Register](https://www.krs.co.kr/eng/) | The ship search asks for a member login | Antwerp, San Diego |
+| [RINA](https://www.rina.org) | I found no public register | Ningbo, Antwerp, Tianjin, ZIM Asia |
+| [ClassNK](https://www.classnk.or.jp/register/regships/regships.aspx) | Inconclusive: my searches returned no results even as a test | ZIM Virginia, Antwerp |
+
 ## Facts that need a second source
 
-Each reference in the batch is a single source, so these are the ones to strengthen.
+Most statements in the batch have a single source, so these are the ones to strengthen. Shenzhen and Charleston now have Bureau Veritas as a second source for several details.
 
 ### Operator
 

@@ -205,6 +205,28 @@ Q84264850|P2317|"A8SI7"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1
 Q84264850|P587|"636014221"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station list: SAN DIEGO (call sign A8SI7, MMSI 636014221)"|S813|+2026-12-25T00:00:00Z/11
 Q84264850|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q84264850|P8047|Q1014|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station list: SAN DIEGO (call sign A8SI7, MMSI 636014221)"|S813|+2026-12-25T00:00:00Z/11
+Q83632016|Aen|"ZIM Shenzhen"|"Gulf Bridge"
+Q83632016|P458|"9461491"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet ship particulars: SHENZHEN (IMO 9461491, register 33623Y)"|S813|+2026-12-25T00:00:00Z/11
+Q83632016|P2317|"5LVB4"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet ship particulars: SHENZHEN (IMO 9461491, register 33623Y)"|S813|+2026-12-25T00:00:00Z/11
+Q83632016|P8047|Q1014|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet ship particulars: SHENZHEN (IMO 9461491, register 33623Y)"|S813|+2026-12-25T00:00:00Z/11
+Q83632016|P532|Q12919|P582|somevalue|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet ship particulars: SHENZHEN (IMO 9461491, register 33623Y)"|S813|+2026-12-25T00:00:00Z/11
+Q83632016|P532|Q3748|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet ship particulars: SHENZHEN (IMO 9461491, register 33623Y)"|S813|+2026-12-25T00:00:00Z/11
+Q83632016|P4519|102517U191118|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet ship particulars: SHENZHEN (IMO 9461491, register 33623Y)"|S813|+2026-12-25T00:00:00Z/11
+Q83632016|P2043|335U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet ship particulars: SHENZHEN (IMO 9461491, register 33623Y)"|S813|+2026-12-25T00:00:00Z/11
+Q83632016|P2261|42.8U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet ship particulars: SHENZHEN (IMO 9461491, register 33623Y)"|S813|+2026-12-25T00:00:00Z/11
+Q83632016|P2262|14.5U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet ship particulars: SHENZHEN (IMO 9461491, register 33623Y)"|S813|+2026-12-25T00:00:00Z/11
+Q83632016|P617|"S407"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet ship particulars: SHENZHEN (IMO 9461491, register 33623Y)"|S813|+2026-12-25T00:00:00Z/11
+Q105768286|Aen|"ZIM Charleston"
+Q105768286|P458|"9461506"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet ship particulars: CHARLESTON (IMO 9461506, register 33624A)"|S813|+2026-12-25T00:00:00Z/11
+Q105768286|P2317|"5LVP8"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet ship particulars: CHARLESTON (IMO 9461506, register 33624A)"|S813|+2026-12-25T00:00:00Z/11
+Q105768286|P8047|Q1014|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet ship particulars: CHARLESTON (IMO 9461506, register 33624A)"|S813|+2026-12-25T00:00:00Z/11
+Q105768286|P532|Q3306|P582|somevalue|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet ship particulars: CHARLESTON (IMO 9461506, register 33624A)"|S813|+2026-12-25T00:00:00Z/11
+Q105768286|P532|Q3748|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet ship particulars: CHARLESTON (IMO 9461506, register 33624A)"|S813|+2026-12-25T00:00:00Z/11
+Q105768286|P1093|91761|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet ship particulars: CHARLESTON (IMO 9461506, register 33624A)"|S813|+2026-12-25T00:00:00Z/11
+Q105768286|P2049|42.8U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet ship particulars: CHARLESTON (IMO 9461506, register 33624A)"|S813|+2026-12-25T00:00:00Z/11
+Q105768286|P2262|14.5U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet ship particulars: CHARLESTON (IMO 9461506, register 33624A)"|S813|+2026-12-25T00:00:00Z/11
+Q105768286|P617|"S408"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet ship particulars: CHARLESTON (IMO 9461506, register 33624A)"|S813|+2026-12-25T00:00:00Z/11
+Q105768286|P176|Q489251|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet ship particulars: CHARLESTON (IMO 9461506, register 33624A)"|S813|+2026-12-25T00:00:00Z/11
 CREATE
 LAST|Lmul|"Jade I"
 LAST|Den|"container ship built in 2024"
