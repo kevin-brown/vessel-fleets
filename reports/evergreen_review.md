@@ -151,7 +151,141 @@ official name. Counts: DWT 52, Yard no. 45, Builder 26, Port 15, Length 14, Buil
 | Taurus | 9728942 | Q83649413 | MMSI |
 | Uni-Phoenix | 9202170 | Q117021857 | Call sign, Builder, Yard no. |
 
-## Where the gaps might be filled
+## Screenshot list, by register
+Capture each ship's particulars page: name, IMO, flag, port, call sign, tonnage, deadweight,
+length, build date, builder and yard number. Search by IMO number. A register may not show
+every field. The class society comes from US Coast Guard certificate records (year shown), so a
+ship may have changed since.
+
+### ABS (12)
+https://ww2.eagle.org (ABS Record)
+
+| Ship | IMO | Needed | Class as of |
+|---|---|---|---|
+| Ever Elite | 9241281 | Builder, Yard no., DWT | 2017 |
+| Ever Envoy | 9241308 | Builder, Yard no., DWT | 2017 |
+| Ever Excel | 9241322 | Builder, Yard no., DWT | 2017 |
+| Ever Faith | 9850525 | Builder, Yard no. | 2020 |
+| Ever Forever | 9850575 | Builder, Yard no., DWT | 2026 |
+| Ever Lawful | 9595498 | Yard no., DWT | 2017 |
+| Ever Legion | 9604110 | Builder, Yard no. | 2018 |
+| Ever Living | 9629031 | Yard no., DWT | 2016 |
+| Ever Lucent | 9629067 | Port, Builder, Yard no., DWT | 2019 |
+| Ever Mega | 9935260 | Yard no., DWT | 2025 |
+| Ever Mercy | 9935325 | Yard no., DWT | 2025 |
+| Ever Strong | 9300441 | Builder, Yard no., DWT | 2017 |
+
+### Lloyd's Register (6)
+https://www.lr.org (Ships in Class)
+
+| Ship | IMO | Needed | Class as of |
+|---|---|---|---|
+| Ever Fortune | 9850563 | Port | 2022 |
+| Ever Frank | 9850587 | Yard no., DWT | 2021 |
+| Ever Lenient | 9604146 | Builder, Yard no. | 2021 |
+| Ever Lifting | 9629122 | Yard no. | 2015 |
+| Ever Loading | 9629081 | Yard no. | 2024 |
+| Ever Mass | 9935234 | Yard no., DWT | 2024 |
+
+### ClassNK (2)
+https://www.classnk.or.jp (Register of Ships)
+
+| Ship | IMO | Needed | Class as of |
+|---|---|---|---|
+| Ever Given | 8320901 | Port | 2003 |
+| Ever Muse | 9935349 | Built, Builder, Yard no., DWT | 2025 |
+
+### RINA (1)
+https://www.rina.org
+
+| Ship | IMO | Needed | Class as of |
+|---|---|---|---|
+| Ever Greet | 8204523 | Flag, Name, GT, Length, Port, Yard no., DWT | 2009 |
+
+### CR Classification Society (1)
+https://www.crclass.org
+
+| Ship | IMO | Needed | Class as of |
+|---|---|---|---|
+| Ever Logic | 9604081 | Port, Yard no., DWT | 2018 |
+
+### Equasis first: class society unknown (42)
+https://www.equasis.org (free login). The ship folder gives tonnage, deadweight, build year and
+the class society. Send it, and I will move the ship to that register's list if builder or yard
+number is still needed.
+
+| Ship | IMO | Needed |
+|---|---|---|
+| 7900819 | 7900819 | Name, Call sign, GT, Port, DWT |
+| Ever Ace | 9893890 | DWT |
+| Ever Acme | 9943267 | Length, Port, DWT |
+| Ever Act | 9893905 | DWT |
+| Ever Aeon | 9943279 | Length, Built, Builder, Yard no., DWT |
+| Ever Aim | 9893917 | Call sign, DWT |
+| Ever Ally | 9975791 | Port, Builder, Yard no. |
+| Ever Alot | 9893955 | DWT |
+| Ever Alp | 9893929 | Call sign, DWT |
+| Ever Apex | 9893979 | DWT |
+| Ever Aria | 9909132 | Call sign, DWT |
+| Ever Arm | 9893931 | DWT |
+| Ever Art | 9893943 | Call sign, DWT |
+| Ever Atop | 9893993 | DWT |
+| Ever Birth | 9786956 | Length, Yard no., DWT |
+| Ever Champ | 9950765 | Length, Built, Builder, Yard no., DWT |
+| Ever Chart | 9950777 | Length, Built, Builder, Yard no., DWT |
+| Ever Compose | 9913810 | Length, Port, Yard no., DWT |
+| Ever Core | 9875070 | Port, DWT |
+| Ever Cozy | 9904510 | Call sign, GT, Length, Built, Builder, Yard no., DWT |
+| Ever Eco | 1025203 | GT, Length, Built, Builder, Yard no., DWT |
+| Ever Edit | 1025239 | GT, Yard no., DWT |
+| Ever Eon | 1025215 | Yard no., DWT |
+| Ever Forward | 9850551 | Port |
+| Ever Genius | 9786815 | Port, Yard no., DWT |
+| Ever Gentle | 9820922 | Port, DWT |
+| Ever Given | 9811000 | Port |
+| Ever Globe | 9786841 | Builder, Yard no., DWT |
+| Ever Glory | 9786839 | Builder, Yard no., DWT |
+| Ever Golden | 9811012 | Port, Builder, Yard no. |
+| Ever Goods | 9810991 | Yard no., DWT |
+| Ever Grade | 9820855 | DWT |
+| Ever Meed | 9935258 | Length, Built, Builder, Yard no., DWT |
+| Ever Pride | 9249233 | Builder, Yard no., DWT |
+| Ever Smile | 9300415 | Yard no., DWT |
+| Ever Top | 9665619 | Yard no., DWT |
+| IMO 9787003 | 9787003 | Name, Call sign, Yard no., DWT |
+| Ital Bonny | 9786970 | Call sign, Length, Builder, Yard no., DWT |
+| Ital Bonus | 9786994 | Call sign, GT, Length, Built, Builder, Yard no., DWT |
+| Ital Way | 9950789 | GT, Length, Built, Builder, Yard no., DWT |
+| Ital Wit | 9950791 | GT, Length, Built, Builder, Yard no., DWT |
+| Uni-Phoenix | 9202170 | Call sign, Builder, Yard no. |
+
+### ITU MARS: call sign and MMSI (15)
+https://mmsapp.itu.int/mmsapp/ShipStation/list. Search by name, then open the matching record.
+It refused my requests, so search by hand.
+
+| Ship | IMO | Needed |
+|---|---|---|
+| 7900819 | 7900819 | Call sign, MMSI |
+| Ever Aim | 9893917 | Call sign |
+| Ever Alp | 9893929 | Call sign |
+| Ever Aria | 9909132 | Call sign |
+| Ever Art | 9893943 | Call sign |
+| Ever Cozy | 9904510 | Call sign, MMSI |
+| Ever Given | 8320901 | MMSI |
+| Ever Greet | 8204523 | MMSI |
+| Ever Lucent | 9629067 | MMSI |
+| Ever Top | 9665619 | MMSI |
+| IMO 9787003 | 9787003 | Call sign, MMSI |
+| Ital Bonny | 9786970 | Call sign, MMSI |
+| Ital Bonus | 9786994 | Call sign, MMSI |
+| Taurus | 9728942 | MMSI |
+| Uni-Phoenix | 9202170 | Call sign |
+
+### Equasis history: operator, flag and name questions
+These are listed under "Check these first" and "Questions only you can answer" above. Capture the
+name, flag and company history.
+
+## Leads for the gaps
 
 ### VesselFinder values (leads, not in the batch)
 Checked 2026-12-25. This repository's rules treat trackers as leads, not references.
@@ -212,13 +346,6 @@ It showed no builder, yard number or port.
 | Ital Wit | 9950791 | GT 27145; Length 172.00; Built 2024; DWT 28038 |
 | Taurus | 9728942 | MMSI 249773000 |
 | Uni-Phoenix | 9202170 | Call sign 3FYQ9 |
-
-### Other sources
-- **ITU MARS:** stopped answering (403) during this check, so some ships are unchecked there.
-- **Builder, yard number:** the ship's class register (Equasis names the society) or shipbuilder
-  releases. DNV covers only the six Costamare ships. ABS refuses automated use, ClassNK queries
-  failed, and Lloyd's Register, Bureau Veritas and CR (Taiwan) are untried.
-- **Port:** class register.
 
 ## Ships left out of the fleet, as seen on VesselFinder
 No source names their operator. The name alone does not prove it.
