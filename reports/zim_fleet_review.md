@@ -140,29 +140,45 @@ An Equasis screenshot of the name, flag and company history would settle this on
 
 - **Four Star (IMO 9280835, ex ZIM Barcelona):** Wikidata still lists ZIM as operator although the ship was broken up. When did ZIM stop operating it?
 
-## Register lookups to send back
+## Class register lookups
 
-Eight ships would benefit. Try the registers in the order given and stop at the first that lists the ship as classed. The order comes from which societies have issued the ship certificates (US Coast Guard records), so a ship may not be listed.
+Look each ship up in the register it is listed under. If it is not classed there, try the next one. The grouping is a best guess from who issued each ship's certificates (US Coast Guard records).
 
-| Ship | IMO | Where to look | To fill | To confirm |
+### ABS Record
+
+[ABS](https://absrecord.eagle.org). The page asks for a CAPTCHA. The certificates for ZIM Australia and ZIM New Zealand are old (2011 and 2008), so their class may have moved.
+
+| Ship | IMO | To fill | To confirm | If not there |
 |---|---|---|---|---|
-| Tianjin | 9398462 | [RINA](https://www.rina.org), then [ABS](https://absrecord.eagle.org), then [Korean Register](https://www.krs.co.kr/eng/) | deadweight, yard number | builder |
-| Ningbo | 9398400 | [RINA](https://www.rina.org), then [Korean Register](https://www.krs.co.kr/eng/), then [ClassNK](https://www.classnk.or.jp/register/regships/regships.aspx) | yard number | draught, deadweight, builder |
-| Antwerp | 9398448 | [Korean Register](https://www.krs.co.kr/eng/), then [RINA](https://www.rina.org), then [ClassNK](https://www.classnk.or.jp/register/regships/regships.aspx) | yard number | draught, deadweight, builder |
-| San Diego | 9398412 | [Korean Register](https://www.krs.co.kr/eng/) | yard number | deadweight, builder |
-| ZIM Virginia | 9231808 | [ABS](https://absrecord.eagle.org), then [ClassNK](https://www.classnk.or.jp/register/regships/regships.aspx) | draught, deadweight, yard number | MMSI, builder |
-| ZIM Australia | 9366445 | [ABS](https://absrecord.eagle.org) | draught, deadweight, yard number, builder | – |
-| ZIM New Zealand | 9366471 | [ABS](https://absrecord.eagle.org) | draught, yard number, builder | deadweight |
-| ZIM Asia | 9464716 | [RINA](https://www.rina.org), then [ABS](https://absrecord.eagle.org) | – | draught, deadweight, yard number, builder |
+| ZIM Virginia | 9231808 | draught, deadweight, yard number | MMSI, builder | [ClassNK](https://www.classnk.or.jp/register/regships/regships.aspx) |
+| ZIM Australia | 9366445 | draught, deadweight, yard number, builder | – | – |
+| ZIM New Zealand | 9366471 | draught, yard number, builder | deadweight | – |
 
-For each ship found, a copy or screenshot of the whole particulars page is best, with the register's name, the page address and the date you looked. Former names, flag, call sign and port of registry are worth including.
+### Korean Register
 
-Not in this list:
+[Korean Register](https://www.krs.co.kr/eng/). The ship search asked me for a member login.
+
+| Ship | IMO | To fill | To confirm | If not there |
+|---|---|---|---|---|
+| Antwerp | 9398448 | yard number | draught, deadweight, builder | [RINA](https://www.rina.org), then [ClassNK](https://www.classnk.or.jp/register/regships/regships.aspx) |
+| San Diego | 9398412 | yard number | deadweight, builder | – |
+
+### RINA
+
+[RINA](https://www.rina.org). I found no public register, so go to the next one if you can't either.
+
+| Ship | IMO | To fill | To confirm | If not there |
+|---|---|---|---|---|
+| Tianjin | 9398462 | deadweight, yard number | builder | [ABS](https://absrecord.eagle.org), then [Korean Register](https://www.krs.co.kr/eng/) |
+| Ningbo | 9398400 | yard number | draught, deadweight, builder | [Korean Register](https://www.krs.co.kr/eng/), then [ClassNK](https://www.classnk.or.jp/register/regships/regships.aspx) |
+| ZIM Asia | 9464716 | – | draught, deadweight, yard number, builder | [ABS](https://absrecord.eagle.org) |
+
+A screenshot of the whole particulars page is enough, as long as it shows the ship's name and IMO number. Include the page address and the date if the screenshot does not show them.
+
+Not listed:
 
 - **ZIM USA (9945473) and ZIM Canada (9945485):** their certificates point to Lloyd's Register.
-- **Ships already found in DNV or Bureau Veritas:** another class register is unlikely to list them.
-
-A register shows class particulars, not who operates a ship, so these lookups do not settle the operator questions.
+- **Ships in DNV or Bureau Veritas:** I can already read those registers.
 
 ## Facts that need a second source
 
