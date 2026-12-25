@@ -81,6 +81,30 @@ The ships listed against a register have certificates issued by that society, ac
 | [RINA](https://www.rina.org) | I found no public register | Ningbo, Antwerp, Tianjin, ZIM Asia |
 | [ClassNK](https://www.classnk.or.jp/register/regships/regships.aspx) | Inconclusive: my searches returned no results even as a test | ZIM Virginia, Antwerp |
 
+## Register lookups to send back
+
+Eight ships would benefit. Try the registers in the order given and stop at the first that lists the ship as classed. The order comes from which societies have issued the ship certificates (US Coast Guard records), so a ship may not be listed.
+
+| Ship | IMO | Where to look | To fill | To confirm |
+|---|---|---|---|---|
+| Tianjin | 9398462 | [RINA](https://www.rina.org), then [ABS](https://absrecord.eagle.org), then [Korean Register](https://www.krs.co.kr/eng/) | beam, deadweight, yard number | build year, builder, home port |
+| Ningbo | 9398400 | [RINA](https://www.rina.org), then [Korean Register](https://www.krs.co.kr/eng/), then [ClassNK](https://www.classnk.or.jp/register/regships/regships.aspx) | yard number | length, beam, draught, gross tonnage, deadweight, build year, builder, home port |
+| Antwerp | 9398448 | [Korean Register](https://www.krs.co.kr/eng/), then [RINA](https://www.rina.org), then [ClassNK](https://www.classnk.or.jp/register/regships/regships.aspx) | yard number | length, beam, draught, gross tonnage, deadweight, build year, builder, home port |
+| San Diego | 9398412 | [Korean Register](https://www.krs.co.kr/eng/) | yard number | length, beam, draught, gross tonnage, deadweight, build year, builder, home port |
+| ZIM Virginia | 9231808 | [ABS](https://absrecord.eagle.org), then [ClassNK](https://www.classnk.or.jp/register/regships/regships.aspx) | beam, draught, deadweight, yard number, home port | call sign, MMSI, length, gross tonnage, build year, builder |
+| ZIM Australia | 9366445 | [ABS](https://absrecord.eagle.org) | beam, draught, deadweight, yard number, builder | length, gross tonnage, build year, home port |
+| ZIM New Zealand | 9366471 | [ABS](https://absrecord.eagle.org) | draught, yard number, builder | length, beam, gross tonnage, deadweight, build year, home port |
+| ZIM Asia | 9464716 | [RINA](https://www.rina.org), then [ABS](https://absrecord.eagle.org) | beam | length, draught, gross tonnage, deadweight, build year, yard number, builder, home port |
+
+For each ship found, a copy or screenshot of the whole particulars page is best, with the register's name, the page address and the date you looked. Former names, flag, call sign and port of registry are worth including.
+
+Not in this list:
+
+- **ZIM USA (9945473) and ZIM Canada (9945485):** their certificates point to Lloyd's Register.
+- **Ships already found in DNV or Bureau Veritas:** another class register is unlikely to list them.
+
+A register shows class particulars, not who operates a ship, so these lookups do not settle the operator questions.
+
 ## Facts that need a second source
 
 Most statements in the batch have a single source, so these are the ones to strengthen. Shenzhen and Charleston now have Bureau Veritas as a second source for several details.
