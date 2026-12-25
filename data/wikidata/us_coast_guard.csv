@@ -1,0 +1,195 @@
+fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
+United States Coast Guard,United States Coast Guard,USCGC James,4666541,368884000,United States,,,2015,,,,,,,https://www.wikidata.org/wiki/Q16850934
+United States Coast Guard,United States Coast Guard,Eagle,4686589,303990000,United States,1946,,1936,,,89.9,1842,,,https://www.wikidata.org/wiki/Q481547
+United States Coast Guard,United States Coast Guard,USCGC Polar Star,7367471,367255000,United States,,,1976,,,121.62,13190,,,https://www.wikidata.org/wiki/Q4369538
+United States Coast Guard,United States Coast Guard,USCGC Mobile Bay,8635162,366999979,United States,,,1979,,,42.67,,,,https://www.wikidata.org/wiki/Q7866151
+United States Coast Guard,United States Coast Guard,USCGC Penobscot Bay,8635186,366999982,United States,,,1985,,,42.67,500,,,https://www.wikidata.org/wiki/Q33137417
+United States Coast Guard,United States Coast Guard,USCGC Juniper,9155535,366952000,United States,,,1996,,,69,1300,,,https://www.wikidata.org/wiki/Q7866118
+United States Coast Guard,United States Coast Guard,USCGC Willow,9155547,368782000,United States,,,1997,,,68.58,1928,,,https://www.wikidata.org/wiki/Q7866292
+United States Coast Guard,United States Coast Guard,USCGC Walnut,9155573,366953000,United States,,,1999,,,68.58,1928,,,https://www.wikidata.org/wiki/Q16959689
+United States Coast Guard,United States Coast Guard,USCGC Anthony Petit,9177260,,United States,,,1999,,,,903,,,https://www.wikidata.org/wiki/Q96411886
+United States Coast Guard,United States Coast Guard,USCGC Alder,9271145,369953000,United States,,,2004,,,68.58,1930,,,https://www.wikidata.org/wiki/Q7865996
+United States Coast Guard,United States Coast Guard,USCGC Storis,9579016,367141000,United States,2024,,2012,,,110,12892,4128.603,,https://www.wikidata.org/wiki/Q411158
+United States Coast Guard,United States Coast Guard,USCGC Charles Moulthrope,,338926441,United States,,,2021,,,,,,,https://www.wikidata.org/wiki/Q100857602
+United States Coast Guard,United States Coast Guard,USCGC Myrtle Hazard,,338926439,United States,,,2021,,,,,,,https://www.wikidata.org/wiki/Q103785447
+United States Coast Guard,United States Coast Guard,USCGC Calhoun,,,United States,,,,,,127,,,,https://www.wikidata.org/wiki/Q105063600
+United States Coast Guard,United States Coast Guard,USCGC Argus,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q105063615
+United States Coast Guard,United States Coast Guard,USCGC Bertholf,,369980000,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q10753488
+United States Coast Guard,United States Coast Guard,USCGC Albacore,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q113554635
+United States Coast Guard,United States Coast Guard,USCGC Gannet,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q113554658
+United States Coast Guard,United States Coast Guard,USCGC Cape Higgon,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q114482629
+United States Coast Guard,United States Coast Guard,USCGC Reef Shark,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q115117308
+United States Coast Guard,United States Coast Guard,USCGC Key Largo,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q115136299
+United States Coast Guard,United States Coast Guard,USCGC Chautauqua (WHEC-41),,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q11704093
+United States Coast Guard,United States Coast Guard,USCGC Rockaway,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q11706022
+United States Coast Guard,United States Coast Guard,USCGS Patton,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q11706920
+United States Coast Guard,United States Coast Guard,USCGC Chincoteague,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q11707311
+United States Coast Guard,United States Coast Guard,USCGC Crocodile,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q119396699
+United States Coast Guard,United States Coast Guard,USCGC Nathan Bruckenthal,,338926428,United States,,,2018,,,,,,,https://www.wikidata.org/wiki/Q124314114
+United States Coast Guard,United States Coast Guard,USCGC Jacob Poroo,,338926425,United States,,,2017,,,,,,,https://www.wikidata.org/wiki/Q124329028
+United States Coast Guard,United States Coast Guard,USCGC Terrell Horne,,338926431,United States,,,2019,,,,,,,https://www.wikidata.org/wiki/Q124329079
+United States Coast Guard,United States Coast Guard,USCGC Benjamin Bottoms,,338926432,United States,,,2019,,,,,,,https://www.wikidata.org/wiki/Q124329108
+United States Coast Guard,United States Coast Guard,USCGC William Hart,,338926434,United States,,,2019,,,,,,,https://www.wikidata.org/wiki/Q124329156
+United States Coast Guard,United States Coast Guard,USCGC Oliver Henry,,338926440,United States,,,2021,,,,,,,https://www.wikidata.org/wiki/Q124329574
+United States Coast Guard,United States Coast Guard,USCGC Robert Goldman,,338926442,United States,,,2021,,,,,,,https://www.wikidata.org/wiki/Q124329611
+United States Coast Guard,United States Coast Guard,USCGC Frederick Hatch,,338926443,United States,,,2021,,,,,,,https://www.wikidata.org/wiki/Q124329653
+United States Coast Guard,United States Coast Guard,USCGC Emlen Tunnell,,338926445,United States,,,2021,,,,,,,https://www.wikidata.org/wiki/Q124329717
+United States Coast Guard,United States Coast Guard,USCGC John Scheuerman,,338926446,United States,,,2022,,,,,,,https://www.wikidata.org/wiki/Q124331420
+United States Coast Guard,United States Coast Guard,USCGS Clarence Sutphin Jr.,,338926447,United States,,,2022,,,,,,,https://www.wikidata.org/wiki/Q124331424
+United States Coast Guard,United States Coast Guard,USCGC Pablo Valent,,338926448,United States,,,2022,,,,,,,https://www.wikidata.org/wiki/Q124331447
+United States Coast Guard,United States Coast Guard,USCGC Douglas Denman,,338926449,United States,,,2022,,,,,,,https://www.wikidata.org/wiki/Q124331460
+United States Coast Guard,United States Coast Guard,USCGC William Chadwick,,338926450,United States,,,2022,,,,,,,https://www.wikidata.org/wiki/Q124331475
+United States Coast Guard,United States Coast Guard,USCGC Warren Deyampert,,338926451,United States,,,2023,,,,,,,https://www.wikidata.org/wiki/Q124336643
+United States Coast Guard,United States Coast Guard,USCGC Maurice Jester,,338926452,United States,,,2023,,,,,,,https://www.wikidata.org/wiki/Q124336654
+United States Coast Guard,United States Coast Guard,USCGC John Patterson,,338926453,United States,,,2023,,,,,,,https://www.wikidata.org/wiki/Q124336669
+United States Coast Guard,United States Coast Guard,USCGC Melvin Bell,,338926455,United States,,,2023,,,,,,,https://www.wikidata.org/wiki/Q124336688
+United States Coast Guard,United States Coast Guard,USCGC Jacob Poroo,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q124362798
+United States Coast Guard,United States Coast Guard,USCGC Terrell Horne,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q124408770
+United States Coast Guard,United States Coast Guard,USCGC Benjamin Bottoms,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q124416102
+United States Coast Guard,United States Coast Guard,USCGC Ridley,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q125394992
+United States Coast Guard,United States Coast Guard,USS LCI-326,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q126891400
+United States Coast Guard,United States Coast Guard,USCGC William Hart,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q130288130
+United States Coast Guard,United States Coast Guard,USCGC Oliver Henry,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q130366386
+United States Coast Guard,United States Coast Guard,USCGC Robert Goldman,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q130547023
+United States Coast Guard,United States Coast Guard,USCGC Florence Finch,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q131521702
+United States Coast Guard,United States Coast Guard,USCGC Farallon,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q131936900
+United States Coast Guard,United States Coast Guard,USCGC Monhegan,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q132152953
+United States Coast Guard,United States Coast Guard,USCGC Nunivak,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q132152956
+United States Coast Guard,United States Coast Guard,USCGC Attu,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q132152970
+United States Coast Guard,United States Coast Guard,USCGC Manitou,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q132152996
+United States Coast Guard,United States Coast Guard,USCGC Dione,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q134716930
+United States Coast Guard,United States Coast Guard,USCGC Earl Cunningham,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q134719241
+United States Coast Guard,United States Coast Guard,USCGC Barracuda,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q135398944
+United States Coast Guard,United States Coast Guard,USCGC Melvin Bell,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q135415217
+United States Coast Guard,United States Coast Guard,USCGC Ouachita,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q135971492
+United States Coast Guard,United States Coast Guard,USCGC Blueberry,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q136595463
+United States Coast Guard,United States Coast Guard,USCGC Pandora,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137196003
+United States Coast Guard,United States Coast Guard,USCGC Kankakee,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q141304257
+United States Coast Guard,United States Coast Guard,USCG wooden-hulled 52-foot Motor Lifeboat,,,United States,,,,,,52,,,,https://www.wikidata.org/wiki/Q141429178
+United States Coast Guard,United States Coast Guard,USCGC Pamlico,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q141830950
+United States Coast Guard,United States Coast Guard,USCGC Sailfish,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142098226
+United States Coast Guard,United States Coast Guard,USCGC Sea Lion,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142098884
+United States Coast Guard,United States Coast Guard,USCGC Osprey,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142098896
+United States Coast Guard,United States Coast Guard,USCGC Adelie,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142098905
+United States Coast Guard,United States Coast Guard,USCGC Tiger Shark,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142098915
+United States Coast Guard,United States Coast Guard,USCGC Narwhal,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142109425
+United States Coast Guard,United States Coast Guard,USCGC Sea Horse,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142109428
+United States Coast Guard,United States Coast Guard,USCGC Ahi,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142171503
+United States Coast Guard,United States Coast Guard,USCGC Wahoo,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142171505
+United States Coast Guard,United States Coast Guard,USCGC Blacktip,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142171508
+United States Coast Guard,United States Coast Guard,USCGC Kingfisher,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142180743
+United States Coast Guard,United States Coast Guard,USCGC Ibis,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142180747
+United States Coast Guard,United States Coast Guard,USCGC Heron,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142180751
+United States Coast Guard,United States Coast Guard,USCGC Hammerhead,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142180755
+United States Coast Guard,United States Coast Guard,USCGC Hawk,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142190957
+United States Coast Guard,United States Coast Guard,USCGC Kittiwake,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142190958
+United States Coast Guard,United States Coast Guard,USCGC Bonito,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142201739
+United States Coast Guard,United States Coast Guard,USCGC Bluefin,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142201742
+United States Coast Guard,United States Coast Guard,USCGC Hawksbill,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142201744
+United States Coast Guard,United States Coast Guard,USCGC Shearwater,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142210837
+United States Coast Guard,United States Coast Guard,USCGC Seahawk,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142210841
+United States Coast Guard,United States Coast Guard,USCGC Cobia,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142210843
+United States Coast Guard,United States Coast Guard,USCGC Chinook,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142210848
+United States Coast Guard,United States Coast Guard,USCGC Stingray,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142220321
+United States Coast Guard,United States Coast Guard,USCGC Steelhead,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142220324
+United States Coast Guard,United States Coast Guard,USCGC Skipjack,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142220327
+United States Coast Guard,United States Coast Guard,USCGC Shrike,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142220330
+United States Coast Guard,United States Coast Guard,USCGC Swordfish,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142233811
+United States Coast Guard,United States Coast Guard,USCGC Sturgeon,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142233817
+United States Coast Guard,United States Coast Guard,USCGC Tarpon,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142242785
+United States Coast Guard,United States Coast Guard,USCGC Amberjack,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142258407
+United States Coast Guard,United States Coast Guard,USCGC Beluga,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142258411
+United States Coast Guard,United States Coast Guard,USCGC Cormorant,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142294710
+United States Coast Guard,United States Coast Guard,USCGC Coho,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142294712
+United States Coast Guard,United States Coast Guard,USCGC Dolphin,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142308817
+United States Coast Guard,United States Coast Guard,USCGC Diamondback,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142308821
+United States Coast Guard,United States Coast Guard,USCGC Mako,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142319462
+United States Coast Guard,United States Coast Guard,USCGC Flyingfish,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142319464
+United States Coast Guard,United States Coast Guard,USCGC Finback,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142319466
+United States Coast Guard,United States Coast Guard,USCGC Manta,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142330136
+United States Coast Guard,United States Coast Guard,USCGC Manatee,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142330139
+United States Coast Guard,United States Coast Guard,USCGC David Duren,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142339493
+United States Coast Guard,United States Coast Guard,USCGC Petrel,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142339500
+United States Coast Guard,United States Coast Guard,USCGC Moray,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142339502
+United States Coast Guard,United States Coast Guard,USCGC Haddock,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142339505
+United States Coast Guard,United States Coast Guard,USCGC Sea Dog,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142346462
+United States Coast Guard,United States Coast Guard,USCGC Sawfish,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142346463
+United States Coast Guard,United States Coast Guard,USCGC Razorbill,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142346464
+United States Coast Guard,United States Coast Guard,USCGC Pompano,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142346467
+United States Coast Guard,United States Coast Guard,USCGC Pike,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142346469
+United States Coast Guard,United States Coast Guard,USCGC Clarence Sutphin Jr.,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142378350
+United States Coast Guard,United States Coast Guard,USCGC John Witherspoon,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142526212
+United States Coast Guard,United States Coast Guard,USCGC Frederick Mann,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142590686
+United States Coast Guard,United States Coast Guard,USCGC Jeffrey Palazzo,,,,,,2026,,,,,,,https://www.wikidata.org/wiki/Q142594778
+United States Coast Guard,United States Coast Guard,USCGC Olivia Hooker,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142617728
+United States Coast Guard,United States Coast Guard,USCGC Marvin Perrett,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q142653954
+United States Coast Guard,United States Coast Guard,USCGC Charles David Jr.,,338926407,United States,,,2013,,,,,,,https://www.wikidata.org/wiki/Q16199823
+United States Coast Guard,United States Coast Guard,USCGC Liberty,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q16202112
+United States Coast Guard,United States Coast Guard,USCGC Charles Sexton,,338926408,United States,,,2014,,,,,,,https://www.wikidata.org/wiki/Q16224241
+United States Coast Guard,United States Coast Guard,USCGC Kathleen Moore,,338926409,United States,,,2014,,,,,,,https://www.wikidata.org/wiki/Q16959679
+United States Coast Guard,United States Coast Guard,USCGC Raymond Evans,,338926410,United States,,,2014,,,,,,,https://www.wikidata.org/wiki/Q18155068
+United States Coast Guard,United States Coast Guard,USCGC William Trump,,338926411,United States,,,2015,,,,,,,https://www.wikidata.org/wiki/Q18711691
+United States Coast Guard,United States Coast Guard,USS McCulloch,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q1960884
+United States Coast Guard,United States Coast Guard,USCGC Roanoke Island,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q20050652
+United States Coast Guard,United States Coast Guard,USCGC Argo,,367032250,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q20744001
+United States Coast Guard,United States Coast Guard,USCGC Salvia,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q20894606
+United States Coast Guard,United States Coast Guard,USCGC Heriberto Hernandez,,338926414,United States,,,2015,,,,,,,https://www.wikidata.org/wiki/Q21233154
+United States Coast Guard,United States Coast Guard,USCGC Joseph Napier,,338926415,United States,,,2016,,,,,,,https://www.wikidata.org/wiki/Q21233167
+United States Coast Guard,United States Coast Guard,USCGC Triumph,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q22025733
+United States Coast Guard,United States Coast Guard,United States lightship Nantucket,,,United States,,,1936,,,45.36,,,,https://www.wikidata.org/wiki/Q2270033
+United States Coast Guard,United States Coast Guard,USCGC Isaac Mayo,,338926412,United States,,,2015,,,,,,,https://www.wikidata.org/wiki/Q23135788
+United States Coast Guard,United States Coast Guard,USCGC Winslow W. Griesser,,338926416,United States,,,2016,,,,,,,https://www.wikidata.org/wiki/Q23139191
+United States Coast Guard,United States Coast Guard,MY Farley Mowat,,367700890,United States,,,,,,34.0,,,,https://www.wikidata.org/wiki/Q24534712
+United States Coast Guard,United States Coast Guard,USCGC Taney,,,United States,,,,,,99.67,,,,https://www.wikidata.org/wiki/Q2468103
+United States Coast Guard,United States Coast Guard,USCGC Richard Dixon,,338926413,United States,,,2015,,,,,,,https://www.wikidata.org/wiki/Q25339864
+United States Coast Guard,United States Coast Guard,USCGC Donald Horsley,,338926417,United States,,,2016,,,,,,,https://www.wikidata.org/wiki/Q26883484
+United States Coast Guard,United States Coast Guard,USCGC Lawrence O. Lawson,,338926420,United States,,,2017,,,,,,,https://www.wikidata.org/wiki/Q28127225
+United States Coast Guard,United States Coast Guard,USCGC Rollin A. Fritch,,338926419,United States,,,2016,,,,,,,https://www.wikidata.org/wiki/Q28405481
+United States Coast Guard,United States Coast Guard,USCGC John McCormick,,338926421,United States,,,2017,,,,,,,https://www.wikidata.org/wiki/Q28406813
+United States Coast Guard,United States Coast Guard,USCGC Bailey T. Barco,,338926422,United States,,,2017,,,,,,,https://www.wikidata.org/wiki/Q29018513
+United States Coast Guard,United States Coast Guard,USCGC Joseph Gerczak,,338926426,United States,,,2018,,,,,,,https://www.wikidata.org/wiki/Q48744170
+United States Coast Guard,United States Coast Guard,USCGC Richard Snyder,,338926427,United States,,,2018,,,,,,,https://www.wikidata.org/wiki/Q48744256
+United States Coast Guard,United States Coast Guard,USCGC Forrest Rednour,,338926429,United States,,,2018,,,,,,,https://www.wikidata.org/wiki/Q55636425
+United States Coast Guard,United States Coast Guard,USCGC Oliver Berry,,338926424,United States,,,2017,,,,,,,https://www.wikidata.org/wiki/Q56276989
+United States Coast Guard,United States Coast Guard,United States lightship Frying Pan,,,United States,,,1930,,,,,,,https://www.wikidata.org/wiki/Q588285
+United States Coast Guard,United States Coast Guard,USCGC Robert Ward,,338926430,United States,,,2019,,,,,,,https://www.wikidata.org/wiki/Q60751593
+United States Coast Guard,United States Coast Guard,LCM,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q6457421
+United States Coast Guard,United States Coast Guard,USCGC Joseph Doyle,,338926433,United States,,,2019,,,,,,,https://www.wikidata.org/wiki/Q64584866
+United States Coast Guard,United States Coast Guard,USCGC Joseph Tezanos,,338926418,United States,,,2016,,,,,,,https://www.wikidata.org/wiki/Q65087826
+United States Coast Guard,United States Coast Guard,USCGC Angela McShan,,338926435,United States,,,2019,,,,,,,https://www.wikidata.org/wiki/Q73143764
+United States Coast Guard,United States Coast Guard,USCGC Adak,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q7865995
+United States Coast Guard,United States Coast Guard,USCGC Assateague,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q7866003
+United States Coast Guard,United States Coast Guard,USCGC Bear,,367286000,,,,,,,,,,,https://www.wikidata.org/wiki/Q7866008
+United States Coast Guard,United States Coast Guard,USCGC Bernard C. Webber,,338926401,United States,,,2012,,,,,,,https://www.wikidata.org/wiki/Q7866009
+United States Coast Guard,United States Coast Guard,USCGC Campbell,,367289000,,,,,,,,,,,https://www.wikidata.org/wiki/Q7866024
+United States Coast Guard,United States Coast Guard,USCGC Confidence,,367292000,,,,,,,,,,,https://www.wikidata.org/wiki/Q7866042
+United States Coast Guard,United States Coast Guard,USCGC Diligence,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q7866062
+United States Coast Guard,United States Coast Guard,P191 Starobilsk,,,Ukraine,,,,,,34,,,,https://www.wikidata.org/wiki/Q7866065
+United States Coast Guard,United States Coast Guard,USCGC Forward,,367261000,,,,,,,,,,,https://www.wikidata.org/wiki/Q7866084
+United States Coast Guard,United States Coast Guard,USCGC Hamilton,,368883000,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q7866102
+United States Coast Guard,United States Coast Guard,USCGC Harriet Lane,,367291000,,,,1984,,,,,,,https://www.wikidata.org/wiki/Q7866104
+United States Coast Guard,United States Coast Guard,USCGC Knight Island,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q7866123
+United States Coast Guard,United States Coast Guard,USCGC Legare,,367287000,,,,,,,,,,,https://www.wikidata.org/wiki/Q7866127
+United States Coast Guard,United States Coast Guard,USCGC Margaret Norvell,,338926405,United States,,,2013,,,,,,,https://www.wikidata.org/wiki/Q7866138
+United States Coast Guard,United States Coast Guard,USCGC Mustang,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q7866161
+United States Coast Guard,United States Coast Guard,USCGC Ocracoke,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q7866168
+United States Coast Guard,United States Coast Guard,USCGC Paul Clark,,338926406,United States,,,2013,,,,,,,https://www.wikidata.org/wiki/Q7866175
+United States Coast Guard,United States Coast Guard,USCGC Point Evans,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q7866191
+United States Coast Guard,United States Coast Guard,USCGC Pontchartrain,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q7866226
+United States Coast Guard,United States Coast Guard,USCGC Richard Etheridge,,338926402,United States,,,2012,,,154,,,,https://www.wikidata.org/wiki/Q7866231
+United States Coast Guard,United States Coast Guard,USCGC Robert Yered,,338926404,United States,,,2013,,,,,,,https://www.wikidata.org/wiki/Q7866232
+United States Coast Guard,United States Coast Guard,USCGC Rush,,367283000,,,,,,,,,,,https://www.wikidata.org/wiki/Q7866234
+United States Coast Guard,United States Coast Guard,USCGC Seneca,,367285000,,,,,,,,,,,https://www.wikidata.org/wiki/Q7866241
+United States Coast Guard,United States Coast Guard,USCGC Spencer,,367258000,,,,,,,,,,,https://www.wikidata.org/wiki/Q7866249
+United States Coast Guard,United States Coast Guard,USCGC Tahoma,,367288000,,,,,,,,,,,https://www.wikidata.org/wiki/Q7866261
+United States Coast Guard,United States Coast Guard,USCGC Tampa,,367290000,,,,,,,,,,,https://www.wikidata.org/wiki/Q7866270
+United States Coast Guard,United States Coast Guard,USCGC White Alder,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q7866289
+United States Coast Guard,United States Coast Guard,USCGC William Flores,,338926403,United States,,,2012,,,,,,,https://www.wikidata.org/wiki/Q7866290
+United States Coast Guard,United States Coast Guard,Columbia,,,United States,,,1950,,,,,,,https://www.wikidata.org/wiki/Q7892541
+United States Coast Guard,United States Coast Guard,USCGC Daniel Tarr,,338926436,United States,,,2020,,,,,,,https://www.wikidata.org/wiki/Q83633437
+United States Coast Guard,United States Coast Guard,USCGC Harold Miller,,338926438,United States,,,2020,,,,,,,https://www.wikidata.org/wiki/Q85760138
+United States Coast Guard,United States Coast Guard,USCGC Edgar Culbertson,,338926437,United States,,,2020,,,,,,,https://www.wikidata.org/wiki/Q85811606
+United States Coast Guard,United States Coast Guard,USCGC Glen Harris,,338926444,United States,,,2021,,,,,,,https://www.wikidata.org/wiki/Q85811609
+United States Coast Guard,United States Coast Guard,USCGC William Sparling,,338926454,United States,,,2023,,,,,,,https://www.wikidata.org/wiki/Q85811615
+United States Coast Guard,United States Coast Guard,USCGC Maui,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q96411903
+United States Coast Guard,United States Coast Guard,USCGC Elderberry,,366999526,,,,,,,,,,,https://www.wikidata.org/wiki/Q97304477
