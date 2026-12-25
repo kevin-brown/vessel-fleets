@@ -68,9 +68,9 @@ Capture the general particulars, dimensions, tonnage and builder details. ClassN
 
 MMSI is left out of these tables. For that, send [ITU ship station](https://www.itu.int/mmsapp/ShipStation/list) results (search by ship name, not IMO) or Equasis pages.
 
-### ClassNK (96)
+### ClassNK (98)
 
-[ClassNK Register of Ships](https://www.classnk.or.jp/register/regships/regships.aspx), search by IMO.
+[ClassNK Register of Ships](https://www.classnk.or.jp/register/regships/regships.aspx), search by IMO. ONE Swan and ONE Motivator are placed here from their safety certificates and web results, not a class record.
 
 | Ship | IMO | Missing | Confirm |
 |---|---|---|---|
@@ -170,6 +170,8 @@ MMSI is left out of these tables. For that, send [ITU ship station](https://www.
 | Penang Bridge | 9470753 |  | length, width/beam, deadweight, builder, yard no. |
 | ONE Falcon | 9741425 |  | port, width/beam, builder, yard no. |
 | ONE Monaco | 9757204 |  | width/beam, deadweight, builder, yard no. |
+| ONE Motivator | 9475624 | call sign, port, width/beam, yard no. | flag, builder |
+| ONE Swan | 9741437 | width/beam | port, GT, length, deadweight, builder, yard no. |
 
 ### Lloyd's Register (29)
 
@@ -238,17 +240,15 @@ The DNV register was already read by script, so send the [Equasis](https://www.e
 | ONE Resolution | 9952763 |  | flag |
 | Seaspan Belief | 9713351 |  | GT |
 
-### Class not given: use Equasis (5)
+### ABS (3)
 
-[Equasis](https://www.equasis.org) ship page, which also names the class society.
+[ABS Record](https://ww2.eagle.org), search by IMO. ABS comes from [Gard](https://gard.no/vessels/79280/) (Falcon) and a Gard listing for Harrier, read through web search. Osprey is a guess from its sister ships; if ABS has no record, use Equasis.
 
 | Ship | IMO | Missing | Confirm |
 |---|---|---|---|
 | Seaspan Osprey | 9786736 | NT, width/beam, deadweight, builder, yard no., TEU | flag, call sign, port, GT |
-| ONE Motivator | 9475624 | call sign, port, width/beam, yard no. | flag, builder |
 | Seaspan Falcon | 9793909 | NT, TEU | flag, call sign, port, GT, width/beam, deadweight, builder, yard no. |
 | Seaspan Harrier | 9793923 | NT, TEU | flag, call sign, port, GT, width/beam, builder, yard no. |
-| ONE Swan | 9741437 | width/beam | port, GT, length, deadweight, builder, yard no. |
 
 ## Ships needing a charter source before they can be added (115)
 
