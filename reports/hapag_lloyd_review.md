@@ -4,30 +4,61 @@ The company reported [301 ships at end-2025](https://www.hapag-lloyd.com/content
 
 ## The batch: `next_quickstatements.txt`
 
-Covers ships that EU MRV 2025 lists under Hapag-Lloyd AG or HL Crewmanagement.
+Covers 97 ships: those Hapag-Lloyd manages or owns, plus the ones already in the CSV. It creates 7 new items and adds or updates operator, owner, names, flags, DNV vessel ID, call sign, port of registry, builder, yard number, tonnage and dimensions.
 
-- Adds Hapag-Lloyd as operator to 57 existing items.
-- Creates 7 ships: Rio de Janeiro, Montevideo, Damietta, Gdansk, Rotterdam, Genova and Wilhelmshaven Express.
-- Adds a flag (Germany) to 6 existing items that had none.
-- Fixes 8 "IMO 9..." labels and adds missing official names.
-
-The CSV should reach about 86 ships after a spider run.
+Every statement has a reference (DNV Vessel Register, US Coast Guard PSIX or EU MRV). Labels, aliases and descriptions cannot carry one.
 
 ## Judgement calls
 
-- **Operator from the manager.** MRV names the company responsible for the ship, not the commercial operator. I accepted it only for Hapag-Lloyd's own management companies.
-- **No start dates** on operator or flag statements: MRV does not give them.
-- **Flags** rest on the 2025 port of registry.
+- **Operator** is inferred from Hapag-Lloyd being the manager (MRV) or owner (DNV), not from a commercial fleet list.
+- **Owner** is added only where DNV names Hapag-Lloyd or a subsidiary; leasing companies are left out.
+- **Renames and reflaggings** end the old statement with an unknown end date, because no source gives the date.
+- **Names** follow DNV where it has a full record. It is newer than MRV: Al Nefud is now Bonn Express, Al Murabba is Koper Express.
+- **Existing values are not overwritten.** Properties an item already has are left alone, apart from names and flags.
+- **DNV build date** is used for inception (P571).
 
-## Not done
+## Renames (17)
 
-- **30 flags** where the sources differ from Wikidata or each other, or where a change has no date. 12 Express ships show Germany on Wikidata but Monrovia in MRV 2025. Many former UASC ships show Marshall Islands or Malta.
-- **11 renames** (10 labels, 1 official name), which need dates. Until then the CSV shows the old names.
-- **80 other "Express" ships** managed by third parties. A name alone does not show a current charter. Six are already in the CSV.
-- **Chartered ships trading under other names** are not identified at all.
-- **Rio Barrow, Cautin, Cochrane** are in the CSV but not in MRV 2025. USCG shows each under the same name and Liberian flag; nothing shows they left.
-- hapag-lloyd.com refuses automated requests (HTTP 403), so I could not read its fleet list. The investor report figures come from a search result.
+- Thuringia Express → Tema Express (9238765)
+- Al Nefud → Bonn Express (9708813)
+- Rotterdam → Suape Express (9332858)
+- Morobe Chief → San Vicente Express (9766047)
+- Sag Good Timing → Douala Express (9403463)
+- Afif → Milan Express (9732345)
+- Indian Express → Matadi Express (9405112)
+- Linah → Warsaw Express (9708801)
+- RHL Constantia → Arica Express (9495765)
+- RHL Concordia → Jakarta Express (9539688)
+- RHL Calliditas → Mombasa Express (9495777)
+- Berlin Express → Kiel Express (9229855)
+- Al Murabba → Koper Express (9708837)
+- Tihama → Aalborg Express (9736107)
+- Hamburg Express → Dortmund Express (9461051)
+- Al Dahna → Al Dahna Express (9708825)
+- Al Nasriyah → Rijeka Express (9708849)
 
-## The 80 held ships (IMO)
+## Existing values that look wrong (not changed)
 
-Ain Snan Express 9525869, Al Qibla Express 9525924, Algeciras Express 9227015, Aliaga Express 9751092, Altamira Express 9407146, Alula Express 9525883, Andalucia Express 9331206, Antibes Express 9243186, Atlanta Express 9667162, Atlantic Express 9330850, Baltimore Express 9665621, Barcelona Express 9626053, Bremerhaven Express 9723253, Buenaventura Express 9932488, Canarias Express 9331191, Caucedo Express 9434931, Charleston Express 9665645, Chennai Express 9306158, Chiquita Express 9304758, Cma Cgm Gulf Express 9239874, Colombia Express 9635664, Colorado Express 9349502, Delaware Express 9349514, Detroit Express 9610169, Dublin Express 9232577, Fos Express 9348699, Gemlik Express 9751107, Genoa Express 9626041, Glasgow Express 9232589, Haiphong Express 9778129, Houston Express 9667150, Hudson Express 9349564, Istanbul Express 9723277, Itajai Express 9520053, Izmit Express 9740665, Jamaica Express 9686912, Kalahari Express 9400095, Kiel Express 9229855, Kobe Express 9143544, Laem Chabang Express 9768007, Liverpool Express 9232565, Livorno Express 9610157, London Express 9143568, Los Angeles Express 9665633, Manzanillo Express 9520039, Mediterranean Express 9622019, Mersin Express 9740653, Mexico Express 9686900, Missouri Express 9349552, Montreal Express 9253741, Mundra Express 9408865, Nansha Express 9778131, Nhava Sheva Express 9406738, Nicaragua Express 9635676, Ningbo Express 9229843, Norfolk Express 9665592, Oakland Express 9667174, Ontario Express 9290816, Panama Express 9641223, Parana Express 9793909, Paris Express 9447902, Potomac Express 9349526, Puerto Limon Express 9434943, Quebec Express 9294836, Rio Grande Express 9301823, Rome Express 9447861, Samskip Express 9323479, Santa Catarina Express 9793911, Santa Marta Express 9446104, Savannah Express 9665607, Seoul Express 9193305, Tayma Express 9525895, Tokyo Express 9193290, Toronto Express 9253727, Valencia Express 9108130, Vancouver Express 9667186, Vung Tau Express 9767998, Xiamen Express 9630420, Yantian Express 9229831, Yokohama Express 9630418
+More than 5% from the register. 9543093 has what looks like container capacity as deadweight; 9501356 has net tonnage as gross tonnage.
+
+| IMO | Item | Property | Wikidata | Register |
+|---|---|---|---|---|
+| 9543093 | Q137856497 | P4519 | 23664 | 229348 |
+| 9229843 | Q52350799 | P2262 | 14.52 | 16.399 |
+| 9732345 | Q84254557 | P4519 | 149360 | 157375 |
+| 9732307 | Q84254551 | P4519 | 149360 | 157375 |
+| 9732333 | Q84254554 | P4519 | 149360 | 157375 |
+| 9501356 | Q22293753 | P1093 | 60481 | 143262 |
+
+## Not filled or not done
+
+- **MMSI and container capacity:** none of the sources used gives them.
+- **Some builders:** yards without a confirmed Wikidata item are left out.
+- **Chartered ships trading under other names** are not identified.
+- **63 "Express" ships** where neither management nor ownership points to Hapag-Lloyd (list below).
+- **Rio Barrow, Cautin, Cochrane** are in the CSV but not in MRV 2025. Nothing shows they left.
+- hapag-lloyd.com refuses automated requests (HTTP 403), so its fleet list was not read.
+
+## Held ships (IMO)
+
+Algeciras Express 9227015, Cma Cgm Gulf Express 9239874, Antibes Express 9243186, Ontario Express 9290816, Quebec Express 9294836, Rio Grande Express 9301823, Chiquita Express 9304758, Chennai Express 9306158, Samskip Express 9323479, Atlantic Express 9330850, Canarias Express 9331191, Andalucia Express 9331206, Fos Express 9348699, Colorado Express 9349502, Delaware Express 9349514, Missouri Express 9349552, Kalahari Express 9400095, Nhava Sheva Express 9406738, Altamira Express 9407146, Mundra Express 9408865, Caucedo Express 9434931, Puerto Limon Express 9434943, Santa Marta Express 9446104, Rome Express 9447861, Manzanillo Express 9520039, Itajai Express 9520053, Livorno Express 9610157, Detroit Express 9610169, Mediterranean Express 9622019, Genoa Express 9626041, Barcelona Express 9626053, Yokohama Express 9630418, Colombia Express 9635664, Nicaragua Express 9635676, Panama Express 9641223, Los Angeles Express 9665633, Charleston Express 9665645, Houston Express 9667150, Atlanta Express 9667162, Mexico Express 9686900, Jamaica Express 9686912, Bremerhaven Express 9723253, Istanbul Express 9723277, Mersin Express 9740653, Izmit Express 9740665, Gemlik Express 9751107, Vung Tau Express 9767998, Laem Chabang Express 9768007, Haiphong Express 9778129, Buenaventura Express 9932488, Paris Express 9447902, Ain Snan Express 9525869, Alula Express 9525883, Tayma Express 9525895, Al Qibla Express 9525924, Xiamen Express 9630420, Norfolk Express 9665592, Baltimore Express 9665621, Vancouver Express 9667186, Nansha Express 9778131, Parana Express 9793909, Santa Catarina Express 9793911, Aliaga Express 9751092
