@@ -6,7 +6,7 @@
 - 249 of the 288 already have a Wikidata item. Most lack only the operator.
 
 ## What the batch does (`next_quickstatements.txt`)
-2,368 lines on 184 ships: the ones in `one.csv` plus those on ONE's list named ONE, NYK or MOL, or ending in "Bridge". Run it once.
+2,419 lines on 184 ships: the ones in `one.csv` plus those on ONE's list named ONE, NYK or MOL, or ending in "Bridge". Run it once.
 
 - Adds ONE as operator to 120 existing items and creates 28.
 - Relabels 64 items, adds 62 official names and ends 19 (end date unknown).
@@ -16,11 +16,13 @@
 - Every statement has a reference. Labels, aliases and descriptions cannot carry one on Wikidata.
 
 ## Coverage after the batch (of 184)
-Gross tonnage 184, build year 184, flag 182, build date (P571) 182, net tonnage and TEU 181, port 174, call sign 172, length 171, deadweight 135, builder 120, width or beam 84, yard number 75, MMSI 56.
+Gross tonnage 184, build year 184, flag 182, build date (P571) 182, net tonnage and TEU 181, port 174, call sign 173, length 171, deadweight 135, builder 120, width or beam 84, yard number 75, MMSI 68.
 
 ## Judgement calls
-- Sources: ONE's fleet list and certificates, the DNV register (DNV-classed ships only), US Coast Guard PSIX (records dated 2024 or later for names, flags and call signs) and EU MRV.
-- ClassNK, which classes most of the fleet, refused scripted searches. The ITU list, the official source for MMSI, returned no results to scripted searches. MMSI was not taken from ship trackers.
+- Sources: ONE's fleet list and certificates, the DNV register (DNV-classed ships only), US Coast Guard PSIX (records dated 2024 or later for names, flags and call signs), EU MRV and the ITU ship station list.
+- ClassNK, which classes most of the fleet, refused scripted searches. MMSI was not taken from ship trackers.
+- ITU was searched for 23 ships in a browser (by name and call sign; its IMO search finds nothing), then refused, so the other 161 are not checked. No record under the current name: ONE Simplicity, George Washington, Hannover, Humber, Humen, Henry Hudson and NYK Vesta.
+- ITU has newer call signs than Wikidata for ONE Harbour and NYK Oceanus, and newer MMSIs for ONE Atlas and NYK Virgo. The batch ends the old values.
 - A flag change rests on ONE's list plus DNV, MRV 2025 or PSIX. No start dates are known.
 - Old call signs and ports are ended where the flag changed. Old MMSIs may now be stale.
 - Ship managers recorded as operator (Anglo-Eastern, Columbia and others) are left in place, as are NYK and K Line statements.
@@ -31,20 +33,20 @@ Gross tonnage 184, build year 184, flag 182, build date (P571) 182, net tonnage 
 ## Not in this batch
 - **115 ships with other names**: listed at the end.
 - **Six Seaspan B-class ships** (9685322, 9685334, 9685346, 9685358, 9713349, 9713363): ONE's list still has them, but Wikidata shows HMM from the HMM fleet list. Left as is.
-- **21 flag differences** (`one_flag_differences.csv`): no second source backs ONE's list. Marked in the ship tables.
+- **21 flag differences** (`one_flag_differences.csv`): no second source backs ONE's list. Marked in the ship tables. Marked in the ship tables.
 - **Seaspan Osprey, Falcon, Harrier** (9786736, 9793909, 9793923): in `one.csv` but not on ONE's list. Falcon reported to EU MRV in 2025 as Parana Express. Left as is.
 - Owners were not reviewed beyond that.
 
 ## Where to fill the gaps
 
-DNV, US Coast Guard PSIX and EU MRV were already queried by script, and ClassNK and the ITU list did not answer scripted searches. The other sources have not been tried for these ships, so treat each as a place to look. Each ship table below adds its class society's register.
+DNV, US Coast Guard PSIX and EU MRV were already queried by script, ClassNK did not answer scripted searches, and ITU was checked for 23 ships only. The other sources have not been tried for these ships, so treat each as a place to look. Each ship table below adds its class society's register.
 
 | Missing or unsourced | Ships missing / unsourced | Where to look |
 |---|---|---|
 | flag | 2 / 39 | [Equasis](https://www.equasis.org) history; Paris or Tokyo MoU inspections |
-| call sign | 12 / 27 | Equasis; [ITU ship stations](https://www.itu.int/mmsapp/ShipStation/list) |
+| call sign | 11 / 27 | [ITU ship stations](https://www.itu.int/mmsapp/ShipStation/list), by name; Equasis |
 | port | 10 / 24 | Class register; EU MRV; ONE certificate |
-| MMSI | 128 / 53 | ITU ship stations (in a browser); Equasis |
+| MMSI | 116 / 51 | ITU ship stations, by name or call sign (not IMO), in a browser; Equasis |
 | GT | 0 / 25 | Equasis; class register |
 | NT | 3 / 0 | Class register |
 | TEU | 3 / 7 | ONE fleet list; owner fleet list |
@@ -55,7 +57,7 @@ DNV, US Coast Guard PSIX and EU MRV were already queried by script, and ClassNK 
 | builder | 64 / 95 | Class register; shipbuilder or owner delivery release |
 | yard no. | 109 / 52 | Class register; shipbuilder release |
 
-## Ships with gaps (184 of 184)
+## Ships with gaps (183 of 184)
 
 "No reference" is a value on Wikidata that no source was found to confirm. Service entry dates (P729) are not listed; most are unsourced, and class registers or delivery releases may give them.
 Operator rests on ONE's own list for every ship added, and TEU and most net tonnages do too.
@@ -95,15 +97,15 @@ Operator rests on ONE's own list for every ship added, and TEU and most net tonn
 | NYK Isabel | 9387437 | MMSI, width/beam, deadweight, builder, yard no. |  | flag (ONE only) |
 | NYK Meteor | 9337638 | width/beam, yard no. | MMSI, builder |  |
 | NYK Nebula | 9337640 | MMSI, width/beam, yard no. | builder |  |
-| NYK Oceanus | 9312975 | MMSI, width/beam | builder, yard no. |  |
-| NYK Orion | 9312999 | MMSI, width/beam | builder, yard no. |  |
+| NYK Oceanus | 9312975 | width/beam | builder, yard no. |  |
+| NYK Orion | 9312999 | width/beam | builder, yard no. |  |
 | NYK Paula | 9419632 | MMSI, builder, yard no. | call sign, port, TEU, width/beam, deadweight |  |
 | NYK Remus | 9416965 | MMSI, width/beam, deadweight, yard no. | builder |  |
 | NYK Rigel | 9416977 | MMSI, width/beam, yard no. | builder | flag (ONE only) |
 | NYK Romulus | 9416989 | MMSI, width/beam, yard no. | builder |  |
 | NYK Rumina | 9416991 | MMSI, yard no. | TEU, length, width/beam, builder |  |
 | NYK Silvia | 9419656 | MMSI, width/beam | flag, call sign, port, length, deadweight, builder, yard no. | flag: ONE says Marshall Islands |
-| NYK Vega | 9312781 | width/beam, yard no. | MMSI, builder |  |
+| NYK Vega | 9312781 | width/beam, yard no. | builder |  |
 | NYK Venus | 9312793 | width/beam |  |  |
 | NYK Vesta | 9312808 | width/beam | MMSI, builder |  |
 | NYK Virgo | 9312810 | width/beam |  |  |
@@ -129,7 +131,7 @@ Operator rests on ONE's own list for every ship added, and TEU and most net tonn
 | ONE Grus | 9806067 | MMSI, width/beam | port, GT, length, builder, yard no. |  |
 | ONE Hamburg | 9395159 | MMSI, width/beam, deadweight | builder, yard no. |  |
 | ONE Hannover | 9302138 | width/beam | flag, call sign, builder | flag: ONE says Singapore |
-| ONE Harbour | 9302152 | MMSI, width/beam, deadweight | builder, yard no. |  |
+| ONE Harbour | 9302152 | width/beam, deadweight | builder, yard no. |  |
 | ONE Hawk | 9741413 | MMSI, width/beam | flag, GT, length, deadweight, builder, yard no. | flag: ONE says Liberia |
 | ONE Helsinki | 9588081 | MMSI, width/beam, deadweight, builder, yard no. |  | flag (ONE only) |
 | ONE Hong Kong | 9395161 | MMSI, yard no. | TEU, width/beam |  |
@@ -150,7 +152,7 @@ Operator rests on ONE's own list for every ship added, and TEU and most net tonn
 | ONE Modern | 9475636 | MMSI, width/beam, yard no. | builder | flag (ONE only) |
 | ONE Monaco | 9757204 |  | MMSI, width/beam, deadweight, builder, yard no. |  |
 | ONE Munchen | 9706750 | MMSI, width/beam, deadweight, builder, yard no. | GT, length |  |
-| ONE Olympus | 9312987 | MMSI, width/beam | builder, yard no. | flag (ONE only) |
+| ONE Olympus | 9312987 | width/beam | builder, yard no. |  |
 | ONE Orpheus | 9313008 | width/beam | MMSI, builder, yard no. |  |
 | ONE Owl | 9741449 | call sign, MMSI, width/beam, builder, yard no. |  | flag (ONE only) |
 | ONE Pearl River | 9444986 |  | flag, call sign, port, MMSI, length, width/beam, deadweight, builder, yard no. | flag: ONE says Singapore |
@@ -193,18 +195,18 @@ Operator rests on ONE's own list for every ship added, and TEU and most net tonn
 | ONE Orinoco | 9937311 | flag, call sign, port, MMSI, length, width/beam, deadweight, builder, yard no. |  |  |
 | ONE Parana | 9937335 | flag, call sign, port, MMSI, width/beam, deadweight, builder, yard no. |  |  |
 | ONE Sapphire | 9976707 | MMSI | flag, length, width/beam, deadweight, builder, yard no. |  |
-| ONE Satisfaction | 1023035 | MMSI, length, width/beam, deadweight, builder, yard no. |  | flag (ONE only) |
-| ONE Serenity | 1023102 | MMSI, length, width/beam, deadweight, builder, yard no. |  | flag (ONE only) |
-| ONE Shine | 1023047 | MMSI, length, width/beam, deadweight, builder, yard no. |  | flag (ONE only) |
+| ONE Satisfaction | 1023035 | length, width/beam, deadweight, builder, yard no. |  |  |
+| ONE Serenity | 1023102 | length, width/beam, deadweight, builder, yard no. |  |  |
+| ONE Shine | 1023047 | length, width/beam, deadweight, builder, yard no. |  |  |
 | ONE Simplicity | 1023114 | MMSI, length, width/beam, deadweight, builder, yard no. |  | flag (ONE only) |
 | ONE Sincerity | 9976185 | MMSI | flag, length, width/beam, deadweight, builder, yard no. |  |
 | ONE Singapore | 9976173 |  | MMSI, width/beam, builder, yard no. |  |
-| ONE Solidarity | 1023059 | MMSI, width/beam, builder, yard no. |  | flag (ONE only) |
+| ONE Solidarity | 1023059 | width/beam, builder, yard no. |  |  |
 | ONE Strength | 9976719 | MMSI, width/beam, deadweight, builder, yard no. |  | flag (ONE only) |
-| ONE Success | 1023061 | MMSI, length, width/beam, deadweight, builder, yard no. |  | flag (ONE only) |
-| ONE Summit | 1023126 | MMSI, width/beam, deadweight, builder, yard no. |  | flag (ONE only) |
-| ONE Superior | 1023073 | MMSI, length, width/beam, deadweight, builder, yard no. |  | flag (ONE only) |
-| ONE Symphony | 1023138 | call sign, MMSI, length, width/beam, deadweight, builder, yard no. |  | flag (ONE only) |
+| ONE Success | 1023061 | length, width/beam, deadweight, builder, yard no. |  |  |
+| ONE Summit | 1023126 | width/beam, deadweight, builder, yard no. |  |  |
+| ONE Superior | 1023073 | length, width/beam, deadweight, builder, yard no. |  |  |
+| ONE Symphony | 1023138 | length, width/beam, deadweight, builder, yard no. |  |  |
 | ONE Synergy | 9976197 | MMSI, length, width/beam, deadweight, builder, yard no. |  | flag (ONE only) |
 | ONE Treasure | 9773222 | MMSI, width/beam, deadweight, yard no. | flag, length, builder | flag: ONE says Liberia |
 | ONE Triumph | 9769271 | call sign, MMSI, width/beam, deadweight, yard no. | GT, builder |  |
@@ -214,13 +216,12 @@ Operator rests on ONE's own list for every ship added, and TEU and most net tonn
 | Zephyr Lumos | 9864227 | MMSI, deadweight, builder, yard no. | width/beam |  |
 | Zeus Lumos | 9864239 | MMSI, deadweight, yard no. | length, width/beam, builder |  |
 
-### DNV (32)
+### DNV (31)
 
 [DNV Vessel Register](https://vesselregister.dnv.com). Already queried; try the shipbuilder or Equasis for the rest.
 
 | Ship | IMO | Missing | No reference | Needs second source |
 |---|---|---|---|---|
-| ONE Atlas | 9290115 |  | MMSI |  |
 | ONE Fantastic | 9936381 | MMSI |  | flag (ONE only) |
 | ONE Focus | 9944792 | MMSI | builder, yard no. |  |
 | ONE Forever | 9944807 | MMSI | builder, yard no. |  |
@@ -278,6 +279,8 @@ Equasis names the class society.
 | Seaspan Falcon | 9793909 | NT, TEU | flag, call sign, port, MMSI, GT, width/beam, deadweight, builder, yard no. |  |
 | Seaspan Harrier | 9793923 | NT, TEU | flag, call sign, port, MMSI, GT, width/beam, builder, yard no. |  |
 | Seaspan Osprey | 9786736 | MMSI, NT, TEU, width/beam, deadweight, builder, yard no. | flag, call sign, port, GT |  |
+
+No gaps (1): ONE Atlas.
 
 ## Ships needing a charter source before they can be added (115)
 
