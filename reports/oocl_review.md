@@ -1,6 +1,6 @@
 # OOCL fleet review, 25 December 2026
 
-`next_quickstatements.txt` covers 97 ships: 72 items already on Wikidata and 25 new ones (1402 lines).
+`next_quickstatements.txt` covers 97 ships: 72 items already on Wikidata and 25 new ones (1404 lines).
 It passes `lint`, and `preview` shows no failing lines and no new problems. It has not been run.
 
 ## What it does
@@ -30,7 +30,7 @@ Their old flags, call signs and port are ended with an unknown date.
 
 ## Statements the batch removes
 
-All had no reference.
+All but the last had no reference.
 
 - Samson (Q84727200), a 1900 dredger: IMO 1094187, which DNV gives to OOCL Chile.
 - OOCL Germany: gross tonnage 199,000. ITU and VesselFinder give 210,890.
@@ -38,7 +38,7 @@ All had no reference.
 - OOCL Kapok: length 366 with no unit, replaced by DNV's 366.99 m.
 - OOCL Norfolk: call sign 9HIY9, a Maltese one, replaced by VREX4 from ITU.
 
-One to look at: OOCL Malaysia's length of 356.5 m looks like a typo for 366.5 m (VesselFinder gives 366.47, and its sister ships agree). It has a reference, so I left it.
+- OOCL Malaysia: length 356.5 m, a typo (removed at your request, along with its Port of Hamburg reference), replaced by VesselFinder's 366.47 m.
 
 ## Sources that disagree with Wikidata
 
@@ -64,7 +64,6 @@ The existing value was kept and nothing added.
 | OOCL Korea | 9627992 | length | 366 m | 366.47 (VesselFinder) |
 | OOCL Korea | 9627992 | beam | 48 m | 48.2 (VesselFinder) |
 | OOCL Kuala Lumpur | 9367176 | length | 281 m | 280.54 (VesselFinder) |
-| OOCL Malaysia | 9627980 | length | 356.5 m | 366.47 (VesselFinder) |
 | OOCL Memphis | 9486075 | beam | 42.91 m | 42.8 (DNV) |
 | OOCL Miami | 9477892 | beam | 42.93 m | 42.81 (DNV) |
 | OOCL New Zealand | 9445514 | length | 260 m | 260.05 (VesselFinder) |
