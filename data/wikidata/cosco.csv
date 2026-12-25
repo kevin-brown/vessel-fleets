@@ -1,6 +1,6 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
 COSCO,COSCO,IMO 9073672,9073672,376369000,Saint Vincent and the Grenadines,,,1995,,,167.20,15873,,,https://www.wikidata.org/wiki/Q1473675
-COSCO,COSCO,Xin Los Angeles,9307217,477158700,,,,2006,,,337,,,,https://www.wikidata.org/wiki/Q4053391
+COSCO,COSCO,Xin Los Angeles,9307217,477158700,,,,2006,,,336.70,,,,https://www.wikidata.org/wiki/Q4053391
 COSCO,COSCO,Cosco Japan,9448748,,Singapore,,,2010,,,334.00,91051,,,https://www.wikidata.org/wiki/Q83631971
 COSCO,COSCO,IMO 9467316,9467316,,Hong Kong,,,2012,,,366.1,150853,155263.7,,https://www.wikidata.org/wiki/Q84262450
 COSCO,COSCO,IMO 9731949,9731949,477057100,Hong Kong,,,2017,,,299.9,94623,111401,,https://www.wikidata.org/wiki/Q104035969
