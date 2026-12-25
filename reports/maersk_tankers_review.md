@@ -1,14 +1,14 @@
 # Maersk Tankers fleet review (24 December 2026)
 
-The list holds 34 ships. Every current name and flag matches what VesselFinder shows today. Batch 91430 added 3 missing suezmaxes and batch 91436 took off 2 commercially managed ships, making 35.
+The review started with 34 ships. Batch 91430 added 3 suezmaxes and batch 91436 took off 2 commercially managed ships, so the next spider run should list 35. The names and flags of the original 34 matched VesselFinder.
 
 ## Equasis data pull
 
-The eight ships were checked on Equasis (screenshots of 24 December 2026). None changes the list. Their names and flags agree with Wikidata, which already cites Equasis for them.
+Eight ships were checked on Equasis (screenshots of 24 December 2026). Their names and flags agree with Wikidata, which already cites Equasis for them.
 
 ### Decided by inference (2 ships)
 
-| IMO | Ship | What Equasis shows | What is still needed |
+| IMO | Ship | What Equasis shows | Outcome |
 |---|---|---|---|
 | 9718064, 9718090 | CL Yingdu, CL Zhaoge | Maersk Tankers is commercial manager since November 2021. Leasing companies own them since January 2024 | You agreed to take them off: batch 91436 ended Maersk Tankers as operator in 2020, on the inference that they are not among the nine ships chartered back in the [CDB Leasing sale](https://gcaptain.com/maersk-tankers-sells-14-product-tankers-for-422-million/) |
 
