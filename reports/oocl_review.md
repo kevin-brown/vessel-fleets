@@ -306,3 +306,194 @@ Figures that differ by more than rounding (some beams and tonnages) are left as 
 | OOCL Texas | length | 260.05 | Wikidata 260 |
 | OOCL Washington | length | 322.97 | Wikidata 323 |
 | OOCL Zhoushan | length | 263.23 | Wikidata 263.2 |
+
+## Class register data pulls
+
+Class societies come from the [IACS vessels-in-class file](https://iacs.org.uk/membership/vessels-in-class/) of 17 December 2026. Gaps are as Wikidata stood after batch 92272.
+"VF only" means the only reference is VesselFinder. **High**: an OOCL-named ship with 5 or more missing or VF-only facts. **Medium**: any ship with 3 or more. **Low**: 1 or 2.
+
+| Register | Ships | High | Medium | Low | Access |
+|---|---|---|---|---|---|
+| ABS | 83 | 25 | 38 | 20 | ABS Record asks for a reCAPTCHA, so you need to open it yourself. |
+| Lloyd's Register | 9 | 2 | 4 | 3 | Not tried yet. |
+| ClassNK | 8 | 1 | 6 | 1 | Returned errors to me; open it yourself. |
+| DNV | 19 | 0 | 9 | 10 | Open to me: https://vesselregister.dnv.com/ |
+| Bureau Veritas | 7 | 0 | 6 | 1 | Refused my requests; open it yourself. |
+| China Classification Society | 4 | 0 | 2 | 2 | Open to me (pages need the CCS number). |
+| Korean Register | 2 | 0 | 1 | 1 | Returned errors to me; open it yourself. |
+| RINA | 1 | 0 | 0 | 1 | Not tried yet. |
+
+### ABS
+
+| Priority | Ship | IMO | Missing | VF only |
+|---|---|---|---|---|
+| High | OOCL Chennai | 9984429 | draught, builder, port | GT, DWT, length, beam |
+| High | OOCL Seattle | 9984431 | draught, builder, port | GT, DWT, length, beam |
+| High | OOCL Wisdom | 9986324 | draught, build date, builder, port | DWT, length, beam |
+| High | OOCL Bauhinia | 9949716 | draught, builder, port | DWT, length, beam |
+| High | OOCL Bremerhaven | 9979254 | draught, builder | GT, DWT, length, beam |
+| High | OOCL Daffodil | 9949730 | draught, builder, port | DWT, length, beam |
+| High | OOCL Iris | 9949766 | draught, builder, port | DWT, length, beam |
+| High | OOCL Rotterdam | 9251999 | draught, builder, port | DWT, length, beam |
+| High | OOCL Southampton | 9310240 | draught, builder, port | DWT, length, beam |
+| High | OOCL Sunflower | 9949728 | draught, builder, port | DWT, length, beam |
+| High | OOCL Atlanta | 9285005 | draught, builder | DWT, length, beam |
+| High | OOCL Felixstowe | 9922512 | draught, builder | DWT, length, beam |
+| High | OOCL Finland | 9922536 | draught, builder | DWT, length, beam |
+| High | OOCL Gdynia | 9908102 | draught, builder | DWT, length, beam |
+| High | OOCL Hamburg | 9252008 | draught, port | DWT, length, beam |
+| High | OOCL Piraeus | 9908097 | draught, builder | DWT, length, beam |
+| High | OOCL Portugal | 9922615 | draught, builder | DWT, length, beam |
+| High | OOCL Sweden | 9922603 | draught, builder | DWT, length, beam |
+| High | OOCL Texas | 9329552 | draught, builder | DWT, length, beam |
+| High | OOCL Tokyo | 9310238 | draught, builder | DWT, length, beam |
+| High | OOCL Turkiye | 9908138 | draught, builder | DWT, length, beam |
+| High | OOCL Valencia | 9922598 | draught, builder | DWT, length, beam |
+| High | OOCL Veracruz | 9979266 | draught | GT, DWT, length, beam |
+| High | OOCL Zeebrugge | 9908140 | draught, builder | DWT, length, beam |
+| High | OOCL Zhoushan | 9332195 | draught, builder | DWT, length, beam |
+| Medium | Inferro (dual class) | 9825415 | GT, DWT, length, beam, draught, build date, builder, port | – |
+| Medium | Integra | 9730854 | GT, DWT, length, beam, draught, build date, builder, port | – |
+| Medium | Pride C | 9978640 | GT, DWT, length, beam, draught, build date, builder, port | – |
+| Medium | OOCL Abu Dhabi | 9922524 | draught | DWT, length, beam |
+| Medium | OOCL America | 9102291 | port | DWT, length, beam |
+| Medium | OOCL Australia | 9332200 | draught, builder | DWT, beam |
+| Medium | OOCL Brisbane | 9445502 | draught | DWT, length, beam |
+| Medium | OOCL Denmark | 9922548 | draught | DWT, length, beam |
+| Medium | OOCL Egypt | 9622631 | port | DWT, length, beam |
+| Medium | OOCL Europe | 9300805 | draught | DWT, length, beam |
+| Medium | OOCL Germany | 9776183 | draught | DWT, length, beam |
+| Medium | OOCL Guangzhou | 9404869 | draught | DWT, length, beam |
+| Medium | OOCL Indonesia | 9776224 | draught | DWT, length, beam |
+| Medium | OOCL Jakarta | 9404883 | draught | DWT, length, beam |
+| Medium | OOCL Japan | 9776195 | draught | DWT, length, beam |
+| Medium | OOCL New Zealand | 9445514 | draught | DWT, length, beam |
+| Medium | OOCL Panama | 9355769 | draught | DWT, length, beam |
+| Medium | OOCL Poland | 9622588 | port | DWT, length, beam |
+| Medium | OOCL Scandinavia | 9776212 | draught | DWT, length, beam |
+| Medium | OOCL Spain | 9908126 | builder | DWT, length, beam |
+| Medium | OOCL United Kingdom | 9776200 | draught | DWT, length, beam |
+| Medium | OOCL Asia | 9300790 | port | DWT, beam |
+| Medium | OOCL Berlin | 9622605 | – | DWT, length, beam |
+| Medium | OOCL Brussels | 9622590 | – | DWT, length, beam |
+| Medium | OOCL Busan | 9329540 | draught | DWT, beam |
+| Medium | OOCL Charleston | 9461790 | draught | DWT, beam |
+| Medium | OOCL Chongqing | 9622629 | – | DWT, length, beam |
+| Medium | OOCL Dalian | 9445526 | draught | DWT, beam |
+| Medium | OOCL Houston | 9355757 | draught | DWT, beam |
+| Medium | OOCL Kobe | 9329526 | – | DWT, length, beam |
+| Medium | OOCL Le Havre | 9404857 | draught | DWT, beam |
+| Medium | OOCL London | 9417268 | – | DWT, length, beam |
+| Medium | OOCL Luxembourg | 9417270 | – | DWT, length, beam |
+| Medium | OOCL Malaysia | 9627980 | – | DWT, length, beam |
+| Medium | OOCL Norfolk | 9440045 | port | DWT, beam |
+| Medium | OOCL Singapore | 9628001 | – | DWT, length, beam |
+| Medium | OOCL Yokohama | 9329538 | draught | DWT, beam |
+| Medium | Rena P | 9301859 | flag, DWT, beam | – |
+| Low | OOCL Bangkok | 9627978 | – | DWT, beam |
+| Low | OOCL California | 9102289 | – | DWT, beam |
+| Low | OOCL Chicago | 9199270 | – | DWT, beam |
+| Low | OOCL France | 9622617 | – | DWT, beam |
+| Low | OOCL Korea | 9627992 | draught, builder | – |
+| Low | OOCL Lavender (dual class) | 9949807 | draught, builder | – |
+| Low | OOCL Nagoya | 9445538 | – | DWT, beam |
+| Low | OOCL San Francisco | 9199268 | – | DWT, beam |
+| Low | OOCL Savannah | 9404871 | draught | DWT |
+| Low | OOCL Seoul | 9417244 | – | DWT, beam |
+| Low | OOCL Violet (dual class) | 9949778 | draught, builder | – |
+| Low | OOCL Washington | 9417256 | – | DWT, beam |
+| Low | OOCL Hong Kong | 9776171 | – | DWT |
+| Low | Buxmelody | 9377145 | MMSI | – |
+| Low | COSCO Belgium | 9516404 | builder | – |
+| Low | COSCO Denmark | 9516478 | builder | – |
+| Low | COSCO Excellence | 9472189 | beam | – |
+| Low | COSCO Hope | 9472165 | beam | – |
+| Low | COSCO Italy | 9516454 | builder | – |
+| Low | COSCO Portugal | 9516466 | builder | – |
+
+### Lloyd's Register
+
+| Priority | Ship | IMO | Missing | VF only |
+|---|---|---|---|---|
+| High | OOCL Lilac | 9949742 | draught, builder, port | MMSI, GT, DWT, length, beam |
+| High | OOCL Tulip | 9949754 | draught, builder, port | DWT, length, beam |
+| Medium | Moresby Chief (dual class) | 9848766 | MMSI, call sign, GT, DWT, length, beam, draught, build date, builder, port | IMO, flag |
+| Medium | Irenes Rainbow | 9964132 | GT, DWT, length, beam, draught, build date, builder, port | – |
+| Medium | Phen Basin | 9340752 | MMSI, DWT, beam, draught, builder | – |
+| Medium | COSCO Shipping Aquarius (dual class) | 9789623 | draught, build date, builder | – |
+| Low | OOCL Belgium | 9169419 | – | DWT, length |
+| Low | Mimmi Schulte | 9743473 | builder, port | – |
+| Low | Box Endeavour | 9706281 | MMSI | – |
+
+### ClassNK
+
+| Priority | Ship | IMO | Missing | VF only |
+|---|---|---|---|---|
+| High | OOCL Italy | 9367205 | draught, builder, port | DWT, length, beam |
+| Medium | Bright Tsubaki | 9989819 | MMSI, call sign, GT, DWT, length, beam, draught, build date, builder, port | IMO, flag |
+| Medium | Baltrum | 9937385 | GT, DWT, length, beam, draught, build date, builder, port | – |
+| Medium | Cebu | 9968437 | GT, DWT, length, beam, draught, build date, builder, port | – |
+| Medium | OOCL Oakland | 9367190 | draught | DWT, length, beam |
+| Medium | Glen Canyon | 9302097 | MMSI, DWT, beam, draught | – |
+| Medium | OOCL Kuala Lumpur | 9367176 | port | DWT, beam |
+| Low | SPIL Nirmala | 9367803 | draught | – |
+
+### DNV
+
+| Priority | Ship | IMO | Missing | VF only |
+|---|---|---|---|---|
+| Medium | Monica | 9971006 | GT, DWT, length, beam, draught, build date, builder, port | – |
+| Medium | Pepi Star | 9971020 | GT, DWT, length, beam, draught, build date, builder, port | – |
+| Medium | Stephania K | 9971018 | GT, DWT, length, beam, draught, build date, builder, port | – |
+| Medium | Anina | 9354351 | MMSI, call sign, flag, DWT, beam, draught, port | – |
+| Medium | Montpellier | 9314973 | MMSI, flag, DWT, beam | – |
+| Medium | Stratford | 9305491 | MMSI, flag, DWT, beam | – |
+| Medium | Vancouver | 9363364 | MMSI, DWT, beam, draught | – |
+| Medium | Lady Jane | 9297474 | MMSI, DWT, beam | – |
+| Medium | Rio Grande | 9363376 | DWT, beam, port | – |
+| Low | ALS Venus | 9525948 | MMSI | – |
+| Low | AS Anne | 9700251 | MMSI | – |
+| Low | Androusa | 9431769 | MMSI | – |
+| Low | Cape Fortius | 9734147 | MMSI | – |
+| Low | Cape Syros | 9676204 | MMSI | – |
+| Low | Nordic Istria | 9474383 | port | – |
+| Low | Norfolk | 9440813 | MMSI | – |
+| Low | Northern Majestic | 9252565 | MMSI | – |
+| Low | Protostar | 9360257 | MMSI | – |
+| Low | Singapore | 9256224 | MMSI | – |
+
+### Bureau Veritas
+
+| Priority | Ship | IMO | Missing | VF only |
+|---|---|---|---|---|
+| Medium | Dear Panel | 9972543 | GT, DWT, length, beam, draught, build date, builder, port | – |
+| Medium | Seatrade Peru | 9976214 | GT, DWT, length, beam, draught, build date, builder, port | – |
+| Medium | Symeon P | 9972555 | GT, DWT, length, beam, draught, build date, builder, port | – |
+| Medium | Tender Soul | 9963516 | GT, DWT, length, beam, draught, build date, builder, port | – |
+| Medium | Orca I | 9318113 | MMSI, flag, DWT, beam, draught | – |
+| Medium | San Lorenzo | 9625293 | call sign, draught, builder, port | – |
+| Low | Manet | 9224958 | MMSI, beam | – |
+
+### China Classification Society
+
+| Priority | Ship | IMO | Missing | VF only |
+|---|---|---|---|---|
+| Medium | COSCO Shipping Sakura | 9785794 | DWT, draught, build date, builder | – |
+| Medium | Teng Yun He | 9223758 | call sign, draught, builder, port | – |
+| Low | Xin Bei Lun | 9309966 | draught, builder | – |
+| Low | COSCO Shipping Planet (dual class) | 9795660 | draught | – |
+
+### Korean Register
+
+| Priority | Ship | IMO | Missing | VF only |
+|---|---|---|---|---|
+| Medium | Future | 9149847 | call sign, draught, port | – |
+| Low | ALS Vesta (dual class) | 9525950 | MMSI | – |
+
+### RINA
+
+| Priority | Ship | IMO | Missing | VF only |
+|---|---|---|---|---|
+| Low | GSL Maren | 9504592 | MMSI | – |
+
+Not listed: 6 ships that still have gaps but whose register I already pulled.
