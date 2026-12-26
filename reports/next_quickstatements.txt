@@ -365,3 +365,11 @@ Q52375590|P5006|"25719"|S854|"https://vesselregister.dnv.com/vesselregister/deta
 Q84253471|P5006|"32923"|S854|"https://vesselregister.dnv.com/vesselregister/details/32923"|S1476|en:"DNV Vessel Register: YM EXPRESS (IMO 9496628)"|S813|+2026-12-26T00:00:00Z/11
 Q84261524|P5006|"G112635"|S854|"https://vesselregister.dnv.com/vesselregister/details/G112635"|S1476|en:"DNV Vessel Register: ANNALISA P (IMO 9437141)"|S813|+2026-12-26T00:00:00Z/11
 Q84261890|P5006|"G113309"|S854|"https://vesselregister.dnv.com/vesselregister/details/G113309"|S1476|en:"DNV Vessel Register: CAPE FELTON (IMO 9379375)"|S813|+2026-12-26T00:00:00Z/11
+Q143002485|P532|Q3748|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q143002480|P532|Q3748|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q143002483|P532|Q3748|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q52380738|P532|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q52353183|P8047|Q1014|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q52353183|P532|Q3748|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q84261524|P8047|Q781|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q137946101|P137|Q710318|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
