@@ -56,7 +56,7 @@ Q6719898|Aen|"MV Paul R. Tregurtha"
 Q6719898|P1448|en:"Paul R. Tregurtha"|S854|"https://www.interlake-steamship.com/our-fleet/"|S1476|en:"Our Fleet - Interlake Steamship"|S813|+2026-12-26T00:00:00Z/11
 Q107126640|Len|"John G. Munson"
 Q107126640|Aen|"JOHN G MUNSON"
-Q107126640|P1448|en:"John G. Munson"|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11
+Q107126640|P1448|en:"John G. Munson"|P580|+1952-08-00T00:00:00Z/10|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11|!S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: JOHN G. MUNSON (IMO 5173670)"|S813|+2026-12-26T00:00:00Z/11
 Q122784620|Len|"G. L. Ostrander"
 Q122784620|Lde|"G. L. Ostrander"
 Q122784620|Lnb|"«G. L. Ostrander»"
@@ -67,7 +67,7 @@ Q48816544|Lga|"John Sherwin"
 Q48816544|Lpap|"John Sherwin"
 Q48816544|Lhi|"जॉन शर्विन"
 Q48816544|Aen|"SS John Sherwin"
-Q48816544|P1448|en:"John Sherwin"|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11
+Q48816544|P1448|en:"John Sherwin"|P580|+1958-00-00T00:00:00Z/9|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11|!S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: JOHN SHERWIN (IMO 5174428)"|S813|+2026-12-26T00:00:00Z/11
 Q52337482|Len|"Joyce L. VanEnkevort"
 Q52337482|Lnb|"«Joyce L. VanEnkevort»"
 Q52337482|Aen|"Joyce L. Van Enkevort"
@@ -84,3 +84,15 @@ Q20894547|Lde|"American Century"
 Q106490358|Lde|"Dorothy Ann"
 Q52337482|Lde|"Joyce L. VanEnkevort"
 Q111942523|Lde|"Mark W. Barker"
+Q107126640|P458|"5173670"|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: JOHN G. MUNSON (IMO 5173670)"|S813|+2026-12-26T00:00:00Z/11
+Q107126640|P587|"366971360"|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: JOHN G. MUNSON (IMO 5173670)"|S813|+2026-12-26T00:00:00Z/11
+Q107126640|P2317|"WDH7557"|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: JOHN G. MUNSON (IMO 5173670)"|S813|+2026-12-26T00:00:00Z/11
+Q48816544|P458|"5174428"|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: JOHN SHERWIN (IMO 5174428)"|S813|+2026-12-26T00:00:00Z/11
+Q48816544|P2317|"WJ7505"|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: JOHN SHERWIN (IMO 5174428)"|S813|+2026-12-26T00:00:00Z/11
+Q143116333|P458|"5389554"|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: WILFRED SYKES (IMO 5389554)"|S813|+2026-12-26T00:00:00Z/11
+Q143116333|P587|"367082220"|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: WILFRED SYKES (IMO 5389554)"|S813|+2026-12-26T00:00:00Z/11
+Q143116333|P2317|"WC5932"|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: WILFRED SYKES (IMO 5389554)"|S813|+2026-12-26T00:00:00Z/11
+Q107126640|P8047|Q30|P580|+1952-08-00T00:00:00Z/10|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: JOHN G. MUNSON (IMO 5173670)"|S813|+2026-12-26T00:00:00Z/11
+Q48816544|P8047|Q30|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: JOHN SHERWIN (IMO 5174428)"|S813|+2026-12-26T00:00:00Z/11
+Q143116333|P8047|Q30|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: WILFRED SYKES (IMO 5389554)"|S813|+2026-12-26T00:00:00Z/11
+Q143116333|P1448|en:"Wilfred Sykes"|P580|+1950-00-00T00:00:00Z/9|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: WILFRED SYKES (IMO 5389554)"|S813|+2026-12-26T00:00:00Z/11
