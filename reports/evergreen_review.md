@@ -9,10 +9,18 @@
   (https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp). They list 199 ships in
   14 classes, matching the overview's totals.
 - `data/wikidata/evergreen.csv` now includes the Italia Marittima ships and has 218 rows.
-- Next batch: `next_quickstatements.txt` (5 lines, not yet run). It retires **Africa** (Q27902773), a
-  1952 liner that still shows Italia Marittima as current operator: laid up at Trieste on 31 January
-  1976, renamed Protea that December, broken up in 1980. Source: Reuben Goossens's ssMaritime page.
-  Its flag on Wikidata, Panama, has no reference and is left as it is.
+- Next batch: `next_quickstatements.txt` (19 lines, not yet run). It retires four ships that still
+  show Evergreen or Italia Marittima as current operator:
+
+| Ship | Item | Fate | Source |
+|---|---|---|---|
+| Africa (1952) | Q27902773 | Laid up 31 January 1976, renamed Protea, broken up 1980 | ssMaritime |
+| Ever Level (1980) | Q1381937 | Later LT Prudent and Poseidon VII, scrapped at Chittagong 27 October 2008 | cargo-vessels-international.at; Robin des Bois #14 agrees |
+| Ever Greet (1984) | Q106223133 | Later LT Greet and Greet, sold for demolition in India, late 2012 | Robin des Bois #30 |
+| Ever Given (1986) | Q83606957 | Owned by Evergreen when sold for demolition in China, mid-2009 | Robin des Bois #17 |
+
+  Ever Level's and Greet's operator end dates are unknown. Their later names are added, and labels
+  keep the Evergreen name. Africa's flag on Wikidata, Panama, has no reference and is left as it is.
 
 ## What batch 92308 did
 - Creates 65 items for listed ships that Wikidata lacks.
@@ -106,9 +114,6 @@ and is missing from it. Equasis history would show which of the others have left
 
 | IMO | Name on VesselFinder |
 |---|---|
-| 7900819 | - |
-| 8204523 | GREET |
-| 8320901 | - |
 | 9202170 | CAIRO PYRAMID |
 | 9226815 | ARKADIA |
 | 9249233 | EVER PRIDE |
