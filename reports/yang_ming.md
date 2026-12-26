@@ -138,7 +138,7 @@ Owner is left out: most ships lack it, and class registers generally do not sett
 
 ### Not in the IACS file (2 ships)
 
-Possibly [CR Classification Society](https://www.crclass.org/), which is not an IACS member. Its [classed vessel search](https://www.crclass.org/classed-vessels/) is embedded from ap.crclass.org, not searched yet.
+[CR Classification Society](https://www.crclass.org/classed-vessels/), which is not an IACS member. Automatic. YM Weight is classed there: its record gives the builder (HD Hyundai), breadth (51 m), registered length (349.87 m, not overall length) and owner (Yang Ming), none yet in the batch. YM Waverider was not found.
 
 | Ship | IMO | Missing |
 |---|---|---|
