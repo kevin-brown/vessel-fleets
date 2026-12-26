@@ -1,16 +1,15 @@
 # ONE fleet review (25 December 2026 UTC)
 
 ## Where the fleet stands
+- Batch [92024](https://qs-dev.toolforge.org/batch/92024/) ran: 101 lines correcting capitals in 23 ship names, all found on Wikidata.
 - Batch [92015](https://qs-dev.toolforge.org/batch/92015/) ran: 1,507 lines, no errors, all found on Wikidata.
 - Batch [91460](https://qs-dev.toolforge.org/batch/91460/) ran: 2,423 lines, no errors, all found on Wikidata.
 - Batch [91691](https://qs-dev.toolforge.org/batch/91691/) ran: 504 lines on 102 ships, no errors, all found on Wikidata.
 - ONE's [fleet list](https://www.one-line.com/en/fleet-list) has 288 ships. This review covers 184; 115 others need a charter source (listed at the end).
 - `one.csv` on `main` (re-pulled after batch 92015) has 181 ships: the review fleet less the three that moved to Hapag-Lloyd. MMSI is blank on 4, deadweight on 23 and length on 9.
 
-## Batch 4 (`next_quickstatements.txt`)
-101 lines, correcting capitals on 23 ships. Batch 91691 wrote names such as "Mol Creation" for ONE's all-capitals "MOL CREATION". The official names and labels become "MOL", "NYK" and "ONE". Each name keeps its references. It passes lint and preview.
-
-Older dated names on MOL Charisma and Courage ("Mol Charisma", "Apl France", "Mol Comfort", "Apl Poland") have the same style but were not written by this review, so they are left.
+## Older names left as they are
+MOL Charisma and Courage have dated names in mixed case ("Mol Charisma", "Apl France", "Mol Comfort", "Apl Poland") that this review did not write.
 
 ## Judgement calls
 - ABS: registered (ITC) tonnages and the active-freeboard deadweight are used. Draught is left out, since ABS gives design (13.5 m) and scantling (16.9 m) figures and no summer draught. ABS's design TEU differs from ONE's and is not used. An unsourced 399.99 m length on ONE Inspiration is removed for ABS's 399.95 m.
