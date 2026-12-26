@@ -121,6 +121,65 @@ It gives class totals only (226 cutters), no names.
   (lead only) has Dependable at Virginia Beach and omits Vigorous; the official page has
   Vigorous and not Dependable. Confidence and Dauntless are on neither.
 
+## Ship facts for the CSV columns
+
+Added where Wikidata had none: year built 19, service entry 5, length 5, gross tonnage 2,
+deadweight 6, IMO 2 (Skipjack, Edgar Culbertson). PSIX has build years but no size or
+tonnage for these ships. VesselFinder has those for only nine of them, and its lengths are
+whole metres. Vessel type has no Wikidata property that the scraper reads.
+
+## Ships that would benefit from a characteristics page
+
+Screenshot the page and include its address. Only the Alex Haley and Active addresses
+are confirmed (both done). The links below are **guesses** from the sites' address
+patterns and may not exist; the Area cutter list pages link to the real ones.
+
+- [Pacific Area cutter list](https://www.pacificarea.uscg.mil/Our-Organization/Cutters/)
+- [Atlantic Area cutter list](https://www.atlanticarea.uscg.mil/Our-Organization/Area-Cutters/)
+
+| Cutter | Missing | Likely page |
+|---|---|---|
+| Alert | length, tonnage, year | [guess](https://www.atlanticarea.uscg.mil/Area-Cutters/CGCALERT/) |
+| Bear | length, tonnage, year | [guess](https://www.atlanticarea.uscg.mil/Area-Cutters/CGCBEAR/) |
+| Bertholf | length, tonnage, year | [guess](https://www.pacificarea.uscg.mil/Our-Organization/Area-Cutters/CGC-Bertholf/) |
+| Calhoun | tonnage, year | [guess](https://www.atlanticarea.uscg.mil/Area-Cutters/CGCCALHOUN/) |
+| Campbell | length, tonnage, year | [guess](https://www.atlanticarea.uscg.mil/Area-Cutters/CGCCAMPBELL/) |
+| Charles Moulthrope | length, tonnage | [guess](https://www.atlanticarea.uscg.mil/Area-Cutters/CGCCHARLESMOULTHROPE/) |
+| Clarence Sutphin Jr. | length, tonnage, year | [guess](https://www.atlanticarea.uscg.mil/Area-Cutters/CGCCLARENCESUTPHINJR/) |
+| Diligence | length, tonnage, year | [guess](https://www.atlanticarea.uscg.mil/Area-Cutters/CGCDILIGENCE/) |
+| Emlen Tunnell | length, tonnage | [guess](https://www.atlanticarea.uscg.mil/Area-Cutters/CGCEMLENTUNNELL/) |
+| Escanaba | length, tonnage, year | [guess](https://www.atlanticarea.uscg.mil/Area-Cutters/CGCESCANABA/) |
+| Forward | length, tonnage, year | [guess](https://www.atlanticarea.uscg.mil/Area-Cutters/CGCFORWARD/) |
+| Glen Harris | length, tonnage | [guess](https://www.atlanticarea.uscg.mil/Area-Cutters/CGCGLENHARRIS/) |
+| Hamilton | length, tonnage, year | [guess](https://www.atlanticarea.uscg.mil/Area-Cutters/CGCHAMILTON/) |
+| Harriet Lane | length, tonnage | [guess](https://www.pacificarea.uscg.mil/Our-Organization/Area-Cutters/CGC-Harriet-Lane/) |
+| James | length, tonnage | [guess](https://www.atlanticarea.uscg.mil/Area-Cutters/CGCJAMES/) |
+| John Scheuerman | length, tonnage | [guess](https://www.atlanticarea.uscg.mil/Area-Cutters/CGCJOHNSCHEUERMAN/) |
+| Kimball | length, tonnage | [guess](https://www.pacificarea.uscg.mil/Our-Organization/Area-Cutters/CGC-Kimball/) |
+| Legare | length, tonnage, year | [guess](https://www.atlanticarea.uscg.mil/Area-Cutters/CGCLEGARE/) |
+| Midgett | length, tonnage | [guess](https://www.pacificarea.uscg.mil/Our-Organization/Area-Cutters/CGC-Midgett/) |
+| Mohawk | length, tonnage, year | [guess](https://www.atlanticarea.uscg.mil/Area-Cutters/CGCMOHAWK/) |
+| Munro | length, tonnage | [guess](https://www.pacificarea.uscg.mil/Our-Organization/Area-Cutters/CGC-Munro/) |
+| Northland | length, tonnage, year | [guess](https://www.atlanticarea.uscg.mil/Area-Cutters/CGCNORTHLAND/) |
+| Polar Sea | tonnage | [guess](https://www.pacificarea.uscg.mil/Our-Organization/Area-Cutters/CGC-Polar-Sea/) |
+| Reliance | length, tonnage, year | [guess](https://www.atlanticarea.uscg.mil/Area-Cutters/CGCRELIANCE/) |
+| Resolute | length, tonnage, year | [guess](https://www.atlanticarea.uscg.mil/Area-Cutters/CGCRESOLUTE/) |
+| Robert Goldman | length, tonnage, year | [guess](https://www.atlanticarea.uscg.mil/Area-Cutters/CGCROBERTGOLDMAN/) |
+| Seneca | length, tonnage, year | [guess](https://www.atlanticarea.uscg.mil/Area-Cutters/CGCSENECA/) |
+| Spencer | length, tonnage, year | [guess](https://www.atlanticarea.uscg.mil/Area-Cutters/CGCSPENCER/) |
+| Stone | length, tonnage, year | [guess](https://www.atlanticarea.uscg.mil/Area-Cutters/CGCSTONE/) |
+| Stratton | length, tonnage, year | [guess](https://www.pacificarea.uscg.mil/Our-Organization/Area-Cutters/CGC-Stratton/) |
+| Tahoma | length, tonnage, year | [guess](https://www.atlanticarea.uscg.mil/Area-Cutters/CGCTAHOMA/) |
+| Tampa | length, tonnage, year | [guess](https://www.atlanticarea.uscg.mil/Area-Cutters/CGCTAMPA/) |
+| Thetis | length, tonnage, year | [guess](https://www.atlanticarea.uscg.mil/Area-Cutters/CGCTHETIS/) |
+| Venturous | length, tonnage, year | [guess](https://www.atlanticarea.uscg.mil/Area-Cutters/CGCVENTUROUS/) |
+| Vigilant | length, tonnage, year | [guess](https://www.atlanticarea.uscg.mil/Area-Cutters/CGCVIGILANT/) |
+| Vigorous | length, tonnage, year | [guess](https://www.atlanticarea.uscg.mil/Area-Cutters/CGCVIGOROUS/) |
+| Waesche | length, tonnage, year | [guess](https://www.pacificarea.uscg.mil/Our-Organization/Area-Cutters/CGC-Waesche/) |
+
+**No address to suggest (225):** smaller cutters. A district or sector page, or one page per
+class, would help. Abbie Burgess, Adak, Adelie, Ahi, Albacore, Amberjack, Angela McShan, Anthony Petit, Anvil, Argo, Argus, Assateague, Attu, Axe, Bailey T. Barco, Barbara Mabrity, Barracuda, Bayberry, Beluga, Benjamin Bottoms, Bernard C. Webber, Biscayne Bay, Bitt, Blackberry, Blacktip, Blue Shark, Bluebell, Blueberry, Bluefin, Bollard, Bonito, Bridle, Bristol Bay, Buckthorn, Cape Higgon, Capstan, Catenary, Charles David Jr., Charles Sexton, Chautauqua (WHEC-41), Chena, Cheyenne, Chincoteague, Chinook, Chippewa, Chock, Chokeberry, Cimarron, Clamp, Cleat, Cobia, Cochito, Coho, Confidence, Cormorant, Crocodile, Daniel Tarr, Dauntless, David Duren, Dependable, Diamondback, Dione, Dolphin, Donald Horsley, Dorado, Douglas Denman, Earl Cunningham, Elderberry, Farallon, Finback, Florence Finch, Flyingfish, Forrest Rednour, Frank Drew, Frederick Hatch, Frederick Mann, Gannet, Gasconade, George Cobb, Greenbrier, Haddock, Halibut, Hammer, Hammerhead, Harold Miller, Hatchet, Hawk, Hawksbill, Hawser, Heriberto Hernandez, Heron, Hudson, Ibis, Ida Lewis, Isaac Mayo, Jacob Poroo, James Rankin, Jeffrey Palazzo, John F. McCormick, John Patterson, John Witherspoon, Joseph Doyle, Joseph Gerczak, Joseph Napier, Joseph Tezanos, Kanawha, Kankakee, Katherine Walker, Kathleen Moore, Katmai Bay, Kennebec, Key Largo, Kickapoo, Kingfisher, Kittiwake, Knight Island, Lawrence O. Lawson, Line, Loganberry, Mako, Mallet, Manatee, Manitou, Manowar, Manta, Margaret Norvell, Maria Bray, Marlin, Marvin Perrett, Maui, Maurice Jester, Melvin Bell, Mobile Bay, Monhegan, Moray, Morro Bay, Muskingum, Myrtle Hazard, Narwhal, Nathan Bruckenthal, Neah Bay, Nunivak, Obion, Ocracoke, Oliver Berry, Oliver Henry, Olivia Hooker, Osage, Osprey, Ouachita, Pablo Valent, Pamlico, Pandora, Patoka, Paul Clark, Pendant, Petrel, Pike, Point Evans, Pompano, Pontchartrain, Raymond Evans, Razorbill, Reef Shark, Richard Dixon, Richard Etheridge, Richard Snyder, Ridley, Roanoke Island, Robert Ward, Robert Yered, Rockaway (WAVP-377), Rollin A. Fritch, Rush, Saginaw, Sailfish, Salvia, Sangamon, Sawfish, Scioto, Sea Devil, Sea Dog, Sea Dragon, Sea Horse, Sea Lion, Sea Otter, Seahawk, Shackle, Shearwater, Shrike, Sledge, Smilax, Sockeye, Spike, Steelhead, Stingray, Sturgeon, Swivel, Swordfish, Tackle, Taney, Tarpon, Tern, Terrapin, Terrell Horne, Thunder Bay, Tiger Shark, Towline, Triumph, Valiant, Vise, Wahoo, Warren Deyampert, Wedge, White Alder, William Chadwick, William Flores, William Hart, William Sparling, William Tate, William Trump, Winslow W. Griesser, Wire, Wyaconda, Yellowfin.
+
 ## Scraper
 
 No change needed: it already accepts boats. Do not turn on `exclude_decommissioned` for the
