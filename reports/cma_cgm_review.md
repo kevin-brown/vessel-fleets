@@ -2,13 +2,13 @@
 
 26 December 2026. CMA CGM, APL and Mercosul Line ships, counting `next_quickstatements.txt` as run.
 
-60 of 417 ships are missing something.
+61 of 418 ships are missing something.
 
 | Missing | Ships | Where to look |
 |---|---|---|
 | yard no. | 39 | Class register; shipbuilder releases |
 | home port | 27 | Class register; EU MRV |
-| builder | 22 | Class register; shipbuilder releases |
+| builder | 23 | Class register; shipbuilder releases |
 | beam | 2 | Class register |
 | build date | 1 | Class register; Equasis (year) |
 
@@ -40,6 +40,15 @@ Search by IMO number. A linked ship name opens its CMA CGM page, which you have 
 | CMA CGM Longoni | 9673654 | builder |
 | CMA CGM Scandola | 9859129 | yard no. |
 
+### DNV (2)
+
+[DNV Vessel Register](https://vesselregister.dnv.com)
+
+| Ship | IMO | Missing |
+|---|---|---|
+| CMA CGM Puerto Antioquia | 9275050 | beam, yard no., home port |
+| CNC Mercury | 9760603 | builder |
+
 ### Not listed by IACS (1)
 
 Equasis names the class
@@ -47,14 +56,6 @@ Equasis names the class
 | Ship | IMO | Missing |
 |---|---|---|
 | CMA CGM Lyra | 9410806 | yard no. |
-
-### DNV (1)
-
-[DNV Vessel Register](https://vesselregister.dnv.com)
-
-| Ship | IMO | Missing |
-|---|---|---|
-| CMA CGM Puerto Antioquia | 9275050 | beam, yard no., home port |
 
 ## Builders with no Wikidata item
 
@@ -111,11 +112,6 @@ A register record is already used for these, or a register would not have the fa
 | President LB Johnson | 9938377 | home port |
 | President Monroe | 9938365 | home port |
 
-## Open questions
-
-| IMO | Ship | Question |
-|---|---|---|
-| 9760603 | CNC Mercury, was APL Eagle (Q84264248) | GISIS and DNV give APL as owner (since 7 October 2026) and DNV gives CMA Ships Germany as manager, but neither names an operator, so none is added. Who operates it? |
 
 ## Ships with no Wikidata item
 
