@@ -1,3 +1,14 @@
+Q21168542|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9706889/cma-cgm-vasco-de-gama"|S1476|en:"CMA CGM Group fleet: CMA CGM Vasco de Gama"|S813|+2026-12-26T00:00:00Z/11
+Q21168542|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9706889/cma-cgm-vasco-de-gama"|S1476|en:"CMA CGM Group fleet: CMA CGM Vasco de Gama"|S813|+2026-12-26T00:00:00Z/11
+Q21168542|P2317|"9HA4993"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9706889/cma-cgm-vasco-de-gama"|S1476|en:"CMA CGM Group fleet: CMA CGM Vasco de Gama"|S813|+2026-12-26T00:00:00Z/11
+Q21168542|P1083|17859U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9706889/cma-cgm-vasco-de-gama"|S1476|en:"CMA CGM Group fleet: CMA CGM Vasco de Gama"|S813|+2026-12-26T00:00:00Z/11
+Q21168542|P2262|16U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9706889/cma-cgm-vasco-de-gama"|S1476|en:"CMA CGM Group fleet: CMA CGM Vasco de Gama"|S813|+2026-12-26T00:00:00Z/11
+Q21168542|P2043|399.2U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9706889/cma-cgm-vasco-de-gama"|S1476|en:"CMA CGM Group fleet: CMA CGM Vasco de Gama"|S813|+2026-12-26T00:00:00Z/11
+Q21168542|P2261|54U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9706889/cma-cgm-vasco-de-gama"|S1476|en:"CMA CGM Group fleet: CMA CGM Vasco de Gama"|S813|+2026-12-26T00:00:00Z/11
+Q21168542|P1093|179922|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9706889/cma-cgm-vasco-de-gama"|S1476|en:"CMA CGM Group fleet: CMA CGM Vasco de Gama"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q21168542$EB11F852-E249-4680-885A-869995F1AFED
+Q21168542|P729|+2015-07-27T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9706889/cma-cgm-vasco-de-gama"|S1476|en:"CMA CGM Group fleet: CMA CGM Vasco de Gama"|S813|+2026-12-26T00:00:00Z/11
+Q21168542|P571|+2015-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9706889/cma-cgm-vasco-de-gama"|S1476|en:"CMA CGM Group fleet: CMA CGM Vasco de Gama"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Chile"
 LAST|Den|"container ship"
