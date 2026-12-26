@@ -5576,3 +5576,11 @@ Q7866228|P2043|64.0U11573|S854|"https://www.atlanticarea.uscg.mil/Area-Cutters/C
 Q7866062|P2043|64.0U11573|S854|"https://www.atlanticarea.uscg.mil/Area-Cutters/CGCDILIGENCE/"|S1476|en:"USCGC DILIGENCE (WMEC 616)"|S813|+2026-12-26T00:00:00Z/11
 Q7866104|P879|"WMEC-903"|S854|"https://www.pacificarea.uscg.mil/Our-Organization/Area-Cutters/CGC-Harriet-Lane/History/"|S1476|en:"USCGC HARRIET LANE (WMEC 903)"|S813|+2026-12-26T00:00:00Z/11
 Q7866225|P879|"WAGB-11"|S854|"https://www.pacificarea.uscg.mil/Our-Organization/Cutters/cgcPolarSea/"|S1476|en:"USCGC POLAR SEA (WAGB 11)"|S813|+2026-12-26T00:00:00Z/11
+Q7866261|P729|+1988-04-06T00:00:00Z/11|S854|"https://www.atlanticarea.uscg.mil/Area-Cutters/CGCTAHOMA/History/"|S1476|en:"USCGC TAHOMA (WMEC 908)"|S813|+2026-12-26T00:00:00Z/11
+Q7866280|P729|+1968-09-12T00:00:00Z/11|S854|"https://www.atlanticarea.uscg.mil/Area-Cutters/CGCVENTUROUS/History/"|S1476|en:"USCGC VENTUROUS (WMEC 625)"|S813|+2026-12-26T00:00:00Z/11
+Q7866283|P729|+1964-10-03T00:00:00Z/11|S854|"https://www.atlanticarea.uscg.mil/Area-Cutters/CGCVIGILANT/History/"|S1476|en:"USCGC VIGILANT (WMEC 617)"|S813|+2026-12-26T00:00:00Z/11
+Q7866285|P729|+1969-05-00T00:00:00Z/10|S854|"https://www.atlanticarea.uscg.mil/Area-Cutters/CGCVIGOROUS/History/"|S1476|en:"USCGC VIGOROUS (WMEC 627)"|S813|+2026-12-26T00:00:00Z/11
+Q11680016|P729|+2010-00-00T00:00:00Z/9|S854|"https://www.pacificarea.uscg.mil/Our-Organization/Area-Cutters/CGC-Waesche/"|S1476|en:"USCGC Waesche (WMSL-751)"|S813|+2026-12-26T00:00:00Z/11
+Q7866261|P2043|82.3U11573|S854|"https://www.atlanticarea.uscg.mil/Area-Cutters/CGCTAHOMA/History/"|S1476|en:"USCGC TAHOMA (WMEC 908)"|S813|+2026-12-26T00:00:00Z/11
+Q7866285|P2043|64.0U11573|S854|"https://www.atlanticarea.uscg.mil/Area-Cutters/CGCVIGOROUS/History/"|S1476|en:"USCGC VIGOROUS (WMEC 627)"|S813|+2026-12-26T00:00:00Z/11
+Q11680016|P2043|127.4U11573|S854|"https://www.pacificarea.uscg.mil/Our-Organization/Area-Cutters/CGC-Waesche/"|S1476|en:"USCGC Waesche (WMSL-751)"|S813|+2026-12-26T00:00:00Z/11

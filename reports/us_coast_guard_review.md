@@ -148,17 +148,8 @@ Confirmed address forms:
 | John Scheuerman | length, tonnage | guessed link did not work; use the [Atlantic list](https://www.atlanticarea.uscg.mil/Our-Organization/Area-Cutters/) |
 | Resolute | length, tonnage, year | guessed link did not work; use the [Atlantic list](https://www.atlanticarea.uscg.mil/Our-Organization/Area-Cutters/) |
 | Robert Goldman | length, tonnage, year | guessed link did not work; use the [Atlantic list](https://www.atlanticarea.uscg.mil/Our-Organization/Area-Cutters/) |
-| Stone | length, tonnage, year | guessed link did not work; use the [Atlantic list](https://www.atlanticarea.uscg.mil/Our-Organization/Area-Cutters/) |
-| Stratton | length, tonnage, year | [try](https://www.pacificarea.uscg.mil/Our-Organization/Cutters/cgcStratton/) |
-| Tahoma | length, tonnage, year | guessed link did not work; use the [Atlantic list](https://www.atlanticarea.uscg.mil/Our-Organization/Area-Cutters/) |
-| Tampa | length, tonnage, year | guessed link did not work; use the [Atlantic list](https://www.atlanticarea.uscg.mil/Our-Organization/Area-Cutters/) |
-| Thetis | length, tonnage, year | guessed link did not work; use the [Atlantic list](https://www.atlanticarea.uscg.mil/Our-Organization/Area-Cutters/) |
-| Venturous | length, tonnage, year | guessed link did not work; use the [Atlantic list](https://www.atlanticarea.uscg.mil/Our-Organization/Area-Cutters/) |
-| Vigilant | length, tonnage, year | guessed link did not work; use the [Atlantic list](https://www.atlanticarea.uscg.mil/Our-Organization/Area-Cutters/) |
-| Vigorous | length, tonnage, year | guessed link did not work; use the [Atlantic list](https://www.atlanticarea.uscg.mil/Our-Organization/Area-Cutters/) |
-| Waesche | length, tonnage, year | [try](https://www.pacificarea.uscg.mil/Our-Organization/Cutters/cgcWaesche/) |
 
-**Seen, but no size figures on the page sent:** Bertholf, Campbell, Escanaba, Forward, Hamilton, James, Kimball, Legare, Midgett, Mohawk, Munro, Polar Sea, Seneca, Spencer.
+**Seen, but no size figures on the page sent:** Stone, Stratton, Tampa, Thetis, Venturous, Vigilant, Bertholf, Campbell, Escanaba, Forward, Hamilton, James, Kimball, Legare, Midgett, Mohawk, Munro, Polar Sea, Seneca, Spencer.
 A Ship Characteristics or fact-sheet page for these would still help. Midgett's fact sheet has none.
 
 **No address to suggest (225):** smaller cutters. A district or sector page, or one page per
