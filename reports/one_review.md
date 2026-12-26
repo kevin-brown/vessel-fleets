@@ -6,7 +6,7 @@
 - Batch [91460](https://qs-dev.toolforge.org/batch/91460/) ran: 2,423 lines, no errors, all found on Wikidata.
 - Batch [91691](https://qs-dev.toolforge.org/batch/91691/) ran: 504 lines on 102 ships, no errors, all found on Wikidata.
 - ONE's [fleet list](https://www.one-line.com/en/fleet-list) has 288 ships. This review covers 184; 96 others still need a charter source (listed at the end).
-- `one.csv` on `main` (re-pulled after batch 92015) has 181 ships: the review fleet less the three that moved to Hapag-Lloyd. MMSI is blank on 4, deadweight on 23 and length on 9.
+- `one.csv` on `main` (re-pulled after batch 92271) has 256 ships.
 
 ## Older names left as they are
 MOL Charisma and Courage have dated names in mixed case ("Mol Charisma", "Apl France", "Mol Comfort", "Apl Poland") that this review did not write.
