@@ -459,7 +459,8 @@ class WikidataFjord1Spider(WikidataOperatorSpider):
 class WikidataLakeCarriersSpider(WikidataOperatorSpider):
     """The US-flag Great Lakes fleets of the Lake Carriers' Association.
 
-    One fleet for all member companies, rather than many small ones.
+    One fleet for all member companies, rather than many small ones. Only
+    active ships are listed.
     """
 
     name = "wikidata_lake_carriers"
@@ -480,3 +481,10 @@ class WikidataLakeCarriersSpider(WikidataOperatorSpider):
     )
     default_instance_of = WATERCRAFT_CLASSES  # tour boats have no IMO number
     default_fleet_slug = "lake_carriers"
+    # Only active ships: these are in long-term lay-up (checked December 2026).
+    exclude_ship_qids = (
+        "Q48816544",  # John Sherwin, since 1981
+        "Q52295417",  # Edward L. Ryerson, since 2009
+        "Q52295307",  # Cason J. Callaway, since 2023
+        "Q83599506",  # Philip R. Clarke, since January 2025
+    )
