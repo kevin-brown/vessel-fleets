@@ -4968,17 +4968,6 @@ LAST|P8047|Q142|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU
 LAST|P2317|"FPBO"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM PANTHEON, call sign FPBO (updated 15 December 2026)"|S577|+2026-12-15T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"228499800"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM PANTHEON, call sign FPBO (updated 15 December 2026)"|S577|+2026-12-15T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 CREATE
-LAST|Len|"CMA CGM Puerto Antioquia"
-LAST|Den|"container ship"
-LAST|P31|Q17210|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
-LAST|P458|"–"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM PUERTO ANTIOQUIA, call sign C6GD7 (updated 20 February 2025)"|S577|+2025-02-20T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
-LAST|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
-LAST|P127|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
-LAST|P1448|en:"CMA CGM Puerto Antioquia"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
-LAST|P8047|Q778|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM PUERTO ANTIOQUIA, call sign C6GD7 (updated 20 February 2025)"|S577|+2025-02-20T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
-LAST|P2317|"C6GD7"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM PUERTO ANTIOQUIA, call sign C6GD7 (updated 20 February 2025)"|S577|+2025-02-20T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
-LAST|P587|"311001218"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM PUERTO ANTIOQUIA, call sign C6GD7 (updated 20 February 2025)"|S577|+2025-02-20T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
-CREATE
 LAST|Len|"CMA CGM Roi Arthur"
 LAST|Den|"container ship"
 LAST|P31|Q17210|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11

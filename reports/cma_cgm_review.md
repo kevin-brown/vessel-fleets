@@ -4,9 +4,9 @@ Covers CMA CGM, APL and Mercosul Line ships. The batch is `next_quickstatements.
 
 ## What the batch does
 
-6126 commands on 402 ships: 285 existing items and 117 new ones.
+6115 commands on 401 ships: 285 existing items and 116 new ones.
 
-- **Operator:** 239 existing ships and all 117 new ones get CMA CGM.
+- **Operator:** 239 existing ships and all 116 new ones get CMA CGM.
 - **Flags:** 104 existing ships change current flag and 36 get their first.
 - **Names:** 103 existing items get a new label. Old names stay as aliases.
 - **Details:** flag, call sign, MMSI, build date, size, tonnage, yard and owner, where a source had them.
@@ -49,6 +49,7 @@ Equasis (name, flag and company history, searched by IMO number) answers most of
 | 9454436 | CMA CGM Marco Polo (Q761593) | The batch replaces United Kingdom with Bahamas on a Coast Guard record. Flag periods |
 | 9261918 | CMA CGM Fort St Georges (Q18611010) | CMA CGM's page gives Malta, but ITU has a Brazil record with this IMO number (19 June 2025). The batch adds both, with no end date. Which is current? |
 | 9635652 | CMA CGM Voltaire (Q83638031) | ABS gives the Liberia flag, the Malta flag and three names the same date (23 November 2016). When did Liberia end? The batch removes the unsourced Liberia statement |
+| – | CMA CGM Puerto Antioquia (no item) | The fleet list gives no IMO number, its page is "not found", and ITU gives 7001511, which fails the IMO check digit. No item is created. What is its IMO number? ITU has call sign C6GD7, MMSI 311001218, Bahamas (20 February 2025). |
 
 **Older ITU records.** For these ships ITU last showed Malta (2021 to 2023) and Wikidata has another flag, so nothing was added. Which is current?
 
@@ -56,18 +57,18 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 
 ## What is still missing
 
-311 of the 402 ships are missing something or rest on a single weak source.
+310 of the 401 ships are missing something or rest on a single weak source.
 
 | Missing | Ships | Where to look |
 |---|---|---|
 | Operator | 2 | CMA CGM releases and [fleet pages](https://www.cma-cgm.com); Equasis company history; charter lists from Seaspan, Costamare, Danaos, Global Ship Lease, MPC and Euroseas |
-| Build date | 154 | Class register (see the lists below); Equasis |
-| Beam | 47 | Class register |
-| Length | 36 | Class register |
-| Gross tonnage | 39 | Class register; Equasis |
-| Yard number | 183 | Class register; shipbuilder releases |
-| Builder | 109 | Class register; shipbuilder releases |
-| Home port | 100 | Class register; EU MRV |
+| Build date | 153 | Class register (see the lists below); Equasis |
+| Beam | 46 | Class register |
+| Length | 35 | Class register |
+| Gross tonnage | 38 | Class register; Equasis |
+| Yard number | 182 | Class register; shipbuilder releases |
+| Builder | 108 | Class register; shipbuilder releases |
+| Home port | 99 | Class register; EU MRV |
 | Official name | 2 | Equasis; class register |
 | MMSI | 78 | Equasis; [IMO GISIS](https://gisis.imo.org) |
 | Owner (not listed per ship) | 269 | Equasis registered owner. Most of these ships are chartered, and leasing companies are not added |
@@ -76,7 +77,7 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 
 ### Ships to look up in a class register
 
-223 ships, grouped by the society in the [IACS vessels-in-class file](https://iacs.org.uk/membership/vessels-in-class) of 17 December 2026. Each group is in priority order: flag, then call sign, then the number of facts missing. Search by IMO number. A register will not settle operator or MMSI.
+222 ships, grouped by the society in the [IACS vessels-in-class file](https://iacs.org.uk/membership/vessels-in-class) of 17 December 2026. Each group is in priority order: flag, then call sign, then the number of facts missing. Search by IMO number. A register will not settle operator or MMSI.
 
 #### Bureau Veritas (157)
 
@@ -333,13 +334,12 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 | CMA CGM Mercantour | 9969089 | MMSI, build date, yard no., builder, home port | – | – |
 | CMA CGM Wisdom | 9952830 | MMSI, build date, yard no., builder, home port | – | – |
 
-#### Not listed by IACS (3)
+#### Not listed by IACS (2)
 
 Equasis names the class
 
 | Ship | IMO | Missing | Second source for | Also classed with |
 |---|---|---|---|---|
-| CMA CGM Puerto Antioquia | – | build date, beam, length, tonnage, yard no., builder, home port | – | – |
 | CMA CGM Tanger | 9259836 | operator, build date, yard no., builder | – | – |
 | CMA CGM Lyra | 9410806 | yard no. | – | – |
 
@@ -537,22 +537,34 @@ CMA CGM runs about 700 ships, so this is not the whole fleet. Missing are many c
 
 ### On ITU, with no Wikidata item
 
-1 records found by neither IMO number nor name. They need a source for the operator before items are made.
+13 records found by neither IMO number nor name. They need a source for the operator before items are made.
 
 | Ship | IMO | Call sign | MMSI | Flag | ITU updated |
 |---|---|---|---|---|---|
+| CMA CGM Bellini | – | C6TH5 | 311632000 | Bahamas | 10 February 2017 |
+| CMA CGM Berlioz | – | C6CP5 | 311000536 | Bahamas | 6 May 2019 |
+| CMA CGM Chile | – | 9V3041 | 563288300 | Singapore | 20 October 2026 |
+| CMA CGM Fort Diamant | – | FNAE | 228469700 | France | 12 June 2025 |
+| CMA CGM Grand Palais | – | 9V6664 | 563318300 | Singapore | 20 October 2026 |
+| CMA CGM Hydra | – | C6EK6 | 311000921 | Bahamas | 28 March 2025 |
 | CMA CGM Jakarta | 9265574 | CQAJ9 | 255806195 | Portugal (Madeira) | 28 October 2026 |
+| CMA CGM Lotus | – | 6AJJ | 622112801 | Egypt | 17 March 2025 |
+| CMA CGM Masai Mara | – | ONAA | 205178000 | Belgium | 7 October 2026 |
+| CMA CGM Musca | – | C6EK7 | 311000922 | Bahamas | 7 May 2025 |
+| CMA CGM Puerto Antioquia | – | C6GD7 | 311001218 | Bahamas | 20 February 2025 |
+| CMA CGM Sainte Anne | – | FNAD | 228469600 | France | 12 June 2025 |
+| CMA CGM Santos | – | PU7596 | 710033540 | Brazil | 19 June 2025 |
 
 ## CMA CGM pages that would answer more
 
-183 ships whose pages you have not sent. A page can give operator, flag, call sign, name, size, tonnage, builder and delivery date, but not MMSI, yard number or home port. "Built" is often blank, so a build date may stay open. Some links will return "not found", as CMA CGM Tanger (9259836), Lapis (9386495), Jakarta (9265574) and NOAH (9265586) did.
+182 ships whose pages you have not sent. A page can give operator, flag, call sign, name, size, tonnage, builder and delivery date, but not MMSI, yard number or home port. "Built" is often blank, so a build date may stay open. Some links will return "not found", as CMA CGM Tanger (9259836), Lapis (9386495), Jakarta (9265574) and NOAH (9265586) did.
 
 ### Would help with an open question (0)
 
 | Ship | IMO | Question | Page |
 |---|---|---|---|
 
-### Would fill a gap (124)
+### Would fill a gap (123)
 
 Most gaps first. Each also gives a second source for the operator where that is needed.
 
@@ -575,7 +587,6 @@ Most gaps first. Each also gives a second source for the operator where that is 
 | CMA CGM Osiris | 9882504 | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9882504/cma-cgm-osiris) |
 | CMA CGM Pacific | 1093482 | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1093482/cma-cgm-pacific) |
 | CMA CGM Pantheon | 1028047 | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1028047/cma-cgm-pantheon) |
-| CMA CGM Puerto Antioquia | – | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/–/cma-cgm-puerto-antioquia) |
 | CMA CGM Roi Arthur | 1021099 | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1021099/cma-cgm-roi-arthur) |
 | CMA CGM Salamanque | 9961348 | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9961348/cma-cgm-salamanque) |
 | CMA CGM Sinnamary | 9845673 | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9845673/cma-cgm-sinnamary) |
