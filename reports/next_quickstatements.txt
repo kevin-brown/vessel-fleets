@@ -1950,3 +1950,5 @@ LAST|P617|"CV55H-7"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1
 LAST|P532|Q174224|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT CARTER (IMO 9938389), register number 41510W"|S813|+2026-12-26T00:00:00Z/11
 LAST|P176|Q115177481|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT CARTER (IMO 9938389), register number 41510W"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2317|"WPCW"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT CARTER (IMO 9938389), register number 41510W"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q84710241$963C0F46-623E-45DE-A69F-629C9B9E291B
+-STATEMENT|Q84710242$B986CA1A-42B7-46E2-8754-4DEDD8B8B3EB

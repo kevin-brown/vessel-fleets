@@ -171,15 +171,6 @@ Send the CMA CGM ship page or the Equasis history for any that are still in the 
 
 Another 44 ships on the list are due in 2027 or 2028 and have no item.
 
-### Wrong IMO numbers on Wikidata
-
-These two items are old ships (built 1901 and 1902) that carry the IMO number of a CMA CGM newbuild, taken from a tracker site. Remove the IMO statement from each.
-
-| Item | IMO it carries | Belongs to |
-|---|---|---|
-| [Q84710241](https://www.wikidata.org/wiki/Q84710241) Taycraig | 1110993 | CMA CGM Altair |
-| [Q84710242](https://www.wikidata.org/wiki/Q84710242) Scotia | 1111038 | CMA CGM Milky Way |
-
 VesselFinder values for the gaps above are in `vesselfinder_leads.csv`. They are tracker figures; only the MMSI numbers are in the batch, cited to VesselFinder as of 26 December 2026.
 
 The fleet is about 700 ships. Chartered ships that do not carry a CMA CGM name are not covered here.
