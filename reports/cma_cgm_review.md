@@ -2,7 +2,7 @@
 
 26 December 2026. CMA CGM, APL and Mercosul Line ships, counting `next_quickstatements.txt` as run.
 
-75 of 417 ships are missing something.
+74 of 417 ships are missing something.
 
 | Missing | Ships | Where to look |
 |---|---|---|
@@ -12,7 +12,6 @@
 | build date | 14 | Class register; Equasis (year) |
 | beam | 2 | Class register |
 | tonnage | 1 | Class register; Equasis |
-| official name | 1 | Equasis; class register |
 
 ## By class register
 
@@ -80,7 +79,6 @@ A register record is already used for these, or a register would not have the fa
 | CMA CGM Santos | 9649835 | yard no., builder |
 | CMA CGM Tokyo | 9629380 | build date, beam |
 | Mont Ventoux | 9129586 | yard no., builder |
-| Aknoul | 8917883 | official name |
 | CMA CGM Alhambra | 9961336 | home port |
 | CMA CGM Aristote | 9360154 | yard no. |
 | CMA CGM Arkansas | 9722651 | yard no. |
