@@ -4,7 +4,7 @@ Covers CMA CGM, APL and Mercosul Line ships. The batch is `next_quickstatements.
 
 ## What the batch does
 
-7138 commands on 401 ships: 285 existing items and 116 new ones.
+7289 commands on 401 ships: 285 existing items and 116 new ones.
 
 - **Operator:** 244 existing ships and all 116 new ones get CMA CGM.
 - **Flags:** 104 existing ships change current flag and 36 get their first.
@@ -77,9 +77,9 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 
 ### Ships to look up in a class register
 
-177 ships, grouped by the society in the [IACS vessels-in-class file](https://iacs.org.uk/membership/vessels-in-class) of 17 December 2026. Each group is in priority order: flag, then call sign, then the number of facts missing. Search by IMO number. A register will not settle operator or MMSI.
+175 ships, grouped by the society in the [IACS vessels-in-class file](https://iacs.org.uk/membership/vessels-in-class) of 17 December 2026. Each group is in priority order: flag, then call sign, then the number of facts missing. Search by IMO number. A register will not settle operator or MMSI.
 
-#### Bureau Veritas (147)
+#### Bureau Veritas (145)
 
 [BV fleet search](https://marine-offshore.bureauveritas.com/bv-fleet). The lookup failed after 12 ships, and the site was then down for maintenance
 
@@ -202,12 +202,10 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 | CMA CGM Nile | 9732589 | yard no. | – | – |
 | CMA CGM Otello | 9299628 | yard no. | – | – |
 | CMA CGM Puccini | 9280627 | yard no. | – | – |
-| CMA CGM Puget | 9248124 | yard no. | size and build year | – |
 | CMA CGM Quelimane | 9367839 | yard no. | – | – |
 | CMA CGM Red | 9690107 | yard no. | operator, size and build year | – |
 | CMA CGM Rossini | 9280639 | yard no. | – | – |
 | CMA CGM Sahara | 9220861 | yard no. | – | – |
-| CMA CGM Saigon | 9357547 | builder | – | – |
 | CMA CGM Saint Germain | 9987201 | build date | operator | – |
 | CMA CGM Saint Laurent | 9709219 | yard no. | – | – |
 | CMA CGM Seine | 9987196 | build date | operator | – |
@@ -286,7 +284,7 @@ Equasis names the class
 
 ### Ships that need another source
 
-116 ships where only the operator or MMSI is open, or whose class record is already used.
+118 ships where only the operator or MMSI is open, or whose class record is already used.
 
 | Ship | IMO | Missing | Second source for |
 |---|---|---|---|
@@ -343,7 +341,9 @@ Equasis names the class
 | CMA CGM Platon | 9362437 | yard no. | – |
 | CMA CGM Pregolia | 9745500 | builder | operator |
 | CMA CGM Pride | 9924429 | MMSI | – |
+| CMA CGM Puget | 9248124 | yard no. | size and build year |
 | CMA CGM Rodolphe | 9729075 | builder | operator |
+| CMA CGM Saigon | 9357547 | builder | – |
 | CMA CGM Samson | 9436379 | builder | – |
 | CMA CGM Silver | 9996769 | MMSI | – |
 | CMA CGM Sorbonne | 9839210 | yard no. | – |

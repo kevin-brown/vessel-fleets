@@ -136,6 +136,7 @@ Q84262071|P137|Q1023867|S854|"https://mrv.emsa.europa.eu/#public/emission-report
 Q52379498|P137|Q1023867|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q108377129|P137|Q1023867|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q10573165|P571|+2003-04-28T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/22315"|S1476|en:"DNV Vessel Register: STENA FORECASTER (IMO 9214678)"|S813|+2026-12-25T00:00:00Z/11
+Q10573165|P5006|"22315"|S854|"https://vesselregister.dnv.com/vesselregister/details/22315"|S1476|en:"DNV Vessel Register: STENA FORECASTER (IMO 9214678)"|S813|+2026-12-26T00:00:00Z/11
 Q114988068|Lmul|"CMA CGM Chiwan"
 Q114988068|P2317|"C6FN9"|S854|"https://vesselregister.dnv.com/vesselregister/details/23544"|S1476|en:"DNV Vessel Register: CMA CGM CHIWAN (IMO 9224312)"|S813|+2026-12-25T00:00:00Z/11
 Q114988068|P2261|32.25U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/23544"|S1476|en:"DNV Vessel Register: CMA CGM CHIWAN (IMO 9224312)"|S813|+2026-12-25T00:00:00Z/11
@@ -837,14 +838,17 @@ Q83642608|P532|Q23800|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|
 Q83493216|P1093|169423|S854|"https://vesselregister.dnv.com/vesselregister/details/32169"|S1476|en:"DNV Vessel Register: APL TEMASEK (IMO 9631955)"|S813|+2026-12-25T00:00:00Z/11
 Q29378806|P2262|16U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/32171"|S1476|en:"DNV Vessel Register: APL RAFFLES (IMO 9631979)"|S813|+2026-12-25T00:00:00Z/11
 Q29378806|P1093|169423|S854|"https://vesselregister.dnv.com/vesselregister/details/32171"|S1476|en:"DNV Vessel Register: APL RAFFLES (IMO 9631979)"|S813|+2026-12-25T00:00:00Z/11
+Q29378806|P5006|"32171"|S854|"https://vesselregister.dnv.com/vesselregister/details/32171"|S1476|en:"DNV Vessel Register: APL RAFFLES (IMO 9631979)"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q52380526$45EE1205-6001-4EF9-B63F-E15DF57CE798
 -STATEMENT|Q52380526$25545345-3341-4DAB-AEE4-B7FA91BEC7FA
 Q52380526|P1093|169423|S854|"https://vesselregister.dnv.com/vesselregister/details/32172"|S1476|en:"DNV Vessel Register: APL CHANGI (IMO 9631981)"|S813|+2026-12-25T00:00:00Z/11
+Q52380526|P5006|"32172"|S854|"https://vesselregister.dnv.com/vesselregister/details/32172"|S1476|en:"DNV Vessel Register: APL CHANGI (IMO 9631981)"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q52380526$7C25E662-B89C-475A-9A96-684B42E659EF
 Q83489266|P2262|16U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/32173"|S1476|en:"DNV Vessel Register: APL VANDA (IMO 9631993)"|S813|+2026-12-25T00:00:00Z/11
 Q83489266|P1093|169423|S854|"https://vesselregister.dnv.com/vesselregister/details/32173"|S1476|en:"DNV Vessel Register: APL VANDA (IMO 9631993)"|S813|+2026-12-25T00:00:00Z/11
 Q52380532|P2262|16U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/32174"|S1476|en:"DNV Vessel Register: APL SINGAPURA (IMO 9632002)"|S813|+2026-12-25T00:00:00Z/11
 Q52380532|P1093|169423|S854|"https://vesselregister.dnv.com/vesselregister/details/32174"|S1476|en:"DNV Vessel Register: APL SINGAPURA (IMO 9632002)"|S813|+2026-12-25T00:00:00Z/11
+Q52380532|P5006|"32174"|S854|"https://vesselregister.dnv.com/vesselregister/details/32174"|S1476|en:"DNV Vessel Register: APL SINGAPURA (IMO 9632002)"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q52380532$A5F49B2B-19B3-48A6-A5F4-B18772CE9A2C
 -STATEMENT|Q52380536$9C147C25-B8A5-4963-9EA2-EE8D23CB0E67
 Q52380536|P2262|16U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/32175"|S1476|en:"DNV Vessel Register: APL MERLION (IMO 9632014)"|S813|+2026-12-25T00:00:00Z/11
@@ -868,6 +872,7 @@ Q52380537|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details
 -STATEMENT|Q52380537$C8F5B8E1-21B4-4057-BEA9-CB0EFBF10B52
 -STATEMENT|Q52380537$5D13B5CB-C31C-40C7-8B8F-3E78CEF2A105
 Q52380537|P1093|152350|S854|"https://vesselregister.dnv.com/vesselregister/details/32178"|S1476|en:"DNV Vessel Register: APL SENTOSA (IMO 9632040)"|S813|+2026-12-25T00:00:00Z/11
+Q52380537|P5006|"32178"|S854|"https://vesselregister.dnv.com/vesselregister/details/32178"|S1476|en:"DNV Vessel Register: APL SENTOSA (IMO 9632040)"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q83638591$8D57E9F4-6BBC-480B-B8DC-738E8BD745E3
 Q83638591|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/G117696"|S1476|en:"DNV Vessel Register: CMA CGM CONGO (IMO 9679892)"|S813|+2026-12-25T00:00:00Z/11
 -STATEMENT|Q83638591$3E12A2F5-8D74-46AA-8647-59C361506FDD
@@ -940,24 +945,35 @@ Q103459981|P532|Q23482|S854|"https://mrv.emsa.europa.eu/#public/emission-report"
 -STATEMENT|Q101934185$30EE5C86-BC92-42BD-87A4-1C5A37DF741A
 Q101934185|P532|Q23482|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q52380536|P2043|397.6U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/32175"|S1476|en:"DNV Vessel Register: APL MERLION (IMO 9632014)"|S813|+2026-12-25T00:00:00Z/11
+Q52380536|P5006|"32175"|S854|"https://vesselregister.dnv.com/vesselregister/details/32175"|S1476|en:"DNV Vessel Register: APL MERLION (IMO 9632014)"|S813|+2026-12-26T00:00:00Z/11
 Q84262282|P587|"566483000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: APL BARCELONA, call sign 9V9402 (updated 20 October 2026)"|S577|+2026-10-20T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q84266010|P587|"563266000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: APL CAIRO, call sign S6HU3 (updated 20 October 2026)"|S577|+2026-10-20T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q112161591|P587|"566960000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: APL DETROIT, call sign 9V9925 (updated 20 October 2026)"|S577|+2026-10-20T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q84262774|P587|"566705000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: APL DUBLIN, call sign 9V9404 (updated 20 October 2026)"|S577|+2026-10-20T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84262774|P5006|"G116471"|S854|"https://vesselregister.dnv.com/vesselregister/details/G116471"|S1476|en:"DNV Vessel Register: APL DUBLIN (IMO 9601314)"|S813|+2026-12-26T00:00:00Z/11
 Q83490438|P587|"563234000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: APL FULLERTON, call sign S6NQ (updated 20 October 2026)"|S577|+2026-10-20T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83490438|P5006|"32176"|S854|"https://vesselregister.dnv.com/vesselregister/details/32176"|S1476|en:"DNV Vessel Register: APL FULLERTON (IMO 9632026)"|S813|+2026-12-26T00:00:00Z/11
 Q84257075|P587|"566319000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: APL GWANGYANG, call sign 9V9374 (updated 20 October 2026)"|S577|+2026-10-20T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q84257078|P587|"566407000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: APL LE HAVRE, call sign 9V9375 (updated 20 October 2026)"|S577|+2026-10-20T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84257078|P5006|"37112"|S854|"https://vesselregister.dnv.com/vesselregister/details/37112"|S1476|en:"DNV Vessel Register: APL LE HAVRE (IMO 9461881)"|S813|+2026-12-26T00:00:00Z/11
 Q83641591|P587|"566957000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: APL MIAMI, call sign 9V9922 (updated 20 October 2026)"|S577|+2026-10-20T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q107071875|P587|"566879000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: APL NEW YORK, call sign 9V9916 (updated 20 October 2026)"|S577|+2026-10-20T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q83631877|P587|"566704000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: APL PARIS, call sign 9V9403 (updated 20 October 2026)"|S577|+2026-10-20T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83631877|P5006|"G116470"|S854|"https://vesselregister.dnv.com/vesselregister/details/G116470"|S1476|en:"DNV Vessel Register: APL PARIS (IMO 9601302)"|S813|+2026-12-26T00:00:00Z/11
 Q84266014|P587|"564619000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: APL PUSAN, call sign S6HU5 (updated 20 October 2026)"|S577|+2026-10-20T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q84257076|P587|"215558000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: APL QINGDAO, call sign 9HA5178 (updated 3 February 2025)"|S577|+2025-02-03T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84257076|P5006|"37111"|S854|"https://vesselregister.dnv.com/vesselregister/details/37111"|S1476|en:"DNV Vessel Register: APL QINGDAO (IMO 9461893)"|S813|+2026-12-26T00:00:00Z/11
 Q84262277|P587|"566410000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: APL SALALAH, call sign 9V9400 (updated 20 October 2026)"|S577|+2026-10-20T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84262277|P5006|"G114338"|S854|"https://vesselregister.dnv.com/vesselregister/details/G114338"|S1476|en:"DNV Vessel Register: APL SALALAH (IMO 9462029)"|S813|+2026-12-26T00:00:00Z/11
 Q83651781|P587|"566952000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: APL SAVANNAH, call sign 9V9919 (updated 20 October 2026)"|S577|+2026-10-20T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q83638404|P587|"566409000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: APL SOUTHAMPTON, call sign 9V9399 (updated 20 October 2026)"|S577|+2026-10-20T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83638404|P5006|"G114337"|S854|"https://vesselregister.dnv.com/vesselregister/details/G114337"|S1476|en:"DNV Vessel Register: APL SOUTHAMPTON (IMO 9462017)"|S813|+2026-12-26T00:00:00Z/11
 Q83493216|P587|"566796000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: APL TEMASEK, call sign S6LT9 (updated 20 October 2026)"|S577|+2026-10-20T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83493216|P5006|"32169"|S854|"https://vesselregister.dnv.com/vesselregister/details/32169"|S1476|en:"DNV Vessel Register: APL TEMASEK (IMO 9631955)"|S813|+2026-12-26T00:00:00Z/11
 Q83489266|P587|"566954000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: APL VANDA, call sign S6LT8 (updated 20 October 2026)"|S577|+2026-10-20T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q83489266|P5006|"32173"|S854|"https://vesselregister.dnv.com/vesselregister/details/32173"|S1476|en:"DNV Vessel Register: APL VANDA (IMO 9631993)"|S813|+2026-12-26T00:00:00Z/11
 Q84262279|P587|"566482000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: APL YANGSHAN, call sign 9V9401 (updated 20 October 2026)"|S577|+2026-10-20T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84262279|P5006|"G114339"|S854|"https://vesselregister.dnv.com/vesselregister/details/G114339"|S1476|en:"DNV Vessel Register: APL YANGSHAN (IMO 9462031)"|S813|+2026-12-26T00:00:00Z/11
 Q84261029|P587|"248269000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SUEZ, call sign 9HA4587 (updated 1 June 2023)"|S577|+2023-06-01T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q84260816|P587|"229340000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM MALTA, call sign 9HA5471 (updated 2 June 2025)"|S577|+2025-06-02T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q83632235|P587|"311043300"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM AFRICA TWO, call sign C6YR9 (updated 14 March 2025)"|S577|+2025-03-14T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
@@ -1015,6 +1031,7 @@ Q83631960|Lfr|"CMA CGM Aliaga"
 Q83631960|Llv|"CMA CGM Aliaga"
 Q83631960|Lnl|"CMA CGM Aliaga"
 Q83631960|Lpt|"CMA CGM Aliaga"
+Q83631960|P5006|"G130284"|S854|"https://vesselregister.dnv.com/vesselregister/details/G130284"|S1476|en:"DNV Vessel Register: CMA CGM ALIAGA (IMO 9323039)"|S813|+2026-12-26T00:00:00Z/11
 Q83652490|P8047|Q233|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1457904"|S1476|en:"ITU MARS ship station: CMA CGM AMBARLI, call sign 9HA3788"|S813|+2026-12-26T00:00:00Z/11
 Q83652490|P2317|"9HA3788"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1457904"|S1476|en:"ITU MARS ship station: CMA CGM AMBARLI, call sign 9HA3788"|S813|+2026-12-26T00:00:00Z/11
 Q83652490|P587|"256019000"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1457904"|S1476|en:"ITU MARS ship station: CMA CGM AMBARLI, call sign 9HA3788"|S813|+2026-12-26T00:00:00Z/11
@@ -1026,6 +1043,7 @@ Q83652490|Len|"CMA CGM Ambarli"
 Q83652490|Aen|"Cartagena Trader"
 Q83652490|Lnb|"CMA CGM Ambarli"
 Q83652490|Anb|"Cartagena Trader"
+Q83652490|P5006|"G112960"|S854|"https://vesselregister.dnv.com/vesselregister/details/G112960"|S1476|en:"DNV Vessel Register: CMA CGM AMBARLI (IMO 9436422)"|S813|+2026-12-26T00:00:00Z/11
 Q84261227|P8047|Q233|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1476491"|S1476|en:"ITU MARS ship station: CMA CGM BALBOA, call sign 9HA5511"|S813|+2026-12-26T00:00:00Z/11
 Q84261227|P2317|"9HA5511"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1476491"|S1476|en:"ITU MARS ship station: CMA CGM BALBOA, call sign 9HA5511"|S813|+2026-12-26T00:00:00Z/11
 Q84261227|P587|"229528000"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1476491"|S1476|en:"ITU MARS ship station: CMA CGM BALBOA, call sign 9HA5511"|S813|+2026-12-26T00:00:00Z/11
@@ -1038,6 +1056,7 @@ Q84261227|Lnb|"CMA CGM Balboa"
 Q84261227|Anb|"Cap Pasley"
 Q84261227|Lpap|"CMA CGM Balboa"
 Q84261227|Apap|"Cap Pasley"
+Q84261227|P5006|"G112045"|S854|"https://vesselregister.dnv.com/vesselregister/details/G112045"|S1476|en:"DNV Vessel Register: CMA CGM BALBOA (IMO 9344655)"|S813|+2026-12-26T00:00:00Z/11
 Q104378299|P587|"248729000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM ABU DHABI, call sign 9HA4782 (updated 1 December 2022)"|S577|+2022-12-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q104378299|P2317|"9HA4782"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM ABU DHABI, call sign 9HA4782 (updated 1 December 2022)"|S577|+2022-12-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q104378299|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM ABU DHABI, call sign 9HA4782 (updated 1 December 2022)"|S577|+2022-12-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
@@ -1103,10 +1122,12 @@ Q84261635|Lnb|"CMA CGM Cebu"
 Q84261635|Anb|"Melbourne Strait"
 Q84261635|Lpap|"CMA CGM Cebu"
 Q84261635|Apap|"Melbourne Strait"
+Q84261635|P5006|"G112868"|S854|"https://vesselregister.dnv.com/vesselregister/details/G112868"|S1476|en:"DNV Vessel Register: CMA CGM CEBU (IMO 9362736)"|S813|+2026-12-26T00:00:00Z/11
 Q5012847|P8047|Q778|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM BUTTERFLY, call sign C6HB6 (updated 14 March 2025)"|S577|+2025-03-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q5012847|P2317|"C6HB6"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM BUTTERFLY, call sign C6HB6 (updated 14 March 2025)"|S577|+2025-03-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q5012847|P587|"311001416"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM BUTTERFLY, call sign C6HB6 (updated 14 March 2025)"|S577|+2025-03-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q5012847|P1448|en:"CMA CGM Butterfly"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM BUTTERFLY, call sign C6HB6 (updated 14 March 2025)"|S577|+2025-03-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q5012847|P5006|"G112725"|S854|"https://vesselregister.dnv.com/vesselregister/details/G112725"|S1476|en:"DNV Vessel Register: CMA CGM BUTTERFLY (IMO 9365790)"|S813|+2026-12-26T00:00:00Z/11
 Q2388024|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM ANDROMEDA, call sign 9HA4989 (updated 2 November 2021)"|S577|+2021-11-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q2388024|P2317|"9HA4989"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM ANDROMEDA, call sign 9HA4989 (updated 2 November 2021)"|S577|+2021-11-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q2388024|P587|"215164000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM ANDROMEDA, call sign 9HA4989 (updated 2 November 2021)"|S577|+2021-11-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
@@ -1154,6 +1175,7 @@ Q83638591|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en
 Q83638591|P2317|"9HA6119"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM CONGO, call sign 9HA6119 (updated 2 December 2024)"|S577|+2024-12-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q83638591|P587|"249125000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM CONGO, call sign 9HA6119 (updated 2 December 2024)"|S577|+2024-12-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q83638591|P1448|en:"CMA CGM Congo"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM CONGO, call sign 9HA6119 (updated 2 December 2024)"|S577|+2024-12-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q83638591|P5006|"G117696"|S854|"https://vesselregister.dnv.com/vesselregister/details/G117696"|S1476|en:"DNV Vessel Register: CMA CGM CONGO (IMO 9679892)"|S813|+2026-12-26T00:00:00Z/11
 Q21008053|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM BOUGAINVILLE, call sign 9HA5334 (updated 2 September 2025)"|S577|+2025-09-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q21008053|P2317|"9HA5334"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM BOUGAINVILLE, call sign 9HA5334 (updated 2 September 2025)"|S577|+2025-09-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q21008053|P587|"215857000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM BOUGAINVILLE, call sign 9HA5334 (updated 2 September 2025)"|S577|+2025-09-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
@@ -1192,6 +1214,7 @@ Q84264160|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en
 Q84264160|P2317|"9HA4484"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM CARL ANTOINE, call sign 9HA4484 (updated 3 October 2022)"|S577|+2022-10-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q84264160|P587|"248030000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM CARL ANTOINE, call sign 9HA4484 (updated 3 October 2022)"|S577|+2022-10-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q84264160|P1448|en:"CMA CGM Carl Antoine"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM CARL ANTOINE, call sign 9HA4484 (updated 3 October 2022)"|S577|+2022-10-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q84264160|P5006|"G117920"|S854|"https://vesselregister.dnv.com/vesselregister/details/G117920"|S1476|en:"DNV Vessel Register: CMA CGM CARL ANTOINE (IMO 9729087)"|S813|+2026-12-26T00:00:00Z/11
 Q50016014|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM ANTOINE DE SAINT EXUPERY, call sign 9HA5316 (updated 2 April 2025)"|S577|+2025-04-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q50016014|P2317|"9HA5316"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM ANTOINE DE SAINT EXUPERY, call sign 9HA5316 (updated 2 April 2025)"|S577|+2025-04-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q50016014|P587|"229270000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM ANTOINE DE SAINT EXUPERY, call sign 9HA5316 (updated 2 April 2025)"|S577|+2025-04-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
@@ -1314,6 +1337,7 @@ Q84260816|Lnb|"CMA CGM Malta"
 Q84260816|Anb|"Bomar Caen"
 Q84260816|Lpap|"CMA CGM Malta"
 Q84260816|Apap|"Bomar Caen"
+Q84260816|P5006|"G111086"|S854|"https://vesselregister.dnv.com/vesselregister/details/G111086"|S1476|en:"DNV Vessel Register: CMA CGM MALTA (IMO 9301433)"|S813|+2026-12-26T00:00:00Z/11
 Q105303571|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM NAVEGANTES, call sign 9HA5712 (updated 1 October 2026)"|S577|+2026-10-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q105303571|P2317|"9HA5712"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM NAVEGANTES, call sign 9HA5712 (updated 1 October 2026)"|S577|+2026-10-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q105303571|P587|"256144000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM NAVEGANTES, call sign 9HA5712 (updated 1 October 2026)"|S577|+2026-10-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
@@ -1336,6 +1360,7 @@ Q84264535|Aen|"Nordsummer"
 Q84264535|Llv|"CMA CGM Iskenderun"
 Q84264535|Lnb|"CMA CGM Iskenderun"
 Q84264535|Lnl|"CMA CGM Iskenderun"
+Q84264535|P5006|"G130281"|S854|"https://vesselregister.dnv.com/vesselregister/details/G130281"|S1476|en:"DNV Vessel Register: CMA CGM ISKENDERUN (IMO 9321902)"|S813|+2026-12-26T00:00:00Z/11
 Q105764485|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM MARLIN, call sign 9HA5569 (updated 2 December 2024)"|S577|+2024-12-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q105764485|P2317|"9HA5569"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM MARLIN, call sign 9HA5569 (updated 2 December 2024)"|S577|+2024-12-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q105764485|P587|"229705000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM MARLIN, call sign 9HA5569 (updated 2 December 2024)"|S577|+2024-12-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
@@ -1380,10 +1405,12 @@ Q84261241|Lnb|"CMA CGM Davao"
 Q84261241|Anb|"San Alessio"
 Q84261241|Lpap|"CMA CGM Davao"
 Q84261241|Apap|"San Alessio"
+Q84261241|P5006|"G112054"|S854|"https://vesselregister.dnv.com/vesselregister/details/G112054"|S1476|en:"DNV Vessel Register: CMA CGM DAVAO (IMO 9347293)"|S813|+2026-12-26T00:00:00Z/11
 Q105765397|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM MONTOIR, call sign 9HA5322 (updated 1 October 2026)"|S577|+2026-10-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q105765397|P2317|"9HA5322"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM MONTOIR, call sign 9HA5322 (updated 1 October 2026)"|S577|+2026-10-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q105765397|P587|"229290000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM MONTOIR, call sign 9HA5322 (updated 1 October 2026)"|S577|+2026-10-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q105765397|P1448|en:"CMA CGM Montoir"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM MONTOIR, call sign 9HA5322 (updated 1 October 2026)"|S577|+2026-10-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q105765397|P5006|"26411"|S854|"https://vesselregister.dnv.com/vesselregister/details/26411"|S1476|en:"DNV Vessel Register: CMA CGM MONTOIR (IMO 9348443)"|S813|+2026-12-26T00:00:00Z/11
 Q52377431|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM FRANCOISE SAGAN, call sign 9HA5888 (updated 5 August 2024)"|S577|+2024-08-05T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q52377431|P2317|"9HA5888"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM FRANCOISE SAGAN, call sign 9HA5888 (updated 5 August 2024)"|S577|+2024-08-05T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q52377431|P587|"256572000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM FRANCOISE SAGAN, call sign 9HA5888 (updated 5 August 2024)"|S577|+2024-08-05T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
@@ -1416,10 +1443,12 @@ Q105765964|Lnb|"CMA CGM Montreal"
 Q105765964|Anb|"Irenes Rose"
 Q105765964|Lpap|"CMA CGM Montreal"
 Q105765964|Apap|"Irenes Rose"
+Q105765964|P5006|"44412"|S854|"https://vesselregister.dnv.com/vesselregister/details/44412"|S1476|en:"DNV Vessel Register: CMA CGM MONTREAL (IMO 9363417)"|S813|+2026-12-26T00:00:00Z/11
 Q83601901|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM PELLEAS, call sign 9HA3489 (updated 2 September 2025)"|S577|+2025-09-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q83601901|P2317|"9HA3489"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM PELLEAS, call sign 9HA3489 (updated 2 September 2025)"|S577|+2025-09-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q83601901|P587|"256548000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM PELLEAS, call sign 9HA3489 (updated 2 September 2025)"|S577|+2025-09-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q83601901|P1448|mul:"CMA CGM Pelleas"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM PELLEAS, call sign 9HA3489 (updated 2 September 2025)"|S577|+2025-09-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q83601901|P5006|"G112724"|S854|"https://vesselregister.dnv.com/vesselregister/details/G112724"|S1476|en:"DNV Vessel Register: CMA CGM PELLEAS (IMO 9365788)"|S813|+2026-12-26T00:00:00Z/11
 Q83578120|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM IVANHOE, call sign 9HA5951 (updated 2 July 2024)"|S577|+2024-07-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q83578120|P2317|"9HA5951"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM IVANHOE, call sign 9HA5951 (updated 2 July 2024)"|S577|+2024-07-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q83578120|P587|"256730000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM IVANHOE, call sign 9HA5951 (updated 2 July 2024)"|S577|+2024-07-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
@@ -1434,6 +1463,7 @@ Q83641655|P587|"229115000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1
 Q83641655|P1448|en:"CMA CGM Nouadhibou"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM NOUADHIBOU, call sign 9HA5451 (updated 2 May 2024)"|S577|+2024-05-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q83641655|Len|"CMA CGM Nouadhibou"
 Q83641655|Aen|"Pocahontas"
+Q83641655|P5006|"G107111"|S854|"https://vesselregister.dnv.com/vesselregister/details/G107111"|S1476|en:"DNV Vessel Register: CMA CGM NOUADHIBOU (IMO 9376892)"|S813|+2026-12-26T00:00:00Z/11
 Q83490730|P8047|Q1028|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM NADOR, call sign CNA5982 (updated 19 April 2024)"|S577|+2024-04-19T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q83490730|P2317|"CNA5982"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM NADOR, call sign CNA5982 (updated 19 April 2024)"|S577|+2024-04-19T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q83490730|P587|"242410400"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM NADOR, call sign CNA5982 (updated 19 April 2024)"|S577|+2024-04-19T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
@@ -1464,6 +1494,7 @@ Q84262116|Lnb|"CMA CGM Lebu"
 Q84262116|Anb|"Seaspan Lebu"
 Q84262116|Lpap|"CMA CGM Lebu"
 Q84262116|Apap|"Seaspan Lebu"
+Q84262116|P5006|"G113935"|S854|"https://vesselregister.dnv.com/vesselregister/details/G113935"|S1476|en:"DNV Vessel Register: CMA CGM LEBU (IMO 9443463)"|S813|+2026-12-26T00:00:00Z/11
 Q84262071|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM DEBUSSY, call sign 9HA6344 (updated 1 June 2026)"|S577|+2026-06-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q84262071|P2317|"9HA6344"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM DEBUSSY, call sign 9HA6344 (updated 1 June 2026)"|S577|+2026-06-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q84262071|P587|"249662000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM DEBUSSY, call sign 9HA6344 (updated 1 June 2026)"|S577|+2026-06-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
@@ -1474,6 +1505,7 @@ Q84262071|Lnb|"CMA CGM Debussy"
 Q84262071|Anb|"CPO Jacksonville"
 Q84262071|Lpap|"CMA CGM Debussy"
 Q84262071|Apap|"CPO Jacksonville"
+Q84262071|P5006|"G113765"|S854|"https://vesselregister.dnv.com/vesselregister/details/G113765"|S1476|en:"DNV Vessel Register: CMA CGM DEBUSSY (IMO 9445576)"|S813|+2026-12-26T00:00:00Z/11
 Q5012850|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM LAPEROUSE, call sign 9HA5377 (updated 1 February 2023)"|S577|+2023-02-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q5012850|P2317|"9HA5377"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM LAPEROUSE, call sign 9HA5377 (updated 1 February 2023)"|S577|+2023-02-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q5012850|P587|"215930000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM LAPEROUSE, call sign 9HA5377 (updated 1 February 2023)"|S577|+2023-02-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
@@ -1494,6 +1526,7 @@ Q52379498|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en
 Q52379498|P2317|"9HA3474"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM NEVADA, call sign 9HA3474 (updated 2 November 2026)"|S577|+2026-11-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q52379498|P587|"229639000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM NEVADA, call sign 9HA3474 (updated 2 November 2026)"|S577|+2026-11-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q52379498|P1448|mul:"CMA CGM Nevada"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM NEVADA, call sign 9HA3474 (updated 2 November 2026)"|S577|+2026-11-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q52379498|P5006|"G114956"|S854|"https://vesselregister.dnv.com/vesselregister/details/G114956"|S1476|en:"DNV Vessel Register: CMA CGM NEVADA (IMO 9471408)"|S813|+2026-12-26T00:00:00Z/11
 Q105769553|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM MAPUTO, call sign 9HA5603 (updated 1 June 2026)"|S577|+2026-06-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q105769553|P2317|"9HA5603"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM MAPUTO, call sign 9HA5603 (updated 1 June 2026)"|S577|+2026-06-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q105769553|P587|"229786000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM MAPUTO, call sign 9HA5603 (updated 1 June 2026)"|S577|+2026-06-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
@@ -1516,6 +1549,7 @@ Q117026164|Len|"CMA CGM Nacala"
 Q117026164|Aen|"Stellar Windsor"
 Q117026164|Lnb|"CMA CGM Nacala"
 Q117026164|Anb|"Stellar Windsor"
+Q117026164|P5006|"44560"|S854|"https://vesselregister.dnv.com/vesselregister/details/44560"|S1476|en:"DNV Vessel Register: CMA CGM NACALA (IMO 9550307)"|S813|+2026-12-26T00:00:00Z/11
 Q84262771|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM FUZHOU, call sign 9HA5608 (updated 2 March 2023)"|S577|+2023-03-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q84262771|P2317|"9HA5608"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM FUZHOU, call sign 9HA5608 (updated 2 March 2023)"|S577|+2023-03-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q84262771|P587|"229819000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM FUZHOU, call sign 9HA5608 (updated 2 March 2023)"|S577|+2023-03-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
@@ -1526,6 +1560,7 @@ Q84262771|Lnb|"CMA CGM Fuzhou"
 Q84262771|Anb|"Viking Merlin"
 Q84262771|Lpap|"CMA CGM Fuzhou"
 Q84262771|Apap|"Viking Merlin"
+Q84262771|P5006|"G116469"|S854|"https://vesselregister.dnv.com/vesselregister/details/G116469"|S1476|en:"DNV Vessel Register: CMA CGM FUZHOU (IMO 9596313)"|S813|+2026-12-26T00:00:00Z/11
 Q141437618|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM ELBE, call sign 9HA3731 (updated 2 November 2026)"|S577|+2026-11-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q141437618|P2317|"9HA3731"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM ELBE, call sign 9HA3731 (updated 2 November 2026)"|S577|+2026-11-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q141437618|P587|"229934000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM ELBE, call sign 9HA3731 (updated 2 November 2026)"|S577|+2026-11-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
@@ -1574,34 +1609,42 @@ Q84264158|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en
 Q84264158|P2317|"9HA4412"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM RODOLPHE, call sign 9HA4412 (updated 2 November 2017)"|S577|+2017-11-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q84264158|P587|"249877000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM RODOLPHE, call sign 9HA4412 (updated 2 November 2017)"|S577|+2017-11-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q84264158|P1448|en:"CMA CGM Rodolphe"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM RODOLPHE, call sign 9HA4412 (updated 2 November 2017)"|S577|+2017-11-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q84264158|P5006|"G117919"|S854|"https://vesselregister.dnv.com/vesselregister/details/G117919"|S1476|en:"DNV Vessel Register: CMA CGM RODOLPHE (IMO 9729075)"|S813|+2026-12-26T00:00:00Z/11
 Q84264165|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM LISA MARIE, call sign 9HA4652 (updated 1 December 2023)"|S577|+2023-12-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q84264165|P2317|"9HA4652"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM LISA MARIE, call sign 9HA4652 (updated 1 December 2023)"|S577|+2023-12-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q84264165|P587|"248426000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM LISA MARIE, call sign 9HA4652 (updated 1 December 2023)"|S577|+2023-12-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q84264165|P1448|en:"CMA CGM Lisa Marie"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM LISA MARIE, call sign 9HA4652 (updated 1 December 2023)"|S577|+2023-12-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q84264165|P5006|"G117921"|S854|"https://vesselregister.dnv.com/vesselregister/details/G117921"|S1476|en:"DNV Vessel Register: CMA CGM LISA MARIE (IMO 9729099)"|S813|+2026-12-26T00:00:00Z/11
 Q84264171|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM ESTELLE, call sign 9HA4743 (updated 2 May 2024)"|S577|+2024-05-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q84264171|P2317|"9HA4743"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM ESTELLE, call sign 9HA4743 (updated 2 May 2024)"|S577|+2024-05-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q84264171|P587|"248649000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM ESTELLE, call sign 9HA4743 (updated 2 May 2024)"|S577|+2024-05-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q84264171|P1448|en:"CMA CGM Estelle"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM ESTELLE, call sign 9HA4743 (updated 2 May 2024)"|S577|+2024-05-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q84264171|P5006|"G117923"|S854|"https://vesselregister.dnv.com/vesselregister/details/G117923"|S1476|en:"DNV Vessel Register: CMA CGM ESTELLE (IMO 9729116)"|S813|+2026-12-26T00:00:00Z/11
 Q84264173|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM JEAN GABRIEL, call sign 9HA4767 (updated 2 March 2023)"|S577|+2023-03-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q84264173|P2317|"9HA4767"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM JEAN GABRIEL, call sign 9HA4767 (updated 2 March 2023)"|S577|+2023-03-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q84264173|P587|"248703000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM JEAN GABRIEL, call sign 9HA4767 (updated 2 March 2023)"|S577|+2023-03-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q84264173|P1448|en:"CMA CGM Jean Gabriel"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM JEAN GABRIEL, call sign 9HA4767 (updated 2 March 2023)"|S577|+2023-03-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q84264173|P5006|"G117924"|S854|"https://vesselregister.dnv.com/vesselregister/details/G117924"|S1476|en:"DNV Vessel Register: CMA CGM JEAN GABRIEL (IMO 9729128)"|S813|+2026-12-26T00:00:00Z/11
 Q84264220|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM PREGOLIA, call sign 9HA4748 (updated 2 October 2025)"|S577|+2025-10-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q84264220|P2317|"9HA4748"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM PREGOLIA, call sign 9HA4748 (updated 2 October 2025)"|S577|+2025-10-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q84264220|P587|"248659000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM PREGOLIA, call sign 9HA4748 (updated 2 October 2025)"|S577|+2025-10-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q84264220|P1448|en:"CMA CGM Pregolia"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM PREGOLIA, call sign 9HA4748 (updated 2 October 2025)"|S577|+2025-10-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q84264220|P5006|"G118010"|S854|"https://vesselregister.dnv.com/vesselregister/details/G118010"|S1476|en:"DNV Vessel Register: CMA CGM PREGOLIA (IMO 9745500)"|S813|+2026-12-26T00:00:00Z/11
 Q84264223|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM NEVA, call sign 9HA4749 (updated 2 June 2025)"|S577|+2025-06-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q84264223|P2317|"9HA4749"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM NEVA, call sign 9HA4749 (updated 2 June 2025)"|S577|+2025-06-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q84264223|P587|"248660000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM NEVA, call sign 9HA4749 (updated 2 June 2025)"|S577|+2025-06-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q84264223|P1448|en:"CMA CGM Neva"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM NEVA, call sign 9HA4749 (updated 2 June 2025)"|S577|+2025-06-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q84264223|P5006|"G118011"|S854|"https://vesselregister.dnv.com/vesselregister/details/G118011"|S1476|en:"DNV Vessel Register: CMA CGM NEVA (IMO 9745548)"|S813|+2026-12-26T00:00:00Z/11
 Q83651955|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM LOUGA, call sign 9HA4747 (updated 1 November 2023)"|S577|+2023-11-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q83651955|P2317|"9HA4747"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM LOUGA, call sign 9HA4747 (updated 1 November 2023)"|S577|+2023-11-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q83651955|P587|"248655000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM LOUGA, call sign 9HA4747 (updated 1 November 2023)"|S577|+2023-11-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q83651955|P1448|mul:"CMA CGM Louga"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM LOUGA, call sign 9HA4747 (updated 1 November 2023)"|S577|+2023-11-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q83651955|P5006|"G118012"|S854|"https://vesselregister.dnv.com/vesselregister/details/G118012"|S1476|en:"DNV Vessel Register: CMA CGM LOUGA (IMO 9745550)"|S813|+2026-12-26T00:00:00Z/11
 Q57313725|P8047|Q145|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM HAMLET, call sign MSAV4 (updated 14 August 2025)"|S577|+2025-08-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q57313725|P2317|"MSAV4"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM HAMLET, call sign MSAV4 (updated 14 August 2025)"|S577|+2025-08-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q57313725|P587|"232061014"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM HAMLET, call sign MSAV4 (updated 14 August 2025)"|S577|+2025-08-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q57313725|P1448|en:"CMA CGM Hamlet"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM HAMLET, call sign MSAV4 (updated 14 August 2025)"|S577|+2025-08-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q57313725|P5006|"34703"|S854|"https://vesselregister.dnv.com/vesselregister/details/34703"|S1476|en:"DNV Vessel Register: CMA CGM HAMLET (IMO 9763710)"|S813|+2026-12-26T00:00:00Z/11
 Q83493152|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM JEAN MERMOZ, call sign 9HA4798 (updated 1 February 2024)"|S577|+2024-02-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q83493152|P2317|"9HA4798"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM JEAN MERMOZ, call sign 9HA4798 (updated 1 February 2024)"|S577|+2024-02-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q83493152|P587|"248758000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM JEAN MERMOZ, call sign 9HA4798 (updated 1 February 2024)"|S577|+2024-02-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
@@ -1726,6 +1769,7 @@ Q116980528|Lde|"CMA CGM Phoenix"
 Q116980528|Len|"CMA CGM Phoenix"
 Q116980528|Aen|"APL Pheonix"
 Q116980528|Aen|"APL Phoenix"
+Q116980528|P5006|"78503"|S854|"https://vesselregister.dnv.com/vesselregister/details/78503"|S1476|en:"DNV Vessel Register: CMA CGM PHOENIX (IMO 9597501)"|S813|+2026-12-26T00:00:00Z/11
 Q84261344|P8047|Q668|S854|"https://www.irclass.org"|S1476|en:"IRCLASS ship detail: CMA CGM SEMARANG (IMO 9377133), IR number 76531"|S813|+2026-12-26T00:00:00Z/11
 Q84261344|P2317|"ATIP2"|S854|"https://www.irclass.org"|S1476|en:"IRCLASS ship detail: CMA CGM SEMARANG (IMO 9377133), IR number 76531"|S813|+2026-12-26T00:00:00Z/11
 Q84261344|P532|Q1156|S854|"https://www.irclass.org"|S1476|en:"IRCLASS ship detail: CMA CGM SEMARANG (IMO 9377133), IR number 76531"|S813|+2026-12-26T00:00:00Z/11
@@ -1778,6 +1822,7 @@ Q84262061|Lnb|"CMA CGM Mendelssohn"
 Q84262061|Anb|"«Lilly Schulte»"
 Q84262061|Lpap|"CMA CGM Mendelssohn"
 Q84262061|Apap|"Lilly Schulte"
+Q84262061|P5006|"G113747"|S854|"https://vesselregister.dnv.com/vesselregister/details/G113747"|S1476|en:"DNV Vessel Register: CMA CGM MENDELSSOHN (IMO 9449106)"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q84264489$340C1AC4-8679-4AF7-8DF6-61A3F9A155CF
 -STATEMENT|Q84264489$86E63532-C6CA-42E0-8511-E0E33BF35D3C
 -STATEMENT|Q105765396$B62CF5C8-D8EB-4DC0-AA91-1C7EB40FC211
@@ -1797,6 +1842,7 @@ Q84264432|P1448|en:"CMA CGM San Antonio"|S854|"https://www.itu.int/mmsapp/ShipSt
 Q84261029|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SUEZ, call sign 9HA4587 (updated 1 June 2023)"|S577|+2023-06-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q84261029|P2317|"9HA4587"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SUEZ, call sign 9HA4587 (updated 1 June 2023)"|S577|+2023-06-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q84261029|P1448|en:"CMA CGM Suez"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SUEZ, call sign 9HA4587 (updated 1 June 2023)"|S577|+2023-06-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q84261029|P5006|"G111635"|S854|"https://vesselregister.dnv.com/vesselregister/details/G111635"|S1476|en:"DNV Vessel Register: CMA CGM SUEZ (IMO 9312652)"|S813|+2026-12-26T00:00:00Z/11
 Q84264489|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SYDNEY, call sign 9HA5567 (updated 3 October 2022)"|S577|+2022-10-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q84264489|P2317|"9HA5567"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SYDNEY, call sign 9HA5567 (updated 3 October 2022)"|S577|+2022-10-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q84264489|P587|"229699000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SYDNEY, call sign 9HA5567 (updated 3 October 2022)"|S577|+2022-10-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
@@ -1805,10 +1851,12 @@ Q105765396|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|e
 Q105765396|P2317|"9HA5321"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SAVANNAH, call sign 9HA5321 (updated 6 January 2026)"|S577|+2026-01-06T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q105765396|P587|"229282000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SAVANNAH, call sign 9HA5321 (updated 6 January 2026)"|S577|+2026-01-06T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q105765396|P1448|en:"CMA CGM Savannah"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SAVANNAH, call sign 9HA5321 (updated 6 January 2026)"|S577|+2026-01-06T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q105765396|P5006|"26410"|S854|"https://vesselregister.dnv.com/vesselregister/details/26410"|S1476|en:"DNV Vessel Register: CMA CGM SAVANNAH (IMO 9348431)"|S813|+2026-12-26T00:00:00Z/11
 Q84261344|P8047|Q668|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SEMARANG, call sign ATIP2 (updated 5 June 2026)"|S577|+2026-06-05T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q84261344|P2317|"ATIP2"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SEMARANG, call sign ATIP2 (updated 5 June 2026)"|S577|+2026-06-05T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q84261344|P587|"419002153"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SEMARANG, call sign ATIP2 (updated 5 June 2026)"|S577|+2026-06-05T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q84261344|P1448|en:"CMA CGM Semarang"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SEMARANG, call sign ATIP2 (updated 5 June 2026)"|S577|+2026-06-05T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q84261344|P5006|"G112302"|S854|"https://vesselregister.dnv.com/vesselregister/details/G112302"|S1476|en:"DNV Vessel Register: CMA CGM SEMARANG (IMO 9377133)"|S813|+2026-12-26T00:00:00Z/11
 Q83638036|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM TITAN, call sign 9HA2146 (updated 1 July 2026)"|S577|+2026-07-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q83638036|P2317|"9HA2146"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM TITAN, call sign 9HA2146 (updated 1 July 2026)"|S577|+2026-07-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q83638036|P587|"248052000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM TITAN, call sign 9HA2146 (updated 1 July 2026)"|S577|+2026-07-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
@@ -1821,6 +1869,7 @@ Q83638082|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en
 Q83638082|P2317|"9HA2907"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SAMSON, call sign 9HA2907 (updated 2 May 2025)"|S577|+2025-05-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q83638082|P587|"256687000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SAMSON, call sign 9HA2907 (updated 2 May 2025)"|S577|+2025-05-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q83638082|P1448|mul:"CMA CGM Samson"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SAMSON, call sign 9HA2907 (updated 2 May 2025)"|S577|+2025-05-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q83638082|P5006|"G114276"|S854|"https://vesselregister.dnv.com/vesselregister/details/G114276"|S1476|en:"DNV Vessel Register: CMA CGM SAMSON (IMO 9436379)"|S813|+2026-12-26T00:00:00Z/11
 Q105767913|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM TITUS, call sign 9HA6097 (updated 2 December 2024)"|S577|+2024-12-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q105767913|P2317|"9HA6097"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM TITUS, call sign 9HA6097 (updated 2 December 2024)"|S577|+2024-12-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q105767913|P587|"249075000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM TITUS, call sign 9HA6097 (updated 2 December 2024)"|S577|+2024-12-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
@@ -1839,6 +1888,7 @@ Q83642608|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en
 Q83642608|P2317|"9HA6141"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM TOKYO, call sign 9HA6141 (updated 3 March 2025)"|S577|+2025-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q83642608|P587|"249172000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM TOKYO, call sign 9HA6141 (updated 3 March 2025)"|S577|+2025-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q83642608|P1448|en:"CMA CGM Tokyo"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM TOKYO, call sign 9HA6141 (updated 3 March 2025)"|S577|+2025-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q83642608|P5006|"48820"|S854|"https://vesselregister.dnv.com/vesselregister/details/48820"|S1476|en:"DNV Vessel Register: CMA CGM TOKYO (IMO 9629380)"|S813|+2026-12-26T00:00:00Z/11
 Q83638031|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM VOLTAIRE, call sign 9HA5622 (updated 1 October 2026)"|S577|+2026-10-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q83638031|P2317|"9HA5622"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM VOLTAIRE, call sign 9HA5622 (updated 1 October 2026)"|S577|+2026-10-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q83638031|P587|"229877000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM VOLTAIRE, call sign 9HA5622 (updated 1 October 2026)"|S577|+2026-10-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
@@ -2879,6 +2929,7 @@ Q52377431|P2261|38U11573|S854|"https://vesselregister.dnv.com/vesselregister/det
 Q52377431|P2043|304.06U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/46356"|S1476|en:"DNV Vessel Register: CMA CGM FRANCOISE SAGAN (IMO 9356696)"|S813|+2026-12-26T00:00:00Z/11
 Q52377431|P1093|76826|S854|"https://vesselregister.dnv.com/vesselregister/details/46356"|S1476|en:"DNV Vessel Register: CMA CGM FRANCOISE SAGAN (IMO 9356696)"|S813|+2026-12-26T00:00:00Z/11
 Q52377431|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/46356"|S1476|en:"DNV Vessel Register: CMA CGM FRANCOISE SAGAN (IMO 9356696)"|S813|+2026-12-26T00:00:00Z/11
+Q52377431|P5006|"46356"|S854|"https://vesselregister.dnv.com/vesselregister/details/46356"|S1476|en:"DNV Vessel Register: CMA CGM FRANCOISE SAGAN (IMO 9356696)"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q84264166$E37E773F-0BCD-4EAC-87E3-028FB3C5F79B
 Q84264166|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/G117922"|S1476|en:"DNV Vessel Register: CMA CGM JACQUES JOSEPH (IMO 9729104)"|S813|+2026-12-26T00:00:00Z/11
 Q84264166|P2317|"9HA4667"|S854|"https://vesselregister.dnv.com/vesselregister/details/G117922"|S1476|en:"DNV Vessel Register: CMA CGM JACQUES JOSEPH (IMO 9729104)"|S813|+2026-12-26T00:00:00Z/11
@@ -2888,9 +2939,11 @@ Q84264166|P2261|48.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/d
 Q84264166|P2043|299.91U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G117922"|S1476|en:"DNV Vessel Register: CMA CGM JACQUES JOSEPH (IMO 9729104)"|S813|+2026-12-26T00:00:00Z/11
 Q84264166|P1093|96223|S854|"https://vesselregister.dnv.com/vesselregister/details/G117922"|S1476|en:"DNV Vessel Register: CMA CGM JACQUES JOSEPH (IMO 9729104)"|S813|+2026-12-26T00:00:00Z/11
 Q84264166|P617|"CIS9400C-04"|S854|"https://vesselregister.dnv.com/vesselregister/details/G117922"|S1476|en:"DNV Vessel Register: CMA CGM JACQUES JOSEPH (IMO 9729104)"|S813|+2026-12-26T00:00:00Z/11
+Q84264166|P5006|"G117922"|S854|"https://vesselregister.dnv.com/vesselregister/details/G117922"|S1476|en:"DNV Vessel Register: CMA CGM JACQUES JOSEPH (IMO 9729104)"|S813|+2026-12-26T00:00:00Z/11
 Q104378299|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/40299"|S1476|en:"DNV Vessel Register: CMA CGM ABU DHABI (IMO 9802499)"|S813|+2026-12-26T00:00:00Z/11
 Q104378299|P2317|"9HA4782"|S854|"https://vesselregister.dnv.com/vesselregister/details/40299"|S1476|en:"DNV Vessel Register: CMA CGM ABU DHABI (IMO 9802499)"|S813|+2026-12-26T00:00:00Z/11
 Q104378299|P1093|28433|S854|"https://vesselregister.dnv.com/vesselregister/details/40299"|S1476|en:"DNV Vessel Register: CMA CGM ABU DHABI (IMO 9802499)"|S813|+2026-12-26T00:00:00Z/11
+Q104378299|P5006|"40299"|S854|"https://vesselregister.dnv.com/vesselregister/details/40299"|S1476|en:"DNV Vessel Register: CMA CGM ABU DHABI (IMO 9802499)"|S813|+2026-12-26T00:00:00Z/11
 Q83641537|P8047|Q145|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1072939"|S1476|en:"ITU MARS ship station: EDISON, call sign 2DXY2"|S813|+2026-12-26T00:00:00Z/11
 Q83641537|P2317|"2DXY2"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1072939"|S1476|en:"ITU MARS ship station: EDISON, call sign 2DXY2"|S813|+2026-12-26T00:00:00Z/11
 Q83641537|P587|"235082896"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1072939"|S1476|en:"ITU MARS ship station: EDISON, call sign 2DXY2"|S813|+2026-12-26T00:00:00Z/11
@@ -2898,10 +2951,12 @@ Q84264270|P8047|Q233|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1917847
 Q84264270|P2317|"9HA6212"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1917847"|S1476|en:"ITU MARS ship station: KUO LIN, call sign 9HA6212"|S813|+2026-12-26T00:00:00Z/11
 Q84264270|P587|"249283000"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1917847"|S1476|en:"ITU MARS ship station: KUO LIN, call sign 9HA6212"|S813|+2026-12-26T00:00:00Z/11
 Q84264270|P1093|18826|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1917847"|S1476|en:"ITU MARS ship station: KUO LIN, call sign 9HA6212"|S813|+2026-12-26T00:00:00Z/11
+Q84264270|P5006|"G118039"|S854|"https://vesselregister.dnv.com/vesselregister/details/G118039"|S1476|en:"DNV Vessel Register: KUO LIN (IMO 9796511)"|S813|+2026-12-26T00:00:00Z/11
 Q84264267|P8047|Q233|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1917846"|S1476|en:"ITU MARS ship station: KUO LONG, call sign 9HA6211"|S813|+2026-12-26T00:00:00Z/11
 Q84264267|P2317|"9HA6211"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1917846"|S1476|en:"ITU MARS ship station: KUO LONG, call sign 9HA6211"|S813|+2026-12-26T00:00:00Z/11
 Q84264267|P587|"249282000"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1917846"|S1476|en:"ITU MARS ship station: KUO LONG, call sign 9HA6211"|S813|+2026-12-26T00:00:00Z/11
 Q84264267|P1093|18826|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1917846"|S1476|en:"ITU MARS ship station: KUO LONG, call sign 9HA6211"|S813|+2026-12-26T00:00:00Z/11
+Q84264267|P5006|"G118038"|S854|"https://vesselregister.dnv.com/vesselregister/details/G118038"|S1476|en:"DNV Vessel Register: KUO LONG (IMO 9796509)"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q85214874$B3BFA4A0-2B1A-40BD-B001-AC0801AC7620
 Q85214874|P8047|Q781|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1939036"|S1476|en:"ITU MARS ship station: NOAH, call sign V2HU9 (updated 25 November 2026)"|S577|+2026-11-25T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q85214874|P2317|"V2HU9"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1939036"|S1476|en:"ITU MARS ship station: NOAH, call sign V2HU9 (updated 25 November 2026)"|S577|+2026-11-25T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
@@ -2985,6 +3040,7 @@ Q85214874|P2262|8.506U11573|S854|"https://vesselregister.dnv.com/vesselregister/
 Q85214874|P1093|9966|S854|"https://vesselregister.dnv.com/vesselregister/details/24642"|S1476|en:"DNV Vessel Register: NOAH (IMO 9265586)"|S813|+2026-12-26T00:00:00Z/11
 Q85214874|P571|+2003-04-17T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/24642"|S1476|en:"DNV Vessel Register: NOAH (IMO 9265586)"|S813|+2026-12-26T00:00:00Z/11
 Q85214874|P617|"JLZ 010102"|S854|"https://vesselregister.dnv.com/vesselregister/details/24642"|S1476|en:"DNV Vessel Register: NOAH (IMO 9265586)"|S813|+2026-12-26T00:00:00Z/11
+Q85214874|P5006|"24642"|S854|"https://vesselregister.dnv.com/vesselregister/details/24642"|S1476|en:"DNV Vessel Register: NOAH (IMO 9265586)"|S813|+2026-12-26T00:00:00Z/11
 Q141259410|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/45788"|S1476|en:"DNV Vessel Register: CMA CGM KRYPTON (IMO 9996733)"|S813|+2026-12-26T00:00:00Z/11
 Q141259410|P2317|"9HA6405"|S854|"https://vesselregister.dnv.com/vesselregister/details/45788"|S1476|en:"DNV Vessel Register: CMA CGM KRYPTON (IMO 9996733)"|S813|+2026-12-26T00:00:00Z/11
 Q141259410|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/45788"|S1476|en:"DNV Vessel Register: CMA CGM KRYPTON (IMO 9996733)"|S813|+2026-12-26T00:00:00Z/11
@@ -2997,6 +3053,7 @@ Q141259410|P571|+2025-12-05T00:00:00Z/11|S854|"https://vesselregister.dnv.com/ve
 Q141259410|P617|"8217"|S854|"https://vesselregister.dnv.com/vesselregister/details/45788"|S1476|en:"DNV Vessel Register: CMA CGM KRYPTON (IMO 9996733)"|S813|+2026-12-26T00:00:00Z/11
 Q141259410|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/45788"|S1476|en:"DNV Vessel Register: CMA CGM KRYPTON (IMO 9996733)"|S813|+2026-12-26T00:00:00Z/11
 Q141259410|P137|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/45788"|S1476|en:"DNV Vessel Register: CMA CGM KRYPTON (IMO 9996733)"|S813|+2026-12-26T00:00:00Z/11
+Q141259410|P5006|"45788"|S854|"https://vesselregister.dnv.com/vesselregister/details/45788"|S1476|en:"DNV Vessel Register: CMA CGM KRYPTON (IMO 9996733)"|S813|+2026-12-26T00:00:00Z/11
 Q83638587|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/G114273"|S1476|en:"DNV Vessel Register: CMA CGM ATTILA (IMO 9433793)"|S813|+2026-12-26T00:00:00Z/11
 Q83638587|P2317|"9HA2742"|S854|"https://vesselregister.dnv.com/vesselregister/details/G114273"|S1476|en:"DNV Vessel Register: CMA CGM ATTILA (IMO 9433793)"|S813|+2026-12-26T00:00:00Z/11
 Q83638587|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/G114273"|S1476|en:"DNV Vessel Register: CMA CGM ATTILA (IMO 9433793)"|S813|+2026-12-26T00:00:00Z/11
@@ -3018,6 +3075,7 @@ Q83649719|P571|+2014-07-15T00:00:00Z/11|S854|"https://vesselregister.dnv.com/ves
 Q83649719|P617|"H1102"|S854|"https://vesselregister.dnv.com/vesselregister/details/G115272"|S1476|en:"DNV Vessel Register: CMA CGM NANSHA (IMO 9538658)"|S813|+2026-12-26T00:00:00Z/11
 Q83649719|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G115272"|S1476|en:"DNV Vessel Register: CMA CGM NANSHA (IMO 9538658)"|S813|+2026-12-26T00:00:00Z/11
 Q83649719|P137|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G115272"|S1476|en:"DNV Vessel Register: CMA CGM NANSHA (IMO 9538658)"|S813|+2026-12-26T00:00:00Z/11
+Q83649719|P5006|"G115272"|S854|"https://vesselregister.dnv.com/vesselregister/details/G115272"|S1476|en:"DNV Vessel Register: CMA CGM NANSHA (IMO 9538658)"|S813|+2026-12-26T00:00:00Z/11
 Q117024528|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/26275"|S1476|en:"DNV Vessel Register: CMA CGM SEATTLE (IMO 9290098)"|S813|+2026-12-26T00:00:00Z/11
 Q117024528|P2317|"9HA5642"|S854|"https://vesselregister.dnv.com/vesselregister/details/26275"|S1476|en:"DNV Vessel Register: CMA CGM SEATTLE (IMO 9290098)"|S813|+2026-12-26T00:00:00Z/11
 Q117024528|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/26275"|S1476|en:"DNV Vessel Register: CMA CGM SEATTLE (IMO 9290098)"|S813|+2026-12-26T00:00:00Z/11
@@ -3066,6 +3124,7 @@ Q84262059|P571|+2010-07-20T00:00:00Z/11|S854|"https://vesselregister.dnv.com/ves
 Q84262059|P617|"SS1143"|S854|"https://vesselregister.dnv.com/vesselregister/details/G113746"|S1476|en:"DNV Vessel Register: CMA CGM DAKAR (IMO 9448827)"|S813|+2026-12-26T00:00:00Z/11
 Q84262059|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G113746"|S1476|en:"DNV Vessel Register: CMA CGM DAKAR (IMO 9448827)"|S813|+2026-12-26T00:00:00Z/11
 Q84262059|P137|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G113746"|S1476|en:"DNV Vessel Register: CMA CGM DAKAR (IMO 9448827)"|S813|+2026-12-26T00:00:00Z/11
+Q84262059|P5006|"G113746"|S854|"https://vesselregister.dnv.com/vesselregister/details/G113746"|S1476|en:"DNV Vessel Register: CMA CGM DAKAR (IMO 9448827)"|S813|+2026-12-26T00:00:00Z/11
 Q83644916|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/22626"|S1476|en:"DNV Vessel Register: CMA CGM HONG KONG (IMO 9218686)"|S813|+2026-12-26T00:00:00Z/11
 Q83644916|P2317|"9HA6142"|S854|"https://vesselregister.dnv.com/vesselregister/details/22626"|S1476|en:"DNV Vessel Register: CMA CGM HONG KONG (IMO 9218686)"|S813|+2026-12-26T00:00:00Z/11
 Q83644916|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/22626"|S1476|en:"DNV Vessel Register: CMA CGM HONG KONG (IMO 9218686)"|S813|+2026-12-26T00:00:00Z/11
@@ -3101,6 +3160,7 @@ Q83639128|P1093|51872|S854|"https://vesselregister.dnv.com/vesselregister/detail
 Q83639128|P571|+2014-08-27T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/33424"|S1476|en:"DNV Vessel Register: CMA CGM KRIBI (IMO 9694543)"|S813|+2026-12-26T00:00:00Z/11
 Q83639128|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/33424"|S1476|en:"DNV Vessel Register: CMA CGM KRIBI (IMO 9694543)"|S813|+2026-12-26T00:00:00Z/11
 Q83639128|P137|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/33424"|S1476|en:"DNV Vessel Register: CMA CGM KRIBI (IMO 9694543)"|S813|+2026-12-26T00:00:00Z/11
+Q83639128|P5006|"33424"|S854|"https://vesselregister.dnv.com/vesselregister/details/33424"|S1476|en:"DNV Vessel Register: CMA CGM KRIBI (IMO 9694543)"|S813|+2026-12-26T00:00:00Z/11
 Q84262240|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/G114277"|S1476|en:"DNV Vessel Register: CMA CGM MELISANDE (IMO 9473028)"|S813|+2026-12-26T00:00:00Z/11
 Q84262240|P2317|"9HA2954"|S854|"https://vesselregister.dnv.com/vesselregister/details/G114277"|S1476|en:"DNV Vessel Register: CMA CGM MELISANDE (IMO 9473028)"|S813|+2026-12-26T00:00:00Z/11
 Q84262240|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/G114277"|S1476|en:"DNV Vessel Register: CMA CGM MELISANDE (IMO 9473028)"|S813|+2026-12-26T00:00:00Z/11
@@ -3133,6 +3193,7 @@ Q83601791|P1093|107711|S854|"https://vesselregister.dnv.com/vesselregister/detai
 Q83601791|P571|+2006-08-11T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/34699"|S1476|en:"DNV Vessel Register: CMA CGM NORMA (IMO 9299812)"|S813|+2026-12-26T00:00:00Z/11
 Q83601791|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/34699"|S1476|en:"DNV Vessel Register: CMA CGM NORMA (IMO 9299812)"|S813|+2026-12-26T00:00:00Z/11
 Q83601791|P137|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/34699"|S1476|en:"DNV Vessel Register: CMA CGM NORMA (IMO 9299812)"|S813|+2026-12-26T00:00:00Z/11
+Q83601791|P5006|"34699"|S854|"https://vesselregister.dnv.com/vesselregister/details/34699"|S1476|en:"DNV Vessel Register: CMA CGM NORMA (IMO 9299812)"|S813|+2026-12-26T00:00:00Z/11
 Q84262238|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/G114274"|S1476|en:"DNV Vessel Register: CMA CGM TANCREDI (IMO 9436355)"|S813|+2026-12-26T00:00:00Z/11
 Q84262238|P2317|"9HA2837"|S854|"https://vesselregister.dnv.com/vesselregister/details/G114274"|S1476|en:"DNV Vessel Register: CMA CGM TANCREDI (IMO 9436355)"|S813|+2026-12-26T00:00:00Z/11
 Q84262238|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/G114274"|S1476|en:"DNV Vessel Register: CMA CGM TANCREDI (IMO 9436355)"|S813|+2026-12-26T00:00:00Z/11
@@ -3180,6 +3241,7 @@ Q83649417|P571|+2016-11-22T00:00:00Z/11|S854|"https://vesselregister.dnv.com/ves
 Q83649417|P617|"264"|S854|"https://vesselregister.dnv.com/vesselregister/details/34704"|S1476|en:"DNV Vessel Register: CMA CGM AGATHA (IMO 9763722)"|S813|+2026-12-26T00:00:00Z/11
 Q83649417|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/34704"|S1476|en:"DNV Vessel Register: CMA CGM AGATHA (IMO 9763722)"|S813|+2026-12-26T00:00:00Z/11
 Q83649417|P137|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/34704"|S1476|en:"DNV Vessel Register: CMA CGM AGATHA (IMO 9763722)"|S813|+2026-12-26T00:00:00Z/11
+Q83649417|P5006|"34704"|S854|"https://vesselregister.dnv.com/vesselregister/details/34704"|S1476|en:"DNV Vessel Register: CMA CGM AGATHA (IMO 9763722)"|S813|+2026-12-26T00:00:00Z/11
 Q83632218|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/26088"|S1476|en:"DNV Vessel Register: CMA CGM ALEXANDRIA (IMO 9306483)"|S813|+2026-12-26T00:00:00Z/11
 Q83632218|P2317|"9HA3643"|S854|"https://vesselregister.dnv.com/vesselregister/details/26088"|S1476|en:"DNV Vessel Register: CMA CGM ALEXANDRIA (IMO 9306483)"|S813|+2026-12-26T00:00:00Z/11
 Q83632218|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/26088"|S1476|en:"DNV Vessel Register: CMA CGM ALEXANDRIA (IMO 9306483)"|S813|+2026-12-26T00:00:00Z/11
@@ -3192,6 +3254,7 @@ Q83632218|P571|+2005-03-31T00:00:00Z/11|S854|"https://vesselregister.dnv.com/ves
 Q83632218|P617|"108"|S854|"https://vesselregister.dnv.com/vesselregister/details/26088"|S1476|en:"DNV Vessel Register: CMA CGM ALEXANDRIA (IMO 9306483)"|S813|+2026-12-26T00:00:00Z/11
 Q83632218|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/26088"|S1476|en:"DNV Vessel Register: CMA CGM ALEXANDRIA (IMO 9306483)"|S813|+2026-12-26T00:00:00Z/11
 Q83632218|P137|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/26088"|S1476|en:"DNV Vessel Register: CMA CGM ALEXANDRIA (IMO 9306483)"|S813|+2026-12-26T00:00:00Z/11
+Q83632218|P5006|"26088"|S854|"https://vesselregister.dnv.com/vesselregister/details/26088"|S1476|en:"DNV Vessel Register: CMA CGM ALEXANDRIA (IMO 9306483)"|S813|+2026-12-26T00:00:00Z/11
 Q84261080|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/G111776"|S1476|en:"DNV Vessel Register: CMA CGM ARICA (IMO 9395094)"|S813|+2026-12-26T00:00:00Z/11
 Q84261080|P2317|"9HA5558"|S854|"https://vesselregister.dnv.com/vesselregister/details/G111776"|S1476|en:"DNV Vessel Register: CMA CGM ARICA (IMO 9395094)"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q84261080$B4C0AD45-8B84-4D30-83B7-C1678E74F542
@@ -3205,6 +3268,7 @@ Q84261080|P571|+2007-09-03T00:00:00Z/11|S854|"https://vesselregister.dnv.com/ves
 Q84261080|P617|"2042"|S854|"https://vesselregister.dnv.com/vesselregister/details/G111776"|S1476|en:"DNV Vessel Register: CMA CGM ARICA (IMO 9395094)"|S813|+2026-12-26T00:00:00Z/11
 Q84261080|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G111776"|S1476|en:"DNV Vessel Register: CMA CGM ARICA (IMO 9395094)"|S813|+2026-12-26T00:00:00Z/11
 Q84261080|P137|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G111776"|S1476|en:"DNV Vessel Register: CMA CGM ARICA (IMO 9395094)"|S813|+2026-12-26T00:00:00Z/11
+Q84261080|P5006|"G111776"|S854|"https://vesselregister.dnv.com/vesselregister/details/G111776"|S1476|en:"DNV Vessel Register: CMA CGM ARICA (IMO 9395094)"|S813|+2026-12-26T00:00:00Z/11
 Q52377580|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/36717"|S1476|en:"DNV Vessel Register: CMA CGM ARISTOTE (IMO 9360154)"|S813|+2026-12-26T00:00:00Z/11
 Q52377580|P2317|"9HA4981"|S854|"https://vesselregister.dnv.com/vesselregister/details/36717"|S1476|en:"DNV Vessel Register: CMA CGM ARISTOTE (IMO 9360154)"|S813|+2026-12-26T00:00:00Z/11
 Q52377580|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/36717"|S1476|en:"DNV Vessel Register: CMA CGM ARISTOTE (IMO 9360154)"|S813|+2026-12-26T00:00:00Z/11
@@ -3215,6 +3279,7 @@ Q52377580|P1093|17594|S854|"https://vesselregister.dnv.com/vesselregister/detail
 Q52377580|P571|+2007-06-27T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/36717"|S1476|en:"DNV Vessel Register: CMA CGM ARISTOTE (IMO 9360154)"|S813|+2026-12-26T00:00:00Z/11
 Q52377580|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/36717"|S1476|en:"DNV Vessel Register: CMA CGM ARISTOTE (IMO 9360154)"|S813|+2026-12-26T00:00:00Z/11
 Q52377580|P137|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/36717"|S1476|en:"DNV Vessel Register: CMA CGM ARISTOTE (IMO 9360154)"|S813|+2026-12-26T00:00:00Z/11
+Q52377580|P5006|"36717"|S854|"https://vesselregister.dnv.com/vesselregister/details/36717"|S1476|en:"DNV Vessel Register: CMA CGM ARISTOTE (IMO 9360154)"|S813|+2026-12-26T00:00:00Z/11
 Q84261077|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/G111773"|S1476|en:"DNV Vessel Register: CMA CGM CALLAO (IMO 9395068)"|S813|+2026-12-26T00:00:00Z/11
 Q84261077|P2317|"9HA5541"|S854|"https://vesselregister.dnv.com/vesselregister/details/G111773"|S1476|en:"DNV Vessel Register: CMA CGM CALLAO (IMO 9395068)"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q84261077$0AC2F0CC-A7FB-483A-9F17-13CF10E04C60
@@ -3228,6 +3293,7 @@ Q84261077|P571|+2007-05-12T00:00:00Z/11|S854|"https://vesselregister.dnv.com/ves
 Q84261077|P617|"2039"|S854|"https://vesselregister.dnv.com/vesselregister/details/G111773"|S1476|en:"DNV Vessel Register: CMA CGM CALLAO (IMO 9395068)"|S813|+2026-12-26T00:00:00Z/11
 Q84261077|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G111773"|S1476|en:"DNV Vessel Register: CMA CGM CALLAO (IMO 9395068)"|S813|+2026-12-26T00:00:00Z/11
 Q84261077|P137|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G111773"|S1476|en:"DNV Vessel Register: CMA CGM CALLAO (IMO 9395068)"|S813|+2026-12-26T00:00:00Z/11
+Q84261077|P5006|"G111773"|S854|"https://vesselregister.dnv.com/vesselregister/details/G111773"|S1476|en:"DNV Vessel Register: CMA CGM CALLAO (IMO 9395068)"|S813|+2026-12-26T00:00:00Z/11
 Q84260957|P8047|Q45|S854|"https://vesselregister.dnv.com/vesselregister/details/G111433"|S1476|en:"DNV Vessel Register: CMA CGM CANARIAS (IMO 9331191)"|S813|+2026-12-26T00:00:00Z/11
 Q84260957|P2317|"CQ2675"|S854|"https://vesselregister.dnv.com/vesselregister/details/G111433"|S1476|en:"DNV Vessel Register: CMA CGM CANARIAS (IMO 9331191)"|S813|+2026-12-26T00:00:00Z/11
 Q84260957|P1448|en:"CMA CGM Canarias"|S854|"https://vesselregister.dnv.com/vesselregister/details/G111433"|S1476|en:"DNV Vessel Register: CMA CGM CANARIAS (IMO 9331191)"|S813|+2026-12-26T00:00:00Z/11
@@ -3239,6 +3305,7 @@ Q84260957|P571|+2006-12-21T00:00:00Z/11|S854|"https://vesselregister.dnv.com/ves
 Q84260957|P617|"VMW433-1"|S854|"https://vesselregister.dnv.com/vesselregister/details/G111433"|S1476|en:"DNV Vessel Register: CMA CGM CANARIAS (IMO 9331191)"|S813|+2026-12-26T00:00:00Z/11
 Q84260957|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G111433"|S1476|en:"DNV Vessel Register: CMA CGM CANARIAS (IMO 9331191)"|S813|+2026-12-26T00:00:00Z/11
 Q84260957|P137|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G111433"|S1476|en:"DNV Vessel Register: CMA CGM CANARIAS (IMO 9331191)"|S813|+2026-12-26T00:00:00Z/11
+Q84260957|P5006|"G111433"|S854|"https://vesselregister.dnv.com/vesselregister/details/G111433"|S1476|en:"DNV Vessel Register: CMA CGM CANARIAS (IMO 9331191)"|S813|+2026-12-26T00:00:00Z/11
 Q52380024|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/G115271"|S1476|en:"DNV Vessel Register: CMA CGM CLEVELAND (IMO 9526502)"|S813|+2026-12-26T00:00:00Z/11
 Q52380024|P2317|"9HA6221"|S854|"https://vesselregister.dnv.com/vesselregister/details/G115271"|S1476|en:"DNV Vessel Register: CMA CGM CLEVELAND (IMO 9526502)"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q52380024$3D588653-96C7-4FAC-9388-6EA4639B6C5C
@@ -3251,6 +3318,7 @@ Q52380024|P571|+2012-12-11T00:00:00Z/11|S854|"https://vesselregister.dnv.com/ves
 Q52380024|P617|"H1101"|S854|"https://vesselregister.dnv.com/vesselregister/details/G115271"|S1476|en:"DNV Vessel Register: CMA CGM CLEVELAND (IMO 9526502)"|S813|+2026-12-26T00:00:00Z/11
 Q52380024|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G115271"|S1476|en:"DNV Vessel Register: CMA CGM CLEVELAND (IMO 9526502)"|S813|+2026-12-26T00:00:00Z/11
 Q52380024|P137|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G115271"|S1476|en:"DNV Vessel Register: CMA CGM CLEVELAND (IMO 9526502)"|S813|+2026-12-26T00:00:00Z/11
+Q52380024|P5006|"G115271"|S854|"https://vesselregister.dnv.com/vesselregister/details/G115271"|S1476|en:"DNV Vessel Register: CMA CGM CLEVELAND (IMO 9526502)"|S813|+2026-12-26T00:00:00Z/11
 Q84258107|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/38505"|S1476|en:"DNV Vessel Register: CMA CGM FLORA (IMO 9389394)"|S813|+2026-12-26T00:00:00Z/11
 Q84258107|P2317|"9HA6708"|S854|"https://vesselregister.dnv.com/vesselregister/details/38505"|S1476|en:"DNV Vessel Register: CMA CGM FLORA (IMO 9389394)"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q84258107$076CEBF4-DEF9-4CB4-8752-A9C17A9A3849
@@ -3263,6 +3331,7 @@ Q84258107|P1093|40487|S854|"https://vesselregister.dnv.com/vesselregister/detail
 Q84258107|P571|+2009-02-05T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/38505"|S1476|en:"DNV Vessel Register: CMA CGM FLORA (IMO 9389394)"|S813|+2026-12-26T00:00:00Z/11
 Q84258107|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/38505"|S1476|en:"DNV Vessel Register: CMA CGM FLORA (IMO 9389394)"|S813|+2026-12-26T00:00:00Z/11
 Q84258107|P137|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/38505"|S1476|en:"DNV Vessel Register: CMA CGM FLORA (IMO 9389394)"|S813|+2026-12-26T00:00:00Z/11
+Q84258107|P5006|"38505"|S854|"https://vesselregister.dnv.com/vesselregister/details/38505"|S1476|en:"DNV Vessel Register: CMA CGM FLORA (IMO 9389394)"|S813|+2026-12-26T00:00:00Z/11
 Q105765400|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/26413"|S1476|en:"DNV Vessel Register: CMA CGM GUILD (IMO 9348467)"|S813|+2026-12-26T00:00:00Z/11
 Q105765400|P2317|"9HA6080"|S854|"https://vesselregister.dnv.com/vesselregister/details/26413"|S1476|en:"DNV Vessel Register: CMA CGM GUILD (IMO 9348467)"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q105765400$5FE5DC12-70AA-4155-AF7D-E65DD927752B
@@ -3275,6 +3344,7 @@ Q105765400|P571|+2009-01-02T00:00:00Z/11|S854|"https://vesselregister.dnv.com/ve
 Q105765400|P617|"4028"|S854|"https://vesselregister.dnv.com/vesselregister/details/26413"|S1476|en:"DNV Vessel Register: CMA CGM GUILD (IMO 9348467)"|S813|+2026-12-26T00:00:00Z/11
 Q105765400|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/26413"|S1476|en:"DNV Vessel Register: CMA CGM GUILD (IMO 9348467)"|S813|+2026-12-26T00:00:00Z/11
 Q105765400|P137|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/26413"|S1476|en:"DNV Vessel Register: CMA CGM GUILD (IMO 9348467)"|S813|+2026-12-26T00:00:00Z/11
+Q105765400|P5006|"26413"|S854|"https://vesselregister.dnv.com/vesselregister/details/26413"|S1476|en:"DNV Vessel Register: CMA CGM GUILD (IMO 9348467)"|S813|+2026-12-26T00:00:00Z/11
 Q84253840|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/33425"|S1476|en:"DNV Vessel Register: CMA CGM LEKKI (IMO 9694555)"|S813|+2026-12-26T00:00:00Z/11
 Q84253840|P2317|"9HA5484"|S854|"https://vesselregister.dnv.com/vesselregister/details/33425"|S1476|en:"DNV Vessel Register: CMA CGM LEKKI (IMO 9694555)"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q84253840$64E41024-C3B2-4F88-B4B4-015FC64686D7
@@ -3288,6 +3358,7 @@ Q84253840|P1093|51872|S854|"https://vesselregister.dnv.com/vesselregister/detail
 Q84253840|P571|+2014-09-11T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/33425"|S1476|en:"DNV Vessel Register: CMA CGM LEKKI (IMO 9694555)"|S813|+2026-12-26T00:00:00Z/11
 Q84253840|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/33425"|S1476|en:"DNV Vessel Register: CMA CGM LEKKI (IMO 9694555)"|S813|+2026-12-26T00:00:00Z/11
 Q84253840|P137|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/33425"|S1476|en:"DNV Vessel Register: CMA CGM LEKKI (IMO 9694555)"|S813|+2026-12-26T00:00:00Z/11
+Q84253840|P5006|"33425"|S854|"https://vesselregister.dnv.com/vesselregister/details/33425"|S1476|en:"DNV Vessel Register: CMA CGM LEKKI (IMO 9694555)"|S813|+2026-12-26T00:00:00Z/11
 Q5012853|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/34700"|S1476|en:"DNV Vessel Register: CMA CGM MEDEA (IMO 9299800)"|S813|+2026-12-26T00:00:00Z/11
 Q5012853|P2317|"9HA6282"|S854|"https://vesselregister.dnv.com/vesselregister/details/34700"|S1476|en:"DNV Vessel Register: CMA CGM MEDEA (IMO 9299800)"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q5012853$2CA6EDDC-43D9-4428-B767-87CE20AC3AED
@@ -3300,6 +3371,7 @@ Q5012853|P1093|107711|S854|"https://vesselregister.dnv.com/vesselregister/detail
 Q5012853|P571|+2006-05-12T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/34700"|S1476|en:"DNV Vessel Register: CMA CGM MEDEA (IMO 9299800)"|S813|+2026-12-26T00:00:00Z/11
 Q5012853|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/34700"|S1476|en:"DNV Vessel Register: CMA CGM MEDEA (IMO 9299800)"|S813|+2026-12-26T00:00:00Z/11
 Q5012853|P137|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/34700"|S1476|en:"DNV Vessel Register: CMA CGM MEDEA (IMO 9299800)"|S813|+2026-12-26T00:00:00Z/11
+Q5012853|P5006|"34700"|S854|"https://vesselregister.dnv.com/vesselregister/details/34700"|S1476|en:"DNV Vessel Register: CMA CGM MEDEA (IMO 9299800)"|S813|+2026-12-26T00:00:00Z/11
 Q84261958|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/G113471"|S1476|en:"DNV Vessel Register: CMA CGM MOLIERE (IMO 9401099)"|S813|+2026-12-26T00:00:00Z/11
 Q84261958|P2317|"9HA2072"|S854|"https://vesselregister.dnv.com/vesselregister/details/G113471"|S1476|en:"DNV Vessel Register: CMA CGM MOLIERE (IMO 9401099)"|S813|+2026-12-26T00:00:00Z/11
 Q84261958|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/G113471"|S1476|en:"DNV Vessel Register: CMA CGM MOLIERE (IMO 9401099)"|S813|+2026-12-26T00:00:00Z/11
@@ -3332,6 +3404,7 @@ Q83640878|P1093|17594|S854|"https://vesselregister.dnv.com/vesselregister/detail
 Q83640878|P571|+2007-10-11T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/36671"|S1476|en:"DNV Vessel Register: CMA CGM PLATON (IMO 9362437)"|S813|+2026-12-26T00:00:00Z/11
 Q83640878|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/36671"|S1476|en:"DNV Vessel Register: CMA CGM PLATON (IMO 9362437)"|S813|+2026-12-26T00:00:00Z/11
 Q83640878|P137|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/36671"|S1476|en:"DNV Vessel Register: CMA CGM PLATON (IMO 9362437)"|S813|+2026-12-26T00:00:00Z/11
+Q83640878|P5006|"36671"|S854|"https://vesselregister.dnv.com/vesselregister/details/36671"|S1476|en:"DNV Vessel Register: CMA CGM PLATON (IMO 9362437)"|S813|+2026-12-26T00:00:00Z/11
 Q84261964|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/G113474"|S1476|en:"DNV Vessel Register: CMA CGM RABELAIS (IMO 9406635)"|S813|+2026-12-26T00:00:00Z/11
 Q84261964|P2317|"9HA2360"|S854|"https://vesselregister.dnv.com/vesselregister/details/G113474"|S1476|en:"DNV Vessel Register: CMA CGM RABELAIS (IMO 9406635)"|S813|+2026-12-26T00:00:00Z/11
 Q84261964|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/G113474"|S1476|en:"DNV Vessel Register: CMA CGM RABELAIS (IMO 9406635)"|S813|+2026-12-26T00:00:00Z/11
@@ -3373,6 +3446,7 @@ Q52378797|P571|+2010-07-30T00:00:00Z/11|S854|"https://vesselregister.dnv.com/ves
 Q52378797|P617|"418"|S854|"https://vesselregister.dnv.com/vesselregister/details/G114081"|S1476|en:"DNV Vessel Register: CMA CGM VERACRUZ (IMO 9418377)"|S813|+2026-12-26T00:00:00Z/11
 Q52378797|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G114081"|S1476|en:"DNV Vessel Register: CMA CGM VERACRUZ (IMO 9418377)"|S813|+2026-12-26T00:00:00Z/11
 Q52378797|P137|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G114081"|S1476|en:"DNV Vessel Register: CMA CGM VERACRUZ (IMO 9418377)"|S813|+2026-12-26T00:00:00Z/11
+Q52378797|P5006|"G114081"|S854|"https://vesselregister.dnv.com/vesselregister/details/G114081"|S1476|en:"DNV Vessel Register: CMA CGM VERACRUZ (IMO 9418377)"|S813|+2026-12-26T00:00:00Z/11
 Q83604707|P8047|Q145|S854|"https://vesselregister.dnv.com/vesselregister/details/35096"|S1476|en:"DNV Vessel Register: CMA CGM ASINI (IMO 9224518)"|S813|+2026-12-26T00:00:00Z/11
 Q83604707|P2317|"MUAZ8"|S854|"https://vesselregister.dnv.com/vesselregister/details/35096"|S1476|en:"DNV Vessel Register: CMA CGM ASINI (IMO 9224518)"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q83604707$9A3C7B63-E65D-4BB4-BEA5-DBE5D9FE6C13
@@ -3400,6 +3474,7 @@ Q84261762|P571|+2010-05-12T00:00:00Z/11|S854|"https://vesselregister.dnv.com/ves
 Q84261762|P617|"YZJ2006-745"|S854|"https://vesselregister.dnv.com/vesselregister/details/G113066"|S1476|en:"DNV Vessel Register: CMA CGM CAIMEP (IMO 9431757)"|S813|+2026-12-26T00:00:00Z/11
 Q84261762|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G113066"|S1476|en:"DNV Vessel Register: CMA CGM CAIMEP (IMO 9431757)"|S813|+2026-12-26T00:00:00Z/11
 Q84261762|P137|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G113066"|S1476|en:"DNV Vessel Register: CMA CGM CAIMEP (IMO 9431757)"|S813|+2026-12-26T00:00:00Z/11
+Q84261762|P5006|"G113066"|S854|"https://vesselregister.dnv.com/vesselregister/details/G113066"|S1476|en:"DNV Vessel Register: CMA CGM CAIMEP (IMO 9431757)"|S813|+2026-12-26T00:00:00Z/11
 Q84258119|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/38530"|S1476|en:"DNV Vessel Register: CMA CGM DUTCH HARBOR (IMO 9389409)"|S813|+2026-12-26T00:00:00Z/11
 Q84258119|P2317|"9HA5434"|S854|"https://vesselregister.dnv.com/vesselregister/details/38530"|S1476|en:"DNV Vessel Register: CMA CGM DUTCH HARBOR (IMO 9389409)"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q84258119$DD7D0AF7-B393-4DFB-9D63-2531CAD879FE
@@ -3411,6 +3486,7 @@ Q84258119|P1093|40466|S854|"https://vesselregister.dnv.com/vesselregister/detail
 Q84258119|P571|+2009-03-03T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/38530"|S1476|en:"DNV Vessel Register: CMA CGM DUTCH HARBOR (IMO 9389409)"|S813|+2026-12-26T00:00:00Z/11
 Q84258119|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/38530"|S1476|en:"DNV Vessel Register: CMA CGM DUTCH HARBOR (IMO 9389409)"|S813|+2026-12-26T00:00:00Z/11
 Q84258119|P137|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/38530"|S1476|en:"DNV Vessel Register: CMA CGM DUTCH HARBOR (IMO 9389409)"|S813|+2026-12-26T00:00:00Z/11
+Q84258119|P5006|"38530"|S854|"https://vesselregister.dnv.com/vesselregister/details/38530"|S1476|en:"DNV Vessel Register: CMA CGM DUTCH HARBOR (IMO 9389409)"|S813|+2026-12-26T00:00:00Z/11
 Q105764830|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/45458"|S1476|en:"DNV Vessel Register: CMA CGM GEORGE SAND (IMO 9332884)"|S813|+2026-12-26T00:00:00Z/11
 Q105764830|P2317|"9HA5792"|S854|"https://vesselregister.dnv.com/vesselregister/details/45458"|S1476|en:"DNV Vessel Register: CMA CGM GEORGE SAND (IMO 9332884)"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q105764830$39A04451-D734-426C-97B2-25E5A57891E6
@@ -3422,6 +3498,7 @@ Q105764830|P1093|71786|S854|"https://vesselregister.dnv.com/vesselregister/detai
 Q105764830|P571|+2009-01-06T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/45458"|S1476|en:"DNV Vessel Register: CMA CGM GEORGE SAND (IMO 9332884)"|S813|+2026-12-26T00:00:00Z/11
 Q105764830|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/45458"|S1476|en:"DNV Vessel Register: CMA CGM GEORGE SAND (IMO 9332884)"|S813|+2026-12-26T00:00:00Z/11
 Q105764830|P137|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/45458"|S1476|en:"DNV Vessel Register: CMA CGM GEORGE SAND (IMO 9332884)"|S813|+2026-12-26T00:00:00Z/11
+Q105764830|P5006|"45458"|S854|"https://vesselregister.dnv.com/vesselregister/details/45458"|S1476|en:"DNV Vessel Register: CMA CGM GEORGE SAND (IMO 9332884)"|S813|+2026-12-26T00:00:00Z/11
 Q84261759|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/G113065"|S1476|en:"DNV Vessel Register: CMA CGM LISBON (IMO 9431800)"|S813|+2026-12-26T00:00:00Z/11
 Q84261759|P2317|"9HA5881"|S854|"https://vesselregister.dnv.com/vesselregister/details/G113065"|S1476|en:"DNV Vessel Register: CMA CGM LISBON (IMO 9431800)"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q84261759$DE6B8501-DA7C-4551-82CC-029DBBC56509
@@ -3436,6 +3513,7 @@ Q84261759|P571|+2009-12-31T00:00:00Z/11|S854|"https://vesselregister.dnv.com/ves
 Q84261759|P617|"YZJ2006-744"|S854|"https://vesselregister.dnv.com/vesselregister/details/G113065"|S1476|en:"DNV Vessel Register: CMA CGM LISBON (IMO 9431800)"|S813|+2026-12-26T00:00:00Z/11
 Q84261759|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G113065"|S1476|en:"DNV Vessel Register: CMA CGM LISBON (IMO 9431800)"|S813|+2026-12-26T00:00:00Z/11
 Q84261759|P137|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G113065"|S1476|en:"DNV Vessel Register: CMA CGM LISBON (IMO 9431800)"|S813|+2026-12-26T00:00:00Z/11
+Q84261759|P5006|"G113065"|S854|"https://vesselregister.dnv.com/vesselregister/details/G113065"|S1476|en:"DNV Vessel Register: CMA CGM LISBON (IMO 9431800)"|S813|+2026-12-26T00:00:00Z/11
 Q84263968|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/G117697"|S1476|en:"DNV Vessel Register: CMA CGM MISSISSIPPI (IMO 9679907)"|S813|+2026-12-26T00:00:00Z/11
 Q84263968|P2317|"9HA6118"|S854|"https://vesselregister.dnv.com/vesselregister/details/G117697"|S1476|en:"DNV Vessel Register: CMA CGM MISSISSIPPI (IMO 9679907)"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q84263968$B7FAE143-9F45-4DC4-8C90-535992C476BE
@@ -3448,6 +3526,7 @@ Q84263968|P1093|102931|S854|"https://vesselregister.dnv.com/vesselregister/detai
 Q84263968|P571|+2015-09-14T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G117697"|S1476|en:"DNV Vessel Register: CMA CGM MISSISSIPPI (IMO 9679907)"|S813|+2026-12-26T00:00:00Z/11
 Q84263968|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G117697"|S1476|en:"DNV Vessel Register: CMA CGM MISSISSIPPI (IMO 9679907)"|S813|+2026-12-26T00:00:00Z/11
 Q84263968|P137|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G117697"|S1476|en:"DNV Vessel Register: CMA CGM MISSISSIPPI (IMO 9679907)"|S813|+2026-12-26T00:00:00Z/11
+Q84263968|P5006|"G117697"|S854|"https://vesselregister.dnv.com/vesselregister/details/G117697"|S1476|en:"DNV Vessel Register: CMA CGM MISSISSIPPI (IMO 9679907)"|S813|+2026-12-26T00:00:00Z/11
 Q84263971|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/G117698"|S1476|en:"DNV Vessel Register: CMA CGM MISSOURI (IMO 9679919)"|S813|+2026-12-26T00:00:00Z/11
 Q84263971|P2317|"9HA6114"|S854|"https://vesselregister.dnv.com/vesselregister/details/G117698"|S1476|en:"DNV Vessel Register: CMA CGM MISSOURI (IMO 9679919)"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q84263971$BFC1BDCC-B29B-439A-A1B6-9D7BC6E9559C
@@ -3460,6 +3539,7 @@ Q84263971|P1093|102931|S854|"https://vesselregister.dnv.com/vesselregister/detai
 Q84263971|P571|+2016-03-31T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G117698"|S1476|en:"DNV Vessel Register: CMA CGM MISSOURI (IMO 9679919)"|S813|+2026-12-26T00:00:00Z/11
 Q84263971|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G117698"|S1476|en:"DNV Vessel Register: CMA CGM MISSOURI (IMO 9679919)"|S813|+2026-12-26T00:00:00Z/11
 Q84263971|P137|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G117698"|S1476|en:"DNV Vessel Register: CMA CGM MISSOURI (IMO 9679919)"|S813|+2026-12-26T00:00:00Z/11
+Q84263971|P5006|"G117698"|S854|"https://vesselregister.dnv.com/vesselregister/details/G117698"|S1476|en:"DNV Vessel Register: CMA CGM MISSOURI (IMO 9679919)"|S813|+2026-12-26T00:00:00Z/11
 Q84261596|P8047|Q183|S854|"https://vesselregister.dnv.com/vesselregister/details/G112723"|S1476|en:"DNV Vessel Register: CMA CGM ORFEO (IMO 9364992)"|S813|+2026-12-26T00:00:00Z/11
 Q84261596|P2317|"DFPG2"|S854|"https://vesselregister.dnv.com/vesselregister/details/G112723"|S1476|en:"DNV Vessel Register: CMA CGM ORFEO (IMO 9364992)"|S813|+2026-12-26T00:00:00Z/11
 Q84261596|P532|Q1055|S854|"https://vesselregister.dnv.com/vesselregister/details/G112723"|S1476|en:"DNV Vessel Register: CMA CGM ORFEO (IMO 9364992)"|S813|+2026-12-26T00:00:00Z/11
@@ -3491,6 +3571,7 @@ Q84259976|P1093|16162|S854|"https://vesselregister.dnv.com/vesselregister/detail
 Q84259976|P571|+2007-09-27T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G107112"|S1476|en:"DNV Vessel Register: CMA CGM VENTANIA (IMO 9376907)"|S813|+2026-12-26T00:00:00Z/11
 Q84259976|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G107112"|S1476|en:"DNV Vessel Register: CMA CGM VENTANIA (IMO 9376907)"|S813|+2026-12-26T00:00:00Z/11
 Q84259976|P137|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G107112"|S1476|en:"DNV Vessel Register: CMA CGM VENTANIA (IMO 9376907)"|S813|+2026-12-26T00:00:00Z/11
+Q84259976|P5006|"G107112"|S854|"https://vesselregister.dnv.com/vesselregister/details/G107112"|S1476|en:"DNV Vessel Register: CMA CGM VENTANIA (IMO 9376907)"|S813|+2026-12-26T00:00:00Z/11
 Q57313767|P8047|Q145|S854|"https://vesselregister.dnv.com/vesselregister/details/35345"|S1476|en:"DNV Vessel Register: CMA CGM SHAKESPEARE (IMO 9780653)"|S813|+2026-12-26T00:00:00Z/11
 Q57313767|P2317|"MRVG6"|S854|"https://vesselregister.dnv.com/vesselregister/details/35345"|S1476|en:"DNV Vessel Register: CMA CGM SHAKESPEARE (IMO 9780653)"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q57313767$3F55EEBF-EC98-4CDB-B0C4-F4B4784373EE
@@ -3511,42 +3592,53 @@ Q52350310|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/
 Q52350310|P127|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
 Q114988068|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
 Q114988068|P127|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
+Q114988068|P5006|"23544"|S854|"https://vesselregister.dnv.com/vesselregister/details/23544"|S1476|en:"DNV Vessel Register: CMA CGM CHIWAN (IMO 9224312)"|S813|+2026-12-26T00:00:00Z/11
 Q84266016|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
 Q84266016|P127|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
+Q84266016|P5006|"G94961"|S854|"https://vesselregister.dnv.com/vesselregister/details/G94961"|S1476|en:"DNV Vessel Register: CMA CGM GUARANI (IMO 9234135)"|S813|+2026-12-26T00:00:00Z/11
 Q84260670|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
 Q84260670|P127|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
+Q84260670|P5006|"G110521"|S854|"https://vesselregister.dnv.com/vesselregister/details/G110521"|S1476|en:"DNV Vessel Register: CMA CGM PARANAGUA (IMO 9246683)"|S813|+2026-12-26T00:00:00Z/11
 Q106319806|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
 Q106319806|P127|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
 Q83631968|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
 Q83631968|P127|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
+Q83631968|P5006|"39463"|S854|"https://vesselregister.dnv.com/vesselregister/details/39463"|S1476|en:"DNV Vessel Register: CMA CGM PUGET (IMO 9248124)"|S813|+2026-12-26T00:00:00Z/11
 Q83630920|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
 Q83630920|P127|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
 Q52354029|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
 Q52354029|P127|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
 Q84264432|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
 Q84264432|P127|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
+Q84264432|P5006|"G130193"|S854|"https://vesselregister.dnv.com/vesselregister/details/G130193"|S1476|en:"DNV Vessel Register: CMA CGM SAN ANTONIO (IMO 9294173)"|S813|+2026-12-26T00:00:00Z/11
 Q84264430|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
 Q84264430|P127|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
+Q84264430|P5006|"G130174"|S854|"https://vesselregister.dnv.com/vesselregister/details/G130174"|S1476|en:"DNV Vessel Register: CMA CGM NINGBO (IMO 9295218)"|S813|+2026-12-26T00:00:00Z/11
 Q52355062|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
 Q52355062|P127|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
 Q2931717|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
 Q2931717|P127|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
+Q2931717|P5006|"34701"|S854|"https://vesselregister.dnv.com/vesselregister/details/34701"|S1476|en:"DNV Vessel Register: CMA CGM FIDELIO (IMO 9299642)"|S813|+2026-12-26T00:00:00Z/11
 Q2931718|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
 Q2931718|P127|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
 Q22248256|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
 Q22248256|P127|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
 Q84266010|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
 Q84266010|P127|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
+Q84266010|P5006|"G94958"|S854|"https://vesselregister.dnv.com/vesselregister/details/G94958"|S1476|en:"DNV Vessel Register: APL CAIRO (IMO 9234109)"|S813|+2026-12-26T00:00:00Z/11
 Q84266014|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
 Q84266014|P127|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
+Q84266014|P5006|"G94960"|S854|"https://vesselregister.dnv.com/vesselregister/details/G94960"|S1476|en:"DNV Vessel Register: APL PUSAN (IMO 9234123)"|S813|+2026-12-26T00:00:00Z/11
 Q142289146|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
 Q142289146|P127|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
 Q137969868|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
 Q137969868|P127|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
 Q83644916|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
 Q83644916|P127|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
+Q83644916|P5006|"22626"|S854|"https://vesselregister.dnv.com/vesselregister/details/22626"|S1476|en:"DNV Vessel Register: CMA CGM HONG KONG (IMO 9218686)"|S813|+2026-12-26T00:00:00Z/11
 Q83604707|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
 Q83604707|P127|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
+Q83604707|P5006|"35096"|S854|"https://vesselregister.dnv.com/vesselregister/details/35096"|S1476|en:"DNV Vessel Register: CMA CGM ASINI (IMO 9224518)"|S813|+2026-12-26T00:00:00Z/11
 Q96099060|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
 Q96099060|P127|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
 Q18611010|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
@@ -3557,12 +3649,16 @@ Q52354045|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/
 Q52354045|P127|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
 Q117024528|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
 Q117024528|P127|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
+Q117024528|P5006|"26275"|S854|"https://vesselregister.dnv.com/vesselregister/details/26275"|S1476|en:"DNV Vessel Register: CMA CGM SEATTLE (IMO 9290098)"|S813|+2026-12-26T00:00:00Z/11
 Q83632170|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
 Q83632170|P127|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
+Q83632170|P5006|"G130194"|S854|"https://vesselregister.dnv.com/vesselregister/details/G130194"|S1476|en:"DNV Vessel Register: CMA CGM VALPARAISO (IMO 9294185)"|S813|+2026-12-26T00:00:00Z/11
 Q52354793|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
 Q52354793|P127|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
+Q52354793|P5006|"G130175"|S854|"https://vesselregister.dnv.com/vesselregister/details/G130175"|S1476|en:"DNV Vessel Register: CMA CGM SHANGHAI (IMO 9295220)"|S813|+2026-12-26T00:00:00Z/11
 Q84255051|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
 Q84255051|P127|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
+Q84255051|P5006|"34698"|S854|"https://vesselregister.dnv.com/vesselregister/details/34698"|S1476|en:"DNV Vessel Register: CMA CGM RIGOLETTO (IMO 9299654)"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q84262282$F436B82B-CE43-43FC-9A76-4F25017FDEA9
 Q84262282|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462043/apl-barcelona"|S1476|en:"CMA CGM Group fleet: APL Barcelona"|S813|+2026-12-26T00:00:00Z/11
 Q84262282|P8047|Q334|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462043/apl-barcelona"|S1476|en:"CMA CGM Group fleet: APL Barcelona"|S813|+2026-12-26T00:00:00Z/11
@@ -3571,6 +3667,7 @@ Q84262282|P729|+2012-10-29T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/gr
 Q84262282|P1083|10642U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462043/apl-barcelona"|S1476|en:"CMA CGM Group fleet: APL Barcelona"|S813|+2026-12-26T00:00:00Z/11
 Q84262282|P1093|128929|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462043/apl-barcelona"|S1476|en:"CMA CGM Group fleet: APL Barcelona"|S813|+2026-12-26T00:00:00Z/11
 Q84262282|P176|Q497860|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462043/apl-barcelona"|S1476|en:"CMA CGM Group fleet: APL Barcelona"|S813|+2026-12-26T00:00:00Z/11
+Q84262282|P5006|"G114340"|S854|"https://vesselregister.dnv.com/vesselregister/details/G114340"|S1476|en:"DNV Vessel Register: APL BARCELONA (IMO 9462043)"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q52380702$580E789F-AEB8-478A-90F6-F6547FBA0754
 -STATEMENT|Q52380702$48F08B22-4D10-4574-B97A-DE770E7B4C64
 Q52380702|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9674567/dalian-no-2-c9200-6"|S1476|en:"CMA CGM Group fleet: CMA CGM Thames"|S813|+2026-12-26T00:00:00Z/11
@@ -3628,6 +3725,7 @@ Q84257075|P1093|113735|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/f
 -STATEMENT|Q84257075$B87E9206-F823-4384-877A-C89B625E11DA
 Q84257075|P729|+2011-12-14T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9461879/apl-gwangyang"|S1476|en:"CMA CGM Group fleet: APL Gwangyang"|S813|+2026-12-26T00:00:00Z/11
 Q84257075|P176|Q483231|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9461879/apl-gwangyang"|S1476|en:"CMA CGM Group fleet: APL Gwangyang"|S813|+2026-12-26T00:00:00Z/11
+Q84257075|P5006|"37110"|S854|"https://vesselregister.dnv.com/vesselregister/details/37110"|S1476|en:"DNV Vessel Register: APL GWANGYANG (IMO 9461879)"|S813|+2026-12-26T00:00:00Z/11
 Q52380522|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631967/apl-lion-city"|S1476|en:"CMA CGM Group fleet: APL Lion City"|S813|+2026-12-26T00:00:00Z/11
 Q52380522|P8047|Q334|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631967/apl-lion-city"|S1476|en:"CMA CGM Group fleet: APL Lion City"|S813|+2026-12-26T00:00:00Z/11
 Q52380522|P2317|"S6LT6"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631967/apl-lion-city"|S1476|en:"CMA CGM Group fleet: APL Lion City"|S813|+2026-12-26T00:00:00Z/11
@@ -3638,6 +3736,7 @@ Q52380522|P1093|169423|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/f
 -STATEMENT|Q52380522$371BE53D-E2A2-49FD-B69C-4DFD5A9AE49E
 Q52380522|P729|+2013-04-10T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631967/apl-lion-city"|S1476|en:"CMA CGM Group fleet: APL Lion City"|S813|+2026-12-26T00:00:00Z/11
 Q52380522|P176|Q489251|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631967/apl-lion-city"|S1476|en:"CMA CGM Group fleet: APL Lion City"|S813|+2026-12-26T00:00:00Z/11
+Q52380522|P5006|"32170"|S854|"https://vesselregister.dnv.com/vesselregister/details/32170"|S1476|en:"DNV Vessel Register: APL LION CITY (IMO 9631967)"|S813|+2026-12-26T00:00:00Z/11
 Q104377783|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9780859/cma-cgm-a-lincoln"|S1476|en:"CMA CGM Group fleet: CMA CGM A. Lincoln"|S813|+2026-12-26T00:00:00Z/11
 Q104377783|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9780859/cma-cgm-a-lincoln"|S1476|en:"CMA CGM Group fleet: CMA CGM A. Lincoln"|S813|+2026-12-26T00:00:00Z/11
 Q104377783|P2317|"9HA4969"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9780859/cma-cgm-a-lincoln"|S1476|en:"CMA CGM Group fleet: CMA CGM A. Lincoln"|S813|+2026-12-26T00:00:00Z/11
@@ -3700,12 +3799,14 @@ Q83638587|P1083|8721U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-gla
 Q83638587|P2262|14.65U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9433793/cma-cgm-attila"|S1476|en:"CMA CGM Group fleet: CMA CGM Attila"|S813|+2026-12-26T00:00:00Z/11
 Q83638587|P2261|42.8U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9433793/cma-cgm-attila"|S1476|en:"CMA CGM Group fleet: CMA CGM Attila"|S813|+2026-12-26T00:00:00Z/11
 Q83638587|P1093|91498|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9433793/cma-cgm-attila"|S1476|en:"CMA CGM Group fleet: CMA CGM Attila"|S813|+2026-12-26T00:00:00Z/11
+Q83638587|P5006|"G114273"|S854|"https://vesselregister.dnv.com/vesselregister/details/G114273"|S1476|en:"DNV Vessel Register: CMA CGM ATTILA (IMO 9433793)"|S813|+2026-12-26T00:00:00Z/11
 Q84262239|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436367/cma-cgm-bianca"|S1476|en:"CMA CGM Group fleet: CMA CGM Bianca"|S813|+2026-12-26T00:00:00Z/11
 Q84262239|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436367/cma-cgm-bianca"|S1476|en:"CMA CGM Group fleet: CMA CGM Bianca"|S813|+2026-12-26T00:00:00Z/11
 Q84262239|P2317|"9HA2889"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436367/cma-cgm-bianca"|S1476|en:"CMA CGM Group fleet: CMA CGM Bianca"|S813|+2026-12-26T00:00:00Z/11
 Q84262239|P1083|8721U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436367/cma-cgm-bianca"|S1476|en:"CMA CGM Group fleet: CMA CGM Bianca"|S813|+2026-12-26T00:00:00Z/11
 Q84262239|P2262|14.65U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436367/cma-cgm-bianca"|S1476|en:"CMA CGM Group fleet: CMA CGM Bianca"|S813|+2026-12-26T00:00:00Z/11
 Q84262239|P1093|91498|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436367/cma-cgm-bianca"|S1476|en:"CMA CGM Group fleet: CMA CGM Bianca"|S813|+2026-12-26T00:00:00Z/11
+Q84262239|P5006|"G114275"|S854|"https://vesselregister.dnv.com/vesselregister/details/G114275"|S1476|en:"DNV Vessel Register: CMA CGM BIANCA (IMO 9436367)"|S813|+2026-12-26T00:00:00Z/11
 Q104380533|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9860245/cma-cgm-brazil"|S1476|en:"CMA CGM Group fleet: CMA CGM Brazil"|S813|+2026-12-26T00:00:00Z/11
 Q104380533|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9860245/cma-cgm-brazil"|S1476|en:"CMA CGM Group fleet: CMA CGM Brazil"|S813|+2026-12-26T00:00:00Z/11
 Q104380533|P2317|"9HA5075"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9860245/cma-cgm-brazil"|S1476|en:"CMA CGM Group fleet: CMA CGM Brazil"|S813|+2026-12-26T00:00:00Z/11
@@ -3873,6 +3974,7 @@ Q83631849|P2262|12.75U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-gla
 Q83631849|P2261|32.2U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9326770/cma-cgm-jamaica"|S1476|en:"CMA CGM Group fleet: CMA CGM Jamaica"|S813|+2026-12-26T00:00:00Z/11
 Q83631849|P1093|41899|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9326770/cma-cgm-jamaica"|S1476|en:"CMA CGM Group fleet: CMA CGM Jamaica"|S813|+2026-12-26T00:00:00Z/11
 Q83631849|P176|Q483231|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9326770/cma-cgm-jamaica"|S1476|en:"CMA CGM Group fleet: CMA CGM Jamaica"|S813|+2026-12-26T00:00:00Z/11
+Q83631849|P5006|"G111517"|S854|"https://vesselregister.dnv.com/vesselregister/details/G111517"|S1476|en:"DNV Vessel Register: CMA CGM JAMAICA (IMO 9326770)"|S813|+2026-12-26T00:00:00Z/11
 Q84263985|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9696072/cma-cgm-kinabalu"|S1476|en:"CMA CGM Group fleet: CMA CGM Kinabalu"|S813|+2026-12-26T00:00:00Z/11
 Q84263985|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9696072/cma-cgm-kinabalu"|S1476|en:"CMA CGM Group fleet: CMA CGM Kinabalu"|S813|+2026-12-26T00:00:00Z/11
 Q84263985|P2317|"9HA6331"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9696072/cma-cgm-kinabalu"|S1476|en:"CMA CGM Group fleet: CMA CGM Kinabalu"|S813|+2026-12-26T00:00:00Z/11
@@ -3957,6 +4059,7 @@ Q84262240|P2317|"9HA2954"|S854|"https://www.cmacgm-group.com/en/group/at-a-glanc
 Q84262240|P1083|8721U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9473028/cma-cgm-melisande"|S1476|en:"CMA CGM Group fleet: CMA CGM Melisande"|S813|+2026-12-26T00:00:00Z/11
 Q84262240|P2262|14.65U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9473028/cma-cgm-melisande"|S1476|en:"CMA CGM Group fleet: CMA CGM Melisande"|S813|+2026-12-26T00:00:00Z/11
 Q84262240|P1093|91498|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9473028/cma-cgm-melisande"|S1476|en:"CMA CGM Group fleet: CMA CGM Melisande"|S813|+2026-12-26T00:00:00Z/11
+Q84262240|P5006|"G114277"|S854|"https://vesselregister.dnv.com/vesselregister/details/G114277"|S1476|en:"DNV Vessel Register: CMA CGM MELISANDE (IMO 9473028)"|S813|+2026-12-26T00:00:00Z/11
 Q104379728|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839911/cma-cgm-mexico"|S1476|en:"CMA CGM Group fleet: CMA CGM Mexico"|S813|+2026-12-26T00:00:00Z/11
 Q104379728|P8047|Q334|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839911/cma-cgm-mexico"|S1476|en:"CMA CGM Group fleet: CMA CGM Mexico"|S813|+2026-12-26T00:00:00Z/11
 Q104379728|P2317|"9V3241"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839911/cma-cgm-mexico"|S1476|en:"CMA CGM Group fleet: CMA CGM Mexico"|S813|+2026-12-26T00:00:00Z/11
@@ -3977,6 +4080,7 @@ Q84261958|P2262|15U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance
 Q84261958|P2043|299.97U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9401099/cma-cgm-moliere"|S1476|en:"CMA CGM Group fleet: CMA CGM Moliere"|S813|+2026-12-26T00:00:00Z/11
 Q84261958|P1093|72884|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9401099/cma-cgm-moliere"|S1476|en:"CMA CGM Group fleet: CMA CGM Moliere"|S813|+2026-12-26T00:00:00Z/11
 Q84261958|P176|Q11250929|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9401099/cma-cgm-moliere"|S1476|en:"CMA CGM Group fleet: CMA CGM Moliere"|S813|+2026-12-26T00:00:00Z/11
+Q84261958|P5006|"G113471"|S854|"https://vesselregister.dnv.com/vesselregister/details/G113471"|S1476|en:"DNV Vessel Register: CMA CGM MOLIERE (IMO 9401099)"|S813|+2026-12-26T00:00:00Z/11
 Q84261960|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9406611/cma-cgm-musset"|S1476|en:"CMA CGM Group fleet: CMA CGM Musset"|S813|+2026-12-26T00:00:00Z/11
 Q84261960|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9406611/cma-cgm-musset"|S1476|en:"CMA CGM Group fleet: CMA CGM Musset"|S813|+2026-12-26T00:00:00Z/11
 Q84261960|P2317|"9HA2284"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9406611/cma-cgm-musset"|S1476|en:"CMA CGM Group fleet: CMA CGM Musset"|S813|+2026-12-26T00:00:00Z/11
@@ -3984,6 +4088,7 @@ Q84261960|P1083|6758U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-gla
 Q84261960|P2262|14.5U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9406611/cma-cgm-musset"|S1476|en:"CMA CGM Group fleet: CMA CGM Musset"|S813|+2026-12-26T00:00:00Z/11
 Q84261960|P1093|72884|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9406611/cma-cgm-musset"|S1476|en:"CMA CGM Group fleet: CMA CGM Musset"|S813|+2026-12-26T00:00:00Z/11
 Q84261960|P176|Q11250929|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9406611/cma-cgm-musset"|S1476|en:"CMA CGM Group fleet: CMA CGM Musset"|S813|+2026-12-26T00:00:00Z/11
+Q84261960|P5006|"G113472"|S854|"https://vesselregister.dnv.com/vesselregister/details/G113472"|S1476|en:"DNV Vessel Register: CMA CGM MUSSET (IMO 9406611)"|S813|+2026-12-26T00:00:00Z/11
 Q83652324|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9406623/cma-cgm-nerval"|S1476|en:"CMA CGM Group fleet: CMA CGM Nerval"|S813|+2026-12-26T00:00:00Z/11
 Q83652324|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9406623/cma-cgm-nerval"|S1476|en:"CMA CGM Group fleet: CMA CGM Nerval"|S813|+2026-12-26T00:00:00Z/11
 Q83652324|P2317|"9HA2361"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9406623/cma-cgm-nerval"|S1476|en:"CMA CGM Group fleet: CMA CGM Nerval"|S813|+2026-12-26T00:00:00Z/11
@@ -3992,6 +4097,7 @@ Q83652324|P2043|299.97U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-gl
 Q83652324|P2261|40U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9406623/cma-cgm-nerval"|S1476|en:"CMA CGM Group fleet: CMA CGM Nerval"|S813|+2026-12-26T00:00:00Z/11
 Q83652324|P1093|72884|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9406623/cma-cgm-nerval"|S1476|en:"CMA CGM Group fleet: CMA CGM Nerval"|S813|+2026-12-26T00:00:00Z/11
 Q83652324|P176|Q11250929|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9406623/cma-cgm-nerval"|S1476|en:"CMA CGM Group fleet: CMA CGM Nerval"|S813|+2026-12-26T00:00:00Z/11
+Q83652324|P5006|"G113473"|S854|"https://vesselregister.dnv.com/vesselregister/details/G113473"|S1476|en:"DNV Vessel Register: CMA CGM NERVAL (IMO 9406623)"|S813|+2026-12-26T00:00:00Z/11
 Q105765497|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9351141/cma-cgm-new-jersey"|S1476|en:"CMA CGM Group fleet: CMA CGM New Jersey"|S813|+2026-12-26T00:00:00Z/11
 Q105765497|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9351141/cma-cgm-new-jersey"|S1476|en:"CMA CGM Group fleet: CMA CGM New Jersey"|S813|+2026-12-26T00:00:00Z/11
 Q105765497|P2317|"9HA4998"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9351141/cma-cgm-new-jersey"|S1476|en:"CMA CGM Group fleet: CMA CGM New Jersey"|S813|+2026-12-26T00:00:00Z/11
@@ -4036,6 +4142,7 @@ Q84261596|P2043|349.98U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-gl
 Q84261596|P2261|42.8U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9364992/cma-cgm-orfeo"|S1476|en:"CMA CGM Group fleet: CMA CGM Orfeo"|S813|+2026-12-26T00:00:00Z/11
 Q84261596|P1093|111249|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9364992/cma-cgm-orfeo"|S1476|en:"CMA CGM Group fleet: CMA CGM Orfeo"|S813|+2026-12-26T00:00:00Z/11
 Q84261596|P176|Q483231|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9364992/cma-cgm-orfeo"|S1476|en:"CMA CGM Group fleet: CMA CGM Orfeo"|S813|+2026-12-26T00:00:00Z/11
+Q84261596|P5006|"G112723"|S854|"https://vesselregister.dnv.com/vesselregister/details/G112723"|S1476|en:"DNV Vessel Register: CMA CGM ORFEO (IMO 9364992)"|S813|+2026-12-26T00:00:00Z/11
 Q2931719|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9299628/cma-cgm-otello"|S1476|en:"CMA CGM Group fleet: CMA CGM Otello"|S813|+2026-12-26T00:00:00Z/11
 Q2931719|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9299628/cma-cgm-otello"|S1476|en:"CMA CGM Group fleet: CMA CGM Otello"|S813|+2026-12-26T00:00:00Z/11
 Q2931719|P2317|"9HA5979"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9299628/cma-cgm-otello"|S1476|en:"CMA CGM Group fleet: CMA CGM Otello"|S813|+2026-12-26T00:00:00Z/11
@@ -4086,6 +4193,7 @@ Q84261964|P2262|15U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance
 Q84261964|P2261|40U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9406635/cma-cgm-rabelais"|S1476|en:"CMA CGM Group fleet: CMA CGM Rabelais"|S813|+2026-12-26T00:00:00Z/11
 Q84261964|P1093|72884|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9406635/cma-cgm-rabelais"|S1476|en:"CMA CGM Group fleet: CMA CGM Rabelais"|S813|+2026-12-26T00:00:00Z/11
 Q84261964|P176|Q11250929|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9406635/cma-cgm-rabelais"|S1476|en:"CMA CGM Group fleet: CMA CGM Rabelais"|S813|+2026-12-26T00:00:00Z/11
+Q84261964|P5006|"G113474"|S854|"https://vesselregister.dnv.com/vesselregister/details/G113474"|S1476|en:"DNV Vessel Register: CMA CGM RABELAIS (IMO 9406635)"|S813|+2026-12-26T00:00:00Z/11
 Q104035595|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9722699/cma-cgm-rio-grande"|S1476|en:"CMA CGM Group fleet: CMA CGM Rio Grande"|S813|+2026-12-26T00:00:00Z/11
 Q104035595|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9722699/cma-cgm-rio-grande"|S1476|en:"CMA CGM Group fleet: CMA CGM Rio Grande"|S813|+2026-12-26T00:00:00Z/11
 Q104035595|P2317|"9HA4134"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9722699/cma-cgm-rio-grande"|S1476|en:"CMA CGM Group fleet: CMA CGM Rio Grande"|S813|+2026-12-26T00:00:00Z/11
@@ -4154,6 +4262,7 @@ Q84262238|P2317|"9HA2837"|S854|"https://www.cmacgm-group.com/en/group/at-a-glanc
 Q84262238|P1083|8721U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436355/cma-cgm-tancredi"|S1476|en:"CMA CGM Group fleet: CMA CGM Tancredi"|S813|+2026-12-26T00:00:00Z/11
 Q84262238|P2262|14.65U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436355/cma-cgm-tancredi"|S1476|en:"CMA CGM Group fleet: CMA CGM Tancredi"|S813|+2026-12-26T00:00:00Z/11
 Q84262238|P1093|91498|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436355/cma-cgm-tancredi"|S1476|en:"CMA CGM Group fleet: CMA CGM Tancredi"|S813|+2026-12-26T00:00:00Z/11
+Q84262238|P5006|"G114274"|S854|"https://vesselregister.dnv.com/vesselregister/details/G114274"|S1476|en:"DNV Vessel Register: CMA CGM TANCREDI (IMO 9436355)"|S813|+2026-12-26T00:00:00Z/11
 Q83641554|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9722704/cma-cgm-tanya"|S1476|en:"CMA CGM Group fleet: CMA CGM Tanya"|S813|+2026-12-26T00:00:00Z/11
 Q83641554|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9722704/cma-cgm-tanya"|S1476|en:"CMA CGM Group fleet: CMA CGM Tanya"|S813|+2026-12-26T00:00:00Z/11
 Q83641554|P2317|"9HA4199"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9722704/cma-cgm-tanya"|S1476|en:"CMA CGM Group fleet: CMA CGM Tanya"|S813|+2026-12-26T00:00:00Z/11
@@ -4185,6 +4294,7 @@ Q104380489|P2043|366U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glan
 Q104380489|P2261|51U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9859117/cma-cgm-tenere"|S1476|en:"CMA CGM Group fleet: CMA CGM Tenere"|S813|+2026-12-26T00:00:00Z/11
 Q104380489|P1093|150844|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9859117/cma-cgm-tenere"|S1476|en:"CMA CGM Group fleet: CMA CGM Tenere"|S813|+2026-12-26T00:00:00Z/11
 Q104380489|P176|Q489251|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9859117/cma-cgm-tenere"|S1476|en:"CMA CGM Group fleet: CMA CGM Tenere"|S813|+2026-12-26T00:00:00Z/11
+Q104380489|P5006|"42345"|S854|"https://vesselregister.dnv.com/vesselregister/details/42345"|S1476|en:"DNV Vessel Register: CMA CGM TENERE (IMO 9859117)"|S813|+2026-12-26T00:00:00Z/11
 Q5012857|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9356294/cma-cgm-thalassa"|S1476|en:"CMA CGM Group fleet: CMA CGM Thalassa"|S813|+2026-12-26T00:00:00Z/11
 Q5012857|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9356294/cma-cgm-thalassa"|S1476|en:"CMA CGM Group fleet: CMA CGM Thalassa"|S813|+2026-12-26T00:00:00Z/11
 Q5012857|P2317|"9HA5230"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9356294/cma-cgm-thalassa"|S1476|en:"CMA CGM Group fleet: CMA CGM Thalassa"|S813|+2026-12-26T00:00:00Z/11
@@ -4284,6 +4394,7 @@ Q86059392|P2261|40U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance
 Q86059392|P1093|75752|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9400069/cma-cgm-xiamen"|S1476|en:"CMA CGM Group fleet: CMA CGM Xiamen"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q86059392$B9F456BB-9A6F-4173-9799-E838F44F1ED9
 Q86059392|P729|+2010-04-26T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9400069/cma-cgm-xiamen"|S1476|en:"CMA CGM Group fleet: CMA CGM Xiamen"|S813|+2026-12-26T00:00:00Z/11
+Q86059392|P5006|"G140417"|S854|"https://vesselregister.dnv.com/vesselregister/details/G140417"|S1476|en:"DNV Vessel Register: CMA CGM XIAMEN (IMO 9400069)"|S813|+2026-12-26T00:00:00Z/11
 Q83638031|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9635652/cma-cgm-voltaire"|S1476|en:"CMA CGM Group fleet: CMA CGM Voltaire"|S813|+2026-12-26T00:00:00Z/11
 Q83638031|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9635652/cma-cgm-voltaire"|S1476|en:"CMA CGM Group fleet: CMA CGM Voltaire"|S813|+2026-12-26T00:00:00Z/11
 Q83638031|P2317|"9HA5622"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9635652/cma-cgm-voltaire"|S1476|en:"CMA CGM Group fleet: CMA CGM Voltaire"|S813|+2026-12-26T00:00:00Z/11
@@ -4314,6 +4425,7 @@ Q83632276|P2261|40U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance
 Q83632276|P1093|66199|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9331165/cma-cgm-verdi"|S1476|en:"CMA CGM Group fleet: CMA CGM Verdi"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q83632276$2FCD2EE6-EA7F-4F47-B9F8-93D516CE2A9F
 Q83632276|P729|+2008-01-22T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9331165/cma-cgm-verdi"|S1476|en:"CMA CGM Group fleet: CMA CGM Verdi"|S813|+2026-12-26T00:00:00Z/11
+Q83632276|P5006|"26253"|S854|"https://vesselregister.dnv.com/vesselregister/details/26253"|S1476|en:"DNV Vessel Register: CMA CGM VERDI (IMO 9331165)"|S813|+2026-12-26T00:00:00Z/11
 Q86059980|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9412830/cma-cgm-surabaya"|S1476|en:"CMA CGM Group fleet: CMA CGM Surabaya"|S813|+2026-12-26T00:00:00Z/11
 Q86059980|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9412830/cma-cgm-surabaya"|S1476|en:"CMA CGM Group fleet: CMA CGM Surabaya"|S813|+2026-12-26T00:00:00Z/11
 Q86059980|P2317|"9HA5723"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9412830/cma-cgm-surabaya"|S1476|en:"CMA CGM Group fleet: CMA CGM Surabaya"|S813|+2026-12-26T00:00:00Z/11
@@ -4323,6 +4435,7 @@ Q86059980|P2261|27.6U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glan
 Q86059980|P1093|17294|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9412830/cma-cgm-surabaya"|S1476|en:"CMA CGM Group fleet: CMA CGM Surabaya"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q86059980$7A1AC343-DB77-4EA3-B4DE-A4E0DDFA7CDF
 Q86059980|P729|+2007-07-19T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9412830/cma-cgm-surabaya"|S1476|en:"CMA CGM Group fleet: CMA CGM Surabaya"|S813|+2026-12-26T00:00:00Z/11
+Q86059980|P5006|"44561"|S854|"https://vesselregister.dnv.com/vesselregister/details/44561"|S1476|en:"DNV Vessel Register: CMA CGM SURABAYA (IMO 9412830)"|S813|+2026-12-26T00:00:00Z/11
 Q57313767|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9780653/cma-cgm-shakespeare"|S1476|en:"CMA CGM Group fleet: CMA CGM Shakespeare"|S813|+2026-12-26T00:00:00Z/11
 Q57313767|P8047|Q145|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9780653/cma-cgm-shakespeare"|S1476|en:"CMA CGM Group fleet: CMA CGM Shakespeare"|S813|+2026-12-26T00:00:00Z/11
 Q57313767|P2317|"MRVG6"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9780653/cma-cgm-shakespeare"|S1476|en:"CMA CGM Group fleet: CMA CGM Shakespeare"|S813|+2026-12-26T00:00:00Z/11
@@ -4332,6 +4445,7 @@ Q57313767|P2261|30.5U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glan
 Q57313767|P1093|25715|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9780653/cma-cgm-shakespeare"|S1476|en:"CMA CGM Group fleet: CMA CGM Shakespeare"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q57313767$756DBC7F-9FC5-41C0-9065-772284B09979
 Q57313767|P729|+2017-01-03T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9780653/cma-cgm-shakespeare"|S1476|en:"CMA CGM Group fleet: CMA CGM Shakespeare"|S813|+2026-12-26T00:00:00Z/11
+Q57313767|P5006|"35345"|S854|"https://vesselregister.dnv.com/vesselregister/details/35345"|S1476|en:"DNV Vessel Register: CMA CGM SHAKESPEARE (IMO 9780653)"|S813|+2026-12-26T00:00:00Z/11
 Q85981109|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9400291/cma-cgm-osaka"|S1476|en:"CMA CGM Group fleet: CMA CGM Osaka"|S813|+2026-12-26T00:00:00Z/11
 Q85981109|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9400291/cma-cgm-osaka"|S1476|en:"CMA CGM Group fleet: CMA CGM Osaka"|S813|+2026-12-26T00:00:00Z/11
 Q85981109|P2317|"9HA5753"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9400291/cma-cgm-osaka"|S1476|en:"CMA CGM Group fleet: CMA CGM Osaka"|S813|+2026-12-26T00:00:00Z/11
@@ -4343,6 +4457,7 @@ Q85981109|P1093|40165|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fl
 Q85981109|P729|+2008-09-29T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9400291/cma-cgm-osaka"|S1476|en:"CMA CGM Group fleet: CMA CGM Osaka"|S813|+2026-12-26T00:00:00Z/11
 Q85981109|P571|+2008-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9400291/cma-cgm-osaka"|S1476|en:"CMA CGM Group fleet: CMA CGM Osaka"|S813|+2026-12-26T00:00:00Z/11
 Q85981109|P176|Q489243|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9400291/cma-cgm-osaka"|S1476|en:"CMA CGM Group fleet: CMA CGM Osaka"|S813|+2026-12-26T00:00:00Z/11
+Q85981109|P5006|"45179"|S854|"https://vesselregister.dnv.com/vesselregister/details/45179"|S1476|en:"DNV Vessel Register: CMA CGM OSAKA (IMO 9400291)"|S813|+2026-12-26T00:00:00Z/11
 Q761593|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454436/cma-cgm-marco-polo"|S1476|en:"CMA CGM Group fleet: CMA CGM Marco Polo"|S813|+2026-12-26T00:00:00Z/11
 Q761593|P8047|Q778|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454436/cma-cgm-marco-polo"|S1476|en:"CMA CGM Group fleet: CMA CGM Marco Polo"|S813|+2026-12-26T00:00:00Z/11
 Q761593|P2317|"C6EK8"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454436/cma-cgm-marco-polo"|S1476|en:"CMA CGM Group fleet: CMA CGM Marco Polo"|S813|+2026-12-26T00:00:00Z/11
@@ -4365,6 +4480,7 @@ Q83578120|P1093|111249|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/f
 -STATEMENT|Q83578120$250235FE-5D7F-456E-9932-BAA8BD769612
 Q83578120|P729|+2008-12-30T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9365805/cma-cgm-ivanhoe"|S1476|en:"CMA CGM Group fleet: CMA CGM Ivanhoe"|S813|+2026-12-26T00:00:00Z/11
 Q83578120|P176|Q483231|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9365805/cma-cgm-ivanhoe"|S1476|en:"CMA CGM Group fleet: CMA CGM Ivanhoe"|S813|+2026-12-26T00:00:00Z/11
+Q83578120|P5006|"G112726"|S854|"https://vesselregister.dnv.com/vesselregister/details/G112726"|S1476|en:"DNV Vessel Register: CMA CGM IVANHOE (IMO 9365805)"|S813|+2026-12-26T00:00:00Z/11
 Q18611010|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9261918/cma-cgm-fort-st-georges"|S1476|en:"CMA CGM Group fleet: CMA CGM Fort St Georges"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q18611010$1A12E37B-0703-4D5D-8E5F-2D0717634214
 Q18611010|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9261918/cma-cgm-fort-st-georges"|S1476|en:"CMA CGM Group fleet: CMA CGM Fort St Georges"|S813|+2026-12-26T00:00:00Z/11
@@ -4385,6 +4501,7 @@ Q83638316|P2261|27.4U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glan
 Q83638316|P1093|18327|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9323481/cma-cgm-abidjan"|S1476|en:"CMA CGM Group fleet: CMA CGM Abidjan"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q83638316$24828E86-DC6D-48D1-87E0-BB77F03D39A8
 Q83638316|P729|+2006-03-02T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9323481/cma-cgm-abidjan"|S1476|en:"CMA CGM Group fleet: CMA CGM Abidjan"|S813|+2026-12-26T00:00:00Z/11
+Q83638316|P5006|"G111120"|S854|"https://vesselregister.dnv.com/vesselregister/details/G111120"|S1476|en:"DNV Vessel Register: CMA CGM ABIDJAN (IMO 9323481)"|S813|+2026-12-26T00:00:00Z/11
 Q83490519|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632038/apl-esplanade"|S1476|en:"CMA CGM Group fleet: APL Esplanade"|S813|+2026-12-26T00:00:00Z/11
 Q83490519|P8047|Q334|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632038/apl-esplanade"|S1476|en:"CMA CGM Group fleet: APL Esplanade"|S813|+2026-12-26T00:00:00Z/11
 Q83490519|P2317|"S6LT4"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632038/apl-esplanade"|S1476|en:"CMA CGM Group fleet: APL Esplanade"|S813|+2026-12-26T00:00:00Z/11
@@ -4394,6 +4511,7 @@ Q83490519|P1093|152350|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/f
 -STATEMENT|Q83490519$0F3C2CD0-090A-45A5-AB09-C73AEC1315B2
 Q83490519|P729|+2014-04-10T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632038/apl-esplanade"|S1476|en:"CMA CGM Group fleet: APL Esplanade"|S813|+2026-12-26T00:00:00Z/11
 Q83490519|P176|Q489251|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632038/apl-esplanade"|S1476|en:"CMA CGM Group fleet: APL Esplanade"|S813|+2026-12-26T00:00:00Z/11
+Q83490519|P5006|"32177"|S854|"https://vesselregister.dnv.com/vesselregister/details/32177"|S1476|en:"DNV Vessel Register: APL ESPLANADE (IMO 9632038)"|S813|+2026-12-26T00:00:00Z/11
 Q137969868|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1028035/cma-cgm-notre-dame"|S1476|en:"CMA CGM Group fleet: CMA CGM Notre Dame"|S813|+2026-12-26T00:00:00Z/11
 Q137969868|P8047|Q142|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1028035/cma-cgm-notre-dame"|S1476|en:"CMA CGM Group fleet: CMA CGM Notre Dame"|S813|+2026-12-26T00:00:00Z/11
 Q137969868|P2317|"FPBN"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1028035/cma-cgm-notre-dame"|S1476|en:"CMA CGM Group fleet: CMA CGM Notre Dame"|S813|+2026-12-26T00:00:00Z/11
@@ -4810,6 +4928,7 @@ Q52377771|P1093|7702|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fle
 -STATEMENT|Q52377771$BB92F31C-813E-4005-A3F2-EC1D2FD1B79D
 Q52377771|P729|+2008-06-17T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9365972/cma-cgm-goya"|S1476|en:"CMA CGM Group fleet: CMA CGM Goya"|S813|+2026-12-26T00:00:00Z/11
 Q52377771|P571|+2008-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9365972/cma-cgm-goya"|S1476|en:"CMA CGM Group fleet: CMA CGM Goya"|S813|+2026-12-26T00:00:00Z/11
+Q52377771|P5006|"39464"|S854|"https://vesselregister.dnv.com/vesselregister/details/39464"|S1476|en:"DNV Vessel Register: CMA CGM GOYA (IMO 9365972)"|S813|+2026-12-26T00:00:00Z/11
 Q104379696|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839193/cma-cgm-rivoli"|S1476|en:"CMA CGM Group fleet: CMA CGM Rivoli"|S813|+2026-12-26T00:00:00Z/11
 Q104379696|P8047|Q142|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839193/cma-cgm-rivoli"|S1476|en:"CMA CGM Group fleet: CMA CGM Rivoli"|S813|+2026-12-26T00:00:00Z/11
 Q104379696|P2317|"FMNG"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839193/cma-cgm-rivoli"|S1476|en:"CMA CGM Group fleet: CMA CGM Rivoli"|S813|+2026-12-26T00:00:00Z/11
@@ -4864,6 +4983,7 @@ Q84260098|P1093|18123|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fl
 -STATEMENT|Q84260098$4DE2A507-B0EA-4499-B878-2E6CF86B07EC
 Q84260098|P729|+2008-12-19T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9357547/cma-cgm-saigon"|S1476|en:"CMA CGM Group fleet: CMA CGM Saigon"|S813|+2026-12-26T00:00:00Z/11
 Q84260098|P571|+2008-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9357547/cma-cgm-saigon"|S1476|en:"CMA CGM Group fleet: CMA CGM Saigon"|S813|+2026-12-26T00:00:00Z/11
+Q84260098|P5006|"G107385"|S854|"https://vesselregister.dnv.com/vesselregister/details/G107385"|S1476|en:"DNV Vessel Register: CMA CGM SAIGON (IMO 9357547)"|S813|+2026-12-26T00:00:00Z/11
 Q83642092|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9709219/cma-cgm-saint-laurent"|S1476|en:"CMA CGM Group fleet: CMA CGM Saint Laurent"|S813|+2026-12-26T00:00:00Z/11
 Q83642092|P8047|Q142|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9709219/cma-cgm-saint-laurent"|S1476|en:"CMA CGM Group fleet: CMA CGM Saint Laurent"|S813|+2026-12-26T00:00:00Z/11
 Q83642092|P2317|"FLVS"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9709219/cma-cgm-saint-laurent"|S1476|en:"CMA CGM Group fleet: CMA CGM Saint Laurent"|S813|+2026-12-26T00:00:00Z/11
@@ -4939,6 +5059,7 @@ LAST|P2261|27.2U11573|S854|"https://absrecord.eagle.org/#/absrecord/details"|S14
 LAST|P617|"654"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM GULF EXPRESS (IMO 9239874), class number 02269753"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|16916|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM GULF EXPRESS (IMO 9239874), class number 02269753"|S813|+2026-12-26T00:00:00Z/11
 LAST|P176|Q489195|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM GULF EXPRESS (IMO 9239874), class number 02269753"|S813|+2026-12-26T00:00:00Z/11
+LAST|P5006|"G142282"|S854|"https://vesselregister.dnv.com/vesselregister/details/G142282"|S1476|en:"DNV Vessel Register: CMA CGM GULF EXPRESS (IMO 9239874)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Mombasa"
 LAST|Den|"container ship"
@@ -5309,6 +5430,7 @@ LAST|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU
 LAST|P2317|"9HA5896"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM INNOVATION, call sign 9HA5896 (updated 2 May 2024)"|S577|+2024-05-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"256592000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM INNOVATION, call sign 9HA5896 (updated 2 May 2024)"|S577|+2024-05-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 LAST|P1448|en:"CMA CGM Innovation"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM INNOVATION, call sign 9HA5896 (updated 2 May 2024)"|S577|+2024-05-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P5006|"44043"|S854|"https://vesselregister.dnv.com/vesselregister/details/44043"|S1476|en:"DNV Vessel Register: CMA CGM INNOVATION (IMO 9951525)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Endurance"
 LAST|Den|"container ship"
@@ -5330,6 +5452,7 @@ LAST|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU
 LAST|P2317|"9HA5974"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM ENDURANCE, call sign 9HA5974 (updated 2 September 2024)"|S577|+2024-09-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"256788000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM ENDURANCE, call sign 9HA5974 (updated 2 September 2024)"|S577|+2024-09-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 LAST|P1448|en:"CMA CGM Endurance"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM ENDURANCE, call sign 9HA5974 (updated 2 September 2024)"|S577|+2024-09-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P5006|"44045"|S854|"https://vesselregister.dnv.com/vesselregister/details/44045"|S1476|en:"DNV Vessel Register: CMA CGM ENDURANCE (IMO 9951549)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Ambition"
 LAST|Den|"container ship"
@@ -5351,6 +5474,7 @@ LAST|P587|"256787000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|e
 LAST|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM AMBITION, call sign 9HA5973 (updated 5 August 2024)"|S577|+2024-08-05T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 LAST|P2317|"9HA5973"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM AMBITION, call sign 9HA5973 (updated 5 August 2024)"|S577|+2024-08-05T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 LAST|P1448|en:"CMA CGM Ambition"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM AMBITION, call sign 9HA5973 (updated 5 August 2024)"|S577|+2024-08-05T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P5006|"44048"|S854|"https://vesselregister.dnv.com/vesselregister/details/44048"|S1476|en:"DNV Vessel Register: CMA CGM AMBITION (IMO 9951551)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Salamanque"
 LAST|Den|"container ship"
@@ -5441,6 +5565,7 @@ LAST|P8047|Q142|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU
 LAST|P2317|"FMZV"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM FORT BOURBON, call sign FMZV (updated 12 June 2025)"|S577|+2025-06-12T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"228466800"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM FORT BOURBON, call sign FMZV (updated 12 June 2025)"|S577|+2025-06-12T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 LAST|P1448|en:"CMA CGM Fort Bourbon"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM FORT BOURBON, call sign FMZV (updated 12 June 2025)"|S577|+2025-06-12T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P5006|"44619"|S854|"https://vesselregister.dnv.com/vesselregister/details/44619"|S1476|en:"DNV Vessel Register: CMA CGM FORT BOURBON (IMO 9966752)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Fort James"
 LAST|Den|"container ship"
@@ -5462,6 +5587,7 @@ LAST|P8047|Q142|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU
 LAST|P2317|"FNAC"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM FORT JAMES, call sign FNAC (updated 12 June 2025)"|S577|+2025-06-12T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"228468900"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM FORT JAMES, call sign FNAC (updated 12 June 2025)"|S577|+2025-06-12T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 LAST|P1448|en:"CMA CGM Fort James"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM FORT JAMES, call sign FNAC (updated 12 June 2025)"|S577|+2025-06-12T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P5006|"44620"|S854|"https://vesselregister.dnv.com/vesselregister/details/44620"|S1476|en:"DNV Vessel Register: CMA CGM FORT JAMES (IMO 9966764)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Vendome"
 LAST|Den|"container ship"
@@ -5506,6 +5632,7 @@ LAST|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU
 LAST|P2317|"9HA6237"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM IRON, call sign 9HA6237 (updated 2 June 2025)"|S577|+2025-06-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"249369000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM IRON, call sign 9HA6237 (updated 2 June 2025)"|S577|+2025-06-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 LAST|P1448|en:"CMA CGM Iron"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM IRON, call sign 9HA6237 (updated 2 June 2025)"|S577|+2025-06-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P5006|"45782"|S854|"https://vesselregister.dnv.com/vesselregister/details/45782"|S1476|en:"DNV Vessel Register: CMA CGM IRON (IMO 9996678)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Cobalt"
 LAST|Den|"container ship"
@@ -5527,6 +5654,7 @@ LAST|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU
 LAST|P2317|"9HA6238"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM COBALT, call sign 9HA6238 (updated 2 September 2025)"|S577|+2025-09-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"249371000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM COBALT, call sign 9HA6238 (updated 2 September 2025)"|S577|+2025-09-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 LAST|P1448|en:"CMA CGM Cobalt"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM COBALT, call sign 9HA6238 (updated 2 September 2025)"|S577|+2025-09-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P5006|"45783"|S854|"https://vesselregister.dnv.com/vesselregister/details/45783"|S1476|en:"DNV Vessel Register: CMA CGM COBALT (IMO 9996680)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Argon"
 LAST|Den|"container ship"
@@ -5548,6 +5676,7 @@ LAST|P587|"249533000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|e
 LAST|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM ARGON, call sign 9HA6287 (updated 2 October 2025)"|S577|+2025-10-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 LAST|P2317|"9HA6287"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM ARGON, call sign 9HA6287 (updated 2 October 2025)"|S577|+2025-10-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 LAST|P1448|en:"CMA CGM Argon"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM ARGON, call sign 9HA6287 (updated 2 October 2025)"|S577|+2025-10-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P5006|"45784"|S854|"https://vesselregister.dnv.com/vesselregister/details/45784"|S1476|en:"DNV Vessel Register: CMA CGM ARGON (IMO 9996692)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Platinum"
 LAST|Den|"container ship"
@@ -5569,6 +5698,7 @@ LAST|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU
 LAST|P2317|"9HA6318"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM PLATINUM, call sign 9HA6318 (updated 1 July 2025)"|S577|+2025-07-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"249585000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM PLATINUM, call sign 9HA6318 (updated 1 July 2025)"|S577|+2025-07-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 LAST|P1448|en:"CMA CGM Platinum"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM PLATINUM, call sign 9HA6318 (updated 1 July 2025)"|S577|+2025-07-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P5006|"45785"|S854|"https://vesselregister.dnv.com/vesselregister/details/45785"|S1476|en:"DNV Vessel Register: CMA CGM PLATINUM (IMO 9996707)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Helium"
 LAST|Den|"container ship"
@@ -5590,6 +5720,7 @@ LAST|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU
 LAST|P2317|"9HA6383"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM HELIUM, call sign 9HA6383 (updated 6 January 2026)"|S577|+2026-01-06T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"249782000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM HELIUM, call sign 9HA6383 (updated 6 January 2026)"|S577|+2026-01-06T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 LAST|P1448|en:"CMA CGM Helium"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM HELIUM, call sign 9HA6383 (updated 6 January 2026)"|S577|+2026-01-06T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P5006|"45787"|S854|"https://vesselregister.dnv.com/vesselregister/details/45787"|S1476|en:"DNV Vessel Register: CMA CGM HELIUM (IMO 9996721)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Blue"
 LAST|Den|"container ship"
@@ -5654,6 +5785,7 @@ LAST|P571|+2026-09-04T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselre
 LAST|P617|"0208121"|S854|"https://vesselregister.dnv.com/vesselregister/details/78900"|S1476|en:"DNV Vessel Register: CMA CGM ATLANTIC (IMO 1093468)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2262|15.8U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/78900"|S1476|en:"DNV Vessel Register: CMA CGM ATLANTIC (IMO 1093468)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|79099|S854|"https://vesselregister.dnv.com/vesselregister/details/78900"|S1476|en:"DNV Vessel Register: CMA CGM ATLANTIC (IMO 1093468)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P5006|"78900"|S854|"https://vesselregister.dnv.com/vesselregister/details/78900"|S1476|en:"DNV Vessel Register: CMA CGM ATLANTIC (IMO 1093468)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Austral"
 LAST|Den|"container ship"
@@ -5781,6 +5913,7 @@ LAST|P617|"0208123"|S854|"https://vesselregister.dnv.com/vesselregister/details/
 LAST|P2261|45.6U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/107603"|S1476|en:"DNV Vessel Register: CMA CGM PACIFIC (IMO 1093482)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2262|15.8U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/107603"|S1476|en:"DNV Vessel Register: CMA CGM PACIFIC (IMO 1093482)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|79099|S854|"https://vesselregister.dnv.com/vesselregister/details/107603"|S1476|en:"DNV Vessel Register: CMA CGM PACIFIC (IMO 1093482)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P5006|"107603"|S854|"https://vesselregister.dnv.com/vesselregister/details/107603"|S1476|en:"DNV Vessel Register: CMA CGM PACIFIC (IMO 1093482)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Pantheon"
 LAST|Den|"container ship"
@@ -5919,6 +6052,7 @@ LAST|P176|Q483231|S854|"https://vesselregister.dnv.com/vesselregister/details/41
 LAST|P2261|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/41649"|S1476|en:"DNV Vessel Register: CMA CGM DIGNITY (IMO 9897779)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2262|16U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/41649"|S1476|en:"DNV Vessel Register: CMA CGM DIGNITY (IMO 9897779)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|150783|S854|"https://vesselregister.dnv.com/vesselregister/details/41649"|S1476|en:"DNV Vessel Register: CMA CGM DIGNITY (IMO 9897779)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P5006|"41649"|S854|"https://vesselregister.dnv.com/vesselregister/details/41649"|S1476|en:"DNV Vessel Register: CMA CGM DIGNITY (IMO 9897779)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Daytona"
 LAST|Den|"car carrier"
@@ -5960,6 +6094,7 @@ LAST|P2261|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/
 LAST|P2262|15.5U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/45792"|S1476|en:"DNV Vessel Register: CMA CGM COPPER (IMO 9996771)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|128060|S854|"https://vesselregister.dnv.com/vesselregister/details/45792"|S1476|en:"DNV Vessel Register: CMA CGM COPPER (IMO 9996771)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P137|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/45792"|S1476|en:"DNV Vessel Register: CMA CGM COPPER (IMO 9996771)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P5006|"45792"|S854|"https://vesselregister.dnv.com/vesselregister/details/45792"|S1476|en:"DNV Vessel Register: CMA CGM COPPER (IMO 9996771)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Carmen"
 LAST|Den|"container ship"
@@ -6092,6 +6227,7 @@ LAST|P176|Q489251|S854|"https://vesselregister.dnv.com/vesselregister/details/40
 LAST|P2261|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/40598"|S1476|en:"DNV Vessel Register: CMA CGM BALI (IMO 9867827)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2262|16U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/40598"|S1476|en:"DNV Vessel Register: CMA CGM BALI (IMO 9867827)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|150844|S854|"https://vesselregister.dnv.com/vesselregister/details/40598"|S1476|en:"DNV Vessel Register: CMA CGM BALI (IMO 9867827)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P5006|"40598"|S854|"https://vesselregister.dnv.com/vesselregister/details/40598"|S1476|en:"DNV Vessel Register: CMA CGM BALI (IMO 9867827)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Baikal"
 LAST|Den|"container ship"
@@ -6164,6 +6300,7 @@ LAST|P2043|366U11573|S854|"https://vesselregister.dnv.com/vesselregister/details
 LAST|P2261|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/40600"|S1476|en:"DNV Vessel Register: CMA CGM ARCTIC (IMO 9867841)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2262|16U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/40600"|S1476|en:"DNV Vessel Register: CMA CGM ARCTIC (IMO 9867841)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|150844|S854|"https://vesselregister.dnv.com/vesselregister/details/40600"|S1476|en:"DNV Vessel Register: CMA CGM ARCTIC (IMO 9867841)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P5006|"40600"|S854|"https://vesselregister.dnv.com/vesselregister/details/40600"|S1476|en:"DNV Vessel Register: CMA CGM ARCTIC (IMO 9867841)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Antigone"
 LAST|Den|"container ship"
@@ -6271,6 +6408,7 @@ LAST|P2261|43U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/
 LAST|P2262|15U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44047"|S1476|en:"DNV Vessel Register: CMA CGM ADVENTURE (IMO 9951575)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|73133|S854|"https://vesselregister.dnv.com/vesselregister/details/44047"|S1476|en:"DNV Vessel Register: CMA CGM ADVENTURE (IMO 9951575)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P137|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/44047"|S1476|en:"DNV Vessel Register: CMA CGM ADVENTURE (IMO 9951575)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P5006|"44047"|S854|"https://vesselregister.dnv.com/vesselregister/details/44047"|S1476|en:"DNV Vessel Register: CMA CGM ADVENTURE (IMO 9951575)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Zingaro"
 LAST|Den|"container ship"
@@ -6375,6 +6513,7 @@ LAST|P2262|15.5U11573|S854|"https://vesselregister.dnv.com/vesselregister/detail
 LAST|P1093|128060|S854|"https://vesselregister.dnv.com/vesselregister/details/45789"|S1476|en:"DNV Vessel Register: CMA CGM THORIUM (IMO 9996745)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/45789"|S1476|en:"DNV Vessel Register: CMA CGM THORIUM (IMO 9996745)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P137|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/45789"|S1476|en:"DNV Vessel Register: CMA CGM THORIUM (IMO 9996745)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P5006|"45789"|S854|"https://vesselregister.dnv.com/vesselregister/details/45789"|S1476|en:"DNV Vessel Register: CMA CGM THORIUM (IMO 9996745)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Taormina"
 LAST|Den|"container ship"
@@ -6431,6 +6570,7 @@ LAST|P176|Q489251|S854|"https://vesselregister.dnv.com/vesselregister/details/40
 LAST|P2261|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/40599"|S1476|en:"DNV Vessel Register: CMA CGM SYMI (IMO 9867839)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2262|16U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/40599"|S1476|en:"DNV Vessel Register: CMA CGM SYMI (IMO 9867839)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|150844|S854|"https://vesselregister.dnv.com/vesselregister/details/40599"|S1476|en:"DNV Vessel Register: CMA CGM SYMI (IMO 9867839)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P5006|"40599"|S854|"https://vesselregister.dnv.com/vesselregister/details/40599"|S1476|en:"DNV Vessel Register: CMA CGM SYMI (IMO 9867839)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Silverstone"
 LAST|Den|"car carrier"
@@ -6471,6 +6611,7 @@ LAST|P2261|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/
 LAST|P2262|15.5U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/45791"|S1476|en:"DNV Vessel Register: CMA CGM SILVER (IMO 9996769)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|128060|S854|"https://vesselregister.dnv.com/vesselregister/details/45791"|S1476|en:"DNV Vessel Register: CMA CGM SILVER (IMO 9996769)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P137|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/45791"|S1476|en:"DNV Vessel Register: CMA CGM SILVER (IMO 9996769)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P5006|"45791"|S854|"https://vesselregister.dnv.com/vesselregister/details/45791"|S1476|en:"DNV Vessel Register: CMA CGM SILVER (IMO 9996769)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Scandola"
 LAST|Den|"container ship"
@@ -6545,6 +6686,7 @@ LAST|P2043|366U11573|S854|"https://vesselregister.dnv.com/vesselregister/details
 LAST|P2261|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/43104"|S1476|en:"DNV Vessel Register: CMA CGM PRIDE (IMO 9924429)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2262|16U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/43104"|S1476|en:"DNV Vessel Register: CMA CGM PRIDE (IMO 9924429)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|150783|S854|"https://vesselregister.dnv.com/vesselregister/details/43104"|S1476|en:"DNV Vessel Register: CMA CGM PRIDE (IMO 9924429)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P5006|"43104"|S854|"https://vesselregister.dnv.com/vesselregister/details/43104"|S1476|en:"DNV Vessel Register: CMA CGM PRIDE (IMO 9924429)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Pointe-Noire"
 LAST|Den|"container ship"
@@ -6651,6 +6793,7 @@ LAST|P2261|43U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/
 LAST|P2262|15U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44046"|S1476|en:"DNV Vessel Register: CMA CGM PASSION (IMO 9951563)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|73133|S854|"https://vesselregister.dnv.com/vesselregister/details/44046"|S1476|en:"DNV Vessel Register: CMA CGM PASSION (IMO 9951563)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P137|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/44046"|S1476|en:"DNV Vessel Register: CMA CGM PASSION (IMO 9951563)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P5006|"44046"|S854|"https://vesselregister.dnv.com/vesselregister/details/44046"|S1476|en:"DNV Vessel Register: CMA CGM PASSION (IMO 9951563)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Paraty"
 LAST|Den|"container ship"
@@ -6725,6 +6868,7 @@ LAST|P2261|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/
 LAST|P2262|15.5U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/45790"|S1476|en:"DNV Vessel Register: CMA CGM OSMIUM (IMO 9996757)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|128060|S854|"https://vesselregister.dnv.com/vesselregister/details/45790"|S1476|en:"DNV Vessel Register: CMA CGM OSMIUM (IMO 9996757)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P137|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/45790"|S1476|en:"DNV Vessel Register: CMA CGM OSMIUM (IMO 9996757)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P5006|"45790"|S854|"https://vesselregister.dnv.com/vesselregister/details/45790"|S1476|en:"DNV Vessel Register: CMA CGM OSMIUM (IMO 9996757)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Nantong"
 LAST|Den|"container ship"
@@ -6777,6 +6921,7 @@ LAST|P2043|199.9U11573|S854|"https://vesselregister.dnv.com/vesselregister/detai
 LAST|P2261|38U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44005"|S1476|en:"DNV Vessel Register: CMA CGM MONACO (IMO 9946075)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2262|10U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44005"|S1476|en:"DNV Vessel Register: CMA CGM MONACO (IMO 9946075)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|71706|S854|"https://vesselregister.dnv.com/vesselregister/details/44005"|S1476|en:"DNV Vessel Register: CMA CGM MONACO (IMO 9946075)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P5006|"44005"|S854|"https://vesselregister.dnv.com/vesselregister/details/44005"|S1476|en:"DNV Vessel Register: CMA CGM MONACO (IMO 9946075)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Mercury"
 LAST|Den|"container ship"
@@ -6804,6 +6949,7 @@ LAST|P2261|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/
 LAST|P2262|15.5U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/45786"|S1476|en:"DNV Vessel Register: CMA CGM MERCURY (IMO 9996719)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|128060|S854|"https://vesselregister.dnv.com/vesselregister/details/45786"|S1476|en:"DNV Vessel Register: CMA CGM MERCURY (IMO 9996719)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P137|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/45786"|S1476|en:"DNV Vessel Register: CMA CGM MERCURY (IMO 9996719)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P5006|"45786"|S854|"https://vesselregister.dnv.com/vesselregister/details/45786"|S1476|en:"DNV Vessel Register: CMA CGM MERCURY (IMO 9996719)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Mercantour"
 LAST|Den|"container ship"
@@ -6859,6 +7005,7 @@ LAST|P2043|366U11573|S854|"https://vesselregister.dnv.com/vesselregister/details
 LAST|P2261|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/41651"|S1476|en:"DNV Vessel Register: CMA CGM LIBERTY (IMO 9897793)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2262|16U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/41651"|S1476|en:"DNV Vessel Register: CMA CGM LIBERTY (IMO 9897793)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|150783|S854|"https://vesselregister.dnv.com/vesselregister/details/41651"|S1476|en:"DNV Vessel Register: CMA CGM LIBERTY (IMO 9897793)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P5006|"41651"|S854|"https://vesselregister.dnv.com/vesselregister/details/41651"|S1476|en:"DNV Vessel Register: CMA CGM LIBERTY (IMO 9897793)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Legacy"
 LAST|Den|"container ship"
@@ -6886,6 +7033,7 @@ LAST|P2262|15U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/
 LAST|P1093|73133|S854|"https://vesselregister.dnv.com/vesselregister/details/44044"|S1476|en:"DNV Vessel Register: CMA CGM LEGACY (IMO 9951537)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/44044"|S1476|en:"DNV Vessel Register: CMA CGM LEGACY (IMO 9951537)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P137|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/44044"|S1476|en:"DNV Vessel Register: CMA CGM LEGACY (IMO 9951537)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P5006|"44044"|S854|"https://vesselregister.dnv.com/vesselregister/details/44044"|S1476|en:"DNV Vessel Register: CMA CGM LEGACY (IMO 9951537)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Le Mans"
 LAST|Den|"car carrier"
@@ -6985,6 +7133,7 @@ LAST|P617|"H3165"|S854|"https://vesselregister.dnv.com/vesselregister/details/41
 LAST|P176|Q483231|S854|"https://vesselregister.dnv.com/vesselregister/details/41650"|S1476|en:"DNV Vessel Register: CMA CGM INTEGRITY (IMO 9897781)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2262|16U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/41650"|S1476|en:"DNV Vessel Register: CMA CGM INTEGRITY (IMO 9897781)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|150783|S854|"https://vesselregister.dnv.com/vesselregister/details/41650"|S1476|en:"DNV Vessel Register: CMA CGM INTEGRITY (IMO 9897781)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P5006|"41650"|S854|"https://vesselregister.dnv.com/vesselregister/details/41650"|S1476|en:"DNV Vessel Register: CMA CGM INTEGRITY (IMO 9897781)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Indianapolis"
 LAST|Den|"car carrier"
@@ -7006,6 +7155,7 @@ LAST|P617|"W0300"|S854|"https://vesselregister.dnv.com/vesselregister/details/44
 LAST|P2261|38U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44065"|S1476|en:"DNV Vessel Register: CMA CGM INDIANAPOLIS (IMO 9953717)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2262|10U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44065"|S1476|en:"DNV Vessel Register: CMA CGM INDIANAPOLIS (IMO 9953717)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|71675|S854|"https://vesselregister.dnv.com/vesselregister/details/44065"|S1476|en:"DNV Vessel Register: CMA CGM INDIANAPOLIS (IMO 9953717)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P5006|"44065"|S854|"https://vesselregister.dnv.com/vesselregister/details/44065"|S1476|en:"DNV Vessel Register: CMA CGM INDIANAPOLIS (IMO 9953717)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Imagination"
 LAST|Den|"container ship"
@@ -7094,6 +7244,7 @@ LAST|P2262|15.5U11573|S854|"https://vesselregister.dnv.com/vesselregister/detail
 LAST|P1093|128060|S854|"https://vesselregister.dnv.com/vesselregister/details/45793"|S1476|en:"DNV Vessel Register: CMA CGM GOLD (IMO 9996783)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/45793"|S1476|en:"DNV Vessel Register: CMA CGM GOLD (IMO 9996783)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P137|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/45793"|S1476|en:"DNV Vessel Register: CMA CGM GOLD (IMO 9996783)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P5006|"45793"|S854|"https://vesselregister.dnv.com/vesselregister/details/45793"|S1476|en:"DNV Vessel Register: CMA CGM GOLD (IMO 9996783)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Fiordland"
 LAST|Den|"container ship"
