@@ -9,7 +9,6 @@ Ships already covered in next_quickstatements.txt are no longer listed.
 |---|---|---|---|
 | MY Farley Mowat | - | Transferred to Sea Shepherd Conservation Society ; Scrapped in Mazatlá | [Q24534712](https://en.wikipedia.org/wiki/MY_Farley_Mowat) |
 | USCGC Ahi | - | Decommissioned | [Q142171503](https://en.wikipedia.org/wiki/USCGC_Ahi) |
-| USCGC Blueberry | - | Sold 1976 | [Q136595463](https://en.wikipedia.org/wiki/USCGC_Blueberry) |
 | USCGC Chinook | - | Transferred to the Lebanese Navy, 2023  | [Q142210848](https://en.wikipedia.org/wiki/USCGC_Chinook) |
 | USCGC Cormorant | February 18, 2022 | Decommissioned (no citation)| [Q142294710](https://en.wikipedia.org/wiki/USCGC_Cormorant) |
 | United States lightship Nantucket | - | Museum ship | [Q2270033](https://en.wikipedia.org/wiki/United_States_lightship_Nantucket_%28LV-112%29) |
