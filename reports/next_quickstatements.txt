@@ -1744,6 +1744,129 @@ Q84262061|Lnb|"CMA CGM Mendelssohn"
 Q84262061|Anb|"«Lilly Schulte»"
 Q84262061|Lpap|"CMA CGM Mendelssohn"
 Q84262061|Apap|"Lilly Schulte"
+-STATEMENT|Q84264489$340C1AC4-8679-4AF7-8DF6-61A3F9A155CF
+-STATEMENT|Q84264489$86E63532-C6CA-42E0-8511-E0E33BF35D3C
+-STATEMENT|Q105765396$B62CF5C8-D8EB-4DC0-AA91-1C7EB40FC211
+-STATEMENT|Q105767913$C5B633DE-6981-4840-9233-934CA49856F4
+-STATEMENT|Q105767913$D55215EA-7723-4C7A-83D1-33AF13195D0B
+-STATEMENT|Q105767913$9736CEB6-1D12-45E8-BB1D-5775F43CC533
+-STATEMENT|Q84262120$FFFABA44-22F2-4499-8B29-82E527A57C7C
+-STATEMENT|Q84262120$EBA983CF-F454-479F-A657-62199D324ECC
+-STATEMENT|Q83642608$C6D18B5C-F75C-4708-87A1-ED2B8BD8693F
+-STATEMENT|Q83638031$8E720C28-A869-405C-950F-1434034E1B90
+-STATEMENT|Q83638031$71ADFC84-DFC8-4A84-980A-16C750F35A19
+-STATEMENT|Q104036003$2EEEA99F-36A9-47B4-85A4-38D152EFEAC8
+Q84264432|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SAN ANTONIO, call sign 9HA5576 (updated 4 July 2022)"|S813|+2026-12-26T00:00:00Z/11
+Q84264432|P2317|"9HA5576"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SAN ANTONIO, call sign 9HA5576 (updated 4 July 2022)"|S813|+2026-12-26T00:00:00Z/11
+Q84264432|P587|"229734000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SAN ANTONIO, call sign 9HA5576 (updated 4 July 2022)"|S813|+2026-12-26T00:00:00Z/11
+Q84264432|P1448|en:"CMA CGM San Antonio"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SAN ANTONIO, call sign 9HA5576 (updated 4 July 2022)"|S813|+2026-12-26T00:00:00Z/11
+Q84261029|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SUEZ, call sign 9HA4587 (updated 1 June 2023)"|S813|+2026-12-26T00:00:00Z/11
+Q84261029|P2317|"9HA4587"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SUEZ, call sign 9HA4587 (updated 1 June 2023)"|S813|+2026-12-26T00:00:00Z/11
+Q84261029|P1448|en:"CMA CGM Suez"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SUEZ, call sign 9HA4587 (updated 1 June 2023)"|S813|+2026-12-26T00:00:00Z/11
+Q84264489|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SYDNEY, call sign 9HA5567 (updated 3 October 2022)"|S813|+2026-12-26T00:00:00Z/11
+Q84264489|P2317|"9HA5567"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SYDNEY, call sign 9HA5567 (updated 3 October 2022)"|S813|+2026-12-26T00:00:00Z/11
+Q84264489|P587|"229699000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SYDNEY, call sign 9HA5567 (updated 3 October 2022)"|S813|+2026-12-26T00:00:00Z/11
+Q84264489|P1448|en:"CMA CGM Sydney"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SYDNEY, call sign 9HA5567 (updated 3 October 2022)"|S813|+2026-12-26T00:00:00Z/11
+Q105765396|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SAVANNAH, call sign 9HA5321 (updated 6 January 2026)"|S813|+2026-12-26T00:00:00Z/11
+Q105765396|P2317|"9HA5321"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SAVANNAH, call sign 9HA5321 (updated 6 January 2026)"|S813|+2026-12-26T00:00:00Z/11
+Q105765396|P587|"229282000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SAVANNAH, call sign 9HA5321 (updated 6 January 2026)"|S813|+2026-12-26T00:00:00Z/11
+Q105765396|P1448|en:"CMA CGM Savannah"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SAVANNAH, call sign 9HA5321 (updated 6 January 2026)"|S813|+2026-12-26T00:00:00Z/11
+Q84261344|P8047|Q668|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SEMARANG, call sign ATIP2 (updated 5 June 2026)"|S813|+2026-12-26T00:00:00Z/11
+Q84261344|P2317|"ATIP2"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SEMARANG, call sign ATIP2 (updated 5 June 2026)"|S813|+2026-12-26T00:00:00Z/11
+Q84261344|P587|"419002153"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SEMARANG, call sign ATIP2 (updated 5 June 2026)"|S813|+2026-12-26T00:00:00Z/11
+Q84261344|P1448|en:"CMA CGM Semarang"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SEMARANG, call sign ATIP2 (updated 5 June 2026)"|S813|+2026-12-26T00:00:00Z/11
+Q83638036|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM TITAN, call sign 9HA2146 (updated 1 July 2026)"|S813|+2026-12-26T00:00:00Z/11
+Q83638036|P2317|"9HA2146"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM TITAN, call sign 9HA2146 (updated 1 July 2026)"|S813|+2026-12-26T00:00:00Z/11
+Q83638036|P587|"248052000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM TITAN, call sign 9HA2146 (updated 1 July 2026)"|S813|+2026-12-26T00:00:00Z/11
+Q83638036|P1448|mul:"CMA CGM Titan"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM TITAN, call sign 9HA2146 (updated 1 July 2026)"|S813|+2026-12-26T00:00:00Z/11
+Q86059980|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SURABAYA, call sign 9HA5723 (updated 1 October 2026)"|S813|+2026-12-26T00:00:00Z/11
+Q86059980|P2317|"9HA5723"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SURABAYA, call sign 9HA5723 (updated 1 October 2026)"|S813|+2026-12-26T00:00:00Z/11
+Q86059980|P587|"256170000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SURABAYA, call sign 9HA5723 (updated 1 October 2026)"|S813|+2026-12-26T00:00:00Z/11
+Q86059980|P1448|en:"CMA CGM Surabaya"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SURABAYA, call sign 9HA5723 (updated 1 October 2026)"|S813|+2026-12-26T00:00:00Z/11
+Q83638082|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SAMSON, call sign 9HA2907 (updated 2 May 2025)"|S813|+2026-12-26T00:00:00Z/11
+Q83638082|P2317|"9HA2907"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SAMSON, call sign 9HA2907 (updated 2 May 2025)"|S813|+2026-12-26T00:00:00Z/11
+Q83638082|P587|"256687000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SAMSON, call sign 9HA2907 (updated 2 May 2025)"|S813|+2026-12-26T00:00:00Z/11
+Q83638082|P1448|mul:"CMA CGM Samson"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SAMSON, call sign 9HA2907 (updated 2 May 2025)"|S813|+2026-12-26T00:00:00Z/11
+Q105767913|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM TITUS, call sign 9HA6097 (updated 2 December 2024)"|S813|+2026-12-26T00:00:00Z/11
+Q105767913|P2317|"9HA6097"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM TITUS, call sign 9HA6097 (updated 2 December 2024)"|S813|+2026-12-26T00:00:00Z/11
+Q105767913|P587|"249075000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM TITUS, call sign 9HA6097 (updated 2 December 2024)"|S813|+2026-12-26T00:00:00Z/11
+Q105767913|P1448|en:"CMA CGM Titus"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM TITUS, call sign 9HA6097 (updated 2 December 2024)"|S813|+2026-12-26T00:00:00Z/11
+Q84262120|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM TARRAGONA, call sign 9HA5743 (updated 2 November 2026)"|S813|+2026-12-26T00:00:00Z/11
+Q84262120|P2317|"9HA5743"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM TARRAGONA, call sign 9HA5743 (updated 2 November 2026)"|S813|+2026-12-26T00:00:00Z/11
+Q84262120|P587|"256208000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM TARRAGONA, call sign 9HA5743 (updated 2 November 2026)"|S813|+2026-12-26T00:00:00Z/11
+Q84262120|P1448|en:"CMA CGM Tarragona"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM TARRAGONA, call sign 9HA5743 (updated 2 November 2026)"|S813|+2026-12-26T00:00:00Z/11
+Q84262120|Len|"CMA CGM Tarragona"
+Q84262120|Aen|"Zim Tarragona"
+Q84262120|Lnb|"CMA CGM Tarragona"
+Q84262120|Anb|"Zim Tarragona"
+Q84262120|Lpap|"CMA CGM Tarragona"
+Q84262120|Apap|"Zim Tarragona"
+Q83642608|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM TOKYO, call sign 9HA6141 (updated 3 March 2025)"|S813|+2026-12-26T00:00:00Z/11
+Q83642608|P2317|"9HA6141"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM TOKYO, call sign 9HA6141 (updated 3 March 2025)"|S813|+2026-12-26T00:00:00Z/11
+Q83642608|P587|"249172000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM TOKYO, call sign 9HA6141 (updated 3 March 2025)"|S813|+2026-12-26T00:00:00Z/11
+Q83642608|P1448|en:"CMA CGM Tokyo"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM TOKYO, call sign 9HA6141 (updated 3 March 2025)"|S813|+2026-12-26T00:00:00Z/11
+Q83638031|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM VOLTAIRE, call sign 9HA5622 (updated 1 October 2026)"|S813|+2026-12-26T00:00:00Z/11
+Q83638031|P2317|"9HA5622"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM VOLTAIRE, call sign 9HA5622 (updated 1 October 2026)"|S813|+2026-12-26T00:00:00Z/11
+Q83638031|P587|"229877000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM VOLTAIRE, call sign 9HA5622 (updated 1 October 2026)"|S813|+2026-12-26T00:00:00Z/11
+Q83638031|P1448|en:"CMA CGM Voltaire"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM VOLTAIRE, call sign 9HA5622 (updated 1 October 2026)"|S813|+2026-12-26T00:00:00Z/11
+Q83638031|Len|"CMA CGM Voltaire"
+Q83638031|Aen|"Maersk Langkloof"
+Q124067568|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM TAGE, call sign 9HA3777 (updated 1 June 2021)"|S813|+2026-12-26T00:00:00Z/11
+Q124067568|P2317|"9HA3777"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM TAGE, call sign 9HA3777 (updated 1 June 2021)"|S813|+2026-12-26T00:00:00Z/11
+Q124067568|P587|"229988000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM TAGE, call sign 9HA3777 (updated 1 June 2021)"|S813|+2026-12-26T00:00:00Z/11
+Q124067568|P1448|en:"CMA CGM Tage"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM TAGE, call sign 9HA3777 (updated 1 June 2021)"|S813|+2026-12-26T00:00:00Z/11
+Q101922824|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM URAL, call sign 9HA3845 (updated 1 September 2026)"|S813|+2026-12-26T00:00:00Z/11
+Q101922824|P2317|"9HA3845"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM URAL, call sign 9HA3845 (updated 1 September 2026)"|S813|+2026-12-26T00:00:00Z/11
+Q101922824|P587|"256163000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM URAL, call sign 9HA3845 (updated 1 September 2026)"|S813|+2026-12-26T00:00:00Z/11
+Q101922824|P1448|en:"CMA CGM Ural"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM URAL, call sign 9HA3845 (updated 1 September 2026)"|S813|+2026-12-26T00:00:00Z/11
+Q104036003|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM YUKON, call sign 9HA5844 (updated 1 October 2026)"|S813|+2026-12-26T00:00:00Z/11
+Q104036003|P2317|"9HA5844"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM YUKON, call sign 9HA5844 (updated 1 October 2026)"|S813|+2026-12-26T00:00:00Z/11
+Q104036003|P587|"256449000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM YUKON, call sign 9HA5844 (updated 1 October 2026)"|S813|+2026-12-26T00:00:00Z/11
+Q104036003|P1448|en:"CMA CGM Yukon"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM YUKON, call sign 9HA5844 (updated 1 October 2026)"|S813|+2026-12-26T00:00:00Z/11
+Q104036003|Lde|"CMA CGM Yukon"
+Q104036003|Ade|"Cosco Shipping Panama"
+Q104036003|Len|"CMA CGM Yukon"
+Q104036003|Aen|"Cosco Shipping Panama"
+Q104036003|Lnb|"CMA CGM Yukon"
+Q104036003|Anb|"Cosco Shipping Panama"
+Q104036003|Lpap|"CMA CGM Yukon"
+Q104036003|Apap|"Cosco Shipping Panama"
+Q107073206|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM WHITE, call sign 9HA6163 (updated 3 March 2025)"|S813|+2026-12-26T00:00:00Z/11
+Q107073206|P2317|"9HA6163"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM WHITE, call sign 9HA6163 (updated 3 March 2025)"|S813|+2026-12-26T00:00:00Z/11
+Q107073206|P587|"249203000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM WHITE, call sign 9HA6163 (updated 3 March 2025)"|S813|+2026-12-26T00:00:00Z/11
+Q107073206|P1448|en:"CMA CGM White"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM WHITE, call sign 9HA6163 (updated 3 March 2025)"|S813|+2026-12-26T00:00:00Z/11
+Q107073206|Len|"CMA CGM White"
+Q107073206|Aen|"Seatrade White"
+Q109061900|P8047|Q142|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM TROCADERO, call sign FMOL (updated 12 July 2022)"|S813|+2026-12-26T00:00:00Z/11
+Q109061900|P2317|"FMOL"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM TROCADERO, call sign FMOL (updated 12 July 2022)"|S813|+2026-12-26T00:00:00Z/11
+Q109061900|P587|"228402900"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM TROCADERO, call sign FMOL (updated 12 July 2022)"|S813|+2026-12-26T00:00:00Z/11
+Q109061900|P1448|en:"CMA CGM Trocadero"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM TROCADERO, call sign FMOL (updated 12 July 2022)"|S813|+2026-12-26T00:00:00Z/11
+Q110471341|P8047|Q142|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SORBONNE, call sign FMPF (updated 12 July 2022)"|S813|+2026-12-26T00:00:00Z/11
+Q110471341|P2317|"FMPF"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SORBONNE, call sign FMPF (updated 12 July 2022)"|S813|+2026-12-26T00:00:00Z/11
+Q110471341|P587|"228038360"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SORBONNE, call sign FMPF (updated 12 July 2022)"|S813|+2026-12-26T00:00:00Z/11
+Q110471341|P1448|en:"CMA CGM Sorbonne"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SORBONNE, call sign FMPF (updated 12 July 2022)"|S813|+2026-12-26T00:00:00Z/11
+Q136745445|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM TIGA, call sign 9HA6252 (updated 2 October 2025)"|S813|+2026-12-26T00:00:00Z/11
+Q136745445|P2317|"9HA6252"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM TIGA, call sign 9HA6252 (updated 2 October 2025)"|S813|+2026-12-26T00:00:00Z/11
+Q136745445|P587|"249400000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM TIGA, call sign 9HA6252 (updated 2 October 2025)"|S813|+2026-12-26T00:00:00Z/11
+Q136745445|P1448|en:"CMA CGM Tiga"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM TIGA, call sign 9HA6252 (updated 2 October 2025)"|S813|+2026-12-26T00:00:00Z/11
+Q134561444|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM TIVOLI, call sign 9HA6016 (updated 2 July 2024)"|S813|+2026-12-26T00:00:00Z/11
+Q134561444|P2317|"9HA6016"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM TIVOLI, call sign 9HA6016 (updated 2 July 2024)"|S813|+2026-12-26T00:00:00Z/11
+Q134561444|P587|"256883000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM TIVOLI, call sign 9HA6016 (updated 2 July 2024)"|S813|+2026-12-26T00:00:00Z/11
+Q134561444|P1448|en:"CMA CGM Tivoli"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM TIVOLI, call sign 9HA6016 (updated 2 July 2024)"|S813|+2026-12-26T00:00:00Z/11
+Q134822879|P8047|Q334|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SEINE, call sign 9VDH9 (updated 20 October 2026)"|S813|+2026-12-26T00:00:00Z/11
+Q134822879|P2317|"9VDH9"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SEINE, call sign 9VDH9 (updated 20 October 2026)"|S813|+2026-12-26T00:00:00Z/11
+Q134822879|P587|"563254200"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SEINE, call sign 9VDH9 (updated 20 October 2026)"|S813|+2026-12-26T00:00:00Z/11
+Q134822879|P1448|en:"CMA CGM Seine"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SEINE, call sign 9VDH9 (updated 20 October 2026)"|S813|+2026-12-26T00:00:00Z/11
+Q84266016|P587|"563193300"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM GUARANI, call sign S6HU6 (updated 20 October 2026)"|S813|+2026-12-26T00:00:00Z/11
+Q84264166|P587|"248473000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM JACQUES JOSEPH, call sign 9HA4667 (updated 2 May 2024)"|S813|+2026-12-26T00:00:00Z/11
+Q84264166|P2317|"9HA4667"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM JACQUES JOSEPH, call sign 9HA4667 (updated 2 May 2024)"|S813|+2026-12-26T00:00:00Z/11
+Q84264166|P1448|en:"CMA CGM Jacques Joseph"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM JACQUES JOSEPH, call sign 9HA4667 (updated 2 May 2024)"|S813|+2026-12-26T00:00:00Z/11
+Q142289146|P587|"228503600"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM ORSAY, call sign FPCY (updated 19 August 2026)"|S813|+2026-12-26T00:00:00Z/11
+Q142289146|P2317|"FPCY"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM ORSAY, call sign FPCY (updated 19 August 2026)"|S813|+2026-12-26T00:00:00Z/11
+Q142289146|P8047|Q142|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM ORSAY, call sign FPCY (updated 19 August 2026)"|S813|+2026-12-26T00:00:00Z/11
+Q142289146|P1448|en:"CMA CGM Orsay"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM ORSAY, call sign FPCY (updated 19 August 2026)"|S813|+2026-12-26T00:00:00Z/11
+Q142289146|Lmul|"CMA CGM Orsay"
+Q142289146|Len|"CMA CGM Orsay"
 CREATE
 LAST|Len|"APL Saipan"
 LAST|Den|"container ship"
@@ -1814,6 +1937,10 @@ LAST|P137|Q1023867|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S14
 LAST|P1448|en:"CMA CGM Sinnamary"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P8047|Q142|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P532|Q23482|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q142|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SINNAMARY, call sign FMON (updated 14 July 2021)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"FMON"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SINNAMARY, call sign FMON (updated 14 July 2021)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P587|"228403700"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SINNAMARY, call sign FMON (updated 14 July 2021)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"CMA CGM Sinnamary"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SINNAMARY, call sign FMON (updated 14 July 2021)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Zephyr"
 LAST|Den|"container ship"
@@ -1825,6 +1952,10 @@ LAST|P8047|Q233|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US 
 LAST|P2317|"9HA5465"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM ZEPHYR (IMO 9882487)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P2261|51.0U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM ZEPHYR (IMO 9882487)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P571|+2021-00-00T00:00:00Z/9|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM ZEPHYR (IMO 9882487)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM ZEPHYR, call sign 9HA5465 (updated 1 February 2022)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9HA5465"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM ZEPHYR, call sign 9HA5465 (updated 1 February 2022)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P587|"229321000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM ZEPHYR, call sign 9HA5465 (updated 1 February 2022)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"CMA CGM Zephyr"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM ZEPHYR, call sign 9HA5465 (updated 1 February 2022)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Osiris"
 LAST|Den|"container ship"
@@ -2073,6 +2204,10 @@ LAST|P137|Q1023867|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S14
 LAST|P1448|en:"CMA CGM Sintra"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P8047|Q233|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P532|Q23800|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SINTRA, call sign 9HA6139 (updated 3 March 2025)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9HA6139"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SINTRA, call sign 9HA6139 (updated 3 March 2025)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P587|"249166000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SINTRA, call sign 9HA6139 (updated 3 March 2025)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"CMA CGM Sintra"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SINTRA, call sign 9HA6139 (updated 3 March 2025)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Fort Bourbon"
 LAST|Den|"container ship"
@@ -2124,6 +2259,10 @@ LAST|P137|Q1023867|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S14
 LAST|P1448|en:"CMA CGM Vendome"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P8047|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P532|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM VENDOME, call sign 9V6479 (updated 20 October 2026)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9V6479"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM VENDOME, call sign 9V6479 (updated 20 October 2026)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P587|"563294600"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM VENDOME, call sign 9V6479 (updated 20 October 2026)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"CMA CGM Vendome"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM VENDOME, call sign 9V6479 (updated 20 October 2026)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Iron"
 LAST|Den|"container ship"

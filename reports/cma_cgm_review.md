@@ -4,18 +4,18 @@ Scope is the spider's: CMA CGM, APL and Mercosul Line.
 
 ## The batch: `next_quickstatements.txt`
 
-2231 commands:
+2370 commands:
 
 - **123 existing ships** get CMA CGM as operator.
 - **31 new items** are created for ships with no Wikidata item found by IMO number or name.
 - **Ship details** are filled in where an item lacked them and a citable source had them (see below).
-- **241 statements are removed** where a sourced fact disagrees with an unsourced one: 54 ports of registry, 58 flags, 66 call signs, 26 MMSI numbers, 12 operators, 9 lengths, 7 gross tonnages, 4 official names, 4 draughts, 1 yard number. One of the flags is "Nazism" on CMA CGM Jacques Saadé (Q103459981).
+- **253 statements are removed** where a sourced fact disagrees with an unsourced one: 54 ports of registry, 62 flags, 71 call signs, 29 MMSI numbers, 12 operators, 9 lengths, 7 gross tonnages, 4 official names, 4 draughts, 1 yard number. One of the flags is "Nazism" on CMA CGM Jacques Saadé (Q103459981).
 - **Labels** replace "IMO 1234567" placeholders and old names, and the old names are kept as aliases.
 - **No ranks** are set. No preferred statement on these items was in the way, so none is changed.
 
 The preview changes the current flag of 50 existing ships and gives 17 ships a first one.
 
-**Sources:** 1622 lines carry a reference. The rest create items, set labels, aliases and descriptions, or remove statements.
+**Sources:** 1729 lines carry a reference. The rest create items, set labels, aliases and descriptions, or remove statements.
 
 Lint passes with no errors. The preview shows no failing lines. It does report four items with two flags and no end date, which is expected from the rule below. It ran against item copies taken earlier on 25 December; a query showed none of the cached items had changed since.
 
@@ -91,18 +91,18 @@ Sources are the DNV Vessel Register, US Coast Guard PSIX, EU MRV, ITU MARS, and 
 |---|---|---|
 | Date built | 109 | 99 |
 | Beam | 110 | 79 |
-| Official name | 100 | 17 |
+| Official name | 106 | 11 |
 | Owner (only where it is CMA CGM) | 53 | 140 |
 | Port of registry | 44 | 9 |
 | Yard number | 42 | 76 |
-| Call sign | 45 | 15 |
+| Call sign | 51 | 6 |
 | Length | 15 | 28 |
 | Draught | 18 | not counted |
 | Gross tonnage | 10 | 31 |
 | Builder | 10 | 54 |
-| MMSI | 113 | 29 |
+| MMSI | 136 | 6 |
 
-- **MMSI:** 113 from the ITU register (MARS). It refused further requests (HTTP 403) several times, so the rest are in [Ships to look up on ITU](#ships-to-look-up-on-itu). A US record from 2022 for APL Saipan is left out, and so are UK records from 2018 where a Malta one exists: those numbers are probably obsolete.
+- **MMSI:** 136 from the ITU register (MARS). It refused further requests (HTTP 403) several times, so the rest are in [Ships to look up on ITU](#ships-to-look-up-on-itu). A US record from 2022 for APL Saipan is left out, and so are UK records from 2018 where a Malta one exists: those numbers are probably obsolete.
 - **Container capacity (TEU)** was not found in these sources and is not filled.
 - **Owner:** single-ship and leasing companies are not added.
 - **Bureau Veritas** was not used: its search needs a key from its own web page. Its ships rely on the Coast Guard and EU records.
@@ -128,9 +128,8 @@ This is not the whole fleet. CMA CGM runs about 700 ships.
 - **Ships that did not call in Europe** in 2025 under a CMA company, and recent deliveries.
 - **Mercosul Line and most APL ships** outside the EU report.
 - **Out-of-date flags:** see the last section.
-- **CMA CGM Orsay** (1028059, Q142289146) is still labelled "IMO 1028059". I had only a tracker for the name.
 
-**Seen on ITU but not in this batch** (pages 1–25 of 31 of a `CMA CGM` name search; I found no matching item in the ones I hold, and have not searched Wikidata for them):
+**Seen on ITU but not in this batch** (all 31 pages of a `CMA CGM` name search; I found no matching item in the ones I hold, and have not searched Wikidata for them):
 
 | Ship | IMO | Call sign | MMSI | Flag | ITU updated |
 |---|---|---|---|---|---|
@@ -314,18 +313,66 @@ This is not the whole fleet. CMA CGM runs about 700 ships.
 | CMA CGM Rossini | 9280639 | 9HA5347 | 215880000 | Malta | 1 October 2026 |
 | CMA CGM Sainte Anne | – | FNAD | 228469600 | France | 12 June 2025 |
 | CMA CGM Sambhar | 9295969 | 9HA5224 | 215648000 | Malta | 1 March 2022 |
+| CMA CGM Santos | – | PU7596 | 710033540 | Brazil | 19 June 2025 |
+| CMA CGM Sao Paulo | 9938274 | 9HA5981 | 256808000 | Malta | 3 February 2025 |
+| CMA CGM Scandola | 9859129 | 9HA5325 | 215839000 | Malta | 6 January 2026 |
+| CMA CGM Seattle | 9290098 | 9HA5642 | 229955000 | Malta | 1 October 2026 |
+| CMA CGM Shakespeare | 9780653 | MRVG6 | 232060242 | United Kingdom | 18 February 2026 |
+| CMA CGM Shanghai | 9295220 | 9HA6056 | 256995000 | Malta | 1 November 2024 |
+| CMA CGM Silver | 9996769 | 9HA6492 | 248051000 | Malta | 4 May 2026 |
+| CMA CGM Silverstone | 9953793 | 9HA5998 | 256854000 | Malta | 4 May 2026 |
+| CMA CGM Spirit | 9372860 | 9HA6339 | 249648000 | Malta | 1 July 2026 |
+| CMA CGM Spring | 9308027 | 9HA6473 | 248007000 | Malta | 2 March 2026 |
+| CMA CGM Swordfish | 9331000 | 9HA4988 | 215159000 | Malta | 1 November 2024 |
+| CMA CGM Symi | 9867839 | 9HA5600 | 229779000 | Malta | 6 January 2026 |
+| CMA CGM Syracuse | 9977751 | FNYM | 228479800 | France | 15 December 2026 |
+| CMA CGM T. Jefferson | 9780861 | 9HA4970 | 215126000 | Malta | 1 August 2022 |
+| CMA CGM T. Roosevelt | 9780873 | 9HA5029 | 215251000 | Malta | 5 January 2022 |
+| CMA CGM Tancredi | 9436355 | 9HA2837 | 256300000 | Malta | 2 September 2025 |
+| CMA CGM Tanger | 9259836 | CQAB7 | 255806129 | Portugal (Madeira) | 28 October 2026 |
+| CMA CGM Tanya | 9722704 | 9HA4199 | 249324000 | Malta | 1 February 2024 |
+| CMA CGM Taormina | 9977749 | FNYN | 228479900 | France | 15 December 2026 |
+| CMA CGM Tarpon | 9331012 | 9HA5004 | 215187000 | Malta | 1 September 2021 |
+| CMA CGM Tenere | 9859117 | 9HA5273 | 215765000 | Malta | 1 October 2026 |
+| CMA CGM Thalassa | 9356294 | 9HA5230 | 215657000 | Malta | 2 November 2026 |
+| CMA CGM Thames | 9674567 | 9HA3851 | 256213000 | Malta | 2 June 2022 |
+| CMA CGM Thorium | 9996745 | 9HA6420 | 249880000 | Malta | 2 March 2026 |
+| CMA CGM Tigris | 9705067 | 9HA3801 | 256062000 | Malta | 2 December 2021 |
+| CMA CGM Tosca | 9299783 | 9HA5986 | 256824000 | Malta | 1 November 2024 |
+| CMA CGM Unity | 9897767 | 9HA5479 | 229389000 | Malta | 6 January 2026 |
+| CMA CGM Valencia | 9322358 | 9HA5894 | 256590000 | Malta | 2 September 2024 |
+| CMA CGM Valparaiso | 9294185 | 9HA5559 | 229684000 | Malta | 1 November 2023 |
+| CMA CGM Vasco De Gama | 9706889 | 9HA4993 | 215173000 | Malta | 3 August 2026 |
+| CMA CGM Vela | 9354923 | 9HA5500 | 229457000 | Malta | 1 November 2024 |
+| CMA CGM Vela | – | CQIK3 | 255805983 | Portugal (Madeira) | 28 October 2026 |
+| CMA CGM Ventania | 9376907 | CQAH9 | 255806179 | Portugal (Madeira) | 28 October 2026 |
+| CMA CGM Ventania | – | PU4888 | 710003876 | Brazil | 19 June 2025 |
+| CMA CGM Veracruz | 9418377 | 9HA5509 | 229479000 | Malta | 2 December 2024 |
+| CMA CGM Veracruz | – | PU7643 | 710033550 | Brazil | 19 June 2025 |
+| CMA CGM Verdi | 9331165 | 9HA5692 | 256095000 | Malta | 3 August 2026 |
+| CMA CGM Vila Do Conde | 9434929 | ATHJ2 | 419002121 | India | 8 May 2026 |
+| CMA CGM Virginia | 9351139 | 9HA4990 | 215165000 | Malta | 1 August 2023 |
+| CMA CGM Visby | 9961324 | 9HA6072 | 249030000 | Malta | 2 September 2024 |
+| CMA CGM Vitoria | 9434905 | ATDQ2 | 419002023 | India | 1 May 2025 |
+| CMA CGM Volga | 9705081 | 9HA3846 | 256169000 | Malta | 3 April 2023 |
+| CMA CGM White Shark | 9317975 | 9HA5021 | 215230000 | Malta | 2 September 2025 |
+| CMA CGM Wisdom | 9952830 | 9HA5999 | 256852000 | Malta | 3 January 2025 |
+| CMA CGM Xiamen | 9400069 | 9HA4648 | 248411000 | Malta | 3 February 2026 |
+| CMA CGM Zanzibar | 9367827 | 9HA5637 | 229917000 | Malta | 3 April 2023 |
+| CMA CGM Zheng He | 9706906 | 9HA5009 | 215199000 | Malta | 2 November 2026 |
+| CMA CGM Zingaro | 9926192 | CQ2153 | 255915695 | Portugal (Madeira) | 28 October 2026 |
 
 A sensible next batch is the chartered ships, starting with Seaspan, Costamare, Danaos, Global Ship Lease, MPC and Euroseas.
 
 ## Gaps ship by ship
 
-159 of the 208 ships are missing something, rest on a weak single source, or both.
+155 of the 208 ships are missing something, rest on a weak single source, or both.
 
 ### Where to look
 
 | Gap | Ships missing it | Possible sources | Access |
 |---|---|---|---|
-| MMSI | 29 | [Equasis](https://www.equasis.org), [IMO GISIS](https://gisis.imo.org), [ITU MARS](https://www.itu.int/mmsapp/ShipStation/list) | Equasis and GISIS need your login. Search MARS in your browser, by call sign |
+| MMSI | 6 | [Equasis](https://www.equasis.org), [IMO GISIS](https://gisis.imo.org), [ITU MARS](https://www.itu.int/mmsapp/ShipStation/list) | Equasis and GISIS need your login. Search MARS in your browser, by call sign |
 | Call sign | 32 | Equasis, ITU MARS, the ship's class register | As above |
 | Owner | 140 | Equasis registered owner, CMA CGM releases | Login. Leave out single-ship and leasing companies |
 | Build date, size, tonnage | 16 build date, 82 beam, 19 length, 32 tonnage | [Bureau Veritas](https://marine-offshore.bureauveritas.com/bv-fleet), [Lloyd's Register](https://www.lr.org), [ABS](https://ww2.eagle.org), [ClassNK](https://www.classnk.or.jp), [RINA](https://www.rina.org); Equasis names the class society | Mostly browser search |
@@ -419,7 +466,7 @@ Ships where DNV names a CMA CGM company as owner or manager are not listed for o
 | CMA CGM Hermes | 9882499 | Q141255687 | owner, build date, yard no., builder, tonnage, length | operator, size or build year | USCG |
 | CMA CGM Iron | 9996678 | new | owner | – | DNV |
 | CMA CGM Jacques Cartier | 9454450 | Q5012848 | owner, yard no. | operator, size or build year | USCG |
-| CMA CGM Jacques Joseph | 9729104 | Q84264166 | MMSI, owner, beam, yard no., official name | – | DNV |
+| CMA CGM Jacques Joseph | 9729104 | Q84264166 | owner, beam, yard no. | – | DNV |
 | CMA CGM Jacques Saadé | 9839179 | Q103459981 | owner, beam, builder | operator | neither |
 | CMA CGM Jean Gabriel | 9729128 | Q84264173 | owner | – | DNV |
 | CMA CGM Jean Mermoz | 9776420 | Q83493152 | owner, beam | operator | neither |
@@ -446,7 +493,7 @@ Ships where DNV names a CMA CGM company as owner or manager are not listed for o
 | CMA CGM Nador | 9396696 | Q83490730 | owner, beam | operator | neither |
 | CMA CGM Neva | 9745548 | Q84264223 | owner, builder | – | DNV |
 | CMA CGM Niagara | 9722675 | Q83492904 | owner, yard no. | operator, size or build year | USCG |
-| CMA CGM ORSAY | 1028059 | Q142289146 | MMSI, owner, beam, yard no., official name, call sign | – | USCG |
+| CMA CGM ORSAY | 1028059 | Q142289146 | owner, beam, yard no. | – | USCG |
 | CMA CGM Osiris | 9882504 | new | owner, build date, beam, yard no., builder, tonnage, length | operator | USCG |
 | CMA CGM Palais Royal | 9839181 | Q104379694 | owner, beam, builder | operator | neither |
 | CMA CGM Platinum | 9996707 | new | owner | – | DNV |
@@ -460,21 +507,21 @@ Ships where DNV names a CMA CGM company as owner or manager are not listed for o
 | CMA CGM Saint Laurent | 9709219 | Q83642092 | owner, beam, yard no. | operator | USCG |
 | CMA CGM Salamanque | 9961348 | new | owner, build date, beam, yard no., builder, tonnage, length | operator | neither |
 | CMA CGM Samson | 9436379 | Q83638082 | owner, builder | – | DNV |
-| CMA CGM Seine | 9987196 | Q134822879 | MMSI, owner, beam, call sign | operator, flag | neither |
-| CMA CGM Sinnamary | 9845673 | new | MMSI, owner, build date, beam, yard no., builder, call sign, tonnage, length | operator, flag | neither |
-| CMA CGM Sintra | 9961362 | new | MMSI, owner, build date, beam, yard no., builder, call sign, tonnage, length | operator, flag | neither |
-| CMA CGM Sorbonne | 9839210 | Q110471341 | MMSI, owner, beam, yard no., builder, call sign, tonnage, home port, flag | operator | neither |
-| CMA CGM Sydney | 9315953 | Q84264489 | MMSI, owner, beam | operator | USCG |
-| CMA CGM Tage | 9674555 | Q124067568 | MMSI, owner, yard no., builder, tonnage, length | operator, flag, size or build year | USCG |
-| CMA CGM Tiga | 9938418 | Q136745445 | MMSI, owner, beam, yard no., builder, call sign | – | neither |
-| CMA CGM Titan | 9399222 | Q83638036 | MMSI, owner, yard no. | operator, flag, size or build year | USCG |
-| CMA CGM Tivoli | 9961312 | Q134561444 | MMSI, owner, beam, yard no., call sign, tonnage | – | neither |
-| CMA CGM Tokyo | 9629380 | Q83642608 | MMSI, owner, beam | operator | DNV |
-| CMA CGM Trocadero | 9839167 | Q109061900 | MMSI, owner, beam, call sign, tonnage, flag | operator | neither |
-| CMA CGM Ural | 9705079 | Q101922824 | MMSI, owner, builder, tonnage, length | operator, size or build year | USCG |
+| CMA CGM Seine | 9987196 | Q134822879 | owner, beam | operator | neither |
+| CMA CGM Sinnamary | 9845673 | new | owner, build date, beam, yard no., builder, tonnage, length | operator | neither |
+| CMA CGM Sintra | 9961362 | new | owner, build date, beam, yard no., builder, tonnage, length | operator | neither |
+| CMA CGM Sorbonne | 9839210 | Q110471341 | owner, beam, yard no., builder, tonnage, home port | operator | neither |
+| CMA CGM Sydney | 9315953 | Q84264489 | owner, beam | operator | USCG |
+| CMA CGM Tage | 9674555 | Q124067568 | owner, yard no., builder, tonnage, length | operator, size or build year | USCG |
+| CMA CGM Tiga | 9938418 | Q136745445 | owner, beam, yard no., builder | – | neither |
+| CMA CGM Titan | 9399222 | Q83638036 | owner, yard no. | operator, size or build year | USCG |
+| CMA CGM Tivoli | 9961312 | Q134561444 | owner, beam, yard no., tonnage | – | neither |
+| CMA CGM Tokyo | 9629380 | Q83642608 | owner, beam | operator | DNV |
+| CMA CGM Trocadero | 9839167 | Q109061900 | owner, beam, tonnage | operator | neither |
+| CMA CGM Ural | 9705079 | Q101922824 | owner, builder, tonnage, length | operator, size or build year | USCG |
 | CMA CGM Vasco de Gama | 9706889 | Q21168542 | beam, builder | – | neither |
-| CMA CGM Vendome | 9987213 | new | MMSI, owner, build date, beam, yard no., builder, call sign, tonnage, length | operator, flag | neither |
-| CMA CGM Zephyr | 9882487 | new | MMSI, owner, yard no., builder, tonnage, home port, length | operator, flag, size or build year | USCG |
+| CMA CGM Vendome | 9987213 | new | owner, build date, beam, yard no., builder, tonnage, length | operator | neither |
+| CMA CGM Zephyr | 9882487 | new | owner, yard no., builder, tonnage, home port, length | operator, size or build year | USCG |
 | CMA CGM Zheng He | 9706906 | Q21657725 | beam | – | neither |
 | CMA Cgm Pegasus | 9399210 | Q85980835 | owner, yard no. | operator, size or build year | USCG |
 | CPO Jacksonville | 9445576 | Q84262071 | owner, beam | operator | DNV |
@@ -484,7 +531,7 @@ Ships where DNV names a CMA CGM company as owner or manager are not listed for o
 | Cma Cgm Dalila | 9450624 | Q105767912 | owner, yard no., builder | operator, size or build year | USCG |
 | Cma Cgm Titus | 9450636 | Q105767913 | owner, beam, yard no., builder | operator | USCG |
 | Cosco Osaka | 9400291 | Q85981109 | owner, beam, yard no. | operator | DNV |
-| Cosco Shipping Panama | 9732606 | Q104036003 | owner, official name | operator, size or build year | USCG |
+| Cosco Shipping Panama | 9732606 | Q104036003 | owner | operator, size or build year | USCG |
 | Edison | 9463011 | Q83641537 | MMSI, owner, yard no., home port | size or build year | USCG |
 | Irenes Rainbow | 9303780 | Q105303571 | owner, beam, yard no. | operator, size or build year | USCG |
 | Irenes Rose | 9363417 | Q105765964 | builder | – | DNV |
@@ -495,20 +542,16 @@ Ships where DNV names a CMA CGM company as owner or manager are not listed for o
 | Kuo Long | 9796509 | Q84264267 | MMSI, builder | – | DNV |
 | Lilly Schulte | 9449106 | Q84262061 | MMSI, builder | – | DNV |
 | MCC Kyoto | 9357547 | Q84260098 | owner, beam, builder | operator | neither |
-| Maersk Langkloof | 9635652 | Q83638031 | MMSI, owner, beam, yard no., official name | operator | USCG |
+| Maersk Langkloof | 9635652 | Q83638031 | owner, beam, yard no. | operator | USCG |
 | Marion Dufresne | 7208388 | Q15833995 | MMSI, owner, yard no., official name, tonnage, home port | – | neither |
 | Melbourne Strait | 9362736 | Q84261635 | builder | – | DNV |
-| Mercosul Guarani | 9234135 | Q84266016 | MMSI | – | DNV |
-| Moen Island | 9294173 | Q84264432 | MMSI | – | DNV |
 | NYK Themis | 9356696 | Q52377431 | owner, beam, yard no. | – | DNV |
 | Nefeli | 9491628 | Q105769553 | owner | operator, size or build year | USCG |
 | Nicolas Delmas | 9220861 | Q52350310 | owner, beam, yard no. | operator | USCG |
 | Nordmarsh | 9802499 | Q104378299 | yard no., builder | – | DNV |
-| SITC Semarang | 9377133 | Q84261344 | MMSI | – | DNV |
 | Seatrade Orange | 9690092 | Q108769779 | owner, yard no., builder | operator, size or build year | USCG |
-| Seatrade White | 9756092 | Q107073206 | MMSI, owner, yard no., builder, official name | operator, size or build year | USCG |
-| Sunshine Bandama | 9412830 | Q86059980 | MMSI | – | DNV |
-| Zim Tarragona | 9471214 | Q84262120 | MMSI, owner, beam, official name | operator | USCG |
+| Seatrade White | 9756092 | Q107073206 | owner, yard no., builder | operator, size or build year | USCG |
+| Zim Tarragona | 9471214 | Q84262120 | owner, beam | operator | USCG |
 
 ## Open questions
 
@@ -549,7 +592,7 @@ The batch brings 41 of the 57 flags that looked out of date into line. A tracker
 121 ships could gain something from their class register. The class comes from the [IACS vessels-in-class file](https://iacs.org.uk/membership/vessels-in-class) of 17 December 2026. Search each register by IMO number.
 
 - **What a register can settle:** build date, size, tonnage, yard, call sign, name, home port and flag. Not the operator, and do not count on MMSI.
-- **Left out:** 11 DNV-classed ships whose DNV record I have already used, 7 ships covered by ABS and Indian Register records you sent, and 20 ships missing nothing a register holds.
+- **Left out:** 11 DNV-classed ships whose DNV record I have already used, 7 ships covered by ABS and Indian Register records you sent, and 18 ships missing nothing a register holds.
 - **"Also listed with"** means IACS shows a second current entry. Try the first society first.
 
 | Class society | Ships | Where to search |
@@ -625,7 +668,7 @@ The batch brings 41 of the 57 flags that looked out of date into line. A tracker
 | CMA CGM Mozart | 9280615 | beam, second source: size or build year | – |
 | CMA CGM Nabucco | 9299630 | yard no., second source: size or build year | – |
 | CMA CGM Nador | 9396696 | beam | – |
-| CMA CGM ORSAY | 1028059 | beam, yard no., official name, call sign | – |
+| CMA CGM ORSAY | 1028059 | beam, yard no. | – |
 | CMA CGM Osiris | 9882504 | build date, beam, yard no., builder, tonnage, length | – |
 | CMA Cgm Pegasus | 9399210 | yard no., second source: size or build year | – |
 | CMA CGM Puget | 9248124 | yard no., second source: size or build year | – |
@@ -634,23 +677,23 @@ The batch brings 41 of the 57 flags that looked out of date into line. A tracker
 | CMA CGM Saint Germain | 9987201 | beam | – |
 | CMA CGM Saint Laurent | 9709219 | beam, yard no. | – |
 | CMA CGM Salamanque | 9961348 | build date, beam, yard no., builder, tonnage, length | – |
-| CMA CGM Seine | 9987196 | beam, call sign, second source: flag | – |
-| CMA CGM Sinnamary | 9845673 | build date, beam, yard no., builder, call sign, tonnage, length, second source: flag | – |
-| CMA CGM Sintra | 9961362 | build date, beam, yard no., builder, call sign, tonnage, length, second source: flag | – |
+| CMA CGM Seine | 9987196 | beam | – |
+| CMA CGM Sinnamary | 9845673 | build date, beam, yard no., builder, tonnage, length | – |
+| CMA CGM Sintra | 9961362 | build date, beam, yard no., builder, tonnage, length | – |
 | CMA CGM Sydney | 9315953 | beam | – |
-| CMA CGM Tage | 9674555 | yard no., builder, tonnage, length, second source: flag, second source: size or build year | – |
-| CMA CGM Tiga | 9938418 | beam, yard no., builder, call sign | – |
-| CMA CGM Titan | 9399222 | yard no., second source: flag, second source: size or build year | – |
+| CMA CGM Tage | 9674555 | yard no., builder, tonnage, length, second source: size or build year | – |
+| CMA CGM Tiga | 9938418 | beam, yard no., builder | – |
+| CMA CGM Titan | 9399222 | yard no., second source: size or build year | – |
 | Cma Cgm Titus | 9450636 | beam, yard no., builder | – |
-| CMA CGM Tivoli | 9961312 | beam, yard no., call sign, tonnage | – |
+| CMA CGM Tivoli | 9961312 | beam, yard no., tonnage | – |
 | CMA CGM Tokyo | 9629380 | beam | – |
 | CMA CGM Ural | 9705079 | builder, tonnage, length, second source: size or build year | – |
 | CMA CGM Vasco de Gama | 9706889 | beam, builder | – |
-| CMA CGM Vendome | 9987213 | build date, beam, yard no., builder, call sign, tonnage, length, second source: flag | – |
-| CMA CGM Zephyr | 9882487 | yard no., builder, tonnage, home port, length, second source: flag, second source: size or build year | – |
+| CMA CGM Vendome | 9987213 | build date, beam, yard no., builder, tonnage, length | – |
+| CMA CGM Zephyr | 9882487 | yard no., builder, tonnage, home port, length, second source: size or build year | – |
 | CMA CGM Zheng He | 9706906 | beam | – |
 | Cosco Osaka | 9400291 | beam, yard no. | – |
-| Cosco Shipping Panama | 9732606 | official name, second source: size or build year | – |
+| Cosco Shipping Panama | 9732606 | second source: size or build year | – |
 | CPO Jacksonville | 9445576 | beam | – |
 | Irenes Rainbow | 9303780 | beam, yard no., second source: size or build year | – |
 | Ital Laguna | 9322463 | beam | – |
@@ -658,8 +701,8 @@ The batch brings 41 of the 57 flags that looked out of date into line. A tracker
 | Nefeli | 9491628 | second source: size or build year | – |
 | Nicolas Delmas | 9220861 | beam, yard no. | – |
 | Seatrade Orange | 9690092 | yard no., builder, second source: size or build year | – |
-| Seatrade White | 9756092 | yard no., builder, official name, second source: size or build year | – |
-| Zim Tarragona | 9471214 | beam, official name | – |
+| Seatrade White | 9756092 | yard no., builder, second source: size or build year | – |
+| Zim Tarragona | 9471214 | beam | – |
 
 ### China Classification Society (12)
 
@@ -667,7 +710,7 @@ The batch brings 41 of the 57 flags that looked out of date into line. A tracker
 |---|---|---|---|
 | CMA CGM Columbia | 9722663 | beam | Bureau Veritas |
 | CMA CGM Concorde | 9839208 | beam, yard no., builder | Bureau Veritas |
-| CMA CGM Jacques Joseph | 9729104 | beam, yard no., official name | DNV |
+| CMA CGM Jacques Joseph | 9729104 | beam, yard no. | DNV |
 | CMA CGM Jacques Saadé | 9839179 | beam, builder | Bureau Veritas |
 | CMA CGM Louvre | 9839143 | beam | Bureau Veritas |
 | CMA CGM Montmartre | 9839155 | beam | Bureau Veritas |
@@ -675,8 +718,8 @@ The batch brings 41 of the 57 flags that looked out of date into line. A tracker
 | CMA CGM Palais Royal | 9839181 | beam, builder | Bureau Veritas |
 | CMA CGM Rivoli | 9839193 | beam, builder | Bureau Veritas |
 | CMA CGM Rodolphe | 9729075 | builder | DNV |
-| CMA CGM Sorbonne | 9839210 | beam, yard no., builder, call sign, tonnage, home port, flag | Bureau Veritas |
-| CMA CGM Trocadero | 9839167 | beam, call sign, tonnage, flag | Bureau Veritas |
+| CMA CGM Sorbonne | 9839210 | beam, yard no., builder, tonnage, home port | Bureau Veritas |
+| CMA CGM Trocadero | 9839167 | beam, tonnage | Bureau Veritas |
 
 ### American Bureau of Shipping (11)
 
@@ -688,12 +731,12 @@ In priority order: flag first, then call sign, then the number of facts missing.
 | CMA CGM Ganges | 9718117 | build date, yard no., builder, tonnage, length, second source: size or build year | – |
 | APL DETROIT | 9632208 | beam, yard no., official name | – |
 | APL New York | 9597484 | beam, yard no., length | – |
-| Maersk Langkloof | 9635652 | beam, yard no., official name | – |
 | APL Miami | 9597549 | beam, yard no. | – |
 | APL Savannah | 9597513 | beam, yard no. | – |
 | APL Vancouver | 9597472 | yard no., second source: size or build year | – |
 | Ital Lirica | 9322487 | yard no., second source: size or build year | – |
 | Ital Lunare | 9322499 | yard no., second source: size or build year | – |
+| Maersk Langkloof | 9635652 | beam, yard no. | – |
 | CMA CGM Barracuda | 9322475 | beam | – |
 
 ### Lloyd's Register (1)
@@ -710,40 +753,16 @@ In priority order: flag first, then call sign, then the number of facts missing.
 
 ## Ships to look up on ITU
 
-30 ships would gain something from the ITU register (MARS). Each link opens the search page. A ship's own page has an address (`mmsapp.itu.int/mmsapp/shipstation/one/…`), but its number is ITU's own and I cannot work it out, so send that address with any screenshot and it becomes the reference. Paste the call sign there. Where two are shown, the sources differ, so try both. If none is shown or nothing is found, search by the name, then the old name.
+6 ships would gain something from the ITU register (MARS). Each link opens the search page. A ship's own page has an address (`mmsapp.itu.int/mmsapp/shipstation/one/…`), but its number is ITU's own and I cannot work it out, so send that address with any screenshot and it becomes the reference. Paste the call sign there. Where two are shown, the sources differ, so try both. If none is shown or nothing is found, search by the name, then the old name.
 
-- **Quicker:** search the ship name `CMA CGM`, which matches partial names: 461 records on 31 pages, of which 1–25 are done. MARS blocked once at page 9, so it seems to limit how many pages you can open in a sitting. Then try `APL`. Copied text or saved pages work as well as screenshots.
+- **Quicker:** search the ship name `CMA CGM`, which matches partial names: 461 records on 31 pages, all of which are done. Then try `APL`. Copied text or saved pages work as well as screenshots.
 - **Check the match:** the name or IMO number should agree. The "ship ID" column is often a national number, not the IMO number.
 - **Check the date:** an old record can carry an earlier flag and MMSI.
-- **Already checked, so not listed:** 107 ships. This includes some whose flag or name is still unsettled above, where ITU alone will not decide it, and APL Saipan, whose ITU record is old.
+- **Already checked, so not listed:** 131 ships. This includes some whose flag or name is still unsettled above, where ITU alone will not decide it, and APL Saipan, whose ITU record is old.
 
 | Ship | IMO | Call sign | What it would settle | ITU |
 |---|---|---|---|---|
-| CMA CGM GUARANI (was Mercosul Guarani) | 9234135 | S6HU6, PPXT | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
-| CMA CGM J JOSEPH (was CMA CGM Jacques Joseph) | 9729104 | 9HA4667 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
 | CMA CGM MENDELSSOHN (was Lilly Schulte) | 9449106 | ATEQ2, A8XS2 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
-| CMA CGM ORSAY | 1028059 | – | MMSI, call sign | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
-| CMA CGM SAN ANTONIO (was Moen Island) | 9294173 | 9HA5576, V7ES7 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
-| CMA CGM Seine | 9987196 | – | MMSI, call sign, second source for flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
-| CMA CGM SEMARANG (was SITC Semarang) | 9377133 | ATIP2, HPFX | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
-| CMA CGM Sinnamary | 9845673 | – | MMSI, call sign, second source for flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
-| CMA CGM Sintra | 9961362 | – | MMSI, call sign, second source for flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
-| CMA CGM Sorbonne | 9839210 | – | MMSI, call sign, flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
-| CMA CGM SURABAYA (was Sunshine Bandama) | 9412830 | 9HA5723, 9V6445 | MMSI, current flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
-| CMA CGM Sydney | 9315953 | 3ETJ4 | MMSI, current flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
-| CMA CGM Tage | 9674555 | 9HA3777 | MMSI, second source for flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
-| CMA CGM TARRAGONA (was Zim Tarragona) | 9471214 | 4XFA | MMSI, current flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
-| CMA CGM Tiga | 9938418 | – | MMSI, call sign | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
-| CMA CGM Titan | 9399222 | 9HA2146 | MMSI, second source for flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
-| CMA CGM TITUS | 9450636 | FLVP | current flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
-| CMA CGM Tivoli | 9961312 | – | MMSI, call sign | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
-| CMA CGM Tokyo | 9629380 | D5EG8 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
-| CMA CGM Trocadero | 9839167 | – | MMSI, call sign, flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
-| CMA CGM Ural | 9705079 | 9HA3845 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
-| CMA CGM Vendome | 9987213 | – | MMSI, call sign, second source for flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
-| CMA CGM VOLTAIRE (was Maersk Langkloof) | 9635652 | D5DF2 | MMSI, current flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
-| CMA CGM WHITE (was Seatrade White) | 9756092 | D5LS2, V7JB8 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
-| CMA CGM Zephyr | 9882487 | 9HA5465 | MMSI, second source for flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
 | Edison | 9463011 | 2DXY2 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
 | Kuo Lin | 9796511 | 9HA6212, C6DB5 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
 | Kuo Long | 9796509 | 9HA6211, VRQF2 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
