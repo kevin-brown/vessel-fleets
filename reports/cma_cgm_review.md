@@ -4,13 +4,13 @@ Covers CMA CGM, APL and Mercosul Line ships. The batch is `next_quickstatements.
 
 ## What the batch does
 
-7531 commands on 401 ships: 285 existing items and 116 new ones.
+7705 commands on 409 ships: 289 existing items and 120 new ones.
 
-- **Operator:** 245 existing ships and all 116 new ones get CMA CGM.
+- **Operator:** 249 existing ships and all 120 new ones get CMA CGM (Santos gets Mercosul Line).
 - **Flags:** 104 existing ships change current flag and 36 get their first.
-- **Names:** 103 existing items get a new label. Old names stay as aliases.
+- **Names:** 106 existing items get a new label. Old names stay as aliases.
 - **Details:** flag, call sign, MMSI, build date, size, tonnage, yard and owner, where a source had them.
-- **Removals:** 532 unsourced statements that a sourced fact contradicts (102 flags, 125 call signs, 84 ports of registry, 44 MMSI numbers, 12 operators, 29 gross tonnages, 15 lengths, 5 official names, 15 draughts, 2 yard numbers).
+- **Removals:** 539 unsourced statements that a sourced fact contradicts (104 flags, 126 call signs, 85 ports of registry, 44 MMSI numbers, 12 operators, 29 gross tonnages, 15 lengths, 5 official names, 15 draughts, 2 yard numbers).
 - **Ranks:** none are set or changed.
 
 Lint passes and the offline preview shows no failing lines.
@@ -57,29 +57,29 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 
 ## What is still missing
 
-287 of the 401 ships are missing something or rest on a single weak source.
+293 of the 409 ships are missing something or rest on a single weak source.
 
 | Missing | Ships | Where to look |
 |---|---|---|
 | Operator | 2 | CMA CGM releases and [fleet pages](https://www.cma-cgm.com); Equasis company history; charter lists from Seaspan, Costamare, Danaos, Global Ship Lease, MPC and Euroseas |
-| Build date | 78 | Class register (see the lists below); Equasis |
+| Build date | 82 | Class register (see the lists below); Equasis |
 | Beam | 1 | Class register |
 | Length | 1 | Class register |
 | Gross tonnage | 2 | Class register; Equasis |
-| Yard number | 141 | Class register; shipbuilder releases |
-| Builder | 62 | Class register; shipbuilder releases |
-| Home port | 56 | Class register; EU MRV |
+| Yard number | 147 | Class register; shipbuilder releases |
+| Builder | 64 | Class register; shipbuilder releases |
+| Home port | 59 | Class register; EU MRV |
 | Official name | 2 | Equasis; class register |
 | MMSI | 78 | Equasis; [IMO GISIS](https://gisis.imo.org) |
-| Owner (not listed per ship) | 262 | Equasis registered owner. Most of these ships are chartered, and leasing companies are not added |
+| Owner (not listed per ship) | 269 | Equasis registered owner. Most of these ships are chartered, and leasing companies are not added |
 
 **Needs a second source:** operator for 91 ships (EU MRV only), flag for 0 (EU MRV or Coast Guard only), size and build year for 21 (Coast Guard only). The same places apply.
 
 ### Ships to look up in a class register
 
-152 ships, grouped by the society in the [IACS vessels-in-class file](https://iacs.org.uk/membership/vessels-in-class) of 17 December 2026. Each group is in priority order: flag, then call sign, then the number of facts missing. Search by IMO number. A register will not settle operator or MMSI.
+157 ships, grouped by the society in the [IACS vessels-in-class file](https://iacs.org.uk/membership/vessels-in-class) of 17 December 2026. Each group is in priority order: flag, then call sign, then the number of facts missing. Search by IMO number. A register will not settle operator or MMSI.
 
-#### Bureau Veritas (134)
+#### Bureau Veritas (137)
 
 [BV fleet search](https://marine-offshore.bureauveritas.com/bv-fleet). The lookup covered 22 ships and then stopped on repeated server errors
 
@@ -114,6 +114,7 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 | CMA CGM Almaviva | 9450648 | MMSI, yard no., home port | – | – |
 | CMA CGM Eugenie | 9996991 | build date, yard no., home port | – | – |
 | CMA CGM Everglade | 9894985 | build date, yard no., home port | – | – |
+| CMA CGM Grand Palais | 9987225 | build date, yard no., home port | – | – |
 | CMA CGM J. Adams | 9780885 | MMSI, yard no., home port | – | – |
 | CMA CGM Khao Sok | 9925837 | build date, yard no., builder | – | – |
 | CMA CGM Litani | 9705055 | MMSI, yard no., home port | – | – |
@@ -134,12 +135,14 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 | CMA CGM Grace Bay | 9938145 | build date, yard no. | – | – |
 | CMA CGM Greenland | 9895006 | build date, yard no. | – | – |
 | CMA CGM Hermes | 9882499 | build date, yard no. | – | – |
+| CMA CGM Hydra | 9356309 | build date, yard no. | – | – |
 | CMA CGM Kimberley | 9894973 | yard no., home port | – | – |
 | CMA Cgm Lapis | 9386495 | operator, build date | – | – |
 | CMA CGM Marseille | 9709207 | build date, yard no. | – | – |
 | CMA CGM Maui | 9938157 | build date, yard no. | – | – |
 | CMA CGM Mermaid | 9961283 | build date, yard no. | – | – |
 | CMA CGM Mombasa | 9367815 | yard no., builder | – | – |
+| CMA CGM Musca | 9356311 | build date, yard no. | – | – |
 | CMA CGM Orange | 9690092 | yard no., builder | – | – |
 | CMA CGM Orsay | 1028059 | build date, yard no. | – | – |
 | CMA CGM Osiris | 9882504 | build date, yard no. | – | – |
@@ -220,7 +223,7 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 | CMA CGM Maputo | 9491628 | – | operator, size and build year | – |
 | CMA CGM Mozart | 9280615 | – | size and build year | – |
 
-#### Lloyd's Register (16)
+#### Lloyd's Register (18)
 
 [Lloyd's Register](https://www.lr.org)
 
@@ -234,11 +237,13 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 | CMA CGM Monza | 9953808 | MMSI, build date, yard no., builder, home port | – | – |
 | CMA CGM Silverstone | 9953793 | MMSI, build date, yard no., builder, home port | – | – |
 | CMA CGM Zingaro | 9926192 | MMSI, build date, yard no., builder, home port | – | – |
+| CMA CGM Masai Mara | 9925825 | build date, yard no., builder, home port | – | – |
 | CMA CGM Hope | 9897755 | MMSI, yard no., home port | – | – |
 | CMA CGM Iguacu | 9859131 | MMSI, yard no., home port | – | DNV |
 | CMA CGM Scandola | 9859129 | MMSI, yard no., home port | – | DNV |
 | CMA CGM Unity | 9897767 | MMSI, yard no., home port | – | – |
 | Edison | 9463011 | build date, yard no., home port | size and build year | – |
+| CMA CGM Chile | 9839935 | yard no., home port | – | – |
 | CMA CGM Valencia | 9322358 | yard no., home port | – | – |
 | CMA CGM Argentina | 9839909 | build date | operator | – |
 | CMA CGM Longoni | 9673654 | builder | – | – |
@@ -254,7 +259,7 @@ Equasis names the class
 
 ### Ships that need another source
 
-135 ships where only the operator or MMSI is open, or whose class record is already used.
+136 ships where only the operator or MMSI is open, or whose class record is already used.
 
 | Ship | IMO | Missing | Second source for |
 |---|---|---|---|
@@ -329,6 +334,7 @@ Equasis names the class
 | CMA CGM Rodolphe | 9729075 | builder | operator |
 | CMA CGM Saigon | 9357547 | builder | – |
 | CMA CGM Samson | 9436379 | builder | – |
+| CMA CGM Santos | 9649835 | yard no., builder | – |
 | CMA CGM Sao Paulo | 9938274 | MMSI | – |
 | CMA CGM Silver | 9996769 | MMSI | – |
 | CMA CGM Sorbonne | 9839210 | yard no. | – |
@@ -459,6 +465,7 @@ Both stay. Without dates or ranks the spider cannot tell which flag or name is c
 | 9410765 | Q83631844 | CMA CGM Cassiopeia | draught | 15 | 15.64 |
 | 9526502 | Q52380024 | CMA CGM Cleveland | draught | 14.5 | 14.848 |
 | 9299642 | Q2931717 | CMA CGM Fidelio | draught | 14.5 | 15 |
+| 9356309 | Q50804891 | CMA CGM Hydra | draught | 15.05 | 15.5 |
 | 9365805 | Q83578120 | CMA CGM Ivanhoe | draught | 15 | 16.4, 15.65 |
 | 9776420 | Q83493152 | CMA CGM Jean Mermoz | draught | 17 | 15.8 |
 | 9399193 | Q83631983 | CMA CGM Libra | draught | 15 | 15.64, 13 |
@@ -507,23 +514,15 @@ CMA CGM runs about 700 ships, so this is not the whole fleet. Missing are many c
 
 ### On ITU, with no Wikidata item
 
-13 records found by neither IMO number nor name. They need a source for the operator before items are made.
+5 records found by neither IMO number nor name. They need a source for the operator before items are made.
 
 | Ship | IMO | Call sign | MMSI | Flag | ITU updated |
 |---|---|---|---|---|---|
 | CMA CGM Bellini | – | C6TH5 | 311632000 | Bahamas | 10 February 2017 |
 | CMA CGM Berlioz | – | C6CP5 | 311000536 | Bahamas | 6 May 2019 |
-| CMA CGM Chile | – | 9V3041 | 563288300 | Singapore | 20 October 2026 |
-| CMA CGM Fort Diamant | – | FNAE | 228469700 | France | 12 June 2025 |
-| CMA CGM Grand Palais | – | 9V6664 | 563318300 | Singapore | 20 October 2026 |
-| CMA CGM Hydra | – | C6EK6 | 311000921 | Bahamas | 28 March 2025 |
 | CMA CGM Jakarta | 9265574 | CQAJ9 | 255806195 | Portugal (Madeira) | 28 October 2026 |
 | CMA CGM Lotus | – | 6AJJ | 622112801 | Egypt | 17 March 2025 |
-| CMA CGM Masai Mara | – | ONAA | 205178000 | Belgium | 7 October 2026 |
-| CMA CGM Musca | – | C6EK7 | 311000922 | Bahamas | 7 May 2025 |
 | CMA CGM Puerto Antioquia | – | C6GD7 | 311001218 | Bahamas | 20 February 2025 |
-| CMA CGM Sainte Anne | – | FNAD | 228469600 | France | 12 June 2025 |
-| CMA CGM Santos | – | PU7596 | 710033540 | Brazil | 19 June 2025 |
 
 ## CMA CGM pages that would answer more
 

@@ -1,0 +1,174 @@
+CREATE
+LAST|Len|"CMA CGM Chile"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839935/cma-cgm-chile"|S1476|en:"CMA CGM Group fleet: CMA CGM Chile"|S813|+2026-12-26T00:00:00Z/11
+LAST|P458|"9839935"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839935/cma-cgm-chile"|S1476|en:"CMA CGM Group fleet: CMA CGM Chile"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"CMA CGM Chile"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839935/cma-cgm-chile"|S1476|en:"CMA CGM Group fleet: CMA CGM Chile"|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839935/cma-cgm-chile"|S1476|en:"CMA CGM Group fleet: CMA CGM Chile"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839935/cma-cgm-chile"|S1476|en:"CMA CGM Group fleet: CMA CGM Chile"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9V3041"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839935/cma-cgm-chile"|S1476|en:"CMA CGM Group fleet: CMA CGM Chile"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9V3041"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM CHILE, call sign 9V3041 (updated 20 October 2026)"|S577|+2026-10-20T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P587|"563288300"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM CHILE, call sign 9V3041 (updated 20 October 2026)"|S577|+2026-10-20T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1083|15072U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839935/cma-cgm-chile"|S1476|en:"CMA CGM Group fleet: CMA CGM Chile"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|16U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839935/cma-cgm-chile"|S1476|en:"CMA CGM Group fleet: CMA CGM Chile"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|365.98U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839935/cma-cgm-chile"|S1476|en:"CMA CGM Group fleet: CMA CGM Chile"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|51U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839935/cma-cgm-chile"|S1476|en:"CMA CGM Group fleet: CMA CGM Chile"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|149314|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839935/cma-cgm-chile"|S1476|en:"CMA CGM Group fleet: CMA CGM Chile"|S813|+2026-12-26T00:00:00Z/11
+LAST|P571|+2019-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839935/cma-cgm-chile"|S1476|en:"CMA CGM Group fleet: CMA CGM Chile"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q489251|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839935/cma-cgm-chile"|S1476|en:"CMA CGM Group fleet: CMA CGM Chile"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Len|"CMA CGM Fort Diamant"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9966776/cma-cgm-fort-diamant"|S1476|en:"CMA CGM Group fleet: CMA CGM Fort Diamant"|S813|+2026-12-26T00:00:00Z/11
+LAST|P458|"9966776"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9966776/cma-cgm-fort-diamant"|S1476|en:"CMA CGM Group fleet: CMA CGM Fort Diamant"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"CMA CGM Fort Diamant"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9966776/cma-cgm-fort-diamant"|S1476|en:"CMA CGM Group fleet: CMA CGM Fort Diamant"|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9966776/cma-cgm-fort-diamant"|S1476|en:"CMA CGM Group fleet: CMA CGM Fort Diamant"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q142|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9966776/cma-cgm-fort-diamant"|S1476|en:"CMA CGM Group fleet: CMA CGM Fort Diamant"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"FNAE"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9966776/cma-cgm-fort-diamant"|S1476|en:"CMA CGM Group fleet: CMA CGM Fort Diamant"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"FNAE"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM FORT DIAMANT, call sign FNAE (updated 12 June 2025)"|S577|+2025-06-12T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P587|"228469700"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM FORT DIAMANT, call sign FNAE (updated 12 June 2025)"|S577|+2025-06-12T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1083|7362U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9966776/cma-cgm-fort-diamant"|S1476|en:"CMA CGM Group fleet: CMA CGM Fort Diamant"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|15U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9966776/cma-cgm-fort-diamant"|S1476|en:"CMA CGM Group fleet: CMA CGM Fort Diamant"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|43U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9966776/cma-cgm-fort-diamant"|S1476|en:"CMA CGM Group fleet: CMA CGM Fort Diamant"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|73133|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9966776/cma-cgm-fort-diamant"|S1476|en:"CMA CGM Group fleet: CMA CGM Fort Diamant"|S813|+2026-12-26T00:00:00Z/11
+LAST|P729|+2024-11-15T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9966776/cma-cgm-fort-diamant"|S1476|en:"CMA CGM Group fleet: CMA CGM Fort Diamant"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q489243|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9966776/cma-cgm-fort-diamant"|S1476|en:"CMA CGM Group fleet: CMA CGM Fort Diamant"|S813|+2026-12-26T00:00:00Z/11
+LAST|P5006|"44621"|S854|"https://vesselregister.dnv.com/vesselregister/details/44621"|S1476|en:"DNV Vessel Register: CMA CGM FORT DIAMANT (IMO 9966776)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q142|S854|"https://vesselregister.dnv.com/vesselregister/details/44621"|S1476|en:"DNV Vessel Register: CMA CGM FORT DIAMANT (IMO 9966776)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"FNAE"|S854|"https://vesselregister.dnv.com/vesselregister/details/44621"|S1476|en:"DNV Vessel Register: CMA CGM FORT DIAMANT (IMO 9966776)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q23482|S854|"https://vesselregister.dnv.com/vesselregister/details/44621"|S1476|en:"DNV Vessel Register: CMA CGM FORT DIAMANT (IMO 9966776)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P571|+2024-11-15T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/44621"|S1476|en:"DNV Vessel Register: CMA CGM FORT DIAMANT (IMO 9966776)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|15U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44621"|S1476|en:"DNV Vessel Register: CMA CGM FORT DIAMANT (IMO 9966776)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|43U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44621"|S1476|en:"DNV Vessel Register: CMA CGM FORT DIAMANT (IMO 9966776)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|73133|S854|"https://vesselregister.dnv.com/vesselregister/details/44621"|S1476|en:"DNV Vessel Register: CMA CGM FORT DIAMANT (IMO 9966776)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"SN2615"|S854|"https://vesselregister.dnv.com/vesselregister/details/44621"|S1476|en:"DNV Vessel Register: CMA CGM FORT DIAMANT (IMO 9966776)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q489243|S854|"https://vesselregister.dnv.com/vesselregister/details/44621"|S1476|en:"DNV Vessel Register: CMA CGM FORT DIAMANT (IMO 9966776)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|268.03U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44621"|S1476|en:"DNV Vessel Register: CMA CGM FORT DIAMANT (IMO 9966776)"|S813|+2026-12-26T00:00:00Z/11
+Q141258991|Len|"CMA CGM Grand Palais"
+Q141258991|Den|"container ship"
+Q141258991|P31|Q17210|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9987225/cma-cgm-grand-palais"|S1476|en:"CMA CGM Group fleet: CMA CGM Grand Palais"|S813|+2026-12-26T00:00:00Z/11
+Q141258991|P458|"9987225"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9987225/cma-cgm-grand-palais"|S1476|en:"CMA CGM Group fleet: CMA CGM Grand Palais"|S813|+2026-12-26T00:00:00Z/11
+Q141258991|P1448|en:"CMA CGM Grand Palais"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9987225/cma-cgm-grand-palais"|S1476|en:"CMA CGM Group fleet: CMA CGM Grand Palais"|S813|+2026-12-26T00:00:00Z/11
+Q141258991|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9987225/cma-cgm-grand-palais"|S1476|en:"CMA CGM Group fleet: CMA CGM Grand Palais"|S813|+2026-12-26T00:00:00Z/11
+Q141258991|P8047|Q334|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9987225/cma-cgm-grand-palais"|S1476|en:"CMA CGM Group fleet: CMA CGM Grand Palais"|S813|+2026-12-26T00:00:00Z/11
+Q141258991|P2317|"9V6664"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9987225/cma-cgm-grand-palais"|S1476|en:"CMA CGM Group fleet: CMA CGM Grand Palais"|S813|+2026-12-26T00:00:00Z/11
+Q141258991|P2317|"9V6664"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM GRAND PALAIS, call sign 9V6664 (updated 20 October 2026)"|S577|+2026-10-20T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q141258991|P587|"563318300"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM GRAND PALAIS, call sign 9V6664 (updated 20 October 2026)"|S577|+2026-10-20T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q141258991|P1083|23876U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9987225/cma-cgm-grand-palais"|S1476|en:"CMA CGM Group fleet: CMA CGM Grand Palais"|S813|+2026-12-26T00:00:00Z/11
+Q141258991|P2262|16U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9987225/cma-cgm-grand-palais"|S1476|en:"CMA CGM Group fleet: CMA CGM Grand Palais"|S813|+2026-12-26T00:00:00Z/11
+Q141258991|P2043|399.9U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9987225/cma-cgm-grand-palais"|S1476|en:"CMA CGM Group fleet: CMA CGM Grand Palais"|S813|+2026-12-26T00:00:00Z/11
+Q141258991|P2261|61.3U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9987225/cma-cgm-grand-palais"|S1476|en:"CMA CGM Group fleet: CMA CGM Grand Palais"|S813|+2026-12-26T00:00:00Z/11
+Q141258991|P1093|237742|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9987225/cma-cgm-grand-palais"|S1476|en:"CMA CGM Group fleet: CMA CGM Grand Palais"|S813|+2026-12-26T00:00:00Z/11
+Q141258991|P729|+2026-03-17T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9987225/cma-cgm-grand-palais"|S1476|en:"CMA CGM Group fleet: CMA CGM Grand Palais"|S813|+2026-12-26T00:00:00Z/11
+Q141258991|P176|Q15411288|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9987225/cma-cgm-grand-palais"|S1476|en:"CMA CGM Group fleet: CMA CGM Grand Palais"|S813|+2026-12-26T00:00:00Z/11
+Q50804891|P458|"9356309"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9356309/cma-cgm-hydra"|S1476|en:"CMA CGM Group fleet: CMA CGM Hydra"|S813|+2026-12-26T00:00:00Z/11
+Q50804891|P1448|en:"CMA CGM Hydra"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9356309/cma-cgm-hydra"|S1476|en:"CMA CGM Group fleet: CMA CGM Hydra"|S813|+2026-12-26T00:00:00Z/11
+Q50804891|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9356309/cma-cgm-hydra"|S1476|en:"CMA CGM Group fleet: CMA CGM Hydra"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q50804891$2FED6E85-17DF-4E1B-A397-6A98160CBC9E
+Q50804891|P8047|Q778|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9356309/cma-cgm-hydra"|S1476|en:"CMA CGM Group fleet: CMA CGM Hydra"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q50804891$C34CBB2E-3E41-4417-9EA0-E829C2615A72
+Q50804891|P2317|"C6EK6"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9356309/cma-cgm-hydra"|S1476|en:"CMA CGM Group fleet: CMA CGM Hydra"|S813|+2026-12-26T00:00:00Z/11
+Q50804891|P2317|"C6EK6"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM HYDRA, call sign C6EK6 (updated 28 March 2025)"|S577|+2025-03-28T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q50804891|P587|"311000921"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM HYDRA, call sign C6EK6 (updated 28 March 2025)"|S577|+2025-03-28T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q50804891|P1083|11040U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9356309/cma-cgm-hydra"|S1476|en:"CMA CGM Group fleet: CMA CGM Hydra"|S813|+2026-12-26T00:00:00Z/11
+Q50804891|P2262|15.5U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9356309/cma-cgm-hydra"|S1476|en:"CMA CGM Group fleet: CMA CGM Hydra"|S813|+2026-12-26T00:00:00Z/11
+Q50804891|P2043|347.45U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9356309/cma-cgm-hydra"|S1476|en:"CMA CGM Group fleet: CMA CGM Hydra"|S813|+2026-12-26T00:00:00Z/11
+Q50804891|P2261|45.2U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9356309/cma-cgm-hydra"|S1476|en:"CMA CGM Group fleet: CMA CGM Hydra"|S813|+2026-12-26T00:00:00Z/11
+Q50804891|P1093|128600|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9356309/cma-cgm-hydra"|S1476|en:"CMA CGM Group fleet: CMA CGM Hydra"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q50804891$00607F44-7617-432E-918E-CC7B7C4C1B83
+Q50804891|P729|+2009-04-08T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9356309/cma-cgm-hydra"|S1476|en:"CMA CGM Group fleet: CMA CGM Hydra"|S813|+2026-12-26T00:00:00Z/11
+Q50804891|P176|Q497860|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9356309/cma-cgm-hydra"|S1476|en:"CMA CGM Group fleet: CMA CGM Hydra"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Len|"CMA CGM Masai Mara"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9925825/cma-cgm-masai-mara"|S1476|en:"CMA CGM Group fleet: CMA CGM Masai Mara"|S813|+2026-12-26T00:00:00Z/11
+LAST|P458|"9925825"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9925825/cma-cgm-masai-mara"|S1476|en:"CMA CGM Group fleet: CMA CGM Masai Mara"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"CMA CGM Masai Mara"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9925825/cma-cgm-masai-mara"|S1476|en:"CMA CGM Group fleet: CMA CGM Masai Mara"|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9925825/cma-cgm-masai-mara"|S1476|en:"CMA CGM Group fleet: CMA CGM Masai Mara"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q31|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9925825/cma-cgm-masai-mara"|S1476|en:"CMA CGM Group fleet: CMA CGM Masai Mara"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"ONAA"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9925825/cma-cgm-masai-mara"|S1476|en:"CMA CGM Group fleet: CMA CGM Masai Mara"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"ONAA"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM MASAI MARA, call sign ONAA (updated 7 October 2026)"|S577|+2026-10-07T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P587|"205178000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM MASAI MARA, call sign ONAA (updated 7 October 2026)"|S577|+2026-10-07T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1083|6014U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9925825/cma-cgm-masai-mara"|S1476|en:"CMA CGM Group fleet: CMA CGM Masai Mara"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|14U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9925825/cma-cgm-masai-mara"|S1476|en:"CMA CGM Group fleet: CMA CGM Masai Mara"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|240U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9925825/cma-cgm-masai-mara"|S1476|en:"CMA CGM Group fleet: CMA CGM Masai Mara"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|42.8U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9925825/cma-cgm-masai-mara"|S1476|en:"CMA CGM Group fleet: CMA CGM Masai Mara"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|61125|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9925825/cma-cgm-masai-mara"|S1476|en:"CMA CGM Group fleet: CMA CGM Masai Mara"|S813|+2026-12-26T00:00:00Z/11
+Q105765740|Lnb|"CMA CGM Musca"
+Q105765740|Len|"CMA CGM Musca"
+Q105765740|Lde|"CMA CGM Musca"
+Q105765740|Lpap|"CMA CGM Musca"
+Q105765740|P31|Q17210|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9356311/cma-cgm-musca"|S1476|en:"CMA CGM Group fleet: CMA CGM Musca"|S813|+2026-12-26T00:00:00Z/11
+Q105765740|P458|"9356311"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9356311/cma-cgm-musca"|S1476|en:"CMA CGM Group fleet: CMA CGM Musca"|S813|+2026-12-26T00:00:00Z/11
+Q105765740|P1448|en:"CMA CGM Musca"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9356311/cma-cgm-musca"|S1476|en:"CMA CGM Group fleet: CMA CGM Musca"|S813|+2026-12-26T00:00:00Z/11
+Q105765740|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9356311/cma-cgm-musca"|S1476|en:"CMA CGM Group fleet: CMA CGM Musca"|S813|+2026-12-26T00:00:00Z/11
+Q105765740|P8047|Q778|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9356311/cma-cgm-musca"|S1476|en:"CMA CGM Group fleet: CMA CGM Musca"|S813|+2026-12-26T00:00:00Z/11
+Q105765740|P2317|"C6EK7"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9356311/cma-cgm-musca"|S1476|en:"CMA CGM Group fleet: CMA CGM Musca"|S813|+2026-12-26T00:00:00Z/11
+Q105765740|P2317|"C6EK7"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM MUSCA, call sign C6EK7 (updated 7 May 2025)"|S577|+2025-05-07T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q105765740|P587|"311000922"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM MUSCA, call sign C6EK7 (updated 7 May 2025)"|S577|+2025-05-07T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q105765740|P1083|11040U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9356311/cma-cgm-musca"|S1476|en:"CMA CGM Group fleet: CMA CGM Musca"|S813|+2026-12-26T00:00:00Z/11
+Q105765740|P2262|15.5U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9356311/cma-cgm-musca"|S1476|en:"CMA CGM Group fleet: CMA CGM Musca"|S813|+2026-12-26T00:00:00Z/11
+Q105765740|P2043|347.45U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9356311/cma-cgm-musca"|S1476|en:"CMA CGM Group fleet: CMA CGM Musca"|S813|+2026-12-26T00:00:00Z/11
+Q105765740|P2261|45.2U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9356311/cma-cgm-musca"|S1476|en:"CMA CGM Group fleet: CMA CGM Musca"|S813|+2026-12-26T00:00:00Z/11
+Q105765740|P1093|128600|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9356311/cma-cgm-musca"|S1476|en:"CMA CGM Group fleet: CMA CGM Musca"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q105765740$52486E6E-A4C5-4418-A5B9-E307CA8A06A0
+Q105765740|P729|+2009-06-09T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9356311/cma-cgm-musca"|S1476|en:"CMA CGM Group fleet: CMA CGM Musca"|S813|+2026-12-26T00:00:00Z/11
+Q105765740|P176|Q497860|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9356311/cma-cgm-musca"|S1476|en:"CMA CGM Group fleet: CMA CGM Musca"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Len|"CMA CGM Sainte Anne"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9966788/cma-cgm-sainte-anne"|S1476|en:"CMA CGM Group fleet: CMA CGM Sainte Anne"|S813|+2026-12-26T00:00:00Z/11
+LAST|P458|"9966788"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9966788/cma-cgm-sainte-anne"|S1476|en:"CMA CGM Group fleet: CMA CGM Sainte Anne"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"CMA CGM Sainte Anne"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9966788/cma-cgm-sainte-anne"|S1476|en:"CMA CGM Group fleet: CMA CGM Sainte Anne"|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9966788/cma-cgm-sainte-anne"|S1476|en:"CMA CGM Group fleet: CMA CGM Sainte Anne"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q142|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9966788/cma-cgm-sainte-anne"|S1476|en:"CMA CGM Group fleet: CMA CGM Sainte Anne"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"FNAD"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9966788/cma-cgm-sainte-anne"|S1476|en:"CMA CGM Group fleet: CMA CGM Sainte Anne"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"FNAD"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SAINTE ANNE, call sign FNAD (updated 12 June 2025)"|S577|+2025-06-12T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P587|"228469600"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SAINTE ANNE, call sign FNAD (updated 12 June 2025)"|S577|+2025-06-12T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1083|7362U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9966788/cma-cgm-sainte-anne"|S1476|en:"CMA CGM Group fleet: CMA CGM Sainte Anne"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|15U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9966788/cma-cgm-sainte-anne"|S1476|en:"CMA CGM Group fleet: CMA CGM Sainte Anne"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|43U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9966788/cma-cgm-sainte-anne"|S1476|en:"CMA CGM Group fleet: CMA CGM Sainte Anne"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|73133|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9966788/cma-cgm-sainte-anne"|S1476|en:"CMA CGM Group fleet: CMA CGM Sainte Anne"|S813|+2026-12-26T00:00:00Z/11
+LAST|P729|+2025-01-13T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9966788/cma-cgm-sainte-anne"|S1476|en:"CMA CGM Group fleet: CMA CGM Sainte Anne"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q489243|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9966788/cma-cgm-sainte-anne"|S1476|en:"CMA CGM Group fleet: CMA CGM Sainte Anne"|S813|+2026-12-26T00:00:00Z/11
+LAST|P5006|"44622"|S854|"https://vesselregister.dnv.com/vesselregister/details/44622"|S1476|en:"DNV Vessel Register: CMA CGM SAINTE ANNE (IMO 9966788)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q142|S854|"https://vesselregister.dnv.com/vesselregister/details/44622"|S1476|en:"DNV Vessel Register: CMA CGM SAINTE ANNE (IMO 9966788)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"FNAD"|S854|"https://vesselregister.dnv.com/vesselregister/details/44622"|S1476|en:"DNV Vessel Register: CMA CGM SAINTE ANNE (IMO 9966788)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q23482|S854|"https://vesselregister.dnv.com/vesselregister/details/44622"|S1476|en:"DNV Vessel Register: CMA CGM SAINTE ANNE (IMO 9966788)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P571|+2025-01-13T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/44622"|S1476|en:"DNV Vessel Register: CMA CGM SAINTE ANNE (IMO 9966788)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|15U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44622"|S1476|en:"DNV Vessel Register: CMA CGM SAINTE ANNE (IMO 9966788)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|43U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44622"|S1476|en:"DNV Vessel Register: CMA CGM SAINTE ANNE (IMO 9966788)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|73133|S854|"https://vesselregister.dnv.com/vesselregister/details/44622"|S1476|en:"DNV Vessel Register: CMA CGM SAINTE ANNE (IMO 9966788)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"SN2616"|S854|"https://vesselregister.dnv.com/vesselregister/details/44622"|S1476|en:"DNV Vessel Register: CMA CGM SAINTE ANNE (IMO 9966788)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q489243|S854|"https://vesselregister.dnv.com/vesselregister/details/44622"|S1476|en:"DNV Vessel Register: CMA CGM SAINTE ANNE (IMO 9966788)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|268.03U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44622"|S1476|en:"DNV Vessel Register: CMA CGM SAINTE ANNE (IMO 9966788)"|S813|+2026-12-26T00:00:00Z/11
+Q101919889|Len|"CMA CGM Santos"
+Q101919889|Lnb|"CMA CGM Santos"
+Q101919889|Lpap|"CMA CGM Santos"
+Q101919889|Aen|"Cap Capricorn"
+Q101919889|P31|Q17210|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9649835/cma-cgm-santos"|S1476|en:"CMA CGM Group fleet: CMA CGM Santos"|S813|+2026-12-26T00:00:00Z/11
+Q101919889|P458|"9649835"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9649835/cma-cgm-santos"|S1476|en:"CMA CGM Group fleet: CMA CGM Santos"|S813|+2026-12-26T00:00:00Z/11
+Q101919889|P1448|en:"CMA CGM Santos"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9649835/cma-cgm-santos"|S1476|en:"CMA CGM Group fleet: CMA CGM Santos"|S813|+2026-12-26T00:00:00Z/11
+Q101919889|P137|Q138792895|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9649835/cma-cgm-santos"|S1476|en:"CMA CGM Group fleet: CMA CGM Santos"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q101919889$142DC6BB-4D56-44E7-9A7C-9FEAD095590C
+Q101919889|P8047|Q155|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9649835/cma-cgm-santos"|S1476|en:"CMA CGM Group fleet: CMA CGM Santos"|S813|+2026-12-26T00:00:00Z/11
+Q101919889|P2317|"PU7596"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9649835/cma-cgm-santos"|S1476|en:"CMA CGM Group fleet: CMA CGM Santos"|S813|+2026-12-26T00:00:00Z/11
+Q101919889|P2317|"PU7596"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SANTOS, call sign PU7596 (updated 19 June 2025)"|S577|+2025-06-19T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q101919889|P587|"710033540"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM SANTOS, call sign PU7596 (updated 19 June 2025)"|S577|+2025-06-19T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q101919889|P1083|3884U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9649835/cma-cgm-santos"|S1476|en:"CMA CGM Group fleet: CMA CGM Santos"|S813|+2026-12-26T00:00:00Z/11
+Q101919889|P2262|12.5U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9649835/cma-cgm-santos"|S1476|en:"CMA CGM Group fleet: CMA CGM Santos"|S813|+2026-12-26T00:00:00Z/11
+Q101919889|P2261|37.3U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9649835/cma-cgm-santos"|S1476|en:"CMA CGM Group fleet: CMA CGM Santos"|S813|+2026-12-26T00:00:00Z/11
+Q101919889|P1093|42814|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9649835/cma-cgm-santos"|S1476|en:"CMA CGM Group fleet: CMA CGM Santos"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q101919889$9CDF0373-9A0B-4870-83A7-C1D3C7CDE794
+Q101919889|P729|+2013-10-28T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9649835/cma-cgm-santos"|S1476|en:"CMA CGM Group fleet: CMA CGM Santos"|S813|+2026-12-26T00:00:00Z/11
+Q101919889|P5006|"45823"|S854|"https://vesselregister.dnv.com/vesselregister/details/45823"|S1476|en:"DNV Vessel Register: CMA CGM SANTOS (IMO 9649835)"|S813|+2026-12-26T00:00:00Z/11
+Q101919889|P8047|Q155|S854|"https://vesselregister.dnv.com/vesselregister/details/45823"|S1476|en:"DNV Vessel Register: CMA CGM SANTOS (IMO 9649835)"|S813|+2026-12-26T00:00:00Z/11
+Q101919889|P2317|"PU7596"|S854|"https://vesselregister.dnv.com/vesselregister/details/45823"|S1476|en:"DNV Vessel Register: CMA CGM SANTOS (IMO 9649835)"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q101919889$E73E625E-6C6B-4D37-AB74-F76830C8A6EC
+Q101919889|P532|Q8678|S854|"https://vesselregister.dnv.com/vesselregister/details/45823"|S1476|en:"DNV Vessel Register: CMA CGM SANTOS (IMO 9649835)"|S813|+2026-12-26T00:00:00Z/11
+Q101919889|P571|+2013-10-28T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/45823"|S1476|en:"DNV Vessel Register: CMA CGM SANTOS (IMO 9649835)"|S813|+2026-12-26T00:00:00Z/11
+Q101919889|P2262|12.5U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/45823"|S1476|en:"DNV Vessel Register: CMA CGM SANTOS (IMO 9649835)"|S813|+2026-12-26T00:00:00Z/11
+Q101919889|P2261|37.3U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/45823"|S1476|en:"DNV Vessel Register: CMA CGM SANTOS (IMO 9649835)"|S813|+2026-12-26T00:00:00Z/11
+Q101919889|P1093|42814|S854|"https://vesselregister.dnv.com/vesselregister/details/45823"|S1476|en:"DNV Vessel Register: CMA CGM SANTOS (IMO 9649835)"|S813|+2026-12-26T00:00:00Z/11
+Q101919889|P2043|228U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/45823"|S1476|en:"DNV Vessel Register: CMA CGM SANTOS (IMO 9649835)"|S813|+2026-12-26T00:00:00Z/11
+Q101919889|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/45823"|S1476|en:"DNV Vessel Register: CMA CGM SANTOS (IMO 9649835)"|S813|+2026-12-26T00:00:00Z/11
