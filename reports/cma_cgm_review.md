@@ -520,91 +520,93 @@ The batch brings 41 of the 57 flags that looked out of date into line. A tracker
 
 I retrieved 12 ships from BV's fleet search before it returned server errors four times in a row. These are the rest; I can retry later.
 
+In priority order: flag first, then call sign, then the number of facts missing. Stop wherever you like.
+
 | Ship | IMO | To get | Also listed with |
 |---|---|---|---|
 | CMA CGM Adonis | 9882528 | beam, yard no., builder, tonnage, length, second source: flag, second source: size or build year | – |
-| CMA CGM Africa Two | 9451927 | beam | – |
+| CMA CGM Everglade | 9894985 | build date, beam, yard no., builder, tonnage, length, home port | – |
+| CMA CGM Kimberley | 9894973 | beam, yard no., builder, tonnage, length, home port, second source: size or build year | – |
 | CMA CGM Altamira | 9961350 | build date, beam, yard no., builder, tonnage, length | – |
-| CMA CGM Antoine de Saint Exupery | 9776418 | yard no. | – |
+| CMA CGM Cape Cod | 9938133 | build date, beam, yard no., builder, tonnage, length | – |
+| CMA CGM Galapagos | 9894997 | yard no., builder, tonnage, home port, length, second source: size or build year | – |
+| CMA CGM Grace Bay | 9938145 | build date, beam, yard no., builder, tonnage, length | – |
+| CMA CGM Hermes | 9882499 | build date, yard no., builder, tonnage, length, second source: size or build year | – |
+| CMA CGM Maui | 9938157 | build date, beam, yard no., builder, tonnage, length | – |
+| CMA CGM Mombasa | 9367815 | build date, beam, yard no., builder, tonnage, length | – |
+| CMA CGM Osiris | 9882504 | build date, beam, yard no., builder, tonnage, length | – |
+| CMA CGM Salamanque | 9961348 | build date, beam, yard no., builder, tonnage, length | – |
+| CMA CGM Sinnamary | 9845673 | build date, beam, yard no., builder, tonnage, length | – |
+| CMA CGM Sintra | 9961362 | build date, beam, yard no., builder, tonnage, length | – |
+| CMA CGM Vendome | 9987213 | build date, beam, yard no., builder, tonnage, length | – |
+| CMA CGM Zephyr | 9882487 | yard no., builder, tonnage, home port, length, second source: size or build year | – |
+| CMA CGM Cedrus | 9938121 | yard no., builder, tonnage, length, second source: size or build year | – |
+| CMA CGM Tage | 9674555 | yard no., builder, tonnage, length, second source: size or build year | – |
+| CMA CGM Ural | 9705079 | builder, tonnage, length, second source: size or build year | – |
+| CMA CGM Blue Whale | 9317963 | yard no., length, second source: size or build year | – |
+| CMA CGM Elbe | 9674529 | yard no., tonnage, second source: size or build year | – |
+| CMA CGM Khao Sok | 9925837 | beam, yard no., builder | – |
+| CMA CGM Kou Rou | 9845659 | beam, tonnage, length | – |
+| CMA CGM Loire | 9674531 | tonnage, length, second source: size or build year | – |
+| CMA CGM Tiga | 9938418 | beam, yard no., builder | – |
+| Cma Cgm Titus | 9450636 | beam, yard no., builder | – |
+| CMA CGM Tivoli | 9961312 | beam, yard no., tonnage | – |
+| Irenes Rainbow | 9303780 | beam, yard no., second source: size or build year | – |
+| Seatrade Orange | 9690092 | yard no., builder, second source: size or build year | – |
+| Seatrade White | 9756092 | yard no., builder, second source: size or build year | – |
 | CMA CGM Aquila | 9410741 | beam, yard no. | – |
 | CMA CGM Benjamin Franklin | 9706891 | beam, builder | – |
-| CMA CGM Blue Whale | 9317963 | yard no., length, second source: size or build year | – |
-| CMA CGM Cape Cod | 9938133 | build date, beam, yard no., builder, tonnage, length | – |
-| CMA CGM Cayenne | 9709192 | beam | – |
-| CMA CGM Cedrus | 9938121 | yard no., builder, tonnage, length, second source: size or build year | – |
 | CMA CGM Centaurus | 9410777 | yard no., second source: size or build year | – |
 | CMA CGM Columba | 9410789 | yard no., second source: size or build year | – |
 | CMA CGM Constanza | 9471202 | beam, yard no. | – |
-| CMA CGM Corte Real | 9454400 | second source: size or build year | – |
 | CMA CGM Eiffel | 9248112 | beam, length | – |
-| CMA CGM Elbe | 9674529 | yard no., tonnage, second source: size or build year | – |
 | CMA CGM Ermitage | 9961295 | beam, yard no. | – |
-| CMA CGM Everglade | 9894985 | build date, beam, yard no., builder, tonnage, length, home port | – |
 | CMA CGM Fort De France | 9809825 | beam, builder | – |
 | CMA CGM Fort Fleur Depee | 9809851 | beam, builder | – |
 | CMA CGM Fort Royal | 9809837 | beam, builder | – |
 | CMA CGM Fort Saint Charles | 9809849 | beam, builder | – |
-| CMA CGM Fort St Pierre | 9261891 | beam | – |
 | CMA CGM Fort Ste Marie | 9261906 | beam, yard no. | – |
-| CMA CGM Galapagos | 9894997 | yard no., builder, tonnage, home port, length, second source: size or build year | – |
 | CMA CGM Gemini | 9410791 | yard no., second source: size or build year | – |
-| CMA CGM Georg Forster | 9702144 | beam | – |
-| CMA CGM Goya | 9365972 | beam | – |
-| CMA CGM Grace Bay | 9938145 | build date, beam, yard no., builder, tonnage, length | – |
 | CMA CGM Greenland | 9895006 | beam, yard no. | – |
-| CMA CGM Hermes | 9882499 | build date, yard no., builder, tonnage, length, second source: size or build year | – |
 | CMA CGM Jacques Cartier | 9454450 | yard no., second source: size or build year | – |
-| CMA CGM Jean Mermoz | 9776420 | beam | – |
-| CMA CGM Kailas | 9339545 | beam | – |
-| CMA CGM Khao Sok | 9925837 | beam, yard no., builder | – |
-| CMA CGM Kimberley | 9894973 | beam, yard no., builder, tonnage, length, home port, second source: size or build year | – |
-| CMA CGM Kou Rou | 9845659 | beam, tonnage, length | – |
-| CMA CGM La Traviata | 9299795 | second source: size or build year | – |
 | CMA CGM Lamartine | 9409194 | yard no., second source: size or build year | – |
-| CMA CGM Laperouse | 9454412 | second source: size or build year | – |
-| CMA CGM Loire | 9674531 | tonnage, length, second source: size or build year | – |
-| CMA CGM Louis Bleriot | 9776432 | beam | – |
 | CMA CGM Marseille | 9709207 | beam, yard no. | – |
-| CMA CGM Maui | 9938157 | build date, beam, yard no., builder, tonnage, length | – |
-| CMA CGM Mermaid | 9961283 | yard no. | – |
-| CMA CGM Mombasa | 9367815 | build date, beam, yard no., builder, tonnage, length | – |
 | CMA CGM Mozart | 9280615 | beam, second source: size or build year | – |
 | CMA CGM Nabucco | 9299630 | yard no., second source: size or build year | – |
-| CMA CGM Nador | 9396696 | beam | – |
 | CMA CGM ORSAY | 1028059 | beam, yard no. | – |
-| CMA CGM Osiris | 9882504 | build date, beam, yard no., builder, tonnage, length | – |
 | CMA Cgm Pegasus | 9399210 | yard no., second source: size or build year | – |
 | CMA CGM Puget | 9248124 | yard no., second source: size or build year | – |
 | CMA CGM Red | 9690107 | yard no., second source: size or build year | – |
 | CMA CGM Rundale | 9961300 | beam, yard no. | – |
-| CMA CGM Saint Germain | 9987201 | beam | – |
 | CMA CGM Saint Laurent | 9709219 | beam, yard no. | – |
-| CMA CGM Salamanque | 9961348 | build date, beam, yard no., builder, tonnage, length | – |
-| CMA CGM Seine | 9987196 | beam | – |
-| CMA CGM Sinnamary | 9845673 | build date, beam, yard no., builder, tonnage, length | – |
-| CMA CGM Sintra | 9961362 | build date, beam, yard no., builder, tonnage, length | – |
-| CMA CGM Sydney | 9315953 | beam | – |
-| CMA CGM Tage | 9674555 | yard no., builder, tonnage, length, second source: size or build year | – |
-| CMA CGM Tiga | 9938418 | beam, yard no., builder | – |
 | CMA CGM Titan | 9399222 | yard no., second source: size or build year | – |
-| Cma Cgm Titus | 9450636 | beam, yard no., builder | – |
-| CMA CGM Tivoli | 9961312 | beam, yard no., tonnage | – |
-| CMA CGM Tokyo | 9629380 | beam | – |
-| CMA CGM Ural | 9705079 | builder, tonnage, length, second source: size or build year | – |
 | CMA CGM Vasco de Gama | 9706889 | beam, builder | – |
-| CMA CGM Vendome | 9987213 | build date, beam, yard no., builder, tonnage, length | – |
-| CMA CGM Zephyr | 9882487 | yard no., builder, tonnage, home port, length, second source: size or build year | – |
-| CMA CGM Zheng He | 9706906 | beam | – |
 | Cosco Osaka | 9400291 | beam, yard no. | – |
+| MCC Kyoto | 9357547 | beam, builder | – |
+| Nicolas Delmas | 9220861 | beam, yard no. | – |
+| CMA CGM Africa Two | 9451927 | beam | – |
+| CMA CGM Antoine de Saint Exupery | 9776418 | yard no. | – |
+| CMA CGM Cayenne | 9709192 | beam | – |
+| CMA CGM Corte Real | 9454400 | second source: size or build year | – |
+| CMA CGM Fort St Pierre | 9261891 | beam | – |
+| CMA CGM Georg Forster | 9702144 | beam | – |
+| CMA CGM Goya | 9365972 | beam | – |
+| CMA CGM Jean Mermoz | 9776420 | beam | – |
+| CMA CGM Kailas | 9339545 | beam | – |
+| CMA CGM La Traviata | 9299795 | second source: size or build year | – |
+| CMA CGM Laperouse | 9454412 | second source: size or build year | – |
+| CMA CGM Louis Bleriot | 9776432 | beam | – |
+| CMA CGM Mermaid | 9961283 | yard no. | – |
+| CMA CGM Nador | 9396696 | beam | – |
+| CMA CGM Saint Germain | 9987201 | beam | – |
+| CMA CGM Seine | 9987196 | beam | – |
+| CMA CGM Sydney | 9315953 | beam | – |
+| CMA CGM Tokyo | 9629380 | beam | – |
+| CMA CGM Zheng He | 9706906 | beam | – |
 | Cosco Shipping Panama | 9732606 | second source: size or build year | – |
 | CPO Jacksonville | 9445576 | beam | – |
-| Irenes Rainbow | 9303780 | beam, yard no., second source: size or build year | – |
 | Ital Laguna | 9322463 | beam | – |
-| MCC Kyoto | 9357547 | beam, builder | – |
 | Nefeli | 9491628 | second source: size or build year | – |
-| Nicolas Delmas | 9220861 | beam, yard no. | – |
-| Seatrade Orange | 9690092 | yard no., builder, second source: size or build year | – |
-| Seatrade White | 9756092 | yard no., builder, second source: size or build year | – |
 | Zim Tarragona | 9471214 | beam | – |
 
 ### China Classification Society (12)
