@@ -6,6 +6,7 @@ Covers CMA CGM, APL and Mercosul Line ships. Batches 92018, 92019 and 92023 have
 
 7705 commands on 409 ships: 289 existing items and 120 new ones.
 
+- **President JQ Adams** (IMO 9938327, ex CMA CGM Sahara until 2023; US flag, classed with BV) has no Wikidata item. BV does not name its operator. The [MARAD US-flag fleet list](https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf) should; MARAD refuses automated requests, so open it yourself.
 - **Operator:** 249 existing ships and all 120 new ones get CMA CGM (Santos gets Mercosul Line).
 - **Flags:** 0 existing ships change current flag and 0 get their first.
 - **Names:** 106 existing items get a new label. Old names stay as aliases.
