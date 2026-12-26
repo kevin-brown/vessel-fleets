@@ -121,7 +121,7 @@ and flag are sourced (ClassNK ships and the five ABS ships whose pages you sent)
 - **Ever Origin and Outwit:** their ClassNK pages show outside owners and managers (Eastern Muse and
   Toei Korea; Forward Gloria, and Daiwa Kisen), so they look chartered and still have no operator
   reference.
-- **11 ships in all still have no reference for operator (P137):** Q83603038, Q83603051, Ever Omni, Ever Origin, Ever Outwit, Ever Verse, Ever Verve, Ever Vibe, Ever Vista, Ever Vive, Ever Wise. To leave any out, delete its lines.
+- **11 ships in all still have no reference for operator (P137):** Ever Urban, Ever Useful, Ever Omni, Ever Origin, Ever Outwit, Ever Verse, Ever Verve, Ever Vibe, Ever Vista, Ever Vive, Ever Wise. To leave any out, delete its lines.
 
 Their TEU, where only ABS gives it (Ever Magic, Meta, Model, Omni, Wise), is ABS's round design figure.
 
