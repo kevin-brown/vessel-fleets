@@ -7,13 +7,15 @@
 - `one.csv` on `main` (pulled 25 December) has all 184. Its flags differ from ONE's list only on the four ships under Judgement calls; ONE Orinoco and Parana have none. It shows China for the three Seaspan ships, where Gard shows Singapore.
 
 ## Batch 3 (`next_quickstatements.txt`)
-448 lines. It passes lint and preview. Run it once.
+666 lines. It passes lint; the preview has not been run since the Seaspan and latest ClassNK changes. Run it once.
 
 - **MMSI and call signs:** from VesselFinder, fetched at one request every 10 seconds. MMSI coverage goes from 47 ships to 179. Each value matches the ship's flag number range.
 - **This departs from the fleet-review rule** that ship trackers are leads, not references. Delete the lines citing vesselfinder.com if you would rather keep to it.
-- **Flag to Singapore:** Seaspan Osprey, Falcon, Harrier (VesselFinder and Gard; China ends), ONE Orinoco and Parana (VesselFinder and ONE's list).
+- **Flag to Singapore:** ONE Orinoco and Parana (VesselFinder and ONE's list).
 - **Not written:** VesselFinder shows another flag than Wikidata for ONE Hawk, ONE Treasure, ONE Ibis and ONE Crane (Liberia, against Panama) and ONE Cosmos (Singapore, against Panama). Check these on a register.
-- **Renames to settle:** Osprey is Sao Paulo Express (VesselFinder, Gard), Harrier is Espirito Santo Express (VesselFinder, Gard) and Falcon is Parana Express (VesselFinder, EU MRV 2025). No names or operators are changed yet.
+- **Three ships leave ONE:** Seaspan Osprey is now Sao Paulo Express (31 October 2025), Falcon is Parana Express (6 October) and Harrier is Espirito Santo Express (18 October). ABS Record gives the names, flags and dates; Seaspan's fleet list shows Hapag-Lloyd as charterer. ONE's operator statement ends with no date and Hapag-Lloyd is added, also with no date, since the charter start is not published.
+- **Their flags:** China, then Hong Kong, then Singapore. ABS shows no China period for Falcon or Harrier, so that statement just ends. The 4 June 2020 entries look like when ABS's record began, so they are not used as start dates.
+- **Their deadweight** is not written: ABS lists two load lines for each. Espirito Santo Express's class is shown as suspended.
 - VesselFinder's dimensions are rounded, so none are used.
 
 Batch 3 also tidies three names: drops ONE Theseus's duplicate official name (its Yang Ming reference moves to the other), the 2010 start date on "Mol Charisma", and MOL Courage's "Mol Courage".
@@ -21,6 +23,8 @@ Batch 3 also tidies three names: drops ONE Theseus's duplicate official name (it
 Batch 3 also carries ClassNK screenshots for Swan River, Athens, Bai Chay and Bangkok Bridge, ONE George Washington, Madrid, Presence and Daniella, MOL Earnest and NYK Rigel. MOL Earnest moves from Panama to Liberia. Gross tonnage is replaced on George Washington, Madrid, Presence and Daniella; deadweight on Madrid, Daniella, Bangkok Bridge and Rigel; length on Madrid (365 to 365.94 m).
 
 Seven more ClassNK ships: MOL Explorer and Experience, ONE Brazil, Durban, Maestro, Milano and Arcadia. Gross tonnage is replaced on Brazil, Durban and Maestro; deadweight on Explorer, Brazil and Experience; Experience's length and draught; Arcadia's draught and port (Panama to George Town).
+
+Twelve more ClassNK ships: NYK Constellation, Daedalus, Remus, Paula and Silvia, ONE Marvel, Theseus, Manchester, Eagle, Wren and Aquila, and Brooklyn Bridge. Gross tonnage is replaced on Remus, Theseus, Manchester, Eagle, Wren, Aquila and Brooklyn Bridge; ONE Theseus's two deadweights end for 80,220. NYK Silvia's yard number "1280" becomes "S1280".
 
 ## What batch 91691 changed
 
@@ -52,9 +56,6 @@ On [Equasis](https://www.equasis.org), search by IMO and open the ship history (
 
 | IMO | Ship | What it settles |
 |---|---|---|
-| 9786736 | Seaspan Osprey | Gard names it Sao Paulo Express, Singapore. Operator and rename date? |
-| 9793909 | Seaspan Falcon | Gard: Seaspan Falcon, Singapore. EU MRV 2025: Parana Express. Which name is current, and who operates it? |
-| 9793923 | Seaspan Harrier | Gard names it Espirito Santo Express, Singapore. Operator and rename date? |
 | 9388340 | ONE Cosmos | Flag: Singapore or Hong Kong |
 | 9937311 | ONE Orinoco | Current flag (none on Wikidata) |
 | 9937335 | ONE Parana | Current flag (none on Wikidata) |
@@ -62,7 +63,7 @@ On [Equasis](https://www.equasis.org), search by IMO and open the ship history (
 ## Needs a manual look
 These are existing Wikidata values that a batch line cannot cleanly fix, or that need a choice between sources.
 
-- ONE Theseus (Q83566151): two TEU figures (6480, 5704) and two deadweights.
+- ONE Theseus (Q83566151): two TEU figures (6480, 5704); ClassNK gives 6,661.
 - NYK Vega, NYK Vesta, NYK Virgo: two lengths each (338 and 338.17 m).
 
 ## Not covered
@@ -75,30 +76,18 @@ The counts and tables below include both batches.
 
 ## Screenshots needed, by class register
 
-137 ships need more information. Start at the top of a table: ships with the most missing fields come first. Any number per message is fine, as long as each screenshot shows the IMO number.
+122 ships need more information. Start at the top of a table: ships with the most missing fields come first. Any number per message is fine, as long as each screenshot shows the IMO number.
 
 Capture the general particulars, dimensions, tonnage and builder details. ClassNK shows all of them on one page. I have not checked the other registers. **Missing** has no value on Wikidata; **Confirm** has a value with no source.
 
 MMSI is left out of these tables; batch 3 covers it.
 
-### ClassNK (81)
+### ClassNK (69)
 
 [ClassNK Register of Ships](https://www.classnk.or.jp/register/regships/regships.aspx), search by IMO. ONE Swan and ONE Motivator are placed here from their safety certificates and web results, not a class record.
 
 | Ship | IMO | Missing | Confirm |
 |---|---|---|---|
-| NYK Constellation | 9337626 | call sign, width/beam, yard no. | builder |
-| NYK Daedalus | 9337614 | width/beam, deadweight, yard no. | builder |
-| NYK Remus | 9416965 | width/beam, deadweight, yard no. | builder |
-| ONE Marvel | 9475612 | call sign, width/beam, yard no. | builder |
-| ONE Theseus | 9356701 | call sign, width/beam, yard no. | builder |
-| ONE Manchester | 9706748 | width/beam, builder, yard no. |  |
-| NYK Paula | 9419632 | builder, yard no. | call sign, port, width/beam, deadweight, TEU |
-| NYK Silvia | 9419656 | call sign, width/beam | length, deadweight, builder, yard no. |
-| ONE Eagle | 9741396 | call sign, width/beam | GT, length, builder, yard no. |
-| ONE Wren | 9784776 | width/beam, deadweight | GT, length, builder, yard no. |
-| Brooklyn Bridge | 9458999 | call sign, yard no. | GT, width/beam, builder |
-| ONE Aquila | 9806043 | call sign, width/beam | port, builder, yard no. |
 | ONE Honolulu | 9588079 | deadweight, yard no. | length, width/beam, builder |
 | ONE Maxim | 9424936 | builder, yard no. | GT, width/beam, TEU |
 | ONE Meishan | 9805465 | builder, yard no. | GT, width/beam, deadweight |
@@ -235,16 +224,6 @@ The DNV register was already read by script, so send the [Equasis](https://www.e
 | ONE Resilience | 9952751 |  | flag |
 | ONE Resolution | 9952763 |  | flag |
 | Seaspan Belief | 9713351 |  | GT |
-
-### ABS (3)
-
-[ABS Record](https://ww2.eagle.org), search by IMO. ABS comes from Gard's pages for [Osprey](https://gard.no/vessels/79285/), [Falcon](https://gard.no/vessels/79280/) and [Harrier](https://gard.no/vessels/79278/).
-
-| Ship | IMO | Missing | Confirm |
-|---|---|---|---|
-| Seaspan Osprey | 9786736 | NT, width/beam, deadweight, builder, yard no., TEU | flag, call sign, port, GT |
-| Seaspan Falcon | 9793909 | NT, TEU | flag, call sign, port, GT, width/beam, deadweight, builder, yard no. |
-| Seaspan Harrier | 9793923 | NT, TEU | flag, call sign, port, GT, width/beam, builder, yard no. |
 
 ## Ships needing a charter source before they can be added (115)
 
