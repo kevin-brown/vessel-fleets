@@ -3,7 +3,7 @@
 ## Where things stand
 - Batches [91465](https://qs-dev.toolforge.org/batch/91465/) and
   [91689](https://qs-dev.toolforge.org/batch/91689/) ran.
-- Next batch: `next_quickstatements.txt` (3300 lines). Not yet run.
+- Next batch: `next_quickstatements.txt` (3310 lines). Not yet run.
 - The main source is now Evergreen Line's vessel particulars pages, which you pasted
   (https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp). They list 199 ships in
   14 classes, matching the overview's totals.
@@ -109,10 +109,9 @@ and is missing from it. Equasis history would show which of the others have left
 and flag are sourced (ClassNK ships and the five ABS ships whose pages you sent).
 - **Ever Magic, Meta, Model and Wise:** operator cited to their ABS Owner tabs, which give Evergreen
   Marine (Asia) as registered owner and no other operating company.
-- **Ever Omni:** ABS and your Equasis pages give San Clemente/Tokyo Sangyo as registered owner,
-  Shoei Kisen as ship and commercial manager and SMTech as ISM manager, with no Evergreen company.
-  It still has no operator reference. A web search found no charter announcement for it, Ever Origin
-  or Ever Outwit.
+- **Ever Omni, Origin and Outwit:** your Equasis pages show outside owners and managers, and no
+  Evergreen company (Omni: Shoei Kisen and SMTech; Origin: Toei; Outwit: Daiwa Kisen). They have no
+  operator reference. A web search found no charter announcement for any of them.
 - **Ever Pearl and Prima:** operator cited to their ClassNK pages, which give an Evergreen company as
   registered owner and manager. Their builder, Evergreen Shipyard Corp., has no Wikidata item that I
   found, so it is not set.
@@ -122,9 +121,6 @@ and flag are sourced (ClassNK ships and the five ABS ships whose pages you sent)
   Evergreen Marine (Asia) as registered owner and Evergreen Marine Corp. (Taiwan) as manager.
 - **Ever Eclat, Edify, Educe, Magna and Match:** operator cited to their ClassNK pages, which give
   Evergreen Marine (Asia) as registered owner and Evergreen Marine Corp. (Taiwan) as manager.
-- **Ever Origin and Outwit:** their ClassNK pages show outside owners and managers (Eastern Muse and
-  Toei Korea; Forward Gloria, and Daiwa Kisen), so they look chartered and still have no operator
-  reference.
 - **3 ships still have no reference for operator (P137):** Ever Omni, Origin and Outwit, which look
   chartered. To leave any out, delete its lines.
 
