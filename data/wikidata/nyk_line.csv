@@ -1,0 +1,9 @@
+fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
+NYK Line,NYK Line,Hakone Maru,6817194,,,,,1968,,,216.59,,,,https://www.wikidata.org/wiki/Q1570037
+NYK Line,NYK Line,Galaxy Leader,9237307,311408000,The Bahamas,,,2002,,,189,48710,,,https://www.wikidata.org/wiki/Q52351362
+NYK Line,NYK Line,Positive Leader,9340776,,Panama,,,2006,,,180,43810,,,https://www.wikidata.org/wiki/Q83650404
+NYK Line,NYK Line,IMO 9342906,9342906,,Japan,,,2005,,,199.94,62393,,,https://www.wikidata.org/wiki/Q83645845
+NYK Line,NYK Line,Hestia Leader,9355226,,Japan,,,2008,,,,,,,https://www.wikidata.org/wiki/Q101899929
+NYK Line,NYK Line,Volans Leader,9381237,372884000,Panama,,,2007,,,200,61775,,,https://www.wikidata.org/wiki/Q52377988
+NYK Line,NYK Line,Heritage Leader,9441556,,The Bahamas,,,2011,,,199.95,58767,,,https://www.wikidata.org/wiki/Q85286340
+NYK Line,NYK Line,IMO 9832561,9832561,357155000,Panama,,,2018,,,199.9,70497,19115,,https://www.wikidata.org/wiki/Q104379383
