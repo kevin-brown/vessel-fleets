@@ -1026,6 +1026,25 @@ Q104378568|P587|"249058000"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/
 Q104378568|P1093|36946|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1917834"|S1476|en:"ITU MARS ship station: CMA CGM FORT SAINT CHARLES, call sign 9HA6088"|S813|+2026-12-26T00:00:00Z/11
 Q104378568|P137|Q1023867|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1917834"|S1476|en:"ITU MARS ship station: CMA CGM FORT SAINT CHARLES, call sign 9HA6088"|S813|+2026-12-26T00:00:00Z/11
 Q104378568|P1448|en:"CMA CGM Fort Saint Charles"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1917834"|S1476|en:"ITU MARS ship station: CMA CGM FORT SAINT CHARLES, call sign 9HA6088"|S813|+2026-12-26T00:00:00Z/11
+Q83638316|P8047|Q233|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1526219"|S1476|en:"ITU MARS ship station: CMA CGM ABIDJAN, call sign 9HA5661"|S813|+2026-12-26T00:00:00Z/11
+Q83638316|P2317|"9HA5661"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1526219"|S1476|en:"ITU MARS ship station: CMA CGM ABIDJAN, call sign 9HA5661"|S813|+2026-12-26T00:00:00Z/11
+Q83638316|P587|"256022000"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1526219"|S1476|en:"ITU MARS ship station: CMA CGM ABIDJAN, call sign 9HA5661"|S813|+2026-12-26T00:00:00Z/11
+Q83638316|P1093|18327|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1526219"|S1476|en:"ITU MARS ship station: CMA CGM ABIDJAN, call sign 9HA5661"|S813|+2026-12-26T00:00:00Z/11
+Q83638316|P127|Q1023867|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1526219"|S1476|en:"ITU MARS ship station: CMA CGM ABIDJAN, call sign 9HA5661"|S813|+2026-12-26T00:00:00Z/11
+Q83638316|P1448|en:"CMA CGM Abidjan"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1526219"|S1476|en:"ITU MARS ship station: CMA CGM ABIDJAN, call sign 9HA5661"|S813|+2026-12-26T00:00:00Z/11
+Q83631960|P8047|Q233|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1476497"|S1476|en:"ITU MARS ship station: CMA CGM ALIAGA, call sign 9HA5518"|S813|+2026-12-26T00:00:00Z/11
+Q83631960|P2317|"9HA5518"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1476497"|S1476|en:"ITU MARS ship station: CMA CGM ALIAGA, call sign 9HA5518"|S813|+2026-12-26T00:00:00Z/11
+Q83631960|P587|"229573000"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1476497"|S1476|en:"ITU MARS ship station: CMA CGM ALIAGA, call sign 9HA5518"|S813|+2026-12-26T00:00:00Z/11
+Q83631960|P1093|38332|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1476497"|S1476|en:"ITU MARS ship station: CMA CGM ALIAGA, call sign 9HA5518"|S813|+2026-12-26T00:00:00Z/11
+Q83631960|P127|Q1023867|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1476497"|S1476|en:"ITU MARS ship station: CMA CGM ALIAGA, call sign 9HA5518"|S813|+2026-12-26T00:00:00Z/11
+Q83631960|P1448|en:"CMA CGM Aliaga"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1476497"|S1476|en:"ITU MARS ship station: CMA CGM ALIAGA, call sign 9HA5518"|S813|+2026-12-26T00:00:00Z/11
+Q83631960|Lde|"CMA CGM Aliaga"
+Q83631960|Len|"CMA CGM Aliaga"
+Q83631960|Aen|"Nordautumn"
+Q83631960|Lfr|"CMA CGM Aliaga"
+Q83631960|Llv|"CMA CGM Aliaga"
+Q83631960|Lnl|"CMA CGM Aliaga"
+Q83631960|Lpt|"CMA CGM Aliaga"
 CREATE
 LAST|Len|"APL Saipan"
 LAST|Den|"container ship"
