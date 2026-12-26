@@ -19,3 +19,24 @@ Q907340|Lpt|"Seaventure"
 Q907340|Aen|"MS Bremen"|"Bremen"
 Q907340|Aga|"MS Bremen"
 Q907340|Apt|"Bremen"
+Q63479735|P2317|"9HA5276"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: HANSEATIC NATURE (IMO 9817133)"|S813|+2026-12-26T00:00:00Z/11
+Q63479735|P587|"215768000"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: HANSEATIC NATURE (IMO 9817133)"|S813|+2026-12-26T00:00:00Z/11
+Q65237877|P2317|"9HA5274"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: HANSEATIC INSPIRATION (IMO 9817145)"|S813|+2026-12-26T00:00:00Z/11
+Q65237877|P587|"215766000"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: HANSEATIC INSPIRATION (IMO 9817145)"|S813|+2026-12-26T00:00:00Z/11
+Q109382161|P2317|"9HA5400"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: HANSEATIC SPIRIT (IMO 9857640)"|S813|+2026-12-26T00:00:00Z/11
+Q109382161|P587|"215973000"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: HANSEATIC SPIRIT (IMO 9857640)"|S813|+2026-12-26T00:00:00Z/11
+Q907340|P2317|"C6IC6"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: SEAVENTURE (MMSI 311001633)"|S813|+2026-12-26T00:00:00Z/11
+Q907340|P587|"311001633"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: SEAVENTURE (MMSI 311001633)"|S813|+2026-12-26T00:00:00Z/11
+Q63479735|P2317|"C6ED6"|P582|somevalue|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: HANSEATIC NATURE (IMO 9817133)"|S813|+2026-12-26T00:00:00Z/11
+Q65237877|P2317|"C6EJ3"|P582|somevalue|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: HANSEATIC INSPIRATION (IMO 9817145)"|S813|+2026-12-26T00:00:00Z/11
+Q907340|P2317|"C6JC3"|P582|somevalue|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: SEAVENTURE (MMSI 311001633)"|S813|+2026-12-26T00:00:00Z/11
+Q907340|P587|"308429000"|P582|somevalue|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: SEAVENTURE (MMSI 311001633)"|S813|+2026-12-26T00:00:00Z/11
+Q63479735|P532|Q23800|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v121-25122026-EU MRV Publication of information"|S577|+2026-12-25T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q65237877|P532|Q23800|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2024-v259-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q65237877|P532|Q2467|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2024-v259-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q109382161|P4519|2112U191118|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HANSEATIC SPIRIT (IMO 9857640)"|S813|+2026-12-26T00:00:00Z/11
+Q109382161|P1093|15651|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HANSEATIC SPIRIT (IMO 9857640)"|S813|+2026-12-26T00:00:00Z/11
+Q65237877|P1083|230|S854|"https://www.hl-cruises.com/fleet/expeditionships"|S1476|en:"Discover the HANSEATIC nature - HANSEATIC inspiration - HANSEATIC spirit"|S813|+2026-12-26T00:00:00Z/11
+Q109382161|P1083|230|S854|"https://www.hl-cruises.com/fleet/expeditionships"|S1476|en:"Discover the HANSEATIC nature - HANSEATIC inspiration - HANSEATIC spirit"|S813|+2026-12-26T00:00:00Z/11
+Q63479735|P2261|22U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HANSEATIC NATURE (IMO 9817133)"|S813|+2026-12-26T00:00:00Z/11
+Q109382161|P2261|22U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HANSEATIC SPIRIT (IMO 9857640)"|S813|+2026-12-26T00:00:00Z/11
