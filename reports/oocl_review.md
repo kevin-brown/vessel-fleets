@@ -3,6 +3,9 @@
 The batch ran as [QuickStatements batch 92272](https://qs-dev.toolforge.org/batch/92272/): 159 ships, 1654 commands, all verified on Wikidata on 26 December 2026.
 `data/wikidata/oocl.csv` now lists 158 of them (Manet is ended).
 
+A second run, [batch 92328](https://qs-dev.toolforge.org/batch/92328/), added class register data for 72 ships: 563 commands, all verified on Wikidata on 26 December 2026.
+The "Missing information" and "Gaps by ship" sections were counted before it.
+
 ## What the batch did
 
 - Adds OOCL as operator to every ship and creates the missing ones. OOCL-named ships also get a referenced flag.
