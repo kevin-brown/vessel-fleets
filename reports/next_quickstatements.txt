@@ -286,3 +286,5 @@ Q7892546|P879|"WAL-605"|S854|"https://web.archive.org/web/20110105081823/http://
 Q7892546|P879|"WLV-605"|S854|"https://web.archive.org/web/20110105081823/http://rudyalicelighthouse.net/CalLts/LV605/LV605.htm"|S1476|en:"WLV 605 - Lightship Relief"|S813|+2026-12-26T00:00:00Z/11
 Q136595463|P137|Q11224|P582|somevalue|S854|"https://uglyships.wordpress.com/wp-content/uploads/2009/09/nieuws_2009_37.pdf"|S1476|en:"Tugs & Towing News, 10th volume, no. 37"|S577|+2009-09-13T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q136595463|P730|somevalue|P1326|+1994-00-00T00:00:00Z/9|S854|"https://uglyships.wordpress.com/wp-content/uploads/2009/09/nieuws_2009_37.pdf"|S1476|en:"Tugs & Towing News, 10th volume, no. 37"|S577|+2009-09-13T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q136595463|P879|"WLI-65302"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-26T00:00:00Z/11
+Q136595463|P729|+1942-00-00T00:00:00Z/9|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-26T00:00:00Z/11
