@@ -1,15 +1,16 @@
 # Evergreen fleet review, 2026-12-26
 
 ## Where things stand
-- Batches [91465](https://qs-dev.toolforge.org/batch/91465/) and
-  [91689](https://qs-dev.toolforge.org/batch/91689/) ran.
-- Next batch: `next_quickstatements.txt` (3423 lines). Not yet run.
+- Batches [91465](https://qs-dev.toolforge.org/batch/91465/),
+  [91689](https://qs-dev.toolforge.org/batch/91689/) and
+  [92308](https://qs-dev.toolforge.org/batch/92308/) ran. All 3,423 commands of 92308 are verified on
+  Wikidata, and no batch is waiting.
 - The main source is now Evergreen Line's vessel particulars pages, which you pasted
   (https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp). They list 199 ships in
   14 classes, matching the overview's totals.
-- `data/wikidata/evergreen.csv` can be re-pulled after the batch runs.
+- `data/wikidata/evergreen.csv` on main was pulled while 92308 was still running, so re-pull it.
 
-## What the next batch does
+## What batch 92308 did
 - Creates 65 items for listed ships that Wikidata lacks.
 - Adds Evergreen as operator to 62 existing items and adds Evergreen's page as a reference
   on the 63 that already had it.
@@ -154,7 +155,7 @@ Left out, for you to check:
 The US Coast Guard keeps old records, so Ever Fit and Fame have probably moved to Liberia. Their ABS
 Record pages (and Tampa Triumph's and Ever Favor's register pages) would settle it.
 
-## Gaps after the next batch, by class register
+## Remaining gaps, by class register
 113 of 213 ships still lack something:
 Builder 85, Port 80, Call sign 12, MMSI 4, Yard no. 1.
 Registers, from the IACS file of 2026-12-17: ABS https://ww2.eagle.org, ClassNK
