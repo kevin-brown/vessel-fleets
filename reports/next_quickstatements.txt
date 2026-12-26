@@ -954,6 +954,7 @@ LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water
 LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"USCGC Muskingum"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P879|"WLR-75402"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P587|"366999515"|S854|"https://www.vesselfinder.com/vessels?name=CG+MUSKINGUM"|S1476|en:"VesselFinder vessel search: CG MUSKINGUM (MMSI 366999515)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"USCGC Chippewa"
 LAST|Den|"United States Coast Guard cutter WLR-75404"
@@ -963,6 +964,7 @@ LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water
 LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"USCGC Chippewa"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P879|"WLR-75404"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P587|"366999517"|S854|"https://www.vesselfinder.com/vessels?name=CG+CHIPPEWA"|S1476|en:"VesselFinder vessel search: CG CHIPPEWA (MMSI 366999517)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"USCGC Kickapoo"
 LAST|Den|"United States Coast Guard cutter WLR-75406"
@@ -972,6 +974,7 @@ LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water
 LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"USCGC Kickapoo"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P879|"WLR-75406"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P587|"366999518"|S854|"https://www.vesselfinder.com/vessels?name=CG+KICKAPOO"|S1476|en:"VesselFinder vessel search: CG KICKAPOO (MMSI 366999518)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"USCGC Kanawha"
 LAST|Den|"United States Coast Guard cutter WLR-75407"
@@ -981,6 +984,7 @@ LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water
 LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"USCGC Kanawha"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P879|"WLR-75407"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P587|"366999519"|S854|"https://www.vesselfinder.com/vessels?name=CG+KANAWHA"|S1476|en:"VesselFinder vessel search: CG KANAWHA (MMSI 366999519)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"USCGC Patoka"
 LAST|Den|"United States Coast Guard cutter WLR-75408"
@@ -990,6 +994,7 @@ LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water
 LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"USCGC Patoka"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P879|"WLR-75408"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P587|"366999520"|S854|"https://www.vesselfinder.com/vessels?name=CG+PATOKA"|S1476|en:"VesselFinder vessel search: CG PATOKA (MMSI 366999520)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"USCGC Chena"
 LAST|Den|"United States Coast Guard cutter WLR-75409"
@@ -999,6 +1004,7 @@ LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water
 LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"USCGC Chena"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P879|"WLR-75409"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P587|"366999521"|S854|"https://www.vesselfinder.com/vessels?name=CG+CHENA"|S1476|en:"VesselFinder vessel search: CG CHENA (MMSI 366999521)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"USCGC Hudson"
 LAST|Den|"United States Coast Guard cutter WLIC-801"
@@ -1008,6 +1014,7 @@ LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water
 LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"USCGC Hudson"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P879|"WLIC-801"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P587|"366999791"|S854|"https://www.vesselfinder.com/vessels?name=CG+HUDSON"|S1476|en:"VesselFinder vessel search: CG HUDSON (MMSI 366999791)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"USCGC Kennebec"
 LAST|Den|"United States Coast Guard cutter WLIC-802"
@@ -1017,6 +1024,7 @@ LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water
 LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"USCGC Kennebec"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P879|"WLIC-802"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P587|"366999642"|S854|"https://www.vesselfinder.com/vessels?name=CG+KENNEBEC"|S1476|en:"VesselFinder vessel search: CG KENNEBEC (MMSI 366999642)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"USCGC Buckthorn"
 LAST|Den|"United States Coast Guard cutter WLI-642"
@@ -1026,6 +1034,7 @@ LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water
 LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"USCGC Buckthorn"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P879|"WLI-642"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P587|"366999529"|S854|"https://www.vesselfinder.com/vessels?name=CGC+"|S1476|en:"VesselFinder vessel search: CGC BUCKTHORN (MMSI 366999529)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CG 29102"
 LAST|Den|"United States Coast Guard boat"
@@ -5103,6 +5112,7 @@ LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water
 LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"USCGC Tackle"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P879|"WYTL-65604"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P587|"366999528"|S854|"https://www.vesselfinder.com/vessels?name=CG+TACKLE"|S1476|en:"VesselFinder vessel search: CG TACKLE (MMSI 366999528)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"USCGC Towline"
 LAST|Den|"United States Coast Guard cutter WYTL-65605"
@@ -5121,6 +5131,7 @@ LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water
 LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"USCGC Bridle"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P879|"WYTL-65607"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P587|"366999971"|S854|"https://www.vesselfinder.com/vessels?name=CG+BRIDLE"|S1476|en:"VesselFinder vessel search: CG BRIDLE (MMSI 366999971)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"USCGC Pendant"
 LAST|Den|"United States Coast Guard cutter WYTL-65608"
@@ -5148,6 +5159,7 @@ LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water
 LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"USCGC Hawser"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P879|"WYTL-65610"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P587|"366999973"|S854|"https://www.vesselfinder.com/vessels?name=CGC+&page=2"|S1476|en:"VesselFinder vessel search: CGC HAWSER (MMSI 366999973)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"USCGC Line"
 LAST|Den|"United States Coast Guard cutter WYTL-65611"
@@ -5184,6 +5196,7 @@ LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water
 LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"USCGC Cimarron"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P879|"WLR-65502"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P587|"366999644"|S854|"https://www.vesselfinder.com/vessels?name=CG+CIMARRON"|S1476|en:"VesselFinder vessel search: CG CIMARRON (MMSI 366999644)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"USCGC Obion"
 LAST|Den|"United States Coast Guard cutter WLR-65503"
@@ -5202,6 +5215,7 @@ LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water
 LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"USCGC Scioto"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P879|"WLR-65504"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P587|"366999504"|S854|"https://www.vesselfinder.com/vessels?name=CG+SCIOTO"|S1476|en:"VesselFinder vessel search: CG SCIOTO (MMSI 366999504)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"USCGC Osage"
 LAST|Den|"United States Coast Guard cutter WLR-65505"
@@ -5220,6 +5234,7 @@ LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water
 LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"USCGC Sangamon"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P879|"WLR-65506"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P587|"366999506"|S854|"https://www.vesselfinder.com/vessels?name=CG+SANGAMON"|S1476|en:"VesselFinder vessel search: CG SANGAMON (MMSI 366999506)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"USCGC Bayberry"
 LAST|Den|"United States Coast Guard cutter WLI-65400"
@@ -5265,6 +5280,7 @@ LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water
 LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"USCGC Anvil"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P879|"WLIC-75301"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P587|"366999507"|S854|"https://www.vesselfinder.com/vessels?name=CG+ANVIL"|S1476|en:"VesselFinder vessel search: CG ANVIL (MMSI 366999507)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"USCGC Hammer"
 LAST|Den|"United States Coast Guard cutter WLIC-75302"
@@ -5274,6 +5290,7 @@ LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water
 LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"USCGC Hammer"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P879|"WLIC-75302"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P587|"366999509"|S854|"https://www.vesselfinder.com/vessels?name=CG+HAMMER"|S1476|en:"VesselFinder vessel search: CG HAMMER (MMSI 366999509)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"USCGC Sledge"
 LAST|Den|"United States Coast Guard cutter WLIC-75303"
@@ -5283,6 +5300,7 @@ LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water
 LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"USCGC Sledge"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P879|"WLIC-75303"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P587|"366999646"|S854|"https://www.vesselfinder.com/vessels?name=USCGC"|S1476|en:"VesselFinder vessel search: USCGC SLEDGE (MMSI 366999646)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"USCGC Mallet"
 LAST|Den|"United States Coast Guard cutter WLIC-75304"
@@ -5292,6 +5310,7 @@ LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water
 LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"USCGC Mallet"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P879|"WLIC-75304"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P587|"366999508"|S854|"https://www.vesselfinder.com/vessels?name=CGC+&page=2"|S1476|en:"VesselFinder vessel search: CGC MALLET (MMSI 366999508)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"USCGC Vise"
 LAST|Den|"United States Coast Guard cutter WLIC-75305"
@@ -5310,6 +5329,7 @@ LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water
 LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"USCGC Clamp"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P879|"WLIC-75306"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P587|"366999511"|S854|"https://www.vesselfinder.com/vessels?name=CGC+"|S1476|en:"VesselFinder vessel search: CGC CLAMP (MMSI 366999511)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"USCGC Wedge"
 LAST|Den|"United States Coast Guard cutter WLIC-75307"
@@ -5337,6 +5357,7 @@ LAST|P137|Q11224|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water
 LAST|P8047|Q30|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"USCGC Hatchet"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P879|"WLIC-75309"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P587|"366999512"|S854|"https://www.vesselfinder.com/vessels?name=CG+HATCHET"|S1476|en:"VesselFinder vessel search: CG HATCHET (MMSI 366999512)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"USCGC Axe"
 LAST|Den|"United States Coast Guard cutter WLIC-75310"
@@ -5424,3 +5445,56 @@ Q7866285|P879|"WMEC-627"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Asse
 Q7866298|P879|"WLR-75403"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
 Q83645706|P879|"WLM-554"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
 Q85811605|P879|"WLR-75405"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-25T00:00:00Z/11
+Q7866016|P587|"366999636"|S854|"https://www.vesselfinder.com/vessels?name=CG+BLUE+SHARK"|S1476|en:"VesselFinder vessel search: CG BLUE SHARK (MMSI 366999636)"|S813|+2026-12-26T00:00:00Z/11
+Q7866062|P587|"367267000"|S854|"https://www.vesselfinder.com/vessels?name=CG+DILIGENCE"|S1476|en:"VesselFinder vessel search: CG DILIGENCE (MMSI 367267000)"|S813|+2026-12-26T00:00:00Z/11
+Q7866089|P587|"366999514"|S854|"https://www.vesselfinder.com/vessels?name=CG+GASCONADE"|S1476|en:"VesselFinder vessel search: CG GASCONADE (MMSI 366999514)"|S813|+2026-12-26T00:00:00Z/11
+Q7866096|P587|"366999524"|S854|"https://www.vesselfinder.com/vessels?name=CG+GREENBRIER"|S1476|en:"VesselFinder vessel search: CG GREENBRIER (MMSI 366999524)"|S813|+2026-12-26T00:00:00Z/11
+Q125394992|P587|"366999707"|S854|"https://www.vesselfinder.com/vessels?name=CG+RIDLEY"|S1476|en:"VesselFinder vessel search: CG RIDLEY (MMSI 366999707)"|S813|+2026-12-26T00:00:00Z/11
+Q135398944|P587|"366999600"|S854|"https://www.vesselfinder.com/vessels?name=CG+BARRACUDA"|S1476|en:"VesselFinder vessel search: CG BARRACUDA (MMSI 366999600)"|S813|+2026-12-26T00:00:00Z/11
+Q135550747|P587|"366999558"|S854|"https://www.vesselfinder.com/vessels?name=CG+SAGINAW"|S1476|en:"VesselFinder vessel search: CG SAGINAW (MMSI 366999558)"|S813|+2026-12-26T00:00:00Z/11
+Q135971492|P587|"366999502"|S854|"https://www.vesselfinder.com/vessels?name=CG+OUACHITA"|S1476|en:"VesselFinder vessel search: CG OUACHITA (MMSI 366999502)"|S813|+2026-12-26T00:00:00Z/11
+Q141304257|P587|"366999523"|S854|"https://www.vesselfinder.com/vessels?name=CG+KANKAKEE"|S1476|en:"VesselFinder vessel search: CG KANKAKEE (MMSI 366999523)"|S813|+2026-12-26T00:00:00Z/11
+Q141830950|P587|"366999557"|S854|"https://www.vesselfinder.com/vessels?name=CG+PAMLICO"|S1476|en:"VesselFinder vessel search: CG PAMLICO (MMSI 366999557)"|S813|+2026-12-26T00:00:00Z/11
+Q142098226|P587|"366999614"|S854|"https://www.vesselfinder.com/vessels?name=CG+SAILFISH"|S1476|en:"VesselFinder vessel search: CG SAILFISH (MMSI 366999614)"|S813|+2026-12-26T00:00:00Z/11
+Q142098884|P587|"366086641"|S854|"https://www.vesselfinder.com/vessels?name=CGC+&page=2"|S1476|en:"VesselFinder vessel search: CGC SEALION (MMSI 366086641)"|S813|+2026-12-26T00:00:00Z/11
+Q142098896|P587|"366999606"|S854|"https://www.vesselfinder.com/vessels?name=CG+OSPREY"|S1476|en:"VesselFinder vessel search: CG OSPREY (MMSI 366999606)"|S813|+2026-12-26T00:00:00Z/11
+Q142098905|P587|"366999652"|S854|"https://www.vesselfinder.com/vessels?name=CGC+"|S1476|en:"VesselFinder vessel search: CGC ADELIE (MMSI 366999652)"|S813|+2026-12-26T00:00:00Z/11
+Q142109428|P587|"366999708"|S854|"https://www.vesselfinder.com/vessels?name=CGC+&page=2"|S1476|en:"VesselFinder vessel search: CGC SEA HORSE (MMSI 366999708)"|S813|+2026-12-26T00:00:00Z/11
+Q142171508|P587|"366999655"|S854|"https://www.vesselfinder.com/vessels?name=CG+BLACKTIP"|S1476|en:"VesselFinder vessel search: CG BLACKTIP (MMSI 366999655)"|S813|+2026-12-26T00:00:00Z/11
+Q142180743|P587|"366999619"|S854|"https://www.vesselfinder.com/vessels?name=USCGC"|S1476|en:"VesselFinder vessel search: USCGC KING FISHER (MMSI 366999619)"|S813|+2026-12-26T00:00:00Z/11
+Q142180747|P587|"366999622"|S854|"https://www.vesselfinder.com/vessels?name=CG+IBIS"|S1476|en:"VesselFinder vessel search: CG IBIS (MMSI 366999622)"|S813|+2026-12-26T00:00:00Z/11
+Q142180751|P587|"366999664"|S854|"https://www.vesselfinder.com/vessels?name=CGC+&page=2"|S1476|en:"VesselFinder vessel search: CGC HERON (MMSI 366999664)"|S813|+2026-12-26T00:00:00Z/11
+Q142180755|P587|"366999601"|S854|"https://www.vesselfinder.com/vessels?name=CG+HAMMER"|S1476|en:"VesselFinder vessel search: CG HAMMERHEAD (MMSI 366999601)"|S813|+2026-12-26T00:00:00Z/11
+Q142190957|P587|"366999613"|S854|"https://www.vesselfinder.com/vessels?name=CG+HAWK"|S1476|en:"VesselFinder vessel search: CG HAWK (MMSI 366999613)"|S813|+2026-12-26T00:00:00Z/11
+Q142201739|P587|"366999656"|S854|"https://www.vesselfinder.com/vessels?name=CG+BONITO"|S1476|en:"VesselFinder vessel search: CG BONITO (MMSI 366999656)"|S813|+2026-12-26T00:00:00Z/11
+Q142210843|P587|"366999658"|S854|"https://www.vesselfinder.com/vessels?name=CG+COBIA"|S1476|en:"VesselFinder vessel search: CG COBIA (MMSI 366999658)"|S813|+2026-12-26T00:00:00Z/11
+Q142220321|P587|"366999604"|S854|"https://www.vesselfinder.com/vessels?name=CG+STINGRAY"|S1476|en:"VesselFinder vessel search: CG STINGRAY (MMSI 366999604)"|S813|+2026-12-26T00:00:00Z/11
+Q142233817|P587|"366999710"|S854|"https://www.vesselfinder.com/vessels?name=CGC+&page=2"|S1476|en:"VesselFinder vessel search: CGC STURGEON (MMSI 366999710)"|S813|+2026-12-26T00:00:00Z/11
+Q142294712|P587|"366999660"|S854|"https://www.vesselfinder.com/vessels?name=CGC+"|S1476|en:"VesselFinder vessel search: CGC COHO (MMSI 366999660)"|S813|+2026-12-26T00:00:00Z/11
+Q142308817|P587|"366999612"|S854|"https://www.vesselfinder.com/vessels?name=CGC+"|S1476|en:"VesselFinder vessel search: CGC DOLPHIN (MMSI 366999612)"|S813|+2026-12-26T00:00:00Z/11
+Q142308821|P587|"369493459"|S854|"https://www.vesselfinder.com/vessels?name=CG+DIAMONDBACK"|S1476|en:"VesselFinder vessel search: CG DIAMONDBACK (MMSI 369493459)"|S813|+2026-12-26T00:00:00Z/11
+Q142330136|P587|"369874000"|S854|"https://www.vesselfinder.com/vessels?name=CG+MANTA"|S1476|en:"VesselFinder vessel search: CG MANTA (MMSI 369874000)"|S813|+2026-12-26T00:00:00Z/11
+Q142339493|P587|"338926456"|S854|"https://www.vesselfinder.com/vessels?name=CGC+"|S1476|en:"VesselFinder vessel search: CGC DAVID DUREN (MMSI 338926456)"|S813|+2026-12-26T00:00:00Z/11
+Q142339500|P587|"366999704"|S854|"https://www.vesselfinder.com/vessels?name=CG+PETREL"|S1476|en:"VesselFinder vessel search: CG PETREL (MMSI 366999704)"|S813|+2026-12-26T00:00:00Z/11
+Q142339505|P587|"366999661"|S854|"https://www.vesselfinder.com/vessels?name=CG+HADDOCK"|S1476|en:"VesselFinder vessel search: CG HADDOCK (MMSI 366999661)"|S813|+2026-12-26T00:00:00Z/11
+Q142346463|P587|"366999615"|S854|"https://www.vesselfinder.com/vessels?name=CGC+&page=2"|S1476|en:"VesselFinder vessel search: CGC SAWFISH (MMSI 366999615)"|S813|+2026-12-26T00:00:00Z/11
+Q142346464|P587|"366999706"|S854|"https://www.vesselfinder.com/vessels?name=CG+RAZORBILL"|S1476|en:"VesselFinder vessel search: CG RAZORBILL (MMSI 366999706)"|S813|+2026-12-26T00:00:00Z/11
+Q142346469|P587|"366999650"|S854|"https://www.vesselfinder.com/vessels?name=CG+PIKE"|S1476|en:"VesselFinder vessel search: CG PIKE (MMSI 366999650)"|S813|+2026-12-26T00:00:00Z/11
+Q7866280|P587|"367877000"|S854|"https://www.vesselfinder.com/vessels?name=CG+VENTUROUS"|S1476|en:"VesselFinder vessel search: CG VENTUROUS (MMSI 367877000)"|S813|+2026-12-26T00:00:00Z/11
+Q7866285|P587|"367263000"|S854|"https://www.vesselfinder.com/vessels?name=CG+VIGOROUS"|S1476|en:"VesselFinder vessel search: CG VIGOROUS (MMSI 367263000)"|S813|+2026-12-26T00:00:00Z/11
+Q7866298|P587|"366999516"|S854|"https://www.vesselfinder.com/vessels?name=CGC+&page=3"|S1476|en:"VesselFinder vessel search: CGC WYACONDA (MMSI 366999516)"|S813|+2026-12-26T00:00:00Z/11
+Q11679940|P587|"367299000"|S854|"https://www.vesselfinder.com/vessels?name=CG+ALERT"|S1476|en:"VesselFinder vessel search: CG ALERT (MMSI 367299000)"|S813|+2026-12-26T00:00:00Z/11
+Q18148683|P587|"366999662"|S854|"https://www.vesselfinder.com/vessels?name=CG+HALIBUT"|S1476|en:"VesselFinder vessel search: CG HALIBUT (MMSI 366999662)"|S813|+2026-12-26T00:00:00Z/11
+Q22935785|P587|"366999709"|S854|"https://www.vesselfinder.com/vessels?name=CG+SOCKEYE"|S1476|en:"VesselFinder vessel search: CG SOCKEYE (MMSI 366999709)"|S813|+2026-12-26T00:00:00Z/11
+Q30602468|P587|"366999637"|S854|"https://www.vesselfinder.com/vessels?name=CG+SEA+OTTER"|S1476|en:"VesselFinder vessel search: CG SEA OTTER (MMSI 366999637)"|S813|+2026-12-26T00:00:00Z/11
+Q30602556|P587|"369493397"|S854|"https://www.vesselfinder.com/vessels?name=CG+SEA+DEVIL"|S1476|en:"VesselFinder vessel search: CG SEA DEVIL (MMSI 369493397)"|S813|+2026-12-26T00:00:00Z/11
+Q65059235|P587|"366999621"|S854|"https://www.vesselfinder.com/vessels?name=CGC+&page=3"|S1476|en:"VesselFinder vessel search: CGC YELLOWFIN (MMSI 366999621)"|S813|+2026-12-26T00:00:00Z/11
+Q65091872|P587|"368975000"|S854|"https://www.vesselfinder.com/vessels?name=CG+KATHERINE+WALKER"|S1476|en:"VesselFinder vessel search: CG KATHERINE WALKER (MMSI 368975000)"|S813|+2026-12-26T00:00:00Z/11
+Q85811605|P587|"366999645"|S854|"https://www.vesselfinder.com/vessels?name=CG+CHEYENNE"|S1476|en:"VesselFinder vessel search: CG CHEYENNE (MMSI 366999645)"|S813|+2026-12-26T00:00:00Z/11
+Q104767167|P587|"338848000"|S854|"https://www.vesselfinder.com/vessels?name=CG+STONE"|S1476|en:"VesselFinder vessel search: CG STONE (MMSI 338848000)"|S813|+2026-12-26T00:00:00Z/11
+Q105063600|P587|"338970000"|S854|"https://www.vesselfinder.com/vessels?name=CG+CALHOUN"|S1476|en:"VesselFinder vessel search: CG CALHOUN (MMSI 338970000)"|S813|+2026-12-26T00:00:00Z/11
+Q107630654|P587|"366999651"|S854|"https://www.vesselfinder.com/vessels?name=CG+TERRAPIN"|S1476|en:"VesselFinder vessel search: CG TERRAPIN (MMSI 366999651)"|S813|+2026-12-26T00:00:00Z/11
+Q110814197|P587|"366999978"|S854|"https://www.vesselfinder.com/vessels?name=CG+BRISTOL+BAY"|S1476|en:"VesselFinder vessel search: CG BRISTOL BAY (MMSI 366999978)"|S813|+2026-12-26T00:00:00Z/11
+Q110818247|P587|"366999981"|S854|"https://www.vesselfinder.com/vessels?name=CG+NEAH+BAY"|S1476|en:"VesselFinder vessel search: CG NEAH BAY (MMSI 366999981)"|S813|+2026-12-26T00:00:00Z/11
+Q110818710|P587|"366999985"|S854|"https://www.vesselfinder.com/vessels?name=CG+MORRO+BAY"|S1476|en:"VesselFinder vessel search: CG MORRO BAY (MMSI 366999985)"|S813|+2026-12-26T00:00:00Z/11
+Q119396699|P587|"369493458"|S854|"https://www.vesselfinder.com/vessels?name=CG+CROCODILE"|S1476|en:"VesselFinder vessel search: CG CROCODILE (MMSI 369493458)"|S813|+2026-12-26T00:00:00Z/11

@@ -61,6 +61,23 @@ likely retirements, the PSIX-only boats, and Mustang and Liberty.
 Still left out: cutter classes that are long retired (for example the Hamilton and Island
 classes), and boats with no record in PSIX or on VesselFinder.
 
+## Cutters on VesselFinder (2026-12-26)
+
+136 cutter names matched a US-flag entry. MMSIs added: 21 new items, 53 existing cutters.
+In coast_guard_status_to_check.csv, the `on_vesselfinder` column shows 28 seen, 35 not
+matched and 52 boats not searched again. A match shows a transmitter under that name, and
+no match does not show retirement.
+
+Not added: Melvin Bell, Oliver Henry, Terrell Horne and William Hart (duplicate items).
+
+**MMSI differs, left as it is** (digits look swapped or mistyped on one side):
+
+| Cutter | Item | Wikidata | VesselFinder |
+|---|---|---|---|
+| Northland | Q7866163 | 367259000 | 367254000 |
+| Bertholf | Q10753488 | 369980000 | 369890000 |
+| Douglas Denman | Q124331460 | 338926449 | 338962449 |
+
 ## Scraper
 
 No change needed: it already accepts boats. Do not turn on `exclude_decommissioned` for the
