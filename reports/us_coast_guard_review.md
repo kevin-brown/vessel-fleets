@@ -155,10 +155,15 @@ both items of each duplicate pair. These are class figures, not per-ship measure
 
 ## Patrol boat retirements (from your screenshots)
 
-Added retirement dates for Adak and Aquidneck (15 June 2021), Maui and Monomoy (22 March
-2022), Anacapa (26 April 2024, from Alaska Public Media), Sea Dog and Sea Dragon (29 May 2024)
-and Naushon (21 March 2025). Wrangell (WPB-1332, retired 22 March 2022) was not added: no item
-turned up by name, and Wikidata's rate limit stopped a second search.
+Added retirement dates for Sloviansk (ex-Cushing, 8 March 2017), Washington Island (18
+December 2019), Dorado (10 March 2021), Shearwater (15 April 2021), Adak and Aquidneck (15 June
+2021), Maui, Monomoy and Wrangell (22 March 2022), Orcas (23 April 2024), Anacapa (26 April
+2024), Sea Dog and Sea Dragon (29 May 2024) and Naushon (21 March 2025). Orcas and Wrangell had
+no item by name or hull number and are created.
+
+Starobilsk (ex-Drummond): the sources give no Coast Guard retirement date; left as is.
+
+**Merge:** Shearwater has two items, Q142210837 (patrol boat, used here) and Q113381009.
 
 The 2023 asset poster supplied hull numbers for 87-ft boats and 65-ft tugs that had none. It
 predates the 2024 retirements, so it is not evidence that any boat is still in service.
