@@ -118,6 +118,22 @@ company and owner) would help settle it.
 | Ever Vista | 9951020 | Singapore |
 | Ever Vive | 9950997 | Singapore |
 
+## More unlisted ships, from ABS Record
+Your ABS searches (https://absrecord.eagle.org/#/absrecord/search) add these container ships. They
+show no flag or company, so none is in the batch.
+
+| Ship | IMO | ABS class no. |
+|---|---|---|
+| Ever Magic | 9935363 | 25285479 |
+| Ever Meta | 9935428 | 25285475 |
+| Ever Model | 9935430 | 25285477 |
+| Ever Omni | 9919498 | 23284267 |
+| Ever Unicorn | 9196967 | 0039018 |
+| Ever Wise | 9950844 | 25286663 |
+
+Ever Unicorn came up under an operating-company search for "Ever", so its ship page is the one most
+likely to show an Evergreen operator.
+
 ## Flags changed on ClassNK's evidence
 - **Ever Greet and Ever Safety:** Panama to Singapore. The old call sign, MMSI and port are ended too.
 - **Ever Fine:** Liberia, where the US Coast Guard record showed Panama.
@@ -125,6 +141,10 @@ company and owner) would help settle it.
 ## New items without a flag
 Equasis or ITU MARS (https://mmsapp.itu.int/mmsapp/ShipStation/list) would give it. ITU refused my
 requests after a few.
+
+For the ABS ships, open each ship's page in ABS Record; the search results do not show a flag.
+Class numbers seen so far: Ever Boomy 18266251, Brace 18266092, Web 24286660, Will 24286662,
+Win 24286659, Wiz 24286661. Ever Optima and Outdo are in the results too.
 
 | Ship | IMO | Class register |
 |---|---|---|
