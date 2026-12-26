@@ -5584,3 +5584,6 @@ Q11680016|P729|+2010-00-00T00:00:00Z/9|S854|"https://www.pacificarea.uscg.mil/Ou
 Q7866261|P2043|82.3U11573|S854|"https://www.atlanticarea.uscg.mil/Area-Cutters/CGCTAHOMA/History/"|S1476|en:"USCGC TAHOMA (WMEC 908)"|S813|+2026-12-26T00:00:00Z/11
 Q7866285|P2043|64.0U11573|S854|"https://www.atlanticarea.uscg.mil/Area-Cutters/CGCVIGOROUS/History/"|S1476|en:"USCGC VIGOROUS (WMEC 627)"|S813|+2026-12-26T00:00:00Z/11
 Q11680016|P2043|127.4U11573|S854|"https://www.pacificarea.uscg.mil/Our-Organization/Area-Cutters/CGC-Waesche/"|S1476|en:"USCGC Waesche (WMSL-751)"|S813|+2026-12-26T00:00:00Z/11
+Q11679940|P729|+1969-08-04T00:00:00Z/11|S854|"https://www.atlanticarea.uscg.mil/Our-Organization/Area-Cutters/CGCALERT/History/"|S1476|en:"USCGC ALERT (WMEC 630)"|S813|+2026-12-26T00:00:00Z/11
+Q11679940|P2043|64.0U11573|S854|"https://www.atlanticarea.uscg.mil/Our-Organization/Area-Cutters/CGCALERT/History/"|S1476|en:"USCGC ALERT (WMEC 630)"|S813|+2026-12-26T00:00:00Z/11
+Q7866230|P729|+1966-12-08T00:00:00Z/11|S854|"https://www.atlanticarea.uscg.mil/Area-Cutters/CGCRESOLUTE/History/"|S1476|en:"USCGC RESOLUTE (WMEC 620)"|S813|+2026-12-26T00:00:00Z/11

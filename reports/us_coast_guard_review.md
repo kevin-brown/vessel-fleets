@@ -137,19 +137,11 @@ Confirmed address forms:
 - Pacific: `https://www.pacificarea.uscg.mil/Our-Organization/Cutters/cgcMunro/`, though some live under
   `/Our-Organization/Area-Cutters/CGC-Kimball/`
 
-| Cutter not yet seen | Missing | Page |
-|---|---|---|
-| Alert | length, tonnage, year | guessed link did not work; use the [Atlantic list](https://www.atlanticarea.uscg.mil/Our-Organization/Area-Cutters/) |
-| Calhoun | tonnage, year | guessed link did not work; use the [Atlantic list](https://www.atlanticarea.uscg.mil/Our-Organization/Area-Cutters/) |
-| Charles Moulthrope | length, tonnage | guessed link did not work; use the [Atlantic list](https://www.atlanticarea.uscg.mil/Our-Organization/Area-Cutters/) |
-| Clarence Sutphin Jr. | length, tonnage, year | guessed link did not work; use the [Atlantic list](https://www.atlanticarea.uscg.mil/Our-Organization/Area-Cutters/) |
-| Emlen Tunnell | length, tonnage | guessed link did not work; use the [Atlantic list](https://www.atlanticarea.uscg.mil/Our-Organization/Area-Cutters/) |
-| Glen Harris | length, tonnage | guessed link did not work; use the [Atlantic list](https://www.atlanticarea.uscg.mil/Our-Organization/Area-Cutters/) |
-| John Scheuerman | length, tonnage | guessed link did not work; use the [Atlantic list](https://www.atlanticarea.uscg.mil/Our-Organization/Area-Cutters/) |
-| Resolute | length, tonnage, year | guessed link did not work; use the [Atlantic list](https://www.atlanticarea.uscg.mil/Our-Organization/Area-Cutters/) |
-| Robert Goldman | length, tonnage, year | guessed link did not work; use the [Atlantic list](https://www.atlanticarea.uscg.mil/Our-Organization/Area-Cutters/) |
+No pages exist for the fast response cutters Charles Moulthrope (WPC-1141), Robert Goldman
+(1142), Glen Harris (1144), Emlen Tunnell (1145), John Scheuerman (1146) and Clarence
+Sutphin Jr. (1147). All other major cutters' pages have been checked or were not needed.
 
-**Seen, but no size figures on the page sent:** Stone, Stratton, Tampa, Thetis, Venturous, Vigilant, Bertholf, Campbell, Escanaba, Forward, Hamilton, James, Kimball, Legare, Midgett, Mohawk, Munro, Polar Sea, Seneca, Spencer.
+**Seen, but no size figures on the page sent:** Calhoun, Resolute, Stone, Stratton, Tampa, Thetis, Venturous, Vigilant, Bertholf, Campbell, Escanaba, Forward, Hamilton, James, Kimball, Legare, Midgett, Mohawk, Munro, Polar Sea, Seneca, Spencer.
 A Ship Characteristics or fact-sheet page for these would still help. Midgett's fact sheet has none.
 
 **No address to suggest (225):** smaller cutters. A district or sector page, or one page per
