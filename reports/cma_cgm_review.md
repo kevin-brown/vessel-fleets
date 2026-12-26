@@ -4,7 +4,7 @@ Covers CMA CGM, APL and Mercosul Line ships. The batch is `next_quickstatements.
 
 ## What the batch does
 
-7007 commands on 401 ships: 285 existing items and 116 new ones.
+7017 commands on 401 ships: 285 existing items and 116 new ones.
 
 - **Operator:** 244 existing ships and all 116 new ones get CMA CGM.
 - **Flags:** 104 existing ships change current flag and 36 get their first.
@@ -488,7 +488,7 @@ Both stay. Without dates or ranks the spider cannot tell which flag or name is c
 | 9299642 | Q2931717 | CMA CGM Fidelio | draught | 14.5 | 15 |
 | 9365805 | Q83578120 | CMA CGM Ivanhoe | draught | 15 | 16.4, 15.65 |
 | 9776420 | Q83493152 | CMA CGM Jean Mermoz | draught | 17 | 15.8 |
-| 9399193 | Q83631983 | CMA CGM Libra | draught | 15 | 15.64 |
+| 9399193 | Q83631983 | CMA CGM Libra | draught | 15 | 15.64, 13 |
 | 9776432 | Q106322080 | CMA CGM Louis Bleriot | draught | 17 | 15.8 |
 | 9410806 | Q83632178 | CMA CGM Lyra | draught | 15 | 15.64 |
 | 9538658 | Q83649719 | CMA CGM Nansha | draught | 14.5 | 14.848 |
