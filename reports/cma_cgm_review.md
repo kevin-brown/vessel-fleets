@@ -2,42 +2,40 @@
 
 26 December 2026. CMA CGM, APL and Mercosul Line ships, counting `next_quickstatements.txt` as run.
 
-74 of 417 ships are missing something.
+71 of 417 ships are missing something.
 
 | Missing | Ships | Where to look |
 |---|---|---|
 | yard no. | 39 | Class register; shipbuilder releases |
 | builder | 32 | Class register; shipbuilder releases |
 | home port | 28 | Class register; EU MRV |
-| build date | 14 | Class register; Equasis (year) |
 | beam | 2 | Class register |
-| tonnage | 1 | Class register; Equasis |
+| build date | 1 | Class register; Equasis (year) |
 
 ## By class register
 
 Search by IMO number. A linked ship name opens its CMA CGM page, which you have not sent yet and may fill a gap. Registers do not give MMSI.
 
-### Lloyd's Register (16)
+### Lloyd's Register (15)
 
 [Lloyd's Register](https://www.lr.org)
 
 | Ship | IMO | Missing |
 |---|---|---|
-| CMA CGM Daytona | 9976654 | build date, yard no., builder, home port |
-| CMA CGM Dolomites | 9926221 | build date, yard no., builder, home port |
-| CMA CGM Estoril | 9964297 | build date, yard no., builder, home port |
-| CMA CGM Etosha | 9926219 | build date, yard no., builder, home port |
-| CMA CGM Le Mans | 9994125 | build date, yard no., builder, home port |
-| CMA CGM Masai Mara | 9925825 | build date, yard no., builder, home port |
-| CMA CGM Monza | 9953808 | build date, yard no., builder, home port |
-| CMA CGM Silverstone | 9953793 | build date, yard no., builder, home port |
-| CMA CGM Zingaro | 9926192 | build date, yard no., builder, home port |
+| CMA CGM Daytona | 9976654 | yard no., builder, home port |
+| CMA CGM Dolomites | 9926221 | yard no., builder, home port |
+| CMA CGM Estoril | 9964297 | yard no., builder, home port |
+| CMA CGM Etosha | 9926219 | yard no., builder, home port |
+| CMA CGM Le Mans | 9994125 | yard no., builder, home port |
+| CMA CGM Masai Mara | 9925825 | yard no., builder, home port |
+| CMA CGM Monza | 9953808 | yard no., builder, home port |
+| CMA CGM Silverstone | 9953793 | yard no., builder, home port |
+| CMA CGM Zingaro | 9926192 | yard no., builder, home port |
 | [Edison](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9463011/edison) | 9463011 | build date, yard no., home port |
 | CMA CGM Chile | 9839935 | yard no., home port |
 | CMA CGM Hope | 9897755 | yard no., home port |
 | CMA CGM Unity | 9897767 | yard no., home port |
 | CMA CGM Valencia | 9322358 | yard no., home port |
-| [CMA CGM Argentina](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839909/cma-cgm-argentina) | 9839909 | build date |
 | CMA CGM Longoni | 9673654 | builder |
 
 ### Not listed by IACS (1)
@@ -75,9 +73,7 @@ A register record is already used for these, or a register would not have the fa
 |---|---|---|
 | CMA CGM Lorenzaccio | 1021104 | yard no., builder, home port |
 | [CMA CGM Abu Dhabi](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9802499/cma-cgm-abu-dhabi) | 9802499 | yard no., builder |
-| [CMA CGM Phoenix](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597501/cma-cgm-phoenix) | 9597501 | tonnage, home port |
 | CMA CGM Santos | 9649835 | yard no., builder |
-| CMA CGM Tokyo | 9629380 | build date, beam |
 | Mont Ventoux | 9129586 | yard no., builder |
 | CMA CGM Alhambra | 9961336 | home port |
 | CMA CGM Aristote | 9360154 | yard no. |
@@ -85,7 +81,6 @@ A register record is already used for these, or a register would not have the fa
 | CMA CGM Attila | 9433793 | builder |
 | CMA CGM Bianca | 9436367 | builder |
 | CMA CGM Concorde | 9839208 | yard no. |
-| [CMA CGM Debussy](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9445576/cma-cgm-debussy) | 9445576 | build date |
 | CMA CGM Escurial | 9961374 | home port |
 | CMA CGM Francoise Sagan | 9356696 | yard no. |
 | CMA CGM Grand Palais | 9987225 | home port |
@@ -106,6 +101,7 @@ A register record is already used for these, or a register would not have the fa
 | CMA CGM Norma | 9299812 | yard no. |
 | CMA CGM Osaka | 9400291 | yard no. |
 | CMA CGM Petra | 9977701 | home port |
+| CMA CGM Phoenix | 9597501 | home port |
 | CMA CGM Platon | 9362437 | yard no. |
 | [CMA CGM Pregolia](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9745500/cma-cgm-pregolia) | 9745500 | builder |
 | CMA CGM Puget | 9248124 | yard no. |
@@ -116,7 +112,7 @@ A register record is already used for these, or a register would not have the fa
 | CMA CGM Sorbonne | 9839210 | yard no. |
 | CMA CGM Tancredi | 9436355 | builder |
 | CMA CGM Tanya | 9722704 | yard no. |
-| [CMA CGM Tarragona](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9471214/cma-cgm-tarragona) | 9471214 | build date |
+| CMA CGM Tokyo | 9629380 | beam |
 | CMA CGM Visby | 9961324 | home port |
 | CMA CGM Xiamen | 9400069 | yard no. |
 | Noah | 9265586 | home port |
@@ -131,10 +127,6 @@ A register record is already used for these, or a register would not have the fa
 |---|---|---|
 | 9760603 | CNC Mercury, was APL Eagle (Q84264248) | GISIS and DNV give APL as owner (since 7 October 2026) and DNV gives CMA Ships Germany as manager, but neither names an operator, so none is added. Who operates it? |
 
-**Older ITU records.** ITU last showed Malta (2021 to 2023) for these, and Wikidata has another flag. Which is current?
-
-CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), CMA CGM Don Pascuale (9318101), CMA CGM Aqaba (9334820), CMA CGM Virginia (9351139), CMA CGM Zanzibar (9367827), CMA CGM Alaska (9469572), CMA CGM Perth (9477787), CMA CGM Rimbaud (9635640), CMA CGM Mekong (9718105)
-
 ## Ships with no Wikidata item
 
 Each needs a source for its operator.
@@ -147,6 +139,58 @@ Each needs a source for its operator.
 | President Carter | 9938389 | US flag, ex CMA CGM Silver Fern. Equasis: APL Maritime is commercial manager since 4 December 2024; the April 2025 MARAD list gives the operator as "Unknown" |
 | CMA CGM Lotus (newbuild) | 1093963 | Created by the batch with no operator. Keel laid 10 November 2026; Equasis dates the name from May 2027 |
 
+## Listed by Equasis, not on Wikidata as CMA CGM
+
+From the Equasis list of 446 ships with CMA CGM in the name (26 December 2026). A name does not show who operates a ship.
+
+### Items with no CMA CGM operator
+
+Send the CMA CGM ship page or the Equasis history for any that are still in the fleet. The two 1980 ships may be long gone.
+
+| Ship | IMO | Built | Equasis flag |
+|---|---|---|---|
+| CMA CGM AMERICA | 9295971 | 2006 | Malta |
+| CMA CGM ALASKA | 9469572 | 2011 | Malta |
+| CMA CGM ANDALUCIA | 9331206 | 2007 | Portugal |
+| CMA CGM AQABA | 9334820 | 2007 | Malta |
+| CMA CGM AIDA | 9450349 | 2009 | Portugal |
+| CMA CGM BEIRA | 9302956 | 2006 | Malta |
+| CMA CGM EAST | 9396622 | 2008 | Bahamas |
+| CMA CGM DON PASCUALE | 9318101 | 2007 | Malta |
+| CMA CGM HOMERE | 9362322 | 2007 | Indonesia |
+| CMA CGM JASMIN | 7819371 | 1980 | Liberia |
+| CMA CGM JANE | 9780665 | 2017 | United Kingdom |
+| CMA CGM MEKONG | 9718105 | 2015 | Malta |
+| CMA CGM OKAPI | 9189160 | 2000 | Bahamas |
+| CMA CGM PERTH | 9477787 | 2012 | Malta |
+| CMA CGM POTOMAC | 7809869 | 1980 | United Kingdom |
+| CMA CGM RIMBAUD | 9635640 | 2013 | Malta |
+| CMA CGM SAMBHAR | 9295969 | 2006 | Malta |
+| CMA CGM ZANZIBAR | 9367827 | 2009 | Malta |
+| CMA CGM WEST | 9396610 | 2008 | Bahamas |
+| CMA CGM VIRGINIA | 9351139 | 2008 | Malta |
+
+### Built by 2026, with no item
+
+| Ship | IMO | Built | Equasis flag |
+|---|---|---|---|
+| CMA CGM ANDROMAQUE | 1021116 | 2026 | Malta |
+| CMA CGM BLOSSOM | 9962524 | 2023 | Panama |
+| CMA CGM INVICTUS | 1035131 | 2026 | Malta |
+| CMA CGM LUXEMBOURG | 1028061 | 2026 | Malta |
+| CMA CGM XENON | 1075985 | 2026 | Malta |
+
+Another 44 ships on the list are due in 2027 or 2028 and have no item.
+
+### Wrong IMO numbers on Wikidata
+
+These two items are old ships (built 1901 and 1902) that carry the IMO number of a CMA CGM newbuild, taken from a tracker site. Remove the IMO statement from each.
+
+| Item | IMO it carries | Belongs to |
+|---|---|---|
+| [Q84710241](https://www.wikidata.org/wiki/Q84710241) Taycraig | 1110993 | CMA CGM Altair |
+| [Q84710242](https://www.wikidata.org/wiki/Q84710242) Scotia | 1111038 | CMA CGM Milky Way |
+
 VesselFinder values for the gaps above are in `vesselfinder_leads.csv`. They are tracker figures; only the MMSI numbers are in the batch, cited to VesselFinder as of 26 December 2026.
 
-The fleet is about 700 ships, so more are not on Wikidata or not covered here, mostly chartered ships, recent deliveries and ships that did not call in Europe in 2025.
+The fleet is about 700 ships. Chartered ships that do not carry a CMA CGM name are not covered here.
