@@ -4,7 +4,7 @@ Covers CMA CGM, APL and Mercosul Line ships. The batch is `next_quickstatements.
 
 ## What the batch does
 
-6115 commands on 401 ships: 285 existing items and 116 new ones.
+6275 commands on 401 ships: 285 existing items and 116 new ones.
 
 - **Operator:** 239 existing ships and all 116 new ones get CMA CGM.
 - **Flags:** 104 existing ships change current flag and 36 get their first.
@@ -62,18 +62,18 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 | Missing | Ships | Where to look |
 |---|---|---|
 | Operator | 2 | CMA CGM releases and [fleet pages](https://www.cma-cgm.com); Equasis company history; charter lists from Seaspan, Costamare, Danaos, Global Ship Lease, MPC and Euroseas |
-| Build date | 153 | Class register (see the lists below); Equasis |
-| Beam | 46 | Class register |
-| Length | 35 | Class register |
-| Gross tonnage | 38 | Class register; Equasis |
+| Build date | 151 | Class register (see the lists below); Equasis |
+| Beam | 29 | Class register |
+| Length | 18 | Class register |
+| Gross tonnage | 21 | Class register; Equasis |
 | Yard number | 182 | Class register; shipbuilder releases |
-| Builder | 108 | Class register; shipbuilder releases |
+| Builder | 103 | Class register; shipbuilder releases |
 | Home port | 99 | Class register; EU MRV |
 | Official name | 2 | Equasis; class register |
 | MMSI | 78 | Equasis; [IMO GISIS](https://gisis.imo.org) |
 | Owner (not listed per ship) | 269 | Equasis registered owner. Most of these ships are chartered, and leasing companies are not added |
 
-**Needs a second source:** operator for 138 ships (EU MRV only), flag for 1 (EU MRV or Coast Guard only), size and build year for 32 (Coast Guard only). The same places apply.
+**Needs a second source:** operator for 130 ships (EU MRV only), flag for 1 (EU MRV or Coast Guard only), size and build year for 32 (Coast Guard only). The same places apply.
 
 ### Ships to look up in a class register
 
@@ -86,21 +86,8 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 | Ship | IMO | Missing | Second source for | Also classed with |
 |---|---|---|---|---|
 | CMA CGM Adonis | 9882528 | beam, length, tonnage, yard no., builder | operator, flag, size and build year | – |
-| CMA CGM Cyrano | 1021087 | build date, beam, length, tonnage, yard no., builder, home port | – | – |
-| CMA CGM D'Artagnan | 1021075 | build date, beam, length, tonnage, yard no., builder, home port | – | – |
-| CMA CGM Everglade | 9894985 | build date, beam, length, tonnage, yard no., builder, home port | operator | – |
-| CMA CGM Lorenzaccio | 1021104 | build date, beam, length, tonnage, yard no., builder, home port | – | – |
-| CMA CGM Notre Dame | 1028035 | build date, beam, length, tonnage, yard no., builder, home port | – | – |
-| CMA CGM Pantheon | 1028047 | build date, beam, length, tonnage, yard no., builder, home port | – | – |
 | CMA CGM Roi Arthur | 1021099 | build date, beam, length, tonnage, yard no., builder, home port | – | – |
-| CMA CGM Altamira | 9961350 | build date, beam, length, tonnage, yard no., builder | operator | – |
-| CMA CGM Blue | 9756107 | build date, beam, length, tonnage, yard no., builder | operator | – |
-| CMA CGM Cape Cod | 9938133 | build date, beam, length, tonnage, yard no., builder | operator | – |
-| CMA CGM Grace Bay | 9938145 | build date, beam, length, tonnage, yard no., builder | operator | – |
 | CMA CGM Kimberley | 9894973 | beam, length, tonnage, yard no., builder, home port | operator, size and build year | – |
-| CMA CGM Maui | 9938157 | build date, beam, length, tonnage, yard no., builder | operator | – |
-| CMA CGM Mombasa | 9367815 | build date, beam, length, tonnage, yard no., builder | operator | – |
-| CMA CGM Osiris | 9882504 | build date, beam, length, tonnage, yard no., builder | operator | – |
 | CMA CGM Salamanque | 9961348 | build date, beam, length, tonnage, yard no., builder | operator | – |
 | CMA CGM Sinnamary | 9845673 | build date, beam, length, tonnage, yard no., builder | operator | – |
 | CMA CGM Sintra | 9961362 | build date, beam, length, tonnage, yard no., builder | operator | – |
@@ -126,14 +113,19 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 | CMA CGM Byblos | 9977725 | MMSI, build date, yard no., home port | – | – |
 | CMA CGM Carmen | 9997000 | MMSI, build date, yard no., home port | – | – |
 | CMA CGM Cedrus | 9938121 | length, tonnage, yard no., builder | operator, size and build year | – |
+| CMA CGM Cyrano | 1021087 | build date, yard no., builder, home port | – | – |
+| CMA CGM D'Artagnan | 1021075 | build date, yard no., builder, home port | – | – |
 | CMA CGM Escurial | 9961374 | MMSI, build date, yard no., home port | – | – |
 | CMA CGM Esmeralda | 9997012 | MMSI, build date, yard no., home port | – | – |
 | CMA CGM Fort St Louis | 9261889 | build date, beam, length, tonnage | – | – |
 | CMA CGM Kou Rou | 9845659 | build date, beam, length, tonnage | operator | – |
 | CMA CGM Laguna | 9938171 | MMSI, build date, yard no., home port | – | – |
 | CMA CGM Litani | 9705055 | MMSI, yard no., builder, home port | – | – |
+| CMA CGM Lorenzaccio | 1021104 | build date, yard no., builder, home port | – | – |
 | CMA CGM Monte Cristo | 1021051 | build date, yard no., builder, home port | – | – |
+| CMA CGM Notre Dame | 1028035 | build date, yard no., builder, home port | – | – |
 | CMA CGM Palmyre | 9977737 | MMSI, build date, yard no., home port | – | – |
+| CMA CGM Pantheon | 1028047 | build date, yard no., builder, home port | – | – |
 | CMA CGM Patagonia | 9894961 | MMSI, build date, yard no., home port | – | – |
 | CMA CGM Petra | 9977701 | MMSI, build date, yard no., home port | – | – |
 | CMA CGM Pointe du Piton | 9975234 | MMSI, build date, yard no., home port | – | – |
@@ -151,6 +143,7 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 | CMA CGM Eiffel | 9248112 | build date, beam, length | – | – |
 | CMA CGM Ermitage | 9961295 | build date, beam, yard no. | operator | – |
 | CMA CGM Eugenie | 9996991 | build date, yard no., home port | – | – |
+| CMA CGM Everglade | 9894985 | build date, yard no., home port | – | – |
 | CMA CGM Fort Ste Marie | 9261906 | build date, beam, yard no. | – | – |
 | CMA CGM J. Adams | 9780885 | MMSI, yard no., home port | – | – |
 | CMA CGM Khao Sok | 9925837 | build date, yard no., builder | – | – |
@@ -158,6 +151,7 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 | CMA CGM Nador | 9396696 | build date, beam, home port | operator | – |
 | CMA CGM Nantong | 9349629 | MMSI, yard no., home port | – | – |
 | CMA CGM Orange | 9690092 | build date, yard no., builder | operator, size and build year | – |
+| CMA CGM Osiris | 9882504 | build date, yard no., builder | – | – |
 | CMA CGM Puccini | 9280627 | build date, beam, yard no. | – | – |
 | CMA CGM Rhone | 9674543 | MMSI, yard no., home port | – | – |
 | CMA CGM Rossini | 9280639 | build date, beam, yard no. | – | – |
@@ -168,9 +162,12 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 | CMA CGM Ural | 9705079 | length, tonnage, builder | operator, size and build year | – |
 | Aknoul | 8917883 | official name, home port | – | – |
 | CMA CGM Africa Two | 9451927 | build date, beam | operator | – |
+| CMA CGM Altamira | 9961350 | build date, yard no. | – | – |
 | CMA CGM Antoine de Saint Exupery | 9776418 | build date, yard no. | operator | – |
 | CMA CGM Benjamin Franklin | 9706891 | build date, builder | – | – |
+| CMA CGM Blue | 9756107 | yard no., builder | – | – |
 | CMA CGM Blue Whale | 9317963 | length, yard no. | operator, size and build year | – |
+| CMA CGM Cape Cod | 9938133 | build date, yard no. | – | – |
 | CMA CGM Centaurus | 9410777 | build date, yard no. | operator, size and build year | – |
 | CMA CGM Elbe | 9674529 | tonnage, yard no. | size and build year | – |
 | CMA CGM Fort De France | 9809825 | build date, builder | operator | – |
@@ -179,13 +176,16 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 | CMA CGM Fort Saint Charles | 9809849 | build date, builder | – | – |
 | CMA CGM Fort St Pierre | 9261891 | build date, beam | – | – |
 | CMA CGM Goya | 9365972 | build date, beam | operator | – |
+| CMA CGM Grace Bay | 9938145 | build date, yard no. | – | – |
 | CMA CGM Green | 9810915 | build date, builder | operator | – |
 | CMA CGM Greenland | 9895006 | build date, yard no. | – | – |
 | CMA CGM Jean Mermoz | 9776420 | build date, beam | operator | – |
 | CMA Cgm Lapis | 9386495 | operator, build date | – | – |
 | CMA CGM Louis Bleriot | 9776432 | build date, beam | operator | – |
 | CMA CGM Marseille | 9709207 | build date, yard no. | – | – |
+| CMA CGM Maui | 9938157 | build date, yard no. | – | – |
 | CMA CGM Mermaid | 9961283 | build date, yard no. | – | – |
+| CMA CGM Mombasa | 9367815 | yard no., builder | – | – |
 | CMA CGM Orsay | 1028059 | build date, yard no. | – | – |
 | CMA Cgm Pegasus | 9399210 | build date, yard no. | operator, size and build year | – |
 | CMA CGM Quest | 9734159 | build date, beam | operator | – |
@@ -249,16 +249,16 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 
 | Ship | IMO | Missing | Second source for | Also classed with |
 |---|---|---|---|---|
-| CMA CGM Atlantic | 1093468 | build date, beam, length, tonnage, yard no., builder, home port | – | – |
-| CMA CGM Pacific | 1093482 | build date, beam, length, tonnage, yard no., builder, home port | – | – |
 | CMA CGM Indianapolis | 9953717 | MMSI, build date, yard no., builder, home port | – | – |
 | CMA CGM Monaco | 9946075 | MMSI, build date, yard no., builder, home port | – | – |
 | CMA CGM Adventure | 9951575 | MMSI, build date, yard no., home port | – | – |
+| CMA CGM Atlantic | 1093468 | build date, yard no., builder, home port | – | – |
 | CMA CGM Copper | 9996771 | MMSI, build date, yard no., home port | – | – |
 | CMA CGM Gold | 9996783 | MMSI, build date, yard no., home port | – | – |
 | CMA CGM Legacy | 9951537 | MMSI, build date, yard no., home port | – | – |
 | CMA CGM Mercury | 9996719 | MMSI, build date, yard no., home port | – | – |
 | CMA CGM Osmium | 9996757 | MMSI, build date, yard no., home port | – | – |
+| CMA CGM Pacific | 1093482 | build date, yard no., builder, home port | – | – |
 | CMA CGM Passion | 9951563 | MMSI, build date, yard no., home port | – | – |
 | CMA CGM Silver | 9996769 | MMSI, build date, yard no., home port | – | – |
 | CMA CGM Thorium | 9996745 | MMSI, build date, yard no., home port | – | – |
@@ -321,8 +321,6 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 
 | Ship | IMO | Missing | Second source for | Also classed with |
 |---|---|---|---|---|
-| CMA CGM Austral | 1093494 | build date, beam, length, tonnage, yard no., builder, home port | – | – |
-| CMA CGM Indian | 1093470 | build date, beam, length, tonnage, yard no., builder, home port | – | – |
 | CMA CGM Better Ways | 9950557 | MMSI, build date, yard no., builder, home port | – | – |
 | CMA CGM Boldness | 9948243 | MMSI, build date, yard no., builder, home port | – | – |
 | CMA CGM Excellence | 9948217 | MMSI, build date, yard no., builder, home port | – | – |
@@ -333,6 +331,8 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 | CMA CGM Kruger | 9969091 | MMSI, build date, yard no., builder, home port | – | – |
 | CMA CGM Mercantour | 9969089 | MMSI, build date, yard no., builder, home port | – | – |
 | CMA CGM Wisdom | 9952830 | MMSI, build date, yard no., builder, home port | – | – |
+| CMA CGM Austral | 1093494 | build date, yard no., builder, home port | – | – |
+| CMA CGM Indian | 1093470 | build date, yard no., builder, home port | – | – |
 
 #### Not listed by IACS (2)
 
@@ -557,36 +557,19 @@ CMA CGM runs about 700 ships, so this is not the whole fleet. Missing are many c
 
 ## CMA CGM pages that would answer more
 
-182 ships whose pages you have not sent. A page can give operator, flag, call sign, name, size, tonnage, builder and delivery date, but not MMSI, yard number or home port. "Built" is often blank, so a build date may stay open. Some links will return "not found", as CMA CGM Tanger (9259836), Lapis (9386495), Jakarta (9265574) and NOAH (9265586) did.
+165 ships whose pages you have not sent. A page can give operator, flag, call sign, name, size, tonnage, builder and delivery date, but not MMSI, yard number or home port. "Built" is often blank, so a build date may stay open. Some links will return "not found", as CMA CGM Tanger (9259836), Lapis (9386495), Jakarta (9265574) and NOAH (9265586) did.
 
 ### Would help with an open question (0)
 
 | Ship | IMO | Question | Page |
 |---|---|---|---|
 
-### Would fill a gap (123)
+### Would fill a gap (106)
 
 Most gaps first. Each also gives a second source for the operator where that is needed.
 
 | Ship | IMO | Could fill | Page |
 |---|---|---|---|
-| CMA CGM Altamira | 9961350 | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9961350/cma-cgm-altamira) |
-| CMA CGM Atlantic | 1093468 | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1093468/cma-cgm-atlantic) |
-| CMA CGM Austral | 1093494 | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1093494/cma-cgm-austral) |
-| CMA CGM Blue | 9756107 | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9756107/cma-cgm-blue) |
-| CMA CGM Cape Cod | 9938133 | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938133/cma-cgm-cape-cod) |
-| CMA CGM Cyrano | 1021087 | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1021087/cma-cgm-cyrano) |
-| CMA CGM D'Artagnan | 1021075 | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1021075/cma-cgm-d-artagnan) |
-| CMA CGM Everglade | 9894985 | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9894985/cma-cgm-everglade) |
-| CMA CGM Grace Bay | 9938145 | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938145/cma-cgm-grace-bay) |
-| CMA CGM Indian | 1093470 | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1093470/cma-cgm-indian) |
-| CMA CGM Lorenzaccio | 1021104 | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1021104/cma-cgm-lorenzaccio) |
-| CMA CGM Maui | 9938157 | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938157/cma-cgm-maui) |
-| CMA CGM Mombasa | 9367815 | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9367815/cma-cgm-mombasa) |
-| CMA CGM Notre Dame | 1028035 | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1028035/cma-cgm-notre-dame) |
-| CMA CGM Osiris | 9882504 | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9882504/cma-cgm-osiris) |
-| CMA CGM Pacific | 1093482 | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1093482/cma-cgm-pacific) |
-| CMA CGM Pantheon | 1028047 | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1028047/cma-cgm-pantheon) |
 | CMA CGM Roi Arthur | 1021099 | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1021099/cma-cgm-roi-arthur) |
 | CMA CGM Salamanque | 9961348 | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9961348/cma-cgm-salamanque) |
 | CMA CGM Sinnamary | 9845673 | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9845673/cma-cgm-sinnamary) |
