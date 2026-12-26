@@ -1,0 +1,157 @@
+Q20894547|P137|Q4745178|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11
+Q20894547|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: AMERICAN CENTURY (official number 635289)"|S813|+2026-12-26T00:00:00Z/11
+Q6719625|P137|Q4745178|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11
+Q6719625|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: INDIANA HARBOR (official number 610401)"|S813|+2026-12-26T00:00:00Z/11
+Q20894620|P137|Q4745178|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11
+Q20894620|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: WALTER J. MCCARTHY JR. (official number 585852)"|S813|+2026-12-26T00:00:00Z/11
+Q4745488|P137|Q4745178|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11
+Q4745488|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: AMERICAN INTEGRITY (official number 592377)"|S813|+2026-12-26T00:00:00Z/11
+Q20894557|P137|Q4745178|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11
+Q20894557|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: BURNS HARBOR (official number 618479)"|S813|+2026-12-26T00:00:00Z/11
+Q52316945|P137|Q4745178|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11
+Q52316945|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: AMERICAN SPIRIT (official number 595539)"|S813|+2026-12-26T00:00:00Z/11
+Q20894566|P137|Q110612585|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11
+Q52321174|P137|Q110612585|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11
+Q52321174|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: EDGAR B SPEER (official number 621104)"|S813|+2026-12-26T00:00:00Z/11
+Q122767596|P137|Q110612585|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11
+Q122767596|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: PRESQUE ISLE (official number 553416)"|S813|+2026-12-26T00:00:00Z/11
+Q107126640|P137|Q110612585|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11
+Q107126640|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: JOHN G. MUNSON (official number 264136)"|S813|+2026-12-26T00:00:00Z/11
+Q7393189|P137|Q110612585|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11
+Q7393189|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ARTHUR M ANDERSON (official number 264207)"|S813|+2026-12-26T00:00:00Z/11
+Q83599506|P137|Q110612585|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11
+Q83599506|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: PHILIP R. CLARKE (official number 263699)"|S813|+2026-12-26T00:00:00Z/11
+Q52295307|P137|Q110612585|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11
+Q52295307|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CASON J. CALLAWAY (official number 264349)"|S813|+2026-12-26T00:00:00Z/11
+Q83600144|P137|Q110612585|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11
+Q83600144|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: GREAT REPUBLIC (official number 633579)"|S813|+2026-12-26T00:00:00Z/11
+Q6719898|P137|Q25326998|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11|!S854|"https://www.interlake-steamship.com/our-fleet/"|S1476|en:"Our Fleet - Interlake Steamship"|S813|+2026-12-26T00:00:00Z/11
+Q6719898|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: PAUL R. TREGURTHA (official number 631668)"|S813|+2026-12-26T00:00:00Z/11
+Q25352064|P137|Q25326998|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11|!S854|"https://www.interlake-steamship.com/our-fleet/"|S1476|en:"Our Fleet - Interlake Steamship"|S813|+2026-12-26T00:00:00Z/11
+Q25352064|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: JAMES R. BARKER (official number 573682)"|S813|+2026-12-26T00:00:00Z/11
+Q25326995|P137|Q25326998|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11|!S854|"https://www.interlake-steamship.com/our-fleet/"|S1476|en:"Our Fleet - Interlake Steamship"|S813|+2026-12-26T00:00:00Z/11
+Q25326995|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MESABI MINER (official number 581479)"|S813|+2026-12-26T00:00:00Z/11
+Q83628043|P137|Q25326998|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11|!S854|"https://www.interlake-steamship.com/our-fleet/"|S1476|en:"Our Fleet - Interlake Steamship"|S813|+2026-12-26T00:00:00Z/11
+Q83628043|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: STEWART J. CORT (official number 532272)"|S813|+2026-12-26T00:00:00Z/11
+Q83644978|P137|Q25326998|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11|!S854|"https://www.interlake-steamship.com/our-fleet/"|S1476|en:"Our Fleet - Interlake Steamship"|S813|+2026-12-26T00:00:00Z/11
+Q83644978|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HON JAMES L OBERSTAR (official number 278807)"|S813|+2026-12-26T00:00:00Z/11
+Q48816544|P137|Q25326998|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11|!S854|"https://www.interlake-steamship.com/our-fleet/"|S1476|en:"Our Fleet - Interlake Steamship"|S813|+2026-12-26T00:00:00Z/11
+Q48816544|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: JOHN SHERWIN (official number 276445)"|S813|+2026-12-26T00:00:00Z/11
+Q7868346|P137|Q25326998|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11|!S854|"https://www.interlake-steamship.com/our-fleet/"|S1476|en:"Our Fleet - Interlake Steamship"|S813|+2026-12-26T00:00:00Z/11
+Q7868346|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: LEE A. TREGURTHA (official number 251505)"|S813|+2026-12-26T00:00:00Z/11
+Q52295695|P137|Q25326998|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11|!S854|"https://www.interlake-steamship.com/our-fleet/"|S1476|en:"Our Fleet - Interlake Steamship"|S813|+2026-12-26T00:00:00Z/11
+Q52295695|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HERBERT C JACKSON (official number 278780)"|S813|+2026-12-26T00:00:00Z/11
+Q52295406|P137|Q25326998|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11|!S854|"https://www.interlake-steamship.com/our-fleet/"|S1476|en:"Our Fleet - Interlake Steamship"|S813|+2026-12-26T00:00:00Z/11
+Q52295406|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: KAYE E. BARKER (official number 263980)"|S813|+2026-12-26T00:00:00Z/11
+Q106490358|P137|Q25326998|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11|!S854|"https://www.interlake-steamship.com/our-fleet/"|S1476|en:"Our Fleet - Interlake Steamship"|S813|+2026-12-26T00:00:00Z/11
+Q114350704|P137|Q25326998|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11|!S854|"https://www.interlake-steamship.com/our-fleet/"|S1476|en:"Our Fleet - Interlake Steamship"|S813|+2026-12-26T00:00:00Z/11
+Q114350704|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: PATHFINDER (official number 264738)"|S813|+2026-12-26T00:00:00Z/11
+Q111942523|P137|Q25326998|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11|!S854|"https://www.interlake-steamship.com/our-fleet/"|S1476|en:"Our Fleet - Interlake Steamship"|S813|+2026-12-26T00:00:00Z/11
+Q7393210|P137|Q108619379|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11
+Q7874964|P137|Q108919209|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11
+Q7874964|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: UNDAUNTED (official number 995467)"|S813|+2026-12-26T00:00:00Z/11
+Q7393379|P137|Q108919209|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11
+Q7393379|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: PERE MARQUETTE 41 (official number 240326)"|S813|+2026-12-26T00:00:00Z/11
+Q83628141|P137|Q85812730|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11
+Q83628141|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CLYDE S VAN ENKEVORT (official number 1232691)"|S813|+2026-12-26T00:00:00Z/11
+Q83645107|P137|Q85812730|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11
+Q83645107|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: DIRK S VANENKEVORT (official number 949095)"|S813|+2026-12-26T00:00:00Z/11
+Q52337482|P137|Q85812730|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11
+Q52337482|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: JOYCE L. VANENKEVORT (official number 1064167)"|S813|+2026-12-26T00:00:00Z/11
+Q83580565|P137|Q85812730|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11
+Q83580565|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: GREAT LAKES TRADER (official number 1091839)"|S813|+2026-12-26T00:00:00Z/11
+Q52296012|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ALPENA (official number 241856)"|S813|+2026-12-26T00:00:00Z/11
+Q102118007|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: JOSEPH L BLOCK (official number 574870)"|S813|+2026-12-26T00:00:00Z/11
+Q52295417|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: EDWARD L RYERSON (official number 282106)"|S813|+2026-12-26T00:00:00Z/11
+Q83605511|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: SAMUEL DE CHAMPLAIN (official number 1077852)"|S813|+2026-12-26T00:00:00Z/11
+Q122784620|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: G L OSTRANDER (official number 571493)"|S813|+2026-12-26T00:00:00Z/11
+Q16224028|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ST MARYS CHALLENGER (official number 202859)"|S813|+2026-12-26T00:00:00Z/11
+Q20894585|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: H. LEE WHITE (official number 556460)"|S813|+2026-12-26T00:00:00Z/11
+Q20894547|Len|"American Century"
+Q20894547|Aen|"Columbia Star"
+Q20894547|P1448|en:"American Century"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: AMERICAN CENTURY (official number 635289)"|S813|+2026-12-26T00:00:00Z/11
+Q4745488|Len|"American Integrity"
+Q4745488|Aen|"Oglebay Norton"
+Q4745488|P1448|en:"American Integrity"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: AMERICAN INTEGRITY (official number 592377)"|S813|+2026-12-26T00:00:00Z/11
+Q83600144|Len|"Great Republic"
+Q83600144|Aen|"American Republic"
+Q83600144|P1448|en:"Great Republic"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: GREAT REPUBLIC (official number 633579)"|S813|+2026-12-26T00:00:00Z/11
+Q83644978|Len|"Hon. James L. Oberstar"
+Q83644978|Aen|"Charles M. Beeghly"
+Q83644978|P1448|en:"Hon. James L. Oberstar"|P580|+2010-00-00T00:00:00Z/9|S854|"https://www.interlake-steamship.com/our-fleet/m-v-honorable-james-l-oberstar/"|S1476|en:"M/V Honorable James L. Oberstar - Interlake Steamship"|S813|+2026-12-26T00:00:00Z/11
+Q7868346|Len|"Lee A. Tregurtha"
+Q7868346|Lga|"Lee A. Tregurtha"
+Q7868346|Lmul|"Lee A. Tregurtha"
+Q7868346|Aen|"USS Chiwawa"
+Q7868346|P1448|en:"Lee A. Tregurtha"|S854|"https://www.interlake-steamship.com/our-fleet/m-v-lee-a-tregurtha/"|S1476|en:"M/V Lee A. Tregurtha - Interlake Steamship"|S813|+2026-12-26T00:00:00Z/11
+Q7874964|Len|"Undaunted"
+Q7874964|Lga|"Undaunted"
+Q7874964|Lmul|"Undaunted"
+Q7874964|Lpap|"Undaunted"
+Q7874964|Aen|"USS Undaunted"
+Q7874964|P1448|en:"Undaunted"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: UNDAUNTED (official number 995467)"|S813|+2026-12-26T00:00:00Z/11
+Q7393379|Len|"Pere Marquette 41"
+Q7393379|Lga|"Pere Marquette 41"
+Q7393379|Lde|"Pere Marquette 41"
+Q7393379|Aen|"SS City of Midland 41"
+Q7393379|P1448|en:"Pere Marquette 41"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: PERE MARQUETTE 41 (official number 240326)"|S813|+2026-12-26T00:00:00Z/11
+Q83628141|Len|"Clyde S. VanEnkevort"
+Q83628141|Aen|"Ken Boothe Sr."
+Q83628141|P1448|en:"Clyde S. VanEnkevort"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CLYDE S VAN ENKEVORT (official number 1232691)"|S813|+2026-12-26T00:00:00Z/11
+Q83645107|Len|"Dirk S. VanEnkevort"
+Q83645107|Aen|"Joseph H. Thompson, Jr."
+Q83645107|P1448|en:"Dirk S. VanEnkevort"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: DIRK S VANENKEVORT (official number 949095)"|S813|+2026-12-26T00:00:00Z/11
+Q7868346|P137|Q11220|P582|+1946-05-06T00:00:00Z/11|S854|"https://www.interlake-steamship.com/our-fleet/m-v-lee-a-tregurtha/"|S1476|en:"M/V Lee A. Tregurtha - Interlake Steamship"|S813|+2026-12-26T00:00:00Z/11
+Q7874964|P137|Q11220|P582|somevalue|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: UNDAUNTED (official number 995467)"|S813|+2026-12-26T00:00:00Z/11
+Q7393379|P137|Q1070560|P582|somevalue|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: PERE MARQUETTE 41 (official number 240326)"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Len|"Presque Isle"
+LAST|Den|"Great Lakes self-unloading barge built in 1973"
+LAST|P31|Q19839536|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: PRESQUE ISLE (official number 553417)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q110612585|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: PRESQUE ISLE (official number 553417)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Presque Isle"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: PRESQUE ISLE (official number 553417)"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Len|"Erie Trader"
+LAST|Den|"Great Lakes self-unloading barge built in 2012"
+LAST|P31|Q19839536|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ERIE TRADER (official number 1238380)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q85812730|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ERIE TRADER (official number 1238380)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Erie Trader"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ERIE TRADER (official number 1238380)"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Len|"Michigan Trader"
+LAST|Den|"Great Lakes self-unloading barge built in 2020"
+LAST|P31|Q19839536|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MICHIGAN TRADER (official number 1304610)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q85812730|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MICHIGAN TRADER (official number 1304610)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Michigan Trader"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MICHIGAN TRADER (official number 1304610)"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Len|"Andrie"
+LAST|Den|"American marine transportation company"
+LAST|P31|Q1807108|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11
+LAST|P17|Q30|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Len|"Central Marine Logistics"
+LAST|Den|"American Great Lakes ship management company"
+LAST|P31|Q1807108|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11
+LAST|P17|Q30|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Len|"Inland Lakes Management"
+LAST|Den|"American Great Lakes shipping company"
+LAST|P31|Q1807108|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11
+LAST|P17|Q30|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Len|"Port City Marine Services"
+LAST|Den|"American marine transportation company in Michigan"
+LAST|P31|Q1807108|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11
+LAST|P17|Q30|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Len|"Original Soo Locks Boat Tours"
+LAST|Den|"boat tour company in Sault Ste. Marie, Michigan"
+LAST|P31|Q783794|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11
+LAST|P17|Q30|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Len|"Soo Marine Supply"
+LAST|Den|"marine supply company in Sault Ste. Marie, Michigan"
+LAST|P31|Q783794|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11
+LAST|P17|Q30|S854|"https://lcaships.com/about/fleet/"|S1476|en:"Fleet | Lake Carriers' Association"|S813|+2026-12-26T00:00:00Z/11
