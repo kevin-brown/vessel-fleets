@@ -90,7 +90,7 @@ Length, beam, deadweight and speed also differ on some ships, mostly by rounding
 [COSCO Shipping Lines' vessel list](https://lines.coscoshipping.com/home/Services/ship/0) and [Seaspan's fleet page](https://www.seaspancorp.com/operating-fleet/), matched to IMO numbers by name and checked against build year and length. Particulars came from ITU, US Coast Guard, EU MRV, CCS and DNV records.
 
 ## Ships that need data lookups
-Class societies are from the [IACS ships-in-class file](https://iacs.org.uk/membership/vessels-in-class/) of 17 December. Ships in two registers are listed once, under the one that gives most. Gaps are what will still be missing after the batch is run. All ABS ships are listed; in other groups, only ships with gaps.
+Class societies are from the [IACS ships-in-class file](https://iacs.org.uk/membership/vessels-in-class/) of 17 December. Ships in two registers are listed once, under the one that gives most. Gaps are what will still be missing after the batch is run. CCS and DNV lookups are done and have no list: those registers cannot fill what is left.
 
 | Register | Ships | Still with gaps | Who looks it up |
 |---|---|---|---|
@@ -142,128 +142,6 @@ The [public list](https://www.lr.org/en/about-us/who-we-are/lr-ships-in-class/) 
 | 9448803 | Cosco Prince Rupert | port, beam, TEU, yard no., speed |
 | 9448798 | COSCO Thailand | beam, DWT, TEU, yard no. |
 | 9448815 | COSCO Vietnam | port, beam, TEU, yard no., speed |
-
-### CCS: looked up, gaps remain
-[CCS Register of Ships](https://www.ccs.org.cn/ccswzen/internationalShipsList?columnid=201900002000000123) has no yard number or TEU. Where it names a builder that I could not match to one Wikidata item with confidence, the name is shown.
-
-| IMO | Ship | Still missing | Register gives builder as |
-|---|---|---|---|
-| 9228758 | Caiyunhe | port |  |
-| 9518359 | Cosco Aqaba | yard no. |  |
-| 9518335 | Cosco Ashdod | yard no. |  |
-| 9247871 | Cosco Kiku | port, builder, yard no. | Kyokuyo Shipyard Corporation, Shimonoseki |
-| 9484364 | COSCO Piraeus | MMSI, yard no., service date |  |
-| 9789623 | COSCO Shipping Aquarius | builder, yard no., service date | Nantong COSCO KHI Ship Engineering Co., Ltd. |
-| 9945849 | COSCO Shipping Argentina | MMSI, builder, service date | COSCO SHIPPING Heavy Industry (Yangzhou) Co., Ltd. |
-| 9783497 | COSCO Shipping Aries | builder, yard no. | Nantong COSCO KHI Ship Engineering Co., Ltd. |
-| 9945837 | COSCO Shipping Brazil | MMSI, builder, service date | COSCO SHIPPING Heavy Industry (Yangzhou) Co., Ltd. |
-| 9785782 | COSCO Shipping Camellia | MMSI, yard no., service date |  |
-| 9783514 | COSCO Shipping Capricorn | builder, yard no. | Nantong COSCO KHI Ship Engineering Co., Ltd. |
-| 9945904 | COSCO Shipping Carnation | MMSI, builder, yard no., service date | COSCO SHIPPING Heavy Industry (Yangzhou) Co., Ltd. |
-| 9945887 | COSCO Shipping Chile | MMSI, builder, yard no., service date | COSCO SHIPPING Heavy Industry (Yangzhou) Co., Ltd. |
-| 9731913 | Cosco Shipping Danube | MMSI, yard no. |  |
-| 9795634 | COSCO Shipping Galaxy | yard no. |  |
-| 9785768 | COSCO Shipping Jasmine | MMSI, yard no., service date |  |
-| 9783502 | COSCO Shipping Leo | builder, yard no. | Nantong COSCO KHI Ship Engineering Co., Ltd. |
-| 9945928 | COSCO Shipping Lily | MMSI, builder, yard no., service date | COSCO SHIPPING Heavy Industry (Yangzhou) Co., Ltd. |
-| 9785811 | COSCO Shipping Lotus | yard no., service date |  |
-| 9945863 | COSCO Shipping Mexico | MMSI, builder, yard no., service date | COSCO SHIPPING Heavy Industry (Yangzhou) Co., Ltd. |
-| 9785770 | COSCO Shipping Orchid | MMSI, yard no., service date |  |
-| 9945916 | COSCO Shipping Panama | MMSI, builder, yard no., service date | COSCO SHIPPING Heavy Industry (Yangzhou) Co., Ltd. |
-| 9785744 | COSCO Shipping Peony | MMSI, yard no., service date |  |
-| 9945875 | COSCO Shipping Peru | MMSI, builder, yard no., service date | COSCO SHIPPING Heavy Industry (Yangzhou) Co., Ltd. |
-| 9789647 | Cosco Shipping Pisces | builder, yard no. | Dalian COSCO KHI Ship Engineering Co.,Ltd. |
-| 9731951 | COSCO Shipping Rhine | yard no. |  |
-| 9785794 | COSCO Shipping Sakura | yard no., service date |  |
-| 9789635 | COSCO Shipping Scorpio | yard no. |  |
-| 9731949 | COSCO Shipping Seine | yard no. |  |
-| 9731937 | COSCO Shipping Thames | MMSI, yard no., service date |  |
-| 9945851 | COSCO Shipping Uruguay | MMSI, builder, service date | COSCO SHIPPING Heavy Industry (Yangzhou) Co., Ltd. |
-| 9731925 | Cosco Shipping Volga | yard no. |  |
-| 9945899 | COSCO Shipping Yangpu | MMSI, builder, yard no., service date | COSCO SHIPPING Heavy Industry (Yangzhou) Co., Ltd. |
-| 9518347 | Cosco Surabaya | yard no. |  |
-| 9484405 | Cosco Venice | yard no. |  |
-| 9300300 | Cosco Xiamen | beam, DWT, TEU, official name |  |
-| 9645891 | CSCL Autumn | yard no. |  |
-| 9645889 | CSCL Bohai Sea | yard no. |  |
-| 9645918 | CSCL East China Sea | yard no. |  |
-| 9467263 | CSCL Jupiter | yard no. |  |
-| 9467316 | CSCL Neptune | yard no. |  |
-| 9645920 | CSCL South China Sea | yard no. |  |
-| 9645853 | CSCL Spring | yard no. |  |
-| 9645865 | CSCL Summer | yard no. |  |
-| 9645906 | CSCL Yellow Sea | yard no. |  |
-| 9295359 | Fan Ya Tian Jin | port, yard no. |  |
-| 9223760 | Fei Yun He | port, builder, yard no. | Shanghai Shipyard Co.,Ltd. |
-| 9160712 | Fengyunhe | port, yard no. |  |
-| 9228746 | Jinyunhe | port |  |
-| 9223772 | Ling Yun He | port, builder, yard no. | Shanghai Shipyard Co.,Ltd. |
-| 9228772 | Miyunhe | port |  |
-| 9214513 | Qing Yun He | port, yard no. |  |
-| 9228760 | Qiyunhe | port |  |
-| 9302554 | SCT Chile | port, beam, DWT, TEU, yard no. |  |
-| 9160700 | Songyunhe | port, yard no. |  |
-| 9223758 | Teng Yun He | port, builder, yard no. | Shanghai Shipyard Co.,Ltd. |
-| 9400564 | Tian An He | builder, yard no. | Shanghai Jiangnan Changxing Heavy Industry Company Limited |
-| 9390616 | Tian Bao He | yard no. |  |
-| 9437567 | Tian Fu He | builder, yard no. | Shanghai Jiangnan Changxing Heavy Industry Company Limited,China |
-| 9437531 | Tian Jin He | builder, yard no. | Shanghai Jiangnan Changxing Heavy Industry Company Limited,China |
-| 9400576 | Tian Kang He | builder, yard no. | Shanghai Jiangnan Changxing Heavy Industry Company Limited,China |
-| 9400552 | Tian Li He | builder, yard no. | Shanghai Jiangnan Changxing Heavy Industry Company Limited,China |
-| 9400538 | Tian Long He | builder, yard no. | Shanghai Jiangnan Changxing Heavy Industry Company Limited,China |
-| 9437555 | Tian Qing He | builder, yard no. | Shanghai Jiangnan Changxing Heavy Industry Company Limited,China |
-| 9437543 | Tian Sheng He | builder, yard no. | Shanghai Jiangnan Changxing Heavy Industry Company Limited,China |
-| 9400526 | Tian Xing He | builder, yard no. | Shanghai Jiangnan Changxing Heavy Industry Company Limited,China |
-| 9400540 | Tian Xiu He | builder, yard no. | Shanghai Jiangnan Changxing Heavy Industry Company Limited,China |
-| 9823625 | Tian You | TEU, speed |  |
-| 9400514 | Tian Yun He | builder, yard no. | Shanghai Jiangnan Changxing Heavy Industry Company Limited,China |
-| 9309966 | Xin Bei Lun | yard no. |  |
-| 9523093 | Xin Cang Zhou | port, builder, yard no. | Shanghai Jiangnan Changxing Heavy Industry Company Limited |
-| 9312559 | Xin Chang Sha | port, yard no. |  |
-| 9304813 | Xin Chang Shu | yard no. |  |
-| 9304772 | Xin Chi Wan | yard no. |  |
-| 9262118 | Xin Chong Qing | port, yard no. |  |
-| 9234331 | Xin Da Lian | port, yard no. |  |
-| 9312597 | Xin Dan Dong | builder, yard no. | 大连船舶重工集团有限公司舵轴有限公司 |
-| 9309930 | Xin Fang Cheng | yard no. |  |
-| 9304796 | Xin Fu Zhou | yard no. |  |
-| 9309954 | Xin Hai Kou | yard no. |  |
-| 9523017 | Xin Hang Zhou | port, builder, yard no. | Shanghai Jiangnan Changxing Heavy Industry Company Limited |
-| 9310044 | Xin Huang Pu | port, yard no. |  |
-| 9523108 | Xin Hui Zhou | port, builder, yard no. | Shanghai Jiangnan Changxing Heavy Industry Company Limited |
-| 9523031 | Xin Lan Zhou | port, builder, yard no. | Shanghai Jiangnan Changxing Heavy Industry Company Limited |
-| 9234355 | Xin Lian Yun Gang | port, yard no. |  |
-| 9307217 | Xin Los Angeles | yard no. |  |
-| 9337925 | Xin Mei Zhou | port, yard no. |  |
-| 9310056 | Xin Nan Sha | yard no. |  |
-| 9262132 | Xin Nan Tong | MMSI, yard no. |  |
-| 9270464 | Xin Ning Bo | port, yard no. |  |
-| 9337913 | Xin Ou Zhou | yard no. |  |
-| 9270440 | Xin Pu Dong | port, yard no. |  |
-| 9304784 | Xin Qin Huang Dao | port |  |
-| 9523005 | Xin Qin Zhou | port, builder, yard no. | Shanghai Jiangnan Changxing Heavy Industry Company Limited |
-| 9270452 | Xin Qing Dao | yard no. |  |
-| 9310032 | Xin Quan Zhou | yard no. |  |
-| 9312561 | Xin Ri Zhao | yard no. |  |
-| 9309942 | Xin Shan Tou | yard no. |  |
-| 9262144 | Xin Su Zhou | yard no. |  |
-| 9320465 | Xin Tai Cang | yard no. |  |
-| 9234343 | Xin Tian Jin | yard no. |  |
-| 9312573 | Xin Wei Hai | yard no. |  |
-| 9523043 | Xin Wen Zhou | port, builder, yard no. | Shanghai Jiangnan Changxing Heavy Industry Company Limited |
-| 9328596 | Xin Wu Han | yard no. |  |
-| 9270476 | Xin Xia Men | port, yard no. |  |
-| 9523081 | Xin Xu Zhou | port, builder, yard no. | Shanghai Jiangnan Changxing Heavy Industry Company Limited |
-| 9334935 | Xin Ya Zhou | port, yard no. |  |
-| 9304801 | Xin Yan Tai | yard no. |  |
-| 9234367 | Xin Yan Tian | yard no. |  |
-| 9320477 | Xin Yang Pu | port, yard no. |  |
-| 9310020 | Xin Yang Shan | yard no. |  |
-| 9262120 | Xin Yang Zhou | yard no. |  |
-| 9312585 | Xin Ying Kou | yard no. |  |
-| 9378814 | Xin Zhan Jiang | yard no. |  |
-| 9328601 | Xin Zhang Zhou | port, yard no. |  |
-| 9523029 | Xin Zheng Zhou | port, builder, yard no. | Shanghai Jiangnan Changxing Heavy Industry Company Limited |
 
 ### No current class: screenshots needed
 Equasis ship info and history, please.
