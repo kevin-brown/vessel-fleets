@@ -2,7 +2,7 @@
 
 26 December 2026. CMA CGM, APL and Mercosul Line ships, counting `next_quickstatements.txt` as run.
 
-71 of 417 ships are missing something.
+71 of 418 ships are missing something.
 
 | Missing | Ships | Where to look |
 |---|---|---|
@@ -136,7 +136,6 @@ Each needs a source for its operator.
 | CMA CGM Bellini | – | ITU: call sign C6TH5, MMSI 311632000, Bahamas, 10 February 2017. Not found on Equasis by name |
 | CMA CGM Berlioz | – | ITU: call sign C6CP5, MMSI 311000536, Bahamas, 6 May 2019. Not found on Equasis by name |
 | CMA CGM Lotus | – | ITU: call sign 6AJJ, MMSI 622112801, Egypt, 17 March 2025. A different ship from the newbuild of this name (IMO 1093963), which the batch creates |
-| President Carter | 9938389 | US flag, ex CMA CGM Silver Fern. Equasis: APL Maritime is commercial manager since 4 December 2024; the April 2025 MARAD list gives the operator as "Unknown" |
 | CMA CGM Lotus (newbuild) | 1093963 | Created by the batch with no operator. Keel laid 10 November 2026; Equasis dates the name from May 2027 |
 
 ## Listed by Equasis, not on Wikidata as CMA CGM
@@ -169,16 +168,6 @@ Send the CMA CGM ship page or the Equasis history for any that are still in the 
 | CMA CGM ZANZIBAR | 9367827 | 2009 | Malta |
 | CMA CGM WEST | 9396610 | 2008 | Bahamas |
 | CMA CGM VIRGINIA | 9351139 | 2008 | Malta |
-
-### Built by 2026, with no item
-
-| Ship | IMO | Built | Equasis flag |
-|---|---|---|---|
-| CMA CGM ANDROMAQUE | 1021116 | 2026 | Malta |
-| CMA CGM BLOSSOM | 9962524 | 2023 | Panama |
-| CMA CGM INVICTUS | 1035131 | 2026 | Malta |
-| CMA CGM LUXEMBOURG | 1028061 | 2026 | Malta |
-| CMA CGM XENON | 1075985 | 2026 | Malta |
 
 Another 44 ships on the list are due in 2027 or 2028 and have no item.
 
