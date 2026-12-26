@@ -1,27 +1,10 @@
 # COSCO container fleet review (2026-12-25)
 
 ## Where it stands
-- Batch [91464](https://qs-dev.toolforge.org/batch/91464/) ran: all 1547 lines are on Wikidata.
-- `data/wikidata/cosco.csv` (pulled from `main` afterwards) lists 170 ships, up from 7. All names match the sources, as do the flags of the ships on COSCO's own list.
-- `next_quickstatements.txt` is a **new** follow-up: 889 lines on 193 ships, 16 of them new items. It has not been run.
-
-## What the follow-up does
-- Moves the chartered Seaspan ships that Wikidata still shows under Hong Kong to Singapore, and gives the Singapore ships their new MMSI and call sign (ITU, records updated 20 October 2026).
-- Renames COSCO Harmony to Seaspan Harmony and Cosco Hope to Seaspan Hope.
-- Adds MMSI numbers to the mainland-flagged ships that had none.
-- Replaces the call signs of COSCO Shipping Universe and Virgo, and ports of registry where EU MRV reports Singapore.
-- Adds official names to COSCO Thailand and Tian You, and a proper label to Cosco Japan.
-- Adds call sign, tonnage, deadweight, dimensions, builder, yard number and references from the CCS and DNV registers.
-- Creates 10 more ships whose IMO number the IACS file gives: COSCO Shipping Orchid, Thames, Brazil, Mexico, Yangpu, Panama, Argentina, Uruguay, Peru and Chile.
-- Adds operator and particulars to 12 listed ships already on Wikidata (the Fan Ya and Yun He ships), and creates 6 whose IMO number the Coast Guard confirms: COSCO Shipping Lily, Carnation, Peony, Jasmine, Camellia and COSCO Piraeus.
-
-- Adds COSCO as operator of ten ships chartered from Costamare, with their current names, flags and call signs from DNV and Lloyd's.
-
-- Adds COSCO as operator of COSCO Antwerp, COSCO Shanghai and Xin Shanghai.
-
-Replaced values are ended with an unknown date, because no source gives the date they ended.
-
-The Singapore and mainland ITU records carry no IMO number. Those ships are matched by name, and by call sign where the Coast Guard has the same one.
+- Batches [91464](https://qs-dev.toolforge.org/batch/91464/) and [92331](https://qs-dev.toolforge.org/batch/92331/) ran. In 92331, 877 of 889 lines verified; the other 12 are below.
+- `data/wikidata/cosco.csv` (pulled from `main` after 92331) lists 211 ships. COSCO SHIPPING Lines reported 466 at the end of October 2026.
+- `next_quickstatements.txt` is now a **23-line cleanup** that has not been run. A unit mistake of mine (`U199`) in 92331 added a second copy of the gross tonnage on 12 ships. The cleanup removes those copies and puts the reference on the original figure.
+- COSCO Hellas and Yantian I are flagged Malta but still carry Greek MMSI numbers (241459000 and 240499000). ITU should have the new ones.
 
 ## Gaps
 - **Charters.** Seaspan's page still names COSCO as charterer, but ITU has Seaspan names for Harmony, Hope, Glory, Development and Pride. Their operator is not changed.
