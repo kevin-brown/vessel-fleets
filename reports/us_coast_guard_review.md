@@ -10,6 +10,15 @@ doubled dates seen. Six ships added by the batch are not in the CSV:
   same file adds the 1999 Coast Guard commissioning.
 - Swivel, Catenary and Bitt: Wikidata records decommissioning (1995, 1995, 1982). Left as is.
 
+## Follow-up batch: more 87-ft retirements
+
+Albacore (10 March 2021), Manta (16 April 2021, from the advisory announcing the ceremony),
+Gannet and Cochito (date unknown, in Uruguay's navy from 1 September 2022), Bluefin and Marlin
+(date unknown, delivered to the Philippines by 28 August 2026).
+
+Not yet sourced, from the Wikipedia class table: Chinook, Ahi, Kittiwake, Tarpon, Cormorant
+and Brant.
+
 ## The batch that ran (description)
 
 **Run it once only**: a second run would create the new items again.
