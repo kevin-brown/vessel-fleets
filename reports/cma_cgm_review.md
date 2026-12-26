@@ -4,9 +4,9 @@ Covers CMA CGM, APL and Mercosul Line ships. The batch is `next_quickstatements.
 
 ## What the batch does
 
-5410 commands on 363 ships: 285 existing items and 78 new ones.
+6005 commands on 402 ships: 285 existing items and 117 new ones.
 
-- **Operator:** 237 existing ships and all 78 new ones get CMA CGM.
+- **Operator:** 237 existing ships and all 117 new ones get CMA CGM.
 - **Flags:** 103 existing ships change current flag and 36 get their first.
 - **Names:** 103 existing items get a new label. Old names stay as aliases.
 - **Details:** flag, call sign, MMSI, build date, size, tonnage, yard and owner, where a source had them.
@@ -56,29 +56,29 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 
 ## What is still missing
 
-277 of the 363 ships are missing something or rest on a single weak source.
+316 of the 402 ships are missing something or rest on a single weak source.
 
 | Missing | Ships | Where to look |
 |---|---|---|
 | Operator | 2 | CMA CGM releases and [fleet pages](https://www.cma-cgm.com); Equasis company history; charter lists from Seaspan, Costamare, Danaos, Global Ship Lease, MPC and Euroseas |
-| Build date | 128 | Class register (see the lists below); Equasis |
+| Build date | 157 | Class register (see the lists below); Equasis |
 | Beam | 48 | Class register |
 | Length | 36 | Class register |
 | Gross tonnage | 39 | Class register; Equasis |
-| Yard number | 144 | Class register; shipbuilder releases |
-| Builder | 92 | Class register; shipbuilder releases |
-| Home port | 61 | Class register; EU MRV |
+| Yard number | 183 | Class register; shipbuilder releases |
+| Builder | 109 | Class register; shipbuilder releases |
+| Home port | 100 | Class register; EU MRV |
 | Official name | 2 | Equasis; class register |
-| MMSI | 39 | Equasis; [IMO GISIS](https://gisis.imo.org) |
-| Owner (not listed per ship) | 230 | Equasis registered owner. Most of these ships are chartered, and leasing companies are not added |
+| MMSI | 78 | Equasis; [IMO GISIS](https://gisis.imo.org) |
+| Owner (not listed per ship) | 269 | Equasis registered owner. Most of these ships are chartered, and leasing companies are not added |
 
 **Needs a second source:** operator for 143 ships (EU MRV only), flag for 1 (EU MRV or Coast Guard only), size and build year for 32 (Coast Guard only). The same places apply.
 
 ### Ships to look up in a class register
 
-185 ships, grouped by the society in the [IACS vessels-in-class file](https://iacs.org.uk/membership/vessels-in-class) of 17 December 2026. Each group is in priority order: flag, then call sign, then the number of facts missing. Search by IMO number. A register will not settle operator or MMSI.
+224 ships, grouped by the society in the [IACS vessels-in-class file](https://iacs.org.uk/membership/vessels-in-class) of 17 December 2026. Each group is in priority order: flag, then call sign, then the number of facts missing. Search by IMO number. A register will not settle operator or MMSI.
 
-#### Bureau Veritas (143)
+#### Bureau Veritas (158)
 
 [BV fleet search](https://marine-offshore.bureauveritas.com/bv-fleet). The lookup failed after 12 ships, and the site was then down for maintenance
 
@@ -111,6 +111,10 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 | CMA CGM Buzios | 9938250 | MMSI, build date, yard no., builder, home port | – | – |
 | CMA CGM Galapagos | 9894997 | length, tonnage, yard no., builder, home port | operator, size and build year | – |
 | CMA CGM Hermes | 9882499 | build date, length, tonnage, yard no., builder | operator, size and build year | – |
+| CMA CGM Kauri | 9938391 | MMSI, build date, yard no., builder, home port | – | – |
+| CMA CGM Ouvea | 9938406 | MMSI, build date, yard no., builder, home port | – | – |
+| CMA CGM Paraty | 9938262 | MMSI, build date, yard no., builder, home port | – | – |
+| CMA CGM Sao Paulo | 9938274 | MMSI, build date, yard no., builder, home port | – | – |
 | CMA CGM Zephyr | 9882487 | length, tonnage, yard no., builder, home port | operator, size and build year | – |
 | Mont Ventoux | 9129586 | official name, MMSI, yard no., builder, home port | – | – |
 | CMA CGM Alceste | 9997036 | MMSI, build date, yard no., home port | – | – |
@@ -125,7 +129,15 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 | CMA CGM Esmeralda | 9997012 | MMSI, build date, yard no., home port | – | – |
 | CMA CGM Fort St Louis | 9261889 | build date, beam, length, tonnage | – | – |
 | CMA CGM Kou Rou | 9845659 | build date, beam, length, tonnage | operator | – |
+| CMA CGM Laguna | 9938171 | MMSI, build date, yard no., home port | – | – |
+| CMA CGM Litani | 9705055 | MMSI, yard no., builder, home port | – | – |
 | CMA CGM Monte Cristo | 1021051 | build date, yard no., builder, home port | – | – |
+| CMA CGM Palmyre | 9977737 | MMSI, build date, yard no., home port | – | – |
+| CMA CGM Patagonia | 9894961 | MMSI, build date, yard no., home port | – | – |
+| CMA CGM Petra | 9977701 | MMSI, build date, yard no., home port | – | – |
+| CMA CGM Pointe du Piton | 9975234 | MMSI, build date, yard no., home port | – | – |
+| CMA CGM Pointe Percee | 9975258 | MMSI, build date, yard no., home port | – | – |
+| CMA CGM Pointe-Noire | 9975246 | MMSI, build date, yard no., home port | – | – |
 | CMA CGM Syracuse | 9977751 | MMSI, build date, yard no., home port | – | – |
 | CMA CGM Tage | 9674555 | length, tonnage, yard no., builder | operator, size and build year | – |
 | CMA CGM Taormina | 9977749 | MMSI, build date, yard no., home port | – | – |
@@ -140,11 +152,14 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 | CMA CGM Eugenie | 9996991 | build date, yard no., home port | – | – |
 | CMA CGM Fort St Georges | 9261918 | build date, beam, yard no. | – | – |
 | CMA CGM Fort Ste Marie | 9261906 | build date, beam, yard no. | – | – |
+| CMA CGM J. Adams | 9780885 | MMSI, yard no., home port | – | – |
 | CMA CGM Khao Sok | 9925837 | build date, yard no., builder | – | – |
 | CMA CGM Loire | 9674531 | build date, length, tonnage | operator, size and build year | – |
 | CMA CGM Nador | 9396696 | build date, beam, home port | operator | – |
+| CMA CGM Nantong | 9349629 | MMSI, yard no., home port | – | – |
 | CMA CGM Orange | 9690092 | build date, yard no., builder | operator, size and build year | – |
 | CMA CGM Puccini | 9280627 | build date, beam, yard no. | – | – |
+| CMA CGM Rhone | 9674543 | MMSI, yard no., home port | – | – |
 | CMA CGM Rossini | 9280639 | build date, beam, yard no. | – | – |
 | CMA CGM Sahara | 9220861 | build date, beam, yard no. | – | – |
 | CMA CGM Saint Laurent | 9709219 | build date, beam, yard no. | operator | – |
@@ -228,6 +243,56 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 | CMA CGM Maputo | 9491628 | – | operator, size and build year | – |
 | CMA CGM Mozart | 9280615 | – | size and build year | – |
 
+#### DNV (20)
+
+[DNV Vessel Register](https://vesselregister.dnv.com)
+
+| Ship | IMO | Missing | Second source for | Also classed with |
+|---|---|---|---|---|
+| CMA CGM Atlantic | 1093468 | build date, beam, length, tonnage, yard no., builder, home port | – | – |
+| CMA CGM Pacific | 1093482 | build date, beam, length, tonnage, yard no., builder, home port | – | – |
+| CMA CGM Indianapolis | 9953717 | MMSI, build date, yard no., builder, home port | – | – |
+| CMA CGM Monaco | 9946075 | MMSI, build date, yard no., builder, home port | – | – |
+| CMA CGM Adventure | 9951575 | MMSI, build date, yard no., home port | – | – |
+| CMA CGM Copper | 9996771 | MMSI, build date, yard no., home port | – | – |
+| CMA CGM Gold | 9996783 | MMSI, build date, yard no., home port | – | – |
+| CMA CGM Legacy | 9951537 | MMSI, build date, yard no., home port | – | – |
+| CMA CGM Mercury | 9996719 | MMSI, build date, yard no., home port | – | – |
+| CMA CGM Osmium | 9996757 | MMSI, build date, yard no., home port | – | – |
+| CMA CGM Passion | 9951563 | MMSI, build date, yard no., home port | – | – |
+| CMA CGM Silver | 9996769 | MMSI, build date, yard no., home port | – | – |
+| CMA CGM Thorium | 9996745 | MMSI, build date, yard no., home port | – | – |
+| CMA CGM Arctic | 9867841 | MMSI, yard no., home port | – | – |
+| CMA CGM Bali | 9867827 | MMSI, yard no., home port | – | – |
+| CMA CGM Dignity | 9897779 | MMSI, yard no., home port | – | – |
+| CMA CGM Integrity | 9897781 | MMSI, yard no., home port | – | – |
+| CMA CGM Liberty | 9897793 | MMSI, yard no., home port | – | – |
+| CMA CGM Pride | 9924429 | MMSI, yard no., home port | – | – |
+| CMA CGM Symi | 9867839 | MMSI, yard no., home port | – | – |
+
+#### Lloyd's Register (16)
+
+[Lloyd's Register](https://www.lr.org)
+
+| Ship | IMO | Missing | Second source for | Also classed with |
+|---|---|---|---|---|
+| CMA CGM Daytona | 9976654 | MMSI, build date, yard no., builder, home port | – | – |
+| CMA CGM Dolomites | 9926221 | MMSI, build date, yard no., builder, home port | – | – |
+| CMA CGM Estoril | 9964297 | MMSI, build date, yard no., builder, home port | – | – |
+| CMA CGM Etosha | 9926219 | MMSI, build date, yard no., builder, home port | – | – |
+| CMA CGM Le Mans | 9994125 | MMSI, build date, yard no., builder, home port | – | – |
+| CMA CGM Monza | 9953808 | MMSI, build date, yard no., builder, home port | – | – |
+| CMA CGM Silverstone | 9953793 | MMSI, build date, yard no., builder, home port | – | – |
+| CMA CGM Zingaro | 9926192 | MMSI, build date, yard no., builder, home port | – | – |
+| CMA CGM Hope | 9897755 | MMSI, yard no., home port | – | – |
+| CMA CGM Iguacu | 9859131 | MMSI, yard no., home port | – | DNV |
+| CMA CGM Scandola | 9859129 | MMSI, yard no., home port | – | DNV |
+| CMA CGM Unity | 9897767 | MMSI, yard no., home port | – | – |
+| Edison | 9463011 | build date, yard no., home port | size and build year | – |
+| CMA CGM Valencia | 9322358 | yard no., home port | – | – |
+| CMA CGM Argentina | 9839909 | build date | operator | – |
+| CMA CGM Longoni | 9673654 | builder | – | – |
+
 #### China Classification Society (15)
 
 [CCS](https://www.ccs.org.cn). The site was failing to load
@@ -250,40 +315,7 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 | CMA CGM Montmartre | 9839155 | build date | operator | Bureau Veritas |
 | CMA CGM Tanya | 9722704 | yard no. | – | Bureau Veritas |
 
-#### Lloyd's Register (10)
-
-[Lloyd's Register](https://www.lr.org)
-
-| Ship | IMO | Missing | Second source for | Also classed with |
-|---|---|---|---|---|
-| CMA CGM Daytona | 9976654 | MMSI, build date, yard no., builder, home port | – | – |
-| CMA CGM Dolomites | 9926221 | MMSI, build date, yard no., builder, home port | – | – |
-| CMA CGM Estoril | 9964297 | MMSI, build date, yard no., builder, home port | – | – |
-| CMA CGM Etosha | 9926219 | MMSI, build date, yard no., builder, home port | – | – |
-| CMA CGM Zingaro | 9926192 | MMSI, build date, yard no., builder, home port | – | – |
-| CMA CGM Unity | 9897767 | MMSI, yard no., home port | – | – |
-| Edison | 9463011 | build date, yard no., home port | size and build year | – |
-| CMA CGM Valencia | 9322358 | yard no., home port | – | – |
-| CMA CGM Argentina | 9839909 | build date | operator | – |
-| CMA CGM Longoni | 9673654 | builder | – | – |
-
-#### DNV (9)
-
-[DNV Vessel Register](https://vesselregister.dnv.com)
-
-| Ship | IMO | Missing | Second source for | Also classed with |
-|---|---|---|---|---|
-| CMA CGM Atlantic | 1093468 | build date, beam, length, tonnage, yard no., builder, home port | – | – |
-| CMA CGM Pacific | 1093482 | build date, beam, length, tonnage, yard no., builder, home port | – | – |
-| CMA CGM Adventure | 9951575 | MMSI, build date, yard no., home port | – | – |
-| CMA CGM Copper | 9996771 | MMSI, build date, yard no., home port | – | – |
-| CMA CGM Thorium | 9996745 | MMSI, build date, yard no., home port | – | – |
-| CMA CGM Arctic | 9867841 | MMSI, yard no., home port | – | – |
-| CMA CGM Bali | 9867827 | MMSI, yard no., home port | – | – |
-| CMA CGM Dignity | 9897779 | MMSI, yard no., home port | – | – |
-| CMA CGM Symi | 9867839 | MMSI, yard no., home port | – | – |
-
-#### American Bureau of Shipping (5)
+#### American Bureau of Shipping (12)
 
 [ABS Record](https://absrecord.eagle.org)
 
@@ -293,6 +325,13 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 | CMA CGM Indian | 1093470 | build date, beam, length, tonnage, yard no., builder, home port | – | – |
 | CMA CGM Better Ways | 9950557 | MMSI, build date, yard no., builder, home port | – | – |
 | CMA CGM Boldness | 9948243 | MMSI, build date, yard no., builder, home port | – | – |
+| CMA CGM Excellence | 9948217 | MMSI, build date, yard no., builder, home port | – | – |
+| CMA CGM Exemplarity | 9948229 | MMSI, build date, yard no., builder, home port | – | – |
+| CMA CGM Fiordland | 9969106 | MMSI, build date, yard no., builder, home port | – | – |
+| CMA CGM Harmony | 9952828 | MMSI, build date, yard no., builder, home port | – | – |
+| CMA CGM Imagination | 9948231 | MMSI, build date, yard no., builder, home port | – | – |
+| CMA CGM Kruger | 9969091 | MMSI, build date, yard no., builder, home port | – | – |
+| CMA CGM Mercantour | 9969089 | MMSI, build date, yard no., builder, home port | – | – |
 | CMA CGM Wisdom | 9952830 | MMSI, build date, yard no., builder, home port | – | – |
 
 #### Not listed by IACS (3)
@@ -501,95 +540,12 @@ CMA CGM runs about 700 ships, so this is not the whole fleet. Missing are many c
 
 ### On ITU, with no Wikidata item
 
-40 records found by neither IMO number nor name. They need a source for the operator before items are made.
+1 records found by neither IMO number nor name. They need a source for the operator before items are made.
 
 | Ship | IMO | Call sign | MMSI | Flag | ITU updated |
 |---|---|---|---|---|---|
-| CMA CGM Excellence | 9948217 | 9HA5857 | 256482000 | Malta | 4 May 2026 |
-| CMA CGM Exemplarity | 9948229 | 9HA5858 | 256485000 | Malta | 4 May 2026 |
-| CMA CGM Fiordland | 9969106 | 5LNO9 | 636023410 | Liberia | 4 December 2026 |
-| CMA CGM Gold | 9996783 | 9HA6593 | 248340000 | Malta | 2 November 2026 |
-| CMA CGM Harmony | 9952828 | 9HA5997 | 256849000 | Malta | 4 May 2026 |
-| CMA CGM Hope | 9897755 | 9HA5466 | 229326000 | Malta | 6 January 2026 |
-| CMA CGM Iguacu | 9859131 | 9HA5398 | 215966000 | Malta | 6 January 2026 |
-| CMA CGM Imagination | 9948231 | 9HA5955 | 256745000 | Malta | 4 May 2026 |
-| CMA CGM Indianapolis | 9953717 | 9HA5878 | 256542000 | Malta | 4 May 2026 |
-| CMA CGM Integrity | 9897781 | 9HA5503 | 229464000 | Malta | 1 September 2022 |
-| CMA CGM J. Adams | 9780885 | 9HA4999 | 215181000 | Malta | 4 August 2021 |
 | CMA CGM Jakarta | 9265574 | CQAJ9 | 255806195 | Portugal (Madeira) | 28 October 2026 |
-| CMA CGM Kauri | 9938391 | 9HA6153 | 249186000 | Malta | 1 October 2026 |
-| CMA CGM Kruger | 9969091 | 5LNA8 | 636023303 | Liberia | 4 December 2026 |
-| CMA CGM Laguna | 9938171 | FMYQ | 228459700 | France | 15 December 2026 |
-| CMA CGM Le Mans | 9994125 | 9HA6681 | 248560000 | Malta | 1 December 2026 |
-| CMA CGM Legacy | 9951537 | 9HA5933 | 256676000 | Malta | 3 June 2024 |
-| CMA CGM Liberty | 9897793 | 9HA5504 | 229465000 | Malta | 3 October 2022 |
-| CMA CGM Litani | 9705055 | 9HA3793 | 256033000 | Malta | 4 April 2022 |
-| CMA CGM Mercantour | 9969089 | 5LMZ6 | 636023293 | Liberia | 4 December 2026 |
-| CMA CGM Mercury | 9996719 | 9HA6347 | 249682000 | Malta | 3 November 2025 |
-| CMA CGM Monaco | 9946075 | 9HA5941 | 256700000 | Malta | 4 May 2026 |
-| CMA CGM Monza | 9953808 | 9HA6117 | 249121000 | Malta | 4 May 2026 |
-| CMA CGM Nantong | 9349629 | 9HA5635 | 229916000 | Malta | 2 April 2024 |
-| CMA CGM Osmium | 9996757 | 9HA6475 | 248002000 | Malta | 1 April 2026 |
-| CMA CGM Ouvea | 9938406 | 9HA6200 | 249261000 | Malta | 1 October 2026 |
-| CMA CGM Palmyre | 9977737 | FNYL | 228479700 | France | 15 December 2026 |
-| CMA CGM Paraty | 9938262 | 9HA5980 | 256807000 | Malta | 3 February 2025 |
-| CMA CGM Passion | 9951563 | 9HA6098 | 249076000 | Malta | 3 January 2025 |
-| CMA CGM Patagonia | 9894961 | FMPQ | 228409800 | France | 12 July 2022 |
-| CMA CGM Petra | 9977701 | FNXX | 228477600 | France | 15 December 2026 |
-| CMA CGM Pointe Du Piton | 9975234 | 9HA6035 | 256950000 | Malta | 1 October 2024 |
-| CMA CGM Pointe Percee | 9975258 | 9HA6036 | 256951000 | Malta | 2 October 2025 |
-| CMA CGM Pointe-Noire | 9975246 | 9HA6034 | 256948000 | Malta | 2 April 2025 |
-| CMA CGM Pride | 9924429 | 9HA5650 | 229997000 | Malta | 6 January 2026 |
-| CMA CGM Rhone | 9674543 | 9HA3778 | 229989000 | Malta | 2 March 2023 |
-| CMA CGM Sao Paulo | 9938274 | 9HA5981 | 256808000 | Malta | 3 February 2025 |
-| CMA CGM Scandola | 9859129 | 9HA5325 | 215839000 | Malta | 6 January 2026 |
-| CMA CGM Silver | 9996769 | 9HA6492 | 248051000 | Malta | 4 May 2026 |
-| CMA CGM Silverstone | 9953793 | 9HA5998 | 256854000 | Malta | 4 May 2026 |
 
-## CMA CGM fleet pages to open
+## CMA CGM fleet pages
 
-A ship's page gives its operator, flag, call sign, capacity, size, tonnage, builder and delivery date, as for Monte Cristo. The links follow the pattern of the Monte Cristo one. That is a guess for the others, and the fleet list does not have every ship, so some will not open. CMA CGM Tanger (9259836), CMA CGM Lapis (9386495) and CMA CGM Jakarta (9265574) returned "not found". Only the IMO number in a link seems to matter. The list stops after two pages. Filtering by capacity as well as status should show more of it. "New item" means Wikidata has no item yet.
-
-### Other ships with no Wikidata item (39)
-
-| Ship | IMO | Gets | Page |
-|---|---|---|---|
-| CMA CGM Excellence | 9948217 | new item | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9948217/cma-cgm-excellence) |
-| CMA CGM Exemplarity | 9948229 | new item | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9948229/cma-cgm-exemplarity) |
-| CMA CGM Fiordland | 9969106 | new item | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9969106/cma-cgm-fiordland) |
-| CMA CGM Gold | 9996783 | new item | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996783/cma-cgm-gold) |
-| CMA CGM Harmony | 9952828 | new item | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9952828/cma-cgm-harmony) |
-| CMA CGM Hope | 9897755 | new item | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9897755/cma-cgm-hope) |
-| CMA CGM Iguacu | 9859131 | new item | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9859131/cma-cgm-iguacu) |
-| CMA CGM Imagination | 9948231 | new item | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9948231/cma-cgm-imagination) |
-| CMA CGM Indianapolis | 9953717 | new item | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9953717/cma-cgm-indianapolis) |
-| CMA CGM Integrity | 9897781 | new item | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9897781/cma-cgm-integrity) |
-| CMA CGM J. Adams | 9780885 | new item | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9780885/cma-cgm-j-adams) |
-| CMA CGM Kauri | 9938391 | new item | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938391/cma-cgm-kauri) |
-| CMA CGM Kruger | 9969091 | new item | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9969091/cma-cgm-kruger) |
-| CMA CGM Laguna | 9938171 | new item | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938171/cma-cgm-laguna) |
-| CMA CGM Le Mans | 9994125 | new item | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9994125/cma-cgm-le-mans) |
-| CMA CGM Legacy | 9951537 | new item | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9951537/cma-cgm-legacy) |
-| CMA CGM Liberty | 9897793 | new item | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9897793/cma-cgm-liberty) |
-| CMA CGM Litani | 9705055 | new item | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9705055/cma-cgm-litani) |
-| CMA CGM Mercantour | 9969089 | new item | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9969089/cma-cgm-mercantour) |
-| CMA CGM Mercury | 9996719 | new item | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996719/cma-cgm-mercury) |
-| CMA CGM Monaco | 9946075 | new item | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9946075/cma-cgm-monaco) |
-| CMA CGM Monza | 9953808 | new item | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9953808/cma-cgm-monza) |
-| CMA CGM Nantong | 9349629 | new item | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9349629/cma-cgm-nantong) |
-| CMA CGM Osmium | 9996757 | new item | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996757/cma-cgm-osmium) |
-| CMA CGM Ouvea | 9938406 | new item | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938406/cma-cgm-ouvea) |
-| CMA CGM Palmyre | 9977737 | new item | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9977737/cma-cgm-palmyre) |
-| CMA CGM Paraty | 9938262 | new item | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938262/cma-cgm-paraty) |
-| CMA CGM Passion | 9951563 | new item | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9951563/cma-cgm-passion) |
-| CMA CGM Patagonia | 9894961 | new item | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9894961/cma-cgm-patagonia) |
-| CMA CGM Petra | 9977701 | new item | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9977701/cma-cgm-petra) |
-| CMA CGM Pointe Du Piton | 9975234 | new item | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9975234/cma-cgm-pointe-du-piton) |
-| CMA CGM Pointe Percee | 9975258 | new item | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9975258/cma-cgm-pointe-percee) |
-| CMA CGM Pointe-Noire | 9975246 | new item | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9975246/cma-cgm-pointe-noire) |
-| CMA CGM Pride | 9924429 | new item | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9924429/cma-cgm-pride) |
-| CMA CGM Rhone | 9674543 | new item | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9674543/cma-cgm-rhone) |
-| CMA CGM Sao Paulo | 9938274 | new item | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938274/cma-cgm-sao-paulo) |
-| CMA CGM Scandola | 9859129 | new item | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9859129/cma-cgm-scandola) |
-| CMA CGM Silver | 9996769 | new item | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996769/cma-cgm-silver) |
-| CMA CGM Silverstone | 9953793 | new item | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9953793/cma-cgm-silverstone) |
+Every ship page asked for has been applied. CMA CGM Tanger (9259836), CMA CGM Lapis (9386495) and CMA CGM Jakarta (9265574) returned "not found".
