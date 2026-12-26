@@ -1,13 +1,13 @@
 # CMA CGM fleet: what is still missing
 
-26 December 2026. CMA CGM, APL and Mercosul Line ships, as on Wikidata after batches 92318 and 92326.
+26 December 2026. CMA CGM, APL and Mercosul Line ships, as on Wikidata after batches 92318 and 92326, counting `next_quickstatements.txt` as run.
 
-61 of 418 ships are missing something.
+60 of 418 ships are missing something.
 
 | Missing | Ships | Where to look |
 |---|---|---|
 | yard no. | 39 | Class register; shipbuilder releases |
-| home port | 28 | Class register; EU MRV |
+| home port | 27 | Class register; EU MRV |
 | builder | 22 | Class register; shipbuilder releases |
 | beam | 2 | Class register |
 | build date | 1 | Class register; Equasis (year) |
@@ -39,14 +39,6 @@ Search by IMO number. A linked ship name opens its CMA CGM page, which you have 
 | CMA CGM Iguacu | 9859131 | yard no. |
 | CMA CGM Longoni | 9673654 | builder |
 | CMA CGM Scandola | 9859129 | yard no. |
-
-### Bureau Veritas (1)
-
-[BV fleet search](https://marine-offshore.bureauveritas.com/bv-fleet)
-
-| Ship | IMO | Missing |
-|---|---|---|
-| CMA CGM Marco Polo | 9454436 | home port |
 
 ### Not listed by IACS (1)
 
