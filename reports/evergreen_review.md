@@ -8,7 +8,9 @@
 - The main source is now Evergreen Line's vessel particulars pages, which you pasted
   (https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp). They list 199 ships in
   14 classes, matching the overview's totals.
-- `data/wikidata/evergreen.csv` on main was pulled while 92308 was still running, so re-pull it.
+- `data/wikidata/evergreen.csv` was re-pulled after the batch and has 212 ships. It lacks Ever Cozy,
+  Ital Bonny, Ital Bonus, Ital Way and Ital Wit, because `main`'s spider does not yet include Italia
+  Marittima (Q1675041). This branch's spider does.
 
 ## What batch 92308 did
 - Creates 65 items for listed ships that Wikidata lacks.
