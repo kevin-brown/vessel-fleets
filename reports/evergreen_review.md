@@ -3,7 +3,7 @@
 ## Where things stand
 - Batches [91465](https://qs-dev.toolforge.org/batch/91465/) and
   [91689](https://qs-dev.toolforge.org/batch/91689/) ran.
-- Next batch: `next_quickstatements.txt` (2811 lines). Not yet run.
+- Next batch: `next_quickstatements.txt` (2963 lines). Not yet run.
 - The main source is now Evergreen Line's vessel particulars pages, which you pasted
   (https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp). They list 199 ships in
   14 classes, matching the overview's totals.
@@ -149,9 +149,29 @@ Evergreen as operator.
 - **Ever Greet and Ever Safety:** Panama to Singapore. The old call sign, MMSI and port are ended too.
 - **Ever Fine:** Liberia, where the US Coast Guard record showed Panama.
 
+## From VesselFinder
+102 MMSIs and 49 call signs, one page every 20 seconds. Each page's IMO number, name,
+flag and MMSI country prefix were checked first; on 53 ships its call sign also matched the
+register's. VesselFinder is a ship tracker, so these references are weaker than a register's.
+- **Ever Libra:** flag Taiwan, also from VesselFinder.
+- **Ever Greet:** VesselFinder still shows the Panama flag, but its MMSI and call sign are Singapore
+  ones, matching ClassNK.
+
+Left out, for you to check:
+
+| Ship | IMO | VesselFinder | Batch or Wikidata |
+|---|---|---|---|
+| Ever Fit | 9850795 | Liberia, A8HI3, MMSI 636026643 | Panama, 3FNL4 (US Coast Guard) |
+| Ever Fame | 9850800 | Liberia, A8FP7, MMSI 636026642 | Panama, H9CF (US Coast Guard) |
+| Ever Favor | 9850850 | Liberia, 5LDS2, MMSI 636021387 | Liberia, 5LDS5 (US Coast Guard) |
+| Tampa Triumph | 9737462 | Liberia, A8CC7, MMSI 636026640 | Panama |
+
+The US Coast Guard keeps old records, so Ever Fit and Fame have probably moved to Liberia. Their ABS
+Record pages (and Tampa Triumph's and Ever Favor's register pages) would settle it.
+
 ## Gaps after the next batch, by class register
-173 of 213 ships still lack something:
-Builder 107, Port 106, MMSI 106, Call sign 73, Yard no. 18, Flag 1.
+140 of 213 ships still lack something:
+Builder 107, Port 106, Call sign 25, Yard no. 18, MMSI 4.
 Registers, from the IACS file of 2026-12-17: ABS https://ww2.eagle.org, ClassNK
 https://www.classnk.or.jp, Lloyd's Register https://www.lr.org, DNV https://vesselregister.dnv.com.
 
@@ -160,112 +180,111 @@ details. ClassNK and ABS have no priority 2, as they do not show MMSI. Within a 
 
 | Register | Priority 1 | Priority 2 | Priority 3 |
 |---|---|---|---|
-| ClassNK | 0 | 0 | 85 |
-| ABS | 0 | 0 | 39 |
-| Lloyd's Register | 1 | 6 | 12 |
+| ClassNK | 0 | 0 | 84 |
+| ABS | 0 | 0 | 38 |
+| Lloyd's Register | 0 | 1 | 17 |
 
-### ClassNK (85)
+### ClassNK (84)
 
 Search https://www.classnk.or.jp/register/regships/regships.aspx by IMO number (ships have no direct
 links). Only fields ClassNK shows are listed. It does not show MMSI: get that from ITU MARS
 (https://mmsapp.itu.int/mmsapp/ShipStation/list).
 
-Still without an MMSI (64): Ever Balmy, Ever Basis, Ever Beady, Ever Beamy, Ever Befit, Ever Being, Ever Blink, Ever Bloom, Ever Career, Ever Center, Ever Chaste, Ever Clear, Ever Clever, Ever Concise, Ever Conform, Ever Connect, Ever Convey, Ever Cozy, Ever Create, Ever Crown, Ever Eclat, Ever Edify, Ever Educe, Ever Fashion, Ever Favor, Ever Fine, Ever Fond, Ever Fore, Ever Full, Ever Gifted, Ever Greet, Ever Lucky, Ever Mach, Ever Macro, Ever Magna, Ever Match, Ever Mode, Ever Oasis, Ever Oath, Ever Obey, Ever Ocean, Ever Onward, Ever Opus, Ever Order, Ever Origin, Ever Outwit, Ever Own, Ever Safety, Ever Superb, Ever Top, Ever Urban, Ever Useful, Ever Vast, Ever Vera, Ever Verse, Ever Vert, Ever Verve, Ever Vibe, Ever Vim, Ever Vista, Ever Viva, Ever Vive, Ever Vow, Green Celeste.
+Still without an MMSI (1): Ever Favor.
 
 | Priority | Ship | IMO | Missing |
 |---|---|---|---|
-| 3 | Ever Eclat | 1025265 | Call sign, Port, Builder, Yard no. |
-| 3 | Ever Edify | 1025277 | Call sign, Port, Builder, Yard no. |
-| 3 | Ever Educe | 1025289 | Call sign, Port, Builder, Yard no. |
-| 3 | Ever Magna | 9935399 | Call sign, Port, Builder, Yard no. |
-| 3 | Ever Match | 9935387 | Call sign, Port, Builder, Yard no. |
-| 3 | Ever Origin | 9919486 | Call sign, Port, Builder, Yard no. |
-| 3 | Ever Outwit | 9913901 | Call sign, Port, Builder, Yard no. |
 | 3 | Ever Pearl | 9249219 | Call sign, Port, Builder, Yard no. |
 | 3 | Ever Prima | 9249245 | Call sign, Port, Builder, Yard no. |
-| 3 | Ever Verse | 9951006 | Call sign, Port, Builder, Yard no. |
-| 3 | Ever Verve | 9951018 | Call sign, Port, Builder, Yard no. |
-| 3 | Ever Vibe | 9951032 | Call sign, Port, Builder, Yard no. |
-| 3 | Ever Vista | 9951020 | Call sign, Port, Builder, Yard no. |
-| 3 | Ever Vive | 9950997 | Call sign, Port, Builder, Yard no. |
-| 3 | Ever Basis | 9786968 | Call sign, Port, Builder |
-| 3 | Ever Beady | 9786982 | Call sign, Port, Builder |
-| 3 | Ever Befit | 9784128 | Call sign, Port, Builder |
-| 3 | Ever Being | 9784142 | Call sign, Port, Builder |
-| 3 | Ever Blink | 9790098 | Call sign, Port, Builder |
-| 3 | Ever Bloom | 9787027 | Call sign, Port, Builder |
-| 3 | Ever Center | 9886990 | Call sign, Port, Builder |
-| 3 | Ever Chaste | 9887009 | Call sign, Port, Builder |
-| 3 | Ever Clear | 9890874 | Call sign, Port, Builder |
-| 3 | Ever Clever | 9903243 | Call sign, Port, Builder |
-| 3 | Ever Concise | 9913822 | Call sign, Port, Builder |
-| 3 | Ever Conform | 9913846 | Call sign, Port, Builder |
-| 3 | Ever Connect | 9919589 | Call sign, Port, Builder |
-| 3 | Ever Convey | 9904522 | Call sign, Port, Builder |
-| 3 | Ever Create | 9904508 | Call sign, Port, Builder |
-| 3 | Ever Crown | 9890886 | Call sign, Port, Builder |
-| 3 | Ever Fore | 9850824 | Call sign, Port, Builder |
-| 3 | Ever Full | 9850903 | Call sign, Port, Builder |
+| 3 | Ever Eclat | 1025265 | Port, Builder, Yard no. |
+| 3 | Ever Edify | 1025277 | Port, Builder, Yard no. |
+| 3 | Ever Educe | 1025289 | Port, Builder, Yard no. |
 | 3 | Ever Laden | 9595448 | Call sign, Port, Builder |
 | 3 | Ever Lotus | 9604122 | Call sign, Port, Builder |
 | 3 | Ever Loyal | 9604158 | Call sign, Port, Builder |
-| 3 | Ever Oath | 9913858 | Call sign, Port, Builder |
-| 3 | Ever Ocean | 9872389 | Call sign, Port, Builder |
-| 3 | Ever Order | 9872406 | Call sign, Port, Builder |
-| 3 | Ever Own | 9913860 | Call sign, Port, Builder |
+| 3 | Ever Magna | 9935399 | Port, Builder, Yard no. |
+| 3 | Ever Match | 9935387 | Port, Builder, Yard no. |
+| 3 | Ever Origin | 9919486 | Port, Builder, Yard no. |
+| 3 | Ever Outwit | 9913901 | Port, Builder, Yard no. |
 | 3 | Ever Utile | 9188154 | Call sign, Port, Yard no. |
-| 3 | Ever Vast | 9950959 | Call sign, Port, Builder |
-| 3 | Ever Vera | 9950961 | Call sign, Port, Builder |
-| 3 | Ever Vert | 9950985 | Call sign, Port, Builder |
-| 3 | Ever Vim | 9950935 | Call sign, Port, Builder |
-| 3 | Ever Vow | 9950947 | Call sign, Port, Builder |
+| 3 | Ever Verse | 9951006 | Port, Builder, Yard no. |
+| 3 | Ever Verve | 9951018 | Port, Builder, Yard no. |
+| 3 | Ever Vibe | 9951032 | Port, Builder, Yard no. |
+| 3 | Ever Vista | 9951020 | Port, Builder, Yard no. |
+| 3 | Ever Vive | 9950997 | Port, Builder, Yard no. |
+| 3 | Ever Basis | 9786968 | Port, Builder |
+| 3 | Ever Beady | 9786982 | Port, Builder |
+| 3 | Ever Befit | 9784128 | Port, Builder |
+| 3 | Ever Being | 9784142 | Port, Builder |
+| 3 | Ever Blink | 9790098 | Port, Builder |
+| 3 | Ever Bloom | 9787027 | Port, Builder |
 | 3 | Ever Career | 9904534 | Port, Builder |
+| 3 | Ever Center | 9886990 | Port, Builder |
+| 3 | Ever Chaste | 9887009 | Port, Builder |
 | 3 | Ever Cheer | 9870006 | Port, Builder |
-| 3 | Ever Cozy | 9904510 | Call sign, Builder |
+| 3 | Ever Clear | 9890874 | Port, Builder |
+| 3 | Ever Clever | 9903243 | Port, Builder |
+| 3 | Ever Concise | 9913822 | Port, Builder |
+| 3 | Ever Conform | 9913846 | Port, Builder |
+| 3 | Ever Connect | 9919589 | Port, Builder |
+| 3 | Ever Convey | 9904522 | Port, Builder |
+| 3 | Ever Create | 9904508 | Port, Builder |
+| 3 | Ever Crown | 9890886 | Port, Builder |
 | 3 | Ever Fashion | 9850836 | Port, Builder |
 | 3 | Ever Favor | 9850850 | Port, Builder |
 | 3 | Ever Fine | 9850812 | Port, Builder |
 | 3 | Ever Fond | 9850848 | Port, Builder |
-| 3 | Ever Gifted | 9786827 | Call sign, Builder |
-| 3 | Ever Greet | 9832729 | Port, Call sign |
+| 3 | Ever Fore | 9850824 | Port, Builder |
+| 3 | Ever Full | 9850903 | Port, Builder |
 | 3 | Ever Lucid | 9629055 | Call sign, Port |
 | 3 | Ever Lunar | 9629093 | Call sign, Port |
 | 3 | Ever Lyric | 9629108 | Call sign, Port |
-| 3 | Ever Mach | 9935210 | Call sign, Port |
 | 3 | Ever Macro | 9935351 | Port, Builder |
 | 3 | Ever Mast | 9935246 | Port, Builder |
 | 3 | Ever Max | 9935208 | Port, Builder |
 | 3 | Ever Mild | 9935284 | Port, Builder |
 | 3 | Ever Mode | 9935296 | Port, Builder |
-| 3 | Ever Safety | 9300465 | Port, Call sign |
+| 3 | Ever Oath | 9913858 | Port, Builder |
+| 3 | Ever Ocean | 9872389 | Port, Builder |
+| 3 | Ever Order | 9872406 | Port, Builder |
+| 3 | Ever Own | 9913860 | Port, Builder |
 | 3 | Ever Useful | 9168879 | Builder, Yard no. |
+| 3 | Ever Vast | 9950959 | Port, Builder |
+| 3 | Ever Vera | 9950961 | Port, Builder |
+| 3 | Ever Vert | 9950985 | Port, Builder |
+| 3 | Ever Vim | 9950935 | Port, Builder |
+| 3 | Ever Vow | 9950947 | Port, Builder |
 | 3 | Ever Aim | 9893917 | Call sign |
 | 3 | Ever Alp | 9893929 | Call sign |
 | 3 | Ever Art | 9893943 | Call sign |
-| 3 | Ever Beamy | 9787003 | Call sign |
 | 3 | Ever Cast | 9869978 | Port |
 | 3 | Ever Champ | 9950765 | Builder |
 | 3 | Ever Chant | 9869980 | Port |
 | 3 | Ever Chart | 9950777 | Builder |
 | 3 | Ever Compose | 9913810 | Port |
 | 3 | Ever Core | 9875070 | Port |
+| 3 | Ever Cozy | 9904510 | Builder |
+| 3 | Ever Gifted | 9786827 | Builder |
 | 3 | Ever Globe | 9786841 | Builder |
+| 3 | Ever Greet | 9832729 | Port |
 | 3 | Ever Logic | 9604081 | Port |
+| 3 | Ever Mach | 9935210 | Port |
 | 3 | Ever Meed | 9935258 | Builder |
 | 3 | Ever Muse | 9935349 | Builder |
 | 3 | Ever Orient | 9872377 | Builder |
+| 3 | Ever Safety | 9300465 | Port |
 | 3 | Ever Superb | 9300427 | Builder |
 | 3 | Ever Top | 9665619 | Yard no. |
 | 3 | Ever Urban | 9169160 | Yard no. |
 | 3 | Green Celebrity | 9859923 | Port |
 | 3 | Green Clarity | 9859935 | Port |
 
-### ABS (39)
+### ABS (38)
 
 Only fields ABS shows are listed. It does not show MMSI: get that from ITU MARS
 (https://mmsapp.itu.int/mmsapp/ShipStation/list).
 
-Still without an MMSI (35): Ever Bliss, Ever Boomy, Ever Brace, Ever Brave, Ever Breed, Ever Certain, Ever Command, Ever Concert, Ever Consist, Ever Eagle, Ever Echo, Ever Fair, Ever Fame, Ever Far, Ever Fast, Ever Feat, Ever Fit, Ever Legacy, Ever Lucent, Ever Magi, Ever Magic, Ever Meta, Ever Model, Ever Omni, Ever Optima, Ever Outdo, Ever Steady, Ever Web, Ever Will, Ever Win, Ever Wise, Ever Wiz, Ital Bonny, Ital Bonus, Texas Triumph.
+Still without an MMSI (2): Ever Fame, Ever Fit.
 
 | Priority | Ship | IMO | Missing |
 |---|---|---|---|
@@ -286,8 +305,6 @@ Still without an MMSI (35): Ever Bliss, Ever Boomy, Ever Brace, Ever Brave, Ever
 | 3 | Ever Lovely | 9629110 | Call sign, Port |
 | 3 | Ever Lucent | 9629067 | Port, Builder |
 | 3 | Ever Magi | 9935222 | Port, Builder |
-| 3 | Ital Bonny | 9786970 | Call sign, Builder |
-| 3 | Ital Bonus | 9786994 | Call sign, Builder |
 | 3 | Taipei Triumph | 9737498 | Port, Builder |
 | 3 | Ever Acme | 9943267 | Port |
 | 3 | Ever Aeon | 9943279 | Builder |
@@ -297,7 +314,6 @@ Still without an MMSI (35): Ever Bliss, Ever Boomy, Ever Brace, Ever Brave, Ever
 | 3 | Ever Envoy | 9241308 | Builder |
 | 3 | Ever Excel | 9241322 | Builder |
 | 3 | Ever Faith | 9850525 | Builder |
-| 3 | Ever Feat | 9850898 | Call sign |
 | 3 | Ever Forever | 9850575 | Builder |
 | 3 | Ever Gentle | 9820922 | Port |
 | 3 | Ever Given | 9811000 | Port |
@@ -306,29 +322,30 @@ Still without an MMSI (35): Ever Bliss, Ever Boomy, Ever Brace, Ever Brave, Ever
 | 3 | Ever Salute | 9300477 | Builder |
 | 3 | Ever Steady | 9300439 | Builder |
 | 3 | Ever Strong | 9300441 | Builder |
+| 3 | Ital Bonny | 9786970 | Builder |
+| 3 | Ital Bonus | 9786994 | Builder |
 | 3 | Ital Way | 9950789 | Builder |
 | 3 | Ital Wit | 9950791 | Builder |
 
-### Lloyd's Register (19)
+### Lloyd's Register (18)
 
 | Priority | Ship | IMO | Missing |
 |---|---|---|---|
-| 1 | Ever Libra | 9595486 | Flag, MMSI, Port |
 | 2 | Tampa Triumph | 9737462 | Call sign, MMSI, Port, Builder |
-| 2 | Ever Future | 9850599 | MMSI, Port, Builder |
-| 2 | Ever Most | 9935337 | MMSI, Port, Builder |
-| 2 | Tokyo Triumph | 9737474 | MMSI, Port, Builder |
-| 2 | Ever Lambent | 9595436 | MMSI, Port |
-| 2 | Ever Leading | 9595462 | MMSI |
 | 3 | Ever Learned | 9604108 | Call sign, Port, Builder |
 | 3 | Ever Liberal | 9604160 | Call sign, Port, Builder |
 | 3 | Ever Liven | 9595527 | Call sign, Port, Builder |
+| 3 | Ever Future | 9850599 | Port, Builder |
 | 3 | Ever Linking | 9629043 | Call sign, Port |
 | 3 | Ever Lissome | 9629079 | Call sign, Port |
 | 3 | Ever Memo | 9935272 | Port, Builder |
+| 3 | Ever Most | 9935337 | Port, Builder |
+| 3 | Tokyo Triumph | 9737474 | Port, Builder |
 | 3 | Ever Fortune | 9850563 | Port |
 | 3 | Ever Forward | 9850551 | Port |
 | 3 | Ever Genius | 9786815 | Port |
 | 3 | Ever Glory | 9786839 | Builder |
+| 3 | Ever Lambent | 9595436 | Port |
 | 3 | Ever Lenient | 9604146 | Builder |
+| 3 | Ever Libra | 9595486 | Port |
 | 3 | Toledo Triumph | 9737486 | Builder |
