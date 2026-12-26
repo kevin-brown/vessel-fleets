@@ -314,18 +314,13 @@ Class societies come from the [IACS vessels-in-class file](https://iacs.org.uk/m
 
 | Register | Ships | High | Medium | Low | Access |
 |---|---|---|---|---|---|
-| ABS | 58 | 0 | 38 | 20 | ABS Record asks for a reCAPTCHA, so you need to open it yourself. |
+| ABS | 52 | 0 | 32 | 20 | ABS Record asks for a reCAPTCHA, so you need to open it yourself. |
 | Lloyd's Register | 9 | 2 | 4 | 3 | Not tried yet. |
 
 ### ABS
 
 | Priority | Ship | IMO | Missing | VF only |
 |---|---|---|---|---|
-| Medium | Inferro (dual class) | 9825415 | GT, DWT, length, beam, draught, build date, builder, port | – |
-| Medium | Integra | 9730854 | GT, DWT, length, beam, draught, build date, builder, port | – |
-| Medium | Pride C | 9978640 | GT, DWT, length, beam, draught, build date, builder, port | – |
-| Medium | OOCL Abu Dhabi | 9922524 | draught | DWT, length, beam |
-| Medium | OOCL America | 9102291 | port | DWT, length, beam |
 | Medium | OOCL Australia | 9332200 | draught, builder | DWT, beam |
 | Medium | OOCL Brisbane | 9445502 | draught | DWT, length, beam |
 | Medium | OOCL Denmark | 9922548 | draught | DWT, length, beam |
@@ -358,7 +353,6 @@ Class societies come from the [IACS vessels-in-class file](https://iacs.org.uk/m
 | Medium | OOCL Norfolk | 9440045 | port | DWT, beam |
 | Medium | OOCL Singapore | 9628001 | – | DWT, length, beam |
 | Medium | OOCL Yokohama | 9329538 | draught | DWT, beam |
-| Medium | Rena P | 9301859 | flag, DWT, beam | – |
 | Low | OOCL Bangkok | 9627978 | – | DWT, beam |
 | Low | OOCL California | 9102289 | – | DWT, beam |
 | Low | OOCL Chicago | 9199270 | – | DWT, beam |
@@ -395,10 +389,10 @@ Class societies come from the [IACS vessels-in-class file](https://iacs.org.uk/m
 
 ## Register pulls done on 26 December 2026
 
-66 ships: 19 from DNV, 4 from China Classification Society, and your records for 25 ABS, 8 ClassNK, 2 Korean Register, 1 RINA and 7 Bureau Veritas. The statements are in `next_quickstatements.txt`, which has not been run.
+72 ships: 19 from DNV, 4 from China Classification Society, and your records for 31 ABS, 8 ClassNK, 2 Korean Register, 1 RINA and 7 Bureau Veritas. The statements are in `next_quickstatements.txt`, which has not been run.
 
 - ClassNK and Korean Register references cite the register search page, as I have no per-ship address. RINA cites your Leonardo Info link, which I could not open from here.
-- CCS gives a mean draught, so no draught was taken from it. Nor from ABS for Chennai, Seattle, Bremerhaven or Veracruz (none shown), or for Rotterdam, Southampton, Hamburg, Tokyo or Texas (moulded and scantling draughts do not both show the same figure).
+- CCS gives a mean draught, so no draught was taken from it. Nor from ABS for Chennai, Seattle, Bremerhaven or Veracruz (none shown), or for Inferro, Rena P or OOCL America (no moulded or scantling draught), or for Rotterdam, Southampton, Hamburg, Tokyo, Texas or Pride C (moulded and scantling draughts do not both show the same figure).
 - ABS references cite the ABS Record front page with the class number, as I have no per-ship address.
 - Bureau Veritas references cite the BV Fleet search page with the register number.
 - No builder was added where I found no Wikidata item for the yard.
@@ -419,15 +413,15 @@ Class societies come from the [IACS vessels-in-class file](https://iacs.org.uk/m
 | CPO Norfolk | Norfolk | 9440813 |
 | San Francisco Express | Northern Majestic | 9252565 |
 | Protostar N | Protostar | 9360257 |
-| Glen Canyon Bridge | Glen Canyon | 9302097 |
-| Spil Nirmala | Nirmala | 9367803 |
-| ALS
+| Glen
 ### VesselFinder values replaced
 
 | Ship | Field | Was (VesselFinder) | Register |
 |---|---|---|---|
 | OOCL Wisdom | length | 399 | 399.99 |
 | OOCL Southampton | deadweight | 105400 | 105317 |
+| OOCL Tokyo | deadweight | 105423 | 105066 |
+ton | deadweight | 105400 | 105317 |
 | OOCL Tokyo | deadweight | 105423 | 105066 |
 
 ### Register differs from a referenced value (left alone)
