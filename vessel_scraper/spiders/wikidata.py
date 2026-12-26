@@ -105,6 +105,9 @@ class WikidataOperatorSpider(scrapy.Spider):
     # whose name matches the regex (e.g. a hull prefix).
     exclude_operator_qids = ()
     exclude_name_pattern = None
+    # With current_only, also leave out these ship items: for example ships in
+    # long-term lay-up, which Wikidata has no settled way to mark.
+    exclude_ship_qids = ()
     # With current_only, also drop ships whose last decommissioning (P793) has no
     # later commissioning. Many warships record no other end of service.
     exclude_decommissioned = False
@@ -207,6 +210,8 @@ class WikidataOperatorSpider(scrapy.Spider):
 
         for b in bindings:
             ship_qid = b["ship"]["value"].rsplit("/", 1)[-1]
+            if self.current_only and ship_qid in self.exclude_ship_qids:
+                continue
             ship_name = b.get("shipLabel", {}).get("value")
             if ship_name == ship_qid:
                 # Label service falls back to the QID when it has no label.
