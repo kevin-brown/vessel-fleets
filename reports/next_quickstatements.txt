@@ -202,7 +202,6 @@ Q7865992|P729|+1966-09-01T00:00:00Z/11|S854|"https://www.history.uscg.mil/Browse
 Q7866062|P729|+1964-08-00T00:00:00Z/10|S854|"https://www.history.uscg.mil/Research/THE-LONG-BLUE-LINE/Article/3757730/built-to-last-the-early-days-of-the-210-foot-cutter-fleet/"|S1476|en:"Built to Last - The early days of the 210-foot cutter fleet"|S813|+2026-12-26T00:00:00Z/11
 Q142171503|P879|"WPB-87364"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-26T00:00:00Z/11
 Q142258407|P879|"WPB-87315"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-26T00:00:00Z/11
-Q136595463|P879|"WLI-65402"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-26T00:00:00Z/11
 Q142201742|P879|"WPB-87318"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-26T00:00:00Z/11
 Q142294710|P879|"WPB-87313"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-26T00:00:00Z/11
 Q142339493|P879|"WPC-1156"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/"|S1476|en:"Cutters (65 ft or greater)"|S813|+2026-12-26T00:00:00Z/11
