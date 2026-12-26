@@ -483,6 +483,114 @@ Q117023110|P2317|"H3YW"|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDe
 Q117082474|P2317|"3FRF8"|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=98G3026"|S1476|en:"CCS Register of Ships: SONGYUNHE"|S813|+2026-12-25T00:00:00Z/11
 Q117023107|P2317|"H3MN"|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=00K3505"|S1476|en:"CCS Register of Ships: CAIYUNHE"|S813|+2026-12-25T00:00:00Z/11
 Q117023109|P2317|"H3TP"|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=01K1026"|S1476|en:"CCS Register of Ships: QIYUNHE"|S813|+2026-12-25T00:00:00Z/11
+Q1024166|P137|Q2677734|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare Inc: Containership Fleet List"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q1024166|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/G130204"|S1476|en:"DNV Vessel Register: SHANGHAI"|S813|+2026-12-26T00:00:00Z/11
+Q1024166|P2317|"SYIE"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G130204"|S1476|en:"DNV Vessel Register: SHANGHAI"|S813|+2026-12-26T00:00:00Z/11
+Q1024166|P2317|"9HA4043"|S854|"https://vesselregister.dnv.com/vesselregister/details/G130204"|S1476|en:"DNV Vessel Register: SHANGHAI"|S813|+2026-12-26T00:00:00Z/11
+Q1024166|P1448|mul:"COSCO Guangzhou"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G130204"|S1476|en:"DNV Vessel Register: SHANGHAI"|S813|+2026-12-26T00:00:00Z/11
+Q1024166|P1448|en:"Shanghai"|S854|"https://vesselregister.dnv.com/vesselregister/details/G130204"|S1476|en:"DNV Vessel Register: SHANGHAI"|S813|+2026-12-26T00:00:00Z/11
+Q1024166|Lcs|"Shanghai"
+Q1024166|Acs|"Cosco Guangzhou"
+Q1024166|Lde|"Shanghai"
+Q1024166|Ade|"COSCO Guangzhou"
+Q1024166|Len|"Shanghai"
+Q1024166|Aen|"COSCO Guangzhou"
+Q1024166|Lfr|"Shanghai"
+Q1024166|Afr|"Cosco Guangzhou"
+Q1024166|Lms|"Shanghai"
+Q1024166|Ams|"COSCO Guangzhou"
+Q1024166|Lnl|"Shanghai"
+Q1024166|Anl|"COSCO Guangzhou"
+Q1024166|P4519|113939U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/G130204"|S1476|en:"DNV Vessel Register: SHANGHAI"|S813|+2026-12-26T00:00:00Z/11
+Q1024166|P2049|42.8U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G130204"|S1476|en:"DNV Vessel Register: SHANGHAI"|S813|+2026-12-26T00:00:00Z/11
+Q52375137|P137|Q2677734|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare Inc: Containership Fleet List"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q52375137|P8047|Q41|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G130205"|S1476|en:"DNV Vessel Register: YANTIAN I"|S813|+2026-12-26T00:00:00Z/11
+Q52375137|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/G130205"|S1476|en:"DNV Vessel Register: YANTIAN I"|S813|+2026-12-26T00:00:00Z/11
+Q52375137|P1448|mul:"COSCO Ningbo"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G130205"|S1476|en:"DNV Vessel Register: YANTIAN I"|S813|+2026-12-26T00:00:00Z/11
+Q52375137|P1448|en:"Yantian I"|S854|"https://vesselregister.dnv.com/vesselregister/details/G130205"|S1476|en:"DNV Vessel Register: YANTIAN I"|S813|+2026-12-26T00:00:00Z/11
+Q52375137|Lde|"Yantian I"
+Q52375137|Ade|"COSCO Ningbo"
+Q52375137|Len|"Yantian I"
+Q52375137|Aen|"Cosco Ningbo"
+Q52375137|Lnb|"Yantian I"
+Q52375137|Anb|"Cosco Ningbo"
+Q52375137|P4519|113939U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/G130205"|S1476|en:"DNV Vessel Register: YANTIAN I"|S813|+2026-12-26T00:00:00Z/11
+Q52375137|P2049|42.8U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G130205"|S1476|en:"DNV Vessel Register: YANTIAN I"|S813|+2026-12-26T00:00:00Z/11
+Q83489987|P137|Q2677734|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare Inc: Containership Fleet List"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q83489987|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/G130206"|S1476|en:"DNV Vessel Register: YANTIAN"|S813|+2026-12-26T00:00:00Z/11
+Q83489987|P2317|"SWWC"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G130206"|S1476|en:"DNV Vessel Register: YANTIAN"|S813|+2026-12-26T00:00:00Z/11
+Q83489987|P2317|"9HA4039"|S854|"https://vesselregister.dnv.com/vesselregister/details/G130206"|S1476|en:"DNV Vessel Register: YANTIAN"|S813|+2026-12-26T00:00:00Z/11
+Q83489987|P1448|mul:"COSCO Yantian"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G130206"|S1476|en:"DNV Vessel Register: YANTIAN"|S813|+2026-12-26T00:00:00Z/11
+Q83489987|P1448|en:"Yantian"|S854|"https://vesselregister.dnv.com/vesselregister/details/G130206"|S1476|en:"DNV Vessel Register: YANTIAN"|S813|+2026-12-26T00:00:00Z/11
+Q83489987|Lde|"Yantian"
+Q83489987|Ade|"IMO 9305594"
+Q83489987|Len|"Yantian"
+Q83489987|Aen|"COSCO Yantian"
+Q83489987|P4519|113939U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/G130206"|S1476|en:"DNV Vessel Register: YANTIAN"|S813|+2026-12-26T00:00:00Z/11
+Q83489987|P2049|42.8U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G130206"|S1476|en:"DNV Vessel Register: YANTIAN"|S813|+2026-12-26T00:00:00Z/11
+Q83489987|P617|"H1645"|S854|"https://vesselregister.dnv.com/vesselregister/details/G130206"|S1476|en:"DNV Vessel Register: YANTIAN"|S813|+2026-12-26T00:00:00Z/11
+Q5173864|P137|Q2677734|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare Inc: Containership Fleet List"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q5173864|P8047|Q41|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G111384"|S1476|en:"DNV Vessel Register: COSCO HELLAS"|S813|+2026-12-26T00:00:00Z/11
+Q5173864|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/G111384"|S1476|en:"DNV Vessel Register: COSCO HELLAS"|S813|+2026-12-26T00:00:00Z/11
+Q5173864|P2317|"SVCL9"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G111384"|S1476|en:"DNV Vessel Register: COSCO HELLAS"|S813|+2026-12-26T00:00:00Z/11
+Q5173864|P2317|"9HA4040"|S854|"https://vesselregister.dnv.com/vesselregister/details/G111384"|S1476|en:"DNV Vessel Register: COSCO HELLAS"|S813|+2026-12-26T00:00:00Z/11
+Q5173864|P4519|113939U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/G111384"|S1476|en:"DNV Vessel Register: COSCO HELLAS"|S813|+2026-12-26T00:00:00Z/11
+Q5173864|P2049|42.8U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G111384"|S1476|en:"DNV Vessel Register: COSCO HELLAS"|S813|+2026-12-26T00:00:00Z/11
+Q5173862|P137|Q2677734|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare Inc: Containership Fleet List"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q5173862|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/G111383"|S1476|en:"DNV Vessel Register: BEIJING"|S813|+2026-12-26T00:00:00Z/11
+Q5173862|P1448|mul:"COSCO Beijing"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G111383"|S1476|en:"DNV Vessel Register: BEIJING"|S813|+2026-12-26T00:00:00Z/11
+Q5173862|P1448|en:"Beijing"|S854|"https://vesselregister.dnv.com/vesselregister/details/G111383"|S1476|en:"DNV Vessel Register: BEIJING"|S813|+2026-12-26T00:00:00Z/11
+Q5173862|Lde|"Beijing"
+Q5173862|Ade|"COSCO Beijing"
+Q5173862|Len|"Beijing"
+Q5173862|Aen|"Cosco Beijing"
+Q5173862|P4519|113939U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/G111383"|S1476|en:"DNV Vessel Register: BEIJING"|S813|+2026-12-26T00:00:00Z/11
+Q5173862|P2049|42.8U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G111383"|S1476|en:"DNV Vessel Register: BEIJING"|S813|+2026-12-26T00:00:00Z/11
+Q83488297|P137|Q2677734|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare Inc: Containership Fleet List"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q83488297|P8047|Q1014|S854|"https://www.lr.org/en/about-us/who-we-are/lr-ships-in-class/"|S1476|en:"Lloyd's Register ships in class: TAMPA I"|S813|+2026-12-26T00:00:00Z/11
+Q83488297|P1448|en:"Tampa I"|S854|"https://www.lr.org/en/about-us/who-we-are/lr-ships-in-class/"|S1476|en:"Lloyd's Register ships in class: TAMPA I"|S813|+2026-12-26T00:00:00Z/11
+Q83488297|Len|"Tampa I"
+Q83488297|Aen|"Safmarine Himalaya"
+Q83488297|Lnb|"Tampa I"
+Q83488297|Anb|"Safmarine Himalaya"
+Q84262096|P137|Q2677734|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare Inc: Containership Fleet List"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q84262096|P8047|Q183|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G113865"|S1476|en:"DNV Vessel Register: VOLANS"|S813|+2026-12-26T00:00:00Z/11
+Q84262096|P8047|Q1014|S854|"https://vesselregister.dnv.com/vesselregister/details/G113865"|S1476|en:"DNV Vessel Register: VOLANS"|S813|+2026-12-26T00:00:00Z/11
+Q84262096|P2317|"DGQB2"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G113865"|S1476|en:"DNV Vessel Register: VOLANS"|S813|+2026-12-26T00:00:00Z/11
+Q84262096|P2317|"D5VV2"|S854|"https://vesselregister.dnv.com/vesselregister/details/G113865"|S1476|en:"DNV Vessel Register: VOLANS"|S813|+2026-12-26T00:00:00Z/11
+Q84262096|P1448|en:"Volans"|S854|"https://vesselregister.dnv.com/vesselregister/details/G113865"|S1476|en:"DNV Vessel Register: VOLANS"|S813|+2026-12-26T00:00:00Z/11
+Q84262096|Len|"Volans"
+Q84262096|Aen|"JPO Volans"
+Q84262096|Lnb|"Volans"
+Q84262096|Anb|"JPO Volans"
+Q84262096|Lpap|"Volans"
+Q84262096|Apap|"JPO Volans"
+Q84262096|P617|"ZJB06-165"|S854|"https://vesselregister.dnv.com/vesselregister/details/G113865"|S1476|en:"DNV Vessel Register: VOLANS"|S813|+2026-12-26T00:00:00Z/11
+Q84260510|P137|Q2677734|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare Inc: Containership Fleet List"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q84260510|P31|Q17210|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare Inc: Containership Fleet List"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q84260510|P8047|Q8646|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G110100"|S1476|en:"DNV Vessel Register: ULSAN"|S813|+2026-12-26T00:00:00Z/11
+Q84260510|P8047|Q1014|S854|"https://vesselregister.dnv.com/vesselregister/details/G110100"|S1476|en:"DNV Vessel Register: ULSAN"|S813|+2026-12-26T00:00:00Z/11
+Q84260510|P2317|"VRKD9"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G110100"|S1476|en:"DNV Vessel Register: ULSAN"|S813|+2026-12-26T00:00:00Z/11
+Q84260510|P2317|"5LHG7"|S854|"https://vesselregister.dnv.com/vesselregister/details/G110100"|S1476|en:"DNV Vessel Register: ULSAN"|S813|+2026-12-26T00:00:00Z/11
+Q84260510|P1448|en:"Ulsan"|S854|"https://vesselregister.dnv.com/vesselregister/details/G110100"|S1476|en:"DNV Vessel Register: ULSAN"|S813|+2026-12-26T00:00:00Z/11
+Q84260510|P617|"S 160"|S854|"https://vesselregister.dnv.com/vesselregister/details/G110100"|S1476|en:"DNV Vessel Register: ULSAN"|S813|+2026-12-26T00:00:00Z/11
+Q83632238|P137|Q2677734|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare Inc: Containership Fleet List"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q83632238|P31|Q17210|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare Inc: Containership Fleet List"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q83632238|P8047|Q1014|S854|"https://vesselregister.dnv.com/vesselregister/details/G101928"|S1476|en:"DNV Vessel Register: LAKONIA"|S813|+2026-12-26T00:00:00Z/11
+Q83632238|P2317|"A8RQ5"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G101928"|S1476|en:"DNV Vessel Register: LAKONIA"|S813|+2026-12-26T00:00:00Z/11
+Q83632238|P2317|"5LHF7"|S854|"https://vesselregister.dnv.com/vesselregister/details/G101928"|S1476|en:"DNV Vessel Register: LAKONIA"|S813|+2026-12-26T00:00:00Z/11
+Q83632238|P1448|en:"Lakonia"|S854|"https://vesselregister.dnv.com/vesselregister/details/G101928"|S1476|en:"DNV Vessel Register: LAKONIA"|S813|+2026-12-26T00:00:00Z/11
+Q83632238|Len|"Lakonia"
+Q83632238|Aen|"Theodor Storm"
+Q83632238|P4519|35610U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/G101928"|S1476|en:"DNV Vessel Register: LAKONIA"|S813|+2026-12-26T00:00:00Z/11
+Q83632238|P2049|32.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G101928"|S1476|en:"DNV Vessel Register: LAKONIA"|S813|+2026-12-26T00:00:00Z/11
+Q84265910|P137|Q2677734|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Costamare Inc: Containership Fleet List"|S577|+2026-10-27T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q84265910|P8047|Q1014|S854|"https://vesselregister.dnv.com/vesselregister/details/G94677"|S1476|en:"DNV Vessel Register: AREOPOLIS"|S813|+2026-12-26T00:00:00Z/11
+Q84265910|P1448|en:"Areopolis"|S854|"https://vesselregister.dnv.com/vesselregister/details/G94677"|S1476|en:"DNV Vessel Register: AREOPOLIS"|S813|+2026-12-26T00:00:00Z/11
+Q84265910|Lde|"Areopolis"
+Q84265910|Ade|"IMO 9222467"
+Q84265910|Len|"Areopolis"
+Q84265910|Aen|"E.R. Lübeck"
 CREATE
 LAST|Len|"COSCO Shipping Carnation"
 LAST|Den|"container ship"

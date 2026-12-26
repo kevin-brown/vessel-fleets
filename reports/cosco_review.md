@@ -3,7 +3,7 @@
 ## Where it stands
 - Batch [91464](https://qs-dev.toolforge.org/batch/91464/) ran: all 1547 lines are on Wikidata.
 - `data/wikidata/cosco.csv` (pulled from `main` afterwards) lists 170 ships, up from 7. All names match the sources, as do the flags of the ships on COSCO's own list.
-- `next_quickstatements.txt` is a **new** follow-up: 766 lines on 180 ships, 16 of them new items. It has not been run.
+- `next_quickstatements.txt` is a **new** follow-up: 874 lines on 190 ships, 16 of them new items. It has not been run.
 
 ## What the follow-up does
 - Moves the chartered Seaspan ships that Wikidata still shows under Hong Kong to Singapore, and gives the Singapore ships their new MMSI and call sign (ITU, records updated 20 October 2026).
@@ -14,6 +14,8 @@
 - Adds call sign, tonnage, deadweight, dimensions, builder, yard number and references from the CCS and DNV registers.
 - Creates 10 more ships whose IMO number the IACS file gives: COSCO Shipping Orchid, Thames, Brazil, Mexico, Yangpu, Panama, Argentina, Uruguay, Peru and Chile.
 - Adds operator and particulars to 12 listed ships already on Wikidata (the Fan Ya and Yun He ships), and creates 6 whose IMO number the Coast Guard confirms: COSCO Shipping Lily, Carnation, Peony, Jasmine, Camellia and COSCO Piraeus.
+
+- Adds COSCO as operator of ten ships chartered from Costamare, with their current names, flags and call signs from DNV and Lloyd's.
 
 Replaced values are ended with an unknown date, because no source gives the date they ended.
 
@@ -41,8 +43,22 @@ Equasis ship folder screenshots (name, flag and company history), when convenien
 | 9302554 | Fan Ya Ning De | CCS gives this name; Wikidata still says SCT Chile. When was it renamed? |
 | 9290529 | Fan Ya Shang Hai | Not in the IACS file, and the IMO number rests on VesselFinder |
 
-## Ships not covered yet
-About 280 of the company's 466 ships are not on its public list, mostly charters. Try [HKEX filings](https://www1.hkexnews.hk), tonnage providers' fleet lists ([Costamare](https://www.costamare.com), [Danaos](https://www.danaos.com), [MPC](https://www.mpc-container.com), [Global Ship Lease](https://www.globalshiplease.com)) and EU MRV.
+## Charter sources
+About 280 of the company's 466 ships are not on its public list, mostly charters.
+
+| Source | What it gives | Result |
+|---|---|---|
+| [Costamare fleet list](https://www.costamare.com/fleet/containership-fleet-list), as of 27 October 2026 | Charterer and expiry per ship | 10 ships in service, all added to the batch. Its newbuilds for COSCO are not delivered |
+| [Seaspan fleet page](https://www.seaspancorp.com/operating-fleet/) | Charterer per ship | 16 ships, already covered. See open questions |
+| [COSCO SHIPPING Development results, 2016](https://www1.hkexnews.hk/listedco/listconews/sehk/2017/0330/ltn201703301415.pdf) | It leases its vessels to COSCO SHIPPING Holdings on time charter | No ship names. It owned 74 container ships then. Press reports say they are bareboat chartered to COSCO SHIPPING Lines |
+| [Global Ship Lease](https://www.globalshiplease.com) | Its quarterly results list charterers | **You:** its fleet page and GlobeNewswire refused my requests. Send the fleet table from the latest results. A search result shows Ian H chartered to COSCO until late 2027 |
+| [Container News](https://container-news.com/cosco-extends-74-vessel-hire-on-bareboat-terms/) | Reporting on the 74-ship bareboat | **You:** the site blocked me |
+| SEC filings (Danaos, Global Ship Lease and others) | Annual fleet tables | **You:** SEC refuses automated requests |
+| Danaos, Euroseas, Navios Partners, MPC Container Ships, SFL fleet pages | Fleet lists | No COSCO charterer shown. Danaos does not list charterers per ship |
+
+Costamare writes "COSCO" without naming the subsidiary. I have taken it to mean COSCO SHIPPING Lines, as with Seaspan. The charters' start dates are not given.
+
+The renamed and reflagged Costamare ships may still carry old MMSI numbers on Wikidata. ITU can give the new ones.
 
 ## Where a source disagrees with Wikidata (nothing changed)
 | IMO | Ship | Field | Wikidata | Source says | Source |
