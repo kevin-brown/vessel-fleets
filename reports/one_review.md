@@ -100,13 +100,12 @@ Capture the general particulars, dimensions, tonnage and builder details. ClassN
 
 MMSI is left out of these tables; batch 3 covers it.
 
-### ClassNK (17)
+### ClassNK (16)
 
 [ClassNK Register of Ships](https://www.classnk.or.jp/register/regships/regships.aspx), search by IMO. ONE Swan and ONE Motivator are placed here from their safety certificates and web results, not a class record.
 
 | Ship | IMO | Missing | Confirm |
 |---|---|---|---|
-| ONE Continuity | 9388352 | width/beam | builder, yard no. |
 | ONE Hong Kong | 9395161 | yard no. | width/beam, TEU |
 | ONE Olympus | 9312987 | width/beam | builder, yard no. |
 | ONE Orpheus | 9313008 | width/beam | builder, yard no. |
@@ -124,12 +123,15 @@ MMSI is left out of these tables; batch 3 covers it.
 | ONE Motivator | 9475624 | call sign, port, width/beam, yard no. | flag, builder |
 | ONE Swan | 9741437 | width/beam | port, GT, length, deadweight, builder, yard no. |
 
-### Lloyd's Register (29)
+### Lloyd's Register (30)
+
+ONE Continuity is listed as ClassNK by ONE but is not on ClassNK; Lloyd's Register issued its September 2025 safety certificate.
 
 [Lloyd's Register](https://www.lr.org) ship search, search by IMO.
 
 | Ship | IMO | Missing | Confirm |
 |---|---|---|---|
+| ONE Continuity | 9388352 | width/beam | builder, yard no. |
 | ONE Orinoco | 9937311 | flag, call sign, port, length, width/beam, deadweight, builder, yard no. |  |
 | ONE Parana | 9937335 | flag, call sign, port, width/beam, deadweight, builder, yard no. |  |
 | ONE Amazon | 9937323 | port, width/beam, deadweight, builder, yard no. | flag |
