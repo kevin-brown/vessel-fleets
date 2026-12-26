@@ -37,7 +37,7 @@ Lint passes and the offline preview shows no failing lines.
 
 ## Open questions
 
-Equasis (name, flag and company history, searched by IMO number) answers most of these.
+Equasis (name, flag and company history, searched by IMO number) answers most of these. A CMA CGM page shows only the current flag and name; [the ships worth opening](#cma-cgm-pages-that-would-answer-more) are listed at the end.
 
 | IMO | Ship | Question |
 |---|---|---|
@@ -546,6 +546,219 @@ CMA CGM runs about 700 ships, so this is not the whole fleet. Missing are many c
 |---|---|---|---|---|---|
 | CMA CGM Jakarta | 9265574 | CQAJ9 | 255806195 | Portugal (Madeira) | 28 October 2026 |
 
-## CMA CGM fleet pages
+## CMA CGM pages that would answer more
 
-Every ship page asked for has been applied. CMA CGM Tanger (9259836), CMA CGM Lapis (9386495) and CMA CGM Jakarta (9265574) returned "not found".
+196 ships whose pages you have not sent. A page can give operator, flag, call sign, name, size, tonnage, builder and delivery date, but not MMSI, yard number or home port. "Built" is often blank, so a build date may stay open. Some links will return "not found", as CMA CGM Tanger (9259836), Lapis (9386495) and Jakarta (9265574) did.
+
+### Would help with an open question (13)
+
+| Ship | IMO | Question | Page |
+|---|---|---|---|
+| APL Esplanade | 9632038 | open question | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632038/apl-esplanade) |
+| CMA CGM Abidjan | 9323481 | which flag is current | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9323481/cma-cgm-abidjan) |
+| CMA CGM Fort St Georges | 9261918 | open question | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9261918/cma-cgm-fort-st-georges) |
+| CMA CGM Ivanhoe | 9365805 | which flag is current | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9365805/cma-cgm-ivanhoe) |
+| CMA CGM Marco Polo | 9454436 | open question | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454436/cma-cgm-marco-polo) |
+| CMA CGM Osaka | 9400291 | which flag is current | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9400291/cma-cgm-osaka) |
+| CMA CGM Shakespeare | 9780653 | which flag is current | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9780653/cma-cgm-shakespeare) |
+| CMA CGM Surabaya | 9412830 | which flag is current | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9412830/cma-cgm-surabaya) |
+| CMA CGM Verdi | 9331165 | which flag is current | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9331165/cma-cgm-verdi) |
+| CMA CGM Vitoria | 9434905 | which flag is current | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9434905/cma-cgm-vitoria) |
+| CMA CGM Voltaire | 9635652 | open question | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9635652/cma-cgm-voltaire) |
+| CMA CGM Xiamen | 9400069 | which flag is current | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9400069/cma-cgm-xiamen) |
+| Noah | 9265586 | open question | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9265586/noah) |
+
+### Would fill a gap (124)
+
+Most gaps first. Each also gives a second source for the operator where that is needed.
+
+| Ship | IMO | Could fill | Page |
+|---|---|---|---|
+| CMA CGM Altamira | 9961350 | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9961350/cma-cgm-altamira) |
+| CMA CGM Atlantic | 1093468 | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1093468/cma-cgm-atlantic) |
+| CMA CGM Austral | 1093494 | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1093494/cma-cgm-austral) |
+| CMA CGM Blue | 9756107 | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9756107/cma-cgm-blue) |
+| CMA CGM Cape Cod | 9938133 | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938133/cma-cgm-cape-cod) |
+| CMA CGM Cyrano | 1021087 | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1021087/cma-cgm-cyrano) |
+| CMA CGM D'Artagnan | 1021075 | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1021075/cma-cgm-d-artagnan) |
+| CMA CGM Everglade | 9894985 | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9894985/cma-cgm-everglade) |
+| CMA CGM Grace Bay | 9938145 | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938145/cma-cgm-grace-bay) |
+| CMA CGM Indian | 1093470 | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1093470/cma-cgm-indian) |
+| CMA CGM Lorenzaccio | 1021104 | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1021104/cma-cgm-lorenzaccio) |
+| CMA CGM Maui | 9938157 | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938157/cma-cgm-maui) |
+| CMA CGM Mombasa | 9367815 | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9367815/cma-cgm-mombasa) |
+| CMA CGM Notre Dame | 1028035 | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1028035/cma-cgm-notre-dame) |
+| CMA CGM Osiris | 9882504 | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9882504/cma-cgm-osiris) |
+| CMA CGM Pacific | 1093482 | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1093482/cma-cgm-pacific) |
+| CMA CGM Pantheon | 1028047 | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1028047/cma-cgm-pantheon) |
+| CMA CGM Puerto Antioquia | – | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/–/cma-cgm-puerto-antioquia) |
+| CMA CGM Roi Arthur | 1021099 | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1021099/cma-cgm-roi-arthur) |
+| CMA CGM Salamanque | 9961348 | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9961348/cma-cgm-salamanque) |
+| CMA CGM Sinnamary | 9845673 | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9845673/cma-cgm-sinnamary) |
+| CMA CGM Sintra | 9961362 | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9961362/cma-cgm-sintra) |
+| CMA CGM Vendome | 9987213 | build date, builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9987213/cma-cgm-vendome) |
+| CMA CGM Adonis | 9882528 | builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9882528/cma-cgm-adonis) |
+| CMA CGM Fort St Louis | 9261889 | build date, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9261889/cma-cgm-fort-st-louis) |
+| CMA CGM Hermes | 9882499 | build date, builder, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9882499/cma-cgm-hermes) |
+| CMA CGM Kimberley | 9894973 | builder, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9894973/cma-cgm-kimberley) |
+| CMA CGM Kou Rou | 9845659 | build date, beam, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9845659/cma-cgm-kou-rou) |
+| CMA CGM Sorbonne | 9839210 | build date, builder, beam, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839210/cma-cgm-sorbonne) |
+| CMA CGM Cedrus | 9938121 | builder, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938121/cma-cgm-cedrus) |
+| CMA CGM Eiffel | 9248112 | build date, beam, length | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9248112/cma-cgm-eiffel) |
+| CMA CGM Galapagos | 9894997 | builder, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9894997/cma-cgm-galapagos) |
+| CMA CGM Loire | 9674531 | build date, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9674531/cma-cgm-loire) |
+| CMA CGM Tage | 9674555 | builder, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9674555/cma-cgm-tage) |
+| CMA CGM Tivoli | 9961312 | build date, beam, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9961312/cma-cgm-tivoli) |
+| CMA CGM Trocadero | 9839167 | build date, beam, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839167/cma-cgm-trocadero) |
+| CMA CGM Ural | 9705079 | builder, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9705079/cma-cgm-ural) |
+| CMA CGM Zephyr | 9882487 | builder, length, tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9882487/cma-cgm-zephyr) |
+| CMA CGM Africa Two | 9451927 | build date, beam | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9451927/cma-cgm-africa-two) |
+| CMA CGM Aquila | 9410741 | build date, beam | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9410741/cma-cgm-aquila) |
+| CMA CGM Benjamin Franklin | 9706891 | build date, builder | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9706891/cma-cgm-benjamin-franklin) |
+| CMA CGM Concorde | 9839208 | build date, builder | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839208/cma-cgm-concorde) |
+| CMA CGM Constanza | 9471202 | build date, beam | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9471202/cma-cgm-constanza) |
+| CMA CGM Ermitage | 9961295 | build date, beam | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9961295/cma-cgm-ermitage) |
+| CMA CGM Fort De France | 9809825 | build date, builder | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9809825/cma-cgm-fort-de-france) |
+| CMA CGM Fort Fleur d'Epee | 9809851 | build date, builder | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9809851/cma-cgm-fort-fleur-d-epee) |
+| CMA CGM Fort Royal | 9809837 | build date, builder | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9809837/cma-cgm-fort-royal) |
+| CMA CGM Fort Saint Charles | 9809849 | build date, builder | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9809849/cma-cgm-fort-saint-charles) |
+| CMA CGM Fort St Pierre | 9261891 | build date, beam | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9261891/cma-cgm-fort-st-pierre) |
+| CMA CGM Fort Ste Marie | 9261906 | build date, beam | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9261906/cma-cgm-fort-ste-marie) |
+| CMA CGM Goya | 9365972 | build date, beam | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9365972/cma-cgm-goya) |
+| CMA CGM Green | 9810915 | build date, builder | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9810915/cma-cgm-green) |
+| CMA CGM Jacques Saadé | 9839179 | build date, builder | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839179/cma-cgm-jacques-saad) |
+| CMA CGM Jean Mermoz | 9776420 | build date, beam | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9776420/cma-cgm-jean-mermoz) |
+| CMA CGM Khao Sok | 9925837 | build date, builder | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9925837/cma-cgm-khao-sok) |
+| CMA CGM Louis Bleriot | 9776432 | build date, beam | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9776432/cma-cgm-louis-bleriot) |
+| CMA CGM Nador | 9396696 | build date, beam | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9396696/cma-cgm-nador) |
+| CMA CGM Orange | 9690092 | build date, builder | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9690092/cma-cgm-orange) |
+| CMA CGM Palais Royal | 9839181 | build date, builder | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839181/cma-cgm-palais-royal) |
+| CMA CGM Puccini | 9280627 | build date, beam | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9280627/cma-cgm-puccini) |
+| CMA CGM Quest | 9734159 | build date, beam | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9734159/cma-cgm-quest) |
+| CMA CGM Rivoli | 9839193 | build date, builder | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839193/cma-cgm-rivoli) |
+| CMA CGM Rossini | 9280639 | build date, beam | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9280639/cma-cgm-rossini) |
+| CMA CGM Sahara | 9220861 | build date, beam | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9220861/cma-cgm-sahara) |
+| CMA CGM Saigon | 9357547 | build date, builder | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9357547/cma-cgm-saigon) |
+| CMA CGM Saint Laurent | 9709219 | build date, beam | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9709219/cma-cgm-saint-laurent) |
+| CMA CGM Tiga | 9938418 | build date, builder | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938418/cma-cgm-tiga) |
+| Cma Cgm Titus | 9450636 | build date, builder | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9450636/cma-cgm-titus) |
+| CMA CGM Tokyo | 9629380 | build date, beam | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9629380/cma-cgm-tokyo) |
+| CMA CGM Vasco de Gama | 9706889 | build date, builder | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9706889/cma-cgm-vasco-de-gama) |
+| CMA CGM Abu Dhabi | 9802499 | builder | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9802499/cma-cgm-abu-dhabi) |
+| CMA CGM Alexander von Humboldt | 9454448 | build date | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454448/cma-cgm-alexander-von-humboldt) |
+| CMA CGM Ambarli | 9436422 | builder | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436422/cma-cgm-ambarli) |
+| CMA CGM Antoine de Saint Exupery | 9776418 | build date | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9776418/cma-cgm-antoine-de-saint-exupery) |
+| CMA CGM Apollon | 9882516 | builder | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9882516/cma-cgm-apollon) |
+| CMA CGM Argentina | 9839909 | build date | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839909/cma-cgm-argentina) |
+| CMA CGM Arica | 9395094 | builder | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9395094/cma-cgm-arica) |
+| CMA CGM Big Sur | 9938169 | builder | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938169/cma-cgm-big-sur) |
+| CMA CGM Blue Whale | 9317963 | length | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9317963/cma-cgm-blue-whale) |
+| CMA CGM Callao | 9395068 | builder | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9395068/cma-cgm-callao) |
+| CMA CGM Cayenne | 9709192 | build date | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9709192/cma-cgm-cayenne) |
+| CMA CGM Cebu | 9362736 | builder | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9362736/cma-cgm-cebu) |
+| CMA CGM Centaurus | 9410777 | build date | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9410777/cma-cgm-centaurus) |
+| CMA CGM Champs Elysees | 9839131 | builder | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839131/cma-cgm-champs-elysees) |
+| CMA CGM Columbia | 9722663 | build date | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9722663/cma-cgm-columbia) |
+| CMA CGM Dakar | 9448827 | builder | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9448827/cma-cgm-dakar) |
+| CMA CGM Dakhla | 9461594 | build date | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9461594/cma-cgm-dakhla) |
+| CMA CGM Debussy | 9445576 | build date | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9445576/cma-cgm-debussy) |
+| CMA CGM Diamond | 9405033 | builder | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9405033/cma-cgm-diamond) |
+| CMA CGM Elbe | 9674529 | tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9674529/cma-cgm-elbe) |
+| CMA CGM Georg Forster | 9702144 | build date | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9702144/cma-cgm-georg-forster) |
+| CMA CGM Greenland | 9895006 | build date | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9895006/cma-cgm-greenland) |
+| CMA CGM Kailas | 9339545 | build date | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9339545/cma-cgm-kailas) |
+| CMA CGM Kerguelen | 9702132 | build date | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9702132/cma-cgm-kerguelen) |
+| CMA CGM Krypton | 9996733 | builder | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996733/cma-cgm-krypton) |
+| CMA CGM Louga | 9745550 | builder | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9745550/cma-cgm-louga) |
+| CMA CGM Louvre | 9839143 | build date | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839143/cma-cgm-louvre) |
+| CMA CGM Magellan | 9454424 | build date | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454424/cma-cgm-magellan) |
+| CMA CGM Marlin | 9322463 | build date | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9322463/cma-cgm-marlin) |
+| CMA CGM Marseille | 9709207 | build date | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9709207/cma-cgm-marseille) |
+| CMA CGM Mendelssohn | 9449106 | builder | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9449106/cma-cgm-mendelssohn) |
+| CMA CGM Mermaid | 9961283 | build date | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9961283/cma-cgm-mermaid) |
+| CMA CGM Montmartre | 9839155 | build date | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839155/cma-cgm-montmartre) |
+| CMA CGM Montreal | 9363417 | builder | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9363417/cma-cgm-montreal) |
+| CMA CGM Neva | 9745548 | builder | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9745548/cma-cgm-neva) |
+| CMA CGM Niagara | 9722675 | build date | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9722675/cma-cgm-niagara) |
+| CMA CGM Orsay | 1028059 | build date | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1028059/cma-cgm-orsay) |
+| CMA Cgm Pegasus | 9399210 | build date | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9399210/cma-cgm-pegasus) |
+| CMA CGM Phoenix | 9597501 | tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597501/cma-cgm-phoenix) |
+| CMA CGM Pregolia | 9745500 | builder | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9745500/cma-cgm-pregolia) |
+| CMA CGM Rodolphe | 9729075 | builder | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729075/cma-cgm-rodolphe) |
+| CMA CGM Rundale | 9961300 | build date | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9961300/cma-cgm-rundale) |
+| CMA CGM Saint Germain | 9987201 | build date | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9987201/cma-cgm-saint-germain) |
+| CMA CGM Samson | 9436379 | builder | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436379/cma-cgm-samson) |
+| CMA CGM Seine | 9987196 | build date | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9987196/cma-cgm-seine) |
+| CMA CGM Spirit | 9372860 | build date | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9372860/cma-cgm-spirit) |
+| CMA CGM Sydney | 9315953 | build date | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9315953/cma-cgm-sydney) |
+| CMA CGM Tarragona | 9471214 | build date | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9471214/cma-cgm-tarragona) |
+| CMA CGM White | 9756092 | builder | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9756092/cma-cgm-white) |
+| CMA CGM Yukon | 9732606 | build date | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9732606/cma-cgm-yukon) |
+| CMA CGM Zheng He | 9706906 | build date | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9706906/cma-cgm-zheng-he) |
+| Edison | 9463011 | build date | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9463011/edison) |
+| Kuo Lin | 9796511 | builder | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9796511/kuo-lin) |
+| Kuo Long | 9796509 | builder | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9796509/kuo-long) |
+
+### Second source for the operator only (59)
+
+| Ship | IMO | Page |
+|---|---|---|
+| APL Boston | 9597496 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597496/apl-boston) |
+| APL Columbus | 9597525 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597525/apl-columbus) |
+| APL Miami | 9597549 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597549/apl-miami) |
+| APL New York | 9597484 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597484/apl-new-york) |
+| APL Saipan | 9239850 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9239850/apl-saipan) |
+| APL Savannah | 9597513 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597513/apl-savannah) |
+| APL Singapura | 9632002 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632002/apl-singapura) |
+| APL Vancouver | 9597472 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597472/apl-vancouver) |
+| Cma Cgm Africa Four | 9451965 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9451965/cma-cgm-africa-four) |
+| Cma Cgm Africa One | 9451915 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9451915/cma-cgm-africa-one) |
+| CMA CGM Africa Three | 9451939 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9451939/cma-cgm-africa-three) |
+| CMA CGM Aliaga | 9323039 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9323039/cma-cgm-aliaga) |
+| CMA CGM Amazon | 9706308 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9706308/cma-cgm-amazon) |
+| CMA CGM Ambition | 9951551 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9951551/cma-cgm-ambition) |
+| CMA CGM Andromeda | 9410727 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9410727/cma-cgm-andromeda) |
+| CMA CGM Argon | 9996692 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996692/cma-cgm-argon) |
+| CMA CGM Balboa | 9344655 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9344655/cma-cgm-balboa) |
+| CMA CGM Barracuda | 9322475 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9322475/cma-cgm-barracuda) |
+| CMA CGM Butterfly | 9365790 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9365790/cma-cgm-butterfly) |
+| CMA CGM Callisto | 9410753 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9410753/cma-cgm-callisto) |
+| CMA CGM Cendrillon | 9449819 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9449819/cma-cgm-cendrillon) |
+| CMA CGM Cobalt | 9996680 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996680/cma-cgm-cobalt) |
+| CMA CGM Columba | 9410789 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9410789/cma-cgm-columba) |
+| CMA CGM Congo | 9679892 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9679892/cma-cgm-congo) |
+| Cma Cgm Dalila | 9450624 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9450624/cma-cgm-dalila) |
+| CMA CGM Davao | 9347293 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9347293/cma-cgm-davao) |
+| CMA CGM Dolphin | 9322487 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9322487/cma-cgm-dolphin) |
+| CMA CGM Endurance | 9951549 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9951549/cma-cgm-endurance) |
+| CMA CGM Fort Bourbon | 9966752 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9966752/cma-cgm-fort-bourbon) |
+| CMA CGM Fort James | 9966764 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9966764/cma-cgm-fort-james) |
+| CMA CGM Francoise Sagan | 9356696 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9356696/cma-cgm-francoise-sagan) |
+| CMA CGM Fuzhou | 9596313 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9596313/cma-cgm-fuzhou) |
+| CMA CGM Ganges | 9718117 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9718117/cma-cgm-ganges) |
+| CMA CGM Gemini | 9410791 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9410791/cma-cgm-gemini) |
+| CMA CGM Gulf Express | 9239874 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9239874/cma-cgm-gulf-express) |
+| CMA CGM Helium | 9996721 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996721/cma-cgm-helium) |
+| CMA CGM Innovation | 9951525 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9951525/cma-cgm-innovation) |
+| CMA CGM Iron | 9996678 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996678/cma-cgm-iron) |
+| CMA CGM Iskenderun | 9321902 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9321902/cma-cgm-iskenderun) |
+| CMA CGM Jacques Cartier | 9454450 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454450/cma-cgm-jacques-cartier) |
+| CMA CGM La Traviata | 9299795 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9299795/cma-cgm-la-traviata) |
+| CMA CGM Lamartine | 9409194 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9409194/cma-cgm-lamartine) |
+| CMA CGM Lebu | 9443463 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9443463/cma-cgm-lebu) |
+| CMA CGM Lisa Marie | 9729099 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729099/cma-cgm-lisa-marie) |
+| CMA CGM Malta | 9301433 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9301433/cma-cgm-malta) |
+| CMA CGM Manta Ray | 9322499 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9322499/cma-cgm-manta-ray) |
+| CMA CGM Maputo | 9491628 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9491628/cma-cgm-maputo) |
+| CMA CGM Montoir | 9348443 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9348443/cma-cgm-montoir) |
+| CMA CGM Nacala | 9550307 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9550307/cma-cgm-nacala) |
+| CMA CGM Navegantes | 9303780 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9303780/cma-cgm-navegantes) |
+| CMA CGM Nevada | 9471408 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9471408/cma-cgm-nevada) |
+| CMA CGM Nouadhibou | 9376892 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9376892/cma-cgm-nouadhibou) |
+| CMA CGM Pelleas | 9365788 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9365788/cma-cgm-pelleas) |
+| CMA CGM Platinum | 9996707 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996707/cma-cgm-platinum) |
+| CMA CGM Red | 9690107 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9690107/cma-cgm-red) |
+| CMA CGM Savannah | 9348431 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9348431/cma-cgm-savannah) |
+| CMA CGM Semarang | 9377133 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9377133/cma-cgm-semarang) |
+| CMA CGM Suez | 9312652 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9312652/cma-cgm-suez) |
+| CMA CGM Titan | 9399222 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9399222/cma-cgm-titan) |
