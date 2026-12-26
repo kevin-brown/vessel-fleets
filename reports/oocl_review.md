@@ -60,7 +60,6 @@ The existing value was kept and nothing added.
 | OOCL Memphis | 9486075 | beam | 42.91 m | 42.8 (DNV) |
 | OOCL Miami | 9477892 | beam | 42.93 m | 42.81 (DNV) |
 | OOCL Seoul | 9417244 | gross tonnage | 89097 | 89010 (ITU) |
-| OOCL Shanghai | 9198111 | beam | 40.35 m | 40 (DNV) |
 | OOCL St. Lawrence | 9290414 | beam | 32.3 m | 32.2 (DNV) |
 | OOCL Taipei | 9477907 | gross tonnage | 91499 | 91953 (DNV) |
 | OOCL Taipei | 9477907 | beam | 42.92 m | 42.8 (DNV) |
