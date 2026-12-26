@@ -71,6 +71,19 @@ MRV cannot close the gap to the company's 466 ships: it covers only ships callin
 
 CSCL Brisbane, Lima, Montevideo and Sydney are now Seaspan names, with no charterer established. COSCO Fuzhou and COSCO Yingkou are DNV-classed and were not found in DNV's search.
 
+## Other sources tried (27 December)
+No new COSCO SHIPPING Lines ship came out of these.
+
+| Source | Result |
+|---|---|
+| Lloyd's and DNV name searches (COSCO, CSCL, XIN) | Nothing that was not already listed |
+| US Coast Guard name search (COSCO, CSCL) | Mostly old names. The ships have since been renamed or sold, or are already listed here |
+| [COSCO booking vessel lookup](https://elines.coscoshipping.com/ebusiness/sailingSchedule/searchByVesselName) | Includes old names and partners' ships, so it cannot show who operates a ship. Nothing new |
+| [Tokyo MOU](https://apcis.tmou.org) | Needs a CAPTCHA, so you would have to search it |
+| [Paris MOU](https://parismou.org/inspection-database/inspection-search) | Has an anti-bot check, so you would have to search it |
+
+ITU was not searched again: its records carry no IMO number.
+
 ## Where a source disagrees with Wikidata (nothing changed)
 | IMO | Ship | Field | Wikidata | Source says | Source |
 |---|---|---|---|---|---|
