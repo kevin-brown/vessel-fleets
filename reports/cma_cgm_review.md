@@ -129,7 +129,6 @@ A register record is already used for these, or a register would not have the fa
 
 | IMO | Ship | Question |
 |---|---|---|
-| 9454436 | CMA CGM Marco Polo (Q761593) | The data replaces United Kingdom with Bahamas on a Coast Guard record. Flag periods |
 | 9760603 | CNC Mercury, was APL Eagle (Q84264248) | GISIS and DNV give APL as owner (since 7 October 2026) and DNV gives CMA Ships Germany as manager, but neither names an operator, so none is added. Who operates it? |
 
 **Older ITU records.** ITU last showed Malta (2021 to 2023) for these, and Wikidata has another flag. Which is current?
@@ -142,11 +141,11 @@ Each needs a source for its operator.
 
 | Ship | IMO | What is known |
 |---|---|---|
-| CMA CGM Bellini | – | ITU: call sign C6TH5, MMSI 311632000, Bahamas, 10 February 2017 |
-| CMA CGM Berlioz | – | ITU: call sign C6CP5, MMSI 311000536, Bahamas, 6 May 2019 |
-| CMA CGM Jakarta | 9265574 | ITU: call sign CQAJ9, MMSI 255806195, Portugal (Madeira), 28 October 2026 |
-| CMA CGM Lotus | – | ITU: call sign 6AJJ, MMSI 622112801, Egypt, 17 March 2025 |
-| President Carter | 9938389 | US flag, ex CMA CGM Silver Fern; the April 2025 MARAD list gives the operator as "Unknown" |
+| CMA CGM Bellini | – | ITU: call sign C6TH5, MMSI 311632000, Bahamas, 10 February 2017. Not found on Equasis by name |
+| CMA CGM Berlioz | – | ITU: call sign C6CP5, MMSI 311000536, Bahamas, 6 May 2019. Not found on Equasis by name |
+| CMA CGM Lotus | – | ITU: call sign 6AJJ, MMSI 622112801, Egypt, 17 March 2025. A different ship from the newbuild of this name (IMO 1093963), which the batch creates |
+| President Carter | 9938389 | US flag, ex CMA CGM Silver Fern. Equasis: APL Maritime is commercial manager since 4 December 2024; the April 2025 MARAD list gives the operator as "Unknown" |
+| CMA CGM Lotus (newbuild) | 1093963 | Created by the batch with no operator. Keel laid 10 November 2026; Equasis dates the name from May 2027 |
 
 VesselFinder values for the gaps above are in `vesselfinder_leads.csv`. They are tracker figures; only the MMSI numbers are in the batch, cited to VesselFinder as of 26 December 2026.
 
