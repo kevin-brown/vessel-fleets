@@ -2848,6 +2848,29 @@ Q84264166|P617|"CIS9400C-04"|S854|"https://vesselregister.dnv.com/vesselregister
 Q104378299|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/40299"|S1476|en:"DNV Vessel Register: CMA CGM ABU DHABI (IMO 9802499)"|S813|+2026-12-26T00:00:00Z/11
 Q104378299|P2317|"9HA4782"|S854|"https://vesselregister.dnv.com/vesselregister/details/40299"|S1476|en:"DNV Vessel Register: CMA CGM ABU DHABI (IMO 9802499)"|S813|+2026-12-26T00:00:00Z/11
 Q104378299|P1093|28433|S854|"https://vesselregister.dnv.com/vesselregister/details/40299"|S1476|en:"DNV Vessel Register: CMA CGM ABU DHABI (IMO 9802499)"|S813|+2026-12-26T00:00:00Z/11
+Q83641537|P8047|Q145|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1072939"|S1476|en:"ITU MARS ship station: EDISON, call sign 2DXY2"|S813|+2026-12-26T00:00:00Z/11
+Q83641537|P2317|"2DXY2"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1072939"|S1476|en:"ITU MARS ship station: EDISON, call sign 2DXY2"|S813|+2026-12-26T00:00:00Z/11
+Q83641537|P587|"235082896"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1072939"|S1476|en:"ITU MARS ship station: EDISON, call sign 2DXY2"|S813|+2026-12-26T00:00:00Z/11
+Q84264270|P8047|Q233|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1917847"|S1476|en:"ITU MARS ship station: KUO LIN, call sign 9HA6212"|S813|+2026-12-26T00:00:00Z/11
+Q84264270|P2317|"9HA6212"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1917847"|S1476|en:"ITU MARS ship station: KUO LIN, call sign 9HA6212"|S813|+2026-12-26T00:00:00Z/11
+Q84264270|P587|"249283000"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1917847"|S1476|en:"ITU MARS ship station: KUO LIN, call sign 9HA6212"|S813|+2026-12-26T00:00:00Z/11
+Q84264270|P1093|18826|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1917847"|S1476|en:"ITU MARS ship station: KUO LIN, call sign 9HA6212"|S813|+2026-12-26T00:00:00Z/11
+Q84264267|P8047|Q233|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1917846"|S1476|en:"ITU MARS ship station: KUO LONG, call sign 9HA6211"|S813|+2026-12-26T00:00:00Z/11
+Q84264267|P2317|"9HA6211"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1917846"|S1476|en:"ITU MARS ship station: KUO LONG, call sign 9HA6211"|S813|+2026-12-26T00:00:00Z/11
+Q84264267|P587|"249282000"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1917846"|S1476|en:"ITU MARS ship station: KUO LONG, call sign 9HA6211"|S813|+2026-12-26T00:00:00Z/11
+Q84264267|P1093|18826|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1917846"|S1476|en:"ITU MARS ship station: KUO LONG, call sign 9HA6211"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q85214874$B3BFA4A0-2B1A-40BD-B001-AC0801AC7620
+Q85214874|P8047|Q781|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1939036"|S1476|en:"ITU MARS ship station: NOAH, call sign V2HU9 (updated 25 November 2026)"|S577|+2026-11-25T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q85214874|P2317|"V2HU9"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1939036"|S1476|en:"ITU MARS ship station: NOAH, call sign V2HU9 (updated 25 November 2026)"|S577|+2026-11-25T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q85214874|P587|"305904000"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1939036"|S1476|en:"ITU MARS ship station: NOAH, call sign V2HU9 (updated 25 November 2026)"|S577|+2026-11-25T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q85214874|P1093|9966|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1939036"|S1476|en:"ITU MARS ship station: NOAH, call sign V2HU9 (updated 25 November 2026)"|S577|+2026-11-25T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q85214874|P1448|en:"Noah"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1939036"|S1476|en:"ITU MARS ship station: NOAH, call sign V2HU9 (updated 25 November 2026)"|S577|+2026-11-25T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q85214874|Lde|"Noah"
+Q85214874|Len|"Noah"
+Q85214874|Aen|"CMA CGM Agadir"
+Q85214874|Lga|"Noah"
+Q85214874|Aga|"CMA CGM Agadir"
+Q85214874|Aen|"CMA CGM Bangkok"
 CREATE
 LAST|Len|"APL Saipan"
 LAST|Den|"container ship"

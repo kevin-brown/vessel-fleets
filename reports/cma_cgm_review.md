@@ -4,18 +4,18 @@ Scope is the spider's: CMA CGM, APL and Mercosul Line.
 
 ## The batch: `next_quickstatements.txt`
 
-3394 commands:
+3417 commands:
 
 - **131 existing ships** get CMA CGM as operator.
 - **32 new items** are created for ships with no Wikidata item found by IMO number or name.
 - **Ship details** are filled in where an item lacked them and a citable source had them (see below).
-- **363 statements are removed** where a sourced fact disagrees with an unsourced one: 57 ports of registry, 99 flags, 121 call signs, 44 MMSI numbers, 12 operators, 10 lengths, 11 gross tonnages, 4 official names, 4 draughts, 1 yard numbers. One of the flags is "Nazism" on CMA CGM Jacques Saadé (Q103459981).
+- **364 statements are removed** where a sourced fact disagrees with an unsourced one: 57 ports of registry, 100 flags, 121 call signs, 44 MMSI numbers, 12 operators, 10 lengths, 11 gross tonnages, 4 official names, 4 draughts, 1 yard numbers. One of the flags is "Nazism" on CMA CGM Jacques Saadé (Q103459981).
 - **Labels** replace "IMO 1234567" placeholders and old names, and the old names are kept as aliases.
 - **No ranks** are set. No preferred statement on these items was in the way, so none is changed.
 
 The preview changes the current flag of 138 existing ships and gives 36 ships a first one.
 
-**Sources:** 2405 lines carry a reference. The rest create items, set labels, aliases and descriptions, or remove statements.
+**Sources:** 2421 lines carry a reference. The rest create items, set labels, aliases and descriptions, or remove statements.
 
 Lint passes with no errors. The preview shows no failing lines. It does report ten items with two flags and no end date, which is expected from the rule below. It ran against item copies taken on 25 and 26 December.
 
@@ -112,9 +112,9 @@ Sources are the DNV Vessel Register, US Coast Guard PSIX, EU MRV, ITU MARS, and 
 | Draught | 23 | not counted |
 | Gross tonnage | 10 | 27 |
 | Builder | 11 | 51 |
-| MMSI | 136 | 6 |
+| MMSI | 139 | 3 |
 
-- **MMSI:** 136 from the ITU register (MARS). It refused further requests (HTTP 403) several times, so the rest are in [Ships to look up on ITU](#ships-to-look-up-on-itu). A US record from 2022 for APL Saipan is left out, and so are UK records from 2018 where a Malta one exists: those numbers are probably obsolete.
+- **MMSI:** 139 from the ITU register (MARS). It refused further requests (HTTP 403) several times, so the rest are in [Ships to look up on ITU](#ships-to-look-up-on-itu). A US record from 2022 for APL Saipan is left out, and so are UK records from 2018 where a Malta one exists: those numbers are probably obsolete.
 - **Container capacity (TEU)** was not found in these sources and is not filled.
 - **Owner:** single-ship and leasing companies are not added.
 - **Bureau Veritas** was not used: its search needs a key from its own web page. Its ships rely on the Coast Guard and EU records.
@@ -266,7 +266,7 @@ A sensible next batch is the chartered ships, starting with Seaspan, Costamare, 
 
 | Gap | Ships missing it | Possible sources | Access |
 |---|---|---|---|
-| MMSI | 6 | [Equasis](https://www.equasis.org), [IMO GISIS](https://gisis.imo.org), [ITU MARS](https://www.itu.int/mmsapp/ShipStation/list) | Equasis and GISIS need your login. Search MARS in your browser, by call sign |
+| MMSI | 3 | [Equasis](https://www.equasis.org), [IMO GISIS](https://gisis.imo.org), [ITU MARS](https://www.itu.int/mmsapp/ShipStation/list) | Equasis and GISIS need your login. Search MARS in your browser, by call sign |
 | Call sign | 32 | Equasis, ITU MARS, the ship's class register | As above |
 | Owner | 140 | Equasis registered owner, CMA CGM releases | Login. Leave out single-ship and leasing companies |
 | Build date, size, tonnage | 16 build date, 82 beam, 19 length, 32 tonnage | [Bureau Veritas](https://marine-offshore.bureauveritas.com/bv-fleet), [Lloyd's Register](https://www.lr.org), [ABS](https://ww2.eagle.org), [ClassNK](https://www.classnk.or.jp), [RINA](https://www.rina.org); Equasis names the class society | Mostly browser search |
@@ -425,14 +425,14 @@ Ships where DNV names a CMA CGM company as owner or manager are not listed for o
 | Cma Cgm Titus | 9450636 | Q105767913 | owner, beam, yard no., builder | operator | USCG |
 | Cosco Osaka | 9400291 | Q85981109 | owner, beam, yard no. | operator | DNV |
 | Cosco Shipping Panama | 9732606 | Q104036003 | owner | operator, size or build year | USCG |
-| Edison | 9463011 | Q83641537 | MMSI, owner, yard no., home port | size or build year | USCG |
+| Edison | 9463011 | Q83641537 | owner, yard no., home port | size or build year | USCG |
 | Irenes Rainbow | 9303780 | Q105303571 | owner, beam, yard no. | operator, size or build year | USCG |
 | Irenes Rose | 9363417 | Q105765964 | builder | – | DNV |
 | Ital Laguna | 9322463 | Q105764485 | owner, beam | operator | USCG |
 | Ital Lirica | 9322487 | Q83631953 | owner | operator | USCG |
 | Ital Lunare | 9322499 | Q52375687 | owner | operator | USCG |
-| Kuo Lin | 9796511 | Q84264270 | MMSI, builder | – | DNV |
-| Kuo Long | 9796509 | Q84264267 | MMSI, builder | – | DNV |
+| Kuo Lin | 9796511 | Q84264270 | builder | – | DNV |
+| Kuo Long | 9796509 | Q84264267 | builder | – | DNV |
 | Lilly Schulte | 9449106 | Q84262061 | MMSI, builder | – | DNV |
 | MCC Kyoto | 9357547 | Q84260098 | owner, beam, builder | operator | neither |
 | Maersk Langkloof | 9635652 | Q83638031 | owner | operator | USCG |
@@ -452,7 +452,9 @@ Equasis screenshots of the name, flag and company history (https://www.equasis.o
 
 | IMO | Ship | What it settles |
 |---|---|---|
-| 9265586 | CMA CGM Agadir (Q85214874) | Records disagree. The US Coast Guard and a tracker show NOAH, Antigua and Barbuda. ITU (28 October 2026) shows CMA CGM Bangkok, Madeira, call sign CQAF9, MMSI 255806163. Which is current? It is still in the CSV |
+| 9265586 | NOAH, was CMA CGM Agadir (Q85214874) | Renamed by the batch on ITU (25 November 2026). Wikidata still has CMA CGM as operator, unsourced, and a Moroccan home port. ITU gives a German owner. Has it left the fleet? |
+| 7208388 | Marion Dufresne (Q15833995) | This is the 1973 ship. The Marion Dufresne ITU lists is IMO 9050814 (Q2258618, operator not CMA CGM). Should the old ship still have CMA CGM as operator? |
+| 9050814 | Marion Dufresne 2 | Two items, Q2258618 and Q83565091. They look like duplicates to merge |
 | 8616283 | President Truman (Q52332709) | US Coast Guard says scrapped. The APL operator statement has no end date |
 | 9632038 | MOL Quintet (Q83490519) | Now APL Esplanade (ITU agrees). Date of the rename |
 | 9454436 | CMA CGM Marco Polo (Q761593) | The batch replaces United Kingdom with Bahamas on a Coast Guard record. Flag periods |
@@ -639,18 +641,6 @@ In priority order: flag first, then call sign, then the number of facts missing.
 
 ## Ships to look up on ITU
 
-5 ships would gain something from the ITU register (MARS). Each link opens the search page. A ship's own page has an address (`mmsapp.itu.int/mmsapp/shipstation/one/…`), but its number is ITU's own and I cannot work it out, so send that address with any screenshot and it becomes the reference. Paste the call sign there. Where two are shown, the sources differ, so try both. If none is shown or nothing is found, search by the name, then the old name.
+None left. All 31 pages of a `CMA CGM` name search are in, plus the ships you looked up one by one. CMA CGM Mendelssohn (9449106) is not listed under any of its names or call signs; Equasis may show its MMSI.
 
-- **Quicker:** search the ship name `CMA CGM`, which matches partial names: 461 records on 31 pages, all of which are done. Then try `APL`. Copied text or saved pages work as well as screenshots.
-- **Searched and not found:** CMA CGM Mendelssohn (9449106), by each name and call sign. Equasis may show its MMSI.
-- **Check the match:** the name or IMO number should agree. The "ship ID" column is often a national number, not the IMO number.
-- **Check the date:** an old record can carry an earlier flag and MMSI.
-- **Already checked, so not listed:** 131 ships. This includes some whose flag or name is still unsettled above, where ITU alone will not decide it, and APL Saipan, whose ITU record is old.
-
-| Ship | IMO | Call sign | What it would settle | ITU |
-|---|---|---|---|---|
-| Edison | 9463011 | 2DXY2 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
-| Kuo Lin | 9796511 | 9HA6212, C6DB5 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
-| Kuo Long | 9796509 | 9HA6211, VRQF2 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
-| Marion Dufresne | 7208388 | FRES | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
-| NOAH (was CMA CGM Agadir) | 9265586 | – | current name and flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+The ITU records for Edison (UK) and Kuo Lin and Kuo Long (Malta) show no update date, so their references carry none.
