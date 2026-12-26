@@ -6,7 +6,6 @@ Covers CMA CGM, APL and Mercosul Line ships. Batches 92018, 92019 and 92023 have
 
 7705 commands on 409 ships: 289 existing items and 120 new ones.
 
-- **President JQ Adams** (IMO 9938327, ex CMA CGM Sahara until 2023; US flag, classed with BV) has no Wikidata item. BV does not name its operator. The [MARAD US-flag fleet list](https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf) should; MARAD refuses automated requests, so open it yourself.
 - **Operator:** 249 existing ships and all 120 new ones get CMA CGM (Santos gets Mercosul Line).
 - **Flags:** 0 existing ships change current flag and 0 get their first.
 - **Names:** 106 existing items get a new label. Old names stay as aliases.
@@ -51,6 +50,8 @@ Equasis (name, flag and company history, searched by IMO number) answers most of
 | 9261918 | CMA CGM Fort St Georges (Q18611010) | CMA CGM's page gives Malta, but ITU has a Brazil record with this IMO number (19 June 2025). The batch adds both, with no end date. Which is current? |
 | 9635652 | CMA CGM Voltaire (Q83638031) | ABS gives the Liberia flag, the Malta flag and three names the same date (23 November 2016). When did Liberia end? The batch removes the unsourced Liberia statement |
 | – | CMA CGM Puerto Antioquia (no item) | The fleet list gives no IMO number, its page is "not found", and ITU gives 7001511, which fails the IMO check digit. No item is created. What is its IMO number? ITU has call sign C6GD7, MMSI 311001218, Bahamas (20 February 2025). |
+
+**President JQ Adams** (IMO 9938327, ex CMA CGM Sahara until 2023; US flag, classed with BV) has no Wikidata item. BV does not name its operator. The [MARAD US-flag fleet list](https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf) should; MARAD refuses automated requests, so open it yourself.
 
 **Older ITU records.** For these ships ITU last showed Malta (2021 to 2023) and Wikidata has another flag, so nothing was added. Which is current?
 
