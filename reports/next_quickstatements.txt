@@ -2886,7 +2886,7 @@ LAST|Lmul|"Ever Meta"
 LAST|Den|"container ship"
 LAST|P31|Q17210|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER META (IMO 9935428)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P458|"9935428"|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER META (IMO 9935428)"|S813|+2026-12-26T00:00:00Z/11
-LAST|P137|Q706946|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER META (IMO 9935428)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q706946|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER META (IMO 9935428), Owner"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1448|en:"Ever Meta"|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER META (IMO 9935428)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P8047|Q334|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER META (IMO 9935428)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q334|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER META (IMO 9935428)"|S813|+2026-12-26T00:00:00Z/11
@@ -2905,7 +2905,7 @@ LAST|Lmul|"Ever Model"
 LAST|Den|"container ship"
 LAST|P31|Q17210|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER MODEL (IMO 9935430)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P458|"9935430"|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER MODEL (IMO 9935430)"|S813|+2026-12-26T00:00:00Z/11
-LAST|P137|Q706946|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER MODEL (IMO 9935430)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q706946|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER MODEL (IMO 9935430), Owner"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1448|en:"Ever Model"|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER MODEL (IMO 9935430)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P8047|Q334|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER MODEL (IMO 9935430)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q334|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER MODEL (IMO 9935430)"|S813|+2026-12-26T00:00:00Z/11
@@ -3035,7 +3035,7 @@ LAST|Lmul|"Ever Wise"
 LAST|Den|"container ship"
 LAST|P31|Q17210|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WISE (IMO 9950844)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P458|"9950844"|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WISE (IMO 9950844)"|S813|+2026-12-26T00:00:00Z/11
-LAST|P137|Q706946
+LAST|P137|Q706946|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WISE (IMO 9950844), Owner"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1448|en:"Ever Wise"|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WISE (IMO 9950844)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P8047|Q334|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WISE (IMO 9950844)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q334|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WISE (IMO 9950844)"|S813|+2026-12-26T00:00:00Z/11

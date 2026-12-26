@@ -107,10 +107,10 @@ and is missing from it. Equasis history would show which of the others have left
 ## Added at your request although Evergreen does not list them
 22 container ships named "Ever ..." from your ClassNK and ABS searches. Their name, IMO number, class
 and flag are sourced (ClassNK ships and the five ABS ships whose pages you sent).
-- **Ever Magic:** operator cited to its ABS Owner tab, which gives Evergreen Marine (Asia) as
-  registered owner and no other operating company.
-- **Ever Meta and Model:** operator cited to the ABS Details page, which calls them an "Evergreen 15K
-  container carrier" project. This is weaker than an Owner tab.
+- **Ever Magic, Meta, Model and Wise:** operator cited to their ABS Owner tabs, which give Evergreen
+  Marine (Asia) as registered owner and no other operating company.
+- **Ever Omni:** its ABS Owner tab names outside owners (San Clemente Shipping and Tokyo Sangyo
+  Kaisha) and no operating company, so it looks chartered and still has no operator reference.
 - **Ever Pearl and Prima:** operator cited to their ClassNK pages, which give an Evergreen company as
   registered owner and manager. Their builder, Evergreen Shipyard Corp., has no Wikidata item that I
   found, so it is not set.
@@ -121,7 +121,7 @@ and flag are sourced (ClassNK ships and the five ABS ships whose pages you sent)
 - **Ever Origin and Outwit:** their ClassNK pages show outside owners and managers (Eastern Muse and
   Toei Korea; Forward Gloria, and Daiwa Kisen), so they look chartered and still have no operator
   reference.
-- **11 ships in all still have no reference for operator (P137):** Ever Urban, Ever Useful, Ever Omni, Ever Origin, Ever Outwit, Ever Verse, Ever Verve, Ever Vibe, Ever Vista, Ever Vive, Ever Wise. To leave any out, delete its lines.
+- **10 ships in all still have no reference for operator (P137):** Ever Urban, Ever Useful, Ever Omni, Ever Origin, Ever Outwit, Ever Verse, Ever Verve, Ever Vibe, Ever Vista, Ever Vive. To leave any out, delete its lines.
 
 Their TEU, where only ABS gives it (Ever Magic, Meta, Model, Omni, Wise), is ABS's round design figure.
 
