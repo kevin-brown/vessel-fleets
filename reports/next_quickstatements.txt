@@ -2871,6 +2871,10 @@ Q85214874|Aen|"CMA CGM Agadir"
 Q85214874|Lga|"Noah"
 Q85214874|Aga|"CMA CGM Agadir"
 Q85214874|Aen|"CMA CGM Bangkok"
+Q112161591|P1448|en:"APL Detroit"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL DETROIT (IMO 9632208), class number 14236430"|S813|+2026-12-26T00:00:00Z/11
+Q112161591|Lga|"APL Detroit"
+Q112161591|Lmul|"APL Detroit"
+Q112161591|Len|"APL Detroit"
 CREATE
 LAST|Len|"APL Saipan"
 LAST|Den|"container ship"

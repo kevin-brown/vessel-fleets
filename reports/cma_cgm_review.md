@@ -4,11 +4,11 @@ Covers CMA CGM, APL and Mercosul Line ships. The batch is `next_quickstatements.
 
 ## What the batch does
 
-3417 commands on 315 ships: 283 existing items and 32 new ones.
+3421 commands on 315 ships: 283 existing items and 32 new ones.
 
 - **Operator:** 129 existing ships and all 32 new ones get CMA CGM.
 - **Flags:** 103 existing ships change current flag and 36 get their first.
-- **Names:** 100 existing items get a new label. Old names stay as aliases.
+- **Names:** 101 existing items get a new label. Old names stay as aliases.
 - **Details:** flag, call sign, MMSI, build date, size, tonnage, yard and owner, where a source had them.
 - **Removals:** 364 unsourced statements that a sourced fact contradicts (100 flags, 121 call signs, 57 ports of registry, 44 MMSI numbers, 12 operators, 11 gross tonnages, 10 lengths, 4 official names, 4 draughts, 1 yard numbers).
 - **Ranks:** none are set or changed.
@@ -69,7 +69,6 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 | Yard number | 116 | Class register; shipbuilder releases |
 | Builder | 73 | Class register; shipbuilder releases |
 | Home port | 20 | Class register; EU MRV |
-| Official name | 1 | Equasis; class register |
 | MMSI | 2 | Equasis; [IMO GISIS](https://gisis.imo.org) |
 | Owner (not listed per ship) | 241 | Equasis registered owner. Most of these ships are chartered, and leasing companies are not added |
 
@@ -348,6 +347,7 @@ Equasis names the class
 | Ship | IMO | Missing | Second source for |
 |---|---|---|---|
 | APL Barcelona | 9462043 | operator | – |
+| APL Detroit | 9632208 | operator | – |
 | APL Gwangyang | 9461879 | operator | – |
 | APL Lion City | 9631967 | operator | – |
 | APL Saipan | 9239850 | MMSI | operator |
@@ -369,7 +369,6 @@ Equasis names the class
 | CMA CGM Rodolphe | 9729075 | builder | operator |
 | CMA CGM Samson | 9436379 | builder | – |
 | CMA CGM Tokyo | 9629380 | build date, beam | operator |
-| IMO 9632208 | 9632208 | operator, official name | – |
 | Kuo Lin | 9796511 | builder | – |
 | Kuo Long | 9796509 | builder | – |
 | APL Boston | 9597496 | – | operator |
