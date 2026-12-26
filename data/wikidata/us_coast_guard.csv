@@ -1,0 +1,759 @@
+fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
+United States Coast Guard,United States Coast Guard,USCGC James,4666541,368884000,United States,,,2015,,,127.4,,,,https://www.wikidata.org/wiki/Q16850934
+United States Coast Guard,United States Coast Guard,USCGC Skipjack,4685808,,,,,2003,,,26,200,,,https://www.wikidata.org/wiki/Q142220327
+United States Coast Guard,United States Coast Guard,Eagle,4686589,303990000,United States,1946,,1936,,,89.9,1842,,,https://www.wikidata.org/wiki/Q481547
+United States Coast Guard,United States Coast Guard,USCGC Edgar Culbertson,4759221,338926437,United States,,,2020,,,47,358,,,https://www.wikidata.org/wiki/Q85811606
+United States Coast Guard,United States Coast Guard,USCGC Polar Star,7367471,367255000,United States,,,1976,,,121.62,13190,,,https://www.wikidata.org/wiki/Q4369538
+United States Coast Guard,United States Coast Guard,USCGC Polar Sea,7391252,367878000,United States,,,1977,,,121.93,,,,https://www.wikidata.org/wiki/Q7866225
+United States Coast Guard,United States Coast Guard,USCGC Katmai Bay,7636212,366999977,United States,,,1979,,,42.67,,,,https://www.wikidata.org/wiki/Q7866120
+United States Coast Guard,United States Coast Guard,USCGC Biscayne Bay,8635148,366999980,United States,,,1979,,,42.67,,,,https://www.wikidata.org/wiki/Q7866011
+United States Coast Guard,United States Coast Guard,USCGC Bristol Bay,8635150,366999978,,,,1979,,,42.7,,,,https://www.wikidata.org/wiki/Q110814197
+United States Coast Guard,United States Coast Guard,USCGC Mobile Bay,8635162,366999979,United States,,,1979,,,42.67,,,,https://www.wikidata.org/wiki/Q7866151
+United States Coast Guard,United States Coast Guard,USCGC Neah Bay,8635174,366999981,,,,1980,,,42.7,,,,https://www.wikidata.org/wiki/Q110818247
+United States Coast Guard,United States Coast Guard,USCGC Penobscot Bay,8635186,366999982,United States,,,1985,,,42.67,500,,,https://www.wikidata.org/wiki/Q33137417
+United States Coast Guard,United States Coast Guard,USCGC Sturgeon Bay,8635198,366999984,United States,,,1988,,,42,500,,,https://www.wikidata.org/wiki/Q7866257
+United States Coast Guard,United States Coast Guard,USCGC Morro Bay,8635215,366999985,,,,1981,,,42.7,,,,https://www.wikidata.org/wiki/Q110818710
+United States Coast Guard,United States Coast Guard,USCGC Healy,9083380,303902000,United States,,,1999,,,128.0,15150,,,https://www.wikidata.org/wiki/Q1563220
+United States Coast Guard,United States Coast Guard,USCGC Juniper,9155535,366952000,United States,,,1996,,,69,1300,,,https://www.wikidata.org/wiki/Q7866118
+United States Coast Guard,United States Coast Guard,USCGC Willow,9155547,368782000,United States,,,1997,,,68.58,1928,,,https://www.wikidata.org/wiki/Q7866292
+United States Coast Guard,United States Coast Guard,USCGC Kukui,9155559,368826000,,,,1998,,,68.8,1300,,,https://www.wikidata.org/wiki/Q16201938
+United States Coast Guard,United States Coast Guard,USCGC Elm,9155561,366951000,United States,,,1998,,,68.79,1928,350,,https://www.wikidata.org/wiki/Q7866072
+United States Coast Guard,United States Coast Guard,USCGC Walnut,9155573,366953000,United States,,,1999,,,68.58,1928,350,,https://www.wikidata.org/wiki/Q16959689
+United States Coast Guard,United States Coast Guard,USCGC Ida Lewis,9155585,,,,,1996,,,53.3,,,,https://www.wikidata.org/wiki/Q65118732
+United States Coast Guard,United States Coast Guard,USCGC Katherine Walker,9155597,368975000,,,,1997,,,53.3,,,,https://www.wikidata.org/wiki/Q65091872
+United States Coast Guard,United States Coast Guard,USCGC Abbie Burgess,9155602,368941000,,,,1997,,,53.3,,,,https://www.wikidata.org/wiki/Q122166969
+United States Coast Guard,United States Coast Guard,USCGC Marcus Hanna,9155614,368905000,United States,,,1998,,,53,903,,,https://www.wikidata.org/wiki/Q83645706
+United States Coast Guard,United States Coast Guard,USCGC James Rankin,9177234,368777000,,,,1998,,,53.3,,,,https://www.wikidata.org/wiki/Q122497436
+United States Coast Guard,United States Coast Guard,USCGC Joshua Appleby,9177246,368732000,,,,1998,,,53,903,,,https://www.wikidata.org/wiki/Q16223002
+United States Coast Guard,United States Coast Guard,USCGC Frank Drew,9177258,368731000,,,,1999,,,53.3,,,,https://www.wikidata.org/wiki/Q112861709
+United States Coast Guard,United States Coast Guard,USCGC Anthony Petit,9177260,366969000,United States,,,1999,,,53.3,903,,,https://www.wikidata.org/wiki/Q96411886
+United States Coast Guard,United States Coast Guard,USCGC Barbara Mabrity,9177272,366968000,,,,1999,,,53.3,,,,https://www.wikidata.org/wiki/Q123358617
+United States Coast Guard,United States Coast Guard,USCGC William Tate,9177284,338954000,,,,1999,,,53.3,,,,https://www.wikidata.org/wiki/Q122955807
+United States Coast Guard,United States Coast Guard,USCGC Harry Claiborne,9177296,338953000,United States,,,1999,,,53,903,200,,https://www.wikidata.org/wiki/Q112861720
+United States Coast Guard,United States Coast Guard,USCGC Maria Bray,9177301,338923000,,,,2000,,,53.3,,,,https://www.wikidata.org/wiki/Q123125754
+United States Coast Guard,United States Coast Guard,USCGC Henry Blake,9177313,338922000,United States,,,2000,,,54,903,,,https://www.wikidata.org/wiki/Q7866105
+United States Coast Guard,United States Coast Guard,USCGC George Cobb,9177325,338921000,,,,2000,,,53.3,,,,https://www.wikidata.org/wiki/Q112861730
+United States Coast Guard,United States Coast Guard,USCGC Spar,9257838,368856000,United States,,,2001,,,68.41,1930,,,https://www.wikidata.org/wiki/Q7866248
+United States Coast Guard,United States Coast Guard,USCGC Maple,9258208,368857000,United States,,,2001,,,69,1930,,,https://www.wikidata.org/wiki/Q7866136
+United States Coast Guard,United States Coast Guard,USCGC Aspen,9259147,303865000,United States,,,2001,,,68,1930,,,https://www.wikidata.org/wiki/Q16161921
+United States Coast Guard,United States Coast Guard,USCGC Sycamore,9259939,368014000,United States,,,2002,,,68,1930,,,https://www.wikidata.org/wiki/Q7866260
+United States Coast Guard,United States Coast Guard,USCGC Cypress,9259941,368028000,United States,,,2002,,,68.88,1930,,,https://www.wikidata.org/wiki/Q11708632
+United States Coast Guard,United States Coast Guard,USCGC Oak,9259953,369906000,United States,,,2002,,,68.58,1930,350,,https://www.wikidata.org/wiki/Q7866167
+United States Coast Guard,United States Coast Guard,USCGC Hickory,9259965,369916000,United States,,,2003,,,68.58,1930,,,https://www.wikidata.org/wiki/Q7866106
+United States Coast Guard,United States Coast Guard,USCGC Fir,9259977,369915000,United States,,,2003,,,68.82,1930,,,https://www.wikidata.org/wiki/Q7866080
+United States Coast Guard,United States Coast Guard,USCGC Sequoia,9259989,369941000,United States,,,2004,,,68.58,1930,350,,https://www.wikidata.org/wiki/Q7866242
+United States Coast Guard,United States Coast Guard,USCGC Mackinaw,9271054,369992000,United States,,,2005,,,73,3407,,,https://www.wikidata.org/wiki/Q7866133
+United States Coast Guard,United States Coast Guard,USCGC Hollyhock,9271133,369932000,United States,,,2003,,,68,1930,,,https://www.wikidata.org/wiki/Q7866108
+United States Coast Guard,United States Coast Guard,USCGC Alder,9271145,369953000,United States,,,2004,,,68.58,1930,350,,https://www.wikidata.org/wiki/Q7865996
+United States Coast Guard,United States Coast Guard,USCGC Storis,9579016,367141000,United States,2024,,2012,,,110,12892,4128.603,,https://www.wikidata.org/wiki/Q411158
+United States Coast Guard,United States Coast Guard,USCGC Charles Moulthrope,,338926441,United States,,,2021,,,46.9,,,,https://www.wikidata.org/wiki/Q100857602
+United States Coast Guard,United States Coast Guard,USCGC Myrtle Hazard,,338926439,United States,,,2021,,,46.9,,,,https://www.wikidata.org/wiki/Q103785447
+United States Coast Guard,United States Coast Guard,USCGC Stone,,338848000,United States,,,2021,,,127.4,,,,https://www.wikidata.org/wiki/Q104767167
+United States Coast Guard,United States Coast Guard,USCGC Calhoun,,338970000,United States,,,2024,,,127.4,,,,https://www.wikidata.org/wiki/Q105063600
+United States Coast Guard,United States Coast Guard,USCGC Argus,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q105063615
+United States Coast Guard,United States Coast Guard,USCGC Bertholf,,369890000,United States,,,2008,,,127.4,,,,https://www.wikidata.org/wiki/Q10753488
+United States Coast Guard,United States Coast Guard,USCGC Terrapin,,366999651,,,,2005,,,26.5,,,,https://www.wikidata.org/wiki/Q107630654
+United States Coast Guard,United States Coast Guard,USCGC Cape Higgon,,,,,,1953,,,29.0,,,,https://www.wikidata.org/wiki/Q114482629
+United States Coast Guard,United States Coast Guard,USCGC Reef Shark,,369493460,,,,2008,,,26.5,,,,https://www.wikidata.org/wiki/Q115117308
+United States Coast Guard,United States Coast Guard,USCGC Key Largo,,,,,,1988,,,33.5,,,,https://www.wikidata.org/wiki/Q115136299
+United States Coast Guard,United States Coast Guard,USCGC Alert,,367299000,,,,1969,,,64.0,,,,https://www.wikidata.org/wiki/Q11679940
+United States Coast Guard,United States Coast Guard,USCGC Waesche,,338850000,United States,,,2010,,,127.4,,,,https://www.wikidata.org/wiki/Q11680016
+United States Coast Guard,United States Coast Guard,USCGC Rockaway,,,,,,1948,,,,,,,https://www.wikidata.org/wiki/Q11706022
+United States Coast Guard,United States Coast Guard,USCGC Crocodile,,369493458,,,,2008,,,26.5,,,,https://www.wikidata.org/wiki/Q119396699
+United States Coast Guard,United States Coast Guard,USCGC Nathan Bruckenthal,,338926428,United States,,,2018,,,46.9,,,,https://www.wikidata.org/wiki/Q124314114
+United States Coast Guard,United States Coast Guard,USCGC Jacob Poroo,,338926425,United States,,,2017,,,46.9,,,,https://www.wikidata.org/wiki/Q124329028
+United States Coast Guard,United States Coast Guard,USCGC Terrell Horne,,338926431,United States,,,2019,,,46.9,,,,https://www.wikidata.org/wiki/Q124329079
+United States Coast Guard,United States Coast Guard,USCGC Benjamin Bottoms,,338926432,United States,,,2019,,,46.9,,,,https://www.wikidata.org/wiki/Q124329108
+United States Coast Guard,United States Coast Guard,USCGC William Hart,,338926434,United States,,,2019,,,46.9,,,,https://www.wikidata.org/wiki/Q124329156
+United States Coast Guard,United States Coast Guard,USCGC Oliver Henry,,338926440,United States,,,2021,,,46.9,,,,https://www.wikidata.org/wiki/Q124329574
+United States Coast Guard,United States Coast Guard,USCGC Robert Goldman,,338926442,United States,,,2021,,,46.9,,,,https://www.wikidata.org/wiki/Q124329611
+United States Coast Guard,United States Coast Guard,USCGC Frederick Hatch,,338926443,United States,,,2021,,,46.9,,,,https://www.wikidata.org/wiki/Q124329653
+United States Coast Guard,United States Coast Guard,USCGC Emlen Tunnell,,338926445,United States,,,2021,,,46.9,,,,https://www.wikidata.org/wiki/Q124329717
+United States Coast Guard,United States Coast Guard,USCGC John Scheuerman,,338926446,United States,,,2022,,,46.9,,,,https://www.wikidata.org/wiki/Q124331420
+United States Coast Guard,United States Coast Guard,USCGS Clarence Sutphin Jr.,,338926447,United States,,,2022,,,46.9,,,,https://www.wikidata.org/wiki/Q124331424
+United States Coast Guard,United States Coast Guard,USCGC Pablo Valent,,338926448,United States,,,2022,,,46.9,,,,https://www.wikidata.org/wiki/Q124331447
+United States Coast Guard,United States Coast Guard,USCGC Douglas Denman,,338962449,United States,,,2022,,,46.9,,,,https://www.wikidata.org/wiki/Q124331460
+United States Coast Guard,United States Coast Guard,USCGC William Chadwick,,338926450,United States,,,2022,,,46.9,,,,https://www.wikidata.org/wiki/Q124331475
+United States Coast Guard,United States Coast Guard,USCGC Warren Deyampert,,338926451,United States,,,2023,,,46.9,,,,https://www.wikidata.org/wiki/Q124336643
+United States Coast Guard,United States Coast Guard,USCGC Maurice Jester,,338926452,United States,,,2023,,,46.9,,,,https://www.wikidata.org/wiki/Q124336654
+United States Coast Guard,United States Coast Guard,USCGC John Patterson,,338926453,United States,,,2023,,,46.9,,,,https://www.wikidata.org/wiki/Q124336669
+United States Coast Guard,United States Coast Guard,USCGC Melvin Bell,,338926455,United States,,,2023,,,46.9,,,,https://www.wikidata.org/wiki/Q124336688
+United States Coast Guard,United States Coast Guard,USCGC Ridley,,366999707,,,,2000,,,26.5,,,,https://www.wikidata.org/wiki/Q125394992
+United States Coast Guard,United States Coast Guard,USCGC Florence Finch,,338926457,,,,2024,,,46.9,,,,https://www.wikidata.org/wiki/Q131521702
+United States Coast Guard,United States Coast Guard,USCGC Earl Cunningham,,338926459,,,,2025,,,46.9,,,,https://www.wikidata.org/wiki/Q134719241
+United States Coast Guard,United States Coast Guard,USCGC Barracuda,,366999600,,,,1998,,,26.5,,,,https://www.wikidata.org/wiki/Q135398944
+United States Coast Guard,United States Coast Guard,USCGC Saginaw,,366999558,,,,1977,,,48.8,,,,https://www.wikidata.org/wiki/Q135550747
+United States Coast Guard,United States Coast Guard,USCGC Ouachita,,366999502,,,,1960,,,19.8,,,,https://www.wikidata.org/wiki/Q135971492
+United States Coast Guard,United States Coast Guard,USCGC Kankakee,,366999523,,,,1990,,,22.9,,,,https://www.wikidata.org/wiki/Q141304257
+United States Coast Guard,United States Coast Guard,USCG wooden-hulled 52-foot Motor Lifeboat,,,United States,,,,,,52,,,,https://www.wikidata.org/wiki/Q141429178
+United States Coast Guard,United States Coast Guard,USCGC Pamlico,,366999557,,,,1976,,,48.8,,,,https://www.wikidata.org/wiki/Q141830950
+United States Coast Guard,United States Coast Guard,USCGC Sailfish,,366999614,,,,2004,,,26.5,,,,https://www.wikidata.org/wiki/Q142098226
+United States Coast Guard,United States Coast Guard,USCGC Sea Lion,,366086641,,,,2003,,,26.5,,,,https://www.wikidata.org/wiki/Q142098884
+United States Coast Guard,United States Coast Guard,USCGC Osprey,,366999606,,,,1999,,,26.5,,,,https://www.wikidata.org/wiki/Q142098896
+United States Coast Guard,United States Coast Guard,USCGC Adelie,,366999652,,,,2001,,,26.5,,,,https://www.wikidata.org/wiki/Q142098905
+United States Coast Guard,United States Coast Guard,USCGC Tiger Shark,,,,,,2005,,,26.5,,,,https://www.wikidata.org/wiki/Q142098915
+United States Coast Guard,United States Coast Guard,USCGC Narwhal,,,,,,2001,,,26.5,,,,https://www.wikidata.org/wiki/Q142109425
+United States Coast Guard,United States Coast Guard,USCGC Sea Horse,,366999708,,,,2005,,,26.5,,,,https://www.wikidata.org/wiki/Q142109428
+United States Coast Guard,United States Coast Guard,USCGC Ahi,,,,,,2005,,,26.5,,,,https://www.wikidata.org/wiki/Q142171503
+United States Coast Guard,United States Coast Guard,USCGC Wahoo,,,,,,2002,,,26.5,,,,https://www.wikidata.org/wiki/Q142171505
+United States Coast Guard,United States Coast Guard,USCGC Blacktip,,366999655,,,,2000,,,26.5,,,,https://www.wikidata.org/wiki/Q142171508
+United States Coast Guard,United States Coast Guard,USCGC Kingfisher,,366999619,,,,2000,,,26.5,,,,https://www.wikidata.org/wiki/Q142180743
+United States Coast Guard,United States Coast Guard,USCGC Ibis,,366999622,,,,2001,,,26.5,,,,https://www.wikidata.org/wiki/Q142180747
+United States Coast Guard,United States Coast Guard,USCGC Heron,,366999664,,,,2002,,,26.5,,,,https://www.wikidata.org/wiki/Q142180751
+United States Coast Guard,United States Coast Guard,USCGC Hammerhead,,366999601,,,,1998,,,26.5,,,,https://www.wikidata.org/wiki/Q142180755
+United States Coast Guard,United States Coast Guard,USCGC Hawk,,366999613,,,,2004,,,26.5,,,,https://www.wikidata.org/wiki/Q142190957
+United States Coast Guard,United States Coast Guard,USCGC Kittiwake,,,,,,2000,,,26.5,,,,https://www.wikidata.org/wiki/Q142190958
+United States Coast Guard,United States Coast Guard,USCGC Bonito,,366999656,,,,2001,,,26.5,,,,https://www.wikidata.org/wiki/Q142201739
+United States Coast Guard,United States Coast Guard,USCGC Hawksbill,,,,,,2000,,,26.5,,,,https://www.wikidata.org/wiki/Q142201744
+United States Coast Guard,United States Coast Guard,USCGC Seahawk,,,,,,2000,,,26.5,,,,https://www.wikidata.org/wiki/Q142210841
+United States Coast Guard,United States Coast Guard,USCGC Cobia,,366999658,,,,1999,,,26.5,,,,https://www.wikidata.org/wiki/Q142210843
+United States Coast Guard,United States Coast Guard,USCGC Chinook,,,,,,1999,,,26.5,,,,https://www.wikidata.org/wiki/Q142210848
+United States Coast Guard,United States Coast Guard,USCGC Stingray,,366999604,,,,1999,,,26.5,,,,https://www.wikidata.org/wiki/Q142220321
+United States Coast Guard,United States Coast Guard,USCGC Steelhead,,,,,,2000,,,26.5,,,,https://www.wikidata.org/wiki/Q142220324
+United States Coast Guard,United States Coast Guard,USCGC Shrike,,,,,,2002,,,26.5,,,,https://www.wikidata.org/wiki/Q142220330
+United States Coast Guard,United States Coast Guard,USCGC Swordfish,,,,,,2005,,,26.5,,,,https://www.wikidata.org/wiki/Q142233811
+United States Coast Guard,United States Coast Guard,USCGC Sturgeon,,366999710,,,,2001,,,26.5,,,,https://www.wikidata.org/wiki/Q142233817
+United States Coast Guard,United States Coast Guard,USCGC Tarpon,,,,,,1999,,,26.5,,,,https://www.wikidata.org/wiki/Q142242785
+United States Coast Guard,United States Coast Guard,USCGC Amberjack,,,,,,2000,,,26.5,,,,https://www.wikidata.org/wiki/Q142258407
+United States Coast Guard,United States Coast Guard,USCGC Beluga,,,,,,2000,,,26.5,,,,https://www.wikidata.org/wiki/Q142258411
+United States Coast Guard,United States Coast Guard,USCGC Cormorant,,,,,,1999,,,26.5,,,,https://www.wikidata.org/wiki/Q142294710
+United States Coast Guard,United States Coast Guard,USCGC Coho,,366999660,,,,2000,,,26.5,,,,https://www.wikidata.org/wiki/Q142294712
+United States Coast Guard,United States Coast Guard,USCGC Dolphin,,366999612,,,,2004,,,26.5,,,,https://www.wikidata.org/wiki/Q142308817
+United States Coast Guard,United States Coast Guard,USCGC Diamondback,,369493459,,,,2008,,,26.5,,,,https://www.wikidata.org/wiki/Q142308821
+United States Coast Guard,United States Coast Guard,USCGC Mako,,,,,,1998,,,26.5,,,,https://www.wikidata.org/wiki/Q142319462
+United States Coast Guard,United States Coast Guard,USCGC Flyingfish,,,,,,2002,,,26.5,,,,https://www.wikidata.org/wiki/Q142319464
+United States Coast Guard,United States Coast Guard,USCGC Finback,,,,,,2000,,,26.5,,,,https://www.wikidata.org/wiki/Q142319466
+United States Coast Guard,United States Coast Guard,USCGC Manatee,,,,,,2005,,,26.5,,,,https://www.wikidata.org/wiki/Q142330139
+United States Coast Guard,United States Coast Guard,USCGC David Duren,,338926456,,,,2024,,,46.9,,,,https://www.wikidata.org/wiki/Q142339493
+United States Coast Guard,United States Coast Guard,USCGC Petrel,,366999704,,,,2002,,,26.5,,,,https://www.wikidata.org/wiki/Q142339500
+United States Coast Guard,United States Coast Guard,USCGC Moray,,,,,,2001,,,26.5,,,,https://www.wikidata.org/wiki/Q142339502
+United States Coast Guard,United States Coast Guard,USCGC Haddock,,366999661,,,,2002,,,26.5,,,,https://www.wikidata.org/wiki/Q142339505
+United States Coast Guard,United States Coast Guard,USCGC Sawfish,,366999615,,,,2004,,,26.5,,,,https://www.wikidata.org/wiki/Q142346463
+United States Coast Guard,United States Coast Guard,USCGC Razorbill,,366999706,,,,2001,,,26.5,,,,https://www.wikidata.org/wiki/Q142346464
+United States Coast Guard,United States Coast Guard,USCGC Pompano,,,,,,2001,,,26.5,,,,https://www.wikidata.org/wiki/Q142346467
+United States Coast Guard,United States Coast Guard,USCGC Pike,,366999650,,,,2005,,,26.5,,,,https://www.wikidata.org/wiki/Q142346469
+United States Coast Guard,United States Coast Guard,USCGC John Witherspoon,,,,,,2025,,,46.9,,,,https://www.wikidata.org/wiki/Q142526212
+United States Coast Guard,United States Coast Guard,USCGC Frederick Mann,,,,,,2026,,,46.9,,,,https://www.wikidata.org/wiki/Q142590686
+United States Coast Guard,United States Coast Guard,USCGC Jeffrey Palazzo,,,,,,2026,,,46.9,,,,https://www.wikidata.org/wiki/Q142594778
+United States Coast Guard,United States Coast Guard,USCGC Olivia Hooker,,,,,,2026,,,46.9,,,,https://www.wikidata.org/wiki/Q142617728
+United States Coast Guard,United States Coast Guard,USCGC Marvin Perrett,,,,,,2026,,,46.9,,,,https://www.wikidata.org/wiki/Q142653954
+United States Coast Guard,United States Coast Guard,CG 25357,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q143069027
+United States Coast Guard,United States Coast Guard,CG 25468,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q143069028
+United States Coast Guard,United States Coast Guard,CG 25469,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q143069029
+United States Coast Guard,United States Coast Guard,CG 25639,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q143069030
+United States Coast Guard,United States Coast Guard,CG 25657,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q143069032
+United States Coast Guard,United States Coast Guard,CG 25692,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q143069033
+United States Coast Guard,United States Coast Guard,CG 25695,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q143069034
+United States Coast Guard,United States Coast Guard,CG 25704,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q143069035
+United States Coast Guard,United States Coast Guard,CG 25728,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q143069037
+United States Coast Guard,United States Coast Guard,CG 25737,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q143069038
+United States Coast Guard,United States Coast Guard,CG 25838,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q143069039
+United States Coast Guard,United States Coast Guard,CG 29129,,369990129,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069041
+United States Coast Guard,United States Coast Guard,CG 29139,,369990139,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069042
+United States Coast Guard,United States Coast Guard,CG 29141,,,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069045
+United States Coast Guard,United States Coast Guard,CG 29202,,369990202,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069047
+United States Coast Guard,United States Coast Guard,CG 29211,,369990211,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069051
+United States Coast Guard,United States Coast Guard,CG 29215,,369990215,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069055
+United States Coast Guard,United States Coast Guard,CG 29221,,,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069059
+United States Coast Guard,United States Coast Guard,CG 29224,,369990224,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069062
+United States Coast Guard,United States Coast Guard,CG 29225,,,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069063
+United States Coast Guard,United States Coast Guard,CG 29226,,369990226,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069064
+United States Coast Guard,United States Coast Guard,CG 29227,,369990227,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069065
+United States Coast Guard,United States Coast Guard,CG 29247,,369990247,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069066
+United States Coast Guard,United States Coast Guard,CG 29265,,,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069068
+United States Coast Guard,United States Coast Guard,CG 29302,,369990302,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069069
+United States Coast Guard,United States Coast Guard,CG 29320,,369990320,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069070
+United States Coast Guard,United States Coast Guard,CG 29357,,,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069071
+United States Coast Guard,United States Coast Guard,CG 29358,,,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069072
+United States Coast Guard,United States Coast Guard,CG 29396,,369990396,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069073
+United States Coast Guard,United States Coast Guard,CG 29408,,369990408,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069074
+United States Coast Guard,United States Coast Guard,CG 29422,,369990422,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069075
+United States Coast Guard,United States Coast Guard,CG 29444,,,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069076
+United States Coast Guard,United States Coast Guard,CG 29446,,,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069078
+United States Coast Guard,United States Coast Guard,CG 29462,,,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069079
+United States Coast Guard,United States Coast Guard,CG 33122,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q143069080
+United States Coast Guard,United States Coast Guard,CG 33124,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q143069081
+United States Coast Guard,United States Coast Guard,CG 33135,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q143069082
+United States Coast Guard,United States Coast Guard,CG 33137,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q143069083
+United States Coast Guard,United States Coast Guard,CG 45606,,369493606,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069084
+United States Coast Guard,United States Coast Guard,CG 45610,,,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069085
+United States Coast Guard,United States Coast Guard,CG 45611,,,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069086
+United States Coast Guard,United States Coast Guard,CG 45623,,369990390,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069087
+United States Coast Guard,United States Coast Guard,CG 45644,,,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069088
+United States Coast Guard,United States Coast Guard,CG 45652,,369493652,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069089
+United States Coast Guard,United States Coast Guard,CG 45682,,369493682,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069090
+United States Coast Guard,United States Coast Guard,CG 45687,,369493687,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069091
+United States Coast Guard,United States Coast Guard,CG 45696,,369493696,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069092
+United States Coast Guard,United States Coast Guard,CG 45702,,369493702,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069093
+United States Coast Guard,United States Coast Guard,CG 45711,,369493711,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069094
+United States Coast Guard,United States Coast Guard,CG 45738,,369493738,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069095
+United States Coast Guard,United States Coast Guard,CG 45741,,,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069096
+United States Coast Guard,United States Coast Guard,CG 45743,,369493743,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069098
+United States Coast Guard,United States Coast Guard,CG 45748,,,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069099
+United States Coast Guard,United States Coast Guard,CG 45762,,369493762,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069100
+United States Coast Guard,United States Coast Guard,CG 45763,,369493763,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069101
+United States Coast Guard,United States Coast Guard,CG 47211,,369493136,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069102
+United States Coast Guard,United States Coast Guard,CG 47221,,366999532,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069103
+United States Coast Guard,United States Coast Guard,CG 47228,,,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069104
+United States Coast Guard,United States Coast Guard,CG 47246,,366999496,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069105
+United States Coast Guard,United States Coast Guard,CG 47247,,369493293,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069106
+United States Coast Guard,United States Coast Guard,CG 47261,,369493315,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069107
+United States Coast Guard,United States Coast Guard,CG 47270,,369493331,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069108
+United States Coast Guard,United States Coast Guard,CG 47277,,366999531,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069109
+United States Coast Guard,United States Coast Guard,CG 47282,,369493080,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069110
+United States Coast Guard,United States Coast Guard,CG 47291,,,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069111
+United States Coast Guard,United States Coast Guard,CG 47300,,369493332,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069112
+United States Coast Guard,United States Coast Guard,CG 47301,,,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069113
+United States Coast Guard,United States Coast Guard,CG 47305,,366999884,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069114
+United States Coast Guard,United States Coast Guard,CG 47309,,369493065,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069115
+United States Coast Guard,United States Coast Guard,CG 47315,,369493324,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069116
+United States Coast Guard,United States Coast Guard,CG 47316,,,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069118
+United States Coast Guard,United States Coast Guard,CG 47321,,369493166,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069119
+United States Coast Guard,United States Coast Guard,CG 47322,,366999472,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069120
+United States Coast Guard,United States Coast Guard,CG 49401,,,United States,,,,,,15.0,,,,https://www.wikidata.org/wiki/Q143069121
+United States Coast Guard,United States Coast Guard,CG 49403,,,United States,,,,,,15.0,,,,https://www.wikidata.org/wiki/Q143069122
+United States Coast Guard,United States Coast Guard,CG 49404,,,United States,,,,,,15.0,,,,https://www.wikidata.org/wiki/Q143069123
+United States Coast Guard,United States Coast Guard,CG 49413,,,United States,,,,,,15.0,,,,https://www.wikidata.org/wiki/Q143069124
+United States Coast Guard,United States Coast Guard,CG 55106,,,United States,,,,,,17.9,,,,https://www.wikidata.org/wiki/Q143069125
+United States Coast Guard,United States Coast Guard,CG 55107,,,United States,,,,,,17.9,,,,https://www.wikidata.org/wiki/Q143069126
+United States Coast Guard,United States Coast Guard,CG 55114,,,United States,,,,,,17.9,,,,https://www.wikidata.org/wiki/Q143069127
+United States Coast Guard,United States Coast Guard,CG 55117,,,United States,,,,,,17.9,,,,https://www.wikidata.org/wiki/Q143069129
+United States Coast Guard,United States Coast Guard,CG 255001,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q143069130
+United States Coast Guard,United States Coast Guard,CG 255002,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q143069131
+United States Coast Guard,United States Coast Guard,CG 255004,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q143069132
+United States Coast Guard,United States Coast Guard,CG 255021,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q143069133
+United States Coast Guard,United States Coast Guard,CG 255031,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q143069134
+United States Coast Guard,United States Coast Guard,CG 255091,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q143069136
+United States Coast Guard,United States Coast Guard,CG 255903,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q143069137
+United States Coast Guard,United States Coast Guard,CG 33120,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q143069139
+United States Coast Guard,United States Coast Guard,CG 33139,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q143069140
+United States Coast Guard,United States Coast Guard,CG 33142,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q143069142
+United States Coast Guard,United States Coast Guard,CG 47205,,,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069143
+United States Coast Guard,United States Coast Guard,CG 47257,,366999883,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069144
+United States Coast Guard,United States Coast Guard,CG 47278,,369493033,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069145
+United States Coast Guard,United States Coast Guard,USCGC Thunder Bay,,,United States,,,1985,,,42.7,,,,https://www.wikidata.org/wiki/Q143069154
+United States Coast Guard,United States Coast Guard,USCGC Muskingum,,366999515,United States,,,1965,,,22.9,,,,https://www.wikidata.org/wiki/Q143069157
+United States Coast Guard,United States Coast Guard,USCGC Chippewa,,366999517,United States,,,1965,,,22.9,,,,https://www.wikidata.org/wiki/Q143069161
+United States Coast Guard,United States Coast Guard,USCGC Kickapoo,,366999518,United States,,,1969,,,22.9,,,,https://www.wikidata.org/wiki/Q143069165
+United States Coast Guard,United States Coast Guard,USCGC Kanawha,,366999519,United States,,,1969,,,22.9,,,,https://www.wikidata.org/wiki/Q143069170
+United States Coast Guard,United States Coast Guard,USCGC Patoka,,366999520,United States,,,1970,,,22.9,,,,https://www.wikidata.org/wiki/Q143069172
+United States Coast Guard,United States Coast Guard,USCGC Chena,,366999521,United States,,,1970,,,22.9,,,,https://www.wikidata.org/wiki/Q143069173
+United States Coast Guard,United States Coast Guard,USCGC Hudson,,366999791,United States,,,1976,,,48.8,,,,https://www.wikidata.org/wiki/Q143069174
+United States Coast Guard,United States Coast Guard,USCGC Kennebec,,366999642,United States,,,1977,,,48.8,,,,https://www.wikidata.org/wiki/Q143069175
+United States Coast Guard,United States Coast Guard,USCGC Buckthorn,,366999529,United States,,,1964,,,30.5,,,,https://www.wikidata.org/wiki/Q143069178
+United States Coast Guard,United States Coast Guard,CG 29102,,369990102,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069179
+United States Coast Guard,United States Coast Guard,CG 29104,,369990104,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069180
+United States Coast Guard,United States Coast Guard,CG 29107,,369990107,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069181
+United States Coast Guard,United States Coast Guard,CG 29109,,369990109,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069182
+United States Coast Guard,United States Coast Guard,CG 29110,,369990110,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069184
+United States Coast Guard,United States Coast Guard,CG 29111,,369990111,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069185
+United States Coast Guard,United States Coast Guard,CG 29115,,369990115,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069186
+United States Coast Guard,United States Coast Guard,CG 29116,,369990116,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069189
+United States Coast Guard,United States Coast Guard,CG 29117,,369990117,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069190
+United States Coast Guard,United States Coast Guard,CG 29118,,369990118,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069192
+United States Coast Guard,United States Coast Guard,CG 29119,,369990119,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069195
+United States Coast Guard,United States Coast Guard,CG 29120,,369990120,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069199
+United States Coast Guard,United States Coast Guard,CG 29121,,369990121,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069203
+United States Coast Guard,United States Coast Guard,CG 29124,,369990124,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069207
+United States Coast Guard,United States Coast Guard,CG 29126,,369990126,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069209
+United States Coast Guard,United States Coast Guard,CG 29127,,369990127,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069211
+United States Coast Guard,United States Coast Guard,CG 29132,,369990132,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069212
+United States Coast Guard,United States Coast Guard,CG 29133,,369990133,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069213
+United States Coast Guard,United States Coast Guard,CG 29134,,369493174,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069214
+United States Coast Guard,United States Coast Guard,CG 29136,,369990136,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069216
+United States Coast Guard,United States Coast Guard,CG 29137,,369990137,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069217
+United States Coast Guard,United States Coast Guard,CG 29138,,369990138,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069218
+United States Coast Guard,United States Coast Guard,CG 29140,,369990140,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069219
+United States Coast Guard,United States Coast Guard,CG 29143,,369990143,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069221
+United States Coast Guard,United States Coast Guard,CG 29144,,369990144,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069223
+United States Coast Guard,United States Coast Guard,CG 29145,,369990145,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069224
+United States Coast Guard,United States Coast Guard,CG 29150,,369990150,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069226
+United States Coast Guard,United States Coast Guard,CG 29152,,369990152,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069227
+United States Coast Guard,United States Coast Guard,CG 29155,,369990155,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069229
+United States Coast Guard,United States Coast Guard,CG 29156,,369990156,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069230
+United States Coast Guard,United States Coast Guard,CG 29157,,369990157,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069231
+United States Coast Guard,United States Coast Guard,CG 29159,,369990159,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069232
+United States Coast Guard,United States Coast Guard,CG 29161,,369990161,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069234
+United States Coast Guard,United States Coast Guard,CG 29163,,369990163,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069236
+United States Coast Guard,United States Coast Guard,CG 29164,,369980164,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069237
+United States Coast Guard,United States Coast Guard,CG 29166,,369990166,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069238
+United States Coast Guard,United States Coast Guard,CG 29167,,369990167,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069239
+United States Coast Guard,United States Coast Guard,CG 29168,,369990168,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069240
+United States Coast Guard,United States Coast Guard,CG 29169,,369990169,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069242
+United States Coast Guard,United States Coast Guard,CG 29171,,369990171,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069243
+United States Coast Guard,United States Coast Guard,CG 29172,,369990172,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069245
+United States Coast Guard,United States Coast Guard,CG 29173,,369990173,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069246
+United States Coast Guard,United States Coast Guard,CG 29175,,369990175,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069248
+United States Coast Guard,United States Coast Guard,CG 29181,,369990181,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069250
+United States Coast Guard,United States Coast Guard,CG 29182,,369990182,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069254
+United States Coast Guard,United States Coast Guard,CG 29183,,369990183,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069258
+United States Coast Guard,United States Coast Guard,CG 29184,,369990184,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069262
+United States Coast Guard,United States Coast Guard,CG 29185,,369990185,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069266
+United States Coast Guard,United States Coast Guard,CG 29186,,369990186,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069271
+United States Coast Guard,United States Coast Guard,CG 29187,,369990187,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069275
+United States Coast Guard,United States Coast Guard,CG 29189,,369990189,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069279
+United States Coast Guard,United States Coast Guard,CG 29190,,369990190,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069283
+United States Coast Guard,United States Coast Guard,CG 29191,,369990191,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069287
+United States Coast Guard,United States Coast Guard,CG 29192,,369990192,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069291
+United States Coast Guard,United States Coast Guard,CG 29195,,369990195,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069296
+United States Coast Guard,United States Coast Guard,CG 29198,,369990198,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069300
+United States Coast Guard,United States Coast Guard,CG 29199,,369990199,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069303
+United States Coast Guard,United States Coast Guard,CG 29201,,369990201,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069308
+United States Coast Guard,United States Coast Guard,CG 29203,,369990203,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069312
+United States Coast Guard,United States Coast Guard,CG 29204,,369990204,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069316
+United States Coast Guard,United States Coast Guard,CG 29205,,369990205,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069317
+United States Coast Guard,United States Coast Guard,CG 29208,,369990208,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069319
+United States Coast Guard,United States Coast Guard,CG 29209,,369990209,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069320
+United States Coast Guard,United States Coast Guard,CG 29212,,369990212,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069322
+United States Coast Guard,United States Coast Guard,CG 29213,,369990213,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069324
+United States Coast Guard,United States Coast Guard,CG 29214,,369990214,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069325
+United States Coast Guard,United States Coast Guard,CG 29219,,369990219,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069330
+United States Coast Guard,United States Coast Guard,CG 29228,,369990228,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069332
+United States Coast Guard,United States Coast Guard,CG 29229,,369990229,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069336
+United States Coast Guard,United States Coast Guard,CG 29230,,369990230,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069339
+United States Coast Guard,United States Coast Guard,CG 29232,,369990232,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069343
+United States Coast Guard,United States Coast Guard,CG 29233,,369990233,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069347
+United States Coast Guard,United States Coast Guard,CG 29235,,369990235,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069352
+United States Coast Guard,United States Coast Guard,CG 29236,,369990236,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069353
+United States Coast Guard,United States Coast Guard,CG 29241,,369990241,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069354
+United States Coast Guard,United States Coast Guard,CG 29242,,369990242,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069355
+United States Coast Guard,United States Coast Guard,CG 29244,,369990244,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069357
+United States Coast Guard,United States Coast Guard,CG 29245,,369990245,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069358
+United States Coast Guard,United States Coast Guard,CG 29246,,369990246,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069359
+United States Coast Guard,United States Coast Guard,CG 29249,,369990249,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069361
+United States Coast Guard,United States Coast Guard,CG 29250,,369990250,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069362
+United States Coast Guard,United States Coast Guard,CG 29251,,369990251,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069363
+United States Coast Guard,United States Coast Guard,CG 29252,,369990252,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069366
+United States Coast Guard,United States Coast Guard,CG 29253,,369990253,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069370
+United States Coast Guard,United States Coast Guard,CG 29254,,369990254,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069373
+United States Coast Guard,United States Coast Guard,CG 29255,,369990255,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069374
+United States Coast Guard,United States Coast Guard,CG 29257,,369990257,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069375
+United States Coast Guard,United States Coast Guard,CG 29258,,369990258,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069376
+United States Coast Guard,United States Coast Guard,CG 29260,,369990260,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069378
+United States Coast Guard,United States Coast Guard,CG 29261,,369990261,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069379
+United States Coast Guard,United States Coast Guard,CG 29262,,369990262,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069380
+United States Coast Guard,United States Coast Guard,CG 29264,,369990264,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069381
+United States Coast Guard,United States Coast Guard,CG 29268,,369990268,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069382
+United States Coast Guard,United States Coast Guard,CG 29270,,369990270,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069384
+United States Coast Guard,United States Coast Guard,CG 29271,,369990271,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069385
+United States Coast Guard,United States Coast Guard,CG 29272,,369990272,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069386
+United States Coast Guard,United States Coast Guard,CG 29273,,369990273,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069387
+United States Coast Guard,United States Coast Guard,CG 29274,,369990274,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069388
+United States Coast Guard,United States Coast Guard,CG 29275,,369990275,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069390
+United States Coast Guard,United States Coast Guard,CG 29276,,369990276,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069391
+United States Coast Guard,United States Coast Guard,CG 29277,,369990277,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069392
+United States Coast Guard,United States Coast Guard,CG 29278,,369990278,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069393
+United States Coast Guard,United States Coast Guard,CG 29279,,369990279,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069394
+United States Coast Guard,United States Coast Guard,CG 29280,,369990280,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069396
+United States Coast Guard,United States Coast Guard,CG 29281,,369990281,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069397
+United States Coast Guard,United States Coast Guard,CG 29285,,369990285,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069398
+United States Coast Guard,United States Coast Guard,CG 29286,,369990286,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069401
+United States Coast Guard,United States Coast Guard,CG 29287,,369990287,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069403
+United States Coast Guard,United States Coast Guard,CG 29291,,369990291,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069405
+United States Coast Guard,United States Coast Guard,CG 29293,,369990293,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069408
+United States Coast Guard,United States Coast Guard,CG 29294,,369990294,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069412
+United States Coast Guard,United States Coast Guard,CG 29295,,369990295,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069417
+United States Coast Guard,United States Coast Guard,CG 29296,,369990296,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069421
+United States Coast Guard,United States Coast Guard,CG 29297,,369990297,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069425
+United States Coast Guard,United States Coast Guard,CG 29298,,369990298,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069429
+United States Coast Guard,United States Coast Guard,CG 29299,,369990299,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069431
+United States Coast Guard,United States Coast Guard,CG 29300,,369990300,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069435
+United States Coast Guard,United States Coast Guard,CG 29301,,369990301,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069439
+United States Coast Guard,United States Coast Guard,CG 29303,,369990303,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069444
+United States Coast Guard,United States Coast Guard,CG 29305,,369990305,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069448
+United States Coast Guard,United States Coast Guard,CG 29306,,369990306,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069452
+United States Coast Guard,United States Coast Guard,CG 29307,,369990307,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069455
+United States Coast Guard,United States Coast Guard,CG 29309,,369990309,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069459
+United States Coast Guard,United States Coast Guard,CG 29310,,369990310,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069463
+United States Coast Guard,United States Coast Guard,CG 29311,,369990311,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069467
+United States Coast Guard,United States Coast Guard,CG 29312,,369990312,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069470
+United States Coast Guard,United States Coast Guard,CG 29313,,369990313,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069474
+United States Coast Guard,United States Coast Guard,CG 29314,,369990314,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069478
+United States Coast Guard,United States Coast Guard,CG 29315,,369990315,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069482
+United States Coast Guard,United States Coast Guard,CG 29316,,369990316,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069483
+United States Coast Guard,United States Coast Guard,CG 29317,,369990317,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069484
+United States Coast Guard,United States Coast Guard,CG 29318,,369990318,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069485
+United States Coast Guard,United States Coast Guard,CG 29319,,369990319,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069486
+United States Coast Guard,United States Coast Guard,CG 29321,,369990321,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069488
+United States Coast Guard,United States Coast Guard,CG 29322,,369990322,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069489
+United States Coast Guard,United States Coast Guard,CG 29323,,369990323,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069490
+United States Coast Guard,United States Coast Guard,CG 29326,,369990326,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069491
+United States Coast Guard,United States Coast Guard,CG 29327,,369990327,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069492
+United States Coast Guard,United States Coast Guard,CG 29328,,369990328,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069494
+United States Coast Guard,United States Coast Guard,CG 29329,,369990329,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069495
+United States Coast Guard,United States Coast Guard,CG 29330,,369990330,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069496
+United States Coast Guard,United States Coast Guard,CG 29331,,369990331,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069498
+United States Coast Guard,United States Coast Guard,CG 29332,,369990332,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069500
+United States Coast Guard,United States Coast Guard,CG 29333,,369990333,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069501
+United States Coast Guard,United States Coast Guard,CG 29334,,369990334,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069502
+United States Coast Guard,United States Coast Guard,CG 29336,,369990336,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069503
+United States Coast Guard,United States Coast Guard,CG 29337,,369990337,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069504
+United States Coast Guard,United States Coast Guard,CG 29338,,369990338,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069506
+United States Coast Guard,United States Coast Guard,CG 29342,,369990342,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069507
+United States Coast Guard,United States Coast Guard,CG 29343,,369990343,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069508
+United States Coast Guard,United States Coast Guard,CG 29347,,369990347,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069509
+United States Coast Guard,United States Coast Guard,CG 29348,,369990348,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069510
+United States Coast Guard,United States Coast Guard,CG 29349,,369990349,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069511
+United States Coast Guard,United States Coast Guard,CG 29350,,369990350,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069512
+United States Coast Guard,United States Coast Guard,CG 29354,,369990354,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069513
+United States Coast Guard,United States Coast Guard,CG 29356,,369990356,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069514
+United States Coast Guard,United States Coast Guard,CG 29359,,369990359,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069516
+United States Coast Guard,United States Coast Guard,CG 29361,,369990361,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069517
+United States Coast Guard,United States Coast Guard,CG 29362,,369990362,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069518
+United States Coast Guard,United States Coast Guard,CG 29363,,369990363,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069519
+United States Coast Guard,United States Coast Guard,CG 29364,,369990364,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069520
+United States Coast Guard,United States Coast Guard,CG 29365,,369990365,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069521
+United States Coast Guard,United States Coast Guard,CG 29367,,369990367,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069522
+United States Coast Guard,United States Coast Guard,CG 29368,,369990368,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069523
+United States Coast Guard,United States Coast Guard,CG 29370,,369990370,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069524
+United States Coast Guard,United States Coast Guard,CG 29372,,369990372,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069525
+United States Coast Guard,United States Coast Guard,CG 29373,,369990373,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069527
+United States Coast Guard,United States Coast Guard,CG 29374,,369990374,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069528
+United States Coast Guard,United States Coast Guard,CG 29375,,369990375,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069529
+United States Coast Guard,United States Coast Guard,CG 29376,,369990376,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069530
+United States Coast Guard,United States Coast Guard,CG 29378,,369990378,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069531
+United States Coast Guard,United States Coast Guard,CG 29379,,369990379,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069533
+United States Coast Guard,United States Coast Guard,CG 29380,,369990380,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069534
+United States Coast Guard,United States Coast Guard,CG 29381,,369990381,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069535
+United States Coast Guard,United States Coast Guard,CG 29384,,369990384,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069537
+United States Coast Guard,United States Coast Guard,CG 29386,,369990386,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069539
+United States Coast Guard,United States Coast Guard,CG 29387,,369990387,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069541
+United States Coast Guard,United States Coast Guard,CG 29388,,369990388,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069543
+United States Coast Guard,United States Coast Guard,CG 29391,,369990391,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069547
+United States Coast Guard,United States Coast Guard,CG 29393,,369990393,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069550
+United States Coast Guard,United States Coast Guard,CG 29398,,369990398,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069554
+United States Coast Guard,United States Coast Guard,CG 29399,,369990399,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069558
+United States Coast Guard,United States Coast Guard,CG 29400,,369990400,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069562
+United States Coast Guard,United States Coast Guard,CG 29402,,369990402,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069566
+United States Coast Guard,United States Coast Guard,CG 29403,,369990403,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069570
+United States Coast Guard,United States Coast Guard,CG 29406,,369990406,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069574
+United States Coast Guard,United States Coast Guard,CG 29407,,,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069576
+United States Coast Guard,United States Coast Guard,CG 29409,,369990409,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069577
+United States Coast Guard,United States Coast Guard,CG 29411,,369990411,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069578
+United States Coast Guard,United States Coast Guard,CG 29413,,369990413,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069579
+United States Coast Guard,United States Coast Guard,CG 29414,,369990414,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069581
+United States Coast Guard,United States Coast Guard,CG 29419,,369990419,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069582
+United States Coast Guard,United States Coast Guard,CG 29420,,369990420,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069583
+United States Coast Guard,United States Coast Guard,CG 29421,,369990421,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069584
+United States Coast Guard,United States Coast Guard,CG 29423,,369990423,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069585
+United States Coast Guard,United States Coast Guard,CG 29424,,369990424,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069587
+United States Coast Guard,United States Coast Guard,CG 29426,,369990426,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069588
+United States Coast Guard,United States Coast Guard,CG 29427,,369990427,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069589
+United States Coast Guard,United States Coast Guard,CG 29428,,369990428,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069591
+United States Coast Guard,United States Coast Guard,CG 29429,,369990429,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069593
+United States Coast Guard,United States Coast Guard,CG 29434,,369990434,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069595
+United States Coast Guard,United States Coast Guard,CG 29435,,369990435,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069597
+United States Coast Guard,United States Coast Guard,CG 29437,,369990437,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069598
+United States Coast Guard,United States Coast Guard,CG 29438,,369990438,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069599
+United States Coast Guard,United States Coast Guard,CG 29439,,369990439,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069600
+United States Coast Guard,United States Coast Guard,CG 29441,,369990441,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069601
+United States Coast Guard,United States Coast Guard,CG 29442,,369990442,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069603
+United States Coast Guard,United States Coast Guard,CG 29445,,369990445,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069604
+United States Coast Guard,United States Coast Guard,CG 29448,,369990448,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069605
+United States Coast Guard,United States Coast Guard,CG 29450,,369990450,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069606
+United States Coast Guard,United States Coast Guard,CG 29451,,369990451,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069607
+United States Coast Guard,United States Coast Guard,CG 29452,,369990452,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069608
+United States Coast Guard,United States Coast Guard,CG 29453,,369990453,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069609
+United States Coast Guard,United States Coast Guard,CG 29454,,369990454,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069610
+United States Coast Guard,United States Coast Guard,CG 29456,,369990456,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069611
+United States Coast Guard,United States Coast Guard,CG 29457,,369990457,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069612
+United States Coast Guard,United States Coast Guard,CG 29458,,369990458,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069614
+United States Coast Guard,United States Coast Guard,CG 29460,,369990460,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069615
+United States Coast Guard,United States Coast Guard,CG 29463,,369999463,United States,,,,,,9.7,,,,https://www.wikidata.org/wiki/Q143069616
+United States Coast Guard,United States Coast Guard,CG 33154,,369493454,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q143069617
+United States Coast Guard,United States Coast Guard,CG 45601,,369493601,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069618
+United States Coast Guard,United States Coast Guard,CG 45602,,369493602,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069619
+United States Coast Guard,United States Coast Guard,CG 45603,,369493603,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069620
+United States Coast Guard,United States Coast Guard,CG 45604,,369493604,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069621
+United States Coast Guard,United States Coast Guard,CG 45605,,369493605,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069622
+United States Coast Guard,United States Coast Guard,CG 45608,,369493708,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069624
+United States Coast Guard,United States Coast Guard,CG 45613,,369493613,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069625
+United States Coast Guard,United States Coast Guard,CG 45614,,369493614,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069626
+United States Coast Guard,United States Coast Guard,CG 45615,,369493615,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069627
+United States Coast Guard,United States Coast Guard,CG 45617,,369493617,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069628
+United States Coast Guard,United States Coast Guard,CG 45618,,369493618,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069630
+United States Coast Guard,United States Coast Guard,CG 45621,,369493621,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069631
+United States Coast Guard,United States Coast Guard,CG 45622,,369493622,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069632
+United States Coast Guard,United States Coast Guard,CG 45624,,369493624,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069634
+United States Coast Guard,United States Coast Guard,CG 45626,,369493626,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069636
+United States Coast Guard,United States Coast Guard,CG 45627,,369493627,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069638
+United States Coast Guard,United States Coast Guard,CG 45629,,369493629,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069641
+United States Coast Guard,United States Coast Guard,CG 45630,,369493630,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069644
+United States Coast Guard,United States Coast Guard,CG 45632,,369493632,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069649
+United States Coast Guard,United States Coast Guard,CG 45634,,369493634,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069654
+United States Coast Guard,United States Coast Guard,CG 45636,,369493636,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069660
+United States Coast Guard,United States Coast Guard,CG 45637,,369493637,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069665
+United States Coast Guard,United States Coast Guard,CG 45638,,369493638,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069670
+United States Coast Guard,United States Coast Guard,CG 45639,,369493639,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069676
+United States Coast Guard,United States Coast Guard,CG 45643,,369493643,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069678
+United States Coast Guard,United States Coast Guard,CG 45645,,369493645,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069679
+United States Coast Guard,United States Coast Guard,CG 45646,,369493646,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069681
+United States Coast Guard,United States Coast Guard,CG 45647,,369493647,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069682
+United States Coast Guard,United States Coast Guard,CG 45648,,369493648,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069683
+United States Coast Guard,United States Coast Guard,CG 45649,,369493649,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069684
+United States Coast Guard,United States Coast Guard,CG 45653,,369493653,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069685
+United States Coast Guard,United States Coast Guard,CG 45656,,369493656,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069687
+United States Coast Guard,United States Coast Guard,CG 45657,,369493657,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069689
+United States Coast Guard,United States Coast Guard,CG 45661,,369493661,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069691
+United States Coast Guard,United States Coast Guard,CG 45662,,369493662,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069692
+United States Coast Guard,United States Coast Guard,CG 45664,,369493664,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069694
+United States Coast Guard,United States Coast Guard,CG 45665,,369493665,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069696
+United States Coast Guard,United States Coast Guard,CG 45666,,369493666,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069700
+United States Coast Guard,United States Coast Guard,CG 45667,,369493667,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069704
+United States Coast Guard,United States Coast Guard,CG 45669,,369493669,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069708
+United States Coast Guard,United States Coast Guard,CG 45671,,369493671,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069709
+United States Coast Guard,United States Coast Guard,CG 45673,,369493673,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069710
+United States Coast Guard,United States Coast Guard,CG 45674,,369493674,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069713
+United States Coast Guard,United States Coast Guard,CG 45675,,369493675,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069717
+United States Coast Guard,United States Coast Guard,CG 45676,,369493676,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069718
+United States Coast Guard,United States Coast Guard,CG 45677,,369493677,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069719
+United States Coast Guard,United States Coast Guard,CG 45678,,369493678,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069720
+United States Coast Guard,United States Coast Guard,CG 45680,,369493680,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069721
+United States Coast Guard,United States Coast Guard,CG 45684,,369493684,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069723
+United States Coast Guard,United States Coast Guard,CG 45685,,369493685,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069724
+United States Coast Guard,United States Coast Guard,CG 45688,,369493688,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069725
+United States Coast Guard,United States Coast Guard,CG 45690,,369493690,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069726
+United States Coast Guard,United States Coast Guard,CG 45691,,369493691,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069727
+United States Coast Guard,United States Coast Guard,CG 45692,,369493692,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069728
+United States Coast Guard,United States Coast Guard,CG 45693,,369493693,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069729
+United States Coast Guard,United States Coast Guard,CG 45694,,369493694,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069730
+United States Coast Guard,United States Coast Guard,CG 45695,,369493695,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069732
+United States Coast Guard,United States Coast Guard,CG 45697,,369493697,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069734
+United States Coast Guard,United States Coast Guard,CG 45698,,369493698,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069735
+United States Coast Guard,United States Coast Guard,CG 45699,,369493699,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069736
+United States Coast Guard,United States Coast Guard,CG 45700,,369493147,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069737
+United States Coast Guard,United States Coast Guard,CG 45703,,369493703,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069738
+United States Coast Guard,United States Coast Guard,CG 45704,,369493704,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069739
+United States Coast Guard,United States Coast Guard,CG 45705,,369493705,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069740
+United States Coast Guard,United States Coast Guard,CG 45707,,369493707,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069741
+United States Coast Guard,United States Coast Guard,CG 45709,,369493709,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069742
+United States Coast Guard,United States Coast Guard,CG 45710,,369493710,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069743
+United States Coast Guard,United States Coast Guard,CG 45712,,369493712,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069745
+United States Coast Guard,United States Coast Guard,CG 45713,,369493713,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069746
+United States Coast Guard,United States Coast Guard,CG 45716,,369493716,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069748
+United States Coast Guard,United States Coast Guard,CG 45719,,369493719,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069749
+United States Coast Guard,United States Coast Guard,CG 45720,,369493720,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069750
+United States Coast Guard,United States Coast Guard,CG 45721,,369493721,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069752
+United States Coast Guard,United States Coast Guard,CG 45724,,369493724,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069753
+United States Coast Guard,United States Coast Guard,CG 45725,,369493725,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069754
+United States Coast Guard,United States Coast Guard,CG 45727,,369493727,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069756
+United States Coast Guard,United States Coast Guard,CG 45730,,369493730,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069758
+United States Coast Guard,United States Coast Guard,CG 45731,,369493731,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069760
+United States Coast Guard,United States Coast Guard,CG 45732,,369493832,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069762
+United States Coast Guard,United States Coast Guard,CG 45733,,369493733,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069766
+United States Coast Guard,United States Coast Guard,CG 45734,,369493734,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069770
+United States Coast Guard,United States Coast Guard,CG 45737,,369493737,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069774
+United States Coast Guard,United States Coast Guard,CG 45742,,369493742,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069778
+United States Coast Guard,United States Coast Guard,CG 45744,,369493744,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069782
+United States Coast Guard,United States Coast Guard,CG 45746,,369493746,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069786
+United States Coast Guard,United States Coast Guard,CG 45747,,369493747,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069789
+United States Coast Guard,United States Coast Guard,CG 45749,,369493749,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069792
+United States Coast Guard,United States Coast Guard,CG 45752,,369493752,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069793
+United States Coast Guard,United States Coast Guard,CG 45753,,369493277,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069794
+United States Coast Guard,United States Coast Guard,CG 45754,,369493754,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069795
+United States Coast Guard,United States Coast Guard,CG 45757,,369493757,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069796
+United States Coast Guard,United States Coast Guard,CG 45758,,369493758,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069798
+United States Coast Guard,United States Coast Guard,CG 45759,,369493759,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069800
+United States Coast Guard,United States Coast Guard,CG 45764,,369493764,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069801
+United States Coast Guard,United States Coast Guard,CG 45765,,369493765,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069802
+United States Coast Guard,United States Coast Guard,CG 45766,,369493766,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069803
+United States Coast Guard,United States Coast Guard,CG 45767,,369493767,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069805
+United States Coast Guard,United States Coast Guard,CG 45768,,369493768,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069806
+United States Coast Guard,United States Coast Guard,CG 45769,,369493769,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069807
+United States Coast Guard,United States Coast Guard,CG 45773,,369493773,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069809
+United States Coast Guard,United States Coast Guard,CG 45774,,369493774,United States,,,,,,13.6,,,,https://www.wikidata.org/wiki/Q143069811
+United States Coast Guard,United States Coast Guard,CG 47206,,369493412,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069813
+United States Coast Guard,United States Coast Guard,CG 47207,,369493007,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069816
+United States Coast Guard,United States Coast Guard,CG 47208,,369493023,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069820
+United States Coast Guard,United States Coast Guard,CG 47209,,366999464,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069824
+United States Coast Guard,United States Coast Guard,CG 47210,,369493011,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069827
+United States Coast Guard,United States Coast Guard,CG 47212,,369493290,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069832
+United States Coast Guard,United States Coast Guard,CG 47213,,369493413,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069836
+United States Coast Guard,United States Coast Guard,CG 47214,,369493076,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069839
+United States Coast Guard,United States Coast Guard,CG 47215,,369493414,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069840
+United States Coast Guard,United States Coast Guard,CG 47216,,369493014,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069841
+United States Coast Guard,United States Coast Guard,CG 47217,,369493291,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069842
+United States Coast Guard,United States Coast Guard,CG 47218,,369493026,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069843
+United States Coast Guard,United States Coast Guard,CG 47219,,366999634,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069845
+United States Coast Guard,United States Coast Guard,CG 47220,,366999569,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069846
+United States Coast Guard,United States Coast Guard,CG 47222,,366999576,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069847
+United States Coast Guard,United States Coast Guard,CG 47223,,369493024,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069848
+United States Coast Guard,United States Coast Guard,CG 47224,,366999887,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069849
+United States Coast Guard,United States Coast Guard,CG 47225,,366999914,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069850
+United States Coast Guard,United States Coast Guard,CG 47226,,366999563,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069852
+United States Coast Guard,United States Coast Guard,CG 47227,,366999763,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069853
+United States Coast Guard,United States Coast Guard,CG 47229,,369493027,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069854
+United States Coast Guard,United States Coast Guard,CG 47230,,369493143,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069856
+United States Coast Guard,United States Coast Guard,CG 47231,,366999858,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069857
+United States Coast Guard,United States Coast Guard,CG 47232,,369493415,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069858
+United States Coast Guard,United States Coast Guard,CG 47234,,369493020,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069859
+United States Coast Guard,United States Coast Guard,CG 47235,,369493021,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069860
+United States Coast Guard,United States Coast Guard,CG 47236,,369493101,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069861
+United States Coast Guard,United States Coast Guard,CG 47237,,369493017,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069862
+United States Coast Guard,United States Coast Guard,CG 47238,,366999723,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069863
+United States Coast Guard,United States Coast Guard,CG 47239,,369493015,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069864
+United States Coast Guard,United States Coast Guard,CG 47240,,366999466,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069865
+United States Coast Guard,United States Coast Guard,CG 47242,,366999931,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069867
+United States Coast Guard,United States Coast Guard,CG 47243,,369493103,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069870
+United States Coast Guard,United States Coast Guard,CG 47244,,369493129,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069871
+United States Coast Guard,United States Coast Guard,CG 47245,,366999891,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069872
+United States Coast Guard,United States Coast Guard,CG 47248,,369493006,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069873
+United States Coast Guard,United States Coast Guard,CG 47250,,366999727,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069875
+United States Coast Guard,United States Coast Guard,CG 47252,,369493018,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069876
+United States Coast Guard,United States Coast Guard,CG 47253,,366999836,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069878
+United States Coast Guard,United States Coast Guard,CG 47255,,366999623,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069879
+United States Coast Guard,United States Coast Guard,CG 47256,,369493179,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069881
+United States Coast Guard,United States Coast Guard,CG 47258,,369493126,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069884
+United States Coast Guard,United States Coast Guard,CG 47259,,366999597,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069887
+United States Coast Guard,United States Coast Guard,CG 47260,,369493311,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069890
+United States Coast Guard,United States Coast Guard,CG 47262,,366999919,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069894
+United States Coast Guard,United States Coast Guard,CG 47266,,369493029,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069898
+United States Coast Guard,United States Coast Guard,CG 47267,,366999892,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069903
+United States Coast Guard,United States Coast Guard,CG 47269,,366999757,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069907
+United States Coast Guard,United States Coast Guard,CG 47271,,369493294,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069911
+United States Coast Guard,United States Coast Guard,CG 47272,,369493032,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069914
+United States Coast Guard,United States Coast Guard,CG 47273,,369493067,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069915
+United States Coast Guard,United States Coast Guard,CG 47274,,369493093,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069916
+United States Coast Guard,United States Coast Guard,CG 47280,,366999859,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069917
+United States Coast Guard,United States Coast Guard,CG 47281,,369493056,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069918
+United States Coast Guard,United States Coast Guard,CG 47284,,366999922,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069921
+United States Coast Guard,United States Coast Guard,CG 47286,,369493061,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069922
+United States Coast Guard,United States Coast Guard,CG 47287,,369493144,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069923
+United States Coast Guard,United States Coast Guard,CG 47288,,369493057,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069924
+United States Coast Guard,United States Coast Guard,CG 47290,,369493050,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069925
+United States Coast Guard,United States Coast Guard,CG 47293,,369493171,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069928
+United States Coast Guard,United States Coast Guard,CG 47295,,369493013,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069929
+United States Coast Guard,United States Coast Guard,CG 47296,,369493416,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069930
+United States Coast Guard,United States Coast Guard,CG 47297,,369493321,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069932
+United States Coast Guard,United States Coast Guard,CG 47298,,369493096,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069934
+United States Coast Guard,United States Coast Guard,CG 47299,,369493046,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069936
+United States Coast Guard,United States Coast Guard,CG 47302,,366999917,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069939
+United States Coast Guard,United States Coast Guard,CG 47303,,366999471,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069943
+United States Coast Guard,United States Coast Guard,CG 47304,,366999915,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069946
+United States Coast Guard,United States Coast Guard,CG 47306,,366999624,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069951
+United States Coast Guard,United States Coast Guard,CG 47307,,366999758,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069955
+United States Coast Guard,United States Coast Guard,CG 47308,,369493130,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069959
+United States Coast Guard,United States Coast Guard,CG 47310,,366999819,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069962
+United States Coast Guard,United States Coast Guard,CG 47311,,369493104,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069963
+United States Coast Guard,United States Coast Guard,CG 47313,,369493304,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069964
+United States Coast Guard,United States Coast Guard,CG 47314,,366999764,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069965
+United States Coast Guard,United States Coast Guard,CG 47317,,369493300,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069966
+United States Coast Guard,United States Coast Guard,CG 47318,,369493189,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069968
+United States Coast Guard,United States Coast Guard,CG 47319,,366999837,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069969
+United States Coast Guard,United States Coast Guard,CG 47320,,369493190,United States,,,,,,14.9,,,,https://www.wikidata.org/wiki/Q143069970
+United States Coast Guard,United States Coast Guard,CG 49409,,369494409,United States,,,,,,15.0,,,,https://www.wikidata.org/wiki/Q143069971
+United States Coast Guard,United States Coast Guard,CG 49423,,369494423,United States,,,,,,15.0,,,,https://www.wikidata.org/wiki/Q143069972
+United States Coast Guard,United States Coast Guard,USCGC Capstan,,,United States,,,1961,,,19.8,,,,https://www.wikidata.org/wiki/Q143070024
+United States Coast Guard,United States Coast Guard,USCGC Chock,,,United States,,,1962,,,19.8,,,,https://www.wikidata.org/wiki/Q143070025
+United States Coast Guard,United States Coast Guard,USCGC Tackle,,366999528,United States,,,1962,,,19.8,,,,https://www.wikidata.org/wiki/Q143070027
+United States Coast Guard,United States Coast Guard,USCGC Towline,,,United States,,,1962,,,19.8,,,,https://www.wikidata.org/wiki/Q143070029
+United States Coast Guard,United States Coast Guard,USCGC Bridle,,366999971,United States,,,1963,,,19.8,,,,https://www.wikidata.org/wiki/Q143070031
+United States Coast Guard,United States Coast Guard,USCGC Pendant,,,United States,,,1963,,,19.8,,,,https://www.wikidata.org/wiki/Q143070034
+United States Coast Guard,United States Coast Guard,USCGC Shackle,,,United States,,,1963,,,19.8,,,,https://www.wikidata.org/wiki/Q143070036
+United States Coast Guard,United States Coast Guard,USCGC Hawser,,366999973,United States,,,1963,,,19.8,,,,https://www.wikidata.org/wiki/Q143070040
+United States Coast Guard,United States Coast Guard,USCGC Line,,,United States,,,1963,,,19.8,,,,https://www.wikidata.org/wiki/Q143070044
+United States Coast Guard,United States Coast Guard,USCGC Wire,,,United States,,,1963,,,19.8,,,,https://www.wikidata.org/wiki/Q143070048
+United States Coast Guard,United States Coast Guard,USCGC Cleat,,,United States,,,1967,,,19.8,,,,https://www.wikidata.org/wiki/Q143070052
+United States Coast Guard,United States Coast Guard,USCGC Cimarron,,366999644,United States,,,1960,,,19.8,,,,https://www.wikidata.org/wiki/Q143070056
+United States Coast Guard,United States Coast Guard,USCGC Obion,,,United States,,,1962,,,19.8,,,,https://www.wikidata.org/wiki/Q143070059
+United States Coast Guard,United States Coast Guard,USCGC Scioto,,366999504,United States,,,1962,,,19.8,,,,https://www.wikidata.org/wiki/Q143070063
+United States Coast Guard,United States Coast Guard,USCGC Osage,,,United States,,,1962,,,19.8,,,,https://www.wikidata.org/wiki/Q143070068
+United States Coast Guard,United States Coast Guard,USCGC Sangamon,,366999506,United States,,,1962,,,19.8,,,,https://www.wikidata.org/wiki/Q143070069
+United States Coast Guard,United States Coast Guard,USCGC Bayberry,,,United States,,,1954,,,19.8,,,,https://www.wikidata.org/wiki/Q143070071
+United States Coast Guard,United States Coast Guard,USCGC Blackberry,,,United States,,,1946,,,19.8,,,,https://www.wikidata.org/wiki/Q143070072
+United States Coast Guard,United States Coast Guard,USCGC Chokeberry,,,United States,,,1946,,,19.8,,,,https://www.wikidata.org/wiki/Q143070073
+United States Coast Guard,United States Coast Guard,USCGC Loganberry,,,United States,,,1946,,,19.8,,,,https://www.wikidata.org/wiki/Q143070074
+United States Coast Guard,United States Coast Guard,USCGC Anvil,,366999507,United States,,,1962,,,22.9,,,,https://www.wikidata.org/wiki/Q143070075
+United States Coast Guard,United States Coast Guard,USCGC Hammer,,366999509,United States,,,1962,,,22.9,,,,https://www.wikidata.org/wiki/Q143070076
+United States Coast Guard,United States Coast Guard,USCGC Sledge,,366999646,United States,,,1962,,,22.9,,,,https://www.wikidata.org/wiki/Q143070078
+United States Coast Guard,United States Coast Guard,USCGC Mallet,,366999508,United States,,,1963,,,22.9,,,,https://www.wikidata.org/wiki/Q143070081
+United States Coast Guard,United States Coast Guard,USCGC Vise,,,United States,,,1963,,,22.9,,,,https://www.wikidata.org/wiki/Q143070086
+United States Coast Guard,United States Coast Guard,USCGC Clamp,,366999511,United States,,,1964,,,22.9,,,,https://www.wikidata.org/wiki/Q143070088
+United States Coast Guard,United States Coast Guard,USCGC Wedge,,,United States,,,1964,,,22.9,,,,https://www.wikidata.org/wiki/Q143070089
+United States Coast Guard,United States Coast Guard,USCGC Spike,,,United States,,,1966,,,22.9,,,,https://www.wikidata.org/wiki/Q143070090
+United States Coast Guard,United States Coast Guard,USCGC Hatchet,,366999512,United States,,,1966,,,22.9,,,,https://www.wikidata.org/wiki/Q143070091
+United States Coast Guard,United States Coast Guard,USCGC Axe,,,United States,,,1966,,,22.9,,,,https://www.wikidata.org/wiki/Q143070093
+United States Coast Guard,United States Coast Guard,USCGC Charles David Jr.,,338926407,United States,,,2013,,,46.9,,,,https://www.wikidata.org/wiki/Q16199823
+United States Coast Guard,United States Coast Guard,USCGC Charles Sexton,,338926408,United States,,,2014,,,46.9,,,,https://www.wikidata.org/wiki/Q16224241
+United States Coast Guard,United States Coast Guard,USCGC Munro,,303866000,United States,,,2015,,,127.4,,,,https://www.wikidata.org/wiki/Q16850938
+United States Coast Guard,United States Coast Guard,USCGC Kathleen Moore,,338926409,United States,,,2014,,,46.9,,,,https://www.wikidata.org/wiki/Q16959679
+United States Coast Guard,United States Coast Guard,USCGC Halibut,,366999662,,,,2001,,,26.5,,,,https://www.wikidata.org/wiki/Q18148683
+United States Coast Guard,United States Coast Guard,USCGC Raymond Evans,,338926410,United States,,,2014,,,46.9,,,,https://www.wikidata.org/wiki/Q18155068
+United States Coast Guard,United States Coast Guard,USCGC William Trump,,338926411,United States,,,2015,,,46.9,,,,https://www.wikidata.org/wiki/Q18711691
+United States Coast Guard,United States Coast Guard,USCGC Heriberto Hernandez,,338926414,United States,,,2015,,,46.9,,,,https://www.wikidata.org/wiki/Q21233154
+United States Coast Guard,United States Coast Guard,USCGC Joseph Napier,,338926415,United States,,,2016,,,46.9,,,,https://www.wikidata.org/wiki/Q21233167
+United States Coast Guard,United States Coast Guard,USCGC Triumph,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q22025733
+United States Coast Guard,United States Coast Guard,United States lightship Nantucket,,,United States,,,1936,,,45.36,,,,https://www.wikidata.org/wiki/Q2270033
+United States Coast Guard,United States Coast Guard,USCGC Bluebell,,369493484,,,,1945,,,30.5,,,,https://www.wikidata.org/wiki/Q22935681
+United States Coast Guard,United States Coast Guard,USCGC Sockeye,,366999709,,,,2001,,,26.5,,,,https://www.wikidata.org/wiki/Q22935785
+United States Coast Guard,United States Coast Guard,USCGC Isaac Mayo,,338926412,United States,,,2015,,,46.9,,,,https://www.wikidata.org/wiki/Q23135788
+United States Coast Guard,United States Coast Guard,USCGC Winslow W. Griesser,,338926416,United States,,,2016,,,46.9,,,,https://www.wikidata.org/wiki/Q23139191
+United States Coast Guard,United States Coast Guard,MY Farley Mowat,,367700890,United States,,,,,,34.0,,,,https://www.wikidata.org/wiki/Q24534712
+United States Coast Guard,United States Coast Guard,USCGC Richard Dixon,,338926413,United States,,,2015,,,46.9,,,,https://www.wikidata.org/wiki/Q25339864
+United States Coast Guard,United States Coast Guard,USCGC Donald Horsley,,338926417,United States,,,2016,,,46.9,,,,https://www.wikidata.org/wiki/Q26883484
+United States Coast Guard,United States Coast Guard,USCGC Lawrence O. Lawson,,338926420,United States,,,2017,,,46.9,,,,https://www.wikidata.org/wiki/Q28127225
+United States Coast Guard,United States Coast Guard,USCGC Rollin A. Fritch,,338926419,United States,,,2016,,,46.9,,,,https://www.wikidata.org/wiki/Q28405481
+United States Coast Guard,United States Coast Guard,USCGC John McCormick,,338926421,United States,,,2017,,,46.9,,,,https://www.wikidata.org/wiki/Q28406813
+United States Coast Guard,United States Coast Guard,USCGC Bailey T. Barco,,338926422,United States,,,2017,,,46.9,,,,https://www.wikidata.org/wiki/Q29018513
+United States Coast Guard,United States Coast Guard,USCGC Sea Otter,,366999637,,,,,,,26.5,,,,https://www.wikidata.org/wiki/Q30602468
+United States Coast Guard,United States Coast Guard,USCGC Sea Devil,,369493397,,,,2008,,,26.5,,,,https://www.wikidata.org/wiki/Q30602556
+United States Coast Guard,United States Coast Guard,USCGC Kimball,,303867000,United States,,,2016,,,127.4,,,,https://www.wikidata.org/wiki/Q48741229
+United States Coast Guard,United States Coast Guard,USCGC Joseph Gerczak,,338926426,United States,,,2018,,,46.9,,,,https://www.wikidata.org/wiki/Q48744170
+United States Coast Guard,United States Coast Guard,USCGC Richard Snyder,,338926427,United States,,,2018,,,46.9,,,,https://www.wikidata.org/wiki/Q48744256
+United States Coast Guard,United States Coast Guard,USCGC Forrest Rednour,,338926429,United States,,,2018,,,46.9,,,,https://www.wikidata.org/wiki/Q55636425
+United States Coast Guard,United States Coast Guard,USCGC Oliver Berry,,338926424,United States,,,2017,,,46.9,,,,https://www.wikidata.org/wiki/Q56276989
+United States Coast Guard,United States Coast Guard,USCGC Midgett,,303868000,United States,,,2017,,,127.4,,,,https://www.wikidata.org/wiki/Q56283891
+United States Coast Guard,United States Coast Guard,United States lightship Frying Pan,,,United States,,,1930,,,,,,,https://www.wikidata.org/wiki/Q588285
+United States Coast Guard,United States Coast Guard,USCGC Robert Ward,,338926430,United States,,,2019,,,46.9,,,,https://www.wikidata.org/wiki/Q60751593
+United States Coast Guard,United States Coast Guard,LCM,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q6457421
+United States Coast Guard,United States Coast Guard,USCGC Joseph Doyle,,338926433,United States,,,2019,,,46.9,,,,https://www.wikidata.org/wiki/Q64584866
+United States Coast Guard,United States Coast Guard,USCGC Yellowfin,,366999621,,,,2000,,,26.5,,,,https://www.wikidata.org/wiki/Q65059235
+United States Coast Guard,United States Coast Guard,USCGC Joseph Tezanos,,338926418,United States,,,2016,,,46.9,,,,https://www.wikidata.org/wiki/Q65087826
+United States Coast Guard,United States Coast Guard,USCGC Angela McShan,,338926435,United States,,,2019,,,46.9,,,,https://www.wikidata.org/wiki/Q73143764
+United States Coast Guard,United States Coast Guard,USCGC Active,,367269000,,,,1966,,,64.0,,,,https://www.wikidata.org/wiki/Q7865992
+United States Coast Guard,United States Coast Guard,USCGC Alex Haley,,338945000,United States,,,,,,85.95,,,,https://www.wikidata.org/wiki/Q7865999
+United States Coast Guard,United States Coast Guard,USCGC Bear,,367286000,,,,1983,,,82.3,,,,https://www.wikidata.org/wiki/Q7866008
+United States Coast Guard,United States Coast Guard,USCGC Bernard C. Webber,,338926401,United States,,,2012,,,46.9,,,,https://www.wikidata.org/wiki/Q7866009
+United States Coast Guard,United States Coast Guard,USCGC Bollard,,,United States,,,1967,,,19.8,,,,https://www.wikidata.org/wiki/Q7866015
+United States Coast Guard,United States Coast Guard,USCGC Blue Shark,,366999636,United States,,,2005,,,26.5,,,,https://www.wikidata.org/wiki/Q7866016
+United States Coast Guard,United States Coast Guard,USCGC Campbell,,367289000,,,,1988,,,82.3,,,,https://www.wikidata.org/wiki/Q7866024
+United States Coast Guard,United States Coast Guard,USCGC Confidence,,367292000,,,,1966,,,64.0,,,,https://www.wikidata.org/wiki/Q7866042
+United States Coast Guard,United States Coast Guard,USCGC Dauntless,,367295000,,,,1968,,,64.0,,,,https://www.wikidata.org/wiki/Q7866053
+United States Coast Guard,United States Coast Guard,USCGC Dependable,,,,,,1968,,,64.0,,,,https://www.wikidata.org/wiki/Q7866057
+United States Coast Guard,United States Coast Guard,USCGC Diligence,,367267000,,,,1964,,,64.0,,,,https://www.wikidata.org/wiki/Q7866062
+United States Coast Guard,United States Coast Guard,USCGC Escanaba,,367262000,,,,1987,,,82.3,,,,https://www.wikidata.org/wiki/Q7866077
+United States Coast Guard,United States Coast Guard,USCGC Forward,,367261000,,,,1990,,,82.3,,,,https://www.wikidata.org/wiki/Q7866084
+United States Coast Guard,United States Coast Guard,USCGC Gasconade,,366999514,United States,,,1964,,,22.9,,,,https://www.wikidata.org/wiki/Q7866089
+United States Coast Guard,United States Coast Guard,USCGC Greenbrier,,366999524,United States,,,1990,,,22.9,,,,https://www.wikidata.org/wiki/Q7866096
+United States Coast Guard,United States Coast Guard,USCGC Hamilton,,368883000,United States,,,2014,,,127.4,,,,https://www.wikidata.org/wiki/Q7866102
+United States Coast Guard,United States Coast Guard,USCGC Harriet Lane,,367291000,,,,1984,,,82.3,,,,https://www.wikidata.org/wiki/Q7866104
+United States Coast Guard,United States Coast Guard,USCGC Legare,,367287000,,,,1990,,,82.3,,,,https://www.wikidata.org/wiki/Q7866127
+United States Coast Guard,United States Coast Guard,USCGC Manowar,,366999666,United States,,,2001,,,26.5,,,,https://www.wikidata.org/wiki/Q7866135
+United States Coast Guard,United States Coast Guard,USCGC Margaret Norvell,,338926405,United States,,,2013,,,46.9,,,,https://www.wikidata.org/wiki/Q7866138
+United States Coast Guard,United States Coast Guard,USCGC Mohawk,,367260000,,,,1991,,,82.3,,,,https://www.wikidata.org/wiki/Q7866153
+United States Coast Guard,United States Coast Guard,USCGC Northland,,367254000,,,,1984,,,82.3,,,,https://www.wikidata.org/wiki/Q7866163
+United States Coast Guard,United States Coast Guard,USCGC Paul Clark,,338926406,United States,,,2013,,,46.9,,,,https://www.wikidata.org/wiki/Q7866175
+United States Coast Guard,United States Coast Guard,USCGC Reliance,,367297000,,,,1964,,,64.0,,,,https://www.wikidata.org/wiki/Q7866228
+United States Coast Guard,United States Coast Guard,USCGC Resolute,,367296000,United States,,,1966,,,64.0,,,,https://www.wikidata.org/wiki/Q7866230
+United States Coast Guard,United States Coast Guard,USCGC Richard Etheridge,,338926402,United States,,,2012,,,154,,,,https://www.wikidata.org/wiki/Q7866231
+United States Coast Guard,United States Coast Guard,USCGC Robert Yered,,338926404,United States,,,2013,,,46.9,,,,https://www.wikidata.org/wiki/Q7866232
+United States Coast Guard,United States Coast Guard,USCGC Seneca,,367285000,,,,1987,,,82.3,,,,https://www.wikidata.org/wiki/Q7866241
+United States Coast Guard,United States Coast Guard,USCGC Smilax,,366999640,United States,,,1944,,,30.5,,,,https://www.wikidata.org/wiki/Q7866245
+United States Coast Guard,United States Coast Guard,USCGC Spencer,,367258000,,,,1986,,,82.3,,,,https://www.wikidata.org/wiki/Q7866249
+United States Coast Guard,United States Coast Guard,USCGC Stratton,,368798000,United States,,,2012,,,127.4,,,,https://www.wikidata.org/wiki/Q7866254
+United States Coast Guard,United States Coast Guard,USCGC Tahoma,,367288000,,,,1988,,,82.3,,,,https://www.wikidata.org/wiki/Q7866261
+United States Coast Guard,United States Coast Guard,USCGC Tampa,,367290000,,,,1984,,,82.3,,,,https://www.wikidata.org/wiki/Q7866270
+United States Coast Guard,United States Coast Guard,USCGC Tern,,366999711,United States,,,2002,,,26.5,,,,https://www.wikidata.org/wiki/Q7866272
+United States Coast Guard,United States Coast Guard,USCGC Thetis,,367876000,,,,1989,,,82.3,,,,https://www.wikidata.org/wiki/Q7866273
+United States Coast Guard,United States Coast Guard,USCGC Valiant,,,,,,1967,,,64.0,,,,https://www.wikidata.org/wiki/Q7866279
+United States Coast Guard,United States Coast Guard,USCGC Venturous,,367877000,,,,1968,,,64.0,,,,https://www.wikidata.org/wiki/Q7866280
+United States Coast Guard,United States Coast Guard,USCGC Vigilant,,367293000,,,,1964,,,64.0,,,,https://www.wikidata.org/wiki/Q7866283
+United States Coast Guard,United States Coast Guard,USCGC Vigorous,,367263000,,,,1969,,,64.0,,,,https://www.wikidata.org/wiki/Q7866285
+United States Coast Guard,United States Coast Guard,USCGC William Flores,,338926403,United States,,,2012,,,46.9,,,,https://www.wikidata.org/wiki/Q7866290
+United States Coast Guard,United States Coast Guard,USCGC Wyaconda,,366999516,United States,,,1965,,,22.9,,,,https://www.wikidata.org/wiki/Q7866298
+United States Coast Guard,United States Coast Guard,USCGC Daniel Tarr,,338926436,United States,,,2020,,,46.9,,,,https://www.wikidata.org/wiki/Q83633437
+United States Coast Guard,United States Coast Guard,USCGC Harold Miller,,338926438,United States,,,2020,,,46.9,,,,https://www.wikidata.org/wiki/Q85760138
+United States Coast Guard,United States Coast Guard,USCGC Cheyenne,,366999645,,,,1966,,,22.9,,,,https://www.wikidata.org/wiki/Q85811605
+United States Coast Guard,United States Coast Guard,USCGC Glen Harris,,338926444,United States,,,2021,,,46.9,,,,https://www.wikidata.org/wiki/Q85811609
+United States Coast Guard,United States Coast Guard,USCGC William Sparling,,338926454,United States,,,2023,,,46.9,,,,https://www.wikidata.org/wiki/Q85811615
+United States Coast Guard,United States Coast Guard,USCGC Elderberry,,366999526,,,,1954,,,19.8,,,,https://www.wikidata.org/wiki/Q97304477
