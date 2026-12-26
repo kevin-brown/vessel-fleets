@@ -38,8 +38,8 @@ These also keep another current operator, so they appear in two fleets or name a
 - Another line: Argus (Yang Ming), Cape Ferrol (MSC), and HMM Goodwill, HMM Integral, Lorraine, Marina One and Seabreeze (HMM).
 - A ship manager or other company: BF Giant (Ahrenkiel), Conti Contessa, Cortesia and Crystal (CPO), Daphne and Rita (Döhle), HSL Nike (Zeaborn).
 
-## Batch 6 (`next_quickstatements.txt`)
-45 lines fixing names, labels and flags on five ships, from ONE's fleet list and VesselFinder (MMSI and call sign). It passes lint and preview.
+## Batch 6: names, labels and flags (ran)
+45 lines on five ships ran as batch [92329](https://qs-dev.toolforge.org/batch/92329/), and all are on Wikidata. Sources are ONE's fleet list and VesselFinder (MMSI and call sign).
 
 | Ship | Flag | Name or label |
 |---|---|---|
