@@ -12,7 +12,9 @@
 MOL Charisma and Courage have dated names in mixed case ("Mol Charisma", "Apl France", "Mol Comfort", "Apl Poland") that this review did not write.
 
 ## Batch 5 (`next_quickstatements.txt`)
-13 lines, adding Ocean Network Express as operator of 13 ships, each with a charter source. It passes lint and preview.
+226 lines. It passes lint; the preview is still running. Do not run it before the preview result.
+
+13 ships have a charter source:
 
 | Source | Ships |
 |---|---|
@@ -26,6 +28,15 @@ Only the operator is added. Flags, names and other details on the newly added sh
 - **HMM keeps six Seaspan ships** (Beauty, Bellwether, Bravo, Breeze, Brightness, Brilliance). HMM's fleet page lists them, and [trade press](https://hansa.news/hmm-fleet-reaches-1-million-teu/) reports that ONE passed the charter on to HMM. Seaspan's list still names ONE (MOL for Bravo) as its charterer.
 - **Argus (9262716) is not changed.** Costamare names ONE as charterer until May 2029, but Yang Ming's fleet page lists Argus as its own operation.
 - **GSL Mercer** will also keep Zeaborn Ship Management, a ship manager, as an operator. It has no reference.
+
+**Listed by ONE, no charter source yet (92).** At your direction, ONE is added as operator from its fleet list (last updated 24 December 2026), with that date as point in time, until something more specific turns up.
+- 81 existing items get the operator statement.
+- 11 ships had no item and are created: ACX Pearl, Bright Fuji, Bright Sakura, Erasmus Future, Greenhouse, Irenes Rally, Ithaca, Phoebe, Sinar Sumatera, Wan Hai 331 and Xiamen.
+- RDO Ace and Zenith, Zephyr and Zeus Lumos already name ONE, so nothing is added.
+
+These will also keep another current operator, so they will appear in two fleets or name a ship manager too:
+- Another line: Argus (Yang Ming), Cape Ferrol (MSC), and HMM Goodwill, HMM Integral, Lorraine, Marina One and Seabreeze (HMM).
+- A ship manager or other company: BF Giant (Ahrenkiel), Conti Contessa, Cortesia and Crystal (CPO), Daphne and Rita (Döhle), HSL Nike (Zeaborn).
 
 ## Judgement calls
 - ABS: registered (ITC) tonnages and the active-freeboard deadweight are used. Draught is left out, since ABS gives design (13.5 m) and scantling (16.9 m) figures and no summer draught. ABS's design TEU differs from ONE's and is not used. An unsourced 399.99 m length on ONE Inspiration is removed for ABS's 399.95 m.
