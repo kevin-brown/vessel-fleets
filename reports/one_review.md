@@ -6,7 +6,7 @@
 - Batch [91460](https://qs-dev.toolforge.org/batch/91460/) ran: 2,423 lines, no errors, all found on Wikidata.
 - Batch [91691](https://qs-dev.toolforge.org/batch/91691/) ran: 504 lines on 102 ships, no errors, all found on Wikidata.
 - ONE's [fleet list](https://www.one-line.com/en/fleet-list) has 288 ships. This review covers 184; 96 others still need a charter source (listed at the end).
-- `one.csv` on `main` (re-pulled after batch 92271) has 256 ships.
+- `one.csv` on `main` (re-pulled after batch 92271) has 282 ships.
 
 ## Older names left as they are
 MOL Charisma and Courage have dated names in mixed case ("Mol Charisma", "Apl France", "Mol Comfort", "Apl Poland") that this review did not write.
@@ -50,6 +50,18 @@ These also keep another current operator, so they appear in two fleets or name a
 | Navios Domino (9478494) | Marshall Islands ended, Liberia kept | official name added |
 
 The dates of these changes are not known, so ended statements are marked with an unknown end date.
+
+## Batch 7 (`next_quickstatements.txt`)
+46 lines giving six ships their current name, flag, MMSI and call sign, from ONE's fleet list and VesselFinder. It passes lint and preview. Old names become aliases and ended official names.
+
+| Ship | Was labelled | Flag |
+|---|---|---|
+| Addison (9337250) | Frisia Goteborg | Liberia |
+| Corneille (9409170) | CMA CGM Corneille | Liberia |
+| Songa Success (9472581) | Mol Success | Panama to Marshall Islands |
+| Wide Hotel (9694593) | Maersk Lome | Marshall Islands |
+| Sinar Bukittinggi (9942299) | IMO 9942299 | Singapore |
+| Langeness (9944778) | IMO 9944778 | Antigua and Barbuda |
 
 ## Judgement calls
 - ABS: registered (ITC) tonnages and the active-freeboard deadweight are used. Draught is left out, since ABS gives design (13.5 m) and scantling (16.9 m) figures and no summer draught. ABS's design TEU differs from ONE's and is not used. An unsourced 399.99 m length on ONE Inspiration is removed for ABS's 399.95 m.
