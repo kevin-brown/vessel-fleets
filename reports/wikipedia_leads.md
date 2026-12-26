@@ -14,7 +14,6 @@ Ships already covered in next_quickstatements.txt are no longer listed.
 | USCGC Chautauqua (WHEC-41) | 1 August 1973 | Scrapped, 1974 | [Q11704093](https://en.wikipedia.org/wiki/USCGC_Chautauqua) |
 | USCGC Chinook | - | Transferred to the Lebanese Navy, 2023  | [Q142210848](https://en.wikipedia.org/wiki/USCGC_Chinook) |
 | USCGC Cormorant | February 18, 2022 | Decommissioned (no citation)| [Q142294710](https://en.wikipedia.org/wiki/USCGC_Cormorant) |
-| USCGC Taney | 7 December 1986 | Museum ship | [Q2468103](https://en.wikipedia.org/wiki/USCGC_Taney) |
 | USS McCulloch | - | Became part of U.S. Coast Guard fleet, 28 January  | [Q1960884](https://en.wikipedia.org/wiki/USS_McCulloch) |
 | United States lightship Nantucket | - | Museum ship | [Q2270033](https://en.wikipedia.org/wiki/United_States_lightship_Nantucket_%28LV-112%29) |
 | USCGC Tarpon | - | To MCAS Cherry Point (no citation) | [Q142242785](https://en.wikipedia.org/wiki/Marine_Protector-class_patrol_boat) |
