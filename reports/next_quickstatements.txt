@@ -1,0 +1,26 @@
+Q198949|P8047|Q778|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: DISNEY MAGIC (IMO 9126807)"|S813|+2026-12-26T00:00:00Z/11
+Q198949|P137|Q420947|S854|"https://disneyparksblog.com/dcl/disney-cruise-line-fall-2027-and-spring-2028-itineraries-announced/"|S1476|en:"Disney Cruise Fall 2027 and Spring 2028 Itineraries Revealed"|S577|+2026-08-25T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q198949|P1448|en:"Disney Magic"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: DISNEY MAGIC (IMO 9126807)"|S813|+2026-12-26T00:00:00Z/11
+Q198957|P8047|Q778|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: DISNEY WONDER (IMO 9126819)"|S813|+2026-12-26T00:00:00Z/11
+Q198957|P137|Q420947|S854|"https://disneyparksblog.com/dcl/disney-cruise-line-fall-2027-and-spring-2028-itineraries-announced/"|S1476|en:"Disney Cruise Fall 2027 and Spring 2028 Itineraries Revealed"|S577|+2026-08-25T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q198957|P1448|en:"Disney Wonder"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: DISNEY WONDER (IMO 9126819)"|S813|+2026-12-26T00:00:00Z/11
+Q1228989|P8047|Q778|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: DISNEY DREAM (IMO 9434254)"|S813|+2026-12-26T00:00:00Z/11
+Q1228989|P137|Q420947|P580|+2010-12-09T00:00:00Z/11|S854|"https://www.meyerwerft.de/en/press/press_detail/meyer_werft_delivers_disney_dream"|S1476|en:"MEYER WERFT Delivers Disney Dream"|S577|+2010-12-09T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q1228992|P8047|Q778|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: DISNEY FANTASY (IMO 9445590)"|S813|+2026-12-26T00:00:00Z/11
+Q1228992|P137|Q420947|P580|+2012-02-09T00:00:00Z/11|S854|"https://www.meyerwerft.de/en/press/press_detail/meyer_werft_delivers_disney_fantasy_in_official_maritime_ceremony"|S1476|en:"Meyer Werft Delivers Disney Fantasy in Official Maritime Ceremony"|S577|+2012-02-09T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q1228992|P1448|en:"Disney Fantasy"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: DISNEY FANTASY (IMO 9445590)"|S813|+2026-12-26T00:00:00Z/11
+Q101008728|P8047|Q778|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: DISNEY WISH (IMO 9834739)"|S813|+2026-12-26T00:00:00Z/11
+Q101008728|P137|Q420947|P580|+2022-06-09T00:00:00Z/11|S854|"https://cruiseindustrynews.com/cruise-news/2022/06/disney-wish-delivered-by-meyer-werft/"|S1476|en:"Disney Wish Delivered by Meyer Werft"|S577|+2022-06-09T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q101008728|P1448|en:"Disney Wish"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: DISNEY WISH (IMO 9834739)"|S813|+2026-12-26T00:00:00Z/11
+Q113935680|P8047|Q778|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: DISNEY TREASURE (IMO 9834753)"|S813|+2026-12-26T00:00:00Z/11
+Q113935680|P137|Q420947|P580|+2024-10-24T00:00:00Z/11|S854|"https://www.meyerwerft.de/en/press/press_detail/meyer_werft_hands_over_disney_treasure"|S1476|en:"MEYER WERFT hands over Disney Treasure"|S577|+2024-10-24T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q113935680|P1448|en:"Disney Treasure"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: DISNEY TREASURE (IMO 9834753)"|S813|+2026-12-26T00:00:00Z/11
+Q126368745|P8047|Q778|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: DISNEY DESTINY (IMO 9834741)"|S813|+2026-12-26T00:00:00Z/11
+Q126368745|P137|Q420947|P580|+2025-10-15T00:00:00Z/11|S854|"https://www.cruisemapper.com/news/15393-disney-destiny-delivered-by-meyer-werft"|S1476|en:"Disney Destiny delivered by MEYER WERFT"|S577|+2025-10-16T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q126368745|P1448|en:"Disney Destiny"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: DISNEY DESTINY (IMO 9834741)"|S813|+2026-12-26T00:00:00Z/11
+Q76358629|P8047|Q778|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: DISNEY ADVENTURE (IMO 9808986)"|S813|+2026-12-26T00:00:00Z/11
+Q76358629|P137|Q420947|P580|+2025-12-16T00:00:00Z/11|S854|"https://cruiseindustrynews.com/cruise-news/2025/12/disney-cruise-line-takes-delivery-of-new-adventure/"|S1476|en:"Disney Cruise Line Takes Delivery of New Adventure"|S577|+2025-12-16T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q76358629|P1448|en:"Disney Adventure"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: DISNEY ADVENTURE (IMO 9808986)"|S813|+2026-12-26T00:00:00Z/11
+Q76358629|P729|+2026-03-10T00:00:00Z/11|S854|"https://disneyparksblog.com/dcl/disney-cruise-line-adventure-updates/"|S1476|en:"Disney Adventure Updates: News from the High Seas"|S577|+2026-11-27T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q138717409|P458|"1081544"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: DISNEY BELIEVE (IMO 1081544)"|S813|+2026-12-26T00:00:00Z/11
+Q138717409|Lmul|"Disney Believe"
