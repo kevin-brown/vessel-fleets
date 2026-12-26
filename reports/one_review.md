@@ -103,27 +103,27 @@ Capture the general particulars, dimensions, tonnage and builder details. ClassN
 
 MMSI is left out of these tables; batch 3 covers it.
 
-### ClassNK (6)
+### ClassNK (5)
 
 [ClassNK Register of Ships](https://www.classnk.or.jp/register/regships/regships.aspx), search by IMO.
 
 | Ship | IMO | Missing | Confirm |
 |---|---|---|---|
-| One Cosmos | 9388340 |  | flag, call sign, port, length, width/beam, deadweight, builder, yard no., TEU |
 | ONE Premium | 9444261 |  | GT, length, width/beam, deadweight, builder, yard no., TEU |
 | One Apus | 9806079 |  | port, width/beam, deadweight, builder, yard no. |
 | Penang Bridge | 9470753 |  | length, width/beam, deadweight, builder, yard no. |
 | ONE Falcon | 9741425 |  | port, width/beam, builder, yard no. |
 | ONE Monaco | 9757204 |  | width/beam, deadweight, builder, yard no. |
 
-### Lloyd's Register (30)
+### Lloyd's Register (31)
 
-ONE Continuity is listed as ClassNK by ONE but is not on ClassNK; Lloyd's Register issued its September 2025 safety certificate.
+ONE Continuity and Cosmos are listed as ClassNK by ONE but are not on ClassNK; Lloyd's Register issued their 2025 safety certificates.
 
 [Lloyd's Register](https://www.lr.org) ship search, search by IMO.
 
 | Ship | IMO | Missing | Confirm |
 |---|---|---|---|
+| One Cosmos | 9388340 |  | flag, call sign, port, length, width/beam, deadweight, builder, yard no., TEU |
 | ONE Continuity | 9388352 | width/beam | builder, yard no. |
 | ONE Orinoco | 9937311 | flag, call sign, port, length, width/beam, deadweight, builder, yard no. |  |
 | ONE Parana | 9937335 | flag, call sign, port, width/beam, deadweight, builder, yard no. |  |
