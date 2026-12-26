@@ -4,12 +4,13 @@ Batches 91461, 91688 and 92298 ran and verified. `data/wikidata/hapag_lloyd.csv`
 
 The company says it had 301 container ships on 30 September 2026. Its pages name 282.
 
-## Next batch: `next_quickstatements.txt` (41 lines)
+## Next batch: `next_quickstatements.txt` (125 lines)
 
 - Creates Humboldt Express (IMO 9938444) and Iquique Express (9938456).
-- Adds Hapag-Lloyd as operator of Düsseldorf Express (9143556), with its new MMSI, owner and register particulars.
+- Adds Hapag-Lloyd as operator of Düsseldorf Express (9143556), with its new MMSI and owner.
+- Adds DNV register particulars to DNV-classed ships that lacked them.
 
-Sources are the three company vessel pages (your screenshots), VesselFinder and DNV. After it runs, the list should have 282 ships: every name on the fleet pages.
+After it runs, the list should have 282 ships: every name on the fleet pages.
 
 ## Judgement calls
 
@@ -27,7 +28,7 @@ Name and flag history (https://www.equasis.org) would date the renames and refla
 
 ## Register data pulls
 
-Class societies come from the IACS "Vessels in Class" file of 17 December 2026 (https://iacs.org.uk/membership/vessels-in-class), which covers all 282 ships. "Missing" means not yet on Wikidata.
+Class societies come from the IACS "Vessels in Class" file of 17 December 2026 (https://iacs.org.uk/membership/vessels-in-class), which covers all 282 ships. "Missing" means not yet on Wikidata. Each table is in priority order: most fields missing first, with builder, deadweight and gross tonnage ahead of beam.
 
 **101 ships need a pull from a register other than DNV.** The IACS search links each society's register.
 
@@ -35,99 +36,99 @@ Class societies come from the IACS "Vessels in Class" file of 17 December 2026 (
 
 | Ship | IMO | Missing |
 |---|---|---|
-| Ain Snan Express | 9525869 | beam |
+| Brisbane Express | 1071977 | builder, year, GT, DWT, length, beam |
+| Nordatlantic | 1025526 | builder, year, GT, DWT, length, beam |
+| Nordbaltic | 1025538 | builder, year, GT, DWT, length, beam |
+| Nordseraphina | 1025552 | builder, year, GT, DWT, length, beam |
+| Subic Bay Express | 9439759 | builder, year, GT, DWT, length, beam |
+| Ulanga | 9690080 | builder, GT, DWT, length, beam |
+| Durande | 1025540 | builder, year, length, beam |
+| Dammam Express | 9351036 | builder, DWT, beam |
+| Quebec Express | 9294836 | GT, DWT, beam |
 | Al Manamah | 9349538 | DWT, beam |
 | Al Qibla Express | 9525924 | DWT, beam |
 | Al Riffa | 9525912 | DWT, beam |
 | Al Safat | 9349497 | DWT, beam |
-| Amalthea | 9397913 | beam |
 | Athens Express | 9525883 | DWT, beam |
-| Brisbane Express | 1071977 | builder, year, GT, DWT, length, beam |
 | Cabinda Express | 9578347 | builder, beam |
-| Cape Altius | 9848730 | DWT |
-| Cape Corfu | 9857432 | DWT |
-| Chacabuco | 9295957 | beam |
 | Colorado Express | 9349502 | DWT, beam |
-| Copiapo | 9687526 | beam |
-| Dammam Express | 9351036 | builder, DWT, beam |
 | Delaware Express | 9349514 | DWT, beam |
-| Durande | 1025540 | builder, year, length, beam |
-| ESL Khor Fakkan | 9406738 | beam |
-| Hudson Express | 9349564 | DWT |
 | Jazan | 9349540 | DWT, beam |
 | Jebel Ali | 9525936 | DWT, beam |
+| Malmo Express | 9525871 | builder, beam |
+| Missouri Express | 9349552 | DWT, beam |
+| Mundra Express | 9408865 | DWT, beam |
+| Tangier Express | 9525900 | builder, beam |
+| Umm Salal | 9525857 | DWT, beam |
+| Venetia | 9400203 | DWT, beam |
+| Zurich Express | 9525895 | builder, beam |
+| Cape Altius | 9848730 | DWT |
+| Cape Corfu | 9857432 | DWT |
+| Hudson Express | 9349564 | DWT |
+| Ain Snan Express | 9525869 | beam |
+| Amalthea | 9397913 | beam |
+| Chacabuco | 9295957 | beam |
+| Copiapo | 9687526 | beam |
+| ESL Khor Fakkan | 9406738 | beam |
 | Kalahari Express | 9400095 | beam |
 | Kartika | 9353254 | beam |
 | Le Havre Express | 9332872 | beam |
 | Lori | 9631125 | beam |
 | Maipo | 9400083 | beam |
-| Malmo Express | 9525871 | builder, beam |
 | Matadi Express | 9405112 | beam |
 | Mehuin | 9400100 | beam |
-| Missouri Express | 9349552 | DWT, beam |
-| Mundra Express | 9408865 | DWT, beam |
-| Nordatlantic | 1025526 | builder, year, GT, DWT, length, beam |
-| Nordbaltic | 1025538 | builder, year, GT, DWT, length, beam |
-| Nordseraphina | 1025552 | builder, year, GT, DWT, length, beam |
 | Ontario Express | 9290816 | beam |
 | Potomac Express | 9349526 | beam |
-| Quebec Express | 9294836 | GT, DWT, beam |
-| Subic Bay Express | 9439759 | builder, year, GT, DWT, length, beam |
-| Tangier Express | 9525900 | builder, beam |
 | Tema Express | 9238765 | beam |
-| Ulanga | 9690080 | builder, GT, DWT, length, beam |
-| Umm Salal | 9525857 | DWT, beam |
-| Venetia | 9400203 | DWT, beam |
-| Zurich Express | 9525895 | builder, beam |
 
 ### ABS (32)
 
 | Ship | IMO | Missing |
 |---|---|---|
-| AS Cypria | 9315812 | DWT, beam |
 | Acastos | 9973004 | builder, year, GT, DWT, length, beam |
-| Antibes Express | 9243186 | DWT, beam |
-| Buenos Aires Express | 9932476 | year, GT, DWT, length, beam |
-| Cali | 9631101 | DWT, beam |
-| Cape Town Express | 9301811 | DWT, beam |
 | Cat Lai Express | 9555230 | builder, year, GT, DWT, length, beam |
-| Cusco Express | 9267651 | DWT, beam |
 | Green Bay | 9983437 | builder, year, GT, DWT, length, beam |
-| Hazira Express | 9301809 | DWT, beam |
 | Irenes Rule | 9953561 | builder, year, GT, DWT, length, beam |
 | Irenes Wisdom | 9953391 | builder, year, GT, DWT, length, beam |
 | Itajai Express | 9520053 | builder, year, GT, DWT, length, beam |
-| Little Athina | 9980368 | DWT, beam |
 | Little Emma | 9980356 | builder, year, GT, DWT, length, beam |
 | Little Grace | 9555228 | builder, year, GT, DWT, length, beam |
-| Matilde A | 9292448 | beam |
-| Mirador Express | 9243174 | DWT, beam |
 | Montevideo Express | 9520041 | builder, year, GT, DWT, length, beam |
-| Rio Grande Express | 9301823 | builder, beam |
 | Rio de Janeiro Express | 9508902 | builder, year, GT, DWT, length, beam |
-| Salvador Express | 9793894 | beam |
-| Santa Catarina Express | 9793911 | beam |
-| Sao Paulo Express | 9786736 | DWT |
+| Buenos Aires Express | 9932476 | year, GT, DWT, length, beam |
+| Velika | 9243162 | GT, DWT, beam |
+| AS Cypria | 9315812 | DWT, beam |
+| Antibes Express | 9243186 | DWT, beam |
+| Cali | 9631101 | DWT, beam |
+| Cape Town Express | 9301811 | DWT, beam |
+| Cusco Express | 9267651 | DWT, beam |
+| Hazira Express | 9301809 | DWT, beam |
+| Little Athina | 9980368 | DWT, beam |
+| Mirador Express | 9243174 | DWT, beam |
+| Rio Grande Express | 9301823 | builder, beam |
 | Seaspan Rio de Janeiro | 9301847 | DWT, beam |
 | Stadt Dresden | 9320049 | DWT, beam |
 | TSS Amber | 9241918 | DWT, beam |
-| TW Poorna | 9391672 | beam |
-| Velika | 9243162 | GT, DWT, beam |
-| W Kampala | 9215311 | beam |
 | W Klaipeda | 9211482 | DWT, beam |
 | W Kyrenia | 9211494 | DWT, beam |
+| Sao Paulo Express | 9786736 | DWT |
+| Matilde A | 9292448 | beam |
+| Salvador Express | 9793894 | beam |
+| Santa Catarina Express | 9793911 | beam |
+| TW Poorna | 9391672 | beam |
+| W Kampala | 9215311 | beam |
 
 ### Bureau Veritas (8)
 
 | Ship | IMO | Missing |
 |---|---|---|
+| Irenes Reward | 9964168 | builder, year, GT, DWT, length, beam |
 | Algeciras Express | 9227015 | DWT, beam |
 | Chennai Express | 9306158 | DWT, beam |
-| Humboldt Express | 9938444 | builder |
-| Ionikos | 9397614 | beam |
-| Iquique Express | 9938456 | builder |
 | Irenes Remedy | 9315850 | DWT, beam |
-| Irenes Reward | 9964168 | builder, year, GT, DWT, length, beam |
+| Humboldt Express | 9938444 | builder |
+| Iquique Express | 9938456 | builder |
+| Ionikos | 9397614 | beam |
 | Maliakos | 9464247 | beam |
 
 ### ClassNK (7)
@@ -135,9 +136,9 @@ Class societies come from the IACS "Vessels in Class" file of 17 December 2026 (
 | Ship | IMO | Missing |
 |---|---|---|
 | Buenaventura Express | 9932488 | builder, year, GT, DWT, length, beam |
+| Manzanillo Express | 9520039 | builder, year, GT, DWT, length, beam |
 | Dimitra C | 9250995 | DWT, beam |
 | FOS Express | 9348699 | DWT, beam |
-| Manzanillo Express | 9520039 | builder, year, GT, DWT, length, beam |
 | Port Kelang Express | 9294874 | beam |
 | Savannah | 9250971 | beam |
 | Seattle Express | 9348687 | beam |
@@ -146,12 +147,12 @@ Class societies come from the IACS "Vessels in Class" file of 17 December 2026 (
 
 | Ship | IMO | Missing |
 |---|---|---|
-| Colombia Express | 9635664 | beam |
-| Costa Rica Express | 9641235 | beam |
-| Czech | 9723241 | beam |
 | Little Concert | 9958523 | builder, year, GT, DWT, length, beam |
 | Marti Link | 9626259 | builder, beam |
 | Nicaragua Express | 9635676 | DWT, beam |
+| Colombia Express | 9635664 | beam |
+| Costa Rica Express | 9641235 | beam |
+| Czech | 9723241 | beam |
 | Panama Express | 9641223 | beam |
 
 ### Korean Register (3)
@@ -159,15 +160,15 @@ Class societies come from the IACS "Vessels in Class" file of 17 December 2026 (
 | Ship | IMO | Missing |
 |---|---|---|
 | Long Beach Express | 9348675 | DWT, beam |
-| Puerto Limon Express | 9434943 | beam |
 | Santa Marta Express | 9446104 | DWT, beam |
+| Puerto Limon Express | 9434943 | beam |
 
 ### DNV
 
-The DNV records needed are pulled, and cover all the gaps on 38 ships. They are not in a batch yet. DNV could not fill:
+The DNV data is in the next batch. Still unfilled:
 
 - Douala Express (9403463): builder and beam. No record was returned.
-- Jakarta Express (9539688): builder.
+- Builder, where the yard has no clear Wikidata match or DNV names none: Ipios (CSC Jiangdong Shipyard), Arica Express (Shanghai Jiangnan Changxing Heavy Industry Co., Ltd.), Mombasa Express (Shanghai Jiangnan Changxing Heavy Industry Co., Ltd.), Dachan Bay Express (Shanghai Shipyard Co., Ltd.), Jakarta Express (no yard given), Merkur Fjord (Shanghai Shipyard Co., Ltd.).
 
 ## Gaps
 

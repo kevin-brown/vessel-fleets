@@ -39,3 +39,87 @@ Q52344838|P127|Q819094|S854|"https://vesselregister.dnv.com/vesselregister/detai
 Q52344838|P4519|66525U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/G93310"|S1476|en:"DNV Vessel Register: Düsseldorf Express (IMO 9143556)"|S813|+2026-12-26T00:00:00Z/11
 Q52344838|P2261|32.25U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G93310"|S1476|en:"DNV Vessel Register: Düsseldorf Express (IMO 9143556)"|S813|+2026-12-26T00:00:00Z/11
 Q52344838|P2790|32908|S854|"https://vesselregister.dnv.com/vesselregister/details/G93310"|S1476|en:"DNV Vessel Register: Düsseldorf Express (IMO 9143556)"|S813|+2026-12-26T00:00:00Z/11
+Q141960263|P176|Q107072485|S854|"https://vesselregister.dnv.com/vesselregister/details/46136"|S1476|en:"DNV Vessel Register: Santorini Express (IMO 1053561)"|S813|+2026-12-26T00:00:00Z/11
+Q142351427|P176|Q107072485|S854|"https://vesselregister.dnv.com/vesselregister/details/46137"|S1476|en:"DNV Vessel Register: Patmos Express (IMO 1053573)"|S813|+2026-12-26T00:00:00Z/11
+Q143116169|P176|Q107072485|S854|"https://vesselregister.dnv.com/vesselregister/details/47231"|S1476|en:"DNV Vessel Register: Tinos Express (IMO 1053585)"|S813|+2026-12-26T00:00:00Z/11
+Q143116218|P176|Q8637936|S854|"https://vesselregister.dnv.com/vesselregister/details/118280"|S1476|en:"DNV Vessel Register: Elbmaster (IMO 1127582)"|S813|+2026-12-26T00:00:00Z/11
+Q1305505|P2790|24319|S854|"https://vesselregister.dnv.com/vesselregister/details/G130013"|S1476|en:"DNV Vessel Register: Page (IMO 9215660)"|S813|+2026-12-26T00:00:00Z/11
+Q1305505|P2261|32.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G130013"|S1476|en:"DNV Vessel Register: Page (IMO 9215660)"|S813|+2026-12-26T00:00:00Z/11
+Q1305505|P4519|51101U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/G130013"|S1476|en:"DNV Vessel Register: Page (IMO 9215660)"|S813|+2026-12-26T00:00:00Z/11
+Q84264541|P176|Q483564|S854|"https://vesselregister.dnv.com/vesselregister/details/G130294"|S1476|en:"DNV Vessel Register: AS Penelope (IMO 9294537)"|S813|+2026-12-26T00:00:00Z/11
+Q52354802|P2790|40088|S854|"https://vesselregister.dnv.com/vesselregister/details/G130181"|S1476|en:"DNV Vessel Register: Santa Vanessa (IMO 9295361)"|S813|+2026-12-26T00:00:00Z/11
+Q52354802|P2261|40U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G130181"|S1476|en:"DNV Vessel Register: Santa Vanessa (IMO 9295361)"|S813|+2026-12-26T00:00:00Z/11
+Q52354802|P4519|79800U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/G130181"|S1476|en:"DNV Vessel Register: Santa Vanessa (IMO 9295361)"|S813|+2026-12-26T00:00:00Z/11
+Q83607904|P617|"S229"|S854|"https://vesselregister.dnv.com/vesselregister/details/G130182"|S1476|en:"DNV Vessel Register: Santa Viola (IMO 9295373)"|S813|+2026-12-26T00:00:00Z/11
+Q83607904|P2790|40088|S854|"https://vesselregister.dnv.com/vesselregister/details/G130182"|S1476|en:"DNV Vessel Register: Santa Viola (IMO 9295373)"|S813|+2026-12-26T00:00:00Z/11
+Q83607904|P2261|40U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G130182"|S1476|en:"DNV Vessel Register: Santa Viola (IMO 9295373)"|S813|+2026-12-26T00:00:00Z/11
+Q83607904|P4519|79807U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/G130182"|S1476|en:"DNV Vessel Register: Santa Viola (IMO 9295373)"|S813|+2026-12-26T00:00:00Z/11
+Q83489246|P2790|4002|S854|"https://vesselregister.dnv.com/vesselregister/details/G112615"|S1476|en:"DNV Vessel Register: Spica J (IMO 9355460)"|S813|+2026-12-26T00:00:00Z/11
+Q83489246|P2261|22.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G112615"|S1476|en:"DNV Vessel Register: Spica J (IMO 9355460)"|S813|+2026-12-26T00:00:00Z/11
+Q85983143|P5006|"27794"|S854|"https://vesselregister.dnv.com/vesselregister/details/27794"|S1476|en:"DNV Vessel Register: Seaspan Emissary (IMO 9407158)"|S813|+2026-12-26T00:00:00Z/11
+Q85983143|P617|"1972"|S854|"https://vesselregister.dnv.com/vesselregister/details/27794"|S1476|en:"DNV Vessel Register: Seaspan Emissary (IMO 9407158)"|S813|+2026-12-26T00:00:00Z/11
+Q85983143|P2790|35443|S854|"https://vesselregister.dnv.com/vesselregister/details/27794"|S1476|en:"DNV Vessel Register: Seaspan Emissary (IMO 9407158)"|S813|+2026-12-26T00:00:00Z/11
+Q85983143|P2261|32.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/27794"|S1476|en:"DNV Vessel Register: Seaspan Emissary (IMO 9407158)"|S813|+2026-12-26T00:00:00Z/11
+Q101905175|P5006|"27795"|S854|"https://vesselregister.dnv.com/vesselregister/details/27795"|S1476|en:"DNV Vessel Register: Seaspan Empire (IMO 9407160)"|S813|+2026-12-26T00:00:00Z/11
+Q101905175|P176|Q483231|S854|"https://vesselregister.dnv.com/vesselregister/details/27795"|S1476|en:"DNV Vessel Register: Seaspan Empire (IMO 9407160)"|S813|+2026-12-26T00:00:00Z/11
+Q101905175|P617|"1973"|S854|"https://vesselregister.dnv.com/vesselregister/details/27795"|S1476|en:"DNV Vessel Register: Seaspan Empire (IMO 9407160)"|S813|+2026-12-26T00:00:00Z/11
+Q101905175|P2790|35443|S854|"https://vesselregister.dnv.com/vesselregister/details/27795"|S1476|en:"DNV Vessel Register: Seaspan Empire (IMO 9407160)"|S813|+2026-12-26T00:00:00Z/11
+Q101905175|P2261|32.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/27795"|S1476|en:"DNV Vessel Register: Seaspan Empire (IMO 9407160)"|S813|+2026-12-26T00:00:00Z/11
+Q101905175|P4519|67000U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/27795"|S1476|en:"DNV Vessel Register: Seaspan Empire (IMO 9407160)"|S813|+2026-12-26T00:00:00Z/11
+Q52378363|P5006|"42068"|S854|"https://vesselregister.dnv.com/vesselregister/details/42068"|S1476|en:"DNV Vessel Register: Navios Unison (IMO 9408853)"|S813|+2026-12-26T00:00:00Z/11
+Q52378363|P2790|58731|S854|"https://vesselregister.dnv.com/vesselregister/details/42068"|S1476|en:"DNV Vessel Register: Navios Unison (IMO 9408853)"|S813|+2026-12-26T00:00:00Z/11
+Q52378363|P2261|45.6U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/42068"|S1476|en:"DNV Vessel Register: Navios Unison (IMO 9408853)"|S813|+2026-12-26T00:00:00Z/11
+Q52378363|P4519|118800U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/42068"|S1476|en:"DNV Vessel Register: Navios Unison (IMO 9408853)"|S813|+2026-12-26T00:00:00Z/11
+Q52378368|P5006|"42590"|S854|"https://vesselregister.dnv.com/vesselregister/details/42590"|S1476|en:"DNV Vessel Register: Navios Constellation (IMO 9408877)"|S813|+2026-12-26T00:00:00Z/11
+Q52378368|P617|"1734"|S854|"https://vesselregister.dnv.com/vesselregister/details/42590"|S1476|en:"DNV Vessel Register: Navios Constellation (IMO 9408877)"|S813|+2026-12-26T00:00:00Z/11
+Q52378368|P2790|58731|S854|"https://vesselregister.dnv.com/vesselregister/details/42590"|S1476|en:"DNV Vessel Register: Navios Constellation (IMO 9408877)"|S813|+2026-12-26T00:00:00Z/11
+Q52378368|P2261|45.6U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/42590"|S1476|en:"DNV Vessel Register: Navios Constellation (IMO 9408877)"|S813|+2026-12-26T00:00:00Z/11
+Q52378368|P4519|118814U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/42590"|S1476|en:"DNV Vessel Register: Navios Constellation (IMO 9408877)"|S813|+2026-12-26T00:00:00Z/11
+Q52378874|P2790|15774|S854|"https://vesselregister.dnv.com/vesselregister/details/G114082"|S1476|en:"DNV Vessel Register: Nordia (IMO 9423035)"|S813|+2026-12-26T00:00:00Z/11
+Q52378874|P2261|32.22U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G114082"|S1476|en:"DNV Vessel Register: Nordia (IMO 9423035)"|S813|+2026-12-26T00:00:00Z/11
+Q52378874|P4519|42483U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/G114082"|S1476|en:"DNV Vessel Register: Nordia (IMO 9423035)"|S813|+2026-12-26T00:00:00Z/11
+Q84261613|P2790|12990|S854|"https://vesselregister.dnv.com/vesselregister/details/G112806"|S1476|en:"DNV Vessel Register: Spectrum N (IMO 9429314)"|S813|+2026-12-26T00:00:00Z/11
+Q84261613|P2261|29.8U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G112806"|S1476|en:"DNV Vessel Register: Spectrum N (IMO 9429314)"|S813|+2026-12-26T00:00:00Z/11
+Q84262114|P2790|24472|S854|"https://vesselregister.dnv.com/vesselregister/details/G113933"|S1476|en:"DNV Vessel Register: Seaspan Lumaco (IMO 9443487)"|S813|+2026-12-26T00:00:00Z/11
+Q84262114|P2261|32.25U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G113933"|S1476|en:"DNV Vessel Register: Seaspan Lumaco (IMO 9443487)"|S813|+2026-12-26T00:00:00Z/11
+Q84263838|P617|"S1220"|S854|"https://vesselregister.dnv.com/vesselregister/details/G116883"|S1476|en:"DNV Vessel Register: Merkur Fjord (IMO 9620607)"|S813|+2026-12-26T00:00:00Z/11
+Q84263838|P2790|20101|S854|"https://vesselregister.dnv.com/vesselregister/details/G116883"|S1476|en:"DNV Vessel Register: Merkur Fjord (IMO 9620607)"|S813|+2026-12-26T00:00:00Z/11
+Q84263838|P2261|37.3U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G116883"|S1476|en:"DNV Vessel Register: Merkur Fjord (IMO 9620607)"|S813|+2026-12-26T00:00:00Z/11
+Q83638043|P2790|56947|S854|"https://vesselregister.dnv.com/vesselregister/details/31979"|S1476|en:"DNV Vessel Register: Seaspan Ganges (IMO 9630365)"|S813|+2026-12-26T00:00:00Z/11
+Q83638043|P2261|48.199U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/31979"|S1476|en:"DNV Vessel Register: Seaspan Ganges (IMO 9630365)"|S813|+2026-12-26T00:00:00Z/11
+Q83638043|P4519|117413U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/31979"|S1476|en:"DNV Vessel Register: Seaspan Ganges (IMO 9630365)"|S813|+2026-12-26T00:00:00Z/11
+Q84252640|P2790|56947|S854|"https://vesselregister.dnv.com/vesselregister/details/31980"|S1476|en:"DNV Vessel Register: Seaspan Thames (IMO 9630377)"|S813|+2026-12-26T00:00:00Z/11
+Q84252640|P2261|48.199U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/31980"|S1476|en:"DNV Vessel Register: Seaspan Thames (IMO 9630377)"|S813|+2026-12-26T00:00:00Z/11
+Q84252643|P2790|56947|S854|"https://vesselregister.dnv.com/vesselregister/details/31981"|S1476|en:"DNV Vessel Register: Seaspan Yangtze (IMO 9630389)"|S813|+2026-12-26T00:00:00Z/11
+Q84252643|P2261|48.185U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/31981"|S1476|en:"DNV Vessel Register: Seaspan Yangtze (IMO 9630389)"|S813|+2026-12-26T00:00:00Z/11
+Q84252646|P2790|56947|S854|"https://vesselregister.dnv.com/vesselregister/details/31982"|S1476|en:"DNV Vessel Register: Seaspan Amazon (IMO 9630391)"|S813|+2026-12-26T00:00:00Z/11
+Q84252646|P2261|48.208U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/31982"|S1476|en:"DNV Vessel Register: Seaspan Amazon (IMO 9630391)"|S813|+2026-12-26T00:00:00Z/11
+Q84252647|P2790|59440|S854|"https://vesselregister.dnv.com/vesselregister/details/31983"|S1476|en:"DNV Vessel Register: Seaspan Zambezi (IMO 9630406)"|S813|+2026-12-26T00:00:00Z/11
+Q84252647|P2261|48.191U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/31983"|S1476|en:"DNV Vessel Register: Seaspan Zambezi (IMO 9630406)"|S813|+2026-12-26T00:00:00Z/11
+Q84263876|P176|Q13553160|S854|"https://vesselregister.dnv.com/vesselregister/details/G117146"|S1476|en:"DNV Vessel Register: Wieland (IMO 9654464)"|S813|+2026-12-26T00:00:00Z/11
+Q84263876|P617|"JLZ8120401"|S854|"https://vesselregister.dnv.com/vesselregister/details/G117146"|S1476|en:"DNV Vessel Register: Wieland (IMO 9654464)"|S813|+2026-12-26T00:00:00Z/11
+Q84263876|P2790|21571|S854|"https://vesselregister.dnv.com/vesselregister/details/G117146"|S1476|en:"DNV Vessel Register: Wieland (IMO 9654464)"|S813|+2026-12-26T00:00:00Z/11
+Q84263876|P2261|37.3U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G117146"|S1476|en:"DNV Vessel Register: Wieland (IMO 9654464)"|S813|+2026-12-26T00:00:00Z/11
+Q83631941|P176|Q135920528|S854|"https://vesselregister.dnv.com/vesselregister/details/G116870"|S1476|en:"DNV Vessel Register: Osaka (IMO 9670834)"|S813|+2026-12-26T00:00:00Z/11
+Q83631941|P617|"TC0202"|S854|"https://vesselregister.dnv.com/vesselregister/details/G116870"|S1476|en:"DNV Vessel Register: Osaka (IMO 9670834)"|S813|+2026-12-26T00:00:00Z/11
+Q83631941|P2790|16825|S854|"https://vesselregister.dnv.com/vesselregister/details/G116870"|S1476|en:"DNV Vessel Register: Osaka (IMO 9670834)"|S813|+2026-12-26T00:00:00Z/11
+Q83631941|P2261|37.3U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G116870"|S1476|en:"DNV Vessel Register: Osaka (IMO 9670834)"|S813|+2026-12-26T00:00:00Z/11
+Q83631941|P2262|12.5U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G116870"|S1476|en:"DNV Vessel Register: Osaka (IMO 9670834)"|S813|+2026-12-26T00:00:00Z/11
+Q83631941|P4519|51733U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/G116870"|S1476|en:"DNV Vessel Register: Osaka (IMO 9670834)"|S813|+2026-12-26T00:00:00Z/11
+Q83640333|P2790|29415|S854|"https://vesselregister.dnv.com/vesselregister/details/33423"|S1476|en:"DNV Vessel Register: Stephanie C (IMO 9694531)"|S813|+2026-12-26T00:00:00Z/11
+Q83640333|P2261|37.3U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/33423"|S1476|en:"DNV Vessel Register: Stephanie C (IMO 9694531)"|S813|+2026-12-26T00:00:00Z/11
+Q83640333|P2262|13.9U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/33423"|S1476|en:"DNV Vessel Register: Stephanie C (IMO 9694531)"|S813|+2026-12-26T00:00:00Z/11
+Q83640333|P4519|65155U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/33423"|S1476|en:"DNV Vessel Register: Stephanie C (IMO 9694531)"|S813|+2026-12-26T00:00:00Z/11
+Q83637741|P2790|29415|S854|"https://vesselregister.dnv.com/vesselregister/details/33588"|S1476|en:"DNV Vessel Register: Wide India (IMO 9698252)"|S813|+2026-12-26T00:00:00Z/11
+Q83637741|P2261|37.3U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/33588"|S1476|en:"DNV Vessel Register: Wide India (IMO 9698252)"|S813|+2026-12-26T00:00:00Z/11
+Q83637741|P4519|65165U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/33588"|S1476|en:"DNV Vessel Register: Wide India (IMO 9698252)"|S813|+2026-12-26T00:00:00Z/11
+Q83640345|P2790|29415|S854|"https://vesselregister.dnv.com/vesselregister/details/33589"|S1476|en:"DNV Vessel Register: Wide Juliet (IMO 9698264)"|S813|+2026-12-26T00:00:00Z/11
+Q83640345|P2261|37.3U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/33589"|S1476|en:"DNV Vessel Register: Wide Juliet (IMO 9698264)"|S813|+2026-12-26T00:00:00Z/11
+Q83640345|P2262|13.9U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/33589"|S1476|en:"DNV Vessel Register: Wide Juliet (IMO 9698264)"|S813|+2026-12-26T00:00:00Z/11
+Q83640345|P4519|65163U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/33589"|S1476|en:"DNV Vessel Register: Wide Juliet (IMO 9698264)"|S813|+2026-12-26T00:00:00Z/11
+Q143116192|P176|Q30931022|S854|"https://vesselregister.dnv.com/vesselregister/details/43505"|S1476|en:"DNV Vessel Register: Cape Bruno (IMO 9950076)"|S813|+2026-12-26T00:00:00Z/11
+Q143116194|P176|Q30931022|S854|"https://vesselregister.dnv.com/vesselregister/details/43507"|S1476|en:"DNV Vessel Register: Cape Byron (IMO 9950090)"|S813|+2026-12-26T00:00:00Z/11
+Q143116203|P176|Q30931022|S854|"https://vesselregister.dnv.com/vesselregister/details/43525"|S1476|en:"DNV Vessel Register: Cape Scott (IMO 9950117)"|S813|+2026-12-26T00:00:00Z/11
+Q143116208|P176|Q30931022|S854|"https://vesselregister.dnv.com/vesselregister/details/43526"|S1476|en:"DNV Vessel Register: Cape Spencer (IMO 9950129)"|S813|+2026-12-26T00:00:00Z/11
+Q143116201|P176|Q30931022|S854|"https://vesselregister.dnv.com/vesselregister/details/43527"|S1476|en:"DNV Vessel Register: Cape Sable (IMO 9950131)"|S813|+2026-12-26T00:00:00Z/11
+Q143116205|P176|Q30931022|S854|"https://vesselregister.dnv.com/vesselregister/details/44947"|S1476|en:"DNV Vessel Register: Cape Skagen (IMO 9969857)"|S813|+2026-12-26T00:00:00Z/11
