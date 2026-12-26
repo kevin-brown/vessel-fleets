@@ -423,3 +423,45 @@ Q143002510|P1083|2940U488021|S854|"https://absrecord.eagle.org/"|S1476|en:"ABS R
 Q143002510|P532|Q334|S854|"https://absrecord.eagle.org/"|S1476|en:"ABS Record: YM CONTINUITY (IMO 9864590)"|S813|+2026-12-26T00:00:00Z/11
 Q143002510|P2317|"9V9754"|S854|"https://absrecord.eagle.org/"|S1476|en:"ABS Record: YM CONTINUITY (IMO 9864590)"|S813|+2026-12-26T00:00:00Z/11
 Q143002510|P127|Q710318|S854|"https://absrecord.eagle.org/"|S1476|en:"ABS Record: YM CONTINUITY (IMO 9864590)"|S813|+2026-12-26T00:00:00Z/11
+Q83631948|P127|Q710318|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record search, Registered Owning Company YANG: YM SUCCESS (IMO 9294800)"|S813|+2026-12-26T00:00:00Z/11
+Q105764383|P127|Q710318|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record search, Registered Owning Company YANG: YM IMAGE (IMO 9319088)"|S813|+2026-12-26T00:00:00Z/11
+Q105765613|P127|Q710318|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record search, Registered Owning Company YANG: YM EFFICIENCY (IMO 9353280)"|S813|+2026-12-26T00:00:00Z/11
+Q83632174|P127|Q710318|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record search, Registered Owning Company YANG: YM FOUNTAIN (IMO 9278090)"|S813|+2026-12-26T00:00:00Z/11
+Q105764384|P127|Q710318|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record search, Registered Owning Company YANG: YM INITIATIVE (IMO 9319090)"|S813|+2026-12-26T00:00:00Z/11
+Q143002520|P127|Q710318|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record search, Registered Owning Company YANG: YM INTERACTION (IMO 9333993)"|S813|+2026-12-26T00:00:00Z/11
+Q52379363|P127|Q710318|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record search, Registered Owning Company YANG: YM UNANIMITY (IMO 9462718)"|S813|+2026-12-26T00:00:00Z/11
+Q105303374|P127|Q710318|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record search, Registered Owning Company YANG: YM HEIGHTS (IMO 9301275)"|S813|+2026-12-26T00:00:00Z/11
+Q105764386|P127|Q710318|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record search, Registered Owning Company YANG: YM INTELLIGENT (IMO 9319117)"|S813|+2026-12-26T00:00:00Z/11
+Q83637469|P127|Q710318|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record search, Registered Owning Company YANG: YM UTILITY (IMO 9337470)"|S813|+2026-12-26T00:00:00Z/11
+Q105768363|P127|Q710318|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record search, Registered Owning Company YANG: YM UPSURGENCE (IMO 9462720)"|S813|+2026-12-26T00:00:00Z/11
+Q83639760|P127|Q710318|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record search, Registered Owning Company YANG: YM MILESTONE (IMO 9484998)"|S813|+2026-12-26T00:00:00Z/11
+Q137946101|P127|Q710318|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record search, Registered Owning Company YANG: YM CREDIBILITY (IMO 9864564)"|S813|+2026-12-26T00:00:00Z/11
+Q117063609|P127|Q710318|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record search, Registered Owning Company YANG: YM HARMONY (IMO 9299329)"|S813|+2026-12-26T00:00:00Z/11
+Q105303373|P127|Q710318|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record search, Registered Owning Company YANG: YM HORIZON (IMO 9301263)"|S813|+2026-12-26T00:00:00Z/11
+Q143002484|P127|Q710318|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record search, Registered Owning Company YANG: YM TOPMOST (IMO 9878515)"|S813|+2026-12-26T00:00:00Z/11
+Q105764385|P127|Q710318|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record search, Registered Owning Company YANG: YM INVENTIVE (IMO 9319105)"|S813|+2026-12-26T00:00:00Z/11
+Q105764749|P127|Q710318|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record search, Registered Owning Company YANG: YM INSTRUCTION (IMO 9331086)"|S813|+2026-12-26T00:00:00Z/11
+Q84252458|P127|Q710318|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record search, Registered Owning Company YANG: YM MUTUALITY (IMO 9455870)"|S813|+2026-12-26T00:00:00Z/11
+Q84252508|P127|Q710318|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record search, Registered Owning Company YANG: YM MOBILITY (IMO 9457737)"|S813|+2026-12-26T00:00:00Z/11
+Q83629487|P127|Q710318|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record search, Registered Owning Company YANG: YM UNIFORMITY (IMO 9462691)"|S813|+2026-12-26T00:00:00Z/11
+Q105769845|P127|Q710318|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record search, Registered Owning Company YANG: YM EVOLUTION (IMO 9496460)"|S813|+2026-12-26T00:00:00Z/11
+Q83640173|P127|Q710318|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record search, Registered Owning Company YANG: YM ESSENCE (IMO 9496599)"|S813|+2026-12-26T00:00:00Z/11
+Q83493287|P127|Q710318|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record search, Registered Owning Company YANG: YM WONDERLAND (IMO 9820910)"|S813|+2026-12-26T00:00:00Z/11
+Q143002472|P127|Q710318|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record search, Registered Owning Company YANG: YM WAVERIDER (IMO 1019826)"|S813|+2026-12-26T00:00:00Z/11
+Q83632186|P127|Q710318|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record search, Registered Owning Company YANG: YM ORCHID (IMO 9198276)"|S813|+2026-12-26T00:00:00Z/11
+Q112862178|P127|Q710318|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record search, Registered Owning Company YANG: YM HAWK (IMO 9299317)"|S813|+2026-12-26T00:00:00Z/11
+Q141252600|P127|Q710318|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record search, Registered Owning Company YANG: YM UBIQUITY (IMO 9462706)"|S813|+2026-12-26T00:00:00Z/11
+Q83649412|P127|Q710318|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record search, Registered Owning Company YANG: YM ENLIGHTENMENT (IMO 9496604)"|S813|+2026-12-26T00:00:00Z/11
+Q143002489|P127|Q710318|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record search, Registered Owning Company YANG: YM TRAVEL (IMO 9878503)"|S813|+2026-12-26T00:00:00Z/11
+Q143002507|P127|Q710318|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record search, Registered Owning Company YANG: YM CELEBRITY (IMO 9864502)"|S813|+2026-12-26T00:00:00Z/11
+Q143002508|P127|Q710318|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record search, Registered Owning Company YANG: YM CERTAINTY (IMO 9864552)"|S813|+2026-12-26T00:00:00Z/11
+Q143002474|P127|Q710318|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record search, Registered Owning Company YANG: YM WEIGHT (IMO 1019814)"|S813|+2026-12-26T00:00:00Z/11
+Q83576011|P127|Q710318|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record search, Registered Owning Company YANG: YM UNIFORM (IMO 9337482)"|S813|+2026-12-26T00:00:00Z/11
+Q84225077|P127|Q710318|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record search, Registered Owning Company YANG: YM ETERNITY (IMO 9353292)"|S813|+2026-12-26T00:00:00Z/11
+Q143002496|P127|Q710318|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record search, Registered Owning Company YANG: YM UNICORN (IMO 9462732)"|S813|+2026-12-26T00:00:00Z/11
+Q84253177|P127|Q710318|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record search, Registered Owning Company YANG: YM MASCULINITY (IMO 9485007)"|S813|+2026-12-26T00:00:00Z/11
+Q104378997|P127|Q710318|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record search, Registered Owning Company YANG: YM WELLBEING (IMO 9820908)"|S813|+2026-12-26T00:00:00Z/11
+Q104098620|P127|Q710318|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record search, Registered Owning Company YANG: YM WISDOM (IMO 9757216)"|S813|+2026-12-26T00:00:00Z/11
+Q83632018|P127|Q710318|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record search, Registered Owning Company YANG: YM PLUM (IMO 9198264)"|S813|+2026-12-26T00:00:00Z/11
+Q83631939|P127|Q710318|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record search, Registered Owning Company YANG: YM WEALTH (IMO 9278088)"|S813|+2026-12-26T00:00:00Z/11
+Q104380692|P127|Q710318|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record search, Registered Owning Company YANG: YM CONTINENT (IMO 9864514)"|S813|+2026-12-26T00:00:00Z/11

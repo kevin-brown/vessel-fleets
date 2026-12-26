@@ -3,7 +3,7 @@
 ## Done
 Batch 91463 ran with no errors, and all 975 lines are verified on Wikidata. Wikidata's query service now shows 102 ships with Yang Ming as operator, up from 2. The CSV on main was pulled before that reached the query service, so it still has 2. Re-run `wikidata_yang_ming` to update it.
 
-## Next batch (next_quickstatements.txt, 425 lines)
+## Next batch (next_quickstatements.txt, 467 lines)
 - Adds the current value: 20 flags, 22 call signs, 12 ports of registry, 37 MMSI numbers.
 - Marks 67 older values as ended on an unknown date.
 - Fixes 42 German, Norwegian and Papiamento labels showing "Ym" or an IMO number.
@@ -21,6 +21,8 @@ Batch 91463 ran with no errors, and all 975 lines are verified on Wikidata. Wiki
 - From Equasis, for YM Waverider and YM Weight: start dates for flag, name, operator and owner, service entry, gross tonnage, MMSI and call sign.
 
 - From ABS Record (your screenshots): builder, yard number, dimensions and tonnage for YM Celebrity, YM Certainty and YM Continuity, the dates Celebrity and Continuity moved to Singapore with their earlier Liberian flag, and Continuity's owner (Yang Ming (Singapore), recorded as Yang Ming). ABS's build dates are not added, as the items already have a year.
+
+- Owner (Yang Ming) on 28 more ships, and a further source on others, from your ABS Record search for registered owners matching "YANG". The results do not show the owner's full name.
 
 Every statement line has a reference. Run it once.
 
@@ -46,18 +48,19 @@ I have not checked that each source below holds a particular ship's data.
 
 ## Register lookups
 
-Class societies come from IACS's [Vessels in Class](https://iacs.org.uk/membership/vessels-in-class) file of 17 December 2026. It covers 100 of the 102 ships.
+Class societies come from IACS's [Vessels in Class](https://iacs.org.uk/membership/vessels-in-class) file of 17 December 2026. It covers 100 of the 102 ships; ABS Record also lists the other two, YM Waverider and YM Weight.
 Owner is left out: most ships lack it, and class registers generally do not settle it.
 
 Registers are in order of lookup priority: the most missing details first, with already-searched ships last. Within a table, start at the top.
 
-### American Bureau of Shipping (39 ships)
+### American Bureau of Shipping (41 ships)
 
 [ABS Record](https://absrecord.eagle.org/). Searches by IMO number. Its [terms of use](https://ww2.eagle.org/en/terms-of-use.html) ban robots and automated copying, so look these up by hand. CR's register, checked for all of them, covers 12 and what it gave is in the batch.
 
 | Ship | IMO | Missing |
 |---|---|---|
 | YM Tutorial | 9792618 | builder, yard no., width, port |
+| YM Waverider | 1019826 | builder, yard no., width, length |
 | YM Credibility | 9864564 | yard no., width, GT |
 | YM Interaction | 9333993 | builder, yard no., width |
 | YM Success | 9294800 | builder, yard no., width |
@@ -79,6 +82,7 @@ Registers are in order of lookup priority: the most missing details first, with 
 | YM Uniform | 9337482 | yard no., width |
 | YM Uniformity | 9462691 | yard no., MMSI |
 | YM Utility | 9337470 | yard no., width |
+| YM Weight | 1019814 | yard no., length |
 | YM Wellbeing | 9820908 | builder, yard no. |
 | YM Efficiency | 9353280 | yard no. |
 | YM Eternity | 9353292 | width |
@@ -129,15 +133,6 @@ Registers are in order of lookup priority: the most missing details first, with 
 | ONE Theseus | 9356701 | width |
 | Taichung | 9194505 | port |
 | YM Moderation | 9664897 | yard no. |
-
-### Not in the IACS file (2 ships)
-
-[CR Classification Society](https://www.crclass.org/classed-vessels/), which is not an IACS member. Automatic. Its record for YM Weight is in the batch. YM Waverider was not found. Equasis has both; what remains needs a shipbuilder or other register source.
-
-| Ship | IMO | Missing |
-|---|---|---|
-| YM Waverider | 1019826 | builder, yard no., width, length |
-| YM Weight | 1019814 | yard no., length |
 
 ## Ships that need another source
 
