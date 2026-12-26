@@ -13,7 +13,7 @@ Covers CMA CGM, APL and Mercosul Line ships. Batches 92018, 92019 and 92023 have
 - **Removals:** 539 unsourced statements that a sourced fact contradicts (104 flags, 126 call signs, 85 ports of registry, 44 MMSI numbers, 12 operators, 29 gross tonnages, 15 lengths, 5 official names, 15 draughts, 2 yard numbers).
 - **Ranks:** none are set or changed.
 
-The new Bureau Veritas batch has 1255 commands for 127 ships, including 35 removals of unsourced values. It passes lint, but was not previewed because the Wikidata API is rate limiting.
+The new Bureau Veritas batch has 1349 commands for 136 ships, including 41 removals of unsourced values. It passes lint, but was not previewed because the Wikidata API is rate limiting.
 
 ## Check before running
 
@@ -57,26 +57,26 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 
 ## What is still missing
 
-232 of the 409 ships are missing something or rest on a single weak source.
+226 of the 409 ships are missing something or rest on a single weak source.
 
 | Missing | Ships | Where to look |
 |---|---|---|
 | Operator | 2 | CMA CGM releases and [fleet pages](https://www.cma-cgm.com); Equasis company history; charter lists from Seaspan, Costamare, Danaos, Global Ship Lease, MPC and Euroseas |
-| Build date | 20 | Class register (see the lists below); Equasis |
+| Build date | 16 | Class register (see the lists below); Equasis |
 | Beam | 1 | Class register |
 | Gross tonnage | 1 | Class register; Equasis |
-| Yard number | 49 | Class register; shipbuilder releases |
+| Yard number | 43 | Class register; shipbuilder releases |
 | Builder | 60 | Class register; shipbuilder releases |
-| Home port | 27 | Class register; EU MRV |
+| Home port | 24 | Class register; EU MRV |
 | Official name | 2 | Equasis; class register |
 | MMSI | 78 | Equasis; [IMO GISIS](https://gisis.imo.org) |
-| Owner (not listed per ship) | 230 | Equasis registered owner. Most of these ships are chartered, and leasing companies are not added |
+| Owner (not listed per ship) | 227 | Equasis registered owner. Most of these ships are chartered, and leasing companies are not added |
 
-**Needs a second source:** operator for 91 ships (EU MRV only), flag for 0 (EU MRV or Coast Guard only), size and build year for 3 (Coast Guard only). The same places apply.
+**Needs a second source:** operator for 91 ships (EU MRV only), flag for 0 (EU MRV or Coast Guard only), size and build year for 2 (Coast Guard only). The same places apply.
 
 ### Ships to look up in a class register
 
-30 ships, grouped by the society in the [IACS vessels-in-class file](https://iacs.org.uk/membership/vessels-in-class) of 17 December 2026. Each group is in priority order: flag, then call sign, then the number of facts missing. Search by IMO number. A register will not settle operator or MMSI.
+21 ships, grouped by the society in the [IACS vessels-in-class file](https://iacs.org.uk/membership/vessels-in-class) of 17 December 2026. Each group is in priority order: flag, then call sign, then the number of facts missing. Search by IMO number. A register will not settle operator or MMSI.
 
 #### Lloyd's Register (18)
 
@@ -103,22 +103,13 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 | CMA CGM Argentina | 9839909 | build date | operator | – |
 | CMA CGM Longoni | 9673654 | builder | – | – |
 
-#### Bureau Veritas (10)
+#### Bureau Veritas (1)
 
-[BV fleet search](https://marine-offshore.bureauveritas.com/bv-fleet). These are ships the lookup has not reached yet, mostly because BV returned server errors
+[BV fleet search](https://marine-offshore.bureauveritas.com/bv-fleet). BV could not find this one
 
 | Ship | IMO | Missing | Second source for | Also classed with |
 |---|---|---|---|---|
-| CMA CGM Baalbeck | 9977713 | MMSI, build date, yard no., home port | – | – |
-| CMA CGM Buzios | 9938250 | MMSI, build date, yard no., home port | – | – |
 | CMA CGM Lorenzaccio | 1021104 | build date, yard no., builder, home port | – | – |
-| CMA CGM Hermes | 9882499 | build date, yard no. | – | – |
-| CMA Cgm Lapis | 9386495 | operator, build date | – | – |
-| CMA CGM Otello | 9299628 | yard no. | – | – |
-| CMA CGM Sahara | 9220861 | yard no. | – | – |
-| CMA CGM Tarragona | 9471214 | build date | operator | – |
-| CMA CGM Tosca | 9299783 | yard no. | – | – |
-| CMA CGM Laperouse | 9454412 | – | size and build year | – |
 
 #### Not listed by IACS (2)
 
@@ -131,7 +122,7 @@ Equasis names the class
 
 ### Ships that need another source
 
-202 ships where only the operator or MMSI is open, or whose class record is already used.
+205 ships where only the operator or MMSI is open, or whose class record is already used.
 
 | Ship | IMO | Missing | Second source for |
 |---|---|---|---|
@@ -151,6 +142,7 @@ Equasis names the class
 | CMA CGM Aristote | 9360154 | yard no. | – |
 | CMA CGM Arkansas | 9722651 | yard no. | – |
 | CMA CGM Attila | 9433793 | builder | – |
+| CMA CGM Baalbeck | 9977713 | MMSI | – |
 | CMA CGM Bahia | 9938248 | MMSI | – |
 | CMA CGM Baikal | 9926207 | MMSI, builder | – |
 | CMA CGM Bali | 9867827 | MMSI | – |
@@ -162,6 +154,7 @@ Equasis names the class
 | CMA CGM Big Sur | 9938169 | builder | operator |
 | CMA CGM Blue | 9756107 | builder | – |
 | CMA CGM Boldness | 9948243 | MMSI | – |
+| CMA CGM Buzios | 9938250 | MMSI | – |
 | CMA CGM Byblos | 9977725 | MMSI | – |
 | CMA CGM Callao | 9395068 | builder | – |
 | CMA CGM Carmen | 9997000 | MMSI | – |
@@ -198,6 +191,7 @@ Equasis names the class
 | CMA CGM Kruger | 9969091 | MMSI | – |
 | CMA CGM Krypton | 9996733 | builder | – |
 | CMA CGM Laguna | 9938171 | MMSI, home port | – |
+| CMA Cgm Lapis | 9386495 | operator | – |
 | CMA CGM Legacy | 9951537 | MMSI | – |
 | CMA CGM Lekki | 9694555 | yard no. | – |
 | CMA CGM Leo | 9399208 | yard no. | – |
@@ -213,7 +207,6 @@ Equasis names the class
 | CMA CGM Mombasa | 9367815 | builder | – |
 | CMA CGM Monaco | 9946075 | MMSI, builder | – |
 | CMA CGM Montreal | 9363417 | builder | operator |
-| CMA CGM Nador | 9396696 | home port | – |
 | CMA CGM Nantong | 9349629 | MMSI | – |
 | CMA CGM Neva | 9745548 | builder | operator |
 | CMA CGM Niagara | 9722675 | yard no. | – |
@@ -251,6 +244,7 @@ Equasis names the class
 | CMA CGM Tancredi | 9436355 | builder | – |
 | CMA CGM Tanya | 9722704 | yard no. | – |
 | CMA CGM Taormina | 9977749 | MMSI | – |
+| CMA CGM Tarragona | 9471214 | build date | operator |
 | CMA CGM Thorium | 9996745 | MMSI | – |
 | CMA CGM Tiga | 9938418 | builder | – |
 | CMA CGM Tokyo | 9629380 | build date, beam | operator |
@@ -411,6 +405,7 @@ Both stay. Without dates or ranks the spider cannot tell which flag or name is c
 | 9365805 | Q83578120 | CMA CGM Ivanhoe | draught | 15 | 16.4, 15.65 |
 | 9776420 | Q83493152 | CMA CGM Jean Mermoz | draught | 17 | 15.8 |
 | 9702132 | Q19922161 | CMA CGM Kerguelen | draught | 16 | 16.48 |
+| 9454412 | Q5012850 | CMA CGM Laperouse | draught | 15.5 | 16 |
 | 9399193 | Q83631983 | CMA CGM Libra | draught | 15 | 15.64, 13 |
 | 9776432 | Q106322080 | CMA CGM Louis Bleriot | draught | 17 | 15.8 |
 | 9839143 | Q104379690 | CMA CGM Louvre | draught | 16 | 14.5 |
