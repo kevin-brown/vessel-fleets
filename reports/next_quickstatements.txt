@@ -2725,11 +2725,11 @@ Q83493545|P176|Q8207464|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1
 Q83493545|P617|"S-2566"|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: TEXAS TRIUMPH (IMO 9737503)"|S813|+2026-12-26T00:00:00Z/11
 Q83493545|P729|+2017-09-22T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: TEXAS TRIUMPH (IMO 9737503)"|S813|+2026-12-26T00:00:00Z/11
 Q117023828|P458|"9249219"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER PEARL (IMO 9249219)"|S813|+2026-12-26T00:00:00Z/11
-Q117023828|P137|Q706946
+Q117023828|P137|Q706946|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER PEARL (IMO 9249219)"|S577|+2026-10-15T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q117023828|P1448|en:"Ever Pearl"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER PEARL (IMO 9249219)"|S813|+2026-12-26T00:00:00Z/11
 Q117023828|P8047|Q334|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER PEARL (IMO 9249219)"|S813|+2026-12-26T00:00:00Z/11
 Q117023830|P458|"9249245"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER PRIMA (IMO 9249245)"|S813|+2026-12-26T00:00:00Z/11
-Q117023830|P137|Q706946
+Q117023830|P137|Q706946|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER PRIMA (IMO 9249245)"|S577|+2026-06-11T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q117023830|P1448|en:"Ever Prima"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER PRIMA (IMO 9249245)"|S813|+2026-12-26T00:00:00Z/11
 Q117023830|P8047|Q145|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER PRIMA (IMO 9249245)"|S813|+2026-12-26T00:00:00Z/11
 Q83603038|P31|Q17210|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER URBAN (IMO 9169160)"|S813|+2026-12-26T00:00:00Z/11
@@ -2961,3 +2961,33 @@ LAST|P176|Q30931022|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|
 LAST|P617|"H2453"|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WISE (IMO 9950844)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P729|+2025-03-18T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WISE (IMO 9950844)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"563253200"|S854|"https://www.vesselfinder.com/vessels/details/9950844"|S1476|en:"VesselFinder: EVER WISE (IMO 9950844)"|S813|+2026-12-26T00:00:00Z/11
+Q117023828|P458|"9249219"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER PEARL (IMO 9249219)"|S577|+2026-10-15T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q117023828|P8047|Q334|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER PEARL (IMO 9249219)"|S577|+2026-10-15T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q117023828|P532|Q334|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER PEARL (IMO 9249219)"|S577|+2026-10-15T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q117023828|P2317|"9V9794"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER PEARL (IMO 9249219)"|S577|+2026-10-15T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q117023828|P1448|en:"Ever Pearl"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER PEARL (IMO 9249219)"|S577|+2026-10-15T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q117023828|P1093|17887|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER PEARL (IMO 9249219)"|S577|+2026-10-15T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q117023828|P4519|19309U191118|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER PEARL (IMO 9249219)"|S577|+2026-10-15T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q117023828|P2043|181.76U11573|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER PEARL (IMO 9249219)"|S577|+2026-10-15T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q117023828|P2261|28U11573|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER PEARL (IMO 9249219)"|S577|+2026-10-15T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q117023828|P617|"1052"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER PEARL (IMO 9249219)"|S577|+2026-10-15T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q117023828|P729|+2002-03-28T00:00:00Z/11|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER PEARL (IMO 9249219)"|S577|+2026-10-15T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q117023828|P2043|181.76U11573|S248|Q115433954|S854|"https://www.balticshipping.com/vessel/imo/9249219"|S1476|en:"EVER PEARL, Container ship, IMO 9249219"
+-STATEMENT|Q117023828$6947C499-313E-44ED-A25C-7877CE12BB0F
+-STATEMENT|Q117023828$40F29CCA-599E-4C14-92B8-38F9DBE7A40A
+Q117023828|Aen|"LT Pearl"
+Q117023830|P458|"9249245"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER PRIMA (IMO 9249245)"|S577|+2026-06-11T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q117023830|P8047|Q145|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER PRIMA (IMO 9249245)"|S577|+2026-06-11T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q117023830|P532|Q84|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER PRIMA (IMO 9249245)"|S577|+2026-06-11T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q117023830|P2317|"VQUK5"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER PRIMA (IMO 9249245)"|S577|+2026-06-11T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q117023830|P1448|en:"Ever Prima"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER PRIMA (IMO 9249245)"|S577|+2026-06-11T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q117023830|P1093|17887|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER PRIMA (IMO 9249245)"|S577|+2026-06-11T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q117023830|P4519|19311U191118|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER PRIMA (IMO 9249245)"|S577|+2026-06-11T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q117023830|P2043|181.76U11573|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER PRIMA (IMO 9249245)"|S577|+2026-06-11T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q117023830|P2261|28U11573|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER PRIMA (IMO 9249245)"|S577|+2026-06-11T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q117023830|P617|"1056"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER PRIMA (IMO 9249245)"|S577|+2026-06-11T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q117023830|P729|+2003-07-25T00:00:00Z/11|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER PRIMA (IMO 9249245)"|S577|+2026-06-11T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q117023830|P2043|181.76U11573|S248|Q115433954|S854|"https://www.balticshipping.com/vessel/imo/9249245"|S1476|en:"EVER PRIMA, Container ship, IMO 9249245"
+-STATEMENT|Q117023830$62487A22-49B2-41BF-B2FD-5DE5D7BDB743
+-STATEMENT|Q117023830$A085D3F8-4654-43AD-8B0F-0AACDCDFE6DC
+Q117023830|Aen|"Hatsu Prima"

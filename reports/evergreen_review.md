@@ -3,7 +3,7 @@
 ## Where things stand
 - Batches [91465](https://qs-dev.toolforge.org/batch/91465/) and
   [91689](https://qs-dev.toolforge.org/batch/91689/) ran.
-- Next batch: `next_quickstatements.txt` (2963 lines). Not yet run.
+- Next batch: `next_quickstatements.txt` (2993 lines). Not yet run.
 - The main source is now Evergreen Line's vessel particulars pages, which you pasted
   (https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp). They list 199 ships in
   14 classes, matching the overview's totals.
@@ -108,7 +108,10 @@ and flag are sourced (ClassNK ships and the five ABS ships whose pages you sent)
   registered owner and no other operating company.
 - **Ever Meta and Model:** operator cited to the ABS Details page, which calls them an "Evergreen 15K
   container carrier" project. This is weaker than an Owner tab.
-- **The other 19 have no reference for operator (P137).** To leave any out, delete its lines.
+- **Ever Pearl and Prima:** operator cited to their ClassNK pages, which give an Evergreen company as
+  registered owner and manager. Their builder, Evergreen Shipyard Corp., has no Wikidata item that I
+  found, so it is not set.
+- **The other 17 have no reference for operator (P137).** To leave any out, delete its lines.
 
 Their TEU, where only ABS gives it (Ever Magic, Meta, Model, Omni, Wise), is ABS's round design figure.
 
@@ -171,7 +174,7 @@ Record pages (and Tampa Triumph's and Ever Favor's register pages) would settle 
 
 ## Gaps after the next batch, by class register
 140 of 213 ships still lack something:
-Builder 107, Port 106, Call sign 25, Yard no. 18, MMSI 4.
+Builder 107, Port 104, Call sign 23, Yard no. 16, MMSI 4.
 Registers, from the IACS file of 2026-12-17: ABS https://ww2.eagle.org, ClassNK
 https://www.classnk.or.jp, Lloyd's Register https://www.lr.org, DNV https://vesselregister.dnv.com.
 
@@ -194,8 +197,8 @@ Still without an MMSI (1): Ever Favor.
 
 | Priority | Ship | IMO | Missing |
 |---|---|---|---|
-| 3 | Ever Pearl | 9249219 | Call sign, Port, Builder, Yard no. |
-| 3 | Ever Prima | 9249245 | Call sign, Port, Builder, Yard no. |
+| 3 | Ever Pearl | 9249219 | Builder |
+| 3 | Ever Prima | 9249245 | Builder |
 | 3 | Ever Eclat | 1025265 | Port, Builder, Yard no. |
 | 3 | Ever Edify | 1025277 | Port, Builder, Yard no. |
 | 3 | Ever Educe | 1025289 | Port, Builder, Yard no. |
