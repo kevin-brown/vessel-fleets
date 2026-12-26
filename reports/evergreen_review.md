@@ -3,7 +3,7 @@
 ## Where things stand
 - Batches [91465](https://qs-dev.toolforge.org/batch/91465/) and
   [91689](https://qs-dev.toolforge.org/batch/91689/) ran.
-- Next batch: `next_quickstatements.txt` (2603 lines). Not yet run.
+- Next batch: `next_quickstatements.txt` (2756 lines). Not yet run.
 - The main source is now Evergreen Line's vessel particulars pages, which you pasted
   (https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp). They list 199 ships in
   14 classes, matching the overview's totals.
@@ -101,57 +101,51 @@ and is missing from it. Equasis history would show which of the others have left
 | 9249233 | EVER PRIDE |
 | 9975791 | EVER ALLY |
 
-## ClassNK container ships that Evergreen does not list
-From your ClassNK search. A name alone does not show who operates a ship, so none of these is in the
-batch as Evergreen's. Ever Eclat, Edify, Educe, Magna, Match, Origin, Outwit, Verse, Verve, Vibe,
-Vista and Vive look like ships the pages do not yet show. Their ClassNK ship pages (management
-company and owner) would help settle it.
+## Added at your request although Evergreen does not list them
+22 container ships named "Ever ..." from your ClassNK and ABS searches. Their name, IMO number,
+class and (ClassNK) flag are sourced. **Their operator statements (P137 = Evergreen Marine) have no
+reference:** the search results do not name an operator. To leave any out, delete its lines.
 
-| Ship | IMO | Flag |
-|---|---|---|
-| Ever Eclat | 1025265 | Singapore |
-| Ever Edify | 1025277 | Singapore |
-| Ever Educe | 1025289 | Singapore |
-| Ever Magna | 9935399 | Singapore |
-| Ever Match | 9935387 | Singapore |
-| Ever Origin | 9919486 | Liberia |
-| Ever Outwit | 9913901 | Panama |
-| Ever Pearl | 9249219 | Singapore |
-| Ever Pride | 9249233 | United Kingdom |
-| Ever Prima | 9249245 | United Kingdom |
-| Ever Urban | 9169160 | Panama |
-| Ever Useful | 9168879 | Panama |
-| Ever Utile | 9188154 | Panama |
-| Ever Verse | 9951006 | Singapore |
-| Ever Verve | 9951018 | Singapore |
-| Ever Vibe | 9951032 | Singapore |
-| Ever Vista | 9951020 | Singapore |
-| Ever Vive | 9950997 | Singapore |
+A source for each can come from the ABS Record Owner tab (operating company) or the ClassNK ship
+page (management company). For Ever Eclat, this article reports the delivery to Evergreen; its site
+is blocked here, so I have not read it or cited it:
+https://www.shipmag.it/evergreen-amplia-la-flotta-a-metanolo-consegnata-la-ever-eclat-da-16-556-teu/
 
-## More unlisted ships, from ABS Record
-Your ABS searches (https://absrecord.eagle.org/#/absrecord/search) add these container ships. They
-show no flag or company, so none is in the batch.
+| Ship | IMO | Register | Item |
+|---|---|---|---|
+| Ever Eclat | 1025265 | ClassNK | new |
+| Ever Edify | 1025277 | ClassNK | new |
+| Ever Educe | 1025289 | ClassNK | new |
+| Ever Magic | 9935363 | ABS | new |
+| Ever Magna | 9935399 | ClassNK | new |
+| Ever Match | 9935387 | ClassNK | new |
+| Ever Meta | 9935428 | ABS | new |
+| Ever Model | 9935430 | ABS | new |
+| Ever Omni | 9919498 | ABS | new |
+| Ever Origin | 9919486 | ClassNK | new |
+| Ever Outwit | 9913901 | ClassNK | new |
+| Ever Pearl | 9249219 | ClassNK | existing |
+| Ever Prima | 9249245 | ClassNK | existing |
+| Ever Urban | 9169160 | ClassNK | existing |
+| Ever Useful | 9168879 | ClassNK | existing |
+| Ever Utile | 9188154 | ClassNK | existing |
+| Ever Verse | 9951006 | ClassNK | new |
+| Ever Verve | 9951018 | ClassNK | new |
+| Ever Vibe | 9951032 | ClassNK | new |
+| Ever Vista | 9951020 | ClassNK | new |
+| Ever Vive | 9950997 | ClassNK | new |
+| Ever Wise | 9950844 | ABS | new |
 
-| Ship | IMO | ABS class no. |
-|---|---|---|
-| Ever Magic | 9935363 | 25285479 |
-| Ever Meta | 9935428 | 25285475 |
-| Ever Model | 9935430 | 25285477 |
-| Ever Omni | 9919498 | 23284267 |
-| Ever Wise | 9950844 | 25286663 |
-
-**Ever Unicorn** (9196967) is now in the batch: ABS names Evergreen Marine (Singapore) as its
-operating company. Its flags (Panama 2002-2009, then Singapore) and names (LT Unicorn 2002-2005) come
-from the ABS timeline, replacing undated or contradictory name statements. The first "Ever Unicorn"
-period keeps Wikidata's start year of 2000; ABS shows only when it ended.
+Ever Unicorn is also in the batch, sourced to its ABS Owner tab. Ever Ally and Ever Pride already had
+Evergreen as operator.
 
 ## Flags changed on ClassNK's evidence
 - **Ever Greet and Ever Safety:** Panama to Singapore. The old call sign, MMSI and port are ended too.
 - **Ever Fine:** Liberia, where the US Coast Guard record showed Panama.
 
 ## Gaps after the next batch, by class register
-151 of 191 ships still lack something:
-Builder 92, Port 91, MMSI 87, Call sign 58, Yard no. 1, Flag 1.
+173 of 213 ships still lack something:
+Builder 112, Port 111, MMSI 106, Call sign 78, Yard no. 23, Flag 6.
 Registers, from the IACS file of 2026-12-17: ABS https://ww2.eagle.org, ClassNK
 https://www.classnk.or.jp, Lloyd's Register https://www.lr.org, DNV https://vesselregister.dnv.com.
 
@@ -160,20 +154,34 @@ details. ClassNK has no priority 2, as it does not show MMSI. Within a priority,
 
 | Register | Priority 1 | Priority 2 | Priority 3 |
 |---|---|---|---|
-| ClassNK | 0 | 0 | 68 |
-| ABS | 0 | 30 | 26 |
+| ClassNK | 0 | 0 | 85 |
+| ABS | 5 | 30 | 26 |
 | Lloyd's Register | 1 | 6 | 12 |
 
-### ClassNK (68)
+### ClassNK (85)
 
 Search https://www.classnk.or.jp/register/regships/regships.aspx by IMO number (ships have no direct
 links). Only fields ClassNK shows are listed. It does not show MMSI: get that from ITU MARS
 (https://mmsapp.itu.int/mmsapp/ShipStation/list).
 
-Still without an MMSI (50): Ever Balmy, Ever Basis, Ever Beady, Ever Beamy, Ever Befit, Ever Being, Ever Blink, Ever Bloom, Ever Career, Ever Center, Ever Chaste, Ever Clear, Ever Clever, Ever Concise, Ever Conform, Ever Connect, Ever Convey, Ever Cozy, Ever Create, Ever Crown, Ever Fashion, Ever Favor, Ever Fine, Ever Fond, Ever Fore, Ever Full, Ever Gifted, Ever Greet, Ever Lucky, Ever Mach, Ever Macro, Ever Mode, Ever Oasis, Ever Oath, Ever Obey, Ever Ocean, Ever Onward, Ever Opus, Ever Order, Ever Own, Ever Safety, Ever Superb, Ever Top, Ever Vast, Ever Vera, Ever Vert, Ever Vim, Ever Viva, Ever Vow, Green Celeste.
+Still without an MMSI (64): Ever Balmy, Ever Basis, Ever Beady, Ever Beamy, Ever Befit, Ever Being, Ever Blink, Ever Bloom, Ever Career, Ever Center, Ever Chaste, Ever Clear, Ever Clever, Ever Concise, Ever Conform, Ever Connect, Ever Convey, Ever Cozy, Ever Create, Ever Crown, Ever Eclat, Ever Edify, Ever Educe, Ever Fashion, Ever Favor, Ever Fine, Ever Fond, Ever Fore, Ever Full, Ever Gifted, Ever Greet, Ever Lucky, Ever Mach, Ever Macro, Ever Magna, Ever Match, Ever Mode, Ever Oasis, Ever Oath, Ever Obey, Ever Ocean, Ever Onward, Ever Opus, Ever Order, Ever Origin, Ever Outwit, Ever Own, Ever Safety, Ever Superb, Ever Top, Ever Urban, Ever Useful, Ever Vast, Ever Vera, Ever Verse, Ever Vert, Ever Verve, Ever Vibe, Ever Vim, Ever Vista, Ever Viva, Ever Vive, Ever Vow, Green Celeste.
 
 | Priority | Ship | IMO | Missing |
 |---|---|---|---|
+| 3 | Ever Eclat | 1025265 | Call sign, Port, Builder, Yard no. |
+| 3 | Ever Edify | 1025277 | Call sign, Port, Builder, Yard no. |
+| 3 | Ever Educe | 1025289 | Call sign, Port, Builder, Yard no. |
+| 3 | Ever Magna | 9935399 | Call sign, Port, Builder, Yard no. |
+| 3 | Ever Match | 9935387 | Call sign, Port, Builder, Yard no. |
+| 3 | Ever Origin | 9919486 | Call sign, Port, Builder, Yard no. |
+| 3 | Ever Outwit | 9913901 | Call sign, Port, Builder, Yard no. |
+| 3 | Ever Pearl | 9249219 | Call sign, Port, Builder, Yard no. |
+| 3 | Ever Prima | 9249245 | Call sign, Port, Builder, Yard no. |
+| 3 | Ever Verse | 9951006 | Call sign, Port, Builder, Yard no. |
+| 3 | Ever Verve | 9951018 | Call sign, Port, Builder, Yard no. |
+| 3 | Ever Vibe | 9951032 | Call sign, Port, Builder, Yard no. |
+| 3 | Ever Vista | 9951020 | Call sign, Port, Builder, Yard no. |
+| 3 | Ever Vive | 9950997 | Call sign, Port, Builder, Yard no. |
 | 3 | Ever Basis | 9786968 | Call sign, Port, Builder |
 | 3 | Ever Beady | 9786982 | Call sign, Port, Builder |
 | 3 | Ever Befit | 9784128 | Call sign, Port, Builder |
@@ -199,6 +207,7 @@ Still without an MMSI (50): Ever Balmy, Ever Basis, Ever Beady, Ever Beamy, Ever
 | 3 | Ever Ocean | 9872389 | Call sign, Port, Builder |
 | 3 | Ever Order | 9872406 | Call sign, Port, Builder |
 | 3 | Ever Own | 9913860 | Call sign, Port, Builder |
+| 3 | Ever Utile | 9188154 | Call sign, Port, Yard no. |
 | 3 | Ever Vast | 9950959 | Call sign, Port, Builder |
 | 3 | Ever Vera | 9950961 | Call sign, Port, Builder |
 | 3 | Ever Vert | 9950985 | Call sign, Port, Builder |
@@ -223,6 +232,7 @@ Still without an MMSI (50): Ever Balmy, Ever Basis, Ever Beady, Ever Beamy, Ever
 | 3 | Ever Mild | 9935284 | Port, Builder |
 | 3 | Ever Mode | 9935296 | Port, Builder |
 | 3 | Ever Safety | 9300465 | Port, Call sign |
+| 3 | Ever Useful | 9168879 | Builder, Yard no. |
 | 3 | Ever Aim | 9893917 | Call sign |
 | 3 | Ever Alp | 9893929 | Call sign |
 | 3 | Ever Art | 9893943 | Call sign |
@@ -240,13 +250,19 @@ Still without an MMSI (50): Ever Balmy, Ever Basis, Ever Beady, Ever Beamy, Ever
 | 3 | Ever Orient | 9872377 | Builder |
 | 3 | Ever Superb | 9300427 | Builder |
 | 3 | Ever Top | 9665619 | Yard no. |
+| 3 | Ever Urban | 9169160 | Yard no. |
 | 3 | Green Celebrity | 9859923 | Port |
 | 3 | Green Clarity | 9859935 | Port |
 
-### ABS (56)
+### ABS (61)
 
 | Priority | Ship | IMO | Missing |
 |---|---|---|---|
+| 1 | Ever Magic | 9935363 | Flag, Call sign, MMSI, Port, Builder, Yard no. |
+| 1 | Ever Meta | 9935428 | Flag, Call sign, MMSI, Port, Builder, Yard no. |
+| 1 | Ever Model | 9935430 | Flag, Call sign, MMSI, Port, Builder, Yard no. |
+| 1 | Ever Omni | 9919498 | Flag, Call sign, MMSI, Port, Builder, Yard no. |
+| 1 | Ever Wise | 9950844 | Flag, Call sign, MMSI, Port, Builder, Yard no. |
 | 2 | Ever Eagle | 9241310 | MMSI, Port, Builder |
 | 2 | Ever Fair | 9850886 | MMSI, Port, Builder |
 | 2 | Ever Fame | 9850800 | MMSI, Port, Builder |
