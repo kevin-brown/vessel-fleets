@@ -3,7 +3,7 @@
 ## Where things stand
 - Batches [91465](https://qs-dev.toolforge.org/batch/91465/) and
   [91689](https://qs-dev.toolforge.org/batch/91689/) ran.
-- Next batch: `next_quickstatements.txt` (3094 lines). Not yet run.
+- Next batch: `next_quickstatements.txt` (3139 lines). Not yet run.
 - The main source is now Evergreen Line's vessel particulars pages, which you pasted
   (https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp). They list 199 ships in
   14 classes, matching the overview's totals.
@@ -57,7 +57,7 @@ From ABS:
 - **Deadweight:** Ever Optima (33,503) and Outdo (33,512) against 32,500; Ever Command, Concert and
   Consist (about 22,380) against 21,500; Ever Echo (183,575 against 184,268).
 - **Gross tonnage:** Ever Echo (172,405 against 170,795).
-- **DWT:** Ever Eagle (75,898 against ABS's 75,873). Ever Aria's ABS page also lists a second,
+- **DWT:** Ever Eagle (75,898 against ABS's 75,873), Ever Utile (ClassNK 63,216 against 63,090). Ever Aria's ABS page also lists a second,
   inactive freeboard assignment of 241,815.5, which is not added.
 - **TEU:** Ever Bliss (2,926 against 2,881), Ever Brace (2,910 against 2,867), Ever Lovely (9,532 against
   ABS's 8,488).
@@ -114,7 +114,9 @@ and flag are sourced (ClassNK ships and the five ABS ships whose pages you sent)
 - **Ever Pearl and Prima:** operator cited to their ClassNK pages, which give an Evergreen company as
   registered owner and manager. Their builder, Evergreen Shipyard Corp., has no Wikidata item that I
   found, so it is not set.
-- **The other 17 have no reference for operator (P137).** To leave any out, delete its lines.
+- **Ever Utile:** operator cited to its ClassNK page, which gives Evergreen Marine Corp. (Taiwan)
+  as manager and Greencompass Marine as registered owner.
+- **The other 16 have no reference for operator (P137).** To leave any out, delete its lines.
 
 Their TEU, where only ABS gives it (Ever Magic, Meta, Model, Omni, Wise), is ABS's round design figure.
 
@@ -176,8 +178,8 @@ The US Coast Guard keeps old records, so Ever Fit and Fame have probably moved t
 Record pages (and Tampa Triumph's and Ever Favor's register pages) would settle it.
 
 ## Gaps after the next batch, by class register
-131 of 213 ships still lack something:
-Builder 101, Port 96, Yard no. 16, Call sign 16, MMSI 4.
+127 of 213 ships still lack something:
+Builder 98, Port 92, Yard no. 15, Call sign 12, MMSI 4.
 Registers, from the IACS file of 2026-12-17: ABS https://ww2.eagle.org, ClassNK
 https://www.classnk.or.jp, Lloyd's Register https://www.lr.org, DNV https://vesselregister.dnv.com.
 
@@ -190,7 +192,7 @@ details. ClassNK and ABS have no priority 2, as they do not show MMSI. Within a 
 | ABS | 0 | 0 | 38 |
 | Lloyd's Register | 0 | 1 | 17 |
 
-### ClassNK (84)
+### ClassNK (80)
 
 Search https://www.classnk.or.jp/register/regships/regships.aspx by IMO number (ships have no direct
 links). Only fields ClassNK shows are listed. It does not show MMSI: get that from ITU MARS
@@ -205,14 +207,10 @@ Still without an MMSI (1): Ever Favor.
 | 3 | Ever Eclat | 1025265 | Port, Builder, Yard no. |
 | 3 | Ever Edify | 1025277 | Port, Builder, Yard no. |
 | 3 | Ever Educe | 1025289 | Port, Builder, Yard no. |
-| 3 | Ever Laden | 9595448 | Call sign, Port, Builder |
-| 3 | Ever Lotus | 9604122 | Call sign, Port, Builder |
-| 3 | Ever Loyal | 9604158 | Call sign, Port, Builder |
 | 3 | Ever Magna | 9935399 | Port, Builder, Yard no. |
 | 3 | Ever Match | 9935387 | Port, Builder, Yard no. |
 | 3 | Ever Origin | 9919486 | Port, Builder, Yard no. |
 | 3 | Ever Outwit | 9913901 | Port, Builder, Yard no. |
-| 3 | Ever Utile | 9188154 | Call sign, Port, Yard no. |
 | 3 | Ever Verse | 9951006 | Port, Builder, Yard no. |
 | 3 | Ever Verve | 9951018 | Port, Builder, Yard no. |
 | 3 | Ever Vibe | 9951032 | Port, Builder, Yard no. |
