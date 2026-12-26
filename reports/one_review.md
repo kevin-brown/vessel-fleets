@@ -7,12 +7,12 @@
 - `one.csv` on `main` (pulled 25 December) has all 184. Its flags differ from ONE's list only on the four ships under Judgement calls; ONE Orinoco and Parana have none. It shows China for the three Seaspan ships, where Gard shows Singapore.
 
 ## Batch 3 (`next_quickstatements.txt`)
-1052 lines. It passes lint; the preview has not been run since the Seaspan and later ClassNK changes. Run it once.
+1160 lines. It passes lint; the preview has not been run since the Seaspan and later ClassNK changes. Run it once.
 
 - **MMSI and call signs:** from VesselFinder, fetched at one request every 10 seconds. MMSI coverage goes from 47 ships to 179. Each value matches the ship's flag number range.
 - **This departs from the fleet-review rule** that ship trackers are leads, not references. Delete the lines citing vesselfinder.com if you would rather keep to it.
 - **Flag to Singapore:** ONE Orinoco and Parana (VesselFinder and ONE's list).
-- **Not written:** VesselFinder shows another flag than Wikidata for ONE Hawk, ONE Treasure, ONE Ibis and ONE Crane (Liberia, against Panama) and ONE Cosmos (Singapore, against Panama). Check these on a register.
+- **Not written:** VesselFinder shows another flag than Wikidata for ONE Treasure, ONE Ibis and ONE Crane (Liberia, against Panama) and ONE Cosmos (Singapore, against Panama). Check these on a register.
 - **Three ships leave ONE:** Seaspan Osprey is now Sao Paulo Express (31 October 2025), Falcon is Parana Express (6 October) and Harrier is Espirito Santo Express (18 October). ABS Record gives the names, flags and dates; Seaspan's fleet list shows Hapag-Lloyd as charterer. ONE's operator statement ends with no date and Hapag-Lloyd is added, also with no date, since the charter start is not published.
 - **Their flags:** China, then Hong Kong, then Singapore. ABS shows no China period for Falcon or Harrier, so that statement just ends. The 4 June 2020 entries look like when ABS's record began, so they are not used as start dates.
 - **Their deadweight** is not written: ABS lists two load lines for each. Espirito Santo Express's class is shown as suspended.
@@ -38,6 +38,8 @@ Five more ClassNK ships: ONE Harbour, Humen, Manhattan, Modern and Henry Hudson.
 
 Eight more ClassNK ships: ONE Humber, MOL Charisma, Courage and Celebration, and NYK Meteor, Nebula, Romulus and Vega.
 
+Eight more ClassNK ships: ONE Altair, Clara, Hannover, Hammersmith, Majesty, Commitment, Hanoi and Hawk. ONE Hawk moves from Panama to Liberia (ClassNK, matching ONE and VesselFinder).
+
 ## What batch 91691 changed
 
 - **17 flag changes, Panama to:** Singapore, Liberia, Japan, Marshall Islands or Cayman Islands. Each rests on the ship's safety certificate (issued for the flag state, published by ONE) and ONE's list. Old flag and port end, date unknown.
@@ -58,7 +60,7 @@ Eight more ClassNK ships: ONE Humber, MOL Charisma, Courage and Celebration, and
 - ClassNK's TEU also differs on ONE Owl (14,026) and Los Andes, Arica and Callao Bridge (2,450 against 2,527).
 - TEU is left as ONE lists it. ClassNK differs slightly on ONE Munchen (13,894), MOL Endowment (4,803) and ONE Helsinki (8,930).
 - Call signs and MMSIs are ended on the strength of their number range. The reference attached shows the current flag, not the old number's end.
-- Kept Panama or left alone despite ONE's list (`one_flag_differences.csv`): ONE Hawk (9741413) and ONE Treasure (9773222) have Panama certificates. ONE Cosmos (9388340) has a Singapore certificate of October 2025, but US Coast Guard shows Hong Kong in January 2026.
+- Kept Panama or left alone despite ONE's list (`one_flag_differences.csv`): ONE Treasure (9773222) has a Panama certificate. ONE Cosmos (9388340) has a Singapore certificate of October 2025, but US Coast Guard shows Hong Kong in January 2026.
 - Some certificates behind the changes are old: NYK Daedalus 2021, ONE Theseus (undated scan, numbered 2021), ONE Triton 2021, ONE Columba 2022, NYK Silvia 2022.
 - Ship managers recorded as operator (Anglo-Eastern, Columbia) are left on 6 ships. Say if you want them ended.
 
@@ -88,26 +90,18 @@ The counts and tables below include both batches.
 
 ## Screenshots needed, by class register
 
-90 ships need more information. Start at the top of a table: ships with the most missing fields come first. Any number per message is fine, as long as each screenshot shows the IMO number.
+82 ships need more information. Start at the top of a table: ships with the most missing fields come first. Any number per message is fine, as long as each screenshot shows the IMO number.
 
 Capture the general particulars, dimensions, tonnage and builder details. ClassNK shows all of them on one page. I have not checked the other registers. **Missing** has no value on Wikidata; **Confirm** has a value with no source.
 
 MMSI is left out of these tables; batch 3 covers it.
 
-### ClassNK (37)
+### ClassNK (29)
 
 [ClassNK Register of Ships](https://www.classnk.or.jp/register/regships/regships.aspx), search by IMO. ONE Swan and ONE Motivator are placed here from their safety certificates and web results, not a class record.
 
 | Ship | IMO | Missing | Confirm |
 |---|---|---|---|
-| ONE Altair | 9468308 | width/beam, yard no. | builder |
-| ONE Clara | 9355408 | builder, yard no. | width/beam |
-| ONE Hannover | 9302138 | call sign, width/beam | builder |
-| One Hammersmith | 9395147 | width/beam, yard no. | builder |
-| One Majesty | 9424912 | width/beam, yard no. | builder |
-| One Commitment | 9629902 | builder, yard no. |  |
-| One Hanoi | 9588093 | builder, yard no. |  |
-| ONE Hawk | 9741413 | width/beam | flag, GT, length, deadweight, builder, yard no. |
 | NYK Fushimi | 9487964 | width/beam | flag, length, deadweight, builder, yard no. |
 | NYK Futago | 9487524 | width/beam | flag, length, deadweight, builder, yard no. |
 | ONE Blue Jay | 9741372 | width/beam | port, GT, length, builder, yard no. |
