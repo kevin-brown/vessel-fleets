@@ -4,7 +4,7 @@ Covers CMA CGM, APL and Mercosul Line ships. Batches 92018, 92019 and 92023 have
 
 ## What batches 92018, 92019 and 92023 did
 
-7705 commands on 408 ships: 288 existing items and 120 new ones.
+7705 commands on 407 ships: 287 existing items and 120 new ones.
 
 - **Operator:** 249 existing ships and all 120 new ones get CMA CGM (Santos gets Mercosul Line).
 - **Flags:** 0 existing ships change current flag and 0 get their first.
@@ -13,7 +13,7 @@ Covers CMA CGM, APL and Mercosul Line ships. Batches 92018, 92019 and 92023 have
 - **Removals:** 539 unsourced statements that a sourced fact contradicts (104 flags, 126 call signs, 85 ports of registry, 44 MMSI numbers, 12 operators, 29 gross tonnages, 15 lengths, 5 official names, 15 draughts, 2 yard numbers).
 - **Ranks:** none are set or changed.
 
-The new batch has 1488 commands, including 43 removals. It holds the Bureau Veritas data, the US-flag APL ships from the MARAD list (six new items), and Equasis history for CMA CGM Tanger and CMA CGM Lorenzaccio. Tanger was broken up in October 2023. It passes lint, but was not previewed because the Wikidata API is rate limiting.
+The new batch has 1513 commands, including 44 removals. It holds the Bureau Veritas data, the US-flag APL ships from the MARAD list (six new items), and Equasis history for CMA CGM Tanger, CMA CGM Lorenzaccio, Mont Ventoux and CMA CGM Lapis. Tanger was broken up in October 2023, and Lapis was renamed Messiniakos in December 2026. It passes lint, but was not previewed because the Wikidata API is rate limiting.
 
 ## Check before running
 
@@ -59,20 +59,19 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 
 ## What is still missing
 
-225 of the 408 ships are missing something or rest on a single weak source.
+224 of the 407 ships are missing something or rest on a single weak source.
 
 | Missing | Ships | Where to look |
 |---|---|---|
-| Operator | 1 | CMA CGM releases and [fleet pages](https://www.cma-cgm.com); Equasis company history; charter lists from Seaspan, Costamare, Danaos, Global Ship Lease, MPC and Euroseas |
 | Build date | 14 | Class register (see the lists below); Equasis |
 | Beam | 1 | Class register |
 | Gross tonnage | 1 | Class register; Equasis |
 | Yard number | 42 | Class register; shipbuilder releases |
 | Builder | 59 | Class register; shipbuilder releases |
 | Home port | 24 | Class register; EU MRV |
-| Official name | 2 | Equasis; class register |
-| MMSI | 78 | Equasis; [IMO GISIS](https://gisis.imo.org) |
-| Owner (not listed per ship) | 226 | Equasis registered owner. Most of these ships are chartered, and leasing companies are not added |
+| Official name | 1 | Equasis; class register |
+| MMSI | 77 | Equasis; [IMO GISIS](https://gisis.imo.org) |
+| Owner (not listed per ship) | 225 | Equasis registered owner. Most of these ships are chartered, and leasing companies are not added |
 
 **Needs a second source:** operator for 91 ships (EU MRV only), flag for 0 (EU MRV or Coast Guard only), size and build year for 2 (Coast Guard only). The same places apply.
 
@@ -123,7 +122,7 @@ Equasis names the class
 
 ### Ships that need another source
 
-205 ships where only the operator or MMSI is open, or whose class record is already used.
+204 ships where only the operator or MMSI is open, or whose class record is already used.
 
 | Ship | IMO | Missing | Second source for |
 |---|---|---|---|
@@ -192,7 +191,6 @@ Equasis names the class
 | CMA CGM Kruger | 9969091 | MMSI | – |
 | CMA CGM Krypton | 9996733 | builder | – |
 | CMA CGM Laguna | 9938171 | MMSI, home port | – |
-| CMA Cgm Lapis | 9386495 | operator | – |
 | CMA CGM Legacy | 9951537 | MMSI | – |
 | CMA CGM Lekki | 9694555 | yard no. | – |
 | CMA CGM Leo | 9399208 | yard no. | – |
@@ -260,7 +258,7 @@ Equasis names the class
 | CMA CGM Xiamen | 9400069 | yard no. | – |
 | Kuo Lin | 9796511 | builder | – |
 | Kuo Long | 9796509 | builder | – |
-| Mont Ventoux | 9129586 | official name, MMSI, yard no., builder | – |
+| Mont Ventoux | 9129586 | yard no., builder | – |
 | APL Boston | 9597496 | – | operator |
 | APL Columbus | 9597525 | – | operator |
 | APL Miami | 9597549 | – | operator |

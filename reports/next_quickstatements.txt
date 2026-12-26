@@ -1486,3 +1486,28 @@ Q83650898|P576|+2023-10-18T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.
 Q83650898|Aen|"Asturiano"
 Q83650898|Aen|"Asian Steamer"
 Q83650898|Aen|"Tropic Atlantic"
+Q83632048|P8047|Q778|P580|+2021-11-01T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Mont Ventoux (IMO 9129586)"|S813|+2026-12-26T00:00:00Z/11
+Q83632048|P8047|Q35|P580|+2019-03-01T00:00:00Z/11|P582|+2021-11-01T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Mont Ventoux (IMO 9129586)"|S813|+2026-12-26T00:00:00Z/11
+Q83632048|P8047|Q145|P580|+2005-01-01T00:00:00Z/11|P582|+2019-03-01T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Mont Ventoux (IMO 9129586)"|S813|+2026-12-26T00:00:00Z/11
+Q83632048|P1448|en:"Mont Ventoux"|P580|+2005-09-01T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Mont Ventoux (IMO 9129586)"|S813|+2026-12-26T00:00:00Z/11
+Q83632048|P137|Q1023867|P580|+2021-11-17T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Mont Ventoux (IMO 9129586)"|S813|+2026-12-26T00:00:00Z/11
+Q83632048|P127|Q1023867|P580|+2021-11-17T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Mont Ventoux (IMO 9129586)"|S813|+2026-12-26T00:00:00Z/11
+Q83632048|P2317|"C6FG6"|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Mont Ventoux (IMO 9129586)"|S813|+2026-12-26T00:00:00Z/11
+Q83632048|P587|"311001105"|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Mont Ventoux (IMO 9129586)"|S813|+2026-12-26T00:00:00Z/11
+Q83632048|P1093|18438|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Mont Ventoux (IMO 9129586)"|S813|+2026-12-26T00:00:00Z/11
+Q85977452|Len|"Messiniakos"
+Q85977452|Lmul|"Messiniakos"
+Q85977452|Lga|"Messiniakos"
+Q85977452|Lnb|"Messiniakos"
+Q85977452|Lpap|"Messiniakos"
+Q85977452|Aen|"CMA CGM Lapis"
+Q85977452|P1448|en:"Messiniakos"|P580|+2026-12-01T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Messiniakos (IMO 9386495)"|S813|+2026-12-26T00:00:00Z/11
+Q85977452|P1448|mul:"CMA Cgm Lapis"|P580|+2009-06-01T00:00:00Z/11|P582|+2026-12-01T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Messiniakos (IMO 9386495)"|S813|+2026-12-26T00:00:00Z/11
+Q85977452|P31|Q17210|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Messiniakos (IMO 9386495)"|S813|+2026-12-26T00:00:00Z/11
+Q85977452|P8047|Q1014|P580|+2009-06-01T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Messiniakos (IMO 9386495)"|S813|+2026-12-26T00:00:00Z/11
+Q85977452|P2317|"A8SD5"|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Messiniakos (IMO 9386495)"|S813|+2026-12-26T00:00:00Z/11
+Q85977452|P587|"636014199"|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Messiniakos (IMO 9386495)"|S813|+2026-12-26T00:00:00Z/11
+Q85977452|P1093|40560|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Messiniakos (IMO 9386495)"|S813|+2026-12-26T00:00:00Z/11
+Q85977452|P571|+2009-00-00T00:00:00Z/9|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Messiniakos (IMO 9386495)"|S813|+2026-12-26T00:00:00Z/11
+Q85977452|P729|+2009-06-17T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Messiniakos (IMO 9386495)"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q85977452$F7427EAB-731E-41B9-946E-505DAB0BDE3C
