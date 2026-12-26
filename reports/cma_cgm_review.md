@@ -4,13 +4,13 @@ Covers CMA CGM, APL and Mercosul Line ships. The batch is `next_quickstatements.
 
 ## What the batch does
 
-6005 commands on 402 ships: 285 existing items and 117 new ones.
+6126 commands on 402 ships: 285 existing items and 117 new ones.
 
-- **Operator:** 237 existing ships and all 117 new ones get CMA CGM.
-- **Flags:** 103 existing ships change current flag and 36 get their first.
+- **Operator:** 239 existing ships and all 117 new ones get CMA CGM.
+- **Flags:** 104 existing ships change current flag and 36 get their first.
 - **Names:** 103 existing items get a new label. Old names stay as aliases.
 - **Details:** flag, call sign, MMSI, build date, size, tonnage, yard and owner, where a source had them.
-- **Removals:** 469 unsourced statements that a sourced fact contradicts (101 flags, 124 call signs, 84 ports of registry, 44 MMSI numbers, 12 operators, 23 gross tonnages, 15 lengths, 5 official names, 14 draughts, 2 yard numbers).
+- **Removals:** 482 unsourced statements that a sourced fact contradicts (102 flags, 124 call signs, 84 ports of registry, 44 MMSI numbers, 12 operators, 23 gross tonnages, 15 lengths, 5 official names, 14 draughts, 2 yard numbers).
 - **Ranks:** none are set or changed.
 
 Lint passes and the offline preview shows no failing lines.
@@ -19,7 +19,7 @@ Lint passes and the offline preview shows no failing lines.
 
 - **Operator rests on EU MRV**, which names the ship manager in 2025, plus the CMA CGM or APL name. A ship could have left since.
 - **12 other operators are removed** (CPO, Reederei Nord, Columbia, Seatrade, Zeaborn and others). None had a source.
-- **10 items end up with two current flags**, because both are sourced. Queries may keep returning the old one.
+- **11 items end up with two current flags**, because both are sourced. Queries may keep returning the old one.
 - **Some new flags come from US Coast Guard records**, which can lag.
 - **CMA CGM Agadir becomes NOAH** (IMO 9265586) but keeps CMA CGM as operator. See the open questions.
 
@@ -47,7 +47,7 @@ Equasis (name, flag and company history, searched by IMO number) answers most of
 | 8616283 | President Truman (Q52332709) | US Coast Guard says scrapped. The APL operator statement has no end date |
 | 9632038 | MOL Quintet (Q83490519) | Now APL Esplanade (ITU agrees). Date of the rename |
 | 9454436 | CMA CGM Marco Polo (Q761593) | The batch replaces United Kingdom with Bahamas on a Coast Guard record. Flag periods |
-| 9261918 | CMA CGM Fort St Georges (Q18611010) | ITU has Malta (2023) and a newer Brazil record (19 June 2025) with no IMO number. No flag added |
+| 9261918 | CMA CGM Fort St Georges (Q18611010) | CMA CGM's page gives Malta, but ITU has a Brazil record with this IMO number (19 June 2025). The batch adds both, with no end date. Which is current? |
 | 9635652 | CMA CGM Voltaire (Q83638031) | ABS gives the Liberia flag, the Malta flag and three names the same date (23 November 2016). When did Liberia end? The batch removes the unsourced Liberia statement |
 
 **Older ITU records.** For these ships ITU last showed Malta (2021 to 2023) and Wikidata has another flag, so nothing was added. Which is current?
@@ -56,13 +56,13 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 
 ## What is still missing
 
-316 of the 402 ships are missing something or rest on a single weak source.
+311 of the 402 ships are missing something or rest on a single weak source.
 
 | Missing | Ships | Where to look |
 |---|---|---|
 | Operator | 2 | CMA CGM releases and [fleet pages](https://www.cma-cgm.com); Equasis company history; charter lists from Seaspan, Costamare, Danaos, Global Ship Lease, MPC and Euroseas |
-| Build date | 157 | Class register (see the lists below); Equasis |
-| Beam | 48 | Class register |
+| Build date | 154 | Class register (see the lists below); Equasis |
+| Beam | 47 | Class register |
 | Length | 36 | Class register |
 | Gross tonnage | 39 | Class register; Equasis |
 | Yard number | 183 | Class register; shipbuilder releases |
@@ -72,13 +72,13 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 | MMSI | 78 | Equasis; [IMO GISIS](https://gisis.imo.org) |
 | Owner (not listed per ship) | 269 | Equasis registered owner. Most of these ships are chartered, and leasing companies are not added |
 
-**Needs a second source:** operator for 143 ships (EU MRV only), flag for 1 (EU MRV or Coast Guard only), size and build year for 32 (Coast Guard only). The same places apply.
+**Needs a second source:** operator for 138 ships (EU MRV only), flag for 1 (EU MRV or Coast Guard only), size and build year for 32 (Coast Guard only). The same places apply.
 
 ### Ships to look up in a class register
 
-224 ships, grouped by the society in the [IACS vessels-in-class file](https://iacs.org.uk/membership/vessels-in-class) of 17 December 2026. Each group is in priority order: flag, then call sign, then the number of facts missing. Search by IMO number. A register will not settle operator or MMSI.
+223 ships, grouped by the society in the [IACS vessels-in-class file](https://iacs.org.uk/membership/vessels-in-class) of 17 December 2026. Each group is in priority order: flag, then call sign, then the number of facts missing. Search by IMO number. A register will not settle operator or MMSI.
 
-#### Bureau Veritas (158)
+#### Bureau Veritas (157)
 
 [BV fleet search](https://marine-offshore.bureauveritas.com/bv-fleet). The lookup failed after 12 ships, and the site was then down for maintenance
 
@@ -150,7 +150,6 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 | CMA CGM Eiffel | 9248112 | build date, beam, length | – | – |
 | CMA CGM Ermitage | 9961295 | build date, beam, yard no. | operator | – |
 | CMA CGM Eugenie | 9996991 | build date, yard no., home port | – | – |
-| CMA CGM Fort St Georges | 9261918 | build date, beam, yard no. | – | – |
 | CMA CGM Fort Ste Marie | 9261906 | build date, beam, yard no. | – | – |
 | CMA CGM J. Adams | 9780885 | MMSI, yard no., home port | – | – |
 | CMA CGM Khao Sok | 9925837 | build date, yard no., builder | – | – |
@@ -202,6 +201,7 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 | CMA CGM Dakhla | 9461594 | build date | operator | – |
 | CMA CGM Figaro | 9450600 | yard no. | – | – |
 | CMA CGM Florida | 9348704 | yard no. | – | – |
+| CMA CGM Fort St Georges | 9261918 | yard no. | – | – |
 | CMA CGM Gemini | 9410791 | yard no. | operator, size and build year | – |
 | CMA CGM Georg Forster | 9702144 | build date | – | – |
 | Cma Cgm Georgia | 9351127 | yard no. | – | – |
@@ -212,7 +212,6 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 | Cma Cgm La Scala | 9450612 | yard no. | – | – |
 | CMA CGM Lamartine | 9409194 | yard no. | operator, size and build year | – |
 | CMA CGM Magellan | 9454424 | build date | – | – |
-| CMA CGM Marco Polo | 9454436 | build date | – | – |
 | CMA CGM Marlin | 9322463 | build date | operator | – |
 | CMA CGM Nabucco | 9299630 | yard no. | size and build year | – |
 | CMA CGM Navegantes | 9303780 | yard no. | operator, size and build year | – |
@@ -346,7 +345,7 @@ Equasis names the class
 
 ### Ships that need another source
 
-92 ships where only the operator or MMSI is open, or whose class record is already used.
+88 ships where only the operator or MMSI is open, or whose class record is already used.
 
 | Ship | IMO | Missing | Second source for |
 |---|---|---|---|
@@ -376,7 +375,7 @@ Equasis names the class
 | CMA CGM Montreal | 9363417 | builder | operator |
 | CMA CGM Neva | 9745548 | builder | operator |
 | CMA CGM Norma | 9299812 | yard no. | – |
-| CMA CGM Osaka | 9400291 | build date, yard no. | operator |
+| CMA CGM Osaka | 9400291 | yard no. | – |
 | CMA CGM Phoenix | 9597501 | tonnage, home port | operator |
 | CMA CGM Platon | 9362437 | yard no. | – |
 | CMA CGM Pregolia | 9745500 | builder | operator |
@@ -397,7 +396,6 @@ Equasis names the class
 | APL Savannah | 9597513 | – | operator |
 | APL Singapura | 9632002 | – | operator |
 | APL Vancouver | 9597472 | – | operator |
-| CMA CGM Abidjan | 9323481 | – | operator |
 | Cma Cgm Africa Four | 9451965 | – | operator |
 | Cma Cgm Africa One | 9451915 | – | operator |
 | CMA CGM Africa Three | 9451939 | – | operator |
@@ -426,7 +424,6 @@ Equasis names the class
 | CMA CGM Innovation | 9951525 | – | operator |
 | CMA CGM Iron | 9996678 | – | operator |
 | CMA CGM Iskenderun | 9321902 | – | operator |
-| CMA CGM Ivanhoe | 9365805 | – | operator |
 | CMA CGM Lebu | 9443463 | – | operator |
 | CMA CGM Lisa Marie | 9729099 | – | operator |
 | CMA CGM Malta | 9301433 | – | operator |
@@ -440,8 +437,6 @@ Equasis names the class
 | CMA CGM Savannah | 9348431 | – | operator |
 | CMA CGM Semarang | 9377133 | – | operator |
 | CMA CGM Suez | 9312652 | – | operator |
-| CMA CGM Surabaya | 9412830 | – | operator |
-| CMA CGM Voltaire | 9635652 | – | operator |
 
 ## Values sourced on both sides
 
@@ -486,6 +481,7 @@ Both stay. Without dates or ranks the spider cannot tell which flag or name is c
 | 9632014 | Q52380536 | APL Merlion | length | 368.5 | 397.6 |
 | 9462017 | Q83638404 | APL Southampton | length | 349 | 347.05 |
 | 9410765 | Q83631844 | CMA CGM Cassiopeia | length | 363 | 363.61 |
+| 9261918 | Q18611010 | CMA CGM Fort St Georges | length | 197.7 | 197.2 |
 | 9399193 | Q83631983 | CMA CGM Libra | length | 363 | 363.61 |
 | 9410806 | Q83632178 | CMA CGM Lyra | length | 363 | 363.61 |
 | 9550307 | Q117026164 | CMA CGM Nacala | length | 171 | 171.99 |
@@ -504,7 +500,7 @@ Both stay. Without dates or ranks the spider cannot tell which flag or name is c
 | 9410765 | Q83631844 | CMA CGM Cassiopeia | draught | 15 | 15.64 |
 | 9526502 | Q52380024 | CMA CGM Cleveland | draught | 14.5 | 14.848 |
 | 9299642 | Q2931717 | CMA CGM Fidelio | draught | 14.5 | 15 |
-| 9365805 | Q83578120 | CMA CGM Ivanhoe | draught | 15 | 16.4 |
+| 9365805 | Q83578120 | CMA CGM Ivanhoe | draught | 15 | 16.4, 15.65 |
 | 9399193 | Q83631983 | CMA CGM Libra | draught | 15 | 15.64 |
 | 9410806 | Q83632178 | CMA CGM Lyra | draught | 15 | 15.64 |
 | 9538658 | Q83649719 | CMA CGM Nansha | draught | 14.5 | 14.848 |
@@ -529,6 +525,7 @@ Both stay. Without dates or ranks the spider cannot tell which flag or name is c
 | 9410753 | Q83638403 | CMA CGM Callisto | gross tonnage | 135000 | 131332 |
 | 9356696 | Q52377431 | CMA CGM Francoise Sagan | gross tonnage | 76928 | 76826 |
 | 9410806 | Q83632178 | CMA CGM Lyra | gross tonnage | 135000 | 131332 |
+| 9454436 | Q761593 | CMA CGM Marco Polo | gross tonnage | 175343 | 176546 |
 | 9839923 | Q101933876 | CMA CGM Panama | gross tonnage | 145000 | 149314 |
 | 9722704 | Q83641554 | CMA CGM Tanya | gross tonnage | 94440 | 95680 |
 | 9674567 | Q52380702 | CMA CGM Thames | gross tonnage | 95263 | 96253 |
@@ -548,24 +545,12 @@ CMA CGM runs about 700 ships, so this is not the whole fleet. Missing are many c
 
 ## CMA CGM pages that would answer more
 
-195 ships whose pages you have not sent. A page can give operator, flag, call sign, name, size, tonnage, builder and delivery date, but not MMSI, yard number or home port. "Built" is often blank, so a build date may stay open. Some links will return "not found", as CMA CGM Tanger (9259836), Lapis (9386495), Jakarta (9265574) and NOAH (9265586) did.
+183 ships whose pages you have not sent. A page can give operator, flag, call sign, name, size, tonnage, builder and delivery date, but not MMSI, yard number or home port. "Built" is often blank, so a build date may stay open. Some links will return "not found", as CMA CGM Tanger (9259836), Lapis (9386495), Jakarta (9265574) and NOAH (9265586) did.
 
-### Would help with an open question (12)
+### Would help with an open question (0)
 
 | Ship | IMO | Question | Page |
 |---|---|---|---|
-| APL Esplanade | 9632038 | open question | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632038/apl-esplanade) |
-| CMA CGM Abidjan | 9323481 | which flag is current | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9323481/cma-cgm-abidjan) |
-| CMA CGM Fort St Georges | 9261918 | open question | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9261918/cma-cgm-fort-st-georges) |
-| CMA CGM Ivanhoe | 9365805 | which flag is current | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9365805/cma-cgm-ivanhoe) |
-| CMA CGM Marco Polo | 9454436 | open question | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454436/cma-cgm-marco-polo) |
-| CMA CGM Osaka | 9400291 | which flag is current | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9400291/cma-cgm-osaka) |
-| CMA CGM Shakespeare | 9780653 | which flag is current | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9780653/cma-cgm-shakespeare) |
-| CMA CGM Surabaya | 9412830 | which flag is current | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9412830/cma-cgm-surabaya) |
-| CMA CGM Verdi | 9331165 | which flag is current | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9331165/cma-cgm-verdi) |
-| CMA CGM Vitoria | 9434905 | which flag is current | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9434905/cma-cgm-vitoria) |
-| CMA CGM Voltaire | 9635652 | open question | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9635652/cma-cgm-voltaire) |
-| CMA CGM Xiamen | 9400069 | which flag is current | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9400069/cma-cgm-xiamen) |
 
 ### Would fill a gap (124)
 
