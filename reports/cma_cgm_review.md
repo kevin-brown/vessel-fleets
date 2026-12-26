@@ -4,7 +4,7 @@ Covers CMA CGM, APL and Mercosul Line ships. The batch is `next_quickstatements.
 
 ## What the batch does
 
-7362 commands on 401 ships: 285 existing items and 116 new ones.
+7423 commands on 401 ships: 285 existing items and 116 new ones.
 
 - **Operator:** 244 existing ships and all 116 new ones get CMA CGM.
 - **Flags:** 104 existing ships change current flag and 36 get their first.
@@ -57,18 +57,18 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 
 ## What is still missing
 
-290 of the 401 ships are missing something or rest on a single weak source.
+288 of the 401 ships are missing something or rest on a single weak source.
 
 | Missing | Ships | Where to look |
 |---|---|---|
 | Operator | 2 | CMA CGM releases and [fleet pages](https://www.cma-cgm.com); Equasis company history; charter lists from Seaspan, Costamare, Danaos, Global Ship Lease, MPC and Euroseas |
-| Build date | 94 | Class register (see the lists below); Equasis |
+| Build date | 88 | Class register (see the lists below); Equasis |
 | Beam | 1 | Class register |
 | Length | 1 | Class register |
 | Gross tonnage | 2 | Class register; Equasis |
-| Yard number | 156 | Class register; shipbuilder releases |
-| Builder | 65 | Class register; shipbuilder releases |
-| Home port | 71 | Class register; EU MRV |
+| Yard number | 150 | Class register; shipbuilder releases |
+| Builder | 63 | Class register; shipbuilder releases |
+| Home port | 65 | Class register; EU MRV |
 | Official name | 2 | Equasis; class register |
 | MMSI | 78 | Equasis; [IMO GISIS](https://gisis.imo.org) |
 | Owner (not listed per ship) | 266 | Equasis registered owner. Most of these ships are chartered, and leasing companies are not added |
@@ -77,7 +77,7 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 
 ### Ships to look up in a class register
 
-168 ships, grouped by the society in the [IACS vessels-in-class file](https://iacs.org.uk/membership/vessels-in-class) of 17 December 2026. Each group is in priority order: flag, then call sign, then the number of facts missing. Search by IMO number. A register will not settle operator or MMSI.
+162 ships, grouped by the society in the [IACS vessels-in-class file](https://iacs.org.uk/membership/vessels-in-class) of 17 December 2026. Each group is in priority order: flag, then call sign, then the number of facts missing. Search by IMO number. A register will not settle operator or MMSI.
 
 #### Bureau Veritas (144)
 
@@ -253,19 +253,6 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 | CMA CGM Argentina | 9839909 | build date | operator | – |
 | CMA CGM Longoni | 9673654 | builder | – | – |
 
-#### American Bureau of Shipping (6)
-
-[ABS Record](https://absrecord.eagle.org)
-
-| Ship | IMO | Missing | Second source for | Also classed with |
-|---|---|---|---|---|
-| CMA CGM Imagination | 9948231 | MMSI, build date, yard no., builder, home port | – | – |
-| CMA CGM Wisdom | 9952830 | MMSI, build date, yard no., builder, home port | – | – |
-| CMA CGM Kruger | 9969091 | MMSI, build date, yard no., home port | – | – |
-| CMA CGM Mercantour | 9969089 | MMSI, build date, yard no., home port | – | – |
-| CMA CGM Austral | 1093494 | build date, yard no., home port | – | – |
-| CMA CGM Indian | 1093470 | build date, yard no., home port | – | – |
-
 #### Not listed by IACS (2)
 
 Equasis names the class
@@ -277,7 +264,7 @@ Equasis names the class
 
 ### Ships that need another source
 
-122 ships where only the operator or MMSI is open, or whose class record is already used.
+126 ships where only the operator or MMSI is open, or whose class record is already used.
 
 | Ship | IMO | Missing | Second source for |
 |---|---|---|---|
@@ -311,10 +298,12 @@ Equasis names the class
 | CMA CGM Francoise Sagan | 9356696 | yard no. | operator |
 | CMA CGM Gold | 9996783 | MMSI | – |
 | CMA CGM Harmony | 9952828 | MMSI | – |
+| CMA CGM Imagination | 9948231 | MMSI | – |
 | CMA CGM Indianapolis | 9953717 | MMSI, builder | – |
 | CMA CGM Integrity | 9897781 | MMSI | – |
 | CMA CGM Jacques Junior | 9722716 | yard no. | – |
 | CMA CGM Kribi | 9694543 | yard no. | – |
+| CMA CGM Kruger | 9969091 | MMSI | – |
 | CMA CGM Krypton | 9996733 | builder | – |
 | CMA CGM Legacy | 9951537 | MMSI | – |
 | CMA CGM Lekki | 9694555 | yard no. | – |
@@ -325,6 +314,7 @@ Equasis names the class
 | CMA CGM Manaus | 9434917 | yard no. | – |
 | CMA CGM Melisande | 9473028 | builder | – |
 | CMA CGM Mendelssohn | 9449106 | MMSI, builder | operator |
+| CMA CGM Mercantour | 9969089 | MMSI | – |
 | CMA CGM Mercury | 9996719 | MMSI | – |
 | CMA CGM Monaco | 9946075 | MMSI, builder | – |
 | CMA CGM Montreal | 9363417 | builder | operator |
@@ -352,6 +342,7 @@ Equasis names the class
 | CMA CGM Veracruz | 9418377 | MMSI | – |
 | CMA CGM Vila Do Conde | 9434929 | yard no. | – |
 | CMA CGM Vitoria | 9434905 | yard no. | – |
+| CMA CGM Wisdom | 9952830 | MMSI | – |
 | CMA CGM Xiamen | 9400069 | yard no. | – |
 | Kuo Lin | 9796511 | builder | – |
 | Kuo Long | 9796509 | builder | – |
