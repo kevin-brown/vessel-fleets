@@ -3,7 +3,7 @@
 ## Where things stand
 - Batches [91465](https://qs-dev.toolforge.org/batch/91465/) and
   [91689](https://qs-dev.toolforge.org/batch/91689/) ran.
-- Next batch: `next_quickstatements.txt` (3139 lines). Not yet run.
+- Next batch: `next_quickstatements.txt` (3216 lines). Not yet run.
 - The main source is now Evergreen Line's vessel particulars pages, which you pasted
   (https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp). They list 199 ships in
   14 classes, matching the overview's totals.
@@ -116,42 +116,17 @@ and flag are sourced (ClassNK ships and the five ABS ships whose pages you sent)
   found, so it is not set.
 - **Ever Utile:** operator cited to its ClassNK page, which gives Evergreen Marine Corp. (Taiwan)
   as manager and Greencompass Marine as registered owner.
-- **The other 16 have no reference for operator (P137).** To leave any out, delete its lines.
+- **Ever Eclat, Edify, Educe, Magna and Match:** operator cited to their ClassNK pages, which give
+  Evergreen Marine (Asia) as registered owner and Evergreen Marine Corp. (Taiwan) as manager.
+- **Ever Origin and Outwit:** their ClassNK pages show outside owners and managers (Eastern Muse and
+  Toei Korea; Forward Gloria, and Daiwa Kisen), so they look chartered and still have no operator
+  reference.
+- **11 ships in all still have no reference for operator (P137):** Q83603038, Q83603051, Ever Omni, Ever Origin, Ever Outwit, Ever Verse, Ever Verve, Ever Vibe, Ever Vista, Ever Vive, Ever Wise. To leave any out, delete its lines.
 
 Their TEU, where only ABS gives it (Ever Magic, Meta, Model, Omni, Wise), is ABS's round design figure.
 
 A source for each can come from the ABS Record Owner tab (operating company) or the ClassNK ship
-page (management company). For Ever Eclat, this article reports the delivery to Evergreen; its site
-is blocked here, so I have not read it or cited it:
-https://www.shipmag.it/evergreen-amplia-la-flotta-a-metanolo-consegnata-la-ever-eclat-da-16-556-teu/
-
-| Ship | IMO | Register | Item |
-|---|---|---|---|
-| Ever Eclat | 1025265 | ClassNK | new |
-| Ever Edify | 1025277 | ClassNK | new |
-| Ever Educe | 1025289 | ClassNK | new |
-| Ever Magic | 9935363 | ABS | new |
-| Ever Magna | 9935399 | ClassNK | new |
-| Ever Match | 9935387 | ClassNK | new |
-| Ever Meta | 9935428 | ABS | new |
-| Ever Model | 9935430 | ABS | new |
-| Ever Omni | 9919498 | ABS | new |
-| Ever Origin | 9919486 | ClassNK | new |
-| Ever Outwit | 9913901 | ClassNK | new |
-| Ever Pearl | 9249219 | ClassNK | existing |
-| Ever Prima | 9249245 | ClassNK | existing |
-| Ever Urban | 9169160 | ClassNK | existing |
-| Ever Useful | 9168879 | ClassNK | existing |
-| Ever Utile | 9188154 | ClassNK | existing |
-| Ever Verse | 9951006 | ClassNK | new |
-| Ever Verve | 9951018 | ClassNK | new |
-| Ever Vibe | 9951032 | ClassNK | new |
-| Ever Vista | 9951020 | ClassNK | new |
-| Ever Vive | 9950997 | ClassNK | new |
-| Ever Wise | 9950844 | ABS | new |
-
-Ever Unicorn is also in the batch, sourced to its ABS Owner tab. Ever Ally and Ever Pride already had
-Evergreen as operator.
+page (management company).
 
 ## Flags changed on ClassNK's evidence
 - **Ever Greet and Ever Safety:** Panama to Singapore. The old call sign, MMSI and port are ended too.
@@ -178,8 +153,8 @@ The US Coast Guard keeps old records, so Ever Fit and Fame have probably moved t
 Record pages (and Tampa Triumph's and Ever Favor's register pages) would settle it.
 
 ## Gaps after the next batch, by class register
-127 of 213 ships still lack something:
-Builder 98, Port 92, Yard no. 15, Call sign 12, MMSI 4.
+120 of 213 ships still lack something:
+Builder 91, Port 85, Call sign 12, Yard no. 8, MMSI 4.
 Registers, from the IACS file of 2026-12-17: ABS https://ww2.eagle.org, ClassNK
 https://www.classnk.or.jp, Lloyd's Register https://www.lr.org, DNV https://vesselregister.dnv.com.
 
@@ -192,7 +167,7 @@ details. ClassNK and ABS have no priority 2, as they do not show MMSI. Within a 
 | ABS | 0 | 0 | 38 |
 | Lloyd's Register | 0 | 1 | 17 |
 
-### ClassNK (80)
+### ClassNK (73)
 
 Search https://www.classnk.or.jp/register/regships/regships.aspx by IMO number (ships have no direct
 links). Only fields ClassNK shows are listed. It does not show MMSI: get that from ITU MARS
@@ -204,13 +179,6 @@ Still without an MMSI (1): Ever Favor.
 |---|---|---|---|
 | 3 | Ever Pearl | 9249219 | Builder |
 | 3 | Ever Prima | 9249245 | Builder |
-| 3 | Ever Eclat | 1025265 | Port, Builder, Yard no. |
-| 3 | Ever Edify | 1025277 | Port, Builder, Yard no. |
-| 3 | Ever Educe | 1025289 | Port, Builder, Yard no. |
-| 3 | Ever Magna | 9935399 | Port, Builder, Yard no. |
-| 3 | Ever Match | 9935387 | Port, Builder, Yard no. |
-| 3 | Ever Origin | 9919486 | Port, Builder, Yard no. |
-| 3 | Ever Outwit | 9913901 | Port, Builder, Yard no. |
 | 3 | Ever Verse | 9951006 | Port, Builder, Yard no. |
 | 3 | Ever Verve | 9951018 | Port, Builder, Yard no. |
 | 3 | Ever Vibe | 9951032 | Port, Builder, Yard no. |
