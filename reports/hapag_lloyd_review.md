@@ -1,6 +1,6 @@
 # Hapag-Lloyd fleet review (container line), 2026-12-26
 
-Batches 91461, 91688, 92298 and 92333 ran and verified. `data/wikidata/hapag_lloyd.csv` has 279 ships and has not been re-run since batch 92333. That batch added the last 3 names on the company's fleet pages, so the list should now have 282.
+Batches 91461, 91688, 92298 and 92333 ran and verified. `data/wikidata/hapag_lloyd.csv`, re-pulled after batch 92333, has 282 ships: every name on the company's fleet pages. It lacks a deadweight for 33, a length for 7, and a gross tonnage and MMSI for 2 each.
 
 The company says it had 301 container ships on 30 September 2026. Its pages name 282.
 
