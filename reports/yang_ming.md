@@ -37,7 +37,7 @@ Owner is left out: most ships lack it, and class registers generally do not sett
 
 ### American Bureau of Shipping (42 ships)
 
-[ABS Record](https://absrecord.eagle.org/). Searches by IMO number, but requires agreeing to its terms of use first, so I have not searched it.
+[ABS Record](https://absrecord.eagle.org/). Searches by IMO number. Its [terms of use](https://ww2.eagle.org/en/terms-of-use.html) ban robots and automated copying, so look these up by hand.
 
 | Ship | IMO | Missing |
 |---|---|---|
