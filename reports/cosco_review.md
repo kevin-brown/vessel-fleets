@@ -3,7 +3,7 @@
 ## Where it stands
 - Batches [91464](https://qs-dev.toolforge.org/batch/91464/) and [92331](https://qs-dev.toolforge.org/batch/92331/) ran. In 92331, 877 of 889 lines verified; the other 12 are below.
 - `data/wikidata/cosco.csv` (pulled from `main` after 92331) lists 211 ships. COSCO SHIPPING Lines reported 466 at the end of October 2026.
-- `next_quickstatements.txt` is now a **23-line cleanup** that has not been run. A unit mistake of mine (`U199`) in 92331 added a second copy of the gross tonnage on 12 ships. The cleanup removes those copies and puts the reference on the original figure.
+- `next_quickstatements.txt` holds a **23-line cleanup** followed by five more UK-flagged ships (26 lines). It has not been run. A unit mistake of mine (`U199`) in 92331 added a second copy of the gross tonnage on 12 ships. The cleanup removes those copies and puts the reference on the original figure.
 - COSCO Hellas and Yantian I are flagged Malta but still carry Greek MMSI numbers (241459000 and 240499000). ITU should have the new ones.
 
 ## Gaps
@@ -60,15 +60,11 @@ MRV cannot close the gap to the company's 466 ships: it covers only ships callin
 
 ## CCS operator search and IACS name search
 - **CCS register:** all but one of the 142 container ships operated by Shanghai Ocean Shipping were already in the fleet file. The exception is Tian Xiang He, in the open questions. Other COSCO operator names added nothing for COSCO SHIPPING Lines: the new ships belong to COSCO SHIPPING Bulk (2) and Specialized Carriers (14, multipurpose).
+- **IACS names, added:** COSCO Felixstowe, Hamburg, Hong Kong, Rotterdam and Singapore. **Judgement call:** Lloyd's shows them UK-flagged with owner COSCO Shipholdings UK; that and the names are all that says COSCO SHIPPING Lines operates them.
 - **IACS names, candidates not added:**
 
 | IMO | Ship | What is known |
 |---|---|---|
-| 9246401 | COSCO Felixstowe | Lloyd's: UK flag, owner COSCO Shipholdings UK |
-| 9221085 | COSCO Hamburg | Same |
-| 9227778 | COSCO Hong Kong | Same |
-| 9221073 | COSCO Rotterdam | Same |
-| 9221102 | COSCO Singapore | Same |
 | 9286011 | CSCL Africa | Current name in the IACS file (ABS). Operator not checked |
 | 9314258 | CSCL Long Beach | Same |
 | 9314234 | CSCL Zeebrugge | Same |
