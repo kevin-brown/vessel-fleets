@@ -1,10 +1,9 @@
 # OOCL fleet review, 25 December 2026
 
-`next_quickstatements.txt` covers 159 ships (1654 lines): 97 under OOCL names (72 already on Wikidata, 25 new)
-and 62 chartered under other names (47 already on Wikidata, 15 new).
-`preview` shows no failing lines and no new problems, and `lint` shows no errors and two warnings (moved references that never had a retrieved date). It has not been run.
+The batch ran as [QuickStatements batch 92272](https://qs-dev.toolforge.org/batch/92272/): 159 ships, 1654 commands, all verified on Wikidata on 26 December 2026.
+`data/wikidata/oocl.csv` now lists 158 of them (Manet is ended).
 
-## What it does
+## What the batch did
 
 - Adds OOCL as operator to every ship and creates the missing ones. OOCL-named ships also get a referenced flag.
 - Renames NYK Helios, Hermes and Hercules to OOCL Poland, Egypt and France, and Shanghai Trader to OOCL St. Lawrence. Fixes placeholder and mis-cased labels.
@@ -17,7 +16,7 @@ Their old flags, call signs and port are ended with an unknown date.
 
 - Operator, flag, capacity, year and ownership: OOIL's 2025 Annual Report (as of 31 December 2025).
 - ITU MARS, the DNV and CCS registers and EU MRV supply second references and particulars. ITU records can be a few years old.
-- **203 statements rest on VesselFinder alone** (mostly deadweight, beam and length). It is a ship tracker, which the review rules treat as a lead, not a reference. To leave them out, delete the lines containing `vesselfinder` before running.
+- **203 statements rest on VesselFinder alone** (mostly deadweight, beam and length). It is a ship tracker, which the review rules treat as a lead, not a reference. These are worth replacing with a register source.
 - The four Seaspan ships (Chancay, Chile, Ecuador, Peru): the 2026 Interim Report says OOCL takes four chartered Seaspan ships in the second half of 2026 without naming them; DNV names them, with Seaspan as manager.
 - OOCL Grace and Wisdom: operator from a naming release and the Interim Report; IMO from DNV or ITU.
 - Owner is Orient Overseas (International) Limited (Q7102304), only for ships the report lists as owned. The single-ship companies in the registers were not used.
@@ -29,7 +28,7 @@ Their old flags, call signs and port are ended with an unknown date.
 - **OOCL Brazil and OOCL Durban** now show as ONE Brazil and ONE Durban. **OOCL Rauma** now shows as Elbspring.
 - **OOCL Faith** was named in November, but I found no report of delivery.
 
-## Statements the batch removes
+## Statements the batch removed
 
 All but the last had no reference.
 
