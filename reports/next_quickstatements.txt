@@ -1,0 +1,41 @@
+CREATE
+LAST|Lmul|"Humboldt Express"
+LAST|Len|"Humboldt Express"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/vessel/humboldt-express.html"|S1476|en:"Humboldt Express (Hapag-Lloyd)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P458|"9938444"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/vessel/humboldt-express.html"|S1476|en:"Humboldt Express (Hapag-Lloyd)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/vessel/humboldt-express.html"|S1476|en:"Humboldt Express (Hapag-Lloyd)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Humboldt Express"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/vessel/humboldt-express.html"|S1476|en:"Humboldt Express (Hapag-Lloyd)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q1014|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/vessel/humboldt-express.html"|S1476|en:"Humboldt Express (Hapag-Lloyd)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q3748|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/vessel/humboldt-express.html"|S1476|en:"Humboldt Express (Hapag-Lloyd)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"5LPH8"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/vessel/humboldt-express.html"|S1476|en:"Humboldt Express (Hapag-Lloyd)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P587|"636093271"|S854|"https://www.vesselfinder.com/vessels/details/9938444"|S1476|en:"VesselFinder: HUMBOLDT EXPRESS (IMO 9938444)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P571|+2024-00-00T00:00:00Z/9|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/vessel/humboldt-express.html"|S1476|en:"Humboldt Express (Hapag-Lloyd)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|124012|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/vessel/humboldt-express.html"|S1476|en:"Humboldt Express (Hapag-Lloyd)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P4519|140994U191118|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/vessel/humboldt-express.html"|S1476|en:"Humboldt Express (Hapag-Lloyd)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|335U11573|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/vessel/humboldt-express.html"|S1476|en:"Humboldt Express (Hapag-Lloyd)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|51U11573|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/vessel/humboldt-express.html"|S1476|en:"Humboldt Express (Hapag-Lloyd)"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Iquique Express"
+LAST|Len|"Iquique Express"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/vessel/iquique-express.html"|S1476|en:"Iquique Express (Hapag-Lloyd)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P458|"9938456"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/vessel/iquique-express.html"|S1476|en:"Iquique Express (Hapag-Lloyd)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/vessel/iquique-express.html"|S1476|en:"Iquique Express (Hapag-Lloyd)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Iquique Express"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/vessel/iquique-express.html"|S1476|en:"Iquique Express (Hapag-Lloyd)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q1014|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/vessel/iquique-express.html"|S1476|en:"Iquique Express (Hapag-Lloyd)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q3748|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/vessel/iquique-express.html"|S1476|en:"Iquique Express (Hapag-Lloyd)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"5LQD5"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/vessel/iquique-express.html"|S1476|en:"Iquique Express (Hapag-Lloyd)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P587|"636093285"|S854|"https://www.vesselfinder.com/vessels/details/9938456"|S1476|en:"VesselFinder: IQUIQUE EXPRESS (IMO 9938456)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P571|+2024-00-00T00:00:00Z/9|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/vessel/iquique-express.html"|S1476|en:"Iquique Express (Hapag-Lloyd)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|124012|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/vessel/iquique-express.html"|S1476|en:"Iquique Express (Hapag-Lloyd)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P4519|140930U191118|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/vessel/iquique-express.html"|S1476|en:"Iquique Express (Hapag-Lloyd)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|335U11573|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/vessel/iquique-express.html"|S1476|en:"Iquique Express (Hapag-Lloyd)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|51U11573|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/vessel/iquique-express.html"|S1476|en:"Iquique Express (Hapag-Lloyd)"|S813|+2026-12-26T00:00:00Z/11
+Q52344838|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/vessel/duesseldorf-express.html"|S1476|en:"Düsseldorf Express (Hapag-Lloyd)"|S813|+2026-12-26T00:00:00Z/11
+Q52344838|P587|"211262480"|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9143556"|S1476|en:"VesselFinder: DUESSELDORF EXPRESS (IMO 9143556)"|S813|+2026-12-26T00:00:00Z/11
+Q52344838|P587|"310768000"|S854|"https://www.vesselfinder.com/vessels/details/9143556"|S1476|en:"VesselFinder: DUESSELDORF EXPRESS (IMO 9143556)"|S813|+2026-12-26T00:00:00Z/11
+Q52344838|P127|Q819094|S854|"https://vesselregister.dnv.com/vesselregister/details/G93310"|S1476|en:"DNV Vessel Register: Düsseldorf Express (IMO 9143556)"|S813|+2026-12-26T00:00:00Z/11
+Q52344838|P4519|66525U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/G93310"|S1476|en:"DNV Vessel Register: Düsseldorf Express (IMO 9143556)"|S813|+2026-12-26T00:00:00Z/11
+Q52344838|P2261|32.25U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G93310"|S1476|en:"DNV Vessel Register: Düsseldorf Express (IMO 9143556)"|S813|+2026-12-26T00:00:00Z/11
+Q52344838|P2790|32908|S854|"https://vesselregister.dnv.com/vesselregister/details/G93310"|S1476|en:"DNV Vessel Register: Düsseldorf Express (IMO 9143556)"|S813|+2026-12-26T00:00:00Z/11

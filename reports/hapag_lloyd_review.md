@@ -4,6 +4,13 @@ Batches 91461, 91688 and 92298 ran and verified. `data/wikidata/hapag_lloyd.csv`
 
 The company says it had 301 container ships on 30 September 2026. Its pages name 282.
 
+## Next batch: `next_quickstatements.txt` (41 lines)
+
+- Creates Humboldt Express (IMO 9938444) and Iquique Express (9938456).
+- Adds Hapag-Lloyd as operator of Düsseldorf Express (9143556), with its new MMSI, owner and register particulars.
+
+Sources are the three company vessel pages (your screenshots), VesselFinder and DNV. After it runs, the list should have 282 ships: every name on the fleet pages.
+
 ## Judgement calls
 
 - **Charter ships:** all 151 names are included, with IMO numbers taken from the certificate links.
@@ -14,11 +21,7 @@ The company says it had 301 container ships on 30 September 2026. Its pages name
 
 ## Questions
 
-### 1. Three own ships with no IMO number
-
-Humboldt Express, Iquique Express and Düsseldorf Express. Open each ship's page from https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/vessel.html and paste the IMO number.
-
-### 2. Equasis (optional)
+### Equasis (optional)
 
 Name and flag history (https://www.equasis.org) would date the renames and reflaggings.
 
