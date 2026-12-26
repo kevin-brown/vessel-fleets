@@ -314,7 +314,7 @@ Class societies come from the [IACS vessels-in-class file](https://iacs.org.uk/m
 
 | Register | Ships | High | Medium | Low | Access |
 |---|---|---|---|---|---|
-| ABS | 73 | 15 | 38 | 20 | ABS Record asks for a reCAPTCHA, so you need to open it yourself. |
+| ABS | 68 | 10 | 38 | 20 | ABS Record asks for a reCAPTCHA, so you need to open it yourself. |
 | Lloyd's Register | 9 | 2 | 4 | 3 | Not tried yet. |
 | Bureau Veritas | 7 | 0 | 6 | 1 | Refused my requests; open it yourself. |
 
@@ -322,11 +322,6 @@ Class societies come from the [IACS vessels-in-class file](https://iacs.org.uk/m
 
 | Priority | Ship | IMO | Missing | VF only |
 |---|---|---|---|---|
-| High | OOCL Atlanta | 9285005 | draught, builder | DWT, length, beam |
-| High | OOCL Felixstowe | 9922512 | draught, builder | DWT, length, beam |
-| High | OOCL Finland | 9922536 | draught, builder | DWT, length, beam |
-| High | OOCL Gdynia | 9908102 | draught, builder | DWT, length, beam |
-| High | OOCL Hamburg | 9252008 | draught, port | DWT, length, beam |
 | High | OOCL Piraeus | 9908097 | draught, builder | DWT, length, beam |
 | High | OOCL Portugal | 9922615 | draught, builder | DWT, length, beam |
 | High | OOCL Sweden | 9922603 | draught, builder | DWT, length, beam |
@@ -422,10 +417,10 @@ Class societies come from the [IACS vessels-in-class file](https://iacs.org.uk/m
 
 ## Register pulls done on 26 December 2026
 
-44 ships: 19 from DNV, 4 from China Classification Society, and your records for 10 ABS, 8 ClassNK, 2 Korean Register and 1 RINA. The statements are in `next_quickstatements.txt`, which has not been run.
+49 ships: 19 from DNV, 4 from China Classification Society, and your records for 15 ABS, 8 ClassNK, 2 Korean Register and 1 RINA. The statements are in `next_quickstatements.txt`, which has not been run.
 
 - ClassNK and Korean Register references cite the register search page, as I have no per-ship address. RINA cites your Leonardo Info link, which I could not open from here.
-- CCS gives a mean draught, so no draught was taken from it. Nor from ABS for Chennai, Seattle, Bremerhaven (none shown), Rotterdam or Southampton (moulded and scantling draughts differ).
+- CCS gives a mean draught, so no draught was taken from it. Nor from ABS for Chennai, Seattle, Bremerhaven (none shown), Rotterdam, Southampton or Hamburg (moulded and scantling draughts differ).
 - ABS references cite the ABS Record front page with the class number, as I have no per-ship address.
 - No builder was added where I found no Wikidata item for the yard.
 - Flags, call signs and ports that differ from a register are ended with an unknown date.
@@ -493,3 +488,5 @@ Class societies come from the [IACS vessels-in-class file](https://iacs.org.uk/m
 | COSCO Shipping Planet | 9795660 | length | 399.8 | 399.9 |
 | COSCO Shipping Planet | 9795660 | beam | 58.77 | 58.6 |
 | OOCL Southampton | 9310240 | gross tonnage | 89097 | 89705 |
+| OOCL Atlanta | 9285005 | gross tonnage | 89010 | 89501 |
+| OOCL Hamburg | 9252008 | gross tonnage | 89097 | 89588 |
