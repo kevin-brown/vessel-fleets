@@ -2932,6 +2932,7 @@ Q5012857|P571|+2008-00-00T00:00:00Z/9|S854|"https://www.leonardoinfo.com/libroRe
 Q5012857|P2043|347U11573|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26794/202611"|S1476|en:"RINA Register Book: CMA CGM THALASSA (IMO 9356294)"|S813|+2026-12-26T00:00:00Z/11
 Q5012857|P2261|45.2U11573|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26794/202611"|S1476|en:"RINA Register Book: CMA CGM THALASSA (IMO 9356294)"|S813|+2026-12-26T00:00:00Z/11
 Q5012857|P617|"4126"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26794/202611"|S1476|en:"RINA Register Book: CMA CGM THALASSA (IMO 9356294)"|S813|+2026-12-26T00:00:00Z/11
+Q84260929|P1083|3451U488021|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM SPRING (IMO 9308027), class number 07302954"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"APL Saipan"
 LAST|Den|"container ship"
@@ -3476,3 +3477,20 @@ LAST|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU
 LAST|P2317|"9HA6165"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM BLUE, call sign 9HA6165 (updated 2 June 2025)"|S577|+2025-06-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"249205000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM BLUE, call sign 9HA6165 (updated 2 June 2025)"|S577|+2025-06-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q23800|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"CMA CGM Monte Cristo"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1021051/cma-cgm-monte-cristo"|S1476|en:"CMA CGM Group fleet: CMA CGM Monte Cristo"|S813|+2026-12-26T00:00:00Z/11
+LAST|P458|"1021051"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1021051/cma-cgm-monte-cristo"|S1476|en:"CMA CGM Group fleet: CMA CGM Monte Cristo"|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1021051/cma-cgm-monte-cristo"|S1476|en:"CMA CGM Group fleet: CMA CGM Monte Cristo"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"CMA CGM Monte Cristo"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1021051/cma-cgm-monte-cristo"|S1476|en:"CMA CGM Group fleet: CMA CGM Monte Cristo"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1021051/cma-cgm-monte-cristo"|S1476|en:"CMA CGM Group fleet: CMA CGM Monte Cristo"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9HA6402"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1021051/cma-cgm-monte-cristo"|S1476|en:"CMA CGM Group fleet: CMA CGM Monte Cristo"|S813|+2026-12-26T00:00:00Z/11
+LAST|P729|+2026-01-21T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1021051/cma-cgm-monte-cristo"|S1476|en:"CMA CGM Group fleet: CMA CGM Monte Cristo"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1083|16204U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1021051/cma-cgm-monte-cristo"|S1476|en:"CMA CGM Group fleet: CMA CGM Monte Cristo"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|366U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1021051/cma-cgm-monte-cristo"|S1476|en:"CMA CGM Group fleet: CMA CGM Monte Cristo"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|51U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1021051/cma-cgm-monte-cristo"|S1476|en:"CMA CGM Group fleet: CMA CGM Monte Cristo"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|16U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1021051/cma-cgm-monte-cristo"|S1476|en:"CMA CGM Group fleet: CMA CGM Monte Cristo"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|155503|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1021051/cma-cgm-monte-cristo"|S1476|en:"CMA CGM Group fleet: CMA CGM Monte Cristo"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9HA6402"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM MONTE CRISTO, call sign 9HA6402 (updated 2 March 2026)"|S577|+2026-03-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P587|"249840000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM MONTE CRISTO, call sign 9HA6402 (updated 2 March 2026)"|S577|+2026-03-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11

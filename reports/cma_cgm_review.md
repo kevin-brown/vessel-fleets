@@ -4,9 +4,9 @@ Covers CMA CGM, APL and Mercosul Line ships. The batch is `next_quickstatements.
 
 ## What the batch does
 
-3478 commands on 315 ships: 283 existing items and 32 new ones.
+3496 commands on 316 ships: 283 existing items and 33 new ones.
 
-- **Operator:** 133 existing ships and all 32 new ones get CMA CGM.
+- **Operator:** 133 existing ships and all 33 new ones get CMA CGM.
 - **Flags:** 103 existing ships change current flag and 36 get their first.
 - **Names:** 101 existing items get a new label. Old names stay as aliases.
 - **Details:** flag, call sign, MMSI, build date, size, tonnage, yard and owner, where a source had them.
@@ -30,7 +30,8 @@ Lint passes and the offline preview shows no failing lines.
 - ITU records from before 2024 never replace a value.
 - Differences under 0.5 m in length or 0.2 m in beam or draught, or only in a yard number's prefix, are not disagreements.
 - Coast Guard "length" is registered length, so it is not used.
-- Not added: container capacity (not in these sources), single-ship and leasing owners, builders with no clear Wikidata item.
+- Container capacity is added only for CMA CGM Monte Cristo and CMA CGM Spring, from records you sent.
+- Not added: single-ship and leasing owners, builders with no clear Wikidata item.
 - Left alone: CMA CGM Fort Saint Charles's Marseille home port, and Stena Forecaster's length and beam, which carry a measurement qualifier.
 
 ## Open questions
@@ -57,28 +58,28 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 
 ## What is still missing
 
-290 of the 315 ships are missing something or rest on a single weak source.
+291 of the 316 ships are missing something or rest on a single weak source.
 
 | Missing | Ships | Where to look |
 |---|---|---|
 | Operator | 101 | CMA CGM releases and [fleet pages](https://www.cma-cgm.com); Equasis company history; charter lists from Seaspan, Costamare, Danaos, Global Ship Lease, MPC and Euroseas |
-| Build date | 179 | Class register (see the lists below); Equasis |
+| Build date | 180 | Class register (see the lists below); Equasis |
 | Beam | 77 | Class register |
 | Length | 30 | Class register |
 | Gross tonnage | 31 | Class register; Equasis |
-| Yard number | 116 | Class register; shipbuilder releases |
-| Builder | 73 | Class register; shipbuilder releases |
-| Home port | 19 | Class register; EU MRV |
+| Yard number | 117 | Class register; shipbuilder releases |
+| Builder | 74 | Class register; shipbuilder releases |
+| Home port | 20 | Class register; EU MRV |
 | MMSI | 2 | Equasis; [IMO GISIS](https://gisis.imo.org) |
-| Owner (not listed per ship) | 237 | Equasis registered owner. Most of these ships are chartered, and leasing companies are not added |
+| Owner (not listed per ship) | 238 | Equasis registered owner. Most of these ships are chartered, and leasing companies are not added |
 
 **Needs a second source:** operator for 159 ships (EU MRV only), flag for 1 (EU MRV or Coast Guard only), size and build year for 32 (Coast Guard only). The same places apply.
 
 ### Ships to look up in a class register
 
-200 ships, grouped by the society in the [IACS vessels-in-class file](https://iacs.org.uk/membership/vessels-in-class) of 17 December 2026. Each group is in priority order: flag, then call sign, then the number of facts missing. Search by IMO number. A register will not settle operator or MMSI.
+201 ships, grouped by the society in the [IACS vessels-in-class file](https://iacs.org.uk/membership/vessels-in-class) of 17 December 2026. Each group is in priority order: flag, then call sign, then the number of facts missing. Search by IMO number. A register will not settle operator or MMSI.
 
-#### Bureau Veritas (128)
+#### Bureau Veritas (129)
 
 [BV fleet search](https://marine-offshore.bureauveritas.com/bv-fleet). The lookup failed after 12 ships, and the site was then down for maintenance
 
@@ -115,6 +116,7 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 | Cma Cgm Georgia | 9351127 | operator, build date, yard no., builder | – | – |
 | CMA CGM Kou Rou | 9845659 | build date, beam, length, tonnage | operator | – |
 | Cma Cgm La Scala | 9450612 | operator, build date, yard no., builder | – | – |
+| CMA CGM Monte Cristo | 1021051 | build date, yard no., builder, home port | – | – |
 | Cma Cgm New Jersey | 9351141 | operator, build date, yard no., builder | – | – |
 | CMA CGM Nile | 9732589 | operator, build date, beam, yard no. | – | – |
 | CMA CGM Otello | 9299628 | operator, build date, beam, yard no. | – | – |
@@ -485,7 +487,7 @@ CMA CGM runs about 700 ships, so this is not the whole fleet. Missing are many c
 
 ### On ITU, with no Wikidata item
 
-99 records found by neither IMO number nor name. They need a source for the operator before items are made.
+98 records found by neither IMO number nor name. They need a source for the operator before items are made.
 
 | Ship | IMO | Call sign | MMSI | Flag | ITU updated |
 |---|---|---|---|---|---|
@@ -552,7 +554,6 @@ CMA CGM runs about 700 ships, so this is not the whole fleet. Missing are many c
 | CMA CGM Mercantour | 9969089 | 5LMZ6 | 636023293 | Liberia | 4 December 2026 |
 | CMA CGM Mercury | 9996719 | 9HA6347 | 249682000 | Malta | 3 November 2025 |
 | CMA CGM Monaco | 9946075 | 9HA5941 | 256700000 | Malta | 4 May 2026 |
-| CMA CGM Monte Cristo | 1021051 | 9HA6402 | 249840000 | Malta | 2 March 2026 |
 | CMA CGM Monza | 9953808 | 9HA6117 | 249121000 | Malta | 4 May 2026 |
 | CMA CGM Musca | – | C6EK7 | 311000922 | Bahamas | 7 May 2025 |
 | CMA CGM Nantong | 9349629 | 9HA5635 | 229916000 | Malta | 2 April 2024 |
