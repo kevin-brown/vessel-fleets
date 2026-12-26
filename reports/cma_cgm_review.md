@@ -131,7 +131,6 @@ A register record is already used for these, or a register would not have the fa
 
 | IMO | Ship | Question |
 |---|---|---|
-| 9050814 | Marion Dufresne 2 | Two items, Q2258618 and Q83565091. They look like duplicates to merge |
 | 9454436 | CMA CGM Marco Polo (Q761593) | The data replaces United Kingdom with Bahamas on a Coast Guard record. Flag periods |
 | 9760603 | CNC Mercury, was APL Eagle (Q84264248) | GISIS and DNV give APL as owner (since 7 October 2026) and DNV gives CMA Ships Germany as manager, but neither names an operator, so none is added. Who operates it? |
 
