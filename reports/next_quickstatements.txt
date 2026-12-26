@@ -1368,6 +1368,7 @@ LAST|P1093|59052|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476
 LAST|P617|"CV55H-4"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT BUSH (IMO 9938353), register number 41507T"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q174224|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT BUSH (IMO 9938353), register number 41507T"|S813|+2026-12-26T00:00:00Z/11
 LAST|Aen|"President HW Bush"
+LAST|P176|Q115177481|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT BUSH (IMO 9938353), register number 41507T"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"President Grant"
 LAST|Den|"container ship"
@@ -1386,6 +1387,7 @@ LAST|P2262|14U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1
 LAST|P1093|59052|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT GRANT (IMO 9938339), register number 41505R"|S813|+2026-12-26T00:00:00Z/11
 LAST|P617|"CV55H-2"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT GRANT (IMO 9938339), register number 41505R"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"368146000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9938339"|S1476|en:"VesselFinder: PRESIDENT GRANT (IMO 9938339)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q115177481|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT GRANT (IMO 9938339), register number 41505R"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"President JQ Adams"
 LAST|Den|"container ship"
@@ -1405,6 +1407,7 @@ LAST|P1093|59052|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476
 LAST|P617|"CV55H-1"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT JQ ADAMS (IMO 9938327), register number 41504Q"|S813|+2026-12-26T00:00:00Z/11
 LAST|Aen|"CMA CGM Sahara"
 LAST|P587|"303583000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9938327"|S1476|en:"VesselFinder: PRESIDENT JQ ADAMS (IMO 9938327)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q115177481|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT JQ ADAMS (IMO 9938327), register number 41504Q"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"President LB Johnson"
 LAST|Den|"container ship"
@@ -1423,6 +1426,7 @@ LAST|P2262|14U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1
 LAST|P1093|59052|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT LB JOHNSON (IMO 9938377), register number 41509V"|S813|+2026-12-26T00:00:00Z/11
 LAST|P617|"CV55H-6"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT LB JOHNSON (IMO 9938377), register number 41509V"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"338881000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9938377"|S1476|en:"VesselFinder: PRESIDENT LB JOHNSON (IMO 9938377)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q115177481|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT LB JOHNSON (IMO 9938377), register number 41509V"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"President Monroe"
 LAST|Den|"container ship"
@@ -1441,6 +1445,7 @@ LAST|P2262|14U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1
 LAST|P1093|59052|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT MONROE (IMO 9938365), register number 41508U"|S813|+2026-12-26T00:00:00Z/11
 LAST|P617|"CV55H-5"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT MONROE (IMO 9938365), register number 41508U"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"338172000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9938365"|S1476|en:"VesselFinder: PRESIDENT MONROE (IMO 9938365)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q115177481|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT MONROE (IMO 9938365), register number 41508U"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"President Reagan"
 LAST|Den|"container ship"
@@ -1656,3 +1661,32 @@ Q1023858|P532|Q23800|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S
 -STATEMENT|Q1023858$C91D7776-0FE2-497E-9D74-AFAC7E31C2FC
 Q104379689|P176|Q81472|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CHAMPS ELYSEES (IMO 9839131), register number 34633W"|S813|+2026-12-26T00:00:00Z/11
 Q143076066|P176|Q81472|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM BIG SUR (IMO 9938169), register number 41518F"|S813|+2026-12-26T00:00:00Z/11
+Q143076204|P176|Q115177481|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM OUVEA (IMO 9938406), register number 41512Y"|S813|+2026-12-26T00:00:00Z/11
+Q143076221|P176|Q115177481|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM KAURI (IMO 9938391), register number 41511X"|S813|+2026-12-26T00:00:00Z/11
+Q136745445|P176|Q115177481|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM TIGA (IMO 9938418), register number 41513A"|S813|+2026-12-26T00:00:00Z/11
+Q108769779|P176|Q115162063|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM ORANGE (IMO 9690092), register number 31859G"|S813|+2026-12-26T00:00:00Z/11
+Q107073206|P176|Q115162063|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM WHITE (IMO 9756092), register number 31860H"|S813|+2026-12-26T00:00:00Z/11
+Q104378617|P176|Q115162063|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM GREEN (IMO 9810915), register number 29991B"|S813|+2026-12-26T00:00:00Z/11
+Q143076098|P176|Q115162063|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM BLUE (IMO 9756107), register number 31861J"|S813|+2026-12-26T00:00:00Z/11
+Q108377129|P176|Q115162063|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM RED (IMO 9690107), register number 31862K"|S813|+2026-12-26T00:00:00Z/11
+Q83652490|P176|Q18109552|S854|"https://vesselregister.dnv.com/vesselregister/details/G112960"|S1476|en:"DNV Vessel Register: CMA CGM AMBARLI (IMO 9436422)"|S813|+2026-12-26T00:00:00Z/11
+Q83652490|P176|Q60392782|S854|"https://vesselregister.dnv.com/vesselregister/details/G112960"|S1476|en:"DNV Vessel Register: CMA CGM AMBARLI (IMO 9436422)"|S813|+2026-12-26T00:00:00Z/11
+Q84262061|P176|Q18109552|S854|"https://vesselregister.dnv.com/vesselregister/details/G113747"|S1476|en:"DNV Vessel Register: CMA CGM MENDELSSOHN (IMO 9449106)"|S813|+2026-12-26T00:00:00Z/11
+Q84262059|P176|Q18109552|S854|"https://vesselregister.dnv.com/vesselregister/details/G113746"|S1476|en:"DNV Vessel Register: CMA CGM DAKAR (IMO 9448827)"|S813|+2026-12-26T00:00:00Z/11
+Q84261710|P176|Q18109552|S854|"https://vesselregister.dnv.com/vesselregister/details/G112958"|S1476|en:"DNV Vessel Register: CMA CGM DIAMOND (IMO 9405033)"|S813|+2026-12-26T00:00:00Z/11
+Q84261710|P176|Q60392782|S854|"https://vesselregister.dnv.com/vesselregister/details/G112958"|S1476|en:"DNV Vessel Register: CMA CGM DIAMOND (IMO 9405033)"|S813|+2026-12-26T00:00:00Z/11
+Q115177481|Len|"Qingdao Beihai Shipbuilding"
+Q18109552|Len|"Shanghai Shipyard"
+CREATE
+LAST|Len|"Shanghai Jiangnan Changxing Heavy Industry"
+LAST|Den|"shipyard in China"
+LAST|Aen|"Jiangnan Changxing Heavy Industry"
+LAST|P31|Q190928|S854|"https://vesselregister.dnv.com/vesselregister/details/G114273"|S1476|en:"DNV Vessel Register: CMA CGM ATTILA (IMO 9433793)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P31|Q190928|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM BENJAMIN FRANKLIN (IMO 9706891), register number 25629K"|S813|+2026-12-26T00:00:00Z/11
+LAST|P17|Q148|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM BENJAMIN FRANKLIN (IMO 9706891), register number 25629K"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Len|"Jinhai Intelligent Manufacturing"
+LAST|Den|"shipyard in China"
+LAST|Aen|"Jinhai Heavy Industry"
+LAST|P31|Q190928|S854|"https://vesselregister.dnv.com/vesselregister/details/G118012"|S1476|en:"DNV Vessel Register: CMA CGM LOUGA (IMO 9745550)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P31|Q190928|S854|"https://vesselregister.dnv.com/vesselregister/details/G118010"|S1476|en:"DNV Vessel Register: CMA CGM PREGOLIA (IMO 9745500)"|S813|+2026-12-26T00:00:00Z/11

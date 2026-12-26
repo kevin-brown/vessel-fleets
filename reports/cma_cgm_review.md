@@ -2,12 +2,12 @@
 
 26 December 2026. CMA CGM, APL and Mercosul Line ships, counting `next_quickstatements.txt` as run.
 
-88 of 418 ships are missing something.
+76 of 418 ships are missing something.
 
 | Missing | Ships | Where to look |
 |---|---|---|
-| builder | 49 | Class register; shipbuilder releases |
 | yard no. | 40 | Class register; shipbuilder releases |
+| builder | 33 | Class register; shipbuilder releases |
 | home port | 29 | Class register; EU MRV |
 | build date | 16 | Class register; Equasis (year) |
 | tonnage | 2 | Class register; Equasis |
@@ -66,12 +66,10 @@ Equasis names the class
 
 ## Builders with no Wikidata item
 
-The builder is known from Bureau Veritas, but no clear item was found to link to.
+The builder is known from Bureau Veritas. The batch creates Shanghai Jiangnan Changxing Heavy Industry, and its ships are linked in a follow-up once it has a QID. The rest have no clear item.
 
 | Builder, as BV names it | Ships |
 |---|---|
-| CSSC Qingdao Beihai Shipbuilding Co., Ltd. | CMA CGM Kauri, CMA CGM Ouvea, CMA CGM Tiga, President Bush, President Grant, President JQ Adams, President LB Johnson, President Monroe |
-| Yangfan Group Co.,Ltd. | CMA CGM Blue, CMA CGM Green, CMA CGM Orange, CMA CGM White |
 | SHANGHAI JIANGNAN CHANGXING HEAVY INDUSTRY CO., LTD. | CMA CGM Benjamin Franklin, CMA CGM Vasco de Gama |
 | Jiangsu New Yangzi Shipbuilding Co.,Ltd. | CMA CGM Sinnamary |
 | Qingdao Yangfan Shipbuilding Co.,Ltd | CMA CGM Baikal |
@@ -90,15 +88,12 @@ A register record is already used for these, or a register would not have the fa
 | Mont Ventoux | 9129586 | yard no., builder |
 | Aknoul | 8917883 | official name |
 | CMA CGM Alhambra | 9961336 | home port |
-| [CMA CGM Ambarli](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436422/cma-cgm-ambarli) | 9436422 | builder |
 | CMA CGM Aristote | 9360154 | yard no. |
 | CMA CGM Arkansas | 9722651 | yard no. |
 | CMA CGM Attila | 9433793 | builder |
 | CMA CGM Bianca | 9436367 | builder |
 | CMA CGM Concorde | 9839208 | yard no. |
-| [CMA CGM Dakar](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9448827/cma-cgm-dakar) | 9448827 | builder |
 | [CMA CGM Debussy](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9445576/cma-cgm-debussy) | 9445576 | build date |
-| [CMA CGM Diamond](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9405033/cma-cgm-diamond) | 9405033 | builder |
 | CMA CGM Escurial | 9961374 | home port |
 | CMA CGM Francoise Sagan | 9356696 | yard no. |
 | CMA CGM Grand Palais | 9987225 | home port |
@@ -113,7 +108,6 @@ A register record is already used for these, or a register would not have the fa
 | CMA CGM Libra | 9399193 | yard no. |
 | [CMA CGM Louga](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9745550/cma-cgm-louga) | 9745550 | builder |
 | CMA CGM Melisande | 9473028 | builder |
-| [CMA CGM Mendelssohn](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9449106/cma-cgm-mendelssohn) | 9449106 | builder |
 | CMA CGM Monaco | 9946075 | builder |
 | [CMA CGM Neva](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9745548/cma-cgm-neva) | 9745548 | builder |
 | CMA CGM Niagara | 9722675 | yard no. |
