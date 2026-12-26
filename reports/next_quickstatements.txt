@@ -132,3 +132,8 @@ Q11706920|P1448|en:"USC&GS Patton"|S854|"http://shipbuildinghistory.com/shipyard
 Q11706920|P729|+1941-00-00T00:00:00Z/9|S854|"http://shipbuildinghistory.com/shipyards/small/sagstad.htm"|S1476|en:"Sagstad Shipyards, Seattle WA"|S577|+2020-03-22T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q11706920|P730|+1967-00-00T00:00:00Z/9|S854|"http://shipbuildinghistory.com/shipyards/small/sagstad.htm"|S1476|en:"Sagstad Shipyards, Seattle WA"|S577|+2020-03-22T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q11706920|P1093|128|S854|"http://shipbuildinghistory.com/shipyards/small/sagstad.htm"|S1476|en:"Sagstad Shipyards, Seattle WA"|S577|+2020-03-22T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q134716930|P137|Q11224|P582|+1963-02-08T00:00:00Z/11|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Article/2457405/dione-1934/"|S1476|en:"Dione, 1934"|S813|+2026-12-26T00:00:00Z/11
+Q134716930|P729|+1934-10-05T00:00:00Z/11|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Article/2457405/dione-1934/"|S1476|en:"Dione, 1934"|S813|+2026-12-26T00:00:00Z/11
+Q134716930|P730|+1963-02-08T00:00:00Z/11|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Article/2457405/dione-1934/"|S1476|en:"Dione, 1934"|S813|+2026-12-26T00:00:00Z/11
+Q134716930|P2043|50.3U11573|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Article/2457405/dione-1934/"|S1476|en:"Dione, 1934"|S813|+2026-12-26T00:00:00Z/11
+Q134716930|P879|"WPC-107"|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Article/2457405/dione-1934/"|S1476|en:"Dione, 1934"|S813|+2026-12-26T00:00:00Z/11
