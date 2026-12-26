@@ -53,14 +53,6 @@ Equasis names the class
 | Marion Dufresne | 7208388 | official name, MMSI, build date, tonnage, yard no., home port |
 | CMA CGM Lyra | 9410806 | yard no. |
 
-### Bureau Veritas (1)
-
-[BV fleet search](https://marine-offshore.bureauveritas.com/bv-fleet)
-
-| Ship | IMO | Missing |
-|---|---|---|
-| CMA CGM Lorenzaccio | 1021104 | yard no., builder, home port |
-
 ## Builders with no Wikidata item
 
 The builder is known from Bureau Veritas. The batch creates Shanghai Jiangnan Changxing Heavy Industry, and its ships are linked in a follow-up once it has a QID. The rest have no clear item.
@@ -78,6 +70,7 @@ A register record is already used for these, or a register would not have the fa
 
 | Ship | IMO | Missing |
 |---|---|---|
+| CMA CGM Lorenzaccio | 1021104 | yard no., builder, home port |
 | [CMA CGM Abu Dhabi](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9802499/cma-cgm-abu-dhabi) | 9802499 | yard no., builder |
 | [CMA CGM Phoenix](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597501/cma-cgm-phoenix) | 9597501 | tonnage, home port |
 | CMA CGM Santos | 9649835 | yard no., builder |
