@@ -1,18 +1,21 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
-Lake Carriers' Association,Lake Carriers' Association,SS St. Marys Challenger,5009984,366970340,United States,,,1906,,,35,6969,,,https://www.wikidata.org/wiki/Q16224028
-Lake Carriers' Association,Lake Carriers' Association,SS Arthur M. Anderson,5025691,366972020,United States,,,1952,,,234,12341,,,https://www.wikidata.org/wiki/Q7393189
-Lake Carriers' Association,Lake Carriers' Association,SS Badger,5033583,367155430,United States,,,1953,,,119.69,4244,,,https://www.wikidata.org/wiki/Q7393210
-Lake Carriers' Association,Lake Carriers' Association,Cason J.Callaway,5065392,366971340,United States,,,1952,,,228.45,,,,https://www.wikidata.org/wiki/Q52295307
+Lake Carriers' Association,Lake Carriers' Association,St. Marys Challenger,5009984,366970340,United States,,,1906,,,35,6969,,,https://www.wikidata.org/wiki/Q16224028
+Lake Carriers' Association,Lake Carriers' Association,Arthur M. Anderson,5025691,366972020,United States,,,1952,,,234,12341,,,https://www.wikidata.org/wiki/Q7393189
+Lake Carriers' Association,Lake Carriers' Association,Badger,5033583,367155430,United States,,,1953,,,119.69,4244,,,https://www.wikidata.org/wiki/Q7393210
+Lake Carriers' Association,Lake Carriers' Association,Cason J. Callaway,5065392,366971340,United States,,,1952,,,228.45,,,,https://www.wikidata.org/wiki/Q52295307
 Lake Carriers' Association,Lake Carriers' Association,Pere Marquette 41,5073894,,United States,,,1941,,,123.75,,,,https://www.wikidata.org/wiki/Q7393379
-Lake Carriers' Association,Lake Carriers' Association,Kaye E.Barker,5097450,366904910,United States,,,1952,,,223,11948,,,https://www.wikidata.org/wiki/Q52295406
-Lake Carriers' Association,Lake Carriers' Association,STR Edward L Ryerson,5097606,367126970,United States,,,1960,,,222,12170,,,https://www.wikidata.org/wiki/Q52295417
+Lake Carriers' Association,Lake Carriers' Association,Kaye E. Barker,5097450,366904910,United States,,,1952,,,223,11948,,,https://www.wikidata.org/wiki/Q52295406
+Lake Carriers' Association,Lake Carriers' Association,Edward L. Ryerson,5097606,367126970,United States,,,1960,,,222,12170,,,https://www.wikidata.org/wiki/Q52295417
 Lake Carriers' Association,Lake Carriers' Association,Herbert C. Jackson,5148417,366904930,United States,,,1959,,,239,12292,,,https://www.wikidata.org/wiki/Q52295695
 Lake Carriers' Association,Lake Carriers' Association,Pathfinder,5166768,,United States,,,1953,,,,,,,https://www.wikidata.org/wiki/Q114350704
+Lake Carriers' Association,Lake Carriers' Association,John G. Munson,5173670,366971360,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q107126640
+Lake Carriers' Association,Lake Carriers' Association,John Sherwin,5174428,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q48816544
 Lake Carriers' Association,Lake Carriers' Association,Dirk S. VanEnkevort,5175745,,United States,,,1990,,,158.5,,,,https://www.wikidata.org/wiki/Q83645107
 Lake Carriers' Association,Lake Carriers' Association,Alpena,5206362,366893910,United States,,,1942,,,154,8018,,,https://www.wikidata.org/wiki/Q52296012
 Lake Carriers' Association,Lake Carriers' Association,Philip R. Clarke,5277062,,United States,,,1952,,,,,,,https://www.wikidata.org/wiki/Q83599506
 Lake Carriers' Association,Lake Carriers' Association,Hon. James L. Oberstar,5322518,,United States,,,1959,,,245.67,,,,https://www.wikidata.org/wiki/Q83644978
 Lake Carriers' Association,Lake Carriers' Association,Lee A. Tregurtha,5385625,366904950,United States,,,1942,,,252,14671,,,https://www.wikidata.org/wiki/Q7868346
+Lake Carriers' Association,Lake Carriers' Association,Wilfred Sykes,5389554,367082220,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q143116333
 Lake Carriers' Association,Lake Carriers' Association,Stewart J. Cort,7105495,,United States,,,1971,,,304.8,,,,https://www.wikidata.org/wiki/Q83628043
 Lake Carriers' Association,Lake Carriers' Association,Presque Isle,7303877,,United States,,,1973,,,42,1578,,,https://www.wikidata.org/wiki/Q122767596
 Lake Carriers' Association,Lake Carriers' Association,H. Lee White,7366362,366938770,United States,,,1974,,,214,21815,,,https://www.wikidata.org/wiki/Q20894585
@@ -20,28 +23,26 @@ Lake Carriers' Association,Lake Carriers' Association,James R. Barker,7390260,,U
 Lake Carriers' Association,Lake Carriers' Association,Mesabi Miner,7390272,366904880,United States,,,1977,,,305,34729,,,https://www.wikidata.org/wiki/Q25326995
 Lake Carriers' Association,Lake Carriers' Association,American Spirit,7423392,366930730,United States,,,1978,,,302,34568,,,https://www.wikidata.org/wiki/Q52316945
 Lake Carriers' Association,Lake Carriers' Association,Samuel de Champlain,7433799,,United States,,,1976,,,43.33,,,,https://www.wikidata.org/wiki/Q83605511
-Lake Carriers' Association,Lake Carriers' Association,G.L.Ostrander,7501106,,United States,,,1976,,,42,783,,,https://www.wikidata.org/wiki/Q122784620
+Lake Carriers' Association,Lake Carriers' Association,G. L. Ostrander,7501106,,United States,,,1976,,,42,783,,,https://www.wikidata.org/wiki/Q122784620
 Lake Carriers' Association,Lake Carriers' Association,Joseph L. Block,7502320,,United States,,,1976,,,,,,,https://www.wikidata.org/wiki/Q102118007
 Lake Carriers' Association,Lake Carriers' Association,"Walter J. McCarthy, Jr.",7514684,366906610,United States,,,1977,,,304,35652,,,https://www.wikidata.org/wiki/Q20894620
 Lake Carriers' Association,Lake Carriers' Association,American Integrity,7514696,367120990,United States,,,1978,,,330,35652,,,https://www.wikidata.org/wiki/Q4745488
 Lake Carriers' Association,Lake Carriers' Association,Indiana Harbor,7514701,366938730,United States,,,1979,,,304,35923,,,https://www.wikidata.org/wiki/Q6719625
 Lake Carriers' Association,Lake Carriers' Association,Burns Harbor,7514713,366901880,United States,,,1980,,,330,35652,,,https://www.wikidata.org/wiki/Q20894557
 Lake Carriers' Association,Lake Carriers' Association,Edwin H. Gott,7606061,,United States,,,1979,,,304.8,,,,https://www.wikidata.org/wiki/Q20894566
-Lake Carriers' Association,Lake Carriers' Association,Edgar B.Speer,7625952,366971330,United States,,,1980,,,306.02,,,,https://www.wikidata.org/wiki/Q52321174
-Lake Carriers' Association,Lake Carriers' Association,MV Paul R. Tregurtha,7729057,366904940,United States,,,1981,,,308,36360,,,https://www.wikidata.org/wiki/Q6719898
+Lake Carriers' Association,Lake Carriers' Association,Edgar B. Speer,7625952,366971330,United States,,,1980,,,306.02,,,,https://www.wikidata.org/wiki/Q52321174
+Lake Carriers' Association,Lake Carriers' Association,Paul R. Tregurtha,7729057,366904940,United States,,,1981,,,308,36360,,,https://www.wikidata.org/wiki/Q6719898
 Lake Carriers' Association,Lake Carriers' Association,Great Republic,7914236,,United States,,,1981,,,193.51,,,,https://www.wikidata.org/wiki/Q83600144
 Lake Carriers' Association,Lake Carriers' Association,American Century,7923196,367121010,United States,,,1981,,,305,35923,,,https://www.wikidata.org/wiki/Q20894547
 Lake Carriers' Association,Lake Carriers' Association,Great Lakes Trader,8635966,,United States,,,2000,,,225.55,15823,,,https://www.wikidata.org/wiki/Q83580565
 Lake Carriers' Association,Lake Carriers' Association,Dorothy Ann,8955732,,United States,,,1999,,,,,,,https://www.wikidata.org/wiki/Q106490358
 Lake Carriers' Association,Lake Carriers' Association,Undaunted,8963210,,United States,,,1943,,,,,,,https://www.wikidata.org/wiki/Q7874964
-Lake Carriers' Association,Lake Carriers' Association,Joyce L. Van Enkevort,8973033,366983440,United States,,,1998,,,41.15,1179,,,https://www.wikidata.org/wiki/Q52337482
+Lake Carriers' Association,Lake Carriers' Association,Joyce L. VanEnkevort,8973033,366983440,United States,,,1998,,,41.15,1179,,,https://www.wikidata.org/wiki/Q52337482
 Lake Carriers' Association,Lake Carriers' Association,Clyde S. VanEnkevort,9618484,,United States,,,2011,,,41.28,1241,,,https://www.wikidata.org/wiki/Q83628141
 Lake Carriers' Association,Lake Carriers' Association,Mark W. Barker,9962445,,United States,,,2022,,,,,,,https://www.wikidata.org/wiki/Q111942523
-Lake Carriers' Association,Lake Carriers' Association,JOHN G MUNSON,,366971360,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q107126640
 Lake Carriers' Association,Lake Carriers' Association,Presque Isle,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q143114605
 Lake Carriers' Association,Lake Carriers' Association,Erie Trader,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q143114606
 Lake Carriers' Association,Lake Carriers' Association,Michigan Trader,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q143114607
-Lake Carriers' Association,Lake Carriers' Association,Wilfred Sykes,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q143116333
 Lake Carriers' Association,Lake Carriers' Association,Integrity,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q143116335
 Lake Carriers' Association,Lake Carriers' Association,Innovation,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q143116337
 Lake Carriers' Association,Lake Carriers' Association,St. Marys Conquest,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q143116339
@@ -50,4 +51,3 @@ Lake Carriers' Association,Lake Carriers' Association,Ojibway,,,United States,,,
 Lake Carriers' Association,Lake Carriers' Association,Bide-A-Wee,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q143116346
 Lake Carriers' Association,Lake Carriers' Association,Hiawatha,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q143116347
 Lake Carriers' Association,Lake Carriers' Association,Holiday,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q143116349
-Lake Carriers' Association,Lake Carriers' Association,SS John Sherwin,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q48816544

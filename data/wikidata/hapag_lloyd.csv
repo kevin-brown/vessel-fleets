@@ -1,10 +1,29 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
+Hapag-Lloyd,Hapag-Lloyd,Nordatlantic,1025526,212428000,Cyprus,,,,,,,,,,https://www.wikidata.org/wiki/Q143116265
+Hapag-Lloyd,Hapag-Lloyd,Nordbaltic,1025538,212749000,Cyprus,,,,,,,,,,https://www.wikidata.org/wiki/Q143116267
+Hapag-Lloyd,Hapag-Lloyd,Durande,1025540,228480800,France,,,,,,,18508,24556,,https://www.wikidata.org/wiki/Q138005377
+Hapag-Lloyd,Hapag-Lloyd,Nordseraphina,1025552,212807000,Cyprus,,,,,,,,,,https://www.wikidata.org/wiki/Q143116272
+Hapag-Lloyd,Hapag-Lloyd,Santorini Express,1053561,248160000,Malta,,,2026,,,272.056,74321,83016.7,,https://www.wikidata.org/wiki/Q141960263
+Hapag-Lloyd,Hapag-Lloyd,Patmos Express,1053573,248278000,Malta,,,2026,,,272,74321,83045.5,,https://www.wikidata.org/wiki/Q142351427
+Hapag-Lloyd,Hapag-Lloyd,Tinos Express,1053585,248280000,Malta,,,2026,,,272.075,74321,82913.5,,https://www.wikidata.org/wiki/Q143116169
+Hapag-Lloyd,Hapag-Lloyd,Brisbane Express,1071977,255916573,Portugal,,,,,,,,,,https://www.wikidata.org/wiki/Q143116095
+Hapag-Lloyd,Hapag-Lloyd,Elbmaster,1127582,305554000,Antigua and Barbuda,,,2026,,,171.96,18508,24560,,https://www.wikidata.org/wiki/Q143116218
+Hapag-Lloyd,Hapag-Lloyd,Lisbon Express,9108128,310132000,Bermuda,,,1995,,,216.13,33735,34330,,https://www.wikidata.org/wiki/Q83643066
 Hapag-Lloyd,Hapag-Lloyd,Valencia Express,9108130,310133000,Bermuda,,,1996,,,216.13,33735,34330,,https://www.wikidata.org/wiki/Q83641951
 Hapag-Lloyd,Hapag-Lloyd,Kobe Express,9143544,310764000,Bermuda,,,1997,,,293.94,53523,67058,,https://www.wikidata.org/wiki/Q83627168
 Hapag-Lloyd,Hapag-Lloyd,London Express,9143568,310765000,Bermuda,,,1998,,,294.04,53523,66577,,https://www.wikidata.org/wiki/Q52344854
+Hapag-Lloyd,Hapag-Lloyd,Dallas Express,9193288,636093121,Liberia,,,2000,,,294.17,54437,67145,,https://www.wikidata.org/wiki/Q83563823
 Hapag-Lloyd,Hapag-Lloyd,Tokyo Express,9193290,636093145,Liberia,,,2000,,,294.17,54465,67145,,https://www.wikidata.org/wiki/Q52347469
 Hapag-Lloyd,Hapag-Lloyd,Seoul Express,9193305,636093131,Liberia,,,2000,,,294.05,54465,66971,,https://www.wikidata.org/wiki/Q84225857
-Hapag-Lloyd,Hapag-Lloyd,Tonsberg,9216999,636020348,Liberia,,,2001,,,274.67,65059,68121,,https://www.wikidata.org/wiki/Q84054609
+Hapag-Lloyd,Hapag-Lloyd,Amsterdam Express,9193317,636093132,Liberia,,,2000,,,293.99,54465,66975,,https://www.wikidata.org/wiki/Q52347480
+Hapag-Lloyd,Hapag-Lloyd,ESL Mundra,9200706,636092953,Liberia,,,2000,,,278.80,66278,68819,,https://www.wikidata.org/wiki/Q52349107
+Hapag-Lloyd,Hapag-Lloyd,W Klaipeda,9211482,538009143,Marshall Islands,,,2001,,,200.0,80609,,,https://www.wikidata.org/wiki/Q115631812
+Hapag-Lloyd,Hapag-Lloyd,W Kyrenia,9211494,538009126,Marshall Islands,,,2001,,,299.99,80609,,,https://www.wikidata.org/wiki/Q83607608
+Hapag-Lloyd,Hapag-Lloyd,W Kampala,9215311,538009125,Marshall Islands,,,2001,,,299.99,80609,88700,,https://www.wikidata.org/wiki/Q93520621
+Hapag-Lloyd,Hapag-Lloyd,Page,9215660,636024805,Liberia,,,2001,,,257.34,40085,,,https://www.wikidata.org/wiki/Q1305505
+Hapag-Lloyd,Hapag-Lloyd,Tincan Express,9224300,563280400,Singapore,,,2001,,,259.8,39941,50790,,https://www.wikidata.org/wiki/Q83631640
+Hapag-Lloyd,Hapag-Lloyd,Algeciras Express,9227015,636021776,Liberia,,,2002,,,259.80,39941,,,https://www.wikidata.org/wiki/Q83632144
+Hapag-Lloyd,Hapag-Lloyd,Dalian Express,9229829,636093155,Liberia,,,2001,,,320.38,88493,122639,,https://www.wikidata.org/wiki/Q83651673
 Hapag-Lloyd,Hapag-Lloyd,Yantian Express,9229831,636093161,Liberia,,,2002,,,320.58,88493,122603,,https://www.wikidata.org/wiki/Q7488437
 Hapag-Lloyd,Hapag-Lloyd,Ningbo Express,9229843,636093154,Liberia,,,2002,,,320.58,88493,122603,,https://www.wikidata.org/wiki/Q52350799
 Hapag-Lloyd,Hapag-Lloyd,Kiel Express,9229855,636093170,Liberia,,,2003,,,321,88493,122639,,https://www.wikidata.org/wiki/Q52350810
@@ -12,23 +31,97 @@ Hapag-Lloyd,Hapag-Lloyd,Liverpool Express,9232565,310823000,Bermuda,,,2002,,,281
 Hapag-Lloyd,Hapag-Lloyd,Dublin Express,9232577,310825000,Bermuda,,,2002,,,281.00,46009,54157,,https://www.wikidata.org/wiki/Q83490789
 Hapag-Lloyd,Hapag-Lloyd,Glasgow Express,9232589,310826000,Bermuda,,,2002,,,281,46009,54155,,https://www.wikidata.org/wiki/Q52351017
 Hapag-Lloyd,Hapag-Lloyd,Tema Express,9238765,636093083,Liberia,,,2003,,,260.05,39941,50785,,https://www.wikidata.org/wiki/Q83640175
+Hapag-Lloyd,Hapag-Lloyd,TSS Amber,9241918,356162000,Panama,,,2004,,,207.87,30051,,,https://www.wikidata.org/wiki/Q83607585
+Hapag-Lloyd,Hapag-Lloyd,Velika,9243162,636020938,Liberia,,,2002,,,243.35,,,,https://www.wikidata.org/wiki/Q83489409
+Hapag-Lloyd,Hapag-Lloyd,Mirador Express,9243174,636020941,Liberia,,,2002,,,243.40,40146,,,https://www.wikidata.org/wiki/Q83487596
+Hapag-Lloyd,Hapag-Lloyd,Antibes Express,9243186,636021055,Liberia,,,2002,,,243.40,40146,,,https://www.wikidata.org/wiki/Q52351720
+Hapag-Lloyd,Hapag-Lloyd,Savannah,9250971,256075000,Malta,,,2002,,,293,74071,74453,,https://www.wikidata.org/wiki/Q117023857
+Hapag-Lloyd,Hapag-Lloyd,Dimitra C,9250995,256058000,Malta,,,2002,,,293.87,74071,,,https://www.wikidata.org/wiki/Q83632035
 Hapag-Lloyd,Hapag-Lloyd,Toronto Express,9253727,310749000,Bermuda,,,2003,,,294,55994,47840,,https://www.wikidata.org/wiki/Q52352780
 Hapag-Lloyd,Hapag-Lloyd,Montreal Express,9253741,310750000,Bermuda,,,2003,,,294,55994,47840,,https://www.wikidata.org/wiki/Q52352809
+Hapag-Lloyd,Hapag-Lloyd,Cusco Express,9267651,636022006,Liberia,,,2002,,,278.94,66292,,,https://www.wikidata.org/wiki/Q83632068
+Hapag-Lloyd,Hapag-Lloyd,Ontario Express,9290816,310761000,Bermuda,,,2005,,,267.7,42382,52683,,https://www.wikidata.org/wiki/Q84255427
+Hapag-Lloyd,Hapag-Lloyd,API Bhum,9292149,563167500,Singapore,,,2004,,,294,54271,67698,,https://www.wikidata.org/wiki/Q52354676
+Hapag-Lloyd,Hapag-Lloyd,Matilde A,9292448,271043163,Turkey,,,2004,,,154.56,14067,17145.9,,https://www.wikidata.org/wiki/Q84260765
+Hapag-Lloyd,Hapag-Lloyd,AS Penelope,9294537,636092863,Liberia,,,2005,,,210,26611,34740,,https://www.wikidata.org/wiki/Q84264541
+Hapag-Lloyd,Hapag-Lloyd,Quebec Express,9294836,310760000,Bermuda,,,2006,,,267.7,,,,https://www.wikidata.org/wiki/Q3062271
+Hapag-Lloyd,Hapag-Lloyd,Port Kelang Express,9294874,565004000,Singapore,,,2005,,,268,42894,52146,,https://www.wikidata.org/wiki/Q117024656
 Hapag-Lloyd,Hapag-Lloyd,Colombo Express,9295244,636093167,Liberia,,,2005,,,335.47,93750,103800,,https://www.wikidata.org/wiki/Q469715
 Hapag-Lloyd,Hapag-Lloyd,Kyoto Express,9295256,636093146,Liberia,,,2005,,,335.07,93750,103890,,https://www.wikidata.org/wiki/Q11708072
 Hapag-Lloyd,Hapag-Lloyd,Chicago Express,9295268,211839000,Germany,,,2006,,,336.19,93811,103691,,https://www.wikidata.org/wiki/Q5095590
+Hapag-Lloyd,Hapag-Lloyd,Santa Vanessa,9295361,636091116,Liberia,,,2005,,,274.68,65483,,,https://www.wikidata.org/wiki/Q52354802
+Hapag-Lloyd,Hapag-Lloyd,Santa Viola,9295373,256570000,Malta,,,2005,,,274.67,65483,,,https://www.wikidata.org/wiki/Q83607904
+Hapag-Lloyd,Hapag-Lloyd,Chacabuco,9295957,636092679,Liberia,,,2006,,,275.8,66280,68228,,https://www.wikidata.org/wiki/Q84256951
+Hapag-Lloyd,Hapag-Lloyd,Hazira Express,9301809,563281100,Singapore,,,2006,,,260.10,39941,,,https://www.wikidata.org/wiki/Q83565105
+Hapag-Lloyd,Hapag-Lloyd,Cape Town Express,9301811,563280500,Singapore,,,2006,,,259.80,39941,,,https://www.wikidata.org/wiki/Q83632309
+Hapag-Lloyd,Hapag-Lloyd,Rio Grande Express,9301823,563278900,Singapore,,,2006,,,260.1,39941,50869,,https://www.wikidata.org/wiki/Q105303424
+Hapag-Lloyd,Hapag-Lloyd,Port Everglades Express,9301835,563281200,Singapore,,,2006,,,260.10,39941,67747,,https://www.wikidata.org/wiki/Q83637310
+Hapag-Lloyd,Hapag-Lloyd,Seaspan Rio de Janeiro,9301847,563280900,Singapore,,,2007,,,260.00,39941,,,https://www.wikidata.org/wiki/Q83649763
+Hapag-Lloyd,Hapag-Lloyd,Chennai Express,9306158,636092930,Liberia,,,2006,,,304.10,73934,,,https://www.wikidata.org/wiki/Q83597372
+Hapag-Lloyd,Hapag-Lloyd,Palena,9306196,636092681,Liberia,,,2006,,,304.12,73934,81248,,https://www.wikidata.org/wiki/Q83563918
+Hapag-Lloyd,Hapag-Lloyd,AS Carelia,9309409,255806092,Portugal,,,2006,,,222.14,28592,39374,,https://www.wikidata.org/wiki/Q83632052
+Hapag-Lloyd,Hapag-Lloyd,AS Cypria,9315812,255806093,Portugal,,,2006,,,222.16,28592,,,https://www.wikidata.org/wiki/Q83631469
+Hapag-Lloyd,Hapag-Lloyd,Irenes Remedy,9315850,636014740,Liberia,,,2005,,,222.17,28592,,,https://www.wikidata.org/wiki/Q83648786
+Hapag-Lloyd,Hapag-Lloyd,Stadt Dresden,9320049,255806065,Portugal,,,2006,,,221.72,27971,,,https://www.wikidata.org/wiki/Q83650668
 Hapag-Lloyd,Hapag-Lloyd,Osaka Express,9320697,636093178,Liberia,,,2007,,,335.47,93750,103681,,https://www.wikidata.org/wiki/Q2377208
 Hapag-Lloyd,Hapag-Lloyd,Tsingtao Express,9320702,636093177,Liberia,,,2007,,,335.47,93750,103631,,https://www.wikidata.org/wiki/Q7849735
+Hapag-Lloyd,Hapag-Lloyd,AS Claudia,9330549,636093159,Liberia,,,2007,,,222.16,28616,39337.7,,https://www.wikidata.org/wiki/Q84261002
 Hapag-Lloyd,Hapag-Lloyd,Suape Express,9332858,636093100,Liberia,,,2008,,,293.20,71786,72982,,https://www.wikidata.org/wiki/Q83489285
 Hapag-Lloyd,Hapag-Lloyd,Le Havre Express,9332872,636093082,Liberia,,,2009,,,293.1,71786,72982,,https://www.wikidata.org/wiki/Q105764828
 Hapag-Lloyd,Hapag-Lloyd,Hanover Express,9343716,636093151,Liberia,,,2007,,,336.19,93750,103760,,https://www.wikidata.org/wiki/Q83487875
 Hapag-Lloyd,Hapag-Lloyd,Bremen Express,9343728,636093156,Liberia,,,2008,,,335.06,93750,103567,,https://www.wikidata.org/wiki/Q83489260
 Hapag-Lloyd,Hapag-Lloyd,Kuala Lumpur Express,9343730,218284000,Germany,,,2007,,,336.30,93811,103538,,https://www.wikidata.org/wiki/Q83488191
+Hapag-Lloyd,Hapag-Lloyd,Long Beach Express,9348675,538012402,Marshall Islands,,,2008,,,294.04,54675,,,https://www.wikidata.org/wiki/Q83632094
+Hapag-Lloyd,Hapag-Lloyd,Seattle Express,9348687,636093279,Liberia,,,2008,,,294.03,54675,68411.1,,https://www.wikidata.org/wiki/Q84264543
+Hapag-Lloyd,Hapag-Lloyd,FOS Express,9348699,636093280,Liberia,,,2008,,,294.04,54675,,,https://www.wikidata.org/wiki/Q83632204
+Hapag-Lloyd,Hapag-Lloyd,Al Safat,9349497,636093160,Liberia,,,2008,,,306.00,75579,,,https://www.wikidata.org/wiki/Q83642588
+Hapag-Lloyd,Hapag-Lloyd,Colorado Express,9349502,369215000,United States,,,2008,,,306.10,75579,,,https://www.wikidata.org/wiki/Q52376340
+Hapag-Lloyd,Hapag-Lloyd,Delaware Express,9349514,367422000,United States,,,2008,,,306.00,75579,,,https://www.wikidata.org/wiki/Q83647399
 Hapag-Lloyd,Hapag-Lloyd,Potomac Express,9349526,366418000,United States,,,2009,,,306,75579,85517,,https://www.wikidata.org/wiki/Q105765430
+Hapag-Lloyd,Hapag-Lloyd,Al Manamah,9349538,636093140,Liberia,,,2008,,,306.00,75579,,,https://www.wikidata.org/wiki/Q83643014
+Hapag-Lloyd,Hapag-Lloyd,Jazan,9349540,636093139,Liberia,,,2008,,,306.00,75579,,,https://www.wikidata.org/wiki/Q83641302
+Hapag-Lloyd,Hapag-Lloyd,Missouri Express,9349552,367781000,United States,,,2008,,,306,75579,,,https://www.wikidata.org/wiki/Q52376364
 Hapag-Lloyd,Hapag-Lloyd,Hudson Express,9349564,368359000,United States,,,2008,,,306.10,75579,,,https://www.wikidata.org/wiki/Q83489303
+Hapag-Lloyd,Hapag-Lloyd,Dammam Express,9351036,565944000,Singapore,,,2008,,,260.62,39906,,,https://www.wikidata.org/wiki/Q83489979
+Hapag-Lloyd,Hapag-Lloyd,Kartika,9353254,354884000,Panama,,,2008,,,268,42741,52773,,https://www.wikidata.org/wiki/Q105765610
+Hapag-Lloyd,Hapag-Lloyd,Spica J,9355460,305115000,Antigua and Barbuda,,,2007,,,139.6,8246,11186.1,,https://www.wikidata.org/wiki/Q83489246
+Hapag-Lloyd,Hapag-Lloyd,Ipios,9359117,249250000,Malta,,,2006,,,147.9,9956,13670.5,,https://www.wikidata.org/wiki/Q84260919
+Hapag-Lloyd,Hapag-Lloyd,Elbmoon,9359258,255917287,Portugal,,,2008,,,170.08,15924,20082,,https://www.wikidata.org/wiki/Q52377524
+Hapag-Lloyd,Hapag-Lloyd,GH Foehn,9377559,538009390,Marshall Islands,,,2008,,,215.5,28048,38750,,https://www.wikidata.org/wiki/Q84261429
+Hapag-Lloyd,Hapag-Lloyd,Elbocean,9387425,255917275,Portugal,,,2009,,,170.03,15924,20044,,https://www.wikidata.org/wiki/Q83487943
+Hapag-Lloyd,Hapag-Lloyd,TW Poorna,9391672,636027199,Liberia,,,2007,,,254.08,41483,53142,,https://www.wikidata.org/wiki/Q84261414
+Hapag-Lloyd,Hapag-Lloyd,Ionikos,9397614,636014200,Liberia,,,2009,,,259.8,40560,52427,,https://www.wikidata.org/wiki/Q105767025
+Hapag-Lloyd,Hapag-Lloyd,Amalthea,9397913,255805781,Portugal,,,2009,,,268.8,42609,52788,,https://www.wikidata.org/wiki/Q84265270
+Hapag-Lloyd,Hapag-Lloyd,Maipo,9400083,636092848,Liberia,,,2010,,,305.6,75752,81002,,https://www.wikidata.org/wiki/Q84257875
+Hapag-Lloyd,Hapag-Lloyd,Kalahari Express,9400095,636093117,Liberia,,,2010,,,305.6,75752,81002,,https://www.wikidata.org/wiki/Q105767068
+Hapag-Lloyd,Hapag-Lloyd,Mehuin,9400100,636092682,Liberia,,,2011,,,305.6,75752,81002,,https://www.wikidata.org/wiki/Q84256923
+Hapag-Lloyd,Hapag-Lloyd,Venetia,9400203,255805657,Portugal,,,2010,,,268.80,42609,,,https://www.wikidata.org/wiki/Q83632291
 Hapag-Lloyd,Hapag-Lloyd,Douala Express,9403463,636093108,Liberia,,,2009,,,147.8,9957,13702,,https://www.wikidata.org/wiki/Q105767117
 Hapag-Lloyd,Hapag-Lloyd,Matadi Express,9405112,,Liberia,,,2008,,,147.87,9957,13760,,https://www.wikidata.org/wiki/Q86059622
+Hapag-Lloyd,Hapag-Lloyd,ESL Khor Fakkan,9406738,255915780,Portugal,,,2011,,,349.6,113412,118888,,https://www.wikidata.org/wiki/Q105767174
+Hapag-Lloyd,Hapag-Lloyd,Altamira Express,9407146,563277100,Singapore,,,2009,,,294.13,54940,70057,,https://www.wikidata.org/wiki/Q83631990
+Hapag-Lloyd,Hapag-Lloyd,Seaspan Emissary,9407158,563279900,Singapore,,,2009,,,294.13,54940,67170,,https://www.wikidata.org/wiki/Q85983143
+Hapag-Lloyd,Hapag-Lloyd,Seaspan Empire,9407160,563280100,Singapore,,,2010,,,294.13,54940,,,https://www.wikidata.org/wiki/Q101905175
+Hapag-Lloyd,Hapag-Lloyd,Navios Unison,9408853,636018069,Liberia,,,2010,,,349.70,113412,,,https://www.wikidata.org/wiki/Q52378363
+Hapag-Lloyd,Hapag-Lloyd,Mundra Express,9408865,255915778,Portugal,,,2011,,,349.70,100000,,,https://www.wikidata.org/wiki/Q83628210
+Hapag-Lloyd,Hapag-Lloyd,Navios Constellation,9408877,636018038,Liberia,,,2011,,,349.70,113412,,,https://www.wikidata.org/wiki/Q52378368
+Hapag-Lloyd,Hapag-Lloyd,Nordia,9423035,305684000,Antigua and Barbuda,,,2010,,,228.50,36087,,,https://www.wikidata.org/wiki/Q52378874
+Hapag-Lloyd,Hapag-Lloyd,Spectrum N,9429314,636017038,Liberia,,,2009,,,208.91,26435,34333.9,,https://www.wikidata.org/wiki/Q84261613
+Hapag-Lloyd,Hapag-Lloyd,Caucedo Express,9434931,305653000,Antigua and Barbuda,,,2009,,,210.09,26836,33448,,https://www.wikidata.org/wiki/Q52379035
+Hapag-Lloyd,Hapag-Lloyd,Puerto Limon Express,9434943,636024483,Liberia,,,2009,,,210.09,26836,33411.9,,https://www.wikidata.org/wiki/Q84262004
+Hapag-Lloyd,Hapag-Lloyd,Subic Bay Express,9439759,563137900,Singapore,,,,,,,,,,https://www.wikidata.org/wiki/Q143116303
 Hapag-Lloyd,Hapag-Lloyd,Dubai Express,9440825,636093143,Liberia,,,2009,,,262.09,41358,51671,,https://www.wikidata.org/wiki/Q83648154
+Hapag-Lloyd,Hapag-Lloyd,Express Argentina,9443011,248302000,Malta,,,2010,,,222.5,35595,44060.4,,https://www.wikidata.org/wiki/Q84262420
+Hapag-Lloyd,Hapag-Lloyd,Seaspan Lumaco,9443487,563280700,Singapore,,,2009,,,261.1,40541,50245,,https://www.wikidata.org/wiki/Q84262114
+Hapag-Lloyd,Hapag-Lloyd,Santa Marta Express,9446104,636024484,Liberia,,,2010,,,210.08,26836,,,https://www.wikidata.org/wiki/Q83642165
+Hapag-Lloyd,Hapag-Lloyd,Madrid Express,9447847,563298100,Singapore,,,2010,,,366.08,141328,153514,,https://www.wikidata.org/wiki/Q15833244
+Hapag-Lloyd,Hapag-Lloyd,Teno,9447859,636092781,Liberia,,,2011,,,299.96,88586,98881,,https://www.wikidata.org/wiki/Q83637431
+Hapag-Lloyd,Hapag-Lloyd,Rome Express,9447861,255915618,Portugal,,,2010,,,366.00,140259,153514,,https://www.wikidata.org/wiki/Q83490879
+Hapag-Lloyd,Hapag-Lloyd,Tubul,9447873,636092783,Liberia,,,2011,,,299.96,88586,98957,,https://www.wikidata.org/wiki/Q84262677
+Hapag-Lloyd,Hapag-Lloyd,Southampton Express,9447885,255915619,Portugal,,,2011,,,366.03,141328,153514.2,,https://www.wikidata.org/wiki/Q84262494
+Hapag-Lloyd,Hapag-Lloyd,Tempanos,9447897,636092780,Liberia,,,2011,,,299.96,88586,98897,,https://www.wikidata.org/wiki/Q84262680
+Hapag-Lloyd,Hapag-Lloyd,Paris Express,9447902,563295500,Singapore,,,2011,,,366.06,140259,153514.2,,https://www.wikidata.org/wiki/Q84262496
+Hapag-Lloyd,Hapag-Lloyd,Torrente,9447914,636092782,Liberia,,,2011,,,300.00,88586,98865,,https://www.wikidata.org/wiki/Q83646428
 Hapag-Lloyd,Hapag-Lloyd,Prague Express,9450399,636093309,Liberia,,,2010,,,335,93750,104015,,https://www.wikidata.org/wiki/Q52379241
 Hapag-Lloyd,Hapag-Lloyd,Sofia Express,9450404,636093286,Liberia,,,2010,,,335.06,93750,104007.2,,https://www.wikidata.org/wiki/Q84262197
 Hapag-Lloyd,Hapag-Lloyd,Vienna Express,9450416,636093194,Liberia,,,2010,,,355.08,93750,103649,,https://www.wikidata.org/wiki/Q52379243
@@ -36,6 +129,7 @@ Hapag-Lloyd,Hapag-Lloyd,Nagoya Express,9450428,636093219,Liberia,,,2010,,,335.08
 Hapag-Lloyd,Hapag-Lloyd,Budapest Express,9450430,636093193,Liberia,,,2010,,,335.00,93750,103662,,https://www.wikidata.org/wiki/Q83641276
 Hapag-Lloyd,Hapag-Lloyd,Frankfurt Express,9450442,636093273,Liberia,,,2010,,,335,93750,103995,,https://www.wikidata.org/wiki/Q52379246
 Hapag-Lloyd,Hapag-Lloyd,Dortmund Express,9461051,636093350,Liberia,,,2012,,,366,142295,142092,,https://www.wikidata.org/wiki/Q52379342
+Hapag-Lloyd,Hapag-Lloyd,Maliakos,9464247,636015131,Liberia,,,2012,,,262.08,41391,51310,,https://www.wikidata.org/wiki/Q84262229
 Hapag-Lloyd,Hapag-Lloyd,Arica Express,9495765,636092697,Liberia,,,2013,,,259.94,48799,58026.8,,https://www.wikidata.org/wiki/Q84262711
 Hapag-Lloyd,Hapag-Lloyd,Mombasa Express,9495777,636092500,Liberia,,,2013,,,259.95,48799,58014.3,,https://www.wikidata.org/wiki/Q84262714
 Hapag-Lloyd,Hapag-Lloyd,New York Express,9501332,636093368,Liberia,,,2012,,,366.00,142295,142028,,https://www.wikidata.org/wiki/Q83490349
@@ -44,7 +138,18 @@ Hapag-Lloyd,Hapag-Lloyd,Hong Kong Express,9501356,218426000,Germany,,,2013,,,366
 Hapag-Lloyd,Hapag-Lloyd,Shanghai Express,9501368,636093367,Liberia,,,2013,,,366,142295,142023,,https://www.wikidata.org/wiki/Q52379756
 Hapag-Lloyd,Hapag-Lloyd,Essen Express,9501370,636093366,Liberia,,,2013,,,366,142295,142022,,https://www.wikidata.org/wiki/Q52379760
 Hapag-Lloyd,Hapag-Lloyd,Rio de Janeiro Express,9508902,211111000,Germany,,,,,,,,,,https://www.wikidata.org/wiki/Q143002463
+Hapag-Lloyd,Hapag-Lloyd,Manzanillo Express,9520039,636093392,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q143116133
 Hapag-Lloyd,Hapag-Lloyd,Montevideo Express,9520041,211112000,Germany,,,,,,,,,,https://www.wikidata.org/wiki/Q143002464
+Hapag-Lloyd,Hapag-Lloyd,Itajai Express,9520053,538009762,Marshall Islands,,,,,,,,,,https://www.wikidata.org/wiki/Q143116120
+Hapag-Lloyd,Hapag-Lloyd,Umm Salal,9525857,636093186,Liberia,,,2011,,,365.50,141077,,,https://www.wikidata.org/wiki/Q52379987
+Hapag-Lloyd,Hapag-Lloyd,Ain Snan Express,9525869,636093182,Liberia,,,2012,,,365,141077,145274,,https://www.wikidata.org/wiki/Q117025697
+Hapag-Lloyd,Hapag-Lloyd,Malmo Express,9525871,636093176,Liberia,,,2012,,,366,141077,145520,,https://www.wikidata.org/wiki/Q117025698
+Hapag-Lloyd,Hapag-Lloyd,Athens Express,9525883,636093172,Liberia,,,2012,,,365.50,141077,,,https://www.wikidata.org/wiki/Q83631835
+Hapag-Lloyd,Hapag-Lloyd,Zurich Express,9525895,636093175,Liberia,,,2012,,,366,141077,145451,,https://www.wikidata.org/wiki/Q117025699
+Hapag-Lloyd,Hapag-Lloyd,Tangier Express,9525900,636093148,Liberia,,,2012,,,366,141077,145527,,https://www.wikidata.org/wiki/Q117025700
+Hapag-Lloyd,Hapag-Lloyd,Al Riffa,9525912,636093164,Liberia,,,2012,,,366,141077,,,https://www.wikidata.org/wiki/Q52379992
+Hapag-Lloyd,Hapag-Lloyd,Al Qibla Express,9525924,636093149,Liberia,,,2012,,,365.50,141077,,,https://www.wikidata.org/wiki/Q52379998
+Hapag-Lloyd,Hapag-Lloyd,Jebel Ali,9525936,636093174,Liberia,,,2012,,,365.50,141077,,,https://www.wikidata.org/wiki/Q52380003
 Hapag-Lloyd,Hapag-Lloyd,Dachan Bay Express,9539664,636092696,Liberia,,,2012,,,259.9,48799,58197,,https://www.wikidata.org/wiki/Q83637474
 Hapag-Lloyd,Hapag-Lloyd,Jakarta Express,9539688,636092424,Liberia,,,2012,,,259.91,48799,58189,,https://www.wikidata.org/wiki/Q84257942
 Hapag-Lloyd,Hapag-Lloyd,Berlin Express,9540118,211119000,Germany,,,2023,,,399.9,229376,229348,,https://www.wikidata.org/wiki/Q123272283
@@ -53,12 +158,49 @@ Hapag-Lloyd,Hapag-Lloyd,Hanoi Express,9540132,211120000,Germany,,,2023,,,399.9,2
 Hapag-Lloyd,Hapag-Lloyd,Busan Express,9540144,218026640,Germany,,,2024,,,399.9,229376,229348,,https://www.wikidata.org/wiki/Q140701310
 Hapag-Lloyd,Hapag-Lloyd,Singapore Express,9543093,211122000,Germany,,,2024,,,399.9,229376,229348,,https://www.wikidata.org/wiki/Q137856497
 Hapag-Lloyd,Hapag-Lloyd,Damietta Express,9543108,218038370,Germany,,,2024,,,399.9,229376,229348,,https://www.wikidata.org/wiki/Q143002465
+Hapag-Lloyd,Hapag-Lloyd,Little Grace,9555228,636025127,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q143116253
+Hapag-Lloyd,Hapag-Lloyd,Cat Lai Express,9555230,636024446,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q143116099
+Hapag-Lloyd,Hapag-Lloyd,Tucapel,9569970,636092784,Liberia,,,2012,,,299.92,88586,98902,,https://www.wikidata.org/wiki/Q84262683
+Hapag-Lloyd,Hapag-Lloyd,Cabinda Express,9578347,636093066,Liberia,,,2010,,,117,5338,7738,,https://www.wikidata.org/wiki/Q117103895
+Hapag-Lloyd,Hapag-Lloyd,Livorno Express,9610157,636093333,Liberia,,,2014,,,227.96,41286,51916.4,,https://www.wikidata.org/wiki/Q84263725
+Hapag-Lloyd,Hapag-Lloyd,Detroit Express,9610169,636093334,Liberia,,,2014,,,227.97,41286,52034,,https://www.wikidata.org/wiki/Q84263728
+Hapag-Lloyd,Hapag-Lloyd,Tolten,9612870,636092678,Liberia,,,2012,,,299.94,88586,98718,,https://www.wikidata.org/wiki/Q84263730
+Hapag-Lloyd,Hapag-Lloyd,Tirua,9612882,636092680,Liberia,,,2012,,,299.97,88586,98883,,https://www.wikidata.org/wiki/Q84263731
 Hapag-Lloyd,Hapag-Lloyd,Antwerpen Express,9612997,218791000,Germany,,,2013,,,366,142295,142020,,https://www.wikidata.org/wiki/Q52380387
 Hapag-Lloyd,Hapag-Lloyd,Leverkusen Express,9613006,636093356,Liberia,,,2014,,,366.00,143262,142007,,https://www.wikidata.org/wiki/Q83489252
 Hapag-Lloyd,Hapag-Lloyd,Ludwigshafen Express,9613018,218566000,Germany,,,2014,,,366,142295,142036,,https://www.wikidata.org/wiki/Q52380390
 Hapag-Lloyd,Hapag-Lloyd,Ulsan Express,9613020,636093355,Liberia,,,2014,,,366.00,142000,142024,,https://www.wikidata.org/wiki/Q83489248
-Hapag-Lloyd,Hapag-Lloyd,Savannah Express,9665607,636021035,Liberia,,,2013,,,368.47,149475,157695,,https://www.wikidata.org/wiki/Q83489254
-Hapag-Lloyd,Hapag-Lloyd,Oakland Express,9667174,636018703,Liberia,,,2014,,,368.50,149475,157695,,https://www.wikidata.org/wiki/Q83489355
+Hapag-Lloyd,Hapag-Lloyd,Merkur Fjord,9620607,229452000,Malta,,,2013,,,227.87,42564,52068.2,,https://www.wikidata.org/wiki/Q84263838
+Hapag-Lloyd,Hapag-Lloyd,Genoa Express,9626041,636093332,Liberia,,,2014,,,227.95,41286,52037.7,,https://www.wikidata.org/wiki/Q84263776
+Hapag-Lloyd,Hapag-Lloyd,Barcelona Express,9626053,636093335,Liberia,,,2014,,,227.97,41286,51950.1,,https://www.wikidata.org/wiki/Q84263777
+Hapag-Lloyd,Hapag-Lloyd,Marti Link,9626259,636026824,Liberia,,,2015,,,169.96,18826,23629.3,,https://www.wikidata.org/wiki/Q84263803
+Hapag-Lloyd,Hapag-Lloyd,Green Hope,9629160,477238400,Hong Kong,,,2014,,,171.89,17892,,,https://www.wikidata.org/wiki/Q137243100
+Hapag-Lloyd,Hapag-Lloyd,Seaspan Ganges,9630365,563285500,Singapore,,,2014,,,336.95,113042,,,https://www.wikidata.org/wiki/Q83638043
+Hapag-Lloyd,Hapag-Lloyd,Seaspan Thames,9630377,563285800,Singapore,,,2014,,,336.902,112967,115304,,https://www.wikidata.org/wiki/Q84252640
+Hapag-Lloyd,Hapag-Lloyd,Seaspan Yangtze,9630389,563287200,Singapore,,,2014,,,337,112967,115318,,https://www.wikidata.org/wiki/Q84252643
+Hapag-Lloyd,Hapag-Lloyd,Seaspan Amazon,9630391,563279100,Singapore,,,2014,,,336.921,112967,115260,,https://www.wikidata.org/wiki/Q84252646
+Hapag-Lloyd,Hapag-Lloyd,Seaspan Zambezi,9630406,563289300,Singapore,,,2014,,,336,112967,115086,,https://www.wikidata.org/wiki/Q84252647
+Hapag-Lloyd,Hapag-Lloyd,Yokohama Express,9630418,,Singapore,,,2015,,,337,112967,119039,,https://www.wikidata.org/wiki/Q84252754
+Hapag-Lloyd,Hapag-Lloyd,Xiamen Express,9630420,563287300,Singapore,,,2015,,,337,112967,119177,,https://www.wikidata.org/wiki/Q83641567
+Hapag-Lloyd,Hapag-Lloyd,Cali,9631101,636015667,Liberia,,,2013,,,228,40855,,,https://www.wikidata.org/wiki/Q83642775
+Hapag-Lloyd,Hapag-Lloyd,Lori,9631125,636019794,Liberia,,,2013,,,228,40855,51100,,https://www.wikidata.org/wiki/Q117028019
+Hapag-Lloyd,Hapag-Lloyd,Colombia Express,9635664,538004911,Marshall Islands,,,2013,,,270,71021,80274,,https://www.wikidata.org/wiki/Q117028125
+Hapag-Lloyd,Hapag-Lloyd,Nicaragua Express,9635676,538004912,Marshall Islands,,,2013,,,270.07,71021,,,https://www.wikidata.org/wiki/Q83632290
+Hapag-Lloyd,Hapag-Lloyd,Panama Express,9641223,538004913,Marshall Islands,,,2013,,,270.07,71021,80277,,https://www.wikidata.org/wiki/Q84263840
+Hapag-Lloyd,Hapag-Lloyd,Costa Rica Express,9641235,538004914,Marshall Islands,,,2013,,,270,71021,80295,,https://www.wikidata.org/wiki/Q117028226
+Hapag-Lloyd,Hapag-Lloyd,Wieland,9654464,255805563,Portugal,,,2014,,,255.36,48385,62246,,https://www.wikidata.org/wiki/Q84263876
+Hapag-Lloyd,Hapag-Lloyd,Norfolk Express,9665592,563377000,Singapore,,,2013,,,368.47,148667,152344,,https://www.wikidata.org/wiki/Q52380662
+Hapag-Lloyd,Hapag-Lloyd,Savannah Express,9665607,636021035,Liberia,,,2013,,,368.47,148667,152344,,https://www.wikidata.org/wiki/Q83489254
+Hapag-Lloyd,Hapag-Lloyd,Baltimore Express,9665621,636021036,Liberia,,,2014,,,368.47,148667,152344,,https://www.wikidata.org/wiki/Q83490113
+Hapag-Lloyd,Hapag-Lloyd,Los Angeles Express,9665633,564575000,Singapore,,,2014,,,368.47,148667,152343.7,,https://www.wikidata.org/wiki/Q83490491
+Hapag-Lloyd,Hapag-Lloyd,Charleston Express,9665645,636093018,Liberia,,,2014,,,368.47,148667,152344,,https://www.wikidata.org/wiki/Q83490506
+Hapag-Lloyd,Hapag-Lloyd,Houston Express,9667150,636018700,Liberia,,,2014,,,368.47,148667,152344,,https://www.wikidata.org/wiki/Q83490676
+Hapag-Lloyd,Hapag-Lloyd,Atlanta Express,9667162,636018702,Liberia,,,2014,,,368.47,148667,152344,,https://www.wikidata.org/wiki/Q52380673
+Hapag-Lloyd,Hapag-Lloyd,Oakland Express,9667174,636018703,Liberia,,,2014,,,368.47,148667,152344,,https://www.wikidata.org/wiki/Q83489355
+Hapag-Lloyd,Hapag-Lloyd,Vancouver Express,9667186,636018701,Liberia,,,2014,,,368.47,148667,152210,,https://www.wikidata.org/wiki/Q52380675
+Hapag-Lloyd,Hapag-Lloyd,Osaka,9670834,255805764,Portugal,,,2013,,,227.97,42690,,,https://www.wikidata.org/wiki/Q83631941
+Hapag-Lloyd,Hapag-Lloyd,Mexico Express,9686900,538005958,Marshall Islands,,,2015,,,271.30,70704,85078,,https://www.wikidata.org/wiki/Q83649057
+Hapag-Lloyd,Hapag-Lloyd,Jamaica Express,9686912,538005959,Marshall Islands,,,2015,,,270.93,70704,85133,,https://www.wikidata.org/wiki/Q84263940
 Hapag-Lloyd,Hapag-Lloyd,Copiapo,9687526,636092775,Liberia,,,2014,,,299.9,93685,116933,,https://www.wikidata.org/wiki/Q84257838
 Hapag-Lloyd,Hapag-Lloyd,Cautin,9687538,636092792,Liberia,,,2014,,,299.9,93685,116933,,https://www.wikidata.org/wiki/Q84258041
 Hapag-Lloyd,Hapag-Lloyd,Cochrane,9687540,636092793,Liberia,,,2015,,,299.9,93685,116933,,https://www.wikidata.org/wiki/Q84258098
@@ -66,6 +208,11 @@ Hapag-Lloyd,Hapag-Lloyd,Cauquenes,9687552,636092786,Liberia,,,2015,,,299.9,93685
 Hapag-Lloyd,Hapag-Lloyd,Corcovado,9687564,636092798,Liberia,,,2015,,,299.9,93685,116933,,https://www.wikidata.org/wiki/Q84258150
 Hapag-Lloyd,Hapag-Lloyd,Cisnes,9687576,636092799,Liberia,,,2015,,,299.9,93685,116933,,https://www.wikidata.org/wiki/Q84258143
 Hapag-Lloyd,Hapag-Lloyd,Coyhaique,9687588,636092814,Liberia,,,2015,,,299.9,93685,116933,,https://www.wikidata.org/wiki/Q57313991
+Hapag-Lloyd,Hapag-Lloyd,Ulanga,9690080,255805849,Portugal,,,2016,,,,,,,https://www.wikidata.org/wiki/Q112863041
+Hapag-Lloyd,Hapag-Lloyd,Stephanie C,9694531,538005625,Marshall Islands,,,2014,,,255.00,51872,,,https://www.wikidata.org/wiki/Q83640333
+Hapag-Lloyd,Hapag-Lloyd,Euphrates,9694567,538005747,Marshall Islands,,,2014,,,255,51872,65165,,https://www.wikidata.org/wiki/Q84253843
+Hapag-Lloyd,Hapag-Lloyd,Wide India,9698252,538005751,Marshall Islands,,,2015,,,255.00,51872,,,https://www.wikidata.org/wiki/Q83637741
+Hapag-Lloyd,Hapag-Lloyd,Wide Juliet,9698264,538005752,Marshall Islands,,,2015,,,255,51872,,,https://www.wikidata.org/wiki/Q83640345
 Hapag-Lloyd,Hapag-Lloyd,Brussels Express,9708784,211108000,Germany,,,2014,,,368.52,153148,155525,,https://www.wikidata.org/wiki/Q83490089
 Hapag-Lloyd,Hapag-Lloyd,Salahuddin,9708796,636093169,Liberia,,,2015,,,368.52,153148,157375,,https://www.wikidata.org/wiki/Q52380859
 Hapag-Lloyd,Hapag-Lloyd,Warsaw Express,9708801,211887090,Germany,,,2015,,,368.52,153148,157375,,https://www.wikidata.org/wiki/Q83490515
@@ -76,6 +223,11 @@ Hapag-Lloyd,Hapag-Lloyd,Rijeka Express,9708849,211886810,Germany,,,2015,,,368,15
 Hapag-Lloyd,Hapag-Lloyd,Barzan,9708851,211882920,Germany,,,2015,,,400,195636,199744,,https://www.wikidata.org/wiki/Q48658654
 Hapag-Lloyd,Hapag-Lloyd,Al Muraykh,9708863,211897760,Germany,,,2015,,,400,195636,199744,,https://www.wikidata.org/wiki/Q52380879
 Hapag-Lloyd,Hapag-Lloyd,Al Zubara,9708875,211886500,Germany,,,2015,,,400,195636,199744,,https://www.wikidata.org/wiki/Q101923184
+Hapag-Lloyd,Hapag-Lloyd,Cape Pioneer,9719874,209087000,Cyprus,,,2017,,,270.9,70704,79256,,https://www.wikidata.org/wiki/Q84264132
+Hapag-Lloyd,Hapag-Lloyd,Czech,9723241,636024777,Liberia,,,2015,,,299.9,94684,111530,,https://www.wikidata.org/wiki/Q104035624
+Hapag-Lloyd,Hapag-Lloyd,Bremerhaven Express,9723253,636024776,Liberia,,,2015,,,299.9,94684,111650,,https://www.wikidata.org/wiki/Q104035625
+Hapag-Lloyd,Hapag-Lloyd,Sydney Express,9723265,636024774,Liberia,,,2016,,,299.9,94684,111595,,https://www.wikidata.org/wiki/Q104035626
+Hapag-Lloyd,Hapag-Lloyd,Istanbul Express,9723277,636024775,Liberia,,,2016,,,299.9,94684,117780,,https://www.wikidata.org/wiki/Q104035627
 Hapag-Lloyd,Hapag-Lloyd,Al Dhail,9732307,636093166,Liberia,,,2016,,,368.354,153148,157375,,https://www.wikidata.org/wiki/Q84254551
 Hapag-Lloyd,Hapag-Lloyd,Al Mashrab,9732319,636093181,Liberia,,,2016,,,368.52,153148,157375,,https://www.wikidata.org/wiki/Q83490690
 Hapag-Lloyd,Hapag-Lloyd,Al Jasrah,9732321,636093137,Liberia,,,2016,,,368,153148,157375,,https://www.wikidata.org/wiki/Q84186368
@@ -83,16 +235,46 @@ Hapag-Lloyd,Hapag-Lloyd,Umm Qarn,9732333,211882930,Germany,,,2016,,,368,153148,1
 Hapag-Lloyd,Hapag-Lloyd,Milan Express,9732345,211888820,Germany,,,2017,,,368.354,153148,157375,,https://www.wikidata.org/wiki/Q84254557
 Hapag-Lloyd,Hapag-Lloyd,Al Jmeliyah,9732357,211886490,Germany,,,2017,,,368.52,153148,157375,,https://www.wikidata.org/wiki/Q52380931
 Hapag-Lloyd,Hapag-Lloyd,Aalborg Express,9736107,218008040,Germany,,,2016,,,400.00,195636,199744,,https://www.wikidata.org/wiki/Q83639111
+Hapag-Lloyd,Hapag-Lloyd,Mersin Express,9740653,249940000,Malta,,,2017,,,186.023,31425,36974,,https://www.wikidata.org/wiki/Q84264273
+Hapag-Lloyd,Hapag-Lloyd,Izmit Express,9740665,256486000,Malta,,,2017,,,186.022,31425,37056,,https://www.wikidata.org/wiki/Q84264277
+Hapag-Lloyd,Hapag-Lloyd,Aliaga Express,9751092,248228000,Malta,,,2017,,,186.02,31425,36966,,https://www.wikidata.org/wiki/Q84264279
+Hapag-Lloyd,Hapag-Lloyd,Gemlik Express,9751107,256703000,Malta,,,2017,,,185.971,31425,36992,,https://www.wikidata.org/wiki/Q84264281
 Hapag-Lloyd,Hapag-Lloyd,San Vicente Express,9766047,636093198,Liberia,,,2018,,,171.97,17961,21700,,https://www.wikidata.org/wiki/Q84264290
+Hapag-Lloyd,Hapag-Lloyd,Vung Tau Express,9767998,563281400,Singapore,,,2018,,,335.933,112967,119182,,https://www.wikidata.org/wiki/Q84255113
+Hapag-Lloyd,Hapag-Lloyd,Laem Chabang Express,9768007,563285900,Singapore,,,2018,,,335.984,112967,119180,,https://www.wikidata.org/wiki/Q84255115
 Hapag-Lloyd,Hapag-Lloyd,Valparaiso Express,9777589,218833000,Germany,,,2016,,,333.2,118945,130591,,https://www.wikidata.org/wiki/Q83490716
 Hapag-Lloyd,Hapag-Lloyd,Callao Express,9777606,218839000,Germany,,,2016,,,333.00,118945,123509,,https://www.wikidata.org/wiki/Q83649059
 Hapag-Lloyd,Hapag-Lloyd,Cartagena Express,9777618,218850000,Germany,,,2017,,,333.00,118945,130591,,https://www.wikidata.org/wiki/Q83651866
 Hapag-Lloyd,Hapag-Lloyd,Guayaquil Express,9777620,218851000,Germany,,,2017,,,333.00,118945,123490,,https://www.wikidata.org/wiki/Q83490775
 Hapag-Lloyd,Hapag-Lloyd,Santos Express,9777632,218854000,Germany,,,2017,,,333.2,118945,123490,,https://www.wikidata.org/wiki/Q84255381
+Hapag-Lloyd,Hapag-Lloyd,Haiphong Express,9778129,563287700,Singapore,,,2018,,,335.974,112967,119000,,https://www.wikidata.org/wiki/Q84255254
+Hapag-Lloyd,Hapag-Lloyd,Nansha Express,9778131,563278800,Singapore,,,2018,,,335.928,112967,119293,,https://www.wikidata.org/wiki/Q84255256
+Hapag-Lloyd,Hapag-Lloyd,Sao Paulo Express,9786736,563282600,Singapore,,,2017,,,330,113976,,,https://www.wikidata.org/wiki/Q136124013
+Hapag-Lloyd,Hapag-Lloyd,Salvador Express,9793894,563295700,Singapore,,,2018,,,330,113828,132736,,https://www.wikidata.org/wiki/Q104378034
+Hapag-Lloyd,Hapag-Lloyd,Parana Express,9793909,563282300,Singapore,,,2018,,,330,113828,132712,,https://www.wikidata.org/wiki/Q104378035
+Hapag-Lloyd,Hapag-Lloyd,Santa Catarina Express,9793911,563282400,Singapore,,,2018,,,330,113828,132584,,https://www.wikidata.org/wiki/Q104378036
+Hapag-Lloyd,Hapag-Lloyd,Espirito Santo Express,9793923,563282500,Singapore,,,2018,,,330,113828,132789,,https://www.wikidata.org/wiki/Q104378037
+Hapag-Lloyd,Hapag-Lloyd,Cape Altius,9848730,209888000,Cyprus,,,2020,,,185.96,31622,,,https://www.wikidata.org/wiki/Q126177859
+Hapag-Lloyd,Hapag-Lloyd,Cape Corfu,9857432,210210000,Cyprus,,,2021,,,185.96,31622,,,https://www.wikidata.org/wiki/Q130250399
 Hapag-Lloyd,Hapag-Lloyd,Buenos Aires Express,9932476,211887410,Germany,,,,,,,,,,https://www.wikidata.org/wiki/Q120162505
+Hapag-Lloyd,Hapag-Lloyd,Buenaventura Express,9932488,636093406,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q143116097
 Hapag-Lloyd,Hapag-Lloyd,Hamburg Express,9943865,211123000,Germany,,,2024,,,399.9,229376,229348,,https://www.wikidata.org/wiki/Q133863653
 Hapag-Lloyd,Hapag-Lloyd,Gdansk Express,9943877,211124000,Germany,,,2024,,,399.9,229376,229348,,https://www.wikidata.org/wiki/Q143002466
 Hapag-Lloyd,Hapag-Lloyd,Bangkok Express,9943889,211108330,Germany,,,2025,,,399.9,229376,229348,,https://www.wikidata.org/wiki/Q134303958
 Hapag-Lloyd,Hapag-Lloyd,Rotterdam Express,9943891,211115140,Germany,,,2025,,,399.9,229376,229348,,https://www.wikidata.org/wiki/Q143002467
 Hapag-Lloyd,Hapag-Lloyd,Genova Express,9943906,211130180,Germany,,,2025,,,399.9,229376,224995,,https://www.wikidata.org/wiki/Q143002469
 Hapag-Lloyd,Hapag-Lloyd,Wilhelmshaven Express,9943918,211151710,Germany,,,2025,,,399.9,229376,229348,,https://www.wikidata.org/wiki/Q143002471
+Hapag-Lloyd,Hapag-Lloyd,Cape Bruno,9950076,636022899,Liberia,,,2023,,,172.031,18498,24756,,https://www.wikidata.org/wiki/Q143116192
+Hapag-Lloyd,Hapag-Lloyd,Cape Byron,9950090,538010545,Marshall Islands,,,2023,,,172.031,18498,24729,,https://www.wikidata.org/wiki/Q143116194
+Hapag-Lloyd,Hapag-Lloyd,Cape Scott,9950117,255916278,Portugal,,,2023,,,188.8,26914,34230,,https://www.wikidata.org/wiki/Q143116203
+Hapag-Lloyd,Hapag-Lloyd,Cape Spencer,9950129,255916274,Portugal,,,2023,,,188.8,26914,34960,,https://www.wikidata.org/wiki/Q143116208
+Hapag-Lloyd,Hapag-Lloyd,Cape Sable,9950131,255916273,Portugal,,,2024,,,188.8,26914,35013,,https://www.wikidata.org/wiki/Q143116201
+Hapag-Lloyd,Hapag-Lloyd,Irenes Wisdom,9953391,210738000,Cyprus,,,,,,,,,,https://www.wikidata.org/wiki/Q143116243
+Hapag-Lloyd,Hapag-Lloyd,Irenes Rule,9953561,538010372,Marshall Islands,,,,,,,,,,https://www.wikidata.org/wiki/Q143116241
+Hapag-Lloyd,Hapag-Lloyd,Little Concert,9958523,636024987,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q143116248
+Hapag-Lloyd,Hapag-Lloyd,Irenes Reward,9964168,538010991,Marshall Islands,,,,,,,,,,https://www.wikidata.org/wiki/Q143116239
+Hapag-Lloyd,Hapag-Lloyd,Cape Skagen,9969857,255916276,Portugal,,,2023,,,188.8,26914,34965,,https://www.wikidata.org/wiki/Q143116205
+Hapag-Lloyd,Hapag-Lloyd,Acastos,9973004,538011021,Marshall Islands,,,,,,,,,,https://www.wikidata.org/wiki/Q143116177
+Hapag-Lloyd,Hapag-Lloyd,Little Emma,9980356,636023243,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q143116250
+Hapag-Lloyd,Hapag-Lloyd,Little Athina,9980368,636023244,Liberia,,,2024,,,171.9,19129,,,https://www.wikidata.org/wiki/Q138848940
+Hapag-Lloyd,Hapag-Lloyd,Green Bay,9983437,636022347,Liberia,,,,,,,,,,https://www.wikidata.org/wiki/Q143116231
