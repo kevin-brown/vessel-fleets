@@ -2,7 +2,7 @@
 
 `next_quickstatements.txt` covers 159 ships (1613 lines): 97 under OOCL names (72 already on Wikidata, 25 new)
 and 62 chartered under other names (47 already on Wikidata, 15 new).
-It passes `lint`, and `preview` shows no failing lines and no new problems. It has not been run.
+`preview` shows no failing lines and no new problems. `lint` reports one error: the line ending COSCO Hope's COSCO statement has no reference. It has not been run.
 
 ## What it does
 
