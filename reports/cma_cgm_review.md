@@ -632,8 +632,3 @@ A ship's page gives its operator, flag, call sign, capacity, size, tonnage, buil
 | CMA CGM Volga | 9705081 | new item | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9705081/cma-cgm-volga) |
 | CMA CGM Wisdom | 9952830 | new item | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9952830/cma-cgm-wisdom) |
 | CMA CGM Zingaro | 9926192 | new item | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9926192/cma-cgm-zingaro) |
-
-### Other ships missing an operator (0)
-
-| Ship | IMO | Gets | Page |
-|---|---|---|---|
