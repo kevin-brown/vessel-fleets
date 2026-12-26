@@ -1,6 +1,6 @@
 # OOCL fleet review, 25 December 2026
 
-`next_quickstatements.txt` covers 97 ships: 72 items already on Wikidata and 25 new ones (1404 lines).
+`next_quickstatements.txt` covers 97 ships: 72 items already on Wikidata and 25 new ones (1612 lines).
 It passes `lint`, and `preview` shows no failing lines and no new problems. It has not been run.
 
 ## What it does
@@ -24,7 +24,7 @@ Their old flags, call signs and port are ended with an unknown date.
 
 ## Left out
 
-- **62 chartered ships under other names** (43 long-term, 19 short-term) are in the annual report. I did not confirm that any charter is still running. This is the main gap.
+- The 62 chartered ships under other names get only an operator statement, dated to a point in time (see the last section). The counts above and the gap tables cover the 97 OOCL-named ships.
 - **OOCL Brazil and OOCL Durban** now show as ONE Brazil and ONE Durban. **OOCL Rauma** now shows as Elbspring.
 - **OOCL Faith** was named in November, but I found no report of delivery.
 
@@ -208,3 +208,78 @@ Also missing for every ship: flag start dates and earlier flags (Equasis flag hi
 | OOCL Yokohama | 9329538 | Q83638069 | draught | builder, port | operator |
 | OOCL Zeebrugge | 9908140 | Q125447349 | draught, builder | – | – |
 | OOCL Zhoushan | 9332195 | Q105764801 | draught, builder | port | operator |
+
+## Chartered ships
+
+Each gets `operator: OOCL` with point in time 31 December 2025, referenced to the page of the annual report. Nothing ends the statement.
+
+- **The spider will list all 62**, because it treats any statement without an end as current. Ships marked "renamed since" have probably left OOCL; I found no date to end them.
+- The COSCO ships keep their COSCO operator statements, so they will be in both fleets.
+- Matches rest on name, build year and ship type (capacity is consistent with tonnage). Renamed ships were matched through Wikidata, EU MRV or a web search.
+- Items still showing an older name were not renamed.
+- Bright Tsubaki and Moresby Chief have no ITU or DNV record found, so their IMO number cites VesselFinder.
+
+| Ship in the report | IMO | Item | Note |
+|---|---|---|---|
+| Androusa | 9431769 | Q84261764 | item label is "ALS Jupiter" |
+| Anina | 9354351 | Q83488687 | – |
+| Baltrum | 9937385 | new | – |
+| Box Endeavour | 9706281 | Q84264082 | – |
+| Bright Tsubaki | 9989819 | new | – |
+| Buxmelody | 9377145 | Q84261347 | renamed since: Green View |
+| Cape Fortius | 9734147 | Q84264174 | – |
+| Cape Syros | 9676204 | Q84263916 | – |
+| Cebu | 9968437 | new | – |
+| Dolphin II | 9318125 | Q105764348 | – |
+| GSL Maren | 9504592 | Q84262386 | item label is "Bardu" |
+| Integra | 9730854 | new | – |
+| Irenes Rainbow | 9964132 | new | – |
+| Lady Jane | 9297474 | Q83607686 | item label is "Sydney Trader" |
+| Manet | 9224958 | Q84258381 | renamed since: Msc Zambezi Ii; item label is "MSC Zambezi II" |
+| Nordic Istria | 9474383 | Q105768896 | – |
+| Norfolk | 9440813 | Q84261998 | item label is "CPO Norfolk" |
+| Pepi Star | 9971020 | new | – |
+| Phen Basin | 9340752 | Q83488149 | item label is "Kota Laju" |
+| Pride C | 9978640 | new | – |
+| Rena P | 9301859 | Q52375071 | – |
+| Rio Grande | 9363376 | Q52377679 | item label is "Zim Rio Grande" |
+| San Lorenzo | 9625293 | Q117027902 | – |
+| Stratford | 9305491 | Q83601719 | renamed since: Rdo Brisbane; item label is "Lloyd Don Carlos" |
+| Seatrade Peru | 9976214 | new | – |
+| Seattle C | 9360910 | Q105765870 | item label is "IMO 9360910" |
+| Singapore | 9256224 | Q84264331 | – |
+| SPIL Nirmala | 9367803 | Q105766161 | renamed since: Nirmala |
+| Stephania K | 9971018 | new | – |
+| Tender Soul | 9963516 | new | – |
+| Vancouver | 9363364 | Q83632341 | item label is "YM Vancouver" |
+| Northern Majestic | 9252565 | Q83570211 | item label is "San Francisco Express" |
+| Glen Canyon | 9302097 | Q83632040 | item label is "Glen Canyon Bridge" |
+| Orca I | 9318113 | Q83637371 | item label is "CMA CGM Orca" |
+| Dear Panel | 9972543 | new | – |
+| Symeon P | 9972555 | new | – |
+| Protostar | 9360257 | Q84261358 | item label is "Protostar N" |
+| ALS Venus | 9525948 | Q84262539 | – |
+| ALS Vesta | 9525950 | Q84262541 | renamed since: Vesta |
+| Moresby Chief | 9848766 | new | – |
+| AS Anne | 9700251 | Q84263981 | item label is "Queen Esther" |
+| Monica | 9971006 | new | – |
+| Inferro | 9825415 | new | – |
+| COSCO Belgium | 9516404 | Q52379880 | – |
+| COSCO Denmark | 9516478 | Q83490957 | – |
+| COSCO Excellence | 9472189 | Q52379533 | – |
+| COSCO Hope | 9472165 | Q52379523 | renamed since: Seaspan Hope |
+| COSCO Italy | 9516454 | Q52379900 | – |
+| COSCO Portugal | 9516466 | Q83490575 | – |
+| COSCO Shipping Alps | 9757864 | Q83493255 | – |
+| COSCO Shipping Andes | 9757888 | Q83651959 | – |
+| COSCO Shipping Aquarius | 9789623 | Q125258030 | – |
+| COSCO Shipping Planet | 9795660 | Q104378072 | – |
+| COSCO Shipping Rose | 9785809 | Q83493498 | – |
+| COSCO Shipping Sakura | 9785794 | Q143002616 | – |
+| CSCL Neptune | 9467316 | Q84262450 | – |
+| Future | 9149847 | Q117018302 | – |
+| Mimmi Schulte | 9743473 | Q104097944 | – |
+| Montpellier | 9314973 | Q83576021 | item label is "E.R. Montpellier" |
+| Teng Yun He | 9223758 | Q117023007 | – |
+| Xin Bei Lun | 9309966 | Q105321701 | – |
+| Xin Yan Tai | 9304801 | Q105321515 | – |

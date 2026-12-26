@@ -1402,3 +1402,211 @@ Q105764801|P1083|4583|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/202
 Q105764801|P729|+2006-00-00T00:00:00Z/9|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q105764801|P127|Q7102304|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q105764801|P31|Q17210|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84261764|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"188"
+Q83488687|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"188"
+CREATE
+LAST|Len|"Baltrum"
+LAST|Den|"container ship built in 2023"
+LAST|P31|Q17210|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"188"
+LAST|P458|"9937385"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1938534"|S1476|en:"ITU MARS ship station: BALTRUM"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"188"
+LAST|P8047|Q781|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1938534"|S1476|en:"ITU MARS ship station: BALTRUM"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"Baltrum"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1938534"|S1476|en:"ITU MARS ship station: BALTRUM"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1083|1930|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"188"
+LAST|P587|"305558000"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1938534"|S1476|en:"ITU MARS ship station: BALTRUM"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"V2HR8"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1938534"|S1476|en:"ITU MARS ship station: BALTRUM"|S813|+2026-12-25T00:00:00Z/11
+Q84264082|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"188"
+CREATE
+LAST|Len|"Bright Tsubaki"
+LAST|Den|"container ship built in 2024"
+LAST|P31|Q17210|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"188"
+LAST|P458|"9989819"|S854|"https://www.vesselfinder.com/vessels/details/9989819"|S1476|en:"BRIGHT TSUBAKI, IMO 9989819 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"188"
+LAST|P8047|Q804|S854|"https://www.vesselfinder.com/vessels/details/9989819"|S1476|en:"BRIGHT TSUBAKI, IMO 9989819 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"Bright Tsubaki"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"188"
+LAST|P1083|2888|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"188"
+Q84261347|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"188"
+Q84264174|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"188"
+Q84263916|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"188"
+CREATE
+LAST|Len|"Cebu"
+LAST|Den|"container ship built in 2023"
+LAST|P31|Q17210|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"188"
+LAST|P458|"9968437"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1938689"|S1476|en:"ITU MARS ship station: CEBU"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"188"
+LAST|P8047|Q781|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1938689"|S1476|en:"ITU MARS ship station: CEBU"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"Cebu"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1938689"|S1476|en:"ITU MARS ship station: CEBU"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1083|1930|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"188"
+LAST|P587|"305568000"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1938689"|S1476|en:"ITU MARS ship station: CEBU"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"V2HT3"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1938689"|S1476|en:"ITU MARS ship station: CEBU"|S813|+2026-12-25T00:00:00Z/11
+Q105764348|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"188"
+Q84262386|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"188"
+CREATE
+LAST|Len|"Integra"
+LAST|Den|"container ship built in 2017"
+LAST|P31|Q17210|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"188"
+LAST|P458|"9730854"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/763452"|S1476|en:"ITU MARS ship station: INTEGRA"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"188"
+LAST|P8047|Q709|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/763452"|S1476|en:"ITU MARS ship station: INTEGRA"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"Integra"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/763452"|S1476|en:"ITU MARS ship station: INTEGRA"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1083|1808|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"188"
+LAST|P587|"538007386"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/763452"|S1476|en:"ITU MARS ship station: INTEGRA"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"V7FW4"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/763452"|S1476|en:"ITU MARS ship station: INTEGRA"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"Irenes Rainbow"
+LAST|Den|"container ship built in 2024"
+LAST|P31|Q17210|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"188"
+LAST|P458|"9964132"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1900603"|S1476|en:"ITU MARS ship station: IRENES RAINBOW"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"188"
+LAST|P8047|Q229|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1900603"|S1476|en:"ITU MARS ship station: IRENES RAINBOW"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"Irenes Rainbow"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1900603"|S1476|en:"ITU MARS ship station: IRENES RAINBOW"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1083|2782|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"188"
+LAST|P587|"210883000"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1900603"|S1476|en:"ITU MARS ship station: IRENES RAINBOW"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"5BMT6"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1900603"|S1476|en:"ITU MARS ship station: IRENES RAINBOW"|S813|+2026-12-25T00:00:00Z/11
+Q83607686|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"188"
+Q84258381|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"188"
+Q105768896|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"188"
+Q84261998|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"188"
+CREATE
+LAST|Len|"Pepi Star"
+LAST|Den|"container ship built in 2024"
+LAST|P31|Q17210|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+LAST|P458|"9971020"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2177659"|S1476|en:"ITU MARS ship station: PEPI STAR"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+LAST|P8047|Q1014|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2177659"|S1476|en:"ITU MARS ship station: PEPI STAR"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"Pepi Star"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2177659"|S1476|en:"ITU MARS ship station: PEPI STAR"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1083|1809|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+LAST|P587|"636022038"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2177659"|S1476|en:"ITU MARS ship station: PEPI STAR"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"5LGW7"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2177659"|S1476|en:"ITU MARS ship station: PEPI STAR"|S813|+2026-12-25T00:00:00Z/11
+Q83488149|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+CREATE
+LAST|Len|"Pride C"
+LAST|Den|"container ship built in 2024"
+LAST|P31|Q17210|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+LAST|P458|"9978640"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2177776"|S1476|en:"ITU MARS ship station: PRIDE C"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+LAST|P8047|Q1014|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2177776"|S1476|en:"ITU MARS ship station: PRIDE C"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"Pride C"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2177776"|S1476|en:"ITU MARS ship station: PRIDE C"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1083|1023|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+LAST|P587|"636023721"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2177776"|S1476|en:"ITU MARS ship station: PRIDE C"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"5LPC2"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2177776"|S1476|en:"ITU MARS ship station: PRIDE C"|S813|+2026-12-25T00:00:00Z/11
+Q52375071|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+Q52377679|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+Q117027902|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+Q83601719|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+CREATE
+LAST|Len|"Seatrade Peru"
+LAST|Den|"container ship built in 2024"
+LAST|P31|Q17210|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+LAST|P458|"9976214"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2178137"|S1476|en:"ITU MARS ship station: SEATRADE PERU"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+LAST|P8047|Q1014|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2178137"|S1476|en:"ITU MARS ship station: SEATRADE PERU"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"Seatrade Peru"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2178137"|S1476|en:"ITU MARS ship station: SEATRADE PERU"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1083|1747|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+LAST|P587|"636024029"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2178137"|S1476|en:"ITU MARS ship station: SEATRADE PERU"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"5LQP6"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2178137"|S1476|en:"ITU MARS ship station: SEATRADE PERU"|S813|+2026-12-25T00:00:00Z/11
+Q105765870|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+Q84264331|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+Q105766161|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+CREATE
+LAST|Len|"Stephania K"
+LAST|Den|"container ship built in 2024"
+LAST|P31|Q17210|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+LAST|P458|"9971018"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2178516"|S1476|en:"ITU MARS ship station: STEPHANIA K"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+LAST|P8047|Q1014|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2178516"|S1476|en:"ITU MARS ship station: STEPHANIA K"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"Stephania K"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2178516"|S1476|en:"ITU MARS ship station: STEPHANIA K"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1083|1809|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+LAST|P587|"636022037"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2178516"|S1476|en:"ITU MARS ship station: STEPHANIA K"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"5LGW6"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2178516"|S1476|en:"ITU MARS ship station: STEPHANIA K"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"Tender Soul"
+LAST|Den|"container ship built in 2024"
+LAST|P31|Q17210|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+LAST|P458|"9963516"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1787344"|S1476|en:"ITU MARS ship station: TENDER SOUL"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+LAST|P8047|Q709|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1787344"|S1476|en:"ITU MARS ship station: TENDER SOUL"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"Tender Soul"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1787344"|S1476|en:"ITU MARS ship station: TENDER SOUL"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1083|2782|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+LAST|P587|"538010121"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1787344"|S1476|en:"ITU MARS ship station: TENDER SOUL"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"V7A5640"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1787344"|S1476|en:"ITU MARS ship station: TENDER SOUL"|S813|+2026-12-25T00:00:00Z/11
+Q83632341|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+Q83570211|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+Q83632040|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+Q83637371|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+CREATE
+LAST|Len|"Dear Panel"
+LAST|Den|"container ship built in 2025"
+LAST|P31|Q17210|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+LAST|P458|"9972543"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2174606"|S1476|en:"ITU MARS ship station: DEAR PANEL"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+LAST|P8047|Q1014|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2174606"|S1476|en:"ITU MARS ship station: DEAR PANEL"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"Dear Panel"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2174606"|S1476|en:"ITU MARS ship station: DEAR PANEL"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1083|2782|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+LAST|P587|"636022039"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2174606"|S1476|en:"ITU MARS ship station: DEAR PANEL"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"5LGW8"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2174606"|S1476|en:"ITU MARS ship station: DEAR PANEL"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"Symeon P"
+LAST|Den|"container ship built in 2025"
+LAST|P31|Q17210|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+LAST|P458|"9972555"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2178627"|S1476|en:"ITU MARS ship station: SYMEON P"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+LAST|P8047|Q1014|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2178627"|S1476|en:"ITU MARS ship station: SYMEON P"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"Symeon P"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2178627"|S1476|en:"ITU MARS ship station: SYMEON P"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1083|2782|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+LAST|P587|"636022040"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2178627"|S1476|en:"ITU MARS ship station: SYMEON P"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"5LGW9"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2178627"|S1476|en:"ITU MARS ship station: SYMEON P"|S813|+2026-12-25T00:00:00Z/11
+Q84261358|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+Q84262539|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+Q84262541|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+CREATE
+LAST|Len|"Moresby Chief"
+LAST|Den|"container ship built in 2020"
+LAST|P31|Q17210|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+LAST|P458|"9848766"|S854|"https://www.vesselfinder.com/vessels/details/9848766"|S1476|en:"MORESBY CHIEF, IMO 9848766 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+LAST|P8047|Q334|S854|"https://www.vesselfinder.com/vessels/details/9848766"|S1476|en:"MORESBY CHIEF, IMO 9848766 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"Moresby Chief"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+LAST|P1083|2404|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+Q84263981|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+CREATE
+LAST|Len|"Monica"
+LAST|Den|"container ship built in 2024"
+LAST|P31|Q17210|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+LAST|P458|"9971006"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2176445"|S1476|en:"ITU MARS ship station: MONICA"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+LAST|P8047|Q1014|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2176445"|S1476|en:"ITU MARS ship station: MONICA"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"Monica"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2176445"|S1476|en:"ITU MARS ship station: MONICA"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1083|1809|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+LAST|P587|"636022036"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2176445"|S1476|en:"ITU MARS ship station: MONICA"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"5LGW5"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2176445"|S1476|en:"ITU MARS ship station: MONICA"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Len|"Inferro"
+LAST|Den|"container ship built in 2020"
+LAST|P31|Q17210|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+LAST|P458|"9825415"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1877155"|S1476|en:"ITU MARS ship station: INFERRO"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+LAST|P8047|Q709|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1877155"|S1476|en:"ITU MARS ship station: INFERRO"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"Inferro"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1877155"|S1476|en:"ITU MARS ship station: INFERRO"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1083|1774|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+LAST|P587|"538008946"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1877155"|S1476|en:"ITU MARS ship station: INFERRO"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"V7A2935"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1877155"|S1476|en:"ITU MARS ship station: INFERRO"|S813|+2026-12-25T00:00:00Z/11
+Q52379880|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+Q83490957|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+Q52379533|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+Q52379523|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+Q52379900|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+Q83490575|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+Q83493255|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+Q83651959|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+Q125258030|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+Q104378072|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+Q83493498|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+Q143002616|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+Q84262450|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+Q117018302|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"189"
+Q104097944|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"190"
+Q83576021|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"190"
+Q117023007|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"190"
+Q105321701|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"190"
+Q105321515|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"190"
