@@ -70,7 +70,11 @@ no match does not show retirement.
 
 Not added: Melvin Bell, Oliver Henry, Terrell Horne and William Hart (duplicate items).
 
-**MMSI differs, left as it is** (digits look swapped or mistyped on one side):
+Every MMSI in the batch has a point in time (P585), the day it was read, because the
+Coast Guard rotates MMSIs.
+
+**MMSI differs: the VesselFinder number is added beside the old one** (they look like
+swapped or mistyped digits, so delete those three lines if you doubt them):
 
 | Cutter | Item | Wikidata | VesselFinder |
 |---|---|---|---|
