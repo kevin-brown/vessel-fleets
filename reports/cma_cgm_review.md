@@ -639,16 +639,16 @@ In priority order: flag first, then call sign, then the number of facts missing.
 
 ## Ships to look up on ITU
 
-6 ships would gain something from the ITU register (MARS). Each link opens the search page. A ship's own page has an address (`mmsapp.itu.int/mmsapp/shipstation/one/…`), but its number is ITU's own and I cannot work it out, so send that address with any screenshot and it becomes the reference. Paste the call sign there. Where two are shown, the sources differ, so try both. If none is shown or nothing is found, search by the name, then the old name.
+5 ships would gain something from the ITU register (MARS). Each link opens the search page. A ship's own page has an address (`mmsapp.itu.int/mmsapp/shipstation/one/…`), but its number is ITU's own and I cannot work it out, so send that address with any screenshot and it becomes the reference. Paste the call sign there. Where two are shown, the sources differ, so try both. If none is shown or nothing is found, search by the name, then the old name.
 
 - **Quicker:** search the ship name `CMA CGM`, which matches partial names: 461 records on 31 pages, all of which are done. Then try `APL`. Copied text or saved pages work as well as screenshots.
+- **Searched and not found:** CMA CGM Mendelssohn (9449106), by each name and call sign. Equasis may show its MMSI.
 - **Check the match:** the name or IMO number should agree. The "ship ID" column is often a national number, not the IMO number.
 - **Check the date:** an old record can carry an earlier flag and MMSI.
 - **Already checked, so not listed:** 131 ships. This includes some whose flag or name is still unsettled above, where ITU alone will not decide it, and APL Saipan, whose ITU record is old.
 
 | Ship | IMO | Call sign | What it would settle | ITU |
 |---|---|---|---|---|
-| CMA CGM MENDELSSOHN (was Lilly Schulte) | 9449106 | ATEQ2, A8XS2 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
 | Edison | 9463011 | 2DXY2 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
 | Kuo Lin | 9796511 | 9HA6212, C6DB5 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
 | Kuo Long | 9796509 | 9HA6211, VRQF2 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
