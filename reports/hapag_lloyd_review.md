@@ -1,27 +1,15 @@
-# Hapag-Lloyd fleet review (container line), 2026-12-25
+# Hapag-Lloyd fleet review (container line), 2026-12-26
 
-Batches 91461 and 91688 ran and verified. `data/wikidata/hapag_lloyd.csv` has 97 ships.
+Batches 91461, 91688 and 92298 ran and verified. `data/wikidata/hapag_lloyd.csv` has 279 ships: every ship on the company's fleet pages that has a known IMO number, and no others.
 
-The company's fleet pages (as of 30 September 2026) say 301 container ships. The names on them: 131 on its own list and 151 with charter certificates.
-
-## Next batch: `next_quickstatements.txt` (1,954 lines)
-
-This replaces the 1,156-line file, which had not run.
-
-- Adds Hapag-Lloyd as operator to 183 more ships from the fleet pages, creating 25 items.
-- Adds the company page as a source to the operator statement of the ships already listed.
-- Fills in names, flags, MMSI, call signs, owner and register particulars for the added ships.
-- Ends other current operators on 26 chartered ships: Peter Döhle, ARKAS, Anglo-Eastern, Wilhelmsen Ahrenkiel, Maersk, CPO and others.
-- Ends Hapag-Lloyd's operator statement on Tonsberg (not on either list, and renamed).
-
-After it runs, the list should have about 279 ships.
+The company says it had 301 container ships on 30 September 2026. Its pages name 282.
 
 ## Judgement calls
 
 - **Charter ships:** all 151 names are included, with IMO numbers taken from the certificate links.
 - **Names:** where VesselFinder differs from the company page, VesselFinder wins: Alula is now Athens Express, Tayma is Zurich Express, Unayzah is Malmo Express, and Al Qibla is Al Qibla Express.
 - **Flags** of ships without a DNV record come from VesselFinder.
-- **FOS Express:** one Germany statement is removed and recreated with an end, keeping its reference.
+- **FOS Express:** one Germany statement was removed and recreated with an end, keeping its reference.
 - **Green Hope:** the ended Panama flag keeps its preferred rank, so plain queries will still return it. Ranks are unchanged.
 
 ## Questions
@@ -40,3 +28,5 @@ Name and flag history (https://www.equasis.org) would date the renames and refla
 - **The fleet pages lag renames.** They still show Al Dahna, Al Nefud, Al Murabba, Linah, Afif and Tihama.
 - **Most added ships have no full DNV record**, so no builder or dimensions.
 - **Container capacity and operator start dates** are not filled.
+- **Two ships have no MMSI:** Matadi Express and Yokohama Express.
+- **Old date problems on Wikidata**, not from these batches: two start dates on a former name of ESL Mundra (Q52349107) and API Bhum (Q52354676), and a former builder name on Prague Express (Q52379241) that ends before it starts.
