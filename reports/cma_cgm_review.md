@@ -2,21 +2,19 @@
 
 26 December 2026. CMA CGM, APL and Mercosul Line ships, counting `next_quickstatements.txt` as run.
 
-76 of 418 ships are missing something.
+75 of 418 ships are missing something.
 
 | Missing | Ships | Where to look |
 |---|---|---|
-| yard no. | 40 | Class register; shipbuilder releases |
-| builder | 33 | Class register; shipbuilder releases |
-| home port | 29 | Class register; EU MRV |
+| yard no. | 39 | Class register; shipbuilder releases |
+| builder | 32 | Class register; shipbuilder releases |
+| home port | 28 | Class register; EU MRV |
 | build date | 16 | Class register; Equasis (year) |
 | tonnage | 2 | Class register; Equasis |
 | official name | 2 | Equasis; class register |
 | MMSI | 2 | Equasis; [IMO GISIS](https://gisis.imo.org) |
-| beam | 2 | Class register |
 | flag | 1 | Equasis; class register |
-| call sign | 1 | Equasis; class register |
-| length | 1 | Class register |
+| beam | 1 | Class register |
 
 ## By class register
 
@@ -55,13 +53,12 @@ Equasis names the class
 | Marion Dufresne | 7208388 | official name, MMSI, build date, tonnage, yard no., home port |
 | CMA CGM Lyra | 9410806 | yard no. |
 
-### Bureau Veritas (2)
+### Bureau Veritas (1)
 
 [BV fleet search](https://marine-offshore.bureauveritas.com/bv-fleet)
 
 | Ship | IMO | Missing |
 |---|---|---|
-| President Reagan | 9938341 | call sign, length, beam, yard no., builder, home port |
 | CMA CGM Lorenzaccio | 1021104 | yard no., builder, home port |
 
 ## Builders with no Wikidata item
