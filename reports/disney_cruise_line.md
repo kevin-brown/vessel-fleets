@@ -1,13 +1,13 @@
 # Disney Cruise Line fleet review, 26 December 2026
 
-## Do this first
-Merge Q83565106 into Q198957 (Disney Wonder). Both carry IMO 9126819. Then run `next_quickstatements.txt`.
+## Still to do
+Merge Q83565106 into Q198957 (Disney Wonder). Both carry IMO 9126819.
 
 ## Result
 - All 8 delivered ships are on Wikidata and in the CSV, with Disney Cruise Line as operator and the Bahamas as flag. None is missing.
-- The CSV also lists Disney Believe (Q138717409), which is still under construction. It shows as "IMO 1081544". The batch takes it off.
+- The CSV also lists Disney Believe (Q138717409), which is still under construction. It shows as "IMO 1081544". The batch took it off.
 
-## What the batch does (59 lines, 9 items)
+## What batch 92381 did (59 lines, 9 items, verified)
 - References the flag (US Coast Guard) and operator statements of the 8 delivered ships.
 - Adds the operator start (delivery date) for Dream, Fantasy, Wish, Treasure, Destiny and Adventure.
 - Adds official names to 7 ships, and Adventure's service entry (10 March 2026).
