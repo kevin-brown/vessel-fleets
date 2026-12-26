@@ -213,3 +213,7 @@ Q136135382|P587|"563268800"|S854|"https://www.vesselfinder.com/vessels/details/9
 Q143002417|P587|"563294900"|S854|"https://www.vesselfinder.com/vessels/details/9976197"|S1476|en:"VesselFinder: ONE SYNERGY (IMO 9976197)"|S813|+2026-12-25T00:00:00Z/11
 Q136135317|P587|"563262300"|S854|"https://www.vesselfinder.com/vessels/details/9976707"|S1476|en:"VesselFinder: ONE SAPPHIRE (IMO 9976707)"|S813|+2026-12-25T00:00:00Z/11
 Q143002410|P587|"563270700"|S854|"https://www.vesselfinder.com/vessels/details/9976719"|S1476|en:"VesselFinder: ONE STRENGTH (IMO 9976719)"|S813|+2026-12-25T00:00:00Z/11
+Q83566151|P1448|mul:"ONE Theseus"|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
+-STATEMENT|Q83566151$7872FD6F-3DB0-46D7-B817-D3E9F7BF73F8
+REMOVE_QUAL|Q52375662|P1448|en:"Mol Charisma"|P580|+2010-00-00T00:00:00Z/9
+-STATEMENT|Q52375668$7358BC99-6CDE-4D9F-93AF-DD86D8348C94

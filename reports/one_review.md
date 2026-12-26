@@ -7,7 +7,7 @@
 - `one.csv` on `main` (pulled 25 December) has all 184. Its flags differ from ONE's list only on the four ships under Judgement calls; ONE Orinoco and Parana have none. It shows China for the three Seaspan ships, where Gard shows Singapore.
 
 ## Batch 3 (`next_quickstatements.txt`)
-215 lines. It passes lint and preview. Run it once.
+219 lines. It passes lint and preview. Run it once.
 
 - **MMSI and call signs:** from VesselFinder, fetched at one request every 10 seconds. MMSI coverage goes from 47 ships to 179. Each value matches the ship's flag number range.
 - **This departs from the fleet-review rule** that ship trackers are leads, not references. Delete the lines citing vesselfinder.com if you would rather keep to it.
@@ -15,6 +15,8 @@
 - **Not written:** VesselFinder shows another flag than Wikidata for MOL Earnest, ONE Hawk, ONE Treasure, ONE Ibis and ONE Crane (Liberia, against Panama) and ONE Cosmos (Singapore, against Panama). Check these on a register.
 - **Renames to settle:** Osprey is Sao Paulo Express (VesselFinder, Gard), Harrier is Espirito Santo Express (VesselFinder, Gard) and Falcon is Parana Express (VesselFinder, EU MRV 2025). No names or operators are changed yet.
 - VesselFinder's dimensions are rounded, so none are used.
+
+Batch 3 also tidies three names: drops ONE Theseus's duplicate official name (its Yang Ming reference moves to the other), the 2010 start date on "Mol Charisma", and MOL Courage's "Mol Courage".
 
 ## What batch 91691 changed
 
@@ -56,9 +58,7 @@ On [Equasis](https://www.equasis.org), search by IMO and open the ship history (
 ## Needs a manual look
 These are existing Wikidata values that a batch line cannot cleanly fix, or that need a choice between sources.
 
-- ONE Theseus (Q83566151): two TEU figures (6480, 5704), two deadweights and a duplicate official name.
-- MOL Charisma (Q52375662): the "Mol Charisma" name has two start dates.
-- MOL Courage (Q52375668): "Mol Courage" and "MOL Courage" are both official names.
+- ONE Theseus (Q83566151): two TEU figures (6480, 5704) and two deadweights.
 - NYK Vega, NYK Vesta, NYK Virgo: two lengths each (338 and 338.17 m).
 
 ## Not covered
