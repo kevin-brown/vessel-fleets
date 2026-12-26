@@ -3,7 +3,7 @@
 ## Done
 Batch 91463 ran with no errors, and all 975 lines are verified on Wikidata. Wikidata's query service now shows 102 ships with Yang Ming as operator, up from 2. The CSV on main was pulled before that reached the query service, so it still has 2. Re-run `wikidata_yang_ming` to update it.
 
-## Next batch (next_quickstatements.txt, 353 lines)
+## Next batch (next_quickstatements.txt, 363 lines)
 - Adds the current value: 20 flags, 22 call signs, 12 ports of registry, 37 MMSI numbers.
 - Marks 67 older values as ended on an unknown date.
 - Fixes 42 German, Norwegian and Papiamento labels showing "Ym" or an IMO number.
@@ -11,6 +11,8 @@ Batch 91463 ran with no errors, and all 975 lines are verified on Wikidata. Wiki
 - From CR's register: adds builder for 14 ships, width for 7 and owner (Yang Ming) for 16. CR and BV are also added as further sources on existing flags and ports.
 
 - Dates the Yang Ming operator statement (point in time, 25 December 2026) on the 68 ships that only the fleet page supports.
+
+- Adds MTT Labuan's particulars from RINA's register. Not added: its builder (Linhai Huipu Shipbuilding) and owner (MTT Shipping), as my search found no Wikidata item for either. RINA gives no TEU.
 
 Every statement line has a reference. Run it once.
 
@@ -109,14 +111,6 @@ Registers are in order of lookup priority: the most missing details first, with 
 | YM Warranty | 9757228 | builder, yard no. |
 | YM Inauguration | 9334002 | yard no. |
 | YM Modesty | 9664885 | yard no. |
-
-### RINA (1 ships)
-
-[Leonardo Info](https://leonardoinfo.rina.org/). Could not be connected to from this session, so try it in a browser.
-
-| Ship | IMO | Missing |
-|---|---|---|
-| MTT Labuan | 9984986 | builder, yard no., width, length, GT, port, DWT, TEU, build date |
 
 ### ClassNK (6 ships)
 
