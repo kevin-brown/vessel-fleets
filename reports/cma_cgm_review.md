@@ -4,13 +4,13 @@ Covers CMA CGM, APL and Mercosul Line ships. The batch is `next_quickstatements.
 
 ## What the batch does
 
-4189 commands on 326 ships: 283 existing items and 43 new ones.
+4197 commands on 326 ships: 283 existing items and 43 new ones.
 
-- **Operator:** 173 existing ships and all 43 new ones get CMA CGM.
+- **Operator:** 174 existing ships and all 43 new ones get CMA CGM.
 - **Flags:** 103 existing ships change current flag and 36 get their first.
 - **Names:** 102 existing items get a new label. Old names stay as aliases.
 - **Details:** flag, call sign, MMSI, build date, size, tonnage, yard and owner, where a source had them.
-- **Removals:** 405 unsourced statements that a sourced fact contradicts (100 flags, 121 call signs, 84 ports of registry, 44 MMSI numbers, 12 operators, 12 gross tonnages, 11 lengths, 5 official names, 14 draughts, 2 yard numbers).
+- **Removals:** 406 unsourced statements that a sourced fact contradicts (100 flags, 121 call signs, 84 ports of registry, 44 MMSI numbers, 12 operators, 12 gross tonnages, 11 lengths, 5 official names, 14 draughts, 2 yard numbers).
 - **Ranks:** none are set or changed.
 
 Lint passes and the offline preview shows no failing lines.
@@ -20,7 +20,6 @@ Lint passes and the offline preview shows no failing lines.
 - **Operator rests on EU MRV**, which names the ship manager in 2025, plus the CMA CGM or APL name. A ship could have left since.
 - **12 other operators are removed** (CPO, Reederei Nord, Columbia, Seatrade, Zeaborn and others). None had a source.
 - **10 items end up with two current flags**, because both are sourced. Queries may keep returning the old one.
-- **Fleet list references use an address I inferred** (`.../fleet/ships`) from the Monte Cristo page. Please check it matches the list you viewed. Ships are matched to it by name.
 - **Some new flags come from US Coast Guard records**, which can lag.
 - **CMA CGM Agadir becomes NOAH** (IMO 9265586) but keeps CMA CGM as operator. See the open questions.
 
@@ -31,8 +30,8 @@ Lint passes and the offline preview shows no failing lines.
 - ITU records from before 2024 never replace a value.
 - Differences under 0.5 m in length or 0.2 m in beam or draught, or only in a yard number's prefix, are not disagreements.
 - Coast Guard "length" is registered length, so it is not used.
-- The CMA CGM fleet list counts as a source for operator and owner. Its figures are not used.
-- Container capacity is added only for CMA CGM Monte Cristo and CMA CGM Spring, from records you sent.
+- The CMA CGM fleet list counts as a source for operator and owner, matched by ship name. Its figures are not used.
+- Container capacity is added only for CMA CGM Monte Cristo, CMA CGM Spring and APL Barcelona, from records you sent.
 - Not added: single-ship and leasing owners, builders with no clear Wikidata item.
 - Left alone: CMA CGM Fort Saint Charles's Marseille home port, and Stena Forecaster's length and beam, which carry a measurement qualifier.
 
@@ -58,11 +57,11 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 
 ## What is still missing
 
-270 of the 326 ships are missing something or rest on a single weak source.
+269 of the 326 ships are missing something or rest on a single weak source.
 
 | Missing | Ships | Where to look |
 |---|---|---|
-| Operator | 64 | CMA CGM releases and [fleet pages](https://www.cma-cgm.com); Equasis company history; charter lists from Seaspan, Costamare, Danaos, Global Ship Lease, MPC and Euroseas |
+| Operator | 63 | CMA CGM releases and [fleet pages](https://www.cma-cgm.com); Equasis company history; charter lists from Seaspan, Costamare, Danaos, Global Ship Lease, MPC and Euroseas |
 | Build date | 144 | Class register (see the lists below); Equasis |
 | Beam | 69 | Class register |
 | Length | 39 | Class register |
@@ -288,11 +287,10 @@ Equasis names the class
 
 ### Ships that need another source
 
-105 ships where only the operator or MMSI is open, or whose class record is already used.
+104 ships where only the operator or MMSI is open, or whose class record is already used.
 
 | Ship | IMO | Missing | Second source for |
 |---|---|---|---|
-| APL Barcelona | 9462043 | operator | – |
 | APL Detroit | 9632208 | operator | – |
 | APL Gwangyang | 9461879 | operator | – |
 | APL Lion City | 9631967 | operator | – |
@@ -650,11 +648,10 @@ A ship's page gives its operator, flag, call sign, capacity, size, tonnage, buil
 | CMA CGM Wisdom | 9952830 | new item | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9952830/cma-cgm-wisdom) |
 | CMA CGM Zingaro | 9926192 | new item | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9926192/cma-cgm-zingaro) |
 
-### Other ships missing an operator (64)
+### Other ships missing an operator (63)
 
 | Ship | IMO | Gets | Page |
 |---|---|---|---|
-| APL Barcelona | 9462043 | operator | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462043/apl-barcelona) |
 | APL Detroit | 9632208 | operator | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632208/apl-detroit) |
 | APL Gwangyang | 9461879 | operator | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9461879/apl-gwangyang) |
 | APL Lion City | 9631967 | operator | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631967/apl-lion-city) |

@@ -3518,6 +3518,14 @@ Q52354793|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/
 Q52354793|P127|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
 Q84255051|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
 Q84255051|P127|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"CMA CGM Group Vessel Fleet (status: Owned)"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q84262282$F436B82B-CE43-43FC-9A76-4F25017FDEA9
+Q84262282|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462043/apl-barcelona"|S1476|en:"CMA CGM Group fleet: APL Barcelona"|S813|+2026-12-26T00:00:00Z/11
+Q84262282|P8047|Q334|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462043/apl-barcelona"|S1476|en:"CMA CGM Group fleet: APL Barcelona"|S813|+2026-12-26T00:00:00Z/11
+Q84262282|P2317|"9V9402"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462043/apl-barcelona"|S1476|en:"CMA CGM Group fleet: APL Barcelona"|S813|+2026-12-26T00:00:00Z/11
+Q84262282|P729|+2012-10-29T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462043/apl-barcelona"|S1476|en:"CMA CGM Group fleet: APL Barcelona"|S813|+2026-12-26T00:00:00Z/11
+Q84262282|P1083|10642U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462043/apl-barcelona"|S1476|en:"CMA CGM Group fleet: APL Barcelona"|S813|+2026-12-26T00:00:00Z/11
+Q84262282|P1093|128929|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462043/apl-barcelona"|S1476|en:"CMA CGM Group fleet: APL Barcelona"|S813|+2026-12-26T00:00:00Z/11
+Q84262282|P176|Q497860|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462043/apl-barcelona"|S1476|en:"CMA CGM Group fleet: APL Barcelona"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"APL Saipan"
 LAST|Den|"container ship"
