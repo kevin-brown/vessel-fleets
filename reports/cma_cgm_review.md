@@ -100,7 +100,7 @@ Sources are the DNV Vessel Register (class society), US Coast Guard PSIX and EU 
 | Builder | 10 | 55 |
 | MMSI | 29 | 111 |
 
-- **MMSI:** 29 from the ITU register (MARS). It refused further requests (HTTP 403) several times, so the rest are listed by call sign at the end of this report. Records for APL Saipan (US, 2022) and CMA CGM Aquila (UK, 2018) are left out: both ships are now under the Malta flag, so those numbers are probably obsolete.
+- **MMSI:** 29 from the ITU register (MARS). It refused further requests (HTTP 403) several times, so the rest are in [Ships to look up on ITU](#ships-to-look-up-on-itu). Records for APL Saipan (US, 2022) and CMA CGM Aquila (UK, 2018) are left out: both ships are now under the Malta flag, so those numbers are probably obsolete.
 - **Container capacity (TEU)** was not found in these sources and is not filled.
 - **Owner:** single-ship and leasing companies are not added.
 - **Bureau Veritas** was not used: its search needs a key from its own web page. Its ships rely on the Coast Guard and EU records.
@@ -386,120 +386,141 @@ The batch brings 34 of the 57 flags that looked out of date into line. A tracker
 | 9365805 | Q83578120 | CMA CGM IVANHOE | Germany | Malta | VALLETTA |
 | 9454448 | Q5012846 | CMA CGM VON HUMBOLD | United Kingdom | Malta | valletta |
 
-## MMSI lookup list
+## Ships to look up on ITU
 
-Search [MARS](https://www.itu.int/mmsapp/ShipStation/list) by call sign. Where two are shown, the sources differ, so try both. Where none is shown, search by name.
+128 ships would gain something from the ITU register (MARS). MARS has no link to a single ship, so each link opens the search page. Paste the call sign there. Where two are shown, the sources differ, so try both. If none is shown or nothing is found, search by the name, then the old name.
 
-| Ship | IMO | Call sign |
-|---|---|---|
-| APL Pheonix | 9597501 | – |
-| CMA CGM Cape Cod | 9938133 | – |
-| CMA CGM Carl Antoine | 9729087 | 9HA4484 |
-| CMA CGM Cedrus | 9938121 | 9HA5905 |
-| CMA CGM Cendrillon | 9449819 | 9HA4971, 2BYZ6 |
-| CMA CGM Centaurus | 9410777 | 2CXY9 |
-| CMA CGM Chiwan | 9224312 | C6FN9 |
-| CMA CGM Chopin | 9280603 | FZQF |
-| CMA CGM Cobalt | 9996680 | 9HA6238 |
-| CMA CGM Columba | 9410789 | 2DBC9, 9HA5028 |
-| CMA CGM Concorde | 9839208 | – |
-| CMA CGM Congo | 9679892 | 9HA6119 |
-| CMA CGM Constanza | 9471202 | – |
-| CMA CGM Eiffel | 9248112 | – |
-| CMA CGM Elbe | 9674529 | 9HA3731 |
-| CMA CGM Endurance | 9951549 | 9HA5974 |
-| CMA CGM Ermitage | 9961295 | – |
-| CMA CGM Estelle | 9729116 | 9HA4743 |
-| CMA CGM Everglade | 9894985 | – |
-| CMA CGM Fort Bourbon | 9966752 | FMZV |
-| CMA CGM Fort James | 9966764 | FNAC |
-| CMA CGM Galapagos | 9894997 | FMPT |
-| CMA CGM Ganges | 9718117 | OXZO2 |
-| CMA CGM Gemini | 9410791 | 9HA4974 |
-| CMA CGM Grace Bay | 9938145 | – |
-| CMA CGM Greenland | 9895006 | – |
-| CMA CGM Gulf Express | 9239874 | – |
-| CMA CGM Hamlet | 9763710 | MSAV4 |
-| CMA CGM Helium | 9996721 | 9HA6383 |
-| CMA CGM Hermes | 9882499 | 9HA5498 |
-| CMA CGM Innovation | 9951525 | 9HA5896 |
-| CMA CGM Iron | 9996678 | 9HA6237 |
-| CMA CGM Ivanhoe | 9365805 | 9HA5951, A8NO9 |
-| CMA CGM Jacques Joseph | 9729104 | 9HA4667 |
-| CMA CGM Jean Gabriel | 9729128 | 9HA4767 |
-| CMA CGM Jean Mermoz | 9776420 | 9HA4798 |
-| CMA CGM Kailas | 9339545 | 3ECM4 |
-| CMA CGM Khao Sok | 9925837 | – |
-| CMA CGM Kimberley | 9894973 | FMPR |
-| CMA CGM Kou Rou | 9845659 | VRRM8 |
-| CMA CGM Lamartine | 9409194 | 9HA5001 |
-| CMA CGM Lisa Marie | 9729099 | 9HA4652 |
-| CMA CGM Loire | 9674531 | 9HA3739 |
-| CMA CGM Louga | 9745550 | 9HA4747 |
-| CMA CGM Louis Bleriot | 9776432 | 9HA4811 |
-| CMA CGM Marseille | 9709207 | – |
-| CMA CGM Maui | 9938157 | – |
-| CMA CGM Mermaid | 9961283 | – |
-| CMA CGM Mombasa | 9367815 | – |
-| CMA CGM Montoir | 9348443 | 9HA5322 |
-| CMA CGM Neva | 9745548 | 9HA4749 |
-| CMA CGM Niagara | 9722675 | 9HA4133 |
-| CMA CGM ORSAY | 1028059 | – |
-| CMA CGM Osiris | 9882504 | 9HA5531 |
-| CMA CGM Pelleas | 9365788 | 9HA3489, A8NO7 |
-| CMA CGM Platinum | 9996707 | 9HA6318 |
-| CMA CGM Pregolia | 9745500 | 9HA4748 |
-| CMA CGM Puget | 9248124 | C6SR7, CQIZ8 |
-| CMA CGM Red | 9690107 | 9HA6161, D5LR9 |
-| CMA CGM Rodolphe | 9729075 | 9HA4412 |
-| CMA CGM Rundale | 9961300 | – |
-| CMA CGM Saint Germain | 9987201 | – |
-| CMA CGM Saint Laurent | 9709219 | – |
-| CMA CGM Salamanque | 9961348 | – |
-| CMA CGM Seine | 9987196 | – |
-| CMA CGM Sinnamary | 9845673 | – |
-| CMA CGM Sintra | 9961362 | – |
-| CMA CGM Sorbonne | 9839210 | – |
-| CMA CGM Sydney | 9315953 | 3ETJ4 |
-| CMA CGM Tage | 9674555 | 9HA3777 |
-| CMA CGM Tiga | 9938418 | – |
-| CMA CGM Titan | 9399222 | 9HA2146 |
-| CMA CGM Tivoli | 9961312 | – |
-| CMA CGM Tokyo | 9629380 | D5EG8 |
-| CMA CGM Trocadero | 9839167 | – |
-| CMA CGM Ural | 9705079 | 9HA3845 |
-| CMA CGM Vendome | 9987213 | – |
-| CMA CGM Zephyr | 9882487 | 9HA5465 |
-| CMA Cgm Pegasus | 9399210 | 9HA2126 |
-| CPO Jacksonville | 9445576 | A8UL5 |
-| Cap Pasley | 9344655 | 9HA5511, A8NQ6 |
-| Cartagena Trader | 9436422 | 9HA3788 |
-| Cosco Osaka | 9400291 | 3ETG9 |
-| Edison | 9463011 | 2DXY2 |
-| Hansa Limburg | 9323481 | 9HA5661, A8IH6 |
-| Ital Lirica | 9322487 | ICEI |
-| Kuo Lin | 9796511 | 9HA6212, C6DB5 |
-| Kuo Long | 9796509 | 9HA6211, VRQF2 |
-| Letavia | 9246683 | 9HA5542, A8GX4 |
-| Lilly Schulte | 9449106 | ATEQ2, A8XS2 |
-| MCC Kyoto | 9357547 | D5QC6 |
-| MOL Quintet | 9632038 | S6LT4 |
-| Maersk Langkloof | 9635652 | D5DF2 |
-| Marion Dufresne | 7208388 | FRES |
-| Melbourne Strait | 9362736 | 9HA5611, D5GX2 |
-| Mercosul Guarani | 9234135 | S6HU6, PPXT |
-| Moen Island | 9294173 | 9HA5576, V7ES7 |
-| Nordautumn | 9323039 | 9HA5518, CQAF3 |
-| Nordsummer | 9321902 | 9HA5480 |
-| Pocahontas | 9376892 | 9HA5451, D5PJ2 |
-| President Kennedy | 9295218 | 9HA6171, WPKW |
-| SITC Semarang | 9377133 | ATIP2, HPFX |
-| San Alessio | 9347293 | 9HA5617, A8PG8 |
-| Seaspan Lebu | 9443463 | 9HA5595, VRGT2 |
-| Seatrade Orange | 9690092 | 9HA6162, D5LJ7 |
-| Seatrade White | 9756092 | D5LS2, V7JB8 |
-| Sunshine Bandama | 9412830 | 9HA5723, 9V6445 |
-| Viking Merlin | 9596313 | 9HA5608, 9V5029 |
-| Zim Tarragona | 9471214 | 4XFA |
-| APL Saipan | 9239850 | – |
-| CMA CGM Aquila | 9410741 | – |
+- **Check the match:** the name or IMO number should agree. The "ship ID" column is often a national number, not the IMO number.
+- **Check the date:** an old record can carry an earlier flag and MMSI.
+- **Already pulled, so not listed:** 10 ships. This includes some whose flag or name is still unsettled above, where ITU alone will not decide it, and APL Saipan and CMA CGM Aquila, whose ITU records are old.
+
+| Ship | IMO | Call sign | What it would settle | ITU |
+|---|---|---|---|---|
+| APL ESPLANADE (was MOL Quintet) | 9632038 | S6LT4 | MMSI, current official name, current name and flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CC FORT FLEUR DEPEE | 9809851 | FLWP | current flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CCFORT SAINT CHARLES | 9809849 | FLVJ | current flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM ABIDJAN (was Hansa Limburg) | 9323481 | 9HA5661, A8IH6 | MMSI, current flag, current official name | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM ALIAGA (was Nordautumn) | 9323039 | 9HA5518, CQAF3 | MMSI, second source for flag, current call sign | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM AMBARLI (was Cartagena Trader) | 9436422 | 9HA3788 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM BALBOA (was Cap Pasley) | 9344655 | 9HA5511, A8NQ6 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM BARRACUDA | 9322475 | ICDK | current flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Butterfly | 9365790 | C6HB6, DFPI2 | current official name | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Cape Cod | 9938133 | – | MMSI, call sign, second source for flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Carl Antoine | 9729087 | 9HA4484 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM CAYENNE | 9709192 | FLVR | current flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM CEBU (was Melbourne Strait) | 9362736 | 9HA5611, D5GX2 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Cedrus | 9938121 | 9HA5905 | MMSI, second source for flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Cendrillon | 9449819 | 9HA4971, 2BYZ6 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Centaurus | 9410777 | 2CXY9 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Chiwan | 9224312 | C6FN9 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Chopin | 9280603 | FZQF | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Cobalt | 9996680 | 9HA6238 | MMSI, second source for flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Columba | 9410789 | 2DBC9, 9HA5028 | MMSI, second source for flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Concorde | 9839208 | – | MMSI, call sign | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Congo | 9679892 | 9HA6119 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Constanza | 9471202 | – | MMSI, call sign | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM DAKHLA | 9461594 | 5BQX3 | current flag, current official name | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM DAVAO (was San Alessio) | 9347293 | 9HA5617, A8PG8 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM DEBUSSY (was CPO Jacksonville) | 9445576 | A8UL5 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM DOLPHIN (was Ital Lirica) | 9322487 | ICEI | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Eiffel | 9248112 | – | MMSI, call sign | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Elbe | 9674529 | 9HA3731 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Endurance | 9951549 | 9HA5974 | MMSI, second source for flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Ermitage | 9961295 | – | MMSI, call sign | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Estelle | 9729116 | 9HA4743 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Everglade | 9894985 | – | MMSI, call sign, flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM F.SAGAN | 9356696 | 3FVR2 | current flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Fort Bourbon | 9966752 | FMZV | MMSI, second source for flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Fort James | 9966764 | FNAC | MMSI, second source for flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM FORT ROYAL | 9809837 | FLUY | current flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM FORTDEFRANCE | 9809825 | FLDJ | current flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM FUZHOU (was Viking Merlin) | 9596313 | 9HA5608, 9V5029 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Galapagos | 9894997 | FMPT | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Ganges | 9718117 | OXZO2 | MMSI, second source for flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Gemini | 9410791 | 9HA4974 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Grace Bay | 9938145 | – | MMSI, call sign, second source for flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Greenland | 9895006 | – | MMSI, call sign | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM GUARANI (was Mercosul Guarani) | 9234135 | S6HU6, PPXT | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Gulf Express | 9239874 | – | MMSI, call sign, second source for flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Hamlet | 9763710 | MSAV4 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Helium | 9996721 | 9HA6383 | MMSI, second source for flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Hermes | 9882499 | 9HA5498 | MMSI, second source for flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Innovation | 9951525 | 9HA5896 | MMSI, second source for flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Iron | 9996678 | 9HA6237 | MMSI, second source for flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM ISKENDERUN (was Nordsummer) | 9321902 | 9HA5480 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Ivanhoe | 9365805 | 9HA5951, A8NO9 | MMSI, current flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM J JOSEPH (was CMA CGM Jacques Joseph) | 9729104 | 9HA4667 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Jean Gabriel | 9729128 | 9HA4767 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Jean Mermoz | 9776420 | 9HA4798 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Kailas | 9339545 | 3ECM4 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Khao Sok | 9925837 | – | MMSI, call sign | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Kimberley | 9894973 | FMPR | MMSI, second source for flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM KOUROU (was CMA CGM Kou Rou) | 9845659 | VRRM8 | MMSI, current flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Lamartine | 9409194 | 9HA5001 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM LEBU (was Seaspan Lebu) | 9443463 | 9HA5595, VRGT2 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Lisa Marie | 9729099 | 9HA4652 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Loire | 9674531 | 9HA3739 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Louga | 9745550 | 9HA4747 | MMSI, second source for flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Marco Polo | 9454436 | C6EK8, 2FYD5 | current name and flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM MARLIN | 9322463 | ICBF | current flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Marseille | 9709207 | – | MMSI, call sign | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Maui | 9938157 | – | MMSI, call sign, second source for flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM MENDELSSOHN (was Lilly Schulte) | 9449106 | ATEQ2, A8XS2 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Mermaid | 9961283 | – | MMSI, call sign | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Mombasa | 9367815 | – | MMSI, call sign, second source for flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Montoir | 9348443 | 9HA5322 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Neva | 9745548 | 9HA4749 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Niagara | 9722675 | 9HA4133 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM NINGBO (was President Kennedy) | 9295218 | 9HA6171, WPKW | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM NOUADHIBOU (was Pocahontas) | 9376892 | 9HA5451, D5PJ2 | MMSI, current call sign | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM ORANGE (was Seatrade Orange) | 9690092 | 9HA6162, D5LJ7 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM ORSAY | 1028059 | – | MMSI, call sign | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM OSAKA (was Cosco Osaka) | 9400291 | 3ETG9 | MMSI, current flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Osiris | 9882504 | 9HA5531 | MMSI, second source for flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM PARANAGUA (was Letavia) | 9246683 | 9HA5542, A8GX4 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA Cgm Pegasus | 9399210 | 9HA2126 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Pelleas | 9365788 | 9HA3489, A8NO7 | MMSI, second source for flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM PHOENIX (was APL Pheonix) | 9597501 | – | MMSI, call sign, second source for flag, current name and flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Platinum | 9996707 | 9HA6318 | MMSI, second source for flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Pregolia | 9745500 | 9HA4748 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Puget | 9248124 | C6SR7, CQIZ8 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Red | 9690107 | 9HA6161, D5LR9 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Rodolphe | 9729075 | 9HA4412 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Rundale | 9961300 | – | MMSI, call sign | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM SAHARA | 9220861 | C6SF5 | current flag, current official name | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM SAIGON (was MCC Kyoto) | 9357547 | D5QC6 | MMSI, current flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Salamanque | 9961348 | – | MMSI, call sign, second source for flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM SAN ANTONIO (was Moen Island) | 9294173 | 9HA5576, V7ES7 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Seine | 9987196 | – | MMSI, call sign, second source for flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM SEMARANG (was SITC Semarang) | 9377133 | ATIP2, HPFX | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Sinnamary | 9845673 | – | MMSI, call sign, second source for flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Sintra | 9961362 | – | MMSI, call sign, second source for flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Sorbonne | 9839210 | – | MMSI, call sign, flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM ST EXUPERY (was CMA CGM Antoine de Saint Exupery) | 9776418 | – | call sign, current flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM ST. LAURENT (was CMA CGM Saint Laurent) | 9709219 | – | MMSI, call sign | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM SURABAYA (was Sunshine Bandama) | 9412830 | 9HA5723, 9V6445 | MMSI, current flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Sydney | 9315953 | 3ETJ4 | MMSI, current flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Tage | 9674555 | 9HA3777 | MMSI, second source for flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM TARRAGONA (was Zim Tarragona) | 9471214 | 4XFA | MMSI, current flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Tiga | 9938418 | – | MMSI, call sign | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Titan | 9399222 | 9HA2146 | MMSI, second source for flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM TITUS | 9450636 | FLVP | current flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Tivoli | 9961312 | – | MMSI, call sign | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Tokyo | 9629380 | D5EG8 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Trocadero | 9839167 | – | MMSI, call sign, flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Ural | 9705079 | 9HA3845 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Vendome | 9987213 | – | MMSI, call sign, second source for flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM VOLTAIRE (was Maersk Langkloof) | 9635652 | D5DF2 | MMSI, current flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM VON HUMBOLD | 9454448 | 2GEH4 | current flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM WHITE (was Seatrade White) | 9756092 | D5LS2, V7JB8 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMA CGM Zephyr | 9882487 | 9HA5465 | MMSI, second source for flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMACGM FORTSTE MARIE | 9261906 | FQXJ | current flag, current official name | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMACGM JACQUES SAADE (was CMA CGM Jacques Saadé) | 9839179 | FLZE | second source for flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMACGM LOUIS BLERIOT (was CMA CGM Louis Bleriot) | 9776432 | 9HA4811 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMACGM SAINT GERMAIN (was CMA CGM Saint Germain) | 9987201 | – | MMSI, call sign, second source for flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| CMACGMFORT ST PIERR (was CMA CGM Fort St Pierre) | 9261891 | – | call sign | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| Edison | 9463011 | 2DXY2 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| Kuo Lin | 9796511 | 9HA6212, C6DB5 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| Kuo Long | 9796509 | 9HA6211, VRQF2 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| Marion Dufresne | 7208388 | FRES | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
+| NOAH (was CMA CGM Agadir) | 9265586 | – | current name and flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
