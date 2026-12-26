@@ -2924,7 +2924,6 @@ LAST|Lmul|"Ever Omni"
 LAST|Den|"container ship"
 LAST|P31|Q17210|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER OMNI (IMO 9919498)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P458|"9919498"|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER OMNI (IMO 9919498)"|S813|+2026-12-26T00:00:00Z/11
-LAST|P137|Q706946
 LAST|P1448|en:"Ever Omni"|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER OMNI (IMO 9919498)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P8047|Q1014|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER OMNI (IMO 9919498)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q3748|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER OMNI (IMO 9919498)"|S813|+2026-12-26T00:00:00Z/11
@@ -2948,7 +2947,6 @@ LAST|Lmul|"Ever Origin"
 LAST|Den|"container ship"
 LAST|P31|Q17210|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER ORIGIN (IMO 9919486)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P458|"9919486"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER ORIGIN (IMO 9919486)"|S813|+2026-12-26T00:00:00Z/11
-LAST|P137|Q706946
 LAST|P1448|en:"Ever Origin"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER ORIGIN (IMO 9919486)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P8047|Q1014|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER ORIGIN (IMO 9919486)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"636021595"|S854|"https://www.vesselfinder.com/vessels/details/9919486"|S1476|en:"VesselFinder: EVER ORIGIN (IMO 9919486)"|S813|+2026-12-26T00:00:00Z/11
@@ -2974,7 +2972,6 @@ LAST|Lmul|"Ever Outwit"
 LAST|Den|"container ship"
 LAST|P31|Q17210|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER OUTWIT (IMO 9913901)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P458|"9913901"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER OUTWIT (IMO 9913901)"|S813|+2026-12-26T00:00:00Z/11
-LAST|P137|Q706946
 LAST|P1448|en:"Ever Outwit"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER OUTWIT (IMO 9913901)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P8047|Q804|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER OUTWIT (IMO 9913901)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"352001951"|S854|"https://www.vesselfinder.com/vessels/details/9913901"|S1476|en:"VesselFinder: EVER OUTWIT (IMO 9913901)"|S813|+2026-12-26T00:00:00Z/11
