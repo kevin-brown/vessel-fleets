@@ -1558,83 +1558,33 @@ Q143002708|P2043|172U11573|S854|"https://www.evergreen-line.com/vesselparticular
 Q143002708|P2261|27.5U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q143002708|P1083|1904U488021|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q143002708|P729|+2024-03-27T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q108770098|P617|"2358"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q108770098|P1093|235579|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q108770098|P2043|399.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q108770098$f4de3528-4c9c-7663-c90f-f51f38ca84f5
-Q108770098|P729|+2021-07-28T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q112144968|P617|"2359"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q112144968|P1093|235579|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q112144968|P2043|399.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q112144968$33f033e8-4e50-6820-6a3e-0a4cf0c2e471
-Q112144968|P2261|61.5U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q112144968$9a8901bf-42ef-8971-1533-65711c58babf
-Q112144968|P1083|23992U488021|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q112144968|P729|+2021-09-10T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q116444524|P617|"2360"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q116444524|P1093|235579|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q116444524|P2043|399.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q116444524$9ff51f05-4c89-2594-25d0-b2c3c5b543b8
-Q116444524|P729|+2021-10-28T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q116444524$b8184e37-41d9-6ef9-0229-97b58112cb8e
-Q116444567|P617|"2361"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q116444567|P1093|235579|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q116444567|P2043|399.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q116444567$022c0c42-4085-b950-06bf-bcbbb5df996b
-Q116444567|P729|+2021-12-09T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q116444567$bf757df3-4d0b-270e-eddc-69babcfd3e1e
-Q112152795|P617|"2362"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q112152795|P1093|235579|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q112152795|P2043|399.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q112152795$0ae76d77-458e-58e2-a1aa-4a47178b9589
-Q112152795|P2261|61.5U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q112152795$e02ead89-4edd-ac1a-f25b-e58b96642c5a
-Q112152795|P1083|23992U488021|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q112152795|P729|+2022-03-10T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q116444604|P617|"2363"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q116444604|P1093|235579|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q116444604|P2043|399.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q116444604$bfb3e7d7-4a65-5f04-e325-72fc8d1c08ce
-Q116444604|P729|+2022-05-19T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q116444604$cc7d9c98-4b6d-c06a-45ee-b9dc8e2b40ba
-Q113635374|P617|"1858"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q113635374|P1093|236228|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q113635374|P2043|399.99U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q113635374$8556f5cb-46d7-1595-b030-45c533319086
-Q113635374|P729|+2022-06-22T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q116444986|P617|"2630"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q116444986|P1093|236228|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q116444986$c80e319d-40fe-3378-d0a5-5c6e434a2cad
-Q116444986|P2043|399.99U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q116444986$9E7924D6-E23B-4DD9-BBB2-2905955B210C
-Q116444986|P729|+2022-07-11T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q116444986$f31751c3-46b0-a69e-750b-cc49aab79796
-Q116444079|P617|"1859"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q116444079|P1093|236228|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q116444079|P2043|399.99U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q116444079$62c97528-4a46-3d62-20c3-e939dc1edcd8
-Q116444079|P729|+2022-09-13T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q116444171|P617|"2631"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q116444171|P1093|236228|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q116444171|P2043|399.99U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q116444171$49bc4f6c-4667-6d28-b0da-da2b38ba998a
-Q116444171|P2261|61.5U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q116444171$3AA57920-D5D2-4D2A-894C-5A4C1975798E
-Q116444171|P729|+2022-10-28T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q116444171$0ad68149-4ec9-10d5-7aac-7b4e0c1cd90f
-Q124343136|P617|"1872"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q124343136|P1093|236673|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q124343136|P729|+2022-12-29T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q141256346|P1093|236680|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q138511186|P1093|170795|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: E-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q138511186|P2043|369.17U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: E-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q138511186$ed2fa953-4c32-0c74-5981-538cda83b8c2
-Q138511186|P729|+2025-12-30T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: E-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q138511186$5f88582e-4e84-374a-1811-3220f1086ca5
-Q141540970|P2043|369.17U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: E-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q141540970$b2bc5001-4a14-fd66-21b3-bdbce9017aec
-Q141540970|P729|+2026-05-04T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: E-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q141540970$6225c4f3-453c-8906-25f9-6b5420b91563
+Q104377899|P617|"956"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104377899|P1093|32691|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104377899|P4519|36972U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104377899|P2043|210.9U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104377899|P729|+2018-12-27T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q104377899$83359CE8-0D53-4B9E-9A6F-53914279C322
+Q104377902|P617|"959"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104377902|P1093|32691|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q104377902$9128AC20-C169-46D9-8B0E-0AAEBE07B1D9
+Q104377902|P4519|36972U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q104377902$B636CB46-1A1D-4A08-8285-2D7A66AA1A3C
+Q104377902|P2043|211U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104377902|P729|+2019-08-23T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q104377902$A3B89C2E-7B24-41C8-AC48-6BC1D159DF62
+Q104377900|P617|"957"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104377900|P1093|32691|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104377900|P4519|36972U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q104377900$30F25EE4-A97C-4B60-8D72-D60D23D65911
+Q104377900|P2043|211U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104377900|P729|+2019-04-24T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q104377900$1AB908A3-4B9B-42EF-8A9A-FC4BFB215445
+Q104377901|P617|"958"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104377901|P1093|32691|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104377901|P4519|36972U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104377901|P2043|210.9U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104377901|P729|+2019-06-21T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q104377901$8F9C4E71-E12A-4DB2-A294-0FEEEC68B770
 Q104378622|P1093|219079|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q104378622|P4519|199089U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q104378622$5BD4F32A-0E45-429B-8CE7-AD72482A03BB
@@ -1642,42 +1592,14 @@ Q104378622|P2043|399.98U11573|S854|"https://www.evergreen-line.com/vesselparticu
 -STATEMENT|Q104378622$9B1A0032-1A23-4B53-A479-68D6842A8707
 Q104378622|P729|+2018-04-02T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q104378622$01DC9FA1-0AF5-4881-8F8C-947C78680284
-Q83493163|P1093|219079|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q83493163|P2043|399.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q83493163|P729|+2018-06-05T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q83493163$ba9af3d4-45eb-a8b5-a9c7-4541a4287ff6
-Q83493354|P1093|219400|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q83493354|P2043|399.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q83493354|P729|+2018-08-02T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q83493354$453D7104-A1B2-4E6E-8F9F-CA1C04FD0E4E
-Q104378621|P617|"1833"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q104378621$3e4d5abd-4b2d-7fe9-b3f4-b2bc6696eb91
 Q104378621|P1093|219079|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q104378621|P4519|198886U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q104378621$C9E94AE5-5988-44D1-B50F-E85D13DA23CD
 Q104378621|P2043|399.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q104378621|P2261|58.8U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104378621|P1083|20124U488021|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104378621|P1083|20124|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q104378621$7dddf70e-40f9-9ae1-f7f7-8c52d11468c5
--STATEMENT|Q104378621$0f19c99a-4a38-a48f-4375-10949f7ac982
 Q104378621|P729|+2018-09-25T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q83651977|P1093|219352|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q83651977|P2043|399.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q83651977|P729|+2018-12-13T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q83651977$43AA823A-AE31-4F35-B99C-2D2EC47875EA
-Q101932038|P617|"1834"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q101932038|P1093|219158|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q101932038|P2043|399.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q101932038|P729|+2019-01-15T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q83651834|P617|"1877"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q83651834|P1093|217612|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q83651834|P2043|399.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q83651834|P729|+2019-03-16T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q83651834$C39873AA-F028-4796-84EE-AFDA20BD3146
-Q83651789|P1093|219775|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q83651789|P2043|399.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q83651789|P729|+2019-05-09T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q83651789$5C778918-5D93-4FD7-952A-55E09DE79674
 Q104379397|P617|"1878"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q104379397|P1093|219688|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q104379397|P4519|198000U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
@@ -1686,54 +1608,152 @@ Q104379397|P2043|399.98U11573|S854|"https://www.evergreen-line.com/vesselparticu
 -STATEMENT|Q104379397$98AC63ED-2270-4E8B-8117-A8E19AE62DC3
 Q104379397|P729|+2019-07-09T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q104379397$E7C5EFB0-CBCE-4BE8-8993-DFB5BC7F9369
-Q83652151|P1093|219775|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q83652151|P2043|399.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q83652151|P729|+2019-09-10T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q83652151$8D91521A-1020-44AF-9BA1-81E3CD5B0809
-Q101933039|P2043|399.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q101933039$ac224ec1-4a5b-7d55-4b7f-a38a28e5f5a4
-Q101933039|P729|+2019-10-15T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q101933039$ce114fed-4ffb-19e8-7692-a744a4b94696
-Q137325368|P617|"2450"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: M-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q137325368|P1093|165350|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: M-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q137325368|P2043|366.11U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: M-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q137325368|P729|+2023-09-06T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: M-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q137325368$256cf632-4d17-bf70-971f-388cea5ccee9
-Q130547431|P1093|165350|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: M-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q130547431|P2043|366.11U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: M-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q130547431|P729|+2024-05-28T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: M-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q130547431$5e5da84a-424a-ada2-e331-9a029ebbc15c
-Q143002702|P1093|165350|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: M-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q137991036|P1093|165350|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: M-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q137991036|P2043|366.11U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: M-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q137991036$615a61e4-4180-1f2f-5f36-b48878846a12
-Q137991036|P729|+2024-07-25T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: M-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q137991036$87e342d2-40a3-b9a5-89df-35efa3ed04a0
-Q137149079|P1093|165350|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: M-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q137149079|P2043|366.107U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: M-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q137149079$e02aade6-4820-4433-2e22-66a946786888
-Q137149079|P729|+2024-11-07T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: M-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q137149079$3cbca19a-4f72-60b7-341c-3980d811eb33
-Q143002704|P1093|165350|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: M-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q143002704|P2043|366.107U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: M-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104380143|P1093|117340|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104380143|P4519|127076U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104380143|P2043|333.96U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q104380143$BD1125B6-88DC-426E-B5F8-396BDA0458A8
+Q104380143|P729|+2020-03-02T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q104380143$90199EDF-4292-4D53-9CE1-9C051E8D1298
+Q104380146|P617|"2266"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104380146|P1093|117340|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104380146|P4519|127076U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104380146|P2043|333.96U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q104380146$500096AC-DDFB-41EA-8B33-34D5812C5354
+Q104380146|P729|+2020-09-28T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q104380146$F14039CC-D488-4AAE-945B-856242C689B2
+Q104380147|P617|"2267"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104380147|P1093|117340|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104380147|P4519|127076U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104380147|P2043|333.96U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q104380147$3D72C6EE-2DB5-4DDB-BBC0-4F106A3CC98B
+Q104380147|P729|+2020-10-30T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q104380147$1E7A0BB9-F977-430C-B058-7D08CA358487
+Q104380144|P1093|117340|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104380144|P4519|127076U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q104380144$6D2EFE1F-70C2-4E37-963D-2099410A33D4
+Q104380144|P2043|333.96U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q104380144$54023F48-EFA1-4455-8782-506FDB426282
+Q104380144|P729|+2020-06-08T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q104380144$D64B3275-37DC-4F4F-84F4-D4F2B80DF8A7
+Q104380145|P1093|117340|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104380145|P4519|127076U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104380145|P2043|333.96U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q104380145$3D5ED1C3-68CD-49B6-A6F6-DE701D83AC2D
+Q104380145|P729|+2020-08-10T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q104380145$5878CB24-C944-45C7-B022-A86FEAC674BA
+Q104380518|P1093|17933|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104380518|P4519|22389U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104380518|P2043|172U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104380518|P729|+2019-07-02T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q104380518$60963F37-4937-4C3E-942A-ACBAA6359285
+Q104380519|P1093|17933|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104380519|P4519|22384U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104380519|P2043|172U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104380519|P729|+2019-08-28T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q104380519$3F76EE1B-C09A-497B-B8AC-DEDF6A02E2FF
+Q104380776|P617|"962"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104380776|P1093|18658|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104380776|P4519|22217U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104380776|P2043|171.9U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104380776|P729|+2020-01-20T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q104380776$ABBA918E-B9F7-4E1E-8D5C-A5D86F8DBCA1
+Q104380855|P1093|17933|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104380855|P4519|22398U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104380855|P2043|172U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104380855|P729|+2020-01-10T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q104380855$BA7F9703-D14A-4B64-9395-F6640300BC10
+Q104380856|P1093|17933|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104380856|P4519|22398U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q104380856$C910CCFF-A3FA-4C22-B392-5871F55CE468
+Q104380856|P2043|172U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104380856|P729|+2020-04-23T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q104380856$FBE8B1E4-4131-4971-8A10-046985984663
+Q83631985|P1093|99995|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83631985|P2043|334.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83631985|P729|+2012-10-22T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q83631985$6D849EA8-5DF8-489C-A8AE-F2CEFDF8E956
+Q83632120|P1093|99995|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83632120|P2043|334.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83632120|P729|+2012-07-25T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q83632120$2C72724E-C934-4E1B-A98A-4DE3C08DF6A1
+Q83489283|P1093|76261|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: S-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83489283|P2043|299.99U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: S-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83489283|P729|+2006-12-26T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: S-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q83489283$DE5FE26E-C751-48C1-886F-C4B167A9F130
+Q104380858|P1093|17933|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104380858|P4519|22398U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q104380858$12FFB6F5-5C45-429D-9999-DBFD293BC8DF
+Q104380858|P2043|172U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104380858|P729|+2020-07-07T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q104380858$F8691CBD-1C31-4C96-8323-C64A57853E3F
+Q104380857|P1093|17933|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104380857|P4519|22398U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q104380857$72BF0EFA-E9B0-4FFD-8F6F-26475404A191
+Q104380857|P2043|172U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104380857|P729|+2020-06-16T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q104380857$94AC44B1-CA91-4755-8D6C-B19760C23648
+Q104380984|P1093|18658|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104380984|P4519|22217U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104380984|P2043|171.9U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104380984|P729|+2020-02-10T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q104380984$04AEF1C9-7B09-47E2-8135-FDEA25E57C69
+Q104380985|P1093|18658|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104380985|P2043|171.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104380985|P2261|28.4U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104380985|P1083|1984U488021|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q104380985|P729|+2020-03-31T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q105303329|P1093|76261|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: S-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q105303329|P4519|78268U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: S-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q105303329$493972C4-03D8-43E0-8693-766818B7CED0
+Q105303329|P2043|299.99U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: S-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q105303329$01134C9A-CF67-4D20-8376-FFAC80768EBD
+Q105303329|P729|+2008-01-11T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: S-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q105303329$0C17B438-D224-466E-A59A-03F1E279DF7C
+Q107398693|P1093|33266|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q107398693|P729|+2017-12-29T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q107398693$16c50322-4976-a62b-de4c-abfe14fcb5b0
+Q113570981|P1093|29116|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: O-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q113570981|P2043|195U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: O-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q113570981|P2261|32.25U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: O-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q113570981|P1083|2634U488021|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: O-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q113570981|P729|+2021-07-06T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: O-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q113635374|P617|"1858"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q113635374|P1093|236228|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q113635374|P2043|399.99U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q113635374$8556f5cb-46d7-1595-b030-45c533319086
+Q113635374|P729|+2022-06-22T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q114825683|P1093|29116|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: O-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q114825683|P4519|32926U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: O-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q114825683|P2043|195U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: O-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q114825683|P729|+2021-01-19T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: O-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q114825683$6EA59DCE-6D97-4F43-9D16-BA1E03D362AE
+Q115537584|P1093|116295|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q115537584|P2043|333.95U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q115537584$dcbb0022-4e91-c039-b516-f09202c0359b
+Q115537584|P729|+2021-05-25T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q115537584$2E77D808-01B4-46F1-A435-2A9B3BD1F274
+Q135511809|P1093|117340|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q135511809|P2043|333.96U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q135511809|P729|+2021-02-18T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q135511809$4592b6d2-4a88-8f47-6afa-480efeb2f456
+Q141540970|P2043|369.17U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: E-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q141540970$b2bc5001-4a14-fd66-21b3-bdbce9017aec
+Q141540970|P729|+2026-05-04T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: E-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q141540970$6225c4f3-453c-8906-25f9-6b5420b91563
+Q83489897|P1093|76185|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: S-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83489897|P2043|299.99U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: S-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83489897|P729|+2006-08-31T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: S-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q83489897$C2DC4BCE-6D4D-474E-A42C-AF226B0E6035
+Q83489984|P1093|76261|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: S-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83489984|P2043|299.99U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: S-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83489984|P729|+2007-03-27T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: S-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q83489984$17E27D55-B3DF-4EEA-A801-71E4CA92E11A
 Q83490528|P1093|148667|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q83490528|P2043|368.47U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83490528|P2043|368.47U11573|S854|"https://www.hafen-hamburg.de/de/schiffe"|S813|+2020-01-23T00:00:00Z/11
+-STATEMENT|Q83490528$D0F8C9D7-2838-4A7F-A109-347F879CC282
 Q83490528|P729|+2014-01-15T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q83490528$98702F41-DBBF-49E0-B08D-0C306A90C83D
-Q52380920|P617|"2121"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q52380920|P1093|149210|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q52380920|P4519|153264U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q52380920|P2043|369U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q52380920|P1083|14424U488021|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q52380920|P729|+2016-05-03T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q52380920$5EE7A9EF-C124-41C1-AB12-DA1433349767
-Q52380925|P617|"2122"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q52380925|P1093|149210|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q52380925|P4519|153453U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q52380925|P2043|369U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q52380925|P1083|14424U488021|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q52380925|P729|+2016-06-13T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q52380925$230007DF-5125-44F5-AAEE-B0BB3AD77E29
 Q83490704|P617|"2123"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q83490704|P1093|149210|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q83490704$94003E5D-5DA0-42FF-AA2F-AFDCC7629F59
@@ -1742,6 +1762,69 @@ Q83490704|P2043|369U11573|S854|"https://www.evergreen-line.com/vesselparticulars
 Q83490704|P1083|14424U488021|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q83490704|P729|+2016-09-05T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q83490704$8A42534A-B509-4FFF-BE78-AAF04017592B
+Q83492916|P1093|152426|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q83492916$37754452-49BB-4FBF-BE77-E66595371915
+Q83492916|P2043|365.94U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q83492916$CD9CF939-D97C-4B92-86F4-2F550B4508E4
+Q83492916|P729|+2017-04-26T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83492916|P729|+2017-04-26T00:00:00Z/11|S854|"http://www.vesseltracking.net/ship/tokyo-triumph-9737474"|S123|Q84606569|S813|+2020-02-08T00:00:00Z/11
+-STATEMENT|Q83492916$5E021411-1058-4BAC-9531-365D5B786854
+Q83493163|P1093|219079|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83493163|P2043|399.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83493163|P2043|399.98U11573|S854|"https://www.hafen-hamburg.de/de/schiffe"|S813|+2020-01-23T00:00:00Z/11
+-STATEMENT|Q83493163$4495A2CD-E569-4F15-B0A2-9058A8679FF7
+Q83493163|P729|+2018-06-05T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q83493163$ba9af3d4-45eb-a8b5-a9c7-4541a4287ff6
+Q83493354|P1093|219400|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83493354|P2043|399.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83493354|P2043|399.98U11573|S854|"https://www.hafen-hamburg.de/de/schiffe"|S813|+2020-01-23T00:00:00Z/11
+-STATEMENT|Q83493354$916045FF-E453-4BE1-BA05-5D1589218A15
+Q83493354|P729|+2018-08-02T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q83493354$453D7104-A1B2-4E6E-8F9F-CA1C04FD0E4E
+Q83493545|P1093|153014|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83493545|P2043|365.94U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83493545|P2261|51.2U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q83493545$88f5fc3d-4c8d-692a-a557-4d08c9829421
+Q83493545|P729|+2017-09-23T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q83493545$163E9F60-DCE7-49D8-9503-CAE03FC89201
+Q83571147|P1093|76067|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: ES-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83571147|P2043|299.99U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: ES-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83571147|P2043|299.99U11573|S854|"https://www.hafen-hamburg.de/de/schiffe"|S813|+2020-01-23T00:00:00Z/11
+-STATEMENT|Q83571147$CF10B9DA-1D00-4A4D-8588-D518B80A1D4D
+Q83571147|P729|+2002-06-06T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: ES-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q83571147$D58AB6B0-2558-43E1-A3DF-6463136E6203
+Q83630952|P1093|99995|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83630952|P2043|334.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83630952|P729|+2013-03-08T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q83630952$A7118991-5164-4B7E-81DE-C272D591BD6F
+Q83631876|P1093|99995|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83631876|P2043|334.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83631876|P729|+2012-11-20T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q83631876$F8F2CFF1-18B8-4D42-A59F-9EBEE65183B3
+Q83637537|P1093|76067|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: ES-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83637537|P2043|299.99U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: ES-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83637537|P729|+2002-03-12T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: ES-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q83637537$945115FE-486A-4EBD-B225-B7F3607CA88C
+Q83638081|P1093|76067|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: ES-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83638081|P2043|299.99U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: ES-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83638081|P729|+2002-10-15T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: ES-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q83638081$619CC518-BF8F-4F0F-99AC-85FDC5126AED
+Q83639869|P1093|101063|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83639869|P2043|334.8U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83639869|P2043|334.8U11573|S854|"https://www.hafen-hamburg.de/de/schiffe"|S813|+2020-01-23T00:00:00Z/11
+-STATEMENT|Q83639869$ED726E1A-AECB-4C43-99A2-CF2D9E2F0627
+Q83639869|P729|+2014-03-11T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q83639869$1C30BEAB-808E-410E-BAE0-86BDF8B3C03F
+Q83645086|P1093|76067|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: ES-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83645086|P2043|299.99U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: ES-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83645086|P729|+2001-10-30T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: ES-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q83645086$233362E7-9C35-41BC-8455-8DD335FCCA37
+Q83648832|P1093|99995|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83648832|P2043|334.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83648832|P2043|334.98U11573|S854|"https://www.hafen-hamburg.de/de/schiffe"|S813|+2020-01-23T00:00:00Z/11
+-STATEMENT|Q83648832$D2BB4DC3-1BFD-4E92-BFB0-3FD2866960E9
+Q83648832|P729|+2014-07-08T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q83648832$2BEECBD8-6F5B-491E-A94A-C8FC4E55A88A
 Q83649413|P617|"2124"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q83649413|P1093|149210|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q83649413|P4519|153337U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
@@ -1749,13 +1832,39 @@ Q83649413|P2043|369U11573|S854|"https://www.evergreen-line.com/vesselparticulars
 Q83649413|P1083|14424U488021|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q83649413|P729|+2016-10-06T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q83649413$CB121A6F-4023-4C65-98C1-95C36F99E5F5
+Q83651789|P1093|219775|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83651789|P2043|399.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83651789|P2043|399.98U11573|S854|"https://www.hafen-hamburg.de/de/schiffe"|S813|+2020-01-23T00:00:00Z/11
+-STATEMENT|Q83651789$56FB8D94-C6CC-4508-B564-13EA5DAF7633
+Q83651789|P729|+2019-05-09T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q83651789$5C778918-5D93-4FD7-952A-55E09DE79674
+Q83651834|P617|"1877"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83651834|P1093|217612|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83651834|P1093|217612|S854|"https://www.hafen-hamburg.de/en/vessels/ever-gentle-48290/"|S1476|en:"Ever Gentle"|S248|Q84311050
+-STATEMENT|Q83651834$D2F28A18-8D13-4B8F-9730-F388AA7866AB
+Q83651834|P2043|399.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83651834|P2043|399.98U11573|S854|"https://www.hafen-hamburg.de/de/schiffe"|S813|+2020-01-23T00:00:00Z/11
+-STATEMENT|Q83651834$927B3DF8-05D5-4797-8383-DBE2A3EDC102
+Q83651834|P729|+2019-03-16T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q83651834$C39873AA-F028-4796-84EE-AFDA20BD3146
+Q83651977|P1093|219352|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83651977|P2043|399.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83651977|P2043|399.98U11573|S854|"https://www.hafen-hamburg.de/de/schiffe"|S813|+2020-01-23T00:00:00Z/11
+-STATEMENT|Q83651977$4F065B03-A837-4CA2-8286-6CD4ACC2B349
+Q83651977|P729|+2018-12-13T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q83651977$43AA823A-AE31-4F35-B99C-2D2EC47875EA
+Q83652151|P1093|219775|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83652151|P2043|399.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83652151|P2043|399.98U11573|S854|"https://www.hafen-hamburg.de/de/schiffe"|S813|+2020-01-23T00:00:00Z/11
+-STATEMENT|Q83652151$7ED92889-70EB-4321-B3D1-5303340B3F04
+Q83652151|P729|+2019-09-10T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q83652151$8D91521A-1020-44AF-9BA1-81E3CD5B0809
 Q84255085|P617|"2125"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q84255085|P1093|149210|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q84255085$00986A40-9750-4E18-96ED-CB673A8595B7
 Q84255085|P4519|153338U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q84255085$F4330A32-7652-475E-945C-939074C5C76B
-Q84255085|P2043|369U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q84255085$20799FEC-A92D-481F-A76C-401451F4F53E
+Q84255085|P2043|369.078U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q84255085|P1083|14424U488021|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q84255085|P729|+2016-10-24T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q84255085$FF28FDB7-C5FD-46CB-9E15-F1FCC9748EDD
@@ -1764,11 +1873,20 @@ Q101925404|P2043|365.94U11573|S854|"https://www.evergreen-line.com/vesselparticu
 Q101925404|P2261|51.2U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q101925404$c8fcc06e-457b-1ef6-5450-117130968d89
 Q101925404|P729|+2017-03-31T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q83492916|P1093|152426|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q83492916$37754452-49BB-4FBF-BE77-E66595371915
-Q83492916|P2043|365.94U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q83492916$CD9CF939-D97C-4B92-86F4-2F550B4508E4
-Q83492916|P729|+2017-04-26T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q101925404|P729|+2017-03-31T00:00:00Z/11|S854|"https://www.hafen-hamburg.de/en/vessels/tampa-triumph-47734/"|S1476|en:"Tampa Triumph"|S248|Q84311050
+-STATEMENT|Q101925404$EB789365-7B54-4AF6-BDE6-08831268FC92
+Q101932038|P617|"1834"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q101932038|P1093|219158|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q101932038|P2043|399.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q101932038|P2043|399.98U11573|S854|"https://www.hafen-hamburg.de/en/vessels/ever-grade-48202/"|S1476|en:"Ever Grade"|S248|Q84311050
+-STATEMENT|Q101932038$9C517153-F6E7-4F76-83F6-115969110E0F
+Q101932038|P729|+2019-01-15T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q101932038|P729|+2019-01-15T00:00:00Z/11|S854|"https://www.hafen-hamburg.de/en/vessels/ever-grade-48202/"|S1476|en:"Ever Grade"|S248|Q84311050
+-STATEMENT|Q101932038$1F7C0716-0DAB-4FCE-8806-7EF5AF314AF1
+Q101933039|P2043|399.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q101933039$ac224ec1-4a5b-7d55-4b7f-a38a28e5f5a4
+Q101933039|P729|+2019-10-15T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: G-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q101933039$ce114fed-4ffb-19e8-7692-a744a4b94696
 Q104036207|P1093|152426|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q104036207$1C79DA25-CF98-4B27-B022-3DAAC8FC484C
 Q104036207|P4519|146186U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
@@ -1784,222 +1902,245 @@ Q104036208|P2043|365.94U11573|S854|"https://www.evergreen-line.com/vesselparticu
 -STATEMENT|Q104036208$1D7BFF0E-175E-4648-9C1C-76E815EF46F7
 Q104036208|P729|+2017-08-12T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q104036208$00DA2A18-C22E-41BD-BE45-0761FADD11D9
-Q83493545|P1093|153014|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q83493545|P2043|365.94U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q83493545|P2261|51.2U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q83493545$88f5fc3d-4c8d-692a-a557-4d08c9829421
-Q83493545|P729|+2017-09-23T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q83493545$163E9F60-DCE7-49D8-9503-CAE03FC89201
-Q83645086|P1093|76067|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: ES-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q83645086|P2043|299.99U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: ES-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q83645086|P729|+2001-10-30T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: ES-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q83645086$233362E7-9C35-41BC-8455-8DD335FCCA37
-Q83637537|P1093|76067|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: ES-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q83637537|P2043|299.99U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: ES-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q83637537|P729|+2002-03-12T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: ES-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q83637537$945115FE-486A-4EBD-B225-B7F3607CA88C
-Q83571147|P1093|76067|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: ES-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q83571147|P2043|299.99U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: ES-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q83571147|P729|+2002-06-06T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: ES-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q83571147$D58AB6B0-2558-43E1-A3DF-6463136E6203
-Q83638081|P1093|76067|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: ES-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q83638081|P2043|299.99U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: ES-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q83638081|P729|+2002-10-15T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: ES-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q83638081$619CC518-BF8F-4F0F-99AC-85FDC5126AED
-Q117023729|P1093|76067|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: ES-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q117023729|P4519|75898U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: ES-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q117023729|P2043|299.99U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: ES-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q117023729|P729|+2003-01-21T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: ES-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q117023729$E41F1EAB-B45F-49A2-BDC7-373F80C85482
-Q104380143|P1093|117340|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104380143|P4519|127076U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104380143|P2043|333.96U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q104380143$BD1125B6-88DC-426E-B5F8-396BDA0458A8
-Q104380143|P729|+2020-03-02T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q104380143$90199EDF-4292-4D53-9CE1-9C051E8D1298
-Q104380144|P1093|117340|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104380144|P4519|127076U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q104380144$6D2EFE1F-70C2-4E37-963D-2099410A33D4
-Q104380144|P2043|333.96U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q104380144$54023F48-EFA1-4455-8782-506FDB426282
-Q104380144|P729|+2020-06-08T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q104380144$D64B3275-37DC-4F4F-84F4-D4F2B80DF8A7
-Q104380145|P1093|117340|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104380145|P4519|127076U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104380145|P2043|333.96U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q104380145$3D5ED1C3-68CD-49B6-A6F6-DE701D83AC2D
-Q104380145|P729|+2020-08-10T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q104380145$5878CB24-C944-45C7-B022-A86FEAC674BA
-Q104380146|P617|"2266"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104380146|P1093|117340|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104380146|P4519|127076U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104380146|P2043|333.96U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q104380146$500096AC-DDFB-41EA-8B33-34D5812C5354
-Q104380146|P729|+2020-09-28T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q104380146$F14039CC-D488-4AAE-945B-856242C689B2
-Q104380147|P617|"2267"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104380147|P1093|117340|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104380147|P4519|127076U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104380147|P2043|333.96U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q104380147$3D72C6EE-2DB5-4DDB-BBC0-4F106A3CC98B
-Q104380147|P729|+2020-10-30T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q104380147$1E7A0BB9-F977-430C-B058-7D08CA358487
-Q131681402|P1093|117340|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q131681402|P2043|333.96U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q131681402$404b19c5-4a9b-a09f-1e59-1c24b9d14ee3
-Q131681402|P729|+2020-12-15T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q131681402$1982a8d8-427c-eae5-f79b-55aa1eabe2fd
-Q135511809|P1093|117340|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q135511809|P2043|333.96U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q135511809|P729|+2021-02-18T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q135511809$4592b6d2-4a88-8f47-6afa-480efeb2f456
-Q115537584|P1093|116295|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q115537584|P2043|333.95U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q115537584$dcbb0022-4e91-c039-b516-f09202c0359b
-Q115537584|P729|+2021-05-25T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q115537584$2E77D808-01B4-46F1-A435-2A9B3BD1F274
-Q83632120|P1093|99995|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q83632120|P2043|334.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q83632120|P729|+2012-07-25T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q83632120$2C72724E-C934-4E1B-A98A-4DE3C08DF6A1
-Q117027260|P1093|99995|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q117027260|P4519|103668U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q117027260|P2043|334.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q117027260|P729|+2012-08-27T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q117027260$DA8AC919-3421-4E6B-8A7F-87D1131172D7
-Q52380323|P1093|99995|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q52380323|P2043|334.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q52380323$32B43155-33B8-4C22-9E0A-C6C0B04E8BE6
-Q52380323|P729|+2012-08-31T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q52380323$2D767177-3E7C-4F3C-ABF9-361CCF36AB7A
 Q108376850|P1093|99995|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q108376850|P2043|334.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q108376850|P729|+2012-09-11T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q117027261|P1093|99995|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q117027261|P4519|103668U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q117027261|P2043|334.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q117027261|P729|+2012-09-24T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q117027261$DE55C5F9-6247-4CEB-9535-728D3B90D876
-Q83631985|P1093|99995|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q83631985|P2043|334.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q83631985|P729|+2012-10-22T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q83631985$6D849EA8-5DF8-489C-A8AE-F2CEFDF8E956
-Q83631876|P1093|99995|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q83631876|P2043|334.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q83631876|P729|+2012-11-20T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q83631876$F8F2CFF1-18B8-4D42-A59F-9EBEE65183B3
+Q108376850|P729|+2012-09-11T00:00:00Z/11|S854|"https://www.hafen-hamburg.de/en/vessels/ever-leading-28282/"|S1476|en:"Ever Leading"|S248|Q84311050
+-STATEMENT|Q108376850$03D50863-8F0F-4D5D-9A71-4A00EA13642E
+Q108770098|P617|"2358"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q108770098|P1093|235579|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q108770098|P2043|399.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q108770098$f4de3528-4c9c-7663-c90f-f51f38ca84f5
+Q108770098|P729|+2021-07-28T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q110378430|P617|"953"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q110378430|P1093|32691|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q110378430|P729|+2018-08-30T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q110378430$2A786A40-9219-4EF1-AB83-1A2A51A14BB1
+Q110378441|P1093|33266|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q110378441|P729|+2018-03-23T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q110378441$EB3333F6-0750-4619-9994-A072F2E5C3E6
+Q110930202|P1093|18658|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q110930202|P4519|22383U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q110930202|P2043|171.9U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q110930202|P729|+2021-01-15T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q110930202$C02CDB3C-894A-423D-9410-B4E6A2760DF3
+Q112144968|P617|"2359"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q112144968|P1093|235579|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q112144968|P2043|399.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q112144968$33f033e8-4e50-6820-6a3e-0a4cf0c2e471
+Q112144968|P2261|61.52U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q112144968|P1083|23992U488021|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q112144968|P729|+2021-09-10T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q112152795|P617|"2362"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q112152795|P1093|235579|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q112152795|P2043|399.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q112152795$0ae76d77-458e-58e2-a1aa-4a47178b9589
+Q112152795|P2261|61.52U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q112152795|P1083|23992U488021|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q112152795|P729|+2022-03-10T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q116444079|P617|"1859"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q116444079|P1093|236228|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q116444079|P2043|399.99U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q116444079$62c97528-4a46-3d62-20c3-e939dc1edcd8
+Q116444079|P729|+2022-09-13T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q116444171|P617|"2631"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q116444171|P1093|236228|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q116444171|P2043|399.99U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q116444171$49bc4f6c-4667-6d28-b0da-da2b38ba998a
+Q116444171|P2261|61.5U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q116444171$3AA57920-D5D2-4D2A-894C-5A4C1975798E
+Q116444171|P729|+2022-10-28T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q116444171$0ad68149-4ec9-10d5-7aac-7b4e0c1cd90f
+Q116444524|P617|"2360"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q116444524|P1093|235579|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q116444524|P2043|399.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q116444524$9ff51f05-4c89-2594-25d0-b2c3c5b543b8
+Q116444524|P729|+2021-10-28T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q116444524$b8184e37-41d9-6ef9-0229-97b58112cb8e
+Q130547431|P1093|165350|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: M-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q130547431|P2043|366.11U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: M-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q130547431|P729|+2024-05-28T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: M-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q130547431$5e5da84a-424a-ada2-e331-9a029ebbc15c
+Q138511186|P1093|170795|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: E-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q138511186|P2043|369.17U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: E-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q138511186$ed2fa953-4c32-0c74-5981-538cda83b8c2
+Q138511186|P729|+2025-12-30T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: E-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q138511186$5f88582e-4e84-374a-1811-3220f1086ca5
+Q116444567|P617|"2361"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q116444567|P1093|235579|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q116444567|P2043|399.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q116444567$022c0c42-4085-b950-06bf-bcbbb5df996b
+Q116444567|P729|+2021-12-09T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q116444567$bf757df3-4d0b-270e-eddc-69babcfd3e1e
+Q116444604|P617|"2363"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q116444604|P1093|235579|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q116444604|P2043|399.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q116444604$bfb3e7d7-4a65-5f04-e325-72fc8d1c08ce
+Q116444604|P729|+2022-05-19T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q116444604$cc7d9c98-4b6d-c06a-45ee-b9dc8e2b40ba
+Q116444986|P617|"2630"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q116444986|P1093|236228|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q116444986$c80e319d-40fe-3378-d0a5-5c6e434a2cad
+Q116444986|P2043|399.99U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q116444986$9E7924D6-E23B-4DD9-BBB2-2905955B210C
+Q116444986|P729|+2022-07-11T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q116444986$f31751c3-46b0-a69e-750b-cc49aab79796
+Q117023729|P1093|76067|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: ES-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q117023729|P4519|75898U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: ES-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q117023729|P2043|299.99U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: ES-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q117023729|P2043|299.99U11573|S248|Q115433954|S854|"https://www.balticshipping.com/vessel/imo/9241293"|S1476|en:"EVER ETHIC, Container ship, IMO 9241293"
+-STATEMENT|Q117023729$6E64C471-E1BE-4ABD-9328-7090C195CE4E
+Q117023729|P729|+2003-01-21T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: ES-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q117023729$E41F1EAB-B45F-49A2-BDC7-373F80C85482
 Q117027262|P1093|99995|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q117027262|P4519|103668U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q117027262|P2043|334.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q117027262|P2043|334.98U11573|S248|Q115433954|S854|"https://www.balticshipping.com/vessel/imo/9595503"|S1476|en:"EVER LEADER, Container ship, IMO 9595503"
+-STATEMENT|Q117027262$89A19343-DF19-4508-A041-FCD21EEDDB2C
 Q117027262|P729|+2013-01-15T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q117027262$C2590264-CB27-4218-89A3-0220EDCDA80F
-Q83630952|P1093|99995|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q83630952|P2043|334.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q83630952|P729|+2013-03-08T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q83630952$A7118991-5164-4B7E-81DE-C272D591BD6F
-Q52380352|P1093|99995|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q52380352$E0F075AE-7167-45D5-AE67-92B702B5EF50
-Q52380352|P2043|334.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q52380352$C9DFD652-6C92-4897-8170-7B817CF688B2
-Q52380352|P729|+2013-04-22T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q52380352$CFD8CDFE-C6AF-4DB8-9297-4B6DEB2F2CDC
 Q117027263|P1093|99995|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q117027263|P4519|103668U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q117027263|P2043|334.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q117027263|P2043|334.98U11573|S248|Q115433954|S854|"https://www.balticshipping.com/vessel/imo/9595527"|S1476|en:"EVER LIVEN, Container ship, IMO 9595527"
+-STATEMENT|Q117027263$DD4E166E-F360-4F96-AA5A-C63A8424DB4E
 Q117027263|P729|+2013-04-30T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q117027263$76C48853-608D-47BE-A4A0-F1CCEE4895DD
-Q117027412|P1093|99995|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q117027412|P4519|103668U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q117027412|P2043|334.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q117027412|P729|+2013-06-14T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q117027412$DB1C2241-65D6-4BFC-BE83-552E99546D12
-Q117027413|P1093|99995|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q117027413|P4519|103668U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q117027413|P2043|334.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q117027413|P729|+2013-06-26T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q117027413$D476A04F-DB1C-4752-BAE2-2A0CA4D80722
+Q117027260|P1093|99995|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q117027260|P4519|103668U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q117027260|P2043|334.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q117027260|P2043|334.98U11573|S248|Q115433954|S854|"https://www.balticshipping.com/vessel/imo/9595448"|S1476|en:"EVER LADEN, Container ship, IMO 9595448"
+-STATEMENT|Q117027260$58663924-43C2-4C59-84E5-70CAA059E733
+Q117027260|P729|+2012-08-27T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q117027260$DA8AC919-3421-4E6B-8A7F-87D1131172D7
+Q117027261|P1093|99995|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q117027261|P4519|103668U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q117027261|P2043|334.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q117027261|P2043|334.98U11573|S248|Q115433954|S854|"https://www.balticshipping.com/vessel/imo/9595474"|S1476|en:"EVER LAUREL, Container ship, IMO 9595474"
+-STATEMENT|Q117027261$5B7174F5-DD1D-4CFB-9C1A-251C274124D3
+Q117027261|P729|+2012-09-24T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q117027261$DE55C5F9-6247-4CEB-9535-728D3B90D876
 Q117027414|P1093|99995|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q117027414|P4519|103668U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q117027414|P2043|334.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q117027414|P2043|334.98U11573|S248|Q115433954|S854|"https://www.balticshipping.com/vessel/imo/9604110"|S1476|en:"EVER LEGION, Container ship, IMO 9604110"
+-STATEMENT|Q117027414$5064B2F5-256D-4999-85ED-7C061A14AA2E
 Q117027414|P729|+2013-06-28T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q117027414$613C7A11-28C8-4E35-A3B1-69FBC47CD85F
 Q117027415|P1093|99995|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q117027415|P4519|103668U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q117027415|P2043|334.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q117027415|P2043|334.98U11573|S248|Q115433954|S854|"https://www.balticshipping.com/vessel/imo/9604122"|S1476|en:"EVER LOTUS, Container ship, IMO 9604122"
+-STATEMENT|Q117027415$8ED54DA4-6A11-43DF-95D9-FA96FF37BE23
 Q117027415|P729|+2013-12-11T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q117027415$1FACA93F-D915-4959-BBF0-678FCAA83FEB
-Q117027416|P1093|99995|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q117027416|P4519|103668U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q117027416|P2043|334.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q117027416|P729|+2014-02-05T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q117027416$EAD5C5D1-C512-4A58-8863-B6BD0FD72AA6
-Q117027417|P1093|99995|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q117027417|P4519|103668U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q117027417|P2043|334.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q117027417|P729|+2014-02-17T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q117027417$4F2378C6-4018-4690-88F2-15FA9031A793
+Q117027412|P1093|99995|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q117027412|P4519|103668U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q117027412|P2043|334.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q117027412|P2043|334.98U11573|S248|Q115433954|S854|"https://www.balticshipping.com/vessel/imo/9604093"|S1476|en:"EVER LEGEND, Container ship, IMO 9604093"
+-STATEMENT|Q117027412$2B442D68-E35C-4DA6-A4B4-BAFEF557A93A
+Q117027412|P729|+2013-06-14T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q117027412$DB1C2241-65D6-4BFC-BE83-552E99546D12
+Q117027413|P1093|99995|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q117027413|P4519|103668U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q117027413|P2043|334.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q117027413|P2043|334.98U11573|S248|Q115433954|S854|"https://www.balticshipping.com/vessel/imo/9604108"|S1476|en:"EVER LEARNED, Container ship, IMO 9604108"
+-STATEMENT|Q117027413$24E04636-4938-4229-8D1B-26DCBA6A5120
+Q117027413|P729|+2013-06-26T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q117027413$D476A04F-DB1C-4752-BAE2-2A0CA4D80722
 Q117027418|P1093|99995|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q117027418|P4519|103668U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q117027418|P2043|334.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q117027418|P2043|334.98U11573|S248|Q115433954|S854|"https://www.balticshipping.com/vessel/imo/9604158"|S1476|en:"EVER LOYAL, Container ship, IMO 9604158"
+-STATEMENT|Q117027418$64AFB33E-51BD-4702-AB1D-468EC78DDDE2
 Q117027418|P729|+2014-03-20T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q117027418$B02E6350-69DD-412E-BA5C-D3137F7B6AA0
 Q117027419|P1093|99995|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q117027419|P4519|103668U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q117027419|P2043|334.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q117027419|P2043|334.98U11573|S248|Q115433954|S854|"https://www.balticshipping.com/vessel/imo/9604160"|S1476|en:"EVER LIBERAL, Container ship, IMO 9604160"
+-STATEMENT|Q117027419$914D5D99-FAE4-43D3-96DA-05E40D664592
 Q117027419|P729|+2014-05-14T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q117027419$0DF30929-697E-48C3-A1E0-FA4E6EC7B3E4
-Q83648832|P1093|99995|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q83648832|P2043|334.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q83648832|P729|+2014-07-08T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q83648832$2BEECBD8-6F5B-491E-A94A-C8FC4E55A88A
-Q52380494|P1093|101063|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q52380494|P2043|334.8U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q52380494|P729|+2013-08-30T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q52380494$8FE3A1F7-C89C-43D8-A6C1-5BC7F1A7777B
-Q117027980|P1093|101063|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q117027980|P4519|103891U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q117027980|P2043|334.8U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q117027980|P729|+2013-10-30T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q117027980$2B7B0AF3-267C-445C-84C8-93E7B0F7F623
-Q117027981|P1093|101063|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q117027981|P4519|103891U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q117027981|P2043|334.8U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q117027981|P729|+2014-01-15T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q117027981$B2DCB218-0CA3-474E-B346-A5DADCD73EA9
-Q83639869|P1093|101063|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q83639869|P2043|334.8U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q83639869|P729|+2014-03-11T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q83639869$1C30BEAB-808E-410E-BAE0-86BDF8B3C03F
+Q117027416|P1093|99995|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q117027416|P4519|103668U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q117027416|P2043|334.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q117027416|P2043|334.98U11573|S248|Q115433954|S854|"https://www.balticshipping.com/vessel/imo/9604134"|S1476|en:"EVER LIVELY, Container ship, IMO 9604134"
+-STATEMENT|Q117027416$AB3F4B63-FBBC-4233-8037-8213ABFDD0B5
+Q117027416|P729|+2014-02-05T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q117027416$EAD5C5D1-C512-4A58-8863-B6BD0FD72AA6
+Q117027417|P1093|99995|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q117027417|P4519|103668U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q117027417|P2043|334.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q117027417|P2043|334.98U11573|S248|Q115433954|S854|"https://www.balticshipping.com/vessel/imo/9604146"|S1476|en:"EVER LENIENT, Container ship, IMO 9604146"
+-STATEMENT|Q117027417$78DB71A6-59A6-4D3C-B58F-3DFDE67ABD41
+Q117027417|P729|+2014-02-17T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q117027417$4F2378C6-4018-4690-88F2-15FA9031A793
 Q117027982|P1093|101063|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q117027982|P4519|103891U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q117027982|P2043|334.8U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q117027982|P2043|334.8U11573|S248|Q115433954|S854|"https://www.balticshipping.com/vessel/imo/9629079"|S1476|en:"EVER LISSOME, Container ship, IMO 9629079"
+-STATEMENT|Q117027982$188CAA59-6C38-430E-A510-005F8F29393A
 Q117027982|P729|+2014-05-15T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q117027982$9D8BDBFD-14CC-45C5-8A68-E9F627F8BB04
 Q117027983|P1093|101063|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q117027983|P4519|103891U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q117027983|P2043|334.8U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q117027983|P2043|334.8U11573|S248|Q115433954|S854|"https://www.balticshipping.com/vessel/imo/9629081"|S1476|en:"EVER LOADING, Container ship, IMO 9629081"
+-STATEMENT|Q117027983$8F6FEC8C-9DF3-47CE-978C-AA1044DAAF40
 Q117027983|P729|+2014-07-29T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q117027983$49009158-CBF7-427B-9B5E-C23BAB25C9FE
-Q117027984|P1093|101063|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q117027984|P4519|103891U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q117027984|P2043|334.8U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q117027984|P729|+2015-01-09T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q117027984$B24270DD-1963-4782-A403-398DF13D5175
-Q117027985|P1093|101063|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q117027985|P4519|103891U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q117027985|P2043|334.8U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q117027985|P729|+2015-04-15T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q117027985$1F3DFB4D-66D9-46E1-9046-5ED2102078EF
+Q117027980|P1093|101063|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q117027980|P4519|103891U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q117027980|P2043|334.8U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q117027980|P2043|334.8U11573|S248|Q115433954|S854|"https://www.balticshipping.com/vessel/imo/9629043"|S1476|en:"EVER LINKING, Container ship, IMO 9629043"
+-STATEMENT|Q117027980$5C369132-0D13-4391-B854-FB5D4BCEBF58
+Q117027980|P729|+2013-10-30T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q117027980$2B7B0AF3-267C-445C-84C8-93E7B0F7F623
+Q117027981|P1093|101063|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q117027981|P4519|103891U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q117027981|P2043|334.8U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q117027981|P2043|334.8U11573|S248|Q115433954|S854|"https://www.balticshipping.com/vessel/imo/9629055"|S1476|en:"EVER LUCID, Container ship, IMO 9629055"
+-STATEMENT|Q117027981$78907DAF-2301-4F76-9E78-8D5F7E322AED
+Q117027981|P729|+2014-01-15T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q117027981$B2DCB218-0CA3-474E-B346-A5DADCD73EA9
 Q117027986|P1093|101063|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q117027986|P4519|103891U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q117027986|P2043|334.8U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q117027986|P2043|334.8U11573|S248|Q115433954|S854|"https://www.balticshipping.com/vessel/imo/9629110"|S1476|en:"EVER LOVELY, Container ship, IMO 9629110"
+-STATEMENT|Q117027986$5904A0AE-B5A6-484C-B58D-F42803618E13
 Q117027986|P729|+2015-06-30T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q117027986$74CC3A76-2D85-4E84-9E28-95E3BA9F3E81
 Q117027987|P1093|101063|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q117027987|P4519|103891U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q117027987|P2043|334.8U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q117027987|P2043|334.8U11573|S248|Q115433954|S854|"https://www.balticshipping.com/vessel/imo/9629122"|S1476|en:"EVER LIFTING, Container ship, IMO 9629122"
+-STATEMENT|Q117027987$40D5F26A-7AD2-41E5-80BA-A1BDF436D35B
 Q117027987|P729|+2015-08-31T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q117027987$A72E9B5F-C49D-49BB-B1FF-A97DF7CD526A
+Q117027984|P1093|101063|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q117027984|P4519|103891U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q117027984|P2043|334.8U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q117027984|P2043|334.8U11573|S248|Q115433954|S854|"https://www.balticshipping.com/vessel/imo/9629093"|S1476|en:"EVER LUNAR, Container ship, IMO 9629093"
+-STATEMENT|Q117027984$C97CABB0-3396-4909-A85E-9FDBCD53CA27
+Q117027984|P729|+2015-01-09T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q117027984$B24270DD-1963-4782-A403-398DF13D5175
+Q117027985|P1093|101063|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q117027985|P4519|103891U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q117027985|P2043|334.8U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q117027985|P2043|334.8U11573|S248|Q115433954|S854|"https://www.balticshipping.com/vessel/imo/9629108"|S1476|en:"EVER LYRIC, Container ship, IMO 9629108"
+-STATEMENT|Q117027985$4E214C26-6946-4A49-8B19-CE7DE780106A
+Q117027985|P729|+2015-04-15T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q117027985$1F3DFB4D-66D9-46E1-9046-5ED2102078EF
+Q131681402|P1093|117340|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q131681402|P2043|333.96U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q131681402$404b19c5-4a9b-a09f-1e59-1c24b9d14ee3
+Q131681402|P729|+2020-12-15T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q131681402$1982a8d8-427c-eae5-f79b-55aa1eabe2fd
+Q142833469|P1093|33266|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q142833469|P2043|211.9U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q142833469|P729|+2018-06-08T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q142833469$15fc6a7a-4283-926e-6d4a-276f56462561
 Q52374997|P1093|76185|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: S-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q52374997|P2043|299.99U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: S-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q52374997$2A0C486E-4D95-4516-8C10-F9024C9755E9
@@ -2020,18 +2161,6 @@ Q52375015|P2043|299.99U11573|S854|"https://www.evergreen-line.com/vesselparticul
 -STATEMENT|Q52375015$B2228858-65FC-44E3-8BA8-44452F1618DF
 Q52375015|P729|+2006-06-02T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: S-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q52375015$0C2C7B6E-82AA-4F60-A292-A34DD94A5158
-Q83489897|P1093|76185|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: S-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q83489897|P2043|299.99U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: S-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q83489897|P729|+2006-08-31T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: S-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q83489897$C2DC4BCE-6D4D-474E-A42C-AF226B0E6035
-Q83489283|P1093|76261|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: S-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q83489283|P2043|299.99U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: S-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q83489283|P729|+2006-12-26T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: S-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q83489283$DE5FE26E-C751-48C1-886F-C4B167A9F130
-Q83489984|P1093|76261|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: S-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q83489984|P2043|299.99U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: S-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q83489984|P729|+2007-03-27T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: S-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q83489984$17E27D55-B3DF-4EEA-A801-71E4CA92E11A
 Q52375021|P1093|76261|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: S-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q52375021|P2043|299.99U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: S-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q52375021$57FFDFDE-EAC0-463A-B340-F3EBA84A3E1C
@@ -2042,129 +2171,65 @@ Q52375026|P2043|299.99U11573|S854|"https://www.evergreen-line.com/vesselparticul
 -STATEMENT|Q52375026$58A19B68-7D7C-4B0F-902D-C7B9649A7D7A
 Q52375026|P729|+2007-10-05T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: S-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q52375026$750197D9-907D-4994-89DE-2700C6BF3CE8
-Q105303329|P1093|76261|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: S-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q105303329|P4519|78268U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: S-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q105303329$493972C4-03D8-43E0-8693-766818B7CED0
-Q105303329|P2043|299.99U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: S-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q105303329$01134C9A-CF67-4D20-8376-FFAC80768EBD
-Q105303329|P729|+2008-01-11T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: S-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q105303329$0C17B438-D224-466E-A59A-03F1E279DF7C
-Q107398693|P1093|33266|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q107398693|P729|+2017-12-29T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q107398693$16c50322-4976-a62b-de4c-abfe14fcb5b0
-Q110378441|P1093|33266|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q110378441|P729|+2018-03-23T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q110378441$EB3333F6-0750-4619-9994-A072F2E5C3E6
-Q142833469|P1093|33266|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q142833469|P2043|211.9U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q142833469|P729|+2018-06-08T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q142833469$15fc6a7a-4283-926e-6d4a-276f56462561
-Q110378430|P617|"953"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q110378430|P1093|32691|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q110378430|P729|+2018-08-30T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q110378430$2A786A40-9219-4EF1-AB83-1A2A51A14BB1
-Q104377899|P617|"956"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104377899|P1093|32691|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104377899|P4519|36972U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104377899|P2043|211U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q104377899$CF42A2B7-F4F6-43B0-AB86-CB6B9725A921
-Q104377899|P729|+2018-12-27T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q104377899$83359CE8-0D53-4B9E-9A6F-53914279C322
-Q104377900|P617|"957"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104377900|P1093|32691|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104377900|P4519|36972U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q104377900$30F25EE4-A97C-4B60-8D72-D60D23D65911
-Q104377900|P2043|211U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104377900|P729|+2019-04-24T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q104377900$1AB908A3-4B9B-42EF-8A9A-FC4BFB215445
-Q104377901|P617|"958"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104377901|P1093|32691|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104377901|P4519|36972U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104377901|P2043|211U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q104377901$81C638A7-E81A-493C-B85E-2201F977DFA1
-Q104377901|P729|+2019-06-21T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q104377901$8F9C4E71-E12A-4DB2-A294-0FEEEC68B770
-Q104377902|P617|"959"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104377902|P1093|32691|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q104377902$9128AC20-C169-46D9-8B0E-0AAEBE07B1D9
-Q104377902|P4519|36972U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q104377902$B636CB46-1A1D-4A08-8285-2D7A66AA1A3C
-Q104377902|P2043|211U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104377902|P729|+2019-08-23T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: B-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q104377902$A3B89C2E-7B24-41C8-AC48-6BC1D159DF62
-Q114825683|P1093|29116|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: O-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q114825683|P4519|32926U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: O-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q114825683|P2043|195U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: O-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q114825683|P729|+2021-01-19T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: O-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q114825683$6EA59DCE-6D97-4F43-9D16-BA1E03D362AE
-Q113570981|P617|"2652"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: O-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q113570981$231591a9-416d-4cf6-5f44-867571d3c870
-Q113570981|P1093|29116|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: O-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q113570981|P2043|195U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: O-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q113570981|P2261|32.25U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: O-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q113570981|P1083|2634U488021|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: O-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q113570981|P729|+2021-07-06T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: O-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104380518|P1093|17933|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104380518|P4519|22389U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104380518|P2043|172U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104380518|P729|+2019-07-02T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q104380518$60963F37-4937-4C3E-942A-ACBAA6359285
-Q104380519|P1093|17933|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104380519|P4519|22384U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104380519|P2043|172U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104380519|P729|+2019-08-28T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q104380519$3F76EE1B-C09A-497B-B8AC-DEDF6A02E2FF
-Q104380855|P1093|17933|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104380855|P4519|22398U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104380855|P2043|172U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104380855|P729|+2020-01-10T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q104380855$BA7F9703-D14A-4B64-9395-F6640300BC10
-Q104380776|P617|"962"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104380776|P1093|18658|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104380776|P4519|22217U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104380776|P2043|171.9U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104380776|P729|+2020-01-20T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q104380776$ABBA918E-B9F7-4E1E-8D5C-A5D86F8DBCA1
-Q104380984|P617|"963"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q104380984$518DB644-FDA8-4907-AAA7-3DBBAC3BBBC8
-Q104380984|P1093|18658|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104380984|P4519|22217U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104380984|P2043|171.9U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104380984|P729|+2020-02-10T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q104380984$04AEF1C9-7B09-47E2-8135-FDEA25E57C69
-Q104380985|P617|"964"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q104380985$191e80cc-4e9c-4dcc-b467-6e085b2f00d0
-Q104380985|P1093|18658|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104380985|P2043|171.9U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q104380985$12362BC3-6EDD-44FB-89DA-E09528A9EDBF
-Q104380985|P2261|28.4U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104380985|P1083|1984U488021|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104380985|P729|+2020-03-31T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104380856|P1093|17933|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104380856|P4519|22398U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q104380856$C910CCFF-A3FA-4C22-B392-5871F55CE468
-Q104380856|P2043|172U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104380856|P729|+2020-04-23T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q104380856$FBE8B1E4-4131-4971-8A10-046985984663
-Q104380857|P1093|17933|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104380857|P4519|22398U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q104380857$72BF0EFA-E9B0-4FFD-8F6F-26475404A191
-Q104380857|P2043|172U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104380857|P729|+2020-06-16T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q104380857$94AC44B1-CA91-4755-8D6C-B19760C23648
-Q104380858|P1093|17933|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104380858|P4519|22398U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q104380858$12FFB6F5-5C45-429D-9999-DBFD293BC8DF
-Q104380858|P2043|172U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q104380858|P729|+2020-07-07T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q104380858$F8691CBD-1C31-4C96-8323-C64A57853E3F
-Q110930202|P1093|18658|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q110930202|P4519|22383U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q110930202|P2043|171.9U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q110930202|P729|+2021-01-15T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
--STATEMENT|Q110930202$C02CDB3C-894A-423D-9410-B4E6A2760DF3
+Q52380323|P1093|99995|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q52380323|P2043|334.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q52380323$32B43155-33B8-4C22-9E0A-C6C0B04E8BE6
+Q52380323|P729|+2012-08-31T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q52380323$2D767177-3E7C-4F3C-ABF9-361CCF36AB7A
+Q52380352|P1093|99995|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q52380352$E0F075AE-7167-45D5-AE67-92B702B5EF50
+Q52380352|P2043|334.98U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q52380352$C9DFD652-6C92-4897-8170-7B817CF688B2
+Q52380352|P729|+2013-04-22T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q52380352$CFD8CDFE-C6AF-4DB8-9297-4B6DEB2F2CDC
+Q52380494|P1093|101063|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q52380494|P2043|334.8U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q52380494|P2043|334.8U11573|S854|"https://www.hafen-hamburg.de/de/schiffe"|S813|+2020-01-23T00:00:00Z/11
+-STATEMENT|Q52380494$E4B4912A-9659-4E68-AD3A-8EEC3597AA53
+Q52380494|P729|+2013-08-30T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: L-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q52380494$8FE3A1F7-C89C-43D8-A6C1-5BC7F1A7777B
+Q52380920|P617|"2121"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q52380920|P1093|149210|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q52380920|P4519|153264U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q52380920|P2043|369U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q52380920|P1083|14424U488021|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q52380920|P729|+2016-05-03T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q52380920$5EE7A9EF-C124-41C1-AB12-DA1433349767
+Q52380925|P617|"2122"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q52380925|P1093|149210|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q52380925|P4519|153453U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q52380925|P2043|369U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q52380925|P1083|14424U488021|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q52380925|P729|+2016-06-13T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q52380925$230007DF-5125-44F5-AAEE-B0BB3AD77E29
+Q124343136|P617|"1872"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q124343136|P1093|236673|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q124343136|P729|+2022-12-29T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q137149079|P1093|165350|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: M-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q137149079|P2043|366.107U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: M-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q137149079$e02aade6-4820-4433-2e22-66a946786888
+Q137149079|P729|+2024-11-07T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: M-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q137149079$3cbca19a-4f72-60b7-341c-3980d811eb33
+Q137325368|P617|"2450"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: M-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q137325368|P1093|165350|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: M-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q137325368|P2043|366.11U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: M-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q137325368|P2043|366.11U11573|S854|"https://www.ship-db.de/nawbn.php?wbn_nr=SSHK2450010D"
+-STATEMENT|Q137325368$6f3ed381-49dd-a8de-1b3e-7ba17c055b46
+Q137325368|P729|+2023-09-06T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: M-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q137325368$256cf632-4d17-bf70-971f-388cea5ccee9
+Q137991036|P1093|165350|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: M-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q137991036|P2043|366.11U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: M-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q137991036$615a61e4-4180-1f2f-5f36-b48878846a12
+Q137991036|P729|+2024-07-25T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: M-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q137991036$87e342d2-40a3-b9a5-89df-35efa3ed04a0
+Q141256346|P1093|236680|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q142551419|P1093|18658|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q142551419|P729|+2021-10-08T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q142551419$b9cde52c-4c09-c813-aab7-5be4dd3df7ef
+Q143002702|P1093|165350|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: M-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q143002707|P1093|18747|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q143002704|P1093|165350|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: M-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q143002704|P2043|366.107U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: M-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q143002704|P2043|366.107U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: EVER MUSE (IMO 9935349)"|S813|+2026-12-25T00:00:00Z/11
+-STATEMENT|Q143002704$0A365456-F517-4014-9B06-D9D68BABD075
 Q143002708|P1093|18747|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: C-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
