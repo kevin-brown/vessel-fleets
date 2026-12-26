@@ -1,11 +1,12 @@
 # OOCL fleet review, 25 December 2026
 
-`next_quickstatements.txt` covers 97 ships: 72 items already on Wikidata and 25 new ones (1612 lines).
+`next_quickstatements.txt` covers 159 ships (1612 lines): 97 under OOCL names (72 already on Wikidata, 25 new)
+and 62 chartered under other names (47 already on Wikidata, 15 new).
 It passes `lint`, and `preview` shows no failing lines and no new problems. It has not been run.
 
 ## What it does
 
-- Adds OOCL as operator, and a referenced flag, to every ship; creates the missing ones.
+- Adds OOCL as operator to every ship and creates the missing ones. OOCL-named ships also get a referenced flag.
 - Renames NYK Helios, Hermes and Hercules to OOCL Poland, Egypt and France, and Shanghai Trader to OOCL St. Lawrence. Fixes placeholder and mis-cased labels.
 - Adds or sources IMO, MMSI, call sign, official name, class, tonnage, dimensions, capacity, build year, builder, port of registry and owner, where a source gives them.
 
