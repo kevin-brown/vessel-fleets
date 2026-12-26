@@ -314,7 +314,7 @@ Class societies come from the [IACS vessels-in-class file](https://iacs.org.uk/m
 
 | Register | Ships | High | Medium | Low | Access |
 |---|---|---|---|---|---|
-| ABS | 68 | 10 | 38 | 20 | ABS Record asks for a reCAPTCHA, so you need to open it yourself. |
+| ABS | 58 | 0 | 38 | 20 | ABS Record asks for a reCAPTCHA, so you need to open it yourself. |
 | Lloyd's Register | 9 | 2 | 4 | 3 | Not tried yet. |
 | Bureau Veritas | 7 | 0 | 6 | 1 | Refused my requests; open it yourself. |
 
@@ -322,16 +322,6 @@ Class societies come from the [IACS vessels-in-class file](https://iacs.org.uk/m
 
 | Priority | Ship | IMO | Missing | VF only |
 |---|---|---|---|---|
-| High | OOCL Piraeus | 9908097 | draught, builder | DWT, length, beam |
-| High | OOCL Portugal | 9922615 | draught, builder | DWT, length, beam |
-| High | OOCL Sweden | 9922603 | draught, builder | DWT, length, beam |
-| High | OOCL Texas | 9329552 | draught, builder | DWT, length, beam |
-| High | OOCL Tokyo | 9310238 | draught, builder | DWT, length, beam |
-| High | OOCL Turkiye | 9908138 | draught, builder | DWT, length, beam |
-| High | OOCL Valencia | 9922598 | draught, builder | DWT, length, beam |
-| High | OOCL Veracruz | 9979266 | draught | GT, DWT, length, beam |
-| High | OOCL Zeebrugge | 9908140 | draught, builder | DWT, length, beam |
-| High | OOCL Zhoushan | 9332195 | draught, builder | DWT, length, beam |
 | Medium | Inferro (dual class) | 9825415 | GT, DWT, length, beam, draught, build date, builder, port | – |
 | Medium | Integra | 9730854 | GT, DWT, length, beam, draught, build date, builder, port | – |
 | Medium | Pride C | 9978640 | GT, DWT, length, beam, draught, build date, builder, port | – |
@@ -417,10 +407,10 @@ Class societies come from the [IACS vessels-in-class file](https://iacs.org.uk/m
 
 ## Register pulls done on 26 December 2026
 
-49 ships: 19 from DNV, 4 from China Classification Society, and your records for 15 ABS, 8 ClassNK, 2 Korean Register and 1 RINA. The statements are in `next_quickstatements.txt`, which has not been run.
+59 ships: 19 from DNV, 4 from China Classification Society, and your records for 25 ABS, 8 ClassNK, 2 Korean Register and 1 RINA. The statements are in `next_quickstatements.txt`, which has not been run.
 
 - ClassNK and Korean Register references cite the register search page, as I have no per-ship address. RINA cites your Leonardo Info link, which I could not open from here.
-- CCS gives a mean draught, so no draught was taken from it. Nor from ABS for Chennai, Seattle, Bremerhaven (none shown), Rotterdam, Southampton or Hamburg (moulded and scantling draughts differ).
+- CCS gives a mean draught, so no draught was taken from it. Nor from ABS for Chennai, Seattle, Bremerhaven or Veracruz (none shown), or for Rotterdam, Southampton, Hamburg, Tokyo or Texas (moulded and scantling draughts do not both show the same figure).
 - ABS references cite the ABS Record front page with the class number, as I have no per-ship address.
 - No builder was added where I found no Wikidata item for the yard.
 - Flags, call signs and ports that differ from a register are ended with an unknown date.
@@ -442,14 +432,15 @@ Class societies come from the [IACS vessels-in-class file](https://iacs.org.uk/m
 | Protostar N | Protostar | 9360257 |
 | Glen Canyon Bridge | Glen Canyon | 9302097 |
 | Spil Nirmala | Nirmala | 9367803 |
-| ALS Vesta | Vesta | 9525950 |
-| Bardu | GSL Maren | 9504592 |
-
+| ALS
 ### VesselFinder values replaced
 
 | Ship | Field | Was (VesselFinder) | Register |
 |---|---|---|---|
 | OOCL Wisdom | length | 399 | 399.99 |
+| OOCL Southampton | deadweight | 105400 | 105317 |
+| OOCL Tokyo | deadweight | 105423 | 105066 |
+9.99 |
 | OOCL Southampton | deadweight | 105400 | 105317 |
 
 ### Register differs from a referenced value (left alone)
@@ -490,3 +481,5 @@ Class societies come from the [IACS vessels-in-class file](https://iacs.org.uk/m
 | OOCL Southampton | 9310240 | gross tonnage | 89097 | 89705 |
 | OOCL Atlanta | 9285005 | gross tonnage | 89010 | 89501 |
 | OOCL Hamburg | 9252008 | gross tonnage | 89097 | 89588 |
+| OOCL Tokyo | 9310238 | gross tonnage | 89010 | 89705 |
+| OOCL Zeebrugge | 9908140 | length | 399, 399 | 399.99 |
