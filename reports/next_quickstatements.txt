@@ -10,11 +10,15 @@ LAST|P8047|Q1014|S854|"https://www.hapag-lloyd.com/en/services-information/cargo
 LAST|P532|Q3748|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/vessel/humboldt-express.html"|S1476|en:"Humboldt Express (Hapag-Lloyd)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2317|"5LPH8"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/vessel/humboldt-express.html"|S1476|en:"Humboldt Express (Hapag-Lloyd)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"636093271"|S854|"https://www.vesselfinder.com/vessels/details/9938444"|S1476|en:"VesselFinder: HUMBOLDT EXPRESS (IMO 9938444)"|S813|+2026-12-26T00:00:00Z/11
-LAST|P571|+2024-00-00T00:00:00Z/9|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/vessel/humboldt-express.html"|S1476|en:"Humboldt Express (Hapag-Lloyd)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|124012|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/vessel/humboldt-express.html"|S1476|en:"Humboldt Express (Hapag-Lloyd)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P4519|140994U191118|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/vessel/humboldt-express.html"|S1476|en:"Humboldt Express (Hapag-Lloyd)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2043|335U11573|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/vessel/humboldt-express.html"|S1476|en:"Humboldt Express (Hapag-Lloyd)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2261|51U11573|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/vessel/humboldt-express.html"|S1476|en:"Humboldt Express (Hapag-Lloyd)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q131565008|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"Bureau Veritas Register: Humboldt Express (IMO 9938444)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"0213003"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"Bureau Veritas Register: Humboldt Express (IMO 9938444)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P571|+2024-03-04T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"Bureau Veritas Register: Humboldt Express (IMO 9938444)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2790|70215|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"Bureau Veritas Register: Humboldt Express (IMO 9938444)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|16U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"Bureau Veritas Register: Humboldt Express (IMO 9938444)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Lmul|"Iquique Express"
 LAST|Len|"Iquique Express"
@@ -27,11 +31,15 @@ LAST|P8047|Q1014|S854|"https://www.hapag-lloyd.com/en/services-information/cargo
 LAST|P532|Q3748|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/vessel/iquique-express.html"|S1476|en:"Iquique Express (Hapag-Lloyd)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2317|"5LQD5"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/vessel/iquique-express.html"|S1476|en:"Iquique Express (Hapag-Lloyd)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"636093285"|S854|"https://www.vesselfinder.com/vessels/details/9938456"|S1476|en:"VesselFinder: IQUIQUE EXPRESS (IMO 9938456)"|S813|+2026-12-26T00:00:00Z/11
-LAST|P571|+2024-00-00T00:00:00Z/9|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/vessel/iquique-express.html"|S1476|en:"Iquique Express (Hapag-Lloyd)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|124012|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/vessel/iquique-express.html"|S1476|en:"Iquique Express (Hapag-Lloyd)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P4519|140930U191118|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/vessel/iquique-express.html"|S1476|en:"Iquique Express (Hapag-Lloyd)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2043|335U11573|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/vessel/iquique-express.html"|S1476|en:"Iquique Express (Hapag-Lloyd)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2261|51U11573|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/vessel/iquique-express.html"|S1476|en:"Iquique Express (Hapag-Lloyd)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q131565008|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"Bureau Veritas Register: Iquique Express (IMO 9938456)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"0213004"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"Bureau Veritas Register: Iquique Express (IMO 9938456)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P571|+2024-05-30T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"Bureau Veritas Register: Iquique Express (IMO 9938456)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2790|70215|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"Bureau Veritas Register: Iquique Express (IMO 9938456)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|16U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"Bureau Veritas Register: Iquique Express (IMO 9938456)"|S813|+2026-12-26T00:00:00Z/11
 Q52344838|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/vessel/duesseldorf-express.html"|S1476|en:"Düsseldorf Express (Hapag-Lloyd)"|S813|+2026-12-26T00:00:00Z/11
 Q52344838|P587|"211262480"|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9143556"|S1476|en:"VesselFinder: DUESSELDORF EXPRESS (IMO 9143556)"|S813|+2026-12-26T00:00:00Z/11
 Q52344838|P587|"310768000"|S854|"https://www.vesselfinder.com/vessels/details/9143556"|S1476|en:"VesselFinder: DUESSELDORF EXPRESS (IMO 9143556)"|S813|+2026-12-26T00:00:00Z/11
@@ -170,3 +178,64 @@ Q84262004|P532|Q8646|P582|somevalue|S854|"https://www.krs.co.kr/Eng/Exclusive/Sh
 Q84262004|P532|Q3748|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx?F_ClassNo=0900101&F_IMONo=9434943"|S1476|en:"Korean Register: Puerto Limon Express (IMO 9434943)"|S813|+2026-12-26T00:00:00Z/11
 Q84262004|P2790|12743|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx?F_ClassNo=0900101&F_IMONo=9434943"|S1476|en:"Korean Register: Puerto Limon Express (IMO 9434943)"|S813|+2026-12-26T00:00:00Z/11
 Q84262004|P2261|30.2U11573|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_View.aspx?F_ClassNo=0900101&F_IMONo=9434943"|S1476|en:"Korean Register: Puerto Limon Express (IMO 9434943)"|S813|+2026-12-26T00:00:00Z/11
+Q143116097|P532|Q3748|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: Buenaventura Express (IMO 9932488)"|S813|+2026-12-26T00:00:00Z/11
+Q143116097|P176|Q489251|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: Buenaventura Express (IMO 9932488)"|S813|+2026-12-26T00:00:00Z/11
+Q143116097|P617|"8104"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: Buenaventura Express (IMO 9932488)"|S813|+2026-12-26T00:00:00Z/11
+Q143116097|P571|+2023-06-20T00:00:00Z/11|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: Buenaventura Express (IMO 9932488)"|S813|+2026-12-26T00:00:00Z/11
+Q143116097|P1093|123560|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: Buenaventura Express (IMO 9932488)"|S813|+2026-12-26T00:00:00Z/11
+Q143116097|P2790|78883|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: Buenaventura Express (IMO 9932488)"|S813|+2026-12-26T00:00:00Z/11
+Q143116097|P4519|142411U191118|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: Buenaventura Express (IMO 9932488)"|S813|+2026-12-26T00:00:00Z/11
+Q143116097|P2043|335.12U11573|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: Buenaventura Express (IMO 9932488)"|S813|+2026-12-26T00:00:00Z/11
+Q143116097|P2261|51U11573|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: Buenaventura Express (IMO 9932488)"|S813|+2026-12-26T00:00:00Z/11
+Q143116097|P2262|16.022U11573|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: Buenaventura Express (IMO 9932488)"|S813|+2026-12-26T00:00:00Z/11
+Q143116133|P532|Q3748|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: Manzanillo Express (IMO 9520039)"|S813|+2026-12-26T00:00:00Z/11
+Q143116133|P176|Q489251|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: Manzanillo Express (IMO 9520039)"|S813|+2026-12-26T00:00:00Z/11
+Q143116133|P617|"8071"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: Manzanillo Express (IMO 9520039)"|S813|+2026-12-26T00:00:00Z/11
+Q143116133|P571|+2022-10-12T00:00:00Z/11|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: Manzanillo Express (IMO 9520039)"|S813|+2026-12-26T00:00:00Z/11
+Q143116133|P1093|123560|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: Manzanillo Express (IMO 9520039)"|S813|+2026-12-26T00:00:00Z/11
+Q143116133|P2790|78883|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: Manzanillo Express (IMO 9520039)"|S813|+2026-12-26T00:00:00Z/11
+Q143116133|P4519|142411U191118|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: Manzanillo Express (IMO 9520039)"|S813|+2026-12-26T00:00:00Z/11
+Q143116133|P2043|335.12U11573|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: Manzanillo Express (IMO 9520039)"|S813|+2026-12-26T00:00:00Z/11
+Q143116133|P2261|51U11573|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: Manzanillo Express (IMO 9520039)"|S813|+2026-12-26T00:00:00Z/11
+Q143116133|P2262|16.022U11573|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: Manzanillo Express (IMO 9520039)"|S813|+2026-12-26T00:00:00Z/11
+Q83632035|P2790|28667|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: Dimitra C (IMO 9250995)"|S813|+2026-12-26T00:00:00Z/11
+Q83632035|P4519|74453U191118|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: Dimitra C (IMO 9250995)"|S813|+2026-12-26T00:00:00Z/11
+Q83632035|P2261|40U11573|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: Dimitra C (IMO 9250995)"|S813|+2026-12-26T00:00:00Z/11
+Q83632204|P617|"N-179"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: FOS Express (IMO 9348699)"|S813|+2026-12-26T00:00:00Z/11
+Q83632204|P2790|31705|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: FOS Express (IMO 9348699)"|S813|+2026-12-26T00:00:00Z/11
+Q83632204|P4519|68579U191118|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: FOS Express (IMO 9348699)"|S813|+2026-12-26T00:00:00Z/11
+Q83632204|P2261|32.2U11573|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: FOS Express (IMO 9348699)"|S813|+2026-12-26T00:00:00Z/11
+Q117024656|P532|Q334|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: Port Kelang Express (IMO 9294874)"|S813|+2026-12-26T00:00:00Z/11
+Q117024656|P617|"838"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: Port Kelang Express (IMO 9294874)"|S813|+2026-12-26T00:00:00Z/11
+Q117024656|P2790|19177|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: Port Kelang Express (IMO 9294874)"|S813|+2026-12-26T00:00:00Z/11
+Q117024656|P2261|32.2U11573|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: Port Kelang Express (IMO 9294874)"|S813|+2026-12-26T00:00:00Z/11
+Q117024656|P2262|12.52U11573|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: Port Kelang Express (IMO 9294874)"|S813|+2026-12-26T00:00:00Z/11
+Q117023857|P532|Q23800|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: Savannah (IMO 9250971)"|S813|+2026-12-26T00:00:00Z/11
+Q117023857|P2790|28667|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: Savannah (IMO 9250971)"|S813|+2026-12-26T00:00:00Z/11
+Q117023857|P2261|40U11573|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: Savannah (IMO 9250971)"|S813|+2026-12-26T00:00:00Z/11
+Q117023857|P2262|14.042U11573|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: Savannah (IMO 9250971)"|S813|+2026-12-26T00:00:00Z/11
+Q84264543|P617|"N-178"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: Seattle Express (IMO 9348687)"|S813|+2026-12-26T00:00:00Z/11
+Q84264543|P2790|31705|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: Seattle Express (IMO 9348687)"|S813|+2026-12-26T00:00:00Z/11
+Q84264543|P2261|32.2U11573|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: Seattle Express (IMO 9348687)"|S813|+2026-12-26T00:00:00Z/11
+Q143116239|P532|Q12919|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"Bureau Veritas Register: Irenes Reward (IMO 9964168)"|S813|+2026-12-26T00:00:00Z/11
+Q143116239|P176|Q626585|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"Bureau Veritas Register: Irenes Reward (IMO 9964168)"|S813|+2026-12-26T00:00:00Z/11
+Q143116239|P617|"4235"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"Bureau Veritas Register: Irenes Reward (IMO 9964168)"|S813|+2026-12-26T00:00:00Z/11
+Q143116239|P571|+2024-08-30T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"Bureau Veritas Register: Irenes Reward (IMO 9964168)"|S813|+2026-12-26T00:00:00Z/11
+Q143116239|P1093|30221|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"Bureau Veritas Register: Irenes Reward (IMO 9964168)"|S813|+2026-12-26T00:00:00Z/11
+Q143116239|P2790|12606|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"Bureau Veritas Register: Irenes Reward (IMO 9964168)"|S813|+2026-12-26T00:00:00Z/11
+Q143116239|P4519|38412U191118|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"Bureau Veritas Register: Irenes Reward (IMO 9964168)"|S813|+2026-12-26T00:00:00Z/11
+Q143116239|P2043|185.97U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"Bureau Veritas Register: Irenes Reward (IMO 9964168)"|S813|+2026-12-26T00:00:00Z/11
+Q143116239|P2261|35U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"Bureau Veritas Register: Irenes Reward (IMO 9964168)"|S813|+2026-12-26T00:00:00Z/11
+Q143116239|P2262|11U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"Bureau Veritas Register: Irenes Reward (IMO 9964168)"|S813|+2026-12-26T00:00:00Z/11
+Q83632144|P532|Q3748|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"Bureau Veritas Register: Algeciras Express (IMO 9227015)"|S813|+2026-12-26T00:00:00Z/11
+Q83632144|P617|"1347"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"Bureau Veritas Register: Algeciras Express (IMO 9227015)"|S813|+2026-12-26T00:00:00Z/11
+Q83632144|P2790|24458|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"Bureau Veritas Register: Algeciras Express (IMO 9227015)"|S813|+2026-12-26T00:00:00Z/11
+Q83632144|P4519|50789U191118|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"Bureau Veritas Register: Algeciras Express (IMO 9227015)"|S813|+2026-12-26T00:00:00Z/11
+Q83632144|P2261|32.25U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"Bureau Veritas Register: Algeciras Express (IMO 9227015)"|S813|+2026-12-26T00:00:00Z/11
+Q83648786|P2790|14769|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"Bureau Veritas Register: Irenes Remedy (IMO 9315850)"|S813|+2026-12-26T00:00:00Z/11
+Q83648786|P4519|39382U191118|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"Bureau Veritas Register: Irenes Remedy (IMO 9315850)"|S813|+2026-12-26T00:00:00Z/11
+Q83648786|P2261|30U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"Bureau Veritas Register: Irenes Remedy (IMO 9315850)"|S813|+2026-12-26T00:00:00Z/11
+Q105767025|P2790|24217|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"Bureau Veritas Register: Ionikos (IMO 9397614)"|S813|+2026-12-26T00:00:00Z/11
+Q105767025|P2261|32.2U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"Bureau Veritas Register: Ionikos (IMO 9397614)"|S813|+2026-12-26T00:00:00Z/11
+Q84262229|P617|"S438"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"Bureau Veritas Register: Maliakos (IMO 9464247)"|S813|+2026-12-26T00:00:00Z/11
+Q84262229|P2261|32.2U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"Bureau Veritas Register: Maliakos (IMO 9464247)"|S813|+2026-12-26T00:00:00Z/11

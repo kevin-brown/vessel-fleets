@@ -4,13 +4,14 @@ Batches 91461, 91688 and 92298 ran and verified. `data/wikidata/hapag_lloyd.csv`
 
 The company says it had 301 container ships on 30 September 2026. Its pages name 282.
 
-## Next batch: `next_quickstatements.txt` (172 lines)
+## Next batch: `next_quickstatements.txt` (241 lines)
 
 - Creates Humboldt Express (IMO 9938444) and Iquique Express (9938456).
 - Adds Hapag-Lloyd as operator of Düsseldorf Express (9143556), with its new MMSI and owner.
 - Adds DNV register particulars to DNV-classed ships that lacked them.
 - Adds RINA register particulars (your screenshots and links) to Little Concert, Marti Link, Colombia Express, Costa Rica Express, Nicaragua Express, Panama Express and Czech, and replaces the old home ports of Marti Link and Czech.
 - Adds Korean Register particulars (your screenshots) to Long Beach, Santa Marta and Puerto Limon Express, and replaces their old home ports. Long Beach Express cites the register's search page, as its own page address is not known.
+- Adds ClassNK particulars (your screenshots) to 7 ships and Bureau Veritas particulars to 7, including Humboldt and Iquique Express. These cite each register's search page.
 
 After it runs, the list should have 282 ships: every name on the fleet pages.
 
@@ -32,7 +33,7 @@ Name and flag history (https://www.equasis.org) would date the renames and refla
 
 Class societies come from the IACS "Vessels in Class" file of 17 December 2026 (https://iacs.org.uk/membership/vessels-in-class), which covers all 282 ships. "Missing" means not yet on Wikidata. Each table is in priority order: most fields missing first, with builder, deadweight and gross tonnage ahead of beam.
 
-**91 ships need a pull from a register other than DNV.** The IACS search links each society's register.
+**77 ships need a pull from a register other than DNV.** The IACS search links each society's register.
 
 ### Lloyd's Register (44)
 
@@ -120,30 +121,11 @@ Class societies come from the IACS "Vessels in Class" file of 17 December 2026 (
 | TW Poorna | 9391672 | beam |
 | W Kampala | 9215311 | beam |
 
-### Bureau Veritas (8)
+### Bureau Veritas (1)
 
 | Ship | IMO | Missing |
 |---|---|---|
-| Irenes Reward | 9964168 | builder, year, GT, DWT, length, beam |
-| Algeciras Express | 9227015 | DWT, beam |
 | Chennai Express | 9306158 | DWT, beam |
-| Irenes Remedy | 9315850 | DWT, beam |
-| Humboldt Express | 9938444 | builder |
-| Iquique Express | 9938456 | builder |
-| Ionikos | 9397614 | beam |
-| Maliakos | 9464247 | beam |
-
-### ClassNK (7)
-
-| Ship | IMO | Missing |
-|---|---|---|
-| Buenaventura Express | 9932488 | builder, year, GT, DWT, length, beam |
-| Manzanillo Express | 9520039 | builder, year, GT, DWT, length, beam |
-| Dimitra C | 9250995 | DWT, beam |
-| FOS Express | 9348699 | DWT, beam |
-| Port Kelang Express | 9294874 | beam |
-| Savannah | 9250971 | beam |
-| Seattle Express | 9348687 | beam |
 
 ### DNV
 
@@ -153,6 +135,9 @@ The DNV data is in the next batch. Still unfilled:
 - Builder, where the yard has no clear Wikidata match or DNV names none: Ipios (CSC Jiangdong Shipyard), Arica Express (Shanghai Jiangnan Changxing Heavy Industry Co., Ltd.), Mombasa Express (Shanghai Jiangnan Changxing Heavy Industry Co., Ltd.), Dachan Bay Express (Shanghai Shipyard Co., Ltd.), Jakarta Express (no yard given), Merkur Fjord (Shanghai Shipyard Co., Ltd.).
 
 ## Gaps
+
+- **Chennai Express** (9306158): IACS lists it as Bureau Veritas class, but you found no Bureau Veritas record.
+- **Humboldt Express deadweight:** the batch keeps the company page's 140,994 t; Bureau Veritas has 139,550 t.
 
 - **RINA draughts are not used:** several look wrong (24.8 m for Czech). Marti Link has no builder, as RINA calls the yard unknown.
 
