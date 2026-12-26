@@ -31,6 +31,8 @@ Q83489190|P729|+1995-00-00T00:00:00Z/9|S854|"https://www.hkexnews.hk/listedco/li
 Q83489190|P127|Q7102304|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q83641557|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q83641557|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|!S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/201351"|S1476|en:"ITU MARS ship station: OOCL ASIA"|S813|+2026-12-25T00:00:00Z/11
+-STATEMENT|Q83641557$09E403FC-4FE5-4472-8F08-42A023E380AF
+Q83641557|P2043|322.97U11573|S854|"https://www.hafen-hamburg.de/de/schiffe"|S813|+2020-01-23T00:00:00Z/11|!S854|"https://www.vesselfinder.com/vessels/details/9300790"|S1476|en:"OOCL Asia, IMO 9300790 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
 Q83641557|P587|"477105600"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/201351"|S1476|en:"ITU MARS ship station: OOCL ASIA"|S813|+2026-12-25T00:00:00Z/11
 Q83641557|P2317|"VRBQ6"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/201351"|S1476|en:"ITU MARS ship station: OOCL ASIA"|S813|+2026-12-25T00:00:00Z/11
 Q83641557|P4519|105530U191118|S854|"https://www.vesselfinder.com/vessels/details/9300790"|S1476|en:"OOCL Asia, IMO 9300790 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
@@ -153,6 +155,8 @@ Q105767813|Lpap|"OOCL Brisbane"
 Q105767813|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q105767813|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|!S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/304237"|S1476|en:"ITU MARS ship station: OOCL BRISBANE"|S813|+2026-12-25T00:00:00Z/11
 Q105767813|P1448|en:"OOCL Brisbane"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+-STATEMENT|Q105767813$F4572702-E16A-4967-B508-A9079B07A741
+Q105767813|P2043|260.05U11573|S854|"https://www.vesselfinder.com/vessels/details/9445502"|S1476|en:"OOCL Brisbane, IMO 9445502 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
 Q105767813|P458|"9445502"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/304237"|S1476|en:"ITU MARS ship station: OOCL BRISBANE"|S813|+2026-12-25T00:00:00Z/11
 Q105767813|P587|"477541100"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/304237"|S1476|en:"ITU MARS ship station: OOCL BRISBANE"|S813|+2026-12-25T00:00:00Z/11
 Q105767813|P2317|"VRFJ6"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/304237"|S1476|en:"ITU MARS ship station: OOCL BRISBANE"|S813|+2026-12-25T00:00:00Z/11
@@ -188,6 +192,8 @@ Q83632017|P127|Q7102304|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2
 Q83632017|P31|Q17210|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q52342595|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q52342595|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|!S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/90555"|S1476|en:"ITU MARS ship station: OOCL CALIFORNIA"|S813|+2026-12-25T00:00:00Z/11
+-STATEMENT|Q52342595$C716E489-4652-4021-B02E-56FFB13BFFE9
+Q52342595|P2043|276.02U11573|S854|"https://www.hafen-hamburg.de/de/schiffe"|S813|+2020-01-23T00:00:00Z/11|!S854|"https://www.vesselfinder.com/vessels/details/9102289"|S1476|en:"OOCL California, IMO 9102289 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
 Q52342595|P587|"477704000"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/90555"|S1476|en:"ITU MARS ship station: OOCL CALIFORNIA"|S813|+2026-12-25T00:00:00Z/11
 Q52342595|P2317|"VRWC8"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/90555"|S1476|en:"ITU MARS ship station: OOCL CALIFORNIA"|S813|+2026-12-25T00:00:00Z/11
 Q52342595|P4519|67765U191118|S854|"https://www.vesselfinder.com/vessels/details/9102289"|S1476|en:"OOCL California, IMO 9102289 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
@@ -258,6 +264,8 @@ LAST|P1083|5920|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422
 LAST|P729|+2024-00-00T00:00:00Z/9|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q52347756|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q52347756|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|!S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/94476"|S1476|en:"ITU MARS ship station: OOCL CHICAGO"|S813|+2026-12-25T00:00:00Z/11
+-STATEMENT|Q52347756$121DC29F-D928-492E-B982-F552E246869E
+Q52347756|P2043|277.35U11573|S854|"https://www.vesselfinder.com/vessels/details/9199270"|S1476|en:"OOCL Chicago, IMO 9199270 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
 Q52347756|P587|"477825000"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/94476"|S1476|en:"ITU MARS ship station: OOCL CHICAGO"|S813|+2026-12-25T00:00:00Z/11
 Q52347756|P2317|"VRWQ2"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/94476"|S1476|en:"ITU MARS ship station: OOCL CHICAGO"|S813|+2026-12-25T00:00:00Z/11
 Q52347756|P4519|67278U191118|S854|"https://www.vesselfinder.com/vessels/details/9199270"|S1476|en:"OOCL Chicago, IMO 9199270 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
@@ -346,11 +354,11 @@ LAST|P458|"1094163"|S854|"https://vesselregister.dnv.com/vesselregister/details/
 LAST|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0923/2026092300558.pdf"|S1476|en:"Orient Overseas (International) Limited Interim Report 2026"|S813|+2026-12-25T00:00:00Z/11|!S854|"https://vesselregister.dnv.com/vesselregister/details/115171"|S1476|en:"DNV Vessel Register: OOCL ECUADOR (IMO 1094163)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P8047|Q8646|S854|"https://vesselregister.dnv.com/vesselregister/details/115171"|S1476|en:"DNV Vessel Register: OOCL ECUADOR (IMO 1094163)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"OOCL Ecuador"|S854|"https://vesselregister.dnv.com/vesselregister/details/115171"|S1476|en:"DNV Vessel Register: OOCL ECUADOR (IMO 1094163)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2043|335.051U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/115171"|S1476|en:"DNV Vessel Register: OOCL ECUADOR (IMO 1094163)"|S813|+2026-12-25T00:00:00Z/11|!S854|"https://www.vesselfinder.com/vessels/details/1094163"|S1476|en:"OOCL Ecuador, IMO 1094163 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
 LAST|P587|"477298800"|S854|"https://www.vesselfinder.com/vessels/details/1094163"|S1476|en:"OOCL Ecuador, IMO 1094163 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
 LAST|P2317|"VRYS8"|S854|"https://vesselregister.dnv.com/vesselregister/details/115171"|S1476|en:"DNV Vessel Register: OOCL ECUADOR (IMO 1094163)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P1093|146123|S854|"https://vesselregister.dnv.com/vesselregister/details/115171"|S1476|en:"DNV Vessel Register: OOCL ECUADOR (IMO 1094163)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P4519|168984U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/115171"|S1476|en:"DNV Vessel Register: OOCL ECUADOR (IMO 1094163)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P2043|335.051U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/115171"|S1476|en:"DNV Vessel Register: OOCL ECUADOR (IMO 1094163)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P2049|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/115171"|S1476|en:"DNV Vessel Register: OOCL ECUADOR (IMO 1094163)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P2262|17U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/115171"|S1476|en:"DNV Vessel Register: OOCL ECUADOR (IMO 1094163)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P571|+2026-11-10T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/115171"|S1476|en:"DNV Vessel Register: OOCL ECUADOR (IMO 1094163)"|S813|+2026-12-25T00:00:00Z/11
@@ -364,6 +372,8 @@ Q52380463|Aen|"NYK Hermes"
 Q52380463|Ade|"NYK Hermes"
 Q52380463|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q52380463|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|!S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/675328"|S1476|en:"ITU MARS ship station: OOCL EGYPT"|S813|+2026-12-25T00:00:00Z/11
+-STATEMENT|Q52380463$1B6BDDE2-1996-408D-80BD-81506E5D3BE9
+Q52380463|P2043|366.47U11573|S854|"https://www.vesselfinder.com/vessels/details/9622631"|S1476|en:"OOCL Egypt, IMO 9622631 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
 Q52380463|P587|"477832500"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/675328"|S1476|en:"ITU MARS ship station: OOCL EGYPT"|S813|+2026-12-25T00:00:00Z/11
 Q52380463|P2317|"VRLZ3"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/675328"|S1476|en:"ITU MARS ship station: OOCL EGYPT"|S813|+2026-12-25T00:00:00Z/11
 Q52380463|P4519|144179U191118|S854|"https://www.vesselfinder.com/vessels/details/9622631"|S1476|en:"OOCL Egypt, IMO 9622631 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
@@ -373,11 +383,12 @@ Q52380463|P729|+2013-00-00T00:00:00Z/9|S854|"https://www.hkexnews.hk/listedco/li
 Q52375039|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|!S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q52375039|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|!S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/177876"|S1476|en:"ITU MARS ship station: OOCL EUROPE"|S813|+2026-12-25T00:00:00Z/11
 Q52375039|P1448|en:"OOCL Europe"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+-STATEMENT|Q52375039$D06E52DE-A5BB-4C72-8FD0-00DA99B169C6
+Q52375039|P2043|322.97U11573|S854|"https://www.vesselfinder.com/vessels/details/9300805"|S1476|en:"OOCL Europe, IMO 9300805 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
 Q52375039|P458|"9300805"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/177876"|S1476|en:"ITU MARS ship station: OOCL EUROPE"|S813|+2026-12-25T00:00:00Z/11
 Q52375039|P587|"477214700"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/177876"|S1476|en:"ITU MARS ship station: OOCL EUROPE"|S813|+2026-12-25T00:00:00Z/11
 Q52375039|P2317|"VRBX7"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/177876"|S1476|en:"ITU MARS ship station: OOCL EUROPE"|S813|+2026-12-25T00:00:00Z/11
 Q52375039|P4519|105545U191118|S854|"https://www.vesselfinder.com/vessels/details/9300805"|S1476|en:"OOCL Europe, IMO 9300805 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
-Q52375039|P2043|323U11573|S854|"https://www.vesselfinder.com/vessels/details/9300805"|S1476|en:"OOCL Europe, IMO 9300805 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
 Q52375039|P2049|42.8U11573|S854|"https://www.vesselfinder.com/vessels/details/9300805"|S1476|en:"OOCL Europe, IMO 9300805 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
 Q52375039|P1083|8063|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q52375039|P729|+2006-00-00T00:00:00Z/9|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
@@ -428,6 +439,8 @@ Q52380453|Aen|"NYK Hercules"
 Q52380453|Ade|"NYK Hercules"
 Q52380453|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|!S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q52380453|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|!S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/674750"|S1476|en:"ITU MARS ship station: OOCL FRANCE"|S813|+2026-12-25T00:00:00Z/11
+-STATEMENT|Q52380453$C3616660-659C-420A-8072-9D88903F18AE
+Q52380453|P2043|366.47U11573|S854|"https://www.hafen-hamburg.de/de/schiffe"|S813|+2020-01-23T00:00:00Z/11|!S854|"https://www.vesselfinder.com/vessels/details/9622617"|S1476|en:"OOCL France, IMO 9622617 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
 Q52380453|P587|"477222700"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/674750"|S1476|en:"ITU MARS ship station: OOCL FRANCE"|S813|+2026-12-25T00:00:00Z/11
 Q52380453|P2317|"VRLQ4"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/674750"|S1476|en:"ITU MARS ship station: OOCL FRANCE"|S813|+2026-12-25T00:00:00Z/11
 Q52380453|P4519|144044U191118|S854|"https://www.vesselfinder.com/vessels/details/9622617"|S1476|en:"OOCL France, IMO 9622617 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
@@ -473,6 +486,8 @@ Q41715153|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/20
 Q41715153|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|!S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/908935"|S1476|en:"ITU MARS ship station: OOCL GERMANY"|S813|+2026-12-25T00:00:00Z/11
 Q41715153|P1448|en:"OOCL Germany"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 -STATEMENT|Q41715153$5B89734B-1810-4D13-AE92-2D94E779E43E
+-STATEMENT|Q41715153$8C8749B0-A815-49CD-9207-96E0D2A354AC
+Q41715153|P2043|399.87U11573|S854|"https://www.vesselfinder.com/vessels/details/9776183"|S1476|en:"OOCL Germany, IMO 9776183 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
 Q41715153|P2317|"VRQS3"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/908935"|S1476|en:"ITU MARS ship station: OOCL GERMANY"|S813|+2026-12-25T00:00:00Z/11
 Q41715153|P1093|210890|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/908935"|S1476|en:"ITU MARS ship station: OOCL GERMANY"|S813|+2026-12-25T00:00:00Z/11
 Q41715153|P4519|191688U191118|S854|"https://www.vesselfinder.com/vessels/details/9776183"|S1476|en:"OOCL Germany, IMO 9776183 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
@@ -488,18 +503,20 @@ LAST|P458|"9986336"|S854|"https://vesselregister.dnv.com/vesselregister/details/
 LAST|P137|Q727161|S854|"https://www.hellenicshippingnews.com/oocl-names-oocl-grace-its-second-24000-teu-methanol-dual%E2%80%91fuel-container-vessel/"|S1476|en:"OOCL Names OOCL Grace, Its Second 24,000 TEU Methanol Dual-Fuel Container Vessel"|S577|+2026-09-01T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|!S854|"https://vesselregister.dnv.com/vesselregister/details/47366"|S1476|en:"DNV Vessel Register: OOCL GRACE (IMO 9986336)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P8047|Q8646|S854|"https://vesselregister.dnv.com/vesselregister/details/47366"|S1476|en:"DNV Vessel Register: OOCL GRACE (IMO 9986336)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"OOCL Grace"|S854|"https://vesselregister.dnv.com/vesselregister/details/47366"|S1476|en:"DNV Vessel Register: OOCL GRACE (IMO 9986336)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2049|61.3U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/47366"|S1476|en:"DNV Vessel Register: OOCL GRACE (IMO 9986336)"|S813|+2026-12-25T00:00:00Z/11|!S854|"https://www.vesselfinder.com/vessels/details/9986336"|S1476|en:"OOCL Grace, IMO 9986336 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
 LAST|P587|"477251800"|S854|"https://www.vesselfinder.com/vessels/details/9986336"|S1476|en:"OOCL Grace, IMO 9986336 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
 LAST|P2317|"VRXW7"|S854|"https://vesselregister.dnv.com/vesselregister/details/47366"|S1476|en:"DNV Vessel Register: OOCL GRACE (IMO 9986336)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P1093|234361|S854|"https://vesselregister.dnv.com/vesselregister/details/47366"|S1476|en:"DNV Vessel Register: OOCL GRACE (IMO 9986336)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P4519|224985U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/47366"|S1476|en:"DNV Vessel Register: OOCL GRACE (IMO 9986336)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P2043|399.99U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/47366"|S1476|en:"DNV Vessel Register: OOCL GRACE (IMO 9986336)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P2049|61.3U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/47366"|S1476|en:"DNV Vessel Register: OOCL GRACE (IMO 9986336)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P2262|14.5U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/47366"|S1476|en:"DNV Vessel Register: OOCL GRACE (IMO 9986336)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P571|+2026-10-13T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/47366"|S1476|en:"DNV Vessel Register: OOCL GRACE (IMO 9986336)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P532|Q8646|S854|"https://vesselregister.dnv.com/vesselregister/details/47366"|S1476|en:"DNV Vessel Register: OOCL GRACE (IMO 9986336)"|S813|+2026-12-25T00:00:00Z/11
 Q52378330|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|!S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q52378330|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|!S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/332762"|S1476|en:"ITU MARS ship station: OOCL GUANGZHOU"|S813|+2026-12-25T00:00:00Z/11
 Q52378330|P1448|en:"OOCL Guangzhou"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+-STATEMENT|Q52378330$068642A5-3196-4DBC-B481-5E91E455076B
+Q52378330|P2043|260.05U11573|S854|"https://www.vesselfinder.com/vessels/details/9404869"|S1476|en:"OOCL Guangzhou, IMO 9404869 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
 Q52378330|P458|"9404869"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/332762"|S1476|en:"ITU MARS ship station: OOCL GUANGZHOU"|S813|+2026-12-25T00:00:00Z/11
 Q52378330|P587|"477738700"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/332762"|S1476|en:"ITU MARS ship station: OOCL GUANGZHOU"|S813|+2026-12-25T00:00:00Z/11
 Q52378330|P2317|"VRGO6"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/332762"|S1476|en:"ITU MARS ship station: OOCL GUANGZHOU"|S813|+2026-12-25T00:00:00Z/11
@@ -513,11 +530,12 @@ Q52378330|P127|Q7102304|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2
 Q52378330|P31|Q17210|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q83489967|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q83489967|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|!S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/142402"|S1476|en:"ITU MARS ship station: OOCL HAMBURG"|S813|+2026-12-25T00:00:00Z/11
+-STATEMENT|Q83489967$A4FE52F6-616F-4C67-823E-7D18B7C1E965
+Q83489967|P2043|322.97U11573|S854|"https://www.vesselfinder.com/vessels/details/9252008"|S1476|en:"OOCL Hamburg, IMO 9252008 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
 Q83489967|P587|"477702000"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/142402"|S1476|en:"ITU MARS ship station: OOCL HAMBURG"|S813|+2026-12-25T00:00:00Z/11
 Q83489967|P2317|"VRZK9"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/142402"|S1476|en:"ITU MARS ship station: OOCL HAMBURG"|S813|+2026-12-25T00:00:00Z/11
 Q83489967|P1093|89097|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/142402"|S1476|en:"ITU MARS ship station: OOCL HAMBURG"|S813|+2026-12-25T00:00:00Z/11
 Q83489967|P4519|105445U191118|S854|"https://www.vesselfinder.com/vessels/details/9252008"|S1476|en:"OOCL Hamburg, IMO 9252008 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
-Q83489967|P2043|323U11573|S854|"https://www.vesselfinder.com/vessels/details/9252008"|S1476|en:"OOCL Hamburg, IMO 9252008 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
 Q83489967|P2049|42.8U11573|S854|"https://www.vesselfinder.com/vessels/details/9252008"|S1476|en:"OOCL Hamburg, IMO 9252008 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
 Q83489967|P1083|8063|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q83489967|P729|+2004-00-00T00:00:00Z/9|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
@@ -671,6 +689,10 @@ Q117108980|Lde|"OOCL Korea"
 Q117108980|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|!S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q117108980|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|!S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/485304"|S1476|en:"ITU MARS ship station: OOCL KOREA"|S813|+2026-12-25T00:00:00Z/11
 Q117108980|P1448|en:"OOCL Korea"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+-STATEMENT|Q117108980$BB1554C3-1F0A-4EA7-8632-658651D29707
+Q117108980|P2043|366.47U11573|S248|Q115433954|S854|"https://www.balticshipping.com/vessel/imo/9627992"|S1476|en:"OOCL KOREA, Container ship, IMO 9627992"|!S854|"https://www.vesselfinder.com/vessels/details/9627992"|S1476|en:"OOCL Korea, IMO 9627992 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
+-STATEMENT|Q117108980$BC2210E7-05BB-4D5C-8CBD-13E6F5AD478E
+Q117108980|P2049|48.2U11573|S248|Q115433954|S854|"https://www.balticshipping.com/vessel/imo/9627992"|S1476|en:"OOCL KOREA, Container ship, IMO 9627992"|!S854|"https://www.vesselfinder.com/vessels/details/9627992"|S1476|en:"OOCL Korea, IMO 9627992 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
 Q117108980|P458|"9627992"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/485304"|S1476|en:"ITU MARS ship station: OOCL KOREA"|S813|+2026-12-25T00:00:00Z/11
 Q117108980|P587|"477293100"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/485304"|S1476|en:"ITU MARS ship station: OOCL KOREA"|S813|+2026-12-25T00:00:00Z/11
 Q117108980|P2317|"VRMX8"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/485304"|S1476|en:"ITU MARS ship station: OOCL KOREA"|S813|+2026-12-25T00:00:00Z/11
@@ -682,6 +704,8 @@ Q117108980|P31|Q17210|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/202
 Q83631367|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q83631367|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|!S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1641838"|S1476|en:"ITU MARS ship station: OOCL KUALA LUMPUR"|S813|+2026-12-25T00:00:00Z/11
 Q83631367|P8047|Q334|P582|somevalue|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+-STATEMENT|Q83631367$EF7FECE2-56BB-453C-B208-4B03B226C7A8
+Q83631367|P2043|280.54U11573|S854|"https://www.hafen-hamburg.de/de/schiffe"|S813|+2020-01-23T00:00:00Z/11|!S854|"https://www.vesselfinder.com/vessels/details/9367176"|S1476|en:"OOCL Kuala Lumpur, IMO 9367176 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
 Q83631367|P587|"477793900"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1641838"|S1476|en:"ITU MARS ship station: OOCL KUALA LUMPUR"|S813|+2026-12-25T00:00:00Z/11
 Q83631367|P2317|"9V7671"|P582|somevalue|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1641838"|S1476|en:"ITU MARS ship station: OOCL KUALA LUMPUR"|S813|+2026-12-25T00:00:00Z/11
 Q83631367|P2317|"VRUO9"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1641838"|S1476|en:"ITU MARS ship station: OOCL KUALA LUMPUR"|S813|+2026-12-25T00:00:00Z/11
@@ -828,10 +852,12 @@ Q84262517|P532|Q8646|S854|"https://vesselregister.dnv.com/vesselregister/details
 Q84262517|P31|Q17210|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q52352799|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|!S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|!S854|"https://vesselregister.dnv.com/vesselregister/details/23823"|S1476|en:"DNV Vessel Register: OOCL MONTREAL (IMO 9253739)"|S813|+2026-12-25T00:00:00Z/11
 Q52352799|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|!S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/134877"|S1476|en:"ITU MARS ship station: OOCL MONTREAL"|S813|+2026-12-25T00:00:00Z/11
+-STATEMENT|Q52352799$DA7A8B90-D669-4E0C-99E1-296491E1CA8D
+Q52352799|P2043|293.993U11573|S854|"https://www.hafen-hamburg.de/de/schiffe"|S813|+2020-01-23T00:00:00Z/11|!S854|"https://vesselregister.dnv.com/vesselregister/details/23823"|S1476|en:"DNV Vessel Register: OOCL MONTREAL (IMO 9253739)"|S813|+2026-12-25T00:00:00Z/11|!S854|"https://www.vesselfinder.com/vessels/details/9253739"|S1476|en:"OOCL Montreal, IMO 9253739 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
+Q52352799|P2049|32.267U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/23823"|S1476|en:"DNV Vessel Register: OOCL MONTREAL (IMO 9253739)"|S813|+2026-12-25T00:00:00Z/11|!S854|"https://www.vesselfinder.com/vessels/details/9253739"|S1476|en:"OOCL Montreal, IMO 9253739 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
 Q52352799|P587|"477321000"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/134877"|S1476|en:"ITU MARS ship station: OOCL MONTREAL"|S813|+2026-12-25T00:00:00Z/11
 Q52352799|P2317|"VRYO3"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/134877"|S1476|en:"ITU MARS ship station: OOCL MONTREAL"|S813|+2026-12-25T00:00:00Z/11
 Q52352799|P4519|47840U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/23823"|S1476|en:"DNV Vessel Register: OOCL MONTREAL (IMO 9253739)"|S813|+2026-12-25T00:00:00Z/11
-Q52352799|P2049|32.267U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/23823"|S1476|en:"DNV Vessel Register: OOCL MONTREAL (IMO 9253739)"|S813|+2026-12-25T00:00:00Z/11
 Q52352799|P1083|4402|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q52352799|P729|+2003-00-00T00:00:00Z/9|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q52352799|P176|Q497860|S854|"https://vesselregister.dnv.com/vesselregister/details/23823"|S1476|en:"DNV Vessel Register: OOCL MONTREAL (IMO 9253739)"|S813|+2026-12-25T00:00:00Z/11
@@ -871,6 +897,8 @@ Q105767814|Lmul|"OOCL New Zealand"
 Q105767814|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q105767814|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|!S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/314652"|S1476|en:"ITU MARS ship station: OOCL NEW ZEALAND"|S813|+2026-12-25T00:00:00Z/11
 Q105767814|P1448|en:"OOCL New Zealand"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+-STATEMENT|Q105767814$9D126E78-99A0-4252-BBA9-E40C94449508
+Q105767814|P2043|260.05U11573|S854|"https://www.vesselfinder.com/vessels/details/9445514"|S1476|en:"OOCL New Zealand, IMO 9445514 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
 Q105767814|P458|"9445514"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/314652"|S1476|en:"ITU MARS ship station: OOCL NEW ZEALAND"|S813|+2026-12-25T00:00:00Z/11
 Q105767814|P587|"477612200"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/314652"|S1476|en:"ITU MARS ship station: OOCL NEW ZEALAND"|S813|+2026-12-25T00:00:00Z/11
 Q105767814|P2317|"VRFS2"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/314652"|S1476|en:"ITU MARS ship station: OOCL NEW ZEALAND"|S813|+2026-12-25T00:00:00Z/11
@@ -884,6 +912,8 @@ Q105767814|P31|Q17210|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/202
 Q83632100|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q83632100|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|!S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/276200"|S1476|en:"ITU MARS ship station: OOCL NORFOLK"|S813|+2026-12-25T00:00:00Z/11
 -STATEMENT|Q83632100$6A7F23D6-3E93-43D5-9AB9-0F00D45101A6
+-STATEMENT|Q83632100$76EDD618-CF4D-4448-9DE6-BC1A095E98F5
+Q83632100|P2043|260.05U11573|S854|"https://www.hafen-hamburg.de/de/schiffe"|S813|+2020-01-23T00:00:00Z/11|!S854|"https://www.vesselfinder.com/vessels/details/9440045"|S1476|en:"OOCL Norfolk, IMO 9440045 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
 Q83632100|P587|"477189700"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/276200"|S1476|en:"ITU MARS ship station: OOCL NORFOLK"|S813|+2026-12-25T00:00:00Z/11
 Q83632100|P2317|"VREX4"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/276200"|S1476|en:"ITU MARS ship station: OOCL NORFOLK"|S813|+2026-12-25T00:00:00Z/11
 Q83632100|P4519|50489U191118|S854|"https://www.vesselfinder.com/vessels/details/9440045"|S1476|en:"OOCL Norfolk, IMO 9440045 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
@@ -909,6 +939,8 @@ Q83642445|P31|Q17210|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026
 Q52377396|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q52377396|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|!S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/251846"|S1476|en:"ITU MARS ship station: OOCL PANAMA"|S813|+2026-12-25T00:00:00Z/11
 Q52377396|P1448|en:"OOCL Panama"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+-STATEMENT|Q52377396$EF2EC164-C0AA-4D1A-AD2B-BCA177811A63
+Q52377396|P2043|260.05U11573|S854|"https://www.vesselfinder.com/vessels/details/9355769"|S1476|en:"OOCL Panama, IMO 9355769 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
 Q52377396|P458|"9355769"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/251846"|S1476|en:"ITU MARS ship station: OOCL PANAMA"|S813|+2026-12-25T00:00:00Z/11
 Q52377396|P587|"477056600"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/251846"|S1476|en:"ITU MARS ship station: OOCL PANAMA"|S813|+2026-12-25T00:00:00Z/11
 Q52377396|P2317|"VRDU8"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/251846"|S1476|en:"ITU MARS ship station: OOCL PANAMA"|S813|+2026-12-25T00:00:00Z/11
@@ -927,11 +959,11 @@ LAST|P458|"1094175"|S854|"https://vesselregister.dnv.com/vesselregister/details/
 LAST|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0923/2026092300558.pdf"|S1476|en:"Orient Overseas (International) Limited Interim Report 2026"|S813|+2026-12-25T00:00:00Z/11|!S854|"https://vesselregister.dnv.com/vesselregister/details/115172"|S1476|en:"DNV Vessel Register: OOCL PERU (IMO 1094175)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P8047|Q8646|S854|"https://vesselregister.dnv.com/vesselregister/details/115172"|S1476|en:"DNV Vessel Register: OOCL PERU (IMO 1094175)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"OOCL Peru"|S854|"https://vesselregister.dnv.com/vesselregister/details/115172"|S1476|en:"DNV Vessel Register: OOCL PERU (IMO 1094175)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2043|335.051U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/115172"|S1476|en:"DNV Vessel Register: OOCL PERU (IMO 1094175)"|S813|+2026-12-25T00:00:00Z/11|!S854|"https://www.vesselfinder.com/vessels/details/1094175"|S1476|en:"OOCL Peru, IMO 1094175 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
 LAST|P587|"477295300"|S854|"https://www.vesselfinder.com/vessels/details/1094175"|S1476|en:"OOCL Peru, IMO 1094175 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
 LAST|P2317|"VRYF9"|S854|"https://vesselregister.dnv.com/vesselregister/details/115172"|S1476|en:"DNV Vessel Register: OOCL PERU (IMO 1094175)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P1093|146123|S854|"https://vesselregister.dnv.com/vesselregister/details/115172"|S1476|en:"DNV Vessel Register: OOCL PERU (IMO 1094175)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P4519|169132U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/115172"|S1476|en:"DNV Vessel Register: OOCL PERU (IMO 1094175)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P2043|335.051U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/115172"|S1476|en:"DNV Vessel Register: OOCL PERU (IMO 1094175)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P2049|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/115172"|S1476|en:"DNV Vessel Register: OOCL PERU (IMO 1094175)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P2262|17U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/115172"|S1476|en:"DNV Vessel Register: OOCL PERU (IMO 1094175)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P571|+2026-10-08T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/115172"|S1476|en:"DNV Vessel Register: OOCL PERU (IMO 1094175)"|S813|+2026-12-25T00:00:00Z/11
@@ -963,6 +995,8 @@ Q52380442|Aen|"NYK Helios"
 Q52380442|Ade|"NYK Helios"
 Q52380442|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q52380442|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|!S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/661736"|S1476|en:"ITU MARS ship station: OOCL POLAND"|S813|+2026-12-25T00:00:00Z/11
+-STATEMENT|Q52380442$3DEE1129-6F81-49C8-9263-6EE271EA9CAF
+Q52380442|P2043|366.47U11573|S854|"https://www.vesselfinder.com/vessels/details/9622588"|S1476|en:"OOCL Poland, IMO 9622588 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
 Q52380442|P587|"477182200"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/661736"|S1476|en:"ITU MARS ship station: OOCL POLAND"|S813|+2026-12-25T00:00:00Z/11
 Q52380442|P2317|"VRLJ2"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/661736"|S1476|en:"ITU MARS ship station: OOCL POLAND"|S813|+2026-12-25T00:00:00Z/11
 Q52380442|P4519|144342U191118|S854|"https://www.vesselfinder.com/vessels/details/9622588"|S1476|en:"OOCL Poland, IMO 9622588 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
@@ -1005,6 +1039,7 @@ LAST|P729|+2004-00-00T00:00:00Z/9|S854|"https://www.hkexnews.hk/listedco/listcon
 LAST|P127|Q7102304|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q52347747|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q52347747|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|!S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/314285"|S1476|en:"ITU MARS ship station: OOCL SAN FRANCISCO"|S813|+2026-12-25T00:00:00Z/11
+-STATEMENT|Q52347747$D3DC7D0A-4556-4BCA-9EE1-D1DE4F712AD8
 Q52347747|P587|"477806000"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/314285"|S1476|en:"ITU MARS ship station: OOCL SAN FRANCISCO"|S813|+2026-12-25T00:00:00Z/11
 Q52347747|P2317|"VRWN4"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/314285"|S1476|en:"ITU MARS ship station: OOCL SAN FRANCISCO"|S813|+2026-12-25T00:00:00Z/11
 Q52347747|P4519|67286U191118|S854|"https://www.vesselfinder.com/vessels/details/9199268"|S1476|en:"OOCL San Francisco, IMO 9199268 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
@@ -1065,6 +1100,7 @@ Q84265884|Lmul|"OOCL Shanghai"
 Q84265884|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|!S854|"https://vesselregister.dnv.com/vesselregister/details/G94307"|S1476|en:"DNV Vessel Register: OOCL SHANGHAI (IMO 9198111)"|S813|+2026-12-25T00:00:00Z/11
 Q84265884|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|!S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/401255"|S1476|en:"ITU MARS ship station: OOCL SHANGHAI"|S813|+2026-12-25T00:00:00Z/11
 Q84265884|P1448|en:"OOCL Shanghai"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q84265884|P2049|40.35U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G94307"|S1476|en:"DNV Vessel Register: OOCL SHANGHAI (IMO 9198111)"|S813|+2026-12-25T00:00:00Z/11|!S854|"https://www.vesselfinder.com/vessels/details/9198111"|S1476|en:"OOCL Shanghai, IMO 9198111 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
 Q84265884|P458|"9198111"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/401255"|S1476|en:"ITU MARS ship station: OOCL SHANGHAI"|S813|+2026-12-25T00:00:00Z/11
 Q84265884|P587|"477817400"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/401255"|S1476|en:"ITU MARS ship station: OOCL SHANGHAI"|S813|+2026-12-25T00:00:00Z/11
 Q84265884|P2317|"VRJS3"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/401255"|S1476|en:"ITU MARS ship station: OOCL SHANGHAI"|S813|+2026-12-25T00:00:00Z/11
@@ -1080,6 +1116,8 @@ Q84265884|P127|Q7102304|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2
 Q84265884|P31|Q17210|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q52380490|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q52380490|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|!S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/486592"|S1476|en:"ITU MARS ship station: OOCL SINGAPORE"|S813|+2026-12-25T00:00:00Z/11
+-STATEMENT|Q52380490$91A017CD-F7C2-4A4E-8302-85497ADDA5CD
+Q52380490|P2043|366.47U11573|S854|"https://www.vesselfinder.com/vessels/details/9628001"|S1476|en:"OOCL Singapore, IMO 9628001 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
 Q52380490|P587|"477293200"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/486592"|S1476|en:"ITU MARS ship station: OOCL SINGAPORE"|S813|+2026-12-25T00:00:00Z/11
 Q52380490|P2317|"VRMX7"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/486592"|S1476|en:"ITU MARS ship station: OOCL SINGAPORE"|S813|+2026-12-25T00:00:00Z/11
 Q52380490|P4519|144159U191118|S854|"https://www.vesselfinder.com/vessels/details/9628001"|S1476|en:"OOCL Singapore, IMO 9628001 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
@@ -1196,6 +1234,8 @@ Q105764698|Lpap|"OOCL Texas"
 Q105764698|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q105764698|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|!S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/201365"|S1476|en:"ITU MARS ship station: OOCL TEXAS"|S813|+2026-12-25T00:00:00Z/11
 Q105764698|P1448|en:"OOCL Texas"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+-STATEMENT|Q105764698$99975063-4B34-4C09-B547-93593A83CF92
+Q105764698|P2043|260.05U11573|S854|"https://www.vesselfinder.com/vessels/details/9329552"|S1476|en:"OOCL Texas, IMO 9329552 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
 Q105764698|P458|"9329552"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/201365"|S1476|en:"ITU MARS ship station: OOCL TEXAS"|S813|+2026-12-25T00:00:00Z/11
 Q105764698|P587|"477036600"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/201365"|S1476|en:"ITU MARS ship station: OOCL TEXAS"|S813|+2026-12-25T00:00:00Z/11
 Q105764698|P2317|"VRDP4"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/201365"|S1476|en:"ITU MARS ship station: OOCL TEXAS"|S813|+2026-12-25T00:00:00Z/11
@@ -1333,11 +1373,12 @@ LAST|P532|Q8646|S854|"https://www.ccs.org.cn/ccswz/internationalShipDetail?ccsno
 LAST|P127|Q7102304|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q52378770|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q52378770|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|!S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/324662"|S1476|en:"ITU MARS ship station: OOCL WASHINGTON"|S813|+2026-12-25T00:00:00Z/11
+-STATEMENT|Q52378770$6744654B-B042-42E1-847C-C8C4CD645CFC
+Q52378770|P2043|322.97U11573|S854|"https://www.vesselfinder.com/vessels/details/9417256"|S1476|en:"OOCL Washington, IMO 9417256 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
 Q52378770|P587|"477617600"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/324662"|S1476|en:"ITU MARS ship station: OOCL WASHINGTON"|S813|+2026-12-25T00:00:00Z/11
 Q52378770|P2317|"VRFU9"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/324662"|S1476|en:"ITU MARS ship station: OOCL WASHINGTON"|S813|+2026-12-25T00:00:00Z/11
 Q52378770|P1093|89010|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/324662"|S1476|en:"ITU MARS ship station: OOCL WASHINGTON"|S813|+2026-12-25T00:00:00Z/11
 Q52378770|P4519|105358U191118|S854|"https://www.vesselfinder.com/vessels/details/9417256"|S1476|en:"OOCL Washington, IMO 9417256 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
-Q52378770|P2043|323U11573|S854|"https://www.vesselfinder.com/vessels/details/9417256"|S1476|en:"OOCL Washington, IMO 9417256 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
 Q52378770|P2049|42.8U11573|S854|"https://www.vesselfinder.com/vessels/details/9417256"|S1476|en:"OOCL Washington, IMO 9417256 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
 Q52378770|P1083|8063|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q52378770|P729|+2010-00-00T00:00:00Z/9|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
@@ -1391,12 +1432,13 @@ Q105764801|Lpap|"OOCL Zhoushan"
 Q105764801|P137|Q727161|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q105764801|P8047|Q8646|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|!S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/314284"|S1476|en:"ITU MARS ship station: OOCL ZHOUSHAN"|S813|+2026-12-25T00:00:00Z/11
 Q105764801|P1448|en:"OOCL Zhoushan"|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+-STATEMENT|Q105764801$21320A7F-0A7C-4A0F-8999-BC05541760F4
+Q105764801|P2043|263.23U11573|S854|"https://www.vesselfinder.com/vessels/details/9332195"|S1476|en:"OOCL Zhoushan, IMO 9332195 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
 Q105764801|P458|"9332195"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/314284"|S1476|en:"ITU MARS ship station: OOCL ZHOUSHAN"|S813|+2026-12-25T00:00:00Z/11
 Q105764801|P587|"477282300"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/314284"|S1476|en:"ITU MARS ship station: OOCL ZHOUSHAN"|S813|+2026-12-25T00:00:00Z/11
 Q105764801|P2317|"VRCB4"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/314284"|S1476|en:"ITU MARS ship station: OOCL ZHOUSHAN"|S813|+2026-12-25T00:00:00Z/11
 Q105764801|P1093|41479|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/314284"|S1476|en:"ITU MARS ship station: OOCL ZHOUSHAN"|S813|+2026-12-25T00:00:00Z/11
 Q105764801|P4519|52214U191118|S854|"https://www.vesselfinder.com/vessels/details/9332195"|S1476|en:"OOCL Zhoushan, IMO 9332195 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
-Q105764801|P2043|263.2U11573|S854|"https://www.vesselfinder.com/vessels/details/9332195"|S1476|en:"OOCL Zhoushan, IMO 9332195 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
 Q105764801|P2049|32.2U11573|S854|"https://www.vesselfinder.com/vessels/details/9332195"|S1476|en:"OOCL Zhoushan, IMO 9332195 - VesselFinder"|S813|+2026-12-25T00:00:00Z/11
 Q105764801|P1083|4583|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q105764801|P729|+2006-00-00T00:00:00Z/9|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11

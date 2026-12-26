@@ -1,8 +1,8 @@
 # OOCL fleet review, 25 December 2026
 
-`next_quickstatements.txt` covers 159 ships (1612 lines): 97 under OOCL names (72 already on Wikidata, 25 new)
+`next_quickstatements.txt` covers 159 ships (1654 lines): 97 under OOCL names (72 already on Wikidata, 25 new)
 and 62 chartered under other names (47 already on Wikidata, 15 new).
-It passes `lint`, and `preview` shows no failing lines and no new problems. It has not been run.
+`preview` shows no failing lines and no new problems, and `lint` shows no errors and two warnings (moved references that never had a retrieved date). It has not been run.
 
 ## What it does
 
@@ -50,34 +50,20 @@ The existing value was kept and nothing added.
 | OOCL Asia | 9300790 | gross tonnage | 89097 | 89010 (ITU) |
 | OOCL Bangkok | 9627978 | length | 365.5 m | 366.47 (VesselFinder) |
 | OOCL Beijing | 9477878 | gross tonnage | 91563 | 92131 (DNV) |
-| OOCL Brisbane | 9445502 | length | 260 m | 260.05 (VesselFinder) |
 | OOCL Canada | 9477880 | gross tonnage | 91563 | 92131 (DNV) |
 | OOCL Canada | 9477880 | beam | 42.9 m | 42.82 (DNV) |
-| OOCL Egypt | 9622631 | length | 366 m, 365.5 m | 366.47 (VesselFinder) |
 | OOCL Europe | 9300805 | gross tonnage | 89010 | 89097 (ITU) |
-| OOCL France | 9622617 | length | 366 m | 366.47 (VesselFinder) |
 | OOCL Genoa | 9613587 | gross tonnage | 91499 | 92111 (DNV) |
 | OOCL Genoa | 9613587 | beam | 42.9 m | 42.78 (DNV) |
-| OOCL Germany | 9776183 | length | 400 m | 399.87 (VesselFinder) |
-| OOCL Guangzhou | 9404869 | length | 260 m | 260.05 (VesselFinder) |
 | OOCL Ho Chi Minh City | 9613599 | gross tonnage | 91499 | 92111 (DNV) |
 | OOCL Ho Chi Minh City | 9613599 | beam | 42.91 m | 42.8 (DNV) |
-| OOCL Korea | 9627992 | length | 366 m | 366.47 (VesselFinder) |
-| OOCL Korea | 9627992 | beam | 48 m | 48.2 (VesselFinder) |
-| OOCL Kuala Lumpur | 9367176 | length | 281 m | 280.54 (VesselFinder) |
 | OOCL Memphis | 9486075 | beam | 42.91 m | 42.8 (DNV) |
 | OOCL Miami | 9477892 | beam | 42.93 m | 42.81 (DNV) |
-| OOCL New Zealand | 9445514 | length | 260 m | 260.05 (VesselFinder) |
-| OOCL Norfolk | 9440045 | length | 260.1 m | 260.05 (VesselFinder) |
-| OOCL Panama | 9355769 | length | 260 m | 260.05 (VesselFinder) |
-| OOCL Poland | 9622588 | length | 366 m, 365.5 m | 366.47 (VesselFinder) |
 | OOCL Seoul | 9417244 | gross tonnage | 89097 | 89010 (ITU) |
 | OOCL Shanghai | 9198111 | beam | 40.35 m | 40 (DNV) |
-| OOCL Singapore | 9628001 | length | 366 m, 365.5 m | 366.47 (VesselFinder) |
 | OOCL St. Lawrence | 9290414 | beam | 32.3 m | 32.2 (DNV) |
 | OOCL Taipei | 9477907 | gross tonnage | 91499 | 91953 (DNV) |
 | OOCL Taipei | 9477907 | beam | 42.92 m | 42.8 (DNV) |
-| OOCL Texas | 9329552 | length | 260 m | 260.05 (VesselFinder) |
 | OOCL Tokyo | 9310238 | gross tonnage | 89010 | 89097 (ITU) |
 | OOCL Utah | 9486087 | gross tonnage | 91499 | 92111 (DNV) |
 | OOCL Utah | 9486087 | beam | 42.91 m | 42.8 (DNV) |
@@ -97,8 +83,8 @@ Counted after the batch is applied. "Unsourced" means Wikidata has a value with 
 | TEU | 6 | 0 | CCS or other class registers; OOIL annual report for 2026 (due spring 2027) |
 | GT | 0 | 8 | Class registers; Equasis |
 | DWT | 0 | 0 | Class registers (ABS, LR, CCS); Equasis |
-| length | 0 | 7 | Class registers |
-| beam | 0 | 9 | Class registers |
+| length | 0 | 1 | Class registers |
+| beam | 0 | 8 | Class registers |
 | draught | 53 | 3 | Class registers (DNV covers only the ships it classes) |
 | call sign | 0 | 0 | ITU MARS; Equasis |
 | MMSI | 0 | 0 | ITU MARS; Equasis |
@@ -123,7 +109,7 @@ Also missing for every ship: flag start dates and earlier flags (Equasis flag hi
 | OOCL Belgium | 9169419 | Q83609655 | – | builder, port | operator |
 | OOCL Berlin | 9622605 | Q52380450 | – | builder, port | operator |
 | OOCL Bremerhaven | 9979254 | new | draught, builder, owner | – | operator |
-| OOCL Brisbane | 9445502 | Q105767813 | draught | length, builder, port | operator |
+| OOCL Brisbane | 9445502 | Q105767813 | draught | builder, port | operator |
 | OOCL Brussels | 9622590 | Q52380446 | – | builder, port | operator |
 | OOCL Busan | 9329540 | Q83632017 | draught | builder, port | operator |
 | OOCL California | 9102289 | Q52342595 | – | builder, port | operator |
@@ -145,9 +131,9 @@ Also missing for every ship: flag start dates and earlier flags (Equasis flag hi
 | OOCL France | 9622617 | Q52380453 | owner | builder | – |
 | OOCL Gdynia | 9908102 | new | draught, builder | – | – |
 | OOCL Genoa | 9613587 | Q84263855 | – | GT, beam | – |
-| OOCL Germany | 9776183 | Q41715153 | draught, owner | length | – |
+| OOCL Germany | 9776183 | Q41715153 | draught, owner | – | – |
 | OOCL Grace | 9986336 | new | TEU, builder, owner | – | flag |
-| OOCL Guangzhou | 9404869 | Q52378330 | draught | length, builder | – |
+| OOCL Guangzhou | 9404869 | Q52378330 | draught | builder | – |
 | OOCL Hamburg | 9252008 | Q83489967 | draught, port | builder | operator |
 | OOCL Ho Chi Minh City | 9613599 | Q84263857 | – | GT, beam | – |
 | OOCL Hong Kong | 9776171 | Q30095850 | owner | – | – |
@@ -173,10 +159,10 @@ Also missing for every ship: flag start dates and earlier flags (Equasis flag hi
 | OOCL Montreal | 9253739 | Q52352799 | – | – | – |
 | OOCL Nagoya | 9445538 | Q83632158 | – | builder, port | operator |
 | OOCL New York | 9198109 | Q84265883 | – | – | – |
-| OOCL New Zealand | 9445514 | Q105767814 | draught | length, builder, port | operator |
+| OOCL New Zealand | 9445514 | Q105767814 | draught | builder, port | operator |
 | OOCL Norfolk | 9440045 | Q83632100 | port | builder | operator |
 | OOCL Oakland | 9367190 | Q83642445 | draught | builder, port | operator |
-| OOCL Panama | 9355769 | Q52377396 | draught | length, builder, port | operator |
+| OOCL Panama | 9355769 | Q52377396 | draught | builder, port | operator |
 | OOCL Peru | 1094175 | new | TEU, owner | – | flag |
 | OOCL Piraeus | 9908097 | new | draught, builder | – | – |
 | OOCL Poland | 9622588 | Q52380442 | port | builder | operator |
@@ -187,7 +173,7 @@ Also missing for every ship: flag start dates and earlier flags (Equasis flag hi
 | OOCL Scandinavia | 9776212 | Q83642589 | draught | builder | – |
 | OOCL Seattle | 9984431 | new | draught, builder, port, owner | – | operator |
 | OOCL Seoul | 9417244 | Q83631984 | – | builder | – |
-| OOCL Shanghai | 9198111 | Q84265884 | – | beam | – |
+| OOCL Shanghai | 9198111 | Q84265884 | – | – | – |
 | OOCL Singapore | 9628001 | Q52380490 | – | builder, port | operator |
 | OOCL Southampton | 9310240 | new | draught, builder, port | – | operator |
 | OOCL Spain | 9908126 | Q131675012 | builder | draught | – |
@@ -195,7 +181,7 @@ Also missing for every ship: flag start dates and earlier flags (Equasis flag hi
 | OOCL Sunflower | 9949728 | new | draught, builder, port | – | operator |
 | OOCL Sweden | 9922603 | Q141968195 | draught, builder | – | – |
 | OOCL Taipei | 9477907 | Q84262520 | – | GT, beam | – |
-| OOCL Texas | 9329552 | Q105764698 | draught, builder | length, port | operator |
+| OOCL Texas | 9329552 | Q105764698 | draught, builder | port | operator |
 | OOCL Tokyo | 9310238 | Q105333662 | draught, builder | GT, port | operator |
 | OOCL Tulip | 9949754 | new | draught, builder, port | – | operator |
 | OOCL Turkiye | 9908138 | new | draught, builder | – | – |
@@ -286,3 +272,39 @@ Each gets `operator: OOCL` with point in time 31 December 2025, referenced to th
 | Teng Yun He | 9223758 | Q117023007 | – |
 | Xin Bei Lun | 9309966 | Q105321701 | – |
 | Xin Yan Tai | 9304801 | Q105321515 | – |
+
+## Rounding differences merged
+
+Where one figure is another rounded to fewer decimals, the batch keeps the precise one and puts all the references on it, replacing the rounded Wikidata statement. A moved reference may therefore show the rounded figure.
+Figures that differ by more than rounding (some beams and tonnages) are left as they were.
+
+| Ship | Fact | Kept | Rounded figure was from |
+|---|---|---|---|
+| OOCL Asia | length | 322.97 | Wikidata 323 |
+| OOCL Brisbane | length | 260.05 | Wikidata 260 |
+| OOCL California | length | 276.02 | Wikidata 276 |
+| OOCL Chicago | length | 277.35 | Wikidata 277 |
+| OOCL Ecuador | length | 335.051 | VF 335 |
+| OOCL Egypt | length | 366.47 | Wikidata 366 |
+| OOCL Europe | length | 322.97 | Wikidata 323 |
+| OOCL France | length | 366.47 | Wikidata 366 |
+| OOCL Germany | length | 399.87 | Wikidata 400 |
+| OOCL Grace | beam | 61.3 | VF 61 |
+| OOCL Guangzhou | length | 260.05 | Wikidata 260 |
+| OOCL Hamburg | length | 322.97 | Wikidata 323 |
+| OOCL Korea | length | 366.47 | Wikidata 366 |
+| OOCL Korea | beam | 48.2 | Wikidata 48 |
+| OOCL Kuala Lumpur | length | 280.54 | Wikidata 281 |
+| OOCL Montreal | length | 293.993 | Wikidata 294, VF 293.99 |
+| OOCL Montreal | beam | 32.267 | VF 32.27 |
+| OOCL New Zealand | length | 260.05 | Wikidata 260 |
+| OOCL Norfolk | length | 260.05 | Wikidata 260.1 |
+| OOCL Panama | length | 260.05 | Wikidata 260 |
+| OOCL Peru | length | 335.051 | VF 335 |
+| OOCL Poland | length | 366.47 | Wikidata 366 |
+| OOCL San Francisco | length | 277.35 | Wikidata 277 |
+| OOCL Shanghai | beam | 40.35 | DNV 40, VF 40 |
+| OOCL Singapore | length | 366.47 | Wikidata 366 |
+| OOCL Texas | length | 260.05 | Wikidata 260 |
+| OOCL Washington | length | 322.97 | Wikidata 323 |
+| OOCL Zhoushan | length | 263.23 | Wikidata 263.2 |
