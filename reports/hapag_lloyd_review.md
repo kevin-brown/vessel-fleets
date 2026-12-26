@@ -4,11 +4,12 @@ Batches 91461, 91688 and 92298 ran and verified. `data/wikidata/hapag_lloyd.csv`
 
 The company says it had 301 container ships on 30 September 2026. Its pages name 282.
 
-## Next batch: `next_quickstatements.txt` (125 lines)
+## Next batch: `next_quickstatements.txt` (150 lines)
 
 - Creates Humboldt Express (IMO 9938444) and Iquique Express (9938456).
 - Adds Hapag-Lloyd as operator of Düsseldorf Express (9143556), with its new MMSI and owner.
 - Adds DNV register particulars to DNV-classed ships that lacked them.
+- Adds RINA register particulars (your screenshots) to Little Concert, Marti Link, Colombia Express, Costa Rica Express and Czech, and replaces the old home ports of Marti Link and Czech.
 
 After it runs, the list should have 282 ships: every name on the fleet pages.
 
@@ -30,7 +31,7 @@ Name and flag history (https://www.equasis.org) would date the renames and refla
 
 Class societies come from the IACS "Vessels in Class" file of 17 December 2026 (https://iacs.org.uk/membership/vessels-in-class), which covers all 282 ships. "Missing" means not yet on Wikidata. Each table is in priority order: most fields missing first, with builder, deadweight and gross tonnage ahead of beam.
 
-**101 ships need a pull from a register other than DNV.** The IACS search links each society's register.
+**96 ships need a pull from a register other than DNV.** The IACS search links each society's register.
 
 ### Lloyd's Register (44)
 
@@ -143,16 +144,11 @@ Class societies come from the IACS "Vessels in Class" file of 17 December 2026 (
 | Savannah | 9250971 | beam |
 | Seattle Express | 9348687 | beam |
 
-### RINA (7)
+### RINA (2)
 
 | Ship | IMO | Missing |
 |---|---|---|
-| Little Concert | 9958523 | builder, year, GT, DWT, length, beam |
-| Marti Link | 9626259 | builder, beam |
 | Nicaragua Express | 9635676 | DWT, beam |
-| Colombia Express | 9635664 | beam |
-| Costa Rica Express | 9641235 | beam |
-| Czech | 9723241 | beam |
 | Panama Express | 9641223 | beam |
 
 ### Korean Register (3)
@@ -171,6 +167,8 @@ The DNV data is in the next batch. Still unfilled:
 - Builder, where the yard has no clear Wikidata match or DNV names none: Ipios (CSC Jiangdong Shipyard), Arica Express (Shanghai Jiangnan Changxing Heavy Industry Co., Ltd.), Mombasa Express (Shanghai Jiangnan Changxing Heavy Industry Co., Ltd.), Dachan Bay Express (Shanghai Shipyard Co., Ltd.), Jakarta Express (no yard given), Merkur Fjord (Shanghai Shipyard Co., Ltd.).
 
 ## Gaps
+
+- **RINA draughts are not used:** several look wrong (24.8 m for Czech). Marti Link has no builder, as RINA calls the yard unknown.
 
 - **The fleet pages name 282 of the 301 ships.**
 - **The fleet pages lag renames.** They still show Al Dahna, Al Nefud, Al Murabba, Linah, Afif and Tihama.
