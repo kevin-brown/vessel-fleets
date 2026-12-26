@@ -316,7 +316,7 @@ Class societies come from the [IACS vessels-in-class file](https://iacs.org.uk/m
 |---|---|---|---|---|---|
 | ABS | 58 | 0 | 38 | 20 | ABS Record asks for a reCAPTCHA, so you need to open it yourself. |
 | Lloyd's Register | 9 | 2 | 4 | 3 | Not tried yet. |
-| Bureau Veritas | 7 | 0 | 6 | 1 | Not pulled yet: `veristar.com` redirects to `move.bureauveritas.com`, which this environment didn't allow. |
+| Bureau Veritas | 7 | 0 | 6 | 1 | Not pulled: the public search at `marine-offshore.bureauveritas.com/bv-fleet` answered a few searches, then rejected them (HTTP 409). Open each ship's particulars yourself. |
 
 ### ABS
 
