@@ -3,7 +3,7 @@
 ## Where things stand
 - Batches [91465](https://qs-dev.toolforge.org/batch/91465/) and
   [91689](https://qs-dev.toolforge.org/batch/91689/) ran.
-- Next batch: `next_quickstatements.txt` (3295 lines). Not yet run.
+- Next batch: `next_quickstatements.txt` (3300 lines). Not yet run.
 - The main source is now Evergreen Line's vessel particulars pages, which you pasted
   (https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp). They list 199 ships in
   14 classes, matching the overview's totals.
@@ -109,8 +109,10 @@ and is missing from it. Equasis history would show which of the others have left
 and flag are sourced (ClassNK ships and the five ABS ships whose pages you sent).
 - **Ever Magic, Meta, Model and Wise:** operator cited to their ABS Owner tabs, which give Evergreen
   Marine (Asia) as registered owner and no other operating company.
-- **Ever Omni:** its ABS Owner tab names outside owners (San Clemente Shipping and Tokyo Sangyo
-  Kaisha) and no operating company, so it looks chartered and still has no operator reference.
+- **Ever Omni:** ABS and your Equasis pages give San Clemente/Tokyo Sangyo as registered owner,
+  Shoei Kisen as ship and commercial manager and SMTech as ISM manager, with no Evergreen company.
+  It still has no operator reference. A web search found no charter announcement for it, Ever Origin
+  or Ever Outwit.
 - **Ever Pearl and Prima:** operator cited to their ClassNK pages, which give an Evergreen company as
   registered owner and manager. Their builder, Evergreen Shipyard Corp., has no Wikidata item that I
   found, so it is not set.

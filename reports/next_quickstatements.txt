@@ -2938,6 +2938,11 @@ LAST|P176|Q8207464|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|e
 LAST|P617|"S-993"|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER OMNI (IMO 9919498)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P729|+2023-01-16T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER OMNI (IMO 9919498)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"636022523"|S854|"https://www.vesselfinder.com/vessels/details/9919498"|S1476|en:"VesselFinder: EVER OMNI (IMO 9919498)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P587|"636022523"|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: EVER OMNI (IMO 9919498)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q1014|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: EVER OMNI (IMO 9919498)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"5LJF4"|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: EVER OMNI (IMO 9919498)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|27025|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: EVER OMNI (IMO 9919498)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P4519|33541U191118|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: EVER OMNI (IMO 9919498)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Lmul|"Ever Origin"
 LAST|Den|"container ship"
