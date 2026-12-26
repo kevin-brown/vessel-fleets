@@ -287,3 +287,59 @@ Q143116099|P8047|Q334|P582|+2024-08-23T00:00:00Z/11|S854|"https://absrecord.eagl
 Q143116099|P8047|Q1014|P580|+2024-08-23T00:00:00Z/11|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Cat Lai Express (IMO 9555230)"|S813|+2026-12-26T00:00:00Z/11
 Q143116243|P8047|Q709|P582|+2026-02-07T00:00:00Z/11|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Irenes Wisdom (IMO 9953391)"|S813|+2026-12-26T00:00:00Z/11
 Q143116243|P8047|Q229|P580|+2026-02-07T00:00:00Z/11|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Irenes Wisdom (IMO 9953391)"|S813|+2026-12-26T00:00:00Z/11
+Q143116120|P532|Q12919|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Itajai Express (IMO 9520053)"|S813|+2026-12-26T00:00:00Z/11
+Q143116120|P176|Q489251|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Itajai Express (IMO 9520053)"|S813|+2026-12-26T00:00:00Z/11
+Q143116120|P617|"8073"|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Itajai Express (IMO 9520053)"|S813|+2026-12-26T00:00:00Z/11
+Q143116120|P571|+2023-01-10T00:00:00Z/11|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Itajai Express (IMO 9520053)"|S813|+2026-12-26T00:00:00Z/11
+Q143116120|P1093|123560|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Itajai Express (IMO 9520053)"|S813|+2026-12-26T00:00:00Z/11
+Q143116120|P2790|78883|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Itajai Express (IMO 9520053)"|S813|+2026-12-26T00:00:00Z/11
+Q143116120|P4519|142411.3U191118|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Itajai Express (IMO 9520053)"|S813|+2026-12-26T00:00:00Z/11
+Q143116120|P2043|335.12U11573|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Itajai Express (IMO 9520053)"|S813|+2026-12-26T00:00:00Z/11
+Q143116120|P2261|51U11573|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Itajai Express (IMO 9520053)"|S813|+2026-12-26T00:00:00Z/11
+Q143002464|P532|Q1055|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Montevideo Express (IMO 9520041)"|S813|+2026-12-26T00:00:00Z/11
+Q143002464|P176|Q489251|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Montevideo Express (IMO 9520041)"|S813|+2026-12-26T00:00:00Z/11
+Q143002464|P617|"8072"|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Montevideo Express (IMO 9520041)"|S813|+2026-12-26T00:00:00Z/11
+Q143002464|P571|+2022-11-29T00:00:00Z/11|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Montevideo Express (IMO 9520041)"|S813|+2026-12-26T00:00:00Z/11
+Q143002464|P1093|123560|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Montevideo Express (IMO 9520041)"|S813|+2026-12-26T00:00:00Z/11
+Q143002464|P2790|78883|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Montevideo Express (IMO 9520041)"|S813|+2026-12-26T00:00:00Z/11
+Q143002464|P4519|142411.3U191118|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Montevideo Express (IMO 9520041)"|S813|+2026-12-26T00:00:00Z/11
+Q143002464|P2043|335.12U11573|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Montevideo Express (IMO 9520041)"|S813|+2026-12-26T00:00:00Z/11
+Q143002464|P2261|51U11573|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Montevideo Express (IMO 9520041)"|S813|+2026-12-26T00:00:00Z/11
+Q143002463|P532|Q1055|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Rio de Janeiro Express (IMO 9508902)"|S813|+2026-12-26T00:00:00Z/11
+Q143002463|P176|Q489251|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Rio de Janeiro Express (IMO 9508902)"|S813|+2026-12-26T00:00:00Z/11
+Q143002463|P617|"8070"|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Rio de Janeiro Express (IMO 9508902)"|S813|+2026-12-26T00:00:00Z/11
+Q143002463|P571|+2022-07-28T00:00:00Z/11|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Rio de Janeiro Express (IMO 9508902)"|S813|+2026-12-26T00:00:00Z/11
+Q143002463|P1093|123560|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Rio de Janeiro Express (IMO 9508902)"|S813|+2026-12-26T00:00:00Z/11
+Q143002463|P2790|78883|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Rio de Janeiro Express (IMO 9508902)"|S813|+2026-12-26T00:00:00Z/11
+Q143002463|P4519|142411.3U191118|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Rio de Janeiro Express (IMO 9508902)"|S813|+2026-12-26T00:00:00Z/11
+Q143002463|P2043|335.12U11573|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Rio de Janeiro Express (IMO 9508902)"|S813|+2026-12-26T00:00:00Z/11
+Q143002463|P2261|51U11573|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Rio de Janeiro Express (IMO 9508902)"|S813|+2026-12-26T00:00:00Z/11
+Q120162505|P532|Q1055|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Buenos Aires Express (IMO 9932476)"|S813|+2026-12-26T00:00:00Z/11
+Q120162505|P176|Q489251|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Buenos Aires Express (IMO 9932476)"|S813|+2026-12-26T00:00:00Z/11
+Q120162505|P617|"8103"|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Buenos Aires Express (IMO 9932476)"|S813|+2026-12-26T00:00:00Z/11
+Q120162505|P571|+2023-03-15T00:00:00Z/11|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Buenos Aires Express (IMO 9932476)"|S813|+2026-12-26T00:00:00Z/11
+Q120162505|P1093|123560|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Buenos Aires Express (IMO 9932476)"|S813|+2026-12-26T00:00:00Z/11
+Q120162505|P2790|78883|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Buenos Aires Express (IMO 9932476)"|S813|+2026-12-26T00:00:00Z/11
+Q120162505|P4519|142411.3U191118|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Buenos Aires Express (IMO 9932476)"|S813|+2026-12-26T00:00:00Z/11
+Q120162505|P2043|335.12U11573|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Buenos Aires Express (IMO 9932476)"|S813|+2026-12-26T00:00:00Z/11
+Q120162505|P2261|51U11573|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Buenos Aires Express (IMO 9932476)"|S813|+2026-12-26T00:00:00Z/11
+Q143116250|P532|Q3748|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Little Emma (IMO 9980356)"|S813|+2026-12-26T00:00:00Z/11
+Q143116250|P176|Q107072485|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Little Emma (IMO 9980356)"|S813|+2026-12-26T00:00:00Z/11
+Q143116250|P617|"YZJ2015-2187"|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Little Emma (IMO 9980356)"|S813|+2026-12-26T00:00:00Z/11
+Q143116250|P571|+2023-10-16T00:00:00Z/11|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Little Emma (IMO 9980356)"|S813|+2026-12-26T00:00:00Z/11
+Q143116250|P1093|19129|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Little Emma (IMO 9980356)"|S813|+2026-12-26T00:00:00Z/11
+Q143116250|P2790|8093|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Little Emma (IMO 9980356)"|S813|+2026-12-26T00:00:00Z/11
+Q143116250|P4519|24230.65U191118|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Little Emma (IMO 9980356)"|S813|+2026-12-26T00:00:00Z/11
+Q143116250|P2043|171.9U11573|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Little Emma (IMO 9980356)"|S813|+2026-12-26T00:00:00Z/11
+Q143116250|P2261|28.4U11573|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Little Emma (IMO 9980356)"|S813|+2026-12-26T00:00:00Z/11
+Q143116253|P532|Q3748|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Little Grace (IMO 9555228)"|S813|+2026-12-26T00:00:00Z/11
+Q143116253|P176|Q107072485|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Little Grace (IMO 9555228)"|S813|+2026-12-26T00:00:00Z/11
+Q143116253|P617|"YZJ2015-2075"|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Little Grace (IMO 9555228)"|S813|+2026-12-26T00:00:00Z/11
+Q143116253|P571|+2022-09-30T00:00:00Z/11|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Little Grace (IMO 9555228)"|S813|+2026-12-26T00:00:00Z/11
+Q143116253|P1093|18848|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Little Grace (IMO 9555228)"|S813|+2026-12-26T00:00:00Z/11
+Q143116253|P2790|8093|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Little Grace (IMO 9555228)"|S813|+2026-12-26T00:00:00Z/11
+Q143116253|P4519|24471.4U191118|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Little Grace (IMO 9555228)"|S813|+2026-12-26T00:00:00Z/11
+Q143116253|P2043|171.9U11573|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Little Grace (IMO 9555228)"|S813|+2026-12-26T00:00:00Z/11
+Q143116253|P2261|28.4U11573|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Little Grace (IMO 9555228)"|S813|+2026-12-26T00:00:00Z/11
+Q143116253|P8047|Q334|P582|+2025-04-10T00:00:00Z/11|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Little Grace (IMO 9555228)"|S813|+2026-12-26T00:00:00Z/11
+Q143116253|P8047|Q1014|P580|+2025-04-10T00:00:00Z/11|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Little Grace (IMO 9555228)"|S813|+2026-12-26T00:00:00Z/11

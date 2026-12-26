@@ -4,7 +4,7 @@ Batches 91461, 91688 and 92298 ran and verified. `data/wikidata/hapag_lloyd.csv`
 
 The company says it had 301 container ships on 30 September 2026. Its pages name 282.
 
-## Next batch: `next_quickstatements.txt` (289 lines)
+## Next batch: `next_quickstatements.txt` (345 lines)
 
 - Creates Humboldt Express (IMO 9938444) and Iquique Express (9938456).
 - Adds Hapag-Lloyd as operator of Düsseldorf Express (9143556), with its new MMSI and owner.
@@ -13,6 +13,7 @@ The company says it had 301 container ships on 30 September 2026. Its pages name
 - Adds Korean Register particulars (your screenshots) to Long Beach, Santa Marta and Puerto Limon Express, and replaces their old home ports. Long Beach Express cites the register's search page, as its own page address is not known.
 - Adds ClassNK particulars (your screenshots) to 7 ships and Bureau Veritas particulars to 7, including Humboldt and Iquique Express. These cite each register's search page.
 - Adds ABS Record particulars (your screenshots) to Acastos, Cat Lai Express, Green Bay, Irenes Rule and Irenes Wisdom, with dated reflaggings for Cat Lai Express (Singapore to Liberia, 23 August 2024) and Irenes Wisdom (Marshall Islands to Cyprus, 7 February 2026).
+- Adds ABS Record particulars to Itajai, Montevideo, Rio de Janeiro and Buenos Aires Express, Little Emma and Little Grace, with Little Grace reflagged from Singapore to Liberia on 10 April 2025.
 
 After it runs, the list should have 282 ships: every name on the fleet pages.
 
@@ -34,7 +35,7 @@ Name and flag history (https://www.equasis.org) would date the renames and refla
 
 Class societies come from the IACS "Vessels in Class" file of 17 December 2026 (https://iacs.org.uk/membership/vessels-in-class), which covers all 282 ships. "Missing" means not yet on Wikidata. Each table is in priority order: most fields missing first, with builder, deadweight and gross tonnage ahead of beam.
 
-**72 ships need a pull from a register other than DNV.** The IACS search links each society's register.
+**66 ships need a pull from a register other than DNV.** The IACS search links each society's register.
 
 ### Lloyd's Register (44)
 
@@ -85,16 +86,10 @@ Class societies come from the IACS "Vessels in Class" file of 17 December 2026 (
 | Potomac Express | 9349526 | beam |
 | Tema Express | 9238765 | beam |
 
-### ABS (27)
+### ABS (21)
 
 | Ship | IMO | Missing |
 |---|---|---|
-| Itajai Express | 9520053 | builder, year, GT, DWT, length, beam |
-| Little Emma | 9980356 | builder, year, GT, DWT, length, beam |
-| Little Grace | 9555228 | builder, year, GT, DWT, length, beam |
-| Montevideo Express | 9520041 | builder, year, GT, DWT, length, beam |
-| Rio de Janeiro Express | 9508902 | builder, year, GT, DWT, length, beam |
-| Buenos Aires Express | 9932476 | year, GT, DWT, length, beam |
 | Velika | 9243162 | GT, DWT, beam |
 | AS Cypria | 9315812 | DWT, beam |
 | Antibes Express | 9243186 | DWT, beam |
@@ -131,6 +126,9 @@ The DNV data is in the next batch. Still unfilled:
 - Builder, where the yard has no clear Wikidata match or DNV names none: Ipios (CSC Jiangdong Shipyard), Arica Express (Shanghai Jiangnan Changxing Heavy Industry Co., Ltd.), Mombasa Express (Shanghai Jiangnan Changxing Heavy Industry Co., Ltd.), Dachan Bay Express (Shanghai Shipyard Co., Ltd.), Jakarta Express (no yard given), Merkur Fjord (Shanghai Shipyard Co., Ltd.).
 
 ## Gaps
+
+- **Little Grace** (9555228): ABS history suggests an earlier name, A Goryu, but the entry is undated beyond 2015 and EU MRV has no record, so it is not added.
+- **Cat Lai Express** (9555230): registered gross tonnage was hidden in the ABS screenshot.
 
 - **Chennai Express** (9306158): IACS lists it as Bureau Veritas class, but you found no Bureau Veritas record.
 - **Humboldt Express deadweight:** the batch keeps the company page's 140,994 t; Bureau Veritas has 139,550 t.
