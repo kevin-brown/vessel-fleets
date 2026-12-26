@@ -7,16 +7,18 @@
 - `one.csv` on `main` (pulled 25 December) has all 184. Its flags differ from ONE's list only on the four ships under Judgement calls; ONE Orinoco and Parana have none. It shows China for the three Seaspan ships, where Gard shows Singapore.
 
 ## Batch 3 (`next_quickstatements.txt`)
-219 lines. It passes lint and preview. Run it once.
+352 lines. It passes lint and preview. Run it once.
 
 - **MMSI and call signs:** from VesselFinder, fetched at one request every 10 seconds. MMSI coverage goes from 47 ships to 179. Each value matches the ship's flag number range.
 - **This departs from the fleet-review rule** that ship trackers are leads, not references. Delete the lines citing vesselfinder.com if you would rather keep to it.
 - **Flag to Singapore:** Seaspan Osprey, Falcon, Harrier (VesselFinder and Gard; China ends), ONE Orinoco and Parana (VesselFinder and ONE's list).
-- **Not written:** VesselFinder shows another flag than Wikidata for MOL Earnest, ONE Hawk, ONE Treasure, ONE Ibis and ONE Crane (Liberia, against Panama) and ONE Cosmos (Singapore, against Panama). Check these on a register.
+- **Not written:** VesselFinder shows another flag than Wikidata for ONE Hawk, ONE Treasure, ONE Ibis and ONE Crane (Liberia, against Panama) and ONE Cosmos (Singapore, against Panama). Check these on a register.
 - **Renames to settle:** Osprey is Sao Paulo Express (VesselFinder, Gard), Harrier is Espirito Santo Express (VesselFinder, Gard) and Falcon is Parana Express (VesselFinder, EU MRV 2025). No names or operators are changed yet.
 - VesselFinder's dimensions are rounded, so none are used.
 
 Batch 3 also tidies three names: drops ONE Theseus's duplicate official name (its Yang Ming reference moves to the other), the 2010 start date on "Mol Charisma", and MOL Courage's "Mol Courage".
+
+Batch 3 also carries ClassNK screenshots for Swan River, Athens, Bai Chay and Bangkok Bridge, ONE George Washington, Madrid, Presence and Daniella, MOL Earnest and NYK Rigel. MOL Earnest moves from Panama to Liberia. Gross tonnage is replaced on George Washington, Madrid, Presence and Daniella; deadweight on Madrid, Daniella, Bangkok Bridge and Rigel; length on Madrid (365 to 365.94 m).
 
 ## What batch 91691 changed
 
@@ -38,7 +40,7 @@ Batch 3 also tidies three names: drops ONE Theseus's duplicate official name (it
 - ClassNK's TEU also differs on ONE Owl (14,026) and Los Andes, Arica and Callao Bridge (2,450 against 2,527).
 - TEU is left as ONE lists it. ClassNK differs slightly on ONE Munchen (13,894), MOL Endowment (4,803) and ONE Helsinki (8,930).
 - Call signs and MMSIs are ended on the strength of their number range. The reference attached shows the current flag, not the old number's end.
-- Kept Panama or left alone despite ONE's list (`one_flag_differences.csv`): MOL Earnest (9333840), ONE Hawk (9741413) and ONE Treasure (9773222) have Panama certificates. ONE Cosmos (9388340) has a Singapore certificate of October 2025, but US Coast Guard shows Hong Kong in January 2026.
+- Kept Panama or left alone despite ONE's list (`one_flag_differences.csv`): ONE Hawk (9741413) and ONE Treasure (9773222) have Panama certificates. ONE Cosmos (9388340) has a Singapore certificate of October 2025, but US Coast Guard shows Hong Kong in January 2026.
 - Some certificates behind the changes are old: NYK Daedalus 2021, ONE Theseus (undated scan, numbered 2021), ONE Triton 2021, ONE Columba 2022, NYK Silvia 2022.
 - Ship managers recorded as operator (Anglo-Eastern, Columbia) are left on 6 ships. Say if you want them ended.
 
@@ -71,23 +73,21 @@ The counts and tables below include both batches.
 
 ## Screenshots needed, by class register
 
-154 ships need more information. Start at the top of a table: ships with the most missing fields come first. Any number per message is fine, as long as each screenshot shows the IMO number.
+144 ships need more information. Start at the top of a table: ships with the most missing fields come first. Any number per message is fine, as long as each screenshot shows the IMO number.
 
 Capture the general particulars, dimensions, tonnage and builder details. ClassNK shows all of them on one page. I have not checked the other registers. **Missing** has no value on Wikidata; **Confirm** has a value with no source.
 
 MMSI is left out of these tables; batch 3 covers it.
 
-### ClassNK (98)
+### ClassNK (88)
 
 [ClassNK Register of Ships](https://www.classnk.or.jp/register/regships/regships.aspx), search by IMO. ONE Swan and ONE Motivator are placed here from their safety certificates and web results, not a class record.
 
 | Ship | IMO | Missing | Confirm |
 |---|---|---|---|
-| Swan River Bridge | 9550395 | width/beam, deadweight, yard no. | flag, call sign, builder |
 | MOL Explorer | 9333826 | call sign, width/beam, yard no. | length, builder |
 | ONE Brazil | 9495038 | call sign, builder, yard no. | width/beam, deadweight |
 | ONE Durban | 9567673 | deadweight, builder, yard no. | GT, width/beam |
-| ONE George Washington | 9302073 | call sign, width/beam, yard no. | flag, builder |
 | ONE Maestro | 9415727 | call sign, builder, yard no. | GT, width/beam |
 | ONE Milano | 9757187 | call sign, builder, yard no. | width/beam, deadweight |
 | One Arcadia | 9468310 | call sign, builder, yard no. | port, width/beam |
@@ -95,21 +95,14 @@ MMSI is left out of these tables; batch 3 covers it.
 | NYK Constellation | 9337626 | call sign, width/beam, yard no. | builder |
 | NYK Daedalus | 9337614 | width/beam, deadweight, yard no. | builder |
 | NYK Remus | 9416965 | width/beam, deadweight, yard no. | builder |
-| ONE Madrid | 9805453 | width/beam, builder, yard no. | flag |
 | ONE Marvel | 9475612 | call sign, width/beam, yard no. | builder |
 | ONE Theseus | 9356701 | call sign, width/beam, yard no. | builder |
 | ONE Manchester | 9706748 | width/beam, builder, yard no. |  |
-| ONE Presence | 9444273 | width/beam, deadweight | flag, call sign, GT, length, builder, yard no. |
 | NYK Paula | 9419632 | builder, yard no. | call sign, port, width/beam, deadweight, TEU |
-| Athens Bridge | 9409053 | builder, yard no. | flag, length, width/beam, deadweight |
 | NYK Silvia | 9419656 | call sign, width/beam | length, deadweight, builder, yard no. |
-| ONE Daniella | 9355410 | builder, yard no. | flag, call sign, GT, width/beam |
 | ONE Eagle | 9741396 | call sign, width/beam | GT, length, builder, yard no. |
 | ONE Wren | 9784776 | width/beam, deadweight | GT, length, builder, yard no. |
-| Bai Chay Bridge | 9463346 | width/beam, yard no. | flag, call sign, builder |
-| Bangkok Bridge | 9463279 | builder, yard no. | flag, width/beam, deadweight |
 | Brooklyn Bridge | 9458999 | call sign, yard no. | GT, width/beam, builder |
-| Mol Earnest | 9333840 | builder, yard no. | flag, width/beam, deadweight |
 | ONE Aquila | 9806043 | call sign, width/beam | port, builder, yard no. |
 | ONE Honolulu | 9588079 | deadweight, yard no. | length, width/beam, builder |
 | ONE Maxim | 9424936 | builder, yard no. | GT, width/beam, TEU |
@@ -117,7 +110,6 @@ MMSI is left out of these tables; batch 3 covers it.
 | MOL Proficiency | 9403619 | width/beam, deadweight | builder, yard no. |
 | Mol Creation | 9321237 | builder, yard no. | width/beam, deadweight |
 | NYK Diana | 9337688 | width/beam, yard no. | length, builder |
-| NYK Rigel | 9416977 | width/beam, yard no. | flag, builder |
 | Nyk Joanna | 9387449 | builder, yard no. | port, width/beam |
 | Nyk Laura | 9406752 | builder, yard no. | GT, width/beam |
 | ONE Columba | 9806055 | call sign, width/beam | builder, yard no. |
