@@ -19,7 +19,6 @@ Ships already covered in next_quickstatements.txt are no longer listed.
 | Ship | Commissioned | Article |
 |---|---|---|
 | P191 Starobilsk | 19 October 1988 | [Q7866065](https://en.wikipedia.org/wiki/Ukrainian_patrol_vessel_Starobilsk) |
-| USCGC Earl Cunningham | 2025-08-11 | [Q134719241](https://en.wikipedia.org/wiki/USCGC_Earl_Cunningham) |
 | USCGC Hamilton | 6 December 2014 | [Q7866102](https://en.wikipedia.org/wiki/USCGC_Hamilton_%28WMSL-753%29) |
 | USCGC John Witherspoon | April 3, 2025 | [Q142526212](https://en.wikipedia.org/wiki/USCGC_John_Witherspoon) |
 | USCGC Manowar | 2001 | [Q7866135](https://en.wikipedia.org/wiki/USCGC_Manowar) |
