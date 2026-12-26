@@ -24,3 +24,26 @@ Q76358629|P1448|en:"Disney Adventure"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSear
 Q76358629|P729|+2026-03-10T00:00:00Z/11|S854|"https://disneyparksblog.com/dcl/disney-cruise-line-adventure-updates/"|S1476|en:"Disney Adventure Updates: News from the High Seas"|S577|+2026-11-27T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q138717409|P458|"1081544"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: DISNEY BELIEVE (IMO 1081544)"|S813|+2026-12-26T00:00:00Z/11
 Q138717409|Lmul|"Disney Believe"
+-STATEMENT|Q138717409$1d77b0b9-4ba7-45ad-255f-9abebefcddf6
+Q198949|P458|"9126807"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: DISNEY MAGIC (IMO 9126807)"|S813|+2026-12-26T00:00:00Z/11
+Q198957|P458|"9126819"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: DISNEY WONDER (IMO 9126819)"|S813|+2026-12-26T00:00:00Z/11
+Q1228989|P458|"9434254"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: DISNEY DREAM (IMO 9434254)"|S813|+2026-12-26T00:00:00Z/11
+Q1228992|P458|"9445590"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: DISNEY FANTASY (IMO 9445590)"|S813|+2026-12-26T00:00:00Z/11
+Q101008728|P458|"9834739"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: DISNEY WISH (IMO 9834739)"|S813|+2026-12-26T00:00:00Z/11
+Q113935680|P458|"9834753"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: DISNEY TREASURE (IMO 9834753)"|S813|+2026-12-26T00:00:00Z/11
+Q126368745|P458|"9834741"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: DISNEY DESTINY (IMO 9834741)"|S813|+2026-12-26T00:00:00Z/11
+Q76358629|P458|"9808986"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: DISNEY ADVENTURE (IMO 9808986)"|S813|+2026-12-26T00:00:00Z/11
+Q198949|P2317|"C6PT7"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: DISNEY MAGIC (IMO 9126807)"|S813|+2026-12-26T00:00:00Z/11
+Q198957|P2317|"C6QM8"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: DISNEY WONDER (IMO 9126819)"|S813|+2026-12-26T00:00:00Z/11
+Q101008728|P2317|"C6FG4"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: DISNEY WISH (IMO 9834739)"|S813|+2026-12-26T00:00:00Z/11
+Q113935680|P2317|"C6GE2"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: DISNEY TREASURE (IMO 9834753)"|S813|+2026-12-26T00:00:00Z/11
+Q76358629|P2317|"C6EM2"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: DISNEY ADVENTURE (IMO 9808986)"|S813|+2026-12-26T00:00:00Z/11
+Q198949|P1093|83969|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: DISNEY MAGIC (IMO 9126807)"|S813|+2026-12-26T00:00:00Z/11
+Q198957|P1093|84130|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: DISNEY WONDER (IMO 9126819)"|S813|+2026-12-26T00:00:00Z/11
+Q1228992|P1093|129750|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: DISNEY FANTASY (IMO 9445590)"|S813|+2026-12-26T00:00:00Z/11
+Q113935680|P1093|144256|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: DISNEY TREASURE (IMO 9834753)"|S813|+2026-12-26T00:00:00Z/11
+Q198957|P617|"5990"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: DISNEY WONDER (IMO 9126819)"|S813|+2026-12-26T00:00:00Z/11
+Q113935680|P617|"718"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: DISNEY TREASURE (IMO 9834753)"|S813|+2026-12-26T00:00:00Z/11
+Q126368745|P617|"706"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: DISNEY DESTINY (IMO 9834741)"|S813|+2026-12-26T00:00:00Z/11
+Q1228989|P532|Q2467|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2024-v259-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q1228992|P532|Q2467|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v121-25122026-EU MRV Publication of information"|S577|+2026-12-25T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
