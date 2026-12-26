@@ -123,28 +123,28 @@ Q143116203|P176|Q30931022|S854|"https://vesselregister.dnv.com/vesselregister/de
 Q143116208|P176|Q30931022|S854|"https://vesselregister.dnv.com/vesselregister/details/43526"|S1476|en:"DNV Vessel Register: Cape Spencer (IMO 9950129)"|S813|+2026-12-26T00:00:00Z/11
 Q143116201|P176|Q30931022|S854|"https://vesselregister.dnv.com/vesselregister/details/43527"|S1476|en:"DNV Vessel Register: Cape Sable (IMO 9950131)"|S813|+2026-12-26T00:00:00Z/11
 Q143116205|P176|Q30931022|S854|"https://vesselregister.dnv.com/vesselregister/details/44947"|S1476|en:"DNV Vessel Register: Cape Skagen (IMO 9969857)"|S813|+2026-12-26T00:00:00Z/11
-Q143116248|P176|Q107072485|S854|"https://www.leonardoinfo.com/LibroRegistro"|S1476|en:"RINA Register Book: Little Concert (IMO 9958523)"|S813|+2026-12-26T00:00:00Z/11
-Q143116248|P617|"YZJ2015-2224"|S854|"https://www.leonardoinfo.com/LibroRegistro"|S1476|en:"RINA Register Book: Little Concert (IMO 9958523)"|S813|+2026-12-26T00:00:00Z/11
-Q143116248|P571|+2023-00-00T00:00:00Z/9|S854|"https://www.leonardoinfo.com/LibroRegistro"|S1476|en:"RINA Register Book: Little Concert (IMO 9958523)"|S813|+2026-12-26T00:00:00Z/11
-Q143116248|P532|Q3748|S854|"https://www.leonardoinfo.com/LibroRegistro"|S1476|en:"RINA Register Book: Little Concert (IMO 9958523)"|S813|+2026-12-26T00:00:00Z/11
-Q143116248|P1093|26749|S854|"https://www.leonardoinfo.com/LibroRegistro"|S1476|en:"RINA Register Book: Little Concert (IMO 9958523)"|S813|+2026-12-26T00:00:00Z/11
-Q143116248|P2790|11854|S854|"https://www.leonardoinfo.com/LibroRegistro"|S1476|en:"RINA Register Book: Little Concert (IMO 9958523)"|S813|+2026-12-26T00:00:00Z/11
-Q143116248|P4519|35220U191118|S854|"https://www.leonardoinfo.com/LibroRegistro"|S1476|en:"RINA Register Book: Little Concert (IMO 9958523)"|S813|+2026-12-26T00:00:00Z/11
-Q143116248|P2043|188.83U11573|S854|"https://www.leonardoinfo.com/LibroRegistro"|S1476|en:"RINA Register Book: Little Concert (IMO 9958523)"|S813|+2026-12-26T00:00:00Z/11
-Q143116248|P2261|32.2U11573|S854|"https://www.leonardoinfo.com/LibroRegistro"|S1476|en:"RINA Register Book: Little Concert (IMO 9958523)"|S813|+2026-12-26T00:00:00Z/11
-Q84263803|P532|Q185632|P582|somevalue|S854|"https://www.leonardoinfo.com/LibroRegistro"|S1476|en:"RINA Register Book: Marti Link (IMO 9626259)"|S813|+2026-12-26T00:00:00Z/11
-Q84263803|P532|Q3748|S854|"https://www.leonardoinfo.com/LibroRegistro"|S1476|en:"RINA Register Book: Marti Link (IMO 9626259)"|S813|+2026-12-26T00:00:00Z/11
-Q84263803|P2790|7951|S854|"https://www.leonardoinfo.com/LibroRegistro"|S1476|en:"RINA Register Book: Marti Link (IMO 9626259)"|S813|+2026-12-26T00:00:00Z/11
-Q84263803|P2261|28.1U11573|S854|"https://www.leonardoinfo.com/LibroRegistro"|S1476|en:"RINA Register Book: Marti Link (IMO 9626259)"|S813|+2026-12-26T00:00:00Z/11
-Q117028125|P532|Q12919|S854|"https://www.leonardoinfo.com/LibroRegistro"|S1476|en:"RINA Register Book: Colombia Express (IMO 9635664)"|S813|+2026-12-26T00:00:00Z/11
-Q117028125|P617|"S620"|S854|"https://www.leonardoinfo.com/LibroRegistro"|S1476|en:"RINA Register Book: Colombia Express (IMO 9635664)"|S813|+2026-12-26T00:00:00Z/11
-Q117028125|P2790|40452|S854|"https://www.leonardoinfo.com/LibroRegistro"|S1476|en:"RINA Register Book: Colombia Express (IMO 9635664)"|S813|+2026-12-26T00:00:00Z/11
-Q117028125|P2261|42.8U11573|S854|"https://www.leonardoinfo.com/LibroRegistro"|S1476|en:"RINA Register Book: Colombia Express (IMO 9635664)"|S813|+2026-12-26T00:00:00Z/11
-Q117028226|P532|Q12919|S854|"https://www.leonardoinfo.com/LibroRegistro"|S1476|en:"RINA Register Book: Costa Rica Express (IMO 9641235)"|S813|+2026-12-26T00:00:00Z/11
-Q117028226|P617|"S623"|S854|"https://www.leonardoinfo.com/LibroRegistro"|S1476|en:"RINA Register Book: Costa Rica Express (IMO 9641235)"|S813|+2026-12-26T00:00:00Z/11
-Q117028226|P2790|40452|S854|"https://www.leonardoinfo.com/LibroRegistro"|S1476|en:"RINA Register Book: Costa Rica Express (IMO 9641235)"|S813|+2026-12-26T00:00:00Z/11
-Q117028226|P2261|42.8U11573|S854|"https://www.leonardoinfo.com/LibroRegistro"|S1476|en:"RINA Register Book: Costa Rica Express (IMO 9641235)"|S813|+2026-12-26T00:00:00Z/11
-Q104035624|P532|Q23800|P582|somevalue|S854|"https://www.leonardoinfo.com/LibroRegistro"|S1476|en:"RINA Register Book: Czech (IMO 9723241)"|S813|+2026-12-26T00:00:00Z/11
-Q104035624|P532|Q3748|S854|"https://www.leonardoinfo.com/LibroRegistro"|S1476|en:"RINA Register Book: Czech (IMO 9723241)"|S813|+2026-12-26T00:00:00Z/11
-Q104035624|P2790|59902|S854|"https://www.leonardoinfo.com/LibroRegistro"|S1476|en:"RINA Register Book: Czech (IMO 9723241)"|S813|+2026-12-26T00:00:00Z/11
-Q104035624|P2261|48.2U11573|S854|"https://www.leonardoinfo.com/LibroRegistro"|S1476|en:"RINA Register Book: Czech (IMO 9723241)"|S813|+2026-12-26T00:00:00Z/11
+Q143116248|P176|Q107072485|S854|"https://www.leonardoinfo.com/LibroRegistro/searchShip"|S1476|en:"RINA Register Book: Little Concert (IMO 9958523)"|S813|+2026-12-26T00:00:00Z/11
+Q143116248|P617|"YZJ2015-2224"|S854|"https://www.leonardoinfo.com/LibroRegistro/searchShip"|S1476|en:"RINA Register Book: Little Concert (IMO 9958523)"|S813|+2026-12-26T00:00:00Z/11
+Q143116248|P571|+2023-00-00T00:00:00Z/9|S854|"https://www.leonardoinfo.com/LibroRegistro/searchShip"|S1476|en:"RINA Register Book: Little Concert (IMO 9958523)"|S813|+2026-12-26T00:00:00Z/11
+Q143116248|P532|Q3748|S854|"https://www.leonardoinfo.com/LibroRegistro/searchShip"|S1476|en:"RINA Register Book: Little Concert (IMO 9958523)"|S813|+2026-12-26T00:00:00Z/11
+Q143116248|P1093|26749|S854|"https://www.leonardoinfo.com/LibroRegistro/searchShip"|S1476|en:"RINA Register Book: Little Concert (IMO 9958523)"|S813|+2026-12-26T00:00:00Z/11
+Q143116248|P2790|11854|S854|"https://www.leonardoinfo.com/LibroRegistro/searchShip"|S1476|en:"RINA Register Book: Little Concert (IMO 9958523)"|S813|+2026-12-26T00:00:00Z/11
+Q143116248|P4519|35220U191118|S854|"https://www.leonardoinfo.com/LibroRegistro/searchShip"|S1476|en:"RINA Register Book: Little Concert (IMO 9958523)"|S813|+2026-12-26T00:00:00Z/11
+Q143116248|P2043|188.83U11573|S854|"https://www.leonardoinfo.com/LibroRegistro/searchShip"|S1476|en:"RINA Register Book: Little Concert (IMO 9958523)"|S813|+2026-12-26T00:00:00Z/11
+Q143116248|P2261|32.2U11573|S854|"https://www.leonardoinfo.com/LibroRegistro/searchShip"|S1476|en:"RINA Register Book: Little Concert (IMO 9958523)"|S813|+2026-12-26T00:00:00Z/11
+Q84263803|P532|Q185632|P582|somevalue|S854|"https://www.leonardoinfo.com/LibroRegistro/searchShip"|S1476|en:"RINA Register Book: Marti Link (IMO 9626259)"|S813|+2026-12-26T00:00:00Z/11
+Q84263803|P532|Q3748|S854|"https://www.leonardoinfo.com/LibroRegistro/searchShip"|S1476|en:"RINA Register Book: Marti Link (IMO 9626259)"|S813|+2026-12-26T00:00:00Z/11
+Q84263803|P2790|7951|S854|"https://www.leonardoinfo.com/LibroRegistro/searchShip"|S1476|en:"RINA Register Book: Marti Link (IMO 9626259)"|S813|+2026-12-26T00:00:00Z/11
+Q84263803|P2261|28.1U11573|S854|"https://www.leonardoinfo.com/LibroRegistro/searchShip"|S1476|en:"RINA Register Book: Marti Link (IMO 9626259)"|S813|+2026-12-26T00:00:00Z/11
+Q117028125|P532|Q12919|S854|"https://www.leonardoinfo.com/LibroRegistro/searchShip"|S1476|en:"RINA Register Book: Colombia Express (IMO 9635664)"|S813|+2026-12-26T00:00:00Z/11
+Q117028125|P617|"S620"|S854|"https://www.leonardoinfo.com/LibroRegistro/searchShip"|S1476|en:"RINA Register Book: Colombia Express (IMO 9635664)"|S813|+2026-12-26T00:00:00Z/11
+Q117028125|P2790|40452|S854|"https://www.leonardoinfo.com/LibroRegistro/searchShip"|S1476|en:"RINA Register Book: Colombia Express (IMO 9635664)"|S813|+2026-12-26T00:00:00Z/11
+Q117028125|P2261|42.8U11573|S854|"https://www.leonardoinfo.com/LibroRegistro/searchShip"|S1476|en:"RINA Register Book: Colombia Express (IMO 9635664)"|S813|+2026-12-26T00:00:00Z/11
+Q117028226|P532|Q12919|S854|"https://www.leonardoinfo.com/LibroRegistro/searchShip"|S1476|en:"RINA Register Book: Costa Rica Express (IMO 9641235)"|S813|+2026-12-26T00:00:00Z/11
+Q117028226|P617|"S623"|S854|"https://www.leonardoinfo.com/LibroRegistro/searchShip"|S1476|en:"RINA Register Book: Costa Rica Express (IMO 9641235)"|S813|+2026-12-26T00:00:00Z/11
+Q117028226|P2790|40452|S854|"https://www.leonardoinfo.com/LibroRegistro/searchShip"|S1476|en:"RINA Register Book: Costa Rica Express (IMO 9641235)"|S813|+2026-12-26T00:00:00Z/11
+Q117028226|P2261|42.8U11573|S854|"https://www.leonardoinfo.com/LibroRegistro/searchShip"|S1476|en:"RINA Register Book: Costa Rica Express (IMO 9641235)"|S813|+2026-12-26T00:00:00Z/11
+Q104035624|P532|Q23800|P582|somevalue|S854|"https://www.leonardoinfo.com/LibroRegistro/searchShip"|S1476|en:"RINA Register Book: Czech (IMO 9723241)"|S813|+2026-12-26T00:00:00Z/11
+Q104035624|P532|Q3748|S854|"https://www.leonardoinfo.com/LibroRegistro/searchShip"|S1476|en:"RINA Register Book: Czech (IMO 9723241)"|S813|+2026-12-26T00:00:00Z/11
+Q104035624|P2790|59902|S854|"https://www.leonardoinfo.com/LibroRegistro/searchShip"|S1476|en:"RINA Register Book: Czech (IMO 9723241)"|S813|+2026-12-26T00:00:00Z/11
+Q104035624|P2261|48.2U11573|S854|"https://www.leonardoinfo.com/LibroRegistro/searchShip"|S1476|en:"RINA Register Book: Czech (IMO 9723241)"|S813|+2026-12-26T00:00:00Z/11
