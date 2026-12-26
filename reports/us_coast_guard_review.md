@@ -110,6 +110,17 @@ It gives class totals only (226 cutters), no names.
   Chincoteague Q11707311, Roanoke Island Q20050652, MY Farley Mowat Q24534712,
   Washington Q55636426, Maui Q96411903, Farallon Q131936900. No date, so not changed.
 
+## Area cutter pages (screenshots, 2026-12-26)
+
+- All listed cutters are covered. Added the USCG operator for Alex Haley and Polar Sea
+  (Polar Sea is listed, but the Order of Battle counts one heavy icebreaker: Polar Star).
+- Added hull numbers from the Atlantic page to cutters that had none.
+- The Atlantic page covers "select" cutters, and its side menu still shows Decisive, so
+  being listed or missing there is not proof on its own.
+- 210-ft: this corrects the inference above about Dependable. A July 2026 blog list
+  (lead only) has Dependable at Virginia Beach and omits Vigorous; the official page has
+  Vigorous and not Dependable. Confidence and Dauntless are on neither.
+
 ## Scraper
 
 No change needed: it already accepts boats. Do not turn on `exclude_decommissioned` for the

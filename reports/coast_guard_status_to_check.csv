@@ -1,14 +1,7 @@
 qid,name,hull,class,why,on_vesselfinder
-Q7866228,USCGC Reliance,,210-ft Reliance class,in service or retired not known,yes
-Q7866283,USCGC Vigilant,,210-ft Reliance class,in service or retired not known,yes
-Q7865992,USCGC Active,,210-ft Reliance class,in service or retired not known,yes
-Q7866230,USCGC Resolute,,210-ft Reliance class,in service or retired not known,yes
 Q7866279,USCGC Valiant,,210-ft Reliance class,"in commission, special status (laid up) since June 2025; not decommissioned",no match
 Q7866053,USCGC Dauntless,,210-ft Reliance class,in service or retired not known,no match
-Q7866280,USCGC Venturous,,210-ft Reliance class,in service or retired not known,yes
-Q7866057,USCGC Dependable,,210-ft Reliance class,in service or retired not known,no match
-Q7866285,USCGC Vigorous,,210-ft Reliance class,in service or retired not known,yes
-Q11679940,USCGC Alert,,210-ft Reliance class,in service or retired not known,yes
+Q7866057,USCGC Dependable,,210-ft Reliance class,"on a July 2026 blog homeport list, not on the Atlantic Area page",no match
 Q7866135,USCGC Manowar,,87-ft Marine Protector class,in service or retired not known,yes
 Q7866272,USCGC Tern,,87-ft Marine Protector class,in service or retired not known,yes
 Q18148683,USCGC Halibut,,87-ft Marine Protector class,in service or retired not known,yes

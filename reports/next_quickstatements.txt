@@ -5511,3 +5511,16 @@ Q16202112|P137|Q11224|P582|+2025-04-29T00:00:00Z/11|S854|"https://www.news.uscg.
 Q16202112|P730|+2025-04-29T00:00:00Z/11|S854|"https://www.news.uscg.mil/Press-Releases/Article/4170932/coast-guard-cutter-liberty-final-island-class-cutter-decommissioned-after-over/"|S1476|en:"Coast Guard Cutter Liberty, final Island-Class cutter, decommissioned after over 35 years of service"|S577|+2025-04-30T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q7866161|P879|"WPB-1310"|S854|"https://www.news.uscg.mil/Press-Releases/Article/4154295/coast-guard-cutter-mustang-decommissioned-after-nearly-40-years-of-service/"|S1476|en:"Coast Guard Cutter Mustang decommissioned after nearly 40 years of service"|S577|+2025-04-16T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q16202112|P879|"WPB-1334"|S854|"https://www.news.uscg.mil/Press-Releases/Article/4170932/coast-guard-cutter-liberty-final-island-class-cutter-decommissioned-after-over/"|S1476|en:"Coast Guard Cutter Liberty, final Island-Class cutter, decommissioned after over 35 years of service"|S577|+2025-04-30T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q7865999|P137|Q11224|S854|"https://www.pacificarea.uscg.mil/Our-Organization/Cutters/"|S1476|en:"Cutters"|S813|+2026-12-26T00:00:00Z/11
+Q7866225|P137|Q11224|S854|"https://www.pacificarea.uscg.mil/Our-Organization/Cutters/"|S1476|en:"Cutters"|S813|+2026-12-26T00:00:00Z/11
+Q7866008|P879|"WMEC-901"|S854|"https://www.atlanticarea.uscg.mil/Our-Organization/Area-Cutters/"|S1476|en:"Area Cutters"|S813|+2026-12-26T00:00:00Z/11
+Q105063600|P879|"WMSL-759"|S854|"https://www.atlanticarea.uscg.mil/Our-Organization/Area-Cutters/"|S1476|en:"Area Cutters"|S813|+2026-12-26T00:00:00Z/11
+Q7866062|P879|"WMEC-616"|S854|"https://www.atlanticarea.uscg.mil/Our-Organization/Area-Cutters/"|S1476|en:"Area Cutters"|S813|+2026-12-26T00:00:00Z/11
+Q7866084|P879|"WMEC-911"|S854|"https://www.atlanticarea.uscg.mil/Our-Organization/Area-Cutters/"|S1476|en:"Area Cutters"|S813|+2026-12-26T00:00:00Z/11
+Q7866102|P879|"WMSL-753"|S854|"https://www.atlanticarea.uscg.mil/Our-Organization/Area-Cutters/"|S1476|en:"Area Cutters"|S813|+2026-12-26T00:00:00Z/11
+Q16850934|P879|"WMSL-754"|S854|"https://www.atlanticarea.uscg.mil/Our-Organization/Area-Cutters/"|S1476|en:"Area Cutters"|S813|+2026-12-26T00:00:00Z/11
+Q7866127|P879|"WMEC-912"|S854|"https://www.atlanticarea.uscg.mil/Our-Organization/Area-Cutters/"|S1476|en:"Area Cutters"|S813|+2026-12-26T00:00:00Z/11
+Q7866249|P879|"WMEC-905"|S854|"https://www.atlanticarea.uscg.mil/Our-Organization/Area-Cutters/"|S1476|en:"Area Cutters"|S813|+2026-12-26T00:00:00Z/11
+Q7866261|P879|"WMEC-908"|S854|"https://www.atlanticarea.uscg.mil/Our-Organization/Area-Cutters/"|S1476|en:"Area Cutters"|S813|+2026-12-26T00:00:00Z/11
+Q7866270|P879|"WMEC-902"|S854|"https://www.atlanticarea.uscg.mil/Our-Organization/Area-Cutters/"|S1476|en:"Area Cutters"|S813|+2026-12-26T00:00:00Z/11
+Q481547|P879|"WIX-327"|S854|"https://www.atlanticarea.uscg.mil/Our-Organization/Area-Cutters/"|S1476|en:"Area Cutters"|S813|+2026-12-26T00:00:00Z/11
