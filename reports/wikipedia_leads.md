@@ -19,4 +19,3 @@ Ships already covered in next_quickstatements.txt are no longer listed.
 | Ship | Commissioned | Article |
 |---|---|---|
 | P191 Starobilsk | 19 October 1988 | [Q7866065](https://en.wikipedia.org/wiki/Ukrainian_patrol_vessel_Starobilsk) |
-| USCGC Manowar | 2001 | [Q7866135](https://en.wikipedia.org/wiki/USCGC_Manowar) |
