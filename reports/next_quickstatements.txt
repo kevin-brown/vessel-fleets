@@ -198,3 +198,88 @@ Q143002507|P587|"563259400"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list
 Q140027012|P587|"563327300"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM WORTHINESS (searched by name)"|S813|+2026-12-26T00:00:00Z/11
 Q141620592|P587|"563333300"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM WAYFINDER (searched by name)"|S813|+2026-12-26T00:00:00Z/11
 Q86061968|P587|"574005610"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: ANBIEN BAY (searched by name)"|S813|+2026-12-26T00:00:00Z/11
+Q105303374|P176|Q703928|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM HEIGHTS (IMO 9301275)"|S813|+2026-12-26T00:00:00Z/11
+Q105303374|P2049|27.3U11573|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM HEIGHTS (IMO 9301275)"|S813|+2026-12-26T00:00:00Z/11
+Q105303374|P127|Q710318|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM HEIGHTS (IMO 9301275)"|S813|+2026-12-26T00:00:00Z/11
+Q105303374|P8047|Q865|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM HEIGHTS (IMO 9301275)"|S813|+2026-12-26T00:00:00Z/11
+Q105303374|P532|Q249996|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM HEIGHTS (IMO 9301275)"|S813|+2026-12-26T00:00:00Z/11
+Q105303373|P176|Q703928|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM HORIZON (IMO 9301263)"|S813|+2026-12-26T00:00:00Z/11
+Q105303373|P2049|27.3U11573|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM HORIZON (IMO 9301263)"|S813|+2026-12-26T00:00:00Z/11
+Q105303373|P127|Q710318|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM HORIZON (IMO 9301263)"|S813|+2026-12-26T00:00:00Z/11
+Q105764386|P176|Q703928|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM INTELLIGENT (IMO 9319117)"|S813|+2026-12-26T00:00:00Z/11
+Q105764386|P2049|27.3U11573|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM INTELLIGENT (IMO 9319117)"|S813|+2026-12-26T00:00:00Z/11
+Q105764386|P127|Q710318|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM INTELLIGENT (IMO 9319117)"|S813|+2026-12-26T00:00:00Z/11
+Q105764386|P8047|Q865|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM INTELLIGENT (IMO 9319117)"|S813|+2026-12-26T00:00:00Z/11
+Q105764386|P532|Q249996|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM INTELLIGENT (IMO 9319117)"|S813|+2026-12-26T00:00:00Z/11
+Q105768363|P176|Q703928|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM UPSURGENCE (IMO 9462720)"|S813|+2026-12-26T00:00:00Z/11
+Q105768363|P2049|42.8U11573|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM UPSURGENCE (IMO 9462720)"|S813|+2026-12-26T00:00:00Z/11
+Q105768363|P127|Q710318|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM UPSURGENCE (IMO 9462720)"|S813|+2026-12-26T00:00:00Z/11
+Q105768363|P8047|Q865|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM UPSURGENCE (IMO 9462720)"|S813|+2026-12-26T00:00:00Z/11
+Q105768363|P532|Q249996|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM UPSURGENCE (IMO 9462720)"|S813|+2026-12-26T00:00:00Z/11
+Q105769845|P176|Q703928|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM EVOLUTION (IMO 9496460)"|S813|+2026-12-26T00:00:00Z/11
+Q105769845|P2049|37.3U11573|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM EVOLUTION (IMO 9496460)"|S813|+2026-12-26T00:00:00Z/11
+Q105769845|P127|Q710318|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM EVOLUTION (IMO 9496460)"|S813|+2026-12-26T00:00:00Z/11
+Q105769845|P8047|Q865|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM EVOLUTION (IMO 9496460)"|S813|+2026-12-26T00:00:00Z/11
+Q105769845|P532|Q249996|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM EVOLUTION (IMO 9496460)"|S813|+2026-12-26T00:00:00Z/11
+Q112862178|P176|Q703928|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM HAWK (IMO 9299317)"|S813|+2026-12-26T00:00:00Z/11
+Q112862178|P2049|27.3U11573|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM HAWK (IMO 9299317)"|S813|+2026-12-26T00:00:00Z/11
+Q112862178|P127|Q710318|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM HAWK (IMO 9299317)"|S813|+2026-12-26T00:00:00Z/11
+Q112862178|P8047|Q865|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM HAWK (IMO 9299317)"|S813|+2026-12-26T00:00:00Z/11
+Q112862178|P532|Q249996|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM HAWK (IMO 9299317)"|S813|+2026-12-26T00:00:00Z/11
+Q117063609|P176|Q703928|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM HARMONY (IMO 9299329)"|S813|+2026-12-26T00:00:00Z/11
+Q117063609|P127|Q710318|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM HARMONY (IMO 9299329)"|S813|+2026-12-26T00:00:00Z/11
+Q117063609|P8047|Q865|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM HARMONY (IMO 9299329)"|S813|+2026-12-26T00:00:00Z/11
+Q117063609|P532|Q249996|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM HARMONY (IMO 9299329)"|S813|+2026-12-26T00:00:00Z/11
+Q83640173|P176|Q703928|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM ESSENCE (IMO 9496599)"|S813|+2026-12-26T00:00:00Z/11
+Q83640173|P2049|37.3U11573|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM ESSENCE (IMO 9496599)"|S813|+2026-12-26T00:00:00Z/11
+Q83640173|P127|Q710318|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM ESSENCE (IMO 9496599)"|S813|+2026-12-26T00:00:00Z/11
+Q83640173|P8047|Q865|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM ESSENCE (IMO 9496599)"|S813|+2026-12-26T00:00:00Z/11
+Q83640173|P532|Q249996|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM ESSENCE (IMO 9496599)"|S813|+2026-12-26T00:00:00Z/11
+Q52379363|P176|Q703928|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM UNANIMITY (IMO 9462718)"|S813|+2026-12-26T00:00:00Z/11
+Q52379363|P2049|42.8U11573|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM UNANIMITY (IMO 9462718)"|S813|+2026-12-26T00:00:00Z/11
+Q52379363|P127|Q710318|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM UNANIMITY (IMO 9462718)"|S813|+2026-12-26T00:00:00Z/11
+Q52379363|P8047|Q865|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM UNANIMITY (IMO 9462718)"|S813|+2026-12-26T00:00:00Z/11
+Q52379363|P532|Q249996|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM UNANIMITY (IMO 9462718)"|S813|+2026-12-26T00:00:00Z/11
+Q83629487|P176|Q703928|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM UNIFORMITY (IMO 9462691)"|S813|+2026-12-26T00:00:00Z/11
+Q83629487|P2049|42.8U11573|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM UNIFORMITY (IMO 9462691)"|S813|+2026-12-26T00:00:00Z/11
+Q83629487|P127|Q710318|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM UNIFORMITY (IMO 9462691)"|S813|+2026-12-26T00:00:00Z/11
+Q83629487|P8047|Q865|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM UNIFORMITY (IMO 9462691)"|S813|+2026-12-26T00:00:00Z/11
+Q83629487|P532|Q249996|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM UNIFORMITY (IMO 9462691)"|S813|+2026-12-26T00:00:00Z/11
+Q141252600|P176|Q703928|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM UBIQUITY (IMO 9462706)"|S813|+2026-12-26T00:00:00Z/11
+Q141252600|P2049|42.8U11573|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM UBIQUITY (IMO 9462706)"|S813|+2026-12-26T00:00:00Z/11
+Q141252600|P127|Q710318|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM UBIQUITY (IMO 9462706)"|S813|+2026-12-26T00:00:00Z/11
+Q141252600|P8047|Q865|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM UBIQUITY (IMO 9462706)"|S813|+2026-12-26T00:00:00Z/11
+Q141252600|P532|Q249996|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM UBIQUITY (IMO 9462706)"|S813|+2026-12-26T00:00:00Z/11
+Q143002496|P176|Q703928|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM UNICORN (IMO 9462732)"|S813|+2026-12-26T00:00:00Z/11
+Q143002496|P2049|42.8U11573|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM UNICORN (IMO 9462732)"|S813|+2026-12-26T00:00:00Z/11
+Q143002496|P127|Q710318|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM UNICORN (IMO 9462732)"|S813|+2026-12-26T00:00:00Z/11
+Q143002496|P8047|Q865|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM UNICORN (IMO 9462732)"|S813|+2026-12-26T00:00:00Z/11
+Q143002496|P532|Q249996|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM UNICORN (IMO 9462732)"|S813|+2026-12-26T00:00:00Z/11
+Q105764879|P176|Q703928|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM INAUGURATION (IMO 9334002)"|S813|+2026-12-26T00:00:00Z/11
+Q105764879|P2049|27.3U11573|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM INAUGURATION (IMO 9334002)"|S813|+2026-12-26T00:00:00Z/11
+Q105764879|P127|Q710318|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM INAUGURATION (IMO 9334002)"|S813|+2026-12-26T00:00:00Z/11
+Q105764879|P8047|Q865|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM INAUGURATION (IMO 9334002)"|S813|+2026-12-26T00:00:00Z/11
+Q105764879|P532|Q249996|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM INAUGURATION (IMO 9334002)"|S813|+2026-12-26T00:00:00Z/11
+Q105764387|P176|Q703928|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM IDEALS (IMO 9319129)"|S813|+2026-12-26T00:00:00Z/11
+Q105764387|P2049|27.3U11573|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM IDEALS (IMO 9319129)"|S813|+2026-12-26T00:00:00Z/11
+Q105764387|P127|Q710318|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM IDEALS (IMO 9319129)"|S813|+2026-12-26T00:00:00Z/11
+Q105764387|P8047|Q865|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM IDEALS (IMO 9319129)"|S813|+2026-12-26T00:00:00Z/11
+Q105764387|P532|Q249996|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM IDEALS (IMO 9319129)"|S813|+2026-12-26T00:00:00Z/11
+Q105764388|P176|Q703928|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM IMMENSE (IMO 9319131)"|S813|+2026-12-26T00:00:00Z/11
+Q105764388|P2049|27.3U11573|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM IMMENSE (IMO 9319131)"|S813|+2026-12-26T00:00:00Z/11
+Q105764388|P127|Q710318|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM IMMENSE (IMO 9319131)"|S813|+2026-12-26T00:00:00Z/11
+Q105764388|P8047|Q865|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM IMMENSE (IMO 9319131)"|S813|+2026-12-26T00:00:00Z/11
+Q105764388|P532|Q249996|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM IMMENSE (IMO 9319131)"|S813|+2026-12-26T00:00:00Z/11
+Q143002474|P176|Q483231|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM WEIGHT (IMO 1019814)"|S813|+2026-12-26T00:00:00Z/11
+Q143002474|P2049|51U11573|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM WEIGHT (IMO 1019814)"|S813|+2026-12-26T00:00:00Z/11
+Q143002474|P127|Q710318|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM WEIGHT (IMO 1019814)"|S813|+2026-12-26T00:00:00Z/11
+Q143002474|P8047|Q334|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM WEIGHT (IMO 1019814)"|S813|+2026-12-26T00:00:00Z/11
+Q143002474|P532|Q334|S854|"https://www.crclass.org/classed-vessels/"|S1476|en:"CR Classification Society Status of Ships: YM WEIGHT (IMO 1019814)"|S813|+2026-12-26T00:00:00Z/11
+Q138510025|P8047|Q1014|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"BV Fleet: YM WILLPOWER (IMO 1019785)"|S813|+2026-12-26T00:00:00Z/11
+Q138510025|P532|Q3748|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"BV Fleet: YM WILLPOWER (IMO 1019785)"|S813|+2026-12-26T00:00:00Z/11
+Q105764387|P8047|Q865|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"BV Fleet: YM IDEALS (IMO 9319129)"|S813|+2026-12-26T00:00:00Z/11
+Q105764387|P532|Q249996|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"BV Fleet: YM IDEALS (IMO 9319129)"|S813|+2026-12-26T00:00:00Z/11
+Q105764388|P8047|Q865|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"BV Fleet: YM IMMENSE (IMO 9319131)"|S813|+2026-12-26T00:00:00Z/11
+Q105764388|P532|Q249996|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"BV Fleet: YM IMMENSE (IMO 9319131)"|S813|+2026-12-26T00:00:00Z/11
+Q84255143|P8047|Q1014|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"BV Fleet: YM EXCELLENCE (IMO 9496616)"|S813|+2026-12-26T00:00:00Z/11
+Q84255143|P532|Q3748|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"BV Fleet: YM EXCELLENCE (IMO 9496616)"|S813|+2026-12-26T00:00:00Z/11
