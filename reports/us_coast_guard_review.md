@@ -153,6 +153,16 @@ The Decisive release calls them 418-ft national security cutters and 154-ft fast
 cutters. Added 127.4 m or 46.9 m to the cutters of those classes that had no length, including
 both items of each duplicate pair. These are class figures, not per-ship measurements.
 
+## Patrol boat retirements (from your screenshots)
+
+Added retirement dates for Adak and Aquidneck (15 June 2021), Maui and Monomoy (22 March
+2022), Anacapa (26 April 2024, from Alaska Public Media), Sea Dog and Sea Dragon (29 May 2024)
+and Naushon (21 March 2025). Wrangell (WPB-1332, retired 22 March 2022) was not added: no item
+turned up by name, and Wikidata's rate limit stopped a second search.
+
+The 2023 asset poster supplied hull numbers for 87-ft boats and 65-ft tugs that had none. It
+predates the 2024 retirements, so it is not evidence that any boat is still in service.
+
 ## Lengths from the fleet guides
 
 Nominal class lengths, matched by hull number, from the 2011 cutters guide and the 2024 boats
