@@ -4403,6 +4403,16 @@ Q110471341|P2261|61.3U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-gla
 Q110471341|P1093|236583|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839210/cma-cgm-sorbonne"|S1476|en:"CMA CGM Group fleet: CMA CGM Sorbonne"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q110471341$219f54b7-4097-f7b7-6862-7ed04b49f729
 Q110471341|P729|+2021-07-07T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839210/cma-cgm-sorbonne"|S1476|en:"CMA CGM Group fleet: CMA CGM Sorbonne"|S813|+2026-12-26T00:00:00Z/11
+Q110471341|P137|Q1023867|S854|"https://www.ccs.org.cn/ccswzen/internationalShipsList?columnid=201900002000000123&imono=9839210"|S1476|en:"CCS ship registration details: CMA CGM Sorbonne (IMO 9839210), class number 21E0270"|S813|+2026-12-26T00:00:00Z/11
+Q110471341|P8047|Q142|S854|"https://www.ccs.org.cn/ccswzen/internationalShipsList?columnid=201900002000000123&imono=9839210"|S1476|en:"CCS ship registration details: CMA CGM Sorbonne (IMO 9839210), class number 21E0270"|S813|+2026-12-26T00:00:00Z/11
+Q110471341|P532|Q23482|S854|"https://www.ccs.org.cn/ccswzen/internationalShipsList?columnid=201900002000000123&imono=9839210"|S1476|en:"CCS ship registration details: CMA CGM Sorbonne (IMO 9839210), class number 21E0270"|S813|+2026-12-26T00:00:00Z/11
+Q110471341|P2317|"FMPF"|S854|"https://www.ccs.org.cn/ccswzen/internationalShipsList?columnid=201900002000000123&imono=9839210"|S1476|en:"CCS ship registration details: CMA CGM Sorbonne (IMO 9839210), class number 21E0270"|S813|+2026-12-26T00:00:00Z/11
+Q110471341|P571|+2021-07-07T00:00:00Z/11|S854|"https://www.ccs.org.cn/ccswzen/internationalShipsList?columnid=201900002000000123&imono=9839210"|S1476|en:"CCS ship registration details: CMA CGM Sorbonne (IMO 9839210), class number 21E0270"|S813|+2026-12-26T00:00:00Z/11
+Q110471341|P176|Q81472|S854|"https://www.ccs.org.cn/ccswzen/internationalShipsList?columnid=201900002000000123&imono=9839210"|S1476|en:"CCS ship registration details: CMA CGM Sorbonne (IMO 9839210), class number 21E0270"|S813|+2026-12-26T00:00:00Z/11
+Q110471341|P2043|399.9U11573|S854|"https://www.ccs.org.cn/ccswzen/internationalShipsList?columnid=201900002000000123&imono=9839210"|S1476|en:"CCS ship registration details: CMA CGM Sorbonne (IMO 9839210), class number 21E0270"|S813|+2026-12-26T00:00:00Z/11
+Q110471341|P2261|61.3U11573|S854|"https://www.ccs.org.cn/ccswzen/internationalShipsList?columnid=201900002000000123&imono=9839210"|S1476|en:"CCS ship registration details: CMA CGM Sorbonne (IMO 9839210), class number 21E0270"|S813|+2026-12-26T00:00:00Z/11
+Q110471341|P2262|14.5U11573|S854|"https://www.ccs.org.cn/ccswzen/internationalShipsList?columnid=201900002000000123&imono=9839210"|S1476|en:"CCS ship registration details: CMA CGM Sorbonne (IMO 9839210), class number 21E0270"|S813|+2026-12-26T00:00:00Z/11
+Q110471341|P1093|236583|S854|"https://www.ccs.org.cn/ccswzen/internationalShipsList?columnid=201900002000000123&imono=9839210"|S1476|en:"CCS ship registration details: CMA CGM Sorbonne (IMO 9839210), class number 21E0270"|S813|+2026-12-26T00:00:00Z/11
 Q101934185|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9845659/cma-cgm-kou-rou"|S1476|en:"CMA CGM Group fleet: CMA CGM Kourou"|S813|+2026-12-26T00:00:00Z/11
 Q101934185|P8047|Q142|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9845659/cma-cgm-kou-rou"|S1476|en:"CMA CGM Group fleet: CMA CGM Kourou"|S813|+2026-12-26T00:00:00Z/11
 Q101934185|P2317|"FMOO"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9845659/cma-cgm-kou-rou"|S1476|en:"CMA CGM Group fleet: CMA CGM Kourou"|S813|+2026-12-26T00:00:00Z/11
@@ -5502,6 +5512,13 @@ LAST|P2043|260U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fle
 LAST|P2261|45.69U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1093468/cma-cgm-atlantic"|S1476|en:"CMA CGM Group fleet: CMA CGM Atlantic"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|79101|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1093468/cma-cgm-atlantic"|S1476|en:"CMA CGM Group fleet: CMA CGM Atlantic"|S813|+2026-12-26T00:00:00Z/11
 LAST|P729|+2026-09-04T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1093468/cma-cgm-atlantic"|S1476|en:"CMA CGM Group fleet: CMA CGM Atlantic"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/78900"|S1476|en:"DNV Vessel Register: CMA CGM ATLANTIC (IMO 1093468)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9HA6256"|S854|"https://vesselregister.dnv.com/vesselregister/details/78900"|S1476|en:"DNV Vessel Register: CMA CGM ATLANTIC (IMO 1093468)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/78900"|S1476|en:"DNV Vessel Register: CMA CGM ATLANTIC (IMO 1093468)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P571|+2026-09-04T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/78900"|S1476|en:"DNV Vessel Register: CMA CGM ATLANTIC (IMO 1093468)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"0208121"|S854|"https://vesselregister.dnv.com/vesselregister/details/78900"|S1476|en:"DNV Vessel Register: CMA CGM ATLANTIC (IMO 1093468)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|15.8U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/78900"|S1476|en:"DNV Vessel Register: CMA CGM ATLANTIC (IMO 1093468)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|79099|S854|"https://vesselregister.dnv.com/vesselregister/details/78900"|S1476|en:"DNV Vessel Register: CMA CGM ATLANTIC (IMO 1093468)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Austral"
 LAST|Den|"container ship"
@@ -5621,6 +5638,14 @@ LAST|P2043|260U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fle
 LAST|P2261|45.6U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1093482/cma-cgm-pacific"|S1476|en:"CMA CGM Group fleet: CMA CGM Pacific"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|79101|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1093482/cma-cgm-pacific"|S1476|en:"CMA CGM Group fleet: CMA CGM Pacific"|S813|+2026-12-26T00:00:00Z/11
 LAST|P729|+2026-10-09T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1093482/cma-cgm-pacific"|S1476|en:"CMA CGM Group fleet: CMA CGM Pacific"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/107603"|S1476|en:"DNV Vessel Register: CMA CGM PACIFIC (IMO 1093482)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9HA6255"|S854|"https://vesselregister.dnv.com/vesselregister/details/107603"|S1476|en:"DNV Vessel Register: CMA CGM PACIFIC (IMO 1093482)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/107603"|S1476|en:"DNV Vessel Register: CMA CGM PACIFIC (IMO 1093482)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P571|+2026-10-09T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/107603"|S1476|en:"DNV Vessel Register: CMA CGM PACIFIC (IMO 1093482)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"0208123"|S854|"https://vesselregister.dnv.com/vesselregister/details/107603"|S1476|en:"DNV Vessel Register: CMA CGM PACIFIC (IMO 1093482)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|45.6U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/107603"|S1476|en:"DNV Vessel Register: CMA CGM PACIFIC (IMO 1093482)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|15.8U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/107603"|S1476|en:"DNV Vessel Register: CMA CGM PACIFIC (IMO 1093482)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|79099|S854|"https://vesselregister.dnv.com/vesselregister/details/107603"|S1476|en:"DNV Vessel Register: CMA CGM PACIFIC (IMO 1093482)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Pantheon"
 LAST|Den|"container ship"
@@ -5751,6 +5776,14 @@ LAST|P2261|51U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/flee
 LAST|P1093|150844|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9897779/cma-cgm-dignity"|S1476|en:"CMA CGM Group fleet: CMA CGM Dignity"|S813|+2026-12-26T00:00:00Z/11
 LAST|P571|+2020-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9897779/cma-cgm-dignity"|S1476|en:"CMA CGM Group fleet: CMA CGM Dignity"|S813|+2026-12-26T00:00:00Z/11
 LAST|P176|Q489251|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9897779/cma-cgm-dignity"|S1476|en:"CMA CGM Group fleet: CMA CGM Dignity"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/41649"|S1476|en:"DNV Vessel Register: CMA CGM DIGNITY (IMO 9897779)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9HA5502"|S854|"https://vesselregister.dnv.com/vesselregister/details/41649"|S1476|en:"DNV Vessel Register: CMA CGM DIGNITY (IMO 9897779)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/41649"|S1476|en:"DNV Vessel Register: CMA CGM DIGNITY (IMO 9897779)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"H3164"|S854|"https://vesselregister.dnv.com/vesselregister/details/41649"|S1476|en:"DNV Vessel Register: CMA CGM DIGNITY (IMO 9897779)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q483231|S854|"https://vesselregister.dnv.com/vesselregister/details/41649"|S1476|en:"DNV Vessel Register: CMA CGM DIGNITY (IMO 9897779)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/41649"|S1476|en:"DNV Vessel Register: CMA CGM DIGNITY (IMO 9897779)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|16U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/41649"|S1476|en:"DNV Vessel Register: CMA CGM DIGNITY (IMO 9897779)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|150783|S854|"https://vesselregister.dnv.com/vesselregister/details/41649"|S1476|en:"DNV Vessel Register: CMA CGM DIGNITY (IMO 9897779)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Daytona"
 LAST|Den|"car carrier"
@@ -5781,6 +5814,17 @@ LAST|P2261|51U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/flee
 LAST|P1093|128060|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996771/cma-cgm-copper"|S1476|en:"CMA CGM Group fleet: CMA CGM Copper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P729|+2026-06-19T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996771/cma-cgm-copper"|S1476|en:"CMA CGM Group fleet: CMA CGM Copper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P176|Q489251|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996771/cma-cgm-copper"|S1476|en:"CMA CGM Group fleet: CMA CGM Copper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/45792"|S1476|en:"DNV Vessel Register: CMA CGM COPPER (IMO 9996771)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9HA6527"|S854|"https://vesselregister.dnv.com/vesselregister/details/45792"|S1476|en:"DNV Vessel Register: CMA CGM COPPER (IMO 9996771)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/45792"|S1476|en:"DNV Vessel Register: CMA CGM COPPER (IMO 9996771)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P571|+2026-06-19T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/45792"|S1476|en:"DNV Vessel Register: CMA CGM COPPER (IMO 9996771)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"8221"|S854|"https://vesselregister.dnv.com/vesselregister/details/45792"|S1476|en:"DNV Vessel Register: CMA CGM COPPER (IMO 9996771)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q489251|S854|"https://vesselregister.dnv.com/vesselregister/details/45792"|S1476|en:"DNV Vessel Register: CMA CGM COPPER (IMO 9996771)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|335.23U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/45792"|S1476|en:"DNV Vessel Register: CMA CGM COPPER (IMO 9996771)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/45792"|S1476|en:"DNV Vessel Register: CMA CGM COPPER (IMO 9996771)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|15.5U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/45792"|S1476|en:"DNV Vessel Register: CMA CGM COPPER (IMO 9996771)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|128060|S854|"https://vesselregister.dnv.com/vesselregister/details/45792"|S1476|en:"DNV Vessel Register: CMA CGM COPPER (IMO 9996771)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/45792"|S1476|en:"DNV Vessel Register: CMA CGM COPPER (IMO 9996771)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Carmen"
 LAST|Den|"container ship"
@@ -5903,6 +5947,14 @@ LAST|P2261|51U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/flee
 LAST|P1093|150844|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9867827/cma-cgm-bali"|S1476|en:"CMA CGM Group fleet: CMA CGM Bali"|S813|+2026-12-26T00:00:00Z/11
 LAST|P571|+2021-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9867827/cma-cgm-bali"|S1476|en:"CMA CGM Group fleet: CMA CGM Bali"|S813|+2026-12-26T00:00:00Z/11
 LAST|P176|Q489251|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9867827/cma-cgm-bali"|S1476|en:"CMA CGM Group fleet: CMA CGM Bali"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/40598"|S1476|en:"DNV Vessel Register: CMA CGM BALI (IMO 9867827)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9HA5482"|S854|"https://vesselregister.dnv.com/vesselregister/details/40598"|S1476|en:"DNV Vessel Register: CMA CGM BALI (IMO 9867827)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/40598"|S1476|en:"DNV Vessel Register: CMA CGM BALI (IMO 9867827)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"S993"|S854|"https://vesselregister.dnv.com/vesselregister/details/40598"|S1476|en:"DNV Vessel Register: CMA CGM BALI (IMO 9867827)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q489251|S854|"https://vesselregister.dnv.com/vesselregister/details/40598"|S1476|en:"DNV Vessel Register: CMA CGM BALI (IMO 9867827)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/40598"|S1476|en:"DNV Vessel Register: CMA CGM BALI (IMO 9867827)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|16U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/40598"|S1476|en:"DNV Vessel Register: CMA CGM BALI (IMO 9867827)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|150844|S854|"https://vesselregister.dnv.com/vesselregister/details/40598"|S1476|en:"DNV Vessel Register: CMA CGM BALI (IMO 9867827)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Baikal"
 LAST|Den|"container ship"
@@ -5965,6 +6017,15 @@ LAST|P2261|51U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/flee
 LAST|P1093|150844|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9867841/cma-cgm-arctic"|S1476|en:"CMA CGM Group fleet: CMA CGM Arctic"|S813|+2026-12-26T00:00:00Z/11
 LAST|P571|+2022-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9867841/cma-cgm-arctic"|S1476|en:"CMA CGM Group fleet: CMA CGM Arctic"|S813|+2026-12-26T00:00:00Z/11
 LAST|P176|Q489251|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9867841/cma-cgm-arctic"|S1476|en:"CMA CGM Group fleet: CMA CGM Arctic"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/40600"|S1476|en:"DNV Vessel Register: CMA CGM ARCTIC (IMO 9867841)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9HA5601"|S854|"https://vesselregister.dnv.com/vesselregister/details/40600"|S1476|en:"DNV Vessel Register: CMA CGM ARCTIC (IMO 9867841)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/40600"|S1476|en:"DNV Vessel Register: CMA CGM ARCTIC (IMO 9867841)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"S995"|S854|"https://vesselregister.dnv.com/vesselregister/details/40600"|S1476|en:"DNV Vessel Register: CMA CGM ARCTIC (IMO 9867841)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q489251|S854|"https://vesselregister.dnv.com/vesselregister/details/40600"|S1476|en:"DNV Vessel Register: CMA CGM ARCTIC (IMO 9867841)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|366U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/40600"|S1476|en:"DNV Vessel Register: CMA CGM ARCTIC (IMO 9867841)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/40600"|S1476|en:"DNV Vessel Register: CMA CGM ARCTIC (IMO 9867841)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|16U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/40600"|S1476|en:"DNV Vessel Register: CMA CGM ARCTIC (IMO 9867841)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|150844|S854|"https://vesselregister.dnv.com/vesselregister/details/40600"|S1476|en:"DNV Vessel Register: CMA CGM ARCTIC (IMO 9867841)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Antigone"
 LAST|Den|"container ship"
@@ -6061,6 +6122,16 @@ LAST|P2261|43U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/flee
 LAST|P1093|73133|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9951575/cma-cgm-adventure"|S1476|en:"CMA CGM Group fleet: CMA CGM Adventure"|S813|+2026-12-26T00:00:00Z/11
 LAST|P729|+2024-12-13T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9951575/cma-cgm-adventure"|S1476|en:"CMA CGM Group fleet: CMA CGM Adventure"|S813|+2026-12-26T00:00:00Z/11
 LAST|P176|Q489243|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9951575/cma-cgm-adventure"|S1476|en:"CMA CGM Group fleet: CMA CGM Adventure"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/44047"|S1476|en:"DNV Vessel Register: CMA CGM ADVENTURE (IMO 9951575)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9HA6168"|S854|"https://vesselregister.dnv.com/vesselregister/details/44047"|S1476|en:"DNV Vessel Register: CMA CGM ADVENTURE (IMO 9951575)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/44047"|S1476|en:"DNV Vessel Register: CMA CGM ADVENTURE (IMO 9951575)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P571|+2024-12-13T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/44047"|S1476|en:"DNV Vessel Register: CMA CGM ADVENTURE (IMO 9951575)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"SN2591"|S854|"https://vesselregister.dnv.com/vesselregister/details/44047"|S1476|en:"DNV Vessel Register: CMA CGM ADVENTURE (IMO 9951575)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q489243|S854|"https://vesselregister.dnv.com/vesselregister/details/44047"|S1476|en:"DNV Vessel Register: CMA CGM ADVENTURE (IMO 9951575)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|43U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44047"|S1476|en:"DNV Vessel Register: CMA CGM ADVENTURE (IMO 9951575)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|15U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44047"|S1476|en:"DNV Vessel Register: CMA CGM ADVENTURE (IMO 9951575)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|73133|S854|"https://vesselregister.dnv.com/vesselregister/details/44047"|S1476|en:"DNV Vessel Register: CMA CGM ADVENTURE (IMO 9951575)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/44047"|S1476|en:"DNV Vessel Register: CMA CGM ADVENTURE (IMO 9951575)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Zingaro"
 LAST|Den|"container ship"
@@ -6153,6 +6224,18 @@ LAST|P2261|51U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/flee
 LAST|P1093|128060|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996745/cma-cgm-thorium"|S1476|en:"CMA CGM Group fleet: CMA CGM Thorium"|S813|+2026-12-26T00:00:00Z/11
 LAST|P729|+2026-01-15T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996745/cma-cgm-thorium"|S1476|en:"CMA CGM Group fleet: CMA CGM Thorium"|S813|+2026-12-26T00:00:00Z/11
 LAST|P176|Q489251|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996745/cma-cgm-thorium"|S1476|en:"CMA CGM Group fleet: CMA CGM Thorium"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/45789"|S1476|en:"DNV Vessel Register: CMA CGM THORIUM (IMO 9996745)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9HA6420"|S854|"https://vesselregister.dnv.com/vesselregister/details/45789"|S1476|en:"DNV Vessel Register: CMA CGM THORIUM (IMO 9996745)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/45789"|S1476|en:"DNV Vessel Register: CMA CGM THORIUM (IMO 9996745)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P571|+2026-01-15T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/45789"|S1476|en:"DNV Vessel Register: CMA CGM THORIUM (IMO 9996745)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"8218"|S854|"https://vesselregister.dnv.com/vesselregister/details/45789"|S1476|en:"DNV Vessel Register: CMA CGM THORIUM (IMO 9996745)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q489251|S854|"https://vesselregister.dnv.com/vesselregister/details/45789"|S1476|en:"DNV Vessel Register: CMA CGM THORIUM (IMO 9996745)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|335.23U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/45789"|S1476|en:"DNV Vessel Register: CMA CGM THORIUM (IMO 9996745)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/45789"|S1476|en:"DNV Vessel Register: CMA CGM THORIUM (IMO 9996745)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|15.5U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/45789"|S1476|en:"DNV Vessel Register: CMA CGM THORIUM (IMO 9996745)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|128060|S854|"https://vesselregister.dnv.com/vesselregister/details/45789"|S1476|en:"DNV Vessel Register: CMA CGM THORIUM (IMO 9996745)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/45789"|S1476|en:"DNV Vessel Register: CMA CGM THORIUM (IMO 9996745)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/45789"|S1476|en:"DNV Vessel Register: CMA CGM THORIUM (IMO 9996745)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Taormina"
 LAST|Den|"container ship"
@@ -6201,6 +6284,14 @@ LAST|P2261|51U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/flee
 LAST|P1093|150844|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9867839/cma-cgm-symi"|S1476|en:"CMA CGM Group fleet: CMA CGM Symi"|S813|+2026-12-26T00:00:00Z/11
 LAST|P571|+2022-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9867839/cma-cgm-symi"|S1476|en:"CMA CGM Group fleet: CMA CGM Symi"|S813|+2026-12-26T00:00:00Z/11
 LAST|P176|Q489251|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9867839/cma-cgm-symi"|S1476|en:"CMA CGM Group fleet: CMA CGM Symi"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/40599"|S1476|en:"DNV Vessel Register: CMA CGM SYMI (IMO 9867839)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9HA5600"|S854|"https://vesselregister.dnv.com/vesselregister/details/40599"|S1476|en:"DNV Vessel Register: CMA CGM SYMI (IMO 9867839)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/40599"|S1476|en:"DNV Vessel Register: CMA CGM SYMI (IMO 9867839)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"S994"|S854|"https://vesselregister.dnv.com/vesselregister/details/40599"|S1476|en:"DNV Vessel Register: CMA CGM SYMI (IMO 9867839)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q489251|S854|"https://vesselregister.dnv.com/vesselregister/details/40599"|S1476|en:"DNV Vessel Register: CMA CGM SYMI (IMO 9867839)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/40599"|S1476|en:"DNV Vessel Register: CMA CGM SYMI (IMO 9867839)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|16U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/40599"|S1476|en:"DNV Vessel Register: CMA CGM SYMI (IMO 9867839)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|150844|S854|"https://vesselregister.dnv.com/vesselregister/details/40599"|S1476|en:"DNV Vessel Register: CMA CGM SYMI (IMO 9867839)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Silverstone"
 LAST|Den|"car carrier"
@@ -6230,6 +6321,17 @@ LAST|P2261|51U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/flee
 LAST|P1093|128060|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996769/cma-cgm-silver"|S1476|en:"CMA CGM Group fleet: CMA CGM Silver"|S813|+2026-12-26T00:00:00Z/11
 LAST|P729|+2026-04-02T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996769/cma-cgm-silver"|S1476|en:"CMA CGM Group fleet: CMA CGM Silver"|S813|+2026-12-26T00:00:00Z/11
 LAST|P176|Q489251|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996769/cma-cgm-silver"|S1476|en:"CMA CGM Group fleet: CMA CGM Silver"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/45791"|S1476|en:"DNV Vessel Register: CMA CGM SILVER (IMO 9996769)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9HA6492"|S854|"https://vesselregister.dnv.com/vesselregister/details/45791"|S1476|en:"DNV Vessel Register: CMA CGM SILVER (IMO 9996769)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/45791"|S1476|en:"DNV Vessel Register: CMA CGM SILVER (IMO 9996769)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P571|+2026-04-02T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/45791"|S1476|en:"DNV Vessel Register: CMA CGM SILVER (IMO 9996769)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"8220"|S854|"https://vesselregister.dnv.com/vesselregister/details/45791"|S1476|en:"DNV Vessel Register: CMA CGM SILVER (IMO 9996769)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q489251|S854|"https://vesselregister.dnv.com/vesselregister/details/45791"|S1476|en:"DNV Vessel Register: CMA CGM SILVER (IMO 9996769)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|335.23U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/45791"|S1476|en:"DNV Vessel Register: CMA CGM SILVER (IMO 9996769)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/45791"|S1476|en:"DNV Vessel Register: CMA CGM SILVER (IMO 9996769)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|15.5U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/45791"|S1476|en:"DNV Vessel Register: CMA CGM SILVER (IMO 9996769)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|128060|S854|"https://vesselregister.dnv.com/vesselregister/details/45791"|S1476|en:"DNV Vessel Register: CMA CGM SILVER (IMO 9996769)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/45791"|S1476|en:"DNV Vessel Register: CMA CGM SILVER (IMO 9996769)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Scandola"
 LAST|Den|"container ship"
@@ -6294,6 +6396,15 @@ LAST|P2261|51U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/flee
 LAST|P1093|150844|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9924429/cma-cgm-pride"|S1476|en:"CMA CGM Group fleet: CMA CGM Pride"|S813|+2026-12-26T00:00:00Z/11
 LAST|P571|+2020-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9924429/cma-cgm-pride"|S1476|en:"CMA CGM Group fleet: CMA CGM Pride"|S813|+2026-12-26T00:00:00Z/11
 LAST|P176|Q489251|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9924429/cma-cgm-pride"|S1476|en:"CMA CGM Group fleet: CMA CGM Pride"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/43104"|S1476|en:"DNV Vessel Register: CMA CGM PRIDE (IMO 9924429)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9HA5650"|S854|"https://vesselregister.dnv.com/vesselregister/details/43104"|S1476|en:"DNV Vessel Register: CMA CGM PRIDE (IMO 9924429)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/43104"|S1476|en:"DNV Vessel Register: CMA CGM PRIDE (IMO 9924429)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"H3178"|S854|"https://vesselregister.dnv.com/vesselregister/details/43104"|S1476|en:"DNV Vessel Register: CMA CGM PRIDE (IMO 9924429)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q483231|S854|"https://vesselregister.dnv.com/vesselregister/details/43104"|S1476|en:"DNV Vessel Register: CMA CGM PRIDE (IMO 9924429)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|366U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/43104"|S1476|en:"DNV Vessel Register: CMA CGM PRIDE (IMO 9924429)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/43104"|S1476|en:"DNV Vessel Register: CMA CGM PRIDE (IMO 9924429)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|16U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/43104"|S1476|en:"DNV Vessel Register: CMA CGM PRIDE (IMO 9924429)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|150783|S854|"https://vesselregister.dnv.com/vesselregister/details/43104"|S1476|en:"DNV Vessel Register: CMA CGM PRIDE (IMO 9924429)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Pointe-Noire"
 LAST|Den|"container ship"
@@ -6390,6 +6501,16 @@ LAST|P2261|43U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/flee
 LAST|P1093|73133|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9951563/cma-cgm-passion"|S1476|en:"CMA CGM Group fleet: CMA CGM Passion"|S813|+2026-12-26T00:00:00Z/11
 LAST|P729|+2024-08-26T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9951563/cma-cgm-passion"|S1476|en:"CMA CGM Group fleet: CMA CGM Passion"|S813|+2026-12-26T00:00:00Z/11
 LAST|P176|Q489243|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9951563/cma-cgm-passion"|S1476|en:"CMA CGM Group fleet: CMA CGM Passion"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/44046"|S1476|en:"DNV Vessel Register: CMA CGM PASSION (IMO 9951563)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9HA6098"|S854|"https://vesselregister.dnv.com/vesselregister/details/44046"|S1476|en:"DNV Vessel Register: CMA CGM PASSION (IMO 9951563)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/44046"|S1476|en:"DNV Vessel Register: CMA CGM PASSION (IMO 9951563)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P571|+2024-08-26T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/44046"|S1476|en:"DNV Vessel Register: CMA CGM PASSION (IMO 9951563)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"SN2590"|S854|"https://vesselregister.dnv.com/vesselregister/details/44046"|S1476|en:"DNV Vessel Register: CMA CGM PASSION (IMO 9951563)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q489243|S854|"https://vesselregister.dnv.com/vesselregister/details/44046"|S1476|en:"DNV Vessel Register: CMA CGM PASSION (IMO 9951563)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|43U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44046"|S1476|en:"DNV Vessel Register: CMA CGM PASSION (IMO 9951563)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|15U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44046"|S1476|en:"DNV Vessel Register: CMA CGM PASSION (IMO 9951563)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|73133|S854|"https://vesselregister.dnv.com/vesselregister/details/44046"|S1476|en:"DNV Vessel Register: CMA CGM PASSION (IMO 9951563)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/44046"|S1476|en:"DNV Vessel Register: CMA CGM PASSION (IMO 9951563)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Paraty"
 LAST|Den|"container ship"
@@ -6452,6 +6573,17 @@ LAST|P2261|51U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/flee
 LAST|P1093|128060|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996757/cma-cgm-osmium"|S1476|en:"CMA CGM Group fleet: CMA CGM Osmium"|S813|+2026-12-26T00:00:00Z/11
 LAST|P729|+2026-02-23T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996757/cma-cgm-osmium"|S1476|en:"CMA CGM Group fleet: CMA CGM Osmium"|S813|+2026-12-26T00:00:00Z/11
 LAST|P176|Q489251|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996757/cma-cgm-osmium"|S1476|en:"CMA CGM Group fleet: CMA CGM Osmium"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/45790"|S1476|en:"DNV Vessel Register: CMA CGM OSMIUM (IMO 9996757)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9HA6475"|S854|"https://vesselregister.dnv.com/vesselregister/details/45790"|S1476|en:"DNV Vessel Register: CMA CGM OSMIUM (IMO 9996757)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/45790"|S1476|en:"DNV Vessel Register: CMA CGM OSMIUM (IMO 9996757)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P571|+2026-02-23T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/45790"|S1476|en:"DNV Vessel Register: CMA CGM OSMIUM (IMO 9996757)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"8219"|S854|"https://vesselregister.dnv.com/vesselregister/details/45790"|S1476|en:"DNV Vessel Register: CMA CGM OSMIUM (IMO 9996757)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q489251|S854|"https://vesselregister.dnv.com/vesselregister/details/45790"|S1476|en:"DNV Vessel Register: CMA CGM OSMIUM (IMO 9996757)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|335.23U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/45790"|S1476|en:"DNV Vessel Register: CMA CGM OSMIUM (IMO 9996757)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/45790"|S1476|en:"DNV Vessel Register: CMA CGM OSMIUM (IMO 9996757)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|15.5U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/45790"|S1476|en:"DNV Vessel Register: CMA CGM OSMIUM (IMO 9996757)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|128060|S854|"https://vesselregister.dnv.com/vesselregister/details/45790"|S1476|en:"DNV Vessel Register: CMA CGM OSMIUM (IMO 9996757)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/45790"|S1476|en:"DNV Vessel Register: CMA CGM OSMIUM (IMO 9996757)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Nantong"
 LAST|Den|"container ship"
@@ -6495,6 +6627,15 @@ LAST|P2262|10U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/flee
 LAST|P2043|199.9U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9946075/cma-cgm-monaco"|S1476|en:"CMA CGM Group fleet: CMA CGM Monaco"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2261|38U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9946075/cma-cgm-monaco"|S1476|en:"CMA CGM Group fleet: CMA CGM Monaco"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|72000|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9946075/cma-cgm-monaco"|S1476|en:"CMA CGM Group fleet: CMA CGM Monaco"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/44005"|S1476|en:"DNV Vessel Register: CMA CGM MONACO (IMO 9946075)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9HA5941"|S854|"https://vesselregister.dnv.com/vesselregister/details/44005"|S1476|en:"DNV Vessel Register: CMA CGM MONACO (IMO 9946075)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/44005"|S1476|en:"DNV Vessel Register: CMA CGM MONACO (IMO 9946075)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P571|+2024-02-02T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/44005"|S1476|en:"DNV Vessel Register: CMA CGM MONACO (IMO 9946075)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"JLZ8210418"|S854|"https://vesselregister.dnv.com/vesselregister/details/44005"|S1476|en:"DNV Vessel Register: CMA CGM MONACO (IMO 9946075)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|199.9U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44005"|S1476|en:"DNV Vessel Register: CMA CGM MONACO (IMO 9946075)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|38U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44005"|S1476|en:"DNV Vessel Register: CMA CGM MONACO (IMO 9946075)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|10U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44005"|S1476|en:"DNV Vessel Register: CMA CGM MONACO (IMO 9946075)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|71706|S854|"https://vesselregister.dnv.com/vesselregister/details/44005"|S1476|en:"DNV Vessel Register: CMA CGM MONACO (IMO 9946075)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Mercury"
 LAST|Den|"container ship"
@@ -6511,6 +6652,17 @@ LAST|P2261|51U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/flee
 LAST|P1093|128060|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996719/cma-cgm-mercury"|S1476|en:"CMA CGM Group fleet: CMA CGM Mercury"|S813|+2026-12-26T00:00:00Z/11
 LAST|P729|+2025-08-27T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996719/cma-cgm-mercury"|S1476|en:"CMA CGM Group fleet: CMA CGM Mercury"|S813|+2026-12-26T00:00:00Z/11
 LAST|P176|Q489251|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996719/cma-cgm-mercury"|S1476|en:"CMA CGM Group fleet: CMA CGM Mercury"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/45786"|S1476|en:"DNV Vessel Register: CMA CGM MERCURY (IMO 9996719)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9HA6347"|S854|"https://vesselregister.dnv.com/vesselregister/details/45786"|S1476|en:"DNV Vessel Register: CMA CGM MERCURY (IMO 9996719)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/45786"|S1476|en:"DNV Vessel Register: CMA CGM MERCURY (IMO 9996719)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P571|+2025-08-27T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/45786"|S1476|en:"DNV Vessel Register: CMA CGM MERCURY (IMO 9996719)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"8215"|S854|"https://vesselregister.dnv.com/vesselregister/details/45786"|S1476|en:"DNV Vessel Register: CMA CGM MERCURY (IMO 9996719)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q489251|S854|"https://vesselregister.dnv.com/vesselregister/details/45786"|S1476|en:"DNV Vessel Register: CMA CGM MERCURY (IMO 9996719)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|335.23U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/45786"|S1476|en:"DNV Vessel Register: CMA CGM MERCURY (IMO 9996719)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/45786"|S1476|en:"DNV Vessel Register: CMA CGM MERCURY (IMO 9996719)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|15.5U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/45786"|S1476|en:"DNV Vessel Register: CMA CGM MERCURY (IMO 9996719)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|128060|S854|"https://vesselregister.dnv.com/vesselregister/details/45786"|S1476|en:"DNV Vessel Register: CMA CGM MERCURY (IMO 9996719)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/45786"|S1476|en:"DNV Vessel Register: CMA CGM MERCURY (IMO 9996719)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Mercantour"
 LAST|Den|"container ship"
@@ -6557,6 +6709,15 @@ LAST|P2261|51U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/flee
 LAST|P1093|150844|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9897793/cma-cgm-liberty"|S1476|en:"CMA CGM Group fleet: CMA CGM Liberty"|S813|+2026-12-26T00:00:00Z/11
 LAST|P571|+2020-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9897793/cma-cgm-liberty"|S1476|en:"CMA CGM Group fleet: CMA CGM Liberty"|S813|+2026-12-26T00:00:00Z/11
 LAST|P176|Q489251|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9897793/cma-cgm-liberty"|S1476|en:"CMA CGM Group fleet: CMA CGM Liberty"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/41651"|S1476|en:"DNV Vessel Register: CMA CGM LIBERTY (IMO 9897793)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9HA5504"|S854|"https://vesselregister.dnv.com/vesselregister/details/41651"|S1476|en:"DNV Vessel Register: CMA CGM LIBERTY (IMO 9897793)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/41651"|S1476|en:"DNV Vessel Register: CMA CGM LIBERTY (IMO 9897793)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"H3166"|S854|"https://vesselregister.dnv.com/vesselregister/details/41651"|S1476|en:"DNV Vessel Register: CMA CGM LIBERTY (IMO 9897793)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q483231|S854|"https://vesselregister.dnv.com/vesselregister/details/41651"|S1476|en:"DNV Vessel Register: CMA CGM LIBERTY (IMO 9897793)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|366U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/41651"|S1476|en:"DNV Vessel Register: CMA CGM LIBERTY (IMO 9897793)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/41651"|S1476|en:"DNV Vessel Register: CMA CGM LIBERTY (IMO 9897793)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|16U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/41651"|S1476|en:"DNV Vessel Register: CMA CGM LIBERTY (IMO 9897793)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|150783|S854|"https://vesselregister.dnv.com/vesselregister/details/41651"|S1476|en:"DNV Vessel Register: CMA CGM LIBERTY (IMO 9897793)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Legacy"
 LAST|Den|"container ship"
@@ -6573,6 +6734,17 @@ LAST|P2261|43U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/flee
 LAST|P1093|73133|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9951537/cma-cgm-legacy"|S1476|en:"CMA CGM Group fleet: CMA CGM Legacy"|S813|+2026-12-26T00:00:00Z/11
 LAST|P729|+2023-12-22T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9951537/cma-cgm-legacy"|S1476|en:"CMA CGM Group fleet: CMA CGM Legacy"|S813|+2026-12-26T00:00:00Z/11
 LAST|P176|Q489243|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9951537/cma-cgm-legacy"|S1476|en:"CMA CGM Group fleet: CMA CGM Legacy"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/44044"|S1476|en:"DNV Vessel Register: CMA CGM LEGACY (IMO 9951537)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9HA5933"|S854|"https://vesselregister.dnv.com/vesselregister/details/44044"|S1476|en:"DNV Vessel Register: CMA CGM LEGACY (IMO 9951537)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/44044"|S1476|en:"DNV Vessel Register: CMA CGM LEGACY (IMO 9951537)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P571|+2023-12-22T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/44044"|S1476|en:"DNV Vessel Register: CMA CGM LEGACY (IMO 9951537)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"SN2587"|S854|"https://vesselregister.dnv.com/vesselregister/details/44044"|S1476|en:"DNV Vessel Register: CMA CGM LEGACY (IMO 9951537)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q489243|S854|"https://vesselregister.dnv.com/vesselregister/details/44044"|S1476|en:"DNV Vessel Register: CMA CGM LEGACY (IMO 9951537)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|43U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44044"|S1476|en:"DNV Vessel Register: CMA CGM LEGACY (IMO 9951537)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|15U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44044"|S1476|en:"DNV Vessel Register: CMA CGM LEGACY (IMO 9951537)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|73133|S854|"https://vesselregister.dnv.com/vesselregister/details/44044"|S1476|en:"DNV Vessel Register: CMA CGM LEGACY (IMO 9951537)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/44044"|S1476|en:"DNV Vessel Register: CMA CGM LEGACY (IMO 9951537)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/44044"|S1476|en:"DNV Vessel Register: CMA CGM LEGACY (IMO 9951537)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Le Mans"
 LAST|Den|"car carrier"
@@ -6665,6 +6837,13 @@ LAST|P2261|51U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/flee
 LAST|P1093|150844|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9897781/cma-cgm-integrity"|S1476|en:"CMA CGM Group fleet: CMA CGM Integrity"|S813|+2026-12-26T00:00:00Z/11
 LAST|P571|+2020-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9897781/cma-cgm-integrity"|S1476|en:"CMA CGM Group fleet: CMA CGM Integrity"|S813|+2026-12-26T00:00:00Z/11
 LAST|P176|Q489251|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9897781/cma-cgm-integrity"|S1476|en:"CMA CGM Group fleet: CMA CGM Integrity"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/41650"|S1476|en:"DNV Vessel Register: CMA CGM INTEGRITY (IMO 9897781)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9HA5503"|S854|"https://vesselregister.dnv.com/vesselregister/details/41650"|S1476|en:"DNV Vessel Register: CMA CGM INTEGRITY (IMO 9897781)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/41650"|S1476|en:"DNV Vessel Register: CMA CGM INTEGRITY (IMO 9897781)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"H3165"|S854|"https://vesselregister.dnv.com/vesselregister/details/41650"|S1476|en:"DNV Vessel Register: CMA CGM INTEGRITY (IMO 9897781)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q483231|S854|"https://vesselregister.dnv.com/vesselregister/details/41650"|S1476|en:"DNV Vessel Register: CMA CGM INTEGRITY (IMO 9897781)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|16U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/41650"|S1476|en:"DNV Vessel Register: CMA CGM INTEGRITY (IMO 9897781)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|150783|S854|"https://vesselregister.dnv.com/vesselregister/details/41650"|S1476|en:"DNV Vessel Register: CMA CGM INTEGRITY (IMO 9897781)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Indianapolis"
 LAST|Den|"car carrier"
@@ -6678,6 +6857,14 @@ LAST|P2262|10U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/flee
 LAST|P2043|199.9U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9953717/cma-cgm-indianapolis"|S1476|en:"CMA CGM Group fleet: CMA CGM Indianapolis"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2261|38U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9953717/cma-cgm-indianapolis"|S1476|en:"CMA CGM Group fleet: CMA CGM Indianapolis"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|71675|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9953717/cma-cgm-indianapolis"|S1476|en:"CMA CGM Group fleet: CMA CGM Indianapolis"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/44065"|S1476|en:"DNV Vessel Register: CMA CGM INDIANAPOLIS (IMO 9953717)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9HA5878"|S854|"https://vesselregister.dnv.com/vesselregister/details/44065"|S1476|en:"DNV Vessel Register: CMA CGM INDIANAPOLIS (IMO 9953717)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/44065"|S1476|en:"DNV Vessel Register: CMA CGM INDIANAPOLIS (IMO 9953717)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P571|+2023-12-20T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/44065"|S1476|en:"DNV Vessel Register: CMA CGM INDIANAPOLIS (IMO 9953717)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"W0300"|S854|"https://vesselregister.dnv.com/vesselregister/details/44065"|S1476|en:"DNV Vessel Register: CMA CGM INDIANAPOLIS (IMO 9953717)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|38U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44065"|S1476|en:"DNV Vessel Register: CMA CGM INDIANAPOLIS (IMO 9953717)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|10U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44065"|S1476|en:"DNV Vessel Register: CMA CGM INDIANAPOLIS (IMO 9953717)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|71675|S854|"https://vesselregister.dnv.com/vesselregister/details/44065"|S1476|en:"DNV Vessel Register: CMA CGM INDIANAPOLIS (IMO 9953717)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Imagination"
 LAST|Den|"container ship"
@@ -6754,6 +6941,18 @@ LAST|P2261|51U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/flee
 LAST|P1093|128060|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996783/cma-cgm-gold"|S1476|en:"CMA CGM Group fleet: CMA CGM Gold"|S813|+2026-12-26T00:00:00Z/11
 LAST|P729|+2026-10-02T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996783/cma-cgm-gold"|S1476|en:"CMA CGM Group fleet: CMA CGM Gold"|S813|+2026-12-26T00:00:00Z/11
 LAST|P176|Q489251|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996783/cma-cgm-gold"|S1476|en:"CMA CGM Group fleet: CMA CGM Gold"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/45793"|S1476|en:"DNV Vessel Register: CMA CGM GOLD (IMO 9996783)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9HA6593"|S854|"https://vesselregister.dnv.com/vesselregister/details/45793"|S1476|en:"DNV Vessel Register: CMA CGM GOLD (IMO 9996783)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/45793"|S1476|en:"DNV Vessel Register: CMA CGM GOLD (IMO 9996783)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P571|+2026-10-02T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/45793"|S1476|en:"DNV Vessel Register: CMA CGM GOLD (IMO 9996783)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"8222"|S854|"https://vesselregister.dnv.com/vesselregister/details/45793"|S1476|en:"DNV Vessel Register: CMA CGM GOLD (IMO 9996783)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q489251|S854|"https://vesselregister.dnv.com/vesselregister/details/45793"|S1476|en:"DNV Vessel Register: CMA CGM GOLD (IMO 9996783)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|335.23U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/45793"|S1476|en:"DNV Vessel Register: CMA CGM GOLD (IMO 9996783)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|51U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/45793"|S1476|en:"DNV Vessel Register: CMA CGM GOLD (IMO 9996783)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|15.5U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/45793"|S1476|en:"DNV Vessel Register: CMA CGM GOLD (IMO 9996783)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|128060|S854|"https://vesselregister.dnv.com/vesselregister/details/45793"|S1476|en:"DNV Vessel Register: CMA CGM GOLD (IMO 9996783)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/45793"|S1476|en:"DNV Vessel Register: CMA CGM GOLD (IMO 9996783)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/45793"|S1476|en:"DNV Vessel Register: CMA CGM GOLD (IMO 9996783)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Fiordland"
 LAST|Den|"container ship"

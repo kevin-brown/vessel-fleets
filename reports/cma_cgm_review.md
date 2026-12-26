@@ -4,7 +4,7 @@ Covers CMA CGM, APL and Mercosul Line ships. The batch is `next_quickstatements.
 
 ## What the batch does
 
-6798 commands on 401 ships: 285 existing items and 116 new ones.
+6997 commands on 401 ships: 285 existing items and 116 new ones.
 
 - **Operator:** 244 existing ships and all 116 new ones get CMA CGM.
 - **Flags:** 104 existing ships change current flag and 36 get their first.
@@ -62,22 +62,22 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 | Missing | Ships | Where to look |
 |---|---|---|
 | Operator | 2 | CMA CGM releases and [fleet pages](https://www.cma-cgm.com); Equasis company history; charter lists from Seaspan, Costamare, Danaos, Global Ship Lease, MPC and Euroseas |
-| Build date | 122 | Class register (see the lists below); Equasis |
+| Build date | 108 | Class register (see the lists below); Equasis |
 | Beam | 1 | Class register |
 | Length | 1 | Class register |
 | Gross tonnage | 2 | Class register; Equasis |
-| Yard number | 182 | Class register; shipbuilder releases |
-| Builder | 96 | Class register; shipbuilder releases |
-| Home port | 99 | Class register; EU MRV |
+| Yard number | 162 | Class register; shipbuilder releases |
+| Builder | 95 | Class register; shipbuilder releases |
+| Home port | 78 | Class register; EU MRV |
 | Official name | 2 | Equasis; class register |
 | MMSI | 78 | Equasis; [IMO GISIS](https://gisis.imo.org) |
-| Owner (not listed per ship) | 269 | Equasis registered owner. Most of these ships are chartered, and leasing companies are not added |
+| Owner (not listed per ship) | 266 | Equasis registered owner. Most of these ships are chartered, and leasing companies are not added |
 
 **Needs a second source:** operator for 95 ships (EU MRV only), flag for 0 (EU MRV or Coast Guard only), size and build year for 22 (Coast Guard only). The same places apply.
 
 ### Ships to look up in a class register
 
-212 ships, grouped by the society in the [IACS vessels-in-class file](https://iacs.org.uk/membership/vessels-in-class) of 17 December 2026. Each group is in priority order: flag, then call sign, then the number of facts missing. Search by IMO number. A register will not settle operator or MMSI.
+192 ships, grouped by the society in the [IACS vessels-in-class file](https://iacs.org.uk/membership/vessels-in-class) of 17 December 2026. Each group is in priority order: flag, then call sign, then the number of facts missing. Search by IMO number. A register will not settle operator or MMSI.
 
 #### Bureau Veritas (147)
 
@@ -233,33 +233,6 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 | CMA CGM Maputo | 9491628 | – | operator, size and build year | – |
 | CMA CGM Mozart | 9280615 | – | size and build year | – |
 
-#### DNV (20)
-
-[DNV Vessel Register](https://vesselregister.dnv.com)
-
-| Ship | IMO | Missing | Second source for | Also classed with |
-|---|---|---|---|---|
-| CMA CGM Indianapolis | 9953717 | MMSI, build date, yard no., builder, home port | – | – |
-| CMA CGM Monaco | 9946075 | MMSI, build date, yard no., builder, home port | – | – |
-| CMA CGM Adventure | 9951575 | MMSI, build date, yard no., home port | – | – |
-| CMA CGM Atlantic | 1093468 | build date, yard no., builder, home port | – | – |
-| CMA CGM Copper | 9996771 | MMSI, build date, yard no., home port | – | – |
-| CMA CGM Gold | 9996783 | MMSI, build date, yard no., home port | – | – |
-| CMA CGM Legacy | 9951537 | MMSI, build date, yard no., home port | – | – |
-| CMA CGM Mercury | 9996719 | MMSI, build date, yard no., home port | – | – |
-| CMA CGM Osmium | 9996757 | MMSI, build date, yard no., home port | – | – |
-| CMA CGM Pacific | 1093482 | build date, yard no., builder, home port | – | – |
-| CMA CGM Passion | 9951563 | MMSI, build date, yard no., home port | – | – |
-| CMA CGM Silver | 9996769 | MMSI, build date, yard no., home port | – | – |
-| CMA CGM Thorium | 9996745 | MMSI, build date, yard no., home port | – | – |
-| CMA CGM Arctic | 9867841 | MMSI, yard no., home port | – | – |
-| CMA CGM Bali | 9867827 | MMSI, yard no., home port | – | – |
-| CMA CGM Dignity | 9897779 | MMSI, yard no., home port | – | – |
-| CMA CGM Integrity | 9897781 | MMSI, yard no., home port | – | – |
-| CMA CGM Liberty | 9897793 | MMSI, yard no., home port | – | – |
-| CMA CGM Pride | 9924429 | MMSI, yard no., home port | – | – |
-| CMA CGM Symi | 9867839 | MMSI, yard no., home port | – | – |
-
 #### Lloyd's Register (16)
 
 [Lloyd's Register](https://www.lr.org)
@@ -289,7 +262,6 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 
 | Ship | IMO | Missing | Second source for | Also classed with |
 |---|---|---|---|---|
-| CMA CGM Sorbonne | 9839210 | build date, yard no., builder, home port | – | Bureau Veritas |
 | CMA CGM Concorde | 9839208 | build date, yard no., builder | – | Bureau Veritas |
 | CMA CGM Jacques Junior | 9722716 | yard no., home port | – | Bureau Veritas |
 | CMA CGM Niagara | 9722675 | build date, yard no. | operator, size and build year | Bureau Veritas |
@@ -302,6 +274,7 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 | CMA CGM Libra | 9399193 | yard no. | – | – |
 | CMA CGM Louvre | 9839143 | build date | operator | Bureau Veritas |
 | CMA CGM Montmartre | 9839155 | build date | operator | Bureau Veritas |
+| CMA CGM Sorbonne | 9839210 | yard no. | – | Bureau Veritas |
 | CMA CGM Tanya | 9722704 | yard no. | – | Bureau Veritas |
 | CMA CGM Trocadero | 9839167 | build date | – | Bureau Veritas |
 
@@ -335,43 +308,63 @@ Equasis names the class
 
 ### Ships that need another source
 
-88 ships where only the operator or MMSI is open, or whose class record is already used.
+108 ships where only the operator or MMSI is open, or whose class record is already used.
 
 | Ship | IMO | Missing | Second source for |
 |---|---|---|---|
 | APL Saipan | 9239850 | MMSI | operator |
 | CMA CGM Abu Dhabi | 9802499 | yard no., builder | operator |
+| CMA CGM Adventure | 9951575 | MMSI | – |
 | CMA CGM Ambarli | 9436422 | builder | operator |
 | CMA CGM Apollon | 9882516 | builder | operator |
+| CMA CGM Arctic | 9867841 | MMSI | – |
 | CMA CGM Arica | 9395094 | builder | – |
 | CMA CGM Aristote | 9360154 | yard no. | – |
+| CMA CGM Atlantic | 1093468 | builder | – |
 | CMA CGM Attila | 9433793 | builder | – |
+| CMA CGM Bali | 9867827 | MMSI | – |
 | CMA CGM Bianca | 9436367 | builder | – |
 | CMA CGM Big Sur | 9938169 | builder | operator |
 | CMA CGM Callao | 9395068 | builder | – |
 | CMA CGM Cebu | 9362736 | builder | operator |
 | CMA CGM Champs Elysees | 9839131 | builder | operator |
+| CMA CGM Copper | 9996771 | MMSI | – |
 | CMA CGM Dakar | 9448827 | builder | – |
 | CMA CGM Debussy | 9445576 | build date | operator |
 | CMA CGM Diamond | 9405033 | yard no., builder | – |
+| CMA CGM Dignity | 9897779 | MMSI | – |
 | CMA CGM Francoise Sagan | 9356696 | yard no. | operator |
+| CMA CGM Gold | 9996783 | MMSI | – |
+| CMA CGM Indianapolis | 9953717 | MMSI, builder | – |
+| CMA CGM Integrity | 9897781 | MMSI | – |
 | CMA CGM Kribi | 9694543 | yard no. | – |
 | CMA CGM Krypton | 9996733 | builder | – |
+| CMA CGM Legacy | 9951537 | MMSI | – |
 | CMA CGM Lekki | 9694555 | yard no. | – |
+| CMA CGM Liberty | 9897793 | MMSI | – |
 | CMA CGM Louga | 9745550 | builder | operator |
 | CMA CGM Manaus | 9434917 | yard no. | – |
 | CMA CGM Melisande | 9473028 | builder | – |
 | CMA CGM Mendelssohn | 9449106 | MMSI, builder | operator |
+| CMA CGM Mercury | 9996719 | MMSI | – |
+| CMA CGM Monaco | 9946075 | MMSI, builder | – |
 | CMA CGM Montreal | 9363417 | builder | operator |
 | CMA CGM Neva | 9745548 | builder | operator |
 | CMA CGM Norma | 9299812 | yard no. | – |
 | CMA CGM Osaka | 9400291 | yard no. | – |
+| CMA CGM Osmium | 9996757 | MMSI | – |
+| CMA CGM Pacific | 1093482 | builder | – |
+| CMA CGM Passion | 9951563 | MMSI | – |
 | CMA CGM Phoenix | 9597501 | tonnage, home port | operator |
 | CMA CGM Platon | 9362437 | yard no. | – |
 | CMA CGM Pregolia | 9745500 | builder | operator |
+| CMA CGM Pride | 9924429 | MMSI | – |
 | CMA CGM Rodolphe | 9729075 | builder | operator |
 | CMA CGM Samson | 9436379 | builder | – |
+| CMA CGM Silver | 9996769 | MMSI | – |
+| CMA CGM Symi | 9867839 | MMSI | – |
 | CMA CGM Tancredi | 9436355 | builder | – |
+| CMA CGM Thorium | 9996745 | MMSI | – |
 | CMA CGM Tokyo | 9629380 | build date, beam | operator |
 | CMA CGM Veracruz | 9418377 | MMSI | – |
 | CMA CGM Vila Do Conde | 9434929 | yard no. | – |
