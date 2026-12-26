@@ -281,3 +281,6 @@ Q7892541|P730|+1979-00-00T00:00:00Z/9|S854|"https://web.archive.org/web/20070301
 Q7892541|P879|"WAL-604"|S854|"https://web.archive.org/web/20070301174231/http://tps.cr.nps.gov/nhl/detail.cfm?ResourceId=2088&ResourceType=Structure"|S1476|en:"Lightship WAL-604 Columbia"|S813|+2026-12-26T00:00:00Z/11
 Q7892541|P2043|39.0U11573|S854|"https://web.archive.org/web/20110105085736/http://rudyalicelighthouse.net/NWLts/LV604/LV604.htm"|S1476|en:"WLV 604 - Columbia Lightship"|S813|+2026-12-26T00:00:00Z/11
 Q7892541|P879|"WLV-604"|S854|"https://web.archive.org/web/20110105085736/http://rudyalicelighthouse.net/NWLts/LV604/LV604.htm"|S1476|en:"WLV 604 - Columbia Lightship"|S813|+2026-12-26T00:00:00Z/11
+Q7892546|P137|Q11224|P580|+1951-02-00T00:00:00Z/10|P582|+1976-01-01T00:00:00Z/11|S854|"https://web.archive.org/web/20110105081823/http://rudyalicelighthouse.net/CalLts/LV605/LV605.htm"|S1476|en:"WLV 605 - Lightship Relief"|S813|+2026-12-26T00:00:00Z/11
+Q7892546|P879|"WAL-605"|S854|"https://web.archive.org/web/20110105081823/http://rudyalicelighthouse.net/CalLts/LV605/LV605.htm"|S1476|en:"WLV 605 - Lightship Relief"|S813|+2026-12-26T00:00:00Z/11
+Q7892546|P879|"WLV-605"|S854|"https://web.archive.org/web/20110105081823/http://rudyalicelighthouse.net/CalLts/LV605/LV605.htm"|S1476|en:"WLV 605 - Lightship Relief"|S813|+2026-12-26T00:00:00Z/11
