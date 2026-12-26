@@ -1,13 +1,13 @@
 # CMA CGM fleet: what is still missing
 
-26 December 2026. CMA CGM, APL and Mercosul Line ships, counting `next_quickstatements.txt` as run.
+26 December 2026. CMA CGM, APL and Mercosul Line ships, as on Wikidata after batches 92318 and 92326.
 
-60 of 418 ships are missing something.
+61 of 418 ships are missing something.
 
 | Missing | Ships | Where to look |
 |---|---|---|
 | yard no. | 39 | Class register; shipbuilder releases |
-| home port | 27 | Class register; EU MRV |
+| home port | 28 | Class register; EU MRV |
 | builder | 22 | Class register; shipbuilder releases |
 | beam | 2 | Class register |
 | build date | 1 | Class register; Equasis (year) |
@@ -40,6 +40,14 @@ Search by IMO number. A linked ship name opens its CMA CGM page, which you have 
 | CMA CGM Longoni | 9673654 | builder |
 | CMA CGM Scandola | 9859129 | yard no. |
 
+### Bureau Veritas (1)
+
+[BV fleet search](https://marine-offshore.bureauveritas.com/bv-fleet)
+
+| Ship | IMO | Missing |
+|---|---|---|
+| CMA CGM Marco Polo | 9454436 | home port |
+
 ### Not listed by IACS (1)
 
 Equasis names the class
@@ -58,7 +66,7 @@ Equasis names the class
 
 ## Builders with no Wikidata item
 
-The builder is known from Bureau Veritas. Shanghai Jiangnan Changxing Heavy Industry now has an item (Q143121481), and the batch links its ships. The rest have no clear item.
+The builder is known from Bureau Veritas. Shanghai Jiangnan Changxing Heavy Industry now has an item (Q143121481), and its ships are linked to it. The rest have no clear item.
 
 | Builder, as BV names it | Ships |
 |---|---|
@@ -156,6 +164,6 @@ Send the CMA CGM ship page or the Equasis history for any that are still in the 
 
 Another 44 ships on the list are due in 2027 or 2028 and have no item.
 
-VesselFinder values for the gaps above are in `vesselfinder_leads.csv`. They are tracker figures; only the MMSI numbers are in the batch, cited to VesselFinder as of 26 December 2026.
+VesselFinder values for the gaps above are in `vesselfinder_leads.csv`. They are tracker figures; only the MMSI numbers were added to Wikidata, cited to VesselFinder as of 26 December 2026.
 
 The fleet is about 700 ships. Chartered ships that do not carry a CMA CGM name are not covered here.
