@@ -1,0 +1,13 @@
+Q105768559|P137|Q30642747|S854|"https://www.seaspancorp.com/operating-fleet/"|S1476|en:"Operating Fleet | Seaspan Corp"|S813|+2026-12-26T00:00:00Z/11
+Q83639107|P137|Q30642747|S854|"https://www.seaspancorp.com/operating-fleet/"|S1476|en:"Operating Fleet | Seaspan Corp"|S813|+2026-12-26T00:00:00Z/11
+Q84254161|P137|Q30642747|S854|"https://www.seaspancorp.com/operating-fleet/"|S1476|en:"Operating Fleet | Seaspan Corp"|S813|+2026-12-26T00:00:00Z/11
+Q83643085|P137|Q30642747|S854|"https://www.seaspancorp.com/operating-fleet/"|S1476|en:"Operating Fleet | Seaspan Corp"|S813|+2026-12-26T00:00:00Z/11
+Q84254757|P137|Q30642747|S854|"https://www.seaspancorp.com/operating-fleet/"|S1476|en:"Operating Fleet | Seaspan Corp"|S813|+2026-12-26T00:00:00Z/11
+Q105769616|P137|Q30642747|S854|"https://www.seaspancorp.com/operating-fleet/"|S1476|en:"Operating Fleet | Seaspan Corp"|S813|+2026-12-26T00:00:00Z/11
+Q105769322|P137|Q30642747|S854|"https://www.seaspancorp.com/operating-fleet/"|S1476|en:"Operating Fleet | Seaspan Corp"|S813|+2026-12-26T00:00:00Z/11
+Q105769722|P137|Q30642747|S854|"https://www.seaspancorp.com/operating-fleet/"|S1476|en:"Operating Fleet | Seaspan Corp"|S813|+2026-12-26T00:00:00Z/11
+Q83632190|P137|Q30642747|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Containership Fleet List - Costamare IR"|S813|+2026-12-26T00:00:00Z/11
+Q85981114|P137|Q30642747|S854|"https://www.costamare.com/fleet/containership-fleet-list"|S1476|en:"Containership Fleet List - Costamare IR"|S813|+2026-12-26T00:00:00Z/11
+Q85984105|P137|Q30642747|S854|"https://www.mpc-container.com/files/mfn/4e46548e-f5fe-474f-9cfc-d84a4aaf7ff2/mpcc-q2-2026-earnings-call.pdf"|S1476|en:"MPC Container Ships ASA Q2 2026 Earnings Call"|S813|+2026-12-26T00:00:00Z/11
+Q83632270|P137|Q30642747|S854|"https://finance.yahoo.com/markets/stocks/articles/global-ship-lease-reports-results-130000370.html"|S1476|en:"Global Ship Lease Reports Results for the Third Quarter of 2026"|S577|+2026-11-09T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q84262388|P137|Q30642747|S854|"https://finance.yahoo.com/markets/stocks/articles/global-ship-lease-reports-results-130000370.html"|S1476|en:"Global Ship Lease Reports Results for the Third Quarter of 2026"|S577|+2026-11-09T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
