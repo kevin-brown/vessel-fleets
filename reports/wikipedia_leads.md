@@ -16,7 +16,6 @@ Ships already covered in next_quickstatements.txt are no longer listed.
 | USCGC Cormorant | February 18, 2022 | Decommissioned (no citation)| [Q142294710](https://en.wikipedia.org/wiki/USCGC_Cormorant) |
 | USCGC Pontchartrain | 19 October 1973 | Scrapped, 1974 | [Q7866226](https://en.wikipedia.org/wiki/USCGC_Pontchartrain_%28WHEC-70%29) |
 | USCGC Taney | 7 December 1986 | Museum ship | [Q2468103](https://en.wikipedia.org/wiki/USCGC_Taney) |
-| USS LCI-326 | May 1946 | Transferred to the Maritime Commission for disposal, 2 February 1948 | [Q126891400](https://en.wikipedia.org/wiki/USS_LCI%28L%29-326) |
 | USS McCulloch | - | Became part of U.S. Coast Guard fleet, 28 January  | [Q1960884](https://en.wikipedia.org/wiki/USS_McCulloch) |
 | United States lightship Nantucket | - | Museum ship | [Q2270033](https://en.wikipedia.org/wiki/United_States_lightship_Nantucket_%28LV-112%29) |
 | USCGC Tarpon | - | To MCAS Cherry Point (no citation) | [Q142242785](https://en.wikipedia.org/wiki/Marine_Protector-class_patrol_boat) |
@@ -63,5 +62,4 @@ Ships already covered in next_quickstatements.txt are no longer listed.
 | USCGC Thetis | June 30, 1989 | [Q7866273](https://en.wikipedia.org/wiki/USCGC_Thetis_%28WMEC-910%29) |
 | USCGC White Alder | 1943 | [Q7866289](https://en.wikipedia.org/wiki/USCGC_White_Alder) |
 | USCGC Wyaconda | 30 May 1965 | [Q7866298](https://en.wikipedia.org/wiki/USCGC_Wyaconda) |
-| USS LCI-326 | 15 February 1943, as USS LCI(L)-326 | [Q126891400](https://en.wikipedia.org/wiki/USS_LCI%28L%29-326) |
 | USS McCulloch | 12 December 1897 | [Q1960884](https://en.wikipedia.org/wiki/USS_McCulloch) |
