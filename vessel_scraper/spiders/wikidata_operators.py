@@ -249,8 +249,9 @@ class WikidataONESpider(WikidataOperatorSpider):
 class WikidataEvergreenSpider(WikidataOperatorSpider):
     name = "wikidata_evergreen"
     default_operator = "Evergreen"
-    # Evergreen Marine, and a second item for Evergreen Marine Corp. (Taiwan).
-    default_entity_qids = ("Q706946", "Q131882719")
+    # Evergreen Marine, a second item for Evergreen Marine Corp. (Taiwan), and
+    # its Italian line Italia Marittima.
+    default_entity_qids = ("Q706946", "Q131882719", "Q1675041")
     require_imo = True
     default_fleet_slug = "evergreen"
 
