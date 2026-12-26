@@ -185,20 +185,40 @@ The Korean Register also shows ZIM as manager of Antwerp and San Diego. Like EU 
 | Hong Kong flag on ZIM Amber, ZIM Ruby, Moonstone and Jade I | One year's MRV port of registry, no dates | Equasis flag history |
 | ZIM USA and ZIM Canada: Marshall Islands flag, call sign, MMSI | ITU only; US Coast Guard still shows older Hong Kong or other call signs | Equasis; the classification society |
 
+## Second batch: ten more ships
+
+`reports/next_quickstatements.txt` adds ZIM as operator of ten ships, with names, flags and particulars. Three of them are new items.
+
+| Ships | Evidence that ZIM charters them |
+|---|---|
+| ZIM Albatross, ZIM Eagle, ZIM Falcon, Condor, Hawk I, Pelican I, Seagull | ZIM's 2022 release (eight 5,300 TEU newbuilds from Navios) and Navios's fleet list of 26 October 2026 |
+| ZIM Baltimore | The same release (five second-hand ships) and fleet list, charter to 2029 |
+| Danube, Ganges | ZIM's 2022 release (up to six 5,500 TEU newbuilds from HJ Shipbuilding, seven years); DNV shows both built there in 2023 |
+
+- **Matching is my inference:** neither Navios's list nor the ZIM releases name these ships as ZIM's. I matched them on size, yard, delivery date and the ZIM names they were delivered with.
+- **Renamed ships:** Condor, Hawk I, Pelican I, Seagull, Danube and Ganges have dropped "ZIM" from their names. I treated the charters as still running.
+- **Unsourced figures removed:** beam on ZIM Eagle, Condor and ZIM Baltimore.
+- **Hindi:** ZIM Baltimore keeps its old Hindi label.
+
+## The other sixteen of the 26
+
+| Ships | Why not added | What would settle it |
+|---|---|---|
+| ZIM Norfolk (9710220), ZIM Xiamen (9710232) | Search results say Global Ship Lease extended both ZIM charters into 2032, but I could not open a source | Open the [Q1 2026 results](https://www.globalshiplease.com/node/15401/pdf) and send the fleet table |
+| ZIM Aries (9963217), ZIM Gemini (9963229), ZIM Scorpio (9963231) | Probably the three ships ZIM chartered from a Kenon affiliate, but no source I read names them | Equasis, or a charter report that names them |
+| ZIM Thailand (9936513), ZIM Bangkok (9936525), ZIM Wilmington (9699115) | No charter source found | Equasis; the owner's fleet list |
+| Sparrow (9960497) | Renamed, and Navios's listed charter ended in November 2026 | Navios's next fleet list |
+| Nestos, ex ZIM Yangtze (9954175) | Changed owner, manager and flag | ZIM or the new owner |
+| Jamaica ex ZIM Luanda (9403229), Panda 006 ex ZIM Alabama (9677026), Savannah (9250971), Shekou Star (9322322), Vancouver Star (9322334), Yokohama Star (9322346) | No longer ZIM names, and nothing shows a current charter | Probably returned to their owners |
+
 ## Not covered
 
-This is a first batch. ZIM reported about 112 container ships and 13 car carriers in its Q3 2026 results; Wikidata now has 45, plus Four Star, which is listed in error.
-
-- **Navios:** Zim Baltimore (9395953), Zim Eagle (9960502), Zim Falcon (9960514) and Zim Albatross (9960540) are on Navios's list under those names, but it states no charterer.
-- **Name only so far:** ZIM Shanghai (9305570), ZIM Yantian (9305582), ZIM Norfolk (9710220), ZIM Xiamen (9710232), ZIM Thailand (9936513), ZIM Yangtze (9954175).
-- **The rest**, including all the car carriers, I have not identified.
+ZIM reported about 112 container ships and 13 car carriers in its Q3 2026 results. Wikidata has 45, plus Four Star, which is listed in error; the second batch brings that to 55. The car carriers are not identified.
 
 ### Where to identify them
 
 | Ships | Where to look |
 |---|---|
-| The four Navios ships | Navios Partners' 20-F and 6-K charter tables on sec.gov (open in a browser); ZIM's 13-ship charter announcement of 2021; Equasis |
-| The six with only a name | Equasis company history; the owner's fleet list; US Coast Guard PSIX for the latest name |
 | Unidentified container ships | Fleet lists of Global Ship Lease, Danaos, MPC Container Ships, Euroseas and other tonnage providers (only Seaspan's, Costamare's and Navios's gave ZIM names so far); ZIM's charter releases |
 | Car carriers | ZIM's releases and 20-F; car-carrier owners' fleet lists; EU MRV to check names |
 
