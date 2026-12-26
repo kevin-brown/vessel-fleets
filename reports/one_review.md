@@ -7,7 +7,7 @@
 - `one.csv` on `main` (pulled 25 December) has all 184. Its flags differ from ONE's list only on the four ships under Judgement calls; ONE Orinoco and Parana have none. It shows China for the three Seaspan ships, where Gard shows Singapore.
 
 ## Batch 3 (`next_quickstatements.txt`)
-764 lines. It passes lint; the preview has not been run since the Seaspan and later ClassNK changes. Run it once.
+837 lines. It passes lint; the preview has not been run since the Seaspan and later ClassNK changes. Run it once.
 
 - **MMSI and call signs:** from VesselFinder, fetched at one request every 10 seconds. MMSI coverage goes from 47 ships to 179. Each value matches the ship's flag number range.
 - **This departs from the fleet-review rule** that ship trackers are leads, not references. Delete the lines citing vesselfinder.com if you would rather keep to it.
@@ -29,6 +29,8 @@ Twelve more ClassNK ships: NYK Constellation, Daedalus, Remus, Paula and Silvia,
 Five more ClassNK ships: ONE Honolulu, Maxim and Meishan, MOL Proficiency and Creation. Gross tonnage is replaced on Honolulu, Maxim and Meishan, and deadweight on Meishan.
 
 Three more ClassNK ships: NYK Diana, Joanna and Laura.
+
+Six more ClassNK ships: Bay, Alexandria, Bear Mountain, San Francisco and Seattle Bridge, and ONE Hangzhou Bay.
 
 ## What batch 91691 changed
 
@@ -80,13 +82,13 @@ The counts and tables below include both batches.
 
 ## Screenshots needed, by class register
 
-114 ships need more information. Start at the top of a table: ships with the most missing fields come first. Any number per message is fine, as long as each screenshot shows the IMO number.
+108 ships need more information. Start at the top of a table: ships with the most missing fields come first. Any number per message is fine, as long as each screenshot shows the IMO number.
 
 Capture the general particulars, dimensions, tonnage and builder details. ClassNK shows all of them on one page. I have not checked the other registers. **Missing** has no value on Wikidata; **Confirm** has a value with no source.
 
 MMSI is left out of these tables; batch 3 covers it.
 
-### ClassNK (61)
+### ClassNK (55)
 
 [ClassNK Register of Ships](https://www.classnk.or.jp/register/regships/regships.aspx), search by IMO. ONE Swan and ONE Motivator are placed here from their safety certificates and web results, not a class record.
 
@@ -103,7 +105,6 @@ MMSI is left out of these tables; batch 3 covers it.
 | ONE Modern | 9475636 | width/beam, yard no. | flag, builder |
 | One Henry Hudson | 9302176 | width/beam, yard no. | flag, builder |
 | One Humber | 9302140 | call sign, width/beam | builder, yard no. |
-| Bay Bridge | 9463267 | builder, yard no. | width/beam |
 | MOL Charisma | 9321249 | width/beam, yard no. | builder |
 | MOL Courage | 9321263 | width/beam, yard no. | builder |
 | Mol Celebration | 9321251 | builder, yard no. | width/beam |
@@ -119,13 +120,11 @@ MMSI is left out of these tables; batch 3 covers it.
 | One Commitment | 9629902 | builder, yard no. |  |
 | One Hanoi | 9588093 | builder, yard no. |  |
 | ONE Hawk | 9741413 | width/beam | flag, GT, length, deadweight, builder, yard no. |
-| Alexandria Bridge | 9409039 | yard no. | length, width/beam, deadweight, builder, TEU |
 | NYK Fushimi | 9487964 | width/beam | flag, length, deadweight, builder, yard no. |
 | NYK Futago | 9487524 | width/beam | flag, length, deadweight, builder, yard no. |
 | ONE Blue Jay | 9741372 | width/beam | port, GT, length, builder, yard no. |
 | ONE Grus | 9806067 | width/beam | port, GT, length, builder, yard no. |
 | ONE Pearl River | 9444986 | call sign | length, width/beam, deadweight, builder, yard no. |
-| Bear Mountain Bridge | 9463293 | yard no. | flag, length, width/beam, builder |
 | NYK Demeter | 9337664 | width/beam | length, deadweight, builder, yard no. |
 | NYK Rumina | 9416991 | yard no. | length, width/beam, builder, TEU |
 | ONE Cygnus | 9806081 | width/beam | port, GT, builder, yard no. |
@@ -138,13 +137,10 @@ MMSI is left out of these tables; batch 3 covers it.
 | ONE Olympus | 9312987 | width/beam | builder, yard no. |
 | ONE Orpheus | 9313008 | width/beam | builder, yard no. |
 | One Stork | 9784788 | width/beam | builder, yard no. |
-| San Francisco Bridge | 9560364 | port | builder, yard no. |
-| Seattle Bridge | 9560352 | call sign | builder, yard no. |
 | NYK Vesta | 9312808 | width/beam | builder |
 | One Houston | 9566382 | yard no. | builder |
 | NYK Venus | 9312793 | width/beam |  |
 | NYK Virgo | 9312810 | width/beam |  |
-| One Hangzhou Bay | 9566394 | yard no. |  |
 | One Cosmos | 9388340 |  | flag, call sign, port, length, width/beam, deadweight, builder, yard no., TEU |
 | ONE Premium | 9444261 |  | GT, length, width/beam, deadweight, builder, yard no., TEU |
 | One Apus | 9806079 |  | port, width/beam, deadweight, builder, yard no. |
