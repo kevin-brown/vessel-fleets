@@ -212,10 +212,11 @@ Also missing for every ship: flag start dates and earlier flags (Equasis flag hi
 
 ## Chartered ships
 
-Each gets `operator: OOCL` with point in time 31 December 2025, referenced to the page of the annual report. Nothing ends the statement.
+Each gets `operator: OOCL` with point in time 31 December 2025, referenced to the page of the annual report.
 
-- **The spider will list all 62**, because it treats any statement without an end as current. Ships marked "renamed since" have probably left OOCL; I found no date to end them.
-- The COSCO ships keep their COSCO operator statements, so they will be in both fleets.
+- Manet (now MSC Zambezi II) and COSCO Hope (now Seaspan Hope) also get an end time of "unknown value". The end rests on the new name; the annual report reference does not show it.
+- Buxmelody, Stratford, SPIL Nirmala and ALS Vesta have been renamed too, but the new names do not show who has them, so they are left current. The spider will list these and every other chartered ship not ended.
+- 15 of the chartered ships also have a current COSCO operator statement, so they will be in both fleets. No OOCL-named ship does.
 - Matches rest on name, build year and ship type (capacity is consistent with tonnage). Renamed ships were matched through Wikidata, EU MRV or a web search.
 - Items still showing an older name were not renamed.
 - Bright Tsubaki and Moresby Chief have no ITU or DNV record found, so their IMO number cites VesselFinder.
