@@ -2,13 +2,13 @@
 
 26 December 2026. CMA CGM, APL and Mercosul Line ships, counting `next_quickstatements.txt` as run.
 
-71 of 418 ships are missing something.
+60 of 417 ships are missing something.
 
 | Missing | Ships | Where to look |
 |---|---|---|
 | yard no. | 39 | Class register; shipbuilder releases |
-| builder | 32 | Class register; shipbuilder releases |
-| home port | 28 | Class register; EU MRV |
+| home port | 27 | Class register; EU MRV |
+| builder | 22 | Class register; shipbuilder releases |
 | beam | 2 | Class register |
 | build date | 1 | Class register; Equasis (year) |
 
@@ -16,7 +16,7 @@
 
 Search by IMO number. A linked ship name opens its CMA CGM page, which you have not sent yet and may fill a gap. Registers do not give MMSI.
 
-### Lloyd's Register (15)
+### Lloyd's Register (17)
 
 [Lloyd's Register](https://www.lr.org)
 
@@ -36,7 +36,9 @@ Search by IMO number. A linked ship name opens its CMA CGM page, which you have 
 | CMA CGM Hope | 9897755 | yard no., home port |
 | CMA CGM Unity | 9897767 | yard no., home port |
 | CMA CGM Valencia | 9322358 | yard no., home port |
+| CMA CGM Iguacu | 9859131 | yard no. |
 | CMA CGM Longoni | 9673654 | builder |
+| CMA CGM Scandola | 9859129 | yard no. |
 
 ### Not listed by IACS (1)
 
@@ -56,11 +58,10 @@ Equasis names the class
 
 ## Builders with no Wikidata item
 
-The builder is known from Bureau Veritas. The batch creates Shanghai Jiangnan Changxing Heavy Industry, and its ships are linked in a follow-up once it has a QID. The rest have no clear item.
+The builder is known from Bureau Veritas. Shanghai Jiangnan Changxing Heavy Industry now has an item (Q143121481), and the batch links its ships. The rest have no clear item.
 
 | Builder, as BV names it | Ships |
 |---|---|
-| SHANGHAI JIANGNAN CHANGXING HEAVY INDUSTRY CO., LTD. | CMA CGM Benjamin Franklin, CMA CGM Vasco de Gama |
 | Jiangsu New Yangzi Shipbuilding Co.,Ltd. | CMA CGM Sinnamary |
 | Qingdao Yangfan Shipbuilding Co.,Ltd | CMA CGM Baikal |
 | Shanghai Jiangnan Changxing Shipbuilding Co.,Ltd. | CMA CGM Apollon |
@@ -78,13 +79,10 @@ A register record is already used for these, or a register would not have the fa
 | CMA CGM Alhambra | 9961336 | home port |
 | CMA CGM Aristote | 9360154 | yard no. |
 | CMA CGM Arkansas | 9722651 | yard no. |
-| CMA CGM Attila | 9433793 | builder |
-| CMA CGM Bianca | 9436367 | builder |
 | CMA CGM Concorde | 9839208 | yard no. |
 | CMA CGM Escurial | 9961374 | home port |
 | CMA CGM Francoise Sagan | 9356696 | yard no. |
 | CMA CGM Grand Palais | 9987225 | home port |
-| CMA CGM Iguacu | 9859131 | yard no. |
 | CMA CGM Indianapolis | 9953717 | builder |
 | CMA CGM Jacques Junior | 9722716 | yard no. |
 | CMA CGM Khao Sok | 9925837 | builder |
@@ -93,29 +91,21 @@ A register record is already used for these, or a register would not have the fa
 | CMA CGM Lekki | 9694555 | yard no. |
 | CMA CGM Leo | 9399208 | yard no. |
 | CMA CGM Libra | 9399193 | yard no. |
-| [CMA CGM Louga](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9745550/cma-cgm-louga) | 9745550 | builder |
-| CMA CGM Melisande | 9473028 | builder |
 | CMA CGM Monaco | 9946075 | builder |
-| [CMA CGM Neva](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9745548/cma-cgm-neva) | 9745548 | builder |
 | CMA CGM Niagara | 9722675 | yard no. |
 | CMA CGM Norma | 9299812 | yard no. |
 | CMA CGM Osaka | 9400291 | yard no. |
 | CMA CGM Petra | 9977701 | home port |
 | CMA CGM Phoenix | 9597501 | home port |
 | CMA CGM Platon | 9362437 | yard no. |
-| [CMA CGM Pregolia](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9745500/cma-cgm-pregolia) | 9745500 | builder |
 | CMA CGM Puget | 9248124 | yard no. |
 | [CMA CGM Rodolphe](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729075/cma-cgm-rodolphe) | 9729075 | builder |
 | CMA CGM Saigon | 9357547 | builder |
-| [CMA CGM Samson](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436379/cma-cgm-samson) | 9436379 | builder |
-| CMA CGM Scandola | 9859129 | yard no. |
 | CMA CGM Sorbonne | 9839210 | yard no. |
-| CMA CGM Tancredi | 9436355 | builder |
 | CMA CGM Tanya | 9722704 | yard no. |
 | CMA CGM Tokyo | 9629380 | beam |
 | CMA CGM Visby | 9961324 | home port |
 | CMA CGM Xiamen | 9400069 | yard no. |
-| Noah | 9265586 | home port |
 | President Grant | 9938339 | home port |
 | President JQ Adams | 9938327 | home port |
 | President LB Johnson | 9938377 | home port |
@@ -135,8 +125,8 @@ Each needs a source for its operator.
 |---|---|---|
 | CMA CGM Bellini | – | ITU: call sign C6TH5, MMSI 311632000, Bahamas, 10 February 2017. Not found on Equasis by name |
 | CMA CGM Berlioz | – | ITU: call sign C6CP5, MMSI 311000536, Bahamas, 6 May 2019. Not found on Equasis by name |
-| CMA CGM Lotus | – | ITU: call sign 6AJJ, MMSI 622112801, Egypt, 17 March 2025. A different ship from the newbuild of this name (IMO 1093963), which the batch creates |
-| CMA CGM Lotus (newbuild) | 1093963 | Created by the batch with no operator. Keel laid 10 November 2026; Equasis dates the name from May 2027 |
+| CMA CGM Lotus | – | ITU: call sign 6AJJ, MMSI 622112801, Egypt, 17 March 2025. A different ship from the newbuild of this name (IMO 1093963), which now has an item |
+| CMA CGM Lotus (newbuild) | 1093963 | Created with no operator. Keel laid 10 November 2026; Equasis dates the name from May 2027 |
 
 ## Listed by Equasis, not on Wikidata as CMA CGM
 
