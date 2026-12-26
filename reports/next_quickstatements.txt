@@ -993,6 +993,39 @@ Q84260816|P587|"229340000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1
 Q83632235|P587|"311043300"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM AFRICA TWO, call sign C6YR9 (updated 14 March 2025)"|S813|+2026-12-25T00:00:00Z/11
 Q83641264|P587|"215175000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM BLUE WHALE, call sign 9HA4994 (updated 2 April 2025)"|S813|+2026-12-25T00:00:00Z/11
 Q83638403|P587|"215192000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM CALLISTO, call sign 9HA5006 (updated 1 October 2019)"|S813|+2026-12-25T00:00:00Z/11
+Q83490519|P587|"563247000"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2097249"|S1476|en:"ITU MARS ship station: APL ESPLANADE, call sign S6LT4"|S813|+2026-12-26T00:00:00Z/11
+Q83490519|P2317|"S6LT4"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2097249"|S1476|en:"ITU MARS ship station: APL ESPLANADE, call sign S6LT4"|S813|+2026-12-26T00:00:00Z/11
+Q83490519|P8047|Q334|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2097249"|S1476|en:"ITU MARS ship station: APL ESPLANADE, call sign S6LT4"|S813|+2026-12-26T00:00:00Z/11
+Q83490519|P1093|152350|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2097249"|S1476|en:"ITU MARS ship station: APL ESPLANADE, call sign S6LT4"|S813|+2026-12-26T00:00:00Z/11
+Q83490519|P1448|en:"APL Esplanade"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2097249"|S1476|en:"ITU MARS ship station: APL ESPLANADE, call sign S6LT4"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q104378569$E27CD33B-88FC-41D8-AD03-2872C63F2E1E
+-STATEMENT|Q104378569$50166E2A-F336-41D3-A39C-103B35E2417B
+-STATEMENT|Q104378569$A41F5FA7-52CC-4765-AE17-1B08768F1B4D
+Q104378569|P8047|Q233|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1915371"|S1476|en:"ITU MARS ship station: CMA CGM FORT FLEUR D'EPEE, call sign 9HA6087"|S813|+2026-12-26T00:00:00Z/11
+Q104378569|P2317|"9HA6087"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1915371"|S1476|en:"ITU MARS ship station: CMA CGM FORT FLEUR D'EPEE, call sign 9HA6087"|S813|+2026-12-26T00:00:00Z/11
+Q104378569|P587|"249057000"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1915371"|S1476|en:"ITU MARS ship station: CMA CGM FORT FLEUR D'EPEE, call sign 9HA6087"|S813|+2026-12-26T00:00:00Z/11
+Q104378569|P1093|36946|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1915371"|S1476|en:"ITU MARS ship station: CMA CGM FORT FLEUR D'EPEE, call sign 9HA6087"|S813|+2026-12-26T00:00:00Z/11
+Q104378569|P137|Q1023867|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1915371"|S1476|en:"ITU MARS ship station: CMA CGM FORT FLEUR D'EPEE, call sign 9HA6087"|S813|+2026-12-26T00:00:00Z/11
+Q104378569|P1448|en:"CMA CGM Fort Fleur d'Epee"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1915371"|S1476|en:"ITU MARS ship station: CMA CGM FORT FLEUR D'EPEE, call sign 9HA6087"|S813|+2026-12-26T00:00:00Z/11
+Q104378569|Lde|"CMA CGM Fort Fleur d'Epee"
+Q104378569|Ade|"CMA CGM Fort Fleur Depee"
+Q104378569|Len|"CMA CGM Fort Fleur d'Epee"
+Q104378569|Aen|"CMA CGM Fort Fleur Depee"
+Q104378569|Lga|"CMA CGM Fort Fleur d'Epee"
+Q104378569|Aga|"CMA CGM Fort Fleur Depee"
+Q104378569|Lnb|"CMA CGM Fort Fleur d'Epee"
+Q104378569|Anb|"CMA CGM Fort Fleur Depee"
+Q104378569|Lpap|"CMA CGM Fort Fleur d'Epee"
+Q104378569|Apap|"CMA CGM Fort Fleur Depee"
+-STATEMENT|Q104378568$663062CE-C67F-443F-8DAD-DD9D06443C6B
+-STATEMENT|Q104378568$C196284D-D36D-4FA4-93DB-E39D044DB958
+-STATEMENT|Q104378568$5D301D6C-DADB-458C-9484-62DDE5FAF867
+Q104378568|P8047|Q233|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1917834"|S1476|en:"ITU MARS ship station: CMA CGM FORT SAINT CHARLES, call sign 9HA6088"|S813|+2026-12-26T00:00:00Z/11
+Q104378568|P2317|"9HA6088"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1917834"|S1476|en:"ITU MARS ship station: CMA CGM FORT SAINT CHARLES, call sign 9HA6088"|S813|+2026-12-26T00:00:00Z/11
+Q104378568|P587|"249058000"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1917834"|S1476|en:"ITU MARS ship station: CMA CGM FORT SAINT CHARLES, call sign 9HA6088"|S813|+2026-12-26T00:00:00Z/11
+Q104378568|P1093|36946|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1917834"|S1476|en:"ITU MARS ship station: CMA CGM FORT SAINT CHARLES, call sign 9HA6088"|S813|+2026-12-26T00:00:00Z/11
+Q104378568|P137|Q1023867|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1917834"|S1476|en:"ITU MARS ship station: CMA CGM FORT SAINT CHARLES, call sign 9HA6088"|S813|+2026-12-26T00:00:00Z/11
+Q104378568|P1448|en:"CMA CGM Fort Saint Charles"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1917834"|S1476|en:"ITU MARS ship station: CMA CGM FORT SAINT CHARLES, call sign 9HA6088"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"APL Saipan"
 LAST|Den|"container ship"

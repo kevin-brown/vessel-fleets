@@ -4,18 +4,18 @@ Scope is the spider's: CMA CGM, APL and Mercosul Line.
 
 ## The batch: `next_quickstatements.txt`
 
-1381 commands:
+1414 commands:
 
 - **123 existing ships** get CMA CGM as operator.
 - **31 new items** are created for ships with no Wikidata item found by IMO number or name.
 - **Ship details** are filled in where an item lacked them and a citable source had them (see below).
-- **180 statements are removed** where a sourced fact disagrees with an unsourced one: 54 ports of registry, 43 flags, 43 call signs, 12 operators, 12 lengths, 7 gross tonnages, 4 official names, 4 draughts and 1 yard number. One of the flags is "Nazism" on CMA CGM Jacques Saadé (Q103459981).
+- **186 statements are removed** where a sourced fact disagrees with an unsourced one: 54 ports of registry, 45 flags, 45 call signs, 2 MMSI numbers, 12 operators, 12 lengths, 7 gross tonnages, 4 official names, 4 draughts and 1 yard number. One of the flags is "Nazism" on CMA CGM Jacques Saadé (Q103459981).
 - **Labels** replace "IMO 1234567" placeholders and old names, and the old names are kept as aliases.
 - **No ranks** are set. No preferred statement on these items was in the way, so none is changed.
 
-The preview changes the current flag of 43 existing ships and gives 17 ships a first one.
+The preview changes the current flag of 45 existing ships and gives 17 ships a first one.
 
-**Sources:** 1042 lines carry a reference. The rest create items, set labels, aliases and descriptions, or remove statements.
+**Sources:** 1059 lines carry a reference. The rest create items, set labels, aliases and descriptions, or remove statements.
 
 Lint passes with no errors. The preview shows no failing lines. It does report four items with two flags and no end date, which is expected from the rule below. It ran against item copies taken earlier on 25 December; a query showed none of the cached items had changed since.
 
@@ -27,6 +27,7 @@ Lint passes with no errors. The preview shows no failing lines. It does report f
 - **Small differences** are not disagreements: under 0.5 m in length, 0.2 m in beam or draught, or a yard number that differs only by a yard prefix or leading zeros.
 - **Removed operators:** the 12 other operators (CPO, Reederei Nord, Columbia, Seatrade, Zeaborn) had no source. What replaces them rests on EU MRV, which names the ship manager. Check you are content with that.
 - **Removed flags:** 16 of them are replaced on a US Coast Guard record, which can lag.
+- **Also outdated, left alone:** CMA CGM Fort Saint Charles (Q104378568) still has Marseille as port of registry. ITU gives no port.
 - **Not touched:** Stena Forecaster's length and beam (Q10573165) carry a "determination method" qualifier, so they may measure something else.
 
 ### Sourced on both sides
@@ -98,9 +99,9 @@ Sources are the DNV Vessel Register (class society), US Coast Guard PSIX and EU 
 | Draught | 18 | not counted |
 | Gross tonnage | 10 | 32 |
 | Builder | 10 | 55 |
-| MMSI | 29 | 111 |
+| MMSI | 32 | 110 |
 
-- **MMSI:** 29 from the ITU register (MARS). It refused further requests (HTTP 403) several times, so the rest are in [Ships to look up on ITU](#ships-to-look-up-on-itu). Records for APL Saipan (US, 2022) and CMA CGM Aquila (UK, 2018) are left out: both ships are now under the Malta flag, so those numbers are probably obsolete.
+- **MMSI:** 32 from the ITU register (MARS). It refused further requests (HTTP 403) several times, so the rest are in [Ships to look up on ITU](#ships-to-look-up-on-itu). Records for APL Saipan (US, 2022) and CMA CGM Aquila (UK, 2018) are left out: both ships are now under the Malta flag, so those numbers are probably obsolete.
 - **Container capacity (TEU)** was not found in these sources and is not filled.
 - **Owner:** single-ship and leasing companies are not added.
 - **Bureau Veritas** was not used: its search needs a key from its own web page. Its ships rely on the Coast Guard and EU records.
@@ -131,13 +132,13 @@ A sensible next batch is the chartered ships, starting with Seaspan, Costamare, 
 
 ## Gaps ship by ship
 
-181 of the 208 ships are missing something, rest on a weak single source, or both.
+180 of the 208 ships are missing something, rest on a weak single source, or both.
 
 ### Where to look
 
 | Gap | Ships missing it | Possible sources | Access |
 |---|---|---|---|
-| MMSI | 111 | [Equasis](https://www.equasis.org), [IMO GISIS](https://gisis.imo.org), [ITU MARS](https://www.itu.int/mmsapp/ShipStation/list) | Equasis and GISIS need your login. Search MARS in your browser, by call sign |
+| MMSI | 110 | [Equasis](https://www.equasis.org), [IMO GISIS](https://gisis.imo.org), [ITU MARS](https://www.itu.int/mmsapp/ShipStation/list) | Equasis and GISIS need your login. Search MARS in your browser, by call sign |
 | Call sign | 32 | Equasis, ITU MARS, the ship's class register | As above |
 | Owner | 140 | Equasis registered owner, CMA CGM releases | Login. Leave out single-ship and leasing companies |
 | Build date, size, tonnage | 16 build date, 82 beam, 19 length, 32 tonnage | [Bureau Veritas](https://marine-offshore.bureauveritas.com/bv-fleet), [Lloyd's Register](https://www.lr.org), [ABS](https://ww2.eagle.org), [ClassNK](https://www.classnk.or.jp), [RINA](https://www.rina.org); Equasis names the class society | Mostly browser search |
@@ -217,10 +218,10 @@ Ships where DNV names a CMA CGM company as owner or manager are not listed for o
 | CMA CGM Everglade | 9894985 | new | MMSI, owner, build date, beam, yard no., builder, call sign, tonnage, length, home port, flag | operator | neither |
 | CMA CGM Fort Bourbon | 9966752 | new | MMSI, owner | flag | DNV |
 | CMA CGM Fort De France | 9809825 | Q104378566 | owner, beam, builder | operator | USCG |
-| CMA CGM Fort Fleur Depee | 9809851 | Q104378569 | owner, beam, builder, official name | operator | USCG |
+| CMA CGM Fort Fleur Depee | 9809851 | Q104378569 | owner, beam, builder | – | USCG |
 | CMA CGM Fort James | 9966764 | new | MMSI, owner | flag | DNV |
 | CMA CGM Fort Royal | 9809837 | Q104378567 | owner, beam, builder | operator | neither |
-| CMA CGM Fort Saint Charles | 9809849 | Q104378568 | owner, beam, builder, official name | operator | neither |
+| CMA CGM Fort Saint Charles | 9809849 | Q104378568 | owner, beam, builder | – | neither |
 | CMA CGM Fort St Pierre | 9261891 | Q2931718 | owner, beam, call sign | operator | USCG |
 | CMA CGM Fort Ste Marie | 9261906 | Q22248256 | owner, beam, yard no. | operator | USCG |
 | CMA CGM Galapagos | 9894997 | new | MMSI, owner, yard no., builder, tonnage, home port | operator, size or build year | USCG |
@@ -319,7 +320,6 @@ Ships where DNV names a CMA CGM company as owner or manager are not listed for o
 | Letavia | 9246683 | Q84260670 | MMSI, official name | – | DNV |
 | Lilly Schulte | 9449106 | Q84262061 | MMSI, builder, official name | – | DNV |
 | MCC Kyoto | 9357547 | Q84260098 | MMSI, owner, beam, builder, official name | operator | neither |
-| MOL Quintet | 9632038 | Q83490519 | MMSI | – | DNV |
 | Maersk Langkloof | 9635652 | Q83638031 | MMSI, owner, beam, yard no., official name | operator | USCG |
 | Marion Dufresne | 7208388 | Q15833995 | MMSI, owner, yard no., official name, tonnage, home port | – | neither |
 | Melbourne Strait | 9362736 | Q84261635 | MMSI, builder, official name | – | DNV |
@@ -352,13 +352,13 @@ Equasis screenshots of the name, flag and company history (https://www.equasis.o
 |---|---|---|
 | 9265586 | CMA CGM Agadir (Q85214874) | Now named NOAH, Antigua and Barbuda flag (US Coast Guard agrees). When did CMA CGM stop operating it? It is still in the CSV |
 | 8616283 | President Truman (Q52332709) | US Coast Guard says scrapped. The APL operator statement has no end date |
-| 9632038 | MOL Quintet (Q83490519) | Now APL Esplanade. Date of the rename |
+| 9632038 | MOL Quintet (Q83490519) | Now APL Esplanade (ITU agrees). Date of the rename |
 | 9597501 | APL Phoenix (Q116980528) | A tracker shows CMA CGM Phoenix, US flag. Date of the rename and flag change |
 | 9454436 | CMA CGM Marco Polo (Q761593) | The batch replaces United Kingdom with Bahamas on a Coast Guard record. Flag periods |
 
 ## Flags that look out of date
 
-The batch brings 34 of the 57 flags that looked out of date into line. A tracker (VesselFinder, a lead only) still shows a different flag for these. Each needs a dated history (Equasis).
+The batch brings 36 of the 57 flags that looked out of date into line. A tracker (VesselFinder, a lead only) still shows a different flag for these. Each needs a dated history (Equasis).
 
 | IMO | Item | Current name | Wikidata flag after the batch | Tracker flag | EU MRV 2025 port |
 |---|---|---|---|---|---|
@@ -381,24 +381,19 @@ The batch brings 34 of the 57 flags that looked out of date into line. A tracker
 | 9809837 | Q104378567 | CMA CGM FORT ROYAL | France | Malta | VALLETTA |
 | 9845659 | Q101934185 | CMA CGM KOUROU | Cyprus | France | MARSEILLE |
 | 9261906 | Q22248256 | CMACGM FORTSTE MARIE | France | Malta | VALLETTA |
-| 9809849 | Q104378568 | CCFORT SAINT CHARLES | France | Malta | – |
-| 9809851 | Q104378569 | CC FORT FLEUR DEPEE | France | Malta | VALLETTA |
 | 9365805 | Q83578120 | CMA CGM IVANHOE | Germany | Malta | VALLETTA |
 | 9454448 | Q5012846 | CMA CGM VON HUMBOLD | United Kingdom | Malta | valletta |
 
 ## Ships to look up on ITU
 
-128 ships would gain something from the ITU register (MARS). MARS has no link to a single ship, so each link opens the search page. Paste the call sign there. Where two are shown, the sources differ, so try both. If none is shown or nothing is found, search by the name, then the old name.
+125 ships would gain something from the ITU register (MARS). Each link opens the search page. A ship's own page has an address (`mmsapp.itu.int/mmsapp/shipstation/one/…`), but its number is ITU's own and I cannot work it out, so send that address with any screenshot and it becomes the reference. Paste the call sign there. Where two are shown, the sources differ, so try both. If none is shown or nothing is found, search by the name, then the old name.
 
 - **Check the match:** the name or IMO number should agree. The "ship ID" column is often a national number, not the IMO number.
 - **Check the date:** an old record can carry an earlier flag and MMSI.
-- **Already pulled, so not listed:** 10 ships. This includes some whose flag or name is still unsettled above, where ITU alone will not decide it, and APL Saipan and CMA CGM Aquila, whose ITU records are old.
+- **Already checked, so not listed:** 13 ships. This includes some whose flag or name is still unsettled above, where ITU alone will not decide it, and APL Saipan and CMA CGM Aquila, whose ITU records are old.
 
 | Ship | IMO | Call sign | What it would settle | ITU |
 |---|---|---|---|---|
-| APL ESPLANADE (was MOL Quintet) | 9632038 | S6LT4 | MMSI, current official name, current name and flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
-| CC FORT FLEUR DEPEE | 9809851 | FLWP | current flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
-| CCFORT SAINT CHARLES | 9809849 | FLVJ | current flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
 | CMA CGM ABIDJAN (was Hansa Limburg) | 9323481 | 9HA5661, A8IH6 | MMSI, current flag, current official name | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
 | CMA CGM ALIAGA (was Nordautumn) | 9323039 | 9HA5518, CQAF3 | MMSI, second source for flag, current call sign | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
 | CMA CGM AMBARLI (was Cartagena Trader) | 9436422 | 9HA3788 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
