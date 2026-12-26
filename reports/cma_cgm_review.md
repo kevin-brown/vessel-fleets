@@ -4,18 +4,18 @@ Scope is the spider's: CMA CGM, APL and Mercosul Line.
 
 ## The batch: `next_quickstatements.txt`
 
-2480 commands:
+2598 commands:
 
 - **123 existing ships** get CMA CGM as operator.
 - **31 new items** are created for ships with no Wikidata item found by IMO number or name.
 - **Ship details** are filled in where an item lacked them and a citable source had them (see below).
-- **257 statements are removed** where a sourced fact disagrees with an unsourced one: 56 ports of registry, 59 flags, 71 call signs, 29 MMSI numbers, 12 operators, 11 lengths, 9 gross tonnages, 4 official names, 4 draughts, 2 yard number. One of the flags is "Nazism" on CMA CGM Jacques Saadé (Q103459981).
+- **265 statements are removed** where a sourced fact disagrees with an unsourced one: 56 ports of registry, 60 flags, 72 call signs, 29 MMSI numbers, 12 operators, 14 lengths, 10 gross tonnages, 4 official names, 4 draughts, 4 yard numbers. One of the flags is "Nazism" on CMA CGM Jacques Saadé (Q103459981).
 - **Labels** replace "IMO 1234567" placeholders and old names, and the old names are kept as aliases.
 - **No ranks** are set. No preferred statement on these items was in the way, so none is changed.
 
 The preview changes the current flag of 50 existing ships and gives 17 ships a first one.
 
-**Sources:** 1834 lines carry a reference. The rest create items, set labels, aliases and descriptions, or remove statements.
+**Sources:** 1944 lines carry a reference. The rest create items, set labels, aliases and descriptions, or remove statements.
 
 Lint passes with no errors. The preview shows no failing lines. It does report four items with two flags and no end date, which is expected from the rule below. It ran against item copies taken earlier on 25 December; a query showed none of the cached items had changed since.
 
@@ -89,17 +89,17 @@ Sources are the DNV Vessel Register, US Coast Guard PSIX, EU MRV, ITU MARS, and 
 
 | Detail | Added to existing items | Still missing |
 |---|---|---|
-| Date built | 116 | 97 |
-| Beam | 116 | 73 |
+| Date built | 123 | 96 |
+| Beam | 120 | 67 |
 | Official name | 106 | 11 |
-| Owner (only where it is CMA CGM) | 53 | 140 |
-| Port of registry | 44 | 9 |
-| Yard number | 50 | 66 |
+| Owner (only where it is CMA CGM) | 59 | 134 |
+| Port of registry | 45 | 8 |
+| Yard number | 56 | 58 |
 | Call sign | 51 | 6 |
-| Length | 16 | 25 |
-| Draught | 18 | not counted |
-| Gross tonnage | 10 | 29 |
-| Builder | 10 | 52 |
+| Length | 16 | 23 |
+| Draught | 23 | not counted |
+| Gross tonnage | 10 | 27 |
+| Builder | 11 | 51 |
 | MMSI | 136 | 6 |
 
 - **MMSI:** 136 from the ITU register (MARS). It refused further requests (HTTP 403) several times, so the rest are in [Ships to look up on ITU](#ships-to-look-up-on-itu). A US record from 2022 for APL Saipan is left out, and so are UK records from 2018 where a Malta one exists: those numbers are probably obsolete.
@@ -369,7 +369,7 @@ A sensible next batch is the chartered ships, starting with Seaspan, Costamare, 
 
 ## Gaps ship by ship
 
-155 of the 208 ships are missing something, rest on a weak single source, or both.
+154 of the 208 ships are missing something, rest on a weak single source, or both.
 
 ### Where to look
 
@@ -413,30 +413,29 @@ Ships where DNV names a CMA CGM company as owner or manager are not listed for o
 | APL Southampton | 9462017 | Q83638404 | owner | – | DNV |
 | APL Vancouver | 9597472 | Q117046832 | owner | operator | USCG |
 | Akadimos | 9706308 | Q104034827 | owner | operator | USCG |
-| CC CHAMPS ELYSEES | 9839131 | Q104379689 | owner, beam, builder | operator | neither |
+| CC CHAMPS ELYSEES | 9839131 | Q104379689 | owner, builder | operator | neither |
 | CMA CGM Adonis | 9882528 | new | owner, beam, yard no., builder, tonnage, length | operator, flag, size or build year | USCG |
-| CMA CGM Africa Three | 9451939 | Q52379277 | owner, beam, yard no. | operator | USCG |
+| CMA CGM Africa Three | 9451939 | Q52379277 | – | operator | USCG |
 | CMA CGM Africa Two | 9451927 | Q83632235 | owner, beam | operator | neither |
 | CMA CGM Altamira | 9961350 | new | owner, build date, beam, yard no., builder, tonnage, length | operator | neither |
 | CMA CGM Ambition | 9951551 | new | owner | – | DNV |
-| CMA CGM Amerigo Vespucci | 9454395 | Q2931715 | home port | – | USCG |
-| CMA CGM Andromeda | 9410727 | Q2388024 | owner, yard no. | operator, size or build year | USCG |
+| CMA CGM Andromeda | 9410727 | Q2388024 | owner | operator | USCG |
 | CMA CGM Antoine de Saint Exupery | 9776418 | Q50016014 | owner, yard no. | operator | neither |
-| CMA CGM Apollon | 9882516 | new | owner, beam, yard no., builder, tonnage, length | operator, size or build year | USCG |
+| CMA CGM Apollon | 9882516 | new | owner, builder | operator | USCG |
 | CMA CGM Aquila | 9410741 | Q83631926 | owner, beam, yard no. | operator | USCG |
 | CMA CGM Argon | 9996692 | new | owner | – | DNV |
 | CMA CGM Barracuda | 9322475 | Q105764487 | owner | operator | USCG |
 | CMA CGM Benjamin Franklin | 9706891 | Q22248113 | beam, builder | – | USCG |
-| CMA CGM Big Sur | 9938169 | new | owner, build date, beam, yard no., builder, tonnage, length | operator | neither |
+| CMA CGM Big Sur | 9938169 | new | owner, builder | operator | neither |
 | CMA CGM Blue Whale | 9317963 | Q83641264 | owner, yard no., length | operator, size or build year | USCG |
-| CMA CGM Callisto | 9410753 | Q83638403 | owner, yard no. | operator, size or build year | USCG |
+| CMA CGM Callisto | 9410753 | Q83638403 | owner | operator | USCG |
 | CMA CGM Cape Cod | 9938133 | new | owner, build date, beam, yard no., builder, tonnage, length | operator | neither |
 | CMA CGM Carl Antoine | 9729087 | Q84264160 | owner | – | DNV |
 | CMA CGM Cayenne | 9709192 | Q104034959 | owner, beam | operator | USCG |
 | CMA CGM Cedrus | 9938121 | new | owner, yard no., builder, tonnage, length | operator, size or build year | USCG |
-| CMA CGM Cendrillon | 9449819 | Q83638589 | owner, yard no. | operator, size or build year | USCG |
+| CMA CGM Cendrillon | 9449819 | Q83638589 | – | operator | USCG |
 | CMA CGM Centaurus | 9410777 | Q83631982 | owner, yard no. | operator, size or build year | USCG |
-| CMA CGM Chopin | 9280603 | Q83630920 | owner, beam, yard no. | operator | neither |
+| CMA CGM Chopin | 9280603 | Q83630920 | – | operator | neither |
 | CMA CGM Cobalt | 9996680 | new | owner | – | DNV |
 | CMA CGM Columba | 9410789 | Q83631369 | owner, yard no. | operator, size or build year | USCG |
 | CMA CGM Columbia | 9722663 | Q104035593 | owner, beam | operator | USCG |
@@ -529,9 +528,9 @@ Ships where DNV names a CMA CGM company as owner or manager are not listed for o
 | CMA Cgm Pegasus | 9399210 | Q85980835 | owner, yard no. | operator, size or build year | USCG |
 | CPO Jacksonville | 9445576 | Q84262071 | owner, beam | operator | DNV |
 | Cartagena Trader | 9436422 | Q83652490 | builder | – | DNV |
-| Cma Cgm Africa Four | 9451965 | Q105767961 | owner | operator, size or build year | USCG |
-| Cma Cgm Africa One | 9451915 | Q105767960 | owner, beam | operator | neither |
-| Cma Cgm Dalila | 9450624 | Q105767912 | owner, yard no., builder | operator, size or build year | USCG |
+| Cma Cgm Africa Four | 9451965 | Q105767961 | – | operator | USCG |
+| Cma Cgm Africa One | 9451915 | Q105767960 | – | operator | neither |
+| Cma Cgm Dalila | 9450624 | Q105767912 | – | operator | USCG |
 | Cma Cgm Titus | 9450636 | Q105767913 | owner, beam, yard no., builder | operator | USCG |
 | Cosco Osaka | 9400291 | Q85981109 | owner, beam, yard no. | operator | DNV |
 | Cosco Shipping Panama | 9732606 | Q104036003 | owner | operator, size or build year | USCG |
@@ -592,49 +591,39 @@ The batch brings 41 of the 57 flags that looked out of date into line. A tracker
 
 ## Register lookups, by class society
 
-110 ships could gain something from their class register. The class comes from the [IACS vessels-in-class file](https://iacs.org.uk/membership/vessels-in-class) of 17 December 2026. Search each register by IMO number.
+98 ships could gain something from their class register. The class comes from the [IACS vessels-in-class file](https://iacs.org.uk/membership/vessels-in-class) of 17 December 2026. Search each register by IMO number.
 
 - **What a register can settle:** build date, size, tonnage, yard, call sign, name, home port and flag. Not the operator, and do not count on MMSI.
-- **Left out:** 11 DNV-classed ships whose DNV record I have already used, 18 ships covered by ABS and Indian Register records you sent, and 17 ships missing nothing a register holds.
+- **Left out:** 11 DNV-classed ships whose DNV record I have already used, 30 ships covered by ABS, Indian Register and Bureau Veritas records, and 17 ships missing nothing a register holds.
 - **"Also listed with"** means IACS shows a second current entry. Try the first society first.
 
 | Class society | Ships | Where to search |
 |---|---|---|
-| Bureau Veritas | 96 | [BV fleet search](https://marine-offshore.bureauveritas.com/bv-fleet) |
+| Bureau Veritas | 84 | [BV fleet search](https://marine-offshore.bureauveritas.com/bv-fleet) |
 | China Classification Society | 12 | [CCS](https://www.ccs.org.cn) |
 | Lloyd's Register | 1 | [Lloyd's Register](https://www.lr.org) |
 | Not listed by IACS | 1 | Equasis names the class |
 
-### Bureau Veritas (96)
+### Bureau Veritas (84)
+
+I retrieved 12 ships from BV's fleet search before it returned server errors four times in a row. These are the rest; I can retry later.
 
 | Ship | IMO | To get | Also listed with |
 |---|---|---|---|
-| CC CHAMPS ELYSEES | 9839131 | beam, builder | China Classification Society |
 | CMA CGM Adonis | 9882528 | beam, yard no., builder, tonnage, length, second source: flag, second source: size or build year | – |
-| Cma Cgm Africa Four | 9451965 | second source: size or build year | – |
-| Cma Cgm Africa One | 9451915 | beam | – |
-| CMA CGM Africa Three | 9451939 | beam, yard no. | – |
 | CMA CGM Africa Two | 9451927 | beam | – |
 | CMA CGM Altamira | 9961350 | build date, beam, yard no., builder, tonnage, length | – |
-| CMA CGM Amerigo Vespucci | 9454395 | home port | – |
-| CMA CGM Andromeda | 9410727 | yard no., second source: size or build year | – |
 | CMA CGM Antoine de Saint Exupery | 9776418 | yard no. | – |
-| CMA CGM Apollon | 9882516 | beam, yard no., builder, tonnage, length, second source: size or build year | – |
 | CMA CGM Aquila | 9410741 | beam, yard no. | – |
 | CMA CGM Benjamin Franklin | 9706891 | beam, builder | – |
-| CMA CGM Big Sur | 9938169 | build date, beam, yard no., builder, tonnage, length | – |
 | CMA CGM Blue Whale | 9317963 | yard no., length, second source: size or build year | – |
-| CMA CGM Callisto | 9410753 | yard no., second source: size or build year | – |
 | CMA CGM Cape Cod | 9938133 | build date, beam, yard no., builder, tonnage, length | – |
 | CMA CGM Cayenne | 9709192 | beam | – |
 | CMA CGM Cedrus | 9938121 | yard no., builder, tonnage, length, second source: size or build year | – |
-| CMA CGM Cendrillon | 9449819 | yard no., second source: size or build year | – |
 | CMA CGM Centaurus | 9410777 | yard no., second source: size or build year | – |
-| CMA CGM Chopin | 9280603 | beam, yard no. | – |
 | CMA CGM Columba | 9410789 | yard no., second source: size or build year | – |
 | CMA CGM Constanza | 9471202 | beam, yard no. | – |
 | CMA CGM Corte Real | 9454400 | second source: size or build year | – |
-| Cma Cgm Dalila | 9450624 | yard no., builder, second source: size or build year | – |
 | CMA CGM Eiffel | 9248112 | beam, length | – |
 | CMA CGM Elbe | 9674529 | yard no., tonnage, second source: size or build year | – |
 | CMA CGM Ermitage | 9961295 | beam, yard no. | – |

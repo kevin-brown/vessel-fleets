@@ -261,7 +261,6 @@ Q83637668|P2261|40.0U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1
 Q83637668|P571|+2010-00-00T00:00:00Z/9|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM LAMARTINE (IMO 9409194)"|S813|+2026-12-25T00:00:00Z/11
 Q2388024|P2261|45.6U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM ANDROMEDA (IMO 9410727)"|S813|+2026-12-25T00:00:00Z/11
 Q83638403|P2261|45.6U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM CALLISTO (IMO 9410753)"|S813|+2026-12-25T00:00:00Z/11
-Q83638403|P571|+2010-00-00T00:00:00Z/9|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM CALLISTO (IMO 9410753)"|S813|+2026-12-25T00:00:00Z/11
 Q83631982|P2261|45.6U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM CENTAURUS (IMO 9410777)"|S813|+2026-12-25T00:00:00Z/11
 Q83631369|P2261|45.6U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM COLUMBA (IMO 9410789)"|S813|+2026-12-25T00:00:00Z/11
 Q83631369|P571|+2011-00-00T00:00:00Z/9|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM COLUMBA (IMO 9410789)"|S813|+2026-12-25T00:00:00Z/11
@@ -288,10 +287,8 @@ Q84262061|P571|+2012-04-26T00:00:00Z/11|S854|"https://vesselregister.dnv.com/ves
 Q84262061|P617|"SS1144"|S854|"https://vesselregister.dnv.com/vesselregister/details/G113747"|S1476|en:"DNV Vessel Register: CMA CGM MENDELSSOHN (IMO 9449106)"|S813|+2026-12-25T00:00:00Z/11
 Q84262061|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G113747"|S1476|en:"DNV Vessel Register: CMA CGM MENDELSSOHN (IMO 9449106)"|S813|+2026-12-25T00:00:00Z/11
 Q83638589|P2261|42.8U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM CENDRILLON (IMO 9449819)"|S813|+2026-12-25T00:00:00Z/11
-Q83638589|P571|+2009-00-00T00:00:00Z/9|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM CENDRILLON (IMO 9449819)"|S813|+2026-12-25T00:00:00Z/11
 Q83638589|P1448|en:"CMA CGM Cendrillon"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q105767912|P2261|42.8U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM DALILA (IMO 9450624)"|S813|+2026-12-25T00:00:00Z/11
-Q105767912|P571|+2010-00-00T00:00:00Z/9|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM DALILA (IMO 9450624)"|S813|+2026-12-25T00:00:00Z/11
 Q105767912|P1448|en:"CMA CGM Dalila"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q105767913|P532|Q23800|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q105767913|P1448|en:"CMA CGM Titus"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
@@ -1960,6 +1957,112 @@ Q105764487|P176|Q489195|S854|"https://absrecord.eagle.org/#/absrecord/details"|S
 -STATEMENT|Q105764487$A5259BB3-422C-4DA5-A0C7-05490FBD03CA
 -STATEMENT|Q105764487$88697370-DDD2-4E62-A7D9-203E85A0BCCC
 -STATEMENT|Q105764487$7B4F854B-65FC-4C81-90FF-59B5893D83D7
+Q104379689|P8047|Q142|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CHAMPS ELYSEES (IMO 9839131), register number 34633W"|S813|+2026-12-26T00:00:00Z/11
+Q104379689|P571|+2020-10-27T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CHAMPS ELYSEES (IMO 9839131), register number 34633W"|S813|+2026-12-26T00:00:00Z/11
+Q104379689|P2043|399.9U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CHAMPS ELYSEES (IMO 9839131), register number 34633W"|S813|+2026-12-26T00:00:00Z/11
+Q104379689|P2261|61.3U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CHAMPS ELYSEES (IMO 9839131), register number 34633W"|S813|+2026-12-26T00:00:00Z/11
+Q104379689|P1093|236583|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CHAMPS ELYSEES (IMO 9839131), register number 34633W"|S813|+2026-12-26T00:00:00Z/11
+Q104379689|P617|"H1471"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CHAMPS ELYSEES (IMO 9839131), register number 34633W"|S813|+2026-12-26T00:00:00Z/11
+Q104379689|P2317|"FLZF"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CHAMPS ELYSEES (IMO 9839131), register number 34633W"|S813|+2026-12-26T00:00:00Z/11
+Q104379689|P532|Q23482|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CHAMPS ELYSEES (IMO 9839131), register number 34633W"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q104379689$BC922B5A-AD49-4D86-AED6-DBE517C702DD
+Q105767961|P8047|Q778|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM AFRICA FOUR (IMO 9451965), register number 12895T"|S813|+2026-12-26T00:00:00Z/11
+Q105767961|P571|+2010-10-15T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM AFRICA FOUR (IMO 9451965), register number 12895T"|S813|+2026-12-26T00:00:00Z/11
+Q105767961|P2043|228U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM AFRICA FOUR (IMO 9451965), register number 12895T"|S813|+2026-12-26T00:00:00Z/11
+Q105767961|P2261|37.3U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM AFRICA FOUR (IMO 9451965), register number 12895T"|S813|+2026-12-26T00:00:00Z/11
+Q105767961|P1093|40827|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM AFRICA FOUR (IMO 9451965), register number 12895T"|S813|+2026-12-26T00:00:00Z/11
+Q105767961|P617|"P0019"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM AFRICA FOUR (IMO 9451965), register number 12895T"|S813|+2026-12-26T00:00:00Z/11
+Q105767961|P2317|"C6YS9"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM AFRICA FOUR (IMO 9451965), register number 12895T"|S813|+2026-12-26T00:00:00Z/11
+Q105767961|P532|Q2467|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM AFRICA FOUR (IMO 9451965), register number 12895T"|S813|+2026-12-26T00:00:00Z/11
+Q105767961|P127|Q1023867|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM AFRICA FOUR (IMO 9451965), register number 12895T"|S813|+2026-12-26T00:00:00Z/11
+Q105767961|P2262|12.45U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM AFRICA FOUR (IMO 9451965), register number 12895T"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q105767961$12194955-722D-4D42-B54C-ECA075FE4C01
+Q52379277|P8047|Q778|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM AFRICA THREE (IMO 9451939), register number 12894S"|S813|+2026-12-26T00:00:00Z/11
+Q52379277|P571|+2010-09-30T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM AFRICA THREE (IMO 9451939), register number 12894S"|S813|+2026-12-26T00:00:00Z/11
+Q52379277|P2043|228U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM AFRICA THREE (IMO 9451939), register number 12894S"|S813|+2026-12-26T00:00:00Z/11
+Q52379277|P2261|37.3U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM AFRICA THREE (IMO 9451939), register number 12894S"|S813|+2026-12-26T00:00:00Z/11
+Q52379277|P1093|40827|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM AFRICA THREE (IMO 9451939), register number 12894S"|S813|+2026-12-26T00:00:00Z/11
+Q52379277|P617|"P0018"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM AFRICA THREE (IMO 9451939), register number 12894S"|S813|+2026-12-26T00:00:00Z/11
+Q52379277|P2317|"C6YS8"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM AFRICA THREE (IMO 9451939), register number 12894S"|S813|+2026-12-26T00:00:00Z/11
+Q52379277|P532|Q2467|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM AFRICA THREE (IMO 9451939), register number 12894S"|S813|+2026-12-26T00:00:00Z/11
+Q52379277|P127|Q1023867|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM AFRICA THREE (IMO 9451939), register number 12894S"|S813|+2026-12-26T00:00:00Z/11
+Q52379277|P2262|12.45U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM AFRICA THREE (IMO 9451939), register number 12894S"|S813|+2026-12-26T00:00:00Z/11
+Q2931715|P8047|Q233|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM AMERIGO VESPUCCI (IMO 9454395), register number 14491D"|S813|+2026-12-26T00:00:00Z/11
+Q2931715|P571|+2010-07-21T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM AMERIGO VESPUCCI (IMO 9454395), register number 14491D"|S813|+2026-12-26T00:00:00Z/11
+Q2931715|P2043|365.5U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM AMERIGO VESPUCCI (IMO 9454395), register number 14491D"|S813|+2026-12-26T00:00:00Z/11
+Q2931715|P2261|51.2U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM AMERIGO VESPUCCI (IMO 9454395), register number 14491D"|S813|+2026-12-26T00:00:00Z/11
+Q2931715|P1093|151446|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM AMERIGO VESPUCCI (IMO 9454395), register number 14491D"|S813|+2026-12-26T00:00:00Z/11
+Q2931715|P617|"4157"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM AMERIGO VESPUCCI (IMO 9454395), register number 14491D"|S813|+2026-12-26T00:00:00Z/11
+Q2931715|P2317|"9HA5406"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM AMERIGO VESPUCCI (IMO 9454395), register number 14491D"|S813|+2026-12-26T00:00:00Z/11
+Q2931715|P532|Q23800|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM AMERIGO VESPUCCI (IMO 9454395), register number 14491D"|S813|+2026-12-26T00:00:00Z/11
+Q2931715|P176|Q497860|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM AMERIGO VESPUCCI (IMO 9454395), register number 14491D"|S813|+2026-12-26T00:00:00Z/11
+Q2931715|P127|Q1023867|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM AMERIGO VESPUCCI (IMO 9454395), register number 14491D"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q2931715$061EC18F-8AF9-4059-ADFE-0637482FC403
+-STATEMENT|Q2931715$D9607373-0BDD-43D2-815F-29E014DE4FAB
+Q105767960|P8047|Q778|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM AFRICA ONE (IMO 9451915), register number 12892Q"|S813|+2026-12-26T00:00:00Z/11
+Q105767960|P571|+2010-08-20T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM AFRICA ONE (IMO 9451915), register number 12892Q"|S813|+2026-12-26T00:00:00Z/11
+Q105767960|P2043|228U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM AFRICA ONE (IMO 9451915), register number 12892Q"|S813|+2026-12-26T00:00:00Z/11
+Q105767960|P2261|37.3U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM AFRICA ONE (IMO 9451915), register number 12892Q"|S813|+2026-12-26T00:00:00Z/11
+Q105767960|P1093|40827|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM AFRICA ONE (IMO 9451915), register number 12892Q"|S813|+2026-12-26T00:00:00Z/11
+Q105767960|P617|"P0016"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM AFRICA ONE (IMO 9451915), register number 12892Q"|S813|+2026-12-26T00:00:00Z/11
+Q105767960|P2317|"C6YR8"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM AFRICA ONE (IMO 9451915), register number 12892Q"|S813|+2026-12-26T00:00:00Z/11
+Q105767960|P532|Q2467|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM AFRICA ONE (IMO 9451915), register number 12892Q"|S813|+2026-12-26T00:00:00Z/11
+Q105767960|P127|Q1023867|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM AFRICA ONE (IMO 9451915), register number 12892Q"|S813|+2026-12-26T00:00:00Z/11
+Q105767960|P2262|12.45U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM AFRICA ONE (IMO 9451915), register number 12892Q"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q105767960$E7ACE533-3097-41EE-94ED-3898AF11C405
+Q2388024|P8047|Q233|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM ANDROMEDA (IMO 9410727), register number 11335X"|S813|+2026-12-26T00:00:00Z/11
+Q2388024|P571|+2009-03-18T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM ANDROMEDA (IMO 9410727), register number 11335X"|S813|+2026-12-26T00:00:00Z/11
+Q2388024|P2043|363U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM ANDROMEDA (IMO 9410727), register number 11335X"|S813|+2026-12-26T00:00:00Z/11
+Q2388024|P2261|45.6U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM ANDROMEDA (IMO 9410727), register number 11335X"|S813|+2026-12-26T00:00:00Z/11
+Q2388024|P1093|131332|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM ANDROMEDA (IMO 9410727), register number 11335X"|S813|+2026-12-26T00:00:00Z/11
+Q2388024|P617|"1992"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM ANDROMEDA (IMO 9410727), register number 11335X"|S813|+2026-12-26T00:00:00Z/11
+Q2388024|P2317|"9HA4989"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM ANDROMEDA (IMO 9410727), register number 11335X"|S813|+2026-12-26T00:00:00Z/11
+Q2388024|P532|Q23800|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM ANDROMEDA (IMO 9410727), register number 11335X"|S813|+2026-12-26T00:00:00Z/11
+Q2388024|P176|Q483231|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM ANDROMEDA (IMO 9410727), register number 11335X"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q2388024$A062A888-C69F-4B8E-BAF0-F8972715A264
+Q83638403|P8047|Q233|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CALLISTO (IMO 9410753), register number 11337A"|S813|+2026-12-26T00:00:00Z/11
+Q83638403|P571|+2010-07-02T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CALLISTO (IMO 9410753), register number 11337A"|S813|+2026-12-26T00:00:00Z/11
+Q83638403|P2043|363U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CALLISTO (IMO 9410753), register number 11337A"|S813|+2026-12-26T00:00:00Z/11
+Q83638403|P2261|45.6U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CALLISTO (IMO 9410753), register number 11337A"|S813|+2026-12-26T00:00:00Z/11
+Q83638403|P1093|131332|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CALLISTO (IMO 9410753), register number 11337A"|S813|+2026-12-26T00:00:00Z/11
+Q83638403|P617|"1994"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CALLISTO (IMO 9410753), register number 11337A"|S813|+2026-12-26T00:00:00Z/11
+Q83638403|P2317|"9HA5006"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CALLISTO (IMO 9410753), register number 11337A"|S813|+2026-12-26T00:00:00Z/11
+Q83638403|P532|Q23800|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CALLISTO (IMO 9410753), register number 11337A"|S813|+2026-12-26T00:00:00Z/11
+Q83638403|P176|Q483231|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CALLISTO (IMO 9410753), register number 11337A"|S813|+2026-12-26T00:00:00Z/11
+Q83638589|P8047|Q233|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CENDRILLON (IMO 9449819), register number 13070J"|S813|+2026-12-26T00:00:00Z/11
+Q83638589|P571|+2009-05-20T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CENDRILLON (IMO 9449819), register number 13070J"|S813|+2026-12-26T00:00:00Z/11
+Q83638589|P2043|334.04U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CENDRILLON (IMO 9449819), register number 13070J"|S813|+2026-12-26T00:00:00Z/11
+Q83638589|P2261|42.8U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CENDRILLON (IMO 9449819), register number 13070J"|S813|+2026-12-26T00:00:00Z/11
+Q83638589|P1093|90931|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CENDRILLON (IMO 9449819), register number 13070J"|S813|+2026-12-26T00:00:00Z/11
+Q83638589|P617|"1787"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CENDRILLON (IMO 9449819), register number 13070J"|S813|+2026-12-26T00:00:00Z/11
+Q83638589|P2317|"9HA4971"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CENDRILLON (IMO 9449819), register number 13070J"|S813|+2026-12-26T00:00:00Z/11
+Q83638589|P532|Q23800|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CENDRILLON (IMO 9449819), register number 13070J"|S813|+2026-12-26T00:00:00Z/11
+Q83638589|P176|Q489243|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CENDRILLON (IMO 9449819), register number 13070J"|S813|+2026-12-26T00:00:00Z/11
+Q83638589|P127|Q1023867|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CENDRILLON (IMO 9449819), register number 13070J"|S813|+2026-12-26T00:00:00Z/11
+Q83638589|P2262|15U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CENDRILLON (IMO 9449819), register number 13070J"|S813|+2026-12-26T00:00:00Z/11
+Q83630920|P8047|Q233|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CHOPIN (IMO 9280603), register number 03816A"|S813|+2026-12-26T00:00:00Z/11
+Q83630920|P571|+2004-05-05T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CHOPIN (IMO 9280603), register number 03816A"|S813|+2026-12-26T00:00:00Z/11
+Q83630920|P2043|277.28U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CHOPIN (IMO 9280603), register number 03816A"|S813|+2026-12-26T00:00:00Z/11
+Q83630920|P2261|40U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CHOPIN (IMO 9280603), register number 03816A"|S813|+2026-12-26T00:00:00Z/11
+Q83630920|P1093|65730|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CHOPIN (IMO 9280603), register number 03816A"|S813|+2026-12-26T00:00:00Z/11
+Q83630920|P617|"1458"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CHOPIN (IMO 9280603), register number 03816A"|S813|+2026-12-26T00:00:00Z/11
+Q83630920|P2317|"9HA3373"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CHOPIN (IMO 9280603), register number 03816A"|S813|+2026-12-26T00:00:00Z/11
+Q83630920|P532|Q23800|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CHOPIN (IMO 9280603), register number 03816A"|S813|+2026-12-26T00:00:00Z/11
+Q83630920|P176|Q489243|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CHOPIN (IMO 9280603), register number 03816A"|S813|+2026-12-26T00:00:00Z/11
+Q83630920|P127|Q1023867|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CHOPIN (IMO 9280603), register number 03816A"|S813|+2026-12-26T00:00:00Z/11
+Q105767912|P8047|Q233|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM DALILA (IMO 9450624), register number 13134D"|S813|+2026-12-26T00:00:00Z/11
+Q105767912|P571|+2010-07-05T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM DALILA (IMO 9450624), register number 13134D"|S813|+2026-12-26T00:00:00Z/11
+Q105767912|P2043|334.04U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM DALILA (IMO 9450624), register number 13134D"|S813|+2026-12-26T00:00:00Z/11
+Q105767912|P2261|42.8U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM DALILA (IMO 9450624), register number 13134D"|S813|+2026-12-26T00:00:00Z/11
+Q105767912|P1093|90931|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM DALILA (IMO 9450624), register number 13134D"|S813|+2026-12-26T00:00:00Z/11
+Q105767912|P617|"1790"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM DALILA (IMO 9450624), register number 13134D"|S813|+2026-12-26T00:00:00Z/11
+Q105767912|P2317|"9HA6001"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM DALILA (IMO 9450624), register number 13134D"|S813|+2026-12-26T00:00:00Z/11
+Q105767912|P532|Q23800|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM DALILA (IMO 9450624), register number 13134D"|S813|+2026-12-26T00:00:00Z/11
+Q105767912|P176|Q489243|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM DALILA (IMO 9450624), register number 13134D"|S813|+2026-12-26T00:00:00Z/11
+Q105767912|P127|Q1023867|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM DALILA (IMO 9450624), register number 13134D"|S813|+2026-12-26T00:00:00Z/11
+Q105767912|P2262|15U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM DALILA (IMO 9450624), register number 13134D"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q105767912$19485D4B-49CC-4D33-98FD-AC4453EAAF95
+-STATEMENT|Q105767912$8AD276D3-77F1-4429-9817-2864A05D1395
 CREATE
 LAST|Len|"APL Saipan"
 LAST|Den|"container ship"
@@ -2089,12 +2192,20 @@ LAST|P137|Q1023867|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S14
 LAST|P1448|en:"CMA CGM Apollon"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P8047|Q233|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P2317|"9HA5560"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM APOLLON (IMO 9882516)"|S813|+2026-12-25T00:00:00Z/11
-LAST|P571|+2022-00-00T00:00:00Z/9|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM APOLLON (IMO 9882516)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P532|Q23800|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P587|"229685000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM APOLLON, call sign 9HA5560 (updated 4 July 2022)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM APOLLON, call sign 9HA5560 (updated 4 July 2022)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2317|"9HA5560"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM APOLLON, call sign 9HA5560 (updated 4 July 2022)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1448|en:"CMA CGM Apollon"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM APOLLON, call sign 9HA5560 (updated 4 July 2022)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q233|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM APOLLON (IMO 9882516), register number 37721D"|S813|+2026-12-26T00:00:00Z/11
+LAST|P571|+2022-01-04T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM APOLLON (IMO 9882516), register number 37721D"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|366U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM APOLLON (IMO 9882516), register number 37721D"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|51U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM APOLLON (IMO 9882516), register number 37721D"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|154995|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM APOLLON (IMO 9882516), register number 37721D"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"H3041"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM APOLLON (IMO 9882516), register number 37721D"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9HA5560"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM APOLLON (IMO 9882516), register number 37721D"|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM APOLLON (IMO 9882516), register number 37721D"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|16U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM APOLLON (IMO 9882516), register number 37721D"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Adonis"
 LAST|Den|"container ship"
@@ -2215,6 +2326,13 @@ LAST|P587|"228459900"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|e
 LAST|P8047|Q142|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM BIG SUR, call sign FMYS (updated 15 December 2026)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2317|"FMYS"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM BIG SUR, call sign FMYS (updated 15 December 2026)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1448|en:"CMA CGM Big Sur"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM BIG SUR, call sign FMYS (updated 15 December 2026)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q142|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM BIG SUR (IMO 9938169), register number 41518F"|S813|+2026-12-26T00:00:00Z/11
+LAST|P571|+2024-08-12T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM BIG SUR (IMO 9938169), register number 41518F"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|366U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM BIG SUR (IMO 9938169), register number 41518F"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|51U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM BIG SUR (IMO 9938169), register number 41518F"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|154598|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM BIG SUR (IMO 9938169), register number 41518F"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"H2775"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM BIG SUR (IMO 9938169), register number 41518F"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|16U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM BIG SUR (IMO 9938169), register number 41518F"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Innovation"
 LAST|Den|"container ship"
