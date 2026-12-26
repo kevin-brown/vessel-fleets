@@ -7,7 +7,7 @@
 - `one.csv` on `main` (pulled 25 December) has all 184. Its flags differ from ONE's list only on the four ships under Judgement calls; ONE Orinoco and Parana have none. It shows China for the three Seaspan ships, where Gard shows Singapore.
 
 ## Batch 3 (`next_quickstatements.txt`)
-1317 lines. It passes lint; the preview has not been run since the Seaspan and later ClassNK changes. Run it once.
+1416 lines. It passes lint; the preview has not been run since the Seaspan and later ClassNK changes. Run it once.
 
 - **MMSI and call signs:** from VesselFinder, fetched at one request every 10 seconds. MMSI coverage goes from 47 ships to 179. Each value matches the ship's flag number range.
 - **This departs from the fleet-review rule** that ship trackers are leads, not references. Delete the lines citing vesselfinder.com if you would rather keep to it.
@@ -43,6 +43,8 @@ Eight more ClassNK ships: ONE Altair, Clara, Hannover, Hammersmith, Majesty, Com
 Seven more ClassNK ships: NYK Fushimi, Futago, Demeter and Rumina, ONE Blue Jay, Grus and Pearl River.
 
 Five more ClassNK ships: ONE Cygnus, San Diego and Triton, and NYK Oceanus and Orion.
+
+Eight more ClassNK ships: ONE Hong Kong, Olympus, Orpheus, Stork and Houston, and NYK Vesta, Venus and Virgo.
 
 ## What batch 91691 changed
 
@@ -82,7 +84,6 @@ On [Equasis](https://www.equasis.org), search by IMO and open the ship history (
 These are existing Wikidata values that a batch line cannot cleanly fix, or that need a choice between sources.
 
 - ONE Theseus (Q83566151): two TEU figures (6480, 5704); ClassNK gives 6,661.
-- NYK Vesta, NYK Virgo: two lengths each (338 and 338.17 m).
 
 ## Not covered
 - ITU blocked automated requests twice, the second time at one every 10 seconds (HTTP 429). 25 of 184 ships were searched; it was not retried.
@@ -94,26 +95,18 @@ The counts and tables below include both batches.
 
 ## Screenshots needed, by class register
 
-70 ships need more information. Start at the top of a table: ships with the most missing fields come first. Any number per message is fine, as long as each screenshot shows the IMO number.
+62 ships need more information. Start at the top of a table: ships with the most missing fields come first. Any number per message is fine, as long as each screenshot shows the IMO number.
 
 Capture the general particulars, dimensions, tonnage and builder details. ClassNK shows all of them on one page. I have not checked the other registers. **Missing** has no value on Wikidata; **Confirm** has a value with no source.
 
 MMSI is left out of these tables; batch 3 covers it.
 
-### ClassNK (16)
+### ClassNK (8)
 
 [ClassNK Register of Ships](https://www.classnk.or.jp/register/regships/regships.aspx), search by IMO. ONE Swan and ONE Motivator are placed here from their safety certificates and web results, not a class record.
 
 | Ship | IMO | Missing | Confirm |
 |---|---|---|---|
-| ONE Hong Kong | 9395161 | yard no. | width/beam, TEU |
-| ONE Olympus | 9312987 | width/beam | builder, yard no. |
-| ONE Orpheus | 9313008 | width/beam | builder, yard no. |
-| One Stork | 9784788 | width/beam | builder, yard no. |
-| NYK Vesta | 9312808 | width/beam | builder |
-| One Houston | 9566382 | yard no. | builder |
-| NYK Venus | 9312793 | width/beam |  |
-| NYK Virgo | 9312810 | width/beam |  |
 | One Cosmos | 9388340 |  | flag, call sign, port, length, width/beam, deadweight, builder, yard no., TEU |
 | ONE Premium | 9444261 |  | GT, length, width/beam, deadweight, builder, yard no., TEU |
 | One Apus | 9806079 |  | port, width/beam, deadweight, builder, yard no. |
