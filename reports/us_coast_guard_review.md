@@ -1,6 +1,16 @@
 # US Coast Guard fleet review, 2026-12-25 (partial)
 
-## The batch: next_quickstatements.txt
+## Batch 92005: run and verified (2026-12-26)
+
+All 6,410 commands ran. The re-pulled CSV (781 ships) and direct queries confirm them, with no
+doubled dates seen. Six ships added by the batch are not in the CSV:
+
+- Marlin and Sea Otter have no class. The new three-line `next_quickstatements.txt` adds one.
+- Alex Haley: Wikidata records the 1996 Navy decommissioning with no later commissioning. The
+  same file adds the 1999 Coast Guard commissioning.
+- Swivel, Catenary and Bitt: Wikidata records decommissioning (1995, 1995, 1982). Left as is.
+
+## The batch that ran (description)
 
 **Run it once only**: a second run would create the new items again.
 Hull numbers (P879) are set on all new items and on 78 existing cutters (3 already had one):
