@@ -4,13 +4,13 @@ Covers CMA CGM, APL and Mercosul Line ships. The batch is `next_quickstatements.
 
 ## What the batch does
 
-3421 commands on 315 ships: 283 existing items and 32 new ones.
+3478 commands on 315 ships: 283 existing items and 32 new ones.
 
-- **Operator:** 129 existing ships and all 32 new ones get CMA CGM.
+- **Operator:** 133 existing ships and all 32 new ones get CMA CGM.
 - **Flags:** 103 existing ships change current flag and 36 get their first.
 - **Names:** 101 existing items get a new label. Old names stay as aliases.
 - **Details:** flag, call sign, MMSI, build date, size, tonnage, yard and owner, where a source had them.
-- **Removals:** 364 unsourced statements that a sourced fact contradicts (100 flags, 121 call signs, 57 ports of registry, 44 MMSI numbers, 12 operators, 11 gross tonnages, 10 lengths, 4 official names, 4 draughts, 1 yard numbers).
+- **Removals:** 369 unsourced statements that a sourced fact contradicts (100 flags, 121 call signs, 62 ports of registry, 44 MMSI numbers, 12 operators, 11 gross tonnages, 10 lengths, 4 official names, 4 draughts, 1 yard numbers).
 - **Ranks:** none are set or changed.
 
 Lint passes and the offline preview shows no failing lines.
@@ -61,22 +61,22 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 
 | Missing | Ships | Where to look |
 |---|---|---|
-| Operator | 105 | CMA CGM releases and [fleet pages](https://www.cma-cgm.com); Equasis company history; charter lists from Seaspan, Costamare, Danaos, Global Ship Lease, MPC and Euroseas |
-| Build date | 185 | Class register (see the lists below); Equasis |
-| Beam | 81 | Class register |
+| Operator | 101 | CMA CGM releases and [fleet pages](https://www.cma-cgm.com); Equasis company history; charter lists from Seaspan, Costamare, Danaos, Global Ship Lease, MPC and Euroseas |
+| Build date | 179 | Class register (see the lists below); Equasis |
+| Beam | 77 | Class register |
 | Length | 30 | Class register |
 | Gross tonnage | 31 | Class register; Equasis |
 | Yard number | 116 | Class register; shipbuilder releases |
 | Builder | 73 | Class register; shipbuilder releases |
-| Home port | 20 | Class register; EU MRV |
+| Home port | 19 | Class register; EU MRV |
 | MMSI | 2 | Equasis; [IMO GISIS](https://gisis.imo.org) |
-| Owner (not listed per ship) | 241 | Equasis registered owner. Most of these ships are chartered, and leasing companies are not added |
+| Owner (not listed per ship) | 237 | Equasis registered owner. Most of these ships are chartered, and leasing companies are not added |
 
 **Needs a second source:** operator for 159 ships (EU MRV only), flag for 1 (EU MRV or Coast Guard only), size and build year for 32 (Coast Guard only). The same places apply.
 
 ### Ships to look up in a class register
 
-206 ships, grouped by the society in the [IACS vessels-in-class file](https://iacs.org.uk/membership/vessels-in-class) of 17 December 2026. Each group is in priority order: flag, then call sign, then the number of facts missing. Search by IMO number. A register will not settle operator or MMSI.
+200 ships, grouped by the society in the [IACS vessels-in-class file](https://iacs.org.uk/membership/vessels-in-class) of 17 December 2026. Each group is in priority order: flag, then call sign, then the number of facts missing. Search by IMO number. A register will not settle operator or MMSI.
 
 #### Bureau Veritas (128)
 
@@ -304,33 +304,6 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 | CMA CGM Mexico | 9839911 | operator, build date | – | – |
 | CMA CGM Argentina | 9839909 | build date | operator | – |
 
-#### Indian Register of Shipping (4)
-
-[IRS](https://www.irclass.org)
-
-| Ship | IMO | Missing | Second source for | Also classed with |
-|---|---|---|---|---|
-| CMA CGM Diamond | 9405033 | operator, build date, yard no., builder | – | DNV |
-| CMA CGM Manaus | 9434917 | operator, build date, beam, yard no. | – | DNV |
-| CMA CGM Vila Do Conde | 9434929 | operator, build date, beam, yard no. | – | DNV |
-| CMA CGM Vitoria | 9434905 | operator, build date, beam, yard no. | – | DNV |
-
-#### American Bureau of Shipping (1)
-
-[ABS Record](https://absrecord.eagle.org)
-
-| Ship | IMO | Missing | Second source for | Also classed with |
-|---|---|---|---|---|
-| CMA CGM Spring | 9308027 | operator, build date | – | DNV |
-
-#### RINA (1)
-
-[RINA](https://www.rina.org)
-
-| Ship | IMO | Missing | Second source for | Also classed with |
-|---|---|---|---|---|
-| CMA CGM Thalassa | 9356294 | operator, build date, beam, home port | – | – |
-
 #### Not listed by IACS (2)
 
 Equasis names the class
@@ -342,7 +315,7 @@ Equasis names the class
 
 ### Ships that need another source
 
-84 ships where only the operator or MMSI is open, or whose class record is already used.
+90 ships where only the operator or MMSI is open, or whose class record is already used.
 
 | Ship | IMO | Missing | Second source for |
 |---|---|---|---|
@@ -358,8 +331,10 @@ Equasis names the class
 | CMA CGM Cebu | 9362736 | builder | operator |
 | CMA CGM Champs Elysees | 9839131 | builder | operator |
 | CMA CGM Debussy | 9445576 | build date | operator |
+| CMA CGM Diamond | 9405033 | yard no., builder | – |
 | CMA CGM Francoise Sagan | 9356696 | yard no. | operator |
 | CMA CGM Louga | 9745550 | builder | operator |
+| CMA CGM Manaus | 9434917 | yard no. | – |
 | CMA CGM Mendelssohn | 9449106 | MMSI, builder | operator |
 | CMA CGM Montreal | 9363417 | builder | operator |
 | CMA CGM Neva | 9745548 | builder | operator |
@@ -368,7 +343,11 @@ Equasis names the class
 | CMA CGM Pregolia | 9745500 | builder | operator |
 | CMA CGM Rodolphe | 9729075 | builder | operator |
 | CMA CGM Samson | 9436379 | builder | – |
+| CMA CGM Spring | 9308027 | operator | – |
+| CMA CGM Thalassa | 9356294 | operator | – |
 | CMA CGM Tokyo | 9629380 | build date, beam | operator |
+| CMA CGM Vila Do Conde | 9434929 | yard no. | – |
+| CMA CGM Vitoria | 9434905 | yard no. | – |
 | Kuo Lin | 9796511 | builder | – |
 | Kuo Long | 9796509 | builder | – |
 | APL Boston | 9597496 | – | operator |
