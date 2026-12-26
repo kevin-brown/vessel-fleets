@@ -1,12 +1,85 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
-OOCL,OOCL,IMO 9198109,9198109,,Hong Kong,,,1999,,,277.23,66289,67660,,https://www.wikidata.org/wiki/Q84265883
-OOCL,OOCL,IMO 9198111,9198111,,Hong Kong,,,1999,,,277.28,66289,67584,,https://www.wikidata.org/wiki/Q84265884
-OOCL,OOCL,OOCL Kobe,9329526,,,,,2007,,,259.80,40168,,,https://www.wikidata.org/wiki/Q112245853
-OOCL,OOCL,IMO 9445502,9445502,477541100,Hong Kong,,,2009,,,260.0,40168,50575,,https://www.wikidata.org/wiki/Q105767813
-OOCL,OOCL,IMO 9445514,9445514,477612200,Hong Kong,,,2009,,,260.0,40168,50554,,https://www.wikidata.org/wiki/Q105767814
-OOCL,OOCL,OOCL Durban,9567673,,Panama,,,2011,,,316,87697,,,https://www.wikidata.org/wiki/Q101914614
-OOCL,OOCL,OOCL Hong Kong,9776171,477333500,Hong Kong,,,2017,,,399.87,210890,,,https://www.wikidata.org/wiki/Q30095850
-OOCL,OOCL,OOCL Spain,9908126,,Hong Kong,,,2023,,,399.9,235341,,,https://www.wikidata.org/wiki/Q131675012
-OOCL,OOCL,IMO 9922524,9922524,,Hong Kong,,,2024,,,399.99,235341,,,https://www.wikidata.org/wiki/Q131747494
-OOCL,OOCL,IMO 9922598,9922598,,Hong Kong,,,2024,,,399.99,235341,,,https://www.wikidata.org/wiki/Q137773578
-OOCL,OOCL,IMO 9979266,9979266,,Liberia,,,2024,,,,,,,https://www.wikidata.org/wiki/Q141257163
+OOCL,OOCL,OOCL Chancay,1094151,477273100,Hong Kong,,,2026,,,335.051,146123,168816,,https://www.wikidata.org/wiki/Q143113827
+OOCL,OOCL,OOCL California,9102289,477704000,Hong Kong,,,1995,,,276.02,66046,67765,,https://www.wikidata.org/wiki/Q52342595
+OOCL,OOCL,OOCL America,9102291,477719000,Hong Kong,,,1995,,,276,66046,67741,,https://www.wikidata.org/wiki/Q83489190
+OOCL,OOCL,OOCL Belgium,9169419,477616000,Hong Kong,,,1998,,,245,39174,40972,,https://www.wikidata.org/wiki/Q83609655
+OOCL,OOCL,OOCL New York,9198109,477274700,Hong Kong,,,1999,,,277.23,66289,67660,,https://www.wikidata.org/wiki/Q84265883
+OOCL,OOCL,OOCL Shanghai,9198111,477817400,Hong Kong,,,1999,,,277.28,66289,67584,,https://www.wikidata.org/wiki/Q84265884
+OOCL,OOCL,OOCL San Francisco,9199268,477806000,Hong Kong,,,2000,,,277.35,66677,67286,,https://www.wikidata.org/wiki/Q52347747
+OOCL,OOCL,OOCL Chicago,9199270,477825000,Hong Kong,,,2000,,,277.35,66677,67278,,https://www.wikidata.org/wiki/Q52347756
+OOCL,OOCL,OOCL Hamburg,9252008,477702000,Hong Kong,,,2004,,,322.97,89097,105445,,https://www.wikidata.org/wiki/Q83489967
+OOCL,OOCL,OOCL Montreal,9253739,477321000,Hong Kong,,,2003,,,293.993,55994,47840,,https://www.wikidata.org/wiki/Q52352799
+OOCL,OOCL,OOCL Atlanta,9285005,477920300,Hong Kong,,,2005,,,322.97,89010,105337,,https://www.wikidata.org/wiki/Q103310402
+OOCL,OOCL,OOCL St. Lawrence,9290414,538010806,Marshall Islands,,,2005,,,294.51,54809,67255,,https://www.wikidata.org/wiki/Q84264395
+OOCL,OOCL,Sydney Trader,9297474,,Malta,,,2005,,,294.10,54809,,,https://www.wikidata.org/wiki/Q83607686
+OOCL,OOCL,OOCL Asia,9300790,477105600,Hong Kong,,,2006,,,322.97,89097,105530,,https://www.wikidata.org/wiki/Q83641557
+OOCL,OOCL,OOCL Europe,9300805,477214700,Hong Kong,,,2006,,,322.97,89010,105545,,https://www.wikidata.org/wiki/Q52375039
+OOCL,OOCL,OOCL Tokyo,9310238,477607700,Hong Kong,,,2007,,,323,89010,105423,,https://www.wikidata.org/wiki/Q105333662
+OOCL,OOCL,Dolphin II,9318125,353467000,Panama,,,2007,,,294.1,54309,65992,,https://www.wikidata.org/wiki/Q105764348
+OOCL,OOCL,OOCL Kobe,9329526,477883300,Hong Kong,,,2007,,,259.8,40168,50554,,https://www.wikidata.org/wiki/Q112245853
+OOCL,OOCL,OOCL Yokohama,9329538,477898700,Hong Kong,,,2007,,,259.8,40168,50634,,https://www.wikidata.org/wiki/Q83638069
+OOCL,OOCL,OOCL Busan,9329540,477007100,Hong Kong,,,2008,,,259.8,40168,50567,,https://www.wikidata.org/wiki/Q83632017
+OOCL,OOCL,OOCL Texas,9329552,477036600,Hong Kong,,,2008,,,260.05,40168,50610,,https://www.wikidata.org/wiki/Q105764698
+OOCL,OOCL,OOCL Zhoushan,9332195,477282300,Hong Kong,,,2006,,,263.23,41479,52214,,https://www.wikidata.org/wiki/Q105764801
+OOCL,OOCL,OOCL Australia,9332200,477504900,Hong Kong,,,2006,,,263.23,41479,52217,,https://www.wikidata.org/wiki/Q83632115
+OOCL,OOCL,Anina,9354351,,,,,2006,,,149.14,11662,,,https://www.wikidata.org/wiki/Q83488687
+OOCL,OOCL,OOCL Houston,9355757,477958300,Hong Kong,,,2007,,,259.8,40168,50585,,https://www.wikidata.org/wiki/Q83637503
+OOCL,OOCL,OOCL Panama,9355769,477056600,Hong Kong,,,2008,,,260.05,40168,50633,,https://www.wikidata.org/wiki/Q52377396
+OOCL,OOCL,OOCL Kuala Lumpur,9367176,477793900,Hong Kong,,,2007,,,280.54,66462,66940,,https://www.wikidata.org/wiki/Q83631367
+OOCL,OOCL,OOCL Oakland,9367190,477793400,Hong Kong,,,2007,,,280.54,66462,66940,,https://www.wikidata.org/wiki/Q83642445
+OOCL,OOCL,OOCL Italy,9367205,477811100,Hong Kong,,,2007,,,280.54,66462,66940,,https://www.wikidata.org/wiki/Q121084622
+OOCL,OOCL,Buxmelody,9377145,,Liberia,,,2008,,,215.45,28050,38092.9,,https://www.wikidata.org/wiki/Q84261347
+OOCL,OOCL,OOCL Le Havre,9404857,477655700,Hong Kong,,,2010,,,260.05,40168,50580,,https://www.wikidata.org/wiki/Q83638071
+OOCL,OOCL,OOCL Guangzhou,9404869,477738700,Hong Kong,,,2010,,,260.05,40168,50336,,https://www.wikidata.org/wiki/Q52378330
+OOCL,OOCL,OOCL Savannah,9404871,477738900,Hong Kong,,,2010,,,260.05,40168,50490,,https://www.wikidata.org/wiki/Q83642932
+OOCL,OOCL,OOCL Jakarta,9404883,477738800,Hong Kong,,,2010,,,260.05,40168,50560,,https://www.wikidata.org/wiki/Q85982494
+OOCL,OOCL,OOCL Seoul,9417244,477617700,Hong Kong,,,2010,,,322.97,89097,105358,,https://www.wikidata.org/wiki/Q83631984
+OOCL,OOCL,OOCL Washington,9417256,477617600,Hong Kong,,,2010,,,322.97,89010,105358,,https://www.wikidata.org/wiki/Q52378770
+OOCL,OOCL,OOCL London,9417268,477738500,Hong Kong,,,2010,,,322.97,89010,105350,,https://www.wikidata.org/wiki/Q86060133
+OOCL,OOCL,Oocl Luxembourg,9417270,477738600,Hong Kong,,,2010,,,322.97,89010,105374,,https://www.wikidata.org/wiki/Q85986135
+OOCL,OOCL,ALS Jupiter,9431769,,Singapore,,,2010,,,261.03,40541,50264,,https://www.wikidata.org/wiki/Q84261764
+OOCL,OOCL,OOCL Norfolk,9440045,477189700,Hong Kong,,,2009,,,260.05,40168,50489,,https://www.wikidata.org/wiki/Q83632100
+OOCL,OOCL,OOCL Brisbane,9445502,477541100,Hong Kong,,,2009,,,260.05,40168,50575,,https://www.wikidata.org/wiki/Q105767813
+OOCL,OOCL,OOCL New Zealand,9445514,477612200,Hong Kong,,,2009,,,260.05,40168,50554,,https://www.wikidata.org/wiki/Q105767814
+OOCL,OOCL,OOCL Dalian,9445526,477627800,Hong Kong,,,2009,,,260.05,40168,50554,,https://www.wikidata.org/wiki/Q83639177
+OOCL,OOCL,OOCL Nagoya,9445538,477627900,Hong Kong,,,2009,,,260.05,40168,50501,,https://www.wikidata.org/wiki/Q83632158
+OOCL,OOCL,OOCL Charleston,9461790,477655800,Hong Kong,,,2010,,,260.05,40168,50518,,https://www.wikidata.org/wiki/Q83640393
+OOCL,OOCL,OOCL Beijing,9477878,477351100,Hong Kong,,,2011,,,334.95,91563,101588.85,,https://www.wikidata.org/wiki/Q84262513
+OOCL,OOCL,OOCL Canada,9477880,477276600,Hong Kong,,,2011,,,334.95,91563,101411.5,,https://www.wikidata.org/wiki/Q84262515
+OOCL,OOCL,OOCL Miami,9477892,477182400,Hong Kong,,,2013,,,334.98,91563,101566.1,,https://www.wikidata.org/wiki/Q84262517
+OOCL,OOCL,OOCL Taipei,9477907,477067800,Hong Kong,,,2015,,,334.94,91499,101146.62,,https://www.wikidata.org/wiki/Q84262520
+OOCL,OOCL,OOCL Memphis,9486075,477222600,Hong Kong,,,2013,,,334.95,91563,101543.9,,https://www.wikidata.org/wiki/Q84262522
+OOCL,OOCL,OOCL Utah,9486087,477067900,Hong Kong,,,2015,,,334.93,91499,101279.08,,https://www.wikidata.org/wiki/Q84262525
+OOCL,OOCL,Bardu,9504592,,Marshall Islands,,,2014,,,208.88,26374,34085.9,,https://www.wikidata.org/wiki/Q84262386
+OOCL,OOCL,OOCL Genoa,9613587,477454900,Hong Kong,,,2015,,,334.84,91499,101114.67,,https://www.wikidata.org/wiki/Q84263855
+OOCL,OOCL,OOCL Ho Chi Minh City,9613599,477314100,Hong Kong,,,2015,,,334.93,91499,101046.8,,https://www.wikidata.org/wiki/Q84263857
+OOCL,OOCL,OOCL Poland,9622588,477182200,Hong Kong,,,2013,,,366.47,141003,144342,,https://www.wikidata.org/wiki/Q52380442
+OOCL,OOCL,OOCL Brussels,9622590,477182300,Hong Kong,,,2013,,,366.47,141003,144150,,https://www.wikidata.org/wiki/Q52380446
+OOCL,OOCL,OOCL Berlin,9622605,477203100,Hong Kong,,,2013,,,366.47,141003,144143,,https://www.wikidata.org/wiki/Q52380450
+OOCL,OOCL,OOCL France,9622617,477222700,Hong Kong,,,2013,,,366.47,141003,144044,,https://www.wikidata.org/wiki/Q52380453
+OOCL,OOCL,OOCL Chongqing,9622629,477832400,Hong Kong,,,2013,,,366.47,141003,144060,,https://www.wikidata.org/wiki/Q52380458
+OOCL,OOCL,OOCL Egypt,9622631,477832500,Hong Kong,,,2013,,,366.47,141003,144179,,https://www.wikidata.org/wiki/Q52380463
+OOCL,OOCL,OOCL Bangkok,9627978,477220200,Hong Kong,,,2013,,,365.50,141003,144043,,https://www.wikidata.org/wiki/Q83490517
+OOCL,OOCL,OOCL Malaysia,9627980,477220100,Hong Kong,,,2013,,,366.47,141003,144162,,https://www.wikidata.org/wiki/Q83643359
+OOCL,OOCL,OOCL Korea,9627992,477293100,Hong Kong,,,2014,,,366.47,141003,144131,,https://www.wikidata.org/wiki/Q117108980
+OOCL,OOCL,OOCL Singapore,9628001,477293200,Hong Kong,,,2014,,,366.47,141003,144159,,https://www.wikidata.org/wiki/Q52380490
+OOCL,OOCL,Cape Syros,9676204,,Cyprus,,,2015,,,184.84,25165,25332,,https://www.wikidata.org/wiki/Q84263916
+OOCL,OOCL,Box Endeavour,9706281,,Liberia,,,2015,,,171.93,17907,21732.74,,https://www.wikidata.org/wiki/Q84264082
+OOCL,OOCL,Cape Fortius,9734147,,Cyprus,,,2017,,,184.93,25090,25000,,https://www.wikidata.org/wiki/Q84264174
+OOCL,OOCL,OOCL Hong Kong,9776171,477333500,Hong Kong,,,2017,,,399.87,210890,191422,,https://www.wikidata.org/wiki/Q30095850
+OOCL,OOCL,OOCL Germany,9776183,477035800,Hong Kong,,,2017,,,399.87,210890,191688,,https://www.wikidata.org/wiki/Q41715153
+OOCL,OOCL,OOCL Japan,9776195,477100400,Hong Kong,,,2017,,,399.87,210890,191640,,https://www.wikidata.org/wiki/Q83492944
+OOCL,OOCL,OOCL United Kingdom,9776200,477103800,Hong Kong,,,2017,,,399.87,210890,191570,,https://www.wikidata.org/wiki/Q83492975
+OOCL,OOCL,OOCL Scandinavia,9776212,477121200,Hong Kong,,,2017,,,399.87,210890,191343,,https://www.wikidata.org/wiki/Q83642589
+OOCL,OOCL,OOCL Indonesia,9776224,477147600,Hong Kong,,,2018,,,399.87,210890,196847,,https://www.wikidata.org/wiki/Q101927833
+OOCL,OOCL,OOCL Spain,9908126,477871600,Hong Kong,,,2023,,,399.9,235341,224969,,https://www.wikidata.org/wiki/Q131675012
+OOCL,OOCL,OOCL Zeebrugge,9908140,477895500,Hong Kong,,,2023,,,399,235341,224826,,https://www.wikidata.org/wiki/Q125447349
+OOCL,OOCL,OOCL Abu Dhabi,9922524,477929200,Hong Kong,,,2024,,,399.99,235341,224915,,https://www.wikidata.org/wiki/Q131747494
+OOCL,OOCL,OOCL Denmark,9922548,477949400,Hong Kong,,,2024,,,399.99,235341,228128,,https://www.wikidata.org/wiki/Q135237869
+OOCL,OOCL,OOCL Valencia,9922598,477928600,Hong Kong,,,2024,,,399.99,235341,228142,,https://www.wikidata.org/wiki/Q137773578
+OOCL,OOCL,OOCL Sweden,9922603,477949300,Hong Kong,,,2024,,,399.99,235341,224911,,https://www.wikidata.org/wiki/Q141968195
+OOCL,OOCL,OOCL Portugal,9922615,477015400,Hong Kong,,,2024,,,399.99,235341,224998,,https://www.wikidata.org/wiki/Q141256004
+OOCL,OOCL,OOCL Bauhinia,9949716,477025400,Hong Kong,,,2024,,,367,159260,165311,,https://www.wikidata.org/wiki/Q143113812
+OOCL,OOCL,OOCL Kapok,9949792,477156100,Hong Kong,,,2025,,,366.99,159260,165404,,https://www.wikidata.org/wiki/Q138381982
+OOCL,OOCL,OOCL Bremerhaven,9979254,636023342,Liberia,,,2024,,,254.94,57907,76514,,https://www.wikidata.org/wiki/Q143113815
+OOCL,OOCL,OOCL Veracruz,9979266,636023343,Liberia,,,2024,,,254.94,57907,76514,,https://www.wikidata.org/wiki/Q141257163
