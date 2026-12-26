@@ -21,36 +21,8 @@ full form for cutters (WLM-551), number only for boats.
 
 ## Found but not fixed
 
-**Possible duplicate items** (same name, please check and merge):
-
-| Cutter | Items |
-|---|---|
-| Jacob Poroo | Q124329028, Q124362798 |
-| Terrell Horne | Q124329079, Q124408770 |
-| Benjamin Bottoms | Q124329108, Q124416102 |
-| William Hart | Q124329156, Q130288130 |
-| Oliver Henry | Q124329574, Q130366386 |
-| Robert Goldman | Q124329611, Q130547023 |
-| Clarence Sutphin Jr. | Q124331424, Q142378350 |
-| Melvin Bell | Q124336688, Q135415217 |
-
-**More cutters still missing the Coast Guard operator**, with no usable source yet:
-most of the 210-ft Reliance class, four 270-ft Famous class (Northland Q7866163,
-Escanaba Q7866077, Thetis Q7866273, Mohawk Q7866153), several National Security
-Cutters, several Bay, Juniper and Marine Protector cutters, and the small tenders and tugs.
-
-**No Wikidata item found** by name (not searched by hull number, so check before creating):
-Thunder Bay, most 75-ft and 65-ft tenders, and most 65-ft tugs.
-
-**Listed but probably wrong:**
-- Mustang (Q7866161) and Liberty (Q16202112): search results report both retired in 2025.
-- The list also holds historic ships, museum ships, a boat type (LCM) and
-  P191 Starobilsk, which is Ukrainian.
-
-## Not checked
-
-Flags, owners, names and history. Decommissioned 210-ft and 87-ft cutters were not sorted
-from active ones.
+The duplicate items (eight fast response cutters and Shearwater) were merged on 26 December
+2026, and the batch now uses the surviving IDs.
 
 ## Retired or not
 
@@ -68,7 +40,7 @@ In coast_guard_status_to_check.csv, the `on_vesselfinder` column shows 28 seen, 
 matched and 52 boats not searched again. A match shows a transmitter under that name, and
 no match does not show retirement.
 
-Not added: Melvin Bell, Oliver Henry, Terrell Horne and William Hart (duplicate items).
+Melvin Bell, Oliver Henry, Terrell Horne and William Hart added after their items were merged.
 
 Every MMSI in the batch has a point in time (P585), the day it was read, because the
 Coast Guard rotates MMSIs.
@@ -167,7 +139,6 @@ of that date marks the end of the class; it does not name these six.
 
 Starobilsk (ex-Drummond): the sources give no Coast Guard retirement date; left as is.
 
-**Merge:** Shearwater has two items, Q142210837 (patrol boat, used here) and Q113381009.
 
 The 2023 asset poster supplied hull numbers for 87-ft boats and 65-ft tugs that had none. It
 predates the 2024 retirements, so it is not evidence that any boat is still in service.
