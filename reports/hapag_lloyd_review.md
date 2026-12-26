@@ -1,22 +1,12 @@
 # Hapag-Lloyd fleet review (container line), 2026-12-26
 
-Batches 91461, 91688 and 92298 ran and verified. `data/wikidata/hapag_lloyd.csv` has 279 ships: every ship on the company's fleet pages that has a known IMO number, and no others.
+Batches 91461, 91688, 92298 and 92333 ran and verified. `data/wikidata/hapag_lloyd.csv` has 279 ships and has not been re-run since batch 92333. That batch added the last 3 names on the company's fleet pages, so the list should now have 282.
 
 The company says it had 301 container ships on 30 September 2026. Its pages name 282.
 
-## Next batch: `next_quickstatements.txt` (399 lines)
+## Next batch: `next_quickstatements.txt` (5 lines)
 
-- Creates Humboldt Express (IMO 9938444) and Iquique Express (9938456).
-- Adds Hapag-Lloyd as operator of Düsseldorf Express (9143556), with its new MMSI and owner.
-- Adds DNV register particulars to DNV-classed ships that lacked them.
-- Adds RINA register particulars (your screenshots and links) to Little Concert, Marti Link, Colombia Express, Costa Rica Express, Nicaragua Express, Panama Express and Czech, and replaces the old home ports of Marti Link and Czech.
-- Adds Korean Register particulars (your screenshots) to Long Beach, Santa Marta and Puerto Limon Express, and replaces their old home ports. Long Beach Express cites the register's search page, as its own page address is not known.
-- Adds ClassNK particulars (your screenshots) to 7 ships and Bureau Veritas particulars to 7, including Humboldt and Iquique Express. These cite each register's search page.
-- Adds ABS Record particulars (your screenshots) to Acastos, Cat Lai Express, Green Bay, Irenes Rule and Irenes Wisdom, with dated reflaggings for Cat Lai Express (Singapore to Liberia, 23 August 2024) and Irenes Wisdom (Marshall Islands to Cyprus, 7 February 2026).
-- Adds ABS Record particulars to Itajai, Montevideo, Rio de Janeiro and Buenos Aires Express, Little Emma and Little Grace, with Little Grace reflagged from Singapore to Liberia on 10 April 2025.
-- Adds Equasis name and flag histories, gross tonnage, deadweight and build year to 9 ships (your screenshots). Flag changes recorded: Subic Bay Express (Singapore, Hong Kong, Singapore) and Quebec Express (Liberia, Germany, Bermuda). Former names added: Kota Layang, Kota Lambang, Longavi.
-
-After it runs, the list should have 282 ships: every name on the fleet pages.
+Changes the English, German and Norwegian labels of Düsseldorf Express (9143556) from "Duesseldorf" to "Düsseldorf", matching its official name, and keeps the old spelling as an alias.
 
 ## Judgement calls
 
