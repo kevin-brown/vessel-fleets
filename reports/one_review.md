@@ -7,7 +7,7 @@
 - `one.csv` on `main` (pulled 25 December) has all 184. Its flags differ from ONE's list only on the four ships under Judgement calls; ONE Orinoco and Parana have none. It shows China for the three Seaspan ships, where Gard shows Singapore.
 
 ## Batch 3 (`next_quickstatements.txt`)
-726 lines. It passes lint; the preview has not been run since the Seaspan and later ClassNK changes. Run it once.
+764 lines. It passes lint; the preview has not been run since the Seaspan and later ClassNK changes. Run it once.
 
 - **MMSI and call signs:** from VesselFinder, fetched at one request every 10 seconds. MMSI coverage goes from 47 ships to 179. Each value matches the ship's flag number range.
 - **This departs from the fleet-review rule** that ship trackers are leads, not references. Delete the lines citing vesselfinder.com if you would rather keep to it.
@@ -27,6 +27,8 @@ Seven more ClassNK ships: MOL Explorer and Experience, ONE Brazil, Durban, Maest
 Twelve more ClassNK ships: NYK Constellation, Daedalus, Remus, Paula and Silvia, ONE Marvel, Theseus, Manchester, Eagle, Wren and Aquila, and Brooklyn Bridge. Gross tonnage is replaced on Remus, Theseus, Manchester, Eagle, Wren, Aquila and Brooklyn Bridge; ONE Theseus's two deadweights end for 80,220. NYK Silvia's yard number "1280" becomes "S1280".
 
 Five more ClassNK ships: ONE Honolulu, Maxim and Meishan, MOL Proficiency and Creation. Gross tonnage is replaced on Honolulu, Maxim and Meishan, and deadweight on Meishan.
+
+Three more ClassNK ships: NYK Diana, Joanna and Laura.
 
 ## What batch 91691 changed
 
@@ -78,21 +80,18 @@ The counts and tables below include both batches.
 
 ## Screenshots needed, by class register
 
-117 ships need more information. Start at the top of a table: ships with the most missing fields come first. Any number per message is fine, as long as each screenshot shows the IMO number.
+114 ships need more information. Start at the top of a table: ships with the most missing fields come first. Any number per message is fine, as long as each screenshot shows the IMO number.
 
 Capture the general particulars, dimensions, tonnage and builder details. ClassNK shows all of them on one page. I have not checked the other registers. **Missing** has no value on Wikidata; **Confirm** has a value with no source.
 
 MMSI is left out of these tables; batch 3 covers it.
 
-### ClassNK (64)
+### ClassNK (61)
 
 [ClassNK Register of Ships](https://www.classnk.or.jp/register/regships/regships.aspx), search by IMO. ONE Swan and ONE Motivator are placed here from their safety certificates and web results, not a class record.
 
 | Ship | IMO | Missing | Confirm |
 |---|---|---|---|
-| NYK Diana | 9337688 | width/beam, yard no. | length, builder |
-| Nyk Joanna | 9387449 | builder, yard no. | port, width/beam |
-| Nyk Laura | 9406752 | builder, yard no. | GT, width/beam |
 | ONE Columba | 9806055 | call sign, width/beam | builder, yard no. |
 | ONE Competence | 9339662 | width/beam, yard no. | port, builder |
 | ONE Contribution | 9629914 | width/beam, yard no. | flag, builder |
