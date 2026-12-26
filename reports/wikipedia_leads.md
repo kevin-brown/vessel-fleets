@@ -11,10 +11,8 @@ Ships already covered in next_quickstatements.txt are no longer listed.
 | MY Farley Mowat | - | Transferred to Sea Shepherd Conservation Society ; Scrapped in Mazatlá | [Q24534712](https://en.wikipedia.org/wiki/MY_Farley_Mowat) |
 | USCGC Ahi | - | Decommissioned | [Q142171503](https://en.wikipedia.org/wiki/USCGC_Ahi) |
 | USCGC Blueberry | - | Sold 1976 | [Q136595463](https://en.wikipedia.org/wiki/USCGC_Blueberry) |
-| USCGC Chautauqua (WHEC-41) | 1 August 1973 | Scrapped, 1974 | [Q11704093](https://en.wikipedia.org/wiki/USCGC_Chautauqua) |
 | USCGC Chinook | - | Transferred to the Lebanese Navy, 2023  | [Q142210848](https://en.wikipedia.org/wiki/USCGC_Chinook) |
 | USCGC Cormorant | February 18, 2022 | Decommissioned (no citation)| [Q142294710](https://en.wikipedia.org/wiki/USCGC_Cormorant) |
-| USS McCulloch | - | Became part of U.S. Coast Guard fleet, 28 January  | [Q1960884](https://en.wikipedia.org/wiki/USS_McCulloch) |
 | United States lightship Nantucket | - | Museum ship | [Q2270033](https://en.wikipedia.org/wiki/United_States_lightship_Nantucket_%28LV-112%29) |
 | USCGC Tarpon | - | To MCAS Cherry Point (no citation) | [Q142242785](https://en.wikipedia.org/wiki/Marine_Protector-class_patrol_boat) |
 
@@ -23,16 +21,13 @@ Ships already covered in next_quickstatements.txt are no longer listed.
 | Ship | Commissioned | Article |
 |---|---|---|
 | P191 Starobilsk | 19 October 1988 | [Q7866065](https://en.wikipedia.org/wiki/Ukrainian_patrol_vessel_Starobilsk) |
-| USCGC Active | September 1, 1966 | [Q7865992](https://en.wikipedia.org/wiki/USCGC_Active_%28WMEC-618%29) |
 | USCGC Bertholf | August 4, 2008 | [Q10753488](https://en.wikipedia.org/wiki/USCGC_Bertholf) |
 | USCGC Bluebell | 4 April 1945 | [Q22935681](https://en.wikipedia.org/wiki/USCGC_Bluebell) |
 | USCGC Bollard | February 1967 | [Q7866015](https://en.wikipedia.org/wiki/USCGC_Bollard) |
 | USCGC Calhoun | 20 April 2024 | [Q105063600](https://en.wikipedia.org/wiki/USCGC_Calhoun) |
 | USCGC Campbell | August 19, 1988 | [Q7866024](https://en.wikipedia.org/wiki/USCGC_Campbell_%28WMEC-909%29) |
-| USCGC Chautauqua (WHEC-41) | 4 August 1945 | [Q11704093](https://en.wikipedia.org/wiki/USCGC_Chautauqua) |
 | USCGC Cheyenne | 3 October 1966 | [Q85811605](https://en.wikipedia.org/wiki/USCGC_Cheyenne) |
 | USCGC David Duren | 27 June 2024 | [Q142339493](https://en.wikipedia.org/wiki/USCGC_David_Duren) |
-| USCGC Diligence | 1964 | [Q7866062](https://en.wikipedia.org/wiki/USCGC_Diligence) |
 | USCGC Earl Cunningham | 2025-08-11 | [Q134719241](https://en.wikipedia.org/wiki/USCGC_Earl_Cunningham) |
 | USCGC Elderberry | June 28, 1954 | [Q97304477](https://en.wikipedia.org/wiki/USCGC_Elderberry) |
 | USCGC Florence Finch | 24 October 2024 | [Q131521702](https://en.wikipedia.org/wiki/USCGC_Florence_Finch) |
@@ -57,6 +52,4 @@ Ships already covered in next_quickstatements.txt are no longer listed.
 | USCGC Stone | 19 March 2021 | [Q104767167](https://en.wikipedia.org/wiki/USCGC_Stone) |
 | USCGC Stratton | March 31, 2012 | [Q7866254](https://en.wikipedia.org/wiki/USCGC_Stratton) |
 | USCGC Thetis | June 30, 1989 | [Q7866273](https://en.wikipedia.org/wiki/USCGC_Thetis_%28WMEC-910%29) |
-| USCGC White Alder | 1943 | [Q7866289](https://en.wikipedia.org/wiki/USCGC_White_Alder) |
 | USCGC Wyaconda | 30 May 1965 | [Q7866298](https://en.wikipedia.org/wiki/USCGC_Wyaconda) |
-| USS McCulloch | 12 December 1897 | [Q1960884](https://en.wikipedia.org/wiki/USS_McCulloch) |
