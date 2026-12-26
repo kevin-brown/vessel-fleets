@@ -345,10 +345,8 @@ Q83629487|P137|Q710318|P585|+2026-12-25T00:00:00Z/11|S854|"https://www.yangming.
 Q105768363|P137|Q710318|P585|+2026-12-25T00:00:00Z/11|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
 Q101898332|P137|Q710318|P585|+2026-12-25T00:00:00Z/11|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
 Q83637469|P137|Q710318|P585|+2026-12-25T00:00:00Z/11|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q143002472|P137|Q710318|P585|+2026-12-25T00:00:00Z/11|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
 Q141620592|P137|Q710318|P585|+2026-12-25T00:00:00Z/11|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
 Q83631939|P137|Q710318|P585|+2026-12-25T00:00:00Z/11|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
-Q143002474|P137|Q710318|P585|+2026-12-25T00:00:00Z/11|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
 Q138510025|P137|Q710318|P585|+2026-12-25T00:00:00Z/11|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
 Q140027012|P137|Q710318|P585|+2026-12-25T00:00:00Z/11|S854|"https://www.yangming.com/service/service_network/fleet_information.aspx"|S1476|en:"Yang Ming Operation Vessels - Fleet"|S813|+2026-12-25T00:00:00Z/11
 Q143002505|P617|"HP2021-8"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/31665/202611"|S1476|en:"Register Book by RINA: MTT LABUAN (IMO 9984986)"|S813|+2026-12-26T00:00:00Z/11
@@ -373,3 +371,19 @@ Q52353183|P8047|Q1014|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|
 Q52353183|P532|Q3748|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q84261524|P8047|Q781|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q137946101|P137|Q710318|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q143002472|P8047|Q865|P580|+2026-12-00T00:00:00Z/10|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: YM WAVERIDER (IMO 1019826)"|S813|+2026-12-26T00:00:00Z/11
+Q143002472|P1448|en:"YM Waverider"|P580|+2026-12-00T00:00:00Z/10|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: YM WAVERIDER (IMO 1019826)"|S813|+2026-12-26T00:00:00Z/11
+Q143002472|P137|Q710318|P580|+2026-12-16T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: YM WAVERIDER (IMO 1019826)"|S813|+2026-12-26T00:00:00Z/11
+Q143002472|P127|Q710318|P580|+2026-12-16T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: YM WAVERIDER (IMO 1019826)"|S813|+2026-12-26T00:00:00Z/11
+Q143002472|P2317|"BHLY"|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: YM WAVERIDER (IMO 1019826)"|S813|+2026-12-26T00:00:00Z/11
+Q143002472|P587|"416098000"|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: YM WAVERIDER (IMO 1019826)"|S813|+2026-12-26T00:00:00Z/11
+Q143002472|P1093|151354|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: YM WAVERIDER (IMO 1019826)"|S813|+2026-12-26T00:00:00Z/11
+Q143002472|P729|+2026-12-16T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: YM WAVERIDER (IMO 1019826)"|S813|+2026-12-26T00:00:00Z/11
+Q143002474|P8047|Q334|P580|+2026-09-00T00:00:00Z/10|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: YM WEIGHT (IMO 1019814)"|S813|+2026-12-26T00:00:00Z/11
+Q143002474|P1448|en:"YM Weight"|P580|+2026-09-00T00:00:00Z/10|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: YM WEIGHT (IMO 1019814)"|S813|+2026-12-26T00:00:00Z/11
+Q143002474|P137|Q710318|P580|+2026-09-17T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: YM WEIGHT (IMO 1019814)"|S813|+2026-12-26T00:00:00Z/11
+Q143002474|P127|Q710318|P580|+2026-09-17T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: YM WEIGHT (IMO 1019814)"|S813|+2026-12-26T00:00:00Z/11
+Q143002474|P2317|"S6UN2"|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: YM WEIGHT (IMO 1019814)"|S813|+2026-12-26T00:00:00Z/11
+Q143002474|P587|"563343800"|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: YM WEIGHT (IMO 1019814)"|S813|+2026-12-26T00:00:00Z/11
+Q143002474|P1093|151354|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: YM WEIGHT (IMO 1019814)"|S813|+2026-12-26T00:00:00Z/11
+Q143002474|P729|+2026-09-17T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: YM WEIGHT (IMO 1019814)"|S813|+2026-12-26T00:00:00Z/11
