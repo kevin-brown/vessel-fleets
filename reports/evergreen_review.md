@@ -145,8 +145,8 @@ requests after a few.
 | Green Celeste | 9860532 | ClassNK |
 
 ## Gaps after the next batch, by class register
-149 of 190 ships still lack something:
-Builder 113, Port 111, MMSI 85, Call sign 77, Flag 52, Yard no. 7.
+151 of 190 ships still lack something:
+Port 108, Builder 108, MMSI 87, Call sign 74, Flag 18, Yard no. 3.
 Registers, from the IACS file of 2026-12-17: ABS https://ww2.eagle.org, ClassNK
 https://www.classnk.or.jp, Lloyd's Register https://www.lr.org, DNV https://vesselregister.dnv.com.
 
