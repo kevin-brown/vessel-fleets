@@ -316,7 +316,6 @@ Class societies come from the [IACS vessels-in-class file](https://iacs.org.uk/m
 |---|---|---|---|---|---|
 | ABS | 58 | 0 | 38 | 20 | ABS Record asks for a reCAPTCHA, so you need to open it yourself. |
 | Lloyd's Register | 9 | 2 | 4 | 3 | Not tried yet. |
-| Bureau Veritas | 1 | 0 | 0 | 1 | Manet: BV Fleet lists it as MSC Zambezi II (register 01041J). Its particulars are still to pull. |
 
 ### ABS
 
@@ -393,15 +392,10 @@ Class societies come from the [IACS vessels-in-class file](https://iacs.org.uk/m
 | Low | OOCL Belgium | 9169419 | – | DWT, length |
 | Low | Mimmi Schulte | 9743473 | builder, port | – |
 | Low | Box Endeavour | 9706281 | MMSI | – |
-### Bureau Veritas
-
-| Priority | Ship | IMO | Missing | VF only |
-|---|---|---|---|---|
-| Low | Manet | 9224958 | MMSI, beam | – |
 
 ## Register pulls done on 26 December 2026
 
-65 ships: 19 from DNV, 4 from China Classification Society, and your records for 25 ABS, 8 ClassNK, 2 Korean Register, 1 RINA and 6 Bureau Veritas. The statements are in `next_quickstatements.txt`, which has not been run.
+66 ships: 19 from DNV, 4 from China Classification Society, and your records for 25 ABS, 8 ClassNK, 2 Korean Register, 1 RINA and 7 Bureau Veritas. The statements are in `next_quickstatements.txt`, which has not been run.
 
 - ClassNK and Korean Register references cite the register search page, as I have no per-ship address. RINA cites your Leonardo Info link, which I could not open from here.
 - CCS gives a mean draught, so no draught was taken from it. Nor from ABS for Chennai, Seattle, Bremerhaven or Veracruz (none shown), or for Rotterdam, Southampton, Hamburg, Tokyo or Texas (moulded and scantling draughts do not both show the same figure).
@@ -477,3 +471,5 @@ Class societies come from the [IACS vessels-in-class file](https://iacs.org.uk/m
 | OOCL Tokyo | 9310238 | gross tonnage | 89010 | 89705 |
 | OOCL Zeebrugge | 9908140 | length | 399, 399 | 399.99 |
 | San Lorenzo | 9625293 | length | 171 | 171.94 |
+| MSC Zambezi II | 9224958 | deadweight | 30442 | 30650 |
+| MSC Zambezi II | 9224958 | draught | 11.016 | 11.01 |
