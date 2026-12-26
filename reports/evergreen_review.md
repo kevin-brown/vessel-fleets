@@ -3,7 +3,7 @@
 ## Where things stand
 - Batches [91465](https://qs-dev.toolforge.org/batch/91465/) and
   [91689](https://qs-dev.toolforge.org/batch/91689/) ran.
-- Next batch: `next_quickstatements.txt` (2389 lines). Not yet run.
+- Next batch: `next_quickstatements.txt` (2410 lines). Not yet run.
 - The main source is now Evergreen Line's vessel particulars pages, which you pasted
   (https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp). They list 199 ships in
   14 classes, matching the overview's totals.
@@ -128,11 +128,12 @@ show no flag or company, so none is in the batch.
 | Ever Meta | 9935428 | 25285475 |
 | Ever Model | 9935430 | 25285477 |
 | Ever Omni | 9919498 | 23284267 |
-| Ever Unicorn | 9196967 | 0039018 |
 | Ever Wise | 9950844 | 25286663 |
 
-Ever Unicorn came up under an operating-company search for "Ever", so its ship page is the one most
-likely to show an Evergreen operator.
+**Ever Unicorn** (9196967) is now in the batch: ABS names Evergreen Marine (Singapore) as its
+operating company. Its flags (Panama 2002-2009, then Singapore) and names (LT Unicorn 2002-2005) come
+from the ABS timeline, replacing undated or contradictory name statements. The first "Ever Unicorn"
+period keeps Wikidata's start year of 2000; ABS shows only when it ended.
 
 ## Flags changed on ClassNK's evidence
 - **Ever Greet and Ever Safety:** Panama to Singapore. The old call sign, MMSI and port are ended too.
@@ -165,7 +166,7 @@ Win 24286659, Wiz 24286661. Ever Optima and Outdo are in the results too.
 | Green Celeste | 9860532 | ClassNK |
 
 ## Gaps after the next batch, by class register
-151 of 190 ships still lack something:
+151 of 191 ships still lack something:
 Port 108, Builder 108, MMSI 87, Call sign 74, Flag 18, Yard no. 3.
 Registers, from the IACS file of 2026-12-17: ABS https://ww2.eagle.org, ClassNK
 https://www.classnk.or.jp, Lloyd's Register https://www.lr.org, DNV https://vesselregister.dnv.com.
