@@ -58,6 +58,23 @@ A search of the 2024 and 2025 emissions reports for COSCO companies and ship nam
 
 MRV cannot close the gap to the company's 466 ships: it covers only ships calling in Europe and does not name charterers.
 
+## CCS operator search and IACS name search
+- **CCS register:** all but one of the 142 container ships operated by Shanghai Ocean Shipping were already in the fleet file. The exception is Tian Xiang He, in the open questions. Other COSCO operator names added nothing for COSCO SHIPPING Lines: the new ships belong to COSCO SHIPPING Bulk (2) and Specialized Carriers (14, multipurpose).
+- **IACS names, candidates not added:**
+
+| IMO | Ship | What is known |
+|---|---|---|
+| 9246401 | COSCO Felixstowe | Lloyd's: UK flag, owner COSCO Shipholdings UK |
+| 9221085 | COSCO Hamburg | Same |
+| 9227778 | COSCO Hong Kong | Same |
+| 9221073 | COSCO Rotterdam | Same |
+| 9221102 | COSCO Singapore | Same |
+| 9286011 | CSCL Africa | Current name in the IACS file (ABS). Operator not checked |
+| 9314258 | CSCL Long Beach | Same |
+| 9314234 | CSCL Zeebrugge | Same |
+
+CSCL Brisbane, Lima, Montevideo and Sydney are now Seaspan names, with no charterer established. COSCO Fuzhou and COSCO Yingkou are DNV-classed and were not found in DNV's search.
+
 ## Where a source disagrees with Wikidata (nothing changed)
 | IMO | Ship | Field | Wikidata | Source says | Source |
 |---|---|---|---|---|---|
