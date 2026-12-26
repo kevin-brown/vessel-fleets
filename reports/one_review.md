@@ -1,65 +1,16 @@
 # ONE fleet review (25 December 2026 UTC)
 
 ## Where the fleet stands
+- Batch [92015](https://qs-dev.toolforge.org/batch/92015/) ran: 1,507 lines, no errors, all found on Wikidata.
 - Batch [91460](https://qs-dev.toolforge.org/batch/91460/) ran: 2,423 lines, no errors, all found on Wikidata.
 - Batch [91691](https://qs-dev.toolforge.org/batch/91691/) ran: 504 lines on 102 ships, no errors, all found on Wikidata.
 - ONE's [fleet list](https://www.one-line.com/en/fleet-list) has 288 ships. This review covers 184; 115 others need a charter source (listed at the end).
-- `one.csv` on `main` (pulled 25 December) has all 184. Its flags differ from ONE's list only on the four ships under Judgement calls; ONE Orinoco and Parana have none. It shows China for the three Seaspan ships, where Gard shows Singapore.
+- `one.csv` on `main` (re-pulled after batch 92015) has 181 ships: the review fleet less the three that moved to Hapag-Lloyd. MMSI is blank on 4, deadweight on 23 and length on 9.
 
-## Batch 3 (`next_quickstatements.txt`)
-1507 lines. It passes lint; the preview has not been run since the Seaspan and later ClassNK changes. Run it once.
+## Batch 4 (`next_quickstatements.txt`)
+101 lines, correcting capitals on 23 ships. Batch 91691 wrote names such as "Mol Creation" for ONE's all-capitals "MOL CREATION". The official names and labels become "MOL", "NYK" and "ONE". Each name keeps its references. It passes lint and preview.
 
-- **MMSI and call signs:** from VesselFinder, fetched at one request every 10 seconds. MMSI coverage goes from 47 ships to 179. Each value matches the ship's flag number range.
-- **This departs from the fleet-review rule** that ship trackers are leads, not references. Delete the lines citing vesselfinder.com if you would rather keep to it.
-- **Flag to Singapore:** ONE Orinoco and Parana (VesselFinder and ONE's list).
-- **Not written:** VesselFinder shows another flag than Wikidata for ONE Treasure, ONE Ibis and ONE Crane (Liberia, against Panama) and ONE Cosmos (Singapore, against Panama). Check these on a register.
-- **Three ships leave ONE:** Seaspan Osprey is now Sao Paulo Express (31 October 2025), Falcon is Parana Express (6 October) and Harrier is Espirito Santo Express (18 October). ABS Record gives the names, flags and dates; Seaspan's fleet list shows Hapag-Lloyd as charterer. ONE's operator statement ends with no date and Hapag-Lloyd is added, also with no date, since the charter start is not published.
-- **Their flags:** China, then Hong Kong, then Singapore. ABS shows no China period for Falcon or Harrier, so that statement just ends. The 4 June 2020 entries look like when ABS's record began, so they are not used as start dates.
-- **Their deadweight** is not written: ABS lists two load lines for each. Espirito Santo Express's class is shown as suspended.
-- VesselFinder's dimensions are rounded, so none are used.
-
-Batch 3 also tidies three names: drops ONE Theseus's duplicate official name (its Yang Ming reference moves to the other), the 2010 start date on "Mol Charisma", and MOL Courage's "Mol Courage".
-
-Batch 3 also carries ClassNK screenshots for Swan River, Athens, Bai Chay and Bangkok Bridge, ONE George Washington, Madrid, Presence and Daniella, MOL Earnest and NYK Rigel. MOL Earnest moves from Panama to Liberia. Gross tonnage is replaced on George Washington, Madrid, Presence and Daniella; deadweight on Madrid, Daniella, Bangkok Bridge and Rigel; length on Madrid (365 to 365.94 m).
-
-Seven more ClassNK ships: MOL Explorer and Experience, ONE Brazil, Durban, Maestro, Milano and Arcadia. Gross tonnage is replaced on Brazil, Durban and Maestro; deadweight on Explorer, Brazil and Experience; Experience's length and draught; Arcadia's draught and port (Panama to George Town).
-
-Twelve more ClassNK ships: NYK Constellation, Daedalus, Remus, Paula and Silvia, ONE Marvel, Theseus, Manchester, Eagle, Wren and Aquila, and Brooklyn Bridge. Gross tonnage is replaced on Remus, Theseus, Manchester, Eagle, Wren, Aquila and Brooklyn Bridge; ONE Theseus's two deadweights end for 80,220. NYK Silvia's yard number "1280" becomes "S1280".
-
-Five more ClassNK ships: ONE Honolulu, Maxim and Meishan, MOL Proficiency and Creation. Gross tonnage is replaced on Honolulu, Maxim and Meishan, and deadweight on Meishan.
-
-Three more ClassNK ships: NYK Diana, Joanna and Laura.
-
-Six more ClassNK ships: Bay, Alexandria, Bear Mountain, San Francisco and Seattle Bridge, and ONE Hangzhou Bay.
-
-Five more ClassNK ships: ONE Columba, Competence, Contribution, Diamond and Hamburg.
-
-Five more ClassNK ships: ONE Harbour, Humen, Manhattan, Modern and Henry Hudson.
-
-Eight more ClassNK ships: ONE Humber, MOL Charisma, Courage and Celebration, and NYK Meteor, Nebula, Romulus and Vega.
-
-Eight more ClassNK ships: ONE Altair, Clara, Hannover, Hammersmith, Majesty, Commitment, Hanoi and Hawk. ONE Hawk moves from Panama to Liberia (ClassNK, matching ONE and VesselFinder).
-
-Seven more ClassNK ships: NYK Fushimi, Futago, Demeter and Rumina, ONE Blue Jay, Grus and Pearl River.
-
-Five more ClassNK ships: ONE Cygnus, San Diego and Triton, and NYK Oceanus and Orion.
-
-Eight more ClassNK ships: ONE Hong Kong, Olympus, Orpheus, Stork and Houston, and NYK Vesta, Venus and Virgo.
-
-Two more ClassNK ships: ONE Motivator and Swan.
-
-Five more ClassNK ships: ONE Premium, Apus, Falcon and Monaco, and Penang Bridge. That finishes the ClassNK list.
-
-## What batch 91691 changed
-
-- **17 flag changes, Panama to:** Singapore, Liberia, Japan, Marshall Islands or Cayman Islands. Each rests on the ship's safety certificate (issued for the flag state, published by ONE) and ONE's list. Old flag and port end, date unknown.
-- **Old call signs and MMSIs:** ends 28 call signs and 21 MMSIs that belong to another flag's number range. New numbers are mostly unknown, so MMSI coverage drops from 68 ships to 47.
-- **Official names:** adds 44.
-- **Labels:** 44 in other languages still showed a former name, a builder's name or "IMO n". The old name is kept as an alias.
-- **Operator:** ends Nippon Yusen, K Line and Yang Ming on 6 ships.
-
-- **ClassNK screenshots (15 ships):** NYK Furano, NYK Fuji, ONE Maneuver, Arica Bridge, Callao Bridge, ONE Munchen, MOL Endowment, NYK Isabel, ONE Helsinki, ONE Mackinac, ONE Matrix, ONE Owl, ONE Minato, ONE Magnificence, Los Andes Bridge. Adds call sign, tonnages, deadweight, dimensions, builder, hull number and build date.
-- **ABS screenshots (all 7 ABS ships):** ONE Sparkle, Sphere, Spirit, Splendour, Sprinter, Inspiration and Ingenuity.
+Older dated names on MOL Charisma and Courage ("Mol Charisma", "Apl France", "Mol Comfort", "Apl Poland") have the same style but were not written by this review, so they are left.
 
 ## Judgement calls
 - ABS: registered (ITC) tonnages and the active-freeboard deadweight are used. Draught is left out, since ABS gives design (13.5 m) and scantling (16.9 m) figures and no summer draught. ABS's design TEU differs from ONE's and is not used. An unsourced 399.99 m length on ONE Inspiration is removed for ABS's 399.95 m.
