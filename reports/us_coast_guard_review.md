@@ -82,6 +82,34 @@ swapped or mistyped digits, so delete those three lines if you doubt them):
 | Bertholf | Q10753488 | 369980000 | 369890000 |
 | Douglas Denman | Q124331460 | 338926449 | 338962449 |
 
+## Retirements from your screenshots
+
+| Cutter | Retired (P730, and end of the USCG operator statement) |
+|---|---|
+| Courageous, Durable | 2001 (year only, from the Decisive release) |
+| Decisive | 2023-03-02 |
+| Steadfast | 2024-02-01 (Thursday before the Feb 6 release) |
+| Mustang | 2025-04-15 (Tuesday before the April 16 release) |
+| Liberty | 2025-04-29 (Tuesday before the April 30 release) |
+
+Valiant is not retired: in commission, special status, since June 2025.
+The spider will leave the six retired ships off the list.
+
+## Checked against the Order of Battle (17 June 2026)
+
+It gives class totals only (226 cutters), no names.
+
+- **210-ft (official 8):** VesselFinder showed exactly 8 names (Reliance, Diligence, Vigilant,
+  Active, Resolute, Venturous, Vigorous, Alert). That suggests Confidence, Dauntless and
+  Dependable are out of service and Valiant is not counted. Inference only; nothing changed.
+- **65-ft harbor tugs (official 6):** we still list 12; VesselFinder showed Tackle, Bridle
+  and Hawser.
+- **110-ft Island class (absent, and Liberty was the last):** 12 items with the USCG as operator
+  still have no retirement date: Adak Q7865995, Assateague Q7866003, P190 Sloviansk
+  Q7866049, P191 Starobilsk Q7866065, Knight Island Q7866123, Ocracoke Q7866168,
+  Chincoteague Q11707311, Roanoke Island Q20050652, MY Farley Mowat Q24534712,
+  Washington Q55636426, Maui Q96411903, Farallon Q131936900. No date, so not changed.
+
 ## Scraper
 
 No change needed: it already accepts boats. Do not turn on `exclude_decommissioned` for the

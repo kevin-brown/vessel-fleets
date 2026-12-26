@@ -3,15 +3,11 @@ Q7866228,USCGC Reliance,,210-ft Reliance class,in service or retired not known,y
 Q7866283,USCGC Vigilant,,210-ft Reliance class,in service or retired not known,yes
 Q7865992,USCGC Active,,210-ft Reliance class,in service or retired not known,yes
 Q7866230,USCGC Resolute,,210-ft Reliance class,in service or retired not known,yes
-Q7866279,USCGC Valiant,,210-ft Reliance class,in service or retired not known,no match
-Q7866046,USCGC Courageous,,210-ft Reliance class,in service or retired not known,no match
-Q7866252,USCGC Steadfast,,210-ft Reliance class,in service or retired not known,no match
+Q7866279,USCGC Valiant,,210-ft Reliance class,"in commission, special status (laid up) since June 2025; not decommissioned",no match
 Q7866053,USCGC Dauntless,,210-ft Reliance class,in service or retired not known,no match
 Q7866280,USCGC Venturous,,210-ft Reliance class,in service or retired not known,yes
 Q7866057,USCGC Dependable,,210-ft Reliance class,in service or retired not known,no match
 Q7866285,USCGC Vigorous,,210-ft Reliance class,in service or retired not known,yes
-Q7866073,USCGC Durable,,210-ft Reliance class,in service or retired not known,no match
-Q7866056,USCGC Decisive,,210-ft Reliance class,in service or retired not known,no match
 Q11679940,USCGC Alert,,210-ft Reliance class,in service or retired not known,yes
 Q7866135,USCGC Manowar,,87-ft Marine Protector class,in service or retired not known,yes
 Q7866272,USCGC Tern,,87-ft Marine Protector class,in service or retired not known,yes
@@ -112,5 +108,3 @@ new,CG 33120,33120,boat,"only in PSIX, which keeps old records",not searched aga
 new,CG 33139,33139,boat,"only in PSIX, which keeps old records",not searched again
 new,CG 33142,33142,boat,"only in PSIX, which keeps old records",not searched again
 new,CG 47205,47205,boat,"only in PSIX, which keeps old records",not searched again
-Q7866161,USCGC Mustang,WPB-1310,110-ft Island class,"reported retired 2025, not recorded",no match
-Q16202112,USCGC Liberty,WPB-1334,110-ft Island class,"reported retired 2025, not recorded",no match
