@@ -51,7 +51,7 @@ I have not checked that each source below holds a particular ship's data.
 Class societies come from IACS's [Vessels in Class](https://iacs.org.uk/membership/vessels-in-class) file of 17 December 2026. It covers 100 of the 102 ships; ABS Record also lists the other two, YM Waverider and YM Weight.
 Owner is left out: most ships lack it, and class registers generally do not settle it.
 
-Registers are in order of lookup priority: the most missing details first, with already-searched ships last. Within a table, start at the top.
+Registers are in order of lookup priority: the most missing details first. Within a table, start at the top.
 
 ### American Bureau of Shipping (41 ships)
 
