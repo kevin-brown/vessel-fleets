@@ -3,7 +3,7 @@
 ## Where things stand
 - Batches [91465](https://qs-dev.toolforge.org/batch/91465/) and
   [91689](https://qs-dev.toolforge.org/batch/91689/) ran.
-- Next batch: `next_quickstatements.txt` (2446 lines). Not yet run.
+- Next batch: `next_quickstatements.txt` (2536 lines). Not yet run.
 - The main source is now Evergreen Line's vessel particulars pages, which you pasted
   (https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp). They list 199 ships in
   14 classes, matching the overview's totals.
@@ -21,7 +21,7 @@
 - Appends Evergreen's page as a reference where it agrees with an existing figure.
 - Replaces IMO-number labels with names.
 - Adds Taurus's MMSI, from ITU.
-- New items get flags from ITU or the US Coast Guard where one exists; 12 have none yet.
+- New items get flags from ITU or the US Coast Guard where one exists; 5 have none yet.
 - Ever Balmy, Obey, Onward, Opus and Viva also get port, call sign, builder, yard number and
   particulars from your ClassNK screenshots.
 
@@ -53,9 +53,15 @@
 ## ClassNK and ABS differences, both kept
 Deadweight on Ever Obey, Onward and Opus (ClassNK about 33,500; Evergreen 32,500). Build date on
 Ever Onward (8 and 10 August 2022) and Ever Viva (29 and 30 October 2024).
-From ABS: deadweight on Ever Optima (33,503) and Outdo (33,512) against Evergreen's 32,500, and TEU on
-Ever Bliss (ABS 2,926; Evergreen 2,881). ABS's rounded 2,400 TEU (Optima) and 194.9 m lengths are
-cited on the fuller figures, 2,476 and 194.96.
+From ABS:
+- **Deadweight:** Ever Optima (33,503) and Outdo (33,512) against 32,500; Ever Command, Concert and
+  Consist (about 22,380) against 21,500; Ever Echo (183,575 against 184,268).
+- **Gross tonnage:** Ever Echo (172,405 against 170,795).
+- **TEU:** Ever Bliss (2,926 against 2,881), Ever Brace (2,910 against 2,867).
+- **Hull numbers:** the five 1,900-class ships (ABS S-975 to S-979; Evergreen 232 to 236).
+
+ABS's round "design TEU" (2,400, 1,900) is not cited where it is more than 1% from Evergreen's figure.
+Its cut-off lengths are cited on the fuller figure.
 
 ## Rounded figures merged
 A figure counts as rounded when rounding or cutting off the precise one gives it, within 1%. The
@@ -147,18 +153,10 @@ Equasis or ITU MARS (https://mmsapp.itu.int/mmsapp/ShipStation/list) would give 
 requests after a few.
 
 For the ABS ships, open each ship's page in ABS Record; the search results do not show a flag.
-Class numbers seen so far: Ever Boomy 18266251, Brace 18266092, Web 24286660, Will 24286662,
-Win 24286659, Wiz 24286661.
+Class numbers seen so far: Ever Web 24286660, Will 24286662, Win 24286659, Wiz 24286661.
 
 | Ship | IMO | Class register |
 |---|---|---|
-| Ever Boomy | 9787015 | ABS |
-| Ever Brace | 9784116 | ABS |
-| Ever Breed | 9784154 | ABS |
-| Ever Certain | 9903255 | ABS |
-| Ever Command | 9903267 | ABS |
-| Ever Concert | 9913834 | ABS |
-| Ever Consist | 9919450 | ABS |
 | Ever Web | 9950818 | ABS |
 | Ever Will | 9950832 | ABS |
 | Ever Win | 9950806 | ABS |
@@ -167,7 +165,7 @@ Win 24286659, Wiz 24286661.
 
 ## Gaps after the next batch, by class register
 151 of 191 ships still lack something:
-Port 105, Builder 105, MMSI 87, Call sign 71, Flag 15, Yard no. 1.
+Port 97, Builder 97, MMSI 87, Call sign 63, Flag 7, Yard no. 1.
 Registers, from the IACS file of 2026-12-17: ABS https://ww2.eagle.org, ClassNK
 https://www.classnk.or.jp, Lloyd's Register https://www.lr.org, DNV https://vesselregister.dnv.com.
 
@@ -177,7 +175,7 @@ details. ClassNK has no priority 2, as it does not show MMSI. Within a priority,
 | Register | Priority 1 | Priority 2 | Priority 3 |
 |---|---|---|---|
 | ClassNK | 1 | 0 | 68 |
-| ABS | 13 | 17 | 26 |
+| ABS | 5 | 25 | 26 |
 | Lloyd's Register | 1 | 6 | 12 |
 
 ### ClassNK (69)
@@ -264,14 +262,6 @@ Still without an MMSI (50): Ever Balmy, Ever Basis, Ever Beady, Ever Beamy, Ever
 
 | Priority | Ship | IMO | Missing |
 |---|---|---|---|
-| 1 | Ever Boomy | 9787015 | Flag, Call sign, MMSI, Port, Builder |
-| 1 | Ever Brace | 9784116 | Flag, Call sign, MMSI, Port, Builder |
-| 1 | Ever Breed | 9784154 | Flag, Call sign, MMSI, Port, Builder |
-| 1 | Ever Certain | 9903255 | Flag, Call sign, MMSI, Port, Builder |
-| 1 | Ever Command | 9903267 | Flag, Call sign, MMSI, Port, Builder |
-| 1 | Ever Concert | 9913834 | Flag, Call sign, MMSI, Port, Builder |
-| 1 | Ever Consist | 9919450 | Flag, Call sign, MMSI, Port, Builder |
-| 1 | Ever Echo | 1025227 | Flag, Call sign, MMSI, Port, Builder |
 | 1 | Ever Web | 9950818 | Flag, Call sign, MMSI, Port, Builder |
 | 1 | Ever Will | 9950832 | Flag, Call sign, MMSI, Port, Builder |
 | 1 | Ever Win | 9950806 | Flag, Call sign, MMSI, Port, Builder |
@@ -291,7 +281,15 @@ Still without an MMSI (50): Ever Balmy, Ever Basis, Ever Beady, Ever Beamy, Ever
 | 2 | Ever Legacy | 9595515 | MMSI, Port |
 | 2 | Ever Steady | 9300439 | MMSI, Builder |
 | 2 | Ever Bliss | 9786932 | MMSI |
+| 2 | Ever Boomy | 9787015 | MMSI |
+| 2 | Ever Brace | 9784116 | MMSI |
 | 2 | Ever Brave | 9784130 | MMSI |
+| 2 | Ever Breed | 9784154 | MMSI |
+| 2 | Ever Certain | 9903255 | MMSI |
+| 2 | Ever Command | 9903267 | MMSI |
+| 2 | Ever Concert | 9913834 | MMSI |
+| 2 | Ever Consist | 9919450 | MMSI |
+| 2 | Ever Echo | 1025227 | MMSI |
 | 2 | Ever Optima | 9919474 | MMSI |
 | 2 | Ever Outdo | 9913884 | MMSI |
 | 3 | Ever Laurel | 9595474 | Call sign, Port, Builder |
