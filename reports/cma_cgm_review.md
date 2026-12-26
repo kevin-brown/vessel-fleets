@@ -4,18 +4,18 @@ Scope is the spider's: CMA CGM, APL and Mercosul Line.
 
 ## The batch: `next_quickstatements.txt`
 
-3374 commands:
+3394 commands:
 
 - **131 existing ships** get CMA CGM as operator.
 - **32 new items** are created for ships with no Wikidata item found by IMO number or name.
 - **Ship details** are filled in where an item lacked them and a citable source had them (see below).
-- **362 statements are removed** where a sourced fact disagrees with an unsourced one: 57 ports of registry, 99 flags, 121 call signs, 44 MMSI numbers, 12 operators, 10 lengths, 10 gross tonnages, 4 official names, 4 draughts, 1 yard numbers. One of the flags is "Nazism" on CMA CGM Jacques Saadé (Q103459981).
+- **363 statements are removed** where a sourced fact disagrees with an unsourced one: 57 ports of registry, 99 flags, 121 call signs, 44 MMSI numbers, 12 operators, 10 lengths, 11 gross tonnages, 4 official names, 4 draughts, 1 yard numbers. One of the flags is "Nazism" on CMA CGM Jacques Saadé (Q103459981).
 - **Labels** replace "IMO 1234567" placeholders and old names, and the old names are kept as aliases.
 - **No ranks** are set. No preferred statement on these items was in the way, so none is changed.
 
 The preview changes the current flag of 138 existing ships and gives 36 ships a first one.
 
-**Sources:** 2386 lines carry a reference. The rest create items, set labels, aliases and descriptions, or remove statements.
+**Sources:** 2405 lines carry a reference. The rest create items, set labels, aliases and descriptions, or remove statements.
 
 Lint passes with no errors. The preview shows no failing lines. It does report ten items with two flags and no end date, which is expected from the rule below. It ran against item copies taken on 25 and 26 December.
 
@@ -102,11 +102,11 @@ Sources are the DNV Vessel Register, US Coast Guard PSIX, EU MRV, ITU MARS, and 
 | Detail | Added to existing items | Still missing |
 |---|---|---|
 | Date built | 123 | 96 |
-| Beam | 120 | 67 |
+| Beam | 122 | 65 |
 | Official name | 106 | 11 |
-| Owner (only where it is CMA CGM) | 59 | 134 |
+| Owner (only where it is CMA CGM) | 60 | 133 |
 | Port of registry | 45 | 8 |
-| Yard number | 56 | 58 |
+| Yard number | 57 | 57 |
 | Call sign | 51 | 6 |
 | Length | 16 | 23 |
 | Draught | 23 | not counted |
@@ -359,7 +359,7 @@ Ships where DNV names a CMA CGM company as owner or manager are not listed for o
 | CMA CGM Hermes | 9882499 | Q141255687 | owner, build date, yard no., builder, tonnage, length | operator, size or build year | USCG |
 | CMA CGM Iron | 9996678 | new | owner | – | DNV |
 | CMA CGM Jacques Cartier | 9454450 | Q5012848 | owner, yard no. | operator, size or build year | USCG |
-| CMA CGM Jacques Joseph | 9729104 | Q84264166 | owner, beam, yard no. | – | DNV |
+| CMA CGM Jacques Joseph | 9729104 | Q84264166 | owner | – | DNV |
 | CMA CGM Jacques Saadé | 9839179 | Q103459981 | owner, beam, builder | operator | neither |
 | CMA CGM Jean Gabriel | 9729128 | Q84264173 | owner | – | DNV |
 | CMA CGM Jean Mermoz | 9776420 | Q83493152 | owner, beam | operator | neither |
@@ -438,7 +438,7 @@ Ships where DNV names a CMA CGM company as owner or manager are not listed for o
 | Maersk Langkloof | 9635652 | Q83638031 | owner | operator | USCG |
 | Marion Dufresne | 7208388 | Q15833995 | MMSI, owner, yard no., official name, tonnage, home port | – | neither |
 | Melbourne Strait | 9362736 | Q84261635 | builder | – | DNV |
-| NYK Themis | 9356696 | Q52377431 | owner, beam, yard no. | – | DNV |
+| NYK Themis | 9356696 | Q52377431 | yard no. | – | DNV |
 | Nefeli | 9491628 | Q105769553 | owner | operator, size or build year | USCG |
 | Nicolas Delmas | 9220861 | Q52350310 | owner, beam, yard no. | operator | USCG |
 | Nordmarsh | 9802499 | Q104378299 | yard no., builder | – | DNV |
@@ -503,7 +503,7 @@ The batch brings 41 of the 57 flags that looked out of date into line. A tracker
 
 ## Register lookups, by class society
 
-98 ships could gain something from their class register. The class comes from the [IACS vessels-in-class file](https://iacs.org.uk/membership/vessels-in-class) of 17 December 2026. Search each register by IMO number.
+97 ships could gain something from their class register. The class comes from the [IACS vessels-in-class file](https://iacs.org.uk/membership/vessels-in-class) of 17 December 2026. Search each register by IMO number.
 
 - **What a register can settle:** build date, size, tonnage, yard, call sign, name, home port and flag. Not the operator, and do not count on MMSI.
 - **Left out:** 11 DNV-classed ships whose DNV record I have already used, 30 ships covered by ABS, Indian Register and Bureau Veritas records, and 17 ships missing nothing a register holds.
@@ -512,7 +512,7 @@ The batch brings 41 of the 57 flags that looked out of date into line. A tracker
 | Class society | Ships | Where to search |
 |---|---|---|
 | Bureau Veritas | 84 | [BV fleet search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| China Classification Society | 12 | [CCS](https://www.ccs.org.cn) |
+| China Classification Society | 11 | [CCS](https://www.ccs.org.cn) |
 | Lloyd's Register | 1 | [Lloyd's Register](https://www.lr.org) |
 | Not listed by IACS | 1 | Equasis names the class |
 
@@ -609,13 +609,12 @@ In priority order: flag first, then call sign, then the number of facts missing.
 | Nefeli | 9491628 | second source: size or build year | – |
 | Zim Tarragona | 9471214 | beam | – |
 
-### China Classification Society (12)
+### China Classification Society (11)
 
 | Ship | IMO | To get | Also listed with |
 |---|---|---|---|
 | CMA CGM Columbia | 9722663 | beam | Bureau Veritas |
 | CMA CGM Concorde | 9839208 | beam, yard no., builder | Bureau Veritas |
-| CMA CGM Jacques Joseph | 9729104 | beam, yard no. | DNV |
 | CMA CGM Jacques Saadé | 9839179 | beam, builder | Bureau Veritas |
 | CMA CGM Louvre | 9839143 | beam | Bureau Veritas |
 | CMA CGM Montmartre | 9839155 | beam | Bureau Veritas |

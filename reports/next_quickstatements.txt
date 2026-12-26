@@ -2828,6 +2828,26 @@ Q104379728|P1448|en:"CMA CGM Mexico"|S854|"https://www.itu.int/mmsapp/ShipStatio
 -STATEMENT|Q104379728$44A6CA8F-4099-40E7-8DD7-FF6AA6F550C5
 -STATEMENT|Q104379728$547B1FBD-8BAE-470C-80DA-8947789768B4
 Q104379728|P532|Q334|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+Q52377431|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/46356"|S1476|en:"DNV Vessel Register: CMA CGM FRANCOISE SAGAN (IMO 9356696)"|S813|+2026-12-26T00:00:00Z/11
+Q52377431|P2317|"9HA5888"|S854|"https://vesselregister.dnv.com/vesselregister/details/46356"|S1476|en:"DNV Vessel Register: CMA CGM FRANCOISE SAGAN (IMO 9356696)"|S813|+2026-12-26T00:00:00Z/11
+Q52377431|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/46356"|S1476|en:"DNV Vessel Register: CMA CGM FRANCOISE SAGAN (IMO 9356696)"|S813|+2026-12-26T00:00:00Z/11
+Q52377431|P571|+2008-10-14T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/46356"|S1476|en:"DNV Vessel Register: CMA CGM FRANCOISE SAGAN (IMO 9356696)"|S813|+2026-12-26T00:00:00Z/11
+Q52377431|P2261|38U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/46356"|S1476|en:"DNV Vessel Register: CMA CGM FRANCOISE SAGAN (IMO 9356696)"|S813|+2026-12-26T00:00:00Z/11
+Q52377431|P2043|304.06U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/46356"|S1476|en:"DNV Vessel Register: CMA CGM FRANCOISE SAGAN (IMO 9356696)"|S813|+2026-12-26T00:00:00Z/11
+Q52377431|P1093|76826|S854|"https://vesselregister.dnv.com/vesselregister/details/46356"|S1476|en:"DNV Vessel Register: CMA CGM FRANCOISE SAGAN (IMO 9356696)"|S813|+2026-12-26T00:00:00Z/11
+Q52377431|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/46356"|S1476|en:"DNV Vessel Register: CMA CGM FRANCOISE SAGAN (IMO 9356696)"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q84264166$E37E773F-0BCD-4EAC-87E3-028FB3C5F79B
+Q84264166|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/G117922"|S1476|en:"DNV Vessel Register: CMA CGM JACQUES JOSEPH (IMO 9729104)"|S813|+2026-12-26T00:00:00Z/11
+Q84264166|P2317|"9HA4667"|S854|"https://vesselregister.dnv.com/vesselregister/details/G117922"|S1476|en:"DNV Vessel Register: CMA CGM JACQUES JOSEPH (IMO 9729104)"|S813|+2026-12-26T00:00:00Z/11
+Q84264166|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/G117922"|S1476|en:"DNV Vessel Register: CMA CGM JACQUES JOSEPH (IMO 9729104)"|S813|+2026-12-26T00:00:00Z/11
+Q84264166|P571|+2017-12-20T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G117922"|S1476|en:"DNV Vessel Register: CMA CGM JACQUES JOSEPH (IMO 9729104)"|S813|+2026-12-26T00:00:00Z/11
+Q84264166|P2261|48.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G117922"|S1476|en:"DNV Vessel Register: CMA CGM JACQUES JOSEPH (IMO 9729104)"|S813|+2026-12-26T00:00:00Z/11
+Q84264166|P2043|299.91U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G117922"|S1476|en:"DNV Vessel Register: CMA CGM JACQUES JOSEPH (IMO 9729104)"|S813|+2026-12-26T00:00:00Z/11
+Q84264166|P1093|96223|S854|"https://vesselregister.dnv.com/vesselregister/details/G117922"|S1476|en:"DNV Vessel Register: CMA CGM JACQUES JOSEPH (IMO 9729104)"|S813|+2026-12-26T00:00:00Z/11
+Q84264166|P617|"CIS9400C-04"|S854|"https://vesselregister.dnv.com/vesselregister/details/G117922"|S1476|en:"DNV Vessel Register: CMA CGM JACQUES JOSEPH (IMO 9729104)"|S813|+2026-12-26T00:00:00Z/11
+Q104378299|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/40299"|S1476|en:"DNV Vessel Register: CMA CGM ABU DHABI (IMO 9802499)"|S813|+2026-12-26T00:00:00Z/11
+Q104378299|P2317|"9HA4782"|S854|"https://vesselregister.dnv.com/vesselregister/details/40299"|S1476|en:"DNV Vessel Register: CMA CGM ABU DHABI (IMO 9802499)"|S813|+2026-12-26T00:00:00Z/11
+Q104378299|P1093|28433|S854|"https://vesselregister.dnv.com/vesselregister/details/40299"|S1476|en:"DNV Vessel Register: CMA CGM ABU DHABI (IMO 9802499)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"APL Saipan"
 LAST|Den|"container ship"
