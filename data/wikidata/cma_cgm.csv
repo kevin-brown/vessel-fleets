@@ -1,57 +1,411 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
-CMA CGM,CMA CGM,IMO 1028059,1028059,,France,,,2026,,,399.9,236463,,,https://www.wikidata.org/wiki/Q142289146
+CMA CGM,CMA CGM,CMA CGM Monte Cristo,1021051,249840000,Malta,,,2026,,,366,155503,,,https://www.wikidata.org/wiki/Q143076100
+CMA CGM,CMA CGM,CMA CGM D'Artagnan,1021075,248046000,Malta,,,2026,,,366,155503,,,https://www.wikidata.org/wiki/Q143076104
+CMA CGM,CMA CGM,CMA CGM Cyrano,1021087,248161000,Malta,,,2026,,,366,155503,,,https://www.wikidata.org/wiki/Q143076103
+CMA CGM,CMA CGM,CMA CGM Roi Arthur,1021099,248346000,Malta,,,2026,,,366,155503,,,https://www.wikidata.org/wiki/Q143076110
+CMA CGM,CMA CGM,CMA CGM Lorenzaccio,1021104,248441000,Malta,,,2026,,,366,155503,,,https://www.wikidata.org/wiki/Q143076106
+CMA CGM,CMA CGM,CMA CGM Notre Dame,1028035,228499700,France,,,2026,,,399.9,236463,,,https://www.wikidata.org/wiki/Q137969868
+CMA CGM,CMA CGM,CMA CGM Pantheon,1028047,228499800,France,,,2026,,,399.9,236463,,,https://www.wikidata.org/wiki/Q143076108
+CMA CGM,CMA CGM,CMA CGM Orsay,1028059,228503600,France,,,2026,,,399.9,236463,,,https://www.wikidata.org/wiki/Q142289146
+CMA CGM,CMA CGM,CMA CGM Atlantic,1093468,249420000,Malta,,,2026,,,260,79101,,,https://www.wikidata.org/wiki/Q143076101
+CMA CGM,CMA CGM,CMA CGM Indian,1093470,248363000,Malta,,,2026,,,260,79099,,,https://www.wikidata.org/wiki/Q143076105
+CMA CGM,CMA CGM,CMA CGM Pacific,1093482,249419000,Malta,,,2026,,,260,79101,,,https://www.wikidata.org/wiki/Q143076107
+CMA CGM,CMA CGM,CMA CGM Austral,1093494,248361000,Malta,,,2026,,,260,79099,,,https://www.wikidata.org/wiki/Q143076102
 CMA CGM,CMA CGM,Marion Dufresne,7208388,,Malta,,,1973,,,112.5,,,,https://www.wikidata.org/wiki/Q15833995
 CMA CGM,CMA CGM,President Truman,8616283,,,,,1988,,,275,61926,53613,,https://www.wikidata.org/wiki/Q52332709
+CMA CGM,CMA CGM,Aknoul,8917883,311045500,The Bahamas,,,1993,,,122,6809,,,https://www.wikidata.org/wiki/Q15621465
+CMA CGM,CMA CGM,Mont Ventoux,9129586,,The Bahamas,,,1996,,,183.1,18438,,,https://www.wikidata.org/wiki/Q83632048
 CMA CGM,CMA CGM,Stena Forecaster,9214678,219027065,Denmark,2022,,2003,,,195.3,24688,12300,,https://www.wikidata.org/wiki/Q10573165
-CMA CGM,CMA CGM,APL Cairo,9234109,,Singapore,,,2001,,,207.4,25305,34133,,https://www.wikidata.org/wiki/Q84266010
-CMA CGM,CMA CGM,APL Pusan,9234123,,Singapore,,,2002,,,207.4,25305,34122,,https://www.wikidata.org/wiki/Q84266014
-CMA CGM,CMA CGM,CMA CGM Agadir,9265586,,Morocco,,,2003,,,148,9966,,,https://www.wikidata.org/wiki/Q85214874
+CMA CGM,CMA CGM,CMA CGM Hong Kong,9218686,249174000,Malta,,,2002,,,277,65792,,,https://www.wikidata.org/wiki/Q83644916
+CMA CGM,CMA CGM,CMA CGM Sahara,9220861,242494400,Morocco,,,2002,,,195.6,26061,,,https://www.wikidata.org/wiki/Q52350310
+CMA CGM,CMA CGM,CMA CGM Chiwan,9224312,311001150,The Bahamas,,,2001,,,259.8,39941,,,https://www.wikidata.org/wiki/Q114988068
+CMA CGM,CMA CGM,CMA CGM Asini,9224518,232069641,United Kingdom,,,2001,,,284.6,68687,71395,,https://www.wikidata.org/wiki/Q83604707
+CMA CGM,CMA CGM,APL Cairo,9234109,563266000,Singapore,,,2001,,,207.4,25305,34133,,https://www.wikidata.org/wiki/Q84266010
+CMA CGM,CMA CGM,APL Pusan,9234123,564619000,Singapore,,,2002,,,207.4,25305,34122,,https://www.wikidata.org/wiki/Q84266014
+CMA CGM,CMA CGM,CMA CGM Guarani,9234135,563193300,Singapore,,,2002,,,207.4,25305,34133,,https://www.wikidata.org/wiki/Q84266016
+CMA CGM,CMA CGM,APL Saipan,9239850,,Malta,,,2002,,,168.8,16916,,,https://www.wikidata.org/wiki/Q143076033
+CMA CGM,CMA CGM,CMA CGM Gulf Express,9239874,256510000,Malta,,,2002,,,168.8,16916,,,https://www.wikidata.org/wiki/Q143076034
+CMA CGM,CMA CGM,CMA CGM Paranagua,9246683,229635000,Malta,,,2005,,,220.43,35881,42157,,https://www.wikidata.org/wiki/Q84260670
+CMA CGM,CMA CGM,CMA CGM Eiffel,9248112,248455000,Malta,,,2002,,,282.1,49855,,,https://www.wikidata.org/wiki/Q106319806
+CMA CGM,CMA CGM,CMA CGM Puget,9248124,255806114,Portugal,,,2002,,,282.1,49855,,,https://www.wikidata.org/wiki/Q83631968
+CMA CGM,CMA CGM,CMA CGM Fort St Louis,9261889,209912000,Cyprus,,,2003,,,197.2,26342,,,https://www.wikidata.org/wiki/Q96099060
+CMA CGM,CMA CGM,CMA CGM Fort St Pierre,9261891,215342000,Malta,,,2003,,,197.2,26342,,,https://www.wikidata.org/wiki/Q2931718
+CMA CGM,CMA CGM,CMA CGM Fort Ste Marie,9261906,215396000,Malta,,,2003,,,197.2,26342,,,https://www.wikidata.org/wiki/Q22248256
+CMA CGM,CMA CGM,CMA CGM Fort St Georges,9261918,710005274,Brazil,,,2003,,,197.2,26342,,,https://www.wikidata.org/wiki/Q18611010
+CMA CGM,CMA CGM,Noah,9265586,305904000,Antigua and Barbuda,,,2003,,,148,9966,,,https://www.wikidata.org/wiki/Q85214874
+CMA CGM,CMA CGM,CMA CGM Chopin,9280603,229488000,Malta,,,2004,,,277.28,65730,,,https://www.wikidata.org/wiki/Q83630920
+CMA CGM,CMA CGM,CMA CGM Mozart,9280615,215878000,Malta,,,2004,,,277.28,65730,,,https://www.wikidata.org/wiki/Q52354029
+CMA CGM,CMA CGM,CMA CGM Puccini,9280627,229489000,Malta,,,2004,,,277.00,65730,,,https://www.wikidata.org/wiki/Q83632188
+CMA CGM,CMA CGM,CMA CGM Rossini,9280639,215880000,Malta,,,2004,,,277,65247,,,https://www.wikidata.org/wiki/Q52354045
+CMA CGM,CMA CGM,CMA CGM Seattle,9290098,229955000,Malta,,,2005,,,260,39941,50600,,https://www.wikidata.org/wiki/Q117024528
+CMA CGM,CMA CGM,CMA CGM San Antonio,9294173,229734000,Malta,,,2005,,,222.14,28592,39333,,https://www.wikidata.org/wiki/Q84264432
+CMA CGM,CMA CGM,CMA CGM Valparaiso,9294185,229684000,Malta,,,2006,,,222.20,28592,,,https://www.wikidata.org/wiki/Q83632170
+CMA CGM,CMA CGM,CMA CGM Ningbo,9295218,249218000,Malta,,,2005,,,300.07,82794,93594.4,,https://www.wikidata.org/wiki/Q84264430
+CMA CGM,CMA CGM,CMA CGM Shanghai,9295220,256995000,Malta,,,2005,,,300,82794,,,https://www.wikidata.org/wiki/Q52354793
+CMA CGM,CMA CGM,CMA CGM Otello,9299628,256804000,Malta,,,2005,,,334.07,91410,,,https://www.wikidata.org/wiki/Q2931719
+CMA CGM,CMA CGM,CMA CGM Nabucco,9299630,209920000,Cyprus,,,2006,,,334.00,91410,,,https://www.wikidata.org/wiki/Q52355062
+CMA CGM,CMA CGM,CMA CGM Fidelio,9299642,229808000,Malta,,,2006,,,349.00,107898,,,https://www.wikidata.org/wiki/Q2931717
+CMA CGM,CMA CGM,CMA CGM Rigoletto,9299654,249513000,Malta,,,2006,,,349,107711,114004,,https://www.wikidata.org/wiki/Q84255051
+CMA CGM,CMA CGM,CMA CGM Tosca,9299783,256824000,Malta,,,2005,,,334.07,91410,,,https://www.wikidata.org/wiki/Q2931722
+CMA CGM,CMA CGM,CMA CGM La Traviata,9299795,249661000,Malta,,,2005,,,334,91410,,,https://www.wikidata.org/wiki/Q2116458
+CMA CGM,CMA CGM,CMA CGM Medea,9299800,249522000,Malta,,,2006,,,349,107711,,,https://www.wikidata.org/wiki/Q5012853
+CMA CGM,CMA CGM,CMA CGM Norma,9299812,215879000,Malta,,,2006,,,349,107711,,,https://www.wikidata.org/wiki/Q83601791
+CMA CGM,CMA CGM,CMA CGM Malta,9301433,229340000,Malta,,,2004,,,210.06,26836,34289,,https://www.wikidata.org/wiki/Q84260816
+CMA CGM,CMA CGM,CMA CGM Navegantes,9303780,256144000,Malta,,,2006,,,222.1,28592,39382,,https://www.wikidata.org/wiki/Q105303571
+CMA CGM,CMA CGM,CMA CGM Alexandria,9306483,229824000,Malta,,,2005,,,207.4,25406,,,https://www.wikidata.org/wiki/Q83632218
+CMA CGM,CMA CGM,CMA CGM Spring,9308027,248007000,Malta,,,2007,,,238.86,36483,42806,,https://www.wikidata.org/wiki/Q84260929
+CMA CGM,CMA CGM,CMA CGM Suez,9312652,248269000,Malta,,,2006,,,175.52,18327,23376.83,,https://www.wikidata.org/wiki/Q84261029
+CMA CGM,CMA CGM,CMA CGM Sydney,9315953,229699000,Malta,,,2007,,,264.21,42020,38420,,https://www.wikidata.org/wiki/Q84264489
+CMA CGM,CMA CGM,CMA CGM Blue Whale,9317963,215175000,Malta,,,2007,,,,54309,,,https://www.wikidata.org/wiki/Q83641264
+CMA CGM,CMA CGM,CMA CGM White Shark,9317975,215230000,Malta,,,2007,,,294,54309,,,https://www.wikidata.org/wiki/Q52375546
+CMA CGM,CMA CGM,CMA CGM Iskenderun,9321902,229391000,Malta,,,2007,,,246.83,38332,46321.05,,https://www.wikidata.org/wiki/Q84264535
+CMA CGM,CMA CGM,CMA CGM Valencia,9322358,256590000,Malta,,,2007,,,260.6,39912,50608,,https://www.wikidata.org/wiki/Q105764480
+CMA CGM,CMA CGM,CMA CGM Marlin,9322463,229705000,Malta,,,2006,,,294.0,54152,68038,,https://www.wikidata.org/wiki/Q105764485
+CMA CGM,CMA CGM,CMA CGM Barracuda,9322475,229842000,Malta,,,2007,,,294.0,54152,67986,,https://www.wikidata.org/wiki/Q105764487
+CMA CGM,CMA CGM,CMA CGM Dolphin,9322487,229921000,Malta,,,2007,,,294.05,54152,,,https://www.wikidata.org/wiki/Q83631953
+CMA CGM,CMA CGM,CMA CGM Manta Ray,9322499,256071000,Malta,,,2007,,,294,54152,,,https://www.wikidata.org/wiki/Q52375687
+CMA CGM,CMA CGM,CMA CGM Aliaga,9323039,229573000,Malta,,,2008,,,246.83,38332,,,https://www.wikidata.org/wiki/Q83631960
+CMA CGM,CMA CGM,CMA CGM Abidjan,9323481,256022000,Malta,,,2006,,,175.47,18327,23447,,https://www.wikidata.org/wiki/Q83638316
+CMA CGM,CMA CGM,CMA CGM Jamaica,9326770,215650000,Malta,,,2006,,,264.01,41899,,,https://www.wikidata.org/wiki/Q83631849
+CMA CGM,CMA CGM,Cma Cgm Swordfish,9331000,215159000,Malta,,,2007,,,294.1,54309,65987,,https://www.wikidata.org/wiki/Q105764745
+CMA CGM,CMA CGM,CMA CGM Tarpon,9331012,215187000,Malta,,,2007,,,294.12,54309,,,https://www.wikidata.org/wiki/Q83641738
+CMA CGM,CMA CGM,CMA CGM Verdi,9331165,256095000,Malta,,,2008,,,276.2,66199,,,https://www.wikidata.org/wiki/Q83632276
+CMA CGM,CMA CGM,CMA CGM Canarias,9331191,255916246,Portugal,,,2006,,,145,11197,7282.46,,https://www.wikidata.org/wiki/Q84260957
+CMA CGM,CMA CGM,CMA CGM George Sand,9332884,256311000,Malta,,,2009,,,293.1,71786,72982,,https://www.wikidata.org/wiki/Q105764830
+CMA CGM,CMA CGM,CMA CGM Alcazar,9335197,357214000,Panama,,,2007,,,294.1,54778,,,https://www.wikidata.org/wiki/Q83640556
+CMA CGM,CMA CGM,CMA CGM Kailas,9339545,371866000,Panama,,,2006,,,196.94,21971,24161.1,,https://www.wikidata.org/wiki/Q84261011
+CMA CGM,CMA CGM,CMA CGM Balboa,9344655,229528000,Malta,,,2007,,,186.39,22914,28202.5,,https://www.wikidata.org/wiki/Q84261227
+CMA CGM,CMA CGM,CMA CGM Davao,9347293,229865000,Malta,,,2008,,,186.37,22914,28142.6,,https://www.wikidata.org/wiki/Q84261241
+CMA CGM,CMA CGM,CMA CGM Savannah,9348431,229282000,Malta,,,2008,,,264.2,41835,53874,,https://www.wikidata.org/wiki/Q105765396
+CMA CGM,CMA CGM,CMA CGM Montoir,9348443,229290000,Malta,,,2008,,,264.2,41835,53874,,https://www.wikidata.org/wiki/Q105765397
+CMA CGM,CMA CGM,CMA CGM Guild,9348467,249040000,Malta,,,2009,,,264.2,41835,53870,,https://www.wikidata.org/wiki/Q105765400
+CMA CGM,CMA CGM,CMA CGM Florida,9348704,215189000,Malta,,,2008,,,294.12,54309,,,https://www.wikidata.org/wiki/Q83651845
+CMA CGM,CMA CGM,CMA CGM Nantong,9349629,,Malta,,,2008,,,264.21,42020,,,https://www.wikidata.org/wiki/Q143076207
+CMA CGM,CMA CGM,CMA CGM Amber,9350381,215148000,Malta,,,2008,,,282.05,49810,,,https://www.wikidata.org/wiki/Q83599568
+CMA CGM,CMA CGM,CMA CGM Coral,9350393,215141000,Malta,,,2008,,,282.05,49810,62214,,https://www.wikidata.org/wiki/Q105765469
+CMA CGM,CMA CGM,Cma Cgm Georgia,9351127,215240000,Malta,,,2008,,,294.1,54309,65890,,https://www.wikidata.org/wiki/Q105765496
+CMA CGM,CMA CGM,Cma Cgm New Jersey,9351141,215183000,Malta,,,2008,,,294.1,54309,65890,,https://www.wikidata.org/wiki/Q105765497
+CMA CGM,CMA CGM,CMA CGM Vela,9354923,229457000,Malta,,,2008,,,347.48,128600,,,https://www.wikidata.org/wiki/Q828546
+CMA CGM,CMA CGM,CMA CGM Thalassa,9356294,215657000,Malta,,,2008,,,347,128600,,,https://www.wikidata.org/wiki/Q5012857
+CMA CGM,CMA CGM,CMA CGM Hydra,9356309,311000921,The Bahamas,,,2009,,,347.45,128600,,,https://www.wikidata.org/wiki/Q50804891
+CMA CGM,CMA CGM,CMA CGM Musca,9356311,311000922,The Bahamas,,,2009,,,347.45,128600,131830,,https://www.wikidata.org/wiki/Q105765740
+CMA CGM,CMA CGM,CMA CGM Francoise Sagan,9356696,256572000,Malta,,,2008,,,304.06,76826,,,https://www.wikidata.org/wiki/Q52377431
+CMA CGM,CMA CGM,CMA CGM Da Nang,9357523,249741000,Malta,,,2008,,,175.1,18123,23314,,https://www.wikidata.org/wiki/Q84260408
+CMA CGM,CMA CGM,CMA CGM Saigon,9357547,229480000,Malta,,,2008,,,175.1,18123,22314,,https://www.wikidata.org/wiki/Q84260098
+CMA CGM,CMA CGM,CMA CGM Aristote,9360154,215146000,Malta,,,2007,,,170,17594,21267,,https://www.wikidata.org/wiki/Q52377580
+CMA CGM,CMA CGM,CMA CGM Platon,9362437,215157000,Malta,,,2007,,,170.08,17594,19430,,https://www.wikidata.org/wiki/Q83640878
+CMA CGM,CMA CGM,CMA CGM Cebu,9362736,229831000,Malta,,,2008,,,179.65,21018,25848.98,,https://www.wikidata.org/wiki/Q84261635
+CMA CGM,CMA CGM,CMA CGM Montreal,9363417,229846000,Malta,,,2007,,,199.9,27104,33632,,https://www.wikidata.org/wiki/Q105765964
+CMA CGM,CMA CGM,CMA CGM Orfeo,9364992,218845000,Germany,,,2008,,,349.98,111249,120892,,https://www.wikidata.org/wiki/Q84261596
+CMA CGM,CMA CGM,CMA CGM Pelleas,9365788,256548000,Malta,,,2008,,,350.06,111249,,,https://www.wikidata.org/wiki/Q83601901
+CMA CGM,CMA CGM,CMA CGM Butterfly,9365790,311001416,The Bahamas,,,2008,,,350.05,111249,,,https://www.wikidata.org/wiki/Q5012847
+CMA CGM,CMA CGM,CMA CGM Ivanhoe,9365805,256730000,Malta,,,2008,,,350.09,111249,,,https://www.wikidata.org/wiki/Q83578120
+CMA CGM,CMA CGM,CMA CGM Goya,9365972,255806113,Madeira,,,2008,,,142,7702,,,https://www.wikidata.org/wiki/Q52377771
+CMA CGM,CMA CGM,CMA CGM Mombasa,9367815,229750000,Malta,,,2008,,,211.85,26638,,,https://www.wikidata.org/wiki/Q143076036
+CMA CGM,CMA CGM,CMA CGM Quelimane,9367839,229914000,Malta,,,2009,,,211.85,26638,,,https://www.wikidata.org/wiki/Q83632167
+CMA CGM,CMA CGM,CMA CGM Spirit,9372860,249648000,Malta,,,2008,,,228.62,36087,42600,,https://www.wikidata.org/wiki/Q83639072
+CMA CGM,CMA CGM,CMA CGM Pemba,9374442,229956000,Malta,,,2009,,,211.85,26936,34324.78,,https://www.wikidata.org/wiki/Q15794504
+CMA CGM,CMA CGM,CMA CGM Nouadhibou,9376892,229115000,Malta,,,2007,,,161.3,16162,,,https://www.wikidata.org/wiki/Q83641655
+CMA CGM,CMA CGM,CMA CGM Ventania,9376907,255806179,Madeira,,,2007,,,161.3,16162,17201,,https://www.wikidata.org/wiki/Q84259976
+CMA CGM,CMA CGM,CMA CGM Semarang,9377133,419002153,India,,,2007,,,215.47,28050,38070,,https://www.wikidata.org/wiki/Q84261344
+CMA CGM,CMA CGM,CMA CGM Flora,9389394,248632000,Malta,,,2009,,,261.37,40487,51733,,https://www.wikidata.org/wiki/Q84258107
+CMA CGM,CMA CGM,CMA CGM Dutch Harbor,9389409,229054000,Malta,,,2009,,,261.4,40466,51653,,https://www.wikidata.org/wiki/Q84258119
+CMA CGM,CMA CGM,CMA CGM Callao,9395068,229633000,Malta,,,2007,,,166.15,15375,18349.81,,https://www.wikidata.org/wiki/Q84261077
+CMA CGM,CMA CGM,CMA CGM Arica,9395094,229680000,Malta,,,2007,,,166.13,15375,18236.1,,https://www.wikidata.org/wiki/Q84261080
+CMA CGM,CMA CGM,CMA CGM Nador,9396696,242410400,Morocco,,,2007,,,151.72,10585,13172,,https://www.wikidata.org/wiki/Q83490730
+CMA CGM,CMA CGM,CMA CGM Libra,9399193,249819000,Malta,,,2010,,,363.61,131332,,,https://www.wikidata.org/wiki/Q83631983
+CMA CGM,CMA CGM,CMA CGM Leo,9399208,249888000,Malta,,,2010,,,363.61,131332,,,https://www.wikidata.org/wiki/Q52378224
+CMA CGM,CMA CGM,CMA Cgm Pegasus,9399210,248013000,Malta,,,2010,,,363,131332,131268,,https://www.wikidata.org/wiki/Q85980835
+CMA CGM,CMA CGM,CMA CGM Titan,9399222,248052000,Malta,,,2009,,,363.00,131332,,,https://www.wikidata.org/wiki/Q83638036
+CMA CGM,CMA CGM,CMA CGM Xiamen,9400069,248411000,Malta,,,2010,,,305.6,75752,81002,,https://www.wikidata.org/wiki/Q86059392
+CMA CGM,CMA CGM,CMA CGM Osaka,9400291,256229000,Malta,,,2008,,,259.8,40165,50712,,https://www.wikidata.org/wiki/Q85981109
+CMA CGM,CMA CGM,CMA CGM Moliere,9401099,249917000,Malta,,,2009,,,299.97,72884,83293.9,,https://www.wikidata.org/wiki/Q84261958
+CMA CGM,CMA CGM,CMA CGM Diamond,9405033,419002048,India,,,2008,,,230.93,36007,42000,,https://www.wikidata.org/wiki/Q84261710
+CMA CGM,CMA CGM,CMA CGM Musset,9406611,248247000,Malta,,,2010,,,299.93,72884,83264.9,,https://www.wikidata.org/wiki/Q84261960
+CMA CGM,CMA CGM,CMA CGM Nerval,9406623,248432000,Malta,,,2010,,,299.97,72884,,,https://www.wikidata.org/wiki/Q83652324
+CMA CGM,CMA CGM,CMA CGM Rabelais,9406635,248430000,Malta,,,2010,,,299.93,72884,83317.9,,https://www.wikidata.org/wiki/Q84261964
+CMA CGM,CMA CGM,CMA CGM Lamartine,9409194,215185000,Malta,,,2010,,,299.00,73779,,,https://www.wikidata.org/wiki/Q83637668
+CMA CGM,CMA CGM,CMA CGM Maupassant,9409209,215215000,Malta,,,2010,,,299.2,73779,85450,,https://www.wikidata.org/wiki/Q105767232
+CMA CGM,CMA CGM,CMA CGM Andromeda,9410727,215164000,Malta,,,2009,,,363,131332,,,https://www.wikidata.org/wiki/Q2388024
+CMA CGM,CMA CGM,CMA CGM Aquila,9410741,215217000,Malta,,,2009,,,363.61,131332,,,https://www.wikidata.org/wiki/Q83631926
+CMA CGM,CMA CGM,CMA CGM Callisto,9410753,215192000,Malta,,,2010,,,363,131332,,,https://www.wikidata.org/wiki/Q83638403
+CMA CGM,CMA CGM,CMA CGM Cassiopeia,9410765,215196000,Malta,,,2009,,,363.61,131332,,,https://www.wikidata.org/wiki/Q83631844
+CMA CGM,CMA CGM,CMA CGM Centaurus,9410777,215225000,Malta,,,2010,,,363.00,131332,,,https://www.wikidata.org/wiki/Q83631982
+CMA CGM,CMA CGM,CMA CGM Columba,9410789,215249000,Malta,,,2011,,,363.00,131332,,,https://www.wikidata.org/wiki/Q83631369
+CMA CGM,CMA CGM,CMA CGM Gemini,9410791,215134000,Malta,,,2011,,,363.00,135000,,,https://www.wikidata.org/wiki/Q83597654
+CMA CGM,CMA CGM,CMA CGM Lyra,9410806,215131000,Malta,,,2010,,,363.61,131332,,,https://www.wikidata.org/wiki/Q83632178
+CMA CGM,CMA CGM,CMA CGM Surabaya,9412830,256170000,Malta,,,2007,,,171.99,17294,21470,,https://www.wikidata.org/wiki/Q86059980
+CMA CGM,CMA CGM,CMA CGM Veracruz,9418377,,Brazil,,,2010,,,229.00,36087,,,https://www.wikidata.org/wiki/Q52378797
+CMA CGM,CMA CGM,CMA CGM Caimep,9431757,229075000,Malta,,,2010,,,261.07,40541,50246,,https://www.wikidata.org/wiki/Q84261762
+CMA CGM,CMA CGM,CMA CGM Lisbon,9431800,256559000,Malta,,,2009,,,261.04,41399,50249,,https://www.wikidata.org/wiki/Q84261759
+CMA CGM,CMA CGM,CMA CGM Attila,9433793,215485000,Malta,,,2011,,,334.99,91498,,,https://www.wikidata.org/wiki/Q83638587
+CMA CGM,CMA CGM,CMA CGM Vitoria,9434905,419002023,India,,,2008,,,210.00,26836,,,https://www.wikidata.org/wiki/Q83627197
+CMA CGM,CMA CGM,CMA CGM Manaus,9434917,419002024,India,,,2009,,,210.09,26836,,,https://www.wikidata.org/wiki/Q83626683
+CMA CGM,CMA CGM,CMA CGM Vila Do Conde,9434929,419002121,India,,,2009,,,210.00,26836,,,https://www.wikidata.org/wiki/Q83632381
+CMA CGM,CMA CGM,CMA CGM Tancredi,9436355,256300000,Malta,,,2011,,,334.98,91498,101386.3,,https://www.wikidata.org/wiki/Q84262238
+CMA CGM,CMA CGM,CMA CGM Bianca,9436367,256604000,Malta,,,2011,,,334.98,91498,101433.2,,https://www.wikidata.org/wiki/Q84262239
 CMA CGM,CMA CGM,CMA CGM Samson,9436379,256687000,Malta,,,2011,,,334.91,91498,,,https://www.wikidata.org/wiki/Q83638082
+CMA CGM,CMA CGM,CMA CGM Ambarli,9436422,256019000,Malta,,,2008,,,230.93,35991,,,https://www.wikidata.org/wiki/Q83652490
+CMA CGM,CMA CGM,CMA CGM Lebu,9443463,229820000,Malta,,,2010,,,261.04,40541,50276,,https://www.wikidata.org/wiki/Q84262116
+CMA CGM,CMA CGM,CMA CGM Debussy,9445576,249662000,Malta,,,2009,,,262.06,41358,51687,,https://www.wikidata.org/wiki/Q84262071
+CMA CGM,CMA CGM,CMA CGM Dakar,9448827,248222000,Malta,,,2010,,,239.63,38364,47027.97,,https://www.wikidata.org/wiki/Q84262059
+CMA CGM,CMA CGM,CMA CGM Mendelssohn,9449106,,India,,,2012,,,239.49,38364,46956.1,,https://www.wikidata.org/wiki/Q84262061
+CMA CGM,CMA CGM,CMA CGM Cendrillon,9449819,215127000,Malta,,,2009,,,334.04,90931,,,https://www.wikidata.org/wiki/Q83638589
+CMA CGM,CMA CGM,CMA CGM Figaro,9450600,229736000,Malta,,,2010,,,334.04,90931,,,https://www.wikidata.org/wiki/Q83631861
+CMA CGM,CMA CGM,Cma Cgm La Scala,9450612,215293000,Malta,,,2010,,,334.0,90931,109021,,https://www.wikidata.org/wiki/Q105767911
+CMA CGM,CMA CGM,CMA CGM Dalila,9450624,256855000,Malta,,,2010,,,334.0,90931,109021,,https://www.wikidata.org/wiki/Q105767912
+CMA CGM,CMA CGM,CMA CGM Titus,9450636,249075000,Malta,,,2010,,,334.0,90931,109021,,https://www.wikidata.org/wiki/Q105767913
+CMA CGM,CMA CGM,CMA CGM Almaviva,9450648,,Malta,,,2010,,,334.03,90931,,,https://www.wikidata.org/wiki/Q143076158
+CMA CGM,CMA CGM,CMA CGM Africa One,9451915,311043200,The Bahamas,,,2010,,,228,40827,51634,,https://www.wikidata.org/wiki/Q105767960
+CMA CGM,CMA CGM,CMA CGM Africa Two,9451927,311043300,The Bahamas,,,2010,,,228,40827,,,https://www.wikidata.org/wiki/Q83632235
+CMA CGM,CMA CGM,CMA CGM Africa Three,9451939,311044200,The Bahamas,,,2010,,,228,40827,,,https://www.wikidata.org/wiki/Q52379277
+CMA CGM,CMA CGM,CMA CGM Africa Four,9451965,311044100,The Bahamas,,,2010,,,228,40827,51619,,https://www.wikidata.org/wiki/Q105767961
 CMA CGM,CMA CGM,CMA CGM Christophe Colomb,9453559,215965000,France,,,2009,,,365.5,153022,156800,,https://www.wikidata.org/wiki/Q1023858
-CMA CGM,CMA CGM,CMA CGM Amerigo Vespucci,9454395,215992000,France,,,2010,,,365.50,107000,108000,,https://www.wikidata.org/wiki/Q2931715
-CMA CGM,CMA CGM,CMA CGM Corte Real,9454400,215154000,United Kingdom,,,2010,,,365.50,107000,108000,,https://www.wikidata.org/wiki/Q1593454
-CMA CGM,CMA CGM,CMA CGM Laperouse,9454412,215930000,France,,,2010,,,365.50,152991,157000,,https://www.wikidata.org/wiki/Q5012850
-CMA CGM,CMA CGM,CMA CGM Magellan,9454424,215158000,United Kingdom,,,2010,,,365.50,153022,157000,,https://www.wikidata.org/wiki/Q5012849
-CMA CGM,CMA CGM,CMA CGM Marco Polo,9454436,311000923,United Kingdom,,,2012,,,396,175343,187626,,https://www.wikidata.org/wiki/Q761593
-CMA CGM,CMA CGM,CMA CGM Alexander von Humboldt,9454448,215219000,United Kingdom,,,2013,,,396,175343,186470,,https://www.wikidata.org/wiki/Q5012846
-CMA CGM,CMA CGM,IMO 9461879,9461879,,Singapore,,,2011,,,349.27,113735,123159,,https://www.wikidata.org/wiki/Q84257075
-CMA CGM,CMA CGM,APL Le Havre,9461881,,Singapore,,,2012,,,349,113735,123137,,https://www.wikidata.org/wiki/Q84257078
-CMA CGM,CMA CGM,APL Qingdao,9461893,,Singapore,,,2012,,,349,113735,123137,,https://www.wikidata.org/wiki/Q84257076
-CMA CGM,CMA CGM,APL Southampton,9462017,,,,,2012,,,349.00,128929,,,https://www.wikidata.org/wiki/Q83638404
-CMA CGM,CMA CGM,APL Salalah,9462029,,Singapore,,,2012,,,347.03,128929,131476.6,,https://www.wikidata.org/wiki/Q84262277
-CMA CGM,CMA CGM,APL Yangshan,9462031,,Singapore,,,2012,,,347.09,128929,131229.2,,https://www.wikidata.org/wiki/Q84262279
-CMA CGM,CMA CGM,IMO 9462043,9462043,,Singapore,,,2012,,,347.38,128929,131196.6,,https://www.wikidata.org/wiki/Q84262282
-CMA CGM,CMA CGM,Edison,9463011,,United Kingdom,2017,,2011,,,349.00,108000,,,https://www.wikidata.org/wiki/Q83641537
-CMA CGM,CMA CGM,APL Paris,9601302,,,,,2012,,,347.00,128929,,,https://www.wikidata.org/wiki/Q83631877
-CMA CGM,CMA CGM,APL Dublin,9601314,,Singapore,,,2012,,,347.29,128929,131203.5,,https://www.wikidata.org/wiki/Q84262774
-CMA CGM,CMA CGM,APL Temasek,9631955,,Singapore,,,2013,,,398.00,166253,,,https://www.wikidata.org/wiki/Q83493216
-CMA CGM,CMA CGM,IMO 9631967,9631967,566880000,Singapore,,,2013,,,397.56,169423,,,https://www.wikidata.org/wiki/Q52380522
-CMA CGM,CMA CGM,APL Raffles,9631979,566881000,Singapore,,,2013,,,397.8,151963,,,https://www.wikidata.org/wiki/Q29378806
-CMA CGM,CMA CGM,Mol Quality,9631981,566882000,Singapore,,,2013,,,397.56,151963,,,https://www.wikidata.org/wiki/Q52380526
-CMA CGM,CMA CGM,APL Vanda,9631993,,,,,2013,,,397.8,151963,,,https://www.wikidata.org/wiki/Q83489266
-CMA CGM,CMA CGM,APL Merlion,9632014,563231000,Singapore,,,2014,,,397.6,151015,,,https://www.wikidata.org/wiki/Q52380536
-CMA CGM,CMA CGM,APL Fullerton,9632026,,,,,2014,,,397.6,151963,,,https://www.wikidata.org/wiki/Q83490438
-CMA CGM,CMA CGM,MOL Quintet,9632038,,Singapore,,,2014,,,368.50,151963,,,https://www.wikidata.org/wiki/Q83490519
-CMA CGM,CMA CGM,APL Sentosa,9632040,563251000,Singapore,,,2014,,,368.50,151015,,,https://www.wikidata.org/wiki/Q52380537
-CMA CGM,CMA CGM,IMO 9632208,9632208,,Singapore,,,2014,,,328.2,109712,,,https://www.wikidata.org/wiki/Q112161591
-CMA CGM,CMA CGM,IMO 9674529,9674529,,Malta,,,2014,,,299.95,,,,https://www.wikidata.org/wiki/Q141437618
+CMA CGM,CMA CGM,CMA CGM Amerigo Vespucci,9454395,215992000,Malta,,,2010,,,365.5,151446,108000,,https://www.wikidata.org/wiki/Q2931715
+CMA CGM,CMA CGM,CMA CGM Corte Real,9454400,215154000,Malta,,,2009,,,365.50,107000,108000,,https://www.wikidata.org/wiki/Q1593454
+CMA CGM,CMA CGM,CMA CGM Laperouse,9454412,215930000,Malta,,,2009,,,365.50,152991,157000,,https://www.wikidata.org/wiki/Q5012850
+CMA CGM,CMA CGM,CMA CGM Magellan,9454424,215158000,Malta,,,2010,,,365.50,153022,157000,,https://www.wikidata.org/wiki/Q5012849
+CMA CGM,CMA CGM,CMA CGM Marco Polo,9454436,311000923,The Bahamas,,,2012,,,396,176546,187626,,https://www.wikidata.org/wiki/Q761593
+CMA CGM,CMA CGM,CMA CGM Alexander von Humboldt,9454448,215219000,Malta,,,2013,,,396,175343,186470,,https://www.wikidata.org/wiki/Q5012846
+CMA CGM,CMA CGM,CMA CGM Jules Verne,9454450,229190000,Malta,,,2012,,,394.40,175368,,,https://www.wikidata.org/wiki/Q5012848
+CMA CGM,CMA CGM,CMA CGM Dakhla,9461594,242377400,Morocco,,,2008,,,151.74,10585,13172,,https://www.wikidata.org/wiki/Q52379356
+CMA CGM,CMA CGM,APL Gwangyang,9461879,566319000,Singapore,,,2011,,,349.27,113735,123159,,https://www.wikidata.org/wiki/Q84257075
+CMA CGM,CMA CGM,APL Le Havre,9461881,566407000,Singapore,,,2012,,,354.24,113735,123137,,https://www.wikidata.org/wiki/Q84257078
+CMA CGM,CMA CGM,APL Qingdao,9461893,215558000,Malta,,,2012,,,354.24,113735,123137,,https://www.wikidata.org/wiki/Q84257076
+CMA CGM,CMA CGM,APL Southampton,9462017,566409000,Singapore,,,2012,,,347.05,128929,,,https://www.wikidata.org/wiki/Q83638404
+CMA CGM,CMA CGM,APL Salalah,9462029,566410000,Singapore,,,2012,,,347.03,128929,131476.6,,https://www.wikidata.org/wiki/Q84262277
+CMA CGM,CMA CGM,APL Yangshan,9462031,566482000,Singapore,,,2012,,,347.09,128929,131229.2,,https://www.wikidata.org/wiki/Q84262279
+CMA CGM,CMA CGM,APL Barcelona,9462043,566483000,Singapore,,,2012,,,347.38,128929,131196.6,,https://www.wikidata.org/wiki/Q84262282
+CMA CGM,CMA CGM,Edison,9463011,235082896,United Kingdom,2017,,2011,,,349.00,108000,,,https://www.wikidata.org/wiki/Q83641537
+CMA CGM,CMA CGM,CMA CGM Constanza,9471202,256214000,Malta,,,2010,,,261.1,40542,,,https://www.wikidata.org/wiki/Q126202898
+CMA CGM,CMA CGM,CMA CGM Tarragona,9471214,256208000,Malta,,,2010,,,261.06,40542,50088.9,,https://www.wikidata.org/wiki/Q84262120
+CMA CGM,CMA CGM,CMA CGM Nevada,9471408,229639000,Malta,,,2011,,,366,140259,,,https://www.wikidata.org/wiki/Q52379498
+CMA CGM,CMA CGM,CMA CGM Melisande,9473028,256888000,Malta,,,2012,,,334.96,91498,101387.3,,https://www.wikidata.org/wiki/Q84262240
+CMA CGM,CMA CGM,CMA CGM Maputo,9491628,229786000,Malta,,,2011,,,175.3,18321,23265,,https://www.wikidata.org/wiki/Q105769553
+CMA CGM,CMA CGM,CMA CGM Cleveland,9526502,249316000,Malta,,,2012,,,299.95,75015,,,https://www.wikidata.org/wiki/Q52380024
+CMA CGM,CMA CGM,CMA CGM Nansha,9538658,256981000,Malta,,,2014,,,299.95,75015,,,https://www.wikidata.org/wiki/Q83649719
+CMA CGM,CMA CGM,CMA CGM Nacala,9550307,256127000,Malta,,,2009,,,171.99,17280,21419,,https://www.wikidata.org/wiki/Q117026164
+CMA CGM,CMA CGM,CMA CGM Fuzhou,9596313,229819000,Malta,,,2014,,,176.88,18485,23559.82,,https://www.wikidata.org/wiki/Q84262771
+CMA CGM,CMA CGM,APL Vancouver,9597472,566797000,Singapore,,,2013,,,328.2,109699,115060,,https://www.wikidata.org/wiki/Q117046832
+CMA CGM,CMA CGM,APL New York,9597484,566879000,Singapore,,,2013,,,328.2,109699,,,https://www.wikidata.org/wiki/Q107071875
+CMA CGM,CMA CGM,APL Boston,9597496,566950000,Singapore,,,2013,,,328,109712,115105,,https://www.wikidata.org/wiki/Q117046834
+CMA CGM,CMA CGM,CMA CGM Phoenix,9597501,338485000,United States,,,2013,,,328.2,,,,https://www.wikidata.org/wiki/Q116980528
+CMA CGM,CMA CGM,APL Savannah,9597513,566952000,Singapore,,,2013,,,328.2,109699,,,https://www.wikidata.org/wiki/Q83651781
+CMA CGM,CMA CGM,APL Columbus,9597525,566953000,Singapore,,,2014,,,328,109712,115017,,https://www.wikidata.org/wiki/Q117046837
+CMA CGM,CMA CGM,APL Miami,9597549,566957000,Singapore,,,2014,,,328.2,109699,,,https://www.wikidata.org/wiki/Q83641591
+CMA CGM,CMA CGM,APL Paris,9601302,566704000,Singapore,,,2012,,,347.00,128929,,,https://www.wikidata.org/wiki/Q83631877
+CMA CGM,CMA CGM,APL Dublin,9601314,566705000,Singapore,,,2012,,,347.29,128929,131203.5,,https://www.wikidata.org/wiki/Q84262774
+CMA CGM,CMA CGM,CMA CGM Goal,9626558,248521000,Malta,,,2013,,,172,16770,22071,,https://www.wikidata.org/wiki/Q117027932
+CMA CGM,CMA CGM,CMA CGM Tokyo,9629380,249172000,Malta,,,2013,,,270.9,69809,,,https://www.wikidata.org/wiki/Q83642608
+CMA CGM,CMA CGM,APL Temasek,9631955,566796000,Singapore,,,2013,,,398.00,169423,,,https://www.wikidata.org/wiki/Q83493216
+CMA CGM,CMA CGM,APL Lion City,9631967,566880000,Singapore,,,2013,,,397.56,169423,,,https://www.wikidata.org/wiki/Q52380522
+CMA CGM,CMA CGM,APL Raffles,9631979,566881000,Singapore,,,2013,,,397.8,169423,,,https://www.wikidata.org/wiki/Q29378806
+CMA CGM,CMA CGM,APL Changi,9631981,566882000,Singapore,,,2013,,,397.56,169423,,,https://www.wikidata.org/wiki/Q52380526
+CMA CGM,CMA CGM,APL Vanda,9631993,566954000,Singapore,,,2013,,,397.8,169423,,,https://www.wikidata.org/wiki/Q83489266
+CMA CGM,CMA CGM,APL Singapura,9632002,566955000,Singapore,,,2013,,,397.8,169423,,,https://www.wikidata.org/wiki/Q52380532
+CMA CGM,CMA CGM,APL Merlion,9632014,563231000,Singapore,,,2014,,,397.6,168423,,,https://www.wikidata.org/wiki/Q52380536
+CMA CGM,CMA CGM,APL Fullerton,9632026,563234000,Singapore,,,2014,,,397.6,168423,,,https://www.wikidata.org/wiki/Q83490438
+CMA CGM,CMA CGM,APL Esplanade,9632038,563247000,Singapore,,,2014,,,368.50,152350,,,https://www.wikidata.org/wiki/Q83490519
+CMA CGM,CMA CGM,APL Sentosa,9632040,563251000,Malta,,,2014,,,368.50,152350,,,https://www.wikidata.org/wiki/Q52380537
+CMA CGM,CMA CGM,APL Detroit,9632208,566960000,Singapore,,,2014,,,328.2,109699,,,https://www.wikidata.org/wiki/Q112161591
+CMA CGM,CMA CGM,CMA CGM Voltaire,9635652,229877000,Malta,,,2013,,,270.07,71112,,,https://www.wikidata.org/wiki/Q83638031
+CMA CGM,CMA CGM,CMA CGM Santos,9649835,710033540,Brazil,,,2013,,,228,42814,,,https://www.wikidata.org/wiki/Q101919889
+CMA CGM,CMA CGM,CMA CGM Longoni,9673654,249959000,Malta,,,2014,,,169.96,18826,23520.3,,https://www.wikidata.org/wiki/Q84263849
+CMA CGM,CMA CGM,CMA CGM Elbe,9674529,229934000,Malta,,,2014,,,299.95,,,,https://www.wikidata.org/wiki/Q141437618
+CMA CGM,CMA CGM,CMA CGM Loire,9674531,229947000,Malta,,,2015,,,299.95,96253,,,https://www.wikidata.org/wiki/Q102159323
+CMA CGM,CMA CGM,CMA CGM Rhone,9674543,,Malta,,,2015,,,299.95,96253,,,https://www.wikidata.org/wiki/Q143076189
+CMA CGM,CMA CGM,CMA CGM Tage,9674555,229988000,Malta,,,2015,,,299.95,96253,,,https://www.wikidata.org/wiki/Q124067568
+CMA CGM,CMA CGM,CMA CGM Thames,9674567,256213000,Malta,,,2015,,,299.95,96253,,,https://www.wikidata.org/wiki/Q52380702
+CMA CGM,CMA CGM,CMA CGM Congo,9679892,249125000,Malta,,,2015,,,299.97,102931,,,https://www.wikidata.org/wiki/Q83638591
+CMA CGM,CMA CGM,CMA CGM Mississippi,9679907,249123000,Malta,,,2015,,,299.97,102931,115657.2,,https://www.wikidata.org/wiki/Q84263968
+CMA CGM,CMA CGM,CMA CGM Missouri,9679919,249112000,Malta,,,2016,,,299.97,102931,115637,,https://www.wikidata.org/wiki/Q84263971
+CMA CGM,CMA CGM,CMA CGM Orange,9690092,249201000,Malta,,,2016,,,185,24901,,,https://www.wikidata.org/wiki/Q108769779
+CMA CGM,CMA CGM,CMA CGM Red,9690107,249200000,Malta,,,2016,,,185,9208,,,https://www.wikidata.org/wiki/Q108377129
+CMA CGM,CMA CGM,CMA CGM Kribi,9694543,215922000,Malta,,,2014,,,255,51872,,,https://www.wikidata.org/wiki/Q83639128
+CMA CGM,CMA CGM,CMA CGM Lekki,9694555,229394000,Malta,,,2014,,,255,51872,65157,,https://www.wikidata.org/wiki/Q84253840
+CMA CGM,CMA CGM,CMA CGM Kinabalu,9696072,249623000,Malta,,,2016,,,184.89,25165,25351.11,,https://www.wikidata.org/wiki/Q84263985
+CMA CGM,CMA CGM,CMA CGM Fuji,9696084,249622000,Malta,,,2015,,,184.9,25165,25282.53,,https://www.wikidata.org/wiki/Q84263988
 CMA CGM,CMA CGM,CMA CGM Kerguelen,9702132,215207000,Malta,,,2015,,,398,175688,186745,,https://www.wikidata.org/wiki/Q19922161
 CMA CGM,CMA CGM,CMA CGM Georg Forster,9702144,215221000,Malta,,,2015,,,398,175688,194752,,https://www.wikidata.org/wiki/Q21512813
 CMA CGM,CMA CGM,CMA CGM Bougainville,9702156,215857000,Malta,,,2015,,,398,175688,186528,,https://www.wikidata.org/wiki/Q21008053
-CMA CGM,CMA CGM,CMA CGM Vasco de Gama,9706889,215173000,Malta,,,2015,,,399.20,179922,184700,,https://www.wikidata.org/wiki/Q21168542
-CMA CGM,CMA CGM,CMA CGM Benjamin Franklin,9706891,215195000,Malta,,,2015,,,399.20,178228,185070,,https://www.wikidata.org/wiki/Q22248113
+CMA CGM,CMA CGM,CMA CGM Litani,9705055,,Malta,,,2014,,,299.95,96704,,,https://www.wikidata.org/wiki/Q143076212
+CMA CGM,CMA CGM,CMA CGM Tigris,9705067,256062000,Malta,,,2014,,,299.9,96704,113800,,https://www.wikidata.org/wiki/Q104034794
+CMA CGM,CMA CGM,CMA CGM Ural,9705079,256163000,Malta,,,2015,,,299.95,96704,,,https://www.wikidata.org/wiki/Q101922824
+CMA CGM,CMA CGM,CMA CGM Volga,9705081,,Malta,,,2015,,,299.95,96704,,,https://www.wikidata.org/wiki/Q143076167
+CMA CGM,CMA CGM,CMA CGM Amazon,9706308,215499000,Malta,,,2015,,,299.9,96424,115590,,https://www.wikidata.org/wiki/Q104034827
+CMA CGM,CMA CGM,CMA CGM Vasco de Gama,9706889,215173000,Malta,,,2015,,,399.2,179922,184700,,https://www.wikidata.org/wiki/Q21168542
+CMA CGM,CMA CGM,CMA CGM Benjamin Franklin,9706891,215195000,Malta,,,2015,,,399.2,179922,185070,,https://www.wikidata.org/wiki/Q22248113
 CMA CGM,CMA CGM,CMA CGM Zheng He,9706906,215199000,Malta,,,2015,,,399.20,178228,185199,,https://www.wikidata.org/wiki/Q21657725
-CMA CGM,CMA CGM,IMO 9709207,9709207,,Malta,,,2015,,,190.1,26645,27322,,https://www.wikidata.org/wiki/Q104034960
-CMA CGM,CMA CGM,CMA CGM Carl Antoine,9729087,,Malta,,,2017,,,299.82,95256,109903,,https://www.wikidata.org/wiki/Q84264160
-CMA CGM,CMA CGM,CMA CGM Jacques Joseph,9729104,,Malta,,,2017,,,299.91,95256,110200,,https://www.wikidata.org/wiki/Q84264166
-CMA CGM,CMA CGM,IMO 9729116,9729116,,Malta,,,2018,,,299.84,96223,109068,,https://www.wikidata.org/wiki/Q84264171
-CMA CGM,CMA CGM,CMA CGM Jean Gabriel,9729128,,Malta,,,2018,,,299,95256,110200,,https://www.wikidata.org/wiki/Q84264173
-CMA CGM,CMA CGM,IMO 9763710,9763710,,United Kingdom,,,2016,,,177.56,25715,24700,,https://www.wikidata.org/wiki/Q57313725
-CMA CGM,CMA CGM,Kuo Long,9796509,,Hong Kong,,,2017,,,169.93,18826,23483,,https://www.wikidata.org/wiki/Q84264267
-CMA CGM,CMA CGM,Kuo Lin,9796511,,The Bahamas,,,2017,,,169.946,18826,23483,,https://www.wikidata.org/wiki/Q84264270
-CMA CGM,CMA CGM,IMO 9839208,9839208,,France,,,2021,,,399.9,236583,,,https://www.wikidata.org/wiki/Q140701241
-CMA CGM,CMA CGM,IMO 9895006,9895006,,France,,,2022,,,366,153907,,,https://www.wikidata.org/wiki/Q138027004
-CMA CGM,CMA CGM,IMO 9925837,9925837,,Malta,,,2023,,,240.05,60284,,,https://www.wikidata.org/wiki/Q136745427
-CMA CGM,CMA CGM,IMO 9938418,9938418,,Malta,,,2025,,,255,59052,,,https://www.wikidata.org/wiki/Q136745445
-CMA CGM,CMA CGM,IMO 9961283,9961283,,Malta,,,2024,,,204.2,28468,,,https://www.wikidata.org/wiki/Q125946647
-CMA CGM,CMA CGM,IMO 9961312,9961312,,Malta,,,2024,,,204.20,,,,https://www.wikidata.org/wiki/Q134561444
+CMA CGM,CMA CGM,CMA CGM Cayenne,9709192,229747000,Malta,,,2015,,,190.1,26645,27322,,https://www.wikidata.org/wiki/Q104034959
+CMA CGM,CMA CGM,CMA CGM Marseille,9709207,229749000,Malta,,,2015,,,190.1,26645,27322,,https://www.wikidata.org/wiki/Q104034960
+CMA CGM,CMA CGM,CMA CGM Saint Laurent,9709219,228369800,France,,,2015,,,190.1,26645,,,https://www.wikidata.org/wiki/Q83642092
+CMA CGM,CMA CGM,CMA CGM Ganges,9718117,256104000,Malta,,,2015,,,299.92,94730,,,https://www.wikidata.org/wiki/Q143076037
+CMA CGM,CMA CGM,CMA CGM Arkansas,9722651,256644000,Malta,,,2015,,,299.9,95680,,,https://www.wikidata.org/wiki/Q83638278
+CMA CGM,CMA CGM,CMA CGM Columbia,9722663,256968000,Malta,,,2015,,,299.9,95680,110525,,https://www.wikidata.org/wiki/Q104035593
+CMA CGM,CMA CGM,CMA CGM Niagara,9722675,249168000,Malta,,,2015,,,299.9,95680,,,https://www.wikidata.org/wiki/Q83492904
+CMA CGM,CMA CGM,CMA CGM Ohio,9722687,249167000,Malta,,,2015,,,299.9,95680,110552,,https://www.wikidata.org/wiki/Q104035594
+CMA CGM,CMA CGM,CMA CGM Rio Grande,9722699,249169000,Malta,,,2016,,,299.9,95680,110521,,https://www.wikidata.org/wiki/Q104035595
+CMA CGM,CMA CGM,CMA CGM Tanya,9722704,249324000,Malta,,,2016,,,300.00,95680,,,https://www.wikidata.org/wiki/Q83641554
+CMA CGM,CMA CGM,CMA CGM Jacques Junior,9722716,249322000,Malta,,,2016,,,299.9,95680,,,https://www.wikidata.org/wiki/Q24939330
+CMA CGM,CMA CGM,CMA CGM Amelia,9724958,212659000,Cyprus,,,2017,,,194.934,28316,35000,,https://www.wikidata.org/wiki/Q84264179
+CMA CGM,CMA CGM,CMA CGM Rodolphe,9729075,249877000,Malta,,,2017,,,299.87,96223,109832,,https://www.wikidata.org/wiki/Q84264158
+CMA CGM,CMA CGM,CMA CGM Carl Antoine,9729087,248030000,Malta,,,2017,,,299.82,96223,109903,,https://www.wikidata.org/wiki/Q84264160
+CMA CGM,CMA CGM,CMA CGM Lisa Marie,9729099,248426000,Malta,,,2017,,,299.81,96223,110200,,https://www.wikidata.org/wiki/Q84264165
+CMA CGM,CMA CGM,CMA CGM Jacques Joseph,9729104,248473000,Malta,,,2017,,,299.91,96223,110200,,https://www.wikidata.org/wiki/Q84264166
+CMA CGM,CMA CGM,CMA CGM Estelle,9729116,248649000,Malta,,,2018,,,299.84,96223,109068,,https://www.wikidata.org/wiki/Q84264171
+CMA CGM,CMA CGM,CMA CGM Jean Gabriel,9729128,248703000,Malta,,,2018,,,299,96223,110200,,https://www.wikidata.org/wiki/Q84264173
+CMA CGM,CMA CGM,CMA CGM Nile,9732589,256443000,Malta,,,2015,,,300,93702,111614,,https://www.wikidata.org/wiki/Q84255501
+CMA CGM,CMA CGM,CMA CGM Yukon,9732606,256449000,Malta,,,2016,,,300,93702,117366,,https://www.wikidata.org/wiki/Q104036003
+CMA CGM,CMA CGM,CMA CGM Quest,9734159,232061535,United Kingdom,,,2017,,,184.92,25090,,,https://www.wikidata.org/wiki/Q83650251
+CMA CGM,CMA CGM,CMA CGM Pregolia,9745500,248659000,Malta,,,2018,,,195,29316,34350,,https://www.wikidata.org/wiki/Q84264220
+CMA CGM,CMA CGM,CMA CGM Neva,9745548,248660000,Malta,,,2018,,,194.99,29316,34350,,https://www.wikidata.org/wiki/Q84264223
+CMA CGM,CMA CGM,CMA CGM Louga,9745550,248655000,Malta,,,2018,,,195.1,29316,37000,,https://www.wikidata.org/wiki/Q83651955
+CMA CGM,CMA CGM,CMA CGM White,9756092,249203000,Malta,,,2016,,,185,24905,,,https://www.wikidata.org/wiki/Q107073206
+CMA CGM,CMA CGM,CMA CGM Blue,9756107,249205000,Malta,,,2017,,,185,24905,,,https://www.wikidata.org/wiki/Q143076098
+CMA CGM,CMA CGM,CMA CGM Hamlet,9763710,232061014,United Kingdom,,,2016,,,177.56,25715,24700,,https://www.wikidata.org/wiki/Q57313725
+CMA CGM,CMA CGM,CMA CGM Agatha,9763722,232060070,United Kingdom,,,2016,,,177.50,25715,,,https://www.wikidata.org/wiki/Q83649417
+CMA CGM,CMA CGM,CMA CGM Antoine de Saint Exupery,9776418,229270000,Malta,,,2018,,,400,217673,,,https://www.wikidata.org/wiki/Q50016014
+CMA CGM,CMA CGM,CMA CGM Jean Mermoz,9776420,248758000,Malta,,,2018,,,400,219277,,,https://www.wikidata.org/wiki/Q83493152
+CMA CGM,CMA CGM,CMA CGM Louis Bleriot,9776432,248794000,Malta,,,2018,,,400,219277,,,https://www.wikidata.org/wiki/Q106322080
+CMA CGM,CMA CGM,CMA CGM Shakespeare,9780653,232060242,United Kingdom,,,2017,,,177.55,25715,24700,,https://www.wikidata.org/wiki/Q57313767
+CMA CGM,CMA CGM,CMA CGM G. Washington,9780847,215197000,Malta,,,2017,,,365.9,141950,148992,,https://www.wikidata.org/wiki/Q104377778
+CMA CGM,CMA CGM,CMA CGM A. Lincoln,9780859,215125000,Malta,,,2017,,,365.9,141950,148992,,https://www.wikidata.org/wiki/Q104377783
+CMA CGM,CMA CGM,CMA CGM T. Jefferson,9780861,215126000,Malta,,,2017,,,365.96,141950,148992,,https://www.wikidata.org/wiki/Q104377785
+CMA CGM,CMA CGM,CMA CGM T Roosevelt,9780873,215251000,Malta,,,2017,,,365.96,141950,,,https://www.wikidata.org/wiki/Q83642264
+CMA CGM,CMA CGM,CMA CGM J. Adams,9780885,,Malta,,,2017,,,365.96,141950,,,https://www.wikidata.org/wiki/Q143076223
+CMA CGM,CMA CGM,CMA CGM J. Madison,9780897,215137000,Malta,,,2018,,,366,141950,147966,,https://www.wikidata.org/wiki/Q104377790
+CMA CGM,CMA CGM,Kuo Long,9796509,249282000,Malta,,,2017,,,169.93,18826,23483,,https://www.wikidata.org/wiki/Q84264267
+CMA CGM,CMA CGM,Kuo Lin,9796511,249283000,Malta,,,2017,,,169.946,18826,23483,,https://www.wikidata.org/wiki/Q84264270
+CMA CGM,CMA CGM,CMA CGM Abu Dhabi,9802499,248729000,Malta,,,2018,,,194.94,28433,35000,,https://www.wikidata.org/wiki/Q104378299
+CMA CGM,CMA CGM,CMA CGM Fort De France,9809825,249045000,Malta,,,2019,,,219,36946,42000,,https://www.wikidata.org/wiki/Q104378566
+CMA CGM,CMA CGM,CMA CGM Fort Royal,9809837,249052000,Malta,,,2019,,,219,36946,38840,,https://www.wikidata.org/wiki/Q104378567
+CMA CGM,CMA CGM,CMA CGM Fort Saint Charles,9809849,249058000,Malta,,,2019,,,219,36946,38840,,https://www.wikidata.org/wiki/Q104378568
+CMA CGM,CMA CGM,CMA CGM Fort Fleur d'Epee,9809851,249057000,Malta,,,2019,,,219,36946,38840,,https://www.wikidata.org/wiki/Q104378569
+CMA CGM,CMA CGM,CMA CGM Green,9810915,249206000,Malta,,,2018,,,185,24876,26868,,https://www.wikidata.org/wiki/Q104378617
+CMA CGM,CMA CGM,CMA CGM Champs Elysees,9839131,228386800,France,,,2020,,,399.9,236583,216900,,https://www.wikidata.org/wiki/Q104379689
+CMA CGM,CMA CGM,CMA CGM Louvre,9839143,228394900,France,,,2020,,,399.9,236583,216900,,https://www.wikidata.org/wiki/Q104379690
+CMA CGM,CMA CGM,CMA CGM Montmartre,9839155,228397700,France,,,2021,,,399.9,236583,216900,,https://www.wikidata.org/wiki/Q104379692
+CMA CGM,CMA CGM,CMA CGM Trocadero,9839167,228402900,France,,,2021,,,399.9,236583,,,https://www.wikidata.org/wiki/Q109061900
+CMA CGM,CMA CGM,CMA CGM Jacques Saadé,9839179,228386700,France,,,2020,,,399.9,236583,221251,,https://www.wikidata.org/wiki/Q103459981
+CMA CGM,CMA CGM,CMA CGM Palais Royal,9839181,228394600,France,,,2020,,,399.9,236583,216900,,https://www.wikidata.org/wiki/Q104379694
+CMA CGM,CMA CGM,CMA CGM Rivoli,9839193,228397600,France,,,2021,,,399.9,236583,216900,,https://www.wikidata.org/wiki/Q104379696
+CMA CGM,CMA CGM,CMA CGM Concorde,9839208,228401800,France,,,2021,,,399.9,236583,,,https://www.wikidata.org/wiki/Q140701241
+CMA CGM,CMA CGM,CMA CGM Sorbonne,9839210,228038360,France,,,2021,,,399.9,236583,,,https://www.wikidata.org/wiki/Q110471341
+CMA CGM,CMA CGM,CMA CGM Argentina,9839909,215331000,Malta,,,2019,,,366,172000,180000,,https://www.wikidata.org/wiki/Q104379727
+CMA CGM,CMA CGM,CMA CGM Mexico,9839911,563287600,Singapore,,,2019,,,366,149314,180000,,https://www.wikidata.org/wiki/Q104379728
+CMA CGM,CMA CGM,CMA CGM Panama,9839923,215347000,Malta,,,2019,,,366,149314,,,https://www.wikidata.org/wiki/Q101933876
+CMA CGM,CMA CGM,CMA CGM Chile,9839935,563288300,Singapore,,,2019,,,365.98,149314,,,https://www.wikidata.org/wiki/Q143079148
+CMA CGM,CMA CGM,CMA CGM Kou Rou,9845659,228403800,France,,,2020,,,189.8,27571,,,https://www.wikidata.org/wiki/Q101934185
+CMA CGM,CMA CGM,CMA CGM Sinnamary,9845673,228403700,France,,,2020,,,189.8,27571,,,https://www.wikidata.org/wiki/Q143076038
+CMA CGM,CMA CGM,CMA CGM Tenere,9859117,215765000,Malta,,,2020,,,366,150844,154700,,https://www.wikidata.org/wiki/Q104380489
+CMA CGM,CMA CGM,CMA CGM Scandola,9859129,,Malta,,,2020,,,366,150844,,,https://www.wikidata.org/wiki/Q143076181
+CMA CGM,CMA CGM,CMA CGM Iguacu,9859131,,Malta,,,2021,,,366,150844,,,https://www.wikidata.org/wiki/Q143076230
+CMA CGM,CMA CGM,CMA CGM Brazil,9860245,215352000,Malta,,,2020,,,366,149314,156920,,https://www.wikidata.org/wiki/Q104380533
+CMA CGM,CMA CGM,CMA CGM Bali,9867827,,Malta,,,2021,,,366,150844,,,https://www.wikidata.org/wiki/Q143076131
+CMA CGM,CMA CGM,CMA CGM Symi,9867839,,Malta,,,2022,,,366,150844,,,https://www.wikidata.org/wiki/Q143076175
+CMA CGM,CMA CGM,CMA CGM Arctic,9867841,,Malta,,,2022,,,366,150844,,,https://www.wikidata.org/wiki/Q143076144
+CMA CGM,CMA CGM,CMA CGM Zephyr,9882487,229321000,Malta,,,2021,,,366,154995,,,https://www.wikidata.org/wiki/Q143076040
+CMA CGM,CMA CGM,CMA CGM Hermes,9882499,229454000,Malta,,,2021,,,366,154995,,,https://www.wikidata.org/wiki/Q141255687
+CMA CGM,CMA CGM,CMA CGM Osiris,9882504,229592000,Malta,,,2021,,,366,154995,,,https://www.wikidata.org/wiki/Q143076041
+CMA CGM,CMA CGM,CMA CGM Apollon,9882516,229685000,Malta,,,2022,,,366,154995,,,https://www.wikidata.org/wiki/Q143076042
+CMA CGM,CMA CGM,CMA CGM Adonis,9882528,229752000,Malta,,,2022,,,366,154839,,,https://www.wikidata.org/wiki/Q143076043
+CMA CGM,CMA CGM,CMA CGM Patagonia,9894961,,France,,,2021,,,366,153907,,,https://www.wikidata.org/wiki/Q143076200
+CMA CGM,CMA CGM,CMA CGM Kimberley,9894973,228409900,France,,,2021,,,366,153907,,,https://www.wikidata.org/wiki/Q143076045
+CMA CGM,CMA CGM,CMA CGM Everglade,9894985,228410600,France,,,2022,,,366,153907,,,https://www.wikidata.org/wiki/Q143076047
+CMA CGM,CMA CGM,CMA CGM Galapagos,9894997,228410700,France,,,2022,,,366,153907,,,https://www.wikidata.org/wiki/Q143076051
+CMA CGM,CMA CGM,CMA CGM Greenland,9895006,228410800,France,,,2022,,,366,153907,,,https://www.wikidata.org/wiki/Q138027004
+CMA CGM,CMA CGM,CMA CGM Hope,9897755,,Malta,,,2020,,,366,150844,,,https://www.wikidata.org/wiki/Q143076232
+CMA CGM,CMA CGM,CMA CGM Unity,9897767,,Malta,,,2020,,,366,150844,,,https://www.wikidata.org/wiki/Q143076169
+CMA CGM,CMA CGM,CMA CGM Dignity,9897779,,Malta,,,2020,,,366,150844,,,https://www.wikidata.org/wiki/Q143076116
+CMA CGM,CMA CGM,CMA CGM Integrity,9897781,,Malta,,,2020,,,366,150844,,,https://www.wikidata.org/wiki/Q143076225
+CMA CGM,CMA CGM,CMA CGM Liberty,9897793,,Malta,,,2020,,,366,150844,,,https://www.wikidata.org/wiki/Q143076214
+CMA CGM,CMA CGM,CMA CGM Pride,9924429,,Malta,,,2020,,,366,150844,,,https://www.wikidata.org/wiki/Q143076194
+CMA CGM,CMA CGM,CMA CGM Masai Mara,9925825,205178000,Belgium,,,,,,240,61125,,,https://www.wikidata.org/wiki/Q143079151
+CMA CGM,CMA CGM,CMA CGM Khao Sok,9925837,256619000,Malta,,,2023,,,240.05,60284,,,https://www.wikidata.org/wiki/Q136745427
+CMA CGM,CMA CGM,CMA CGM Zingaro,9926192,,Portugal,,,,,,240,60284,,,https://www.wikidata.org/wiki/Q143076163
+CMA CGM,CMA CGM,CMA CGM Baikal,9926207,,Malta,,,2024,,,240,60284,,,https://www.wikidata.org/wiki/Q143076133
+CMA CGM,CMA CGM,CMA CGM Etosha,9926219,,Portugal,,,,,,240,60284,,,https://www.wikidata.org/wiki/Q143076111
+CMA CGM,CMA CGM,CMA CGM Dolomites,9926221,,Belgium,,,,,,240,60284,,,https://www.wikidata.org/wiki/Q143076115
+CMA CGM,CMA CGM,CMA CGM Cedrus,9938121,256615000,Malta,,,2023,,,366,154598,,,https://www.wikidata.org/wiki/Q143076057
+CMA CGM,CMA CGM,CMA CGM Cape Cod,9938133,256612000,Malta,,,2024,,,366,154598,,,https://www.wikidata.org/wiki/Q143076063
+CMA CGM,CMA CGM,CMA CGM Grace Bay,9938145,256611000,Malta,,,2024,,,366,154598,,,https://www.wikidata.org/wiki/Q143076064
+CMA CGM,CMA CGM,CMA CGM Maui,9938157,228459800,France,,,2024,,,366,154598,,,https://www.wikidata.org/wiki/Q143076065
+CMA CGM,CMA CGM,CMA CGM Big Sur,9938169,228459900,France,,,2024,,,366,154598,,,https://www.wikidata.org/wiki/Q143076066
+CMA CGM,CMA CGM,CMA CGM Laguna,9938171,,France,,,2024,,,366,154598,,,https://www.wikidata.org/wiki/Q143076219
+CMA CGM,CMA CGM,CMA CGM Bahia,9938248,,Malta,,,2023,,,336,129503,,,https://www.wikidata.org/wiki/Q143076136
+CMA CGM,CMA CGM,CMA CGM Buzios,9938250,,Malta,,,2024,,,336,129503,,,https://www.wikidata.org/wiki/Q143076122
+CMA CGM,CMA CGM,CMA CGM Paraty,9938262,,Malta,,,2024,,,336,129503,,,https://www.wikidata.org/wiki/Q143076202
+CMA CGM,CMA CGM,CMA CGM Sao Paulo,9938274,,Malta,,,2024,,,336,129503,,,https://www.wikidata.org/wiki/Q143076185
+CMA CGM,CMA CGM,CMA CGM Belem,9938286,,Malta,,,2024,,,336,129503,,,https://www.wikidata.org/wiki/Q143076129
+CMA CGM,CMA CGM,CMA CGM Amazonia,9938298,,Malta,,,2024,,,336,129503,,,https://www.wikidata.org/wiki/Q143076153
+CMA CGM,CMA CGM,CMA CGM Kauri,9938391,,Malta,,,2024,,,255,59052,,,https://www.wikidata.org/wiki/Q143076221
+CMA CGM,CMA CGM,CMA CGM Ouvea,9938406,,Malta,,,2025,,,255,59052,,,https://www.wikidata.org/wiki/Q143076204
+CMA CGM,CMA CGM,CMA CGM Tiga,9938418,249400000,Malta,,,2025,,,255,59052,,,https://www.wikidata.org/wiki/Q136745445
+CMA CGM,CMA CGM,CMA CGM Monaco,9946075,,Malta,,,2024,,,199.9,72000,,,https://www.wikidata.org/wiki/Q143076209
+CMA CGM,CMA CGM,CMA CGM Excellence,9948217,,Malta,,,2023,,,272.3,73133,,,https://www.wikidata.org/wiki/Q143076253
+CMA CGM,CMA CGM,CMA CGM Exemplarity,9948229,,Malta,,,2023,,,272.3,73133,,,https://www.wikidata.org/wiki/Q143076248
+CMA CGM,CMA CGM,CMA CGM Imagination,9948231,,Malta,,,2024,,,272.3,72960,,,https://www.wikidata.org/wiki/Q143076228
+CMA CGM,CMA CGM,CMA CGM Boldness,9948243,,Malta,,,2024,,,272.3,72960,,,https://www.wikidata.org/wiki/Q143076123
+CMA CGM,CMA CGM,CMA CGM Better Ways,9950557,,Malta,,,2023,,,272.3,73133,,,https://www.wikidata.org/wiki/Q143076125
+CMA CGM,CMA CGM,CMA CGM Innovation,9951525,256592000,Malta,,,2023,,,268.013,73133,,,https://www.wikidata.org/wiki/Q143076068
+CMA CGM,CMA CGM,CMA CGM Legacy,9951537,,Malta,,,2023,,,268,73133,,,https://www.wikidata.org/wiki/Q143076216
+CMA CGM,CMA CGM,CMA CGM Endurance,9951549,256788000,Malta,,,2024,,,268.013,73133,,,https://www.wikidata.org/wiki/Q143076069
+CMA CGM,CMA CGM,CMA CGM Ambition,9951551,256787000,Malta,,,2024,,,268.013,73133,,,https://www.wikidata.org/wiki/Q143076070
+CMA CGM,CMA CGM,CMA CGM Passion,9951563,,Malta,,,2024,,,268,73133,,,https://www.wikidata.org/wiki/Q143076201
+CMA CGM,CMA CGM,CMA CGM Adventure,9951575,,Malta,,,2024,,,268,73133,,,https://www.wikidata.org/wiki/Q143076162
+CMA CGM,CMA CGM,CMA CGM Harmony,9952828,,Malta,,,2024,,,272.3,72960,,,https://www.wikidata.org/wiki/Q143076235
+CMA CGM,CMA CGM,CMA CGM Wisdom,9952830,,Malta,,,2024,,,272.3,72960,,,https://www.wikidata.org/wiki/Q143076166
+CMA CGM,CMA CGM,CMA CGM Indianapolis,9953717,,Malta,,,2023,,,199.9,71675,,,https://www.wikidata.org/wiki/Q143076226
+CMA CGM,CMA CGM,CMA CGM Silverstone,9953793,,Malta,,,,,,199.9,71631,,,https://www.wikidata.org/wiki/Q143076176
+CMA CGM,CMA CGM,CMA CGM Monza,9953808,,Malta,,,,,,199.9,72000,,,https://www.wikidata.org/wiki/Q143076208
+CMA CGM,CMA CGM,CMA CGM Mermaid,9961283,256708000,Malta,,,2024,,,204.2,28468,,,https://www.wikidata.org/wiki/Q125946647
+CMA CGM,CMA CGM,CMA CGM Ermitage,9961295,256800000,Malta,,,2024,,,204.20,32245,,,https://www.wikidata.org/wiki/Q130361050
+CMA CGM,CMA CGM,CMA CGM Rundale,9961300,256882000,Malta,,,2024,,,204.29,32245,,,https://www.wikidata.org/wiki/Q131183110
+CMA CGM,CMA CGM,CMA CGM Tivoli,9961312,256883000,Malta,,,2024,,,204.20,32245,,,https://www.wikidata.org/wiki/Q134561444
+CMA CGM,CMA CGM,CMA CGM Visby,9961324,,Malta,,,2024,,,204.29,32245,,,https://www.wikidata.org/wiki/Q143076168
+CMA CGM,CMA CGM,CMA CGM Alhambra,9961336,,Malta,,,2024,,,204.29,32245,,,https://www.wikidata.org/wiki/Q143076160
+CMA CGM,CMA CGM,CMA CGM Salamanque,9961348,249087000,Malta,,,2024,,,204.29,32245,,,https://www.wikidata.org/wiki/Q143076071
+CMA CGM,CMA CGM,CMA CGM Altamira,9961350,249157000,Malta,,,2024,,,204.29,32245,,,https://www.wikidata.org/wiki/Q143076072
+CMA CGM,CMA CGM,CMA CGM Sintra,9961362,249166000,Malta,,,2024,,,204.29,32245,,,https://www.wikidata.org/wiki/Q143076074
+CMA CGM,CMA CGM,CMA CGM Escurial,9961374,,Malta,,,2024,,,204.29,32245,,,https://www.wikidata.org/wiki/Q143076114
+CMA CGM,CMA CGM,CMA CGM Estoril,9964297,,Malta,,,2025,,,199.9,71631,,,https://www.wikidata.org/wiki/Q143076112
+CMA CGM,CMA CGM,CMA CGM Fort Bourbon,9966752,228466800,France,,,2024,,,268.013,73133,,,https://www.wikidata.org/wiki/Q143076076
+CMA CGM,CMA CGM,CMA CGM Fort James,9966764,228468900,France,,,2024,,,268.03,73133,,,https://www.wikidata.org/wiki/Q143076078
+CMA CGM,CMA CGM,CMA CGM Fort Diamant,9966776,228469700,France,,,2024,,,268.03,73133,,,https://www.wikidata.org/wiki/Q143079150
+CMA CGM,CMA CGM,CMA CGM Sainte Anne,9966788,228469600,France,,,2025,,,268.03,73133,,,https://www.wikidata.org/wiki/Q143079153
+CMA CGM,CMA CGM,CMA CGM Mercantour,9969089,,Liberia,,,2023,,,254.94,57907,,,https://www.wikidata.org/wiki/Q143076211
+CMA CGM,CMA CGM,CMA CGM Kruger,9969091,,Liberia,,,2023,,,254.94,57907,,,https://www.wikidata.org/wiki/Q143076220
+CMA CGM,CMA CGM,CMA CGM Fiordland,9969106,,Liberia,,,2024,,,254.94,58100,,,https://www.wikidata.org/wiki/Q143076244
+CMA CGM,CMA CGM,CMA CGM Pointe du Piton,9975234,,Malta,,,2024,,,272.21,74721,,,https://www.wikidata.org/wiki/Q143076198
+CMA CGM,CMA CGM,CMA CGM Pointe-Noire,9975246,,Malta,,,2024,,,272.21,74721,,,https://www.wikidata.org/wiki/Q143076195
+CMA CGM,CMA CGM,CMA CGM Pointe Percee,9975258,,Malta,,,2025,,,272.21,74721,,,https://www.wikidata.org/wiki/Q143076197
+CMA CGM,CMA CGM,CMA CGM Daytona,9976654,,Malta,,,2024,,,199.9,72000,,,https://www.wikidata.org/wiki/Q143076117
+CMA CGM,CMA CGM,CMA CGM Petra,9977701,,France,,,2024,,,272.25,74739,,,https://www.wikidata.org/wiki/Q143076199
+CMA CGM,CMA CGM,CMA CGM Baalbeck,9977713,,France,,,2025,,,272.25,74739,,,https://www.wikidata.org/wiki/Q143076140
+CMA CGM,CMA CGM,CMA CGM Byblos,9977725,,France,,,2025,,,272.25,74739,,,https://www.wikidata.org/wiki/Q143076121
+CMA CGM,CMA CGM,CMA CGM Palmyre,9977737,,France,,,2025,,,272.25,74739,,,https://www.wikidata.org/wiki/Q143076203
+CMA CGM,CMA CGM,CMA CGM Taormina,9977749,,France,,,2025,,,272.25,74739,,,https://www.wikidata.org/wiki/Q143076172
+CMA CGM,CMA CGM,CMA CGM Syracuse,9977751,,France,,,2025,,,272.25,74739,,,https://www.wikidata.org/wiki/Q143076173
+CMA CGM,CMA CGM,CMA CGM Seine,9987196,563254200,Singapore,,,2025,,,399,237742,,,https://www.wikidata.org/wiki/Q134822879
+CMA CGM,CMA CGM,CMA CGM Saint Germain,9987201,563262500,Singapore,,,2025,,,399.9,237742,,,https://www.wikidata.org/wiki/Q136205526
+CMA CGM,CMA CGM,CMA CGM Vendome,9987213,563294600,Singapore,,,2025,,,399.9,237742,,,https://www.wikidata.org/wiki/Q143076080
+CMA CGM,CMA CGM,CMA CGM Grand Palais,9987225,563318300,Singapore,,,2026,,,399.9,237742,,,https://www.wikidata.org/wiki/Q141258991
+CMA CGM,CMA CGM,CMA CGM Le Mans,9994125,,Malta,,,2025,,,199.9,71631,,,https://www.wikidata.org/wiki/Q143076218
+CMA CGM,CMA CGM,CMA CGM Iron,9996678,249369000,Malta,,,2025,,,335.23,128060,,,https://www.wikidata.org/wiki/Q143076086
+CMA CGM,CMA CGM,CMA CGM Cobalt,9996680,249371000,Malta,,,2025,,,335.23,128060,,,https://www.wikidata.org/wiki/Q143076090
+CMA CGM,CMA CGM,CMA CGM Argon,9996692,249533000,Malta,,,2025,,,335.23,128060,,,https://www.wikidata.org/wiki/Q143076094
+CMA CGM,CMA CGM,CMA CGM Platinum,9996707,249585000,Malta,,,2025,,,335.23,128060,,,https://www.wikidata.org/wiki/Q143076096
+CMA CGM,CMA CGM,CMA CGM Mercury,9996719,,Malta,,,2025,,,335.23,128060,,,https://www.wikidata.org/wiki/Q143076210
+CMA CGM,CMA CGM,CMA CGM Helium,9996721,249782000,Malta,,,2025,,,335.23,128060,,,https://www.wikidata.org/wiki/Q143076097
+CMA CGM,CMA CGM,CMA CGM Krypton,9996733,249842000,Malta,,,2025,,,335.23,128060,,,https://www.wikidata.org/wiki/Q141259410
+CMA CGM,CMA CGM,CMA CGM Thorium,9996745,,Malta,,,2026,,,335.23,128060,,,https://www.wikidata.org/wiki/Q143076170
+CMA CGM,CMA CGM,CMA CGM Osmium,9996757,,Malta,,,2026,,,335.23,128060,,,https://www.wikidata.org/wiki/Q143076205
+CMA CGM,CMA CGM,CMA CGM Silver,9996769,,Malta,,,2026,,,335.23,128060,,,https://www.wikidata.org/wiki/Q143076178
+CMA CGM,CMA CGM,CMA CGM Copper,9996771,,Malta,,,2026,,,335.23,128060,,,https://www.wikidata.org/wiki/Q143076118
+CMA CGM,CMA CGM,CMA CGM Gold,9996783,,Malta,,,2026,,,335.23,128060,,,https://www.wikidata.org/wiki/Q143076239
+CMA CGM,CMA CGM,CMA CGM Antigone,9996989,,Malta,,,2025,,,366,155768,,,https://www.wikidata.org/wiki/Q143076149
+CMA CGM,CMA CGM,CMA CGM Eugenie,9996991,249920000,Malta,,,2025,,,366,155768,,,https://www.wikidata.org/wiki/Q141259444
+CMA CGM,CMA CGM,CMA CGM Carmen,9997000,,Malta,,,2026,,,366,155768,,,https://www.wikidata.org/wiki/Q143076120
+CMA CGM,CMA CGM,CMA CGM Esmeralda,9997012,,Malta,,,2026,,,366,155965,,,https://www.wikidata.org/wiki/Q143076113
+CMA CGM,CMA CGM,CMA CGM Berenice,9997024,,Malta,,,2026,,,366,155965,,,https://www.wikidata.org/wiki/Q143076126
+CMA CGM,CMA CGM,CMA CGM Alceste,9997036,,Malta,,,2026,,,366,155965,,,https://www.wikidata.org/wiki/Q143076161
