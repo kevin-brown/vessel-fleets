@@ -38,7 +38,18 @@ These also keep another current operator, so they appear in two fleets or name a
 - Another line: Argus (Yang Ming), Cape Ferrol (MSC), and HMM Goodwill, HMM Integral, Lorraine, Marina One and Seabreeze (HMM).
 - A ship manager or other company: BF Giant (Ahrenkiel), Conti Contessa, Cortesia and Crystal (CPO), Daphne and Rita (Döhle), HSL Nike (Zeaborn).
 
-**Older data these ships carry, not changed:** the label and official name disagree on Cap Melville ("Spil Ningshi"), Cinti Cortesia ("Lt Cortesia"), Alsterdijk ("Esperance") and IMO 9448669 ("Marielyst"). Navios Domino has two flags with no end date.
+## Batch 6 (`next_quickstatements.txt`)
+45 lines fixing names, labels and flags on five ships, from ONE's fleet list and VesselFinder (MMSI and call sign). It passes lint and preview.
+
+| Ship | Flag | Name or label |
+|---|---|---|
+| Ningsih (9273959) | Indonesia to Liberia | from Spil Ningshi / Cap Melville |
+| Conti Cortesia (9293753) | Portugal to Malta | from Lt Cortesia / Cinti Cortesia |
+| Esperance (9491484) | Netherlands to Portugal | label from Alsterdijk |
+| Marielyst (9448669) | Madeira to Portugal (same register) | label from "IMO 9448669" |
+| Navios Domino (9478494) | Marshall Islands ended, Liberia kept | official name added |
+
+The dates of these changes are not known, so ended statements are marked with an unknown end date.
 
 ## Judgement calls
 - ABS: registered (ITC) tonnages and the active-freeboard deadweight are used. Draught is left out, since ABS gives design (13.5 m) and scantling (16.9 m) figures and no summer draught. ABS's design TEU differs from ONE's and is not used. An unsourced 399.99 m length on ONE Inspiration is removed for ABS's 399.95 m.

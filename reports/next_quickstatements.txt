@@ -1,0 +1,45 @@
+Q52353656|Len|"Ningsih"
+Q52353656|Lnb|"Ningsih"
+Q52353656|Lde|"Ningsih"
+Q52353656|Aen|"Cap Melville"
+Q52353656|Aen|"Christmas Island"
+Q52353656|Aen|"Spil Ningshi"
+Q52353656|P1448|mul:"Spil Ningshi"|P582|somevalue|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q52353656|P1448|mul:"Ningsih"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q52353656|P8047|Q252|P582|somevalue|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q52353656|P8047|Q1014|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q52353656|P587|"538005800"|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9273959"|S1476|en:"VesselFinder: NINGSIH (IMO 9273959)"|S813|+2026-12-26T00:00:00Z/11
+Q52353656|P587|"636027217"|S854|"https://www.vesselfinder.com/vessels/details/9273959"|S1476|en:"VesselFinder: NINGSIH (IMO 9273959)"|S813|+2026-12-26T00:00:00Z/11
+Q52353656|P2317|"YBUO2"|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9273959"|S1476|en:"VesselFinder: NINGSIH (IMO 9273959)"|S813|+2026-12-26T00:00:00Z/11
+Q52353656|P2317|"D5JQ9"|S854|"https://www.vesselfinder.com/vessels/details/9273959"|S1476|en:"VesselFinder: NINGSIH (IMO 9273959)"|S813|+2026-12-26T00:00:00Z/11
+Q6460233|Lmul|"Conti Cortesia"
+Q6460233|Aen|"Cinti Cortesia"
+Q6460233|Aen|"LT Cortesia"
+Q6460233|P1448|mul:"Lt Cortesia"|P582|somevalue|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q6460233|P1448|mul:"Conti Cortesia"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q6460233|P8047|Q45|P582|somevalue|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q6460233|P8047|Q233|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q6460233|P587|"255805889"|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9293753"|S1476|en:"VesselFinder: CONTI CORTESIA (IMO 9293753)"|S813|+2026-12-26T00:00:00Z/11
+Q6460233|P587|"229945000"|S854|"https://www.vesselfinder.com/vessels/details/9293753"|S1476|en:"VesselFinder: CONTI CORTESIA (IMO 9293753)"|S813|+2026-12-26T00:00:00Z/11
+Q6460233|P2317|"CQYJ"|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9293753"|S1476|en:"VesselFinder: CONTI CORTESIA (IMO 9293753)"|S813|+2026-12-26T00:00:00Z/11
+Q6460233|P2317|"9HA5641"|S854|"https://www.vesselfinder.com/vessels/details/9293753"|S1476|en:"VesselFinder: CONTI CORTESIA (IMO 9293753)"|S813|+2026-12-26T00:00:00Z/11
+Q83627911|Len|"Esperance"
+Q83627911|Aen|"Alsterdijk"
+Q83627911|P8047|Q55|P582|somevalue|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q83627911|P8047|Q45|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q83627911|P587|"255916591"|S854|"https://www.vesselfinder.com/vessels/details/9491484"|S1476|en:"VesselFinder: ESPERANCE (IMO 9491484)"|S813|+2026-12-26T00:00:00Z/11
+Q83627911|P2317|"PBEZ"|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9491484"|S1476|en:"VesselFinder: ESPERANCE (IMO 9491484)"|S813|+2026-12-26T00:00:00Z/11
+Q83627911|P2317|"CQ2840"|S854|"https://www.vesselfinder.com/vessels/details/9491484"|S1476|en:"VesselFinder: ESPERANCE (IMO 9491484)"|S813|+2026-12-26T00:00:00Z/11
+Q83637765|Len|"Marielyst"
+Q83637765|Lde|"Marielyst"
+Q83637765|P8047|Q45|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q83637765$9FF8D43D-01C0-42D0-8ADC-71190F0ED4D0
+Q83637765|P587|"255806148"|S854|"https://www.vesselfinder.com/vessels/details/9448669"|S1476|en:"VesselFinder: MARIELYST (IMO 9448669)"|S813|+2026-12-26T00:00:00Z/11
+Q83637765|P2317|"CQAE2"|S854|"https://www.vesselfinder.com/vessels/details/9448669"|S1476|en:"VesselFinder: MARIELYST (IMO 9448669)"|S813|+2026-12-26T00:00:00Z/11
+Q84260039|Lde|"Navios Domino"
+Q84260039|P1448|mul:"Navios Domino"|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q84260039|P8047|Q709|P582|somevalue|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q84260039|P8047|Q1014|S854|"https://www.one-line.com/en/fleet-list"|S1476|en:"Global Container Vessel Fleet & Vessel List | ONE"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q84260039|P587|"636023346"|S854|"https://www.vesselfinder.com/vessels/details/9478494"|S1476|en:"VesselFinder: NAVIOS DOMINO (IMO 9478494)"|S813|+2026-12-26T00:00:00Z/11
+Q84260039|P2317|"V7OX3"|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9478494"|S1476|en:"VesselFinder: NAVIOS DOMINO (IMO 9478494)"|S813|+2026-12-26T00:00:00Z/11
+Q84260039|P2317|"5LNG7"|S854|"https://www.vesselfinder.com/vessels/details/9478494"|S1476|en:"VesselFinder: NAVIOS DOMINO (IMO 9478494)"|S813|+2026-12-26T00:00:00Z/11
