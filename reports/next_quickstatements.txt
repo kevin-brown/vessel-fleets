@@ -1,0 +1,30 @@
+Q83645107|P587|"338866000"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: DIRK S. VANENKEVORT (official number 949095)"|S813|+2026-12-26T00:00:00Z/11
+Q83645107|P2317|"WDH8351"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: DIRK S. VANENKEVORT (official number 949095)"|S813|+2026-12-26T00:00:00Z/11
+Q83644978|P587|"366904890"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: HON JAMES L OBERSTAR (official number 278807)"|S813|+2026-12-26T00:00:00Z/11
+Q83644978|P2317|"WL3108"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: HON JAMES L OBERSTAR (official number 278807)"|S813|+2026-12-26T00:00:00Z/11
+Q83628043|P587|"367050550"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: STEWART J. CORT (official number 532272)"|S813|+2026-12-26T00:00:00Z/11
+Q83628043|P2317|"WDC6055"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: STEWART J. CORT (official number 532272)"|S813|+2026-12-26T00:00:00Z/11
+Q122767596|P587|"367348220"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: PRESQUE ISLE (official number 553416)"|S813|+2026-12-26T00:00:00Z/11
+Q122767596|P2317|"WDH7560"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: PRESQUE ISLE (official number 553416)"|S813|+2026-12-26T00:00:00Z/11
+Q143114605|P587|"367057570"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: PRESQUE ISLE (official number 553417)"|S813|+2026-12-26T00:00:00Z/11
+Q143114605|P2317|"WDH7555"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: PRESQUE ISLE (official number 553417)"|S813|+2026-12-26T00:00:00Z/11
+Q25352064|P587|"366905890"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: JAMES R BARKER (official number 573682)"|S813|+2026-12-26T00:00:00Z/11
+Q25352064|P2317|"WYP8657"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: JAMES R BARKER (official number 573682)"|S813|+2026-12-26T00:00:00Z/11
+Q83605511|P587|"367084930"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: SAMUEL DE CHAMPLAIN (official number 1077852)"|S813|+2026-12-26T00:00:00Z/11
+Q83605511|P2317|"WDC8307"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: SAMUEL DE CHAMPLAIN (official number 1077852)"|S813|+2026-12-26T00:00:00Z/11
+Q122784620|P587|"366937490"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: G.L. OSTRANDER (official number 571493)"|S813|+2026-12-26T00:00:00Z/11
+Q122784620|P2317|"WCV7620"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: G.L. OSTRANDER (official number 571493)"|S813|+2026-12-26T00:00:00Z/11
+Q20894566|P587|"366971370"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: EDWIN H. GOTT (official number 600648)"|S813|+2026-12-26T00:00:00Z/11
+Q20894566|P2317|"WDH7558"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: EDWIN H. GOTT (official number 600648)"|S813|+2026-12-26T00:00:00Z/11
+Q83600144|P587|"368183000"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: GREAT REPUBLIC (official number 633579)"|S813|+2026-12-26T00:00:00Z/11
+Q83600144|P2317|"WDH7561"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: GREAT REPUBLIC (official number 633579)"|S813|+2026-12-26T00:00:00Z/11
+Q106490358|P587|"367409260"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: DOROTHY ANN (official number 1081409)"|S813|+2026-12-26T00:00:00Z/11
+Q106490358|P2317|"WDL2531"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: DOROTHY ANN (official number 1081409)"|S813|+2026-12-26T00:00:00Z/11
+Q7874964|P587|"366578000"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: UNDAUNTED (official number 995467)"|S813|+2026-12-26T00:00:00Z/11
+Q7874964|P2317|"WDM2009"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: UNDAUNTED (official number 995467)"|S813|+2026-12-26T00:00:00Z/11
+Q83628141|P587|"338888000"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CLYDE S. VAN ENKEVORT (official number 1232691)"|S813|+2026-12-26T00:00:00Z/11
+Q83628141|P2317|"WDJ4194"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CLYDE S. VAN ENKEVORT (official number 1232691)"|S813|+2026-12-26T00:00:00Z/11
+Q111942523|P587|"368251670"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: MARK W. BARKER (official number 1591729)"|S813|+2026-12-26T00:00:00Z/11
+Q111942523|P2317|"WDM9326"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: MARK W. BARKER (official number 1591729)"|S813|+2026-12-26T00:00:00Z/11
+Q143116344|P587|"367302870"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: OJIBWAY (official number 251149)"|S813|+2026-12-26T00:00:00Z/11
+Q143116344|P2317|"WDD8797"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: OJIBWAY (official number 251149)"|S813|+2026-12-26T00:00:00Z/11
