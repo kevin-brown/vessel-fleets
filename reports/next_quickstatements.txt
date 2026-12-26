@@ -1610,3 +1610,4 @@ Q83576021|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.
 Q117023007|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"190"
 Q105321701|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"190"
 Q105321515|P137|Q727161|P585|+2025-12-31T00:00:00Z/11|S854|"https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200995.pdf"|S1476|en:"Orient Overseas (International) Limited Annual Report 2025"|S577|+2026-04-22T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11|S304|"190"
+Q52379523|P137|Q2677734|P582|somevalue
