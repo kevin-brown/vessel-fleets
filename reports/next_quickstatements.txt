@@ -591,6 +591,21 @@ Q84265910|Lde|"Areopolis"
 Q84265910|Ade|"IMO 9222467"
 Q84265910|Len|"Areopolis"
 Q84265910|Aen|"E.R. Lübeck"
+Q83575554|P137|Q2677734|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q83575554|P8047|Q145|S854|"https://www.lr.org/en/about-us/who-we-are/lr-ships-in-class/"|S1476|en:"Lloyd's Register ships in class: COSCO ANTWERP"|S813|+2026-12-26T00:00:00Z/11
+Q83575554|P532|Q84|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q83575554|P1448|en:"COSCO Antwerp"|S854|"https://www.lr.org/en/about-us/who-we-are/lr-ships-in-class/"|S1476|en:"Lloyd's Register ships in class: COSCO ANTWERP"|S813|+2026-12-26T00:00:00Z/11
+Q83583085|P137|Q2677734|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q83583085|P8047|Q145|S854|"https://www.lr.org/en/about-us/who-we-are/lr-ships-in-class/"|S1476|en:"Lloyd's Register ships in class: COSCO SHANGHAI"|S813|+2026-12-26T00:00:00Z/11
+Q83583085|P532|Q84|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q83583085|P1448|en:"COSCO Shanghai"|S854|"https://www.lr.org/en/about-us/who-we-are/lr-ships-in-class/"|S1476|en:"Lloyd's Register ships in class: COSCO SHANGHAI"|S813|+2026-12-26T00:00:00Z/11
+Q52375174|P137|Q2677734|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q52375174|P8047|Q8646|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=06K0016"|S1476|en:"CCS Register of Ships: XIN SHANGHAI"|S813|+2026-12-26T00:00:00Z/11
+Q52375174|P532|Q8646|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=06K0016"|S1476|en:"CCS Register of Ships: XIN SHANGHAI"|S813|+2026-12-26T00:00:00Z/11
+Q52375174|P2317|"VRCC6"|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=06K0016"|S1476|en:"CCS Register of Ships: XIN SHANGHAI"|S813|+2026-12-26T00:00:00Z/11
+Q52375174|P4519|111737U191118|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=06K0016"|S1476|en:"CCS Register of Ships: XIN SHANGHAI"|S813|+2026-12-26T00:00:00Z/11
+Q52375174|P2049|45.6U11573|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=06K0016"|S1476|en:"CCS Register of Ships: XIN SHANGHAI"|S813|+2026-12-26T00:00:00Z/11
+Q52375174|P176|Q489243|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=06K0016"|S1476|en:"CCS Register of Ships: XIN SHANGHAI"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"COSCO Shipping Carnation"
 LAST|Den|"container ship"

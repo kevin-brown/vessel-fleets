@@ -3,7 +3,7 @@
 ## Where it stands
 - Batch [91464](https://qs-dev.toolforge.org/batch/91464/) ran: all 1547 lines are on Wikidata.
 - `data/wikidata/cosco.csv` (pulled from `main` afterwards) lists 170 ships, up from 7. All names match the sources, as do the flags of the ships on COSCO's own list.
-- `next_quickstatements.txt` is a **new** follow-up: 874 lines on 190 ships, 16 of them new items. It has not been run.
+- `next_quickstatements.txt` is a **new** follow-up: 892 lines on 193 ships, 16 of them new items. It has not been run.
 
 ## What the follow-up does
 - Moves the chartered Seaspan ships that Wikidata still shows under Hong Kong to Singapore, and gives the Singapore ships their new MMSI and call sign (ITU, records updated 20 October 2026).
@@ -16,6 +16,8 @@
 - Adds operator and particulars to 12 listed ships already on Wikidata (the Fan Ya and Yun He ships), and creates 6 whose IMO number the Coast Guard confirms: COSCO Shipping Lily, Carnation, Peony, Jasmine, Camellia and COSCO Piraeus.
 
 - Adds COSCO as operator of ten ships chartered from Costamare, with their current names, flags and call signs from DNV and Lloyd's.
+
+- Adds COSCO as operator of COSCO Antwerp, COSCO Shanghai and Xin Shanghai.
 
 Replaced values are ended with an unknown date, because no source gives the date they ended.
 
@@ -59,6 +61,19 @@ About 280 of the company's 466 ships are not on its public list, mostly charters
 Costamare writes "COSCO" without naming the subsidiary. I have taken it to mean COSCO SHIPPING Lines, as with Seaspan. The charters' start dates are not given.
 
 The renamed and reflagged Costamare ships may still carry old MMSI numbers on Wikidata. ITU can give the new ones.
+
+## Found in EU MRV data
+A search of the 2024 and 2025 emissions reports for COSCO companies and ship names found three ships that were in neither the CSV nor the batch.
+
+| IMO | Ship | Company in MRV |
+|---|---|---|
+| 9246396 | COSCO Antwerp | COSCO Shipholdings (UK) |
+| 9221097 | COSCO Shanghai | COSCO Shipholdings (UK) |
+| 9307231 | Xin Shanghai | Shanghai Ocean Shipping |
+
+**Judgement call:** MRV names the company responsible for emissions reporting, not the operator. I took COSCO SHIPPING Lines as operator from that and the ships' names. Xin Shanghai's GT is 108,612 at CCS and 108,069 on Wikidata; it was left.
+
+MRV cannot close the gap to the company's 466 ships: it covers only ships calling in Europe and does not name charterers.
 
 ## Where a source disagrees with Wikidata (nothing changed)
 | IMO | Ship | Field | Wikidata | Source says | Source |
