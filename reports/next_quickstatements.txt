@@ -1357,6 +1357,7 @@ LAST|P8047|Q30|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025
 LAST|P1448|en:"President Bush"|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: President Bush (IMO 9938353)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|59052|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: President Bush (IMO 9938353)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 LAST|P571|+2024-00-00T00:00:00Z/9|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: President Bush (IMO 9938353)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P587|"367080000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9938353"|S1476|en:"VesselFinder: PRESIDENT BUSH (IMO 9938353)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"President Grant"
 LAST|Den|"container ship"
@@ -1374,6 +1375,7 @@ LAST|P2261|40U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1
 LAST|P2262|14U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT GRANT (IMO 9938339), register number 41505R"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|59052|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT GRANT (IMO 9938339), register number 41505R"|S813|+2026-12-26T00:00:00Z/11
 LAST|P617|"CV55H-2"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT GRANT (IMO 9938339), register number 41505R"|S813|+2026-12-26T00:00:00Z/11
+LAST|P587|"368146000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9938339"|S1476|en:"VesselFinder: PRESIDENT GRANT (IMO 9938339)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"President JQ Adams"
 LAST|Den|"container ship"
@@ -1392,6 +1394,7 @@ LAST|P2262|14U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1
 LAST|P1093|59052|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT JQ ADAMS (IMO 9938327), register number 41504Q"|S813|+2026-12-26T00:00:00Z/11
 LAST|P617|"CV55H-1"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT JQ ADAMS (IMO 9938327), register number 41504Q"|S813|+2026-12-26T00:00:00Z/11
 LAST|Aen|"CMA CGM Sahara"
+LAST|P587|"303583000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9938327"|S1476|en:"VesselFinder: PRESIDENT JQ ADAMS (IMO 9938327)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"President LB Johnson"
 LAST|Den|"container ship"
@@ -1409,6 +1412,7 @@ LAST|P2261|40U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1
 LAST|P2262|14U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT LB JOHNSON (IMO 9938377), register number 41509V"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|59052|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT LB JOHNSON (IMO 9938377), register number 41509V"|S813|+2026-12-26T00:00:00Z/11
 LAST|P617|"CV55H-6"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT LB JOHNSON (IMO 9938377), register number 41509V"|S813|+2026-12-26T00:00:00Z/11
+LAST|P587|"338881000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9938377"|S1476|en:"VesselFinder: PRESIDENT LB JOHNSON (IMO 9938377)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"President Monroe"
 LAST|Den|"container ship"
@@ -1426,6 +1430,7 @@ LAST|P2261|40U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1
 LAST|P2262|14U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT MONROE (IMO 9938365), register number 41508U"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|59052|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT MONROE (IMO 9938365), register number 41508U"|S813|+2026-12-26T00:00:00Z/11
 LAST|P617|"CV55H-5"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT MONROE (IMO 9938365), register number 41508U"|S813|+2026-12-26T00:00:00Z/11
+LAST|P587|"338172000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9938365"|S1476|en:"VesselFinder: PRESIDENT MONROE (IMO 9938365)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"President Reagan"
 LAST|Den|"container ship"
@@ -1436,6 +1441,7 @@ LAST|P8047|Q30|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025
 LAST|P1448|en:"President Reagan"|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: President Reagan (IMO 9938341)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|59052|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: President Reagan (IMO 9938341)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 LAST|P571|+2024-00-00T00:00:00Z/9|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: President Reagan (IMO 9938341)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P587|"368680000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9938341"|S1476|en:"VesselFinder: PRESIDENT REAGAN (IMO 9938341)"|S813|+2026-12-26T00:00:00Z/11
 Q83638035|P137|Q466438|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: APL Islander (IMO 9360142)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q83638035|P8047|Q30|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: APL Islander (IMO 9360142)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q83638035|P1448|en:"APL Islander"|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: APL Islander (IMO 9360142)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
@@ -1523,3 +1529,83 @@ Q84264248|P5006|"G118023"|S854|"https://vesselregister.dnv.com/vesselregister/de
 -STATEMENT|Q84264248$61773A5E-40EE-4B36-BA84-AEADEA8BA0A2
 -STATEMENT|Q84264248$12CC00CF-D045-4FD9-A107-CAF7D0F6186E
 -STATEMENT|Q84264248$ADEF6064-FA50-45ED-B2D0-B8D5C547D8C7
+Q143076117|P587|"256707000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9976654"|S1476|en:"VesselFinder: CMA CGM DAYTONA (IMO 9976654)"|S813|+2026-12-26T00:00:00Z/11
+Q143076115|P587|"205239000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9926221"|S1476|en:"VesselFinder: CMA CGM DOLOMITES (IMO 9926221)"|S813|+2026-12-26T00:00:00Z/11
+Q143076112|P587|"248484000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9964297"|S1476|en:"VesselFinder: CMA CGM ESTORIL (IMO 9964297)"|S813|+2026-12-26T00:00:00Z/11
+Q143076111|P587|"255915679"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9926219"|S1476|en:"VesselFinder: CMA CGM ETOSHA (IMO 9926219)"|S813|+2026-12-26T00:00:00Z/11
+Q143076218|P587|"248560000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9994125"|S1476|en:"VesselFinder: CMA CGM LE MANS (IMO 9994125)"|S813|+2026-12-26T00:00:00Z/11
+Q143076208|P587|"249121000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9953808"|S1476|en:"VesselFinder: CMA CGM MONZA (IMO 9953808)"|S813|+2026-12-26T00:00:00Z/11
+Q143076176|P587|"256854000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9953793"|S1476|en:"VesselFinder: CMA CGM SILVERSTONE (IMO 9953793)"|S813|+2026-12-26T00:00:00Z/11
+Q143076163|P587|"255915695"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9926192"|S1476|en:"VesselFinder: CMA CGM ZINGARO (IMO 9926192)"|S813|+2026-12-26T00:00:00Z/11
+Q143076232|P587|"229326000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9897755"|S1476|en:"VesselFinder: CMA CGM HOPE (IMO 9897755)"|S813|+2026-12-26T00:00:00Z/11
+Q143076230|P587|"215966000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9859131"|S1476|en:"VesselFinder: CMA CGM IGUACU (IMO 9859131)"|S813|+2026-12-26T00:00:00Z/11
+Q143076181|P587|"215839000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9859129"|S1476|en:"VesselFinder: CMA CGM SCANDOLA (IMO 9859129)"|S813|+2026-12-26T00:00:00Z/11
+Q143076169|P587|"229389000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9897767"|S1476|en:"VesselFinder: CMA CGM UNITY (IMO 9897767)"|S813|+2026-12-26T00:00:00Z/11
+Q84264248|P587|"229762000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9760603"|S1476|en:"VesselFinder: CNC MERCURY (IMO 9760603)"|S813|+2026-12-26T00:00:00Z/11
+Q83638035|P587|"338459000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9360142"|S1476|en:"VesselFinder: APL ISLANDER (IMO 9360142)"|S813|+2026-12-26T00:00:00Z/11
+Q84261682|P587|"367619000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9436070"|S1476|en:"VesselFinder: APL OCEANIA (IMO 9436070)"|S813|+2026-12-26T00:00:00Z/11
+Q143076160|P587|"249082000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9961336"|S1476|en:"VesselFinder: CMA CGM ALHAMBRA (IMO 9961336)"|S813|+2026-12-26T00:00:00Z/11
+Q143076114|P587|"249237000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9961374"|S1476|en:"VesselFinder: CMA CGM ESCURIAL (IMO 9961374)"|S813|+2026-12-26T00:00:00Z/11
+Q143076226|P587|"256542000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9953717"|S1476|en:"VesselFinder: CMA CGM INDIANAPOLIS (IMO 9953717)"|S813|+2026-12-26T00:00:00Z/11
+Q143076219|P587|"228459700"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9938171"|S1476|en:"VesselFinder: CMA CGM LAGUNA (IMO 9938171)"|S813|+2026-12-26T00:00:00Z/11
+Q84262061|P587|"419002049"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9449106"|S1476|en:"VesselFinder: CMA CGM MENDELSSOHN (IMO 9449106)"|S813|+2026-12-26T00:00:00Z/11
+Q143076209|P587|"256700000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9946075"|S1476|en:"VesselFinder: CMA CGM MONACO (IMO 9946075)"|S813|+2026-12-26T00:00:00Z/11
+Q143076199|P587|"228477600"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9977701"|S1476|en:"VesselFinder: CMA CGM PETRA (IMO 9977701)"|S813|+2026-12-26T00:00:00Z/11
+Q143076168|P587|"249030000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9961324"|S1476|en:"VesselFinder: CMA CGM VISBY (IMO 9961324)"|S813|+2026-12-26T00:00:00Z/11
+Q143076033|P587|"229607000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9239850"|S1476|en:"VesselFinder: APL SAIPAN (IMO 9239850)"|S813|+2026-12-26T00:00:00Z/11
+Q143076162|P587|"249210000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9951575"|S1476|en:"VesselFinder: CMA CGM ADVENTURE (IMO 9951575)"|S813|+2026-12-26T00:00:00Z/11
+Q143076161|P587|"248469000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9997036"|S1476|en:"VesselFinder: CMA CGM ALCESTE (IMO 9997036)"|S813|+2026-12-26T00:00:00Z/11
+Q143076158|P587|"249021000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9450648"|S1476|en:"VesselFinder: CMA CGM ALMAVIVA (IMO 9450648)"|S813|+2026-12-26T00:00:00Z/11
+Q143076153|P587|"256910000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9938298"|S1476|en:"VesselFinder: CMA CGM AMAZONIA (IMO 9938298)"|S813|+2026-12-26T00:00:00Z/11
+Q143076149|P587|"249787000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9996989"|S1476|en:"VesselFinder: CMA CGM ANTIGONE (IMO 9996989)"|S813|+2026-12-26T00:00:00Z/11
+Q143076144|P587|"229778000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9867841"|S1476|en:"VesselFinder: CMA CGM ARCTIC (IMO 9867841)"|S813|+2026-12-26T00:00:00Z/11
+Q143076140|P587|"228478900"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9977713"|S1476|en:"VesselFinder: CMA CGM BAALBECK (IMO 9977713)"|S813|+2026-12-26T00:00:00Z/11
+Q143076136|P587|"256598000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9938248"|S1476|en:"VesselFinder: CMA CGM BAHIA (IMO 9938248)"|S813|+2026-12-26T00:00:00Z/11
+Q143076133|P587|"256835000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9926207"|S1476|en:"VesselFinder: CMA CGM BAIKAL (IMO 9926207)"|S813|+2026-12-26T00:00:00Z/11
+Q143076131|P587|"229393000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9867827"|S1476|en:"VesselFinder: CMA CGM BALI (IMO 9867827)"|S813|+2026-12-26T00:00:00Z/11
+Q143076129|P587|"256909000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9938286"|S1476|en:"VesselFinder: CMA CGM BELEM (IMO 9938286)"|S813|+2026-12-26T00:00:00Z/11
+Q143076126|P587|"248231000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9997024"|S1476|en:"VesselFinder: CMA CGM BERENICE (IMO 9997024)"|S813|+2026-12-26T00:00:00Z/11
+Q143076125|P587|"256587000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9950557"|S1476|en:"VesselFinder: CMA CGM BETTER WAYS (IMO 9950557)"|S813|+2026-12-26T00:00:00Z/11
+Q143076123|P587|"256744000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9948243"|S1476|en:"VesselFinder: CMA CGM BOLDNESS (IMO 9948243)"|S813|+2026-12-26T00:00:00Z/11
+Q143076122|P587|"256658000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9938250"|S1476|en:"VesselFinder: CMA CGM BUZIOS (IMO 9938250)"|S813|+2026-12-26T00:00:00Z/11
+Q143076121|P587|"228479600"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9977725"|S1476|en:"VesselFinder: CMA CGM BYBLOS (IMO 9977725)"|S813|+2026-12-26T00:00:00Z/11
+Q143076120|P587|"248039000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9997000"|S1476|en:"VesselFinder: CMA CGM CARMEN (IMO 9997000)"|S813|+2026-12-26T00:00:00Z/11
+Q143076118|P587|"248137000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9996771"|S1476|en:"VesselFinder: CMA CGM COPPER (IMO 9996771)"|S813|+2026-12-26T00:00:00Z/11
+Q143076116|P587|"229463000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9897779"|S1476|en:"VesselFinder: CMA CGM DIGNITY (IMO 9897779)"|S813|+2026-12-26T00:00:00Z/11
+Q143076113|P587|"248097000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9997012"|S1476|en:"VesselFinder: CMA CGM ESMERALDA (IMO 9997012)"|S813|+2026-12-26T00:00:00Z/11
+Q143076253|P587|"256482000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9948217"|S1476|en:"VesselFinder: CMA CGM EXCELLENCE (IMO 9948217)"|S813|+2026-12-26T00:00:00Z/11
+Q143076248|P587|"256485000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9948229"|S1476|en:"VesselFinder: CMA CGM EXEMPLARITY (IMO 9948229)"|S813|+2026-12-26T00:00:00Z/11
+Q143076244|P587|"636023410"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9969106"|S1476|en:"VesselFinder: CMA CGM FIORDLAND (IMO 9969106)"|S813|+2026-12-26T00:00:00Z/11
+Q143076239|P587|"248340000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9996783"|S1476|en:"VesselFinder: CMA CGM GOLD (IMO 9996783)"|S813|+2026-12-26T00:00:00Z/11
+Q143076235|P587|"256849000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9952828"|S1476|en:"VesselFinder: CMA CGM HARMONY (IMO 9952828)"|S813|+2026-12-26T00:00:00Z/11
+Q143076228|P587|"256745000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9948231"|S1476|en:"VesselFinder: CMA CGM IMAGINATION (IMO 9948231)"|S813|+2026-12-26T00:00:00Z/11
+Q143076225|P587|"229464000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9897781"|S1476|en:"VesselFinder: CMA CGM INTEGRITY (IMO 9897781)"|S813|+2026-12-26T00:00:00Z/11
+Q143076223|P587|"215181000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9780885"|S1476|en:"VesselFinder: CMA CGM J. ADAMS (IMO 9780885)"|S813|+2026-12-26T00:00:00Z/11
+Q143076221|P587|"249186000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9938391"|S1476|en:"VesselFinder: CMA CGM KAURI (IMO 9938391)"|S813|+2026-12-26T00:00:00Z/11
+Q143076220|P587|"636023303"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9969091"|S1476|en:"VesselFinder: CMA CGM KRUGER (IMO 9969091)"|S813|+2026-12-26T00:00:00Z/11
+Q143076216|P587|"256676000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9951537"|S1476|en:"VesselFinder: CMA CGM LEGACY (IMO 9951537)"|S813|+2026-12-26T00:00:00Z/11
+Q143076214|P587|"229465000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9897793"|S1476|en:"VesselFinder: CMA CGM LIBERTY (IMO 9897793)"|S813|+2026-12-26T00:00:00Z/11
+Q143076212|P587|"256033000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9705055"|S1476|en:"VesselFinder: CMA CGM LITANI (IMO 9705055)"|S813|+2026-12-26T00:00:00Z/11
+Q143076211|P587|"636023293"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9969089"|S1476|en:"VesselFinder: CMA CGM MERCANTOUR (IMO 9969089)"|S813|+2026-12-26T00:00:00Z/11
+Q143076210|P587|"249682000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9996719"|S1476|en:"VesselFinder: CMA CGM MERCURY (IMO 9996719)"|S813|+2026-12-26T00:00:00Z/11
+Q143076207|P587|"229916000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9349629"|S1476|en:"VesselFinder: CMA CGM NANTONG (IMO 9349629)"|S813|+2026-12-26T00:00:00Z/11
+Q143076205|P587|"248002000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9996757"|S1476|en:"VesselFinder: CMA CGM OSMIUM (IMO 9996757)"|S813|+2026-12-26T00:00:00Z/11
+Q143076204|P587|"249261000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9938406"|S1476|en:"VesselFinder: CMA CGM OUVEA (IMO 9938406)"|S813|+2026-12-26T00:00:00Z/11
+Q143076203|P587|"228479700"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9977737"|S1476|en:"VesselFinder: CMA CGM PALMYRE (IMO 9977737)"|S813|+2026-12-26T00:00:00Z/11
+Q143076202|P587|"256807000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9938262"|S1476|en:"VesselFinder: CMA CGM PARATY (IMO 9938262)"|S813|+2026-12-26T00:00:00Z/11
+Q143076201|P587|"249076000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9951563"|S1476|en:"VesselFinder: CMA CGM PASSION (IMO 9951563)"|S813|+2026-12-26T00:00:00Z/11
+Q143076200|P587|"228409800"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9894961"|S1476|en:"VesselFinder: CMA CGM PATAGONIA (IMO 9894961)"|S813|+2026-12-26T00:00:00Z/11
+Q143076198|P587|"256950000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9975234"|S1476|en:"VesselFinder: CMA CGM POINTE DU PITON (IMO 9975234)"|S813|+2026-12-26T00:00:00Z/11
+Q143076197|P587|"256951000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9975258"|S1476|en:"VesselFinder: CMA CGM POINTE PERCEE (IMO 9975258)"|S813|+2026-12-26T00:00:00Z/11
+Q143076195|P587|"256948000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9975246"|S1476|en:"VesselFinder: CMA CGM POINTE-NOIRE (IMO 9975246)"|S813|+2026-12-26T00:00:00Z/11
+Q143076194|P587|"229997000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9924429"|S1476|en:"VesselFinder: CMA CGM PRIDE (IMO 9924429)"|S813|+2026-12-26T00:00:00Z/11
+Q143076189|P587|"229989000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9674543"|S1476|en:"VesselFinder: CMA CGM RHONE (IMO 9674543)"|S813|+2026-12-26T00:00:00Z/11
+Q143076185|P587|"256808000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9938274"|S1476|en:"VesselFinder: CMA CGM SAO PAULO (IMO 9938274)"|S813|+2026-12-26T00:00:00Z/11
+Q143076178|P587|"248051000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9996769"|S1476|en:"VesselFinder: CMA CGM SILVER (IMO 9996769)"|S813|+2026-12-26T00:00:00Z/11
+Q143076175|P587|"229779000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9867839"|S1476|en:"VesselFinder: CMA CGM SYMI (IMO 9867839)"|S813|+2026-12-26T00:00:00Z/11
+Q143076173|P587|"228479800"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9977751"|S1476|en:"VesselFinder: CMA CGM SYRACUSE (IMO 9977751)"|S813|+2026-12-26T00:00:00Z/11
+Q143076172|P587|"228479900"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9977749"|S1476|en:"VesselFinder: CMA CGM TAORMINA (IMO 9977749)"|S813|+2026-12-26T00:00:00Z/11
+Q143076170|P587|"249880000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9996745"|S1476|en:"VesselFinder: CMA CGM THORIUM (IMO 9996745)"|S813|+2026-12-26T00:00:00Z/11
+Q52378797|P587|"710033550"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9418377"|S1476|en:"VesselFinder: CMA CGM VERACRUZ (IMO 9418377)"|S813|+2026-12-26T00:00:00Z/11
+Q143076167|P587|"256169000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9705081"|S1476|en:"VesselFinder: CMA CGM VOLGA (IMO 9705081)"|S813|+2026-12-26T00:00:00Z/11
+Q143076166|P587|"256852000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9952830"|S1476|en:"VesselFinder: CMA CGM WISDOM (IMO 9952830)"|S813|+2026-12-26T00:00:00Z/11
