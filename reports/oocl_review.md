@@ -314,7 +314,7 @@ Class societies come from the [IACS vessels-in-class file](https://iacs.org.uk/m
 
 | Register | Ships | High | Medium | Low | Access |
 |---|---|---|---|---|---|
-| ABS | 83 | 25 | 38 | 20 | ABS Record asks for a reCAPTCHA, so you need to open it yourself. |
+| ABS | 73 | 15 | 38 | 20 | ABS Record asks for a reCAPTCHA, so you need to open it yourself. |
 | Lloyd's Register | 9 | 2 | 4 | 3 | Not tried yet. |
 | Bureau Veritas | 7 | 0 | 6 | 1 | Refused my requests; open it yourself. |
 
@@ -322,16 +322,6 @@ Class societies come from the [IACS vessels-in-class file](https://iacs.org.uk/m
 
 | Priority | Ship | IMO | Missing | VF only |
 |---|---|---|---|---|
-| High | OOCL Chennai | 9984429 | draught, builder, port | GT, DWT, length, beam |
-| High | OOCL Seattle | 9984431 | draught, builder, port | GT, DWT, length, beam |
-| High | OOCL Wisdom | 9986324 | draught, build date, builder, port | DWT, length, beam |
-| High | OOCL Bauhinia | 9949716 | draught, builder, port | DWT, length, beam |
-| High | OOCL Bremerhaven | 9979254 | draught, builder | GT, DWT, length, beam |
-| High | OOCL Daffodil | 9949730 | draught, builder, port | DWT, length, beam |
-| High | OOCL Iris | 9949766 | draught, builder, port | DWT, length, beam |
-| High | OOCL Rotterdam | 9251999 | draught, builder, port | DWT, length, beam |
-| High | OOCL Southampton | 9310240 | draught, builder, port | DWT, length, beam |
-| High | OOCL Sunflower | 9949728 | draught, builder, port | DWT, length, beam |
 | High | OOCL Atlanta | 9285005 | draught, builder | DWT, length, beam |
 | High | OOCL Felixstowe | 9922512 | draught, builder | DWT, length, beam |
 | High | OOCL Finland | 9922536 | draught, builder | DWT, length, beam |
@@ -432,10 +422,11 @@ Class societies come from the [IACS vessels-in-class file](https://iacs.org.uk/m
 
 ## Register pulls done on 26 December 2026
 
-34 ships: 19 from DNV, 4 from China Classification Society, and your records for 8 ClassNK, 2 Korean Register and 1 RINA. The statements are in `next_quickstatements.txt`, which has not been run.
+44 ships: 19 from DNV, 4 from China Classification Society, and your records for 10 ABS, 8 ClassNK, 2 Korean Register and 1 RINA. The statements are in `next_quickstatements.txt`, which has not been run.
 
 - ClassNK and Korean Register references cite the register search page, as I have no per-ship address. RINA cites your Leonardo Info link, which I could not open from here.
-- CCS gives a mean draught, so no draught was taken from it.
+- CCS gives a mean draught, so no draught was taken from it. Nor from ABS for Chennai, Seattle, Bremerhaven (none shown), Rotterdam or Southampton (moulded and scantling draughts differ).
+- ABS references cite the ABS Record front page with the class number, as I have no per-ship address.
 - No builder was added where I found no Wikidata item for the yard.
 - Flags, call signs and ports that differ from a register are ended with an unknown date.
 - **Check before relying on OOCL as operator:** DNV shows Montpellier as Greta Qilian under the Bahamas flag, renamed since the IACS file of 17 December. The operator statement is left current.
@@ -458,6 +449,13 @@ Class societies come from the [IACS vessels-in-class file](https://iacs.org.uk/m
 | Spil Nirmala | Nirmala | 9367803 |
 | ALS Vesta | Vesta | 9525950 |
 | Bardu | GSL Maren | 9504592 |
+
+### VesselFinder values replaced
+
+| Ship | Field | Was (VesselFinder) | Register |
+|---|---|---|---|
+| OOCL Wisdom | length | 399 | 399.99 |
+| OOCL Southampton | deadweight | 105400 | 105317 |
 
 ### Register differs from a referenced value (left alone)
 
@@ -494,3 +492,4 @@ Class societies come from the [IACS vessels-in-class file](https://iacs.org.uk/m
 | Teng Yun He | 9223758 | beam | 27 | 27.6 |
 | COSCO Shipping Planet | 9795660 | length | 399.8 | 399.9 |
 | COSCO Shipping Planet | 9795660 | beam | 58.77 | 58.6 |
+| OOCL Southampton | 9310240 | gross tonnage | 89097 | 89705 |
