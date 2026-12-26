@@ -4435,6 +4435,7 @@ Q86059980|P2261|27.6U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glan
 Q86059980|P1093|17294|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9412830/cma-cgm-surabaya"|S1476|en:"CMA CGM Group fleet: CMA CGM Surabaya"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q86059980$7A1AC343-DB77-4EA3-B4DE-A4E0DDFA7CDF
 Q86059980|P729|+2007-07-19T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9412830/cma-cgm-surabaya"|S1476|en:"CMA CGM Group fleet: CMA CGM Surabaya"|S813|+2026-12-26T00:00:00Z/11
+Q86059980|P176|Q8207464|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9412830/cma-cgm-surabaya"|S1476|en:"CMA CGM Group fleet: CMA CGM Surabaya"|S813|+2026-12-26T00:00:00Z/11
 Q86059980|P5006|"44561"|S854|"https://vesselregister.dnv.com/vesselregister/details/44561"|S1476|en:"DNV Vessel Register: CMA CGM SURABAYA (IMO 9412830)"|S813|+2026-12-26T00:00:00Z/11
 Q57313767|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9780653/cma-cgm-shakespeare"|S1476|en:"CMA CGM Group fleet: CMA CGM Shakespeare"|S813|+2026-12-26T00:00:00Z/11
 Q57313767|P8047|Q145|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9780653/cma-cgm-shakespeare"|S1476|en:"CMA CGM Group fleet: CMA CGM Shakespeare"|S813|+2026-12-26T00:00:00Z/11
@@ -4531,6 +4532,7 @@ Q101922824|P2261|48.2U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-gla
 Q101922824|P1093|96704|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9705079/cma-cgm-ural"|S1476|en:"CMA CGM Group fleet: CMA CGM Ural"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q101922824$62EF8BC8-2994-44DD-923B-9B58464BB715
 Q101922824|P729|+2015-02-09T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9705079/cma-cgm-ural"|S1476|en:"CMA CGM Group fleet: CMA CGM Ural"|S813|+2026-12-26T00:00:00Z/11
+Q101922824|P176|Q131565008|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9705079/cma-cgm-ural"|S1476|en:"CMA CGM Group fleet: CMA CGM Ural"|S813|+2026-12-26T00:00:00Z/11
 Q109061900|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839167/cma-cgm-trocadero"|S1476|en:"CMA CGM Group fleet: CMA CGM Trocadero"|S813|+2026-12-26T00:00:00Z/11
 Q109061900|P8047|Q142|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839167/cma-cgm-trocadero"|S1476|en:"CMA CGM Group fleet: CMA CGM Trocadero"|S813|+2026-12-26T00:00:00Z/11
 Q109061900|P2317|"FMOL"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839167/cma-cgm-trocadero"|S1476|en:"CMA CGM Group fleet: CMA CGM Trocadero"|S813|+2026-12-26T00:00:00Z/11
@@ -5778,6 +5780,7 @@ LAST|P2043|260U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fle
 LAST|P2261|45.69U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1093468/cma-cgm-atlantic"|S1476|en:"CMA CGM Group fleet: CMA CGM Atlantic"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|79101|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1093468/cma-cgm-atlantic"|S1476|en:"CMA CGM Group fleet: CMA CGM Atlantic"|S813|+2026-12-26T00:00:00Z/11
 LAST|P729|+2026-09-04T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1093468/cma-cgm-atlantic"|S1476|en:"CMA CGM Group fleet: CMA CGM Atlantic"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q131565008|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1093468/cma-cgm-atlantic"|S1476|en:"CMA CGM Group fleet: CMA CGM Atlantic"|S813|+2026-12-26T00:00:00Z/11
 LAST|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/78900"|S1476|en:"DNV Vessel Register: CMA CGM ATLANTIC (IMO 1093468)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2317|"9HA6256"|S854|"https://vesselregister.dnv.com/vesselregister/details/78900"|S1476|en:"DNV Vessel Register: CMA CGM ATLANTIC (IMO 1093468)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/78900"|S1476|en:"DNV Vessel Register: CMA CGM ATLANTIC (IMO 1093468)"|S813|+2026-12-26T00:00:00Z/11
@@ -5806,6 +5809,7 @@ LAST|P2043|260U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fle
 LAST|P2261|45.6U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1093494/cma-cgm-austral"|S1476|en:"CMA CGM Group fleet: CMA CGM Austral"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|79099|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1093494/cma-cgm-austral"|S1476|en:"CMA CGM Group fleet: CMA CGM Austral"|S813|+2026-12-26T00:00:00Z/11
 LAST|P729|+2026-10-21T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1093494/cma-cgm-austral"|S1476|en:"CMA CGM Group fleet: CMA CGM Austral"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q131565008|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1093494/cma-cgm-austral"|S1476|en:"CMA CGM Group fleet: CMA CGM Austral"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Cyrano"
 LAST|Den|"container ship"
@@ -5866,6 +5870,7 @@ LAST|P2043|260U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fle
 LAST|P2261|45.6U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1093470/cma-cgm-indian"|S1476|en:"CMA CGM Group fleet: CMA CGM Indian"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|79099|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1093470/cma-cgm-indian"|S1476|en:"CMA CGM Group fleet: CMA CGM Indian"|S813|+2026-12-26T00:00:00Z/11
 LAST|P729|+2026-09-11T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1093470/cma-cgm-indian"|S1476|en:"CMA CGM Group fleet: CMA CGM Indian"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q131565008|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1093470/cma-cgm-indian"|S1476|en:"CMA CGM Group fleet: CMA CGM Indian"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Lorenzaccio"
 LAST|Den|"container ship"
@@ -5905,6 +5910,7 @@ LAST|P2043|260U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fle
 LAST|P2261|45.6U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1093482/cma-cgm-pacific"|S1476|en:"CMA CGM Group fleet: CMA CGM Pacific"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|79101|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1093482/cma-cgm-pacific"|S1476|en:"CMA CGM Group fleet: CMA CGM Pacific"|S813|+2026-12-26T00:00:00Z/11
 LAST|P729|+2026-10-09T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1093482/cma-cgm-pacific"|S1476|en:"CMA CGM Group fleet: CMA CGM Pacific"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q131565008|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1093482/cma-cgm-pacific"|S1476|en:"CMA CGM Group fleet: CMA CGM Pacific"|S813|+2026-12-26T00:00:00Z/11
 LAST|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/107603"|S1476|en:"DNV Vessel Register: CMA CGM PACIFIC (IMO 1093482)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2317|"9HA6255"|S854|"https://vesselregister.dnv.com/vesselregister/details/107603"|S1476|en:"DNV Vessel Register: CMA CGM PACIFIC (IMO 1093482)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/107603"|S1476|en:"DNV Vessel Register: CMA CGM PACIFIC (IMO 1093482)"|S813|+2026-12-26T00:00:00Z/11
@@ -6154,9 +6160,19 @@ LAST|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/sh
 LAST|P2317|"9HA5956"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9948243/cma-cgm-boldness"|S1476|en:"CMA CGM Group fleet: CMA CGM Boldness"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1083|6874U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9948243/cma-cgm-boldness"|S1476|en:"CMA CGM Group fleet: CMA CGM Boldness"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2262|15U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9948243/cma-cgm-boldness"|S1476|en:"CMA CGM Group fleet: CMA CGM Boldness"|S813|+2026-12-26T00:00:00Z/11
-LAST|P2043|272U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9948243/cma-cgm-boldness"|S1476|en:"CMA CGM Group fleet: CMA CGM Boldness"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2261|42.8U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9948243/cma-cgm-boldness"|S1476|en:"CMA CGM Group fleet: CMA CGM Boldness"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|72960|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9948243/cma-cgm-boldness"|S1476|en:"CMA CGM Group fleet: CMA CGM Boldness"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q233|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM BOLDNESS (IMO 9948243), class number 24285746"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9HA5956"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM BOLDNESS (IMO 9948243), class number 24285746"|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM BOLDNESS (IMO 9948243), class number 24285746"|S813|+2026-12-26T00:00:00Z/11
+LAST|P571|+2024-04-22T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM BOLDNESS (IMO 9948243), class number 24285746"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|272.3U11573|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM BOLDNESS (IMO 9948243), class number 24285746"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|42.8U11573|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM BOLDNESS (IMO 9948243), class number 24285746"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|15U11573|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM BOLDNESS (IMO 9948243), class number 24285746"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1083|6874U488021|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM BOLDNESS (IMO 9948243), class number 24285746"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|73133|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM BOLDNESS (IMO 9948243), class number 24285746"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q131565008|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM BOLDNESS (IMO 9948243), class number 24285746"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"0207004"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM BOLDNESS (IMO 9948243), class number 24285746"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Better Ways"
 LAST|Den|"container ship"
@@ -6171,6 +6187,17 @@ LAST|P2262|15U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/flee
 LAST|P2043|272.3U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9950557/cma-cgm-better-ways"|S1476|en:"CMA CGM Group fleet: CMA CGM Better Ways"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2261|42.8U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9950557/cma-cgm-better-ways"|S1476|en:"CMA CGM Group fleet: CMA CGM Better Ways"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|73133|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9950557/cma-cgm-better-ways"|S1476|en:"CMA CGM Group fleet: CMA CGM Better Ways"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q233|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM BETTER WAYS (IMO 9950557), class number 23286208"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9HA5893"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM BETTER WAYS (IMO 9950557), class number 23286208"|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM BETTER WAYS (IMO 9950557), class number 23286208"|S813|+2026-12-26T00:00:00Z/11
+LAST|P571|+2023-10-20T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM BETTER WAYS (IMO 9950557), class number 23286208"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|272.3U11573|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM BETTER WAYS (IMO 9950557), class number 23286208"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|42.8U11573|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM BETTER WAYS (IMO 9950557), class number 23286208"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|15U11573|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM BETTER WAYS (IMO 9950557), class number 23286208"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1083|6874U488021|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM BETTER WAYS (IMO 9950557), class number 23286208"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|73133|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM BETTER WAYS (IMO 9950557), class number 23286208"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q131565008|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM BETTER WAYS (IMO 9950557), class number 23286208"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"0207005"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM BETTER WAYS (IMO 9950557), class number 23286208"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Berenice"
 LAST|Den|"container ship"
@@ -6453,6 +6480,7 @@ LAST|P2261|48.2U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fl
 LAST|P1093|96704|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9705081/cma-cgm-volga"|S1476|en:"CMA CGM Group fleet: CMA CGM Volga"|S813|+2026-12-26T00:00:00Z/11
 LAST|P729|+2015-03-16T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9705081/cma-cgm-volga"|S1476|en:"CMA CGM Group fleet: CMA CGM Volga"|S813|+2026-12-26T00:00:00Z/11
 LAST|P571|+2015-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9705081/cma-cgm-volga"|S1476|en:"CMA CGM Group fleet: CMA CGM Volga"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q131565008|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9705081/cma-cgm-volga"|S1476|en:"CMA CGM Group fleet: CMA CGM Volga"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Visby"
 LAST|Den|"container ship"
@@ -6964,6 +6992,7 @@ LAST|P2262|14U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/flee
 LAST|P2043|254.9U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9969089/cma-cgm-mercantour"|S1476|en:"CMA CGM Group fleet: CMA CGM Mercantour"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2261|40U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9969089/cma-cgm-mercantour"|S1476|en:"CMA CGM Group fleet: CMA CGM Mercantour"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|57907|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9969089/cma-cgm-mercantour"|S1476|en:"CMA CGM Group fleet: CMA CGM Mercantour"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q8207464|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9969089/cma-cgm-mercantour"|S1476|en:"CMA CGM Group fleet: CMA CGM Mercantour"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Litani"
 LAST|Den|"container ship"
@@ -6980,6 +7009,7 @@ LAST|P2261|48.2U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fl
 LAST|P1093|96704|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9705055/cma-cgm-litani"|S1476|en:"CMA CGM Group fleet: CMA CGM Litani"|S813|+2026-12-26T00:00:00Z/11
 LAST|P729|+2014-12-03T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9705055/cma-cgm-litani"|S1476|en:"CMA CGM Group fleet: CMA CGM Litani"|S813|+2026-12-26T00:00:00Z/11
 LAST|P571|+2014-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9705055/cma-cgm-litani"|S1476|en:"CMA CGM Group fleet: CMA CGM Litani"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q131565008|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9705055/cma-cgm-litani"|S1476|en:"CMA CGM Group fleet: CMA CGM Litani"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Liberty"
 LAST|Den|"container ship"
@@ -7078,6 +7108,7 @@ LAST|P2262|14.02U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/f
 LAST|P2043|254.94U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9969091/cma-cgm-kruger"|S1476|en:"CMA CGM Group fleet: CMA CGM Kruger"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2261|40U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9969091/cma-cgm-kruger"|S1476|en:"CMA CGM Group fleet: CMA CGM Kruger"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|57907|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9969091/cma-cgm-kruger"|S1476|en:"CMA CGM Group fleet: CMA CGM Kruger"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q8207464|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9969091/cma-cgm-kruger"|S1476|en:"CMA CGM Group fleet: CMA CGM Kruger"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Kauri"
 LAST|Den|"container ship"
@@ -7213,9 +7244,19 @@ LAST|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/sh
 LAST|P2317|"9HA5997"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9952828/cma-cgm-harmony"|S1476|en:"CMA CGM Group fleet: CMA CGM Harmony"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1083|6874U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9952828/cma-cgm-harmony"|S1476|en:"CMA CGM Group fleet: CMA CGM Harmony"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2262|15U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9952828/cma-cgm-harmony"|S1476|en:"CMA CGM Group fleet: CMA CGM Harmony"|S813|+2026-12-26T00:00:00Z/11
-LAST|P2043|272U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9952828/cma-cgm-harmony"|S1476|en:"CMA CGM Group fleet: CMA CGM Harmony"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2261|42.8U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9952828/cma-cgm-harmony"|S1476|en:"CMA CGM Group fleet: CMA CGM Harmony"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|72960|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9952828/cma-cgm-harmony"|S1476|en:"CMA CGM Group fleet: CMA CGM Harmony"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q233|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM HARMONY (IMO 9952828), class number 24286209"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9HA5997"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM HARMONY (IMO 9952828), class number 24286209"|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM HARMONY (IMO 9952828), class number 24286209"|S813|+2026-12-26T00:00:00Z/11
+LAST|P571|+2024-07-16T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM HARMONY (IMO 9952828), class number 24286209"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|272.3U11573|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM HARMONY (IMO 9952828), class number 24286209"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|42.8U11573|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM HARMONY (IMO 9952828), class number 24286209"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|15U11573|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM HARMONY (IMO 9952828), class number 24286209"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1083|7000U488021|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM HARMONY (IMO 9952828), class number 24286209"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|73133|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM HARMONY (IMO 9952828), class number 24286209"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q131565008|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM HARMONY (IMO 9952828), class number 24286209"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"0207006"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM HARMONY (IMO 9952828), class number 24286209"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Gold"
 LAST|Den|"container ship"
@@ -7256,9 +7297,19 @@ LAST|P8047|Q1014|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/s
 LAST|P2317|"5LNO9"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9969106/cma-cgm-fiordland"|S1476|en:"CMA CGM Group fleet: CMA CGM Fiordland"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1083|5920U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9969106/cma-cgm-fiordland"|S1476|en:"CMA CGM Group fleet: CMA CGM Fiordland"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2262|14U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9969106/cma-cgm-fiordland"|S1476|en:"CMA CGM Group fleet: CMA CGM Fiordland"|S813|+2026-12-26T00:00:00Z/11
-LAST|P2043|254.9U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9969106/cma-cgm-fiordland"|S1476|en:"CMA CGM Group fleet: CMA CGM Fiordland"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2261|40U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9969106/cma-cgm-fiordland"|S1476|en:"CMA CGM Group fleet: CMA CGM Fiordland"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|58100|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9969106/cma-cgm-fiordland"|S1476|en:"CMA CGM Group fleet: CMA CGM Fiordland"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q8207464|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9969106/cma-cgm-fiordland"|S1476|en:"CMA CGM Group fleet: CMA CGM Fiordland"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q1014|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM FIORDLAND (IMO 9969106), class number 24286365"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"5LNO9"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM FIORDLAND (IMO 9969106), class number 24286365"|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q3748|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM FIORDLAND (IMO 9969106), class number 24286365"|S813|+2026-12-26T00:00:00Z/11
+LAST|P571|+2024-01-24T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM FIORDLAND (IMO 9969106), class number 24286365"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|254.94U11573|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM FIORDLAND (IMO 9969106), class number 24286365"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|40U11573|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM FIORDLAND (IMO 9969106), class number 24286365"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1083|5920U488021|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM FIORDLAND (IMO 9969106), class number 24286365"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|57907|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM FIORDLAND (IMO 9969106), class number 24286365"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q8207464|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM FIORDLAND (IMO 9969106), class number 24286365"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"S-2717"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM FIORDLAND (IMO 9969106), class number 24286365"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Exemplarity"
 LAST|Den|"container ship"
@@ -7273,6 +7324,17 @@ LAST|P2262|15U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/flee
 LAST|P2043|272.3U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9948229/cma-cgm-exemplarity"|S1476|en:"CMA CGM Group fleet: CMA CGM Exemplarity"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2261|42.8U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9948229/cma-cgm-exemplarity"|S1476|en:"CMA CGM Group fleet: CMA CGM Exemplarity"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|73133|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9948229/cma-cgm-exemplarity"|S1476|en:"CMA CGM Group fleet: CMA CGM Exemplarity"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q233|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM EXEMPLARITY (IMO 9948229), class number 23285744"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9HA5858"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM EXEMPLARITY (IMO 9948229), class number 23285744"|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM EXEMPLARITY (IMO 9948229), class number 23285744"|S813|+2026-12-26T00:00:00Z/11
+LAST|P571|+2023-11-07T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM EXEMPLARITY (IMO 9948229), class number 23285744"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|272.3U11573|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM EXEMPLARITY (IMO 9948229), class number 23285744"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|42.8U11573|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM EXEMPLARITY (IMO 9948229), class number 23285744"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|15U11573|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM EXEMPLARITY (IMO 9948229), class number 23285744"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1083|6874U488021|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM EXEMPLARITY (IMO 9948229), class number 23285744"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|73133|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM EXEMPLARITY (IMO 9948229), class number 23285744"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q131565008|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM EXEMPLARITY (IMO 9948229), class number 23285744"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"0207002"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM EXEMPLARITY (IMO 9948229), class number 23285744"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Excellence"
 LAST|Den|"container ship"
@@ -7287,3 +7349,14 @@ LAST|P2262|15U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/flee
 LAST|P2043|272.3U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9948217/cma-cgm-excellence"|S1476|en:"CMA CGM Group fleet: CMA CGM Excellence"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2261|42.8U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9948217/cma-cgm-excellence"|S1476|en:"CMA CGM Group fleet: CMA CGM Excellence"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|73133|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9948217/cma-cgm-excellence"|S1476|en:"CMA CGM Group fleet: CMA CGM Excellence"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q233|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM EXCELLENCE (IMO 9948217), class number 23285743"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9HA5857"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM EXCELLENCE (IMO 9948217), class number 23285743"|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM EXCELLENCE (IMO 9948217), class number 23285743"|S813|+2026-12-26T00:00:00Z/11
+LAST|P571|+2023-07-20T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM EXCELLENCE (IMO 9948217), class number 23285743"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|272.3U11573|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM EXCELLENCE (IMO 9948217), class number 23285743"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|42.8U11573|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM EXCELLENCE (IMO 9948217), class number 23285743"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|15U11573|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM EXCELLENCE (IMO 9948217), class number 23285743"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1083|6874U488021|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM EXCELLENCE (IMO 9948217), class number 23285743"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|73133|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM EXCELLENCE (IMO 9948217), class number 23285743"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q131565008|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM EXCELLENCE (IMO 9948217), class number 23285743"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"0207001"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM EXCELLENCE (IMO 9948217), class number 23285743"|S813|+2026-12-26T00:00:00Z/11
