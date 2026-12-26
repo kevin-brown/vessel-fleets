@@ -195,3 +195,6 @@ Q143002489|P587|"563232300"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list
 Q143002492|P587|"563155200"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM TROPHY (IMO 9789996)"|S813|+2026-12-25T00:00:00Z/11
 Q143002493|P587|"563141200"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM TRUST (IMO 9789972)"|S813|+2026-12-25T00:00:00Z/11
 Q143002507|P587|"563259400"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM CELEBRITY (IMO 9864502)"|S813|+2026-12-25T00:00:00Z/11
+Q140027012|P587|"563327300"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM WORTHINESS (searched by name)"|S813|+2026-12-26T00:00:00Z/11
+Q141620592|P587|"563333300"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: YM WAYFINDER (searched by name)"|S813|+2026-12-26T00:00:00Z/11
+Q86061968|P587|"574005610"|S854|"https://mmsapp.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station record: ANBIEN BAY (searched by name)"|S813|+2026-12-26T00:00:00Z/11

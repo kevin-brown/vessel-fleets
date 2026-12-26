@@ -3,8 +3,8 @@
 ## Done
 Batch 91463 ran with no errors, and all 975 lines are verified on Wikidata. Wikidata's query service now shows 102 ships with Yang Ming as operator, up from 2. The CSV on main was pulled before that reached the query service, so it still has 2. Re-run `wikidata_yang_ming` to update it.
 
-## Next batch (next_quickstatements.txt, 197 lines)
-- Adds the current value: 20 flags, 22 call signs, 12 ports of registry, 34 MMSI numbers.
+## Next batch (next_quickstatements.txt, 200 lines)
+- Adds the current value: 20 flags, 22 call signs, 12 ports of registry, 37 MMSI numbers.
 - Marks 67 older values as ended on an unknown date.
 - Fixes 42 German, Norwegian and Papiamento labels showing "Ym" or an IMO number.
 
@@ -13,6 +13,7 @@ Every statement line has a reference. Run it once.
 ## Judgement calls
 - Old values are ended with an unknown date, because no source gives the change date. Equasis flag histories would give exact dates.
 - The fleet page's reference URL is https://www.yangming.com/service/service_network/fleet_information.aspx. You supplied the page as pasted text.
+- ITU holds no call sign for YM WORTHINESS, YM WAYFINDER, ANBIEN BAY, so their MMSI numbers are matched by name. Each number's country code agrees with the flag.
 
 ## Where to fill gaps
 
@@ -20,7 +21,7 @@ I have not checked that each source below holds a particular ship's data.
 
 | Missing | Where to look | Access |
 |---|---|---|
-| MMSI | [Equasis](https://www.equasis.org) ship folder. [ITU MARS](https://mmsapp.itu.int/mmsapp/ShipStation/list) was checked on 25 December 2026 | Equasis needs your login |
+| MMSI | [Equasis](https://www.equasis.org) ship folder. [ITU MARS](https://mmsapp.itu.int/mmsapp/ShipStation/list) was checked on 25 and 26 December 2026, by IMO number and call sign, and by name for ships still unmatched | Equasis needs your login |
 | Builder, yard number | Equasis (names the class society), then that society's register: [ABS](https://ww2.eagle.org), [Lloyd's Register](https://www.lr.org), [ClassNK](https://www.classnk.or.jp), Bureau Veritas, CR Classification Society (Taiwan). Also shipbuilders' delivery releases | Bureau Veritas and CR are not on the allowed network list |
 | Width, length | The same class registers; [USCG PSIX](https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx) for ships that call at US ports | Public |
 | Gross tonnage, deadweight, TEU, build date | Equasis; class registers; Yang Ming's [annual reports](https://esg.yangming.com/en/investors/) | Equasis needs your login |
@@ -29,13 +30,12 @@ I have not checked that each source below holds a particular ship's data.
 | Operator, second source | Yang Ming press releases and annual reports; charter lists from owners; EU MRV company column | Public |
 | Flag change dates | Equasis flag history; [Paris MoU](https://parismou.org/inspection-search) and [Tokyo MoU](https://apcis.tmou.org/public/) inspections bracket a change | Equasis needs your login |
 
-## Ships missing information (74 of 102)
+## Ships missing information (72 of 102)
 
 Owner is left out of this table: 82 ships lack it, which is every ship outside the Seaspan and Costamare charters. "DNV" shows whether DNV's register has the ship. Where it says no, try another class society.
 
 | Ship | IMO | Missing | DNV |
 |---|---|---|---|
-| Anbien Bay | 9444950 | MMSI | no |
 | Annalisa P | 9437141 | builder | yes |
 | Argus | 9262716 | width | yes |
 | Horai Bridge | 9515620 | port | no |
@@ -99,7 +99,6 @@ Owner is left out of this table: 82 ships lack it, which is every ship outside t
 | YM Utility | 9337470 | yard no., width | yes |
 | YM Warranty | 9757228 | builder, yard no. | no |
 | YM Waverider | 1019826 | MMSI, builder, yard no., width, length, GT | no |
-| YM Wayfinder | 1019802 | MMSI | yes |
 | YM Wealth | 9278088 | builder, yard no., width | yes |
 | YM Weight | 1019814 | builder, yard no., width, length, GT | yes |
 | YM Wellbeing | 9820908 | builder, yard no. | no |
@@ -108,7 +107,7 @@ Owner is left out of this table: 82 ships lack it, which is every ship outside t
 | YM Wisdom | 9757216 | yard no. | yes |
 | YM Wish | 9684641 | port | yes |
 | YM Wonderland | 9820910 | builder, yard no., width | yes |
-| YM Worthiness | 1019797 | MMSI, builder, yard no., width | no |
+| YM Worthiness | 1019797 | builder, yard no., width | no |
 
 ## Ships that need another source
 
@@ -130,6 +129,6 @@ YM Horizon (9301263). ITU returned no current record. Look in Equasis.
 
 **Operator (68 ships),** with no charter list or EU MRV record behind it: Anbien Bay, Annalisa P, Argus, Cape Felton, Horai Bridge, MTT Labuan, ONE Theseus, Taichung, YM Capacity, YM Celebrity, YM Centennial, YM Certainty, YM Continent, YM Cooperation, YM Cosmos, YM Credential, YM Efficiency, YM Enlightenment, YM Essence, YM Eternity, YM Excellence, YM Express, YM Harmony, YM Hawk, YM Heights, YM Horizon, YM Ideals, YM Image, YM Immense, YM Improvement, YM Inauguration, YM Inception, YM Increment, YM Initiative, YM Instruction, YM Intelligent, YM Interaction, YM Mandate, YM Masculinity, YM Maturity, YM Milestone, YM Mobility, YM Moderation, YM Modesty, YM Movement, YM Mutuality, YM Orchid, YM Plum, YM Success, YM Throne, YM Tranquility, YM Trillion, YM Trust, YM Tutorial, YM Ubiquity, YM Unanimity, YM Unicorn, YM Uniform, YM Uniformity, YM Upsurgence, YM Upward, YM Utility, YM Waverider, YM Wayfinder, YM Wealth, YM Weight, YM Willpower, YM Worthiness.
 
-**Current flag (58 ships),** with no matching 2025 EU MRV or ITU record: Anbien Bay, Annalisa P, Argus, Cape Felton, Horai Bridge, Taichung, YM Centennial, YM Certainty, YM Continent, YM Cooperation, YM Cosmos, YM Credential, YM Efficiency, YM Enlightenment, YM Essence, YM Eternity, YM Excellence, YM Express, YM Harmony, YM Hawk, YM Heights, YM Horizon, YM Ideals, YM Image, YM Immense, YM Improvement, YM Inauguration, YM Inception, YM Initiative, YM Instruction, YM Intelligent, YM Interaction, YM Masculinity, YM Maturity, YM Milestone, YM Mobility, YM Moderation, YM Modesty, YM Movement, YM Orchid, YM Success, YM Throne, YM Tranquility, YM Trillion, YM Tutorial, YM Ubiquity, YM Unanimity, YM Unicorn, YM Uniform, YM Uniformity, YM Upsurgence, YM Upward, YM Utility, YM Waverider, YM Wayfinder, YM Wealth, YM Willpower, YM Worthiness.
+**Current flag (55 ships),** with no matching 2025 EU MRV or ITU record: Annalisa P, Argus, Cape Felton, Horai Bridge, Taichung, YM Centennial, YM Certainty, YM Continent, YM Cooperation, YM Cosmos, YM Credential, YM Efficiency, YM Enlightenment, YM Essence, YM Eternity, YM Excellence, YM Express, YM Harmony, YM Hawk, YM Heights, YM Horizon, YM Ideals, YM Image, YM Immense, YM Improvement, YM Inauguration, YM Inception, YM Initiative, YM Instruction, YM Intelligent, YM Interaction, YM Masculinity, YM Maturity, YM Milestone, YM Mobility, YM Moderation, YM Modesty, YM Movement, YM Orchid, YM Success, YM Throne, YM Tranquility, YM Trillion, YM Tutorial, YM Ubiquity, YM Unanimity, YM Unicorn, YM Uniform, YM Uniformity, YM Upsurgence, YM Upward, YM Utility, YM Waverider, YM Wealth, YM Willpower.
 
 - Bulk carriers (Kuang Ming) are a separate fleet and were not reviewed.
