@@ -1,6 +1,6 @@
 # CMA CGM fleet review, 26 December 2026
 
-Covers CMA CGM, APL and Mercosul Line ships. Batches 92018 and 92019 have run and were checked against Wikidata. Still to run, if you have not: `next_quickstatements.txt`.
+Covers CMA CGM, APL and Mercosul Line ships. Batches 92018, 92019 and 92023 have run and were checked against Wikidata.
 
 ## What the batch does
 
