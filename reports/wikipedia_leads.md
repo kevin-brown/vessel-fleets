@@ -13,9 +13,3 @@ Ships already covered in next_quickstatements.txt are no longer listed.
 | USCGC Cormorant | February 18, 2022 | Decommissioned (no citation)| [Q142294710](https://en.wikipedia.org/wiki/USCGC_Cormorant) |
 | United States lightship Nantucket | - | Museum ship | [Q2270033](https://en.wikipedia.org/wiki/United_States_lightship_Nantucket_%28LV-112%29) |
 | USCGC Tarpon | - | To MCAS Cherry Point (no citation) | [Q142242785](https://en.wikipedia.org/wiki/Marine_Protector-class_patrol_boat) |
-
-## Commissioning dates the list lacks
-
-| Ship | Commissioned | Article |
-|---|---|---|
-| P191 Starobilsk | 19 October 1988 | [Q7866065](https://en.wikipedia.org/wiki/Ukrainian_patrol_vessel_Starobilsk) |
