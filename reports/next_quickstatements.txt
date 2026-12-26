@@ -361,3 +361,7 @@ Q143002505|P571|+2024-00-00T00:00:00Z/9|S854|"https://www.leonardoinfo.com/libro
 Q143002505|P532|Q11155122|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/31665/202611"|S1476|en:"Register Book by RINA: MTT LABUAN (IMO 9984986)"|S813|+2026-12-26T00:00:00Z/11
 Q143002505|P8047|Q833|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/31665/202611"|S1476|en:"Register Book by RINA: MTT LABUAN (IMO 9984986)"|S813|+2026-12-26T00:00:00Z/11
 Q143002505|P2317|"9M2999"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/31665/202611"|S1476|en:"Register Book by RINA: MTT LABUAN (IMO 9984986)"|S813|+2026-12-26T00:00:00Z/11
+Q52375590|P5006|"25719"|S854|"https://vesselregister.dnv.com/vesselregister/details/25719"|S1476|en:"DNV Vessel Register: YM INCEPTION (IMO 9319155)"|S813|+2026-12-26T00:00:00Z/11
+Q84253471|P5006|"32923"|S854|"https://vesselregister.dnv.com/vesselregister/details/32923"|S1476|en:"DNV Vessel Register: YM EXPRESS (IMO 9496628)"|S813|+2026-12-26T00:00:00Z/11
+Q84261524|P5006|"G112635"|S854|"https://vesselregister.dnv.com/vesselregister/details/G112635"|S1476|en:"DNV Vessel Register: ANNALISA P (IMO 9437141)"|S813|+2026-12-26T00:00:00Z/11
+Q84261890|P5006|"G113309"|S854|"https://vesselregister.dnv.com/vesselregister/details/G113309"|S1476|en:"DNV Vessel Register: CAPE FELTON (IMO 9379375)"|S813|+2026-12-26T00:00:00Z/11

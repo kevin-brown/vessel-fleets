@@ -3,7 +3,7 @@
 ## Done
 Batch 91463 ran with no errors, and all 975 lines are verified on Wikidata. Wikidata's query service now shows 102 ships with Yang Ming as operator, up from 2. The CSV on main was pulled before that reached the query service, so it still has 2. Re-run `wikidata_yang_ming` to update it.
 
-## Next batch (next_quickstatements.txt, 363 lines)
+## Next batch (next_quickstatements.txt, 367 lines)
 - Adds the current value: 20 flags, 22 call signs, 12 ports of registry, 37 MMSI numbers.
 - Marks 67 older values as ended on an unknown date.
 - Fixes 42 German, Norwegian and Papiamento labels showing "Ym" or an IMO number.
@@ -13,6 +13,8 @@ Batch 91463 ran with no errors, and all 975 lines are verified on Wikidata. Wiki
 - Dates the Yang Ming operator statement (point in time, 25 December 2026) on the 68 ships that only the fleet page supports.
 
 - Adds MTT Labuan's particulars from RINA's register. Not added: its builder (Linhai Huipu Shipbuilding) and owner (MTT Shipping), as my search found no Wikidata item for either. RINA gives no TEU.
+
+- All 32 DNV-classed ships already have a DNV register ID. Adds a reference to the four that had none.
 
 Every statement line has a reference. Run it once.
 
