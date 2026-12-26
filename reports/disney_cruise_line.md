@@ -7,7 +7,7 @@ Merge Q83565106 into Q198957 (Disney Wonder). Both carry IMO 9126819. Then run `
 - All 8 delivered ships are on Wikidata and in the CSV, with Disney Cruise Line as operator and the Bahamas as flag. None is missing.
 - The CSV also lists Disney Believe (Q138717409), which is still under construction. It shows as "IMO 1081544". The batch takes it off.
 
-## What the batch does (49 lines, 9 items)
+## What the batch does (59 lines, 9 items)
 - References the flag (US Coast Guard) and operator statements of the 8 delivered ships.
 - Adds the operator start (delivery date) for Dream, Fantasy, Wish, Treasure, Destiny and Adventure.
 - Adds official names to 7 ships, and Adventure's service entry (10 March 2026).
@@ -17,13 +17,16 @@ Merge Q83565106 into Q198957 (Disney Wonder). Both carry IMO 9126819. Then run `
 - References existing IMO numbers, and call signs, gross tonnages, yard numbers and ports of registry where the US Coast Guard or EU MRV record agrees.
 - Adds Disney Adventure's call sign (C6EM2) and Disney Wonder's yard number (5990).
 
+- Replaces Disney Dream's service entry of 2010 (cited to a ship tracker) with 26 January 2011. The CSV's year_built for Dream will change to 2011.
+
+- References the MMSI numbers of the 8 delivered ships to VesselFinder, a ship tracker. All 8 matched.
+
 ## Found but not changed
-- Disney Dream's service entry says 2010. It was delivered in December 2010; the maiden voyage was set for 26 January 2011.
 - Gross tonnage: Wikidata has 144,000 for Wish and Destiny; the Coast Guard records 144,256.
 - Disney Adventure's yard number: Wikidata has NB-125; the Coast Guard records 215.
 - Magic, Wonder, Fantasy and Dream have only a year for service entry.
 - No ship class on Magic, Wonder, Dream, Fantasy and Adventure. No passenger capacity on Fantasy and Adventure.
-- Magic has no port of registry, and no source was found. MMSI numbers are unreferenced (the ITU register would cover them).
+- Magic has no port of registry, and no source was found.
 
 ## Not settled
 - No operator start for Magic (1998) or Wonder (1999): no usable source found for the delivery dates.

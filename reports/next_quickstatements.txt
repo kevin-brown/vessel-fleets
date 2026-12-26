@@ -47,3 +47,13 @@ Q113935680|P617|"718"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|e
 Q126368745|P617|"706"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: DISNEY DESTINY (IMO 9834741)"|S813|+2026-12-26T00:00:00Z/11
 Q1228989|P532|Q2467|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2024-v259-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q1228992|P532|Q2467|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v121-25122026-EU MRV Publication of information"|S577|+2026-12-25T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q1228989$89D34AD1-1787-4555-8FF3-E8B71C459150
+Q1228989|P729|+2011-01-26T00:00:00Z/11|S854|"https://cruiseindustrynews.com/cruise-news/2026/03/disney-dream-completes-15-years-of-service/"|S1476|en:"Disney Dream Completes 15 Years of Service"|S813|+2026-12-26T00:00:00Z/11
+Q198949|P587|"308516000"|S854|"https://www.vesselfinder.com/vessels/details/9126807"|S1476|en:"DISNEY MAGIC, Passenger (Cruise) Ship - Details and current position - IMO 9126807 - VesselFinder"|S813|+2026-12-26T00:00:00Z/11
+Q198957|P587|"308457000"|S854|"https://www.vesselfinder.com/vessels/details/9126819"|S1476|en:"DISNEY WONDER, Passenger (Cruise) Ship - Details and current position - IMO 9126819 - VesselFinder"|S813|+2026-12-26T00:00:00Z/11
+Q1228989|P587|"311042900"|S854|"https://www.vesselfinder.com/vessels/details/9434254"|S1476|en:"DISNEY DREAM, Passenger (Cruise) Ship - Details and current position - IMO 9434254 - VesselFinder"|S813|+2026-12-26T00:00:00Z/11
+Q1228992|P587|"311058700"|S854|"https://www.vesselfinder.com/vessels/details/9445590"|S1476|en:"DISNEY FANTASY, Passenger (Cruise) Ship - Details and current position - IMO 9445590 - VesselFinder"|S813|+2026-12-26T00:00:00Z/11
+Q101008728|P587|"311001098"|S854|"https://www.vesselfinder.com/vessels/details/9834739"|S1476|en:"DISNEY WISH, Passenger (Cruise) Ship - Details and current position - IMO 9834739 - VesselFinder"|S813|+2026-12-26T00:00:00Z/11
+Q113935680|P587|"311001221"|S854|"https://www.vesselfinder.com/vessels/details/9834753"|S1476|en:"DISNEY TREASURE, Passenger (Cruise) Ship - Details and current position - IMO 9834753 - VesselFinder"|S813|+2026-12-26T00:00:00Z/11
+Q126368745|P587|"311001540"|S854|"https://www.vesselfinder.com/vessels/details/9834741"|S1476|en:"DISNEY DESTINY, Passenger (Cruise) Ship - Details and current position - IMO 9834741 - VesselFinder"|S813|+2026-12-26T00:00:00Z/11
+Q76358629|P587|"311000934"|S854|"https://www.vesselfinder.com/vessels/details/9808986"|S1476|en:"DISNEY ADVENTURE, Passenger (Cruise) Ship - Details and current position - IMO 9808986 - VesselFinder"|S813|+2026-12-26T00:00:00Z/11
