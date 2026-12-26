@@ -161,6 +161,10 @@ December 2019), Dorado (10 March 2021), Shearwater (15 April 2021), Adak and Aqu
 2024), Sea Dog and Sea Dragon (29 May 2024) and Naushon (21 March 2025). Orcas and Wrangell had
 no item by name or hull number and are created.
 
+Assateague, Knight Island, Ocracoke, Chincoteague, Roanoke Island and Farallon: recorded as
+retired, date unknown, no later than 16 May 2025 (approved by you). The My Coast Guard article
+of that date marks the end of the class; it does not name these six.
+
 Starobilsk (ex-Drummond): the sources give no Coast Guard retirement date; left as is.
 
 **Merge:** Shearwater has two items, Q142210837 (patrol boat, used here) and Q113381009.
