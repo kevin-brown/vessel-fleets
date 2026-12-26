@@ -19,6 +19,10 @@ Gannet and Cochito (date unknown, in Uruguay's navy from 1 September 2022), Blue
 Not yet sourced, from the Wikipedia class table: Chinook, Ahi, Kittiwake, Tarpon, Cormorant
 and Brant.
 
+Also in the follow-up: 11 lengths from the 2011 cutter guide, 3 MMSIs seen on VesselFinder, and
+56 commissioning dates and 1 length from Flynn, *Small Cutters and Patrol Boats 1915-2012*.
+42 ships in the new pull were not touched by batch 92005. Unsourced leads are in wikipedia_leads.md.
+
 ## The batch that ran (description)
 
 **Run it once only**: a second run would create the new items again.
