@@ -130,7 +130,7 @@ Owner is left out: most ships lack it, and class registers generally do not sett
 
 ### RINA (1 ships)
 
-[Leonardo Info](https://leonardoinfo.rina.org/). Not on the allowed network list, so not tested.
+[Leonardo Info](https://leonardoinfo.rina.org/). Could not be connected to from this session, so try it in a browser.
 
 | Ship | IMO | Missing |
 |---|---|---|
@@ -138,7 +138,7 @@ Owner is left out: most ships lack it, and class registers generally do not sett
 
 ### Not in the IACS file (2 ships)
 
-Possibly [CR Classification Society](https://www.crclass.org/), which is not an IACS member. Not on the allowed network list, so not tested.
+Possibly [CR Classification Society](https://www.crclass.org/), which is not an IACS member. Its [classed vessel search](https://www.crclass.org/classed-vessels/) is embedded from ap.crclass.org, not searched yet.
 
 | Ship | IMO | Missing |
 |---|---|---|
