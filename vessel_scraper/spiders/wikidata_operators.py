@@ -249,8 +249,9 @@ class WikidataONESpider(WikidataOperatorSpider):
 class WikidataEvergreenSpider(WikidataOperatorSpider):
     name = "wikidata_evergreen"
     default_operator = "Evergreen"
-    # Evergreen Marine, and a second item for Evergreen Marine Corp. (Taiwan).
-    default_entity_qids = ("Q706946", "Q131882719")
+    # Evergreen Marine, a second item for Evergreen Marine Corp. (Taiwan), and
+    # its Italian line Italia Marittima.
+    default_entity_qids = ("Q706946", "Q131882719", "Q1675041")
     require_imo = True
     default_fleet_slug = "evergreen"
 
@@ -458,10 +459,8 @@ class WikidataFjord1Spider(WikidataOperatorSpider):
 class WikidataLakeCarriersSpider(WikidataOperatorSpider):
     """The US-flag Great Lakes fleets of the Lake Carriers' Association.
 
-    One fleet for all member companies, rather than many small ones. Andrie,
-    Central Marine Logistics, Inland Lakes Management, Interlake Logistics
-    Solutions, Soo Locks Boat Tours, Port City Marine Services and Soo Marine
-    Supply have no Wikidata item found yet; add theirs here once they do.
+    One fleet for all member companies, rather than many small ones. Only
+    active ships are listed.
     """
 
     name = "wikidata_lake_carriers"
@@ -472,6 +471,20 @@ class WikidataLakeCarriersSpider(WikidataOperatorSpider):
         "Q25326998",  # Interlake Steamship Company
         "Q108619379",  # Lake Michigan Carferry Service
         "Q85812730",  # VanEnkevort Tug & Barge
+        "Q108919209",  # Interlake Maritime Services (Interlake Logistics Solutions)
+        "Q143114608",  # Andrie
+        "Q143114609",  # Central Marine Logistics
+        "Q143114610",  # Inland Lakes Management
+        "Q143114612",  # Port City Marine Services
+        "Q143114613",  # Original Soo Locks Boat Tours
+        "Q143114614",  # Soo Marine Supply
     )
     default_instance_of = WATERCRAFT_CLASSES  # tour boats have no IMO number
     default_fleet_slug = "lake_carriers"
+    # Only active ships: these are in long-term lay-up (checked December 2026).
+    exclude_ship_qids = (
+        "Q48816544",  # John Sherwin, since 1981
+        "Q52295417",  # Edward L. Ryerson, since 2009
+        "Q52295307",  # Cason J. Callaway, since 2023
+        "Q83599506",  # Philip R. Clarke, since January 2025
+    )
