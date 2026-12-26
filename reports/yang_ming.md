@@ -35,7 +35,6 @@ I have not checked that each source below holds a particular ship's data.
 Class societies come from IACS's [Vessels in Class](https://iacs.org.uk/membership/vessels-in-class) file of 17 December 2026. It covers 100 of the 102 ships.
 Owner is left out: most ships lack it, and class registers generally do not settle it.
 
-
 ### American Bureau of Shipping (42 ships)
 
 [ABS Record](https://absrecord.eagle.org/). Searches by IMO number, but requires agreeing to its terms of use first, so I have not searched it.
