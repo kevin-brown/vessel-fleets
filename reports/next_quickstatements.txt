@@ -4384,6 +4384,15 @@ Q83632048|P1093|18438|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fl
 -STATEMENT|Q83632048$E6461FC9-C86D-4BA6-B6DF-4422394C63CC
 Q83632048|P729|+1996-04-09T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9129586/mont-ventoux"|S1476|en:"CMA CGM Group fleet: Mont Ventoux"|S813|+2026-12-26T00:00:00Z/11
 Q83632048|P571|+1996-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9129586/mont-ventoux"|S1476|en:"CMA CGM Group fleet: Mont Ventoux"|S813|+2026-12-26T00:00:00Z/11
+Q83632048|P8047|Q778|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: MONT VENTOUX (IMO 9129586), register number 42016W"|S813|+2026-12-26T00:00:00Z/11
+Q83632048|P571|+1996-04-01T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: MONT VENTOUX (IMO 9129586), register number 42016W"|S813|+2026-12-26T00:00:00Z/11
+Q83632048|P2043|183.1U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: MONT VENTOUX (IMO 9129586), register number 42016W"|S813|+2026-12-26T00:00:00Z/11
+Q83632048|P2261|25.2U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: MONT VENTOUX (IMO 9129586), register number 42016W"|S813|+2026-12-26T00:00:00Z/11
+Q83632048|P2262|7.8U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: MONT VENTOUX (IMO 9129586), register number 42016W"|S813|+2026-12-26T00:00:00Z/11
+Q83632048|P1093|18438|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: MONT VENTOUX (IMO 9129586), register number 42016W"|S813|+2026-12-26T00:00:00Z/11
+Q83632048|P2317|"C6FG6"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: MONT VENTOUX (IMO 9129586), register number 42016W"|S813|+2026-12-26T00:00:00Z/11
+Q83632048|P532|Q2467|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: MONT VENTOUX (IMO 9129586), register number 42016W"|S813|+2026-12-26T00:00:00Z/11
+Q83632048|P127|Q1023867|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: MONT VENTOUX (IMO 9129586), register number 42016W"|S813|+2026-12-26T00:00:00Z/11
 Q86059392|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9400069/cma-cgm-xiamen"|S1476|en:"CMA CGM Group fleet: CMA CGM Xiamen"|S813|+2026-12-26T00:00:00Z/11
 Q86059392|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9400069/cma-cgm-xiamen"|S1476|en:"CMA CGM Group fleet: CMA CGM Xiamen"|S813|+2026-12-26T00:00:00Z/11
 Q86059392|P2317|"9HA4648"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9400069/cma-cgm-xiamen"|S1476|en:"CMA CGM Group fleet: CMA CGM Xiamen"|S813|+2026-12-26T00:00:00Z/11
@@ -5761,6 +5770,16 @@ LAST|P2262|16U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/flee
 LAST|P1093|155503|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1021051/cma-cgm-monte-cristo"|S1476|en:"CMA CGM Group fleet: CMA CGM Monte Cristo"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2317|"9HA6402"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM MONTE CRISTO, call sign 9HA6402 (updated 2 March 2026)"|S577|+2026-03-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"249840000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM MONTE CRISTO, call sign 9HA6402 (updated 2 March 2026)"|S577|+2026-03-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q233|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM MONTE CRISTO (IMO 1021051), register number 43789Y"|S813|+2026-12-26T00:00:00Z/11
+LAST|P571|+2026-01-21T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM MONTE CRISTO (IMO 1021051), register number 43789Y"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|366U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM MONTE CRISTO (IMO 1021051), register number 43789Y"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|51U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM MONTE CRISTO (IMO 1021051), register number 43789Y"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|16U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM MONTE CRISTO (IMO 1021051), register number 43789Y"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|155503|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM MONTE CRISTO (IMO 1021051), register number 43789Y"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"C16K-16"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM MONTE CRISTO (IMO 1021051), register number 43789Y"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9HA6402"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM MONTE CRISTO (IMO 1021051), register number 43789Y"|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM MONTE CRISTO (IMO 1021051), register number 43789Y"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q5210936|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM MONTE CRISTO (IMO 1021051), register number 43789Y"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Atlantic"
 LAST|Den|"container ship"
@@ -6026,6 +6045,16 @@ LAST|P2261|51U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/flee
 LAST|P1093|155965|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9997012/cma-cgm-esmeralda"|S1476|en:"CMA CGM Group fleet: CMA CGM Esmeralda"|S813|+2026-12-26T00:00:00Z/11
 LAST|P729|+2026-04-22T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9997012/cma-cgm-esmeralda"|S1476|en:"CMA CGM Group fleet: CMA CGM Esmeralda"|S813|+2026-12-26T00:00:00Z/11
 LAST|P176|Q81472|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9997012/cma-cgm-esmeralda"|S1476|en:"CMA CGM Group fleet: CMA CGM Esmeralda"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q233|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM ESMERALDA (IMO 9997012), register number 44655Q"|S813|+2026-12-26T00:00:00Z/11
+LAST|P571|+2026-04-22T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM ESMERALDA (IMO 9997012), register number 44655Q"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|366U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM ESMERALDA (IMO 9997012), register number 44655Q"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|51U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM ESMERALDA (IMO 9997012), register number 44655Q"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|16U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM ESMERALDA (IMO 9997012), register number 44655Q"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|155965|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM ESMERALDA (IMO 9997012), register number 44655Q"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"H2794"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM ESMERALDA (IMO 9997012), register number 44655Q"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9HA6512"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM ESMERALDA (IMO 9997012), register number 44655Q"|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM ESMERALDA (IMO 9997012), register number 44655Q"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q81472|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM ESMERALDA (IMO 9997012), register number 44655Q"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Escurial"
 LAST|Den|"container ship"
@@ -6139,6 +6168,16 @@ LAST|P2261|51U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/flee
 LAST|P1093|155768|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9997000/cma-cgm-carmen"|S1476|en:"CMA CGM Group fleet: CMA CGM Carmen"|S813|+2026-12-26T00:00:00Z/11
 LAST|P729|+2026-03-16T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9997000/cma-cgm-carmen"|S1476|en:"CMA CGM Group fleet: CMA CGM Carmen"|S813|+2026-12-26T00:00:00Z/11
 LAST|P176|Q81472|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9997000/cma-cgm-carmen"|S1476|en:"CMA CGM Group fleet: CMA CGM Carmen"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q233|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CARMEN (IMO 9997000), register number 44654P"|S813|+2026-12-26T00:00:00Z/11
+LAST|P571|+2026-03-16T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CARMEN (IMO 9997000), register number 44654P"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|366U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CARMEN (IMO 9997000), register number 44654P"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|51U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CARMEN (IMO 9997000), register number 44654P"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|16U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CARMEN (IMO 9997000), register number 44654P"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|155768|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CARMEN (IMO 9997000), register number 44654P"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"H2793"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CARMEN (IMO 9997000), register number 44654P"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9HA6486"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CARMEN (IMO 9997000), register number 44654P"|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CARMEN (IMO 9997000), register number 44654P"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q81472|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CARMEN (IMO 9997000), register number 44654P"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Byblos"
 LAST|Den|"container ship"
@@ -6155,6 +6194,16 @@ LAST|P2261|42.8U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fl
 LAST|P1093|74739|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9977725/cma-cgm-byblos"|S1476|en:"CMA CGM Group fleet: CMA CGM Byblos"|S813|+2026-12-26T00:00:00Z/11
 LAST|P729|+2025-05-16T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9977725/cma-cgm-byblos"|S1476|en:"CMA CGM Group fleet: CMA CGM Byblos"|S813|+2026-12-26T00:00:00Z/11
 LAST|P176|Q489251|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9977725/cma-cgm-byblos"|S1476|en:"CMA CGM Group fleet: CMA CGM Byblos"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q142|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM BYBLOS (IMO 9977725), register number 43108J"|S813|+2026-12-26T00:00:00Z/11
+LAST|P571|+2025-05-16T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM BYBLOS (IMO 9977725), register number 43108J"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|42.8U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM BYBLOS (IMO 9977725), register number 43108J"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|14.5U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM BYBLOS (IMO 9977725), register number 43108J"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|74739|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM BYBLOS (IMO 9977725), register number 43108J"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"8192"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM BYBLOS (IMO 9977725), register number 43108J"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"FNYK"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM BYBLOS (IMO 9977725), register number 43108J"|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q23482|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM BYBLOS (IMO 9977725), register number 43108J"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q489251|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM BYBLOS (IMO 9977725), register number 43108J"|S813|+2026-12-26T00:00:00Z/11
+LAST|P127|Q1023867|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM BYBLOS (IMO 9977725), register number 43108J"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Buzios"
 LAST|Den|"container ship"
@@ -6292,6 +6341,16 @@ LAST|P2043|240U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fle
 LAST|P2261|42.8U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9926207/cma-cgm-baikal"|S1476|en:"CMA CGM Group fleet: CMA CGM Baikal"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|60284|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9926207/cma-cgm-baikal"|S1476|en:"CMA CGM Group fleet: CMA CGM Baikal"|S813|+2026-12-26T00:00:00Z/11
 LAST|P729|+2024-05-13T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9926207/cma-cgm-baikal"|S1476|en:"CMA CGM Group fleet: CMA CGM Baikal"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q233|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM BAIKAL (IMO 9926207), register number 47841D"|S813|+2026-12-26T00:00:00Z/11
+LAST|P571|+2024-05-13T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM BAIKAL (IMO 9926207), register number 47841D"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|240U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM BAIKAL (IMO 9926207), register number 47841D"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|42.8U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM BAIKAL (IMO 9926207), register number 47841D"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|14.56U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM BAIKAL (IMO 9926207), register number 47841D"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|60284|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM BAIKAL (IMO 9926207), register number 47841D"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"CV5900-04"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM BAIKAL (IMO 9926207), register number 47841D"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9HA5991"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM BAIKAL (IMO 9926207), register number 47841D"|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM BAIKAL (IMO 9926207), register number 47841D"|S813|+2026-12-26T00:00:00Z/11
+LAST|P127|Q1023867|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM BAIKAL (IMO 9926207), register number 47841D"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Bahia"
 LAST|Den|"container ship"
@@ -6415,6 +6474,14 @@ LAST|P2261|29.6U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fl
 LAST|P1093|32245|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9961336/cma-cgm-alhambra"|S1476|en:"CMA CGM Group fleet: CMA CGM Alhambra"|S813|+2026-12-26T00:00:00Z/11
 LAST|P729|+2024-08-22T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9961336/cma-cgm-alhambra"|S1476|en:"CMA CGM Group fleet: CMA CGM Alhambra"|S813|+2026-12-26T00:00:00Z/11
 LAST|P176|Q626585|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9961336/cma-cgm-alhambra"|S1476|en:"CMA CGM Group fleet: CMA CGM Alhambra"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q233|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM ALHAMBRA (IMO 9961336), register number 42230E"|S813|+2026-12-26T00:00:00Z/11
+LAST|P571|+2024-08-22T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM ALHAMBRA (IMO 9961336), register number 42230E"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|204.29U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM ALHAMBRA (IMO 9961336), register number 42230E"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|29.6U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM ALHAMBRA (IMO 9961336), register number 42230E"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|10U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM ALHAMBRA (IMO 9961336), register number 42230E"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|32245|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM ALHAMBRA (IMO 9961336), register number 42230E"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"4220"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM ALHAMBRA (IMO 9961336), register number 42230E"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q626585|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM ALHAMBRA (IMO 9961336), register number 42230E"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Alceste"
 LAST|Den|"container ship"
@@ -6704,6 +6771,16 @@ LAST|P2261|51U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/flee
 LAST|P1093|129503|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938274/cma-cgm-sao-paulo"|S1476|en:"CMA CGM Group fleet: CMA CGM Sao Paulo"|S813|+2026-12-26T00:00:00Z/11
 LAST|P729|+2024-05-23T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938274/cma-cgm-sao-paulo"|S1476|en:"CMA CGM Group fleet: CMA CGM Sao Paulo"|S813|+2026-12-26T00:00:00Z/11
 LAST|P176|Q15411288|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938274/cma-cgm-sao-paulo"|S1476|en:"CMA CGM Group fleet: CMA CGM Sao Paulo"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q233|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM SAO PAULO (IMO 9938274), register number 41308C"|S813|+2026-12-26T00:00:00Z/11
+LAST|P571|+2024-05-23T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM SAO PAULO (IMO 9938274), register number 41308C"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|336U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM SAO PAULO (IMO 9938274), register number 41308C"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|51U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM SAO PAULO (IMO 9938274), register number 41308C"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|15.5U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM SAO PAULO (IMO 9938274), register number 41308C"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|129503|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM SAO PAULO (IMO 9938274), register number 41308C"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"H1842A"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM SAO PAULO (IMO 9938274), register number 41308C"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9HA5981"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM SAO PAULO (IMO 9938274), register number 41308C"|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM SAO PAULO (IMO 9938274), register number 41308C"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q15411288|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM SAO PAULO (IMO 9938274), register number 41308C"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Rhone"
 LAST|Den|"container ship"
@@ -6870,6 +6947,16 @@ LAST|P2261|51U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/flee
 LAST|P1093|129503|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938262/cma-cgm-paraty"|S1476|en:"CMA CGM Group fleet: CMA CGM Paraty"|S813|+2026-12-26T00:00:00Z/11
 LAST|P729|+2024-04-09T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938262/cma-cgm-paraty"|S1476|en:"CMA CGM Group fleet: CMA CGM Paraty"|S813|+2026-12-26T00:00:00Z/11
 LAST|P176|Q15411288|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938262/cma-cgm-paraty"|S1476|en:"CMA CGM Group fleet: CMA CGM Paraty"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q233|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM PARATY (IMO 9938262), register number 41307B"|S813|+2026-12-26T00:00:00Z/11
+LAST|P571|+2024-04-09T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM PARATY (IMO 9938262), register number 41307B"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|336U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM PARATY (IMO 9938262), register number 41307B"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|51U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM PARATY (IMO 9938262), register number 41307B"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|15.5U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM PARATY (IMO 9938262), register number 41307B"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|129503|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM PARATY (IMO 9938262), register number 41307B"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"H1841A"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM PARATY (IMO 9938262), register number 41307B"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9HA5980"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM PARATY (IMO 9938262), register number 41307B"|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM PARATY (IMO 9938262), register number 41307B"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q15411288|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM PARATY (IMO 9938262), register number 41307B"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Palmyre"
 LAST|Den|"container ship"
@@ -6901,6 +6988,16 @@ LAST|P2043|255U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fle
 LAST|P2261|40U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938406/cma-cgm-ouvea"|S1476|en:"CMA CGM Group fleet: CMA CGM Ouvea"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|59052|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938406/cma-cgm-ouvea"|S1476|en:"CMA CGM Group fleet: CMA CGM Ouvea"|S813|+2026-12-26T00:00:00Z/11
 LAST|P729|+2025-01-20T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938406/cma-cgm-ouvea"|S1476|en:"CMA CGM Group fleet: CMA CGM Ouvea"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q233|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM OUVEA (IMO 9938406), register number 41512Y"|S813|+2026-12-26T00:00:00Z/11
+LAST|P571|+2025-01-20T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM OUVEA (IMO 9938406), register number 41512Y"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|255U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM OUVEA (IMO 9938406), register number 41512Y"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|40U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM OUVEA (IMO 9938406), register number 41512Y"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|14U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM OUVEA (IMO 9938406), register number 41512Y"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|59052|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM OUVEA (IMO 9938406), register number 41512Y"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"CV55H-9"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM OUVEA (IMO 9938406), register number 41512Y"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9HA6200"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM OUVEA (IMO 9938406), register number 41512Y"|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM OUVEA (IMO 9938406), register number 41512Y"|S813|+2026-12-26T00:00:00Z/11
+LAST|P127|Q1023867|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM OUVEA (IMO 9938406), register number 41512Y"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Osmium"
 LAST|Den|"container ship"
