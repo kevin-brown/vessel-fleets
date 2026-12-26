@@ -239,3 +239,51 @@ Q105767025|P2790|24217|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"
 Q105767025|P2261|32.2U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"Bureau Veritas Register: Ionikos (IMO 9397614)"|S813|+2026-12-26T00:00:00Z/11
 Q84262229|P617|"S438"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"Bureau Veritas Register: Maliakos (IMO 9464247)"|S813|+2026-12-26T00:00:00Z/11
 Q84262229|P2261|32.2U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"Bureau Veritas Register: Maliakos (IMO 9464247)"|S813|+2026-12-26T00:00:00Z/11
+Q143116177|P532|Q12919|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Acastos (IMO 9973004)"|S813|+2026-12-26T00:00:00Z/11
+Q143116177|P176|Q626585|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Acastos (IMO 9973004)"|S813|+2026-12-26T00:00:00Z/11
+Q143116177|P617|"4243"|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Acastos (IMO 9973004)"|S813|+2026-12-26T00:00:00Z/11
+Q143116177|P571|+2024-06-25T00:00:00Z/11|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Acastos (IMO 9973004)"|S813|+2026-12-26T00:00:00Z/11
+Q143116177|P1093|29914|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Acastos (IMO 9973004)"|S813|+2026-12-26T00:00:00Z/11
+Q143116177|P2790|13387|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Acastos (IMO 9973004)"|S813|+2026-12-26T00:00:00Z/11
+Q143116177|P4519|40979U191118|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Acastos (IMO 9973004)"|S813|+2026-12-26T00:00:00Z/11
+Q143116177|P2043|185.97U11573|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Acastos (IMO 9973004)"|S813|+2026-12-26T00:00:00Z/11
+Q143116177|P2261|35U11573|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Acastos (IMO 9973004)"|S813|+2026-12-26T00:00:00Z/11
+Q143116099|P532|Q3748|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Cat Lai Express (IMO 9555230)"|S813|+2026-12-26T00:00:00Z/11
+Q143116099|P176|Q107072485|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Cat Lai Express (IMO 9555230)"|S813|+2026-12-26T00:00:00Z/11
+Q143116099|P617|"YZJ2015-2076"|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Cat Lai Express (IMO 9555230)"|S813|+2026-12-26T00:00:00Z/11
+Q143116099|P571|+2023-01-03T00:00:00Z/11|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Cat Lai Express (IMO 9555230)"|S813|+2026-12-26T00:00:00Z/11
+Q143116099|P2790|8093|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Cat Lai Express (IMO 9555230)"|S813|+2026-12-26T00:00:00Z/11
+Q143116099|P4519|24476.7U191118|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Cat Lai Express (IMO 9555230)"|S813|+2026-12-26T00:00:00Z/11
+Q143116099|P2043|171.9U11573|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Cat Lai Express (IMO 9555230)"|S813|+2026-12-26T00:00:00Z/11
+Q143116099|P2261|28.4U11573|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Cat Lai Express (IMO 9555230)"|S813|+2026-12-26T00:00:00Z/11
+Q143116231|P532|Q3748|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Green Bay (IMO 9983437)"|S813|+2026-12-26T00:00:00Z/11
+Q143116231|P176|Q13403563|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Green Bay (IMO 9983437)"|S813|+2026-12-26T00:00:00Z/11
+Q143116231|P617|"MW465-5"|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Green Bay (IMO 9983437)"|S813|+2026-12-26T00:00:00Z/11
+Q143116231|P571|+2024-04-08T00:00:00Z/11|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Green Bay (IMO 9983437)"|S813|+2026-12-26T00:00:00Z/11
+Q143116231|P1093|29796|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Green Bay (IMO 9983437)"|S813|+2026-12-26T00:00:00Z/11
+Q143116231|P2790|11799|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Green Bay (IMO 9983437)"|S813|+2026-12-26T00:00:00Z/11
+Q143116231|P4519|37282.8U191118|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Green Bay (IMO 9983437)"|S813|+2026-12-26T00:00:00Z/11
+Q143116231|P2043|185.9U11573|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Green Bay (IMO 9983437)"|S813|+2026-12-26T00:00:00Z/11
+Q143116231|P2261|35.2U11573|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Green Bay (IMO 9983437)"|S813|+2026-12-26T00:00:00Z/11
+Q143116241|P532|Q12919|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Irenes Rule (IMO 9953561)"|S813|+2026-12-26T00:00:00Z/11
+Q143116241|P176|Q626585|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Irenes Rule (IMO 9953561)"|S813|+2026-12-26T00:00:00Z/11
+Q143116241|P617|"4194"|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Irenes Rule (IMO 9953561)"|S813|+2026-12-26T00:00:00Z/11
+Q143116241|P571|+2023-05-10T00:00:00Z/11|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Irenes Rule (IMO 9953561)"|S813|+2026-12-26T00:00:00Z/11
+Q143116241|P1093|29829|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Irenes Rule (IMO 9953561)"|S813|+2026-12-26T00:00:00Z/11
+Q143116241|P2790|12606|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Irenes Rule (IMO 9953561)"|S813|+2026-12-26T00:00:00Z/11
+Q143116241|P4519|38605U191118|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Irenes Rule (IMO 9953561)"|S813|+2026-12-26T00:00:00Z/11
+Q143116241|P2043|185.97U11573|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Irenes Rule (IMO 9953561)"|S813|+2026-12-26T00:00:00Z/11
+Q143116241|P2261|35U11573|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Irenes Rule (IMO 9953561)"|S813|+2026-12-26T00:00:00Z/11
+Q143116243|P532|Q185632|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Irenes Wisdom (IMO 9953391)"|S813|+2026-12-26T00:00:00Z/11
+Q143116243|P176|Q626585|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Irenes Wisdom (IMO 9953391)"|S813|+2026-12-26T00:00:00Z/11
+Q143116243|P617|"4193"|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Irenes Wisdom (IMO 9953391)"|S813|+2026-12-26T00:00:00Z/11
+Q143116243|P571|+2023-01-31T00:00:00Z/11|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Irenes Wisdom (IMO 9953391)"|S813|+2026-12-26T00:00:00Z/11
+Q143116243|P1093|29829|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Irenes Wisdom (IMO 9953391)"|S813|+2026-12-26T00:00:00Z/11
+Q143116243|P2790|12606|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Irenes Wisdom (IMO 9953391)"|S813|+2026-12-26T00:00:00Z/11
+Q143116243|P4519|38605U191118|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Irenes Wisdom (IMO 9953391)"|S813|+2026-12-26T00:00:00Z/11
+Q143116243|P2043|185.97U11573|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Irenes Wisdom (IMO 9953391)"|S813|+2026-12-26T00:00:00Z/11
+Q143116243|P2261|35U11573|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Irenes Wisdom (IMO 9953391)"|S813|+2026-12-26T00:00:00Z/11
+Q143116099|P8047|Q334|P582|+2024-08-23T00:00:00Z/11|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Cat Lai Express (IMO 9555230)"|S813|+2026-12-26T00:00:00Z/11
+Q143116099|P8047|Q1014|P580|+2024-08-23T00:00:00Z/11|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Cat Lai Express (IMO 9555230)"|S813|+2026-12-26T00:00:00Z/11
+Q143116243|P8047|Q709|P582|+2026-02-07T00:00:00Z/11|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Irenes Wisdom (IMO 9953391)"|S813|+2026-12-26T00:00:00Z/11
+Q143116243|P8047|Q229|P580|+2026-02-07T00:00:00Z/11|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Irenes Wisdom (IMO 9953391)"|S813|+2026-12-26T00:00:00Z/11
