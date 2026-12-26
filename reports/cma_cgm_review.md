@@ -13,7 +13,7 @@ Covers CMA CGM, APL and Mercosul Line ships. Batches 92018, 92019 and 92023 have
 - **Removals:** 539 unsourced statements that a sourced fact contradicts (104 flags, 126 call signs, 85 ports of registry, 44 MMSI numbers, 12 operators, 29 gross tonnages, 15 lengths, 5 official names, 15 draughts, 2 yard numbers).
 - **Ranks:** none are set or changed.
 
-The new Bureau Veritas batch has 1171 commands for 119 ships, including 31 removals of unsourced values. It passes lint, but was not previewed because the Wikidata API is rate limiting.
+The new Bureau Veritas batch has 1255 commands for 127 ships, including 35 removals of unsourced values. It passes lint, but was not previewed because the Wikidata API is rate limiting.
 
 ## Check before running
 
@@ -57,51 +57,26 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 
 ## What is still missing
 
-234 of the 409 ships are missing something or rest on a single weak source.
+232 of the 409 ships are missing something or rest on a single weak source.
 
 | Missing | Ships | Where to look |
 |---|---|---|
 | Operator | 2 | CMA CGM releases and [fleet pages](https://www.cma-cgm.com); Equasis company history; charter lists from Seaspan, Costamare, Danaos, Global Ship Lease, MPC and Euroseas |
-| Build date | 25 | Class register (see the lists below); Equasis |
+| Build date | 20 | Class register (see the lists below); Equasis |
 | Beam | 1 | Class register |
 | Gross tonnage | 1 | Class register; Equasis |
-| Yard number | 55 | Class register; shipbuilder releases |
+| Yard number | 49 | Class register; shipbuilder releases |
 | Builder | 60 | Class register; shipbuilder releases |
-| Home port | 28 | Class register; EU MRV |
+| Home port | 27 | Class register; EU MRV |
 | Official name | 2 | Equasis; class register |
 | MMSI | 78 | Equasis; [IMO GISIS](https://gisis.imo.org) |
-| Owner (not listed per ship) | 234 | Equasis registered owner. Most of these ships are chartered, and leasing companies are not added |
+| Owner (not listed per ship) | 230 | Equasis registered owner. Most of these ships are chartered, and leasing companies are not added |
 
-**Needs a second source:** operator for 91 ships (EU MRV only), flag for 0 (EU MRV or Coast Guard only), size and build year for 5 (Coast Guard only). The same places apply.
+**Needs a second source:** operator for 91 ships (EU MRV only), flag for 0 (EU MRV or Coast Guard only), size and build year for 3 (Coast Guard only). The same places apply.
 
 ### Ships to look up in a class register
 
-38 ships, grouped by the society in the [IACS vessels-in-class file](https://iacs.org.uk/membership/vessels-in-class) of 17 December 2026. Each group is in priority order: flag, then call sign, then the number of facts missing. Search by IMO number. A register will not settle operator or MMSI.
-
-#### Bureau Veritas (18)
-
-[BV fleet search](https://marine-offshore.bureauveritas.com/bv-fleet). These are ships the lookup has not reached yet, mostly because BV returned server errors
-
-| Ship | IMO | Missing | Second source for | Also classed with |
-|---|---|---|---|---|
-| CMA CGM Baalbeck | 9977713 | MMSI, build date, yard no., home port | – | – |
-| CMA CGM Buzios | 9938250 | MMSI, build date, yard no., home port | – | – |
-| CMA CGM Lorenzaccio | 1021104 | build date, yard no., builder, home port | – | – |
-| CMA CGM Pointe du Piton | 9975234 | MMSI, build date, yard no., home port | – | – |
-| CMA CGM Grand Palais | 9987225 | build date, yard no., home port | – | – |
-| CMA CGM Hermes | 9882499 | build date, yard no. | – | – |
-| CMA Cgm Lapis | 9386495 | operator, build date | – | – |
-| CMA Cgm Pegasus | 9399210 | build date, yard no. | operator, size and build year | – |
-| CMA CGM Cedrus | 9938121 | yard no. | – | – |
-| Cma Cgm La Scala | 9450612 | yard no. | – | – |
-| CMA CGM Otello | 9299628 | yard no. | – | – |
-| CMA CGM Sahara | 9220861 | yard no. | – | – |
-| CMA CGM Spirit | 9372860 | build date | operator | – |
-| CMA CGM Sydney | 9315953 | build date | operator | – |
-| CMA CGM Tarragona | 9471214 | build date | operator | – |
-| CMA CGM Titan | 9399222 | yard no. | operator, size and build year | – |
-| CMA CGM Tosca | 9299783 | yard no. | – | – |
-| CMA CGM Laperouse | 9454412 | – | size and build year | – |
+30 ships, grouped by the society in the [IACS vessels-in-class file](https://iacs.org.uk/membership/vessels-in-class) of 17 December 2026. Each group is in priority order: flag, then call sign, then the number of facts missing. Search by IMO number. A register will not settle operator or MMSI.
 
 #### Lloyd's Register (18)
 
@@ -128,6 +103,23 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 | CMA CGM Argentina | 9839909 | build date | operator | – |
 | CMA CGM Longoni | 9673654 | builder | – | – |
 
+#### Bureau Veritas (10)
+
+[BV fleet search](https://marine-offshore.bureauveritas.com/bv-fleet). These are ships the lookup has not reached yet, mostly because BV returned server errors
+
+| Ship | IMO | Missing | Second source for | Also classed with |
+|---|---|---|---|---|
+| CMA CGM Baalbeck | 9977713 | MMSI, build date, yard no., home port | – | – |
+| CMA CGM Buzios | 9938250 | MMSI, build date, yard no., home port | – | – |
+| CMA CGM Lorenzaccio | 1021104 | build date, yard no., builder, home port | – | – |
+| CMA CGM Hermes | 9882499 | build date, yard no. | – | – |
+| CMA Cgm Lapis | 9386495 | operator, build date | – | – |
+| CMA CGM Otello | 9299628 | yard no. | – | – |
+| CMA CGM Sahara | 9220861 | yard no. | – | – |
+| CMA CGM Tarragona | 9471214 | build date | operator | – |
+| CMA CGM Tosca | 9299783 | yard no. | – | – |
+| CMA CGM Laperouse | 9454412 | – | size and build year | – |
+
 #### Not listed by IACS (2)
 
 Equasis names the class
@@ -139,7 +131,7 @@ Equasis names the class
 
 ### Ships that need another source
 
-196 ships where only the operator or MMSI is open, or whose class record is already used.
+202 ships where only the operator or MMSI is open, or whose class record is already used.
 
 | Ship | IMO | Missing | Second source for |
 |---|---|---|---|
@@ -192,6 +184,7 @@ Equasis names the class
 | CMA CGM Fort Saint Charles | 9809849 | builder | – |
 | CMA CGM Francoise Sagan | 9356696 | yard no. | operator |
 | CMA CGM Gold | 9996783 | MMSI | – |
+| CMA CGM Grand Palais | 9987225 | home port | – |
 | CMA CGM Green | 9810915 | builder | – |
 | CMA CGM Harmony | 9952828 | MMSI | – |
 | CMA CGM Imagination | 9948231 | MMSI | – |
@@ -238,6 +231,7 @@ Equasis names the class
 | CMA CGM Petra | 9977701 | MMSI, home port | – |
 | CMA CGM Phoenix | 9597501 | tonnage, home port | operator |
 | CMA CGM Platon | 9362437 | yard no. | – |
+| CMA CGM Pointe du Piton | 9975234 | MMSI | – |
 | CMA CGM Pointe Percee | 9975258 | MMSI | – |
 | CMA CGM Pointe-Noire | 9975246 | MMSI | – |
 | CMA CGM Pregolia | 9745500 | builder | operator |
@@ -329,6 +323,7 @@ Equasis names the class
 | CMA CGM Navegantes | 9303780 | – | operator |
 | CMA CGM Nevada | 9471408 | – | operator |
 | CMA CGM Nouadhibou | 9376892 | – | operator |
+| CMA Cgm Pegasus | 9399210 | – | operator |
 | CMA CGM Pelleas | 9365788 | – | operator |
 | CMA CGM Platinum | 9996707 | – | operator |
 | CMA CGM Red | 9690107 | – | operator |
@@ -337,7 +332,10 @@ Equasis names the class
 | CMA CGM Savannah | 9348431 | – | operator |
 | CMA CGM Seine | 9987196 | – | operator |
 | CMA CGM Semarang | 9377133 | – | operator |
+| CMA CGM Spirit | 9372860 | – | operator |
 | CMA CGM Suez | 9312652 | – | operator |
+| CMA CGM Sydney | 9315953 | – | operator |
+| CMA CGM Titan | 9399222 | – | operator |
 | CMA CGM Yukon | 9732606 | – | operator |
 
 ## Values sourced on both sides
@@ -425,9 +423,12 @@ Both stay. Without dates or ranks the spider cannot tell which flag or name is c
 | 9722675 | Q83492904 | CMA CGM Niagara | draught | 14 | 12.5 |
 | 9365788 | Q83601901 | CMA CGM Pelleas | draught | 15 | 16.4 |
 | 9436379 | Q83638082 | CMA CGM Samson | draught | 14.65 | 14.95 |
+| 9372860 | Q83639072 | CMA CGM Spirit | draught | 10.1 | 12 |
+| 9399222 | Q83638036 | CMA CGM Titan | draught | 15 | 15.5 |
 | 9322358 | Q105764480 | CMA CGM Valencia | draught | 11 | 12.6 |
 | 9756092 | Q107073206 | CMA CGM White | draught | 8.3 | 9 |
 | 9400069 | Q86059392 | CMA CGM Xiamen | draught | 11.1 | 14.23 |
+| 9399210 | Q85980835 | CMA Cgm Pegasus | draught | 15 | 15.64 |
 | 9632038 | Q83490519 | APL Esplanade | gross tonnage | 151963 | 152350 |
 | 9632026 | Q83490438 | APL Fullerton | gross tonnage | 151963 | 168423 |
 | 9597549 | Q83641591 | APL Miami | gross tonnage | 109712 | 109699 |
@@ -485,7 +486,7 @@ CMA CGM runs about 700 ships, so this is not the whole fleet. Missing are many c
 | Ship | IMO | Question | Page |
 |---|---|---|---|
 
-### Would fill a gap (29)
+### Would fill a gap (26)
 
 Most gaps first. Each also gives a second source for the operator where that is needed.
 
@@ -508,20 +509,17 @@ Most gaps first. Each also gives a second source for the operator where that is 
 | CMA CGM Mendelssohn | 9449106 | builder | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9449106/cma-cgm-mendelssohn) |
 | CMA CGM Montreal | 9363417 | builder | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9363417/cma-cgm-montreal) |
 | CMA CGM Neva | 9745548 | builder | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9745548/cma-cgm-neva) |
-| CMA Cgm Pegasus | 9399210 | build date | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9399210/cma-cgm-pegasus) |
 | CMA CGM Phoenix | 9597501 | tonnage | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597501/cma-cgm-phoenix) |
 | CMA CGM Pregolia | 9745500 | builder | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9745500/cma-cgm-pregolia) |
 | CMA CGM Rodolphe | 9729075 | builder | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729075/cma-cgm-rodolphe) |
 | CMA CGM Samson | 9436379 | builder | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436379/cma-cgm-samson) |
-| CMA CGM Spirit | 9372860 | build date | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9372860/cma-cgm-spirit) |
-| CMA CGM Sydney | 9315953 | build date | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9315953/cma-cgm-sydney) |
 | CMA CGM Tarragona | 9471214 | build date | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9471214/cma-cgm-tarragona) |
 | CMA CGM White | 9756092 | builder | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9756092/cma-cgm-white) |
 | Edison | 9463011 | build date | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9463011/edison) |
 | Kuo Lin | 9796511 | builder | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9796511/kuo-lin) |
 | Kuo Long | 9796509 | builder | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9796509/kuo-long) |
 
-### Second source for the operator only (70)
+### Second source for the operator only (73)
 
 | Ship | IMO | Page |
 |---|---|---|
@@ -584,6 +582,7 @@ Most gaps first. Each also gives a second source for the operator where that is 
 | CMA CGM Navegantes | 9303780 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9303780/cma-cgm-navegantes) |
 | CMA CGM Nevada | 9471408 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9471408/cma-cgm-nevada) |
 | CMA CGM Nouadhibou | 9376892 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9376892/cma-cgm-nouadhibou) |
+| CMA Cgm Pegasus | 9399210 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9399210/cma-cgm-pegasus) |
 | CMA CGM Pelleas | 9365788 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9365788/cma-cgm-pelleas) |
 | CMA CGM Platinum | 9996707 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996707/cma-cgm-platinum) |
 | CMA CGM Red | 9690107 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9690107/cma-cgm-red) |
@@ -592,6 +591,8 @@ Most gaps first. Each also gives a second source for the operator where that is 
 | CMA CGM Savannah | 9348431 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9348431/cma-cgm-savannah) |
 | CMA CGM Seine | 9987196 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9987196/cma-cgm-seine) |
 | CMA CGM Semarang | 9377133 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9377133/cma-cgm-semarang) |
+| CMA CGM Spirit | 9372860 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9372860/cma-cgm-spirit) |
 | CMA CGM Suez | 9312652 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9312652/cma-cgm-suez) |
+| CMA CGM Sydney | 9315953 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9315953/cma-cgm-sydney) |
 | CMA CGM Titan | 9399222 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9399222/cma-cgm-titan) |
 | CMA CGM Yukon | 9732606 | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9732606/cma-cgm-yukon) |
