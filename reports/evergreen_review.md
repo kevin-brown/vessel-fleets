@@ -3,7 +3,7 @@
 ## Where things stand
 - Batches [91465](https://qs-dev.toolforge.org/batch/91465/) and
   [91689](https://qs-dev.toolforge.org/batch/91689/) ran.
-- Next batch: `next_quickstatements.txt` (2993 lines). Not yet run.
+- Next batch: `next_quickstatements.txt` (3058 lines). Not yet run.
 - The main source is now Evergreen Line's vessel particulars pages, which you pasted
   (https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp). They list 199 ships in
   14 classes, matching the overview's totals.
@@ -57,11 +57,12 @@ From ABS:
 - **Deadweight:** Ever Optima (33,503) and Outdo (33,512) against 32,500; Ever Command, Concert and
   Consist (about 22,380) against 21,500; Ever Echo (183,575 against 184,268).
 - **Gross tonnage:** Ever Echo (172,405 against 170,795).
-- **TEU:** Ever Bliss (2,926 against 2,881), Ever Brace (2,910 against 2,867).
+- **TEU:** Ever Bliss (2,926 against 2,881), Ever Brace (2,910 against 2,867), Ever Lovely (9,532 against
+  ABS's 8,488).
 - **Hull numbers:** the five 1,900-class ships (ABS S-975 to S-979; Evergreen 232 to 236).
 - **Build date:** Texas Triumph (22 and 23 September 2017).
 
-ABS's round "design TEU" (2,300, 2,400, 1,900, 14,000) is not cited where it is more than 1% from Evergreen's figure.
+ABS's round "design TEU" (2,300, 2,400, 1,900, 8,000, 14,000) is not cited where it is more than 1% from Evergreen's figure.
 Its cut-off lengths are cited on the fuller figure.
 
 ## Rounded figures merged
@@ -173,8 +174,8 @@ The US Coast Guard keeps old records, so Ever Fit and Fame have probably moved t
 Record pages (and Tampa Triumph's and Ever Favor's register pages) would settle it.
 
 ## Gaps after the next batch, by class register
-140 of 213 ships still lack something:
-Builder 107, Port 104, Call sign 23, Yard no. 16, MMSI 4.
+134 of 213 ships still lack something:
+Builder 103, Port 98, Call sign 17, Yard no. 16, MMSI 4.
 Registers, from the IACS file of 2026-12-17: ABS https://ww2.eagle.org, ClassNK
 https://www.classnk.or.jp, Lloyd's Register https://www.lr.org, DNV https://vesselregister.dnv.com.
 
@@ -282,7 +283,7 @@ Still without an MMSI (1): Ever Favor.
 | 3 | Green Celebrity | 9859923 | Port |
 | 3 | Green Clarity | 9859935 | Port |
 
-### ABS (38)
+### ABS (32)
 
 Only fields ABS shows are listed. It does not show MMSI: get that from ITU MARS
 (https://mmsapp.itu.int/mmsapp/ShipStation/list).
@@ -291,12 +292,7 @@ Still without an MMSI (2): Ever Fame, Ever Fit.
 
 | Priority | Ship | IMO | Missing |
 |---|---|---|---|
-| 3 | Ever Laurel | 9595474 | Call sign, Port, Builder |
-| 3 | Ever Leader | 9595503 | Call sign, Port, Builder |
-| 3 | Ever Legend | 9604093 | Call sign, Port, Builder |
-| 3 | Ever Lively | 9604134 | Call sign, Port, Builder |
 | 3 | Ever Eagle | 9241310 | Port, Builder |
-| 3 | Ever Ethic | 9241293 | Call sign, Port |
 | 3 | Ever Fair | 9850886 | Port, Builder |
 | 3 | Ever Fame | 9850800 | Port, Builder |
 | 3 | Ever Far | 9850862 | Port, Builder |
@@ -305,7 +301,6 @@ Still without an MMSI (2): Ever Fame, Ever Fit.
 | 3 | Ever Focus | 9850537 | Port, Builder |
 | 3 | Ever Front | 9850549 | Port, Builder |
 | 3 | Ever Golden | 9811012 | Port, Builder |
-| 3 | Ever Lovely | 9629110 | Call sign, Port |
 | 3 | Ever Lucent | 9629067 | Port, Builder |
 | 3 | Ever Magi | 9935222 | Port, Builder |
 | 3 | Taipei Triumph | 9737498 | Port, Builder |
