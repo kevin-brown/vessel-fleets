@@ -119,17 +119,6 @@ Owner is left out: most ships lack it, and class registers generally do not sett
 | YM Moderation | 9664897 | yard no. |
 | YM Movement | 9660011 | yard no., width |
 
-### Bureau Veritas (4 ships)
-
-[BV Fleet](https://marine-offshore.bureauveritas.com/bv-fleet). Automatic. All four were checked: the record gives flag, port, certificates and surveys, but none of the missing particulars.
-
-| Ship | IMO | Missing |
-|---|---|---|
-| YM Excellence | 9496616 | width |
-| YM Ideals | 9319129 | yard no. |
-| YM Immense | 9319131 | yard no. |
-| YM Willpower | 1019785 | builder, yard no., width, GT |
-
 ### RINA (1 ships)
 
 [Leonardo Info](https://leonardoinfo.rina.org/). Could not be connected to from this session, so try it in a browser.
