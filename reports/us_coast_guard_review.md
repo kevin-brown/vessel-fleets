@@ -153,6 +153,15 @@ The Decisive release calls them 418-ft national security cutters and 154-ft fast
 cutters. Added 127.4 m or 46.9 m to the cutters of those classes that had no length, including
 both items of each duplicate pair. These are class figures, not per-ship measurements.
 
+## Lengths from the fleet guides
+
+Nominal class lengths, matched by hull number, from the 2011 cutters guide and the 2024 boats
+guide (overall length). Boat type is inferred from the first two digits of the hull number
+(29, 45, 47, 49, 55). Left out: 25-ft and 33-ft boats, whose type the number does not settle.
+
+Confidence, Dauntless and Dependable are in commission, special status (2024 releases): laid
+up, not decommissioned, so no retirement date.
+
 ## From the cutter pages you sent
 
 Added service entry dates, lengths and two hull numbers. Lengths for the 270-ft and 210-ft

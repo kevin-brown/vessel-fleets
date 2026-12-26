@@ -1,7 +1,7 @@
 qid,name,hull,class,why,on_vesselfinder
 Q7866279,USCGC Valiant,,210-ft Reliance class,"in commission, special status (laid up) since June 2025; not decommissioned",no match
-Q7866053,USCGC Dauntless,,210-ft Reliance class,in service or retired not known,no match
-Q7866057,USCGC Dependable,,210-ft Reliance class,"on a July 2026 blog homeport list, not on the Atlantic Area page",no match
+Q7866053,USCGC Dauntless,,210-ft Reliance class,"in commission, special status since 2024 (heritage recognition ceremony release); laid up, not decommissioned",no match
+Q7866057,USCGC Dependable,,210-ft Reliance class,"in commission, special status since 2024 (heritage recognition ceremony release); laid up, not decommissioned",no match
 Q7866135,USCGC Manowar,,87-ft Marine Protector class,in service or retired not known,yes
 Q7866272,USCGC Tern,,87-ft Marine Protector class,in service or retired not known,yes
 Q18148683,USCGC Halibut,,87-ft Marine Protector class,in service or retired not known,yes
@@ -101,3 +101,4 @@ new,CG 33120,33120,boat,"only in PSIX, which keeps old records",not searched aga
 new,CG 33139,33139,boat,"only in PSIX, which keeps old records",not searched again
 new,CG 33142,33142,boat,"only in PSIX, which keeps old records",not searched again
 new,CG 47205,47205,boat,"only in PSIX, which keeps old records",not searched again
+Q7866042,USCGC Confidence,WMEC-619,210-ft Reliance class,"in commission, special status since 2024 (heritage recognition ceremony release); laid up, not decommissioned",no match
