@@ -4,26 +4,27 @@ Scope is the spider's: CMA CGM, APL and Mercosul Line.
 
 ## The batch: `next_quickstatements.txt`
 
-2598 commands:
+3374 commands:
 
-- **123 existing ships** get CMA CGM as operator.
-- **31 new items** are created for ships with no Wikidata item found by IMO number or name.
+- **131 existing ships** get CMA CGM as operator.
+- **32 new items** are created for ships with no Wikidata item found by IMO number or name.
 - **Ship details** are filled in where an item lacked them and a citable source had them (see below).
-- **265 statements are removed** where a sourced fact disagrees with an unsourced one: 56 ports of registry, 60 flags, 72 call signs, 29 MMSI numbers, 12 operators, 14 lengths, 10 gross tonnages, 4 official names, 4 draughts, 4 yard numbers. One of the flags is "Nazism" on CMA CGM Jacques Saadé (Q103459981).
+- **362 statements are removed** where a sourced fact disagrees with an unsourced one: 57 ports of registry, 99 flags, 121 call signs, 44 MMSI numbers, 12 operators, 10 lengths, 10 gross tonnages, 4 official names, 4 draughts, 1 yard numbers. One of the flags is "Nazism" on CMA CGM Jacques Saadé (Q103459981).
 - **Labels** replace "IMO 1234567" placeholders and old names, and the old names are kept as aliases.
 - **No ranks** are set. No preferred statement on these items was in the way, so none is changed.
 
-The preview changes the current flag of 50 existing ships and gives 17 ships a first one.
+The preview changes the current flag of 138 existing ships and gives 36 ships a first one.
 
-**Sources:** 1944 lines carry a reference. The rest create items, set labels, aliases and descriptions, or remove statements.
+**Sources:** 2386 lines carry a reference. The rest create items, set labels, aliases and descriptions, or remove statements.
 
-Lint passes with no errors. The preview shows no failing lines. It does report four items with two flags and no end date, which is expected from the rule below. It ran against item copies taken earlier on 25 December; a query showed none of the cached items had changed since.
+Lint passes with no errors. The preview shows no failing lines. It does report ten items with two flags and no end date, which is expected from the rule below. It ran against item copies taken on 25 and 26 December.
 
 ## How disagreements are handled
 
 - **Sourced** means a reference with a URL or "stated in". "Imported from Wikipedia" alone counts as unsourced.
 - **One side unsourced:** the unsourced statement is removed and the sourced value kept or added.
 - **Both sourced:** both stay, each with its source. See the table below.
+- **ITU dates:** ITU references carry the record's update date as publication date. Only a record from 2024 or later replaces an unsourced value. The detail-page references you sent have no date.
 - **Small differences** are not disagreements: under 0.5 m in length, 0.2 m in beam or draught, or a yard number that differs only by a yard prefix or leading zeros.
 - **Removed operators:** the 12 other operators (CPO, Reederei Nord, Columbia, Seatrade, Zeaborn) had no source. What replaces them rests on EU MRV, which names the ship manager. Check you are content with that.
 - **Removed flags:** 16 of them are replaced on a US Coast Guard record, which can lag.
@@ -41,6 +42,17 @@ The spider cannot tell which is current without dates or ranks. **For the flags 
 | 9365805 | Q83578120 | CMA CGM Ivanhoe | flag | Germany | Malta |
 | 9400291 | Q85981109 | Cosco Osaka | flag | Panama | Malta |
 | 9412830 | Q86059980 | Sunshine Bandama | flag | Panama | Malta |
+| 9434917 | Q83626683 | CMA CGM Manaus | call sign | VREX7 (older source) | ATDR2 (ITU) |
+| 9434905 | Q83627197 | CMA CGM Vitoria | flag | Hong Kong (older source) | India (ITU) |
+| 9434929 | Q83632381 | CMA CGM Vila Do Conde | call sign | VRFE9 (older source) | ATHJ2 (ITU) |
+| 9780653 | Q57313767 | CMA CGM Shakespeare | flag | Hong Kong (older source) | United Kingdom (ITU) |
+| 9374442 | Q15794504 | CMA CGM Pemba | flag | Marshall Islands (older source) | Malta (ITU) |
+| 9400069 | Q86059392 | CMA CGM Xiamen | flag | USA (older source) | Malta (ITU) |
+| 9299812 | Q83601791 | CMA CGM Norma | call sign | FMHQ (older source) | 9HA5346 (ITU) |
+| 9450600 | Q83631861 | CMA CGM Figaro | flag | France (older source) | Malta (ITU) |
+| 9331165 | Q83632276 | CMA CGM Verdi | flag | Liberia (older source) | Malta (ITU) |
+| 9331165 | Q83632276 | CMA CGM Verdi | call sign | D5JQ7 (older source) | 9HA5692 (ITU) |
+| 9694543 | Q83639128 | CMA CGM Kribi | call sign | V7GM4 (older source) | 9HA5373 (ITU) |
 | 9220861 | Q52350310 | Nicolas Delmas | official name | Nicolas Delmas | CMA CGM Sahara |
 | 9261906 | Q22248256 | CMA CGM Fort Ste Marie | official name | CMA CGM Fort St Marie | CMA CGM Fort Ste Marie |
 | 9323481 | Q83638316 | Hansa Limburg | official name | Hansa Limburg | CMA CGM Abidjan |
@@ -108,6 +120,14 @@ Sources are the DNV Vessel Register, US Coast Guard PSIX, EU MRV, ITU MARS, and 
 - **Bureau Veritas** was not used: its search needs a key from its own web page. Its ships rely on the Coast Guard and EU records.
 - **Builder:** yards without a clear Wikidata item are left out.
 
+## Added from the ITU lookup
+
+I searched Wikidata by IMO number for the unmatched ITU ships, and by name where that found nothing. 109 existing items now get flag, call sign, MMSI and name from ITU, 46 of them with new labels.
+
+- **Operator:** added for 6 that EU MRV 2025 lists under a CMA company (CMA CGM Spirit, CMA CGM Quest, CMA CGM Agatha, CMA CGM Shakespeare, CMA CGM Green, CMA CGM Argentina). A CMA CGM name on ITU does not show who operates a ship, so the rest get no operator.
+- **Not filled in:** build date, size, yard and tonnage for these ships. The counts under Ship details and Gaps do not include them.
+- **CMA CGM Mexico** (Q104379728) is matched by name and EU MRV, as ITU gives no IMO number.
+
 ## Judgement calls
 
 - **ABS timeline dates:** flag changes are dated from the ABS vessel timeline. Where it shows a ship's only flag, or an entry dated before the ship was built, I added no date, since that looks like the date the record was made.
@@ -118,7 +138,7 @@ Sources are the DNV Vessel Register, US Coast Guard PSIX, EU MRV, ITU MARS, and 
 - **Age of the evidence.** The report covers 2025. A tracker was used to check current names, but a ship could have left since.
 - **APL ships** in this batch get CMA CGM as operator, because that is the company the source names.
 - **No start dates** on the new operator statements: the source gives none.
-- **Flags added** come from the EU MRV port of registry, DNV or the US Coast Guard.
+- **Flags added** come from ITU, the EU MRV port of registry, class registers or the US Coast Guard.
 - **Coast Guard records** are used only where the newest certificate is from 2020 or later.
 - **Left out:** Mont Ventoux (9129586) and Aknoul (8917883), which are under CMA companies but carry other names. 
 - **Stena Forecaster** stays as CMA CGM's: The Ferry Site and Stena RoRo's fleet page both say so.
@@ -132,100 +152,51 @@ This is not the whole fleet. CMA CGM runs about 700 ships.
 - **Mercosul Line and most APL ships** outside the EU report.
 - **Out-of-date flags:** see the last section.
 
-**Seen on ITU but not in this batch** (all 31 pages of a `CMA CGM` name search; I found no matching item in the ones I hold, and have not searched Wikidata for them):
+**Seen on ITU with no Wikidata item** (99 records; neither the IMO number nor the name found this ship). They need a source for the operator before an item is made for CMA CGM:
 
 | Ship | IMO | Call sign | MMSI | Flag | ITU updated |
 |---|---|---|---|---|---|
-| CMA CGM A. Lincoln | 9780859 | 9HA4969 | 215125000 | Malta | 4 March 2024 |
 | CMA CGM Adventure | 9951575 | 9HA6168 | 249210000 | Malta | 2 June 2025 |
-| CMA CGM Agatha | 9763722 | MRUD2 | 232060070 | United Kingdom | 9 April 2025 |
-| CMA CGM Alaska | 9469572 | 9HA5189 | 215577000 | Malta | 1 August 2023 |
-| CMA CGM Alcazar | 9335197 | 3ENL3 | 357214000 | Panama | 18 March 2021 |
 | CMA CGM Alceste | 9997036 | 9HA6647 | 248469000 | Malta | 1 October 2026 |
-| CMA CGM Alexandria | 9306483 | 9HA3643 | 229824000 | Malta | 5 August 2024 |
 | CMA CGM Alhambra | 9961336 | 9HA6101 | 249082000 | Malta | 2 December 2024 |
 | CMA CGM Almaviva | 9450648 | 9HA6068 | 249021000 | Malta | 3 January 2025 |
 | CMA CGM Amazonia | 9938298 | 9HA6024 | 256910000 | Malta | 2 April 2025 |
-| CMA CGM Amber | 9350381 | 9HA4980 | 215148000 | Malta | 1 September 2026 |
-| CMA CGM Amelia | 9724958 | 5BPQ4 | 212659000 | Cyprus | 16 November 2026 |
-| CMA CGM America | 9295971 | 9HA5226 | 215651000 | Malta | 3 March 2021 |
-| CMA CGM Amerigo Vespucci | 9454395 | 9HA5406 | 215992000 | Malta | 1 February 2023 |
 | CMA CGM Antigone | 9996989 | 9HA6384 | 249787000 | Malta | 6 January 2026 |
-| CMA CGM Aqaba | 9334820 | 9HA5713 | 256148000 | Malta | 2 October 2023 |
 | CMA CGM Arctic | 9867841 | 9HA5601 | 229778000 | Malta | 2 October 2025 |
-| CMA CGM Argentina | 9839909 | 9HA5066 | 215331000 | Malta | 1 April 2026 |
-| CMA CGM Arica | 9395094 | 9HA5558 | 229680000 | Malta | 1 December 2026 |
-| CMA CGM Aristote | 9360154 | 9HA4981 | 215146000 | Malta | 1 September 2026 |
-| CMA CGM Aristote | – | PPAM | 710004792 | Brazil | 19 June 2025 |
-| CMA CGM Arkansas | 9722651 | 9HA3973 | 256644000 | Malta | 1 August 2023 |
-| CMA CGM Asini | 9224518 | MUAZ8 | 232069641 | United Kingdom | 3 December 2026 |
 | CMA CGM Atlantic | 1093468 | 9HA6256 | 249420000 | Malta | 1 October 2026 |
-| CMA CGM Attila | 9433793 | 9HA2742 | 215485000 | Malta | 1 July 2026 |
 | CMA CGM Austral | 1093494 | 9HA6610 | 248361000 | Malta | 2 November 2026 |
 | CMA CGM Baalbeck | 9977713 | FNYJ | 228478900 | France | 12 June 2025 |
 | CMA CGM Bahia | 9938248 | 9HA5899 | 256598000 | Malta | 3 June 2024 |
 | CMA CGM Baikal | 9926207 | 9HA5991 | 256835000 | Malta | 2 July 2024 |
 | CMA CGM Bali | 9867827 | 9HA5482 | 229393000 | Malta | 1 October 2026 |
-| CMA CGM Beira | 9302956 | 9HA2792 | 215891000 | Malta | 4 May 2022 |
 | CMA CGM Belem | 9938286 | 9HA6023 | 256909000 | Malta | 1 October 2024 |
 | CMA CGM Bellini | – | C6TH5 | 311632000 | Bahamas | 10 February 2017 |
-| CMA CGM Benjamin Franklin | 9706891 | 9HA5008 | 215195000 | Malta | 7 January 2020 |
 | CMA CGM Berenice | 9997024 | 9HA6565 | 248231000 | Malta | 3 August 2026 |
 | CMA CGM Berlioz | – | C6CP5 | 311000536 | Bahamas | 6 May 2019 |
 | CMA CGM Better Ways | 9950557 | 9HA5893 | 256587000 | Malta | 4 May 2026 |
-| CMA CGM Bianca | 9436367 | 9HA2889 | 256604000 | Malta | 1 July 2026 |
-| CMA CGM Blue | 9756107 | 9HA6165 | 249205000 | Malta | 2 June 2025 |
 | CMA CGM Boldness | 9948243 | 9HA5956 | 256744000 | Malta | 4 May 2026 |
-| CMA CGM Brazil | 9860245 | 9HA5075 | 215352000 | Malta | 15 February 2021 |
 | CMA CGM Buzios | 9938250 | 9HA5926 | 256658000 | Malta | 2 July 2024 |
 | CMA CGM Byblos | 9977725 | FNYK | 228479600 | France | 15 December 2026 |
-| CMA CGM Caimep | 9431757 | 9HA5437 | 229075000 | Malta | 1 April 2026 |
-| CMA CGM Callao | 9395068 | 9HA5541 | 229633000 | Malta | 2 September 2025 |
-| CMA CGM Canarias | 9331191 | CQ2675 | 255916246 | Portugal (Madeira) | 28 October 2026 |
 | CMA CGM Carmen | 9997000 | 9HA6486 | 248039000 | Malta | 1 June 2026 |
-| CMA CGM Cassiopeia | 9410765 | 9HA5007 | 215196000 | Malta | 2 April 2025 |
 | CMA CGM Chile | – | 9V3041 | 563288300 | Singapore | 20 October 2026 |
-| CMA CGM Christophe Colomb | 9453559 | 9HA5397 | 215965000 | Malta | 4 May 2022 |
-| CMA CGM Cleveland | 9526502 | 9HA6221 | 249316000 | Malta | 2 May 2025 |
 | CMA CGM Copper | 9996771 | 9HA6527 | 248137000 | Malta | 1 July 2026 |
-| CMA CGM Coral | 9350393 | 9HA4979 | 215141000 | Malta | 1 October 2026 |
 | CMA CGM Cyrano | 1021087 | 9HA6537 | 248161000 | Malta | 3 August 2026 |
 | CMA CGM D'Artagnan | 1021075 | 9HA6489 | 248046000 | Malta | 3 August 2026 |
-| CMA CGM Da Nang | 9357523 | 9HA6371 | 249741000 | Malta | 1 December 2025 |
-| CMA CGM Dakar | 9448827 | 9HA6562 | 248222000 | Malta | 1 October 2026 |
 | CMA CGM Daytona | 9976654 | 9HA5940 | 256707000 | Malta | 4 May 2026 |
-| CMA CGM Diamond | 9405033 | ATEP2 | 419002048 | India | 3 October 2025 |
 | CMA CGM Dignity | 9897779 | 9HA5502 | 229463000 | Malta | 1 October 2026 |
 | CMA CGM Dolomites | 9926221 | ONLY | 205239000 | Belgium | 5 November 2026 |
-| CMA CGM Don Pascuale | 9318101 | 9HA5468 | 229331000 | Malta | 3 May 2023 |
-| CMA CGM Dutch Harbor | 9389409 | 9HA5434 | 229054000 | Malta | 1 October 2026 |
 | CMA CGM Escurial | 9961374 | 9HA6186 | 249237000 | Malta | 2 April 2025 |
 | CMA CGM Esmeralda | 9997012 | 9HA6512 | 248097000 | Malta | 1 June 2026 |
 | CMA CGM Estoril | 9964297 | 9HA6650 | 248484000 | Malta | 2 November 2026 |
 | CMA CGM Etosha | 9926219 | CQ2137 | 255915679 | Portugal (Madeira) | 28 October 2026 |
-| CMA CGM Eugenie | 9996991 | 9HA6435 | 249920000 | Malta | 3 February 2026 |
 | CMA CGM Excellence | 9948217 | 9HA5857 | 256482000 | Malta | 4 May 2026 |
 | CMA CGM Exemplarity | 9948229 | 9HA5858 | 256485000 | Malta | 4 May 2026 |
-| CMA CGM Figaro | 9450600 | 9HA5577 | 229736000 | Malta | 1 December 2026 |
 | CMA CGM Fiordland | 9969106 | 5LNO9 | 636023410 | Liberia | 4 December 2026 |
-| CMA CGM Flora | 9389394 | 9HA6708 | 248632000 | Malta | 1 December 2026 |
-| CMA CGM Florida | 9348704 | 9HA5005 | 215189000 | Malta | 3 January 2025 |
 | CMA CGM Fort Diamant | – | FNAE | 228469700 | France | 12 June 2025 |
-| CMA CGM Fort St Georges | 9261918 | PU6630 | 710005274 | Brazil | 19 June 2025 |
-| CMA CGM Fort St Louis | 9261889 | 5BLP5 | 209912000 | Cyprus | 4 August 2022 |
-| CMA CGM Fort St. Georges | 9261918 | 9HA5067 | 215334000 | Malta | 1 November 2023 |
-| CMA CGM Fuji | 9696084 | 9HA6330 | 249622000 | Malta | 2 October 2025 |
-| CMA CGM G. Washington | 9780847 | 9HA5003 | 215197000 | Malta | 2 September 2019 |
-| CMA CGM George Sand | 9332884 | 9HA5792 | 256311000 | Malta | 2 May 2024 |
-| CMA CGM Georgia | 9351127 | 9HA5027 | 215240000 | Malta | 3 July 2023 |
-| CMA CGM Goal | 9626558 | 9HA6667 | 248521000 | Malta | 2 November 2026 |
 | CMA CGM Gold | 9996783 | 9HA6593 | 248340000 | Malta | 2 November 2026 |
 | CMA CGM Grand Palais | – | 9V6664 | 563318300 | Singapore | 20 October 2026 |
-| CMA CGM Green | 9810915 | 9HA6166 | 249206000 | Malta | 2 June 2025 |
 | CMA CGM Guarani | – | S6HU6 | 563193300 | Singapore | 20 October 2026 |
-| CMA CGM Guild | 9348467 | 9HA6080 | 249040000 | Malta | 1 November 2024 |
 | CMA CGM Harmony | 9952828 | 9HA5997 | 256849000 | Malta | 4 May 2026 |
-| CMA CGM Hong Kong | 9218686 | 9HA6142 | 249174000 | Malta | 3 March 2025 |
 | CMA CGM Hope | 9897755 | 9HA5466 | 229326000 | Malta | 6 January 2026 |
 | CMA CGM Hydra | – | C6EK6 | 311000921 | Bahamas | 28 March 2025 |
 | CMA CGM Iguacu | 9859131 | 9HA5398 | 215966000 | Malta | 6 January 2026 |
@@ -234,135 +205,55 @@ This is not the whole fleet. CMA CGM runs about 700 ships.
 | CMA CGM Indianapolis | 9953717 | 9HA5878 | 256542000 | Malta | 4 May 2026 |
 | CMA CGM Integrity | 9897781 | 9HA5503 | 229464000 | Malta | 1 September 2022 |
 | CMA CGM J. Adams | 9780885 | 9HA4999 | 215181000 | Malta | 4 August 2021 |
-| CMA CGM J. Madison | 9780897 | 9HA4975 | 215137000 | Malta | 4 April 2022 |
-| CMA CGM Jacques Junior | 9722716 | 9HA4198 | 249322000 | Malta | 4 March 2024 |
 | CMA CGM Jakarta | 9265574 | CQAJ9 | 255806195 | Portugal (Madeira) | 28 October 2026 |
-| CMA CGM Jamaica | 9326770 | 9HA5225 | 215650000 | Malta | 2 November 2026 |
 | CMA CGM Kauri | 9938391 | 9HA6153 | 249186000 | Malta | 1 October 2026 |
-| CMA CGM Kinabalu | 9696072 | 9HA6331 | 249623000 | Malta | 3 November 2025 |
-| CMA CGM Kribi | 9694543 | 9HA5373 | 215922000 | Malta | 1 February 2024 |
 | CMA CGM Kruger | 9969091 | 5LNA8 | 636023303 | Liberia | 4 December 2026 |
-| CMA CGM Krypton | 9996733 | 9HA6405 | 249842000 | Malta | 6 January 2026 |
-| CMA CGM La Scala | 9450612 | 9HA5044 | 215293000 | Malta | 5 January 2022 |
 | CMA CGM Laguna | 9938171 | FMYQ | 228459700 | France | 15 December 2026 |
-| CMA CGM Lapis | 9386495 | A8SD5 | 636014199 | Liberia | 5 October 2026 |
 | CMA CGM Le Mans | 9994125 | 9HA6681 | 248560000 | Malta | 1 December 2026 |
 | CMA CGM Legacy | 9951537 | 9HA5933 | 256676000 | Malta | 3 June 2024 |
-| CMA CGM Lekki | 9694555 | 9HA5484 | 229394000 | Malta | 1 October 2026 |
-| CMA CGM Leo | 9399208 | 9HA2057 | 249888000 | Malta | 2 October 2025 |
 | CMA CGM Liberty | 9897793 | 9HA5504 | 229465000 | Malta | 3 October 2022 |
-| CMA CGM Libra | 9399193 | 9HA2021 | 249819000 | Malta | 3 May 2023 |
-| CMA CGM Lisbon | 9431800 | 9HA5881 | 256559000 | Malta | 2 December 2024 |
 | CMA CGM Litani | 9705055 | 9HA3793 | 256033000 | Malta | 4 April 2022 |
-| CMA CGM Longoni | 9673654 | 9HA6453 | 249959000 | Malta | 2 March 2026 |
 | CMA CGM Lorenzaccio | 1021104 | 9HA6635 | 248441000 | Malta | 2 November 2026 |
 | CMA CGM Lotus | – | 6AJJ | 622112801 | Egypt | 17 March 2025 |
-| CMA CGM Lyra | 9410806 | 9HA4972 | 215131000 | Malta | 4 March 2020 |
-| CMA CGM Manaus | 9434917 | ATDR2 | 419002024 | India | 12 June 2025 |
 | CMA CGM Masai Mara | – | ONAA | 205178000 | Belgium | 7 October 2026 |
-| CMA CGM Maupassant | 9409209 | 9HA5016 | 215215000 | Malta | 3 November 2025 |
-| CMA CGM Medea | 9299800 | 9HA6282 | 249522000 | Malta | 2 October 2025 |
-| CMA CGM Mekong | 9718105 | 9HA5698 | 256108000 | Malta | 1 February 2023 |
-| CMA CGM Melisande | 9473028 | 9HA2954 | 256888000 | Malta | 3 January 2025 |
 | CMA CGM Mercantour | 9969089 | 5LMZ6 | 636023293 | Liberia | 4 December 2026 |
 | CMA CGM Mercury | 9996719 | 9HA6347 | 249682000 | Malta | 3 November 2025 |
-| CMA CGM Mexico | – | 9V3241 | 563287600 | Singapore | 20 October 2026 |
-| CMA CGM Mississippi | 9679907 | 9HA6118 | 249123000 | Malta | 3 March 2025 |
-| CMA CGM Missouri | 9679919 | 9HA6114 | 249112000 | Malta | 2 December 2024 |
-| CMA CGM Moliere | 9401099 | 9HA2072 | 249917000 | Malta | 2 December 2024 |
 | CMA CGM Monaco | 9946075 | 9HA5941 | 256700000 | Malta | 4 May 2026 |
 | CMA CGM Monte Cristo | 1021051 | 9HA6402 | 249840000 | Malta | 2 March 2026 |
 | CMA CGM Monza | 9953808 | 9HA6117 | 249121000 | Malta | 4 May 2026 |
 | CMA CGM Musca | – | C6EK7 | 311000922 | Bahamas | 7 May 2025 |
-| CMA CGM Musset | 9406611 | 9HA2284 | 248247000 | Malta | 2 June 2025 |
-| CMA CGM Nansha | 9538658 | 9HA6053 | 256981000 | Malta | 1 November 2024 |
 | CMA CGM Nantong | 9349629 | 9HA5635 | 229916000 | Malta | 2 April 2024 |
-| CMA CGM Nerval | 9406623 | 9HA2361 | 248432000 | Malta | 2 June 2025 |
-| CMA CGM New Jersey | 9351141 | 9HA4998 | 215183000 | Malta | 1 December 2022 |
-| CMA CGM Nile | 9732589 | 9HA5841 | 256443000 | Malta | 1 December 2026 |
-| CMA CGM Norma | 9299812 | 9HA5346 | 215879000 | Malta | 3 August 2026 |
-| CMA CGM Notre Dame | 1028035 | FPBN | 228499700 | France | 15 December 2026 |
-| CMA CGM Ohio | 9722687 | 9HA4132 | 249167000 | Malta | 4 August 2020 |
-| CMA CGM Orfeo | 9364992 | DFPG2 | 218845000 | Germany | 13 April 2026 |
 | CMA CGM Osmium | 9996757 | 9HA6475 | 248002000 | Malta | 1 April 2026 |
-| CMA CGM Otello | 9299628 | 9HA5979 | 256804000 | Malta | 2 July 2024 |
 | CMA CGM Ouvea | 9938406 | 9HA6200 | 249261000 | Malta | 1 October 2026 |
 | CMA CGM Pacific | 1093482 | 9HA6255 | 249419000 | Malta | 1 December 2026 |
 | CMA CGM Palmyre | 9977737 | FNYL | 228479700 | France | 15 December 2026 |
-| CMA CGM Panama | 9839923 | 9HA5074 | 215347000 | Malta | 1 April 2026 |
 | CMA CGM Pantheon | 1028047 | FPBO | 228499800 | France | 15 December 2026 |
 | CMA CGM Paraty | 9938262 | 9HA5980 | 256807000 | Malta | 3 February 2025 |
 | CMA CGM Passion | 9951563 | 9HA6098 | 249076000 | Malta | 3 January 2025 |
 | CMA CGM Patagonia | 9894961 | FMPQ | 228409800 | France | 12 July 2022 |
-| CMA CGM Pemba | 9374442 | 9HA5643 | 229956000 | Malta | 2 July 2024 |
-| CMA CGM Perth | 9477787 | 9HA5584 | 229753000 | Malta | 1 December 2022 |
 | CMA CGM Petra | 9977701 | FNXX | 228477600 | France | 15 December 2026 |
 | CMA CGM Phoenix | – | KCPM | 338485000 | United States | 3 June 2025 |
-| CMA CGM Platon | 9362437 | 9HA4985 | 215157000 | Malta | 1 February 2023 |
 | CMA CGM Pointe Du Piton | 9975234 | 9HA6035 | 256950000 | Malta | 1 October 2024 |
 | CMA CGM Pointe Percee | 9975258 | 9HA6036 | 256951000 | Malta | 2 October 2025 |
 | CMA CGM Pointe-Noire | 9975246 | 9HA6034 | 256948000 | Malta | 2 April 2025 |
 | CMA CGM Pride | 9924429 | 9HA5650 | 229997000 | Malta | 6 January 2026 |
-| CMA CGM Puccini | 9280627 | 9HA3374 | 229489000 | Malta | 2 September 2025 |
 | CMA CGM Puerto Antioquia | – | C6GD7 | 311001218 | Bahamas | 20 February 2025 |
-| CMA CGM Quelimane | 9367839 | 9HA5633 | 229914000 | Malta | 2 May 2024 |
-| CMA CGM Quest | 9734159 | MSEY5 | 232061535 | United Kingdom | 18 February 2026 |
-| CMA CGM Rabelais | 9406635 | 9HA2360 | 248430000 | Malta | 1 July 2025 |
 | CMA CGM Rhone | 9674543 | 9HA3778 | 229989000 | Malta | 2 March 2023 |
-| CMA CGM Rigoletto | 9299654 | 9HA6281 | 249513000 | Malta | 2 June 2025 |
-| CMA CGM Rimbaud | 9635640 | 9HA5860 | 256490000 | Malta | 1 November 2023 |
-| CMA CGM Rio Grande | 9722699 | 9HA4134 | 249169000 | Malta | 1 February 2024 |
 | CMA CGM Roi Arthur | 1021099 | 9HA6597 | 248346000 | Malta | 1 September 2026 |
-| CMA CGM Rossini | 9280639 | 9HA5347 | 215880000 | Malta | 1 October 2026 |
 | CMA CGM Sainte Anne | – | FNAD | 228469600 | France | 12 June 2025 |
-| CMA CGM Sambhar | 9295969 | 9HA5224 | 215648000 | Malta | 1 March 2022 |
 | CMA CGM Santos | – | PU7596 | 710033540 | Brazil | 19 June 2025 |
 | CMA CGM Sao Paulo | 9938274 | 9HA5981 | 256808000 | Malta | 3 February 2025 |
 | CMA CGM Scandola | 9859129 | 9HA5325 | 215839000 | Malta | 6 January 2026 |
-| CMA CGM Seattle | 9290098 | 9HA5642 | 229955000 | Malta | 1 October 2026 |
-| CMA CGM Shakespeare | 9780653 | MRVG6 | 232060242 | United Kingdom | 18 February 2026 |
-| CMA CGM Shanghai | 9295220 | 9HA6056 | 256995000 | Malta | 1 November 2024 |
 | CMA CGM Silver | 9996769 | 9HA6492 | 248051000 | Malta | 4 May 2026 |
 | CMA CGM Silverstone | 9953793 | 9HA5998 | 256854000 | Malta | 4 May 2026 |
-| CMA CGM Spirit | 9372860 | 9HA6339 | 249648000 | Malta | 1 July 2026 |
-| CMA CGM Spring | 9308027 | 9HA6473 | 248007000 | Malta | 2 March 2026 |
-| CMA CGM Swordfish | 9331000 | 9HA4988 | 215159000 | Malta | 1 November 2024 |
 | CMA CGM Symi | 9867839 | 9HA5600 | 229779000 | Malta | 6 January 2026 |
 | CMA CGM Syracuse | 9977751 | FNYM | 228479800 | France | 15 December 2026 |
-| CMA CGM T. Jefferson | 9780861 | 9HA4970 | 215126000 | Malta | 1 August 2022 |
-| CMA CGM T. Roosevelt | 9780873 | 9HA5029 | 215251000 | Malta | 5 January 2022 |
-| CMA CGM Tancredi | 9436355 | 9HA2837 | 256300000 | Malta | 2 September 2025 |
-| CMA CGM Tanger | 9259836 | CQAB7 | 255806129 | Portugal (Madeira) | 28 October 2026 |
-| CMA CGM Tanya | 9722704 | 9HA4199 | 249324000 | Malta | 1 February 2024 |
 | CMA CGM Taormina | 9977749 | FNYN | 228479900 | France | 15 December 2026 |
-| CMA CGM Tarpon | 9331012 | 9HA5004 | 215187000 | Malta | 1 September 2021 |
-| CMA CGM Tenere | 9859117 | 9HA5273 | 215765000 | Malta | 1 October 2026 |
-| CMA CGM Thalassa | 9356294 | 9HA5230 | 215657000 | Malta | 2 November 2026 |
-| CMA CGM Thames | 9674567 | 9HA3851 | 256213000 | Malta | 2 June 2022 |
 | CMA CGM Thorium | 9996745 | 9HA6420 | 249880000 | Malta | 2 March 2026 |
-| CMA CGM Tigris | 9705067 | 9HA3801 | 256062000 | Malta | 2 December 2021 |
-| CMA CGM Tosca | 9299783 | 9HA5986 | 256824000 | Malta | 1 November 2024 |
 | CMA CGM Unity | 9897767 | 9HA5479 | 229389000 | Malta | 6 January 2026 |
-| CMA CGM Valencia | 9322358 | 9HA5894 | 256590000 | Malta | 2 September 2024 |
-| CMA CGM Valparaiso | 9294185 | 9HA5559 | 229684000 | Malta | 1 November 2023 |
-| CMA CGM Vasco De Gama | 9706889 | 9HA4993 | 215173000 | Malta | 3 August 2026 |
-| CMA CGM Vela | 9354923 | 9HA5500 | 229457000 | Malta | 1 November 2024 |
-| CMA CGM Vela | – | CQIK3 | 255805983 | Portugal (Madeira) | 28 October 2026 |
-| CMA CGM Ventania | 9376907 | CQAH9 | 255806179 | Portugal (Madeira) | 28 October 2026 |
-| CMA CGM Ventania | – | PU4888 | 710003876 | Brazil | 19 June 2025 |
-| CMA CGM Veracruz | 9418377 | 9HA5509 | 229479000 | Malta | 2 December 2024 |
-| CMA CGM Veracruz | – | PU7643 | 710033550 | Brazil | 19 June 2025 |
-| CMA CGM Verdi | 9331165 | 9HA5692 | 256095000 | Malta | 3 August 2026 |
-| CMA CGM Vila Do Conde | 9434929 | ATHJ2 | 419002121 | India | 8 May 2026 |
-| CMA CGM Virginia | 9351139 | 9HA4990 | 215165000 | Malta | 1 August 2023 |
 | CMA CGM Visby | 9961324 | 9HA6072 | 249030000 | Malta | 2 September 2024 |
-| CMA CGM Vitoria | 9434905 | ATDQ2 | 419002023 | India | 1 May 2025 |
 | CMA CGM Volga | 9705081 | 9HA3846 | 256169000 | Malta | 3 April 2023 |
-| CMA CGM White Shark | 9317975 | 9HA5021 | 215230000 | Malta | 2 September 2025 |
 | CMA CGM Wisdom | 9952830 | 9HA5999 | 256852000 | Malta | 3 January 2025 |
-| CMA CGM Xiamen | 9400069 | 9HA4648 | 248411000 | Malta | 3 February 2026 |
-| CMA CGM Zanzibar | 9367827 | 9HA5637 | 229917000 | Malta | 3 April 2023 |
-| CMA CGM Zheng He | 9706906 | 9HA5009 | 215199000 | Malta | 2 November 2026 |
 | CMA CGM Zingaro | 9926192 | CQ2153 | 255915695 | Portugal (Madeira) | 28 October 2026 |
 
 A sensible next batch is the chartered ships, starting with Seaspan, Costamare, Danaos, Global Ship Lease, MPC and Euroseas.
@@ -565,6 +456,27 @@ Equasis screenshots of the name, flag and company history (https://www.equasis.o
 | 8616283 | President Truman (Q52332709) | US Coast Guard says scrapped. The APL operator statement has no end date |
 | 9632038 | MOL Quintet (Q83490519) | Now APL Esplanade (ITU agrees). Date of the rename |
 | 9454436 | CMA CGM Marco Polo (Q761593) | The batch replaces United Kingdom with Bahamas on a Coast Guard record. Flag periods |
+
+ITU records that are too old, or contradicted, to settle a flag or name:
+
+| IMO | Ship | Question |
+|---|---|---|
+| 9295969 | CMA CGM Sambhar (Q83632047) | ITU last showed Malta on 2022-03-01, and Wikidata has another flag. Nothing added. Which is current? |
+| 9295971 | CMA CGM America (Q52354830) | ITU last showed Malta on 2021-03-03, and Wikidata has another flag. Nothing added. Which is current? |
+| 9302956 | CMA CGM Beira (Q105303504) | ITU last showed Malta on 2022-05-04, and Wikidata has another flag. Nothing added. Which is current? |
+| 9318101 | CMA CGM Don Pascuale (Q84264500) | ITU last showed Malta on 2023-05-03, and Wikidata has another flag. Nothing added. Which is current? |
+| 9334820 | CMA CGM Aqaba (Q84261038) | ITU last showed Malta on 2023-10-02, and Wikidata has another flag. Nothing added. Which is current? |
+| 9351139 | CMA CGM Virginia (Q52377260) | ITU last showed Malta on 2023-08-01, and Wikidata has another flag. Nothing added. Which is current? |
+| 9367827 | CMA CGM Zanzibar (Q105766162) | ITU last showed Malta on 2023-04-03, and Wikidata has another flag. Nothing added. Which is current? |
+| 9453559 | CMA CGM Christophe Colomb (Q1023858) | ITU last showed Malta on 2022-05-04, and Wikidata has another flag. Nothing added. Which is current? |
+| 9469572 | CMA CGM Alaska (Q83487965) | ITU last showed Malta on 2023-08-01, and Wikidata has another flag. Nothing added. Which is current? |
+| 9477787 | CMA CGM Perth (Q105769051) | ITU last showed Malta on 2022-12-01, and Wikidata has another flag. Nothing added. Which is current? |
+| 9635640 | CMA CGM Rimbaud (Q83652564) | ITU last showed Malta on 2023-11-01, and Wikidata has another flag. Nothing added. Which is current? |
+| 9718105 | CMA CGM Mekong (Q104035392) | ITU last showed Malta on 2023-02-01, and Wikidata has another flag. Nothing added. Which is current? |
+| 9294185 | Irenes Respect (Q83632170) | ITU showed CMA CGM Valparaiso on 1 November 2023. Is it still that ship's name? |
+| 9674567 | Dalian No.2 C9200 6 (Q52380702) | ITU showed CMA CGM Thames on 2 June 2022. Is it still that ship's name? |
+| 9261918 | CMA CGM Fort St Georges (Q18611010) | ITU has Malta (2023) and a newer Brazil record (19 June 2025) with no IMO number. No flag added |
+| 9418377 | CMA CGM Veracruz (Q52378797) | ITU has Malta (2024) and a newer Brazil record (19 June 2025) with no IMO number. No flag added |
 
 ## Flags that look out of date
 
