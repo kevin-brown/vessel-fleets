@@ -20,7 +20,6 @@ Ships already covered in next_quickstatements.txt are no longer listed.
 |---|---|---|
 | P191 Starobilsk | 19 October 1988 | [Q7866065](https://en.wikipedia.org/wiki/Ukrainian_patrol_vessel_Starobilsk) |
 | USCGC Earl Cunningham | 2025-08-11 | [Q134719241](https://en.wikipedia.org/wiki/USCGC_Earl_Cunningham) |
-| USCGC Florence Finch | 24 October 2024 | [Q131521702](https://en.wikipedia.org/wiki/USCGC_Florence_Finch) |
 | USCGC Frederick Mann | February 13, 2026 | [Q142590686](https://en.wikipedia.org/wiki/USCGC_Frederick_Mann) |
 | USCGC Hamilton | 6 December 2014 | [Q7866102](https://en.wikipedia.org/wiki/USCGC_Hamilton_%28WMSL-753%29) |
 | USCGC John Witherspoon | April 3, 2025 | [Q142526212](https://en.wikipedia.org/wiki/USCGC_John_Witherspoon) |
