@@ -1,0 +1,35 @@
+CREATE
+LAST|Lmul|"Ever Ally"
+LAST|Den|"container ship built in 2025"
+LAST|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9975791"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q706946|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"Ever Ally"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P587|"563272300"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2097481"|S1476|en:"ITU MARS ship station particulars: EVER ALLY (MMSI 563272300)"|S577|+2026-10-20T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"9V8096"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2097481"|S1476|en:"ITU MARS ship station particulars: EVER ALLY (MMSI 563272300)"|S577|+2026-10-20T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2097481"|S1476|en:"ITU MARS ship station particulars: EVER ALLY (MMSI 563272300)"|S577|+2026-10-20T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P1093|236680|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/2097481"|S1476|en:"ITU MARS ship station particulars: EVER ALLY (MMSI 563272300)"|S577|+2026-10-20T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P729|+2025-00-00T00:00:00Z/9|S854|"https://www.vesselfinder.com/vessels/details/9975791"|S1476|en:"VesselFinder: EVER ALLY (IMO 9975791)"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q117011858$753e63cb-4579-8bc6-e6bd-dd2b7a375abd
+-STATEMENT|Q117011858$e0787c7c-4ede-ea31-0a10-6e20d5d9f0cc
+-STATEMENT|Q117011858$05BD9E32-EB55-44DA-98DB-4A0F20AEC346
+-STATEMENT|Q117011858$B281566E-B302-41CB-8606-0FA9C1654E81
+-STATEMENT|Q117011858$2E08F298-889E-49B8-9D86-E3CC0223C2CB
+-STATEMENT|Q117011858$A49FF30A-9D58-4A83-B91A-8BCE60C6C28C
+-STATEMENT|Q117011858$E93AF5D4-C850-40DC-9DD0-0A21CABFA35C
+-STATEMENT|Q117011858$D3B0BD87-E95D-4651-8876-632179CBC379
+-STATEMENT|Q117011858$60C60ACA-EDE4-45CE-A8BA-25E89C81E61F
++Q117011858|P31|Q17210|S854|"https://cdn-shipbreakingplatform-org-pui3.b-cdn.net/wp-content/uploads/2020/01/2019-List-of-all-ships-dismantled-all-over-the-world.xlsx"|S1476|en:"NGO Shipbreaking Platform: list of all ships dismantled all over the world, 2019"|S813|+2026-12-26T00:00:00Z/11
+Q117011858|P458|"9130511"|R0|S854|"https://cdn-shipbreakingplatform-org-pui3.b-cdn.net/wp-content/uploads/2020/01/2019-List-of-all-ships-dismantled-all-over-the-world.xlsx"|S1476|en:"NGO Shipbreaking Platform: list of all ships dismantled all over the world, 2019"|S813|+2026-12-26T00:00:00Z/11
++Q117011858|P137|Q706946|P582|+2019-04-00T00:00:00Z/10|S854|"https://cdn-shipbreakingplatform-org-pui3.b-cdn.net/wp-content/uploads/2020/01/2019-List-of-all-ships-dismantled-all-over-the-world.xlsx"|S1476|en:"NGO Shipbreaking Platform: list of all ships dismantled all over the world, 2019"|S813|+2026-12-26T00:00:00Z/11
+Q117011858|P576|+2019-04-00T00:00:00Z/10|S854|"https://cdn-shipbreakingplatform-org-pui3.b-cdn.net/wp-content/uploads/2020/01/2019-List-of-all-ships-dismantled-all-over-the-world.xlsx"|S1476|en:"NGO Shipbreaking Platform: list of all ships dismantled all over the world, 2019"|S813|+2026-12-26T00:00:00Z/11
+Q117011858|P793|Q336332|S854|"https://cdn-shipbreakingplatform-org-pui3.b-cdn.net/wp-content/uploads/2020/01/2019-List-of-all-ships-dismantled-all-over-the-world.xlsx"|S1476|en:"NGO Shipbreaking Platform: list of all ships dismantled all over the world, 2019"|S813|+2026-12-26T00:00:00Z/11
++Q117011858|P8047|Q695|P582|+2019-04-00T00:00:00Z/10|S854|"https://cdn-shipbreakingplatform-org-pui3.b-cdn.net/wp-content/uploads/2020/01/2019-List-of-all-ships-dismantled-all-over-the-world.xlsx"|S1476|en:"NGO Shipbreaking Platform: list of all ships dismantled all over the world, 2019"|S813|+2026-12-26T00:00:00Z/11
+Q117011858|P8047|Q804|P582|somevalue|S854|"https://cdn-shipbreakingplatform-org-pui3.b-cdn.net/wp-content/uploads/2020/01/2019-List-of-all-ships-dismantled-all-over-the-world.xlsx"|S1476|en:"NGO Shipbreaking Platform: list of all ships dismantled all over the world, 2019"|S813|+2026-12-26T00:00:00Z/11
++Q117011858|P1448|en:"Ever Ally"|P582|somevalue|S854|"https://cdn-shipbreakingplatform-org-pui3.b-cdn.net/wp-content/uploads/2020/01/2019-List-of-all-ships-dismantled-all-over-the-world.xlsx"|S1476|en:"NGO Shipbreaking Platform: list of all ships dismantled all over the world, 2019"|S813|+2026-12-26T00:00:00Z/11
+Q117011858|P1448|en:"Sally"|S854|"https://cdn-shipbreakingplatform-org-pui3.b-cdn.net/wp-content/uploads/2020/01/2019-List-of-all-ships-dismantled-all-over-the-world.xlsx"|S1476|en:"NGO Shipbreaking Platform: list of all ships dismantled all over the world, 2019"|S813|+2026-12-26T00:00:00Z/11
+Q117011858|Len|"Sally"
+Q117011858|Lde|"Sally"
+Q117011858|Lnb|"Sally"
+Q117011858|Aen|"Ever Ally"
+Q117011858|Ade|"Ever Ally"

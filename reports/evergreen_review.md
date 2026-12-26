@@ -2,6 +2,8 @@
 
 116 ships, grouped by class register (IACS file of 2026-12-17).
 
+**Batch waiting:** `next_quickstatements.txt` splits Q117011858, which mixes two ships called Ever Ally.
+
 | Missing | Where to get it |
 |---|---|
 | Port, Builder, Yard no., Call sign, Flag | The ship's page at its class register, below |
