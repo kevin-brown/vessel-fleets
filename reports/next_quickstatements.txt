@@ -28,7 +28,7 @@ Q116444986|P4519|224982U191118|S854|"https://www.evergreen-line.com/vesselpartic
 Q116444986|P2261|61.5U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q116444986|P1083|24004U488021|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q116444079|P137|Q706946|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q116444079|P4519|224982U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q116444079|P4519|224982.3U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q116444079|P2261|61.5U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q116444079|P1083|24004U488021|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q116444171|P137|Q706946|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
@@ -520,7 +520,7 @@ LAST|P31|Q17210|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_I
 LAST|P458|"9850886"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 LAST|P137|Q706946|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1448|en:"Ever Fair"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-LAST|P617|"2676"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"S-2676"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|116295|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 LAST|P4519|130573U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2043|333.95U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
@@ -530,6 +530,17 @@ LAST|P729|+2021-03-29T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselpa
 LAST|P8047|Q1014|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: EVER FAIR (IMO 9850886)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2317|"D5ZQ6"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: EVER FAIR (IMO 9850886)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"636020536"|S854|"https://www.vesselfinder.com/vessels/details/9850886"|S1476|en:"VesselFinder: EVER FAIR (IMO 9850886)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q1014|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER FAIR (IMO 9850886)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q3748|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER FAIR (IMO 9850886)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"D5ZQ6"|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER FAIR (IMO 9850886)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|116295|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER FAIR (IMO 9850886)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P4519|130573U191118|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER FAIR (IMO 9850886)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|333.95U11573|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER FAIR (IMO 9850886)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|48.4U11573|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER FAIR (IMO 9850886)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1083|11888U488021|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER FAIR (IMO 9850886)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q8207464|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER FAIR (IMO 9850886)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"S-2676"|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER FAIR (IMO 9850886)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P729|+2021-03-29T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER FAIR (IMO 9850886)"|S813|+2026-12-26T00:00:00Z/11
 Q115537584|Len|"Ever Feat"
 Q115537584|Lde|"Ever Feat"
 Q115537584|P137|Q706946|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: F-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
@@ -2337,7 +2348,7 @@ Q112152795|P2043|399.98U11573|S854|"https://www.evergreen-line.com/vesselparticu
 Q112152795|P2261|61.52U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q112152795|P1083|23992U488021|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q112152795|P729|+2022-03-10T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q116444079|P617|"1859"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q116444079|P617|"H1859A"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q116444079|P1093|236228|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q116444079|P2043|399.99U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: A-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q116444079$62c97528-4a46-3d62-20c3-e939dc1edcd8
@@ -3056,3 +3067,28 @@ Q117027986|P1083|8488U488021|S854|"https://absrecord.eagle.org/#/absrecord/searc
 Q117023729|P1448|en:"Hatsu Ethic"|P580|+2003-01-21T00:00:00Z/11|P582|+2008-01-25T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER ETHIC (IMO 9241293)"|S813|+2026-12-26T00:00:00Z/11
 Q117023729|P1448|en:"Ever Ethic"|P580|+2008-01-25T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER ETHIC (IMO 9241293)"|S813|+2026-12-26T00:00:00Z/11
 Q117023729|Aen|"Hatsu Ethic"
+Q116444079|P8047|Q804|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER ARIA (IMO 9909132)"|S813|+2026-12-26T00:00:00Z/11
+Q116444079|P532|Q3306|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER ARIA (IMO 9909132)"|S813|+2026-12-26T00:00:00Z/11
+Q116444079|P2317|"3E2585"|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER ARIA (IMO 9909132)"|S813|+2026-12-26T00:00:00Z/11
+Q116444079|P1093|236228|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER ARIA (IMO 9909132)"|S813|+2026-12-26T00:00:00Z/11
+Q116444079|P4519|224982.3U191118|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER ARIA (IMO 9909132)"|S813|+2026-12-26T00:00:00Z/11
+Q116444079|P2043|399.99U11573|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER ARIA (IMO 9909132)"|S813|+2026-12-26T00:00:00Z/11
+Q116444079|P2261|61.5U11573|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER ARIA (IMO 9909132)"|S813|+2026-12-26T00:00:00Z/11
+Q116444079|P1083|24004U488021|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER ARIA (IMO 9909132)"|S813|+2026-12-26T00:00:00Z/11
+Q116444079|P176|Q15411288|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER ARIA (IMO 9909132)"|S813|+2026-12-26T00:00:00Z/11
+Q116444079|P617|"H1859A"|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER ARIA (IMO 9909132)"|S813|+2026-12-26T00:00:00Z/11
+Q116444079|P729|+2022-09-13T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER ARIA (IMO 9909132)"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q116444079$3b17f0da-4790-8d63-2eef-ae3d64937e94
+Q83645086|P8047|Q145|P580|+2002-05-19T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER EAGLE (IMO 9241310)"|S813|+2026-12-26T00:00:00Z/11
+Q83645086|P532|Q84|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER EAGLE (IMO 9241310)"|S813|+2026-12-26T00:00:00Z/11
+Q83645086|P2317|"ZNZH6"|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER EAGLE (IMO 9241310)"|S813|+2026-12-26T00:00:00Z/11
+Q83645086|P1093|76067|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER EAGLE (IMO 9241310)"|S813|+2026-12-26T00:00:00Z/11
+Q83645086|P4519|75873U191118|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER EAGLE (IMO 9241310)"|S813|+2026-12-26T00:00:00Z/11
+Q83645086|P2043|299.99U11573|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER EAGLE (IMO 9241310)"|S813|+2026-12-26T00:00:00Z/11
+Q83645086|P2261|42.8U11573|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER EAGLE (IMO 9241310)"|S813|+2026-12-26T00:00:00Z/11
+Q83645086|P176|Q11357146|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER EAGLE (IMO 9241310)"|S813|+2026-12-26T00:00:00Z/11
+Q83645086|P617|"1251"|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER EAGLE (IMO 9241310)"|S813|+2026-12-26T00:00:00Z/11
+Q83645086|P729|+2001-10-30T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER EAGLE (IMO 9241310)"|S813|+2026-12-26T00:00:00Z/11
+Q83645086|P1448|en:"Hatsu Eagle"|P580|+2002-05-19T00:00:00Z/11|P582|+2008-12-21T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER EAGLE (IMO 9241310)"|S813|+2026-12-26T00:00:00Z/11
+Q83645086|P1448|en:"Ever Eagle"|P580|+2008-12-21T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER EAGLE (IMO 9241310)"|S813|+2026-12-26T00:00:00Z/11
+Q83645086|Aen|"Hatsu Eagle"
