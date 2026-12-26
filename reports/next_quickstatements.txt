@@ -1446,22 +1446,12 @@ Q84261682|Aen|"Seaboxer III"
 Q84261682|P137|Q466438|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: APL Oceania (IMO 9436070)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q84261682|P8047|Q30|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: APL Oceania (IMO 9436070)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q84261682|P1448|en:"APL Oceania"|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: APL Oceania (IMO 9436070)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
-Q84264248|P31|Q17210|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: APL Eagle (IMO 9760603)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
-Q84264248|Len|"APL Eagle"
-Q84264248|Lmul|"APL Eagle"
-Q84264248|Aen|"Mount Gough"
-Q84264248|P137|Q466438|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: APL Eagle (IMO 9760603)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
-Q84264248|P8047|Q30|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: APL Eagle (IMO 9760603)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
-Q84264248|P1448|en:"APL Eagle"|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: APL Eagle (IMO 9760603)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q84261682$7EE27BCE-84FD-4CF9-B7E5-DD449668FB30
--STATEMENT|Q84264248$61773A5E-40EE-4B36-BA84-AEADEA8BA0A2
 Q83638035|Lde|"APL Islander"
 Q83638035|Lga|"APL Islander"
 Q83638035|Aen|"CMA CGM Herodote"
 Q84261682|Lnb|"APL Oceania"
 Q84261682|Lpap|"APL Oceania"
-Q84264248|Lnb|"APL Eagle"
-Q84264248|Lpap|"APL Eagle"
 Q143076106|P8047|Q233|P580|+2026-10-01T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: CMA CGM Lorenzaccio (IMO 1021104)"|S813|+2026-12-26T00:00:00Z/11
 Q143076106|P1448|en:"CMA CGM Lorenzaccio"|P580|+2026-10-01T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: CMA CGM Lorenzaccio (IMO 1021104)"|S813|+2026-12-26T00:00:00Z/11
 Q143076106|P571|+2026-00-00T00:00:00Z/9|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: CMA CGM Lorenzaccio (IMO 1021104)"|S813|+2026-12-26T00:00:00Z/11
@@ -1511,3 +1501,25 @@ Q85977452|P1093|40560|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equ
 Q85977452|P571|+2009-00-00T00:00:00Z/9|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Messiniakos (IMO 9386495)"|S813|+2026-12-26T00:00:00Z/11
 Q85977452|P729|+2009-06-17T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Messiniakos (IMO 9386495)"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q85977452$F7427EAB-731E-41B9-946E-505DAB0BDE3C
+Q84264248|Len|"CNC Mercury"
+Q84264248|Lmul|"CNC Mercury"
+Q84264248|Lnb|"CNC Mercury"
+Q84264248|Lpap|"CNC Mercury"
+Q84264248|Aen|"Mount Gough"
+Q84264248|Aen|"APL Eagle"
+Q84264248|P31|Q17210|S854|"https://vesselregister.dnv.com/vesselregister/details/G118023"|S1476|en:"DNV Vessel Register: CNC MERCURY (IMO 9760603)"|S813|+2026-12-26T00:00:00Z/11
+Q84264248|P1448|en:"CNC Mercury"|S854|"https://vesselregister.dnv.com/vesselregister/details/G118023"|S1476|en:"DNV Vessel Register: CNC MERCURY (IMO 9760603)"|S813|+2026-12-26T00:00:00Z/11
+Q84264248|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/G118023"|S1476|en:"DNV Vessel Register: CNC MERCURY (IMO 9760603)"|S813|+2026-12-26T00:00:00Z/11
+Q84264248|P2317|"9HA5592"|S854|"https://vesselregister.dnv.com/vesselregister/details/G118023"|S1476|en:"DNV Vessel Register: CNC MERCURY (IMO 9760603)"|S813|+2026-12-26T00:00:00Z/11
+Q84264248|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/G118023"|S1476|en:"DNV Vessel Register: CNC MERCURY (IMO 9760603)"|S813|+2026-12-26T00:00:00Z/11
+Q84264248|P127|Q466438|S854|"https://vesselregister.dnv.com/vesselregister/details/G118023"|S1476|en:"DNV Vessel Register: CNC MERCURY (IMO 9760603)"|S813|+2026-12-26T00:00:00Z/11
+Q84264248|P571|+2016-10-26T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G118023"|S1476|en:"DNV Vessel Register: CNC MERCURY (IMO 9760603)"|S813|+2026-12-26T00:00:00Z/11
+Q84264248|P2043|169.957U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G118023"|S1476|en:"DNV Vessel Register: CNC MERCURY (IMO 9760603)"|S813|+2026-12-26T00:00:00Z/11
+Q84264248|P2261|28.096U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G118023"|S1476|en:"DNV Vessel Register: CNC MERCURY (IMO 9760603)"|S813|+2026-12-26T00:00:00Z/11
+Q84264248|P2262|9.5U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G118023"|S1476|en:"DNV Vessel Register: CNC MERCURY (IMO 9760603)"|S813|+2026-12-26T00:00:00Z/11
+Q84264248|P1093|18870|S854|"https://vesselregister.dnv.com/vesselregister/details/G118023"|S1476|en:"DNV Vessel Register: CNC MERCURY (IMO 9760603)"|S813|+2026-12-26T00:00:00Z/11
+Q84264248|P617|"698"|S854|"https://vesselregister.dnv.com/vesselregister/details/G118023"|S1476|en:"DNV Vessel Register: CNC MERCURY (IMO 9760603)"|S813|+2026-12-26T00:00:00Z/11
+Q84264248|P5006|"G118023"|S854|"https://vesselregister.dnv.com/vesselregister/details/G118023"|S1476|en:"DNV Vessel Register: CNC MERCURY (IMO 9760603)"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q84264248$61773A5E-40EE-4B36-BA84-AEADEA8BA0A2
+-STATEMENT|Q84264248$12CC00CF-D045-4FD9-A107-CAF7D0F6186E
+-STATEMENT|Q84264248$ADEF6064-FA50-45ED-B2D0-B8D5C547D8C7

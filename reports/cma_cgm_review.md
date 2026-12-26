@@ -2,15 +2,15 @@
 
 26 December 2026. CMA CGM, APL and Mercosul Line ships, counting `next_quickstatements.txt` as run.
 
-165 of 419 ships are missing something.
+164 of 418 ships are missing something.
 
 | Missing | Ships | Where to look |
 |---|---|---|
-| MMSI | 88 | Equasis; [IMO GISIS](https://gisis.imo.org) |
-| builder | 66 | Class register; shipbuilder releases |
+| MMSI | 87 | Equasis; [IMO GISIS](https://gisis.imo.org) |
+| builder | 65 | Class register; shipbuilder releases |
 | yard no. | 45 | Class register; shipbuilder releases |
 | home port | 32 | Class register; EU MRV |
-| build date | 20 | Class register; Equasis (year) |
+| build date | 19 | Class register; Equasis (year) |
 | beam | 3 | Class register |
 | tonnage | 2 | Class register; Equasis |
 | official name | 2 | Equasis; class register |
@@ -68,13 +68,12 @@ Equasis names the class
 | Marion Dufresne | 7208388 | official name, MMSI, build date, tonnage, yard no., home port |
 | CMA CGM Lyra | 9410806 | yard no. |
 
-### DNV (3)
+### DNV (2)
 
 [DNV Vessel Register](https://vesselregister.dnv.com)
 
 | Ship | IMO | Missing |
 |---|---|---|
-| APL Eagle | 9760603 | MMSI, build date, builder |
 | APL Islander | 9360142 | MMSI, build date |
 | APL Oceania | 9436070 | MMSI, build date |
 
@@ -182,6 +181,7 @@ APL Saipan (9239850), CMA CGM Adventure (9951575), CMA CGM Alceste (9997036), CM
 | 9454436 | CMA CGM Marco Polo (Q761593) | The data replaces United Kingdom with Bahamas on a Coast Guard record. Flag periods |
 | 9635652 | CMA CGM Voltaire (Q83638031) | ABS gives the Liberia flag, the Malta flag and three names the same date (23 November 2016). When did Liberia end? The review removes the unsourced Liberia statement |
 | – | CMA CGM Puerto Antioquia (no item) | The fleet list gives no IMO number, its page is "not found", and ITU gives 7001511, which fails the IMO check digit. No item is created. What is its IMO number? ITU has call sign C6GD7, MMSI 311001218, Bahamas (20 February 2025). |
+| 9760603 | CNC Mercury, was APL Eagle (Q84264248) | DNV gives the new name, the Malta flag, American President Lines as owner and CMA Ships Germany as manager, but no operator, so none is added. Who operates it? |
 
 **Older ITU records.** ITU last showed Malta (2021 to 2023) for these, and Wikidata has another flag. Which is current?
 
@@ -199,5 +199,7 @@ Each needs a source for its operator.
 | CMA CGM Lotus | – | ITU: call sign 6AJJ, MMSI 622112801, Egypt, 17 March 2025 |
 | CMA CGM Puerto Antioquia | – | ITU: call sign C6GD7, MMSI 311001218, Bahamas, 20 February 2025 |
 | President Carter | 9938389 | US flag, ex CMA CGM Silver Fern; the April 2025 MARAD list gives the operator as "Unknown" |
+
+VesselFinder values for the gaps above are in `vesselfinder_leads.csv`. They are leads, not references, and none is in the batch.
 
 The fleet is about 700 ships, so more are not on Wikidata or not covered here, mostly chartered ships, recent deliveries and ships that did not call in Europe in 2025.

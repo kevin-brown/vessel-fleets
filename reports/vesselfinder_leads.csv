@@ -1,0 +1,100 @@
+ship,imo,name_on_vesselfinder,flag,call_sign,mmsi,year,length,beam,gross_tonnage,filled,url
+CMA CGM Daytona,9976654,CMA CGM DAYTONA,Malta,9HA5940,256707000,2024,199.86,38.00,71631,"MMSI, build date",https://www.vesselfinder.com/vessels/details/9976654
+CMA CGM Dolomites,9926221,CMA CGM DOLOMITES,Belgium,ONLY,205239000,2024,240.03,42.80,60284,"MMSI, build date",https://www.vesselfinder.com/vessels/details/9926221
+CMA CGM Estoril,9964297,CMA CGM ESTORIL,Malta,9HA6650,248484000,2025,,,71631,"MMSI, build date",https://www.vesselfinder.com/vessels/details/9964297
+CMA CGM Etosha,9926219,CMA CGM ETOSHA,Portugal,CQ2137,255915679,2024,240.05,42.80,60284,"MMSI, build date",https://www.vesselfinder.com/vessels/details/9926219
+CMA CGM Le Mans,9994125,CMA CGM LE MANS,Malta,9HA6681,248560000,2025,,,71631,"MMSI, build date",https://www.vesselfinder.com/vessels/details/9994125
+CMA CGM Monza,9953808,CMA CGM MONZA,Malta,9HA6117,249121000,2024,199.90,38.00,71631,"MMSI, build date",https://www.vesselfinder.com/vessels/details/9953808
+CMA CGM Silverstone,9953793,CMA CGM SILVERSTONE,Malta,9HA5998,256854000,2024,199.90,38.02,71631,"MMSI, build date",https://www.vesselfinder.com/vessels/details/9953793
+CMA CGM Zingaro,9926192,CMA CGM ZINGARO,Portugal,CQ2153,255915695,2024,240.07,42.79,60284,"MMSI, build date",https://www.vesselfinder.com/vessels/details/9926192
+CMA CGM Masai Mara,9925825,CMA CGM MASAI MARA,Belgium,ONAA,205178000,2023,240.00,42.80,60284,build date,https://www.vesselfinder.com/vessels/details/9925825
+CMA CGM Hope,9897755,CMA CGM HOPE,Malta,9HA5466,229326000,2021,366.00,51.00,150783,MMSI,https://www.vesselfinder.com/vessels/details/9897755
+CMA CGM Iguacu,9859131,CMA CGM IGUACU,Malta,9HA5398,215966000,2021,365.98,51.00,150844,MMSI,https://www.vesselfinder.com/vessels/details/9859131
+CMA CGM Scandola,9859129,CMA CGM SCANDOLA,Malta,9HA5325,215839000,2020,366.00,51.00,150844,MMSI,https://www.vesselfinder.com/vessels/details/9859129
+CMA CGM Unity,9897767,CMA CGM UNITY,Malta,9HA5479,229389000,2021,366.00,51.00,150783,MMSI,https://www.vesselfinder.com/vessels/details/9897767
+Edison,9463011,EDISON,United Kingdom,2DXY2,235082896,2011,366.00,48.20,142052,build date,https://www.vesselfinder.com/vessels/details/9463011
+CMA CGM Argentina,9839909,CMA CGM ARGENTINA,Malta,9HA5066,215331000,2019,366.00,51.00,149314,build date,https://www.vesselfinder.com/vessels/details/9839909
+President Bush,9938353,PRESIDENT BUSH,United States of America,WPBU,367080000,2024,255.00,40.00,59052,"call sign, MMSI, length, beam",https://www.vesselfinder.com/vessels/details/9938353
+President Reagan,9938341,PRESIDENT REAGAN,United States of America,WPRU,368680000,2024,255.00,40.00,59052,"call sign, MMSI, length, beam",https://www.vesselfinder.com/vessels/details/9938341
+CMA CGM Christophe Colomb,9453559,CMA CGM CHRISTOPHE COLOMB,Malta,9HA5397,215965000,2009,365.50,51.20,151446,build date,https://www.vesselfinder.com/vessels/details/9453559
+President Truman,8616283,PRESIDENT 2,Sierra Leone,,,1988,275.22,39.40,61926,"flag, build date",https://www.vesselfinder.com/vessels/details/8616283
+Marion Dufresne,7208388,,,,,,,,,,https://www.vesselfinder.com/vessels/details/7208388
+APL Eagle,9760603,CNC MERCURY,Malta,9HA5592,229762000,2016,169.96,28.10,18870,"MMSI, build date",https://www.vesselfinder.com/vessels/details/9760603
+APL Islander,9360142,APL ISLANDER,United States of America,KGMQ,338459000,2007,170.00,27.20,17594,"MMSI, build date",https://www.vesselfinder.com/vessels/details/9360142
+APL Oceania,9436070,APL OCEANIA,United States of America,KDAB,367619000,2010,176.84,27.40,18485,"MMSI, build date",https://www.vesselfinder.com/vessels/details/9436070
+CMA CGM Alhambra,9961336,CMA CGM ALHAMBRA,Malta,9HA6101,249082000,2024,204.20,29.60,32245,MMSI,https://www.vesselfinder.com/vessels/details/9961336
+CMA CGM Escurial,9961374,CMA CGM ESCURIAL,Malta,9HA6186,249237000,2024,204.20,29.60,32245,MMSI,https://www.vesselfinder.com/vessels/details/9961374
+CMA CGM Indianapolis,9953717,CMA CGM INDIANAPOLIS,Malta,9HA5878,256542000,2023,199.80,38.02,71675,MMSI,https://www.vesselfinder.com/vessels/details/9953717
+CMA CGM Laguna,9938171,CMA CGM LAGUNA,France,FMYQ,228459700,2024,366.00,51.00,154598,MMSI,https://www.vesselfinder.com/vessels/details/9938171
+CMA CGM Mendelssohn,9449106,CMA CGM MENDELSSOHN,India,ATEQ2,419002049,2012,239.49,32.20,38364,MMSI,https://www.vesselfinder.com/vessels/details/9449106
+CMA CGM Monaco,9946075,CMA CGM MONACO,Malta,9HA5941,256700000,2024,199.90,38.02,71706,MMSI,https://www.vesselfinder.com/vessels/details/9946075
+CMA CGM Petra,9977701,CMA CGM PETRA,France,FNXX,228477600,2024,272.25,42.80,74739,MMSI,https://www.vesselfinder.com/vessels/details/9977701
+CMA CGM Phoenix,9597501,CMA CGM PHOENIX,United States of America,KCPM,338485000,2013,328.20,45.20,109699,tonnage,https://www.vesselfinder.com/vessels/details/9597501
+CMA CGM Tokyo,9629380,CMA CGM TOKYO,Malta,9HA6141,249172000,2013,270.90,42.80,70147,"build date, beam",https://www.vesselfinder.com/vessels/details/9629380
+CMA CGM Visby,9961324,CMA CGM VISBY,Malta,9HA6072,249030000,2024,204.20,29.60,32245,MMSI,https://www.vesselfinder.com/vessels/details/9961324
+President Grant,9938339,PRESIDENT GRANT,United States of America,KPGK,368146000,2024,255.00,40.00,59052,MMSI,https://www.vesselfinder.com/vessels/details/9938339
+President JQ Adams,9938327,PRESIDENT JQ ADAMS,United States of America,KPJQ,303583000,2024,255.50,40.00,59052,MMSI,https://www.vesselfinder.com/vessels/details/9938327
+President LB Johnson,9938377,PRESIDENT LB JOHNSON,United States of America,KPJG,338881000,2024,255.00,40.00,59052,MMSI,https://www.vesselfinder.com/vessels/details/9938377
+President Monroe,9938365,PRESIDENT MONROE,United States of America,WPMF,338172000,2024,255.00,40.00,59052,MMSI,https://www.vesselfinder.com/vessels/details/9938365
+Aknoul,8917883,AKNOUL,Bahamas,C6YU5,311045500,1993,122.00,19.00,6809,official name,https://www.vesselfinder.com/vessels/details/8917883
+CMA CGM Debussy,9445576,CMA CGM DEBUSSY,Malta,9HA6344,249662000,2009,262.06,32.20,41358,build date,https://www.vesselfinder.com/vessels/details/9445576
+CMA CGM Tarragona,9471214,CMA CGM TARRAGONA,Malta,9HA5743,256208000,2010,261.10,32.25,40542,build date,https://www.vesselfinder.com/vessels/details/9471214
+APL Saipan,9239850,APL SAIPAN,Malta,9HA5536,229607000,2002,168.80,27.20,16916,MMSI,https://www.vesselfinder.com/vessels/details/9239850
+CMA CGM Adventure,9951575,CMA CGM ADVENTURE,Malta,9HA6168,249210000,2024,268.03,43.00,73133,MMSI,https://www.vesselfinder.com/vessels/details/9951575
+CMA CGM Alceste,9997036,CMA CGM ALCESTE,Malta,9HA6647,248469000,2026,366.00,51.00,155965,MMSI,https://www.vesselfinder.com/vessels/details/9997036
+CMA CGM Almaviva,9450648,CMA CGM ALMAVIVA,Malta,9HA6068,249021000,2011,334.00,42.80,90931,MMSI,https://www.vesselfinder.com/vessels/details/9450648
+CMA CGM Amazonia,9938298,CMA CGM AMAZONIA,Malta,9HA6024,256910000,2024,336.00,51.00,129503,MMSI,https://www.vesselfinder.com/vessels/details/9938298
+CMA CGM Antigone,9996989,CMA CGM ANTIGONE,Malta,9HA6384,249787000,2025,366.00,51.00,155768,MMSI,https://www.vesselfinder.com/vessels/details/9996989
+CMA CGM Arctic,9867841,CMA CGM ARCTIC,Malta,9HA5601,229778000,2022,366.00,51.06,150844,MMSI,https://www.vesselfinder.com/vessels/details/9867841
+CMA CGM Baalbeck,9977713,CMA CGM BAALBECK,France,FNYJ,228478900,2025,272.00,33.00,74739,MMSI,https://www.vesselfinder.com/vessels/details/9977713
+CMA CGM Bahia,9938248,CMA CGM BAHIA,Malta,9HA5899,256598000,2023,336.00,51.00,129503,MMSI,https://www.vesselfinder.com/vessels/details/9938248
+CMA CGM Baikal,9926207,CMA CGM BAIKAL,Malta,9HA5991,256835000,2024,240.00,42.80,60284,MMSI,https://www.vesselfinder.com/vessels/details/9926207
+CMA CGM Bali,9867827,CMA CGM BALI,Malta,9HA5482,229393000,2021,366.01,51.00,150844,MMSI,https://www.vesselfinder.com/vessels/details/9867827
+CMA CGM Belem,9938286,CMA CGM BELEM,Malta,9HA6023,256909000,2024,336.00,51.00,129503,MMSI,https://www.vesselfinder.com/vessels/details/9938286
+CMA CGM Berenice,9997024,CMA CGM BERENICE,Malta,9HA6565,248231000,2026,366.00,51.00,155965,MMSI,https://www.vesselfinder.com/vessels/details/9997024
+CMA CGM Better Ways,9950557,CMA CGM BETTER WAYS,Malta,9HA5893,256587000,2023,272.00,42.80,73133,MMSI,https://www.vesselfinder.com/vessels/details/9950557
+CMA CGM Boldness,9948243,CMA CGM BOLDNESS,Malta,9HA5956,256744000,2024,272.00,42.80,73133,MMSI,https://www.vesselfinder.com/vessels/details/9948243
+CMA CGM Buzios,9938250,CMA CGM BUZIOS,Malta,9HA5926,256658000,2024,336.00,51.00,129503,MMSI,https://www.vesselfinder.com/vessels/details/9938250
+CMA CGM Byblos,9977725,CMA CGM BYBLOS,France,FNYK,228479600,2025,272.00,43.00,74739,MMSI,https://www.vesselfinder.com/vessels/details/9977725
+CMA CGM Carmen,9997000,CMA CGM CARMEN,Malta,9HA6486,248039000,2026,366.00,51.00,155768,MMSI,https://www.vesselfinder.com/vessels/details/9997000
+CMA CGM Copper,9996771,CMA CGM COPPER,Malta,9HA6527,248137000,2026,335.00,51.00,128060,MMSI,https://www.vesselfinder.com/vessels/details/9996771
+CMA CGM Dignity,9897779,CMA CGM DIGNITY,Malta,9HA5502,229463000,2022,365.95,51.00,150783,MMSI,https://www.vesselfinder.com/vessels/details/9897779
+CMA CGM Esmeralda,9997012,CMA CGM ESMERALDA,Malta,9HA6512,248097000,2026,366.00,51.00,155965,MMSI,https://www.vesselfinder.com/vessels/details/9997012
+CMA CGM Excellence,9948217,CMA CGM EXCELLENCE,Malta,9HA5857,256482000,2023,272.00,42.80,73133,MMSI,https://www.vesselfinder.com/vessels/details/9948217
+CMA CGM Exemplarity,9948229,CMA CGM EXEMPLARITY,Malta,9HA5858,256485000,2023,271.00,42.80,73133,MMSI,https://www.vesselfinder.com/vessels/details/9948229
+CMA CGM Fiordland,9969106,CMA CGM FIORDLAND,Liberia,5LNO9,636023410,2024,254.94,40.00,57907,MMSI,https://www.vesselfinder.com/vessels/details/9969106
+CMA CGM Gold,9996783,CMA CGM GOLD,Malta,9HA6593,248340000,2026,335.00,51.00,128060,MMSI,https://www.vesselfinder.com/vessels/details/9996783
+CMA CGM Harmony,9952828,CMA CGM HARMONY,Malta,9HA5997,256849000,2024,272.00,42.89,73133,MMSI,https://www.vesselfinder.com/vessels/details/9952828
+CMA CGM Imagination,9948231,CMA CGM IMAGINATION,Malta,9HA5955,256745000,2024,300.00,42.80,73133,MMSI,https://www.vesselfinder.com/vessels/details/9948231
+CMA CGM Integrity,9897781,CMA CGM INTEGRITY,Malta,9HA5503,229464000,2022,365.97,51.00,150783,MMSI,https://www.vesselfinder.com/vessels/details/9897781
+CMA CGM J. Adams,9780885,CMA CGM J. ADAMS,Malta,9HA4999,215181000,2017,365.96,48.20,141950,MMSI,https://www.vesselfinder.com/vessels/details/9780885
+CMA CGM Kauri,9938391,CMA CGM KAURI,Malta,9HA6153,249186000,2024,255.00,40.00,59052,MMSI,https://www.vesselfinder.com/vessels/details/9938391
+CMA CGM Kruger,9969091,CMA CGM KRUGER,Liberia,5LNA8,636023303,2023,254.94,40.00,57907,MMSI,https://www.vesselfinder.com/vessels/details/9969091
+CMA CGM Legacy,9951537,CMA CGM LEGACY,Malta,9HA5933,256676000,2023,268.01,43.00,73133,MMSI,https://www.vesselfinder.com/vessels/details/9951537
+CMA CGM Liberty,9897793,CMA CGM LIBERTY,Malta,9HA5504,229465000,2022,366.00,51.00,150783,MMSI,https://www.vesselfinder.com/vessels/details/9897793
+CMA CGM Litani,9705055,CMA CGM LITANI,Malta,9HA3793,256033000,2014,299.95,48.20,96704,MMSI,https://www.vesselfinder.com/vessels/details/9705055
+CMA CGM Mercantour,9969089,CMA CGM MERCANTOUR,Liberia,5LMZ6,636023293,2023,255.00,40.00,57907,MMSI,https://www.vesselfinder.com/vessels/details/9969089
+CMA CGM Mercury,9996719,CMA CGM MERCURY,Malta,9HA6347,249682000,2025,335.23,51.00,128060,MMSI,https://www.vesselfinder.com/vessels/details/9996719
+CMA CGM Nantong,9349629,CMA CGM NANTONG,Malta,9HA5635,229916000,2008,264.21,32.20,42020,MMSI,https://www.vesselfinder.com/vessels/details/9349629
+CMA CGM Osmium,9996757,CMA CGM OSMIUM,Malta,9HA6475,248002000,2026,335.00,51.00,128060,MMSI,https://www.vesselfinder.com/vessels/details/9996757
+CMA CGM Ouvea,9938406,CMA CGM OUVEA,Malta,9HA6200,249261000,2025,255.00,40.00,59052,MMSI,https://www.vesselfinder.com/vessels/details/9938406
+CMA CGM Palmyre,9977737,CMA CGM PALMYRE,France,FNYL,228479700,2025,272.00,43.00,74739,MMSI,https://www.vesselfinder.com/vessels/details/9977737
+CMA CGM Paraty,9938262,CMA CGM PARATY,Malta,9HA5980,256807000,2024,336.00,51.00,129503,MMSI,https://www.vesselfinder.com/vessels/details/9938262
+CMA CGM Passion,9951563,CMA CGM PASSION,Malta,9HA6098,249076000,2024,268.02,43.00,73133,MMSI,https://www.vesselfinder.com/vessels/details/9951563
+CMA CGM Patagonia,9894961,CMA CGM PATAGONIA,France,FMPQ,228409800,2021,366.00,51.00,153907,MMSI,https://www.vesselfinder.com/vessels/details/9894961
+CMA CGM Pointe du Piton,9975234,CMA CGM POINTE DU PITON,Malta,9HA6035,256950000,2024,272.21,42.80,74721,MMSI,https://www.vesselfinder.com/vessels/details/9975234
+CMA CGM Pointe Percee,9975258,CMA CGM POINTE PERCEE,Malta,9HA6036,256951000,2025,272.21,42.80,74721,MMSI,https://www.vesselfinder.com/vessels/details/9975258
+CMA CGM Pointe-Noire,9975246,CMA CGM POINTE-NOIRE,Malta,9HA6034,256948000,2024,272.21,42.80,74721,MMSI,https://www.vesselfinder.com/vessels/details/9975246
+CMA CGM Pride,9924429,CMA CGM PRIDE,Malta,9HA5650,229997000,2022,366.00,51.00,150783,MMSI,https://www.vesselfinder.com/vessels/details/9924429
+CMA CGM Rhone,9674543,CMA CGM RHONE,Malta,9HA3778,229989000,2015,299.95,48.20,96253,MMSI,https://www.vesselfinder.com/vessels/details/9674543
+CMA CGM Sao Paulo,9938274,CMA CGM SAO PAULO,Malta,9HA5981,256808000,2024,336.00,51.00,129503,MMSI,https://www.vesselfinder.com/vessels/details/9938274
+CMA CGM Silver,9996769,CMA CGM SILVER,Malta,9HA6492,248051000,2026,335.00,51.00,128060,MMSI,https://www.vesselfinder.com/vessels/details/9996769
+CMA CGM Symi,9867839,CMA CGM SYMI,Malta,9HA5600,229779000,2022,365.99,51.00,150844,MMSI,https://www.vesselfinder.com/vessels/details/9867839
+CMA CGM Syracuse,9977751,CMA CGM SYRACUSE,France,FNYM,228479800,2025,272.00,43.00,74739,MMSI,https://www.vesselfinder.com/vessels/details/9977751
+CMA CGM Taormina,9977749,CMA CGM TAORMINA,France,FNYN,228479900,2025,272.00,43.00,74739,MMSI,https://www.vesselfinder.com/vessels/details/9977749
+CMA CGM Thorium,9996745,CMA CGM THORIUM,Malta,9HA6420,249880000,2026,335.23,51.00,128060,MMSI,https://www.vesselfinder.com/vessels/details/9996745
+CMA CGM Veracruz,9418377,CMA CGM VERACRUZ,Brazil,PU7643,710033550,2010,228.62,32.22,36087,MMSI,https://www.vesselfinder.com/vessels/details/9418377
+CMA CGM Volga,9705081,CMA CGM VOLGA,Malta,9HA3846,256169000,2015,299.95,48.20,96704,MMSI,https://www.vesselfinder.com/vessels/details/9705081
+CMA CGM Wisdom,9952830,CMA CGM WISDOM,Malta,9HA5999,256852000,2024,272.30,42.80,73133,MMSI,https://www.vesselfinder.com/vessels/details/9952830
+President Carter,9938389,PRESIDENT CARTER,United States of America,WPCW,369006000,2024,255.00,40.00,59052,MMSI,https://www.vesselfinder.com/vessels/details/9938389
+CMA CGM Jakarta,9265574,JAKARTA,Taiwan,,,2002,148.00,23.28,9966,,https://www.vesselfinder.com/vessels/details/9265574
