@@ -25,11 +25,155 @@ Sources are the three company vessel pages (your screenshots), VesselFinder and 
 
 Name and flag history (https://www.equasis.org) would date the renames and reflaggings.
 
+## Register data pulls
+
+Class societies come from the IACS "Vessels in Class" file of 17 December 2026 (https://iacs.org.uk/membership/vessels-in-class), which covers all 282 ships. "Missing" means not yet on Wikidata.
+
+**101 ships need a pull from a register other than DNV.** The IACS search links each society's register.
+
+### Lloyd's Register (44)
+
+| Ship | IMO | Missing |
+|---|---|---|
+| Ain Snan Express | 9525869 | beam |
+| Al Manamah | 9349538 | DWT, beam |
+| Al Qibla Express | 9525924 | DWT, beam |
+| Al Riffa | 9525912 | DWT, beam |
+| Al Safat | 9349497 | DWT, beam |
+| Amalthea | 9397913 | beam |
+| Athens Express | 9525883 | DWT, beam |
+| Brisbane Express | 1071977 | builder, year, GT, DWT, length, beam |
+| Cabinda Express | 9578347 | builder, beam |
+| Cape Altius | 9848730 | DWT |
+| Cape Corfu | 9857432 | DWT |
+| Chacabuco | 9295957 | beam |
+| Colorado Express | 9349502 | DWT, beam |
+| Copiapo | 9687526 | beam |
+| Dammam Express | 9351036 | builder, DWT, beam |
+| Delaware Express | 9349514 | DWT, beam |
+| Durande | 1025540 | builder, year, length, beam |
+| ESL Khor Fakkan | 9406738 | beam |
+| Hudson Express | 9349564 | DWT |
+| Jazan | 9349540 | DWT, beam |
+| Jebel Ali | 9525936 | DWT, beam |
+| Kalahari Express | 9400095 | beam |
+| Kartika | 9353254 | beam |
+| Le Havre Express | 9332872 | beam |
+| Lori | 9631125 | beam |
+| Maipo | 9400083 | beam |
+| Malmo Express | 9525871 | builder, beam |
+| Matadi Express | 9405112 | beam |
+| Mehuin | 9400100 | beam |
+| Missouri Express | 9349552 | DWT, beam |
+| Mundra Express | 9408865 | DWT, beam |
+| Nordatlantic | 1025526 | builder, year, GT, DWT, length, beam |
+| Nordbaltic | 1025538 | builder, year, GT, DWT, length, beam |
+| Nordseraphina | 1025552 | builder, year, GT, DWT, length, beam |
+| Ontario Express | 9290816 | beam |
+| Potomac Express | 9349526 | beam |
+| Quebec Express | 9294836 | GT, DWT, beam |
+| Subic Bay Express | 9439759 | builder, year, GT, DWT, length, beam |
+| Tangier Express | 9525900 | builder, beam |
+| Tema Express | 9238765 | beam |
+| Ulanga | 9690080 | builder, GT, DWT, length, beam |
+| Umm Salal | 9525857 | DWT, beam |
+| Venetia | 9400203 | DWT, beam |
+| Zurich Express | 9525895 | builder, beam |
+
+### ABS (32)
+
+| Ship | IMO | Missing |
+|---|---|---|
+| AS Cypria | 9315812 | DWT, beam |
+| Acastos | 9973004 | builder, year, GT, DWT, length, beam |
+| Antibes Express | 9243186 | DWT, beam |
+| Buenos Aires Express | 9932476 | year, GT, DWT, length, beam |
+| Cali | 9631101 | DWT, beam |
+| Cape Town Express | 9301811 | DWT, beam |
+| Cat Lai Express | 9555230 | builder, year, GT, DWT, length, beam |
+| Cusco Express | 9267651 | DWT, beam |
+| Green Bay | 9983437 | builder, year, GT, DWT, length, beam |
+| Hazira Express | 9301809 | DWT, beam |
+| Irenes Rule | 9953561 | builder, year, GT, DWT, length, beam |
+| Irenes Wisdom | 9953391 | builder, year, GT, DWT, length, beam |
+| Itajai Express | 9520053 | builder, year, GT, DWT, length, beam |
+| Little Athina | 9980368 | DWT, beam |
+| Little Emma | 9980356 | builder, year, GT, DWT, length, beam |
+| Little Grace | 9555228 | builder, year, GT, DWT, length, beam |
+| Matilde A | 9292448 | beam |
+| Mirador Express | 9243174 | DWT, beam |
+| Montevideo Express | 9520041 | builder, year, GT, DWT, length, beam |
+| Rio Grande Express | 9301823 | builder, beam |
+| Rio de Janeiro Express | 9508902 | builder, year, GT, DWT, length, beam |
+| Salvador Express | 9793894 | beam |
+| Santa Catarina Express | 9793911 | beam |
+| Sao Paulo Express | 9786736 | DWT |
+| Seaspan Rio de Janeiro | 9301847 | DWT, beam |
+| Stadt Dresden | 9320049 | DWT, beam |
+| TSS Amber | 9241918 | DWT, beam |
+| TW Poorna | 9391672 | beam |
+| Velika | 9243162 | GT, DWT, beam |
+| W Kampala | 9215311 | beam |
+| W Klaipeda | 9211482 | DWT, beam |
+| W Kyrenia | 9211494 | DWT, beam |
+
+### Bureau Veritas (8)
+
+| Ship | IMO | Missing |
+|---|---|---|
+| Algeciras Express | 9227015 | DWT, beam |
+| Chennai Express | 9306158 | DWT, beam |
+| Humboldt Express | 9938444 | builder |
+| Ionikos | 9397614 | beam |
+| Iquique Express | 9938456 | builder |
+| Irenes Remedy | 9315850 | DWT, beam |
+| Irenes Reward | 9964168 | builder, year, GT, DWT, length, beam |
+| Maliakos | 9464247 | beam |
+
+### ClassNK (7)
+
+| Ship | IMO | Missing |
+|---|---|---|
+| Buenaventura Express | 9932488 | builder, year, GT, DWT, length, beam |
+| Dimitra C | 9250995 | DWT, beam |
+| FOS Express | 9348699 | DWT, beam |
+| Manzanillo Express | 9520039 | builder, year, GT, DWT, length, beam |
+| Port Kelang Express | 9294874 | beam |
+| Savannah | 9250971 | beam |
+| Seattle Express | 9348687 | beam |
+
+### RINA (7)
+
+| Ship | IMO | Missing |
+|---|---|---|
+| Colombia Express | 9635664 | beam |
+| Costa Rica Express | 9641235 | beam |
+| Czech | 9723241 | beam |
+| Little Concert | 9958523 | builder, year, GT, DWT, length, beam |
+| Marti Link | 9626259 | builder, beam |
+| Nicaragua Express | 9635676 | DWT, beam |
+| Panama Express | 9641223 | beam |
+
+### Korean Register (3)
+
+| Ship | IMO | Missing |
+|---|---|---|
+| Long Beach Express | 9348675 | DWT, beam |
+| Puerto Limon Express | 9434943 | beam |
+| Santa Marta Express | 9446104 | DWT, beam |
+
+### DNV
+
+The DNV records needed are pulled, and cover all the gaps on 38 ships. They are not in a batch yet. DNV could not fill:
+
+- Douala Express (9403463): builder and beam. No record was returned.
+- Jakarta Express (9539688): builder.
+
 ## Gaps
 
 - **The fleet pages name 282 of the 301 ships.**
 - **The fleet pages lag renames.** They still show Al Dahna, Al Nefud, Al Murabba, Linah, Afif and Tihama.
-- **Most added ships have no full DNV record**, so no builder or dimensions.
+- **Espirito Santo Express** (9793923): IACS shows its ABS class as suspended because of a casualty. Its operator statement is unchanged.
 - **Container capacity and operator start dates** are not filled.
 - **Two ships have no MMSI:** Matadi Express and Yokohama Express.
 - **Old date problems on Wikidata**, not from these batches: two start dates on a former name of ESL Mundra (Q52349107) and API Bhum (Q52354676), and a former builder name on Prague Express (Q52379241) that ends before it starts.
