@@ -4,18 +4,18 @@ Scope is the spider's: CMA CGM, APL and Mercosul Line.
 
 ## The batch: `next_quickstatements.txt`
 
-2370 commands:
+2480 commands:
 
 - **123 existing ships** get CMA CGM as operator.
 - **31 new items** are created for ships with no Wikidata item found by IMO number or name.
 - **Ship details** are filled in where an item lacked them and a citable source had them (see below).
-- **253 statements are removed** where a sourced fact disagrees with an unsourced one: 54 ports of registry, 62 flags, 71 call signs, 29 MMSI numbers, 12 operators, 9 lengths, 7 gross tonnages, 4 official names, 4 draughts, 1 yard number. One of the flags is "Nazism" on CMA CGM Jacques Saadé (Q103459981).
+- **257 statements are removed** where a sourced fact disagrees with an unsourced one: 56 ports of registry, 59 flags, 71 call signs, 29 MMSI numbers, 12 operators, 11 lengths, 9 gross tonnages, 4 official names, 4 draughts, 2 yard number. One of the flags is "Nazism" on CMA CGM Jacques Saadé (Q103459981).
 - **Labels** replace "IMO 1234567" placeholders and old names, and the old names are kept as aliases.
 - **No ranks** are set. No preferred statement on these items was in the way, so none is changed.
 
 The preview changes the current flag of 50 existing ships and gives 17 ships a first one.
 
-**Sources:** 1729 lines carry a reference. The rest create items, set labels, aliases and descriptions, or remove statements.
+**Sources:** 1834 lines carry a reference. The rest create items, set labels, aliases and descriptions, or remove statements.
 
 Lint passes with no errors. The preview shows no failing lines. It does report four items with two flags and no end date, which is expected from the rule below. It ran against item copies taken earlier on 25 December; a query showed none of the cached items had changed since.
 
@@ -89,17 +89,17 @@ Sources are the DNV Vessel Register, US Coast Guard PSIX, EU MRV, ITU MARS, and 
 
 | Detail | Added to existing items | Still missing |
 |---|---|---|
-| Date built | 109 | 99 |
-| Beam | 110 | 79 |
+| Date built | 116 | 97 |
+| Beam | 116 | 73 |
 | Official name | 106 | 11 |
 | Owner (only where it is CMA CGM) | 53 | 140 |
 | Port of registry | 44 | 9 |
-| Yard number | 42 | 76 |
+| Yard number | 50 | 66 |
 | Call sign | 51 | 6 |
-| Length | 15 | 28 |
+| Length | 16 | 25 |
 | Draught | 18 | not counted |
-| Gross tonnage | 10 | 31 |
-| Builder | 10 | 54 |
+| Gross tonnage | 10 | 29 |
+| Builder | 10 | 52 |
 | MMSI | 136 | 6 |
 
 - **MMSI:** 136 from the ITU register (MARS). It refused further requests (HTTP 403) several times, so the rest are in [Ships to look up on ITU](#ships-to-look-up-on-itu). A US record from 2022 for APL Saipan is left out, and so are UK records from 2018 where a Malta one exists: those numbers are probably obsolete.
@@ -110,6 +110,9 @@ Sources are the DNV Vessel Register, US Coast Guard PSIX, EU MRV, ITU MARS, and 
 
 ## Judgement calls
 
+- **ABS timeline dates:** flag changes are dated from the ABS vessel timeline. Where it shows a ship's only flag, or an entry dated before the ship was built, I added no date, since that looks like the date the record was made.
+- **CMA CGM Voltaire** (9635652, was Maersk Langkloof): ABS shows Liberia and then Malta, but gives both on 23 November 2016 along with three names, so I added Malta undated and still remove the unsourced Liberia statement. An Equasis history would let the Liberia period go back in.
+- **Gross tonnage** is ABS's registered (ITC) figure, 109,699 for the APL ships, not its estimate of 109,712. Where Wikidata's 109,712 has a source, both are kept.
 - **Coast Guard lengths are not used.** PSIX gives registered length, which is shorter than overall length (CMA CGM Amazon: 288.2 m against 299.99 m from ABS). I had treated the two as the same; those lines and the removals that rested on them are out.
 - **Which ships.** Those the EU MRV 2025 report lists under a CMA CGM company (CMA CGM SA, CMA Ships, CMA CGM International Shipping, CMA CGM Asia Shipping) and that carry a CMA CGM or APL name. That company is the ship manager in the ISM sense. I took it, together with the name, as enough for operator.
 - **Age of the evidence.** The report covers 2025. A tracker was used to check current names, but a ship could have left since.
@@ -399,16 +402,16 @@ Ships where DNV names a CMA CGM company as owner or manager are not listed for o
 |---|---|---|---|---|---|
 | APL Boston | 9597496 | Q117046834 | owner | operator | USCG |
 | APL Columbus | 9597525 | Q117046837 | owner | operator | USCG |
-| APL DETROIT | 9632208 | Q112161591 | owner, beam, yard no., official name | – | USCG |
+| APL DETROIT | 9632208 | Q112161591 | owner, official name | – | USCG |
 | APL Dublin | 9601314 | Q84262774 | owner | – | DNV |
-| APL Miami | 9597549 | Q83641591 | owner, beam, yard no. | operator | USCG |
-| APL New York | 9597484 | Q107071875 | owner, beam, yard no., length | operator | USCG |
+| APL Miami | 9597549 | Q83641591 | owner | operator | USCG |
+| APL New York | 9597484 | Q107071875 | owner | operator | USCG |
 | APL Paris | 9601302 | Q83631877 | owner | – | DNV |
 | APL Pheonix | 9597501 | Q116980528 | owner, tonnage, home port | operator | neither |
-| APL Saipan | 9239850 | new | MMSI, owner, build date, yard no., builder, tonnage, length | operator, flag, size or build year | USCG |
-| APL Savannah | 9597513 | Q83651781 | owner, beam, yard no. | operator | USCG |
+| APL Saipan | 9239850 | new | MMSI, owner | operator | USCG |
+| APL Savannah | 9597513 | Q83651781 | owner | operator | USCG |
 | APL Southampton | 9462017 | Q83638404 | owner | – | DNV |
-| APL Vancouver | 9597472 | Q117046832 | owner, yard no. | operator, size or build year | USCG |
+| APL Vancouver | 9597472 | Q117046832 | owner | operator | USCG |
 | Akadimos | 9706308 | Q104034827 | owner | operator | USCG |
 | CC CHAMPS ELYSEES | 9839131 | Q104379689 | owner, beam, builder | operator | neither |
 | CMA CGM Adonis | 9882528 | new | owner, beam, yard no., builder, tonnage, length | operator, flag, size or build year | USCG |
@@ -422,7 +425,7 @@ Ships where DNV names a CMA CGM company as owner or manager are not listed for o
 | CMA CGM Apollon | 9882516 | new | owner, beam, yard no., builder, tonnage, length | operator, size or build year | USCG |
 | CMA CGM Aquila | 9410741 | Q83631926 | owner, beam, yard no. | operator | USCG |
 | CMA CGM Argon | 9996692 | new | owner | – | DNV |
-| CMA CGM Barracuda | 9322475 | Q105764487 | owner, beam | operator | USCG |
+| CMA CGM Barracuda | 9322475 | Q105764487 | owner | operator | USCG |
 | CMA CGM Benjamin Franklin | 9706891 | Q22248113 | beam, builder | – | USCG |
 | CMA CGM Big Sur | 9938169 | new | owner, build date, beam, yard no., builder, tonnage, length | operator | neither |
 | CMA CGM Blue Whale | 9317963 | Q83641264 | owner, yard no., length | operator, size or build year | USCG |
@@ -455,7 +458,7 @@ Ships where DNV names a CMA CGM company as owner or manager are not listed for o
 | CMA CGM Fort St Pierre | 9261891 | Q2931718 | owner, beam | operator | USCG |
 | CMA CGM Fort Ste Marie | 9261906 | Q22248256 | owner, beam, yard no. | operator | USCG |
 | CMA CGM Galapagos | 9894997 | new | owner, yard no., builder, tonnage, home port, length | operator, size or build year | USCG |
-| CMA CGM Ganges | 9718117 | new | owner, build date, yard no., builder, tonnage, length | operator, size or build year | USCG |
+| CMA CGM Ganges | 9718117 | new | owner | operator | USCG |
 | CMA CGM Gemini | 9410791 | Q83597654 | owner, yard no. | operator, size or build year | USCG |
 | CMA CGM Georg Forster | 9702144 | Q21512813 | beam | – | neither |
 | CMA CGM Goya | 9365972 | Q52377771 | owner, beam | operator | neither |
@@ -536,13 +539,13 @@ Ships where DNV names a CMA CGM company as owner or manager are not listed for o
 | Irenes Rainbow | 9303780 | Q105303571 | owner, beam, yard no. | operator, size or build year | USCG |
 | Irenes Rose | 9363417 | Q105765964 | builder | – | DNV |
 | Ital Laguna | 9322463 | Q105764485 | owner, beam | operator | USCG |
-| Ital Lirica | 9322487 | Q83631953 | owner, yard no. | operator, size or build year | USCG |
-| Ital Lunare | 9322499 | Q52375687 | owner, yard no. | operator, size or build year | USCG |
+| Ital Lirica | 9322487 | Q83631953 | owner | operator | USCG |
+| Ital Lunare | 9322499 | Q52375687 | owner | operator | USCG |
 | Kuo Lin | 9796511 | Q84264270 | MMSI, builder | – | DNV |
 | Kuo Long | 9796509 | Q84264267 | MMSI, builder | – | DNV |
 | Lilly Schulte | 9449106 | Q84262061 | MMSI, builder | – | DNV |
 | MCC Kyoto | 9357547 | Q84260098 | owner, beam, builder | operator | neither |
-| Maersk Langkloof | 9635652 | Q83638031 | owner, beam, yard no. | operator | USCG |
+| Maersk Langkloof | 9635652 | Q83638031 | owner | operator | USCG |
 | Marion Dufresne | 7208388 | Q15833995 | MMSI, owner, yard no., official name, tonnage, home port | – | neither |
 | Melbourne Strait | 9362736 | Q84261635 | builder | – | DNV |
 | NYK Themis | 9356696 | Q52377431 | owner, beam, yard no. | – | DNV |
@@ -589,17 +592,16 @@ The batch brings 41 of the 57 flags that looked out of date into line. A tracker
 
 ## Register lookups, by class society
 
-121 ships could gain something from their class register. The class comes from the [IACS vessels-in-class file](https://iacs.org.uk/membership/vessels-in-class) of 17 December 2026. Search each register by IMO number.
+110 ships could gain something from their class register. The class comes from the [IACS vessels-in-class file](https://iacs.org.uk/membership/vessels-in-class) of 17 December 2026. Search each register by IMO number.
 
 - **What a register can settle:** build date, size, tonnage, yard, call sign, name, home port and flag. Not the operator, and do not count on MMSI.
-- **Left out:** 11 DNV-classed ships whose DNV record I have already used, 7 ships covered by ABS and Indian Register records you sent, and 18 ships missing nothing a register holds.
+- **Left out:** 11 DNV-classed ships whose DNV record I have already used, 18 ships covered by ABS and Indian Register records you sent, and 17 ships missing nothing a register holds.
 - **"Also listed with"** means IACS shows a second current entry. Try the first society first.
 
 | Class society | Ships | Where to search |
 |---|---|---|
 | Bureau Veritas | 96 | [BV fleet search](https://marine-offshore.bureauveritas.com/bv-fleet) |
 | China Classification Society | 12 | [CCS](https://www.ccs.org.cn) |
-| American Bureau of Shipping | 11 | [ABS](https://ww2.eagle.org) |
 | Lloyd's Register | 1 | [Lloyd's Register](https://www.lr.org) |
 | Not listed by IACS | 1 | Equasis names the class |
 
@@ -720,24 +722,6 @@ The batch brings 41 of the 57 flags that looked out of date into line. A tracker
 | CMA CGM Rodolphe | 9729075 | builder | DNV |
 | CMA CGM Sorbonne | 9839210 | beam, yard no., builder, tonnage, home port | Bureau Veritas |
 | CMA CGM Trocadero | 9839167 | beam, tonnage | Bureau Veritas |
-
-### American Bureau of Shipping (11)
-
-In priority order: flag first, then call sign, then the number of facts missing. Stop wherever ABS cuts you off.
-
-| Ship | IMO | To get | Also listed with |
-|---|---|---|---|
-| APL Saipan | 9239850 | build date, yard no., builder, tonnage, length, second source: flag, second source: size or build year | – |
-| CMA CGM Ganges | 9718117 | build date, yard no., builder, tonnage, length, second source: size or build year | – |
-| APL DETROIT | 9632208 | beam, yard no., official name | – |
-| APL New York | 9597484 | beam, yard no., length | – |
-| APL Miami | 9597549 | beam, yard no. | – |
-| APL Savannah | 9597513 | beam, yard no. | – |
-| APL Vancouver | 9597472 | yard no., second source: size or build year | – |
-| Ital Lirica | 9322487 | yard no., second source: size or build year | – |
-| Ital Lunare | 9322499 | yard no., second source: size or build year | – |
-| Maersk Langkloof | 9635652 | beam, yard no. | – |
-| CMA CGM Barracuda | 9322475 | beam | – |
 
 ### Lloyd's Register (1)
 

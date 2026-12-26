@@ -198,10 +198,8 @@ Q84264535|P571|+2007-07-12T00:00:00Z/11|S854|"https://vesselregister.dnv.com/ves
 Q84264535|P127|Q1023867|S854|"https://vesselregister.dnv.com/vesselregister/details/G130281"|S1476|en:"DNV Vessel Register: CMA CGM ISKENDERUN (IMO 9321902)"|S813|+2026-12-25T00:00:00Z/11
 Q105764487|P1448|en:"CMA CGM Barracuda"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q83631953|P2261|32.2U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM DOLPHIN (IMO 9322487)"|S813|+2026-12-25T00:00:00Z/11
-Q83631953|P571|+2007-00-00T00:00:00Z/9|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM DOLPHIN (IMO 9322487)"|S813|+2026-12-25T00:00:00Z/11
 Q83631953|P532|Q23800|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q52375687|P2261|32.2U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM MANTA RAY (IMO 9322499)"|S813|+2026-12-25T00:00:00Z/11
-Q52375687|P571|+2007-00-00T00:00:00Z/9|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM MANTA RAY (IMO 9322499)"|S813|+2026-12-25T00:00:00Z/11
 Q52375687|P532|Q23800|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q83631960|P2261|32.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G130284"|S1476|en:"DNV Vessel Register: CMA CGM ALIAGA (IMO 9323039)"|S813|+2026-12-25T00:00:00Z/11
 Q83631960|P571|+2008-04-14T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G130284"|S1476|en:"DNV Vessel Register: CMA CGM ALIAGA (IMO 9323039)"|S813|+2026-12-25T00:00:00Z/11
@@ -619,11 +617,9 @@ Q84264535|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details
 -STATEMENT|Q84264535$a6d87258-44a5-6469-3d22-12f69f369f4e
 -STATEMENT|Q105764485$8BEC8238-1B10-47CC-AF37-9A824DFAE3BE
 Q105764485|P532|Q23800|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
--STATEMENT|Q83631953$1DD96664-497C-494F-BF41-10FFFCC61BCB
 Q83631953|P8047|Q233|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM DOLPHIN (IMO 9322487)"|S813|+2026-12-25T00:00:00Z/11
 -STATEMENT|Q52375687$7E34F88E-F356-47D1-811A-80561DA99699
 Q52375687|P2317|"9HA5683"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM MANTA RAY (IMO 9322499)"|S813|+2026-12-25T00:00:00Z/11
--STATEMENT|Q52375687$29E43953-363C-4ABA-8CDF-0B81223C9552
 Q52375687|P8047|Q233|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM MANTA RAY (IMO 9322499)"|S813|+2026-12-25T00:00:00Z/11
 Q83631960|P2317|"9HA5518"|S854|"https://vesselregister.dnv.com/vesselregister/details/G130284"|S1476|en:"DNV Vessel Register: CMA CGM ALIAGA (IMO 9323039)"|S813|+2026-12-25T00:00:00Z/11
 -STATEMENT|Q83631960$AE667BEC-06EA-41B1-BB91-4ACD1477AAB8
@@ -1068,7 +1064,6 @@ Q52379277|P587|"311044200"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1
 Q52379277|P2317|"C6YS8"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM AFRICA THREE, call sign C6YS8 (updated 16 August 2024)"|S813|+2026-12-26T00:00:00Z/11
 Q52379277|P8047|Q778|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM AFRICA THREE, call sign C6YS8 (updated 16 August 2024)"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q83630920$F508EBA7-6F1E-470C-A237-FA9C942CB626
--STATEMENT|Q105764487$F9275E23-E774-4ABD-9597-AAB7032BC90D
 -STATEMENT|Q105764487$328AF393-AD22-42E4-A8B6-E406B1107820
 -STATEMENT|Q105764487$6814CC2C-C8B4-4AF6-8186-B22C57A4FBEB
 -STATEMENT|Q5012847$7888882A-59E0-4CB1-8182-12856F35DF1D
@@ -1867,6 +1862,104 @@ Q142289146|P8047|Q142|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|e
 Q142289146|P1448|en:"CMA CGM Orsay"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM ORSAY, call sign FPCY (updated 19 August 2026)"|S813|+2026-12-26T00:00:00Z/11
 Q142289146|Lmul|"CMA CGM Orsay"
 Q142289146|Len|"CMA CGM Orsay"
+Q112161591|P8047|Q334|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL DETROIT (IMO 9632208), class number 14236430"|S813|+2026-12-26T00:00:00Z/11
+Q112161591|P2317|"9V9925"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL DETROIT (IMO 9632208), class number 14236430"|S813|+2026-12-26T00:00:00Z/11
+Q112161591|P532|Q334|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL DETROIT (IMO 9632208), class number 14236430"|S813|+2026-12-26T00:00:00Z/11
+Q112161591|P571|+2014-03-07T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL DETROIT (IMO 9632208), class number 14236430"|S813|+2026-12-26T00:00:00Z/11
+Q112161591|P2043|328.2U11573|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL DETROIT (IMO 9632208), class number 14236430"|S813|+2026-12-26T00:00:00Z/11
+Q112161591|P2261|45.2U11573|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL DETROIT (IMO 9632208), class number 14236430"|S813|+2026-12-26T00:00:00Z/11
+Q112161591|P617|"4260"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL DETROIT (IMO 9632208), class number 14236430"|S813|+2026-12-26T00:00:00Z/11
+Q112161591|P1093|109699|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL DETROIT (IMO 9632208), class number 14236430"|S813|+2026-12-26T00:00:00Z/11
+Q112161591|P176|Q497860|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL DETROIT (IMO 9632208), class number 14236430"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q112161591$def52dd7-40de-6d34-520a-a3a314d8faae
+Q107071875|P8047|Q334|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL NEW YORK (IMO 9597484), class number 13226106"|S813|+2026-12-26T00:00:00Z/11
+Q107071875|P2317|"9V9916"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL NEW YORK (IMO 9597484), class number 13226106"|S813|+2026-12-26T00:00:00Z/11
+Q107071875|P532|Q334|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL NEW YORK (IMO 9597484), class number 13226106"|S813|+2026-12-26T00:00:00Z/11
+Q107071875|P571|+2013-04-26T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL NEW YORK (IMO 9597484), class number 13226106"|S813|+2026-12-26T00:00:00Z/11
+Q107071875|P2043|328.2U11573|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL NEW YORK (IMO 9597484), class number 13226106"|S813|+2026-12-26T00:00:00Z/11
+Q107071875|P2261|45.2U11573|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL NEW YORK (IMO 9597484), class number 13226106"|S813|+2026-12-26T00:00:00Z/11
+Q107071875|P617|"4241"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL NEW YORK (IMO 9597484), class number 13226106"|S813|+2026-12-26T00:00:00Z/11
+Q107071875|P1093|109699|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL NEW YORK (IMO 9597484), class number 13226106"|S813|+2026-12-26T00:00:00Z/11
+Q107071875|P176|Q497860|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL NEW YORK (IMO 9597484), class number 13226106"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q107071875$10014FC7-786D-4FAA-BE3B-4B6D1E88F6E8
+Q83641591|P8047|Q334|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL MIAMI (IMO 9597549), class number 14226113"|S813|+2026-12-26T00:00:00Z/11
+Q83641591|P2317|"9V9922"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL MIAMI (IMO 9597549), class number 14226113"|S813|+2026-12-26T00:00:00Z/11
+Q83641591|P532|Q334|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL MIAMI (IMO 9597549), class number 14226113"|S813|+2026-12-26T00:00:00Z/11
+Q83641591|P571|+2014-02-21T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL MIAMI (IMO 9597549), class number 14226113"|S813|+2026-12-26T00:00:00Z/11
+Q83641591|P2043|328.2U11573|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL MIAMI (IMO 9597549), class number 14226113"|S813|+2026-12-26T00:00:00Z/11
+Q83641591|P2261|45.2U11573|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL MIAMI (IMO 9597549), class number 14226113"|S813|+2026-12-26T00:00:00Z/11
+Q83641591|P617|"4247"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL MIAMI (IMO 9597549), class number 14226113"|S813|+2026-12-26T00:00:00Z/11
+Q83641591|P1093|109699|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL MIAMI (IMO 9597549), class number 14226113"|S813|+2026-12-26T00:00:00Z/11
+Q83641591|P176|Q497860|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL MIAMI (IMO 9597549), class number 14226113"|S813|+2026-12-26T00:00:00Z/11
+Q83651781|P8047|Q334|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL SAVANNAH (IMO 9597513), class number 13226109"|S813|+2026-12-26T00:00:00Z/11
+Q83651781|P2317|"9V9919"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL SAVANNAH (IMO 9597513), class number 13226109"|S813|+2026-12-26T00:00:00Z/11
+Q83651781|P532|Q334|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL SAVANNAH (IMO 9597513), class number 13226109"|S813|+2026-12-26T00:00:00Z/11
+Q83651781|P571|+2013-09-02T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL SAVANNAH (IMO 9597513), class number 13226109"|S813|+2026-12-26T00:00:00Z/11
+Q83651781|P2043|328.2U11573|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL SAVANNAH (IMO 9597513), class number 13226109"|S813|+2026-12-26T00:00:00Z/11
+Q83651781|P2261|45.2U11573|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL SAVANNAH (IMO 9597513), class number 13226109"|S813|+2026-12-26T00:00:00Z/11
+Q83651781|P617|"4244"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL SAVANNAH (IMO 9597513), class number 13226109"|S813|+2026-12-26T00:00:00Z/11
+Q83651781|P1093|109699|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL SAVANNAH (IMO 9597513), class number 13226109"|S813|+2026-12-26T00:00:00Z/11
+Q83651781|P176|Q497860|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL SAVANNAH (IMO 9597513), class number 13226109"|S813|+2026-12-26T00:00:00Z/11
+Q117046832|P8047|Q334|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL VANCOUVER (IMO 9597472), class number 13226105"|S813|+2026-12-26T00:00:00Z/11
+Q117046832|P2317|"9V9915"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL VANCOUVER (IMO 9597472), class number 13226105"|S813|+2026-12-26T00:00:00Z/11
+Q117046832|P532|Q334|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL VANCOUVER (IMO 9597472), class number 13226105"|S813|+2026-12-26T00:00:00Z/11
+Q117046832|P571|+2013-03-22T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL VANCOUVER (IMO 9597472), class number 13226105"|S813|+2026-12-26T00:00:00Z/11
+Q117046832|P2043|328.2U11573|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL VANCOUVER (IMO 9597472), class number 13226105"|S813|+2026-12-26T00:00:00Z/11
+Q117046832|P2261|45.2U11573|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL VANCOUVER (IMO 9597472), class number 13226105"|S813|+2026-12-26T00:00:00Z/11
+Q117046832|P617|"4240"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL VANCOUVER (IMO 9597472), class number 13226105"|S813|+2026-12-26T00:00:00Z/11
+Q117046832|P1093|109699|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL VANCOUVER (IMO 9597472), class number 13226105"|S813|+2026-12-26T00:00:00Z/11
+Q117046832|P176|Q497860|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL VANCOUVER (IMO 9597472), class number 13226105"|S813|+2026-12-26T00:00:00Z/11
+Q83631953|P8047|Q38|P580|+2007-04-02T00:00:00Z/11|P582|+2022-05-19T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM DOLPHIN (IMO 9322487), class number 07181469"|S813|+2026-12-26T00:00:00Z/11
+Q83631953|P8047|Q233|P580|+2022-05-19T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM DOLPHIN (IMO 9322487), class number 07181469"|S813|+2026-12-26T00:00:00Z/11
+Q83631953|P1448|en:"CMA CGM Dolphin"|P580|+2022-05-19T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM DOLPHIN (IMO 9322487), class number 07181469"|S813|+2026-12-26T00:00:00Z/11
+Q83631953|P1448|en:"Ital Lirica"|P582|+2022-05-19T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM DOLPHIN (IMO 9322487), class number 07181469"|S813|+2026-12-26T00:00:00Z/11
+Q83631953|P2317|"9HA5638"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM DOLPHIN (IMO 9322487), class number 07181469"|S813|+2026-12-26T00:00:00Z/11
+Q83631953|P532|Q23800|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM DOLPHIN (IMO 9322487), class number 07181469"|S813|+2026-12-26T00:00:00Z/11
+Q83631953|P571|+2007-04-02T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM DOLPHIN (IMO 9322487), class number 07181469"|S813|+2026-12-26T00:00:00Z/11
+Q83631953|P2043|294.05U11573|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM DOLPHIN (IMO 9322487), class number 07181469"|S813|+2026-12-26T00:00:00Z/11
+Q83631953|P2261|32.2U11573|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM DOLPHIN (IMO 9322487), class number 07181469"|S813|+2026-12-26T00:00:00Z/11
+Q83631953|P617|"N-154"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM DOLPHIN (IMO 9322487), class number 07181469"|S813|+2026-12-26T00:00:00Z/11
+Q83631953|P1093|54152|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM DOLPHIN (IMO 9322487), class number 07181469"|S813|+2026-12-26T00:00:00Z/11
+Q83631953|P176|Q489195|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM DOLPHIN (IMO 9322487), class number 07181469"|S813|+2026-12-26T00:00:00Z/11
+Q52375687|P8047|Q38|P582|+2022-07-04T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM MANTA RAY (IMO 9322499), class number 07181470"|S813|+2026-12-26T00:00:00Z/11
+Q52375687|P8047|Q233|P580|+2022-07-04T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM MANTA RAY (IMO 9322499), class number 07181470"|S813|+2026-12-26T00:00:00Z/11
+Q52375687|P1448|en:"CMA CGM Manta Ray"|P580|+2022-07-04T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM MANTA RAY (IMO 9322499), class number 07181470"|S813|+2026-12-26T00:00:00Z/11
+Q52375687|P1448|en:"Ital Lunare"|P582|+2022-07-04T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM MANTA RAY (IMO 9322499), class number 07181470"|S813|+2026-12-26T00:00:00Z/11
+Q52375687|P2317|"9HA5683"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM MANTA RAY (IMO 9322499), class number 07181470"|S813|+2026-12-26T00:00:00Z/11
+Q52375687|P532|Q23800|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM MANTA RAY (IMO 9322499), class number 07181470"|S813|+2026-12-26T00:00:00Z/11
+Q52375687|P571|+2007-05-21T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM MANTA RAY (IMO 9322499), class number 07181470"|S813|+2026-12-26T00:00:00Z/11
+Q52375687|P2043|294.05U11573|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM MANTA RAY (IMO 9322499), class number 07181470"|S813|+2026-12-26T00:00:00Z/11
+Q52375687|P2261|32.2U11573|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM MANTA RAY (IMO 9322499), class number 07181470"|S813|+2026-12-26T00:00:00Z/11
+Q52375687|P617|"N-155"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM MANTA RAY (IMO 9322499), class number 07181470"|S813|+2026-12-26T00:00:00Z/11
+Q52375687|P1093|54152|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM MANTA RAY (IMO 9322499), class number 07181470"|S813|+2026-12-26T00:00:00Z/11
+Q52375687|P176|Q489195|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM MANTA RAY (IMO 9322499), class number 07181470"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q52375687$D24D1D0F-806B-44B9-8514-4F43D31A7402
+Q83638031|P8047|Q233|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM VOLTAIRE (IMO 9635652), class number 13234883"|S813|+2026-12-26T00:00:00Z/11
+Q83638031|P2317|"9HA5622"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM VOLTAIRE (IMO 9635652), class number 13234883"|S813|+2026-12-26T00:00:00Z/11
+Q83638031|P532|Q23800|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM VOLTAIRE (IMO 9635652), class number 13234883"|S813|+2026-12-26T00:00:00Z/11
+Q83638031|P571|+2013-01-25T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM VOLTAIRE (IMO 9635652), class number 13234883"|S813|+2026-12-26T00:00:00Z/11
+Q83638031|P2043|270.07U11573|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM VOLTAIRE (IMO 9635652), class number 13234883"|S813|+2026-12-26T00:00:00Z/11
+Q83638031|P2261|42.8U11573|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM VOLTAIRE (IMO 9635652), class number 13234883"|S813|+2026-12-26T00:00:00Z/11
+Q83638031|P617|"S606"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM VOLTAIRE (IMO 9635652), class number 13234883"|S813|+2026-12-26T00:00:00Z/11
+Q83638031|P1093|71112|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM VOLTAIRE (IMO 9635652), class number 13234883"|S813|+2026-12-26T00:00:00Z/11
+Q83638031|P176|Q489251|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM VOLTAIRE (IMO 9635652), class number 13234883"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q83638031$74C8761A-E8EF-49D7-A04D-6543AC8FE405
+Q105764487|P8047|Q38|P582|+2022-03-17T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM BARRACUDA (IMO 9322475), class number 07181468"|S813|+2026-12-26T00:00:00Z/11
+Q105764487|P8047|Q233|P580|+2022-03-17T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM BARRACUDA (IMO 9322475), class number 07181468"|S813|+2026-12-26T00:00:00Z/11
+Q105764487|P1448|en:"CMA CGM Barracuda"|P580|+2022-03-17T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM BARRACUDA (IMO 9322475), class number 07181468"|S813|+2026-12-26T00:00:00Z/11
+Q105764487|P1448|en:"Ital Libera"|P582|+2022-03-17T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM BARRACUDA (IMO 9322475), class number 07181468"|S813|+2026-12-26T00:00:00Z/11
+Q105764487|Aen|"Ital Libera"
+Q105764487|P2317|"9HA5614"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM BARRACUDA (IMO 9322475), class number 07181468"|S813|+2026-12-26T00:00:00Z/11
+Q105764487|P532|Q23800|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM BARRACUDA (IMO 9322475), class number 07181468"|S813|+2026-12-26T00:00:00Z/11
+Q105764487|P571|+2007-02-14T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM BARRACUDA (IMO 9322475), class number 07181468"|S813|+2026-12-26T00:00:00Z/11
+Q105764487|P2043|294.05U11573|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM BARRACUDA (IMO 9322475), class number 07181468"|S813|+2026-12-26T00:00:00Z/11
+Q105764487|P2261|32.2U11573|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM BARRACUDA (IMO 9322475), class number 07181468"|S813|+2026-12-26T00:00:00Z/11
+Q105764487|P617|"N-153"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM BARRACUDA (IMO 9322475), class number 07181468"|S813|+2026-12-26T00:00:00Z/11
+Q105764487|P1093|54152|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM BARRACUDA (IMO 9322475), class number 07181468"|S813|+2026-12-26T00:00:00Z/11
+Q105764487|P176|Q489195|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM BARRACUDA (IMO 9322475), class number 07181468"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q105764487$A5259BB3-422C-4DA5-A0C7-05490FBD03CA
+-STATEMENT|Q105764487$88697370-DDD2-4E62-A7D9-203E85A0BCCC
+-STATEMENT|Q105764487$7B4F854B-65FC-4C81-90FF-59B5893D83D7
 CREATE
 LAST|Len|"APL Saipan"
 LAST|Den|"container ship"
@@ -1874,10 +1967,19 @@ LAST|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|
 LAST|P458|"9239850"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P137|Q1023867|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"APL Saipan"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-LAST|P8047|Q233|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-LAST|P2317|"WDJ2573"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: APL SAIPAN (IMO 9239850)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P2261|27.2U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: APL SAIPAN (IMO 9239850)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P532|Q23800|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q30|P580|+2016-12-21T00:00:00Z/11|P582|+2021-11-04T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL SAIPAN (IMO 9239850), class number 02270487"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q1014|P580|+2021-11-04T00:00:00Z/11|P582|+2022-10-10T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL SAIPAN (IMO 9239850), class number 02270487"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q233|P580|+2022-10-10T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL SAIPAN (IMO 9239850), class number 02270487"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9HA5536"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL SAIPAN (IMO 9239850), class number 02270487"|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL SAIPAN (IMO 9239850), class number 02270487"|S813|+2026-12-26T00:00:00Z/11
+LAST|P571|+2002-04-08T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL SAIPAN (IMO 9239850), class number 02270487"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|168.8U11573|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL SAIPAN (IMO 9239850), class number 02270487"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|27.2U11573|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL SAIPAN (IMO 9239850), class number 02270487"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"652"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL SAIPAN (IMO 9239850), class number 02270487"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|16916|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL SAIPAN (IMO 9239850), class number 02270487"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q489195|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL SAIPAN (IMO 9239850), class number 02270487"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Gulf Express"
 LAST|Den|"container ship"
@@ -1920,14 +2022,22 @@ LAST|P31|Q17210|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|
 LAST|P458|"9718117"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P137|Q1023867|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 LAST|P1448|en:"CMA CGM Ganges"|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-LAST|P8047|Q233|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-LAST|P2317|"OXZO2"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM GANGES (IMO 9718117)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P2261|48.2U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: CMA CGM GANGES (IMO 9718117)"|S813|+2026-12-25T00:00:00Z/11
 LAST|P532|Q23800|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v120-24122026-EU MRV Publication of information"|S577|+2026-12-24T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-LAST|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM GANGES, call sign 9HA5697 (updated 1 September 2023)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2317|"9HA5697"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM GANGES, call sign 9HA5697 (updated 1 September 2023)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"256104000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM GANGES, call sign 9HA5697 (updated 1 September 2023)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1448|en:"CMA CGM Ganges"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM GANGES, call sign 9HA5697 (updated 1 September 2023)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q709|P580|+2015-07-24T00:00:00Z/11|P582|+2018-07-05T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM GANGES (IMO 9718117), class number 15255475"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q35|P580|+2018-07-05T00:00:00Z/11|P582|+2022-07-26T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM GANGES (IMO 9718117), class number 15255475"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q233|P580|+2022-07-26T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM GANGES (IMO 9718117), class number 15255475"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9HA5697"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM GANGES (IMO 9718117), class number 15255475"|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM GANGES (IMO 9718117), class number 15255475"|S813|+2026-12-26T00:00:00Z/11
+LAST|P571|+2015-07-24T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM GANGES (IMO 9718117), class number 15255475"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|299.92U11573|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM GANGES (IMO 9718117), class number 15255475"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|48.2U11573|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM GANGES (IMO 9718117), class number 15255475"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"2680"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM GANGES (IMO 9718117), class number 15255475"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|94730|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM GANGES (IMO 9718117), class number 15255475"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q483231|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM GANGES (IMO 9718117), class number 15255475"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Sinnamary"
 LAST|Den|"container ship"
