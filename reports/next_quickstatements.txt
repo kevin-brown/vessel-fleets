@@ -1466,7 +1466,7 @@ Q104378422|P8047|Q17|S854|"https://www.classnk.or.jp/register/regships/regships.
 Q104378422|P532|Q1490|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: ONE APUS (IMO 9806079)"|S577|+2026-11-23T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q104378422|P2317|"7KEG"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: ONE APUS (IMO 9806079)"|S577|+2026-11-23T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q104378422|P176|Q11309941|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: ONE APUS (IMO 9806079)"|S577|+2026-11-23T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
-Q104378422|P617|"5125"|P582|somevalue|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: ONE APUS (IMO 9806079)"|S577|+2026-11-23T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
+-STATEMENT|Q104378422$8FA5A0A1-9CCF-4640-9D74-A94AD1381EBD
 Q104378422|P617|"5124"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: ONE APUS (IMO 9806079)"|S577|+2026-11-23T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q104378422|P571|+2019-04-12T00:00:00Z/11|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: ONE APUS (IMO 9806079)"|S577|+2026-11-23T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
 Q105768674|P1093|17211|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: PENANG BRIDGE (IMO 9470753)"|S577|+2026-11-27T00:00:00Z/11|S813|+2026-12-25T00:00:00Z/11
