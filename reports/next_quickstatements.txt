@@ -2745,12 +2745,12 @@ Q117023830|P1448|en:"Ever Prima"|S854|"https://www.classnk.or.jp/register/regshi
 Q117023830|P8047|Q145|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER PRIMA (IMO 9249245)"|S813|+2026-12-26T00:00:00Z/11
 Q83603038|P31|Q17210|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER URBAN (IMO 9169160)"|S813|+2026-12-26T00:00:00Z/11
 Q83603038|P458|"9169160"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER URBAN (IMO 9169160)"|S813|+2026-12-26T00:00:00Z/11
-Q83603038|P137|Q706946
+Q83603038|P137|Q706946|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER URBAN (IMO 9169160)"|S577|+2026-12-18T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q83603038|P1448|en:"Ever Urban"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER URBAN (IMO 9169160)"|S813|+2026-12-26T00:00:00Z/11
 Q83603038|P8047|Q804|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER URBAN (IMO 9169160)"|S813|+2026-12-26T00:00:00Z/11
 Q83603051|P31|Q17210|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER USEFUL (IMO 9168879)"|S813|+2026-12-26T00:00:00Z/11
 Q83603051|P458|"9168879"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER USEFUL (IMO 9168879)"|S813|+2026-12-26T00:00:00Z/11
-Q83603051|P137|Q706946
+Q83603051|P137|Q706946|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER USEFUL (IMO 9168879)"|S577|+2026-12-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q83603051|P1448|en:"Ever Useful"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER USEFUL (IMO 9168879)"|S813|+2026-12-26T00:00:00Z/11
 Q83603051|P8047|Q804|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER USEFUL (IMO 9168879)"|S813|+2026-12-26T00:00:00Z/11
 Q117021300|P458|"9188154"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER UTILE (IMO 9188154)"|S813|+2026-12-26T00:00:00Z/11
@@ -2985,51 +2985,106 @@ LAST|Lmul|"Ever Verse"
 LAST|Den|"container ship"
 LAST|P31|Q17210|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VERSE (IMO 9951006)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P458|"9951006"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VERSE (IMO 9951006)"|S813|+2026-12-26T00:00:00Z/11
-LAST|P137|Q706946
+LAST|P137|Q706946|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VERSE (IMO 9951006)"|S577|+2026-05-06T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 LAST|P1448|en:"Ever Verse"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VERSE (IMO 9951006)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P8047|Q334|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VERSE (IMO 9951006)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"563259300"|S854|"https://www.vesselfinder.com/vessels/details/9951006"|S1476|en:"VesselFinder: EVER VERSE (IMO 9951006)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2317|"9V7821"|S854|"https://www.vesselfinder.com/vessels/details/9951006"|S1476|en:"VesselFinder: EVER VERSE (IMO 9951006)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VERSE (IMO 9951006)"|S577|+2026-05-06T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q334|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VERSE (IMO 9951006)"|S577|+2026-05-06T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9V7821"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VERSE (IMO 9951006)"|S577|+2026-05-06T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|35697|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VERSE (IMO 9951006)"|S577|+2026-05-06T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P4519|43687.2U191118|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VERSE (IMO 9951006)"|S577|+2026-05-06T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|209.8U11573|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VERSE (IMO 9951006)"|S577|+2026-05-06T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|34.8U11573|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VERSE (IMO 9951006)"|S577|+2026-05-06T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1083|3110U488021|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VERSE (IMO 9951006)"|S577|+2026-05-06T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q30931022|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VERSE (IMO 9951006)"|S577|+2026-05-06T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"H2465"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VERSE (IMO 9951006)"|S577|+2026-05-06T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P729|+2025-05-09T00:00:00Z/11|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VERSE (IMO 9951006)"|S577|+2026-05-06T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Lmul|"Ever Verve"
 LAST|Den|"container ship"
 LAST|P31|Q17210|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VERVE (IMO 9951018)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P458|"9951018"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VERVE (IMO 9951018)"|S813|+2026-12-26T00:00:00Z/11
-LAST|P137|Q706946
+LAST|P137|Q706946|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VERVE (IMO 9951018)"|S577|+2026-05-27T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 LAST|P1448|en:"Ever Verve"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VERVE (IMO 9951018)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P8047|Q334|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VERVE (IMO 9951018)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"563265800"|S854|"https://www.vesselfinder.com/vessels/details/9951018"|S1476|en:"VesselFinder: EVER VERVE (IMO 9951018)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2317|"9V7822"|S854|"https://www.vesselfinder.com/vessels/details/9951018"|S1476|en:"VesselFinder: EVER VERVE (IMO 9951018)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VERVE (IMO 9951018)"|S577|+2026-05-27T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q334|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VERVE (IMO 9951018)"|S577|+2026-05-27T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9V7822"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VERVE (IMO 9951018)"|S577|+2026-05-27T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|35697|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VERVE (IMO 9951018)"|S577|+2026-05-27T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P4519|43669.6U191118|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VERVE (IMO 9951018)"|S577|+2026-05-27T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|209.8U11573|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VERVE (IMO 9951018)"|S577|+2026-05-27T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|34.8U11573|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VERVE (IMO 9951018)"|S577|+2026-05-27T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1083|3110U488021|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VERVE (IMO 9951018)"|S577|+2026-05-27T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q30931022|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VERVE (IMO 9951018)"|S577|+2026-05-27T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"H2466"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VERVE (IMO 9951018)"|S577|+2026-05-27T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P729|+2025-06-27T00:00:00Z/11|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VERVE (IMO 9951018)"|S577|+2026-05-27T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Lmul|"Ever Vibe"
 LAST|Den|"container ship"
 LAST|P31|Q17210|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VIBE (IMO 9951032)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P458|"9951032"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VIBE (IMO 9951032)"|S813|+2026-12-26T00:00:00Z/11
-LAST|P137|Q706946
+LAST|P137|Q706946|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VIBE (IMO 9951032)"|S577|+2026-10-13T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 LAST|P1448|en:"Ever Vibe"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VIBE (IMO 9951032)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P8047|Q334|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VIBE (IMO 9951032)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"563304600"|S854|"https://www.vesselfinder.com/vessels/details/9951032"|S1476|en:"VesselFinder: EVER VIBE (IMO 9951032)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2317|"9V7825"|S854|"https://www.vesselfinder.com/vessels/details/9951032"|S1476|en:"VesselFinder: EVER VIBE (IMO 9951032)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VIBE (IMO 9951032)"|S577|+2026-10-13T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q334|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VIBE (IMO 9951032)"|S577|+2026-10-13T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9V7825"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VIBE (IMO 9951032)"|S577|+2026-10-13T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|35697|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VIBE (IMO 9951032)"|S577|+2026-10-13T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P4519|43685.8U191118|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VIBE (IMO 9951032)"|S577|+2026-10-13T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|209.8U11573|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VIBE (IMO 9951032)"|S577|+2026-10-13T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|34.8U11573|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VIBE (IMO 9951032)"|S577|+2026-10-13T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1083|3110U488021|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VIBE (IMO 9951032)"|S577|+2026-10-13T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q30931022|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VIBE (IMO 9951032)"|S577|+2026-10-13T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"H2468"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VIBE (IMO 9951032)"|S577|+2026-10-13T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P729|+2025-11-18T00:00:00Z/11|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VIBE (IMO 9951032)"|S577|+2026-10-13T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Lmul|"Ever Vista"
 LAST|Den|"container ship"
 LAST|P31|Q17210|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VISTA (IMO 9951020)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P458|"9951020"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VISTA (IMO 9951020)"|S813|+2026-12-26T00:00:00Z/11
-LAST|P137|Q706946
+LAST|P137|Q706946|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VISTA (IMO 9951020)"|S577|+2026-08-20T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 LAST|P1448|en:"Ever Vista"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VISTA (IMO 9951020)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P8047|Q334|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VISTA (IMO 9951020)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"563273800"|S854|"https://www.vesselfinder.com/vessels/details/9951020"|S1476|en:"VesselFinder: EVER VISTA (IMO 9951020)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2317|"9V7824"|S854|"https://www.vesselfinder.com/vessels/details/9951020"|S1476|en:"VesselFinder: EVER VISTA (IMO 9951020)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VISTA (IMO 9951020)"|S577|+2026-08-20T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q334|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VISTA (IMO 9951020)"|S577|+2026-08-20T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9V7824"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VISTA (IMO 9951020)"|S577|+2026-08-20T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|35697|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VISTA (IMO 9951020)"|S577|+2026-08-20T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P4519|43686.9U191118|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VISTA (IMO 9951020)"|S577|+2026-08-20T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|209.8U11573|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VISTA (IMO 9951020)"|S577|+2026-08-20T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|34.8U11573|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VISTA (IMO 9951020)"|S577|+2026-08-20T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1083|3110U488021|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VISTA (IMO 9951020)"|S577|+2026-08-20T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q30931022|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VISTA (IMO 9951020)"|S577|+2026-08-20T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"H2467"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VISTA (IMO 9951020)"|S577|+2026-08-20T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P729|+2025-09-09T00:00:00Z/11|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VISTA (IMO 9951020)"|S577|+2026-08-20T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Lmul|"Ever Vive"
 LAST|Den|"container ship"
 LAST|P31|Q17210|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VIVE (IMO 9950997)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P458|"9950997"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VIVE (IMO 9950997)"|S813|+2026-12-26T00:00:00Z/11
-LAST|P137|Q706946
+LAST|P137|Q706946|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VIVE (IMO 9950997)"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 LAST|P1448|en:"Ever Vive"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VIVE (IMO 9950997)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P8047|Q334|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VIVE (IMO 9950997)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"563250400"|S854|"https://www.vesselfinder.com/vessels/details/9950997"|S1476|en:"VesselFinder: EVER VIVE (IMO 9950997)"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2317|"9V7819"|S854|"https://www.vesselfinder.com/vessels/details/9950997"|S1476|en:"VesselFinder: EVER VIVE (IMO 9950997)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VIVE (IMO 9950997)"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q334|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VIVE (IMO 9950997)"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9V7819"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VIVE (IMO 9950997)"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|35697|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VIVE (IMO 9950997)"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P4519|43729.2U191118|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VIVE (IMO 9950997)"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|209.8U11573|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VIVE (IMO 9950997)"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|34.8U11573|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VIVE (IMO 9950997)"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1083|3110U488021|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VIVE (IMO 9950997)"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q30931022|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VIVE (IMO 9950997)"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"H2464"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VIVE (IMO 9950997)"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P729|+2025-03-06T00:00:00Z/11|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER VIVE (IMO 9950997)"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Lmul|"Ever Wise"
 LAST|Den|"container ship"
@@ -3214,3 +3269,27 @@ Q117021300|P176|Q11357146|S854|"https://www.classnk.or.jp/register/regships/regs
 Q117021300|P617|"1236"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER UTILE (IMO 9188154)"|S577|+2026-04-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q117021300|P729|+2000-03-30T00:00:00Z/11|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER UTILE (IMO 9188154)"|S577|+2026-04-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q117021300$DBCE066E-5505-48FA-880C-F03285A2D056
+Q83603038|P8047|Q804|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER URBAN (IMO 9169160)"|S577|+2026-12-18T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q83603038|P532|Q3306|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER URBAN (IMO 9169160)"|S577|+2026-12-18T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q83603038|P2317|"3FXN9"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER URBAN (IMO 9169160)"|S577|+2026-12-18T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q83603038|P1093|69246|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER URBAN (IMO 9169160)"|S577|+2026-12-18T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q83603038|P4519|63216U191118|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER URBAN (IMO 9169160)"|S577|+2026-12-18T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q83603038|P2043|285U11573|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER URBAN (IMO 9169160)"|S577|+2026-12-18T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q83603038|P2261|40U11573|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER URBAN (IMO 9169160)"|S577|+2026-12-18T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q83603038|P1083|5652U488021|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER URBAN (IMO 9169160)"|S577|+2026-12-18T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q83603038|P176|Q11357147|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER URBAN (IMO 9169160)"|S577|+2026-12-18T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q83603038|P617|"2142"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER URBAN (IMO 9169160)"|S577|+2026-12-18T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q83603038|P729|+2000-01-13T00:00:00Z/11|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER URBAN (IMO 9169160)"|S577|+2026-12-18T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q83603038$CB1BD66B-DA7D-4F31-81F6-E0F00C8EF07B
+Q83603051|P8047|Q804|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER USEFUL (IMO 9168879)"|S577|+2026-12-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q83603051|P532|Q3306|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER USEFUL (IMO 9168879)"|S577|+2026-12-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q83603051|P2317|"3FCC9"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER USEFUL (IMO 9168879)"|S577|+2026-12-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q83603051|P1093|69246|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER USEFUL (IMO 9168879)"|S577|+2026-12-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q83603051|P4519|63216U191118|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER USEFUL (IMO 9168879)"|S577|+2026-12-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q83603051|P2043|285U11573|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER USEFUL (IMO 9168879)"|S577|+2026-12-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q83603051|P2261|40U11573|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER USEFUL (IMO 9168879)"|S577|+2026-12-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q83603051|P1083|5652U488021|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER USEFUL (IMO 9168879)"|S577|+2026-12-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q83603051|P176|Q11357146|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER USEFUL (IMO 9168879)"|S577|+2026-12-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q83603051|P617|"1235"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER USEFUL (IMO 9168879)"|S577|+2026-12-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q83603051|P729|+1999-12-15T00:00:00Z/11|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER USEFUL (IMO 9168879)"|S577|+2026-12-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q83603051$DB1D02D4-BDC7-44A3-BE9A-2421C2A9A19D

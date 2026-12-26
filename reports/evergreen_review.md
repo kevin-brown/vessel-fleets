@@ -3,7 +3,7 @@
 ## Where things stand
 - Batches [91465](https://qs-dev.toolforge.org/batch/91465/) and
   [91689](https://qs-dev.toolforge.org/batch/91689/) ran.
-- Next batch: `next_quickstatements.txt` (3216 lines). Not yet run.
+- Next batch: `next_quickstatements.txt` (3295 lines). Not yet run.
 - The main source is now Evergreen Line's vessel particulars pages, which you pasted
   (https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp). They list 199 ships in
   14 classes, matching the overview's totals.
@@ -114,14 +114,17 @@ and flag are sourced (ClassNK ships and the five ABS ships whose pages you sent)
 - **Ever Pearl and Prima:** operator cited to their ClassNK pages, which give an Evergreen company as
   registered owner and manager. Their builder, Evergreen Shipyard Corp., has no Wikidata item that I
   found, so it is not set.
-- **Ever Utile:** operator cited to its ClassNK page, which gives Evergreen Marine Corp. (Taiwan)
-  as manager and Greencompass Marine as registered owner.
+- **Ever Urban, Useful and Utile:** operator cited to their ClassNK pages, which give Evergreen
+  Marine Corp. (Taiwan) as manager and Greencompass Marine as registered owner.
+- **Ever Verse, Verve, Vibe, Vista and Vive:** operator cited to their ClassNK pages, which give
+  Evergreen Marine (Asia) as registered owner and Evergreen Marine Corp. (Taiwan) as manager.
 - **Ever Eclat, Edify, Educe, Magna and Match:** operator cited to their ClassNK pages, which give
   Evergreen Marine (Asia) as registered owner and Evergreen Marine Corp. (Taiwan) as manager.
 - **Ever Origin and Outwit:** their ClassNK pages show outside owners and managers (Eastern Muse and
   Toei Korea; Forward Gloria, and Daiwa Kisen), so they look chartered and still have no operator
   reference.
-- **10 ships in all still have no reference for operator (P137):** Ever Urban, Ever Useful, Ever Omni, Ever Origin, Ever Outwit, Ever Verse, Ever Verve, Ever Vibe, Ever Vista, Ever Vive. To leave any out, delete its lines.
+- **3 ships still have no reference for operator (P137):** Ever Omni, Origin and Outwit, which look
+  chartered. To leave any out, delete its lines.
 
 Their TEU, where only ABS gives it (Ever Magic, Meta, Model, Omni, Wise), is ABS's round design figure.
 
@@ -153,8 +156,8 @@ The US Coast Guard keeps old records, so Ever Fit and Fame have probably moved t
 Record pages (and Tampa Triumph's and Ever Favor's register pages) would settle it.
 
 ## Gaps after the next batch, by class register
-120 of 213 ships still lack something:
-Builder 91, Port 85, Call sign 12, Yard no. 8, MMSI 4.
+113 of 213 ships still lack something:
+Builder 85, Port 80, Call sign 12, MMSI 4, Yard no. 1.
 Registers, from the IACS file of 2026-12-17: ABS https://ww2.eagle.org, ClassNK
 https://www.classnk.or.jp, Lloyd's Register https://www.lr.org, DNV https://vesselregister.dnv.com.
 
@@ -167,7 +170,7 @@ details. ClassNK and ABS have no priority 2, as they do not show MMSI. Within a 
 | ABS | 0 | 0 | 38 |
 | Lloyd's Register | 0 | 1 | 17 |
 
-### ClassNK (73)
+### ClassNK (66)
 
 Search https://www.classnk.or.jp/register/regships/regships.aspx by IMO number (ships have no direct
 links). Only fields ClassNK shows are listed. It does not show MMSI: get that from ITU MARS
@@ -179,11 +182,6 @@ Still without an MMSI (1): Ever Favor.
 |---|---|---|---|
 | 3 | Ever Pearl | 9249219 | Builder |
 | 3 | Ever Prima | 9249245 | Builder |
-| 3 | Ever Verse | 9951006 | Port, Builder, Yard no. |
-| 3 | Ever Verve | 9951018 | Port, Builder, Yard no. |
-| 3 | Ever Vibe | 9951032 | Port, Builder, Yard no. |
-| 3 | Ever Vista | 9951020 | Port, Builder, Yard no. |
-| 3 | Ever Vive | 9950997 | Port, Builder, Yard no. |
 | 3 | Ever Basis | 9786968 | Port, Builder |
 | 3 | Ever Beady | 9786982 | Port, Builder |
 | 3 | Ever Befit | 9784128 | Port, Builder |
@@ -220,7 +218,6 @@ Still without an MMSI (1): Ever Favor.
 | 3 | Ever Ocean | 9872389 | Port, Builder |
 | 3 | Ever Order | 9872406 | Port, Builder |
 | 3 | Ever Own | 9913860 | Port, Builder |
-| 3 | Ever Useful | 9168879 | Builder, Yard no. |
 | 3 | Ever Vast | 9950959 | Port, Builder |
 | 3 | Ever Vera | 9950961 | Port, Builder |
 | 3 | Ever Vert | 9950985 | Port, Builder |
@@ -247,7 +244,6 @@ Still without an MMSI (1): Ever Favor.
 | 3 | Ever Safety | 9300465 | Port |
 | 3 | Ever Superb | 9300427 | Builder |
 | 3 | Ever Top | 9665619 | Yard no. |
-| 3 | Ever Urban | 9169160 | Yard no. |
 | 3 | Green Celebrity | 9859923 | Port |
 | 3 | Green Clarity | 9859935 | Port |
 
