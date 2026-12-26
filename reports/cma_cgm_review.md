@@ -41,7 +41,7 @@ Equasis (name, flag and company history, searched by IMO number) answers most of
 
 | IMO | Ship | Question |
 |---|---|---|
-| 9265586 | NOAH, was CMA CGM Agadir (Q85214874) | Renamed by the batch on ITU (25 November 2026). Wikidata still has CMA CGM as operator, unsourced, and a Moroccan home port. ITU gives a German owner. Has it left the fleet? |
+| 9265586 | NOAH, was CMA CGM Agadir (Q85214874) | Renamed by the batch on ITU (25 November 2026). Wikidata still has CMA CGM as operator, unsourced, and a Moroccan home port. ITU gives a German owner. CMA CGM has no page for it ("not found"), as for a few other ships. Has it left the fleet? |
 | 7208388 | Marion Dufresne (Q15833995) | This is the 1973 ship. The Marion Dufresne ITU lists is IMO 9050814 (Q2258618, operator not CMA CGM). Should the old ship still have CMA CGM as operator? |
 | 9050814 | Marion Dufresne 2 | Two items, Q2258618 and Q83565091. They look like duplicates to merge |
 | 8616283 | President Truman (Q52332709) | US Coast Guard says scrapped. The APL operator statement has no end date |
@@ -548,9 +548,9 @@ CMA CGM runs about 700 ships, so this is not the whole fleet. Missing are many c
 
 ## CMA CGM pages that would answer more
 
-196 ships whose pages you have not sent. A page can give operator, flag, call sign, name, size, tonnage, builder and delivery date, but not MMSI, yard number or home port. "Built" is often blank, so a build date may stay open. Some links will return "not found", as CMA CGM Tanger (9259836), Lapis (9386495) and Jakarta (9265574) did.
+195 ships whose pages you have not sent. A page can give operator, flag, call sign, name, size, tonnage, builder and delivery date, but not MMSI, yard number or home port. "Built" is often blank, so a build date may stay open. Some links will return "not found", as CMA CGM Tanger (9259836), Lapis (9386495), Jakarta (9265574) and NOAH (9265586) did.
 
-### Would help with an open question (13)
+### Would help with an open question (12)
 
 | Ship | IMO | Question | Page |
 |---|---|---|---|
@@ -566,7 +566,6 @@ CMA CGM runs about 700 ships, so this is not the whole fleet. Missing are many c
 | CMA CGM Vitoria | 9434905 | which flag is current | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9434905/cma-cgm-vitoria) |
 | CMA CGM Voltaire | 9635652 | open question | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9635652/cma-cgm-voltaire) |
 | CMA CGM Xiamen | 9400069 | which flag is current | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9400069/cma-cgm-xiamen) |
-| Noah | 9265586 | open question | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9265586/noah) |
 
 ### Would fill a gap (124)
 
