@@ -3,7 +3,7 @@
 ## Where it stands
 - Batch [91464](https://qs-dev.toolforge.org/batch/91464/) ran: all 1547 lines are on Wikidata.
 - `data/wikidata/cosco.csv` (pulled from `main` afterwards) lists 170 ships, up from 7. All names match the sources, as do the flags of the ships on COSCO's own list.
-- `next_quickstatements.txt` is a **new** follow-up: 892 lines on 193 ships, 16 of them new items. It has not been run.
+- `next_quickstatements.txt` is a **new** follow-up: 889 lines on 193 ships, 16 of them new items. It has not been run.
 
 ## What the follow-up does
 - Moves the chartered Seaspan ships that Wikidata still shows under Hong Kong to Singapore, and gives the Singapore ships their new MMSI and call sign (ITU, records updated 20 October 2026).
