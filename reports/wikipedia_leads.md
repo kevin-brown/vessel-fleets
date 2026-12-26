@@ -9,15 +9,15 @@ Ships already covered in next_quickstatements.txt are no longer listed.
 |---|---|---|---|
 | Columbia | 1979 | Museum ship | [Q7892541](https://en.wikipedia.org/wiki/United_States_lightship_Columbia) |
 | MY Farley Mowat | - | Transferred to Sea Shepherd Conservation Society ; Scrapped in Mazatlá | [Q24534712](https://en.wikipedia.org/wiki/MY_Farley_Mowat) |
-| USCGC Ahi | - | Decommissioned  | [Q142171503](https://en.wikipedia.org/wiki/USCGC_Ahi) |
-| USCGC Blueberry | - | Sold 1976;  | [Q136595463](https://en.wikipedia.org/wiki/USCGC_Blueberry) |
+| USCGC Ahi | - | Decommissioned | [Q142171503](https://en.wikipedia.org/wiki/USCGC_Ahi) |
+| USCGC Blueberry | - | Sold 1976 | [Q136595463](https://en.wikipedia.org/wiki/USCGC_Blueberry) |
 | USCGC Chautauqua (WHEC-41) | 1 August 1973 | Scrapped, 1974 | [Q11704093](https://en.wikipedia.org/wiki/USCGC_Chautauqua) |
 | USCGC Chinook | - | Transferred to the Lebanese Navy, 2023  | [Q142210848](https://en.wikipedia.org/wiki/USCGC_Chinook) |
-| USCGC Cormorant | February 18, 2022 | Decommissionedcitation needed/date=November 2026  | [Q142294710](https://en.wikipedia.org/wiki/USCGC_Cormorant) |
+| USCGC Cormorant | February 18, 2022 | Decommissioned (no citation)| [Q142294710](https://en.wikipedia.org/wiki/USCGC_Cormorant) |
 | USCGC Pontchartrain | 19 October 1973 | Scrapped, 1974 | [Q7866226](https://en.wikipedia.org/wiki/USCGC_Pontchartrain_%28WHEC-70%29) |
 | USCGC Taney | 7 December 1986 | Museum ship | [Q2468103](https://en.wikipedia.org/wiki/USCGC_Taney) |
 | USS LCI-326 | May 1946 | Transferred to the Maritime Commission for disposal, 2 February 1948 | [Q126891400](https://en.wikipedia.org/wiki/USS_LCI%28L%29-326) |
-| USS McCulloch | - | Became part of U.S.&nbsp;Coast&nbsp;Guard fleet, 28&nbsp;January&nbsp; | [Q1960884](https://en.wikipedia.org/wiki/USS_McCulloch) |
+| USS McCulloch | - | Became part of U.S. Coast Guard fleet, 28 January  | [Q1960884](https://en.wikipedia.org/wiki/USS_McCulloch) |
 | United States lightship Nantucket | - | Museum ship | [Q2270033](https://en.wikipedia.org/wiki/United_States_lightship_Nantucket_%28LV-112%29) |
 | USCGC Tarpon | - | To MCAS Cherry Point (no citation) | [Q142242785](https://en.wikipedia.org/wiki/Marine_Protector-class_patrol_boat) |
 
