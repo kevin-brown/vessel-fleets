@@ -39,6 +39,8 @@ I have not checked that each source below holds a particular ship's data.
 Class societies come from IACS's [Vessels in Class](https://iacs.org.uk/membership/vessels-in-class) file of 17 December 2026. It covers 100 of the 102 ships.
 Owner is left out: most ships lack it, and class registers generally do not settle it.
 
+Registers are in order of lookup priority: the most missing details first, with already-searched ships last. Within a table, start at the top.
+
 ### American Bureau of Shipping (42 ships)
 
 [ABS Record](https://absrecord.eagle.org/). Searches by IMO number. Its [terms of use](https://ww2.eagle.org/en/terms-of-use.html) ban robots and automated copying, so look these up by hand. CR's register, checked for all of them, covers 12 and what it gave is in the batch.
@@ -47,46 +49,46 @@ Owner is left out: most ships lack it, and class registers generally do not sett
 |---|---|---|
 | YM Celebrity | 9864502 | builder, yard no., width, length, GT |
 | YM Certainty | 9864552 | builder, yard no., width, length, GT |
-| YM Continent | 9864514 | builder, yard no. |
 | YM Continuity | 9864590 | builder, yard no., width, length, GT |
+| YM Tutorial | 9792618 | builder, yard no., width, port |
 | YM Credibility | 9864564 | yard no., width, GT |
-| YM Efficiency | 9353280 | yard no. |
+| YM Interaction | 9333993 | builder, yard no., width |
+| YM Success | 9294800 | builder, yard no., width |
+| YM Topmost | 9878515 | builder, yard no., width |
+| YM Travel | 9878503 | builder, yard no., width |
+| YM Wealth | 9278088 | builder, yard no., width |
+| YM Wonderland | 9820910 | builder, yard no., width |
+| YM Continent | 9864514 | builder, yard no. |
 | YM Enlightenment | 9496604 | yard no., width |
 | YM Essence | 9496599 | yard no., MMSI |
+| YM Fountain | 9278090 | yard no., width |
+| YM Hawk | 9299317 | yard no., MMSI |
+| YM Instruction | 9331086 | builder, yard no. |
+| YM Milestone | 9484998 | yard no., width |
+| YM Orchid | 9198276 | yard no., width |
+| YM Plum | 9198264 | yard no., width |
+| YM Ubiquity | 9462706 | yard no., MMSI |
+| YM Unicorn | 9462732 | yard no., MMSI |
+| YM Uniform | 9337482 | yard no., width |
+| YM Uniformity | 9462691 | yard no., MMSI |
+| YM Utility | 9337470 | yard no., width |
+| YM Wellbeing | 9820908 | builder, yard no. |
+| YM Efficiency | 9353280 | yard no. |
 | YM Eternity | 9353292 | width |
 | YM Evolution | 9496460 | yard no. |
-| YM Fountain | 9278090 | yard no., width |
 | YM Harmony | 9299329 | yard no. |
-| YM Hawk | 9299317 | yard no., MMSI |
 | YM Heights | 9301275 | yard no. |
 | YM Horizon | 9301263 | yard no. |
 | YM Image | 9319088 | yard no. |
 | YM Initiative | 9319090 | yard no. |
-| YM Instruction | 9331086 | builder, yard no. |
 | YM Intelligent | 9319117 | yard no. |
-| YM Interaction | 9333993 | builder, yard no., width |
 | YM Inventive | 9319105 | yard no. |
 | YM Masculinity | 9485007 | width |
-| YM Milestone | 9484998 | yard no., width |
 | YM Mobility | 9457737 | width |
 | YM Mutuality | 9455870 | width |
-| YM Orchid | 9198276 | yard no., width |
-| YM Plum | 9198264 | yard no., width |
-| YM Success | 9294800 | builder, yard no., width |
-| YM Topmost | 9878515 | builder, yard no., width |
-| YM Travel | 9878503 | builder, yard no., width |
-| YM Tutorial | 9792618 | builder, yard no., width, port |
-| YM Ubiquity | 9462706 | yard no., MMSI |
 | YM Unanimity | 9462718 | yard no. |
-| YM Unicorn | 9462732 | yard no., MMSI |
-| YM Uniform | 9337482 | yard no., width |
-| YM Uniformity | 9462691 | yard no., MMSI |
 | YM Upsurgence | 9462720 | yard no. |
-| YM Utility | 9337470 | yard no., width |
-| YM Wealth | 9278088 | builder, yard no., width |
-| YM Wellbeing | 9820908 | builder, yard no. |
 | YM Wisdom | 9757216 | yard no. |
-| YM Wonderland | 9820910 | builder, yard no., width |
 
 ### Lloyd's Register (13 ships)
 
@@ -94,32 +96,19 @@ Owner is left out: most ships lack it, and class registers generally do not sett
 
 | Ship | IMO | Missing |
 |---|---|---|
-| YM Improvement | 9334014 | builder, yard no., width |
-| YM Inauguration | 9334002 | yard no. |
-| YM Modesty | 9664885 | yard no. |
 | YM Throne | 9792694 | builder, yard no., width, GT, port |
 | YM Together | 9789984 | builder, yard no., width, port |
 | YM Tranquility | 9792682 | builder, yard no., width, port |
+| YM Improvement | 9334014 | builder, yard no., width |
 | YM Trillion | 9792709 | builder, yard no., width |
 | YM Trophy | 9789996 | builder, yard no., width |
 | YM Trust | 9789972 | builder, yard no., width |
-| YM Upward | 9337468 | yard no., width |
-| YM Warranty | 9757228 | builder, yard no. |
 | YM Wellspring | 9757230 | builder, yard no., width |
 | YM Worthiness | 1019797 | builder, yard no., width |
-
-### ClassNK (6 ships)
-
-[ClassNK register](https://www.classnk.or.jp/register/regships/regships.aspx). Refused my automated request, so open it in a browser.
-
-| Ship | IMO | Missing |
-|---|---|---|
-| Argus | 9262716 | width |
-| Horai Bridge | 9515620 | port |
-| ONE Theseus | 9356701 | width |
-| Taichung | 9194505 | port |
-| YM Moderation | 9664897 | yard no. |
-| YM Movement | 9660011 | yard no., width |
+| YM Upward | 9337468 | yard no., width |
+| YM Warranty | 9757228 | builder, yard no. |
+| YM Inauguration | 9334002 | yard no. |
+| YM Modesty | 9664885 | yard no. |
 
 ### RINA (1 ships)
 
@@ -128,6 +117,19 @@ Owner is left out: most ships lack it, and class registers generally do not sett
 | Ship | IMO | Missing |
 |---|---|---|
 | MTT Labuan | 9984986 | builder, yard no., width, length, GT, port, DWT, TEU, build date |
+
+### ClassNK (6 ships)
+
+[ClassNK register](https://www.classnk.or.jp/register/regships/regships.aspx). Refused my automated request, so open it in a browser.
+
+| Ship | IMO | Missing |
+|---|---|---|
+| YM Movement | 9660011 | yard no., width |
+| Argus | 9262716 | width |
+| Horai Bridge | 9515620 | port |
+| ONE Theseus | 9356701 | width |
+| Taichung | 9194505 | port |
+| YM Moderation | 9664897 | yard no. |
 
 ### Not in the IACS file (2 ships)
 
