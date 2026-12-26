@@ -7,7 +7,7 @@
 - `one.csv` on `main` (pulled 25 December) has all 184. Its flags differ from ONE's list only on the four ships under Judgement calls; ONE Orinoco and Parana have none. It shows China for the three Seaspan ships, where Gard shows Singapore.
 
 ## Batch 3 (`next_quickstatements.txt`)
-352 lines. It passes lint and preview. Run it once.
+448 lines. It passes lint and preview. Run it once.
 
 - **MMSI and call signs:** from VesselFinder, fetched at one request every 10 seconds. MMSI coverage goes from 47 ships to 179. Each value matches the ship's flag number range.
 - **This departs from the fleet-review rule** that ship trackers are leads, not references. Delete the lines citing vesselfinder.com if you would rather keep to it.
@@ -19,6 +19,8 @@
 Batch 3 also tidies three names: drops ONE Theseus's duplicate official name (its Yang Ming reference moves to the other), the 2010 start date on "Mol Charisma", and MOL Courage's "Mol Courage".
 
 Batch 3 also carries ClassNK screenshots for Swan River, Athens, Bai Chay and Bangkok Bridge, ONE George Washington, Madrid, Presence and Daniella, MOL Earnest and NYK Rigel. MOL Earnest moves from Panama to Liberia. Gross tonnage is replaced on George Washington, Madrid, Presence and Daniella; deadweight on Madrid, Daniella, Bangkok Bridge and Rigel; length on Madrid (365 to 365.94 m).
+
+Seven more ClassNK ships: MOL Explorer and Experience, ONE Brazil, Durban, Maestro, Milano and Arcadia. Gross tonnage is replaced on Brazil, Durban and Maestro; deadweight on Explorer, Brazil and Experience; Experience's length and draught; Arcadia's draught and port (Panama to George Town).
 
 ## What batch 91691 changed
 
@@ -73,25 +75,18 @@ The counts and tables below include both batches.
 
 ## Screenshots needed, by class register
 
-144 ships need more information. Start at the top of a table: ships with the most missing fields come first. Any number per message is fine, as long as each screenshot shows the IMO number.
+137 ships need more information. Start at the top of a table: ships with the most missing fields come first. Any number per message is fine, as long as each screenshot shows the IMO number.
 
 Capture the general particulars, dimensions, tonnage and builder details. ClassNK shows all of them on one page. I have not checked the other registers. **Missing** has no value on Wikidata; **Confirm** has a value with no source.
 
 MMSI is left out of these tables; batch 3 covers it.
 
-### ClassNK (88)
+### ClassNK (81)
 
 [ClassNK Register of Ships](https://www.classnk.or.jp/register/regships/regships.aspx), search by IMO. ONE Swan and ONE Motivator are placed here from their safety certificates and web results, not a class record.
 
 | Ship | IMO | Missing | Confirm |
 |---|---|---|---|
-| MOL Explorer | 9333826 | call sign, width/beam, yard no. | length, builder |
-| ONE Brazil | 9495038 | call sign, builder, yard no. | width/beam, deadweight |
-| ONE Durban | 9567673 | deadweight, builder, yard no. | GT, width/beam |
-| ONE Maestro | 9415727 | call sign, builder, yard no. | GT, width/beam |
-| ONE Milano | 9757187 | call sign, builder, yard no. | width/beam, deadweight |
-| One Arcadia | 9468310 | call sign, builder, yard no. | port, width/beam |
-| MOL Experience | 9333838 | call sign, width/beam, yard no. | builder |
 | NYK Constellation | 9337626 | call sign, width/beam, yard no. | builder |
 | NYK Daedalus | 9337614 | width/beam, deadweight, yard no. | builder |
 | NYK Remus | 9416965 | width/beam, deadweight, yard no. | builder |
