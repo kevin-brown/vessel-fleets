@@ -12,7 +12,7 @@
 MOL Charisma and Courage have dated names in mixed case ("Mol Charisma", "Apl France", "Mol Comfort", "Apl Poland") that this review did not write.
 
 ## Batch 5 (`next_quickstatements.txt`)
-226 lines. It passes lint; the preview is still running. Do not run it before the preview result.
+226 lines on 105 ships. It passes lint and preview, with no failing lines.
 
 13 ships have a charter source:
 
