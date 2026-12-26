@@ -896,18 +896,6 @@ Q84263840|P1448|en:"Panama Express"|S854|"https://www.hapag-lloyd.com/en/service
 Q84263840|P587|"538004913"|S854|"https://www.vesselfinder.com/vessels/details/9641223"|S1476|en:"VesselFinder: PANAMA EXPRESS (IMO 9641223)"|S813|+2026-12-25T00:00:00Z/11
 Q84263840|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
 Q104378035|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
-Q104378035|P137|Q30642747|P582|somevalue|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
-Q104378035|Lnb|"Parana Express"
-Q104378035|Len|"Parana Express"
-Q104378035|Lde|"Parana Express"
-Q104378035|Aen|"Seaspan Falcon"
-Q104378035|P1448|en:"Parana Express"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
-Q104378035|P8047|Q148|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9793909"|S1476|en:"VesselFinder: PARANA EXPRESS (IMO 9793909)"|S813|+2026-12-25T00:00:00Z/11
-Q104378035|P8047|Q334|S854|"https://www.vesselfinder.com/vessels/details/9793909"|S1476|en:"VesselFinder: PARANA EXPRESS (IMO 9793909)"|S813|+2026-12-25T00:00:00Z/11
-Q104378035|P587|"477154200"|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9793909"|S1476|en:"VesselFinder: PARANA EXPRESS (IMO 9793909)"|S813|+2026-12-25T00:00:00Z/11
-Q104378035|P587|"563282300"|S854|"https://www.vesselfinder.com/vessels/details/9793909"|S1476|en:"VesselFinder: PARANA EXPRESS (IMO 9793909)"|S813|+2026-12-25T00:00:00Z/11
-Q104378035|P2317|"VRRN8"|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9793909"|S1476|en:"VesselFinder: PARANA EXPRESS (IMO 9793909)"|S813|+2026-12-25T00:00:00Z/11
-Q104378035|P2317|"9VMZ8"|S854|"https://www.vesselfinder.com/vessels/details/9793909"|S1476|en:"VesselFinder: PARANA EXPRESS (IMO 9793909)"|S813|+2026-12-25T00:00:00Z/11
 Q84262496|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
 Q84262496|Lmul|"Paris Express"
 Q84262496|Len|"Paris Express"
@@ -1153,4 +1141,814 @@ Q84252754|P532|Q334|S854|"https://vesselregister.dnv.com/vesselregister/details/
 Q84252754|P2790|59440|S854|"https://vesselregister.dnv.com/vesselregister/details/32122"|S1476|en:"DNV Vessel Register: Yokohama Express (IMO 9630418)"|S813|+2026-12-25T00:00:00Z/11
 Q84252754|P2261|48.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/32122"|S1476|en:"DNV Vessel Register: Yokohama Express (IMO 9630418)"|S813|+2026-12-25T00:00:00Z/11
 Q84252754|P4519|119039U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/32122"|S1476|en:"DNV Vessel Register: Yokohama Express (IMO 9630418)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"Acastos"
+LAST|Len|"Acastos"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9973004"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"Acastos"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q709|S854|"https://www.vesselfinder.com/vessels/details/9973004"|S1476|en:"VesselFinder: ACASTOS (IMO 9973004)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P587|"538011021"|S854|"https://www.vesselfinder.com/vessels/details/9973004"|S1476|en:"VesselFinder: ACASTOS (IMO 9973004)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"V7A6463"|S854|"https://www.vesselfinder.com/vessels/details/9973004"|S1476|en:"VesselFinder: ACASTOS (IMO 9973004)"|S813|+2026-12-25T00:00:00Z/11
+Q84265270|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q84265270|P137|Q2074607|P582|somevalue|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q84265270|P1448|en:"Amalthea"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q84265270|P8047|Q26253|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9397913"|S1476|en:"VesselFinder: AMALTHEA (IMO 9397913)"|S813|+2026-12-25T00:00:00Z/11
+Q84265270|P8047|Q45|S854|"https://www.vesselfinder.com/vessels/details/9397913"|S1476|en:"VesselFinder: AMALTHEA (IMO 9397913)"|S813|+2026-12-25T00:00:00Z/11
+Q84265270|P587|"255805781"|S854|"https://www.vesselfinder.com/vessels/details/9397913"|S1476|en:"VesselFinder: AMALTHEA (IMO 9397913)"|S813|+2026-12-25T00:00:00Z/11
+Q84265270|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q52354676|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q52354676|P137|Q50038413|P582|somevalue|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q52354676|Lnb|"API Bhum"
+Q52354676|Len|"API Bhum"
+Q52354676|Lde|"API Bhum"
+Q52354676|Lpap|"API Bhum"
+Q52354676|Lhi|"API Bhum"
+Q52354676|Aen|"HS Livingstone"
+Q52354676|P1448|en:"API Bhum"|S854|"https://vesselregister.dnv.com/vesselregister/details/G130119"|S1476|en:"DNV Vessel Register: API Bhum (IMO 9292149)"|S813|+2026-12-25T00:00:00Z/11
+Q52354676|P8047|Q233|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G130119"|S1476|en:"DNV Vessel Register: API Bhum (IMO 9292149)"|S813|+2026-12-25T00:00:00Z/11
+Q52354676|P8047|Q334|S854|"https://vesselregister.dnv.com/vesselregister/details/G130119"|S1476|en:"DNV Vessel Register: API Bhum (IMO 9292149)"|S813|+2026-12-25T00:00:00Z/11
+Q52354676|P587|"215724000"|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9292149"|S1476|en:"VesselFinder: API BHUM (IMO 9292149)"|S813|+2026-12-25T00:00:00Z/11
+Q52354676|P587|"563167500"|S854|"https://www.vesselfinder.com/vessels/details/9292149"|S1476|en:"VesselFinder: API BHUM (IMO 9292149)"|S813|+2026-12-25T00:00:00Z/11
+Q52354676|P2317|"9HYN7"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G130119"|S1476|en:"DNV Vessel Register: API Bhum (IMO 9292149)"|S813|+2026-12-25T00:00:00Z/11
+Q52354676|P2317|"9V8270"|S854|"https://vesselregister.dnv.com/vesselregister/details/G130119"|S1476|en:"DNV Vessel Register: API Bhum (IMO 9292149)"|S813|+2026-12-25T00:00:00Z/11
+Q52354676|P532|Q23800|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G130119"|S1476|en:"DNV Vessel Register: API Bhum (IMO 9292149)"|S813|+2026-12-25T00:00:00Z/11
+Q52354676|P532|Q334|S854|"https://vesselregister.dnv.com/vesselregister/details/G130119"|S1476|en:"DNV Vessel Register: API Bhum (IMO 9292149)"|S813|+2026-12-25T00:00:00Z/11
+Q52354676|P2790|31250|S854|"https://vesselregister.dnv.com/vesselregister/details/G130119"|S1476|en:"DNV Vessel Register: API Bhum (IMO 9292149)"|S813|+2026-12-25T00:00:00Z/11
+Q52354676|P2261|32.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G130119"|S1476|en:"DNV Vessel Register: API Bhum (IMO 9292149)"|S813|+2026-12-25T00:00:00Z/11
+Q52354676|P2262|13.5U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G130119"|S1476|en:"DNV Vessel Register: API Bhum (IMO 9292149)"|S813|+2026-12-25T00:00:00Z/11
+Q52354676|P4519|67698U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/G130119"|S1476|en:"DNV Vessel Register: API Bhum (IMO 9292149)"|S813|+2026-12-25T00:00:00Z/11
+Q52354676|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83632052|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83632052|P137|Q105079141|P582|somevalue|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83632052|P1448|en:"AS Carelia"|S854|"https://vesselregister.dnv.com/vesselregister/details/G110990"|S1476|en:"DNV Vessel Register: AS Carelia (IMO 9309409)"|S813|+2026-12-25T00:00:00Z/11
+Q83632052|P8047|Q26253|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G110990"|S1476|en:"DNV Vessel Register: AS Carelia (IMO 9309409)"|S813|+2026-12-25T00:00:00Z/11
+Q83632052|P8047|Q45|S854|"https://vesselregister.dnv.com/vesselregister/details/G110990"|S1476|en:"DNV Vessel Register: AS Carelia (IMO 9309409)"|S813|+2026-12-25T00:00:00Z/11
+Q83632052|P587|"255806092"|S854|"https://www.vesselfinder.com/vessels/details/9309409"|S1476|en:"VesselFinder: AS CARELIA (IMO 9309409)"|S813|+2026-12-25T00:00:00Z/11
+Q83632052|P2317|"CQIX2"|S854|"https://vesselregister.dnv.com/vesselregister/details/G110990"|S1476|en:"DNV Vessel Register: AS Carelia (IMO 9309409)"|S813|+2026-12-25T00:00:00Z/11
+Q83632052|P532|Q26253|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G110990"|S1476|en:"DNV Vessel Register: AS Carelia (IMO 9309409)"|S813|+2026-12-25T00:00:00Z/11
+Q83632052|P532|Q25444|S854|"https://vesselregister.dnv.com/vesselregister/details/G110990"|S1476|en:"DNV Vessel Register: AS Carelia (IMO 9309409)"|S813|+2026-12-25T00:00:00Z/11
+Q83632052|P2790|14769|S854|"https://vesselregister.dnv.com/vesselregister/details/G110990"|S1476|en:"DNV Vessel Register: AS Carelia (IMO 9309409)"|S813|+2026-12-25T00:00:00Z/11
+Q83632052|P2261|30U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G110990"|S1476|en:"DNV Vessel Register: AS Carelia (IMO 9309409)"|S813|+2026-12-25T00:00:00Z/11
+Q83632052|P4519|39374U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/G110990"|S1476|en:"DNV Vessel Register: AS Carelia (IMO 9309409)"|S813|+2026-12-25T00:00:00Z/11
+Q84261002|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q84261002|Lnb|"AS Claudia"
+Q84261002|Len|"AS Claudia"
+Q84261002|Lpap|"AS Claudia"
+Q84261002|Lhi|"AS Claudia"
+Q84261002|Aen|"TRF Kaya"
+Q84261002|P1448|en:"AS Claudia"|S854|"https://vesselregister.dnv.com/vesselregister/details/G111524"|S1476|en:"DNV Vessel Register: AS Claudia (IMO 9330549)"|S813|+2026-12-25T00:00:00Z/11
+Q84261002|P587|"636093159"|S854|"https://www.vesselfinder.com/vessels/details/9330549"|S1476|en:"VesselFinder: AS CLAUDIA (IMO 9330549)"|S813|+2026-12-25T00:00:00Z/11
+Q84261002|P2790|14769|S854|"https://vesselregister.dnv.com/vesselregister/details/G111524"|S1476|en:"DNV Vessel Register: AS Claudia (IMO 9330549)"|S813|+2026-12-25T00:00:00Z/11
+Q84261002|P2261|30U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G111524"|S1476|en:"DNV Vessel Register: AS Claudia (IMO 9330549)"|S813|+2026-12-25T00:00:00Z/11
+Q84261002|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83631469|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83631469|P137|Q105079141|P582|somevalue|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83631469|P1448|en:"AS Cypria"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83631469|P8047|Q26253|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9315812"|S1476|en:"VesselFinder: AS CYPRIA (IMO 9315812)"|S813|+2026-12-25T00:00:00Z/11
+Q83631469|P8047|Q45|S854|"https://www.vesselfinder.com/vessels/details/9315812"|S1476|en:"VesselFinder: AS CYPRIA (IMO 9315812)"|S813|+2026-12-25T00:00:00Z/11
+Q83631469|P587|"255806093"|S854|"https://www.vesselfinder.com/vessels/details/9315812"|S1476|en:"VesselFinder: AS CYPRIA (IMO 9315812)"|S813|+2026-12-25T00:00:00Z/11
+Q84264541|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q84264541|P137|Q402705|P582|somevalue|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q84264541|P1448|en:"AS Penelope"|S854|"https://vesselregister.dnv.com/vesselregister/details/G130294"|S1476|en:"DNV Vessel Register: AS Penelope (IMO 9294537)"|S813|+2026-12-25T00:00:00Z/11
+Q84264541|P587|"636092863"|S854|"https://www.vesselfinder.com/vessels/details/9294537"|S1476|en:"VesselFinder: AS PENELOPE (IMO 9294537)"|S813|+2026-12-25T00:00:00Z/11
+Q84264541|P617|"S1166"|S854|"https://vesselregister.dnv.com/vesselregister/details/G130294"|S1476|en:"DNV Vessel Register: AS Penelope (IMO 9294537)"|S813|+2026-12-25T00:00:00Z/11
+Q84264541|P2790|12679|S854|"https://vesselregister.dnv.com/vesselregister/details/G130294"|S1476|en:"DNV Vessel Register: AS Penelope (IMO 9294537)"|S813|+2026-12-25T00:00:00Z/11
+Q84264541|P2261|30.1U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G130294"|S1476|en:"DNV Vessel Register: AS Penelope (IMO 9294537)"|S813|+2026-12-25T00:00:00Z/11
+Q83642775|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83642775|P1448|en:"Cali"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83642775|P587|"636015667"|S854|"https://www.vesselfinder.com/vessels/details/9631101"|S1476|en:"VesselFinder: CALI (IMO 9631101)"|S813|+2026-12-25T00:00:00Z/11
+Q83642775|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q126177859|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q126177859|Lde|"Cape Altius"
+Q126177859|Len|"Cape Altius"
+Q126177859|P1448|en:"Cape Altius"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q126177859|P587|"209888000"|S854|"https://www.vesselfinder.com/vessels/details/9848730"|S1476|en:"VesselFinder: CAPE ALTIUS (IMO 9848730)"|S813|+2026-12-25T00:00:00Z/11
+Q126177859|P2317|"5BLF5"|S854|"https://www.vesselfinder.com/vessels/details/9848730"|S1476|en:"VesselFinder: CAPE ALTIUS (IMO 9848730)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"Cape Bruno"
+LAST|Len|"Cape Bruno"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9950076"|S854|"https://vesselregister.dnv.com/vesselregister/details/43505"|S1476|en:"DNV Vessel Register: Cape Bruno (IMO 9950076)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"Cape Bruno"|S854|"https://vesselregister.dnv.com/vesselregister/details/43505"|S1476|en:"DNV Vessel Register: Cape Bruno (IMO 9950076)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q1014|S854|"https://vesselregister.dnv.com/vesselregister/details/43505"|S1476|en:"DNV Vessel Register: Cape Bruno (IMO 9950076)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P587|"636022899"|S854|"https://www.vesselfinder.com/vessels/details/9950076"|S1476|en:"VesselFinder: CAPE BRUNO (IMO 9950076)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"5LKY9"|S854|"https://vesselregister.dnv.com/vesselregister/details/43505"|S1476|en:"DNV Vessel Register: Cape Bruno (IMO 9950076)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P5006|"43505"|S854|"https://vesselregister.dnv.com/vesselregister/details/43505"|S1476|en:"DNV Vessel Register: Cape Bruno (IMO 9950076)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P532|Q3748|S854|"https://vesselregister.dnv.com/vesselregister/details/43505"|S1476|en:"DNV Vessel Register: Cape Bruno (IMO 9950076)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P617|"H2432"|S854|"https://vesselregister.dnv.com/vesselregister/details/43505"|S1476|en:"DNV Vessel Register: Cape Bruno (IMO 9950076)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P571|+2023-04-12T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/43505"|S1476|en:"DNV Vessel Register: Cape Bruno (IMO 9950076)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1093|18498|S854|"https://vesselregister.dnv.com/vesselregister/details/43505"|S1476|en:"DNV Vessel Register: Cape Bruno (IMO 9950076)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2790|8373|S854|"https://vesselregister.dnv.com/vesselregister/details/43505"|S1476|en:"DNV Vessel Register: Cape Bruno (IMO 9950076)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2043|172.031U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/43505"|S1476|en:"DNV Vessel Register: Cape Bruno (IMO 9950076)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2261|27.5U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/43505"|S1476|en:"DNV Vessel Register: Cape Bruno (IMO 9950076)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2262|10U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/43505"|S1476|en:"DNV Vessel Register: Cape Bruno (IMO 9950076)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P4519|24756U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/43505"|S1476|en:"DNV Vessel Register: Cape Bruno (IMO 9950076)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"Cape Byron"
+LAST|Len|"Cape Byron"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9950090"|S854|"https://vesselregister.dnv.com/vesselregister/details/43507"|S1476|en:"DNV Vessel Register: Cape Byron (IMO 9950090)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"Cape Byron"|S854|"https://vesselregister.dnv.com/vesselregister/details/43507"|S1476|en:"DNV Vessel Register: Cape Byron (IMO 9950090)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q709|S854|"https://vesselregister.dnv.com/vesselregister/details/43507"|S1476|en:"DNV Vessel Register: Cape Byron (IMO 9950090)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P587|"538010545"|S854|"https://www.vesselfinder.com/vessels/details/9950090"|S1476|en:"VesselFinder: CAPE BYRON (IMO 9950090)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"V7A6200"|S854|"https://vesselregister.dnv.com/vesselregister/details/43507"|S1476|en:"DNV Vessel Register: Cape Byron (IMO 9950090)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P5006|"43507"|S854|"https://vesselregister.dnv.com/vesselregister/details/43507"|S1476|en:"DNV Vessel Register: Cape Byron (IMO 9950090)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P532|Q12919|S854|"https://vesselregister.dnv.com/vesselregister/details/43507"|S1476|en:"DNV Vessel Register: Cape Byron (IMO 9950090)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P617|"H2434"|S854|"https://vesselregister.dnv.com/vesselregister/details/43507"|S1476|en:"DNV Vessel Register: Cape Byron (IMO 9950090)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P571|+2023-09-28T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/43507"|S1476|en:"DNV Vessel Register: Cape Byron (IMO 9950090)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1093|18498|S854|"https://vesselregister.dnv.com/vesselregister/details/43507"|S1476|en:"DNV Vessel Register: Cape Byron (IMO 9950090)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2790|8373|S854|"https://vesselregister.dnv.com/vesselregister/details/43507"|S1476|en:"DNV Vessel Register: Cape Byron (IMO 9950090)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2043|172.031U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/43507"|S1476|en:"DNV Vessel Register: Cape Byron (IMO 9950090)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2261|27.5U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/43507"|S1476|en:"DNV Vessel Register: Cape Byron (IMO 9950090)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2262|10U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/43507"|S1476|en:"DNV Vessel Register: Cape Byron (IMO 9950090)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P4519|24729U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/43507"|S1476|en:"DNV Vessel Register: Cape Byron (IMO 9950090)"|S813|+2026-12-25T00:00:00Z/11
+Q130250399|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q130250399|Lde|"Cape Corfu"
+Q130250399|Len|"Cape Corfu"
+Q130250399|P1448|en:"Cape Corfu"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q130250399|P587|"210210000"|S854|"https://www.vesselfinder.com/vessels/details/9857432"|S1476|en:"VesselFinder: CAPE CORFU (IMO 9857432)"|S813|+2026-12-25T00:00:00Z/11
+Q130250399|P2317|"5BTK5"|S854|"https://www.vesselfinder.com/vessels/details/9857432"|S1476|en:"VesselFinder: CAPE CORFU (IMO 9857432)"|S813|+2026-12-25T00:00:00Z/11
+Q84264132|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q84264132|P1448|en:"Cape Pioneer"|S854|"https://vesselregister.dnv.com/vesselregister/details/G117880"|S1476|en:"DNV Vessel Register: Cape Pioneer (IMO 9719874)"|S813|+2026-12-25T00:00:00Z/11
+Q84264132|P587|"209087000"|S854|"https://www.vesselfinder.com/vessels/details/9719874"|S1476|en:"VesselFinder: CAPE PIONEER (IMO 9719874)"|S813|+2026-12-25T00:00:00Z/11
+Q84264132|P617|"P0129"|S854|"https://vesselregister.dnv.com/vesselregister/details/G117880"|S1476|en:"DNV Vessel Register: Cape Pioneer (IMO 9719874)"|S813|+2026-12-25T00:00:00Z/11
+Q84264132|P2790|39212|S854|"https://vesselregister.dnv.com/vesselregister/details/G117880"|S1476|en:"DNV Vessel Register: Cape Pioneer (IMO 9719874)"|S813|+2026-12-25T00:00:00Z/11
+Q84264132|P2261|42.8U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G117880"|S1476|en:"DNV Vessel Register: Cape Pioneer (IMO 9719874)"|S813|+2026-12-25T00:00:00Z/11
+Q84264132|P4519|79256U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/G117880"|S1476|en:"DNV Vessel Register: Cape Pioneer (IMO 9719874)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"Cape Sable"
+LAST|Len|"Cape Sable"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9950131"|S854|"https://vesselregister.dnv.com/vesselregister/details/43527"|S1476|en:"DNV Vessel Register: Cape Sable (IMO 9950131)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"Cape Sable"|S854|"https://vesselregister.dnv.com/vesselregister/details/43527"|S1476|en:"DNV Vessel Register: Cape Sable (IMO 9950131)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q45|S854|"https://vesselregister.dnv.com/vesselregister/details/43527"|S1476|en:"DNV Vessel Register: Cape Sable (IMO 9950131)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P587|"255916273"|S854|"https://www.vesselfinder.com/vessels/details/9950131"|S1476|en:"VesselFinder: CAPE SABLE (IMO 9950131)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"CQ2702"|S854|"https://vesselregister.dnv.com/vesselregister/details/43527"|S1476|en:"DNV Vessel Register: Cape Sable (IMO 9950131)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P5006|"43527"|S854|"https://vesselregister.dnv.com/vesselregister/details/43527"|S1476|en:"DNV Vessel Register: Cape Sable (IMO 9950131)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P532|Q25444|S854|"https://vesselregister.dnv.com/vesselregister/details/43527"|S1476|en:"DNV Vessel Register: Cape Sable (IMO 9950131)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P617|"H2439"|S854|"https://vesselregister.dnv.com/vesselregister/details/43527"|S1476|en:"DNV Vessel Register: Cape Sable (IMO 9950131)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P571|+2024-01-05T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/43527"|S1476|en:"DNV Vessel Register: Cape Sable (IMO 9950131)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1093|26914|S854|"https://vesselregister.dnv.com/vesselregister/details/43527"|S1476|en:"DNV Vessel Register: Cape Sable (IMO 9950131)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2790|11375|S854|"https://vesselregister.dnv.com/vesselregister/details/43527"|S1476|en:"DNV Vessel Register: Cape Sable (IMO 9950131)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2043|188.8U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/43527"|S1476|en:"DNV Vessel Register: Cape Sable (IMO 9950131)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2261|32.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/43527"|S1476|en:"DNV Vessel Register: Cape Sable (IMO 9950131)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2262|11.5U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/43527"|S1476|en:"DNV Vessel Register: Cape Sable (IMO 9950131)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P4519|35013U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/43527"|S1476|en:"DNV Vessel Register: Cape Sable (IMO 9950131)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"Cape Scott"
+LAST|Len|"Cape Scott"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9950117"|S854|"https://vesselregister.dnv.com/vesselregister/details/43525"|S1476|en:"DNV Vessel Register: Cape Scott (IMO 9950117)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"Cape Scott"|S854|"https://vesselregister.dnv.com/vesselregister/details/43525"|S1476|en:"DNV Vessel Register: Cape Scott (IMO 9950117)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q45|S854|"https://vesselregister.dnv.com/vesselregister/details/43525"|S1476|en:"DNV Vessel Register: Cape Scott (IMO 9950117)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P587|"255916278"|S854|"https://www.vesselfinder.com/vessels/details/9950117"|S1476|en:"VesselFinder: CAPE SCOTT (IMO 9950117)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"CQ2707"|S854|"https://vesselregister.dnv.com/vesselregister/details/43525"|S1476|en:"DNV Vessel Register: Cape Scott (IMO 9950117)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P5006|"43525"|S854|"https://vesselregister.dnv.com/vesselregister/details/43525"|S1476|en:"DNV Vessel Register: Cape Scott (IMO 9950117)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P532|Q25444|S854|"https://vesselregister.dnv.com/vesselregister/details/43525"|S1476|en:"DNV Vessel Register: Cape Scott (IMO 9950117)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P617|"H2437"|S854|"https://vesselregister.dnv.com/vesselregister/details/43525"|S1476|en:"DNV Vessel Register: Cape Scott (IMO 9950117)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P571|+2023-07-17T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/43525"|S1476|en:"DNV Vessel Register: Cape Scott (IMO 9950117)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1093|26914|S854|"https://vesselregister.dnv.com/vesselregister/details/43525"|S1476|en:"DNV Vessel Register: Cape Scott (IMO 9950117)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2790|11375|S854|"https://vesselregister.dnv.com/vesselregister/details/43525"|S1476|en:"DNV Vessel Register: Cape Scott (IMO 9950117)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2043|188.8U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/43525"|S1476|en:"DNV Vessel Register: Cape Scott (IMO 9950117)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2261|32.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/43525"|S1476|en:"DNV Vessel Register: Cape Scott (IMO 9950117)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2262|11.5U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/43525"|S1476|en:"DNV Vessel Register: Cape Scott (IMO 9950117)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P4519|34230U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/43525"|S1476|en:"DNV Vessel Register: Cape Scott (IMO 9950117)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"Cape Skagen"
+LAST|Len|"Cape Skagen"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9969857"|S854|"https://vesselregister.dnv.com/vesselregister/details/44947"|S1476|en:"DNV Vessel Register: Cape Skagen (IMO 9969857)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"Cape Skagen"|S854|"https://vesselregister.dnv.com/vesselregister/details/44947"|S1476|en:"DNV Vessel Register: Cape Skagen (IMO 9969857)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q45|S854|"https://vesselregister.dnv.com/vesselregister/details/44947"|S1476|en:"DNV Vessel Register: Cape Skagen (IMO 9969857)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P587|"255916276"|S854|"https://www.vesselfinder.com/vessels/details/9969857"|S1476|en:"VesselFinder: CAPE SKAGEN (IMO 9969857)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"CQ2705"|S854|"https://vesselregister.dnv.com/vesselregister/details/44947"|S1476|en:"DNV Vessel Register: Cape Skagen (IMO 9969857)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P5006|"44947"|S854|"https://vesselregister.dnv.com/vesselregister/details/44947"|S1476|en:"DNV Vessel Register: Cape Skagen (IMO 9969857)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P532|Q25444|S854|"https://vesselregister.dnv.com/vesselregister/details/44947"|S1476|en:"DNV Vessel Register: Cape Skagen (IMO 9969857)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P617|"H2477"|S854|"https://vesselregister.dnv.com/vesselregister/details/44947"|S1476|en:"DNV Vessel Register: Cape Skagen (IMO 9969857)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P571|+2023-11-15T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/44947"|S1476|en:"DNV Vessel Register: Cape Skagen (IMO 9969857)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1093|26914|S854|"https://vesselregister.dnv.com/vesselregister/details/44947"|S1476|en:"DNV Vessel Register: Cape Skagen (IMO 9969857)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2790|11375|S854|"https://vesselregister.dnv.com/vesselregister/details/44947"|S1476|en:"DNV Vessel Register: Cape Skagen (IMO 9969857)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2043|188.8U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44947"|S1476|en:"DNV Vessel Register: Cape Skagen (IMO 9969857)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2261|32.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44947"|S1476|en:"DNV Vessel Register: Cape Skagen (IMO 9969857)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2262|11.5U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/44947"|S1476|en:"DNV Vessel Register: Cape Skagen (IMO 9969857)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P4519|34965U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/44947"|S1476|en:"DNV Vessel Register: Cape Skagen (IMO 9969857)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"Cape Spencer"
+LAST|Len|"Cape Spencer"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9950129"|S854|"https://vesselregister.dnv.com/vesselregister/details/43526"|S1476|en:"DNV Vessel Register: Cape Spencer (IMO 9950129)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"Cape Spencer"|S854|"https://vesselregister.dnv.com/vesselregister/details/43526"|S1476|en:"DNV Vessel Register: Cape Spencer (IMO 9950129)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q45|S854|"https://vesselregister.dnv.com/vesselregister/details/43526"|S1476|en:"DNV Vessel Register: Cape Spencer (IMO 9950129)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P587|"255916274"|S854|"https://www.vesselfinder.com/vessels/details/9950129"|S1476|en:"VesselFinder: CAPE SPENCER (IMO 9950129)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"CQ2703"|S854|"https://vesselregister.dnv.com/vesselregister/details/43526"|S1476|en:"DNV Vessel Register: Cape Spencer (IMO 9950129)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P5006|"43526"|S854|"https://vesselregister.dnv.com/vesselregister/details/43526"|S1476|en:"DNV Vessel Register: Cape Spencer (IMO 9950129)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P532|Q25444|S854|"https://vesselregister.dnv.com/vesselregister/details/43526"|S1476|en:"DNV Vessel Register: Cape Spencer (IMO 9950129)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P617|"H2438"|S854|"https://vesselregister.dnv.com/vesselregister/details/43526"|S1476|en:"DNV Vessel Register: Cape Spencer (IMO 9950129)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P571|+2023-08-28T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/43526"|S1476|en:"DNV Vessel Register: Cape Spencer (IMO 9950129)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1093|26914|S854|"https://vesselregister.dnv.com/vesselregister/details/43526"|S1476|en:"DNV Vessel Register: Cape Spencer (IMO 9950129)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2790|11375|S854|"https://vesselregister.dnv.com/vesselregister/details/43526"|S1476|en:"DNV Vessel Register: Cape Spencer (IMO 9950129)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2043|188.8U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/43526"|S1476|en:"DNV Vessel Register: Cape Spencer (IMO 9950129)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2261|32.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/43526"|S1476|en:"DNV Vessel Register: Cape Spencer (IMO 9950129)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2262|11.5U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/43526"|S1476|en:"DNV Vessel Register: Cape Spencer (IMO 9950129)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P4519|34960U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/43526"|S1476|en:"DNV Vessel Register: Cape Spencer (IMO 9950129)"|S813|+2026-12-25T00:00:00Z/11
+Q83632309|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83632309|Len|"Cape Town Express"
+Q83632309|Lde|"Cape Town Express"
+Q83632309|Aen|"Seaspan Lahore"
+Q83632309|P1448|mul:"Seaspan Lahore"|P582|somevalue|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83632309|P1448|en:"Cape Town Express"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83632309|P8047|Q334|S854|"https://www.vesselfinder.com/vessels/details/9301811"|S1476|en:"VesselFinder: CAPE TOWN EXPRESS (IMO 9301811)"|S813|+2026-12-25T00:00:00Z/11
+Q83632309|P587|"563280500"|S854|"https://www.vesselfinder.com/vessels/details/9301811"|S1476|en:"VesselFinder: CAPE TOWN EXPRESS (IMO 9301811)"|S813|+2026-12-25T00:00:00Z/11
+Q83632309|P2317|"VRBY8"|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9301811"|S1476|en:"VesselFinder: CAPE TOWN EXPRESS (IMO 9301811)"|S813|+2026-12-25T00:00:00Z/11
+Q83632309|P2317|"9VMS7"|S854|"https://www.vesselfinder.com/vessels/details/9301811"|S1476|en:"VesselFinder: CAPE TOWN EXPRESS (IMO 9301811)"|S813|+2026-12-25T00:00:00Z/11
+Q83632068|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83632068|Len|"Cusco Express"
+Q83632068|Lde|"Cusco Express"
+Q83632068|Aen|"Genoa"
+Q83632068|P1448|mul:"Genoa"|P582|somevalue|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83632068|P1448|en:"Cusco Express"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83632068|P8047|Q1014|S854|"https://www.vesselfinder.com/vessels/details/9267651"|S1476|en:"VesselFinder: CUSCO EXPRESS (IMO 9267651)"|S813|+2026-12-25T00:00:00Z/11
+Q83632068|P587|"636022006"|S854|"https://www.vesselfinder.com/vessels/details/9267651"|S1476|en:"VesselFinder: CUSCO EXPRESS (IMO 9267651)"|S813|+2026-12-25T00:00:00Z/11
+Q83632068|P2317|"HOMF"|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9267651"|S1476|en:"VesselFinder: CUSCO EXPRESS (IMO 9267651)"|S813|+2026-12-25T00:00:00Z/11
+Q83632068|P2317|"D5JI9"|S854|"https://www.vesselfinder.com/vessels/details/9267651"|S1476|en:"VesselFinder: CUSCO EXPRESS (IMO 9267651)"|S813|+2026-12-25T00:00:00Z/11
+Q104035624|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q104035624|P1448|en:"Czech"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q104035624|P8047|Q233|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9723241"|S1476|en:"VesselFinder: CZECH (IMO 9723241)"|S813|+2026-12-25T00:00:00Z/11
+Q104035624|P8047|Q1014|S854|"https://www.vesselfinder.com/vessels/details/9723241"|S1476|en:"VesselFinder: CZECH (IMO 9723241)"|S813|+2026-12-25T00:00:00Z/11
+Q104035624|P587|"256771000"|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9723241"|S1476|en:"VesselFinder: CZECH (IMO 9723241)"|S813|+2026-12-25T00:00:00Z/11
+Q104035624|P587|"636024777"|S854|"https://www.vesselfinder.com/vessels/details/9723241"|S1476|en:"VesselFinder: CZECH (IMO 9723241)"|S813|+2026-12-25T00:00:00Z/11
+Q104035624|P2317|"9HA4003"|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9723241"|S1476|en:"VesselFinder: CZECH (IMO 9723241)"|S813|+2026-12-25T00:00:00Z/11
+Q104035624|P2317|"5LUF7"|S854|"https://www.vesselfinder.com/vessels/details/9723241"|S1476|en:"VesselFinder: CZECH (IMO 9723241)"|S813|+2026-12-25T00:00:00Z/11
+Q83489979|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83489979|Len|"Dammam Express"
+Q83489979|Lnb|"Dammam Express"
+Q83489979|Aen|"Kota Lambang"
+Q83489979|P1448|en:"Dammam Express"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83489979|P8047|Q334|S854|"https://www.vesselfinder.com/vessels/details/9351036"|S1476|en:"VesselFinder: DAMMAM EXPRESS (IMO 9351036)"|S813|+2026-12-25T00:00:00Z/11
+Q83489979|P587|"565944000"|S854|"https://www.vesselfinder.com/vessels/details/9351036"|S1476|en:"VesselFinder: DAMMAM EXPRESS (IMO 9351036)"|S813|+2026-12-25T00:00:00Z/11
+Q83632035|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83632035|Len|"Dimitra C"
+Q83632035|Lde|"Dimitra C"
+Q83632035|Lfr|"Dimitra C"
+Q83632035|P1448|en:"Dimitra C"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83632035|P587|"256058000"|S854|"https://www.vesselfinder.com/vessels/details/9250995"|S1476|en:"VesselFinder: DIMITRA C (IMO 9250995)"|S813|+2026-12-25T00:00:00Z/11
+Q83632035|P2317|"9HA3802"|S854|"https://www.vesselfinder.com/vessels/details/9250995"|S1476|en:"VesselFinder: DIMITRA C (IMO 9250995)"|S813|+2026-12-25T00:00:00Z/11
+Q138005377|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q138005377|P1448|en:"Durande"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"Elbmaster"
+LAST|Len|"Elbmaster"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"1127582"|S854|"https://vesselregister.dnv.com/vesselregister/details/118280"|S1476|en:"DNV Vessel Register: Elbmaster (IMO 1127582)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"Elbmaster"|S854|"https://vesselregister.dnv.com/vesselregister/details/118280"|S1476|en:"DNV Vessel Register: Elbmaster (IMO 1127582)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q781|S854|"https://vesselregister.dnv.com/vesselregister/details/118280"|S1476|en:"DNV Vessel Register: Elbmaster (IMO 1127582)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P587|"305554000"|S854|"https://www.vesselfinder.com/vessels/details/1127582"|S1476|en:"VesselFinder: ELBMASTER (IMO 1127582)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"V2IJ4"|S854|"https://vesselregister.dnv.com/vesselregister/details/118280"|S1476|en:"DNV Vessel Register: Elbmaster (IMO 1127582)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P5006|"118280"|S854|"https://vesselregister.dnv.com/vesselregister/details/118280"|S1476|en:"DNV Vessel Register: Elbmaster (IMO 1127582)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P617|"H2608"|S854|"https://vesselregister.dnv.com/vesselregister/details/118280"|S1476|en:"DNV Vessel Register: Elbmaster (IMO 1127582)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P571|+2026-09-21T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/118280"|S1476|en:"DNV Vessel Register: Elbmaster (IMO 1127582)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1093|18508|S854|"https://vesselregister.dnv.com/vesselregister/details/118280"|S1476|en:"DNV Vessel Register: Elbmaster (IMO 1127582)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2790|8404|S854|"https://vesselregister.dnv.com/vesselregister/details/118280"|S1476|en:"DNV Vessel Register: Elbmaster (IMO 1127582)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2043|171.96U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/118280"|S1476|en:"DNV Vessel Register: Elbmaster (IMO 1127582)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2261|27.5U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/118280"|S1476|en:"DNV Vessel Register: Elbmaster (IMO 1127582)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2262|10U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/118280"|S1476|en:"DNV Vessel Register: Elbmaster (IMO 1127582)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P4519|24560U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/118280"|S1476|en:"DNV Vessel Register: Elbmaster (IMO 1127582)"|S813|+2026-12-25T00:00:00Z/11
+Q52377524|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q52377524|Lmul|"Elbmoon"
+Q52377524|Len|"Elbmoon"
+Q52377524|P1448|en:"Elbmoon"|S854|"https://vesselregister.dnv.com/vesselregister/details/G113537"|S1476|en:"DNV Vessel Register: Elbmoon (IMO 9359258)"|S813|+2026-12-25T00:00:00Z/11
+Q52377524|P8047|Q26253|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G113537"|S1476|en:"DNV Vessel Register: Elbmoon (IMO 9359258)"|S813|+2026-12-25T00:00:00Z/11
+Q52377524|P8047|Q45|S854|"https://vesselregister.dnv.com/vesselregister/details/G113537"|S1476|en:"DNV Vessel Register: Elbmoon (IMO 9359258)"|S813|+2026-12-25T00:00:00Z/11
+Q52377524|P587|"255917287"|S854|"https://www.vesselfinder.com/vessels/details/9359258"|S1476|en:"VesselFinder: ELBMOON (IMO 9359258)"|S813|+2026-12-25T00:00:00Z/11
+Q52377524|P2317|"CQ2916"|S854|"https://vesselregister.dnv.com/vesselregister/details/G113537"|S1476|en:"DNV Vessel Register: Elbmoon (IMO 9359258)"|S813|+2026-12-25T00:00:00Z/11
+Q52377524|P532|Q25444|S854|"https://vesselregister.dnv.com/vesselregister/details/G113537"|S1476|en:"DNV Vessel Register: Elbmoon (IMO 9359258)"|S813|+2026-12-25T00:00:00Z/11
+Q52377524|P617|"547"|S854|"https://vesselregister.dnv.com/vesselregister/details/G113537"|S1476|en:"DNV Vessel Register: Elbmoon (IMO 9359258)"|S813|+2026-12-25T00:00:00Z/11
+Q52377524|P2790|6251|S854|"https://vesselregister.dnv.com/vesselregister/details/G113537"|S1476|en:"DNV Vessel Register: Elbmoon (IMO 9359258)"|S813|+2026-12-25T00:00:00Z/11
+Q83487943|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83487943|Lmul|"Elbocean"
+Q83487943|Len|"Elbocean"
+Q83487943|P1448|en:"Elbocean"|S854|"https://vesselregister.dnv.com/vesselregister/details/G114254"|S1476|en:"DNV Vessel Register: Elbocean (IMO 9387425)"|S813|+2026-12-25T00:00:00Z/11
+Q83487943|P8047|Q26253|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G114254"|S1476|en:"DNV Vessel Register: Elbocean (IMO 9387425)"|S813|+2026-12-25T00:00:00Z/11
+Q83487943|P8047|Q45|S854|"https://vesselregister.dnv.com/vesselregister/details/G114254"|S1476|en:"DNV Vessel Register: Elbocean (IMO 9387425)"|S813|+2026-12-25T00:00:00Z/11
+Q83487943|P587|"255917275"|S854|"https://www.vesselfinder.com/vessels/details/9387425"|S1476|en:"VesselFinder: ELBOCEAN (IMO 9387425)"|S813|+2026-12-25T00:00:00Z/11
+Q83487943|P2317|"CQ2904"|S854|"https://vesselregister.dnv.com/vesselregister/details/G114254"|S1476|en:"DNV Vessel Register: Elbocean (IMO 9387425)"|S813|+2026-12-25T00:00:00Z/11
+Q83487943|P532|Q25444|S854|"https://vesselregister.dnv.com/vesselregister/details/G114254"|S1476|en:"DNV Vessel Register: Elbocean (IMO 9387425)"|S813|+2026-12-25T00:00:00Z/11
+Q83487943|P2790|6251|S854|"https://vesselregister.dnv.com/vesselregister/details/G114254"|S1476|en:"DNV Vessel Register: Elbocean (IMO 9387425)"|S813|+2026-12-25T00:00:00Z/11
+Q83487943|P2261|25U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G114254"|S1476|en:"DNV Vessel Register: Elbocean (IMO 9387425)"|S813|+2026-12-25T00:00:00Z/11
+Q83487943|P4519|20044U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/G114254"|S1476|en:"DNV Vessel Register: Elbocean (IMO 9387425)"|S813|+2026-12-25T00:00:00Z/11
+Q105767174|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q105767174|Lnb|"ESL Khor Fakkan"
+Q105767174|Len|"ESL Khor Fakkan"
+Q105767174|Lde|"ESL Khor Fakkan"
+Q105767174|Lpap|"ESL Khor Fakkan"
+Q105767174|Aen|"Athos"
+Q105767174|P1448|en:"ESL Khor Fakkan"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q105767174|P8047|Q1014|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9406738"|S1476|en:"VesselFinder: ESL KHOR FAKKAN (IMO 9406738)"|S813|+2026-12-25T00:00:00Z/11
+Q105767174|P8047|Q45|S854|"https://www.vesselfinder.com/vessels/details/9406738"|S1476|en:"VesselFinder: ESL KHOR FAKKAN (IMO 9406738)"|S813|+2026-12-25T00:00:00Z/11
+Q105767174|P587|"636018037"|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9406738"|S1476|en:"VesselFinder: ESL KHOR FAKKAN (IMO 9406738)"|S813|+2026-12-25T00:00:00Z/11
+Q105767174|P587|"255915780"|S854|"https://www.vesselfinder.com/vessels/details/9406738"|S1476|en:"VesselFinder: ESL KHOR FAKKAN (IMO 9406738)"|S813|+2026-12-25T00:00:00Z/11
+Q105767174|P2317|"D5NX2"|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9406738"|S1476|en:"VesselFinder: ESL KHOR FAKKAN (IMO 9406738)"|S813|+2026-12-25T00:00:00Z/11
+Q105767174|P2317|"CQ2238"|S854|"https://www.vesselfinder.com/vessels/details/9406738"|S1476|en:"VesselFinder: ESL KHOR FAKKAN (IMO 9406738)"|S813|+2026-12-25T00:00:00Z/11
+Q105767174|P5006|"47510"|S854|"https://vesselregister.dnv.com/vesselregister/details/47510"|S1476|en:"DNV Vessel Register: ESL Khor Fakkan (IMO 9406738)"|S813|+2026-12-25T00:00:00Z/11
+Q105767174|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q52349107|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q52349107|Len|"ESL Mundra"
+Q52349107|Lde|"ESL Mundra"
+Q52349107|Lfr|"ESL Mundra"
+Q52349107|P1448|mul:"Pusan"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G94304"|S1476|en:"DNV Vessel Register: ESL Mundra (IMO 9200706)"|S813|+2026-12-25T00:00:00Z/11
+Q52349107|P1448|en:"ESL Mundra"|S854|"https://vesselregister.dnv.com/vesselregister/details/G94304"|S1476|en:"DNV Vessel Register: ESL Mundra (IMO 9200706)"|S813|+2026-12-25T00:00:00Z/11
+Q52349107|P587|"636092953"|S854|"https://www.vesselfinder.com/vessels/details/9200706"|S1476|en:"VesselFinder: ESL MUNDRA (IMO 9200706)"|S813|+2026-12-25T00:00:00Z/11
+Q52349107|P2317|"D5WW3"|S854|"https://vesselregister.dnv.com/vesselregister/details/G94304"|S1476|en:"DNV Vessel Register: ESL Mundra (IMO 9200706)"|S813|+2026-12-25T00:00:00Z/11
+Q52349107|P2790|36993|S854|"https://vesselregister.dnv.com/vesselregister/details/G94304"|S1476|en:"DNV Vessel Register: ESL Mundra (IMO 9200706)"|S813|+2026-12-25T00:00:00Z/11
+Q52349107|P2261|40.3U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G94304"|S1476|en:"DNV Vessel Register: ESL Mundra (IMO 9200706)"|S813|+2026-12-25T00:00:00Z/11
+Q52349107|P4519|68819U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/G94304"|S1476|en:"DNV Vessel Register: ESL Mundra (IMO 9200706)"|S813|+2026-12-25T00:00:00Z/11
+Q104378037|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q84253843|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q84253843|P587|"538005747"|S854|"https://www.vesselfinder.com/vessels/details/9694567"|S1476|en:"VesselFinder: EUPHRATES (IMO 9694567)"|S813|+2026-12-25T00:00:00Z/11
+Q84253843|P2790|29415|S854|"https://vesselregister.dnv.com/vesselregister/details/33426"|S1476|en:"DNV Vessel Register: Euphrates (IMO 9694567)"|S813|+2026-12-25T00:00:00Z/11
+Q84253843|P2261|37.3U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/33426"|S1476|en:"DNV Vessel Register: Euphrates (IMO 9694567)"|S813|+2026-12-25T00:00:00Z/11
+Q84262420|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q84262420|P1448|en:"Express Argentina"|S854|"https://vesselregister.dnv.com/vesselregister/details/G114736"|S1476|en:"DNV Vessel Register: Express Argentina (IMO 9443011)"|S813|+2026-12-25T00:00:00Z/11
+Q84262420|P587|"248302000"|S854|"https://www.vesselfinder.com/vessels/details/9443011"|S1476|en:"VesselFinder: EXPRESS ARGENTINA (IMO 9443011)"|S813|+2026-12-25T00:00:00Z/11
+Q84262420|P617|"N219"|S854|"https://vesselregister.dnv.com/vesselregister/details/G114736"|S1476|en:"DNV Vessel Register: Express Argentina (IMO 9443011)"|S813|+2026-12-25T00:00:00Z/11
+Q84262420|P2790|19410|S854|"https://vesselregister.dnv.com/vesselregister/details/G114736"|S1476|en:"DNV Vessel Register: Express Argentina (IMO 9443011)"|S813|+2026-12-25T00:00:00Z/11
+Q84262420|P2261|32.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G114736"|S1476|en:"DNV Vessel Register: Express Argentina (IMO 9443011)"|S813|+2026-12-25T00:00:00Z/11
+Q84262420|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q84261429|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q84261429|P137|Q2074607|P582|somevalue|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q84261429|Lnb|"GH Foehn"
+Q84261429|Len|"GH Foehn"
+Q84261429|Lpap|"GH Foehn"
+Q84261429|Lhi|"GH Foehn"
+Q84261429|Aen|"Laila"
+Q84261429|P1448|en:"GH Foehn"|S854|"https://vesselregister.dnv.com/vesselregister/details/G112464"|S1476|en:"DNV Vessel Register: GH Foehn (IMO 9377559)"|S813|+2026-12-25T00:00:00Z/11
+Q84261429|P8047|Q26253|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G112464"|S1476|en:"DNV Vessel Register: GH Foehn (IMO 9377559)"|S813|+2026-12-25T00:00:00Z/11
+Q84261429|P8047|Q709|S854|"https://vesselregister.dnv.com/vesselregister/details/G112464"|S1476|en:"DNV Vessel Register: GH Foehn (IMO 9377559)"|S813|+2026-12-25T00:00:00Z/11
+Q84261429|P587|"538009390"|S854|"https://www.vesselfinder.com/vessels/details/9377559"|S1476|en:"VesselFinder: GH FOEHN (IMO 9377559)"|S813|+2026-12-25T00:00:00Z/11
+Q84261429|P2317|"CQDP"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G112464"|S1476|en:"DNV Vessel Register: GH Foehn (IMO 9377559)"|S813|+2026-12-25T00:00:00Z/11
+Q84261429|P2317|"V7A4674"|S854|"https://vesselregister.dnv.com/vesselregister/details/G112464"|S1476|en:"DNV Vessel Register: GH Foehn (IMO 9377559)"|S813|+2026-12-25T00:00:00Z/11
+Q84261429|P532|Q26253|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G112464"|S1476|en:"DNV Vessel Register: GH Foehn (IMO 9377559)"|S813|+2026-12-25T00:00:00Z/11
+Q84261429|P532|Q12919|S854|"https://vesselregister.dnv.com/vesselregister/details/G112464"|S1476|en:"DNV Vessel Register: GH Foehn (IMO 9377559)"|S813|+2026-12-25T00:00:00Z/11
+Q84261429|P2790|14400|S854|"https://vesselregister.dnv.com/vesselregister/details/G112464"|S1476|en:"DNV Vessel Register: GH Foehn (IMO 9377559)"|S813|+2026-12-25T00:00:00Z/11
+Q84261429|P2261|29.8U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G112464"|S1476|en:"DNV Vessel Register: GH Foehn (IMO 9377559)"|S813|+2026-12-25T00:00:00Z/11
+Q84261429|P4519|38750U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/G112464"|S1476|en:"DNV Vessel Register: GH Foehn (IMO 9377559)"|S813|+2026-12-25T00:00:00Z/11
+Q84261429|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"Green Bay"
+LAST|Len|"Green Bay"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9983437"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"Green Bay"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q1014|S854|"https://www.vesselfinder.com/vessels/details/9983437"|S1476|en:"VesselFinder: GREEN BAY (IMO 9983437)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P587|"636022347"|S854|"https://www.vesselfinder.com/vessels/details/9983437"|S1476|en:"VesselFinder: GREEN BAY (IMO 9983437)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"5LII7"|S854|"https://www.vesselfinder.com/vessels/details/9983437"|S1476|en:"VesselFinder: GREEN BAY (IMO 9983437)"|S813|+2026-12-25T00:00:00Z/11
+Q137243100|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q137243100|P8047|Q804|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G116771"|S1476|en:"DNV Vessel Register: Green Hope (IMO 9629160)"|S813|+2026-12-25T00:00:00Z/11
+Q137243100|P8047|Q8646|S854|"https://vesselregister.dnv.com/vesselregister/details/G116771"|S1476|en:"DNV Vessel Register: Green Hope (IMO 9629160)"|S813|+2026-12-25T00:00:00Z/11
+Q137243100|P587|"374588000"|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9629160"|S1476|en:"VesselFinder: GREEN HOPE (IMO 9629160)"|S813|+2026-12-25T00:00:00Z/11
+Q137243100|P587|"477238400"|S854|"https://www.vesselfinder.com/vessels/details/9629160"|S1476|en:"VesselFinder: GREEN HOPE (IMO 9629160)"|S813|+2026-12-25T00:00:00Z/11
+Q137243100|P2317|"3FSB3"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G116771"|S1476|en:"DNV Vessel Register: Green Hope (IMO 9629160)"|S813|+2026-12-25T00:00:00Z/11
+Q137243100|P2317|"VRXO6"|S854|"https://vesselregister.dnv.com/vesselregister/details/G116771"|S1476|en:"DNV Vessel Register: Green Hope (IMO 9629160)"|S813|+2026-12-25T00:00:00Z/11
+Q137243100|P617|"GWS414"|S854|"https://vesselregister.dnv.com/vesselregister/details/G116771"|S1476|en:"DNV Vessel Register: Green Hope (IMO 9629160)"|S813|+2026-12-25T00:00:00Z/11
+Q137243100|P2790|8103|S854|"https://vesselregister.dnv.com/vesselregister/details/G116771"|S1476|en:"DNV Vessel Register: Green Hope (IMO 9629160)"|S813|+2026-12-25T00:00:00Z/11
+Q137243100|P2261|27.4U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G116771"|S1476|en:"DNV Vessel Register: Green Hope (IMO 9629160)"|S813|+2026-12-25T00:00:00Z/11
+Q105767025|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q105767025|Lnb|"Ionikos"
+Q105767025|Len|"Ionikos"
+Q105767025|Lde|"Ionikos"
+Q105767025|Lpap|"Ionikos"
+Q105767025|Aen|"Cma Cgm Jasper"
+Q105767025|P1448|en:"Ionikos"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q105767025|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q84260919|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q84260919|Lnb|"Ipios"
+Q84260919|Len|"Ipios"
+Q84260919|Lpap|"Ipios"
+Q84260919|Lhi|"Ipios"
+Q84260919|Aen|"Asian Moon"
+Q84260919|P1448|en:"Ipios"|S854|"https://vesselregister.dnv.com/vesselregister/details/G111348"|S1476|en:"DNV Vessel Register: Ipios (IMO 9359117)"|S813|+2026-12-25T00:00:00Z/11
+Q84260919|P8047|Q229|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G111348"|S1476|en:"DNV Vessel Register: Ipios (IMO 9359117)"|S813|+2026-12-25T00:00:00Z/11
+Q84260919|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/G111348"|S1476|en:"DNV Vessel Register: Ipios (IMO 9359117)"|S813|+2026-12-25T00:00:00Z/11
+Q84260919|P587|"249250000"|S854|"https://www.vesselfinder.com/vessels/details/9359117"|S1476|en:"VesselFinder: IPIOS (IMO 9359117)"|S813|+2026-12-25T00:00:00Z/11
+Q84260919|P2317|"C4EQ2"|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G111348"|S1476|en:"DNV Vessel Register: Ipios (IMO 9359117)"|S813|+2026-12-25T00:00:00Z/11
+Q84260919|P2317|"9HA6195"|S854|"https://vesselregister.dnv.com/vesselregister/details/G111348"|S1476|en:"DNV Vessel Register: Ipios (IMO 9359117)"|S813|+2026-12-25T00:00:00Z/11
+Q84260919|P532|Q185632|P582|somevalue|S854|"https://vesselregister.dnv.com/vesselregister/details/G111348"|S1476|en:"DNV Vessel Register: Ipios (IMO 9359117)"|S813|+2026-12-25T00:00:00Z/11
+Q84260919|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/G111348"|S1476|en:"DNV Vessel Register: Ipios (IMO 9359117)"|S813|+2026-12-25T00:00:00Z/11
+Q84260919|P617|"JD1100TEU-8"|S854|"https://vesselregister.dnv.com/vesselregister/details/G111348"|S1476|en:"DNV Vessel Register: Ipios (IMO 9359117)"|S813|+2026-12-25T00:00:00Z/11
+Q84260919|P2790|5032|S854|"https://vesselregister.dnv.com/vesselregister/details/G111348"|S1476|en:"DNV Vessel Register: Ipios (IMO 9359117)"|S813|+2026-12-25T00:00:00Z/11
+Q84260919|P2261|23.25U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G111348"|S1476|en:"DNV Vessel Register: Ipios (IMO 9359117)"|S813|+2026-12-25T00:00:00Z/11
+Q84260919|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83648786|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83648786|P587|"636014740"|S854|"https://www.vesselfinder.com/vessels/details/9315850"|S1476|en:"VesselFinder: IRENES REMEDY (IMO 9315850)"|S813|+2026-12-25T00:00:00Z/11
+Q83648786|P2317|"A8WG3"|S854|"https://www.vesselfinder.com/vessels/details/9315850"|S1476|en:"VesselFinder: IRENES REMEDY (IMO 9315850)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"Irenes Reward"
+LAST|Len|"Irenes Reward"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9964168"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"Irenes Reward"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q709|S854|"https://www.vesselfinder.com/vessels/details/9964168"|S1476|en:"VesselFinder: IRENES REWARD (IMO 9964168)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P587|"538010991"|S854|"https://www.vesselfinder.com/vessels/details/9964168"|S1476|en:"VesselFinder: IRENES REWARD (IMO 9964168)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"V7A6421"|S854|"https://www.vesselfinder.com/vessels/details/9964168"|S1476|en:"VesselFinder: IRENES REWARD (IMO 9964168)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"Irenes Rule"
+LAST|Len|"Irenes Rule"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9953561"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"Irenes Rule"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q709|S854|"https://www.vesselfinder.com/vessels/details/9953561"|S1476|en:"VesselFinder: IRENES RULE (IMO 9953561)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P587|"538010372"|S854|"https://www.vesselfinder.com/vessels/details/9953561"|S1476|en:"VesselFinder: IRENES RULE (IMO 9953561)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"V7A5955"|S854|"https://www.vesselfinder.com/vessels/details/9953561"|S1476|en:"VesselFinder: IRENES RULE (IMO 9953561)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"Irenes Wisdom"
+LAST|Len|"Irenes Wisdom"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9953391"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"Irenes Wisdom"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q229|S854|"https://www.vesselfinder.com/vessels/details/9953391"|S1476|en:"VesselFinder: IRENES WISDOM (IMO 9953391)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P587|"210738000"|S854|"https://www.vesselfinder.com/vessels/details/9953391"|S1476|en:"VesselFinder: IRENES WISDOM (IMO 9953391)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"5BZH6"|S854|"https://www.vesselfinder.com/vessels/details/9953391"|S1476|en:"VesselFinder: IRENES WISDOM (IMO 9953391)"|S813|+2026-12-25T00:00:00Z/11
+Q105765610|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q105765610|Lnb|"Kartika"
+Q105765610|Len|"Kartika"
+Q105765610|Lde|"Kartika"
+Q105765610|Lpap|"Kartika"
+Q105765610|Aen|"Spil Kartika"
+Q105765610|P1448|en:"Kartika"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q105765610|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q138848940|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q138848940|Lmul|"Little Athina"
+Q138848940|Len|"Little Athina"
+Q138848940|P1448|en:"Little Athina"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q138848940|P8047|Q1014|S854|"https://www.vesselfinder.com/vessels/details/9980368"|S1476|en:"VesselFinder: LITTLE ATHINA (IMO 9980368)"|S813|+2026-12-25T00:00:00Z/11
+Q138848940|P587|"636023244"|S854|"https://www.vesselfinder.com/vessels/details/9980368"|S1476|en:"VesselFinder: LITTLE ATHINA (IMO 9980368)"|S813|+2026-12-25T00:00:00Z/11
+Q138848940|P2317|"5LMS8"|S854|"https://www.vesselfinder.com/vessels/details/9980368"|S1476|en:"VesselFinder: LITTLE ATHINA (IMO 9980368)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"Little Concert"
+LAST|Len|"Little Concert"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9958523"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"Little Concert"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q1014|S854|"https://www.vesselfinder.com/vessels/details/9958523"|S1476|en:"VesselFinder: LITTLE CONCERT (IMO 9958523)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P587|"636024987"|S854|"https://www.vesselfinder.com/vessels/details/9958523"|S1476|en:"VesselFinder: LITTLE CONCERT (IMO 9958523)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"5LVG6"|S854|"https://www.vesselfinder.com/vessels/details/9958523"|S1476|en:"VesselFinder: LITTLE CONCERT (IMO 9958523)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"Little Emma"
+LAST|Len|"Little Emma"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9980356"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"Little Emma"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q1014|S854|"https://www.vesselfinder.com/vessels/details/9980356"|S1476|en:"VesselFinder: LITTLE EMMA (IMO 9980356)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P587|"636023243"|S854|"https://www.vesselfinder.com/vessels/details/9980356"|S1476|en:"VesselFinder: LITTLE EMMA (IMO 9980356)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"5LMS7"|S854|"https://www.vesselfinder.com/vessels/details/9980356"|S1476|en:"VesselFinder: LITTLE EMMA (IMO 9980356)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"Little Grace"
+LAST|Len|"Little Grace"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9555228"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"Little Grace"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q1014|S854|"https://www.vesselfinder.com/vessels/details/9555228"|S1476|en:"VesselFinder: LITTLE GRACE (IMO 9555228)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P587|"636025127"|S854|"https://www.vesselfinder.com/vessels/details/9555228"|S1476|en:"VesselFinder: LITTLE GRACE (IMO 9555228)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"5LVX9"|S854|"https://www.vesselfinder.com/vessels/details/9555228"|S1476|en:"VesselFinder: LITTLE GRACE (IMO 9555228)"|S813|+2026-12-25T00:00:00Z/11
+Q117028019|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q117028019|P1448|en:"Lori"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q117028019|P8047|Q709|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9631125"|S1476|en:"VesselFinder: LORI (IMO 9631125)"|S813|+2026-12-25T00:00:00Z/11
+Q117028019|P8047|Q1014|S854|"https://www.vesselfinder.com/vessels/details/9631125"|S1476|en:"VesselFinder: LORI (IMO 9631125)"|S813|+2026-12-25T00:00:00Z/11
+Q117028019|P587|"538007231"|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9631125"|S1476|en:"VesselFinder: LORI (IMO 9631125)"|S813|+2026-12-25T00:00:00Z/11
+Q117028019|P587|"636019794"|S854|"https://www.vesselfinder.com/vessels/details/9631125"|S1476|en:"VesselFinder: LORI (IMO 9631125)"|S813|+2026-12-25T00:00:00Z/11
+Q117028019|P2317|"D5WE7"|S854|"https://www.vesselfinder.com/vessels/details/9631125"|S1476|en:"VesselFinder: LORI (IMO 9631125)"|S813|+2026-12-25T00:00:00Z/11
+Q84262229|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q84262229|P1448|en:"Maliakos"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q84262229|P587|"636015131"|S854|"https://www.vesselfinder.com/vessels/details/9464247"|S1476|en:"VesselFinder: MALIAKOS (IMO 9464247)"|S813|+2026-12-25T00:00:00Z/11
+Q84262229|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q84263803|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q84263803|Lnb|"Marti Link"
+Q84263803|Len|"Marti Link"
+Q84263803|Lpap|"Marti Link"
+Q84263803|Lhi|"Marti Link"
+Q84263803|Aen|"Nordpuma"
+Q84263803|P1448|en:"Marti Link"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q84263803|P8047|Q229|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9626259"|S1476|en:"VesselFinder: MARTI LINK (IMO 9626259)"|S813|+2026-12-25T00:00:00Z/11
+Q84263803|P8047|Q1014|S854|"https://www.vesselfinder.com/vessels/details/9626259"|S1476|en:"VesselFinder: MARTI LINK (IMO 9626259)"|S813|+2026-12-25T00:00:00Z/11
+Q84263803|P587|"636026824"|S854|"https://www.vesselfinder.com/vessels/details/9626259"|S1476|en:"VesselFinder: MARTI LINK (IMO 9626259)"|S813|+2026-12-25T00:00:00Z/11
+Q84263803|P2317|"5BEN4"|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9626259"|S1476|en:"VesselFinder: MARTI LINK (IMO 9626259)"|S813|+2026-12-25T00:00:00Z/11
+Q84263803|P2317|"A8YW6"|S854|"https://www.vesselfinder.com/vessels/details/9626259"|S1476|en:"VesselFinder: MARTI LINK (IMO 9626259)"|S813|+2026-12-25T00:00:00Z/11
+Q84263803|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q84260765|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q84260765|P137|Q84309613|P582|somevalue|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q84260765|P1448|en:"Matilde A"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q84260765|P587|"271043163"|S854|"https://www.vesselfinder.com/vessels/details/9292448"|S1476|en:"VesselFinder: MATILDE A (IMO 9292448)"|S813|+2026-12-25T00:00:00Z/11
+Q84260765|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q84263838|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q84263838|P1448|en:"Merkur Fjord"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q84263838|P587|"229452000"|S854|"https://www.vesselfinder.com/vessels/details/9620607"|S1476|en:"VesselFinder: MERKUR FJORD (IMO 9620607)"|S813|+2026-12-25T00:00:00Z/11
+Q84263838|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q52378368|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q52378368|Lnb|"Navios Constellation"
+Q52378368|Len|"Navios Constellation"
+Q52378368|Lde|"Navios Constellation"
+Q52378368|Aen|"Hanjin Spain"
+Q52378368|P1448|mul:"Hanjin Spain"|P582|somevalue|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q52378368|P1448|en:"Navios Constellation"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q52378368|P8047|Q804|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9408877"|S1476|en:"VesselFinder: NAVIOS CONSTELLATION (IMO 9408877)"|S813|+2026-12-25T00:00:00Z/11
+Q52378368|P8047|Q1014|S854|"https://www.vesselfinder.com/vessels/details/9408877"|S1476|en:"VesselFinder: NAVIOS CONSTELLATION (IMO 9408877)"|S813|+2026-12-25T00:00:00Z/11
+Q52378368|P587|"351683000"|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9408877"|S1476|en:"VesselFinder: NAVIOS CONSTELLATION (IMO 9408877)"|S813|+2026-12-25T00:00:00Z/11
+Q52378368|P587|"636018038"|S854|"https://www.vesselfinder.com/vessels/details/9408877"|S1476|en:"VesselFinder: NAVIOS CONSTELLATION (IMO 9408877)"|S813|+2026-12-25T00:00:00Z/11
+Q52378363|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q52378363|Lnb|"Navios Unison"
+Q52378363|Len|"Navios Unison"
+Q52378363|Aen|"Hanjin Korea"
+Q52378363|P8047|Q804|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9408853"|S1476|en:"VesselFinder: NAVIOS UNISON (IMO 9408853)"|S813|+2026-12-25T00:00:00Z/11
+Q52378363|P8047|Q1014|S854|"https://www.vesselfinder.com/vessels/details/9408853"|S1476|en:"VesselFinder: NAVIOS UNISON (IMO 9408853)"|S813|+2026-12-25T00:00:00Z/11
+Q52378363|P587|"356405000"|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9408853"|S1476|en:"VesselFinder: NAVIOS UNISON (IMO 9408853)"|S813|+2026-12-25T00:00:00Z/11
+Q52378363|P587|"636018069"|S854|"https://www.vesselfinder.com/vessels/details/9408853"|S1476|en:"VesselFinder: NAVIOS UNISON (IMO 9408853)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"Nordatlantic"
+LAST|Len|"Nordatlantic"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"1025526"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"Nordatlantic"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q229|S854|"https://www.vesselfinder.com/vessels/details/1025526"|S1476|en:"VesselFinder: NORDATLANTIC (IMO 1025526)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P587|"212428000"|S854|"https://www.vesselfinder.com/vessels/details/1025526"|S1476|en:"VesselFinder: NORDATLANTIC (IMO 1025526)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"5BQR6"|S854|"https://www.vesselfinder.com/vessels/details/1025526"|S1476|en:"VesselFinder: NORDATLANTIC (IMO 1025526)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"Nordbaltic"
+LAST|Len|"Nordbaltic"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"1025538"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"Nordbaltic"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q229|S854|"https://www.vesselfinder.com/vessels/details/1025538"|S1476|en:"VesselFinder: NORDBALTIC (IMO 1025538)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P587|"212749000"|S854|"https://www.vesselfinder.com/vessels/details/1025538"|S1476|en:"VesselFinder: NORDBALTIC (IMO 1025538)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"5BRW6"|S854|"https://www.vesselfinder.com/vessels/details/1025538"|S1476|en:"VesselFinder: NORDBALTIC (IMO 1025538)"|S813|+2026-12-25T00:00:00Z/11
+Q52378874|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q52378874|P137|Q5458403|P582|somevalue|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q52378874|Lnb|"Nordia"
+Q52378874|Len|"Nordia"
+Q52378874|Lde|"Nordia"
+Q52378874|Aen|"Box Trader"
+Q52378874|P1448|mul:"Box Trader"|P582|somevalue|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q52378874|P1448|en:"Nordia"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q52378874|P8047|Q1014|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9423035"|S1476|en:"VesselFinder: NORDIA (IMO 9423035)"|S813|+2026-12-25T00:00:00Z/11
+Q52378874|P8047|Q781|S854|"https://www.vesselfinder.com/vessels/details/9423035"|S1476|en:"VesselFinder: NORDIA (IMO 9423035)"|S813|+2026-12-25T00:00:00Z/11
+Q52378874|P587|"636014792"|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9423035"|S1476|en:"VesselFinder: NORDIA (IMO 9423035)"|S813|+2026-12-25T00:00:00Z/11
+Q52378874|P587|"305684000"|S854|"https://www.vesselfinder.com/vessels/details/9423035"|S1476|en:"VesselFinder: NORDIA (IMO 9423035)"|S813|+2026-12-25T00:00:00Z/11
+Q52378874|P2317|"V7YL2"|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9423035"|S1476|en:"VesselFinder: NORDIA (IMO 9423035)"|S813|+2026-12-25T00:00:00Z/11
+Q52378874|P2317|"V2HY4"|S854|"https://www.vesselfinder.com/vessels/details/9423035"|S1476|en:"VesselFinder: NORDIA (IMO 9423035)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"Nordseraphina"
+LAST|Len|"Nordseraphina"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"1025552"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"Nordseraphina"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q229|S854|"https://www.vesselfinder.com/vessels/details/1025552"|S1476|en:"VesselFinder: NORDSERAPHINA (IMO 1025552)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P587|"212807000"|S854|"https://www.vesselfinder.com/vessels/details/1025552"|S1476|en:"VesselFinder: NORDSERAPHINA (IMO 1025552)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"5BTR6"|S854|"https://www.vesselfinder.com/vessels/details/1025552"|S1476|en:"VesselFinder: NORDSERAPHINA (IMO 1025552)"|S813|+2026-12-25T00:00:00Z/11
+Q83631941|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83631941|Len|"Osaka"
+Q83631941|Aen|"Cap Cortes"
+Q83631941|P1448|en:"Osaka"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83631941|P587|"255805764"|S854|"https://www.vesselfinder.com/vessels/details/9670834"|S1476|en:"VesselFinder: OSAKA (IMO 9670834)"|S813|+2026-12-25T00:00:00Z/11
+Q83631941|P2317|"CQCN"|S854|"https://www.vesselfinder.com/vessels/details/9670834"|S1476|en:"VesselFinder: OSAKA (IMO 9670834)"|S813|+2026-12-25T00:00:00Z/11
+Q83631941|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q1305505|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q1305505|Len|"Page"
+Q1305505|Aen|"San Nicolas"
+Q1305505|P1448|mul:"John Ud Page"|P582|somevalue|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q1305505|P1448|en:"Page"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q1305505|P8047|Q30|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9215660"|S1476|en:"VesselFinder: PAGE (IMO 9215660)"|S813|+2026-12-25T00:00:00Z/11
+Q1305505|P8047|Q1014|S854|"https://www.vesselfinder.com/vessels/details/9215660"|S1476|en:"VesselFinder: PAGE (IMO 9215660)"|S813|+2026-12-25T00:00:00Z/11
+Q1305505|P587|"338864000"|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9215660"|S1476|en:"VesselFinder: PAGE (IMO 9215660)"|S813|+2026-12-25T00:00:00Z/11
+Q1305505|P587|"636024805"|S854|"https://www.vesselfinder.com/vessels/details/9215660"|S1476|en:"VesselFinder: PAGE (IMO 9215660)"|S813|+2026-12-25T00:00:00Z/11
+Q1305505|P2317|"WJOV"|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9215660"|S1476|en:"VesselFinder: PAGE (IMO 9215660)"|S813|+2026-12-25T00:00:00Z/11
+Q1305505|P2317|"5LUJ5"|S854|"https://www.vesselfinder.com/vessels/details/9215660"|S1476|en:"VesselFinder: PAGE (IMO 9215660)"|S813|+2026-12-25T00:00:00Z/11
+Q104378034|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q104378034|Lnb|"Salvador Express"
+Q104378034|Len|"Salvador Express"
+Q104378034|Lde|"Salvador Express"
+Q104378034|Lpap|"Salvador Express"
+Q104378034|Aen|"Kota Pemimpin"
+Q104378034|P1448|en:"Salvador Express"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q104378034|P8047|Q8646|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9793894"|S1476|en:"VesselFinder: SALVADOR EXPRESS (IMO 9793894)"|S813|+2026-12-25T00:00:00Z/11
+Q104378034|P8047|Q334|S854|"https://www.vesselfinder.com/vessels/details/9793894"|S1476|en:"VesselFinder: SALVADOR EXPRESS (IMO 9793894)"|S813|+2026-12-25T00:00:00Z/11
+Q104378034|P587|"477154300"|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9793894"|S1476|en:"VesselFinder: SALVADOR EXPRESS (IMO 9793894)"|S813|+2026-12-25T00:00:00Z/11
+Q104378034|P587|"563295700"|S854|"https://www.vesselfinder.com/vessels/details/9793894"|S1476|en:"VesselFinder: SALVADOR EXPRESS (IMO 9793894)"|S813|+2026-12-25T00:00:00Z/11
+Q104378034|P2317|"VRRN7"|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9793894"|S1476|en:"VesselFinder: SALVADOR EXPRESS (IMO 9793894)"|S813|+2026-12-25T00:00:00Z/11
+Q104378034|P2317|"9V3852"|S854|"https://www.vesselfinder.com/vessels/details/9793894"|S1476|en:"VesselFinder: SALVADOR EXPRESS (IMO 9793894)"|S813|+2026-12-25T00:00:00Z/11
+Q104378034|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q52354802|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q52354802|P137|Q57315799|P582|somevalue|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83607904|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83607904|P137|Q57315799|P582|somevalue|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83607904|P587|"636091328"|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9295373"|S1476|en:"VesselFinder: SANTA VIOLA (IMO 9295373)"|S813|+2026-12-25T00:00:00Z/11
+Q83607904|P587|"256570000"|S854|"https://www.vesselfinder.com/vessels/details/9295373"|S1476|en:"VesselFinder: SANTA VIOLA (IMO 9295373)"|S813|+2026-12-25T00:00:00Z/11
+Q83607904|P2317|"A8H03"|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9295373"|S1476|en:"VesselFinder: SANTA VIOLA (IMO 9295373)"|S813|+2026-12-25T00:00:00Z/11
+Q83607904|P2317|"9HA5885"|S854|"https://www.vesselfinder.com/vessels/details/9295373"|S1476|en:"VesselFinder: SANTA VIOLA (IMO 9295373)"|S813|+2026-12-25T00:00:00Z/11
+Q136124013|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q117023857|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q117023857|Lnb|"Savannah"
+Q117023857|Len|"Savannah"
+Q117023857|Lde|"Savannah"
+Q117023857|Aen|"Performance"
+Q117023857|P1448|en:"Savannah"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q117023857|P2317|"9HA3804"|S854|"https://www.vesselfinder.com/vessels/details/9250971"|S1476|en:"VesselFinder: SAVANNAH (IMO 9250971)"|S813|+2026-12-25T00:00:00Z/11
+Q84252646|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q84252646|P1448|en:"Seaspan Amazon"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q84252646|P8047|Q8646|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9630391"|S1476|en:"VesselFinder: SEASPAN AMAZON (IMO 9630391)"|S813|+2026-12-25T00:00:00Z/11
+Q84252646|P8047|Q334|S854|"https://www.vesselfinder.com/vessels/details/9630391"|S1476|en:"VesselFinder: SEASPAN AMAZON (IMO 9630391)"|S813|+2026-12-25T00:00:00Z/11
+Q84252646|P587|"563279100"|S854|"https://www.vesselfinder.com/vessels/details/9630391"|S1476|en:"VesselFinder: SEASPAN AMAZON (IMO 9630391)"|S813|+2026-12-25T00:00:00Z/11
+Q84252646|P2317|"VRNF8"|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9630391"|S1476|en:"VesselFinder: SEASPAN AMAZON (IMO 9630391)"|S813|+2026-12-25T00:00:00Z/11
+Q84252646|P2317|"9VMX4"|S854|"https://www.vesselfinder.com/vessels/details/9630391"|S1476|en:"VesselFinder: SEASPAN AMAZON (IMO 9630391)"|S813|+2026-12-25T00:00:00Z/11
+Q84252646|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q85983143|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q85983143|Lnb|"Seaspan Emissary"
+Q85983143|Len|"Seaspan Emissary"
+Q85983143|Lde|"Seaspan Emissary"
+Q85983143|Lpap|"Seaspan Emissary"
+Q85983143|Lhi|"Seaspan Emissary"
+Q85983143|Aen|"MOL Emissary"
+Q85983143|P1448|mul:"Mol Emissary"|P582|somevalue|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q85983143|P1448|en:"Seaspan Emissary"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q85983143|P8047|Q8646|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9407158"|S1476|en:"VesselFinder: SEASPAN EMISSARY (IMO 9407158)"|S813|+2026-12-25T00:00:00Z/11
+Q85983143|P8047|Q334|S854|"https://www.vesselfinder.com/vessels/details/9407158"|S1476|en:"VesselFinder: SEASPAN EMISSARY (IMO 9407158)"|S813|+2026-12-25T00:00:00Z/11
+Q85983143|P587|"563279900"|S854|"https://www.vesselfinder.com/vessels/details/9407158"|S1476|en:"VesselFinder: SEASPAN EMISSARY (IMO 9407158)"|S813|+2026-12-25T00:00:00Z/11
+Q85983143|P2317|"VRFX6"|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9407158"|S1476|en:"VesselFinder: SEASPAN EMISSARY (IMO 9407158)"|S813|+2026-12-25T00:00:00Z/11
+Q85983143|P2317|"9VMT9"|S854|"https://www.vesselfinder.com/vessels/details/9407158"|S1476|en:"VesselFinder: SEASPAN EMISSARY (IMO 9407158)"|S813|+2026-12-25T00:00:00Z/11
+Q85983143|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q101905175|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q101905175|Len|"Seaspan Empire"
+Q101905175|Lnb|"Seaspan Empire"
+Q101905175|Lpap|"Seaspan Empire"
+Q101905175|Lhi|"Seaspan Empire"
+Q101905175|Aen|"Mol Empire"
+Q101905175|P1448|en:"Seaspan Empire"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q101905175|P8047|Q8646|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9407160"|S1476|en:"VesselFinder: SEASPAN EMPIRE (IMO 9407160)"|S813|+2026-12-25T00:00:00Z/11
+Q101905175|P8047|Q334|S854|"https://www.vesselfinder.com/vessels/details/9407160"|S1476|en:"VesselFinder: SEASPAN EMPIRE (IMO 9407160)"|S813|+2026-12-25T00:00:00Z/11
+Q101905175|P587|"563280100"|S854|"https://www.vesselfinder.com/vessels/details/9407160"|S1476|en:"VesselFinder: SEASPAN EMPIRE (IMO 9407160)"|S813|+2026-12-25T00:00:00Z/11
+Q101905175|P2317|"VRFX6"|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9407160"|S1476|en:"VesselFinder: SEASPAN EMPIRE (IMO 9407160)"|S813|+2026-12-25T00:00:00Z/11
+Q101905175|P2317|"9VMT7"|S854|"https://www.vesselfinder.com/vessels/details/9407160"|S1476|en:"VesselFinder: SEASPAN EMPIRE (IMO 9407160)"|S813|+2026-12-25T00:00:00Z/11
+Q101905175|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83638043|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83638043|Lmul|"Seaspan Ganges"
+Q83638043|Len|"Seaspan Ganges"
+Q83638043|P1448|en:"Seaspan Ganges"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83638043|P587|"563285500"|S854|"https://www.vesselfinder.com/vessels/details/9630365"|S1476|en:"VesselFinder: SEASPAN GANGES (IMO 9630365)"|S813|+2026-12-25T00:00:00Z/11
+Q83638043|P2317|"VRMV8"|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9630365"|S1476|en:"VesselFinder: SEASPAN GANGES (IMO 9630365)"|S813|+2026-12-25T00:00:00Z/11
+Q83638043|P2317|"9V8074"|S854|"https://www.vesselfinder.com/vessels/details/9630365"|S1476|en:"VesselFinder: SEASPAN GANGES (IMO 9630365)"|S813|+2026-12-25T00:00:00Z/11
+Q84262114|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q84262114|P1448|en:"Seaspan Lumaco"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q84262114|P8047|Q8646|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9443487"|S1476|en:"VesselFinder: SEASPAN LUMACO (IMO 9443487)"|S813|+2026-12-25T00:00:00Z/11
+Q84262114|P8047|Q334|S854|"https://www.vesselfinder.com/vessels/details/9443487"|S1476|en:"VesselFinder: SEASPAN LUMACO (IMO 9443487)"|S813|+2026-12-25T00:00:00Z/11
+Q84262114|P587|"563280700"|S854|"https://www.vesselfinder.com/vessels/details/9443487"|S1476|en:"VesselFinder: SEASPAN LUMACO (IMO 9443487)"|S813|+2026-12-25T00:00:00Z/11
+Q84262114|P2317|"VRFB5"|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9443487"|S1476|en:"VesselFinder: SEASPAN LUMACO (IMO 9443487)"|S813|+2026-12-25T00:00:00Z/11
+Q84262114|P2317|"9VMS5"|S854|"https://www.vesselfinder.com/vessels/details/9443487"|S1476|en:"VesselFinder: SEASPAN LUMACO (IMO 9443487)"|S813|+2026-12-25T00:00:00Z/11
+Q84262114|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83649763|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83649763|P137|Q446750|P582|somevalue|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83649763|P587|"563280900"|S854|"https://www.vesselfinder.com/vessels/details/9301847"|S1476|en:"VesselFinder: SEASPAN RIO DE JANEI (IMO 9301847)"|S813|+2026-12-25T00:00:00Z/11
+Q83649763|P2317|"VRCR9"|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9301847"|S1476|en:"VesselFinder: SEASPAN RIO DE JANEI (IMO 9301847)"|S813|+2026-12-25T00:00:00Z/11
+Q83649763|P2317|"9VMT2"|S854|"https://www.vesselfinder.com/vessels/details/9301847"|S1476|en:"VesselFinder: SEASPAN RIO DE JANEI (IMO 9301847)"|S813|+2026-12-25T00:00:00Z/11
+Q84252640|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q84252640|P1448|en:"Seaspan Thames"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q84252640|P8047|Q8646|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9630377"|S1476|en:"VesselFinder: SEASPAN THAMES (IMO 9630377)"|S813|+2026-12-25T00:00:00Z/11
+Q84252640|P8047|Q334|S854|"https://www.vesselfinder.com/vessels/details/9630377"|S1476|en:"VesselFinder: SEASPAN THAMES (IMO 9630377)"|S813|+2026-12-25T00:00:00Z/11
+Q84252640|P587|"563285800"|S854|"https://www.vesselfinder.com/vessels/details/9630377"|S1476|en:"VesselFinder: SEASPAN THAMES (IMO 9630377)"|S813|+2026-12-25T00:00:00Z/11
+Q84252640|P2317|"VRNA9"|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9630377"|S1476|en:"VesselFinder: SEASPAN THAMES (IMO 9630377)"|S813|+2026-12-25T00:00:00Z/11
+Q84252640|P2317|"9V9392"|S854|"https://www.vesselfinder.com/vessels/details/9630377"|S1476|en:"VesselFinder: SEASPAN THAMES (IMO 9630377)"|S813|+2026-12-25T00:00:00Z/11
+Q84252640|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q84252643|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q84252643|P1448|en:"Seaspan Yangtze"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q84252643|P8047|Q8646|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9630389"|S1476|en:"VesselFinder: SEASPAN YANGTZE (IMO 9630389)"|S813|+2026-12-25T00:00:00Z/11
+Q84252643|P8047|Q334|S854|"https://www.vesselfinder.com/vessels/details/9630389"|S1476|en:"VesselFinder: SEASPAN YANGTZE (IMO 9630389)"|S813|+2026-12-25T00:00:00Z/11
+Q84252643|P587|"563287200"|S854|"https://www.vesselfinder.com/vessels/details/9630389"|S1476|en:"VesselFinder: SEASPAN YANGTZE (IMO 9630389)"|S813|+2026-12-25T00:00:00Z/11
+Q84252643|P2317|"VRNA8"|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9630389"|S1476|en:"VesselFinder: SEASPAN YANGTZE (IMO 9630389)"|S813|+2026-12-25T00:00:00Z/11
+Q84252643|P2317|"9V7219"|S854|"https://www.vesselfinder.com/vessels/details/9630389"|S1476|en:"VesselFinder: SEASPAN YANGTZE (IMO 9630389)"|S813|+2026-12-25T00:00:00Z/11
+Q84252643|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q84252647|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q84252647|P137|Q117378256|P582|somevalue|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q84252647|Lmul|"Seaspan Zambezi"
+Q84252647|Len|"Seaspan Zambezi"
+Q84252647|P1448|en:"Seaspan Zambezi"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q84252647|P587|"563289300"|S854|"https://www.vesselfinder.com/vessels/details/9630406"|S1476|en:"VesselFinder: SEASPAN ZAMBEZI (IMO 9630406)"|S813|+2026-12-25T00:00:00Z/11
+Q84252647|P2317|"9V5629"|S854|"https://www.vesselfinder.com/vessels/details/9630406"|S1476|en:"VesselFinder: SEASPAN ZAMBEZI (IMO 9630406)"|S813|+2026-12-25T00:00:00Z/11
+Q84261613|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q84261613|P1448|en:"Spectrum N"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q84261613|P587|"636017038"|S854|"https://www.vesselfinder.com/vessels/details/9429314"|S1476|en:"VesselFinder: SPECTRUM N (IMO 9429314)"|S813|+2026-12-25T00:00:00Z/11
+Q84261613|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83489246|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83489246|P1448|en:"Spica J"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83489246|P587|"305115000"|S854|"https://www.vesselfinder.com/vessels/details/9355460"|S1476|en:"VesselFinder: SPICA J (IMO 9355460)"|S813|+2026-12-25T00:00:00Z/11
+Q83650668|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83650668|P137|Q105079141|P582|somevalue|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83650668|P1448|en:"Stadt Dresden"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83650668|P8047|Q26253|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9320049"|S1476|en:"VesselFinder: STADT DRESDEN (IMO 9320049)"|S813|+2026-12-25T00:00:00Z/11
+Q83650668|P8047|Q45|S854|"https://www.vesselfinder.com/vessels/details/9320049"|S1476|en:"VesselFinder: STADT DRESDEN (IMO 9320049)"|S813|+2026-12-25T00:00:00Z/11
+Q83650668|P587|"255806065"|S854|"https://www.vesselfinder.com/vessels/details/9320049"|S1476|en:"VesselFinder: STADT DRESDEN (IMO 9320049)"|S813|+2026-12-25T00:00:00Z/11
+Q83650668|P2317|"V2CF4"|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9320049"|S1476|en:"VesselFinder: STADT DRESDEN (IMO 9320049)"|S813|+2026-12-25T00:00:00Z/11
+Q83650668|P2317|"CQIT7"|S854|"https://www.vesselfinder.com/vessels/details/9320049"|S1476|en:"VesselFinder: STADT DRESDEN (IMO 9320049)"|S813|+2026-12-25T00:00:00Z/11
+Q83640333|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83640333|Len|"Stephanie C"
+Q83640333|Lde|"Stephanie C"
+Q83640333|Aen|"Wide Bravo"
+Q83640333|P1448|mul:"Wide Bravo"|P582|somevalue|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83640333|P1448|en:"Stephanie C"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83640333|P8047|Q709|S854|"https://www.vesselfinder.com/vessels/details/9694531"|S1476|en:"VesselFinder: STEPHANIE C (IMO 9694531)"|S813|+2026-12-25T00:00:00Z/11
+Q83640333|P587|"538005625"|S854|"https://www.vesselfinder.com/vessels/details/9694531"|S1476|en:"VesselFinder: STEPHANIE C (IMO 9694531)"|S813|+2026-12-25T00:00:00Z/11
+CREATE
+LAST|Lmul|"Subic Bay Express"
+LAST|Len|"Subic Bay Express"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P458|"9439759"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P1448|en:"Subic Bay Express"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://www.vesselfinder.com/vessels/details/9439759"|S1476|en:"VesselFinder: SUBIC BAY EXPRESS (IMO 9439759)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P587|"563137900"|S854|"https://www.vesselfinder.com/vessels/details/9439759"|S1476|en:"VesselFinder: SUBIC BAY EXPRESS (IMO 9439759)"|S813|+2026-12-25T00:00:00Z/11
+LAST|P2317|"9V7337"|S854|"https://www.vesselfinder.com/vessels/details/9439759"|S1476|en:"VesselFinder: SUBIC BAY EXPRESS (IMO 9439759)"|S813|+2026-12-25T00:00:00Z/11
+Q83607585|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83607585|Len|"TSS Amber"
+Q83607585|Lde|"TSS Amber"
+Q83607585|Aen|"Gisele A"
+Q83607585|P1448|mul:"Gisele A"|P582|somevalue|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83607585|P1448|en:"TSS Amber"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83607585|P8047|Q233|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9241918"|S1476|en:"VesselFinder: TSS AMBER (IMO 9241918)"|S813|+2026-12-25T00:00:00Z/11
+Q83607585|P8047|Q804|S854|"https://www.vesselfinder.com/vessels/details/9241918"|S1476|en:"VesselFinder: TSS AMBER (IMO 9241918)"|S813|+2026-12-25T00:00:00Z/11
+Q83607585|P587|"356162000"|S854|"https://www.vesselfinder.com/vessels/details/9241918"|S1476|en:"VesselFinder: TSS AMBER (IMO 9241918)"|S813|+2026-12-25T00:00:00Z/11
+Q83607585|P2317|"3FGX"|S854|"https://www.vesselfinder.com/vessels/details/9241918"|S1476|en:"VesselFinder: TSS AMBER (IMO 9241918)"|S813|+2026-12-25T00:00:00Z/11
+Q84261414|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q84261414|P137|Q446750|P582|somevalue|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q84261414|P587|"636027199"|S854|"https://www.vesselfinder.com/vessels/details/9391672"|S1476|en:"VesselFinder: TW POORNA (IMO 9391672)"|S813|+2026-12-25T00:00:00Z/11
+Q84261414|P2317|"MCMB8"|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9391672"|S1476|en:"VesselFinder: TW POORNA (IMO 9391672)"|S813|+2026-12-25T00:00:00Z/11
+Q84261414|P2317|"D5IZ2"|S854|"https://www.vesselfinder.com/vessels/details/9391672"|S1476|en:"VesselFinder: TW POORNA (IMO 9391672)"|S813|+2026-12-25T00:00:00Z/11
+Q84261414|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q112863041|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q112863041|P1448|en:"Ulanga"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q112863041|P8047|Q45|S854|"https://www.vesselfinder.com/vessels/details/9690080"|S1476|en:"VesselFinder: ULANGA (IMO 9690080)"|S813|+2026-12-25T00:00:00Z/11
+Q112863041|P587|"255805849"|S854|"https://www.vesselfinder.com/vessels/details/9690080"|S1476|en:"VesselFinder: ULANGA (IMO 9690080)"|S813|+2026-12-25T00:00:00Z/11
+Q112863041|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83489409|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83489409|Len|"Velika"
+Q83489409|Lnb|"Velika"
+Q83489409|Aen|"Charleston Express"
+Q83489409|P1448|en:"Velika"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83489409|P8047|Q1014|S854|"https://www.vesselfinder.com/vessels/details/9243162"|S1476|en:"VesselFinder: VELIKA (IMO 9243162)"|S813|+2026-12-25T00:00:00Z/11
+Q83489409|P587|"636020938"|S854|"https://www.vesselfinder.com/vessels/details/9243162"|S1476|en:"VesselFinder: VELIKA (IMO 9243162)"|S813|+2026-12-25T00:00:00Z/11
+Q83489409|P2317|"5LBM2"|S854|"https://www.vesselfinder.com/vessels/details/9243162"|S1476|en:"VesselFinder: VELIKA (IMO 9243162)"|S813|+2026-12-25T00:00:00Z/11
+Q83632291|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83632291|P137|Q2074607|P582|somevalue|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83632291|P587|"255805657"|S854|"https://www.vesselfinder.com/vessels/details/9400203"|S1476|en:"VesselFinder: VENETIA (IMO 9400203)"|S813|+2026-12-25T00:00:00Z/11
+Q93520621|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q93520621|P137|Q446750|P582|somevalue|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q93520621|P587|"538009125"|S854|"https://www.vesselfinder.com/vessels/details/9215311"|S1476|en:"VesselFinder: W KAMPALA (IMO 9215311)"|S813|+2026-12-25T00:00:00Z/11
+Q93520621|P2317|"V7A4350"|S854|"https://www.vesselfinder.com/vessels/details/9215311"|S1476|en:"VesselFinder: W KAMPALA (IMO 9215311)"|S813|+2026-12-25T00:00:00Z/11
+Q115631812|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83607608|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83607608|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83637741|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83637741|P587|"538005751"|S854|"https://www.vesselfinder.com/vessels/details/9698252"|S1476|en:"VesselFinder: WIDE INDIA (IMO 9698252)"|S813|+2026-12-25T00:00:00Z/11
+Q83640345|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q83640345|P587|"538005752"|S854|"https://www.vesselfinder.com/vessels/details/9698264"|S1476|en:"VesselFinder: WIDE JULIET (IMO 9698264)"|S813|+2026-12-25T00:00:00Z/11
+Q83640345|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q84263876|P137|Q819094|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q84263876|P1448|en:"Wieland"|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
+Q84263876|P8047|Q26253|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/9654464"|S1476|en:"VesselFinder: WIELAND (IMO 9654464)"|S813|+2026-12-25T00:00:00Z/11
+Q84263876|P8047|Q45|S854|"https://www.vesselfinder.com/vessels/details/9654464"|S1476|en:"VesselFinder: WIELAND (IMO 9654464)"|S813|+2026-12-25T00:00:00Z/11
+Q84263876|P587|"255805563"|S854|"https://www.vesselfinder.com/vessels/details/9654464"|S1476|en:"VesselFinder: WIELAND (IMO 9654464)"|S813|+2026-12-25T00:00:00Z/11
+Q84263876|P31|Q17210|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/charter-vessels.html"|S1476|en:"Charter Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
 Q84054609|P137|Q819094|P582|somevalue|S854|"https://www.hapag-lloyd.com/en/services-information/cargo-fleet/vessels/vessel.html"|S1476|en:"Our Vessels (Hapag-Lloyd)"|S813|+2026-12-25T00:00:00Z/11
