@@ -3,7 +3,7 @@
 ## Where things stand
 - Batches [91465](https://qs-dev.toolforge.org/batch/91465/) and
   [91689](https://qs-dev.toolforge.org/batch/91689/) ran.
-- Next batch: `next_quickstatements.txt` (2548 lines). Not yet run.
+- Next batch: `next_quickstatements.txt` (2603 lines). Not yet run.
 - The main source is now Evergreen Line's vessel particulars pages, which you pasted
   (https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp). They list 199 ships in
   14 classes, matching the overview's totals.
@@ -21,7 +21,7 @@
 - Appends Evergreen's page as a reference where it agrees with an existing figure.
 - Replaces IMO-number labels with names.
 - Adds Taurus's MMSI, from ITU.
-- New items get flags from ITU or the US Coast Guard where one exists; 4 have none yet.
+- New items get flags from ITU or the US Coast Guard where one exists; 0 have none yet.
 - Ever Balmy, Obey, Onward, Opus and Viva also get port, call sign, builder, yard number and
   particulars from your ClassNK screenshots.
 
@@ -59,8 +59,9 @@ From ABS:
 - **Gross tonnage:** Ever Echo (172,405 against 170,795).
 - **TEU:** Ever Bliss (2,926 against 2,881), Ever Brace (2,910 against 2,867).
 - **Hull numbers:** the five 1,900-class ships (ABS S-975 to S-979; Evergreen 232 to 236).
+- **Build date:** Texas Triumph (22 and 23 September 2017).
 
-ABS's round "design TEU" (2,400, 1,900) is not cited where it is more than 1% from Evergreen's figure.
+ABS's round "design TEU" (2,300, 2,400, 1,900, 14,000) is not cited where it is more than 1% from Evergreen's figure.
 Its cut-off lengths are cited on the fuller figure.
 
 ## Rounded figures merged
@@ -148,23 +149,9 @@ period keeps Wikidata's start year of 2000; ABS shows only when it ended.
 - **Ever Greet and Ever Safety:** Panama to Singapore. The old call sign, MMSI and port are ended too.
 - **Ever Fine:** Liberia, where the US Coast Guard record showed Panama.
 
-## New items without a flag
-Equasis or ITU MARS (https://mmsapp.itu.int/mmsapp/ShipStation/list) would give it. ITU refused my
-requests after a few.
-
-For the ABS ships, open each ship's page in ABS Record; the search results do not show a flag.
-Class numbers seen so far: Ever Web 24286660, Will 24286662, Win 24286659, Wiz 24286661.
-
-| Ship | IMO | Class register |
-|---|---|---|
-| Ever Web | 9950818 | ABS |
-| Ever Will | 9950832 | ABS |
-| Ever Win | 9950806 | ABS |
-| Ever Wiz | 9950820 | ABS |
-
 ## Gaps after the next batch, by class register
 151 of 191 ships still lack something:
-Port 96, Builder 96, MMSI 87, Call sign 62, Flag 6, Yard no. 1.
+Builder 92, Port 91, MMSI 87, Call sign 58, Yard no. 1, Flag 1.
 Registers, from the IACS file of 2026-12-17: ABS https://ww2.eagle.org, ClassNK
 https://www.classnk.or.jp, Lloyd's Register https://www.lr.org, DNV https://vesselregister.dnv.com.
 
@@ -174,7 +161,7 @@ details. ClassNK has no priority 2, as it does not show MMSI. Within a priority,
 | Register | Priority 1 | Priority 2 | Priority 3 |
 |---|---|---|---|
 | ClassNK | 0 | 0 | 68 |
-| ABS | 5 | 25 | 26 |
+| ABS | 0 | 30 | 26 |
 | Lloyd's Register | 1 | 6 | 12 |
 
 ### ClassNK (68)
@@ -260,11 +247,6 @@ Still without an MMSI (50): Ever Balmy, Ever Basis, Ever Beady, Ever Beamy, Ever
 
 | Priority | Ship | IMO | Missing |
 |---|---|---|---|
-| 1 | Ever Web | 9950818 | Flag, Call sign, MMSI, Port, Builder |
-| 1 | Ever Will | 9950832 | Flag, Call sign, MMSI, Port, Builder |
-| 1 | Ever Win | 9950806 | Flag, Call sign, MMSI, Port, Builder |
-| 1 | Ever Wiz | 9950820 | Flag, Call sign, MMSI, Port, Builder |
-| 1 | Texas Triumph | 9737503 | Flag, MMSI, Port |
 | 2 | Ever Eagle | 9241310 | MMSI, Port, Builder |
 | 2 | Ever Fair | 9850886 | MMSI, Port, Builder |
 | 2 | Ever Fame | 9850800 | MMSI, Port, Builder |
@@ -290,6 +272,11 @@ Still without an MMSI (50): Ever Balmy, Ever Basis, Ever Beady, Ever Beamy, Ever
 | 2 | Ever Echo | 1025227 | MMSI |
 | 2 | Ever Optima | 9919474 | MMSI |
 | 2 | Ever Outdo | 9913884 | MMSI |
+| 2 | Ever Web | 9950818 | MMSI |
+| 2 | Ever Will | 9950832 | MMSI |
+| 2 | Ever Win | 9950806 | MMSI |
+| 2 | Ever Wiz | 9950820 | MMSI |
+| 2 | Texas Triumph | 9737503 | MMSI |
 | 3 | Ever Laurel | 9595474 | Call sign, Port, Builder |
 | 3 | Ever Leader | 9595503 | Call sign, Port, Builder |
 | 3 | Ever Legend | 9604093 | Call sign, Port, Builder |

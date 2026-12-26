@@ -330,7 +330,7 @@ Q104036208|P617|"2565"|S854|"https://www.evergreen-line.com/vesselparticulars/js
 Q104036208|P2261|51.2U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q104036208|P1083|13656U488021|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q83493545|P137|Q706946|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-Q83493545|P617|"2566"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83493545|P617|"S-2566"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q83493545|P4519|146116U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q83493545|P1083|13656U488021|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q83645086|P137|Q706946|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: ES-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
@@ -1359,13 +1359,24 @@ LAST|P31|Q17210|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_I
 LAST|P458|"9950818"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 LAST|P137|Q706946|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1448|en:"Ever Web"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-LAST|P617|"2450"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"H2450"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|27145|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-LAST|P4519|27947U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+LAST|P4519|27947.2U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2043|172U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2261|32.2U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1083|2373U488021|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 LAST|P729|+2024-09-27T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+LAST|P458|"9950818"|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WEB (IMO 9950818)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WEB (IMO 9950818)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q334|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WEB (IMO 9950818)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9V7801"|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WEB (IMO 9950818)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|27145|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WEB (IMO 9950818)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P4519|27947.2U191118|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WEB (IMO 9950818)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|172U11573|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WEB (IMO 9950818)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|32.2U11573|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WEB (IMO 9950818)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q30931022|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WEB (IMO 9950818)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"H2450"|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WEB (IMO 9950818)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P729|+2024-09-27T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WEB (IMO 9950818)"|S813|+2026-12-26T00:00:00Z/11
 Q143002709|P137|Q1675041|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q143002709|P617|"2447"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 Q143002709|P1093|27145|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
@@ -1389,13 +1400,24 @@ LAST|P31|Q17210|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_I
 LAST|P458|"9950806"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 LAST|P137|Q706946|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1448|en:"Ever Win"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-LAST|P617|"2449"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"H2449"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|27145|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-LAST|P4519|27928U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+LAST|P4519|27928.7U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2043|172U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2261|32.2U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1083|2373U488021|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 LAST|P729|+2024-07-31T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+LAST|P458|"9950806"|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WIN (IMO 9950806)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WIN (IMO 9950806)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q334|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WIN (IMO 9950806)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9V7800"|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WIN (IMO 9950806)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|27145|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WIN (IMO 9950806)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P4519|27928.7U191118|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WIN (IMO 9950806)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|172U11573|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WIN (IMO 9950806)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|32.2U11573|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WIN (IMO 9950806)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q30931022|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WIN (IMO 9950806)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"H2449"|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WIN (IMO 9950806)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P729|+2024-07-31T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WIN (IMO 9950806)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Lmul|"Ever Wiz"
 LAST|Den|"container ship"
@@ -1403,13 +1425,24 @@ LAST|P31|Q17210|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_I
 LAST|P458|"9950820"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 LAST|P137|Q706946|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1448|en:"Ever Wiz"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-LAST|P617|"2451"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"H2451"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|27145|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 LAST|P4519|28011U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2043|172U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2261|32.2U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1083|2373U488021|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 LAST|P729|+2024-11-21T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+LAST|P458|"9950820"|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WIZ (IMO 9950820)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WIZ (IMO 9950820)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q334|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WIZ (IMO 9950820)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9V7802"|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WIZ (IMO 9950820)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|27145|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WIZ (IMO 9950820)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P4519|28011U191118|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WIZ (IMO 9950820)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|172U11573|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WIZ (IMO 9950820)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|32.2U11573|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WIZ (IMO 9950820)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q30931022|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WIZ (IMO 9950820)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"H2451"|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WIZ (IMO 9950820)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P729|+2024-11-21T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WIZ (IMO 9950820)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Lmul|"Ever Will"
 LAST|Den|"container ship"
@@ -1417,13 +1450,24 @@ LAST|P31|Q17210|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_I
 LAST|P458|"9950832"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 LAST|P137|Q706946|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1448|en:"Ever Will"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-LAST|P617|"2452"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"H2452"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|27145|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
-LAST|P4519|27957U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+LAST|P4519|27957.5U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2043|172U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 LAST|P2261|32.2U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1083|2373U488021|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
 LAST|P729|+2024-12-31T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: W-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+LAST|P458|"9950832"|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WILL (IMO 9950832)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WILL (IMO 9950832)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q334|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WILL (IMO 9950832)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"9V7806"|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WILL (IMO 9950832)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|27145|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WILL (IMO 9950832)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P4519|27957.5U191118|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WILL (IMO 9950832)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|172U11573|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WILL (IMO 9950832)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|32.2U11573|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WILL (IMO 9950832)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q30931022|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WILL (IMO 9950832)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"H2452"|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WILL (IMO 9950832)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P729|+2024-12-31T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER WILL (IMO 9950832)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Lmul|"Ever Create"
 LAST|Den|"container ship"
@@ -2546,3 +2590,14 @@ Q138511191|P176|Q489243|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1
 Q138511191|P617|"SN2672"|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER ECHO (IMO 1025227)"|S813|+2026-12-26T00:00:00Z/11
 Q138511191|P729|+2026-02-27T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER ECHO (IMO 1025227)"|S813|+2026-12-26T00:00:00Z/11
 Q138511191|P1083|16556U488021|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: EVER ECHO (IMO 1025227)"|S813|+2026-12-26T00:00:00Z/11
+Q83493545|P458|"9737503"|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: TEXAS TRIUMPH (IMO 9737503)"|S813|+2026-12-26T00:00:00Z/11
+Q83493545|P8047|Q804|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: TEXAS TRIUMPH (IMO 9737503)"|S813|+2026-12-26T00:00:00Z/11
+Q83493545|P532|Q3306|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: TEXAS TRIUMPH (IMO 9737503)"|S813|+2026-12-26T00:00:00Z/11
+Q83493545|P2317|"3FMG7"|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: TEXAS TRIUMPH (IMO 9737503)"|S813|+2026-12-26T00:00:00Z/11
+Q83493545|P1093|153014|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: TEXAS TRIUMPH (IMO 9737503)"|S813|+2026-12-26T00:00:00Z/11
+Q83493545|P4519|146116U191118|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: TEXAS TRIUMPH (IMO 9737503)"|S813|+2026-12-26T00:00:00Z/11
+Q83493545|P2043|365.94U11573|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: TEXAS TRIUMPH (IMO 9737503)"|S813|+2026-12-26T00:00:00Z/11
+Q83493545|P2261|51.2U11573|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: TEXAS TRIUMPH (IMO 9737503)"|S813|+2026-12-26T00:00:00Z/11
+Q83493545|P176|Q8207464|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: TEXAS TRIUMPH (IMO 9737503)"|S813|+2026-12-26T00:00:00Z/11
+Q83493545|P617|"S-2566"|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: TEXAS TRIUMPH (IMO 9737503)"|S813|+2026-12-26T00:00:00Z/11
+Q83493545|P729|+2017-09-22T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/search"|S1476|en:"ABS Record: TEXAS TRIUMPH (IMO 9737503)"|S813|+2026-12-26T00:00:00Z/11
