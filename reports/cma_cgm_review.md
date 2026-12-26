@@ -4,13 +4,13 @@ Covers CMA CGM, APL and Mercosul Line ships. The batch is `next_quickstatements.
 
 ## What the batch does
 
-4197 commands on 326 ships: 283 existing items and 43 new ones.
+4212 commands on 326 ships: 283 existing items and 43 new ones.
 
-- **Operator:** 174 existing ships and all 43 new ones get CMA CGM.
+- **Operator:** 175 existing ships and all 43 new ones get CMA CGM.
 - **Flags:** 103 existing ships change current flag and 36 get their first.
-- **Names:** 102 existing items get a new label. Old names stay as aliases.
+- **Names:** 103 existing items get a new label. Old names stay as aliases.
 - **Details:** flag, call sign, MMSI, build date, size, tonnage, yard and owner, where a source had them.
-- **Removals:** 406 unsourced statements that a sourced fact contradicts (100 flags, 121 call signs, 84 ports of registry, 44 MMSI numbers, 12 operators, 12 gross tonnages, 11 lengths, 5 official names, 14 draughts, 2 yard numbers).
+- **Removals:** 408 unsourced statements that a sourced fact contradicts (101 flags, 121 call signs, 84 ports of registry, 44 MMSI numbers, 12 operators, 12 gross tonnages, 11 lengths, 5 official names, 14 draughts, 2 yard numbers).
 - **Ranks:** none are set or changed.
 
 Lint passes and the offline preview shows no failing lines.
@@ -31,7 +31,7 @@ Lint passes and the offline preview shows no failing lines.
 - Differences under 0.5 m in length or 0.2 m in beam or draught, or only in a yard number's prefix, are not disagreements.
 - Coast Guard "length" is registered length, so it is not used.
 - The CMA CGM fleet list counts as a source for operator and owner, matched by ship name. Its figures are not used.
-- Container capacity is added only for CMA CGM Monte Cristo, CMA CGM Spring and APL Barcelona, from records you sent.
+- Container capacity is added only for CMA CGM Monte Cristo, CMA CGM Spring, APL Barcelona and CMA CGM Thames, from records you sent.
 - Not added: single-ship and leasing owners, builders with no clear Wikidata item.
 - Left alone: CMA CGM Fort Saint Charles's Marseille home port, and Stena Forecaster's length and beam, which carry a measurement qualifier.
 
@@ -47,7 +47,6 @@ Equasis (name, flag and company history, searched by IMO number) answers most of
 | 8616283 | President Truman (Q52332709) | US Coast Guard says scrapped. The APL operator statement has no end date |
 | 9632038 | MOL Quintet (Q83490519) | Now APL Esplanade (ITU agrees). Date of the rename |
 | 9454436 | CMA CGM Marco Polo (Q761593) | The batch replaces United Kingdom with Bahamas on a Coast Guard record. Flag periods |
-| 9674567 | Dalian No.2 C9200 6 (Q52380702) | ITU showed CMA CGM Thames on 2 June 2022. Is it still that ship's name? |
 | 9261918 | CMA CGM Fort St Georges (Q18611010) | ITU has Malta (2023) and a newer Brazil record (19 June 2025) with no IMO number. No flag added |
 | 9635652 | CMA CGM Voltaire (Q83638031) | ABS gives the Liberia flag, the Malta flag and three names the same date (23 November 2016). When did Liberia end? The batch removes the unsourced Liberia statement |
 
@@ -61,9 +60,9 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 
 | Missing | Ships | Where to look |
 |---|---|---|
-| Operator | 63 | CMA CGM releases and [fleet pages](https://www.cma-cgm.com); Equasis company history; charter lists from Seaspan, Costamare, Danaos, Global Ship Lease, MPC and Euroseas |
+| Operator | 62 | CMA CGM releases and [fleet pages](https://www.cma-cgm.com); Equasis company history; charter lists from Seaspan, Costamare, Danaos, Global Ship Lease, MPC and Euroseas |
 | Build date | 144 | Class register (see the lists below); Equasis |
-| Beam | 69 | Class register |
+| Beam | 68 | Class register |
 | Length | 39 | Class register |
 | Gross tonnage | 40 | Class register; Equasis |
 | Yard number | 108 | Class register; shipbuilder releases |
@@ -130,7 +129,6 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 | CMA CGM Tivoli | 9961312 | build date, beam, tonnage, yard no. | – | – |
 | CMA CGM Tosca | 9299783 | operator, build date, beam, yard no. | – | – |
 | CMA CGM White Shark | 9317975 | operator, build date, beam, yard no. | – | – |
-| Dalian No.2 C9200 6 | 9674567 | operator, build date, beam, yard no. | – | – |
 | CMA CGM Aquila | 9410741 | build date, beam, yard no. | operator | – |
 | CMA CGM Constanza | 9471202 | build date, beam, yard no. | operator | – |
 | CMA CGM Da Nang | 9357523 | operator, build date, builder | – | DNV |
@@ -185,6 +183,7 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 | CMA CGM Rundale | 9961300 | build date, yard no. | operator | – |
 | CMA CGM Saigon | 9357547 | build date, builder | operator | – |
 | CMA CGM T. Jefferson | 9780861 | operator, build date | – | – |
+| CMA CGM Thames | 9674567 | build date, yard no. | – | – |
 | CMA CGM Vasco de Gama | 9706889 | build date, builder | – | – |
 | CMA CGM Vela | 9354923 | operator, build date | – | – |
 | CMA CGM White | 9756092 | yard no., builder | operator, size and build year | – |
@@ -457,6 +456,7 @@ Both stay. Without dates or ranks the spider cannot tell which flag or name is c
 | 9471408 | Q52379498 | CMA CGM Nevada | draught | 15.5 | 16 |
 | 9365788 | Q83601901 | CMA CGM Pelleas | draught | 15 | 16.4 |
 | 9436379 | Q83638082 | CMA CGM Samson | draught | 14.65 | 14.95 |
+| 9674567 | Q52380702 | CMA CGM Thames | draught | 14.8 | 15.24 |
 | 9400069 | Q86059392 | CMA CGM Xiamen | draught | 11.1 | 14.23 |
 | 9632038 | Q83490519 | APL Esplanade | gross tonnage | 151963 | 152350 |
 | 9632026 | Q83490438 | APL Fullerton | gross tonnage | 151963 | 168423 |
@@ -470,6 +470,7 @@ Both stay. Without dates or ranks the spider cannot tell which flag or name is c
 | 9454395 | Q2931715 | CMA CGM Amerigo Vespucci | gross tonnage | 107000 | 151446 |
 | 9410753 | Q83638403 | CMA CGM Callisto | gross tonnage | 135000 | 131332 |
 | 9356696 | Q52377431 | CMA CGM Francoise Sagan | gross tonnage | 76928 | 76826 |
+| 9674567 | Q52380702 | CMA CGM Thames | gross tonnage | 95263 | 96253 |
 
 ## Not covered
 
@@ -559,7 +560,7 @@ CMA CGM runs about 700 ships, so this is not the whole fleet. Missing are many c
 
 ## CMA CGM fleet pages to open
 
-A ship's page gives its operator, flag, call sign, capacity, size, tonnage, builder and delivery date, as for Monte Cristo. The links follow the pattern of the Monte Cristo one. That is a guess for the others, and the fleet list does not have every ship, so some will not open. The list stops after two pages. Filtering by capacity as well as status should show more of it. "New item" means Wikidata has no item yet.
+A ship's page gives its operator, flag, call sign, capacity, size, tonnage, builder and delivery date, as for Monte Cristo. The links follow the pattern of the Monte Cristo one. That is a guess for the others, and the fleet list does not have every ship, so some will not open. CMA CGM Tanger (9259836) and CMA CGM Lapis (9386495) returned "not found". Only the IMO number in a link seems to matter. The list stops after two pages. Filtering by capacity as well as status should show more of it. "New item" means Wikidata has no item yet.
 
 ### On the list you sent (2)
 
@@ -648,7 +649,7 @@ A ship's page gives its operator, flag, call sign, capacity, size, tonnage, buil
 | CMA CGM Wisdom | 9952830 | new item | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9952830/cma-cgm-wisdom) |
 | CMA CGM Zingaro | 9926192 | new item | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9926192/cma-cgm-zingaro) |
 
-### Other ships missing an operator (63)
+### Other ships missing an operator (60)
 
 | Ship | IMO | Gets | Page |
 |---|---|---|---|
@@ -678,7 +679,6 @@ A ship's page gives its operator, flag, call sign, capacity, size, tonnage, buil
 | CMA CGM Jamaica | 9326770 | operator | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9326770/cma-cgm-jamaica) |
 | CMA CGM Kinabalu | 9696072 | operator | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9696072/cma-cgm-kinabalu) |
 | Cma Cgm La Scala | 9450612 | operator | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9450612/cma-cgm-la-scala) |
-| CMA Cgm Lapis | 9386495 | operator | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9386495/cma-cgm-lapis) |
 | CMA CGM Leo | 9399208 | operator | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9399208/cma-cgm-leo) |
 | CMA CGM Libra | 9399193 | operator | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9399193/cma-cgm-libra) |
 | CMA CGM Longoni | 9673654 | operator | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9673654/cma-cgm-longoni) |
@@ -704,7 +704,6 @@ A ship's page gives its operator, flag, call sign, capacity, size, tonnage, buil
 | CMA CGM T Roosevelt | 9780873 | operator | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9780873/cma-cgm-t-roosevelt) |
 | CMA CGM T. Jefferson | 9780861 | operator | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9780861/cma-cgm-t-jefferson) |
 | CMA CGM Tancredi | 9436355 | operator | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436355/cma-cgm-tancredi) |
-| CMA CGM Tanger | 9259836 | operator | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9259836/cma-cgm-tanger) |
 | CMA CGM Tanya | 9722704 | operator | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9722704/cma-cgm-tanya) |
 | CMA CGM Tarpon | 9331012 | operator | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9331012/cma-cgm-tarpon) |
 | CMA CGM Tenere | 9859117 | operator | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9859117/cma-cgm-tenere) |
@@ -714,4 +713,3 @@ A ship's page gives its operator, flag, call sign, capacity, size, tonnage, buil
 | CMA CGM Valencia | 9322358 | operator | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9322358/cma-cgm-valencia) |
 | CMA CGM Vela | 9354923 | operator | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9354923/cma-cgm-vela) |
 | CMA CGM White Shark | 9317975 | operator | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9317975/cma-cgm-white-shark) |
-| Dalian No.2 C9200 6 | 9674567 | operator | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9674567/dalian-no-2-c9200-6) |
