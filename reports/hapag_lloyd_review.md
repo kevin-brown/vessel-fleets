@@ -4,7 +4,7 @@ Batches 91461, 91688 and 92298 ran and verified. `data/wikidata/hapag_lloyd.csv`
 
 The company says it had 301 container ships on 30 September 2026. Its pages name 282.
 
-## Next batch: `next_quickstatements.txt` (345 lines)
+## Next batch: `next_quickstatements.txt` (399 lines)
 
 - Creates Humboldt Express (IMO 9938444) and Iquique Express (9938456).
 - Adds Hapag-Lloyd as operator of Düsseldorf Express (9143556), with its new MMSI and owner.
@@ -14,11 +14,13 @@ The company says it had 301 container ships on 30 September 2026. Its pages name
 - Adds ClassNK particulars (your screenshots) to 7 ships and Bureau Veritas particulars to 7, including Humboldt and Iquique Express. These cite each register's search page.
 - Adds ABS Record particulars (your screenshots) to Acastos, Cat Lai Express, Green Bay, Irenes Rule and Irenes Wisdom, with dated reflaggings for Cat Lai Express (Singapore to Liberia, 23 August 2024) and Irenes Wisdom (Marshall Islands to Cyprus, 7 February 2026).
 - Adds ABS Record particulars to Itajai, Montevideo, Rio de Janeiro and Buenos Aires Express, Little Emma and Little Grace, with Little Grace reflagged from Singapore to Liberia on 10 April 2025.
+- Adds Equasis name and flag histories, gross tonnage, deadweight and build year to 9 ships (your screenshots). Flag changes recorded: Subic Bay Express (Singapore, Hong Kong, Singapore) and Quebec Express (Liberia, Germany, Bermuda). Former names added: Kota Layang, Kota Lambang, Longavi.
 
 After it runs, the list should have 282 ships: every name on the fleet pages.
 
 ## Judgement calls
 
+- **German flags on Equasis** that were replaced in the same month (Brisbane Express, Ulanga, Nordatlantic, Nordbaltic, Nordseraphina) are not added. ESL Singapore, replaced the same month as Brisbane Express was named, is an alias only.
 - **Charter ships:** all 151 names are included, with IMO numbers taken from the certificate links.
 - **Names:** where VesselFinder differs from the company page, VesselFinder wins: Alula is now Athens Express, Tayma is Zurich Express, Unayzah is Malmo Express, and Al Qibla is Al Qibla Express.
 - **Flags** of ships without a DNV record come from VesselFinder.
@@ -41,15 +43,15 @@ Class societies come from the IACS "Vessels in Class" file of 17 December 2026 (
 
 | Ship | IMO | Missing |
 |---|---|---|
-| Brisbane Express | 1071977 | builder, year, GT, DWT, length, beam |
-| Nordatlantic | 1025526 | builder, year, GT, DWT, length, beam |
-| Nordbaltic | 1025538 | builder, year, GT, DWT, length, beam |
-| Nordseraphina | 1025552 | builder, year, GT, DWT, length, beam |
-| Subic Bay Express | 9439759 | builder, year, GT, DWT, length, beam |
-| Ulanga | 9690080 | builder, GT, DWT, length, beam |
-| Durande | 1025540 | builder, year, length, beam |
-| Dammam Express | 9351036 | builder, DWT, beam |
-| Quebec Express | 9294836 | GT, DWT, beam |
+| Brisbane Express | 1071977 | builder, length, beam |
+| Nordatlantic | 1025526 | builder, length, beam |
+| Nordbaltic | 1025538 | builder, length, beam |
+| Nordseraphina | 1025552 | builder, length, beam |
+| Subic Bay Express | 9439759 | builder, length, beam |
+| Ulanga | 9690080 | builder, length, beam |
+| Durande | 1025540 | builder, length, beam |
+| Dammam Express | 9351036 | builder, beam |
+| Quebec Express | 9294836 | beam |
 | Al Manamah | 9349538 | DWT, beam |
 | Al Qibla Express | 9525924 | DWT, beam |
 | Al Riffa | 9525912 | DWT, beam |

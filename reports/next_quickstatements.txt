@@ -343,3 +343,57 @@ Q143116253|P2043|171.9U11573|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Re
 Q143116253|P2261|28.4U11573|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Little Grace (IMO 9555228)"|S813|+2026-12-26T00:00:00Z/11
 Q143116253|P8047|Q334|P582|+2025-04-10T00:00:00Z/11|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Little Grace (IMO 9555228)"|S813|+2026-12-26T00:00:00Z/11
 Q143116253|P8047|Q1014|P580|+2025-04-10T00:00:00Z/11|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record: Little Grace (IMO 9555228)"|S813|+2026-12-26T00:00:00Z/11
+Q143116095|P1448|en:"Brisbane Express"|P580|+2026-05-00T00:00:00Z/10|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Brisbane Express (IMO 1071977)"|S813|+2026-12-26T00:00:00Z/11
+Q143116095|Aen|"ESL Singapore"
+Q143116095|P8047|Q45|P580|+2026-05-00T00:00:00Z/10|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Brisbane Express (IMO 1071977)"|S813|+2026-12-26T00:00:00Z/11
+Q143116095|P1093|146078|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Brisbane Express (IMO 1071977)"|S813|+2026-12-26T00:00:00Z/11
+Q143116095|P4519|169673U191118|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Brisbane Express (IMO 1071977)"|S813|+2026-12-26T00:00:00Z/11
+Q143116095|P571|+2026-00-00T00:00:00Z/9|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Brisbane Express (IMO 1071977)"|S813|+2026-12-26T00:00:00Z/11
+Q143116265|P1448|en:"Nordatlantic"|P580|+2025-01-00T00:00:00Z/10|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Nordatlantic (IMO 1025526)"|S813|+2026-12-26T00:00:00Z/11
+Q143116265|P8047|Q229|P580|+2025-01-00T00:00:00Z/10|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Nordatlantic (IMO 1025526)"|S813|+2026-12-26T00:00:00Z/11
+Q143116265|P1093|18508|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Nordatlantic (IMO 1025526)"|S813|+2026-12-26T00:00:00Z/11
+Q143116265|P4519|24625U191118|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Nordatlantic (IMO 1025526)"|S813|+2026-12-26T00:00:00Z/11
+Q143116265|P571|+2025-00-00T00:00:00Z/9|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Nordatlantic (IMO 1025526)"|S813|+2026-12-26T00:00:00Z/11
+Q143116267|P1448|en:"Nordbaltic"|P580|+2025-01-00T00:00:00Z/10|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Nordbaltic (IMO 1025538)"|S813|+2026-12-26T00:00:00Z/11
+Q143116267|P8047|Q229|P580|+2025-01-00T00:00:00Z/10|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Nordbaltic (IMO 1025538)"|S813|+2026-12-26T00:00:00Z/11
+Q143116267|P1093|18508|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Nordbaltic (IMO 1025538)"|S813|+2026-12-26T00:00:00Z/11
+Q143116267|P4519|24580U191118|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Nordbaltic (IMO 1025538)"|S813|+2026-12-26T00:00:00Z/11
+Q143116267|P571|+2025-00-00T00:00:00Z/9|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Nordbaltic (IMO 1025538)"|S813|+2026-12-26T00:00:00Z/11
+Q143116272|P1448|en:"Nordseraphina"|P580|+2025-06-00T00:00:00Z/10|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Nordseraphina (IMO 1025552)"|S813|+2026-12-26T00:00:00Z/11
+Q143116272|P8047|Q229|P580|+2025-06-00T00:00:00Z/10|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Nordseraphina (IMO 1025552)"|S813|+2026-12-26T00:00:00Z/11
+Q143116272|P1093|18508|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Nordseraphina (IMO 1025552)"|S813|+2026-12-26T00:00:00Z/11
+Q143116272|P4519|24587U191118|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Nordseraphina (IMO 1025552)"|S813|+2026-12-26T00:00:00Z/11
+Q143116272|P571|+2025-00-00T00:00:00Z/9|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Nordseraphina (IMO 1025552)"|S813|+2026-12-26T00:00:00Z/11
+Q143116303|P1448|en:"Subic Bay Express"|P580|+2026-11-00T00:00:00Z/10|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Subic Bay Express (IMO 9439759)"|S813|+2026-12-26T00:00:00Z/11
+Q143116303|P1448|en:"Kota Layang"|P580|+2009-05-00T00:00:00Z/10|P582|+2026-11-00T00:00:00Z/10|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Subic Bay Express (IMO 9439759)"|S813|+2026-12-26T00:00:00Z/11
+Q143116303|Aen|"Kota Layang"
+Q143116303|P8047|Q334|P580|+2021-09-00T00:00:00Z/10|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Subic Bay Express (IMO 9439759)"|S813|+2026-12-26T00:00:00Z/11
++Q143116303|P8047|Q334|P580|+2009-05-00T00:00:00Z/10|P582|+2018-09-00T00:00:00Z/10|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Subic Bay Express (IMO 9439759)"|S813|+2026-12-26T00:00:00Z/11
+Q143116303|P8047|Q8646|P580|+2018-09-00T00:00:00Z/10|P582|+2021-09-00T00:00:00Z/10|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Subic Bay Express (IMO 9439759)"|S813|+2026-12-26T00:00:00Z/11
+Q143116303|P1093|39906|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Subic Bay Express (IMO 9439759)"|S813|+2026-12-26T00:00:00Z/11
+Q143116303|P4519|50595U191118|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Subic Bay Express (IMO 9439759)"|S813|+2026-12-26T00:00:00Z/11
+Q143116303|P571|+2009-00-00T00:00:00Z/9|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Subic Bay Express (IMO 9439759)"|S813|+2026-12-26T00:00:00Z/11
+Q112863041|P1448|en:"Ulanga"|P580|+2016-04-00T00:00:00Z/10|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Ulanga (IMO 9690080)"|S813|+2026-12-26T00:00:00Z/11
+Q112863041|P8047|Q45|P580|+2016-04-00T00:00:00Z/10|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Ulanga (IMO 9690080)"|S813|+2026-12-26T00:00:00Z/11
+Q112863041|P1093|24901|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Ulanga (IMO 9690080)"|S813|+2026-12-26T00:00:00Z/11
+Q112863041|P4519|27168U191118|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Ulanga (IMO 9690080)"|S813|+2026-12-26T00:00:00Z/11
+Q112863041|P571|+2016-00-00T00:00:00Z/9|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Ulanga (IMO 9690080)"|S813|+2026-12-26T00:00:00Z/11
+Q138005377|P1448|en:"Durande"|P580|+2025-03-00T00:00:00Z/10|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Durande (IMO 1025540)"|S813|+2026-12-26T00:00:00Z/11
+Q138005377|P8047|Q142|P580|+2025-03-00T00:00:00Z/10|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Durande (IMO 1025540)"|S813|+2026-12-26T00:00:00Z/11
+Q138005377|P571|+2025-00-00T00:00:00Z/9|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Durande (IMO 1025540)"|S813|+2026-12-26T00:00:00Z/11
+Q83489979|P1448|en:"Dammam Express"|P580|+2026-04-00T00:00:00Z/10|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Dammam Express (IMO 9351036)"|S813|+2026-12-26T00:00:00Z/11
+Q83489979|P1448|en:"Kota Lambang"|P580|+2008-06-00T00:00:00Z/10|P582|+2026-04-00T00:00:00Z/10|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Dammam Express (IMO 9351036)"|S813|+2026-12-26T00:00:00Z/11
+Q83489979|P8047|Q334|P580|+2008-06-00T00:00:00Z/10|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Dammam Express (IMO 9351036)"|S813|+2026-12-26T00:00:00Z/11
+Q83489979|P4519|53278U191118|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Dammam Express (IMO 9351036)"|S813|+2026-12-26T00:00:00Z/11
+Q83489979|P571|+2008-00-00T00:00:00Z/9|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Dammam Express (IMO 9351036)"|S813|+2026-12-26T00:00:00Z/11
+Q3062271|P1448|en:"Quebec Express"|P580|+2015-11-00T00:00:00Z/10|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Quebec Express (IMO 9294836)"|S813|+2026-12-26T00:00:00Z/11
+Q3062271|P1448|en:"Longavi"|P580|+2006-05-00T00:00:00Z/10|P582|+2015-11-00T00:00:00Z/10|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Quebec Express (IMO 9294836)"|S813|+2026-12-26T00:00:00Z/11
+Q3062271|P8047|Q23635|P580|+2016-11-00T00:00:00Z/10|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Quebec Express (IMO 9294836)"|S813|+2026-12-26T00:00:00Z/11
+Q3062271|P8047|Q1014|P580|+2006-05-00T00:00:00Z/10|P582|+2015-09-00T00:00:00Z/10|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Quebec Express (IMO 9294836)"|S813|+2026-12-26T00:00:00Z/11
+Q3062271|P8047|Q183|P580|+2015-09-00T00:00:00Z/10|P582|+2016-11-00T00:00:00Z/10|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Quebec Express (IMO 9294836)"|S813|+2026-12-26T00:00:00Z/11
+Q3062271|P1093|42382|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Quebec Express (IMO 9294836)"|S813|+2026-12-26T00:00:00Z/11
+Q3062271|P4519|52600U191118|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Quebec Express (IMO 9294836)"|S813|+2026-12-26T00:00:00Z/11
+Q3062271|P571|+2006-00-00T00:00:00Z/9|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Quebec Express (IMO 9294836)"|S813|+2026-12-26T00:00:00Z/11
+Q143116303|P127|Q1499313|P580|+2021-09-16T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Subic Bay Express (IMO 9439759)"|S813|+2026-12-26T00:00:00Z/11
+Q83489979|P127|Q1499313|P580|+2008-06-28T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Dammam Express (IMO 9351036)"|S813|+2026-12-26T00:00:00Z/11
+Q3062271|P127|Q819094|P580|+2015-09-00T00:00:00Z/10|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: Quebec Express (IMO 9294836)"|S813|+2026-12-26T00:00:00Z/11
