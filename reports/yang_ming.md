@@ -1,30 +1,10 @@
 # Yang Ming fleet review, 25 December 2026
 
 ## Done
-Batch 91463 ran with no errors, and all 975 lines are verified on Wikidata. Wikidata's query service now shows 102 ships with Yang Ming as operator, up from 2. The CSV on main was pulled before that reached the query service, so it still has 2. Re-run `wikidata_yang_ming` to update it.
-
-## Next batch (next_quickstatements.txt, 467 lines)
-- Adds the current value: 20 flags, 22 call signs, 12 ports of registry, 37 MMSI numbers.
-- Marks 67 older values as ended on an unknown date.
-- Fixes 42 German, Norwegian and Papiamento labels showing "Ym" or an IMO number.
-
-- From CR's register: adds builder for 14 ships, width for 7 and owner (Yang Ming) for 16. CR and BV are also added as further sources on existing flags and ports.
-
-- Dates the Yang Ming operator statement (point in time, 25 December 2026) on the 66 ships that only the fleet page supports.
-
-- Adds MTT Labuan's particulars from RINA's register. Not added: its builder (Linhai Huipu Shipbuilding) and owner (MTT Shipping), as my search found no Wikidata item for either. RINA gives no TEU.
-
-- All 32 DNV-classed ships already have a DNV register ID. Adds a reference to the four that had none.
-
-- From EU MRV: the port of registry for YM Totality, YM Target, YM Together and YM Wish, further sources on Argus's flag and port and Annalisa P's flag and EU MRV as a further source on 1 operator statements.
-
-- From Equasis, for YM Waverider and YM Weight: start dates for flag, name, operator and owner, service entry, gross tonnage, MMSI and call sign.
-
-- From ABS Record (your screenshots): builder, yard number, dimensions and tonnage for YM Celebrity, YM Certainty and YM Continuity, the dates Celebrity and Continuity moved to Singapore with their earlier Liberian flag, and Continuity's owner (Yang Ming (Singapore), recorded as Yang Ming). ABS's build dates are not added, as the items already have a year.
-
-- Owner (Yang Ming) on 28 more ships, and a further source on others, from your ABS Record search for registered owners matching "YANG". The results do not show the owner's full name.
-
-Every statement line has a reference. Run it once.
+- Batches 91463 (975 lines) and 92330 (467 lines) ran, and every line is verified on Wikidata.
+- 102 ships have Yang Ming as operator, up from 2.
+- The CSV on main predates this. Re-run `wikidata_yang_ming` to update it.
+- Not added: MTT Labuan's builder (Linhai Huipu Shipbuilding) and owner (MTT Shipping), as my search found no Wikidata item for either.
 
 ## Judgement calls
 - Old values are ended with an unknown date, because no source gives the change date. Equasis flag histories would give exact dates.
@@ -55,7 +35,7 @@ Registers are in order of lookup priority: the most missing details first. Withi
 
 ### American Bureau of Shipping (41 ships)
 
-[ABS Record](https://absrecord.eagle.org/). Searches by IMO number. Its [terms of use](https://ww2.eagle.org/en/terms-of-use.html) ban robots and automated copying, so look these up by hand. CR's register, checked for all of them, covers 12 and what it gave is in the batch.
+[ABS Record](https://absrecord.eagle.org/). Searches by IMO number. Its [terms of use](https://ww2.eagle.org/en/terms-of-use.html) ban robots and automated copying, so look these up by hand. CR's register, checked for all of them, covers 12 and what it gave is on Wikidata.
 
 | Ship | IMO | Missing |
 |---|---|---|
@@ -152,7 +132,7 @@ YM Horizon (9301263). ITU returned no current record. Look in Equasis.
 
 ### Operator or flag resting only on the fleet page
 
-**Operator (66 ships),** with no charter list or EU MRV record behind it (the batch adds a point in time to each): Anbien Bay, Annalisa P, Argus, Cape Felton, Horai Bridge, MTT Labuan, ONE Theseus, Taichung, YM Capacity, YM Celebrity, YM Centennial, YM Certainty, YM Continent, YM Cooperation, YM Cosmos, YM Credential, YM Efficiency, YM Enlightenment, YM Essence, YM Eternity, YM Excellence, YM Express, YM Harmony, YM Hawk, YM Heights, YM Horizon, YM Ideals, YM Image, YM Immense, YM Improvement, YM Inauguration, YM Inception, YM Increment, YM Initiative, YM Instruction, YM Intelligent, YM Interaction, YM Mandate, YM Masculinity, YM Maturity, YM Milestone, YM Mobility, YM Moderation, YM Modesty, YM Movement, YM Mutuality, YM Orchid, YM Plum, YM Success, YM Throne, YM Tranquility, YM Trillion, YM Trust, YM Tutorial, YM Ubiquity, YM Unanimity, YM Unicorn, YM Uniform, YM Uniformity, YM Upsurgence, YM Upward, YM Utility, YM Wayfinder, YM Wealth, YM Willpower, YM Worthiness.
+**Operator (66 ships),** with no charter list or EU MRV record behind it (each has a point in time): Anbien Bay, Annalisa P, Argus, Cape Felton, Horai Bridge, MTT Labuan, ONE Theseus, Taichung, YM Capacity, YM Celebrity, YM Centennial, YM Certainty, YM Continent, YM Cooperation, YM Cosmos, YM Credential, YM Efficiency, YM Enlightenment, YM Essence, YM Eternity, YM Excellence, YM Express, YM Harmony, YM Hawk, YM Heights, YM Horizon, YM Ideals, YM Image, YM Immense, YM Improvement, YM Inauguration, YM Inception, YM Increment, YM Initiative, YM Instruction, YM Intelligent, YM Interaction, YM Mandate, YM Masculinity, YM Maturity, YM Milestone, YM Mobility, YM Moderation, YM Modesty, YM Movement, YM Mutuality, YM Orchid, YM Plum, YM Success, YM Throne, YM Tranquility, YM Trillion, YM Trust, YM Tutorial, YM Ubiquity, YM Unanimity, YM Unicorn, YM Uniform, YM Uniformity, YM Upsurgence, YM Upward, YM Utility, YM Wayfinder, YM Wealth, YM Willpower, YM Worthiness.
 
 **Current flag (36 ships),** with no matching 2025 EU MRV, ITU, CR or BV record: Cape Felton, Horai Bridge, Taichung, YM Centennial, YM Continent, YM Cooperation, YM Cosmos, YM Credential, YM Efficiency, YM Enlightenment, YM Eternity, YM Express, YM Horizon, YM Image, YM Improvement, YM Inception, YM Initiative, YM Instruction, YM Interaction, YM Masculinity, YM Maturity, YM Milestone, YM Mobility, YM Moderation, YM Modesty, YM Movement, YM Orchid, YM Success, YM Throne, YM Tranquility, YM Trillion, YM Tutorial, YM Uniform, YM Upward, YM Utility, YM Wealth.
 
