@@ -24,7 +24,7 @@ Merge Q83565106 into Q198957 (Disney Wonder). Both carry IMO 9126819.
 ## Found but not changed
 - Gross tonnage: Wikidata has 144,000 for Wish and Destiny; the Coast Guard records 144,256.
 - Disney Adventure's yard number: Wikidata has NB-125; the Coast Guard records 215.
-- Magic, Wonder, Fantasy and Dream have only a year for service entry.
+- Magic, Wonder and Fantasy have only a year for service entry.
 - No ship class on Magic, Wonder, Dream, Fantasy and Adventure. No passenger capacity on Fantasy and Adventure.
 - Magic has no port of registry, and no source was found.
 
