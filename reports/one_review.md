@@ -7,7 +7,7 @@
 - `one.csv` on `main` (pulled 25 December) has all 184. Its flags differ from ONE's list only on the four ships under Judgement calls; ONE Orinoco and Parana have none. It shows China for the three Seaspan ships, where Gard shows Singapore.
 
 ## Batch 3 (`next_quickstatements.txt`)
-1446 lines. It passes lint; the preview has not been run since the Seaspan and later ClassNK changes. Run it once.
+1507 lines. It passes lint; the preview has not been run since the Seaspan and later ClassNK changes. Run it once.
 
 - **MMSI and call signs:** from VesselFinder, fetched at one request every 10 seconds. MMSI coverage goes from 47 ships to 179. Each value matches the ship's flag number range.
 - **This departs from the fleet-review rule** that ship trackers are leads, not references. Delete the lines citing vesselfinder.com if you would rather keep to it.
@@ -47,6 +47,8 @@ Five more ClassNK ships: ONE Cygnus, San Diego and Triton, and NYK Oceanus and O
 Eight more ClassNK ships: ONE Hong Kong, Olympus, Orpheus, Stork and Houston, and NYK Vesta, Venus and Virgo.
 
 Two more ClassNK ships: ONE Motivator and Swan.
+
+Five more ClassNK ships: ONE Premium, Apus, Falcon and Monaco, and Penang Bridge. That finishes the ClassNK list.
 
 ## What batch 91691 changed
 
@@ -97,23 +99,11 @@ The counts and tables below include both batches.
 
 ## Screenshots needed, by class register
 
-60 ships need more information. Start at the top of a table: ships with the most missing fields come first. Any number per message is fine, as long as each screenshot shows the IMO number.
+55 ships need more information. Start at the top of a table: ships with the most missing fields come first. Any number per message is fine, as long as each screenshot shows the IMO number.
 
 Capture the general particulars, dimensions, tonnage and builder details. ClassNK shows all of them on one page. I have not checked the other registers. **Missing** has no value on Wikidata; **Confirm** has a value with no source.
 
 MMSI is left out of these tables; batch 3 covers it.
-
-### ClassNK (5)
-
-[ClassNK Register of Ships](https://www.classnk.or.jp/register/regships/regships.aspx), search by IMO.
-
-| Ship | IMO | Missing | Confirm |
-|---|---|---|---|
-| ONE Premium | 9444261 |  | GT, length, width/beam, deadweight, builder, yard no., TEU |
-| One Apus | 9806079 |  | port, width/beam, deadweight, builder, yard no. |
-| Penang Bridge | 9470753 |  | length, width/beam, deadweight, builder, yard no. |
-| ONE Falcon | 9741425 |  | port, width/beam, builder, yard no. |
-| ONE Monaco | 9757204 |  | width/beam, deadweight, builder, yard no. |
 
 ### Lloyd's Register (31)
 
