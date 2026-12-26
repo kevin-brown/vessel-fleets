@@ -15,6 +15,10 @@ from vessel_scraper.spiders.wikidata import WikidataOperatorSpider
 # roll-on/roll-off ship.
 FERRY_CLASSES = ("Q25653", "Q1760328", "Q3276983", "Q473932")
 
+# Watercraft (and any subclass), for fleets whose vessels mostly lack an IMO
+# number. It leaves out the aircraft, piers and routes those operators also run.
+WATERCRAFT_CLASSES = ("Q1229765",)
+
 
 class WikidataMaerskSpider(WikidataOperatorSpider):
     name = "wikidata_maersk"
@@ -329,3 +333,145 @@ class WikidataVikingExpeditionsSpider(WikidataOperatorSpider):
     default_entity_qids = ("Q142911514",)
     default_instance_of = ("Q39804",)  # cruise ship
     default_fleet_slug = "viking_expeditions"
+
+
+class WikidataMOLSpider(WikidataOperatorSpider):
+    """Mitsui O.S.K. Lines. Its container ships are in the ONE fleet."""
+
+    name = "wikidata_mol"
+    default_operator = "Mitsui O.S.K. Lines"
+    default_entity_qids = ("Q1778084",)
+    require_imo = True
+    default_fleet_slug = "mol"
+
+
+class WikidataNYKLineSpider(WikidataOperatorSpider):
+    """NYK Line. Its container ships are in the ONE fleet."""
+
+    name = "wikidata_nyk_line"
+    default_operator = "NYK Line"
+    default_entity_qids = ("Q1478918",)
+    require_imo = True
+    default_fleet_slug = "nyk_line"
+
+
+class WikidataKLineSpider(WikidataOperatorSpider):
+    """K Line. Its container ships are in the ONE fleet."""
+
+    name = "wikidata_k_line"
+    default_operator = "K Line"
+    default_entity_qids = ("Q425880",)
+    require_imo = True
+    default_fleet_slug = "k_line"
+
+
+class WikidataPLANavySpider(WikidataOperatorSpider):
+    name = "wikidata_pla_navy"
+    default_operator = "People's Liberation Army Navy"
+    default_entity_qids = ("Q755179",)
+    default_instance_of = WATERCRAFT_CLASSES
+    default_fleet_slug = "pla_navy"
+    exclude_decommissioned = True
+
+
+class WikidataRussianNavySpider(WikidataOperatorSpider):
+    name = "wikidata_russian_navy"
+    default_operator = "Russian Navy"
+    default_entity_qids = ("Q465283",)
+    default_instance_of = WATERCRAFT_CLASSES
+    default_fleet_slug = "russian_navy"
+    exclude_decommissioned = True
+
+
+class WikidataUSNavySpider(WikidataOperatorSpider):
+    """Military Sealift Command is a separate operator item and not included.
+
+    The Coast Guard is a separate fleet, though many of its cutters also name the
+    Navy as operator.
+    """
+
+    exclude_operator_qids = ("Q11224",)  # United States Coast Guard
+    exclude_name_pattern = r"(USCGC|USCGD|USRC|USLHT)\b"
+
+    name = "wikidata_us_navy"
+    default_operator = "United States Navy"
+    default_entity_qids = ("Q11220",)
+    default_instance_of = WATERCRAFT_CLASSES
+    default_fleet_slug = "us_navy"
+    exclude_decommissioned = True
+
+
+class WikidataUSCoastGuardSpider(WikidataOperatorSpider):
+    name = "wikidata_us_coast_guard"
+    default_operator = "United States Coast Guard"
+    default_entity_qids = ("Q11224",)
+    default_instance_of = WATERCRAFT_CLASSES
+    default_fleet_slug = "us_coast_guard"
+    exclude_decommissioned = True
+
+
+class WikidataKoreanPeoplesNavySpider(WikidataOperatorSpider):
+    """North Korea's navy."""
+
+    name = "wikidata_korean_peoples_navy"
+    default_operator = "Korean People's Navy"
+    default_entity_qids = ("Q1363476",)
+    default_instance_of = WATERCRAFT_CLASSES
+    default_fleet_slug = "korean_peoples_navy"
+    exclude_decommissioned = True
+
+
+class WikidataIDOSpider(WikidataOperatorSpider):
+    """İstanbul Deniz Otobüsleri."""
+
+    name = "wikidata_ido"
+    default_operator = "İDO"
+    default_entity_qids = ("Q2905397",)
+    default_instance_of = WATERCRAFT_CLASSES
+    default_fleet_slug = "ido"
+
+
+class WikidataDisneyCruiseLineSpider(WikidataOperatorSpider):
+    name = "wikidata_disney_cruise_line"
+    default_operator = "Disney Cruise Line"
+    default_entity_qids = ("Q420947",)
+    default_instance_of = ("Q39804",)  # cruise ship
+    default_fleet_slug = "disney_cruise_line"
+
+
+class WikidataASDPIndonesiaFerrySpider(WikidataOperatorSpider):
+    name = "wikidata_asdp_indonesia_ferry"
+    default_operator = "ASDP Indonesia Ferry"
+    default_entity_qids = ("Q97671497",)
+    default_instance_of = WATERCRAFT_CLASSES
+    default_fleet_slug = "asdp_indonesia_ferry"
+
+
+class WikidataFjord1Spider(WikidataOperatorSpider):
+    name = "wikidata_fjord1"
+    default_operator = "Fjord1"
+    default_entity_qids = ("Q697074",)
+    default_instance_of = WATERCRAFT_CLASSES
+    default_fleet_slug = "fjord1"
+
+
+class WikidataLakeCarriersSpider(WikidataOperatorSpider):
+    """The US-flag Great Lakes fleets of the Lake Carriers' Association.
+
+    One fleet for all member companies, rather than many small ones. Andrie,
+    Central Marine Logistics, Inland Lakes Management, Interlake Logistics
+    Solutions, Soo Locks Boat Tours, Port City Marine Services and Soo Marine
+    Supply have no Wikidata item found yet; add theirs here once they do.
+    """
+
+    name = "wikidata_lake_carriers"
+    default_operator = "Lake Carriers' Association"
+    default_entity_qids = (
+        "Q4745178",  # American Steamship Company
+        "Q110612585",  # Great Lakes Fleet
+        "Q25326998",  # Interlake Steamship Company
+        "Q108619379",  # Lake Michigan Carferry Service
+        "Q85812730",  # VanEnkevort Tug & Barge
+    )
+    default_instance_of = WATERCRAFT_CLASSES  # tour boats have no IMO number
+    default_fleet_slug = "lake_carriers"

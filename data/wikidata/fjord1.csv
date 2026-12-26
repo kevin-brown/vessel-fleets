@@ -1,0 +1,72 @@
+fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
+Fjord1,Fjord1,MF Driva,6405238,,Norway,,,1963,,,,,,,https://www.wikidata.org/wiki/Q61791424
+Fjord1,Fjord1,MF Goma,6820919,257267400,Norway,,,1968,,,50,346,,,https://www.wikidata.org/wiki/Q52311613
+Fjord1,Fjord1,MF Nårasund,6820971,257336400,Norway,,,1968,,,29,159,,,https://www.wikidata.org/wiki/Q20111774
+Fjord1,Fjord1,Bolsøy,7120031,257221400,,,,1971,,,68,1454,,,https://www.wikidata.org/wiki/Q52314687
+Fjord1,Fjord1,Tingvoll,7220180,257397400,Norway,,,1972,,,64,743,,,https://www.wikidata.org/wiki/Q19380644
+Fjord1,Fjord1,MF Sykkylvsfjord,7405924,257393400,Norway,,,1975,,,64,765,,,https://www.wikidata.org/wiki/Q25439492
+Fjord1,Fjord1,MF Kvernes,7618832,257297400,Norway,,,1976,,,50.2,698,,,https://www.wikidata.org/wiki/Q11987420
+Fjord1,Fjord1,MF Eid,7700403,257239400,Norway,,,1978,,,64,592,,,https://www.wikidata.org/wiki/Q20111576
+Fjord1,Fjord1,Aukra,7704631,257207400,Norway,,,1978,,,64.34,813,,,https://www.wikidata.org/wiki/Q25430311
+Fjord1,Fjord1,Sunnfjord,7710501,257389400,Norway,,,1978,,,64.5,855,,,https://www.wikidata.org/wiki/Q19562592
+Fjord1,Fjord1,MF Stryn,7804998,257387400,Norway,,,1979,,,83,996,,,https://www.wikidata.org/wiki/Q19380639
+Fjord1,Fjord1,MF Bjørnsund,7805215,257219400,Norway,,,1979,,,74,1105,,,https://www.wikidata.org/wiki/Q19380647
+Fjord1,Fjord1,Gjemnes,7814333,257278400,Norway,,,1978,,,64,772,,,https://www.wikidata.org/wiki/Q47542831
+Fjord1,Fjord1,Geiranger,7816408,257262400,Norway,,,1979,,,64,819,,,https://www.wikidata.org/wiki/Q52322276
+Fjord1,Fjord1,MF Solskjel,8010544,257377400,Norway,,,1981,,,64,844,,,https://www.wikidata.org/wiki/Q20553327
+Fjord1,Fjord1,MF Sogn,8110980,257205400,Norway,,,1982,,,80,2528,,,https://www.wikidata.org/wiki/Q11987388
+Fjord1,Fjord1,MF Sognefjord,8311302,257373400,Norway,,,1984,,,66.05,1439,,,https://www.wikidata.org/wiki/Q20111827
+Fjord1,Fjord1,MF Dalsfjord,8505458,257257400,Norway,,,1986,,,56,638,,,https://www.wikidata.org/wiki/Q20111556
+Fjord1,Fjord1,MF Sulafjord,8512114,257212400,Norway,,,1986,,,86.9,3692,,,https://www.wikidata.org/wiki/Q11987390
+Fjord1,Fjord1,MF Rauma,8704054,257349400,Norway,,,1988,,,82,1393,,,https://www.wikidata.org/wiki/Q19380624
+Fjord1,Fjord1,MF Romsdal,8710297,257355400,Norway,,,1988,,,82,1401,,,https://www.wikidata.org/wiki/Q52333646
+Fjord1,Fjord1,MF Gulen,8816027,257268700,Norway,,,1989,,,87.25,1587,,,https://www.wikidata.org/wiki/Q19380598
+Fjord1,Fjord1,MF Svanøy,9035163,257390400,Norway,,,1992,,,84,2631,,,https://www.wikidata.org/wiki/Q19380640
+Fjord1,Fjord1,MF Lærdal,9151565,259439000,Norway,,,1997,,,80,1264,,,https://www.wikidata.org/wiki/Q20111732
+Fjord1,Fjord1,MF Ivar Aasen,9156943,257429900,Norway,,,1998,,,87,1614,,,https://www.wikidata.org/wiki/Q19380608
+Fjord1,Fjord1,Glutra,9208461,259638000,Norway,,,2000,,,122,2268,,,https://www.wikidata.org/wiki/Q19380597
+Fjord1,Fjord1,MS Fjordglytt,9223071,257640900,Norway,,,2000,,,25,111,,,https://www.wikidata.org/wiki/Q20111595
+Fjord1,Fjord1,MF Nordfjord,9251949,258343000,Norway,,,2001,,,77.2,1044,,,https://www.wikidata.org/wiki/Q20111764
+Fjord1,Fjord1,MF Volda,9254898,258505000,Norway,,,2002,,,87,1986,,,https://www.wikidata.org/wiki/Q24040671
+Fjord1,Fjord1,Eira,9261621,259529000,Norway,,,2002,,,84,1986,,,https://www.wikidata.org/wiki/Q19380584
+Fjord1,Fjord1,MF Julsund,9319260,259417000,Norway,,,2004,,,84,1410,,,https://www.wikidata.org/wiki/Q19380609
+Fjord1,Fjord1,Dryna,9337884,,Norway,,,2005,,,67.64,1351,,,https://www.wikidata.org/wiki/Q61791416
+Fjord1,Fjord1,MF Harøy,9337896,257196000,Norway,,,2006,,,67,1351,500,,https://www.wikidata.org/wiki/Q61791390
+Fjord1,Fjord1,MF Bergensfjord,9343091,258271000,Norway,,,2006,,,130,6904,,,https://www.wikidata.org/wiki/Q11204017
+Fjord1,Fjord1,MF Stavangerfjord,9344746,259386000,Norway,,,2007,,,129,4325,,,https://www.wikidata.org/wiki/Q23878182
+Fjord1,Fjord1,MF Mastrafjord,9344760,259216000,Norway,,,2007,,,129.8,6994,,,https://www.wikidata.org/wiki/Q11987429
+Fjord1,Fjord1,MF Raunefjord,9344772,258223000,Norway,,,2007,,,130,6904,,,https://www.wikidata.org/wiki/Q19380626
+Fjord1,Fjord1,MF Lote,9361184,259125000,Norway,,,2006,,,110,3046,,,https://www.wikidata.org/wiki/Q19380618
+Fjord1,Fjord1,MF Årdal,9428803,258573000,Norway,,,2008,,,94,2365,,,https://www.wikidata.org/wiki/Q19380656
+Fjord1,Fjord1,Moldefjord,9477115,258327500,Norway,,,2009,,,122,2971,,,https://www.wikidata.org/wiki/Q52379598
+Fjord1,Fjord1,MF Fannefjord,9477127,,Norway,,,2010,,,122.68,2971,,,https://www.wikidata.org/wiki/Q61791395
+Fjord1,Fjord1,Romsdalsfjord,9477139,258329500,Norway,,,2010,,,122,2971,,,https://www.wikidata.org/wiki/Q52379605
+Fjord1,Fjord1,MF Vågsøy,9506837,,Norway,,,2009,,,54.57,777,,,https://www.wikidata.org/wiki/Q20111872
+Fjord1,Fjord1,MF Davik,9506849,258313500,Norway,,,2009,,,54,777,,,https://www.wikidata.org/wiki/Q20111559
+Fjord1,Fjord1,MF Lifjord,9521710,257518000,Norway,,,2010,,,102.85,2476,,,https://www.wikidata.org/wiki/Q20111708
+Fjord1,Fjord1,MF Norangsfjord,9521722,259677000,Norway,,,2010,,,113.92,2979,,,https://www.wikidata.org/wiki/Q19380643
+Fjord1,Fjord1,MF Storfjord,9528469,259098000,Norway,,,2011,,,109.54,2967,,,https://www.wikidata.org/wiki/Q61790842
+Fjord1,Fjord1,MF Hjørundfjord,9528471,,Norway,,,2011,,,109.53,2967,,,https://www.wikidata.org/wiki/Q61791382
+Fjord1,Fjord1,MF Korsfjord,9534860,258330500,Norway,,,2010,,,122,2971,,,https://www.wikidata.org/wiki/Q19380612
+Fjord1,Fjord1,MF Boknafjord,9599896,257144700,Norway,,,2011,,,129.90,7536,,,https://www.wikidata.org/wiki/Q11987394
+Fjord1,Fjord1,MF Edøyfjord,9614713,257549000,Norway,,,2012,,,67,1632,,,https://www.wikidata.org/wiki/Q52514553
+Fjord1,Fjord1,MF Hornelen,9771638,,Norway,,,2016,,,,,,,https://www.wikidata.org/wiki/Q61791346
+Fjord1,Fjord1,MF Losna,9771640,257949600,Norway,,,2016,,,76,1795,,,https://www.wikidata.org/wiki/Q28718451
+Fjord1,Fjord1,Gloppefjord,9811452,257017920,Norway,,,2017,,,106,2697,859,,https://www.wikidata.org/wiki/Q56406185
+Fjord1,Fjord1,MF Eidsfjord,9811464,,Norway,,,2017,,,106,2697,881,,https://www.wikidata.org/wiki/Q61791399
+Fjord1,Fjord1,MF Møkstrafjord,9815006,257017290,Norway,,,2018,,,122.1,3853,,,https://www.wikidata.org/wiki/Q61791274
+Fjord1,Fjord1,MF Husavik,9821988,257042930,Norway,,,2018,,,66.4,2159,,,https://www.wikidata.org/wiki/Q61779911
+Fjord1,Fjord1,Austraatt,9821990,257044620,Norway,,,2018,,,,,,,https://www.wikidata.org/wiki/Q61791439
+Fjord1,Fjord1,MF Vestrått,9822009,257046610,Norway,,,2018,,,66.4,2159,,,https://www.wikidata.org/wiki/Q61081396
+Fjord1,Fjord1,MF Horgefjord,9826964,257036840,Norway,,,2018,,,112.5,3618,750,,https://www.wikidata.org/wiki/Q61791370
+Fjord1,Fjord1,MF Hadarøy,9832286,257054390,Norway,,,2018,,,111,2641,,,https://www.wikidata.org/wiki/Q60487308
+Fjord1,Fjord1,MF Suløy,9832298,257054950,Norway,,,2019,,,111,2641,,,https://www.wikidata.org/wiki/Q61770144
+Fjord1,Fjord1,MF Giskøy,9832303,257054910,Norway,,,2019,,,109.2,2641,,,https://www.wikidata.org/wiki/Q61770244
+Fjord1,Fjord1,Rovdehorn,9832315,257062260,Norway,,,2019,,,109.2,2641,,,https://www.wikidata.org/wiki/Q61770279
+Fjord1,Fjord1,MF Skopphorn,9832327,257062510,Norway,,,2019,,,109.2,2641,,,https://www.wikidata.org/wiki/Q61770296
+Fjord1,Fjord1,MF Kommandøren,9833981,257382000,Norway,,,2018,,,87.5,2998,,,https://www.wikidata.org/wiki/Q61769969
+Fjord1,Fjord1,Samlafjord,9847009,257058230,Norway,,,2019,,,115.8,2944,,,https://www.wikidata.org/wiki/Q83654774
+Fjord1,Fjord1,Hillefjord,9850719,257062170,Norway,,,2019,,,84.5,2899,,,https://www.wikidata.org/wiki/Q83654763
+Fjord1,Fjord1,Eresfjord,9862009,257087380,Norway,,,2019,,,107.42,2800,750,,https://www.wikidata.org/wiki/Q86082468
+Fjord1,Fjord1,Legacy of the Fjords,9870422,257101490,Norway,,,2020,,,41,,,,https://www.wikidata.org/wiki/Q96201290
+Fjord1,Fjord1,MF Geiranger,,,Norway,,,1937,,,,,,,https://www.wikidata.org/wiki/Q19380594
