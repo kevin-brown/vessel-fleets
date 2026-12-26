@@ -1347,3 +1347,142 @@ Q84262120|P617|"YZJ2007-788C"|S854|"https://marine-offshore.bureauveritas.com/bv
 Q84262120|P2317|"9HA5743"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM TARRAGONA (IMO 9471214), register number 43465W"|S813|+2026-12-26T00:00:00Z/11
 Q84262120|P532|Q23800|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM TARRAGONA (IMO 9471214), register number 43465W"|S813|+2026-12-26T00:00:00Z/11
 Q84262120|P127|Q1023867|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM TARRAGONA (IMO 9471214), register number 43465W"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Len|"President Bush"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: President Bush (IMO 9938353)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P458|"9938353"|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: President Bush (IMO 9938353)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q466438|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: President Bush (IMO 9938353)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: President Bush (IMO 9938353)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"President Bush"|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: President Bush (IMO 9938353)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|59052|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: President Bush (IMO 9938353)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P571|+2024-00-00T00:00:00Z/9|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: President Bush (IMO 9938353)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Len|"President Grant"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: President Grant (IMO 9938339)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P458|"9938339"|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: President Grant (IMO 9938339)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q466438|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: President Grant (IMO 9938339)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: President Grant (IMO 9938339)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"President Grant"|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: President Grant (IMO 9938339)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|59052|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: President Grant (IMO 9938339)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT GRANT (IMO 9938339), register number 41505R"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"KPGK"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT GRANT (IMO 9938339), register number 41505R"|S813|+2026-12-26T00:00:00Z/11
+LAST|P571|+2024-05-06T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT GRANT (IMO 9938339), register number 41505R"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|255U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT GRANT (IMO 9938339), register number 41505R"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|40U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT GRANT (IMO 9938339), register number 41505R"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|14U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT GRANT (IMO 9938339), register number 41505R"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|59052|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT GRANT (IMO 9938339), register number 41505R"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"CV55H-2"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT GRANT (IMO 9938339), register number 41505R"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Len|"President JQ Adams"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: President JQ Adams (IMO 9938327)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P458|"9938327"|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: President JQ Adams (IMO 9938327)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q466438|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: President JQ Adams (IMO 9938327)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: President JQ Adams (IMO 9938327)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"President JQ Adams"|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: President JQ Adams (IMO 9938327)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|59052|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: President JQ Adams (IMO 9938327)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT JQ ADAMS (IMO 9938327), register number 41504Q"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"KPJQ"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT JQ ADAMS (IMO 9938327), register number 41504Q"|S813|+2026-12-26T00:00:00Z/11
+LAST|P571|+2024-02-01T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT JQ ADAMS (IMO 9938327), register number 41504Q"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|255U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT JQ ADAMS (IMO 9938327), register number 41504Q"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|40U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT JQ ADAMS (IMO 9938327), register number 41504Q"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|14U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT JQ ADAMS (IMO 9938327), register number 41504Q"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|59052|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT JQ ADAMS (IMO 9938327), register number 41504Q"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"CV55H-1"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT JQ ADAMS (IMO 9938327), register number 41504Q"|S813|+2026-12-26T00:00:00Z/11
+LAST|Aen|"CMA CGM Sahara"
+CREATE
+LAST|Len|"President LB Johnson"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: President LB Johnson (IMO 9938377)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P458|"9938377"|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: President LB Johnson (IMO 9938377)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q466438|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: President LB Johnson (IMO 9938377)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: President LB Johnson (IMO 9938377)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"President LB Johnson"|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: President LB Johnson (IMO 9938377)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|59052|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: President LB Johnson (IMO 9938377)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT LB JOHNSON (IMO 9938377), register number 41509V"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"KPJG"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT LB JOHNSON (IMO 9938377), register number 41509V"|S813|+2026-12-26T00:00:00Z/11
+LAST|P571|+2024-09-20T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT LB JOHNSON (IMO 9938377), register number 41509V"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|255U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT LB JOHNSON (IMO 9938377), register number 41509V"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|40U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT LB JOHNSON (IMO 9938377), register number 41509V"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|14U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT LB JOHNSON (IMO 9938377), register number 41509V"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|59052|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT LB JOHNSON (IMO 9938377), register number 41509V"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"CV55H-6"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT LB JOHNSON (IMO 9938377), register number 41509V"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Len|"President Monroe"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: President Monroe (IMO 9938365)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P458|"9938365"|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: President Monroe (IMO 9938365)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q466438|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: President Monroe (IMO 9938365)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: President Monroe (IMO 9938365)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"President Monroe"|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: President Monroe (IMO 9938365)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|59052|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: President Monroe (IMO 9938365)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT MONROE (IMO 9938365), register number 41508U"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"WPMF"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT MONROE (IMO 9938365), register number 41508U"|S813|+2026-12-26T00:00:00Z/11
+LAST|P571|+2024-09-13T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT MONROE (IMO 9938365), register number 41508U"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|255U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT MONROE (IMO 9938365), register number 41508U"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|40U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT MONROE (IMO 9938365), register number 41508U"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|14U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT MONROE (IMO 9938365), register number 41508U"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|59052|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT MONROE (IMO 9938365), register number 41508U"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"CV55H-5"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT MONROE (IMO 9938365), register number 41508U"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Len|"President Reagan"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: President Reagan (IMO 9938341)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P458|"9938341"|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: President Reagan (IMO 9938341)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q466438|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: President Reagan (IMO 9938341)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: President Reagan (IMO 9938341)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"President Reagan"|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: President Reagan (IMO 9938341)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|59052|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: President Reagan (IMO 9938341)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P571|+2024-00-00T00:00:00Z/9|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: President Reagan (IMO 9938341)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q83638035|P137|Q466438|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: APL Islander (IMO 9360142)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q83638035|P8047|Q30|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: APL Islander (IMO 9360142)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q83638035|P1448|en:"APL Islander"|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: APL Islander (IMO 9360142)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q84261682|P31|Q17210|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: APL Oceania (IMO 9436070)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q84261682|Len|"APL Oceania"
+Q84261682|Lmul|"APL Oceania"
+Q84261682|Aen|"Seaboxer III"
+Q84261682|P137|Q466438|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: APL Oceania (IMO 9436070)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q84261682|P8047|Q30|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: APL Oceania (IMO 9436070)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q84261682|P1448|en:"APL Oceania"|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: APL Oceania (IMO 9436070)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q84264248|P31|Q17210|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: APL Eagle (IMO 9760603)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q84264248|Len|"APL Eagle"
+Q84264248|Lmul|"APL Eagle"
+Q84264248|Aen|"Mount Gough"
+Q84264248|P137|Q466438|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: APL Eagle (IMO 9760603)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q84264248|P8047|Q30|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: APL Eagle (IMO 9760603)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q84264248|P1448|en:"APL Eagle"|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: APL Eagle (IMO 9760603)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q84261682$7EE27BCE-84FD-4CF9-B7E5-DD449668FB30
+-STATEMENT|Q84264248$61773A5E-40EE-4B36-BA84-AEADEA8BA0A2
+Q83638035|Lde|"APL Islander"
+Q83638035|Lga|"APL Islander"
+Q83638035|Aen|"CMA CGM Herodote"
+Q84261682|Lnb|"APL Oceania"
+Q84261682|Lpap|"APL Oceania"
+Q84264248|Lnb|"APL Eagle"
+Q84264248|Lpap|"APL Eagle"
+Q143076106|P8047|Q233|P580|+2026-10-01T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: CMA CGM Lorenzaccio (IMO 1021104)"|S813|+2026-12-26T00:00:00Z/11
+Q143076106|P1448|en:"CMA CGM Lorenzaccio"|P580|+2026-10-01T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: CMA CGM Lorenzaccio (IMO 1021104)"|S813|+2026-12-26T00:00:00Z/11
+Q143076106|P571|+2026-00-00T00:00:00Z/9|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: CMA CGM Lorenzaccio (IMO 1021104)"|S813|+2026-12-26T00:00:00Z/11
+Q143076106|P2317|"9HA6635"|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: CMA CGM Lorenzaccio (IMO 1021104)"|S813|+2026-12-26T00:00:00Z/11
+Q143076106|P587|"248441000"|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: CMA CGM Lorenzaccio (IMO 1021104)"|S813|+2026-12-26T00:00:00Z/11
+Q143076106|P1093|155503|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: CMA CGM Lorenzaccio (IMO 1021104)"|S813|+2026-12-26T00:00:00Z/11
+Q143076106|P729|+2026-10-15T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: CMA CGM Lorenzaccio (IMO 1021104)"|S813|+2026-12-26T00:00:00Z/11
+Q83650898|P8047|Q1028|P580|+2018-06-01T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: CMA CGM Tanger (IMO 9259836)"|S813|+2026-12-26T00:00:00Z/11
+Q83650898|P8047|Q45|P580|+2018-02-01T00:00:00Z/11|P582|+2018-06-01T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: CMA CGM Tanger (IMO 9259836)"|S813|+2026-12-26T00:00:00Z/11
+Q83650898|P8047|Q804|P580|+2010-04-01T00:00:00Z/11|P582|+2018-02-01T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: CMA CGM Tanger (IMO 9259836)"|S813|+2026-12-26T00:00:00Z/11
+Q83650898|P8047|Q781|P580|+2003-12-01T00:00:00Z/11|P582|+2010-04-01T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: CMA CGM Tanger (IMO 9259836)"|S813|+2026-12-26T00:00:00Z/11
+Q83650898|P8047|Q229|P580|+2003-00-00T00:00:00Z/9|P582|+2003-12-01T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: CMA CGM Tanger (IMO 9259836)"|S813|+2026-12-26T00:00:00Z/11
+Q83650898|P1448|en:"CMA CGM Tanger"|P580|+2018-02-01T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: CMA CGM Tanger (IMO 9259836)"|S813|+2026-12-26T00:00:00Z/11
+Q83650898|P1448|en:"Asturiano"|P580|+2010-04-01T00:00:00Z/11|P582|+2018-02-01T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: CMA CGM Tanger (IMO 9259836)"|S813|+2026-12-26T00:00:00Z/11
+Q83650898|P1448|en:"Asian Steamer"|P580|+2003-00-00T00:00:00Z/9|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: CMA CGM Tanger (IMO 9259836)"|S813|+2026-12-26T00:00:00Z/11
+Q83650898|P1448|en:"Tropic Atlantic"|P580|+2003-00-00T00:00:00Z/9|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: CMA CGM Tanger (IMO 9259836)"|S813|+2026-12-26T00:00:00Z/11
+Q83650898|P137|Q1023867|P580|+2018-02-08T00:00:00Z/11|P582|+2023-10-18T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: CMA CGM Tanger (IMO 9259836)"|S813|+2026-12-26T00:00:00Z/11
+Q83650898|P127|Q1023867|P580|+2018-02-08T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: CMA CGM Tanger (IMO 9259836)"|S813|+2026-12-26T00:00:00Z/11
+Q83650898|P2317|"CNA5338"|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: CMA CGM Tanger (IMO 9259836)"|S813|+2026-12-26T00:00:00Z/11
+Q83650898|P571|+2003-00-00T00:00:00Z/9|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: CMA CGM Tanger (IMO 9259836)"|S813|+2026-12-26T00:00:00Z/11
+Q83650898|P576|+2023-10-18T00:00:00Z/11|S248|Q3055889|S854|"https://www.equasis.org"|S1476|en:"Equasis ship folder: CMA CGM Tanger (IMO 9259836)"|S813|+2026-12-26T00:00:00Z/11
+Q83650898|Aen|"Asturiano"
+Q83650898|Aen|"Asian Steamer"
+Q83650898|Aen|"Tropic Atlantic"

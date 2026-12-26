@@ -1,10 +1,10 @@
 # CMA CGM fleet review, 26 December 2026
 
-Covers CMA CGM, APL and Mercosul Line ships. Batches 92018, 92019 and 92023 have run and were checked against Wikidata. Still to run: `next_quickstatements.txt`, the Bureau Veritas data.
+Covers CMA CGM, APL and Mercosul Line ships. Batches 92018, 92019 and 92023 have run and were checked against Wikidata. Still to run: `next_quickstatements.txt`, Bureau Veritas, MARAD and Equasis data.
 
 ## What batches 92018, 92019 and 92023 did
 
-7705 commands on 409 ships: 289 existing items and 120 new ones.
+7705 commands on 408 ships: 288 existing items and 120 new ones.
 
 - **Operator:** 249 existing ships and all 120 new ones get CMA CGM (Santos gets Mercosul Line).
 - **Flags:** 0 existing ships change current flag and 0 get their first.
@@ -13,7 +13,7 @@ Covers CMA CGM, APL and Mercosul Line ships. Batches 92018, 92019 and 92023 have
 - **Removals:** 539 unsourced statements that a sourced fact contradicts (104 flags, 126 call signs, 85 ports of registry, 44 MMSI numbers, 12 operators, 29 gross tonnages, 15 lengths, 5 official names, 15 draughts, 2 yard numbers).
 - **Ranks:** none are set or changed.
 
-The new Bureau Veritas batch has 1349 commands for 136 ships, including 41 removals of unsourced values. It passes lint, but was not previewed because the Wikidata API is rate limiting.
+The new batch has 1488 commands, including 43 removals. It holds the Bureau Veritas data, the US-flag APL ships from the MARAD list (six new items), and Equasis history for CMA CGM Tanger and CMA CGM Lorenzaccio. Tanger was broken up in October 2023. It passes lint, but was not previewed because the Wikidata API is rate limiting.
 
 ## Check before running
 
@@ -51,7 +51,7 @@ Equasis (name, flag and company history, searched by IMO number) answers most of
 | 9635652 | CMA CGM Voltaire (Q83638031) | ABS gives the Liberia flag, the Malta flag and three names the same date (23 November 2016). When did Liberia end? The batch removes the unsourced Liberia statement |
 | – | CMA CGM Puerto Antioquia (no item) | The fleet list gives no IMO number, its page is "not found", and ITU gives 7001511, which fails the IMO check digit. No item is created. What is its IMO number? ITU has call sign C6GD7, MMSI 311001218, Bahamas (20 February 2025). |
 
-**President JQ Adams** (IMO 9938327, ex CMA CGM Sahara until 2023; US flag, classed with BV) has no Wikidata item. BV does not name its operator. The [MARAD US-flag fleet list](https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf) should; MARAD refuses automated requests, so open it yourself.
+**President Carter** (IMO 9938389, ex CMA CGM Silver Fern, US flag) has no item: the [MARAD list](https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf) of April 2025 gives its operator as "Unknown". Who operates it? A newer MARAD list may say.
 
 **Older ITU records.** For these ships ITU last showed Malta (2021 to 2023) and Wikidata has another flag, so nothing was added. Which is current?
 
@@ -59,26 +59,26 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 
 ## What is still missing
 
-226 of the 409 ships are missing something or rest on a single weak source.
+225 of the 408 ships are missing something or rest on a single weak source.
 
 | Missing | Ships | Where to look |
 |---|---|---|
-| Operator | 2 | CMA CGM releases and [fleet pages](https://www.cma-cgm.com); Equasis company history; charter lists from Seaspan, Costamare, Danaos, Global Ship Lease, MPC and Euroseas |
-| Build date | 16 | Class register (see the lists below); Equasis |
+| Operator | 1 | CMA CGM releases and [fleet pages](https://www.cma-cgm.com); Equasis company history; charter lists from Seaspan, Costamare, Danaos, Global Ship Lease, MPC and Euroseas |
+| Build date | 14 | Class register (see the lists below); Equasis |
 | Beam | 1 | Class register |
 | Gross tonnage | 1 | Class register; Equasis |
-| Yard number | 43 | Class register; shipbuilder releases |
-| Builder | 60 | Class register; shipbuilder releases |
+| Yard number | 42 | Class register; shipbuilder releases |
+| Builder | 59 | Class register; shipbuilder releases |
 | Home port | 24 | Class register; EU MRV |
 | Official name | 2 | Equasis; class register |
 | MMSI | 78 | Equasis; [IMO GISIS](https://gisis.imo.org) |
-| Owner (not listed per ship) | 227 | Equasis registered owner. Most of these ships are chartered, and leasing companies are not added |
+| Owner (not listed per ship) | 226 | Equasis registered owner. Most of these ships are chartered, and leasing companies are not added |
 
 **Needs a second source:** operator for 91 ships (EU MRV only), flag for 0 (EU MRV or Coast Guard only), size and build year for 2 (Coast Guard only). The same places apply.
 
 ### Ships to look up in a class register
 
-21 ships, grouped by the society in the [IACS vessels-in-class file](https://iacs.org.uk/membership/vessels-in-class) of 17 December 2026. Each group is in priority order: flag, then call sign, then the number of facts missing. Search by IMO number. A register will not settle operator or MMSI.
+20 ships, grouped by the society in the [IACS vessels-in-class file](https://iacs.org.uk/membership/vessels-in-class) of 17 December 2026. Each group is in priority order: flag, then call sign, then the number of facts missing. Search by IMO number. A register will not settle operator or MMSI.
 
 #### Lloyd's Register (18)
 
@@ -111,15 +111,14 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 
 | Ship | IMO | Missing | Second source for | Also classed with |
 |---|---|---|---|---|
-| CMA CGM Lorenzaccio | 1021104 | build date, yard no., builder, home port | – | – |
+| CMA CGM Lorenzaccio | 1021104 | yard no., builder, home port | – | – |
 
-#### Not listed by IACS (2)
+#### Not listed by IACS (1)
 
 Equasis names the class
 
 | Ship | IMO | Missing | Second source for | Also classed with |
 |---|---|---|---|---|
-| CMA CGM Tanger | 9259836 | operator, build date, yard no., builder | – | – |
 | CMA CGM Lyra | 9410806 | yard no. | – | – |
 
 ### Ships that need another source
