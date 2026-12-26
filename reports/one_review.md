@@ -11,8 +11,8 @@
 ## Older names left as they are
 MOL Charisma and Courage have dated names in mixed case ("Mol Charisma", "Apl France", "Mol Comfort", "Apl Poland") that this review did not write.
 
-## Batch 5 (`next_quickstatements.txt`)
-226 lines on 105 ships. It passes lint and preview, with no failing lines.
+## Batch 5: operators added (ran)
+226 lines on 105 ships ran as batch [92271](https://qs-dev.toolforge.org/batch/92271/), and all are on Wikidata.
 
 13 ships have a charter source:
 
@@ -34,9 +34,11 @@ Only the operator is added. Flags, names and other details on the newly added sh
 - 11 ships had no item and are created: ACX Pearl, Bright Fuji, Bright Sakura, Erasmus Future, Greenhouse, Irenes Rally, Ithaca, Phoebe, Sinar Sumatera, Wan Hai 331 and Xiamen.
 - RDO Ace and Zenith, Zephyr and Zeus Lumos already name ONE, so nothing is added.
 
-These will also keep another current operator, so they will appear in two fleets or name a ship manager too:
+These also keep another current operator, so they appear in two fleets or name a ship manager too:
 - Another line: Argus (Yang Ming), Cape Ferrol (MSC), and HMM Goodwill, HMM Integral, Lorraine, Marina One and Seabreeze (HMM).
 - A ship manager or other company: BF Giant (Ahrenkiel), Conti Contessa, Cortesia and Crystal (CPO), Daphne and Rita (Döhle), HSL Nike (Zeaborn).
+
+**Older data these ships carry, not changed:** the label and official name disagree on Cap Melville ("Spil Ningshi"), Cinti Cortesia ("Lt Cortesia"), Alsterdijk ("Esperance") and IMO 9448669 ("Marielyst"). Navios Domino has two flags with no end date.
 
 ## Judgement calls
 - ABS: registered (ITC) tonnages and the active-freeboard deadweight are used. Draught is left out, since ABS gives design (13.5 m) and scantling (16.9 m) figures and no summer draught. ABS's design TEU differs from ONE's and is not used. An unsourced 399.99 m length on ONE Inspiration is removed for ABS's 399.95 m.
@@ -153,9 +155,9 @@ The DNV register was already read by script, so send the [Equasis](https://www.e
 | ONE Resolution | 9952763 |  | flag |
 | Seaspan Belief | 9713351 |  | GT |
 
-## Ships needing a charter source before they can be added (96)
+## Ships still needing a charter source (96)
 
-ONE lists these, but their names do not show that ONE operates them. A charter disclosure naming ONE would settle each. Splash247 or company releases may report fixtures.
+ONE lists these. Most now name ONE as operator from that list; a charter disclosure naming ONE would be a better source for each. Splash247 or company releases may report fixtures.
 
 **HMM and Hyundai** (8). HMM's fleet page: Hmm Goodwill (9347607), Hmm Integral (9347592), Hyundai Earth (9725110), Hyundai Jupiter (9725134), Hyundai Mars (9725122), Hyundai Neptune (9725158), Hyundai Pluto (9725160), Hyundai Saturn (9725146).
 
