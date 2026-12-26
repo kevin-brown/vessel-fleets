@@ -6,7 +6,7 @@
 
 `data/wikidata/zim.csv`, merged from `main`, lists 46 ships: 45 ZIM ships and Four Star.
 
-On all 45, the English label, official name, current flag and ZIM operator statement agree with each other and with the sources.
+On the 45 ships of the first review, the English label, official name, current flag and ZIM operator statement agree with each other and with the sources.
 
 ## Follow-up batch
 
@@ -16,7 +16,7 @@ It corrected old names in Norwegian, German and Papiamento and four home ports, 
 
 ## Missing information
 
-As Wikidata stands now. "No reference" means Wikidata has a value that I could not match to a source.
+As Wikidata stood after batch 91690; the ten ships of the second batch are not in this table. "No reference" means Wikidata has a value that I could not match to a source.
 
 | Ship | IMO | Missing | No reference |
 |---|---|---|---|
@@ -187,7 +187,7 @@ The Korean Register also shows ZIM as manager of Antwerp and San Diego. Like EU 
 
 ## Second batch: ten more ships
 
-`reports/next_quickstatements.txt` adds ZIM as operator of ten ships, with names, flags and particulars. Three of them are new items.
+[Batch 92382](https://qs-dev.toolforge.org/batch/92382/) ran in full on 26 December: all 182 commands are on Wikidata. It added ZIM as operator of ten ships, with names, flags and particulars. Three are new items: ZIM Falcon (Q143128035), Danube (Q143128037) and Ganges (Q143128038).
 
 | Ships | Evidence that ZIM charters them |
 |---|---|
@@ -213,7 +213,7 @@ The Korean Register also shows ZIM as manager of Antwerp and San Diego. Like EU 
 
 ## Not covered
 
-ZIM reported about 112 container ships and 13 car carriers in its Q3 2026 results. Wikidata has 45, plus Four Star, which is listed in error; the second batch brings that to 55. The car carriers are not identified.
+ZIM reported about 112 container ships and 13 car carriers in its Q3 2026 results. Wikidata had 45, plus Four Star, which is listed in error; the second batch brought that to 55. The car carriers are not identified.
 
 ### Where to identify them
 
