@@ -4,12 +4,13 @@ Batches 91461, 91688 and 92298 ran and verified. `data/wikidata/hapag_lloyd.csv`
 
 The company says it had 301 container ships on 30 September 2026. Its pages name 282.
 
-## Next batch: `next_quickstatements.txt` (155 lines)
+## Next batch: `next_quickstatements.txt` (172 lines)
 
 - Creates Humboldt Express (IMO 9938444) and Iquique Express (9938456).
 - Adds Hapag-Lloyd as operator of Düsseldorf Express (9143556), with its new MMSI and owner.
 - Adds DNV register particulars to DNV-classed ships that lacked them.
 - Adds RINA register particulars (your screenshots and links) to Little Concert, Marti Link, Colombia Express, Costa Rica Express, Nicaragua Express, Panama Express and Czech, and replaces the old home ports of Marti Link and Czech.
+- Adds Korean Register particulars (your screenshots) to Long Beach, Santa Marta and Puerto Limon Express, and replaces their old home ports. Long Beach Express cites the register's search page, as its own page address is not known.
 
 After it runs, the list should have 282 ships: every name on the fleet pages.
 
@@ -31,7 +32,7 @@ Name and flag history (https://www.equasis.org) would date the renames and refla
 
 Class societies come from the IACS "Vessels in Class" file of 17 December 2026 (https://iacs.org.uk/membership/vessels-in-class), which covers all 282 ships. "Missing" means not yet on Wikidata. Each table is in priority order: most fields missing first, with builder, deadweight and gross tonnage ahead of beam.
 
-**94 ships need a pull from a register other than DNV.** The IACS search links each society's register.
+**91 ships need a pull from a register other than DNV.** The IACS search links each society's register.
 
 ### Lloyd's Register (44)
 
@@ -143,14 +144,6 @@ Class societies come from the IACS "Vessels in Class" file of 17 December 2026 (
 | Port Kelang Express | 9294874 | beam |
 | Savannah | 9250971 | beam |
 | Seattle Express | 9348687 | beam |
-
-### Korean Register (3)
-
-| Ship | IMO | Missing |
-|---|---|---|
-| Long Beach Express | 9348675 | DWT, beam |
-| Santa Marta Express | 9446104 | DWT, beam |
-| Puerto Limon Express | 9434943 | beam |
 
 ### DNV
 
