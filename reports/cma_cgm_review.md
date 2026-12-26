@@ -4,7 +4,7 @@ Scope is the spider's: CMA CGM, APL and Mercosul Line.
 
 ## The batch: `next_quickstatements.txt`
 
-1433 commands:
+1456 commands:
 
 - **123 existing ships** get CMA CGM as operator.
 - **31 new items** are created for ships with no Wikidata item found by IMO number or name.
@@ -15,7 +15,7 @@ Scope is the spider's: CMA CGM, APL and Mercosul Line.
 
 The preview changes the current flag of 45 existing ships and gives 17 ships a first one.
 
-**Sources:** 1071 lines carry a reference. The rest create items, set labels, aliases and descriptions, or remove statements.
+**Sources:** 1083 lines carry a reference. The rest create items, set labels, aliases and descriptions, or remove statements.
 
 Lint passes with no errors. The preview shows no failing lines. It does report four items with two flags and no end date, which is expected from the rule below. It ran against item copies taken earlier on 25 December; a query showed none of the cached items had changed since.
 
@@ -99,9 +99,9 @@ Sources are the DNV Vessel Register (class society), US Coast Guard PSIX and EU 
 | Draught | 18 | not counted |
 | Gross tonnage | 10 | 32 |
 | Builder | 10 | 55 |
-| MMSI | 34 | 108 |
+| MMSI | 36 | 106 |
 
-- **MMSI:** 34 from the ITU register (MARS). It refused further requests (HTTP 403) several times, so the rest are in [Ships to look up on ITU](#ships-to-look-up-on-itu). Records for APL Saipan (US, 2022) and CMA CGM Aquila (UK, 2018) are left out: both ships are now under the Malta flag, so those numbers are probably obsolete.
+- **MMSI:** 36 from the ITU register (MARS). It refused further requests (HTTP 403) several times, so the rest are in [Ships to look up on ITU](#ships-to-look-up-on-itu). Records for APL Saipan (US, 2022) and CMA CGM Aquila (UK, 2018) are left out: both ships are now under the Malta flag, so those numbers are probably obsolete.
 - **Container capacity (TEU)** was not found in these sources and is not filled.
 - **Owner:** single-ship and leasing companies are not added.
 - **Bureau Veritas** was not used: its search needs a key from its own web page. Its ships rely on the Coast Guard and EU records.
@@ -132,13 +132,13 @@ A sensible next batch is the chartered ships, starting with Seaspan, Costamare, 
 
 ## Gaps ship by ship
 
-178 of the 208 ships are missing something, rest on a weak single source, or both.
+177 of the 208 ships are missing something, rest on a weak single source, or both.
 
 ### Where to look
 
 | Gap | Ships missing it | Possible sources | Access |
 |---|---|---|---|
-| MMSI | 108 | [Equasis](https://www.equasis.org), [IMO GISIS](https://gisis.imo.org), [ITU MARS](https://www.itu.int/mmsapp/ShipStation/list) | Equasis and GISIS need your login. Search MARS in your browser, by call sign |
+| MMSI | 106 | [Equasis](https://www.equasis.org), [IMO GISIS](https://gisis.imo.org), [ITU MARS](https://www.itu.int/mmsapp/ShipStation/list) | Equasis and GISIS need your login. Search MARS in your browser, by call sign |
 | Call sign | 32 | Equasis, ITU MARS, the ship's class register | As above |
 | Owner | 140 | Equasis registered owner, CMA CGM releases | Login. Leave out single-ship and leasing companies |
 | Build date, size, tonnage | 16 build date, 82 beam, 19 length, 32 tonnage | [Bureau Veritas](https://marine-offshore.bureauveritas.com/bv-fleet), [Lloyd's Register](https://www.lr.org), [ABS](https://ww2.eagle.org), [ClassNK](https://www.classnk.or.jp), [RINA](https://www.rina.org); Equasis names the class society | Mostly browser search |
@@ -300,8 +300,7 @@ Ships where DNV names a CMA CGM company as owner or manager are not listed for o
 | CMA CGM Zheng He | 9706906 | Q21657725 | beam | – | neither |
 | CMA Cgm Pegasus | 9399210 | Q85980835 | MMSI, owner, yard no. | operator, size or build year | USCG |
 | CPO Jacksonville | 9445576 | Q84262071 | MMSI, owner, beam, official name | operator | DNV |
-| Cap Pasley | 9344655 | Q84261227 | MMSI, official name | – | DNV |
-| Cartagena Trader | 9436422 | Q83652490 | MMSI, builder, official name | – | DNV |
+| Cartagena Trader | 9436422 | Q83652490 | builder | – | DNV |
 | Cma Cgm Africa Four | 9451965 | Q105767961 | owner | operator, size or build year | USCG |
 | Cma Cgm Africa One | 9451915 | Q105767960 | owner, beam | operator | neither |
 | Cma Cgm Dalila | 9450624 | Q105767912 | owner, yard no., builder | operator, size or build year | USCG |
@@ -384,16 +383,14 @@ The batch brings 36 of the 57 flags that looked out of date into line. A tracker
 
 ## Ships to look up on ITU
 
-123 ships would gain something from the ITU register (MARS). Each link opens the search page. A ship's own page has an address (`mmsapp.itu.int/mmsapp/shipstation/one/…`), but its number is ITU's own and I cannot work it out, so send that address with any screenshot and it becomes the reference. Paste the call sign there. Where two are shown, the sources differ, so try both. If none is shown or nothing is found, search by the name, then the old name.
+121 ships would gain something from the ITU register (MARS). Each link opens the search page. A ship's own page has an address (`mmsapp.itu.int/mmsapp/shipstation/one/…`), but its number is ITU's own and I cannot work it out, so send that address with any screenshot and it becomes the reference. Paste the call sign there. Where two are shown, the sources differ, so try both. If none is shown or nothing is found, search by the name, then the old name.
 
 - **Check the match:** the name or IMO number should agree. The "ship ID" column is often a national number, not the IMO number.
 - **Check the date:** an old record can carry an earlier flag and MMSI.
-- **Already checked, so not listed:** 15 ships. This includes some whose flag or name is still unsettled above, where ITU alone will not decide it, and APL Saipan and CMA CGM Aquila, whose ITU records are old.
+- **Already checked, so not listed:** 17 ships. This includes some whose flag or name is still unsettled above, where ITU alone will not decide it, and APL Saipan and CMA CGM Aquila, whose ITU records are old.
 
 | Ship | IMO | Call sign | What it would settle | ITU |
 |---|---|---|---|---|
-| CMA CGM AMBARLI (was Cartagena Trader) | 9436422 | 9HA3788 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
-| CMA CGM BALBOA (was Cap Pasley) | 9344655 | 9HA5511, A8NQ6 | MMSI | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
 | CMA CGM BARRACUDA | 9322475 | ICDK | current flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
 | CMA CGM Butterfly | 9365790 | C6HB6, DFPI2 | current official name | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |
 | CMA CGM Cape Cod | 9938133 | – | MMSI, call sign, second source for flag | [MARS search](https://www.itu.int/mmsapp/ShipStation/list) |

@@ -1045,6 +1045,29 @@ Q83631960|Lfr|"CMA CGM Aliaga"
 Q83631960|Llv|"CMA CGM Aliaga"
 Q83631960|Lnl|"CMA CGM Aliaga"
 Q83631960|Lpt|"CMA CGM Aliaga"
+Q83652490|P8047|Q233|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1457904"|S1476|en:"ITU MARS ship station: CMA CGM AMBARLI, call sign 9HA3788"|S813|+2026-12-26T00:00:00Z/11
+Q83652490|P2317|"9HA3788"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1457904"|S1476|en:"ITU MARS ship station: CMA CGM AMBARLI, call sign 9HA3788"|S813|+2026-12-26T00:00:00Z/11
+Q83652490|P587|"256019000"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1457904"|S1476|en:"ITU MARS ship station: CMA CGM AMBARLI, call sign 9HA3788"|S813|+2026-12-26T00:00:00Z/11
+Q83652490|P1093|35991|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1457904"|S1476|en:"ITU MARS ship station: CMA CGM AMBARLI, call sign 9HA3788"|S813|+2026-12-26T00:00:00Z/11
+Q83652490|P127|Q1023867|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1457904"|S1476|en:"ITU MARS ship station: CMA CGM AMBARLI, call sign 9HA3788"|S813|+2026-12-26T00:00:00Z/11
+Q83652490|P1448|en:"CMA CGM Ambarli"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1457904"|S1476|en:"ITU MARS ship station: CMA CGM AMBARLI, call sign 9HA3788"|S813|+2026-12-26T00:00:00Z/11
+Q83652490|Lde|"CMA CGM Ambarli"
+Q83652490|Len|"CMA CGM Ambarli"
+Q83652490|Aen|"Cartagena Trader"
+Q83652490|Lnb|"CMA CGM Ambarli"
+Q83652490|Anb|"Cartagena Trader"
+Q84261227|P8047|Q233|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1476491"|S1476|en:"ITU MARS ship station: CMA CGM BALBOA, call sign 9HA5511"|S813|+2026-12-26T00:00:00Z/11
+Q84261227|P2317|"9HA5511"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1476491"|S1476|en:"ITU MARS ship station: CMA CGM BALBOA, call sign 9HA5511"|S813|+2026-12-26T00:00:00Z/11
+Q84261227|P587|"229528000"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1476491"|S1476|en:"ITU MARS ship station: CMA CGM BALBOA, call sign 9HA5511"|S813|+2026-12-26T00:00:00Z/11
+Q84261227|P1093|22914|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1476491"|S1476|en:"ITU MARS ship station: CMA CGM BALBOA, call sign 9HA5511"|S813|+2026-12-26T00:00:00Z/11
+Q84261227|P127|Q1023867|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1476491"|S1476|en:"ITU MARS ship station: CMA CGM BALBOA, call sign 9HA5511"|S813|+2026-12-26T00:00:00Z/11
+Q84261227|P1448|en:"CMA CGM Balboa"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1476491"|S1476|en:"ITU MARS ship station: CMA CGM BALBOA, call sign 9HA5511"|S813|+2026-12-26T00:00:00Z/11
+Q84261227|Len|"CMA CGM Balboa"
+Q84261227|Aen|"Cap Pasley"
+Q84261227|Lnb|"CMA CGM Balboa"
+Q84261227|Anb|"Cap Pasley"
+Q84261227|Lpap|"CMA CGM Balboa"
+Q84261227|Apap|"Cap Pasley"
 CREATE
 LAST|Len|"APL Saipan"
 LAST|Den|"container ship"
