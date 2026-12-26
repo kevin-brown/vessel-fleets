@@ -1178,6 +1178,16 @@ Q104035593|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|e
 Q104035593|P2317|"9HA4048"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM COLUMBIA, call sign 9HA4048 (updated 3 February 2026)"|S577|+2026-02-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q104035593|P587|"256968000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM COLUMBIA, call sign 9HA4048 (updated 3 February 2026)"|S577|+2026-02-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q104035593|P1448|en:"CMA CGM Columbia"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM COLUMBIA, call sign 9HA4048 (updated 3 February 2026)"|S577|+2026-02-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q104035593|P137|Q1023867|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=15J0152"|S1476|en:"CCS ship registration details: CMA CGM Columbia (IMO 9722663), class number 15J0152"|S813|+2026-12-26T00:00:00Z/11
+Q104035593|P8047|Q233|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=15J0152"|S1476|en:"CCS ship registration details: CMA CGM Columbia (IMO 9722663), class number 15J0152"|S813|+2026-12-26T00:00:00Z/11
+Q104035593|P532|Q23800|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=15J0152"|S1476|en:"CCS ship registration details: CMA CGM Columbia (IMO 9722663), class number 15J0152"|S813|+2026-12-26T00:00:00Z/11
+Q104035593|P2317|"9HA4048"|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=15J0152"|S1476|en:"CCS ship registration details: CMA CGM Columbia (IMO 9722663), class number 15J0152"|S813|+2026-12-26T00:00:00Z/11
+Q104035593|P571|+2015-09-24T00:00:00Z/11|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=15J0152"|S1476|en:"CCS ship registration details: CMA CGM Columbia (IMO 9722663), class number 15J0152"|S813|+2026-12-26T00:00:00Z/11
+Q104035593|P2043|299.9U11573|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=15J0152"|S1476|en:"CCS ship registration details: CMA CGM Columbia (IMO 9722663), class number 15J0152"|S813|+2026-12-26T00:00:00Z/11
+Q104035593|P2261|48.2U11573|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=15J0152"|S1476|en:"CCS ship registration details: CMA CGM Columbia (IMO 9722663), class number 15J0152"|S813|+2026-12-26T00:00:00Z/11
+Q104035593|P2262|12.5U11573|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=15J0152"|S1476|en:"CCS ship registration details: CMA CGM Columbia (IMO 9722663), class number 15J0152"|S813|+2026-12-26T00:00:00Z/11
+Q104035593|P1093|95680|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=15J0152"|S1476|en:"CCS ship registration details: CMA CGM Columbia (IMO 9722663), class number 15J0152"|S813|+2026-12-26T00:00:00Z/11
+Q104035593|P176|Q489243|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=15J0152"|S1476|en:"CCS ship registration details: CMA CGM Columbia (IMO 9722663), class number 15J0152"|S813|+2026-12-26T00:00:00Z/11
 Q84264160|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM CARL ANTOINE, call sign 9HA4484 (updated 3 October 2022)"|S577|+2022-10-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q84264160|P2317|"9HA4484"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM CARL ANTOINE, call sign 9HA4484 (updated 3 October 2022)"|S577|+2022-10-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q84264160|P587|"248030000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM CARL ANTOINE, call sign 9HA4484 (updated 3 October 2022)"|S577|+2022-10-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
@@ -1550,6 +1560,16 @@ Q83492904|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en
 Q83492904|P2317|"9HA4133"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM NIAGARA, call sign 9HA4133 (updated 2 November 2026)"|S577|+2026-11-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q83492904|P587|"249168000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM NIAGARA, call sign 9HA4133 (updated 2 November 2026)"|S577|+2026-11-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q83492904|P1448|mul:"CMA CGM Niagara"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM NIAGARA, call sign 9HA4133 (updated 2 November 2026)"|S577|+2026-11-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q83492904|P137|Q1023867|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=15C0169"|S1476|en:"CCS ship registration details: CMA CGM Niagara (IMO 9722675), class number 15C0169"|S813|+2026-12-26T00:00:00Z/11
+Q83492904|P8047|Q233|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=15C0169"|S1476|en:"CCS ship registration details: CMA CGM Niagara (IMO 9722675), class number 15C0169"|S813|+2026-12-26T00:00:00Z/11
+Q83492904|P532|Q23800|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=15C0169"|S1476|en:"CCS ship registration details: CMA CGM Niagara (IMO 9722675), class number 15C0169"|S813|+2026-12-26T00:00:00Z/11
+Q83492904|P2317|"9HA4133"|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=15C0169"|S1476|en:"CCS ship registration details: CMA CGM Niagara (IMO 9722675), class number 15C0169"|S813|+2026-12-26T00:00:00Z/11
+Q83492904|P571|+2015-11-10T00:00:00Z/11|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=15C0169"|S1476|en:"CCS ship registration details: CMA CGM Niagara (IMO 9722675), class number 15C0169"|S813|+2026-12-26T00:00:00Z/11
+Q83492904|P2043|299.9U11573|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=15C0169"|S1476|en:"CCS ship registration details: CMA CGM Niagara (IMO 9722675), class number 15C0169"|S813|+2026-12-26T00:00:00Z/11
+Q83492904|P2261|48.2U11573|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=15C0169"|S1476|en:"CCS ship registration details: CMA CGM Niagara (IMO 9722675), class number 15C0169"|S813|+2026-12-26T00:00:00Z/11
+Q83492904|P2262|12.5U11573|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=15C0169"|S1476|en:"CCS ship registration details: CMA CGM Niagara (IMO 9722675), class number 15C0169"|S813|+2026-12-26T00:00:00Z/11
+Q83492904|P1093|95680|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=15C0169"|S1476|en:"CCS ship registration details: CMA CGM Niagara (IMO 9722675), class number 15C0169"|S813|+2026-12-26T00:00:00Z/11
+Q83492904|P176|Q489243|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=15C0169"|S1476|en:"CCS ship registration details: CMA CGM Niagara (IMO 9722675), class number 15C0169"|S813|+2026-12-26T00:00:00Z/11
 Q84264158|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM RODOLPHE, call sign 9HA4412 (updated 2 November 2017)"|S577|+2017-11-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q84264158|P2317|"9HA4412"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM RODOLPHE, call sign 9HA4412 (updated 2 November 2017)"|S577|+2017-11-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q84264158|P587|"249877000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM RODOLPHE, call sign 9HA4412 (updated 2 November 2017)"|S577|+2017-11-02T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
@@ -1602,10 +1622,34 @@ Q104379690|P8047|Q142|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|e
 Q104379690|P2317|"FMMY"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM LOUVRE, call sign FMMY (updated 12 July 2022)"|S577|+2022-07-12T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q104379690|P587|"228394900"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM LOUVRE, call sign FMMY (updated 12 July 2022)"|S577|+2022-07-12T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q104379690|P1448|en:"CMA CGM Louvre"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM LOUVRE, call sign FMMY (updated 12 July 2022)"|S577|+2022-07-12T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q104379690$363549BA-A641-4FEC-8B6C-7DF2478D23F1
+-STATEMENT|Q104379690$30522DF6-18E2-49F2-975F-7521417F6153
+Q104379690|P137|Q1023867|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=20Q0413"|S1476|en:"CCS ship registration details: CMA CGM Louvre (IMO 9839143), class number 20Q0413"|S813|+2026-12-26T00:00:00Z/11
+Q104379690|P8047|Q142|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=20Q0413"|S1476|en:"CCS ship registration details: CMA CGM Louvre (IMO 9839143), class number 20Q0413"|S813|+2026-12-26T00:00:00Z/11
+Q104379690|P532|Q23482|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=20Q0413"|S1476|en:"CCS ship registration details: CMA CGM Louvre (IMO 9839143), class number 20Q0413"|S813|+2026-12-26T00:00:00Z/11
+Q104379690|P2317|"FMMY"|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=20Q0413"|S1476|en:"CCS ship registration details: CMA CGM Louvre (IMO 9839143), class number 20Q0413"|S813|+2026-12-26T00:00:00Z/11
+Q104379690|P571|+2020-12-22T00:00:00Z/11|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=20Q0413"|S1476|en:"CCS ship registration details: CMA CGM Louvre (IMO 9839143), class number 20Q0413"|S813|+2026-12-26T00:00:00Z/11
+Q104379690|P2043|399.9U11573|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=20Q0413"|S1476|en:"CCS ship registration details: CMA CGM Louvre (IMO 9839143), class number 20Q0413"|S813|+2026-12-26T00:00:00Z/11
+Q104379690|P2261|61.3U11573|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=20Q0413"|S1476|en:"CCS ship registration details: CMA CGM Louvre (IMO 9839143), class number 20Q0413"|S813|+2026-12-26T00:00:00Z/11
+Q104379690|P2262|14.5U11573|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=20Q0413"|S1476|en:"CCS ship registration details: CMA CGM Louvre (IMO 9839143), class number 20Q0413"|S813|+2026-12-26T00:00:00Z/11
+Q104379690|P1093|236583|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=20Q0413"|S1476|en:"CCS ship registration details: CMA CGM Louvre (IMO 9839143), class number 20Q0413"|S813|+2026-12-26T00:00:00Z/11
+Q104379690|P176|Q81472|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=20Q0413"|S1476|en:"CCS ship registration details: CMA CGM Louvre (IMO 9839143), class number 20Q0413"|S813|+2026-12-26T00:00:00Z/11
 Q104379692|P8047|Q142|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM MONTMARTRE, call sign FMNH (updated 23 June 2023)"|S577|+2023-06-23T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q104379692|P2317|"FMNH"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM MONTMARTRE, call sign FMNH (updated 23 June 2023)"|S577|+2023-06-23T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q104379692|P587|"228397700"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM MONTMARTRE, call sign FMNH (updated 23 June 2023)"|S577|+2023-06-23T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q104379692|P1448|en:"CMA CGM Montmartre"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM MONTMARTRE, call sign FMNH (updated 23 June 2023)"|S577|+2023-06-23T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q104379692$40EC0380-7CA1-4DEA-84CD-AE7F6651A363
+-STATEMENT|Q104379692$6F84172B-8DFF-46D6-8154-424B8E8D0121
+Q104379692|P137|Q1023867|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=21L0092"|S1476|en:"CCS ship registration details: CMA CGM Montmartre (IMO 9839155), class number 21L0092"|S813|+2026-12-26T00:00:00Z/11
+Q104379692|P8047|Q142|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=21L0092"|S1476|en:"CCS ship registration details: CMA CGM Montmartre (IMO 9839155), class number 21L0092"|S813|+2026-12-26T00:00:00Z/11
+Q104379692|P532|Q23482|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=21L0092"|S1476|en:"CCS ship registration details: CMA CGM Montmartre (IMO 9839155), class number 21L0092"|S813|+2026-12-26T00:00:00Z/11
+Q104379692|P2317|"FMNH"|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=21L0092"|S1476|en:"CCS ship registration details: CMA CGM Montmartre (IMO 9839155), class number 21L0092"|S813|+2026-12-26T00:00:00Z/11
+Q104379692|P571|+2021-03-18T00:00:00Z/11|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=21L0092"|S1476|en:"CCS ship registration details: CMA CGM Montmartre (IMO 9839155), class number 21L0092"|S813|+2026-12-26T00:00:00Z/11
+Q104379692|P2043|399.9U11573|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=21L0092"|S1476|en:"CCS ship registration details: CMA CGM Montmartre (IMO 9839155), class number 21L0092"|S813|+2026-12-26T00:00:00Z/11
+Q104379692|P2261|61.3U11573|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=21L0092"|S1476|en:"CCS ship registration details: CMA CGM Montmartre (IMO 9839155), class number 21L0092"|S813|+2026-12-26T00:00:00Z/11
+Q104379692|P2262|14.5U11573|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=21L0092"|S1476|en:"CCS ship registration details: CMA CGM Montmartre (IMO 9839155), class number 21L0092"|S813|+2026-12-26T00:00:00Z/11
+Q104379692|P1093|236583|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=21L0092"|S1476|en:"CCS ship registration details: CMA CGM Montmartre (IMO 9839155), class number 21L0092"|S813|+2026-12-26T00:00:00Z/11
+Q104379692|P176|Q81472|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=21L0092"|S1476|en:"CCS ship registration details: CMA CGM Montmartre (IMO 9839155), class number 21L0092"|S813|+2026-12-26T00:00:00Z/11
 Q103459981|P8047|Q142|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM JACQUES SAADE, call sign FLZE (updated 25 April 2024)"|S577|+2024-04-25T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q103459981|P2317|"FLZE"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM JACQUES SAADE, call sign FLZE (updated 25 April 2024)"|S577|+2024-04-25T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q103459981|P587|"228386700"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM JACQUES SAADE, call sign FLZE (updated 25 April 2024)"|S577|+2024-04-25T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
@@ -3811,6 +3855,16 @@ Q24939330|P1093|95680|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fl
 Q24939330|P729|+2016-03-10T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9722716/cma-cgm-jacques-junior"|S1476|en:"CMA CGM Group fleet: CMA CGM Jacques Junior"|S813|+2026-12-26T00:00:00Z/11
 Q24939330|P571|+2016-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9722716/cma-cgm-jacques-junior"|S1476|en:"CMA CGM Group fleet: CMA CGM Jacques Junior"|S813|+2026-12-26T00:00:00Z/11
 Q24939330|P176|Q489243|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9722716/cma-cgm-jacques-junior"|S1476|en:"CMA CGM Group fleet: CMA CGM Jacques Junior"|S813|+2026-12-26T00:00:00Z/11
+Q24939330|P137|Q1023867|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=16A0034"|S1476|en:"CCS ship registration details: CMA CGM Jacques Junior (IMO 9722716), class number 16A0034"|S813|+2026-12-26T00:00:00Z/11
+Q24939330|P8047|Q233|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=16A0034"|S1476|en:"CCS ship registration details: CMA CGM Jacques Junior (IMO 9722716), class number 16A0034"|S813|+2026-12-26T00:00:00Z/11
+Q24939330|P532|Q23800|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=16A0034"|S1476|en:"CCS ship registration details: CMA CGM Jacques Junior (IMO 9722716), class number 16A0034"|S813|+2026-12-26T00:00:00Z/11
+Q24939330|P2317|"9HA4198"|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=16A0034"|S1476|en:"CCS ship registration details: CMA CGM Jacques Junior (IMO 9722716), class number 16A0034"|S813|+2026-12-26T00:00:00Z/11
+Q24939330|P571|+2016-03-10T00:00:00Z/11|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=16A0034"|S1476|en:"CCS ship registration details: CMA CGM Jacques Junior (IMO 9722716), class number 16A0034"|S813|+2026-12-26T00:00:00Z/11
+Q24939330|P2043|299.9U11573|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=16A0034"|S1476|en:"CCS ship registration details: CMA CGM Jacques Junior (IMO 9722716), class number 16A0034"|S813|+2026-12-26T00:00:00Z/11
+Q24939330|P2261|48.2U11573|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=16A0034"|S1476|en:"CCS ship registration details: CMA CGM Jacques Junior (IMO 9722716), class number 16A0034"|S813|+2026-12-26T00:00:00Z/11
+Q24939330|P2262|12.5U11573|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=16A0034"|S1476|en:"CCS ship registration details: CMA CGM Jacques Junior (IMO 9722716), class number 16A0034"|S813|+2026-12-26T00:00:00Z/11
+Q24939330|P1093|95680|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=16A0034"|S1476|en:"CCS ship registration details: CMA CGM Jacques Junior (IMO 9722716), class number 16A0034"|S813|+2026-12-26T00:00:00Z/11
+Q24939330|P176|Q489243|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=16A0034"|S1476|en:"CCS ship registration details: CMA CGM Jacques Junior (IMO 9722716), class number 16A0034"|S813|+2026-12-26T00:00:00Z/11
 Q83631849|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9326770/cma-cgm-jamaica"|S1476|en:"CMA CGM Group fleet: CMA CGM Jamaica"|S813|+2026-12-26T00:00:00Z/11
 Q83631849|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9326770/cma-cgm-jamaica"|S1476|en:"CMA CGM Group fleet: CMA CGM Jamaica"|S813|+2026-12-26T00:00:00Z/11
 Q83631849|P2317|"9HA5225"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9326770/cma-cgm-jamaica"|S1476|en:"CMA CGM Group fleet: CMA CGM Jamaica"|S813|+2026-12-26T00:00:00Z/11
@@ -4369,6 +4423,17 @@ Q109061900|P2261|61.3U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-gla
 Q109061900|P1093|236583|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839167/cma-cgm-trocadero"|S1476|en:"CMA CGM Group fleet: CMA CGM Trocadero"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q109061900$5970c091-496c-08f3-1fbe-15bf1f9a8db2
 Q109061900|P729|+2021-05-26T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839167/cma-cgm-trocadero"|S1476|en:"CMA CGM Group fleet: CMA CGM Trocadero"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q109061900$F5C33D4B-DFA1-4E27-A073-CA4B5C049B21
+Q109061900|P137|Q1023867|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=21T0191"|S1476|en:"CCS ship registration details: CMA CGM Trocadero (IMO 9839167), class number 21T0191"|S813|+2026-12-26T00:00:00Z/11
+Q109061900|P8047|Q142|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=21T0191"|S1476|en:"CCS ship registration details: CMA CGM Trocadero (IMO 9839167), class number 21T0191"|S813|+2026-12-26T00:00:00Z/11
+Q109061900|P532|Q23482|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=21T0191"|S1476|en:"CCS ship registration details: CMA CGM Trocadero (IMO 9839167), class number 21T0191"|S813|+2026-12-26T00:00:00Z/11
+Q109061900|P2317|"FMOL"|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=21T0191"|S1476|en:"CCS ship registration details: CMA CGM Trocadero (IMO 9839167), class number 21T0191"|S813|+2026-12-26T00:00:00Z/11
+Q109061900|P571|+2021-05-26T00:00:00Z/11|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=21T0191"|S1476|en:"CCS ship registration details: CMA CGM Trocadero (IMO 9839167), class number 21T0191"|S813|+2026-12-26T00:00:00Z/11
+Q109061900|P2043|399.9U11573|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=21T0191"|S1476|en:"CCS ship registration details: CMA CGM Trocadero (IMO 9839167), class number 21T0191"|S813|+2026-12-26T00:00:00Z/11
+Q109061900|P2261|61.3U11573|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=21T0191"|S1476|en:"CCS ship registration details: CMA CGM Trocadero (IMO 9839167), class number 21T0191"|S813|+2026-12-26T00:00:00Z/11
+Q109061900|P2262|14.5U11573|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=21T0191"|S1476|en:"CCS ship registration details: CMA CGM Trocadero (IMO 9839167), class number 21T0191"|S813|+2026-12-26T00:00:00Z/11
+Q109061900|P1093|236583|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=21T0191"|S1476|en:"CCS ship registration details: CMA CGM Trocadero (IMO 9839167), class number 21T0191"|S813|+2026-12-26T00:00:00Z/11
+Q109061900|P176|Q81472|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=21T0191"|S1476|en:"CCS ship registration details: CMA CGM Trocadero (IMO 9839167), class number 21T0191"|S813|+2026-12-26T00:00:00Z/11
 Q134561444|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9961312/cma-cgm-tivoli"|S1476|en:"CMA CGM Group fleet: CMA CGM Tivoli"|S813|+2026-12-26T00:00:00Z/11
 Q134561444|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9961312/cma-cgm-tivoli"|S1476|en:"CMA CGM Group fleet: CMA CGM Tivoli"|S813|+2026-12-26T00:00:00Z/11
 Q134561444|P2317|"9HA6016"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9961312/cma-cgm-tivoli"|S1476|en:"CMA CGM Group fleet: CMA CGM Tivoli"|S813|+2026-12-26T00:00:00Z/11
@@ -4423,6 +4488,7 @@ Q110471341|P2261|61.3U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-gla
 Q110471341|P1093|236583|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839210/cma-cgm-sorbonne"|S1476|en:"CMA CGM Group fleet: CMA CGM Sorbonne"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q110471341$219f54b7-4097-f7b7-6862-7ed04b49f729
 Q110471341|P729|+2021-07-07T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839210/cma-cgm-sorbonne"|S1476|en:"CMA CGM Group fleet: CMA CGM Sorbonne"|S813|+2026-12-26T00:00:00Z/11
+Q110471341|P176|Q15411288|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839210/cma-cgm-sorbonne"|S1476|en:"CMA CGM Group fleet: CMA CGM Sorbonne"|S813|+2026-12-26T00:00:00Z/11
 Q110471341|P137|Q1023867|S854|"https://www.ccs.org.cn/ccswzen/internationalShipsList?columnid=201900002000000123&imono=9839210"|S1476|en:"CCS ship registration details: CMA CGM Sorbonne (IMO 9839210), class number 21E0270"|S813|+2026-12-26T00:00:00Z/11
 Q110471341|P8047|Q142|S854|"https://www.ccs.org.cn/ccswzen/internationalShipsList?columnid=201900002000000123&imono=9839210"|S1476|en:"CCS ship registration details: CMA CGM Sorbonne (IMO 9839210), class number 21E0270"|S813|+2026-12-26T00:00:00Z/11
 Q110471341|P532|Q23482|S854|"https://www.ccs.org.cn/ccswzen/internationalShipsList?columnid=201900002000000123&imono=9839210"|S1476|en:"CCS ship registration details: CMA CGM Sorbonne (IMO 9839210), class number 21E0270"|S813|+2026-12-26T00:00:00Z/11
@@ -4453,6 +4519,7 @@ Q141255687|P2043|366U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glan
 Q141255687|P2261|51U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9882499/cma-cgm-hermes"|S1476|en:"CMA CGM Group fleet: CMA CGM Hermes"|S813|+2026-12-26T00:00:00Z/11
 Q141255687|P1093|154995|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9882499/cma-cgm-hermes"|S1476|en:"CMA CGM Group fleet: CMA CGM Hermes"|S813|+2026-12-26T00:00:00Z/11
 Q141255687|P729|+2021-10-19T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9882499/cma-cgm-hermes"|S1476|en:"CMA CGM Group fleet: CMA CGM Hermes"|S813|+2026-12-26T00:00:00Z/11
+Q141255687|P176|Q15411288|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9882499/cma-cgm-hermes"|S1476|en:"CMA CGM Group fleet: CMA CGM Hermes"|S813|+2026-12-26T00:00:00Z/11
 Q96099060|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9261889/cma-cgm-fort-st-louis"|S1476|en:"CMA CGM Group fleet: CMA CGM Fort St Louis"|S813|+2026-12-26T00:00:00Z/11
 Q96099060|P8047|Q229|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9261889/cma-cgm-fort-st-louis"|S1476|en:"CMA CGM Group fleet: CMA CGM Fort St Louis"|S813|+2026-12-26T00:00:00Z/11
 Q96099060|P2317|"5BLP5"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9261889/cma-cgm-fort-st-louis"|S1476|en:"CMA CGM Group fleet: CMA CGM Fort St Louis"|S813|+2026-12-26T00:00:00Z/11
@@ -4561,6 +4628,7 @@ Q140701241|P2261|61.3U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-gla
 Q140701241|P1093|236583|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839208/cma-cgm-concorde"|S1476|en:"CMA CGM Group fleet: CMA CGM Concorde"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q140701241$ad401bc9-479a-03eb-86f8-81ae4ad31eb5
 Q140701241|P729|+2021-04-27T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839208/cma-cgm-concorde"|S1476|en:"CMA CGM Group fleet: CMA CGM Concorde"|S813|+2026-12-26T00:00:00Z/11
+Q140701241|P176|Q15411288|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839208/cma-cgm-concorde"|S1476|en:"CMA CGM Group fleet: CMA CGM Concorde"|S813|+2026-12-26T00:00:00Z/11
 Q140701241|P137|Q1023867|S854|"https://www.ccs.org.cn/ccswzen/internationalShipsList?columnid=201900002000000123&imono=9839208"|S1476|en:"CCS ship registration details: CMA CGM Concorde (IMO 9839208), class number 21H0135"|S813|+2026-12-26T00:00:00Z/11
 Q140701241|P8047|Q142|S854|"https://www.ccs.org.cn/ccswzen/internationalShipsList?columnid=201900002000000123&imono=9839208"|S1476|en:"CCS ship registration details: CMA CGM Concorde (IMO 9839208), class number 21H0135"|S813|+2026-12-26T00:00:00Z/11
 Q140701241|P532|Q23482|S854|"https://www.ccs.org.cn/ccswzen/internationalShipsList?columnid=201900002000000123&imono=9839208"|S1476|en:"CCS ship registration details: CMA CGM Concorde (IMO 9839208), class number 21H0135"|S813|+2026-12-26T00:00:00Z/11
@@ -4636,6 +4704,17 @@ Q104379694|P2261|61.3U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-gla
 Q104379694|P1093|236583|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839181/cma-cgm-palais-royal"|S1476|en:"CMA CGM Group fleet: CMA CGM Palais Royal"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q104379694$422826FB-C53B-4E52-8AE2-B2FDDF920DA4
 Q104379694|P729|+2020-11-27T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839181/cma-cgm-palais-royal"|S1476|en:"CMA CGM Group fleet: CMA CGM Palais Royal"|S813|+2026-12-26T00:00:00Z/11
+Q104379694|P176|Q15411288|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839181/cma-cgm-palais-royal"|S1476|en:"CMA CGM Group fleet: CMA CGM Palais Royal"|S813|+2026-12-26T00:00:00Z/11
+Q104379694|P137|Q1023867|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=20P0412"|S1476|en:"CCS ship registration details: CMA CGM Palais Royal (IMO 9839181), class number 20P0412"|S813|+2026-12-26T00:00:00Z/11
+Q104379694|P8047|Q142|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=20P0412"|S1476|en:"CCS ship registration details: CMA CGM Palais Royal (IMO 9839181), class number 20P0412"|S813|+2026-12-26T00:00:00Z/11
+Q104379694|P532|Q23482|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=20P0412"|S1476|en:"CCS ship registration details: CMA CGM Palais Royal (IMO 9839181), class number 20P0412"|S813|+2026-12-26T00:00:00Z/11
+Q104379694|P2317|"FMMT"|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=20P0412"|S1476|en:"CCS ship registration details: CMA CGM Palais Royal (IMO 9839181), class number 20P0412"|S813|+2026-12-26T00:00:00Z/11
+Q104379694|P571|+2020-11-27T00:00:00Z/11|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=20P0412"|S1476|en:"CCS ship registration details: CMA CGM Palais Royal (IMO 9839181), class number 20P0412"|S813|+2026-12-26T00:00:00Z/11
+Q104379694|P2043|399.9U11573|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=20P0412"|S1476|en:"CCS ship registration details: CMA CGM Palais Royal (IMO 9839181), class number 20P0412"|S813|+2026-12-26T00:00:00Z/11
+Q104379694|P2261|61.3U11573|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=20P0412"|S1476|en:"CCS ship registration details: CMA CGM Palais Royal (IMO 9839181), class number 20P0412"|S813|+2026-12-26T00:00:00Z/11
+Q104379694|P2262|14.5U11573|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=20P0412"|S1476|en:"CCS ship registration details: CMA CGM Palais Royal (IMO 9839181), class number 20P0412"|S813|+2026-12-26T00:00:00Z/11
+Q104379694|P1093|236583|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=20P0412"|S1476|en:"CCS ship registration details: CMA CGM Palais Royal (IMO 9839181), class number 20P0412"|S813|+2026-12-26T00:00:00Z/11
+Q104379694|P176|Q81472|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=20P0412"|S1476|en:"CCS ship registration details: CMA CGM Palais Royal (IMO 9839181), class number 20P0412"|S813|+2026-12-26T00:00:00Z/11
 Q108769779|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9690092/cma-cgm-orange"|S1476|en:"CMA CGM Group fleet: CMA CGM Orange"|S813|+2026-12-26T00:00:00Z/11
 Q108769779|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9690092/cma-cgm-orange"|S1476|en:"CMA CGM Group fleet: CMA CGM Orange"|S813|+2026-12-26T00:00:00Z/11
 Q108769779|P2317|"9HA6162"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9690092/cma-cgm-orange"|S1476|en:"CMA CGM Group fleet: CMA CGM Orange"|S813|+2026-12-26T00:00:00Z/11
@@ -4700,6 +4779,17 @@ Q103459981|P1093|236583|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/
 -STATEMENT|Q103459981$EEF5B34F-C7CE-4E4D-B516-5C21E4FC8090
 Q103459981|P729|+2020-09-22T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839179/cma-cgm-jacques-saad"|S1476|en:"CMA CGM Group fleet: CMA CGM Jacques Saade"|S813|+2026-12-26T00:00:00Z/11
 Q103459981|P571|+2020-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839179/cma-cgm-jacques-saad"|S1476|en:"CMA CGM Group fleet: CMA CGM Jacques Saade"|S813|+2026-12-26T00:00:00Z/11
+Q103459981|P176|Q15411288|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839179/cma-cgm-jacques-saad"|S1476|en:"CMA CGM Group fleet: CMA CGM Jacques Saade"|S813|+2026-12-26T00:00:00Z/11
+Q103459981|P137|Q1023867|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=20Y0283"|S1476|en:"CCS ship registration details: CMA CGM Jacques Saade (IMO 9839179), class number 20Y0283"|S813|+2026-12-26T00:00:00Z/11
+Q103459981|P8047|Q142|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=20Y0283"|S1476|en:"CCS ship registration details: CMA CGM Jacques Saade (IMO 9839179), class number 20Y0283"|S813|+2026-12-26T00:00:00Z/11
+Q103459981|P532|Q23482|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=20Y0283"|S1476|en:"CCS ship registration details: CMA CGM Jacques Saade (IMO 9839179), class number 20Y0283"|S813|+2026-12-26T00:00:00Z/11
+Q103459981|P2317|"FLZE"|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=20Y0283"|S1476|en:"CCS ship registration details: CMA CGM Jacques Saade (IMO 9839179), class number 20Y0283"|S813|+2026-12-26T00:00:00Z/11
+Q103459981|P571|+2020-09-22T00:00:00Z/11|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=20Y0283"|S1476|en:"CCS ship registration details: CMA CGM Jacques Saade (IMO 9839179), class number 20Y0283"|S813|+2026-12-26T00:00:00Z/11
+Q103459981|P2043|399.9U11573|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=20Y0283"|S1476|en:"CCS ship registration details: CMA CGM Jacques Saade (IMO 9839179), class number 20Y0283"|S813|+2026-12-26T00:00:00Z/11
+Q103459981|P2261|61.3U11573|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=20Y0283"|S1476|en:"CCS ship registration details: CMA CGM Jacques Saade (IMO 9839179), class number 20Y0283"|S813|+2026-12-26T00:00:00Z/11
+Q103459981|P2262|14.5U11573|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=20Y0283"|S1476|en:"CCS ship registration details: CMA CGM Jacques Saade (IMO 9839179), class number 20Y0283"|S813|+2026-12-26T00:00:00Z/11
+Q103459981|P1093|236583|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=20Y0283"|S1476|en:"CCS ship registration details: CMA CGM Jacques Saade (IMO 9839179), class number 20Y0283"|S813|+2026-12-26T00:00:00Z/11
+Q103459981|P176|Q81472|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=20Y0283"|S1476|en:"CCS ship registration details: CMA CGM Jacques Saade (IMO 9839179), class number 20Y0283"|S813|+2026-12-26T00:00:00Z/11
 Q104378617|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9810915/cma-cgm-green"|S1476|en:"CMA CGM Group fleet: CMA CGM Green"|S813|+2026-12-26T00:00:00Z/11
 Q104378617|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9810915/cma-cgm-green"|S1476|en:"CMA CGM Group fleet: CMA CGM Green"|S813|+2026-12-26T00:00:00Z/11
 Q104378617|P2317|"9HA6166"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9810915/cma-cgm-green"|S1476|en:"CMA CGM Group fleet: CMA CGM Green"|S813|+2026-12-26T00:00:00Z/11
@@ -4730,6 +4820,17 @@ Q104379696|P2261|61.3U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-gla
 Q104379696|P1093|236583|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839193/cma-cgm-rivoli"|S1476|en:"CMA CGM Group fleet: CMA CGM Rivoli"|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q104379696$3707E176-3232-4014-861A-A6D48481F1F4
 Q104379696|P729|+2021-01-20T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839193/cma-cgm-rivoli"|S1476|en:"CMA CGM Group fleet: CMA CGM Rivoli"|S813|+2026-12-26T00:00:00Z/11
+Q104379696|P176|Q15411288|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839193/cma-cgm-rivoli"|S1476|en:"CMA CGM Group fleet: CMA CGM Rivoli"|S813|+2026-12-26T00:00:00Z/11
+Q104379696|P137|Q1023867|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=21X0011"|S1476|en:"CCS ship registration details: CMA CGM Rivoli (IMO 9839193), class number 21X0011"|S813|+2026-12-26T00:00:00Z/11
+Q104379696|P8047|Q142|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=21X0011"|S1476|en:"CCS ship registration details: CMA CGM Rivoli (IMO 9839193), class number 21X0011"|S813|+2026-12-26T00:00:00Z/11
+Q104379696|P532|Q23482|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=21X0011"|S1476|en:"CCS ship registration details: CMA CGM Rivoli (IMO 9839193), class number 21X0011"|S813|+2026-12-26T00:00:00Z/11
+Q104379696|P2317|"FMNG"|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=21X0011"|S1476|en:"CCS ship registration details: CMA CGM Rivoli (IMO 9839193), class number 21X0011"|S813|+2026-12-26T00:00:00Z/11
+Q104379696|P571|+2021-01-20T00:00:00Z/11|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=21X0011"|S1476|en:"CCS ship registration details: CMA CGM Rivoli (IMO 9839193), class number 21X0011"|S813|+2026-12-26T00:00:00Z/11
+Q104379696|P2043|399.9U11573|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=21X0011"|S1476|en:"CCS ship registration details: CMA CGM Rivoli (IMO 9839193), class number 21X0011"|S813|+2026-12-26T00:00:00Z/11
+Q104379696|P2261|61.3U11573|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=21X0011"|S1476|en:"CCS ship registration details: CMA CGM Rivoli (IMO 9839193), class number 21X0011"|S813|+2026-12-26T00:00:00Z/11
+Q104379696|P2262|14.5U11573|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=21X0011"|S1476|en:"CCS ship registration details: CMA CGM Rivoli (IMO 9839193), class number 21X0011"|S813|+2026-12-26T00:00:00Z/11
+Q104379696|P1093|236583|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=21X0011"|S1476|en:"CCS ship registration details: CMA CGM Rivoli (IMO 9839193), class number 21X0011"|S813|+2026-12-26T00:00:00Z/11
+Q104379696|P176|Q81472|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=21X0011"|S1476|en:"CCS ship registration details: CMA CGM Rivoli (IMO 9839193), class number 21X0011"|S813|+2026-12-26T00:00:00Z/11
 Q52354045|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9280639/cma-cgm-rossini"|S1476|en:"CMA CGM Group fleet: CMA CGM Rossini"|S813|+2026-12-26T00:00:00Z/11
 Q52354045|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9280639/cma-cgm-rossini"|S1476|en:"CMA CGM Group fleet: CMA CGM Rossini"|S813|+2026-12-26T00:00:00Z/11
 Q52354045|P2317|"9HA5347"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9280639/cma-cgm-rossini"|S1476|en:"CMA CGM Group fleet: CMA CGM Rossini"|S813|+2026-12-26T00:00:00Z/11
@@ -4931,6 +5032,7 @@ LAST|P2043|366U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fle
 LAST|P2261|51U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9882487/cma-cgm-zephyr"|S1476|en:"CMA CGM Group fleet: CMA CGM Zephyr"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|154995|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9882487/cma-cgm-zephyr"|S1476|en:"CMA CGM Group fleet: CMA CGM Zephyr"|S813|+2026-12-26T00:00:00Z/11
 LAST|P729|+2021-08-27T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9882487/cma-cgm-zephyr"|S1476|en:"CMA CGM Group fleet: CMA CGM Zephyr"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q15411288|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9882487/cma-cgm-zephyr"|S1476|en:"CMA CGM Group fleet: CMA CGM Zephyr"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Osiris"
 LAST|Den|"container ship"
@@ -4954,6 +5056,7 @@ LAST|P2043|366U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fle
 LAST|P2261|51U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9882504/cma-cgm-osiris"|S1476|en:"CMA CGM Group fleet: CMA CGM Osiris"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|154995|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9882504/cma-cgm-osiris"|S1476|en:"CMA CGM Group fleet: CMA CGM Osiris"|S813|+2026-12-26T00:00:00Z/11
 LAST|P729|+2021-11-24T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9882504/cma-cgm-osiris"|S1476|en:"CMA CGM Group fleet: CMA CGM Osiris"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q15411288|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9882504/cma-cgm-osiris"|S1476|en:"CMA CGM Group fleet: CMA CGM Osiris"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Apollon"
 LAST|Den|"container ship"
@@ -4998,6 +5101,7 @@ LAST|P2043|366U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fle
 LAST|P2261|51U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9882528/cma-cgm-adonis"|S1476|en:"CMA CGM Group fleet: CMA CGM Adonis"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|154839|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9882528/cma-cgm-adonis"|S1476|en:"CMA CGM Group fleet: CMA CGM Adonis"|S813|+2026-12-26T00:00:00Z/11
 LAST|P729|+2022-03-04T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9882528/cma-cgm-adonis"|S1476|en:"CMA CGM Group fleet: CMA CGM Adonis"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q15411288|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9882528/cma-cgm-adonis"|S1476|en:"CMA CGM Group fleet: CMA CGM Adonis"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Kimberley"
 LAST|Den|"container ship"
@@ -5380,6 +5484,7 @@ LAST|P2043|399.9U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/f
 LAST|P2261|61.3U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9987213/cma-cgm-vendome"|S1476|en:"CMA CGM Group fleet: CMA CGM Vendome"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|237742|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9987213/cma-cgm-vendome"|S1476|en:"CMA CGM Group fleet: CMA CGM Vendome"|S813|+2026-12-26T00:00:00Z/11
 LAST|P729|+2025-12-12T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9987213/cma-cgm-vendome"|S1476|en:"CMA CGM Group fleet: CMA CGM Vendome"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q15411288|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9987213/cma-cgm-vendome"|S1476|en:"CMA CGM Group fleet: CMA CGM Vendome"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Iron"
 LAST|Den|"container ship"
@@ -5902,6 +6007,7 @@ LAST|P2043|336U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fle
 LAST|P2261|51U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938250/cma-cgm-buzios"|S1476|en:"CMA CGM Group fleet: CMA CGM Buzios"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|129503|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938250/cma-cgm-buzios"|S1476|en:"CMA CGM Group fleet: CMA CGM Buzios"|S813|+2026-12-26T00:00:00Z/11
 LAST|P729|+2024-02-02T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938250/cma-cgm-buzios"|S1476|en:"CMA CGM Group fleet: CMA CGM Buzios"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q15411288|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938250/cma-cgm-buzios"|S1476|en:"CMA CGM Group fleet: CMA CGM Buzios"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Boldness"
 LAST|Den|"container ship"
@@ -5961,6 +6067,7 @@ LAST|P2043|336U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fle
 LAST|P2261|51U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938286/cma-cgm-belem"|S1476|en:"CMA CGM Group fleet: CMA CGM Belem"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|129503|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938286/cma-cgm-belem"|S1476|en:"CMA CGM Group fleet: CMA CGM Belem"|S813|+2026-12-26T00:00:00Z/11
 LAST|P729|+2024-06-28T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938286/cma-cgm-belem"|S1476|en:"CMA CGM Group fleet: CMA CGM Belem"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q15411288|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938286/cma-cgm-belem"|S1476|en:"CMA CGM Group fleet: CMA CGM Belem"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Bali"
 LAST|Den|"container ship"
@@ -6015,6 +6122,7 @@ LAST|P2043|336U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fle
 LAST|P2261|51U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938248/cma-cgm-bahia"|S1476|en:"CMA CGM Group fleet: CMA CGM Bahia"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|129503|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938248/cma-cgm-bahia"|S1476|en:"CMA CGM Group fleet: CMA CGM Bahia"|S813|+2026-12-26T00:00:00Z/11
 LAST|P729|+2023-12-07T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938248/cma-cgm-bahia"|S1476|en:"CMA CGM Group fleet: CMA CGM Bahia"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q15411288|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938248/cma-cgm-bahia"|S1476|en:"CMA CGM Group fleet: CMA CGM Bahia"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Baalbeck"
 LAST|Den|"container ship"
@@ -6087,6 +6195,7 @@ LAST|P2043|336U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fle
 LAST|P2261|51U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938298/cma-cgm-amazonia"|S1476|en:"CMA CGM Group fleet: CMA CGM Amazonia"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|129503|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938298/cma-cgm-amazonia"|S1476|en:"CMA CGM Group fleet: CMA CGM Amazonia"|S813|+2026-12-26T00:00:00Z/11
 LAST|P729|+2024-08-23T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938298/cma-cgm-amazonia"|S1476|en:"CMA CGM Group fleet: CMA CGM Amazonia"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q15411288|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938298/cma-cgm-amazonia"|S1476|en:"CMA CGM Group fleet: CMA CGM Amazonia"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Almaviva"
 LAST|Den|"container ship"
@@ -6393,6 +6502,7 @@ LAST|P2043|336U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fle
 LAST|P2261|51U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938274/cma-cgm-sao-paulo"|S1476|en:"CMA CGM Group fleet: CMA CGM Sao Paulo"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|129503|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938274/cma-cgm-sao-paulo"|S1476|en:"CMA CGM Group fleet: CMA CGM Sao Paulo"|S813|+2026-12-26T00:00:00Z/11
 LAST|P729|+2024-05-23T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938274/cma-cgm-sao-paulo"|S1476|en:"CMA CGM Group fleet: CMA CGM Sao Paulo"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q15411288|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938274/cma-cgm-sao-paulo"|S1476|en:"CMA CGM Group fleet: CMA CGM Sao Paulo"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Rhone"
 LAST|Den|"container ship"
@@ -6556,6 +6666,7 @@ LAST|P2043|336U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fle
 LAST|P2261|51U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938262/cma-cgm-paraty"|S1476|en:"CMA CGM Group fleet: CMA CGM Paraty"|S813|+2026-12-26T00:00:00Z/11
 LAST|P1093|129503|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938262/cma-cgm-paraty"|S1476|en:"CMA CGM Group fleet: CMA CGM Paraty"|S813|+2026-12-26T00:00:00Z/11
 LAST|P729|+2024-04-09T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938262/cma-cgm-paraty"|S1476|en:"CMA CGM Group fleet: CMA CGM Paraty"|S813|+2026-12-26T00:00:00Z/11
+LAST|P176|Q15411288|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938262/cma-cgm-paraty"|S1476|en:"CMA CGM Group fleet: CMA CGM Paraty"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"CMA CGM Palmyre"
 LAST|Den|"container ship"
