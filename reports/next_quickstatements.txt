@@ -1358,6 +1358,16 @@ LAST|P1448|en:"President Bush"|S854|"https://www.maritime.dot.gov/sites/marad.do
 LAST|P1093|59052|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: President Bush (IMO 9938353)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 LAST|P571|+2024-00-00T00:00:00Z/9|S854|"https://www.maritime.dot.gov/sites/marad.dot.gov/files/2025-07/DS_USFlag-Fleet_2025_APRIL.pdf"|S1476|en:"MARAD United States-Flag Privately-Owned Merchant Fleet Report: President Bush (IMO 9938353)"|S577|+2025-04-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"367080000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9938353"|S1476|en:"VesselFinder: PRESIDENT BUSH (IMO 9938353)"|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT BUSH (IMO 9938353), register number 41507T"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"WPBU"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT BUSH (IMO 9938353), register number 41507T"|S813|+2026-12-26T00:00:00Z/11
+LAST|P571|+2024-07-22T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT BUSH (IMO 9938353), register number 41507T"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2043|255U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT BUSH (IMO 9938353), register number 41507T"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2261|40U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT BUSH (IMO 9938353), register number 41507T"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2262|14U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT BUSH (IMO 9938353), register number 41507T"|S813|+2026-12-26T00:00:00Z/11
+LAST|P1093|59052|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT BUSH (IMO 9938353), register number 41507T"|S813|+2026-12-26T00:00:00Z/11
+LAST|P617|"CV55H-4"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT BUSH (IMO 9938353), register number 41507T"|S813|+2026-12-26T00:00:00Z/11
+LAST|P532|Q174224|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT BUSH (IMO 9938353), register number 41507T"|S813|+2026-12-26T00:00:00Z/11
+LAST|Aen|"President HW Bush"
 CREATE
 LAST|Len|"President Grant"
 LAST|Den|"container ship"
@@ -1609,3 +1619,40 @@ Q143076170|P587|"249880000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vess
 Q52378797|P587|"710033550"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9418377"|S1476|en:"VesselFinder: CMA CGM VERACRUZ (IMO 9418377)"|S813|+2026-12-26T00:00:00Z/11
 Q143076167|P587|"256169000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9705081"|S1476|en:"VesselFinder: CMA CGM VOLGA (IMO 9705081)"|S813|+2026-12-26T00:00:00Z/11
 Q143076166|P587|"256852000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9952830"|S1476|en:"VesselFinder: CMA CGM WISDOM (IMO 9952830)"|S813|+2026-12-26T00:00:00Z/11
+Q143076230|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/43342"|S1476|en:"DNV Vessel Register: CMA CGM IGUACU (IMO 9859131)"|S813|+2026-12-26T00:00:00Z/11
+Q143076181|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/42791"|S1476|en:"DNV Vessel Register: CMA CGM SCANDOLA (IMO 9859129)"|S813|+2026-12-26T00:00:00Z/11
+Q83638035|P571|+2007-02-14T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/36729"|S1476|en:"DNV Vessel Register: APL ISLANDER (IMO 9360142)"|S813|+2026-12-26T00:00:00Z/11
+Q84261682|P176|Q8637936|S854|"https://vesselregister.dnv.com/vesselregister/details/G112918"|S1476|en:"DNV Vessel Register: APL OCEANIA (IMO 9436070)"|S813|+2026-12-26T00:00:00Z/11
+Q84261682|P571|+2010-05-27T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G112918"|S1476|en:"DNV Vessel Register: APL OCEANIA (IMO 9436070)"|S813|+2026-12-26T00:00:00Z/11
+Q84261710|P617|"SS1128"|S854|"https://vesselregister.dnv.com/vesselregister/details/G112958"|S1476|en:"DNV Vessel Register: CMA CGM DIAMOND (IMO 9405033)"|S813|+2026-12-26T00:00:00Z/11
+Q84261080|P176|Q142880597|S854|"https://vesselregister.dnv.com/vesselregister/details/G111776"|S1476|en:"DNV Vessel Register: CMA CGM ARICA (IMO 9395094)"|S813|+2026-12-26T00:00:00Z/11
+Q84261077|P176|Q142880597|S854|"https://vesselregister.dnv.com/vesselregister/details/G111773"|S1476|en:"DNV Vessel Register: CMA CGM CALLAO (IMO 9395068)"|S813|+2026-12-26T00:00:00Z/11
+Q84261635|P176|Q106351770|S854|"https://vesselregister.dnv.com/vesselregister/details/G112868"|S1476|en:"DNV Vessel Register: CMA CGM CEBU (IMO 9362736)"|S813|+2026-12-26T00:00:00Z/11
+Q141259410|P176|Q489251|S854|"https://vesselregister.dnv.com/vesselregister/details/45788"|S1476|en:"DNV Vessel Register: CMA CGM KRYPTON (IMO 9996733)"|S813|+2026-12-26T00:00:00Z/11
+Q83626683|P617|"2049"|S854|"https://vesselregister.dnv.com/vesselregister/details/G113592"|S1476|en:"DNV Vessel Register: CMA CGM  MANAUS (IMO 9434917)"|S813|+2026-12-26T00:00:00Z/11
+Q105765964|P176|Q11394144|S854|"https://vesselregister.dnv.com/vesselregister/details/44412"|S1476|en:"DNV Vessel Register: CMA CGM MONTREAL (IMO 9363417)"|S813|+2026-12-26T00:00:00Z/11
+Q83632381|P617|"2050"|S854|"https://vesselregister.dnv.com/vesselregister/details/G113593"|S1476|en:"DNV Vessel Register: CMA CGM VILA DO CONDE (IMO 9434929)"|S813|+2026-12-26T00:00:00Z/11
+Q83627197|P617|"2048"|S854|"https://vesselregister.dnv.com/vesselregister/details/G113591"|S1476|en:"DNV Vessel Register: CMA CGM VITORIA (IMO 9434905)"|S813|+2026-12-26T00:00:00Z/11
+Q84264270|P176|Q142880597|S854|"https://vesselregister.dnv.com/vesselregister/details/G118039"|S1476|en:"DNV Vessel Register: KUO LIN (IMO 9796511)"|S813|+2026-12-26T00:00:00Z/11
+Q84264267|P176|Q142880597|S854|"https://vesselregister.dnv.com/vesselregister/details/G118038"|S1476|en:"DNV Vessel Register: KUO LONG (IMO 9796509)"|S813|+2026-12-26T00:00:00Z/11
+Q137969868|P176|Q115168196|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM NOTRE DAME (IMO 1028035), register number 45158M"|S813|+2026-12-26T00:00:00Z/11
+Q143076108|P176|Q115168196|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM PANTHEON (IMO 1028047), register number 45159N"|S813|+2026-12-26T00:00:00Z/11
+Q143076036|P176|Q28721321|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM MOMBASA (IMO 9367815), register number 42297C"|S813|+2026-12-26T00:00:00Z/11
+Q104378566|P176|Q142880596|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM FORT DE FRANCE (IMO 9809825), register number 30257Q"|S813|+2026-12-26T00:00:00Z/11
+Q104378569|P176|Q142880596|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM FORT FLEUR D'EPEE (IMO 9809851), register number 30260T"|S813|+2026-12-26T00:00:00Z/11
+Q104378568|P176|Q142880596|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM FORT SAINT CHARLES (IMO 9809849), register number 30259S"|S813|+2026-12-26T00:00:00Z/11
+Q104378567|P176|Q142880596|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM FORT ROYAL (IMO 9809837), register number 30258R"|S813|+2026-12-26T00:00:00Z/11
+Q1023858|P8047|Q233|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CHRISTOPHE COLOMB (IMO 9453559), register number 14111Q"|S813|+2026-12-26T00:00:00Z/11
+Q1023858|P2317|"9HA5397"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CHRISTOPHE COLOMB (IMO 9453559), register number 14111Q"|S813|+2026-12-26T00:00:00Z/11
+Q1023858|P571|+2009-11-10T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CHRISTOPHE COLOMB (IMO 9453559), register number 14111Q"|S813|+2026-12-26T00:00:00Z/11
+Q1023858|P2043|365.5U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CHRISTOPHE COLOMB (IMO 9453559), register number 14111Q"|S813|+2026-12-26T00:00:00Z/11
+Q1023858|P2261|51.2U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CHRISTOPHE COLOMB (IMO 9453559), register number 14111Q"|S813|+2026-12-26T00:00:00Z/11
+Q1023858|P2262|16U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CHRISTOPHE COLOMB (IMO 9453559), register number 14111Q"|S813|+2026-12-26T00:00:00Z/11
+Q1023858|P1093|151446|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CHRISTOPHE COLOMB (IMO 9453559), register number 14111Q"|S813|+2026-12-26T00:00:00Z/11
+Q1023858|P617|"4156"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CHRISTOPHE COLOMB (IMO 9453559), register number 14111Q"|S813|+2026-12-26T00:00:00Z/11
+Q1023858|P532|Q23800|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CHRISTOPHE COLOMB (IMO 9453559), register number 14111Q"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q1023858$ADB44A5E-9008-480E-9DA9-65A3138533D4
+-STATEMENT|Q1023858$c28f5001-46da-ef4e-0836-c0d6c53451be
+-STATEMENT|Q1023858$C91D7776-0FE2-497E-9D74-AFAC7E31C2FC
+Q104379689|P176|Q81472|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CHAMPS ELYSEES (IMO 9839131), register number 34633W"|S813|+2026-12-26T00:00:00Z/11
+Q143076066|P176|Q81472|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM BIG SUR (IMO 9938169), register number 41518F"|S813|+2026-12-26T00:00:00Z/11
