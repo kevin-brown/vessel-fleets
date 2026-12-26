@@ -4,13 +4,13 @@ Covers CMA CGM, APL and Mercosul Line ships. The batch is `next_quickstatements.
 
 ## What the batch does
 
-4744 commands on 326 ships: 283 existing items and 43 new ones.
+4846 commands on 326 ships: 283 existing items and 43 new ones.
 
-- **Operator:** 225 existing ships and all 43 new ones get CMA CGM.
+- **Operator:** 235 existing ships and all 43 new ones get CMA CGM.
 - **Flags:** 103 existing ships change current flag and 36 get their first.
 - **Names:** 103 existing items get a new label. Old names stay as aliases.
 - **Details:** flag, call sign, MMSI, build date, size, tonnage, yard and owner, where a source had them.
-- **Removals:** 457 unsourced statements that a sourced fact contradicts (101 flags, 122 call signs, 84 ports of registry, 44 MMSI numbers, 12 operators, 22 gross tonnages, 15 lengths, 5 official names, 14 draughts, 2 yard numbers).
+- **Removals:** 466 unsourced statements that a sourced fact contradicts (101 flags, 123 call signs, 84 ports of registry, 44 MMSI numbers, 12 operators, 23 gross tonnages, 15 lengths, 5 official names, 14 draughts, 2 yard numbers).
 - **Ranks:** none are set or changed.
 
 Lint passes and the offline preview shows no failing lines.
@@ -56,13 +56,13 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 
 ## What is still missing
 
-243 of the 326 ships are missing something or rest on a single weak source.
+240 of the 326 ships are missing something or rest on a single weak source.
 
 | Missing | Ships | Where to look |
 |---|---|---|
-| Operator | 12 | CMA CGM releases and [fleet pages](https://www.cma-cgm.com); Equasis company history; charter lists from Seaspan, Costamare, Danaos, Global Ship Lease, MPC and Euroseas |
-| Build date | 107 | Class register (see the lists below); Equasis |
-| Beam | 52 | Class register |
+| Operator | 2 | CMA CGM releases and [fleet pages](https://www.cma-cgm.com); Equasis company history; charter lists from Seaspan, Costamare, Danaos, Global Ship Lease, MPC and Euroseas |
+| Build date | 100 | Class register (see the lists below); Equasis |
+| Beam | 48 | Class register |
 | Length | 36 | Class register |
 | Gross tonnage | 39 | Class register; Equasis |
 | Yard number | 108 | Class register; shipbuilder releases |
@@ -75,9 +75,9 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 
 ### Ships to look up in a class register
 
-149 ships, grouped by the society in the [IACS vessels-in-class file](https://iacs.org.uk/membership/vessels-in-class) of 17 December 2026. Each group is in priority order: flag, then call sign, then the number of facts missing. Search by IMO number. A register will not settle operator or MMSI.
+148 ships, grouped by the society in the [IACS vessels-in-class file](https://iacs.org.uk/membership/vessels-in-class) of 17 December 2026. Each group is in priority order: flag, then call sign, then the number of facts missing. Search by IMO number. A register will not settle operator or MMSI.
 
-#### Bureau Veritas (123)
+#### Bureau Veritas (122)
 
 [BV fleet search](https://marine-offshore.bureauveritas.com/bv-fleet). The lookup failed after 12 ships, and the site was then down for maintenance
 
@@ -111,10 +111,7 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 | CMA CGM Kou Rou | 9845659 | build date, beam, length, tonnage | operator | – |
 | CMA CGM Monte Cristo | 1021051 | build date, yard no., builder, home port | – | – |
 | CMA CGM Tage | 9674555 | length, tonnage, yard no., builder | operator, size and build year | – |
-| CMA CGM Tarpon | 9331012 | operator, build date, beam, yard no. | – | – |
 | CMA CGM Tivoli | 9961312 | build date, beam, tonnage, yard no. | – | – |
-| CMA CGM Tosca | 9299783 | operator, build date, beam, yard no. | – | – |
-| CMA CGM White Shark | 9317975 | operator, build date, beam, yard no. | – | – |
 | CMA CGM Aquila | 9410741 | build date, beam, yard no. | operator | – |
 | CMA CGM Constanza | 9471202 | build date, beam, yard no. | operator | – |
 | CMA CGM Eiffel | 9248112 | build date, beam, length | – | – |
@@ -131,7 +128,6 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 | CMA CGM Sahara | 9220861 | build date, beam, yard no. | – | – |
 | CMA CGM Saint Laurent | 9709219 | build date, beam, yard no. | operator | – |
 | CMA CGM Tiga | 9938418 | build date, yard no., builder | – | – |
-| CMA CGM Tigris | 9705067 | operator, build date, builder | – | – |
 | Cma Cgm Titus | 9450636 | build date, yard no., builder | operator | – |
 | CMA CGM Ural | 9705079 | length, tonnage, builder | operator, size and build year | – |
 | CMA CGM Africa Two | 9451927 | build date, beam | operator | – |
@@ -159,7 +155,6 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 | CMA CGM Rundale | 9961300 | build date, yard no. | operator | – |
 | CMA CGM Saigon | 9357547 | build date, builder | operator | – |
 | CMA CGM Vasco de Gama | 9706889 | build date, builder | – | – |
-| CMA CGM Vela | 9354923 | operator, build date | – | – |
 | CMA CGM White | 9756092 | yard no., builder | operator, size and build year | – |
 | CMA CGM Alcazar | 9335197 | yard no. | – | – |
 | CMA CGM Alexander von Humboldt | 9454448 | build date | – | – |
@@ -196,9 +191,13 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 | Cma Cgm Swordfish | 9331000 | yard no. | – | – |
 | CMA CGM Sydney | 9315953 | build date | operator | – |
 | CMA CGM T Roosevelt | 9780873 | yard no. | – | – |
+| CMA CGM Tarpon | 9331012 | yard no. | – | – |
 | CMA CGM Tarragona | 9471214 | build date | operator | – |
 | CMA CGM Thames | 9674567 | yard no. | – | – |
+| CMA CGM Tigris | 9705067 | builder | – | – |
 | CMA CGM Titan | 9399222 | yard no. | operator, size and build year | – |
+| CMA CGM Tosca | 9299783 | yard no. | – | – |
+| CMA CGM White Shark | 9317975 | yard no. | – | – |
 | CMA CGM Yukon | 9732606 | build date | operator, size and build year | – |
 | CMA CGM Zheng He | 9706906 | build date | – | – |
 | CMA CGM Corte Real | 9454400 | – | size and build year | – |
@@ -214,7 +213,6 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 | Ship | IMO | Missing | Second source for | Also classed with |
 |---|---|---|---|---|
 | CMA CGM Sorbonne | 9839210 | build date, beam, tonnage, yard no., builder, home port | operator | Bureau Veritas |
-| CMA CGM Tanya | 9722704 | operator, build date, beam, yard no. | – | Bureau Veritas |
 | CMA CGM Concorde | 9839208 | build date, yard no., builder | – | Bureau Veritas |
 | CMA CGM Trocadero | 9839167 | build date, beam, tonnage | operator | Bureau Veritas |
 | CMA CGM Jacques Junior | 9722716 | yard no., home port | – | Bureau Veritas |
@@ -228,6 +226,7 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 | CMA CGM Libra | 9399193 | yard no. | – | – |
 | CMA CGM Louvre | 9839143 | build date | operator | Bureau Veritas |
 | CMA CGM Montmartre | 9839155 | build date | operator | Bureau Veritas |
+| CMA CGM Tanya | 9722704 | yard no. | – | Bureau Veritas |
 
 #### Lloyd's Register (4)
 
@@ -235,8 +234,8 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 
 | Ship | IMO | Missing | Second source for | Also classed with |
 |---|---|---|---|---|
-| CMA CGM Valencia | 9322358 | operator, build date, yard no., home port | – | – |
 | Edison | 9463011 | build date, yard no., home port | size and build year | – |
+| CMA CGM Valencia | 9322358 | yard no., home port | – | – |
 | CMA CGM Argentina | 9839909 | build date | operator | – |
 | CMA CGM Longoni | 9673654 | builder | – | – |
 
@@ -270,7 +269,7 @@ Equasis names the class
 
 ### Ships that need another source
 
-94 ships where only the operator or MMSI is open, or whose class record is already used.
+92 ships where only the operator or MMSI is open, or whose class record is already used.
 
 | Ship | IMO | Missing | Second source for |
 |---|---|---|---|
@@ -306,9 +305,7 @@ Equasis names the class
 | CMA CGM Pregolia | 9745500 | builder | operator |
 | CMA CGM Rodolphe | 9729075 | builder | operator |
 | CMA CGM Samson | 9436379 | builder | – |
-| CMA CGM Tancredi | 9436355 | operator, builder | – |
-| CMA CGM Tenere | 9859117 | operator | – |
-| CMA CGM Thalassa | 9356294 | operator | – |
+| CMA CGM Tancredi | 9436355 | builder | – |
 | CMA CGM Tokyo | 9629380 | build date, beam | operator |
 | CMA CGM Veracruz | 9418377 | MMSI | – |
 | CMA CGM Vila Do Conde | 9434929 | yard no. | – |
@@ -439,6 +436,7 @@ Both stay. Without dates or ranks the spider cannot tell which flag or name is c
 | 9365788 | Q83601901 | CMA CGM Pelleas | draught | 15 | 16.4 |
 | 9436379 | Q83638082 | CMA CGM Samson | draught | 14.65 | 14.95 |
 | 9674567 | Q52380702 | CMA CGM Thames | draught | 14.8 | 15.24 |
+| 9322358 | Q105764480 | CMA CGM Valencia | draught | 11 | 12.6 |
 | 9400069 | Q86059392 | CMA CGM Xiamen | draught | 11.1 | 14.23 |
 | 9632038 | Q83490519 | APL Esplanade | gross tonnage | 151963 | 152350 |
 | 9632026 | Q83490438 | APL Fullerton | gross tonnage | 151963 | 168423 |
@@ -455,6 +453,7 @@ Both stay. Without dates or ranks the spider cannot tell which flag or name is c
 | 9356696 | Q52377431 | CMA CGM Francoise Sagan | gross tonnage | 76928 | 76826 |
 | 9410806 | Q83632178 | CMA CGM Lyra | gross tonnage | 135000 | 131332 |
 | 9839923 | Q101933876 | CMA CGM Panama | gross tonnage | 145000 | 149314 |
+| 9722704 | Q83641554 | CMA CGM Tanya | gross tonnage | 94440 | 95680 |
 | 9674567 | Q52380702 | CMA CGM Thames | gross tonnage | 95263 | 96253 |
 
 ## Not covered
@@ -634,17 +633,7 @@ A ship's page gives its operator, flag, call sign, capacity, size, tonnage, buil
 | CMA CGM Wisdom | 9952830 | new item | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9952830/cma-cgm-wisdom) |
 | CMA CGM Zingaro | 9926192 | new item | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9926192/cma-cgm-zingaro) |
 
-### Other ships missing an operator (10)
+### Other ships missing an operator (0)
 
 | Ship | IMO | Gets | Page |
 |---|---|---|---|
-| CMA CGM Tancredi | 9436355 | operator | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436355/cma-cgm-tancredi) |
-| CMA CGM Tanya | 9722704 | operator | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9722704/cma-cgm-tanya) |
-| CMA CGM Tarpon | 9331012 | operator | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9331012/cma-cgm-tarpon) |
-| CMA CGM Tenere | 9859117 | operator | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9859117/cma-cgm-tenere) |
-| CMA CGM Thalassa | 9356294 | operator | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9356294/cma-cgm-thalassa) |
-| CMA CGM Tigris | 9705067 | operator | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9705067/cma-cgm-tigris) |
-| CMA CGM Tosca | 9299783 | operator | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9299783/cma-cgm-tosca) |
-| CMA CGM Valencia | 9322358 | operator | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9322358/cma-cgm-valencia) |
-| CMA CGM Vela | 9354923 | operator | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9354923/cma-cgm-vela) |
-| CMA CGM White Shark | 9317975 | operator | [open](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9317975/cma-cgm-white-shark) |
