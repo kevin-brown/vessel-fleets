@@ -7,7 +7,6 @@ Ships already covered in next_quickstatements.txt are no longer listed.
 
 | Ship | Retired | Status | Article |
 |---|---|---|---|
-| Columbia | 1979 | Museum ship | [Q7892541](https://en.wikipedia.org/wiki/United_States_lightship_Columbia) |
 | MY Farley Mowat | - | Transferred to Sea Shepherd Conservation Society ; Scrapped in Mazatlá | [Q24534712](https://en.wikipedia.org/wiki/MY_Farley_Mowat) |
 | USCGC Ahi | - | Decommissioned | [Q142171503](https://en.wikipedia.org/wiki/USCGC_Ahi) |
 | USCGC Blueberry | - | Sold 1976 | [Q136595463](https://en.wikipedia.org/wiki/USCGC_Blueberry) |
