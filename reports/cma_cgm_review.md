@@ -1,6 +1,6 @@
 # CMA CGM fleet review, 26 December 2026
 
-Covers CMA CGM, APL and Mercosul Line ships. The batch is `next_quickstatements.txt`. It has not changed anything until you run it.
+Covers CMA CGM, APL and Mercosul Line ships. Batches 92018 and 92019 have run and were checked against Wikidata. Still to run, if you have not: `next_quickstatements_followup.txt` and `next_quickstatements_followup2.txt`.
 
 ## What the batch does
 
