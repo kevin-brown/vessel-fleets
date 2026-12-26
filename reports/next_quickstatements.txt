@@ -1,0 +1,725 @@
+Q136417953|Lmul|"Viking Honir"
+Q136417953|Amul|"ENI 07002255"
+Q136417953|Len|"Viking Honir"
+Q136417953|P1448|en:"Viking Honir"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q133225192|P1448|en:"Viking Gersemi"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q132859668|Len|"Viking Vali"
+Q132859668|Aen|"ENI 07002111"
+Q132859668|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q132859668|P1448|en:"Viking Vali"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q132859668|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Vali-2151"|S1476|en:"Viking Vali Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+Q131927963|P1448|en:"Viking Helgrim"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q132815651|P1448|en:"Viking Egil"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q132852013|Lde|"Viking Lofn"
+Q132852013|Ade|"ENI 07002020"
+Q132852013|Len|"Viking Lofn"
+Q132852013|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q132852013|P1448|en:"Viking Lofn"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q132852013|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Lofn-953"|S1476|en:"Viking Lofn Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+Q132886964|Lde|"Viking Ve"
+Q132886964|Ade|"ENI 07002015"
+Q132886964|Len|"Viking Ve"
+Q132886964|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q132886964|P1448|en:"Viking Ve"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q132886964|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Ve-980"|S1476|en:"Viking Ve Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+Q26836329|P1448|en:"Viking Beyla"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q26836329|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Beyla-925"|S1476|en:"Viking Beyla Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+Q105815333|P1448|en:"Viking Lif"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q132851996|Len|"Viking Gullveig"
+Q132851996|Aen|"ENI 07001984"
+Q132851996|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q132851996|P1448|en:"Viking Gullveig"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q132851996|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Gullveig-937"|S1476|en:"Viking Gullveig Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+Q132816220|Lde|"Viking Ingvi"
+Q132816220|Ade|"ENI 07001985"
+Q132816220|Len|"Viking Ingvi"
+Q132816220|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q132816220|P1448|en:"Viking Ingvi"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q132816220|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Ingvi-947"|S1476|en:"Viking Ingvi Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+Q131928018|P1448|en:"Viking Hemming"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q131314280|Lde|"Viking Torgil"
+Q131314280|Ade|"Viking Torgil (ship, 2014)"
+Q131314280|Len|"Viking Torgil"
+Q131314280|Aen|"Viking Torgil (ship, 2014)"
+Q131314280|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q131314280|P1448|en:"Viking Torgil"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q131314280|P8047|Q45|S854|"https://www.cruisemapper.com/ships/Viking-Torgil-977"|S1476|en:"Viking Torgil Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+Q132796541|Lmul|"Viking Atla"
+Q132796541|Amul|"ENI 07001968"
+Q132796541|Len|"Viking Atla"
+Q132796541|P1448|en:"Viking Atla"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q132852029|Lde|"Viking Njord"
+Q132852029|Ade|"ENI 07001955"
+Q132852029|Len|"Viking Njord"
+Q132852029|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q132852029|P1448|en:"Viking Njord"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q132852029|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Njord-961"|S1476|en:"Viking Njord Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+Q132815875|Lde|"Viking Embla"
+Q132815875|Ade|"ENI 07001956"
+Q132815875|Len|"Viking Embla"
+Q132815875|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q132815875|P1448|en:"Viking Embla"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q132815875|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Embla-931"|S1476|en:"Viking Embla Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+Q106254726|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q106254726|P1448|en:"Viking Aegir"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q106254726|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Aegir-918"|S1476|en:"Viking Aegir Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+Q76455966|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q76455966|P1448|en:"Viking Idun"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q125206102|Lde|"Viking Osiris"
+Q125206102|Ade|"IMO 9869746"
+Q125206102|Len|"Viking Osiris"
+Q125206102|Aen|"IMO 9869746"
+Q125206102|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q125206102|P1448|en:"Viking Osiris"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q128603912|Lde|"Viking Ra"
+Q128603912|Ade|"Viking Ra (ship, 2018)"
+Q128603912|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q128603912|P1448|en:"Viking Ra"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q18622946|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q18622946|P1448|en:"Viking Akun"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q12378606|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q12378606|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q12378606|P1448|en:"Viking Ingvar"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q12378606|P8047|Q159|S854|"https://www.cruisemapper.com/ships/Viking-Ingvar-946"|S1476|en:"Viking Ingvar Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+Q1345251|P1448|en:"Viking Truvor"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q1345251|P8047|Q159|S854|"https://www.cruisemapper.com/ships/Viking-Truvor-978"|S1476|en:"Viking Truvor Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+Q15628608|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q15628608|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q15628608|P1448|en:"Viking Helgi"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q15628608|P8047|Q159|S854|"https://www.cruisemapper.com/ships/Viking-Helgi-939"|S1476|en:"Viking Helgi Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+Q52322401|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q52322401|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q70708372|P137|Q17091043|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q116732393|P137|Q17091043|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q116732393|P1448|en:"Viking Mars"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q83650670|P31|Q39804|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q83650670|P137|Q17091043|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q83650670|P1448|en:"Viking Orion"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q110929586|P31|Q39804|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q110929586|P137|Q17091043|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q110929586|P1448|en:"Viking Venus"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q122171011|Len|"Viking Neptune"
+Q122171011|Aen|"IMO 9845910"
+Q122171011|P31|Q39804|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q122171011|P137|Q17091043|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q122171011|P1448|en:"Viking Neptune"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q122171011|P8047|Q20|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v121-25122026-EU MRV Publication of information"|S577|+2026-12-25T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q122171011|Den|"cruise ship built in 2022"
+Q122171017|Len|"Viking Saturn"
+Q122171017|Aen|"IMO 9845922"
+Q122171017|P31|Q39804|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q122171017|P137|Q17091043|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q122171017|P1448|en:"Viking Saturn"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q122171017|P8047|Q20|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v121-25122026-EU MRV Publication of information"|S577|+2026-12-25T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q122171017|Den|"cruise ship built in 2023"
+Q141255383|Len|"Viking Vela"
+Q141255383|Aen|"IMO 9852432"
+Q141255383|P31|Q39804|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q141255383|P137|Q17091043|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q141255383|P1448|en:"Viking Vela"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q141255383|P8047|Q20|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v121-25122026-EU MRV Publication of information"|S577|+2026-12-25T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q141255383|Den|"cruise ship built in 2024"
+Q142355294|Len|"Viking Mira"
+Q142355294|Aen|"IMO 9852456"
+Q142355294|P31|Q39804|S854|"https://ir.viking.com/news-events/press-releases/detail/232/viking-takes-delivery-of-newest-ocean-ship"|S1476|en:"Viking Takes Delivery of Newest Ocean Ship"|S577|+2026-05-26T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q142355294|P137|Q17091043|S854|"https://ir.viking.com/news-events/press-releases/detail/232/viking-takes-delivery-of-newest-ocean-ship"|S1476|en:"Viking Takes Delivery of Newest Ocean Ship"|S577|+2026-05-26T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q142355294|P1448|en:"Viking Mira"|S854|"https://ir.viking.com/news-events/press-releases/detail/232/viking-takes-delivery-of-newest-ocean-ship"|S1476|en:"Viking Takes Delivery of Newest Ocean Ship"|S577|+2026-05-26T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q142355294|P8047|Q20|S854|"https://www.cruisemapper.com/ships/Viking-Mira-2260"|S1476|en:"Viking Mira - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+Q142355294|Den|"cruise ship built in 2026"
+Q57313095|Len|"Viking Yi Dun"
+Q57313095|Lmul|"Viking Yi Dun"
+Q57313095|Lde|"Viking Yi Dun"
+Q57313095|Lnb|"Viking Yi Dun"
+Q57313095|Lga|"MV Viking Yi Dun"
+Q57313095|Lzh|"Viking Yi Dun"
+Q57313095|Aen|"Zhao Shang Yi Dun"|"Viking Sun"|"Viking Yidun"
+Q57313095|P137|Q135209514|P582|+2026-03-00T00:00:00Z/10|S854|"https://ir.viking.com/news-events/press-releases/detail/231/viking-announces-ceo-transition-and-reports-first-quarter-2026-financial-results"|S1476|en:"Viking Announces CEO Transition and Reports First Quarter 2026 Financial Results"|S577|+2026-05-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
++Q57313095|P137|Q17091043|P580|+2026-03-00T00:00:00Z/10|S854|"https://ir.viking.com/news-events/press-releases/detail/231/viking-announces-ceo-transition-and-reports-first-quarter-2026-financial-results"|S1476|en:"Viking Announces CEO Transition and Reports First Quarter 2026 Financial Results"|S577|+2026-05-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q57313095|P8047|Q20|P582|+2021-00-00T00:00:00Z/9|S854|"https://cruiseindustrynews.com/cruise-news/2026/04/former-zhao-shang-yi-dun-rebranded-as-viking-yi-dun-rejoins-viking-fleet/"|S1476|en:"Former Zhao Shang Yi Dun Rebranded as Viking Yi Dun, Rejoins Viking Fleet"|S577|+2026-04-08T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q57313095|P8047|Q148|P580|+2021-00-00T00:00:00Z/9|P582|+2026-03-00T00:00:00Z/10|S854|"https://cruiseindustrynews.com/cruise-news/2026/04/former-zhao-shang-yi-dun-rebranded-as-viking-yi-dun-rejoins-viking-fleet/"|S1476|en:"Former Zhao Shang Yi Dun Rebranded as Viking Yi Dun, Rejoins Viking Fleet"|S577|+2026-04-08T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
++Q57313095|P8047|Q20|P580|+2026-03-00T00:00:00Z/10|S854|"https://cruiseindustrynews.com/cruise-news/2026/04/former-zhao-shang-yi-dun-rebranded-as-viking-yi-dun-rejoins-viking-fleet/"|S1476|en:"Former Zhao Shang Yi Dun Rebranded as Viking Yi Dun, Rejoins Viking Fleet"|S577|+2026-04-08T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q57313095|P1448|mul:"Zhao Shang Yi Dun"|P582|+2026-03-00T00:00:00Z/10|S854|"https://cruiseindustrynews.com/cruise-news/2026/04/former-zhao-shang-yi-dun-rebranded-as-viking-yi-dun-rejoins-viking-fleet/"|S1476|en:"Former Zhao Shang Yi Dun Rebranded as Viking Yi Dun, Rejoins Viking Fleet"|S577|+2026-04-08T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q57313095|P1448|en:"Viking Yi Dun"|P580|+2026-03-00T00:00:00Z/10|S854|"https://cruiseindustrynews.com/cruise-news/2026/04/former-zhao-shang-yi-dun-rebranded-as-viking-yi-dun-rejoins-viking-fleet/"|S1476|en:"Former Zhao Shang Yi Dun Rebranded as Viking Yi Dun, Rejoins Viking Fleet"|S577|+2026-04-08T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q134087215|P137|Q2524174|P582|+2016-00-00T00:00:00Z/9|S854|"https://www.cruisemapper.com/ships/MS-Rhein-Symphonie-940"|S1476|en:"MS Rhein Symphonie - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Gyda"
+LAST|Len|"Viking Gyda"
+LAST|Den|"river cruise ship built in 2025"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Gyda"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q45|S854|"https://www.cruisemapper.com/ships/Viking-Gyda-2282"|S1476|en:"Viking Gyda Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Nerthus"
+LAST|Len|"Viking Nerthus"
+LAST|Den|"river cruise ship built in 2025"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Nerthus"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Nerthus-2280"|S1476|en:"Viking Nerthus Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Gymir"
+LAST|Len|"Viking Gymir"
+LAST|Den|"river cruise ship built in 2021"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Gymir"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Gymir-1816"|S1476|en:"Viking Gymir Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Egdir"
+LAST|Len|"Viking Egdir"
+LAST|Den|"river cruise ship built in 2021"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Egdir"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Egdir-1817"|S1476|en:"Viking Egdir Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Skaga"
+LAST|Len|"Viking Skaga"
+LAST|Den|"river cruise ship built in 2020"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Skaga"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Skaga-1992"|S1476|en:"Viking Skaga Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Fjorgyn"
+LAST|Len|"Viking Fjorgyn"
+LAST|Den|"river cruise ship built in 2020"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Fjorgyn"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Fjorgyn-1989"|S1476|en:"Viking Fjorgyn Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Hervor"
+LAST|Len|"Viking Hervor"
+LAST|Den|"river cruise ship built in 2020"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Hervor"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Hervor-1993"|S1476|en:"Viking Hervor Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Radgrid"
+LAST|Len|"Viking Radgrid"
+LAST|Den|"river cruise ship built in 2020"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Radgrid"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Radgrid-1990"|S1476|en:"Viking Radgrid Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Kari"
+LAST|Len|"Viking Kari"
+LAST|Den|"river cruise ship built in 2020"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Kari"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Kari-1988"|S1476|en:"Viking Kari Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Tir"
+LAST|Len|"Viking Tir"
+LAST|Den|"river cruise ship built in 2019"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Tir"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Tir-2149"|S1476|en:"Viking Tir Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Ullur"
+LAST|Len|"Viking Ullur"
+LAST|Den|"river cruise ship built in 2019"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Ullur"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Ullur-2150"|S1476|en:"Viking Ullur Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Einar"
+LAST|Len|"Viking Einar"
+LAST|Den|"river cruise ship built in 2019"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Einar"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Einar-2146"|S1476|en:"Viking Einar Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Sigrun"
+LAST|Len|"Viking Sigrun"
+LAST|Den|"river cruise ship built in 2019"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Sigrun"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Sigrun-2147"|S1476|en:"Viking Sigrun Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Herja"
+LAST|Len|"Viking Herja"
+LAST|Den|"river cruise ship built in 2017"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Herja"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Herja-1361"|S1476|en:"Viking Herja Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Hild"
+LAST|Len|"Viking Hild"
+LAST|Den|"river cruise ship built in 2017"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Hild"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Hild-1362"|S1476|en:"Viking Hild Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Alruna"
+LAST|Len|"Viking Alruna"
+LAST|Den|"river cruise ship built in 2016"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Alruna"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Alruna-1190"|S1476|en:"Viking Alruna Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Kadlin"
+LAST|Len|"Viking Kadlin"
+LAST|Den|"river cruise ship built in 2016"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Kadlin"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Kadlin-1077"|S1476|en:"Viking Kadlin Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Rolf"
+LAST|Len|"Viking Rolf"
+LAST|Den|"river cruise ship built in 2016"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Rolf"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Rolf-1074"|S1476|en:"Viking Rolf Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Tialfi"
+LAST|Len|"Viking Tialfi"
+LAST|Den|"river cruise ship built in 2016"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Tialfi"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Tialfi-1192"|S1476|en:"Viking Tialfi Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Vilhjalm"
+LAST|Len|"Viking Vilhjalm"
+LAST|Den|"river cruise ship built in 2016"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Vilhjalm"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Vilhjalm-1195"|S1476|en:"Viking Vilhjalm Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Osfrid"
+LAST|Len|"Viking Osfrid"
+LAST|Den|"river cruise ship built in 2016"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Osfrid"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q45|S854|"https://www.cruisemapper.com/ships/Viking-Osfrid-1075"|S1476|en:"Viking Osfrid Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Eir"
+LAST|Len|"Viking Eir"
+LAST|Den|"river cruise ship built in 2015"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Eir"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Eir-929"|S1476|en:"Viking Eir Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Vidar"
+LAST|Len|"Viking Vidar"
+LAST|Den|"river cruise ship built in 2015"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Vidar"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Vidar-981"|S1476|en:"Viking Vidar Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Skirnir"
+LAST|Len|"Viking Skirnir"
+LAST|Den|"river cruise ship built in 2015"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Skirnir"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Skirnir-971"|S1476|en:"Viking Skirnir Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Modi"
+LAST|Len|"Viking Modi"
+LAST|Den|"river cruise ship built in 2015"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Modi"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Modi-959"|S1476|en:"Viking Modi Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Gefjon"
+LAST|Len|"Viking Gefjon"
+LAST|Den|"river cruise ship built in 2015"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Gefjon"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Gefjon-936"|S1476|en:"Viking Gefjon Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Mimir"
+LAST|Len|"Viking Mimir"
+LAST|Den|"river cruise ship built in 2015"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Mimir"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Mimir-958"|S1476|en:"Viking Mimir Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Vili"
+LAST|Len|"Viking Vili"
+LAST|Den|"river cruise ship built in 2015"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Vili"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Vili-982"|S1476|en:"Viking Vili Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Astrild"
+LAST|Len|"Viking Astrild"
+LAST|Den|"river cruise ship built in 2015"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Astrild"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Astrild-921"|S1476|en:"Viking Astrild Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Hermod"
+LAST|Len|"Viking Hermod"
+LAST|Den|"river cruise ship built in 2014"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Hermod"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Hermod-942"|S1476|en:"Viking Hermod Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Buri"
+LAST|Len|"Viking Buri"
+LAST|Den|"river cruise ship built in 2014"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Buri"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Buri-927"|S1476|en:"Viking Buri Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Heimdal"
+LAST|Len|"Viking Heimdal"
+LAST|Den|"river cruise ship built in 2014"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Heimdal"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Heimdal-938"|S1476|en:"Viking Heimdal Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Delling"
+LAST|Len|"Viking Delling"
+LAST|Den|"river cruise ship built in 2014"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Delling"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Delling-928"|S1476|en:"Viking Delling Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Idi"
+LAST|Len|"Viking Idi"
+LAST|Den|"river cruise ship built in 2014"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Idi"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Idi-944"|S1476|en:"Viking Idi Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Kvasir"
+LAST|Len|"Viking Kvasir"
+LAST|Den|"river cruise ship built in 2014"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Kvasir"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Kvasir-950"|S1476|en:"Viking Kvasir Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Alsvin"
+LAST|Len|"Viking Alsvin"
+LAST|Den|"river cruise ship built in 2014"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Alsvin"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Alsvin-920"|S1476|en:"Viking Alsvin Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Kara"
+LAST|Len|"Viking Kara"
+LAST|Den|"river cruise ship built in 2014"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Kara"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Kara-949"|S1476|en:"Viking Kara Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Hlin"
+LAST|Len|"Viking Hlin"
+LAST|Den|"river cruise ship built in 2014"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Hlin"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Hlin-943"|S1476|en:"Viking Hlin Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Mani"
+LAST|Len|"Viking Mani"
+LAST|Den|"river cruise ship built in 2014"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Mani"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Mani-956"|S1476|en:"Viking Mani Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Eistla"
+LAST|Len|"Viking Eistla"
+LAST|Den|"river cruise ship built in 2014"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Eistla"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Eistla-930"|S1476|en:"Viking Eistla Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Bestla"
+LAST|Len|"Viking Bestla"
+LAST|Den|"river cruise ship built in 2014"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Bestla"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Bestla-924"|S1476|en:"Viking Bestla Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Skadi"
+LAST|Len|"Viking Skadi"
+LAST|Den|"river cruise ship built in 2013"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Skadi"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Skadi-970"|S1476|en:"Viking Skadi Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Bragi"
+LAST|Len|"Viking Bragi"
+LAST|Den|"river cruise ship built in 2013"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Bragi"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Bragi-926"|S1476|en:"Viking Bragi Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Tor"
+LAST|Len|"Viking Tor"
+LAST|Den|"river cruise ship built in 2013"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Tor"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Tor-976"|S1476|en:"Viking Tor Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Var"
+LAST|Len|"Viking Var"
+LAST|Den|"river cruise ship built in 2013"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Var"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Var-979"|S1476|en:"Viking Var Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Forseti"
+LAST|Len|"Viking Forseti"
+LAST|Den|"river cruise ship built in 2013"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Forseti"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Forseti-934"|S1476|en:"Viking Forseti Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Rinda"
+LAST|Len|"Viking Rinda"
+LAST|Den|"river cruise ship built in 2013"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Rinda"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Rinda-966"|S1476|en:"Viking Rinda Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Jarl"
+LAST|Len|"Viking Jarl"
+LAST|Den|"river cruise ship built in 2013"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Jarl"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Jarl-948"|S1476|en:"Viking Jarl Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Baldur"
+LAST|Len|"Viking Baldur"
+LAST|Den|"river cruise ship built in 2013"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Baldur"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Baldur-923"|S1476|en:"Viking Baldur Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Magni"
+LAST|Len|"Viking Magni"
+LAST|Den|"river cruise ship built in 2013"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Magni"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Magni-954"|S1476|en:"Viking Magni Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Odin"
+LAST|Len|"Viking Odin"
+LAST|Den|"river cruise ship built in 2012"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Odin"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Odin-962"|S1476|en:"Viking Odin Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Freya"
+LAST|Len|"Viking Freya"
+LAST|Den|"river cruise ship built in 2012"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Freya"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Freya-935"|S1476|en:"Viking Freya Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Prestige"
+LAST|Len|"Viking Prestige"
+LAST|Den|"river cruise ship built in 2011"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Prestige"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Prestige-964"|S1476|en:"Viking Prestige Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Thoth"
+LAST|Len|"Viking Thoth"
+LAST|Den|"river cruise ship built in 2025"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Thoth"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Amun"
+LAST|Len|"Viking Amun"
+LAST|Den|"river cruise ship built in 2025"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Amun"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Sobek"
+LAST|Len|"Viking Sobek"
+LAST|Den|"river cruise ship built in 2024"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Sobek"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Hathor"
+LAST|Len|"Viking Hathor"
+LAST|Den|"river cruise ship built in 2024"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Hathor"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Aton"
+LAST|Len|"Viking Aton"
+LAST|Den|"river cruise ship built in 2023"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Aton"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Antares"
+LAST|Len|"Viking Antares"
+LAST|Den|"river cruise ship built in 2007"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Antares"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Tonle"
+LAST|Len|"Viking Tonle"
+LAST|Den|"river cruise ship built in 2025"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Tonle"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Saigon"
+LAST|Len|"Viking Saigon"
+LAST|Den|"river cruise ship built in 2022"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Saigon"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q881|S854|"https://www.cruisemapper.com/ships/Viking-Saigon-1440"|S1476|en:"Viking Saigon Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Rurik"
+LAST|Len|"Viking Rurik"
+LAST|Den|"river cruise ship built in 1975"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Rurik"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q159|S854|"https://www.cruisemapper.com/ships/Viking-Rurik-967"|S1476|en:"Viking Rurik Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Mississippi"
+LAST|Len|"Viking Mississippi"
+LAST|Den|"river cruise ship built in 2022"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Mississippi"|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q30|S854|"https://www.cruisemapper.com/ships/Viking-Mississippi-965"|S1476|en:"Viking Mississippi Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Eldir"
+LAST|Len|"Viking Eldir"
+LAST|Den|"river cruise ship built in 2026"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/news-events/press-releases/detail/231/viking-announces-ceo-transition-and-reports-first-quarter-2026-financial-results"|S1476|en:"Viking Announces CEO Transition and Reports First Quarter 2026 Financial Results"|S577|+2026-05-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/news-events/press-releases/detail/231/viking-announces-ceo-transition-and-reports-first-quarter-2026-financial-results"|S1476|en:"Viking Announces CEO Transition and Reports First Quarter 2026 Financial Results"|S577|+2026-05-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Eldir"|S854|"https://ir.viking.com/news-events/press-releases/detail/231/viking-announces-ceo-transition-and-reports-first-quarter-2026-financial-results"|S1476|en:"Viking Announces CEO Transition and Reports First Quarter 2026 Financial Results"|S577|+2026-05-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Eldir-2285"|S1476|en:"Viking Eldir Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Annar"
+LAST|Len|"Viking Annar"
+LAST|Den|"river cruise ship built in 2026"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/news-events/press-releases/detail/236/viking-takes-delivery-of-newest-river-ships-in-europe"|S1476|en:"Viking Takes Delivery of Newest River Ships in Europe"|S577|+2026-06-11T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/news-events/press-releases/detail/236/viking-takes-delivery-of-newest-river-ships-in-europe"|S1476|en:"Viking Takes Delivery of Newest River Ships in Europe"|S577|+2026-06-11T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Annar"|S854|"https://ir.viking.com/news-events/press-releases/detail/236/viking-takes-delivery-of-newest-river-ships-in-europe"|S1476|en:"Viking Takes Delivery of Newest River Ships in Europe"|S577|+2026-06-11T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Annar-2281"|S1476|en:"Viking Annar Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Dagur"
+LAST|Len|"Viking Dagur"
+LAST|Den|"river cruise ship built in 2026"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/news-events/press-releases/detail/238/viking-takes-delivery-of-newest-river-ship-in-europe"|S1476|en:"Viking Takes Delivery of Newest River Ship in Europe"|S577|+2026-07-29T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/news-events/press-releases/detail/238/viking-takes-delivery-of-newest-river-ship-in-europe"|S1476|en:"Viking Takes Delivery of Newest River Ship in Europe"|S577|+2026-07-29T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Dagur"|S854|"https://ir.viking.com/news-events/press-releases/detail/238/viking-takes-delivery-of-newest-river-ship-in-europe"|S1476|en:"Viking Takes Delivery of Newest River Ship in Europe"|S577|+2026-07-29T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Dagur-2283"|S1476|en:"Viking Dagur Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Ptah"
+LAST|Len|"Viking Ptah"
+LAST|Den|"river cruise ship built in 2026"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/news-events/press-releases/detail/241/viking-takes-delivery-of-newest-egypt-ship"|S1476|en:"Viking Takes Delivery of Newest Egypt Ship"|S577|+2026-08-07T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/news-events/press-releases/detail/241/viking-takes-delivery-of-newest-egypt-ship"|S1476|en:"Viking Takes Delivery of Newest Egypt Ship"|S577|+2026-08-07T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Ptah"|S854|"https://ir.viking.com/news-events/press-releases/detail/241/viking-takes-delivery-of-newest-egypt-ship"|S1476|en:"Viking Takes Delivery of Newest Egypt Ship"|S577|+2026-08-07T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Sekhmet"
+LAST|Len|"Viking Sekhmet"
+LAST|Den|"river cruise ship built in 2026"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/news-events/press-releases/detail/246/viking-takes-delivery-of-newest-river-ship-in-egypt"|S1476|en:"Viking Takes Delivery of Newest River Ship in Egypt"|S577|+2026-09-29T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/news-events/press-releases/detail/246/viking-takes-delivery-of-newest-river-ship-in-egypt"|S1476|en:"Viking Takes Delivery of Newest River Ship in Egypt"|S577|+2026-09-29T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Sekhmet"|S854|"https://ir.viking.com/news-events/press-releases/detail/246/viking-takes-delivery-of-newest-river-ship-in-egypt"|S1476|en:"Viking Takes Delivery of Newest River Ship in Egypt"|S577|+2026-09-29T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Rota"
+LAST|Len|"Viking Rota"
+LAST|Den|"river cruise ship built in 2026"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/news-events/press-releases/detail/248/viking-takes-delivery-of-newest-river-ship-in-europe"|S1476|en:"Viking Takes Delivery of Newest River Ship in Europe"|S577|+2026-10-07T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/news-events/press-releases/detail/248/viking-takes-delivery-of-newest-river-ship-in-europe"|S1476|en:"Viking Takes Delivery of Newest River Ship in Europe"|S577|+2026-10-07T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Rota"|S854|"https://ir.viking.com/news-events/press-releases/detail/248/viking-takes-delivery-of-newest-river-ship-in-europe"|S1476|en:"Viking Takes Delivery of Newest River Ship in Europe"|S577|+2026-10-07T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Haki"
+LAST|Len|"Viking Haki"
+LAST|Den|"river cruise ship built in 2026"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/news-events/press-releases/detail/251/viking-takes-delivery-of-newest-river-ship-in-europe"|S1476|en:"Viking Takes Delivery of Newest River Ship in Europe"|S577|+2026-10-28T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/news-events/press-releases/detail/251/viking-takes-delivery-of-newest-river-ship-in-europe"|S1476|en:"Viking Takes Delivery of Newest River Ship in Europe"|S577|+2026-10-28T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Haki"|S854|"https://ir.viking.com/news-events/press-releases/detail/251/viking-takes-delivery-of-newest-river-ship-in-europe"|S1476|en:"Viking Takes Delivery of Newest River Ship in Europe"|S577|+2026-10-28T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Haki-2309"|S1476|en:"Viking Haki Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Halogi"
+LAST|Len|"Viking Halogi"
+LAST|Den|"river cruise ship built in 2026"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/news-events/press-releases/detail/254/viking-takes-delivery-of-newest-river-ship-in-europe"|S1476|en:"Viking Takes Delivery of Newest River Ship in Europe"|S577|+2026-11-18T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/news-events/press-releases/detail/254/viking-takes-delivery-of-newest-river-ship-in-europe"|S1476|en:"Viking Takes Delivery of Newest River Ship in Europe"|S577|+2026-11-18T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Halogi"|S854|"https://ir.viking.com/news-events/press-releases/detail/254/viking-takes-delivery-of-newest-river-ship-in-europe"|S1476|en:"Viking Takes Delivery of Newest River Ship in Europe"|S577|+2026-11-18T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Sjofn"
+LAST|Len|"Viking Sjofn"
+LAST|Den|"river cruise ship built in 2026"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/news-events/press-releases/detail/258/viking-takes-delivery-of-newest-river-ship-in-europe"|S1476|en:"Viking Takes Delivery of Newest River Ship in Europe"|S577|+2026-12-16T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/news-events/press-releases/detail/258/viking-takes-delivery-of-newest-river-ship-in-europe"|S1476|en:"Viking Takes Delivery of Newest River Ship in Europe"|S577|+2026-12-16T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Sjofn"|S854|"https://ir.viking.com/news-events/press-releases/detail/258/viking-takes-delivery-of-newest-river-ship-in-europe"|S1476|en:"Viking Takes Delivery of Newest River Ship in Europe"|S577|+2026-12-16T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Sjofn-2311"|S1476|en:"Viking Sjofn Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Fjolvar"
+LAST|Len|"Viking Fjolvar"
+LAST|Den|"river cruise ship built in 2026"
+LAST|P31|Q18916020|S854|"https://ir.viking.com/news-events/press-releases/detail/236/viking-takes-delivery-of-newest-river-ships-in-europe"|S1476|en:"Viking Takes Delivery of Newest River Ships in Europe"|S577|+2026-06-11T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q2524174|S854|"https://ir.viking.com/news-events/press-releases/detail/236/viking-takes-delivery-of-newest-river-ships-in-europe"|S1476|en:"Viking Takes Delivery of Newest River Ships in Europe"|S577|+2026-06-11T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Fjolvar"|S854|"https://ir.viking.com/news-events/press-releases/detail/236/viking-takes-delivery-of-newest-river-ships-in-europe"|S1476|en:"Viking Takes Delivery of Newest River Ships in Europe"|S577|+2026-06-11T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q39|S854|"https://www.cruisemapper.com/ships/Viking-Fjolvar-2308"|S1476|en:"Viking Fjolvar Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+CREATE
+LAST|Lmul|"Viking Libra"
+LAST|Len|"Viking Libra"
+LAST|Den|"cruise ship built in 2026"
+LAST|P31|Q39804|S854|"https://ir.viking.com/news-events/press-releases/detail/255/viking-takes-delivery-of-newest-ocean-ship"|S1476|en:"Viking Takes Delivery of Newest Ocean Ship"|S577|+2026-11-25T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P458|"9852468"|S854|"https://www.cruisemapper.com/ships/Viking-Libra-2261"|S1476|en:"Viking Libra - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P137|Q17091043|S854|"https://ir.viking.com/news-events/press-releases/detail/255/viking-takes-delivery-of-newest-ocean-ship"|S1476|en:"Viking Takes Delivery of Newest Ocean Ship"|S577|+2026-11-25T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P1448|en:"Viking Libra"|S854|"https://ir.viking.com/news-events/press-releases/detail/255/viking-takes-delivery-of-newest-ocean-ship"|S1476|en:"Viking Takes Delivery of Newest Ocean Ship"|S577|+2026-11-25T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+LAST|P8047|Q20|S854|"https://www.cruisemapper.com/ships/Viking-Libra-2261"|S1476|en:"Viking Libra - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
