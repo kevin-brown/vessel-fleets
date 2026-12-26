@@ -4,13 +4,15 @@
 - Batches [91465](https://qs-dev.toolforge.org/batch/91465/),
   [91689](https://qs-dev.toolforge.org/batch/91689/) and
   [92308](https://qs-dev.toolforge.org/batch/92308/) ran. All 3,423 commands of 92308 are verified on
-  Wikidata, and no batch is waiting.
+  Wikidata.
 - The main source is now Evergreen Line's vessel particulars pages, which you pasted
   (https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp). They list 199 ships in
   14 classes, matching the overview's totals.
-- `data/wikidata/evergreen.csv` was re-pulled after the batch and has 212 ships. It lacks Ever Cozy,
-  Ital Bonny, Ital Bonus, Ital Way and Ital Wit, because `main`'s spider does not yet include Italia
-  Marittima (Q1675041). This branch's spider does.
+- `data/wikidata/evergreen.csv` now includes the Italia Marittima ships and has 218 rows.
+- Next batch: `next_quickstatements.txt` (5 lines, not yet run). It retires **Africa** (Q27902773), a
+  1952 liner that still shows Italia Marittima as current operator: laid up at Trieste on 31 January
+  1976, renamed Protea that December, broken up in 1980. Source: Reuben Goossens's ssMaritime page.
+  Its flag on Wikidata, Panama, has no reference and is left as it is.
 
 ## What batch 92308 did
 - Creates 65 items for listed ships that Wikidata lacks.

@@ -1,0 +1,5 @@
+Q27902773|P137|Q1675041|P582|+1976-01-31T00:00:00Z/11|S854|"https://ssmaritime.com/lloyd-triestino-africa-europa.htm"|S1476|en:"Lloyd Triestino MV Africa - MV Europa"|S813|+2026-12-26T00:00:00Z/11
+Q27902773|P730|+1976-01-31T00:00:00Z/11|S854|"https://ssmaritime.com/lloyd-triestino-africa-europa.htm"|S1476|en:"Lloyd Triestino MV Africa - MV Europa"|S813|+2026-12-26T00:00:00Z/11
+Q27902773|P576|+1980-00-00T00:00:00Z/9|S854|"https://ssmaritime.com/lloyd-triestino-africa-europa.htm"|S1476|en:"Lloyd Triestino MV Africa - MV Europa"|S813|+2026-12-26T00:00:00Z/11
+Q27902773|P1448|en:"Protea"|P580|+1976-12-00T00:00:00Z/10|S854|"https://ssmaritime.com/lloyd-triestino-africa-europa.htm"|S1476|en:"Lloyd Triestino MV Africa - MV Europa"|S813|+2026-12-26T00:00:00Z/11
+Q27902773|Aen|"Protea"
