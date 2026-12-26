@@ -459,9 +459,9 @@ class WikidataLakeCarriersSpider(WikidataOperatorSpider):
     """The US-flag Great Lakes fleets of the Lake Carriers' Association.
 
     One fleet for all member companies, rather than many small ones. Andrie,
-    Central Marine Logistics, Inland Lakes Management, Interlake Logistics
-    Solutions, Soo Locks Boat Tours, Port City Marine Services and Soo Marine
-    Supply have no Wikidata item found yet; add theirs here once they do.
+    Central Marine Logistics, Inland Lakes Management, Soo Locks Boat Tours,
+    Port City Marine Services and Soo Marine Supply have no Wikidata item found
+    yet; add theirs here once they do.
     """
 
     name = "wikidata_lake_carriers"
@@ -472,6 +472,7 @@ class WikidataLakeCarriersSpider(WikidataOperatorSpider):
         "Q25326998",  # Interlake Steamship Company
         "Q108619379",  # Lake Michigan Carferry Service
         "Q85812730",  # VanEnkevort Tug & Barge
+        "Q108919209",  # Interlake Maritime Services (Interlake Logistics Solutions)
     )
     default_instance_of = WATERCRAFT_CLASSES  # tour boats have no IMO number
     default_fleet_slug = "lake_carriers"
