@@ -3,7 +3,7 @@
 ## Where things stand
 - Batches [91465](https://qs-dev.toolforge.org/batch/91465/) and
   [91689](https://qs-dev.toolforge.org/batch/91689/) ran.
-- Next batch: `next_quickstatements.txt` (2536 lines). Not yet run.
+- Next batch: `next_quickstatements.txt` (2548 lines). Not yet run.
 - The main source is now Evergreen Line's vessel particulars pages, which you pasted
   (https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp). They list 199 ships in
   14 classes, matching the overview's totals.
@@ -21,7 +21,7 @@
 - Appends Evergreen's page as a reference where it agrees with an existing figure.
 - Replaces IMO-number labels with names.
 - Adds Taurus's MMSI, from ITU.
-- New items get flags from ITU or the US Coast Guard where one exists; 5 have none yet.
+- New items get flags from ITU or the US Coast Guard where one exists; 4 have none yet.
 - Ever Balmy, Obey, Onward, Opus and Viva also get port, call sign, builder, yard number and
   particulars from your ClassNK screenshots.
 
@@ -161,11 +161,10 @@ Class numbers seen so far: Ever Web 24286660, Will 24286662, Win 24286659, Wiz 2
 | Ever Will | 9950832 | ABS |
 | Ever Win | 9950806 | ABS |
 | Ever Wiz | 9950820 | ABS |
-| Green Celeste | 9860532 | ClassNK |
 
 ## Gaps after the next batch, by class register
 151 of 191 ships still lack something:
-Port 97, Builder 97, MMSI 87, Call sign 63, Flag 7, Yard no. 1.
+Port 96, Builder 96, MMSI 87, Call sign 62, Flag 6, Yard no. 1.
 Registers, from the IACS file of 2026-12-17: ABS https://ww2.eagle.org, ClassNK
 https://www.classnk.or.jp, Lloyd's Register https://www.lr.org, DNV https://vesselregister.dnv.com.
 
@@ -174,11 +173,11 @@ details. ClassNK has no priority 2, as it does not show MMSI. Within a priority,
 
 | Register | Priority 1 | Priority 2 | Priority 3 |
 |---|---|---|---|
-| ClassNK | 1 | 0 | 68 |
+| ClassNK | 0 | 0 | 68 |
 | ABS | 5 | 25 | 26 |
 | Lloyd's Register | 1 | 6 | 12 |
 
-### ClassNK (69)
+### ClassNK (68)
 
 Search https://www.classnk.or.jp/register/regships/regships.aspx by IMO number (ships have no direct
 links). Only fields ClassNK shows are listed. It does not show MMSI: get that from ITU MARS
@@ -188,7 +187,6 @@ Still without an MMSI (50): Ever Balmy, Ever Basis, Ever Beady, Ever Beamy, Ever
 
 | Priority | Ship | IMO | Missing |
 |---|---|---|---|
-| 1 | Green Celeste | 9860532 | Flag, Call sign, Port, Builder |
 | 3 | Ever Basis | 9786968 | Call sign, Port, Builder |
 | 3 | Ever Beady | 9786982 | Call sign, Port, Builder |
 | 3 | Ever Befit | 9784128 | Call sign, Port, Builder |
@@ -227,6 +225,7 @@ Still without an MMSI (50): Ever Balmy, Ever Basis, Ever Beady, Ever Beamy, Ever
 | 3 | Ever Fine | 9850812 | Port, Builder |
 | 3 | Ever Fond | 9850848 | Port, Builder |
 | 3 | Ever Gifted | 9786827 | Call sign, Builder |
+| 3 | Ever Greet | 9832729 | Port, Call sign |
 | 3 | Ever Lucid | 9629055 | Call sign, Port |
 | 3 | Ever Lunar | 9629093 | Call sign, Port |
 | 3 | Ever Lyric | 9629108 | Call sign, Port |
@@ -236,6 +235,7 @@ Still without an MMSI (50): Ever Balmy, Ever Basis, Ever Beady, Ever Beamy, Ever
 | 3 | Ever Max | 9935208 | Port, Builder |
 | 3 | Ever Mild | 9935284 | Port, Builder |
 | 3 | Ever Mode | 9935296 | Port, Builder |
+| 3 | Ever Safety | 9300465 | Port, Call sign |
 | 3 | Ever Aim | 9893917 | Call sign |
 | 3 | Ever Alp | 9893929 | Call sign |
 | 3 | Ever Art | 9893943 | Call sign |
@@ -255,8 +255,6 @@ Still without an MMSI (50): Ever Balmy, Ever Basis, Ever Beady, Ever Beamy, Ever
 | 3 | Ever Top | 9665619 | Yard no. |
 | 3 | Green Celebrity | 9859923 | Port |
 | 3 | Green Clarity | 9859935 | Port |
-| 3 | Ever Greet | 9832729 | Port, Call sign |
-| 3 | Ever Safety | 9300465 | Port, Call sign |
 
 ### ABS (56)
 
