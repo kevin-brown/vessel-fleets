@@ -77,7 +77,7 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 
 ### Ships to look up in a class register
 
-192 ships, grouped by the society in the [IACS vessels-in-class file](https://iacs.org.uk/membership/vessels-in-class) of 17 December 2026. Each group is in priority order: flag, then call sign, then the number of facts missing. Search by IMO number. A register will not settle operator or MMSI.
+187 ships, grouped by the society in the [IACS vessels-in-class file](https://iacs.org.uk/membership/vessels-in-class) of 17 December 2026. Each group is in priority order: flag, then call sign, then the number of facts missing. Search by IMO number. A register will not settle operator or MMSI.
 
 #### Bureau Veritas (147)
 
@@ -256,28 +256,6 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 | CMA CGM Argentina | 9839909 | build date | operator | – |
 | CMA CGM Longoni | 9673654 | builder | – | – |
 
-#### China Classification Society (15)
-
-[CCS](https://www.ccs.org.cn). The site was failing to load
-
-| Ship | IMO | Missing | Second source for | Also classed with |
-|---|---|---|---|---|
-| CMA CGM Concorde | 9839208 | build date, yard no., builder | – | Bureau Veritas |
-| CMA CGM Jacques Junior | 9722716 | yard no., home port | – | Bureau Veritas |
-| CMA CGM Niagara | 9722675 | build date, yard no. | operator, size and build year | Bureau Veritas |
-| CMA CGM Palais Royal | 9839181 | build date, builder | – | Bureau Veritas |
-| CMA CGM Rivoli | 9839193 | build date, builder | – | Bureau Veritas |
-| CMA CGM Arkansas | 9722651 | yard no. | – | Bureau Veritas |
-| CMA CGM Columbia | 9722663 | build date | operator | Bureau Veritas |
-| CMA CGM Jacques Saadé | 9839179 | builder | – | Bureau Veritas |
-| CMA CGM Leo | 9399208 | yard no. | – | – |
-| CMA CGM Libra | 9399193 | yard no. | – | – |
-| CMA CGM Louvre | 9839143 | build date | operator | Bureau Veritas |
-| CMA CGM Montmartre | 9839155 | build date | operator | Bureau Veritas |
-| CMA CGM Sorbonne | 9839210 | yard no. | – | Bureau Veritas |
-| CMA CGM Tanya | 9722704 | yard no. | – | Bureau Veritas |
-| CMA CGM Trocadero | 9839167 | build date | – | Bureau Veritas |
-
 #### American Bureau of Shipping (12)
 
 [ABS Record](https://absrecord.eagle.org)
@@ -297,6 +275,23 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 | CMA CGM Austral | 1093494 | build date, yard no., builder, home port | – | – |
 | CMA CGM Indian | 1093470 | build date, yard no., builder, home port | – | – |
 
+#### China Classification Society (10)
+
+[CCS](https://www.ccs.org.cn). CCS gives no yard number, so none is listed here
+
+| Ship | IMO | Missing | Second source for | Also classed with |
+|---|---|---|---|---|
+| CMA CGM Concorde | 9839208 | build date, builder | – | Bureau Veritas |
+| CMA CGM Jacques Junior | 9722716 | home port | – | Bureau Veritas |
+| CMA CGM Niagara | 9722675 | build date | operator, size and build year | Bureau Veritas |
+| CMA CGM Palais Royal | 9839181 | build date, builder | – | Bureau Veritas |
+| CMA CGM Rivoli | 9839193 | build date, builder | – | Bureau Veritas |
+| CMA CGM Columbia | 9722663 | build date | operator | Bureau Veritas |
+| CMA CGM Jacques Saadé | 9839179 | builder | – | Bureau Veritas |
+| CMA CGM Louvre | 9839143 | build date | operator | Bureau Veritas |
+| CMA CGM Montmartre | 9839155 | build date | operator | Bureau Veritas |
+| CMA CGM Trocadero | 9839167 | build date | – | Bureau Veritas |
+
 #### Not listed by IACS (2)
 
 Equasis names the class
@@ -308,7 +303,7 @@ Equasis names the class
 
 ### Ships that need another source
 
-108 ships where only the operator or MMSI is open, or whose class record is already used.
+113 ships where only the operator or MMSI is open, or whose class record is already used.
 
 | Ship | IMO | Missing | Second source for |
 |---|---|---|---|
@@ -320,6 +315,7 @@ Equasis names the class
 | CMA CGM Arctic | 9867841 | MMSI | – |
 | CMA CGM Arica | 9395094 | builder | – |
 | CMA CGM Aristote | 9360154 | yard no. | – |
+| CMA CGM Arkansas | 9722651 | yard no. | – |
 | CMA CGM Atlantic | 1093468 | builder | – |
 | CMA CGM Attila | 9433793 | builder | – |
 | CMA CGM Bali | 9867827 | MMSI | – |
@@ -341,7 +337,9 @@ Equasis names the class
 | CMA CGM Krypton | 9996733 | builder | – |
 | CMA CGM Legacy | 9951537 | MMSI | – |
 | CMA CGM Lekki | 9694555 | yard no. | – |
+| CMA CGM Leo | 9399208 | yard no. | – |
 | CMA CGM Liberty | 9897793 | MMSI | – |
+| CMA CGM Libra | 9399193 | yard no. | – |
 | CMA CGM Louga | 9745550 | builder | operator |
 | CMA CGM Manaus | 9434917 | yard no. | – |
 | CMA CGM Melisande | 9473028 | builder | – |
@@ -362,8 +360,10 @@ Equasis names the class
 | CMA CGM Rodolphe | 9729075 | builder | operator |
 | CMA CGM Samson | 9436379 | builder | – |
 | CMA CGM Silver | 9996769 | MMSI | – |
+| CMA CGM Sorbonne | 9839210 | yard no. | – |
 | CMA CGM Symi | 9867839 | MMSI | – |
 | CMA CGM Tancredi | 9436355 | builder | – |
+| CMA CGM Tanya | 9722704 | yard no. | – |
 | CMA CGM Thorium | 9996745 | MMSI | – |
 | CMA CGM Tokyo | 9629380 | build date, beam | operator |
 | CMA CGM Veracruz | 9418377 | MMSI | – |
