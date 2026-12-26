@@ -316,12 +316,7 @@ Class societies come from the [IACS vessels-in-class file](https://iacs.org.uk/m
 |---|---|---|---|---|---|
 | ABS | 83 | 25 | 38 | 20 | ABS Record asks for a reCAPTCHA, so you need to open it yourself. |
 | Lloyd's Register | 9 | 2 | 4 | 3 | Not tried yet. |
-| ClassNK | 8 | 1 | 6 | 1 | Returned errors to me; open it yourself. |
-| DNV | 19 | 0 | 9 | 10 | Open to me: https://vesselregister.dnv.com/ |
 | Bureau Veritas | 7 | 0 | 6 | 1 | Refused my requests; open it yourself. |
-| China Classification Society | 4 | 0 | 2 | 2 | Open to me (pages need the CCS number). |
-| Korean Register | 2 | 0 | 1 | 1 | Returned errors to me; open it yourself. |
-| RINA | 1 | 0 | 0 | 1 | Not tried yet. |
 
 ### ABS
 
@@ -410,7 +405,6 @@ Class societies come from the [IACS vessels-in-class file](https://iacs.org.uk/m
 | Low | COSCO Hope | 9472165 | beam | – |
 | Low | COSCO Italy | 9516454 | builder | – |
 | Low | COSCO Portugal | 9516466 | builder | – |
-
 ### Lloyd's Register
 
 | Priority | Ship | IMO | Missing | VF only |
@@ -424,44 +418,6 @@ Class societies come from the [IACS vessels-in-class file](https://iacs.org.uk/m
 | Low | OOCL Belgium | 9169419 | – | DWT, length |
 | Low | Mimmi Schulte | 9743473 | builder, port | – |
 | Low | Box Endeavour | 9706281 | MMSI | – |
-
-### ClassNK
-
-| Priority | Ship | IMO | Missing | VF only |
-|---|---|---|---|---|
-| High | OOCL Italy | 9367205 | draught, builder, port | DWT, length, beam |
-| Medium | Bright Tsubaki | 9989819 | MMSI, call sign, GT, DWT, length, beam, draught, build date, builder, port | IMO, flag |
-| Medium | Baltrum | 9937385 | GT, DWT, length, beam, draught, build date, builder, port | – |
-| Medium | Cebu | 9968437 | GT, DWT, length, beam, draught, build date, builder, port | – |
-| Medium | OOCL Oakland | 9367190 | draught | DWT, length, beam |
-| Medium | Glen Canyon | 9302097 | MMSI, DWT, beam, draught | – |
-| Medium | OOCL Kuala Lumpur | 9367176 | port | DWT, beam |
-| Low | SPIL Nirmala | 9367803 | draught | – |
-
-### DNV
-
-| Priority | Ship | IMO | Missing | VF only |
-|---|---|---|---|---|
-| Medium | Monica | 9971006 | GT, DWT, length, beam, draught, build date, builder, port | – |
-| Medium | Pepi Star | 9971020 | GT, DWT, length, beam, draught, build date, builder, port | – |
-| Medium | Stephania K | 9971018 | GT, DWT, length, beam, draught, build date, builder, port | – |
-| Medium | Anina | 9354351 | MMSI, call sign, flag, DWT, beam, draught, port | – |
-| Medium | Montpellier | 9314973 | MMSI, flag, DWT, beam | – |
-| Medium | Stratford | 9305491 | MMSI, flag, DWT, beam | – |
-| Medium | Vancouver | 9363364 | MMSI, DWT, beam, draught | – |
-| Medium | Lady Jane | 9297474 | MMSI, DWT, beam | – |
-| Medium | Rio Grande | 9363376 | DWT, beam, port | – |
-| Low | ALS Venus | 9525948 | MMSI | – |
-| Low | AS Anne | 9700251 | MMSI | – |
-| Low | Androusa | 9431769 | MMSI | – |
-| Low | Cape Fortius | 9734147 | MMSI | – |
-| Low | Cape Syros | 9676204 | MMSI | – |
-| Low | Nordic Istria | 9474383 | port | – |
-| Low | Norfolk | 9440813 | MMSI | – |
-| Low | Northern Majestic | 9252565 | MMSI | – |
-| Low | Protostar | 9360257 | MMSI | – |
-| Low | Singapore | 9256224 | MMSI | – |
-
 ### Bureau Veritas
 
 | Priority | Ship | IMO | Missing | VF only |
@@ -474,26 +430,67 @@ Class societies come from the [IACS vessels-in-class file](https://iacs.org.uk/m
 | Medium | San Lorenzo | 9625293 | call sign, draught, builder, port | – |
 | Low | Manet | 9224958 | MMSI, beam | – |
 
-### China Classification Society
+## Register pulls done on 26 December 2026
 
-| Priority | Ship | IMO | Missing | VF only |
+34 ships: 19 from DNV, 4 from China Classification Society, and your records for 8 ClassNK, 2 Korean Register and 1 RINA. The statements are in `next_quickstatements.txt`, which has not been run.
+
+- ClassNK and Korean Register references cite the register search page, as I have no per-ship address. RINA cites your Leonardo Info link, which I could not open from here.
+- CCS gives a mean draught, so no draught was taken from it.
+- No builder was added where I found no Wikidata item for the yard.
+- Flags, call signs and ports that differ from a register are ended with an unknown date.
+- **Check before relying on OOCL as operator:** DNV shows Montpellier as Greta Qilian under the Bahamas flag, renamed since the IACS file of 17 December. The operator statement is left current.
+
+### Renamed on the register
+
+| Old label | New name | IMO |
+|---|---|---|
+| E.R. Montpellier | Greta Qilian | 9314973 |
+| Lloyd Don Carlos | RDO Brisbane | 9305491 |
+| YM Vancouver | Vancouver | 9363364 |
+| Sydney Trader | Lady Jane | 9297474 |
+| Zim Rio Grande | Rio Grande | 9363376 |
+| Queen Esther | AS Anne | 9700251 |
+| ALS Jupiter | Androusa | 9431769 |
+| CPO Norfolk | Norfolk | 9440813 |
+| San Francisco Express | Northern Majestic | 9252565 |
+| Protostar N | Protostar | 9360257 |
+| Glen Canyon Bridge | Glen Canyon | 9302097 |
+| Spil Nirmala | Nirmala | 9367803 |
+| ALS Vesta | Vesta | 9525950 |
+| Bardu | GSL Maren | 9504592 |
+
+### Register differs from a referenced value (left alone)
+
+| Ship | IMO | Field | On Wikidata | Register |
 |---|---|---|---|---|
-| Medium | COSCO Shipping Sakura | 9785794 | DWT, draught, build date, builder | – |
-| Medium | Teng Yun He | 9223758 | call sign, draught, builder, port | – |
-| Low | Xin Bei Lun | 9309966 | draught, builder | – |
-| Low | COSCO Shipping Planet (dual class) | 9795660 | draught | – |
-
-### Korean Register
-
-| Priority | Ship | IMO | Missing | VF only |
-|---|---|---|---|---|
-| Medium | Future | 9149847 | call sign, draught, port | – |
-| Low | ALS Vesta (dual class) | 9525950 | MMSI | – |
-
-### RINA
-
-| Priority | Ship | IMO | Missing | VF only |
-|---|---|---|---|---|
-| Low | GSL Maren | 9504592 | MMSI | – |
-
-Not listed: 6 ships that still have gaps but whose register I already pulled.
+| RDO Brisbane | 9305491 | length | 335 | 334.08 |
+| RDO Brisbane | 9305491 | draught | 14.5 | 14.673 |
+| Lady Jane | 9297474 | length | 294.1 | 294.51 |
+| ALS Venus | 9525948 | deadweight | 34409.4 | 34409 |
+| ALS Venus | 9525948 | beam | 29.87 | 29.81 |
+| AS Anne | 9700251 | deadweight | 25000 | 25238 |
+| Androusa | 9431769 | deadweight | 50264 | 53439 |
+| Androusa | 9431769 | draught | 12.6 | 13.04 |
+| Nordic Istria | 9474383 | length | 157.92 | 157.94 |
+| Norfolk | 9440813 | deadweight | 51727.3 | 56660 |
+| Norfolk | 9440813 | beam | 32.25 | 32.2 |
+| Norfolk | 9440813 | draught | 12.5 | 13.189 |
+| Northern Majestic | 9252565 | deadweight | 85400 | 94615 |
+| Northern Majestic | 9252565 | draught | 14.5 | 15.35 |
+| Protostar | 9360257 | deadweight | 37904.9 | 37905 |
+| Protostar | 9360257 | beam | 29.86 | 29.8 |
+| Singapore | 9256224 | deadweight | 38629 | 39791 |
+| Singapore | 9256224 | beam | 32.29 | 32.2 |
+| Singapore | 9256224 | draught | 12.75 | 12.95 |
+| Nirmala | 9367803 | length | 211.8 | 211.85 |
+| Future | 9149847 | deadweight | 24799 | 25948 |
+| Vesta | 9525950 | deadweight | 34376.3 | 34376 |
+| Vesta | 9525950 | length | 208.79 | 208.9 |
+| Vesta | 9525950 | beam | 29.86 | 29.8 |
+| GSL Maren | 9504592 | deadweight | 34085.9 | 35838 |
+| GSL Maren | 9504592 | beam | 30.08 | 29.8 |
+| GSL Maren | 9504592 | draught | 11.6 | 11.934 |
+| Teng Yun He | 9223758 | length | 179 | 179.7 |
+| Teng Yun He | 9223758 | beam | 27 | 27.6 |
+| COSCO Shipping Planet | 9795660 | length | 399.8 | 399.9 |
+| COSCO Shipping Planet | 9795660 | beam | 58.77 | 58.6 |
