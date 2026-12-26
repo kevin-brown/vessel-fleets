@@ -277,19 +277,19 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 
 #### China Classification Society (9)
 
-[CCS](https://www.ccs.org.cn). CCS gives no yard number, so none is listed here
+[CCS register search](https://www.ccs.org.cn/ccswzen/internationalShipsList?columnid=201900002000000123&shipname=CMA%20CGM). Each ship name links to its record. CCS gives no yard number, so none is listed here
 
 | Ship | IMO | Missing | Second source for | Also classed with |
 |---|---|---|---|---|
-| CMA CGM Jacques Junior | 9722716 | home port | – | Bureau Veritas |
-| CMA CGM Niagara | 9722675 | build date | operator, size and build year | Bureau Veritas |
-| CMA CGM Palais Royal | 9839181 | build date, builder | – | Bureau Veritas |
-| CMA CGM Rivoli | 9839193 | build date, builder | – | Bureau Veritas |
-| CMA CGM Columbia | 9722663 | build date | operator | Bureau Veritas |
-| CMA CGM Jacques Saadé | 9839179 | builder | – | Bureau Veritas |
-| CMA CGM Louvre | 9839143 | build date | operator | Bureau Veritas |
-| CMA CGM Montmartre | 9839155 | build date | operator | Bureau Veritas |
-| CMA CGM Trocadero | 9839167 | build date | – | Bureau Veritas |
+| [CMA CGM Jacques Junior](https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=16A0034) | 9722716 | home port | – | Bureau Veritas |
+| [CMA CGM Niagara](https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=15C0169) | 9722675 | build date | operator, size and build year | Bureau Veritas |
+| [CMA CGM Palais Royal](https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=20P0412) | 9839181 | build date, builder | – | Bureau Veritas |
+| [CMA CGM Rivoli](https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=21X0011) | 9839193 | build date, builder | – | Bureau Veritas |
+| [CMA CGM Columbia](https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=15J0152) | 9722663 | build date | operator | Bureau Veritas |
+| [CMA CGM Jacques Saadé](https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=20Y0283) | 9839179 | builder | – | Bureau Veritas |
+| [CMA CGM Louvre](https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=20Q0413) | 9839143 | build date | operator | Bureau Veritas |
+| [CMA CGM Montmartre](https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=21L0092) | 9839155 | build date | operator | Bureau Veritas |
+| [CMA CGM Trocadero](https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=21T0191) | 9839167 | build date | – | Bureau Veritas |
 
 #### Not listed by IACS (2)
 
