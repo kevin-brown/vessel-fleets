@@ -40,3 +40,12 @@ Q65237877|P1083|230|S854|"https://www.hl-cruises.com/fleet/expeditionships"|S147
 Q109382161|P1083|230|S854|"https://www.hl-cruises.com/fleet/expeditionships"|S1476|en:"Discover the HANSEATIC nature - HANSEATIC inspiration - HANSEATIC spirit"|S813|+2026-12-26T00:00:00Z/11
 Q63479735|P2261|22U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HANSEATIC NATURE (IMO 9817133)"|S813|+2026-12-26T00:00:00Z/11
 Q109382161|P2261|22U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HANSEATIC SPIRIT (IMO 9857640)"|S813|+2026-12-26T00:00:00Z/11
+Q63479735|P8047|Q233|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v121-25122026-EU MRV Publication of information"|S577|+2026-12-25T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q63479735|P8047|Q233|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HANSEATIC NATURE (IMO 9817133)"|S813|+2026-12-26T00:00:00Z/11
+Q63479735|P8047|Q778|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v121-25122026-EU MRV Publication of information"|S577|+2026-12-25T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q65237877|P8047|Q233|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2024-v259-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q65237877|P8047|Q233|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HANSEATIC INSPIRATION (IMO 9817145)"|S813|+2026-12-26T00:00:00Z/11
+Q65237877|P8047|Q778|P582|somevalue|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2024-v259-23122026-EU MRV Publication of information"|S577|+2026-12-23T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q63479735|P4519|2258U191118|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HANSEATIC NATURE (IMO 9817133)"|S813|+2026-12-26T00:00:00Z/11
+Q65237877|P4519|2268U191118|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: HANSEATIC INSPIRATION (IMO 9817145)"|S813|+2026-12-26T00:00:00Z/11
+Q65237877|P2261|22U11573|S854|"https://www.cruisemapper.com/ships/Hanseatic-Inspiration-1735"|S1476|en:"Hanseatic Inspiration Itinerary, Current Position, Ship Review"|S813|+2026-12-26T00:00:00Z/11
