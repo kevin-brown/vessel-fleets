@@ -21,6 +21,5 @@ Ships already covered in next_quickstatements.txt are no longer listed.
 | P191 Starobilsk | 19 October 1988 | [Q7866065](https://en.wikipedia.org/wiki/Ukrainian_patrol_vessel_Starobilsk) |
 | USCGC Hamilton | 6 December 2014 | [Q7866102](https://en.wikipedia.org/wiki/USCGC_Hamilton_%28WMSL-753%29) |
 | USCGC Manowar | 2001 | [Q7866135](https://en.wikipedia.org/wiki/USCGC_Manowar) |
-| USCGC Olivia Hooker | January 22, 2026 | [Q142617728](https://en.wikipedia.org/wiki/USCGC_Olivia_Hooker) |
 | USCGC Spencer | 28 June 1986 | [Q7866249](https://en.wikipedia.org/wiki/USCGC_Spencer_%28WMEC-905%29) |
 | USCGC Stone | 19 March 2021 | [Q104767167](https://en.wikipedia.org/wiki/USCGC_Stone) |
