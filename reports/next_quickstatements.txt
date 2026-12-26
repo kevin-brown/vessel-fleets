@@ -3305,3 +3305,119 @@ Q83603051|P176|Q11357146|S854|"https://www.classnk.or.jp/register/regships/regsh
 Q83603051|P617|"1235"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER USEFUL (IMO 9168879)"|S577|+2026-12-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q83603051|P729|+1999-12-15T00:00:00Z/11|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: EVER USEFUL (IMO 9168879)"|S577|+2026-12-01T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 -STATEMENT|Q83603051$DB1D02D4-BDC7-44A3-BE9A-2421C2A9A19D
+Q52380662|P137|Q706946|P582|somevalue|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q52380662|P1448|en:"Norfolk Express"|S854|"https://iacs.org.uk/membership/vessels-in-class"|S1476|en:"IACS Vessels in Class: NORFOLK EXPRESS (IMO 9665592)"|S577|+2026-12-17T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q52380662|P1448|mul:"Thalassa Hellas"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q52380662|Aen|"Thalassa Hellas"
+Q52380662|P1093|148667|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q52380662|P4519|152344U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q52380662|P1083|13808U488021|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q52380662|P2043|368.47U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q52380662|P2043|368.47U11573|S854|"https://www.hafen-hamburg.de/de/schiffe"|S813|+2020-01-23T00:00:00Z/11
+-STATEMENT|Q52380662$5318E81B-A422-426F-8CC9-9B30A084F7A4
+Q52380662|P2261|51U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q52380662|P729|+2013-09-16T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q52380662$0A2C8A26-BB2C-40A3-9255-945978258962
+Q83489254|P137|Q706946|P582|somevalue|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83489254|P1448|mul:"Savannah Express"|S854|"https://iacs.org.uk/membership/vessels-in-class"|S1476|en:"IACS Vessels in Class: SAVANNAH EXPRESS (IMO 9665607)"|S577|+2026-12-17T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q83489254|P1448|mul:"Thalassa Patris"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83489254|Aen|"Thalassa Patris"
+Q83489254|P1093|148667|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q83489254$F7940156-1AF3-4678-8F24-3F6F9F9ED926
+Q83489254|P4519|152344U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83489254|P1083|13808U488021|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83489254|P2043|368.47U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83489254|P2261|51.01U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83489254|P729|+2013-11-28T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q83489254$D211FFE5-C182-4C73-B66E-89F6F49C7848
+Q83490113|P137|Q706946|P582|somevalue|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83490113|P1448|en:"Baltimore Express"|S854|"https://iacs.org.uk/membership/vessels-in-class"|S1476|en:"IACS Vessels in Class: BALTIMORE EXPRESS (IMO 9665621)"|S577|+2026-12-17T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q83490113|P1448|mul:"Thalassa Elpida"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83490113|Aen|"Thalassa Elpida"
+Q83490113|P1093|148667|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q83490113$B622F48C-2AA3-4C2E-83DA-9D95F5A5DA31
+Q83490113|P4519|152344U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83490113|P1083|13808U488021|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83490113|P2043|368.47U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83490113|P2043|368.47U11573|S854|"https://www.hafen-hamburg.de/de/schiffe"|S813|+2020-01-23T00:00:00Z/11
+-STATEMENT|Q83490113$E7FCE24C-9252-45BA-9EC6-60F13B4AC098
+Q83490113|P2261|51U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83490113|P729|+2014-03-20T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q83490113$B7D0B270-DFCE-4E10-AEAA-BB668C83B7FE
+Q83490491|P137|Q706946|P582|somevalue|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83490491|P1448|en:"Los Angeles Express"|S854|"https://iacs.org.uk/membership/vessels-in-class"|S1476|en:"IACS Vessels in Class: LOS ANGELES EXPRESS (IMO 9665633)"|S577|+2026-12-17T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q83490491|P1448|en:"Thalassa Avra"|P582|somevalue|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83490491|Aen|"Thalassa Avra"
+Q83490491|P1093|148667|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83490491|P4519|152343.7U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83490491|P1083|13808U488021|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83490491|P2043|368.47U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q83490491$F5DF8706-1D98-4AAB-9B92-48C40AE3C6E2
+Q83490491|P2261|51U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83490491|P729|+2014-04-30T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q83490491$7DBB66E4-37DC-4DC6-B2E9-A06139570C0A
+Q83490506|P137|Q706946|P582|somevalue|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83490506|P1448|en:"Charleston Express"|S854|"https://iacs.org.uk/membership/vessels-in-class"|S1476|en:"IACS Vessels in Class: CHARLESTON EXPRESS (IMO 9665645)"|S577|+2026-12-17T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q83490506|P1448|mul:"Thalassa Niki"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83490506|Aen|"Thalassa Niki"
+Q83490506|P1093|148667|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q83490506$80A77F3F-5D62-4FF3-9F05-4A06B122DE48
+Q83490506|P4519|152344U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83490506|P1083|13808U488021|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83490506|P2043|368.47U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83490506|P2043|368.47U11573|S854|"https://www.hafen-hamburg.de/de/schiffe"|S813|+2020-01-23T00:00:00Z/11
+-STATEMENT|Q83490506$1C71F4CB-4F43-4373-9458-96FD7E8BB028
+Q83490506|P2261|51U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83490506|P729|+2014-06-18T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q83490506$C0CF2AE5-013E-48EF-B548-549753707B6E
+Q83490676|P137|Q706946|P582|somevalue|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83490676|P1448|en:"Houston Express"|S854|"https://iacs.org.uk/membership/vessels-in-class"|S1476|en:"IACS Vessels in Class: HOUSTON EXPRESS (IMO 9667150)"|S577|+2026-12-17T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q83490676|P1448|mul:"Thalassa Mana"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83490676|Aen|"Thalassa Mana"
+Q83490676|P1093|148667|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83490676|P4519|152344U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83490676|P1083|13808U488021|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83490676|P2043|368.47U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q83490676$4FF20E55-EE67-43FC-B580-0C5043E27469
+Q83490676|P2261|51U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83490676|P729|+2014-07-15T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q83490676$420F357F-2F34-43D5-A6A2-2CFC2EC9B275
+Q52380673|P137|Q706946|P582|somevalue|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q52380673|P1448|en:"Atlanta Express"|S854|"https://iacs.org.uk/membership/vessels-in-class"|S1476|en:"IACS Vessels in Class: ATLANTA EXPRESS (IMO 9667162)"|S577|+2026-12-17T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q52380673|P1448|en:"Thalassa Tyhi"|P582|somevalue|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q52380673|Aen|"Thalassa Tyhi"
+Q52380673|P1093|148667|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q52380673$A03444B4-AE3D-43CF-BF33-AA2385DBB5B7
+Q52380673|P4519|152344U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q52380673|P1083|13808U488021|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q52380673|P2043|368.47U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q52380673$23B6C1D2-5273-42E0-B519-055E4CCB961F
+Q52380673|P2261|51U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q52380673|P729|+2014-07-31T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q52380673$8BF2E5A1-C416-4133-9546-260468E9D19E
+Q83489355|P137|Q706946|P582|somevalue|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83489355|P1448|mul:"Oakland Express"|S854|"https://iacs.org.uk/membership/vessels-in-class"|S1476|en:"IACS Vessels in Class: OAKLAND EXPRESS (IMO 9667174)"|S577|+2026-12-17T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q83489355|P1448|mul:"Thalassa Doxa"|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83489355|Aen|"Thalassa Doxa"
+Q83489355|P1093|148667|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83489355|P4519|152344U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83489355|P1083|13808U488021|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83489355|P2043|368.47U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83489355|P2043|368.47U11573|S854|"https://www.hafen-hamburg.de/de/schiffe"|S813|+2020-01-23T00:00:00Z/11
+-STATEMENT|Q83489355$AED39540-704D-4D6C-AF55-898345EF328C
+Q83489355|P2261|51.01U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q83489355|P729|+2014-08-20T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q83489355$248F4ABD-F681-4ADF-AF1C-8728364EF661
+Q52380675|P137|Q706946|P582|somevalue|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q52380675|P1448|en:"Vancouver Express"|S854|"https://iacs.org.uk/membership/vessels-in-class"|S1476|en:"IACS Vessels in Class: VANCOUVER EXPRESS (IMO 9667186)"|S577|+2026-12-17T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
+Q52380675|P1448|en:"Thalassa Axia"|P582|somevalue|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q52380675|Aen|"Thalassa Axia"
+Q52380675|P1093|148667|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q52380675$DF48C0A5-538F-417D-AB5C-BC3CFC492D23
+Q52380675|P4519|152210U191118|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q52380675|P1083|13808U488021|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q52380675|P2043|368.47U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q52380675$BF1308EE-2A79-4B81-A05D-64FB840A9621
+Q52380675|P2261|51.01U11573|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+Q52380675|P729|+2014-09-30T00:00:00Z/11|S854|"https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp"|S1476|en:"Evergreen Line vessel particulars: T-Type Container Ships"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q52380675$DAFC9072-D3D2-4B15-A62E-7DE5F7FBC8A7

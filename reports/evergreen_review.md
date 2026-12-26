@@ -3,7 +3,7 @@
 ## Where things stand
 - Batches [91465](https://qs-dev.toolforge.org/batch/91465/) and
   [91689](https://qs-dev.toolforge.org/batch/91689/) ran.
-- Next batch: `next_quickstatements.txt` (3307 lines). Not yet run.
+- Next batch: `next_quickstatements.txt` (3423 lines). Not yet run.
 - The main source is now Evergreen Line's vessel particulars pages, which you pasted
   (https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp). They list 199 ships in
   14 classes, matching the overview's totals.
@@ -26,8 +26,10 @@
   particulars from your ClassNK screenshots.
 
 ## Judgement calls
-- **Nine Thalassa ships are left out.** Evergreen still lists them, but the IACS file of 2026-12-17
-  (DNV class) has each under a Hapag-Lloyd "Express" name.
+- **Nine Thalassa ships are former Evergreen ships.** Evergreen still lists them, but the IACS file
+  of 2026-12-17 has each under a Hapag-Lloyd "Express" name. The batch adds Evergreen as an ended
+  operator (end date unknown), Evergreen's figures, the old name, and an IACS reference on the new
+  name.
 
 | Evergreen lists | IMO | Now |
 |---|---|---|
@@ -41,8 +43,11 @@
 | Thalassa Doxa | 9667174 | Oakland Express |
 | Thalassa Axia | 9667186 | Vancouver Express |
 
-  Thalassa Patris and Doxa already show Hapag-Lloyd on Wikidata; the other seven show no operator.
-  They belong in a Hapag-Lloyd review.
+  All nine show Hapag-Lloyd on Wikidata, which is left as it is. Both operator statements have normal
+  rank, so plain queries return Evergreen too; the fleet spiders skip the ended one.
+- **Thalassa figures:** unreferenced values that disagree with Evergreen's are removed. That includes
+  a gross tonnage of 149,475 on Patris, Tyhi and Axia, which is referenced on their sisters and may be
+  the current measurement.
 - **Build date** goes in as service entry (P729), as existing items do.
 - **Deadweight** for the A class is Evergreen's 224,999 where Wikidata had none; its sisters show
   about 241,960 from other sources.
