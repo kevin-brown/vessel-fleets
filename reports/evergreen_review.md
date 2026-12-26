@@ -3,7 +3,7 @@
 ## Where things stand
 - Batches [91465](https://qs-dev.toolforge.org/batch/91465/) and
   [91689](https://qs-dev.toolforge.org/batch/91689/) ran.
-- Next batch: `next_quickstatements.txt` (2756 lines). Not yet run.
+- Next batch: `next_quickstatements.txt` (2811 lines). Not yet run.
 - The main source is now Evergreen Line's vessel particulars pages, which you pasted
   (https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp). They list 199 ships in
   14 classes, matching the overview's totals.
@@ -102,9 +102,15 @@ and is missing from it. Equasis history would show which of the others have left
 | 9975791 | EVER ALLY |
 
 ## Added at your request although Evergreen does not list them
-22 container ships named "Ever ..." from your ClassNK and ABS searches. Their name, IMO number,
-class and (ClassNK) flag are sourced. **Their operator statements (P137 = Evergreen Marine) have no
-reference:** the search results do not name an operator. To leave any out, delete its lines.
+22 container ships named "Ever ..." from your ClassNK and ABS searches. Their name, IMO number, class
+and flag are sourced (ClassNK ships and the five ABS ships whose pages you sent).
+- **Ever Magic:** operator cited to its ABS Owner tab, which gives Evergreen Marine (Asia) as
+  registered owner and no other operating company.
+- **Ever Meta and Model:** operator cited to the ABS Details page, which calls them an "Evergreen 15K
+  container carrier" project. This is weaker than an Owner tab.
+- **The other 19 have no reference for operator (P137).** To leave any out, delete its lines.
+
+Their TEU, where only ABS gives it (Ever Magic, Meta, Model, Omni, Wise), is ABS's round design figure.
 
 A source for each can come from the ABS Record Owner tab (operating company) or the ClassNK ship
 page (management company). For Ever Eclat, this article reports the delivery to Evergreen; its site
@@ -145,17 +151,17 @@ Evergreen as operator.
 
 ## Gaps after the next batch, by class register
 173 of 213 ships still lack something:
-Builder 112, Port 111, MMSI 106, Call sign 78, Yard no. 23, Flag 6.
+Builder 107, Port 106, MMSI 106, Call sign 73, Yard no. 18, Flag 1.
 Registers, from the IACS file of 2026-12-17: ABS https://ww2.eagle.org, ClassNK
 https://www.classnk.or.jp, Lloyd's Register https://www.lr.org, DNV https://vesselregister.dnv.com.
 
 Sorted by priority. **1** is missing a flag, **2** has a flag but no MMSI, **3** lacks only other
-details. ClassNK has no priority 2, as it does not show MMSI. Within a priority, ships with the most gaps come first.
+details. ClassNK and ABS have no priority 2, as they do not show MMSI. Within a priority, ships with the most gaps come first.
 
 | Register | Priority 1 | Priority 2 | Priority 3 |
 |---|---|---|---|
 | ClassNK | 0 | 0 | 85 |
-| ABS | 5 | 30 | 26 |
+| ABS | 0 | 0 | 39 |
 | Lloyd's Register | 1 | 6 | 12 |
 
 ### ClassNK (85)
@@ -254,54 +260,34 @@ Still without an MMSI (64): Ever Balmy, Ever Basis, Ever Beady, Ever Beamy, Ever
 | 3 | Green Celebrity | 9859923 | Port |
 | 3 | Green Clarity | 9859935 | Port |
 
-### ABS (61)
+### ABS (39)
+
+Only fields ABS shows are listed. It does not show MMSI: get that from ITU MARS
+(https://mmsapp.itu.int/mmsapp/ShipStation/list).
+
+Still without an MMSI (35): Ever Bliss, Ever Boomy, Ever Brace, Ever Brave, Ever Breed, Ever Certain, Ever Command, Ever Concert, Ever Consist, Ever Eagle, Ever Echo, Ever Fair, Ever Fame, Ever Far, Ever Fast, Ever Feat, Ever Fit, Ever Legacy, Ever Lucent, Ever Magi, Ever Magic, Ever Meta, Ever Model, Ever Omni, Ever Optima, Ever Outdo, Ever Steady, Ever Web, Ever Will, Ever Win, Ever Wise, Ever Wiz, Ital Bonny, Ital Bonus, Texas Triumph.
 
 | Priority | Ship | IMO | Missing |
 |---|---|---|---|
-| 1 | Ever Magic | 9935363 | Flag, Call sign, MMSI, Port, Builder, Yard no. |
-| 1 | Ever Meta | 9935428 | Flag, Call sign, MMSI, Port, Builder, Yard no. |
-| 1 | Ever Model | 9935430 | Flag, Call sign, MMSI, Port, Builder, Yard no. |
-| 1 | Ever Omni | 9919498 | Flag, Call sign, MMSI, Port, Builder, Yard no. |
-| 1 | Ever Wise | 9950844 | Flag, Call sign, MMSI, Port, Builder, Yard no. |
-| 2 | Ever Eagle | 9241310 | MMSI, Port, Builder |
-| 2 | Ever Fair | 9850886 | MMSI, Port, Builder |
-| 2 | Ever Fame | 9850800 | MMSI, Port, Builder |
-| 2 | Ever Far | 9850862 | MMSI, Port, Builder |
-| 2 | Ever Fast | 9850874 | MMSI, Port, Builder |
-| 2 | Ever Fit | 9850795 | MMSI, Port, Builder |
-| 2 | Ever Lucent | 9629067 | MMSI, Port, Builder |
-| 2 | Ever Magi | 9935222 | MMSI, Port, Builder |
-| 2 | Ital Bonny | 9786970 | Call sign, MMSI, Builder |
-| 2 | Ital Bonus | 9786994 | Call sign, MMSI, Builder |
-| 2 | Ever Feat | 9850898 | Call sign, MMSI |
-| 2 | Ever Legacy | 9595515 | MMSI, Port |
-| 2 | Ever Steady | 9300439 | MMSI, Builder |
-| 2 | Ever Bliss | 9786932 | MMSI |
-| 2 | Ever Boomy | 9787015 | MMSI |
-| 2 | Ever Brace | 9784116 | MMSI |
-| 2 | Ever Brave | 9784130 | MMSI |
-| 2 | Ever Breed | 9784154 | MMSI |
-| 2 | Ever Certain | 9903255 | MMSI |
-| 2 | Ever Command | 9903267 | MMSI |
-| 2 | Ever Concert | 9913834 | MMSI |
-| 2 | Ever Consist | 9919450 | MMSI |
-| 2 | Ever Echo | 1025227 | MMSI |
-| 2 | Ever Optima | 9919474 | MMSI |
-| 2 | Ever Outdo | 9913884 | MMSI |
-| 2 | Ever Web | 9950818 | MMSI |
-| 2 | Ever Will | 9950832 | MMSI |
-| 2 | Ever Win | 9950806 | MMSI |
-| 2 | Ever Wiz | 9950820 | MMSI |
-| 2 | Texas Triumph | 9737503 | MMSI |
 | 3 | Ever Laurel | 9595474 | Call sign, Port, Builder |
 | 3 | Ever Leader | 9595503 | Call sign, Port, Builder |
 | 3 | Ever Legend | 9604093 | Call sign, Port, Builder |
 | 3 | Ever Lively | 9604134 | Call sign, Port, Builder |
+| 3 | Ever Eagle | 9241310 | Port, Builder |
 | 3 | Ever Ethic | 9241293 | Call sign, Port |
+| 3 | Ever Fair | 9850886 | Port, Builder |
+| 3 | Ever Fame | 9850800 | Port, Builder |
+| 3 | Ever Far | 9850862 | Port, Builder |
+| 3 | Ever Fast | 9850874 | Port, Builder |
+| 3 | Ever Fit | 9850795 | Port, Builder |
 | 3 | Ever Focus | 9850537 | Port, Builder |
 | 3 | Ever Front | 9850549 | Port, Builder |
 | 3 | Ever Golden | 9811012 | Port, Builder |
 | 3 | Ever Lovely | 9629110 | Call sign, Port |
+| 3 | Ever Lucent | 9629067 | Port, Builder |
+| 3 | Ever Magi | 9935222 | Port, Builder |
+| 3 | Ital Bonny | 9786970 | Call sign, Builder |
+| 3 | Ital Bonus | 9786994 | Call sign, Builder |
 | 3 | Taipei Triumph | 9737498 | Port, Builder |
 | 3 | Ever Acme | 9943267 | Port |
 | 3 | Ever Aeon | 9943279 | Builder |
@@ -311,11 +297,14 @@ Still without an MMSI (64): Ever Balmy, Ever Basis, Ever Beady, Ever Beamy, Ever
 | 3 | Ever Envoy | 9241308 | Builder |
 | 3 | Ever Excel | 9241322 | Builder |
 | 3 | Ever Faith | 9850525 | Builder |
+| 3 | Ever Feat | 9850898 | Call sign |
 | 3 | Ever Forever | 9850575 | Builder |
 | 3 | Ever Gentle | 9820922 | Port |
 | 3 | Ever Given | 9811000 | Port |
+| 3 | Ever Legacy | 9595515 | Port |
 | 3 | Ever Legion | 9604110 | Builder |
 | 3 | Ever Salute | 9300477 | Builder |
+| 3 | Ever Steady | 9300439 | Builder |
 | 3 | Ever Strong | 9300441 | Builder |
 | 3 | Ital Way | 9950789 | Builder |
 | 3 | Ital Wit | 9950791 | Builder |
