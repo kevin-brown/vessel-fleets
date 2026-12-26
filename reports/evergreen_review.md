@@ -1,319 +1,149 @@
-# Evergreen fleet review, 2026-12-26
+# Evergreen fleet: ships with missing data
 
-## Where things stand
-- Batches [91465](https://qs-dev.toolforge.org/batch/91465/),
-  [91689](https://qs-dev.toolforge.org/batch/91689/) and
-  [92308](https://qs-dev.toolforge.org/batch/92308/) ran. All 3,423 commands of 92308 are verified on
-  Wikidata.
-- The main source is now Evergreen Line's vessel particulars pages, which you pasted
-  (https://www.evergreen-line.com/vesselparticulars/jsp/VSL_Index.jsp). They list 199 ships in
-  14 classes, matching the overview's totals.
-- `data/wikidata/evergreen.csv` now includes the Italia Marittima ships and has 218 rows.
-- Next batch: `next_quickstatements.txt` (19 lines, not yet run). It retires four ships that still
-  show Evergreen or Italia Marittima as current operator:
+116 ships, grouped by class register (IACS file of 2026-12-17).
 
-| Ship | Item | Fate | Source |
-|---|---|---|---|
-| Africa (1952) | Q27902773 | Laid up 31 January 1976, renamed Protea, broken up 1980 | ssMaritime |
-| Ever Level (1980) | Q1381937 | Later LT Prudent and Poseidon VII, scrapped at Chittagong 27 October 2008 | cargo-vessels-international.at; Robin des Bois #14 agrees |
-| Ever Greet (1984) | Q106223133 | Later LT Greet and Greet, sold for demolition in India, late 2012 | Robin des Bois #30 |
-| Ever Given (1986) | Q83606957 | Owned by Evergreen when sold for demolition in China, mid-2009 | Robin des Bois #17 |
-
-  Ever Level's and Greet's operator end dates are unknown. Their later names are added, and labels
-  keep the Evergreen name. Africa's flag on Wikidata, Panama, has no reference and is left as it is.
-
-## What batch 92308 did
-- Creates 65 items for listed ships that Wikidata lacks.
-- Adds Evergreen as operator to 62 existing items and adds Evergreen's page as a reference
-  on the 63 that already had it.
-- Fills missing yard number, tonnage, deadweight, length, breadth, TEU and build date from
-  Evergreen's pages.
-- Merges rounded figures into the more precise one, moving the references across.
-- Removes 24 other unreferenced figures that disagreed with Evergreen's and adds Evergreen's, sourced.
-- Where a referenced figure truly disagrees, keeps it and adds Evergreen's (70 cases).
-- Appends Evergreen's page as a reference where it agrees with an existing figure.
-- Replaces IMO-number labels with names.
-- Adds Taurus's MMSI, from ITU.
-- New items get flags from ITU or the US Coast Guard where one exists; 0 have none yet.
-- Ever Balmy, Obey, Onward, Opus and Viva also get port, call sign, builder, yard number and
-  particulars from your ClassNK screenshots.
-
-## Judgement calls
-- **Nine Thalassa ships are former Evergreen ships.** Evergreen still lists them, but the IACS file
-  of 2026-12-17 has each under a Hapag-Lloyd "Express" name. The batch adds Evergreen as an ended
-  operator (end date unknown), Evergreen's figures, the old name, and an IACS reference on the new
-  name.
-
-| Evergreen lists | IMO | Now |
-|---|---|---|
-| Thalassa Hellas | 9665592 | Norfolk Express |
-| Thalassa Patris | 9665607 | Savannah Express |
-| Thalassa Elpida | 9665621 | Baltimore Express |
-| Thalassa Avra | 9665633 | Los Angeles Express |
-| Thalassa Niki | 9665645 | Charleston Express |
-| Thalassa Mana | 9667150 | Houston Express |
-| Thalassa Tyhi | 9667162 | Atlanta Express |
-| Thalassa Doxa | 9667174 | Oakland Express |
-| Thalassa Axia | 9667186 | Vancouver Express |
-
-  All nine show Hapag-Lloyd on Wikidata, which is left as it is. Both operator statements have normal
-  rank, so plain queries return Evergreen too; the fleet spiders skip the ended one.
-- **Thalassa figures:** unreferenced values that disagree with Evergreen's are removed. That includes
-  a gross tonnage of 149,475 on Patris, Tyhi and Axia, which is referenced on their sisters and may be
-  the current measurement.
-- **Build date** goes in as service entry (P729), as existing items do.
-- **Deadweight** for the A class is Evergreen's 224,999 where Wikidata had none; its sisters show
-  about 241,960 from other sources.
-- **Ever Viva:** Evergreen repeats Ever Vast's yard number (2460); ClassNK's H2462 is used.
-- **Ever Fore** gets no flag: the US Coast Guard record pairs a Liberian flag with a Panamanian
-  call sign.
-
-## ClassNK and ABS differences, both kept
-Deadweight on Ever Obey, Onward and Opus (ClassNK about 33,500; Evergreen 32,500). Build date on
-Ever Onward (8 and 10 August 2022) and Ever Viva (29 and 30 October 2024).
-From ABS:
-- **Deadweight:** Ever Optima (33,503) and Outdo (33,512) against 32,500; Ever Command, Concert and
-  Consist (about 22,380) against 21,500; Ever Echo (183,575 against 184,268).
-- **Gross tonnage:** Ever Echo (172,405 against 170,795).
-- **DWT:** Ever Eagle (75,898 against ABS's 75,873), Ever Utile (ClassNK 63,216 against 63,090). Ever Aria's ABS page also lists a second,
-  inactive freeboard assignment of 241,815.5, which is not added.
-- **TEU:** Ever Bliss (2,926 against 2,881), Ever Brace (2,910 against 2,867), Ever Lovely (9,532 against
-  ABS's 8,488).
-- **Hull numbers:** the five 1,900-class ships (ABS S-975 to S-979; Evergreen 232 to 236).
-- **Build date:** Texas Triumph (22 and 23 September 2017).
-
-ABS's round "design TEU" (2,300, 2,400, 1,900, 8,000, 14,000) is not cited where it is more than 1% from Evergreen's figure.
-Its cut-off lengths are cited on the fuller figure.
-
-## Rounded figures merged
-A figure counts as rounded when rounding or cutting off the precise one gives it, within 1%. The
-precise one stays and takes both sets of references, so a few sources now sit on a figure more
-precise than they state.
-- **Gross tonnage:** Ever Gentle (217600 into 217612).
-- **Deadweight:** Ever Chant (22390 into 22398).
-- **Length:** Ever Board (211 into 210.9), Ever Bless (211 into 210.9), Ever Golden (400 into 399.98), Ever Govern (399.9 into 399.98), Ever Faith (334 into 333.96), Ever Forward (334 into 333.96), Ever Fortune (334 into 333.96), Ever Focus (334 into 333.96), Ever Front (334 into 333.96), Ever Core (171.9 into 171.98), Ever Salute (300 into 299.99), Ever Alot (399.9 into 399.99), Ever Feat (333.9 into 333.95), Ever Edit (369 into 369.17), Ever Top (368 into 368.47), Tokyo Triumph (365.9 into 365.94), Ever Goods (400 into 399.98), Ever Genius (400 into 399.98), Ever Excel (300 into 299.99), Ever Lucent (335 into 334.8), Ever Lucky (335 into 334.98), Ever Glory (400 into 399.98), Ever Gentle (400 into 399.98), Ever Gifted (400 into 399.98), Ever Globe (400 into 399.98), Theseus (369 into 369.078), Ever Grade (400 into 399.98), Ever Greet (400 into 399.98), Toledo Triumph (365 into 365.94), Taipei Triumph (365.9 into 365.94), Ever Ace (399.9 into 399.98), Ever Aria (399.9 into 399.99), Ever Atop (399.9 into 399.99), Ever Aim (399.9 into 399.98), Ever Eon (369 into 369.17), Ever Alp (399.9 into 399.98), Ever Art (399.9 into 399.98), Ever Apex (399.9 into 399.99), Ever Ethic (299 into 299.99), Ever Leader (334 into 334.98), Ever Liven (334 into 334.98), Ever Laden (334 into 334.98), Ever Laurel (334 into 334.98), Ever Legion (334 into 334.98), Ever Lotus (334 into 334.98), Ever Legend (334 into 334.98), Ever Learned (334 into 334.98), Ever Loyal (334 into 334.98), Ever Liberal (334 into 334.98), Ever Lively (334 into 334.98), Ever Lenient (334 into 334.98), Ever Lissome (335 into 334.8), Ever Loading (334 into 334.8), Ever Linking (335 into 334.8), Ever Lucid (334 into 334.8), Ever Lovely (334 into 334.8), Ever Lifting (335 into 334.8), Ever Lunar (334 into 334.8), Ever Lyric (334 into 334.8), Ever Forever (333.9 into 333.96), Ever Shine (300 into 299.99), Ever Sigma (300 into 299.99), Ever Smart (300 into 299.99), Ever Smile (300 into 299.99), Ever Summit (300 into 299.99), Ever Safety (300 into 299.99), Ever Lasting (334 into 334.98), Ever Logic (335 into 334.98), Ever Living (335 into 334.8), Ever Mercy (366 into 366.107), Ever Mach (366 into 366.11), Ever Mega (366 into 366.11), Ever Muse (366.1 into 366.107).
-- **Breadth:** Ever Act (61.5 into 61.52), Ever Arm (61.5 into 61.52), Ever Atop (62 into 61.5).
-- **Build date:** 104 year-only dates give way to full dates.
-
-## Unreferenced figures replaced
-- **Gross tonnage:** Ever Burly (30000 → 32691), Talos (148386 → 149210), Tokyo Triumph (150709 → 152426), Theseus (148386 → 149210), Toledo Triumph (150709 → 152426), Ever Apex (230757 → 236228), Ever Logic (99640 → 99995).
-- **Deadweight:** Ever Burly (37259 → 36972), Ever Build (30000 → 36972), Ever Golden (199692 → 199089), Ever Given (199692 → 198886), Ever Govern (199489 → 198000), Ever Focus (135000 → 127076), Ever Cheer (22405 → 22398), Ever Charm (22382 → 22398), Ever Salute (78733 → 78268), Theseus (131600 → 153338), Toledo Triumph (146791 → 146186), Taipei Triumph (146792 → 146186).
-- **Length:** Ever Act (399.97 → 399.98), Ever Arm (399.97 → 399.98).
-- **Breadth:** Texas Triumph (51.33 → 51.2), Tampa Triumph (51.33 → 51.2).
-- **TEU:** Ever Given (25 → 20124).
-
-## Both figures kept (they disagree and the old one is referenced)
-- **Gross tonnage:** Ever Libra (99640 and 99995), Ever Lambent (99640 and 99995), Ever Steady (75246 and 76261), Ever Birth (32659 and 33266), Ever Superb (75246 and 76185), Ever Strong (75246 and 76261), Ever Goods (217600 and 219079), Ever Genius (217600 and 219400), Ever Legacy (98882 and 99995), Ever Lawful (98882 and 99995), Ever Lucent (100254 and 101063), Ever Lucky (98882 and 99995), Taurus (148386 and 149210), Ever Glory (217600 and 219775), Ever Gifted (217600 and 219352), Ever Globe (217600 and 219775), Ever Grade (217600 and 219158), Ever Leading (99640 and 99995), Ever Leader (98830 and 99995), Ever Liven (98882 and 99995), Ever Laurel (98830 and 99995), Ever Lotus (98830 and 99995), Ever Legend (98830 and 99995), Ever Learned (98882 and 99995), Ever Lively (98830 and 99995), Ever Lissome (99946 and 101063), Ever Lucid (99998 and 101063), Ever Lifting (99946 and 101063), Ever Lunar (99946 and 101063), Ever Shine (75246 and 76185), Ever Sigma (75246 and 76185), Ever Smart (75246 and 76185), Ever Smile (75246 and 76185), Ever Summit (75246 and 76261), Ever Safety (75246 and 76261), Ever Lasting (98882 and 99995), Ever Logic (98882 and 99995), Ever Living (100254 and 101063), Triton (148401 and 149210), Titan (148386 and 149210).
-- **Deadweight:** Talos (153803 and 153547), Taurus (165312 and 153337), Ever Ethic (75814 and 75898), Ever Leader (104504 and 103668), Ever Liven (104409 and 103668), Ever Laurel (104375 and 103668), Ever Legion (104216 and 103668), Ever Lotus (104262 and 103668), Ever Legend (104127 and 103668), Ever Learned (104286 and 103668), Ever Liberal (104103 and 103668), Ever Lively (104004 and 103668), Ever Lenient (104103 and 103668), Ever Lissome (104701 and 103891), Ever Loading (104300 and 103891), Ever Linking (104701 and 103891), Ever Lucid (104555 and 103891), Ever Lovely (104606 and 103891), Ever Lifting (104620 and 103891), Ever Lunar (104372 and 103891), Triton (153520 and 153264), Titan (153708 and 153453).
-- **Length:** Ever Given (399.94 and 399.98), Ever Libra (334.8 and 334.98), Ever Lambent (334.8 and 334.98), Ever Legacy (334.8 and 334.98), Ever Lawful (334.8 and 334.98), Ever Leading (334.8 and 334.98), Ever Lasting (334.8 and 334.98), Ever Logic (334.8 and 334.98).
-
-## Not on Evergreen's list
-These carry Evergreen as operator on Wikidata (or did in our roster) but Evergreen does not list
-them. I have not ended any statement. The page can lag: Ever Ally (9975791) was delivered in 2025
-and is missing from it. Equasis history would show which of the others have left.
-
-| IMO | Name on VesselFinder |
+| Missing | Where to get it |
 |---|---|
-| 9202170 | CAIRO PYRAMID |
-| 9226815 | ARKADIA |
-| 9249233 | EVER PRIDE |
-| 9975791 | EVER ALLY |
+| Port, Builder, Yard no., Call sign, Flag | The ship's page at its class register, below |
+| MMSI | ITU MARS (https://mmsapp.itu.int/mmsapp/ShipStation/list); ClassNK and ABS do not show it |
+| Operator | A charter announcement. Equasis and the class registers list no charterer |
 
-## Added at your request although Evergreen does not list them
-22 container ships named "Ever ..." from your ClassNK and ABS searches (19 join the fleet). Their name, IMO number, class
-and flag are sourced (ClassNK ships and the five ABS ships whose pages you sent).
-- **Ever Magic, Meta, Model and Wise:** operator cited to their ABS Owner tabs, which give Evergreen
-  Marine (Asia) as registered owner and no other operating company.
-- **Ever Omni, Origin and Outwit:** your Equasis pages show outside owners and managers, and no
-  Evergreen company (Omni: Shoei Kisen and SMTech; Origin: Toei; Outwit: Daiwa Kisen). At your request the batch sets
-  no operator for them, so they are created but are not in the Evergreen fleet. A web search found
-  no charter announcement for any of them.
-- **Ever Pearl and Prima:** operator cited to their ClassNK pages, which give an Evergreen company as
-  registered owner and manager. Their builder, Evergreen Shipyard Corp., has no Wikidata item that I
-  found, so it is not set.
-- **Ever Urban, Useful and Utile:** operator cited to their ClassNK pages, which give Evergreen
-  Marine Corp. (Taiwan) as manager and Greencompass Marine as registered owner.
-- **Ever Verse, Verve, Vibe, Vista and Vive:** operator cited to their ClassNK pages, which give
-  Evergreen Marine (Asia) as registered owner and Evergreen Marine Corp. (Taiwan) as manager.
-- **Ever Eclat, Edify, Educe, Magna and Match:** operator cited to their ClassNK pages, which give
-  Evergreen Marine (Asia) as registered owner and Evergreen Marine Corp. (Taiwan) as manager.
+Ever Pearl and Prima lack a builder only because Evergreen Shipyard Corp. has no Wikidata item that
+I found.
 
-Their TEU, where only ABS gives it (Ever Magic, Meta, Model, Omni, Wise), is ABS's round design figure.
+## ClassNK (68)
 
-## Flags changed on ClassNK's evidence
-- **Ever Greet and Ever Safety:** Panama to Singapore. The old call sign, MMSI and port are ended too.
-- **Ever Fine:** Liberia, where the US Coast Guard record showed Panama.
+Search https://www.classnk.or.jp/register/regships/regships.aspx by IMO number (ships have no direct links).
 
-## From VesselFinder
-102 MMSIs and 49 call signs, one page every 20 seconds. Each page's IMO number, name,
-flag and MMSI country prefix were checked first; on 53 ships its call sign also matched the
-register's. VesselFinder is a ship tracker, so these references are weaker than a register's.
-- **Ever Libra:** flag Taiwan, also from VesselFinder.
-- **Ever Greet:** VesselFinder still shows the Panama flag, but its MMSI and call sign are Singapore
-  ones, matching ClassNK.
+| Ship | IMO | Missing |
+|---|---|---|
+| Ever Aim | 9893917 | Call sign |
+| Ever Alp | 9893929 | Call sign |
+| Ever Art | 9893943 | Call sign |
+| Ever Basis | 9786968 | Port, Builder |
+| Ever Beady | 9786982 | Port, Builder |
+| Ever Befit | 9784128 | Port, Builder |
+| Ever Being | 9784142 | Port, Builder |
+| Ever Blink | 9790098 | Port, Builder |
+| Ever Bloom | 9787027 | Port, Builder |
+| Ever Career | 9904534 | Port, Builder |
+| Ever Cast | 9869978 | Port |
+| Ever Center | 9886990 | Port, Builder |
+| Ever Champ | 9950765 | Builder |
+| Ever Chant | 9869980 | Port |
+| Ever Chart | 9950777 | Builder |
+| Ever Chaste | 9887009 | Port, Builder |
+| Ever Cheer | 9870006 | Port, Builder |
+| Ever Clear | 9890874 | Port, Builder |
+| Ever Clever | 9903243 | Port, Builder |
+| Ever Compose | 9913810 | Port |
+| Ever Concise | 9913822 | Port, Builder |
+| Ever Conform | 9913846 | Port, Builder |
+| Ever Connect | 9919589 | Port, Builder |
+| Ever Convey | 9904522 | Port, Builder |
+| Ever Core | 9875070 | Port |
+| Ever Cozy | 9904510 | Builder |
+| Ever Create | 9904508 | Port, Builder |
+| Ever Crown | 9890886 | Port, Builder |
+| Ever Fashion | 9850836 | Port, Builder |
+| Ever Favor | 9850850 | Port, Builder, MMSI |
+| Ever Fine | 9850812 | Port, Builder |
+| Ever Fond | 9850848 | Port, Builder |
+| Ever Fore | 9850824 | Port, Builder |
+| Ever Full | 9850903 | Port, Builder |
+| Ever Gifted | 9786827 | Builder |
+| Ever Globe | 9786841 | Builder |
+| Ever Greet | 9832729 | Port |
+| Ever Logic | 9604081 | Port |
+| Ever Lucid | 9629055 | Call sign, Port |
+| Ever Lunar | 9629093 | Call sign, Port |
+| Ever Lyric | 9629108 | Call sign, Port |
+| Ever Mach | 9935210 | Port |
+| Ever Macro | 9935351 | Port, Builder |
+| Ever Mast | 9935246 | Port, Builder |
+| Ever Max | 9935208 | Port, Builder |
+| Ever Meed | 9935258 | Builder |
+| Ever Mild | 9935284 | Port, Builder |
+| Ever Mode | 9935296 | Port, Builder |
+| Ever Muse | 9935349 | Builder |
+| Ever Oath | 9913858 | Port, Builder |
+| Ever Ocean | 9872389 | Port, Builder |
+| Ever Order | 9872406 | Port, Builder |
+| Ever Orient | 9872377 | Builder |
+| Ever Origin | 9919486 | Operator |
+| Ever Outwit | 9913901 | Operator |
+| Ever Own | 9913860 | Port, Builder |
+| Ever Pearl | 9249219 | Builder |
+| Ever Prima | 9249245 | Builder |
+| Ever Safety | 9300465 | Port |
+| Ever Superb | 9300427 | Builder |
+| Ever Top | 9665619 | Yard no. |
+| Ever Vast | 9950959 | Port, Builder |
+| Ever Vera | 9950961 | Port, Builder |
+| Ever Vert | 9950985 | Port, Builder |
+| Ever Vim | 9950935 | Port, Builder |
+| Ever Vow | 9950947 | Port, Builder |
+| Green Celebrity | 9859923 | Port |
+| Green Clarity | 9859935 | Port |
 
-Left out, for you to check:
+## ABS (30)
 
-| Ship | IMO | VesselFinder | Batch or Wikidata |
-|---|---|---|---|
-| Ever Fit | 9850795 | Liberia, A8HI3, MMSI 636026643 | Panama, 3FNL4 (US Coast Guard) |
-| Ever Fame | 9850800 | Liberia, A8FP7, MMSI 636026642 | Panama, H9CF (US Coast Guard) |
-| Ever Favor | 9850850 | Liberia, 5LDS2, MMSI 636021387 | Liberia, 5LDS5 (US Coast Guard) |
-| Tampa Triumph | 9737462 | Liberia, A8CC7, MMSI 636026640 | Panama |
+Search https://absrecord.eagle.org/#/absrecord/search by IMO number and open the Details tab.
 
-The US Coast Guard keeps old records, so Ever Fit and Fame have probably moved to Liberia. Their ABS
-Record pages (and Tampa Triumph's and Ever Favor's register pages) would settle it.
+| Ship | IMO | Missing |
+|---|---|---|
+| Ever Acme | 9943267 | Port |
+| Ever Aeon | 9943279 | Builder |
+| Ever Eco | 1025203 | Builder |
+| Ever Elite | 9241281 | Builder |
+| Ever Envoy | 9241308 | Builder |
+| Ever Excel | 9241322 | Builder |
+| Ever Faith | 9850525 | Builder |
+| Ever Fame | 9850800 | Port, Builder, MMSI |
+| Ever Far | 9850862 | Port, Builder |
+| Ever Fast | 9850874 | Port, Builder |
+| Ever Fit | 9850795 | Port, Builder, MMSI |
+| Ever Focus | 9850537 | Port, Builder |
+| Ever Forever | 9850575 | Builder |
+| Ever Front | 9850549 | Port, Builder |
+| Ever Gentle | 9820922 | Port |
+| Ever Given | 9811000 | Port |
+| Ever Golden | 9811012 | Port, Builder |
+| Ever Legacy | 9595515 | Port |
+| Ever Legion | 9604110 | Builder |
+| Ever Lucent | 9629067 | Port, Builder |
+| Ever Magi | 9935222 | Port, Builder |
+| Ever Omni | 9919498 | Operator |
+| Ever Salute | 9300477 | Builder |
+| Ever Steady | 9300439 | Builder |
+| Ever Strong | 9300441 | Builder |
+| Ital Bonny | 9786970 | Builder |
+| Ital Bonus | 9786994 | Builder |
+| Ital Way | 9950789 | Builder |
+| Ital Wit | 9950791 | Builder |
+| Taipei Triumph | 9737498 | Port, Builder |
 
-## Remaining gaps, by class register
-113 of 213 ships still lack something:
-Builder 85, Port 80, Call sign 12, MMSI 4, Yard no. 1.
-Registers, from the IACS file of 2026-12-17: ABS https://ww2.eagle.org, ClassNK
-https://www.classnk.or.jp, Lloyd's Register https://www.lr.org, DNV https://vesselregister.dnv.com.
+## Lloyd's Register (18)
 
-Sorted by priority. **1** is missing a flag, **2** has a flag but no MMSI, **3** lacks only other
-details. ClassNK and ABS have no priority 2, as they do not show MMSI. Within a priority, ships with the most gaps come first.
+Search https://www.lr.org by IMO number.
 
-| Register | Priority 1 | Priority 2 | Priority 3 |
-|---|---|---|---|
-| ClassNK | 0 | 0 | 84 |
-| ABS | 0 | 0 | 38 |
-| Lloyd's Register | 0 | 1 | 17 |
-
-### ClassNK (66)
-
-Search https://www.classnk.or.jp/register/regships/regships.aspx by IMO number (ships have no direct
-links). Only fields ClassNK shows are listed. It does not show MMSI: get that from ITU MARS
-(https://mmsapp.itu.int/mmsapp/ShipStation/list).
-
-Still without an MMSI (1): Ever Favor.
-
-| Priority | Ship | IMO | Missing |
-|---|---|---|---|
-| 3 | Ever Pearl | 9249219 | Builder |
-| 3 | Ever Prima | 9249245 | Builder |
-| 3 | Ever Basis | 9786968 | Port, Builder |
-| 3 | Ever Beady | 9786982 | Port, Builder |
-| 3 | Ever Befit | 9784128 | Port, Builder |
-| 3 | Ever Being | 9784142 | Port, Builder |
-| 3 | Ever Blink | 9790098 | Port, Builder |
-| 3 | Ever Bloom | 9787027 | Port, Builder |
-| 3 | Ever Career | 9904534 | Port, Builder |
-| 3 | Ever Center | 9886990 | Port, Builder |
-| 3 | Ever Chaste | 9887009 | Port, Builder |
-| 3 | Ever Cheer | 9870006 | Port, Builder |
-| 3 | Ever Clear | 9890874 | Port, Builder |
-| 3 | Ever Clever | 9903243 | Port, Builder |
-| 3 | Ever Concise | 9913822 | Port, Builder |
-| 3 | Ever Conform | 9913846 | Port, Builder |
-| 3 | Ever Connect | 9919589 | Port, Builder |
-| 3 | Ever Convey | 9904522 | Port, Builder |
-| 3 | Ever Create | 9904508 | Port, Builder |
-| 3 | Ever Crown | 9890886 | Port, Builder |
-| 3 | Ever Fashion | 9850836 | Port, Builder |
-| 3 | Ever Favor | 9850850 | Port, Builder |
-| 3 | Ever Fine | 9850812 | Port, Builder |
-| 3 | Ever Fond | 9850848 | Port, Builder |
-| 3 | Ever Fore | 9850824 | Port, Builder |
-| 3 | Ever Full | 9850903 | Port, Builder |
-| 3 | Ever Lucid | 9629055 | Call sign, Port |
-| 3 | Ever Lunar | 9629093 | Call sign, Port |
-| 3 | Ever Lyric | 9629108 | Call sign, Port |
-| 3 | Ever Macro | 9935351 | Port, Builder |
-| 3 | Ever Mast | 9935246 | Port, Builder |
-| 3 | Ever Max | 9935208 | Port, Builder |
-| 3 | Ever Mild | 9935284 | Port, Builder |
-| 3 | Ever Mode | 9935296 | Port, Builder |
-| 3 | Ever Oath | 9913858 | Port, Builder |
-| 3 | Ever Ocean | 9872389 | Port, Builder |
-| 3 | Ever Order | 9872406 | Port, Builder |
-| 3 | Ever Own | 9913860 | Port, Builder |
-| 3 | Ever Vast | 9950959 | Port, Builder |
-| 3 | Ever Vera | 9950961 | Port, Builder |
-| 3 | Ever Vert | 9950985 | Port, Builder |
-| 3 | Ever Vim | 9950935 | Port, Builder |
-| 3 | Ever Vow | 9950947 | Port, Builder |
-| 3 | Ever Aim | 9893917 | Call sign |
-| 3 | Ever Alp | 9893929 | Call sign |
-| 3 | Ever Art | 9893943 | Call sign |
-| 3 | Ever Cast | 9869978 | Port |
-| 3 | Ever Champ | 9950765 | Builder |
-| 3 | Ever Chant | 9869980 | Port |
-| 3 | Ever Chart | 9950777 | Builder |
-| 3 | Ever Compose | 9913810 | Port |
-| 3 | Ever Core | 9875070 | Port |
-| 3 | Ever Cozy | 9904510 | Builder |
-| 3 | Ever Gifted | 9786827 | Builder |
-| 3 | Ever Globe | 9786841 | Builder |
-| 3 | Ever Greet | 9832729 | Port |
-| 3 | Ever Logic | 9604081 | Port |
-| 3 | Ever Mach | 9935210 | Port |
-| 3 | Ever Meed | 9935258 | Builder |
-| 3 | Ever Muse | 9935349 | Builder |
-| 3 | Ever Orient | 9872377 | Builder |
-| 3 | Ever Safety | 9300465 | Port |
-| 3 | Ever Superb | 9300427 | Builder |
-| 3 | Ever Top | 9665619 | Yard no. |
-| 3 | Green Celebrity | 9859923 | Port |
-| 3 | Green Clarity | 9859935 | Port |
-
-### ABS (29)
-
-Only fields ABS shows are listed. It does not show MMSI: get that from ITU MARS
-(https://mmsapp.itu.int/mmsapp/ShipStation/list).
-
-Still without an MMSI (2): Ever Fame, Ever Fit.
-
-| Priority | Ship | IMO | Missing |
-|---|---|---|---|
-| 3 | Ever Fame | 9850800 | Port, Builder |
-| 3 | Ever Far | 9850862 | Port, Builder |
-| 3 | Ever Fast | 9850874 | Port, Builder |
-| 3 | Ever Fit | 9850795 | Port, Builder |
-| 3 | Ever Focus | 9850537 | Port, Builder |
-| 3 | Ever Front | 9850549 | Port, Builder |
-| 3 | Ever Golden | 9811012 | Port, Builder |
-| 3 | Ever Lucent | 9629067 | Port, Builder |
-| 3 | Ever Magi | 9935222 | Port, Builder |
-| 3 | Taipei Triumph | 9737498 | Port, Builder |
-| 3 | Ever Acme | 9943267 | Port |
-| 3 | Ever Aeon | 9943279 | Builder |
-| 3 | Ever Eco | 1025203 | Builder |
-| 3 | Ever Elite | 9241281 | Builder |
-| 3 | Ever Envoy | 9241308 | Builder |
-| 3 | Ever Excel | 9241322 | Builder |
-| 3 | Ever Faith | 9850525 | Builder |
-| 3 | Ever Forever | 9850575 | Builder |
-| 3 | Ever Gentle | 9820922 | Port |
-| 3 | Ever Given | 9811000 | Port |
-| 3 | Ever Legacy | 9595515 | Port |
-| 3 | Ever Legion | 9604110 | Builder |
-| 3 | Ever Salute | 9300477 | Builder |
-| 3 | Ever Steady | 9300439 | Builder |
-| 3 | Ever Strong | 9300441 | Builder |
-| 3 | Ital Bonny | 9786970 | Builder |
-| 3 | Ital Bonus | 9786994 | Builder |
-| 3 | Ital Way | 9950789 | Builder |
-| 3 | Ital Wit | 9950791 | Builder |
-
-### Lloyd's Register (18)
-
-| Priority | Ship | IMO | Missing |
-|---|---|---|---|
-| 2 | Tampa Triumph | 9737462 | Call sign, MMSI, Port, Builder |
-| 3 | Ever Learned | 9604108 | Call sign, Port, Builder |
-| 3 | Ever Liberal | 9604160 | Call sign, Port, Builder |
-| 3 | Ever Liven | 9595527 | Call sign, Port, Builder |
-| 3 | Ever Future | 9850599 | Port, Builder |
-| 3 | Ever Linking | 9629043 | Call sign, Port |
-| 3 | Ever Lissome | 9629079 | Call sign, Port |
-| 3 | Ever Memo | 9935272 | Port, Builder |
-| 3 | Ever Most | 9935337 | Port, Builder |
-| 3 | Tokyo Triumph | 9737474 | Port, Builder |
-| 3 | Ever Fortune | 9850563 | Port |
-| 3 | Ever Forward | 9850551 | Port |
-| 3 | Ever Genius | 9786815 | Port |
-| 3 | Ever Glory | 9786839 | Builder |
-| 3 | Ever Lambent | 9595436 | Port |
-| 3 | Ever Lenient | 9604146 | Builder |
-| 3 | Ever Libra | 9595486 | Port |
-| 3 | Toledo Triumph | 9737486 | Builder |
+| Ship | IMO | Missing |
+|---|---|---|
+| Ever Fortune | 9850563 | Port |
+| Ever Forward | 9850551 | Port |
+| Ever Future | 9850599 | Port, Builder |
+| Ever Genius | 9786815 | Port |
+| Ever Glory | 9786839 | Builder |
+| Ever Lambent | 9595436 | Port |
+| Ever Learned | 9604108 | Call sign, Port, Builder |
+| Ever Lenient | 9604146 | Builder |
+| Ever Liberal | 9604160 | Call sign, Port, Builder |
+| Ever Libra | 9595486 | Port |
+| Ever Linking | 9629043 | Call sign, Port |
+| Ever Lissome | 9629079 | Call sign, Port |
+| Ever Liven | 9595527 | Call sign, Port, Builder |
+| Ever Memo | 9935272 | Port, Builder |
+| Ever Most | 9935337 | Port, Builder |
+| Tampa Triumph | 9737462 | Call sign, MMSI, Port, Builder |
+| Tokyo Triumph | 9737474 | Port, Builder |
+| Toledo Triumph | 9737486 | Builder |
