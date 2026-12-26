@@ -1068,6 +1068,27 @@ Q84261227|Lnb|"CMA CGM Balboa"
 Q84261227|Anb|"Cap Pasley"
 Q84261227|Lpap|"CMA CGM Balboa"
 Q84261227|Apap|"Cap Pasley"
+Q104378299|P587|"248729000"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM ABU DHABI, call sign 9HA4782 (updated 1 December 2022)"|S813|+2026-12-26T00:00:00Z/11
+Q104378299|P2317|"9HA4782"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM ABU DHABI, call sign 9HA4782 (updated 1 December 2022)"|S813|+2026-12-26T00:00:00Z/11
+Q104378299|P8047|Q233|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM ABU DHABI, call sign 9HA4782 (updated 1 December 2022)"|S813|+2026-12-26T00:00:00Z/11
+Q104378299|P1448|en:"CMA CGM Abu Dhabi"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM ABU DHABI, call sign 9HA4782 (updated 1 December 2022)"|S813|+2026-12-26T00:00:00Z/11
+Q104378299|Lde|"CMA CGM Abu Dhabi"
+Q104378299|Ade|"Nordmarsh"
+Q104378299|Len|"CMA CGM Abu Dhabi"
+Q104378299|Aen|"Nordmarsh"
+Q104378299|Lnb|"CMA CGM Abu Dhabi"
+Q104378299|Anb|"Nordmarsh"
+Q104378299|Lpap|"CMA CGM Abu Dhabi"
+Q104378299|Apap|"Nordmarsh"
+Q105767961|P587|"311044100"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM AFRICA FOUR, call sign C6YS9 (updated 18 October 2024)"|S813|+2026-12-26T00:00:00Z/11
+Q105767961|P2317|"C6YS9"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM AFRICA FOUR, call sign C6YS9 (updated 18 October 2024)"|S813|+2026-12-26T00:00:00Z/11
+Q105767961|P8047|Q778|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM AFRICA FOUR, call sign C6YS9 (updated 18 October 2024)"|S813|+2026-12-26T00:00:00Z/11
+Q105767960|P587|"311043200"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM AFRICA ONE, call sign C6YR8 (updated 7 January 2025)"|S813|+2026-12-26T00:00:00Z/11
+Q105767960|P2317|"C6YR8"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM AFRICA ONE, call sign C6YR8 (updated 7 January 2025)"|S813|+2026-12-26T00:00:00Z/11
+Q105767960|P8047|Q778|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM AFRICA ONE, call sign C6YR8 (updated 7 January 2025)"|S813|+2026-12-26T00:00:00Z/11
+Q52379277|P587|"311044200"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM AFRICA THREE, call sign C6YS8 (updated 16 August 2024)"|S813|+2026-12-26T00:00:00Z/11
+Q52379277|P2317|"C6YS8"|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM AFRICA THREE, call sign C6YS8 (updated 16 August 2024)"|S813|+2026-12-26T00:00:00Z/11
+Q52379277|P8047|Q778|S854|"https://www.itu.int/mmsapp/ShipStation/list"|S1476|en:"ITU MARS ship station: CMA CGM AFRICA THREE, call sign C6YS8 (updated 16 August 2024)"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"APL Saipan"
 LAST|Den|"container ship"

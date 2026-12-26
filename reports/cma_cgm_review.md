@@ -4,7 +4,7 @@ Scope is the spider's: CMA CGM, APL and Mercosul Line.
 
 ## The batch: `next_quickstatements.txt`
 
-1456 commands:
+1477 commands:
 
 - **123 existing ships** get CMA CGM as operator.
 - **31 new items** are created for ships with no Wikidata item found by IMO number or name.
@@ -15,7 +15,7 @@ Scope is the spider's: CMA CGM, APL and Mercosul Line.
 
 The preview changes the current flag of 45 existing ships and gives 17 ships a first one.
 
-**Sources:** 1083 lines carry a reference. The rest create items, set labels, aliases and descriptions, or remove statements.
+**Sources:** 1096 lines carry a reference. The rest create items, set labels, aliases and descriptions, or remove statements.
 
 Lint passes with no errors. The preview shows no failing lines. It does report four items with two flags and no end date, which is expected from the rule below. It ran against item copies taken earlier on 25 December; a query showed none of the cached items had changed since.
 
@@ -127,6 +127,17 @@ This is not the whole fleet. CMA CGM runs about 700 ships.
 - **Mercosul Line and most APL ships** outside the EU report.
 - **Out-of-date flags:** see the last section.
 - **CMA CGM Orsay** (1028059, Q142289146) is still labelled "IMO 1028059". I had only a tracker for the name.
+
+**Seen on ITU but not in this batch** (first page of a `CMA CGM` name search; I found no matching item in the ones I hold, and have not searched Wikidata for them):
+
+| Ship | IMO | Call sign | MMSI | Flag | ITU updated |
+|---|---|---|---|---|---|
+| CMA CGM A. Lincoln | 9780859 | 9HA4969 | 215125000 | Malta | 4 March 2024 |
+| CMA CGM Adventure | 9951575 | 9HA6168 | 249210000 | Malta | 2 June 2025 |
+| CMA CGM Agatha | 9763722 | MRUD2 | 232060070 | United Kingdom | 9 April 2025 |
+| CMA CGM Alaska | 9469572 | 9HA5189 | 215577000 | Malta | 1 August 2023 |
+| CMA CGM Alcazar | 9335197 | 3ENL3 | 357214000 | Panama | 18 March 2021 |
+| CMA CGM Alceste | 9997036 | 9HA6647 | 248469000 | Malta | 1 October 2026 |
 
 A sensible next batch is the chartered ships, starting with Seaspan, Costamare, Danaos, Global Ship Lease, MPC and Euroseas.
 
@@ -326,7 +337,7 @@ Ships where DNV names a CMA CGM company as owner or manager are not listed for o
 | NYK Themis | 9356696 | Q52377431 | owner, beam, yard no. | – | DNV |
 | Nefeli | 9491628 | Q105769553 | owner, official name | operator, size or build year | USCG |
 | Nicolas Delmas | 9220861 | Q52350310 | owner, beam, yard no. | operator | USCG |
-| Nordmarsh | 9802499 | Q104378299 | yard no., builder, official name | – | DNV |
+| Nordmarsh | 9802499 | Q104378299 | yard no., builder | – | DNV |
 | Nordsummer | 9321902 | Q84264535 | MMSI, official name | – | DNV |
 | Pocahontas | 9376892 | Q83641655 | MMSI, official name | – | DNV |
 | President Kennedy | 9295218 | Q84264430 | MMSI, official name | – | DNV |
@@ -385,6 +396,7 @@ The batch brings 36 of the 57 flags that looked out of date into line. A tracker
 
 121 ships would gain something from the ITU register (MARS). Each link opens the search page. A ship's own page has an address (`mmsapp.itu.int/mmsapp/shipstation/one/…`), but its number is ITU's own and I cannot work it out, so send that address with any screenshot and it becomes the reference. Paste the call sign there. Where two are shown, the sources differ, so try both. If none is shown or nothing is found, search by the name, then the old name.
 
+- **Quicker:** search the ship name `CMA CGM`, which matches partial names: 461 records on 31 pages. Then try `APL`. Copied text or saved pages work as well as screenshots.
 - **Check the match:** the name or IMO number should agree. The "ship ID" column is often a national number, not the IMO number.
 - **Check the date:** an old record can carry an earlier flag and MMSI.
 - **Already checked, so not listed:** 17 ships. This includes some whose flag or name is still unsettled above, where ITU alone will not decide it, and APL Saipan and CMA CGM Aquila, whose ITU records are old.
