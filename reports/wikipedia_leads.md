@@ -19,7 +19,6 @@ Ships already covered in next_quickstatements.txt are no longer listed.
 | Ship | Commissioned | Article |
 |---|---|---|
 | P191 Starobilsk | 19 October 1988 | [Q7866065](https://en.wikipedia.org/wiki/Ukrainian_patrol_vessel_Starobilsk) |
-| USCGC Calhoun | 20 April 2024 | [Q105063600](https://en.wikipedia.org/wiki/USCGC_Calhoun) |
 | USCGC David Duren | 27 June 2024 | [Q142339493](https://en.wikipedia.org/wiki/USCGC_David_Duren) |
 | USCGC Earl Cunningham | 2025-08-11 | [Q134719241](https://en.wikipedia.org/wiki/USCGC_Earl_Cunningham) |
 | USCGC Florence Finch | 24 October 2024 | [Q131521702](https://en.wikipedia.org/wiki/USCGC_Florence_Finch) |
