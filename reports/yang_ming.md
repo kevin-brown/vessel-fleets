@@ -117,17 +117,6 @@ Owner is left out: most ships lack it, and class registers generally do not sett
 | YM Moderation | 9664897 | yard no. |
 | YM Movement | 9660011 | yard no., width |
 
-### DNV (4 ships)
-
-[DNV vessel register](https://vesselregister.dnv.com/vesselregister). Automatic; already searched, so what is left is not in what I retrieved.
-
-| Ship | IMO | Missing |
-|---|---|---|
-| Annalisa P | 9437141 | builder |
-| YM Target | 9860934 | port |
-| YM Totality | 9860922 | port |
-| YM Wish | 9684641 | port |
-
 ### Bureau Veritas (4 ships)
 
 [BV Fleet](https://marine-offshore.bureauveritas.com/bv-fleet). Automatic; a test search by IMO number worked. Ship details not yet collected.
