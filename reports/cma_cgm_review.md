@@ -4,7 +4,7 @@ Covers CMA CGM, APL and Mercosul Line ships. The batch is `next_quickstatements.
 
 ## What the batch does
 
-4212 commands on 326 ships: 283 existing items and 43 new ones.
+4213 commands on 326 ships: 283 existing items and 43 new ones.
 
 - **Operator:** 175 existing ships and all 43 new ones get CMA CGM.
 - **Flags:** 103 existing ships change current flag and 36 get their first.
@@ -61,7 +61,7 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 | Missing | Ships | Where to look |
 |---|---|---|
 | Operator | 62 | CMA CGM releases and [fleet pages](https://www.cma-cgm.com); Equasis company history; charter lists from Seaspan, Costamare, Danaos, Global Ship Lease, MPC and Euroseas |
-| Build date | 144 | Class register (see the lists below); Equasis |
+| Build date | 143 | Class register (see the lists below); Equasis |
 | Beam | 68 | Class register |
 | Length | 39 | Class register |
 | Gross tonnage | 40 | Class register; Equasis |
@@ -183,7 +183,6 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 | CMA CGM Rundale | 9961300 | build date, yard no. | operator | – |
 | CMA CGM Saigon | 9357547 | build date, builder | operator | – |
 | CMA CGM T. Jefferson | 9780861 | operator, build date | – | – |
-| CMA CGM Thames | 9674567 | build date, yard no. | – | – |
 | CMA CGM Vasco de Gama | 9706889 | build date, builder | – | – |
 | CMA CGM Vela | 9354923 | operator, build date | – | – |
 | CMA CGM White | 9756092 | yard no., builder | operator, size and build year | – |
@@ -209,6 +208,7 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 | CMA CGM Spirit | 9372860 | build date | operator | – |
 | CMA CGM Sydney | 9315953 | build date | operator | – |
 | CMA CGM Tarragona | 9471214 | build date | operator | – |
+| CMA CGM Thames | 9674567 | yard no. | – | – |
 | CMA CGM Titan | 9399222 | yard no. | operator, size and build year | – |
 | CMA CGM Yukon | 9732606 | build date | operator, size and build year | – |
 | CMA CGM Zheng He | 9706906 | build date | – | – |

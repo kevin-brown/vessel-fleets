@@ -3531,6 +3531,7 @@ Q84262282|P176|Q497860|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/f
 Q52380702|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9674567/dalian-no-2-c9200-6"|S1476|en:"CMA CGM Group fleet: CMA CGM Thames"|S813|+2026-12-26T00:00:00Z/11
 Q52380702|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9674567/dalian-no-2-c9200-6"|S1476|en:"CMA CGM Group fleet: CMA CGM Thames"|S813|+2026-12-26T00:00:00Z/11
 Q52380702|P2317|"9HA3851"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9674567/dalian-no-2-c9200-6"|S1476|en:"CMA CGM Group fleet: CMA CGM Thames"|S813|+2026-12-26T00:00:00Z/11
+Q52380702|P571|+2015-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9674567/dalian-no-2-c9200-6"|S1476|en:"CMA CGM Group fleet: CMA CGM Thames"|S813|+2026-12-26T00:00:00Z/11
 Q52380702|P729|+2015-06-12T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9674567/dalian-no-2-c9200-6"|S1476|en:"CMA CGM Group fleet: CMA CGM Thames"|S813|+2026-12-26T00:00:00Z/11
 Q52380702|P1083|9365U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9674567/dalian-no-2-c9200-6"|S1476|en:"CMA CGM Group fleet: CMA CGM Thames"|S813|+2026-12-26T00:00:00Z/11
 Q52380702|P2261|48.2U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9674567/dalian-no-2-c9200-6"|S1476|en:"CMA CGM Group fleet: CMA CGM Thames"|S813|+2026-12-26T00:00:00Z/11
