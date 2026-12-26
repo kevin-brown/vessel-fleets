@@ -3753,6 +3753,193 @@ Q104377778|P1093|141950|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/
 Q104377778|P729|+2017-04-20T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9780847/cma-cgm-g-washington"|S1476|en:"CMA CGM Group fleet: CMA CGM G. Washington"|S813|+2026-12-26T00:00:00Z/11
 Q104377778|P571|+2017-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9780847/cma-cgm-g-washington"|S1476|en:"CMA CGM Group fleet: CMA CGM G. Washington"|S813|+2026-12-26T00:00:00Z/11
 Q104377778|P176|Q483231|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9780847/cma-cgm-g-washington"|S1476|en:"CMA CGM Group fleet: CMA CGM G. Washington"|S813|+2026-12-26T00:00:00Z/11
+Q105765496|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9351127/cma-cgm-georgia"|S1476|en:"CMA CGM Group fleet: CMA CGM Georgia"|S813|+2026-12-26T00:00:00Z/11
+Q105765496|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9351127/cma-cgm-georgia"|S1476|en:"CMA CGM Group fleet: CMA CGM Georgia"|S813|+2026-12-26T00:00:00Z/11
+Q105765496|P2317|"9HA5027"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9351127/cma-cgm-georgia"|S1476|en:"CMA CGM Group fleet: CMA CGM Georgia"|S813|+2026-12-26T00:00:00Z/11
+Q105765496|P1083|5095U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9351127/cma-cgm-georgia"|S1476|en:"CMA CGM Group fleet: CMA CGM Georgia"|S813|+2026-12-26T00:00:00Z/11
+Q105765496|P2262|13.5U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9351127/cma-cgm-georgia"|S1476|en:"CMA CGM Group fleet: CMA CGM Georgia"|S813|+2026-12-26T00:00:00Z/11
+Q105765496|P2261|32.2U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9351127/cma-cgm-georgia"|S1476|en:"CMA CGM Group fleet: CMA CGM Georgia"|S813|+2026-12-26T00:00:00Z/11
+Q105765496|P1093|54309|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9351127/cma-cgm-georgia"|S1476|en:"CMA CGM Group fleet: CMA CGM Georgia"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q105765496$C15AB704-0331-4B3F-A500-F5BB722CFEA1
+Q105765496|P729|+2008-05-16T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9351127/cma-cgm-georgia"|S1476|en:"CMA CGM Group fleet: CMA CGM Georgia"|S813|+2026-12-26T00:00:00Z/11
+Q105765496|P571|+2008-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9351127/cma-cgm-georgia"|S1476|en:"CMA CGM Group fleet: CMA CGM Georgia"|S813|+2026-12-26T00:00:00Z/11
+Q105765496|P176|Q483231|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9351127/cma-cgm-georgia"|S1476|en:"CMA CGM Group fleet: CMA CGM Georgia"|S813|+2026-12-26T00:00:00Z/11
+Q117027932|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9626558/cma-cgm-goal"|S1476|en:"CMA CGM Group fleet: CMA CGM Goal"|S813|+2026-12-26T00:00:00Z/11
+Q117027932|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9626558/cma-cgm-goal"|S1476|en:"CMA CGM Group fleet: CMA CGM Goal"|S813|+2026-12-26T00:00:00Z/11
+Q117027932|P2317|"9HA6667"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9626558/cma-cgm-goal"|S1476|en:"CMA CGM Group fleet: CMA CGM Goal"|S813|+2026-12-26T00:00:00Z/11
+Q117027932|P1083|1809U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9626558/cma-cgm-goal"|S1476|en:"CMA CGM Group fleet: CMA CGM Goal"|S813|+2026-12-26T00:00:00Z/11
+Q117027932|P2262|9.5U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9626558/cma-cgm-goal"|S1476|en:"CMA CGM Group fleet: CMA CGM Goal"|S813|+2026-12-26T00:00:00Z/11
+Q117027932|P2261|27.3U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9626558/cma-cgm-goal"|S1476|en:"CMA CGM Group fleet: CMA CGM Goal"|S813|+2026-12-26T00:00:00Z/11
+Q117027932|P1093|16770|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9626558/cma-cgm-goal"|S1476|en:"CMA CGM Group fleet: CMA CGM Goal"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q117027932$9200002D-3C6F-4D22-AE0F-E30599EE63FC
+Q117027932|P729|+2013-05-02T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9626558/cma-cgm-goal"|S1476|en:"CMA CGM Group fleet: CMA CGM Goal"|S813|+2026-12-26T00:00:00Z/11
+Q117027932|P571|+2013-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9626558/cma-cgm-goal"|S1476|en:"CMA CGM Group fleet: CMA CGM Goal"|S813|+2026-12-26T00:00:00Z/11
+Q117027932|P176|Q703928|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9626558/cma-cgm-goal"|S1476|en:"CMA CGM Group fleet: CMA CGM Goal"|S813|+2026-12-26T00:00:00Z/11
+Q104377790|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9780897/cma-cgm-j-madison"|S1476|en:"CMA CGM Group fleet: CMA CGM J. Madison"|S813|+2026-12-26T00:00:00Z/11
+Q104377790|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9780897/cma-cgm-j-madison"|S1476|en:"CMA CGM Group fleet: CMA CGM J. Madison"|S813|+2026-12-26T00:00:00Z/11
+Q104377790|P2317|"9HA4975"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9780897/cma-cgm-j-madison"|S1476|en:"CMA CGM Group fleet: CMA CGM J. Madison"|S813|+2026-12-26T00:00:00Z/11
+Q104377790|P1083|14402U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9780897/cma-cgm-j-madison"|S1476|en:"CMA CGM Group fleet: CMA CGM J. Madison"|S813|+2026-12-26T00:00:00Z/11
+Q104377790|P2262|16U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9780897/cma-cgm-j-madison"|S1476|en:"CMA CGM Group fleet: CMA CGM J. Madison"|S813|+2026-12-26T00:00:00Z/11
+Q104377790|P2261|48.2U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9780897/cma-cgm-j-madison"|S1476|en:"CMA CGM Group fleet: CMA CGM J. Madison"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q104377790$88069D13-E23B-4278-A050-97035E91FBAD
+Q104377790|P1093|141950|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9780897/cma-cgm-j-madison"|S1476|en:"CMA CGM Group fleet: CMA CGM J. Madison"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q104377790$E89A05DE-A611-412A-A420-10B19B3C6231
+Q104377790|P729|+2018-03-20T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9780897/cma-cgm-j-madison"|S1476|en:"CMA CGM Group fleet: CMA CGM J. Madison"|S813|+2026-12-26T00:00:00Z/11
+Q104377790|P571|+2018-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9780897/cma-cgm-j-madison"|S1476|en:"CMA CGM Group fleet: CMA CGM J. Madison"|S813|+2026-12-26T00:00:00Z/11
+Q104377790|P176|Q483231|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9780897/cma-cgm-j-madison"|S1476|en:"CMA CGM Group fleet: CMA CGM J. Madison"|S813|+2026-12-26T00:00:00Z/11
+Q24939330|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9722716/cma-cgm-jacques-junior"|S1476|en:"CMA CGM Group fleet: CMA CGM Jacques Junior"|S813|+2026-12-26T00:00:00Z/11
+Q24939330|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9722716/cma-cgm-jacques-junior"|S1476|en:"CMA CGM Group fleet: CMA CGM Jacques Junior"|S813|+2026-12-26T00:00:00Z/11
+Q24939330|P2317|"9HA4198"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9722716/cma-cgm-jacques-junior"|S1476|en:"CMA CGM Group fleet: CMA CGM Jacques Junior"|S813|+2026-12-26T00:00:00Z/11
+Q24939330|P1083|10034U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9722716/cma-cgm-jacques-junior"|S1476|en:"CMA CGM Group fleet: CMA CGM Jacques Junior"|S813|+2026-12-26T00:00:00Z/11
+Q24939330|P2262|14.5U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9722716/cma-cgm-jacques-junior"|S1476|en:"CMA CGM Group fleet: CMA CGM Jacques Junior"|S813|+2026-12-26T00:00:00Z/11
+Q24939330|P2043|299.9U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9722716/cma-cgm-jacques-junior"|S1476|en:"CMA CGM Group fleet: CMA CGM Jacques Junior"|S813|+2026-12-26T00:00:00Z/11
+Q24939330|P2261|48.2U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9722716/cma-cgm-jacques-junior"|S1476|en:"CMA CGM Group fleet: CMA CGM Jacques Junior"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q24939330$9B82D6C4-DFCB-46B3-BA0E-530D065494E0
+Q24939330|P1093|95680|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9722716/cma-cgm-jacques-junior"|S1476|en:"CMA CGM Group fleet: CMA CGM Jacques Junior"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q24939330$039E3CE2-16EB-4EDE-90EC-012FBC6343BE
+Q24939330|P729|+2016-03-10T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9722716/cma-cgm-jacques-junior"|S1476|en:"CMA CGM Group fleet: CMA CGM Jacques Junior"|S813|+2026-12-26T00:00:00Z/11
+Q24939330|P571|+2016-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9722716/cma-cgm-jacques-junior"|S1476|en:"CMA CGM Group fleet: CMA CGM Jacques Junior"|S813|+2026-12-26T00:00:00Z/11
+Q24939330|P176|Q489243|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9722716/cma-cgm-jacques-junior"|S1476|en:"CMA CGM Group fleet: CMA CGM Jacques Junior"|S813|+2026-12-26T00:00:00Z/11
+Q83631849|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9326770/cma-cgm-jamaica"|S1476|en:"CMA CGM Group fleet: CMA CGM Jamaica"|S813|+2026-12-26T00:00:00Z/11
+Q83631849|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9326770/cma-cgm-jamaica"|S1476|en:"CMA CGM Group fleet: CMA CGM Jamaica"|S813|+2026-12-26T00:00:00Z/11
+Q83631849|P2317|"9HA5225"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9326770/cma-cgm-jamaica"|S1476|en:"CMA CGM Group fleet: CMA CGM Jamaica"|S813|+2026-12-26T00:00:00Z/11
+Q83631849|P1083|4298U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9326770/cma-cgm-jamaica"|S1476|en:"CMA CGM Group fleet: CMA CGM Jamaica"|S813|+2026-12-26T00:00:00Z/11
+Q83631849|P2262|12.75U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9326770/cma-cgm-jamaica"|S1476|en:"CMA CGM Group fleet: CMA CGM Jamaica"|S813|+2026-12-26T00:00:00Z/11
+Q83631849|P2261|32.2U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9326770/cma-cgm-jamaica"|S1476|en:"CMA CGM Group fleet: CMA CGM Jamaica"|S813|+2026-12-26T00:00:00Z/11
+Q83631849|P1093|41899|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9326770/cma-cgm-jamaica"|S1476|en:"CMA CGM Group fleet: CMA CGM Jamaica"|S813|+2026-12-26T00:00:00Z/11
+Q83631849|P176|Q483231|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9326770/cma-cgm-jamaica"|S1476|en:"CMA CGM Group fleet: CMA CGM Jamaica"|S813|+2026-12-26T00:00:00Z/11
+Q84263985|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9696072/cma-cgm-kinabalu"|S1476|en:"CMA CGM Group fleet: CMA CGM Kinabalu"|S813|+2026-12-26T00:00:00Z/11
+Q84263985|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9696072/cma-cgm-kinabalu"|S1476|en:"CMA CGM Group fleet: CMA CGM Kinabalu"|S813|+2026-12-26T00:00:00Z/11
+Q84263985|P2317|"9HA6331"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9696072/cma-cgm-kinabalu"|S1476|en:"CMA CGM Group fleet: CMA CGM Kinabalu"|S813|+2026-12-26T00:00:00Z/11
+Q84263985|P1083|2202U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9696072/cma-cgm-kinabalu"|S1476|en:"CMA CGM Group fleet: CMA CGM Kinabalu"|S813|+2026-12-26T00:00:00Z/11
+Q84263985|P2262|9.5U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9696072/cma-cgm-kinabalu"|S1476|en:"CMA CGM Group fleet: CMA CGM Kinabalu"|S813|+2026-12-26T00:00:00Z/11
+Q84263985|P2261|30U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9696072/cma-cgm-kinabalu"|S1476|en:"CMA CGM Group fleet: CMA CGM Kinabalu"|S813|+2026-12-26T00:00:00Z/11
+Q84263985|P1093|25165|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9696072/cma-cgm-kinabalu"|S1476|en:"CMA CGM Group fleet: CMA CGM Kinabalu"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q84263985$33EDE2A3-0139-4DBB-A34E-D0E843FF2FF2
+Q84263985|P729|+2016-03-22T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9696072/cma-cgm-kinabalu"|S1476|en:"CMA CGM Group fleet: CMA CGM Kinabalu"|S813|+2026-12-26T00:00:00Z/11
+Q84263985|P571|+2016-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9696072/cma-cgm-kinabalu"|S1476|en:"CMA CGM Group fleet: CMA CGM Kinabalu"|S813|+2026-12-26T00:00:00Z/11
+Q105767911|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9450612/cma-cgm-la-scala"|S1476|en:"CMA CGM Group fleet: CMA CGM La Scala"|S813|+2026-12-26T00:00:00Z/11
+Q105767911|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9450612/cma-cgm-la-scala"|S1476|en:"CMA CGM Group fleet: CMA CGM La Scala"|S813|+2026-12-26T00:00:00Z/11
+Q105767911|P2317|"9HA5044"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9450612/cma-cgm-la-scala"|S1476|en:"CMA CGM Group fleet: CMA CGM La Scala"|S813|+2026-12-26T00:00:00Z/11
+Q105767911|P1083|8469U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9450612/cma-cgm-la-scala"|S1476|en:"CMA CGM Group fleet: CMA CGM La Scala"|S813|+2026-12-26T00:00:00Z/11
+Q105767911|P2262|15U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9450612/cma-cgm-la-scala"|S1476|en:"CMA CGM Group fleet: CMA CGM La Scala"|S813|+2026-12-26T00:00:00Z/11
+Q105767911|P2261|42.8U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9450612/cma-cgm-la-scala"|S1476|en:"CMA CGM Group fleet: CMA CGM La Scala"|S813|+2026-12-26T00:00:00Z/11
+Q105767911|P1093|90931|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9450612/cma-cgm-la-scala"|S1476|en:"CMA CGM Group fleet: CMA CGM La Scala"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q105767911$C77C7B79-FD19-46B9-8D40-885D040356E3
+Q105767911|P729|+2010-04-07T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9450612/cma-cgm-la-scala"|S1476|en:"CMA CGM Group fleet: CMA CGM La Scala"|S813|+2026-12-26T00:00:00Z/11
+Q105767911|P571|+2010-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9450612/cma-cgm-la-scala"|S1476|en:"CMA CGM Group fleet: CMA CGM La Scala"|S813|+2026-12-26T00:00:00Z/11
+Q105767911|P176|Q489243|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9450612/cma-cgm-la-scala"|S1476|en:"CMA CGM Group fleet: CMA CGM La Scala"|S813|+2026-12-26T00:00:00Z/11
+Q83631983|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9399193/cma-cgm-libra"|S1476|en:"CMA CGM Group fleet: CMA CGM Libra"|S813|+2026-12-26T00:00:00Z/11
+Q83631983|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9399193/cma-cgm-libra"|S1476|en:"CMA CGM Group fleet: CMA CGM Libra"|S813|+2026-12-26T00:00:00Z/11
+Q83631983|P2317|"9HA2021"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9399193/cma-cgm-libra"|S1476|en:"CMA CGM Group fleet: CMA CGM Libra"|S813|+2026-12-26T00:00:00Z/11
+Q83631983|P1083|11388U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9399193/cma-cgm-libra"|S1476|en:"CMA CGM Group fleet: CMA CGM Libra"|S813|+2026-12-26T00:00:00Z/11
+Q83631983|P2262|15.64U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9399193/cma-cgm-libra"|S1476|en:"CMA CGM Group fleet: CMA CGM Libra"|S813|+2026-12-26T00:00:00Z/11
+Q83631983|P2043|363.61U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9399193/cma-cgm-libra"|S1476|en:"CMA CGM Group fleet: CMA CGM Libra"|S813|+2026-12-26T00:00:00Z/11
+Q83631983|P2261|45.6U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9399193/cma-cgm-libra"|S1476|en:"CMA CGM Group fleet: CMA CGM Libra"|S813|+2026-12-26T00:00:00Z/11
+Q83631983|P1093|131332|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9399193/cma-cgm-libra"|S1476|en:"CMA CGM Group fleet: CMA CGM Libra"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q83631983$F57AF9F9-88B9-4D90-A228-663EEFB0DE03
+Q83631983|P729|+2010-07-16T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9399193/cma-cgm-libra"|S1476|en:"CMA CGM Group fleet: CMA CGM Libra"|S813|+2026-12-26T00:00:00Z/11
+Q83631983|P571|+2010-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9399193/cma-cgm-libra"|S1476|en:"CMA CGM Group fleet: CMA CGM Libra"|S813|+2026-12-26T00:00:00Z/11
+Q83631983|P176|Q483231|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9399193/cma-cgm-libra"|S1476|en:"CMA CGM Group fleet: CMA CGM Libra"|S813|+2026-12-26T00:00:00Z/11
+Q84263849|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9673654/cma-cgm-longoni"|S1476|en:"CMA CGM Group fleet: CMA CGM Longoni"|S813|+2026-12-26T00:00:00Z/11
+Q84263849|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9673654/cma-cgm-longoni"|S1476|en:"CMA CGM Group fleet: CMA CGM Longoni"|S813|+2026-12-26T00:00:00Z/11
+Q84263849|P2317|"9HA6453"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9673654/cma-cgm-longoni"|S1476|en:"CMA CGM Group fleet: CMA CGM Longoni"|S813|+2026-12-26T00:00:00Z/11
+Q84263849|P1083|1756U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9673654/cma-cgm-longoni"|S1476|en:"CMA CGM Group fleet: CMA CGM Longoni"|S813|+2026-12-26T00:00:00Z/11
+Q84263849|P2262|9.5U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9673654/cma-cgm-longoni"|S1476|en:"CMA CGM Group fleet: CMA CGM Longoni"|S813|+2026-12-26T00:00:00Z/11
+Q84263849|P2261|28.1U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9673654/cma-cgm-longoni"|S1476|en:"CMA CGM Group fleet: CMA CGM Longoni"|S813|+2026-12-26T00:00:00Z/11
+Q84263849|P1093|18826|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9673654/cma-cgm-longoni"|S1476|en:"CMA CGM Group fleet: CMA CGM Longoni"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q84263849$9C232718-2703-44C3-B901-8E8B57C21C50
+Q84263849|P729|+2014-12-01T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9673654/cma-cgm-longoni"|S1476|en:"CMA CGM Group fleet: CMA CGM Longoni"|S813|+2026-12-26T00:00:00Z/11
+Q84263849|P571|+2014-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9673654/cma-cgm-longoni"|S1476|en:"CMA CGM Group fleet: CMA CGM Longoni"|S813|+2026-12-26T00:00:00Z/11
+Q83632178|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9410806/cma-cgm-lyra"|S1476|en:"CMA CGM Group fleet: CMA CGM Lyra"|S813|+2026-12-26T00:00:00Z/11
+Q83632178|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9410806/cma-cgm-lyra"|S1476|en:"CMA CGM Group fleet: CMA CGM Lyra"|S813|+2026-12-26T00:00:00Z/11
+Q83632178|P2317|"9HA4972"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9410806/cma-cgm-lyra"|S1476|en:"CMA CGM Group fleet: CMA CGM Lyra"|S813|+2026-12-26T00:00:00Z/11
+Q83632178|P1083|11388U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9410806/cma-cgm-lyra"|S1476|en:"CMA CGM Group fleet: CMA CGM Lyra"|S813|+2026-12-26T00:00:00Z/11
+Q83632178|P2262|15.64U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9410806/cma-cgm-lyra"|S1476|en:"CMA CGM Group fleet: CMA CGM Lyra"|S813|+2026-12-26T00:00:00Z/11
+Q83632178|P2043|363.61U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9410806/cma-cgm-lyra"|S1476|en:"CMA CGM Group fleet: CMA CGM Lyra"|S813|+2026-12-26T00:00:00Z/11
+Q83632178|P2261|45.6U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9410806/cma-cgm-lyra"|S1476|en:"CMA CGM Group fleet: CMA CGM Lyra"|S813|+2026-12-26T00:00:00Z/11
+Q83632178|P1093|131332|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9410806/cma-cgm-lyra"|S1476|en:"CMA CGM Group fleet: CMA CGM Lyra"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q83632178$34203FEB-FFA7-4225-8515-256536CA3EFC
+Q83632178|P729|+2011-05-20T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9410806/cma-cgm-lyra"|S1476|en:"CMA CGM Group fleet: CMA CGM Lyra"|S813|+2026-12-26T00:00:00Z/11
+Q83632178|P571|+2010-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9410806/cma-cgm-lyra"|S1476|en:"CMA CGM Group fleet: CMA CGM Lyra"|S813|+2026-12-26T00:00:00Z/11
+Q83632178|P176|Q483231|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9410806/cma-cgm-lyra"|S1476|en:"CMA CGM Group fleet: CMA CGM Lyra"|S813|+2026-12-26T00:00:00Z/11
+Q105767232|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9409209/cma-cgm-maupassant"|S1476|en:"CMA CGM Group fleet: CMA CGM Maupassant"|S813|+2026-12-26T00:00:00Z/11
+Q105767232|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9409209/cma-cgm-maupassant"|S1476|en:"CMA CGM Group fleet: CMA CGM Maupassant"|S813|+2026-12-26T00:00:00Z/11
+Q105767232|P2317|"9HA5016"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9409209/cma-cgm-maupassant"|S1476|en:"CMA CGM Group fleet: CMA CGM Maupassant"|S813|+2026-12-26T00:00:00Z/11
+Q105767232|P1083|6574U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9409209/cma-cgm-maupassant"|S1476|en:"CMA CGM Group fleet: CMA CGM Maupassant"|S813|+2026-12-26T00:00:00Z/11
+Q105767232|P2262|14.5U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9409209/cma-cgm-maupassant"|S1476|en:"CMA CGM Group fleet: CMA CGM Maupassant"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q105767232$D27C07A3-1A71-4753-A5DC-7AF56471A74D
+Q105767232|P2043|299.2U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9409209/cma-cgm-maupassant"|S1476|en:"CMA CGM Group fleet: CMA CGM Maupassant"|S813|+2026-12-26T00:00:00Z/11
+Q105767232|P2261|40U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9409209/cma-cgm-maupassant"|S1476|en:"CMA CGM Group fleet: CMA CGM Maupassant"|S813|+2026-12-26T00:00:00Z/11
+Q105767232|P1093|73779|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9409209/cma-cgm-maupassant"|S1476|en:"CMA CGM Group fleet: CMA CGM Maupassant"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q105767232$B78EEE31-115B-44E4-8774-FF62CE5F8426
+Q105767232|P729|+2010-09-20T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9409209/cma-cgm-maupassant"|S1476|en:"CMA CGM Group fleet: CMA CGM Maupassant"|S813|+2026-12-26T00:00:00Z/11
+Q105767232|P571|+2010-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9409209/cma-cgm-maupassant"|S1476|en:"CMA CGM Group fleet: CMA CGM Maupassant"|S813|+2026-12-26T00:00:00Z/11
+Q105767232|P176|Q489195|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9409209/cma-cgm-maupassant"|S1476|en:"CMA CGM Group fleet: CMA CGM Maupassant"|S813|+2026-12-26T00:00:00Z/11
+Q84262240|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9473028/cma-cgm-melisande"|S1476|en:"CMA CGM Group fleet: CMA CGM Melisande"|S813|+2026-12-26T00:00:00Z/11
+Q84262240|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9473028/cma-cgm-melisande"|S1476|en:"CMA CGM Group fleet: CMA CGM Melisande"|S813|+2026-12-26T00:00:00Z/11
+Q84262240|P2317|"9HA2954"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9473028/cma-cgm-melisande"|S1476|en:"CMA CGM Group fleet: CMA CGM Melisande"|S813|+2026-12-26T00:00:00Z/11
+Q84262240|P1083|8721U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9473028/cma-cgm-melisande"|S1476|en:"CMA CGM Group fleet: CMA CGM Melisande"|S813|+2026-12-26T00:00:00Z/11
+Q84262240|P2262|14.65U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9473028/cma-cgm-melisande"|S1476|en:"CMA CGM Group fleet: CMA CGM Melisande"|S813|+2026-12-26T00:00:00Z/11
+Q84262240|P1093|91498|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9473028/cma-cgm-melisande"|S1476|en:"CMA CGM Group fleet: CMA CGM Melisande"|S813|+2026-12-26T00:00:00Z/11
+Q104379728|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839911/cma-cgm-mexico"|S1476|en:"CMA CGM Group fleet: CMA CGM Mexico"|S813|+2026-12-26T00:00:00Z/11
+Q104379728|P8047|Q334|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839911/cma-cgm-mexico"|S1476|en:"CMA CGM Group fleet: CMA CGM Mexico"|S813|+2026-12-26T00:00:00Z/11
+Q104379728|P2317|"9V3241"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839911/cma-cgm-mexico"|S1476|en:"CMA CGM Group fleet: CMA CGM Mexico"|S813|+2026-12-26T00:00:00Z/11
+Q104379728|P1083|15072U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839911/cma-cgm-mexico"|S1476|en:"CMA CGM Group fleet: CMA CGM Mexico"|S813|+2026-12-26T00:00:00Z/11
+Q104379728|P2262|16U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839911/cma-cgm-mexico"|S1476|en:"CMA CGM Group fleet: CMA CGM Mexico"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q104379728$32A93244-87AD-4F48-808B-88BC624E88E5
+Q104379728|P2043|366U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839911/cma-cgm-mexico"|S1476|en:"CMA CGM Group fleet: CMA CGM Mexico"|S813|+2026-12-26T00:00:00Z/11
+Q104379728|P2261|51U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839911/cma-cgm-mexico"|S1476|en:"CMA CGM Group fleet: CMA CGM Mexico"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q104379728$4B3FEDDF-A83D-4718-910F-5E78DD51F8FD
+Q104379728|P1093|149314|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839911/cma-cgm-mexico"|S1476|en:"CMA CGM Group fleet: CMA CGM Mexico"|S813|+2026-12-26T00:00:00Z/11
+Q104379728|P571|+2019-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839911/cma-cgm-mexico"|S1476|en:"CMA CGM Group fleet: CMA CGM Mexico"|S813|+2026-12-26T00:00:00Z/11
+Q104379728|P176|Q489251|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839911/cma-cgm-mexico"|S1476|en:"CMA CGM Group fleet: CMA CGM Mexico"|S813|+2026-12-26T00:00:00Z/11
+Q84261958|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9401099/cma-cgm-moliere"|S1476|en:"CMA CGM Group fleet: CMA CGM Moliere"|S813|+2026-12-26T00:00:00Z/11
+Q84261958|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9401099/cma-cgm-moliere"|S1476|en:"CMA CGM Group fleet: CMA CGM Moliere"|S813|+2026-12-26T00:00:00Z/11
+Q84261958|P2317|"9HA2072"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9401099/cma-cgm-moliere"|S1476|en:"CMA CGM Group fleet: CMA CGM Moliere"|S813|+2026-12-26T00:00:00Z/11
+Q84261958|P1083|6758U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9401099/cma-cgm-moliere"|S1476|en:"CMA CGM Group fleet: CMA CGM Moliere"|S813|+2026-12-26T00:00:00Z/11
+Q84261958|P2262|15U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9401099/cma-cgm-moliere"|S1476|en:"CMA CGM Group fleet: CMA CGM Moliere"|S813|+2026-12-26T00:00:00Z/11
+Q84261958|P2043|299.97U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9401099/cma-cgm-moliere"|S1476|en:"CMA CGM Group fleet: CMA CGM Moliere"|S813|+2026-12-26T00:00:00Z/11
+Q84261958|P1093|72884|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9401099/cma-cgm-moliere"|S1476|en:"CMA CGM Group fleet: CMA CGM Moliere"|S813|+2026-12-26T00:00:00Z/11
+Q84261958|P176|Q11250929|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9401099/cma-cgm-moliere"|S1476|en:"CMA CGM Group fleet: CMA CGM Moliere"|S813|+2026-12-26T00:00:00Z/11
+Q84261960|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9406611/cma-cgm-musset"|S1476|en:"CMA CGM Group fleet: CMA CGM Musset"|S813|+2026-12-26T00:00:00Z/11
+Q84261960|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9406611/cma-cgm-musset"|S1476|en:"CMA CGM Group fleet: CMA CGM Musset"|S813|+2026-12-26T00:00:00Z/11
+Q84261960|P2317|"9HA2284"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9406611/cma-cgm-musset"|S1476|en:"CMA CGM Group fleet: CMA CGM Musset"|S813|+2026-12-26T00:00:00Z/11
+Q84261960|P1083|6758U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9406611/cma-cgm-musset"|S1476|en:"CMA CGM Group fleet: CMA CGM Musset"|S813|+2026-12-26T00:00:00Z/11
+Q84261960|P2262|14.5U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9406611/cma-cgm-musset"|S1476|en:"CMA CGM Group fleet: CMA CGM Musset"|S813|+2026-12-26T00:00:00Z/11
+Q84261960|P1093|72884|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9406611/cma-cgm-musset"|S1476|en:"CMA CGM Group fleet: CMA CGM Musset"|S813|+2026-12-26T00:00:00Z/11
+Q84261960|P176|Q11250929|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9406611/cma-cgm-musset"|S1476|en:"CMA CGM Group fleet: CMA CGM Musset"|S813|+2026-12-26T00:00:00Z/11
+Q83652324|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9406623/cma-cgm-nerval"|S1476|en:"CMA CGM Group fleet: CMA CGM Nerval"|S813|+2026-12-26T00:00:00Z/11
+Q83652324|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9406623/cma-cgm-nerval"|S1476|en:"CMA CGM Group fleet: CMA CGM Nerval"|S813|+2026-12-26T00:00:00Z/11
+Q83652324|P2317|"9HA2361"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9406623/cma-cgm-nerval"|S1476|en:"CMA CGM Group fleet: CMA CGM Nerval"|S813|+2026-12-26T00:00:00Z/11
+Q83652324|P1083|6758U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9406623/cma-cgm-nerval"|S1476|en:"CMA CGM Group fleet: CMA CGM Nerval"|S813|+2026-12-26T00:00:00Z/11
+Q83652324|P2043|299.97U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9406623/cma-cgm-nerval"|S1476|en:"CMA CGM Group fleet: CMA CGM Nerval"|S813|+2026-12-26T00:00:00Z/11
+Q83652324|P2261|40U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9406623/cma-cgm-nerval"|S1476|en:"CMA CGM Group fleet: CMA CGM Nerval"|S813|+2026-12-26T00:00:00Z/11
+Q83652324|P1093|72884|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9406623/cma-cgm-nerval"|S1476|en:"CMA CGM Group fleet: CMA CGM Nerval"|S813|+2026-12-26T00:00:00Z/11
+Q83652324|P176|Q11250929|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9406623/cma-cgm-nerval"|S1476|en:"CMA CGM Group fleet: CMA CGM Nerval"|S813|+2026-12-26T00:00:00Z/11
+Q105765497|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9351141/cma-cgm-new-jersey"|S1476|en:"CMA CGM Group fleet: CMA CGM New Jersey"|S813|+2026-12-26T00:00:00Z/11
+Q105765497|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9351141/cma-cgm-new-jersey"|S1476|en:"CMA CGM Group fleet: CMA CGM New Jersey"|S813|+2026-12-26T00:00:00Z/11
+Q105765497|P2317|"9HA4998"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9351141/cma-cgm-new-jersey"|S1476|en:"CMA CGM Group fleet: CMA CGM New Jersey"|S813|+2026-12-26T00:00:00Z/11
+Q105765497|P1083|5095U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9351141/cma-cgm-new-jersey"|S1476|en:"CMA CGM Group fleet: CMA CGM New Jersey"|S813|+2026-12-26T00:00:00Z/11
+Q105765497|P2262|13.5U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9351141/cma-cgm-new-jersey"|S1476|en:"CMA CGM Group fleet: CMA CGM New Jersey"|S813|+2026-12-26T00:00:00Z/11
+Q105765497|P2261|32.2U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9351141/cma-cgm-new-jersey"|S1476|en:"CMA CGM Group fleet: CMA CGM New Jersey"|S813|+2026-12-26T00:00:00Z/11
+Q105765497|P1093|54309|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9351141/cma-cgm-new-jersey"|S1476|en:"CMA CGM Group fleet: CMA CGM New Jersey"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q105765497$A10F6A4C-8702-4873-B0DD-817BE381AD07
+Q105765497|P729|+2008-10-10T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9351141/cma-cgm-new-jersey"|S1476|en:"CMA CGM Group fleet: CMA CGM New Jersey"|S813|+2026-12-26T00:00:00Z/11
+Q105765497|P571|+2008-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9351141/cma-cgm-new-jersey"|S1476|en:"CMA CGM Group fleet: CMA CGM New Jersey"|S813|+2026-12-26T00:00:00Z/11
+Q105765497|P176|Q483231|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9351141/cma-cgm-new-jersey"|S1476|en:"CMA CGM Group fleet: CMA CGM New Jersey"|S813|+2026-12-26T00:00:00Z/11
+Q84255501|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9732589/cma-cgm-nile"|S1476|en:"CMA CGM Group fleet: CMA CGM Nile"|S813|+2026-12-26T00:00:00Z/11
+Q84255501|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9732589/cma-cgm-nile"|S1476|en:"CMA CGM Group fleet: CMA CGM Nile"|S813|+2026-12-26T00:00:00Z/11
+Q84255501|P2317|"9HA5841"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9732589/cma-cgm-nile"|S1476|en:"CMA CGM Group fleet: CMA CGM Nile"|S813|+2026-12-26T00:00:00Z/11
+Q84255501|P1083|9472U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9732589/cma-cgm-nile"|S1476|en:"CMA CGM Group fleet: CMA CGM Nile"|S813|+2026-12-26T00:00:00Z/11
+Q84255501|P2262|15U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9732589/cma-cgm-nile"|S1476|en:"CMA CGM Group fleet: CMA CGM Nile"|S813|+2026-12-26T00:00:00Z/11
+Q84255501|P2261|48.2U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9732589/cma-cgm-nile"|S1476|en:"CMA CGM Group fleet: CMA CGM Nile"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q84255501$585EDD59-B4DD-410D-8B0B-1426047400E5
+Q84255501|P1093|93702|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9732589/cma-cgm-nile"|S1476|en:"CMA CGM Group fleet: CMA CGM Nile"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q84255501$3CD0A439-59C1-4E95-B828-0599BE7B7D89
+Q84255501|P729|+2015-10-05T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9732589/cma-cgm-nile"|S1476|en:"CMA CGM Group fleet: CMA CGM Nile"|S813|+2026-12-26T00:00:00Z/11
+Q84255501|P571|+2015-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9732589/cma-cgm-nile"|S1476|en:"CMA CGM Group fleet: CMA CGM Nile"|S813|+2026-12-26T00:00:00Z/11
+Q84255501|P176|Q489251|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9732589/cma-cgm-nile"|S1476|en:"CMA CGM Group fleet: CMA CGM Nile"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Len|"APL Saipan"
 LAST|Den|"container ship"
