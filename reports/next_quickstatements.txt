@@ -463,3 +463,56 @@ Q105764801|P2043|263.23U11573|S854|"https://absrecord.eagle.org/"|S1476|en:"ABS 
 Q105764801|P2049|32.2U11573|S854|"https://absrecord.eagle.org/"|S1476|en:"ABS Record: OOCL ZHOUSHAN (IMO 9332195, class 06157666)"|S813|+2026-12-26T00:00:00Z/11
 Q105764801|P2262|12.8U11573|S854|"https://absrecord.eagle.org/"|S1476|en:"ABS Record: OOCL ZHOUSHAN (IMO 9332195, class 06157666)"|S813|+2026-12-26T00:00:00Z/11
 Q105764801|P176|Q15411288|P617|"H1370A"|S854|"https://absrecord.eagle.org/"|S1476|en:"ABS Record: OOCL ZHOUSHAN (IMO 9332195, class 06157666)"|S813|+2026-12-26T00:00:00Z/11
+Q143114001|P532|Q3748|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: DEAR PANEL (IMO 9972543, register 43030Y)"|S813|+2026-12-26T00:00:00Z/11
+Q143114001|P1093|29421|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: DEAR PANEL (IMO 9972543, register 43030Y)"|S813|+2026-12-26T00:00:00Z/11
+Q143114001|P4519|37237U191118|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: DEAR PANEL (IMO 9972543, register 43030Y)"|S813|+2026-12-26T00:00:00Z/11
+Q143114001|P2043|186U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: DEAR PANEL (IMO 9972543, register 43030Y)"|S813|+2026-12-26T00:00:00Z/11
+Q143114001|P2049|35U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: DEAR PANEL (IMO 9972543, register 43030Y)"|S813|+2026-12-26T00:00:00Z/11
+Q143114001|P2262|11U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: DEAR PANEL (IMO 9972543, register 43030Y)"|S813|+2026-12-26T00:00:00Z/11
+Q143114001|P571|+2025-01-07T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: DEAR PANEL (IMO 9972543, register 43030Y)"|S813|+2026-12-26T00:00:00Z/11
+Q143114001|P176|Q626585|P617|"4251"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: DEAR PANEL (IMO 9972543, register 43030Y)"|S813|+2026-12-26T00:00:00Z/11
+Q143113990|P532|Q3748|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: SEATRADE PERU (IMO 9976214, register 43275Q)"|S813|+2026-12-26T00:00:00Z/11
+Q143113990|P1093|18761|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: SEATRADE PERU (IMO 9976214, register 43275Q)"|S813|+2026-12-26T00:00:00Z/11
+Q143113990|P4519|23774U191118|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: SEATRADE PERU (IMO 9976214, register 43275Q)"|S813|+2026-12-26T00:00:00Z/11
+Q143113990|P2043|172U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: SEATRADE PERU (IMO 9976214, register 43275Q)"|S813|+2026-12-26T00:00:00Z/11
+Q143113990|P2049|28.4U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: SEATRADE PERU (IMO 9976214, register 43275Q)"|S813|+2026-12-26T00:00:00Z/11
+Q143113990|P2262|9.7U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: SEATRADE PERU (IMO 9976214, register 43275Q)"|S813|+2026-12-26T00:00:00Z/11
+Q143113990|P571|+2024-09-04T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: SEATRADE PERU (IMO 9976214, register 43275Q)"|S813|+2026-12-26T00:00:00Z/11
+Q143113990|P176|Q124418673|P617|"HCY-228"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: SEATRADE PERU (IMO 9976214, register 43275Q)"|S813|+2026-12-26T00:00:00Z/11
+Q143114002|P532|Q3748|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: SYMEON P (IMO 9972555, register 43031A)"|S813|+2026-12-26T00:00:00Z/11
+Q143114002|P1093|29421|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: SYMEON P (IMO 9972555, register 43031A)"|S813|+2026-12-26T00:00:00Z/11
+Q143114002|P4519|37237U191118|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: SYMEON P (IMO 9972555, register 43031A)"|S813|+2026-12-26T00:00:00Z/11
+Q143114002|P2043|186U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: SYMEON P (IMO 9972555, register 43031A)"|S813|+2026-12-26T00:00:00Z/11
+Q143114002|P2049|35U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: SYMEON P (IMO 9972555, register 43031A)"|S813|+2026-12-26T00:00:00Z/11
+Q143114002|P2262|11U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: SYMEON P (IMO 9972555, register 43031A)"|S813|+2026-12-26T00:00:00Z/11
+Q143114002|P571|+2025-01-08T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: SYMEON P (IMO 9972555, register 43031A)"|S813|+2026-12-26T00:00:00Z/11
+Q143114002|P176|Q626585|P617|"4252"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: SYMEON P (IMO 9972555, register 43031A)"|S813|+2026-12-26T00:00:00Z/11
+Q143113998|P532|Q12919|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: TENDER SOUL (IMO 9963516, register 42501Y)"|S813|+2026-12-26T00:00:00Z/11
+Q143113998|P1093|29421|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: TENDER SOUL (IMO 9963516, register 42501Y)"|S813|+2026-12-26T00:00:00Z/11
+Q143113998|P4519|38733U191118|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: TENDER SOUL (IMO 9963516, register 42501Y)"|S813|+2026-12-26T00:00:00Z/11
+Q143113998|P2043|186U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: TENDER SOUL (IMO 9963516, register 42501Y)"|S813|+2026-12-26T00:00:00Z/11
+Q143113998|P2049|35U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: TENDER SOUL (IMO 9963516, register 42501Y)"|S813|+2026-12-26T00:00:00Z/11
+Q143113998|P2262|11U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: TENDER SOUL (IMO 9963516, register 42501Y)"|S813|+2026-12-26T00:00:00Z/11
+Q143113998|P571|+2024-02-06T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: TENDER SOUL (IMO 9963516, register 42501Y)"|S813|+2026-12-26T00:00:00Z/11
+Q143113998|P176|Q626585|P617|"4236"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: TENDER SOUL (IMO 9963516, register 42501Y)"|S813|+2026-12-26T00:00:00Z/11
+Q83637371|Len|"Orca I"
+Q83637371|Lga|"Orca I"
+Q83637371|Aen|"CMA CGM Orca"
+Q83637371|P1448|mul:"Orca I"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: ORCA I (IMO 9318113, register 06884K)"|S813|+2026-12-26T00:00:00Z/11
+Q83637371|P2317|"3FPD6"|P582|somevalue|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: ORCA I (IMO 9318113, register 06884K)"|S813|+2026-12-26T00:00:00Z/11
+Q83637371|P2317|"A8YJ5"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: ORCA I (IMO 9318113, register 06884K)"|S813|+2026-12-26T00:00:00Z/11
+Q83637371|P8047|Q1014|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: ORCA I (IMO 9318113, register 06884K)"|S813|+2026-12-26T00:00:00Z/11
+Q83637371|P532|Q3306|P582|somevalue|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: ORCA I (IMO 9318113, register 06884K)"|S813|+2026-12-26T00:00:00Z/11
+Q83637371|P532|Q3748|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: ORCA I (IMO 9318113, register 06884K)"|S813|+2026-12-26T00:00:00Z/11
+Q83637371|P1093|54309|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: ORCA I (IMO 9318113, register 06884K)"|S813|+2026-12-26T00:00:00Z/11
+Q83637371|P4519|65954U191118|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: ORCA I (IMO 9318113, register 06884K)"|S813|+2026-12-26T00:00:00Z/11
+Q83637371|P2049|32.2U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: ORCA I (IMO 9318113, register 06884K)"|S813|+2026-12-26T00:00:00Z/11
+Q83637371|P2262|13.52U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: ORCA I (IMO 9318113, register 06884K)"|S813|+2026-12-26T00:00:00Z/11
+Q117027902|P1448|mul:"San Lorenzo"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: SAN LORENZO (IMO 9625293, register 28641J)"|S813|+2026-12-26T00:00:00Z/11
+Q117027902|P2317|"5BTN4"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: SAN LORENZO (IMO 9625293, register 28641J)"|S813|+2026-12-26T00:00:00Z/11
+Q117027902|P8047|Q229|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: SAN LORENZO (IMO 9625293, register 28641J)"|S813|+2026-12-26T00:00:00Z/11
+Q117027902|P532|Q185632|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: SAN LORENZO (IMO 9625293, register 28641J)"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q117027902$804D96B1-3098-485B-A79B-979AF024C7F7
+Q117027902|P2049|27.4U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: SAN LORENZO (IMO 9625293, register 28641J)"|S813|+2026-12-26T00:00:00Z/11|!S248|Q115433954|S854|"https://www.balticshipping.com/vessel/imo/9625293"|S1476|en:"SAN LORENZO, Container ship, IMO 9625293"
+Q117027902|P2262|6.7U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: SAN LORENZO (IMO 9625293, register 28641J)"|S813|+2026-12-26T00:00:00Z/11
+Q117027902|P176|Q8637936|P617|"GWS-433"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas BV Fleet: SAN LORENZO (IMO 9625293, register 28641J)"|S813|+2026-12-26T00:00:00Z/11

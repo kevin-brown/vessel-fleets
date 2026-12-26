@@ -316,7 +316,7 @@ Class societies come from the [IACS vessels-in-class file](https://iacs.org.uk/m
 |---|---|---|---|---|---|
 | ABS | 58 | 0 | 38 | 20 | ABS Record asks for a reCAPTCHA, so you need to open it yourself. |
 | Lloyd's Register | 9 | 2 | 4 | 3 | Not tried yet. |
-| Bureau Veritas | 7 | 0 | 6 | 1 | Not pulled: the public search at `marine-offshore.bureauveritas.com/bv-fleet` answered a few searches, then rejected them (HTTP 409). Open each ship's particulars yourself. |
+| Bureau Veritas | 1 | 0 | 0 | 1 | Manet: BV Fleet lists it as MSC Zambezi II (register 01041J). Its particulars are still to pull. |
 
 ### ABS
 
@@ -397,21 +397,16 @@ Class societies come from the [IACS vessels-in-class file](https://iacs.org.uk/m
 
 | Priority | Ship | IMO | Missing | VF only |
 |---|---|---|---|---|
-| Medium | Dear Panel | 9972543 | GT, DWT, length, beam, draught, build date, builder, port | – |
-| Medium | Seatrade Peru | 9976214 | GT, DWT, length, beam, draught, build date, builder, port | – |
-| Medium | Symeon P | 9972555 | GT, DWT, length, beam, draught, build date, builder, port | – |
-| Medium | Tender Soul | 9963516 | GT, DWT, length, beam, draught, build date, builder, port | – |
-| Medium | Orca I | 9318113 | MMSI, flag, DWT, beam, draught | – |
-| Medium | San Lorenzo | 9625293 | call sign, draught, builder, port | – |
 | Low | Manet | 9224958 | MMSI, beam | – |
 
 ## Register pulls done on 26 December 2026
 
-59 ships: 19 from DNV, 4 from China Classification Society, and your records for 25 ABS, 8 ClassNK, 2 Korean Register and 1 RINA. The statements are in `next_quickstatements.txt`, which has not been run.
+65 ships: 19 from DNV, 4 from China Classification Society, and your records for 25 ABS, 8 ClassNK, 2 Korean Register, 1 RINA and 6 Bureau Veritas. The statements are in `next_quickstatements.txt`, which has not been run.
 
 - ClassNK and Korean Register references cite the register search page, as I have no per-ship address. RINA cites your Leonardo Info link, which I could not open from here.
 - CCS gives a mean draught, so no draught was taken from it. Nor from ABS for Chennai, Seattle, Bremerhaven or Veracruz (none shown), or for Rotterdam, Southampton, Hamburg, Tokyo or Texas (moulded and scantling draughts do not both show the same figure).
 - ABS references cite the ABS Record front page with the class number, as I have no per-ship address.
+- Bureau Veritas references cite the BV Fleet search page with the register number.
 - No builder was added where I found no Wikidata item for the yard.
 - Flags, call signs and ports that differ from a register are ended with an unknown date.
 - **Check before relying on OOCL as operator:** DNV shows Montpellier as Greta Qilian under the Bahamas flag, renamed since the IACS file of 17 December. The operator statement is left current.
@@ -440,8 +435,6 @@ Class societies come from the [IACS vessels-in-class file](https://iacs.org.uk/m
 | OOCL Wisdom | length | 399 | 399.99 |
 | OOCL Southampton | deadweight | 105400 | 105317 |
 | OOCL Tokyo | deadweight | 105423 | 105066 |
-9.99 |
-| OOCL Southampton | deadweight | 105400 | 105317 |
 
 ### Register differs from a referenced value (left alone)
 
@@ -483,3 +476,4 @@ Class societies come from the [IACS vessels-in-class file](https://iacs.org.uk/m
 | OOCL Hamburg | 9252008 | gross tonnage | 89097 | 89588 |
 | OOCL Tokyo | 9310238 | gross tonnage | 89010 | 89705 |
 | OOCL Zeebrugge | 9908140 | length | 399, 399 | 399.99 |
+| San Lorenzo | 9625293 | length | 171 | 171.94 |
