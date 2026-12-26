@@ -1,0 +1,10 @@
+fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
+Disney Cruise Line,Disney Cruise Line,Disney Magic,9126807,308516000,The Bahamas,,,1998,,,294.0,83969,,,https://www.wikidata.org/wiki/Q198949
+Disney Cruise Line,Disney Cruise Line,Disney Wonder,9126819,308457000,The Bahamas,,,1999,,,294.0,84130,,,https://www.wikidata.org/wiki/Q198957
+Disney Cruise Line,Disney Cruise Line,Disney Dream,9434254,311042900,The Bahamas,,,2010,,,339.5,128000,9800,,https://www.wikidata.org/wiki/Q1228989
+Disney Cruise Line,Disney Cruise Line,Disney Fantasy,9445590,311058700,The Bahamas,,,2012,,,339.8,129750,,,https://www.wikidata.org/wiki/Q1228992
+Disney Cruise Line,Disney Cruise Line,Disney Adventure,9808986,311000934,The Bahamas,,,,,,342.7,208108,,,https://www.wikidata.org/wiki/Q76358629
+Disney Cruise Line,Disney Cruise Line,Disney Wish,9834739,311001098,The Bahamas,,,2022,,,341,144000,,,https://www.wikidata.org/wiki/Q101008728
+Disney Cruise Line,Disney Cruise Line,Disney Destiny,9834741,311001540,The Bahamas,,,2025,,,341.8,144000,,,https://www.wikidata.org/wiki/Q126368745
+Disney Cruise Line,Disney Cruise Line,Disney Treasure,9834753,311001221,The Bahamas,,,2024,,,341.8,144256,,,https://www.wikidata.org/wiki/Q113935680
+Disney Cruise Line,Disney Cruise Line,IMO 1081544,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q138717409
