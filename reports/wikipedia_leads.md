@@ -14,7 +14,6 @@ Ships already covered in next_quickstatements.txt are no longer listed.
 | USCGC Chautauqua (WHEC-41) | 1 August 1973 | Scrapped, 1974 | [Q11704093](https://en.wikipedia.org/wiki/USCGC_Chautauqua) |
 | USCGC Chinook | - | Transferred to the Lebanese Navy, 2023  | [Q142210848](https://en.wikipedia.org/wiki/USCGC_Chinook) |
 | USCGC Cormorant | February 18, 2022 | Decommissioned (no citation)| [Q142294710](https://en.wikipedia.org/wiki/USCGC_Cormorant) |
-| USCGC Pontchartrain | 19 October 1973 | Scrapped, 1974 | [Q7866226](https://en.wikipedia.org/wiki/USCGC_Pontchartrain_%28WHEC-70%29) |
 | USCGC Taney | 7 December 1986 | Museum ship | [Q2468103](https://en.wikipedia.org/wiki/USCGC_Taney) |
 | USS McCulloch | - | Became part of U.S. Coast Guard fleet, 28 January  | [Q1960884](https://en.wikipedia.org/wiki/USS_McCulloch) |
 | United States lightship Nantucket | - | Museum ship | [Q2270033](https://en.wikipedia.org/wiki/United_States_lightship_Nantucket_%28LV-112%29) |
@@ -53,7 +52,6 @@ Ships already covered in next_quickstatements.txt are no longer listed.
 | USCGC Morro Bay | 28 March 1981 | [Q110818710](https://en.wikipedia.org/wiki/USCGC_Morro_Bay) |
 | USCGC Nunivak | May 2, 1986 | [Q132152956](https://en.wikipedia.org/wiki/USCGC_Nunivak_%28WPB-1306%29) |
 | USCGC Olivia Hooker | January 22, 2026 | [Q142617728](https://en.wikipedia.org/wiki/USCGC_Olivia_Hooker) |
-| USCGC Pontchartrain | 28 July 1945 | [Q7866226](https://en.wikipedia.org/wiki/USCGC_Pontchartrain_%28WHEC-70%29) |
 | USCGC Seneca | May 9, 1987 | [Q7866241](https://en.wikipedia.org/wiki/USCGC_Seneca_%28WMEC-906%29) |
 | USCGC Smilax | 1 November 1944 | [Q7866245](https://en.wikipedia.org/wiki/USCGC_Smilax) |
 | USCGC Spencer | 28 June 1986 | [Q7866249](https://en.wikipedia.org/wiki/USCGC_Spencer_%28WMEC-905%29) |

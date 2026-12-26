@@ -166,3 +166,9 @@ Q126891400|P137|Q11224|P582|+1946-05-07T00:00:00Z/11|S854|"https://www.history.u
 Q126891400|P729|+1942-10-31T00:00:00Z/11|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Other-Vessels-Non-CG/Article/1834772/uss-lcil-326/"|S1476|en:"USS LCI(L)-326"|S813|+2026-12-26T00:00:00Z/11
 Q126891400|P730|+1946-05-07T00:00:00Z/11|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Other-Vessels-Non-CG/Article/1834772/uss-lcil-326/"|S1476|en:"USS LCI(L)-326"|S813|+2026-12-26T00:00:00Z/11
 Q126891400|P2043|48.3U11573|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Other-Vessels-Non-CG/Article/1834772/uss-lcil-326/"|S1476|en:"USS LCI(L)-326"|S813|+2026-12-26T00:00:00Z/11
+Q7866226|P137|Q11224|P582|+1973-10-19T00:00:00Z/11|S854|"https://web.archive.org/web/20120927190602/http://www.uscg.mil/history/webcutters/Pontchartrain1945.pdf"|S1476|en:"Pontchartrain, 1945"|S813|+2026-12-26T00:00:00Z/11
+Q7866226|P729|+1945-07-28T00:00:00Z/11|S854|"https://web.archive.org/web/20120927190602/http://www.uscg.mil/history/webcutters/Pontchartrain1945.pdf"|S1476|en:"Pontchartrain, 1945"|S813|+2026-12-26T00:00:00Z/11
+Q7866226|P730|+1973-10-19T00:00:00Z/11|S854|"https://web.archive.org/web/20120927190602/http://www.uscg.mil/history/webcutters/Pontchartrain1945.pdf"|S1476|en:"Pontchartrain, 1945"|S813|+2026-12-26T00:00:00Z/11
+Q7866226|P2043|77.4U11573|S854|"https://web.archive.org/web/20120927190602/http://www.uscg.mil/history/webcutters/Pontchartrain1945.pdf"|S1476|en:"Pontchartrain, 1945"|S813|+2026-12-26T00:00:00Z/11
+Q7866226|P879|"WPG-70"|S854|"https://web.archive.org/web/20120927190602/http://www.uscg.mil/history/webcutters/Pontchartrain1945.pdf"|S1476|en:"Pontchartrain, 1945"|S813|+2026-12-26T00:00:00Z/11
+Q7866226|P879|"WHEC-70"|S854|"https://web.archive.org/web/20120927190602/http://www.uscg.mil/history/webcutters/Pontchartrain1945.pdf"|S1476|en:"Pontchartrain, 1945"|S813|+2026-12-26T00:00:00Z/11
