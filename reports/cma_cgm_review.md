@@ -4,7 +4,7 @@ Covers CMA CGM, APL and Mercosul Line ships. The batch is `next_quickstatements.
 
 ## What the batch does
 
-7017 commands on 401 ships: 285 existing items and 116 new ones.
+7027 commands on 401 ships: 285 existing items and 116 new ones.
 
 - **Operator:** 244 existing ships and all 116 new ones get CMA CGM.
 - **Flags:** 104 existing ships change current flag and 36 get their first.
@@ -62,12 +62,12 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 | Missing | Ships | Where to look |
 |---|---|---|
 | Operator | 2 | CMA CGM releases and [fleet pages](https://www.cma-cgm.com); Equasis company history; charter lists from Seaspan, Costamare, Danaos, Global Ship Lease, MPC and Euroseas |
-| Build date | 108 | Class register (see the lists below); Equasis |
+| Build date | 107 | Class register (see the lists below); Equasis |
 | Beam | 1 | Class register |
 | Length | 1 | Class register |
 | Gross tonnage | 2 | Class register; Equasis |
 | Yard number | 162 | Class register; shipbuilder releases |
-| Builder | 95 | Class register; shipbuilder releases |
+| Builder | 94 | Class register; shipbuilder releases |
 | Home port | 78 | Class register; EU MRV |
 | Official name | 2 | Equasis; class register |
 | MMSI | 78 | Equasis; [IMO GISIS](https://gisis.imo.org) |
@@ -77,7 +77,7 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 
 ### Ships to look up in a class register
 
-187 ships, grouped by the society in the [IACS vessels-in-class file](https://iacs.org.uk/membership/vessels-in-class) of 17 December 2026. Each group is in priority order: flag, then call sign, then the number of facts missing. Search by IMO number. A register will not settle operator or MMSI.
+186 ships, grouped by the society in the [IACS vessels-in-class file](https://iacs.org.uk/membership/vessels-in-class) of 17 December 2026. Each group is in priority order: flag, then call sign, then the number of facts missing. Search by IMO number. A register will not settle operator or MMSI.
 
 #### Bureau Veritas (147)
 
@@ -275,13 +275,12 @@ CMA CGM Sambhar (9295969), CMA CGM America (9295971), CMA CGM Beira (9302956), C
 | CMA CGM Austral | 1093494 | build date, yard no., builder, home port | – | – |
 | CMA CGM Indian | 1093470 | build date, yard no., builder, home port | – | – |
 
-#### China Classification Society (10)
+#### China Classification Society (9)
 
 [CCS](https://www.ccs.org.cn). CCS gives no yard number, so none is listed here
 
 | Ship | IMO | Missing | Second source for | Also classed with |
 |---|---|---|---|---|
-| CMA CGM Concorde | 9839208 | build date, builder | – | Bureau Veritas |
 | CMA CGM Jacques Junior | 9722716 | home port | – | Bureau Veritas |
 | CMA CGM Niagara | 9722675 | build date | operator, size and build year | Bureau Veritas |
 | CMA CGM Palais Royal | 9839181 | build date, builder | – | Bureau Veritas |
@@ -303,7 +302,7 @@ Equasis names the class
 
 ### Ships that need another source
 
-113 ships where only the operator or MMSI is open, or whose class record is already used.
+114 ships where only the operator or MMSI is open, or whose class record is already used.
 
 | Ship | IMO | Missing | Second source for |
 |---|---|---|---|
@@ -324,6 +323,7 @@ Equasis names the class
 | CMA CGM Callao | 9395068 | builder | – |
 | CMA CGM Cebu | 9362736 | builder | operator |
 | CMA CGM Champs Elysees | 9839131 | builder | operator |
+| CMA CGM Concorde | 9839208 | yard no. | – |
 | CMA CGM Copper | 9996771 | MMSI | – |
 | CMA CGM Dakar | 9448827 | builder | – |
 | CMA CGM Debussy | 9445576 | build date | operator |
