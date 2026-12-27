@@ -54,7 +54,6 @@ Equasis names the class
 
 | Ship | IMO | Missing |
 |---|---|---|
-| CMA CGM Puerto Antioquia | 9275050 | beam, yard no., home port |
 
 ## Builders with no Wikidata item
 
