@@ -6,11 +6,6 @@ Links without an earlier visit are built from the name, so some may not exist.
 
 | Ship | IMO | Missing |
 |---|---|---|
-| [CMA CGM Bali](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9867827/cma-cgm-bali) | 9867827 | delivery date |
-| [CMA CGM Better Ways](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9950557/cma-cgm-better-ways) | 9950557 | delivery date |
-| [CMA CGM Big Sur](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938169/cma-cgm-big-sur) | 9938169 | delivery date, TEU |
-| [CMA CGM Boldness](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9948243/cma-cgm-boldness) | 9948243 | delivery date |
-| [CMA CGM Chile](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839935/cma-cgm-chile) | 9839935 | delivery date |
 | [CMA CGM Cobalt](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996680/cma-cgm-cobalt) | 9996680 | delivery date, TEU |
 | [CMA CGM Daytona](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9976654/cma-cgm-daytona) | 9976654 | builder, TEU |
 | [CMA CGM Dignity](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9897779/cma-cgm-dignity) | 9897779 | delivery date |

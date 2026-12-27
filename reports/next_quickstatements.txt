@@ -116,3 +116,23 @@ Q143076133|P2790|33298|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/f
 Q143076133|P4519|75729U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9926207/cma-cgm-baikal"|S1476|en:"CMA CGM Group fleet: CMA CGM Baikal"|S813|+2026-12-27T00:00:00Z/11
 -STATEMENT|Q104378299$87F34F05-83D3-4C4C-B25D-71247D67A5C6
 -STATEMENT|Q104378299$36D1499B-44C0-4C50-AA7E-8A0EB8A02B1F
+Q143076131|P2790|65402|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9867827/cma-cgm-bali"|S1476|en:"CMA CGM Group fleet: CMA CGM Bali"|S813|+2026-12-27T00:00:00Z/11
+Q143076131|P4519|158800U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9867827/cma-cgm-bali"|S1476|en:"CMA CGM Group fleet: CMA CGM Bali"|S813|+2026-12-27T00:00:00Z/11
+Q143076125|P2790|41630|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9950557/cma-cgm-better-ways"|S1476|en:"CMA CGM Group fleet: CMA CGM Better Ways"|S813|+2026-12-27T00:00:00Z/11
+Q143076125|P4519|84885.7U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9950557/cma-cgm-better-ways"|S1476|en:"CMA CGM Group fleet: CMA CGM Better Ways"|S813|+2026-12-27T00:00:00Z/11
+Q143076066|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938169/cma-cgm-big-sur"|S1476|en:"CMA CGM Group fleet: CMA CGM Big Sur"|S813|+2026-12-27T00:00:00Z/11
+Q143076066|P8047|Q142|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938169/cma-cgm-big-sur"|S1476|en:"CMA CGM Group fleet: CMA CGM Big Sur"|S813|+2026-12-27T00:00:00Z/11
+Q143076066|P176|Q81472|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938169/cma-cgm-big-sur"|S1476|en:"CMA CGM Group fleet: CMA CGM Big Sur"|S813|+2026-12-27T00:00:00Z/11
+Q143076066|P2317|"FMYS"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938169/cma-cgm-big-sur"|S1476|en:"CMA CGM Group fleet: CMA CGM Big Sur"|S813|+2026-12-27T00:00:00Z/11
+Q143076066|P729|+2024-08-12T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938169/cma-cgm-big-sur"|S1476|en:"CMA CGM Group fleet: CMA CGM Big Sur"|S813|+2026-12-27T00:00:00Z/11
+Q143076066|P1093|154598|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938169/cma-cgm-big-sur"|S1476|en:"CMA CGM Group fleet: CMA CGM Big Sur"|S813|+2026-12-27T00:00:00Z/11
+Q143076066|P2790|68860|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938169/cma-cgm-big-sur"|S1476|en:"CMA CGM Group fleet: CMA CGM Big Sur"|S813|+2026-12-27T00:00:00Z/11
+Q143076066|P4519|154128U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938169/cma-cgm-big-sur"|S1476|en:"CMA CGM Group fleet: CMA CGM Big Sur"|S813|+2026-12-27T00:00:00Z/11
+Q143076066|P2262|16U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938169/cma-cgm-big-sur"|S1476|en:"CMA CGM Group fleet: CMA CGM Big Sur"|S813|+2026-12-27T00:00:00Z/11
+Q143076066|P2043|366U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938169/cma-cgm-big-sur"|S1476|en:"CMA CGM Group fleet: CMA CGM Big Sur"|S813|+2026-12-27T00:00:00Z/11
+Q143076066|P2261|51U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938169/cma-cgm-big-sur"|S1476|en:"CMA CGM Group fleet: CMA CGM Big Sur"|S813|+2026-12-27T00:00:00Z/11
+Q143076123|P2790|45450|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9948243/cma-cgm-boldness"|S1476|en:"CMA CGM Group fleet: CMA CGM Boldness"|S813|+2026-12-27T00:00:00Z/11
+Q143076123|P4519|84861.5U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9948243/cma-cgm-boldness"|S1476|en:"CMA CGM Group fleet: CMA CGM Boldness"|S813|+2026-12-27T00:00:00Z/11
+Q143076123|P2043|272U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9948243/cma-cgm-boldness"|S1476|en:"CMA CGM Group fleet: CMA CGM Boldness"|S813|+2026-12-27T00:00:00Z/11
+Q143079148|P2790|68502|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839935/cma-cgm-chile"|S1476|en:"CMA CGM Group fleet: CMA CGM Chile"|S813|+2026-12-27T00:00:00Z/11
+Q143079148|P4519|156656U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839935/cma-cgm-chile"|S1476|en:"CMA CGM Group fleet: CMA CGM Chile"|S813|+2026-12-27T00:00:00Z/11
