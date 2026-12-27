@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 728
+- **No end date:** 727
 - **A date but no source:** 3
 
 Current as of 27 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -15,13 +15,12 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 
 ## No end date
 
-### Before 1700 (13)
+### Before 1700 (12)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
 | HMS Bull | [Q5550555](https://www.wikidata.org/wiki/Q5550555) | 1546 galley |  |
 | HMS Tiger | [Q4354414](https://www.wikidata.org/wiki/Q4354414) | 1546 warship |  |
-| Bonaventure | [Q5378638](https://www.wikidata.org/wiki/Q5378638) | 1567 galleon | [article](https://en.wikipedia.org/wiki/English_ship_Bonaventure_%281567%29) |
 | HMS Victory | [Q2522898](https://www.wikidata.org/wiki/Q2522898) | 1571 galleon |  |
 | Golden Hind | [Q546198](https://www.wikidata.org/wiki/Q546198) | 1577 galleon, flagship of Francis Drake's circumnavigation | [article](https://en.wikipedia.org/wiki/Golden_Hind) |
 | Lyon's Whelp | [Q6709608](https://www.wikidata.org/wiki/Q6709608) | 1628 full-rigged pinnace | [article](https://en.wikipedia.org/wiki/Lyon%27s_Whelp) |
