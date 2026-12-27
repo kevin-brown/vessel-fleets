@@ -31,14 +31,20 @@ Three more files end the remaining Royal Navy statements. No ship is in two file
 
 | File | Lines | End date | Reference |
 |---|---|---|---|
-| `royal_navy_ends_sourced.txt` | 6 | From a wreck, sinking or break-up event on the item | Copied from that event; I did not re-read the pages |
+| `royal_navy_ends_sourced.txt` | 26 | 6 from events on the item, 20 from Parkes (1922) | Event references (not re-read) or Parkes with page number |
 | `royal_navy_ends_dated.txt` | 158 | From the same kind of event | None: the event has none |
-| `royal_navy_ends_unknown.txt` | 7,021 | Unknown value | None |
+| `royal_navy_ends_unknown.txt` | 7,001 | Unknown value | None |
 
 - The last two break the project rule that every line has a reference, so `fleet.py lint` will reject them.
 - "Unknown" rests on age (nothing on the item later than 1979), or, for later and undated items, on my reading that they are not on the active list.
 - Held back: cancelled, planned or replica ships (30), items with two or more Royal Navy statements (3), and ships that may still be in use or are not yet built (Brecon, Cromer, the Type 26s, Patrick Blackett, Chiddingfold and one blank item).
 - Better sources exist but refuse Claude's crawler: Three Decks, uboat.net and the Dreadnought Project. Three Decks IDs are on about 2,000 items, if you want to check ships by hand.
+
+## From Parkes, *Ships of the Royal Navy* (1922)
+
+- **Invincible:** year 1916. The book says "sunk at Jutland" without giving the year.
+- **J-class submarines:** unknown value. The book says they were presented to Australia in 1918; I believe it was 1919.
+- **Chatham (Q729875):** left unknown and unsourced. The book has her going to New Zealand in 1920, but I recall that she later returned to the Royal Navy.
 
 ## Question for you
 

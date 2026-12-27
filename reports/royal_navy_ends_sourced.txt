@@ -4,3 +4,23 @@ Q5631393|P137|Q172771|P582|+1934-00-00T00:00:00Z/9|S248|Q6973052
 Q5633297|P137|Q172771|P582|+1942-12-09T00:00:00Z/11|S248|Q90807948|S854|"http://www.aberdeenships.com/single.asp?index=101486"|S813|+2022-01-30T00:00:00Z/11
 Q21036789|P137|Q172771|P582|+1957-12-00T00:00:00Z/10|S854|"https://www.navsource.org/archives/11/02338.htm"
 Q63863114|P137|Q172771|P582|+1952-11-07T00:00:00Z/11|S854|"https://www.clydeships.co.uk/view.php?ref=3348"
+Q96380135|P137|Q172771|P582|+1922-09-24T00:00:00Z/11|S854|"https://archive.org/details/shipsofroyalnavy00park"|S1476|en:"Ships of the Royal Navy"|S577|+1922-00-00T00:00:00Z/9|S304|"126"|S813|+2026-12-27T00:00:00Z/11
+Q1748893|P137|Q172771|P582|+1922-00-00T00:00:00Z/9|S854|"https://archive.org/details/shipsofroyalnavy00park"|S1476|en:"Ships of the Royal Navy"|S577|+1922-00-00T00:00:00Z/9|S304|"85"|S813|+2026-12-27T00:00:00Z/11
+Q907980|P137|Q172771|P582|+1916-00-00T00:00:00Z/9|S854|"https://archive.org/details/shipsofroyalnavy00park"|S1476|en:"Ships of the Royal Navy"|S577|+1922-00-00T00:00:00Z/9|S304|"30"|S813|+2026-12-27T00:00:00Z/11
+Q4354164|P137|Q172771|P582|+1920-00-00T00:00:00Z/9|S854|"https://archive.org/details/shipsofroyalnavy00park"|S1476|en:"Ships of the Royal Navy"|S577|+1922-00-00T00:00:00Z/9|S304|"65"|S813|+2026-12-27T00:00:00Z/11
+Q5630243|P137|Q172771|P582|+1919-00-00T00:00:00Z/9|S854|"https://archive.org/details/shipsofroyalnavy00park"|S1476|en:"Ships of the Royal Navy"|S577|+1922-00-00T00:00:00Z/9|S304|"136"|S813|+2026-12-27T00:00:00Z/11
+Q5633275|P137|Q172771|P582|+1919-00-00T00:00:00Z/9|S854|"https://archive.org/details/shipsofroyalnavy00park"|S1476|en:"Ships of the Royal Navy"|S577|+1922-00-00T00:00:00Z/9|S304|"155"|S813|+2026-12-27T00:00:00Z/11
+Q5630349|P137|Q172771|P582|+1919-00-00T00:00:00Z/9|S854|"https://archive.org/details/shipsofroyalnavy00park"|S1476|en:"Ships of the Royal Navy"|S577|+1922-00-00T00:00:00Z/9|S304|"156"|S813|+2026-12-27T00:00:00Z/11
+Q5630457|P137|Q172771|P582|+1919-00-00T00:00:00Z/9|S854|"https://archive.org/details/shipsofroyalnavy00park"|S1476|en:"Ships of the Royal Navy"|S577|+1922-00-00T00:00:00Z/9|S304|"156"|S813|+2026-12-27T00:00:00Z/11
+Q5630736|P137|Q172771|P582|+1919-00-00T00:00:00Z/9|S854|"https://archive.org/details/shipsofroyalnavy00park"|S1476|en:"Ships of the Royal Navy"|S577|+1922-00-00T00:00:00Z/9|S304|"168"|S813|+2026-12-27T00:00:00Z/11
+Q5630737|P137|Q172771|P582|+1919-00-00T00:00:00Z/9|S854|"https://archive.org/details/shipsofroyalnavy00park"|S1476|en:"Ships of the Royal Navy"|S577|+1922-00-00T00:00:00Z/9|S304|"168"|S813|+2026-12-27T00:00:00Z/11
+Q5632905|P137|Q172771|P582|somevalue|S854|"https://archive.org/details/shipsofroyalnavy00park"|S1476|en:"Ships of the Royal Navy"|S577|+1922-00-00T00:00:00Z/9|S304|"171"|S813|+2026-12-27T00:00:00Z/11
+Q5632906|P137|Q172771|P582|somevalue|S854|"https://archive.org/details/shipsofroyalnavy00park"|S1476|en:"Ships of the Royal Navy"|S577|+1922-00-00T00:00:00Z/9|S304|"171"|S813|+2026-12-27T00:00:00Z/11
+Q5632907|P137|Q172771|P582|somevalue|S854|"https://archive.org/details/shipsofroyalnavy00park"|S1476|en:"Ships of the Royal Navy"|S577|+1922-00-00T00:00:00Z/9|S304|"171"|S813|+2026-12-27T00:00:00Z/11
+Q5632908|P137|Q172771|P582|somevalue|S854|"https://archive.org/details/shipsofroyalnavy00park"|S1476|en:"Ships of the Royal Navy"|S577|+1922-00-00T00:00:00Z/9|S304|"171"|S813|+2026-12-27T00:00:00Z/11
+Q5632909|P137|Q172771|P582|somevalue|S854|"https://archive.org/details/shipsofroyalnavy00park"|S1476|en:"Ships of the Royal Navy"|S577|+1922-00-00T00:00:00Z/9|S304|"171"|S813|+2026-12-27T00:00:00Z/11
+Q5632911|P137|Q172771|P582|somevalue|S854|"https://archive.org/details/shipsofroyalnavy00park"|S1476|en:"Ships of the Royal Navy"|S577|+1922-00-00T00:00:00Z/9|S304|"171"|S813|+2026-12-27T00:00:00Z/11
+Q131405481|P137|Q172771|P582|somevalue|S854|"https://archive.org/details/shipsofroyalnavy00park"|S1476|en:"Ships of the Royal Navy"|S577|+1922-00-00T00:00:00Z/9|S304|"156"|S813|+2026-12-27T00:00:00Z/11
+Q131405713|P137|Q172771|P582|somevalue|S854|"https://archive.org/details/shipsofroyalnavy00park"|S1476|en:"Ships of the Royal Navy"|S577|+1922-00-00T00:00:00Z/9|S304|"159"|S813|+2026-12-27T00:00:00Z/11
+Q5633700|P137|Q172771|P582|somevalue|S854|"https://archive.org/details/shipsofroyalnavy00park"|S1476|en:"Ships of the Royal Navy"|S577|+1922-00-00T00:00:00Z/9|S304|"118"|S813|+2026-12-27T00:00:00Z/11
+Q5392991|P137|Q172771|P582|somevalue|S854|"https://archive.org/details/shipsofroyalnavy00park"|S1476|en:"Ships of the Royal Navy"|S577|+1922-00-00T00:00:00Z/9|S304|"118"|S813|+2026-12-27T00:00:00Z/11
