@@ -5,7 +5,7 @@
 | Arm | Ships | In the CSV before |
 |---|---|---|
 | River, including Mississippi, Saigon and Tonle (chartered) | 99 | 10 (plus one that left) |
-| Ocean, including Viking Yi Dun | 15 | 4 |
+| Ocean, including Viking Yi Dun | 14 | 4 |
 | Expedition | 2 | 2 |
 
 Roster: the fleet table in the [FY2025 annual report](https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf) (103 ships), plus the 12 deliveries announced in 2026 (10 river, Viking Mira and Viking Libra).
