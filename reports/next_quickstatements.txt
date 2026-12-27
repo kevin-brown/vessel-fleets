@@ -465,3 +465,26 @@ LAST|Den|"shipyard in China"
 LAST|P31|Q190928|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9926219/cma-cgm-etosha"|S1476|en:"CMA CGM Group fleet: CMA CGM Etosha"|S813|+2026-12-27T00:00:00Z/11
 LAST|P31|Q190928|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9925837/cma-cgm-khao-sok"|S1476|en:"CMA CGM Group fleet: CMA CGM Khao Sok"|S813|+2026-12-27T00:00:00Z/11
 LAST|P17|Q148|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9926219/cma-cgm-etosha"|S1476|en:"CMA CGM Group fleet: CMA CGM Etosha"|S813|+2026-12-27T00:00:00Z/11
+Q143076208|P2790|21500|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9953808/cma-cgm-monza"|S1476|en:"CMA CGM Group fleet: CMA CGM Monza"|S813|+2026-12-27T00:00:00Z/11
+Q143076208|P4519|18520U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9953808/cma-cgm-monza"|S1476|en:"CMA CGM Group fleet: CMA CGM Monza"|S813|+2026-12-27T00:00:00Z/11
+Q84264158|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729075/cma-cgm-rodolphe"|S1476|en:"CMA CGM Group fleet: CMA CGM Rodolphe"|S813|+2026-12-27T00:00:00Z/11
+Q84264158|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729075/cma-cgm-rodolphe"|S1476|en:"CMA CGM Group fleet: CMA CGM Rodolphe"|S813|+2026-12-27T00:00:00Z/11
+Q84264158|P2317|"9HA4412"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729075/cma-cgm-rodolphe"|S1476|en:"CMA CGM Group fleet: CMA CGM Rodolphe"|S813|+2026-12-27T00:00:00Z/11
+Q84264158|P729|+2017-05-22T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729075/cma-cgm-rodolphe"|S1476|en:"CMA CGM Group fleet: CMA CGM Rodolphe"|S813|+2026-12-27T00:00:00Z/11
+Q84264158|P1093|96223|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729075/cma-cgm-rodolphe"|S1476|en:"CMA CGM Group fleet: CMA CGM Rodolphe"|S813|+2026-12-27T00:00:00Z/11
+Q84264158|P2790|52975|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729075/cma-cgm-rodolphe"|S1476|en:"CMA CGM Group fleet: CMA CGM Rodolphe"|S813|+2026-12-27T00:00:00Z/11
+Q84264158|P4519|109017U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729075/cma-cgm-rodolphe"|S1476|en:"CMA CGM Group fleet: CMA CGM Rodolphe"|S813|+2026-12-27T00:00:00Z/11
+Q84264158|P2262|14.5U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729075/cma-cgm-rodolphe"|S1476|en:"CMA CGM Group fleet: CMA CGM Rodolphe"|S813|+2026-12-27T00:00:00Z/11
+Q84264158|P2043|299.87U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729075/cma-cgm-rodolphe"|S1476|en:"CMA CGM Group fleet: CMA CGM Rodolphe"|S813|+2026-12-27T00:00:00Z/11
+Q84264158|P2261|48.2U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729075/cma-cgm-rodolphe"|S1476|en:"CMA CGM Group fleet: CMA CGM Rodolphe"|S813|+2026-12-27T00:00:00Z/11
+Q84264158|P3437|Q187956|P2234|10926U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729075/cma-cgm-rodolphe"|S1476|en:"CMA CGM Group fleet: CMA CGM Rodolphe"|S813|+2026-12-27T00:00:00Z/11
+Q84260098|P176|Q703928|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9357547/cma-cgm-saigon"|S1476|en:"CMA CGM Group fleet: CMA CGM Saigon"|S813|+2026-12-27T00:00:00Z/11
+Q84260098|P2790|7996|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9357547/cma-cgm-saigon"|S1476|en:"CMA CGM Group fleet: CMA CGM Saigon"|S813|+2026-12-27T00:00:00Z/11
+Q84260098|P4519|22317U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9357547/cma-cgm-saigon"|S1476|en:"CMA CGM Group fleet: CMA CGM Saigon"|S813|+2026-12-27T00:00:00Z/11
+Q101919889|P176|Q142880597|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9649835/cma-cgm-santos"|S1476|en:"CMA CGM Group fleet: CMA CGM Santos"|S813|+2026-12-27T00:00:00Z/11
+Q101919889|P2790|16553|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9649835/cma-cgm-santos"|S1476|en:"CMA CGM Group fleet: CMA CGM Santos"|S813|+2026-12-27T00:00:00Z/11
+Q101919889|P4519|51931U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9649835/cma-cgm-santos"|S1476|en:"CMA CGM Group fleet: CMA CGM Santos"|S813|+2026-12-27T00:00:00Z/11
+Q101919889|P2043|228U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9649835/cma-cgm-santos"|S1476|en:"CMA CGM Group fleet: CMA CGM Santos"|S813|+2026-12-27T00:00:00Z/11
+-STATEMENT|Q84264158$6DF9951B-51D2-42B6-956B-1842BFF4A20B
+-STATEMENT|Q84264158$F85FE6D3-CA37-4C8B-9E0A-12BF0A497A21
+-STATEMENT|Q84260098$5B9B6241-240A-40FB-8486-3BD9CCAEC924

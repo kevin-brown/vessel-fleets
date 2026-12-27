@@ -50,10 +50,6 @@ The page's Operator field settles these.
 
 | Ship | IMO | Missing |
 |---|---|---|
-| [CMA CGM Monza](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9953808/cma-cgm-monza) | 9953808 | builder, TEU |
-| [CMA CGM Rodolphe](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729075/cma-cgm-rodolphe) | 9729075 | builder, TEU |
-| [CMA CGM Saigon](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9357547/cma-cgm-saigon) | 9357547 | builder |
-| [CMA CGM Santos](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9649835/cma-cgm-santos) | 9649835 | builder |
 | [CMA CGM Silverstone](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9953793/cma-cgm-silverstone) | 9953793 | builder, TEU |
 | [CMA CGM Sinnamary](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9845673/cma-cgm-sinnamary) | 9845673 | builder |
 | [CMA CGM Zingaro](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9926192/cma-cgm-zingaro) | 9926192 | builder |
