@@ -1,6 +1,6 @@
 # Royal Navy fleet review, 27 December 2026
 
-**Run so far:** `next_quickstatements.txt` ran as [batch 92874](https://qs-dev.toolforge.org/batch/92874/), 1,412 of 1,412 done, and the Wikipedia file as [batch 92890](https://qs-dev.toolforge.org/batch/92890/), 3,650 of 3,650 done. Both files were then deleted. The sections below describe what they did. Still to run: the unknown and dated files.
+**Run so far:** `next_quickstatements.txt` ran as [batch 92874](https://qs-dev.toolforge.org/batch/92874/), 1,412 of 1,412 done, and the Wikipedia file as [batch 92890](https://qs-dev.toolforge.org/batch/92890/), 3,650 of 3,650 done. Both files were then deleted. The sections below describe what they did. Still to run: a new `royal_navy_ends_wikipedia.txt` (469 lines, below), then the unknown (1,736) and dated (43) files. Line counts further down are from before the runs.
 
 Scope: ships and submarines commissioned in the Royal Navy. The Royal Fleet Auxiliary and uncommissioned XV craft are left out.
 
@@ -121,6 +121,14 @@ Check these before running; some may be the wrong ship.
 - **HMS Victory** is left out: her care passed from the Ministry to a trust under the National Museum of the Royal Navy in 2012, and I have not settled who holds title.
 - **HMS Protector** already has the Ministry as owner.
 - Ships that have left, and ships not yet delivered, get no owner.
+
+## From the "HMS name" list pages
+
+- **469 more ships** get an end date from the entry for them on the Wikipedia page listing ships of that name, mostly a year only.
+- **Matching:** the entry's link to the ship's article, or else its launch year and ship type.
+- **Test:** on ships dated from other sources, the year agreed for 122 of 127.
+- **Left out:** entries with more than one end year, or where it is unclear whether a capture was how the ship was acquired or lost.
+- **Not yet covered:** 13 of 29 batches of pages were not fetched (Wikipedia throttling).
 
 ## Question for you
 
