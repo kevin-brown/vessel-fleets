@@ -300,12 +300,8 @@ Q20379888|P730|+1953-02-24T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.or
 Q20379499|P730|+1926-00-00T00:00:00Z/9|S143|Q169514|S4656|"https://sv.wikipedia.org/w/index.php?oldid=51132835"|S813|+2026-12-27T00:00:00Z/11
 Q20379506|P730|+1926-00-00T00:00:00Z/9|S143|Q169514|S4656|"https://sv.wikipedia.org/w/index.php?oldid=51132835"|S813|+2026-12-27T00:00:00Z/11
 Q81509033|P730|+2009-09-18T00:00:00Z/11|S143|Q169514|S4656|"https://sv.wikipedia.org/w/index.php?oldid=55943611"|S813|+2026-12-27T00:00:00Z/11
-Q10513111|P793|Q7497952|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1392368729"|S813|+2026-12-27T00:00:00Z/11
 Q10513116|P793|Q7497952|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1392368729"|S813|+2026-12-27T00:00:00Z/11
 Q10513117|P793|Q7497952|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1392368729"|S813|+2026-12-27T00:00:00Z/11
-Q10513177|P793|Q7497952|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1392368729"|S813|+2026-12-27T00:00:00Z/11
-Q10513262|P793|Q7497952|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1392368729"|S813|+2026-12-27T00:00:00Z/11
-Q10513274|P793|Q7497952|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1392368729"|S813|+2026-12-27T00:00:00Z/11
 Q18287578|P793|Q7497952|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1392368729"|S813|+2026-12-27T00:00:00Z/11
 Q19398966|P793|Q7497952|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1392368729"|S813|+2026-12-27T00:00:00Z/11
 Q31087847|P730|+1923-10-12T00:00:00Z/11|S143|Q175482|S4656|"https://fi.wikipedia.org/w/index.php?oldid=24128784"|S813|+2026-12-27T00:00:00Z/11
@@ -345,3 +341,7 @@ Q14876176|P793|Q7497952|S854|"https://hhogman.se/warships-ptboats-6-swe.htm"|S14
 Q10513246|P793|Q7497952|S854|"https://hhogman.se/warships-ptboats-6-swe.htm"|S1476|en:"Militaria - Hans Högman"|S813|+2026-12-27T00:00:00Z/11
 Q10671080|P730|+1768-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1325110096"|S813|+2026-12-27T00:00:00Z/11|!S854|"https://threedecks.org/index.php?display_type=show_ship&id=18535"|S1476|en:"Skåne (64) 1726-1768"|S813|+2026-12-27T00:00:00Z/11
 Q113584379|P730|+1790-07-04T00:00:00Z/11|S854|"https://threedecks.org/index.php?display_type=show_ship&id=18585"|S1476|en:"Drottning Lovisa Ulrika (74) 1766-1790"|S813|+2026-12-27T00:00:00Z/11
+Q10513262|P730|+1741-00-00T00:00:00Z/9|S854|"https://threedecks.org/index.php?display_type=show_ship&id=18669"|S1476|en:"Jarramas (30) 1716-1741"|S813|+2026-12-27T00:00:00Z/11
+Q10513177|P730|+1888-05-08T00:00:00Z/11|S143|Q169514|S4656|"https://sv.wikipedia.org/w/index.php?oldid=59317961"|S813|+2026-12-27T00:00:00Z/11
+-STATEMENT|Q10513111$FD6AE028-9BEA-40B2-A1A1-3263D8C2F578
+Q10513274|P793|Q7497952|S854|"https://www.sjohistoriska.se/sv/utforska/fartyg-kulturmiljoer/k-markning-av-fartyg/lista-pa-k-markta-fartyg/kalmarsund/"|S1476|sv:"Kalmarsund"|S813|+2026-12-27T00:00:00Z/11

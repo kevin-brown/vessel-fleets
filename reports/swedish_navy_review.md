@@ -106,7 +106,16 @@ replica. Q122687040, the 1923 replica, stays: the navy owns and crews it.
 - Lovisa Ulrika (Q113584379): end date 4 July 1790 from Three Decks' 74-gun
   Drottning Lovisa Ulrika. Your call that it is the same ship.
 
-## Last resort: not on the active list (8 lines, at the end of the batch)
+## Later fixes
+
+- Jarramas 1716 ends 1741 (Three Decks). Eugenie ends 8 May 1888 (Swedish
+  Wikipedia; it also says sold 1919).
+- Axel: never called up, so the batch removes its operator statement.
+- Kalmarsund: undated, now cites the maritime museums' page.
+- Barösund: a web search reports Navypedia giving 2003, but the page would not
+  load for me. Open https://navypedia.org/ships/sweden/sw_ms_mul12.htm and save it.
+
+## Last resort: not on the active list (4 lines, at the end of the batch)
 
 These have no date anywhere I read. They are marked decommissioned, undated,
 only because Wikipedia's list of active ships leaves them out. The page does not
