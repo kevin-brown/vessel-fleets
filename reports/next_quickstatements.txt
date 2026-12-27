@@ -656,3 +656,76 @@ Q143079153|P137|Q143172355|S854|"https://www.cmacgm-group.com/en/group/at-a-glan
 Q84264267|P137|Q143172355|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9796509/kuo-long"|S1476|en:"CMA CGM Group fleet: Kuo Long"|S813|+2026-12-27T00:00:00Z/11
 -STATEMENT|Q84264270$5EF1D495-D2C8-4D03-A962-7E6D917B2BB7
 Q84264270|P137|Q143172355|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9796511/kuo-lin"|S1476|en:"CMA CGM Group fleet: Kuo Lin"|S813|+2026-12-27T00:00:00Z/11
+Q84257078|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9461881/apl-le-havre"|S1476|en:"CMA CGM Group fleet: APL Le Havre"|S813|+2026-12-27T00:00:00Z/11
+Q84257078|P8047|Q334|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9461881/apl-le-havre"|S1476|en:"CMA CGM Group fleet: APL Le Havre"|S813|+2026-12-27T00:00:00Z/11
+Q84257078|P176|Q483231|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9461881/apl-le-havre"|S1476|en:"CMA CGM Group fleet: APL Le Havre"|S813|+2026-12-27T00:00:00Z/11
+Q84257078|P2317|"9V9375"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9461881/apl-le-havre"|S1476|en:"CMA CGM Group fleet: APL Le Havre"|S813|+2026-12-27T00:00:00Z/11
+Q84257078|P729|+2012-04-16T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9461881/apl-le-havre"|S1476|en:"CMA CGM Group fleet: APL Le Havre"|S813|+2026-12-27T00:00:00Z/11
+Q84257078|P1093|113735|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9461881/apl-le-havre"|S1476|en:"CMA CGM Group fleet: APL Le Havre"|S813|+2026-12-27T00:00:00Z/11
+Q84257078|P2790|63517|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9461881/apl-le-havre"|S1476|en:"CMA CGM Group fleet: APL Le Havre"|S813|+2026-12-27T00:00:00Z/11
+Q84257078|P4519|125406U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9461881/apl-le-havre"|S1476|en:"CMA CGM Group fleet: APL Le Havre"|S813|+2026-12-27T00:00:00Z/11
+Q84257078|P2262|15.66U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9461881/apl-le-havre"|S1476|en:"CMA CGM Group fleet: APL Le Havre"|S813|+2026-12-27T00:00:00Z/11
+Q84257078|P2043|354.24U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9461881/apl-le-havre"|S1476|en:"CMA CGM Group fleet: APL Le Havre"|S813|+2026-12-27T00:00:00Z/11
+Q84257078|P2261|45.6U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9461881/apl-le-havre"|S1476|en:"CMA CGM Group fleet: APL Le Havre"|S813|+2026-12-27T00:00:00Z/11
+Q84257078|P3437|Q187956|P2234|10106U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9461881/apl-le-havre"|S1476|en:"CMA CGM Group fleet: APL Le Havre"|S813|+2026-12-27T00:00:00Z/11
+Q84257076|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9461893/apl-qingdao"|S1476|en:"CMA CGM Group fleet: APL Qingdao"|S813|+2026-12-27T00:00:00Z/11
+Q84257076|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9461893/apl-qingdao"|S1476|en:"CMA CGM Group fleet: APL Qingdao"|S813|+2026-12-27T00:00:00Z/11
+Q84257076|P176|Q483231|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9461893/apl-qingdao"|S1476|en:"CMA CGM Group fleet: APL Qingdao"|S813|+2026-12-27T00:00:00Z/11
+Q84257076|P2317|"9HA5178"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9461893/apl-qingdao"|S1476|en:"CMA CGM Group fleet: APL Qingdao"|S813|+2026-12-27T00:00:00Z/11
+Q84257076|P729|+2012-05-21T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9461893/apl-qingdao"|S1476|en:"CMA CGM Group fleet: APL Qingdao"|S813|+2026-12-27T00:00:00Z/11
+Q84257076|P1093|113735|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9461893/apl-qingdao"|S1476|en:"CMA CGM Group fleet: APL Qingdao"|S813|+2026-12-27T00:00:00Z/11
+Q84257076|P2790|63517|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9461893/apl-qingdao"|S1476|en:"CMA CGM Group fleet: APL Qingdao"|S813|+2026-12-27T00:00:00Z/11
+Q84257076|P4519|125370U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9461893/apl-qingdao"|S1476|en:"CMA CGM Group fleet: APL Qingdao"|S813|+2026-12-27T00:00:00Z/11
+Q84257076|P2262|15.66U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9461893/apl-qingdao"|S1476|en:"CMA CGM Group fleet: APL Qingdao"|S813|+2026-12-27T00:00:00Z/11
+Q84257076|P2043|354.24U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9461893/apl-qingdao"|S1476|en:"CMA CGM Group fleet: APL Qingdao"|S813|+2026-12-27T00:00:00Z/11
+Q84257076|P2261|45.6U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9461893/apl-qingdao"|S1476|en:"CMA CGM Group fleet: APL Qingdao"|S813|+2026-12-27T00:00:00Z/11
+Q84257076|P3437|Q187956|P2234|10106U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9461893/apl-qingdao"|S1476|en:"CMA CGM Group fleet: APL Qingdao"|S813|+2026-12-27T00:00:00Z/11
+Q83638404|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462017/apl-southampton"|S1476|en:"CMA CGM Group fleet: APL Southampton"|S813|+2026-12-27T00:00:00Z/11
+Q83638404|P8047|Q334|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462017/apl-southampton"|S1476|en:"CMA CGM Group fleet: APL Southampton"|S813|+2026-12-27T00:00:00Z/11
+Q83638404|P176|Q497860|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462017/apl-southampton"|S1476|en:"CMA CGM Group fleet: APL Southampton"|S813|+2026-12-27T00:00:00Z/11
+Q83638404|P2317|"9V9399"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462017/apl-southampton"|S1476|en:"CMA CGM Group fleet: APL Southampton"|S813|+2026-12-27T00:00:00Z/11
+Q83638404|P729|+2012-04-23T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462017/apl-southampton"|S1476|en:"CMA CGM Group fleet: APL Southampton"|S813|+2026-12-27T00:00:00Z/11
+Q83638404|P1093|128929|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462017/apl-southampton"|S1476|en:"CMA CGM Group fleet: APL Southampton"|S813|+2026-12-27T00:00:00Z/11
+Q83638404|P2790|72397|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462017/apl-southampton"|S1476|en:"CMA CGM Group fleet: APL Southampton"|S813|+2026-12-27T00:00:00Z/11
+Q83638404|P4519|135694U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462017/apl-southampton"|S1476|en:"CMA CGM Group fleet: APL Southampton"|S813|+2026-12-27T00:00:00Z/11
+Q83638404|P2262|15.81U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462017/apl-southampton"|S1476|en:"CMA CGM Group fleet: APL Southampton"|S813|+2026-12-27T00:00:00Z/11
+Q83638404|P2043|347U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462017/apl-southampton"|S1476|en:"CMA CGM Group fleet: APL Southampton"|S813|+2026-12-27T00:00:00Z/11
+Q83638404|P2261|45.2U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462017/apl-southampton"|S1476|en:"CMA CGM Group fleet: APL Southampton"|S813|+2026-12-27T00:00:00Z/11
+Q83638404|P3437|Q187956|P2234|10642U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462017/apl-southampton"|S1476|en:"CMA CGM Group fleet: APL Southampton"|S813|+2026-12-27T00:00:00Z/11
+Q84262277|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462029/apl-salalah"|S1476|en:"CMA CGM Group fleet: APL Salalah"|S813|+2026-12-27T00:00:00Z/11
+Q84262277|P8047|Q334|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462029/apl-salalah"|S1476|en:"CMA CGM Group fleet: APL Salalah"|S813|+2026-12-27T00:00:00Z/11
+Q84262277|P176|Q497860|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462029/apl-salalah"|S1476|en:"CMA CGM Group fleet: APL Salalah"|S813|+2026-12-27T00:00:00Z/11
+Q84262277|P2317|"9V9400"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462029/apl-salalah"|S1476|en:"CMA CGM Group fleet: APL Salalah"|S813|+2026-12-27T00:00:00Z/11
+Q84262277|P729|+2012-06-22T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462029/apl-salalah"|S1476|en:"CMA CGM Group fleet: APL Salalah"|S813|+2026-12-27T00:00:00Z/11
+Q84262277|P1093|128929|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462029/apl-salalah"|S1476|en:"CMA CGM Group fleet: APL Salalah"|S813|+2026-12-27T00:00:00Z/11
+Q84262277|P2790|72397|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462029/apl-salalah"|S1476|en:"CMA CGM Group fleet: APL Salalah"|S813|+2026-12-27T00:00:00Z/11
+Q84262277|P4519|135812U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462029/apl-salalah"|S1476|en:"CMA CGM Group fleet: APL Salalah"|S813|+2026-12-27T00:00:00Z/11
+Q84262277|P2262|15.81U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462029/apl-salalah"|S1476|en:"CMA CGM Group fleet: APL Salalah"|S813|+2026-12-27T00:00:00Z/11
+Q84262277|P2043|347U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462029/apl-salalah"|S1476|en:"CMA CGM Group fleet: APL Salalah"|S813|+2026-12-27T00:00:00Z/11
+Q84262277|P2261|45.2U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462029/apl-salalah"|S1476|en:"CMA CGM Group fleet: APL Salalah"|S813|+2026-12-27T00:00:00Z/11
+Q84262277|P3437|Q187956|P2234|10642U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462029/apl-salalah"|S1476|en:"CMA CGM Group fleet: APL Salalah"|S813|+2026-12-27T00:00:00Z/11
+Q84262279|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462031/apl-yangshan"|S1476|en:"CMA CGM Group fleet: APL Yangshan"|S813|+2026-12-27T00:00:00Z/11
+Q84262279|P8047|Q334|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462031/apl-yangshan"|S1476|en:"CMA CGM Group fleet: APL Yangshan"|S813|+2026-12-27T00:00:00Z/11
+Q84262279|P176|Q497860|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462031/apl-yangshan"|S1476|en:"CMA CGM Group fleet: APL Yangshan"|S813|+2026-12-27T00:00:00Z/11
+Q84262279|P2317|"9V9401"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462031/apl-yangshan"|S1476|en:"CMA CGM Group fleet: APL Yangshan"|S813|+2026-12-27T00:00:00Z/11
+Q84262279|P729|+2012-09-03T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462031/apl-yangshan"|S1476|en:"CMA CGM Group fleet: APL Yangshan"|S813|+2026-12-27T00:00:00Z/11
+Q84262279|P1093|128929|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462031/apl-yangshan"|S1476|en:"CMA CGM Group fleet: APL Yangshan"|S813|+2026-12-27T00:00:00Z/11
+Q84262279|P2790|72397|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462031/apl-yangshan"|S1476|en:"CMA CGM Group fleet: APL Yangshan"|S813|+2026-12-27T00:00:00Z/11
+Q84262279|P4519|135565U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462031/apl-yangshan"|S1476|en:"CMA CGM Group fleet: APL Yangshan"|S813|+2026-12-27T00:00:00Z/11
+Q84262279|P2262|15.81U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462031/apl-yangshan"|S1476|en:"CMA CGM Group fleet: APL Yangshan"|S813|+2026-12-27T00:00:00Z/11
+Q84262279|P2043|347U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462031/apl-yangshan"|S1476|en:"CMA CGM Group fleet: APL Yangshan"|S813|+2026-12-27T00:00:00Z/11
+Q84262279|P2261|45.2U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462031/apl-yangshan"|S1476|en:"CMA CGM Group fleet: APL Yangshan"|S813|+2026-12-27T00:00:00Z/11
+Q84262279|P3437|Q187956|P2234|10642U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462031/apl-yangshan"|S1476|en:"CMA CGM Group fleet: APL Yangshan"|S813|+2026-12-27T00:00:00Z/11
+-STATEMENT|Q84257078$41A7629E-9BB5-4AE3-9340-331320E1D355
+-STATEMENT|Q84257078$DD8A3F1A-BBA0-4DE4-A5D5-DDCED84591D3
+-STATEMENT|Q84257078$E439F473-C4E6-4BBB-8430-E3907BDF1AB6
+-STATEMENT|Q84257076$51029229-F19F-4144-A2B8-70B938E159F5
+-STATEMENT|Q84257076$CF11ADD3-119A-44D4-BC7A-B42604863886
+-STATEMENT|Q84257076$EED96550-0E9D-44AE-9DA5-794CFF1645F4
+-STATEMENT|Q83638404$E35FE5FF-621B-4005-B50B-8C1B471677AA
+-STATEMENT|Q84262277$73632C01-61C6-4AF1-A002-E97CB2C19C47
+-STATEMENT|Q84262277$91BAB251-2D4F-4EB2-B0FC-F2374D7B9F55
+-STATEMENT|Q84262277$D26EE7CD-CFF9-415F-B37D-B6B30F5369BC
+-STATEMENT|Q84262279$D877AB63-0F90-44A9-B901-EB97DDC87B30
+-STATEMENT|Q84262279$DA4ACF39-6F80-4536-AB8E-1FC3A59701C0
+-STATEMENT|Q84262279$DF3CDC3F-FE66-4B1A-81B9-F2C72B6B292F

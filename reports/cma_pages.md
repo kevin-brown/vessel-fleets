@@ -8,11 +8,6 @@ The page's Operator field settles these.
 
 | Ship | IMO |
 |---|---|
-| [APL Le Havre](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9461881/apl-le-havre) | 9461881 |
-| [APL Qingdao](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9461893/apl-qingdao) | 9461893 |
-| [APL Southampton](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462017/apl-southampton) | 9462017 |
-| [APL Salalah](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462029/apl-salalah) | 9462029 |
-| [APL Yangshan](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462031/apl-yangshan) | 9462031 |
 | [APL Paris](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9601302/apl-paris) | 9601302 |
 | [APL Dublin](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9601314/apl-dublin) | 9601314 |
 | [APL Temasek](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631955/apl-temasek) | 9631955 |
@@ -63,20 +58,15 @@ The page's Operator field settles these.
 | [APL Dublin](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9601314/apl-dublin) | 9601314 | TEU |
 | [APL Fullerton](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632026/apl-fullerton) | 9632026 | TEU |
 | [APL Islander](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9360142/apl-islander) | 9360142 | TEU |
-| [APL Le Havre](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9461881/apl-le-havre) | 9461881 | TEU |
 | [APL Merlion](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632014/apl-merlion) | 9632014 | TEU |
 | [APL Oceania](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436070/apl-oceania) | 9436070 | TEU |
 | [APL Paris](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9601302/apl-paris) | 9601302 | TEU |
 | [APL Pusan](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234123/apl-pusan) | 9234123 | TEU |
-| [APL Qingdao](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9461893/apl-qingdao) | 9461893 | TEU |
 | [APL Raffles](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631979/apl-raffles) | 9631979 | TEU |
-| [APL Salalah](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462029/apl-salalah) | 9462029 | TEU |
 | [APL Sentosa](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632040/apl-sentosa) | 9632040 | TEU |
 | [APL Singapura](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632002/apl-singapura) | 9632002 | TEU |
-| [APL Southampton](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462017/apl-southampton) | 9462017 | TEU |
 | [APL Temasek](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631955/apl-temasek) | 9631955 | TEU |
 | [APL Vanda](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631993/apl-vanda) | 9631993 | TEU |
-| [APL Yangshan](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462031/apl-yangshan) | 9462031 | TEU |
 | [CMA CGM Agatha](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9763722/cma-cgm-agatha) | 9763722 | TEU |
 | [CMA CGM Alexandria](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9306483/cma-cgm-alexandria) | 9306483 | TEU |
 | [CMA CGM Aliaga](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9323039/cma-cgm-aliaga) | 9323039 | TEU |
