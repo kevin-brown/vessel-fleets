@@ -8,13 +8,6 @@ The page's Operator field settles these.
 
 | Ship | IMO |
 |---|---|
-| [CMA CGM Carl Antoine](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729087/cma-cgm-carl-antoine) | 9729087 |
-| [CMA CGM Jacques Joseph](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729104/cma-cgm-jacques-joseph) | 9729104 |
-| [CMA CGM Estelle](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729116/cma-cgm-estelle) | 9729116 |
-| [CMA CGM Jean Gabriel](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729128/cma-cgm-jean-gabriel) | 9729128 |
-| [CMA CGM Hamlet](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9763710/cma-cgm-hamlet) | 9763710 |
-| [CMA CGM Greenland](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9895006/cma-cgm-greenland) | 9895006 |
-| [CMA CGM Mermaid](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9961283/cma-cgm-mermaid) | 9961283 |
 
 ## Missing delivery date or builder
 
@@ -56,7 +49,6 @@ The page's Operator field settles these.
 | [CMA CGM Caimep](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9431757/cma-cgm-caimep) | 9431757 | TEU |
 | [CMA CGM Callao](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9395068/cma-cgm-callao) | 9395068 | TEU |
 | [CMA CGM Canarias](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9331191/cma-cgm-canarias) | 9331191 | TEU |
-| [CMA CGM Carl Antoine](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729087/cma-cgm-carl-antoine) | 9729087 | TEU |
 | [CMA CGM Cebu](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9362736/cma-cgm-cebu) | 9362736 | TEU |
 | [CMA CGM Chiwan](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9224312/cma-cgm-chiwan) | 9224312 | TEU |
 | [CMA CGM Cleveland](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9526502/cma-cgm-cleveland) | 9526502 | TEU |
@@ -67,7 +59,6 @@ The page's Operator field settles these.
 | [CMA CGM Debussy](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9445576/cma-cgm-debussy) | 9445576 | TEU |
 | [CMA CGM Diamond](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9405033/cma-cgm-diamond) | 9405033 | TEU |
 | [CMA CGM Dutch Harbor](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9389409/cma-cgm-dutch-harbor) | 9389409 | TEU |
-| [CMA CGM Estelle](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729116/cma-cgm-estelle) | 9729116 | TEU |
 | [CMA CGM Fidelio](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9299642/cma-cgm-fidelio) | 9299642 | TEU |
 | [CMA CGM Flora](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9389394/cma-cgm-flora) | 9389394 | TEU |
 | [CMA CGM Francoise Sagan](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9356696/cma-cgm-francoise-sagan) | 9356696 | TEU |
@@ -75,11 +66,8 @@ The page's Operator field settles these.
 | [CMA CGM George Sand](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9332884/cma-cgm-george-sand) | 9332884 | TEU |
 | [CMA CGM Guarani](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234135/cma-cgm-guarani) | 9234135 | TEU |
 | [CMA CGM Guild](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9348467/cma-cgm-guild) | 9348467 | TEU |
-| [CMA CGM Hamlet](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9763710/cma-cgm-hamlet) | 9763710 | TEU |
 | [CMA CGM Hong Kong](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9218686/cma-cgm-hong-kong) | 9218686 | TEU |
 | [CMA CGM Iskenderun](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9321902/cma-cgm-iskenderun) | 9321902 | TEU |
-| [CMA CGM Jacques Joseph](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729104/cma-cgm-jacques-joseph) | 9729104 | TEU |
-| [CMA CGM Jean Gabriel](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729128/cma-cgm-jean-gabriel) | 9729128 | TEU |
 | [CMA CGM Kribi](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9694543/cma-cgm-kribi) | 9694543 | TEU |
 | [CMA CGM Lebu](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9443463/cma-cgm-lebu) | 9443463 | TEU |
 | [CMA CGM Lekki](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9694555/cma-cgm-lekki) | 9694555 | TEU |
