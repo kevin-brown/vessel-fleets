@@ -1,24 +1,15 @@
 # Hapag-Lloyd Cruises: open questions
 
-## Equasis screenshots (equasis.org, ship search by IMO, "Ship history" tab: names, flags, companies)
+## IMO GISIS screenshots (optional)
 
 | IMO | Ship | What it settles |
 |---|---|---|
-| 9817133 | Hanseatic nature | Wikidata now has the Bahamas flag ended with an unknown date, and Malta as current. Need the date of the change |
-| 9817145 | Hanseatic inspiration | Same |
-| 9183855 | Europa | Wikidata says Malta from 2020, but EU MRV already shows Valletta for 2019. |
+| 9616230 | Europa 2 | When the Malta flag and TUI Cruises ownership started |
+| 9857640 | Hanseatic spirit | The same |
 
-Lower priority, as the ship has left the fleet:
+## Main company item
 
-| IMO | Ship | What it settles |
-|---|---|---|
-| 8907424 | Seaventure (ex-Bremen) | Dates of the Cyprus period and the return to the Bahamas, and when the name changed. CruiseMapper also lists a former name "Seascape" |
-
-## Duplicate company item (checked, safe to merge)
-
-Merge Q120568026 ("Hapag-Lloyd cruises") into Q1576783. Q120568026 has only a label, a short description and the same logo: no sitelinks and no items linking to it. Q1576783 has five Wikipedia sitelinks.
-
-Q1576783 also looks out of date: its owner is TUI Group although its description says TUI Cruises (Q325780), and its website is the old hlkf.de.
+Q120568026 now redirects to Q1576783. Before the merge, Q1576783 listed TUI Group as owner (its description says TUI Cruises, Q325780) and the old website hlkf.de.
 
 ## Class register pulls
 
