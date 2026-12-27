@@ -1,0 +1,14 @@
+fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
+CroisiEurope,CroisiEurope,IMO 8800195,8800195,,Belgium,,,1989,,,104,5218,,,https://www.wikidata.org/wiki/Q5134378
+CroisiEurope,CroisiEurope,Miguel Torga,,,France,,,2016,,,80,,,,https://www.wikidata.org/wiki/Q125498119
+CroisiEurope,CroisiEurope,Victor Hugo,,,France,,,2000,,,,,,,https://www.wikidata.org/wiki/Q130210713
+CroisiEurope,CroisiEurope,Fernao de Magalhaes,,,France,,,2003,,,75,,,,https://www.wikidata.org/wiki/Q130563511
+CroisiEurope,CroisiEurope,Modigliani,,,France,,,2001,,,110.00,,,,https://www.wikidata.org/wiki/Q131828672
+CroisiEurope,CroisiEurope,Gil Eanes,,,France,,,2015,,,80,,,,https://www.wikidata.org/wiki/Q131981382
+CroisiEurope,CroisiEurope,Michelangelo,,,France,,,2000,,,110,,,,https://www.wikidata.org/wiki/Q132157522
+CroisiEurope,CroisiEurope,Mistral,,,France,,,1999,,,110,,,,https://www.wikidata.org/wiki/Q132157663
+CroisiEurope,CroisiEurope,Elbe Princesse II,,,Luxembourg,,,2018,,,101.42,,,,https://www.wikidata.org/wiki/Q132165371
+CroisiEurope,CroisiEurope,Elbe Princesse,,226011460,France,,,2016,,,95.37,,,,https://www.wikidata.org/wiki/Q24761905
+CroisiEurope,CroisiEurope,Loire Princesse,,,,,,,,,90,,,,https://www.wikidata.org/wiki/Q48754932
+CroisiEurope,CroisiEurope,ENI 01831335,,,France,,,2012,,,110,,,,https://www.wikidata.org/wiki/Q86659081
+CroisiEurope,CroisiEurope,Monet,,,France,,,1999,,,,,,,https://www.wikidata.org/wiki/Q96141132
