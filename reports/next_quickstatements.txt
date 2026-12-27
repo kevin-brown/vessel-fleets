@@ -266,3 +266,174 @@ Q9364131|P137|Q11220|P582|+1979-07-27T00:00:00Z/11|S854|"https://www.nvr.navy.mi
 Q9364145|P137|Q11220|P582|+1923-11-10T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=1834"|S1476|en:"Naval Vessel Register: MASSACHUSETTS (BB 54)"|S813|+2026-12-27T00:00:00Z/11
 Q9364151|P137|Q11220|P582|+1923-11-10T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=1828"|S1476|en:"Naval Vessel Register: MONTANA (BB 51)"|S813|+2026-12-27T00:00:00Z/11
 Q9364207|P137|Q11220|P582|+1923-11-10T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=1824"|S1476|en:"Naval Vessel Register: SOUTH DAKOTA (BB 49)"|S813|+2026-12-27T00:00:00Z/11
+Q1092211|P137|Q11220|P582|+1918-07-01T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/auxil.html"|S1476|en:"SP & ID: Auxiliary Vessels"|S813|+2026-12-27T00:00:00Z/11
+Q11701844|P137|Q11220|P582|+1920-03-31T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q11705765|P137|Q11220|P582|+1929-05-15T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q11705936|P137|Q11220|P582|+1918-02-05T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q11705957|P137|Q11220|P582|+1919-02-18T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q11706126|P137|Q11220|P582|+1919-04-14T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q11706185|P137|Q11220|P582|+1918-09-24T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/serv.html"|S1476|en:"SP & ID: Harbor and Service Craft"|S813|+2026-12-27T00:00:00Z/11
+Q11706817|P137|Q11220|P582|+1920-03-10T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q11706858|P137|Q11220|P582|+1917-12-10T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q11707015|P137|Q11220|P582|+1918-12-02T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q11707512|P137|Q11220|P582|+1920-04-27T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q11707520|P137|Q11220|P582|+1919-05-03T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q11707522|P137|Q11220|P582|+1920-11-17T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q11707536|P137|Q11220|P582|+1920-01-16T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q11707541|P137|Q11220|P582|+1919-10-17T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q11707621|P137|Q11220|P582|+1918-11-15T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q11707622|P137|Q11220|P582|+1919-11-20T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q11707627|P137|Q11220|P582|+1919-03-29T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q11707636|P137|Q11220|P582|+1919-06-25T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/serv.html"|S1476|en:"SP & ID: Harbor and Service Craft"|S813|+2026-12-27T00:00:00Z/11
+Q11707655|P137|Q11220|P582|+1919-06-30T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q11713825|P137|Q11220|P582|+1919-07-08T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/serv.html"|S1476|en:"SP & ID: Harbor and Service Craft"|S813|+2026-12-27T00:00:00Z/11
+Q2351922|P137|Q11220|P582|+1918-09-24T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7867041|P137|Q11220|P582|+1919-01-24T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/serv.html"|S1476|en:"SP & ID: Harbor and Service Craft"|S813|+2026-12-27T00:00:00Z/11
+Q7867042|P137|Q11220|P582|+1919-04-21T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7867065|P137|Q11220|P582|+1918-04-30T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7867091|P137|Q11220|P582|+1919-08-15T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7867144|P137|Q11220|P582|+1919-01-10T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7867147|P137|Q11220|P582|+1919-01-06T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7867158|P137|Q11220|P582|+1919-05-01T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7867342|P137|Q11220|P582|+1919-11-22T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7867374|P137|Q11220|P582|+1918-11-06T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7867390|P137|Q11220|P582|+1921-05-16T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7867702|P137|Q11220|P582|+1917-11-27T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7867750|P137|Q11220|P582|+1919-02-07T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7867757|P137|Q11220|P582|+1919-08-21T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/auxil.html"|S1476|en:"SP & ID: Auxiliary Vessels"|S813|+2026-12-27T00:00:00Z/11
+Q7867782|P137|Q11220|P582|+1918-11-26T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7868017|P137|Q11220|P582|+1919-09-09T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7868034|P137|Q11220|P582|+1919-09-22T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/auxil.html"|S1476|en:"SP & ID: Auxiliary Vessels"|S813|+2026-12-27T00:00:00Z/11
+Q7868184|P137|Q11220|P582|+1918-10-21T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7868209|P137|Q11220|P582|+1918-11-25T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7868283|P137|Q11220|P582|+1918-02-26T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/auxil.html"|S1476|en:"SP & ID: Auxiliary Vessels"|S813|+2026-12-27T00:00:00Z/11
+Q7868333|P137|Q11220|P582|+1918-08-01T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7868337|P137|Q11220|P582|+1919-03-24T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7868339|P137|Q11220|P582|+1918-12-04T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7868470|P137|Q11220|P582|+1919-04-02T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7868477|P137|Q11220|P582|+1918-08-23T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7868487|P137|Q11220|P582|+1919-10-17T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7868505|P137|Q11220|P582|+1937-04-30T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/serv.html"|S1476|en:"SP & ID: Harbor and Service Craft"|S813|+2026-12-27T00:00:00Z/11
+Q7868523|P137|Q11220|P582|+1919-09-23T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7868594|P137|Q11220|P582|+1919-11-22T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7868751|P137|Q11220|P582|+1919-05-17T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7868765|P137|Q11220|P582|+1918-04-04T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7868777|P137|Q11220|P582|+1918-11-07T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7868904|P137|Q11220|P582|+1918-12-16T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7868958|P137|Q11220|P582|+1919-06-06T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7869013|P137|Q11220|P582|+1919-06-25T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7869105|P137|Q11220|P582|+1918-11-22T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7869111|P137|Q11220|P582|+1919-11-10T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7869123|P137|Q11220|P582|+1918-11-25T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7869125|P137|Q11220|P582|+1919-04-23T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7869127|P137|Q11220|P582|+1919-04-30T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7869152|P137|Q11220|P582|+1918-12-12T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7869156|P137|Q11220|P582|+1918-12-21T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7869192|P137|Q11220|P582|+1919-08-02T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7869339|P137|Q11220|P582|+1921-09-30T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/serv.html"|S1476|en:"SP & ID: Harbor and Service Craft"|S813|+2026-12-27T00:00:00Z/11
+Q7869429|P137|Q11220|P582|+1918-11-27T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/serv.html"|S1476|en:"SP & ID: Harbor and Service Craft"|S813|+2026-12-27T00:00:00Z/11
+Q7869513|P137|Q11220|P582|+1918-09-24T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/serv.html"|S1476|en:"SP & ID: Harbor and Service Craft"|S813|+2026-12-27T00:00:00Z/11
+Q7869530|P137|Q11220|P582|+1919-08-12T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/serv.html"|S1476|en:"SP & ID: Harbor and Service Craft"|S813|+2026-12-27T00:00:00Z/11
+Q7869708|P137|Q11220|P582|+1918-11-21T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7869857|P137|Q11220|P582|+1917-11-01T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7869861|P137|Q11220|P582|+1919-07-02T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7869907|P137|Q11220|P582|+1918-01-25T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7869936|P137|Q11220|P582|+1917-06-20T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7869956|P137|Q11220|P582|+1917-11-20T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7869988|P137|Q11220|P582|+1919-08-13T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/serv.html"|S1476|en:"SP & ID: Harbor and Service Craft"|S813|+2026-12-27T00:00:00Z/11
+Q7870071|P137|Q11220|P582|+1919-01-16T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7870169|P137|Q11220|P582|+1920-10-01T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7870182|P137|Q11220|P582|+1919-05-21T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7870242|P137|Q11220|P582|+1920-03-04T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7870343|P137|Q11220|P582|+1919-03-03T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7870348|P137|Q11220|P582|+1918-11-30T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7870380|P137|Q11220|P582|+1919-07-09T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/auxil.html"|S1476|en:"SP & ID: Auxiliary Vessels"|S813|+2026-12-27T00:00:00Z/11
+Q7870446|P137|Q11220|P582|+1919-02-26T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7870501|P137|Q11220|P582|+1918-10-22T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7870605|P137|Q11220|P582|+1919-01-03T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7870606|P137|Q11220|P582|+1918-12-20T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7870612|P137|Q11220|P582|+1918-07-05T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7871102|P137|Q11220|P582|+1918-10-02T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7871398|P137|Q11220|P582|+1919-09-04T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7871517|P137|Q11220|P582|+1919-04-14T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7871518|P137|Q11220|P582|+1920-03-09T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7871519|P137|Q11220|P582|+1921-09-30T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7871520|P137|Q11220|P582|+1919-12-13T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7871533|P137|Q11220|P582|+1919-10-22T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7871534|P137|Q11220|P582|+1919-01-10T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7871546|P137|Q11220|P582|+1918-02-26T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/serv.html"|S1476|en:"SP & ID: Harbor and Service Craft"|S813|+2026-12-27T00:00:00Z/11
+Q7871798|P137|Q11220|P582|+1919-04-24T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7871864|P137|Q11220|P582|+1919-02-03T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7871936|P137|Q11220|P582|+1920-05-21T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/auxil.html"|S1476|en:"SP & ID: Auxiliary Vessels"|S813|+2026-12-27T00:00:00Z/11
+Q7871938|P137|Q11220|P582|+1918-08-21T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7871964|P137|Q11220|P582|+1931-02-24T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/serv.html"|S1476|en:"SP & ID: Harbor and Service Craft"|S813|+2026-12-27T00:00:00Z/11
+Q7872019|P137|Q11220|P582|+1918-11-26T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7872037|P137|Q11220|P582|+1919-07-23T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7872046|P137|Q11220|P582|+1919-01-27T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7872048|P137|Q11220|P582|+1919-01-18T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7872051|P137|Q11220|P582|+1919-01-11T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7872070|P137|Q11220|P582|+1928-12-24T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/auxil.html"|S1476|en:"SP & ID: Auxiliary Vessels"|S813|+2026-12-27T00:00:00Z/11
+Q7872090|P137|Q11220|P582|+1919-09-16T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/auxil.html"|S1476|en:"SP & ID: Auxiliary Vessels"|S813|+2026-12-27T00:00:00Z/11
+Q7872183|P137|Q11220|P582|+1918-12-14T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7872225|P137|Q11220|P582|+1919-08-11T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/serv.html"|S1476|en:"SP & ID: Harbor and Service Craft"|S813|+2026-12-27T00:00:00Z/11
+Q7872271|P137|Q11220|P582|+1919-03-20T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7872287|P137|Q11220|P582|+1919-12-15T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7872332|P137|Q11220|P582|+1917-12-19T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7872442|P137|Q11220|P582|+1919-11-20T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7872746|P137|Q11220|P582|+1921-07-12T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7872755|P137|Q11220|P582|+1918-12-23T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7872787|P137|Q11220|P582|+1947-01-31T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/serv.html"|S1476|en:"SP & ID: Harbor and Service Craft"|S813|+2026-12-27T00:00:00Z/11
+Q7872804|P137|Q11220|P582|+1919-07-11T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/auxil.html"|S1476|en:"SP & ID: Auxiliary Vessels"|S813|+2026-12-27T00:00:00Z/11
+Q7872920|P137|Q11220|P582|+1918-12-26T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7872972|P137|Q11220|P582|+1922-05-02T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/serv.html"|S1476|en:"SP & ID: Harbor and Service Craft"|S813|+2026-12-27T00:00:00Z/11
+Q7872973|P137|Q11220|P582|+1918-10-22T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/serv.html"|S1476|en:"SP & ID: Harbor and Service Craft"|S813|+2026-12-27T00:00:00Z/11
+Q7873007|P137|Q11220|P582|+1917-12-19T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7873014|P137|Q11220|P582|+1918-06-05T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/serv.html"|S1476|en:"SP & ID: Harbor and Service Craft"|S813|+2026-12-27T00:00:00Z/11
+Q7873027|P137|Q11220|P582|+1919-01-27T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7873112|P137|Q11220|P582|+1917-12-17T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7873162|P137|Q11220|P582|+1919-07-23T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/auxil.html"|S1476|en:"SP & ID: Auxiliary Vessels"|S813|+2026-12-27T00:00:00Z/11
+Q7873192|P137|Q11220|P582|+1919-01-07T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7873245|P137|Q11220|P582|+1919-01-17T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7873285|P137|Q11220|P582|+1919-01-10T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7873382|P137|Q11220|P582|+1919-05-15T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/auxil.html"|S1476|en:"SP & ID: Auxiliary Vessels"|S813|+2026-12-27T00:00:00Z/11
+Q7873413|P137|Q11220|P582|+1920-04-21T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/serv.html"|S1476|en:"SP & ID: Harbor and Service Craft"|S813|+2026-12-27T00:00:00Z/11
+Q7873488|P137|Q11220|P582|+1919-08-30T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/auxil.html"|S1476|en:"SP & ID: Auxiliary Vessels"|S813|+2026-12-27T00:00:00Z/11
+Q7873557|P137|Q11220|P582|+1919-09-11T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7873567|P137|Q11220|P582|+1917-12-31T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/serv.html"|S1476|en:"SP & ID: Harbor and Service Craft"|S813|+2026-12-27T00:00:00Z/11
+Q7873593|P137|Q11220|P582|+1917-12-10T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7873879|P137|Q11220|P582|+1920-03-30T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7873904|P137|Q11220|P582|+1917-07-07T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7873938|P137|Q11220|P582|+1917-12-12T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7873960|P137|Q11220|P582|+1920-04-10T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7873966|P137|Q11220|P582|+1920-01-16T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7874019|P137|Q11220|P582|+1919-09-10T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/serv.html"|S1476|en:"SP & ID: Harbor and Service Craft"|S813|+2026-12-27T00:00:00Z/11
+Q7874058|P137|Q11220|P582|+1919-09-10T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7874071|P137|Q11220|P582|+1919-10-20T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7874217|P137|Q11220|P582|+1920-08-05T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7874273|P137|Q11220|P582|+1919-04-23T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7874311|P137|Q11220|P582|+1919-03-04T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7874486|P137|Q11220|P582|+1918-04-02T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7874500|P137|Q11220|P582|+1919-11-15T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7874551|P137|Q11220|P582|+1919-09-11T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7874573|P137|Q11220|P582|+1918-11-29T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7874609|P137|Q11220|P582|+1918-10-22T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7874618|P137|Q11220|P582|+1918-10-28T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7874648|P137|Q11220|P582|+1918-12-27T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7874674|P137|Q11220|P582|+1918-11-21T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7874682|P137|Q11220|P582|+1919-05-10T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7874700|P137|Q11220|P582|+1919-07-01T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/auxil.html"|S1476|en:"SP & ID: Auxiliary Vessels"|S813|+2026-12-27T00:00:00Z/11
+Q7874704|P137|Q11220|P582|+1920-07-19T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7874709|P137|Q11220|P582|+1918-07-05T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7874766|P137|Q11220|P582|+1919-11-20T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7874841|P137|Q11220|P582|+1919-09-11T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7874902|P137|Q11220|P582|+1919-01-11T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7874961|P137|Q11220|P582|+1918-12-31T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7875037|P137|Q11220|P582|+1919-02-06T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7875107|P137|Q11220|P582|+1919-02-20T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7875159|P137|Q11220|P582|+1919-05-13T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7875261|P137|Q11220|P582|+1920-07-22T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7875262|P137|Q11220|P582|+1918-12-30T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7875325|P137|Q11220|P582|+1917-11-03T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7875508|P137|Q11220|P582|+1920-11-17T00:00:00Z/11|S854|"https://shipscribe.com/navyrefs/spid/comb.html"|S1476|en:"SP & ID: Small Combatants (Patrol, etc.)"|S813|+2026-12-27T00:00:00Z/11
+Q7869993|P137|Q11220|P582|+1926-05-21T00:00:00Z/11|S854|"https://shipscribe.com/pubs/SDB1929.pdf"|S1476|en:"Ships' Data, U.S. Naval Vessels, July 1, 1929"|S813|+2026-12-27T00:00:00Z/11
+Q7874545|P137|Q11220|P582|+1929-04-29T00:00:00Z/11|S854|"https://shipscribe.com/pubs/SDB1929.pdf"|S1476|en:"Ships' Data, U.S. Naval Vessels, July 1, 1929"|S813|+2026-12-27T00:00:00Z/11
