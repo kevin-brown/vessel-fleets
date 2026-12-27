@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 366
+- **No end date:** 346
 - **A date but no source:** 2
 
 Current as of 27 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -272,7 +272,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | SS Digby | [Q131303606](https://www.wikidata.org/wiki/Q131303606) | 1913 armed merchant cruiser |  |
 | SS Patuca | [Q131304771](https://www.wikidata.org/wiki/Q131304771) | 1913 reefer ship converted to armed merchant cruiser |  |
 
-### 1914 to 1945 (69)
+### 1914 to 1945 (49)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -319,30 +319,10 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Heliotrope | [Q12790655](https://www.wikidata.org/wiki/Q12790655) | 1940 Flower-class corvette |  |
 | HMS Tyne | [Q130614807](https://www.wikidata.org/wiki/Q130614807) | 1940 Hecla-class destroyer tender |  |
 | HMS Ranonculus | [Q19933964](https://www.wikidata.org/wiki/Q19933964) | 1941 Flower-class corvette |  |
-| HMS Barle | [Q18913258](https://www.wikidata.org/wiki/Q18913258) | 1942 River-class frigate |  |
-| HMS Evenlode | [Q130587781](https://www.wikidata.org/wiki/Q130587781) | 1942 River-class frigate |  |
 | HMS Grey Goose | [Q27910295](https://www.wikidata.org/wiki/Q27910295) | 1942 steam gun boat |  |
-| HMS Inver | [Q130583230](https://www.wikidata.org/wiki/Q130583230) | 1942 River-class frigate |  |
-| HMS Moyola | [Q130583239](https://www.wikidata.org/wiki/Q130583239) | 1942 River-class frigate |  |
-| HMS Trent | [Q130583149](https://www.wikidata.org/wiki/Q130583149) | 1942 River-class frigate |  |
 | LCT 527 | [Q103902821](https://www.wikidata.org/wiki/Q103902821) | 1942 Landing Craft tank (Rocket) converted to dump ammunition |  |
-| HMS Braid | [Q130583186](https://www.wikidata.org/wiki/Q130583186) | 1943 River-class frigate |  |
-| HMS Derg | [Q130583110](https://www.wikidata.org/wiki/Q130583110) | 1943 River-class frigate |  |
-| HMS Dovey | [Q130583192](https://www.wikidata.org/wiki/Q130583192) | 1943 River-class frigate |  |
-| HMS Glenarm | [Q130400961](https://www.wikidata.org/wiki/Q130400961) | 1943 River-class frigate |  |
-| HMS Helford | [Q130583223](https://www.wikidata.org/wiki/Q130583223) | 1943 River-class frigate |  |
-| HMS Helmsdale | [Q130583226](https://www.wikidata.org/wiki/Q130583226) | 1943 River-class frigate |  |
 | HMS LC(G)T 1 | [Q6484591](https://www.wikidata.org/wiki/Q6484591) | 1943 catamaran gun platform | [article](https://en.wikipedia.org/wiki/Landing_Craft_%28Gun%29_Tower) |
-| HMS Lochy | [Q130583235](https://www.wikidata.org/wiki/Q130583235) | 1943 River-class frigate |  |
 | HMS Medusa | [Q28018387](https://www.wikidata.org/wiki/Q28018387) | 1943 harbor defence motor launch |  |
-| HMS Parret | [Q130583244](https://www.wikidata.org/wiki/Q130583244) | 1943 River-class frigate |  |
-| HMS Ribble | [Q130583247](https://www.wikidata.org/wiki/Q130583247) | 1943 River-class frigate |  |
-| HMS Shiel | [Q130583272](https://www.wikidata.org/wiki/Q130583272) | 1943 River-class frigate |  |
-| HMS Taff | [Q130583279](https://www.wikidata.org/wiki/Q130583279) | 1943 River-class frigate |  |
-| HMS Towy | [Q130583308](https://www.wikidata.org/wiki/Q130583308) | 1943 River-class frigate |  |
-| HMS Usk | [Q118124675](https://www.wikidata.org/wiki/Q118124675) | 1943 River-class frigate |  |
-| HMS Windrush | [Q130583320](https://www.wikidata.org/wiki/Q130583320) | 1943 River-class frigate |  |
-| HMS Halladale | [Q130583213](https://www.wikidata.org/wiki/Q130583213) | 1944 River-class frigate |  |
 | HMS Pegasus | [Q5633711](https://www.wikidata.org/wiki/Q5633711) | 1944 aircraft carrier, never built |  |
 | HMS Oudenarde | [Q18762953](https://www.wikidata.org/wiki/Q18762953) | 1945 Battle-class destroyer |  |
 
