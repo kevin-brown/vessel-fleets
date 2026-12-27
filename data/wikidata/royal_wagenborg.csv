@@ -1,0 +1,19 @@
+fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
+Royal Wagenborg,Royal Wagenborg,IMO 1053406,1053406,,Netherlands,,,2026,,,149.95,8943,,,https://www.wikidata.org/wiki/Q139622850
+Royal Wagenborg,Royal Wagenborg,Triton,7607443,,Netherlands,,,1976,,,38.5,,,,https://www.wikidata.org/wiki/Q52320779
+Royal Wagenborg,Royal Wagenborg,Merweborg,9142552,,Netherlands,,,1997,,,134.5,6540,,,https://www.wikidata.org/wiki/Q83640295
+Royal Wagenborg,Royal Wagenborg,Vechtborg,9160334,,Netherlands,,,1998,,,132.2,6130,,,https://www.wikidata.org/wiki/Q83626367
+Royal Wagenborg,Royal Wagenborg,Dongeborg,9163697,,Netherlands,,,1999,,,133.38,6205,,,https://www.wikidata.org/wiki/Q83631494
+Royal Wagenborg,Royal Wagenborg,Voorneborg,9179373,,Netherlands,,,1999,,,,,,,https://www.wikidata.org/wiki/Q106766666
+Royal Wagenborg,Royal Wagenborg,Moezelborg,9180839,245315000,Netherlands,,,1999,,,134.5,6540,,,https://www.wikidata.org/wiki/Q56199302
+Royal Wagenborg,Royal Wagenborg,Vaasaborg,9196242,,Netherlands,,,2000,,,132.2,6130,,,https://www.wikidata.org/wiki/Q83639056
+Royal Wagenborg,Royal Wagenborg,Oranjeborg,9232797,246265000,Netherlands,,,2004,,,158,18289,,,https://www.wikidata.org/wiki/Q18763099
+Royal Wagenborg,Royal Wagenborg,IMO 9279070,9279070,,Netherlands,,,2006,,,82.50,2396,,,https://www.wikidata.org/wiki/Q101855649
+Royal Wagenborg,Royal Wagenborg,IMO 9356505,9356505,245281000,Netherlands,,,2008,,,88.98,2281,3592,,https://www.wikidata.org/wiki/Q105765745
+Royal Wagenborg,Royal Wagenborg,IMO 9357509,9357509,,Netherlands,,,2007,,,110.78,3990,6000,,https://www.wikidata.org/wiki/Q83640389
+Royal Wagenborg,Royal Wagenborg,IMO 9374703,9374703,,Netherlands,,,2007,,,89.99,2528,,,https://www.wikidata.org/wiki/Q101902157
+Royal Wagenborg,Royal Wagenborg,Jade,9411769,,Netherlands,,,2010,,,88.97,2281,3261,,https://www.wikidata.org/wiki/Q86059946
+Royal Wagenborg,Royal Wagenborg,Berkborg,9455674,,,,,2008,,,88.6,,3783,,https://www.wikidata.org/wiki/Q7850956
+Royal Wagenborg,Royal Wagenborg,IMO 9466312,9466312,245953000,Netherlands,,,2010,,,143,11885,17294,,https://www.wikidata.org/wiki/Q105768509
+Royal Wagenborg,Royal Wagenborg,IMO 9559092,9559092,,Netherlands,,,2012,,,142.8,8911,,,https://www.wikidata.org/wiki/Q114991970
+Royal Wagenborg,Royal Wagenborg,IMO 9881770,9881770,,Netherlands,,,2020,,,32,498,,,https://www.wikidata.org/wiki/Q129934236
