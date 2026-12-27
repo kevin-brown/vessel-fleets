@@ -148,6 +148,4 @@ Send the CMA CGM ship page or the Equasis history for any that are still in the 
 
 Another 44 ships on the list are due in 2027 or 2028 and have no item.
 
-VesselFinder values for the gaps above are in `vesselfinder_leads.csv`. They are tracker figures; only the MMSI numbers were added to Wikidata, cited to VesselFinder as of 26 December 2026.
-
 The fleet is about 700 ships. Chartered ships that do not carry a CMA CGM name are not covered here.
