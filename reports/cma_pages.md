@@ -6,13 +6,6 @@ Links without an earlier visit are built from the name, so some may not exist.
 
 | Ship | IMO | Missing |
 |---|---|---|
-| [APL Saipan](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9239850/apl-saipan) | 9239850 | delivery date, TEU |
-| [CMA CGM Abu Dhabi](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9802499/cma-cgm-abu-dhabi) | 9802499 | builder, TEU |
-| [CMA CGM Ambition](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9951551/cma-cgm-ambition) | 9951551 | delivery date, TEU |
-| [CMA CGM Apollon](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9882516/cma-cgm-apollon) | 9882516 | delivery date, builder, TEU |
-| [CMA CGM Arctic](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9867841/cma-cgm-arctic) | 9867841 | delivery date |
-| [CMA CGM Argon](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996692/cma-cgm-argon) | 9996692 | delivery date, TEU |
-| [CMA CGM Baikal](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9926207/cma-cgm-baikal) | 9926207 | builder |
 | [CMA CGM Bali](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9867827/cma-cgm-bali) | 9867827 | delivery date |
 | [CMA CGM Better Ways](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9950557/cma-cgm-better-ways) | 9950557 | delivery date |
 | [CMA CGM Big Sur](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938169/cma-cgm-big-sur) | 9938169 | delivery date, TEU |
