@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 593
+- **No end date:** 565
 - **A date but no source:** 3
 
 Current as of 27 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -265,7 +265,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Vigilant | [Q122076939](https://www.wikidata.org/wiki/Q122076939) | 1856 Vigilant-class gunboat |  |
 | HMS Camelion | [Q122145822](https://www.wikidata.org/wiki/Q122145822) | 1858 Camelion-class screw sloop |  |
 
-### 1860 to 1913 (76)
+### 1860 to 1913 (67)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -300,8 +300,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Woodlark | [Q131303047](https://www.wikidata.org/wiki/Q131303047) | 1898 Woodcock-class river gunboat |  |
 | HMS Merlin | [Q131308252](https://www.wikidata.org/wiki/Q131308252) | 1899 naval trawler |  |
 | RMS Kildonan Castle | [Q115805525](https://www.wikidata.org/wiki/Q115805525) | 1899 liner converted to armed merchant cruiser | [article](https://en.wikipedia.org/wiki/RMS_Kildonan_Castle) |
-| SS Galeka | [Q1389657](https://www.wikidata.org/wiki/Q1389657) | 1899 ocean liner | [article](https://en.wikipedia.org/wiki/SS_Galeka) |
-| HMHS Glenart Castle | [Q1530878](https://www.wikidata.org/wiki/Q1530878) | 1900 liner used as a hospital ship | [article](https://en.wikipedia.org/wiki/HMHS_Glenart_Castle) |
 | HMS Alacrity | [Q131295580](https://www.wikidata.org/wiki/Q131295580) | 1900 yacht |  |
 | HMS Arpha | [Q5631416](https://www.wikidata.org/wiki/Q5631416) | 1900 ferry | [article](https://en.wikipedia.org/wiki/HMS_Arpha) |
 | HMS Kinsha | [Q131303205](https://www.wikidata.org/wiki/Q131303205) | 1900 river gunboat |  |
@@ -310,21 +308,15 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Atalanta | [Q131308286](https://www.wikidata.org/wiki/Q131308286) | 1903 steam yacht |  |
 | HMS Poonah | [Q103922786](https://www.wikidata.org/wiki/Q103922786) | 1903 minesweeper |  |
 | Macedonia | [Q131303989](https://www.wikidata.org/wiki/Q131303989) | 1903 liner converted to armed merchant cruiser |  |
-| RMS Caronia | [Q1565521](https://www.wikidata.org/wiki/Q1565521) | 1904 ocean liner | [article](https://en.wikipedia.org/wiki/RMS_Caronia_%281904%29) |
 | SS Wonga Fell | [Q131308181](https://www.wikidata.org/wiki/Q131308181) | 1904 merchant ship converted to a Q-ship |  |
 | HMS Grive | [Q103901663](https://www.wikidata.org/wiki/Q103901663) | 1905 armed boarding steamer |  |
 | SS Lama | [Q131305101](https://www.wikidata.org/wiki/Q131305101) | 1905 steamship converted into armed merchant cruiser |  |
 | SS Lunka | [Q131305109](https://www.wikidata.org/wiki/Q131305109) | 1905 armed boarding steamer |  |
-| HMS Iris II | [Q5632894](https://www.wikidata.org/wiki/Q5632894) | 1906 ferry | [article](https://en.wikipedia.org/wiki/SS_Royal_Iris) |
 | HMS Merlin | [Q131310119](https://www.wikidata.org/wiki/Q131310119) | 1906 naval trawler |  |
-| HMS Osmanieh | [Q2034303](https://www.wikidata.org/wiki/Q2034303) | 1906 passenger ship converted to troopship | [article](https://en.wikipedia.org/wiki/HMS_Osmanieh_%281906%29) |
-| SS Royal Daffodil | [Q7394303](https://www.wikidata.org/wiki/Q7394303) | 1906 Mersey ferry named Daffodil, gained the Royal prefix after the Zeebrugge Raid on 1918 | [article](https://en.wikipedia.org/wiki/SS_Royal_Daffodil) |
-| Viola | [Q7933000](https://www.wikidata.org/wiki/Q7933000) | 1906 steam trawler | [article](https://en.wikipedia.org/wiki/Viola_%28trawler%29) |
 | HMS Avoca | [Q131303777](https://www.wikidata.org/wiki/Q131303777) | 1907 armed merchant cruiser |  |
 | HMS City of London | [Q131303834](https://www.wikidata.org/wiki/Q131303834) | 1907 armed merchant cruiser |  |
 | HMS Northbrook | [Q131303247](https://www.wikidata.org/wiki/Q131303247) | 1907 troopship |  |
 | HMS Saxon | [Q131308278](https://www.wikidata.org/wiki/Q131308278) | 1907 naval trawler |  |
-| HMT Royal Edward | [Q2171022](https://www.wikidata.org/wiki/Q2171022) | 1907 liner converted to troopship | [article](https://en.wikipedia.org/wiki/HMT_Royal_Edward) |
 | SS Huntsend | [Q13431646](https://www.wikidata.org/wiki/Q13431646) | 1907 passenger ship converted to troopship and hospital ship | [article](https://en.wikipedia.org/wiki/SS_Huntsend) |
 | Morea | [Q131304047](https://www.wikidata.org/wiki/Q131304047) | 1908 ocean liner converted to armed merchant cruiser |  |
 | Orcoma | [Q131304228](https://www.wikidata.org/wiki/Q131304228) | 1908 screw steamer converted to armed merchant cruiser |  |
@@ -339,14 +331,13 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Changuinola | [Q131303809](https://www.wikidata.org/wiki/Q131303809) | 1912 armed merchantman |  |
 | HMS Endeavour | [Q131302904](https://www.wikidata.org/wiki/Q131302904) | 1912 survey vessel |  |
 | HMS Southesk | [Q103901263](https://www.wikidata.org/wiki/Q103901263) | 1912 naval trawler |  |
-| RMS Empress of Asia | [Q1491497](https://www.wikidata.org/wiki/Q1491497) | 1912 ocean liner converted to armed merchant cruiser | [article](https://en.wikipedia.org/wiki/RMS_Empress_of_Asia) |
 | HMS Andes | [Q131303516](https://www.wikidata.org/wiki/Q131303516) | 1913 armed merchant cruiser |  |
 | HMS Canada | [Q4385277](https://www.wikidata.org/wiki/Q4385277) | 1913 Iron Duke-class dreadnought battleship |  |
 | RMS Empress of France | [Q2651422](https://www.wikidata.org/wiki/Q2651422) | 1913 liner converted to armed merchant cruiser | [article](https://en.wikipedia.org/wiki/RMS_Empress_of_France_%281913%29) |
 | SS Digby | [Q131303606](https://www.wikidata.org/wiki/Q131303606) | 1913 armed merchant cruiser |  |
 | SS Patuca | [Q131304771](https://www.wikidata.org/wiki/Q131304771) | 1913 reefer ship converted to armed merchant cruiser |  |
 
-### 1914 to 1945 (180)
+### 1914 to 1945 (173)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -422,9 +413,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Salford | [Q141489445](https://www.wikidata.org/wiki/Q141489445) | 1919 Aberdare-class minesweeper |  |
 | HMS St. Marys | [Q18763004](https://www.wikidata.org/wiki/Q18763004) | 1919 Town-class destroyer |  |
 | HMS Weybourne | [Q141489452](https://www.wikidata.org/wiki/Q141489452) | 1919 Aberdare-class minesweeper |  |
-| HMHS Newfoundland | [Q1564186](https://www.wikidata.org/wiki/Q1564186) | 1925 mail and hospital ship | [article](https://en.wikipedia.org/wiki/HMHS_Newfoundland) |
-| RMS Otranto | [Q18612280](https://www.wikidata.org/wiki/Q18612280) | 1925 liner converted to troopship | [article](https://en.wikipedia.org/wiki/RMS_Otranto_%281925%29) |
-| HMT Rohna | [Q1683808](https://www.wikidata.org/wiki/Q1683808) | 1926 cargo liner converted to troopship | [article](https://en.wikipedia.org/wiki/HMT_Rohna) |
 | HMS Redwing | [Q106696038](https://www.wikidata.org/wiki/Q106696038) | 1933 submarine tender | [article](https://en.wikipedia.org/wiki/HMS_Redwing_%281933%29) |
 | MV Acavus | [Q6719195](https://www.wikidata.org/wiki/Q6719195) | 1934 Rapana-class merchant aircraft carrier | [article](https://en.wikipedia.org/wiki/MV_Acavus) |
 | MV Alexia | [Q11662896](https://www.wikidata.org/wiki/Q11662896) | 1934 Rapana-class merchant aircraft carrier | [article](https://en.wikipedia.org/wiki/MV_Alexia) |
@@ -432,12 +420,10 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | MV Ancylus | [Q6719223](https://www.wikidata.org/wiki/Q6719223) | 1934 Rapana-class merchant aircraft carrier | [article](https://en.wikipedia.org/wiki/MV_Ancylus) |
 | MV Gadila | [Q2677293](https://www.wikidata.org/wiki/Q2677293) | 1934 Rapana-class merchant aircraft carrier | [article](https://en.wikipedia.org/wiki/MV_Gadila) |
 | MV Macoma | [Q2668798](https://www.wikidata.org/wiki/Q2668798) | 1935 Rapana-class merchant aircraft carier | [article](https://en.wikipedia.org/wiki/MV_Macoma) |
-| MV Rapana | [Q6719976](https://www.wikidata.org/wiki/Q6719976) | 1935 Rapana-class merchant aircraft carrier | [article](https://en.wikipedia.org/wiki/MV_Rapana) |
 | MV Miralda | [Q6719826](https://www.wikidata.org/wiki/Q6719826) | 1936 Rapana-class merchant aircraft carrier | [article](https://en.wikipedia.org/wiki/MV_Miralda) |
 | HMS Kittiwake | [Q87991647](https://www.wikidata.org/wiki/Q87991647) | 1937 Kingfisher-class sloop |  |
 | MV Adula | [Q11662890](https://www.wikidata.org/wiki/Q11662890) | 1937 Rapana-class merchant aircraft carrier | [article](https://en.wikipedia.org/wiki/MV_Adula) |
 | HMS Guillemot | [Q97366368](https://www.wikidata.org/wiki/Q97366368) | 1939 Kingfisher-class sloop |  |
-| RMS Andes | [Q30607962](https://www.wikidata.org/wiki/Q30607962) | 1939 steam turbine ocean liner and troop ship | [article](https://en.wikipedia.org/wiki/RMS_Andes) |
 | HMS Clare | [Q67175017](https://www.wikidata.org/wiki/Q67175017) | 1940-1945 Royal Navy service period of the ex-USS Abel P. Upshur |  |
 | HMS Columbine | [Q123852097](https://www.wikidata.org/wiki/Q123852097) | 1940 Flower-class corvette |  |
 | HMS Cyclamen | [Q22681266](https://www.wikidata.org/wiki/Q22681266) | 1940 Flower-class corvette |  |
@@ -528,8 +514,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Fierce | [Q21072419](https://www.wikidata.org/wiki/Q21072419) | 1945 Algerine-class minesweeper |  |
 | HMS Oudenarde | [Q18762953](https://www.wikidata.org/wiki/Q18762953) | 1945 Battle-class destroyer |  |
 | HMS Pyrrhus | [Q21042220](https://www.wikidata.org/wiki/Q21042220) | 1945 Algerine-class minesweeper |  |
-| SS Empire Cedric | [Q7393598](https://www.wikidata.org/wiki/Q7393598) | 1945 LST(3)-class tank landing ship | [article](https://en.wikipedia.org/wiki/SS_Empire_Cedric) |
-| SS Empire Celtic | [Q7393601](https://www.wikidata.org/wiki/Q7393601) | 1945 LST(3)-class tank landing ship | [article](https://en.wikipedia.org/wiki/SS_Empire_Celtic) |
 
 ### After 1945 (11)
 
@@ -547,7 +531,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Tenacity | [Q28935976](https://www.wikidata.org/wiki/Q28935976) | 1969 patrol vessel |  |
 | HMS Cutlass | [Q130614152](https://www.wikidata.org/wiki/Q130614152) | 1970 Scimitar-class fast training boat |  |
 
-### Year not in the description (91)
+### Year not in the description (79)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -561,8 +545,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | Earl St Vincent | [Q5769630](https://www.wikidata.org/wiki/Q5769630) | cutter hired by Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Earl_St_Vincent) |
 | HDMS Fylla | [Q12318418](https://www.wikidata.org/wiki/Q12318418) |  |  |
 | HDMS Ganges | [Q12316938](https://www.wikidata.org/wiki/Q12316938) |  |  |
-| HMHS Llandovery Castle | [Q458692](https://www.wikidata.org/wiki/Q458692) | Canadian hospital ship (sunk 1918) | [article](https://en.wikipedia.org/wiki/HMHS_Llandovery_Castle) |
-| HMHS Salta | [Q1564195](https://www.wikidata.org/wiki/Q1564195) |  | [article](https://en.wikipedia.org/wiki/HMHS_Salta) |
 | HMS Active III | [Q115709352](https://www.wikidata.org/wiki/Q115709352) | shipwreck, 5.80 km from Angle |  |
 | HMS Ann | [Q115708378](https://www.wikidata.org/wiki/Q115708378) | shipwreck, 1.60 km from Dinas Dinlle |  |
 | HMS Asia | [Q103905338](https://www.wikidata.org/wiki/Q103905338) | shipwreck off the Scottish coast |  |
@@ -619,7 +601,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | MV Empire MacAlpine | [Q6719508](https://www.wikidata.org/wiki/Q6719508) | World War II merchant ship of the United Kingdom | [article](https://en.wikipedia.org/wiki/MV_Empire_MacAlpine) |
 | MV Empire MacAndrew | [Q6719507](https://www.wikidata.org/wiki/Q6719507) | World War II merchant ship of the United Kingdom | [article](https://en.wikipedia.org/wiki/Empire_MacAndrew) |
 | MV Empire MacCallum | [Q6719511](https://www.wikidata.org/wiki/Q6719511) | World War II merchant ship of the United Kingdom | [article](https://en.wikipedia.org/wiki/MV_Empire_MacCallum) |
-| MV Empire MacDermott | [Q6719514](https://www.wikidata.org/wiki/Q6719514) |  | [article](https://en.wikipedia.org/wiki/MV_Empire_MacDermott) |
 | MV Empire MacKendrick | [Q6719517](https://www.wikidata.org/wiki/Q6719517) | World War II merchant ship of the United Kingdom | [article](https://en.wikipedia.org/wiki/MV_Empire_MacKendrick) |
 | MV Empire MacRae | [Q6719520](https://www.wikidata.org/wiki/Q6719520) | World War II merchant ship of the United Kingdom | [article](https://en.wikipedia.org/wiki/MV_Empire_MacRae) |
 | Nile | [Q5769648](https://www.wikidata.org/wiki/Q5769648) | cutter hired by the Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Nile) |
@@ -627,17 +608,8 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | PS Glen Rosa | [Q7120840](https://www.wikidata.org/wiki/Q7120840) |  | [article](https://en.wikipedia.org/wiki/PS_Glen_Rosa) |
 | PS Slieve Bearnagh | [Q7120904](https://www.wikidata.org/wiki/Q7120904) | paddle steamer | [article](https://en.wikipedia.org/wiki/PS_Slieve_Bearnagh) |
 | PS Slieve Donard | [Q7120905](https://www.wikidata.org/wiki/Q7120905) |  | [article](https://en.wikipedia.org/wiki/PS_Slieve_Donard) |
-| RMS Aquitania | [Q35462](https://www.wikidata.org/wiki/Q35462) | Cunard Line ocean liner, also used as a merchant cruiser and troop transport | [article](https://en.wikipedia.org/wiki/RMS_Aquitania) |
-| RMS Magdalena | [Q7277094](https://www.wikidata.org/wiki/Q7277094) |  | [article](https://en.wikipedia.org/wiki/RMS_Magdalena_%281889%29) |
-| RMS Samaria | [Q2124429](https://www.wikidata.org/wiki/Q2124429) | transatlantic ocean liner | [article](https://en.wikipedia.org/wiki/RMS_Samaria) |
-| SS Arcadian | [Q7393182](https://www.wikidata.org/wiki/Q7393182) | formerly the 1899 ship, SS Ortona, she was torpedoed and sunk in 1917 | [article](https://en.wikipedia.org/wiki/SS_Arcadian) |
-| SS Atlantic Conveyor | [Q756368](https://www.wikidata.org/wiki/Q756368) | ship built in 1970 | [article](https://en.wikipedia.org/wiki/SS_Atlantic_Conveyor) |
 | SS Dieppe | [Q7393486](https://www.wikidata.org/wiki/Q7393486) | steam passenger ferry | [article](https://en.wikipedia.org/wiki/SS_Dieppe_%281905%29) |
-| SS Fenella | [Q7393699](https://www.wikidata.org/wiki/Q7393699) | passenger steam ship | [article](https://en.wikipedia.org/wiki/SS_Fenella_%281936%29) |
-| SS Nomadic | [Q7394122](https://www.wikidata.org/wiki/Q7394122) | livestock ship owned by White Star Line | [article](https://en.wikipedia.org/wiki/SS_Cornishman) |
-| SS Orbita | [Q1439355](https://www.wikidata.org/wiki/Q1439355) | ocean liner | [article](https://en.wikipedia.org/wiki/SS_Orbita) |
 | SS Shepperton Ferry | [Q16224148](https://www.wikidata.org/wiki/Q16224148) | ship built in 1935 | [article](https://en.wikipedia.org/wiki/SS_Shepperton_Ferry) |
-| Star Sirius | [Q7600893](https://www.wikidata.org/wiki/Q7600893) |  | [article](https://en.wikipedia.org/wiki/Star_Sirius) |
 | Swan | [Q5769668](https://www.wikidata.org/wiki/Q5769668) | cutter hired by Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Swan) |
 | bow section of HMS Albacore | [Q103903421](https://www.wikidata.org/wiki/Q103903421) | shipwreck off the Scottish coast |  |
 | bow section of HMS Brisk | [Q103905462](https://www.wikidata.org/wiki/Q103905462) | shipwreck off the Scottish coast |  |
