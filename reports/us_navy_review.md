@@ -46,7 +46,7 @@ The LST lines cite NavSource, a volunteer-run archive, not an official record. D
 - **Fleet oilers (AO):** most ships on that index are not on the US Navy list, or their item has no hull number to match. A ship that left and came back gets one start and one end, so the gap does not show.
 
 - **Other amphibious ships:** every ship page under the amphibious index was downloaded. Most ships matched to the Navy list already had an end date in the batch.
-- `data/navsource/us_navy_ships.csv` keeps the facts from 5,099 pages, with the Wikidata item where one was matched (704). Unmatched rows can be matched later or used for new items.
+- `data/navsource/us_navy_ships.csv` keeps the facts from 5,153 pages, with the Wikidata item where one was matched (704). Unmatched rows can be matched later or used for new items.
 
 ## How the scans were read
 
