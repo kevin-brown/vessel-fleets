@@ -1,5 +1,7 @@
 # Royal Navy fleet review, 27 December 2026
 
+**Batch files:** QuickStatements cut off large pastes, so the batch is split into parts under 100,000 characters: `next_quickstatements_01.txt` onwards and `royal_navy_ends_wikipedia_01.txt` onwards. Where this file says `next_quickstatements.txt`, read all its parts. Run the parts in order, each once.
+
 Scope: ships and submarines commissioned in the Royal Navy. The Royal Fleet Auxiliary and uncommissioned XV craft are left out.
 
 ## Result
