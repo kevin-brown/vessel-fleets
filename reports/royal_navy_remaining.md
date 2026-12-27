@@ -1,7 +1,7 @@
 # Royal Navy: ships still missing an end date or a source
 
 - **No end date:** 1,109
-- **A date but no source:** 6
+- **A date but no source:** 5
 
 Current as of 27 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
 
@@ -12,7 +12,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Navigator | [Q83603741](https://www.wikidata.org/wiki/Q83603741) | ship built in 1985 | 2021 |  |
 | HMS Rothesay | [Q97173125](https://www.wikidata.org/wiki/Q97173125) |  | 1950 |  |
 | Kinfauns Castle | [Q74072036](https://www.wikidata.org/wiki/Q74072036) | passenger ship | 1927-03-10 |  |
-| RMS Empress of Australia | [Q1763878](https://www.wikidata.org/wiki/Q1763878) | ocean liner built in 1913-1919 | 1952 | [article](https://en.wikipedia.org/wiki/RMS_Empress_of_Australia_%281919%29) |
 | Mary Rose | [Q544894](https://www.wikidata.org/wiki/Q544894) | 1511 carrack warship | 1545-07-29 | [article](https://en.wikipedia.org/wiki/Mary_Rose) |
 | HMS Kilbride | [Q60771018](https://www.wikidata.org/wiki/Q60771018) | 1918 Kil-class sloop | 1943 | [article](https://en.wikipedia.org/wiki/HMS_Kilbride) |
 
