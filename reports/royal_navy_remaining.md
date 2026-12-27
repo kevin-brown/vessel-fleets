@@ -1,7 +1,7 @@
 # Royal Navy: ships still missing an end date or a source
 
 - **No end date:** 1,109
-- **A date but no source:** 12
+- **A date but no source:** 7
 
 Current as of 27 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
 
@@ -15,12 +15,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | RMS Empress of Australia | [Q1763878](https://www.wikidata.org/wiki/Q1763878) | ocean liner built in 1913-1919 | 1952 | [article](https://en.wikipedia.org/wiki/RMS_Empress_of_Australia_%281919%29) |
 | Mary Rose | [Q544894](https://www.wikidata.org/wiki/Q544894) | 1511 carrack warship | 1545-07-29 | [article](https://en.wikipedia.org/wiki/Mary_Rose) |
 | Cinque Ports | [Q14590882](https://www.wikidata.org/wiki/Q14590882) | 1703 ship | 1704 | [article](https://en.wikipedia.org/wiki/Cinque_Ports_%281703_ship%29) |
-| HMS Speedy | [Q2258930](https://www.wikidata.org/wiki/Q2258930) | 1782 Speedy-class gun-brig | 1806 | [article](https://en.wikipedia.org/wiki/HMS_Speedy_%281782%29) |
-| PS Waverley | [Q37457701](https://www.wikidata.org/wiki/Q37457701) | 1899 paddle steamer converted to minesweeper | 1940-05-29 | [article](https://en.wikipedia.org/wiki/PS_Waverley_%281899%29) |
-| HMY Alexandra | [Q1565706](https://www.wikidata.org/wiki/Q1565706) | 1907 royal yacht | 1940-06-09 | [article](https://en.wikipedia.org/wiki/HMY_Alexandra) |
-| HMAS Vendetta | [Q1564123](https://www.wikidata.org/wiki/Q1564123) | 1917 V and W-class destroyer | 1948-07-02 | [article](https://en.wikipedia.org/wiki/HMAS_Vendetta_%28D69%29) |
 | HMS Kilbride | [Q60771018](https://www.wikidata.org/wiki/Q60771018) | 1918 Kil-class sloop | 1943 | [article](https://en.wikipedia.org/wiki/HMS_Kilbride) |
-| HNoMS Uredd | [Q5635413](https://www.wikidata.org/wiki/Q5635413) | 1941 U-class submarine | 1943-02 | [article](https://en.wikipedia.org/wiki/HNoMS_Uredd_%28P41%29) |
 
 ## No end date
 
