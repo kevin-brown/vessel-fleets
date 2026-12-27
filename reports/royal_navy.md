@@ -31,9 +31,9 @@ Three more files end the remaining Royal Navy statements. No ship is in two file
 
 | File | Lines | End date | Reference |
 |---|---|---|---|
-| `royal_navy_ends_sourced.txt` | 1,138 | 3 from Navy General Board, 3 from a Portsmouth News list, 22 from uboat.net, 1,084 from the Royal Navy Loss List, 20 from Parkes (1922), 6 from events on the item | Loss List, Parkes with page number, or the event's own reference (not re-read) |
+| `royal_navy_ends_sourced.txt` | 1,175 | 32 from GlobalSecurity, 5 from Forces News, 3 from Navy General Board, 3 from a Portsmouth News list, 22 from uboat.net, 1,084 from the Royal Navy Loss List, 20 from Parkes (1922), 6 from events on the item | Loss List, Parkes with page number, or the event's own reference (not re-read) |
 | `royal_navy_ends_dated.txt` | 90 | From the same kind of event | None: the event has none |
-| `royal_navy_ends_unknown.txt` | 5,957 | Unknown value | None |
+| `royal_navy_ends_unknown.txt` | 5,920 | Unknown value | None |
 
 - The last two break the project rule that every line has a reference, so `fleet.py lint` will reject them.
 - "Unknown" rests on age (nothing on the item later than 1979), or, for later and undated items, on my reading that they are not on the active list.
@@ -71,6 +71,12 @@ It gives a date of loss and a page for each ship. Of the ships already dated fro
 | HMS Inglefield (Q3022185) | 1944-02-18 | 1944-02-25 |
 | HMS Syrtis (Q1304106) | 1944-03-28 | 1944-03-00 |
 | HMS Sickle (Q1565360) | 1944-06-18 | 1944-06-00 |
+
+## From GlobalSecurity and Forces News
+
+- **GlobalSecurity disposals 1982–2010 (32 ships):** unknown value with a citation. It gives sale dates, not the day each ship left the Royal Navy.
+- **Monmouth** 30 June 2021 and **Walney** 2010, from Forces News.
+- **Bristol:** left unknown. Forces News says decommissioned in 1991 in one article and about 2020 in another.
 
 ## Question for you
 
