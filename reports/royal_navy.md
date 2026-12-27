@@ -31,8 +31,8 @@ Four more files end the remaining Royal Navy statements. No ship is in two files
 
 | File | Lines | End date | Reference |
 |---|---|---|---|
-| `royal_navy_ends_sourced.txt` | 1,297 | From the Royal Navy Loss List, uboat.net, Parkes (1922), GlobalSecurity, Forces News, Navy General Board, Portsmouth News and events on the item | One or more of those, plus Wikipedia where it agrees |
-| `royal_navy_ends_wikipedia.txt` | 3,640 | From the ship's own Wikipedia article | "Imported from English Wikipedia", with a permanent link |
+| `royal_navy_ends_sourced.txt` | 1,287 | From the Royal Navy Loss List, uboat.net, Parkes (1922), GlobalSecurity, Forces News, Navy General Board, Portsmouth News and events on the item | One or more of those, plus Wikipedia where it agrees |
+| `royal_navy_ends_wikipedia.txt` | 3,650 | From the ship's own Wikipedia article | "Imported from English Wikipedia", with a permanent link |
 | `royal_navy_ends_dated.txt` | 53 | From an event on the item | None: the event has none |
 | `royal_navy_ends_unknown.txt` | 2,195 | Unknown value | None |
 
@@ -75,7 +75,7 @@ It gives a date of loss and a page for each ship. Of the ships already dated fro
 
 ## From GlobalSecurity and Forces News
 
-- **GlobalSecurity disposals 1982–2010 (32 ships):** dated to the sale month. Rows left blank on the page share the date of the row above.
+- **GlobalSecurity disposals 1982–2010 (22 ships):** dated to the sale month. Rows left blank on the page share the date of the row above.
 - **Sold before being lost (24 ships):** dated to the sale given in the Loss List notes.
 - **Monmouth** 30 June 2021 and **Walney** 2010, from Forces News.
 - **Bristol:** left unknown. Forces News says decommissioned in 1991 in one article and about 2020 in another.
@@ -102,10 +102,9 @@ Check these before running; some may be the wrong ship.
 | Claudia (Q5631891) | 1807-08 | wrecked January 1809 |
 | Jersey (Q5632928) | 1694-05 | captured 1691 |
 
-- **Type 21 and 22 frigates:** GlobalSecurity gives the sale month, Wikipedia a decommissioning date up to two years later (Arrow, Alacrity, Avenger, Broadsword, Battleaxe, Brazen, Brilliant). The sale month is used.
+- **Sold before being handed over (your call):** Apollo, Amazon, Arrow, Alacrity, Avenger, Broadsword, Battleaxe, Brazen, Brilliant and Peacock take the later decommissioning date. Only Wikipedia gives it, so they are in the Wikipedia file.
 - **Andromeda, Sheffield F96, Cottesmore:** Wikipedia has the ship decommissioned before the sale month used.
 
 ## Question for you
 
 - **Possible duplicate:** is HMS Dagger Q115804600 the same boat as Q110140958? Both are described as 2022 Cutlass-class boats. If so, please merge them.
-- **Frigates sold before handover:** for the Type 21 and 22 ships above, do you want Wikipedia's later decommissioning date in place of the sale month?
