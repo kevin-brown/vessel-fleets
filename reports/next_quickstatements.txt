@@ -798,3 +798,57 @@ Q52380526|P3437|Q187956|P2234|17292U488021|S854|"https://www.cmacgm-group.com/en
 -STATEMENT|Q29378806$b05b21aa-4148-7d42-572b-df8a79714f53
 -STATEMENT|Q29378806$BE34AE2D-CCCF-4736-BCD6-96E0DEF75305
 -STATEMENT|Q52380526$01F261C1-A705-49AB-A030-427330C98A77
+Q83489266|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631993/apl-vanda"|S1476|en:"CMA CGM Group fleet: APL Vanda"|S813|+2026-12-27T00:00:00Z/11
+Q83489266|P8047|Q334|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631993/apl-vanda"|S1476|en:"CMA CGM Group fleet: APL Vanda"|S813|+2026-12-27T00:00:00Z/11
+Q83489266|P176|Q489251|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631993/apl-vanda"|S1476|en:"CMA CGM Group fleet: APL Vanda"|S813|+2026-12-27T00:00:00Z/11
+Q83489266|P2317|"S6LT8"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631993/apl-vanda"|S1476|en:"CMA CGM Group fleet: APL Vanda"|S813|+2026-12-27T00:00:00Z/11
+Q83489266|P729|+2013-07-22T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631993/apl-vanda"|S1476|en:"CMA CGM Group fleet: APL Vanda"|S813|+2026-12-27T00:00:00Z/11
+Q83489266|P1093|169423|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631993/apl-vanda"|S1476|en:"CMA CGM Group fleet: APL Vanda"|S813|+2026-12-27T00:00:00Z/11
+Q83489266|P2790|76852|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631993/apl-vanda"|S1476|en:"CMA CGM Group fleet: APL Vanda"|S813|+2026-12-27T00:00:00Z/11
+Q83489266|P4519|176755U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631993/apl-vanda"|S1476|en:"CMA CGM Group fleet: APL Vanda"|S813|+2026-12-27T00:00:00Z/11
+Q83489266|P2262|16U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631993/apl-vanda"|S1476|en:"CMA CGM Group fleet: APL Vanda"|S813|+2026-12-27T00:00:00Z/11
+Q83489266|P2043|397.88U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631993/apl-vanda"|S1476|en:"CMA CGM Group fleet: APL Vanda"|S813|+2026-12-27T00:00:00Z/11
+Q83489266|P2261|51U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631993/apl-vanda"|S1476|en:"CMA CGM Group fleet: APL Vanda"|S813|+2026-12-27T00:00:00Z/11
+Q83489266|P3437|Q187956|P2234|17292U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631993/apl-vanda"|S1476|en:"CMA CGM Group fleet: APL Vanda"|S813|+2026-12-27T00:00:00Z/11
+Q52380536|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632014/apl-merlion"|S1476|en:"CMA CGM Group fleet: APL Merlion"|S813|+2026-12-27T00:00:00Z/11
+Q52380536|P8047|Q334|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632014/apl-merlion"|S1476|en:"CMA CGM Group fleet: APL Merlion"|S813|+2026-12-27T00:00:00Z/11
+Q52380536|P176|Q489251|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632014/apl-merlion"|S1476|en:"CMA CGM Group fleet: APL Merlion"|S813|+2026-12-27T00:00:00Z/11
+Q52380536|P2317|"S6NV"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632014/apl-merlion"|S1476|en:"CMA CGM Group fleet: APL Merlion"|S813|+2026-12-27T00:00:00Z/11
+Q52380536|P729|+2014-02-15T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632014/apl-merlion"|S1476|en:"CMA CGM Group fleet: APL Merlion"|S813|+2026-12-27T00:00:00Z/11
+Q52380536|P1093|168423|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632014/apl-merlion"|S1476|en:"CMA CGM Group fleet: APL Merlion"|S813|+2026-12-27T00:00:00Z/11
+Q52380536|P2790|76852|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632014/apl-merlion"|S1476|en:"CMA CGM Group fleet: APL Merlion"|S813|+2026-12-27T00:00:00Z/11
+Q52380536|P4519|176888U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632014/apl-merlion"|S1476|en:"CMA CGM Group fleet: APL Merlion"|S813|+2026-12-27T00:00:00Z/11
+Q52380536|P2262|16U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632014/apl-merlion"|S1476|en:"CMA CGM Group fleet: APL Merlion"|S813|+2026-12-27T00:00:00Z/11
+Q52380536|P2043|397.88U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632014/apl-merlion"|S1476|en:"CMA CGM Group fleet: APL Merlion"|S813|+2026-12-27T00:00:00Z/11
+Q52380536|P2261|51U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632014/apl-merlion"|S1476|en:"CMA CGM Group fleet: APL Merlion"|S813|+2026-12-27T00:00:00Z/11
+Q52380536|P3437|Q187956|P2234|17292U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632014/apl-merlion"|S1476|en:"CMA CGM Group fleet: APL Merlion"|S813|+2026-12-27T00:00:00Z/11
+Q83490438|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632026/apl-fullerton"|S1476|en:"CMA CGM Group fleet: APL Fullerton"|S813|+2026-12-27T00:00:00Z/11
+Q83490438|P8047|Q334|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632026/apl-fullerton"|S1476|en:"CMA CGM Group fleet: APL Fullerton"|S813|+2026-12-27T00:00:00Z/11
+Q83490438|P176|Q489251|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632026/apl-fullerton"|S1476|en:"CMA CGM Group fleet: APL Fullerton"|S813|+2026-12-27T00:00:00Z/11
+Q83490438|P2317|"S6NQ"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632026/apl-fullerton"|S1476|en:"CMA CGM Group fleet: APL Fullerton"|S813|+2026-12-27T00:00:00Z/11
+Q83490438|P729|+2014-03-15T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632026/apl-fullerton"|S1476|en:"CMA CGM Group fleet: APL Fullerton"|S813|+2026-12-27T00:00:00Z/11
+Q83490438|P1093|168423|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632026/apl-fullerton"|S1476|en:"CMA CGM Group fleet: APL Fullerton"|S813|+2026-12-27T00:00:00Z/11
+Q83490438|P2790|76852|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632026/apl-fullerton"|S1476|en:"CMA CGM Group fleet: APL Fullerton"|S813|+2026-12-27T00:00:00Z/11
+Q83490438|P4519|176143U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632026/apl-fullerton"|S1476|en:"CMA CGM Group fleet: APL Fullerton"|S813|+2026-12-27T00:00:00Z/11
+Q83490438|P2262|16U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632026/apl-fullerton"|S1476|en:"CMA CGM Group fleet: APL Fullerton"|S813|+2026-12-27T00:00:00Z/11
+Q83490438|P2043|397.88U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632026/apl-fullerton"|S1476|en:"CMA CGM Group fleet: APL Fullerton"|S813|+2026-12-27T00:00:00Z/11
+Q83490438|P2261|51U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632026/apl-fullerton"|S1476|en:"CMA CGM Group fleet: APL Fullerton"|S813|+2026-12-27T00:00:00Z/11
+Q83490438|P3437|Q187956|P2234|17292U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632026/apl-fullerton"|S1476|en:"CMA CGM Group fleet: APL Fullerton"|S813|+2026-12-27T00:00:00Z/11
+Q52380537|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632040/apl-sentosa"|S1476|en:"CMA CGM Group fleet: APL Sentosa"|S813|+2026-12-27T00:00:00Z/11
+Q52380537|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632040/apl-sentosa"|S1476|en:"CMA CGM Group fleet: APL Sentosa"|S813|+2026-12-27T00:00:00Z/11
+Q52380537|P176|Q489251|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632040/apl-sentosa"|S1476|en:"CMA CGM Group fleet: APL Sentosa"|S813|+2026-12-27T00:00:00Z/11
+Q52380537|P2317|"9HA5180"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632040/apl-sentosa"|S1476|en:"CMA CGM Group fleet: APL Sentosa"|S813|+2026-12-27T00:00:00Z/11
+Q52380537|P729|+2014-04-21T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632040/apl-sentosa"|S1476|en:"CMA CGM Group fleet: APL Sentosa"|S813|+2026-12-27T00:00:00Z/11
+Q52380537|P1093|152350|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632040/apl-sentosa"|S1476|en:"CMA CGM Group fleet: APL Sentosa"|S813|+2026-12-27T00:00:00Z/11
+Q52380537|P2790|66031|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632040/apl-sentosa"|S1476|en:"CMA CGM Group fleet: APL Sentosa"|S813|+2026-12-27T00:00:00Z/11
+Q52380537|P4519|153959U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632040/apl-sentosa"|S1476|en:"CMA CGM Group fleet: APL Sentosa"|S813|+2026-12-27T00:00:00Z/11
+Q52380537|P2262|15.76U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632040/apl-sentosa"|S1476|en:"CMA CGM Group fleet: APL Sentosa"|S813|+2026-12-27T00:00:00Z/11
+Q52380537|P2043|368.82U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632040/apl-sentosa"|S1476|en:"CMA CGM Group fleet: APL Sentosa"|S813|+2026-12-27T00:00:00Z/11
+Q52380537|P2261|51U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632040/apl-sentosa"|S1476|en:"CMA CGM Group fleet: APL Sentosa"|S813|+2026-12-27T00:00:00Z/11
+Q52380537|P3437|Q187956|P2234|13892U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632040/apl-sentosa"|S1476|en:"CMA CGM Group fleet: APL Sentosa"|S813|+2026-12-27T00:00:00Z/11
+-STATEMENT|Q83489266$50221DF2-68D6-4759-AAA5-CF03481080C6
+-STATEMENT|Q83489266$d36e17bf-43eb-d8ef-f23e-7c3a0c127941
+-STATEMENT|Q52380536$274D3D94-C1F8-4246-8F53-53F9B5D1F4FC
+-STATEMENT|Q83490438$79A3AB72-3E04-4FFD-90E4-BFA1B113970C
+-STATEMENT|Q83490438$af506e2e-454e-496f-ce7d-c48b0aef05be
+-STATEMENT|Q52380537$33D38227-94EC-4A0C-A1C6-D0F45C00ADA2

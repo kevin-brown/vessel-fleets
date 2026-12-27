@@ -8,10 +8,6 @@ The page's Operator field settles these.
 
 | Ship | IMO |
 |---|---|
-| [APL Vanda](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631993/apl-vanda) | 9631993 |
-| [APL Merlion](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632014/apl-merlion) | 9632014 |
-| [APL Fullerton](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632026/apl-fullerton) | 9632026 |
-| [APL Sentosa](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632040/apl-sentosa) | 9632040 |
 | [CMA CGM Elbe](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9674529/cma-cgm-elbe) | 9674529 |
 | [CMA CGM Kerguelen](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9702132/cma-cgm-kerguelen) | 9702132 |
 | [CMA CGM Georg Forster](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9702144/cma-cgm-georg-forster) | 9702144 |
@@ -49,14 +45,10 @@ The page's Operator field settles these.
 | [President JQ Adams](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938327/president-jq-adams) | 9938327 | TEU |
 | [President Reagan](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938341/president-reagan) | 9938341 | TEU |
 | [APL Cairo](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234109/apl-cairo) | 9234109 | TEU |
-| [APL Fullerton](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632026/apl-fullerton) | 9632026 | TEU |
 | [APL Islander](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9360142/apl-islander) | 9360142 | TEU |
-| [APL Merlion](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632014/apl-merlion) | 9632014 | TEU |
 | [APL Oceania](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436070/apl-oceania) | 9436070 | TEU |
 | [APL Pusan](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234123/apl-pusan) | 9234123 | TEU |
-| [APL Sentosa](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632040/apl-sentosa) | 9632040 | TEU |
 | [APL Singapura](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632002/apl-singapura) | 9632002 | TEU |
-| [APL Vanda](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631993/apl-vanda) | 9631993 | TEU |
 | [CMA CGM Agatha](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9763722/cma-cgm-agatha) | 9763722 | TEU |
 | [CMA CGM Alexandria](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9306483/cma-cgm-alexandria) | 9306483 | TEU |
 | [CMA CGM Aliaga](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9323039/cma-cgm-aliaga) | 9323039 | TEU |
