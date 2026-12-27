@@ -118,7 +118,7 @@ Q143076133|P4519|75729U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/
 -STATEMENT|Q104378299$36D1499B-44C0-4C50-AA7E-8A0EB8A02B1F
 Q143076131|P2790|65402|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9867827/cma-cgm-bali"|S1476|en:"CMA CGM Group fleet: CMA CGM Bali"|S813|+2026-12-27T00:00:00Z/11
 Q143076131|P4519|158800U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9867827/cma-cgm-bali"|S1476|en:"CMA CGM Group fleet: CMA CGM Bali"|S813|+2026-12-27T00:00:00Z/11
-Q143076125|P2790|41630|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9950557/cma-cgm-better-ways"|S1476|en:"CMA CGM Group fleet: CMA CGM Better Ways"|S813|+2026-12-27T00:00:00Z/11
+Q143076125|P2790|41630|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9950557/cma-cgm-better-ways"|S1476|en:"CMA CGM Group fleet: CMA CGM Better Ways"|S813|+2026-12-27T00:00:00Z/11|!S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM BETTER WAYS (IMO 9950557), class number 23286208"|S813|+2026-12-27T00:00:00Z/11
 Q143076125|P4519|84885.7U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9950557/cma-cgm-better-ways"|S1476|en:"CMA CGM Group fleet: CMA CGM Better Ways"|S813|+2026-12-27T00:00:00Z/11
 Q143076066|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938169/cma-cgm-big-sur"|S1476|en:"CMA CGM Group fleet: CMA CGM Big Sur"|S813|+2026-12-27T00:00:00Z/11
 Q143076066|P8047|Q142|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938169/cma-cgm-big-sur"|S1476|en:"CMA CGM Group fleet: CMA CGM Big Sur"|S813|+2026-12-27T00:00:00Z/11
@@ -137,3 +137,9 @@ Q143076123|P2043|272.3U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/e
 Q143079148|P2790|68502|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839935/cma-cgm-chile"|S1476|en:"CMA CGM Group fleet: CMA CGM Chile"|S813|+2026-12-27T00:00:00Z/11
 Q143079148|P4519|156656U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839935/cma-cgm-chile"|S1476|en:"CMA CGM Group fleet: CMA CGM Chile"|S813|+2026-12-27T00:00:00Z/11
 +Q143076066|P3437|Q187956|P2234|15254U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938169/cma-cgm-big-sur"|S1476|en:"CMA CGM Group fleet: CMA CGM Big Sur"|S813|+2026-12-27T00:00:00Z/11
+Q143076125|P4519|84813.2U191118|P1013|Q1332978|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM BETTER WAYS (IMO 9950557), class number 23286208"|S813|+2026-12-27T00:00:00Z/11
+Q143076125|P2043|267.5U11573|P1013|Q2716072|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM BETTER WAYS (IMO 9950557), class number 23286208"|S813|+2026-12-27T00:00:00Z/11
+Q143076125|P4511|24.6U11573|P1013|Q17176877|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM BETTER WAYS (IMO 9950557), class number 23286208"|S813|+2026-12-27T00:00:00Z/11
+Q143076125|P793|Q14592615|P585|+2023-04-28T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM BETTER WAYS (IMO 9950557), class number 23286208"|S813|+2026-12-27T00:00:00Z/11
+Q143076125|P793|Q596643|P585|+2023-08-03T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM BETTER WAYS (IMO 9950557), class number 23286208"|S813|+2026-12-27T00:00:00Z/11
+Q143076125|P495|Q148|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM BETTER WAYS (IMO 9950557), class number 23286208"|S813|+2026-12-27T00:00:00Z/11
