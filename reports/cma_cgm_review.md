@@ -12,22 +12,13 @@
 | beam | 2 | Class register |
 | build date | 1 | Class register; Equasis (year) |
 
-## ABS lookups (21)
+## ABS lookups (12)
 
 Open each IMO number link and send the Details page. ABS limits how fast you can look, so the ships with the most to gain are first. All of these also lack some of: length between perpendiculars, depth, keel laying and launch dates.
 
 | Ship | IMO | Missing |
 |---|---|---|
 | APL Detroit | [9632208](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9632208) | length between perpendiculars, depth, keel laying, launch |
-| APL Vancouver | [9597472](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9597472) | length between perpendiculars, depth, keel laying, launch |
-| CMA CGM Amazon | [9706308](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9706308) | length between perpendiculars, depth, keel laying, launch |
-| CMA CGM Austral | [1093494](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1093494) | length between perpendiculars, depth, keel laying, launch |
-| CMA CGM Barracuda | [9322475](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9322475) | length between perpendiculars, depth, keel laying, launch |
-| CMA CGM Boldness | [9948243](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9948243) | length between perpendiculars, depth, keel laying, launch |
-| CMA CGM Dolphin | [9322487](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9322487) | length between perpendiculars, depth, keel laying, launch |
-| CMA CGM Excellence | [9948217](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9948217) | length between perpendiculars, depth, keel laying, launch |
-| CMA CGM Exemplarity | [9948229](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9948229) | length between perpendiculars, depth, keel laying, launch |
-| CMA CGM Fiordland | [9969106](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9969106) | length between perpendiculars, depth, keel laying, launch |
 | CMA CGM Ganges | [9718117](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9718117) | length between perpendiculars, depth, keel laying, launch |
 | CMA CGM Gulf Express | [9239874](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9239874) | length between perpendiculars, depth, keel laying, launch |
 | CMA CGM Harmony | [9952828](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9952828) | length between perpendiculars, depth, keel laying, launch |
