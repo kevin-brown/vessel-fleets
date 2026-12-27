@@ -1605,3 +1605,155 @@ Q7933000|P137|Q172771|P582|+1918-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.w
 Q18612280|P137|Q172771|P582|+1948-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=RMS_Otranto_(1925)&oldid=1378383860"|S813|+2026-12-27T00:00:00Z/11
 Q30607962|P137|Q172771|P582|+1947-03-07T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=RMS_Andes&oldid=1365055556"|S813|+2026-12-27T00:00:00Z/11
 Q7600893|P137|Q172771|P582|+1976-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Star_Sirius&oldid=1324298828"|S813|+2026-12-27T00:00:00Z/11
+Q1448240|P137|Q172771|P582|+1941-08-29T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Flower-class_corvette&oldid=1387384051"|S813|+2026-12-27T00:00:00Z/11
+Q12790640|P137|Q172771|P582|+1947-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Flower-class_corvette&oldid=1387384051"|S813|+2026-12-27T00:00:00Z/11
+Q12790641|P137|Q172771|P582|+1947-05-15T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Flower-class_corvette&oldid=1387384051"|S813|+2026-12-27T00:00:00Z/11
+Q12790642|P137|Q172771|P582|+1947-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Flower-class_corvette&oldid=1387384051"|S813|+2026-12-27T00:00:00Z/11
+Q12790646|P137|Q172771|P582|+1946-03-19T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Flower-class_corvette&oldid=1387384051"|S813|+2026-12-27T00:00:00Z/11
+Q12790657|P137|Q172771|P582|+1947-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Flower-class_corvette&oldid=1387384051"|S813|+2026-12-27T00:00:00Z/11
+Q12790659|P137|Q172771|P582|+1947-05-03T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Flower-class_corvette&oldid=1387384051"|S813|+2026-12-27T00:00:00Z/11
+Q12790660|P137|Q172771|P582|+1947-10-23T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Flower-class_corvette&oldid=1387384051"|S813|+2026-12-27T00:00:00Z/11
+Q12790662|P137|Q172771|P582|+1947-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Flower-class_corvette&oldid=1387384051"|S813|+2026-12-27T00:00:00Z/11
+Q12790665|P137|Q172771|P582|+1947-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Flower-class_corvette&oldid=1387384051"|S813|+2026-12-27T00:00:00Z/11
+Q12790680|P137|Q172771|P582|+1946-03-13T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Flower-class_corvette&oldid=1387384051"|S813|+2026-12-27T00:00:00Z/11
+Q12790686|P137|Q172771|P582|+1947-08-00T00:00:00Z/10|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Flower-class_corvette&oldid=1387384051"|S813|+2026-12-27T00:00:00Z/11
+Q12790692|P137|Q172771|P582|+1948-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Flower-class_corvette&oldid=1387384051"|S813|+2026-12-27T00:00:00Z/11
+Q19933952|P137|Q172771|P582|+1947-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Flower-class_corvette&oldid=1387384051"|S813|+2026-12-27T00:00:00Z/11
+Q19933954|P137|Q172771|P582|+1946-07-22T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Flower-class_corvette&oldid=1387384051"|S813|+2026-12-27T00:00:00Z/11
+Q19933959|P137|Q172771|P582|+1946-07-31T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Flower-class_corvette&oldid=1387384051"|S813|+2026-12-27T00:00:00Z/11
+Q19933970|P137|Q172771|P582|+1947-10-04T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Flower-class_corvette&oldid=1387384051"|S813|+2026-12-27T00:00:00Z/11
+Q21032908|P137|Q172771|P582|+1947-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Flower-class_corvette&oldid=1387384051"|S813|+2026-12-27T00:00:00Z/11
+Q130385193|P137|Q172771|P582|+1947-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Flower-class_corvette&oldid=1387384051"|S813|+2026-12-27T00:00:00Z/11
+Q21045018|P137|Q172771|P582|+1947-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Flower-class_corvette&oldid=1387384051"|S813|+2026-12-27T00:00:00Z/11
+Q22681266|P137|Q172771|P582|+1947-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Flower-class_corvette&oldid=1387384051"|S813|+2026-12-27T00:00:00Z/11
+Q123852097|P137|Q172771|P582|+1946-08-09T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Flower-class_corvette&oldid=1387384051"|S813|+2026-12-27T00:00:00Z/11
+Q11860995|P137|Q172771|P582|+1921-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Mersey-class_trawler&oldid=1374762426"|S813|+2026-12-27T00:00:00Z/11
+Q11861049|P137|Q172771|P582|+1922-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Mersey-class_trawler&oldid=1374762426"|S813|+2026-12-27T00:00:00Z/11
+Q11861063|P137|Q172771|P582|+1922-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Mersey-class_trawler&oldid=1374762426"|S813|+2026-12-27T00:00:00Z/11
+Q18762867|P137|Q172771|P582|+1923-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Mersey-class_trawler&oldid=1374762426"|S813|+2026-12-27T00:00:00Z/11
+Q18762972|P137|Q172771|P582|+1923-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Mersey-class_trawler&oldid=1374762426"|S813|+2026-12-27T00:00:00Z/11
+Q131308224|P137|Q172771|P582|+1946-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Mersey-class_trawler&oldid=1374762426"|S813|+2026-12-27T00:00:00Z/11
+Q11860991|P137|Q172771|P582|+1863-06-15T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Hydra-class_sloop&oldid=1327469440"|S813|+2026-12-27T00:00:00Z/11
+Q131401907|P137|Q172771|P582|+1863-06-15T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Hydra-class_sloop&oldid=1327469440"|S813|+2026-12-27T00:00:00Z/11
+Q11312205|P137|Q172771|P582|+1866-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Driver-class_sloop&oldid=1327705289"|S813|+2026-12-27T00:00:00Z/11
+Q87991647|P137|Q172771|P582|+1946-09-30T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Kingfisher-class_sloop&oldid=1360881609"|S813|+2026-12-27T00:00:00Z/11
+Q97366368|P137|Q172771|P582|+1950-06-06T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Kingfisher-class_sloop&oldid=1360881609"|S813|+2026-12-27T00:00:00Z/11
+Q122145822|P137|Q172771|P582|+1883-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Camelion-class_sloop&oldid=1345238687"|S813|+2026-12-27T00:00:00Z/11
+Q122071267|P137|Q172771|P582|+1889-08-00T00:00:00Z/10|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Ariel-class_gunboat&oldid=1345249134"|S813|+2026-12-27T00:00:00Z/11
+Q122146124|P137|Q172771|P582|+1870-06-07T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Cormorant-class_gunvessel&oldid=1326998800"|S813|+2026-12-27T00:00:00Z/11
+Q122060728|P137|Q172771|P582|+1921-05-09T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Talisman-class_destroyer&oldid=1357747122"|S813|+2026-12-27T00:00:00Z/11
+Q123851853|P137|Q172771|P582|+1963-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Algerine-class_minesweeper&oldid=1388333757"|S813|+2026-12-27T00:00:00Z/11
+Q111821216|P137|Q172771|P582|+1946-12-00T00:00:00Z/10|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Auk-class_minesweeper&oldid=1360802346"|S813|+2026-12-27T00:00:00Z/11
+Q122145356|P137|Q172771|P582|+1918-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Alert-class_sloop&oldid=1386786674"|S813|+2026-12-27T00:00:00Z/11
+Q122149522|P137|Q172771|P582|+1905-07-11T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Beagle-class_sloop&oldid=1385551128"|S813|+2026-12-27T00:00:00Z/11
+Q122075235|P137|Q172771|P582|+1892-01-12T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Britomart-class_gunboat&oldid=1345242785"|S813|+2026-12-27T00:00:00Z/11
+Q122059780|P137|Q172771|P582|+1871-09-02T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Clown-class_gunboat&oldid=1345225952"|S813|+2026-12-27T00:00:00Z/11
+Q122146628|P137|Q172771|P582|+1922-05-10T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Dapper-class_gunboat&oldid=1345241970"|S813|+2026-12-27T00:00:00Z/11
+Q122146846|P137|Q172771|P582|+1908-04-07T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Frolic-class_gunvessel&oldid=1340763085"|S813|+2026-12-27T00:00:00Z/11
+Q122151343|P137|Q172771|P582|+1811-06-00T00:00:00Z/10|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Sphinx-class_post_ship&oldid=1326789010"|S813|+2026-12-27T00:00:00Z/11
+Q122076939|P137|Q172771|P582|+1869-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Vigilant-class_gunvessel&oldid=1340761783"|S813|+2026-12-27T00:00:00Z/11
+Q97173094|P137|Q172771|P582|+1947-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Bangor-class_minesweeper&oldid=1326900050"|S813|+2026-12-27T00:00:00Z/11
+Q21036796|P137|Q172771|P582|+1957-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Algerine-class_minesweeper&oldid=1388333757"|S813|+2026-12-27T00:00:00Z/11
+Q21036802|P137|Q172771|P582|+1958-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Algerine-class_minesweeper&oldid=1388333757"|S813|+2026-12-27T00:00:00Z/11
+Q21042217|P137|Q172771|P582|+1947-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Algerine-class_minesweeper&oldid=1388333757"|S813|+2026-12-27T00:00:00Z/11
+Q21042220|P137|Q172771|P582|+1956-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Algerine-class_minesweeper&oldid=1388333757"|S813|+2026-12-27T00:00:00Z/11
+Q21042224|P137|Q172771|P582|+1956-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Algerine-class_minesweeper&oldid=1388333757"|S813|+2026-12-27T00:00:00Z/11
+Q21042295|P137|Q172771|P582|+1958-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Algerine-class_minesweeper&oldid=1388333757"|S813|+2026-12-27T00:00:00Z/11
+Q21042306|P137|Q172771|P582|+1946-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Algerine-class_minesweeper&oldid=1388333757"|S813|+2026-12-27T00:00:00Z/11
+Q21042327|P137|Q172771|P582|+1960-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Algerine-class_minesweeper&oldid=1388333757"|S813|+2026-12-27T00:00:00Z/11
+Q21056577|P137|Q172771|P582|+1956-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Algerine-class_minesweeper&oldid=1388333757"|S813|+2026-12-27T00:00:00Z/11
+Q21056585|P137|Q172771|P582|+1958-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Algerine-class_minesweeper&oldid=1388333757"|S813|+2026-12-27T00:00:00Z/11
+Q21056591|P137|Q172771|P582|+1957-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Algerine-class_minesweeper&oldid=1388333757"|S813|+2026-12-27T00:00:00Z/11
+Q21056668|P137|Q172771|P582|+1950-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Algerine-class_minesweeper&oldid=1388333757"|S813|+2026-12-27T00:00:00Z/11
+Q21056691|P137|Q172771|P582|+1956-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Algerine-class_minesweeper&oldid=1388333757"|S813|+2026-12-27T00:00:00Z/11
+Q21056905|P137|Q172771|P582|+1957-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Algerine-class_minesweeper&oldid=1388333757"|S813|+2026-12-27T00:00:00Z/11
+Q21064970|P137|Q172771|P582|+1959-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Algerine-class_minesweeper&oldid=1388333757"|S813|+2026-12-27T00:00:00Z/11
+Q21064980|P137|Q172771|P582|+1956-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Algerine-class_minesweeper&oldid=1388333757"|S813|+2026-12-27T00:00:00Z/11
+Q21064993|P137|Q172771|P582|+1946-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Algerine-class_minesweeper&oldid=1388333757"|S813|+2026-12-27T00:00:00Z/11
+Q21065027|P137|Q172771|P582|+1946-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Algerine-class_minesweeper&oldid=1388333757"|S813|+2026-12-27T00:00:00Z/11
+Q21065033|P137|Q172771|P582|+1947-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Algerine-class_minesweeper&oldid=1388333757"|S813|+2026-12-27T00:00:00Z/11
+Q21065040|P137|Q172771|P582|+1959-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Algerine-class_minesweeper&oldid=1388333757"|S813|+2026-12-27T00:00:00Z/11
+Q21065057|P137|Q172771|P582|+1947-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Algerine-class_minesweeper&oldid=1388333757"|S813|+2026-12-27T00:00:00Z/11
+Q21065265|P137|Q172771|P582|+1946-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Algerine-class_minesweeper&oldid=1388333757"|S813|+2026-12-27T00:00:00Z/11
+Q21065289|P137|Q172771|P582|+1947-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Algerine-class_minesweeper&oldid=1388333757"|S813|+2026-12-27T00:00:00Z/11
+Q21072335|P137|Q172771|P582|+1959-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Algerine-class_minesweeper&oldid=1388333757"|S813|+2026-12-27T00:00:00Z/11
+Q21072339|P137|Q172771|P582|+1958-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Algerine-class_minesweeper&oldid=1388333757"|S813|+2026-12-27T00:00:00Z/11
+Q21072347|P137|Q172771|P582|+1963-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Algerine-class_minesweeper&oldid=1388333757"|S813|+2026-12-27T00:00:00Z/11
+Q21072419|P137|Q172771|P582|+1959-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Algerine-class_minesweeper&oldid=1388333757"|S813|+2026-12-27T00:00:00Z/11
+Q21074771|P137|Q172771|P582|+1962-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Algerine-class_minesweeper&oldid=1388333757"|S813|+2026-12-27T00:00:00Z/11
+Q21157918|P137|Q172771|P582|+1946-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Algerine-class_minesweeper&oldid=1388333757"|S813|+2026-12-27T00:00:00Z/11
+Q22681296|P137|Q172771|P582|+1960-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Algerine-class_minesweeper&oldid=1388333757"|S813|+2026-12-27T00:00:00Z/11
+Q19860564|P137|Q172771|P582|+1958-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Stickleback-class_submarine&oldid=1385551094"|S813|+2026-12-27T00:00:00Z/11
+Q11860948|P137|Q172771|P582|+1970-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Ton-class_minesweeper&oldid=1369990004"|S813|+2026-12-27T00:00:00Z/11
+Q98965357|P137|Q172771|P582|+1967-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Ton-class_minesweeper&oldid=1369990004"|S813|+2026-12-27T00:00:00Z/11
+Q98965946|P137|Q172771|P582|+1968-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Ton-class_minesweeper&oldid=1369990004"|S813|+2026-12-27T00:00:00Z/11
+Q98966029|P137|Q172771|P582|+1967-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Ton-class_minesweeper&oldid=1369990004"|S813|+2026-12-27T00:00:00Z/11
+Q98966052|P137|Q172771|P582|+1967-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Ton-class_minesweeper&oldid=1369990004"|S813|+2026-12-27T00:00:00Z/11
+Q130604204|P137|Q172771|P582|+1822-04-18T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Cherokee-class_brig-sloop&oldid=1377009402"|S813|+2026-12-27T00:00:00Z/11
+Q130604236|P137|Q172771|P582|+1864-03-12T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Cherokee-class_brig-sloop&oldid=1377009402"|S813|+2026-12-27T00:00:00Z/11
+Q130604247|P137|Q172771|P582|+1829-07-00T00:00:00Z/10|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Cherokee-class_brig-sloop&oldid=1377009402"|S813|+2026-12-27T00:00:00Z/11
+Q131303219|P137|Q172771|P582|+1940-01-00T00:00:00Z/10|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Insect-class_gunboat&oldid=1372094649"|S813|+2026-12-27T00:00:00Z/11
+Q130577185|P137|Q172771|P582|+1926-07-13T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=R-class_destroyer_(1916)&oldid=1364829986"|S813|+2026-12-27T00:00:00Z/11
+Q130609809|P137|Q172771|P582|+1828-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Cyrus-class_ship-sloop&oldid=1366179411"|S813|+2026-12-27T00:00:00Z/11
+Q131377604|P137|Q172771|P582|+1780-10-00T00:00:00Z/10|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Porcupine-class_post_ship&oldid=1326815823"|S813|+2026-12-27T00:00:00Z/11
+Q130621507|P137|Q172771|P582|+1813-04-28T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Thames-class_frigate&oldid=1327862863"|S813|+2026-12-27T00:00:00Z/11
+Q130610999|P137|Q172771|P582|+1824-03-00T00:00:00Z/10|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Perseverance-class_frigate&oldid=1359477038"|S813|+2026-12-27T00:00:00Z/11
+Q130621637|P137|Q172771|P582|+1810-01-00T00:00:00Z/10|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Artois-class_frigate&oldid=1327122278"|S813|+2026-12-27T00:00:00Z/11
+Q130388137|P137|Q172771|P582|+1904-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Aid-class_storeship&oldid=1327738494"|S813|+2026-12-27T00:00:00Z/11
+Q130613348|P137|Q172771|P582|+1802-05-00T00:00:00Z/10|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Sphinx-class_post_ship&oldid=1326789010"|S813|+2026-12-27T00:00:00Z/11
+Q131402442|P137|Q172771|P582|+1867-02-00T00:00:00Z/10|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Camelion-class_sloop&oldid=1345238687"|S813|+2026-12-27T00:00:00Z/11
+Q131402465|P137|Q172771|P582|+1867-02-00T00:00:00Z/10|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Camelion-class_sloop&oldid=1345238687"|S813|+2026-12-27T00:00:00Z/11
+Q131381997|P137|Q172771|P582|+1778-08-23T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Bonetta-class_sloop&oldid=1345250893"|S813|+2026-12-27T00:00:00Z/11
+Q131382041|P137|Q172771|P582|+1780-12-27T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Hunter-class_sloop&oldid=1346602602"|S813|+2026-12-27T00:00:00Z/11
+Q131406260|P137|Q172771|P582|+1973-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=24-class_sloop&oldid=1347796901"|S813|+2026-12-27T00:00:00Z/11
+Q131406275|P137|Q172771|P582|+1942-02-00T00:00:00Z/10|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=24-class_sloop&oldid=1347796901"|S813|+2026-12-27T00:00:00Z/11
+Q131406283|P137|Q172771|P582|+1922-10-13T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=24-class_sloop&oldid=1347796901"|S813|+2026-12-27T00:00:00Z/11
+Q131405450|P137|Q172771|P582|+1920-02-05T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Arabis-class_sloop&oldid=1340766535"|S813|+2026-12-27T00:00:00Z/11
+Q131405488|P137|Q172771|P582|+1946-03-22T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Arabis-class_sloop&oldid=1340766535"|S813|+2026-12-27T00:00:00Z/11
+Q131405500|P137|Q172771|P582|+1920-01-12T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Arabis-class_sloop&oldid=1340766535"|S813|+2026-12-27T00:00:00Z/11
+Q131405503|P137|Q172771|P582|+1920-04-20T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Arabis-class_sloop&oldid=1340766535"|S813|+2026-12-27T00:00:00Z/11
+Q131380160|P137|Q172771|P582|+1780-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Merlin-class_sloop&oldid=1345229118"|S813|+2026-12-27T00:00:00Z/11
+Q131402546|P137|Q172771|P582|+1877-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Rosario-class_sloop&oldid=1362225309"|S813|+2026-12-27T00:00:00Z/11
+Q131382209|P137|Q172771|P582|+1815-08-31T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Swan-class_ship-sloop&oldid=1371654325"|S813|+2026-12-27T00:00:00Z/11
+Q131382211|P137|Q172771|P582|+1780-04-26T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Swan-class_ship-sloop&oldid=1371654325"|S813|+2026-12-27T00:00:00Z/11
+Q131382248|P137|Q172771|P582|+1816-08-28T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Swan-class_ship-sloop&oldid=1371654325"|S813|+2026-12-27T00:00:00Z/11
+Q130388192|P137|Q172771|P582|+1854-11-00T00:00:00Z/10|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Apollo-class_frigate&oldid=1326732218"|S813|+2026-12-27T00:00:00Z/11
+Q103901663|P137|Q172771|P582|+1917-12-24T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Grive"|S813|+2026-12-27T00:00:00Z/11
+Q108370370|P137|Q172771|P582|+1828-04-14T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Acorn"|S813|+2026-12-27T00:00:00Z/11
+Q131400755|P137|Q172771|P582|+1828-04-14T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Acorn"|S813|+2026-12-27T00:00:00Z/11
+Q122166312|P137|Q172771|P582|+1795-06-20T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Musquito"|S813|+2026-12-27T00:00:00Z/11
+Q129986504|P137|Q172771|P582|+1815-00-00T00:00:00Z/9|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Pylades"|S813|+2026-12-27T00:00:00Z/11
+Q130604301|P137|Q172771|P582|+1833-02-01T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Calypso (ex Hyaena)"|S813|+2026-12-27T00:00:00Z/11
+Q130621647|P137|Q172771|P582|+1704-00-00T00:00:00Z/9|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Terror"|S813|+2026-12-27T00:00:00Z/11
+Q130621689|P137|Q172771|P582|+1695-00-00T00:00:00Z/9|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Dreadful"|S813|+2026-12-27T00:00:00Z/11
+Q131369296|P137|Q172771|P582|+1806-12-09T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Adder"|S813|+2026-12-27T00:00:00Z/11
+Q131370274|P137|Q172771|P582|+1825-02-00T00:00:00Z/10|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Lady Nelson"|S813|+2026-12-27T00:00:00Z/11
+Q131377463|P137|Q172771|P582|+1741-00-00T00:00:00Z/9|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Wager"|S813|+2026-12-27T00:00:00Z/11
+Q131377474|P137|Q172771|P582|+1743-00-00T00:00:00Z/9|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Bridgewater"|S813|+2026-12-27T00:00:00Z/11
+Q131377486|P137|Q172771|P582|+1744-00-00T00:00:00Z/9|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Mercury"|S813|+2026-12-27T00:00:00Z/11
+Q131386960|P137|Q172771|P582|+1800-07-07T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Wasp"|S813|+2026-12-27T00:00:00Z/11
+Q131382152|P137|Q172771|P582|+1779-00-00T00:00:00Z/9|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Falcon"|S813|+2026-12-27T00:00:00Z/11
+Q131400829|P137|Q172771|P582|+1866-00-00T00:00:00Z/9|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Terpsichore"|S813|+2026-12-27T00:00:00Z/11
+Q131402080|P137|Q172771|P582|+1880-11-16T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Oberon"|S813|+2026-12-27T00:00:00Z/11
+Q4040207|P137|Q172771|P582|+1776-12-00T00:00:00Z/10|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Repulse (ex Bellone)"|S813|+2026-12-27T00:00:00Z/11
+Q7486359|P137|Q172771|P582|+1778-08-07T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Flora (ex Vestale)"|S813|+2026-12-27T00:00:00Z/11
+Q5634814|P137|Q172771|P582|+1801-00-00T00:00:00Z/9|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Vengeance"|S813|+2026-12-27T00:00:00Z/11
+Q131382105|P137|Q172771|P582|+1778-08-14T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Senegal (ex Racehorse)"|S813|+2026-12-27T00:00:00Z/11
+Q18762635|P137|Q172771|P582|+1964-00-00T00:00:00Z/9|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Acute (ex Alert)"|S813|+2026-12-27T00:00:00Z/11
+Q103773432|P137|Q172771|P582|+1945-03-03T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Sealion"|S813|+2026-12-27T00:00:00Z/11
+Q103901272|P137|Q172771|P582|+1916-09-13T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Loch Garry"|S813|+2026-12-27T00:00:00Z/11
+Q103902944|P137|Q172771|P582|+1941-11-15T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Harmony"|S813|+2026-12-27T00:00:00Z/11
+Q103904461|P137|Q172771|P582|+1917-12-05T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Helen Wilson"|S813|+2026-12-27T00:00:00Z/11
+Q103904693|P137|Q172771|P582|+1917-10-08T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Ben Heilem"|S813|+2026-12-27T00:00:00Z/11
+Q103905338|P137|Q172771|P582|+1917-09-12T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Asia"|S813|+2026-12-27T00:00:00Z/11
+Q103907799|P137|Q172771|P582|+1794-00-00T00:00:00Z/9|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Pylades"|S813|+2026-12-27T00:00:00Z/11
+Q103909449|P137|Q172771|P582|+1918-03-10T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Endeavour"|S813|+2026-12-27T00:00:00Z/11
+Q115709124|P137|Q172771|P582|+1916-04-02T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Pecheur"|S813|+2026-12-27T00:00:00Z/11
+Q115709352|P137|Q172771|P582|+1917-10-15T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Active III (ex Active)"|S813|+2026-12-27T00:00:00Z/11
+Q115709375|P137|Q172771|P582|+1915-12-14T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Susanna"|S813|+2026-12-27T00:00:00Z/11
+Q115711107|P137|Q172771|P582|+1918-04-16T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Select"|S813|+2026-12-27T00:00:00Z/11
+Q115711812|P137|Q172771|P582|+1915-06-30T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Thistle IV"|S813|+2026-12-27T00:00:00Z/11
+Q115711927|P137|Q172771|P582|+1916-09-26T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Loch Shiel"|S813|+2026-12-27T00:00:00Z/11
+Q115712568|P137|Q172771|P582|+1915-12-27T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Ladysmith"|S813|+2026-12-27T00:00:00Z/11
+Q115712668|P137|Q172771|P582|+1915-12-27T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Ferndale"|S813|+2026-12-27T00:00:00Z/11
+Q97173125|P137|Q172771|P582|+1950-04-19T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Bangor-class_minesweeper&oldid=1326900050"|S813|+2026-12-27T00:00:00Z/11
