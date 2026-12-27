@@ -14,38 +14,38 @@
 
 ## ABS lookups (28)
 
-Search each IMO number in [ABS Record](https://absrecord.eagle.org/#/absrecord/details) and send the Details page. ABS limits how fast you can look, so the ships with the most to gain are first. All of these also lack some of: length between perpendiculars, depth, keel laying and launch dates.
+Open each IMO number link and send the Details page. ABS limits how fast you can look, so the ships with the most to gain are first. All of these also lack some of: length between perpendiculars, depth, keel laying and launch dates.
 
 | Ship | IMO | Missing |
 |---|---|---|
-| CMA CGM Phoenix | 9597501 | home port, length between perpendiculars, depth, keel laying, launch |
-| APL Boston | 9597496 | length between perpendiculars, depth, keel laying, launch |
-| APL Columbus | 9597525 | length between perpendiculars, depth, keel laying, launch |
-| APL Detroit | 9632208 | length between perpendiculars, depth, keel laying, launch |
-| APL Miami | 9597549 | length between perpendiculars, depth, keel laying, launch |
-| APL New York | 9597484 | length between perpendiculars, depth, keel laying, launch |
-| APL Saipan | 9239850 | length between perpendiculars, depth, keel laying, launch |
-| APL Savannah | 9597513 | length between perpendiculars, depth, keel laying, launch |
-| APL Vancouver | 9597472 | length between perpendiculars, depth, keel laying, launch |
-| CMA CGM Amazon | 9706308 | length between perpendiculars, depth, keel laying, launch |
-| CMA CGM Austral | 1093494 | length between perpendiculars, depth, keel laying, launch |
-| CMA CGM Barracuda | 9322475 | length between perpendiculars, depth, keel laying, launch |
-| CMA CGM Boldness | 9948243 | length between perpendiculars, depth, keel laying, launch |
-| CMA CGM Dolphin | 9322487 | length between perpendiculars, depth, keel laying, launch |
-| CMA CGM Excellence | 9948217 | length between perpendiculars, depth, keel laying, launch |
-| CMA CGM Exemplarity | 9948229 | length between perpendiculars, depth, keel laying, launch |
-| CMA CGM Fiordland | 9969106 | length between perpendiculars, depth, keel laying, launch |
-| CMA CGM Ganges | 9718117 | length between perpendiculars, depth, keel laying, launch |
-| CMA CGM Gulf Express | 9239874 | length between perpendiculars, depth, keel laying, launch |
-| CMA CGM Harmony | 9952828 | length between perpendiculars, depth, keel laying, launch |
-| CMA CGM Imagination | 9948231 | length between perpendiculars, depth, keel laying, launch |
-| CMA CGM Indian | 1093470 | length between perpendiculars, depth, keel laying, launch |
-| CMA CGM Kruger | 9969091 | length between perpendiculars, depth, keel laying, launch |
-| CMA CGM Manta Ray | 9322499 | length between perpendiculars, depth, keel laying, launch |
-| CMA CGM Mercantour | 9969089 | length between perpendiculars, depth, keel laying, launch |
-| CMA CGM Spring | 9308027 | length between perpendiculars, depth, keel laying, launch |
-| CMA CGM Voltaire | 9635652 | length between perpendiculars, depth, keel laying, launch |
-| CMA CGM Wisdom | 9952830 | length between perpendiculars, depth, keel laying, launch |
+| CMA CGM Phoenix | [9597501](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9597501) | home port, length between perpendiculars, depth, keel laying, launch |
+| APL Boston | [9597496](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9597496) | length between perpendiculars, depth, keel laying, launch |
+| APL Columbus | [9597525](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9597525) | length between perpendiculars, depth, keel laying, launch |
+| APL Detroit | [9632208](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9632208) | length between perpendiculars, depth, keel laying, launch |
+| APL Miami | [9597549](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9597549) | length between perpendiculars, depth, keel laying, launch |
+| APL New York | [9597484](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9597484) | length between perpendiculars, depth, keel laying, launch |
+| APL Saipan | [9239850](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9239850) | length between perpendiculars, depth, keel laying, launch |
+| APL Savannah | [9597513](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9597513) | length between perpendiculars, depth, keel laying, launch |
+| APL Vancouver | [9597472](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9597472) | length between perpendiculars, depth, keel laying, launch |
+| CMA CGM Amazon | [9706308](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9706308) | length between perpendiculars, depth, keel laying, launch |
+| CMA CGM Austral | [1093494](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1093494) | length between perpendiculars, depth, keel laying, launch |
+| CMA CGM Barracuda | [9322475](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9322475) | length between perpendiculars, depth, keel laying, launch |
+| CMA CGM Boldness | [9948243](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9948243) | length between perpendiculars, depth, keel laying, launch |
+| CMA CGM Dolphin | [9322487](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9322487) | length between perpendiculars, depth, keel laying, launch |
+| CMA CGM Excellence | [9948217](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9948217) | length between perpendiculars, depth, keel laying, launch |
+| CMA CGM Exemplarity | [9948229](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9948229) | length between perpendiculars, depth, keel laying, launch |
+| CMA CGM Fiordland | [9969106](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9969106) | length between perpendiculars, depth, keel laying, launch |
+| CMA CGM Ganges | [9718117](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9718117) | length between perpendiculars, depth, keel laying, launch |
+| CMA CGM Gulf Express | [9239874](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9239874) | length between perpendiculars, depth, keel laying, launch |
+| CMA CGM Harmony | [9952828](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9952828) | length between perpendiculars, depth, keel laying, launch |
+| CMA CGM Imagination | [9948231](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9948231) | length between perpendiculars, depth, keel laying, launch |
+| CMA CGM Indian | [1093470](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1093470) | length between perpendiculars, depth, keel laying, launch |
+| CMA CGM Kruger | [9969091](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9969091) | length between perpendiculars, depth, keel laying, launch |
+| CMA CGM Manta Ray | [9322499](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9322499) | length between perpendiculars, depth, keel laying, launch |
+| CMA CGM Mercantour | [9969089](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9969089) | length between perpendiculars, depth, keel laying, launch |
+| CMA CGM Spring | [9308027](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9308027) | length between perpendiculars, depth, keel laying, launch |
+| CMA CGM Voltaire | [9635652](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9635652) | length between perpendiculars, depth, keel laying, launch |
+| CMA CGM Wisdom | [9952830](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9952830) | length between perpendiculars, depth, keel laying, launch |
 
 ## By class register
 
