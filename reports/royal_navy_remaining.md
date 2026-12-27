@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 755
+- **No end date:** 728
 - **A date but no source:** 3
 
 Current as of 27 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -15,18 +15,16 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 
 ## No end date
 
-### Before 1700 (15)
+### Before 1700 (13)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
 | HMS Bull | [Q5550555](https://www.wikidata.org/wiki/Q5550555) | 1546 galley |  |
 | HMS Tiger | [Q4354414](https://www.wikidata.org/wiki/Q4354414) | 1546 warship |  |
-| Aid | [Q5378635](https://www.wikidata.org/wiki/Q5378635) | 1562 18-gun ship | [article](https://en.wikipedia.org/wiki/English_ship_Aid_%281562%29) |
 | Bonaventure | [Q5378638](https://www.wikidata.org/wiki/Q5378638) | 1567 galleon | [article](https://en.wikipedia.org/wiki/English_ship_Bonaventure_%281567%29) |
 | HMS Victory | [Q2522898](https://www.wikidata.org/wiki/Q2522898) | 1571 galleon |  |
 | Golden Hind | [Q546198](https://www.wikidata.org/wiki/Q546198) | 1577 galleon, flagship of Francis Drake's circumnavigation | [article](https://en.wikipedia.org/wiki/Golden_Hind) |
 | Lyon's Whelp | [Q6709608](https://www.wikidata.org/wiki/Q6709608) | 1628 full-rigged pinnace | [article](https://en.wikipedia.org/wiki/Lyon%27s_Whelp) |
-| HMS Bonaventure | [Q5631625](https://www.wikidata.org/wiki/Q5631625) | 1650 fourth-rate ship of the line | [article](https://en.wikipedia.org/wiki/English_ship_President_%281650%29) |
 | HMS Fanfan | [Q111944484](https://www.wikidata.org/wiki/Q111944484) | 1666 ketch | [article](https://en.wikipedia.org/wiki/HMS_Fanfan_%281666%29) |
 | HMS Schiedam | [Q28163890](https://www.wikidata.org/wiki/Q28163890) | 1680s fluyt | [article](https://en.wikipedia.org/wiki/HMS_Schiedam) |
 | HMS Falcon | [Q111938483](https://www.wikidata.org/wiki/Q111938483) | 1694 Maidstone Group sixth-rate frigate | [article](https://en.wikipedia.org/wiki/HMS_Falcon_%281694%29) |
@@ -35,7 +33,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Dreadful | [Q130621689](https://www.wikidata.org/wiki/Q130621689) | 1695 Serpent-class bomb vessel |  |
 | HMS Scarborough | [Q113364979](https://www.wikidata.org/wiki/Q113364979) | 1696 sixth-rate frigate of the 1719 Establishment Group | [article](https://en.wikipedia.org/wiki/HMS_Scarborough_%281696%29) |
 
-### 1700s (129)
+### 1700s (127)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -102,7 +100,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Penelope | [Q131377604](https://www.wikidata.org/wiki/Q131377604) | 1776 Porcupine-class sixth-rate frigate |  |
 | HMS Fortune | [Q131382211](https://www.wikidata.org/wiki/Q131382211) | 1777 Swan-class sloop-of-war |  |
 | HMS Musquito | [Q22570307](https://www.wikidata.org/wiki/Q22570307) | 1777 gunboat | [article](https://en.wikipedia.org/wiki/HMS_Musquito_%281777%29) |
-| Courageuse | [Q16222756](https://www.wikidata.org/wiki/Q16222756) | 1778 Concorde-class frigate | [article](https://en.wikipedia.org/wiki/French_frigate_Courageuse_%281778%29) |
 | HMS Savage | [Q131382209](https://www.wikidata.org/wiki/Q131382209) | 1778 Swan-class sloop-of-war |  |
 | HMS Bonetta | [Q131382250](https://www.wikidata.org/wiki/Q131382250) | 1779 Swan-class sloop-of-war |  |
 | HMS Lively | [Q131386956](https://www.wikidata.org/wiki/Q131386956) | 1779 sloop-of-war |  |
@@ -148,7 +145,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Maidstone | [Q11699584](https://www.wikidata.org/wiki/Q11699584) | 1795 frigate |  |
 | Telemachus | [Q5769674](https://www.wikidata.org/wiki/Q5769674) | 1795 cutter hired by the Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Telemachus) |
 | HMS Cyane | [Q131399897](https://www.wikidata.org/wiki/Q131399897) | 1796 Bittern-class ship-sloop |  |
-| HMS Port Royal | [Q5633835](https://www.wikidata.org/wiki/Q5633835) | 1796 schooner | [article](https://en.wikipedia.org/wiki/HMS_Port_Royal_%281796%29) |
 | HMS Tamar | [Q130621637](https://www.wikidata.org/wiki/Q130621637) | 1796 Artois-class fifth-rate frigate |  |
 | Pretty Lass | [Q17016568](https://www.wikidata.org/wiki/Q17016568) | 1796 ship hired by the Royal Navy | [article](https://en.wikipedia.org/wiki/Pretty_Lass_%281803_ship%29) |
 | HMS Adder | [Q131370037](https://www.wikidata.org/wiki/Q131370037) | 1797 Acute-class gun-brig |  |
@@ -169,7 +165,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Detroit | [Q5632117](https://www.wikidata.org/wiki/Q5632117) | 1799 gun-brig | [article](https://en.wikipedia.org/wiki/HMS_Detroit_%281812%29) |
 | Hussard | [Q5502076](https://www.wikidata.org/wiki/Q5502076) | 1799 corvette | [article](https://en.wikipedia.org/wiki/French_corvette_Hussard_%281799%29) |
 
-### 1800 to 1859 (144)
+### 1800 to 1859 (143)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -258,7 +254,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Latona | [Q130600976](https://www.wikidata.org/wiki/Q130600976) | 1821 Leda-class fifth-rate frigate |  |
 | HMS Diana | [Q130600977](https://www.wikidata.org/wiki/Q130600977) | 1822 Leda-class fifth-rate frigate |  |
 | HMS Investigator | [Q5632884](https://www.wikidata.org/wiki/Q5632884) | 1823 survey vessel | [article](https://en.wikipedia.org/wiki/HMS_Investigator_%281823%29) |
-| HMS Lightning | [Q1565016](https://www.wikidata.org/wiki/Q1565016) | 1823 steamboat and research vessel | [article](https://en.wikipedia.org/wiki/HMS_Lightning_%281823%29) |
 | HMS Tweed | [Q130609955](https://www.wikidata.org/wiki/Q130609955) | 1823 Atholl-class corvette |  |
 | HMS Orestes | [Q131400671](https://www.wikidata.org/wiki/Q131400671) | 1824 ship-sloop | [article](https://en.wikipedia.org/wiki/HMS_Orestes_%281824%29) |
 | HMS Unicorn | [Q489413](https://www.wikidata.org/wiki/Q489413) | 1824 Leda-class fifth-rate frigate | [article](https://en.wikipedia.org/wiki/HMS_Unicorn_%281824%29) |
@@ -318,7 +313,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Vigilant | [Q122076939](https://www.wikidata.org/wiki/Q122076939) | 1856 Vigilant-class gunboat |  |
 | HMS Camelion | [Q122145822](https://www.wikidata.org/wiki/Q122145822) | 1858 Camelion-class screw sloop |  |
 
-### 1860 to 1913 (95)
+### 1860 to 1913 (90)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -329,7 +324,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Warrior | [Q609925](https://www.wikidata.org/wiki/Q609925) | 1860 Warrior-class ironclad | [article](https://en.wikipedia.org/wiki/HMS_Warrior_%281860%29) |
 | HMS Pelican | [Q131402465](https://www.wikidata.org/wiki/Q131402465) | 1861 Camelion-class screw sloop |  |
 | HMS Shearwater | [Q131402546](https://www.wikidata.org/wiki/Q131402546) | 1861 Rosario-class screw sloop |  |
-| HMS Wolverine | [Q5635006](https://www.wikidata.org/wiki/Q5635006) | 1863 Jason-class corvette | [article](https://en.wikipedia.org/wiki/HMS_Wolverine_%281863%29) |
 | RMS Oceanic | [Q1968832](https://www.wikidata.org/wiki/Q1968832) | 1870 Oceanic-class ocean liner | [article](https://en.wikipedia.org/wiki/SS_Oceanic_%281870%29) |
 | HMS Frolic | [Q122146846](https://www.wikidata.org/wiki/Q122146846) | 1872 Frolic-class gunvessel |  |
 | HMS Ariel | [Q122071267](https://www.wikidata.org/wiki/Q122071267) | 1873 Ariel-class gunboat |  |
@@ -338,26 +332,22 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Heroine | [Q130621347](https://www.wikidata.org/wiki/Q130621347) | 1881 Hermione-class fifth-rate frigate |  |
 | HMS Thistle | [Q131308289](https://www.wikidata.org/wiki/Q131308289) | 1881 steam yacht |  |
 | HMS Dolphin | [Q28232245](https://www.wikidata.org/wiki/Q28232245) | 1882 sloop-of-war | [article](https://en.wikipedia.org/wiki/HMS_Dolphin_%281882%29) |
-| HMS Reindeer | [Q5634018](https://www.wikidata.org/wiki/Q5634018) | 1883 Mariner-class gunvessel | [article](https://en.wikipedia.org/wiki/HMS_Reindeer_%281883%29) |
 | HMS Alacrity | [Q130616422](https://www.wikidata.org/wiki/Q130616422) | 1885 Surprise-class cruiser |  |
 | HMS Surprise | [Q129993022](https://www.wikidata.org/wiki/Q129993022) | 1885 Surprise-class cruiser |  |
 | HMS Dalhousie | [Q131303237](https://www.wikidata.org/wiki/Q131303237) | 1886 troopship |  |
 | HMS Marathon | [Q122147721](https://www.wikidata.org/wiki/Q122147721) | 1887 Marathon-class cruiser |  |
 | HMS Beagle | [Q122149522](https://www.wikidata.org/wiki/Q122149522) | 1889 Beagle-class screw sloop |  |
 | Orotava | [Q131304258](https://www.wikidata.org/wiki/Q131304258) | 1889 steamship converted to armed merchantman |  |
-| RMS Teutonic | [Q1375836](https://www.wikidata.org/wiki/Q1375836) | 1889 Teutonic-class ocean liner converted to armed merchant cruiser | [article](https://en.wikipedia.org/wiki/RMS_Teutonic) |
 | HMS Enterprise | [Q131302919](https://www.wikidata.org/wiki/Q131302919) | 1890 survey vessel |  |
 | HMS Philomel | [Q166096](https://www.wikidata.org/wiki/Q166096) | 1890 Pearl-class cruiser | [article](https://en.wikipedia.org/wiki/HMS_Philomel_%281890%29) |
 | RMS Empress of Japan | [Q2124391](https://www.wikidata.org/wiki/Q2124391) | 1890 ocean liner | [article](https://en.wikipedia.org/wiki/RMS_Empress_of_Japan_%281890%29) |
 | Parramatta | [Q131308261](https://www.wikidata.org/wiki/Q131308261) | 1891 naval trawler |  |
 | Aoeta | [Q131305082](https://www.wikidata.org/wiki/Q131305082) | 1894 armed merchant cruiser |  |
 | HMS Alert | [Q122145356](https://www.wikidata.org/wiki/Q122145356) | 1894 Alert-class screw sloop |  |
-| SS Peel Castle | [Q7394191](https://www.wikidata.org/wiki/Q7394191) | 1894 passenger vessel converted to an armed boarding steamer | [article](https://en.wikipedia.org/wiki/SS_Peel_Castle) |
 | SS The Ramsey | [Q16223084](https://www.wikidata.org/wiki/Q16223084) | 1895 passenger vessel converted to armed merchant cruiser | [article](https://en.wikipedia.org/wiki/SS_The_Ramsey) |
 | HMS Canning | [Q9284710](https://www.wikidata.org/wiki/Q9284710) | 1896 balloon ship |  |
 | SS Dresden | [Q7393504](https://www.wikidata.org/wiki/Q7393504) | 1896 passenger ship | [article](https://en.wikipedia.org/wiki/SS_Dresden_%281896%29) |
 | HMS Sandpiper | [Q131302990](https://www.wikidata.org/wiki/Q131302990) | 1897 Heron-class river gunboat |  |
-| HMS Tuscarora | [Q106959155](https://www.wikidata.org/wiki/Q106959155) | 1897 steam yacht | [article](https://en.wikipedia.org/wiki/HMS_Tuscarora) |
 | HMS Ivanhoe | [Q103772046](https://www.wikidata.org/wiki/Q103772046) | 1898 naval trawler |  |
 | HMS Melik | [Q131303085](https://www.wikidata.org/wiki/Q131303085) | 1898 Woodcock-class river gunboat |  |
 | HMS Woodcock | [Q131303018](https://www.wikidata.org/wiki/Q131303018) | 1898 Heron-class river gunboat |  |
@@ -418,7 +408,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | SS Digby | [Q131303606](https://www.wikidata.org/wiki/Q131303606) | 1913 armed merchant cruiser |  |
 | SS Patuca | [Q131304771](https://www.wikidata.org/wiki/Q131304771) | 1913 reefer ship converted to armed merchant cruiser |  |
 
-### 1914 to 1945 (223)
+### 1914 to 1945 (215)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -516,7 +506,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | MV Rapana | [Q6719976](https://www.wikidata.org/wiki/Q6719976) | 1935 Rapana-class merchant aircraft carrier | [article](https://en.wikipedia.org/wiki/MV_Rapana) |
 | MV Miralda | [Q6719826](https://www.wikidata.org/wiki/Q6719826) | 1936 Rapana-class merchant aircraft carrier | [article](https://en.wikipedia.org/wiki/MV_Miralda) |
 | HMS Kittiwake | [Q87991647](https://www.wikidata.org/wiki/Q87991647) | 1937 Kingfisher-class sloop |  |
-| MTB 102 | [Q6718414](https://www.wikidata.org/wiki/Q6718414) | 1937 motor torpedo boat | [article](https://en.wikipedia.org/wiki/MTB_102) |
 | MV Adula | [Q11662890](https://www.wikidata.org/wiki/Q11662890) | 1937 Rapana-class merchant aircraft carrier | [article](https://en.wikipedia.org/wiki/MV_Adula) |
 | HMS Guillemot | [Q97366368](https://www.wikidata.org/wiki/Q97366368) | 1939 Kingfisher-class sloop |  |
 | RMS Andes | [Q30607962](https://www.wikidata.org/wiki/Q30607962) | 1939 steam turbine ocean liner and troop ship | [article](https://en.wikipedia.org/wiki/RMS_Andes) |
@@ -528,9 +517,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Hydrangea | [Q12790657](https://www.wikidata.org/wiki/Q12790657) | 1940 Flower-class corvette |  |
 | HMS Ithuriel | [Q1952405](https://www.wikidata.org/wiki/Q1952405) | 1940 I-class destroyer | [article](https://en.wikipedia.org/wiki/HMS_Ithuriel_%28H05%29) |
 | HMS Kingcup | [Q19933959](https://www.wikidata.org/wiki/Q19933959) | 1940 Flower-class corvette |  |
-| HMS Lance | [Q1126608](https://www.wikidata.org/wiki/Q1126608) | 1940 L-class destroyer | [article](https://en.wikipedia.org/wiki/HMS_Lance_%28G87%29) |
 | HMS Marguerite | [Q12790662](https://www.wikidata.org/wiki/Q12790662) | 1940 Flower-class corvette |  |
-| HMS Mendip | [Q2635768](https://www.wikidata.org/wiki/Q2635768) | 1940 Hunt-class destroyer | [article](https://en.wikipedia.org/wiki/HMS_Mendip) |
 | HMS Tyne | [Q130614807](https://www.wikidata.org/wiki/Q130614807) | 1940 Hecla-class destroyer tender |  |
 | ORP Krakowiak | [Q1460227](https://www.wikidata.org/wiki/Q1460227) | 1940 Hunt-class destroyer | [article](https://en.wikipedia.org/wiki/ORP_Krakowiak_%28L115%29) |
 | Commandant Detroyant | [Q130385193](https://www.wikidata.org/wiki/Q130385193) | 1941 Flower-class corvette |  |
@@ -541,7 +528,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Genista | [Q19933952](https://www.wikidata.org/wiki/Q19933952) | 1941 Flower-class corvette |  |
 | HMS Llandudno | [Q97173094](https://www.wikidata.org/wiki/Q97173094) | 1941 Bangor-class minesweeper |  |
 | HMS Monkshood | [Q12790665](https://www.wikidata.org/wiki/Q12790665) | 1941 Flower-class corvette |  |
-| HMS Porcupine | [Q375629](https://www.wikidata.org/wiki/Q375629) | 1941 O and P-class destroyer | [article](https://en.wikipedia.org/wiki/HMS_Porcupine_%28G93%29) |
 | HMS Potentilla | [Q12790680](https://www.wikidata.org/wiki/Q12790680) | 1941 Flower-class corvette |  |
 | HMS Ranonculus | [Q19933964](https://www.wikidata.org/wiki/Q19933964) | 1941 Flower-class corvette |  |
 | HMS Saxifrage | [Q12790686](https://www.wikidata.org/wiki/Q12790686) | 1941 Flower-class corvette |  |
@@ -560,7 +546,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | USS Charger | [Q648964](https://www.wikidata.org/wiki/Q648964) | 1941 Avenger-class escort carrier | [article](https://en.wikipedia.org/wiki/USS_Charger) |
 | Commandant d'Estienne d'Orves | [Q12790660](https://www.wikidata.org/wiki/Q12790660) | 1942 Flower-class corvette |  |
 | HMS Acute | [Q18762635](https://www.wikidata.org/wiki/Q18762635) | 1942 Algerine-class minesweeper |  |
-| HMS Advantage | [Q19876330](https://www.wikidata.org/wiki/Q19876330) | 1942 Favourite-class naval tug | [article](https://en.wikipedia.org/wiki/HMS_Advantage_%28W_133%29) |
 | HMS Antares | [Q21065289](https://www.wikidata.org/wiki/Q21065289) | 1942 Algerine-class minesweeper |  |
 | HMS Arcturus | [Q21065265](https://www.wikidata.org/wiki/Q21065265) | 1942 Algerine-class minesweeper |  |
 | HMS Aries | [Q21157918](https://www.wikidata.org/wiki/Q21157918) | 1942 Algerine-class minesweeper |  |
@@ -608,9 +593,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Towy | [Q130583308](https://www.wikidata.org/wiki/Q130583308) | 1943 River-class frigate |  |
 | HMS Usk | [Q118124675](https://www.wikidata.org/wiki/Q118124675) | 1943 River-class frigate |  |
 | HMS Windrush | [Q130583320](https://www.wikidata.org/wiki/Q130583320) | 1943 River-class frigate |  |
-| MV Empire MacCabe | [Q6719510](https://www.wikidata.org/wiki/Q6719510) | 1943 tanker converted to merchant aircraft carrier | [article](https://en.wikipedia.org/wiki/MV_Empire_MacCabe) |
-| MV Empire MacColl | [Q6719512](https://www.wikidata.org/wiki/Q6719512) | 1943 tanker converted to merchant aircraft carrier | [article](https://en.wikipedia.org/wiki/MV_Empire_MacColl) |
-| MV Empire MacMahon | [Q6719518](https://www.wikidata.org/wiki/Q6719518) | 1943 tanker converted to merchant aircraft carrier | [article](https://en.wikipedia.org/wiki/MV_Empire_MacMahon) |
 | HMAS Tarakan | [Q5630606](https://www.wikidata.org/wiki/Q5630606) | 1944 LST(3)-class tank landing ship | [article](https://en.wikipedia.org/wiki/HMAS_Tarakan_%28L3017%29) |
 | HMCS Magnificent | [Q2591384](https://www.wikidata.org/wiki/Q2591384) | 1944 Majestic-class aircraft carrier | [article](https://en.wikipedia.org/wiki/HMCS_Magnificent) |
 | HMCyS Vijaya | [Q5630978](https://www.wikidata.org/wiki/Q5630978) | 1944 Algerine-class minesweeper | [article](https://en.wikipedia.org/wiki/HMCyS_Vijaya) |
@@ -646,7 +628,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | SS Empire Celtic | [Q7393601](https://www.wikidata.org/wiki/Q7393601) | 1945 LST(3)-class tank landing ship | [article](https://en.wikipedia.org/wiki/SS_Empire_Celtic) |
 | SS Empire Curlew | [Q7393627](https://www.wikidata.org/wiki/Q7393627) | 1945 LST(3)-class tank landing ship | [article](https://en.wikipedia.org/wiki/SS_Empire_Curlew_%281945%29) |
 
-### After 1945 (17)
+### After 1945 (16)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -659,7 +641,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Ilmington | [Q98966052](https://www.wikidata.org/wiki/Q98966052) | 1954 Ton-class minesweeper |  |
 | HMS Stickleback | [Q19860564](https://www.wikidata.org/wiki/Q19860564) | 1954 Stickleback-class submarine |  |
 | HMS Tarlton | [Q98965357](https://www.wikidata.org/wiki/Q98965357) | 1955 Ton-class minesweeper |  |
-| HMS Endurance | [Q1476357](https://www.wikidata.org/wiki/Q1476357) | 1956 icebreaker | [article](https://en.wikipedia.org/wiki/HMS_Endurance_%281967%29) |
 | HMS Chawton | [Q18745030](https://www.wikidata.org/wiki/Q18745030) | 1957 minesweeper |  |
 | HMS Rennington | [Q98966029](https://www.wikidata.org/wiki/Q98966029) | 1958 Ton-class minesweeper |  |
 | HMS Tenacity | [Q28935976](https://www.wikidata.org/wiki/Q28935976) | 1969 patrol vessel |  |
@@ -668,7 +649,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | LR5 | [Q821233](https://www.wikidata.org/wiki/Q821233) | 1978 submersible | [article](https://en.wikipedia.org/wiki/LR5) |
 | LÉ Orla | [Q2091364](https://www.wikidata.org/wiki/Q2091364) | 1985 Peacock-class corvette | [article](https://en.wikipedia.org/wiki/L%C3%89_Orla) |
 
-### Year not in the description (132)
+### Year not in the description (124)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -701,7 +682,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Dee | [Q131402038](https://www.wikidata.org/wiki/Q131402038) |  |  |
 | HMS Diana | [Q5632136](https://www.wikidata.org/wiki/Q5632136) | Boat | [article](https://en.wikipedia.org/wiki/Diana_%281823_ship%29) |
 | HMS Elise | [Q103906125](https://www.wikidata.org/wiki/Q103906125) | shipwreck off the Scottish coast |  |
-| HMS Empire Spearhead | [Q5632293](https://www.wikidata.org/wiki/Q5632293) | Landing Ship in British Ministry of War Transport | [article](https://en.wikipedia.org/wiki/HMS_Empire_Spearhead) |
 | HMS Empire Spruce | [Q103902976](https://www.wikidata.org/wiki/Q103902976) | naval tug wrecked off the Scottish coast |  |
 | HMS Endeavour | [Q103909449](https://www.wikidata.org/wiki/Q103909449) | shipwreck off the Scottish coast |  |
 | HMS Eveline | [Q115708366](https://www.wikidata.org/wiki/Q115708366) | shipwreck, 1.40 km from Milford Haven |  |
@@ -733,7 +713,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Sealark | [Q5634271](https://www.wikidata.org/wiki/Q5634271) | Royal Navy survey ship (1903-1924), originally a private steam yacht | [article](https://en.wikipedia.org/wiki/HMS_Sealark_%281903%29) |
 | HMS Sealion | [Q103773432](https://www.wikidata.org/wiki/Q103773432) | shipwreck off the Scottish coast |  |
 | HMS Select | [Q115711107](https://www.wikidata.org/wiki/Q115711107) | shipwreck, 12.60 km from Bosherston |  |
-| HMS Shelburne | [Q5634318](https://www.wikidata.org/wiki/Q5634318) |  | [article](https://en.wikipedia.org/wiki/HMS_Shelburne_%281813%29) |
 | HMS Sir Isaac Brock | [Q5634339](https://www.wikidata.org/wiki/Q5634339) | sloop-of-war destroyed at the Battle of York prior to being completed | [article](https://en.wikipedia.org/wiki/HMS_Sir_Isaac_Brock) |
 | HMS Strumble | [Q115709478](https://www.wikidata.org/wiki/Q115709478) | shipwreck, 20.90 km from Goodwick |  |
 | HMS Susanna | [Q115709375](https://www.wikidata.org/wiki/Q115709375) | shipwreck, 3.60 km from Dale |  |
@@ -744,7 +723,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Wolf | [Q131400754](https://www.wikidata.org/wiki/Q131400754) |  |  |
 | HMS XT 4 | [Q103928092](https://www.wikidata.org/wiki/Q103928092) | X-class midget submarine |  |
 | HMS Yeovil | [Q141489453](https://www.wikidata.org/wiki/Q141489453) |  |  |
-| Harlequin | [Q5769686](https://www.wikidata.org/wiki/Q5769686) | ship hired by the Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_ship_Harlequin) |
 | Hero | [Q5769632](https://www.wikidata.org/wiki/Q5769632) | cutter hired by the Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Hero) |
 | Kent | [Q5769639](https://www.wikidata.org/wiki/Q5769639) | cutter hired by the Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Kent) |
 | King George | [Q16989093](https://www.wikidata.org/wiki/Q16989093) | cutter hired by the Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_King_George) |
@@ -768,7 +746,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | Norfolk | [Q5769654](https://www.wikidata.org/wiki/Q5769654) | ship that served with the Royal Navy from 1807 to 1812 | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Norfolk) |
 | PS Duchess of Norfolk | [Q7120827](https://www.wikidata.org/wiki/Q7120827) |  | [article](https://en.wikipedia.org/wiki/PS_Duchess_of_Norfolk) |
 | PS Glen Rosa | [Q7120840](https://www.wikidata.org/wiki/Q7120840) |  | [article](https://en.wikipedia.org/wiki/PS_Glen_Rosa) |
-| PS Minerva | [Q7120867](https://www.wikidata.org/wiki/Q7120867) | passenger paddle steamer | [article](https://en.wikipedia.org/wiki/PS_Minerva_%281893%29) |
 | PS Slieve Bearnagh | [Q7120904](https://www.wikidata.org/wiki/Q7120904) | paddle steamer | [article](https://en.wikipedia.org/wiki/PS_Slieve_Bearnagh) |
 | PS Slieve Donard | [Q7120905](https://www.wikidata.org/wiki/Q7120905) |  | [article](https://en.wikipedia.org/wiki/PS_Slieve_Donard) |
 | Princess Augusta | [Q5769659](https://www.wikidata.org/wiki/Q5769659) | cutter hired by the Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Princess_Augusta) |
@@ -778,13 +755,10 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | RMS Ebro | [Q7277080](https://www.wikidata.org/wiki/Q7277080) | Ocean liner known for WWII service as the Serpa Pinto | [article](https://en.wikipedia.org/wiki/RMS_Ebro) |
 | RMS Empress of Britain | [Q1530877](https://www.wikidata.org/wiki/Q1530877) | Canadian transatlantic ocean liner | [article](https://en.wikipedia.org/wiki/RMS_Empress_of_Britain_%281905%29) |
 | RMS Magdalena | [Q7277094](https://www.wikidata.org/wiki/Q7277094) |  | [article](https://en.wikipedia.org/wiki/RMS_Magdalena_%281889%29) |
-| RMS Maloja | [Q1887669](https://www.wikidata.org/wiki/Q1887669) | British ocean liner | [article](https://en.wikipedia.org/wiki/RMS_Maloja) |
 | RMS Samaria | [Q2124429](https://www.wikidata.org/wiki/Q2124429) | transatlantic ocean liner | [article](https://en.wikipedia.org/wiki/RMS_Samaria) |
 | Royalist | [Q17000081](https://www.wikidata.org/wiki/Q17000081) | lugger hired by the Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_lugger_Royalist) |
-| SS Antenor | [Q7393172](https://www.wikidata.org/wiki/Q7393172) |  | [article](https://en.wikipedia.org/wiki/SS_Antenor_%281924%29) |
 | SS Arcadian | [Q7393182](https://www.wikidata.org/wiki/Q7393182) | formerly the 1899 ship, SS Ortona, she was torpedoed and sunk in 1917 | [article](https://en.wikipedia.org/wiki/SS_Arcadian) |
 | SS Atlantic Conveyor | [Q756368](https://www.wikidata.org/wiki/Q756368) | ship built in 1970 | [article](https://en.wikipedia.org/wiki/SS_Atlantic_Conveyor) |
-| SS Brighton | [Q7393273](https://www.wikidata.org/wiki/Q7393273) |  | [article](https://en.wikipedia.org/wiki/SS_Brighton_%281903%29) |
 | SS Dieppe | [Q7393486](https://www.wikidata.org/wiki/Q7393486) | steam passenger ferry | [article](https://en.wikipedia.org/wiki/SS_Dieppe_%281905%29) |
 | SS Fenella | [Q7393699](https://www.wikidata.org/wiki/Q7393699) | passenger steam ship | [article](https://en.wikipedia.org/wiki/SS_Fenella_%281936%29) |
 | SS Letitia | [Q1145880](https://www.wikidata.org/wiki/Q1145880) | ship | [article](https://en.wikipedia.org/wiki/SS_Letitia) |
@@ -798,7 +772,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | Sir Thomas Troubridge | [Q17017713](https://www.wikidata.org/wiki/Q17017713) | ship hired by the Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_ship_Sir_Thomas_Troubridge) |
 | Star Sirius | [Q7600893](https://www.wikidata.org/wiki/Q7600893) |  | [article](https://en.wikipedia.org/wiki/Star_Sirius) |
 | Swan | [Q5769668](https://www.wikidata.org/wiki/Q5769668) | cutter hired by Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Swan) |
-| TSS Cambria | [Q7671653](https://www.wikidata.org/wiki/Q7671653) |  | [article](https://en.wikipedia.org/wiki/TSS_Cambria_%281897%29) |
 | Tartar | [Q17018821](https://www.wikidata.org/wiki/Q17018821) | cutter hired by the Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Tartar) |
 | Valiant | [Q17019678](https://www.wikidata.org/wiki/Q17019678) | lugger hired by the Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_lugger_Valiant) |
 | bow section of HMS Albacore | [Q103903421](https://www.wikidata.org/wiki/Q103903421) | shipwreck off the Scottish coast |  |
