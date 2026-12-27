@@ -1,6 +1,6 @@
 # Royal Navy fleet review, 27 December 2026
 
-**Run so far:** `next_quickstatements.txt` ran as [batch 92874](https://qs-dev.toolforge.org/batch/92874/), 1,412 of 1,412 done, and was then deleted. The sections below describe what it did. Still to run: the Wikipedia, unknown and dated files.
+**Run so far:** `next_quickstatements.txt` ran as [batch 92874](https://qs-dev.toolforge.org/batch/92874/), 1,412 of 1,412 done, and the Wikipedia file as [batch 92890](https://qs-dev.toolforge.org/batch/92890/), 3,650 of 3,650 done. Both files were then deleted. The sections below describe what they did. Still to run: the unknown and dated files.
 
 Scope: ships and submarines commissioned in the Royal Navy. The Royal Fleet Auxiliary and uncommissioned XV craft are left out.
 
