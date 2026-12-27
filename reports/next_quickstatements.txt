@@ -1,0 +1,5 @@
+Q143135674|P8047|Q39|S854|"https://www.vesselfinder.com/vessels/details/269057228"|S1476|en:"VIKING HALOGI (MMSI 269057228) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
+Q143135672|P8047|Q39|S854|"https://www.vesselfinder.com/vessels/details/269057220"|S1476|en:"VIKING ROTA (MMSI 269057220) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
+Q143135657|P8047|Q881|S854|"https://www.vesselfinder.com/vessels/details/574113066"|S1476|en:"R.V VIKING TONLE (MMSI 574113066) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
+-STATEMENT|Q132816220$3419fc5c-4246-d895-57df-0069cddebb26
++Q132816220|P2043|135U11573|S854|"https://www.cruisemapper.com/ships/Viking-Ingvi-947"|S1476|en:"Viking Ingvi - CruiseMapper"|S813|+2026-12-27T00:00:00Z/11
