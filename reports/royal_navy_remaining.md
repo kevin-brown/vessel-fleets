@@ -1,7 +1,7 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 1,111
-- **A date but no source:** 13
+- **No end date:** 1,109
+- **A date but no source:** 12
 
 Current as of 27 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
 
@@ -15,7 +15,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | RMS Empress of Australia | [Q1763878](https://www.wikidata.org/wiki/Q1763878) | ocean liner built in 1913-1919 | 1952 | [article](https://en.wikipedia.org/wiki/RMS_Empress_of_Australia_%281919%29) |
 | Mary Rose | [Q544894](https://www.wikidata.org/wiki/Q544894) | 1511 carrack warship | 1545-07-29 | [article](https://en.wikipedia.org/wiki/Mary_Rose) |
 | Cinque Ports | [Q14590882](https://www.wikidata.org/wiki/Q14590882) | 1703 ship | 1704 | [article](https://en.wikipedia.org/wiki/Cinque_Ports_%281703_ship%29) |
-| HMS Endeavour | [Q312224](https://www.wikidata.org/wiki/Q312224) | 1764 collier and survey vessel | 1778 | [article](https://en.wikipedia.org/wiki/HMS_Endeavour) |
 | HMS Speedy | [Q2258930](https://www.wikidata.org/wiki/Q2258930) | 1782 Speedy-class gun-brig | 1806 | [article](https://en.wikipedia.org/wiki/HMS_Speedy_%281782%29) |
 | PS Waverley | [Q37457701](https://www.wikidata.org/wiki/Q37457701) | 1899 paddle steamer converted to minesweeper | 1940-05-29 | [article](https://en.wikipedia.org/wiki/PS_Waverley_%281899%29) |
 | HMY Alexandra | [Q1565706](https://www.wikidata.org/wiki/Q1565706) | 1907 royal yacht | 1940-06-09 | [article](https://en.wikipedia.org/wiki/HMY_Alexandra) |
@@ -25,7 +24,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 
 ## No end date
 
-### Before 1700 (38)
+### Before 1700 (37)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -57,7 +56,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Breda | [Q5631665](https://www.wikidata.org/wiki/Q5631665) | 1679 third-rate ship of the line | [article](https://en.wikipedia.org/wiki/HMS_Breda_%281679%29) |
 | HMS Schiedam | [Q28163890](https://www.wikidata.org/wiki/Q28163890) | 1680s fluyt | [article](https://en.wikipedia.org/wiki/HMS_Schiedam) |
 | HMS Orford's Prize | [Q111939748](https://www.wikidata.org/wiki/Q111939748) | 1689 sixth-rate frigate | [article](https://en.wikipedia.org/wiki/HMS_Orford%27s_Prize_%281708%29) |
-| HMS Endeavour | [Q23018897](https://www.wikidata.org/wiki/Q23018897) | 1690s bomb vessel | [article](https://en.wikipedia.org/wiki/HMS_Endeavour_%281694_bomb_vessel%29) |
 | HMS Falcon | [Q111938483](https://www.wikidata.org/wiki/Q111938483) | 1694 Maidstone Group sixth-rate frigate | [article](https://en.wikipedia.org/wiki/HMS_Falcon_%281694%29) |
 | HMS Sorlings | [Q113331486](https://www.wikidata.org/wiki/Q113331486) | 1694 fifth-rate frigate | [article](https://en.wikipedia.org/wiki/HMS_Sorlings_%281694%29) |
 | HMS Terror | [Q130621647](https://www.wikidata.org/wiki/Q130621647) | 1694 Serpent-class bomb vessel |  |
@@ -68,7 +66,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Dumbarton Castle | [Q111940318](https://www.wikidata.org/wiki/Q111940318) | 1696 sixth-rate frigate | [article](https://en.wikipedia.org/wiki/HMS_Dumbarton_Castle_%281707%29) |
 | HMS Scarborough | [Q113364979](https://www.wikidata.org/wiki/Q113364979) | 1696 sixth-rate frigate of the 1719 Establishment Group | [article](https://en.wikipedia.org/wiki/HMS_Scarborough_%281696%29) |
 
-### 1700s (191)
+### 1700s (190)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -146,7 +144,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS St John | [Q5634445](https://www.wikidata.org/wiki/Q5634445) | 1760s schooner | [article](https://en.wikipedia.org/wiki/HMS_St_John_%281764%29) |
 | HMS Flora | [Q7486359](https://www.wikidata.org/wiki/Q7486359) | 1761 fifth-rate frigate |  |
 | HMS Nautilus | [Q131382116](https://www.wikidata.org/wiki/Q131382116) | 1762 sloop-of-war |  |
-| HMS Endeavour | [Q18160259](https://www.wikidata.org/wiki/Q18160259) | 1763 cutter | [article](https://en.wikipedia.org/wiki/HMS_Endeavour_%281763_cutter%29) |
 | HMS Vulture | [Q131382124](https://www.wikidata.org/wiki/Q131382124) | 1763 Swift-class sloop-of-war |  |
 | HMS Allegiance | [Q30598796](https://www.wikidata.org/wiki/Q30598796) | 1770s sloop-of-war | [article](https://en.wikipedia.org/wiki/HMS_Allegiance) |
 | HMS Maria | [Q109967480](https://www.wikidata.org/wiki/Q109967480) | 1770s schooner | [article](https://en.wikipedia.org/wiki/HMS_Maria_%281776%29) |
