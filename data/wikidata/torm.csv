@@ -1,0 +1,3 @@
+fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
+TORM,TORM,Torm Almena,9465980,,Denmark,,,2010,,,183.2,30241,49999,,https://www.wikidata.org/wiki/Q83631240
+TORM,TORM,IMO 9466001,9466001,564458000,Singapore,,,2010,,,183.2,30302,49999,,https://www.wikidata.org/wiki/Q105768499

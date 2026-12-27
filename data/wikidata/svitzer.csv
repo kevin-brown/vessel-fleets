@@ -1,0 +1,9 @@
+fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
+Svitzer,Svitzer,Svitzer Brunel,9273753,,United Kingdom,,,2003,,,29.5,366,,,https://www.wikidata.org/wiki/Q101854682
+Svitzer,Svitzer,IMO 9367487,9367487,,Denmark,,,2006,,,,,,,https://www.wikidata.org/wiki/Q133877034
+Svitzer,Svitzer,Svitzer Gaia,9602447,,Faroe Islands,,,2012,,,,,,,https://www.wikidata.org/wiki/Q114389278
+Svitzer,Svitzer,IMO 9695602,9695602,,United Kingdom,,,2015,,,32.7,447,,,https://www.wikidata.org/wiki/Q136648932
+Svitzer,Svitzer,Svitzer Heimdahl,9788174,,Denmark,,,2017,,,,,,,https://www.wikidata.org/wiki/Q114353922
+Svitzer,Svitzer,Svitzer Glenrock,9795866,503754000,Australia,,,2018,,,32,450,,,https://www.wikidata.org/wiki/Q110961708
+Svitzer,Svitzer,IMO 9831921,9831921,,Denmark,,,2018,,,25.3,323,,,https://www.wikidata.org/wiki/Q136649383
+Svitzer,Svitzer,Svitzer Edda,9898929,,Denmark,,,2021,,,,,,,https://www.wikidata.org/wiki/Q114388420
