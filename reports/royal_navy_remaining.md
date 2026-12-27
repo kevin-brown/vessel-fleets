@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 611
+- **No end date:** 606
 - **A date but no source:** 3
 
 Current as of 27 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -29,7 +29,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Comet | [Q130621674](https://www.wikidata.org/wiki/Q130621674) | 1695 Serpent-class bomb vessel |  |
 | HMS Dreadful | [Q130621689](https://www.wikidata.org/wiki/Q130621689) | 1695 Serpent-class bomb vessel |  |
 
-### 1700s (108)
+### 1700s (106)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -101,7 +101,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Myrmidon | [Q131379198](https://www.wikidata.org/wiki/Q131379198) | 1781 sixth-rate frigate |  |
 | HMS Tisiphone | [Q129993286](https://www.wikidata.org/wiki/Q129993286) | 1781 Tisiphone-class fireship |  |
 | HMS Bulldog | [Q131386871](https://www.wikidata.org/wiki/Q131386871) | 1782 Zebra-class sloop-of-war |  |
-| HMS Falcon | [Q30716915](https://www.wikidata.org/wiki/Q30716915) | 1782 Modified Childers-class brig-sloop | [article](https://en.wikipedia.org/wiki/HMS_Falcon_%281782%29) |
 | HMS Grampus | [Q107140884](https://www.wikidata.org/wiki/Q107140884) | 1782 Grampus-class fourth-rate ship of the line |  |
 | HMS Wasp | [Q131386960](https://www.wikidata.org/wiki/Q131386960) | 1782 sloop-of-war |  |
 | HMS Adventure | [Q122070494](https://www.wikidata.org/wiki/Q122070494) | 1784 Adventure-class fifth-rate frigate |  |
@@ -112,7 +111,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Towzer | [Q5634667](https://www.wikidata.org/wiki/Q5634667) | 1790s gunboat | [article](https://en.wikipedia.org/wiki/HMS_Towzer) |
 | HMS Assistant | [Q1564338](https://www.wikidata.org/wiki/Q1564338) | 1791 gun-brig | [article](https://en.wikipedia.org/wiki/HMS_Assistant) |
 | London Packet | [Q16996890](https://www.wikidata.org/wiki/Q16996890) | 1791 ship hired by the Royal Navy | [article](https://en.wikipedia.org/wiki/London_Packet_%281791_ship%29) |
-| Governor Simcoe | [Q16982394](https://www.wikidata.org/wiki/Q16982394) | 1793 schooner | [article](https://en.wikipedia.org/wiki/Governor_Simcoe_%281793_ship%29) |
 | HMS Aimwell | [Q131369657](https://www.wikidata.org/wiki/Q131369657) | 1794 Conquest-class gun-brig |  |
 | HMS Borer | [Q131369664](https://www.wikidata.org/wiki/Q131369664) | 1794 Conquest-class gun-brig |  |
 | HMS Conquest | [Q131369913](https://www.wikidata.org/wiki/Q131369913) | 1794 Conquest-class gun-brig |  |
@@ -274,7 +272,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Vigilant | [Q122076939](https://www.wikidata.org/wiki/Q122076939) | 1856 Vigilant-class gunboat |  |
 | HMS Camelion | [Q122145822](https://www.wikidata.org/wiki/Q122145822) | 1858 Camelion-class screw sloop |  |
 
-### 1860 to 1913 (77)
+### 1860 to 1913 (76)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -349,14 +347,13 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Endeavour | [Q131302904](https://www.wikidata.org/wiki/Q131302904) | 1912 survey vessel |  |
 | HMS Southesk | [Q103901263](https://www.wikidata.org/wiki/Q103901263) | 1912 naval trawler |  |
 | RMS Empress of Asia | [Q1491497](https://www.wikidata.org/wiki/Q1491497) | 1912 ocean liner converted to armed merchant cruiser | [article](https://en.wikipedia.org/wiki/RMS_Empress_of_Asia) |
-| RMS Empress of Russia | [Q2124400](https://www.wikidata.org/wiki/Q2124400) | 1912 ocean liner converted to armed merchant cruiser | [article](https://en.wikipedia.org/wiki/RMS_Empress_of_Russia) |
 | HMS Andes | [Q131303516](https://www.wikidata.org/wiki/Q131303516) | 1913 armed merchant cruiser |  |
 | HMS Canada | [Q4385277](https://www.wikidata.org/wiki/Q4385277) | 1913 Iron Duke-class dreadnought battleship |  |
 | RMS Empress of France | [Q2651422](https://www.wikidata.org/wiki/Q2651422) | 1913 liner converted to armed merchant cruiser | [article](https://en.wikipedia.org/wiki/RMS_Empress_of_France_%281913%29) |
 | SS Digby | [Q131303606](https://www.wikidata.org/wiki/Q131303606) | 1913 armed merchant cruiser |  |
 | SS Patuca | [Q131304771](https://www.wikidata.org/wiki/Q131304771) | 1913 reefer ship converted to armed merchant cruiser |  |
 
-### 1914 to 1945 (184)
+### 1914 to 1945 (183)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -492,7 +489,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Orestes | [Q21072347](https://www.wikidata.org/wiki/Q21072347) | 1942 Algerine-class minesweeper |  |
 | HMS Trent | [Q130583149](https://www.wikidata.org/wiki/Q130583149) | 1942 River-class frigate |  |
 | LCT 527 | [Q103902821](https://www.wikidata.org/wiki/Q103902821) | 1942 Landing Craft tank (Rocket) converted to dump ammunition |  |
-| ORP Dzik | [Q2007904](https://www.wikidata.org/wiki/Q2007904) | 1942 U-class submarine | [article](https://en.wikipedia.org/wiki/ORP_Dzik_%28P52%29) |
 | HMS Betony | [Q12790642](https://www.wikidata.org/wiki/Q12790642) | 1943 Flower-class corvette |  |
 | HMS Braid | [Q130583186](https://www.wikidata.org/wiki/Q130583186) | 1943 River-class frigate |  |
 | HMS Bugloss | [Q12790640](https://www.wikidata.org/wiki/Q12790640) | 1943 Flower-class corvette |  |
@@ -563,7 +559,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Cutlass | [Q130614152](https://www.wikidata.org/wiki/Q130614152) | 1970 Scimitar-class fast training boat |  |
 | LÉ Orla | [Q2091364](https://www.wikidata.org/wiki/Q2091364) | 1985 Peacock-class corvette | [article](https://en.wikipedia.org/wiki/L%C3%89_Orla) |
 
-### Year not in the description (93)
+### Year not in the description (92)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -606,7 +602,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Lively | [Q103774737](https://www.wikidata.org/wiki/Q103774737) | shipwreck off the Scottish coast |  |
 | HMS Loch Garry | [Q103901272](https://www.wikidata.org/wiki/Q103901272) | shipwreck off the Scottish coast |  |
 | HMS Loch Shiel | [Q115711927](https://www.wikidata.org/wiki/Q115711927) | shipwreck, 5.80 km from Angle |  |
-| HMS Madagascar | [Q39078982](https://www.wikidata.org/wiki/Q39078982) | 19th century British militar paddle steamer | [article](https://en.wikipedia.org/wiki/PS_Madagascar) |
 | HMS Minicoy | [Q115709544](https://www.wikidata.org/wiki/Q115709544) | shipwreck, 3.80 km from Angle |  |
 | HMS Oriana | [Q142586048](https://www.wikidata.org/wiki/Q142586048) | destroyer of the Royal Navy | [article](https://en.wikipedia.org/wiki/HMS_Oriana) |
 | HMS Pansy | [Q115714279](https://www.wikidata.org/wiki/Q115714279) | shipwreck, 595 m from Bull Bay |  |
