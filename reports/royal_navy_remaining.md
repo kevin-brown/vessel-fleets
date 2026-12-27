@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 594
+- **No end date:** 593
 - **A date but no source:** 3
 
 Current as of 27 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -531,12 +531,11 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | SS Empire Cedric | [Q7393598](https://www.wikidata.org/wiki/Q7393598) | 1945 LST(3)-class tank landing ship | [article](https://en.wikipedia.org/wiki/SS_Empire_Cedric) |
 | SS Empire Celtic | [Q7393601](https://www.wikidata.org/wiki/Q7393601) | 1945 LST(3)-class tank landing ship | [article](https://en.wikipedia.org/wiki/SS_Empire_Celtic) |
 
-### After 1945 (12)
+### After 1945 (11)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
 | HMS Coniston | [Q11860948](https://www.wikidata.org/wiki/Q11860948) | 1952 Ton-class minesweeper |  |
-| SS Uganda | [Q7394483](https://www.wikidata.org/wiki/Q7394483) | 1952 steamship that had a varied and notable career | [article](https://en.wikipedia.org/wiki/SS_Uganda_%281952%29) |
 | HMS Bevington | [Q98965946](https://www.wikidata.org/wiki/Q98965946) | 1953 Ton-class minesweeper |  |
 | HMS Blunham | [Q5631611](https://www.wikidata.org/wiki/Q5631611) | 1953 Ham-class inshore minesweeper | [article](https://en.wikipedia.org/wiki/HMS_Blunham) |
 | HMS Dubford | [Q30916367](https://www.wikidata.org/wiki/Q30916367) | 1953 Ford-class seaward defence boat |  |
