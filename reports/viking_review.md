@@ -10,7 +10,7 @@
 
 Roster: the fleet table in the [FY2025 annual report](https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf) (103 ships), plus the 12 deliveries announced in 2026 (10 river, Viking Mira and Viking Libra).
 
-## What `next_quickstatements.txt` does
+## What batch 92493 did
 
 1567 lines. Lint: no errors. Preview: no failing lines, no new problems.
 
@@ -37,7 +37,7 @@ Current operator or flag changes: only those above, and first-time operators and
 
 ## Left out
 
-- **No flag source:** Amun, Antares, Aton, Halogi, Hathor, Ptah, Rota, Sekhmet, Sobek, Thoth, Tonle. They are created or updated without one.
+- **No flag source:** Amun, Antares, Aton, Hathor, Ptah, Ra, Sekhmet, Sobek, Thoth.
 - **IMO numbers for river ships:** the only full list I found is on Wikipedia, and it repeats numbers across two pairs of ships.
 - **Beam and tonnage for river ships:** CruiseMapper gives 29 m for ships about 11 m wide, and one generic tonnage.
 - **Class society:** the [IACS list](https://iacs.org.uk/membership/vessels-in-class) gives Lloyd's Register for the ocean ships and DNV for the expedition ships, but Wikidata has no property for it. River ships are not listed.
@@ -47,9 +47,128 @@ Current operator or flag changes: only those above, and first-time operators and
 
 All 115 ships looked up, one every 20 seconds. It is a tracker, so it is cited only for call signs and MMSI, as you approved.
 
-- **Flags:** agree with the batch wherever both give one. It also shows Switzerland for Halogi and Rota and Vietnam for Tonle, which the batch leaves without a flag.
+- **Flags:** agree with the batch wherever both give one. It also showed Switzerland for Halogi and Rota and Vietnam for Tonle, added in batch 92855 with Viking Ingvi's corrected length.
 - **Viking Haki:** CruiseMapper's MMSI (269057220) broadcasts as Viking Rota, so the batch gives it to Rota, and gives Haki 269057218.
 - **Viking Hervor:** MMSI 269087721 with call sign HE7721. It may be a mistyped 269057721 set on board. Kept.
 - **Viking Truvor:** call sign UAWG2; Wikidata has UAXG2. Unchanged.
 - **Call signs left out:** Skadi shows 557414, which is not a Swiss call sign, and Tonle shows SSD, which looks incomplete.
 - **Not found:** the Nile ships, Saigon, Helgi and Rurik. Sineus shows no flag.
+
+## Ships needing data lookups
+
+112 ships. Gross tonnage and deadweight are not listed for river ships, as nearly all lack them. ENI is given to help with searches.
+
+| Ship | IMO | ENI | To look up |
+|---|---|---|---|
+| Viking Aegir | – | 07001957 | IMO |
+| Viking Akun | 8707707 | – | date the flag changed from Ukraine |
+| Viking Alruna | – | 07002038 | IMO |
+| Viking Alsvin | – | 07001989 | IMO |
+| Viking Amun | – | – | IMO, flag, MMSI, call sign |
+| Viking Annar | – | 07002257 | IMO |
+| Viking Antares | – | – | IMO, flag, MMSI, call sign |
+| Viking Astrild | – | 07002023 | IMO |
+| Viking Atla | – | 07001968 | IMO |
+| Viking Aton | – | – | IMO, flag, MMSI, call sign |
+| Viking Baldur | – | 07001969 | IMO |
+| Viking Bestla | – | 07001988 | IMO |
+| Viking Beyla | – | 07002022 | IMO |
+| Viking Bragi | – | 07001961 | IMO |
+| Viking Buri | – | 07001978 | IMO |
+| Viking Dagur | – | 07002268 | IMO |
+| Viking Delling | – | 07001982 | IMO |
+| Viking Egdir | – | 07002151 | IMO |
+| Viking Egil | – | 07002039 | IMO |
+| Viking Einar | – | 07002108 | IMO |
+| Viking Eir | – | 07002021 | IMO |
+| Viking Eistla | – | 07001987 | IMO |
+| Viking Eldir | – | 07002256 | IMO |
+| Viking Embla | – | 07001956 | IMO |
+| Viking Fjolvar | – | 07002269 | IMO |
+| Viking Fjorgyn | – | 07002138 | IMO |
+| Viking Forseti | – | 07001965 | IMO |
+| Viking Freya | – | 07001954 | IMO |
+| Viking Gefjon | – | 07002016 | IMO |
+| Viking Gersemi | – | 07002128 | IMO |
+| Viking Gullveig | – | 07001984 | IMO |
+| Viking Gyda | – | – | IMO, ENI |
+| Viking Gymir | – | 07002150 | IMO |
+| Viking Haki | – | – | IMO, ENI |
+| Viking Halogi | – | – | IMO, ENI |
+| Viking Hathor | – | – | IMO, flag, MMSI, call sign |
+| Viking Heimdal | – | 07001979 | IMO |
+| Viking Helgi | 8422606 | – | call sign |
+| Viking Helgrim | – | – | IMO, ENI |
+| Viking Hemming | – | – | IMO, ENI |
+| Viking Herja | – | 07002059 | IMO |
+| Viking Hermod | – | 07001977 | IMO |
+| Viking Hervor | – | 07002127 | IMO, confirm MMSI 269087721 |
+| Viking Hild | – | 07002058 | IMO |
+| Viking Hlin | – | 07002001 | IMO |
+| Viking Honir | – | 07002255 | IMO |
+| Viking Idi | – | 07001992 | IMO |
+| Viking Idun | – | 07001951 | IMO |
+| Viking Ingvar | – | – | IMO |
+| Viking Ingvi | – | 07001985 | IMO |
+| Viking Jarl | – | 07001970 | IMO |
+| Viking Jupiter | 9796262 | – | deadweight |
+| Viking Kadlin | – | 07002035 | IMO |
+| Viking Kara | – | 07002000 | IMO |
+| Viking Kari | – | 07002129 | IMO |
+| Viking Kvasir | – | 07001991 | IMO |
+| Viking Libra | 9852468 | – | deadweight |
+| Viking Lif | 1212480 | 07001983 | confirm IMO 1212480 (Wikipedia: 8339835) |
+| Viking Lofn | – | 07002020 | IMO |
+| Viking Magni | – | 07001972 | IMO |
+| Viking Mani | – | 07002003 | IMO |
+| Viking Mars | 9833187 | – | deadweight |
+| Viking Mimir | – | 07002025 | IMO |
+| Viking Mira | 9852456 | – | deadweight |
+| Viking Mississippi | – | – | IMO |
+| Viking Modi | – | 07002017 | IMO |
+| Viking Neptune | 9845910 | – | deadweight |
+| Viking Nerthus | – | 07002232 | IMO |
+| Viking Njord | – | 07001955 | IMO |
+| Viking Octantis | 9863194 | – | deadweight |
+| Viking Odin | – | 07001950 | IMO |
+| Viking Orion | 9796250 | – | deadweight |
+| Viking Osfrid | – | – | IMO, ENI |
+| Viking Osiris | 9869746 | – | MMSI, call sign |
+| Viking Prestige | – | 07001942 | IMO |
+| Viking Ptah | – | – | IMO, flag, MMSI, call sign |
+| Viking Ra | – | – | IMO, flag, MMSI, call sign |
+| Viking Radgrid | – | 07002130 | IMO |
+| Viking Rinda | – | 07001966 | IMO |
+| Viking Rolf | – | 07002037 | IMO |
+| Viking Rota | – | 07002270 | IMO |
+| Viking Rurik | – | – | IMO, MMSI, call sign |
+| Viking Saigon | – | – | IMO, MMSI, call sign |
+| Viking Saturn | 9845922 | – | deadweight |
+| Viking Sea | 9725421 | – | deadweight |
+| Viking Sekhmet | – | – | IMO, flag, MMSI, call sign |
+| Viking Sigrun | – | 07002109 | IMO |
+| Viking Sigyn | – | 07002115 | IMO |
+| Viking Sineus | 7823994 | – | confirm Ukrainian flag |
+| Viking Sjofn | – | 07002273 | IMO |
+| Viking Skadi | – | 07001960 | IMO, call sign |
+| Viking Skaga | – | 07002139 | IMO |
+| Viking Skirnir | – | 07002018 | IMO |
+| Viking Sobek | – | – | IMO, flag, MMSI, call sign |
+| Viking Star | 9650418 | – | deadweight |
+| Viking Thoth | – | – | IMO, flag, MMSI, call sign |
+| Viking Tialfi | – | 07002036 | IMO |
+| Viking Tir | – | 07002110 | IMO |
+| Viking Tonle | – | – | IMO, call sign |
+| Viking Tor | – | 07001962 | IMO |
+| Viking Torgil | – | – | IMO, ENI |
+| Viking Truvor | 8707680 | – | call sign: UAXG2 or UAWG2 |
+| Viking Ullur | – | 07002114 | IMO |
+| Viking Vali | – | 07002111 | IMO |
+| Viking Var | – | 07001963 | IMO |
+| Viking Ve | – | 07002015 | IMO |
+| Viking Vela | 9852432 | – | deadweight |
+| Viking Vesta | 9852444 | – | deadweight |
+| Viking Vidar | – | 07002019 | IMO |
+| Viking Vilhjalm | – | 07002034 | IMO |
+| Viking Vili | – | 07002026 | IMO |
+| Viking Yi Dun | 9725433 | – | deadweight |
