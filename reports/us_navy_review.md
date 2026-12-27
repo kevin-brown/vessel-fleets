@@ -22,6 +22,6 @@ The NVR lists 237 ships in commission, and all have a Wikidata item. USS Pueblo 
 - **The list is still far from clean.** `us_navy.csv` has 4,031 rows; this batch removes 210 and adds 7.
 - **17 struck or disposed ships** matched the NVR but it gives no decommissioning, out-of-service or struck date.
 - **Older ships** mostly are not in the NVR, which says ships disposed of before 1987 are largely missing. DANFS is the likely source.
-- `us_navy_stale_candidates.csv`: 1,634 rows still to check, made before the batch.
-- MARAD's Vessel History Database (vesselhistory.marad.dot.gov) may date some auxiliaries. DANFS did not answer from this environment. They are candidates, not confirmed errors.
+- `us_navy_stale_candidates.csv`: 1,634 rows still to check, made before the batch. They are candidates, not confirmed errors.
+- MARAD's Vessel History Database (vesselhistory.marad.dot.gov) may date some auxiliaries. DANFS did not answer from this environment.
 - Service craft and MSC ships in the fleet list were not checked against a current roster.
