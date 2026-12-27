@@ -1,7 +1,0 @@
-CREATE
-LAST|Len|"CNC"
-LAST|Den|"intra-Asia container shipping line of the CMA CGM group"
-LAST|Aen|"CNC Line"
-LAST|P31|Q4830453|S854|"https://www.cmacgm-group.com/en/subsidiaries"|S1476|en:"CMA CGM brands and subsidiaries"|S813|+2026-12-27T00:00:00Z/11
-LAST|P571|+1971-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/subsidiaries"|S1476|en:"CMA CGM brands and subsidiaries"|S813|+2026-12-27T00:00:00Z/11
-LAST|P749|Q1023867|P580|+2007-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/subsidiaries"|S1476|en:"CMA CGM brands and subsidiaries"|S813|+2026-12-27T00:00:00Z/11

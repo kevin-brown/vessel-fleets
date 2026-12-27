@@ -633,3 +633,26 @@ Q5012846|P2261|53.6U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glanc
 +Q2931715|P3437|Q187956|P2234|13830U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454395/cma-cgm-amerigo-vespucci"|S1476|en:"CMA CGM Group fleet: CMA CGM Amerigo Vespucci"|S813|+2026-12-27T00:00:00Z/11
 +Q1593454|P3437|Q187956|P2234|13830U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454400/cma-cgm-corte-real"|S1476|en:"CMA CGM Group fleet: CMA CGM Corte Real"|S813|+2026-12-27T00:00:00Z/11
 +Q5012846|P3437|Q187956|P2234|16022U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454448/cma-cgm-alexander-von-humboldt"|S1476|en:"CMA CGM Group fleet: CMA CGM Alexander von Humboldt"|S813|+2026-12-27T00:00:00Z/11
+-STATEMENT|Q84263988$47045E31-F2EB-4FE2-BF00-9F58DE5BABE5
+Q84263988|P137|Q143172355|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9696084/cma-cgm-fuji"|S1476|en:"CMA CGM Group fleet: CMA CGM Fuji"|S813|+2026-12-27T00:00:00Z/11
+-STATEMENT|Q84263985$57C1C39E-C885-4E58-9782-F9538C2EAB40
+Q84263985|P137|Q143172355|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9696072/cma-cgm-kinabalu"|S1476|en:"CMA CGM Group fleet: CMA CGM Kinabalu"|S813|+2026-12-27T00:00:00Z/11
+-STATEMENT|Q143076114$F8BC73EC-CB15-43E5-AF33-1D42555C39E6
+Q143076114|P137|Q143172355|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9961374/cma-cgm-escurial"|S1476|en:"CMA CGM Group fleet: CMA CGM Escurial"|S813|+2026-12-27T00:00:00Z/11
+-STATEMENT|Q143076198$4FEE1632-6B23-4F8E-BD75-18A1D6E6BD5F
+Q143076198|P137|Q143172355|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9975234/cma-cgm-pointe-du-piton"|S1476|en:"CMA CGM Group fleet: CMA CGM Pointe du Piton"|S813|+2026-12-27T00:00:00Z/11
+-STATEMENT|Q143076207$6A0E3A52-89D0-4D53-9184-635B7B932157
+Q143076207|P137|Q143172355|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9349629/cma-cgm-nantong"|S1476|en:"CMA CGM Group fleet: CMA CGM Nantong"|S813|+2026-12-27T00:00:00Z/11
+-STATEMENT|Q143076105$513DF21E-8F1A-4BE3-8275-39C2F65CAF13
+Q143076105|P137|Q143172355|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1093470/cma-cgm-indian"|S1476|en:"CMA CGM Group fleet: CMA CGM Indian"|S813|+2026-12-27T00:00:00Z/11
+REMOVE_REF_BLOCK|Q106319806|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"
+REMOVE_REF_BLOCK|Q106319806|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9248112/cma-cgm-eiffel"
+Q106319806|P137|Q143172355|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9248112/cma-cgm-eiffel"|S1476|en:"CMA CGM Group fleet: CMA CGM Eiffel"|S813|+2026-12-27T00:00:00Z/11
+-STATEMENT|Q143079150$0C9D83CD-0BE0-4479-B38E-EC6FAE78B463
+Q143079150|P137|Q143172355|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9966776/cma-cgm-fort-diamant"|S1476|en:"CMA CGM Group fleet: CMA CGM Fort Diamant"|S813|+2026-12-27T00:00:00Z/11
+-STATEMENT|Q143079153$32AA89BF-4FD0-4B50-A468-A79BFABCDE1E
+Q143079153|P137|Q143172355|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9966788/cma-cgm-sainte-anne"|S1476|en:"CMA CGM Group fleet: CMA CGM Sainte Anne"|S813|+2026-12-27T00:00:00Z/11
+-STATEMENT|Q84264267$0D9F86FD-EA4B-41F3-8F2F-9423A95D4666
+Q84264267|P137|Q143172355|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9796509/kuo-long"|S1476|en:"CMA CGM Group fleet: Kuo Long"|S813|+2026-12-27T00:00:00Z/11
+-STATEMENT|Q84264270$5EF1D495-D2C8-4D03-A962-7E6D917B2BB7
+Q84264270|P137|Q143172355|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9796511/kuo-lin"|S1476|en:"CMA CGM Group fleet: Kuo Lin"|S813|+2026-12-27T00:00:00Z/11
