@@ -2,11 +2,11 @@
 
 Scope: ships operated by the United States Navy (Q11220). Military Sealift Command and the Coast Guard are separate fleets.
 
-## Batch: `next_quickstatements.txt` (4,820 lines on 1,356 items)
+## Batch: `next_quickstatements.txt` (4,846 lines on 1,363 items)
 
 Lint: 0 errors, 0 warnings. Preview: 0 failing lines. Run the whole file, once.
 
-### 1,093 Navy operator statements ended
+### 1,100 Navy operator statements ended
 
 | Source | Items | What the date means |
 |---|---|---|
@@ -16,6 +16,7 @@ Lint: 0 errors, 0 warnings. Preview: 0 failing lines. Run the whole file, once.
 | Naval Vessel Register, 1 January 1949 | 234 | Month of loss or disposal |
 | NavSource ship pages (T-AGOS) | 10 | Struck or placed out of service |
 | NavSource ship pages (fleet oilers) | 25 | First date it was struck, transferred, returned, sold or lost |
+| NavSource ship pages (LCI) | 7 | Struck, transferred or sold |
 | Ships' Data, July 1929 | 2 | Sold (Hancock) and struck (Sylph) |
 | NavSource ship pages (LSTs) | 443 | First date it was struck, transferred, sold or lost |
 
@@ -56,7 +57,7 @@ The online register lists 237 ships in commission, and all have a Wikidata item.
 
 ## Not settled
 
-- **Still on the list:** `us_navy.csv` has 4,031 rows; this batch ends 1,093 and adds 7.
+- **Still on the list:** `us_navy.csv` has 4,031 rows; this batch ends 1,100 and adds 7.
 - **17 struck or disposed ships** in the online register have no usable date.
 - **SP/ID items left out:** 32 had no single matching row, 6 no full date, 8 were unclear.
 - **Ships' Data 1920 to 1938:** most entries have no number to match, and Navy names are reused too often to match on name alone.
