@@ -9,14 +9,12 @@ Wikidata. This review does not fix that backlog.
 [Batch 92865](https://qs-dev.toolforge.org/batch/92865/): 347 of 347 done. The
 re-pulled data file has 59 ships, down from 204.
 
-**Check against Wikidata: not finished.** Wikidata keeps rate-limiting it.
+**Checked against Wikidata:** all 337 statement lines are there, and the other
+10 of the 347 lines, the CREATE commands, made these items: Hector Q143166270,
+Hercules Q143166271, Hermes Q143166272, Hera Q143166273, Hebe Q143166275, Heros
+Q143166277, Tyr Q143166279, Ran Q143166281, Eir Q143166282, Rödnäbba
+Q143166283.
 
-- So far: 146 of 337 lines (100 of 212 items), all on Wikidata. The other 10
-  of the 347 lines are CREATE commands.
-- The 10 new items exist but their lines are not checked yet: Hector
-  Q143166270, Hercules Q143166271, Hermes Q143166272, Hera Q143166273, Hebe
-  Q143166275, Heros Q143166277, Tyr Q143166279, Ran Q143166281, Eir
-  Q143166282, Rödnäbba Q143166283.
 - There is no batch waiting. The line restoring the Navy as operator on
   Q10513202 (Gotlands långresor) was withdrawn while you investigate, along
   with any change to its class (now "cruiser"). The cruiser itself is Q2594353.
