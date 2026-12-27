@@ -12,12 +12,14 @@ Roster: the fleet table in the [FY2025 annual report](https://ir.viking.com/sec-
 
 ## What `next_quickstatements.txt` does
 
-725 lines. Lint: no errors. Preview: no failing lines, no new problems.
+1475 lines. Lint: no errors. Preview: no failing lines, no new problems.
 
 - Creates 74 items: 73 river ships and Viking Libra.
 - Adds Viking River Cruises as operator to the existing river items that lack it, and Viking Ocean Cruises to Jupiter, Mars, Mira, Neptune, Orion, Saturn, Vela and Venus.
 - Renames items labelled only with an ENI or IMO number.
 - Viking Yi Dun (Q57313095): bought from China Merchants Viking in 2026. Renames it from Zhao Shang Yi Dun, moves the operator to Viking Ocean, and records the flag as Norway, then China (2021 to March 2026), then Norway.
+- Adds facts where an item has none: year built, passenger capacity and owner (annual report and releases); class for Longships and the 930-passenger ocean ships; builder, length, ENI number and MMSI (CruiseMapper); home port for Swiss and some ocean ships.
+- Viking Akun (Q18622946): adds the Russian flag, MMSI 273332470 and call sign UBIK4, and ends the Ukrainian ones.
 - Rhein Symphonie (Q134087215), the former Viking Helvetia: ends Viking's operator statement in 2016.
 
 Current operator or flag changes: only those above, and first-time operators and flags.
@@ -27,6 +29,8 @@ Current operator or flag changes: only those above, and first-time operators and
 - **Russia and Ukraine ships** (Akun, Helgi, Ingvar, Rurik, Sineus, Truvor) are included. The annual report still counts them, though it sells no itineraries on them.
 - **Chartered ships** are filed under Viking River Cruises. Viking calls the Mississippi a separate product from Viking River, but there is no separate operator item in the spider.
 - **River flags** come from CruiseMapper, as I found no official register for them.
+- **Akun's flag:** [VesselFinder](https://www.vesselfinder.com/vessels/details/273332470) shows it under Russia, and CruiseMapper agrees. The Ukrainian call sign and MMSI fit its earlier years as Marshal Koshevoy on the Dnieper. The date of the change is not known, so the old values end with "unknown value".
+- **Owner** is Viking (Q24249643) on every ship except the three charters.
 - **Yi Dun dates:** March 2026 is the rename and reflag. I used it for the operator change too. The 2021 start of the Chinese flag is given to the year.
 - **Spelling:** "Viking Yi Dun" as painted on the ship. The annual report writes "Yidun".
 
@@ -34,9 +38,8 @@ Current operator or flag changes: only those above, and first-time operators and
 
 - **No flag source:** Amun, Antares, Aton, Halogi, Hathor, Ptah, Rota, Sekhmet, Sobek, Thoth, Tonle. They are created or updated without one.
 - **IMO numbers for river ships:** the only full list I found is on Wikipedia, and it repeats numbers across two pairs of ships.
-- **Owners:** not added.
+- **Beam and tonnage for river ships:** CruiseMapper gives 29 m for ships about 11 m wide, and one generic tonnage.
+- **Class society:** the [IACS list](https://iacs.org.uk/membership/vessels-in-class) gives Lloyd's Register for the ocean ships and DNV for the expedition ships, but Wikidata has no property for it. River ships are not listed.
 - **Viking Lif** (Q105815333) carries IMO 1212480, which differs from Wikipedia's 8339835. Unchanged.
 
-## Open question
-
-- **Viking Akun** (IMO 8707707, Q18622946): Wikidata says Ukraine, without a reference. CruiseMapper says Russia. Could you send a screenshot of the flag history from [Equasis](https://www.equasis.org)? Nothing in the batch changes it.
+No open questions.
