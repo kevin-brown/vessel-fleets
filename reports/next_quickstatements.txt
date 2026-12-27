@@ -729,3 +729,72 @@ Q84262279|P3437|Q187956|P2234|10642U488021|S854|"https://www.cmacgm-group.com/en
 -STATEMENT|Q84262279$D877AB63-0F90-44A9-B901-EB97DDC87B30
 -STATEMENT|Q84262279$DA4ACF39-6F80-4536-AB8E-1FC3A59701C0
 -STATEMENT|Q84262279$DF3CDC3F-FE66-4B1A-81B9-F2C72B6B292F
+Q83631877|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9601302/apl-paris"|S1476|en:"CMA CGM Group fleet: APL Paris"|S813|+2026-12-27T00:00:00Z/11
+Q83631877|P8047|Q334|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9601302/apl-paris"|S1476|en:"CMA CGM Group fleet: APL Paris"|S813|+2026-12-27T00:00:00Z/11
+Q83631877|P176|Q497860|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9601302/apl-paris"|S1476|en:"CMA CGM Group fleet: APL Paris"|S813|+2026-12-27T00:00:00Z/11
+Q83631877|P2317|"9V9403"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9601302/apl-paris"|S1476|en:"CMA CGM Group fleet: APL Paris"|S813|+2026-12-27T00:00:00Z/11
+Q83631877|P729|+2012-11-05T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9601302/apl-paris"|S1476|en:"CMA CGM Group fleet: APL Paris"|S813|+2026-12-27T00:00:00Z/11
+Q83631877|P1093|128929|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9601302/apl-paris"|S1476|en:"CMA CGM Group fleet: APL Paris"|S813|+2026-12-27T00:00:00Z/11
+Q83631877|P2790|72397|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9601302/apl-paris"|S1476|en:"CMA CGM Group fleet: APL Paris"|S813|+2026-12-27T00:00:00Z/11
+Q83631877|P4519|135432U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9601302/apl-paris"|S1476|en:"CMA CGM Group fleet: APL Paris"|S813|+2026-12-27T00:00:00Z/11
+Q83631877|P2262|15.81U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9601302/apl-paris"|S1476|en:"CMA CGM Group fleet: APL Paris"|S813|+2026-12-27T00:00:00Z/11
+Q83631877|P2043|347U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9601302/apl-paris"|S1476|en:"CMA CGM Group fleet: APL Paris"|S813|+2026-12-27T00:00:00Z/11
+Q83631877|P2261|45.2U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9601302/apl-paris"|S1476|en:"CMA CGM Group fleet: APL Paris"|S813|+2026-12-27T00:00:00Z/11
+Q83631877|P3437|Q187956|P2234|10642U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9601302/apl-paris"|S1476|en:"CMA CGM Group fleet: APL Paris"|S813|+2026-12-27T00:00:00Z/11
+Q84262774|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9601314/apl-dublin"|S1476|en:"CMA CGM Group fleet: APL Dublin"|S813|+2026-12-27T00:00:00Z/11
+Q84262774|P8047|Q334|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9601314/apl-dublin"|S1476|en:"CMA CGM Group fleet: APL Dublin"|S813|+2026-12-27T00:00:00Z/11
+Q84262774|P176|Q497860|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9601314/apl-dublin"|S1476|en:"CMA CGM Group fleet: APL Dublin"|S813|+2026-12-27T00:00:00Z/11
+Q84262774|P2317|"9V9404"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9601314/apl-dublin"|S1476|en:"CMA CGM Group fleet: APL Dublin"|S813|+2026-12-27T00:00:00Z/11
+Q84262774|P729|+2012-12-21T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9601314/apl-dublin"|S1476|en:"CMA CGM Group fleet: APL Dublin"|S813|+2026-12-27T00:00:00Z/11
+Q84262774|P1093|128929|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9601314/apl-dublin"|S1476|en:"CMA CGM Group fleet: APL Dublin"|S813|+2026-12-27T00:00:00Z/11
+Q84262774|P2790|72397|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9601314/apl-dublin"|S1476|en:"CMA CGM Group fleet: APL Dublin"|S813|+2026-12-27T00:00:00Z/11
+Q84262774|P4519|135694U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9601314/apl-dublin"|S1476|en:"CMA CGM Group fleet: APL Dublin"|S813|+2026-12-27T00:00:00Z/11
+Q84262774|P2262|15.81U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9601314/apl-dublin"|S1476|en:"CMA CGM Group fleet: APL Dublin"|S813|+2026-12-27T00:00:00Z/11
+Q84262774|P2043|347U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9601314/apl-dublin"|S1476|en:"CMA CGM Group fleet: APL Dublin"|S813|+2026-12-27T00:00:00Z/11
+Q84262774|P2261|45.2U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9601314/apl-dublin"|S1476|en:"CMA CGM Group fleet: APL Dublin"|S813|+2026-12-27T00:00:00Z/11
+Q84262774|P3437|Q187956|P2234|10642U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9601314/apl-dublin"|S1476|en:"CMA CGM Group fleet: APL Dublin"|S813|+2026-12-27T00:00:00Z/11
+Q83493216|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631955/apl-temasek"|S1476|en:"CMA CGM Group fleet: APL Temasek"|S813|+2026-12-27T00:00:00Z/11
+Q83493216|P8047|Q334|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631955/apl-temasek"|S1476|en:"CMA CGM Group fleet: APL Temasek"|S813|+2026-12-27T00:00:00Z/11
+Q83493216|P176|Q489251|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631955/apl-temasek"|S1476|en:"CMA CGM Group fleet: APL Temasek"|S813|+2026-12-27T00:00:00Z/11
+Q83493216|P2317|"S6LT9"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631955/apl-temasek"|S1476|en:"CMA CGM Group fleet: APL Temasek"|S813|+2026-12-27T00:00:00Z/11
+Q83493216|P729|+2013-03-13T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631955/apl-temasek"|S1476|en:"CMA CGM Group fleet: APL Temasek"|S813|+2026-12-27T00:00:00Z/11
+Q83493216|P1093|169423|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631955/apl-temasek"|S1476|en:"CMA CGM Group fleet: APL Temasek"|S813|+2026-12-27T00:00:00Z/11
+Q83493216|P2790|76852|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631955/apl-temasek"|S1476|en:"CMA CGM Group fleet: APL Temasek"|S813|+2026-12-27T00:00:00Z/11
+Q83493216|P4519|176515U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631955/apl-temasek"|S1476|en:"CMA CGM Group fleet: APL Temasek"|S813|+2026-12-27T00:00:00Z/11
+Q83493216|P2262|16U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631955/apl-temasek"|S1476|en:"CMA CGM Group fleet: APL Temasek"|S813|+2026-12-27T00:00:00Z/11
+Q83493216|P2043|397.88U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631955/apl-temasek"|S1476|en:"CMA CGM Group fleet: APL Temasek"|S813|+2026-12-27T00:00:00Z/11
+Q83493216|P2261|51U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631955/apl-temasek"|S1476|en:"CMA CGM Group fleet: APL Temasek"|S813|+2026-12-27T00:00:00Z/11
+Q83493216|P3437|Q187956|P2234|17292U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631955/apl-temasek"|S1476|en:"CMA CGM Group fleet: APL Temasek"|S813|+2026-12-27T00:00:00Z/11
+Q29378806|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631979/apl-raffles"|S1476|en:"CMA CGM Group fleet: APL Raffles"|S813|+2026-12-27T00:00:00Z/11
+Q29378806|P8047|Q334|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631979/apl-raffles"|S1476|en:"CMA CGM Group fleet: APL Raffles"|S813|+2026-12-27T00:00:00Z/11
+Q29378806|P176|Q489251|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631979/apl-raffles"|S1476|en:"CMA CGM Group fleet: APL Raffles"|S813|+2026-12-27T00:00:00Z/11
+Q29378806|P2317|"9V5388"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631979/apl-raffles"|S1476|en:"CMA CGM Group fleet: APL Raffles"|S813|+2026-12-27T00:00:00Z/11
+Q29378806|P729|+2013-05-20T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631979/apl-raffles"|S1476|en:"CMA CGM Group fleet: APL Raffles"|S813|+2026-12-27T00:00:00Z/11
+Q29378806|P1093|169423|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631979/apl-raffles"|S1476|en:"CMA CGM Group fleet: APL Raffles"|S813|+2026-12-27T00:00:00Z/11
+Q29378806|P2790|76852|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631979/apl-raffles"|S1476|en:"CMA CGM Group fleet: APL Raffles"|S813|+2026-12-27T00:00:00Z/11
+Q29378806|P4519|176752U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631979/apl-raffles"|S1476|en:"CMA CGM Group fleet: APL Raffles"|S813|+2026-12-27T00:00:00Z/11
+Q29378806|P2262|16U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631979/apl-raffles"|S1476|en:"CMA CGM Group fleet: APL Raffles"|S813|+2026-12-27T00:00:00Z/11
+Q29378806|P2043|397.88U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631979/apl-raffles"|S1476|en:"CMA CGM Group fleet: APL Raffles"|S813|+2026-12-27T00:00:00Z/11
+Q29378806|P2261|51U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631979/apl-raffles"|S1476|en:"CMA CGM Group fleet: APL Raffles"|S813|+2026-12-27T00:00:00Z/11
+Q29378806|P3437|Q187956|P2234|17292U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631979/apl-raffles"|S1476|en:"CMA CGM Group fleet: APL Raffles"|S813|+2026-12-27T00:00:00Z/11
+Q52380526|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631981/apl-changi"|S1476|en:"CMA CGM Group fleet: APL Changi"|S813|+2026-12-27T00:00:00Z/11
+Q52380526|P8047|Q334|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631981/apl-changi"|S1476|en:"CMA CGM Group fleet: APL Changi"|S813|+2026-12-27T00:00:00Z/11
+Q52380526|P176|Q489251|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631981/apl-changi"|S1476|en:"CMA CGM Group fleet: APL Changi"|S813|+2026-12-27T00:00:00Z/11
+Q52380526|P2317|"S6LT7"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631981/apl-changi"|S1476|en:"CMA CGM Group fleet: APL Changi"|S813|+2026-12-27T00:00:00Z/11
+Q52380526|P729|+2013-06-26T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631981/apl-changi"|S1476|en:"CMA CGM Group fleet: APL Changi"|S813|+2026-12-27T00:00:00Z/11
+Q52380526|P1093|169423|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631981/apl-changi"|S1476|en:"CMA CGM Group fleet: APL Changi"|S813|+2026-12-27T00:00:00Z/11
+Q52380526|P2790|76852|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631981/apl-changi"|S1476|en:"CMA CGM Group fleet: APL Changi"|S813|+2026-12-27T00:00:00Z/11
+Q52380526|P4519|176775U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631981/apl-changi"|S1476|en:"CMA CGM Group fleet: APL Changi"|S813|+2026-12-27T00:00:00Z/11
+Q52380526|P2262|16U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631981/apl-changi"|S1476|en:"CMA CGM Group fleet: APL Changi"|S813|+2026-12-27T00:00:00Z/11
+Q52380526|P2043|397.88U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631981/apl-changi"|S1476|en:"CMA CGM Group fleet: APL Changi"|S813|+2026-12-27T00:00:00Z/11
+Q52380526|P2261|51U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631981/apl-changi"|S1476|en:"CMA CGM Group fleet: APL Changi"|S813|+2026-12-27T00:00:00Z/11
+Q52380526|P3437|Q187956|P2234|17292U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631981/apl-changi"|S1476|en:"CMA CGM Group fleet: APL Changi"|S813|+2026-12-27T00:00:00Z/11
+-STATEMENT|Q83631877$7A28CC45-8BD2-430A-990F-3F76AD33428A
+-STATEMENT|Q84262774$1F61A40B-B9FB-46FD-B61E-B8A99B78C5DA
+-STATEMENT|Q84262774$5D55C6C9-2A37-45E4-BBDB-A44154839EB7
+-STATEMENT|Q84262774$B26A72D4-472F-48B1-BB4B-2F9F2A22C818
+-STATEMENT|Q83493216$FA9A32A3-EC98-4942-AF09-6AA2731EBF73
+-STATEMENT|Q29378806$6D6C72CC-FDAB-4608-B4F8-49081683C53A
+-STATEMENT|Q29378806$b05b21aa-4148-7d42-572b-df8a79714f53
+-STATEMENT|Q29378806$BE34AE2D-CCCF-4736-BCD6-96E0DEF75305
+-STATEMENT|Q52380526$01F261C1-A705-49AB-A030-427330C98A77
