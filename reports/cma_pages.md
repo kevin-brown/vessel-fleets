@@ -23,20 +23,13 @@ Their pages have been read; these gaps need another source.
 
 | Ship | IMO | Missing |
 |---|---|---|
-| [CMA CGM Fort Bourbon](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9966752/cma-cgm-fort-bourbon) | 9966752 | TEU |
-| [CMA CGM Fort James](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9966764/cma-cgm-fort-james) | 9966764 | TEU |
 | [CMA CGM Helium](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996721/cma-cgm-helium) | 9996721 | TEU |
-| [CMA CGM Innovation](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9951525/cma-cgm-innovation) | 9951525 | TEU |
 | [CMA CGM Iron](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996678/cma-cgm-iron) | 9996678 | TEU |
 | [CMA CGM Krypton](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996733/cma-cgm-krypton) | 9996733 | TEU |
-| [CMA CGM Platinum](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996707/cma-cgm-platinum) | 9996707 | TEU |
-| [President JQ Adams](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938327/president-jq-adams) | 9938327 | TEU |
-| [President Reagan](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938341/president-reagan) | 9938341 | TEU |
 | [APL Cairo](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234109/apl-cairo) | 9234109 | TEU |
 | [APL Islander](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9360142/apl-islander) | 9360142 | TEU |
 | [APL Oceania](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436070/apl-oceania) | 9436070 | TEU |
 | [APL Pusan](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234123/apl-pusan) | 9234123 | TEU |
-| [APL Singapura](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632002/apl-singapura) | 9632002 | TEU |
 | [CMA CGM Agatha](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9763722/cma-cgm-agatha) | 9763722 | TEU |
 | [CMA CGM Alexandria](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9306483/cma-cgm-alexandria) | 9306483 | TEU |
 | [CMA CGM Aliaga](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9323039/cma-cgm-aliaga) | 9323039 | TEU |
@@ -46,7 +39,6 @@ Their pages have been read; these gaps need another source.
 | [CMA CGM Aristote](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9360154/cma-cgm-aristote) | 9360154 | TEU |
 | [CMA CGM Asini](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9224518/cma-cgm-asini) | 9224518 | TEU |
 | [CMA CGM Balboa](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9344655/cma-cgm-balboa) | 9344655 | TEU |
-| [CMA CGM Butterfly](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9365790/cma-cgm-butterfly) | 9365790 | TEU |
 | [CMA CGM Caimep](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9431757/cma-cgm-caimep) | 9431757 | TEU |
 | [CMA CGM Callao](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9395068/cma-cgm-callao) | 9395068 | TEU |
 | [CMA CGM Canarias](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9331191/cma-cgm-canarias) | 9331191 | TEU |
@@ -59,10 +51,8 @@ Their pages have been read; these gaps need another source.
 | [CMA CGM Davao](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9347293/cma-cgm-davao) | 9347293 | TEU |
 | [CMA CGM Debussy](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9445576/cma-cgm-debussy) | 9445576 | TEU |
 | [CMA CGM Diamond](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9405033/cma-cgm-diamond) | 9405033 | TEU |
-| [CMA CGM Dutch Harbor](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9389409/cma-cgm-dutch-harbor) | 9389409 | TEU |
 | [CMA CGM Fidelio](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9299642/cma-cgm-fidelio) | 9299642 | TEU |
 | [CMA CGM Flora](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9389394/cma-cgm-flora) | 9389394 | TEU |
-| [CMA CGM Francoise Sagan](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9356696/cma-cgm-francoise-sagan) | 9356696 | TEU |
 | [CMA CGM Fuzhou](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9596313/cma-cgm-fuzhou) | 9596313 | TEU |
 | [CMA CGM George Sand](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9332884/cma-cgm-george-sand) | 9332884 | TEU |
 | [CMA CGM Guarani](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234135/cma-cgm-guarani) | 9234135 | TEU |
@@ -112,5 +102,3 @@ Their pages have been read; these gaps need another source.
 | [CMA CGM Ventania](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9376907/cma-cgm-ventania) | 9376907 | TEU |
 | [CMA CGM Veracruz](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9418377/cma-cgm-veracruz) | 9418377 | TEU |
 | [CMA CGM Vila Do Conde](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9434929/cma-cgm-vila-do-conde) | 9434929 | TEU |
-| [CNC Mercury](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9760603/cnc-mercury) | 9760603 | TEU |
-| [Edison](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9463011/edison) | 9463011 | TEU |
