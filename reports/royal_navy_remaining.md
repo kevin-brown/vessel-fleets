@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 727
+- **No end date:** 726
 - **A date but no source:** 3
 
 Current as of 27 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -15,7 +15,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 
 ## No end date
 
-### Before 1700 (12)
+### Before 1700 (11)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -25,7 +25,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | Golden Hind | [Q546198](https://www.wikidata.org/wiki/Q546198) | 1577 galleon, flagship of Francis Drake's circumnavigation | [article](https://en.wikipedia.org/wiki/Golden_Hind) |
 | Lyon's Whelp | [Q6709608](https://www.wikidata.org/wiki/Q6709608) | 1628 full-rigged pinnace | [article](https://en.wikipedia.org/wiki/Lyon%27s_Whelp) |
 | HMS Fanfan | [Q111944484](https://www.wikidata.org/wiki/Q111944484) | 1666 ketch | [article](https://en.wikipedia.org/wiki/HMS_Fanfan_%281666%29) |
-| HMS Schiedam | [Q28163890](https://www.wikidata.org/wiki/Q28163890) | 1680s fluyt | [article](https://en.wikipedia.org/wiki/HMS_Schiedam) |
 | HMS Falcon | [Q111938483](https://www.wikidata.org/wiki/Q111938483) | 1694 Maidstone Group sixth-rate frigate | [article](https://en.wikipedia.org/wiki/HMS_Falcon_%281694%29) |
 | HMS Terror | [Q130621647](https://www.wikidata.org/wiki/Q130621647) | 1694 Serpent-class bomb vessel |  |
 | HMS Comet | [Q130621674](https://www.wikidata.org/wiki/Q130621674) | 1695 Serpent-class bomb vessel |  |
