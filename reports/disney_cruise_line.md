@@ -3,9 +3,8 @@
 ## Still to do
 Merge Q83565106 into Q198957 (Disney Wonder). Both carry IMO 9126819.
 
-## Owner batch 92856 (9 of 10 lines applied)
-- The Walt Disney Company is now owner on all 8 delivered ships. Source for the six added or referenced: Disney's fiscal 2024 annual report.
-- Magic still also lists Disney Cruise Line as owner: QuickStatements rejected the lowercase statement ID. next_quickstatements.txt holds the replacement line, which removes it by value.
+## Owner (batch 92856 and one manual removal, verified)
+- The Walt Disney Company is the only current owner on all 8 delivered ships. Source for the six added or referenced: Disney's fiscal 2024 annual report.
 
 ## Result
 - All 8 delivered ships are on Wikidata and in the CSV, with Disney Cruise Line as operator and the Bahamas as flag. None is missing.
