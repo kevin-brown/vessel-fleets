@@ -3,11 +3,9 @@
 ## Still to do
 Merge Q83565106 into Q198957 (Disney Wonder). Both carry IMO 9126819.
 
-## Owner batch (next_quickstatements.txt, not yet run)
-- Magic, Wonder, Dream and Fantasy: owner changes from Disney Cruise Line to The Walt Disney Company. The old statements cited Wikipedia at most.
-- Wish and Treasure: references the existing owner. Source for all six: Disney's fiscal 2024 annual report.
-- Destiny and Adventure already have the right owner; that report predates their delivery, so it was not cited for them.
-- Believe keeps its owner and gets no operator until delivery. Disney Imagination belongs to Oriental Land.
+## Owner batch 92856 (9 of 10 lines applied)
+- The Walt Disney Company is now owner on all 8 delivered ships. Source for the six added or referenced: Disney's fiscal 2024 annual report.
+- Magic still also lists Disney Cruise Line as owner: QuickStatements rejected the lowercase statement ID. next_quickstatements.txt holds the replacement line, which removes it by value.
 
 ## Result
 - All 8 delivered ships are on Wikidata and in the CSV, with Disney Cruise Line as operator and the Bahamas as flag. None is missing.

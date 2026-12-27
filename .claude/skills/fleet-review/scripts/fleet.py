@@ -294,8 +294,8 @@ def parse_line(tokens):
     head = tokens[0]
     if head == "CREATE" and len(tokens) == 1:
         return {"op": "create"}
-    if head == "-STATEMENT" and len(tokens) == 2 and re.fullmatch(r"[Qq]\d+\$[0-9A-Fa-f-]{36}", tokens[1]):
-        return {"op": "delete", "item": tokens[1].split("$")[0].upper(), "sid": tokens[1]}
+    if head == "-STATEMENT" and len(tokens) == 2 and re.fullmatch(r"Q\d+\$[0-9A-Fa-f-]{36}", tokens[1]):
+        return {"op": "delete", "item": tokens[1].split("$")[0], "sid": tokens[1]}
     if head == "REMOVE_QUAL" and len(tokens) == 6:
         return {"op": "unqualify", "item": tokens[1], "prop": tokens[2],
                 "value": from_token(tokens[3]), "qual": (tokens[4], from_token(tokens[5]))}
