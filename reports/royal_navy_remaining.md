@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 615
+- **No end date:** 612
 - **A date but no source:** 3
 
 Current as of 27 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -29,7 +29,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Comet | [Q130621674](https://www.wikidata.org/wiki/Q130621674) | 1695 Serpent-class bomb vessel |  |
 | HMS Dreadful | [Q130621689](https://www.wikidata.org/wiki/Q130621689) | 1695 Serpent-class bomb vessel |  |
 
-### 1700s (111)
+### 1700s (109)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -84,7 +84,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Flora | [Q7486359](https://www.wikidata.org/wiki/Q7486359) | 1761 fifth-rate frigate |  |
 | HMS Nautilus | [Q131382116](https://www.wikidata.org/wiki/Q131382116) | 1762 sloop-of-war |  |
 | HMS Vulture | [Q131382124](https://www.wikidata.org/wiki/Q131382124) | 1763 Swift-class sloop-of-war |  |
-| HMS Allegiance | [Q30598796](https://www.wikidata.org/wiki/Q30598796) | 1770s sloop-of-war | [article](https://en.wikipedia.org/wiki/HMS_Allegiance) |
 | HMS Maria | [Q109967480](https://www.wikidata.org/wiki/Q109967480) | 1770s schooner | [article](https://en.wikipedia.org/wiki/HMS_Maria_%281776%29) |
 | HMS Falcon | [Q131382152](https://www.wikidata.org/wiki/Q131382152) | 1771 Swallow-class sloop-of-war |  |
 | HMS Sphinx | [Q122151343](https://www.wikidata.org/wiki/Q122151343) | 1775 Sphinx-class post ship |  |
@@ -98,7 +97,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Bonetta | [Q131382250](https://www.wikidata.org/wiki/Q131382250) | 1779 Swan-class sloop-of-war |  |
 | HMS Lively | [Q131386956](https://www.wikidata.org/wiki/Q131386956) | 1779 sloop-of-war |  |
 | HMS Thorn | [Q131382248](https://www.wikidata.org/wiki/Q131382248) | 1779 Swan-class sloop-of-war |  |
-| HMS Shelanagig | [Q5634316](https://www.wikidata.org/wiki/Q5634316) | 1780 sloop | [article](https://en.wikipedia.org/wiki/HMS_Shelanagig) |
 | HMS Termagant | [Q131386856](https://www.wikidata.org/wiki/Q131386856) | 1780 corvette |  |
 | HMS Endeavour | [Q18160265](https://www.wikidata.org/wiki/Q18160265) | 1781 schooner | [article](https://en.wikipedia.org/wiki/HMS_Endeavour_%281781%29) |
 | HMS Myrmidon | [Q131379198](https://www.wikidata.org/wiki/Q131379198) | 1781 sixth-rate frigate |  |
@@ -145,7 +143,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Teazer | [Q5634579](https://www.wikidata.org/wiki/Q5634579) | 1798 schooner | [article](https://en.wikipedia.org/wiki/HMS_Teazer_%281798%29) |
 | HMS Victor | [Q131400238](https://www.wikidata.org/wiki/Q131400238) | 1798 Snake-class ship-sloop |  |
 
-### 1800 to 1859 (128)
+### 1800 to 1859 (127)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -175,7 +173,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Martial | [Q131368248](https://www.wikidata.org/wiki/Q131368248) | 1805 Confounder-class gun-brig |  |
 | HMS Rebuff | [Q131368583](https://www.wikidata.org/wiki/Q131368583) | 1805 Confounder-class gun-brig |  |
 | HMS Resistance | [Q130609442](https://www.wikidata.org/wiki/Q130609442) | 1805 Lively-class fifth-rate frigate |  |
-| HMS Laura | [Q5633072](https://www.wikidata.org/wiki/Q5633072) | 1806 Adonis-class schooner | [article](https://en.wikipedia.org/wiki/HMS_Laura_%281806%29) |
 | HMS Laurel | [Q122147654](https://www.wikidata.org/wiki/Q122147654) | 1806 Laurel-class post ship |  |
 | HMS Cadmus | [Q130604236](https://www.wikidata.org/wiki/Q130604236) | 1808 Cherokee-class brig-sloop |  |
 | HMS Helicon | [Q130604247](https://www.wikidata.org/wiki/Q130604247) | 1808 Cherokee-class brig-sloop |  |
