@@ -78,10 +78,6 @@ Delfinen and Nordkaparen (items give no year).
 - **Retired modern ships** (for example the corvettes Göteborg and Kalmar, and the
   missile boats Halmstad and Luleå): same reason.
 - **HMS Luleå (Q139851349)** is a frigate still being built, but is listed.
-- **HMS Loke (A344, Q60970021)** looks to be in service but has no operator. The
-  official page Wikipedia cites is gone.
-- **Tugs Hector and Hercules** appear to have no item (Hector: searched by name and
-  IMO 9744867). No official source read, so none created.
 - **Completeness.** I did not build a full roster of current ships. The Armed
   Forces' materiel pages no longer show per-ship text.
 
