@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 595
+- **No end date:** 594
 - **A date but no source:** 3
 
 Current as of 27 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -531,7 +531,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | SS Empire Cedric | [Q7393598](https://www.wikidata.org/wiki/Q7393598) | 1945 LST(3)-class tank landing ship | [article](https://en.wikipedia.org/wiki/SS_Empire_Cedric) |
 | SS Empire Celtic | [Q7393601](https://www.wikidata.org/wiki/Q7393601) | 1945 LST(3)-class tank landing ship | [article](https://en.wikipedia.org/wiki/SS_Empire_Celtic) |
 
-### After 1945 (13)
+### After 1945 (12)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -547,7 +547,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Rennington | [Q98966029](https://www.wikidata.org/wiki/Q98966029) | 1958 Ton-class minesweeper |  |
 | HMS Tenacity | [Q28935976](https://www.wikidata.org/wiki/Q28935976) | 1969 patrol vessel |  |
 | HMS Cutlass | [Q130614152](https://www.wikidata.org/wiki/Q130614152) | 1970 Scimitar-class fast training boat |  |
-| LÉ Orla | [Q2091364](https://www.wikidata.org/wiki/Q2091364) | 1985 Peacock-class corvette | [article](https://en.wikipedia.org/wiki/L%C3%89_Orla) |
 
 ### Year not in the description (91)
 
