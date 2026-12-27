@@ -9,3 +9,21 @@ Q10515277|P137|Q1141396|S854|"https://www.navalnews.com/?p=15986"|S1476|en:"FMV 
 Q10514997|P730|+2004-12-00T00:00:00Z/10|S854|"https://www.sjohistoriska.se/utforska/fartyg-kulturmiljoer/k-markning-av-fartyg/lista-pa-k-markta-fartyg/m-20"|S1476|sv:"M 20"|S813|+2026-12-27T00:00:00Z/11
 Q10514999|P730|+2007-00-00T00:00:00Z/9|S854|"https://www.sjohistoriska.se/utforska/fartyg-kulturmiljoer/k-markning-av-fartyg/lista-pa-k-markta-fartyg/m-22"|S1476|sv:"M 22"|S813|+2026-12-27T00:00:00Z/11
 Q31357|P730|+1564-00-00T00:00:00Z/9|S854|"https://threedecks.org/index.php?display_type=show_ship&id=17056"|S1476|en:"Mars (53) 1563-1564"|S813|+2026-12-27T00:00:00Z/11
+Q10402044|P730|+1825-00-00T00:00:00Z/9|S854|"https://threedecks.org/index.php?display_type=show_ship&id=17503"|S1476|en:"af Chapman (40) 1803-1825"|S813|+2026-12-27T00:00:00Z/11
+Q10484265|P730|+1790-00-00T00:00:00Z/9|S854|"https://threedecks.org/index.php?display_type=show_ship&id=10887"|S1476|en:"Enigheten (70) 1732-1790"|S813|+2026-12-27T00:00:00Z/11
+Q10500678|P730|+1864-00-00T00:00:00Z/9|S854|"https://threedecks.org/index.php?display_type=show_ship&id=10982"|S1476|en:"Fäderneslandet (62) 1783-1864"|S813|+2026-12-27T00:00:00Z/11
+Q10513263|P730|+1818-00-00T00:00:00Z/9|S854|"https://threedecks.org/index.php?display_type=show_ship&id=18704"|S1476|en:"Jarramas (34) 1759-1818"|S813|+2026-12-27T00:00:00Z/11
+Q10519259|P730|+1790-00-00T00:00:00Z/9|S854|"https://threedecks.org/index.php?display_type=show_ship&id=10980"|S1476|en:"Hedvig Elisabet Charlotta (62) 1781-1790"|S813|+2026-12-27T00:00:00Z/11
+Q10638820|P730|+1825-00-00T00:00:00Z/9|S854|"https://threedecks.org/index.php?display_type=show_ship&id=10977"|S1476|en:"Prins Fredrik Adolf (64) 1774-1825"|S813|+2026-12-27T00:00:00Z/11
+Q10638822|P730|+1712-00-00T00:00:00Z/9|S854|"https://threedecks.org/index.php?display_type=show_ship&id=10953"|S1476|en:"Prins Fredrik Wilhelm (50) 1702-1712"|S813|+2026-12-27T00:00:00Z/11
+Q10638828|P730|+1790-00-00T00:00:00Z/9|S854|"https://threedecks.org/index.php?display_type=show_ship&id=10975"|S1476|en:"Prins Karl (68) 1758-1790"|S813|+2026-12-27T00:00:00Z/11
+Q10688594|P730|+1715-00-00T00:00:00Z/9|S854|"https://threedecks.org/index.php?display_type=show_ship&id=10939"|S1476|en:"Södermanland (52) 1693-1715"|S813|+2026-12-27T00:00:00Z/11
+Q1374871|P730|+1676-00-00T00:00:00Z/9|S854|"https://threedecks.org/index.php?display_type=show_ship&id=10840"|S1476|en:"Svärdet (94) 1662-1676"|S813|+2026-12-27T00:00:00Z/11
+Q1621244|P730|+1715-00-00T00:00:00Z/9|S854|"https://threedecks.org/index.php?display_type=show_ship&id=10855"|S1476|en:"Drottning Ulrika Eleonora ➡ 1694 Wenden ➡ 1694 Prinsessan Hedvig Sofia (84) 1692-1715"|S813|+2026-12-27T00:00:00Z/11
+Q4040142|P730|+1726-00-00T00:00:00Z/9|S854|"https://threedecks.org/index.php?display_type=show_ship&id=10934"|S1476|en:"Livland (56) 1682-1726"|S813|+2026-12-27T00:00:00Z/11
+Q4040267|P730|+1754-00-00T00:00:00Z/9|S854|"https://threedecks.org/index.php?display_type=show_ship&id=10957"|S1476|en:"Verden (52) 1706-1754"|S813|+2026-12-27T00:00:00Z/11
+Q4040270|P730|+1719-00-00T00:00:00Z/9|S854|"https://threedecks.org/index.php?display_type=show_ship&id=10930"|S1476|en:"Wachtmeister (56) 1681-1719"|S813|+2026-12-27T00:00:00Z/11
+Q4040278|P730|+1718-00-00T00:00:00Z/9|S854|"https://threedecks.org/index.php?display_type=show_ship&id=10933"|S1476|en:"Ösel (56) 1683-1718"|S813|+2026-12-27T00:00:00Z/11
+Q7654972|P730|+1789-00-00T00:00:00Z/9|S854|"https://threedecks.org/index.php?display_type=show_ship&id=7976"|S1476|en:"Venus (40) 1783-1789"|S813|+2026-12-27T00:00:00Z/11
+Q31888853|P730|+1717-00-00T00:00:00Z/9|S854|"https://threedecks.org/index.php?display_type=show_ship&id=18671"|S1476|en:"Illerim (34) 1716-1717"|S813|+2026-12-27T00:00:00Z/11
+Q10604278|P730|+1717-00-00T00:00:00Z/9|S854|"https://threedecks.org/index.php?display_type=show_ship&id=10960"|S1476|en:"Riga (54) 1708-1717"|S813|+2026-12-27T00:00:00Z/11

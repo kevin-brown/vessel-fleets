@@ -19,6 +19,20 @@ Wikidata. This review does not fix that backlog.
 - **Mars (1563)**: adds retirement, 1564, from the Three Decks search list you
   saved (sunk in action).
 
+- **18 more sailing ships**: retirement years from your Three Decks pages
+  (all 20), matched on name and year built. Years only.
+
+## Sailing ships left out
+
+- **Sources disagree** (Swedish Wikipedia, a lead only, against Three Decks):
+  Tapperheten 1785 (sold 1826 or 1825), Estland (1732 or 1733), Halland (1722 or
+  1737), Skåne 1683 (1690 or 1691), Äran (1880 or 1839), Eugenie (1888 or 1871),
+  af Chapman 1830 (1884 or 1854), Göta, Illerim 1754, Ulla Fersen.
+- **Rebuilt, so unclear whether one item covers both lives**: Konung Adolf
+  Fredrik, Stockholm 1708, Skåne 1697, Westmanland, Jarramas 1716.
+- **No end date in Three Decks** ("last known"): Gotland 1682, Lodbrok,
+  Cronhielm.
+
 ## Not fixed
 
 - **Old ships still listed.** I found no source I could cite for when they left
@@ -36,6 +50,5 @@ Wikidata. This review does not fix that backlog.
 
 ## To help
 
-Save pages 6 to 20 of your Three Decks search (Swedish ships) and upload them.
-Pages 2 to 5 are ordered by the year the navy got each ship and reach 1609.
-Most of the sailing ships on the list date from about 1670 or later.
+For any ship under "Sailing ships left out", open its Three Decks page and save
+it. The page may say what the list does not.
