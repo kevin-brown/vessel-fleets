@@ -2,11 +2,11 @@
 
 Scope: ships operated by the United States Navy (Q11220). Military Sealift Command and the Coast Guard are separate fleets.
 
-## Batch: `next_quickstatements.txt` (4,747 lines on 1,320 items)
+## Batch: `next_quickstatements.txt` (4,779 lines on 1,329 items)
 
 Lint: 0 errors, 0 warnings. Preview: 0 failing lines. Run the whole file, once.
 
-### 1,058 Navy operator statements ended
+### 1,068 Navy operator statements ended
 
 | Source | Items | What the date means |
 |---|---|---|
@@ -14,17 +14,18 @@ Lint: 0 errors, 0 warnings. Preview: 0 failing lines. Run the whole file, once.
 | Naval Vessel Register (online) | 148 | Struck date, so "no later than" |
 | Shipscribe SP & ID tables | 169 | Sold, returned, lost or transferred; can be after leaving commission |
 | Naval Vessel Register, 1 January 1949 | 234 | Month of loss or disposal |
+| NavSource ship pages (T-AGOS) | 10 | Struck or placed out of service |
 | Ships' Data, July 1929 | 2 | Sold (Hancock) and struck (Sylph) |
 | NavSource ship pages (LSTs) | 443 | First date it was struck, transferred, sold or lost |
 
 ### Other statements
 
 - **855 start dates** on the Navy operator statement: acquisition (tables, yacht list) or commissioning (register, NavSource).
-- **667 service entry dates** and **437 retirement dates**.
+- **667 service entry dates** and **445 retirement dates**.
 - **543 launch dates** and **422 keel dates**, as significant events. Launch years from the tables do not fill the spider's `year_built`.
 - **82 losses**, as "shipwrecking" events.
-- **21 later operators** (Coast Guard, Army, Coast and Geodetic Survey and others), with an unknown end date. That they have ended is my inference.
-- **107 home ports** (current ships) and **438 builders**.
+- **27 later operators** (Coast Guard, Army, Coast and Geodetic Survey and others), with an unknown end date. That they have ended is my inference.
+- **107 home ports** (current ships) and **441 builders**.
 - **Former names** added as aliases.
 - **7 commissioned ships added** to the fleet and **34 US flags** (inferred from the ship being in commission).
 - **Rename:** USS Chancellorsville to USS Robert Smalls, with no start date.
@@ -36,6 +37,8 @@ The LST lines cite NavSource, a volunteer-run archive, not an official record. D
 - 452 pages read, one every five seconds. 8 had no date for leaving the Navy, 1 was about another ship, and 8 LSTs had no page link.
 - A ship transferred to the Military Sea Transportation Service is ended at that date, as MSC is a separate fleet.
 - A struck date can be later than the last service. The 1949 register rows use the disposal month, which can be later than the strike.
+
+- **T-AGOS (ocean surveillance ships):** 10 that have left are ended. No Navy start dates, as they went to Military Sealift Command on delivery. Victorious, Able, Effective, Loyal and Impeccable are MSC ships still listed under the Navy; Invincible and Prevail were reclassified and left as they are.
 
 ## How the scans were read
 
@@ -50,7 +53,7 @@ The online register lists 237 ships in commission, and all have a Wikidata item.
 
 ## Not settled
 
-- **Still on the list:** `us_navy.csv` has 4,031 rows; this batch ends 1,058 and adds 7.
+- **Still on the list:** `us_navy.csv` has 4,031 rows; this batch ends 1,068 and adds 7.
 - **17 struck or disposed ships** in the online register have no usable date.
 - **SP/ID items left out:** 32 had no single matching row, 6 no full date, 8 were unclear.
 - **Ships' Data 1920 to 1938:** most entries have no number to match, and Navy names are reused too often to match on name alone.

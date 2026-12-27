@@ -4745,3 +4745,35 @@ Q7871041|P137|Q11220|P580|+1944-12-07T00:00:00Z/11|S854|"https://www.navsource.n
 Q7871041|P729|+1944-12-07T00:00:00Z/11|S854|"https://www.navsource.net/archives/10/16/160826.htm"|S1476|en:"NavSource Online: USS LST-826"|S813|+2026-12-27T00:00:00Z/11
 Q7871041|P730|+1945-12-03T00:00:00Z/11|S854|"https://www.navsource.net/archives/10/16/160826.htm"|S1476|en:"NavSource Online: USS LST-826"|S813|+2026-12-27T00:00:00Z/11
 Q7871041|P176|Q17145634|S854|"https://www.navsource.net/archives/10/16/160826.htm"|S1476|en:"NavSource Online: USS LST-826"|S813|+2026-12-27T00:00:00Z/11
+Q7866738|P137|Q11220|P582|+2002-11-15T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/66/6601.htm"|S1476|en:"NavSource Online: USNS Stalwart (T-AGOS-1)"|S813|+2026-12-27T00:00:00Z/11
+Q7866738|P730|+2002-11-15T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/66/6601.htm"|S1476|en:"NavSource Online: USNS Stalwart (T-AGOS-1)"|S813|+2026-12-27T00:00:00Z/11
+Q7866532|P137|Q11220|P582|+1992-10-01T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/66/6602.htm"|S1476|en:"NavSource Online: USNS Contender (T-AGOS-2)"|S813|+2026-12-27T00:00:00Z/11
+Q7866532|P730|+1992-10-01T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/66/6602.htm"|S1476|en:"NavSource Online: USNS Contender (T-AGOS-2)"|S813|+2026-12-27T00:00:00Z/11
+Q7866532|P176|Q7673985|S854|"https://www.navsource.net/archives/09/66/6602.htm"|S1476|en:"NavSource Online: USNS Contender (T-AGOS-2)"|S813|+2026-12-27T00:00:00Z/11
+Q7866532|Aen|"General Rudder"
+Q7866664|P137|Q11220|P582|+1994-10-12T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/66/6606.htm"|S1476|en:"NavSource Online: USNS Persistent (T-AGOS-6)"|S813|+2026-12-27T00:00:00Z/11
+Q7866664|P730|+1994-10-12T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/66/6606.htm"|S1476|en:"NavSource Online: USNS Persistent (T-AGOS-6)"|S813|+2026-12-27T00:00:00Z/11
++Q7866664|P137|Q11224|P580|+1994-10-12T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/66/6606.htm"|S1476|en:"NavSource Online: USNS Persistent (T-AGOS-6)"|S813|+2026-12-27T00:00:00Z/11
+Q7866664|Aen|"State of Michigan"
+Q7866751|P137|Q11220|P582|+1995-01-06T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/66/6604.htm"|S1476|en:"NavSource Online: USNS Triumph (T-AGOS-4)"|S813|+2026-12-27T00:00:00Z/11
+Q7866751|P730|+1995-01-06T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/66/6604.htm"|S1476|en:"NavSource Online: USNS Triumph (T-AGOS-4)"|S813|+2026-12-27T00:00:00Z/11
+Q7866751|P176|Q7673985|S854|"https://www.navsource.net/archives/09/66/6604.htm"|S1476|en:"NavSource Online: USNS Triumph (T-AGOS-4)"|S813|+2026-12-27T00:00:00Z/11
+Q7866496|P137|Q11220|P582|+2004-03-03T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/66/6609.htm"|S1476|en:"NavSource Online: USNS Assertive (T-AGOS-9)"|S813|+2026-12-27T00:00:00Z/11
++Q7866496|P137|Q214700|P580|+2004-03-31T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/66/6609.htm"|S1476|en:"NavSource Online: USNS Assertive (T-AGOS-9)"|S813|+2026-12-27T00:00:00Z/11
+Q7866507|P137|Q11220|P582|+2004-03-03T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/66/6612.htm"|S1476|en:"NavSource Online: USNS Bold (T-AGOS-12)"|S813|+2026-12-27T00:00:00Z/11
+Q7866507|P730|+2004-03-03T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/66/6612.htm"|S1476|en:"NavSource Online: USNS Bold (T-AGOS-12)"|S813|+2026-12-27T00:00:00Z/11
+Q7866507|P176|Q7673985|S854|"https://www.navsource.net/archives/09/66/6612.htm"|S1476|en:"NavSource Online: USNS Bold (T-AGOS-12)"|S813|+2026-12-27T00:00:00Z/11
+Q7866487|P137|Q11220|P582|+1992-06-05T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/66/6613.htm"|S1476|en:"NavSource Online: USNS Adventurous (T-AGOS-13)"|S813|+2026-12-27T00:00:00Z/11
+Q7866487|P730|+1992-06-05T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/66/6613.htm"|S1476|en:"NavSource Online: USNS Adventurous (T-AGOS-13)"|S813|+2026-12-27T00:00:00Z/11
++Q7866487|P137|Q214700|P580|+1992-06-05T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/66/6613.htm"|S1476|en:"NavSource Online: USNS Adventurous (T-AGOS-13)"|S813|+2026-12-27T00:00:00Z/11
+Q7866487|Aen|"Oscar Elton Sette"
+Q7866767|P137|Q11220|P582|+1993-05-20T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/66/6614.htm"|S1476|en:"NavSource Online: USNS Worthy (T-AGOS-14)"|S813|+2026-12-27T00:00:00Z/11
++Q7866767|P137|Q9212|P580|+1995-00-00T00:00:00Z/9|S854|"https://www.navsource.net/archives/09/66/6614.htm"|S1476|en:"NavSource Online: USNS Worthy (T-AGOS-14)"|S813|+2026-12-27T00:00:00Z/11
+Q7866515|P137|Q11220|P582|+2004-09-14T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/66/6616.htm"|S1476|en:"NavSource Online: USNS Capable (T-AGOS-16)"|S813|+2026-12-27T00:00:00Z/11
+Q7866515|P730|+2004-09-14T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/66/6616.htm"|S1476|en:"NavSource Online: USNS Capable (T-AGOS-16)"|S813|+2026-12-27T00:00:00Z/11
++Q7866515|P137|Q214700|P580|+2004-09-14T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/66/6616.htm"|S1476|en:"NavSource Online: USNS Capable (T-AGOS-16)"|S813|+2026-12-27T00:00:00Z/11
+Q7866515|Aen|"Okeanos Explorer"
+Q7866694|P137|Q11220|P582|+1993-03-17T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/66/6618.htm"|S1476|en:"NavSource Online: USNS Relentless (T-AGOS-18)"|S813|+2026-12-27T00:00:00Z/11
+Q7866694|P730|+1993-03-17T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/66/6618.htm"|S1476|en:"NavSource Online: USNS Relentless (T-AGOS-18)"|S813|+2026-12-27T00:00:00Z/11
++Q7866694|P137|Q214700|P580|+1993-03-17T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/66/6618.htm"|S1476|en:"NavSource Online: USNS Relentless (T-AGOS-18)"|S813|+2026-12-27T00:00:00Z/11
+Q7866694|Aen|"Gordon Gunter"
