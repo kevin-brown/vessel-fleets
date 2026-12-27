@@ -56,7 +56,7 @@ All 115 ships looked up, one every 20 seconds. It is a tracker, so it is cited o
 
 ## Ships needing data lookups
 
-112 ships. Gross tonnage and deadweight are not listed for river ships, as nearly all lack them. ENI is given to help with searches.
+111 ships. A check of IMO GISIS on 27 December 2026 turned up none of the other ships without an IMO number, which does not show they have none. Gross tonnage and deadweight are not listed for river ships, as nearly all lack them. ENI is given to help with searches.
 
 | Ship | IMO | ENI | To look up |
 |---|---|---|---|
@@ -148,7 +148,6 @@ All 115 ships looked up, one every 20 seconds. It is a tracker, so it is cited o
 | Viking Sekhmet | – | – | IMO, flag, MMSI, call sign |
 | Viking Sigrun | – | 07002109 | IMO |
 | Viking Sigyn | – | 07002115 | IMO |
-| Viking Sineus | 7823994 | – | confirm Ukrainian flag |
 | Viking Sjofn | – | 07002273 | IMO |
 | Viking Skadi | – | 07001960 | IMO, call sign |
 | Viking Skaga | – | 07002139 | IMO |
