@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 371
+- **No end date:** 368
 - **A date but no source:** 2
 
 Current as of 27 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -214,7 +214,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Liberty | [Q131401306](https://www.wikidata.org/wiki/Q131401306) | 1850 Racer-class brig-sloop |  |
 | HMY Victoria and Albert II | [Q9001759](https://www.wikidata.org/wiki/Q9001759) | 1855 royal yacht | [article](https://en.wikipedia.org/wiki/HMY_Victoria_and_Albert_%281855%29) |
 
-### 1860 to 1913 (56)
+### 1860 to 1913 (53)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -262,16 +262,13 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Eskimo | [Q131303927](https://www.wikidata.org/wiki/Q131303927) | 1910 armed merchant cruiser |  |
 | HMS Gloucestershire | [Q131303933](https://www.wikidata.org/wiki/Q131303933) | 1910 armed merchant cruiser |  |
 | HMS Helmuth | [Q5632753](https://www.wikidata.org/wiki/Q5632753) | 1910s picket boat | [article](https://en.wikipedia.org/wiki/HMS_Helmuth) |
-| HMAS Australia | [Q1564046](https://www.wikidata.org/wiki/Q1564046) | 1911 Indefatigable-class battlecruiser | [article](https://en.wikipedia.org/wiki/HMAS_Australia_%281911%29) |
 | HMS Hildebrand | [Q131303952](https://www.wikidata.org/wiki/Q131303952) | 1911 armed merchant cruiser |  |
-| SS Zealandic | [Q7394581](https://www.wikidata.org/wiki/Q7394581) | 1911 ocean liner converted to transport ship | [article](https://en.wikipedia.org/wiki/SS_Zealandic) |
 | Emil L. Boas | [Q131304069](https://www.wikidata.org/wiki/Q131304069) | 1912 reefer ship converted to armed merchant cruiser |  |
 | HMS Changuinola | [Q131303809](https://www.wikidata.org/wiki/Q131303809) | 1912 armed merchantman |  |
 | HMS Endeavour | [Q131302904](https://www.wikidata.org/wiki/Q131302904) | 1912 survey vessel |  |
 | HMS Southesk | [Q103901263](https://www.wikidata.org/wiki/Q103901263) | 1912 naval trawler |  |
 | HMS Andes | [Q131303516](https://www.wikidata.org/wiki/Q131303516) | 1913 armed merchant cruiser |  |
 | HMS Canada | [Q4385277](https://www.wikidata.org/wiki/Q4385277) | 1913 Iron Duke-class dreadnought battleship |  |
-| RMS Empress of France | [Q2651422](https://www.wikidata.org/wiki/Q2651422) | 1913 liner converted to armed merchant cruiser | [article](https://en.wikipedia.org/wiki/RMS_Empress_of_France_%281913%29) |
 | SS Digby | [Q131303606](https://www.wikidata.org/wiki/Q131303606) | 1913 armed merchant cruiser |  |
 | SS Patuca | [Q131304771](https://www.wikidata.org/wiki/Q131304771) | 1913 reefer ship converted to armed merchant cruiser |  |
 
