@@ -25,11 +25,10 @@ Scope: ships and submarines commissioned in the Royal Navy. The Royal Fleet Auxi
 
 ## Historical ships
 
-Four more files end the remaining Royal Navy statements. No ship is in two files, or in the first batch.
+The remaining Royal Navy statements are ended by the sourced lines now in `next_quickstatements.txt` (1,287 ships) and three more files. No ship is ended twice.
 
 | File | Lines | End date | Reference |
 |---|---|---|---|
-| `royal_navy_ends_sourced.txt` | 1,287 | From the Royal Navy Loss List, uboat.net, Parkes (1922), GlobalSecurity, Forces News, Navy General Board, Portsmouth News and events on the item | One or more of those, plus Wikipedia where it agrees |
 | `royal_navy_ends_wikipedia.txt` | 3,650 | From the ship's own Wikipedia article | "Imported from English Wikipedia", with a permanent link |
 | `royal_navy_ends_dated.txt` | 53 | From an event on the item | None: the event has none |
 | `royal_navy_ends_unknown.txt` | 2,195 | Unknown value | None |
@@ -85,7 +84,7 @@ It gives a date of loss and a page for each ship. Of the ships already dated fro
 - **Several references:** where sources agree, the line carries each, and takes the most precise date among them.
 - **Held back:** another operator started earlier (43), the year does not fit the ship (10), the item mentions a later year (5), or it disagrees with an event on the item (29).
 
-## Sources that disagree (kept the date in the sourced file)
+## Sources that disagree (kept the non-Wikipedia date)
 
 Check these before running; some may be the wrong ship.
 
