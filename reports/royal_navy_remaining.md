@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 367
+- **No end date:** 366
 - **A date but no source:** 2
 
 Current as of 27 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -272,7 +272,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | SS Digby | [Q131303606](https://www.wikidata.org/wiki/Q131303606) | 1913 armed merchant cruiser |  |
 | SS Patuca | [Q131304771](https://www.wikidata.org/wiki/Q131304771) | 1913 reefer ship converted to armed merchant cruiser |  |
 
-### 1914 to 1945 (70)
+### 1914 to 1945 (69)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -319,7 +319,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Heliotrope | [Q12790655](https://www.wikidata.org/wiki/Q12790655) | 1940 Flower-class corvette |  |
 | HMS Tyne | [Q130614807](https://www.wikidata.org/wiki/Q130614807) | 1940 Hecla-class destroyer tender |  |
 | HMS Ranonculus | [Q19933964](https://www.wikidata.org/wiki/Q19933964) | 1941 Flower-class corvette |  |
-| KNM Jeløy | [Q11861035](https://www.wikidata.org/wiki/Q11861035) | 1941 Faial-class naval trawler |  |
 | HMS Barle | [Q18913258](https://www.wikidata.org/wiki/Q18913258) | 1942 River-class frigate |  |
 | HMS Evenlode | [Q130587781](https://www.wikidata.org/wiki/Q130587781) | 1942 River-class frigate |  |
 | HMS Grey Goose | [Q27910295](https://www.wikidata.org/wiki/Q27910295) | 1942 steam gun boat |  |
