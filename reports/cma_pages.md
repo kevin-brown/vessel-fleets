@@ -8,10 +8,6 @@ The page's Operator field settles these.
 
 | Ship | IMO |
 |---|---|
-| [CMA CGM Corte Real](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454400/cma-cgm-corte-real) | 9454400 |
-| [CMA CGM Laperouse](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454412/cma-cgm-laperouse) | 9454412 |
-| [CMA CGM Magellan](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454424/cma-cgm-magellan) | 9454424 |
-| [CMA CGM Alexander von Humboldt](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454448/cma-cgm-alexander-von-humboldt) | 9454448 |
 | [APL Le Havre](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9461881/apl-le-havre) | 9461881 |
 | [APL Qingdao](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9461893/apl-qingdao) | 9461893 |
 | [APL Southampton](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462017/apl-southampton) | 9462017 |
@@ -120,7 +116,6 @@ The page's Operator field settles these.
 | [CMA CGM Jacques Joseph](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729104/cma-cgm-jacques-joseph) | 9729104 | TEU |
 | [CMA CGM Jean Gabriel](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729128/cma-cgm-jean-gabriel) | 9729128 | TEU |
 | [CMA CGM Kribi](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9694543/cma-cgm-kribi) | 9694543 | TEU |
-| [CMA CGM Laperouse](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454412/cma-cgm-laperouse) | 9454412 | TEU |
 | [CMA CGM Lebu](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9443463/cma-cgm-lebu) | 9443463 | TEU |
 | [CMA CGM Lekki](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9694555/cma-cgm-lekki) | 9694555 | TEU |
 | [CMA CGM Lisa Marie](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729099/cma-cgm-lisa-marie) | 9729099 | TEU |

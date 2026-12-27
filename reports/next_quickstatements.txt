@@ -580,3 +580,57 @@ REMOVE_REF_BLOCK|Q104378569|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/
 Q104378569|P137|Q143172073|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9809851/cma-cgm-fort-fleur-d-epee"|S1476|en:"CMA CGM Group fleet: CMA CGM Fort Fleur d'Epee"|S813|+2026-12-27T00:00:00Z/11
 -STATEMENT|Q52354045$19E28D67-9E55-4F04-9F6F-CD2C3A68F7AC
 Q52354045|P137|Q143172073|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9280639/cma-cgm-rossini"|S1476|en:"CMA CGM Group fleet: CMA CGM Rossini"|S813|+2026-12-27T00:00:00Z/11
+Q1593454|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454400/cma-cgm-corte-real"|S1476|en:"CMA CGM Group fleet: CMA CGM Corte Real"|S813|+2026-12-27T00:00:00Z/11
+Q1593454|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454400/cma-cgm-corte-real"|S1476|en:"CMA CGM Group fleet: CMA CGM Corte Real"|S813|+2026-12-27T00:00:00Z/11
+Q1593454|P176|Q497860|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454400/cma-cgm-corte-real"|S1476|en:"CMA CGM Group fleet: CMA CGM Corte Real"|S813|+2026-12-27T00:00:00Z/11
+Q1593454|P2317|"9HA4987"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454400/cma-cgm-corte-real"|S1476|en:"CMA CGM Group fleet: CMA CGM Corte Real"|S813|+2026-12-27T00:00:00Z/11
+Q1593454|P729|+2010-08-16T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454400/cma-cgm-corte-real"|S1476|en:"CMA CGM Group fleet: CMA CGM Corte Real"|S813|+2026-12-27T00:00:00Z/11
+Q1593454|P1093|151446|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454400/cma-cgm-corte-real"|S1476|en:"CMA CGM Group fleet: CMA CGM Corte Real"|S813|+2026-12-27T00:00:00Z/11
+Q1593454|P2790|86099|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454400/cma-cgm-corte-real"|S1476|en:"CMA CGM Group fleet: CMA CGM Corte Real"|S813|+2026-12-27T00:00:00Z/11
+Q1593454|P4519|165246U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454400/cma-cgm-corte-real"|S1476|en:"CMA CGM Group fleet: CMA CGM Corte Real"|S813|+2026-12-27T00:00:00Z/11
+Q1593454|P2262|16U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454400/cma-cgm-corte-real"|S1476|en:"CMA CGM Group fleet: CMA CGM Corte Real"|S813|+2026-12-27T00:00:00Z/11
+Q1593454|P2043|365.5U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454400/cma-cgm-corte-real"|S1476|en:"CMA CGM Group fleet: CMA CGM Corte Real"|S813|+2026-12-27T00:00:00Z/11
+Q1593454|P2261|51.2U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454400/cma-cgm-corte-real"|S1476|en:"CMA CGM Group fleet: CMA CGM Corte Real"|S813|+2026-12-27T00:00:00Z/11
+Q5012850|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454412/cma-cgm-laperouse"|S1476|en:"CMA CGM Group fleet: CMA CGM Laperouse"|S813|+2026-12-27T00:00:00Z/11
+Q5012850|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454412/cma-cgm-laperouse"|S1476|en:"CMA CGM Group fleet: CMA CGM Laperouse"|S813|+2026-12-27T00:00:00Z/11
+Q5012850|P176|Q497860|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454412/cma-cgm-laperouse"|S1476|en:"CMA CGM Group fleet: CMA CGM Laperouse"|S813|+2026-12-27T00:00:00Z/11
+Q5012850|P2317|"9HA5377"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454412/cma-cgm-laperouse"|S1476|en:"CMA CGM Group fleet: CMA CGM Laperouse"|S813|+2026-12-27T00:00:00Z/11
+Q5012850|P729|+2010-09-10T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454412/cma-cgm-laperouse"|S1476|en:"CMA CGM Group fleet: CMA CGM Laperouse"|S813|+2026-12-27T00:00:00Z/11
+Q5012850|P1093|151446|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454412/cma-cgm-laperouse"|S1476|en:"CMA CGM Group fleet: CMA CGM Laperouse"|S813|+2026-12-27T00:00:00Z/11
+Q5012850|P2790|86099|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454412/cma-cgm-laperouse"|S1476|en:"CMA CGM Group fleet: CMA CGM Laperouse"|S813|+2026-12-27T00:00:00Z/11
+Q5012850|P4519|164921U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454412/cma-cgm-laperouse"|S1476|en:"CMA CGM Group fleet: CMA CGM Laperouse"|S813|+2026-12-27T00:00:00Z/11
+Q5012850|P2262|16.03U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454412/cma-cgm-laperouse"|S1476|en:"CMA CGM Group fleet: CMA CGM Laperouse"|S813|+2026-12-27T00:00:00Z/11
+Q5012850|P2043|365.5U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454412/cma-cgm-laperouse"|S1476|en:"CMA CGM Group fleet: CMA CGM Laperouse"|S813|+2026-12-27T00:00:00Z/11
+Q5012850|P2261|51.2U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454412/cma-cgm-laperouse"|S1476|en:"CMA CGM Group fleet: CMA CGM Laperouse"|S813|+2026-12-27T00:00:00Z/11
+Q5012850|P3437|Q187956|P2234|13830U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454412/cma-cgm-laperouse"|S1476|en:"CMA CGM Group fleet: CMA CGM Laperouse"|S813|+2026-12-27T00:00:00Z/11
+Q5012849|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454424/cma-cgm-magellan"|S1476|en:"CMA CGM Group fleet: CMA CGM Magellan"|S813|+2026-12-27T00:00:00Z/11
+Q5012849|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454424/cma-cgm-magellan"|S1476|en:"CMA CGM Group fleet: CMA CGM Magellan"|S813|+2026-12-27T00:00:00Z/11
+Q5012849|P176|Q497860|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454424/cma-cgm-magellan"|S1476|en:"CMA CGM Group fleet: CMA CGM Magellan"|S813|+2026-12-27T00:00:00Z/11
+Q5012849|P2317|"9HA4986"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454424/cma-cgm-magellan"|S1476|en:"CMA CGM Group fleet: CMA CGM Magellan"|S813|+2026-12-27T00:00:00Z/11
+Q5012849|P729|+2010-09-28T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454424/cma-cgm-magellan"|S1476|en:"CMA CGM Group fleet: CMA CGM Magellan"|S813|+2026-12-27T00:00:00Z/11
+Q5012849|P1093|151446|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454424/cma-cgm-magellan"|S1476|en:"CMA CGM Group fleet: CMA CGM Magellan"|S813|+2026-12-27T00:00:00Z/11
+Q5012849|P2790|86099|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454424/cma-cgm-magellan"|S1476|en:"CMA CGM Group fleet: CMA CGM Magellan"|S813|+2026-12-27T00:00:00Z/11
+Q5012849|P4519|165040U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454424/cma-cgm-magellan"|S1476|en:"CMA CGM Group fleet: CMA CGM Magellan"|S813|+2026-12-27T00:00:00Z/11
+Q5012849|P2262|16U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454424/cma-cgm-magellan"|S1476|en:"CMA CGM Group fleet: CMA CGM Magellan"|S813|+2026-12-27T00:00:00Z/11
+Q5012849|P2043|365.5U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454424/cma-cgm-magellan"|S1476|en:"CMA CGM Group fleet: CMA CGM Magellan"|S813|+2026-12-27T00:00:00Z/11
+Q5012849|P2261|51.2U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454424/cma-cgm-magellan"|S1476|en:"CMA CGM Group fleet: CMA CGM Magellan"|S813|+2026-12-27T00:00:00Z/11
+Q5012846|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454448/cma-cgm-alexander-von-humboldt"|S1476|en:"CMA CGM Group fleet: CMA CGM Alexander von Humboldt"|S813|+2026-12-27T00:00:00Z/11
+Q5012846|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454448/cma-cgm-alexander-von-humboldt"|S1476|en:"CMA CGM Group fleet: CMA CGM Alexander von Humboldt"|S813|+2026-12-27T00:00:00Z/11
+Q5012846|P176|Q497860|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454448/cma-cgm-alexander-von-humboldt"|S1476|en:"CMA CGM Group fleet: CMA CGM Alexander von Humboldt"|S813|+2026-12-27T00:00:00Z/11
+Q5012846|P2317|"9HA5017"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454448/cma-cgm-alexander-von-humboldt"|S1476|en:"CMA CGM Group fleet: CMA CGM Alexander von Humboldt"|S813|+2026-12-27T00:00:00Z/11
+Q5012846|P729|+2013-04-16T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454448/cma-cgm-alexander-von-humboldt"|S1476|en:"CMA CGM Group fleet: CMA CGM Alexander von Humboldt"|S813|+2026-12-27T00:00:00Z/11
+Q5012846|P1093|176546|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454448/cma-cgm-alexander-von-humboldt"|S1476|en:"CMA CGM Group fleet: CMA CGM Alexander von Humboldt"|S813|+2026-12-27T00:00:00Z/11
+Q5012846|P2790|101053|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454448/cma-cgm-alexander-von-humboldt"|S1476|en:"CMA CGM Group fleet: CMA CGM Alexander von Humboldt"|S813|+2026-12-27T00:00:00Z/11
+Q5012846|P4519|186864U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454448/cma-cgm-alexander-von-humboldt"|S1476|en:"CMA CGM Group fleet: CMA CGM Alexander von Humboldt"|S813|+2026-12-27T00:00:00Z/11
+Q5012846|P2262|16U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454448/cma-cgm-alexander-von-humboldt"|S1476|en:"CMA CGM Group fleet: CMA CGM Alexander von Humboldt"|S813|+2026-12-27T00:00:00Z/11
+Q5012846|P2043|396U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454448/cma-cgm-alexander-von-humboldt"|S1476|en:"CMA CGM Group fleet: CMA CGM Alexander von Humboldt"|S813|+2026-12-27T00:00:00Z/11
+Q5012846|P2261|53.6U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454448/cma-cgm-alexander-von-humboldt"|S1476|en:"CMA CGM Group fleet: CMA CGM Alexander von Humboldt"|S813|+2026-12-27T00:00:00Z/11
+-STATEMENT|Q1593454$B5B42452-73DC-491F-BA63-DAAB5E21B4C9
+-STATEMENT|Q5012850$58286A2F-F68F-4C4C-9E31-F9D75D0D6FA4
+-STATEMENT|Q5012849$FCAC3EA7-9B07-46F4-8FE0-DE9CD2F287AD
+-STATEMENT|Q5012846$E0726671-6C8F-4451-A130-41798C203A11
++Q1023858|P3437|Q187956|P2234|13830U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9453559/cma-cgm-christophe-colomb"|S1476|en:"CMA CGM Group fleet: CMA CGM Christophe Colomb"|S813|+2026-12-27T00:00:00Z/11
++Q2931715|P3437|Q187956|P2234|13830U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454395/cma-cgm-amerigo-vespucci"|S1476|en:"CMA CGM Group fleet: CMA CGM Amerigo Vespucci"|S813|+2026-12-27T00:00:00Z/11
++Q1593454|P3437|Q187956|P2234|13830U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454400/cma-cgm-corte-real"|S1476|en:"CMA CGM Group fleet: CMA CGM Corte Real"|S813|+2026-12-27T00:00:00Z/11
++Q5012849|P3437|Q187956|P2234|13830U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454424/cma-cgm-magellan"|S1476|en:"CMA CGM Group fleet: CMA CGM Magellan"|S813|+2026-12-27T00:00:00Z/11
++Q5012846|P3437|Q187956|P2234|16022U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454448/cma-cgm-alexander-von-humboldt"|S1476|en:"CMA CGM Group fleet: CMA CGM Alexander von Humboldt"|S813|+2026-12-27T00:00:00Z/11
