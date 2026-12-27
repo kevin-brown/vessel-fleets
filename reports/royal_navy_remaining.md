@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 624
+- **No end date:** 623
 - **A date but no source:** 3
 
 Current as of 27 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -29,7 +29,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Comet | [Q130621674](https://www.wikidata.org/wiki/Q130621674) | 1695 Serpent-class bomb vessel |  |
 | HMS Dreadful | [Q130621689](https://www.wikidata.org/wiki/Q130621689) | 1695 Serpent-class bomb vessel |  |
 
-### 1700s (115)
+### 1700s (114)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -68,7 +68,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Deal Castle | [Q131377522](https://www.wikidata.org/wiki/Q131377522) | 1746 sixth-rate frigate of the Modified 1741 Establishment Group |  |
 | HMS Fortune | [Q25396870](https://www.wikidata.org/wiki/Q25396870) | 1746 corvette |  |
 | HMS Grampus | [Q131380160](https://www.wikidata.org/wiki/Q131380160) | 1746 Merlin-class sloop-of-war |  |
-| HMS Kent | [Q5632981](https://www.wikidata.org/wiki/Q5632981) | 1746 third-rate ship of the line | [article](https://en.wikipedia.org/wiki/HMS_Kent_%281746%29) |
 | HMS Porcupine | [Q131382069](https://www.wikidata.org/wiki/Q131382069) | 1746 sloop-of-war |  |
 | HMS Boston | [Q131377587](https://www.wikidata.org/wiki/Q131377587) | 1748 sixth-rate frigate of the 1745 Establishment Group |  |
 | HMS Oxford | [Q25461268](https://www.wikidata.org/wiki/Q25461268) | 1749 third-rate ship of the line |  |
