@@ -12,15 +12,13 @@
 | beam | 2 | Class register |
 | build date | 1 | Class register; Equasis (year) |
 
-## ABS lookups (23)
+## ABS lookups (21)
 
 Open each IMO number link and send the Details page. ABS limits how fast you can look, so the ships with the most to gain are first. All of these also lack some of: length between perpendiculars, depth, keel laying and launch dates.
 
 | Ship | IMO | Missing |
 |---|---|---|
 | APL Detroit | [9632208](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9632208) | length between perpendiculars, depth, keel laying, launch |
-| APL Saipan | [9239850](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9239850) | length between perpendiculars, depth, keel laying, launch |
-| APL Savannah | [9597513](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9597513) | length between perpendiculars, depth, keel laying, launch |
 | APL Vancouver | [9597472](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9597472) | length between perpendiculars, depth, keel laying, launch |
 | CMA CGM Amazon | [9706308](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9706308) | length between perpendiculars, depth, keel laying, launch |
 | CMA CGM Austral | [1093494](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1093494) | length between perpendiculars, depth, keel laying, launch |
