@@ -57,6 +57,21 @@ Gone from the navy with no date, marked decommissioned undated: Bredskär,
 Ekeskär, Gråskär, Grundsund, Sandhamn, Pingvinen. Sources unclear: Eugenie (1888 or
 1919), Dalarö (2003 or 2004), Belos 1885 ("early 1960s").
 
+## Class pages (20 more dates, in the batch)
+
+Torpedo boats (1940-1947), Halmstad and Västerås, Delfinen and Nordkaparen,
+Gondul and Gudur, and Svärtan.
+
+## Last resort: not on the active list (37 lines, at the end of the batch)
+
+These have no date anywhere I read. They are marked decommissioned, undated,
+only because Wikipedia's list of active ships leaves them out. The page does not
+say they left service: this is an inference. They are the `P793` lines citing
+revision 1392368729; delete them to leave these ships as they are.
+Not marked: Trossö, Styrsö and URF (on the list), the frigate Luleå (being
+built), both Vasaorden barges, Combat Boat 2010 (never built) and "Gotlands
+långresor" (not a ship).
+
 ## Cited to Wikipedia only (10 lines, your choice)
 
 Barbara (1962), Belos 1961 (1993), Björn (1919), Sjölejonet (1959), Valen (1944),
