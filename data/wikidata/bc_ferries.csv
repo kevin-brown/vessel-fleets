@@ -1,0 +1,11 @@
+fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
+BC Ferries,BC Ferries,Queen of Sidney,5288011,,,,,1960,,,102.44,,,,https://www.wikidata.org/wiki/Q25386811
+BC Ferries,BC Ferries,Queen of Victoria,5288047,,,,,1962,,,129.95,,,,https://www.wikidata.org/wiki/Q30133797
+BC Ferries,BC Ferries,MV Queen of Burnaby,6510148,316001246,Canada,,,1965,,,105.27,4902,,,https://www.wikidata.org/wiki/Q28003841
+BC Ferries,BC Ferries,Skeena Queen,9137090,316001267,Canada,,,1997,,,110,2652,,,https://www.wikidata.org/wiki/Q52344413
+BC Ferries,BC Ferries,MV Coastal Renaissance,9332755,316011407,Canada,,,2007,,,160,21777,,,https://www.wikidata.org/wiki/Q11680756
+BC Ferries,BC Ferries,MV Coastal Inspiration,9332767,316011408,Canada,,,2007,,,160,21777,,,https://www.wikidata.org/wiki/Q6719399
+BC Ferries,BC Ferries,MV Coastal Celebration,9332779,316011409,Canada,,,2008,,,160,21777,,,https://www.wikidata.org/wiki/Q6719398
+BC Ferries,BC Ferries,Island Kwigwis,9900590,,Canada,,,2021,,,,,,,https://www.wikidata.org/wiki/Q115129978
+BC Ferries,BC Ferries,MV Island Gwawis,9900605,,Canada,,,2021,,,,,,,https://www.wikidata.org/wiki/Q111914696
+BC Ferries,BC Ferries,Salish Heron,9905746,,Canada,,,2021,,,,,,,https://www.wikidata.org/wiki/Q115153439

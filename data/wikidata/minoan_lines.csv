@@ -1,0 +1,3 @@
+fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
+Minoan Lines,Minoan Lines,Festos Palace,9220342,247322300,Greece,,,2002,,,214.0,36825,,,https://www.wikidata.org/wiki/Q1375227
+Minoan Lines,Minoan Lines,Cruise Europa,9351490,247273800,Italy,,,2009,,,225.0,54310,,,https://www.wikidata.org/wiki/Q1141954
