@@ -488,3 +488,14 @@ Q101919889|P2043|228U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/
 -STATEMENT|Q84264158$6DF9951B-51D2-42B6-956B-1842BFF4A20B
 -STATEMENT|Q84264158$F85FE6D3-CA37-4C8B-9E0A-12BF0A497A21
 -STATEMENT|Q84260098$5B9B6241-240A-40FB-8486-3BD9CCAEC924
+Q10573165|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9214678/stena-forecaster"|S1476|en:"CMA CGM Group fleet: Stena Forecaster"|S813|+2026-12-27T00:00:00Z/11
+Q10573165|P8047|Q35|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9214678/stena-forecaster"|S1476|en:"CMA CGM Group fleet: Stena Forecaster"|S813|+2026-12-27T00:00:00Z/11
+Q10573165|P176|Q5210936|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9214678/stena-forecaster"|S1476|en:"CMA CGM Group fleet: Stena Forecaster"|S813|+2026-12-27T00:00:00Z/11
+Q10573165|P2317|"OYWT2"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9214678/stena-forecaster"|S1476|en:"CMA CGM Group fleet: Stena Forecaster"|S813|+2026-12-27T00:00:00Z/11
+Q10573165|P1093|24688|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9214678/stena-forecaster"|S1476|en:"CMA CGM Group fleet: Stena Forecaster"|S813|+2026-12-27T00:00:00Z/11
+Q10573165|P2790|7407|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9214678/stena-forecaster"|S1476|en:"CMA CGM Group fleet: Stena Forecaster"|S813|+2026-12-27T00:00:00Z/11
+Q10573165|P4519|12640U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9214678/stena-forecaster"|S1476|en:"CMA CGM Group fleet: Stena Forecaster"|S813|+2026-12-27T00:00:00Z/11
+Q10573165|P2262|7.5U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9214678/stena-forecaster"|S1476|en:"CMA CGM Group fleet: Stena Forecaster"|S813|+2026-12-27T00:00:00Z/11
+Q10573165|P2043|195.3U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9214678/stena-forecaster"|S1476|en:"CMA CGM Group fleet: Stena Forecaster"|S813|+2026-12-27T00:00:00Z/11
+Q10573165|P2261|25.6U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9214678/stena-forecaster"|S1476|en:"CMA CGM Group fleet: Stena Forecaster"|S813|+2026-12-27T00:00:00Z/11
+Q10573165|P3437|Q187956|P2234|863U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9214678/stena-forecaster"|S1476|en:"CMA CGM Group fleet: Stena Forecaster"|S813|+2026-12-27T00:00:00Z/11

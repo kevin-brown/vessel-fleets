@@ -8,7 +8,6 @@ The page's Operator field settles these.
 
 | Ship | IMO |
 |---|---|
-| [Stena Forecaster](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9214678/stena-forecaster) | 9214678 |
 | [CMA CGM Samson](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436379/cma-cgm-samson) | 9436379 |
 | [CMA CGM Christophe Colomb](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9453559/cma-cgm-christophe-colomb) | 9453559 |
 | [CMA CGM Amerigo Vespucci](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454395/cma-cgm-amerigo-vespucci) | 9454395 |
@@ -174,4 +173,3 @@ The page's Operator field settles these.
 | [Edison](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9463011/edison) | 9463011 | TEU |
 | [Kuo Lin](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9796511/kuo-lin) | 9796511 | TEU |
 | [Kuo Long](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9796509/kuo-long) | 9796509 | TEU |
-| [Stena Forecaster](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9214678/stena-forecaster) | 9214678 | TEU |
