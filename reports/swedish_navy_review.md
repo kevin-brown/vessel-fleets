@@ -22,6 +22,17 @@ Wikidata. This review does not fix that backlog.
 - **18 more sailing ships**: retirement years from your Three Decks pages
   (all 20), matched on name and year built. Years only.
 
+## Cited to Wikipedia only (10 lines, your choice)
+
+Barbara (1962), Belos 1961 (1993), Björn (1919), Sjölejonet (1959), Valen (1944),
+Folke (1919), Draken 1926 (1948), Gripen 1928 (1947), U1 (1960) and
+Östergötland (decommissioned 2021, held in material reserve). I found no source
+for these that I could read. Delete the lines with `S143` to leave them out.
+
+Name matches rejected because they are a different ship: Hugin 1884, Munin 1886,
+Äran, Draken (galley), Gotland 1682. Left open: Belos 1885 (date vague),
+Delfinen and Nordkaparen (items give no year).
+
 ## Sailing ships left out
 
 - **Sources disagree** (Swedish Wikipedia, a lead only, against Three Decks):
