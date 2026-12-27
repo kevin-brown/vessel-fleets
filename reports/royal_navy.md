@@ -31,9 +31,9 @@ Three more files end the remaining Royal Navy statements. No ship is in two file
 
 | File | Lines | End date | Reference |
 |---|---|---|---|
-| `royal_navy_ends_sourced.txt` | 26 | 6 from events on the item, 20 from Parkes (1922) | Event references (not re-read) or Parkes with page number |
-| `royal_navy_ends_dated.txt` | 158 | From the same kind of event | None: the event has none |
-| `royal_navy_ends_unknown.txt` | 7,001 | Unknown value | None |
+| `royal_navy_ends_sourced.txt` | 1,110 | 1,084 from the Royal Navy Loss List, 20 from Parkes (1922), 6 from events on the item | Loss List, Parkes with page number, or the event's own reference (not re-read) |
+| `royal_navy_ends_dated.txt` | 91 | From the same kind of event | None: the event has none |
+| `royal_navy_ends_unknown.txt` | 5,984 | Unknown value | None |
 
 - The last two break the project rule that every line has a reference, so `fleet.py lint` will reject them.
 - "Unknown" rests on age (nothing on the item later than 1979), or, for later and undated items, on my reading that they are not on the active list.
@@ -45,6 +45,14 @@ Three more files end the remaining Royal Navy statements. No ship is in two file
 - **Invincible:** year 1916. The book says "sunk at Jutland" without giving the year.
 - **J-class submarines:** unknown value. The book says they were presented to Australia in 1918; I believe it was 1919.
 - **Chatham (Q729875):** left unknown and unsourced. The book has her going to New Zealand in 1920, but I recall that she later returned to the Royal Navy.
+
+## From the Royal Navy Loss List
+
+- **Matching:** same name and a launch year within one of the item's. 12 without a launch year were matched on name and ship type, the only candidate either way.
+- **End date:** the date of loss. 01/01 dates and those flagged "year only" are written as the year.
+- **Held back (99):** the notes show service ended on another date, or may have (sold or paid off first, lent, written off and scrapped later, sunk as a target).
+- **Also not used:** losses whose notes mention salvage or recovery, ships matching several losses, and dates that disagree with an event on the item.
+- **Reference:** the list page, with the ship's name as given there. The list has no per-ship link that I know of.
 
 ## Question for you
 
