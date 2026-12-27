@@ -1,8 +1,5 @@
 # Disney Cruise Line fleet review, 26 December 2026
 
-## Still to do
-Merge Q83565106 into Q198957 (Disney Wonder). Both carry IMO 9126819.
-
 ## Owner (batch 92856 and one manual removal, verified)
 - The Walt Disney Company is the only current owner on all 8 delivered ships. Source for the six added or referenced: Disney's fiscal 2024 annual report.
 
