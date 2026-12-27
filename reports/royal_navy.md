@@ -31,9 +31,9 @@ Three more files end the remaining Royal Navy statements. No ship is in two file
 
 | File | Lines | End date | Reference |
 |---|---|---|---|
-| `royal_navy_ends_sourced.txt` | 1,175 | 32 from GlobalSecurity, 5 from Forces News, 3 from Navy General Board, 3 from a Portsmouth News list, 22 from uboat.net, 1,084 from the Royal Navy Loss List, 20 from Parkes (1922), 6 from events on the item | Loss List, Parkes with page number, or the event's own reference (not re-read) |
+| `royal_navy_ends_sourced.txt` | 1,214 | 39 more from the Loss List (related ship types), 32 from GlobalSecurity, 5 from Forces News, 3 from Navy General Board, 3 from a Portsmouth News list, 22 from uboat.net, 1,084 from the Royal Navy Loss List, 20 from Parkes (1922), 6 from events on the item | Loss List, Parkes with page number, or the event's own reference (not re-read) |
 | `royal_navy_ends_dated.txt` | 90 | From the same kind of event | None: the event has none |
-| `royal_navy_ends_unknown.txt` | 5,920 | Unknown value | None |
+| `royal_navy_ends_unknown.txt` | 5,881 | Unknown value | None |
 
 - The last two break the project rule that every line has a reference, so `fleet.py lint` will reject them.
 - "Unknown" rests on age (nothing on the item later than 1979), or, for later and undated items, on my reading that they are not on the active list.

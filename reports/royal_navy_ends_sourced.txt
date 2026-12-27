@@ -1173,3 +1173,42 @@ Q5634895|P137|Q172771|P582|+2010-00-00T00:00:00Z/9|S854|"https://www.forcesnews.
 Q5633731|P137|Q172771|P582|somevalue|S854|"https://www.forcesnews.com/services/navy/five-royal-navy-vessels-have-been-sold-or-donated-other-nations"|S1476|en:"As UK waves goodbye to HMS Pembroke, here are five other Navy vessels sold abroad"|S577|+2025-08-07T00:00:00Z/11|S813|+2026-12-27T00:00:00Z/11
 Q5633946|P137|Q172771|P582|somevalue|S854|"https://www.forcesnews.com/services/navy/five-royal-navy-vessels-have-been-sold-or-donated-other-nations"|S1476|en:"As UK waves goodbye to HMS Pembroke, here are five other Navy vessels sold abroad"|S577|+2025-08-07T00:00:00Z/11|S813|+2026-12-27T00:00:00Z/11
 Q1564445|P137|Q172771|P582|somevalue|S854|"https://www.forcesnews.com/services/navy/hms-bristol-waved-portsmouth-harbour-she-heads-turkey-be-scrapped"|S1476|en:"Falklands veteran HMS Bristol waved off from Portsmouth as she heads to the scrapyard"|S577|+2025-06-11T00:00:00Z/11|S813|+2026-12-27T00:00:00Z/11
+Q289963|P137|Q172771|P582|+1666-07-25T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Resolution (ex Tredagh, Drogheda)"|S813|+2026-12-27T00:00:00Z/11
+Q1565147|P137|Q172771|P582|+1780-10-31T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Ontario"|S813|+2026-12-27T00:00:00Z/11
+Q5378659|P137|Q172771|P582|+1656-02-13T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Pelican"|S813|+2026-12-27T00:00:00Z/11
+Q5631338|P137|Q172771|P582|+1673-12-02T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Anne (ex Bridgewater)"|S813|+2026-12-27T00:00:00Z/11
+Q5631380|P137|Q172771|P582|+1916-02-10T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Arabis"|S813|+2026-12-27T00:00:00Z/11
+Q5631799|P137|Q172771|P582|+1807-08-13T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Cassandra"|S813|+2026-12-27T00:00:00Z/11
+Q5631891|P137|Q172771|P582|+1807-08-13T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Claudia"|S813|+2026-12-27T00:00:00Z/11
+Q5632468|P137|Q172771|P582|+1698-07-04T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Foresight"|S813|+2026-12-27T00:00:00Z/11
+Q5632583|P137|Q172771|P582|+1682-05-06T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Gloucester"|S813|+2026-12-27T00:00:00Z/11
+Q5632680|P137|Q172771|P582|+1697-08-26T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Hampshire"|S813|+2026-12-27T00:00:00Z/11
+Q5632755|P137|Q172771|P582|+1689-12-25T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Henrietta (ex Langport, Lamport)"|S813|+2026-12-27T00:00:00Z/11
+Q5632856|P137|Q172771|P582|+1840-09-27T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Imogene (ex Pearl)"|S813|+2026-12-27T00:00:00Z/11
+Q5633128|P137|Q172771|P582|+1889-09-16T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Lily"|S813|+2026-12-27T00:00:00Z/11
+Q5633261|P137|Q172771|P582|+1747-06-27T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Maidstone"|S813|+2026-12-27T00:00:00Z/11
+Q5633313|P137|Q172771|P582|+1704-00-00T00:00:00Z/9|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Mary"|S813|+2026-12-27T00:00:00Z/11
+Q5633804|P137|Q172771|P582|+1705-08-11T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Plymouth"|S813|+2026-12-27T00:00:00Z/11
+Q5634027|P137|Q172771|P582|+1703-11-27T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Reserve"|S813|+2026-12-27T00:00:00Z/11
+Q5634270|P137|Q172771|P582|+1809-06-18T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Sealark"|S813|+2026-12-27T00:00:00Z/11
+Q5634534|P137|Q172771|P582|+1692-02-09T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Swallow (ex Gainsborough)"|S813|+2026-12-27T00:00:00Z/11
+Q5634862|P137|Q172771|P582|+1797-01-02T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Viper"|S813|+2026-12-27T00:00:00Z/11
+Q5635028|P137|Q172771|P582|+1703-11-23T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"York (ex Marston Moor)"|S813|+2026-12-27T00:00:00Z/11
+Q11707095|P137|Q172771|P582|+1808-06-28T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Capelin"|S813|+2026-12-27T00:00:00Z/11
+Q15818923|P137|Q172771|P582|+1926-10-22T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Valerian"|S813|+2026-12-27T00:00:00Z/11
+Q16222883|P137|Q172771|P582|+1794-02-12T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Spitfire"|S813|+2026-12-27T00:00:00Z/11
+Q18128523|P137|Q172771|P582|+1916-04-27T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Nasturtium"|S813|+2026-12-27T00:00:00Z/11
+Q25171891|P137|Q172771|P582|+1807-02-18T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Speedwell"|S813|+2026-12-27T00:00:00Z/11
+Q85765256|P137|Q172771|P582|+1919-07-15T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Gentian"|S813|+2026-12-27T00:00:00Z/11
+Q103899946|P137|Q172771|P582|+1941-05-18T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Jewel"|S813|+2026-12-27T00:00:00Z/11
+Q103904417|P137|Q172771|P582|+1942-01-31T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Unicity"|S813|+2026-12-27T00:00:00Z/11
+Q103904747|P137|Q172771|P582|+1941-07-17T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Fertile Vale"|S813|+2026-12-27T00:00:00Z/11
+Q103904756|P137|Q172771|P582|+1940-10-25T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Duthies"|S813|+2026-12-27T00:00:00Z/11
+Q103905648|P137|Q172771|P582|+1940-01-25T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Riant"|S813|+2026-12-27T00:00:00Z/11
+Q103909816|P137|Q172771|P582|+1943-12-12T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Rose Valley"|S813|+2026-12-27T00:00:00Z/11
+Q105393895|P137|Q172771|P582|+1941-12-19T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Cornflower"|S813|+2026-12-27T00:00:00Z/11
+Q113468835|P137|Q172771|P582|+1917-03-18T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Alyssum"|S813|+2026-12-27T00:00:00Z/11
+Q131400637|P137|Q172771|P582|+1814-03-00T00:00:00Z/10|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Rapid (ex Rapide)"|S813|+2026-12-27T00:00:00Z/11
+Q131405469|P137|Q172771|P582|+1916-10-23T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Genista"|S813|+2026-12-27T00:00:00Z/11
+Q131405491|P137|Q172771|P582|+1917-03-17T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Mignonette"|S813|+2026-12-27T00:00:00Z/11
+Q131405516|P137|Q172771|P582|+1916-03-01T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Primula"|S813|+2026-12-27T00:00:00Z/11
