@@ -1,0 +1,120 @@
+Q7866551|P137|Q11220|P582|+2023-04-26T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=2706"|S1476|en:"Naval Vessel Register: GORDON (AKR 296)"|S813|+2026-12-27T00:00:00Z/11
+Q7866662|P137|Q11220|P582|+2026-07-31T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5059"|S1476|en:"Naval Vessel Register: PECOS (AO 197)"|S813|+2026-12-27T00:00:00Z/11
+Q7866762|P137|Q11220|P582|+2026-07-01T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=4311"|S1476|en:"Naval Vessel Register: WATKINS (AKR 315)"|S813|+2026-12-27T00:00:00Z/11
+Q7866670|P137|Q11220|P582|+2026-04-01T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=3547"|S1476|en:"Naval Vessel Register: POMEROY (AKR 316)"|S813|+2026-12-27T00:00:00Z/11
+Q7866736|P137|Q11220|P582|+2025-09-30T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5460"|S1476|en:"Naval Vessel Register: SODERMAN (AKR 317)"|S813|+2026-12-27T00:00:00Z/11
+Q1094412|P137|Q11220|P582|+1919-09-08T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=1921"|S1476|en:"Naval Vessel Register: MISSOURI (BB 11)"|S813|+2026-12-27T00:00:00Z/11
+Q11700778|P137|Q11220|P582|+1968-10-01T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=3975"|S1476|en:"Naval Vessel Register: MATTABESSET (AOG 52)"|S813|+2026-12-27T00:00:00Z/11
+Q11706708|P137|Q11220|P582|+1968-12-20T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=622"|S1476|en:"Naval Vessel Register: KIRWIN (APD 90)"|S813|+2026-12-27T00:00:00Z/11
+Q1459964|P137|Q11220|P582|+1920-10-20T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=1930"|S1476|en:"Naval Vessel Register: LOUISIANA (BB 19)"|S813|+2026-12-27T00:00:00Z/11
+Q1467041|P137|Q11220|P582|+2023-09-08T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5119"|S1476|en:"Naval Vessel Register: LAKE CHAMPLAIN (CG 57)"|S813|+2026-12-27T00:00:00Z/11
+Q1473104|P137|Q11220|P582|+2024-08-30T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5125"|S1476|en:"Naval Vessel Register: COWPENS (CG 63)"|S813|+2026-12-27T00:00:00Z/11
+Q1633661|P137|Q11220|P582|+2026-09-29T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=2435"|S1476|en:"Naval Vessel Register: GERMANTOWN (LSD 42)"|S813|+2026-12-27T00:00:00Z/11
+Q1688392|P137|Q11220|P582|+2026-09-30T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5132"|S1476|en:"Naval Vessel Register: LAKE ERIE (CG 70)"|S813|+2026-12-27T00:00:00Z/11
+Q1780531|P137|Q11220|P582|+2023-09-29T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5118"|S1476|en:"Naval Vessel Register: SAN JACINTO (CG 56)"|S813|+2026-12-27T00:00:00Z/11
+Q1797485|P137|Q11220|P582|+2021-09-30T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=2717"|S1476|en:"Naval Vessel Register: FREEDOM (LCS 1)"|S813|+2026-12-27T00:00:00Z/11
+Q1971094|P137|Q11220|P582|+2022-09-09T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=2217"|S1476|en:"Naval Vessel Register: OKLAHOMA CITY (SSN 723)"|S813|+2026-12-27T00:00:00Z/11
+Q2000900|P137|Q11220|P582|+2025-09-12T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=2216"|S1476|en:"Naval Vessel Register: KEY WEST (SSN 722)"|S813|+2026-12-27T00:00:00Z/11
+Q2116640|P137|Q11220|P582|+1923-03-01T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=1928"|S1476|en:"Naval Vessel Register: CONNECTICUT (BB 18)"|S813|+2026-12-27T00:00:00Z/11
+Q2471312|P137|Q11220|P582|+2015-05-08T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=2371"|S1476|en:"Naval Vessel Register: TAYLOR (FFG 50)"|S813|+2026-12-27T00:00:00Z/11
+Q253727|P137|Q11220|P582|+1920-05-15T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=1919"|S1476|en:"Naval Vessel Register: MAINE (BB 10)"|S813|+2026-12-27T00:00:00Z/11
+Q2627778|P137|Q11220|P582|+2025-09-25T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=2242"|S1476|en:"Naval Vessel Register: DEVASTATOR (MCM 6)"|S813|+2026-12-27T00:00:00Z/11
+Q2700368|P137|Q11220|P582|+1914-07-30T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=1971"|S1476|en:"Naval Vessel Register: IDAHO (BB 24)"|S813|+2026-12-27T00:00:00Z/11
+Q2703402|P137|Q11220|P582|+1920-05-15T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=1917"|S1476|en:"Naval Vessel Register: WISCONSIN (BB 9)"|S813|+2026-12-27T00:00:00Z/11
+Q2703928|P137|Q11220|P582|+1920-08-06T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=1924"|S1476|en:"Naval Vessel Register: NEW JERSEY (BB 16)"|S813|+2026-12-27T00:00:00Z/11
+Q2706100|P137|Q11220|P582|+1920-05-07T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=1922"|S1476|en:"Naval Vessel Register: ALABAMA (BB 8)"|S813|+2026-12-27T00:00:00Z/11
+Q272560|P137|Q11220|P582|+1992-03-31T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5083"|S1476|en:"Naval Vessel Register: MISSOURI (BB 63)"|S813|+2026-12-27T00:00:00Z/11
+Q3258981|P137|Q11220|P582|+2000-03-15T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=1457"|S1476|en:"Naval Vessel Register: CLARK (FFG 11)"|S813|+2026-12-27T00:00:00Z/11
+Q3267165|P137|Q11220|P582|+1920-06-30T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=1926"|S1476|en:"Naval Vessel Register: RHODE ISLAND (BB 17)"|S813|+2026-12-27T00:00:00Z/11
+Q3267173|P137|Q11220|P582|+1922-05-31T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=1923"|S1476|en:"Naval Vessel Register: OHIO (BB 12)"|S813|+2026-12-27T00:00:00Z/11
+Q3273220|P137|Q11220|P582|+1921-12-01T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=2402"|S1476|en:"Naval Vessel Register: MINNESOTA (BB 22)"|S813|+2026-12-27T00:00:00Z/11
+Q3273984|P137|Q11220|P582|+1920-07-02T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=1927"|S1476|en:"Naval Vessel Register: NEBRASKA (BB 14)"|S813|+2026-12-27T00:00:00Z/11
+Q3273998|P137|Q11220|P582|+1920-08-13T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=1925"|S1476|en:"Naval Vessel Register: VIRGINIA (BB 13)"|S813|+2026-12-27T00:00:00Z/11
+Q3274010|P137|Q11220|P582|+1914-07-21T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=1970"|S1476|en:"Naval Vessel Register: MISSISSIPPI (BB 23)"|S813|+2026-12-27T00:00:00Z/11
+Q371294|P137|Q11220|P582|+2022-08-22T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=2213"|S1476|en:"Naval Vessel Register: PROVIDENCE (SSN 719)"|S813|+2026-12-27T00:00:00Z/11
+Q4384667|P137|Q11220|P582|+1921-12-16T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=2400"|S1476|en:"Naval Vessel Register: KANSAS (BB 21)"|S813|+2026-12-27T00:00:00Z/11
+Q4384690|P137|Q11220|P582|+1920-06-30T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=2398"|S1476|en:"Naval Vessel Register: VERMONT (BB 20)"|S813|+2026-12-27T00:00:00Z/11
+Q476218|P137|Q11220|P582|+2023-09-29T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5114"|S1476|en:"Naval Vessel Register: BUNKER HILL (CG 52)"|S813|+2026-12-27T00:00:00Z/11
+Q478298|P137|Q11220|P582|+2015-05-22T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=2494"|S1476|en:"Naval Vessel Register: SAMUEL B ROBERTS (FFG 58)"|S813|+2026-12-27T00:00:00Z/11
+Q495288|P137|Q11220|P582|+2026-09-30T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5129"|S1476|en:"Naval Vessel Register: SHILOH (CG 67)"|S813|+2026-12-27T00:00:00Z/11
+Q562161|P137|Q11220|P582|+1990-10-26T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5081"|S1476|en:"Naval Vessel Register: IOWA (BB 61)"|S813|+2026-12-27T00:00:00Z/11
+Q562230|P137|Q11220|P582|+1970-06-27T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=707"|S1476|en:"Naval Vessel Register: YORKTOWN (CVS 10)"|S813|+2026-12-27T00:00:00Z/11
+Q567967|P137|Q11220|P582|+2024-12-20T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=2215"|S1476|en:"Naval Vessel Register: CHICAGO (SSN 721)"|S813|+2026-12-27T00:00:00Z/11
+Q594359|P137|Q11220|P582|+1920-07-15T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=1929"|S1476|en:"Naval Vessel Register: GEORGIA (BB 15)"|S813|+2026-12-27T00:00:00Z/11
+Q604211|P137|Q11220|P582|+2025-09-30T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5120"|S1476|en:"Naval Vessel Register: PHILIPPINE SEA (CG 58)"|S813|+2026-12-27T00:00:00Z/11
+Q6958895|P137|Q11220|P582|+1996-06-14T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=2348"|S1476|en:"Naval Vessel Register: GALLERY (FFG 26)"|S813|+2026-12-27T00:00:00Z/11
+Q751462|P137|Q11220|P582|+2025-09-29T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5122"|S1476|en:"Naval Vessel Register: NORMANDY (CG 60)"|S813|+2026-12-27T00:00:00Z/11
+Q7868210|P137|Q11220|P582|+1959-04-21T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=484"|S1476|en:"Naval Vessel Register: CHARA (AE 31)"|S813|+2026-12-27T00:00:00Z/11
+Q7868332|P137|Q11220|P582|+2023-03-28T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=2256"|S1476|en:"Naval Vessel Register: CHINOOK (PC 9)"|S813|+2026-12-27T00:00:00Z/11
+Q7868857|P137|Q11220|P582|+2023-09-29T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=3738"|S1476|en:"Naval Vessel Register: DETROIT (LCS 7)"|S813|+2026-12-27T00:00:00Z/11
+Q7868866|P137|Q11220|P582|+2025-09-03T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=2249"|S1476|en:"Naval Vessel Register: DEXTROUS (MCM 13)"|S813|+2026-12-27T00:00:00Z/11
+Q7868867|P137|Q11220|P582|+1959-06-30T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=626"|S1476|en:"Naval Vessel Register: DIACHENKO (LPR 123)"|S813|+2026-12-27T00:00:00Z/11
+Q7869202|P137|Q11220|P582|+1958-06-27T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=1075"|S1476|en:"Naval Vessel Register: ERBEN (DD 631)"|S813|+2026-12-27T00:00:00Z/11
+Q7869493|P137|Q11220|P582|+2002-10-05T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=2329"|S1476|en:"Naval Vessel Register: FREDERICK (LST 1184)"|S813|+2026-12-27T00:00:00Z/11
+Q7869739|P137|Q11220|P582|+2025-09-04T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=2247"|S1476|en:"Naval Vessel Register: GLADIATOR (MCM 11)"|S813|+2026-12-27T00:00:00Z/11
+Q7871298|P137|Q11220|P582|+2023-09-29T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5452"|S1476|en:"Naval Vessel Register: LITTLE ROCK (LCS 9)"|S813|+2026-12-27T00:00:00Z/11
+Q7871815|P137|Q11220|P582|+2023-09-29T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5306"|S1476|en:"Naval Vessel Register: MILWAUKEE (LCS 5)"|S813|+2026-12-27T00:00:00Z/11
+Q7872256|P137|Q11220|P582|+1992-10-01T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=2323"|S1476|en:"Naval Vessel Register: NEWPORT (LST 1179)"|S813|+2026-12-27T00:00:00Z/11
+Q7874031|P137|Q11220|P582|+2025-09-24T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=2239"|S1476|en:"Naval Vessel Register: SENTRY (MCM 3)"|S813|+2026-12-27T00:00:00Z/11
+Q7874191|P137|Q11220|P582|+2022-03-16T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5215"|S1476|en:"Naval Vessel Register: SKENANDOA (YTB 835)"|S813|+2026-12-27T00:00:00Z/11
+Q7874461|P137|Q11220|P582|+1993-09-30T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=2325"|S1476|en:"Naval Vessel Register: SUMTER (LST 1181)"|S813|+2026-12-27T00:00:00Z/11
+Q821893|P137|Q11220|P582|+2024-07-26T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5131"|S1476|en:"Naval Vessel Register: VICKSBURG (CG 69)"|S813|+2026-12-27T00:00:00Z/11
+Q846114|P137|Q11220|P582|+2024-09-27T00:00:00Z/11|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5116"|S1476|en:"Naval Vessel Register: ANTIETAM (CG 54)"|S813|+2026-12-27T00:00:00Z/11
+Q20642605|P137|Q11220|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=4493"|S1476|en:"Naval Vessel Register: WICHITA (LCS 13)"|S813|+2026-12-27T00:00:00Z/11
+Q20642597|P137|Q11220|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=4645"|S1476|en:"Naval Vessel Register: BILLINGS (LCS 15)"|S813|+2026-12-27T00:00:00Z/11
+Q20880578|P137|Q11220|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5556"|S1476|en:"Naval Vessel Register: COOPERSTOWN (LCS 23)"|S813|+2026-12-27T00:00:00Z/11
+Q48975185|P137|Q11220|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5917"|S1476|en:"Naval Vessel Register: SAVANNAH (LCS 28)"|S813|+2026-12-27T00:00:00Z/11
+Q30597778|P137|Q11220|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5422"|S1476|en:"Naval Vessel Register: HERSHEL Woody WILLIAMS (ESB 4)"|S813|+2026-12-27T00:00:00Z/11
+Q54933192|P137|Q11220|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5741"|S1476|en:"Naval Vessel Register: MIGUEL KEITH (ESB 5)"|S813|+2026-12-27T00:00:00Z/11
+Q104869684|P137|Q11220|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=7810"|S1476|en:"Naval Vessel Register: JOHN L CANLEY (ESB 6)"|S813|+2026-12-27T00:00:00Z/11
+Q1808834|P8047|Q30|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=954"|S1476|en:"Naval Vessel Register: DEWEY (DDG 105)"|S813|+2026-12-27T00:00:00Z/11
+Q15239215|P8047|Q30|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=1869"|S1476|en:"Naval Vessel Register: PAUL IGNATIUS (DDG 117)"|S813|+2026-12-27T00:00:00Z/11
+Q15239220|P8047|Q30|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=4495"|S1476|en:"Naval Vessel Register: DANIEL INOUYE (DDG 118)"|S813|+2026-12-27T00:00:00Z/11
+Q19876033|P8047|Q30|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=4647"|S1476|en:"Naval Vessel Register: DELBERT D BLACK (DDG 119)"|S813|+2026-12-27T00:00:00Z/11
+Q24905215|P8047|Q30|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=4649"|S1476|en:"Naval Vessel Register: FRANK E PETERSEN JR (DDG 121)"|S813|+2026-12-27T00:00:00Z/11
+Q26883551|P8047|Q30|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=4650"|S1476|en:"Naval Vessel Register: JOHN BASILONE (DDG 122)"|S813|+2026-12-27T00:00:00Z/11
+Q20642605|P8047|Q30|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=4493"|S1476|en:"Naval Vessel Register: WICHITA (LCS 13)"|S813|+2026-12-27T00:00:00Z/11
+Q20642597|P8047|Q30|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=4645"|S1476|en:"Naval Vessel Register: BILLINGS (LCS 15)"|S813|+2026-12-27T00:00:00Z/11
+Q20642604|P8047|Q30|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5420"|S1476|en:"Naval Vessel Register: ST LOUIS (LCS 19)"|S813|+2026-12-27T00:00:00Z/11
+Q22061021|P8047|Q30|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5554"|S1476|en:"Naval Vessel Register: MINNEAPOLIS-SAINT PAUL (LCS 21)"|S813|+2026-12-27T00:00:00Z/11
+Q20880578|P8047|Q30|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5556"|S1476|en:"Naval Vessel Register: COOPERSTOWN (LCS 23)"|S813|+2026-12-27T00:00:00Z/11
+Q27627735|P8047|Q30|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5560"|S1476|en:"Naval Vessel Register: MARINETTE (LCS 25)"|S813|+2026-12-27T00:00:00Z/11
+Q48818227|P8047|Q30|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=6161"|S1476|en:"Naval Vessel Register: NANTUCKET (LCS 27)"|S813|+2026-12-27T00:00:00Z/11
+Q60747944|P8047|Q30|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=7570"|S1476|en:"Naval Vessel Register: BELOIT (LCS 29)"|S813|+2026-12-27T00:00:00Z/11
+Q65967022|P8047|Q30|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=7665"|S1476|en:"Naval Vessel Register: CLEVELAND (LCS 31)"|S813|+2026-12-27T00:00:00Z/11
+Q48975185|P8047|Q30|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5917"|S1476|en:"Naval Vessel Register: SAVANNAH (LCS 28)"|S813|+2026-12-27T00:00:00Z/11
+Q55636427|P8047|Q30|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=6163"|S1476|en:"Naval Vessel Register: CANBERRA (LCS 30)"|S813|+2026-12-27T00:00:00Z/11
+Q2302386|P8047|Q30|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=1998"|S1476|en:"Naval Vessel Register: PASADENA (SSN 752)"|S813|+2026-12-27T00:00:00Z/11
+Q978610|P8047|Q30|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5377"|S1476|en:"Naval Vessel Register: NEW MEXICO (SSN 779)"|S813|+2026-12-27T00:00:00Z/11
+Q1628755|P8047|Q30|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5545"|S1476|en:"Naval Vessel Register: MISSISSIPPI (SSN 782)"|S813|+2026-12-27T00:00:00Z/11
+Q22947789|P8047|Q30|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5547"|S1476|en:"Naval Vessel Register: MONTANA (SSN 794)"|S813|+2026-12-27T00:00:00Z/11
+Q505812|P8047|Q30|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5471"|S1476|en:"Naval Vessel Register: MESA VERDE (LPD 19)"|S813|+2026-12-27T00:00:00Z/11
+Q660131|P8047|Q30|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5491"|S1476|en:"Naval Vessel Register: GREEN BAY (LPD 20)"|S813|+2026-12-27T00:00:00Z/11
+Q1550247|P8047|Q30|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5540"|S1476|en:"Naval Vessel Register: NEW YORK (LPD 21)"|S813|+2026-12-27T00:00:00Z/11
+Q1571199|P8047|Q30|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=107"|S1476|en:"Naval Vessel Register: SAN DIEGO (LPD 22)"|S813|+2026-12-27T00:00:00Z/11
+Q1680995|P8047|Q30|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=957"|S1476|en:"Naval Vessel Register: ANCHORAGE (LPD 23)"|S813|+2026-12-27T00:00:00Z/11
+Q16223006|P8047|Q30|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=4100"|S1476|en:"Naval Vessel Register: PORTLAND (LPD 27)"|S813|+2026-12-27T00:00:00Z/11
+Q55063953|P8047|Q30|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=7336"|S1476|en:"Naval Vessel Register: RICHARD M MCCOOL JR (LPD 29)"|S813|+2026-12-27T00:00:00Z/11
+Q2468974|P8047|Q30|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=2438"|S1476|en:"Naval Vessel Register: COMSTOCK (LSD 45)"|S813|+2026-12-27T00:00:00Z/11
+Q2471385|P8047|Q30|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=2439"|S1476|en:"Naval Vessel Register: TORTUGA (LSD 46)"|S813|+2026-12-27T00:00:00Z/11
+Q847786|P8047|Q30|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=2441"|S1476|en:"Naval Vessel Register: ASHLAND (LSD 48)"|S813|+2026-12-27T00:00:00Z/11
+Q30597778|P8047|Q30|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5422"|S1476|en:"Naval Vessel Register: HERSHEL Woody WILLIAMS (ESB 4)"|S813|+2026-12-27T00:00:00Z/11
+Q54933192|P8047|Q30|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5741"|S1476|en:"Naval Vessel Register: MIGUEL KEITH (ESB 5)"|S813|+2026-12-27T00:00:00Z/11
+Q104869684|P8047|Q30|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=7810"|S1476|en:"Naval Vessel Register: JOHN L CANLEY (ESB 6)"|S813|+2026-12-27T00:00:00Z/11
+Q838418|Lde|"USS Robert Smalls"
+Q838418|Ade|"USS Chancellorsville"
+Q838418|Len|"USS Robert Smalls"
+Q838418|Aen|"USS Chancellorsville"
+Q838418|Les|"USS Robert Smalls (CG-62)"
+Q838418|Aes|"USS Chancellorsville (CG-62)"
+Q838418|Lga|"USS Robert Smalls"
+Q838418|Aga|"USS Chancellorsville"
+Q838418|Lhr|"USS Robert Smalls"
+Q838418|Ahr|"USS Chancellorsville"
+Q838418|Lmul|"USS Robert Smalls"
+Q838418|Amul|"USS Chancellorsville"
+Q838418|Lsh|"USS Robert Smalls (CG-62)"
+Q838418|Ash|"USS Chancellorsville (CG-62)"
+Q838418|Luk|"USS Robert Smalls"
+Q838418|Auk|"USS Chancellorsville"
+Q838418|P1448|en:"USS Robert Smalls"|S854|"https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5124"|S1476|en:"Naval Vessel Register: USS ROBERT SMALLS (CG 62), ex-CHANCELLORSVILLE"|S813|+2026-12-27T00:00:00Z/11

@@ -1,0 +1,24 @@
+# US Navy fleet review (27 December 2026)
+
+Scope: ships operated by the United States Navy (Q11220). Military Sealift Command and the Coast Guard are separate fleets. Source: the Naval Vessel Register (NVR).
+
+## Batch: `next_quickstatements.txt` (120 lines)
+
+- **62 operator statements ended**, each at the later of the NVR decommissioning and out-of-service dates. Matched on both hull number and name. 57 of these items then have no current operator; 5 keep a foreign navy.
+- **7 commissioned ships added** to the fleet: Wichita, Billings, Cooperstown, Savannah, Hershel "Woody" Williams, Miguel Keith, John L. Canley.
+- **34 flags added.** The NVR does not state a flag; US is inferred from the ship being in commission.
+- **Rename:** USS Chancellorsville to USS Robert Smalls, with no start date because the NVR gives none.
+
+Lint: 0 errors, 0 warnings. Preview: 0 failing lines.
+
+## Current fleet
+
+The NVR lists 237 ships in commission, and all have a Wikidata item. USS Pueblo keeps its North Korean flag on Wikidata; it is still held there.
+
+## Not settled
+
+- **The list is still far from clean.** `us_navy.csv` has 4,031 rows; this batch removes 62 and adds 7.
+- **165 struck or disposed ships** matched the NVR but it gives no decommissioning or out-of-service date. Most show a struck date, which is only the latest the Navy could have operated them.
+- **Older ships** mostly are not in the NVR, which says ships disposed of before 1987 are largely missing. DANFS (www.history.navy.mil) is the likely source.
+- `us_navy_stale_candidates.csv`: 1,634 rows still to check, made before the batch. They are candidates, not confirmed errors.
+- Service craft and MSC ships in the fleet list were not checked against a current roster.
