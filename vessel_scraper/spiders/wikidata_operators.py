@@ -516,3 +516,291 @@ class WikidataTUICruisesSpider(WikidataOperatorSpider):
     default_entity_qids = ("Q325780", "Q18636345")
     require_imo = True  # keeps ships, not the shared-name list items
     default_fleet_slug = "tui_cruises"
+
+
+class WikidataSvitzerSpider(WikidataOperatorSpider):
+    name = "wikidata_svitzer"
+    default_operator = "Svitzer"
+    default_entity_qids = ("Q10686364",)
+    default_instance_of = WATERCRAFT_CLASSES
+    default_fleet_slug = "svitzer"
+
+
+class WikidataBoludaTowageSpider(WikidataOperatorSpider):
+    name = "wikidata_boluda_towage"
+    default_operator = "Boluda Towage"
+    # Wikidata has several items for Boluda Corporacion Maritima, one of them for
+    # its Rotterdam towage business (Q113458667).
+    default_entity_qids = ("Q114508605", "Q113458667", "Q108187167", "Q136311109")
+    default_instance_of = WATERCRAFT_CLASSES
+    default_fleet_slug = "boluda_towage"
+
+
+class WikidataFairplayTowageSpider(WikidataOperatorSpider):
+    name = "wikidata_fairplay_towage"
+    default_operator = "Fairplay Towage"
+    default_entity_qids = ("Q1393379",)
+    default_instance_of = WATERCRAFT_CLASSES
+    default_fleet_slug = "fairplay_towage"
+
+
+class WikidataWanHaiSpider(WikidataOperatorSpider):
+    name = "wikidata_wan_hai"
+    default_operator = "Wan Hai Lines"
+    default_entity_qids = ("Q2547786",)
+    require_imo = True  # many ships are typed only as "ship"; use the IMO number
+    default_fleet_slug = "wan_hai"
+
+
+class WikidataXPressFeedersSpider(WikidataOperatorSpider):
+    name = "wikidata_x_press_feeders"
+    default_operator = "X-Press Feeders"
+    default_entity_qids = ("Q26794611",)
+    require_imo = True  # many ships are typed only as "ship"; use the IMO number
+    default_fleet_slug = "x_press_feeders"
+
+
+class WikidataPILSpider(WikidataOperatorSpider):
+    name = "wikidata_pil"
+    default_operator = "Pacific International Lines"
+    default_entity_qids = ("Q1499313",)
+    require_imo = True  # many ships are typed only as "ship"; use the IMO number
+    default_fleet_slug = "pil"
+
+
+class WikidataGoldenOceanSpider(WikidataOperatorSpider):
+    name = "wikidata_golden_ocean"
+    default_operator = "Golden Ocean Group"
+    default_entity_qids = ("Q2504058",)
+    require_imo = True  # many ships are typed only as "ship"; use the IMO number
+    default_fleet_slug = "golden_ocean"
+
+
+class WikidataNaviosSpider(WikidataOperatorSpider):
+    name = "wikidata_navios"
+    default_operator = "Navios Group"
+    default_entity_qids = ("Q6982488",)
+    require_imo = True  # many ships are typed only as "ship"; use the IMO number
+    default_fleet_slug = "navios"
+
+
+class WikidataStarBulkSpider(WikidataOperatorSpider):
+    name = "wikidata_star_bulk"
+    default_operator = "Star Bulk Carriers"
+    default_entity_qids = ("Q142381373",)
+    require_imo = True  # many ships are typed only as "ship"; use the IMO number
+    default_fleet_slug = "star_bulk"
+
+
+class WikidataBergeBulkSpider(WikidataOperatorSpider):
+    name = "wikidata_berge_bulk"
+    default_operator = "Berge Bulk"
+    default_entity_qids = ("Q98636449",)
+    require_imo = True  # many ships are typed only as "ship"; use the IMO number
+    default_fleet_slug = "berge_bulk"
+
+
+class WikidataTORMSpider(WikidataOperatorSpider):
+    name = "wikidata_torm"
+    default_operator = "TORM"
+    default_entity_qids = ("Q694872",)
+    require_imo = True  # many ships are typed only as "ship"; use the IMO number
+    default_fleet_slug = "torm"
+
+
+class WikidataBahriSpider(WikidataOperatorSpider):
+    name = "wikidata_bahri"
+    default_operator = "Bahri"
+    default_entity_qids = ("Q12188930",)
+    require_imo = True  # many ships are typed only as "ship"; use the IMO number
+    default_fleet_slug = "bahri"
+
+
+class WikidataFrontlineSpider(WikidataOperatorSpider):
+    name = "wikidata_frontline"
+    default_operator = "Frontline"
+    default_entity_qids = ("Q529157",)
+    require_imo = True  # many ships are typed only as "ship"; use the IMO number
+    default_fleet_slug = "frontline"
+
+
+class WikidataNITCSpider(WikidataOperatorSpider):
+    name = "wikidata_nitc"
+    default_operator = "National Iranian Tanker Company"
+    default_entity_qids = ("Q6973855",)
+    require_imo = True  # many ships are typed only as "ship"; use the IMO number
+    default_fleet_slug = "nitc"
+
+
+class WikidataTidewaterSpider(WikidataOperatorSpider):
+    name = "wikidata_tidewater"
+    default_operator = "Tidewater"
+    # Tidewater and its Norwegian subsidiary, Tidewater Marine AS.
+    default_entity_qids = ("Q7800873", "Q30338699")
+    default_instance_of = WATERCRAFT_CLASSES
+    default_fleet_slug = "tidewater"
+
+
+class WikidataIndianNavySpider(WikidataOperatorSpider):
+    name = "wikidata_indian_navy"
+    default_operator = "Indian Navy"
+    default_entity_qids = ("Q356359",)
+    default_instance_of = WATERCRAFT_CLASSES
+    default_fleet_slug = "indian_navy"
+    exclude_decommissioned = True
+
+
+class WikidataRoyalThaiNavySpider(WikidataOperatorSpider):
+    name = "wikidata_royal_thai_navy"
+    default_operator = "Royal Thai Navy"
+    default_entity_qids = ("Q2427907",)
+    default_instance_of = WATERCRAFT_CLASSES
+    default_fleet_slug = "royal_thai_navy"
+    exclude_decommissioned = True
+
+
+class WikidataItalianNavySpider(WikidataOperatorSpider):
+    """The Royal Italian Navy (to 1946) is a separate item and not included."""
+
+    name = "wikidata_italian_navy"
+    default_operator = "Italian Navy"
+    default_entity_qids = ("Q833040",)
+    default_instance_of = WATERCRAFT_CLASSES
+    default_fleet_slug = "italian_navy"
+    exclude_decommissioned = True
+
+
+class WikidataSwedishNavySpider(WikidataOperatorSpider):
+    name = "wikidata_swedish_navy"
+    default_operator = "Swedish Navy"
+    default_entity_qids = ("Q1141396",)
+    default_instance_of = WATERCRAFT_CLASSES
+    default_fleet_slug = "swedish_navy"
+    exclude_decommissioned = True
+
+
+class WikidataRoyalNavySpider(WikidataOperatorSpider):
+    name = "wikidata_royal_navy"
+    default_operator = "Royal Navy"
+    default_entity_qids = ("Q172771",)
+    default_instance_of = WATERCRAFT_CLASSES
+    default_fleet_slug = "royal_navy"
+    exclude_decommissioned = True
+
+
+class WikidataFrenchNavySpider(WikidataOperatorSpider):
+    name = "wikidata_french_navy"
+    default_operator = "French Navy"
+    default_entity_qids = ("Q217406",)
+    default_instance_of = WATERCRAFT_CLASSES
+    default_fleet_slug = "french_navy"
+    exclude_decommissioned = True
+
+
+class WikidataGrimaldiLinesSpider(WikidataOperatorSpider):
+    name = "wikidata_grimaldi_lines"
+    default_operator = "Grimaldi Lines"
+    # Grimaldi Lines and Grimaldi Group. Finnlines, Minoan Lines and Atlantic
+    # Container Line have their own spiders.
+    default_entity_qids = ("Q1546804", "Q1057367")
+    require_imo = True  # many ships are typed only as "ship"; use the IMO number
+    default_fleet_slug = "grimaldi_lines"
+
+
+class WikidataFinnlinesSpider(WikidataOperatorSpider):
+    name = "wikidata_finnlines"
+    default_operator = "Finnlines"
+    default_entity_qids = ("Q1418246",)
+    require_imo = True  # many ships are typed only as "ship"; use the IMO number
+    default_fleet_slug = "finnlines"
+
+
+class WikidataMinoanLinesSpider(WikidataOperatorSpider):
+    name = "wikidata_minoan_lines"
+    default_operator = "Minoan Lines"
+    default_entity_qids = ("Q1759533",)
+    require_imo = True  # many ships are typed only as "ship"; use the IMO number
+    default_fleet_slug = "minoan_lines"
+
+
+class WikidataAtlanticContainerLineSpider(WikidataOperatorSpider):
+    name = "wikidata_atlantic_container_line"
+    default_operator = "Atlantic Container Line"
+    default_entity_qids = ("Q756363",)
+    require_imo = True  # many ships are typed only as "ship"; use the IMO number
+    default_fleet_slug = "atlantic_container_line"
+
+
+class WikidataWalleniusWilhelmsenSpider(WikidataOperatorSpider):
+    name = "wikidata_wallenius_wilhelmsen"
+    default_operator = "Wallenius Wilhelmsen"
+    default_entity_qids = (
+        "Q2090767",  # Wallenius Wilhelmsen
+        "Q96414217",  # Wallenius Wilhelmsen Logistics
+        "Q944620",  # Wallenius Lines
+        "Q947372",  # Wilh. Wilhelmsen
+        "Q43453233",  # EUKOR Car Carriers
+    )
+    require_imo = True  # many ships are typed only as "ship"; use the IMO number
+    default_fleet_slug = "wallenius_wilhelmsen"
+
+
+class WikidataHyundaiGlovisSpider(WikidataOperatorSpider):
+    name = "wikidata_hyundai_glovis"
+    default_operator = "Hyundai Glovis"
+    default_entity_qids = ("Q5962598",)
+    require_imo = True  # many ships are typed only as "ship"; use the IMO number
+    default_fleet_slug = "hyundai_glovis"
+
+
+class WikidataOdfjellSpider(WikidataOperatorSpider):
+    name = "wikidata_odfjell"
+    default_operator = "Odfjell"
+    default_entity_qids = ("Q1060378",)
+    require_imo = True  # many ships are typed only as "ship"; use the IMO number
+    default_fleet_slug = "odfjell"
+
+
+class WikidataStoltTankersSpider(WikidataOperatorSpider):
+    name = "wikidata_stolt_tankers"
+    default_operator = "Stolt Tankers"
+    # Stolt-Nielsen, the parent of Stolt Tankers.
+    default_entity_qids = ("Q3179970",)
+    require_imo = True  # many ships are typed only as "ship"; use the IMO number
+    default_fleet_slug = "stolt_tankers"
+
+
+class WikidataSpliethoffSpider(WikidataOperatorSpider):
+    name = "wikidata_spliethoff"
+    default_operator = "Spliethoff"
+    default_entity_qids = ("Q2147316",)
+    require_imo = True  # many ships are typed only as "ship"; use the IMO number
+    default_fleet_slug = "spliethoff"
+
+
+class WikidataRoyalWagenborgSpider(WikidataOperatorSpider):
+    name = "wikidata_royal_wagenborg"
+    default_operator = "Royal Wagenborg"
+    default_entity_qids = ("Q1614910",)
+    require_imo = True  # many ships are typed only as "ship"; use the IMO number
+    default_fleet_slug = "royal_wagenborg"
+
+
+class WikidataCroisiEuropeSpider(WikidataOperatorSpider):
+    name = "wikidata_croisieurope"
+    default_operator = "CroisiEurope"
+    default_entity_qids = ("Q1147111",)
+    # Cruise ship, which covers river cruise ships. Not require_imo: most river
+    # ships have no IMO number.
+    default_instance_of = ("Q39804",)
+    default_fleet_slug = "croisieurope"
+
+
+class WikidataAmaWaterwaysSpider(WikidataOperatorSpider):
+    name = "wikidata_amawaterways"
+    default_operator = "AmaWaterways"
+    default_entity_qids = ("Q4738966",)
+    # Cruise ship, which covers river cruise ships. Not require_imo: most river
+    # ships have no IMO number.
+    default_instance_of = ("Q39804",)
+    default_fleet_slug = "amawaterways"
