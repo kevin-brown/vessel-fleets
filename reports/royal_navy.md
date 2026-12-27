@@ -25,11 +25,10 @@ Scope: ships and submarines commissioned in the Royal Navy. The Royal Fleet Auxi
 
 ## Historical ships
 
-The remaining Royal Navy statements are ended by the sourced lines now in `next_quickstatements.txt` (1,287 ships) and three more files. No ship is ended twice.
+`next_quickstatements.txt` now also ends the statement on 4,937 historical ships: 1,287 from other sources (some with Wikipedia as well) and 3,650 from Wikipedia alone. Two more files cover the rest. No ship is ended twice.
 
 | File | Lines | End date | Reference |
 |---|---|---|---|
-| `royal_navy_ends_wikipedia.txt` | 3,650 | From the ship's own Wikipedia article | "Imported from English Wikipedia", with a permanent link |
 | `royal_navy_ends_dated.txt` | 53 | From an event on the item | None: the event has none |
 | `royal_navy_ends_unknown.txt` | 2,195 | Unknown value | None |
 
@@ -99,7 +98,7 @@ Check these before running; some may be the wrong ship.
 | Claudia (Q5631891) | 1807-08 | wrecked January 1809 |
 | Jersey (Q5632928) | 1694-05 | captured 1691 |
 
-- **Sold before being handed over (your call):** Apollo, Amazon, Arrow, Alacrity, Avenger, Broadsword, Battleaxe, Brazen, Brilliant and Peacock take the later decommissioning date. Only Wikipedia gives it, so they are in the Wikipedia file.
+- **Sold before being handed over (your call):** Apollo, Amazon, Arrow, Alacrity, Avenger, Broadsword, Battleaxe, Brazen, Brilliant and Peacock take the later decommissioning date. Only Wikipedia gives it, so they cite Wikipedia only.
 - **Andromeda, Sheffield F96, Cottesmore:** Wikipedia has the ship decommissioned before the sale month used.
 
 ## Leftover ships (also in `next_quickstatements.txt`)
