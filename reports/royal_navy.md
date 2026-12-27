@@ -1,6 +1,6 @@
 # Royal Navy fleet review, 27 December 2026
 
-**Run so far:** `next_quickstatements.txt` ran as [batch 92874](https://qs-dev.toolforge.org/batch/92874/), 1,412 of 1,412 done, and the Wikipedia file as [batch 92890](https://qs-dev.toolforge.org/batch/92890/), 3,650 of 3,650 done. Both files were then deleted. The sections below describe what they did. Still to run: a new `royal_navy_ends_wikipedia.txt` (833 lines, below), then the unknown (1,378) and dated (37) files. Line counts further down are from before the runs.
+**Run so far:** `next_quickstatements.txt` ran as [batch 92874](https://qs-dev.toolforge.org/batch/92874/), 1,412 of 1,412 done, and the Wikipedia file as [batch 92890](https://qs-dev.toolforge.org/batch/92890/), 3,650 of 3,650 done. Both files were then deleted. The sections below describe what they did. Still to run: a new `royal_navy_ends_wikipedia.txt` (986 lines, name pages and class articles), then the unknown (1,226) and dated (36) files. Line counts further down are from before the runs.
 
 Scope: ships and submarines commissioned in the Royal Navy. The Royal Fleet Auxiliary and uncommissioned XV craft are left out.
 
@@ -129,6 +129,13 @@ Check these before running; some may be the wrong ship.
 - **Test:** on ships dated from other sources, the year agreed for 238 of 247.
 - **Left out:** entries with more than one end year, or where it is unclear whether a capture was how the ship was acquired or lost.
 - **Source copy:** some pages came from the live site, the rest from Wikimedia's database dump of early December 2026. Each reference links the revision read.
+
+## From the class articles
+
+- **153 more ships** get an end date from the table or list in their class's Wikipedia article.
+- **Matching:** within the ship's own class, by article link, or else name and launch year.
+- **Test:** on ships dated from other sources, the year agreed for 101 of 104.
+- **Left out:** rows where the ship went to another navy or owner before its final date.
 
 ## Question for you
 
