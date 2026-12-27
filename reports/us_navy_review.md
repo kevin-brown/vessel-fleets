@@ -23,9 +23,9 @@ Lint: 0 errors, 0 warnings. Preview: 0 failing lines. Run the whole file, once.
 
 ### Other statements
 
-- **868 start dates** on the Navy operator statement: acquisition (tables, yacht list) or commissioning (register, NavSource).
-- **679 service entry dates** and **456 retirement dates**.
-- **548 launch dates** and **430 keel dates**, as significant events. Launch years from the tables do not fill the spider's `year_built`.
+- **883 start dates** on the Navy operator statement: acquisition (tables, yacht list) or commissioning (register, NavSource).
+- **691 service entry dates** and **459 retirement dates**.
+- **550 launch dates** and **433 keel dates**, as significant events. Launch years from the tables do not fill the spider's `year_built`.
 - **82 losses**, as "shipwrecking" events.
 - **27 later operators** (Coast Guard, Army, Coast and Geodetic Survey and others), with an unknown end date. That they have ended is my inference.
 - **107 home ports** (current ships) and **441 builders**.
