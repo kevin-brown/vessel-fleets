@@ -568,12 +568,12 @@ class WikidataPILSpider(WikidataOperatorSpider):
     default_fleet_slug = "pil"
 
 
-class WikidataGoldenOceanSpider(WikidataOperatorSpider):
-    name = "wikidata_golden_ocean"
-    default_operator = "Golden Ocean Group"
-    default_entity_qids = ("Q2504058",)
+class WikidataCMBTechSpider(WikidataOperatorSpider):
+    name = "wikidata_cmb_tech"
+    default_operator = "CMB.TECH"
+    default_entity_qids = ("Q2188613",)
     require_imo = True  # many ships are typed only as "ship"; use the IMO number
-    default_fleet_slug = "golden_ocean"
+    default_fleet_slug = "cmb_tech"
 
 
 class WikidataNaviosSpider(WikidataOperatorSpider):
