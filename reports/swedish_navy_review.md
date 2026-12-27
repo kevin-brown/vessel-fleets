@@ -31,6 +31,15 @@ Wikidata. This review does not fix that backlog.
 - Left out: Skåne 1683, Göta and ships with no clear match. The destroyer list
   matched only by reused names.
 
+## From the individual Wikipedia pages (in the batch)
+
+46 retirement years and 26 start dates, each referenced as imported from
+Wikipedia with a link to the revision read. This now covers several ships listed
+below as left out, using Wikipedia's date where Three Decks differs (Estland,
+Halland, Tapperheten, Äran, af Chapman 1830, Skåne 1683, Göta, Illerim, Ulla
+Fersen), and Göteborg and Kalmar. Eugenie is still out (1888 or 1919).
+The coastal defence ships on Wikipedia's list are not in our fleet list at all.
+
 ## Cited to Wikipedia only (10 lines, your choice)
 
 Barbara (1962), Belos 1961 (1993), Björn (1919), Sjölejonet (1959), Valen (1944),
