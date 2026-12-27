@@ -435,3 +435,33 @@ Q83646138|P2790|12743|S854|"https://vesselregister.dnv.com/vesselregister/detail
 Q83646138|P4519|34301U191118|P1013|Q1332978|S854|"https://vesselregister.dnv.com/vesselregister/details/G130108"|S1476|en:"DNV Vessel Register: CMA CGM PUERTO ANTIOQUIA (IMO 9275050)"|S813|+2026-12-27T00:00:00Z/11
 +Q83646138|P793|Q27581330|P585|+2004-01-08T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G130108"|S1476|en:"DNV Vessel Register: CMA CGM PUERTO ANTIOQUIA (IMO 9275050)"|S813|+2026-12-27T00:00:00Z/11
 Q83646138|P5006|"G130108"|S854|"https://vesselregister.dnv.com/vesselregister/details/G130108"|S1476|en:"DNV Vessel Register: CMA CGM PUERTO ANTIOQUIA (IMO 9275050)"|S813|+2026-12-27T00:00:00Z/11
+Q143076112|P176|Q124423258|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9964297/cma-cgm-estoril"|S1476|en:"CMA CGM Group fleet: CMA CGM Estoril"|S813|+2026-12-27T00:00:00Z/11
+Q143076112|P2790|21489|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9964297/cma-cgm-estoril"|S1476|en:"CMA CGM Group fleet: CMA CGM Estoril"|S813|+2026-12-27T00:00:00Z/11
+Q143076112|P4519|19200.3U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9964297/cma-cgm-estoril"|S1476|en:"CMA CGM Group fleet: CMA CGM Estoril"|S813|+2026-12-27T00:00:00Z/11
+Q143076111|P2790|33253|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9926219/cma-cgm-etosha"|S1476|en:"CMA CGM Group fleet: CMA CGM Etosha"|S813|+2026-12-27T00:00:00Z/11
+Q143076111|P4519|74000U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9926219/cma-cgm-etosha"|S1476|en:"CMA CGM Group fleet: CMA CGM Etosha"|S813|+2026-12-27T00:00:00Z/11
+Q143076226|P2790|21503|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9953717/cma-cgm-indianapolis"|S1476|en:"CMA CGM Group fleet: CMA CGM Indianapolis"|S813|+2026-12-27T00:00:00Z/11
+Q143076226|P4519|18520U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9953717/cma-cgm-indianapolis"|S1476|en:"CMA CGM Group fleet: CMA CGM Indianapolis"|S813|+2026-12-27T00:00:00Z/11
+Q136745427|P2790|33312|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9925837/cma-cgm-khao-sok"|S1476|en:"CMA CGM Group fleet: CMA CGM Khao Sok"|S813|+2026-12-27T00:00:00Z/11
+Q136745427|P4519|75873U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9925837/cma-cgm-khao-sok"|S1476|en:"CMA CGM Group fleet: CMA CGM Khao Sok"|S813|+2026-12-27T00:00:00Z/11
+Q136745427|P2043|240U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9925837/cma-cgm-khao-sok"|S1476|en:"CMA CGM Group fleet: CMA CGM Khao Sok"|S813|+2026-12-27T00:00:00Z/11
+Q143076218|P2790|21512|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9994125/cma-cgm-le-mans"|S1476|en:"CMA CGM Group fleet: CMA CGM Le Mans"|S813|+2026-12-27T00:00:00Z/11
+Q143076218|P4519|19062.1U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9994125/cma-cgm-le-mans"|S1476|en:"CMA CGM Group fleet: CMA CGM Le Mans"|S813|+2026-12-27T00:00:00Z/11
+Q84263849|P176|Q142880597|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9673654/cma-cgm-longoni"|S1476|en:"CMA CGM Group fleet: CMA CGM Longoni"|S813|+2026-12-27T00:00:00Z/11
+Q84263849|P2790|7951|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9673654/cma-cgm-longoni"|S1476|en:"CMA CGM Group fleet: CMA CGM Longoni"|S813|+2026-12-27T00:00:00Z/11
+Q84263849|P4519|23673U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9673654/cma-cgm-longoni"|S1476|en:"CMA CGM Group fleet: CMA CGM Longoni"|S813|+2026-12-27T00:00:00Z/11
+Q84263849|P2043|169.99U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9673654/cma-cgm-longoni"|S1476|en:"CMA CGM Group fleet: CMA CGM Longoni"|S813|+2026-12-27T00:00:00Z/11
+Q143076106|P2790|71265|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1021104/cma-cgm-lorenzaccio"|S1476|en:"CMA CGM Group fleet: CMA CGM Lorenzaccio"|S813|+2026-12-27T00:00:00Z/11
+Q143076106|P4519|157930U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1021104/cma-cgm-lorenzaccio"|S1476|en:"CMA CGM Group fleet: CMA CGM Lorenzaccio"|S813|+2026-12-27T00:00:00Z/11
+Q143079151|P2790|33301|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9925825/cma-cgm-masai-mara"|S1476|en:"CMA CGM Group fleet: CMA CGM Masai Mara"|S813|+2026-12-27T00:00:00Z/11
+Q143079151|P4519|74000U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9925825/cma-cgm-masai-mara"|S1476|en:"CMA CGM Group fleet: CMA CGM Masai Mara"|S813|+2026-12-27T00:00:00Z/11
+Q143076209|P2790|21500|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9946075/cma-cgm-monaco"|S1476|en:"CMA CGM Group fleet: CMA CGM Monaco"|S813|+2026-12-27T00:00:00Z/11
+Q143076209|P4519|18520U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9946075/cma-cgm-monaco"|S1476|en:"CMA CGM Group fleet: CMA CGM Monaco"|S813|+2026-12-27T00:00:00Z/11
+-STATEMENT|Q84263849$17A98571-84F3-4215-B7E7-A520EEDF3AC6
+-STATEMENT|Q84263849$AA229A72-6E2D-4BE3-9797-0AF76CAC48D8
+CREATE
+LAST|Len|"Qingdao Yangfan Shipbuilding"
+LAST|Den|"shipyard in China"
+LAST|P31|Q190928|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9926219/cma-cgm-etosha"|S1476|en:"CMA CGM Group fleet: CMA CGM Etosha"|S813|+2026-12-27T00:00:00Z/11
+LAST|P31|Q190928|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9925837/cma-cgm-khao-sok"|S1476|en:"CMA CGM Group fleet: CMA CGM Khao Sok"|S813|+2026-12-27T00:00:00Z/11
+LAST|P17|Q148|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9926219/cma-cgm-etosha"|S1476|en:"CMA CGM Group fleet: CMA CGM Etosha"|S813|+2026-12-27T00:00:00Z/11

@@ -2,16 +2,58 @@
 
 Links without an earlier visit are built from the name, so some may not exist.
 
+## Operator not sourced
+
+The page's Operator field settles these.
+
+| Ship | IMO |
+|---|---|
+| [Stena Forecaster](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9214678/stena-forecaster) | 9214678 |
+| [CMA CGM Samson](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436379/cma-cgm-samson) | 9436379 |
+| [CMA CGM Christophe Colomb](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9453559/cma-cgm-christophe-colomb) | 9453559 |
+| [CMA CGM Amerigo Vespucci](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454395/cma-cgm-amerigo-vespucci) | 9454395 |
+| [CMA CGM Corte Real](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454400/cma-cgm-corte-real) | 9454400 |
+| [CMA CGM Laperouse](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454412/cma-cgm-laperouse) | 9454412 |
+| [CMA CGM Magellan](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454424/cma-cgm-magellan) | 9454424 |
+| [CMA CGM Alexander von Humboldt](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454448/cma-cgm-alexander-von-humboldt) | 9454448 |
+| [APL Le Havre](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9461881/apl-le-havre) | 9461881 |
+| [APL Qingdao](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9461893/apl-qingdao) | 9461893 |
+| [APL Southampton](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462017/apl-southampton) | 9462017 |
+| [APL Salalah](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462029/apl-salalah) | 9462029 |
+| [APL Yangshan](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9462031/apl-yangshan) | 9462031 |
+| [APL Paris](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9601302/apl-paris) | 9601302 |
+| [APL Dublin](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9601314/apl-dublin) | 9601314 |
+| [APL Temasek](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631955/apl-temasek) | 9631955 |
+| [APL Raffles](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631979/apl-raffles) | 9631979 |
+| [APL Changi](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631981/apl-changi) | 9631981 |
+| [APL Vanda](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9631993/apl-vanda) | 9631993 |
+| [APL Merlion](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632014/apl-merlion) | 9632014 |
+| [APL Fullerton](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632026/apl-fullerton) | 9632026 |
+| [APL Sentosa](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9632040/apl-sentosa) | 9632040 |
+| [CMA CGM Elbe](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9674529/cma-cgm-elbe) | 9674529 |
+| [CMA CGM Kerguelen](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9702132/cma-cgm-kerguelen) | 9702132 |
+| [CMA CGM Georg Forster](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9702144/cma-cgm-georg-forster) | 9702144 |
+| [CMA CGM Bougainville](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9702156/cma-cgm-bougainville) | 9702156 |
+| [CMA CGM Zheng He](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9706906/cma-cgm-zheng-he) | 9706906 |
+| [CMA CGM Marseille](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9709207/cma-cgm-marseille) | 9709207 |
+| [CMA CGM Carl Antoine](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729087/cma-cgm-carl-antoine) | 9729087 |
+| [CMA CGM Jacques Joseph](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729104/cma-cgm-jacques-joseph) | 9729104 |
+| [CMA CGM Estelle](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729116/cma-cgm-estelle) | 9729116 |
+| [CMA CGM Jean Gabriel](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729128/cma-cgm-jean-gabriel) | 9729128 |
+| [CMA CGM Hamlet](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9763710/cma-cgm-hamlet) | 9763710 |
+| [Kuo Long](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9796509/kuo-long) | 9796509 |
+| [Kuo Lin](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9796511/kuo-lin) | 9796511 |
+| [CMA CGM Greenland](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9895006/cma-cgm-greenland) | 9895006 |
+| [CMA CGM Mermaid](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9961283/cma-cgm-mermaid) | 9961283 |
+
 ## Missing delivery date or builder
 
 | Ship | IMO | Missing |
 |---|---|---|
-| [CMA CGM Estoril](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9964297/cma-cgm-estoril) | 9964297 | builder, TEU |
 | [CMA CGM Etosha](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9926219/cma-cgm-etosha) | 9926219 | builder |
 | [CMA CGM Indianapolis](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9953717/cma-cgm-indianapolis) | 9953717 | builder, TEU |
 | [CMA CGM Khao Sok](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9925837/cma-cgm-khao-sok) | 9925837 | builder |
 | [CMA CGM Le Mans](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9994125/cma-cgm-le-mans) | 9994125 | builder, TEU |
-| [CMA CGM Longoni](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9673654/cma-cgm-longoni) | 9673654 | builder |
 | [CMA CGM Lorenzaccio](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1021104/cma-cgm-lorenzaccio) | 1021104 | builder |
 | [CMA CGM Masai Mara](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9925825/cma-cgm-masai-mara) | 9925825 | builder |
 | [CMA CGM Monaco](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9946075/cma-cgm-monaco) | 9946075 | builder, TEU |
@@ -28,6 +70,7 @@ Links without an earlier visit are built from the name, so some may not exist.
 
 | Ship | IMO | Missing |
 |---|---|---|
+| [CMA CGM Estoril](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9964297/cma-cgm-estoril) | 9964297 | TEU |
 | [CMA CGM Fort Bourbon](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9966752/cma-cgm-fort-bourbon) | 9966752 | TEU |
 | [CMA CGM Fort James](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9966764/cma-cgm-fort-james) | 9966764 | TEU |
 | [CMA CGM Helium](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996721/cma-cgm-helium) | 9996721 | TEU |
