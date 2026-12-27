@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 386
+- **No end date:** 374
 - **A date but no source:** 2
 
 Current as of 27 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -275,7 +275,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | SS Digby | [Q131303606](https://www.wikidata.org/wiki/Q131303606) | 1913 armed merchant cruiser |  |
 | SS Patuca | [Q131304771](https://www.wikidata.org/wiki/Q131304771) | 1913 reefer ship converted to armed merchant cruiser |  |
 
-### 1914 to 1945 (81)
+### 1914 to 1945 (74)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -320,13 +320,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS St. Marys | [Q18763004](https://www.wikidata.org/wiki/Q18763004) | 1919 Town-class destroyer |  |
 | HMS Weybourne | [Q141489452](https://www.wikidata.org/wiki/Q141489452) | 1919 Aberdare-class minesweeper |  |
 | HMS Redwing | [Q106696038](https://www.wikidata.org/wiki/Q106696038) | 1933 submarine tender | [article](https://en.wikipedia.org/wiki/HMS_Redwing_%281933%29) |
-| MV Alexia | [Q11662896](https://www.wikidata.org/wiki/Q11662896) | 1934 Rapana-class merchant aircraft carrier | [article](https://en.wikipedia.org/wiki/MV_Alexia) |
-| MV Amastra | [Q6719222](https://www.wikidata.org/wiki/Q6719222) | 1934 Rapana-class merchant aircraft carrier | [article](https://en.wikipedia.org/wiki/MV_Amastra) |
-| MV Ancylus | [Q6719223](https://www.wikidata.org/wiki/Q6719223) | 1934 Rapana-class merchant aircraft carrier | [article](https://en.wikipedia.org/wiki/MV_Ancylus) |
-| MV Gadila | [Q2677293](https://www.wikidata.org/wiki/Q2677293) | 1934 Rapana-class merchant aircraft carrier | [article](https://en.wikipedia.org/wiki/MV_Gadila) |
-| MV Macoma | [Q2668798](https://www.wikidata.org/wiki/Q2668798) | 1935 Rapana-class merchant aircraft carier | [article](https://en.wikipedia.org/wiki/MV_Macoma) |
-| MV Miralda | [Q6719826](https://www.wikidata.org/wiki/Q6719826) | 1936 Rapana-class merchant aircraft carrier | [article](https://en.wikipedia.org/wiki/MV_Miralda) |
-| MV Adula | [Q11662890](https://www.wikidata.org/wiki/Q11662890) | 1937 Rapana-class merchant aircraft carrier | [article](https://en.wikipedia.org/wiki/MV_Adula) |
 | HMS Heliotrope | [Q12790655](https://www.wikidata.org/wiki/Q12790655) | 1940 Flower-class corvette |  |
 | HMS Tyne | [Q130614807](https://www.wikidata.org/wiki/Q130614807) | 1940 Hecla-class destroyer tender |  |
 | HMS Ranonculus | [Q19933964](https://www.wikidata.org/wiki/Q19933964) | 1941 Flower-class corvette |  |
@@ -370,7 +363,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Tenacity | [Q28935976](https://www.wikidata.org/wiki/Q28935976) | 1969 patrol vessel |  |
 | HMS Cutlass | [Q130614152](https://www.wikidata.org/wiki/Q130614152) | 1970 Scimitar-class fast training boat |  |
 
-### Year not in the description (60)
+### Year not in the description (55)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -421,11 +414,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | Lord Nelson | [Q5769644](https://www.wikidata.org/wiki/Q5769644) | name for three hired armed vessels of the Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Lord_Nelson) |
 | MTB 489 | [Q103928225](https://www.wikidata.org/wiki/Q103928225) | shipwreck off the Scottish coast |  |
 | MTB 702 | [Q103926014](https://www.wikidata.org/wiki/Q103926014) | shipwreck off the Scottish coast |  |
-| MV Empire MacAlpine | [Q6719508](https://www.wikidata.org/wiki/Q6719508) | World War II merchant ship of the United Kingdom | [article](https://en.wikipedia.org/wiki/MV_Empire_MacAlpine) |
-| MV Empire MacAndrew | [Q6719507](https://www.wikidata.org/wiki/Q6719507) | World War II merchant ship of the United Kingdom | [article](https://en.wikipedia.org/wiki/Empire_MacAndrew) |
-| MV Empire MacCallum | [Q6719511](https://www.wikidata.org/wiki/Q6719511) | World War II merchant ship of the United Kingdom | [article](https://en.wikipedia.org/wiki/MV_Empire_MacCallum) |
-| MV Empire MacKendrick | [Q6719517](https://www.wikidata.org/wiki/Q6719517) | World War II merchant ship of the United Kingdom | [article](https://en.wikipedia.org/wiki/MV_Empire_MacKendrick) |
-| MV Empire MacRae | [Q6719520](https://www.wikidata.org/wiki/Q6719520) | World War II merchant ship of the United Kingdom | [article](https://en.wikipedia.org/wiki/MV_Empire_MacRae) |
 | Nile | [Q5769648](https://www.wikidata.org/wiki/Q5769648) | cutter hired by the Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Nile) |
 | Nimrod | [Q16999052](https://www.wikidata.org/wiki/Q16999052) | cutter hired by the Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Nimrod) |
 | PS Glen Rosa | [Q7120840](https://www.wikidata.org/wiki/Q7120840) |  | [article](https://en.wikipedia.org/wiki/PS_Glen_Rosa) |
