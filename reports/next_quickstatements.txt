@@ -187,3 +187,83 @@ Q5473685|P137|Q1141396|P580|+1990-02-15T00:00:00Z/11|S143|Q169514|S4656|"https:/
 Q18335382|P137|Q1141396|P580|+1985-03-01T00:00:00Z/11|S143|Q169514|S4656|"https://sv.wikipedia.org/w/index.php?oldid=54897692"|S813|+2026-12-27T00:00:00Z/11
 Q10515286|P137|Q1141396|P580|+1990-01-10T00:00:00Z/11|S143|Q169514|S4656|"https://sv.wikipedia.org/w/index.php?oldid=57728541"|S813|+2026-12-27T00:00:00Z/11
 Q20379423|P137|Q1141396|P580|+1874-04-16T00:00:00Z/11|S143|Q169514|S4656|"https://sv.wikipedia.org/w/index.php?oldid=56288371"|S813|+2026-12-27T00:00:00Z/11
+Q60970021|P137|Q1141396|P580|+1994-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1392368729"|S813|+2026-12-27T00:00:00Z/11
+CREATE
+LAST|Len|"HSwMS Hector"
+LAST|Lsv|"HMS Hector"
+LAST|Den|"Swedish Navy tugboat (A254)"
+LAST|Dsv|"svenska marinens bogserbåt (A254)"
+LAST|P31|Q191826|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1392368729"|S813|+2026-12-27T00:00:00Z/11
+LAST|P137|Q1141396|P580|+2015-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1392368729"|S813|+2026-12-27T00:00:00Z/11
+LAST|P879|"A254"|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1392368729"|S813|+2026-12-27T00:00:00Z/11
+CREATE
+LAST|Len|"HSwMS Hercules"
+LAST|Lsv|"HMS Hercules"
+LAST|Den|"Swedish Navy tugboat (A255)"
+LAST|Dsv|"svenska marinens bogserbåt (A255)"
+LAST|P31|Q191826|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1392368729"|S813|+2026-12-27T00:00:00Z/11
+LAST|P137|Q1141396|P580|+2015-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1392368729"|S813|+2026-12-27T00:00:00Z/11
+LAST|P879|"A255"|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1392368729"|S813|+2026-12-27T00:00:00Z/11
+CREATE
+LAST|Len|"HSwMS Hermes"
+LAST|Lsv|"HMS Hermes"
+LAST|Den|"Swedish Navy harbour tugboat (A761)"
+LAST|Dsv|"svenska marinens hamnbogserare (A761)"
+LAST|P31|Q191826|S854|"https://www.fmv.se/aktuellt--press/aktuella-handelser/fmv-levererar-hamnbogserare-till-forsvarsmakten/"|S1476|sv:"FMV levererar hamnbogserare till Försvarsmakten"|S813|+2026-12-27T00:00:00Z/11
+LAST|P137|Q1141396|P580|+2024-10-00T00:00:00Z/10|S854|"https://www.fmv.se/aktuellt--press/aktuella-handelser/fmv-levererar-hamnbogserare-till-forsvarsmakten/"|S1476|sv:"FMV levererar hamnbogserare till Försvarsmakten"|S813|+2026-12-27T00:00:00Z/11
+LAST|P879|"A761"|S854|"https://www.fmv.se/aktuellt--press/aktuella-handelser/fmv-levererar-hamnbogserare-till-forsvarsmakten/"|S1476|sv:"FMV levererar hamnbogserare till Försvarsmakten"|S813|+2026-12-27T00:00:00Z/11
+CREATE
+LAST|Len|"HSwMS Hera"
+LAST|Lsv|"HMS Hera"
+LAST|Den|"Swedish Navy harbour tugboat (A762)"
+LAST|Dsv|"svenska marinens hamnbogserare (A762)"
+LAST|P31|Q191826|S854|"https://www.fmv.se/aktuellt--press/aktuella-handelser/fmv-levererar-hamnbogserare-till-forsvarsmakten/"|S1476|sv:"FMV levererar hamnbogserare till Försvarsmakten"|S813|+2026-12-27T00:00:00Z/11
+LAST|P137|Q1141396|P580|+2024-10-00T00:00:00Z/10|S854|"https://www.fmv.se/aktuellt--press/aktuella-handelser/fmv-levererar-hamnbogserare-till-forsvarsmakten/"|S1476|sv:"FMV levererar hamnbogserare till Försvarsmakten"|S813|+2026-12-27T00:00:00Z/11
+LAST|P879|"A762"|S854|"https://www.fmv.se/aktuellt--press/aktuella-handelser/fmv-levererar-hamnbogserare-till-forsvarsmakten/"|S1476|sv:"FMV levererar hamnbogserare till Försvarsmakten"|S813|+2026-12-27T00:00:00Z/11
+CREATE
+LAST|Len|"HSwMS Hebe"
+LAST|Lsv|"HMS Hebe"
+LAST|Den|"Swedish Navy harbour tugboat (A763)"
+LAST|Dsv|"svenska marinens hamnbogserare (A763)"
+LAST|P31|Q191826|S854|"https://www.fmv.se/aktuellt--press/aktuella-handelser/fmv-levererar-hamnbogserare-till-forsvarsmakten/"|S1476|sv:"FMV levererar hamnbogserare till Försvarsmakten"|S813|+2026-12-27T00:00:00Z/11
+LAST|P137|Q1141396|P580|+2024-10-00T00:00:00Z/10|S854|"https://www.fmv.se/aktuellt--press/aktuella-handelser/fmv-levererar-hamnbogserare-till-forsvarsmakten/"|S1476|sv:"FMV levererar hamnbogserare till Försvarsmakten"|S813|+2026-12-27T00:00:00Z/11
+LAST|P879|"A763"|S854|"https://www.fmv.se/aktuellt--press/aktuella-handelser/fmv-levererar-hamnbogserare-till-forsvarsmakten/"|S1476|sv:"FMV levererar hamnbogserare till Försvarsmakten"|S813|+2026-12-27T00:00:00Z/11
+CREATE
+LAST|Len|"HSwMS Heros"
+LAST|Lsv|"HMS Heros"
+LAST|Den|"Swedish Navy harbour tugboat (A764)"
+LAST|Dsv|"svenska marinens hamnbogserare (A764)"
+LAST|P31|Q191826|S854|"https://www.fmv.se/aktuellt--press/aktuella-handelser/fmv-levererar-hamnbogserare-till-forsvarsmakten/"|S1476|sv:"FMV levererar hamnbogserare till Försvarsmakten"|S813|+2026-12-27T00:00:00Z/11
+LAST|P137|Q1141396|P580|+2024-10-00T00:00:00Z/10|S854|"https://www.fmv.se/aktuellt--press/aktuella-handelser/fmv-levererar-hamnbogserare-till-forsvarsmakten/"|S1476|sv:"FMV levererar hamnbogserare till Försvarsmakten"|S813|+2026-12-27T00:00:00Z/11
+LAST|P879|"A764"|S854|"https://www.fmv.se/aktuellt--press/aktuella-handelser/fmv-levererar-hamnbogserare-till-forsvarsmakten/"|S1476|sv:"FMV levererar hamnbogserare till Försvarsmakten"|S813|+2026-12-27T00:00:00Z/11
+CREATE
+LAST|Len|"HSwMS Tyr"
+LAST|Lsv|"HMS Tyr"
+LAST|Den|"Swedish Navy harbour tugboat (702)"
+LAST|Dsv|"svenska marinens hamnbogserare (702)"
+LAST|P31|Q191826|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1392368729"|S813|+2026-12-27T00:00:00Z/11
+LAST|P137|Q1141396|P580|+1980-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1392368729"|S813|+2026-12-27T00:00:00Z/11
+LAST|P879|"702"|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1392368729"|S813|+2026-12-27T00:00:00Z/11
+CREATE
+LAST|Len|"HSwMS Ran"
+LAST|Lsv|"HMS Ran"
+LAST|Den|"Swedish Navy harbour tugboat (753)"
+LAST|Dsv|"svenska marinens hamnbogserare (753)"
+LAST|P31|Q191826|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1392368729"|S813|+2026-12-27T00:00:00Z/11
+LAST|P137|Q1141396|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1392368729"|S813|+2026-12-27T00:00:00Z/11
+LAST|P879|"753"|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1392368729"|S813|+2026-12-27T00:00:00Z/11
+CREATE
+LAST|Len|"HSwMS Eir"
+LAST|Lsv|"HMS Eir"
+LAST|Den|"Swedish Navy harbour tugboat (755)"
+LAST|Dsv|"svenska marinens hamnbogserare (755)"
+LAST|P31|Q191826|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1392368729"|S813|+2026-12-27T00:00:00Z/11
+LAST|P137|Q1141396|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1392368729"|S813|+2026-12-27T00:00:00Z/11
+LAST|P879|"755"|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1392368729"|S813|+2026-12-27T00:00:00Z/11
+CREATE
+LAST|Len|"HSwMS Rödnäbba"
+LAST|Lsv|"HMS Rödnäbba"
+LAST|Den|"Swedish Navy troop transport boat"
+LAST|Dsv|"svenska marinens trupptransportbåt"
+LAST|P31|Q35872|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1392368729"|S813|+2026-12-27T00:00:00Z/11
+LAST|P137|Q1141396|P580|+1990-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1392368729"|S813|+2026-12-27T00:00:00Z/11

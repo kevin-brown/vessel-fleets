@@ -40,6 +40,14 @@ Halland, Tapperheten, Äran, af Chapman 1830, Skåne 1683, Göta, Illerim, Ulla
 Fersen), and Göteborg and Kalmar. Eugenie is still out (1888 or 1919).
 The coastal defence ships on Wikipedia's list are not in our fleet list at all.
 
+## Missing ships (in the batch)
+
+- **Loke (A344):** operator and start added to the existing item Q60970021.
+- **10 new items:** Hector, Hercules, Hermes, Hera, Hebe, Heros, Tyr, Ran, Eir
+  and Rödnäbba. I found no existing item by name, but search was limited, so
+  check for duplicates if QuickStatements or Wikidata suggests one. No IMO
+  numbers: the only source for Hector's was a photo site.
+
 ## Cited to Wikipedia only (10 lines, your choice)
 
 Barbara (1962), Belos 1961 (1993), Björn (1919), Sjölejonet (1959), Valen (1944),
