@@ -21,7 +21,7 @@ Lint: 0 errors, 0 warnings. Preview: 0 failing lines. Run the whole file, once.
 | NavSource ship pages (other amphibious ships) | 14 | Struck, transferred or sold |
 | NavSource ship pages (destroyers) | 69 | Struck, transferred, sold or lost |
 | NavSource ship pages (Old Navy steam and sail) | 77 | Sold, struck or lost |
-| NavSource ship pages (mine warfare) | 76 | Struck, transferred, sold or lost |
+| NavSource ship pages (mine warfare) | 82 | Struck, transferred, sold or lost |
 | NavSource ship pages (LSTs) | 443 | First date it was struck, transferred, sold or lost |
 
 ### Other statements
