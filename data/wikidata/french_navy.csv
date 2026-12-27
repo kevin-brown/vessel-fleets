@@ -1,0 +1,1736 @@
+fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
+French Navy,French Navy,Belle Poule,6109244,228796000,France,,,,,,37.5,,,,https://www.wikidata.org/wiki/Q2894727
+French Navy,French Navy,Fulmar,8918019,,France,,,1991,,,39.8,340,,,https://www.wikidata.org/wiki/Q18762806
+French Navy,French Navy,Beautemps-Beaupré,9098361,,France,,,2002,,,80.64,3061,,,https://www.wikidata.org/wiki/Q2893298
+French Navy,French Navy,Andre Colin,9138719,,France,,,1996,,,34.9,293,,,https://www.wikidata.org/wiki/Q2847543
+French Navy,French Navy,Dupuy de Lôme,9282156,228716000,France,,,2004,,,102.4,4761,,,https://www.wikidata.org/wiki/Q3013569
+French Navy,French Navy,Pourquoi Pas ?,9285548,228207600,France,,,2005,,,107.60,7854,,,https://www.wikidata.org/wiki/Q656002
+French Navy,French Navy,Fanfare,9388895,,France,,,,,,138.06,9611,12782,,https://www.wikidata.org/wiki/Q11697663
+French Navy,French Navy,L'Astrolabe,9797539,228090600,France,,,2017,,,,2028,,,https://www.wikidata.org/wiki/Q22670074
+French Navy,French Navy,Béarn,,,France,,,1920,,,182.6,,,,https://www.wikidata.org/wiki/Q1019368
+French Navy,French Navy,Guépratte,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q10293224
+French Navy,French Navy,Thémis,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q10382294
+French Navy,French Navy,Casabianca,,,France,,,,,,92.3,,,,https://www.wikidata.org/wiki/Q1046629
+French Navy,French Navy,HMS Saint Pierre,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q104789595
+French Navy,French Navy,French cruiser Aréthuse,,,France,,,1884,,,,,,,https://www.wikidata.org/wiki/Q104789770
+French Navy,French Navy,HMS Muros,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q104791213
+French Navy,French Navy,HMS Hart,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q104791263
+French Navy,French Navy,French cruiser Dubourdieu,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q104862013
+French Navy,French Navy,Épervier,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q105575668
+French Navy,French Navy,Wattignies,,,France,,,,,,70.985,,,,https://www.wikidata.org/wiki/Q105587847
+French Navy,French Navy,Fleurus,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q105588163
+French Navy,French Navy,Bombe,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q105597832
+French Navy,French Navy,Couleuvrine,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q105597994
+French Navy,French Navy,Dague,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q105598101
+French Navy,French Navy,Sainte-Barbe,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q105600086
+French Navy,French Navy,Salve,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q105600338
+French Navy,French Navy,HMS Requin,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q105638507
+French Navy,French Navy,HMS Growler,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q105702115
+French Navy,French Navy,HMS Vimiera,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q107418637
+French Navy,French Navy,Kéréon,,,France,,,1992,,,,,,,https://www.wikidata.org/wiki/Q108283389
+French Navy,French Navy,Protet,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q108770664
+French Navy,French Navy,La Couanne,,,France,,,,,,23.5,,,,https://www.wikidata.org/wiki/Q108816579
+French Navy,French Navy,Adroit,,,France,,,1927,,,107.20,,,,https://www.wikidata.org/wiki/Q108860933
+French Navy,French Navy,Châteaurenault,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q1090795
+French Navy,French Navy,HMS Dart,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q110208326
+French Navy,French Navy,HMS Oroonoko,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q110376481
+French Navy,French Navy,HMS Diligent,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q110376553
+French Navy,French Navy,Dutch corvette Waakzaamheid,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q110565479
+French Navy,French Navy,HMS Conflict,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q110885719
+French Navy,French Navy,Dupetit-Thouars,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q111208467
+French Navy,French Navy,La Houssaye,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q111626295
+French Navy,French Navy,Mengam,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q111626307
+French Navy,French Navy,French battleship Henri IV,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q1118348
+French Navy,French Navy,HMS Fox Prize,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q111938129
+French Navy,French Navy,HMS Orford's Prize,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q111939748
+French Navy,French Navy,HMS Child's Play,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q111939755
+French Navy,French Navy,HMS Fame,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q111940106
+French Navy,French Navy,HMS Dunkirk's Prize,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q111940186
+French Navy,French Navy,HMS Sun Prize,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q111940535
+French Navy,French Navy,HMS Triton's Prize,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q111940563
+French Navy,French Navy,HMS Medway's Prize,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q111940876
+French Navy,French Navy,HMS Valeur,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q111943170
+French Navy,French Navy,HMS Milford,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q112168822
+French Navy,French Navy,Espadon,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q11290077
+French Navy,French Navy,Gascogne,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q11295942
+French Navy,French Navy,Clemenceau,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q11299609
+French Navy,French Navy,French destroyer Chevalier Paul,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q11308066
+French Navy,French Navy,Duquesne,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q11320766
+French Navy,French Navy,HMS Sorlings,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q113331486
+French Navy,French Navy,HMS Scarborough,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q113331530
+French Navy,French Navy,Francis Garnier,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q11333656
+French Navy,French Navy,HMS Scarborough,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q113364979
+French Navy,French Navy,Desaix,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q113599881
+French Navy,French Navy,Tonnerre,,,France,,,,,,199,,,,https://www.wikidata.org/wiki/Q1136319
+French Navy,French Navy,French patrol ship Auguste Bénébig,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q113833528
+French Navy,French Navy,Duperré,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q113835281
+French Navy,French Navy,La Saône,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q113839118
+French Navy,French Navy,French patrol ship Teriieroo a Teriierooiterai,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q113841204
+French Navy,French Navy,Jemmapes,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q114419886
+French Navy,French Navy,Jacques Chevallier,,,France,,,,,,194,,,,https://www.wikidata.org/wiki/Q114444714
+French Navy,French Navy,Courageuse,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q114774859
+French Navy,French Navy,Belliqueuse,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q114781358
+French Navy,French Navy,Amiral Ronarc'h,,,France,,,,,,122,,,,https://www.wikidata.org/wiki/Q115173679
+French Navy,French Navy,PA2,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q1152106
+French Navy,French Navy,Amiral Louzeau,,,France,,,,,,122,,,,https://www.wikidata.org/wiki/Q115242958
+French Navy,French Navy,Amiral Castex,,,France,,,,,,122,,,,https://www.wikidata.org/wiki/Q115243069
+French Navy,French Navy,French battleship Danton,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q1165058
+French Navy,French Navy,French battleship Suffren,,,France,,,1904,,,,,,,https://www.wikidata.org/wiki/Q1165087
+French Navy,French Navy,USS Retaliation,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q11661454
+French Navy,French Navy,HMS Babet,,,,1793,,1793,,,,,,,https://www.wikidata.org/wiki/Q11679588
+French Navy,French Navy,French destroyer Aigle,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q11684680
+French Navy,French Navy,Bombarde,,,France,,,,,,58.26,,,,https://www.wikidata.org/wiki/Q11688588
+French Navy,French Navy,Bélier,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q11689211
+French Navy,French Navy,Cavalier,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q11689463
+French Navy,French Navy,Chasseur,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q11689941
+French Navy,French Navy,Dague,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q11692634
+French Navy,French Navy,HMS Helena,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q116954234
+French Navy,French Navy,Faulx,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q11697718
+French Navy,French Navy,Fourche,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q11698547
+French Navy,French Navy,French destroyer Gerfaut,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q11699697
+French Navy,French Navy,French cruiser Jean Bart,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q11702841
+French Navy,French Navy,French ship Jemmapes,,,France,,,1794,,,,,,,https://www.wikidata.org/wiki/Q11704573
+French Navy,French Navy,Sylphe,,,,,,1804,,,,,,,https://www.wikidata.org/wiki/Q11706649
+French Navy,French Navy,French patrol ship Auguste Techer,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q117071116
+French Navy,French Navy,HMS Hobart,,,,1793,,1793,,,,,,,https://www.wikidata.org/wiki/Q11707366
+French Navy,French Navy,Rageot de la Touche,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q11708336
+French Navy,French Navy,Hache,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q11708344
+French Navy,French Navy,Hova,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q11710164
+French Navy,French Navy,Hussard,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q11710311
+French Navy,French Navy,Fleche,,,,,,1768,,,,,,,https://www.wikidata.org/wiki/Q11712820
+French Navy,French Navy,Eugénie,,,France,,,1793,,,,,,,https://www.wikidata.org/wiki/Q11712871
+French Navy,French Navy,Abondance,,,,,,1780,,,,,,,https://www.wikidata.org/wiki/Q11712967
+French Navy,French Navy,Torche,,,,,,1795,,,,,,,https://www.wikidata.org/wiki/Q11713210
+French Navy,French Navy,French corvette Etna,,,France,,,1795,,,,,,,https://www.wikidata.org/wiki/Q11713250
+French Navy,French Navy,Premier Consul,,,,,,1800,,,,,,,https://www.wikidata.org/wiki/Q11713445
+French Navy,French Navy,Créole,,,,,,1797,,,,,,,https://www.wikidata.org/wiki/Q11713703
+French Navy,French Navy,Vertu,,,,,,1794,,,,,,,https://www.wikidata.org/wiki/Q11713940
+French Navy,French Navy,Andromaque,,,,,,1777,,,,,,,https://www.wikidata.org/wiki/Q11713996
+French Navy,French Navy,Janissaire,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q11719906
+French Navy,French Navy,Roland,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q117231208
+French Navy,French Navy,Magon,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q117231213
+French Navy,French Navy,Forfait,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q117231235
+French Navy,French Navy,Villars,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q117231238
+French Navy,French Navy,Javeline,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q11723357
+French Navy,French Navy,Kabyle,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q11733138
+French Navy,French Navy,Loire,,,France,,,,,,70.3,,1000,,https://www.wikidata.org/wiki/Q117451524
+French Navy,French Navy,Rhône,,,France,,,,,,70.3,,1000,,https://www.wikidata.org/wiki/Q117451900
+French Navy,French Navy,Seine,,,France,,,,,,70.3,,1000,,https://www.wikidata.org/wiki/Q117452017
+French Navy,French Navy,Garonne,,,France,,,,,,70.3,,1000,,https://www.wikidata.org/wiki/Q117452068
+French Navy,French Navy,Nielly,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q117455678
+French Navy,French Navy,Lansquenet,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q11752835
+French Navy,French Navy,Magon,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q11766250
+French Navy,French Navy,Mangini,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q11767048
+French Navy,French Navy,Marocain,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q11770457
+French Navy,French Navy,Massue,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q11771158
+French Navy,French Navy,Mortier,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q11785639
+French Navy,French Navy,Mousqueton,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q11786239
+French Navy,French Navy,Mécanicien Principal Lestin,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q11787787
+French Navy,French Navy,Nord,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q11792855
+French Navy,French Navy,Obusier,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q11795300
+French Navy,French Navy,Oriflamme,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q11799172
+French Navy,French Navy,Pas-de-Calais,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q11813170
+French Navy,French Navy,Pertuisane,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q11815771
+French Navy,French Navy,Pierrer,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q11816666
+French Navy,French Navy,Pique,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q11818419
+French Navy,French Navy,Poignard,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q11821153
+French Navy,French Navy,Protet,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q11827927
+French Navy,French Navy,Chastang,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q11835625
+French Navy,French Navy,Albatros,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q11859313
+French Navy,French Navy,Chevalier Paul,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q11859314
+French Navy,French Navy,Cassard,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q11859315
+French Navy,French Navy,Cyclone,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q11859316
+French Navy,French Navy,Jaguar,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q11859320
+French Navy,French Navy,French destroyer Milan,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q11859321
+French Navy,French Navy,Tartu,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q11859325
+French Navy,French Navy,Vauquelin,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q11859327
+French Navy,French Navy,Épervier,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q11859329
+French Navy,French Navy,Chasseur 9,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q118950650
+French Navy,French Navy,Jacques Stosskopf,,,France,,,,,,194,,,,https://www.wikidata.org/wiki/Q120734247
+French Navy,French Navy,Giens,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q121557929
+French Navy,French Navy,Sicié,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q121558701
+French Navy,French Navy,Consolante,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q122146075
+French Navy,French Navy,Météore,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q122339884
+French Navy,French Navy,Le Vulcain,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q122361955
+French Navy,French Navy,Seignelay,,,France,,,1874,,,,,,,https://www.wikidata.org/wiki/Q122380376
+French Navy,French Navy,Nisus,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q122395988
+French Navy,French Navy,Sylphe,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q122397583
+French Navy,French Navy,Junon,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q122401484
+French Navy,French Navy,Edmond Fontaine,,,France,,,1889,,,40.80,,66,,https://www.wikidata.org/wiki/Q122618477
+French Navy,French Navy,Faucon,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q122964203
+French Navy,French Navy,French ironclad Duguesclin,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q12309045
+French Navy,French Navy,Taureau,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q12338824
+French Navy,French Navy,Vauban,,,,,,1882,,,,,,,https://www.wikidata.org/wiki/Q12340596
+French Navy,French Navy,Scarabée,,,France,,,,,,50.45,,,,https://www.wikidata.org/wiki/Q123985823
+French Navy,French Navy,USS Charles J. French,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q124282617
+French Navy,French Navy,Saône,,,France,,,1880,,,,,,,https://www.wikidata.org/wiki/Q124416089
+French Navy,French Navy,Doris,,,France,,,,,,62.4,,,,https://www.wikidata.org/wiki/Q1245082
+French Navy,French Navy,French corvette Dupleix,,,France,,,,,,61,,,,https://www.wikidata.org/wiki/Q1266493
+French Navy,French Navy,Dupuy de Lôme,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q1266647
+French Navy,French Navy,La Bourdonnais,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q127916636
+French Navy,French Navy,Lance,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q127918239
+French Navy,French Navy,Melpomène,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q127941625
+French Navy,French Navy,Terrible,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q127950324
+French Navy,French Navy,Chasseur,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q127952064
+French Navy,French Navy,Vénus,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q128181429
+French Navy,French Navy,Marne,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q128201192
+French Navy,French Navy,Seudre,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q128303481
+French Navy,French Navy,Favorite,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q128303532
+French Navy,French Navy,Sané,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q128303778
+French Navy,French Navy,Ariège,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q128388941
+French Navy,French Navy,Gabier,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q128398843
+French Navy,French Navy,Tigre,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q128399950
+French Navy,French Navy,Bièvre,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q128400848
+French Navy,French Navy,Bisson,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q128401495
+French Navy,French Navy,Boursaint,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q128403699
+French Navy,French Navy,Boutonne,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q128403829
+French Navy,French Navy,Bouvet,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q128404317
+French Navy,French Navy,Bruat,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q128404610
+French Navy,French Navy,Castor,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q128404842
+French Navy,French Navy,Cornélie,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q128405203
+French Navy,French Navy,Decrès,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q128405404
+French Navy,French Navy,Desaix,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q128405646
+French Navy,French Navy,Élan,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q128466685
+French Navy,French Navy,Eure,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q128467257
+French Navy,French Navy,Gabès,,,France,,,,,,45,,,,https://www.wikidata.org/wiki/Q128467564
+French Navy,French Navy,Héron,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q128467828
+French Navy,French Navy,Magicien,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q128468182
+French Navy,French Navy,Oriflamme,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q128468431
+French Navy,French Navy,Vigilant,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q128469576
+French Navy,French Navy,Volage,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q128469771
+French Navy,French Navy,Torpilleur 74,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q128472007
+French Navy,French Navy,Cigale,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q128472769
+French Navy,French Navy,Condor,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q128473908
+French Navy,French Navy,Européen,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q128475648
+French Navy,French Navy,Ibis,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q128476745
+French Navy,French Navy,Pingouin,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q128476948
+French Navy,French Navy,Sagittaire,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q128477112
+French Navy,French Navy,Salamandre,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q128477306
+French Navy,French Navy,Pourvoyeur,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q128801884
+French Navy,French Navy,Lalande,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q128801905
+French Navy,French Navy,Aube,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q128801934
+French Navy,French Navy,Hussard,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q128801944
+French Navy,French Navy,Durance,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q128801953
+French Navy,French Navy,Mitraille,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q128802015
+French Navy,French Navy,Meurthe,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q128802038
+French Navy,French Navy,Dayot,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q128808433
+French Navy,French Navy,Coureur,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q128920718
+French Navy,French Navy,Flamme,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q128922042
+French Navy,French Navy,Lutin,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q128925884
+French Navy,French Navy,Vipère,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q128926066
+French Navy,French Navy,Comète,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q128926911
+French Navy,French Navy,Abeille,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129167783
+French Navy,French Navy,Acharné,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129167784
+French Navy,French Navy,Aigle,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129167810
+French Navy,French Navy,Adonis,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129167812
+French Navy,French Navy,Amazone,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129167848
+French Navy,French Navy,Asie,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129167914
+French Navy,French Navy,Armen,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129167916
+French Navy,French Navy,Arabe,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129167917
+French Navy,French Navy,Bayonnaise,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129167952
+French Navy,French Navy,Benzène,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129168075
+French Navy,French Navy,Bélier,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129168076
+French Navy,French Navy,Bellatrix,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129168077
+French Navy,French Navy,Caton,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129168684
+French Navy,French Navy,Charlemagne,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129168730
+French Navy,French Navy,Aurore,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129168744
+French Navy,French Navy,Virginie,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129169096
+French Navy,French Navy,Thérèse,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129175995
+French Navy,French Navy,Royal-Duc,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129176018
+French Navy,French Navy,Fort,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129176043
+French Navy,French Navy,Superbe,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129176075
+French Navy,French Navy,Souverain,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129176109
+French Navy,French Navy,Ardent,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129176161
+French Navy,French Navy,Le Saint Philippe,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129176175
+French Navy,French Navy,Couronne,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129176195
+French Navy,French Navy,Éveillé,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129176224
+French Navy,French Navy,Arrogant,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129176279
+French Navy,French Navy,Apollon,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129176293
+French Navy,French Navy,Foudroyant,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129176357
+French Navy,French Navy,Victorieux,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129176427
+French Navy,French Navy,Volontaire,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129176491
+French Navy,French Navy,Favory,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129176598
+French Navy,French Navy,Orphée,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129176790
+French Navy,French Navy,Monarque,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129187609
+French Navy,French Navy,Juste,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129190995
+French Navy,French Navy,Oriflamme,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129243674
+French Navy,French Navy,Neptune,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129246189
+French Navy,French Navy,Robuste,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129246501
+French Navy,French Navy,Conquérant,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129246967
+French Navy,French Navy,Glorieux,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129248222
+French Navy,French Navy,Ménagère,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129248808
+French Navy,French Navy,Reine Blanche,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129251417
+French Navy,French Navy,Minerve,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129253039
+French Navy,French Navy,Minerve,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129256381
+French Navy,French Navy,Favorite,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129256445
+French Navy,French Navy,Astrée,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129256545
+French Navy,French Navy,Rieuse,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129256563
+French Navy,French Navy,Marie-Thérèse,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129256649
+French Navy,French Navy,Licorne,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129260936
+French Navy,French Navy,Arrogante,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129261292
+French Navy,French Navy,Implacable,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129261327
+French Navy,French Navy,Proserpine,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129261431
+French Navy,French Navy,Glaive,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129261559
+French Navy,French Navy,Surcouf,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129261576
+French Navy,French Navy,Amiral Perseval,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129261592
+French Navy,French Navy,Assas,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129261603
+French Navy,French Navy,Caïman,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129261652
+French Navy,French Navy,Renard,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129261688
+French Navy,French Navy,Amphion,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129261701
+French Navy,French Navy,Coquette,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129261720
+French Navy,French Navy,Meuse,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129263643
+French Navy,French Navy,Genet,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129263671
+French Navy,French Navy,Clematite,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129263683
+French Navy,French Navy,Gardénia,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129263727
+French Navy,French Navy,Pivoine,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129263750
+French Navy,French Navy,Royale,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129263889
+French Navy,French Navy,Lynx,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129263920
+French Navy,French Navy,Ulm,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129263965
+French Navy,French Navy,Voltigeur,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129264047
+French Navy,French Navy,Voltigeur,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129264052
+French Navy,French Navy,Como,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129318056
+French Navy,French Navy,Drac,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129318492
+French Navy,French Navy,Bon,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129339224
+French Navy,French Navy,Henri Fournier,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129341883
+French Navy,French Navy,Cerf volant,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129397466
+French Navy,French Navy,Primauguet,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129417280
+French Navy,French Navy,Nymphe,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129420748
+French Navy,French Navy,Amphitrite,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129421601
+French Navy,French Navy,Danae,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129423174
+French Navy,French Navy,Raison,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129485034
+French Navy,French Navy,Grondin,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q129571610
+French Navy,French Navy,Ludion,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129571648
+French Navy,French Navy,Cher,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129650072
+French Navy,French Navy,Aube,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129651519
+French Navy,French Navy,Écureuil,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129676770
+French Navy,French Navy,Forbin,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129676788
+French Navy,French Navy,Troude,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129676808
+French Navy,French Navy,Grondeur,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129676971
+French Navy,French Navy,Mésange,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129676986
+French Navy,French Navy,Taillebourg,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129677080
+French Navy,French Navy,Météore,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129677102
+French Navy,French Navy,Chimère,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129694846
+French Navy,French Navy,Caravane,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129695223
+French Navy,French Navy,Scorpion,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129737029
+French Navy,French Navy,Coëtlogon,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q129762386
+French Navy,French Navy,Émile Bertin,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q129811504
+French Navy,French Navy,Coquette,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q129986155
+French Navy,French Navy,Serpente,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q129986656
+French Navy,French Navy,Ancre,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q129992850
+French Navy,French Navy,Dumont d'Urville,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130191939
+French Navy,French Navy,Rance,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130193003
+French Navy,French Navy,Primauget,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130193425
+French Navy,French Navy,Calédonien,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130193616
+French Navy,French Navy,Kersaint,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130213366
+French Navy,French Navy,Naïade,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130252463
+French Navy,French Navy,Commandant Bory,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130259330
+French Navy,French Navy,Protet,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130259428
+French Navy,French Navy,Lilloise,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130301607
+French Navy,French Navy,Éclair,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130301620
+French Navy,French Navy,Yatagan,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130301661
+French Navy,French Navy,Pluvier,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130301711
+French Navy,French Navy,Fanfare,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130301734
+French Navy,French Navy,Mutine,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130301758
+French Navy,French Navy,Surprise,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130301764
+French Navy,French Navy,Achéron,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130303170
+French Navy,French Navy,Actif,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130307844
+French Navy,French Navy,Linois,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130307859
+French Navy,French Navy,Gabriel Charmes,,,France,,,,,,41.9,73,,,https://www.wikidata.org/wiki/Q130307904
+French Navy,French Navy,Hyene,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130307916
+French Navy,French Navy,Kléber,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130307936
+French Navy,French Navy,Champlain,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130315050
+French Navy,French Navy,Laclocheterie,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130320527
+French Navy,French Navy,Kerguelen,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130324160
+French Navy,French Navy,Hugon,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130329964
+French Navy,French Navy,Le Fringant,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130334249
+French Navy,French Navy,Francis Garnier,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130334564
+French Navy,French Navy,Giroflée,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130334921
+French Navy,French Navy,Guichen,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130334975
+French Navy,French Navy,Héroïne,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130337005
+French Navy,French Navy,Inconstant,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130337111
+French Navy,French Navy,Iphigénie,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130337137
+French Navy,French Navy,L'Opiniatre,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130341839
+French Navy,French Navy,La Motte-Picquet,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130343340
+French Navy,French Navy,Lynx,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130343403
+French Navy,French Navy,Lutin,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130343415
+French Navy,French Navy,Tancrède,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130343451
+French Navy,French Navy,Latouche-Tréville,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130343496
+French Navy,French Navy,Mouette,,,France,,,,,,52,,,,https://www.wikidata.org/wiki/Q130343501
+French Navy,French Navy,Suippe,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130343521
+French Navy,French Navy,Alcyon,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130343728
+French Navy,French Navy,Bougainville,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130343780
+French Navy,French Navy,Le Brestois,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130370903
+French Navy,French Navy,Le Bordelais,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130370973
+French Navy,French Navy,Le Normand,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130370979
+French Navy,French Navy,Le Four,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130371004
+French Navy,French Navy,Lucifer II,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130371024
+French Navy,French Navy,Lutin,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q130371029
+French Navy,French Navy,La Meurthe,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130371096
+French Navy,French Navy,Narvik,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130372655
+French Navy,French Navy,Normandie,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130372762
+French Navy,French Navy,Otarie,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130372832
+French Navy,French Navy,Phoque,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130372862
+French Navy,French Navy,Renaudin,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130372946
+French Navy,French Navy,Renard,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130372956
+French Navy,French Navy,Quercey,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130373308
+French Navy,French Navy,Duchaffaut,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130381466
+French Navy,French Navy,Fulton,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130385044
+French Navy,French Navy,L'Audacieux,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130385101
+French Navy,French Navy,De Grasse,,,France,,,,,,99.5,,,,https://www.wikidata.org/wiki/Q130388039
+French Navy,French Navy,Primauget,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130425103
+French Navy,French Navy,Psyché,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130425170
+French Navy,French Navy,Toulonnaise,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130425353
+French Navy,French Navy,Asmodée,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130427566
+French Navy,French Navy,Sané,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130427728
+French Navy,French Navy,Darien,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130437919
+French Navy,French Navy,Ulloa,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130438044
+French Navy,French Navy,Caraïbe,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130438135
+French Navy,French Navy,Canada,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130438206
+French Navy,French Navy,Magellan,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130438249
+French Navy,French Navy,Cacique,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130438345
+French Navy,French Navy,Eldorado,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130438383
+French Navy,French Navy,Trident,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130438844
+French Navy,French Navy,Valeureuse,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130443083
+French Navy,French Navy,Savoie,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130443118
+French Navy,French Navy,Provence,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130443147
+French Navy,French Navy,Clorinde,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130443203
+French Navy,French Navy,Cérès,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130443257
+French Navy,French Navy,Résolue,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130443271
+French Navy,French Navy,Isly,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130443371
+French Navy,French Navy,Hermione,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130443424
+French Navy,French Navy,Pandore,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130443515
+French Navy,French Navy,Circé,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130443548
+French Navy,French Navy,Flore,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130443602
+French Navy,French Navy,Impétueuse,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130443760
+French Navy,French Navy,Semiramis,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130443779
+French Navy,French Navy,Entreprenante,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130443794
+French Navy,French Navy,Sant Anna,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q130573312
+French Navy,French Navy,Alcide,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q130614284
+French Navy,French Navy,French destroyer Dunois,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q130640277
+French Navy,French Navy,HMS Cruizer,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q131375131
+French Navy,French Navy,Aldébaran,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q131405611
+French Navy,French Navy,Algol,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q131405614
+French Navy,French Navy,Altair,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q131405618
+French Navy,French Navy,Antares,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q131405621
+French Navy,French Navy,Bellatrix,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q131405628
+French Navy,French Navy,Rigel,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q131405631
+French Navy,French Navy,Cassiopée,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q131405635
+French Navy,French Navy,Regulus,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q131405637
+French Navy,French Navy,French ship Pélican,,,,,,1693,,,,,,,https://www.wikidata.org/wiki/Q131578619
+French Navy,French Navy,French ship Bélier,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q131996517
+French Navy,French Navy,French frigate Minerve,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q131996976
+French Navy,French Navy,Redoutable,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q1343979
+French Navy,French Navy,French ironclad Gloire,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q1347693
+French Navy,French Navy,Élorn,,,,,,1931,,,148,,,,https://www.wikidata.org/wiki/Q135190702
+French Navy,French Navy,French ship Lune (1641),,,,,,,,,,,,,https://www.wikidata.org/wiki/Q13541827
+French Navy,French Navy,Scipion,,,France,,,1798,,,,,,,https://www.wikidata.org/wiki/Q13582400
+French Navy,French Navy,Rubis,,,France,,,,,,99.5,,,,https://www.wikidata.org/wiki/Q137286279
+French Navy,French Navy,Aldébaran,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137737569
+French Navy,French Navy,Algol,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137737570
+French Navy,French Navy,Cassiopée,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137737571
+French Navy,French Navy,Régulus,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137737572
+French Navy,French Navy,Antarés,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137737573
+French Navy,French Navy,Bellatrix,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137737574
+French Navy,French Navy,Rigel,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137737575
+French Navy,French Navy,Marne,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137737581
+French Navy,French Navy,Aisne,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137737582
+French Navy,French Navy,Meuse,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137737583
+French Navy,French Navy,Yser,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137737584
+French Navy,French Navy,Oise,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137737585
+French Navy,French Navy,Somme,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137737586
+French Navy,French Navy,Chevalier,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137764187
+French Navy,French Navy,Forban,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137764188
+French Navy,French Navy,Mangini,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137764189
+French Navy,French Navy,Cyclone,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137764190
+French Navy,French Navy,Aquilon,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137764191
+French Navy,French Navy,Q61,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137764383
+French Navy,French Navy,Takou,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137764399
+French Navy,French Navy,Minerve,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137764432
+French Navy,French Navy,Rouen,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137764466
+French Navy,French Navy,Flamant,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137764503
+French Navy,French Navy,Escaut,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137764523
+French Navy,French Navy,Lansquenet,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137782984
+French Navy,French Navy,Averne,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137782997
+French Navy,French Navy,Dauphin,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137782998
+French Navy,French Navy,Ariel,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137783002
+French Navy,French Navy,Flibustier,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137783003
+French Navy,French Navy,Tourmente,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137783006
+French Navy,French Navy,Argonaute,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137783007
+French Navy,French Navy,Bourrasque,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137783018
+French Navy,French Navy,Rafale,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137783019
+French Navy,French Navy,Borée,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137783020
+French Navy,French Navy,Tramontane,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137783021
+French Navy,French Navy,Siroco,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137783022
+French Navy,French Navy,Mistral,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137783023
+French Navy,French Navy,Simoun,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137783024
+French Navy,French Navy,Typhon,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137783025
+French Navy,French Navy,Trombe,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137783026
+French Navy,French Navy,Audacieux,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137783027
+French Navy,French Navy,Dubourdieu,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137783058
+French Navy,French Navy,Du Chaffault,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137783059
+French Navy,French Navy,Dumont d’Urville,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137783060
+French Navy,French Navy,Du Couëdic,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137783061
+French Navy,French Navy,Duperré,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137783062
+French Navy,French Navy,Bar-le-Duc,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137783075
+French Navy,French Navy,Dunkerque,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137783076
+French Navy,French Navy,Verdun,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137783077
+French Navy,French Navy,Craonne,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137783078
+French Navy,French Navy,Épernay,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137783079
+French Navy,French Navy,Lunéville,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137783080
+French Navy,French Navy,Montdement,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137783081
+French Navy,French Navy,Péronne,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137783082
+French Navy,French Navy,Lassigny,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137783083
+French Navy,French Navy,Nancy,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137783084
+French Navy,French Navy,Remiremont,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137783085
+French Navy,French Navy,Revigny,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137783086
+French Navy,French Navy,Toul,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137783087
+French Navy,French Navy,Vimy,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137783090
+French Navy,French Navy,Vitry-le-François,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137783091
+French Navy,French Navy,Andromède,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137795613
+French Navy,French Navy,Virginie,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137795614
+French Navy,French Navy,Danaé,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137795615
+French Navy,French Navy,Trieux,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137940505
+French Navy,French Navy,Argens,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137940506
+French Navy,French Navy,Blavet,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137940507
+French Navy,French Navy,Dives,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137940508
+French Navy,French Navy,Bidassoa,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q137940509
+French Navy,French Navy,Daphné,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q138109636
+French Navy,French Navy,Diane,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q138109637
+French Navy,French Navy,Junon,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q138109638
+French Navy,French Navy,Vénus,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q138109639
+French Navy,French Navy,Psyché,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q138109640
+French Navy,French Navy,Sirène,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q138109641
+French Navy,French Navy,Badine,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q138152390
+French Navy,French Navy,Fauvette,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q138152491
+French Navy,French Navy,Albatros,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q138152600
+French Navy,French Navy,Dragonne,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q138152774
+French Navy,French Navy,Le Corse,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q138784020
+French Navy,French Navy,Le Lorrain,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q138834386
+French Navy,French Navy,Le Savoyard,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q138834387
+French Navy,French Navy,Le Vendéen,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q138834388
+French Navy,French Navy,Le Picard,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q138834389
+French Navy,French Navy,Le Gascon,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q138834391
+French Navy,French Navy,Le Champenois,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q138834392
+French Navy,French Navy,Le Breton,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q138834394
+French Navy,French Navy,Le Basque,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q138834395
+French Navy,French Navy,Le Béarnais,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q138834397
+French Navy,French Navy,Le Provençal,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q138834399
+French Navy,French Navy,L'Agenais,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q138834402
+French Navy,French Navy,L'Alsacien,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q138834403
+French Navy,French Navy,L’Intrépide,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q138834412
+French Navy,French Navy,Le Téméraire,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q138834415
+French Navy,French Navy,Avant-Garde,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q138839987
+French Navy,French Navy,Sarrazin,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q138839988
+French Navy,French Navy,Mousquetaire,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q138839989
+French Navy,French Navy,Corsaire,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q138839990
+French Navy,French Navy,Archer,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q138839992
+French Navy,French Navy,Gironde,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q139105600
+French Navy,French Navy,Ville de Marseille,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q139105601
+French Navy,French Navy,Duquesne,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q139105626
+French Navy,French Navy,Brave,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q139105627
+French Navy,French Navy,Issole,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q139105635
+French Navy,French Navy,Faon,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q139105643
+French Navy,French Navy,Beautemps-Beaupré,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q139105656
+French Navy,French Navy,Aigrette,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q139379994
+French Navy,French Navy,Fulminante,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q139379995
+French Navy,French Navy,Avalanche,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q139379996
+French Navy,French Navy,Étincelle,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q139379998
+French Navy,French Navy,Éclair,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q139379999
+French Navy,French Navy,Flamme,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q139380000
+French Navy,French Navy,Grenade,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q139380001
+French Navy,French Navy,Alarme,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q139380002
+French Navy,French Navy,Fusée,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q139380003
+French Navy,French Navy,Mitraille,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q139380004
+French Navy,French Navy,Daphné,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q139850483
+French Navy,French Navy,Marceau,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q140175640
+French Navy,French Navy,Duroc,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q140175641
+French Navy,French Navy,Surcouf,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q140175644
+French Navy,French Navy,D’Entrecasteaux,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q140175645
+French Navy,French Navy,Prégent,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q140175650
+French Navy,French Navy,Renaudin,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q140175651
+French Navy,French Navy,Curieux,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q140175762
+French Navy,French Navy,Diamant,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q140175766
+French Navy,French Navy,Chamois,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q140175889
+French Navy,French Navy,Annamite,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q140175894
+French Navy,French Navy,Matelot Leblanc,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q140175899
+French Navy,French Navy,Rageot de la Touche,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q140175905
+French Navy,French Navy,Amiral Sénès,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q140175910
+French Navy,French Navy,Enseigne Ballande,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q140175915
+French Navy,French Navy,Bougainville,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q140175943
+French Navy,French Navy,Ariel,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q140175947
+French Navy,French Navy,Pélican,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q140175949
+French Navy,French Navy,Passe Partout,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q140175954
+French Navy,French Navy,Salamandre,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q140175957
+French Navy,French Navy,Utile,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q140175959
+French Navy,French Navy,Jeanne Blanche,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q140175962
+French Navy,French Navy,Chamois,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q140175964
+French Navy,French Navy,Cuvier,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q140175968
+French Navy,French Navy,Actif,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q140175971
+French Navy,French Navy,Éclair,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q140184527
+French Navy,French Navy,Kabyle,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q140184528
+French Navy,French Navy,Orage,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q140184529
+French Navy,French Navy,Turco,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q140184530
+French Navy,French Navy,Zouave,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q140184531
+French Navy,French Navy,Dragon,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q140184547
+French Navy,French Navy,Grenadier,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q140184548
+French Navy,French Navy,Lancier,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q140184549
+French Navy,French Navy,Agile,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q140184552
+French Navy,French Navy,Audacieux,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q140184553
+French Navy,French Navy,Ouragan,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q140184555
+French Navy,French Navy,Aventurier,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q140184556
+French Navy,French Navy,Téméraire,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q140184557
+French Navy,French Navy,Défi,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q140184558
+French Navy,French Navy,Alarme,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q140184560
+French Navy,French Navy,Balny,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q140184564
+French Navy,French Navy,Déroulède,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q140184565
+French Navy,French Navy,Doudart de Lagrée,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q140184566
+French Navy,French Navy,Capitaine Cuny,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q140184567
+French Navy,French Navy,Capitaine Mehl,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q140184568
+French Navy,French Navy,Challier,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q140184569
+French Navy,French Navy,Edmond Fontaine,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q140184570
+French Navy,French Navy,Bouët-Willaumez,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q140184571
+French Navy,French Navy,Dehorter,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q140184573
+French Navy,French Navy,Coureur,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q140184578
+French Navy,French Navy,Laplace,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q140184613
+French Navy,French Navy,Primauguet,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q140184614
+French Navy,French Navy,Phlégéton,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q140184615
+French Navy,French Navy,Du Chayla,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q140184621
+French Navy,French Navy,Sentinelle,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q140184622
+French Navy,French Navy,Biche,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q140184623
+French Navy,French Navy,Roland,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q140184624
+French Navy,French Navy,Comte d’Eu,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q140184625
+French Navy,French Navy,Caton,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q140184626
+French Navy,French Navy,Chaptal,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q140184627
+French Navy,French Navy,French patrol ship Jean Tranape,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q140314787
+French Navy,French Navy,CTM 19,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q140389454
+French Navy,French Navy,CTM 24,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q140389455
+French Navy,French Navy,French patrol ship Philippe Bernardino,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q141196212
+French Navy,French Navy,Kléber,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q1414421
+French Navy,French Navy,Forbin,,,France,,,,,,152.87,,,,https://www.wikidata.org/wiki/Q1469896
+French Navy,French Navy,Chevalier Paul,,,France,,,,,,152.87,,,,https://www.wikidata.org/wiki/Q1469954
+French Navy,French Navy,Saphir,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q1474726
+French Navy,French Navy,French battleship Gaulois,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q1496226
+French Navy,French Navy,French aircraft carrier La Fayette,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q15054061
+French Navy,French Navy,Terrible,,,France,,,,,,138,,,,https://www.wikidata.org/wiki/Q1516825
+French Navy,French Navy,Léon Gambetta,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q15221120
+French Navy,French Navy,Monge,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q1527217
+French Navy,French Navy,Le Hardi,,,Kingdom of Italy,,,,,,,,,,https://www.wikidata.org/wiki/Q15444128
+French Navy,French Navy,HMS Satyr,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q1565316
+French Navy,French Navy,HMS Sportsman,,,,1951,,,,,66.1,,,,https://www.wikidata.org/wiki/Q1565399
+French Navy,French Navy,Joule,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q15693743
+French Navy,French Navy,les ténèbres,,,France,,,,,,46.93,,,,https://www.wikidata.org/wiki/Q1572828
+French Navy,French Navy,Altair,,,,,,,,,81.5,,,,https://www.wikidata.org/wiki/Q15782726
+French Navy,French Navy,Richelieu,,,,,,,,,247.0,,,,https://www.wikidata.org/wiki/Q1583637
+French Navy,French Navy,Aramis,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q16010732
+French Navy,French Navy,Cassard,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q16038834
+French Navy,French Navy,Formidable,,,,,,1691,,,,,,,https://www.wikidata.org/wiki/Q16038951
+French Navy,French Navy,Glycine,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q16038961
+French Navy,French Navy,Laplace,,,France,,,1989,,,,,,,https://www.wikidata.org/wiki/Q16039087
+French Navy,French Navy,Morse,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q16039210
+French Navy,French Navy,Revi,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q16039398
+French Navy,French Navy,La Romanche,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q16039407
+French Navy,French Navy,Tartu,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q16039457
+French Navy,French Navy,Bernoulli,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q16209063
+French Navy,French Navy,HMS Bellona,,,,1799,,1799,,,,,,,https://www.wikidata.org/wiki/Q16222733
+French Navy,French Navy,French ship Génois,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q16222739
+French Navy,French Navy,HMS Magnanime,,,,,,1748,,,,,,,https://www.wikidata.org/wiki/Q16222749
+French Navy,French Navy,Courageuse,,,,,,1778,,,,,,,https://www.wikidata.org/wiki/Q16222756
+French Navy,French Navy,Latouche-Tréville,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q16222757
+French Navy,French Navy,Salamine,,,,,,1787,,,,,,,https://www.wikidata.org/wiki/Q16222761
+French Navy,French Navy,HMS Poulette,,,,1798,,1799,,,,,,,https://www.wikidata.org/wiki/Q16222762
+French Navy,French Navy,Poulette,,,,,,1781,,,,,,,https://www.wikidata.org/wiki/Q16222763
+French Navy,French Navy,Perçante,,,,,,1795,,,,,,,https://www.wikidata.org/wiki/Q16222833
+French Navy,French Navy,HMS Spitfire,,,,,,1793,,,,,,,https://www.wikidata.org/wiki/Q16222883
+French Navy,French Navy,HMS Actif,,,,,,1794,,,,,,,https://www.wikidata.org/wiki/Q16222884
+French Navy,French Navy,Goéland,,,,,,1787,,,,,,,https://www.wikidata.org/wiki/Q16222885
+French Navy,French Navy,French destroyer L'Adroit,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q16223047
+French Navy,French Navy,HMS Spencer,,,,,,1795,,,,,,,https://www.wikidata.org/wiki/Q16223578
+French Navy,French Navy,French ironclad Provence,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q16223946
+French Navy,French Navy,HMS Trimmer,,,,,,1782,,,,,,,https://www.wikidata.org/wiki/Q16224061
+French Navy,French Navy,HMS Deux Amis,,,France,,,1796,,,,,,,https://www.wikidata.org/wiki/Q16224109
+French Navy,French Navy,César,,,,,,1802,,,,,,,https://www.wikidata.org/wiki/Q16224110
+French Navy,French Navy,Brumaire,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q16224127
+French Navy,French Navy,HMS Musquito,,,,,,1793,,,,,,,https://www.wikidata.org/wiki/Q16224158
+French Navy,French Navy,HMS Musquito,,,,,,1799,,,,,,,https://www.wikidata.org/wiki/Q16224159
+French Navy,French Navy,Fresnel,,,,,,,,,51.12,,,,https://www.wikidata.org/wiki/Q16224165
+French Navy,French Navy,Monge,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q16224166
+French Navy,French Navy,Cugnot,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q16224167
+French Navy,French Navy,Foucault,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q16224179
+French Navy,French Navy,HMS Renard,,,,,,1793,,,,,,,https://www.wikidata.org/wiki/Q16224193
+French Navy,French Navy,HMS Renard,,,,,,1797,,,,,,,https://www.wikidata.org/wiki/Q16224195
+French Navy,French Navy,HMS Avenger,,,,,,1794,,,,,,,https://www.wikidata.org/wiki/Q16224203
+French Navy,French Navy,HMS Diligent,,,,,,1800,,,,,,,https://www.wikidata.org/wiki/Q16224206
+French Navy,French Navy,Bacchante,,,,,,1795,,,,,,,https://www.wikidata.org/wiki/Q16224212
+French Navy,French Navy,Griffon,,,,,,1806,,,,,,,https://www.wikidata.org/wiki/Q16224214
+French Navy,French Navy,Néarque,,,,,,1804,,,,,,,https://www.wikidata.org/wiki/Q16224215
+French Navy,French Navy,HMS Negresse,,,,,,1793,,,,,,,https://www.wikidata.org/wiki/Q16224219
+French Navy,French Navy,Mogador,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q1637190
+French Navy,French Navy,Jean Bart,,,France,,,,,,248.0,,,,https://www.wikidata.org/wiki/Q1638571
+French Navy,French Navy,Commandant Bory,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q16537529
+French Navy,French Navy,Dévastation,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q16550968
+French Navy,French Navy,Tonnante,,,France,,,1855,,,53.02,574,,,https://www.wikidata.org/wiki/Q16616270
+French Navy,French Navy,HMS Arab,,,,,,1795,,,,,,,https://www.wikidata.org/wiki/Q1685351
+French Navy,French Navy,HMS Dangereuse,,,,,,1794,,,,,,,https://www.wikidata.org/wiki/Q16973243
+French Navy,French Navy,HMS Hawk,,,,,,1803,,,,,,,https://www.wikidata.org/wiki/Q16983530
+French Navy,French Navy,Junon,,,,,,1786,,,,,,,https://www.wikidata.org/wiki/Q16988464
+French Navy,French Navy,French cutter Mutin,,,,,,1778,,,,,,,https://www.wikidata.org/wiki/Q16998353
+French Navy,French Navy,French corvette Robuste,,,France,,,1793,,,,,,,https://www.wikidata.org/wiki/Q17028663
+French Navy,French Navy,French gun-vessel Torride,,,United Kingdom,,,1797,,,,,,,https://www.wikidata.org/wiki/Q17028673
+French Navy,French Navy,French destroyer Albatros,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q17192227
+French Navy,French Navy,Vaillant,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q17355595
+French Navy,French Navy,Somali,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q17628082
+French Navy,French Navy,Sfax,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q177820
+French Navy,French Navy,Plongeur,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q1783383
+French Navy,French Navy,Couronne,,,Kingdom of France,,,1636,,,70,,,,https://www.wikidata.org/wiki/Q1798740
+French Navy,French Navy,French cruiser La Motte-Picquet,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q1798965
+French Navy,French Navy,Alfred de Courcy,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q1801649
+French Navy,French Navy,Lorraine,,,France,,,1916,,,,,,,https://www.wikidata.org/wiki/Q1809182
+French Navy,French Navy,French ironclad Solférino,,,France,,,1861,,,,,,,https://www.wikidata.org/wiki/Q1813601
+French Navy,French Navy,HMS Netley,,,France,,,1807,,,,,,,https://www.wikidata.org/wiki/Q18162014
+French Navy,French Navy,HMS Pique,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18414268
+French Navy,French Navy,Monge,,,France,,,1992,,,,,,,https://www.wikidata.org/wiki/Q1857740
+French Navy,French Navy,French cruiser Dupetit-Thouars,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q18611189
+French Navy,French Navy,Capricorne,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18713170
+French Navy,French Navy,M641 Eridan,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18713174
+French Navy,French Navy,French frigate Amiral Charner,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q18713183
+French Navy,French Navy,Balny,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18713184
+French Navy,French Navy,Commandant Bory,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18713185
+French Navy,French Navy,French frigate Commandant Bourdais,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18713188
+French Navy,French Navy,French frigate Commandant Rivière,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18713189
+French Navy,French Navy,Doudart de Lagrée,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18713190
+French Navy,French Navy,Caïman,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18713198
+French Navy,French Navy,Indomptable,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q18713199
+French Navy,French Navy,French ironclad Requin,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q18713200
+French Navy,French Navy,Terrible,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18713201
+French Navy,French Navy,Bouvines,,,,,,1894,,,,,,,https://www.wikidata.org/wiki/Q18713204
+French Navy,French Navy,Chasseloup-Laubat,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18713206
+French Navy,French Navy,French ironclad Bélier,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18713209
+French Navy,French Navy,French ironclad Bouledogue,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18713210
+French Navy,French Navy,French ironclad Cerbère,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18713211
+French Navy,French Navy,French ironclad Tigre,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18713212
+French Navy,French Navy,Cassard,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18752707
+French Navy,French Navy,Caton,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18752708
+French Navy,French Navy,Chaptal,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18752709
+French Navy,French Navy,Forbin,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18752712
+French Navy,French Navy,Forfait,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18752713
+French Navy,French Navy,Jean Moulin,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18752714
+French Navy,French Navy,Monge,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18752716
+French Navy,French Navy,Phlégéton,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18752718
+French Navy,French Navy,Amiral Aube,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18760811
+French Navy,French Navy,Beautemps-Beaupré,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q18760816
+French Navy,French Navy,Bourayne,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18760820
+French Navy,French Navy,Cassard,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18760823
+French Navy,French Navy,Champlain,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18760826
+French Navy,French Navy,Cosmao,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q18760830
+French Navy,French Navy,Cosmao,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18760832
+French Navy,French Navy,D'Estaing,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18760836
+French Navy,French Navy,D’Estrées,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q18760837
+French Navy,French Navy,Dayot,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18760838
+French Navy,French Navy,Desaix,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18760840
+French Navy,French Navy,Duchaffault,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18760847
+French Navy,French Navy,Ducouédic,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18760849
+French Navy,French Navy,Dupetit-Thouars,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18760852
+French Navy,French Navy,French cruiser Éclaireur,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q18760859
+French Navy,French Navy,Fabert,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18760861
+French Navy,French Navy,Galillée,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18760865
+French Navy,French Navy,FS Hamelin,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18760867
+French Navy,French Navy,Hugon,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18760869
+French Navy,French Navy,Infernet,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18760872
+French Navy,French Navy,French cruiser Infernet,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18760875
+French Navy,French Navy,Kerguélen,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18760880
+French Navy,French Navy,Kersaint,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18760883
+French Navy,French Navy,L'Hermitte,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18760886
+French Navy,French Navy,La Clochèterie,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18760888
+French Navy,French Navy,Limier,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18760892
+French Navy,French Navy,French cruiser Linois,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18760894
+French Navy,French Navy,Nielly,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18760896
+French Navy,French Navy,French cruiser Primauguet,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18760902
+French Navy,French Navy,French cruiser Rigault de Genouilly,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q18760906
+French Navy,French Navy,Sané,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18760908
+French Navy,French Navy,Segond,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18760909
+French Navy,French Navy,Seignelay,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18760911
+French Navy,French Navy,Vaudreuil,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18760925
+French Navy,French Navy,Volta,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18760927
+French Navy,French Navy,Agosta,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762637
+French Navy,French Navy,Aigle,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762638
+French Navy,French Navy,Amazone,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762651
+French Navy,French Navy,Aréthuse,,,France,,,,,,49.6,,,,https://www.wikidata.org/wiki/Q18762666
+French Navy,French Navy,Armorique,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762669
+French Navy,French Navy,Arrogante,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762671
+French Navy,French Navy,Bayard,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762675
+French Navy,French Navy,Bévéziers,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762684
+French Navy,French Navy,Bouvet,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762693
+French Navy,French Navy,Casabianca,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762702
+French Navy,French Navy,Cassard,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762704
+French Navy,French Navy,Chacal,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762710
+French Navy,French Navy,Châteaurenault,,,France,,,,,,78.18,,,,https://www.wikidata.org/wiki/Q18762713
+French Navy,French Navy,Chevalier Paul,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q18762716
+French Navy,French Navy,Cormoran,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762736
+French Navy,French Navy,D’Estrées,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762742
+French Navy,French Navy,Decrès,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762746
+French Navy,French Navy,Du Chayla,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q18762749
+French Navy,French Navy,Duguay-Trouin,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762752
+French Navy,French Navy,Duperré,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762761
+French Navy,French Navy,Dupetit-Thouars,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762763
+French Navy,French Navy,French cruiser Tourville,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762767
+French Navy,French Navy,EDIC 9091,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762771
+French Navy,French Navy,EDIC 9092,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762773
+French Navy,French Navy,EDIC 9093,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762775
+French Navy,French Navy,EDIC 9094,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762776
+French Navy,French Navy,EDIC 9095,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762778
+French Navy,French Navy,EDIC 9096,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762781
+French Navy,French Navy,Embuscade,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762784
+French Navy,French Navy,HMS Emerald,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q18762786
+French Navy,French Navy,Étendard,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762790
+French Navy,French Navy,Fanfare,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762792
+French Navy,French Navy,Flamant,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762795
+French Navy,French Navy,Flandre,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762796
+French Navy,French Navy,Flore,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762799
+French Navy,French Navy,Forbin,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q18762800
+French Navy,French Navy,Foudroyante,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762802
+French Navy,French Navy,France,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762803
+French Navy,French Navy,Gauloise,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762809
+French Navy,French Navy,Gladiateur,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762811
+French Navy,French Navy,La Gracieuse,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762814
+French Navy,French Navy,Guépratte,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762816
+French Navy,French Navy,Guyenne,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762818
+French Navy,French Navy,Héroïne,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762830
+French Navy,French Navy,Hirondelle,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q18762838
+French Navy,French Navy,Hyène,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762849
+French Navy,French Navy,Implacable,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762856
+French Navy,French Navy,Imprenable,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762858
+French Navy,French Navy,Jaguar,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762863
+French Navy,French Navy,Kersaint,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q18762872
+French Navy,French Navy,La Bourdonnais,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762879
+French Navy,French Navy,La Praya,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762884
+French Navy,French Navy,Lapérouse,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762887
+French Navy,French Navy,Laplace,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762889
+French Navy,French Navy,Léopard,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762895
+French Navy,French Navy,Linois,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762900
+French Navy,French Navy,Lucifer,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762904
+French Navy,French Navy,Magenta,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762912
+French Navy,French Navy,Mégère,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762923
+French Navy,French Navy,Mistral,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762929
+French Navy,French Navy,Montcalm,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762933
+French Navy,French Navy,Opiniâtre,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762949
+French Navy,French Navy,Oriflamme,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762950
+French Navy,French Navy,Paixhans,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762955
+French Navy,French Navy,Palestro,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762956
+French Navy,French Navy,Pei Ho,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762958
+French Navy,French Navy,Protectrice,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762964
+French Navy,French Navy,Refuge,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762966
+French Navy,French Navy,Reine Blanche,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762967
+French Navy,French Navy,Résolue,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762968
+French Navy,French Navy,Revanche,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762969
+French Navy,French Navy,Saïgon,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762979
+French Navy,French Navy,Savoie,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762983
+French Navy,French Navy,Simoun,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q18762996
+French Navy,French Navy,Suffren,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18763010
+French Navy,French Navy,Surveillante,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18763012
+French Navy,French Navy,Tage,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18763014
+French Navy,French Navy,Talisman,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18763015
+French Navy,French Navy,Tempête,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18763016
+French Navy,French Navy,French ship Tonnant,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18763018
+French Navy,French Navy,Tornade,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q18763020
+French Navy,French Navy,Tramontane,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18763021
+French Navy,French Navy,French ironclad Turenne,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q18763024
+French Navy,French Navy,Valeureuse,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18763032
+French Navy,French Navy,Vauquelin,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18763036
+French Navy,French Navy,Victorieuse,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18763042
+French Navy,French Navy,Africaine,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q1880562
+French Navy,French Navy,Hamelin,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q19365710
+French Navy,French Navy,Bapaume,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q19543896
+French Navy,French Navy,Belfort,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q19543921
+French Navy,French Navy,Diligente,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q19544278
+French Navy,French Navy,French ship Léopard,,,France,,,1787,,,,,,,https://www.wikidata.org/wiki/Q19563162
+French Navy,French Navy,Surveillante,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q19631648
+French Navy,French Navy,L'Effronté,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q19720648
+French Navy,French Navy,Le Bourguignon,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q19721597
+French Navy,French Navy,Dictateur,,,France,,,1782,,,,,,,https://www.wikidata.org/wiki/Q19744666
+French Navy,French Navy,Suffisant,,,France,,,1782,,,,,,,https://www.wikidata.org/wiki/Q19744932
+French Navy,French Navy,Neptune,,,,,,1779,,,,,,,https://www.wikidata.org/wiki/Q1977850
+French Navy,French Navy,USS Corbesier,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q19840018
+French Navy,French Navy,USS Crosley,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q19840024
+French Navy,French Navy,USS Hova,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q19840210
+French Navy,French Navy,USS Marocain,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q19840408
+French Navy,French Navy,Circé,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q19840608
+French Navy,French Navy,French cruiser Cassini,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q19951961
+French Navy,French Navy,Drôme,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q19952381
+French Navy,French Navy,Soleil Royal,,,Kingdom of France,,,1670,,,61,,,,https://www.wikidata.org/wiki/Q2006248
+French Navy,French Navy,Ariane,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q20379409
+French Navy,French Navy,Amiral Sénès,,,German Empire,1920,,,,,106.0,,,,https://www.wikidata.org/wiki/Q2040256
+French Navy,French Navy,Neptune,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q205907
+French Navy,French Navy,Waldeck-Rousseau,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q2060275
+French Navy,French Navy,HMS Cerf,,,Spain,,,,,,,,,,https://www.wikidata.org/wiki/Q20642270
+French Navy,French Navy,French ship Charlemagne,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q20642271
+French Navy,French Navy,French brig Foudre,,,France,,,1796,,,,,,,https://www.wikidata.org/wiki/Q20642308
+French Navy,French Navy,French frigate Iris,,,,,,1781,,,,,,,https://www.wikidata.org/wiki/Q20642339
+French Navy,French Navy,French tartane Marie-Rose,,,,,,1798,,,,,,,https://www.wikidata.org/wiki/Q20642377
+French Navy,French Navy,Mariotte,,,French Third Republic,,,,,,,,,,https://www.wikidata.org/wiki/Q20642379
+French Navy,French Navy,Rose,,,Kingdom of Great Britain,,,,,,,,,,https://www.wikidata.org/wiki/Q20642486
+French Navy,French Navy,HMS Alexander,,,,,,1778,,,,,,,https://www.wikidata.org/wiki/Q2067279
+French Navy,French Navy,Enseigne de vaisseau Henry,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q20724517
+French Navy,French Navy,Persée,,,,,,,,,92.3,,,,https://www.wikidata.org/wiki/Q2072489
+French Navy,French Navy,Alecton,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q20747264
+French Navy,French Navy,French patrol ship D'Entrecasteaux,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q20870260
+French Navy,French Navy,HMS Magnet,,,United Kingdom of Great Britain and Ireland,,,,,,,,,,https://www.wikidata.org/wiki/Q20870402
+French Navy,French Navy,Proserpine,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q20870441
+French Navy,French Navy,HMS Pultusk,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q20870443
+French Navy,French Navy,French destroyer Bourrasque,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q20894554
+French Navy,French Navy,French ironclad Gauloise,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q20894576
+French Navy,French Navy,Guyenne,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q20894577
+French Navy,French Navy,French ironclad Héroïne,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q20894578
+French Navy,French Navy,French ironclad Magnanime,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q20894579
+French Navy,French Navy,French ironclad Savoie,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q20894581
+French Navy,French Navy,French ironclad Surveillante,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q20894582
+French Navy,French Navy,French ironclad Valeureuse,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q20894583
+French Navy,French Navy,Sirocco,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q20894608
+French Navy,French Navy,French destroyer Lion,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q20894615
+French Navy,French Navy,French destroyer Verdun,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q20894619
+French Navy,French Navy,L'Audacieuse,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q20971639
+French Navy,French Navy,Borée,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q20987225
+French Navy,French Navy,Confiance,,,France,,,1800,,,,,,,https://www.wikidata.org/wiki/Q21012187
+French Navy,French Navy,French destroyer Kersaint,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q21012664
+French Navy,French Navy,French destroyer Tartu,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q21012667
+French Navy,French Navy,La Bastiase,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q21043880
+French Navy,French Navy,Renoncule,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q21045018
+French Navy,French Navy,Provence,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q2113916
+French Navy,French Navy,French frigate Italienne,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q21144284
+French Navy,French Navy,French destroyer Brestois,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q21164946
+French Navy,French Navy,Forbin,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q21164953
+French Navy,French Navy,Frondeur,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q21164958
+French Navy,French Navy,French destroyer Le Mars,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q21164965
+French Navy,French Navy,Rubis,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q2171666
+French Navy,French Navy,Calypso,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q22093761
+French Navy,French Navy,Floréal,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q22093773
+French Navy,French Navy,Mameluk,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q22093783
+French Navy,French Navy,Priarial,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q22093786
+French Navy,French Navy,Typhon,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q22115647
+French Navy,French Navy,French cruiser Suffren,,,France,,,1927,,,,,,,https://www.wikidata.org/wiki/Q2213407
+French Navy,French Navy,French cruiser Foch,,,France,,,1931,,,,,,,https://www.wikidata.org/wiki/Q2213887
+French Navy,French Navy,French cruiser Colbert,,,France,,,1928,,,,,,,https://www.wikidata.org/wiki/Q2214952
+French Navy,French Navy,HMS Decouverte,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q22570285
+French Navy,French Navy,HMS Pert,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q22570341
+French Navy,French Navy,Jurien de la Gravière,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q2257555
+French Navy,French Navy,HMS Ceres,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q22661964
+French Navy,French Navy,Aventurier,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q22661979
+French Navy,French Navy,Intrépide,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q22661983
+French Navy,French Navy,Opiniâtre,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q22661987
+French Navy,French Navy,French destroyer Sakalave,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q22661988
+French Navy,French Navy,Téméraire,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q22661993
+French Navy,French Navy,Orient,,,France,,,1791,,,,,,,https://www.wikidata.org/wiki/Q2267415
+French Navy,French Navy,USS Dunderberg,,,United States,,,1865,,,,,,,https://www.wikidata.org/wiki/Q2277112
+French Navy,French Navy,Strasbourg,,,France,,,1936,,,215.5,,,,https://www.wikidata.org/wiki/Q2298889
+French Navy,French Navy,Paris,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q2300075
+French Navy,French Navy,Amiral Bourgois,,,French Third Republic,,,,,,,,,,https://www.wikidata.org/wiki/Q23002697
+French Navy,French Navy,Ampère,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q23002700
+French Navy,French Navy,Arago,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q23002719
+French Navy,French Navy,Archimède,,,French Third Republic,,,,,,,,,,https://www.wikidata.org/wiki/Q23002725
+French Navy,French Navy,Berthelot,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q23002756
+French Navy,French Navy,Coulomb,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q23002802
+French Navy,French Navy,Euler,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q23002834
+French Navy,French Navy,Faraday,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q23002840
+French Navy,French Navy,Franklin,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q23002850
+French Navy,French Navy,Charles Brun,,,French Third Republic,,,,,,,,,,https://www.wikidata.org/wiki/Q23002855
+French Navy,French Navy,Frimaire,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q23002859
+French Navy,French Navy,Fructidor,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q23002863
+French Navy,French Navy,Gay-Lussac,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q23002874
+French Navy,French Navy,Germinal,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q23002886
+French Navy,French Navy,Giffard,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q23002892
+French Navy,French Navy,Le Verrier,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q23002973
+French Navy,French Navy,Messidor,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q23003007
+French Navy,French Navy,Montgolfier,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q23003025
+French Navy,French Navy,Newton,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q23003050
+French Navy,French Navy,Nivôse,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q23003056
+French Navy,French Navy,Papin,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q23003071
+French Navy,French Navy,Thermidor,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q23003180
+French Navy,French Navy,Ventôse,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q23003196
+French Navy,French Navy,Volta,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q23003202
+French Navy,French Navy,Athos,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q23017584
+French Navy,French Navy,Cormoran,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q23058509
+French Navy,French Navy,Turquoise,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q23638528
+French Navy,French Navy,French ship Agamemnon,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q23640724
+French Navy,French Navy,Blonde,,,France,,,1803,,,,,,,https://www.wikidata.org/wiki/Q23640854
+French Navy,French Navy,Champlain,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q2381176
+French Navy,French Navy,Hoche,,,France,,,,,,102.59,,,,https://www.wikidata.org/wiki/Q2411729
+French Navy,French Navy,French ship Brillant,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q24204849
+French Navy,French Navy,Ville de Nantes,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q24204853
+French Navy,French Navy,French ship Anversois,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q24204855
+French Navy,French Navy,Duguay-Trouin,,,France,,,1788,,,,,,,https://www.wikidata.org/wiki/Q24204856
+French Navy,French Navy,French ship Thémistocle,,,France,,,1790,,,,,,,https://www.wikidata.org/wiki/Q24204858
+French Navy,French Navy,Sandwich,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q24204864
+French Navy,French Navy,Arromanches,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q2420611
+French Navy,French Navy,SM U-105,,,German Reich,,,,,,71.55,,,,https://www.wikidata.org/wiki/Q24287
+French Navy,French Navy,Églantine,,,,,,,,,28.3,,,,https://www.wikidata.org/wiki/Q24478446
+French Navy,French Navy,French cruiser Algérie,,,France,,,,,,186.2,,,,https://www.wikidata.org/wiki/Q2464599
+French Navy,French Navy,Desaix,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q24971189
+French Navy,French Navy,Jules Michelet,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q2502590
+French Navy,French Navy,Ernest Renan,,,,,,1910,,,157,,,,https://www.wikidata.org/wiki/Q2504411
+French Navy,French Navy,Hermione,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q25066547
+French Navy,French Navy,Gorgone,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q25066548
+French Navy,French Navy,Bellone,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q25066564
+French Navy,French Navy,Vendémiaire,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q2512792
+French Navy,French Navy,HMS Spider,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q25171938
+French Navy,French Navy,HMS Hirondelle,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q25171950
+French Navy,French Navy,Duguay-Trouin,,,France,,,,,,62.50,,,,https://www.wikidata.org/wiki/Q25184090
+French Navy,French Navy,Fontenoy,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q25184110
+French Navy,French Navy,Borée,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q25206426
+French Navy,French Navy,French ship Ferme,,,France,,,1785,,,,,,,https://www.wikidata.org/wiki/Q25206429
+French Navy,French Navy,French ship Ajax,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q25206450
+French Navy,French Navy,French ship Scipion,,,France,,,1790,,,,,,,https://www.wikidata.org/wiki/Q25206451
+French Navy,French Navy,French ship Superbe,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q25206657
+French Navy,French Navy,French ship Danube,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q25206669
+French Navy,French Navy,French ship Ulm,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q25206670
+French Navy,French Navy,French ship Nestor,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q25206674
+French Navy,French Navy,French ship Gaulois,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q25206688
+French Navy,French Navy,French ship Trajan,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q25206689
+French Navy,French Navy,French ship Orion,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q25206692
+French Navy,French Navy,French ship Duguay-Trouin,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q25206792
+French Navy,French Navy,French ship Jean Bart,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q25206811
+French Navy,French Navy,French ship Triton,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q25206813
+French Navy,French Navy,French ship Généreux,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q25206838
+French Navy,French Navy,French ship Breslaw,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q25206849
+French Navy,French Navy,Ville de Bordeaux,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q25207089
+French Navy,French Navy,French ship Ville de Lyon,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q25207091
+French Navy,French Navy,French ship Polyphème,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q25207132
+French Navy,French Navy,French ship Commerce de Lyon,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q25207134
+French Navy,French Navy,French ship Duguesclin,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q25207137
+French Navy,French Navy,French ship César,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q25207142
+French Navy,French Navy,French ship Dantzig,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q25207146
+French Navy,French Navy,French ship Pultusk,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q25207153
+French Navy,French Navy,French ship Ville de Berlin,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q25207154
+French Navy,French Navy,French ship Albanais,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q25207176
+French Navy,French Navy,French ship Dalmate,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q25207180
+French Navy,French Navy,French ship Castiglione,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q25207183
+French Navy,French Navy,Couronne,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q25207189
+French Navy,French Navy,French ship Audacieux,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q25207193
+French Navy,French Navy,French ship Régénérateur,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q25207222
+French Navy,French Navy,French ship Royal Italien,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q25207223
+French Navy,French Navy,French ship Piet Hein,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q25207226
+French Navy,French Navy,French ship Montebello,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q25207232
+French Navy,French Navy,French ship Pacificateur,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q25207249
+French Navy,French Navy,French ship Golymin,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q25302423
+French Navy,French Navy,French ship Seine,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q25302428
+French Navy,French Navy,Artémise,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q25302437
+French Navy,French Navy,Inflexible,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q25302445
+French Navy,French Navy,French ship Arcole,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q25302449
+French Navy,French Navy,French ship Redoutable,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q25302450
+French Navy,French Navy,Impérial,,,France,,,1855,,,71.6,,,,https://www.wikidata.org/wiki/Q25302451
+French Navy,French Navy,Amphitrite,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q25302458
+French Navy,French Navy,Astrée,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q25302459
+French Navy,French Navy,Artémis,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q25302460
+French Navy,French Navy,Aréthuse,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q25302461
+French Navy,French Navy,Atalante,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q25302462
+French Navy,French Navy,Amarante,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q25302463
+French Navy,French Navy,Andromaque,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q25302464
+French Navy,French Navy,Ariane,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q25302465
+French Navy,French Navy,Ajax,,,France,,,1774,,,,,,,https://www.wikidata.org/wiki/Q25302467
+French Navy,French Navy,HMS Experiment,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q25393720
+French Navy,French Navy,Vauquois,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q25395367
+French Navy,French Navy,La Seine,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q25395965
+French Navy,French Navy,HMS Intrepid,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q25396289
+French Navy,French Navy,French ship Intrépide,,,Kingdom of France,,,1747,,,,,,,https://www.wikidata.org/wiki/Q25396395
+French Navy,French Navy,Superbe,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q25396415
+French Navy,French Navy,French ship Sphinx,,,France,,,1755,,,,,,,https://www.wikidata.org/wiki/Q25396441
+French Navy,French Navy,Sphinx,,,France,,,1776,,,,,,,https://www.wikidata.org/wiki/Q25396466
+French Navy,French Navy,HMS Fortune,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q25396870
+French Navy,French Navy,French patrol ship Bougainville,,,France,,,2016,,,,,,,https://www.wikidata.org/wiki/Q25397680
+French Navy,French Navy,Casabianca,,,France,,,,,,73.6,,,,https://www.wikidata.org/wiki/Q255050
+French Navy,French Navy,French minelaying cruiser Pluton,,,France,,,1927,,,,,,,https://www.wikidata.org/wiki/Q2599890
+French Navy,French Navy,French cruiser Émile Bertin,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q2634114
+French Navy,French Navy,Jeanne d'Arc,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q2662105
+French Navy,French Navy,HMS Morgiana,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q26883505
+French Navy,French Navy,HMS Imogen,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q26883537
+French Navy,French Navy,HMS Hardi,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q26883543
+French Navy,French Navy,HMS Rosario,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q26883546
+French Navy,French Navy,HMS Foxhound,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q26883558
+French Navy,French Navy,French patrol ship Champlain,,,,,,,,,65,,,,https://www.wikidata.org/wiki/Q26972824
+French Navy,French Navy,French frigate Surcouf,,,France,,,,,,125,,,,https://www.wikidata.org/wiki/Q2703616
+French Navy,French Navy,Courbet,,,France,,,,,,125,,,,https://www.wikidata.org/wiki/Q2704334
+French Navy,French Navy,French cruiser Tourville,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q2704806
+French Navy,French Navy,Foudre,,,France,,,,,,118.7,,,,https://www.wikidata.org/wiki/Q2705137
+French Navy,French Navy,Montcalm,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q2706679
+French Navy,French Navy,Océan,,,France,,,1790,,,65.18,,,,https://www.wikidata.org/wiki/Q2707807
+French Navy,French Navy,French frigate La Fayette,,,France,,,,,,125,,,,https://www.wikidata.org/wiki/Q2708020
+French Navy,French Navy,French ironclad Magenta,,,France,,,1862,,,,,,,https://www.wikidata.org/wiki/Q2708886
+French Navy,French Navy,Léopard,,,France,,,1924,,,,,,,https://www.wikidata.org/wiki/Q2710875
+French Navy,French Navy,ARA Patagonia,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q2712135
+French Navy,French Navy,French destroyer Le Triomphant,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q2712980
+French Navy,French Navy,Amiral Duperré,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q2713213
+French Navy,French Navy,Malin,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q2713338
+French Navy,French Navy,Vigilant,,,France,,,,,,138,,,,https://www.wikidata.org/wiki/Q2713345
+French Navy,French Navy,Triomphant,,,France,,,,,,138,,,,https://www.wikidata.org/wiki/Q2717194
+French Navy,French Navy,Téméraire,,,France,,,,,,138,,,,https://www.wikidata.org/wiki/Q2748313
+French Navy,French Navy,French frigate Aconit,,,France,,,,,,125,,,,https://www.wikidata.org/wiki/Q2748345
+French Navy,French Navy,Émeraude,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q274852
+French Navy,French Navy,Guépratte,,,France,,,,,,125,,,,https://www.wikidata.org/wiki/Q2748727
+French Navy,French Navy,HMS Tartar's Prize,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q28221648
+French Navy,French Navy,Achille,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q2823027
+French Navy,French Navy,Achéron,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q2823171
+French Navy,French Navy,Achéron,,,France,,,,,,41.6,,,,https://www.wikidata.org/wiki/Q2823172
+French Navy,French Navy,HMS Dolphin's Prize,,,,,,1747,,,,,,,https://www.wikidata.org/wiki/Q28232253
+French Navy,French Navy,Actéon,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q2823794
+French Navy,French Navy,Agosta,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q2827079
+French Navy,French Navy,L'Aigle,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q2827835
+French Navy,French Navy,Aigrette,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q2827858
+French Navy,French Navy,Aldébaran,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q2832357
+French Navy,French Navy,French ship America,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q2842801
+French Navy,French Navy,French aviso Amiral Charner,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q2843505
+French Navy,French Navy,TCG Bartın,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q2844597
+French Navy,French Navy,HMS Vesuve,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q28457746
+French Navy,French Navy,HMS Lys,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q28457758
+French Navy,French Navy,HMS Echo,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q28457854
+French Navy,French Navy,Andromède,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q2846941
+French Navy,French Navy,Antarès,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q2852638
+French Navy,French Navy,Aquilon,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q2859270
+French Navy,French Navy,Aquitaine,,,France,,,,,,137,,,,https://www.wikidata.org/wiki/Q2859286
+French Navy,French Navy,Arago,,,France,,,,,,59,,,,https://www.wikidata.org/wiki/Q2859427
+French Navy,French Navy,Argo,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q2861018
+French Navy,French Navy,Argonaute,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q2861035
+French Navy,French Navy,Artésien,,,Kingdom of France,,,1765,,,,,,,https://www.wikidata.org/wiki/Q2866012
+French Navy,French Navy,HMS Arethusa,,,,1757,,1757,,,,,,,https://www.wikidata.org/wiki/Q2866195
+French Navy,French Navy,Auvergne,,,France,,,,,,137,,,,https://www.wikidata.org/wiki/Q2873104
+French Navy,French Navy,Le Tonnant,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q28745253
+French Navy,French Navy,HMS Bienfaisant,,,,,,1754,,,,,,,https://www.wikidata.org/wiki/Q2901908
+French Navy,French Navy,Bizarre,,,France,,,1751,,,,,,,https://www.wikidata.org/wiki/Q2905003
+French Navy,French Navy,Étoile du Roy,,228000700,France,,,,,,,314,,,https://www.wikidata.org/wiki/Q290621
+French Navy,French Navy,HMS Bonne Citoyenne,,,,,,1794,,,,,,,https://www.wikidata.org/wiki/Q2910217
+French Navy,French Navy,Borda,,,France,,,1988,,,,,,,https://www.wikidata.org/wiki/Q2910661
+French Navy,French Navy,Bougainville,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q2921543
+French Navy,French Navy,Bourgogne,,,France,,,1766,,,,,,,https://www.wikidata.org/wiki/Q2922342
+French Navy,French Navy,Calais,,,,,,1919,,,,,,,https://www.wikidata.org/wiki/Q2933444
+French Navy,French Navy,Carabine,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q2937773
+French Navy,French Navy,Carnot,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q2939808
+French Navy,French Navy,Cassiopée,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q2941294
+French Navy,French Navy,Mistral,,,France,,,,,,199,,,,https://www.wikidata.org/wiki/Q2981505
+French Navy,French Navy,Commandant Birot,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q2985671
+French Navy,French Navy,Commandant Bouan,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q2985678
+French Navy,French Navy,Commandant Duboc,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q2985685
+French Navy,French Navy,TCG Bozcaada,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q2985701
+French Navy,French Navy,French ship Commerce de Bordeaux,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q2986226
+French Navy,French Navy,Commerce de Marseille,,,France,,,1788,,,,,,,https://www.wikidata.org/wiki/Q2986230
+French Navy,French Navy,Condorcet,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q2992321
+French Navy,French Navy,French ship Courageux,,,France,,,1806,,,,,,,https://www.wikidata.org/wiki/Q3001134
+French Navy,French Navy,Couronne,,,,,,1862,,,,,,,https://www.wikidata.org/wiki/Q3001275
+French Navy,French Navy,Croix du Sud,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3003626
+French Navy,French Navy,Masséna,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q3005686
+French Navy,French Navy,HMS Spartiate,,,,,,1798,,,,,,,https://www.wikidata.org/wiki/Q3005752
+French Navy,French Navy,Dixmude,,,France,,,,,,199,,,,https://www.wikidata.org/wiki/Q3006096
+French Navy,French Navy,French frigate Prairial,,,France,,,1991,,,,,,,https://www.wikidata.org/wiki/Q3007615
+French Navy,French Navy,Duquesne,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q3010052
+French Navy,French Navy,French ship Siroco,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q3010241
+French Navy,French Navy,Céphée,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q3010252
+French Navy,French Navy,César,,,France,,,1768,,,54.6,,,,https://www.wikidata.org/wiki/Q3010402
+French Navy,French Navy,French cruiser D'Iberville,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3010921
+French Navy,French Navy,French aviso D'Estienne d'Orves,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3010924
+French Navy,French Navy,Friedland,,,France,,,1877,,,,,,,https://www.wikidata.org/wiki/Q3012561
+French Navy,French Navy,Jean Bart,,,France,,,,,,139,,,,https://www.wikidata.org/wiki/Q3013479
+French Navy,French Navy,French ironclad Redoutable,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q3013579
+French Navy,French Navy,Second-Maître Le Bihan,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3015076
+French Navy,French Navy,La Galissonnière,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3016808
+French Navy,French Navy,Dauphin Royal,,,Kingdom of France,,,,,,,,,,https://www.wikidata.org/wiki/Q3017038
+French Navy,French Navy,Gueydon,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q3017968
+French Navy,French Navy,French frigate Primauguet,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3018171
+French Navy,French Navy,Guichen,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q3018207
+French Navy,French Navy,Ventôse,,,France,,,,,,93.50,,,,https://www.wikidata.org/wiki/Q3019674
+French Navy,French Navy,French frigate Germinal,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q3019683
+French Navy,French Navy,French frigate Floréal,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q3019971
+French Navy,French Navy,French frigate Dupleix,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q3019985
+French Navy,French Navy,Nivôse,,228746000,France,,,,,,93.5,,,,https://www.wikidata.org/wiki/Q3020047
+French Navy,French Navy,French frigate Magicienne,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q3021340
+French Navy,French Navy,USS Insurgent,,,France,,,1793,,,45.5,,,,https://www.wikidata.org/wiki/Q3022581
+French Navy,French Navy,French ship Tigre,,,France,,,1793,,,,,,,https://www.wikidata.org/wiki/Q3023204
+French Navy,French Navy,HMS Northumberland,,,,1780,,1780,,,,,,,https://www.wikidata.org/wiki/Q3023314
+French Navy,French Navy,HMS Monarch,,,,,,1747,,,,,,,https://www.wikidata.org/wiki/Q3023330
+French Navy,French Navy,French ship Tyrannicide,,,France,,,1793,,,,,,,https://www.wikidata.org/wiki/Q3024245
+French Navy,French Navy,Doudart de Lagrée,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3037879
+French Navy,French Navy,Drogou,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3039545
+French Navy,French Navy,French ship Droits de l'Homme,,,France,,,1794,,,,,,,https://www.wikidata.org/wiki/Q3039906
+French Navy,French Navy,Dumont d'Urville,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3041188
+French Navy,French Navy,French aviso Dumont d'Urville,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q3041190
+French Navy,French Navy,French aviso Détroyat,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3045430
+French Navy,French Navy,French ironclad Dévastation,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q3045445
+French Navy,French Navy,Enseigne de vaisseau Jacoubet,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3054740
+French Navy,French Navy,HMS Berbice,,,,,,1793,,,,,,,https://www.wikidata.org/wiki/Q30598147
+French Navy,French Navy,HMS Alexander,,,,,,1796,,,,,,,https://www.wikidata.org/wiki/Q30598172
+French Navy,French Navy,HMS Allegiance,,,,,,1779,,,,,,,https://www.wikidata.org/wiki/Q30598796
+French Navy,French Navy,HMS Pilote,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q30600954
+French Navy,French Navy,HMS Anglesea,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q30601645
+French Navy,French Navy,HMS Demerara,,,United Kingdom,,,,,,,,,,https://www.wikidata.org/wiki/Q30602811
+French Navy,French Navy,Suffren,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q3060903
+French Navy,French Navy,Fantasque,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q3066565
+French Navy,French Navy,Flamant,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3073252
+French Navy,French Navy,Flore,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3073855
+French Navy,French Navy,D'Estaing,,,,,,1859,,,,,,,https://www.wikidata.org/wiki/Q30742637
+French Navy,French Navy,Formidable,,,,,,1751,,,57,,,,https://www.wikidata.org/wiki/Q3077526
+French Navy,French Navy,Formidable,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q3077528
+French Navy,French Navy,Fresnel,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3087539
+French Navy,French Navy,Maurice Callot,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q30917739
+French Navy,French Navy,Pierre Chailley,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q30917744
+French Navy,French Navy,Castor,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q30917773
+French Navy,French Navy,Otarie,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q30917777
+French Navy,French Navy,X,,,French Third Republic,,,,,,,,,,https://www.wikidata.org/wiki/Q30917785
+French Navy,French Navy,Z,,,French Third Republic,,,,,,,,,,https://www.wikidata.org/wiki/Q30917789
+French Navy,French Navy,Y,,,French Third Republic,,,,,,,,,,https://www.wikidata.org/wiki/Q30917793
+French Navy,French Navy,Marsouin,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q30918397
+French Navy,French Navy,Caïman,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q30918541
+French Navy,French Navy,Danaé,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q30918568
+French Navy,French Navy,Galatée,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3094513
+French Navy,French Navy,Grèbe,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3118330
+French Navy,French Navy,HMS Arab,,,,,,1798,,,,,,,https://www.wikidata.org/wiki/Q3124951
+French Navy,French Navy,HMS Northumberland,,,,,,1705,,,45.9,,,,https://www.wikidata.org/wiki/Q3125074
+French Navy,French Navy,Hallebarde,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3126108
+French Navy,French Navy,Henri Poincaré,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3131805
+French Navy,French Navy,HMS Hercule,,,,,,1798,,,,,,,https://www.wikidata.org/wiki/Q3133922
+French Navy,French Navy,Hébé,,,Kingdom of France,,,1782,,,,,,,https://www.wikidata.org/wiki/Q3144536
+French Navy,French Navy,Inflexible,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3150765
+French Navy,French Navy,HMS Invincible,,,,,,1744,,,,,,,https://www.wikidata.org/wiki/Q3153932
+French Navy,French Navy,French frigate Iphigénie,,,France,,,1777,,,,,,,https://www.wikidata.org/wiki/Q3154200
+French Navy,French Navy,French ship Jacques Cartier,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q3158470
+French Navy,French Navy,French ship Jean Bart,,,France,,,1790,,,,,,,https://www.wikidata.org/wiki/Q3170613
+French Navy,French Navy,French ironclad Jeanne d'Arc,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q3176197
+French Navy,French Navy,Brillant,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q31768953
+French Navy,French Navy,French ship Achille,,,France,,,1803,,,,,,,https://www.wikidata.org/wiki/Q3201429
+French Navy,French Navy,Annibal,,,,,,1778,,,,,,,https://www.wikidata.org/wiki/Q3202053
+French Navy,French Navy,L'Espoir,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q3203255
+French Navy,French Navy,L'Impétueuse,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3204074
+French Navy,French Navy,L'Impétueux,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3204075
+French Navy,French Navy,French ship Indomptable,,,France,,,,,,59.3,,,,https://www.wikidata.org/wiki/Q3204154
+French Navy,French Navy,La Boudeuse,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3206780
+French Navy,French Navy,La Boudeuse,,,France,,,,,,54.80,,,,https://www.wikidata.org/wiki/Q3206782
+French Navy,French Navy,Capricieuse,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3207038
+French Navy,French Navy,Fougueuse,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3209191
+French Navy,French Navy,HMS Furieuse,,,,,,1809,,,,,,,https://www.wikidata.org/wiki/Q3209293
+French Navy,French Navy,La Gracieuse,,,France,,,,,,54.80,,,,https://www.wikidata.org/wiki/Q3209438
+French Navy,French Navy,La Grandière,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3209581
+French Navy,French Navy,Moqueuse,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3210803
+French Navy,French Navy,French cruiser Lapérouse,,,France,,,1877,,,,,,,https://www.wikidata.org/wiki/Q3212077
+French Navy,French Navy,La Railleuse,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3212143
+French Navy,French Navy,Recherche,,,France,,,1787,,,,,,,https://www.wikidata.org/wiki/Q3212168
+French Navy,French Navy,La Renommée,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q3212243
+French Navy,French Navy,La Rieuse,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3212322
+French Navy,French Navy,La Tanche,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3213050
+French Navy,French Navy,Tapageuse,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3213054
+French Navy,French Navy,Languedoc,,,France,,,,,,137,,,,https://www.wikidata.org/wiki/Q3217354
+French Navy,French Navy,Le Conquérant,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3221722
+French Navy,French Navy,HMS Malta,,,,1796,,1795,,,,,,,https://www.wikidata.org/wiki/Q3223431
+French Navy,French Navy,Géographe,,,France,,,,,,40.3,,,,https://www.wikidata.org/wiki/Q3223459
+French Navy,French Navy,Héros,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q3223518
+French Navy,French Navy,Le Héros,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3223520
+French Navy,French Navy,French ship Magnifique,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q3224180
+French Navy,French Navy,Malin,,,,,,,,,54,,,,https://www.wikidata.org/wiki/Q3224214
+French Navy,French Navy,Mont-Blanc,,,France,,,1791,,,,,,,https://www.wikidata.org/wiki/Q3224754
+French Navy,French Navy,French ship Pluton,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q3225708
+French Navy,French Navy,French ship Polonais,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q3225763
+French Navy,French Navy,French ship Pélican,,,,,,1693,,,,,,,https://www.wikidata.org/wiki/Q3226153
+French Navy,French Navy,Le Tonnant,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3227697
+French Navy,French Navy,French ironclad Océan,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q3261969
+French Navy,French Navy,Lyre,,,France,,,1987,,,,,,,https://www.wikidata.org/wiki/Q3269689
+French Navy,French Navy,Léopard,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3271753
+French Navy,French Navy,Primauguet,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q3272897
+French Navy,French Navy,Marne,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q3294527
+French Navy,French Navy,HMS Resolue,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q33137155
+French Navy,French Navy,French frigate Minerve,,,France,,,1794,,,,,,,https://www.wikidata.org/wiki/Q3314897
+French Navy,French Navy,French battleship Mirabeau,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q3315788
+French Navy,French Navy,French ship Nestor,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q3338450
+French Navy,French Navy,Orage,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3354989
+French Navy,French Navy,French destroyer Orage,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q3354992
+French Navy,French Navy,Orignal,,,France,,,1750,,,,,,,https://www.wikidata.org/wiki/Q3356325
+French Navy,French Navy,Orion,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3356389
+French Navy,French Navy,Ouessant,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3358072
+French Navy,French Navy,Palmier,,,,,,1752,,,,,,,https://www.wikidata.org/wiki/Q3361625
+French Navy,French Navy,Pascal,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3367235
+French Navy,French Navy,Pasteur,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3368450
+French Navy,French Navy,Persée,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q3376124
+French Navy,French Navy,Phénix,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3382104
+French Navy,French Navy,Pistolet,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q3389279
+French Navy,French Navy,M622 Pluton,,,France,,,,,,41.6,,,,https://www.wikidata.org/wiki/Q3392777
+French Navy,French Navy,Pluvier,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3392790
+French Navy,French Navy,Pluviôse,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q3392796
+French Navy,French Navy,HMS Pompee,,,,,,1791,,,,,,,https://www.wikidata.org/wiki/Q3396112
+French Navy,French Navy,Poncelet,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3396141
+French Navy,French Navy,Prométhée,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3407452
+French Navy,French Navy,Protée,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3408198
+French Navy,French Navy,Provence,,,France,,,2016,,,137,,,,https://www.wikidata.org/wiki/Q3408270
+French Navy,French Navy,French ship Pégase,,,France,,,1781,,,,,,,https://www.wikidata.org/wiki/Q3411691
+French Navy,French Navy,Pégase,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3411697
+French Navy,French Navy,Quartier-Maître Anquetil,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3413019
+French Navy,French Navy,Quentin Roosevelt,,,,,,,,,55,,,,https://www.wikidata.org/wiki/Q3414196
+French Navy,French Navy,French ship Raisonnable,,,France,,,1755,,,,,,,https://www.wikidata.org/wiki/Q3417898
+French Navy,French Navy,Rapière,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3419610
+French Navy,French Navy,Reims,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3423821
+French Navy,French Navy,Sagittaire,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q3461416
+French Navy,French Navy,Saint-Laurent,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3462723
+French Navy,French Navy,French ship Saint Philippe,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q3463152
+French Navy,French Navy,HMS Sartine,,,,,,1778,,,,,,,https://www.wikidata.org/wiki/Q3473733
+French Navy,French Navy,Savorgnan de Brazza,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q3474630
+French Navy,French Navy,Sidi Ferruch,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3483145
+French Navy,French Navy,Gloire,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q3488746
+French Navy,French Navy,French cruiser Jean de Vienne,,,Kingdom of Italy,,,,,,,,,,https://www.wikidata.org/wiki/Q3489021
+French Navy,French Navy,French cruiser Duquesne,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q3489032
+French Navy,French Navy,Somme,,228779000,France,,,,,,,,,,https://www.wikidata.org/wiki/Q3489867
+French Navy,French Navy,Sterne,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3498792
+French Navy,French Navy,Styx,,,France,,,,,,41.6,,,,https://www.wikidata.org/wiki/Q3501378
+French Navy,French Navy,Ouragan,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3512036
+French Navy,French Navy,Tahure,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3513944
+French Navy,French Navy,HMS Terrible,,,,,,1747,,,,,,,https://www.wikidata.org/wiki/Q3518759
+French Navy,French Navy,Thésée,,,,,,1758,,,,,,,https://www.wikidata.org/wiki/Q3527387
+French Navy,French Navy,Thésée,,,France,,,1790,,,,,,,https://www.wikidata.org/wiki/Q3527389
+French Navy,French Navy,French destroyer Vauquelin,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q3555096
+French Navy,French Navy,Vengeur,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3555502
+French Navy,French Navy,French battleship Vergniaud,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q3555867
+French Navy,French Navy,Verseau,,,Belgium,,,,,,,,,,https://www.wikidata.org/wiki/Q3556161
+French Navy,French Navy,Victor Hugo,,,France,,,1907,,,,,,,https://www.wikidata.org/wiki/Q3557372
+French Navy,French Navy,Virginie,,,France,,,1794,,,,,,,https://www.wikidata.org/wiki/Q3560701
+French Navy,French Navy,Xifias,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3562435
+French Navy,French Navy,Delfin,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3562520
+French Navy,French Navy,French battleship Voltaire,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q3562974
+French Navy,French Navy,Vulcain,,,France,,,,,,41.6,,,,https://www.wikidata.org/wiki/Q3563805
+French Navy,French Navy,Watt,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3566731
+French Navy,French Navy,Yatagan,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q3572003
+French Navy,French Navy,HMS Epervier,,,,,,1788,,,,,,,https://www.wikidata.org/wiki/Q3589096
+French Navy,French Navy,Etoile,,228797000,France,,,1932,,,37.5,,,,https://www.wikidata.org/wiki/Q3592468
+French Navy,French Navy,French ship Éveillé,,,,,,1752,,,,,,,https://www.wikidata.org/wiki/Q3592752
+French Navy,French Navy,HMS Enterprise,,,,,,1705,,,33.5,,,,https://www.wikidata.org/wiki/Q359623
+French Navy,French Navy,Alfredo Oriani,,,Kingdom of Italy,,,,,,106.7,,,,https://www.wikidata.org/wiki/Q3611459
+French Navy,French Navy,Phoque,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q3737308
+French Navy,French Navy,Circé,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3737315
+French Navy,French Navy,FR 31,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q3737322
+French Navy,French Navy,Legionario,,,Kingdom of Italy,,,,,,106.7,,,,https://www.wikidata.org/wiki/Q3829895
+French Navy,French Navy,Améthyste,,,France,,,,,,73.6,,,,https://www.wikidata.org/wiki/Q389333
+French Navy,French Navy,Normandie,,,France,,,,,,142,,,,https://www.wikidata.org/wiki/Q39076320
+French Navy,French Navy,Bretagne,,,France,,,,,,137,,,,https://www.wikidata.org/wiki/Q39076506
+French Navy,French Navy,Alsace,,,,,,,,,142,,,,https://www.wikidata.org/wiki/Q39076516
+French Navy,French Navy,Velite,,,Kingdom of Italy,,,,,,106.7,,,,https://www.wikidata.org/wiki/Q4009371
+French Navy,French Navy,Courageux,,,,,,1753,,,,,,,https://www.wikidata.org/wiki/Q4036618
+French Navy,French Navy,HMS Canopus,,,,,,1798,,,,,,,https://www.wikidata.org/wiki/Q4040041
+French Navy,French Navy,HMS Centaur,,,,,,1757,,,,,,,https://www.wikidata.org/wiki/Q4040044
+French Navy,French Navy,HMS Fox,,,,,,1773,,,,,,,https://www.wikidata.org/wiki/Q4040095
+French Navy,French Navy,Protée,,,France,,,1772,,,,,,,https://www.wikidata.org/wiki/Q4040197
+French Navy,French Navy,HMS Romulus,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4040214
+French Navy,French Navy,French ship Jean-Jacques Rousseau,,,France,,,1795,,,,,,,https://www.wikidata.org/wiki/Q4043714
+French Navy,French Navy,French ship Aigle,,,France,,,,,,55.88,,,,https://www.wikidata.org/wiki/Q404385
+French Navy,French Navy,Ajax,,,,,,,,,92.3,,,,https://www.wikidata.org/wiki/Q412301
+French Navy,French Navy,Souffleur,,,French Third Republic,,,,,,78.3,,,,https://www.wikidata.org/wiki/Q41866789
+French Navy,French Navy,HMS Ruby Prize,,,Kingdom of France,,,,,,,,,,https://www.wikidata.org/wiki/Q42886745
+French Navy,French Navy,French submarine Narval,,,France,,,1899,,,,,,,https://www.wikidata.org/wiki/Q429377
+French Navy,French Navy,HMS Matilda,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q43307001
+French Navy,French Navy,Altaïr,,,France,,,,,,28.3,,,,https://www.wikidata.org/wiki/Q433965
+French Navy,French Navy,Fantasque,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q4352698
+French Navy,French Navy,French destroyer Guépard,,,France,,,,,,130.21,,,,https://www.wikidata.org/wiki/Q4352851
+French Navy,French Navy,Volta,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q4353052
+French Navy,French Navy,French destroyer Maillé Brézé,,,France,,,1933,,,,,,,https://www.wikidata.org/wiki/Q4353058
+French Navy,French Navy,Tage,,,France,,,,,,118.87,,,,https://www.wikidata.org/wiki/Q4449723
+French Navy,French Navy,Charles de Gaulle,,912260192,France,,,2001,,,261.5,,,,https://www.wikidata.org/wiki/Q461375
+French Navy,French Navy,Courbet,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q4801479
+French Navy,French Navy,Cléopâtre,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q48743132
+French Navy,French Navy,French corvette Blonde,,,,,,1781,,,,,,,https://www.wikidata.org/wiki/Q48805996
+French Navy,French Navy,French Frigate L'Escarmouche,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q48818179
+French Navy,French Navy,Breguet 790 Nautilus,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q4960397
+French Navy,French Navy,France,,,France,,,1912,,,168.0,,,,https://www.wikidata.org/wiki/Q49644
+French Navy,French Navy,Hermione,,,France,,,1779,,,,,,,https://www.wikidata.org/wiki/Q498614
+French Navy,French Navy,French ironclad Invincible,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q4993784
+French Navy,French Navy,Tonnerre,,,,,,1879,,,,,,,https://www.wikidata.org/wiki/Q50219736
+French Navy,French Navy,Fulminant,,,France,,,1882,,,,,,,https://www.wikidata.org/wiki/Q50256709
+French Navy,French Navy,Amiral Tréhouart,,,,,,1896,,,,,,,https://www.wikidata.org/wiki/Q50360061
+French Navy,French Navy,Jemmapes,,,,,,1895,,,,,,,https://www.wikidata.org/wiki/Q50374756
+French Navy,French Navy,Vendémiaire,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q519509
+French Navy,French Navy,Bucentaure,,,France,,,,,,51.0,,,,https://www.wikidata.org/wiki/Q519918
+French Navy,French Navy,French ship Duquesne,,,France,,,1788,,,,,,,https://www.wikidata.org/wiki/Q540152
+French Navy,French Navy,Belliqueuse,,,France,,,1866,,,,,,,https://www.wikidata.org/wiki/Q540388
+French Navy,French Navy,Verdun,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q5408358
+French Navy,French Navy,French aircraft carrier Painlevé,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q5501966
+French Navy,French Navy,French aircraft carrier Joffre,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5501969
+French Navy,French Navy,Bougainville,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5501982
+French Navy,French Navy,French aviso D'Entrecasteaux,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5501984
+French Navy,French Navy,French aviso D'Iberville,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5501985
+French Navy,French Navy,French aviso Rigault de Genouilly,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5501986
+French Navy,French Navy,La Grandière,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5501987
+French Navy,French Navy,Diderot,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5501993
+French Navy,French Navy,French battleship Magenta,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5501994
+French Navy,French Navy,Patrie,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5501996
+French Navy,French Navy,Neptune,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5501997
+French Navy,French Navy,French battleship République,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5501998
+French Navy,French Navy,Albanaise,,,,,,1790,,,,,,,https://www.wikidata.org/wiki/Q5502004
+French Navy,French Navy,Alerte,,,,,,1787,,,,,,,https://www.wikidata.org/wiki/Q5502005
+French Navy,French Navy,French brig Brutus,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502008
+French Navy,French Navy,French brig Palinure,,,France,,,1804,,,,,,,https://www.wikidata.org/wiki/Q5502017
+French Navy,French Navy,French brig Phaeton,,,France,,,1804,,,,,,,https://www.wikidata.org/wiki/Q5502018
+French Navy,French Navy,French brig Voltigeur,,,France,,,1804,,,,,,,https://www.wikidata.org/wiki/Q5502019
+French Navy,French Navy,Aventurier,,,,,,1793,,,,,,,https://www.wikidata.org/wiki/Q5502065
+French Navy,French Navy,Berceau,,,France,,,1794,,,,,,,https://www.wikidata.org/wiki/Q5502067
+French Navy,French Navy,Aurore,,,,,,1799,,,,,,,https://www.wikidata.org/wiki/Q5502069
+French Navy,French Navy,French corvette Sardine,,,France,,,1771,,,,,,,https://www.wikidata.org/wiki/Q5502082
+French Navy,French Navy,Vénus,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502088
+French Navy,French Navy,French cruiser Amiral Aube,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502093
+French Navy,French Navy,French cruiser Condé,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502095
+French Navy,French Navy,Destrées,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502097
+French Navy,French Navy,French cruiser Bruix,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502099
+French Navy,French Navy,French cruiser Gloire,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502102
+French Navy,French Navy,Jules Ferry,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502103
+French Navy,French Navy,French cruiser Lavoisier,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502104
+French Navy,French Navy,French cruiser Marseillaise,,,France,,,1900,,,,,,,https://www.wikidata.org/wiki/Q5502107
+French Navy,French Navy,French cruiser Troude,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502108
+French Navy,French Navy,French cutter Espion,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q5502109
+French Navy,French Navy,French cruiser Sully,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502110
+French Navy,French Navy,Enseigne Gabolde,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q5502115
+French Navy,French Navy,Audacieux,,,France,,,,,,132.4,,,,https://www.wikidata.org/wiki/Q5502116
+French Navy,French Navy,Foudroyant,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502118
+French Navy,French Navy,French destroyer Indomptable,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502120
+French Navy,French Navy,Mameluck,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502122
+French Navy,French Navy,HMS Africaine,,,,,,1798,,,,,,,https://www.wikidata.org/wiki/Q5502132
+French Navy,French Navy,French frigate Aigle,,,France,,,1782,,,,,,,https://www.wikidata.org/wiki/Q5502133
+French Navy,French Navy,French frigate Alceste,,,France,,,1780,,,,,,,https://www.wikidata.org/wiki/Q5502134
+French Navy,French Navy,French frigate Alcmène,,,France,,,1811,,,,,,,https://www.wikidata.org/wiki/Q5502135
+French Navy,French Navy,French frigate Amphitrite,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502136
+French Navy,French Navy,French frigate Armide,,,France,,,1804,,,,,,,https://www.wikidata.org/wiki/Q5502140
+French Navy,French Navy,Artémise,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502144
+French Navy,French Navy,Bellone,,,France,,,1778,,,,,,,https://www.wikidata.org/wiki/Q5502147
+French Navy,French Navy,French frigate Bravoure,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502150
+French Navy,French Navy,French frigate Chiffone,,,France,,,1799,,,,,,,https://www.wikidata.org/wiki/Q5502153
+French Navy,French Navy,French frigate Cocarde,,,France,,,1794,,,,,,,https://www.wikidata.org/wiki/Q5502155
+French Navy,French Navy,French frigate Coquille,,,France,,,1794,,,,,,,https://www.wikidata.org/wiki/Q5502159
+French Navy,French Navy,Cybèle,,,France,,,1791,,,,,,,https://www.wikidata.org/wiki/Q5502162
+French Navy,French Navy,French frigate Danaé,,,France,,,1807,,,48.75,1091,,,https://www.wikidata.org/wiki/Q5502163
+French Navy,French Navy,French frigate Diane,,,France,,,1796,,,,,,,https://www.wikidata.org/wiki/Q5502164
+French Navy,French Navy,French frigate Embuscade,,,France,,,1789,,,,,,,https://www.wikidata.org/wiki/Q5502169
+French Navy,French Navy,French frigate Engageante,,,France,,,1766,,,,,,,https://www.wikidata.org/wiki/Q5502171
+French Navy,French Navy,French frigate Flore,,,,,,1805,,,,,,,https://www.wikidata.org/wiki/Q5502173
+French Navy,French Navy,French frigate Franchise,,,France,,,1797,,,,,,,https://www.wikidata.org/wiki/Q5502175
+French Navy,French Navy,French frigate Galathée,,,France,,,1779,,,,,,,https://www.wikidata.org/wiki/Q5502177
+French Navy,French Navy,Gloire,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502179
+French Navy,French Navy,French frigate Gomer,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502180
+French Navy,French Navy,French frigate Gloire,,,France,,,1803,,,,,,,https://www.wikidata.org/wiki/Q5502182
+French Navy,French Navy,Infatigable,,,France,,,1799,,,,,,,https://www.wikidata.org/wiki/Q5502190
+French Navy,French Navy,French frigate Iphigénie,,,France,,,1810,,,,,,,https://www.wikidata.org/wiki/Q5502191
+French Navy,French Navy,French frigate Junon,,,France,,,1806,,,,,,,https://www.wikidata.org/wiki/Q5502193
+French Navy,French Navy,French frigate Loire,,,France,,,1796,,,,,,,https://www.wikidata.org/wiki/Q5502196
+French Navy,French Navy,French frigate Mignonne,,,France,,,1767,,,,,,,https://www.wikidata.org/wiki/Q5502200
+French Navy,French Navy,Néréide,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502211
+French Navy,French Navy,French frigate Piémontaise,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502214
+French Navy,French Navy,French frigate Preneuse,,,France,,,1794,,,,,,,https://www.wikidata.org/wiki/Q5502216
+French Navy,French Navy,French frigate Pénélope,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502220
+French Navy,French Navy,French frigate Régénérée,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502225
+French Navy,French Navy,French frigate Sensible,,,France,,,1788,,,,,,,https://www.wikidata.org/wiki/Q5502231
+French Navy,French Navy,Surveillante,,,,,,1802,,,,,,,https://www.wikidata.org/wiki/Q5502232
+French Navy,French Navy,French frigate Topaze,,,France,,,1805,,,,,,,https://www.wikidata.org/wiki/Q5502235
+French Navy,French Navy,French frigate Sérieuse,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502237
+French Navy,French Navy,Alma,,,France,,,1869,,,,,,,https://www.wikidata.org/wiki/Q5502259
+French Navy,French Navy,French ironclad Atalante,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502262
+French Navy,French Navy,French ironclad Armide,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502263
+French Navy,French Navy,French ironclad Colbert,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502264
+French Navy,French Navy,French ironclad Formidable,,,France,,,,,,101.4,,,,https://www.wikidata.org/wiki/Q5502265
+French Navy,French Navy,French ironclad Lave,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502266
+French Navy,French Navy,French ironclad Marengo,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502267
+French Navy,French Navy,La Galissonnière,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502268
+French Navy,French Navy,French ironclad Montcalm,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502269
+French Navy,French Navy,French ironclad Reine Blanche,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502270
+French Navy,French Navy,French ironclad Trident,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502271
+French Navy,French Navy,French ironclad Thétis,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502272
+French Navy,French Navy,Triomphante,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502274
+French Navy,French Navy,French lugger Affronteur,,,France,,,1795,,,,,,,https://www.wikidata.org/wiki/Q5502304
+French Navy,French Navy,Alcide,,,France,,,1782,,,,,,,https://www.wikidata.org/wiki/Q5502346
+French Navy,French Navy,Algésiras,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502350
+French Navy,French Navy,French ship Apollon,,,France,,,1788,,,,,,,https://www.wikidata.org/wiki/Q5502359
+French Navy,French Navy,French ship Audacieux,,,France,,,1784,,,,,,,https://www.wikidata.org/wiki/Q5502365
+French Navy,French Navy,French ship Bon Papa,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q5502378
+French Navy,French Navy,French ship Brutus,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502387
+French Navy,French Navy,French ship Cassard,,,France,,,1795,,,,,,,https://www.wikidata.org/wiki/Q5502395
+French Navy,French Navy,French ship Cassard,,,France,,,1793,,,,,,,https://www.wikidata.org/wiki/Q5502396
+French Navy,French Navy,Censeur,,,,,,1782,,,,,,,https://www.wikidata.org/wiki/Q5502398
+French Navy,French Navy,French ship Colosse,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502408
+French Navy,French Navy,French ship Commerce de Marseille,,,France,,,1785,,,,,,,https://www.wikidata.org/wiki/Q5502409
+French Navy,French Navy,Couronne,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502418
+French Navy,French Navy,French ship Duc D'Aquitaine,,,France,,,1754,,,,,,,https://www.wikidata.org/wiki/Q5502434
+French Navy,French Navy,French ship Entreprenant,,,France,,,1787,,,,,,,https://www.wikidata.org/wiki/Q5502447
+French Navy,French Navy,French ship Foudroyant,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502460
+French Navy,French Navy,Fougueux,,,France,,,1785,,,,,,,https://www.wikidata.org/wiki/Q5502462
+French Navy,French Navy,French ship Hercule,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502472
+French Navy,French Navy,Héros,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502476
+French Navy,French Navy,French ship Impétueux,,,France,,,1787,,,,,,,https://www.wikidata.org/wiki/Q5502483
+French Navy,French Navy,French ship Jupiter,,,France,,,1789,,,,,,,https://www.wikidata.org/wiki/Q5502496
+French Navy,French Navy,Triomphant,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502509
+French Navy,French Navy,French ship Lion,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502513
+French Navy,French Navy,Louis XIV,,,France,,,1854,,,,,,,https://www.wikidata.org/wiki/Q5502515
+French Navy,French Navy,French ship Magnanime,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502520
+French Navy,French Navy,French ship Marengo,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502527
+French Navy,French Navy,French ship Mont Saint-Bernard,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502533
+French Navy,French Navy,Neptune,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502540
+French Navy,French Navy,Neptune,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502541
+French Navy,French Navy,French ship Orion,,,France,,,1787,,,,,,,https://www.wikidata.org/wiki/Q5502545
+French Navy,French Navy,Patriote,,,France,,,1785,,,,,,,https://www.wikidata.org/wiki/Q5502549
+French Navy,French Navy,Puissant,,,France,,,1782,,,,,,,https://www.wikidata.org/wiki/Q5502557
+French Navy,French Navy,French ship Quatorze Juillet,,,France,,,1798,,,,,,,https://www.wikidata.org/wiki/Q5502561
+French Navy,French Navy,Rivoli,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502565
+French Navy,French Navy,Roi de Rome,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502568
+French Navy,French Navy,French ship Romulus,,,France,,,1812,,,,,,,https://www.wikidata.org/wiki/Q5502569
+French Navy,French Navy,French ship Régulus,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502573
+French Navy,French Navy,French ship Scipion,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502585
+French Navy,French Navy,French ship Solitaire,,,France,,,1774,,,,,,,https://www.wikidata.org/wiki/Q5502590
+French Navy,French Navy,French ship Suffren,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502595
+French Navy,French Navy,French ship Souverain,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502596
+French Navy,French Navy,French ship Suffren,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502597
+French Navy,French Navy,French ship Tonnerre,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502608
+French Navy,French Navy,French ship Trajan,,,France,,,1792,,,,,,,https://www.wikidata.org/wiki/Q5502612
+French Navy,French Navy,French ship Trident,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502614
+French Navy,French Navy,Téméraire,,,,,,1749,,,,,,,https://www.wikidata.org/wiki/Q5502616
+French Navy,French Navy,French ship Téméraire,,,France,,,1782,,,,,,,https://www.wikidata.org/wiki/Q5502618
+French Navy,French Navy,French ship Union,,,France,,,1799,,,,,,,https://www.wikidata.org/wiki/Q5502620
+French Navy,French Navy,Vengeur,,,France,,,1765,,,,,,,https://www.wikidata.org/wiki/Q5502623
+French Navy,French Navy,Vengeur,,,France,,,1789,,,,,,,https://www.wikidata.org/wiki/Q5502624
+French Navy,French Navy,Valmy,,,France,,,1849,,,,,,,https://www.wikidata.org/wiki/Q5502625
+French Navy,French Navy,French ship Viala,,,France,,,1795,,,,,,,https://www.wikidata.org/wiki/Q5502627
+French Navy,French Navy,Ville de Marseille,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502630
+French Navy,French Navy,French ship Ville de Paris,,,France,,,1851,,,63.58,,,,https://www.wikidata.org/wiki/Q5502631
+French Navy,French Navy,French ship Wattignies,,,France,,,1794,,,,,,,https://www.wikidata.org/wiki/Q5502635
+French Navy,French Navy,French ship Éole,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502639
+French Navy,French Navy,Astrée,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502648
+French Navy,French Navy,Minerve,,,,,,1936,,,68.1,,,,https://www.wikidata.org/wiki/Q5502659
+French Navy,French Navy,Ouessant,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q5502661
+French Navy,French Navy,French ironclad Vengeur,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q55600137
+French Navy,French Navy,HMS Acteon,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q55613186
+French Navy,French Navy,HMS Eugenie,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q55613209
+French Navy,French Navy,HMS Utile,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q55613249
+French Navy,French Navy,French ship Mars,,,,,,1740,,,,,,,https://www.wikidata.org/wiki/Q55647815
+French Navy,French Navy,Balny,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q55695819
+French Navy,French Navy,HMS Abeille,,,,,,1793,,,,,,,https://www.wikidata.org/wiki/Q5631184
+French Navy,French Navy,HMS Aglaia,,,,,,1782,,,,,,,https://www.wikidata.org/wiki/Q5631234
+French Navy,French Navy,HMS Alceste,,,,,,1806,,,,,,,https://www.wikidata.org/wiki/Q5631262
+French Navy,French Navy,French patrol ship Dumont d'Urville,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q56312873
+French Navy,French Navy,HMS Ambuscade,,,,,,1746,,,,,,,https://www.wikidata.org/wiki/Q5631298
+French Navy,French Navy,HMS Ambuscade,,,,,,1773,,,,,,,https://www.wikidata.org/wiki/Q5631299
+French Navy,French Navy,HMS Amelia,,,,,,1796,,,,,,,https://www.wikidata.org/wiki/Q5631304
+French Navy,French Navy,HMS Antigua,,,,,,1804,,,,,,,https://www.wikidata.org/wiki/Q5631360
+French Navy,French Navy,HMS Argonaut,,,,,,1779,,,,,,,https://www.wikidata.org/wiki/Q5631400
+French Navy,French Navy,HMS Ariel,,,,,,1777,,,,,,,https://www.wikidata.org/wiki/Q5631410
+French Navy,French Navy,HMS Atalante,,,,,,1797,,,,,,,https://www.wikidata.org/wiki/Q5631442
+French Navy,French Navy,HMS Athenienne,,,,,,1796,,,,,,,https://www.wikidata.org/wiki/Q5631447
+French Navy,French Navy,HMS Auguste,,,,,,1705,,,,,,,https://www.wikidata.org/wiki/Q5631458
+French Navy,French Navy,HMS Belle Poule,,,,,,1806,,,,,,,https://www.wikidata.org/wiki/Q5631532
+French Navy,French Navy,HMS Belleisle,,,,,,1761,,,,,,,https://www.wikidata.org/wiki/Q5631534
+French Navy,French Navy,HMS Belleisle,,,,,,1794,,,,,,,https://www.wikidata.org/wiki/Q5631539
+French Navy,French Navy,HMS Belliqueux,,,,,,1758,,,,,,,https://www.wikidata.org/wiki/Q5631544
+French Navy,French Navy,HMS Blackwall,,,Kingdom of England,,,1696,,,,,,,https://www.wikidata.org/wiki/Q5631588
+French Navy,French Navy,HMS Brazen,,,France,,,1798,,,,,,,https://www.wikidata.org/wiki/Q5631658
+French Navy,French Navy,HMS Cerbere,,,France,,,1794,,,,,,,https://www.wikidata.org/wiki/Q5631821
+French Navy,French Navy,HMS Charlotte,,,,,,1798,,,,,,,https://www.wikidata.org/wiki/Q5631842
+French Navy,French Navy,HMS Chester,,,,,,1691,,,,,,,https://www.wikidata.org/wiki/Q5631862
+French Navy,French Navy,HMS Colibri,,,France,,,1809,,,,,,,https://www.wikidata.org/wiki/Q5631917
+French Navy,French Navy,HMS Coureuse,,,,,,1788,,,,,,,https://www.wikidata.org/wiki/Q5631990
+French Navy,French Navy,HMS Cruelle,,,,,,1793,,,,,,,https://www.wikidata.org/wiki/Q5632018
+French Navy,French Navy,HMS Cumberland,,,,,,1695,,,,,,,https://www.wikidata.org/wiki/Q5632030
+French Navy,French Navy,HMS Curieux,,,,,,1800,,,,,,,https://www.wikidata.org/wiki/Q5632039
+French Navy,French Navy,HMS Danae,,,,,,1796,,,,,,,https://www.wikidata.org/wiki/Q5632066
+French Navy,French Navy,HMS Decade,,,,,,1794,,,,,,,https://www.wikidata.org/wiki/Q5632088
+French Navy,French Navy,HMS Defender,,,France,,,1809,,,,,,,https://www.wikidata.org/wiki/Q5632092
+French Navy,French Navy,HMS Didon,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q5632145
+French Navy,French Navy,HMS Donegal,,,,,,1798,,,,,,,https://www.wikidata.org/wiki/Q5632165
+French Navy,French Navy,HMS Dover Prize,,,,,,1693,,,,,,,https://www.wikidata.org/wiki/Q5632184
+French Navy,French Navy,HMS Duc de la Vauginon,,,,,,1779,,,,,,,https://www.wikidata.org/wiki/Q5632209
+French Navy,French Navy,HMS Elizabeth,,,Kingdom of England,,,1679,,,,,,,https://www.wikidata.org/wiki/Q5632282
+French Navy,French Navy,HMS Entreprenante,,,,,,1797,,,,,,,https://www.wikidata.org/wiki/Q5632312
+French Navy,French Navy,HMS Esperance,,,,,,1795,,,,,,,https://www.wikidata.org/wiki/Q5632324
+French Navy,French Navy,HMS Fantome,,,,,,1810,,,,,,,https://www.wikidata.org/wiki/Q5632390
+French Navy,French Navy,HMS Frettenham,,,,1954,,,,,,,,,https://www.wikidata.org/wiki/Q5632497
+French Navy,French Navy,HMS Fulminante,,,France,,,1798,,,,,,,https://www.wikidata.org/wiki/Q5632502
+French Navy,French Navy,HMS Gaiete,,,France,,,1797,,,,,,,https://www.wikidata.org/wiki/Q5632528
+French Navy,French Navy,HMS Garland,,,,,,1798,,,,,,,https://www.wikidata.org/wiki/Q5632547
+French Navy,French Navy,HMS Hannibal,,,,,,1779,,,,,,,https://www.wikidata.org/wiki/Q5632687
+French Navy,French Navy,HMS Happy Return,,,,,,1654,,,,,,,https://www.wikidata.org/wiki/Q5632690
+French Navy,French Navy,HMS Hannibal,,,,,,1786,,,,,,,https://www.wikidata.org/wiki/Q5632693
+French Navy,French Navy,Impatiente,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q56327321
+French Navy,French Navy,La Chiffonne,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q56327323
+French Navy,French Navy,HMS Heureux,,,,,,1800,,,,,,,https://www.wikidata.org/wiki/Q5632775
+French Navy,French Navy,HMS Hinchinbrook,,,,,,1778,,,,,,,https://www.wikidata.org/wiki/Q5632788
+French Navy,French Navy,HMS Imperieuse,,,,,,1793,,,,,,,https://www.wikidata.org/wiki/Q5632859
+French Navy,French Navy,HMS La Malouine,,,,,,1940,,,,,,,https://www.wikidata.org/wiki/Q5633044
+French Navy,French Navy,HMS Lacedemonian,,,,,,1794,,,,,,,https://www.wikidata.org/wiki/Q5633045
+French Navy,French Navy,HMS Laurel,,,,,,1786,,,,,,,https://www.wikidata.org/wiki/Q5633076
+French Navy,French Navy,HMS Leander,,,,,,1780,,,,,,,https://www.wikidata.org/wiki/Q5633082
+French Navy,French Navy,HMS Linnet,,,,,,1806,,,,,,,https://www.wikidata.org/wiki/Q5633137
+French Navy,French Navy,HMS Loyalist,,,,,,1779,,,,,,,https://www.wikidata.org/wiki/Q5633203
+French Navy,French Navy,HMS Maria,,,,,,1805,,,,,,,https://www.wikidata.org/wiki/Q5633288
+French Navy,French Navy,HMS Maria,,,,,,1807,,,,,,,https://www.wikidata.org/wiki/Q5633291
+French Navy,French Navy,HMS Marie Antoinette,,,,,,1793,,,26,,,,https://www.wikidata.org/wiki/Q5633292
+French Navy,French Navy,HMS Milan,,,,,,1805,,,,,,,https://www.wikidata.org/wiki/Q5633380
+French Navy,French Navy,HMS Modeste,,,,,,1759,,,,,,,https://www.wikidata.org/wiki/Q5633410
+French Navy,French Navy,HMS Modeste,,,,,,1786,,,,,,,https://www.wikidata.org/wiki/Q5633411
+French Navy,French Navy,HMS Monsieur,,,,,,1779,,,,,,,https://www.wikidata.org/wiki/Q5633424
+French Navy,French Navy,HMS Montreal,,,,,,1761,,,,,,,https://www.wikidata.org/wiki/Q5633430
+French Navy,French Navy,HMS Mosambique,,,,,,1798,,,,,,,https://www.wikidata.org/wiki/Q5633439
+French Navy,French Navy,HMS Moucheron,,,,,,1799,,,,,,,https://www.wikidata.org/wiki/Q5633444
+French Navy,French Navy,HMS Mutine,,,,,,1794,,,,,,,https://www.wikidata.org/wiki/Q5633457
+French Navy,French Navy,HMS Netley,,,,,,1798,,,,,,,https://www.wikidata.org/wiki/Q5633502
+French Navy,French Navy,HMS Nymphe,,,,,,1780,,,,,,,https://www.wikidata.org/wiki/Q5633548
+French Navy,French Navy,HMS Papillon,,,,,,1793,,,,,,,https://www.wikidata.org/wiki/Q5633687
+French Navy,French Navy,HMS Pique,,,,,,1795,,,,,,,https://www.wikidata.org/wiki/Q5633793
+French Navy,French Navy,HMS Pomone,,,France,,,1811,,,,,,,https://www.wikidata.org/wiki/Q5633816
+French Navy,French Navy,HMS Racehorse,,,,,,1757,,,,,,,https://www.wikidata.org/wiki/Q5633959
+French Navy,French Navy,HMS Saint Lucia,,,,,,1790,,,,,,,https://www.wikidata.org/wiki/Q5634167
+French Navy,French Navy,HMS Salisbury,,,Kingdom of England,,,1698,,,,,,,https://www.wikidata.org/wiki/Q5634174
+French Navy,French Navy,HMS Sans Pareil,,,,,,1794,,,,,,,https://www.wikidata.org/wiki/Q5634208
+French Navy,French Navy,HMS Seaforth,,,France,,,1805,,,,,,,https://www.wikidata.org/wiki/Q5634266
+French Navy,French Navy,HMS Seine,,,,,,1793,,,,,,,https://www.wikidata.org/wiki/Q5634277
+French Navy,French Navy,HMS St Fiorenzo,,,France,,,1782,,,,,,,https://www.wikidata.org/wiki/Q5634438
+French Navy,French Navy,HMS Success,,,,,,1781,,,,,,,https://www.wikidata.org/wiki/Q5634496
+French Navy,French Navy,HMS Swaggerer,,,France,,,1809,,,,,,,https://www.wikidata.org/wiki/Q5634531
+French Navy,French Navy,HMS Tapageur,,,,,,1779,,,,,,,https://www.wikidata.org/wiki/Q5634567
+French Navy,French Navy,HMS Tarleton,,,,,,1780,,,,,,,https://www.wikidata.org/wiki/Q5634569
+French Navy,French Navy,HMS Tribune,,,,,,1796,,,,,,,https://www.wikidata.org/wiki/Q5634685
+French Navy,French Navy,HMS Trompeuse,,,United Kingdom of Great Britain and Ireland,,,1797,,,,,,,https://www.wikidata.org/wiki/Q5634692
+French Navy,French Navy,HMS Valeur,,,,,,1759,,,,,,,https://www.wikidata.org/wiki/Q5634792
+French Navy,French Navy,HMS Vengeance,,,,1795,,1800,,,,,,,https://www.wikidata.org/wiki/Q5634814
+French Navy,French Navy,Isère,,,France,,,1866,,,,,,,https://www.wikidata.org/wiki/Q56669776
+French Navy,French Navy,French patrol ship La Confiance,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q56695965
+French Navy,French Navy,Commandant Teste,,,France,,,,,,167,,,,https://www.wikidata.org/wiki/Q568070
+French Navy,French Navy,Saphir,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q60521509
+French Navy,French Navy,Mercure,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q6054942
+French Navy,French Navy,La Bastiaise,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q60743917
+French Navy,French Navy,HMS Morne Fortunee,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q60791037
+French Navy,French Navy,Commandant Blaison,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q608365
+French Navy,French Navy,Dauphin,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q60848871
+French Navy,French Navy,French patrol ship La Résolue,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q60972365
+French Navy,French Navy,HMS Implacable,,,,,,1805,,,,,,,https://www.wikidata.org/wiki/Q63218
+French Navy,French Navy,Bévéziers,,,,,,,,,92.3,,,,https://www.wikidata.org/wiki/Q634418
+French Navy,French Navy,Dunkerque,,,France,,,,,,215.14,,,,https://www.wikidata.org/wiki/Q635782
+French Navy,French Navy,French ship Éole,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q65044717
+French Navy,French Navy,Réolaise,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q65048750
+French Navy,French Navy,HMS Marquis de Seignelay,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q65065973
+French Navy,French Navy,Roccafortis,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q65083311
+French Navy,French Navy,French patrol ship La Combattante,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q65128129
+French Navy,French Navy,Lorraine,,,France,,,,,,137,,,,https://www.wikidata.org/wiki/Q65150265
+French Navy,French Navy,U-5090,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q65196951
+French Navy,French Navy,Suffren,,,France,,,,,,99.5,,,,https://www.wikidata.org/wiki/Q65459647
+French Navy,French Navy,Marsouin,,,France,,,1788,,,,,,,https://www.wikidata.org/wiki/Q6773977
+French Navy,French Navy,Sésostris,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q68216647
+French Navy,French Navy,French ship Superbe,,,France,,,1784,,,,,,,https://www.wikidata.org/wiki/Q682698
+French Navy,French Navy,Amiral Charner,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q686751
+French Navy,French Navy,French cruiser Marseillaise,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q691862
+French Navy,French Navy,Nord Noroit,,,,,,1952,,,,,,,https://www.wikidata.org/wiki/Q7050547
+French Navy,French Navy,Pandour,,,France,,,1780,,,,,,,https://www.wikidata.org/wiki/Q7130744
+French Navy,French Navy,Perdrix,,,France,,,1784,,,,,,,https://www.wikidata.org/wiki/Q7167714
+French Navy,French Navy,SM U-14,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q7391560
+French Navy,French Navy,Surcouf,,,France,,,,,,110,,,,https://www.wikidata.org/wiki/Q740410
+French Navy,French Navy,Châteaurenault,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q74615
+French Navy,French Navy,HMS Flora,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q7486359
+French Navy,French Navy,Vengeur,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q783279
+French Navy,French Navy,Commandant Ducuing,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q783929
+French Navy,French Navy,Utile,,,France,,,1784,,,,,,,https://www.wikidata.org/wiki/Q7902809
+French Navy,French Navy,Vanneau,,,France,,,1782,,,,,,,https://www.wikidata.org/wiki/Q7915111
+French Navy,French Navy,Décidée,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q79464090
+French Navy,French Navy,Lapérouse,,,France,,,1988,,,59,,,,https://www.wikidata.org/wiki/Q8107410
+French Navy,French Navy,French battleship Bayard,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q812102
+French Navy,French Navy,Thought,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q85765220
+French Navy,French Navy,HMS Redbridge,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q85765328
+French Navy,French Navy,HMS Concorde,,,,,,1778,,,,,,,https://www.wikidata.org/wiki/Q866668
+French Navy,French Navy,Décidée,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q86683613
+French Navy,French Navy,Jules Verne,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q86685140
+French Navy,French Navy,Diane,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q86685393
+French Navy,French Navy,Orphée,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q86724355
+French Navy,French Navy,Oréade,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q86724491
+French Navy,French Navy,Bouvet,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q895314
+French Navy,French Navy,De Grasse,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q902861
+French Navy,French Navy,La Sultane,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q90697601
+French Navy,French Navy,Bretagne,,,France,,,1766,,,56,,,,https://www.wikidata.org/wiki/Q910502
+French Navy,French Navy,Bretagne,,,France,,,,,,166,,,,https://www.wikidata.org/wiki/Q910512
+French Navy,French Navy,Algérien,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9148016
+French Navy,French Navy,Annamite,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9155894
+French Navy,French Navy,Mousquet,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q915634
+French Navy,French Navy,Arabe,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9158783
+French Navy,French Navy,Arbalète,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9158856
+French Navy,French Navy,Arc,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9158917
+French Navy,French Navy,Arquebuse,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9160291
+French Navy,French Navy,Aspirant Herber,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9161258
+French Navy,French Navy,Baliste,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9164607
+French Navy,French Navy,Bambara,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9164841
+French Navy,French Navy,Bisson,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9172255
+French Navy,French Navy,Bouclier,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9178197
+French Navy,French Navy,Boutefeu,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9178220
+French Navy,French Navy,Branlebas,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9179013
+French Navy,French Navy,Capitaine Mehl,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9184487
+French Navy,French Navy,Carabinier,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9184513
+French Navy,French Navy,Carquois,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9184860
+French Navy,French Navy,Casque,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9185102
+French Navy,French Navy,Catapulte,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9185174
+French Navy,French Navy,Cimeterre,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9192683
+French Navy,French Navy,Claymore,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9193207
+French Navy,French Navy,Cognée,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9195302
+French Navy,French Navy,Commandant Lucas,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9195607
+French Navy,French Navy,Commandant Rivière,,,France,,,1912,,,,,,,https://www.wikidata.org/wiki/Q9195608
+French Navy,French Navy,Coutelas,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9196471
+French Navy,French Navy,Dard,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9201856
+French Navy,French Navy,Dehorter,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9203336
+French Navy,French Navy,Durandal,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9212997
+French Navy,French Navy,French ship Généreux,,,France,,,1785,,,,,,,https://www.wikidata.org/wiki/Q924464
+French Navy,French Navy,Enseigne Henry,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9254113
+French Navy,French Navy,Enseigne Roux,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9254117
+French Navy,French Navy,Épieu,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9254282
+French Navy,French Navy,Épée,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9254410
+French Navy,French Navy,Escopette,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9254933
+French Navy,French Navy,Espingole,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9255006
+French Navy,French Navy,Fanion,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9257926
+French Navy,French Navy,Fantassin,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9257949
+French Navy,French Navy,Fauconneau,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9258163
+French Navy,French Navy,Flamberge,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9260726
+French Navy,French Navy,Fleuret,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9260811
+French Navy,French Navy,Framée,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9262044
+French Navy,French Navy,Francis Garnier,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9262122
+French Navy,French Navy,Francisque,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9262194
+French Navy,French Navy,Fronde,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9263918
+French Navy,French Navy,Gabion,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9265063
+French Navy,French Navy,Glaive,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9268509
+French Navy,French Navy,Marcel Delage,,,,,,,,,84.5,,,,https://www.wikidata.org/wiki/Q9284813
+French Navy,French Navy,Hallebarde,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9285524
+French Navy,French Navy,Harpon,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9286558
+French Navy,French Navy,Rapière,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9304078
+French Navy,French Navy,SMS Dukla,,,Austria–Hungary,,,,,,,,,,https://www.wikidata.org/wiki/Q9326165
+French Navy,French Navy,SMS S134,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q9332469
+French Navy,French Navy,SMS S135,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q9332470
+French Navy,French Navy,SMS S139,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q9332478
+French Navy,French Navy,Sabre,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9332597
+French Navy,French Navy,Sabretache,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9332598
+French Navy,French Navy,Sagaie,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9332732
+French Navy,French Navy,Sape,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9333784
+French Navy,French Navy,Sarbacane,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9333860
+French Navy,French Navy,Somali,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9339424
+French Navy,French Navy,Spahi,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9340004
+French Navy,French Navy,Stylet,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9347570
+French Navy,French Navy,Bison,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q935110
+French Navy,French Navy,Sénégalais,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9352820
+French Navy,French Navy,Tirailleur,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9358809
+French Navy,French Navy,Tonkinois,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9359996
+French Navy,French Navy,Touareg,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9360319
+French Navy,French Navy,Trident,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9361566
+French Navy,French Navy,Aurore,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q93617391
+French Navy,French Navy,Tromblon,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9361806
+French Navy,French Navy,SMS V130,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q9367960
+French Navy,French Navy,SMS V79,,,German Empire,,,,,,82.0,,,,https://www.wikidata.org/wiki/Q9368019
+French Navy,French Navy,Valmy,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9368171
+French Navy,French Navy,Vauban,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9368309
+French Navy,French Navy,Vautour,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9368310
+French Navy,French Navy,Voltigeur,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9369118
+French Navy,French Navy,HMS Guerriere,,,,,,1799,,,,,,,https://www.wikidata.org/wiki/Q938422
+French Navy,French Navy,Étendard,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q9393641
+French Navy,French Navy,Oiseau,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q94951909
+French Navy,French Navy,Renommée,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q94952193
+French Navy,French Navy,Zodiaque,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q94952199
+French Navy,French Navy,French aircraft carrier France Libre,,,,,,,,,310,,,,https://www.wikidata.org/wiki/Q95951066
+French Navy,French Navy,Vétéran,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q961818
+French Navy,French Navy,Morse,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q96210128
+French Navy,French Navy,Dauphine,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q96378570
+French Navy,French Navy,French corvette Heure du Berger,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q96378582
+French Navy,French Navy,Subtile,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q96378590
+French Navy,French Navy,French corvette Sylphide,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q96378593
+French Navy,French Navy,French frigate Charmante,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q96378612
+French Navy,French Navy,HMS Alert,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q96380097
+French Navy,French Navy,HMS Amethyst,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q96380100
+French Navy,French Navy,HMS Athenienne,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q96380102
+French Navy,French Navy,Vierge-de-Grâce,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q96413997
+French Navy,French Navy,Edgar Quinet,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q964988
+French Navy,French Navy,Mimosa,,,France,,,,,,,,,,https://www.wikidata.org/wiki/Q96943168
+French Navy,French Navy,Iphigénie,,,France,,,,,,73.15,,,,https://www.wikidata.org/wiki/Q97182781
+French Navy,French Navy,Requin,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q97293331
+French Navy,French Navy,HMS Rapide,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q97355149
+French Navy,French Navy,HMS Danae,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q97357189
+French Navy,French Navy,L'Héroïne,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q97367389
+French Navy,French Navy,HMS Berwick,,,,,,1775,,,,,,,https://www.wikidata.org/wiki/Q979333
