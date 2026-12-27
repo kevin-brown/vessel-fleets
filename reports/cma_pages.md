@@ -50,13 +50,6 @@ The page's Operator field settles these.
 
 | Ship | IMO | Missing |
 |---|---|---|
-| [CMA CGM Etosha](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9926219/cma-cgm-etosha) | 9926219 | builder |
-| [CMA CGM Indianapolis](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9953717/cma-cgm-indianapolis) | 9953717 | builder, TEU |
-| [CMA CGM Khao Sok](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9925837/cma-cgm-khao-sok) | 9925837 | builder |
-| [CMA CGM Le Mans](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9994125/cma-cgm-le-mans) | 9994125 | builder, TEU |
-| [CMA CGM Lorenzaccio](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1021104/cma-cgm-lorenzaccio) | 1021104 | builder |
-| [CMA CGM Masai Mara](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9925825/cma-cgm-masai-mara) | 9925825 | builder |
-| [CMA CGM Monaco](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9946075/cma-cgm-monaco) | 9946075 | builder, TEU |
 | [CMA CGM Monza](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9953808/cma-cgm-monza) | 9953808 | builder, TEU |
 | [CMA CGM Rodolphe](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729075/cma-cgm-rodolphe) | 9729075 | builder, TEU |
 | [CMA CGM Saigon](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9357547/cma-cgm-saigon) | 9357547 | builder |
@@ -70,7 +63,6 @@ The page's Operator field settles these.
 
 | Ship | IMO | Missing |
 |---|---|---|
-| [CMA CGM Estoril](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9964297/cma-cgm-estoril) | 9964297 | TEU |
 | [CMA CGM Fort Bourbon](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9966752/cma-cgm-fort-bourbon) | 9966752 | TEU |
 | [CMA CGM Fort James](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9966764/cma-cgm-fort-james) | 9966764 | TEU |
 | [CMA CGM Helium](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996721/cma-cgm-helium) | 9996721 | TEU |
