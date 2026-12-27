@@ -80,6 +80,11 @@ with an owner statement. Add the operator once it enters service.
 An article about the cruiser Gotland's long voyages, not a ship. The batch
 removes its Swedish Navy operator statement.
 
+## Combat Boat 2010 (Q5150611)
+
+A project cancelled before any boat was built. The batch removes its Swedish
+Navy operator statement.
+
 ## Last resort: not on the active list (20 lines, at the end of the batch)
 
 These have no date anywhere I read. They are marked decommissioned, undated,
@@ -87,8 +92,7 @@ only because Wikipedia's list of active ships leaves them out. The page does not
 say they left service: this is an inference. They are the `P793` lines citing
 revision 1392368729; delete them to leave these ships as they are.
 Not marked: Trossö, Styrsö and URF (on the list), the frigate Luleå (being
-built), both Vasaorden barges, Combat Boat 2010 (never built) and "Gotlands
-långresor" (not a ship).
+built), and both Vasaorden barges.
 
 ## Cited to Wikipedia only (10 lines, your choice)
 
