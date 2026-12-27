@@ -6,7 +6,7 @@ Scope: ships and submarines commissioned in the Royal Navy. The Royal Fleet Auxi
 
 - Every ship on the current roster has a Royal Navy operator statement on Wikidata. The roster is Wikipedia's list of active ships, a lead only; the Royal Navy's class pages were used as a partial check.
 - `data/wikidata/royal_navy.csv` has 6,345 rows, mostly historical ships that Wikidata has never closed off.
-- `next_quickstatements.txt` ends the Royal Navy operator statement on 26 ships that have left or were lost, and has 25 lines fixing leftover ships (below). Lint passes.
+- `next_quickstatements.txt` ends the Royal Navy operator statement on 26 ships that have left or were lost, and has 40 lines fixing leftover ships and ships still being built (below). Lint passes.
 
 ## Judgement calls in the batch
 
@@ -110,7 +110,8 @@ Check these before running; some may be the wrong ship.
 - **Pictou:** the undated duplicate statement is removed; the other ends with the sale of 13 August 1818.
 - **Growler:** two separate spells, 1813, and from May 1814 with an unknown end. Both statements are removed and added again.
 - **Chiddingfold:** ends July 2026, from Wikipedia.
-- **Left alone:** 15 ships still being built (Type 26, Type 31, Achilles, Dreadnought) and XV Patrick Blackett.
+- **Not yet delivered, statement removed (15):** the eight Type 26 frigates, five Type 31 frigates, Achilles and Dreadnought. Add each statement back, with a start date, when the ship commissions.
+- **Left alone:** XV Patrick Blackett.
 
 ## Question for you
 
