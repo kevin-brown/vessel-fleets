@@ -22,6 +22,15 @@ Wikidata. This review does not fix that backlog.
 - **18 more sailing ships**: retirement years from your Three Decks pages
   (all 20), matched on name and year built. Years only.
 
+## Start dates (same batch)
+
+- **33 sailing ships**: year acquired, from your Three Decks pages.
+- **45 ships of the modern fleet**: from Wikipedia's list of active ships. The
+  Armed Forces pages it cites no longer load. Delete the lines with `S143` to
+  leave them out.
+- Left out: Skåne 1683, Göta and ships with no clear match. The destroyer list
+  matched only by reused names.
+
 ## Cited to Wikipedia only (10 lines, your choice)
 
 Barbara (1962), Belos 1961 (1993), Björn (1919), Sjölejonet (1959), Valen (1944),
