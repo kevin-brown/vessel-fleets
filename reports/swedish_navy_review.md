@@ -85,6 +85,12 @@ removes its Swedish Navy operator statement.
 A project cancelled before any boat was built. The batch removes its Swedish
 Navy operator statement.
 
+## Vasaorden barges
+
+Q10713281 is the 1774 original, destroyed by fire on 8 August 1921. The batch
+gives it that end date and removes its 1923 build date, which belongs to the
+replica. Q122687040, the 1923 replica, stays: the navy owns and crews it.
+
 ## Last resort: not on the active list (20 lines, at the end of the batch)
 
 These have no date anywhere I read. They are marked decommissioned, undated,
@@ -92,7 +98,7 @@ only because Wikipedia's list of active ships leaves them out. The page does not
 say they left service: this is an inference. They are the `P793` lines citing
 revision 1392368729; delete them to leave these ships as they are.
 Not marked: Trossö, Styrsö and URF (on the list), the frigate Luleå (being
-built), and both Vasaorden barges.
+built), and the Vasaorden replica.
 
 ## Cited to Wikipedia only (10 lines, your choice)
 
