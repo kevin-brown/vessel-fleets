@@ -8,6 +8,7 @@ Scope: ships operated by the United States Navy (Q11220). Military Sealift Comma
 - **148 more ended at the NVR struck date**, where it gives no decommissioning or out-of-service date. These mean "no later than": the ship may have left service years earlier.
 - **169 ended from Shipscribe's SP & ID tables** (the First World War acquisitions: patrol boats, auxiliaries, harbour craft), matched on both SP/ID number and name. The date is the table's disposal date (sold, returned to owner, lost or transferred), which can be later than the day the ship left commission. The tables are a secondary compilation by Stephen S. Roberts; the small combatants page is the copy you pasted.
 - **2 ended from Ships' Data, July 1929:** Hancock (AP-3, sold) and Sylph (PY-5, struck), matched on hull number and name.
+- Of the 381 ended items, 362 then have no current operator, 18 keep a foreign navy and 1 keeps a shipping company.
 - **7 commissioned ships added** to the fleet: Wichita, Billings, Cooperstown, Savannah, Hershel "Woody" Williams, Miguel Keith, John L. Canley.
 - **34 flags added.** The NVR does not state a flag; US is inferred from the ship being in commission.
 - **Rename:** USS Chancellorsville to USS Robert Smalls, with no start date because the NVR gives none.
