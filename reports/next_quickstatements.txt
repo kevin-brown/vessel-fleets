@@ -1030,3 +1030,13 @@ Q125946647|P2261|29.6U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-gla
 -STATEMENT|Q125946647$852e1af2-490b-69b3-f8cc-18add0d191c2
 +Q138027004|P3437|Q187956|P2234|15254U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9895006/cma-cgm-greenland"|S1476|en:"CMA CGM Group fleet: CMA CGM Greenland"|S813|+2026-12-27T00:00:00Z/11
 +Q125946647|P3437|Q187956|P2234|2126U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9961283/cma-cgm-mermaid"|S1476|en:"CMA CGM Group fleet: CMA CGM Mermaid"|S813|+2026-12-27T00:00:00Z/11
+Q143076176|P176|Q124423258|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9953793/cma-cgm-silverstone"|S1476|en:"CMA CGM Group fleet: CMA CGM Silverstone"|S813|+2026-12-27T00:00:00Z/11
+Q143076176|P2790|21489|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9953793/cma-cgm-silverstone"|S1476|en:"CMA CGM Group fleet: CMA CGM Silverstone"|S813|+2026-12-27T00:00:00Z/11
+Q143076176|P4519|18520U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9953793/cma-cgm-silverstone"|S1476|en:"CMA CGM Group fleet: CMA CGM Silverstone"|S813|+2026-12-27T00:00:00Z/11
+Q143076038|P176|Q115162051|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9845673/cma-cgm-sinnamary"|S1476|en:"CMA CGM Group fleet: CMA CGM Sinnamary"|S813|+2026-12-27T00:00:00Z/11
+Q143076038|P2790|8442|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9845673/cma-cgm-sinnamary"|S1476|en:"CMA CGM Group fleet: CMA CGM Sinnamary"|S813|+2026-12-27T00:00:00Z/11
+Q143076038|P4519|26827U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9845673/cma-cgm-sinnamary"|S1476|en:"CMA CGM Group fleet: CMA CGM Sinnamary"|S813|+2026-12-27T00:00:00Z/11
+Q143076163|P2790|33322|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9926192/cma-cgm-zingaro"|S1476|en:"CMA CGM Group fleet: CMA CGM Zingaro"|S813|+2026-12-27T00:00:00Z/11
+Q143076163|P4519|75833U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9926192/cma-cgm-zingaro"|S1476|en:"CMA CGM Group fleet: CMA CGM Zingaro"|S813|+2026-12-27T00:00:00Z/11
+Q83632048|P2790|9275|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9129586/mont-ventoux"|S1476|en:"CMA CGM Group fleet: Mont Ventoux"|S813|+2026-12-27T00:00:00Z/11
+Q83632048|P4519|13363U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9129586/mont-ventoux"|S1476|en:"CMA CGM Group fleet: Mont Ventoux"|S813|+2026-12-27T00:00:00Z/11
