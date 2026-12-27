@@ -6,7 +6,7 @@ Scope: ships and submarines commissioned in the Royal Navy. The Royal Fleet Auxi
 
 - Every ship on the current roster has a Royal Navy operator statement on Wikidata. The roster is Wikipedia's list of active ships, a lead only; the Royal Navy's class pages were used as a partial check.
 - `data/wikidata/royal_navy.csv` has 6,345 rows, mostly historical ships that Wikidata has never closed off.
-- `next_quickstatements.txt` ends the Royal Navy operator statement on 26 ships that have left or were lost. Lint and preview pass.
+- `next_quickstatements.txt` ends the Royal Navy operator statement on 26 ships that have left or were lost, and has 25 lines fixing leftover ships (below). Lint passes.
 
 ## Judgement calls in the batch
 
@@ -20,9 +20,7 @@ Scope: ships and submarines commissioned in the Royal Navy. The Royal Fleet Auxi
 
 ## Not changed
 
-- **Chiddingfold:** retirement announced on 13 July 2026, but I found nothing saying it is complete.
 - **Kingfisher, Tiger Bay, Navigator, Manxman:** still listed; no usable source checked.
-- **HMS Beagle (Q110615751):** a proposed replica with a Royal Navy operator statement. It looks wrong.
 - **Flags:** many current ships have none. I found no per-ship source.
 
 ## Historical ships
@@ -105,6 +103,15 @@ Check these before running; some may be the wrong ship.
 - **Sold before being handed over (your call):** Apollo, Amazon, Arrow, Alacrity, Avenger, Broadsword, Battleaxe, Brazen, Brilliant and Peacock take the later decommissioning date. Only Wikipedia gives it, so they are in the Wikipedia file.
 - **Andromeda, Sheffield F96, Cottesmore:** Wikipedia has the ship decommissioned before the sale month used.
 
+## Leftover ships (also in `next_quickstatements.txt`)
+
+- **Never completed, statement removed (16):** Aztec, Balm, Gloriosa, Harebell, Hemlock, Ivy, Ling, Conqueror, Temeraire, Lion, Thunderer, Hollesley Bay, R5, R6, Zealous and L32. Wikidata types most as "abandoned entity"; Wikipedia lists L32 as broken up after being started.
+- **Replicas, statement removed (2):** Beagle (Q110615751) and K1 Britannia.
+- **Pictou:** the undated duplicate statement is removed; the other ends with the sale of 13 August 1818.
+- **Growler:** two separate spells, 1813, and from May 1814 with an unknown end. Both statements are removed and added again.
+- **Chiddingfold:** ends July 2026, from Wikipedia.
+- **Left alone:** 15 ships still being built (Type 26, Type 31, Achilles, Dreadnought) and XV Patrick Blackett.
+
 ## Question for you
 
-- **Possible duplicate:** is HMS Dagger Q115804600 the same boat as Q110140958? Both are described as 2022 Cutlass-class boats. If so, please merge them.
+- **Duplicate to merge:** HMS Dagger Q115804600 and Q110140958. The Cutlass class has only two boats, Cutlass and Dagger.
