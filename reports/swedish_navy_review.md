@@ -70,6 +70,11 @@ They replace 16 of the inferred lines.
 **Vega (Q5412056)** is the British destroyer HMS Vega (D52), wrongly given the
 Swedish Navy as operator. The batch removes that unreferenced statement.
 
+## Frigate Luleå (Q139851349)
+
+Still being built, so the batch replaces its unreferenced operator statement
+with an owner statement. Add the operator once it enters service.
+
 ## Last resort: not on the active list (20 lines, at the end of the batch)
 
 These have no date anywhere I read. They are marked decommissioned, undated,
@@ -109,7 +114,6 @@ Delfinen and Nordkaparen (items give no year).
   DigitaltMuseum refused automated requests and its demo API key did not work.
 - **Retired modern ships** (for example the corvettes Göteborg and Kalmar, and the
   missile boats Halmstad and Luleå): same reason.
-- **HMS Luleå (Q139851349)** is a frigate still being built, but is listed.
 - **Completeness.** I did not build a full roster of current ships. The Armed
   Forces' materiel pages no longer show per-ship text.
 
