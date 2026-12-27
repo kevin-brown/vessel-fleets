@@ -113,6 +113,14 @@ Check these before running; some may be the wrong ship.
 - **Not yet delivered, statement removed (15):** the eight Type 26 frigates, five Type 31 frigates, Achilles and Dreadnought. Add each statement back, with a start date, when the ship commissions.
 - **Left alone:** XV Patrick Blackett.
 
+## Owners (also in `next_quickstatements.txt`)
+
+- **59 serving ships** get the Ministry of Defence as owner. None had an owner statement.
+- **Source:** the Defence Maritime Regulator notice DMR/RN/2025/09, which gives the Ministry of Defence as owner of all MOD ships that need IMO registration. It does not name ships, and not every warship has an IMO number.
+- **HMS Victory** is left out: her care passed from the Ministry to a trust under the National Museum of the Royal Navy in 2012, and I have not settled who holds title.
+- **HMS Protector** already has the Ministry as owner.
+- Ships that have left, and ships not yet delivered, get no owner.
+
 ## Question for you
 
 - **Duplicate to merge:** HMS Dagger Q115804600 and Q110140958. The Cutlass class has only two boats, Cutlass and Dagger.
