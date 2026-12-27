@@ -12,17 +12,13 @@
 | beam | 2 | Class register |
 | build date | 1 | Class register; Equasis (year) |
 
-## ABS lookups (12)
+## ABS lookups (8)
 
 Open each IMO number link and send the Details page. ABS limits how fast you can look, so the ships with the most to gain are first. All of these also lack some of: length between perpendiculars, depth, keel laying and launch dates.
 
 | Ship | IMO | Missing |
 |---|---|---|
 | APL Detroit | [9632208](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9632208) | length between perpendiculars, depth, keel laying, launch |
-| CMA CGM Ganges | [9718117](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9718117) | length between perpendiculars, depth, keel laying, launch |
-| CMA CGM Gulf Express | [9239874](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9239874) | length between perpendiculars, depth, keel laying, launch |
-| CMA CGM Harmony | [9952828](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9952828) | length between perpendiculars, depth, keel laying, launch |
-| CMA CGM Imagination | [9948231](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9948231) | length between perpendiculars, depth, keel laying, launch |
 | CMA CGM Indian | [1093470](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1093470) | length between perpendiculars, depth, keel laying, launch |
 | CMA CGM Kruger | [9969091](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9969091) | length between perpendiculars, depth, keel laying, launch |
 | CMA CGM Manta Ray | [9322499](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9322499) | length between perpendiculars, depth, keel laying, launch |
