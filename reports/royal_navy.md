@@ -27,13 +27,14 @@ Scope: ships and submarines commissioned in the Royal Navy. The Royal Fleet Auxi
 
 ## Historical ships
 
-Three more files end the remaining Royal Navy statements. No ship is in two files, or in the first batch.
+Four more files end the remaining Royal Navy statements. No ship is in two files, or in the first batch.
 
 | File | Lines | End date | Reference |
 |---|---|---|---|
-| `royal_navy_ends_sourced.txt` | 1,238 | 24 sales from Loss List notes, 39 more from the Loss List (related ship types), 32 from GlobalSecurity, 5 from Forces News, 3 from Navy General Board, 3 from a Portsmouth News list, 22 from uboat.net, 1,084 from the Royal Navy Loss List, 20 from Parkes (1922), 6 from events on the item | Loss List, Parkes with page number, or the event's own reference (not re-read) |
-| `royal_navy_ends_dated.txt` | 90 | From the same kind of event | None: the event has none |
-| `royal_navy_ends_unknown.txt` | 5,857 | Unknown value | None |
+| `royal_navy_ends_sourced.txt` | 1,297 | From the Royal Navy Loss List, uboat.net, Parkes (1922), GlobalSecurity, Forces News, Navy General Board, Portsmouth News and events on the item | One or more of those, plus Wikipedia where it agrees |
+| `royal_navy_ends_wikipedia.txt` | 3,640 | From the ship's own Wikipedia article | "Imported from English Wikipedia", with a permanent link |
+| `royal_navy_ends_dated.txt` | 53 | From an event on the item | None: the event has none |
+| `royal_navy_ends_unknown.txt` | 2,195 | Unknown value | None |
 
 - The last two break the project rule that every line has a reference, so `fleet.py lint` will reject them.
 - "Unknown" rests on age (nothing on the item later than 1979), or, for later and undated items, on my reading that they are not on the active list.
@@ -79,6 +80,32 @@ It gives a date of loss and a page for each ship. Of the ships already dated fro
 - **Monmouth** 30 June 2021 and **Walney** 2010, from Forces News.
 - **Bristol:** left unknown. Forces News says decommissioned in 1991 in one article and about 2020 in another.
 
+## From Wikipedia
+
+- **How it was read:** the Royal Navy career box in each ship's article: decommissioning date from 1945 on, otherwise the dated fate (sold, broken up, lost and so on).
+- **Accuracy:** against 317 ships already dated from other sources, the year agrees for 288 and the date as precisely as both give it for 243. The articles are read by script, not by eye; a random sample of 20 matched its article text.
+- **Several references:** where sources agree, the line carries each, and takes the most precise date among them.
+- **Held back:** another operator started earlier (43), the year does not fit the ship (10), the item mentions a later year (5), or it disagrees with an event on the item (29).
+
+## Sources that disagree (kept the date in the sourced file)
+
+Check these before running; some may be the wrong ship.
+
+| Ship | Used | Wikipedia says |
+|---|---|---|
+| Bagshot (Q5631486) | lost 1951-09 | sold 1947, mined later: probably the better end date |
+| Cornflower (Q105393895) | lost 1941-12 | sold 1940 |
+| Britomart (Q1564454) | lost 1809-10 | sold 1819 |
+| Hermes (Q85765269) | lost 1797-01 | sold 1802 |
+| Camilla (Q5631767) | 1825 | sold 1831 |
+| Ethalion (Q5632335) | 1835-05 | broken up 1877 |
+| Claudia (Q5631891) | 1807-08 | wrecked January 1809 |
+| Jersey (Q5632928) | 1694-05 | captured 1691 |
+
+- **Type 21 and 22 frigates:** GlobalSecurity gives the sale month, Wikipedia a decommissioning date up to two years later (Arrow, Alacrity, Avenger, Broadsword, Battleaxe, Brazen, Brilliant). The sale month is used.
+- **Andromeda, Sheffield F96, Cottesmore:** Wikipedia has the ship decommissioned before the sale month used.
+
 ## Question for you
 
 - **Possible duplicate:** is HMS Dagger Q115804600 the same boat as Q110140958? Both are described as 2022 Cutlass-class boats. If so, please merge them.
+- **Frigates sold before handover:** for the Type 21 and 22 ships above, do you want Wikipedia's later decommissioning date in place of the sale month?
