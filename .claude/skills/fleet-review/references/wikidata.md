@@ -11,6 +11,11 @@
 | P8047 | country of registry (flag) | P532 | port of registry |
 | P137 | operator | P176 / P617 | builder / yard number |
 | P127 | owner | P1093 / P2043 | gross tonnage / length |
+| P3437 | carries (passengers or cargo) | P2234 | volume as quantity |
+
+Container capacity goes on P3437, never on maximum capacity (P1083). Intermodal container is `Q187956` and the TEU unit is `Q488021`:
+
+`Q1|P3437|Q187956|P2234|10622U488021|S854|"url"|S813|+2026-12-27T00:00:00Z/11`
 
 ## Flag countries
 
