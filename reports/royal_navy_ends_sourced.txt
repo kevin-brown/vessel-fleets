@@ -1,0 +1,6 @@
+Q1141754|P137|Q172771|P582|+2017-00-00T00:00:00Z/9|S854|"https://www.aa.com.tr/tr/ekonomi/ingiliz-ucak-gemisi-izmirde-hurdaya-donusecek/716382"
+Q2712972|P137|Q172771|P582|+1971-08-00T00:00:00Z/10|S854|"http://www.fleetairarmarchive.net/ships/VINDEX.html"|S813|+2025-07-11T00:00:00Z/11
+Q5631393|P137|Q172771|P582|+1934-00-00T00:00:00Z/9|S248|Q6973052
+Q5633297|P137|Q172771|P582|+1942-12-09T00:00:00Z/11|S248|Q90807948|S854|"http://www.aberdeenships.com/single.asp?index=101486"|S813|+2022-01-30T00:00:00Z/11
+Q21036789|P137|Q172771|P582|+1957-12-00T00:00:00Z/10|S854|"https://www.navsource.org/archives/11/02338.htm"
+Q63863114|P137|Q172771|P582|+1952-11-07T00:00:00Z/11|S854|"https://www.clydeships.co.uk/view.php?ref=3348"

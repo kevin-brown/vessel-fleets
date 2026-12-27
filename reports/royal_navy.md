@@ -24,7 +24,21 @@ Scope: ships and submarines commissioned in the Royal Navy. The Royal Fleet Auxi
 - **Kingfisher, Tiger Bay, Navigator, Manxman:** still listed; no usable source checked.
 - **HMS Beagle (Q110615751):** a proposed replica with a Royal Navy operator statement. It looks wrong.
 - **Flags:** many current ships have none. I found no per-ship source.
-- **Older ships:** only modern ships were reviewed. Thousands of historical ones remain.
+
+## Historical ships
+
+Three more files end the remaining Royal Navy statements. No ship is in two files, or in the first batch.
+
+| File | Lines | End date | Reference |
+|---|---|---|---|
+| `royal_navy_ends_sourced.txt` | 6 | From a wreck, sinking or break-up event on the item | Copied from that event; I did not re-read the pages |
+| `royal_navy_ends_dated.txt` | 158 | From the same kind of event | None: the event has none |
+| `royal_navy_ends_unknown.txt` | 7,021 | Unknown value | None |
+
+- The last two break the project rule that every line has a reference, so `fleet.py lint` will reject them.
+- "Unknown" rests on age (nothing on the item later than 1979), or, for later and undated items, on my reading that they are not on the active list.
+- Held back: cancelled, planned or replica ships (30), items with two or more Royal Navy statements (3), and ships that may still be in use or are not yet built (Brecon, Cromer, the Type 26s, Patrick Blackett, Chiddingfold and one blank item).
+- Better sources exist but refuse Claude's crawler: Three Decks, uboat.net and the Dreadnought Project. Three Decks IDs are on about 2,000 items, if you want to check ships by hand.
 
 ## Question for you
 
