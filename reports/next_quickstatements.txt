@@ -417,3 +417,21 @@ Q112161591|P793|Q14592615|P585|+2013-04-26T00:00:00Z/11|S854|"https://absrecord.
 Q112161591|P793|Q596643|P585|+2013-07-27T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9632208"|S1476|en:"ABS Record: APL DETROIT (IMO 9632208), class number 14236430"|S813|+2026-12-27T00:00:00Z/11
 REMOVE_REF_BLOCK|Q143076220|P2043|254.94U11573|S854|"https://absrecord.eagle.org/#/absrecord/details"
 REMOVE_REF_BLOCK|Q143076253|P2043|272.3U11573|S854|"https://absrecord.eagle.org/#/absrecord/details"
+Q83646138|P1448|en:"CMA CGM Puerto Antioquia"|S854|"https://vesselregister.dnv.com/vesselregister/details/G130108"|S1476|en:"DNV Vessel Register: CMA CGM PUERTO ANTIOQUIA (IMO 9275050)"|S813|+2026-12-27T00:00:00Z/11
+Q83646138|P8047|Q778|S854|"https://vesselregister.dnv.com/vesselregister/details/G130108"|S1476|en:"DNV Vessel Register: CMA CGM PUERTO ANTIOQUIA (IMO 9275050)"|S813|+2026-12-27T00:00:00Z/11
+Q83646138|P2317|"C6GD7"|S854|"https://vesselregister.dnv.com/vesselregister/details/G130108"|S1476|en:"DNV Vessel Register: CMA CGM PUERTO ANTIOQUIA (IMO 9275050)"|S813|+2026-12-27T00:00:00Z/11
+Q83646138|P532|Q2467|S854|"https://vesselregister.dnv.com/vesselregister/details/G130108"|S1476|en:"DNV Vessel Register: CMA CGM PUERTO ANTIOQUIA (IMO 9275050)"|S813|+2026-12-27T00:00:00Z/11
+Q83646138|P176|Q483231|S854|"https://vesselregister.dnv.com/vesselregister/details/G130108"|S1476|en:"DNV Vessel Register: CMA CGM PUERTO ANTIOQUIA (IMO 9275050)"|S813|+2026-12-27T00:00:00Z/11
+Q83646138|P617|"H1488"|S854|"https://vesselregister.dnv.com/vesselregister/details/G130108"|S1476|en:"DNV Vessel Register: CMA CGM PUERTO ANTIOQUIA (IMO 9275050)"|S813|+2026-12-27T00:00:00Z/11
+Q83646138|P495|Q884|S854|"https://vesselregister.dnv.com/vesselregister/details/G130108"|S1476|en:"DNV Vessel Register: CMA CGM PUERTO ANTIOQUIA (IMO 9275050)"|S813|+2026-12-27T00:00:00Z/11
+Q83646138|P793|Q14592615|P585|+2003-08-19T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G130108"|S1476|en:"DNV Vessel Register: CMA CGM PUERTO ANTIOQUIA (IMO 9275050)"|S813|+2026-12-27T00:00:00Z/11
+Q83646138|P2043|210.06U11573|P1013|Q2358152|S854|"https://vesselregister.dnv.com/vesselregister/details/G130108"|S1476|en:"DNV Vessel Register: CMA CGM PUERTO ANTIOQUIA (IMO 9275050)"|S813|+2026-12-27T00:00:00Z/11
+Q83646138|P2043|199U11573|P1013|Q2716072|S854|"https://vesselregister.dnv.com/vesselregister/details/G130108"|S1476|en:"DNV Vessel Register: CMA CGM PUERTO ANTIOQUIA (IMO 9275050)"|S813|+2026-12-27T00:00:00Z/11
+Q83646138|P2261|30.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G130108"|S1476|en:"DNV Vessel Register: CMA CGM PUERTO ANTIOQUIA (IMO 9275050)"|S813|+2026-12-27T00:00:00Z/11
+Q83646138|P4511|16.7U11573|P1013|Q17176877|S854|"https://vesselregister.dnv.com/vesselregister/details/G130108"|S1476|en:"DNV Vessel Register: CMA CGM PUERTO ANTIOQUIA (IMO 9275050)"|S813|+2026-12-27T00:00:00Z/11
+Q83646138|P2262|11.5U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G130108"|S1476|en:"DNV Vessel Register: CMA CGM PUERTO ANTIOQUIA (IMO 9275050)"|S813|+2026-12-27T00:00:00Z/11
+Q83646138|P1093|26833|S854|"https://vesselregister.dnv.com/vesselregister/details/G130108"|S1476|en:"DNV Vessel Register: CMA CGM PUERTO ANTIOQUIA (IMO 9275050)"|S813|+2026-12-27T00:00:00Z/11
+Q83646138|P2790|12743|S854|"https://vesselregister.dnv.com/vesselregister/details/G130108"|S1476|en:"DNV Vessel Register: CMA CGM PUERTO ANTIOQUIA (IMO 9275050)"|S813|+2026-12-27T00:00:00Z/11
+Q83646138|P4519|34301U191118|P1013|Q1332978|S854|"https://vesselregister.dnv.com/vesselregister/details/G130108"|S1476|en:"DNV Vessel Register: CMA CGM PUERTO ANTIOQUIA (IMO 9275050)"|S813|+2026-12-27T00:00:00Z/11
++Q83646138|P793|Q27581330|P585|+2004-01-08T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G130108"|S1476|en:"DNV Vessel Register: CMA CGM PUERTO ANTIOQUIA (IMO 9275050)"|S813|+2026-12-27T00:00:00Z/11
+Q83646138|P5006|"G130108"
