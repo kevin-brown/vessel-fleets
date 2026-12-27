@@ -133,7 +133,7 @@ Q143076066|P2043|366U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/
 Q143076066|P2261|51U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938169/cma-cgm-big-sur"|S1476|en:"CMA CGM Group fleet: CMA CGM Big Sur"|S813|+2026-12-27T00:00:00Z/11
 Q143076123|P2790|45450|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9948243/cma-cgm-boldness"|S1476|en:"CMA CGM Group fleet: CMA CGM Boldness"|S813|+2026-12-27T00:00:00Z/11
 Q143076123|P4519|84861.5U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9948243/cma-cgm-boldness"|S1476|en:"CMA CGM Group fleet: CMA CGM Boldness"|S813|+2026-12-27T00:00:00Z/11
-Q143076123|P2043|272U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9948243/cma-cgm-boldness"|S1476|en:"CMA CGM Group fleet: CMA CGM Boldness"|S813|+2026-12-27T00:00:00Z/11
+Q143076123|P2043|272.3U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9948243/cma-cgm-boldness"|S1476|en:"CMA CGM Group fleet: CMA CGM Boldness"|S813|+2026-12-27T00:00:00Z/11
 Q143079148|P2790|68502|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839935/cma-cgm-chile"|S1476|en:"CMA CGM Group fleet: CMA CGM Chile"|S813|+2026-12-27T00:00:00Z/11
 Q143079148|P4519|156656U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839935/cma-cgm-chile"|S1476|en:"CMA CGM Group fleet: CMA CGM Chile"|S813|+2026-12-27T00:00:00Z/11
 +Q143076066|P3437|Q187956|P2234|15254U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938169/cma-cgm-big-sur"|S1476|en:"CMA CGM Group fleet: CMA CGM Big Sur"|S813|+2026-12-27T00:00:00Z/11
