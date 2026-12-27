@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 612
+- **No end date:** 611
 - **A date but no source:** 3
 
 Current as of 27 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -29,7 +29,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Comet | [Q130621674](https://www.wikidata.org/wiki/Q130621674) | 1695 Serpent-class bomb vessel |  |
 | HMS Dreadful | [Q130621689](https://www.wikidata.org/wiki/Q130621689) | 1695 Serpent-class bomb vessel |  |
 
-### 1700s (109)
+### 1700s (108)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -92,7 +92,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Hound | [Q131382217](https://www.wikidata.org/wiki/Q131382217) | 1776 Swan-class sloop-of-war |  |
 | HMS Penelope | [Q131377604](https://www.wikidata.org/wiki/Q131377604) | 1776 Porcupine-class sixth-rate frigate |  |
 | HMS Fortune | [Q131382211](https://www.wikidata.org/wiki/Q131382211) | 1777 Swan-class sloop-of-war |  |
-| HMS Musquito | [Q22570307](https://www.wikidata.org/wiki/Q22570307) | 1777 gunboat | [article](https://en.wikipedia.org/wiki/HMS_Musquito_%281777%29) |
 | HMS Savage | [Q131382209](https://www.wikidata.org/wiki/Q131382209) | 1778 Swan-class sloop-of-war |  |
 | HMS Bonetta | [Q131382250](https://www.wikidata.org/wiki/Q131382250) | 1779 Swan-class sloop-of-war |  |
 | HMS Lively | [Q131386956](https://www.wikidata.org/wiki/Q131386956) | 1779 sloop-of-war |  |
