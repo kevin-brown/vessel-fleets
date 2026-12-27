@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 623
+- **No end date:** 615
 - **A date but no source:** 3
 
 Current as of 27 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -29,7 +29,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Comet | [Q130621674](https://www.wikidata.org/wiki/Q130621674) | 1695 Serpent-class bomb vessel |  |
 | HMS Dreadful | [Q130621689](https://www.wikidata.org/wiki/Q130621689) | 1695 Serpent-class bomb vessel |  |
 
-### 1700s (114)
+### 1700s (111)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -111,7 +111,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Scorpion | [Q131386893](https://www.wikidata.org/wiki/Q131386893) | 1785 Echo-class sloop-of-war |  |
 | HMS Anna Teresa | [Q18762658](https://www.wikidata.org/wiki/Q18762658) | 1790s warship |  |
 | HMS Hound | [Q129993626](https://www.wikidata.org/wiki/Q129993626) | 1790 Hound-class sloop-of-war |  |
-| HMS Resolue | [Q33137155](https://www.wikidata.org/wiki/Q33137155) | 1790s xebec | [article](https://en.wikipedia.org/wiki/HMS_Resolue_%281795%29) |
 | HMS Tickler | [Q5634636](https://www.wikidata.org/wiki/Q5634636) | 1790s sloop-of-war | [article](https://en.wikipedia.org/wiki/HMS_Tickler_%281798%29) |
 | HMS Towzer | [Q5634667](https://www.wikidata.org/wiki/Q5634667) | 1790s gunboat | [article](https://en.wikipedia.org/wiki/HMS_Towzer) |
 | HMS Assistant | [Q1564338](https://www.wikidata.org/wiki/Q1564338) | 1791 gun-brig | [article](https://en.wikipedia.org/wiki/HMS_Assistant) |
@@ -127,7 +126,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Plumper | [Q131369667](https://www.wikidata.org/wiki/Q131369667) | 1794 Conquest-class gun-brig |  |
 | HMS Pylades | [Q129986504](https://www.wikidata.org/wiki/Q129986504) | 1794 Pylades-class ship-sloop |  |
 | HMS Teazer | [Q131369673](https://www.wikidata.org/wiki/Q131369673) | 1794 Conquest-class gun-brig |  |
-| HMS Venom | [Q20642608](https://www.wikidata.org/wiki/Q20642608) | 1794 gun-brig | [article](https://en.wikipedia.org/wiki/HMS_Venom_%281794%29) |
 | HMS Maidstone | [Q11699584](https://www.wikidata.org/wiki/Q11699584) | 1795 frigate |  |
 | HMS Cyane | [Q131399897](https://www.wikidata.org/wiki/Q131399897) | 1796 Bittern-class ship-sloop |  |
 | HMS Tamar | [Q130621637](https://www.wikidata.org/wiki/Q130621637) | 1796 Artois-class fifth-rate frigate |  |
@@ -146,22 +144,18 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Swinger | [Q5634548](https://www.wikidata.org/wiki/Q5634548) | 1798 schooner | [article](https://en.wikipedia.org/wiki/HMS_Swinger_%281798%29) |
 | HMS Teazer | [Q5634579](https://www.wikidata.org/wiki/Q5634579) | 1798 schooner | [article](https://en.wikipedia.org/wiki/HMS_Teazer_%281798%29) |
 | HMS Victor | [Q131400238](https://www.wikidata.org/wiki/Q131400238) | 1798 Snake-class ship-sloop |  |
-| Hussard | [Q5502076](https://www.wikidata.org/wiki/Q5502076) | 1799 corvette | [article](https://en.wikipedia.org/wiki/French_corvette_Hussard_%281799%29) |
 
-### 1800 to 1859 (131)
+### 1800 to 1859 (128)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
 | Admiral Mitchell | [Q5769615](https://www.wikidata.org/wiki/Q5769615) | 1800 hired armed cutter | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Admiral_Mitchell) |
-| HMS Gracieuse | [Q112109162](https://www.wikidata.org/wiki/Q112109162) | 1800s schooner | [article](https://en.wikipedia.org/wiki/HMS_Gracieuse) |
-| HMS Matilda | [Q42896529](https://www.wikidata.org/wiki/Q42896529) | 1800s schooner | [article](https://en.wikipedia.org/wiki/HMS_Matilda_%281805%29) |
 | HMS Pique | [Q18414268](https://www.wikidata.org/wiki/Q18414268) | 1800 38-gun frigate |  |
 | HMS Sentinel | [Q131368142](https://www.wikidata.org/wiki/Q131368142) | 1800 gun-brig |  |
 | HMS Vengeance | [Q5634814](https://www.wikidata.org/wiki/Q5634814) | 1800 fifth-rate frigate | [article](https://en.wikipedia.org/wiki/HMS_Vengeance_%281800%29) |
 | HMS Censor | [Q131370754](https://www.wikidata.org/wiki/Q131370754) | 1801 Bloodhound-class gun-brig |  |
 | HMS Charger | [Q131362323](https://www.wikidata.org/wiki/Q131362323) | 1801 Archer-class gun-brig |  |
 | HMS Ferreter | [Q131370758](https://www.wikidata.org/wiki/Q131370758) | 1801 Bloodhound-class gun-brig |  |
-| Faune | [Q11713188](https://www.wikidata.org/wiki/Q11713188) | 1804 Abeille-class brig | [article](https://en.wikipedia.org/wiki/French_corvette_Faune_%281804%29) |
 | HMS Acute | [Q131367542](https://www.wikidata.org/wiki/Q131367542) | 1804 Archer-class gun-brig |  |
 | HMS Anacreon | [Q131400261](https://www.wikidata.org/wiki/Q131400261) | 1804 ship-sloop |  |
 | HMS Cheerly | [Q131367709](https://www.wikidata.org/wiki/Q131367709) | 1804 Archer-class gun-brig |  |
@@ -573,7 +567,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Cutlass | [Q130614152](https://www.wikidata.org/wiki/Q130614152) | 1970 Scimitar-class fast training boat |  |
 | LÉ Orla | [Q2091364](https://www.wikidata.org/wiki/Q2091364) | 1985 Peacock-class corvette | [article](https://en.wikipedia.org/wiki/L%C3%89_Orla) |
 
-### Year not in the description (95)
+### Year not in the description (93)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -585,7 +579,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | Cymric | [Q5199857](https://www.wikidata.org/wiki/Q5199857) | ship | [article](https://en.wikipedia.org/wiki/Cymric_%28schooner%29) |
 | Duchess of Cumberland | [Q5769626](https://www.wikidata.org/wiki/Q5769626) | cutter hired by Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Duchess_of_Cumberland) |
 | Earl St Vincent | [Q5769630](https://www.wikidata.org/wiki/Q5769630) | cutter hired by Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Earl_St_Vincent) |
-| French gun-vessel Torride | [Q17028673](https://www.wikidata.org/wiki/Q17028673) | cutter | [article](https://en.wikipedia.org/wiki/French_gun-vessel_Torride) |
 | HDMS Fylla | [Q12318418](https://www.wikidata.org/wiki/Q12318418) |  |  |
 | HDMS Ganges | [Q12316938](https://www.wikidata.org/wiki/Q12316938) |  |  |
 | HMHS Llandovery Castle | [Q458692](https://www.wikidata.org/wiki/Q458692) | Canadian hospital ship (sunk 1918) | [article](https://en.wikipedia.org/wiki/HMHS_Llandovery_Castle) |
@@ -651,7 +644,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | MV Empire MacDermott | [Q6719514](https://www.wikidata.org/wiki/Q6719514) |  | [article](https://en.wikipedia.org/wiki/MV_Empire_MacDermott) |
 | MV Empire MacKendrick | [Q6719517](https://www.wikidata.org/wiki/Q6719517) | World War II merchant ship of the United Kingdom | [article](https://en.wikipedia.org/wiki/MV_Empire_MacKendrick) |
 | MV Empire MacRae | [Q6719520](https://www.wikidata.org/wiki/Q6719520) | World War II merchant ship of the United Kingdom | [article](https://en.wikipedia.org/wiki/MV_Empire_MacRae) |
-| Marsouin | [Q6773977](https://www.wikidata.org/wiki/Q6773977) | 18th-century French cargo ship | [article](https://en.wikipedia.org/wiki/Marsouin_%281788_ship%29) |
 | Nile | [Q5769648](https://www.wikidata.org/wiki/Q5769648) | cutter hired by the Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Nile) |
 | Nimrod | [Q16999052](https://www.wikidata.org/wiki/Q16999052) | cutter hired by the Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Nimrod) |
 | PS Glen Rosa | [Q7120840](https://www.wikidata.org/wiki/Q7120840) |  | [article](https://en.wikipedia.org/wiki/PS_Glen_Rosa) |
