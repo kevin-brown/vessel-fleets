@@ -459,18 +459,6 @@ Q143076209|P2790|21500|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/f
 Q143076209|P4519|18520U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9946075/cma-cgm-monaco"|S1476|en:"CMA CGM Group fleet: CMA CGM Monaco"|S813|+2026-12-27T00:00:00Z/11
 -STATEMENT|Q84263849$17A98571-84F3-4215-B7E7-A520EEDF3AC6
 -STATEMENT|Q84263849$AA229A72-6E2D-4BE3-9797-0AF76CAC48D8
-CREATE
-LAST|Len|"China Shipping Industry (Jiangsu)"
-LAST|Den|"shipyard in China"
-LAST|P31|Q190928|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729087/cma-cgm-carl-antoine"|S1476|en:"CMA CGM Group fleet: CMA CGM Carl Antoine"|S813|+2026-12-27T00:00:00Z/11
-LAST|P31|Q190928|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729104/cma-cgm-jacques-joseph"|S1476|en:"CMA CGM Group fleet: CMA CGM Jacques Joseph"|S813|+2026-12-27T00:00:00Z/11
-LAST|P17|Q148|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729087/cma-cgm-carl-antoine"|S1476|en:"CMA CGM Group fleet: CMA CGM Carl Antoine"|S813|+2026-12-27T00:00:00Z/11
-CREATE
-LAST|Len|"Qingdao Yangfan Shipbuilding"
-LAST|Den|"shipyard in China"
-LAST|P31|Q190928|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9926219/cma-cgm-etosha"|S1476|en:"CMA CGM Group fleet: CMA CGM Etosha"|S813|+2026-12-27T00:00:00Z/11
-LAST|P31|Q190928|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9925837/cma-cgm-khao-sok"|S1476|en:"CMA CGM Group fleet: CMA CGM Khao Sok"|S813|+2026-12-27T00:00:00Z/11
-LAST|P17|Q148|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9926219/cma-cgm-etosha"|S1476|en:"CMA CGM Group fleet: CMA CGM Etosha"|S813|+2026-12-27T00:00:00Z/11
 Q143076208|P2790|21500|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9953808/cma-cgm-monza"|S1476|en:"CMA CGM Group fleet: CMA CGM Monza"|S813|+2026-12-27T00:00:00Z/11
 Q143076208|P4519|18520U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9953808/cma-cgm-monza"|S1476|en:"CMA CGM Group fleet: CMA CGM Monza"|S813|+2026-12-27T00:00:00Z/11
 Q84264158|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729075/cma-cgm-rodolphe"|S1476|en:"CMA CGM Group fleet: CMA CGM Rodolphe"|S813|+2026-12-27T00:00:00Z/11

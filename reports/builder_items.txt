@@ -1,0 +1,12 @@
+CREATE
+LAST|Len|"China Shipping Industry (Jiangsu)"
+LAST|Den|"shipyard in China"
+LAST|P31|Q190928|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729087/cma-cgm-carl-antoine"|S1476|en:"CMA CGM Group fleet: CMA CGM Carl Antoine"|S813|+2026-12-27T00:00:00Z/11
+LAST|P31|Q190928|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729104/cma-cgm-jacques-joseph"|S1476|en:"CMA CGM Group fleet: CMA CGM Jacques Joseph"|S813|+2026-12-27T00:00:00Z/11
+LAST|P17|Q148|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729087/cma-cgm-carl-antoine"|S1476|en:"CMA CGM Group fleet: CMA CGM Carl Antoine"|S813|+2026-12-27T00:00:00Z/11
+CREATE
+LAST|Len|"Qingdao Yangfan Shipbuilding"
+LAST|Den|"shipyard in China"
+LAST|P31|Q190928|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9926219/cma-cgm-etosha"|S1476|en:"CMA CGM Group fleet: CMA CGM Etosha"|S813|+2026-12-27T00:00:00Z/11
+LAST|P31|Q190928|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9925837/cma-cgm-khao-sok"|S1476|en:"CMA CGM Group fleet: CMA CGM Khao Sok"|S813|+2026-12-27T00:00:00Z/11
+LAST|P17|Q148|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9926219/cma-cgm-etosha"|S1476|en:"CMA CGM Group fleet: CMA CGM Etosha"|S813|+2026-12-27T00:00:00Z/11
