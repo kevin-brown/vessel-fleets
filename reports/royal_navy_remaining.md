@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 778
+- **No end date:** 755
 - **A date but no source:** 3
 
 Current as of 27 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -318,7 +318,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Vigilant | [Q122076939](https://www.wikidata.org/wiki/Q122076939) | 1856 Vigilant-class gunboat |  |
 | HMS Camelion | [Q122145822](https://www.wikidata.org/wiki/Q122145822) | 1858 Camelion-class screw sloop |  |
 
-### 1860 to 1913 (99)
+### 1860 to 1913 (95)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -338,11 +338,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Heroine | [Q130621347](https://www.wikidata.org/wiki/Q130621347) | 1881 Hermione-class fifth-rate frigate |  |
 | HMS Thistle | [Q131308289](https://www.wikidata.org/wiki/Q131308289) | 1881 steam yacht |  |
 | HMS Dolphin | [Q28232245](https://www.wikidata.org/wiki/Q28232245) | 1882 sloop-of-war | [article](https://en.wikipedia.org/wiki/HMS_Dolphin_%281882%29) |
-| HMS Defender | [Q5632096](https://www.wikidata.org/wiki/Q5632096) | 1883 Defender-class torpedo boat | [article](https://en.wikipedia.org/wiki/HMS_Defender_%281883%29) |
-| HMS Poneke | [Q5633817](https://www.wikidata.org/wiki/Q5633817) | 1883 Defender-class torpedo boat | [article](https://en.wikipedia.org/wiki/HMS_Poneke) |
 | HMS Reindeer | [Q5634018](https://www.wikidata.org/wiki/Q5634018) | 1883 Mariner-class gunvessel | [article](https://en.wikipedia.org/wiki/HMS_Reindeer_%281883%29) |
-| HMS Taiaroa | [Q5634556](https://www.wikidata.org/wiki/Q5634556) | 1883 Defender-class torpedo boat | [article](https://en.wikipedia.org/wiki/HMS_Taiaroa) |
-| HMS Waitemata | [Q5634893](https://www.wikidata.org/wiki/Q5634893) | 1883 Defender-class torpedo boat | [article](https://en.wikipedia.org/wiki/HMS_Waitemata) |
 | HMS Alacrity | [Q130616422](https://www.wikidata.org/wiki/Q130616422) | 1885 Surprise-class cruiser |  |
 | HMS Surprise | [Q129993022](https://www.wikidata.org/wiki/Q129993022) | 1885 Surprise-class cruiser |  |
 | HMS Dalhousie | [Q131303237](https://www.wikidata.org/wiki/Q131303237) | 1886 troopship |  |
@@ -422,17 +418,13 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | SS Digby | [Q131303606](https://www.wikidata.org/wiki/Q131303606) | 1913 armed merchant cruiser |  |
 | SS Patuca | [Q131304771](https://www.wikidata.org/wiki/Q131304771) | 1913 reefer ship converted to armed merchant cruiser |  |
 
-### 1914 to 1945 (242)
+### 1914 to 1945 (223)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
 | HMS Almanzora | [Q131303501](https://www.wikidata.org/wiki/Q131303501) | 1914 mail ship converted to armed merchantman |  |
 | HMS Lord Minto | [Q131308238](https://www.wikidata.org/wiki/Q131308238) | 1914 naval trawler |  |
 | HMS W1 | [Q4017596](https://www.wikidata.org/wiki/Q4017596) | 1914 W-class submarine |  |
-| Chilean submarine Fresia | [Q4299456](https://www.wikidata.org/wiki/Q4299456) | 1915 H-class submarine | [article](https://en.wikipedia.org/wiki/Chilean_submarine_Fresia) |
-| Chilean submarine Guacolda | [Q4299401](https://www.wikidata.org/wiki/Q4299401) | 1915 H-class submarine | [article](https://en.wikipedia.org/wiki/Chilean_submarine_Guacolda) |
-| Chilean submarine Guale | [Q4299439](https://www.wikidata.org/wiki/Q4299439) | 1915 H-class submarine | [article](https://en.wikipedia.org/wiki/Chilean_submarine_Guale) |
-| Chilean submarine Tegualda | [Q4299395](https://www.wikidata.org/wiki/Q4299395) | 1915 H-class submarine | [article](https://en.wikipedia.org/wiki/Chilean_submarine_Tegualda) |
 | HMS Amarylis | [Q131405443](https://www.wikidata.org/wiki/Q131405443) | 1915 Arabis-class minesweeper |  |
 | HMS Buttercup | [Q131405450](https://www.wikidata.org/wiki/Q131405450) | 1915 Arabis-class minesweeper |  |
 | HMS Camelia | [Q114129561](https://www.wikidata.org/wiki/Q114129561) | 1915 Azalea-class sloop |  |
@@ -587,9 +579,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | LCT 527 | [Q103902821](https://www.wikidata.org/wiki/Q103902821) | 1942 Landing Craft tank (Rocket) converted to dump ammunition |  |
 | ORP Dzik | [Q2007904](https://www.wikidata.org/wiki/Q2007904) | 1942 U-class submarine | [article](https://en.wikipedia.org/wiki/ORP_Dzik_%28P52%29) |
 | ORP Orkan | [Q1760614](https://www.wikidata.org/wiki/Q1760614) | 1942 M-class destroyer | [article](https://en.wikipedia.org/wiki/ORP_Orkan_%28G90%29) |
-| USS Haste | [Q7870049](https://www.wikidata.org/wiki/Q7870049) | 1942 Flower-class corvette | [article](https://en.wikipedia.org/wiki/USS_Haste) |
-| USS Pert | [Q7872826](https://www.wikidata.org/wiki/Q7872826) | 1942 Flower-class corvette | [article](https://en.wikipedia.org/wiki/USS_Pert) |
-| HMCS St. Thomas | [Q5630933](https://www.wikidata.org/wiki/Q5630933) | 1943 Castle-class corvette | [article](https://en.wikipedia.org/wiki/HMCS_St._Thomas) |
 | HMS Betony | [Q12790642](https://www.wikidata.org/wiki/Q12790642) | 1943 Flower-class corvette |  |
 | HMS Braid | [Q130583186](https://www.wikidata.org/wiki/Q130583186) | 1943 River-class frigate |  |
 | HMS Bugloss | [Q12790640](https://www.wikidata.org/wiki/Q12790640) | 1943 Flower-class corvette |  |
@@ -600,7 +589,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Gazelle | [Q111821216](https://www.wikidata.org/wiki/Q111821216) | 1943 Auk-class minesweeper | [article](https://en.wikipedia.org/wiki/HMS_Gazelle) |
 | HMS Glenarm | [Q130400961](https://www.wikidata.org/wiki/Q130400961) | 1943 River-class frigate |  |
 | HMS Gozo | [Q21065027](https://www.wikidata.org/wiki/Q21065027) | 1943 Algerine-class minesweeper |  |
-| HMS Guildford Castle | [Q22115591](https://www.wikidata.org/wiki/Q22115591) | 1943 Castle-class corvette | [article](https://en.wikipedia.org/wiki/HMCS_Hespeler) |
 | HMS Helford | [Q130583223](https://www.wikidata.org/wiki/Q130583223) | 1943 River-class frigate |  |
 | HMS Helmsdale | [Q130583226](https://www.wikidata.org/wiki/Q130583226) | 1943 River-class frigate |  |
 | HMS LC(G)T 1 | [Q6484591](https://www.wikidata.org/wiki/Q6484591) | 1943 catamaran gun platform | [article](https://en.wikipedia.org/wiki/Landing_Craft_%28Gun%29_Tower) |
@@ -625,7 +613,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | MV Empire MacMahon | [Q6719518](https://www.wikidata.org/wiki/Q6719518) | 1943 tanker converted to merchant aircraft carrier | [article](https://en.wikipedia.org/wiki/MV_Empire_MacMahon) |
 | HMAS Tarakan | [Q5630606](https://www.wikidata.org/wiki/Q5630606) | 1944 LST(3)-class tank landing ship | [article](https://en.wikipedia.org/wiki/HMAS_Tarakan_%28L3017%29) |
 | HMCS Magnificent | [Q2591384](https://www.wikidata.org/wiki/Q2591384) | 1944 Majestic-class aircraft carrier | [article](https://en.wikipedia.org/wiki/HMCS_Magnificent) |
-| HMCS Orangeville | [Q22115592](https://www.wikidata.org/wiki/Q22115592) | 1944 Castle-class corvette | [article](https://en.wikipedia.org/wiki/HMS_Hedingham_Castle_%28K491%29) |
 | HMCyS Vijaya | [Q5630978](https://www.wikidata.org/wiki/Q5630978) | 1944 Algerine-class minesweeper | [article](https://en.wikipedia.org/wiki/HMCyS_Vijaya) |
 | HMNZS Endeavour | [Q5631090](https://www.wikidata.org/wiki/Q5631090) | 1944 Ailanthus-class net laying ship converted o survey vessel | [article](https://en.wikipedia.org/wiki/HMNZS_Endeavour_%281944%29) |
 | HMS Golden Fleece | [Q22681296](https://www.wikidata.org/wiki/Q22681296) | 1944 Algerine-class minesweeper |  |
@@ -638,29 +625,19 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Marvel | [Q21056585](https://www.wikidata.org/wiki/Q21056585) | 1944 Algerine-class minesweeper |  |
 | HMS Michael | [Q21056577](https://www.wikidata.org/wiki/Q21056577) | 1944 Algerine-class minesweeper |  |
 | HMS Nerissa | [Q21042327](https://www.wikidata.org/wiki/Q21042327) | 1944 Algerine-class minesweeper |  |
-| HMS Norham Castle | [Q22115611](https://www.wikidata.org/wiki/Q22115611) | 1944 Castle-class corvette | [article](https://en.wikipedia.org/wiki/HMS_Norham_Castle) |
-| HMS Nunney Castle | [Q22115613](https://www.wikidata.org/wiki/Q22115613) | 1944 Castle-class corvette | [article](https://en.wikipedia.org/wiki/HMS_Nunney_Castle) |
 | HMS Orcadia | [Q21042295](https://www.wikidata.org/wiki/Q21042295) | 1944 Algerine-class minesweeper |  |
 | HMS Pegasus | [Q5633711](https://www.wikidata.org/wiki/Q5633711) | 1944 aircraft carrier, never built |  |
-| HMS Pembroke Castle | [Q21997633](https://www.wikidata.org/wiki/Q21997633) | 1944 Castle-class corvette | [article](https://en.wikipedia.org/wiki/HMS_Pembroke_Castle) |
 | HMS Polaris | [Q21042224](https://www.wikidata.org/wiki/Q21042224) | 1944 Algerine-class minesweeper |  |
 | HMS Prompt | [Q21042217](https://www.wikidata.org/wiki/Q21042217) | 1944 Algerine-class minesweeper |  |
-| HMS Rising Castle | [Q5634070](https://www.wikidata.org/wiki/Q5634070) | 1944 Castle-class corvette | [article](https://en.wikipedia.org/wiki/HMS_Rising_Castle) |
 | HMS Romola | [Q21036796](https://www.wikidata.org/wiki/Q21036796) | 1944 Algerine-class minesweeper |  |
 | HMS Rowena | [Q21072339](https://www.wikidata.org/wiki/Q21072339) | 1944 Algerine-class minesweeper |  |
-| HMS Sherborne Castle | [Q22115633](https://www.wikidata.org/wiki/Q22115633) | 1944 Castle-class corvette | [article](https://en.wikipedia.org/wiki/HMS_Sherborne_Castle) |
 | HMS Shrewsbury Castle | [Q104789886](https://www.wikidata.org/wiki/Q104789886) | 1944 Castle-class corvette | [article](https://en.wikipedia.org/wiki/HMS_Shrewsbury_Castle) |
-| HMS Tamworth Castle | [Q21997673](https://www.wikidata.org/wiki/Q21997673) | 1944 Castle-class corvette | [article](https://en.wikipedia.org/wiki/HMS_Tamworth_Castle) |
 | HMS Tanganyika | [Q123851853](https://www.wikidata.org/wiki/Q123851853) | 1944 Algerine-class minesweeper |  |
-| HMS Walmer Castle | [Q22115650](https://www.wikidata.org/wiki/Q22115650) | 1944 Castle-class corvette | [article](https://en.wikipedia.org/wiki/HMS_Walmer_Castle) |
 | HMS Warrior | [Q17194068](https://www.wikidata.org/wiki/Q17194068) | 1944 Colossus-class light aircraft carrier |  |
-| HMS Woolvesey Castle | [Q22115657](https://www.wikidata.org/wiki/Q22115657) | 1944 Castle-class corvette | [article](https://en.wikipedia.org/wiki/HMS_Woolvesey_Castle) |
-| HNLMS Tijgerhaai | [Q4847045](https://www.wikidata.org/wiki/Q4847045) | 1944 T-class submarine | [article](https://en.wikipedia.org/wiki/HNLMS_Tijgerhaai_%28P336%29) |
 | SS Empire Comfort | [Q7393616](https://www.wikidata.org/wiki/Q7393616) | 1944 Castle-class corvette | [article](https://en.wikipedia.org/wiki/SS_Empire_Comfort) |
 | SS Empire Cymric | [Q7393629](https://www.wikidata.org/wiki/Q7393629) | 1944 LST(3)-class tank landing ship | [article](https://en.wikipedia.org/wiki/SS_Empire_Cymric) |
 | SS Empire Peacemaker | [Q7393659](https://www.wikidata.org/wiki/Q7393659) | 1944 Castle-class corvette | [article](https://en.wikipedia.org/wiki/SS_Empire_Peacemaker) |
 | SS Empire Rest | [Q7393660](https://www.wikidata.org/wiki/Q7393660) | 1944 Castle-class corvette | [article](https://en.wikipedia.org/wiki/SS_Empire_Rest) |
-| HMAS Melbourne | [Q1564084](https://www.wikidata.org/wiki/Q1564084) | 1945 Majestic-class aircraft carrier | [article](https://en.wikipedia.org/wiki/HMAS_Melbourne_%28R21%29) |
 | HMS Alliance | [Q2321810](https://www.wikidata.org/wiki/Q2321810) | 1945 Amphion-class submarine | [article](https://en.wikipedia.org/wiki/HMS_Alliance_%28P417%29) |
 | HMS Fierce | [Q21072419](https://www.wikidata.org/wiki/Q21072419) | 1945 Algerine-class minesweeper |  |
 | HMS Oudenarde | [Q18762953](https://www.wikidata.org/wiki/Q18762953) | 1945 Battle-class destroyer |  |
