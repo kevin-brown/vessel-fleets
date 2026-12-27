@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 603
+- **No end date:** 601
 - **A date but no source:** 3
 
 Current as of 27 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -29,7 +29,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Comet | [Q130621674](https://www.wikidata.org/wiki/Q130621674) | 1695 Serpent-class bomb vessel |  |
 | HMS Dreadful | [Q130621689](https://www.wikidata.org/wiki/Q130621689) | 1695 Serpent-class bomb vessel |  |
 
-### 1700s (103)
+### 1700s (102)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -108,7 +108,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Anna Teresa | [Q18762658](https://www.wikidata.org/wiki/Q18762658) | 1790s warship |  |
 | HMS Hound | [Q129993626](https://www.wikidata.org/wiki/Q129993626) | 1790 Hound-class sloop-of-war |  |
 | HMS Assistant | [Q1564338](https://www.wikidata.org/wiki/Q1564338) | 1791 gun-brig | [article](https://en.wikipedia.org/wiki/HMS_Assistant) |
-| London Packet | [Q16996890](https://www.wikidata.org/wiki/Q16996890) | 1791 ship hired by the Royal Navy | [article](https://en.wikipedia.org/wiki/London_Packet_%281791_ship%29) |
 | HMS Aimwell | [Q131369657](https://www.wikidata.org/wiki/Q131369657) | 1794 Conquest-class gun-brig |  |
 | HMS Borer | [Q131369664](https://www.wikidata.org/wiki/Q131369664) | 1794 Conquest-class gun-brig |  |
 | HMS Conquest | [Q131369913](https://www.wikidata.org/wiki/Q131369913) | 1794 Conquest-class gun-brig |  |
@@ -137,11 +136,10 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Swinger | [Q5634548](https://www.wikidata.org/wiki/Q5634548) | 1798 schooner | [article](https://en.wikipedia.org/wiki/HMS_Swinger_%281798%29) |
 | HMS Victor | [Q131400238](https://www.wikidata.org/wiki/Q131400238) | 1798 Snake-class ship-sloop |  |
 
-### 1800 to 1859 (127)
+### 1800 to 1859 (126)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
-| Admiral Mitchell | [Q5769615](https://www.wikidata.org/wiki/Q5769615) | 1800 hired armed cutter | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Admiral_Mitchell) |
 | HMS Pique | [Q18414268](https://www.wikidata.org/wiki/Q18414268) | 1800 38-gun frigate |  |
 | HMS Sentinel | [Q131368142](https://www.wikidata.org/wiki/Q131368142) | 1800 gun-brig |  |
 | HMS Vengeance | [Q5634814](https://www.wikidata.org/wiki/Q5634814) | 1800 fifth-rate frigate | [article](https://en.wikipedia.org/wiki/HMS_Vengeance_%281800%29) |
