@@ -12,14 +12,15 @@ Roster: the fleet table in the [FY2025 annual report](https://ir.viking.com/sec-
 
 ## What `next_quickstatements.txt` does
 
-1470 lines. Lint: no errors. Preview: no failing lines, no new problems.
+1567 lines. Lint: no errors. Preview: no failing lines, no new problems.
 
 - Creates 74 items: 73 river ships and Viking Libra.
 - Adds Viking River Cruises as operator to the existing river items that lack it, and Viking Ocean Cruises to Jupiter, Mars, Mira, Neptune, Orion, Saturn, Vela and Venus.
 - Renames items labelled only with an ENI or IMO number.
 - Viking Yi Dun (Q57313095): bought from China Merchants Viking in 2026. Renames it from Zhao Shang Yi Dun, moves the operator to Viking Ocean, and records the flag as Norway, then China (2021 to March 2026), then Norway.
 - Adds facts where an item has none: year built, passenger capacity and owner (annual report and releases); class for Longships and the 930-passenger ocean ships; builder, length, ENI number and MMSI (CruiseMapper); home port for Swiss and some ocean ships.
-- Viking Akun (Q18622946): adds the Russian flag and ends the Ukrainian one.
+- Adds 89 call signs, and the MMSI for Haki, Rota, Halogi, Ingvar, Tonle and Akun, from VesselFinder.
+- Viking Akun (Q18622946): adds the Russian flag, MMSI and call sign, and ends the Ukrainian ones.
 - Rhein Symphonie (Q134087215), the former Viking Helvetia: ends Viking's operator statement in 2016.
 
 Current operator or flag changes: only those above, and first-time operators and flags.
@@ -44,14 +45,11 @@ Current operator or flag changes: only those above, and first-time operators and
 
 ## VesselFinder check
 
-All 115 ships looked up, one every 20 seconds. It is a tracker, so it is used to check and not cited.
+All 115 ships looked up, one every 20 seconds. It is a tracker, so it is cited only for call signs and MMSI, as you approved.
 
 - **Flags:** agree with the batch wherever both give one. It also shows Switzerland for Halogi and Rota and Vietnam for Tonle, which the batch leaves without a flag.
-- **Viking Haki:** CruiseMapper's MMSI (269057220) broadcasts as Viking Rota. Removed. VesselFinder has 269057218 for Haki.
+- **Viking Haki:** CruiseMapper's MMSI (269057220) broadcasts as Viking Rota, so the batch gives it to Rota, and gives Haki 269057218.
 - **Viking Hervor:** MMSI 269087721 with call sign HE7721. It may be a mistyped 269057721 set on board. Kept.
 - **Viking Truvor:** call sign UAWG2; Wikidata has UAXG2. Unchanged.
+- **Call signs left out:** Skadi shows 557414, which is not a Swiss call sign, and Tonle shows SSD, which looks incomplete.
 - **Not found:** the Nile ships, Saigon, Helgi and Rurik. Sineus shows no flag.
-
-## Open question
-
-- **Call signs and MMSI from VesselFinder:** it has call signs for most ships, and Akun's current MMSI (273332470) and call sign (UBIK4). Adding them means citing a tracker, which the review rules do not allow. Should I add them anyway?

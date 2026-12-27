@@ -308,6 +308,37 @@ Q57313095|P289|Q19831448|S854|"https://ir.viking.com/sec-filings/all-sec-filings
 Q57313095|P127|Q24249643|S854|"https://ir.viking.com/news-events/press-releases/detail/231/viking-announces-ceo-transition-and-reports-first-quarter-2026-financial-results"|S1476|en:"Viking Announces CEO Transition and Reports First Quarter 2026 Financial Results"|S577|+2026-05-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q18622946|P8047|Q212|P582|somevalue|S854|"https://www.cruisemapper.com/ships/Viking-Akun-919"|S1476|en:"Viking Akun Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 Q18622946|P8047|Q159|S854|"https://www.cruisemapper.com/ships/Viking-Akun-919"|S1476|en:"Viking Akun Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+Q106254726|P2317|"HE7408"|S854|"https://www.vesselfinder.com/vessels/details/269057408"|S1476|en:"VIKING AEGIR (MMSI 269057408) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
+Q132796541|P2317|"HE7421"|S854|"https://www.vesselfinder.com/vessels/details/269057421"|S1476|en:"VIKING ATLA (MMSI 269057421) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
+Q132815875|P2317|"HE7407"|S854|"https://www.vesselfinder.com/vessels/details/269057407"|S1476|en:"VIKING EMBLA (MMSI 269057407) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
+Q132851996|P2317|"HE7470"|S854|"https://www.vesselfinder.com/vessels/details/269057470"|S1476|en:"VIKING GULLVEIG (MMSI 269057470) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
+Q76455966|P2317|"HE7388"|S854|"https://www.vesselfinder.com/vessels/details/269057388"|S1476|en:"VIKING IDUN (MMSI 269057388) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
+Q132816220|P2317|"HE7465"|S854|"https://www.vesselfinder.com/vessels/details/269057465"|S1476|en:"VIKING INGVI (MMSI 269057465) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
+Q132852013|P2317|"HE7496"|S854|"https://www.vesselfinder.com/vessels/details/269057496"|S1476|en:"VIKING LOFN (MMSI 269057496) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
+Q132852029|P2317|"HE7387"|S854|"https://www.vesselfinder.com/vessels/details/269057387"|S1476|en:"VIKING NJORD (MMSI 269057387) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
+Q132859668|P2317|"HE7691"|S854|"https://www.vesselfinder.com/vessels/details/269057691"|S1476|en:"VIKING VALI (MMSI 269057691) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
+Q132886964|P2317|"HE7517"|S854|"https://www.vesselfinder.com/vessels/details/269057517"|S1476|en:"VIKING VE (MMSI 269057517) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
+Q105815333|P2317|"HE7464"|S854|"https://www.vesselfinder.com/vessels/details/269057464"|S1476|en:"VIKING LIF (MMSI 269057464) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
+Q26836329|P2317|"HE7520"|S854|"https://www.vesselfinder.com/vessels/details/269057520"|S1476|en:"VIKING BEYLA (MMSI 269057520) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
+Q132815651|P2317|"HE7551"|S854|"https://www.vesselfinder.com/vessels/details/269057551"|S1476|en:"VIKING EGIL (MMSI 269057551) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
+Q133225192|P2317|"HE7722"|S854|"https://www.vesselfinder.com/vessels/details/269057722"|S1476|en:"VIKING GERSEMI (MMSI 269057722) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
+Q131927963|P2317|"CSZJ6"|S854|"https://www.vesselfinder.com/vessels/details/263673966"|S1476|en:"VIKING HELGRIM (MMSI 263673966) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
+Q131928018|P2317|"CSYT6"|S854|"https://www.vesselfinder.com/vessels/details/263752240"|S1476|en:"VIKING HEMMING (MMSI 263752240) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
+Q136417953|P2317|"HE7141"|S854|"https://www.vesselfinder.com/vessels/details/269057141"|S1476|en:"VIKING HONIR (MMSI 269057141) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
+Q131314280|P2317|"CSYT7"|S854|"https://www.vesselfinder.com/vessels/details/263752250"|S1476|en:"VIKING TORGIL (MMSI 263752250) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
+Q18622946|P587|"272559000"|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/273332470"|S1476|en:"VIKING AKUN (MMSI 273332470) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
+Q18622946|P2317|"UVUX"|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/273332470"|S1476|en:"VIKING AKUN (MMSI 273332470) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
+Q18622946|P587|"273332470"|S854|"https://www.vesselfinder.com/vessels/details/273332470"|S1476|en:"VIKING AKUN (MMSI 273332470) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
+Q18622946|P2317|"UBIK4"|S854|"https://www.vesselfinder.com/vessels/details/273332470"|S1476|en:"VIKING AKUN (MMSI 273332470) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
+Q12378606|P587|"273369610"|S854|"https://www.vesselfinder.com/vessels/details/273369610"|S1476|en:"VIKING INGVAR (MMSI 273369610) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
+Q12378606|P2317|"UAQG5"|S854|"https://www.vesselfinder.com/vessels/details/273369610"|S1476|en:"VIKING INGVAR (MMSI 273369610) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
+Q116732393|P2317|"LACR8"|S854|"https://www.vesselfinder.com/vessels/details/257800000"|S1476|en:"VIKING MARS (MMSI 257800000) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
+Q83650670|P2317|"LAYQ7"|S854|"https://www.vesselfinder.com/vessels/details/257034130"|S1476|en:"VIKING ORION (MMSI 257034130) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
+Q122171011|P2317|"LAOZ8"|S854|"https://www.vesselfinder.com/vessels/details/257850000"|S1476|en:"VIKING NEPTUNE (MMSI 257850000) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
+Q122171017|P2317|"LARM8"|S854|"https://www.vesselfinder.com/vessels/details/258024000"|S1476|en:"VIKING SATURN (MMSI 258024000) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
+Q141255383|P2317|"LATY8"|S854|"https://www.vesselfinder.com/vessels/details/257526000"|S1476|en:"VIKING VELA (MMSI 257526000) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
+Q142355294|P2317|"LAUS8"|S854|"https://www.vesselfinder.com/vessels/details/259269000"|S1476|en:"VIKING MIRA (MMSI 259269000) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
+Q111948626|P2317|"LAGY8"|S854|"https://www.vesselfinder.com/vessels/details/259070000"|S1476|en:"VIKING OCTANTIS (MMSI 259070000) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Gyda"
 LAST|Len|"Viking Gyda"
@@ -322,6 +353,7 @@ LAST|P127|Q24249643|S854|"https://ir.viking.com/sec-filings/all-sec-filings/cont
 LAST|P2043|80U11573|S854|"https://www.cruisemapper.com/ships/Viking-Gyda-2282"|S1476|en:"Viking Gyda - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P176|Q20061713|S854|"https://www.cruisemapper.com/ships/Viking-Gyda-2282"|S1476|en:"Viking Gyda - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"263442856"|S854|"https://www.cruisemapper.com/ships/Viking-Gyda-2282"|S1476|en:"Viking Gyda - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"CSGK2"|S854|"https://www.vesselfinder.com/vessels/details/263442856"|S1476|en:"VIKING GYDA (MMSI 263442856) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Nerthus"
 LAST|Len|"Viking Nerthus"
@@ -338,6 +370,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Nerthus-2280"|
 LAST|P5910|"07002232"|S854|"https://www.cruisemapper.com/ships/Viking-Nerthus-2280"|S1476|en:"Viking Nerthus - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057896"|S854|"https://www.cruisemapper.com/ships/Viking-Nerthus-2280"|S1476|en:"Viking Nerthus - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Nerthus-2280"|S1476|en:"Viking Nerthus - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7896"|S854|"https://www.vesselfinder.com/vessels/details/269057896"|S1476|en:"VIKING NERTHUS (MMSI 269057896) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Gymir"
 LAST|Len|"Viking Gymir"
@@ -355,6 +388,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Gymir-1816"|S1
 LAST|P5910|"07002150"|S854|"https://www.cruisemapper.com/ships/Viking-Gymir-1816"|S1476|en:"Viking Gymir - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057765"|S854|"https://www.cruisemapper.com/ships/Viking-Gymir-1816"|S1476|en:"Viking Gymir - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Gymir-1816"|S1476|en:"Viking Gymir - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7765"|S854|"https://www.vesselfinder.com/vessels/details/269057765"|S1476|en:"VIKING GYMIR (MMSI 269057765) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Egdir"
 LAST|Len|"Viking Egdir"
@@ -372,6 +406,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Egdir-1817"|S1
 LAST|P5910|"07002151"|S854|"https://www.cruisemapper.com/ships/Viking-Egdir-1817"|S1476|en:"Viking Egdir - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057766"|S854|"https://www.cruisemapper.com/ships/Viking-Egdir-1817"|S1476|en:"Viking Egdir - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Egdir-1817"|S1476|en:"Viking Egdir - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7766"|S854|"https://www.vesselfinder.com/vessels/details/269057766"|S1476|en:"VIKING EGDIR (MMSI 269057766) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Skaga"
 LAST|Len|"Viking Skaga"
@@ -388,6 +423,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Skaga-1992"|S1
 LAST|P5910|"07002139"|S854|"https://www.cruisemapper.com/ships/Viking-Skaga-1992"|S1476|en:"Viking Skaga - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057744"|S854|"https://www.cruisemapper.com/ships/Viking-Skaga-1992"|S1476|en:"Viking Skaga - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Skaga-1992"|S1476|en:"Viking Skaga - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7744"|S854|"https://www.vesselfinder.com/vessels/details/269057744"|S1476|en:"VIKING SKAGA (MMSI 269057744) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Fjorgyn"
 LAST|Len|"Viking Fjorgyn"
@@ -404,6 +440,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Fjorgyn-1989"|
 LAST|P5910|"07002138"|S854|"https://www.cruisemapper.com/ships/Viking-Fjorgyn-1989"|S1476|en:"Viking Fjorgyn - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057743"|S854|"https://www.cruisemapper.com/ships/Viking-Fjorgyn-1989"|S1476|en:"Viking Fjorgyn - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Fjorgyn-1989"|S1476|en:"Viking Fjorgyn - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7743"|S854|"https://www.vesselfinder.com/vessels/details/269057743"|S1476|en:"VIKING FJORGYN (MMSI 269057743) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Hervor"
 LAST|Len|"Viking Hervor"
@@ -421,6 +458,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Hervor-1993"|S
 LAST|P5910|"07002127"|S854|"https://www.cruisemapper.com/ships/Viking-Hervor-1993"|S1476|en:"Viking Hervor - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269087721"|S854|"https://www.cruisemapper.com/ships/Viking-Hervor-1993"|S1476|en:"Viking Hervor - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Hervor-1993"|S1476|en:"Viking Hervor - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7721"|S854|"https://www.vesselfinder.com/vessels/details/269087721"|S1476|en:"VIKING HERVOR (MMSI 269087721) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Radgrid"
 LAST|Len|"Viking Radgrid"
@@ -437,6 +475,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Radgrid-1990"|
 LAST|P5910|"07002130"|S854|"https://www.cruisemapper.com/ships/Viking-Radgrid-1990"|S1476|en:"Viking Radgrid - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057724"|S854|"https://www.cruisemapper.com/ships/Viking-Radgrid-1990"|S1476|en:"Viking Radgrid - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Radgrid-1990"|S1476|en:"Viking Radgrid - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7724"|S854|"https://www.vesselfinder.com/vessels/details/269057724"|S1476|en:"VIKING RADGRID (MMSI 269057724) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Kari"
 LAST|Len|"Viking Kari"
@@ -453,6 +492,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Kari-1988"|S14
 LAST|P5910|"07002129"|S854|"https://www.cruisemapper.com/ships/Viking-Kari-1988"|S1476|en:"Viking Kari - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057723"|S854|"https://www.cruisemapper.com/ships/Viking-Kari-1988"|S1476|en:"Viking Kari - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Kari-1988"|S1476|en:"Viking Kari - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7723"|S854|"https://www.vesselfinder.com/vessels/details/269057723"|S1476|en:"VIKING KARI (MMSI 269057723) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Tir"
 LAST|Len|"Viking Tir"
@@ -470,6 +510,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Tir-2149"|S147
 LAST|P5910|"07002110"|S854|"https://www.cruisemapper.com/ships/Viking-Tir-2149"|S1476|en:"Viking Tir - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057690"|S854|"https://www.cruisemapper.com/ships/Viking-Tir-2149"|S1476|en:"Viking Tir - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Tir-2149"|S1476|en:"Viking Tir - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7690"|S854|"https://www.vesselfinder.com/vessels/details/269057690"|S1476|en:"VIKING TIR (MMSI 269057690) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Ullur"
 LAST|Len|"Viking Ullur"
@@ -487,6 +528,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Ullur-2150"|S1
 LAST|P5910|"07002114"|S854|"https://www.cruisemapper.com/ships/Viking-Ullur-2150"|S1476|en:"Viking Ullur - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057694"|S854|"https://www.cruisemapper.com/ships/Viking-Ullur-2150"|S1476|en:"Viking Ullur - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Ullur-2150"|S1476|en:"Viking Ullur - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7694"|S854|"https://www.vesselfinder.com/vessels/details/269057694"|S1476|en:"VIKING ULLUR (MMSI 269057694) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Einar"
 LAST|Len|"Viking Einar"
@@ -504,6 +546,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Einar-2146"|S1
 LAST|P5910|"07002108"|S854|"https://www.cruisemapper.com/ships/Viking-Einar-2146"|S1476|en:"Viking Einar - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057687"|S854|"https://www.cruisemapper.com/ships/Viking-Einar-2146"|S1476|en:"Viking Einar - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Einar-2146"|S1476|en:"Viking Einar - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7687"|S854|"https://www.vesselfinder.com/vessels/details/269057687"|S1476|en:"VIKING EINAR (MMSI 269057687) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Sigrun"
 LAST|Len|"Viking Sigrun"
@@ -521,6 +564,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Sigrun-2147"|S
 LAST|P5910|"07002109"|S854|"https://www.cruisemapper.com/ships/Viking-Sigrun-2147"|S1476|en:"Viking Sigrun - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057686"|S854|"https://www.cruisemapper.com/ships/Viking-Sigrun-2147"|S1476|en:"Viking Sigrun - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Sigrun-2147"|S1476|en:"Viking Sigrun - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7686"|S854|"https://www.vesselfinder.com/vessels/details/269057686"|S1476|en:"VIKING SIGRUN (MMSI 269057686) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Herja"
 LAST|Len|"Viking Herja"
@@ -538,6 +582,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Herja-1361"|S1
 LAST|P5910|"07002059"|S854|"https://www.cruisemapper.com/ships/Viking-Herja-1361"|S1476|en:"Viking Herja - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057587"|S854|"https://www.cruisemapper.com/ships/Viking-Herja-1361"|S1476|en:"Viking Herja - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Herja-1361"|S1476|en:"Viking Herja - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7587"|S854|"https://www.vesselfinder.com/vessels/details/269057587"|S1476|en:"VIKING HERJA (MMSI 269057587) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Hild"
 LAST|Len|"Viking Hild"
@@ -555,6 +600,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Hild-1362"|S14
 LAST|P5910|"07002058"|S854|"https://www.cruisemapper.com/ships/Viking-Hild-1362"|S1476|en:"Viking Hild - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057586"|S854|"https://www.cruisemapper.com/ships/Viking-Hild-1362"|S1476|en:"Viking Hild - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Hild-1362"|S1476|en:"Viking Hild - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7586"|S854|"https://www.vesselfinder.com/vessels/details/269057586"|S1476|en:"VIKING HILD (MMSI 269057586) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Alruna"
 LAST|Len|"Viking Alruna"
@@ -572,6 +618,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Alruna-1190"|S
 LAST|P5910|"07002038"|S854|"https://www.cruisemapper.com/ships/Viking-Alruna-1190"|S1476|en:"Viking Alruna - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057550"|S854|"https://www.cruisemapper.com/ships/Viking-Alruna-1190"|S1476|en:"Viking Alruna - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Alruna-1190"|S1476|en:"Viking Alruna - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7550"|S854|"https://www.vesselfinder.com/vessels/details/269057550"|S1476|en:"VIKING ALRUNA (MMSI 269057550) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Kadlin"
 LAST|Len|"Viking Kadlin"
@@ -589,6 +636,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Kadlin-1077"|S
 LAST|P5910|"07002035"|S854|"https://www.cruisemapper.com/ships/Viking-Kadlin-1077"|S1476|en:"Viking Kadlin - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057547"|S854|"https://www.cruisemapper.com/ships/Viking-Kadlin-1077"|S1476|en:"Viking Kadlin - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Kadlin-1077"|S1476|en:"Viking Kadlin - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7547"|S854|"https://www.vesselfinder.com/vessels/details/269057547"|S1476|en:"VIKING KADLIN (MMSI 269057547) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Rolf"
 LAST|Len|"Viking Rolf"
@@ -606,6 +654,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Rolf-1074"|S14
 LAST|P5910|"07002037"|S854|"https://www.cruisemapper.com/ships/Viking-Rolf-1074"|S1476|en:"Viking Rolf - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057548"|S854|"https://www.cruisemapper.com/ships/Viking-Rolf-1074"|S1476|en:"Viking Rolf - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Rolf-1074"|S1476|en:"Viking Rolf - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7548"|S854|"https://www.vesselfinder.com/vessels/details/269057548"|S1476|en:"VIKING ROLF (MMSI 269057548) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Tialfi"
 LAST|Len|"Viking Tialfi"
@@ -623,6 +672,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Tialfi-1192"|S
 LAST|P5910|"07002036"|S854|"https://www.cruisemapper.com/ships/Viking-Tialfi-1192"|S1476|en:"Viking Tialfi - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057549"|S854|"https://www.cruisemapper.com/ships/Viking-Tialfi-1192"|S1476|en:"Viking Tialfi - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Tialfi-1192"|S1476|en:"Viking Tialfi - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7549"|S854|"https://www.vesselfinder.com/vessels/details/269057549"|S1476|en:"VIKING TIALFI (MMSI 269057549) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Vilhjalm"
 LAST|Len|"Viking Vilhjalm"
@@ -640,6 +690,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Vilhjalm-1195"
 LAST|P5910|"07002034"|S854|"https://www.cruisemapper.com/ships/Viking-Vilhjalm-1195"|S1476|en:"Viking Vilhjalm - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057546"|S854|"https://www.cruisemapper.com/ships/Viking-Vilhjalm-1195"|S1476|en:"Viking Vilhjalm - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Vilhjalm-1195"|S1476|en:"Viking Vilhjalm - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7546"|S854|"https://www.vesselfinder.com/vessels/details/269057546"|S1476|en:"VIKING VILHJALM (MMSI 269057546) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Osfrid"
 LAST|Len|"Viking Osfrid"
@@ -654,6 +705,7 @@ LAST|P127|Q24249643|S854|"https://ir.viking.com/sec-filings/all-sec-filings/cont
 LAST|P2043|80U11573|S854|"https://www.cruisemapper.com/ships/Viking-Osfrid-1075"|S1476|en:"Viking Osfrid - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P176|Q20061713|S854|"https://www.cruisemapper.com/ships/Viking-Osfrid-1075"|S1476|en:"Viking Osfrid - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"263673912"|S854|"https://www.cruisemapper.com/ships/Viking-Osfrid-1075"|S1476|en:"Viking Osfrid - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"CSZA8"|S854|"https://www.vesselfinder.com/vessels/details/263673912"|S1476|en:"VIKING OSFRID (MMSI 263673912) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Eir"
 LAST|Len|"Viking Eir"
@@ -671,6 +723,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Eir-929"|S1476
 LAST|P5910|"07002021"|S854|"https://www.cruisemapper.com/ships/Viking-Eir-929"|S1476|en:"Viking Eir - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057494"|S854|"https://www.cruisemapper.com/ships/Viking-Eir-929"|S1476|en:"Viking Eir - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Eir-929"|S1476|en:"Viking Eir - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7494"|S854|"https://www.vesselfinder.com/vessels/details/269057494"|S1476|en:"VIKING EIR (MMSI 269057494) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Vidar"
 LAST|Len|"Viking Vidar"
@@ -688,6 +741,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Vidar-981"|S14
 LAST|P5910|"07002019"|S854|"https://www.cruisemapper.com/ships/Viking-Vidar-981"|S1476|en:"Viking Vidar - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057497"|S854|"https://www.cruisemapper.com/ships/Viking-Vidar-981"|S1476|en:"Viking Vidar - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Vidar-981"|S1476|en:"Viking Vidar - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7497"|S854|"https://www.vesselfinder.com/vessels/details/269057497"|S1476|en:"VIKING VIDAR (MMSI 269057497) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Skirnir"
 LAST|Len|"Viking Skirnir"
@@ -705,6 +759,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Skirnir-971"|S
 LAST|P5910|"07002018"|S854|"https://www.cruisemapper.com/ships/Viking-Skirnir-971"|S1476|en:"Viking Skirnir - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057498"|S854|"https://www.cruisemapper.com/ships/Viking-Skirnir-971"|S1476|en:"Viking Skirnir - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Skirnir-971"|S1476|en:"Viking Skirnir - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7498"|S854|"https://www.vesselfinder.com/vessels/details/269057498"|S1476|en:"VIKING SKIRNIR (MMSI 269057498) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Modi"
 LAST|Len|"Viking Modi"
@@ -722,6 +777,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Modi-959"|S147
 LAST|P5910|"07002017"|S854|"https://www.cruisemapper.com/ships/Viking-Modi-959"|S1476|en:"Viking Modi - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057499"|S854|"https://www.cruisemapper.com/ships/Viking-Modi-959"|S1476|en:"Viking Modi - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Modi-959"|S1476|en:"Viking Modi - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7499"|S854|"https://www.vesselfinder.com/vessels/details/269057499"|S1476|en:"VIKING MODI (MMSI 269057499) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Gefjon"
 LAST|Len|"Viking Gefjon"
@@ -739,6 +795,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Gefjon-936"|S1
 LAST|P5910|"07002016"|S854|"https://www.cruisemapper.com/ships/Viking-Gefjon-936"|S1476|en:"Viking Gefjon - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057516"|S854|"https://www.cruisemapper.com/ships/Viking-Gefjon-936"|S1476|en:"Viking Gefjon - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Gefjon-936"|S1476|en:"Viking Gefjon - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7516"|S854|"https://www.vesselfinder.com/vessels/details/269057516"|S1476|en:"VIKING GEFJON (MMSI 269057516) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Mimir"
 LAST|Len|"Viking Mimir"
@@ -756,6 +813,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Mimir-958"|S14
 LAST|P5910|"07002025"|S854|"https://www.cruisemapper.com/ships/Viking-Mimir-958"|S1476|en:"Viking Mimir - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057518"|S854|"https://www.cruisemapper.com/ships/Viking-Mimir-958"|S1476|en:"Viking Mimir - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Mimir-958"|S1476|en:"Viking Mimir - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7518"|S854|"https://www.vesselfinder.com/vessels/details/269057518"|S1476|en:"VIKING MIMIR (MMSI 269057518) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Vili"
 LAST|Len|"Viking Vili"
@@ -773,6 +831,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Vili-982"|S147
 LAST|P5910|"07002026"|S854|"https://www.cruisemapper.com/ships/Viking-Vili-982"|S1476|en:"Viking Vili - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057519"|S854|"https://www.cruisemapper.com/ships/Viking-Vili-982"|S1476|en:"Viking Vili - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Vili-982"|S1476|en:"Viking Vili - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7519"|S854|"https://www.vesselfinder.com/vessels/details/269057519"|S1476|en:"VIKING VILI (MMSI 269057519) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Astrild"
 LAST|Len|"Viking Astrild"
@@ -789,6 +848,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Astrild-921"|S
 LAST|P5910|"07002023"|S854|"https://www.cruisemapper.com/ships/Viking-Astrild-921"|S1476|en:"Viking Astrild - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057521"|S854|"https://www.cruisemapper.com/ships/Viking-Astrild-921"|S1476|en:"Viking Astrild - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Astrild-921"|S1476|en:"Viking Astrild - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7521"|S854|"https://www.vesselfinder.com/vessels/details/269057521"|S1476|en:"VIKING ASTRILD (MMSI 269057521) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Hermod"
 LAST|Len|"Viking Hermod"
@@ -806,6 +866,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Hermod-942"|S1
 LAST|P5910|"07001977"|S854|"https://www.cruisemapper.com/ships/Viking-Hermod-942"|S1476|en:"Viking Hermod - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057459"|S854|"https://www.cruisemapper.com/ships/Viking-Hermod-942"|S1476|en:"Viking Hermod - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Hermod-942"|S1476|en:"Viking Hermod - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7459"|S854|"https://www.vesselfinder.com/vessels/details/269057459"|S1476|en:"VIKING HERMOD (MMSI 269057459) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Buri"
 LAST|Len|"Viking Buri"
@@ -823,6 +884,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Buri-927"|S147
 LAST|P5910|"07001978"|S854|"https://www.cruisemapper.com/ships/Viking-Buri-927"|S1476|en:"Viking Buri - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057460"|S854|"https://www.cruisemapper.com/ships/Viking-Buri-927"|S1476|en:"Viking Buri - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Buri-927"|S1476|en:"Viking Buri - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7460"|S854|"https://www.vesselfinder.com/vessels/details/269057460"|S1476|en:"VIKING BURI (MMSI 269057460) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Heimdal"
 LAST|Len|"Viking Heimdal"
@@ -840,6 +902,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Heimdal-938"|S
 LAST|P5910|"07001979"|S854|"https://www.cruisemapper.com/ships/Viking-Heimdal-938"|S1476|en:"Viking Heimdal - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057461"|S854|"https://www.cruisemapper.com/ships/Viking-Heimdal-938"|S1476|en:"Viking Heimdal - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Heimdal-938"|S1476|en:"Viking Heimdal - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7461"|S854|"https://www.vesselfinder.com/vessels/details/269057461"|S1476|en:"VIKING HEIMDAL (MMSI 269057461) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Delling"
 LAST|Len|"Viking Delling"
@@ -857,6 +920,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Delling-928"|S
 LAST|P5910|"07001982"|S854|"https://www.cruisemapper.com/ships/Viking-Delling-928"|S1476|en:"Viking Delling - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057462"|S854|"https://www.cruisemapper.com/ships/Viking-Delling-928"|S1476|en:"Viking Delling - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Delling-928"|S1476|en:"Viking Delling - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7462"|S854|"https://www.vesselfinder.com/vessels/details/269057462"|S1476|en:"VIKING DELLING (MMSI 269057462) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Idi"
 LAST|Len|"Viking Idi"
@@ -874,6 +938,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Idi-944"|S1476
 LAST|P5910|"07001992"|S854|"https://www.cruisemapper.com/ships/Viking-Idi-944"|S1476|en:"Viking Idi - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057469"|S854|"https://www.cruisemapper.com/ships/Viking-Idi-944"|S1476|en:"Viking Idi - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Idi-944"|S1476|en:"Viking Idi - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7469"|S854|"https://www.vesselfinder.com/vessels/details/269057469"|S1476|en:"VIKING IDI (MMSI 269057469) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Kvasir"
 LAST|Len|"Viking Kvasir"
@@ -891,6 +956,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Kvasir-950"|S1
 LAST|P5910|"07001991"|S854|"https://www.cruisemapper.com/ships/Viking-Kvasir-950"|S1476|en:"Viking Kvasir - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057476"|S854|"https://www.cruisemapper.com/ships/Viking-Kvasir-950"|S1476|en:"Viking Kvasir - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Kvasir-950"|S1476|en:"Viking Kvasir - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7476"|S854|"https://www.vesselfinder.com/vessels/details/269057476"|S1476|en:"VIKING KVASIR (MMSI 269057476) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Alsvin"
 LAST|Len|"Viking Alsvin"
@@ -907,6 +973,7 @@ LAST|P2043|135U11573|S854|"https://www.cruisemapper.com/ships/Viking-Alsvin-920"
 LAST|P5910|"07001989"|S854|"https://www.cruisemapper.com/ships/Viking-Alsvin-920"|S1476|en:"Viking Alsvin - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057468"|S854|"https://www.cruisemapper.com/ships/Viking-Alsvin-920"|S1476|en:"Viking Alsvin - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Alsvin-920"|S1476|en:"Viking Alsvin - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7468"|S854|"https://www.vesselfinder.com/vessels/details/269057468"|S1476|en:"VIKING ALSVIN (MMSI 269057468) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Kara"
 LAST|Len|"Viking Kara"
@@ -924,6 +991,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Kara-949"|S147
 LAST|P5910|"07002000"|S854|"https://www.cruisemapper.com/ships/Viking-Kara-949"|S1476|en:"Viking Kara - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057477"|S854|"https://www.cruisemapper.com/ships/Viking-Kara-949"|S1476|en:"Viking Kara - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Kara-949"|S1476|en:"Viking Kara - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7477"|S854|"https://www.vesselfinder.com/vessels/details/269057477"|S1476|en:"VIKING KARA (MMSI 269057477) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Hlin"
 LAST|Len|"Viking Hlin"
@@ -941,6 +1009,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Hlin-943"|S147
 LAST|P5910|"07002001"|S854|"https://www.cruisemapper.com/ships/Viking-Hlin-943"|S1476|en:"Viking Hlin - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057478"|S854|"https://www.cruisemapper.com/ships/Viking-Hlin-943"|S1476|en:"Viking Hlin - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Hlin-943"|S1476|en:"Viking Hlin - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7478"|S854|"https://www.vesselfinder.com/vessels/details/269057478"|S1476|en:"VIKING HLIN (MMSI 269057478) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Mani"
 LAST|Len|"Viking Mani"
@@ -958,6 +1027,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Mani-956"|S147
 LAST|P5910|"07002003"|S854|"https://www.cruisemapper.com/ships/Viking-Mani-956"|S1476|en:"Viking Mani - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057489"|S854|"https://www.cruisemapper.com/ships/Viking-Mani-956"|S1476|en:"Viking Mani - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Mani-956"|S1476|en:"Viking Mani - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7489"|S854|"https://www.vesselfinder.com/vessels/details/269057489"|S1476|en:"VIKING MANI (MMSI 269057489) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Eistla"
 LAST|Len|"Viking Eistla"
@@ -974,6 +1044,7 @@ LAST|P2043|135U11573|S854|"https://www.cruisemapper.com/ships/Viking-Eistla-930"
 LAST|P5910|"07001987"|S854|"https://www.cruisemapper.com/ships/Viking-Eistla-930"|S1476|en:"Viking Eistla - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057466"|S854|"https://www.cruisemapper.com/ships/Viking-Eistla-930"|S1476|en:"Viking Eistla - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Eistla-930"|S1476|en:"Viking Eistla - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7466"|S854|"https://www.vesselfinder.com/vessels/details/269057466"|S1476|en:"VIKING EISTLA (MMSI 269057466) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Bestla"
 LAST|Len|"Viking Bestla"
@@ -990,6 +1061,7 @@ LAST|P2043|135U11573|S854|"https://www.cruisemapper.com/ships/Viking-Bestla-924"
 LAST|P5910|"07001988"|S854|"https://www.cruisemapper.com/ships/Viking-Bestla-924"|S1476|en:"Viking Bestla - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057467"|S854|"https://www.cruisemapper.com/ships/Viking-Bestla-924"|S1476|en:"Viking Bestla - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Bestla-924"|S1476|en:"Viking Bestla - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7467"|S854|"https://www.vesselfinder.com/vessels/details/269057467"|S1476|en:"VIKING BESTLA (MMSI 269057467) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Skadi"
 LAST|Len|"Viking Skadi"
@@ -1024,6 +1096,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Bragi-926"|S14
 LAST|P5910|"07001961"|S854|"https://www.cruisemapper.com/ships/Viking-Bragi-926"|S1476|en:"Viking Bragi - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057415"|S854|"https://www.cruisemapper.com/ships/Viking-Bragi-926"|S1476|en:"Viking Bragi - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Bragi-926"|S1476|en:"Viking Bragi - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7415"|S854|"https://www.vesselfinder.com/vessels/details/269057415"|S1476|en:"VIKING BRAGI (MMSI 269057415) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Tor"
 LAST|Len|"Viking Tor"
@@ -1041,6 +1114,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Tor-976"|S1476
 LAST|P5910|"07001962"|S854|"https://www.cruisemapper.com/ships/Viking-Tor-976"|S1476|en:"Viking Tor - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057416"|S854|"https://www.cruisemapper.com/ships/Viking-Tor-976"|S1476|en:"Viking Tor - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Tor-976"|S1476|en:"Viking Tor - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7416"|S854|"https://www.vesselfinder.com/vessels/details/269057416"|S1476|en:"VIKING TOR (MMSI 269057416) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Var"
 LAST|Len|"Viking Var"
@@ -1058,6 +1132,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Var-979"|S1476
 LAST|P5910|"07001963"|S854|"https://www.cruisemapper.com/ships/Viking-Var-979"|S1476|en:"Viking Var - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057417"|S854|"https://www.cruisemapper.com/ships/Viking-Var-979"|S1476|en:"Viking Var - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Var-979"|S1476|en:"Viking Var - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7417"|S854|"https://www.vesselfinder.com/vessels/details/269057417"|S1476|en:"VIKING VAR (MMSI 269057417) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Forseti"
 LAST|Len|"Viking Forseti"
@@ -1075,6 +1150,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Forseti-934"|S
 LAST|P5910|"07001965"|S854|"https://www.cruisemapper.com/ships/Viking-Forseti-934"|S1476|en:"Viking Forseti - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057418"|S854|"https://www.cruisemapper.com/ships/Viking-Forseti-934"|S1476|en:"Viking Forseti - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Forseti-934"|S1476|en:"Viking Forseti - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7418"|S854|"https://www.vesselfinder.com/vessels/details/269057418"|S1476|en:"VIKING FORSETI (MMSI 269057418) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Rinda"
 LAST|Len|"Viking Rinda"
@@ -1092,6 +1168,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Rinda-966"|S14
 LAST|P5910|"07001966"|S854|"https://www.cruisemapper.com/ships/Viking-Rinda-966"|S1476|en:"Viking Rinda - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057419"|S854|"https://www.cruisemapper.com/ships/Viking-Rinda-966"|S1476|en:"Viking Rinda - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Rinda-966"|S1476|en:"Viking Rinda - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7419"|S854|"https://www.vesselfinder.com/vessels/details/269057419"|S1476|en:"VIKING RINDA (MMSI 269057419) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Jarl"
 LAST|Len|"Viking Jarl"
@@ -1109,6 +1186,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Jarl-948"|S147
 LAST|P5910|"07001970"|S854|"https://www.cruisemapper.com/ships/Viking-Jarl-948"|S1476|en:"Viking Jarl - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057420"|S854|"https://www.cruisemapper.com/ships/Viking-Jarl-948"|S1476|en:"Viking Jarl - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Jarl-948"|S1476|en:"Viking Jarl - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7420"|S854|"https://www.vesselfinder.com/vessels/details/269057420"|S1476|en:"VIKING JARL (MMSI 269057420) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Baldur"
 LAST|Len|"Viking Baldur"
@@ -1126,6 +1204,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Baldur-923"|S1
 LAST|P5910|"07001969"|S854|"https://www.cruisemapper.com/ships/Viking-Baldur-923"|S1476|en:"Viking Baldur - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057448"|S854|"https://www.cruisemapper.com/ships/Viking-Baldur-923"|S1476|en:"Viking Baldur - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Baldur-923"|S1476|en:"Viking Baldur - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7448"|S854|"https://www.vesselfinder.com/vessels/details/269057448"|S1476|en:"VIKING BALDUR (MMSI 269057448) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Magni"
 LAST|Len|"Viking Magni"
@@ -1143,6 +1222,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Magni-954"|S14
 LAST|P5910|"07001972"|S854|"https://www.cruisemapper.com/ships/Viking-Magni-954"|S1476|en:"Viking Magni - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057449"|S854|"https://www.cruisemapper.com/ships/Viking-Magni-954"|S1476|en:"Viking Magni - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Magni-954"|S1476|en:"Viking Magni - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7449"|S854|"https://www.vesselfinder.com/vessels/details/269057449"|S1476|en:"VIKING MAGNI (MMSI 269057449) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Odin"
 LAST|Len|"Viking Odin"
@@ -1160,6 +1240,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Odin-962"|S147
 LAST|P5910|"07001950"|S854|"https://www.cruisemapper.com/ships/Viking-Odin-962"|S1476|en:"Viking Odin - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057389"|S854|"https://www.cruisemapper.com/ships/Viking-Odin-962"|S1476|en:"Viking Odin - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Odin-962"|S1476|en:"Viking Odin - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7389"|S854|"https://www.vesselfinder.com/vessels/details/269057389"|S1476|en:"VIKING ODIN (MMSI 269057389) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Freya"
 LAST|Len|"Viking Freya"
@@ -1177,6 +1258,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Freya-935"|S14
 LAST|P5910|"07001954"|S854|"https://www.cruisemapper.com/ships/Viking-Freya-935"|S1476|en:"Viking Freya - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057390"|S854|"https://www.cruisemapper.com/ships/Viking-Freya-935"|S1476|en:"Viking Freya - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Freya-935"|S1476|en:"Viking Freya - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7390"|S854|"https://www.vesselfinder.com/vessels/details/269057390"|S1476|en:"VIKING FREYA (MMSI 269057390) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Prestige"
 LAST|Len|"Viking Prestige"
@@ -1193,6 +1275,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Prestige-964"|
 LAST|P5910|"07001942"|S854|"https://www.cruisemapper.com/ships/Viking-Prestige-964"|S1476|en:"Viking Prestige - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057374"|S854|"https://www.cruisemapper.com/ships/Viking-Prestige-964"|S1476|en:"Viking Prestige - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Prestige-964"|S1476|en:"Viking Prestige - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7374"|S854|"https://www.vesselfinder.com/vessels/details/269057374"|S1476|en:"VIKING PRESTIGE (MMSI 269057374) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Thoth"
 LAST|Len|"Viking Thoth"
@@ -1275,6 +1358,7 @@ LAST|P1448|en:"Viking Tonle"|S854|"https://ir.viking.com/sec-filings/all-sec-fil
 LAST|P571|+2025-00-00T00:00:00Z/9|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 LAST|P1083|80U319604|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 LAST|P2043|70U11573|S854|"https://www.cruisemapper.com/ships/Viking-Tonle-1399"|S1476|en:"Viking Tonle - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P587|"574113066"|S854|"https://www.vesselfinder.com/vessels/details/574113066"|S1476|en:"R.V VIKING TONLE (MMSI 574113066) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Saigon"
 LAST|Len|"Viking Saigon"
@@ -1311,6 +1395,7 @@ LAST|P1083|386U319604|S854|"https://ir.viking.com/sec-filings/all-sec-filings/co
 LAST|P2043|114U11573|S854|"https://www.cruisemapper.com/ships/Viking-Mississippi-965"|S1476|en:"Viking Mississippi - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P176|Q123169690|S854|"https://www.cruisemapper.com/ships/Viking-Mississippi-965"|S1476|en:"Viking Mississippi - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"368261120"|S854|"https://www.cruisemapper.com/ships/Viking-Mississippi-965"|S1476|en:"Viking Mississippi - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"WDN2333"|S854|"https://www.vesselfinder.com/vessels/details/368261120"|S1476|en:"VIKING MISSISSIPPI (MMSI 368261120) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Eldir"
 LAST|Len|"Viking Eldir"
@@ -1327,6 +1412,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Eldir-2285"|S1
 LAST|P5910|"07002256"|S854|"https://www.cruisemapper.com/ships/Viking-Eldir-2285"|S1476|en:"Viking Eldir - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057165"|S854|"https://www.cruisemapper.com/ships/Viking-Eldir-2285"|S1476|en:"Viking Eldir - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Eldir-2285"|S1476|en:"Viking Eldir - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7165"|S854|"https://www.vesselfinder.com/vessels/details/269057165"|S1476|en:"VIKING ELDIR (MMSI 269057165) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Annar"
 LAST|Len|"Viking Annar"
@@ -1343,6 +1429,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Annar-2281"|S1
 LAST|P5910|"07002257"|S854|"https://www.cruisemapper.com/ships/Viking-Annar-2281"|S1476|en:"Viking Annar - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057193"|S854|"https://www.cruisemapper.com/ships/Viking-Annar-2281"|S1476|en:"Viking Annar - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Annar-2281"|S1476|en:"Viking Annar - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7193"|S854|"https://www.vesselfinder.com/vessels/details/269057193"|S1476|en:"VIKING ANNAR (MMSI 269057193) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Dagur"
 LAST|Len|"Viking Dagur"
@@ -1359,6 +1446,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Dagur-2283"|S1
 LAST|P5910|"07002268"|S854|"https://www.cruisemapper.com/ships/Viking-Dagur-2283"|S1476|en:"Viking Dagur - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057191"|S854|"https://www.cruisemapper.com/ships/Viking-Dagur-2283"|S1476|en:"Viking Dagur - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Dagur-2283"|S1476|en:"Viking Dagur - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7191"|S854|"https://www.vesselfinder.com/vessels/details/269057191"|S1476|en:"VIKING DAGUR (MMSI 269057191) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Ptah"
 LAST|Len|"Viking Ptah"
@@ -1394,6 +1482,8 @@ LAST|P127|Q24249643|S854|"https://ir.viking.com/news-events/press-releases/detai
 LAST|P2043|135U11573|S854|"https://www.cruisemapper.com/ships/Viking-Rota-2310"|S1476|en:"Viking Rota - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Rota-2310"|S1476|en:"Viking Rota - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P5910|"07002270"|S854|"https://www.cruisemapper.com/ships/Viking-Rota-2310"|S1476|en:"Viking Rota - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P587|"269057220"|S854|"https://www.vesselfinder.com/vessels/details/269057220"|S1476|en:"VIKING ROTA (MMSI 269057220) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
+LAST|P2317|"HE7220"|S854|"https://www.vesselfinder.com/vessels/details/269057220"|S1476|en:"VIKING ROTA (MMSI 269057220) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Haki"
 LAST|Len|"Viking Haki"
@@ -1408,6 +1498,8 @@ LAST|P127|Q24249643|S854|"https://ir.viking.com/news-events/press-releases/detai
 LAST|P2043|135U11573|S854|"https://www.cruisemapper.com/ships/Viking-Haki-2309"|S1476|en:"Viking Haki - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Haki-2309"|S1476|en:"Viking Haki - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Haki-2309"|S1476|en:"Viking Haki - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P587|"269057218"|S854|"https://www.vesselfinder.com/vessels/details/269057218"|S1476|en:"VIKING HAKI (MMSI 269057218) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
+LAST|P2317|"HE7218"|S854|"https://www.vesselfinder.com/vessels/details/269057218"|S1476|en:"VIKING HAKI (MMSI 269057218) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Halogi"
 LAST|Len|"Viking Halogi"
@@ -1420,6 +1512,8 @@ LAST|P289|Q15852874|S854|"https://ir.viking.com/news-events/press-releases/detai
 LAST|P127|Q24249643|S854|"https://ir.viking.com/news-events/press-releases/detail/254/viking-takes-delivery-of-newest-river-ship-in-europe"|S1476|en:"Viking Takes Delivery of Newest River Ship in Europe"|S577|+2026-11-18T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 LAST|P2043|135U11573|S854|"https://www.cruisemapper.com/ships/Viking-Halogi-1466"|S1476|en:"Viking Halogi - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Halogi-1466"|S1476|en:"Viking Halogi - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P587|"269057228"|S854|"https://www.vesselfinder.com/vessels/details/269057228"|S1476|en:"VIKING HALOGI (MMSI 269057228) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
+LAST|P2317|"HE7228"|S854|"https://www.vesselfinder.com/vessels/details/269057228"|S1476|en:"VIKING HALOGI (MMSI 269057228) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Sjofn"
 LAST|Len|"Viking Sjofn"
@@ -1436,6 +1530,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Sjofn-2311"|S1
 LAST|P5910|"07002273"|S854|"https://www.cruisemapper.com/ships/Viking-Sjofn-2311"|S1476|en:"Viking Sjofn - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057229"|S854|"https://www.cruisemapper.com/ships/Viking-Sjofn-2311"|S1476|en:"Viking Sjofn - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Sjofn-2311"|S1476|en:"Viking Sjofn - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7229"|S854|"https://www.vesselfinder.com/vessels/details/269057229"|S1476|en:"VIKING SJOFN (MMSI 269057229) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Fjolvar"
 LAST|Len|"Viking Fjolvar"
@@ -1451,6 +1546,7 @@ LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Fjolvar-2308"|
 LAST|P5910|"07002269"|S854|"https://www.cruisemapper.com/ships/Viking-Fjolvar-2308"|S1476|en:"Viking Fjolvar - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"269057192"|S854|"https://www.cruisemapper.com/ships/Viking-Fjolvar-2308"|S1476|en:"Viking Fjolvar - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Fjolvar-2308"|S1476|en:"Viking Fjolvar - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"HE7192"|S854|"https://www.vesselfinder.com/vessels/details/269057192"|S1476|en:"VIKING FJOLVAR (MMSI 269057192) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Libra"
 LAST|Len|"Viking Libra"
@@ -1468,3 +1564,4 @@ LAST|P2261|31U11573|S854|"https://www.cruisemapper.com/ships/Viking-Libra-2261"|
 LAST|P1093|54300|S854|"https://www.cruisemapper.com/ships/Viking-Libra-2261"|S1476|en:"Viking Libra - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P176|Q1327429|S854|"https://www.cruisemapper.com/ships/Viking-Libra-2261"|S1476|en:"Viking Libra - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P587|"257434240"|S854|"https://www.cruisemapper.com/ships/Viking-Libra-2261"|S1476|en:"Viking Libra - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+LAST|P2317|"LAWW8"|S854|"https://www.vesselfinder.com/vessels/details/257434240"|S1476|en:"VIKING LIBRA (MMSI 257434240) - VesselFinder"|S813|+2026-12-27T00:00:00Z/11
