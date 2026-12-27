@@ -75,6 +75,11 @@ Swedish Navy as operator. The batch removes that unreferenced statement.
 Still being built, so the batch replaces its unreferenced operator statement
 with an owner statement. Add the operator once it enters service.
 
+## Gotlands långresor (Q10513202)
+
+An article about the cruiser Gotland's long voyages, not a ship. The batch
+removes its Swedish Navy operator statement.
+
 ## Last resort: not on the active list (20 lines, at the end of the batch)
 
 These have no date anywhere I read. They are marked decommissioned, undated,
