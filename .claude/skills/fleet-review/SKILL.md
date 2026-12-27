@@ -87,6 +87,7 @@ Read [references/wikidata.md](references/wikidata.md) first. All new lines go in
 - **Operator or owner change:** end the old statement and add the new one. Chartered-out ships need the owner's operator statement ended, not just the charterer added.
 - **Renames:** change the label in every language that shows the old name, add the official name with its start date, end the previous one, and keep every old name as an alias.
 - **New items:** label, description, a class the spider accepts, IMO, operator, flag and official name, each sourced.
+- **Container capacity (TEU):** never use maximum capacity (P1083). Use carries (P3437) intermodal container (Q187956), with the TEU figure as a volume as quantity (P2234) qualifier in twenty-foot equivalent units (Q488021). `lint` rejects TEU on P1083.
 
 ## 5. Test
 

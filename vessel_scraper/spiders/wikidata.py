@@ -22,9 +22,10 @@ SELECT ?ship ?shipLabel ?entity ?imo ?opStart ?opEnd WHERE {
   {imo_filter}
   OPTIONAL { ?opStmt pq:P580 ?opStart. }
   OPTIONAL { ?opStmt pq:P582 ?opEnd. }
-  # Exclude non-vessel items: ship classes (Q559026) and fleets (Q66049437).
+  # Exclude non-vessel items: ship classes (Q559026) and fleets (Q66049437),
+  # and ships never built (abandoned entity, Q30620203).
   FILTER NOT EXISTS {
-    VALUES ?excluded { wd:Q559026 wd:Q66049437 }
+    VALUES ?excluded { wd:Q559026 wd:Q66049437 wd:Q30620203 }
     ?ship wdt:P31 ?excluded.
   }
   OPTIONAL { ?ship wdt:P458 ?imo. }
