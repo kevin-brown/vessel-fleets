@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 387
+- **No end date:** 386
 - **A date but no source:** 2
 
 Current as of 27 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -275,7 +275,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | SS Digby | [Q131303606](https://www.wikidata.org/wiki/Q131303606) | 1913 armed merchant cruiser |  |
 | SS Patuca | [Q131304771](https://www.wikidata.org/wiki/Q131304771) | 1913 reefer ship converted to armed merchant cruiser |  |
 
-### 1914 to 1945 (82)
+### 1914 to 1945 (81)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -285,7 +285,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Amarylis | [Q131405443](https://www.wikidata.org/wiki/Q131405443) | 1915 Arabis-class minesweeper |  |
 | HMS Camelia | [Q114129561](https://www.wikidata.org/wiki/Q114129561) | 1915 Azalea-class sloop |  |
 | HMS Lliy | [Q131405422](https://www.wikidata.org/wiki/Q131405422) | 1915 Acacia-class sloop-of-war |  |
-| HMS M33 | [Q3010574](https://www.wikidata.org/wiki/Q3010574) | 1915 M29-class monitor | [article](https://en.wikipedia.org/wiki/HMS_M33) |
 | HMS Mimi and HMS Toutou | [Q550478](https://www.wikidata.org/wiki/Q550478) | 1915 motor launches | [article](https://en.wikipedia.org/wiki/HMS_Mimi_and_HMS_Toutou) |
 | HMS Termagant | [Q130583076](https://www.wikidata.org/wiki/Q130583076) | 1915 Talisman-class destroyer |  |
 | HMS W3 | [Q4017597](https://www.wikidata.org/wiki/Q4017597) | 1915 W-class submarine |  |
