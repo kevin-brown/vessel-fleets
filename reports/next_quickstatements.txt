@@ -6,3 +6,6 @@ Q52377976|P137|Q3266836|S854|"https://www.kustbevakningen.se/om-oss/fartyg-flyg-
 -STATEMENT|Q52377976$5CC32582-E34C-45CA-879A-6BFDB9F757E0
 Q5636034|P793|Q7497952|P585|+2023-11-00T00:00:00Z/10|S854|"https://www.forsvarsmakten.se/aktuellt/nyheter/hms-orion-far-nytt-liv/"|S1476|sv:"HMS Orion får nytt liv"|S577|+2026-04-13T00:00:00Z/11|S813|+2026-12-27T00:00:00Z/11
 Q10515277|P137|Q1141396|S854|"https://www.navalnews.com/?p=15986"|S1476|en:"FMV Delivers 5th Upgraded Tappe-class Patrol Boat to the Swedish Navy"|S577|+2020-09-10T00:00:00Z/11|S813|+2026-12-27T00:00:00Z/11
+Q10514997|P730|+2004-12-00T00:00:00Z/10|S854|"https://www.sjohistoriska.se/utforska/fartyg-kulturmiljoer/k-markning-av-fartyg/lista-pa-k-markta-fartyg/m-20"|S1476|sv:"M 20"|S813|+2026-12-27T00:00:00Z/11
+Q10514999|P730|+2007-00-00T00:00:00Z/9|S854|"https://www.sjohistoriska.se/utforska/fartyg-kulturmiljoer/k-markning-av-fartyg/lista-pa-k-markta-fartyg/m-22"|S1476|sv:"M 22"|S813|+2026-12-27T00:00:00Z/11
+Q31357|P730|+1564-00-00T00:00:00Z/9|S854|"https://threedecks.org/index.php?display_type=show_ship&id=17056"|S1476|en:"Mars (53) 1563-1564"|S813|+2026-12-27T00:00:00Z/11

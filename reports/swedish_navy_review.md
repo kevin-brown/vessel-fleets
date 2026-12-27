@@ -13,6 +13,11 @@ Wikidata. This review does not fix that backlog.
   CSV until a recommissioning is added.
 - **HMS Ärlig**: adds the Navy as operator (FMV delivery, 2020). Its existing
   Coastal Artillery operator statement is left alone.
+- **M20 and M22**: add retirement dates (December 2004 and 2007), from
+  Sjöhistoriska museet's heritage ship pages.
+
+- **Mars (1563)**: adds retirement, 1564, from the Three Decks search list you
+  saved (sunk in action).
 
 ## Not fixed
 
@@ -31,5 +36,6 @@ Wikidata. This review does not fix that backlog.
 
 ## To help
 
-For old ships, open a few DigitaltMuseum ship records (digitaltmuseum.se, search
-"HMS <name>") and send screenshots showing when each left service.
+Save pages 6 to 20 of your Three Decks search (Swedish ships) and upload them.
+Pages 2 to 5 are ordered by the year the navy got each ship and reach 1609.
+Most of the sailing ships on the list date from about 1670 or later.
