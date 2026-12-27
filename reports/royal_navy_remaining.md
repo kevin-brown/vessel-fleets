@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 373
+- **No end date:** 371
 - **A date but no source:** 2
 
 Current as of 27 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -275,7 +275,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | SS Digby | [Q131303606](https://www.wikidata.org/wiki/Q131303606) | 1913 armed merchant cruiser |  |
 | SS Patuca | [Q131304771](https://www.wikidata.org/wiki/Q131304771) | 1913 reefer ship converted to armed merchant cruiser |  |
 
-### 1914 to 1945 (73)
+### 1914 to 1945 (71)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -292,7 +292,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | SS Coronado | [Q131304921](https://www.wikidata.org/wiki/Q131304921) | 1915 armed merchant cruiser |  |
 | HMS Andromeda | [Q131405577](https://www.wikidata.org/wiki/Q131405577) | 1917 Aubrietia-class sloop-of-war |  |
 | HMS Bicester | [Q141177853](https://www.wikidata.org/wiki/Q141177853) | 1917 Belvoir-class minesweeper |  |
-| HMS Christopher Dixon | [Q18762721](https://www.wikidata.org/wiki/Q18762721) | 1917 Mersey-class trawler |  |
 | HMS Irvine | [Q141489403](https://www.wikidata.org/wiki/Q141489403) | 1917 Aberdare-class minesweeper |  |
 | HMS Omega | [Q129168735](https://www.wikidata.org/wiki/Q129168735) | 1917 ship |  |
 | HMS Kendal | [Q141489404](https://www.wikidata.org/wiki/Q141489404) | 1918 Aberdare-class minesweeper |  |
@@ -324,7 +323,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Tyne | [Q130614807](https://www.wikidata.org/wiki/Q130614807) | 1940 Hecla-class destroyer tender |  |
 | HMS Ranonculus | [Q19933964](https://www.wikidata.org/wiki/Q19933964) | 1941 Flower-class corvette |  |
 | KNM Jeløy | [Q11861035](https://www.wikidata.org/wiki/Q11861035) | 1941 Faial-class naval trawler |  |
-| RV Sir Lancelot | [Q55630998](https://www.wikidata.org/wiki/Q55630998) | 1941 Round Table-class naval trawler | [article](https://en.wikipedia.org/wiki/RV_Sir_Lancelot) |
 | HMS Barle | [Q18913258](https://www.wikidata.org/wiki/Q18913258) | 1942 River-class frigate |  |
 | HMS Evenlode | [Q130587781](https://www.wikidata.org/wiki/Q130587781) | 1942 River-class frigate |  |
 | HMS Grenadier | [Q40890326](https://www.wikidata.org/wiki/Q40890326) | 1942 Military-class trawler | [article](https://en.wikipedia.org/wiki/HMS_Grenadier) |
