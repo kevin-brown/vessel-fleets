@@ -6,11 +6,6 @@ Links without an earlier visit are built from the name, so some may not exist.
 
 | Ship | IMO | Missing |
 |---|---|---|
-| [CMA CGM Cobalt](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996680/cma-cgm-cobalt) | 9996680 | delivery date, TEU |
-| [CMA CGM Daytona](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9976654/cma-cgm-daytona) | 9976654 | builder, TEU |
-| [CMA CGM Dignity](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9897779/cma-cgm-dignity) | 9897779 | delivery date |
-| [CMA CGM Dolomites](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9926221/cma-cgm-dolomites) | 9926221 | delivery date, builder |
-| [CMA CGM Endurance](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9951549/cma-cgm-endurance) | 9951549 | delivery date, TEU |
 | [CMA CGM Estoril](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9964297/cma-cgm-estoril) | 9964297 | builder, TEU |
 | [CMA CGM Etosha](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9926219/cma-cgm-etosha) | 9926219 | delivery date, builder |
 | [CMA CGM Excellence](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9948217/cma-cgm-excellence) | 9948217 | delivery date |
