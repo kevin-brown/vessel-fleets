@@ -1,0 +1,8 @@
+Q52377970|P137|Q3266836|S854|"https://www.kustbevakningen.se/om-oss/fartyg-flyg-och-andra-enheter/kbv-001-serien/"|S1476|sv:"Kustbevakningen – KBV 001-serien"|S813|+2026-12-27T00:00:00Z/11
+-STATEMENT|Q52377970$4F35FBE4-2ECA-4FC5-AF8C-E8EF7CBB7C0A
+Q52377975|P137|Q3266836|S854|"https://www.kustbevakningen.se/om-oss/fartyg-flyg-och-andra-enheter/kbv-001-serien/"|S1476|sv:"Kustbevakningen – KBV 001-serien"|S813|+2026-12-27T00:00:00Z/11
+-STATEMENT|Q52377975$4D79465B-7E50-410D-8FC9-B457C658A893
+Q52377976|P137|Q3266836|S854|"https://www.kustbevakningen.se/om-oss/fartyg-flyg-och-andra-enheter/kbv-001-serien/"|S1476|sv:"Kustbevakningen – KBV 001-serien"|S813|+2026-12-27T00:00:00Z/11
+-STATEMENT|Q52377976$5CC32582-E34C-45CA-879A-6BFDB9F757E0
+Q5636034|P793|Q7497952|P585|+2023-11-00T00:00:00Z/10|S854|"https://www.forsvarsmakten.se/aktuellt/nyheter/hms-orion-far-nytt-liv/"|S1476|sv:"HMS Orion får nytt liv"|S577|+2026-04-13T00:00:00Z/11|S813|+2026-12-27T00:00:00Z/11
+Q10515277|P137|Q1141396|S854|"https://www.navalnews.com/?p=15986"|S1476|en:"FMV Delivers 5th Upgraded Tappe-class Patrol Boat to the Swedish Navy"|S577|+2020-09-10T00:00:00Z/11|S813|+2026-12-27T00:00:00Z/11
