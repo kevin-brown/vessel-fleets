@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 394
+- **No end date:** 387
 - **A date but no source:** 2
 
 Current as of 27 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -214,7 +214,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Liberty | [Q131401306](https://www.wikidata.org/wiki/Q131401306) | 1850 Racer-class brig-sloop |  |
 | HMY Victoria and Albert II | [Q9001759](https://www.wikidata.org/wiki/Q9001759) | 1855 royal yacht | [article](https://en.wikipedia.org/wiki/HMY_Victoria_and_Albert_%281855%29) |
 
-### 1860 to 1913 (57)
+### 1860 to 1913 (56)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -241,7 +241,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Merlin | [Q131308252](https://www.wikidata.org/wiki/Q131308252) | 1899 naval trawler |  |
 | RMS Kildonan Castle | [Q115805525](https://www.wikidata.org/wiki/Q115805525) | 1899 liner converted to armed merchant cruiser | [article](https://en.wikipedia.org/wiki/RMS_Kildonan_Castle) |
 | HMS Alacrity | [Q131295580](https://www.wikidata.org/wiki/Q131295580) | 1900 yacht |  |
-| HMS Arpha | [Q5631416](https://www.wikidata.org/wiki/Q5631416) | 1900 ferry | [article](https://en.wikipedia.org/wiki/HMS_Arpha) |
 | HMS Kinsha | [Q131303205](https://www.wikidata.org/wiki/Q131303205) | 1900 river gunboat |  |
 | HMS Teal | [Q131303184](https://www.wikidata.org/wiki/Q131303184) | 1901 Teal-class river gunboat |  |
 | SS Carrigan Head | [Q131304846](https://www.wikidata.org/wiki/Q131304846) | 1901 steamship converted to armed merchant cruiser |  |
@@ -276,7 +275,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | SS Digby | [Q131303606](https://www.wikidata.org/wiki/Q131303606) | 1913 armed merchant cruiser |  |
 | SS Patuca | [Q131304771](https://www.wikidata.org/wiki/Q131304771) | 1913 reefer ship converted to armed merchant cruiser |  |
 
-### 1914 to 1945 (85)
+### 1914 to 1945 (82)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -292,7 +291,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS W3 | [Q4017597](https://www.wikidata.org/wiki/Q4017597) | 1915 W-class submarine |  |
 | HMS W4 | [Q4017598](https://www.wikidata.org/wiki/Q4017598) | 1915 W-class submarine |  |
 | SS Coronado | [Q131304921](https://www.wikidata.org/wiki/Q131304921) | 1915 armed merchant cruiser |  |
-| HM Coastal Motor Boat 4 | [Q16958027](https://www.wikidata.org/wiki/Q16958027) | 1916 coastal torpedo boat | [article](https://en.wikipedia.org/wiki/HM_Coastal_Motor_Boat_4) |
 | HMS Andromeda | [Q131405577](https://www.wikidata.org/wiki/Q131405577) | 1917 Aubrietia-class sloop-of-war |  |
 | HMS Bicester | [Q141177853](https://www.wikidata.org/wiki/Q141177853) | 1917 Belvoir-class minesweeper |  |
 | HMS Christopher Dixon | [Q18762721](https://www.wikidata.org/wiki/Q18762721) | 1917 Mersey-class trawler |  |
@@ -314,7 +312,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Tring | [Q141489451](https://www.wikidata.org/wiki/Q141489451) | 1918 Aberdare-class minesweeper |  |
 | HMS Tryphon | [Q11321757](https://www.wikidata.org/wiki/Q11321757) | 1918 S-class destroyer |  |
 | SS Cavendish | [Q131310157](https://www.wikidata.org/wiki/Q131310157) | 1918 merchanman converted to aircraft carrier |  |
-| HMAS St Giles | [Q5630575](https://www.wikidata.org/wiki/Q5630575) | 1919 tugboat | [article](https://en.wikipedia.org/wiki/HMAS_St_Giles) |
 | HMS Instow | [Q141489400](https://www.wikidata.org/wiki/Q141489400) | 1919 Aberdare-class minesweeper |  |
 | HMS Longford | [Q141489408](https://www.wikidata.org/wiki/Q141489408) | 1919 Aberdare-class  minesweeper |  |
 | HMS Malvern | [Q141489412](https://www.wikidata.org/wiki/Q141489412) | 1919 Aberdare-class minesweeper |  |
@@ -324,7 +321,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS St. Marys | [Q18763004](https://www.wikidata.org/wiki/Q18763004) | 1919 Town-class destroyer |  |
 | HMS Weybourne | [Q141489452](https://www.wikidata.org/wiki/Q141489452) | 1919 Aberdare-class minesweeper |  |
 | HMS Redwing | [Q106696038](https://www.wikidata.org/wiki/Q106696038) | 1933 submarine tender | [article](https://en.wikipedia.org/wiki/HMS_Redwing_%281933%29) |
-| MV Acavus | [Q6719195](https://www.wikidata.org/wiki/Q6719195) | 1934 Rapana-class merchant aircraft carrier | [article](https://en.wikipedia.org/wiki/MV_Acavus) |
 | MV Alexia | [Q11662896](https://www.wikidata.org/wiki/Q11662896) | 1934 Rapana-class merchant aircraft carrier | [article](https://en.wikipedia.org/wiki/MV_Alexia) |
 | MV Amastra | [Q6719222](https://www.wikidata.org/wiki/Q6719222) | 1934 Rapana-class merchant aircraft carrier | [article](https://en.wikipedia.org/wiki/MV_Amastra) |
 | MV Ancylus | [Q6719223](https://www.wikidata.org/wiki/Q6719223) | 1934 Rapana-class merchant aircraft carrier | [article](https://en.wikipedia.org/wiki/MV_Ancylus) |
@@ -375,7 +371,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Tenacity | [Q28935976](https://www.wikidata.org/wiki/Q28935976) | 1969 patrol vessel |  |
 | HMS Cutlass | [Q130614152](https://www.wikidata.org/wiki/Q130614152) | 1970 Scimitar-class fast training boat |  |
 
-### Year not in the description (63)
+### Year not in the description (60)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -434,9 +430,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | Nile | [Q5769648](https://www.wikidata.org/wiki/Q5769648) | cutter hired by the Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Nile) |
 | Nimrod | [Q16999052](https://www.wikidata.org/wiki/Q16999052) | cutter hired by the Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Nimrod) |
 | PS Glen Rosa | [Q7120840](https://www.wikidata.org/wiki/Q7120840) |  | [article](https://en.wikipedia.org/wiki/PS_Glen_Rosa) |
-| PS Slieve Bearnagh | [Q7120904](https://www.wikidata.org/wiki/Q7120904) | paddle steamer | [article](https://en.wikipedia.org/wiki/PS_Slieve_Bearnagh) |
-| PS Slieve Donard | [Q7120905](https://www.wikidata.org/wiki/Q7120905) |  | [article](https://en.wikipedia.org/wiki/PS_Slieve_Donard) |
-| SS Dieppe | [Q7393486](https://www.wikidata.org/wiki/Q7393486) | steam passenger ferry | [article](https://en.wikipedia.org/wiki/SS_Dieppe_%281905%29) |
 | SS Shepperton Ferry | [Q16224148](https://www.wikidata.org/wiki/Q16224148) | ship built in 1935 | [article](https://en.wikipedia.org/wiki/SS_Shepperton_Ferry) |
 | Swan | [Q5769668](https://www.wikidata.org/wiki/Q5769668) | cutter hired by Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Swan) |
 | bow section of HMS Albacore | [Q103903421](https://www.wikidata.org/wiki/Q103903421) | shipwreck off the Scottish coast |  |
