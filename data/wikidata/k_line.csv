@@ -1,0 +1,5 @@
+fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
+K Line,K Line,Nippon Highway,9205964,357892000,Panama,,,1999,,,179.15,49212,,,https://www.wikidata.org/wiki/Q11324520
+K Line,K Line,Mogamigawa,9229439,668116233,Marshall Islands,,,,,,329.95,160229,,,https://www.wikidata.org/wiki/Q11515442
+K Line,K Line,Floor,9667344,356651000,Panama,,,2013,,,199,59525,18549,,https://www.wikidata.org/wiki/Q117028591
+K Line,K Line,Corona Citrus,9851311,431407000,Japan,,,2019,,,229.9,49888,88703,,https://www.wikidata.org/wiki/Q104380166

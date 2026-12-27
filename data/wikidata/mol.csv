@@ -1,0 +1,5 @@
+fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
+Mitsui O.S.K. Lines,Mitsui O.S.K. Lines,Giant Step,8309282,,Panama,,,1985,,,300.01,98587,,,https://www.wikidata.org/wiki/Q56294543
+Mitsui O.S.K. Lines,Mitsui O.S.K. Lines,Nippon Maru,8817631,431302000,Japan,,,1990,,,166.65,21903,4840,,https://www.wikidata.org/wiki/Q11274805
+Mitsui O.S.K. Lines,Mitsui O.S.K. Lines,Wakashio,9337119,372711000,Panama,,,2007,,,299.95,101932,,,https://www.wikidata.org/wiki/Q98114907
+Mitsui O.S.K. Lines,Mitsui O.S.K. Lines,ARV Mirai Ⅱ,9990208,431723000,Japan,,,,,,128,13000,,,https://www.wikidata.org/wiki/Q135184337
