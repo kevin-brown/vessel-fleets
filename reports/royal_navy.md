@@ -15,7 +15,7 @@ Scope: ships and submarines commissioned in the Royal Navy. The Royal Fleet Auxi
 - **Iron Duke, Richmond:** year 2026. Both are reported as former ships by October 2026.
 - **Albion, Bulwark:** year 2025, from the November 2024 announcement ("by the end of March 2025") and Albion awaiting disposal in August 2026.
 - **Penzance:** year 2024, her farewell from the Clyde; formal decommissioning followed elsewhere.
-- **Sold to other navies** (Cochrane, Lynch, Marlborough, Sheffield F96, Cottesmore, Bijoy, Roebuck, Orkney): end date is "unknown value". The source dates the sale or recommissioning, not the day the ship left the Royal Navy. London is now dated 1999, her decommissioning, from a Portsmouth News list.
+- **Sales:** where only a sale date is known, the sale month is the end date (your call). Cochrane, Lynch and Bijoy have no sale month and stay "unknown value". London keeps 1999, her decommissioning.
 - **Ocean, Montrose, Sheffield D80, Antelope, Coventry:** day precision, as sourced.
 
 ## Not changed
@@ -31,9 +31,9 @@ Three more files end the remaining Royal Navy statements. No ship is in two file
 
 | File | Lines | End date | Reference |
 |---|---|---|---|
-| `royal_navy_ends_sourced.txt` | 1,214 | 39 more from the Loss List (related ship types), 32 from GlobalSecurity, 5 from Forces News, 3 from Navy General Board, 3 from a Portsmouth News list, 22 from uboat.net, 1,084 from the Royal Navy Loss List, 20 from Parkes (1922), 6 from events on the item | Loss List, Parkes with page number, or the event's own reference (not re-read) |
+| `royal_navy_ends_sourced.txt` | 1,238 | 24 sales from Loss List notes, 39 more from the Loss List (related ship types), 32 from GlobalSecurity, 5 from Forces News, 3 from Navy General Board, 3 from a Portsmouth News list, 22 from uboat.net, 1,084 from the Royal Navy Loss List, 20 from Parkes (1922), 6 from events on the item | Loss List, Parkes with page number, or the event's own reference (not re-read) |
 | `royal_navy_ends_dated.txt` | 90 | From the same kind of event | None: the event has none |
-| `royal_navy_ends_unknown.txt` | 5,881 | Unknown value | None |
+| `royal_navy_ends_unknown.txt` | 5,857 | Unknown value | None |
 
 - The last two break the project rule that every line has a reference, so `fleet.py lint` will reject them.
 - "Unknown" rests on age (nothing on the item later than 1979), or, for later and undated items, on my reading that they are not on the active list.
@@ -74,7 +74,8 @@ It gives a date of loss and a page for each ship. Of the ships already dated fro
 
 ## From GlobalSecurity and Forces News
 
-- **GlobalSecurity disposals 1982–2010 (32 ships):** unknown value with a citation. It gives sale dates, not the day each ship left the Royal Navy.
+- **GlobalSecurity disposals 1982–2010 (32 ships):** dated to the sale month. Rows left blank on the page share the date of the row above.
+- **Sold before being lost (24 ships):** dated to the sale given in the Loss List notes.
 - **Monmouth** 30 June 2021 and **Walney** 2010, from Forces News.
 - **Bristol:** left unknown. Forces News says decommissioned in 1991 in one article and about 2020 in another.
 
