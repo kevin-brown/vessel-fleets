@@ -3,6 +3,12 @@
 ## Still to do
 Merge Q83565106 into Q198957 (Disney Wonder). Both carry IMO 9126819.
 
+## Owner batch (next_quickstatements.txt, not yet run)
+- Magic, Wonder, Dream and Fantasy: owner changes from Disney Cruise Line to The Walt Disney Company. The old statements cited Wikipedia at most.
+- Wish and Treasure: references the existing owner. Source for all six: Disney's fiscal 2024 annual report.
+- Destiny and Adventure already have the right owner; that report predates their delivery, so it was not cited for them.
+- Believe keeps its owner and gets no operator until delivery. Disney Imagination belongs to Oriental Land.
+
 ## Result
 - All 8 delivered ships are on Wikidata and in the CSV, with Disney Cruise Line as operator and the Bahamas as flag. None is missing.
 - The CSV also lists Disney Believe (Q138717409), which is still under construction. It shows as "IMO 1081544". The batch took it off.
@@ -31,5 +37,4 @@ Merge Q83565106 into Q198957 (Disney Wonder). Both carry IMO 9126819.
 ## Not settled
 - No operator start for Magic (1998) or Wonder (1999): no usable source found for the delivery dates.
 - No flag start dates. Equasis history would give them; the current flag does not depend on it.
-- Owner is left as it is: "Disney Cruise Line" on four ships, "The Walt Disney Company" on the rest.
 - Disney Imagination (the Japan ship, due 2029) is to be operated by Oriental Land, so it is not in this fleet.

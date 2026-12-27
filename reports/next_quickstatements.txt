@@ -1,0 +1,10 @@
+-STATEMENT|q198949$B1C00270-EA24-4B4E-A453-E2BEEC599FFE
+Q198949|P127|Q7414|S854|"https://thewaltdisneycompany.com/app/uploads/2025/01/2024-Annual-Report.pdf"|S1476|en:"The Walt Disney Company Fiscal Year 2024 Annual Financial Report"|S813|+2026-12-27T00:00:00Z/11
+-STATEMENT|Q198957$FBC4F059-B8B1-48D4-89A8-6F88E6A79080
+Q198957|P127|Q7414|S854|"https://thewaltdisneycompany.com/app/uploads/2025/01/2024-Annual-Report.pdf"|S1476|en:"The Walt Disney Company Fiscal Year 2024 Annual Financial Report"|S813|+2026-12-27T00:00:00Z/11
+-STATEMENT|Q1228989$AE795AE6-63A1-4789-8130-CB06DBED605D
+Q1228989|P127|Q7414|S854|"https://thewaltdisneycompany.com/app/uploads/2025/01/2024-Annual-Report.pdf"|S1476|en:"The Walt Disney Company Fiscal Year 2024 Annual Financial Report"|S813|+2026-12-27T00:00:00Z/11
+-STATEMENT|Q1228992$E8D7C363-EB01-4BBF-A82D-1CB9D16EC613
+Q1228992|P127|Q7414|S854|"https://thewaltdisneycompany.com/app/uploads/2025/01/2024-Annual-Report.pdf"|S1476|en:"The Walt Disney Company Fiscal Year 2024 Annual Financial Report"|S813|+2026-12-27T00:00:00Z/11
+Q101008728|P127|Q7414|S854|"https://thewaltdisneycompany.com/app/uploads/2025/01/2024-Annual-Report.pdf"|S1476|en:"The Walt Disney Company Fiscal Year 2024 Annual Financial Report"|S813|+2026-12-27T00:00:00Z/11
+Q113935680|P127|Q7414|S854|"https://thewaltdisneycompany.com/app/uploads/2025/01/2024-Annual-Report.pdf"|S1476|en:"The Walt Disney Company Fiscal Year 2024 Annual Financial Report"|S813|+2026-12-27T00:00:00Z/11
