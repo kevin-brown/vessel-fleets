@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 1,109
+- **No end date:** 1,108
 - **A date but no source:** 3
 
 Current as of 27 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -57,11 +57,10 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Dumbarton Castle | [Q111940318](https://www.wikidata.org/wiki/Q111940318) | 1696 sixth-rate frigate | [article](https://en.wikipedia.org/wiki/HMS_Dumbarton_Castle_%281707%29) |
 | HMS Scarborough | [Q113364979](https://www.wikidata.org/wiki/Q113364979) | 1696 sixth-rate frigate of the 1719 Establishment Group | [article](https://en.wikipedia.org/wiki/HMS_Scarborough_%281696%29) |
 
-### 1700s (190)
+### 1700s (189)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
-| HMS Peregrine Galley | [Q55062654](https://www.wikidata.org/wiki/Q55062654) | 1700 sixth-rate frigate | [article](https://en.wikipedia.org/wiki/HMS_Peregrine_Galley) |
 | HMS Nightingale | [Q111947645](https://www.wikidata.org/wiki/Q111947645) | 1702 Nightingale Group sixth-rate frigate | [article](https://en.wikipedia.org/wiki/HMS_Nightingale_%281702%29) |
 | HMS Ferret | [Q131379421](https://www.wikidata.org/wiki/Q131379421) | 1704 Swift-class sloop-of-war |  |
 | HMS Squirrel | [Q111939365](https://www.wikidata.org/wiki/Q111939365) | 1704 Nightingale Group sixth-rate frigate | [article](https://en.wikipedia.org/wiki/HMS_Squirrel_%281704%29) |
