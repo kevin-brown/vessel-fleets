@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 414
+- **No end date:** 394
 - **A date but no source:** 2
 
 Current as of 27 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -26,7 +26,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Fanfan | [Q111944484](https://www.wikidata.org/wiki/Q111944484) | 1666 ketch | [article](https://en.wikipedia.org/wiki/HMS_Fanfan_%281666%29) |
 | HMS Comet | [Q130621674](https://www.wikidata.org/wiki/Q130621674) | 1695 Serpent-class bomb vessel |  |
 
-### 1700s (80)
+### 1700s (75)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -34,15 +34,12 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Trial | [Q131379439](https://www.wikidata.org/wiki/Q131379439) | 1709 Jamaica-class sloop-of-war |  |
 | HMS Ferret | [Q131379442](https://www.wikidata.org/wiki/Q131379442) | 1711 Jamaica-class sloop-of-war |  |
 | HMS Happy | [Q131379504](https://www.wikidata.org/wiki/Q131379504) | 1711 Hazard-class sloop-of-war |  |
-| HMS Speedwell | [Q130610615](https://www.wikidata.org/wiki/Q130610615) | 1716 Gibraltar Group sixth-rate frigate |  |
 | HMS Dursley Galley | [Q131375244](https://www.wikidata.org/wiki/Q131375244) | 1718 sixth-rate frigate |  |
 | HMS Lyme | [Q131375256](https://www.wikidata.org/wiki/Q131375256) | 1720 sixth-rate frigate of the 1719 Establishment Group |  |
 | HMS Spy | [Q131379608](https://www.wikidata.org/wiki/Q131379608) | 1721 Cruizer-class sloop-of-war |  |
 | HMS Shark | [Q131379636](https://www.wikidata.org/wiki/Q131379636) | 1723 Shark-class sloop-of-war |  |
 | HMS Happy | [Q131379631](https://www.wikidata.org/wiki/Q131379631) | 1725 Shark-class sloop-of-war |  |
 | HMS Drake | [Q131379656](https://www.wikidata.org/wiki/Q131379656) | 1729 Drake-class sloop-of-war |  |
-| HMS Dolphin | [Q131375542](https://www.wikidata.org/wiki/Q131375542) | 1732 sixth-rate frigate of the Modified 1719 Establishment Group |  |
-| HMS Spy | [Q131379803](https://www.wikidata.org/wiki/Q131379803) | 1732 Bonetta-class sloop-of-war |  |
 | HMS Kennington | [Q131375610](https://www.wikidata.org/wiki/Q131375610) | 1736 sixth-rate frigate of the 1733 Establishment Group |  |
 | HMS Bideford | [Q131377109](https://www.wikidata.org/wiki/Q131377109) | 1740 sixth-rate frigate of the 1733 Establishment Group |  |
 | HMS Dolphin's Prize | [Q28232253](https://www.wikidata.org/wiki/Q28232253) | 1740s brig-sloop | [article](https://en.wikipedia.org/wiki/HMS_Dolphins_Prize) |
@@ -60,7 +57,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Arundel | [Q131377562](https://www.wikidata.org/wiki/Q131377562) | 1746 sixth-rate frigate of the 1745 Establishment Group |  |
 | HMS Centaur | [Q131377518](https://www.wikidata.org/wiki/Q131377518) | 1746 sixth-rate frigate of the Modified 1741 Establishment Group |  |
 | HMS Deal Castle | [Q131377522](https://www.wikidata.org/wiki/Q131377522) | 1746 sixth-rate frigate of the Modified 1741 Establishment Group |  |
-| HMS Fortune | [Q25396870](https://www.wikidata.org/wiki/Q25396870) | 1746 corvette |  |
 | HMS Porcupine | [Q131382069](https://www.wikidata.org/wiki/Q131382069) | 1746 sloop-of-war |  |
 | HMS Boston | [Q131377587](https://www.wikidata.org/wiki/Q131377587) | 1748 sixth-rate frigate of the 1745 Establishment Group |  |
 | HMS Oxford | [Q25461268](https://www.wikidata.org/wiki/Q25461268) | 1749 third-rate ship of the line |  |
@@ -109,7 +105,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Safeguard | [Q131370264](https://www.wikidata.org/wiki/Q131370264) | 1797 gun-brig |  |
 | HMS Wrangler | [Q131370238](https://www.wikidata.org/wiki/Q131370238) | 1797 gun-brig |  |
 | HMS Swinger | [Q5634548](https://www.wikidata.org/wiki/Q5634548) | 1798 schooner | [article](https://en.wikipedia.org/wiki/HMS_Swinger_%281798%29) |
-| HMS Victor | [Q131400238](https://www.wikidata.org/wiki/Q131400238) | 1798 Snake-class ship-sloop |  |
 
 ### 1800 to 1859 (103)
 
@@ -281,7 +276,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | SS Digby | [Q131303606](https://www.wikidata.org/wiki/Q131303606) | 1913 armed merchant cruiser |  |
 | SS Patuca | [Q131304771](https://www.wikidata.org/wiki/Q131304771) | 1913 reefer ship converted to armed merchant cruiser |  |
 
-### 1914 to 1945 (99)
+### 1914 to 1945 (85)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -293,44 +288,31 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Lliy | [Q131405422](https://www.wikidata.org/wiki/Q131405422) | 1915 Acacia-class sloop-of-war |  |
 | HMS M33 | [Q3010574](https://www.wikidata.org/wiki/Q3010574) | 1915 M29-class monitor | [article](https://en.wikipedia.org/wiki/HMS_M33) |
 | HMS Mimi and HMS Toutou | [Q550478](https://www.wikidata.org/wiki/Q550478) | 1915 motor launches | [article](https://en.wikipedia.org/wiki/HMS_Mimi_and_HMS_Toutou) |
-| HMS Scarab | [Q131303228](https://www.wikidata.org/wiki/Q131303228) | 1915 Insect-class gunboat |  |
 | HMS Termagant | [Q130583076](https://www.wikidata.org/wiki/Q130583076) | 1915 Talisman-class destroyer |  |
 | HMS W3 | [Q4017597](https://www.wikidata.org/wiki/Q4017597) | 1915 W-class submarine |  |
 | HMS W4 | [Q4017598](https://www.wikidata.org/wiki/Q4017598) | 1915 W-class submarine |  |
 | SS Coronado | [Q131304921](https://www.wikidata.org/wiki/Q131304921) | 1915 armed merchant cruiser |  |
 | HM Coastal Motor Boat 4 | [Q16958027](https://www.wikidata.org/wiki/Q16958027) | 1916 coastal torpedo boat | [article](https://en.wikipedia.org/wiki/HM_Coastal_Motor_Boat_4) |
-| HMS Muskerry | [Q141177864](https://www.wikidata.org/wiki/Q141177864) | 1916 Belvoir-class minesweeper |  |
 | HMS Andromeda | [Q131405577](https://www.wikidata.org/wiki/Q131405577) | 1917 Aubrietia-class sloop-of-war |  |
-| HMS Belvoir | [Q141177852](https://www.wikidata.org/wiki/Q141177852) | 1917 Belvoir-class minesweeper |  |
 | HMS Bicester | [Q141177853](https://www.wikidata.org/wiki/Q141177853) | 1917 Belvoir-class minesweeper |  |
-| HMS Cattistock | [Q141177854](https://www.wikidata.org/wiki/Q141177854) | 1917 Belvoir-class  minesweeper |  |
 | HMS Christopher Dixon | [Q18762721](https://www.wikidata.org/wiki/Q18762721) | 1917 Mersey-class trawler |  |
-| HMS Dartmoor | [Q141177858](https://www.wikidata.org/wiki/Q141177858) | 1917 Belvoir-class minesweeper |  |
 | HMS Irvine | [Q141489403](https://www.wikidata.org/wiki/Q141489403) | 1917 Aberdare-class minesweeper |  |
 | HMS Omega | [Q129168735](https://www.wikidata.org/wiki/Q129168735) | 1917 ship |  |
-| HMS Tedworth | [Q141177870](https://www.wikidata.org/wiki/Q141177870) | 1917 Belvoir-class minesweeper |  |
-| HMS Violent | [Q18763044](https://www.wikidata.org/wiki/Q18763044) | 1917 V-class destroyer |  |
-| HMS Harrow | [Q141489425](https://www.wikidata.org/wiki/Q141489425) | 1918 Aberdare-class minesweeper |  |
-| HMS Iroquois | [Q131302938](https://www.wikidata.org/wiki/Q131302938) | 1918 survey vessel |  |
 | HMS Kendal | [Q141489404](https://www.wikidata.org/wiki/Q141489404) | 1918 Aberdare-class minesweeper |  |
-| HMS Lydd | [Q141489423](https://www.wikidata.org/wiki/Q141489423) | 1918 Aberdare-class minesweeper |  |
 | HMS Mallaig | [Q141489409](https://www.wikidata.org/wiki/Q141489409) | 1918 Aberdare-class minesweeper |  |
 | HMS Marlow | [Q141489414](https://www.wikidata.org/wiki/Q141489414) | 1918 Aberdare-class minesweeper |  |
 | HMS Mistley | [Q141489415](https://www.wikidata.org/wiki/Q141489415) | 1918 Aberdare-class minesweeper |  |
 | HMS Munlochy | [Q141489420](https://www.wikidata.org/wiki/Q141489420) | 1918 Aberdare-class minesweeper |  |
 | HMS Nailsea | [Q141489429](https://www.wikidata.org/wiki/Q141489429) | 1918 Aberdare-class minesweeper |  |
 | HMS Northolt | [Q141489434](https://www.wikidata.org/wiki/Q141489434) | 1918 Aberdare-class minesweeper |  |
-| HMS Pangbourne | [Q141489439](https://www.wikidata.org/wiki/Q141489439) | 1918 Aberdare-class minesweeper |  |
 | HMS Pontypool | [Q141489441](https://www.wikidata.org/wiki/Q141489441) | 1918 Aberdare-class minesweeper |  |
 | HMS Prestatyn | [Q141489442](https://www.wikidata.org/wiki/Q141489442) | 1918 Aberdare-class minesweeper |  |
 | HMS Sherborne | [Q141489446](https://www.wikidata.org/wiki/Q141489446) | 1918 Aberdare-class minesweeper |  |
 | HMS Sligo | [Q141489448](https://www.wikidata.org/wiki/Q141489448) | 1918 Aberdare-class minesweeper |  |
 | HMS Stafford | [Q141489449](https://www.wikidata.org/wiki/Q141489449) | 1918 Aberdare-class minesweeper |  |
-| HMS Sutton | [Q141489455](https://www.wikidata.org/wiki/Q141489455) | 1918 Aberdare-class minesweeper |  |
 | HMS Tomahawk | [Q130580054](https://www.wikidata.org/wiki/Q130580054) | 1918 S-class destroyer |  |
 | HMS Tring | [Q141489451](https://www.wikidata.org/wiki/Q141489451) | 1918 Aberdare-class minesweeper |  |
 | HMS Tryphon | [Q11321757](https://www.wikidata.org/wiki/Q11321757) | 1918 S-class destroyer |  |
-| HMS Vivien | [Q18763045](https://www.wikidata.org/wiki/Q18763045) | 1918 V-class destroyer |  |
 | SS Cavendish | [Q131310157](https://www.wikidata.org/wiki/Q131310157) | 1918 merchanman converted to aircraft carrier |  |
 | HMAS St Giles | [Q5630575](https://www.wikidata.org/wiki/Q5630575) | 1919 tugboat | [article](https://en.wikipedia.org/wiki/HMAS_St_Giles) |
 | HMS Instow | [Q141489400](https://www.wikidata.org/wiki/Q141489400) | 1919 Aberdare-class minesweeper |  |
@@ -350,7 +332,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | MV Macoma | [Q2668798](https://www.wikidata.org/wiki/Q2668798) | 1935 Rapana-class merchant aircraft carier | [article](https://en.wikipedia.org/wiki/MV_Macoma) |
 | MV Miralda | [Q6719826](https://www.wikidata.org/wiki/Q6719826) | 1936 Rapana-class merchant aircraft carrier | [article](https://en.wikipedia.org/wiki/MV_Miralda) |
 | MV Adula | [Q11662890](https://www.wikidata.org/wiki/Q11662890) | 1937 Rapana-class merchant aircraft carrier | [article](https://en.wikipedia.org/wiki/MV_Adula) |
-| HMS Clare | [Q67175017](https://www.wikidata.org/wiki/Q67175017) | 1940-1945 Royal Navy service period of the ex-USS Abel P. Upshur |  |
 | HMS Heliotrope | [Q12790655](https://www.wikidata.org/wiki/Q12790655) | 1940 Flower-class corvette |  |
 | HMS Tyne | [Q130614807](https://www.wikidata.org/wiki/Q130614807) | 1940 Hecla-class destroyer tender |  |
 | HMS Ranonculus | [Q19933964](https://www.wikidata.org/wiki/Q19933964) | 1941 Flower-class corvette |  |
@@ -385,13 +366,12 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Pegasus | [Q5633711](https://www.wikidata.org/wiki/Q5633711) | 1944 aircraft carrier, never built |  |
 | HMS Oudenarde | [Q18762953](https://www.wikidata.org/wiki/Q18762953) | 1945 Battle-class destroyer |  |
 
-### After 1945 (5)
+### After 1945 (4)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
 | HMS Blunham | [Q5631611](https://www.wikidata.org/wiki/Q5631611) | 1953 Ham-class inshore minesweeper | [article](https://en.wikipedia.org/wiki/HMS_Blunham) |
 | HMS Dubford | [Q30916367](https://www.wikidata.org/wiki/Q30916367) | 1953 Ford-class seaward defence boat |  |
-| HMS Chawton | [Q18745030](https://www.wikidata.org/wiki/Q18745030) | 1957 minesweeper |  |
 | HMS Tenacity | [Q28935976](https://www.wikidata.org/wiki/Q28935976) | 1969 patrol vessel |  |
 | HMS Cutlass | [Q130614152](https://www.wikidata.org/wiki/Q130614152) | 1970 Scimitar-class fast training boat |  |
 
