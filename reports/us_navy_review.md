@@ -2,11 +2,11 @@
 
 Scope: ships operated by the United States Navy (Q11220). Military Sealift Command and the Coast Guard are separate fleets.
 
-## Batch: `next_quickstatements.txt` (5,589 lines on 1,600 items)
+## Batch: `next_quickstatements.txt` (5,797 lines on 1,679 items)
 
 Lint: 0 errors, 0 warnings. Preview: 0 failing lines. Run the whole file, once.
 
-### 1,277 Navy operator statements ended
+### 1,359 Navy operator statements ended
 
 | Source | Items | What the date means |
 |---|---|---|
@@ -21,14 +21,15 @@ Lint: 0 errors, 0 warnings. Preview: 0 failing lines. Run the whole file, once.
 | NavSource ship pages (other amphibious ships) | 14 | Struck, transferred or sold |
 | NavSource ship pages (destroyers) | 69 | Struck, transferred, sold or lost |
 | NavSource ship pages (Old Navy steam and sail) | 77 | Sold, struck or lost |
+| NavSource ship pages (mine warfare) | 76 | Struck, transferred, sold or lost |
 | NavSource ship pages (LSTs) | 443 | First date it was struck, transferred, sold or lost |
 
 ### Other statements
 
-- **1089 start dates** on the Navy operator statement: acquisition (tables, yacht list) or commissioning (register, NavSource).
-- **879 service entry dates** and **508 retirement dates**.
-- **558 launch dates** and **444 keel dates**, as significant events. Launch years from the tables do not fill the spider's `year_built`.
-- **137 losses**, as "shipwrecking" events.
+- **1138 start dates** on the Navy operator statement: acquisition (tables, yacht list) or commissioning (register, NavSource).
+- **926 service entry dates** and **525 retirement dates**.
+- **560 launch dates** and **446 keel dates**, as significant events. Launch years from the tables do not fill the spider's `year_built`.
+- **146 losses**, as "shipwrecking" events.
 - **27 later operators** (Coast Guard, Army, Coast and Geodetic Survey and others), with an unknown end date. That they have ended is my inference.
 - **107 home ports** (current ships) and **441 builders**.
 - **Former names** added as aliases.
@@ -48,7 +49,7 @@ The LST lines cite NavSource, a volunteer-run archive, not an official record. D
 - **Fleet oilers (AO):** most ships on that index are not on the US Navy list, or their item has no hull number to match. A ship that left and came back gets one start and one end, so the gap does not show.
 
 - **Other amphibious ships:** every ship page under the amphibious index was downloaded. Most ships matched to the Navy list already had an end date in the batch.
-- `data/navsource/us_navy_ships.csv` keeps the facts from 7,563 pages, with the Wikidata item where one was matched (1,084). Unmatched rows can be matched later or used for new items.
+- `data/navsource/us_navy_ships.csv` keeps the facts from 9,348 pages, with the Wikidata item where one was matched (1,202). Unmatched rows can be matched later or used for new items.
 - **Old Navy (Civil War and earlier):** no hull numbers, so matched on name and year together. A start date is left out where the page's first commissioning is unclear.
 
 ## How the scans were read
@@ -64,7 +65,7 @@ The online register lists 237 ships in commission, and all have a Wikidata item.
 
 ## Not settled
 
-- **Still on the list:** `us_navy.csv` has 4,031 rows; this batch ends 1,277 and adds 7.
+- **Still on the list:** `us_navy.csv` has 4,031 rows; this batch ends 1,359 and adds 7.
 - **17 struck or disposed ships** in the online register have no usable date.
 - **SP/ID items left out:** 32 had no single matching row, 6 no full date, 8 were unclear.
 - **Ships' Data 1920 to 1938:** most entries have no number to match, and Navy names are reused too often to match on name alone.
