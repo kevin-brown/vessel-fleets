@@ -100,7 +100,14 @@ replica. Q122687040, the 1923 replica, stays: the navy owns and crews it.
 - M22 stays at 2007 (maritime museums' list); Högman says 2004.
 - Navypedia's ship pages returned server errors, so nothing is cited from it.
 
-## Last resort: not on the active list (10 lines, at the end of the batch)
+## Capital ships list
+
+- Skåne (1697): broken up 1768, matching your Three Decks page.
+- Lovisa Ulrika (Q113584379): not changed. Wikipedia's "Louisa Ulrika" is a
+  different, ex-East Indiaman. Three Decks has a 74-gun Drottning Lovisa Ulrika,
+  rebuilt in 1765 and captured on 4 July 1790, which looks like this item.
+
+## Last resort: not on the active list (9 lines, at the end of the batch)
 
 These have no date anywhere I read. They are marked decommissioned, undated,
 only because Wikipedia's list of active ships leaves them out. The page does not
