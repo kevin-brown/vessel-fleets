@@ -1,6 +1,0 @@
-CREATE
-LAST|Len|"ANL"
-LAST|Den|"container shipping line of the CMA CGM group"
-LAST|Aen|"ANL Container Line"
-LAST|Aen|"ANL Singapore"
-LAST|P31|Q4830453|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9926219/cma-cgm-etosha"|S1476|en:"CMA CGM Group fleet: CMA CGM Etosha"|S813|+2026-12-27T00:00:00Z/11
