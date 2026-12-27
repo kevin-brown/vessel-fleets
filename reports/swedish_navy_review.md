@@ -4,6 +4,31 @@ The CSV has 204 entries. **Most are not in service**: ships of the line, frigate
 torpedo boats and other vessels from the 1500s to the 2000s with no end date on
 Wikidata. This review does not fix that backlog.
 
+## Batch run
+
+[Batch 92865](https://qs-dev.toolforge.org/batch/92865/): 347 of 347 done. The
+re-pulled data file has 59 ships, down from 204.
+
+**Check against Wikidata: not finished.** Wikidata keeps rate-limiting it.
+
+- So far: 146 of 337 lines (100 of 212 items), all on Wikidata. The other 10
+  of the 347 lines are CREATE commands.
+- The 10 new items exist but their lines are not checked yet: Hector
+  Q143166270, Hercules Q143166271, Hermes Q143166272, Hera Q143166273, Hebe
+  Q143166275, Heros Q143166277, Tyr Q143166279, Ran Q143166281, Eir
+  Q143166282, Rödnäbba Q143166283.
+- `reports/next_quickstatements.txt` is kept until the check finishes. Do not
+  run it again.
+
+Left to look at:
+
+- Styrsö, Ran and Eir have no start date.
+- Valen (Q20380174): label "HSwMS Valen", official name "HMS Valen".
+- Four ships are marked decommissioned only because they are not on the active
+  list: Barösund, Belos (1885), Cronhielm and Draken (1541). Navypedia gave an
+  error. An archived Kustartilleriet page may date Barösund:
+  https://web.archive.org/web/20160305024800/http://kustartilleriet.gearhead.se/muldiv.html
+
 ## In the batch (`next_quickstatements.txt`)
 
 - **KBV 001, 002, 003** are Coast Guard ships. Adds the Coast Guard as operator
@@ -148,15 +173,5 @@ Delfinen and Nordkaparen (items give no year).
 
 ## Not fixed
 
-- **Old ships still listed.** I found no source I could cite for when they left
-  service. Swedish Wikipedia and Wikidata imports from it are leads only.
-  DigitaltMuseum refused automated requests and its demo API key did not work.
-- **Retired modern ships** (for example the corvettes Göteborg and Kalmar, and the
-  missile boats Halmstad and Luleå): same reason.
 - **Completeness.** I did not build a full roster of current ships. The Armed
   Forces' materiel pages no longer show per-ship text.
-
-## To help
-
-For any ship under "Sailing ships left out", open its Three Decks page and save
-it. The page may say what the list does not.
