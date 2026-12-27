@@ -568,3 +568,15 @@ Q143172073|P749|Q1023867|P580|+1998-00-00T00:00:00Z/9|S854|"https://www.cmacgm-g
 Q143076111|P137|Q143172073|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9926219/cma-cgm-etosha"|S1476|en:"CMA CGM Group fleet: CMA CGM Etosha"|S813|+2026-12-27T00:00:00Z/11
 -STATEMENT|Q83638082$bfb92df9-4e7d-8646-bf7d-747dc1c6a7b6
 Q83638082|P137|Q143172073|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436379/cma-cgm-samson"|S1476|en:"CMA CGM Group fleet: CMA CGM Samson"|S813|+2026-12-27T00:00:00Z/11
+-STATEMENT|Q143076204$7C9B6A77-8C4F-436D-99EE-D7C6662A32A0
+Q143076204|P137|Q143172073|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938406/cma-cgm-ouvea"|S1476|en:"CMA CGM Group fleet: CMA CGM Ouvea"|S813|+2026-12-27T00:00:00Z/11
+-STATEMENT|Q143076221$849C747C-F765-4EAF-A2F1-79325AC5A5F7
+Q143076221|P137|Q143172073|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938391/cma-cgm-kauri"|S1476|en:"CMA CGM Group fleet: CMA CGM Kauri"|S813|+2026-12-27T00:00:00Z/11
+REMOVE_REF_BLOCK|Q83638031|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9635652/cma-cgm-voltaire"
+Q83638031|P137|Q143172073|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9635652/cma-cgm-voltaire"|S1476|en:"CMA CGM Group fleet: CMA CGM Voltaire"|S813|+2026-12-27T00:00:00Z/11
+REMOVE_REF_BLOCK|Q104378568|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9809849/cma-cgm-fort-saint-charles"
+Q104378568|P137|Q143172073|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9809849/cma-cgm-fort-saint-charles"|S1476|en:"CMA CGM Group fleet: CMA CGM Fort Saint Charles"|S813|+2026-12-27T00:00:00Z/11
+REMOVE_REF_BLOCK|Q104378569|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9809851/cma-cgm-fort-fleur-d-epee"
+Q104378569|P137|Q143172073|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9809851/cma-cgm-fort-fleur-d-epee"|S1476|en:"CMA CGM Group fleet: CMA CGM Fort Fleur d'Epee"|S813|+2026-12-27T00:00:00Z/11
+-STATEMENT|Q52354045$19E28D67-9E55-4F04-9F6F-CD2C3A68F7AC
+Q52354045|P137|Q143172073|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9280639/cma-cgm-rossini"|S1476|en:"CMA CGM Group fleet: CMA CGM Rossini"|S813|+2026-12-27T00:00:00Z/11
