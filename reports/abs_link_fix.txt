@@ -1,2 +1,0 @@
-REMOVE_REF_BLOCK|Q143076220|P2043|254.94U11573|S854|"https://absrecord.eagle.org/#/absrecord/details"
-REMOVE_REF_BLOCK|Q143076253|P2043|272.3U11573|S854|"https://absrecord.eagle.org/#/absrecord/details"
