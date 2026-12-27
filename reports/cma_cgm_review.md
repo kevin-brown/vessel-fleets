@@ -12,17 +12,6 @@
 | beam | 2 | Class register |
 | build date | 1 | Class register; Equasis (year) |
 
-## ABS lookups (4)
-
-Open each IMO number link and send the Details page. ABS limits how fast you can look, so the ships with the most to gain are first. All of these also lack some of: length between perpendiculars, depth, keel laying and launch dates.
-
-| Ship | IMO | Missing |
-|---|---|---|
-| APL Detroit | [9632208](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9632208) | length between perpendiculars, depth, keel laying, launch |
-| CMA CGM Mercantour | [9969089](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9969089) | length between perpendiculars, depth, keel laying, launch |
-| CMA CGM Voltaire | [9635652](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9635652) | length between perpendiculars, depth, keel laying, launch |
-| CMA CGM Wisdom | [9952830](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9952830) | length between perpendiculars, depth, keel laying, launch |
-
 ## By class register
 
 Search by IMO number. A linked ship name opens its CMA CGM page, which you have not sent yet and may fill a gap. Registers do not give MMSI.
