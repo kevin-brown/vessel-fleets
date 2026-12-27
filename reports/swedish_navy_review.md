@@ -48,6 +48,15 @@ The coastal defence ships on Wikipedia's list are not in our fleet list at all.
   check for duplicates if QuickStatements or Wikidata suggests one. No IMO
   numbers: the only source for Hector's was a photo site.
 
+## Second reading of the Swedish Wikipedia pages (9 more dates, in the batch)
+
+Read in prose: Arkösund, Johan Nordenankar, M21, Castor, Karlshamn, Konung Adolf
+Fredrik, Östhammar, Jarramas 1900 and Spiggen (marked "circa").
+
+Gone from the navy but with no date, so still listed: Bredskär, Ekeskär,
+Gråskär, Grundsund, Sandhamn, Pingvinen. Sources unclear: Eugenie (1888 or
+1919), Dalarö (2003 or 2004), Belos 1885 ("early 1960s").
+
 ## Cited to Wikipedia only (10 lines, your choice)
 
 Barbara (1962), Belos 1961 (1993), Björn (1919), Sjölejonet (1959), Valen (1944),
