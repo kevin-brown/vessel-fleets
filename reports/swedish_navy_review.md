@@ -53,8 +53,8 @@ The coastal defence ships on Wikipedia's list are not in our fleet list at all.
 Read in prose: Arkösund, Johan Nordenankar, M21, Castor, Karlshamn, Konung Adolf
 Fredrik, Östhammar, Jarramas 1900 and Spiggen (marked "circa").
 
-Gone from the navy but with no date, so still listed: Bredskär, Ekeskär,
-Gråskär, Grundsund, Sandhamn, Pingvinen. Sources unclear: Eugenie (1888 or
+Gone from the navy with no date, marked decommissioned undated: Bredskär,
+Ekeskär, Gråskär, Grundsund, Sandhamn, Pingvinen. Sources unclear: Eugenie (1888 or
 1919), Dalarö (2003 or 2004), Belos 1885 ("early 1960s").
 
 ## Cited to Wikipedia only (10 lines, your choice)
