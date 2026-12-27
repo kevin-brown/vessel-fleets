@@ -2,11 +2,11 @@
 
 Scope: ships operated by the United States Navy (Q11220). Military Sealift Command and the Coast Guard are separate fleets.
 
-## Batch: `next_quickstatements.txt` (4,779 lines on 1,329 items)
+## Batch: `next_quickstatements.txt` (4,820 lines on 1,356 items)
 
 Lint: 0 errors, 0 warnings. Preview: 0 failing lines. Run the whole file, once.
 
-### 1,068 Navy operator statements ended
+### 1,093 Navy operator statements ended
 
 | Source | Items | What the date means |
 |---|---|---|
@@ -15,6 +15,7 @@ Lint: 0 errors, 0 warnings. Preview: 0 failing lines. Run the whole file, once.
 | Shipscribe SP & ID tables | 169 | Sold, returned, lost or transferred; can be after leaving commission |
 | Naval Vessel Register, 1 January 1949 | 234 | Month of loss or disposal |
 | NavSource ship pages (T-AGOS) | 10 | Struck or placed out of service |
+| NavSource ship pages (fleet oilers) | 25 | First date it was struck, transferred, returned, sold or lost |
 | Ships' Data, July 1929 | 2 | Sold (Hancock) and struck (Sylph) |
 | NavSource ship pages (LSTs) | 443 | First date it was struck, transferred, sold or lost |
 
@@ -40,6 +41,8 @@ The LST lines cite NavSource, a volunteer-run archive, not an official record. D
 
 - **T-AGOS (ocean surveillance ships):** 10 that have left are ended. No Navy start dates, as they went to Military Sealift Command on delivery. Victorious, Able, Effective, Loyal and Impeccable are MSC ships still listed under the Navy; Invincible and Prevail were reclassified and left as they are.
 
+- **Fleet oilers (AO):** most ships on that index are not on the US Navy list, or their item has no hull number to match. A ship that left and came back gets one start and one end, so the gap does not show.
+
 ## How the scans were read
 
 - The 1949 register has no text layer. I read it with OCR, matching each date digit against confidently read examples, and matched ships on hull number (and name, where the ship had one). All 23 dates checked against one page were right; the rest were not checked by eye, and only two OCR failure modes are guarded against (unreadable and disagreeing readings).
@@ -53,7 +56,7 @@ The online register lists 237 ships in commission, and all have a Wikidata item.
 
 ## Not settled
 
-- **Still on the list:** `us_navy.csv` has 4,031 rows; this batch ends 1,068 and adds 7.
+- **Still on the list:** `us_navy.csv` has 4,031 rows; this batch ends 1,093 and adds 7.
 - **17 struck or disposed ships** in the online register have no usable date.
 - **SP/ID items left out:** 32 had no single matching row, 6 no full date, 8 were unclear.
 - **Ships' Data 1920 to 1938:** most entries have no number to match, and Navy names are reused too often to match on name alone.

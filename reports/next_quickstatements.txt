@@ -4777,3 +4777,44 @@ Q7866694|P137|Q11220|P582|+1993-03-17T00:00:00Z/11|S854|"https://www.navsource.n
 Q7866694|P730|+1993-03-17T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/66/6618.htm"|S1476|en:"NavSource Online: USNS Relentless (T-AGOS-18)"|S813|+2026-12-27T00:00:00Z/11
 +Q7866694|P137|Q214700|P580|+1993-03-17T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/66/6618.htm"|S1476|en:"NavSource Online: USNS Relentless (T-AGOS-18)"|S813|+2026-12-27T00:00:00Z/11
 Q7866694|Aen|"Gordon Gunter"
+Q7872172|P137|Q11220|P580|+1920-10-25T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19005.htm"|S1476|en:"NavSource Online: USS Neches (AO-5)"|S813|+2026-12-27T00:00:00Z/11
+Q7872172|P729|+1920-10-25T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19005.htm"|S1476|en:"NavSource Online: USS Neches (AO-5)"|S813|+2026-12-27T00:00:00Z/11
+Q7872759|P137|Q11220|P580|+1921-08-25T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19006.htm"|S1476|en:"NavSource Online: USS Pecos (AO-6)"|S813|+2026-12-27T00:00:00Z/11
+Q7872759|P729|+1921-08-25T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19006.htm"|S1476|en:"NavSource Online: USS Pecos (AO-6)"|S813|+2026-12-27T00:00:00Z/11
+Q254582|P137|Q11220|P582|+1942-05-28T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19023.htm"|S1476|en:"NavSource Online: USS Neosho (AO-23)"|S813|+2026-12-27T00:00:00Z/11
+Q254582|P137|Q11220|P580|+1939-08-07T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19023.htm"|S1476|en:"NavSource Online: USS Neosho (AO-23)"|S813|+2026-12-27T00:00:00Z/11
+Q254582|P729|+1939-08-07T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19023.htm"|S1476|en:"NavSource Online: USS Neosho (AO-23)"|S813|+2026-12-27T00:00:00Z/11
+Q7872939|P137|Q11220|P582|+1971-03-24T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19024.htm"|S1476|en:"NavSource Online: USS Platte (AO-24)"|S813|+2026-12-27T00:00:00Z/11
+Q7872939|P137|Q11220|P580|+1939-12-10T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19024.htm"|S1476|en:"NavSource Online: USS Platte (AO-24)"|S813|+2026-12-27T00:00:00Z/11
+Q7872939|P729|+1939-12-10T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19024.htm"|S1476|en:"NavSource Online: USS Platte (AO-24)"|S813|+2026-12-27T00:00:00Z/11
+Q7871530|P137|Q11220|P582|+1982-11-22T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19057.htm"|S1476|en:"NavSource Online: USS Marias (AO-57)"|S813|+2026-12-27T00:00:00Z/11
+Q7871530|P137|Q11220|P580|+1944-02-12T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19057.htm"|S1476|en:"NavSource Online: USS Marias (AO-57)"|S813|+2026-12-27T00:00:00Z/11
+Q7871530|P730|+1973-10-02T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19057.htm"|S1476|en:"NavSource Online: USS Marias (AO-57)"|S813|+2026-12-27T00:00:00Z/11
+Q7871471|P137|Q11220|P582|+1973-08-14T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19058.htm"|S1476|en:"NavSource Online: USS Manatee (AO-58)"|S813|+2026-12-27T00:00:00Z/11
+Q7871471|P137|Q11220|P580|+1944-02-12T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19058.htm"|S1476|en:"NavSource Online: USS Manatee (AO-58)"|S813|+2026-12-27T00:00:00Z/11
+Q7871471|P729|+1944-02-12T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19058.htm"|S1476|en:"NavSource Online: USS Manatee (AO-58)"|S813|+2026-12-27T00:00:00Z/11
+Q7871471|P730|+1973-08-14T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19058.htm"|S1476|en:"NavSource Online: USS Manatee (AO-58)"|S813|+2026-12-27T00:00:00Z/11
+Q917560|P137|Q11220|P582|+1944-11-26T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19059.htm"|S1476|en:"NavSource Online: USS Mississinewa (AO-59)"|S813|+2026-12-27T00:00:00Z/11
+Q917560|P137|Q11220|P580|+1944-05-18T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19059.htm"|S1476|en:"NavSource Online: USS Mississinewa (AO-59)"|S813|+2026-12-27T00:00:00Z/11
+Q917560|P729|+1944-05-18T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19059.htm"|S1476|en:"NavSource Online: USS Mississinewa (AO-59)"|S813|+2026-12-27T00:00:00Z/11
+Q7874255|P137|Q11220|P582|+1958-12-29T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19093.htm"|S1476|en:"NavSource Online: USS Soubarissen (AO-93)"|S813|+2026-12-27T00:00:00Z/11
+Q7874255|P137|Q11220|P580|+1945-01-05T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19093.htm"|S1476|en:"NavSource Online: USS Soubarissen (AO-93)"|S813|+2026-12-27T00:00:00Z/11
+Q7866619|P137|Q11220|P582|+1970-09-15T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19112.htm"|S1476|en:"NavSource Online: USNS Mission Capistrano (AO-112)"|S813|+2026-12-27T00:00:00Z/11
+Q11676964|P137|Q11220|P582|+1957-10-25T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19113.htm"|S1476|en:"NavSource Online: USNS Mission Carmel (AO-113)"|S813|+2026-12-27T00:00:00Z/11
+Q7866622|P137|Q11220|P582|+1957-09-19T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19115.htm"|S1476|en:"NavSource Online: USNS Mission Dolores (AO-115)"|S813|+2026-12-27T00:00:00Z/11
+Q7866623|P137|Q11220|P582|+1959-07-16T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19116.htm"|S1476|en:"NavSource Online: USNS Mission Loreto (AO-116)"|S813|+2026-12-27T00:00:00Z/11
+Q7866626|P137|Q11220|P582|+1957-12-04T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19118.htm"|S1476|en:"NavSource Online: USNS Mission Purisima (AO-118)"|S813|+2026-12-27T00:00:00Z/11
+Q7866627|P137|Q11220|P582|+1965-01-11T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19119.htm"|S1476|en:"NavSource Online: USNS Mission San Antonio (AO-119)"|S813|+2026-12-27T00:00:00Z/11
+Q11676852|P137|Q11220|P582|+1957-10-16T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19121.htm"|S1476|en:"NavSource Online: USNS Mission San Diego (AO-121)"|S813|+2026-12-27T00:00:00Z/11
+Q7866634|P137|Q11220|P582|+1957-10-15T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19125.htm"|S1476|en:"NavSource Online: USNS Mission San Jose (AO-125)"|S813|+2026-12-27T00:00:00Z/11
+Q7866636|P137|Q11220|P582|+1957-06-24T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19127.htm"|S1476|en:"NavSource Online: USNS Mission San Luis Obispo (AO-127)"|S813|+2026-12-27T00:00:00Z/11
+Q7866643|P137|Q11220|P582|+1957-11-08T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19131.htm"|S1476|en:"NavSource Online: USNS Mission Santa Barbara (AO-131)"|S813|+2026-12-27T00:00:00Z/11
+Q7866646|P137|Q11220|P582|+1949-10-01T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19134.htm"|S1476|en:"NavSource Online: USNS Mission Santa Ynez (AO-134)"|S813|+2026-12-27T00:00:00Z/11
+Q7866674|P137|Q11220|P582|+1961-09-26T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19150.htm"|S1476|en:"NavSource Online: USNS Potomac (AO-150)"|S813|+2026-12-27T00:00:00Z/11
+Q11679495|P137|Q11220|P582|+1957-10-02T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19157.htm"|S1476|en:"NavSource Online: USNS Paoli (AO-157)"|S813|+2026-12-27T00:00:00Z/11
+Q7866483|P137|Q11220|P582|+1957-09-30T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19158.htm"|S1476|en:"NavSource Online: USNS Abiqua (AO-158)"|S813|+2026-12-27T00:00:00Z/11
+Q7866658|P137|Q11220|P582|+1957-09-27T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19163.htm"|S1476|en:"NavSource Online: USNS Parkersburg (AO-163)"|S813|+2026-12-27T00:00:00Z/11
+Q7866665|P137|Q11220|P582|+1957-09-05T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19164.htm"|S1476|en:"NavSource Online: USNS Petrolite (AO-164)"|S813|+2026-12-27T00:00:00Z/11
+Q7866492|P137|Q11220|P582|+1984-09-00T00:00:00Z/10|S854|"https://www.navsource.net/archives/09/19/19165.htm"|S1476|en:"NavSource Online: USNS American Explorer (AO-165)"|S813|+2026-12-27T00:00:00Z/11
+Q7866586|P137|Q11220|P582|+1996-06-29T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19188.htm"|S1476|en:"NavSource Online: USNS Joshua Humphreys (AO-188)"|S813|+2026-12-27T00:00:00Z/11
+Q11705927|P137|Q11220|P582|+2022-10-01T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19193.htm"|S1476|en:"NavSource Online: USNS Walter S. Diehl (AO-193)"|S813|+2026-12-27T00:00:00Z/11
