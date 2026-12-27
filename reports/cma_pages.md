@@ -8,9 +8,6 @@ The page's Operator field settles these.
 
 | Ship | IMO |
 |---|---|
-| [CMA CGM Samson](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436379/cma-cgm-samson) | 9436379 |
-| [CMA CGM Christophe Colomb](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9453559/cma-cgm-christophe-colomb) | 9453559 |
-| [CMA CGM Amerigo Vespucci](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454395/cma-cgm-amerigo-vespucci) | 9454395 |
 | [CMA CGM Corte Real](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454400/cma-cgm-corte-real) | 9454400 |
 | [CMA CGM Laperouse](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454412/cma-cgm-laperouse) | 9454412 |
 | [CMA CGM Magellan](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454424/cma-cgm-magellan) | 9454424 |
@@ -40,8 +37,6 @@ The page's Operator field settles these.
 | [CMA CGM Estelle](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729116/cma-cgm-estelle) | 9729116 |
 | [CMA CGM Jean Gabriel](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729128/cma-cgm-jean-gabriel) | 9729128 |
 | [CMA CGM Hamlet](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9763710/cma-cgm-hamlet) | 9763710 |
-| [Kuo Long](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9796509/kuo-long) | 9796509 |
-| [Kuo Lin](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9796511/kuo-lin) | 9796511 |
 | [CMA CGM Greenland](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9895006/cma-cgm-greenland) | 9895006 |
 | [CMA CGM Mermaid](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9961283/cma-cgm-mermaid) | 9961283 |
 
@@ -157,7 +152,6 @@ The page's Operator field settles these.
 | [CMA CGM Puerto Antioquia](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9275050/cma-cgm-puerto-antioquia) | 9275050 | TEU |
 | [CMA CGM Puget](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9248124/cma-cgm-puget) | 9248124 | TEU |
 | [CMA CGM Rigoletto](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9299654/cma-cgm-rigoletto) | 9299654 | TEU |
-| [CMA CGM Samson](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436379/cma-cgm-samson) | 9436379 | TEU |
 | [CMA CGM San Antonio](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9294173/cma-cgm-san-antonio) | 9294173 | TEU |
 | [CMA CGM Savannah](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9348431/cma-cgm-savannah) | 9348431 | TEU |
 | [CMA CGM Seattle](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9290098/cma-cgm-seattle) | 9290098 | TEU |
@@ -171,5 +165,3 @@ The page's Operator field settles these.
 | [CMA CGM Vila Do Conde](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9434929/cma-cgm-vila-do-conde) | 9434929 | TEU |
 | [CNC Mercury](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9760603/cnc-mercury) | 9760603 | TEU |
 | [Edison](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9463011/edison) | 9463011 | TEU |
-| [Kuo Lin](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9796511/kuo-lin) | 9796511 | TEU |
-| [Kuo Long](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9796509/kuo-long) | 9796509 | TEU |
