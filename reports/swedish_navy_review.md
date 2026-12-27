@@ -62,7 +62,15 @@ Ekeskär, Gråskär, Grundsund, Sandhamn, Pingvinen. Sources unclear: Eugenie (1
 Torpedo boats (1940-1947), Halmstad and Västerås, Delfinen and Nordkaparen,
 Gondul and Gudur, and Svärtan.
 
-## Last resort: not on the active list (37 lines, at the end of the batch)
+## Other-language pages (16 dates, in the batch)
+
+15 from Finnish Wikipedia and Hedan's surrender in 1703 from Polish Wikipedia.
+They replace 16 of the inferred lines.
+
+**Vega (Q5412056)** is the British destroyer HMS Vega (D52), wrongly given the
+Swedish Navy as operator. The batch removes that unreferenced statement.
+
+## Last resort: not on the active list (20 lines, at the end of the batch)
 
 These have no date anywhere I read. They are marked decommissioned, undated,
 only because Wikipedia's list of active ships leaves them out. The page does not
