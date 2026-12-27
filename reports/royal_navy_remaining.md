@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 345
+- **No end date:** 344
 - **A date but no source:** 2
 
 Current as of 27 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -272,7 +272,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | SS Digby | [Q131303606](https://www.wikidata.org/wiki/Q131303606) | 1913 armed merchant cruiser |  |
 | SS Patuca | [Q131304771](https://www.wikidata.org/wiki/Q131304771) | 1913 reefer ship converted to armed merchant cruiser |  |
 
-### 1914 to 1945 (48)
+### 1914 to 1945 (47)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -316,7 +316,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS St. Marys | [Q18763004](https://www.wikidata.org/wiki/Q18763004) | 1919 Town-class destroyer |  |
 | HMS Weybourne | [Q141489452](https://www.wikidata.org/wiki/Q141489452) | 1919 Aberdare-class minesweeper |  |
 | HMS Redwing | [Q106696038](https://www.wikidata.org/wiki/Q106696038) | 1933 submarine tender | [article](https://en.wikipedia.org/wiki/HMS_Redwing_%281933%29) |
-| HMS Heliotrope | [Q12790655](https://www.wikidata.org/wiki/Q12790655) | 1940 Flower-class corvette |  |
 | HMS Tyne | [Q130614807](https://www.wikidata.org/wiki/Q130614807) | 1940 Hecla-class destroyer tender |  |
 | HMS Grey Goose | [Q27910295](https://www.wikidata.org/wiki/Q27910295) | 1942 steam gun boat |  |
 | LCT 527 | [Q103902821](https://www.wikidata.org/wiki/Q103902821) | 1942 Landing Craft tank (Rocket) converted to dump ammunition |  |
