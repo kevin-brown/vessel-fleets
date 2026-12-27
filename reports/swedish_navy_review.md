@@ -91,7 +91,16 @@ Q10713281 is the 1774 original, destroyed by fire on 8 August 1921. The batch
 gives it that end date and removes its 1923 build date, which belongs to the
 replica. Q122687040, the 1923 replica, stays: the navy owns and crews it.
 
-## Last resort: not on the active list (20 lines, at the end of the batch)
+## Hans Högman and Seaforces (in the batch)
+
+- Luleå 2003, Dalarö and Sandhamn 2004.
+- Halmstad changed from 2005 (Wikipedia) to 2003 (both sites).
+- Eight patrol boats: still undated, but now cite Högman, who says the class
+  served into the 2000s and passed to the Sjövärnskåren.
+- M22 stays at 2007 (maritime museums' list); Högman says 2004.
+- Navypedia's ship pages returned server errors, so nothing is cited from it.
+
+## Last resort: not on the active list (10 lines, at the end of the batch)
 
 These have no date anywhere I read. They are marked decommissioned, undated,
 only because Wikipedia's list of active ships leaves them out. The page does not

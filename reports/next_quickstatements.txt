@@ -280,7 +280,6 @@ Q10513131|P793|Q7497952|S143|Q169514|S4656|"https://sv.wikipedia.org/w/index.php
 Q10513174|P793|Q7497952|S143|Q169514|S4656|"https://sv.wikipedia.org/w/index.php?oldid=57508820"|S813|+2026-12-27T00:00:00Z/11
 Q10513208|P793|Q7497952|S143|Q169514|S4656|"https://sv.wikipedia.org/w/index.php?oldid=57203311"|S813|+2026-12-27T00:00:00Z/11
 Q10513207|P793|Q7497952|S143|Q169514|S4656|"https://sv.wikipedia.org/w/index.php?oldid=57494749"|S813|+2026-12-27T00:00:00Z/11
-Q10515094|P793|Q7497952|S143|Q169514|S4656|"https://sv.wikipedia.org/w/index.php?oldid=59395522"|S813|+2026-12-27T00:00:00Z/11
 Q10515069|P793|Q7497952|S143|Q169514|S4656|"https://sv.wikipedia.org/w/index.php?oldid=58843463"|S813|+2026-12-27T00:00:00Z/11
 Q20379393|P730|+1947-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1360258136"|S813|+2026-12-27T00:00:00Z/11
 Q20379401|P730|+1947-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1360258136"|S813|+2026-12-27T00:00:00Z/11
@@ -295,7 +294,6 @@ Q20379986|P730|+1944-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org
 Q20380059|P730|+1947-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1360258136"|S813|+2026-12-27T00:00:00Z/11
 Q20380112|P730|+1947-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1360258136"|S813|+2026-12-27T00:00:00Z/11
 Q20380196|P730|+1941-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1360258136"|S813|+2026-12-27T00:00:00Z/11
-Q10513229|P730|+2005-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1374615005"|S813|+2026-12-27T00:00:00Z/11
 Q110586998|P730|+1998-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1374615005"|S813|+2026-12-27T00:00:00Z/11
 Q20379469|P730|+1953-02-24T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1331311983"|S813|+2026-12-27T00:00:00Z/11
 Q20379888|P730|+1953-02-24T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1331311983"|S813|+2026-12-27T00:00:00Z/11
@@ -305,21 +303,11 @@ Q81509033|P730|+2009-09-18T00:00:00Z/11|S143|Q169514|S4656|"https://sv.wikipedia
 Q10513111|P793|Q7497952|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1392368729"|S813|+2026-12-27T00:00:00Z/11
 Q10513116|P793|Q7497952|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1392368729"|S813|+2026-12-27T00:00:00Z/11
 Q10513117|P793|Q7497952|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1392368729"|S813|+2026-12-27T00:00:00Z/11
-Q10513152|P793|Q7497952|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1392368729"|S813|+2026-12-27T00:00:00Z/11
 Q10513177|P793|Q7497952|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1392368729"|S813|+2026-12-27T00:00:00Z/11
-Q10513246|P793|Q7497952|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1392368729"|S813|+2026-12-27T00:00:00Z/11
 Q10513262|P793|Q7497952|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1392368729"|S813|+2026-12-27T00:00:00Z/11
 Q10513274|P793|Q7497952|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1392368729"|S813|+2026-12-27T00:00:00Z/11
-Q10514984|P793|Q7497952|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1392368729"|S813|+2026-12-27T00:00:00Z/11
 Q10671080|P793|Q7497952|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1392368729"|S813|+2026-12-27T00:00:00Z/11
 Q113584379|P793|Q7497952|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1392368729"|S813|+2026-12-27T00:00:00Z/11
-Q14876126|P793|Q7497952|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1392368729"|S813|+2026-12-27T00:00:00Z/11
-Q14876127|P793|Q7497952|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1392368729"|S813|+2026-12-27T00:00:00Z/11
-Q14876128|P793|Q7497952|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1392368729"|S813|+2026-12-27T00:00:00Z/11
-Q14876137|P793|Q7497952|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1392368729"|S813|+2026-12-27T00:00:00Z/11
-Q14876153|P793|Q7497952|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1392368729"|S813|+2026-12-27T00:00:00Z/11
-Q14876166|P793|Q7497952|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1392368729"|S813|+2026-12-27T00:00:00Z/11
-Q14876176|P793|Q7497952|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1392368729"|S813|+2026-12-27T00:00:00Z/11
 Q18287578|P793|Q7497952|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1392368729"|S813|+2026-12-27T00:00:00Z/11
 Q19398966|P793|Q7497952|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?oldid=1392368729"|S813|+2026-12-27T00:00:00Z/11
 Q31087847|P730|+1923-10-12T00:00:00Z/11|S143|Q175482|S4656|"https://fi.wikipedia.org/w/index.php?oldid=24128784"|S813|+2026-12-27T00:00:00Z/11
@@ -345,3 +333,15 @@ Q139851349|P127|Q1141396|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?o
 -STATEMENT|Q5150611$63A292EC-E826-4FE6-886E-467681BFDE87
 Q10713281|P730|+1921-08-08T00:00:00Z/11|S143|Q169514|S4656|"https://sv.wikipedia.org/w/index.php?oldid=59759001"|S813|+2026-12-27T00:00:00Z/11
 -STATEMENT|Q10713281$DC6CAE2E-95EC-43C4-9C1F-B8BA350F6EA3
+Q10514984|P730|+2003-00-00T00:00:00Z/9|S854|"https://hhogman.se/warships-mtb-5-swe.htm"|S1476|en:"Militaria - Hans Högman"|S813|+2026-12-27T00:00:00Z/11|!S854|"https://www.seaforces.org/marint/Swedish-Navy/Patrol-Vessel/Norrkoping-class.htm"|S813|+2026-12-27T00:00:00Z/11
+Q10513152|P730|+2004-00-00T00:00:00Z/9|S854|"https://hhogman.se/warships-ptboats-6-swe.htm"|S1476|en:"Militaria - Hans Högman"|S813|+2026-12-27T00:00:00Z/11
+Q10515094|P730|+2004-00-00T00:00:00Z/9|S854|"https://hhogman.se/warships-ptboats-6-swe.htm"|S1476|en:"Militaria - Hans Högman"|S813|+2026-12-27T00:00:00Z/11
+Q10513229|P730|+2003-00-00T00:00:00Z/9|S854|"https://hhogman.se/warships-mtb-5-swe.htm"|S1476|en:"Militaria - Hans Högman"|S813|+2026-12-27T00:00:00Z/11|!S854|"https://www.seaforces.org/marint/Swedish-Navy/Patrol-Vessel/Norrkoping-class.htm"|S813|+2026-12-27T00:00:00Z/11
+Q14876126|P793|Q7497952|S854|"https://hhogman.se/warships-ptboats-6-swe.htm"|S1476|en:"Militaria - Hans Högman"|S813|+2026-12-27T00:00:00Z/11
+Q14876127|P793|Q7497952|S854|"https://hhogman.se/warships-ptboats-6-swe.htm"|S1476|en:"Militaria - Hans Högman"|S813|+2026-12-27T00:00:00Z/11
+Q14876128|P793|Q7497952|S854|"https://hhogman.se/warships-ptboats-6-swe.htm"|S1476|en:"Militaria - Hans Högman"|S813|+2026-12-27T00:00:00Z/11
+Q14876137|P793|Q7497952|S854|"https://hhogman.se/warships-ptboats-6-swe.htm"|S1476|en:"Militaria - Hans Högman"|S813|+2026-12-27T00:00:00Z/11
+Q14876153|P793|Q7497952|S854|"https://hhogman.se/warships-ptboats-6-swe.htm"|S1476|en:"Militaria - Hans Högman"|S813|+2026-12-27T00:00:00Z/11
+Q14876166|P793|Q7497952|S854|"https://hhogman.se/warships-ptboats-6-swe.htm"|S1476|en:"Militaria - Hans Högman"|S813|+2026-12-27T00:00:00Z/11
+Q14876176|P793|Q7497952|S854|"https://hhogman.se/warships-ptboats-6-swe.htm"|S1476|en:"Militaria - Hans Högman"|S813|+2026-12-27T00:00:00Z/11
+Q10513246|P793|Q7497952|S854|"https://hhogman.se/warships-ptboats-6-swe.htm"|S1476|en:"Militaria - Hans Högman"|S813|+2026-12-27T00:00:00Z/11
