@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 606
+- **No end date:** 603
 - **A date but no source:** 3
 
 Current as of 27 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -29,7 +29,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Comet | [Q130621674](https://www.wikidata.org/wiki/Q130621674) | 1695 Serpent-class bomb vessel |  |
 | HMS Dreadful | [Q130621689](https://www.wikidata.org/wiki/Q130621689) | 1695 Serpent-class bomb vessel |  |
 
-### 1700s (106)
+### 1700s (103)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -107,8 +107,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Scorpion | [Q131386893](https://www.wikidata.org/wiki/Q131386893) | 1785 Echo-class sloop-of-war |  |
 | HMS Anna Teresa | [Q18762658](https://www.wikidata.org/wiki/Q18762658) | 1790s warship |  |
 | HMS Hound | [Q129993626](https://www.wikidata.org/wiki/Q129993626) | 1790 Hound-class sloop-of-war |  |
-| HMS Tickler | [Q5634636](https://www.wikidata.org/wiki/Q5634636) | 1790s sloop-of-war | [article](https://en.wikipedia.org/wiki/HMS_Tickler_%281798%29) |
-| HMS Towzer | [Q5634667](https://www.wikidata.org/wiki/Q5634667) | 1790s gunboat | [article](https://en.wikipedia.org/wiki/HMS_Towzer) |
 | HMS Assistant | [Q1564338](https://www.wikidata.org/wiki/Q1564338) | 1791 gun-brig | [article](https://en.wikipedia.org/wiki/HMS_Assistant) |
 | London Packet | [Q16996890](https://www.wikidata.org/wiki/Q16996890) | 1791 ship hired by the Royal Navy | [article](https://en.wikipedia.org/wiki/London_Packet_%281791_ship%29) |
 | HMS Aimwell | [Q131369657](https://www.wikidata.org/wiki/Q131369657) | 1794 Conquest-class gun-brig |  |
@@ -137,7 +135,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Wrangler | [Q131370238](https://www.wikidata.org/wiki/Q131370238) | 1797 gun-brig |  |
 | HMS Lady Nelson | [Q131370274](https://www.wikidata.org/wiki/Q131370274) | 1798 gun-brig |  |
 | HMS Swinger | [Q5634548](https://www.wikidata.org/wiki/Q5634548) | 1798 schooner | [article](https://en.wikipedia.org/wiki/HMS_Swinger_%281798%29) |
-| HMS Teazer | [Q5634579](https://www.wikidata.org/wiki/Q5634579) | 1798 schooner | [article](https://en.wikipedia.org/wiki/HMS_Teazer_%281798%29) |
 | HMS Victor | [Q131400238](https://www.wikidata.org/wiki/Q131400238) | 1798 Snake-class ship-sloop |  |
 
 ### 1800 to 1859 (127)
