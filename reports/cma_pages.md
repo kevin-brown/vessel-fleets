@@ -8,12 +8,6 @@ The page's Operator field settles these.
 
 | Ship | IMO |
 |---|---|
-| [CMA CGM Elbe](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9674529/cma-cgm-elbe) | 9674529 |
-| [CMA CGM Kerguelen](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9702132/cma-cgm-kerguelen) | 9702132 |
-| [CMA CGM Georg Forster](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9702144/cma-cgm-georg-forster) | 9702144 |
-| [CMA CGM Bougainville](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9702156/cma-cgm-bougainville) | 9702156 |
-| [CMA CGM Zheng He](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9706906/cma-cgm-zheng-he) | 9706906 |
-| [CMA CGM Marseille](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9709207/cma-cgm-marseille) | 9709207 |
 | [CMA CGM Carl Antoine](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729087/cma-cgm-carl-antoine) | 9729087 |
 | [CMA CGM Jacques Joseph](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729104/cma-cgm-jacques-joseph) | 9729104 |
 | [CMA CGM Estelle](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729116/cma-cgm-estelle) | 9729116 |
@@ -58,7 +52,6 @@ The page's Operator field settles these.
 | [CMA CGM Aristote](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9360154/cma-cgm-aristote) | 9360154 | TEU |
 | [CMA CGM Asini](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9224518/cma-cgm-asini) | 9224518 | TEU |
 | [CMA CGM Balboa](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9344655/cma-cgm-balboa) | 9344655 | TEU |
-| [CMA CGM Bougainville](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9702156/cma-cgm-bougainville) | 9702156 | TEU |
 | [CMA CGM Butterfly](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9365790/cma-cgm-butterfly) | 9365790 | TEU |
 | [CMA CGM Caimep](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9431757/cma-cgm-caimep) | 9431757 | TEU |
 | [CMA CGM Callao](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9395068/cma-cgm-callao) | 9395068 | TEU |
