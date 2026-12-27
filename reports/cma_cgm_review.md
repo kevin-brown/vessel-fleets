@@ -12,6 +12,41 @@
 | beam | 2 | Class register |
 | build date | 1 | Class register; Equasis (year) |
 
+## ABS lookups (28)
+
+Search each IMO number in [ABS Record](https://absrecord.eagle.org/#/absrecord/details) and send the Details page. ABS limits how fast you can look, so the ships with the most to gain are first. All of these also lack some of: length between perpendiculars, depth, keel laying and launch dates.
+
+| Ship | IMO | Missing |
+|---|---|---|
+| CMA CGM Phoenix | 9597501 | home port, length between perpendiculars, depth, keel laying, launch |
+| APL Boston | 9597496 | length between perpendiculars, depth, keel laying, launch |
+| APL Columbus | 9597525 | length between perpendiculars, depth, keel laying, launch |
+| APL Detroit | 9632208 | length between perpendiculars, depth, keel laying, launch |
+| APL Miami | 9597549 | length between perpendiculars, depth, keel laying, launch |
+| APL New York | 9597484 | length between perpendiculars, depth, keel laying, launch |
+| APL Saipan | 9239850 | length between perpendiculars, depth, keel laying, launch |
+| APL Savannah | 9597513 | length between perpendiculars, depth, keel laying, launch |
+| APL Vancouver | 9597472 | length between perpendiculars, depth, keel laying, launch |
+| CMA CGM Amazon | 9706308 | length between perpendiculars, depth, keel laying, launch |
+| CMA CGM Austral | 1093494 | length between perpendiculars, depth, keel laying, launch |
+| CMA CGM Barracuda | 9322475 | length between perpendiculars, depth, keel laying, launch |
+| CMA CGM Boldness | 9948243 | length between perpendiculars, depth, keel laying, launch |
+| CMA CGM Dolphin | 9322487 | length between perpendiculars, depth, keel laying, launch |
+| CMA CGM Excellence | 9948217 | length between perpendiculars, depth, keel laying, launch |
+| CMA CGM Exemplarity | 9948229 | length between perpendiculars, depth, keel laying, launch |
+| CMA CGM Fiordland | 9969106 | length between perpendiculars, depth, keel laying, launch |
+| CMA CGM Ganges | 9718117 | length between perpendiculars, depth, keel laying, launch |
+| CMA CGM Gulf Express | 9239874 | length between perpendiculars, depth, keel laying, launch |
+| CMA CGM Harmony | 9952828 | length between perpendiculars, depth, keel laying, launch |
+| CMA CGM Imagination | 9948231 | length between perpendiculars, depth, keel laying, launch |
+| CMA CGM Indian | 1093470 | length between perpendiculars, depth, keel laying, launch |
+| CMA CGM Kruger | 9969091 | length between perpendiculars, depth, keel laying, launch |
+| CMA CGM Manta Ray | 9322499 | length between perpendiculars, depth, keel laying, launch |
+| CMA CGM Mercantour | 9969089 | length between perpendiculars, depth, keel laying, launch |
+| CMA CGM Spring | 9308027 | length between perpendiculars, depth, keel laying, launch |
+| CMA CGM Voltaire | 9635652 | length between perpendiculars, depth, keel laying, launch |
+| CMA CGM Wisdom | 9952830 | length between perpendiculars, depth, keel laying, launch |
+
 ## By class register
 
 Search by IMO number. A linked ship name opens its CMA CGM page, which you have not sent yet and may fill a gap. Registers do not give MMSI.
