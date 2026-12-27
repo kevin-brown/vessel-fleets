@@ -1,1 +1,8 @@
 Q103925649|P137|Q172771|P582|+1943-02-24T00:00:00Z/11|S854|"https://www.naval-history.net/WW2BritishLosses4Amphib.htm"|S1476|en:"British vessels lost at sea in World War 2 - landing ships and craft, LSI, LST, LCT, LCG, LCV, LCVP etc"|S813|+2026-12-27T00:00:00Z/11
+Q2631516|P137|Q172771|P582|+1941-03-26T00:00:00Z/11|S854|"https://www.naval-history.net/WW2aBritishLosses03CS.htm"|S1476|en:"Royal Navy losses in World War 2 - Cruisers"|S813|+2026-12-27T00:00:00Z/11
+Q661264|P137|Q172771|P582|+1942-03-01T00:00:00Z/11|S854|"https://www.naval-history.net/WW2aBritishLosses03CS.htm"|S1476|en:"Royal Navy losses in World War 2 - Cruisers"|S813|+2026-12-27T00:00:00Z/11
+Q834608|P137|Q172771|P582|+1942-04-09T00:00:00Z/11|S854|"https://www.naval-history.net/WW2aBritishLosses04DD.htm"|S1476|en:"1945"|S813|+2026-12-27T00:00:00Z/11
+Q1564130|P137|Q172771|P582|+1942-09-23T00:00:00Z/11|S854|"https://www.naval-history.net/WW2aBritishLosses04DD.htm"|S1476|en:"1945"|S813|+2026-12-27T00:00:00Z/11
+Q1337179|P137|Q172771|P582|+1941-06-30T00:00:00Z/11|S854|"https://www.naval-history.net/WW2aBritishLosses04DD.htm"|S1476|en:"1945"|S813|+2026-12-27T00:00:00Z/11
+Q545534|P137|Q172771|P582|+1940-05-05T00:00:00Z/11|S854|"https://www.naval-history.net/WW2aBritishLosses05SS.htm"|S1476|en:"Royal Navy losses in World War 2 - Submarines"|S813|+2026-12-27T00:00:00Z/11
+Q5633679|P137|Q172771|P582|+1942-04-01T00:00:00Z/11|S854|"https://www.naval-history.net/WW2aBritishLosses05SS.htm"|S1476|en:"Royal Navy losses in World War 2 - Submarines"|S813|+2026-12-27T00:00:00Z/11
