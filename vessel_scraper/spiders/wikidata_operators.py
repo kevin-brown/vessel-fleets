@@ -488,3 +488,31 @@ class WikidataLakeCarriersSpider(WikidataOperatorSpider):
         "Q52295307",  # Cason J. Callaway, since 2023
         "Q83599506",  # Philip R. Clarke, since January 2025
     )
+
+
+class WikidataBCFerriesSpider(WikidataOperatorSpider):
+    name = "wikidata_bc_ferries"
+    default_operator = "BC Ferries"
+    default_entity_qids = ("Q795723",)
+    default_instance_of = WATERCRAFT_CLASSES  # many small ferries have no IMO number
+    default_fleet_slug = "bc_ferries"
+
+
+class WikidataAtticaGroupSpider(WikidataOperatorSpider):
+    name = "wikidata_attica_group"
+    default_operator = "Attica Group"
+    # Attica Group and its brands Blue Star Ferries, Superfast Ferries, Hellenic
+    # Seaways and ANEK Lines. Africa Morocco Link has its own spider.
+    default_entity_qids = ("Q4818342", "Q885881", "Q1758918", "Q3129859", "Q295671")
+    require_imo = True  # ferries are typed inconsistently; use the IMO number
+    default_fleet_slug = "attica_group"
+
+
+class WikidataTUICruisesSpider(WikidataOperatorSpider):
+    name = "wikidata_tui_cruises"
+    default_operator = "TUI Cruises"
+    # TUI Cruises (Mein Schiff) and Marella Cruises. Hapag-Lloyd Cruises has its
+    # own spider.
+    default_entity_qids = ("Q325780", "Q18636345")
+    require_imo = True  # keeps ships, not the shared-name list items
+    default_fleet_slug = "tui_cruises"
