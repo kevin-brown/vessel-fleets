@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 601
+- **No end date:** 595
 - **A date but no source:** 3
 
 Current as of 27 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -29,7 +29,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Comet | [Q130621674](https://www.wikidata.org/wiki/Q130621674) | 1695 Serpent-class bomb vessel |  |
 | HMS Dreadful | [Q130621689](https://www.wikidata.org/wiki/Q130621689) | 1695 Serpent-class bomb vessel |  |
 
-### 1700s (102)
+### 1700s (101)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -76,7 +76,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Hawk | [Q131381985](https://www.wikidata.org/wiki/Q131381985) | 1756 sloop-of-war |  |
 | HMS Hunter | [Q131382041](https://www.wikidata.org/wiki/Q131382041) | 1756 Hunter-class sloop-of-war |  |
 | HMS Merlin | [Q131381997](https://www.wikidata.org/wiki/Q131381997) | 1756 Bonetta-class sloop-of-war |  |
-| HMS Viper | [Q131382038](https://www.wikidata.org/wiki/Q131382038) | 1756 Hunter-class sloop-of-war |  |
 | HMS Roman Emperor | [Q131382096](https://www.wikidata.org/wiki/Q131382096) | 1757 sloop-of-war |  |
 | HMS Repulse | [Q4040207](https://www.wikidata.org/wiki/Q4040207) | 1759 ship |  |
 | HMS Senegal | [Q131382105](https://www.wikidata.org/wiki/Q131382105) | 1760 sloop-of-war |  |
@@ -136,7 +135,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Swinger | [Q5634548](https://www.wikidata.org/wiki/Q5634548) | 1798 schooner | [article](https://en.wikipedia.org/wiki/HMS_Swinger_%281798%29) |
 | HMS Victor | [Q131400238](https://www.wikidata.org/wiki/Q131400238) | 1798 Snake-class ship-sloop |  |
 
-### 1800 to 1859 (126)
+### 1800 to 1859 (125)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -210,7 +209,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Niemen | [Q108088193](https://www.wikidata.org/wiki/Q108088193) | 1820 sixth-rate frigate |  |
 | HMS Niemen | [Q130609943](https://www.wikidata.org/wiki/Q130609943) | 1820 Atholl-class corvette |  |
 | HMS Ranger | [Q130609950](https://www.wikidata.org/wiki/Q130609950) | 1820 Atholl-class corvette |  |
-| HMS Venus | [Q130600974](https://www.wikidata.org/wiki/Q130600974) | 1820 Leda-class fifth-rate frigate |  |
 | HMS Latona | [Q130600976](https://www.wikidata.org/wiki/Q130600976) | 1821 Leda-class fifth-rate frigate |  |
 | HMS Diana | [Q130600977](https://www.wikidata.org/wiki/Q130600977) | 1822 Leda-class fifth-rate frigate |  |
 | HMS Investigator | [Q5632884](https://www.wikidata.org/wiki/Q5632884) | 1823 survey vessel | [article](https://en.wikipedia.org/wiki/HMS_Investigator_%281823%29) |
@@ -348,7 +346,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | SS Digby | [Q131303606](https://www.wikidata.org/wiki/Q131303606) | 1913 armed merchant cruiser |  |
 | SS Patuca | [Q131304771](https://www.wikidata.org/wiki/Q131304771) | 1913 reefer ship converted to armed merchant cruiser |  |
 
-### 1914 to 1945 (183)
+### 1914 to 1945 (180)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -459,7 +457,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Ranonculus | [Q19933964](https://www.wikidata.org/wiki/Q19933964) | 1941 Flower-class corvette |  |
 | HMS Saxifrage | [Q12790686](https://www.wikidata.org/wiki/Q12790686) | 1941 Flower-class corvette |  |
 | HMS Starwort | [Q12790692](https://www.wikidata.org/wiki/Q12790692) | 1941 Flower-class corvette |  |
-| HMS Tamarisk | [Q24717](https://www.wikidata.org/wiki/Q24717) | 1941 Flower-class corvette | [article](https://en.wikipedia.org/wiki/HMS_Tamarisk_%28K216%29) |
 | HMSAS Protea | [Q19933970](https://www.wikidata.org/wiki/Q19933970) | 1941 Flower-class corvette |  |
 | HNLMS Van Galen | [Q4352942](https://www.wikidata.org/wiki/Q4352942) | 1941 N-class destroyer | [article](https://en.wikipedia.org/wiki/HNLMS_Van_Galen_%28G84%29) |
 | HNoMS Eglantine | [Q1448240](https://www.wikidata.org/wiki/Q1448240) | 1941 Flower-class corvette |  |
@@ -508,7 +505,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Shiel | [Q130583272](https://www.wikidata.org/wiki/Q130583272) | 1943 River-class frigate |  |
 | HMS Stormcloud | [Q21072335](https://www.wikidata.org/wiki/Q21072335) | 1943 Algerine-class minesweeper |  |
 | HMS Taff | [Q130583279](https://www.wikidata.org/wiki/Q130583279) | 1943 River-class frigate |  |
-| HMS Torridge | [Q130583298](https://www.wikidata.org/wiki/Q130583298) | 1943 River-class frigate |  |
 | HMS Towy | [Q130583308](https://www.wikidata.org/wiki/Q130583308) | 1943 River-class frigate |  |
 | HMS Usk | [Q118124675](https://www.wikidata.org/wiki/Q118124675) | 1943 River-class frigate |  |
 | HMS Windrush | [Q130583320](https://www.wikidata.org/wiki/Q130583320) | 1943 River-class frigate |  |
@@ -529,7 +525,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Romola | [Q21036796](https://www.wikidata.org/wiki/Q21036796) | 1944 Algerine-class minesweeper |  |
 | HMS Rowena | [Q21072339](https://www.wikidata.org/wiki/Q21072339) | 1944 Algerine-class minesweeper |  |
 | HMS Tanganyika | [Q123851853](https://www.wikidata.org/wiki/Q123851853) | 1944 Algerine-class minesweeper |  |
-| HMS Warrior | [Q17194068](https://www.wikidata.org/wiki/Q17194068) | 1944 Colossus-class light aircraft carrier |  |
 | HMS Fierce | [Q21072419](https://www.wikidata.org/wiki/Q21072419) | 1945 Algerine-class minesweeper |  |
 | HMS Oudenarde | [Q18762953](https://www.wikidata.org/wiki/Q18762953) | 1945 Battle-class destroyer |  |
 | HMS Pyrrhus | [Q21042220](https://www.wikidata.org/wiki/Q21042220) | 1945 Algerine-class minesweeper |  |
@@ -554,7 +549,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Cutlass | [Q130614152](https://www.wikidata.org/wiki/Q130614152) | 1970 Scimitar-class fast training boat |  |
 | LÉ Orla | [Q2091364](https://www.wikidata.org/wiki/Q2091364) | 1985 Peacock-class corvette | [article](https://en.wikipedia.org/wiki/L%C3%89_Orla) |
 
-### Year not in the description (92)
+### Year not in the description (91)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -612,7 +607,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Susanna | [Q115709375](https://www.wikidata.org/wiki/Q115709375) | shipwreck, 3.60 km from Dale |  |
 | HMS TB 37 | [Q131295451](https://www.wikidata.org/wiki/Q131295451) |  |  |
 | HMS Thistle IV | [Q115711812](https://www.wikidata.org/wiki/Q115711812) | shipwreck, 5.40 km from Llandudno |  |
-| HMS Volatile | [Q109038904](https://www.wikidata.org/wiki/Q109038904) |  |  |
 | HMS Wolf | [Q131400747](https://www.wikidata.org/wiki/Q131400747) |  |  |
 | HMS Wolf | [Q131400754](https://www.wikidata.org/wiki/Q131400754) |  |  |
 | HMS XT 4 | [Q103928092](https://www.wikidata.org/wiki/Q103928092) | X-class midget submarine |  |
