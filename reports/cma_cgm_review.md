@@ -48,13 +48,6 @@ Equasis names the class
 |---|---|---|
 | CMA CGM Lyra | 9410806 | yard no. |
 
-### DNV (1)
-
-[DNV Vessel Register](https://vesselregister.dnv.com)
-
-| Ship | IMO | Missing |
-|---|---|---|
-
 ## Builders with no Wikidata item
 
 The builder is known from Bureau Veritas. Shanghai Jiangnan Changxing Heavy Industry now has an item (Q143121481), and its ships are linked to it. The rest have no clear item.
