@@ -31,9 +31,9 @@ Three more files end the remaining Royal Navy statements. No ship is in two file
 
 | File | Lines | End date | Reference |
 |---|---|---|---|
-| `royal_navy_ends_sourced.txt` | 1,110 | 1,084 from the Royal Navy Loss List, 20 from Parkes (1922), 6 from events on the item | Loss List, Parkes with page number, or the event's own reference (not re-read) |
-| `royal_navy_ends_dated.txt` | 91 | From the same kind of event | None: the event has none |
-| `royal_navy_ends_unknown.txt` | 5,984 | Unknown value | None |
+| `royal_navy_ends_sourced.txt` | 1,132 | 22 from uboat.net, 1,084 from the Royal Navy Loss List, 20 from Parkes (1922), 6 from events on the item | Loss List, Parkes with page number, or the event's own reference (not re-read) |
+| `royal_navy_ends_dated.txt` | 90 | From the same kind of event | None: the event has none |
+| `royal_navy_ends_unknown.txt` | 5,963 | Unknown value | None |
 
 - The last two break the project rule that every line has a reference, so `fleet.py lint` will reject them.
 - "Unknown" rests on age (nothing on the item later than 1979), or, for later and undated items, on my reading that they are not on the active list.
@@ -53,6 +53,24 @@ Three more files end the remaining Royal Navy statements. No ship is in two file
 - **Held back (99):** the notes show service ended on another date, or may have (sold or paid off first, lent, written off and scrapped later, sunk as a target).
 - **Also not used:** losses whose notes mention salvage or recovery, ships matching several losses, and dates that disagree with an event on the item.
 - **Reference:** the list page, with the ship's name as given there. The list has no per-ship link that I know of.
+
+## From uboat.net (your saved page)
+
+It gives a date of loss and a page for each ship. Of the ships already dated from the Loss List, 140 agree with it exactly and 25 do not. I kept the Loss List date; these differ by more than two days:
+
+| Ship | Loss List (used) | uboat.net |
+|---|---|---|
+| HMS Salmon (Q1565307) | 1940-07-09 | 1940-07-16 |
+| HMS Thames (Q5634616) | 1940-07-23 | 1940-08-03 |
+| HMS P33 (Q5633656) | 1941-08-20 | 1941-08-00 |
+| HMS Triumph (Q1565582) | 1942-01-20 | 1942-01-09 |
+| HMS Thorn (Q1565536) | 1942-08-11 | 1942-08-07 |
+| HMS Tigris (Q1565549) | 1943-02-27 | 1943-03-10 |
+| HMS Saracen (Q1565312) | 1943-08-18 | 1943-08-14 |
+| HMS Usurper (Q5634787) | 1943-10-04 | 1943-10-00 |
+| HMS Inglefield (Q3022185) | 1944-02-18 | 1944-02-25 |
+| HMS Syrtis (Q1304106) | 1944-03-28 | 1944-03-00 |
+| HMS Sickle (Q1565360) | 1944-06-18 | 1944-06-00 |
 
 ## Question for you
 
