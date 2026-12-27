@@ -16,7 +16,7 @@ Their pages have been read; these gaps need another source.
 | Ship | IMO | Missing |
 |---|---|---|
 | CMA CGM Silverstone | 9953793 | Delivery date |
-| CMA CGM Zingaro | 9926192 | Delivery date; builder waits for the Qingdao Yangfan item |
+| CMA CGM Zingaro | 9926192 | Delivery date |
 | Mont Ventoux | 9129586 | Builder (Visentini, no Wikidata item) |
 
 ## Missing only TEU

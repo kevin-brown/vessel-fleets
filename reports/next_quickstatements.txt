@@ -1028,3 +1028,17 @@ Q143076163|P2790|33322|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/f
 Q143076163|P4519|75833U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9926192/cma-cgm-zingaro"|S1476|en:"CMA CGM Group fleet: CMA CGM Zingaro"|S813|+2026-12-27T00:00:00Z/11
 Q83632048|P2790|9275|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9129586/mont-ventoux"|S1476|en:"CMA CGM Group fleet: Mont Ventoux"|S813|+2026-12-27T00:00:00Z/11
 Q83632048|P4519|13363U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9129586/mont-ventoux"|S1476|en:"CMA CGM Group fleet: Mont Ventoux"|S813|+2026-12-27T00:00:00Z/11
+Q143079151|P176|Q143173091|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9925825/cma-cgm-masai-mara"|S1476|en:"CMA CGM Group fleet: CMA CGM Masai Mara"|S813|+2026-12-27T00:00:00Z/11
+Q136745427|P176|Q143173091|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9925837/cma-cgm-khao-sok"|S1476|en:"CMA CGM Group fleet: CMA CGM Khao Sok"|S813|+2026-12-27T00:00:00Z/11
+Q143076163|P176|Q143173091|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9926192/cma-cgm-zingaro"|S1476|en:"CMA CGM Group fleet: CMA CGM Zingaro"|S813|+2026-12-27T00:00:00Z/11
+Q143076111|P176|Q143173091|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9926219/cma-cgm-etosha"|S1476|en:"CMA CGM Group fleet: CMA CGM Etosha"|S813|+2026-12-27T00:00:00Z/11
+Q143076115|P176|Q143173091|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9926221/cma-cgm-dolomites"|S1476|en:"CMA CGM Group fleet: CMA CGM Dolomites"|S813|+2026-12-27T00:00:00Z/11
+Q143076133|P176|Q143173091|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM BAIKAL (IMO 9926207), register number 47841D"|S813|+2026-12-26T00:00:00Z/11
+Q84264160|P176|Q143173089|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729087/cma-cgm-carl-antoine"|S1476|en:"CMA CGM Group fleet: CMA CGM Carl Antoine"|S813|+2026-12-27T00:00:00Z/11
+Q84264166|P176|Q143173089|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729104/cma-cgm-jacques-joseph"|S1476|en:"CMA CGM Group fleet: CMA CGM Jacques Joseph"|S813|+2026-12-27T00:00:00Z/11
+Q84264171|P176|Q143173089|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729116/cma-cgm-estelle"|S1476|en:"CMA CGM Group fleet: CMA CGM Estelle"|S813|+2026-12-27T00:00:00Z/11
+Q84264173|P176|Q143173089|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729128/cma-cgm-jean-gabriel"|S1476|en:"CMA CGM Group fleet: CMA CGM Jean Gabriel"|S813|+2026-12-27T00:00:00Z/11
+-STATEMENT|Q84264160$f99e2fa8-4763-300d-7858-6d5a2e73fb12
+-STATEMENT|Q84264173$bd54f701-46de-496f-1f51-4ba1c794bff3
+-STATEMENT|Q84264166$CCF542B2-E73F-4A49-8008-D213179F8C0D
+-STATEMENT|Q84264171$CDC32E11-0841-4AB5-8B60-C1272DCBB84F
