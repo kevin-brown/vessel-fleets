@@ -306,12 +306,8 @@ Q111948626|P1093|30150|S854|"https://www.cruisemapper.com/ships/Viking-Octantis-
 Q115555988|P2261|24U11573|S854|"https://www.cruisemapper.com/ships/Viking-Polaris-1809"|S1476|en:"Viking Polaris - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 Q57313095|P289|Q19831448|S854|"https://ir.viking.com/sec-filings/all-sec-filings/content/0001745201-26-000007/0001745201-26-000007.pdf"|S1476|en:"Viking Holdings Ltd annual report on Form 20-F for 2025"|S577|+2026-03-03T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 Q57313095|P127|Q24249643|S854|"https://ir.viking.com/news-events/press-releases/detail/231/viking-announces-ceo-transition-and-reports-first-quarter-2026-financial-results"|S1476|en:"Viking Announces CEO Transition and Reports First Quarter 2026 Financial Results"|S577|+2026-05-14T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
-Q18622946|P8047|Q212|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/273332470"|S1476|en:"VIKING AKUN (MMSI 273332470) - VesselFinder"|S813|+2026-12-26T00:00:00Z/11
-Q18622946|P8047|Q159|S854|"https://www.vesselfinder.com/vessels/details/273332470"|S1476|en:"VIKING AKUN (MMSI 273332470) - VesselFinder"|S813|+2026-12-26T00:00:00Z/11
-Q18622946|P587|"272559000"|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/273332470"|S1476|en:"VIKING AKUN (MMSI 273332470) - VesselFinder"|S813|+2026-12-26T00:00:00Z/11
-Q18622946|P587|"273332470"|S854|"https://www.vesselfinder.com/vessels/details/273332470"|S1476|en:"VIKING AKUN (MMSI 273332470) - VesselFinder"|S813|+2026-12-26T00:00:00Z/11
-Q18622946|P2317|"UVUX"|P582|somevalue|S854|"https://www.vesselfinder.com/vessels/details/273332470"|S1476|en:"VIKING AKUN (MMSI 273332470) - VesselFinder"|S813|+2026-12-26T00:00:00Z/11
-Q18622946|P2317|"UBIK4"|S854|"https://www.vesselfinder.com/vessels/details/273332470"|S1476|en:"VIKING AKUN (MMSI 273332470) - VesselFinder"|S813|+2026-12-26T00:00:00Z/11
+Q18622946|P8047|Q212|P582|somevalue|S854|"https://www.cruisemapper.com/ships/Viking-Akun-919"|S1476|en:"Viking Akun Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
+Q18622946|P8047|Q159|S854|"https://www.cruisemapper.com/ships/Viking-Akun-919"|S1476|en:"Viking Akun Itinerary, Current Position, Ship Review - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Gyda"
 LAST|Len|"Viking Gyda"
@@ -1411,7 +1407,6 @@ LAST|P289|Q15852874|S854|"https://ir.viking.com/news-events/press-releases/detai
 LAST|P127|Q24249643|S854|"https://ir.viking.com/news-events/press-releases/detail/251/viking-takes-delivery-of-newest-river-ship-in-europe"|S1476|en:"Viking Takes Delivery of Newest River Ship in Europe"|S577|+2026-10-28T00:00:00Z/11|S813|+2026-12-26T00:00:00Z/11
 LAST|P2043|135U11573|S854|"https://www.cruisemapper.com/ships/Viking-Haki-2309"|S1476|en:"Viking Haki - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P176|Q321221|S854|"https://www.cruisemapper.com/ships/Viking-Haki-2309"|S1476|en:"Viking Haki - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
-LAST|P587|"269057220"|S854|"https://www.cruisemapper.com/ships/Viking-Haki-2309"|S1476|en:"Viking Haki - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 LAST|P532|Q78|S854|"https://www.cruisemapper.com/ships/Viking-Haki-2309"|S1476|en:"Viking Haki - CruiseMapper"|S813|+2026-12-26T00:00:00Z/11
 CREATE
 LAST|Lmul|"Viking Halogi"
