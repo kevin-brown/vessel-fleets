@@ -17,10 +17,9 @@ re-pulled data file has 59 ships, down from 204.
   Q143166270, Hercules Q143166271, Hermes Q143166272, Hera Q143166273, Hebe
   Q143166275, Heros Q143166277, Tyr Q143166279, Ran Q143166281, Eir
   Q143166282, Rödnäbba Q143166283.
-- `reports/next_quickstatements.txt` now holds only the next batch: one line
-  restoring the Navy as operator on Q10513202 (Gotlands långresor), 1935 to
-  1956, at your request. The end year keeps it off the current list. The cruiser
-  itself is Q2594353.
+- There is no batch waiting. The line restoring the Navy as operator on
+  Q10513202 (Gotlands långresor) was withdrawn while you investigate, along
+  with any change to its class (now "cruiser"). The cruiser itself is Q2594353.
 
 Left to look at:
 
@@ -105,8 +104,7 @@ with an owner statement. Add the operator once it enters service.
 ## Gotlands långresor (Q10513202)
 
 An article about the cruiser Gotland's long voyages, not a ship. The batch
-removes its Swedish Navy operator statement. The next batch restores it with
-dates.
+removes its Swedish Navy operator statement. Under discussion: see Batch run.
 
 ## Combat Boat 2010 (Q5150611)
 
