@@ -1,0 +1,13 @@
+Q139831920|P137|Q11220|P582|+1999-08-13T00:00:00Z/11|S854|"https://www.navsource.net/archives/14/5009.htm"|S1476|en:"NavSource Online: Cape Flattery (YTT-9)"|S813|+2026-12-28T00:00:00Z/11
+CREATE
+LAST|Len|"USS Battle Point"
+LAST|Den|"Cape Flattery-class torpedo trials craft"
+LAST|P31|Q324233|S854|"https://www.navsource.net/archives/14/5010.htm"|S1476|en:"NavSource Online: Battle Point (YTT-10)"|S813|+2026-12-28T00:00:00Z/11
+LAST|P289|Q19875937|S854|"https://www.navsource.net/archives/14/5010.htm"|S1476|en:"NavSource Online: Battle Point (YTT-10)"|S813|+2026-12-28T00:00:00Z/11
+LAST|P137|Q11220|P580|+1991-11-30T00:00:00Z/11|S854|"https://www.navsource.net/archives/14/5010.htm"|S1476|en:"NavSource Online: Battle Point (YTT-10)"|S813|+2026-12-28T00:00:00Z/11
+CREATE
+LAST|Len|"USS Discovery Bay"
+LAST|Den|"Cape Flattery-class torpedo trials craft"
+LAST|P31|Q324233|S854|"https://www.navsource.net/archives/14/5011.htm"|S1476|en:"NavSource Online: Discovery Bay (YTT-11)"|S813|+2026-12-28T00:00:00Z/11
+LAST|P289|Q19875937|S854|"https://www.navsource.net/archives/14/5011.htm"|S1476|en:"NavSource Online: Discovery Bay (YTT-11)"|S813|+2026-12-28T00:00:00Z/11
+LAST|P137|Q11220|P580|+1994-04-14T00:00:00Z/11|S854|"https://www.navsource.net/archives/14/5011.htm"|S1476|en:"NavSource Online: Discovery Bay (YTT-11)"|S813|+2026-12-28T00:00:00Z/11

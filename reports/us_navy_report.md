@@ -420,9 +420,9 @@ Grouped by reason. Each ship is in the first group that fits. Only ships still i
 | Royal Navy names | 12 | 3 |
 | Built before 1900, with no leaving date on record | 221 | 248 |
 | Built 1900 to 1945, with no leaving date on record | 262 | 598 |
-| Built 1946 to 1991, with no leaving date on record | 62 | 29 |
+| Built 1946 to 1991, with no leaving date on record | 61 | 29 |
 
-Total still listed: **612**. Not listed: 236 current ships in the register, 37 others from 1992 on, and 413 with no date. Eleven more ships with pending fixes are listed in their own section at the end. Some of those are probably stale too.
+Total still listed: **611**. Not listed: 236 current ships in the register, 37 others from 1992 on, and 413 with no date. Twelve more ships with pending fixes are listed in their own section at the end. Some of those are probably stale too.
 
 ### 1. The register says it is gone (2)
 
@@ -1007,7 +1007,7 @@ Pending in: `next_danfs_quickstatements.txt` (36), `next_unmatched_more_quicksta
 - [USS Summit County](https://www.wikidata.org/wiki/Q7874453): 1945
 - [USS Sweetwater County](https://www.wikidata.org/wiki/Q108207913): 1945
 
-### 6. Built 1946 to 1991, with no leaving date on record (62)
+### 6. Built 1946 to 1991, with no leaving date on record (61)
 
 Weaker: not among the register's commissioned ships, and no leaving date found. The year is the earliest on record.
 
@@ -1073,7 +1073,6 @@ Pending in: `next_danfs_quickstatements.txt` (1), `next_unmatched_more_quickstat
 - [MV Virginian](https://www.wikidata.org/wiki/Q6720175): 1983
 - [MV Capt. Steven L. Bennett](https://www.wikidata.org/wiki/Q6719355): 1984
 - [USS Leyte Gulf](https://www.wikidata.org/wiki/Q495509): 1985
-- [USS Cape Flattery](https://www.wikidata.org/wiki/Q139831920): 1989
 - [USS Hurricane](https://www.wikidata.org/wiki/Q7870312): 1991
 
 ## Ships with pending fixes
@@ -1090,4 +1089,6 @@ Ships that were in the reason groups above but now have a line in an unrun file.
 - [TS Golden Bear](https://www.wikidata.org/wiki/Q2512671): 1986. Stricken from the Navy and transferred to the Maritime Administration on 1 October 1994. The US Navy statement ends then, and MARAD is added as owner from the same day. Fix in `next_golden_bear_quickstatements.txt`.
 - [Iran Ajr](https://www.wikidata.org/wiki/Q10323640): 1978. An Iranian navy landing craft, never a US Navy ship. The US Navy statement is replaced with an Imperial Iranian Navy statement from 1978 to the seizure and scuttling on 26 September 1987. Fix in `next_chartered_and_seized_quickstatements.txt`.
 - [MV Maj. Bernard F. Fisher](https://www.wikidata.org/wiki/Q6719792): 1984. A Military Sealift Command charter from October 1999, not a US Navy ship. The US Navy statement is replaced with an MSC statement from that date. Fix in `next_chartered_and_seized_quickstatements.txt`.
+- [USS Cape Flattery](https://www.wikidata.org/wiki/Q139831920): 1989. Struck from the Navy register on 13 August 1999 and sold on 26 September 2000, per NavSource. The article cites the Naval Vessel Register, which I could not reach from here. The US Navy statement gets an end date of 13 August 1999. Fix in `next_cape_flattery_class_quickstatements.txt`.
+- Battle Point (YTT-10) and Discovery Bay (YTT-11): active Cape Flattery-class torpedo trials craft with no item in the data file. Both are created in the same file, with the US Navy from 30 November 1991 and 14 April 1994. They are not in any count above, which covers only ships already in the file.
 - [NOAAS Nancy Foster](https://www.wikidata.org/wiki/Q6954827): 1990. US Navy statement ends at the 2001 transfer, and a NOAA statement starts the same year. Fix in `next_nancy_foster_quickstatements.txt`.
