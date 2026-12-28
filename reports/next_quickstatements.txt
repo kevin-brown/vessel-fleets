@@ -238,3 +238,4 @@ Q143236371|P587|"563201800"|P585|+2026-12-28T00:00:00Z/11|S854|"https://www.vess
 Q143236371|P2317|"9V8571"|S854|"https://www.vesselfinder.com/vessels/details/9963748"|S1476|en:"VesselFinder: CNC JAWA (IMO 9963748)"|S813|+2026-12-28T00:00:00Z/11
 Q143236371|P1093|18680|S854|"https://www.vesselfinder.com/vessels/details/9963748"|S1476|en:"VesselFinder: CNC JAWA (IMO 9963748)"|S813|+2026-12-28T00:00:00Z/11
 Q143236371|P8047|Q334|S854|"https://www.vesselfinder.com/vessels/details/9963748"|S1476|en:"VesselFinder: CNC JAWA (IMO 9963748)"|S813|+2026-12-28T00:00:00Z/11
+Q143223552|P587|"413085000"|P585|+2026-12-26T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/1155462"|S1476|en:"VesselFinder: DING XIANG FU XING (IMO 1155462)"|S813|+2026-12-26T00:00:00Z/11
