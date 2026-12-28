@@ -215,9 +215,6 @@ Each needs a source for its operator.
 
 | Ship | IMO | What is known |
 |---|---|---|
-| CMA CGM Bellini | – | ITU: call sign C6TH5, MMSI 311632000, Bahamas, 10 February 2017. Not found on Equasis by name |
-| CMA CGM Berlioz | – | ITU: call sign C6CP5, MMSI 311000536, Bahamas, 6 May 2019. Not found on Equasis by name |
-| CMA CGM Lotus | – | ITU: call sign 6AJJ, MMSI 622112801, Egypt, 17 March 2025. A different ship from the newbuild of this name (IMO 1093963), which now has an item |
 | CMA CGM Lotus (newbuild) | [1093963](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1093963) | Created with no operator. Keel laid 10 November 2026; Equasis dates the name from May 2027. CMA CGM page 404s |
 
 ## On CMA CGM's fleet list, not in our data
@@ -263,7 +260,6 @@ From the part of the [fleet list](https://www.cmacgm-group.com/en/group/at-a-gla
 | KINGSTON TRADER | 864 | 1997 |
 | NICOLA | 847 | 1999 |
 | LUCKY BLESSING | 1,510 | 1998 |
-| LOTUS | 875 | 1999 |
 | BANGKOK | 1,620 | 1999 |
 | PAULINE RUSS | 303 | – |
 | SEA OF LUCK | 1,644 | 2000 |

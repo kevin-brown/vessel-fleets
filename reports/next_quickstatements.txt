@@ -50,3 +50,5 @@ Q143121605|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance
 Q143121605|P3437|Q187956|P2234|8776U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: CMA CGM Xenon"|S813|+2026-12-27T00:00:00Z/11
 Q83650478|P137|Q466438|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: APL Holland"|S813|+2026-12-27T00:00:00Z/11
 Q83650478|P3437|Q187956|P2234|5780U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: APL Holland"|S813|+2026-12-27T00:00:00Z/11
+Q117082845|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: LOTUS"|S813|+2026-12-27T00:00:00Z/11
+Q117082845|P3437|Q187956|P2234|875U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: LOTUS"|S813|+2026-12-27T00:00:00Z/11
