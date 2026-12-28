@@ -6007,3 +6007,279 @@ Q7869988|P137|Q11220|P580|+1918-04-21T00:00:00Z/11|S854|"https://www.navsource.n
 Q7869988|P729|+1918-04-21T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/173049.htm"|S1476|en:"NavSource Online: USS Hampton (ID-3049)"|S813|+2026-12-28T00:00:00Z/11
 Q7870343|P730|+1919-03-03T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/173051.htm"|S1476|en:"NavSource Online: USS Ibis (SP-3051)"|S813|+2026-12-28T00:00:00Z/11
 Q7872262|P137|Q11220|P582|+1946-01-08T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/46/46033.htm"|S1476|en:"NavSource Online: USS Newton (ID-4306)"|S813|+2026-12-28T00:00:00Z/11
+Q6122311|P137|Q11220|P582|+1922-11-22T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/03/0305.htm"|S1476|en:"NavSource Online: USS Prairie (AD-5)"|S813|+2026-12-28T00:00:00Z/11
+Q7868837|P730|+1947-11-00T00:00:00Z/10|S854|"https://www.navsource.net/archives/12/02883.htm"|S1476|en:"NavSource Online: USS Deperm (ADG-10)"|S813|+2026-12-28T00:00:00Z/11
+Q7871983|P137|Q11220|P582|+1969-12-02T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/05/0504.htm"|S1476|en:"NavSource Online: USS Mount Baker (AE-4)"|S813|+2026-12-28T00:00:00Z/11
+Q7871983|P137|Q11220|P580|+1941-05-16T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/05/0504.htm"|S1476|en:"NavSource Online: USS Mount Baker (AE-4)"|S813|+2026-12-28T00:00:00Z/11
+Q7871983|P729|+1941-05-16T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/05/0504.htm"|S1476|en:"NavSource Online: USS Mount Baker (AE-4)"|S813|+2026-12-28T00:00:00Z/11
+Q2470362|P137|Q11220|P582|+1944-12-11T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/05/0511.htm"|S1476|en:"NavSource Online: USS Mount Hood (AE-11)"|S813|+2026-12-28T00:00:00Z/11
+Q2103347|P137|Q11220|P582|+1933-07-19T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/06/0606.htm"|S1476|en:"NavSource Online: USS Rappahannock (AF-6)"|S813|+2026-12-28T00:00:00Z/11
+Q2103347|P137|Q11220|P580|+1917-12-08T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/06/0606.htm"|S1476|en:"NavSource Online: USS Rappahannock (AF-6)"|S813|+2026-12-28T00:00:00Z/11
+Q2103347|P729|+1917-12-08T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/06/0606.htm"|S1476|en:"NavSource Online: USS Rappahannock (AF-6)"|S813|+2026-12-28T00:00:00Z/11
+Q2103347|P730|+1924-12-10T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/06/0606.htm"|S1476|en:"NavSource Online: USS Rappahannock (AF-6)"|S813|+2026-12-28T00:00:00Z/11
+Q7871877|P137|Q11220|P582|+1946-04-17T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/06/0612.htm"|S1476|en:"NavSource Online: USS Mizar (AF-12)"|S813|+2026-12-28T00:00:00Z/11
+Q7871877|P137|Q11220|P580|+1941-06-14T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/06/0612.htm"|S1476|en:"NavSource Online: USS Mizar (AF-12)"|S813|+2026-12-28T00:00:00Z/11
+Q7871877|P729|+1941-06-14T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/06/0612.htm"|S1476|en:"NavSource Online: USS Mizar (AF-12)"|S813|+2026-12-28T00:00:00Z/11
+Q7871877|P730|+1946-04-01T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/06/0612.htm"|S1476|en:"NavSource Online: USS Mizar (AF-12)"|S813|+2026-12-28T00:00:00Z/11
+Q7873013|P137|Q11220|P580|+1942-05-12T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/06/0620.htm"|S1476|en:"NavSource Online: USS Pontiac (AF-20)"|S813|+2026-12-28T00:00:00Z/11
+Q7873013|P729|+1942-05-12T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/06/0620.htm"|S1476|en:"NavSource Online: USS Pontiac (AF-20)"|S813|+2026-12-28T00:00:00Z/11
+Q7871722|P137|Q11220|P582|+1958-12-00T00:00:00Z/10|S854|"https://www.navsource.net/archives/09/06/0621.htm"|S1476|en:"NavSource Online: USS Merak (AF-21)"|S813|+2026-12-28T00:00:00Z/11
+Q7871722|P137|Q11220|P580|+1942-05-08T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/06/0621.htm"|S1476|en:"NavSource Online: USS Merak (AF-21)"|S813|+2026-12-28T00:00:00Z/11
+Q7871722|P729|+1942-05-08T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/06/0621.htm"|S1476|en:"NavSource Online: USS Merak (AF-21)"|S813|+2026-12-28T00:00:00Z/11
+Q7871722|P730|+1946-06-21T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/06/0621.htm"|S1476|en:"NavSource Online: USS Merak (AF-21)"|S813|+2026-12-28T00:00:00Z/11
+Q7867408|P137|Q11220|P582|+1946-06-21T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/06/0622.htm"|S1476|en:"NavSource Online: USS Ariel (AF-22)"|S813|+2026-12-28T00:00:00Z/11
+Q7867408|P137|Q11220|P580|+1942-05-14T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/06/0622.htm"|S1476|en:"NavSource Online: USS Ariel (AF-22)"|S813|+2026-12-28T00:00:00Z/11
+Q7867408|P730|+1946-06-21T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/06/0622.htm"|S1476|en:"NavSource Online: USS Ariel (AF-22)"|S813|+2026-12-28T00:00:00Z/11
+Q7872871|P137|Q11220|P580|+1950-09-13T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/06/0654.htm"|S1476|en:"NavSource Online: USS Pictor (AF-54)"|S813|+2026-12-28T00:00:00Z/11
+Q7872871|P729|+1950-09-13T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/06/0654.htm"|S1476|en:"NavSource Online: USS Pictor (AF-54)"|S813|+2026-12-28T00:00:00Z/11
+Q7872871|P730|+1969-12-00T00:00:00Z/10|S854|"https://www.navsource.net/archives/09/06/0654.htm"|S1476|en:"NavSource Online: USS Pictor (AF-54)"|S813|+2026-12-28T00:00:00Z/11
+Q7873463|P730|+1975-06-30T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/06/0658.htm"|S1476|en:"NavSource Online: USS Rigel (AF-58)"|S813|+2026-12-28T00:00:00Z/11
+Q7874175|P137|Q11220|P582|+1965-08-01T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/06/0660.htm"|S1476|en:"NavSource Online: USS Sirius (AF-60)"|S813|+2026-12-28T00:00:00Z/11
+Q7874175|P137|Q11220|P580|+1957-01-12T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/06/0660.htm"|S1476|en:"NavSource Online: USS Sirius (AF-60)"|S813|+2026-12-28T00:00:00Z/11
+Q7874175|P729|+1957-01-12T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/06/0660.htm"|S1476|en:"NavSource Online: USS Sirius (AF-60)"|S813|+2026-12-28T00:00:00Z/11
+Q7874175|P730|+1964-05-14T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/06/0660.htm"|S1476|en:"NavSource Online: USS Sirius (AF-60)"|S813|+2026-12-28T00:00:00Z/11
+Q7868263|P137|Q11220|P582|+1946-07-03T00:00:00Z/11|S854|"https://www.navsource.net/archives/11/19195.htm"|S1476|en:"NavSource Online: USS Chauvenet (AGS-11)"|S813|+2026-12-27T00:00:00Z/11
+Q7868263|P137|Q11220|P580|+1943-03-23T00:00:00Z/11|S854|"https://www.navsource.net/archives/11/19195.htm"|S1476|en:"NavSource Online: USS Chauvenet (AGS-11)"|S813|+2026-12-27T00:00:00Z/11
+Q7868263|P729|+1943-03-23T00:00:00Z/11|S854|"https://www.navsource.net/archives/11/19195.htm"|S1476|en:"NavSource Online: USS Chauvenet (AGS-11)"|S813|+2026-12-27T00:00:00Z/11
+Q1030946|P137|Q11220|P580|+1945-05-26T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/12/1216.htm"|S1476|en:"NavSource Online: USS Repose (AH-16)"|S813|+2026-12-28T00:00:00Z/11
+Q1030946|P729|+1945-05-26T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/12/1216.htm"|S1476|en:"NavSource Online: USS Repose (AH-16)"|S813|+2026-12-28T00:00:00Z/11
+Q1030946|P730|+1970-05-00T00:00:00Z/10|S854|"https://www.navsource.net/archives/09/12/1216.htm"|S1476|en:"NavSource Online: USS Repose (AH-16)"|S813|+2026-12-28T00:00:00Z/11
+Q7867256|P137|Q11220|P582|+1943-06-22T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/13/130072.htm"|S1476|en:"NavSource Online: USS Aludra (AK-72)"|S813|+2026-12-28T00:00:00Z/11
+Q7867256|P137|Q11220|P580|+1942-12-26T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/13/130072.htm"|S1476|en:"NavSource Online: USS Aludra (AK-72)"|S813|+2026-12-28T00:00:00Z/11
+Q7867256|P793|Q906512|P585|+1943-06-22T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/13/130072.htm"|S1476|en:"NavSource Online: USS Aludra (AK-72)"|S813|+2026-12-28T00:00:00Z/11
+Q7868806|P137|Q11220|P580|+1943-01-23T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/13/130078.htm"|S1476|en:"NavSource Online: USS Deimos (AK-78)"|S813|+2026-12-28T00:00:00Z/11
+Q7868806|P729|+1943-01-23T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/13/130078.htm"|S1476|en:"NavSource Online: USS Deimos (AK-78)"|S813|+2026-12-28T00:00:00Z/11
+Q5412020|P137|Q11220|P582|+1943-11-25T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/13/130081.htm"|S1476|en:"NavSource Online: USS Europa (AK-81)"|S813|+2026-12-28T00:00:00Z/11
+Q6805435|P137|Q11220|P582|+1943-11-17T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/13/130083.htm"|S1476|en:"NavSource Online: USS Media (AK-83)"|S813|+2026-12-28T00:00:00Z/11
+Q6872186|P137|Q11220|P582|+1965-03-04T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/13/130084.htm"|S1476|en:"NavSource Online: USS Mira (AK-84)"|S813|+2026-12-28T00:00:00Z/11
+Q6966860|P137|Q11220|P582|+1944-06-09T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/13/130085.htm"|S1476|en:"NavSource Online: USS Nashira (AK-85)"|S813|+2026-12-28T00:00:00Z/11
+Q7051628|P137|Q11220|P582|+1944-06-28T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/13/130086.htm"|S1476|en:"NavSource Online: USS Norma (AK-86)"|S813|+2026-12-28T00:00:00Z/11
+Q7874042|P137|Q11220|P582|+1945-01-29T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/13/130097.htm"|S1476|en:"NavSource Online: USS Serpens (AK-97)"|S813|+2026-12-28T00:00:00Z/11
+Q7874042|P793|Q906512|P585|+1945-01-29T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/13/130097.htm"|S1476|en:"NavSource Online: USS Serpens (AK-97)"|S813|+2026-12-28T00:00:00Z/11
+Q7867478|P137|Q11220|P582|+1942-03-28T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171608.htm"|S1476|en:"NavSource Online: USS Atik (AK-101)"|S813|+2026-12-28T00:00:00Z/11
+Q7867478|P137|Q11220|P580|+1942-03-05T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171608.htm"|S1476|en:"NavSource Online: USS Atik (AK-101)"|S813|+2026-12-28T00:00:00Z/11
+Q7867478|P729|+1942-03-05T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171608.htm"|S1476|en:"NavSource Online: USS Atik (AK-101)"|S813|+2026-12-28T00:00:00Z/11
+Q7867478|P793|Q906512|P585|+1942-03-28T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171608.htm"|S1476|en:"NavSource Online: USS Atik (AK-101)"|S813|+2026-12-28T00:00:00Z/11
+Q7872993|P137|Q11220|P582|+1942-02-18T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/16/1602.htm"|S1476|en:"NavSource Online: USS Pollux (AKS-2)"|S813|+2026-12-28T00:00:00Z/11
+Q7872993|P137|Q11220|P580|+1941-05-06T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/16/1602.htm"|S1476|en:"NavSource Online: USS Pollux (AKS-2)"|S813|+2026-12-28T00:00:00Z/11
+Q7872993|P793|Q906512|P585|+1942-02-18T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/16/1602.htm"|S1476|en:"NavSource Online: USS Pollux (AKS-2)"|S813|+2026-12-28T00:00:00Z/11
+Q7872682|P137|Q11220|P582|+1962-09-19T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/18/18086.htm"|S1476|en:"NavSource Online: USS Passaconaway (AN-86)"|S813|+2026-12-28T00:00:00Z/11
+Q7872682|P137|Q11220|P580|+1945-04-27T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/18/18086.htm"|S1476|en:"NavSource Online: USS Passaconaway (AN-86)"|S813|+2026-12-28T00:00:00Z/11
+Q7872682|P729|+1945-04-27T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/18/18086.htm"|S1476|en:"NavSource Online: USS Passaconaway (AN-86)"|S813|+2026-12-28T00:00:00Z/11
+Q7872682|P730|+1947-04-01T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/18/18086.htm"|S1476|en:"NavSource Online: USS Passaconaway (AN-86)"|S813|+2026-12-28T00:00:00Z/11
+Q7872685|P137|Q11220|P582|+1962-12-01T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/18/18087.htm"|S1476|en:"NavSource Online: USS Passaic (AN-87)"|S813|+2026-12-28T00:00:00Z/11
+Q7872685|P137|Q11220|P580|+1945-03-06T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/18/18087.htm"|S1476|en:"NavSource Online: USS Passaic (AN-87)"|S813|+2026-12-28T00:00:00Z/11
+Q7872685|P729|+1945-03-06T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/18/18087.htm"|S1476|en:"NavSource Online: USS Passaic (AN-87)"|S813|+2026-12-28T00:00:00Z/11
+Q7872685|P730|+1947-05-24T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/18/18087.htm"|S1476|en:"NavSource Online: USS Passaic (AN-87)"|S813|+2026-12-28T00:00:00Z/11
+Q7870667|P137|Q11220|P580|+1915-06-05T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19001.htm"|S1476|en:"NavSource Online: USS Kanawha (AO-1)"|S813|+2026-12-27T00:00:00Z/11
+Q7870667|P729|+1915-06-05T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19001.htm"|S1476|en:"NavSource Online: USS Kanawha (AO-1)"|S813|+2026-12-27T00:00:00Z/11
+Q7872172|P137|Q11220|P582|+1942-01-23T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19005.htm"|S1476|en:"NavSource Online: USS Neches (AO-5)"|S813|+2026-12-27T00:00:00Z/11
+Q7872172|P793|Q906512|P585|+1942-01-23T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19005.htm"|S1476|en:"NavSource Online: USS Neches (AO-5)"|S813|+2026-12-27T00:00:00Z/11
+Q7872759|P137|Q11220|P582|+1942-03-01T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19006.htm"|S1476|en:"NavSource Online: USS Pecos (AO-6)"|S813|+2026-12-27T00:00:00Z/11
+Q7872759|P793|Q906512|P585|+1942-03-01T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19006.htm"|S1476|en:"NavSource Online: USS Pecos (AO-6)"|S813|+2026-12-27T00:00:00Z/11
+Q254582|P793|Q906512|P585|+1942-05-07T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19023.htm"|S1476|en:"NavSource Online: USS Neosho (AO-23)"|S813|+2026-12-27T00:00:00Z/11
+Q7869889|P137|Q11220|P580|+1941-06-19T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19032.htm"|S1476|en:"NavSource Online: USS Guadalupe (AO-32)"|S813|+2026-12-27T00:00:00Z/11
+Q7869889|P729|+1941-06-19T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19032.htm"|S1476|en:"NavSource Online: USS Guadalupe (AO-32)"|S813|+2026-12-27T00:00:00Z/11
+Q7872171|P137|Q11220|P580|+1942-09-16T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19047.htm"|S1476|en:"NavSource Online: USS Neches (AO-47)"|S813|+2026-12-27T00:00:00Z/11
+Q7872171|P729|+1942-09-16T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19047.htm"|S1476|en:"NavSource Online: USS Neches (AO-47)"|S813|+2026-12-27T00:00:00Z/11
+Q917560|P793|Q906512|P585|+1944-11-20T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19059.htm"|S1476|en:"NavSource Online: USS Mississinewa (AO-59)"|S813|+2026-12-27T00:00:00Z/11
+Q7874049|P137|Q11220|P580|+1944-07-19T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19061.htm"|S1476|en:"NavSource Online: USS Severn (AO-61)"|S813|+2026-12-27T00:00:00Z/11
+Q7874049|P729|+1944-07-19T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19061.htm"|S1476|en:"NavSource Online: USS Severn (AO-61)"|S813|+2026-12-27T00:00:00Z/11
+Q7874049|P793|Q14592615|P585|+1943-11-24T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19061.htm"|S1476|en:"NavSource Online: USS Severn (AO-61)"|S813|+2026-12-27T00:00:00Z/11
+Q16982504|P730|+1979-10-10T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19146.htm"|S1476|en:"NavSource Online: USS Kawishiwi (AO-146)"|S813|+2026-12-27T00:00:00Z/11
+Q7868266|P137|Q11220|P582|+1949-10-07T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/20/2048.htm"|S1476|en:"NavSource Online: USS Chehalis (AOG-48)"|S813|+2026-12-28T00:00:00Z/11
+Q7868266|P137|Q11220|P580|+1944-12-05T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/20/2048.htm"|S1476|en:"NavSource Online: USS Chehalis (AOG-48)"|S813|+2026-12-28T00:00:00Z/11
+Q7868266|P729|+1944-12-05T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/20/2048.htm"|S1476|en:"NavSource Online: USS Chehalis (AOG-48)"|S813|+2026-12-28T00:00:00Z/11
+Q7868266|P793|Q906512|P585|+1949-10-07T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/20/2048.htm"|S1476|en:"NavSource Online: USS Chehalis (AOG-48)"|S813|+2026-12-28T00:00:00Z/11
+Q7872900|P137|Q11220|P582|+1986-02-26T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/20/2058.htm"|S1476|en:"NavSource Online: USS Pinnebog (AOG-58)"|S813|+2026-12-28T00:00:00Z/11
+Q7872900|P730|+1949-05-02T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/20/2058.htm"|S1476|en:"NavSource Online: USS Pinnebog (AOG-58)"|S813|+2026-12-28T00:00:00Z/11
+Q7869993|P137|Q11220|P580|+1902-11-20T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/22/22003.htm"|S1476|en:"NavSource Online: USS Hancock (AP-3)"|S813|+2026-12-28T00:00:00Z/11
+Q7869993|P729|+1902-11-20T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/22/22003.htm"|S1476|en:"NavSource Online: USS Hancock (AP-3)"|S813|+2026-12-28T00:00:00Z/11
+Q7869993|P730|+1925-09-01T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/22/22003.htm"|S1476|en:"NavSource Online: USS Hancock (AP-3)"|S813|+2026-12-28T00:00:00Z/11
+Q7869691|P137|Q11220|P582|+1942-08-08T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/22/22013.htm"|S1476|en:"NavSource Online: USS George F. Elliott (AP-13)"|S813|+2026-12-28T00:00:00Z/11
+Q7869691|P137|Q11220|P580|+1918-10-21T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/22/22013.htm"|S1476|en:"NavSource Online: USS George F. Elliott (AP-13)"|S813|+2026-12-28T00:00:00Z/11
+Q7869691|P729|+1918-10-21T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/22/22013.htm"|S1476|en:"NavSource Online: USS George F. Elliott (AP-13)"|S813|+2026-12-28T00:00:00Z/11
+Q7869691|P793|Q906512|P585|+1942-08-08T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/22/22013.htm"|S1476|en:"NavSource Online: USS George F. Elliott (AP-13)"|S813|+2026-12-28T00:00:00Z/11
+Q7875217|P137|Q11220|P582|+1957-06-07T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/22/22021.htm"|S1476|en:"NavSource Online: USS Wakefield (AP-21)"|S813|+2026-12-28T00:00:00Z/11
+Q7875217|P137|Q11220|P580|+1941-06-15T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/22/22021.htm"|S1476|en:"NavSource Online: USS Wakefield (AP-21)"|S813|+2026-12-28T00:00:00Z/11
+Q7875217|P729|+1941-06-15T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/22/22021.htm"|S1476|en:"NavSource Online: USS Wakefield (AP-21)"|S813|+2026-12-28T00:00:00Z/11
+Q7875217|P730|+1946-06-16T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/22/22021.htm"|S1476|en:"NavSource Online: USS Wakefield (AP-21)"|S813|+2026-12-28T00:00:00Z/11
+Q7870595|P137|Q11220|P580|+1942-05-01T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/22/22050.htm"|S1476|en:"NavSource Online: USS Joseph Hewes (AP-50)"|S813|+2026-12-27T00:00:00Z/11
+Q7870595|P729|+1942-05-01T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/22/22050.htm"|S1476|en:"NavSource Online: USS Joseph Hewes (AP-50)"|S813|+2026-12-27T00:00:00Z/11
+Q16842732|P137|Q11220|P582|+1955-10-00T00:00:00Z/10|S854|"https://www.navsource.net/archives/09/22/22054.htm"|S1476|en:"NavSource Online: USS Hermitage (AP-54)"|S813|+2026-12-28T00:00:00Z/11
+Q1128563|P137|Q11220|P582|+1946-04-12T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/22/22061.htm"|S1476|en:"NavSource Online: USS Monticello (AP-61)"|S813|+2026-12-28T00:00:00Z/11
+Q1128563|P137|Q11220|P580|+1942-04-16T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/22/22061.htm"|S1476|en:"NavSource Online: USS Monticello (AP-61)"|S813|+2026-12-28T00:00:00Z/11
+Q1128563|P729|+1942-04-16T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/22/22061.htm"|S1476|en:"NavSource Online: USS Monticello (AP-61)"|S813|+2026-12-28T00:00:00Z/11
+Q1128563|P730|+1946-03-22T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/22/22061.htm"|S1476|en:"NavSource Online: USS Monticello (AP-61)"|S813|+2026-12-28T00:00:00Z/11
+Q3372599|P137|Q11220|P580|+1942-09-24T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/22/22073.htm"|S1476|en:"NavSource Online: USS Leedstown (AP-73)"|S813|+2026-12-28T00:00:00Z/11
+Q3372599|P729|+1942-09-24T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/22/22073.htm"|S1476|en:"NavSource Online: USS Leedstown (AP-73)"|S813|+2026-12-28T00:00:00Z/11
+Q7869628|P137|Q11220|P582|+1966-12-01T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/22/22176.htm"|S1476|en:"NavSource Online: USS General J. C. Breckenridge (AP-176)"|S813|+2026-12-28T00:00:00Z/11
+Q7869628|P137|Q11220|P580|+1945-06-30T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/22/22176.htm"|S1476|en:"NavSource Online: USS General J. C. Breckenridge (AP-176)"|S813|+2026-12-28T00:00:00Z/11
+Q7869628|P729|+1945-06-30T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/22/22176.htm"|S1476|en:"NavSource Online: USS General J. C. Breckenridge (AP-176)"|S813|+2026-12-28T00:00:00Z/11
+Q7869628|P730|+1965-12-10T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/22/22176.htm"|S1476|en:"NavSource Online: USS General J. C. Breckenridge (AP-176)"|S813|+2026-12-28T00:00:00Z/11
+Q7866949|P137|Q11220|P582|+1943-12-17T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/23/23021.htm"|S1476|en:"NavSource Online: USS APC-21 (APC-21)"|S813|+2026-12-27T00:00:00Z/11
+Q7866949|P137|Q11220|P580|+1943-02-25T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/23/23021.htm"|S1476|en:"NavSource Online: USS APC-21 (APC-21)"|S813|+2026-12-27T00:00:00Z/11
+Q7866949|P729|+1943-02-25T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/23/23021.htm"|S1476|en:"NavSource Online: USS APC-21 (APC-21)"|S813|+2026-12-27T00:00:00Z/11
+Q7866949|P793|Q906512|P585|+1943-12-17T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/23/23021.htm"|S1476|en:"NavSource Online: USS APC-21 (APC-21)"|S813|+2026-12-27T00:00:00Z/11
+Q7872879|P137|Q11220|P582|+1942-05-04T00:00:00Z/11|S854|"https://www.navsource.net/archives/11/02047.htm"|S1476|en:"NavSource Online: USS Pigeon (ASR-6)"|S813|+2026-12-27T00:00:00Z/11
+Q7872879|P137|Q11220|P580|+1919-07-15T00:00:00Z/11|S854|"https://www.navsource.net/archives/11/02047.htm"|S1476|en:"NavSource Online: USS Pigeon (ASR-6)"|S813|+2026-12-27T00:00:00Z/11
+Q7872879|P729|+1919-07-15T00:00:00Z/11|S854|"https://www.navsource.net/archives/11/02047.htm"|S1476|en:"NavSource Online: USS Pigeon (ASR-6)"|S813|+2026-12-27T00:00:00Z/11
+Q7872879|P793|Q906512|P585|+1942-05-04T00:00:00Z/11|S854|"https://www.navsource.net/archives/11/02047.htm"|S1476|en:"NavSource Online: USS Pigeon (ASR-6)"|S813|+2026-12-27T00:00:00Z/11
+Q7868052|P137|Q11220|P580|+1919-07-00T00:00:00Z/10|S854|"https://www.navsource.net/archives/09/36/3609.htm"|S1476|en:"NavSource Online: USS Canopus (AS-9)"|S813|+2026-12-28T00:00:00Z/11
+Q7868052|P729|+1919-07-00T00:00:00Z/10|S854|"https://www.navsource.net/archives/09/36/3609.htm"|S1476|en:"NavSource Online: USS Canopus (AS-9)"|S813|+2026-12-28T00:00:00Z/11
+Q7873133|P137|Q11220|P582|+2001-03-13T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/36/3619.htm"|S1476|en:"NavSource Online: USS Proteus (AS-19)"|S813|+2026-12-28T00:00:00Z/11
+Q7873133|P137|Q11220|P580|+1944-01-31T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/36/3619.htm"|S1476|en:"NavSource Online: USS Proteus (AS-19)"|S813|+2026-12-28T00:00:00Z/11
+Q7873133|P729|+1944-01-31T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/36/3619.htm"|S1476|en:"NavSource Online: USS Proteus (AS-19)"|S813|+2026-12-28T00:00:00Z/11
+Q7875106|P137|Q11220|P582|+1953-04-19T00:00:00Z/11|S854|"https://www.navsource.net/archives/11/02032.htm"|S1476|en:"NavSource Online: USS Viking (ARS-1)"|S813|+2026-12-27T00:00:00Z/11
+Q7875106|P137|Q11220|P580|+1919-02-12T00:00:00Z/11|S854|"https://www.navsource.net/archives/11/02032.htm"|S1476|en:"NavSource Online: USS Viking (ARS-1)"|S813|+2026-12-27T00:00:00Z/11
+Q7875106|P729|+1919-02-12T00:00:00Z/11|S854|"https://www.navsource.net/archives/11/02032.htm"|S1476|en:"NavSource Online: USS Viking (ARS-1)"|S813|+2026-12-27T00:00:00Z/11
+Q7866991|P137|Q11220|P582|+1946-02-00T00:00:00Z/10|S854|"https://www.navsource.net/archives/09/37/3730.htm"|S1476|en:"NavSource Online: USS Accelerate (ARS-30)"|S813|+2026-12-28T00:00:00Z/11
+Q7875338|P137|Q11220|P582|+1961-11-01T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/38/38174.htm"|S1476|en:"NavSource Online: USS Wateree (ATA-174)"|S813|+2026-12-28T00:00:00Z/11
+Q7875338|P137|Q11220|P580|+1944-07-20T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/38/38174.htm"|S1476|en:"NavSource Online: USS Wateree (ATA-174)"|S813|+2026-12-28T00:00:00Z/11
+Q7875338|P729|+1944-07-20T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/38/38174.htm"|S1476|en:"NavSource Online: USS Wateree (ATA-174)"|S813|+2026-12-28T00:00:00Z/11
+Q7875338|P730|+1947-01-16T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/38/38174.htm"|S1476|en:"NavSource Online: USS Wateree (ATA-174)"|S813|+2026-12-28T00:00:00Z/11
+Q7870852|P137|Q11220|P580|+1944-11-17T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/38/38185.htm"|S1476|en:"NavSource Online: USS Koka (ATA-185)"|S813|+2026-12-28T00:00:00Z/11
+Q7870852|P729|+1944-11-17T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/38/38185.htm"|S1476|en:"NavSource Online: USS Koka (ATA-185)"|S813|+2026-12-28T00:00:00Z/11
+Q7870852|P793|Q14592615|P585|+1944-08-05T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/38/38185.htm"|S1476|en:"NavSource Online: USS Koka (ATA-185)"|S813|+2026-12-28T00:00:00Z/11
+Q7872786|P137|Q11220|P580|+1944-12-14T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/38/38188.htm"|S1476|en:"NavSource Online: USS Penobscot (ATA-188)"|S813|+2026-12-28T00:00:00Z/11
+Q7874352|P730|+1969-10-00T00:00:00Z/10|S854|"https://www.navsource.net/archives/09/38/38193.htm"|S1476|en:"NavSource Online: USS Stallion (ATA-193)"|S813|+2026-12-28T00:00:00Z/11
+Q11707304|P137|Q11220|P580|+1945-03-06T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/38/38196.htm"|S1476|en:"NavSource Online: USS Mahopac (ATA-196)"|S813|+2026-12-28T00:00:00Z/11
+Q11707304|P729|+1945-03-06T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/38/38196.htm"|S1476|en:"NavSource Online: USS Mahopac (ATA-196)"|S813|+2026-12-28T00:00:00Z/11
+Q7873920|P137|Q11220|P580|+1945-01-30T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/38/38205.htm"|S1476|en:"NavSource Online: USS Sciota (ATA-205)"|S813|+2026-12-28T00:00:00Z/11
+Q7873920|P729|+1945-01-30T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/38/38205.htm"|S1476|en:"NavSource Online: USS Sciota (ATA-205)"|S813|+2026-12-28T00:00:00Z/11
+Q4653553|P793|Q14592615|P585|+1945-01-05T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/38/38210.htm"|S1476|en:"NavSource Online: USS Catawba (ATA-210)"|S813|+2026-12-28T00:00:00Z/11
+Q7872745|P137|Q11220|P582|+1962-09-01T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/39/39074.htm"|S1476|en:"NavSource Online: USS Pawnee (ATF-74)"|S813|+2026-12-28T00:00:00Z/11
+Q7872745|P137|Q11220|P580|+1942-11-07T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/39/39074.htm"|S1476|en:"NavSource Online: USS Pawnee (ATF-74)"|S813|+2026-12-28T00:00:00Z/11
+Q7872745|P729|+1942-11-07T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/39/39074.htm"|S1476|en:"NavSource Online: USS Pawnee (ATF-74)"|S813|+2026-12-28T00:00:00Z/11
+Q7872745|P730|+1947-01-00T00:00:00Z/10|S854|"https://www.navsource.net/archives/09/39/39074.htm"|S1476|en:"NavSource Online: USS Pawnee (ATF-74)"|S813|+2026-12-28T00:00:00Z/11
+Q7874608|P137|Q11220|P582|+1961-06-01T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/41/4108.htm"|S1476|en:"NavSource Online: USS Tangier (AV-8)"|S813|+2026-12-28T00:00:00Z/11
+Q7874608|P730|+1947-01-00T00:00:00Z/10|S854|"https://www.navsource.net/archives/09/41/4108.htm"|S1476|en:"NavSource Online: USS Tangier (AV-8)"|S813|+2026-12-28T00:00:00Z/11
+Q7872472|P137|Q11220|P580|+1944-01-23T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/43/4349.htm"|S1476|en:"NavSource Online: USS Orca (AVP-49)"|S813|+2026-12-28T00:00:00Z/11
+Q7872472|P729|+1944-01-23T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/43/4349.htm"|S1476|en:"NavSource Online: USS Orca (AVP-49)"|S813|+2026-12-28T00:00:00Z/11
+Q5500450|P137|Q11220|P582|+1968-04-01T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/46/46043.htm"|S1476|en:"NavSource Online: USS Freedom (IX-43)"|S813|+2026-12-28T00:00:00Z/11
+Q7867364|P137|Q11220|P582|+1944-07-12T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/46/46057.htm"|S1476|en:"NavSource Online: USS Araner (IX-57)"|S813|+2026-12-28T00:00:00Z/11
+Q7875151|P137|Q11220|P582|+1943-09-03T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/46/46059.htm"|S1476|en:"NavSource Online: USS Volador (IX-59)"|S813|+2026-12-28T00:00:00Z/11
+Q7873163|P137|Q11220|P582|+1944-06-28T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/46/46069.htm"|S1476|en:"NavSource Online: USS Puritan (IX-69)"|S813|+2026-12-28T00:00:00Z/11
+Q3574484|P137|Q11220|P582|+1944-11-13T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/46/46073.htm"|S1476|en:"NavSource Online: USS Zaca (IX-73)"|S813|+2026-12-28T00:00:00Z/11
+Q111169629|P137|Q11220|P582|+1946-01-21T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/151470.htm"|S1476|en:"NavSource Online: USS Panther (IX-105)"|S813|+2026-12-28T00:00:00Z/11
+Q111169629|P137|Q11220|P580|+1942-10-23T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/151470.htm"|S1476|en:"NavSource Online: USS Panther (IX-105)"|S813|+2026-12-28T00:00:00Z/11
+Q111169629|P729|+1942-10-23T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/151470.htm"|S1476|en:"NavSource Online: USS Panther (IX-105)"|S813|+2026-12-28T00:00:00Z/11
+Q111169629|P730|+1943-07-09T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/151470.htm"|S1476|en:"NavSource Online: USS Panther (IX-105)"|S813|+2026-12-28T00:00:00Z/11
+Q110868198|P137|Q11220|P582|+1943-07-19T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/46/46109.htm"|S1476|en:"NavSource Online: USS Antelope (IX-109)"|S813|+2026-12-28T00:00:00Z/11
+Q7873023|P137|Q11220|P582|+1944-12-30T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/46/46126.htm"|S1476|en:"NavSource Online: USS Porcupine (IX-126)"|S813|+2026-12-28T00:00:00Z/11
+Q7873023|P137|Q11220|P580|+1943-12-30T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/46/46126.htm"|S1476|en:"NavSource Online: USS Porcupine (IX-126)"|S813|+2026-12-28T00:00:00Z/11
+Q7873023|P729|+1943-12-30T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/46/46126.htm"|S1476|en:"NavSource Online: USS Porcupine (IX-126)"|S813|+2026-12-28T00:00:00Z/11
+Q7873023|P793|Q906512|P585|+1944-12-30T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/46/46126.htm"|S1476|en:"NavSource Online: USS Porcupine (IX-126)"|S813|+2026-12-28T00:00:00Z/11
+Q7868088|P137|Q11220|P582|+1946-09-25T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/46/46152.htm"|S1476|en:"NavSource Online: USS Carmita (IX-152)"|S813|+2026-12-28T00:00:00Z/11
+Q7872036|P137|Q11220|P582|+1946-06-05T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/46/46155.htm"|S1476|en:"NavSource Online: USS Mustang (IX-155)"|S813|+2026-12-28T00:00:00Z/11
+Q7872498|P137|Q11220|P580|+1944-06-07T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/46/46157.htm"|S1476|en:"NavSource Online: USS Orvetta (IX-157)"|S813|+2026-12-28T00:00:00Z/11
+Q7872498|P729|+1944-06-07T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/46/46157.htm"|S1476|en:"NavSource Online: USS Orvetta (IX-157)"|S813|+2026-12-28T00:00:00Z/11
+Q110886578|P137|Q11220|P582|+1946-06-05T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/46/46225.htm"|S1476|en:"NavSource Online: USS Harcourt (IX-225)"|S813|+2026-12-28T00:00:00Z/11
+Q110886578|P137|Q11220|P580|+1945-06-22T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/46/46225.htm"|S1476|en:"NavSource Online: USS Harcourt (IX-225)"|S813|+2026-12-28T00:00:00Z/11
+Q110886578|P730|+1946-05-17T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/46/46225.htm"|S1476|en:"NavSource Online: USS Harcourt (IX-225)"|S813|+2026-12-28T00:00:00Z/11
+Q7867363|P137|Q11220|P582|+1948-03-03T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/46/46226.htm"|S1476|en:"NavSource Online: USS Araner (IX-226)"|S813|+2026-12-28T00:00:00Z/11
+Q7874249|P137|Q11220|P582|+1944-10-24T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/64/64012.htm"|S1476|en:"NavSource Online: USS Sonoma (AT-12)"|S813|+2026-12-28T00:00:00Z/11
+Q7874249|P137|Q11220|P580|+1912-09-06T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/64/64012.htm"|S1476|en:"NavSource Online: USS Sonoma (AT-12)"|S813|+2026-12-28T00:00:00Z/11
+Q7874249|P729|+1912-09-06T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/64/64012.htm"|S1476|en:"NavSource Online: USS Sonoma (AT-12)"|S813|+2026-12-28T00:00:00Z/11
+Q7874249|P793|Q906512|P585|+1944-10-24T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/64/64012.htm"|S1476|en:"NavSource Online: USS Sonoma (AT-12)"|S813|+2026-12-28T00:00:00Z/11
+Q7874764|P137|Q11220|P582|+1946-12-30T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/47/47016.htm"|S1476|en:"NavSource Online: USS Tillamook (AT-16)"|S813|+2026-12-28T00:00:00Z/11
+Q7870851|P137|Q11220|P582|+1938-03-02T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/47/47031.htm"|S1476|en:"NavSource Online: USS Koka (AT-31)"|S813|+2026-12-28T00:00:00Z/11
+Q7870851|P137|Q11220|P580|+1920-02-18T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/47/47031.htm"|S1476|en:"NavSource Online: USS Koka (AT-31)"|S813|+2026-12-28T00:00:00Z/11
+Q7870851|P729|+1920-02-18T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/47/47031.htm"|S1476|en:"NavSource Online: USS Koka (AT-31)"|S813|+2026-12-28T00:00:00Z/11
+Q7870851|P730|+1937-12-07T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/47/47031.htm"|S1476|en:"NavSource Online: USS Koka (AT-31)"|S813|+2026-12-28T00:00:00Z/11
+Q7870851|P793|Q14592615|P585|+1918-11-30T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/47/47031.htm"|S1476|en:"NavSource Online: USS Koka (AT-31)"|S813|+2026-12-28T00:00:00Z/11
+Q7872107|P137|Q11220|P582|+1942-05-08T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/47/47032.htm"|S1476|en:"NavSource Online: USS Napa (AT-32)"|S813|+2026-12-28T00:00:00Z/11
+Q7872107|P137|Q11220|P580|+1919-12-05T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/47/47032.htm"|S1476|en:"NavSource Online: USS Napa (AT-32)"|S813|+2026-12-28T00:00:00Z/11
+Q7872107|P729|+1919-12-05T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/47/47032.htm"|S1476|en:"NavSource Online: USS Napa (AT-32)"|S813|+2026-12-28T00:00:00Z/11
+Q7872505|P137|Q11220|P582|+1922-11-15T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/47/47047.htm"|S1476|en:"NavSource Online: USS Osceola (AT-47)"|S813|+2026-12-28T00:00:00Z/11
+Q7872505|P137|Q11220|P580|+1898-04-04T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/47/47047.htm"|S1476|en:"NavSource Online: USS Osceola (AT-47)"|S813|+2026-12-28T00:00:00Z/11
+Q7872505|P729|+1898-04-04T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/47/47047.htm"|S1476|en:"NavSource Online: USS Osceola (AT-47)"|S813|+2026-12-28T00:00:00Z/11
+Q7872159|P137|Q11220|P582|+1943-09-12T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/39/39064.htm"|S1476|en:"NavSource Online: USS Navajo (AT-64)"|S813|+2026-12-28T00:00:00Z/11
+Q7872159|P137|Q11220|P580|+1940-01-26T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/39/39064.htm"|S1476|en:"NavSource Online: USS Navajo (AT-64)"|S813|+2026-12-28T00:00:00Z/11
+Q7872159|P729|+1940-01-26T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/39/39064.htm"|S1476|en:"NavSource Online: USS Navajo (AT-64)"|S813|+2026-12-28T00:00:00Z/11
+Q7872159|P793|Q906512|P585|+1943-09-12T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/39/39064.htm"|S1476|en:"NavSource Online: USS Navajo (AT-64)"|S813|+2026-12-28T00:00:00Z/11
+Q7874012|P137|Q11220|P582|+1942-10-25T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/39/39065.htm"|S1476|en:"NavSource Online: USS Seminole (AT-65)"|S813|+2026-12-28T00:00:00Z/11
+Q7874012|P137|Q11220|P580|+1940-03-08T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/39/39065.htm"|S1476|en:"NavSource Online: USS Seminole (AT-65)"|S813|+2026-12-28T00:00:00Z/11
+Q7874012|P729|+1940-03-08T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/39/39065.htm"|S1476|en:"NavSource Online: USS Seminole (AT-65)"|S813|+2026-12-28T00:00:00Z/11
+Q7874012|P793|Q906512|P585|+1942-10-25T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/39/39065.htm"|S1476|en:"NavSource Online: USS Seminole (AT-65)"|S813|+2026-12-28T00:00:00Z/11
+Q3547425|P137|Q11220|P582|+1942-06-30T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/49/49048.htm"|S1476|en:"NavSource Online: USS Muskeget (AG-48)"|S813|+2026-12-28T00:00:00Z/11
+Q3547425|P137|Q11220|P580|+1942-01-02T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/49/49048.htm"|S1476|en:"NavSource Online: USS Muskeget (AG-48)"|S813|+2026-12-28T00:00:00Z/11
+Q3547425|P729|+1942-01-02T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/49/49048.htm"|S1476|en:"NavSource Online: USS Muskeget (AG-48)"|S813|+2026-12-28T00:00:00Z/11
+Q7866563|P137|Q11220|P582|+1945-04-11T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/49/49179.htm"|S1476|en:"NavSource Online: USS Havenford (AG-179)"|S813|+2026-12-28T00:00:00Z/11
+Q7866563|P793|Q14592615|P585|+1945-01-26T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/49/49179.htm"|S1476|en:"NavSource Online: USS Havenford (AG-179)"|S813|+2026-12-28T00:00:00Z/11
+Q7866563|P793|Q596643|P585|+1945-03-14T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/49/49179.htm"|S1476|en:"NavSource Online: USS Havenford (AG-179)"|S813|+2026-12-28T00:00:00Z/11
+Q7866606|P137|Q11220|P582|+1945-09-20T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/49/49182.htm"|S1476|en:"NavSource Online: USS Lynn (AG-182)"|S813|+2026-12-28T00:00:00Z/11
+Q7866606|P793|Q14592615|P585|+1945-06-25T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/49/49182.htm"|S1476|en:"NavSource Online: USS Lynn (AG-182)"|S813|+2026-12-28T00:00:00Z/11
+Q7866606|P793|Q596643|P585|+1945-08-15T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/49/49182.htm"|S1476|en:"NavSource Online: USS Lynn (AG-182)"|S813|+2026-12-28T00:00:00Z/11
+Q7868968|P137|Q11220|P582|+1959-06-01T00:00:00Z/11|S854|"https://www.navsource.net/archives/10/13/1351.htm"|S1476|en:"NavSource Online: USS DuPage (APB-51)"|S813|+2026-12-28T00:00:00Z/11
+Q7867000|P137|Q11220|P580|+1943-04-02T00:00:00Z/11|S854|"https://www.navsource.net/archives/10/19/1901.htm"|S1476|en:"NavSource Online: USS Achelous (ARL-1)"|S813|+2026-12-27T00:00:00Z/11
+Q7867000|P729|+1943-04-02T00:00:00Z/11|S854|"https://www.navsource.net/archives/10/19/1901.htm"|S1476|en:"NavSource Online: USS Achelous (ARL-1)"|S813|+2026-12-27T00:00:00Z/11
+Q7867000|P730|+1946-09-06T00:00:00Z/11|S854|"https://www.navsource.net/archives/10/19/1901.htm"|S1476|en:"NavSource Online: USS Achelous (ARL-1)"|S813|+2026-12-27T00:00:00Z/11
+Q7867093|P137|Q11220|P582|+1951-03-02T00:00:00Z/11|S854|"https://www.navsource.net/archives/10/19/1903.htm"|S1476|en:"NavSource Online: USS Agenor (ARL-3)"|S813|+2026-12-27T00:00:00Z/11
+Q7867093|P137|Q11220|P580|+1943-08-30T00:00:00Z/11|S854|"https://www.navsource.net/archives/10/19/1903.htm"|S1476|en:"NavSource Online: USS Agenor (ARL-3)"|S813|+2026-12-27T00:00:00Z/11
+Q7867093|P729|+1943-08-30T00:00:00Z/11|S854|"https://www.navsource.net/archives/10/19/1903.htm"|S1476|en:"NavSource Online: USS Agenor (ARL-3)"|S813|+2026-12-27T00:00:00Z/11
+Q7867093|P730|+1946-11-15T00:00:00Z/11|S854|"https://www.navsource.net/archives/10/19/1903.htm"|S1476|en:"NavSource Online: USS Agenor (ARL-3)"|S813|+2026-12-27T00:00:00Z/11
+Q7873047|P137|Q11220|P582|+1961-07-01T00:00:00Z/11|S854|"https://www.navsource.net/archives/10/19/1912.htm"|S1476|en:"NavSource Online: USS Poseidon (ARL-12)"|S813|+2026-12-27T00:00:00Z/11
+Q7873047|P730|+1946-11-30T00:00:00Z/11|S854|"https://www.navsource.net/archives/10/19/1912.htm"|S1476|en:"NavSource Online: USS Poseidon (ARL-12)"|S813|+2026-12-27T00:00:00Z/11
+Q11680971|P730|+1947-11-26T00:00:00Z/11|S854|"https://www.navsource.net/archives/10/19/1931.htm"|S1476|en:"NavSource Online: USS Bellerophon (ARL-31)"|S813|+2026-12-27T00:00:00Z/11
+Q10386604|P137|Q11220|P582|+1946-08-28T00:00:00Z/11|S854|"https://www.navsource.net/archives/10/19/1941.htm"|S1476|en:"NavSource Online: USS Achilles (ARL-41)"|S813|+2026-12-27T00:00:00Z/11
+Q10386604|P137|Q11220|P580|+1943-01-30T00:00:00Z/11|S854|"https://www.navsource.net/archives/10/19/1941.htm"|S1476|en:"NavSource Online: USS Achilles (ARL-41)"|S813|+2026-12-27T00:00:00Z/11
+Q10386604|P729|+1943-01-30T00:00:00Z/11|S854|"https://www.navsource.net/archives/10/19/1941.htm"|S1476|en:"NavSource Online: USS Achilles (ARL-41)"|S813|+2026-12-27T00:00:00Z/11
+Q10386604|P730|+1946-07-19T00:00:00Z/11|S854|"https://www.navsource.net/archives/10/19/1941.htm"|S1476|en:"NavSource Online: USS Achilles (ARL-41)"|S813|+2026-12-27T00:00:00Z/11
+Q7874711|P137|Q11220|P582|+1948-12-22T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/102.htm"|S1476|en:"NavSource Online: USS Thomas (DE-102)"|S813|+2026-12-28T00:00:00Z/11
+Q7874711|P137|Q11220|P580|+1943-11-21T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/102.htm"|S1476|en:"NavSource Online: USS Thomas (DE-102)"|S813|+2026-12-28T00:00:00Z/11
+Q7874711|P729|+1943-11-21T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/102.htm"|S1476|en:"NavSource Online: USS Thomas (DE-102)"|S813|+2026-12-28T00:00:00Z/11
+Q7874711|P730|+1947-03-13T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/102.htm"|S1476|en:"NavSource Online: USS Thomas (DE-102)"|S813|+2026-12-28T00:00:00Z/11
+Q17628082|P137|Q11220|P582|+1944-04-09T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/111.htm"|S1476|en:"NavSource Online: USS Somali (France) (DE-111)"|S813|+2026-12-28T00:00:00Z/11
+Q11696849|P137|Q11220|P582|+1965-07-01T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/133.htm"|S1476|en:"NavSource Online: USS Pillsbury (DE-133)"|S813|+2026-12-28T00:00:00Z/11
+Q11696849|P137|Q11220|P580|+1943-06-07T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/133.htm"|S1476|en:"NavSource Online: USS Pillsbury (DE-133)"|S813|+2026-12-28T00:00:00Z/11
+Q11696849|P729|+1943-06-07T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/133.htm"|S1476|en:"NavSource Online: USS Pillsbury (DE-133)"|S813|+2026-12-28T00:00:00Z/11
+Q11696849|P730|+1960-06-20T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/133.htm"|S1476|en:"NavSource Online: USS Pillsbury (DE-133)"|S813|+2026-12-28T00:00:00Z/11
+Q7869385|P137|Q11220|P582|+1944-08-02T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/143.htm"|S1476|en:"NavSource Online: USS Fiske (DE-143)"|S813|+2026-12-28T00:00:00Z/11
+Q7869385|P137|Q11220|P580|+1943-08-25T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/143.htm"|S1476|en:"NavSource Online: USS Fiske (DE-143)"|S813|+2026-12-28T00:00:00Z/11
+Q7869385|P729|+1943-08-25T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/143.htm"|S1476|en:"NavSource Online: USS Fiske (DE-143)"|S813|+2026-12-28T00:00:00Z/11
+Q7869385|P793|Q906512|P585|+1944-08-02T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/143.htm"|S1476|en:"NavSource Online: USS Fiske (DE-143)"|S813|+2026-12-28T00:00:00Z/11
+Q7872831|P137|Q11220|P580|+1943-09-29T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/152.htm"|S1476|en:"NavSource Online: USS Peterson (DE-152)"|S813|+2026-12-28T00:00:00Z/11
+Q7872831|P729|+1943-09-29T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/152.htm"|S1476|en:"NavSource Online: USS Peterson (DE-152)"|S813|+2026-12-28T00:00:00Z/11
+Q7872831|P730|+1965-06-30T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/152.htm"|S1476|en:"NavSource Online: USS Peterson (DE-152)"|S813|+2026-12-28T00:00:00Z/11
+Q7867276|P137|Q11220|P582|+1975-06-15T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/168.htm"|S1476|en:"NavSource Online: USS Amick (DE-168)"|S813|+2026-12-28T00:00:00Z/11
+Q7867276|P137|Q11220|P580|+1943-07-26T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/168.htm"|S1476|en:"NavSource Online: USS Amick (DE-168)"|S813|+2026-12-28T00:00:00Z/11
+Q7867276|P729|+1943-07-26T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/168.htm"|S1476|en:"NavSource Online: USS Amick (DE-168)"|S813|+2026-12-28T00:00:00Z/11
+Q7867276|P730|+1947-05-16T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/168.htm"|S1476|en:"NavSource Online: USS Amick (DE-168)"|S813|+2026-12-28T00:00:00Z/11
+Q7867789|P137|Q11220|P582|+1967-12-15T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/170.htm"|S1476|en:"NavSource Online: USS Booth (DE-170)"|S813|+2026-12-28T00:00:00Z/11
+Q7867789|P137|Q11220|P580|+1943-09-18T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/170.htm"|S1476|en:"NavSource Online: USS Booth (DE-170)"|S813|+2026-12-28T00:00:00Z/11
+Q7867789|P729|+1943-09-18T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/170.htm"|S1476|en:"NavSource Online: USS Booth (DE-170)"|S813|+2026-12-28T00:00:00Z/11
+Q7867789|P730|+1946-06-14T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/170.htm"|S1476|en:"NavSource Online: USS Booth (DE-170)"|S813|+2026-12-28T00:00:00Z/11
+Q7874441|P137|Q11220|P582|+1972-12-01T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/239.htm"|S1476|en:"NavSource Online: USS Sturtevant (DE-239)"|S813|+2026-12-28T00:00:00Z/11
+Q7874441|P137|Q11220|P580|+1943-06-16T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/239.htm"|S1476|en:"NavSource Online: USS Sturtevant (DE-239)"|S813|+2026-12-28T00:00:00Z/11
+Q7874441|P729|+1943-06-16T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/239.htm"|S1476|en:"NavSource Online: USS Sturtevant (DE-239)"|S813|+2026-12-28T00:00:00Z/11
+Q7874441|P730|+1960-06-23T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/239.htm"|S1476|en:"NavSource Online: USS Sturtevant (DE-239)"|S813|+2026-12-28T00:00:00Z/11
+Q7870214|P137|Q11220|P580|+1944-01-18T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/401.htm"|S1476|en:"NavSource Online: USS Holder (DE-401)"|S813|+2026-12-28T00:00:00Z/11
+Q7870214|P729|+1944-01-18T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/401.htm"|S1476|en:"NavSource Online: USS Holder (DE-401)"|S813|+2026-12-28T00:00:00Z/11
+Q7870214|P730|+1944-09-13T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/401.htm"|S1476|en:"NavSource Online: USS Holder (DE-401)"|S813|+2026-12-28T00:00:00Z/11
+Q7869269|P137|Q11220|P580|+1944-03-21T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/404.htm"|S1476|en:"NavSource Online: USS Eversole (DE-404)"|S813|+2026-12-28T00:00:00Z/11
+Q7869269|P729|+1944-03-21T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/404.htm"|S1476|en:"NavSource Online: USS Eversole (DE-404)"|S813|+2026-12-28T00:00:00Z/11
+Q2167072|P137|Q11220|P580|+1944-04-04T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/407.htm"|S1476|en:"NavSource Online: USS Shelton (DE-407)"|S813|+2026-12-28T00:00:00Z/11
+Q2167072|P729|+1944-04-04T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/407.htm"|S1476|en:"NavSource Online: USS Shelton (DE-407)"|S813|+2026-12-28T00:00:00Z/11
+Q787851|P137|Q11220|P582|+1944-10-25T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/413.htm"|S1476|en:"NavSource Online: USS Samuel B. Roberts (DE-413)"|S813|+2026-12-28T00:00:00Z/11
+Q787851|P137|Q11220|P580|+1944-04-28T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/413.htm"|S1476|en:"NavSource Online: USS Samuel B. Roberts (DE-413)"|S813|+2026-12-28T00:00:00Z/11
+Q787851|P729|+1944-04-28T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/413.htm"|S1476|en:"NavSource Online: USS Samuel B. Roberts (DE-413)"|S813|+2026-12-28T00:00:00Z/11
+Q787851|P793|Q906512|P585|+1944-10-25T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/413.htm"|S1476|en:"NavSource Online: USS Samuel B. Roberts (DE-413)"|S813|+2026-12-28T00:00:00Z/11
+Q7867166|P137|Q11220|P582|+1968-09-23T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/447.htm"|S1476|en:"NavSource Online: USS Albert T. Harris (DE-447)"|S813|+2026-12-28T00:00:00Z/11
+Q7867166|P137|Q11220|P580|+1944-11-29T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/447.htm"|S1476|en:"NavSource Online: USS Albert T. Harris (DE-447)"|S813|+2026-12-28T00:00:00Z/11
+Q7867166|P729|+1944-11-29T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/447.htm"|S1476|en:"NavSource Online: USS Albert T. Harris (DE-447)"|S813|+2026-12-28T00:00:00Z/11
+Q7867166|P730|+1968-09-21T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/447.htm"|S1476|en:"NavSource Online: USS Albert T. Harris (DE-447)"|S813|+2026-12-28T00:00:00Z/11
+Q7873437|P137|Q11220|P580|+1943-10-01T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/695.htm"|S1476|en:"NavSource Online: USS Rich (DE-695)"|S813|+2026-12-28T00:00:00Z/11
+Q7873437|P729|+1943-10-01T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/695.htm"|S1476|en:"NavSource Online: USS Rich (DE-695)"|S813|+2026-12-28T00:00:00Z/11
+Q7875390|P137|Q11220|P582|+1974-09-15T00:00:00Z/11|S854|"https://www.navsource.net/archives/10/04/04135.htm"|S1476|en:"NavSource Online: USS Weiss (APD-135)"|S813|+2026-12-27T00:00:00Z/11
+Q7875390|P137|Q11220|P580|+1945-07-07T00:00:00Z/11|S854|"https://www.navsource.net/archives/10/04/04135.htm"|S1476|en:"NavSource Online: USS Weiss (APD-135)"|S813|+2026-12-27T00:00:00Z/11
+Q7875390|P729|+1945-07-07T00:00:00Z/11|S854|"https://www.navsource.net/archives/10/04/04135.htm"|S1476|en:"NavSource Online: USS Weiss (APD-135)"|S813|+2026-12-27T00:00:00Z/11
+Q7875390|P730|+1970-01-16T00:00:00Z/11|S854|"https://www.navsource.net/archives/10/04/04135.htm"|S1476|en:"NavSource Online: USS Weiss (APD-135)"|S813|+2026-12-27T00:00:00Z/11
+Q7868684|P793|Q14592615|P585|+1943-08-18T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/752.htm"|S1476|en:"NavSource Online: USS Curtis W. Howard (DE-752)"|S813|+2026-12-28T00:00:00Z/11
+Q7868684|P793|Q596643|P585|+1944-03-26T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/752.htm"|S1476|en:"NavSource Online: USS Curtis W. Howard (DE-752)"|S813|+2026-12-28T00:00:00Z/11
+Q7870556|P793|Q14592615|P585|+1943-08-31T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/753.htm"|S1476|en:"NavSource Online: USS John J. Van Buren (DE-753)"|S813|+2026-12-28T00:00:00Z/11
+Q7870556|P793|Q596643|P585|+1944-01-16T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/753.htm"|S1476|en:"NavSource Online: USS John J. Van Buren (DE-753)"|S813|+2026-12-28T00:00:00Z/11
+Q7869699|P793|Q14592615|P585|+1943-08-23T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/773.htm"|S1476|en:"NavSource Online: USS George M. Campbell (DE-773)"|S813|+2026-12-28T00:00:00Z/11
+Q7873598|P793|Q14592615|P585|+1943-08-23T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/774.htm"|S1476|en:"NavSource Online: USS Russell M. Cox (DE-774)"|S813|+2026-12-28T00:00:00Z/11
+Q7868649|P730|+1972-07-05T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/06021014.htm"|S1476|en:"NavSource Online: USS Cromwell (DE-1014)"|S813|+2026-12-28T00:00:00Z/11
+Q7868613|P730|+1973-12-14T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/06021021.htm"|S1476|en:"NavSource Online: USS Courtney (DE-1021)"|S813|+2026-12-28T00:00:00Z/11
