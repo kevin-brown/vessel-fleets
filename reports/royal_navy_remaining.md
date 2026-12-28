@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 134
+- **No end date:** 131
 - **A date but no source:** 2
 
 Current as of 27 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -20,13 +20,10 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 |---|---|---|---|
 | Golden Hind | [Q546198](https://www.wikidata.org/wiki/Q546198) | 1577 galleon, flagship of Francis Drake's circumnavigation | [article](https://en.wikipedia.org/wiki/Golden_Hind) |
 
-### 1700s (12)
+### 1700s (9)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
-| HMS Arundel | [Q131377562](https://www.wikidata.org/wiki/Q131377562) | 1746 sixth-rate frigate of the 1745 Establishment Group |  |
-| HMS Deal Castle | [Q131377522](https://www.wikidata.org/wiki/Q131377522) | 1746 sixth-rate frigate of the Modified 1741 Establishment Group |  |
-| HMS Roman Emperor | [Q131382096](https://www.wikidata.org/wiki/Q131382096) | 1757 sloop-of-war |  |
 | HMS St John | [Q5634445](https://www.wikidata.org/wiki/Q5634445) | 1760s schooner | [article](https://en.wikipedia.org/wiki/HMS_St_John_%281764%29) |
 | HMS Maria | [Q109967480](https://www.wikidata.org/wiki/Q109967480) | 1770s schooner | [article](https://en.wikipedia.org/wiki/HMS_Maria_%281776%29) |
 | HMS Endeavour | [Q18160265](https://www.wikidata.org/wiki/Q18160265) | 1781 schooner | [article](https://en.wikipedia.org/wiki/HMS_Endeavour_%281781%29) |
