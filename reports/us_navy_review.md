@@ -79,6 +79,36 @@ Amphibious ships (LSTs and the rest), fleet oilers, T-AGOS, destroyers, Old Navy
 
 The online register lists 237 ships in commission, and all have a Wikidata item. USS Pueblo keeps its North Korean flag on Wikidata; it is still held there.
 
+## What is left after the batch
+
+About 2,415 ships: the 2,408 below plus the 7 added. This is worked out from the current `us_navy.csv` minus the batch, so re-run the spider to confirm it.
+
+The year is the earliest on record for the ship (built, launched, commissioned or acquired), not the year it left. The type comes from the Wikidata hull number, class and description, so a few ships will be in the wrong row. The 7 added ships are not in the table.
+
+| Type | before 1861 | 1861-65 | 1866-1916 | 1917-20 | 1921-40 | 1941-45 | 1946-91 | 1992 on | no date | Total |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Patrol vessels and gunboats | 23 | 75 | 12 | 176 | 5 | 41 | 4 | 3 | 104 | 443 |
+| Sail and early steam ships | 250 | 56 | 32 |  | 2 | 2 |  | 1 | 48 | 391 |
+| Auxiliaries, cargo and sealift |  |  | 20 | 31 | 10 | 138 | 69 | 53 | 50 | 371 |
+| Tugs and harbour craft | 1 | 19 | 13 | 7 | 8 | 77 | 35 | 5 | 37 | 202 |
+| Submarines |  |  | 3 | 7 | 6 | 22 | 42 | 36 | 14 | 130 |
+| Destroyers |  |  |  | 11 | 7 | 19 | 12 | 74 | 5 | 128 |
+| Amphibious ships and landing craft |  |  |  | 1 | 2 | 65 | 17 | 21 | 11 | 117 |
+| Mine warfare |  |  | 1 | 14 | 7 | 74 | 8 |  | 8 | 112 |
+| Destroyer escorts and frigates (1917 on) |  |  |  |  |  | 53 | 10 | 1 | 36 | 100 |
+| Battleships, cruisers and monitors |  | 37 | 5 |  | 3 | 1 | 7 |  | 16 | 69 |
+| Aircraft carriers |  |  |  |  | 1 | 18 | 8 | 6 | 6 | 39 |
+| Littoral combat ships |  |  |  |  |  |  |  | 26 |  | 26 |
+| Type not recorded |  |  | 19 | 35 | 16 | 75 | 39 | 7 | 89 | 280 |
+
+By name prefix: 1,794 USS, 180 USNS, 137 SS, 42 HMS, 19 MV, 7 USAT and 229 others.
+
+- **Old ships are most of it.** Where there is a date, most ships are from 1945 or earlier, and they need a sourced end date.
+- **1917-20 patrol vessels (176):** mostly the First World War era. The Shipscribe SP and ID tables did not give a single match or a full date for all of them.
+- **USNS, MV and SS names:** many are probably Military Sealift Command or merchant ships. Sorting them out means a roster check, not end dates.
+- **HMS names (42):** check whether these were ever US Navy ships.
+- **1992 on:** mostly ships still in service.
+
 ## Not settled
 
 - **Still on the list:** `us_navy.csv` has 3,919 rows; this batch ends 1,511 of them and adds 7. A further 20 ended items have already left the list, in the re-pull that dropped shipwrecks.
