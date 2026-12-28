@@ -166,6 +166,27 @@ Another 44 ships on the list are due in 2027 or 2028 and have no item.
 
 The fleet is about 700 ships. Chartered ships that do not carry a CMA CGM name are not covered here.
 
+### APL, ANL and CNC names on the BV register
+
+These appear in the BV Fleet search (27 December 2026) but not in the fleet data. BV does not name the operator, so check each CMA CGM page before adding it.
+
+| Ship (CMA CGM page) | IMO | Wikidata item |
+|---|---|---|
+| [APL Antwerp](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9532795/apl-antwerp) | [9532795](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9532795) | none found |
+| [APL Danube](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9674517/apl-danube) | [9674517](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9674517) | [Q101921189](https://www.wikidata.org/wiki/Q101921189) |
+| [APL Maytha](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1105364/apl-maytha) | [1105364](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1105364) | none found |
+| [APL Molly](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1105376/apl-molly) | [1105376](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1105376) | none found |
+| [ANL Gippsland](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9532800/anl-gippsland) | [9532800](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9532800) | none found |
+| [ANL Rotorua](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9670107/anl-rotorua) | [9670107](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9670107) | [Q117028635](https://www.wikidata.org/wiki/Q117028635) |
+| [ANL Wangaratta](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334167/anl-wangaratta) | [9334167](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9334167) | [Q83489424](https://www.wikidata.org/wiki/Q83489424) |
+| [ANL Wyong](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334155/anl-wyong) | [9334155](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9334155) | [Q105764889](https://www.wikidata.org/wiki/Q105764889) |
+| [CNC Jawa](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9963748/cnc-jawa) | [9963748](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9963748) | none found |
+| [CNC Jupiter](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9836672/cnc-jupiter) | [9836672](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9836672) | [Q104379565](https://www.wikidata.org/wiki/Q104379565) |
+| [CNC Padma](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9676199/cnc-padma) | [9676199](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9676199) | [Q84263913](https://www.wikidata.org/wiki/Q84263913) |
+| [CNC Pilipinas](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9404613/cnc-pilipinas) | [9404613](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9404613) | [Q85982408](https://www.wikidata.org/wiki/Q85982408) |
+| [CNC Sulawesi](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9963736/cnc-sulawesi) | [9963736](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9963736) | none found |
+| [CNC Venus](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9817884/cnc-venus) | [9817884](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9817884) | [Q84259689](https://www.wikidata.org/wiki/Q84259689) |
+
 ## Ship history pages to pull
 
 Ships built in 2005 or earlier whose history is incomplete on Wikidata and in the pending batch, most gaps first. A scheepvaartwest page (like Elreedy Star's) can supply yard number, keel, launch and completion dates, and former names and flags. Ships with a page in the APL and CMA CGM lists you saved come first with a direct link; the others link to a search of the site. A ship that was never renamed will still show "dated former names".
