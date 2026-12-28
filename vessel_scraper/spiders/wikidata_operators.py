@@ -693,6 +693,17 @@ class WikidataRoyalNavySpider(WikidataOperatorSpider):
     exclude_decommissioned = True
 
 
+class WikidataRoyalFleetAuxiliarySpider(WikidataOperatorSpider):
+    """The Royal Navy's civilian-crewed support ships."""
+
+    name = "wikidata_royal_fleet_auxiliary"
+    default_operator = "Royal Fleet Auxiliary"
+    default_entity_qids = ("Q1508488",)
+    default_instance_of = WATERCRAFT_CLASSES
+    default_fleet_slug = "royal_fleet_auxiliary"
+    exclude_decommissioned = True
+
+
 class WikidataFrenchNavySpider(WikidataOperatorSpider):
     name = "wikidata_french_navy"
     default_operator = "French Navy"
