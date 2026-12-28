@@ -15,7 +15,7 @@
 
 | Source | Ships | Items |
 |---|---|---|
-| IMO GISIS | 21 | 21 |
+| IMO GISIS | 26 | 26 |
 | CMA CGM ship pages | 16 | 16 |
 
 ## IMO GISIS
@@ -23,13 +23,18 @@
 | Ship | IMO | Could fill | Link |
 |---|---|---|---|
 | CMA CGM Abidjan | 9323481 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9323481) |
+| CMA CGM Chopin | 9280603 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9280603) |
 | CMA CGM Estoril | 9964297 | name history | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9964297) |
 | CMA CGM Figaro | 9450600 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9450600) |
 | CMA CGM Fort St Georges | 9261918 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9261918) |
 | CMA CGM Ivanhoe | 9365805 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9365805) |
 | CMA CGM Le Mans | 9994125 | name history | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9994125) |
+| CMA CGM Mozart | 9280615 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9280615) |
 | CMA CGM Osaka | 9400291 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9400291) |
 | CMA CGM Pemba | 9374442 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9374442) |
+| CMA CGM Puccini | 9280627 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9280627) |
+| CMA CGM Puget | 9248124 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9248124) |
+| CMA CGM Rossini | 9280639 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9280639) |
 | CMA CGM Shakespeare | 9780653 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9780653) |
 | CMA CGM Silverstone | 9953793 | delivery date (month) | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9953793) |
 | CMA CGM Surabaya | 9412830 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9412830) |
@@ -154,13 +159,6 @@ Ships built in 2005 or earlier whose history is incomplete on Wikidata and in th
 
 | Ship | IMO | Built | Missing | History page |
 |---|---|---|---|---|
-| [CMA CGM Puget](https://www.wikidata.org/wiki/Q83631968) | 9248124 | 2002 | launch date, dated former names | [page](https://www.scheepvaartwest.be/CMS/index.php/containerships/727-cma-cgm-puget-imo-9248124) |
-| [CMA CGM Fort St Georges](https://www.wikidata.org/wiki/Q18611010) | 9261918 | 2003 | launch date, dated former names | [page](https://www.scheepvaartwest.be/CMS/index.php/containerships/698-cma-cgm-fort-st-georges-imo-9261918) |
-| [CMA CGM Fort Ste Marie](https://www.wikidata.org/wiki/Q22248256) | 9261906 | 2003 | launch date, dated former names | [page](https://www.scheepvaartwest.be/CMS/index.php/containerships/699-cma-cgm-fort-ste-marie-imo-9261906) |
-| [CMA CGM Chopin](https://www.wikidata.org/wiki/Q83630920) | 9280603 | 2004 | launch date, dated former names | [page](https://www.scheepvaartwest.be/CMS/index.php/containerships/687-cma-cgm-chopin-imo-9280603) |
-| [CMA CGM Mozart](https://www.wikidata.org/wiki/Q52354029) | 9280615 | 2004 | launch date, dated former names | [page](https://www.scheepvaartwest.be/CMS/index.php/containerships/714-cma-cgm-mozart-imo-9280615) |
-| [CMA CGM Puccini](https://www.wikidata.org/wiki/Q83632188) | 9280627 | 2004 | launch date, dated former names | [page](https://www.scheepvaartwest.be/CMS/index.php/containerships/726-cma-cgm-puccini-imo-9280627) |
-| [CMA CGM Rossini](https://www.wikidata.org/wiki/Q52354045) | 9280639 | 2004 | launch date, dated former names | [page](https://www.scheepvaartwest.be/CMS/index.php/containerships/730-cma-cgm-rossini-imo-9280639) |
 | [BLPL Trust](https://www.wikidata.org/wiki/Q83639632) | 9119660 | 1996 | yard number, keel date, launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229119660%22) |
 | [Hua Xiang 936](https://www.wikidata.org/wiki/Q117019717) | 9159153 | 1997 | yard number, keel date, launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229159153%22) |
 | [Iseaco Fortune](https://www.wikidata.org/wiki/Q117011980) | 9138159 | 1997 | yard number, keel date, launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229138159%22) |
