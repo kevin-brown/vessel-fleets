@@ -42,13 +42,24 @@ Guam rank reset, 23 service events and the DANFS date corrections. Run and verif
 - HMAS Melbourne and Newcastle: Adelaide-class frigates carrying a US Navy statement; no source settles it.
 - ROCS Thái Nguyên: the item's alias is USS Riley, which went to Taiwan, not Vietnam. Not clear which ship it is.
 
+## Ships lost in service, left alone
+
+Matching had missed losses worded as "sank", "wrecked" or "captured". These looked like candidates but were not added:
+
+- USS Tide, Hornbill and Crow (Q7874749, Q7870252, Q7868658): the NavSource page under that name appears to be a different ship from the item.
+- USS Queen City (Q7873184): NavSource dates the loss 24 June 1865, which does not fit a Civil War capture.
+- USS Patrol No. 7 (Q7872713): struck before the date it sank, then raised and sold.
+- USS Raven III (Q7873301): sank, then sold on an unknown date.
+- CSS Louisiana and CSS Patrick Henry (Q5014311, Q5014335): Confederate ships carrying a US Navy statement, which looks wrong.
+- USS Albert Gallatin (Q7867165): a Revenue Cutter Service ship, not a Navy one.
+
 ## Not yet run
 
 These files are lint clean and have not been previewed against live items. Run each once.
 
 | File | Lines | What |
 |---|---|---|
-| `next_unmatched_quickstatements.txt` | 66 | Ends the Navy statement for ships matching had missed: HM landing ships and patrol craft, 26 war losses from the Navy's casualty list, Vigra and Hessa, and 11 other ships now in foreign navies |
+| `next_unmatched_quickstatements.txt` | 113 | Ends the Navy statement for ships matching had missed: HM landing ships and patrol craft, 26 war losses from the Navy's casualty list, 47 other ships NavSource shows as lost in service, Vigra and Hessa, and 11 other ships now in foreign navies |
 | `next_event_conflicts_quickstatements.txt` | 3 | Events whose date disagrees with Wikidata, with no second source yet. Do not run |
 
 ## NavSource
