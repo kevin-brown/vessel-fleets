@@ -17,7 +17,7 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 
 | Source | Ships | Items |
 |---|---|---|
-| CMA CGM ship pages | 132 | 325 |
+| CMA CGM ship pages | 133 | 326 |
 | IMO GISIS | 21 | 33 |
 | Bureau Veritas | 1 | 1 |
 
@@ -155,6 +155,7 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | WADI ALRAYAN | 9208875 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208875/wadi-alrayan) |
 | WANEN | 9155377 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9155377/wanen) |
 | XIN YONG CHANG 28 | 1140390 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1140390/xin-yong-chang-28) |
+| ZHONG KUAN OCEANGOING | 1156662 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1156662/zhong-kuan-oceangoing) |
 | ZHU CHENG 01 | 1152915 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1152915/zhu-cheng-01) |
 | ZHUO YUE YUAN YANG | 1121667 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1121667/zhuo-yue-yuan-yang) |
 
@@ -283,7 +284,7 @@ Sources: the [CMA CGM fleet list](https://www.cmacgm-group.com/en/group/at-a-gla
 | [JIN YU FU TONG](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1150046/jin-yu-fu-tong) | [1150046](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1150046) | 2026 | 2,340 | On the fleet list; IACS: CCS; no Wikidata item [CCS record](https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=24M0637): flag China, port YANGPU CHINA, call sign BQNU6, GT 25,204, DWT 33540.80, LOA 187.9 m, beam 30.5 m, built 2026-07-22 by Zhejiang Zhenxing Ship Repairing And Building Co., Ltd.; operator there Jintu Runyu(Hainan) Shipping Co.,Ltd. |
 | [ZHU CHENG 01](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1152915/zhu-cheng-01) | [1152915](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1152915) | 2026 | 2,206 | On the fleet list; IACS: RINA; no Wikidata item |
 | [DING XIANG FU XING](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1155462/ding-xiang-fu-xing) | [1155462](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1155462) | 2027 | 4,222 | On the fleet list; IMO from VesselFinder; no Wikidata item [VesselFinder record](https://www.vesselfinder.com/vessels/details/1155462): MMSI 413085000, call sign BQPM5. |
-| ZHONG KUAN OCEANGOING | – | – | 2,206 | On the fleet list; not in the IACS list by name |
+| [ZHONG KUAN OCEANGOING](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1156662/zhong-kuan-oceangoing) | [1156662](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1156662) | 2026 | 2,206 | On the fleet list; IMO from VesselFinder; not yet in the IACS list; no Wikidata item [CCS record](https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=25R0301): flag China, port YANGPU CHINA, call sign BQPT7, GT 23,989, DWT 37218.60, LOA 184.8 m, beam 30.5 m, built 2026-12-11 by Jiangsu Huatai Shipbuilding Co.,Ltd.; operator there Shanghai Oriental Ark Ship Management Co., Ltd.. [VesselFinder record](https://www.vesselfinder.com/vessels/details/1156662): MMSI 412553280, call sign BQPT7. |
 | [HONG RUN YANG ZHOU](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1158658/hong-run-yang-zhou) | [1158658](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1158658) | 2026 | 2,206 | On the fleet list; IACS: CCS; no Wikidata item [CCS record](https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=24C0858): flag China, port XIA MEN, call sign BQPA5, GT 23,982, DWT 37500.00, LOA 184.8 m, beam 30.5 m, built 2026-11-12 by Yizheng Kangping Ship Repair Yard; operator there XIAMEN HONGRUN SHIPPING CO., LTD. |
 | [HUA DA 618](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1160194/hua-da-618) | [1160194](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1160194) | 2026 | 3,316 | On the fleet list; IACS: CCS; no Wikidata item [CCS record](https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=24Y0717): flag China, port Quanzhou, call sign BQNB4, GT 39,069, DWT 60922.70, LOA 197 m, beam 34.8 m, built 2026-10-29 by Ningbo Boda Shipbuilding Co.,Ltd.; operator there Shishi xinda shipping co.,Itd. |
 | [HUA YUAN FU JIAN](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1160352/hua-yuan-fu-jian) | [1160352](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1160352) | 2026 | 3,316 | On the fleet list; IACS: CCS; no Wikidata item [CCS record](https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=24C0444): flag China, port Xiamen, call sign BQNK2, GT 39,069, DWT 63520.30, LOA 197 m, beam 34.8 m, built 2026-09-09 by Zhejiang Donghong Shipbuilding Co., Ltd; operator there Xiamen Shengyuan Shipping Co., Ltd. |
