@@ -59,7 +59,6 @@ Q117082845|P2261|20.5U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-gla
 Q117082845|P1093|8443|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9193525/lotus"|S1476|en:"CMA CGM Group fleet: LOTUS"|S813|+2026-12-28T00:00:00Z/11
 Q117082845|P2790|3900|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9193525/lotus"|S1476|en:"CMA CGM Group fleet: LOTUS"|S813|+2026-12-28T00:00:00Z/11
 Q117082845|P3437|Q187956|P2234|875U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9193525/lotus"|S1476|en:"CMA CGM Group fleet: LOTUS"|S813|+2026-12-28T00:00:00Z/11
-Q117082845|P571|+1999-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9193525/lotus"|S1476|en:"CMA CGM Group fleet: LOTUS"|S813|+2026-12-28T00:00:00Z/11
 Q117082845|P1448|en:"Lotus"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9193525/lotus"|S1476|en:"CMA CGM Group fleet: LOTUS"|S813|+2026-12-28T00:00:00Z/11
 Q83650478|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9218674/apl-holland"|S1476|en:"CMA CGM Group fleet: APL HOLLAND"|S813|+2026-12-28T00:00:00Z/11
 Q83650478|P8047|Q334|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9218674/apl-holland"|S1476|en:"CMA CGM Group fleet: APL HOLLAND"|S813|+2026-12-28T00:00:00Z/11
@@ -74,7 +73,85 @@ Q83650478|P1093|65792|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fl
 Q83650478|P2790|36412|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9218674/apl-holland"|S1476|en:"CMA CGM Group fleet: APL HOLLAND"|S813|+2026-12-28T00:00:00Z/11
 Q83650478|P3437|Q187956|P2234|5780U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9218674/apl-holland"|S1476|en:"CMA CGM Group fleet: APL HOLLAND"|S813|+2026-12-28T00:00:00Z/11
 Q83650478|P729|+2001-07-20T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9218674/apl-holland"|S1476|en:"CMA CGM Group fleet: APL HOLLAND"|S813|+2026-12-28T00:00:00Z/11
-Q83650478|P571|+2001-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9218674/apl-holland"|S1476|en:"CMA CGM Group fleet: APL HOLLAND"|S813|+2026-12-28T00:00:00Z/11
 Q83650478|P1448|en:"APL Holland"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9218674/apl-holland"|S1476|en:"CMA CGM Group fleet: APL HOLLAND"|S813|+2026-12-28T00:00:00Z/11
 -STATEMENT|Q117082845$DFE2E3C9-D990-4148-B835-62534990DAA7
 -STATEMENT|Q83650478$9F53B7CE-F92F-4B03-B576-81E35D1518E6
+Q117082845|P8047|Q79|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: LOTUS (IMO 9193525), classification number 999400"|S813|+2026-12-28T00:00:00Z/11
+Q117082845|P532|Q87|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: LOTUS (IMO 9193525), classification number 999400"|S813|+2026-12-28T00:00:00Z/11
+Q117082845|P2317|"6AJJ"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: LOTUS (IMO 9193525), classification number 999400"|S813|+2026-12-28T00:00:00Z/11
+Q117082845|P1093|8443|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: LOTUS (IMO 9193525), classification number 999400"|S813|+2026-12-28T00:00:00Z/11
+Q117082845|P2790|3900|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: LOTUS (IMO 9193525), classification number 999400"|S813|+2026-12-28T00:00:00Z/11
+Q117082845|P4519|9389U191118|P1013|Q1332978|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: LOTUS (IMO 9193525), classification number 999400"|S813|+2026-12-28T00:00:00Z/11
+Q117082845|P2043|136.43U11573|P1013|Q2358152|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: LOTUS (IMO 9193525), classification number 999400"|S813|+2026-12-28T00:00:00Z/11
+Q117082845|P2261|20.5U11573|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: LOTUS (IMO 9193525), classification number 999400"|S813|+2026-12-28T00:00:00Z/11
+Q117082845|P617|"11"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: LOTUS (IMO 9193525), classification number 999400"|S813|+2026-12-28T00:00:00Z/11
+Q117082845|P793|Q14592615|P585|+1998-07-10T00:00:00Z/11|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: LOTUS (IMO 9193525), classification number 999400"|S813|+2026-12-28T00:00:00Z/11
+Q117082845|P571|+1999-08-02T00:00:00Z/11|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: LOTUS (IMO 9193525), classification number 999400"|S813|+2026-12-28T00:00:00Z/11
+Q143121597|P8047|Q804|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: CMA CGM BLOSSOM (IMO 9962524), classification number 230346"|S813|+2026-12-28T00:00:00Z/11
+Q143121597|P532|Q3306|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: CMA CGM BLOSSOM (IMO 9962524), classification number 230346"|S813|+2026-12-28T00:00:00Z/11
+Q143121597|P2317|"3E2706"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: CMA CGM BLOSSOM (IMO 9962524), classification number 230346"|S813|+2026-12-28T00:00:00Z/11
+Q143121597|P1093|9587|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: CMA CGM BLOSSOM (IMO 9962524), classification number 230346"|S813|+2026-12-28T00:00:00Z/11
+Q143121597|P2790|4515|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: CMA CGM BLOSSOM (IMO 9962524), classification number 230346"|S813|+2026-12-28T00:00:00Z/11
+Q143121597|P4519|11817U191118|P1013|Q1332978|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: CMA CGM BLOSSOM (IMO 9962524), classification number 230346"|S813|+2026-12-28T00:00:00Z/11
+Q143121597|P2262|8.214U11573|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: CMA CGM BLOSSOM (IMO 9962524), classification number 230346"|S813|+2026-12-28T00:00:00Z/11
+Q143121597|P2043|141.93U11573|P1013|Q2358152|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: CMA CGM BLOSSOM (IMO 9962524), classification number 230346"|S813|+2026-12-28T00:00:00Z/11
+Q143121597|P2261|22.5U11573|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: CMA CGM BLOSSOM (IMO 9962524), classification number 230346"|S813|+2026-12-28T00:00:00Z/11
+Q143121597|P3437|Q187956|P2234|1096U488021|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: CMA CGM BLOSSOM (IMO 9962524), classification number 230346"|S813|+2026-12-28T00:00:00Z/11
+Q143121597|P617|"566"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: CMA CGM BLOSSOM (IMO 9962524), classification number 230346"|S813|+2026-12-28T00:00:00Z/11
+Q143121597|P793|Q14592615|P585|+2022-07-08T00:00:00Z/11|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: CMA CGM BLOSSOM (IMO 9962524), classification number 230346"|S813|+2026-12-28T00:00:00Z/11
+Q143121597|P793|Q596643|P585|+2022-09-15T00:00:00Z/11|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: CMA CGM BLOSSOM (IMO 9962524), classification number 230346"|S813|+2026-12-28T00:00:00Z/11
+Q143121597|P571|+2023-01-05T00:00:00Z/11|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: CMA CGM BLOSSOM (IMO 9962524), classification number 230346"|S813|+2026-12-28T00:00:00Z/11
+Q83650478|P5006|"G22625"|S854|"https://vesselregister.dnv.com/vesselregister/details/G22625"|S1476|en:"DNV Vessel Register: APL HOLLAND (IMO 9218674)"|S813|+2026-12-28T00:00:00Z/11
+Q83650478|P8047|Q334|S854|"https://vesselregister.dnv.com/vesselregister/details/G22625"|S1476|en:"DNV Vessel Register: APL HOLLAND (IMO 9218674)"|S813|+2026-12-28T00:00:00Z/11
+Q83650478|P532|Q334|S854|"https://vesselregister.dnv.com/vesselregister/details/G22625"|S1476|en:"DNV Vessel Register: APL HOLLAND (IMO 9218674)"|S813|+2026-12-28T00:00:00Z/11
+Q83650478|P2317|"9VKQ2"|S854|"https://vesselregister.dnv.com/vesselregister/details/G22625"|S1476|en:"DNV Vessel Register: APL HOLLAND (IMO 9218674)"|S813|+2026-12-28T00:00:00Z/11
+Q83650478|P176|Q489243|S854|"https://vesselregister.dnv.com/vesselregister/details/G22625"|S1476|en:"DNV Vessel Register: APL HOLLAND (IMO 9218674)"|S813|+2026-12-28T00:00:00Z/11
+Q83650478|P617|"1337"|S854|"https://vesselregister.dnv.com/vesselregister/details/G22625"|S1476|en:"DNV Vessel Register: APL HOLLAND (IMO 9218674)"|S813|+2026-12-28T00:00:00Z/11
+Q83650478|P793|Q14592615|P585|+2001-02-19T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G22625"|S1476|en:"DNV Vessel Register: APL HOLLAND (IMO 9218674)"|S813|+2026-12-28T00:00:00Z/11
+Q83650478|P571|+2001-07-20T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G22625"|S1476|en:"DNV Vessel Register: APL HOLLAND (IMO 9218674)"|S813|+2026-12-28T00:00:00Z/11
+Q83650478|P2043|277.26U11573|P1013|Q2358152|S854|"https://vesselregister.dnv.com/vesselregister/details/G22625"|S1476|en:"DNV Vessel Register: APL HOLLAND (IMO 9218674)"|S813|+2026-12-28T00:00:00Z/11
+Q83650478|P2261|40U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G22625"|S1476|en:"DNV Vessel Register: APL HOLLAND (IMO 9218674)"|S813|+2026-12-28T00:00:00Z/11
+Q83650478|P2262|14.18U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G22625"|S1476|en:"DNV Vessel Register: APL HOLLAND (IMO 9218674)"|S813|+2026-12-28T00:00:00Z/11
+Q83650478|P1093|65792|S854|"https://vesselregister.dnv.com/vesselregister/details/G22625"|S1476|en:"DNV Vessel Register: APL HOLLAND (IMO 9218674)"|S813|+2026-12-28T00:00:00Z/11
+Q83650478|P2790|36412|S854|"https://vesselregister.dnv.com/vesselregister/details/G22625"|S1476|en:"DNV Vessel Register: APL HOLLAND (IMO 9218674)"|S813|+2026-12-28T00:00:00Z/11
+Q83650478|P4519|69685U191118|P1013|Q1332978|S854|"https://vesselregister.dnv.com/vesselregister/details/G22625"|S1476|en:"DNV Vessel Register: APL HOLLAND (IMO 9218674)"|S813|+2026-12-28T00:00:00Z/11
+Q52354830|P8047|Q233|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26646/202611"|S1476|en:"RINA Register Book: CMA CGM AMERICA (IMO 9295971), number 101867"|S813|+2026-12-28T00:00:00Z/11
+Q52354830|P532|Q23800|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26646/202611"|S1476|en:"RINA Register Book: CMA CGM AMERICA (IMO 9295971), number 101867"|S813|+2026-12-28T00:00:00Z/11
+Q52354830|P2317|"9HA5226"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26646/202611"|S1476|en:"RINA Register Book: CMA CGM AMERICA (IMO 9295971), number 101867"|S813|+2026-12-28T00:00:00Z/11
+Q52354830|P1093|42382|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26646/202611"|S1476|en:"RINA Register Book: CMA CGM AMERICA (IMO 9295971), number 101867"|S813|+2026-12-28T00:00:00Z/11
+Q52354830|P2790|19338|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26646/202611"|S1476|en:"RINA Register Book: CMA CGM AMERICA (IMO 9295971), number 101867"|S813|+2026-12-28T00:00:00Z/11
+Q52354830|P4519|54222U191118|P1013|Q1332978|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26646/202611"|S1476|en:"RINA Register Book: CMA CGM AMERICA (IMO 9295971), number 101867"|S813|+2026-12-28T00:00:00Z/11
+Q52354830|P2043|268.8U11573|P1013|Q2358152|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26646/202611"|S1476|en:"RINA Register Book: CMA CGM AMERICA (IMO 9295971), number 101867"|S813|+2026-12-28T00:00:00Z/11
+Q52354830|P2261|32.2U11573|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26646/202611"|S1476|en:"RINA Register Book: CMA CGM AMERICA (IMO 9295971), number 101867"|S813|+2026-12-28T00:00:00Z/11
+Q52354830|P2262|12.709U11573|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26646/202611"|S1476|en:"RINA Register Book: CMA CGM AMERICA (IMO 9295971), number 101867"|S813|+2026-12-28T00:00:00Z/11
+Q52354830|P176|Q703928|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26646/202611"|S1476|en:"RINA Register Book: CMA CGM AMERICA (IMO 9295971), number 101867"|S813|+2026-12-28T00:00:00Z/11
+Q52354830|P617|"834"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26646/202611"|S1476|en:"RINA Register Book: CMA CGM AMERICA (IMO 9295971), number 101867"|S813|+2026-12-28T00:00:00Z/11
+Q52354830|P571|+2006-00-00T00:00:00Z/9|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26646/202611"|S1476|en:"RINA Register Book: CMA CGM AMERICA (IMO 9295971), number 101867"|S813|+2026-12-28T00:00:00Z/11
+Q83632047|P8047|Q233|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26804/202611"|S1476|en:"RINA Register Book: CMA CGM SAMBHAR (IMO 9295969), number 101817"|S813|+2026-12-28T00:00:00Z/11
+Q83632047|P532|Q23800|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26804/202611"|S1476|en:"RINA Register Book: CMA CGM SAMBHAR (IMO 9295969), number 101817"|S813|+2026-12-28T00:00:00Z/11
+Q83632047|P2317|"9HA5224"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26804/202611"|S1476|en:"RINA Register Book: CMA CGM SAMBHAR (IMO 9295969), number 101817"|S813|+2026-12-28T00:00:00Z/11
+Q83632047|P1093|42382|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26804/202611"|S1476|en:"RINA Register Book: CMA CGM SAMBHAR (IMO 9295969), number 101817"|S813|+2026-12-28T00:00:00Z/11
+Q83632047|P2790|19993|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26804/202611"|S1476|en:"RINA Register Book: CMA CGM SAMBHAR (IMO 9295969), number 101817"|S813|+2026-12-28T00:00:00Z/11
+Q83632047|P4519|54222U191118|P1013|Q1332978|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26804/202611"|S1476|en:"RINA Register Book: CMA CGM SAMBHAR (IMO 9295969), number 101817"|S813|+2026-12-28T00:00:00Z/11
+Q83632047|P2043|268.8U11573|P1013|Q2358152|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26804/202611"|S1476|en:"RINA Register Book: CMA CGM SAMBHAR (IMO 9295969), number 101817"|S813|+2026-12-28T00:00:00Z/11
+Q83632047|P2261|32.2U11573|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26804/202611"|S1476|en:"RINA Register Book: CMA CGM SAMBHAR (IMO 9295969), number 101817"|S813|+2026-12-28T00:00:00Z/11
+Q83632047|P2262|12.709U11573|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26804/202611"|S1476|en:"RINA Register Book: CMA CGM SAMBHAR (IMO 9295969), number 101817"|S813|+2026-12-28T00:00:00Z/11
+Q83632047|P2052|24.2U128822|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26804/202611"|S1476|en:"RINA Register Book: CMA CGM SAMBHAR (IMO 9295969), number 101817"|S813|+2026-12-28T00:00:00Z/11
+Q83632047|P176|Q703928|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26804/202611"|S1476|en:"RINA Register Book: CMA CGM SAMBHAR (IMO 9295969), number 101817"|S813|+2026-12-28T00:00:00Z/11
+Q83632047|P617|"833"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26804/202611"|S1476|en:"RINA Register Book: CMA CGM SAMBHAR (IMO 9295969), number 101817"|S813|+2026-12-28T00:00:00Z/11
+Q83632047|P571|+2006-00-00T00:00:00Z/9|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26804/202611"|S1476|en:"RINA Register Book: CMA CGM SAMBHAR (IMO 9295969), number 101817"|S813|+2026-12-28T00:00:00Z/11
+Q5012857|P8047|Q233|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26794/202611"|S1476|en:"RINA Register Book: CMA CGM THALASSA (IMO 9356294), number 103226"|S813|+2026-12-28T00:00:00Z/11
+Q5012857|P532|Q23800|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26794/202611"|S1476|en:"RINA Register Book: CMA CGM THALASSA (IMO 9356294), number 103226"|S813|+2026-12-28T00:00:00Z/11
+Q5012857|P2317|"9HA5230"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26794/202611"|S1476|en:"RINA Register Book: CMA CGM THALASSA (IMO 9356294), number 103226"|S813|+2026-12-28T00:00:00Z/11
+Q5012857|P1093|128600|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26794/202611"|S1476|en:"RINA Register Book: CMA CGM THALASSA (IMO 9356294), number 103226"|S813|+2026-12-28T00:00:00Z/11
+Q5012857|P2790|84894|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26794/202611"|S1476|en:"RINA Register Book: CMA CGM THALASSA (IMO 9356294), number 103226"|S813|+2026-12-28T00:00:00Z/11
+Q5012857|P4519|149497U191118|P1013|Q1332978|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26794/202611"|S1476|en:"RINA Register Book: CMA CGM THALASSA (IMO 9356294), number 103226"|S813|+2026-12-28T00:00:00Z/11
+Q5012857|P2043|347U11573|P1013|Q2358152|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26794/202611"|S1476|en:"RINA Register Book: CMA CGM THALASSA (IMO 9356294), number 103226"|S813|+2026-12-28T00:00:00Z/11
+Q5012857|P2261|45.2U11573|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26794/202611"|S1476|en:"RINA Register Book: CMA CGM THALASSA (IMO 9356294), number 103226"|S813|+2026-12-28T00:00:00Z/11
+Q5012857|P2262|16.754U11573|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26794/202611"|S1476|en:"RINA Register Book: CMA CGM THALASSA (IMO 9356294), number 103226"|S813|+2026-12-28T00:00:00Z/11
+Q5012857|P2052|24.3U128822|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26794/202611"|S1476|en:"RINA Register Book: CMA CGM THALASSA (IMO 9356294), number 103226"|S813|+2026-12-28T00:00:00Z/11
+Q5012857|P176|Q321772|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26794/202611"|S1476|en:"RINA Register Book: CMA CGM THALASSA (IMO 9356294), number 103226"|S813|+2026-12-28T00:00:00Z/11
+Q5012857|P617|"4126"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26794/202611"|S1476|en:"RINA Register Book: CMA CGM THALASSA (IMO 9356294), number 103226"|S813|+2026-12-28T00:00:00Z/11
+Q5012857|P571|+2008-00-00T00:00:00Z/9|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26794/202611"|S1476|en:"RINA Register Book: CMA CGM THALASSA (IMO 9356294), number 103226"|S813|+2026-12-28T00:00:00Z/11
+Q117082845|Aen|"CMA CGM Lotus"
+Q143121597|Aen|"Feeder Blossom"

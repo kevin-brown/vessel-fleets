@@ -15,17 +15,20 @@
 
 | Source | Ships | Items |
 |---|---|---|
-| CMA CGM ship pages | 27 | 27 |
+| CMA CGM ship pages | 32 | 60 |
 | IMO GISIS | 20 | 20 |
 | Bureau Veritas | 8 | 14 |
-| DNV | 7 | 10 |
-| RINA | 2 | 4 |
-| ClassNK | 1 | 3 |
+| DNV | 6 | 9 |
 
 ## CMA CGM ship pages
 
 | Ship | IMO | Could fill | Link |
 |---|---|---|---|
+| APL CALIFORNIA | 9350044 | operator, TEU, deadweight, speed, call sign, net tonnage, beam, draught, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350044/apl-california) |
+| APL NEW JERSEY | 9350020 | operator, TEU, deadweight, builder, call sign, net tonnage, beam, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350020/apl-new-jersey) |
+| APL FLORIDA | 9350032 | operator, TEU, deadweight, speed, flag, net tonnage, beam | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350032/apl-florida) |
+| APL MINNESOTA | 9350018 | operator, TEU, deadweight, speed, net tonnage, beam | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350018/apl-minnesota) |
+| CMA CGM BLOSSOM | 9962524 | operator, builder, speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9962524/cma-cgm-blossom) |
 | APL Boston | 9597496 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597496/apl-boston) |
 | APL Columbus | 9597525 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597525/apl-columbus) |
 | APL New York | 9597484 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597484/apl-new-york) |
@@ -99,23 +102,9 @@
 | CMA CGM Andalucia | 9331206 | yard no., home port | [search](https://vesselregister.dnv.com/vesselregister) |
 | CMA CGM Beira | 9302956 | yard no., home port | [search](https://vesselregister.dnv.com/vesselregister) |
 | CMA CGM Don Pascuale | 9318101 | yard no., home port | [search](https://vesselregister.dnv.com/vesselregister) |
-| APL Holland | 9218674 | yard no. | [search](https://vesselregister.dnv.com/vesselregister) |
 | CMA CGM Aqaba | 9334820 | home port | [search](https://vesselregister.dnv.com/vesselregister) |
 | CMA CGM Jane | 9780665 | home port | [search](https://vesselregister.dnv.com/vesselregister) |
 | CMA CGM West | 9396610 | home port | [search](https://vesselregister.dnv.com/vesselregister) |
-
-## RINA
-
-| Ship | IMO | Could fill | Link |
-|---|---|---|---|
-| CMA CGM America | 9295971 | yard no., home port | [search](https://www.leonardoinfo.com/) |
-| CMA CGM Sambhar | 9295969 | yard no., home port | [search](https://www.leonardoinfo.com/) |
-
-## ClassNK
-
-| Ship | IMO | Could fill | Link |
-|---|---|---|---|
-| Lotus | 9193525 | yard no., home port, builder | [search](https://www.classnk.or.jp/register/regships/regships.aspx) |
 
 ## Needs another source
 
@@ -181,6 +170,7 @@ Their register and CMA CGM page have been read or cannot supply these (Lloyd's R
 | Iseaco Fortune | [9138159](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9138159) | yard no. |
 | Jin Yu Fu Tong | [1150046](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1150046) | yard no. |
 | Lake Rotorua | [1051680](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1051680) | TEU |
+| Lotus | [9193525](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9193525) | builder |
 | Midas | [9002659](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9002659) | home port |
 | President Grant | [9938339](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9938339) | home port |
 | President JQ Adams | [9938327](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9938327) | home port |
@@ -200,6 +190,11 @@ Sources: the [CMA CGM fleet list](https://www.cmacgm-group.com/en/group/at-a-gla
 | CMA CGM JASMIN | [7819371](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7819371) | 1980 | – | Equasis name, Liberia flag; item has no operator; CMA CGM page 404s |
 | [CMA CGM OKAPI](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9189160/cma-cgm-okapi) | [9189160](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9189160) | 2000 | – | Equasis name, Bahamas flag; item has no operator; CMA CGM page 404s |
 | CMA CGM POTOMAC | [7809869](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7809869) | 1980 | – | Equasis name, United Kingdom flag; item has no operator; CMA CGM page 404s |
+| [APL CALIFORNIA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350044/apl-california) | [9350044](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9350044) | – | – | ClassNK search, Malta flag; [Q83641902](https://www.wikidata.org/wiki/Q83641902) has no operator. The name alone does not show that CMA CGM operates it |
+| [APL FLORIDA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350032/apl-florida) | [9350032](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9350032) | – | – | ClassNK search, Malta flag; [Q83645931](https://www.wikidata.org/wiki/Q83645931) has no operator. The name alone does not show that CMA CGM operates it |
+| [APL MINNESOTA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350018/apl-minnesota) | [9350018](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9350018) | – | – | ClassNK search, Liberia flag; [Q52377200](https://www.wikidata.org/wiki/Q52377200) has no operator. The name alone does not show that CMA CGM operates it |
+| [APL NEW JERSEY](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350020/apl-new-jersey) | [9350020](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9350020) | – | – | ClassNK search, Liberia flag; [Q101899589](https://www.wikidata.org/wiki/Q101899589) has no operator. The name alone does not show that CMA CGM operates it |
+| [CMA CGM BLOSSOM](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9962524/cma-cgm-blossom) | [9962524](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9962524) | 2023 | 1,096 | ClassNK record, Panama flag; [Q143121597](https://www.wikidata.org/wiki/Q143121597) has no operator |
 
 Another 44 ships on the list are due in 2027 or 2028 and have no item.
 
@@ -215,9 +210,7 @@ Ships built in 2005 or earlier whose history is incomplete on Wikidata and in th
 | [Hua Xiang 936](https://www.wikidata.org/wiki/Q117019717) | 9159153 | 1997 | yard number, keel date, launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229159153%22) |
 | [Iseaco Fortune](https://www.wikidata.org/wiki/Q117011980) | 9138159 | 1997 | yard number, keel date, launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229138159%22) |
 | [Shun Long](https://www.wikidata.org/wiki/Q117019728) | 9159646 | 1998 | yard number, keel date, launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229159646%22) |
-| [Lotus](https://www.wikidata.org/wiki/Q117082845) | 9193525 | 1999 | yard number, keel date, launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229193525%22) |
 | [Wadi Alrayan](https://www.wikidata.org/wiki/Q114987966) | 9208875 | 2000 | yard number, keel date, launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229208875%22) |
-| [APL Holland](https://www.wikidata.org/wiki/Q83650478) | 9218674 | 2001 | yard number, keel date, launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229218674%22) |
 | [Midas](https://www.wikidata.org/wiki/Q15622495) | 9002659 | 1990 | keel date, launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229002659%22) |
 | [Jaguar](https://www.wikidata.org/wiki/Q84265529) | 9127007 | 1996 | keel date, launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229127007%22) |
 | [Belitaki](https://www.wikidata.org/wiki/Q83650630) | 9152923 | 1998 | keel date, launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229152923%22) |
@@ -233,9 +226,11 @@ Ships built in 2005 or earlier whose history is incomplete on Wikidata and in th
 | [Mont Ventoux](https://www.wikidata.org/wiki/Q83632048) | 9129586 | 1996 | yard number, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229129586%22) |
 | [Kingston Trader](https://www.wikidata.org/wiki/Q56191687) | 9162679 | 1997 | keel date, launch date, completion date | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229162679%22) |
 | [TB Taiyuan](https://www.wikidata.org/wiki/Q52345430) | 9157648 | 1997 | keel date, launch date, completion date | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229157648%22) |
+| [Lotus](https://www.wikidata.org/wiki/Q117082845) | 9193525 | 1999 | launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229193525%22) |
 | [Nicola](https://www.wikidata.org/wiki/Q83646944) | 9179567 | 1999 | keel date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229179567%22) |
 | [Wanen](https://www.wikidata.org/wiki/Q83631993) | 9155377 | 2000 | keel date, launch date, completion date | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229155377%22) |
 | [APL Cairo](https://www.wikidata.org/wiki/Q84266010) | 9234109 | 2001 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229234109%22) |
+| [APL Holland](https://www.wikidata.org/wiki/Q83650478) | 9218674 | 2001 | launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229218674%22) |
 | [APL Jeddah](https://www.wikidata.org/wiki/Q143223531) | 9234111 | 2001 | launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229234111%22) |
 | [APL Scotland](https://www.wikidata.org/wiki/Q143223537) | 9218662 | 2001 | launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229218662%22) |
 | [CMA CGM Asini](https://www.wikidata.org/wiki/Q83604707) | 9224518 | 2001 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229224518%22) |
