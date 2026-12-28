@@ -420,9 +420,9 @@ Grouped by reason. Each ship is in the first group that fits. Only ships still i
 | Royal Navy names | 12 | 3 |
 | Built before 1900, with no leaving date on record | 221 | 248 |
 | Built 1900 to 1945, with no leaving date on record | 262 | 598 |
-| Built 1946 to 1991, with no leaving date on record | 58 | 29 |
+| Built 1946 to 1991, with no leaving date on record | 56 | 29 |
 
-Total still listed: **608**. Not listed: 236 current ships in the register, 37 others from 1992 on, and 413 with no date. Fifteen more ships with pending fixes are listed in their own section at the end. Some of those are probably stale too.
+Total still listed: **606**. Not listed: 236 current ships in the register, 37 others from 1992 on, and 413 with no date. Seventeen more ships with pending fixes are listed in their own section at the end. Some of those are probably stale too.
 
 ### 1. The register says it is gone (2)
 
@@ -1007,7 +1007,7 @@ Pending in: `next_danfs_quickstatements.txt` (36), `next_unmatched_more_quicksta
 - [USS Summit County](https://www.wikidata.org/wiki/Q7874453): 1945
 - [USS Sweetwater County](https://www.wikidata.org/wiki/Q108207913): 1945
 
-### 6. Built 1946 to 1991, with no leaving date on record (58)
+### 6. Built 1946 to 1991, with no leaving date on record (56)
 
 Weaker: not among the register's commissioned ships, and no leaving date found. The year is the earliest on record.
 
@@ -1067,8 +1067,6 @@ Pending in: `next_danfs_quickstatements.txt` (1), `next_unmatched_more_quickstat
 - [ROCS Tso Ying](https://www.wikidata.org/wiki/Q7277338): 1978
 - [MV Cape Orlando](https://www.wikidata.org/wiki/Q6719349): 1980
 - [MV Sea Isle City](https://www.wikidata.org/wiki/Q6720029): 1981
-- [MV Virginian](https://www.wikidata.org/wiki/Q6720175): 1983
-- [MV Capt. Steven L. Bennett](https://www.wikidata.org/wiki/Q6719355): 1984
 - [USS Leyte Gulf](https://www.wikidata.org/wiki/Q495509): 1985
 - [USS Hurricane](https://www.wikidata.org/wiki/Q7870312): 1991
 
@@ -1091,4 +1089,6 @@ Ships that were in the reason groups above but now have a line in an unrun file.
 - [ROCS Kee Lung](https://www.wikidata.org/wiki/Q7277330): 1979. This is the former USS Scott (DDG-995), which the US Navy commissioned on 24 October 1981 and struck on 10 December 1998. It was sold to Taiwan and commissioned as ROCS Kee Lung in 2005. The US Navy statement gets the 1981 start and 1998 end, and the Republic of China Navy statement gets a 2005 start. Fix in `next_kee_lung_quickstatements.txt`.
 - [MV Cape Kennedy](https://www.wikidata.org/wiki/Q11698191): 1978. A Ready Reserve Force ship owned by the Maritime Administration. NavSource says it is assigned to the Military Sealift Command Sealift Program Office when activated, so the US Navy statement is replaced with an MSC statement with an unknown start. Fix in `next_cape_msc_quickstatements.txt`.
 - [MV Cape Knox](https://www.wikidata.org/wiki/Q6719347): 1978. The same case as Cape Kennedy: a Maritime Administration Ready Reserve Force ship, assigned to MSC when activated. The US Navy statement is replaced with an MSC statement with an unknown start. Fix in `next_cape_msc_quickstatements.txt`.
+- [MV Capt. Steven L. Bennett](https://www.wikidata.org/wiki/Q6719355): 1984. A Military Sealift Command prepositioning ship, scrapped at Alang on 18 March 2016. The US Navy statement is replaced with an MSC statement with an unknown start, ending at the scrapping. The article does not give an MSC start date. Fix in `next_sourced_quickstatements.txt`.
+- [MV Virginian](https://www.wikidata.org/wiki/Q6720175): 1983. MSC chartered it from 1992 until its release from MSC service on 30 September 2002. The US Navy statement is replaced with an MSC statement for that period. Sealift Incorporated owned and operated it from 2003, which is not in this fleet. Scrapped on 22 August 2012 per the infobox, although the body also says August 2013. Fix in `next_sourced_quickstatements.txt`. The data file also has a second item, USS Virginian (Q7875129), which may be a duplicate and needs a merge decision.
 - [NOAAS Nancy Foster](https://www.wikidata.org/wiki/Q6954827): 1990. US Navy statement ends at the 2001 transfer, and a NOAA statement starts the same year. Fix in `next_nancy_foster_quickstatements.txt`.
