@@ -3159,3 +3159,33 @@ Q83644916|P3437|Q187956|P2234|5780U488021|S854|"https://www.cmacgm-group.com/en/
 -STATEMENT|Q83644916$ABDB99C7-572D-45E7-B4EB-EAA6B12F2335
 Q83644916|P729|+2002-01-02T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9218686/cma-cgm-hong-kong"|S1476|en:"CMA CGM Group fleet: CMA CGM HONG KONG"|S813|+2026-12-28T00:00:00Z/11
 Q83644916|P1448|en:"CMA CGM Hong Kong"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9218686/cma-cgm-hong-kong"|S1476|en:"CMA CGM Group fleet: CMA CGM HONG KONG"|S813|+2026-12-28T00:00:00Z/11
+Q104035392|P532|Q23800|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9718105"|S1476|en:"ABS Record: CMA CGM MEKONG (IMO 9718105), class number 15255474"|S813|+2026-12-28T00:00:00Z/11
+Q104035392|P617|"2679"|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9718105"|S1476|en:"ABS Record: CMA CGM MEKONG (IMO 9718105), class number 15255474"|S813|+2026-12-28T00:00:00Z/11
+Q104035392|P793|Q14592615|P585|+2014-12-15T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9718105"|S1476|en:"ABS Record: CMA CGM MEKONG (IMO 9718105), class number 15255474"|S813|+2026-12-28T00:00:00Z/11
+Q104035392|P571|+2015-07-10T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9718105"|S1476|en:"ABS Record: CMA CGM MEKONG (IMO 9718105), class number 15255474"|S813|+2026-12-28T00:00:00Z/11
+Q104035392|P8047|Q709|P580|+2015-07-10T00:00:00Z/11|P582|+2018-07-09T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9718105"|S1476|en:"ABS Record: CMA CGM MEKONG (IMO 9718105), class number 15255474"|S813|+2026-12-28T00:00:00Z/11
+Q104035392|P8047|Q35|P580|+2018-07-09T00:00:00Z/11|P582|+2022-07-21T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9718105"|S1476|en:"ABS Record: CMA CGM MEKONG (IMO 9718105), class number 15255474"|S813|+2026-12-28T00:00:00Z/11
+Q104035392|P8047|Q233|P580|+2022-07-21T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9718105"|S1476|en:"ABS Record: CMA CGM MEKONG (IMO 9718105), class number 15255474"|S813|+2026-12-28T00:00:00Z/11
+Q104035392|P1448|en:"CMA CGM Mekong"|P580|+2015-07-10T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9718105"|S1476|en:"ABS Record: CMA CGM MEKONG (IMO 9718105), class number 15255474"|S813|+2026-12-28T00:00:00Z/11
+Q104035392|P176|Q483231|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9718105"|S1476|en:"ABS Record: CMA CGM MEKONG (IMO 9718105), class number 15255474"|S813|+2026-12-28T00:00:00Z/11
+Q104035392|P2317|"9HA5698"|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9718105"|S1476|en:"ABS Record: CMA CGM MEKONG (IMO 9718105), class number 15255474"|S813|+2026-12-28T00:00:00Z/11
+Q104035392|P2043|299.92U11573|P1013|Q2358152|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9718105"|S1476|en:"ABS Record: CMA CGM MEKONG (IMO 9718105), class number 15255474"|S813|+2026-12-28T00:00:00Z/11
+Q104035392|P2261|48.2U11573|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9718105"|S1476|en:"ABS Record: CMA CGM MEKONG (IMO 9718105), class number 15255474"|S813|+2026-12-28T00:00:00Z/11
+Q104035392|P2262|14.5U11573|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9718105"|S1476|en:"ABS Record: CMA CGM MEKONG (IMO 9718105), class number 15255474"|S813|+2026-12-28T00:00:00Z/11
+Q104035392|P1093|94730|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9718105"|S1476|en:"ABS Record: CMA CGM MEKONG (IMO 9718105), class number 15255474"|S813|+2026-12-28T00:00:00Z/11
+Q104035392|P2790|48730|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9718105"|S1476|en:"ABS Record: CMA CGM MEKONG (IMO 9718105), class number 15255474"|S813|+2026-12-28T00:00:00Z/11
+Q83600781|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208356/lion"|S1476|en:"CMA CGM Group fleet: LION"|S813|+2026-12-28T00:00:00Z/11
+Q83600781|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208356/lion"|S1476|en:"CMA CGM Group fleet: LION"|S813|+2026-12-28T00:00:00Z/11
+Q83600781|P176|Q15411288|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208356/lion"|S1476|en:"CMA CGM Group fleet: LION"|S813|+2026-12-28T00:00:00Z/11
+Q83600781|P2317|"9HA3172"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208356/lion"|S1476|en:"CMA CGM Group fleet: LION"|S813|+2026-12-28T00:00:00Z/11
+Q83600781|P2052|20U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208356/lion"|S1476|en:"CMA CGM Group fleet: LION"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q83600781$9DA27718-533B-4917-8314-EDE7DDCCEAEB
+Q83600781|P4519|25331U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208356/lion"|S1476|en:"CMA CGM Group fleet: LION"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q83600781$32DB2BBE-A7EA-4D51-9076-F6038E09ED9D
+Q83600781|P2262|10.51U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208356/lion"|S1476|en:"CMA CGM Group fleet: LION"|S813|+2026-12-28T00:00:00Z/11
+Q83600781|P2043|188.56U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208356/lion"|S1476|en:"CMA CGM Group fleet: LION"|S813|+2026-12-28T00:00:00Z/11
+Q83600781|P2261|26.5U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208356/lion"|S1476|en:"CMA CGM Group fleet: LION"|S813|+2026-12-28T00:00:00Z/11
+Q83600781|P1093|19131|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208356/lion"|S1476|en:"CMA CGM Group fleet: LION"|S813|+2026-12-28T00:00:00Z/11
+Q83600781|P2790|10095|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208356/lion"|S1476|en:"CMA CGM Group fleet: LION"|S813|+2026-12-28T00:00:00Z/11
+Q83600781|P3437|Q187956|P2234|1716U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208356/lion"|S1476|en:"CMA CGM Group fleet: LION"|S813|+2026-12-28T00:00:00Z/11
+Q83600781|P1448|en:"Lion"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208356/lion"|S1476|en:"CMA CGM Group fleet: LION"|S813|+2026-12-28T00:00:00Z/11

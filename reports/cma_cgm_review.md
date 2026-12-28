@@ -17,9 +17,8 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 
 | Source | Ships | Items |
 |---|---|---|
-| CMA CGM ship pages | 74 | 138 |
+| CMA CGM ship pages | 73 | 136 |
 | IMO GISIS | 21 | 33 |
-| ABS | 1 | 5 |
 | Bureau Veritas | 1 | 1 |
 
 ## CMA CGM ship pages
@@ -65,7 +64,6 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | HUA XIANG 936 | 9159153 | speed, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9159153/hua-xiang-936) |
 | ISEACO FORTUNE | 9138159 | speed, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9138159/iseaco-fortune) |
 | JAGUAR | 9127007 | speed, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9127007/jaguar) |
-| LION | 9208356 | builder, speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208356/lion) |
 | MAIRA | 9203502 | speed, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9203502/maira) |
 | MIDAS | 9002659 | speed, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9002659/midas) |
 | NICOLA | 9179567 | speed, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9179567/nicola) |
@@ -126,12 +124,6 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | CMA CGM Vitoria | 9434905 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9434905) |
 | CMA CGM Xiamen | 9400069 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9400069) |
 | CMA CGM Zingaro | 9926192 | delivery date (month) | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9926192) |
-
-## ABS
-
-| Ship | IMO | Could fill | Link |
-|---|---|---|---|
-| CMA CGM MEKONG | 9718105 | home port, yard no., keel date, build date, flag and name history (second source) | [record](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9718105) |
 
 ## Bureau Veritas
 
@@ -254,7 +246,7 @@ Sources: the [CMA CGM fleet list](https://www.cmacgm-group.com/en/group/at-a-gla
 | [SEA OF LUCK](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9202481/sea-of-luck) | [9202481](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9202481) | 2000 | 1,644 | On the fleet list; IACS: ClassNK; Wikidata [Q117021866](https://www.wikidata.org/wiki/Q117021866), no operator |
 | [MAIRA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9203502/maira) | [9203502](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9203502) | 2000 | 2,506 | On the fleet list; IACS: RINA; Wikidata [Q117022695](https://www.wikidata.org/wiki/Q117022695), no operator |
 | [NIKOLAS](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9203526/nikolas) | [9203526](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9203526) | 2000 | 2,506 | On the fleet list; IACS: RINA; Wikidata [Q117022696](https://www.wikidata.org/wiki/Q117022696), no operator |
-| [LION](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208356/lion) | [9208356](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9208356) | 2000 | 1,716 | On the fleet list; IACS: DNV; Wikidata [Q83600781](https://www.wikidata.org/wiki/Q83600781), no operator; DNV: Malta, call sign 9HA3172 |
+| [LION](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208356/lion) | [9208356](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9208356) | 2000 | 1,716 | On the fleet list; IACS: DNV; Wikidata [Q83600781](https://www.wikidata.org/wiki/Q83600781)operator is in the pending batch; DNV: Malta, call sign 9HA3172 |
 | [WADI ALRAYAN](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208875/wadi-alrayan) | [9208875](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9208875) | 2000 | 3,013 | On the fleet list; IACS: Lloyd's Register; Wikidata [Q114987966](https://www.wikidata.org/wiki/Q114987966)operator is in the pending batch [VesselFinder record](https://www.vesselfinder.com/vessels/details/9208875): MMSI 622121427, call sign SSCC. |
 | [DIMITRIS C](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9210074/dimitris-c) | [9210074](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9210074) | 2001 | 3,430 | On the fleet list; IACS: DNV; Wikidata [Q84264321](https://www.wikidata.org/wiki/Q84264321)operator is in the pending batch; DNV: Malta, call sign 9HA3500 |
 | [CACHALOT](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9212022/cachalot) | [9212022](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9212022) | 2000 | 1,216 | On the fleet list; IACS: DNV; Wikidata [Q84265892](https://www.wikidata.org/wiki/Q84265892), no operator; DNV: Marshall Islands, call sign V7AO8 |
