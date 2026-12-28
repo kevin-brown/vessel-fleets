@@ -12,7 +12,7 @@ Royal Navy,Royal Navy,HMS Dragon,4907866,235053408,,,,2010,,,152.4,10129,,,https
 Royal Navy,Royal Navy,HMS Defender,4907878,235053421,,,,2011,,,152.4,10129,,,https://www.wikidata.org/wiki/Q5632099
 Royal Navy,Royal Navy,HMS Queen Elizabeth,4907892,235107775,,,,2020,,,280,,,,https://www.wikidata.org/wiki/Q1444474
 Royal Navy,Royal Navy,HMS Prince of Wales,4907907,235118002,,,,2019,,,280,,,,https://www.wikidata.org/wiki/Q1565207
-Royal Navy,Royal Navy,SS Shepperton Ferry,5322544,,,,,1935,,,,,,,https://www.wikidata.org/wiki/Q16224148
+Royal Navy,Royal Navy,SS Shepperton Ferry,5322544,,,,,1935,,,,2839,,,https://www.wikidata.org/wiki/Q16224148
 Royal Navy,Royal Navy,HMS Hurworth,8401509,,United Kingdom,,,1986,,,38,384,,,https://www.wikidata.org/wiki/Q5632833
 Royal Navy,Royal Navy,HMS Navigator,8414661,,Togo,,,1985,,,96.98,3797,,,https://www.wikidata.org/wiki/Q83603741
 Royal Navy,Royal Navy,HMS Ranger,8937845,232696000,United Kingdom,,,1988,,,20.8,100,,,https://www.wikidata.org/wiki/Q5633987
@@ -36,7 +36,7 @@ Royal Navy,Royal Navy,HMS Hong Kong,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q1
 Royal Navy,Royal Navy,HMS Cutlass,,232035463,United Kingdom,,,2022,,,,,,,https://www.wikidata.org/wiki/Q109827119
 Royal Navy,Royal Navy,HMS Dagger,,232035462,United Kingdom,,,,,,,,,,https://www.wikidata.org/wiki/Q110140958
 Royal Navy,Royal Navy,XV Patrick Blackett,,,United Kingdom,,,,,,,,,,https://www.wikidata.org/wiki/Q113512012
-Royal Navy,Royal Navy,HMS Dagger,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q115804600
+Royal Navy,Royal Navy,HMS Dagger,,232035462,United Kingdom,,,,,,,,,,https://www.wikidata.org/wiki/Q115804600
 Royal Navy,Royal Navy,HMS Anson,,,,,,,,,97,,,,https://www.wikidata.org/wiki/Q11707701
 Royal Navy,Royal Navy,HDMS Ganges,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q12316938
 Royal Navy,Royal Navy,HMS Astute,,,,,,2010,,,97,,,,https://www.wikidata.org/wiki/Q1236027
@@ -47,25 +47,25 @@ Royal Navy,Royal Navy,HMS TB 37,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q13129
 Royal Navy,Royal Navy,HMS Endeavour,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q131302904
 Royal Navy,Royal Navy,HMS Melik,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q131303085
 Royal Navy,Royal Navy,HMS Northbrook,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q131303247
-Royal Navy,Royal Navy,HMS Almanzora,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q131303501
-Royal Navy,Royal Navy,HMS Andes,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q131303516
-Royal Navy,Royal Navy,SS Digby,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q131303606
-Royal Navy,Royal Navy,HMS Avoca,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q131303777
-Royal Navy,Royal Navy,HMS Changuinola,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q131303809
-Royal Navy,Royal Navy,HMS City of London,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q131303834
-Royal Navy,Royal Navy,HMS Gloucestershire,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q131303933
-Royal Navy,Royal Navy,HMS Hildebrand,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q131303952
-Royal Navy,Royal Navy,Morea,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q131304047
-Royal Navy,Royal Navy,Emil L. Boas,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q131304069
-Royal Navy,Royal Navy,Orcoma,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q131304228
-Royal Navy,Royal Navy,Orvieto,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q131304298
-Royal Navy,Royal Navy,SS Patuca,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q131304771
-Royal Navy,Royal Navy,SS Coronado,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q131304921
-Royal Navy,Royal Navy,SS Lama,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q131305101
-Royal Navy,Royal Navy,SS Lunka,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q131305109
-Royal Navy,Royal Navy,HMS Lord Minto,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q131308238
-Royal Navy,Royal Navy,HMS Merlin,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q131308252
-Royal Navy,Royal Navy,HMS Saxon,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q131308278
+Royal Navy,Royal Navy,HMS Almanzora,,,,,,,,,,16034,,,https://www.wikidata.org/wiki/Q131303501
+Royal Navy,Royal Navy,HMS Andes,,,,,,,,,,15620,,,https://www.wikidata.org/wiki/Q131303516
+Royal Navy,Royal Navy,SS Digby,,,,,,,,,,3966,,,https://www.wikidata.org/wiki/Q131303606
+Royal Navy,Royal Navy,HMS Avoca,,,,,,,,,,11073,,,https://www.wikidata.org/wiki/Q131303777
+Royal Navy,Royal Navy,HMS Changuinola,,,,,,,,,,5978,,,https://www.wikidata.org/wiki/Q131303809
+Royal Navy,Royal Navy,HMS City of London,,,,,,,,,,8917,,,https://www.wikidata.org/wiki/Q131303834
+Royal Navy,Royal Navy,HMS Gloucestershire,,,,,,,,,,8124,,,https://www.wikidata.org/wiki/Q131303933
+Royal Navy,Royal Navy,HMS Hildebrand,,,,,,,,,,6991,,,https://www.wikidata.org/wiki/Q131303952
+Royal Navy,Royal Navy,Morea,,,,,,,,,,10890,,,https://www.wikidata.org/wiki/Q131304047
+Royal Navy,Royal Navy,Emil L. Boas,,,,,,,,,,6014,,,https://www.wikidata.org/wiki/Q131304069
+Royal Navy,Royal Navy,Orcoma,,,,,,,,,,11571,,,https://www.wikidata.org/wiki/Q131304228
+Royal Navy,Royal Navy,Orvieto,,,,,,,,,,12130,,,https://www.wikidata.org/wiki/Q131304298
+Royal Navy,Royal Navy,SS Patuca,,,,,,,,,,6103,,,https://www.wikidata.org/wiki/Q131304771
+Royal Navy,Royal Navy,SS Coronado,,,,,,,,,,6539,,,https://www.wikidata.org/wiki/Q131304921
+Royal Navy,Royal Navy,SS Lama,,,,,,,,,,2198,,,https://www.wikidata.org/wiki/Q131305101
+Royal Navy,Royal Navy,SS Lunka,,,,,,,,,,2193,,,https://www.wikidata.org/wiki/Q131305109
+Royal Navy,Royal Navy,HMS Lord Minto,,,,,,,,,,295,,,https://www.wikidata.org/wiki/Q131308238
+Royal Navy,Royal Navy,HMS Merlin,,,,,,,,,,186,,,https://www.wikidata.org/wiki/Q131308252
+Royal Navy,Royal Navy,HMS Saxon,,,,,,,,,,239,,,https://www.wikidata.org/wiki/Q131308278
 Royal Navy,Royal Navy,SS Cavendish,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q131310157
 Royal Navy,Royal Navy,HMS Wolf,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q131400747
 Royal Navy,Royal Navy,HMS Wolf,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q131400754
@@ -101,7 +101,7 @@ Royal Navy,Royal Navy,HMS Blunham,,,,,,1953,,,,,,,https://www.wikidata.org/wiki/
 Royal Navy,Royal Navy,HMS Charger,,,United Kingdom,,,1988,,,,,,,https://www.wikidata.org/wiki/Q5631834
 Royal Navy,Royal Navy,HMS Dartmouth,,,Kingdom of England,1702,,1693,,,,,,,https://www.wikidata.org/wiki/Q5632076
 Royal Navy,Royal Navy,HMS Dasher,,,United Kingdom,,,1988,,,,,,,https://www.wikidata.org/wiki/Q5632080
-Royal Navy,Royal Navy,HMS Diana,,,United Kingdom,,,,,,,,,,https://www.wikidata.org/wiki/Q5632136
+Royal Navy,Royal Navy,HMS Diana,,,United Kingdom,,,,1835,,,,,,https://www.wikidata.org/wiki/Q5632136
 Royal Navy,Royal Navy,HMS Example,,,United Kingdom,,,1994,,,,,,,https://www.wikidata.org/wiki/Q5632348
 Royal Navy,Royal Navy,HMS Exploit,,,United Kingdom,,,1988,,,,,,,https://www.wikidata.org/wiki/Q5632360
 Royal Navy,Royal Navy,HMS Explorer,,,United Kingdom,,,1986,,,,,,,https://www.wikidata.org/wiki/Q5632363
@@ -127,5 +127,5 @@ Royal Navy,Royal Navy,Swan,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q5769668
 Royal Navy,Royal Navy,Black Joke,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q5769675
 Royal Navy,Royal Navy,HMS LC(G)T 1,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q6484591
 Royal Navy,Royal Navy,HMS Bathurst,,,United Kingdom of Great Britain and Ireland,,,,,,,,,,https://www.wikidata.org/wiki/Q66411727
-Royal Navy,Royal Navy,PS Glen Rosa,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q7120840
+Royal Navy,Royal Navy,PS Glen Rosa,,,,,,,,,,306,,,https://www.wikidata.org/wiki/Q7120840
 Royal Navy,Royal Navy,Kinfauns Castle,,,United Kingdom,,,1899,,,515.3,9664,,,https://www.wikidata.org/wiki/Q74072036
