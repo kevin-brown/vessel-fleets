@@ -11,7 +11,7 @@
 | builder | 7 | CMA CGM page; class register |
 | beam | 4 | Class register |
 
-Ship names link to their CMA CGM pages. Links for pages not visited before are built from the name, so some may not exist.
+Linked names are CMA CGM pages with no screenshot yet. Links are mostly built from the name, so some may not exist.
 Another 7 lack TEU because their pages show 0; they look like car carriers.
 
 ## TEU or deadweight: CMA CGM pages to screenshot
@@ -142,9 +142,9 @@ Their pages have been read; these gaps need another source.
 
 | Ship | IMO | Missing |
 |---|---|---|
-| [CMA CGM Silverstone](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9953793/cma-cgm-silverstone) | 9953793 | Delivery date |
-| [CMA CGM Zingaro](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9926192/cma-cgm-zingaro) | 9926192 | Delivery date |
-| [Mont Ventoux](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9129586/mont-ventoux) | 9129586 | Builder (Visentini, no Wikidata item) |
+| CMA CGM Silverstone | 9953793 | Delivery date |
+| CMA CGM Zingaro | 9926192 | Delivery date |
+| Mont Ventoux | 9129586 | Builder (Visentini, no Wikidata item) |
 
 ## Yard number, home port, builder and beam
 
@@ -155,42 +155,42 @@ Search by IMO number.
 | Ship | IMO | Missing |
 |---|---|---|
 | [APL Oceania](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436070/apl-oceania) | 9436070 | beam |
-| [CMA CGM Abu Dhabi](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9802499/cma-cgm-abu-dhabi) | 9802499 | yard no. |
+| CMA CGM Abu Dhabi | 9802499 | yard no. |
 | [CMA CGM Alhambra](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9961336/cma-cgm-alhambra) | 9961336 | home port |
 | [CMA CGM Argentina](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839909/cma-cgm-argentina) | 9839909 | beam |
 | [CMA CGM Aristote](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9360154/cma-cgm-aristote) | 9360154 | yard no. |
-| [CMA CGM Arkansas](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9722651/cma-cgm-arkansas) | 9722651 | yard no. |
-| [CMA CGM Concorde](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839208/cma-cgm-concorde) | 9839208 | yard no. |
+| CMA CGM Arkansas | 9722651 | yard no. |
+| CMA CGM Concorde | 9839208 | yard no. |
 | [CMA CGM Debussy](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9445576/cma-cgm-debussy) | 9445576 | beam |
-| [CMA CGM Escurial](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9961374/cma-cgm-escurial) | 9961374 | home port |
-| [CMA CGM Francoise Sagan](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9356696/cma-cgm-francoise-sagan) | 9356696 | yard no. |
-| [CMA CGM Grand Palais](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9987225/cma-cgm-grand-palais) | 9987225 | home port |
-| [CMA CGM Indianapolis](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9953717/cma-cgm-indianapolis) | 9953717 | builder |
-| [CMA CGM Jacques Junior](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9722716/cma-cgm-jacques-junior) | 9722716 | yard no. |
+| CMA CGM Escurial | 9961374 | home port |
+| CMA CGM Francoise Sagan | 9356696 | yard no. |
+| CMA CGM Grand Palais | 9987225 | home port |
+| CMA CGM Indianapolis | 9953717 | builder |
+| CMA CGM Jacques Junior | 9722716 | yard no. |
 | [CMA CGM Kribi](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9694543/cma-cgm-kribi) | 9694543 | yard no. |
 | [CMA CGM Laguna](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938171/cma-cgm-laguna) | 9938171 | home port |
 | [CMA CGM Lekki](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9694555/cma-cgm-lekki) | 9694555 | yard no. |
-| [CMA CGM Leo](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9399208/cma-cgm-leo) | 9399208 | yard no. |
-| [CMA CGM Libra](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9399193/cma-cgm-libra) | 9399193 | yard no. |
-| [CMA CGM Lorenzaccio](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1021104/cma-cgm-lorenzaccio) | 1021104 | yard no., home port, builder |
-| [CMA CGM Monaco](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9946075/cma-cgm-monaco) | 9946075 | builder |
+| CMA CGM Leo | 9399208 | yard no. |
+| CMA CGM Libra | 9399193 | yard no. |
+| CMA CGM Lorenzaccio | 1021104 | yard no., home port, builder |
+| CMA CGM Monaco | 9946075 | builder |
 | [CMA CGM Niagara](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9722675/cma-cgm-niagara) | 9722675 | yard no. |
 | [CMA CGM Norma](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9299812/cma-cgm-norma) | 9299812 | yard no. |
-| [CMA CGM Osaka](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9400291/cma-cgm-osaka) | 9400291 | yard no. |
-| [CMA CGM Petra](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9977701/cma-cgm-petra) | 9977701 | home port |
+| CMA CGM Osaka | 9400291 | yard no. |
+| CMA CGM Petra | 9977701 | home port |
 | [CMA CGM Platon](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9362437/cma-cgm-platon) | 9362437 | yard no. |
 | [CMA CGM Puget](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9248124/cma-cgm-puget) | 9248124 | yard no. |
-| [CMA CGM Santos](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9649835/cma-cgm-santos) | 9649835 | yard no. |
-| [CMA CGM Sorbonne](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839210/cma-cgm-sorbonne) | 9839210 | yard no. |
-| [CMA CGM Tanya](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9722704/cma-cgm-tanya) | 9722704 | yard no. |
-| [CMA CGM Tigris](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9705067/cma-cgm-tigris) | 9705067 | yard no. |
+| CMA CGM Santos | 9649835 | yard no. |
+| CMA CGM Sorbonne | 9839210 | yard no. |
+| CMA CGM Tanya | 9722704 | yard no. |
+| CMA CGM Tigris | 9705067 | yard no. |
 | [CMA CGM Tokyo](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9629380/cma-cgm-tokyo) | 9629380 | beam |
-| [CMA CGM Ural](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9705079/cma-cgm-ural) | 9705079 | yard no. |
-| [CMA CGM Visby](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9961324/cma-cgm-visby) | 9961324 | home port |
-| [CMA CGM Xiamen](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9400069/cma-cgm-xiamen) | 9400069 | yard no. |
-| [Mont Ventoux](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9129586/mont-ventoux) | 9129586 | yard no., builder |
+| CMA CGM Ural | 9705079 | yard no. |
+| CMA CGM Visby | 9961324 | home port |
+| CMA CGM Xiamen | 9400069 | yard no. |
+| Mont Ventoux | 9129586 | yard no., builder |
 | [President Grant](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938339/president-grant) | 9938339 | home port |
-| [President JQ Adams](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938327/president-jq-adams) | 9938327 | home port |
+| President JQ Adams | 9938327 | home port |
 | [President LB Johnson](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938377/president-lb-johnson) | 9938377 | home port |
 | [President Monroe](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938365/president-monroe) | 9938365 | home port |
 
@@ -198,28 +198,28 @@ Search by IMO number.
 
 | Ship | IMO | Missing |
 |---|---|---|
-| [CMA CGM Chile](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839935/cma-cgm-chile) | 9839935 | yard no., home port |
-| [CMA CGM Daytona](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9976654/cma-cgm-daytona) | 9976654 | yard no., home port, builder |
-| [CMA CGM Dolomites](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9926221/cma-cgm-dolomites) | 9926221 | yard no., home port |
-| [CMA CGM Estoril](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9964297/cma-cgm-estoril) | 9964297 | yard no., home port |
-| [CMA CGM Etosha](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9926219/cma-cgm-etosha) | 9926219 | yard no., home port |
-| [CMA CGM Hope](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9897755/cma-cgm-hope) | 9897755 | yard no., home port |
-| [CMA CGM Iguacu](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9859131/cma-cgm-iguacu) | 9859131 | yard no. |
-| [CMA CGM Le Mans](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9994125/cma-cgm-le-mans) | 9994125 | yard no., home port, builder |
-| [CMA CGM Masai Mara](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9925825/cma-cgm-masai-mara) | 9925825 | yard no., home port |
-| [CMA CGM Monza](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9953808/cma-cgm-monza) | 9953808 | yard no., home port, builder |
-| [CMA CGM Scandola](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9859129/cma-cgm-scandola) | 9859129 | yard no. |
-| [CMA CGM Silverstone](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9953793/cma-cgm-silverstone) | 9953793 | yard no., home port |
-| [CMA CGM Unity](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9897767/cma-cgm-unity) | 9897767 | yard no., home port |
-| [CMA CGM Valencia](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9322358/cma-cgm-valencia) | 9322358 | yard no., home port |
-| [CMA CGM Zingaro](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9926192/cma-cgm-zingaro) | 9926192 | yard no., home port |
-| [Edison](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9463011/edison) | 9463011 | yard no., home port |
+| CMA CGM Chile | 9839935 | yard no., home port |
+| CMA CGM Daytona | 9976654 | yard no., home port, builder |
+| CMA CGM Dolomites | 9926221 | yard no., home port |
+| CMA CGM Estoril | 9964297 | yard no., home port |
+| CMA CGM Etosha | 9926219 | yard no., home port |
+| CMA CGM Hope | 9897755 | yard no., home port |
+| CMA CGM Iguacu | 9859131 | yard no. |
+| CMA CGM Le Mans | 9994125 | yard no., home port, builder |
+| CMA CGM Masai Mara | 9925825 | yard no., home port |
+| CMA CGM Monza | 9953808 | yard no., home port, builder |
+| CMA CGM Scandola | 9859129 | yard no. |
+| CMA CGM Silverstone | 9953793 | yard no., home port |
+| CMA CGM Unity | 9897767 | yard no., home port |
+| CMA CGM Valencia | 9322358 | yard no., home port |
+| CMA CGM Zingaro | 9926192 | yard no., home port |
+| Edison | 9463011 | yard no., home port |
 
 ### Not listed by IACS (1)
 
 | Ship | IMO | Missing |
 |---|---|---|
-| [CMA CGM Lyra](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9410806/cma-cgm-lyra) | 9410806 | yard no. |
+| CMA CGM Lyra | 9410806 | yard no. |
 
 ## Ships with no Wikidata item
 
@@ -238,7 +238,7 @@ From the Equasis list of 446 ships with CMA CGM in the name (26 December 2026). 
 
 ### Items with no CMA CGM operator
 
-Send the CMA CGM ship page (linked) or the Equasis history for any that are still in the fleet. The two 1980 ships may be long gone.
+Send the CMA CGM ship page or the Equasis history for any that are still in the fleet. The two 1980 ships may be long gone.
 
 | Ship | IMO | Built | Equasis flag |
 |---|---|---|---|
