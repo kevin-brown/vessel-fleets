@@ -16,7 +16,7 @@ Q5633968|P587|"235009940"|P585|+2026-12-15T00:00:00Z/11|S854|"https://www.vessel
 Q5634357|P587|"235009950"|P585|+2026-12-04T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/235009950"|S813|+2026-12-28T00:00:00Z/11|!S854|"https://www.marinevesseltraffic.com/nato-navy-warships/type/Patrol%20Ship"|S813|+2026-12-28T00:00:00Z/11
 Q5634701|P587|"232002978"|P585|+2026-12-15T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/232002978"|S813|+2026-12-28T00:00:00Z/11|!S854|"https://www.marinevesseltraffic.com/nato-navy-warships/type/Patrol%20Ship"|S813|+2026-12-28T00:00:00Z/11
 Q48816697|P587|"232015144"|P585|+2026-10-28T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/232015144"|S813|+2026-12-28T00:00:00Z/11
-Q5632833|P587|"234600000"|P585|+2026-12-16T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/234600000"|S813|+2026-12-28T00:00:00Z/11
+Q5632833|P587|"234600000"|P585|+2026-12-16T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/234600000"|S813|+2026-12-28T00:00:00Z/11|!S854|"https://www.marinevesseltraffic.com/nato-navy-warships/type/Mine%20Hunter"|S813|+2026-12-28T00:00:00Z/11
 Q5631495|P587|"234567000"|P585|+2026-11-04T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/4906783"|S813|+2026-12-28T00:00:00Z/11
 Q5631812|P587|"234580000"|P585|+2026-12-15T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/4906599"|S813|+2026-12-28T00:00:00Z/11
 Q5634430|P587|"234638000"|P585|+2026-11-23T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/8949721"|S813|+2026-12-28T00:00:00Z/11|!S854|"https://www.marinevesseltraffic.com/nato-navy-warships/type/Frigate"|S813|+2026-12-28T00:00:00Z/11
@@ -83,3 +83,11 @@ Q3643936|P2317|"GPLB"|S854|"https://www.marinevesseltraffic.com/nato-navy-warshi
 Q5632986|P587|"234606000"|P585|+2026-12-28T00:00:00Z/11|S854|"https://www.marinevesseltraffic.com/nato-navy-warships/type/Frigate"|S813|+2026-12-28T00:00:00Z/11
 Q5633846|P2317|"GDIS"|S854|"https://www.marinevesseltraffic.com/nato-navy-warships/type/Frigate"|S813|+2026-12-28T00:00:00Z/11
 Q5634063|P587|"234630000"|P585|+2026-12-28T00:00:00Z/11|S854|"https://www.marinevesseltraffic.com/nato-navy-warships/type/Frigate"|S813|+2026-12-28T00:00:00Z/11
+Q5631495|P2317|"GCUL"|S854|"https://www.marinevesseltraffic.com/nato-navy-warships/type/Mine%20Hunter"|S813|+2026-12-28T00:00:00Z/11
+Q269416|P2317|"GBPD"|S854|"https://www.marinevesseltraffic.com/nato-navy-warships/type/Mine%20Hunter"|S813|+2026-12-28T00:00:00Z/11
+Q5633742|P2317|"GCUI"|S854|"https://www.marinevesseltraffic.com/nato-navy-warships/type/Mine%20Hunter"|S813|+2026-12-28T00:00:00Z/11
+Q5633731|P2317|"GCUJ"|S854|"https://www.marinevesseltraffic.com/nato-navy-warships/type/Mine%20Hunter"|S813|+2026-12-28T00:00:00Z/11
+Q5634323|P2317|"GCVO"|S854|"https://www.marinevesseltraffic.com/nato-navy-warships/type/Mine%20Hunter"|S813|+2026-12-28T00:00:00Z/11
+Q269416|P587|"234582000"|P585|+2026-12-28T00:00:00Z/11|S854|"https://www.marinevesseltraffic.com/nato-navy-warships/type/Mine%20Hunter"|S813|+2026-12-28T00:00:00Z/11
+Q1429444|P587|"234612000"|P585|+2026-12-28T00:00:00Z/11|S854|"https://www.marinevesseltraffic.com/nato-navy-warships/type/Amphibious%20Ship"|S813|+2026-12-28T00:00:00Z/11
+Q453570|P2317|"GDIV"|S854|"https://www.marinevesseltraffic.com/nato-navy-warships/type/Amphibious%20Ship"|S813|+2026-12-28T00:00:00Z/11
