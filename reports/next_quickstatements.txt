@@ -257,3 +257,72 @@ Q84255508|P793|Q14592615|P585|+2015-12-18T00:00:00Z/11|S854|"https://vesselregis
 Q84255508|P571|+2017-03-08T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G35346"|S1476|en:"DNV Vessel Register: CMA CGM JANE (IMO 9780665)"|S813|+2026-12-28T00:00:00Z/11
 Q84255508|P176|Q489195|S854|"https://vesselregister.dnv.com/vesselregister/details/G35346"|S1476|en:"DNV Vessel Register: CMA CGM JANE (IMO 9780665)"|S813|+2026-12-28T00:00:00Z/11
 Q84255508|P617|"266"|S854|"https://vesselregister.dnv.com/vesselregister/details/G35346"|S1476|en:"DNV Vessel Register: CMA CGM JANE (IMO 9780665)"|S813|+2026-12-28T00:00:00Z/11
+Q83641902|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350044/apl-california"|S1476|en:"CMA CGM Group fleet: APL CALIFORNIA"|S813|+2026-12-28T00:00:00Z/11
+Q83641902|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350044/apl-california"|S1476|en:"CMA CGM Group fleet: APL CALIFORNIA"|S813|+2026-12-28T00:00:00Z/11
+Q83641902|P2317|"9HA4773"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350044/apl-california"|S1476|en:"CMA CGM Group fleet: APL CALIFORNIA"|S813|+2026-12-28T00:00:00Z/11
+Q83641902|P176|Q8207464|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350044/apl-california"|S1476|en:"CMA CGM Group fleet: APL CALIFORNIA"|S813|+2026-12-28T00:00:00Z/11
+Q83641902|P2052|24.95U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350044/apl-california"|S1476|en:"CMA CGM Group fleet: APL CALIFORNIA"|S813|+2026-12-28T00:00:00Z/11
+Q83641902|P4519|72912U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350044/apl-california"|S1476|en:"CMA CGM Group fleet: APL CALIFORNIA"|S813|+2026-12-28T00:00:00Z/11
+Q83641902|P2262|14U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350044/apl-california"|S1476|en:"CMA CGM Group fleet: APL CALIFORNIA"|S813|+2026-12-28T00:00:00Z/11
+Q83641902|P2043|293.18U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350044/apl-california"|S1476|en:"CMA CGM Group fleet: APL CALIFORNIA"|S813|+2026-12-28T00:00:00Z/11
+Q83641902|P2261|40U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350044/apl-california"|S1476|en:"CMA CGM Group fleet: APL CALIFORNIA"|S813|+2026-12-28T00:00:00Z/11
+Q83641902|P1093|72704|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350044/apl-california"|S1476|en:"CMA CGM Group fleet: APL CALIFORNIA"|S813|+2026-12-28T00:00:00Z/11
+Q83641902|P2790|26825|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350044/apl-california"|S1476|en:"CMA CGM Group fleet: APL CALIFORNIA"|S813|+2026-12-28T00:00:00Z/11
+Q83641902|P3437|Q187956|P2234|6282U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350044/apl-california"|S1476|en:"CMA CGM Group fleet: APL CALIFORNIA"|S813|+2026-12-28T00:00:00Z/11
+Q83641902|P571|+2009-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350044/apl-california"|S1476|en:"CMA CGM Group fleet: APL CALIFORNIA"|S813|+2026-12-28T00:00:00Z/11
+Q83641902|P1448|en:"APL California"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350044/apl-california"|S1476|en:"CMA CGM Group fleet: APL CALIFORNIA"|S813|+2026-12-28T00:00:00Z/11
+Q83645931|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350032/apl-florida"|S1476|en:"CMA CGM Group fleet: APL FLORIDA"|S813|+2026-12-28T00:00:00Z/11
+Q83645931|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350032/apl-florida"|S1476|en:"CMA CGM Group fleet: APL FLORIDA"|S813|+2026-12-28T00:00:00Z/11
+Q83645931|P2317|"9HA4766"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350032/apl-florida"|S1476|en:"CMA CGM Group fleet: APL FLORIDA"|S813|+2026-12-28T00:00:00Z/11
+Q83645931|P176|Q8207464|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350032/apl-florida"|S1476|en:"CMA CGM Group fleet: APL FLORIDA"|S813|+2026-12-28T00:00:00Z/11
+Q83645931|P2052|24.95U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350032/apl-florida"|S1476|en:"CMA CGM Group fleet: APL FLORIDA"|S813|+2026-12-28T00:00:00Z/11
+Q83645931|P4519|72447U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350032/apl-florida"|S1476|en:"CMA CGM Group fleet: APL FLORIDA"|S813|+2026-12-28T00:00:00Z/11
+Q83645931|P2262|14U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350032/apl-florida"|S1476|en:"CMA CGM Group fleet: APL FLORIDA"|S813|+2026-12-28T00:00:00Z/11
+Q83645931|P2043|293.18U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350032/apl-florida"|S1476|en:"CMA CGM Group fleet: APL FLORIDA"|S813|+2026-12-28T00:00:00Z/11
+Q83645931|P2261|40U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350032/apl-florida"|S1476|en:"CMA CGM Group fleet: APL FLORIDA"|S813|+2026-12-28T00:00:00Z/11
+Q83645931|P1093|72704|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350032/apl-florida"|S1476|en:"CMA CGM Group fleet: APL FLORIDA"|S813|+2026-12-28T00:00:00Z/11
+Q83645931|P2790|26825|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350032/apl-florida"|S1476|en:"CMA CGM Group fleet: APL FLORIDA"|S813|+2026-12-28T00:00:00Z/11
+Q83645931|P3437|Q187956|P2234|6282U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350032/apl-florida"|S1476|en:"CMA CGM Group fleet: APL FLORIDA"|S813|+2026-12-28T00:00:00Z/11
+Q83645931|P571|+2008-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350032/apl-florida"|S1476|en:"CMA CGM Group fleet: APL FLORIDA"|S813|+2026-12-28T00:00:00Z/11
+Q83645931|P1448|en:"APL Florida"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350032/apl-florida"|S1476|en:"CMA CGM Group fleet: APL FLORIDA"|S813|+2026-12-28T00:00:00Z/11
+Q52377200|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350018/apl-minnesota"|S1476|en:"CMA CGM Group fleet: APL MINNESOTA"|S813|+2026-12-28T00:00:00Z/11
+Q52377200|P8047|Q1014|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350018/apl-minnesota"|S1476|en:"CMA CGM Group fleet: APL MINNESOTA"|S813|+2026-12-28T00:00:00Z/11
+Q52377200|P2317|"A8NM5"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350018/apl-minnesota"|S1476|en:"CMA CGM Group fleet: APL MINNESOTA"|S813|+2026-12-28T00:00:00Z/11
+Q52377200|P176|Q8207464|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350018/apl-minnesota"|S1476|en:"CMA CGM Group fleet: APL MINNESOTA"|S813|+2026-12-28T00:00:00Z/11
+Q52377200|P2052|24.95U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350018/apl-minnesota"|S1476|en:"CMA CGM Group fleet: APL MINNESOTA"|S813|+2026-12-28T00:00:00Z/11
+Q52377200|P4519|72912U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350018/apl-minnesota"|S1476|en:"CMA CGM Group fleet: APL MINNESOTA"|S813|+2026-12-28T00:00:00Z/11
+Q52377200|P2262|14U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350018/apl-minnesota"|S1476|en:"CMA CGM Group fleet: APL MINNESOTA"|S813|+2026-12-28T00:00:00Z/11
+Q52377200|P2043|293.18U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350018/apl-minnesota"|S1476|en:"CMA CGM Group fleet: APL MINNESOTA"|S813|+2026-12-28T00:00:00Z/11
+Q52377200|P2261|40U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350018/apl-minnesota"|S1476|en:"CMA CGM Group fleet: APL MINNESOTA"|S813|+2026-12-28T00:00:00Z/11
+Q52377200|P1093|71787|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350018/apl-minnesota"|S1476|en:"CMA CGM Group fleet: APL MINNESOTA"|S813|+2026-12-28T00:00:00Z/11
+Q52377200|P2790|26914|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350018/apl-minnesota"|S1476|en:"CMA CGM Group fleet: APL MINNESOTA"|S813|+2026-12-28T00:00:00Z/11
+Q52377200|P3437|Q187956|P2234|6350U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350018/apl-minnesota"|S1476|en:"CMA CGM Group fleet: APL MINNESOTA"|S813|+2026-12-28T00:00:00Z/11
+Q52377200|P571|+2008-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350018/apl-minnesota"|S1476|en:"CMA CGM Group fleet: APL MINNESOTA"|S813|+2026-12-28T00:00:00Z/11
+Q52377200|P1448|en:"APL Minnesota"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350018/apl-minnesota"|S1476|en:"CMA CGM Group fleet: APL MINNESOTA"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q52377200$D4563C0B-B20E-4A3A-AFBD-0566C9418A38
+Q101899589|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350020/apl-new-jersey"|S1476|en:"CMA CGM Group fleet: APL NEW JERSEY"|S813|+2026-12-28T00:00:00Z/11
+Q101899589|P8047|Q1014|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350020/apl-new-jersey"|S1476|en:"CMA CGM Group fleet: APL NEW JERSEY"|S813|+2026-12-28T00:00:00Z/11
+Q101899589|P2317|"A8NM6"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350020/apl-new-jersey"|S1476|en:"CMA CGM Group fleet: APL NEW JERSEY"|S813|+2026-12-28T00:00:00Z/11
+Q101899589|P176|Q8207464|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350020/apl-new-jersey"|S1476|en:"CMA CGM Group fleet: APL NEW JERSEY"|S813|+2026-12-28T00:00:00Z/11
+Q101899589|P2052|24.95U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350020/apl-new-jersey"|S1476|en:"CMA CGM Group fleet: APL NEW JERSEY"|S813|+2026-12-28T00:00:00Z/11
+Q101899589|P4519|72912U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350020/apl-new-jersey"|S1476|en:"CMA CGM Group fleet: APL NEW JERSEY"|S813|+2026-12-28T00:00:00Z/11
+Q101899589|P2262|14U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350020/apl-new-jersey"|S1476|en:"CMA CGM Group fleet: APL NEW JERSEY"|S813|+2026-12-28T00:00:00Z/11
+Q101899589|P2043|293.18U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350020/apl-new-jersey"|S1476|en:"CMA CGM Group fleet: APL NEW JERSEY"|S813|+2026-12-28T00:00:00Z/11
+Q101899589|P2261|40U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350020/apl-new-jersey"|S1476|en:"CMA CGM Group fleet: APL NEW JERSEY"|S813|+2026-12-28T00:00:00Z/11
+Q101899589|P1093|71787|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350020/apl-new-jersey"|S1476|en:"CMA CGM Group fleet: APL NEW JERSEY"|S813|+2026-12-28T00:00:00Z/11
+Q101899589|P2790|26914|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350020/apl-new-jersey"|S1476|en:"CMA CGM Group fleet: APL NEW JERSEY"|S813|+2026-12-28T00:00:00Z/11
+Q101899589|P3437|Q187956|P2234|6350U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350020/apl-new-jersey"|S1476|en:"CMA CGM Group fleet: APL NEW JERSEY"|S813|+2026-12-28T00:00:00Z/11
+Q101899589|P571|+2008-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350020/apl-new-jersey"|S1476|en:"CMA CGM Group fleet: APL NEW JERSEY"|S813|+2026-12-28T00:00:00Z/11
+Q101899589|P1448|en:"APL New Jersey"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350020/apl-new-jersey"|S1476|en:"CMA CGM Group fleet: APL NEW JERSEY"|S813|+2026-12-28T00:00:00Z/11
+Q143121597|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9962524/cma-cgm-blossom"|S1476|en:"CMA CGM Group fleet: CMA CGM BLOSSOM"|S813|+2026-12-28T00:00:00Z/11
+Q143121597|P8047|Q804|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9962524/cma-cgm-blossom"|S1476|en:"CMA CGM Group fleet: CMA CGM BLOSSOM"|S813|+2026-12-28T00:00:00Z/11
+Q143121597|P2317|"3E2706"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9962524/cma-cgm-blossom"|S1476|en:"CMA CGM Group fleet: CMA CGM BLOSSOM"|S813|+2026-12-28T00:00:00Z/11
+Q143121597|P2052|18U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9962524/cma-cgm-blossom"|S1476|en:"CMA CGM Group fleet: CMA CGM BLOSSOM"|S813|+2026-12-28T00:00:00Z/11
+Q143121597|P4519|11817U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9962524/cma-cgm-blossom"|S1476|en:"CMA CGM Group fleet: CMA CGM BLOSSOM"|S813|+2026-12-28T00:00:00Z/11
+Q143121597|P2262|8.2U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9962524/cma-cgm-blossom"|S1476|en:"CMA CGM Group fleet: CMA CGM BLOSSOM"|S813|+2026-12-28T00:00:00Z/11
+Q143121597|P2043|141.9U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9962524/cma-cgm-blossom"|S1476|en:"CMA CGM Group fleet: CMA CGM BLOSSOM"|S813|+2026-12-28T00:00:00Z/11
+Q143121597|P2261|22.5U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9962524/cma-cgm-blossom"|S1476|en:"CMA CGM Group fleet: CMA CGM BLOSSOM"|S813|+2026-12-28T00:00:00Z/11
+Q143121597|P1093|9600|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9962524/cma-cgm-blossom"|S1476|en:"CMA CGM Group fleet: CMA CGM BLOSSOM"|S813|+2026-12-28T00:00:00Z/11
+Q143121597|P2790|4515|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9962524/cma-cgm-blossom"|S1476|en:"CMA CGM Group fleet: CMA CGM BLOSSOM"|S813|+2026-12-28T00:00:00Z/11
+Q143121597|P3437|Q187956|P2234|1096U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9962524/cma-cgm-blossom"|S1476|en:"CMA CGM Group fleet: CMA CGM BLOSSOM"|S813|+2026-12-28T00:00:00Z/11
+Q143121597|P1448|en:"CMA CGM Blossom"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9962524/cma-cgm-blossom"|S1476|en:"CMA CGM Group fleet: CMA CGM BLOSSOM"|S813|+2026-12-28T00:00:00Z/11

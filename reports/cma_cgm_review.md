@@ -15,7 +15,7 @@
 
 | Source | Ships | Items |
 |---|---|---|
-| CMA CGM ship pages | 32 | 60 |
+| CMA CGM ship pages | 27 | 27 |
 | IMO GISIS | 20 | 20 |
 | Bureau Veritas | 8 | 14 |
 
@@ -23,11 +23,6 @@
 
 | Ship | IMO | Could fill | Link |
 |---|---|---|---|
-| APL CALIFORNIA | 9350044 | operator, TEU, deadweight, speed, call sign, net tonnage, beam, draught, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350044/apl-california) |
-| APL NEW JERSEY | 9350020 | operator, TEU, deadweight, builder, call sign, net tonnage, beam, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350020/apl-new-jersey) |
-| APL FLORIDA | 9350032 | operator, TEU, deadweight, speed, flag, net tonnage, beam | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350032/apl-florida) |
-| APL MINNESOTA | 9350018 | operator, TEU, deadweight, speed, net tonnage, beam | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350018/apl-minnesota) |
-| CMA CGM BLOSSOM | 9962524 | operator, builder, speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9962524/cma-cgm-blossom) |
 | APL Boston | 9597496 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597496/apl-boston) |
 | APL Columbus | 9597525 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597525/apl-columbus) |
 | APL New York | 9597484 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597484/apl-new-york) |
@@ -178,11 +173,6 @@ Sources: the [CMA CGM fleet list](https://www.cmacgm-group.com/en/group/at-a-gla
 | CMA CGM JASMIN | [7819371](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7819371) | 1980 | – | Equasis name, Liberia flag; item has no operator; CMA CGM page 404s |
 | [CMA CGM OKAPI](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9189160/cma-cgm-okapi) | [9189160](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9189160) | 2000 | – | Equasis name, Bahamas flag; item has no operator; CMA CGM page 404s |
 | CMA CGM POTOMAC | [7809869](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7809869) | 1980 | – | Equasis name, United Kingdom flag; item has no operator; CMA CGM page 404s |
-| [APL CALIFORNIA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350044/apl-california) | [9350044](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9350044) | – | – | ClassNK search, Malta flag; [Q83641902](https://www.wikidata.org/wiki/Q83641902) has no operator. The name alone does not show that CMA CGM operates it |
-| [APL FLORIDA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350032/apl-florida) | [9350032](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9350032) | – | – | ClassNK search, Malta flag; [Q83645931](https://www.wikidata.org/wiki/Q83645931) has no operator. The name alone does not show that CMA CGM operates it |
-| [APL MINNESOTA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350018/apl-minnesota) | [9350018](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9350018) | – | – | ClassNK search, Liberia flag; [Q52377200](https://www.wikidata.org/wiki/Q52377200) has no operator. The name alone does not show that CMA CGM operates it |
-| [APL NEW JERSEY](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9350020/apl-new-jersey) | [9350020](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9350020) | – | – | ClassNK search, Liberia flag; [Q101899589](https://www.wikidata.org/wiki/Q101899589) has no operator. The name alone does not show that CMA CGM operates it |
-| [CMA CGM BLOSSOM](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9962524/cma-cgm-blossom) | [9962524](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9962524) | 2023 | 1,096 | ClassNK record, Panama flag; [Q143121597](https://www.wikidata.org/wiki/Q143121597) has no operator |
 
 Another 44 ships on the list are due in 2027 or 2028 and have no item.
 
