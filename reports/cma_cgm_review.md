@@ -18,7 +18,7 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | Source | Ships | Items |
 |---|---|---|
 | CMA CGM ship pages | 50 | 75 |
-| IMO GISIS | 21 | 33 |
+| IMO GISIS | 20 | 32 |
 
 ## CMA CGM ship pages
 
@@ -88,7 +88,6 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | CMA CGM Abidjan | 9323481 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9323481) |
 | CMA CGM Estoril | 9964297 | name history | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9964297) |
 | CMA CGM Figaro | 9450600 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9450600) |
-| CMA CGM Fort St Georges | 9261918 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9261918) |
 | CMA CGM Ivanhoe | 9365805 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9365805) |
 | CMA CGM Le Mans | 9994125 | name history | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9994125) |
 | CMA CGM Osaka | 9400291 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9400291) |
@@ -120,7 +119,6 @@ Their register and CMA CGM page have been read or cannot supply these (Lloyd's R
 | CMA CGM Valencia | [9322358](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9322358) | yard no., home port |
 | CMA CGM Zingaro | [9926192](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9926192) | yard no., home port |
 | Edison | [9463011](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9463011) | yard no., home port |
-| Mont Ventoux | [9129586](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9129586) | yard no., builder |
 | CMA CGM Abu Dhabi | [9802499](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9802499) | yard no. |
 | CMA CGM Alhambra | [9961336](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9961336) | home port |
 | CMA CGM Aristote | [9360154](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9360154) | yard no. |
