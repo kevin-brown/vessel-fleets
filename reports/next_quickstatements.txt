@@ -187,6 +187,7 @@ Q143135631|P2043|135U11573|S854|"https://www.debinnenvaart.nl/schip/12662"|S1476
 Q143135578|P2261|11.45U11573|S854|"https://www.debinnenvaart.nl/schip/17370"|S1476|nl:"Viking Ullur (2019) – Vereniging De Binnenvaart"|S813|+2026-12-28T00:00:00Z/11
 Q143135578|P571|+2019-00-00T00:00:00Z/9|S854|"https://www.debinnenvaart.nl/schip/17370"|S1476|nl:"Viking Ullur (2019) – Vereniging De Binnenvaart"|S813|+2026-12-28T00:00:00Z/11
 Q143135578|P176|Q321221|S854|"https://www.debinnenvaart.nl/schip/17370"|S1476|nl:"Viking Ullur (2019) – Vereniging De Binnenvaart"|S813|+2026-12-28T00:00:00Z/11
+Q143135578|P2043|135U11573|S854|"https://www.debinnenvaart.nl/schip/17370"|S1476|nl:"Viking Ullur (2019) – Vereniging De Binnenvaart"|S813|+2026-12-28T00:00:00Z/11
 Q132859668|P2261|11.45U11573|S854|"https://www.debinnenvaart.nl/schip/17423"|S1476|nl:"Viking Vali (2019) – Vereniging De Binnenvaart"|S813|+2026-12-28T00:00:00Z/11
 Q132859668|P571|+2019-00-00T00:00:00Z/9|S854|"https://www.debinnenvaart.nl/schip/17423"|S1476|nl:"Viking Vali (2019) – Vereniging De Binnenvaart"|S813|+2026-12-28T00:00:00Z/11
 Q132859668|P176|Q321221|S854|"https://www.debinnenvaart.nl/schip/17423"|S1476|nl:"Viking Vali (2019) – Vereniging De Binnenvaart"|S813|+2026-12-28T00:00:00Z/11
@@ -211,3 +212,5 @@ Q143135607|P2261|11.45U11573|S854|"https://www.debinnenvaart.nl/schip/14102"|S14
 Q143135607|P571|+2015-00-00T00:00:00Z/9|S854|"https://www.debinnenvaart.nl/schip/14102"|S1476|nl:"Viking Vili (2015) – Vereniging De Binnenvaart"|S813|+2026-12-28T00:00:00Z/11
 Q143135607|P176|Q321221|S854|"https://www.debinnenvaart.nl/schip/14102"|S1476|nl:"Viking Vili (2015) – Vereniging De Binnenvaart"|S813|+2026-12-28T00:00:00Z/11
 Q143135607|P2043|135U11573|S854|"https://www.debinnenvaart.nl/schip/14102"|S1476|nl:"Viking Vili (2015) – Vereniging De Binnenvaart"|S813|+2026-12-28T00:00:00Z/11
+Q116732393|P2043|228.2U11573|S854|"https://www.fincantieri.com/en/business/products/cruise-ships/Viking-Mars"|S1476|en:"Fincantieri - Viking Mars"|S813|+2026-12-28T00:00:00Z/11
+Q143135661|P2043|137.16U11573|S854|"https://maritime-executive.com/article/viking-s-mississippi-river-cruise-ship-floated-out-at-edison-chouest"|S1476|en:"Viking’s Mississippi River Cruise Ship Floated Out at Edison Chouest"|S813|+2026-12-28T00:00:00Z/11
