@@ -19,11 +19,12 @@ Q143166283.
   Q10513202 (Gotlands långresor) was withdrawn while you investigate, along
   with any change to its class (now "cruiser"). The cruiser itself is Q2594353.
 
-## Next batch: identifiers from VesselFinder
+## Identifiers from VesselFinder
 
-`reports/next_quickstatements.txt`, 21 lines: MMSI for 19 ships and IMO numbers
-for the tugs Hector and Hercules, each citing its VesselFinder page. Left out:
-the 46/47 series "IMO numbers" VesselFinder shows without an MMSI or position.
+[Batch 93034](https://qs-dev.toolforge.org/batch/93034/): all 21 lines are on
+Wikidata. MMSI for 19 ships and IMO numbers for the tugs Hector and Hercules.
+Left out: the 46/47 series "IMO numbers" VesselFinder shows without an MMSI or
+position.
 
 Left to look at:
 
