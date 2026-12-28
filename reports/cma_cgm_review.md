@@ -17,7 +17,6 @@
 |---|---|---|
 | CMA CGM ship pages | 41 | 41 |
 | IMO GISIS | 21 | 21 |
-| ABS | 2 | 12 |
 
 ## CMA CGM ship pages
 
@@ -90,13 +89,6 @@
 | He Run Xiang Mao | 1054840 | build date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1054840) |
 | Seatrade Belgie | 1108471 | build date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1108471) |
 | Xuan Teng Ji Yun | 1023164 | build date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1023164) |
-
-## ABS
-
-| Ship | IMO | Could fill | Link |
-|---|---|---|---|
-| APL Maytha | 1105364 | deadweight, builder, build date, yard no., length, beam | [record](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1105364) |
-| APL Molly | 1105376 | deadweight, builder, build date, yard no., length, beam | [record](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1105376) |
 
 ## Needs another source
 
