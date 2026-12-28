@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 92
+- **No end date:** 91
 - **A date but no source:** 2
 
 Current as of 28 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -20,12 +20,11 @@ Current as of 28 December 2026. It assumes the lines already in the other QuickS
 |---|---|---|---|---|
 | Golden Hind | [Q546198](https://www.wikidata.org/wiki/Q546198) | 1577 galleon, flagship of Francis Drake's circumnavigation | [article](https://en.wikipedia.org/wiki/Golden_Hind) |  |
 
-### 1800 to 1859 (15)
+### 1800 to 1859 (14)
 
 | Ship | Item | Description | Wikipedia | Three Decks |
 |---|---|---|---|---|
 | HMS Chatham | [Q130388160](https://www.wikidata.org/wiki/Q130388160) | 1811 Aid-class storeship |  |  |
-| HMS Maidstone | [Q130388217](https://www.wikidata.org/wiki/Q130388217) | 1811 Apollo-class fifth-rate frigate |  | [5231](https://threedecks.org/index.php?display_type=show_ship&id=5231) |
 | HMS Lacedemonian | [Q130600949](https://www.wikidata.org/wiki/Q130600949) | 1812 Leda-class fifth-rate frigate |  |  |
 | HMS Araxes | [Q130600970](https://www.wikidata.org/wiki/Q130600970) | 1813 Leda-class fifth-rate frigate |  | [3100](https://threedecks.org/index.php?display_type=show_ship&id=3100) |
 | HMS Tanais | [Q130600971](https://www.wikidata.org/wiki/Q130600971) | 1813 Leda-class fifth-rate frigate |  | [7067](https://threedecks.org/index.php?display_type=show_ship&id=7067) |
