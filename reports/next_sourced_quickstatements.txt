@@ -5,3 +5,5 @@ Q7277330|P137|Q702116|P580|+2005-12-17T00:00:00Z/11|S143|Q328|S4656|"https://en.
 Q6719347|P137|Q333386|P580|somevalue|S854|"https://www.navsource.net/archives/09/54/545082.htm"|S1476|en:"NavSource Online: MV Cape Knox (AKR-5082)"|S813|+2026-12-28T00:00:00Z/11
 -STATEMENT|Q11698191$E3709F98-6017-4BA2-AB35-1A847F64C461
 Q11698191|P137|Q333386|P580|somevalue|S854|"https://www.navsource.net/archives/09/54/545083.htm"|S1476|en:"NavSource Online: MV Cape Kennedy (AKR-5083)"|S813|+2026-12-28T00:00:00Z/11
+Q6719347|P127|Q679743|S854|"https://www.navsource.net/archives/09/54/545082.htm"|S1476|en:"NavSource Online: MV Cape Knox (AKR-5082)"|S813|+2026-12-28T00:00:00Z/11
+Q11698191|P127|Q679743|S854|"https://www.navsource.net/archives/09/54/545083.htm"|S1476|en:"NavSource Online: MV Cape Kennedy (AKR-5083)"|S813|+2026-12-28T00:00:00Z/11
