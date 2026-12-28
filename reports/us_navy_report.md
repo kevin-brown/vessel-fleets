@@ -53,7 +53,7 @@ Guam rank reset, 23 service events and the DANFS date corrections. Run and verif
 ## Foreign-named ships left alone
 
 - Vigra and Hessa (merged, lines added): the operator chose NavSource's end date, 12 October 1945. That conflicts with NavSource's own account of their wartime service under Norway; other accounts say October 1943.
-- HMAS Melbourne and Newcastle: Adelaide-class frigates carrying a US Navy statement; no source settles it.
+- HMAS Melbourne and Newcastle: Adelaide-class frigates built for the Royal Australian Navy. Their US Navy statements are removed in `next_wrong_fleet_quickstatements.txt`, and they are listed under "Ships with pending fixes".
 - ROCS Thái Nguyên: the item's alias is USS Riley, which went to Taiwan, not Vietnam. Not clear which ship it is.
 
 ## Ships lost in service, left alone
@@ -420,9 +420,9 @@ Grouped by reason. Each ship is in the first group that fits. Only ships still i
 | Royal Navy names | 12 | 3 |
 | Built before 1900, with no leaving date on record | 221 | 248 |
 | Built 1900 to 1945, with no leaving date on record | 262 | 598 |
-| Built 1946 to 1991, with no leaving date on record | 68 | 29 |
+| Built 1946 to 1991, with no leaving date on record | 67 | 29 |
 
-Total still listed: **618**. Not listed: 236 current ships in the register, 37 others from 1992 on, and 413 with no date. Five more ships with pending fixes are listed in their own section at the end. Some of those are probably stale too.
+Total still listed: **617**. Not listed: 236 current ships in the register, 37 others from 1992 on, and 413 with no date. Six more ships with pending fixes are listed in their own section at the end. Some of those are probably stale too.
 
 ### 1. The register says it is gone (2)
 
@@ -1007,7 +1007,7 @@ Pending in: `next_danfs_quickstatements.txt` (36), `next_unmatched_more_quicksta
 - [USS Summit County](https://www.wikidata.org/wiki/Q7874453): 1945
 - [USS Sweetwater County](https://www.wikidata.org/wiki/Q108207913): 1945
 
-### 6. Built 1946 to 1991, with no leaving date on record (68)
+### 6. Built 1946 to 1991, with no leaving date on record (67)
 
 Weaker: not among the register's commissioned ships, and no leaving date found. The year is the earliest on record.
 
@@ -1077,7 +1077,6 @@ Pending in: `next_danfs_quickstatements.txt` (1), `next_unmatched_more_quickstat
 - [RV Pacific Escort I](https://www.wikidata.org/wiki/Q7278060): 1985
 - [USS Leyte Gulf](https://www.wikidata.org/wiki/Q495509): 1985
 - [Golden Bear](https://www.wikidata.org/wiki/Q2512671): 1986
-- [HMAS Newcastle](https://www.wikidata.org/wiki/Q644877): 1989
 - [MV American Tern](https://www.wikidata.org/wiki/Q11705386): 1989
 - [USS Cape Flattery](https://www.wikidata.org/wiki/Q139831920): 1989
 - [USS Hurricane](https://www.wikidata.org/wiki/Q7870312): 1991
@@ -1090,4 +1089,5 @@ Ships that were in the reason groups above but now have a line in an unrun file.
 - [SS Grand Canyon State](https://www.wikidata.org/wiki/Q7393766): 1964. Operator changed to Military Sealift Command from 27 October 1987, and the US Navy statement removed. Official names "SS President Polk" and "SS Grand Canyon State" added, with launch and alias. Fix in `next_grand_canyon_state_quickstatements.txt`.
 - [HNLMS Zwaardvis](https://www.wikidata.org/wiki/Q13728696): 1966. Royal Netherlands Navy submarine, not a US Navy ship. The US Navy statement is removed. Fix in `next_wrong_fleet_quickstatements.txt`.
 - [HMAS Melbourne](https://www.wikidata.org/wiki/Q744351): 1985. Built for the Royal Australian Navy, never a US Navy ship. The US Navy statement is removed. Fix in `next_wrong_fleet_quickstatements.txt`.
+- [HMAS Newcastle](https://www.wikidata.org/wiki/Q644877): 1989. Built for the Royal Australian Navy, never a US Navy ship. The US Navy statement is removed. Fix in `next_wrong_fleet_quickstatements.txt`.
 - [NOAAS Nancy Foster](https://www.wikidata.org/wiki/Q6954827): 1990. US Navy statement ends at the 2001 transfer, and a NOAA statement starts the same year. Fix in `next_nancy_foster_quickstatements.txt`.
