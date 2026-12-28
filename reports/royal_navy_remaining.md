@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 147
+- **No end date:** 144
 - **A date but no source:** 2
 
 Current as of 27 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -67,11 +67,10 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Liberty | [Q131401306](https://www.wikidata.org/wiki/Q131401306) | 1850 Racer-class brig-sloop |  |
 | HMY Victoria and Albert II | [Q9001759](https://www.wikidata.org/wiki/Q9001759) | 1855 royal yacht | [article](https://en.wikipedia.org/wiki/HMY_Victoria_and_Albert_%281855%29) |
 
-### 1860 to 1913 (43)
+### 1860 to 1913 (42)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
-| RMS Oceanic | [Q1968832](https://www.wikidata.org/wiki/Q1968832) | 1870 Oceanic-class ocean liner | [article](https://en.wikipedia.org/wiki/SS_Oceanic_%281870%29) |
 | HMS Thistle | [Q131308289](https://www.wikidata.org/wiki/Q131308289) | 1881 steam yacht |  |
 | HMS Dalhousie | [Q131303237](https://www.wikidata.org/wiki/Q131303237) | 1886 troopship |  |
 | HMS Marathon | [Q122147721](https://www.wikidata.org/wiki/Q122147721) | 1887 Marathon-class cruiser |  |
@@ -115,14 +114,12 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | SS Digby | [Q131303606](https://www.wikidata.org/wiki/Q131303606) | 1913 armed merchant cruiser |  |
 | SS Patuca | [Q131304771](https://www.wikidata.org/wiki/Q131304771) | 1913 reefer ship converted to armed merchant cruiser |  |
 
-### 1914 to 1945 (13)
+### 1914 to 1945 (11)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
 | HMS Almanzora | [Q131303501](https://www.wikidata.org/wiki/Q131303501) | 1914 mail ship converted to armed merchantman |  |
 | HMS Lord Minto | [Q131308238](https://www.wikidata.org/wiki/Q131308238) | 1914 naval trawler |  |
-| HMS Amarylis | [Q131405443](https://www.wikidata.org/wiki/Q131405443) | 1915 Arabis-class minesweeper |  |
-| HMS Lliy | [Q131405422](https://www.wikidata.org/wiki/Q131405422) | 1915 Acacia-class sloop-of-war |  |
 | HMS Mimi and HMS Toutou | [Q550478](https://www.wikidata.org/wiki/Q550478) | 1915 motor launches | [article](https://en.wikipedia.org/wiki/HMS_Mimi_and_HMS_Toutou) |
 | SS Coronado | [Q131304921](https://www.wikidata.org/wiki/Q131304921) | 1915 armed merchant cruiser |  |
 | HMS Omega | [Q129168735](https://www.wikidata.org/wiki/Q129168735) | 1917 ship |  |
