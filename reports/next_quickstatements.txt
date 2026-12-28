@@ -484,3 +484,17 @@ LAST|P176|Q483231|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum
 LAST|P617|"4299"|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1123471"|S1476|en:"ABS Record: ARISTOFANIS (IMO 1123471)"|S813|+2026-12-28T00:00:00Z/11
 LAST|P587|"538013026"|P585|+2026-12-28T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/1123471"|S1476|en:"VesselFinder: ARISTOFANIS (IMO 1123471)"|S813|+2026-12-28T00:00:00Z/11
 LAST|P3437|Q187956|P2234|1800U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: ARISTOFANIS"|S813|+2026-12-27T00:00:00Z/11|!S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1123471"|S1476|en:"ABS Record: ARISTOFANIS (IMO 1123471)"|S813|+2026-12-28T00:00:00Z/11
+Q52345430|P8047|Q686|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: TB TAIYUAN (IMO 9157648), register number 00325F"|S813|+2026-12-28T00:00:00Z/11
+Q52345430|P532|Q37806|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: TB TAIYUAN (IMO 9157648), register number 00325F"|S813|+2026-12-28T00:00:00Z/11
+Q52345430|P2317|"YJSC8"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: TB TAIYUAN (IMO 9157648), register number 00325F"|S813|+2026-12-28T00:00:00Z/11
+Q52345430|P1093|40268|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: TB TAIYUAN (IMO 9157648), register number 00325F"|S813|+2026-12-28T00:00:00Z/11
+Q52345430|P2790|22352|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: TB TAIYUAN (IMO 9157648), register number 00325F"|S813|+2026-12-28T00:00:00Z/11
+Q52345430|P4519|49137U191118|P1013|Q1332978|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: TB TAIYUAN (IMO 9157648), register number 00325F"|S813|+2026-12-28T00:00:00Z/11
+Q52345430|P2043|259U11573|P1013|Q2358152|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: TB TAIYUAN (IMO 9157648), register number 00325F"|S813|+2026-12-28T00:00:00Z/11
+Q52345430|P2261|32.2U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: TB TAIYUAN (IMO 9157648), register number 00325F"|S813|+2026-12-28T00:00:00Z/11
+Q52345430|P2262|11.98U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: TB TAIYUAN (IMO 9157648), register number 00325F"|S813|+2026-12-28T00:00:00Z/11
+Q52345430|P176|Q497860|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: TB TAIYUAN (IMO 9157648), register number 00325F"|S813|+2026-12-28T00:00:00Z/11
+Q52345430|P617|"4059"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: TB TAIYUAN (IMO 9157648), register number 00325F"|S813|+2026-12-28T00:00:00Z/11
+Q52345430|P571|+1997-10-10T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: TB TAIYUAN (IMO 9157648), register number 00325F"|S813|+2026-12-28T00:00:00Z/11
+Q52345430|P1448|en:"TB Taiyuan"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: TB TAIYUAN (IMO 9157648), register number 00325F"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q52345430$8B5E9E9D-E63C-44D2-A694-2B4538A2D468

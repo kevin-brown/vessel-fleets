@@ -17,9 +17,9 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 
 | Source | Ships | Items |
 |---|---|---|
-| CMA CGM ship pages | 172 | 374 |
-| IMO GISIS | 22 | 36 |
-| Bureau Veritas | 16 | 31 |
+| CMA CGM ship pages | 172 | 368 |
+| IMO GISIS | 21 | 33 |
+| Bureau Veritas | 15 | 22 |
 
 ## CMA CGM ship pages
 
@@ -47,7 +47,6 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | HE RUN XIANG MAO | 1054840 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1054840/he-run-xiang-mao) |
 | SEATRADE BELGIE | 1108471 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1108471/seatrade-belgie) |
 | SIMPLY THE BEST | 1146631 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1146631/simply-the-best) |
-| TB TAIYUAN | 9157648 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9157648/tb-taiyuan) |
 | XUAN TENG JI YUN | 1023164 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1023164/xuan-teng-ji-yun) |
 | CMA CGM Tokyo | 9629380 | beam, TEU, deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9629380/cma-cgm-tokyo) |
 | APL Oceania | 9436070 | beam, TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436070/apl-oceania) |
@@ -191,6 +190,7 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | SEA OF LUCK | 9202481 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9202481/sea-of-luck) |
 | SEATRADE NEDERLAND | 1108469 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1108469/seatrade-nederland) |
 | SHUN LONG | 9159646 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9159646/shun-long) |
+| TB TAIYUAN | 9157648 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9157648/tb-taiyuan) |
 | TONSBERG | 9216999 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9216999/tonsberg) |
 | WADI ALRAYAN | 9208875 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208875/wadi-alrayan) |
 | WANEN | 9155377 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9155377/wanen) |
@@ -207,7 +207,6 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | HE RUN XIANG MAO | 1054840 | flag, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1054840) |
 | SEATRADE BELGIE | 1108471 | flag, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1108471) |
 | SIMPLY THE BEST | 1146631 | flag, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1146631) |
-| TB TAIYUAN | 9157648 | flag, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9157648) |
 | XUAN TENG JI YUN | 1023164 | flag, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1023164) |
 | CMA CGM Abidjan | 9323481 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9323481) |
 | CMA CGM Estoril | 9964297 | name history | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9964297) |
@@ -229,7 +228,6 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 
 | Ship | IMO | Could fill | Link |
 |---|---|---|---|
-| TB TAIYUAN | 9157648 | deadweight, yard no., home port, builder, beam, flag, call sign, build date, tonnage | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
 | CMA CGM Lorenzaccio | 1021104 | yard no., home port, builder | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
 | CMA CGM Niagara | 9722675 | yard no., TEU, deadweight | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
 | CMA CGM Tokyo | 9629380 | beam, TEU, deadweight | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
