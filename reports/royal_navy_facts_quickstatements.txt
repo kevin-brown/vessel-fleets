@@ -78,7 +78,9 @@ Q131303205|P176|Q2578470|S854|"https://www.dreadnoughtproject.org/tfs/index.php/
 Q131308286|P137|Q172771|P580|+1915-06-05T00:00:00Z/11|S854|"https://www.naval-history.net/OWShips-WW1-33-HMS_Atalanta.htm"|S813|+2026-12-28T00:00:00Z/11
 Q131308286|P879|"020"|S854|"https://www.naval-history.net/OWShips-WW1-33-HMS_Atalanta.htm"|S813|+2026-12-28T00:00:00Z/11
 Q131308286|P1093|1303|S854|"https://www.naval-history.net/OWShips-WW1-33-HMS_Atalanta.htm"|S813|+2026-12-28T00:00:00Z/11
-Q131303989|P137|Q172771|P580|+1914-08-03T00:00:00Z/11|S854|"https://www.benjidog.co.uk/MClass/Macedonia1904.php"|S813|+2026-12-28T00:00:00Z/11
+Q131303989|P137|Q172771|P580|+1914-08-00T00:00:00Z/10|S854|"https://www.naval-history.net/OWShips-WW1-08-HMS_Macedonia.htm"|S813|+2026-12-28T00:00:00Z/11
+Q131303989|P137|Q172771|P580|+1914-08-00T00:00:00Z/10|S854|"https://www.benjidog.co.uk/MClass/Macedonia1904.php"|S813|+2026-12-28T00:00:00Z/11
+Q131303989|P137|Q172771|P580|+1914-08-00T00:00:00Z/10|S854|"https://www.dreadnoughtproject.org/tfs/index.php/H.M.S._Macedonia_(1904)"|S813|+2026-12-28T00:00:00Z/11
 Q131303989|P1093|10512|S854|"https://www.benjidog.co.uk/MClass/Macedonia1904.php"|S813|+2026-12-28T00:00:00Z/11
 Q131303989|P576|+1931-00-00T00:00:00Z/9|S854|"https://www.benjidog.co.uk/MClass/Macedonia1904.php"|S813|+2026-12-28T00:00:00Z/11
 Q131303989|P879|"M.59"|S854|"https://www.dreadnoughtproject.org/tfs/index.php/H.M.S._Macedonia_(1904)"|S813|+2026-12-28T00:00:00Z/11
