@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 62
+- **No end date:** 50
 - **A date but no source:** 2
 
 Current as of 28 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -27,40 +27,28 @@ Current as of 28 December 2026. It assumes the lines already in the other QuickS
 | HMS Investigator | [Q5632884](https://www.wikidata.org/wiki/Q5632884) | 1823 survey vessel | [article](https://en.wikipedia.org/wiki/HMS_Investigator_%281823%29) |  |
 | HMS Ranger | [Q131401338](https://www.wikidata.org/wiki/Q131401338) | 1840 Alert-class brig-sloop |  |  |
 
-### 1860 to 1913 (21)
+### 1860 to 1913 (11)
 
 | Ship | Item | Description | Wikipedia | Three Decks |
 |---|---|---|---|---|
 | HMS Melik | [Q131303085](https://www.wikidata.org/wiki/Q131303085) | 1898 Woodcock-class river gunboat |  |  |
 | HMS Merlin | [Q131308252](https://www.wikidata.org/wiki/Q131308252) | 1899 naval trawler |  |  |
-| SS Lama | [Q131305101](https://www.wikidata.org/wiki/Q131305101) | 1905 steamship converted into armed merchant cruiser |  |  |
-| SS Lunka | [Q131305109](https://www.wikidata.org/wiki/Q131305109) | 1905 armed boarding steamer |  |  |
 | HMS Avoca | [Q131303777](https://www.wikidata.org/wiki/Q131303777) | 1907 armed merchant cruiser |  |  |
 | HMS City of London | [Q131303834](https://www.wikidata.org/wiki/Q131303834) | 1907 armed merchant cruiser |  |  |
 | HMS Northbrook | [Q131303247](https://www.wikidata.org/wiki/Q131303247) | 1907 troopship |  |  |
-| HMS Saxon | [Q131308278](https://www.wikidata.org/wiki/Q131308278) | 1907 naval trawler |  |  |
 | SS Huntsend | [Q13431646](https://www.wikidata.org/wiki/Q13431646) | 1907 passenger ship converted to troopship and hospital ship | [article](https://en.wikipedia.org/wiki/SS_Huntsend) |  |
-| Morea | [Q131304047](https://www.wikidata.org/wiki/Q131304047) | 1908 ocean liner converted to armed merchant cruiser |  |  |
-| Orcoma | [Q131304228](https://www.wikidata.org/wiki/Q131304228) | 1908 screw steamer converted to armed merchant cruiser |  |  |
-| Orvieto | [Q131304298](https://www.wikidata.org/wiki/Q131304298) | 1909 ocean liner converted to armed merchant cruiser |  |  |
-| HMS Gloucestershire | [Q131303933](https://www.wikidata.org/wiki/Q131303933) | 1910 armed merchant cruiser |  |  |
 | HMS Helmuth | [Q5632753](https://www.wikidata.org/wiki/Q5632753) | 1910s picket boat | [article](https://en.wikipedia.org/wiki/HMS_Helmuth) |  |
-| HMS Hildebrand | [Q131303952](https://www.wikidata.org/wiki/Q131303952) | 1911 armed merchant cruiser |  |  |
 | Emil L. Boas | [Q131304069](https://www.wikidata.org/wiki/Q131304069) | 1912 reefer ship converted to armed merchant cruiser |  |  |
-| HMS Changuinola | [Q131303809](https://www.wikidata.org/wiki/Q131303809) | 1912 armed merchantman |  |  |
 | HMS Endeavour | [Q131302904](https://www.wikidata.org/wiki/Q131302904) | 1912 survey vessel |  |  |
 | HMS Andes | [Q131303516](https://www.wikidata.org/wiki/Q131303516) | 1913 armed merchant cruiser |  |  |
-| SS Digby | [Q131303606](https://www.wikidata.org/wiki/Q131303606) | 1913 armed merchant cruiser |  |  |
 | SS Patuca | [Q131304771](https://www.wikidata.org/wiki/Q131304771) | 1913 reefer ship converted to armed merchant cruiser |  |  |
 
-### 1914 to 1945 (8)
+### 1914 to 1945 (6)
 
 | Ship | Item | Description | Wikipedia | Three Decks |
 |---|---|---|---|---|
-| HMS Almanzora | [Q131303501](https://www.wikidata.org/wiki/Q131303501) | 1914 mail ship converted to armed merchantman |  |  |
 | HMS Lord Minto | [Q131308238](https://www.wikidata.org/wiki/Q131308238) | 1914 naval trawler |  |  |
 | HMS Mimi and HMS Toutou | [Q550478](https://www.wikidata.org/wiki/Q550478) | 1915 motor launches | [article](https://en.wikipedia.org/wiki/HMS_Mimi_and_HMS_Toutou) |  |
-| SS Coronado | [Q131304921](https://www.wikidata.org/wiki/Q131304921) | 1915 armed merchant cruiser |  |  |
 | HMS Omega | [Q129168735](https://www.wikidata.org/wiki/Q129168735) | 1917 ship |  |  |
 | HMS Tomahawk | [Q130580054](https://www.wikidata.org/wiki/Q130580054) | 1918 S-class destroyer |  |  |
 | SS Cavendish | [Q131310157](https://www.wikidata.org/wiki/Q131310157) | 1918 merchanman converted to aircraft carrier |  |  |
