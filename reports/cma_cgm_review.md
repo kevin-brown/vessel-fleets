@@ -17,9 +17,9 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 
 | Source | Ships | Items |
 |---|---|---|
-| CMA CGM ship pages | 172 | 368 |
+| CMA CGM ship pages | 171 | 364 |
 | IMO GISIS | 21 | 33 |
-| Bureau Veritas | 15 | 22 |
+| Bureau Veritas | 6 | 8 |
 
 ## CMA CGM ship pages
 
@@ -48,7 +48,6 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | SEATRADE BELGIE | 1108471 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1108471/seatrade-belgie) |
 | SIMPLY THE BEST | 1146631 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1146631/simply-the-best) |
 | XUAN TENG JI YUN | 1023164 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1023164/xuan-teng-ji-yun) |
-| CMA CGM Tokyo | 9629380 | beam, TEU, deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9629380/cma-cgm-tokyo) |
 | APL Oceania | 9436070 | beam, TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436070/apl-oceania) |
 | CMA CGM Agatha | 9763722 | TEU, deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9763722/cma-cgm-agatha) |
 | CMA CGM Alexandria | 9306483 | TEU, deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9306483/cma-cgm-alexandria) |
@@ -65,7 +64,6 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | CMA CGM Medea | 9299800 | TEU, deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9299800/cma-cgm-medea) |
 | CMA CGM Nansha | 9538658 | TEU, deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9538658/cma-cgm-nansha) |
 | CMA CGM Nevada | 9471408 | TEU, deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9471408/cma-cgm-nevada) |
-| CMA CGM Niagara | 9722675 | TEU, deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9722675/cma-cgm-niagara) |
 | CMA CGM Norma | 9299812 | TEU, deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9299812/cma-cgm-norma) |
 | CMA CGM Nouadhibou | 9376892 | TEU, deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9376892/cma-cgm-nouadhibou) |
 | CMA CGM Pelleas | 9365788 | TEU, deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9365788/cma-cgm-pelleas) |
@@ -140,10 +138,10 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | CMA CGM Nacala | 9550307 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9550307/cma-cgm-nacala) |
 | CMA CGM Navegantes | 9303780 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9303780/cma-cgm-navegantes) |
 | CMA CGM Neva | 9745548 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9745548/cma-cgm-neva) |
+| CMA CGM Niagara | 9722675 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9722675/cma-cgm-niagara) |
 | CMA CGM Orsay | 1028059 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1028059/cma-cgm-orsay) |
 | CMA CGM Platon | 9362437 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9362437/cma-cgm-platon) |
 | CMA CGM Pregolia | 9745500 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9745500/cma-cgm-pregolia) |
-| CMA CGM Puget | 9248124 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9248124/cma-cgm-puget) |
 | CMA CGM Red | 9690107 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9690107/cma-cgm-red) |
 | CMA CGM Rundale | 9961300 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9961300/cma-cgm-rundale) |
 | CMA CGM Saint Germain | 9987201 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9987201/cma-cgm-saint-germain) |
@@ -154,6 +152,7 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | CMA CGM Suez | 9312652 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9312652/cma-cgm-suez) |
 | CMA CGM Tarragona | 9471214 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9471214/cma-cgm-tarragona) |
 | CMA CGM Titan | 9399222 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9399222/cma-cgm-titan) |
+| CMA CGM Tokyo | 9629380 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9629380/cma-cgm-tokyo) |
 | CMA CGM Valparaiso | 9294185 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9294185/cma-cgm-valparaiso) |
 | CMA CGM Ventania | 9376907 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9376907/cma-cgm-ventania) |
 | CMA CGM White | 9756092 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9756092/cma-cgm-white) |
@@ -229,16 +228,7 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | Ship | IMO | Could fill | Link |
 |---|---|---|---|
 | CMA CGM Lorenzaccio | 1021104 | yard no., home port, builder | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Niagara | 9722675 | yard no., TEU, deadweight | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Tokyo | 9629380 | beam, TEU, deadweight | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Puget | 9248124 | yard no., deadweight | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Arkansas | 9722651 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Columbia | 9722663 | TEU | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Concorde | 9839208 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Jacques Junior | 9722716 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Louvre | 9839143 | TEU | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
 | CMA CGM Lyra | 9410806 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Montmartre | 9839155 | TEU | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
 | CMA CGM Osaka | 9400291 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
 | CMA CGM Sorbonne | 9839210 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
 | CMA CGM Tanya | 9722704 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
