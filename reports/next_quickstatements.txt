@@ -413,9 +413,9 @@ Q105769051|P2262|12.6U11573|S854|"https://marine-offshore.bureauveritas.com/bv-f
 Q105769051|P617|"YZJ2007-823"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM PERTH (IMO 9477787), register number 28933B"|S813|+2026-12-28T00:00:00Z/11
 Q105769051|P127|Q1023867|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM PERTH (IMO 9477787), register number 28933B"|S813|+2026-12-28T00:00:00Z/11
 Q105769051|P1448|en:"CMA CGM Perth"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM PERTH (IMO 9477787), register number 28933B"|S813|+2026-12-28T00:00:00Z/11
-Q105769051|P1448|en:"Argos"|P582|+2013-00-00T00:00:00Z/9|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM PERTH (IMO 9477787), register number 28933B"|S813|+2026-12-28T00:00:00Z/11
+Q105769051|P1448|en:"Argos"|P580|+2013-00-00T00:00:00Z/9|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM PERTH (IMO 9477787), register number 28933B"|S813|+2026-12-28T00:00:00Z/11
 Q105769051|Aen|"Argos"
-Q105769051|P1448|en:"Bruno Schulte"|P582|+2012-00-00T00:00:00Z/9|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM PERTH (IMO 9477787), register number 28933B"|S813|+2026-12-28T00:00:00Z/11
+Q105769051|P1448|en:"Bruno Schulte"|P580|+2012-00-00T00:00:00Z/9|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM PERTH (IMO 9477787), register number 28933B"|S813|+2026-12-28T00:00:00Z/11
 Q105769051|Aen|"Bruno Schulte"
 Q83652564|P8047|Q233|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM RIMBAUD (IMO 9635640), register number 21051J"|S813|+2026-12-28T00:00:00Z/11
 Q83652564|P532|Q23800|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM RIMBAUD (IMO 9635640), register number 21051J"|S813|+2026-12-28T00:00:00Z/11
@@ -431,11 +431,11 @@ Q83652564|P571|+2013-01-21T00:00:00Z/11|S854|"https://marine-offshore.bureauveri
 Q83652564|P617|"S605"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM RIMBAUD (IMO 9635640), register number 21051J"|S813|+2026-12-28T00:00:00Z/11
 Q83652564|P127|Q1023867|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM RIMBAUD (IMO 9635640), register number 21051J"|S813|+2026-12-28T00:00:00Z/11
 Q83652564|P1448|en:"CMA CGM Rimbaud"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM RIMBAUD (IMO 9635640), register number 21051J"|S813|+2026-12-28T00:00:00Z/11
-Q83652564|P1448|en:"Amoliani"|P582|+2017-00-00T00:00:00Z/9|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM RIMBAUD (IMO 9635640), register number 21051J"|S813|+2026-12-28T00:00:00Z/11
+Q83652564|P1448|en:"Amoliani"|P580|+2017-00-00T00:00:00Z/9|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM RIMBAUD (IMO 9635640), register number 21051J"|S813|+2026-12-28T00:00:00Z/11
 Q83652564|Aen|"Amoliani"
-Q83652564|P1448|en:"Maersk Elgin"|P582|+2014-00-00T00:00:00Z/9|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM RIMBAUD (IMO 9635640), register number 21051J"|S813|+2026-12-28T00:00:00Z/11
+Q83652564|P1448|en:"Maersk Elgin"|P580|+2014-00-00T00:00:00Z/9|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM RIMBAUD (IMO 9635640), register number 21051J"|S813|+2026-12-28T00:00:00Z/11
 Q83652564|Aen|"Maersk Elgin"
-+Q83652564|P1448|en:"Amoliani"|P582|+2013-00-00T00:00:00Z/9|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM RIMBAUD (IMO 9635640), register number 21051J"|S813|+2026-12-28T00:00:00Z/11
++Q83652564|P1448|en:"Amoliani"|P580|+2013-00-00T00:00:00Z/9|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM RIMBAUD (IMO 9635640), register number 21051J"|S813|+2026-12-28T00:00:00Z/11
 Q105767008|P8047|Q778|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM EAST (IMO 9396622), register number 10452N"|S813|+2026-12-28T00:00:00Z/11
 Q105767008|P532|Q2467|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM EAST (IMO 9396622), register number 10452N"|S813|+2026-12-28T00:00:00Z/11
 Q105767008|P2317|"C6IT6"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM EAST (IMO 9396622), register number 10452N"|S813|+2026-12-28T00:00:00Z/11
@@ -450,11 +450,11 @@ Q105767008|P571|+2008-07-30T00:00:00Z/11|S854|"https://marine-offshore.bureauver
 Q105767008|P617|"YZJ2006-728C"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM EAST (IMO 9396622), register number 10452N"|S813|+2026-12-28T00:00:00Z/11
 Q105767008|P127|Q1023867|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM EAST (IMO 9396622), register number 10452N"|S813|+2026-12-28T00:00:00Z/11
 Q105767008|P1448|en:"CMA CGM East"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM EAST (IMO 9396622), register number 10452N"|S813|+2026-12-28T00:00:00Z/11
-Q105767008|P1448|en:"Atlantic Silver"|P582|+2018-00-00T00:00:00Z/9|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM EAST (IMO 9396622), register number 10452N"|S813|+2026-12-28T00:00:00Z/11
+Q105767008|P1448|en:"Atlantic Silver"|P580|+2018-00-00T00:00:00Z/9|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM EAST (IMO 9396622), register number 10452N"|S813|+2026-12-28T00:00:00Z/11
 Q105767008|Aen|"Atlantic Silver"
-Q105767008|P1448|en:"Max Wonder"|P582|+2018-00-00T00:00:00Z/9|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM EAST (IMO 9396622), register number 10452N"|S813|+2026-12-28T00:00:00Z/11
+Q105767008|P1448|en:"Max Wonder"|P580|+2018-00-00T00:00:00Z/9|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM EAST (IMO 9396622), register number 10452N"|S813|+2026-12-28T00:00:00Z/11
 Q105767008|Aen|"Max Wonder"
-Q105767008|P1448|en:"Ranjan"|P582|+2008-00-00T00:00:00Z/9|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM EAST (IMO 9396622), register number 10452N"|S813|+2026-12-28T00:00:00Z/11
+Q105767008|P1448|en:"Ranjan"|P580|+2008-00-00T00:00:00Z/9|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM EAST (IMO 9396622), register number 10452N"|S813|+2026-12-28T00:00:00Z/11
 Q105767008|Aen|"Ranjan"
 Q52377260|P8047|Q233|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM VIRGINIA (IMO 9351139), register number 08648C"|S813|+2026-12-28T00:00:00Z/11
 Q52377260|P532|Q23800|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM VIRGINIA (IMO 9351139), register number 08648C"|S813|+2026-12-28T00:00:00Z/11
@@ -482,7 +482,7 @@ Q105766162|P176|Q28721321|S854|"https://marine-offshore.bureauveritas.com/bv-fle
 Q105766162|P617|"XSI405C"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM ZANZIBAR (IMO 9367827), register number 42652N"|S813|+2026-12-28T00:00:00Z/11
 Q105766162|P127|Q1023867|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM ZANZIBAR (IMO 9367827), register number 42652N"|S813|+2026-12-28T00:00:00Z/11
 Q105766162|P1448|en:"CMA CGM Zanzibar"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM ZANZIBAR (IMO 9367827), register number 42652N"|S813|+2026-12-28T00:00:00Z/11
-Q105766162|P1448|en:"Glacier Bay"|P582|+2009-00-00T00:00:00Z/9|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM ZANZIBAR (IMO 9367827), register number 42652N"|S813|+2026-12-28T00:00:00Z/11
+Q105766162|P1448|en:"Glacier Bay"|P580|+2009-00-00T00:00:00Z/9|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM ZANZIBAR (IMO 9367827), register number 42652N"|S813|+2026-12-28T00:00:00Z/11
 Q105766162|Aen|"Glacier Bay"
 Q101921189|P8047|Q233|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: APL DANUBE (IMO 9674517), register number 24316H"|S813|+2026-12-28T00:00:00Z/11
 Q101921189|P532|Q23800|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: APL DANUBE (IMO 9674517), register number 24316H"|S813|+2026-12-28T00:00:00Z/11
@@ -498,9 +498,9 @@ Q101921189|P571|+2014-06-25T00:00:00Z/11|S854|"https://marine-offshore.bureauver
 Q101921189|P617|"C9200-1"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: APL DANUBE (IMO 9674517), register number 24316H"|S813|+2026-12-28T00:00:00Z/11
 Q101921189|P127|Q1023867|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: APL DANUBE (IMO 9674517), register number 24316H"|S813|+2026-12-28T00:00:00Z/11
 Q101921189|P1448|en:"APL Danube"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: APL DANUBE (IMO 9674517), register number 24316H"|S813|+2026-12-28T00:00:00Z/11
-Q101921189|P1448|en:"NileDutch Orca"|P582|+2016-00-00T00:00:00Z/9|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: APL DANUBE (IMO 9674517), register number 24316H"|S813|+2026-12-28T00:00:00Z/11
+Q101921189|P1448|en:"NileDutch Orca"|P580|+2016-00-00T00:00:00Z/9|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: APL DANUBE (IMO 9674517), register number 24316H"|S813|+2026-12-28T00:00:00Z/11
 Q101921189|Aen|"NileDutch Orca"
-Q101921189|P1448|en:"CMA CGM Danube"|P582|+2014-00-00T00:00:00Z/9|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: APL DANUBE (IMO 9674517), register number 24316H"|S813|+2026-12-28T00:00:00Z/11
+Q101921189|P1448|en:"CMA CGM Danube"|P580|+2014-00-00T00:00:00Z/9|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: APL DANUBE (IMO 9674517), register number 24316H"|S813|+2026-12-28T00:00:00Z/11
 Q101921189|Aen|"CMA CGM Danube"
 -STATEMENT|Q101921189$cb008b97-4d9c-8f98-00e6-ca350349e891
 Q117028635|P8047|Q233|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL ROTORUA (IMO 9670107), register number 30302P"|S813|+2026-12-28T00:00:00Z/11
@@ -515,7 +515,6 @@ Q117028635|P2262|9.5U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fl
 Q117028635|P176|Q8637936|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL ROTORUA (IMO 9670107), register number 30302P"|S813|+2026-12-28T00:00:00Z/11
 Q117028635|P617|"GWS446"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL ROTORUA (IMO 9670107), register number 30302P"|S813|+2026-12-28T00:00:00Z/11
 Q117028635|P1448|en:"ANL Rotorua"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL ROTORUA (IMO 9670107), register number 30302P"|S813|+2026-12-28T00:00:00Z/11
-Q117028635|P1448|en:"Orea"|P582|+2015-00-00T00:00:00Z/9|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL ROTORUA (IMO 9670107), register number 30302P"|S813|+2026-12-28T00:00:00Z/11
 Q117028635|Aen|"Orea"
 Q83489424|P8047|Q233|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL WANGARATTA (IMO 9334167), register number 13105W"|S813|+2026-12-28T00:00:00Z/11
 Q83489424|P532|Q23800|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL WANGARATTA (IMO 9334167), register number 13105W"|S813|+2026-12-28T00:00:00Z/11
@@ -591,15 +590,15 @@ Q85982408|P2262|8.21U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fl
 Q85982408|P176|Q124420670|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC PILIPINAS (IMO 9404613), register number 18224L"|S813|+2026-12-28T00:00:00Z/11
 Q85982408|P617|"SB 480"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC PILIPINAS (IMO 9404613), register number 18224L"|S813|+2026-12-28T00:00:00Z/11
 Q85982408|P1448|en:"CNC Pilipinas"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC PILIPINAS (IMO 9404613), register number 18224L"|S813|+2026-12-28T00:00:00Z/11
-Q85982408|P1448|en:"Sofrana Tourville"|P582|+2016-00-00T00:00:00Z/9|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC PILIPINAS (IMO 9404613), register number 18224L"|S813|+2026-12-28T00:00:00Z/11
+Q85982408|P1448|en:"Sofrana Tourville"|P580|+2016-00-00T00:00:00Z/9|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC PILIPINAS (IMO 9404613), register number 18224L"|S813|+2026-12-28T00:00:00Z/11
 Q85982408|Aen|"Sofrana Tourville"
-Q85982408|P1448|en:"Dora C"|P582|+2015-00-00T00:00:00Z/9|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC PILIPINAS (IMO 9404613), register number 18224L"|S813|+2026-12-28T00:00:00Z/11
+Q85982408|P1448|en:"Dora C"|P580|+2015-00-00T00:00:00Z/9|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC PILIPINAS (IMO 9404613), register number 18224L"|S813|+2026-12-28T00:00:00Z/11
 Q85982408|Aen|"Dora C"
-Q85982408|P1448|en:"Southern Lily"|P582|+2014-00-00T00:00:00Z/9|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC PILIPINAS (IMO 9404613), register number 18224L"|S813|+2026-12-28T00:00:00Z/11
+Q85982408|P1448|en:"Southern Lily"|P580|+2014-00-00T00:00:00Z/9|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC PILIPINAS (IMO 9404613), register number 18224L"|S813|+2026-12-28T00:00:00Z/11
 Q85982408|Aen|"Southern Lily"
-Q85982408|P1448|en:"Southern Fleur"|P582|+2012-00-00T00:00:00Z/9|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC PILIPINAS (IMO 9404613), register number 18224L"|S813|+2026-12-28T00:00:00Z/11
+Q85982408|P1448|en:"Southern Fleur"|P580|+2012-00-00T00:00:00Z/9|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC PILIPINAS (IMO 9404613), register number 18224L"|S813|+2026-12-28T00:00:00Z/11
 Q85982408|Aen|"Southern Fleur"
-+Q85982408|P1448|en:"Dora C"|P582|+2009-00-00T00:00:00Z/9|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC PILIPINAS (IMO 9404613), register number 18224L"|S813|+2026-12-28T00:00:00Z/11
++Q85982408|P1448|en:"Dora C"|P580|+2009-00-00T00:00:00Z/9|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC PILIPINAS (IMO 9404613), register number 18224L"|S813|+2026-12-28T00:00:00Z/11
 -STATEMENT|Q85982408$55D7B84E-C15D-44D3-97DD-AB118D45EE0F
 -STATEMENT|Q85982408$BA34FE3F-2F95-4049-B006-E17846F940E1
 -STATEMENT|Q85982408$EAA6060A-6C35-40A2-B0D3-9DBC9B4C97EF
@@ -615,7 +614,7 @@ Q84259689|P2262|9.5U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fle
 Q84259689|P176|Q107072485|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC VENUS (IMO 9817884), register number 42699P"|S813|+2026-12-28T00:00:00Z/11
 Q84259689|P617|"YZJ2015-2316"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC VENUS (IMO 9817884), register number 42699P"|S813|+2026-12-28T00:00:00Z/11
 Q84259689|P1448|en:"CNC Venus"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC VENUS (IMO 9817884), register number 42699P"|S813|+2026-12-28T00:00:00Z/11
-Q84259689|P1448|en:"Sabre Trader"|P582|+2018-00-00T00:00:00Z/9|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC VENUS (IMO 9817884), register number 42699P"|S813|+2026-12-28T00:00:00Z/11
+Q84259689|P1448|en:"Sabre Trader"|P580|+2018-00-00T00:00:00Z/9|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC VENUS (IMO 9817884), register number 42699P"|S813|+2026-12-28T00:00:00Z/11
 Q84259689|Aen|"Sabre Trader"
 -STATEMENT|Q84259689$38EE11C6-5617-4DD1-A8B2-98B45C7A6A69
 Q84263913|Len|"CNC Padma"
@@ -1057,3 +1056,47 @@ Q101844343|P127|Q1023867|P580|+2006-08-01T00:00:00Z/11|P582|+2020-07-02T00:00:00
 Q101844343|P576|+2020-07-02T00:00:00Z/11|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9189160"|S1476|en:"IMO GISIS Ship Particulars: CMA CGM OKAPI (IMO 9189160)"|S813|+2026-12-28T00:00:00Z/11
 Q101844343|P729|+2000-05-00T00:00:00Z/10|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9189160"|S1476|en:"IMO GISIS Ship Particulars: CMA CGM OKAPI (IMO 9189160)"|S813|+2026-12-28T00:00:00Z/11
 -STATEMENT|Q101844343$5223B687-7318-4D53-B99F-5069777B9F4E
+Q122789043|P1448|en:"Fort Saint Charles"|P580|+1980-00-00T00:00:00Z/9|P582|+1995-01-00T00:00:00Z/10|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7809869"|S1476|en:"IMO GISIS Ship Particulars: CMA CGM POTOMAC (IMO 7809869)"|S813|+2026-12-28T00:00:00Z/11
+Q122789043|P1448|en:"Douce France"|P580|+1995-01-00T00:00:00Z/10|P582|+2003-09-00T00:00:00Z/10|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7809869"|S1476|en:"IMO GISIS Ship Particulars: CMA CGM POTOMAC (IMO 7809869)"|S813|+2026-12-28T00:00:00Z/11
+Q122789043|P1448|en:"CMA CGM Potomac"|P580|+2003-09-00T00:00:00Z/10|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7809869"|S1476|en:"IMO GISIS Ship Particulars: CMA CGM POTOMAC (IMO 7809869)"|S813|+2026-12-28T00:00:00Z/11
+Q122789043|Aen|"Fort Saint Charles"
+Q122789043|Aen|"Douce France"
+Q122789043|P8047|Q142|P580|+1980-12-00T00:00:00Z/10|P582|+1993-00-00T00:00:00Z/9|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7809869"|S1476|en:"IMO GISIS Ship Particulars: CMA CGM POTOMAC (IMO 7809869)"|S813|+2026-12-28T00:00:00Z/11
+Q122789043|P8047|Q804|P580|+2003-06-00T00:00:00Z/10|P582|+2007-11-00T00:00:00Z/10|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7809869"|S1476|en:"IMO GISIS Ship Particulars: CMA CGM POTOMAC (IMO 7809869)"|S813|+2026-12-28T00:00:00Z/11
+Q122789043|P8047|Q145|P580|+2007-11-00T00:00:00Z/10|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7809869"|S1476|en:"IMO GISIS Ship Particulars: CMA CGM POTOMAC (IMO 7809869)"|S813|+2026-12-28T00:00:00Z/11
+Q122789043|P2317|"2AGA5"|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7809869"|S1476|en:"IMO GISIS Ship Particulars: CMA CGM POTOMAC (IMO 7809869)"|S813|+2026-12-28T00:00:00Z/11
+Q122789043|P1093|31154|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7809869"|S1476|en:"IMO GISIS Ship Particulars: CMA CGM POTOMAC (IMO 7809869)"|S813|+2026-12-28T00:00:00Z/11
+Q122789043|P31|Q17210|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7809869"|S1476|en:"IMO GISIS Ship Particulars: CMA CGM POTOMAC (IMO 7809869)"|S813|+2026-12-28T00:00:00Z/11
+Q122789043|P127|Q1023867|P580|+2002-00-00T00:00:00Z/9|P582|+2009-01-30T00:00:00Z/11|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7809869"|S1476|en:"IMO GISIS Ship Particulars: CMA CGM POTOMAC (IMO 7809869)"|S813|+2026-12-28T00:00:00Z/11
+Q122789043|P576|+2009-01-30T00:00:00Z/11|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7809869"|S1476|en:"IMO GISIS Ship Particulars: CMA CGM POTOMAC (IMO 7809869)"|S813|+2026-12-28T00:00:00Z/11
+Q122790995|P1448|en:"Neptune Garnet"|P580|+1980-07-00T00:00:00Z/10|P582|+1984-00-00T00:00:00Z/9|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7819371"|S1476|en:"IMO GISIS Ship Particulars: CMA CGM JASMIN (IMO 7819371)"|S813|+2026-12-28T00:00:00Z/11
+Q122790995|P1448|en:"President F. D. Roosevelt"|P580|+1984-00-00T00:00:00Z/9|P582|+1998-04-00T00:00:00Z/10|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7819371"|S1476|en:"IMO GISIS Ship Particulars: CMA CGM JASMIN (IMO 7819371)"|S813|+2026-12-28T00:00:00Z/11
+Q122790995|P1448|en:"APL Ivory"|P580|+1998-04-00T00:00:00Z/10|P582|+2005-03-00T00:00:00Z/10|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7819371"|S1476|en:"IMO GISIS Ship Particulars: CMA CGM JASMIN (IMO 7819371)"|S813|+2026-12-28T00:00:00Z/11
+Q122790995|P1448|en:"CMA CGM Virginia"|P580|+2005-03-00T00:00:00Z/10|P582|+2007-06-00T00:00:00Z/10|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7819371"|S1476|en:"IMO GISIS Ship Particulars: CMA CGM JASMIN (IMO 7819371)"|S813|+2026-12-28T00:00:00Z/11
+Q122790995|P1448|en:"CMA CGM Jasmin"|P580|+2007-06-00T00:00:00Z/10|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7819371"|S1476|en:"IMO GISIS Ship Particulars: CMA CGM JASMIN (IMO 7819371)"|S813|+2026-12-28T00:00:00Z/11
+Q122790995|Aen|"Neptune Garnet"
+Q122790995|Aen|"President F. D. Roosevelt"
+Q122790995|Aen|"APL Ivory"
+Q122790995|Aen|"CMA CGM Virginia"
+Q122790995|P8047|Q30|P580|+1980-07-00T00:00:00Z/10|P582|+1998-04-00T00:00:00Z/10|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7819371"|S1476|en:"IMO GISIS Ship Particulars: CMA CGM JASMIN (IMO 7819371)"|S813|+2026-12-28T00:00:00Z/11
+Q122790995|P8047|Q334|P580|+1998-04-00T00:00:00Z/10|P582|+2005-06-00T00:00:00Z/10|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7819371"|S1476|en:"IMO GISIS Ship Particulars: CMA CGM JASMIN (IMO 7819371)"|S813|+2026-12-28T00:00:00Z/11
+Q122790995|P8047|Q1014|P580|+2005-06-00T00:00:00Z/10|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7819371"|S1476|en:"IMO GISIS Ship Particulars: CMA CGM JASMIN (IMO 7819371)"|S813|+2026-12-28T00:00:00Z/11
+Q122790995|P2317|"A8HD8"|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7819371"|S1476|en:"IMO GISIS Ship Particulars: CMA CGM JASMIN (IMO 7819371)"|S813|+2026-12-28T00:00:00Z/11
+Q122790995|P1093|40077|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7819371"|S1476|en:"IMO GISIS Ship Particulars: CMA CGM JASMIN (IMO 7819371)"|S813|+2026-12-28T00:00:00Z/11
+Q122790995|P31|Q17210|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7819371"|S1476|en:"IMO GISIS Ship Particulars: CMA CGM JASMIN (IMO 7819371)"|S813|+2026-12-28T00:00:00Z/11
+Q122790995|P576|+2009-01-30T00:00:00Z/11|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7819371"|S1476|en:"IMO GISIS Ship Particulars: CMA CGM JASMIN (IMO 7819371)"|S813|+2026-12-28T00:00:00Z/11
+Q122789043|Len|"CMA CGM Potomac"
+Q122789043|Lde|"CMA CGM Potomac"
+Q122789043|Lnb|"CMA CGM Potomac"
+Q122790995|Len|"CMA CGM Jasmin"
+Q122790995|Lde|"CMA CGM Jasmin"
+Q122790995|Lnb|"CMA CGM Jasmin"
+Q117028635|P1448|en:"Orea"|P580|+2015-08-00T00:00:00Z/10|P582|+2025-06-00T00:00:00Z/10|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9670107"|S1476|en:"IMO GISIS Ship Particulars: ANL ROTORUA (IMO 9670107)"|S813|+2026-12-28T00:00:00Z/11
+Q117028635|P1448|en:"ANL Rotorua"|P580|+2025-06-00T00:00:00Z/10|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9670107"|S1476|en:"IMO GISIS Ship Particulars: ANL ROTORUA (IMO 9670107)"|S813|+2026-12-28T00:00:00Z/11
+Q117028635|P8047|Q233|P580|+2015-08-00T00:00:00Z/10|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9670107"|S1476|en:"IMO GISIS Ship Particulars: ANL ROTORUA (IMO 9670107)"|S813|+2026-12-28T00:00:00Z/11
+Q117028635|P2317|"9HA3953"|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9670107"|S1476|en:"IMO GISIS Ship Particulars: ANL ROTORUA (IMO 9670107)"|S813|+2026-12-28T00:00:00Z/11
+Q117028635|P587|"256558000"|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9670107"|S1476|en:"IMO GISIS Ship Particulars: ANL ROTORUA (IMO 9670107)"|S813|+2026-12-28T00:00:00Z/11
+Q117028635|P1093|24528|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9670107"|S1476|en:"IMO GISIS Ship Particulars: ANL ROTORUA (IMO 9670107)"|S813|+2026-12-28T00:00:00Z/11
+Q117028635|P127|Q143172073|P580|+2025-06-27T00:00:00Z/11|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9670107"|S1476|en:"IMO GISIS Ship Particulars: ANL ROTORUA (IMO 9670107)"|S813|+2026-12-28T00:00:00Z/11
+Q117028635|P729|+2015-08-00T00:00:00Z/10|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9670107"|S1476|en:"IMO GISIS Ship Particulars: ANL ROTORUA (IMO 9670107)"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q117028635$3684CB66-DC0E-4B86-9B9B-22ECB0C7F144
