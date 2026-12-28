@@ -31,7 +31,12 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[4]
 sys.path.insert(0, str(ROOT))
-from vessel_scraper.spiders import wikidata_operators  # noqa: F401  registers fleets
+from vessel_scraper.spiders import (  # noqa: F401  registers fleets
+    wikidata_cruises,
+    wikidata_ferries,
+    wikidata_military,
+    wikidata_operators,
+)
 from vessel_scraper.spiders.wikidata import WikidataOperatorSpider
 
 UA = "fleet-review/1.0 (generic research client)"
@@ -480,7 +485,7 @@ def fleet_spider(slug):
         if spider.default_fleet_slug == slug:
             return spider
         pending += spider.__subclasses__()
-    sys.exit(f"no spider has the fleet slug {slug!r}; see spiders/wikidata_operators.py")
+    sys.exit(f"no spider has the fleet slug {slug!r}; see spiders/wikidata_*.py")
 
 
 _parents = {}
