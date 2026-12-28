@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 297
+- **No end date:** 191
 - **A date but no source:** 2
 
 Current as of 27 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -14,23 +14,19 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 
 ## No end date
 
-### Before 1700 (5)
+### Before 1700 (3)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
-| HMS Tiger | [Q4354414](https://www.wikidata.org/wiki/Q4354414) | 1546 warship |  |
 | Golden Hind | [Q546198](https://www.wikidata.org/wiki/Q546198) | 1577 galleon, flagship of Francis Drake's circumnavigation | [article](https://en.wikipedia.org/wiki/Golden_Hind) |
 | Lyon's Whelp | [Q6709608](https://www.wikidata.org/wiki/Q6709608) | 1628 full-rigged pinnace | [article](https://en.wikipedia.org/wiki/Lyon%27s_Whelp) |
 | HMS Fanfan | [Q111944484](https://www.wikidata.org/wiki/Q111944484) | 1666 ketch | [article](https://en.wikipedia.org/wiki/HMS_Fanfan_%281666%29) |
-| HMS Comet | [Q130621674](https://www.wikidata.org/wiki/Q130621674) | 1695 Serpent-class bomb vessel |  |
 
-### 1700s (71)
+### 1700s (31)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
-| HMS Ferret | [Q131379421](https://www.wikidata.org/wiki/Q131379421) | 1704 Swift-class sloop-of-war |  |
 | HMS Trial | [Q131379439](https://www.wikidata.org/wiki/Q131379439) | 1709 Jamaica-class sloop-of-war |  |
-| HMS Ferret | [Q131379442](https://www.wikidata.org/wiki/Q131379442) | 1711 Jamaica-class sloop-of-war |  |
 | HMS Happy | [Q131379504](https://www.wikidata.org/wiki/Q131379504) | 1711 Hazard-class sloop-of-war |  |
 | HMS Dursley Galley | [Q131375244](https://www.wikidata.org/wiki/Q131375244) | 1718 sixth-rate frigate |  |
 | HMS Lyme | [Q131375256](https://www.wikidata.org/wiki/Q131375256) | 1720 sixth-rate frigate of the 1719 Establishment Group |  |
@@ -38,69 +34,31 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Shark | [Q131379636](https://www.wikidata.org/wiki/Q131379636) | 1723 Shark-class sloop-of-war |  |
 | HMS Happy | [Q131379631](https://www.wikidata.org/wiki/Q131379631) | 1725 Shark-class sloop-of-war |  |
 | HMS Drake | [Q131379656](https://www.wikidata.org/wiki/Q131379656) | 1729 Drake-class sloop-of-war |  |
-| HMS Kennington | [Q131375610](https://www.wikidata.org/wiki/Q131375610) | 1736 sixth-rate frigate of the 1733 Establishment Group |  |
-| HMS Bideford | [Q131377109](https://www.wikidata.org/wiki/Q131377109) | 1740 sixth-rate frigate of the 1733 Establishment Group |  |
 | HMS Dolphin's Prize | [Q28232253](https://www.wikidata.org/wiki/Q28232253) | 1740s brig-sloop | [article](https://en.wikipedia.org/wiki/HMS_Dolphins_Prize) |
-| HMS Experiment | [Q131375676](https://www.wikidata.org/wiki/Q131375676) | 1740 sixth-rate frigate of the 1733 Establishment Group |  |
-| HMS Lively | [Q131377025](https://www.wikidata.org/wiki/Q131377025) | 1740 sixth-rate frigate of the 1733 Establishment Group |  |
-| HMS Port Mahon | [Q131377031](https://www.wikidata.org/wiki/Q131377031) | 1740 sixth-rate frigate of the 1733 Establishment Group |  |
-| HMS Rose | [Q131377045](https://www.wikidata.org/wiki/Q131377045) | 1740 sixth-rate frigate of the 1733 Establishment Group |  |
-| HMS Scarborough | [Q131377040](https://www.wikidata.org/wiki/Q131377040) | 1740 sixth-rate frigate of the 1733 Establishment Group |  |
 | HMS Phoenix | [Q131377459](https://www.wikidata.org/wiki/Q131377459) | 1741 sixth-rate frigate of the 1741 Establishment Group |  |
-| HMS Seaford | [Q131377078](https://www.wikidata.org/wiki/Q131377078) | 1741 sixth-rate frigate of the 1733 Establishment Group |  |
-| HMS Lowestoffe | [Q131377165](https://www.wikidata.org/wiki/Q131377165) | 1742 sixth-rate frigate of the 1741 Establishment Group |  |
-| HMS Alderney | [Q131377191](https://www.wikidata.org/wiki/Q131377191) | 1743 sixth-rate frigate of the 1741 Establishment Group |  |
-| HMS Shoreham | [Q131377468](https://www.wikidata.org/wiki/Q131377468) | 1744 sixth-rate frigate of the 1741 Establishment Group |  |
-| HMS Glasgow | [Q131377477](https://www.wikidata.org/wiki/Q131377477) | 1745 sixth-rate frigate of the 1741 Establishment Group |  |
 | HMS Arundel | [Q131377562](https://www.wikidata.org/wiki/Q131377562) | 1746 sixth-rate frigate of the 1745 Establishment Group |  |
-| HMS Centaur | [Q131377518](https://www.wikidata.org/wiki/Q131377518) | 1746 sixth-rate frigate of the Modified 1741 Establishment Group |  |
 | HMS Deal Castle | [Q131377522](https://www.wikidata.org/wiki/Q131377522) | 1746 sixth-rate frigate of the Modified 1741 Establishment Group |  |
-| HMS Porcupine | [Q131382069](https://www.wikidata.org/wiki/Q131382069) | 1746 sloop-of-war |  |
-| HMS Boston | [Q131377587](https://www.wikidata.org/wiki/Q131377587) | 1748 sixth-rate frigate of the 1745 Establishment Group |  |
 | HMS Peggy | [Q131380340](https://www.wikidata.org/wiki/Q131380340) | 1749 Wasp-class sloop-of-war |  |
-| HMS Seaford | [Q122151260](https://www.wikidata.org/wiki/Q122151260) | 1754 Seaford-class sixth-rate frigate |  |
-| HMS Hawk | [Q131381985](https://www.wikidata.org/wiki/Q131381985) | 1756 sloop-of-war |  |
 | HMS Roman Emperor | [Q131382096](https://www.wikidata.org/wiki/Q131382096) | 1757 sloop-of-war |  |
 | HMS St John | [Q5634445](https://www.wikidata.org/wiki/Q5634445) | 1760s schooner | [article](https://en.wikipedia.org/wiki/HMS_St_John_%281764%29) |
 | HMS Nautilus | [Q131382116](https://www.wikidata.org/wiki/Q131382116) | 1762 sloop-of-war |  |
 | HMS Vulture | [Q131382124](https://www.wikidata.org/wiki/Q131382124) | 1763 Swift-class sloop-of-war |  |
 | HMS Maria | [Q109967480](https://www.wikidata.org/wiki/Q109967480) | 1770s schooner | [article](https://en.wikipedia.org/wiki/HMS_Maria_%281776%29) |
-| HMS Cormorant | [Q131382229](https://www.wikidata.org/wiki/Q131382229) | 1776 Swan-class sloop-of-war |  |
-| HMS Hound | [Q131382217](https://www.wikidata.org/wiki/Q131382217) | 1776 Swan-class sloop-of-war |  |
-| HMS Bonetta | [Q131382250](https://www.wikidata.org/wiki/Q131382250) | 1779 Swan-class sloop-of-war |  |
 | HMS Lively | [Q131386956](https://www.wikidata.org/wiki/Q131386956) | 1779 sloop-of-war |  |
-| HMS Termagant | [Q131386856](https://www.wikidata.org/wiki/Q131386856) | 1780 corvette |  |
 | HMS Endeavour | [Q18160265](https://www.wikidata.org/wiki/Q18160265) | 1781 schooner | [article](https://en.wikipedia.org/wiki/HMS_Endeavour_%281781%29) |
 | HMS Myrmidon | [Q131379198](https://www.wikidata.org/wiki/Q131379198) | 1781 sixth-rate frigate |  |
 | HMS Tisiphone | [Q129993286](https://www.wikidata.org/wiki/Q129993286) | 1781 Tisiphone-class fireship |  |
-| HMS Bulldog | [Q131386871](https://www.wikidata.org/wiki/Q131386871) | 1782 Zebra-class sloop-of-war |  |
-| HMS Adventure | [Q122070494](https://www.wikidata.org/wiki/Q122070494) | 1784 Adventure-class fifth-rate frigate |  |
-| HMS Scorpion | [Q131386893](https://www.wikidata.org/wiki/Q131386893) | 1785 Echo-class sloop-of-war |  |
-| HMS Hound | [Q129993626](https://www.wikidata.org/wiki/Q129993626) | 1790 Hound-class sloop-of-war |  |
 | HMS Assistant | [Q1564338](https://www.wikidata.org/wiki/Q1564338) | 1791 gun-brig | [article](https://en.wikipedia.org/wiki/HMS_Assistant) |
 | HMS Aimwell | [Q131369657](https://www.wikidata.org/wiki/Q131369657) | 1794 Conquest-class gun-brig |  |
-| HMS Borer | [Q131369664](https://www.wikidata.org/wiki/Q131369664) | 1794 Conquest-class gun-brig |  |
-| HMS Conquest | [Q131369913](https://www.wikidata.org/wiki/Q131369913) | 1794 Conquest-class gun-brig |  |
 | HMS Force | [Q131369884](https://www.wikidata.org/wiki/Q131369884) | 1794 Conquest-class gun-brig |  |
 | HMS Pelter | [Q131369659](https://www.wikidata.org/wiki/Q131369659) | 1794 Conquest-class gun-brig |  |
 | HMS Piercer | [Q131369886](https://www.wikidata.org/wiki/Q131369886) | 1794 Conquest-class gun-brig |  |
-| HMS Plumper | [Q131369667](https://www.wikidata.org/wiki/Q131369667) | 1794 Conquest-class gun-brig |  |
-| HMS Teazer | [Q131369673](https://www.wikidata.org/wiki/Q131369673) | 1794 Conquest-class gun-brig |  |
-| HMS Cyane | [Q131399897](https://www.wikidata.org/wiki/Q131399897) | 1796 Bittern-class ship-sloop |  |
-| HMS Adder | [Q131370037](https://www.wikidata.org/wiki/Q131370037) | 1797 Acute-class gun-brig |  |
 | HMS Assault | [Q131369936](https://www.wikidata.org/wiki/Q131369936) | 1797 Acute-class gun-brig |  |
-| HMS Biter | [Q131369992](https://www.wikidata.org/wiki/Q131369992) | 1797 Acute-class gun-brig |  |
-| HMS Bouncer | [Q131369973](https://www.wikidata.org/wiki/Q131369973) | 1797 Acute-class gun-brig |  |
 | HMS Clinker | [Q131370012](https://www.wikidata.org/wiki/Q131370012) | 1797 Acute-class gun-brig |  |
-| HMS Contest | [Q131370019](https://www.wikidata.org/wiki/Q131370019) | 1797 Acute-class gun-brig |  |
-| HMS Minx | [Q131370190](https://www.wikidata.org/wiki/Q131370190) | 1797 gun-brig |  |
-| HMS Pincher | [Q131370213](https://www.wikidata.org/wiki/Q131370213) | 1797 gun-brig |  |
-| HMS Ready | [Q131370255](https://www.wikidata.org/wiki/Q131370255) | 1797 gun-brig |  |
 | HMS Safeguard | [Q131370264](https://www.wikidata.org/wiki/Q131370264) | 1797 gun-brig |  |
-| HMS Wrangler | [Q131370238](https://www.wikidata.org/wiki/Q131370238) | 1797 gun-brig |  |
 | HMS Swinger | [Q5634548](https://www.wikidata.org/wiki/Q5634548) | 1798 schooner | [article](https://en.wikipedia.org/wiki/HMS_Swinger_%281798%29) |
 
-### 1800 to 1859 (99)
+### 1800 to 1859 (43)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -109,102 +67,46 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Charger | [Q131362323](https://www.wikidata.org/wiki/Q131362323) | 1801 Archer-class gun-brig |  |
 | HMS Ferreter | [Q131370758](https://www.wikidata.org/wiki/Q131370758) | 1801 Bloodhound-class gun-brig |  |
 | HMS Acute | [Q131367542](https://www.wikidata.org/wiki/Q131367542) | 1804 Archer-class gun-brig |  |
-| HMS Anacreon | [Q131400261](https://www.wikidata.org/wiki/Q131400261) | 1804 ship-sloop |  |
 | HMS Cheerly | [Q131367709](https://www.wikidata.org/wiki/Q131367709) | 1804 Archer-class gun-brig |  |
 | HMS Combatant | [Q131400205](https://www.wikidata.org/wiki/Q131400205) | 1804 combatant-class ship-sloop |  |
-| HMS Drake | [Q131400250](https://www.wikidata.org/wiki/Q131400250) | 1804 ship-sloop |  |
 | HMS Espigle | [Q131400254](https://www.wikidata.org/wiki/Q131400254) | 1804 ship-sloop |  |
 | HMS Flamer | [Q131362544](https://www.wikidata.org/wiki/Q131362544) | 1804 Archer-class gun-brig |  |
-| HMS Pincher | [Q131367595](https://www.wikidata.org/wiki/Q131367595) | 1804 Archer-class gun-brig |  |
 | HMS Safeguard | [Q131367539](https://www.wikidata.org/wiki/Q131367539) | 1804 Archer-class gun-brig |  |
-| HMS Teazer | [Q131367608](https://www.wikidata.org/wiki/Q131367608) | 1804 Archer-class gun-brig |  |
-| HMS Volunteer | [Q131368216](https://www.wikidata.org/wiki/Q131368216) | 1804 gun-brig |  |
 | HMS Confounder | [Q131368242](https://www.wikidata.org/wiki/Q131368242) | 1805 Confounder-class gun-brig |  |
 | HMS Dapper | [Q131369263](https://www.wikidata.org/wiki/Q131369263) | 1805 Confounder-class gun-brig |  |
 | HMS Indignant | [Q131368403](https://www.wikidata.org/wiki/Q131368403) | 1805 Confounder-class gun-brig |  |
 | HMS Martial | [Q131368248](https://www.wikidata.org/wiki/Q131368248) | 1805 Confounder-class gun-brig |  |
 | HMS Rebuff | [Q131368583](https://www.wikidata.org/wiki/Q131368583) | 1805 Confounder-class gun-brig |  |
-| HMS Resistance | [Q130609442](https://www.wikidata.org/wiki/Q130609442) | 1805 Lively-class fifth-rate frigate |  |
-| HMS Laurel | [Q122147654](https://www.wikidata.org/wiki/Q122147654) | 1806 Laurel-class post ship |  |
 | HMS Prince Arthur | [Q131361823](https://www.wikidata.org/wiki/Q131361823) | 1808 Cherokee-class brig-sloop |  |
-| HMS Leda | [Q130388205](https://www.wikidata.org/wiki/Q130388205) | 1809 Apollo-class fifth-rate frigate |  |
 | HMS Theban | [Q130388206](https://www.wikidata.org/wiki/Q130388206) | 1809 Apollo-class fifth-rate frigate |  |
-| HMS Crescent | [Q130609445](https://www.wikidata.org/wiki/Q130609445) | 1810 Lively-class fifth-rate frigate |  |
-| HMS Bacchante | [Q130609453](https://www.wikidata.org/wiki/Q130609453) | 1811 Lively-class fifth-rate frigate |  |
 | HMS Chatham | [Q130388160](https://www.wikidata.org/wiki/Q130388160) | 1811 Aid-class storeship |  |
-| HMS Maidstone | [Q130388217](https://www.wikidata.org/wiki/Q130388217) | 1811 Apollo-class fifth-rate frigate |  |
 | HMS Hasty | [Q131369551](https://www.wikidata.org/wiki/Q131369551) | 1812 Bold-class gun-brig |  |
 | HMS Lacedemonian | [Q130600949](https://www.wikidata.org/wiki/Q130600949) | 1812 Leda-class fifth-rate frigate |  |
 | HMS Araxes | [Q130600970](https://www.wikidata.org/wiki/Q130600970) | 1813 Leda-class fifth-rate frigate |  |
 | HMS Clinker | [Q131369598](https://www.wikidata.org/wiki/Q131369598) | 1813 Bold-class gun-brig |  |
 | HMS Eridanus | [Q130613730](https://www.wikidata.org/wiki/Q130613730) | 1813 Scamander-class fifth-rate frigate |  |
-| HMS Eurotas | [Q130600966](https://www.wikidata.org/wiki/Q130600966) | 1813 Leda-class fifth-rate frigate |  |
 | HMS Granicus | [Q130613697](https://www.wikidata.org/wiki/Q130613697) | 1813 Scamander-class fifth-rate frigate |  |
 | HMS Ister | [Q130613716](https://www.wikidata.org/wiki/Q130613716) | 1813 Scamander-class fifth-rate frigate |  |
-| HMS Meander | [Q130600968](https://www.wikidata.org/wiki/Q130600968) | 1813 Leda-class fifth-rate frigate |  |
-| HMS Niger | [Q130600967](https://www.wikidata.org/wiki/Q130600967) | 1813 Leda-class fifth-rate frigate |  |
 | HMS Pelter | [Q131369599](https://www.wikidata.org/wiki/Q131369599) | 1813 Bold-class gun-brig |  |
-| HMS Snapper | [Q131369605](https://www.wikidata.org/wiki/Q131369605) | 1813 Bold-class gun-brig |  |
 | HMS Tagus | [Q130613722](https://www.wikidata.org/wiki/Q130613722) | 1813 Scamander-class fifth-rate frigate |  |
 | HMS Tanais | [Q130600971](https://www.wikidata.org/wiki/Q130600971) | 1813 Leda-class fifth-rate frigate |  |
 | HMS Tiber | [Q130600969](https://www.wikidata.org/wiki/Q130600969) | 1813 Leda-class fifth-rate frigate |  |
-| HMS Tigris | [Q130613707](https://www.wikidata.org/wiki/Q130613707) | 1813 Scamander-class fifth-rate frigate |  |
-| HMS Brilliant | [Q130388234](https://www.wikidata.org/wiki/Q130388234) | 1814 Apollo-class fifth-rate frigate |  |
-| HMS Icarus | [Q131400643](https://www.wikidata.org/wiki/Q131400643) | 1814 brig-sloop |  |
 | HMS Menai | [Q130611099](https://www.wikidata.org/wiki/Q130611099) | 1814 Conway-class post ship |  |
 | HMS Psyche | [Q5633912](https://www.wikidata.org/wiki/Q5633912) | 1814 fourth-rate frigate | [article](https://en.wikipedia.org/wiki/HMS_Psyche_%281814%29) |
-| HMS Tartar | [Q130388229](https://www.wikidata.org/wiki/Q130388229) | 1814 Apollo-class fifth-rate frigate |  |
 | HMS Towey | [Q130611102](https://www.wikidata.org/wiki/Q130611102) | 1814 Conway-class post ship |  |
-| HMS Amphitrite | [Q130600972](https://www.wikidata.org/wiki/Q130600972) | 1816 Leda-class fifth-rate frigate |  |
-| HMS Blanche | [Q130600973](https://www.wikidata.org/wiki/Q130600973) | 1819 Leda-class fifth-rate frigate |  |
-| HMS Emulous | [Q130604269](https://www.wikidata.org/wiki/Q130604269) | 1819 Cherokee-class brig-sloop |  |
 | HMS Atholl | [Q122073057](https://www.wikidata.org/wiki/Q122073057) | 1820 Atholl-class corvette |  |
-| HMS Niemen | [Q108088193](https://www.wikidata.org/wiki/Q108088193) | 1820 sixth-rate frigate |  |
-| HMS Niemen | [Q130609943](https://www.wikidata.org/wiki/Q130609943) | 1820 Atholl-class corvette |  |
-| HMS Ranger | [Q130609950](https://www.wikidata.org/wiki/Q130609950) | 1820 Atholl-class corvette |  |
-| HMS Latona | [Q130600976](https://www.wikidata.org/wiki/Q130600976) | 1821 Leda-class fifth-rate frigate |  |
-| HMS Diana | [Q130600977](https://www.wikidata.org/wiki/Q130600977) | 1822 Leda-class fifth-rate frigate |  |
 | HMS Investigator | [Q5632884](https://www.wikidata.org/wiki/Q5632884) | 1823 survey vessel | [article](https://en.wikipedia.org/wiki/HMS_Investigator_%281823%29) |
-| HMS Tweed | [Q130609955](https://www.wikidata.org/wiki/Q130609955) | 1823 Atholl-class corvette |  |
-| HMS Crocodile | [Q130609962](https://www.wikidata.org/wiki/Q130609962) | 1825 Atholl-class corvette |  |
 | HMS Harpy | [Q130604296](https://www.wikidata.org/wiki/Q130604296) | 1825 Cherokee-class brig-sloop |  |
-| HMS Lapwing | [Q130604295](https://www.wikidata.org/wiki/Q130604295) | 1825 Cherokee-class brig-sloop |  |
-| HMS Mermaid | [Q130600987](https://www.wikidata.org/wiki/Q130600987) | 1825 Leda-class fifth-rate frigate |  |
-| HMS Espoir | [Q130604300](https://www.wikidata.org/wiki/Q130604300) | 1826 Cherokee-class brig-sloop |  |
-| HMS Mercury | [Q130600988](https://www.wikidata.org/wiki/Q130600988) | 1826 Leda-class fifth-rate frigate |  |
-| HMS Tyrian | [Q130604286](https://www.wikidata.org/wiki/Q130604286) | 1826 Cherokee-class brig-sloop |  |
-| HMS Wolf | [Q131400735](https://www.wikidata.org/wiki/Q131400735) | 1826 ship-sloop |  |
-| HMS Cerberus | [Q130600982](https://www.wikidata.org/wiki/Q130600982) | 1827 Leda-class fifth-rate frigate |  |
-| HMS Circe | [Q130600983](https://www.wikidata.org/wiki/Q130600983) | 1827 Leda-class fifth-rate frigate |  |
-| HMS Clyde | [Q130600984](https://www.wikidata.org/wiki/Q130600984) | 1828 Leda-class fifth-rate frigate |  |
-| HMS Nimrod | [Q130609966](https://www.wikidata.org/wiki/Q130609966) | 1828 Atholl-class corvette |  |
-| HMS Favorite | [Q131400677](https://www.wikidata.org/wiki/Q131400677) | 1829 Favourite-class ship-sloop |  |
-| HMS Hermes | [Q131401963](https://www.wikidata.org/wiki/Q131401963) | 1830 Messenger-class paddle sloop |  |
-| HMS Thalia | [Q130600989](https://www.wikidata.org/wiki/Q130600989) | 1830 Leda-class fifth-rate frigate |  |
 | HMS Charybdis | [Q130604316](https://www.wikidata.org/wiki/Q130604316) | 1831 Cherokee-class brig-sloop |  |
-| HMS Dee | [Q131401945](https://www.wikidata.org/wiki/Q131401945) | 1832 paddle-sloop |  |
-| HMS Star | [Q131401313](https://www.wikidata.org/wiki/Q131401313) | 1835 Alert-class brig-sloop |  |
 | HMS Swift | [Q131401331](https://www.wikidata.org/wiki/Q131401331) | 1835 Alert-class brig-sloop |  |
-| HMS Bonetta | [Q131401074](https://www.wikidata.org/wiki/Q131401074) | 1836 Pandora-class brig-sloop |  |
 | HMS Dolphin | [Q131401053](https://www.wikidata.org/wiki/Q131401053) | 1838 Pandora-class brig-sloop |  |
-| HMS Cygnet | [Q131401335](https://www.wikidata.org/wiki/Q131401335) | 1840 Alert-class brig-sloop |  |
 | HMS Ranger | [Q131401338](https://www.wikidata.org/wiki/Q131401338) | 1840 Alert-class brig-sloop |  |
-| HMS Siren | [Q131401877](https://www.wikidata.org/wiki/Q131401877) | 1841 Helena-class gun-brig |  |
-| HMS Spartan | [Q130417064](https://www.wikidata.org/wiki/Q130417064) | 1841 Spartan-class corvette |  |
 | HMS Spy | [Q131401059](https://www.wikidata.org/wiki/Q131401059) | 1841 Pandora-class brig-sloop |  |
-| HMS Frolic | [Q131401903](https://www.wikidata.org/wiki/Q131401903) | 1842 gun-brig |  |
-| HMS Helena | [Q131401885](https://www.wikidata.org/wiki/Q131401885) | 1843 Helena-class gun-brig |  |
 | HMS Espigle | [Q131401916](https://www.wikidata.org/wiki/Q131401916) | 1844 gun-brig |  |
-| HMS Alarm | [Q131379284](https://www.wikidata.org/wiki/Q131379284) | 1845 Spartan-class corvette |  |
-| HMS Calypso | [Q108328648](https://www.wikidata.org/wiki/Q108328648) | 1845 Daphne-class corvette |  |
-| HMS Creole | [Q131379278](https://www.wikidata.org/wiki/Q131379278) | 1845 Spartan-class corvette |  |
-| HMS Arab | [Q131401443](https://www.wikidata.org/wiki/Q131401443) | 1847 Acorn-class brig-sloop |  |
-| HMS Britomart | [Q131401918](https://www.wikidata.org/wiki/Q131401918) | 1847 gun-brig |  |
-| HMS Dart | [Q131401048](https://www.wikidata.org/wiki/Q131401048) | 1847 Pandora-class brig-sloop |  |
 | HMS Liberty | [Q131401306](https://www.wikidata.org/wiki/Q131401306) | 1850 Racer-class brig-sloop |  |
 | HMY Victoria and Albert II | [Q9001759](https://www.wikidata.org/wiki/Q9001759) | 1855 royal yacht | [article](https://en.wikipedia.org/wiki/HMY_Victoria_and_Albert_%281855%29) |
 
-### 1860 to 1913 (51)
+### 1860 to 1913 (46)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -212,9 +114,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | RMS Oceanic | [Q1968832](https://www.wikidata.org/wiki/Q1968832) | 1870 Oceanic-class ocean liner | [article](https://en.wikipedia.org/wiki/SS_Oceanic_%281870%29) |
 | HMS Heroine | [Q130621347](https://www.wikidata.org/wiki/Q130621347) | 1881 Hermione-class fifth-rate frigate |  |
 | HMS Thistle | [Q131308289](https://www.wikidata.org/wiki/Q131308289) | 1881 steam yacht |  |
-| HMS Dolphin | [Q28232245](https://www.wikidata.org/wiki/Q28232245) | 1882 sloop-of-war | [article](https://en.wikipedia.org/wiki/HMS_Dolphin_%281882%29) |
-| HMS Alacrity | [Q130616422](https://www.wikidata.org/wiki/Q130616422) | 1885 Surprise-class cruiser |  |
-| HMS Surprise | [Q129993022](https://www.wikidata.org/wiki/Q129993022) | 1885 Surprise-class cruiser |  |
 | HMS Dalhousie | [Q131303237](https://www.wikidata.org/wiki/Q131303237) | 1886 troopship |  |
 | HMS Marathon | [Q122147721](https://www.wikidata.org/wiki/Q122147721) | 1887 Marathon-class cruiser |  |
 | Orotava | [Q131304258](https://www.wikidata.org/wiki/Q131304258) | 1889 steamship converted to armed merchantman |  |
@@ -229,7 +128,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Woodlark | [Q131303047](https://www.wikidata.org/wiki/Q131303047) | 1898 Woodcock-class river gunboat |  |
 | HMS Merlin | [Q131308252](https://www.wikidata.org/wiki/Q131308252) | 1899 naval trawler |  |
 | RMS Kildonan Castle | [Q115805525](https://www.wikidata.org/wiki/Q115805525) | 1899 liner converted to armed merchant cruiser | [article](https://en.wikipedia.org/wiki/RMS_Kildonan_Castle) |
-| HMS Alacrity | [Q131295580](https://www.wikidata.org/wiki/Q131295580) | 1900 yacht |  |
 | HMS Kinsha | [Q131303205](https://www.wikidata.org/wiki/Q131303205) | 1900 river gunboat |  |
 | HMS Teal | [Q131303184](https://www.wikidata.org/wiki/Q131303184) | 1901 Teal-class river gunboat |  |
 | SS Carrigan Head | [Q131304846](https://www.wikidata.org/wiki/Q131304846) | 1901 steamship converted to armed merchant cruiser |  |
@@ -248,7 +146,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | Morea | [Q131304047](https://www.wikidata.org/wiki/Q131304047) | 1908 ocean liner converted to armed merchant cruiser |  |
 | Orcoma | [Q131304228](https://www.wikidata.org/wiki/Q131304228) | 1908 screw steamer converted to armed merchant cruiser |  |
 | Orvieto | [Q131304298](https://www.wikidata.org/wiki/Q131304298) | 1909 ocean liner converted to armed merchant cruiser |  |
-| HMS Eskimo | [Q131303927](https://www.wikidata.org/wiki/Q131303927) | 1910 armed merchant cruiser |  |
 | HMS Gloucestershire | [Q131303933](https://www.wikidata.org/wiki/Q131303933) | 1910 armed merchant cruiser |  |
 | HMS Helmuth | [Q5632753](https://www.wikidata.org/wiki/Q5632753) | 1910s picket boat | [article](https://en.wikipedia.org/wiki/HMS_Helmuth) |
 | HMS Hildebrand | [Q131303952](https://www.wikidata.org/wiki/Q131303952) | 1911 armed merchant cruiser |  |
@@ -260,7 +157,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | SS Digby | [Q131303606](https://www.wikidata.org/wiki/Q131303606) | 1913 armed merchant cruiser |  |
 | SS Patuca | [Q131304771](https://www.wikidata.org/wiki/Q131304771) | 1913 reefer ship converted to armed merchant cruiser |  |
 
-### 1914 to 1945 (17)
+### 1914 to 1945 (14)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -269,14 +166,11 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Amarylis | [Q131405443](https://www.wikidata.org/wiki/Q131405443) | 1915 Arabis-class minesweeper |  |
 | HMS Lliy | [Q131405422](https://www.wikidata.org/wiki/Q131405422) | 1915 Acacia-class sloop-of-war |  |
 | HMS Mimi and HMS Toutou | [Q550478](https://www.wikidata.org/wiki/Q550478) | 1915 motor launches | [article](https://en.wikipedia.org/wiki/HMS_Mimi_and_HMS_Toutou) |
-| HMS Termagant | [Q130583076](https://www.wikidata.org/wiki/Q130583076) | 1915 Talisman-class destroyer |  |
 | SS Coronado | [Q131304921](https://www.wikidata.org/wiki/Q131304921) | 1915 armed merchant cruiser |  |
 | HMS Omega | [Q129168735](https://www.wikidata.org/wiki/Q129168735) | 1917 ship |  |
 | HMS Tomahawk | [Q130580054](https://www.wikidata.org/wiki/Q130580054) | 1918 S-class destroyer |  |
 | HMS Tryphon | [Q11321757](https://www.wikidata.org/wiki/Q11321757) | 1918 S-class destroyer |  |
 | SS Cavendish | [Q131310157](https://www.wikidata.org/wiki/Q131310157) | 1918 merchanman converted to aircraft carrier |  |
-| HMS Redwing | [Q106696038](https://www.wikidata.org/wiki/Q106696038) | 1933 submarine tender | [article](https://en.wikipedia.org/wiki/HMS_Redwing_%281933%29) |
-| HMS Tyne | [Q130614807](https://www.wikidata.org/wiki/Q130614807) | 1940 Hecla-class destroyer tender |  |
 | LCT 527 | [Q103902821](https://www.wikidata.org/wiki/Q103902821) | 1942 Landing Craft tank (Rocket) converted to dump ammunition |  |
 | HMS LC(G)T 1 | [Q6484591](https://www.wikidata.org/wiki/Q6484591) | 1943 catamaran gun platform | [article](https://en.wikipedia.org/wiki/Landing_Craft_%28Gun%29_Tower) |
 | HMS Pegasus | [Q5633711](https://www.wikidata.org/wiki/Q5633711) | 1944 aircraft carrier, never built |  |
