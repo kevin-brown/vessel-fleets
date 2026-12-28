@@ -3713,3 +3713,55 @@ Q117022695|P1093|25294|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/f
 Q117022695|P2790|13795|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9203502/maira"|S1476|en:"CMA CGM Group fleet: MAIRA"|S813|+2026-12-28T00:00:00Z/11
 Q117022695|P3437|Q187956|P2234|2506U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9203502/maira"|S1476|en:"CMA CGM Group fleet: MAIRA"|S813|+2026-12-28T00:00:00Z/11
 Q117022695|P1448|en:"Maira"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9203502/maira"|S1476|en:"CMA CGM Group fleet: MAIRA"|S813|+2026-12-28T00:00:00Z/11
+Q83646944|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9179567/nicola"|S1476|en:"CMA CGM Group fleet: NICOLA"|S813|+2026-12-28T00:00:00Z/11
+Q83646944|P8047|Q781|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9179567/nicola"|S1476|en:"CMA CGM Group fleet: NICOLA"|S813|+2026-12-28T00:00:00Z/11
+Q83646944|P176|Q53909604|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9179567/nicola"|S1476|en:"CMA CGM Group fleet: NICOLA"|S813|+2026-12-28T00:00:00Z/11
+Q83646944|P2317|"V2BV2"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9179567/nicola"|S1476|en:"CMA CGM Group fleet: NICOLA"|S813|+2026-12-28T00:00:00Z/11
+Q83646944|P2052|17.5U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9179567/nicola"|S1476|en:"CMA CGM Group fleet: NICOLA"|S813|+2026-12-28T00:00:00Z/11
+Q83646944|P4519|11116U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9179567/nicola"|S1476|en:"CMA CGM Group fleet: NICOLA"|S813|+2026-12-28T00:00:00Z/11
+Q83646944|P2262|8.7U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9179567/nicola"|S1476|en:"CMA CGM Group fleet: NICOLA"|S813|+2026-12-28T00:00:00Z/11
+Q83646944|P2043|131U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9179567/nicola"|S1476|en:"CMA CGM Group fleet: NICOLA"|S813|+2026-12-28T00:00:00Z/11
+Q83646944|P2261|22.8U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9179567/nicola"|S1476|en:"CMA CGM Group fleet: NICOLA"|S813|+2026-12-28T00:00:00Z/11
+Q83646944|P1093|9068|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9179567/nicola"|S1476|en:"CMA CGM Group fleet: NICOLA"|S813|+2026-12-28T00:00:00Z/11
+Q83646944|P2790|4186|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9179567/nicola"|S1476|en:"CMA CGM Group fleet: NICOLA"|S813|+2026-12-28T00:00:00Z/11
+Q83646944|P3437|Q187956|P2234|847U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9179567/nicola"|S1476|en:"CMA CGM Group fleet: NICOLA"|S813|+2026-12-28T00:00:00Z/11
+Q83646944|P1448|en:"Nicola"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9179567/nicola"|S1476|en:"CMA CGM Group fleet: NICOLA"|S813|+2026-12-28T00:00:00Z/11
+Q117022696|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9203526/nikolas"|S1476|en:"CMA CGM Group fleet: NIKOLAS"|S813|+2026-12-28T00:00:00Z/11
+Q117022696|P8047|Q804|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9203526/nikolas"|S1476|en:"CMA CGM Group fleet: NIKOLAS"|S813|+2026-12-28T00:00:00Z/11
+Q117022696|P176|Q489243|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9203526/nikolas"|S1476|en:"CMA CGM Group fleet: NIKOLAS"|S813|+2026-12-28T00:00:00Z/11
+Q117022696|P2317|"3FIJ"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9203526/nikolas"|S1476|en:"CMA CGM Group fleet: NIKOLAS"|S813|+2026-12-28T00:00:00Z/11
+Q117022696|P2052|19.8U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9203526/nikolas"|S1476|en:"CMA CGM Group fleet: NIKOLAS"|S813|+2026-12-28T00:00:00Z/11
+Q117022696|P4519|32392U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9203526/nikolas"|S1476|en:"CMA CGM Group fleet: NIKOLAS"|S813|+2026-12-28T00:00:00Z/11
+Q117022696|P2262|11.42U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9203526/nikolas"|S1476|en:"CMA CGM Group fleet: NIKOLAS"|S813|+2026-12-28T00:00:00Z/11
+Q117022696|P2043|207.17U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9203526/nikolas"|S1476|en:"CMA CGM Group fleet: NIKOLAS"|S813|+2026-12-28T00:00:00Z/11
+Q117022696|P2261|29.8U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9203526/nikolas"|S1476|en:"CMA CGM Group fleet: NIKOLAS"|S813|+2026-12-28T00:00:00Z/11
+Q117022696|P1093|25294|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9203526/nikolas"|S1476|en:"CMA CGM Group fleet: NIKOLAS"|S813|+2026-12-28T00:00:00Z/11
+Q117022696|P2790|13795|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9203526/nikolas"|S1476|en:"CMA CGM Group fleet: NIKOLAS"|S813|+2026-12-28T00:00:00Z/11
+Q117022696|P3437|Q187956|P2234|2506U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9203526/nikolas"|S1476|en:"CMA CGM Group fleet: NIKOLAS"|S813|+2026-12-28T00:00:00Z/11
+Q117022696|P1448|en:"Nikolas"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9203526/nikolas"|S1476|en:"CMA CGM Group fleet: NIKOLAS"|S813|+2026-12-28T00:00:00Z/11
+Q18763104|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9198989/pauline-russ"|S1476|en:"CMA CGM Group fleet: PAULINE RUSS"|S813|+2026-12-28T00:00:00Z/11
+Q18763104|P8047|Q45|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9198989/pauline-russ"|S1476|en:"CMA CGM Group fleet: PAULINE RUSS"|S813|+2026-12-28T00:00:00Z/11
+Q18763104|P176|Q877321|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9198989/pauline-russ"|S1476|en:"CMA CGM Group fleet: PAULINE RUSS"|S813|+2026-12-28T00:00:00Z/11
+Q18763104|P2317|"CQIE7"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9198989/pauline-russ"|S1476|en:"CMA CGM Group fleet: PAULINE RUSS"|S813|+2026-12-28T00:00:00Z/11
+Q18763104|P2052|20U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9198989/pauline-russ"|S1476|en:"CMA CGM Group fleet: PAULINE RUSS"|S813|+2026-12-28T00:00:00Z/11
+Q18763104|P4519|7260U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9198989/pauline-russ"|S1476|en:"CMA CGM Group fleet: PAULINE RUSS"|S813|+2026-12-28T00:00:00Z/11
+Q18763104|P2262|7.13U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9198989/pauline-russ"|S1476|en:"CMA CGM Group fleet: PAULINE RUSS"|S813|+2026-12-28T00:00:00Z/11
+Q18763104|P2043|153.45U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9198989/pauline-russ"|S1476|en:"CMA CGM Group fleet: PAULINE RUSS"|S813|+2026-12-28T00:00:00Z/11
+Q18763104|P2261|20.6U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9198989/pauline-russ"|S1476|en:"CMA CGM Group fleet: PAULINE RUSS"|S813|+2026-12-28T00:00:00Z/11
+Q18763104|P1093|10471|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9198989/pauline-russ"|S1476|en:"CMA CGM Group fleet: PAULINE RUSS"|S813|+2026-12-28T00:00:00Z/11
+Q18763104|P2790|3141|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9198989/pauline-russ"|S1476|en:"CMA CGM Group fleet: PAULINE RUSS"|S813|+2026-12-28T00:00:00Z/11
+Q18763104|P3437|Q187956|P2234|303U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9198989/pauline-russ"|S1476|en:"CMA CGM Group fleet: PAULINE RUSS"|S813|+2026-12-28T00:00:00Z/11
+Q18763104|P1448|en:"Pauline Russ"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9198989/pauline-russ"|S1476|en:"CMA CGM Group fleet: PAULINE RUSS"|S813|+2026-12-28T00:00:00Z/11
+Q117021866|P137|Q143172355|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9202481/sea-of-luck"|S1476|en:"CMA CGM Group fleet: SEA OF LUCK"|S813|+2026-12-28T00:00:00Z/11
+Q117021866|P8047|Q804|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9202481/sea-of-luck"|S1476|en:"CMA CGM Group fleet: SEA OF LUCK"|S813|+2026-12-28T00:00:00Z/11
+Q117021866|P176|Q489195|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9202481/sea-of-luck"|S1476|en:"CMA CGM Group fleet: SEA OF LUCK"|S813|+2026-12-28T00:00:00Z/11
+Q117021866|P2317|"3FZM6"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9202481/sea-of-luck"|S1476|en:"CMA CGM Group fleet: SEA OF LUCK"|S813|+2026-12-28T00:00:00Z/11
+Q117021866|P2052|21.5U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9202481/sea-of-luck"|S1476|en:"CMA CGM Group fleet: SEA OF LUCK"|S813|+2026-12-28T00:00:00Z/11
+Q117021866|P4519|21139U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9202481/sea-of-luck"|S1476|en:"CMA CGM Group fleet: SEA OF LUCK"|S813|+2026-12-28T00:00:00Z/11
+Q117021866|P2262|9.2U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9202481/sea-of-luck"|S1476|en:"CMA CGM Group fleet: SEA OF LUCK"|S813|+2026-12-28T00:00:00Z/11
+Q117021866|P2043|168.7U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9202481/sea-of-luck"|S1476|en:"CMA CGM Group fleet: SEA OF LUCK"|S813|+2026-12-28T00:00:00Z/11
+Q117021866|P2261|27.2U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9202481/sea-of-luck"|S1476|en:"CMA CGM Group fleet: SEA OF LUCK"|S813|+2026-12-28T00:00:00Z/11
+Q117021866|P1093|17167|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9202481/sea-of-luck"|S1476|en:"CMA CGM Group fleet: SEA OF LUCK"|S813|+2026-12-28T00:00:00Z/11
+Q117021866|P2790|7648|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9202481/sea-of-luck"|S1476|en:"CMA CGM Group fleet: SEA OF LUCK"|S813|+2026-12-28T00:00:00Z/11
+Q117021866|P3437|Q187956|P2234|1644U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9202481/sea-of-luck"|S1476|en:"CMA CGM Group fleet: SEA OF LUCK"|S813|+2026-12-28T00:00:00Z/11
+Q117021866|P1448|en:"Sea of Luck"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9202481/sea-of-luck"|S1476|en:"CMA CGM Group fleet: SEA OF LUCK"|S813|+2026-12-28T00:00:00Z/11
