@@ -72,3 +72,6 @@ Q131304846|P137|Q172771|P580|+1914-08-04T00:00:00Z/11|S854|"https://www.dreadnou
 Q131304846|P1093|4201|S854|"https://www.naval-history.net/OWShips-WW1-09-HMS_Carrigan_Head.htm"|S813|+2026-12-28T00:00:00Z/11
 Q131304846|P879|"MI.22"|S854|"https://www.naval-history.net/OWShips-WW1-09-HMS_Carrigan_Head.htm"|S813|+2026-12-28T00:00:00Z/11
 Q131304846|P879|"MI.22"|S854|"https://www.dreadnoughtproject.org/tfs/index.php/H.M.S._Carrigan_Head_(1901)"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q131303205$0be45b7f-41b4-0517-46d2-51bc6f410993
+Q131303205|P176|Q2578470|S854|"https://www.naval-history.net/OWShips-WW1-11-HMS_Kinsha.htm"|S813|+2026-12-28T00:00:00Z/11
+Q131303205|P176|Q2578470|S854|"https://www.dreadnoughtproject.org/tfs/index.php/H.M.S._Kinsha_(1900)"|S813|+2026-12-28T00:00:00Z/11
