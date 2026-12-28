@@ -628,3 +628,17 @@ Q85982408|Anb|"Sofrana Tourville"
 Q84259689|Len|"CNC Venus"
 Q84259689|Lnb|"CNC Venus"
 Q84259689|Anb|"Sabre Trader"
+Q83640878|P8047|Q233|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM PLATON (IMO 9362437), register number 09470V"|S813|+2026-12-28T00:00:00Z/11
+Q83640878|P532|Q23800|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM PLATON (IMO 9362437), register number 09470V"|S813|+2026-12-28T00:00:00Z/11
+Q83640878|P2317|"9HA4985"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM PLATON (IMO 9362437), register number 09470V"|S813|+2026-12-28T00:00:00Z/11
+Q83640878|P1093|17594|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM PLATON (IMO 9362437), register number 09470V"|S813|+2026-12-28T00:00:00Z/11
+Q83640878|P2790|7181|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM PLATON (IMO 9362437), register number 09470V"|S813|+2026-12-28T00:00:00Z/11
+Q83640878|P4519|21263U191118|P1013|Q1332978|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM PLATON (IMO 9362437), register number 09470V"|S813|+2026-12-28T00:00:00Z/11
+Q83640878|P2043|170.08U11573|P1013|Q2358152|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM PLATON (IMO 9362437), register number 09470V"|S813|+2026-12-28T00:00:00Z/11
+Q83640878|P2261|27.2U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM PLATON (IMO 9362437), register number 09470V"|S813|+2026-12-28T00:00:00Z/11
+Q83640878|P2262|9.36U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM PLATON (IMO 9362437), register number 09470V"|S813|+2026-12-28T00:00:00Z/11
+Q83640878|P176|Q489251|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM PLATON (IMO 9362437), register number 09470V"|S813|+2026-12-28T00:00:00Z/11
+Q83640878|P571|+2007-10-11T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM PLATON (IMO 9362437), register number 09470V"|S813|+2026-12-28T00:00:00Z/11
+Q83640878|P617|"321"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM PLATON (IMO 9362437), register number 09470V"|S813|+2026-12-28T00:00:00Z/11
+Q83640878|P127|Q1023867|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM PLATON (IMO 9362437), register number 09470V"|S813|+2026-12-28T00:00:00Z/11
+Q83640878|P1448|en:"CMA CGM Platon"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM PLATON (IMO 9362437), register number 09470V"|S813|+2026-12-28T00:00:00Z/11

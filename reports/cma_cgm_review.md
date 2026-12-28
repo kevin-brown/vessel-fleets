@@ -18,7 +18,6 @@
 | CMA CGM ship pages | 41 | 41 |
 | IMO GISIS | 21 | 21 |
 | ABS | 2 | 12 |
-| Bureau Veritas | 1 | 1 |
 
 ## CMA CGM ship pages
 
@@ -98,12 +97,6 @@
 |---|---|---|---|
 | APL Maytha | 1105364 | deadweight, builder, build date, yard no., length, beam | [record](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1105364) |
 | APL Molly | 1105376 | deadweight, builder, build date, yard no., length, beam | [record](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1105376) |
-
-## Bureau Veritas
-
-| Ship | IMO | Could fill | Link |
-|---|---|---|---|
-| CMA CGM Platon | 9362437 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
 
 ## Needs another source
 
