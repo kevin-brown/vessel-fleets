@@ -136,3 +136,6 @@ Q74072036|P137|Q172771|P580|+1914-08-05T00:00:00Z/11|S854|"https://www.dreadnoug
 Q74072036|P137|Q172771|P582|+1915-09-16T00:00:00Z/11|S854|"https://www.dreadnoughtproject.org/tfs/index.php/H.M.S._Kinfauns_Castle_(1899)"|S813|+2026-12-28T00:00:00Z/11
 Q74072036|P879|"M.64"|S854|"https://www.dreadnoughtproject.org/tfs/index.php/H.M.S._Kinfauns_Castle_(1899)"|S813|+2026-12-28T00:00:00Z/11
 Q546198|P137|Q172771|P582|+1580-00-00T00:00:00Z/9|S854|"https://goldenhind.co.uk/original-golden-hind.html"|S813|+2026-12-28T00:00:00Z/11
+Q5631611|P137|Q172771|P582|+1967-00-00T00:00:00Z/9|S854|"https://www.battleships-cruisers.co.uk/ship.php?ShipID=5080"|S813|+2026-12-28T00:00:00Z/11
+Q5631611|P137|Q172771|P582|+1967-00-00T00:00:00Z/9|S854|"https://web.archive.org/web/20241209182942/http://www.navypedia.org/ships/uk/brit_ms_ham.htm"|S813|+2026-12-28T00:00:00Z/11
+Q5631611|P879|"M2608"|S854|"https://www.battleships-cruisers.co.uk/ship.php?ShipID=5080"|S813|+2026-12-28T00:00:00Z/11
