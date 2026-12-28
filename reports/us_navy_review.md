@@ -17,14 +17,24 @@ Military Sealift Command moves (128), departures (59) and Royal Navy names (27).
 - Guam (HST 1, Q7866557): the ended Navy statement is still preferred rank, so plain queries still return it. The next batch sets it back to normal.
 - 12 register references have a stray `&nbsp;&nbsp;` at the end of their title (Regulus, Denebola and ten tugs). Cosmetic.
 
+## Event date conflicts
+
+40 lines were checked against what Wikidata holds.
+
+- 18 were separate events (another commissioning cycle), and are in the next batch. Essex (1809) and Philadelphia (1803) are now recommissionings, as NavSource says. A 1919 decommissioning was added for George F. Elliott.
+- 6 were dropped because the Naval Vessel Register agrees with Wikidata: Russell, Ross, Ramage, Decatur, Chicago and New Hampshire. NavSource often gives the delivery date as the commissioning date.
+- 1 was dropped as a misreading: Despatch's "23 September to 19 October 1880" is already on Wikidata as two events.
+- 16 remain unsettled: Missouri, SC-6, Helena, Tunny, Neches, Ringgold, Manatee, Marie, Merrimac, Niagara, Uncas, Rescue, SC-3, Truxtun, Chevalier, and the 1962 decommissioning of Albert T. Harris (no recommissioning follows before the 1968 one). The DANFS history of each would settle most of these; the site did not serve the pages to this session.
+- Seen along the way: the register gives Decatur's launch as 1996-11-10 (Wikidata 11-08) and Ramage's as 1994-02-11 (Wikidata 02-01). Not changed.
+
 ## Not yet run
 
 These files are lint clean and have not been previewed against live items. Run each once.
 
 | File | Lines | What |
 |---|---|---|
-| `next_quickstatements.txt` | 1 | Sets the ended Navy statement on Guam (HST 1) back to normal rank |
-| `next_event_conflicts_quickstatements.txt` | 40 | Events that would sit beside a differently dated one on Wikidata. Check before running |
+| `next_quickstatements.txt` | 19 | Sets the ended Navy statement on Guam (HST 1) back to normal rank, and adds 18 service events |
+| `next_event_conflicts_quickstatements.txt` | 16 | Events whose date disagrees with Wikidata, with no second source yet. Do not run |
 
 ## NavSource
 
