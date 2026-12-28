@@ -52,7 +52,7 @@ Guam rank reset, 23 service events and the DANFS date corrections. Run and verif
 
 ## Foreign-named ships left alone
 
-- Vigra and Hessa (merged, lines added): the end date is unknown. NavSource says 12 October 1945, which conflicts with its own account of their wartime service under Norway; other accounts say October 1943.
+- Vigra and Hessa (merged, lines added): the operator chose NavSource's end date, 12 October 1945. That conflicts with NavSource's own account of their wartime service under Norway; other accounts say October 1943.
 - HMAS Melbourne and Newcastle: Adelaide-class frigates carrying a US Navy statement; no source settles it.
 - ROCS Thái Nguyên: the item's alias is USS Riley, which went to Taiwan, not Vietnam. Not clear which ship it is.
 
@@ -73,17 +73,16 @@ These files are lint clean and have not been previewed against live items. Run e
 
 | File | Lines | What |
 |---|---|---|
-| `next_unmatched_quickstatements.txt` | 113 | Ends the Navy statement for ships matching had missed: HM landing ships and patrol craft, 26 war losses from the Navy's casualty list, 47 other ships NavSource shows as lost in service, Vigra and Hessa, and 11 other ships now in foreign navies |
+| `next_unmatched_more_quickstatements.txt` | 142 | Combines two earlier files. Ends the Navy statement for 114 ships: HM landing ships and patrol craft, 26 war losses from the Navy's casualty list, 47 other ships NavSource shows as lost in service, Vigra and Hessa (end set to 12 October 1945 from NavSource, as the operator chose), 11 ships now in foreign navies, and 18 ships settled by hull number in their Wikipedia article (section patrol boats, tugs, a dry dock, and three from DANFS) |
 | `next_sp_quickstatements.txt` | 360 | Ends the Navy statement for 180 First World War patrol boats and auxiliaries, with 180 start dates, from NavSource |
 | `next_danfs_quickstatements.txt` | 54 | Ends the Navy statement from the printed Dictionary of American Naval Fighting Ships, volumes 1-8, cited by volume |
 | `next_wikipedia_quickstatements.txt` | 793 | Ends the Navy statement from English Wikipedia: 787 cited as imported from Wikipedia, 6 cited to DANFS |
-| `next_more_quickstatements.txt` | 29 | 18 more ships settled by the hull number in their Wikipedia article: section patrol boats, tugs, a dry dock and three from DANFS |
 | `next_event_conflicts_quickstatements.txt` | 3 | Events whose date disagrees with Wikidata, with no second source yet. Do not run |
 
 ## In progress
 
 - **Coverage:** 1,141 of the 2,268 ships in `us_navy.csv` have an end line in an unrun file. The rest are in the reasons list below.
-- **Yard and district craft:** the YP, ARD and unnumbered tug pages are crawled and added to `data/navsource/us_navy_ships.csv` (426 rows). Earlier, the four tug lists added 564 rows. A tug name is reused across many hulls, so a tug has a line only where its hull number settles it (`next_more_quickstatements.txt`).
+- **Yard and district craft:** the YP, ARD and unnumbered tug pages are crawled and added to `data/navsource/us_navy_ships.csv` (426 rows). Earlier, the four tug lists added 564 rows. A tug name is reused across many hulls, so a tug has a line only where its hull number settles it (`next_unmatched_more_quickstatements.txt`).
 - **Wikipedia:** all 2,130 articles read; 793 lines written. Six were left out because NavSource gives a different year: [Mission San Gabriel](https://www.wikidata.org/wiki/Q7866632), [Mission Solano](https://www.wikidata.org/wiki/Q7866648), [Mission Soledad](https://www.wikidata.org/wiki/Q7866649), [Mission San Carlos](https://www.wikidata.org/wiki/Q7866628), [Restless](https://www.wikidata.org/wiki/Q7873414) and [Pansy](https://www.wikidata.org/wiki/Q7872642).
 - **Section patrol craft (SP):** 360 lines (180 ships) in `next_sp_quickstatements.txt`. Other name matches that have no settled hull number are not in any file.
 - **DANFS:** 54 lines from volumes 1-8. The ship details from those volumes are in `data/danfs/us_navy_ships.csv`: 5,691 entries, 651 with a Wikidata ID. Only the `hull` and `name` matches are reliable enough to use without checking.
@@ -436,7 +435,7 @@ The online Naval Vessel Register lists the same name and hull as stricken or dis
 
 USNS or T- hull. MSC is a separate fleet, so these should not be on the US Navy item.
 
-Pending in: `next_danfs_quickstatements.txt` (4), `next_unmatched_quickstatements.txt` (1), `next_wikipedia_quickstatements.txt` (70). Not listed here.
+Pending in: `next_danfs_quickstatements.txt` (4), `next_unmatched_more_quickstatements.txt` (1), `next_wikipedia_quickstatements.txt` (70)
 
 - [USNS Asterion](https://www.wikidata.org/wiki/Q7866498): 1944
 - [USNS Balboa](https://www.wikidata.org/wiki/Q124250345): no date
@@ -496,7 +495,7 @@ Pending in: `next_danfs_quickstatements.txt` (4), `next_unmatched_quickstatement
 
 Many did serve. See the Royal Navy section below for what each article shows.
 
-Pending in: `next_wikipedia_quickstatements.txt` (3). Not listed here.
+Pending in: `next_wikipedia_quickstatements.txt` (3)
 
 - [HMS Ambush](https://www.wikidata.org/wiki/Q5631302): Royal Navy name
 - [HMS Atalanta](https://www.wikidata.org/wiki/Q5631443): Royal Navy name
@@ -515,7 +514,7 @@ Pending in: `next_wikipedia_quickstatements.txt` (3). Not listed here.
 
 Not among the register's commissioned ships, and nothing else is known about its leaving. Most of these were gone long ago. The year is the earliest on record.
 
-Pending in: `next_danfs_quickstatements.txt` (9), `next_sp_quickstatements.txt` (1), `next_unmatched_quickstatements.txt` (9), `next_wikipedia_quickstatements.txt` (229). Not listed here.
+Pending in: `next_danfs_quickstatements.txt` (9), `next_sp_quickstatements.txt` (1), `next_unmatched_more_quickstatements.txt` (9), `next_wikipedia_quickstatements.txt` (229)
 
 - [Turtle](https://www.wikidata.org/wiki/Q758540): 1775
 - [USS Hannah](https://www.wikidata.org/wiki/Q7869995): 1775
@@ -743,7 +742,7 @@ Pending in: `next_danfs_quickstatements.txt` (9), `next_sp_quickstatements.txt` 
 
 Not among the register's commissioned ships, and nothing else is known about its leaving. The year is the earliest on record.
 
-Pending in: `next_danfs_quickstatements.txt` (36), `next_more_quickstatements.txt` (3), `next_sp_quickstatements.txt` (175), `next_unmatched_quickstatements.txt` (73), `next_wikipedia_quickstatements.txt` (311). Not listed here.
+Pending in: `next_danfs_quickstatements.txt` (36), `next_unmatched_more_quickstatements.txt` (76), `next_sp_quickstatements.txt` (175), `next_wikipedia_quickstatements.txt` (311)
 
 - [Sue H. Elmore](https://www.wikidata.org/wiki/Q18155543): 1900
 - [USS General W. C. Gorgas](https://www.wikidata.org/wiki/Q786453): 1901
@@ -1012,7 +1011,7 @@ Pending in: `next_danfs_quickstatements.txt` (36), `next_more_quickstatements.tx
 
 Weaker: not among the register's commissioned ships, and no leaving date found. The year is the earliest on record.
 
-Pending in: `next_danfs_quickstatements.txt` (1), `next_more_quickstatements.txt` (1), `next_unmatched_quickstatements.txt` (7), `next_wikipedia_quickstatements.txt` (20). Not listed here.
+Pending in: `next_danfs_quickstatements.txt` (1), `next_unmatched_more_quickstatements.txt` (8), `next_wikipedia_quickstatements.txt` (20)
 
 - [CCGS Labrador](https://www.wikidata.org/wiki/Q3334393): 1949
 - [ST Beaujolais](https://www.wikidata.org/wiki/Q7394907): 1954
