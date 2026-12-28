@@ -15,22 +15,18 @@
 
 | Source | Ships | Items |
 |---|---|---|
-| IMO GISIS | 30 | 30 |
-| CMA CGM ship pages | 11 | 11 |
+| IMO GISIS | 28 | 28 |
+| CMA CGM ship pages | 7 | 7 |
 
 ## IMO GISIS
 
 | Ship | IMO | Could fill | Link |
 |---|---|---|---|
-| CMA CGM Abidjan | 9323481 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9323481) |
-| CMA CGM Alexandria | 9306483 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9306483) |
 | CMA CGM Chiwan | 9224312 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9224312) |
 | CMA CGM Chopin | 9280603 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9280603) |
-| CMA CGM Estoril | 9964297 | name history | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9964297) |
 | CMA CGM Figaro | 9450600 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9450600) |
 | CMA CGM Fort St Georges | 9261918 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9261918) |
 | CMA CGM Ivanhoe | 9365805 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9365805) |
-| CMA CGM Le Mans | 9994125 | name history | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9994125) |
 | CMA CGM Malta | 9301433 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9301433) |
 | CMA CGM Mozart | 9280615 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9280615) |
 | CMA CGM Osaka | 9400291 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9400291) |
@@ -50,7 +46,9 @@
 | De Xin Shang Hai | 1061843 | build date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1061843) |
 | Ding Xiang Fu Xing | 1155462 | build date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1155462) |
 | He Run Xiang Mao | 1054840 | build date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1054840) |
+| Lion | 9208356 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9208356) |
 | Seatrade Belgie | 1108471 | build date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1108471) |
+| TB Taiyuan | 9157648 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9157648) |
 | Xuan Teng Ji Yun | 1023164 | build date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1023164) |
 
 ## CMA CGM ship pages
@@ -64,10 +62,6 @@
 | CMA CGM Dolphin | 9322487 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9322487/cma-cgm-dolphin) |
 | CMA CGM Ganges | 9718117 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9718117/cma-cgm-ganges) |
 | CMA CGM Manta Ray | 9322499 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9322499/cma-cgm-manta-ray) |
-| CMA CGM Montmartre | 9839155 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839155/cma-cgm-montmartre) |
-| CMA CGM Navegantes | 9303780 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9303780/cma-cgm-navegantes) |
-| CMA CGM Phoenix | 9597501 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597501/cma-cgm-phoenix) |
-| CMA CGM Puerto Antioquia | 9275050 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9275050/cma-cgm-puerto-antioquia) |
 
 ## Needs another source
 
@@ -151,52 +145,3 @@ No delivered ship is still waiting to be added: the pending batch covers the one
 Another 44 ships on the list are due in 2027 or 2028 and have no item.
 
 The fleet is about 700 ships. Chartered ships that do not carry a CMA CGM name are not covered here.
-
-## Ship history pages to pull
-
-Ships built in 2005 or earlier whose history is incomplete on Wikidata and in the pending batch, most gaps first. A scheepvaartwest page (like Elreedy Star's) can supply yard number, keel, launch and completion dates, and former names and flags. Ships with a page in the APL and CMA CGM lists you saved come first with a direct link; the others link to a search of the site. A ship that was never renamed will still show "dated former names".
-
-| Ship | IMO | Built | Missing | History page |
-|---|---|---|---|---|
-| [BLPL Trust](https://www.wikidata.org/wiki/Q83639632) | 9119660 | 1996 | yard number, keel date, launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229119660%22) |
-| [Hua Xiang 936](https://www.wikidata.org/wiki/Q117019717) | 9159153 | 1997 | yard number, keel date, launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229159153%22) |
-| [Iseaco Fortune](https://www.wikidata.org/wiki/Q117011980) | 9138159 | 1997 | yard number, keel date, launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229138159%22) |
-| [Shun Long](https://www.wikidata.org/wiki/Q117019728) | 9159646 | 1998 | yard number, keel date, launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229159646%22) |
-| [Wadi Alrayan](https://www.wikidata.org/wiki/Q114987966) | 9208875 | 2000 | yard number, keel date, launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229208875%22) |
-| [Midas](https://www.wikidata.org/wiki/Q15622495) | 9002659 | 1990 | keel date, launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229002659%22) |
-| [Jaguar](https://www.wikidata.org/wiki/Q84265529) | 9127007 | 1996 | keel date, launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229127007%22) |
-| [Belitaki](https://www.wikidata.org/wiki/Q83650630) | 9152923 | 1998 | keel date, launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229152923%22) |
-| [Lucky Blessing](https://www.wikidata.org/wiki/Q84266162) | 9182021 | 1998 | keel date, launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229182021%22) |
-| [Bangkok](https://www.wikidata.org/wiki/Q117021396) | 9197349 | 1999 | keel date, launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229197349%22) |
-| [Pauline Russ](https://www.wikidata.org/wiki/Q18763104) | 9198989 | 1999 | keel date, launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229198989%22) |
-| [Cachalot](https://www.wikidata.org/wiki/Q84265892) | 9212022 | 2000 | keel date, launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229212022%22) |
-| [Lion](https://www.wikidata.org/wiki/Q83600781) | 9208356 | 2000 | keel date, launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229208356%22) |
-| [Maira](https://www.wikidata.org/wiki/Q117022695) | 9203502 | 2000 | keel date, launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229203502%22) |
-| [Nikolas](https://www.wikidata.org/wiki/Q117022696) | 9203526 | 2000 | keel date, launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229203526%22) |
-| [Sea of Luck](https://www.wikidata.org/wiki/Q117021866) | 9202481 | 2000 | keel date, launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229202481%22) |
-| [Dimitris C](https://www.wikidata.org/wiki/Q84264321) | 9210074 | 2001 | keel date, launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229210074%22) |
-| [Mont Ventoux](https://www.wikidata.org/wiki/Q83632048) | 9129586 | 1996 | yard number, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229129586%22) |
-| [Kingston Trader](https://www.wikidata.org/wiki/Q56191687) | 9162679 | 1997 | keel date, launch date, completion date | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229162679%22) |
-| [TB Taiyuan](https://www.wikidata.org/wiki/Q52345430) | 9157648 | 1997 | keel date, launch date, completion date | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229157648%22) |
-| [Lotus](https://www.wikidata.org/wiki/Q117082845) | 9193525 | 1999 | launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229193525%22) |
-| [Nicola](https://www.wikidata.org/wiki/Q83646944) | 9179567 | 1999 | keel date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229179567%22) |
-| [Wanen](https://www.wikidata.org/wiki/Q83631993) | 9155377 | 2000 | keel date, launch date, completion date | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229155377%22) |
-| [APL Cairo](https://www.wikidata.org/wiki/Q84266010) | 9234109 | 2001 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229234109%22) |
-| [APL Jeddah](https://www.wikidata.org/wiki/Q143223531) | 9234111 | 2001 | launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229234111%22) |
-| [APL Scotland](https://www.wikidata.org/wiki/Q143223537) | 9218662 | 2001 | launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229218662%22) |
-| [CMA CGM Asini](https://www.wikidata.org/wiki/Q83604707) | 9224518 | 2001 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229224518%22) |
-| [Tonsberg](https://www.wikidata.org/wiki/Q84054609) | 9216999 | 2001 | keel date, launch date, completion date | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229216999%22) |
-| [APL Pusan](https://www.wikidata.org/wiki/Q84266014) | 9234123 | 2002 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229234123%22) |
-| [CMA CGM Eiffel](https://www.wikidata.org/wiki/Q106319806) | 9248112 | 2002 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229248112%22) |
-| [CMA CGM Guarani](https://www.wikidata.org/wiki/Q84266016) | 9234135 | 2002 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229234135%22) |
-| [CMA CGM Hong Kong](https://www.wikidata.org/wiki/Q83644916) | 9218686 | 2002 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229218686%22) |
-| [Lodur](https://www.wikidata.org/wiki/Q52350190) | 9219381 | 2003 | keel date, launch date, completion date | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229219381%22) |
-| [CMA CGM Ningbo](https://www.wikidata.org/wiki/Q84264430) | 9295218 | 2005 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229295218%22) |
-| [CMA CGM Paranagua](https://www.wikidata.org/wiki/Q84260670) | 9246683 | 2005 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229246683%22) |
-| [CMA CGM Seattle](https://www.wikidata.org/wiki/Q117024528) | 9290098 | 2005 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229290098%22) |
-| [CMA CGM Shanghai](https://www.wikidata.org/wiki/Q52354793) | 9295220 | 2005 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229295220%22) |
-| [Aknoul](https://www.wikidata.org/wiki/Q15621465) | 8917883 | 1993 | launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%228917883%22) |
-| [Kuo Chang](https://www.wikidata.org/wiki/Q83571563) | 9172313 | 1999 | launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229172313%22) |
-| [APL Saipan](https://www.wikidata.org/wiki/Q143076033) | 9239850 | 2002 | launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229239850%22) |
-| [CMA CGM Gulf Express](https://www.wikidata.org/wiki/Q143076034) | 9239874 | 2002 | launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229239874%22) |
-| [Flora Delmas](https://www.wikidata.org/wiki/Q52351414) | 9239862 | 2002 | launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229239862%22) |
