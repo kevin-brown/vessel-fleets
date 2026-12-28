@@ -5,7 +5,6 @@ Q7866557|P137|Q11220|R0
 +Q4358483|P793|Q7497952|P585|+1940-10-23T00:00:00Z/11|S854|"https://www.navsource.net/archives/05/075.htm"|S1476|en:"NavSource Online: DD 75 WICKES"|S813|+2026-12-27T00:00:00Z/11
 +Q4552173|P793|Q7497952|P585|+1945-04-04T00:00:00Z/11|S854|"https://www.navsource.net/archives/05/157.htm"|S1476|en:"NavSource Online: DD 157 DICKERSON"|S813|+2026-12-27T00:00:00Z/11
 +Q461843|P793|Q52681713|P585|+1809-02-00T00:00:00Z/10|S854|"https://www.navsource.net/archives/09/86/86104.htm"|S1476|en:"NavSource Online: Essex (I)"|S813|+2026-12-27T00:00:00Z/11
-+Q7867166|P793|Q52681713|P585|+1961-10-02T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/447.htm"|S1476|en:"NavSource Online: DE 447 Albert T. Harris"|S813|+2026-12-28T00:00:00Z/11
 +Q7867166|P793|Q7497952|P585|+1968-09-21T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/447.htm"|S1476|en:"NavSource Online: DE 447 Albert T. Harris"|S813|+2026-12-28T00:00:00Z/11
 +Q7868159|P793|Q7497952|P585|+1970-12-01T00:00:00Z/11|S854|"https://www.navsource.net/archives/10/17/1701.htm"|S1476|en:"NavSource Online: AP-106 Catskill"|S813|+2026-12-27T00:00:00Z/11
 +Q7868719|P793|Q52681713|P585|+1850-08-00T00:00:00Z/10|S854|"https://www.navsource.net/archives/09/86/86018.htm"|S1476|en:"NavSource Online: Dale (I)"|S813|+2026-12-27T00:00:00Z/11
@@ -23,3 +22,13 @@ Q7866557|P137|Q11220|R0
 +Q1094412|P793|Q52681713|P585|+1915-04-15T00:00:00Z/11|S854|"https://history.navy.mil/research/histories/ship-histories/danfs/m/missouri--battleship-no--11-.html"|S1476|en:"DANFS: Missouri II (Battleship No. 11)"|S813|+2026-12-28T00:00:00Z/11
 +Q1094412|P793|Q52681713|P585|+1916-05-02T00:00:00Z/11|S854|"https://history.navy.mil/research/histories/ship-histories/danfs/m/missouri--battleship-no--11-.html"|S1476|en:"DANFS: Missouri II (Battleship No. 11)"|S813|+2026-12-28T00:00:00Z/11
 +Q1094412|P793|Q52681713|P585|+1917-04-23T00:00:00Z/11|S854|"https://history.navy.mil/research/histories/ship-histories/danfs/m/missouri--battleship-no--11-.html"|S1476|en:"DANFS: Missouri II (Battleship No. 11)"|S813|+2026-12-28T00:00:00Z/11
+REMOVE_QUAL|Q1701704|P793|Q14475832|P585|+1939-12-14T00:00:00Z/11
+Q1701704|P793|Q14475832|P585|+1939-09-18T00:00:00Z/11|S854|"https://www.history.navy.mil/research/histories/ship-histories/danfs/h/helena-cl-50-ii.html"|S1476|en:"DANFS: Helena II (CL-50)"|S813|+2026-12-28T00:00:00Z/11
+REMOVE_QUAL|Q1701704|P793|Q596643|P585|+1938-08-28T00:00:00Z/11
+Q1701704|P793|Q596643|P585|+1939-08-27T00:00:00Z/11|S854|"https://www.history.navy.mil/research/histories/ship-histories/danfs/h/helena-cl-50-ii.html"|S1476|en:"DANFS: Helena II (CL-50)"|S813|+2026-12-28T00:00:00Z/11
+REMOVE_QUAL|Q7874888|P793|Q14475832|P585|+1920-12-30T00:00:00Z/11
+Q7874888|P793|Q14475832|P585|+1921-02-16T00:00:00Z/11|S854|"https://www.history.navy.mil/research/histories/ship-histories/danfs/t/truxtun-iii.html"|S1476|en:"DANFS: Truxtun III (DD-229)"|S813|+2026-12-28T00:00:00Z/11
+REMOVE_QUAL|Q7871743|P793|Q14475832|P585|+1862-05-01T00:00:00Z/11
+Q7871743|P793|Q14475832|P585|+1864-05-01T00:00:00Z/11|S854|"https://www.history.navy.mil/research/histories/ship-histories/danfs/m/merrimac-i.html"|S1476|en:"DANFS: Merrimac I (SwStr)"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q6141263$DDA65E17-CEDF-42C6-AB82-0EAA8C8F1CD8
++Q6141263|P793|Q7497952|P585|+1945-12-13T00:00:00Z/11|S854|"https://www.history.navy.mil/research/histories/ship-histories/danfs/t/tunny-i.html"|S1476|en:"DANFS: Tunny I (SS-282)"|S813|+2026-12-28T00:00:00Z/11

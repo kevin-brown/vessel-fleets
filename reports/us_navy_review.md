@@ -21,11 +21,14 @@ Military Sealift Command moves (128), departures (59) and Royal Navy names (27).
 
 40 lines were checked against what Wikidata holds.
 
-- 18 were separate events (another commissioning cycle), and are in the next batch. Essex (1809) and Philadelphia (1803) are now recommissionings, as NavSource says. A 1919 decommissioning was added for George F. Elliott.
+- 17 lines were separate events (another commissioning cycle) and are in the next batch. Essex (1809) and Philadelphia (1803) are now recommissionings, as NavSource says. A 1919 decommissioning was added for George F. Elliott.
 - 6 were dropped because the Naval Vessel Register agrees with Wikidata: Russell, Ross, Ramage, Decatur, Chicago and New Hampshire. NavSource often gives the delivery date as the commissioning date.
 - 1 was dropped as a misreading: Despatch's "23 September to 19 October 1880" is already on Wikidata as two events.
 - Missouri is settled: DANFS agrees with Wikidata (commissioned 1903-12-01), so the line was dropped. Its five later recommissionings and one decommissioning, from the same entry, are in the next batch. DANFS gives the launch as 1901-12-23, Wikidata 12-28; not changed.
-- 15 remain unsettled: SC-6, Helena, Tunny, Neches, Ringgold, Manatee, Marie, Merrimac, Niagara, Uncas, Rescue, SC-3, Truxtun, Chevalier, and the 1962 decommissioning of Albert T. Harris (no recommissioning follows before the 1968 one). The DANFS history of each would settle most of these; the site did not serve the pages to this session.
+- From the DANFS pages: SC-3, SC-6, Manatee, Ringgold and Neches agree with Wikidata, so those lines were dropped. Helena (commissioned and launched), Truxtun, Merrimac and Tunny (1945 decommissioning) were wrong on Wikidata; the next batch replaces those dates. None of the replaced statements had a reference.
+- Albert T. Harris: DANFS has one decommissioning after 1951, in 1968, and nothing in 1961-62. The NavSource 1961 recommissioning and 1962 decommissioning were both dropped.
+- Still unsettled: Marie, Niagara, Uncas (DANFS gives no commissioning date), Rescue and Chevalier.
+- Tunny: DANFS says back in commission 1952-02-28, Wikidata 02-25. Not changed.
 - Seen along the way: the register gives Decatur's launch as 1996-11-10 (Wikidata 11-08) and Ramage's as 1994-02-11 (Wikidata 02-01). Not changed.
 
 ## Not yet run
@@ -34,8 +37,8 @@ These files are lint clean and have not been previewed against live items. Run e
 
 | File | Lines | What |
 |---|---|---|
-| `next_quickstatements.txt` | 25 | Sets the ended Navy statement on Guam (HST 1) back to normal rank, and adds 24 service events |
-| `next_event_conflicts_quickstatements.txt` | 15 | Events whose date disagrees with Wikidata, with no second source yet. Do not run |
+| `next_quickstatements.txt` | 34 | Guam (HST 1) rank back to normal, 23 service events, and DANFS corrections to Helena, Truxtun, Merrimac and Tunny |
+| `next_event_conflicts_quickstatements.txt` | 5 | Events whose date disagrees with Wikidata, with no second source yet. Do not run |
 
 ## NavSource
 

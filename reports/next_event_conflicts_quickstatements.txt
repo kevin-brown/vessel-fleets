@@ -1,15 +1,5 @@
-+Q11707679|P793|Q14475832|P585|+1918-02-19T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/150006.htm"|S1476|en:"NavSource Online: SC-6"|S813|+2026-12-28T00:00:00Z/11
-+Q1701704|P793|Q14475832|P585|+1939-09-18T00:00:00Z/11|S854|"https://www.navsource.net/archives/04/050/04050.htm"|S1476|en:"NavSource Online: CL 50 HELENA"|S813|+2026-12-28T00:00:00Z/11
-+Q4358477|P793|Q7497952|P585|+1922-08-03T00:00:00Z/11|S854|"https://www.navsource.net/archives/05/089.htm"|S1476|en:"NavSource Online: DD 89 RINGGOLD"|S813|+2026-12-27T00:00:00Z/11
-+Q6141263|P793|Q7497952|P585|+1945-12-13T00:00:00Z/11|S854|"https://www.navsource.net/archives/08/08282.htm"|S1476|en:"NavSource Online: SS-282 Tunny"|S813|+2026-12-28T00:00:00Z/11
-+Q7867166|P793|Q7497952|P585|+1962-11-08T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/447.htm"|S1476|en:"NavSource Online: DE 447 Albert T. Harris"|S813|+2026-12-28T00:00:00Z/11
-+Q7871471|P793|Q14475832|P585|+1944-02-12T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19058.htm"|S1476|en:"NavSource Online: AO-58 Manatee"|S813|+2026-12-27T00:00:00Z/11
 +Q7871534|P793|Q14475832|P585|+1917-08-06T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171260.htm"|S1476|en:"NavSource Online: SP-1260 Marie"|S813|+2026-12-28T00:00:00Z/11
-+Q7871743|P793|Q14475832|P585|+1864-05-01T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/86/86736.htm"|S1476|en:"NavSource Online: Merrimac (I)"|S813|+2026-12-27T00:00:00Z/11
-+Q7872171|P793|Q52681713|P585|+1951-06-03T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/19/19047.htm"|S1476|en:"NavSource Online: AO-47 / T-AO-47 Neches"|S813|+2026-12-27T00:00:00Z/11
 +Q7872271|P793|Q14475832|P585|+1917-05-01T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170246.htm"|S1476|en:"NavSource Online: SP-246 Niagara"|S813|+2026-12-28T00:00:00Z/11
 +Q7873405|P793|Q14475832|P585|+1861-09-00T00:00:00Z/10|S854|"https://www.navsource.net/archives/14/08962.htm"|S1476|en:"NavSource Online: Rescue (II)"|S813|+2026-12-27T00:00:00Z/11
-+Q7873674|P793|Q14475832|P585|+1917-10-30T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/150003.htm"|S1476|en:"NavSource Online: SC-3"|S813|+2026-12-28T00:00:00Z/11
-+Q7874888|P793|Q14475832|P585|+1921-02-16T00:00:00Z/11|S854|"https://www.navsource.net/archives/05/229.htm"|S1476|en:"NavSource Online: DD 229 TRUXTUN"|S813|+2026-12-27T00:00:00Z/11
 +Q7874961|P793|Q14475832|P585|+1917-08-06T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170689.htm"|S1476|en:"NavSource Online: SP-689 Uncas"|S813|+2026-12-28T00:00:00Z/11
 +Q915961|P793|Q14475832|P585|+1942-06-20T00:00:00Z/11|S854|"https://www.navsource.net/archives/05/451.htm"|S1476|en:"NavSource Online: DD 451 CHEVALIER"|S813|+2026-12-27T00:00:00Z/11
