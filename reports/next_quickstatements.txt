@@ -214,3 +214,6 @@ Q143135607|P176|Q321221|S854|"https://www.debinnenvaart.nl/schip/14102"|S1476|nl
 Q143135607|P2043|135U11573|S854|"https://www.debinnenvaart.nl/schip/14102"|S1476|nl:"Viking Vili (2015) – Vereniging De Binnenvaart"|S813|+2026-12-28T00:00:00Z/11
 Q116732393|P2043|228.2U11573|S854|"https://www.fincantieri.com/en/business/products/cruise-ships/Viking-Mars"|S1476|en:"Fincantieri - Viking Mars"|S813|+2026-12-28T00:00:00Z/11
 Q143135661|P2043|137.16U11573|S854|"https://maritime-executive.com/article/viking-s-mississippi-river-cruise-ship-floated-out-at-edison-chouest"|S1476|en:"Viking’s Mississippi River Cruise Ship Floated Out at Edison Chouest"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q143135578$12C8DFD6-9BD2-4056-BE49-196125F545B8
+-STATEMENT|Q116732393$18695ae9-47da-e65f-9871-745e6986b169
+-STATEMENT|Q143135661$4BE07616-82DD-4457-9A9D-D40BD853A037
