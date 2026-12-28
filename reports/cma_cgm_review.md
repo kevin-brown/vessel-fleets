@@ -56,7 +56,6 @@ Their register and CMA CGM page have been read or cannot supply these (Lloyd's R
 | CMA CGM Estoril | [9964297](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9964297) | yard no., TEU |
 | CMA CGM Etosha | [9926219](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9926219) | yard no., home port |
 | CMA CGM Le Mans | [9994125](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9994125) | yard no., TEU |
-| CMA CGM Luxembourg | [1028061](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1028061) | yard no., home port |
 | CMA CGM Masai Mara | [9925825](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9925825) | yard no., home port |
 | CMA CGM Monza | [9953808](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9953808) | yard no., TEU |
 | CMA CGM Silverstone | [9953793](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9953793) | yard no., TEU |
@@ -141,11 +140,8 @@ Facts where VesselFinder disagrees with Wikidata, or a ship needs its status che
 
 | Ship | IMO | Item | Wikidata | VesselFinder | Action | Link |
 |---|---|---|---|---|---|---|
-| CMA CGM Luxembourg | 1028061 | Q143121601 | Flag Malta; call sign 9HA6687; MMSI 248575000 | Flag France; call sign FPDL; last AIS 6 Oct 2026 | Resolved by GISIS, which gives Malta and 9HA6687; the batch now uses MMSI 248575000 from GISIS | [page](https://www.vesselfinder.com/vessels/details/1028061) |
 | CMA CGM Andromaque | 1021116 | Q143121594 | Gross tonnage 155,503 | Gross tonnage 155,613 | Verify gross tonnage against the class register or Equasis | [page](https://www.vesselfinder.com/vessels/details/1021116) |
 | Ding Xiang Fu Xing | 1155462 | Q143223552 | Gross tonnage 45,694; no build year | Gross tonnage 45,700; build year 2027 | GISIS confirms MMSI 413085000 and gives build date 2026-12 (batch adds it), but gives gross tonnage 45,317; verify the tonnage | [page](https://www.vesselfinder.com/vessels/details/1155462) |
-| Sofrana Tourville | 9404613 | Q85982408 | Name CNC Pilipinas | Name CNC PILIPINAS | Name matches the Wikidata label; confirm the former name Sofrana Tourville | [page](https://www.vesselfinder.com/vessels/details/9404613) |
-| Amoliani | 9635640 | Q83652564 | Name Amoliani | Name CMA CGM RIMBAUD | Verify the rename and its date | [page](https://www.vesselfinder.com/vessels/details/9635640) |
 | NileDutch Orca | 9674517 | Q101921189 | Name NileDutch Orca | Name APL DANUBE | Verify the rename and its date | [page](https://www.vesselfinder.com/vessels/details/9674517) |
 | Sabre Trader | 9817884 | Q84259689 | Name Sabre Trader | Name CNC VENUS | Verify the rename and its date | [page](https://www.vesselfinder.com/vessels/details/9817884) |
 | Peng Wei (MMSI holder) | 8806890 | Q117037085 | MMSI 413085000, no end date | No AIS signal, no MMSI, flag Unknown | GISIS now lists 413085000 on Ding Xiang, so end Peng Wei's MMSI once a source shows its end | [page](https://www.vesselfinder.com/vessels/details/8806890) |
