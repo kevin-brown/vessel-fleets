@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 15
+- **No end date:** 14
 - **A date but no source:** 2
 
 Current as of 28 December 2026. It assumes the lines in next_quickstatements.txt are run. The unknown-value lines in royal_navy_ends_unknown.txt cover the ships under No end date. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -19,7 +19,6 @@ I cannot fetch these myself. Save any you can and upload them.
 
 ### Direct pages found by web search
 
-- [HMS TB 37](https://www.navypedia.org/ships/uk/brit_dd_tb34.htm) ([item](https://www.wikidata.org/wiki/Q131295451)): class page; no disposal date seen
 
 ### Three Decks (no link; search the site by name)
 
@@ -67,7 +66,7 @@ I cannot fetch these myself. Save any you can and upload them.
 |---|---|---|---|---|
 | HMS Blunham | [Q5631611](https://www.wikidata.org/wiki/Q5631611) | 1953 Ham-class inshore minesweeper | [article](https://en.wikipedia.org/wiki/HMS_Blunham) |  |
 
-### Year not in the description (7)
+### Year not in the description (6)
 
 Periods come from the saved Wikipedia articles, Wikidata dates and web searches. They are a guide, not sourced end dates.
 
@@ -79,4 +78,3 @@ Periods come from the saved Wikipedia articles, Wikidata dates and web searches.
 | HMS Diana | [Q5632136](https://www.wikidata.org/wiki/Q5632136) | Boat | built 1823 (East India Company steamer) | [article](https://en.wikipedia.org/wiki/Diana_%281823_ship%29) |  |
 | HMS Hong Kong | [Q105821149](https://www.wikidata.org/wiki/Q105821149) | paddle river tender | 1856–1858 | [article](https://en.wikipedia.org/wiki/HMS_Hong_Kong_%281857%29) |  |
 | HMS Proserpine | [Q130600986](https://www.wikidata.org/wiki/Q130600986) |  | frigate launched 1830 (match unconfirmed) |  |  |
-| HMS TB 37 | [Q131295451](https://www.wikidata.org/wiki/Q131295451) |  | launched 1886 |  |  |
