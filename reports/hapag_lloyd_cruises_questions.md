@@ -41,7 +41,8 @@ Three batches, all verified on Wikidata: 92407 (51 lines), 92860 (79) and 92906 
 |---|---|
 | Europa 2 (9616230) | A GISIS screenshot would date the Malta flag and TUI Cruises ownership |
 | Hanseatic spirit (9857640) | The same |
-| [Q1576783](https://www.wikidata.org/wiki/Q1576783) (company) | Still lists TUI Group as owner, although its description says TUI Cruises (Q325780), and the old website hlkf.de |
+| [Q1576783](https://www.wikidata.org/wiki/Q1576783) (company) | A batch in `reports/next_quickstatements.txt` moves the owner to TUI Cruises (8 July 2020) and dates the 2016 rename. The old website hlkf.de is unchanged. The 2008 move from Hapag-Lloyd AG to TUI AG has no source yet |
+| Europa and Seaventure | Their ended Hapag-Lloyd AG ownership is dated 2020. If the cruise company left Hapag-Lloyd AG in 2008, those end dates are doubtful |
 
 ## Class register pulls
 
