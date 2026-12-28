@@ -420,9 +420,9 @@ Grouped by reason. Each ship is in the first group that fits. Only ships still i
 | Royal Navy names | 12 | 3 |
 | Built before 1900, with no leaving date on record | 221 | 248 |
 | Built 1900 to 1945, with no leaving date on record | 262 | 598 |
-| Built 1946 to 1991, with no leaving date on record | 61 | 29 |
+| Built 1946 to 1991, with no leaving date on record | 60 | 29 |
 
-Total still listed: **611**. Not listed: 236 current ships in the register, 37 others from 1992 on, and 413 with no date. Twelve more ships with pending fixes are listed in their own section at the end. Some of those are probably stale too.
+Total still listed: **610**. Not listed: 236 current ships in the register, 37 others from 1992 on, and 413 with no date. Thirteen more ships with pending fixes are listed in their own section at the end. Some of those are probably stale too.
 
 ### 1. The register says it is gone (2)
 
@@ -1007,7 +1007,7 @@ Pending in: `next_danfs_quickstatements.txt` (36), `next_unmatched_more_quicksta
 - [USS Summit County](https://www.wikidata.org/wiki/Q7874453): 1945
 - [USS Sweetwater County](https://www.wikidata.org/wiki/Q108207913): 1945
 
-### 6. Built 1946 to 1991, with no leaving date on record (61)
+### 6. Built 1946 to 1991, with no leaving date on record (60)
 
 Weaker: not among the register's commissioned ships, and no leaving date found. The year is the earliest on record.
 
@@ -1067,7 +1067,6 @@ Pending in: `next_danfs_quickstatements.txt` (1), `next_unmatched_more_quickstat
 - [ROCS Ma Kong](https://www.wikidata.org/wiki/Q7277332): 1978
 - [ROCS Su Ao](https://www.wikidata.org/wiki/Q7277336): 1978
 - [ROCS Tso Ying](https://www.wikidata.org/wiki/Q7277338): 1978
-- [ROCS Kee Lung](https://www.wikidata.org/wiki/Q7277330): 1979
 - [MV Cape Orlando](https://www.wikidata.org/wiki/Q6719349): 1980
 - [MV Sea Isle City](https://www.wikidata.org/wiki/Q6720029): 1981
 - [MV Virginian](https://www.wikidata.org/wiki/Q6720175): 1983
@@ -1091,4 +1090,5 @@ Ships that were in the reason groups above but now have a line in an unrun file.
 - [MV Maj. Bernard F. Fisher](https://www.wikidata.org/wiki/Q6719792): 1984. A Military Sealift Command charter from October 1999, not a US Navy ship. The US Navy statement is replaced with an MSC statement from that date. Fix in `next_chartered_and_seized_quickstatements.txt`.
 - [USS Cape Flattery](https://www.wikidata.org/wiki/Q139831920): 1989. Struck from the Navy register on 13 August 1999 and sold on 26 September 2000, per NavSource. The article cites the Naval Vessel Register, which I could not reach from here. The US Navy statement gets an end date of 13 August 1999. Fix in `next_cape_flattery_class_quickstatements.txt`.
 - Battle Point (YTT-10) and Discovery Bay (YTT-11): active Cape Flattery-class torpedo trials craft with no item in the data file. Both are created in the same file, with the US Navy from 30 November 1991 and 14 April 1994. They are not in any count above, which covers only ships already in the file.
+- [ROCS Kee Lung](https://www.wikidata.org/wiki/Q7277330): 1979. This is the former USS Scott (DDG-995), which the US Navy commissioned on 24 October 1981 and struck on 10 December 1998. It was sold to Taiwan and commissioned as ROCS Kee Lung in 2005. The US Navy statement gets the 1981 start and 1998 end, and the Republic of China Navy statement gets a 2005 start. Fix in `next_kee_lung_quickstatements.txt`.
 - [NOAAS Nancy Foster](https://www.wikidata.org/wiki/Q6954827): 1990. US Navy statement ends at the 2001 transfer, and a NOAA statement starts the same year. Fix in `next_nancy_foster_quickstatements.txt`.
