@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 35
+- **No end date:** 33
 - **A date but no source:** 2
 
 Current as of 28 December 2026. It assumes the lines in next_quickstatements.txt are run. The unknown-value lines in royal_navy_ends_unknown.txt cover the ships under No end date. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -32,9 +32,7 @@ I cannot fetch these myself. Save any you can and upload them.
 - [HMS Northbrook](https://www.naval-history.net/OWShips-WW1-75-RIMS_Northbrook.htm) ([item](https://www.wikidata.org/wiki/Q131303247)): listed as Royal Indian Marine, so she may not belong on this list
 - [HMS Dee (1832)](https://www.pdavis.nl/ShowShip.php?id=1330) ([item](https://www.wikidata.org/wiki/Q131402038)): search result gives her fate as 1871
 - [HMS Wolf (1826)](https://pdavis.nl/ShowShip.php?id=2308) ([item](https://www.wikidata.org/wiki/Q131400747)): search result gives 1878; two items share this ship and may be duplicates
-- [HMS Vindictive (ex-Cavendish)](https://en.wikipedia.org/wiki/HMS_Vindictive_(1918)) ([item](https://www.wikidata.org/wiki/Q131310157)): saved article: paid off 8 September 1945, sold 24 January 1946
 - [HMS Shepperton](https://tynebuiltships.co.uk/S-Ships/sheppertonferry1935.html) ([item](https://www.wikidata.org/wiki/Q16224148)): search result: returned to her owners in 1945
-- [HMS LC(G)T 1](https://en.wikipedia.org/wiki/Landing_Craft_(Gun)_Tower) ([item](https://www.wikidata.org/wiki/Q6484591)): saved article: never used, sold after the war
 - [HMS Holland 6 (A1)](https://en.wikipedia.org/wiki/HMS_A1) ([item](https://www.wikidata.org/wiki/Q5632806)): saved article: lost in 1911
 - [HMS Tomahawk](https://military-history.fandom.com/wiki/S-class_destroyer_(1916)) ([item](https://www.wikidata.org/wiki/Q130580054)): search result: sold 26 June 1928 (wiki copy; better source needed)
 - [Cymric](https://www.maritimequest.com/daily_event_archive/2015/02_feb/23_cymric.htm) ([item](https://www.wikidata.org/wiki/Q5199857)): search result: released April 1919
@@ -53,7 +51,6 @@ I cannot fetch these myself. Save any you can and upload them.
 - SS Huntsend: [search for Huntsend](https://www.dreadnoughtproject.org/tfs/index.php?search=Huntsend) ([item](https://www.wikidata.org/wiki/Q13431646))
 - Emil L. Boas: [search for Emil L. Boas](https://www.dreadnoughtproject.org/tfs/index.php?search=Emil+L.+Boas) ([item](https://www.wikidata.org/wiki/Q131304069))
 - HMS Helmuth: [search for Helmuth](https://www.dreadnoughtproject.org/tfs/index.php?search=Helmuth) ([item](https://www.wikidata.org/wiki/Q5632753))
-- SS Cavendish: [search for Cavendish](https://www.dreadnoughtproject.org/tfs/index.php?search=Cavendish) ([item](https://www.wikidata.org/wiki/Q131310157))
 - HMS Tomahawk: [search for Tomahawk](https://www.dreadnoughtproject.org/tfs/index.php?search=Tomahawk) ([item](https://www.wikidata.org/wiki/Q130580054))
 - HMS Omega: [search for Omega](https://www.dreadnoughtproject.org/tfs/index.php?search=Omega) ([item](https://www.wikidata.org/wiki/Q129168735))
 - HMS Melik: [search for Melik](https://www.dreadnoughtproject.org/tfs/index.php?search=Melik) ([item](https://www.wikidata.org/wiki/Q131303085))
@@ -100,7 +97,7 @@ I cannot fetch these myself. Save any you can and upload them.
 | HMS Andes | [Q131303516](https://www.wikidata.org/wiki/Q131303516) | 1913 armed merchant cruiser |  |  |
 | SS Patuca | [Q131304771](https://www.wikidata.org/wiki/Q131304771) | 1913 reefer ship converted to armed merchant cruiser |  |  |
 
-### 1914 to 1945 (6)
+### 1914 to 1945 (4)
 
 | Ship | Item | Description | Wikipedia | Three Decks |
 |---|---|---|---|---|
@@ -108,8 +105,6 @@ I cannot fetch these myself. Save any you can and upload them.
 | HMS Mimi and HMS Toutou | [Q550478](https://www.wikidata.org/wiki/Q550478) | 1915 motor launches | [article](https://en.wikipedia.org/wiki/HMS_Mimi_and_HMS_Toutou) |  |
 | HMS Omega | [Q129168735](https://www.wikidata.org/wiki/Q129168735) | 1917 ship |  |  |
 | HMS Tomahawk | [Q130580054](https://www.wikidata.org/wiki/Q130580054) | 1918 S-class destroyer |  |  |
-| SS Cavendish | [Q131310157](https://www.wikidata.org/wiki/Q131310157) | 1918 merchanman converted to aircraft carrier |  |  |
-| HMS LC(G)T 1 | [Q6484591](https://www.wikidata.org/wiki/Q6484591) | 1943 catamaran gun platform | [article](https://en.wikipedia.org/wiki/Landing_Craft_%28Gun%29_Tower) |  |
 
 ### After 1945 (1)
 
