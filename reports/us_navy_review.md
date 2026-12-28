@@ -8,49 +8,12 @@ Run and verified: every line is on Wikidata, with no doubled dates and no ended 
 
 ## Not yet run
 
-Built and lint clean, but not previewed. Preview each before running it.
+Both files are lint clean and have not been previewed against live items. Run each once.
 
-| File | Lines |
-|---|---|
-| `next_events_quickstatements.txt` | 1,923 |
-| `next_hull_numbers_quickstatements.txt` | 1,244 |
-| `next_official_names_quickstatements.txt` | 40 |
-| `next_builders_quickstatements.txt` | 219 |
-| `next_call_signs_quickstatements.txt` | 776 |
-
-### 1,531 Navy operator statements ended
-
-| Source | Items | What the date means |
+| File | Lines | What |
 |---|---|---|
-| Naval Vessel Register (online) | 62 | Later of decommissioning and out of service |
-| Naval Vessel Register (online) | 148 | Struck date, so "no later than" |
-| Shipscribe SP & ID tables | 169 | Sold, returned, lost or transferred; can be after leaving commission |
-| Naval Vessel Register, 1 January 1949 | 234 | Month of loss or disposal |
-| NavSource ship pages (T-AGOS) | 10 | Struck or placed out of service |
-| NavSource ship pages (fleet oilers) | 25 | First date it was struck, transferred, returned, sold or lost |
-| NavSource ship pages (LCI) | 7 | Struck, transferred or sold |
-| Ships' Data, July 1929 | 2 | Sold (Hancock) and struck (Sylph) |
-| NavSource ship pages (other amphibious ships) | 14 | Struck, transferred or sold |
-| NavSource ship pages (destroyers) | 69 | Struck, transferred, sold or lost |
-| NavSource ship pages (Old Navy steam and sail) | 94 | Sold, struck or lost |
-| NavSource ship pages (mine warfare) | 82 | Struck, transferred, sold or lost |
-| NavSource ship pages (patrol vessels) | 67 | Struck, transferred, sold, returned or lost |
-| NavSource ship pages (auxiliaries, escorts and frigates) | 73 | Struck, transferred, sold or lost |
-| NavSource ship pages (submarines) | 23 | Sold, struck, transferred or lost |
-| NavSource ship pages (cruisers and battleships) | 9 | Sold, struck or lost |
-| NavSource ship pages (LSTs) | 443 | First date it was struck, transferred, sold or lost |
-
-### Other statements
-
-- **1,292 start dates** on the Navy operator statement: acquisition (tables, yacht list) or commissioning (register, NavSource).
-- **1,113 service entry dates** and **588 retirement dates**.
-- **566 launch dates** and **460 keel dates**, as significant events. Launch years from the tables do not fill the spider's `year_built`.
-- **182 losses**, as "shipwrecking" events.
-- **27 later operators** (Coast Guard, Army, Coast and Geodetic Survey and others), with an unknown end date. That they have ended is my inference.
-- **107 home ports** (current ships) and **441 builders**.
-- **Former names** added as aliases.
-- **7 commissioned ships added** to the fleet and **34 US flags** (inferred from the ship being in commission).
-- **Rename:** USS Chancellorsville to USS Robert Smalls, with no start date.
+| `next_quickstatements.txt` | 4,162 | Events (1,883), hull numbers (1,244), official names (40), builders (219), call signs (776) |
+| `next_event_conflicts_quickstatements.txt` | 40 | Events that would sit beside a differently dated one on Wikidata. Check before running |
 
 ## NavSource
 
