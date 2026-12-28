@@ -155,3 +155,105 @@ Q5012857|P617|"4126"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/2
 Q5012857|P571|+2008-00-00T00:00:00Z/9|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/26794/202611"|S1476|en:"RINA Register Book: CMA CGM THALASSA (IMO 9356294), number 103226"|S813|+2026-12-28T00:00:00Z/11
 Q117082845|Aen|"CMA CGM Lotus"
 Q143121597|Aen|"Feeder Blossom"
+Q105303504|P5006|"G27414"|S854|"https://vesselregister.dnv.com/vesselregister/details/G27414"|S1476|en:"DNV Vessel Register: CMA CGM BEIRA (IMO 9302956)"|S813|+2026-12-28T00:00:00Z/11
+Q105303504|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/G27414"|S1476|en:"DNV Vessel Register: CMA CGM BEIRA (IMO 9302956)"|S813|+2026-12-28T00:00:00Z/11
+Q105303504|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/G27414"|S1476|en:"DNV Vessel Register: CMA CGM BEIRA (IMO 9302956)"|S813|+2026-12-28T00:00:00Z/11
+Q105303504|P2317|"9HA2792"|S854|"https://vesselregister.dnv.com/vesselregister/details/G27414"|S1476|en:"DNV Vessel Register: CMA CGM BEIRA (IMO 9302956)"|S813|+2026-12-28T00:00:00Z/11
+Q105303504|P1093|26671|S854|"https://vesselregister.dnv.com/vesselregister/details/G27414"|S1476|en:"DNV Vessel Register: CMA CGM BEIRA (IMO 9302956)"|S813|+2026-12-28T00:00:00Z/11
+Q105303504|P2790|12679|S854|"https://vesselregister.dnv.com/vesselregister/details/G27414"|S1476|en:"DNV Vessel Register: CMA CGM BEIRA (IMO 9302956)"|S813|+2026-12-28T00:00:00Z/11
+Q105303504|P4519|34448U191118|P1013|Q1332978|S854|"https://vesselregister.dnv.com/vesselregister/details/G27414"|S1476|en:"DNV Vessel Register: CMA CGM BEIRA (IMO 9302956)"|S813|+2026-12-28T00:00:00Z/11
+Q105303504|P2043|210U11573|P1013|Q2358152|S854|"https://vesselregister.dnv.com/vesselregister/details/G27414"|S1476|en:"DNV Vessel Register: CMA CGM BEIRA (IMO 9302956)"|S813|+2026-12-28T00:00:00Z/11
+Q105303504|P2261|30.1U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G27414"|S1476|en:"DNV Vessel Register: CMA CGM BEIRA (IMO 9302956)"|S813|+2026-12-28T00:00:00Z/11
+Q105303504|P2262|11.5U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G27414"|S1476|en:"DNV Vessel Register: CMA CGM BEIRA (IMO 9302956)"|S813|+2026-12-28T00:00:00Z/11
+Q105303504|P793|Q14592615|P585|+2006-08-03T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G27414"|S1476|en:"DNV Vessel Register: CMA CGM BEIRA (IMO 9302956)"|S813|+2026-12-28T00:00:00Z/11
+Q105303504|P571|+2006-12-01T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G27414"|S1476|en:"DNV Vessel Register: CMA CGM BEIRA (IMO 9302956)"|S813|+2026-12-28T00:00:00Z/11
+Q105303504|P176|Q483564|S854|"https://vesselregister.dnv.com/vesselregister/details/G27414"|S1476|en:"DNV Vessel Register: CMA CGM BEIRA (IMO 9302956)"|S813|+2026-12-28T00:00:00Z/11
+Q105303504|P617|"1193"|S854|"https://vesselregister.dnv.com/vesselregister/details/G27414"|S1476|en:"DNV Vessel Register: CMA CGM BEIRA (IMO 9302956)"|S813|+2026-12-28T00:00:00Z/11
+Q84260929|P5006|"G111357"|S854|"https://vesselregister.dnv.com/vesselregister/details/G111357"|S1476|en:"DNV Vessel Register: CMA CGM SPRING (IMO 9308027)"|S813|+2026-12-28T00:00:00Z/11
+Q84260929|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/G111357"|S1476|en:"DNV Vessel Register: CMA CGM SPRING (IMO 9308027)"|S813|+2026-12-28T00:00:00Z/11
+Q84264500|P5006|"G130255"|S854|"https://vesselregister.dnv.com/vesselregister/details/G130255"|S1476|en:"DNV Vessel Register: CMA CGM DON PASCUALE (IMO 9318101)"|S813|+2026-12-28T00:00:00Z/11
+Q84264500|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/G130255"|S1476|en:"DNV Vessel Register: CMA CGM DON PASCUALE (IMO 9318101)"|S813|+2026-12-28T00:00:00Z/11
+Q84264500|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/G130255"|S1476|en:"DNV Vessel Register: CMA CGM DON PASCUALE (IMO 9318101)"|S813|+2026-12-28T00:00:00Z/11
+Q84264500|P2317|"9HA5468"|S854|"https://vesselregister.dnv.com/vesselregister/details/G130255"|S1476|en:"DNV Vessel Register: CMA CGM DON PASCUALE (IMO 9318101)"|S813|+2026-12-28T00:00:00Z/11
+Q84264500|P1093|91649|S854|"https://vesselregister.dnv.com/vesselregister/details/G130255"|S1476|en:"DNV Vessel Register: CMA CGM DON PASCUALE (IMO 9318101)"|S813|+2026-12-28T00:00:00Z/11
+Q84264500|P2790|56693|S854|"https://vesselregister.dnv.com/vesselregister/details/G130255"|S1476|en:"DNV Vessel Register: CMA CGM DON PASCUALE (IMO 9318101)"|S813|+2026-12-28T00:00:00Z/11
+Q84264500|P4519|103390U191118|P1013|Q1332978|S854|"https://vesselregister.dnv.com/vesselregister/details/G130255"|S1476|en:"DNV Vessel Register: CMA CGM DON PASCUALE (IMO 9318101)"|S813|+2026-12-28T00:00:00Z/11
+Q84264500|P2043|334.07U11573|P1013|Q2358152|S854|"https://vesselregister.dnv.com/vesselregister/details/G130255"|S1476|en:"DNV Vessel Register: CMA CGM DON PASCUALE (IMO 9318101)"|S813|+2026-12-28T00:00:00Z/11
+Q84264500|P2261|42.8U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G130255"|S1476|en:"DNV Vessel Register: CMA CGM DON PASCUALE (IMO 9318101)"|S813|+2026-12-28T00:00:00Z/11
+Q84264500|P2262|14.673U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G130255"|S1476|en:"DNV Vessel Register: CMA CGM DON PASCUALE (IMO 9318101)"|S813|+2026-12-28T00:00:00Z/11
+Q84264500|P793|Q14592615|P585|+2006-08-07T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G130255"|S1476|en:"DNV Vessel Register: CMA CGM DON PASCUALE (IMO 9318101)"|S813|+2026-12-28T00:00:00Z/11
+Q84264500|P571|+2007-01-04T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G130255"|S1476|en:"DNV Vessel Register: CMA CGM DON PASCUALE (IMO 9318101)"|S813|+2026-12-28T00:00:00Z/11
+Q84264500|P176|Q489251|S854|"https://vesselregister.dnv.com/vesselregister/details/G130255"|S1476|en:"DNV Vessel Register: CMA CGM DON PASCUALE (IMO 9318101)"|S813|+2026-12-28T00:00:00Z/11
+Q84264500|P617|"S277"|S854|"https://vesselregister.dnv.com/vesselregister/details/G130255"|S1476|en:"DNV Vessel Register: CMA CGM DON PASCUALE (IMO 9318101)"|S813|+2026-12-28T00:00:00Z/11
+Q84260961|P5006|"G111434"|S854|"https://vesselregister.dnv.com/vesselregister/details/G111434"|S1476|en:"DNV Vessel Register: CMA CGM ANDALUCIA (IMO 9331206)"|S813|+2026-12-28T00:00:00Z/11
+Q84260961|P8047|Q45|S854|"https://vesselregister.dnv.com/vesselregister/details/G111434"|S1476|en:"DNV Vessel Register: CMA CGM ANDALUCIA (IMO 9331206)"|S813|+2026-12-28T00:00:00Z/11
+Q84260961|P532|Q26253|S854|"https://vesselregister.dnv.com/vesselregister/details/G111434"|S1476|en:"DNV Vessel Register: CMA CGM ANDALUCIA (IMO 9331206)"|S813|+2026-12-28T00:00:00Z/11
+Q84260961|P2317|"CQEK2"|S854|"https://vesselregister.dnv.com/vesselregister/details/G111434"|S1476|en:"DNV Vessel Register: CMA CGM ANDALUCIA (IMO 9331206)"|S813|+2026-12-28T00:00:00Z/11
+Q84260961|P1093|11197|S854|"https://vesselregister.dnv.com/vesselregister/details/G111434"|S1476|en:"DNV Vessel Register: CMA CGM ANDALUCIA (IMO 9331206)"|S813|+2026-12-28T00:00:00Z/11
+Q84260961|P2790|3359|S854|"https://vesselregister.dnv.com/vesselregister/details/G111434"|S1476|en:"DNV Vessel Register: CMA CGM ANDALUCIA (IMO 9331206)"|S813|+2026-12-28T00:00:00Z/11
+Q84260961|P4519|7239U191118|P1013|Q1332978|S854|"https://vesselregister.dnv.com/vesselregister/details/G111434"|S1476|en:"DNV Vessel Register: CMA CGM ANDALUCIA (IMO 9331206)"|S813|+2026-12-28T00:00:00Z/11
+Q84260961|P2043|145U11573|P1013|Q2358152|S854|"https://vesselregister.dnv.com/vesselregister/details/G111434"|S1476|en:"DNV Vessel Register: CMA CGM ANDALUCIA (IMO 9331206)"|S813|+2026-12-28T00:00:00Z/11
+Q84260961|P2261|22U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G111434"|S1476|en:"DNV Vessel Register: CMA CGM ANDALUCIA (IMO 9331206)"|S813|+2026-12-28T00:00:00Z/11
+Q84260961|P2262|6U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G111434"|S1476|en:"DNV Vessel Register: CMA CGM ANDALUCIA (IMO 9331206)"|S813|+2026-12-28T00:00:00Z/11
+Q84260961|P793|Q14592615|P585|+2006-09-22T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G111434"|S1476|en:"DNV Vessel Register: CMA CGM ANDALUCIA (IMO 9331206)"|S813|+2026-12-28T00:00:00Z/11
+Q84260961|P571|+2007-05-15T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G111434"|S1476|en:"DNV Vessel Register: CMA CGM ANDALUCIA (IMO 9331206)"|S813|+2026-12-28T00:00:00Z/11
+Q84260961|P176|Q13403563|S854|"https://vesselregister.dnv.com/vesselregister/details/G111434"|S1476|en:"DNV Vessel Register: CMA CGM ANDALUCIA (IMO 9331206)"|S813|+2026-12-28T00:00:00Z/11
+Q84260961|P617|"VMW433-2"|S854|"https://vesselregister.dnv.com/vesselregister/details/G111434"|S1476|en:"DNV Vessel Register: CMA CGM ANDALUCIA (IMO 9331206)"|S813|+2026-12-28T00:00:00Z/11
+Q84261038|P5006|"G111657"|S854|"https://vesselregister.dnv.com/vesselregister/details/G111657"|S1476|en:"DNV Vessel Register: CMA CGM AQABA (IMO 9334820)"|S813|+2026-12-28T00:00:00Z/11
+Q84261038|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/G111657"|S1476|en:"DNV Vessel Register: CMA CGM AQABA (IMO 9334820)"|S813|+2026-12-28T00:00:00Z/11
+Q84261038|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/G111657"|S1476|en:"DNV Vessel Register: CMA CGM AQABA (IMO 9334820)"|S813|+2026-12-28T00:00:00Z/11
+Q84261038|P2317|"9HA5713"|S854|"https://vesselregister.dnv.com/vesselregister/details/G111657"|S1476|en:"DNV Vessel Register: CMA CGM AQABA (IMO 9334820)"|S813|+2026-12-28T00:00:00Z/11
+Q84261038|P1093|18327|S854|"https://vesselregister.dnv.com/vesselregister/details/G111657"|S1476|en:"DNV Vessel Register: CMA CGM AQABA (IMO 9334820)"|S813|+2026-12-28T00:00:00Z/11
+Q84261038|P2790|10883|S854|"https://vesselregister.dnv.com/vesselregister/details/G111657"|S1476|en:"DNV Vessel Register: CMA CGM AQABA (IMO 9334820)"|S813|+2026-12-28T00:00:00Z/11
+Q84261038|P4519|23452U191118|P1013|Q1332978|S854|"https://vesselregister.dnv.com/vesselregister/details/G111657"|S1476|en:"DNV Vessel Register: CMA CGM AQABA (IMO 9334820)"|S813|+2026-12-28T00:00:00Z/11
+Q84261038|P2043|175.57U11573|P1013|Q2358152|S854|"https://vesselregister.dnv.com/vesselregister/details/G111657"|S1476|en:"DNV Vessel Register: CMA CGM AQABA (IMO 9334820)"|S813|+2026-12-28T00:00:00Z/11
+Q84261038|P2261|27.4U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G111657"|S1476|en:"DNV Vessel Register: CMA CGM AQABA (IMO 9334820)"|S813|+2026-12-28T00:00:00Z/11
+Q84261038|P2262|10.905U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G111657"|S1476|en:"DNV Vessel Register: CMA CGM AQABA (IMO 9334820)"|S813|+2026-12-28T00:00:00Z/11
+Q84261038|P793|Q14592615|P585|+2004-12-29T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G111657"|S1476|en:"DNV Vessel Register: CMA CGM AQABA (IMO 9334820)"|S813|+2026-12-28T00:00:00Z/11
+Q84261038|P571|+2007-04-02T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G111657"|S1476|en:"DNV Vessel Register: CMA CGM AQABA (IMO 9334820)"|S813|+2026-12-28T00:00:00Z/11
+Q84261038|P176|Q8637936|S854|"https://vesselregister.dnv.com/vesselregister/details/G111657"|S1476|en:"DNV Vessel Register: CMA CGM AQABA (IMO 9334820)"|S813|+2026-12-28T00:00:00Z/11
+Q84261038|P617|"GWS327"|S854|"https://vesselregister.dnv.com/vesselregister/details/G111657"|S1476|en:"DNV Vessel Register: CMA CGM AQABA (IMO 9334820)"|S813|+2026-12-28T00:00:00Z/11
+Q83646186|P5006|"G107248"|S854|"https://vesselregister.dnv.com/vesselregister/details/G107248"|S1476|en:"DNV Vessel Register: CMA CGM WEST (IMO 9396610)"|S813|+2026-12-28T00:00:00Z/11
+Q83646186|P8047|Q778|S854|"https://vesselregister.dnv.com/vesselregister/details/G107248"|S1476|en:"DNV Vessel Register: CMA CGM WEST (IMO 9396610)"|S813|+2026-12-28T00:00:00Z/11
+Q83646186|P532|Q2467|S854|"https://vesselregister.dnv.com/vesselregister/details/G107248"|S1476|en:"DNV Vessel Register: CMA CGM WEST (IMO 9396610)"|S813|+2026-12-28T00:00:00Z/11
+Q83646186|P2317|"C6IT7"|S854|"https://vesselregister.dnv.com/vesselregister/details/G107248"|S1476|en:"DNV Vessel Register: CMA CGM WEST (IMO 9396610)"|S813|+2026-12-28T00:00:00Z/11
+Q83646186|P1093|16162|S854|"https://vesselregister.dnv.com/vesselregister/details/G107248"|S1476|en:"DNV Vessel Register: CMA CGM WEST (IMO 9396610)"|S813|+2026-12-28T00:00:00Z/11
+Q83646186|P2790|6128|S854|"https://vesselregister.dnv.com/vesselregister/details/G107248"|S1476|en:"DNV Vessel Register: CMA CGM WEST (IMO 9396610)"|S813|+2026-12-28T00:00:00Z/11
+Q83646186|P4519|17350U191118|P1013|Q1332978|S854|"https://vesselregister.dnv.com/vesselregister/details/G107248"|S1476|en:"DNV Vessel Register: CMA CGM WEST (IMO 9396610)"|S813|+2026-12-28T00:00:00Z/11
+Q83646186|P2043|161.3U11573|P1013|Q2358152|S854|"https://vesselregister.dnv.com/vesselregister/details/G107248"|S1476|en:"DNV Vessel Register: CMA CGM WEST (IMO 9396610)"|S813|+2026-12-28T00:00:00Z/11
+Q83646186|P2261|25U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G107248"|S1476|en:"DNV Vessel Register: CMA CGM WEST (IMO 9396610)"|S813|+2026-12-28T00:00:00Z/11
+Q83646186|P2262|9.5U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G107248"|S1476|en:"DNV Vessel Register: CMA CGM WEST (IMO 9396610)"|S813|+2026-12-28T00:00:00Z/11
+Q83646186|P793|Q14592615|P585|+2007-11-23T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G107248"|S1476|en:"DNV Vessel Register: CMA CGM WEST (IMO 9396610)"|S813|+2026-12-28T00:00:00Z/11
+Q83646186|P571|+2008-05-26T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G107248"|S1476|en:"DNV Vessel Register: CMA CGM WEST (IMO 9396610)"|S813|+2026-12-28T00:00:00Z/11
+Q83646186|P176|Q115162051|S854|"https://vesselregister.dnv.com/vesselregister/details/G107248"|S1476|en:"DNV Vessel Register: CMA CGM WEST (IMO 9396610)"|S813|+2026-12-28T00:00:00Z/11
+Q83646186|P617|"YZJ2006-727C"|S854|"https://vesselregister.dnv.com/vesselregister/details/G107248"|S1476|en:"DNV Vessel Register: CMA CGM WEST (IMO 9396610)"|S813|+2026-12-28T00:00:00Z/11
+Q83487965|P5006|"G114952"|S854|"https://vesselregister.dnv.com/vesselregister/details/G114952"|S1476|en:"DNV Vessel Register: CMA CGM ALASKA (IMO 9469572)"|S813|+2026-12-28T00:00:00Z/11
+Q83487965|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/G114952"|S1476|en:"DNV Vessel Register: CMA CGM ALASKA (IMO 9469572)"|S813|+2026-12-28T00:00:00Z/11
+Q83487965|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/G114952"|S1476|en:"DNV Vessel Register: CMA CGM ALASKA (IMO 9469572)"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q83487965$C30695F7-DB1C-4B3B-AA43-B7F0794E715C
+Q83487965|P2317|"9HA5189"|S854|"https://vesselregister.dnv.com/vesselregister/details/G114952"|S1476|en:"DNV Vessel Register: CMA CGM ALASKA (IMO 9469572)"|S813|+2026-12-28T00:00:00Z/11
+Q83487965|P1093|140259|S854|"https://vesselregister.dnv.com/vesselregister/details/G114952"|S1476|en:"DNV Vessel Register: CMA CGM ALASKA (IMO 9469572)"|S813|+2026-12-28T00:00:00Z/11
+Q83487965|P2790|80630|S854|"https://vesselregister.dnv.com/vesselregister/details/G114952"|S1476|en:"DNV Vessel Register: CMA CGM ALASKA (IMO 9469572)"|S813|+2026-12-28T00:00:00Z/11
+Q83487965|P4519|153532U191118|P1013|Q1332978|S854|"https://vesselregister.dnv.com/vesselregister/details/G114952"|S1476|en:"DNV Vessel Register: CMA CGM ALASKA (IMO 9469572)"|S813|+2026-12-28T00:00:00Z/11
+Q83487965|P2043|366.04U11573|P1013|Q2358152|S854|"https://vesselregister.dnv.com/vesselregister/details/G114952"|S1476|en:"DNV Vessel Register: CMA CGM ALASKA (IMO 9469572)"|S813|+2026-12-28T00:00:00Z/11
+Q83487965|P2261|48.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G114952"|S1476|en:"DNV Vessel Register: CMA CGM ALASKA (IMO 9469572)"|S813|+2026-12-28T00:00:00Z/11
+Q83487965|P2262|16U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G114952"|S1476|en:"DNV Vessel Register: CMA CGM ALASKA (IMO 9469572)"|S813|+2026-12-28T00:00:00Z/11
+Q83487965|P793|Q14592615|P585|+2010-08-16T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G114952"|S1476|en:"DNV Vessel Register: CMA CGM ALASKA (IMO 9469572)"|S813|+2026-12-28T00:00:00Z/11
+Q83487965|P571|+2011-01-24T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G114952"|S1476|en:"DNV Vessel Register: CMA CGM ALASKA (IMO 9469572)"|S813|+2026-12-28T00:00:00Z/11
+Q83487965|P176|Q489243|S854|"https://vesselregister.dnv.com/vesselregister/details/G114952"|S1476|en:"DNV Vessel Register: CMA CGM ALASKA (IMO 9469572)"|S813|+2026-12-28T00:00:00Z/11
+Q83487965|P617|"1814"|S854|"https://vesselregister.dnv.com/vesselregister/details/G114952"|S1476|en:"DNV Vessel Register: CMA CGM ALASKA (IMO 9469572)"|S813|+2026-12-28T00:00:00Z/11
+Q84255508|P5006|"G35346"|S854|"https://vesselregister.dnv.com/vesselregister/details/G35346"|S1476|en:"DNV Vessel Register: CMA CGM JANE (IMO 9780665)"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q84255508$BD8341F1-13FD-40A0-9CB8-3018C176663C
+Q84255508|P8047|Q145|S854|"https://vesselregister.dnv.com/vesselregister/details/G35346"|S1476|en:"DNV Vessel Register: CMA CGM JANE (IMO 9780665)"|S813|+2026-12-28T00:00:00Z/11
+Q84255508|P532|Q84|S854|"https://vesselregister.dnv.com/vesselregister/details/G35346"|S1476|en:"DNV Vessel Register: CMA CGM JANE (IMO 9780665)"|S813|+2026-12-28T00:00:00Z/11
+Q84255508|P2317|"MSUF4"|S854|"https://vesselregister.dnv.com/vesselregister/details/G35346"|S1476|en:"DNV Vessel Register: CMA CGM JANE (IMO 9780665)"|S813|+2026-12-28T00:00:00Z/11
+Q84255508|P1093|25715|S854|"https://vesselregister.dnv.com/vesselregister/details/G35346"|S1476|en:"DNV Vessel Register: CMA CGM JANE (IMO 9780665)"|S813|+2026-12-28T00:00:00Z/11
+Q84255508|P2790|7715|S854|"https://vesselregister.dnv.com/vesselregister/details/G35346"|S1476|en:"DNV Vessel Register: CMA CGM JANE (IMO 9780665)"|S813|+2026-12-28T00:00:00Z/11
+Q84255508|P4519|24700U191118|P1013|Q1332978|S854|"https://vesselregister.dnv.com/vesselregister/details/G35346"|S1476|en:"DNV Vessel Register: CMA CGM JANE (IMO 9780665)"|S813|+2026-12-28T00:00:00Z/11
+Q84255508|P2043|177.562U11573|P1013|Q2358152|S854|"https://vesselregister.dnv.com/vesselregister/details/G35346"|S1476|en:"DNV Vessel Register: CMA CGM JANE (IMO 9780665)"|S813|+2026-12-28T00:00:00Z/11
+Q84255508|P2261|30.5U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G35346"|S1476|en:"DNV Vessel Register: CMA CGM JANE (IMO 9780665)"|S813|+2026-12-28T00:00:00Z/11
+Q84255508|P2262|9.5U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G35346"|S1476|en:"DNV Vessel Register: CMA CGM JANE (IMO 9780665)"|S813|+2026-12-28T00:00:00Z/11
+Q84255508|P793|Q14592615|P585|+2015-12-18T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G35346"|S1476|en:"DNV Vessel Register: CMA CGM JANE (IMO 9780665)"|S813|+2026-12-28T00:00:00Z/11
+Q84255508|P571|+2017-03-08T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G35346"|S1476|en:"DNV Vessel Register: CMA CGM JANE (IMO 9780665)"|S813|+2026-12-28T00:00:00Z/11
+Q84255508|P176|Q489195|S854|"https://vesselregister.dnv.com/vesselregister/details/G35346"|S1476|en:"DNV Vessel Register: CMA CGM JANE (IMO 9780665)"|S813|+2026-12-28T00:00:00Z/11
+Q84255508|P617|"266"|S854|"https://vesselregister.dnv.com/vesselregister/details/G35346"|S1476|en:"DNV Vessel Register: CMA CGM JANE (IMO 9780665)"|S813|+2026-12-28T00:00:00Z/11
