@@ -67,6 +67,7 @@ Weighing evidence:
 - An announcement is not a completed sale, and a charter's expiry date is not a redelivery.
 - A sailing schedule does not show who operates a ship: lines share space.
 - Wikipedia and ship trackers give leads, not references.
+- Look up Wikipedia pages in the data dumps, which you can and should use. See [references/sources.md](references/sources.md#wikipedia).
 - Give dates only as precisely as the source does. If you infer one, such as an end date from the next period's start, say so in the report.
 
 Registry lookups:
@@ -87,6 +88,7 @@ Read [references/wikidata.md](references/wikidata.md) first. All new lines go in
 - **Operator or owner change:** end the old statement and add the new one. Chartered-out ships need the owner's operator statement ended, not just the charterer added.
 - **Renames:** change the label in every language that shows the old name, add the official name with its start date, end the previous one, and keep every old name as an alias.
 - **New items:** label, description, a class the spider accepts, IMO, operator, flag and official name, each sourced.
+- **Container capacity (TEU):** never use maximum capacity (P1083). Use carries (P3437) intermodal container (Q187956), with the TEU figure as a volume as quantity (P2234) qualifier in twenty-foot equivalent units (Q488021). `lint` rejects TEU on P1083.
 
 ## 5. Test
 
