@@ -228,3 +228,42 @@ Sources: the [CMA CGM fleet list](https://www.cmacgm-group.com/en/group/at-a-gla
 Another 44 ships on the list are due in 2027 or 2028 and have no item.
 
 The fleet is about 700 ships. Chartered ships that do not carry a CMA CGM name are not covered here.
+
+## Ship history pages to pull
+
+Ships built in 2005 or earlier whose history is incomplete on Wikidata and in the pending batch, most gaps first. A scheepvaartwest page (like Elreedy Star's) can supply yard number, keel, launch and completion dates, and former names and flags. I haven't checked which ships have one; the link searches the site. A ship that was never renamed will still show "dated former names".
+
+| Ship | IMO | Built | Missing | Search |
+|---|---|---|---|---|
+| [Mont Ventoux](https://www.wikidata.org/wiki/Q83632048) | 9129586 | 1996 | yard number, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229129586%22) |
+| [APL Cairo](https://www.wikidata.org/wiki/Q84266010) | 9234109 | 2001 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229234109%22) |
+| [CMA CGM Asini](https://www.wikidata.org/wiki/Q83604707) | 9224518 | 2001 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229224518%22) |
+| [CMA CGM Chiwan](https://www.wikidata.org/wiki/Q114988068) | 9224312 | 2001 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229224312%22) |
+| [APL Pusan](https://www.wikidata.org/wiki/Q84266014) | 9234123 | 2002 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229234123%22) |
+| [CMA CGM Eiffel](https://www.wikidata.org/wiki/Q106319806) | 9248112 | 2002 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229248112%22) |
+| [CMA CGM Guarani](https://www.wikidata.org/wiki/Q84266016) | 9234135 | 2002 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229234135%22) |
+| [CMA CGM Hong Kong](https://www.wikidata.org/wiki/Q83644916) | 9218686 | 2002 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229218686%22) |
+| [CMA CGM Sahara](https://www.wikidata.org/wiki/Q52350310) | 9220861 | 2002 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229220861%22) |
+| [CMA CGM Fort St Louis](https://www.wikidata.org/wiki/Q96099060) | 9261889 | 2003 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229261889%22) |
+| [CMA CGM Fort St Pierre](https://www.wikidata.org/wiki/Q2931718) | 9261891 | 2003 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229261891%22) |
+| [CMA CGM Malta](https://www.wikidata.org/wiki/Q84260816) | 9301433 | 2004 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229301433%22) |
+| [CMA CGM Alexandria](https://www.wikidata.org/wiki/Q83632218) | 9306483 | 2005 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229306483%22) |
+| [CMA CGM Ningbo](https://www.wikidata.org/wiki/Q84264430) | 9295218 | 2005 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229295218%22) |
+| [CMA CGM Otello](https://www.wikidata.org/wiki/Q2931719) | 9299628 | 2005 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229299628%22) |
+| [CMA CGM Paranagua](https://www.wikidata.org/wiki/Q84260670) | 9246683 | 2005 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229246683%22) |
+| [CMA CGM San Antonio](https://www.wikidata.org/wiki/Q84264432) | 9294173 | 2005 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229294173%22) |
+| [CMA CGM Seattle](https://www.wikidata.org/wiki/Q117024528) | 9290098 | 2005 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229290098%22) |
+| [CMA CGM Shanghai](https://www.wikidata.org/wiki/Q52354793) | 9295220 | 2005 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229295220%22) |
+| [CMA CGM Tosca](https://www.wikidata.org/wiki/Q2931722) | 9299783 | 2005 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229299783%22) |
+| [Aknoul](https://www.wikidata.org/wiki/Q15621465) | 8917883 | 1993 | launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%228917883%22) |
+| [APL Saipan](https://www.wikidata.org/wiki/Q143076033) | 9239850 | 2002 | launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229239850%22) |
+| [CMA CGM Gulf Express](https://www.wikidata.org/wiki/Q143076034) | 9239874 | 2002 | launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229239874%22) |
+| [CMA CGM Puget](https://www.wikidata.org/wiki/Q83631968) | 9248124 | 2002 | launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229248124%22) |
+| [CMA CGM Fort St Georges](https://www.wikidata.org/wiki/Q18611010) | 9261918 | 2003 | launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229261918%22) |
+| [CMA CGM Fort Ste Marie](https://www.wikidata.org/wiki/Q22248256) | 9261906 | 2003 | launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229261906%22) |
+| [CMA CGM Chopin](https://www.wikidata.org/wiki/Q83630920) | 9280603 | 2004 | launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229280603%22) |
+| [CMA CGM Mozart](https://www.wikidata.org/wiki/Q52354029) | 9280615 | 2004 | launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229280615%22) |
+| [CMA CGM Puccini](https://www.wikidata.org/wiki/Q83632188) | 9280627 | 2004 | launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229280627%22) |
+| [CMA CGM Rossini](https://www.wikidata.org/wiki/Q52354045) | 9280639 | 2004 | launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229280639%22) |
+| [Stena Forecaster](https://www.wikidata.org/wiki/Q10573165) | 9214678 | 2003 | dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229214678%22) |
+| [CMA CGM Puerto Antioquia](https://www.wikidata.org/wiki/Q83646138) | 9275050 | 2004 | launch date | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229275050%22) |

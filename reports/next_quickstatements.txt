@@ -3508,6 +3508,38 @@ Q117019740|P1093|13066|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/f
 Q117019740|P2790|6914|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9161182/elreedy-star"|S1476|en:"CMA CGM Group fleet: ELREEDY STAR"|S813|+2026-12-28T00:00:00Z/11
 Q117019740|P3437|Q187956|P2234|1300U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9161182/elreedy-star"|S1476|en:"CMA CGM Group fleet: ELREEDY STAR"|S813|+2026-12-28T00:00:00Z/11
 Q117019740|P1448|en:"Elreedy Star"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9161182/elreedy-star"|S1476|en:"CMA CGM Group fleet: ELREEDY STAR"|S813|+2026-12-28T00:00:00Z/11
+Q117019740|P793|Q14592615|P585|+1997-10-06T00:00:00Z/11|S854|"https://www.scheepvaartwest.be/CMS/index.php/general-cargo/6095-bbc-ostfriesland-imo-9161182"|S1476|en:"BBC Ostfriesland - IMO 9161182"|S813|+2026-12-28T00:00:00Z/11
+Q117019740|P793|Q596643|P585|+1997-12-12T00:00:00Z/11|S854|"https://www.scheepvaartwest.be/CMS/index.php/general-cargo/6095-bbc-ostfriesland-imo-9161182"|S1476|en:"BBC Ostfriesland - IMO 9161182"|S813|+2026-12-28T00:00:00Z/11
+Q117019740|P793|Q27581330|P585|+1998-02-26T00:00:00Z/11|S854|"https://www.scheepvaartwest.be/CMS/index.php/general-cargo/6095-bbc-ostfriesland-imo-9161182"|S1476|en:"BBC Ostfriesland - IMO 9161182"|S813|+2026-12-28T00:00:00Z/11
+Q117019740|P571|+1998-02-26T00:00:00Z/11|S854|"https://www.scheepvaartwest.be/CMS/index.php/general-cargo/6095-bbc-ostfriesland-imo-9161182"|S1476|en:"BBC Ostfriesland - IMO 9161182"|S813|+2026-12-28T00:00:00Z/11
+Q117019740|P176|Q323531|S854|"https://www.scheepvaartwest.be/CMS/index.php/general-cargo/6095-bbc-ostfriesland-imo-9161182"|S1476|en:"BBC Ostfriesland - IMO 9161182"|S813|+2026-12-28T00:00:00Z/11
+Q117019740|P617|"696"|S854|"https://www.scheepvaartwest.be/CMS/index.php/general-cargo/6095-bbc-ostfriesland-imo-9161182"|S1476|en:"BBC Ostfriesland - IMO 9161182"|S813|+2026-12-28T00:00:00Z/11
+Q117019740|P8047|Q1014|P582|+2018-03-00T00:00:00Z/10|S854|"https://www.scheepvaartwest.be/CMS/index.php/general-cargo/6095-bbc-ostfriesland-imo-9161182"|S1476|en:"BBC Ostfriesland - IMO 9161182"|S813|+2026-12-28T00:00:00Z/11
+Q117019740|P8047|Q79|P580|+2018-03-00T00:00:00Z/10|S854|"https://www.scheepvaartwest.be/CMS/index.php/general-cargo/6095-bbc-ostfriesland-imo-9161182"|S1476|en:"BBC Ostfriesland - IMO 9161182"|S813|+2026-12-28T00:00:00Z/11
+Q117019740|P532|Q3748|P582|+2018-03-00T00:00:00Z/10|S854|"https://www.scheepvaartwest.be/CMS/index.php/general-cargo/6095-bbc-ostfriesland-imo-9161182"|S1476|en:"BBC Ostfriesland - IMO 9161182"|S813|+2026-12-28T00:00:00Z/11
+Q117019740|P2317|"A8IR5"|P582|+2018-03-00T00:00:00Z/10|S854|"https://www.scheepvaartwest.be/CMS/index.php/general-cargo/6095-bbc-ostfriesland-imo-9161182"|S1476|en:"BBC Ostfriesland - IMO 9161182"|S813|+2026-12-28T00:00:00Z/11
+Q117019740|P1448|en:"Lily Oldendorff"|P582|+1998-02-00T00:00:00Z/10|S854|"https://www.scheepvaartwest.be/CMS/index.php/general-cargo/6095-bbc-ostfriesland-imo-9161182"|S1476|en:"BBC Ostfriesland - IMO 9161182"|S813|+2026-12-28T00:00:00Z/11
+Q117019740|P1448|en:"Barrister"|P580|+1998-02-00T00:00:00Z/10|P582|+1999-05-00T00:00:00Z/10|S854|"https://www.scheepvaartwest.be/CMS/index.php/general-cargo/6095-bbc-ostfriesland-imo-9161182"|S1476|en:"BBC Ostfriesland - IMO 9161182"|S813|+2026-12-28T00:00:00Z/11
++Q117019740|P1448|en:"Lily Oldendorff"|P580|+1999-05-00T00:00:00Z/10|P582|+1999-11-00T00:00:00Z/10|S854|"https://www.scheepvaartwest.be/CMS/index.php/general-cargo/6095-bbc-ostfriesland-imo-9161182"|S1476|en:"BBC Ostfriesland - IMO 9161182"|S813|+2026-12-28T00:00:00Z/11
+Q117019740|P1448|en:"CSAV Genova"|P580|+1999-11-00T00:00:00Z/10|P582|+2000-03-00T00:00:00Z/10|S854|"https://www.scheepvaartwest.be/CMS/index.php/general-cargo/6095-bbc-ostfriesland-imo-9161182"|S1476|en:"BBC Ostfriesland - IMO 9161182"|S813|+2026-12-28T00:00:00Z/11
+Q117019740|P1448|en:"Libra Chile"|P580|+2000-03-00T00:00:00Z/10|P582|+2000-11-00T00:00:00Z/10|S854|"https://www.scheepvaartwest.be/CMS/index.php/general-cargo/6095-bbc-ostfriesland-imo-9161182"|S1476|en:"BBC Ostfriesland - IMO 9161182"|S813|+2026-12-28T00:00:00Z/11
++Q117019740|P1448|en:"Lily Oldendorff"|P580|+2000-11-00T00:00:00Z/10|P582|+2001-01-00T00:00:00Z/10|S854|"https://www.scheepvaartwest.be/CMS/index.php/general-cargo/6095-bbc-ostfriesland-imo-9161182"|S1476|en:"BBC Ostfriesland - IMO 9161182"|S813|+2026-12-28T00:00:00Z/11
+Q117019740|P1448|en:"Cielo di Caracas"|P580|+2001-01-00T00:00:00Z/10|P582|+2002-01-00T00:00:00Z/10|S854|"https://www.scheepvaartwest.be/CMS/index.php/general-cargo/6095-bbc-ostfriesland-imo-9161182"|S1476|en:"BBC Ostfriesland - IMO 9161182"|S813|+2026-12-28T00:00:00Z/11
+Q117019740|P1448|en:"BBC Argentina"|P580|+2002-01-00T00:00:00Z/10|P582|+2004-02-00T00:00:00Z/10|S854|"https://www.scheepvaartwest.be/CMS/index.php/general-cargo/6095-bbc-ostfriesland-imo-9161182"|S1476|en:"BBC Ostfriesland - IMO 9161182"|S813|+2026-12-28T00:00:00Z/11
+Q117019740|P1448|en:"Germana"|P580|+2004-02-00T00:00:00Z/10|P582|+2006-03-00T00:00:00Z/10|S854|"https://www.scheepvaartwest.be/CMS/index.php/general-cargo/6095-bbc-ostfriesland-imo-9161182"|S1476|en:"BBC Ostfriesland - IMO 9161182"|S813|+2026-12-28T00:00:00Z/11
+Q117019740|P1448|en:"BBC Ostfriesland"|P580|+2006-03-00T00:00:00Z/10|P582|+2006-07-00T00:00:00Z/10|S854|"https://www.scheepvaartwest.be/CMS/index.php/general-cargo/6095-bbc-ostfriesland-imo-9161182"|S1476|en:"BBC Ostfriesland - IMO 9161182"|S813|+2026-12-28T00:00:00Z/11
+Q117019740|P1448|en:"Delmas Nigeria"|P580|+2006-07-00T00:00:00Z/10|P582|+2007-10-00T00:00:00Z/10|S854|"https://www.scheepvaartwest.be/CMS/index.php/general-cargo/6095-bbc-ostfriesland-imo-9161182"|S1476|en:"BBC Ostfriesland - IMO 9161182"|S813|+2026-12-28T00:00:00Z/11
++Q117019740|P1448|en:"BBC Ostfriesland"|P580|+2007-10-00T00:00:00Z/10|P582|+2018-03-00T00:00:00Z/10|S854|"https://www.scheepvaartwest.be/CMS/index.php/general-cargo/6095-bbc-ostfriesland-imo-9161182"|S1476|en:"BBC Ostfriesland - IMO 9161182"|S813|+2026-12-28T00:00:00Z/11
+Q117019740|P1448|en:"Elreedy Star"|P580|+2018-03-00T00:00:00Z/10|S854|"https://www.scheepvaartwest.be/CMS/index.php/general-cargo/6095-bbc-ostfriesland-imo-9161182"|S1476|en:"BBC Ostfriesland - IMO 9161182"|S813|+2026-12-28T00:00:00Z/11
+Q117019740|Aen|"BBC Argentina"
+Q117019740|Aen|"BBC Ostfriesland"
+Q117019740|Aen|"Barrister"
+Q117019740|Aen|"CSAV Genova"
+Q117019740|Aen|"Cielo di Caracas"
+Q117019740|Aen|"Delmas Nigeria"
+Q117019740|Aen|"Germana"
+Q117019740|Aen|"Libra Chile"
+Q117019740|Aen|"Lily Oldendorff"
 Q52351414|P137|Q143172073|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9239862/flora-delmas"|S1476|en:"CMA CGM Group fleet: FLORA DELMAS"|S813|+2026-12-28T00:00:00Z/11
 Q52351414|P8047|Q45|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9239862/flora-delmas"|S1476|en:"CMA CGM Group fleet: FLORA DELMAS"|S813|+2026-12-28T00:00:00Z/11
 Q52351414|P176|Q489195|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9239862/flora-delmas"|S1476|en:"CMA CGM Group fleet: FLORA DELMAS"|S813|+2026-12-28T00:00:00Z/11
