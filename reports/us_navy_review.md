@@ -68,6 +68,7 @@ Auxiliaries, then frigates and destroyer escorts, then submarines. None of these
 
 - The 1949 register has no text layer. I read it with OCR, matching each date digit against confidently read examples, and matched ships on hull number (and name, where the ship had one). All 23 dates checked against one page were right; the rest were not checked by eye, and only two OCR failure modes are guarded against (unreadable and disagreeing readings).
 - Rows it could not read confidently were left out, so another pass could find more.
+- The 1949 register rows use the disposal month, which can be later than the strike.
 - A few ships disposed of by 1949 were later taken back. The date ends the service the register records, not any later one.
 - The yacht list dates were read off the page images.
 
@@ -83,7 +84,6 @@ The online register lists 237 ships in commission, and all have a Wikidata item.
 - **Ships' Data 1920 to 1938:** most entries have no number to match, and Navy names are reused too often to match on name alone.
 - `us_navy_stale_candidates.csv`: made before this batch, so some are now covered.
 - Service craft and MSC ships were not checked against a current roster.
-- The 1949 register rows use the disposal month, which can be later than the strike.
 
 ## Sources that added nothing
 
