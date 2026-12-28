@@ -23,6 +23,75 @@ Judgement calls:
 - **Huntsend:** end is 1923, when British service as a whole ended.
 - **Melik:** the Egyptian Army end of 1925 is inferred.
 
+## Current ships (62)
+
+From `data/wikidata/royal_navy.csv` and Wikidata on 28 December 2026. An asterisk marks a number that is queued in `next_quickstatements.txt` and not yet on Wikidata. The invalid and mistyped numbers that batch removes are not shown. Deadweight and vessel type are not counted: warships have no deadweight here, and the data file leaves type blank for every ship.
+
+| Ship | IMO | MMSI | Missing |
+|---|---|---|---|
+| [HMS Agamemnon](https://www.wikidata.org/wiki/Q5631230) | — | — | IMO, MMSI, start date, tonnage |
+| [HMS Ambush](https://www.wikidata.org/wiki/Q4352515) | — | — | IMO, MMSI, flag, start date, tonnage |
+| [HMS Anson](https://www.wikidata.org/wiki/Q11707701) | — | — | IMO, MMSI, flag, start date, year built, tonnage |
+| [HMS Archer](https://www.wikidata.org/wiki/Q5631390) | — | 232002840* | IMO, flag, start date, year built, length, tonnage |
+| [HMS Artful](https://www.wikidata.org/wiki/Q4352397) | — | — | IMO, MMSI, flag, start date, tonnage |
+| [HMS Astute](https://www.wikidata.org/wiki/Q1236027) | — | — | IMO, MMSI, flag, start date, tonnage |
+| [HMS Audacious](https://www.wikidata.org/wiki/Q5631457) | — | — | IMO, MMSI, flag, start date, length, tonnage |
+| [HMS Bangor](https://www.wikidata.org/wiki/Q5631495) | 4906783 | 234567000* | flag, start date, length, tonnage |
+| [HMS Biter](https://www.wikidata.org/wiki/Q5631574) | — | 235009860 | IMO, flag, start date, length, tonnage |
+| [HMS Blazer](https://www.wikidata.org/wiki/Q5631597) | — | 235009870* | IMO, start date, tonnage |
+| [HMS Brocklesby](https://www.wikidata.org/wiki/Q5631690) | 4906616 | 234577000 | start date |
+| [HMS Cattistock](https://www.wikidata.org/wiki/Q5631812) | 4906599 | 234580000* | start date |
+| [HMS Charger](https://www.wikidata.org/wiki/Q5631834) | — | 235009880* | IMO, start date, length, tonnage |
+| [HMS Cutlass](https://www.wikidata.org/wiki/Q109827119) | — | 232035463 | IMO, start date, length, tonnage |
+| [HMS Dagger](https://www.wikidata.org/wiki/Q110140958) | — | 232035462 | IMO, start date, year built, length, tonnage |
+| [HMS Daring](https://www.wikidata.org/wiki/Q3500597) | 4907749 | 234585000 | flag, start date |
+| [HMS Dasher](https://www.wikidata.org/wiki/Q5632080) | — | 235010480* | IMO, start date, length, tonnage |
+| [HMS Dauntless](https://www.wikidata.org/wiki/Q3643936) | 4907751 | 234586000 | flag, start date |
+| [HMS Defender](https://www.wikidata.org/wiki/Q5632099) | 4907878 | 235053421 | flag, start date |
+| [HMS Diamond](https://www.wikidata.org/wiki/Q5632131) | 4907763 | 234569000 | flag, start date |
+| [HMS Dragon](https://www.wikidata.org/wiki/Q3782091) | 4907866 | 235053408 | flag, start date |
+| [HMS Duncan](https://www.wikidata.org/wiki/Q5632224) | 4907880* | 235053411 | flag, start date, tonnage |
+| [HMS Example](https://www.wikidata.org/wiki/Q5632348) | — | 235009890* | IMO, start date, length, tonnage |
+| [HMS Exploit](https://www.wikidata.org/wiki/Q5632360) | — | 235009900* | IMO, start date, length, tonnage |
+| [HMS Explorer](https://www.wikidata.org/wiki/Q5632363) | — | 235009910* | IMO, start date, length, tonnage |
+| [HMS Express](https://www.wikidata.org/wiki/Q5632365) | — | 235009920* | IMO, start date, length, tonnage |
+| [HMS Forth](https://www.wikidata.org/wiki/Q30602795) | 9752058 | 232005742 | start date |
+| [HMS Hurworth](https://www.wikidata.org/wiki/Q5632833) | 8401509 | 234600000* | start date |
+| [HMS Kent](https://www.wikidata.org/wiki/Q5632986) | 8949719 | 232002833 | flag, start date, tonnage |
+| [HMS Ledbury](https://www.wikidata.org/wiki/Q5633092) | 4906587 | 232002833, 234607000* | start date, tonnage |
+| [HMS Magpie](https://www.wikidata.org/wiki/Q48816697) | — | 232015144* | IMO, flag, start date, year built, length, tonnage |
+| [HMS Medway](https://www.wikidata.org/wiki/Q29578366) | 9752060 | 232005753 | start date |
+| [HMS Mersey](https://www.wikidata.org/wiki/Q5633374) | 9261346 | 234637000 | start date |
+| [HMS Middleton](https://www.wikidata.org/wiki/Q5633383) | 4906654 | 232311966 | start date, length, tonnage |
+| [HMS Portland](https://www.wikidata.org/wiki/Q5633846) | 8949733 | 234627000* | flag, start date, length, tonnage |
+| [HMS Prince of Wales](https://www.wikidata.org/wiki/Q1565207) | 4907907 | 235118002 | flag, start date, tonnage |
+| [HMS Protector](https://www.wikidata.org/wiki/Q6719921) | 9233997 | 235086758 | nothing |
+| [HMS Puncher](https://www.wikidata.org/wiki/Q5633917) | — | 232002940* | IMO, start date, length, tonnage |
+| [HMS Pursuer](https://www.wikidata.org/wiki/Q5633922) | 8937895* | 235010470* | start date, length, tonnage |
+| [HMS Queen Elizabeth](https://www.wikidata.org/wiki/Q1444474) | 4907892 | 235107775 | flag, start date, tonnage |
+| [HMS Raider](https://www.wikidata.org/wiki/Q5633968) | — | 235009940* | IMO, start date, length, tonnage |
+| [HMS Ranger](https://www.wikidata.org/wiki/Q5633987) | 8937845 | 232696000 | start date |
+| [HMS Scott](https://www.wikidata.org/wiki/Q5634251) | 9127289 | 233844000 | start date |
+| [HMS Severn](https://www.wikidata.org/wiki/Q5634294) | 9261334 | 234623000 | start date |
+| [HMS Smiter](https://www.wikidata.org/wiki/Q5634357) | — | 235009950* | IMO, start date, length, tonnage |
+| [HMS Somerset](https://www.wikidata.org/wiki/Q5634380) | 8949680 | 234635000 | flag, start date, length, tonnage |
+| [HMS Spey](https://www.wikidata.org/wiki/Q85765349) | 9819313 | 232018807 | start date, year built, length, tonnage |
+| [HMS St Albans](https://www.wikidata.org/wiki/Q5634430) | 8949721 | 234638000* | flag, start date, tonnage |
+| [HMS Sutherland](https://www.wikidata.org/wiki/Q5634528) | 8949707 | 234639000* | flag, start date, length, tonnage |
+| [HMS Tamar](https://www.wikidata.org/wiki/Q60749869) | 9819301 | 232015625 | start date |
+| [HMS Tracker](https://www.wikidata.org/wiki/Q5634668) | — | 235009960 | IMO, start date, length, tonnage |
+| [HMS Trent](https://www.wikidata.org/wiki/Q30605743) | 9752072 | 232003590 | start date |
+| [HMS Trumpeter](https://www.wikidata.org/wiki/Q5634701) | — | 232002978* | IMO, start date, length, tonnage |
+| [HMS Tyne](https://www.wikidata.org/wiki/Q5634722) | 9261322 | 234605000 | start date, tonnage |
+| [HMS Vanguard](https://www.wikidata.org/wiki/Q1565648) | — | — | IMO, MMSI, flag, start date, length, tonnage |
+| [HMS Vega](https://www.wikidata.org/wiki/Q5412056) | — | — | IMO, MMSI, pennant no., flag, start date, year built, length, tonnage |
+| [HMS Vengeance](https://www.wikidata.org/wiki/Q2524872) | — | — | IMO, MMSI, start date, tonnage |
+| [HMS Victorious](https://www.wikidata.org/wiki/Q2265666) | — | — | IMO, MMSI, start date, tonnage |
+| [HMS Victory](https://www.wikidata.org/wiki/Q213958) | — | — | IMO, MMSI, pennant no., flag, start date, tonnage |
+| [HMS Vigilant](https://www.wikidata.org/wiki/Q2265259) | — | — | IMO, MMSI, start date, tonnage |
+| [Stirling Castle](https://www.wikidata.org/wiki/Q19380785) | 9630535 | 257245000 | pennant no. |
+| [XV Patrick Blackett](https://www.wikidata.org/wiki/Q113512012) | 9762302* | 232040743* | pennant no., start date, year built, length, tonnage |
+
 ## Still undated
 
 | Ship | What would settle it |
