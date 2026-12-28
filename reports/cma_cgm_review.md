@@ -19,7 +19,7 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 |---|---|---|
 | CMA CGM ship pages | 171 | 364 |
 | IMO GISIS | 21 | 33 |
-| Bureau Veritas | 6 | 8 |
+| Bureau Veritas | 5 | 7 |
 
 ## CMA CGM ship pages
 
@@ -229,7 +229,6 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 |---|---|---|---|
 | CMA CGM Lorenzaccio | 1021104 | yard no., home port, builder | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
 | CMA CGM Lyra | 9410806 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Osaka | 9400291 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
 | CMA CGM Sorbonne | 9839210 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
 | CMA CGM Tanya | 9722704 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
 | CMA CGM Ural | 9705079 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |

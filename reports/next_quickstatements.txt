@@ -619,3 +619,15 @@ Q104379692|P571|+2021-03-18T00:00:00Z/11|S854|"https://marine-offshore.bureauver
 Q104379692|P176|Q81472|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM MONTMARTRE (IMO 9839155), register number 34635Y"|S813|+2026-12-28T00:00:00Z/11
 Q104379692|P1448|en:"CMA CGM Montmartre"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM MONTMARTRE (IMO 9839155), register number 34635Y"|S813|+2026-12-28T00:00:00Z/11
 Q83642608|P176|Q5629591|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM TOKYO (IMO 9629380), register number 49350T"|S813|+2026-12-28T00:00:00Z/11
+Q85981109|P8047|Q233|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM OSAKA (IMO 9400291), register number 43604X"|S813|+2026-12-28T00:00:00Z/11
+Q85981109|P532|Q23800|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM OSAKA (IMO 9400291), register number 43604X"|S813|+2026-12-28T00:00:00Z/11
+Q85981109|P2317|"9HA5753"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM OSAKA (IMO 9400291), register number 43604X"|S813|+2026-12-28T00:00:00Z/11
+Q85981109|P617|"1700"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM OSAKA (IMO 9400291), register number 43604X"|S813|+2026-12-28T00:00:00Z/11
+Q85981109|P1093|40165|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM OSAKA (IMO 9400291), register number 43604X"|S813|+2026-12-28T00:00:00Z/11
+Q85981109|P2790|24450|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM OSAKA (IMO 9400291), register number 43604X"|S813|+2026-12-28T00:00:00Z/11
+Q85981109|P4519|50712U191118|P1013|Q1332978|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM OSAKA (IMO 9400291), register number 43604X"|S813|+2026-12-28T00:00:00Z/11
+Q85981109|P2043|259.8U11573|P1013|Q2358152|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM OSAKA (IMO 9400291), register number 43604X"|S813|+2026-12-28T00:00:00Z/11
+Q85981109|P2261|32.25U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM OSAKA (IMO 9400291), register number 43604X"|S813|+2026-12-28T00:00:00Z/11
+Q85981109|P2262|12.6U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM OSAKA (IMO 9400291), register number 43604X"|S813|+2026-12-28T00:00:00Z/11
+Q85981109|P176|Q489243|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM OSAKA (IMO 9400291), register number 43604X"|S813|+2026-12-28T00:00:00Z/11
+Q85981109|P1448|en:"CMA CGM Osaka"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM OSAKA (IMO 9400291), register number 43604X"|S813|+2026-12-28T00:00:00Z/11
