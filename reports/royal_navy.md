@@ -35,7 +35,7 @@ Judgement calls:
 
 ## Current ships (61)
 
-From Wikidata on 28 December 2026, after batch 93508. HMS Vega, merged and ended in 1947, is left out though the data file still lists her. Deadweight and vessel type are not counted.
+From Wikidata on 28 December 2026, after batch 93508. The data file on main matches this list. Deadweight and vessel type are not counted.
 
 | Ship | IMO | MMSI | Missing |
 |---|---|---|---|
