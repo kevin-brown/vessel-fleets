@@ -17,7 +17,7 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 
 | Source | Ships | Items |
 |---|---|---|
-| CMA CGM ship pages | 105 | 244 |
+| CMA CGM ship pages | 99 | 220 |
 | IMO GISIS | 21 | 33 |
 | ABS | 1 | 5 |
 | Bureau Veritas | 1 | 1 |
@@ -26,12 +26,6 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 
 | Ship | IMO | Could fill | Link |
 |---|---|---|---|
-| CMA CGM Iron | 9996678 | TEU, deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996678/cma-cgm-iron) |
-| CMA CGM Kribi | 9694543 | TEU, deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9694543/cma-cgm-kribi) |
-| CMA CGM Krypton | 9996733 | TEU, deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996733/cma-cgm-krypton) |
-| CMA CGM Manaus | 9434917 | TEU, deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9434917/cma-cgm-manaus) |
-| CMA CGM Medea | 9299800 | TEU, deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9299800/cma-cgm-medea) |
-| CMA CGM Nansha | 9538658 | TEU, deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9538658/cma-cgm-nansha) |
 | CMA CGM Nevada | 9471408 | TEU, deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9471408/cma-cgm-nevada) |
 | CMA CGM Norma | 9299812 | TEU, deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9299812/cma-cgm-norma) |
 | CMA CGM Nouadhibou | 9376892 | TEU, deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9376892/cma-cgm-nouadhibou) |
