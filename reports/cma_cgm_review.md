@@ -211,7 +211,7 @@ Search by IMO number.
 
 ## Ships missing from the fleet
 
-Sources: the [CMA CGM fleet list](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships) (the 100 names sent on 28 December 2026) and the Equasis list of 446 ships with CMA CGM in the name (26 December 2026). A name does not show who operates a ship, so for the Equasis ones send the CMA CGM page or the Equasis history. The fleet list gives no IMO numbers: those below were matched by name in the IACS register list (17 December 2026), with Wikidata items found by that IMO number. A detail page would confirm each.
+Sources: the [CMA CGM fleet list](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships) (the 100 names sent on 28 December 2026) and the Equasis list of 446 ships with CMA CGM in the name (26 December 2026). A name does not show who operates a ship, so for the Equasis ones send the CMA CGM page or the Equasis history. The fleet list gives no IMO numbers: those below were matched by name in the IACS register list (17 December 2026), or else found on VesselFinder, with Wikidata items found by that IMO number. A detail page would confirm each.
 
 | Ship | IMO | Built | TEU | What is known |
 |---|---|---|---|---|
@@ -237,24 +237,24 @@ Sources: the [CMA CGM fleet list](https://www.cmacgm-group.com/en/group/at-a-gla
 | [CMA CGM VIRGINIA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9351139/cma-cgm-virginia) | [9351139](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9351139) | 2008 | – | Equasis name, Malta flag; item has no operator |
 | APL SCOTLAND | [9218662](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9218662) | 2001 | 5,780 | On the fleet list; IACS: DNV; no Wikidata item |
 | APL JEDDAH | [9234111](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9234111) | 2001 | 2,478 | On the fleet list; IACS: DNV; no Wikidata item |
-| XUAN TENG JI YUN | – | – | 1,318 | On the fleet list; not in the IACS list by name |
+| XUAN TENG JI YUN | [1023164](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1023164) | – | 1,318 | On the fleet list; IMO from VesselFinder; no Wikidata item |
 | LAN HAI CHANG AN | [1032232](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1032232) | – | 2,206 | On the fleet list; IACS: CCS; no Wikidata item |
 | HUA CHUANG 66 | [1033602](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1033602) | – | 1,759 | On the fleet list; IACS: CCS; no Wikidata item |
 | LAKE ROTORUA | [1051680](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1051680) | – | 0 | On the fleet list; IACS: DNV; no Wikidata item |
-| HE RUN XIANG MAO | – | – | 1,510 | On the fleet list; not in the IACS list by name |
-| DE XIN SHANG HAI | – | – | 2,076 | On the fleet list; not in the IACS list by name |
-| HG SKYLINE | – | – | 3,316 | On the fleet list; not in the IACS list by name |
+| HE RUN XIANG MAO | [1054840](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1054840) | – | 1,510 | On the fleet list; IMO from VesselFinder; no Wikidata item |
+| DE XIN SHANG HAI | [1061843](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1061843) | – | 2,076 | On the fleet list; IMO from VesselFinder; no Wikidata item |
+| HG SKYLINE | [1107348](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1107348) | – | 3,316 | On the fleet list; IMO from VesselFinder; IACS: CCS, as Kawa Zhoushan; no Wikidata item |
 | SEATRADE NEDERLAND | [1108469](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1108469) | – | 1,781 | On the fleet list; IACS: BV; no Wikidata item |
-| SEATRADE BELGIE | – | – | 1,781 | On the fleet list; not in the IACS list by name |
+| SEATRADE BELGIE | [1108471](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1108471) | – | 1,781 | On the fleet list; IMO from VesselFinder; no Wikidata item |
 | CHANG SHUN TAI ZHOU | [1116088](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1116088) | – | 4,810 | On the fleet list; IACS: CCS; no Wikidata item |
 | ZHUO YUE YUAN YANG | [1121667](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1121667) | – | 2,206 | On the fleet list; IACS: CCS; no Wikidata item |
 | ARISTOFANIS | [1123471](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1123471) | – | 1,800 | On the fleet list; IACS: ABS; no Wikidata item |
 | HUI ZHOU JIN HAI | [1138658](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1138658) | – | 2,206 | On the fleet list; IACS: CCS; Wikidata [Q84727906](https://www.wikidata.org/wiki/Q84727906) (Volunda), no operator |
 | XIN YONG CHANG 28 | [1140390](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1140390) | – | 4,626 | On the fleet list; IACS: CCS; no Wikidata item |
-| SIMPLY THE BEST | – | – | 1,928 | On the fleet list; not in the IACS list by name |
+| SIMPLY THE BEST | [1146631](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1146631) | – | 1,928 | On the fleet list; IMO from VesselFinder; no Wikidata item |
 | JIN YU FU TONG | [1150046](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1150046) | – | 2,340 | On the fleet list; IACS: CCS; no Wikidata item |
 | ZHU CHENG 01 | [1152915](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1152915) | – | 2,206 | On the fleet list; IACS: RINA; no Wikidata item |
-| DING XIANG FU XING | – | – | 4,222 | On the fleet list; not in the IACS list by name |
+| DING XIANG FU XING | [1155462](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1155462) | – | 4,222 | On the fleet list; IMO from VesselFinder; no Wikidata item |
 | ZHONG KUAN OCEANGOING | – | – | 2,206 | On the fleet list; not in the IACS list by name |
 | HONG RUN YANG ZHOU | [1158658](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1158658) | – | 2,206 | On the fleet list; IACS: CCS; no Wikidata item |
 | HUA DA 618 | [1160194](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1160194) | – | 3,316 | On the fleet list; IACS: CCS; no Wikidata item |
@@ -269,9 +269,9 @@ Sources: the [CMA CGM fleet list](https://www.cmacgm-group.com/en/group/at-a-gla
 | HUA XIANG 936 | [9159153](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9159153) | – | 1,675 | On the fleet list; IACS: CCS; Wikidata [Q117019717](https://www.wikidata.org/wiki/Q117019717), no operator |
 | SHUN LONG | [9159646](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9159646) | 1998 | 1,725 | On the fleet list; IACS: Lloyd's Register; Wikidata [Q117019728](https://www.wikidata.org/wiki/Q117019728) (Diyala), no operator |
 | ELREEDY STAR | [9161182](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9161182) | 1998 | 1,300 | On the fleet list; IACS: ClassNK; Wikidata [Q117019740](https://www.wikidata.org/wiki/Q117019740), no operator |
-| KINGSTON TRADER | – | 1997 | 864 | On the fleet list; not in the IACS list by name |
+| KINGSTON TRADER | [9162679](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9162679) | 1997 | 864 | On the fleet list; IMO from VesselFinder; IACS: DNV, as Rainer D; DNV register confirms the name; Wikidata [Q56191687](https://www.wikidata.org/wiki/Q56191687) (Concordia) |
 | NICOLA | [9179567](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9179567) | 1999 | 847 | On the fleet list; IACS: KR; Wikidata [Q83646944](https://www.wikidata.org/wiki/Q83646944), no operator |
-| LUCKY BLESSING | – | 1998 | 1,510 | On the fleet list; not in the IACS list by name |
+| LUCKY BLESSING | [9182021](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9182021) | 1998 | 1,510 | On the fleet list; IMO from VesselFinder; IACS: DNV, as Star Source; DNV register confirms the name; Wikidata [Q84266162](https://www.wikidata.org/wiki/Q84266162) (Wan Hai 282) |
 | BANGKOK | [9197349](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9197349) | 1999 | 1,620 | On the fleet list; IACS: KR; Wikidata [Q117021396](https://www.wikidata.org/wiki/Q117021396), no operator |
 | PAULINE RUSS | [9198989](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9198989) | – | 303 | On the fleet list; IACS: RINA; Wikidata [Q18763104](https://www.wikidata.org/wiki/Q18763104) and [Q83570989](https://www.wikidata.org/wiki/Q83570989) (two items: merge) |
 | SEA OF LUCK | [9202481](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9202481) | 2000 | 1,644 | On the fleet list; IACS: ClassNK; Wikidata [Q117021866](https://www.wikidata.org/wiki/Q117021866), no operator |
