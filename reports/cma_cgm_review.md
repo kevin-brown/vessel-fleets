@@ -15,23 +15,14 @@
 
 | Source | Ships | Items |
 |---|---|---|
-| CMA CGM ship pages | 41 | 41 |
+| CMA CGM ship pages | 26 | 26 |
 | IMO GISIS | 21 | 21 |
 
 ## CMA CGM ship pages
 
 | Ship | IMO | Could fill | Link |
 |---|---|---|---|
-| ANL Gippsland | 9532800 | operator | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9532800/anl-gippsland) |
-| ANL Rotorua | 9670107 | operator | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9670107/anl-rotorua) |
-| ANL Wangaratta | 9334167 | operator | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334167/anl-wangaratta) |
-| ANL Wyong | 9334155 | operator | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334155/anl-wyong) |
-| APL Antwerp | 9532795 | operator | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9532795/apl-antwerp) |
-| APL Boston | 9597496 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597496/apl-boston) |
 | APL Columbus | 9597525 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597525/apl-columbus) |
-| APL Danube | 9674517 | operator | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9674517/apl-danube) |
-| APL Maytha | 1105364 | operator | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1105364/apl-maytha) |
-| APL Molly | 1105376 | operator | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1105376/apl-molly) |
 | APL New York | 9597484 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597484/apl-new-york) |
 | APL Vancouver | 9597472 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597472/apl-vancouver) |
 | BLPL Trust | 9119660 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9119660/blpl-trust) |
@@ -51,12 +42,6 @@
 | CMA CGM Puerto Antioquia | 9275050 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9275050/cma-cgm-puerto-antioquia) |
 | CMA CGM Rigoletto | 9299654 | net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9299654/cma-cgm-rigoletto) |
 | CMA CGM San Antonio | 9294173 | net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9294173/cma-cgm-san-antonio) |
-| CNC Jawa | 9963748 | operator | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9963748/cnc-jawa) |
-| CNC Jupiter | 9836672 | operator | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9836672/cnc-jupiter) |
-| CNC Padma | 9676199 | operator | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9676199/cnc-padma) |
-| CNC Pilipinas | 9404613 | operator | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9404613/cnc-pilipinas) |
-| CNC Sulawesi | 9963736 | operator | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9963736/cnc-sulawesi) |
-| CNC Venus | 9817884 | operator | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9817884/cnc-venus) |
 | Cachalot | 9212022 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9212022/cachalot) |
 | Kingston Trader | 9162679 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9162679/kingston-trader) |
 | Lodur | 9219381 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9219381/lodur) |
@@ -171,6 +156,7 @@ Sources: the [CMA CGM fleet list](https://www.cmacgm-group.com/en/group/at-a-gla
 
 | Ship | IMO | Built | TEU | What is known |
 |---|---|---|---|---|
+| ANL Rotorua | [9670107](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9670107) | 2015 | – | On the BV register under an ANL name; its item has no operator and its CMA CGM page 404s |
 | CMA CGM Lotus (newbuild) | [1093963](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1093963) | – | – | Newbuild with an item but no operator; keel laid 10 November 2026; CMA CGM page 404s |
 | CMA CGM JASMIN | [7819371](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7819371) | 1980 | – | Equasis name, Liberia flag; item has no operator; CMA CGM page 404s |
 | [CMA CGM OKAPI](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9189160/cma-cgm-okapi) | [9189160](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9189160) | 2000 | – | Equasis name, Bahamas flag; item has no operator; CMA CGM page 404s |

@@ -642,3 +642,260 @@ Q83640878|P571|+2007-10-11T00:00:00Z/11|S854|"https://marine-offshore.bureauveri
 Q83640878|P617|"321"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM PLATON (IMO 9362437), register number 09470V"|S813|+2026-12-28T00:00:00Z/11
 Q83640878|P127|Q1023867|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM PLATON (IMO 9362437), register number 09470V"|S813|+2026-12-28T00:00:00Z/11
 Q83640878|P1448|en:"CMA CGM Platon"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM PLATON (IMO 9362437), register number 09470V"|S813|+2026-12-28T00:00:00Z/11
+Q83489424|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334167/anl-wangaratta"|S1476|en:"CMA CGM Group fleet: ANL WANGARATTA"|S813|+2026-12-28T00:00:00Z/11
+Q83489424|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334167/anl-wangaratta"|S1476|en:"CMA CGM Group fleet: ANL WANGARATTA"|S813|+2026-12-28T00:00:00Z/11
+Q83489424|P2317|"9HA4991"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334167/anl-wangaratta"|S1476|en:"CMA CGM Group fleet: ANL WANGARATTA"|S813|+2026-12-28T00:00:00Z/11
+Q83489424|P176|Q5210936|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334167/anl-wangaratta"|S1476|en:"CMA CGM Group fleet: ANL WANGARATTA"|S813|+2026-12-28T00:00:00Z/11
+Q83489424|P729|+2008-03-31T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334167/anl-wangaratta"|S1476|en:"CMA CGM Group fleet: ANL WANGARATTA"|S813|+2026-12-28T00:00:00Z/11
+Q83489424|P2052|20.5U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334167/anl-wangaratta"|S1476|en:"CMA CGM Group fleet: ANL WANGARATTA"|S813|+2026-12-28T00:00:00Z/11
+Q83489424|P4519|50596U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334167/anl-wangaratta"|S1476|en:"CMA CGM Group fleet: ANL WANGARATTA"|S813|+2026-12-28T00:00:00Z/11
+Q83489424|P2043|260.7U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334167/anl-wangaratta"|S1476|en:"CMA CGM Group fleet: ANL WANGARATTA"|S813|+2026-12-28T00:00:00Z/11
+Q83489424|P2261|32.25U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334167/anl-wangaratta"|S1476|en:"CMA CGM Group fleet: ANL WANGARATTA"|S813|+2026-12-28T00:00:00Z/11
+Q83489424|P2262|12.6U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334167/anl-wangaratta"|S1476|en:"CMA CGM Group fleet: ANL WANGARATTA"|S813|+2026-12-28T00:00:00Z/11
+Q83489424|P1093|39906|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334167/anl-wangaratta"|S1476|en:"CMA CGM Group fleet: ANL WANGARATTA"|S813|+2026-12-28T00:00:00Z/11
+Q83489424|P2790|24504|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334167/anl-wangaratta"|S1476|en:"CMA CGM Group fleet: ANL WANGARATTA"|S813|+2026-12-28T00:00:00Z/11
+Q83489424|P3437|Q187956|P2234|4253U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334167/anl-wangaratta"|S1476|en:"CMA CGM Group fleet: ANL WANGARATTA"|S813|+2026-12-28T00:00:00Z/11
+Q83489424|P1448|en:"ANL Wangaratta"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334167/anl-wangaratta"|S1476|en:"CMA CGM Group fleet: ANL WANGARATTA"|S813|+2026-12-28T00:00:00Z/11
+Q83489424|P571|+2008-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334167/anl-wangaratta"|S1476|en:"CMA CGM Group fleet: ANL WANGARATTA"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q83489424$47E30ADA-6D9C-43B3-96D3-97A40E64C19A
+Q105764889|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334155/anl-wyong"|S1476|en:"CMA CGM Group fleet: ANL WYONG"|S813|+2026-12-28T00:00:00Z/11
+Q105764889|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334155/anl-wyong"|S1476|en:"CMA CGM Group fleet: ANL WYONG"|S813|+2026-12-28T00:00:00Z/11
+Q105764889|P2317|"9HA5013"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334155/anl-wyong"|S1476|en:"CMA CGM Group fleet: ANL WYONG"|S813|+2026-12-28T00:00:00Z/11
+Q105764889|P176|Q5210936|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334155/anl-wyong"|S1476|en:"CMA CGM Group fleet: ANL WYONG"|S813|+2026-12-28T00:00:00Z/11
+Q105764889|P729|+2008-03-07T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334155/anl-wyong"|S1476|en:"CMA CGM Group fleet: ANL WYONG"|S813|+2026-12-28T00:00:00Z/11
+Q105764889|P2052|20.5U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334155/anl-wyong"|S1476|en:"CMA CGM Group fleet: ANL WYONG"|S813|+2026-12-28T00:00:00Z/11
+Q105764889|P4519|50647U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334155/anl-wyong"|S1476|en:"CMA CGM Group fleet: ANL WYONG"|S813|+2026-12-28T00:00:00Z/11
+Q105764889|P2043|260U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334155/anl-wyong"|S1476|en:"CMA CGM Group fleet: ANL WYONG"|S813|+2026-12-28T00:00:00Z/11
+Q105764889|P2261|32.25U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334155/anl-wyong"|S1476|en:"CMA CGM Group fleet: ANL WYONG"|S813|+2026-12-28T00:00:00Z/11
+Q105764889|P2262|12.6U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334155/anl-wyong"|S1476|en:"CMA CGM Group fleet: ANL WYONG"|S813|+2026-12-28T00:00:00Z/11
+Q105764889|P1093|39906|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334155/anl-wyong"|S1476|en:"CMA CGM Group fleet: ANL WYONG"|S813|+2026-12-28T00:00:00Z/11
+Q105764889|P2790|24504|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334155/anl-wyong"|S1476|en:"CMA CGM Group fleet: ANL WYONG"|S813|+2026-12-28T00:00:00Z/11
+Q105764889|P3437|Q187956|P2234|4253U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334155/anl-wyong"|S1476|en:"CMA CGM Group fleet: ANL WYONG"|S813|+2026-12-28T00:00:00Z/11
+Q105764889|P1448|en:"ANL Wyong"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334155/anl-wyong"|S1476|en:"CMA CGM Group fleet: ANL WYONG"|S813|+2026-12-28T00:00:00Z/11
+Q105764889|P571|+2008-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334155/anl-wyong"|S1476|en:"CMA CGM Group fleet: ANL WYONG"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q105764889$9219EEDD-DACC-4634-A66C-B80005697AC5
+Q101921189|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9674517/apl-danube"|S1476|en:"CMA CGM Group fleet: APL DANUBE"|S813|+2026-12-28T00:00:00Z/11
+Q101921189|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9674517/apl-danube"|S1476|en:"CMA CGM Group fleet: APL DANUBE"|S813|+2026-12-28T00:00:00Z/11
+Q101921189|P2317|"9HA3553"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9674517/apl-danube"|S1476|en:"CMA CGM Group fleet: APL DANUBE"|S813|+2026-12-28T00:00:00Z/11
+Q101921189|P176|Q5210936|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9674517/apl-danube"|S1476|en:"CMA CGM Group fleet: APL DANUBE"|S813|+2026-12-28T00:00:00Z/11
+Q101921189|P729|+2014-06-25T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9674517/apl-danube"|S1476|en:"CMA CGM Group fleet: APL DANUBE"|S813|+2026-12-28T00:00:00Z/11
+Q101921189|P2052|22U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9674517/apl-danube"|S1476|en:"CMA CGM Group fleet: APL DANUBE"|S813|+2026-12-28T00:00:00Z/11
+Q101921189|P4519|116749U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9674517/apl-danube"|S1476|en:"CMA CGM Group fleet: APL DANUBE"|S813|+2026-12-28T00:00:00Z/11
+Q101921189|P2043|299.95U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9674517/apl-danube"|S1476|en:"CMA CGM Group fleet: APL DANUBE"|S813|+2026-12-28T00:00:00Z/11
+Q101921189|P2261|48.2U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9674517/apl-danube"|S1476|en:"CMA CGM Group fleet: APL DANUBE"|S813|+2026-12-28T00:00:00Z/11
+Q101921189|P2262|15.24U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9674517/apl-danube"|S1476|en:"CMA CGM Group fleet: APL DANUBE"|S813|+2026-12-28T00:00:00Z/11
+Q101921189|P1093|96253|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9674517/apl-danube"|S1476|en:"CMA CGM Group fleet: APL DANUBE"|S813|+2026-12-28T00:00:00Z/11
+Q101921189|P2790|39892|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9674517/apl-danube"|S1476|en:"CMA CGM Group fleet: APL DANUBE"|S813|+2026-12-28T00:00:00Z/11
+Q101921189|P3437|Q187956|P2234|9365U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9674517/apl-danube"|S1476|en:"CMA CGM Group fleet: APL DANUBE"|S813|+2026-12-28T00:00:00Z/11
+Q101921189|P1448|en:"APL Danube"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9674517/apl-danube"|S1476|en:"CMA CGM Group fleet: APL DANUBE"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q101921189$0ae9ae69-4982-6c46-6de0-1d396fcab542
+Q117046834|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597496/apl-boston"|S1476|en:"CMA CGM Group fleet: APL BOSTON"|S813|+2026-12-28T00:00:00Z/11
+Q117046834|P8047|Q334|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597496/apl-boston"|S1476|en:"CMA CGM Group fleet: APL BOSTON"|S813|+2026-12-28T00:00:00Z/11
+Q117046834|P2317|"9V9917"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597496/apl-boston"|S1476|en:"CMA CGM Group fleet: APL BOSTON"|S813|+2026-12-28T00:00:00Z/11
+Q117046834|P176|Q321772|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597496/apl-boston"|S1476|en:"CMA CGM Group fleet: APL BOSTON"|S813|+2026-12-28T00:00:00Z/11
+Q117046834|P729|+2013-06-24T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597496/apl-boston"|S1476|en:"CMA CGM Group fleet: APL BOSTON"|S813|+2026-12-28T00:00:00Z/11
+Q117046834|P2052|21.3U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597496/apl-boston"|S1476|en:"CMA CGM Group fleet: APL BOSTON"|S813|+2026-12-28T00:00:00Z/11
+Q117046834|P4519|117252U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597496/apl-boston"|S1476|en:"CMA CGM Group fleet: APL BOSTON"|S813|+2026-12-28T00:00:00Z/11
+Q117046834|P2043|328.2U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597496/apl-boston"|S1476|en:"CMA CGM Group fleet: APL BOSTON"|S813|+2026-12-28T00:00:00Z/11
+Q117046834|P2261|45.2U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597496/apl-boston"|S1476|en:"CMA CGM Group fleet: APL BOSTON"|S813|+2026-12-28T00:00:00Z/11
+Q117046834|P2262|15.17U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597496/apl-boston"|S1476|en:"CMA CGM Group fleet: APL BOSTON"|S813|+2026-12-28T00:00:00Z/11
+Q117046834|P1093|109699|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597496/apl-boston"|S1476|en:"CMA CGM Group fleet: APL BOSTON"|S813|+2026-12-28T00:00:00Z/11
+Q117046834|P2790|64695|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597496/apl-boston"|S1476|en:"CMA CGM Group fleet: APL BOSTON"|S813|+2026-12-28T00:00:00Z/11
+Q117046834|P3437|Q187956|P2234|9326U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597496/apl-boston"|S1476|en:"CMA CGM Group fleet: APL BOSTON"|S813|+2026-12-28T00:00:00Z/11
+Q117046834|P1448|en:"APL Boston"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597496/apl-boston"|S1476|en:"CMA CGM Group fleet: APL BOSTON"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q117046834$69728BCC-597A-4FC5-8EF7-D5F871580274
+Q104379565|P137|Q143172355|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9836672/cnc-jupiter"|S1476|en:"CMA CGM Group fleet: CNC JUPITER"|S813|+2026-12-28T00:00:00Z/11
+Q104379565|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9836672/cnc-jupiter"|S1476|en:"CMA CGM Group fleet: CNC JUPITER"|S813|+2026-12-28T00:00:00Z/11
+Q104379565|P2317|"9HA5265"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9836672/cnc-jupiter"|S1476|en:"CMA CGM Group fleet: CNC JUPITER"|S813|+2026-12-28T00:00:00Z/11
+Q104379565|P176|Q134730110|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9836672/cnc-jupiter"|S1476|en:"CMA CGM Group fleet: CNC JUPITER"|S813|+2026-12-28T00:00:00Z/11
+Q104379565|P729|+2020-08-17T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9836672/cnc-jupiter"|S1476|en:"CMA CGM Group fleet: CNC JUPITER"|S813|+2026-12-28T00:00:00Z/11
+Q104379565|P2052|19U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9836672/cnc-jupiter"|S1476|en:"CMA CGM Group fleet: CNC JUPITER"|S813|+2026-12-28T00:00:00Z/11
+Q104379565|P4519|22081U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9836672/cnc-jupiter"|S1476|en:"CMA CGM Group fleet: CNC JUPITER"|S813|+2026-12-28T00:00:00Z/11
+Q104379565|P2043|172U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9836672/cnc-jupiter"|S1476|en:"CMA CGM Group fleet: CNC JUPITER"|S813|+2026-12-28T00:00:00Z/11
+Q104379565|P2261|28.4U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9836672/cnc-jupiter"|S1476|en:"CMA CGM Group fleet: CNC JUPITER"|S813|+2026-12-28T00:00:00Z/11
+Q104379565|P2262|9.5U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9836672/cnc-jupiter"|S1476|en:"CMA CGM Group fleet: CNC JUPITER"|S813|+2026-12-28T00:00:00Z/11
+Q104379565|P1093|18652|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9836672/cnc-jupiter"|S1476|en:"CMA CGM Group fleet: CNC JUPITER"|S813|+2026-12-28T00:00:00Z/11
+Q104379565|P2790|7174|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9836672/cnc-jupiter"|S1476|en:"CMA CGM Group fleet: CNC JUPITER"|S813|+2026-12-28T00:00:00Z/11
+Q104379565|P3437|Q187956|P2234|1952U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9836672/cnc-jupiter"|S1476|en:"CMA CGM Group fleet: CNC JUPITER"|S813|+2026-12-28T00:00:00Z/11
+Q104379565|P1448|en:"CNC Jupiter"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9836672/cnc-jupiter"|S1476|en:"CMA CGM Group fleet: CNC JUPITER"|S813|+2026-12-28T00:00:00Z/11
+Q104379565|P571|+2020-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9836672/cnc-jupiter"|S1476|en:"CMA CGM Group fleet: CNC JUPITER"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q104379565$3EE8B54B-DD27-45D8-8EFC-5068BD857C79
+Q84263913|P137|Q143172355|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9676199/cnc-padma"|S1476|en:"CMA CGM Group fleet: CNC PADMA"|S813|+2026-12-28T00:00:00Z/11
+Q84263913|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9676199/cnc-padma"|S1476|en:"CMA CGM Group fleet: CNC PADMA"|S813|+2026-12-28T00:00:00Z/11
+Q84263913|P2317|"9HA6266"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9676199/cnc-padma"|S1476|en:"CMA CGM Group fleet: CNC PADMA"|S813|+2026-12-28T00:00:00Z/11
+Q84263913|P176|Q8637936|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9676199/cnc-padma"|S1476|en:"CMA CGM Group fleet: CNC PADMA"|S813|+2026-12-28T00:00:00Z/11
+Q84263913|P729|+2015-01-20T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9676199/cnc-padma"|S1476|en:"CMA CGM Group fleet: CNC PADMA"|S813|+2026-12-28T00:00:00Z/11
+Q84263913|P2052|18.5U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9676199/cnc-padma"|S1476|en:"CMA CGM Group fleet: CNC PADMA"|S813|+2026-12-28T00:00:00Z/11
+Q84263913|P4519|25310U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9676199/cnc-padma"|S1476|en:"CMA CGM Group fleet: CNC PADMA"|S813|+2026-12-28T00:00:00Z/11
+Q84263913|P2043|184.99U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9676199/cnc-padma"|S1476|en:"CMA CGM Group fleet: CNC PADMA"|S813|+2026-12-28T00:00:00Z/11
+Q84263913|P2261|30U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9676199/cnc-padma"|S1476|en:"CMA CGM Group fleet: CNC PADMA"|S813|+2026-12-28T00:00:00Z/11
+Q84263913|P2262|9.5U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9676199/cnc-padma"|S1476|en:"CMA CGM Group fleet: CNC PADMA"|S813|+2026-12-28T00:00:00Z/11
+Q84263913|P1093|25165|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9676199/cnc-padma"|S1476|en:"CMA CGM Group fleet: CNC PADMA"|S813|+2026-12-28T00:00:00Z/11
+Q84263913|P2790|8016|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9676199/cnc-padma"|S1476|en:"CMA CGM Group fleet: CNC PADMA"|S813|+2026-12-28T00:00:00Z/11
+Q84263913|P3437|Q187956|P2234|2202U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9676199/cnc-padma"|S1476|en:"CMA CGM Group fleet: CNC PADMA"|S813|+2026-12-28T00:00:00Z/11
+Q84263913|P1448|en:"CNC Padma"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9676199/cnc-padma"|S1476|en:"CMA CGM Group fleet: CNC PADMA"|S813|+2026-12-28T00:00:00Z/11
+Q84263913|P571|+2015-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9676199/cnc-padma"|S1476|en:"CMA CGM Group fleet: CNC PADMA"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q84263913$1A765F09-D6BC-4DB3-B6F9-68C9E0FC0DE0
+Q85982408|P137|Q143172355|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9404613/cnc-pilipinas"|S1476|en:"CMA CGM Group fleet: CNC PILIPINAS"|S813|+2026-12-28T00:00:00Z/11
+Q85982408|P8047|Q928|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9404613/cnc-pilipinas"|S1476|en:"CMA CGM Group fleet: CNC PILIPINAS"|S813|+2026-12-28T00:00:00Z/11
+Q85982408|P2317|"4DJO-8"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9404613/cnc-pilipinas"|S1476|en:"CMA CGM Group fleet: CNC PILIPINAS"|S813|+2026-12-28T00:00:00Z/11
+Q85982408|P176|Q124420670|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9404613/cnc-pilipinas"|S1476|en:"CMA CGM Group fleet: CNC PILIPINAS"|S813|+2026-12-28T00:00:00Z/11
+Q85982408|P729|+2009-02-18T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9404613/cnc-pilipinas"|S1476|en:"CMA CGM Group fleet: CNC PILIPINAS"|S813|+2026-12-28T00:00:00Z/11
+Q85982408|P2052|18.04U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9404613/cnc-pilipinas"|S1476|en:"CMA CGM Group fleet: CNC PILIPINAS"|S813|+2026-12-28T00:00:00Z/11
+Q85982408|P4519|12480U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9404613/cnc-pilipinas"|S1476|en:"CMA CGM Group fleet: CNC PILIPINAS"|S813|+2026-12-28T00:00:00Z/11
+Q85982408|P2043|142.7U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9404613/cnc-pilipinas"|S1476|en:"CMA CGM Group fleet: CNC PILIPINAS"|S813|+2026-12-28T00:00:00Z/11
+Q85982408|P2261|22.6U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9404613/cnc-pilipinas"|S1476|en:"CMA CGM Group fleet: CNC PILIPINAS"|S813|+2026-12-28T00:00:00Z/11
+Q85982408|P2262|8.2U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9404613/cnc-pilipinas"|S1476|en:"CMA CGM Group fleet: CNC PILIPINAS"|S813|+2026-12-28T00:00:00Z/11
+Q85982408|P1093|9684|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9404613/cnc-pilipinas"|S1476|en:"CMA CGM Group fleet: CNC PILIPINAS"|S813|+2026-12-28T00:00:00Z/11
+Q85982408|P2790|4716|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9404613/cnc-pilipinas"|S1476|en:"CMA CGM Group fleet: CNC PILIPINAS"|S813|+2026-12-28T00:00:00Z/11
+Q85982408|P3437|Q187956|P2234|1037U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9404613/cnc-pilipinas"|S1476|en:"CMA CGM Group fleet: CNC PILIPINAS"|S813|+2026-12-28T00:00:00Z/11
+Q85982408|P1448|en:"CNC Pilipinas"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9404613/cnc-pilipinas"|S1476|en:"CMA CGM Group fleet: CNC PILIPINAS"|S813|+2026-12-28T00:00:00Z/11
+Q85982408|P571|+2009-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9404613/cnc-pilipinas"|S1476|en:"CMA CGM Group fleet: CNC PILIPINAS"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q85982408$E4E7D213-F77C-436A-880C-174F2C0E1331
+Q84259689|P137|Q143172355|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9817884/cnc-venus"|S1476|en:"CMA CGM Group fleet: CNC VENUS"|S813|+2026-12-28T00:00:00Z/11
+Q84259689|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9817884/cnc-venus"|S1476|en:"CMA CGM Group fleet: CNC VENUS"|S813|+2026-12-28T00:00:00Z/11
+Q84259689|P2317|"9HA4890"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9817884/cnc-venus"|S1476|en:"CMA CGM Group fleet: CNC VENUS"|S813|+2026-12-28T00:00:00Z/11
+Q84259689|P176|Q107072485|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9817884/cnc-venus"|S1476|en:"CMA CGM Group fleet: CNC VENUS"|S813|+2026-12-28T00:00:00Z/11
+Q84259689|P729|+2018-09-19T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9817884/cnc-venus"|S1476|en:"CMA CGM Group fleet: CNC VENUS"|S813|+2026-12-28T00:00:00Z/11
+Q84259689|P2052|18.5U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9817884/cnc-venus"|S1476|en:"CMA CGM Group fleet: CNC VENUS"|S813|+2026-12-28T00:00:00Z/11
+Q84259689|P4519|23439U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9817884/cnc-venus"|S1476|en:"CMA CGM Group fleet: CNC VENUS"|S813|+2026-12-28T00:00:00Z/11
+Q84259689|P2043|172U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9817884/cnc-venus"|S1476|en:"CMA CGM Group fleet: CNC VENUS"|S813|+2026-12-28T00:00:00Z/11
+Q84259689|P2261|28.4U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9817884/cnc-venus"|S1476|en:"CMA CGM Group fleet: CNC VENUS"|S813|+2026-12-28T00:00:00Z/11
+Q84259689|P2262|9.5U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9817884/cnc-venus"|S1476|en:"CMA CGM Group fleet: CNC VENUS"|S813|+2026-12-28T00:00:00Z/11
+Q84259689|P1093|19035|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9817884/cnc-venus"|S1476|en:"CMA CGM Group fleet: CNC VENUS"|S813|+2026-12-28T00:00:00Z/11
+Q84259689|P2790|8159|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9817884/cnc-venus"|S1476|en:"CMA CGM Group fleet: CNC VENUS"|S813|+2026-12-28T00:00:00Z/11
+Q84259689|P3437|Q187956|P2234|1774U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9817884/cnc-venus"|S1476|en:"CMA CGM Group fleet: CNC VENUS"|S813|+2026-12-28T00:00:00Z/11
+Q84259689|P1448|en:"CNC Venus"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9817884/cnc-venus"|S1476|en:"CMA CGM Group fleet: CNC VENUS"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q84259689$1EA40D74-03BA-4828-8838-6E17787E100D
+-STATEMENT|Q84259689$7BEB68AE-6457-4549-965F-1570FF318FAE
+CREATE
+LAST|Len|"ANL Gippsland"
+LAST|Lmul|"ANL Gippsland"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL GIPPSLAND (IMO 9532800), register number 49866E"|S813|+2026-12-28T00:00:00Z/11
+LAST|P458|"9532800"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL GIPPSLAND (IMO 9532800), register number 49866E"|S813|+2026-12-28T00:00:00Z/11
+LAST|P8047|Q233|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL GIPPSLAND (IMO 9532800), register number 49866E"|S813|+2026-12-28T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL GIPPSLAND (IMO 9532800), register number 49866E"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2317|"9HA6241"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL GIPPSLAND (IMO 9532800), register number 49866E"|S813|+2026-12-28T00:00:00Z/11
+LAST|P1093|87865|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL GIPPSLAND (IMO 9532800), register number 49866E"|S813|+2026-12-28T00:00:00Z/11
+LAST|P4519|90799U191118|P1013|Q1332978|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL GIPPSLAND (IMO 9532800), register number 49866E"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2043|320.37U11573|P1013|Q2358152|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL GIPPSLAND (IMO 9532800), register number 49866E"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2261|46U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL GIPPSLAND (IMO 9532800), register number 49866E"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2262|13.02U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL GIPPSLAND (IMO 9532800), register number 49866E"|S813|+2026-12-28T00:00:00Z/11
+LAST|P176|Q8207464|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL GIPPSLAND (IMO 9532800), register number 49866E"|S813|+2026-12-28T00:00:00Z/11
+LAST|P127|Q1023867|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL GIPPSLAND (IMO 9532800), register number 49866E"|S813|+2026-12-28T00:00:00Z/11
+LAST|P1448|en:"ANL Gippsland"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL GIPPSLAND (IMO 9532800), register number 49866E"|S813|+2026-12-28T00:00:00Z/11
+LAST|P137|Q143172073|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9532800/anl-gippsland"|S1476|en:"CMA CGM Group fleet: ANL GIPPSLAND"|S813|+2026-12-28T00:00:00Z/11
+LAST|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9532800/anl-gippsland"|S1476|en:"CMA CGM Group fleet: ANL GIPPSLAND"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2317|"9HA6241"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9532800/anl-gippsland"|S1476|en:"CMA CGM Group fleet: ANL GIPPSLAND"|S813|+2026-12-28T00:00:00Z/11
+LAST|P176|Q8207464|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9532800/anl-gippsland"|S1476|en:"CMA CGM Group fleet: ANL GIPPSLAND"|S813|+2026-12-28T00:00:00Z/11
+LAST|P729|+2013-02-04T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9532800/anl-gippsland"|S1476|en:"CMA CGM Group fleet: ANL GIPPSLAND"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2052|26.25U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9532800/anl-gippsland"|S1476|en:"CMA CGM Group fleet: ANL GIPPSLAND"|S813|+2026-12-28T00:00:00Z/11
+LAST|P4519|90799U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9532800/anl-gippsland"|S1476|en:"CMA CGM Group fleet: ANL GIPPSLAND"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2043|320.37U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9532800/anl-gippsland"|S1476|en:"CMA CGM Group fleet: ANL GIPPSLAND"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2261|46U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9532800/anl-gippsland"|S1476|en:"CMA CGM Group fleet: ANL GIPPSLAND"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2262|14.5U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9532800/anl-gippsland"|S1476|en:"CMA CGM Group fleet: ANL GIPPSLAND"|S813|+2026-12-28T00:00:00Z/11
+LAST|P1093|87865|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9532800/anl-gippsland"|S1476|en:"CMA CGM Group fleet: ANL GIPPSLAND"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2790|41063|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9532800/anl-gippsland"|S1476|en:"CMA CGM Group fleet: ANL GIPPSLAND"|S813|+2026-12-28T00:00:00Z/11
+LAST|P3437|Q187956|P2234|8102U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9532800/anl-gippsland"|S1476|en:"CMA CGM Group fleet: ANL GIPPSLAND"|S813|+2026-12-28T00:00:00Z/11
+LAST|P1448|en:"ANL Gippsland"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9532800/anl-gippsland"|S1476|en:"CMA CGM Group fleet: ANL GIPPSLAND"|S813|+2026-12-28T00:00:00Z/11
+LAST|P571|+2013-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9532800/anl-gippsland"|S1476|en:"CMA CGM Group fleet: ANL GIPPSLAND"|S813|+2026-12-28T00:00:00Z/11
+CREATE
+LAST|Len|"APL Antwerp"
+LAST|Lmul|"APL Antwerp"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: APL ANTWERP (IMO 9532795), register number 50096E"|S813|+2026-12-28T00:00:00Z/11
+LAST|P458|"9532795"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: APL ANTWERP (IMO 9532795), register number 50096E"|S813|+2026-12-28T00:00:00Z/11
+LAST|P8047|Q233|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: APL ANTWERP (IMO 9532795), register number 50096E"|S813|+2026-12-28T00:00:00Z/11
+LAST|P532|Q23800|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: APL ANTWERP (IMO 9532795), register number 50096E"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2317|"9HA4736"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: APL ANTWERP (IMO 9532795), register number 50096E"|S813|+2026-12-28T00:00:00Z/11
+LAST|P1093|87865|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: APL ANTWERP (IMO 9532795), register number 50096E"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2790|41063|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: APL ANTWERP (IMO 9532795), register number 50096E"|S813|+2026-12-28T00:00:00Z/11
+LAST|P4519|90647U191118|P1013|Q1332978|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: APL ANTWERP (IMO 9532795), register number 50096E"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2043|320.37U11573|P1013|Q2358152|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: APL ANTWERP (IMO 9532795), register number 50096E"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2261|46U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: APL ANTWERP (IMO 9532795), register number 50096E"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2262|14.52U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: APL ANTWERP (IMO 9532795), register number 50096E"|S813|+2026-12-28T00:00:00Z/11
+LAST|P176|Q11484094|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: APL ANTWERP (IMO 9532795), register number 50096E"|S813|+2026-12-28T00:00:00Z/11
+LAST|P617|"2387"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: APL ANTWERP (IMO 9532795), register number 50096E"|S813|+2026-12-28T00:00:00Z/11
+LAST|P127|Q1023867|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: APL ANTWERP (IMO 9532795), register number 50096E"|S813|+2026-12-28T00:00:00Z/11
+LAST|P1448|en:"APL Antwerp"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: APL ANTWERP (IMO 9532795), register number 50096E"|S813|+2026-12-28T00:00:00Z/11
+LAST|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9532795/apl-antwerp"|S1476|en:"CMA CGM Group fleet: APL ANTWERP"|S813|+2026-12-28T00:00:00Z/11
+LAST|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9532795/apl-antwerp"|S1476|en:"CMA CGM Group fleet: APL ANTWERP"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2317|"9HA4736"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9532795/apl-antwerp"|S1476|en:"CMA CGM Group fleet: APL ANTWERP"|S813|+2026-12-28T00:00:00Z/11
+LAST|P176|Q8207464|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9532795/apl-antwerp"|S1476|en:"CMA CGM Group fleet: APL ANTWERP"|S813|+2026-12-28T00:00:00Z/11
+LAST|P729|+2013-05-17T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9532795/apl-antwerp"|S1476|en:"CMA CGM Group fleet: APL ANTWERP"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2052|26.25U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9532795/apl-antwerp"|S1476|en:"CMA CGM Group fleet: APL ANTWERP"|S813|+2026-12-28T00:00:00Z/11
+LAST|P4519|90647U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9532795/apl-antwerp"|S1476|en:"CMA CGM Group fleet: APL ANTWERP"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2043|320.37U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9532795/apl-antwerp"|S1476|en:"CMA CGM Group fleet: APL ANTWERP"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2261|46U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9532795/apl-antwerp"|S1476|en:"CMA CGM Group fleet: APL ANTWERP"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2262|14.5U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9532795/apl-antwerp"|S1476|en:"CMA CGM Group fleet: APL ANTWERP"|S813|+2026-12-28T00:00:00Z/11
+LAST|P1093|87865|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9532795/apl-antwerp"|S1476|en:"CMA CGM Group fleet: APL ANTWERP"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2790|41063|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9532795/apl-antwerp"|S1476|en:"CMA CGM Group fleet: APL ANTWERP"|S813|+2026-12-28T00:00:00Z/11
+LAST|P3437|Q187956|P2234|8102U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9532795/apl-antwerp"|S1476|en:"CMA CGM Group fleet: APL ANTWERP"|S813|+2026-12-28T00:00:00Z/11
+LAST|P1448|en:"APL Antwerp"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9532795/apl-antwerp"|S1476|en:"CMA CGM Group fleet: APL ANTWERP"|S813|+2026-12-28T00:00:00Z/11
+LAST|P571|+2013-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9532795/apl-antwerp"|S1476|en:"CMA CGM Group fleet: APL ANTWERP"|S813|+2026-12-28T00:00:00Z/11
+CREATE
+LAST|Len|"CNC Jawa"
+LAST|Lmul|"CNC Jawa"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC JAWA (IMO 9963748), register number 30524F"|S813|+2026-12-28T00:00:00Z/11
+LAST|P458|"9963748"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC JAWA (IMO 9963748), register number 30524F"|S813|+2026-12-28T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC JAWA (IMO 9963748), register number 30524F"|S813|+2026-12-28T00:00:00Z/11
+LAST|P532|Q334|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC JAWA (IMO 9963748), register number 30524F"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2317|"9V8571"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC JAWA (IMO 9963748), register number 30524F"|S813|+2026-12-28T00:00:00Z/11
+LAST|P1093|18680|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC JAWA (IMO 9963748), register number 30524F"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2790|8037|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC JAWA (IMO 9963748), register number 30524F"|S813|+2026-12-28T00:00:00Z/11
+LAST|P4519|24445U191118|P1013|Q1332978|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC JAWA (IMO 9963748), register number 30524F"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2043|172U11573|P1013|Q2358152|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC JAWA (IMO 9963748), register number 30524F"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2261|28.4U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC JAWA (IMO 9963748), register number 30524F"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2262|9.7U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC JAWA (IMO 9963748), register number 30524F"|S813|+2026-12-28T00:00:00Z/11
+LAST|P176|Q124418673|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC JAWA (IMO 9963748), register number 30524F"|S813|+2026-12-28T00:00:00Z/11
+LAST|P571|+2023-10-16T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC JAWA (IMO 9963748), register number 30524F"|S813|+2026-12-28T00:00:00Z/11
+LAST|P617|"HCY-281"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC JAWA (IMO 9963748), register number 30524F"|S813|+2026-12-28T00:00:00Z/11
+LAST|P1448|en:"CNC Jawa"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC JAWA (IMO 9963748), register number 30524F"|S813|+2026-12-28T00:00:00Z/11
+LAST|P137|Q143172073|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9963748/cnc-jawa"|S1476|en:"CMA CGM Group fleet: CNC JAWA"|S813|+2026-12-28T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9963748/cnc-jawa"|S1476|en:"CMA CGM Group fleet: CNC JAWA"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2317|"9V8571"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9963748/cnc-jawa"|S1476|en:"CMA CGM Group fleet: CNC JAWA"|S813|+2026-12-28T00:00:00Z/11
+LAST|P176|Q124418673|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9963748/cnc-jawa"|S1476|en:"CMA CGM Group fleet: CNC JAWA"|S813|+2026-12-28T00:00:00Z/11
+LAST|P729|+2023-10-17T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9963748/cnc-jawa"|S1476|en:"CMA CGM Group fleet: CNC JAWA"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2052|18.5U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9963748/cnc-jawa"|S1476|en:"CMA CGM Group fleet: CNC JAWA"|S813|+2026-12-28T00:00:00Z/11
+LAST|P4519|24445U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9963748/cnc-jawa"|S1476|en:"CMA CGM Group fleet: CNC JAWA"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2043|171.9U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9963748/cnc-jawa"|S1476|en:"CMA CGM Group fleet: CNC JAWA"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2261|28.4U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9963748/cnc-jawa"|S1476|en:"CMA CGM Group fleet: CNC JAWA"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2262|9.7U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9963748/cnc-jawa"|S1476|en:"CMA CGM Group fleet: CNC JAWA"|S813|+2026-12-28T00:00:00Z/11
+LAST|P1093|18680|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9963748/cnc-jawa"|S1476|en:"CMA CGM Group fleet: CNC JAWA"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2790|8037|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9963748/cnc-jawa"|S1476|en:"CMA CGM Group fleet: CNC JAWA"|S813|+2026-12-28T00:00:00Z/11
+LAST|P3437|Q187956|P2234|1781U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9963748/cnc-jawa"|S1476|en:"CMA CGM Group fleet: CNC JAWA"|S813|+2026-12-28T00:00:00Z/11
+LAST|P1448|en:"CNC Jawa"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9963748/cnc-jawa"|S1476|en:"CMA CGM Group fleet: CNC JAWA"|S813|+2026-12-28T00:00:00Z/11
+CREATE
+LAST|Len|"CNC Sulawesi"
+LAST|Lmul|"CNC Sulawesi"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC SULAWESI (IMO 9963736), register number 43837B"|S813|+2026-12-28T00:00:00Z/11
+LAST|P458|"9963736"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC SULAWESI (IMO 9963736), register number 43837B"|S813|+2026-12-28T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC SULAWESI (IMO 9963736), register number 43837B"|S813|+2026-12-28T00:00:00Z/11
+LAST|P532|Q334|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC SULAWESI (IMO 9963736), register number 43837B"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2317|"9V8572"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC SULAWESI (IMO 9963736), register number 43837B"|S813|+2026-12-28T00:00:00Z/11
+LAST|P1093|18724|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC SULAWESI (IMO 9963736), register number 43837B"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2790|8080|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC SULAWESI (IMO 9963736), register number 43837B"|S813|+2026-12-28T00:00:00Z/11
+LAST|P4519|24506U191118|P1013|Q1332978|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC SULAWESI (IMO 9963736), register number 43837B"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2043|172U11573|P1013|Q2358152|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC SULAWESI (IMO 9963736), register number 43837B"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2261|28.4U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC SULAWESI (IMO 9963736), register number 43837B"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2262|9.7U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC SULAWESI (IMO 9963736), register number 43837B"|S813|+2026-12-28T00:00:00Z/11
+LAST|P176|Q124418673|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC SULAWESI (IMO 9963736), register number 43837B"|S813|+2026-12-28T00:00:00Z/11
+LAST|P617|"HCY-208"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC SULAWESI (IMO 9963736), register number 43837B"|S813|+2026-12-28T00:00:00Z/11
+LAST|P1448|en:"CNC Sulawesi"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC SULAWESI (IMO 9963736), register number 43837B"|S813|+2026-12-28T00:00:00Z/11
+LAST|P137|Q143172355|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9963736/cnc-sulawesi"|S1476|en:"CMA CGM Group fleet: CNC SULAWESI"|S813|+2026-12-28T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9963736/cnc-sulawesi"|S1476|en:"CMA CGM Group fleet: CNC SULAWESI"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2317|"9V8572"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9963736/cnc-sulawesi"|S1476|en:"CMA CGM Group fleet: CNC SULAWESI"|S813|+2026-12-28T00:00:00Z/11
+LAST|P176|Q124418673|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9963736/cnc-sulawesi"|S1476|en:"CMA CGM Group fleet: CNC SULAWESI"|S813|+2026-12-28T00:00:00Z/11
+LAST|P729|+2023-01-18T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9963736/cnc-sulawesi"|S1476|en:"CMA CGM Group fleet: CNC SULAWESI"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2052|18.5U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9963736/cnc-sulawesi"|S1476|en:"CMA CGM Group fleet: CNC SULAWESI"|S813|+2026-12-28T00:00:00Z/11
+LAST|P4519|24506U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9963736/cnc-sulawesi"|S1476|en:"CMA CGM Group fleet: CNC SULAWESI"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2043|171.9U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9963736/cnc-sulawesi"|S1476|en:"CMA CGM Group fleet: CNC SULAWESI"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2261|28.4U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9963736/cnc-sulawesi"|S1476|en:"CMA CGM Group fleet: CNC SULAWESI"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2262|9.7U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9963736/cnc-sulawesi"|S1476|en:"CMA CGM Group fleet: CNC SULAWESI"|S813|+2026-12-28T00:00:00Z/11
+LAST|P1093|18724|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9963736/cnc-sulawesi"|S1476|en:"CMA CGM Group fleet: CNC SULAWESI"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2790|8080|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9963736/cnc-sulawesi"|S1476|en:"CMA CGM Group fleet: CNC SULAWESI"|S813|+2026-12-28T00:00:00Z/11
+LAST|P3437|Q187956|P2234|1781U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9963736/cnc-sulawesi"|S1476|en:"CMA CGM Group fleet: CNC SULAWESI"|S813|+2026-12-28T00:00:00Z/11
+LAST|P1448|en:"CNC Sulawesi"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9963736/cnc-sulawesi"|S1476|en:"CMA CGM Group fleet: CNC SULAWESI"|S813|+2026-12-28T00:00:00Z/11
