@@ -135,7 +135,7 @@ def from_token(token):
         return ("string", m[1])
     if m := re.fullmatch(r'([a-z-]+):"(.*)"', token):
         return ("mono", m[1], m[2])
-    if m := re.fullmatch(r"(\+\d{4}-\d\d-\d\d)T00:00:00Z/(9|10|11)", token):
+    if m := re.fullmatch(r"(\+\d{4}-\d\d-\d\d)T00:00:00Z/(8|9|10|11)", token):
         return ("time", m[1], int(m[2]))
     if m := re.fullmatch(r"([+-]?\d+(?:\.\d+)?)(?:U(\d+))?", token):
         return ("quantity", float(m[1]), f"Q{m[2]}" if m[2] else "1")
@@ -225,6 +225,8 @@ def date_text(found):
     day, precision = found[0]
     if not day:
         return "?"
+    if precision == 8:
+        return f"{day[1:5]}s"
     return day[1:{9: 5, 10: 8}.get(precision, 11)]
 
 

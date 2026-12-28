@@ -78,7 +78,7 @@ Fields are separated by `|`.
 | `Q1\|Den\|"Swedish ferry"` | Sets a description |
 | `CREATE` then `LAST\|…` | Creates an item and fills it |
 
-Values: items `Q34`; text `"9375654"`; official names `en:"Viking XPRS"`; unknown `somevalue`; quantities `182.5U11573` (metres) or a bare number; dates `+2020-00-00T00:00:00Z/9` (year), `+2020-03-00T00:00:00Z/10` (month), `+2020-03-15T00:00:00Z/11` (day).
+Values: items `Q34`; text `"9375654"`; official names `en:"Viking XPRS"`; unknown `somevalue`; quantities `182.5U11573` (metres) or a bare number; dates `+2020-00-00T00:00:00Z/8` (decade, the 2020s), `+2020-00-00T00:00:00Z/9` (year), `+2020-03-00T00:00:00Z/10` (month), `+2020-03-15T00:00:00Z/11` (day).
 
 ## Traps
 
