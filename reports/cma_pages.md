@@ -20,18 +20,27 @@ Their pages have been read; these gaps need another source.
 | [APL Islander](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9360142/apl-islander) | 9360142 | TEU |
 | [APL Oceania](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436070/apl-oceania) | 9436070 | TEU |
 | [APL Pusan](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234123/apl-pusan) | 9234123 | TEU |
+| [CMA CGM Adventure](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9951575/cma-cgm-adventure) | 9951575 | deadweight |
 | [CMA CGM Africa Three](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9451939/cma-cgm-africa-three) | 9451939 | deadweight |
 | [CMA CGM Agatha](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9763722/cma-cgm-agatha) | 9763722 | TEU, deadweight |
+| [CMA CGM Alceste](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9997036/cma-cgm-alceste) | 9997036 | deadweight |
 | [CMA CGM Alexandria](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9306483/cma-cgm-alexandria) | 9306483 | TEU, deadweight |
+| [CMA CGM Alhambra](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9961336/cma-cgm-alhambra) | 9961336 | deadweight |
 | [CMA CGM Aliaga](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9323039/cma-cgm-aliaga) | 9323039 | TEU, deadweight |
+| [CMA CGM Almaviva](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9450648/cma-cgm-almaviva) | 9450648 | deadweight |
+| [CMA CGM Amazonia](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938298/cma-cgm-amazonia) | 9938298 | deadweight |
 | [CMA CGM Ambarli](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436422/cma-cgm-ambarli) | 9436422 | TEU, deadweight |
 | [CMA CGM Andromeda](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9410727/cma-cgm-andromeda) | 9410727 | deadweight |
+| [CMA CGM Antigone](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996989/cma-cgm-antigone) | 9996989 | deadweight |
 | [CMA CGM Antoine de Saint Exupery](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9776418/cma-cgm-antoine-de-saint-exupery) | 9776418 | deadweight |
 | [CMA CGM Argentina](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839909/cma-cgm-argentina) | 9839909 | TEU |
 | [CMA CGM Arica](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9395094/cma-cgm-arica) | 9395094 | TEU |
 | [CMA CGM Aristote](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9360154/cma-cgm-aristote) | 9360154 | TEU |
 | [CMA CGM Asini](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9224518/cma-cgm-asini) | 9224518 | TEU |
+| [CMA CGM Bahia](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938248/cma-cgm-bahia) | 9938248 | deadweight |
 | [CMA CGM Balboa](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9344655/cma-cgm-balboa) | 9344655 | TEU |
+| [CMA CGM Belem](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938286/cma-cgm-belem) | 9938286 | deadweight |
+| [CMA CGM Berenice](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9997024/cma-cgm-berenice) | 9997024 | deadweight |
 | [CMA CGM Blue Whale](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9317963/cma-cgm-blue-whale) | 9317963 | deadweight |
 | [CMA CGM Caimep](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9431757/cma-cgm-caimep) | 9431757 | TEU |
 | [CMA CGM Callao](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9395068/cma-cgm-callao) | 9395068 | TEU |
@@ -78,6 +87,7 @@ Their pages have been read; these gaps need another source.
 | [CMA CGM Mendelssohn](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9449106/cma-cgm-mendelssohn) | 9449106 | TEU |
 | [CMA CGM Mississippi](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9679907/cma-cgm-mississippi) | 9679907 | TEU |
 | [CMA CGM Missouri](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9679919/cma-cgm-missouri) | 9679919 | TEU |
+| [CMA CGM Monte Cristo](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1021051/cma-cgm-monte-cristo) | 1021051 | deadweight |
 | [CMA CGM Montmartre](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839155/cma-cgm-montmartre) | 9839155 | TEU |
 | [CMA CGM Montoir](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9348443/cma-cgm-montoir) | 9348443 | TEU |
 | [CMA CGM Montreal](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9363417/cma-cgm-montreal) | 9363417 | TEU |
@@ -123,13 +133,3 @@ Their pages have been read; these gaps need another source.
 | [President Grant](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938339/president-grant) | 9938339 | deadweight |
 | [President LB Johnson](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938377/president-lb-johnson) | 9938377 | deadweight |
 | [President Monroe](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938365/president-monroe) | 9938365 | deadweight |
-| [CMA CGM Monte Cristo](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1021051/cma-cgm-monte-cristo) | 1021051 | deadweight |
-| [CMA CGM Almaviva](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9450648/cma-cgm-almaviva) | 9450648 | deadweight |
-| [CMA CGM Bahia](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938248/cma-cgm-bahia) | 9938248 | deadweight |
-| [CMA CGM Belem](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938286/cma-cgm-belem) | 9938286 | deadweight |
-| [CMA CGM Amazonia](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938298/cma-cgm-amazonia) | 9938298 | deadweight |
-| [CMA CGM Adventure](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9951575/cma-cgm-adventure) | 9951575 | deadweight |
-| [CMA CGM Alhambra](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9961336/cma-cgm-alhambra) | 9961336 | deadweight |
-| [CMA CGM Antigone](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996989/cma-cgm-antigone) | 9996989 | deadweight |
-| [CMA CGM Berenice](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9997024/cma-cgm-berenice) | 9997024 | deadweight |
-| [CMA CGM Alceste](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9997036/cma-cgm-alceste) | 9997036 | deadweight |

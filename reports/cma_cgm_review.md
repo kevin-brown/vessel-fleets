@@ -1,30 +1,30 @@
 # CMA CGM fleet: what is still missing
 
-28 December 2026, after batch 93026. CMA CGM, APL, Mercosul Line, ANL and CNC ships (418).
+28 December 2026, after batch 93056. CMA CGM, APL, Mercosul Line, ANL and CNC ships (418).
 
 | Missing | Ships | Where to look |
 |---|---|---|
-| deadweight | 190 | CMA CGM page |
+| deadweight | 64 | CMA CGM page |
 | TEU | 87 | CMA CGM page; class register |
 | yard no. | 40 | Class register; shipbuilder releases |
 | home port | 25 | Class register; EU MRV |
-| builder | 8 | CMA CGM page; class register |
+| builder | 7 | CMA CGM page; class register |
 | beam | 4 | Class register |
 
 Ships lacking only TEU or deadweight are listed in `cma_pages.md`.
-Those whose screenshots are held are in `next_quickstatements.txt`.
+Another 7 lack TEU because their pages show 0; they look like car carriers.
 
 ## Yard number, home port, builder and beam
 
 Search by IMO number. A linked name is a CMA CGM page not read yet.
 
-### Others (Equasis or GISIS by IMO number) (40)
+### Others (Equasis or GISIS by IMO number) (39)
 
 | Ship | IMO | Missing |
 |---|---|---|
 | [APL Oceania](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436070/apl-oceania) | 9436070 | beam |
 | CMA CGM Abu Dhabi | 9802499 | yard no. |
-| CMA CGM Alhambra | 9961336 | home port |
+| [CMA CGM Alhambra](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9961336/cma-cgm-alhambra) | 9961336 | home port |
 | [CMA CGM Argentina](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839909/cma-cgm-argentina) | 9839909 | beam |
 | [CMA CGM Aristote](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9360154/cma-cgm-aristote) | 9360154 | yard no. |
 | CMA CGM Arkansas | 9722651 | yard no. |
@@ -48,13 +48,12 @@ Search by IMO number. A linked name is a CMA CGM page not read yet.
 | CMA CGM Petra | 9977701 | home port |
 | [CMA CGM Platon](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9362437/cma-cgm-platon) | 9362437 | yard no. |
 | [CMA CGM Puget](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9248124/cma-cgm-puget) | 9248124 | yard no. |
-| CMA CGM Rodolphe | 9729075 | builder |
 | CMA CGM Santos | 9649835 | yard no. |
 | CMA CGM Sorbonne | 9839210 | yard no. |
 | CMA CGM Tanya | 9722704 | yard no. |
-| [CMA CGM Tigris](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9705067/cma-cgm-tigris) | 9705067 | yard no. |
+| CMA CGM Tigris | 9705067 | yard no. |
 | [CMA CGM Tokyo](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9629380/cma-cgm-tokyo) | 9629380 | beam |
-| [CMA CGM Ural](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9705079/cma-cgm-ural) | 9705079 | yard no. |
+| CMA CGM Ural | 9705079 | yard no. |
 | CMA CGM Visby | 9961324 | home port |
 | CMA CGM Xiamen | 9400069 | yard no. |
 | Mont Ventoux | 9129586 | yard no., builder |
