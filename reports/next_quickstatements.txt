@@ -158,3 +158,5 @@ Q12316938|P137|Q2006452|P580|+1845-11-11T00:00:00Z/11|S854|"https://navalhistory
 Q12316938|P137|Q2006452|P582|+1848-02-12T00:00:00Z/11|S854|"https://navalhistory.dk/Danish/Skibene/G/Ganges(1845).htm"|S813|+2026-12-28T00:00:00Z/11
 Q12316938|P137|Q172771|P582|+1845-00-00T00:00:00Z/9|S854|"https://web.archive.org/web/20071024072245/http://www.orlogsmuseet.dk/G/pages/Ganges(1845).htm"|S813|+2026-12-28T00:00:00Z/11
 Q12316938|P137|Q172771|P582|+1845-00-00T00:00:00Z/9|S143|Q181163|S4656|"https://da.wikipedia.org/w/index.php?title=Hjuldampskibet_Ganges&oldid=12343634"|S813|+2026-12-28T00:00:00Z/11
+Q12316938|P137|Q2067603|P580|+1827-00-00T00:00:00Z/9|S143|Q181163|S4656|"https://da.wikipedia.org/w/index.php?title=Hjuldampskibet_Ganges&oldid=12343634"|S813|+2026-12-28T00:00:00Z/11
+Q12316938|P137|Q2067603|P582|+1845-00-00T00:00:00Z/9|S143|Q181163|S4656|"https://da.wikipedia.org/w/index.php?title=Hjuldampskibet_Ganges&oldid=12343634"|S813|+2026-12-28T00:00:00Z/11
