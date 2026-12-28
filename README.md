@@ -20,7 +20,7 @@ There is one spider per operator. Each queries the Wikidata Query Service for th
 * The Wikidata Query Service (WDQS) is rate-limited. The spiders are polite (`DOWNLOAD_DELAY`, `AUTOTHROTTLE`, low concurrency, descriptive `User-Agent`) and retry empty SPARQL responses a few times, but heavy/frequent runs may be throttled or return partial data.
 * By default only ships currently operated by the given entities are returned (no past `P582` end date, not deprecated, no `P730` retirement or `P576` demolition date); pass `-a current_only=false` to include former ships.
 
-**Per-operator spiders:** these subclass the generic spider with the operator preset (see `vessel_scraper/spiders/wikidata_operators.py`), so no `-a` arguments are needed.
+**Per-operator spiders:** these subclass the generic spider with the operator preset (see `vessel_scraper/spiders/`: `wikidata_military.py`, `wikidata_cruises.py`, `wikidata_ferries.py`, and `wikidata_operators.py` for the rest), so no `-a` arguments are needed.
 
 | Operator | Spider | Wikidata items |
 |---|---|---|

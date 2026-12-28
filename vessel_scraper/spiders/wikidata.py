@@ -78,6 +78,10 @@ SHIP_COMPLETED = "Q27581330"
 LENGTH_OVERALL = "Q2358152"
 LENGTH_BETWEEN_PERPENDICULARS = "Q2716072"
 
+# Watercraft (and any subclass), for fleets whose vessels mostly lack an IMO
+# number. It leaves out the aircraft, piers and routes those operators also run.
+WATERCRAFT_CLASSES = ("Q1229765",)
+
 BATCH_SIZE = 50
 MAX_SPARQL_RETRIES = 3
 
@@ -88,7 +92,9 @@ class WikidataOperatorSpider(scrapy.Spider):
     Ships are matched when any of the given QIDs is their operator (P137). Owner
     (P127) is ignored: an owner can charter a ship to someone else. It has no
     spider name of its own; the per-operator spiders in ``wikidata_operators.py``
-    subclass it and set the class attributes below.
+    subclass it and set the class attributes below. Military, cruise and ferry
+    operators are in ``wikidata_military.py``, ``wikidata_cruises.py`` and
+    ``wikidata_ferries.py``.
     """
 
     # Set by subclasses.
