@@ -15,39 +15,8 @@
 
 | Source | Ships | Items |
 |---|---|---|
-| CMA CGM ship pages | 26 | 26 |
 | IMO GISIS | 21 | 21 |
-
-## CMA CGM ship pages
-
-| Ship | IMO | Could fill | Link |
-|---|---|---|---|
-| APL Columbus | 9597525 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597525/apl-columbus) |
-| APL New York | 9597484 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597484/apl-new-york) |
-| APL Vancouver | 9597472 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597472/apl-vancouver) |
-| BLPL Trust | 9119660 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9119660/blpl-trust) |
-| Belitaki | 9152923 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9152923/belitaki) |
-| CMA CGM Amazon | 9706308 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9706308/cma-cgm-amazon) |
-| CMA CGM Baalbeck | 9977713 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9977713/cma-cgm-baalbeck) |
-| CMA CGM Barracuda | 9322475 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9322475/cma-cgm-barracuda) |
-| CMA CGM Buzios | 9938250 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938250/cma-cgm-buzios) |
-| CMA CGM Dolphin | 9322487 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9322487/cma-cgm-dolphin) |
-| CMA CGM Ganges | 9718117 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9718117/cma-cgm-ganges) |
-| CMA CGM Louvre | 9839143 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839143/cma-cgm-louvre) |
-| CMA CGM Manta Ray | 9322499 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9322499/cma-cgm-manta-ray) |
-| CMA CGM Montmartre | 9839155 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839155/cma-cgm-montmartre) |
-| CMA CGM Navegantes | 9303780 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9303780/cma-cgm-navegantes) |
-| CMA CGM Ningbo | 9295218 | net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9295218/cma-cgm-ningbo) |
-| CMA CGM Phoenix | 9597501 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597501/cma-cgm-phoenix) |
-| CMA CGM Puerto Antioquia | 9275050 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9275050/cma-cgm-puerto-antioquia) |
-| CMA CGM Rigoletto | 9299654 | net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9299654/cma-cgm-rigoletto) |
-| CMA CGM San Antonio | 9294173 | net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9294173/cma-cgm-san-antonio) |
-| Cachalot | 9212022 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9212022/cachalot) |
-| Kingston Trader | 9162679 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9162679/kingston-trader) |
-| Lodur | 9219381 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9219381/lodur) |
-| Lucky Blessing | 9182021 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9182021/lucky-blessing) |
-| TB Taiyuan | 9157648 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9157648/tb-taiyuan) |
-| Tonsberg | 9216999 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9216999/tonsberg) |
+| CMA CGM ship pages | 16 | 16 |
 
 ## IMO GISIS
 
@@ -74,6 +43,27 @@
 | He Run Xiang Mao | 1054840 | build date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1054840) |
 | Seatrade Belgie | 1108471 | build date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1108471) |
 | Xuan Teng Ji Yun | 1023164 | build date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1023164) |
+
+## CMA CGM ship pages
+
+| Ship | IMO | Could fill | Link |
+|---|---|---|---|
+| APL Columbus | 9597525 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597525/apl-columbus) |
+| APL New York | 9597484 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597484/apl-new-york) |
+| APL Vancouver | 9597472 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597472/apl-vancouver) |
+| BLPL Trust | 9119660 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9119660/blpl-trust) |
+| Belitaki | 9152923 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9152923/belitaki) |
+| CMA CGM Amazon | 9706308 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9706308/cma-cgm-amazon) |
+| CMA CGM Baalbeck | 9977713 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9977713/cma-cgm-baalbeck) |
+| CMA CGM Barracuda | 9322475 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9322475/cma-cgm-barracuda) |
+| CMA CGM Buzios | 9938250 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938250/cma-cgm-buzios) |
+| CMA CGM Dolphin | 9322487 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9322487/cma-cgm-dolphin) |
+| CMA CGM Ganges | 9718117 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9718117/cma-cgm-ganges) |
+| CMA CGM Manta Ray | 9322499 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9322499/cma-cgm-manta-ray) |
+| CMA CGM Montmartre | 9839155 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839155/cma-cgm-montmartre) |
+| CMA CGM Navegantes | 9303780 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9303780/cma-cgm-navegantes) |
+| CMA CGM Phoenix | 9597501 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597501/cma-cgm-phoenix) |
+| CMA CGM Puerto Antioquia | 9275050 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9275050/cma-cgm-puerto-antioquia) |
 
 ## Needs another source
 
