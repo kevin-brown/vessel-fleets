@@ -22,9 +22,10 @@ SELECT ?ship ?shipLabel ?entity ?imo ?opStart ?opEnd WHERE {
   {imo_filter}
   OPTIONAL { ?opStmt pq:P580 ?opStart. }
   OPTIONAL { ?opStmt pq:P582 ?opEnd. }
-  # Exclude non-vessel items: ship classes (Q559026) and fleets (Q66049437).
+  # Exclude non-vessel items: ship classes (Q559026) and fleets (Q66049437),
+  # ships never built (abandoned entity, Q30620203) and wrecks (Q852190).
   FILTER NOT EXISTS {
-    VALUES ?excluded { wd:Q559026 wd:Q66049437 }
+    VALUES ?excluded { wd:Q559026 wd:Q66049437 wd:Q30620203 wd:Q852190 }
     ?ship wdt:P31 ?excluded.
   }
   OPTIONAL { ?ship wdt:P458 ?imo. }
@@ -70,6 +71,12 @@ TONNE_FACTORS = {"Q191118": 1, "1": 1, "Q11570": 0.001}
 DECOMMISSIONING = "Q7497952"
 COMMISSIONING = "Q14475832"
 RECOMMISSIONING = "Q52681713"
+# The significant event that dates a ship's build.
+SHIP_COMPLETED = "Q27581330"
+
+# Values of "criterion used" (P1013) on a length (P2043).
+LENGTH_OVERALL = "Q2358152"
+LENGTH_BETWEEN_PERPENDICULARS = "Q2716072"
 
 BATCH_SIZE = 50
 MAX_SPARQL_RETRIES = 3
@@ -377,6 +384,51 @@ class WikidataOperatorSpider(scrapy.Spider):
         )
 
     @staticmethod
+    def _completion_year(entity):
+        """The year of the ship completed event (P793), or None.
+
+        With several completion events, the most precise date wins.
+        """
+        today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+        dates = []
+        for statement in (entity.get("claims") or {}).get("P793", []):
+            if statement.get("rank") == "deprecated":
+                continue
+            event = statement.get("mainsnak", {}).get("datavalue", {}).get("value", {}).get("id")
+            if event != SHIP_COMPLETED:
+                continue
+            for snak in (statement.get("qualifiers") or {}).get("P585", []):
+                if snak.get("snaktype") == "value":
+                    value = snak["datavalue"]["value"]
+                    date = value["time"].lstrip("+")[:10]
+                    if date <= today:
+                        dates.append((value.get("precision", 0), date))
+        if not dates:
+            return None
+        # max() keeps the first listed date on ties.
+        return max(dates, key=lambda d: d[0])[1][:4]
+
+    @classmethod
+    def _length_statement(cls, statements):
+        """The current length overall, else a current length of no stated kind.
+
+        Any other criterion, such as between perpendiculars, is never used.
+        """
+        def criteria(statement):
+            return [
+                snak.get("datavalue", {}).get("value", {}).get("id")
+                for snak in (statement.get("qualifiers") or {}).get("P1013", [])
+            ]
+
+        overall = [
+            s for s in statements
+            if LENGTH_OVERALL in criteria(s)
+            and LENGTH_BETWEEN_PERPENDICULARS not in criteria(s)
+        ]
+        unstated = [s for s in statements if not criteria(s)]
+        return cls._current_statement(overall) or cls._current_statement(unstated)
+
+    @staticmethod
     def _current_statement(statements):
         """Pick the statement that applies today, or None if they have all ended.
 
@@ -426,9 +478,12 @@ class WikidataOperatorSpider(scrapy.Spider):
             vals = claims.get(prop)
             if not vals:
                 continue
-            statement = (
-                cls._current_statement(vals) if prop in CURRENT_VALUE_PROPS else vals[0]
-            )
+            if prop == "P2043":
+                statement = cls._length_statement(vals)
+            elif prop in CURRENT_VALUE_PROPS:
+                statement = cls._current_statement(vals)
+            else:
+                statement = vals[0]
             if statement is None:
                 continue
             datavalue = statement.get("mainsnak", {}).get("datavalue", {})
@@ -455,8 +510,9 @@ class WikidataOperatorSpider(scrapy.Spider):
                 out[field] = value if isinstance(value, str) else value.get("id")
             else:
                 out[field] = value
-        # Fall back to service entry when there is no inception date.
+        # Build year: the completion event, then inception, then service entry.
         service_entry = out.pop("year_service_entry", None)
-        if not out.get("year_built") and service_entry:
-            out["year_built"] = service_entry
+        year_built = cls._completion_year(entity) or out.get("year_built") or service_entry
+        if year_built:
+            out["year_built"] = year_built
         return out

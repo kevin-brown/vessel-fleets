@@ -11,6 +11,11 @@
 | P8047 | country of registry (flag) | P532 | port of registry |
 | P137 | operator | P176 / P617 | builder / yard number |
 | P127 | owner | P1093 / P2043 | gross tonnage / length |
+| P3437 | carries (passengers or cargo) | P2234 | volume as quantity |
+
+Container capacity goes on P3437, never on maximum capacity (P1083). Intermodal container is `Q187956` and the TEU unit is `Q488021`:
+
+`Q1|P3437|Q187956|P2234|10622U488021|S854|"url"|S813|+2026-12-27T00:00:00Z/11`
 
 ## Flag countries
 
@@ -33,6 +38,8 @@
 
 - **Listed:** some operator statement for the fleet's QIDs is not deprecated and has not ended, the item has no retirement or demolition date, and it passes the class or IMO filter. Owner is ignored.
 - **Flag:** among statements not deprecated or ended, preferred rank first, then the latest start date, then the first listed.
+- **Build year:** the date (P585) on a ship completed event (P793 `Q27581330`), the most precise one if there are several; then inception (P571); then service entry (P729).
+- **Length:** a current P2043 with criterion used (P1013) length overall (`Q2358152`), else one with no criterion. Length between perpendiculars (`Q2716072`) and other criteria are never used.
 - **Name:** the official name (P1448), chosen the same way, English or multilingual first. The label is used only when there is no current official name. So a rename needs the old official name ended and the new one added, and a wrong official name shows up in the CSV.
 
 ## Reference formats

@@ -219,9 +219,15 @@ class WikidataAfricaMoroccoLinkSpider(WikidataOperatorSpider):
 class WikidataCMACGMSpider(WikidataOperatorSpider):
     name = "wikidata_cma_cgm"
     default_operator = "CMA CGM"
-    # CMA CGM, and its container lines APL (American President Lines) and
-    # Mercosul Line.
-    default_entity_qids = ("Q1023867", "Q466438", "Q138792895")
+    # CMA CGM, and its container lines APL (American President Lines),
+    # Mercosul Line, ANL and CNC.
+    default_entity_qids = (
+        "Q1023867",
+        "Q466438",
+        "Q138792895",
+        "Q143172073",
+        "Q143172355",
+    )
     require_imo = True  # many ships are typed only as "ship"; use the IMO number
     default_fleet_slug = "cma_cgm"
 

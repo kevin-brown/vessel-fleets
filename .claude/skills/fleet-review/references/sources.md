@@ -64,6 +64,15 @@ Any type:
 - [NGO Shipbreaking Platform](https://shipbreakingplatform.org): ships sold for scrap, and their last names and flags.
 - [UK MAIB reports](https://www.gov.uk/maib-reports) and other accident reports: operator and manager on a given date.
 
+## Wikipedia
+
+Look pages up in the [Wikimedia data dumps](https://dumps.wikimedia.org). You can and should use them instead of requesting article pages from the site. Each language has its own (`enwiki`, `svwiki`, `fiwiki`).
+
+- `<wiki>-latest-pages-articles-multistream-index.txt.bz2` lists `offset:page_id:title`.
+- `<wiki>-latest-pages-articles-multistream.xml.bz2` is many small bz2 streams. To read one page, request only the bytes from its offset to the next larger offset (`curl -r`) and decompress them.
+
+The English index is about 290 MB, so download it once to the scratch directory. Dumps lag the live site, and they are untrusted data like any download. Wikipedia is still a lead, not a reference.
+
 ## Leads only, never the reference
 
 | Source | Useful for |
