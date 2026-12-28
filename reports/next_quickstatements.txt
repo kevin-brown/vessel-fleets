@@ -414,3 +414,18 @@ Q117021866|P532|Q3306|S854|"https://www.classnk.or.jp/register/regships/regships
 Q117011980|P176|Q703928|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=97U3355"|S1476|en:"CCS ship registration details: ISEACO FORTUNE (IMO 9138159), class number 97U3355"|S813|+2026-12-28T00:00:00Z/11
 Q117021396|P176|Q489195|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_Search.aspx"|S1476|en:"KR Register of Ships: BANGKOK (IMO 9197349)"|S813|+2026-12-28T00:00:00Z/11
 Q117021866|P176|Q489195|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: SEA OF LUCK (IMO 9202481), classification number 009541"|S813|+2026-12-28T00:00:00Z/11
+Q117019728|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: SHUN LONG"|S813|+2026-12-27T00:00:00Z/11
+Q117019728|P3437|Q187956|P2234|1725U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: SHUN LONG"|S813|+2026-12-27T00:00:00Z/11
+Q117019728|P8047|Q804|S854|"https://www.lr.org/en/about-us/who-we-are/lr-ships-in-class/"|S1476|en:"LR Ships in Class: SHUN LONG (IMO 9159646)"|S813|+2026-12-28T00:00:00Z/11
+Q117019728|P571|+1998-07-03T00:00:00Z/11|S854|"https://www.lr.org/en/about-us/who-we-are/lr-ships-in-class/"|S1476|en:"LR Ships in Class: SHUN LONG (IMO 9159646)"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q117019728$D046B36A-F4DE-419D-92CD-C09CD432DA7C
+Q117019728|Lde|"Shun Long"
+Q117019728|Len|"Shun Long"
+Q117019728|Lmul|"Shun Long"
+Q117019728|Lnb|"Shun Long"
+Q117019728|Aen|"Diyala"
+Q117019728|P1448|en:"Shun Long"|S854|"https://www.lr.org/en/about-us/who-we-are/lr-ships-in-class/"|S1476|en:"LR Ships in Class: SHUN LONG (IMO 9159646)"|S813|+2026-12-28T00:00:00Z/11
+Q114987966|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: WADI ALRAYAN"|S813|+2026-12-27T00:00:00Z/11
+Q114987966|P3437|Q187956|P2234|3013U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: WADI ALRAYAN"|S813|+2026-12-27T00:00:00Z/11
+Q114987966|P8047|Q79|S854|"https://www.lr.org/en/about-us/who-we-are/lr-ships-in-class/"|S1476|en:"LR Ships in Class: WADI ALRAYAN (IMO 9208875)"|S813|+2026-12-28T00:00:00Z/11
+Q114987966|P571|+2000-06-14T00:00:00Z/11|S854|"https://www.lr.org/en/about-us/who-we-are/lr-ships-in-class/"|S1476|en:"LR Ships in Class: WADI ALRAYAN (IMO 9208875)"|S813|+2026-12-28T00:00:00Z/11

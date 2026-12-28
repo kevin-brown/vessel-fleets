@@ -17,9 +17,8 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 
 | Source | Ships | Items |
 |---|---|---|
-| CMA CGM ship pages | 172 | 398 |
-| IMO GISIS | 24 | 68 |
-| Lloyd's Register | 17 | 43 |
+| CMA CGM ship pages | 172 | 386 |
+| IMO GISIS | 22 | 55 |
 | Bureau Veritas | 17 | 40 |
 | ABS | 1 | 9 |
 
@@ -50,10 +49,8 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | DING XIANG FU XING | 1155462 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1155462/ding-xiang-fu-xing) |
 | HE RUN XIANG MAO | 1054840 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1054840/he-run-xiang-mao) |
 | SEATRADE BELGIE | 1108471 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1108471/seatrade-belgie) |
-| SHUN LONG | 9159646 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9159646/shun-long) |
 | SIMPLY THE BEST | 1146631 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1146631/simply-the-best) |
 | TB TAIYUAN | 9157648 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9157648/tb-taiyuan) |
-| WADI ALRAYAN | 9208875 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208875/wadi-alrayan) |
 | XUAN TENG JI YUN | 1023164 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1023164/xuan-teng-ji-yun) |
 | CMA CGM Tokyo | 9629380 | beam, TEU, deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9629380/cma-cgm-tokyo) |
 | APL Oceania | 9436070 | beam, TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436070/apl-oceania) |
@@ -194,7 +191,9 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | President Monroe | 9938365 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938365/president-monroe) |
 | SEA OF LUCK | 9202481 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9202481/sea-of-luck) |
 | SEATRADE NEDERLAND | 1108469 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1108469/seatrade-nederland) |
+| SHUN LONG | 9159646 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9159646/shun-long) |
 | TONSBERG | 9216999 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9216999/tonsberg) |
+| WADI ALRAYAN | 9208875 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208875/wadi-alrayan) |
 | WANEN | 9155377 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9155377/wanen) |
 | XIN YONG CHANG 28 | 1140390 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1140390/xin-yong-chang-28) |
 | ZHU CHENG 01 | 1152915 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1152915/zhu-cheng-01) |
@@ -205,16 +204,14 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | Ship | IMO | Could fill | Link |
 |---|---|---|---|
 | ARISTOFANIS | 1123471 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1123471) |
-| BELITAKI | 9152923 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9152923) |
 | DE XIN SHANG HAI | 1061843 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1061843) |
 | DING XIANG FU XING | 1155462 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1155462) |
 | HE RUN XIANG MAO | 1054840 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1054840) |
 | SEATRADE BELGIE | 1108471 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1108471) |
-| SHUN LONG | 9159646 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9159646) |
 | SIMPLY THE BEST | 1146631 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1146631) |
-| TB TAIYUAN | 9157648 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9157648) |
-| WADI ALRAYAN | 9208875 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9208875) |
 | XUAN TENG JI YUN | 1023164 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1023164) |
+| TB TAIYUAN | 9157648 | call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9157648) |
+| BELITAKI | 9152923 | MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9152923) |
 | CMA CGM Abidjan | 9323481 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9323481) |
 | CMA CGM Figaro | 9450600 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9450600) |
 | CMA CGM Fort St Georges | 9261918 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9261918) |
@@ -228,28 +225,6 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | CMA CGM Vitoria | 9434905 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9434905) |
 | CMA CGM Xiamen | 9400069 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9400069) |
 | CMA CGM Zingaro | 9926192 | delivery date (month) | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9926192) |
-
-## Lloyd's Register
-
-| Ship | IMO | Could fill | Link |
-|---|---|---|---|
-| SHUN LONG | 9159646 | deadweight, yard no., home port, builder, beam, flag, call sign, build date, tonnage | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
-| WADI ALRAYAN | 9208875 | deadweight, yard no., home port, builder, beam, flag, call sign, build date, tonnage | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
-| CMA CGM Chile | 9839935 | yard no., home port | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
-| CMA CGM Daytona | 9976654 | yard no., builder | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
-| CMA CGM Dolomites | 9926221 | yard no., home port | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
-| CMA CGM Etosha | 9926219 | yard no., home port | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
-| CMA CGM Le Mans | 9994125 | yard no., builder | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
-| CMA CGM Masai Mara | 9925825 | yard no., home port | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
-| CMA CGM Monza | 9953808 | yard no., builder | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
-| CMA CGM Valencia | 9322358 | yard no., home port | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
-| CMA CGM Zingaro | 9926192 | yard no., home port | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
-| Edison | 9463011 | yard no., home port | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
-| CMA CGM Argentina | 9839909 | beam | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
-| CMA CGM Estoril | 9964297 | yard no. | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
-| CMA CGM Hope | 9897755 | yard no. | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
-| CMA CGM Silverstone | 9953793 | yard no. | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
-| CMA CGM Unity | 9897767 | yard no. | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
 
 ## Bureau Veritas
 
@@ -281,36 +256,45 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 
 ## Needs another source
 
-Their register and CMA CGM page have been read, or they are in neither. Home ports may be in EU MRV; yard numbers in shipbuilder releases. Mont Ventoux's builder, Visentini, has no Wikidata item.
+Their register and CMA CGM page have been read or cannot supply these (Lloyd's Register's public search gives only name, flag, owner, type and build date), or they are in neither. Home ports may be in EU MRV; yard numbers in shipbuilder releases. Mont Ventoux's builder, Visentini, has no Wikidata item.
 
 | Ship | IMO | Missing |
 |---|---|---|
+| CMA CGM Daytona | [9976654](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9976654) | yard no., builder, TEU |
+| CMA CGM Le Mans | [9994125](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9994125) | yard no., builder, TEU |
+| CMA CGM Monza | [9953808](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9953808) | yard no., builder, TEU |
+| CMA CGM Chile | [9839935](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9839935) | yard no., home port |
+| CMA CGM Dolomites | [9926221](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9926221) | yard no., home port |
+| CMA CGM Estoril | [9964297](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9964297) | yard no., TEU |
+| CMA CGM Etosha | [9926219](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9926219) | yard no., home port |
 | CMA CGM Indianapolis | [9953717](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9953717) | builder, TEU |
+| CMA CGM Masai Mara | [9925825](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9925825) | yard no., home port |
 | CMA CGM Monaco | [9946075](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9946075) | builder, TEU |
+| CMA CGM Silverstone | [9953793](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9953793) | yard no., TEU |
+| CMA CGM Valencia | [9322358](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9322358) | yard no., home port |
+| CMA CGM Zingaro | [9926192](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9926192) | yard no., home port |
+| Edison | [9463011](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9463011) | yard no., home port |
 | Mont Ventoux | [9129586](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9129586) | yard no., builder |
 | CMA CGM Abu Dhabi | [9802499](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9802499) | yard no. |
 | CMA CGM Alhambra | [9961336](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9961336) | home port |
 | CMA CGM Aristote | [9360154](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9360154) | yard no. |
-| CMA CGM Daytona | [9976654](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9976654) | TEU |
 | CMA CGM Escurial | [9961374](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9961374) | home port |
-| CMA CGM Estoril | [9964297](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9964297) | TEU |
 | CMA CGM Francoise Sagan | [9356696](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9356696) | yard no. |
 | CMA CGM Grand Palais | [9987225](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9987225) | home port |
+| CMA CGM Hope | [9897755](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9897755) | yard no. |
 | CMA CGM Iguacu | [9859131](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9859131) | yard no. |
 | CMA CGM Kribi | [9694543](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9694543) | yard no. |
 | CMA CGM Laguna | [9938171](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9938171) | home port |
-| CMA CGM Le Mans | [9994125](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9994125) | TEU |
 | CMA CGM Lekki | [9694555](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9694555) | yard no. |
 | CMA CGM Leo | [9399208](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9399208) | yard no. |
 | CMA CGM Libra | [9399193](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9399193) | yard no. |
-| CMA CGM Monza | [9953808](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9953808) | TEU |
 | CMA CGM Norma | [9299812](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9299812) | yard no. |
 | CMA CGM Petra | [9977701](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9977701) | home port |
 | CMA CGM Platon | [9362437](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9362437) | yard no. |
 | CMA CGM Santos | [9649835](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9649835) | yard no. |
 | CMA CGM Scandola | [9859129](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9859129) | yard no. |
-| CMA CGM Silverstone | [9953793](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9953793) | TEU |
 | CMA CGM Tigris | [9705067](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9705067) | yard no. |
+| CMA CGM Unity | [9897767](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9897767) | yard no. |
 | CMA CGM Visby | [9961324](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9961324) | home port |
 | CMA CGM Xiamen | [9400069](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9400069) | yard no. |
 | President Grant | [9938339](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9938339) | home port |
