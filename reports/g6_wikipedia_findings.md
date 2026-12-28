@@ -41,13 +41,11 @@ Nothing here is a Wikidata line yet. Each row says what the article shows and wh
 | Santaquin (YTB-824) | Q7873837 | Infobox only: launched 13 Aug 1973; acquired 30 Sep 1973 | Act: Navy start 1973-09-30 (no end in the article) |
 | Wanamassa (YTB-820) | Q7875254 | Navy from 28 Jul 1973; assigned to 10th Naval District, San Juan; moved to Guantanamo in the late 1970s | Act: Navy start 1973-07-28 |
 | Shippingport (ARDM-4) | Q7874109 | Navy in service 4 Jan 1979; out of service for almost four years before a 2012 recertification | Check: out of service about 2008 (not stated exactly) |
-| SS Cape Ducato, see above | | | |
 | DSV Alvin | Q449016 | Owned by the US Navy; operated by WHOI | Check: the operator is WHOI, so per the rule the Navy operator statement may not belong |
 | Asherah (submarine) | Q4804864 | Research submersible; no operator or Navy service in the text | Check |
 | Hughes Mining Barge | Q1634687 | Navy flag 2012 in infobox; sold June 2012; buyer not named in the text | Check: sold 2012-06 is the only date; the buyer is not named |
 | Glomar Explorer | Q1564035 | Operator Global Marine for the CIA; infobox "USNS Glomar Explorer (T-AG-193), 1976 to 1997"; Navy lease to Global Marine 1996–98 for 30 years | Check: the Navy operator is supported only for 1976–1997 (USNS name), and the operator is Global Marine |
 | BAP Río Chira | Q4834630 | Peruvian Coast Guard; commissioned 30 Jun 1972; decommissioned 1994; recommissioned 1997 | Check: not a US Navy ship |
-| Cape Jacob, Cape Gibson, see above | | | |
 
 ## Summary
 
