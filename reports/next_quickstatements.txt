@@ -215,5 +215,6 @@ Q9001759|P137|Q172771|P582|+1901-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.w
 Q130388160|P137|Q172771|P582|+1825-09-01T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Chatham"|S813|+2026-12-27T00:00:00Z/11
 Q131308289|P137|Q172771|P582|+1915-06-11T00:00:00Z/11|S854|"https://www.naval-history.net/OWShips-WW1-33-HMS_Thistle.htm"|S813|+2026-12-28T00:00:00Z/11
 Q131303237|P137|Q172771|P582|+1919-00-00T00:00:00Z/9|S854|"https://www.dreadnoughtproject.org/tfs/index.php/H.M.S._Dalhousie_(1886)"|S813|+2026-12-28T00:00:00Z/11
-Q122147721|P137|Q172771|P582|+1905-00-00T00:00:00Z/9|S854|"https://www.battleships-cruisers.co.uk/marathon_class.htm"|S813|+2026-12-28T00:00:00Z/11
-Q122147721|P137|Q172771|P582|+1905-00-00T00:00:00Z/9|S854|"https://www.dreadnoughtproject.org/tfs/index.php/H.M.S._Marathon_(1888)"|S813|+2026-12-28T00:00:00Z/11
+Q122147721|P137|Q172771|P582|+1905-08-11T00:00:00Z/11|S854|"https://www.worldnavalships.com/directory/shipinfo.php?ShipID=3565"|S813|+2026-12-28T00:00:00Z/11
+Q122147721|P137|Q172771|P582|+1905-08-11T00:00:00Z/11|S854|"https://www.battleships-cruisers.co.uk/marathon_class.htm"|S813|+2026-12-28T00:00:00Z/11
+Q122147721|P137|Q172771|P582|+1905-08-11T00:00:00Z/11|S854|"https://www.dreadnoughtproject.org/tfs/index.php/H.M.S._Marathon_(1888)"|S813|+2026-12-28T00:00:00Z/11
