@@ -15,21 +15,9 @@
 
 | Source | Ships | Items |
 |---|---|---|
-| Bureau Veritas | 7 | 54 |
 | CMA CGM ship pages | 27 | 27 |
 | IMO GISIS | 20 | 20 |
-
-## Bureau Veritas
-
-| Ship | IMO | Could fill | Link |
-|---|---|---|---|
-| CNC Jawa | 9963748 | flag, home port, call sign, tonnage, deadweight, builder, build date, yard no., beam | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CNC Jupiter | 9836672 | flag, home port, call sign, tonnage, deadweight, builder, build date, yard no., beam | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CNC Padma | 9676199 | flag, home port, call sign, tonnage, deadweight, builder, build date, yard no., beam | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CNC Sulawesi | 9963736 | flag, home port, call sign, tonnage, deadweight, builder, build date, yard no., beam | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CNC Venus | 9817884 | flag, home port, call sign, tonnage, deadweight, builder, build date, yard no., beam | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CNC Pilipinas | 9404613 | home port, call sign, tonnage, deadweight, builder, build date, yard no., beam | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Platon | 9362437 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
+| Bureau Veritas | 1 | 1 |
 
 ## CMA CGM ship pages
 
@@ -87,6 +75,12 @@
 | He Run Xiang Mao | 1054840 | build date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1054840) |
 | Seatrade Belgie | 1108471 | build date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1108471) |
 | Xuan Teng Ji Yun | 1023164 | build date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1023164) |
+
+## Bureau Veritas
+
+| Ship | IMO | Could fill | Link |
+|---|---|---|---|
+| CMA CGM Platon | 9362437 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
 
 ## Needs another source
 

@@ -550,3 +550,81 @@ Q117028635|Lnb|"ANL Rotorua"
 Q117028635|Ade|"Orea"
 Q117028635|Anb|"Orea"
 Q105764889|Len|"ANL Wyong"
+Q104379565|P8047|Q233|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC JUPITER (IMO 9836672), register number 51740R"|S813|+2026-12-28T00:00:00Z/11
+Q104379565|P532|Q23800|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC JUPITER (IMO 9836672), register number 51740R"|S813|+2026-12-28T00:00:00Z/11
+Q104379565|P2317|"9HA5265"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC JUPITER (IMO 9836672), register number 51740R"|S813|+2026-12-28T00:00:00Z/11
+Q104379565|P1093|18652|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC JUPITER (IMO 9836672), register number 51740R"|S813|+2026-12-28T00:00:00Z/11
+Q104379565|P2790|7174|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC JUPITER (IMO 9836672), register number 51740R"|S813|+2026-12-28T00:00:00Z/11
+Q104379565|P4519|22081U191118|P1013|Q1332978|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC JUPITER (IMO 9836672), register number 51740R"|S813|+2026-12-28T00:00:00Z/11
+Q104379565|P2043|172U11573|P1013|Q2358152|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC JUPITER (IMO 9836672), register number 51740R"|S813|+2026-12-28T00:00:00Z/11
+Q104379565|P2261|28.4U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC JUPITER (IMO 9836672), register number 51740R"|S813|+2026-12-28T00:00:00Z/11
+Q104379565|P2262|9.5U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC JUPITER (IMO 9836672), register number 51740R"|S813|+2026-12-28T00:00:00Z/11
+Q104379565|P176|Q134730110|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC JUPITER (IMO 9836672), register number 51740R"|S813|+2026-12-28T00:00:00Z/11
+Q104379565|P617|"SC325"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC JUPITER (IMO 9836672), register number 51740R"|S813|+2026-12-28T00:00:00Z/11
+Q104379565|P127|Q1023867|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC JUPITER (IMO 9836672), register number 51740R"|S813|+2026-12-28T00:00:00Z/11
+Q104379565|P1448|en:"CNC Jupiter"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC JUPITER (IMO 9836672), register number 51740R"|S813|+2026-12-28T00:00:00Z/11
+Q84263913|P8047|Q233|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC PADMA (IMO 9676199), register number 51016E"|S813|+2026-12-28T00:00:00Z/11
+Q84263913|P532|Q23800|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC PADMA (IMO 9676199), register number 51016E"|S813|+2026-12-28T00:00:00Z/11
+Q84263913|P2317|"9HA6266"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC PADMA (IMO 9676199), register number 51016E"|S813|+2026-12-28T00:00:00Z/11
+Q84263913|P1093|25165|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC PADMA (IMO 9676199), register number 51016E"|S813|+2026-12-28T00:00:00Z/11
+Q84263913|P2790|8016|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC PADMA (IMO 9676199), register number 51016E"|S813|+2026-12-28T00:00:00Z/11
+Q84263913|P4519|25329U191118|P1013|Q1332978|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC PADMA (IMO 9676199), register number 51016E"|S813|+2026-12-28T00:00:00Z/11
+Q84263913|P2043|184.9U11573|P1013|Q2358152|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC PADMA (IMO 9676199), register number 51016E"|S813|+2026-12-28T00:00:00Z/11
+Q84263913|P2261|30U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC PADMA (IMO 9676199), register number 51016E"|S813|+2026-12-28T00:00:00Z/11
+Q84263913|P2262|9.5U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC PADMA (IMO 9676199), register number 51016E"|S813|+2026-12-28T00:00:00Z/11
+Q84263913|P176|Q8637936|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC PADMA (IMO 9676199), register number 51016E"|S813|+2026-12-28T00:00:00Z/11
+Q84263913|P617|"GWS444"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC PADMA (IMO 9676199), register number 51016E"|S813|+2026-12-28T00:00:00Z/11
+Q84263913|P127|Q1023867|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC PADMA (IMO 9676199), register number 51016E"|S813|+2026-12-28T00:00:00Z/11
+Q84263913|P1448|en:"CNC Padma"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC PADMA (IMO 9676199), register number 51016E"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q84263913$1544A412-6CB1-45A6-B8F8-2E3D08C85602
+-STATEMENT|Q84263913$64E95470-B5C8-46EF-9981-8805AC5549E9
+-STATEMENT|Q84263913$98DD94F2-43E4-4661-8815-5C278047A1F4
+Q85982408|P8047|Q928|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC PILIPINAS (IMO 9404613), register number 18224L"|S813|+2026-12-28T00:00:00Z/11
+Q85982408|P532|Q1461|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC PILIPINAS (IMO 9404613), register number 18224L"|S813|+2026-12-28T00:00:00Z/11
+Q85982408|P2317|"4DJO-8"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC PILIPINAS (IMO 9404613), register number 18224L"|S813|+2026-12-28T00:00:00Z/11
+Q85982408|P1093|9684|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC PILIPINAS (IMO 9404613), register number 18224L"|S813|+2026-12-28T00:00:00Z/11
+Q85982408|P2790|4716|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC PILIPINAS (IMO 9404613), register number 18224L"|S813|+2026-12-28T00:00:00Z/11
+Q85982408|P4519|12480U191118|P1013|Q1332978|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC PILIPINAS (IMO 9404613), register number 18224L"|S813|+2026-12-28T00:00:00Z/11
+Q85982408|P2043|142.7U11573|P1013|Q2358152|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC PILIPINAS (IMO 9404613), register number 18224L"|S813|+2026-12-28T00:00:00Z/11
+Q85982408|P2261|22.6U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC PILIPINAS (IMO 9404613), register number 18224L"|S813|+2026-12-28T00:00:00Z/11
+Q85982408|P2262|8.21U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC PILIPINAS (IMO 9404613), register number 18224L"|S813|+2026-12-28T00:00:00Z/11
+Q85982408|P176|Q124420670|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC PILIPINAS (IMO 9404613), register number 18224L"|S813|+2026-12-28T00:00:00Z/11
+Q85982408|P617|"SB 480"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC PILIPINAS (IMO 9404613), register number 18224L"|S813|+2026-12-28T00:00:00Z/11
+Q85982408|P1448|en:"CNC Pilipinas"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC PILIPINAS (IMO 9404613), register number 18224L"|S813|+2026-12-28T00:00:00Z/11
+Q85982408|P1448|en:"Sofrana Tourville"|P582|+2016-00-00T00:00:00Z/9|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC PILIPINAS (IMO 9404613), register number 18224L"|S813|+2026-12-28T00:00:00Z/11
+Q85982408|Aen|"Sofrana Tourville"
+Q85982408|P1448|en:"Dora C"|P582|+2015-00-00T00:00:00Z/9|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC PILIPINAS (IMO 9404613), register number 18224L"|S813|+2026-12-28T00:00:00Z/11
+Q85982408|Aen|"Dora C"
+Q85982408|P1448|en:"Southern Lily"|P582|+2014-00-00T00:00:00Z/9|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC PILIPINAS (IMO 9404613), register number 18224L"|S813|+2026-12-28T00:00:00Z/11
+Q85982408|Aen|"Southern Lily"
+Q85982408|P1448|en:"Southern Fleur"|P582|+2012-00-00T00:00:00Z/9|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC PILIPINAS (IMO 9404613), register number 18224L"|S813|+2026-12-28T00:00:00Z/11
+Q85982408|Aen|"Southern Fleur"
++Q85982408|P1448|en:"Dora C"|P582|+2009-00-00T00:00:00Z/9|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC PILIPINAS (IMO 9404613), register number 18224L"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q85982408$55D7B84E-C15D-44D3-97DD-AB118D45EE0F
+-STATEMENT|Q85982408$BA34FE3F-2F95-4049-B006-E17846F940E1
+-STATEMENT|Q85982408$EAA6060A-6C35-40A2-B0D3-9DBC9B4C97EF
+Q84259689|P8047|Q233|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC VENUS (IMO 9817884), register number 42699P"|S813|+2026-12-28T00:00:00Z/11
+Q84259689|P532|Q23800|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC VENUS (IMO 9817884), register number 42699P"|S813|+2026-12-28T00:00:00Z/11
+Q84259689|P2317|"9HA4890"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC VENUS (IMO 9817884), register number 42699P"|S813|+2026-12-28T00:00:00Z/11
+Q84259689|P1093|19035|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC VENUS (IMO 9817884), register number 42699P"|S813|+2026-12-28T00:00:00Z/11
+Q84259689|P2790|8159|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC VENUS (IMO 9817884), register number 42699P"|S813|+2026-12-28T00:00:00Z/11
+Q84259689|P4519|23439U191118|P1013|Q1332978|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC VENUS (IMO 9817884), register number 42699P"|S813|+2026-12-28T00:00:00Z/11
+Q84259689|P2043|172U11573|P1013|Q2358152|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC VENUS (IMO 9817884), register number 42699P"|S813|+2026-12-28T00:00:00Z/11
+Q84259689|P2261|28.39U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC VENUS (IMO 9817884), register number 42699P"|S813|+2026-12-28T00:00:00Z/11
+Q84259689|P2262|9.5U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC VENUS (IMO 9817884), register number 42699P"|S813|+2026-12-28T00:00:00Z/11
+Q84259689|P176|Q107072485|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC VENUS (IMO 9817884), register number 42699P"|S813|+2026-12-28T00:00:00Z/11
+Q84259689|P617|"YZJ2015-2316"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC VENUS (IMO 9817884), register number 42699P"|S813|+2026-12-28T00:00:00Z/11
+Q84259689|P1448|en:"CNC Venus"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC VENUS (IMO 9817884), register number 42699P"|S813|+2026-12-28T00:00:00Z/11
+Q84259689|P1448|en:"Sabre Trader"|P582|+2018-00-00T00:00:00Z/9|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CNC VENUS (IMO 9817884), register number 42699P"|S813|+2026-12-28T00:00:00Z/11
+Q84259689|Aen|"Sabre Trader"
+-STATEMENT|Q84259689$38EE11C6-5617-4DD1-A8B2-98B45C7A6A69
+Q84263913|Len|"CNC Padma"
+Q84263913|Lnb|"CNC Padma"
+Q84263913|Aen|"Cape Monterey"
+Q84263913|Anb|"Cape Monterey"
+Q85982408|Len|"CNC Pilipinas"
+Q85982408|Lnb|"CNC Pilipinas"
+Q85982408|Anb|"Sofrana Tourville"
+Q84259689|Len|"CNC Venus"
+Q84259689|Lnb|"CNC Venus"
+Q84259689|Anb|"Sabre Trader"
