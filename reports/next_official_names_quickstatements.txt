@@ -1,0 +1,40 @@
+Q10386346|P1448|en:"USS LST-129"|P580|+1943-10-23T00:00:00Z/11|P582|+1944-12-05T00:00:00Z/11|S854|"https://www.navsource.net/archives/10/16/160129.htm"|S1476|en:"NavSource Online: LST-129"|S813|+2026-12-27T00:00:00Z/11
+Q10386346|P1448|en:"USS Cohasset"|P580|+1944-12-05T00:00:00Z/11|S854|"https://www.navsource.net/archives/10/16/160129.htm"|S1476|en:"NavSource Online: LST-129"|S813|+2026-12-27T00:00:00Z/11
+Q11703289|P1448|en:"USS Eugenie"|P580|+1863-07-09T00:00:00Z/11|P582|+1864-01-21T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/86/86898.htm"|S1476|en:"NavSource Online: Eugenie (II)"|S813|+2026-12-27T00:00:00Z/11
+Q11703289|P1448|en:"USS Glasgow"|P580|+1864-01-21T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/86/86898.htm"|S1476|en:"NavSource Online: Eugenie (II)"|S813|+2026-12-27T00:00:00Z/11
+Q7867091|P1448|en:"USS Agawam"|P580|+1917-10-20T00:00:00Z/11|P582|+1918-08-19T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170570.htm"|S1476|en:"NavSource Online: SP-570 Natick"|S813|+2026-12-28T00:00:00Z/11
+Q7867091|P1448|en:"USS Natick"|P580|+1918-08-19T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170570.htm"|S1476|en:"NavSource Online: SP-570 Natick"|S813|+2026-12-28T00:00:00Z/11
+Q7867719|P1448|en:"USS Bignonia"|P580|+1864-09-14T00:00:00Z/11|P582|+1865-07-12T00:00:00Z/11|S854|"https://www.navsource.net/archives/14/08956.htm"|S1476|en:"NavSource Online: Bignonia"|S813|+2026-12-27T00:00:00Z/11
+Q7867719|P1448|en:"USS Balize"|P580|+1865-07-12T00:00:00Z/11|S854|"https://www.navsource.net/archives/14/08956.htm"|S1476|en:"NavSource Online: Bignonia"|S813|+2026-12-27T00:00:00Z/11
+Q7867757|P1448|en:"USS Blue Ridge"|P580|+1918-10-17T00:00:00Z/11|P582|+1919-08-18T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/172432.htm"|S1476|en:"NavSource Online: ID-2432 Blue Ridge"|S813|+2026-12-28T00:00:00Z/11
+Q7867757|P1448|en:"USS Avalon"|P580|+1919-08-18T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/172432.htm"|S1476|en:"NavSource Online: ID-2432 Blue Ridge"|S813|+2026-12-28T00:00:00Z/11
+Q7868505|P1448|en:"USS Concord"|P580|+1917-11-20T00:00:00Z/11|P582|+1920-11-20T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170773.htm"|S1476|en:"NavSource Online: SP-773 Concord"|S813|+2026-12-28T00:00:00Z/11
+Q7868505|P1448|en:"USS Mendota"|P580|+1920-11-20T00:00:00Z/11|P582|+1932-01-30T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170773.htm"|S1476|en:"NavSource Online: SP-773 Concord"|S813|+2026-12-28T00:00:00Z/11
+Q7868505|P1448|en:"USS Muscotah"|P580|+1932-01-30T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170773.htm"|S1476|en:"NavSource Online: SP-773 Concord"|S813|+2026-12-28T00:00:00Z/11
+Q7868719|P1448|en:"USS Dale"|P580|+1839-12-11T00:00:00Z/11|P582|+1904-11-30T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/86/86018.htm"|S1476|en:"NavSource Online: Dale (I)"|S813|+2026-12-27T00:00:00Z/11
+Q7868719|P1448|en:"USS Oriole"|P580|+1904-11-30T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/86/86018.htm"|S1476|en:"NavSource Online: Dale (I)"|S813|+2026-12-27T00:00:00Z/11
+Q7869530|P1448|en:"USS Fulton"|P580|+1917-09-22T00:00:00Z/11|P582|+1918-04-11T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170247.htm"|S1476|en:"NavSource Online: SP-247 Fulton"|S813|+2026-12-28T00:00:00Z/11
+Q7869530|P1448|en:"USS SP-247"|P580|+1918-04-11T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170247.htm"|S1476|en:"NavSource Online: SP-247 Fulton"|S813|+2026-12-28T00:00:00Z/11
+Q7870919|P1448|en:"USS LST-1038"|P580|+1945-02-05T00:00:00Z/11|P582|+1955-07-01T00:00:00Z/11|S854|"https://www.navsource.net/archives/10/16/161038.htm"|S1476|en:"NavSource Online: LST-1038 Monroe County"|S813|+2026-12-27T00:00:00Z/11
+Q7870919|P1448|en:"USS Monroe County"|P580|+1955-07-01T00:00:00Z/11|S854|"https://www.navsource.net/archives/10/16/161038.htm"|S1476|en:"NavSource Online: LST-1038 Monroe County"|S813|+2026-12-27T00:00:00Z/11
+Q7871882|P1448|en:"USS Tennessee"|P580|+1862-05-08T00:00:00Z/11|P582|+1864-09-01T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/86/86338.htm"|S1476|en:"NavSource Online: Mobile (I)"|S813|+2026-12-27T00:00:00Z/11
+Q7871882|P1448|en:"USS Mobile"|P580|+1864-09-01T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/86/86338.htm"|S1476|en:"NavSource Online: Mobile (I)"|S813|+2026-12-27T00:00:00Z/11
+Q7871983|P1448|en:"USS Kilauea"|P580|+1941-05-16T00:00:00Z/11|P582|+1943-03-17T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/05/0504.htm"|S1476|en:"NavSource Online: AE-4 Mount Baker"|S813|+2026-12-28T00:00:00Z/11
+Q7871983|P1448|en:"USS Mount Baker"|P580|+1943-03-17T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/05/0504.htm"|S1476|en:"NavSource Online: AE-4 Mount Baker"|S813|+2026-12-28T00:00:00Z/11
+Q7872102|P1448|en:"USS Ranger"|P580|+1876-11-27T00:00:00Z/11|P582|+1917-10-30T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/09023.htm"|S1476|en:"NavSource Online: IX-18 Nantucket"|S813|+2026-12-27T00:00:00Z/11
+Q7872102|P1448|en:"USS Rockport"|P580|+1917-10-30T00:00:00Z/11|P582|+1918-02-20T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/09023.htm"|S1476|en:"NavSource Online: IX-18 Nantucket"|S813|+2026-12-27T00:00:00Z/11
+Q7872102|P1448|en:"USS Nantucket"|P580|+1918-02-20T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/09023.htm"|S1476|en:"NavSource Online: IX-18 Nantucket"|S813|+2026-12-27T00:00:00Z/11
+Q944436|P1448|en:"USS Constitution"|P580|+1798-07-22T00:00:00Z/11|P582|+1917-12-01T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/46/46021.htm"|S1476|en:"NavSource Online: IX-21 Constitution"|S813|+2026-12-27T00:00:00Z/11
+Q944436|P1448|en:"USS Old Constitution"|P580|+1917-12-01T00:00:00Z/11|P582|+1925-07-24T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/46/46021.htm"|S1476|en:"NavSource Online: IX-21 Constitution"|S813|+2026-12-27T00:00:00Z/11
++Q944436|P1448|en:"USS Constitution"|P580|+1925-07-24T00:00:00Z/11|S854|"https://www.navsource.net/archives/09/46/46021.htm"|S1476|en:"NavSource Online: IX-21 Constitution"|S813|+2026-12-27T00:00:00Z/11
+Q10386346|Aen|"USS Cohasset"
+Q11703289|Aen|"USS Glasgow"
+Q7867719|Aen|"USS Balize"
+Q7867757|Aen|"USS Avalon"
+Q7868505|Aen|"USS Mendota"|"USS Muscotah"
+Q7868719|Aen|"USS Oriole"
+Q7869530|Aen|"USS SP-247"
+Q7870919|Aen|"USS Monroe County"
+Q7871882|Aen|"USS Tennessee"
+Q7871983|Aen|"USS Kilauea"
+Q944436|Aen|"USS Old Constitution"
