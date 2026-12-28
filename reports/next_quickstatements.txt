@@ -439,3 +439,15 @@ Q52345430|P2317|"YJSC8"|S854|"https://www.vesselfinder.com/vessels/details/91576
 Q114987966|P2317|"SSCC"|S854|"https://www.vesselfinder.com/vessels/details/9208875"|S1476|en:"VesselFinder: WADI ALRAYAN (IMO 9208875)"|S813|+2026-12-28T00:00:00Z/11
 Q117019728|P2317|"3E2286"|S854|"https://www.vesselfinder.com/vessels/details/9159646"|S1476|en:"VesselFinder: SHUN LONG (IMO 9159646)"|S813|+2026-12-28T00:00:00Z/11
 -STATEMENT|Q83650630$07C3FC5F-DFA1-4DF6-8D3E-3B20DC63C76D
+Q105769051|Len|"CMA CGM Perth"
+Q105769051|Lde|"CMA CGM Perth"
+Q105769051|Lnb|"CMA CGM Perth"
+Q105769051|Lpap|"CMA CGM Perth"
+Q105769051|Lmul|"CMA CGM Perth"
+Q105769051|Aen|"Argos"
+Q105769051|P1448|en:"CMA CGM Perth"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9477787/cma-cgm-perth"|S1476|en:"CMA CGM Group fleet: CMA CGM Perth"|S813|+2026-12-27T00:00:00Z/11
+Q52345430|Len|"TB Taiyuan"
+Q52345430|Lnb|"TB Taiyuan"
+Q52345430|Lpap|"TB Taiyuan"
+Q52345430|Lmul|"TB Taiyuan"
+Q52345430|Aen|"YM Hamburg"
