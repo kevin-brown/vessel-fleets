@@ -1,6 +1,6 @@
 # Royal Navy fleet review, 28 December 2026
 
-**Earlier batches have been run** (92874, 92890, 93030, 93094 and 93457, plus the items created in 93352 and 93368). A new batch of IMO and MMSI numbers, `next_quickstatements.txt` (58 lines: IMO, MMSI, flags and a pennant number), is waiting to run.
+**Earlier batches have been run** (92874, 92890, 93030, 93094 and 93457, plus the items created in 93352 and 93368). A new batch of IMO and MMSI numbers, `next_quickstatements.txt` (59 lines: IMO, MMSI, flags and a pennant number), is waiting to run.
 
 Scope: ships and submarines commissioned in the Royal Navy, and chartered ships. The Royal Fleet Auxiliary and uncommissioned XV craft are left out.
 
@@ -83,7 +83,7 @@ From `data/wikidata/royal_navy.csv` and Wikidata on 28 December 2026. HMS Vega, 
 | [HMS Trent](https://www.wikidata.org/wiki/Q30605743) | 9752072 | 232003590 | start date |
 | [HMS Trumpeter](https://www.wikidata.org/wiki/Q5634701) | — | 232002978* | IMO, start date, length, tonnage |
 | [HMS Tyne](https://www.wikidata.org/wiki/Q5634722) | 9261322 | 234605000 | start date, tonnage |
-| [HMS Vanguard](https://www.wikidata.org/wiki/Q1565648) | — | — | IMO, MMSI, flag, start date, length, tonnage |
+| [HMS Vanguard](https://www.wikidata.org/wiki/Q1565648) | 4666199* | — | MMSI, flag, start date, length, tonnage |
 | [HMS Vengeance](https://www.wikidata.org/wiki/Q2524872) | — | — | IMO, MMSI, start date, tonnage |
 | [HMS Victorious](https://www.wikidata.org/wiki/Q2265666) | — | — | IMO, MMSI, start date, tonnage |
 | [HMS Victory](https://www.wikidata.org/wiki/Q213958) | — | — | IMO, MMSI, pennant no., flag, start date, tonnage |
