@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 191
+- **No end date:** 177
 - **A date but no source:** 2
 
 Current as of 27 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -22,31 +22,23 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | Lyon's Whelp | [Q6709608](https://www.wikidata.org/wiki/Q6709608) | 1628 full-rigged pinnace | [article](https://en.wikipedia.org/wiki/Lyon%27s_Whelp) |
 | HMS Fanfan | [Q111944484](https://www.wikidata.org/wiki/Q111944484) | 1666 ketch | [article](https://en.wikipedia.org/wiki/HMS_Fanfan_%281666%29) |
 
-### 1700s (31)
+### 1700s (23)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
-| HMS Trial | [Q131379439](https://www.wikidata.org/wiki/Q131379439) | 1709 Jamaica-class sloop-of-war |  |
 | HMS Happy | [Q131379504](https://www.wikidata.org/wiki/Q131379504) | 1711 Hazard-class sloop-of-war |  |
 | HMS Dursley Galley | [Q131375244](https://www.wikidata.org/wiki/Q131375244) | 1718 sixth-rate frigate |  |
 | HMS Lyme | [Q131375256](https://www.wikidata.org/wiki/Q131375256) | 1720 sixth-rate frigate of the 1719 Establishment Group |  |
 | HMS Spy | [Q131379608](https://www.wikidata.org/wiki/Q131379608) | 1721 Cruizer-class sloop-of-war |  |
-| HMS Shark | [Q131379636](https://www.wikidata.org/wiki/Q131379636) | 1723 Shark-class sloop-of-war |  |
 | HMS Happy | [Q131379631](https://www.wikidata.org/wiki/Q131379631) | 1725 Shark-class sloop-of-war |  |
-| HMS Drake | [Q131379656](https://www.wikidata.org/wiki/Q131379656) | 1729 Drake-class sloop-of-war |  |
 | HMS Dolphin's Prize | [Q28232253](https://www.wikidata.org/wiki/Q28232253) | 1740s brig-sloop | [article](https://en.wikipedia.org/wiki/HMS_Dolphins_Prize) |
-| HMS Phoenix | [Q131377459](https://www.wikidata.org/wiki/Q131377459) | 1741 sixth-rate frigate of the 1741 Establishment Group |  |
 | HMS Arundel | [Q131377562](https://www.wikidata.org/wiki/Q131377562) | 1746 sixth-rate frigate of the 1745 Establishment Group |  |
 | HMS Deal Castle | [Q131377522](https://www.wikidata.org/wiki/Q131377522) | 1746 sixth-rate frigate of the Modified 1741 Establishment Group |  |
 | HMS Peggy | [Q131380340](https://www.wikidata.org/wiki/Q131380340) | 1749 Wasp-class sloop-of-war |  |
 | HMS Roman Emperor | [Q131382096](https://www.wikidata.org/wiki/Q131382096) | 1757 sloop-of-war |  |
 | HMS St John | [Q5634445](https://www.wikidata.org/wiki/Q5634445) | 1760s schooner | [article](https://en.wikipedia.org/wiki/HMS_St_John_%281764%29) |
-| HMS Nautilus | [Q131382116](https://www.wikidata.org/wiki/Q131382116) | 1762 sloop-of-war |  |
-| HMS Vulture | [Q131382124](https://www.wikidata.org/wiki/Q131382124) | 1763 Swift-class sloop-of-war |  |
 | HMS Maria | [Q109967480](https://www.wikidata.org/wiki/Q109967480) | 1770s schooner | [article](https://en.wikipedia.org/wiki/HMS_Maria_%281776%29) |
-| HMS Lively | [Q131386956](https://www.wikidata.org/wiki/Q131386956) | 1779 sloop-of-war |  |
 | HMS Endeavour | [Q18160265](https://www.wikidata.org/wiki/Q18160265) | 1781 schooner | [article](https://en.wikipedia.org/wiki/HMS_Endeavour_%281781%29) |
-| HMS Myrmidon | [Q131379198](https://www.wikidata.org/wiki/Q131379198) | 1781 sixth-rate frigate |  |
 | HMS Tisiphone | [Q129993286](https://www.wikidata.org/wiki/Q129993286) | 1781 Tisiphone-class fireship |  |
 | HMS Assistant | [Q1564338](https://www.wikidata.org/wiki/Q1564338) | 1791 gun-brig | [article](https://en.wikipedia.org/wiki/HMS_Assistant) |
 | HMS Aimwell | [Q131369657](https://www.wikidata.org/wiki/Q131369657) | 1794 Conquest-class gun-brig |  |
@@ -58,7 +50,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Safeguard | [Q131370264](https://www.wikidata.org/wiki/Q131370264) | 1797 gun-brig |  |
 | HMS Swinger | [Q5634548](https://www.wikidata.org/wiki/Q5634548) | 1798 schooner | [article](https://en.wikipedia.org/wiki/HMS_Swinger_%281798%29) |
 
-### 1800 to 1859 (43)
+### 1800 to 1859 (39)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -80,7 +72,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Prince Arthur | [Q131361823](https://www.wikidata.org/wiki/Q131361823) | 1808 Cherokee-class brig-sloop |  |
 | HMS Theban | [Q130388206](https://www.wikidata.org/wiki/Q130388206) | 1809 Apollo-class fifth-rate frigate |  |
 | HMS Chatham | [Q130388160](https://www.wikidata.org/wiki/Q130388160) | 1811 Aid-class storeship |  |
-| HMS Hasty | [Q131369551](https://www.wikidata.org/wiki/Q131369551) | 1812 Bold-class gun-brig |  |
 | HMS Lacedemonian | [Q130600949](https://www.wikidata.org/wiki/Q130600949) | 1812 Leda-class fifth-rate frigate |  |
 | HMS Araxes | [Q130600970](https://www.wikidata.org/wiki/Q130600970) | 1813 Leda-class fifth-rate frigate |  |
 | HMS Clinker | [Q131369598](https://www.wikidata.org/wiki/Q131369598) | 1813 Bold-class gun-brig |  |
@@ -96,17 +87,14 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Towey | [Q130611102](https://www.wikidata.org/wiki/Q130611102) | 1814 Conway-class post ship |  |
 | HMS Atholl | [Q122073057](https://www.wikidata.org/wiki/Q122073057) | 1820 Atholl-class corvette |  |
 | HMS Investigator | [Q5632884](https://www.wikidata.org/wiki/Q5632884) | 1823 survey vessel | [article](https://en.wikipedia.org/wiki/HMS_Investigator_%281823%29) |
-| HMS Harpy | [Q130604296](https://www.wikidata.org/wiki/Q130604296) | 1825 Cherokee-class brig-sloop |  |
-| HMS Charybdis | [Q130604316](https://www.wikidata.org/wiki/Q130604316) | 1831 Cherokee-class brig-sloop |  |
 | HMS Swift | [Q131401331](https://www.wikidata.org/wiki/Q131401331) | 1835 Alert-class brig-sloop |  |
-| HMS Dolphin | [Q131401053](https://www.wikidata.org/wiki/Q131401053) | 1838 Pandora-class brig-sloop |  |
 | HMS Ranger | [Q131401338](https://www.wikidata.org/wiki/Q131401338) | 1840 Alert-class brig-sloop |  |
 | HMS Spy | [Q131401059](https://www.wikidata.org/wiki/Q131401059) | 1841 Pandora-class brig-sloop |  |
 | HMS Espigle | [Q131401916](https://www.wikidata.org/wiki/Q131401916) | 1844 gun-brig |  |
 | HMS Liberty | [Q131401306](https://www.wikidata.org/wiki/Q131401306) | 1850 Racer-class brig-sloop |  |
 | HMY Victoria and Albert II | [Q9001759](https://www.wikidata.org/wiki/Q9001759) | 1855 royal yacht | [article](https://en.wikipedia.org/wiki/HMY_Victoria_and_Albert_%281855%29) |
 
-### 1860 to 1913 (46)
+### 1860 to 1913 (45)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -125,7 +113,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Ivanhoe | [Q103772046](https://www.wikidata.org/wiki/Q103772046) | 1898 naval trawler |  |
 | HMS Melik | [Q131303085](https://www.wikidata.org/wiki/Q131303085) | 1898 Woodcock-class river gunboat |  |
 | HMS Woodcock | [Q131303018](https://www.wikidata.org/wiki/Q131303018) | 1898 Heron-class river gunboat |  |
-| HMS Woodlark | [Q131303047](https://www.wikidata.org/wiki/Q131303047) | 1898 Woodcock-class river gunboat |  |
 | HMS Merlin | [Q131308252](https://www.wikidata.org/wiki/Q131308252) | 1899 naval trawler |  |
 | RMS Kildonan Castle | [Q115805525](https://www.wikidata.org/wiki/Q115805525) | 1899 liner converted to armed merchant cruiser | [article](https://en.wikipedia.org/wiki/RMS_Kildonan_Castle) |
 | HMS Kinsha | [Q131303205](https://www.wikidata.org/wiki/Q131303205) | 1900 river gunboat |  |
@@ -176,12 +163,11 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Pegasus | [Q5633711](https://www.wikidata.org/wiki/Q5633711) | 1944 aircraft carrier, never built |  |
 | HMS Oudenarde | [Q18762953](https://www.wikidata.org/wiki/Q18762953) | 1945 Battle-class destroyer |  |
 
-### After 1945 (2)
+### After 1945 (1)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
 | HMS Blunham | [Q5631611](https://www.wikidata.org/wiki/Q5631611) | 1953 Ham-class inshore minesweeper | [article](https://en.wikipedia.org/wiki/HMS_Blunham) |
-| HMS Cutlass | [Q130614152](https://www.wikidata.org/wiki/Q130614152) | 1970 Scimitar-class fast training boat |  |
 
 ### Year not in the description (52)
 
