@@ -15,16 +15,24 @@
 
 | Source | Ships | Items |
 |---|---|---|
-| CMA CGM ship pages | 27 | 27 |
-| IMO GISIS | 20 | 20 |
+| CMA CGM ship pages | 41 | 41 |
+| IMO GISIS | 21 | 21 |
 | Bureau Veritas | 1 | 1 |
 
 ## CMA CGM ship pages
 
 | Ship | IMO | Could fill | Link |
 |---|---|---|---|
+| ANL Gippsland | 9532800 | operator | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9532800/anl-gippsland) |
+| ANL Rotorua | 9670107 | operator | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9670107/anl-rotorua) |
+| ANL Wangaratta | 9334167 | operator | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334167/anl-wangaratta) |
+| ANL Wyong | 9334155 | operator | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334155/anl-wyong) |
+| APL Antwerp | 9532795 | operator | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9532795/apl-antwerp) |
 | APL Boston | 9597496 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597496/apl-boston) |
 | APL Columbus | 9597525 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597525/apl-columbus) |
+| APL Danube | 9674517 | operator | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9674517/apl-danube) |
+| APL Maytha | 1105364 | operator | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1105364/apl-maytha) |
+| APL Molly | 1105376 | operator | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1105376/apl-molly) |
 | APL New York | 9597484 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597484/apl-new-york) |
 | APL Vancouver | 9597472 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597472/apl-vancouver) |
 | BLPL Trust | 9119660 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9119660/blpl-trust) |
@@ -44,6 +52,12 @@
 | CMA CGM Puerto Antioquia | 9275050 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9275050/cma-cgm-puerto-antioquia) |
 | CMA CGM Rigoletto | 9299654 | net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9299654/cma-cgm-rigoletto) |
 | CMA CGM San Antonio | 9294173 | net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9294173/cma-cgm-san-antonio) |
+| CNC Jawa | 9963748 | operator | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9963748/cnc-jawa) |
+| CNC Jupiter | 9836672 | operator | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9836672/cnc-jupiter) |
+| CNC Padma | 9676199 | operator | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9676199/cnc-padma) |
+| CNC Pilipinas | 9404613 | operator | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9404613/cnc-pilipinas) |
+| CNC Sulawesi | 9963736 | operator | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9963736/cnc-sulawesi) |
+| CNC Venus | 9817884 | operator | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9817884/cnc-venus) |
 | Cachalot | 9212022 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9212022/cachalot) |
 | Kingston Trader | 9162679 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9162679/kingston-trader) |
 | Lodur | 9219381 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9219381/lodur) |
@@ -70,6 +84,7 @@
 | CMA CGM Vitoria | 9434905 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9434905) |
 | CMA CGM Xiamen | 9400069 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9400069) |
 | CMA CGM Zingaro | 9926192 | delivery date (month) | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9926192) |
+| CNC Pilipinas | 9404613 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9404613) |
 | De Xin Shang Hai | 1061843 | build date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1061843) |
 | Ding Xiang Fu Xing | 1155462 | build date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1155462) |
 | He Run Xiang Mao | 1054840 | build date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1054840) |
@@ -171,27 +186,6 @@ Sources: the [CMA CGM fleet list](https://www.cmacgm-group.com/en/group/at-a-gla
 Another 44 ships on the list are due in 2027 or 2028 and have no item.
 
 The fleet is about 700 ships. Chartered ships that do not carry a CMA CGM name are not covered here.
-
-### APL, ANL and CNC names on the BV register
-
-These appear in the BV Fleet search (27 December 2026) but not in the fleet data. BV does not name the operator, so check each CMA CGM page before adding it.
-
-| Ship (CMA CGM page) | IMO | Wikidata item |
-|---|---|---|
-| [APL Antwerp](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9532795/apl-antwerp) | [9532795](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9532795) | none found |
-| [APL Danube](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9674517/apl-danube) | [9674517](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9674517) | [Q101921189](https://www.wikidata.org/wiki/Q101921189) |
-| [APL Maytha](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1105364/apl-maytha) | [1105364](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1105364) | none found |
-| [APL Molly](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1105376/apl-molly) | [1105376](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1105376) | none found |
-| [ANL Gippsland](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9532800/anl-gippsland) | [9532800](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9532800) | none found |
-| [ANL Rotorua](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9670107/anl-rotorua) | [9670107](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9670107) | [Q117028635](https://www.wikidata.org/wiki/Q117028635) |
-| [ANL Wangaratta](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334167/anl-wangaratta) | [9334167](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9334167) | [Q83489424](https://www.wikidata.org/wiki/Q83489424) |
-| [ANL Wyong](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334155/anl-wyong) | [9334155](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9334155) | [Q105764889](https://www.wikidata.org/wiki/Q105764889) |
-| [CNC Jawa](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9963748/cnc-jawa) | [9963748](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9963748) | none found |
-| [CNC Jupiter](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9836672/cnc-jupiter) | [9836672](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9836672) | [Q104379565](https://www.wikidata.org/wiki/Q104379565) |
-| [CNC Padma](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9676199/cnc-padma) | [9676199](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9676199) | [Q84263913](https://www.wikidata.org/wiki/Q84263913) |
-| [CNC Pilipinas](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9404613/cnc-pilipinas) | [9404613](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9404613) | [Q85982408](https://www.wikidata.org/wiki/Q85982408) |
-| [CNC Sulawesi](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9963736/cnc-sulawesi) | [9963736](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9963736) | none found |
-| [CNC Venus](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9817884/cnc-venus) | [9817884](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9817884) | [Q84259689](https://www.wikidata.org/wiki/Q84259689) |
 
 ## Ship history pages to pull
 
