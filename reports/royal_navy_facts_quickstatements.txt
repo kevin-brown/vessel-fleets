@@ -75,3 +75,6 @@ Q131304846|P879|"MI.22"|S854|"https://www.dreadnoughtproject.org/tfs/index.php/H
 -STATEMENT|Q131303205$0be45b7f-41b4-0517-46d2-51bc6f410993
 Q131303205|P176|Q2578470|S854|"https://www.naval-history.net/OWShips-WW1-11-HMS_Kinsha.htm"|S813|+2026-12-28T00:00:00Z/11
 Q131303205|P176|Q2578470|S854|"https://www.dreadnoughtproject.org/tfs/index.php/H.M.S._Kinsha_(1900)"|S813|+2026-12-28T00:00:00Z/11
+Q131308286|P137|Q172771|P580|+1915-06-05T00:00:00Z/11|S854|"https://www.naval-history.net/OWShips-WW1-33-HMS_Atalanta.htm"|S813|+2026-12-28T00:00:00Z/11
+Q131308286|P879|"020"|S854|"https://www.naval-history.net/OWShips-WW1-33-HMS_Atalanta.htm"|S813|+2026-12-28T00:00:00Z/11
+Q131308286|P1093|1303|S854|"https://www.naval-history.net/OWShips-WW1-33-HMS_Atalanta.htm"|S813|+2026-12-28T00:00:00Z/11
