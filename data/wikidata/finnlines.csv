@@ -1,5 +1,4 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
-Finnlines,Finnlines,Finnbirch,7528609,265119000,Sweden,,,1987,,,155.99,15396,,,https://www.wikidata.org/wiki/Q1417674
 Finnlines,Finnlines,IMO 9010163,9010163,266262000,Sweden,,,1995,,,183,32534,,,https://www.wikidata.org/wiki/Q10573065
 Finnlines,Finnlines,Finntrader,9017769,266239000,Sweden,,,1995,,,183,32534,,,https://www.wikidata.org/wiki/Q1418265
 Finnlines,Finnlines,Finnfellow,9145164,230637000,Finland,,,2000,,,188.30,33724,,,https://www.wikidata.org/wiki/Q10573063

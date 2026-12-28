@@ -97,7 +97,6 @@ Indian Navy,Indian Navy,INS Batti Malv,,,India,,,,,,,,,,https://www.wikidata.org
 Indian Navy,Indian Navy,INS Vikramaditya,,419000033,India,,,2014,,,284,,,,https://www.wikidata.org/wiki/Q3284481
 Indian Navy,Indian Navy,INS Ranvir,,,India,,,,,,,,,,https://www.wikidata.org/wiki/Q3520873
 Indian Navy,Indian Navy,INS Rana,,,India,,,,,,,,,,https://www.wikidata.org/wiki/Q3521714
-Indian Navy,Indian Navy,INS Khukri,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q3532413
 Indian Navy,Indian Navy,INS Jalashwa,,,India,,,,,,,,,,https://www.wikidata.org/wiki/Q3595557
 Indian Navy,Indian Navy,INS Saryu,,,India,,,,,,,,,,https://www.wikidata.org/wiki/Q4166334
 Indian Navy,Indian Navy,INS Kabra,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q5103968
@@ -105,8 +104,8 @@ Indian Navy,Indian Navy,HMIS Assam,,,India,,,,,,,,,,https://www.wikidata.org/wik
 Indian Navy,Indian Navy,HMIS Cauvery,,,India,,,,,,,,,,https://www.wikidata.org/wiki/Q5631024
 Indian Navy,Indian Navy,HMIS Indus,,,India,,,,,,90.32,,,,https://www.wikidata.org/wiki/Q5631035
 Indian Navy,Indian Navy,HMIS Kistna,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q5631038
-Indian Navy,Indian Navy,HMS Hildersham,,,United Kingdom,,,,,,,,,,https://www.wikidata.org/wiki/Q5632786
-Indian Navy,Indian Navy,HMS Littleham,,,United Kingdom,1955,,,,,,,,,https://www.wikidata.org/wiki/Q5633142
+Indian Navy,Indian Navy,HMS Hildersham,,,United Kingdom,,,1954,,,,,,,https://www.wikidata.org/wiki/Q5632786
+Indian Navy,Indian Navy,HMS Littleham,,,United Kingdom,1955,,1954,,,,,,,https://www.wikidata.org/wiki/Q5633142
 Indian Navy,Indian Navy,INS Abhay,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q5972457
 Indian Navy,Indian Navy,INS Airavat,,,India,,,,,,,,,,https://www.wikidata.org/wiki/Q5972460
 Indian Navy,Indian Navy,INS Ambuda,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q5972462

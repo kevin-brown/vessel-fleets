@@ -67,6 +67,7 @@ Weighing evidence:
 - An announcement is not a completed sale, and a charter's expiry date is not a redelivery.
 - A sailing schedule does not show who operates a ship: lines share space.
 - Wikipedia and ship trackers give leads, not references.
+- Look up Wikipedia pages in the data dumps, which you can and should use. See [references/sources.md](references/sources.md#wikipedia).
 - Give dates only as precisely as the source does. If you infer one, such as an end date from the next period's start, say so in the report.
 
 Registry lookups:
