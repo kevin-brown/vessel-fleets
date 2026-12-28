@@ -62,13 +62,19 @@ These files are lint clean and have not been previewed against live items. Run e
 | `next_unmatched_quickstatements.txt` | 113 | Ends the Navy statement for ships matching had missed: HM landing ships and patrol craft, 26 war losses from the Navy's casualty list, 47 other ships NavSource shows as lost in service, Vigra and Hessa, and 11 other ships now in foreign navies |
 | `next_event_conflicts_quickstatements.txt` | 3 | Events whose date disagrees with Wikidata, with no second source yet. Do not run |
 
+## In progress
+
+- **Yard and district tugs:** the four NavSource tug lists are crawled (581 pages) and 564 tugs added to `data/navsource/us_navy_ships.csv`. 84 ships on the Navy list share a name with a tug page. No lines yet: tug names were reused, so each needs its identity settled first.
+- **Wikipedia:** downloading the articles for 2,130 listed ships from the data dump, to find when each left the Navy. Lines from them will cite "imported from English Wikipedia" with a link to the revision, in a separate file.
+- **Section patrol craft (SP):** every page on https://www.navsource.net/archives/12/17idx.htm is already downloaded. About 400 ships on the Navy list share a name with one of them, and most of those pages have wording about leaving service. Not yet matched or turned into lines.
+
 ## NavSource
 
 4,464 lines on 1,159 items cite NavSource, a volunteer-run archive, not an official record. Drop lines containing `navsource.net` if you want official sources only.
 
 ### Covered
 
-Amphibious ships (LSTs and the rest), fleet oilers, T-AGOS, destroyers, Old Navy steam and sail, mine warfare, patrol vessels, auxiliaries, destroyer escorts, frigates, submarines, cruisers, battleships and carriers. `data/navsource/us_navy_ships.csv` keeps the facts from 17,164 entries, 1,722 of them matched to a Wikidata item. Unmatched rows can be matched later or used for new items.
+Yard and district tugs, amphibious ships (LSTs and the rest), fleet oilers, T-AGOS, destroyers, Old Navy steam and sail, mine warfare, patrol vessels, auxiliaries, destroyer escorts, frigates, submarines, cruisers, battleships and carriers. `data/navsource/us_navy_ships.csv` keeps the facts from 17,728 entries, 1,722 of them matched to a Wikidata item. Unmatched rows can be matched later or used for new items.
 
 ### How ships were matched
 
