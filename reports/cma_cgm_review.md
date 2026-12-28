@@ -19,7 +19,7 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 |---|---|---|
 | CMA CGM ship pages | 116 | 282 |
 | IMO GISIS | 21 | 33 |
-| ABS | 1 | 4 |
+| ABS | 1 | 5 |
 | Bureau Veritas | 1 | 1 |
 
 ## CMA CGM ship pages
@@ -173,7 +173,7 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 
 | Ship | IMO | Could fill | Link |
 |---|---|---|---|
-| CMA CGM MEKONG | 9718105 | home port, yard no., keel date, build date | [record](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9718105) |
+| CMA CGM MEKONG | 9718105 | home port, yard no., keel date, build date, flag and name history (second source) | [record](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9718105) |
 
 ## Bureau Veritas
 

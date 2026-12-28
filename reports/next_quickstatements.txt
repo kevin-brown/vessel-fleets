@@ -2480,3 +2480,29 @@ Q84262261|P617|"4153"|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?Im
 Q84262261|P793|Q14592615|P585|+2009-07-30T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9450349"|S1476|en:"ABS Record: CMA CGM AIDA (IMO 9450349), class number 09304916"|S813|+2026-12-28T00:00:00Z/11
 Q84262261|P571|+2009-12-18T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9450349"|S1476|en:"ABS Record: CMA CGM AIDA (IMO 9450349), class number 09304916"|S813|+2026-12-28T00:00:00Z/11
 Q84262261|P2043|332.27U11573|P1013|Q2358152|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9450349"|S1476|en:"ABS Record: CMA CGM AIDA (IMO 9450349), class number 09304916"|S813|+2026-12-28T00:00:00Z/11
+Q143076033|P1448|en:"APL Saipan"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL SAIPAN (IMO 9239850), class number 02270487"|S813|+2026-12-26T00:00:00Z/11
+Q107071875|P1448|en:"APL New York"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL NEW YORK (IMO 9597484), class number 13226106"|S813|+2026-12-26T00:00:00Z/11
+Q83641591|P1448|en:"APL Miami"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL MIAMI (IMO 9597549), class number 14226113"|S813|+2026-12-26T00:00:00Z/11
+Q83651781|P1448|en:"APL Savannah"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL SAVANNAH (IMO 9597513), class number 13226109"|S813|+2026-12-26T00:00:00Z/11
+Q117046832|P1448|en:"APL Vancouver"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL VANCOUVER (IMO 9597472), class number 13226105"|S813|+2026-12-26T00:00:00Z/11
+Q117046834|P1448|en:"APL Boston"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL BOSTON (IMO 9597496), class number 13226107"|S813|+2026-12-26T00:00:00Z/11
+Q117046837|P1448|en:"APL Columbus"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: APL COLUMBUS (IMO 9597525), class number 14226110"|S813|+2026-12-26T00:00:00Z/11
+Q83638031|P1448|en:"CMA CGM Voltaire"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM VOLTAIRE (IMO 9635652), class number 13234883"|S813|+2026-12-26T00:00:00Z/11
+Q83638031|P1448|en:"Rhodos"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM VOLTAIRE (IMO 9635652), class number 13234883"|S813|+2026-12-26T00:00:00Z/11
+Q83638031|P1448|en:"Maersk Langkloof"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM VOLTAIRE (IMO 9635652), class number 13234883"|S813|+2026-12-26T00:00:00Z/11
+Q83638031|P8047|Q1014|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM VOLTAIRE (IMO 9635652), class number 13234883"|S813|+2026-12-26T00:00:00Z/11
+Q143076125|P1448|en:"CMA CGM Better Ways"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM BETTER WAYS (IMO 9950557), class number 23286208"|S813|+2026-12-26T00:00:00Z/11
+Q143076123|P1448|en:"CMA CGM Boldness"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM BOLDNESS (IMO 9948243), class number 24285746"|S813|+2026-12-26T00:00:00Z/11
+Q143076253|P1448|en:"CMA CGM Excellence"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM EXCELLENCE (IMO 9948217), class number 23285743"|S813|+2026-12-26T00:00:00Z/11
+Q143076248|P1448|en:"CMA CGM Exemplarity"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM EXEMPLARITY (IMO 9948229), class number 23285744"|S813|+2026-12-26T00:00:00Z/11
+Q143076228|P1448|en:"CMA CGM Imagination"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM IMAGINATION (IMO 9948231), class number 24285745"|S813|+2026-12-26T00:00:00Z/11
+Q143076235|P1448|en:"CMA CGM Harmony"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM HARMONY (IMO 9952828), class number 24286209"|S813|+2026-12-26T00:00:00Z/11
+Q143076166|P1448|en:"CMA CGM Wisdom"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM WISDOM (IMO 9952830), class number 24286321"|S813|+2026-12-26T00:00:00Z/11
+Q143076244|P1448|en:"CMA CGM Fiordland"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM FIORDLAND (IMO 9969106), class number 24286365"|S813|+2026-12-26T00:00:00Z/11
+Q143076220|P1448|en:"CMA CGM Kruger"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM KRUGER (IMO 9969091), class number 23286364"|S813|+2026-12-26T00:00:00Z/11
+Q143076211|P1448|en:"CMA CGM Mercantour"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM MERCANTOUR (IMO 9969089), class number 23286363"|S813|+2026-12-26T00:00:00Z/11
+Q143076102|P1448|en:"CMA CGM Austral"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM AUSTRAL (IMO 1093494), class number 26293217"|S813|+2026-12-26T00:00:00Z/11
+Q143076105|P1448|en:"CMA CGM Indian"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM INDIAN (IMO 1093470), class number 26293213"|S813|+2026-12-26T00:00:00Z/11
+Q104034827|P1448|en:"CMA CGM Amazon"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM AMAZON (IMO 9706308), class number 15291601"|S813|+2026-12-26T00:00:00Z/11
+Q143076037|P1448|en:"CMA CGM Ganges"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM GANGES (IMO 9718117), class number 15255475"|S813|+2026-12-26T00:00:00Z/11
+Q143076034|P1448|en:"CMA CGM Gulf Express"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM GULF EXPRESS (IMO 9239874), class number 02269753"|S813|+2026-12-26T00:00:00Z/11
