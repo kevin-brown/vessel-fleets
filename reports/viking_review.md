@@ -188,4 +188,5 @@ All 115 ships looked up, one every 20 seconds. It is a tracker, so it is cited o
 | Viking Rolf | length | 134.64 m | 135 m |
 | Viking Sigyn | beam | 11.45 m | 12 m |
 | Viking Tialfi | length | 134.9 m | 135 m |
-| Viking Ullur | length | 135 m (added to the batch) | 125 m |
+| Viking Ullur | length | 135 m (added in batch 93390) | 125 m |
+| Viking Gullveig | year built | 2014 (added in batch 93390) | entered service 2013, no reference |
