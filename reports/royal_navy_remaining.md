@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 50
+- **No end date:** 35
 - **A date but no source:** 2
 
 Current as of 28 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -99,38 +99,23 @@ I cannot fetch these myself. Save any you can and upload them.
 |---|---|---|---|---|
 | HMS Blunham | [Q5631611](https://www.wikidata.org/wiki/Q5631611) | 1953 Ham-class inshore minesweeper | [article](https://en.wikipedia.org/wiki/HMS_Blunham) |  |
 
-### Year not in the description (29)
+### Year not in the description (14)
 
 Periods come from the saved Wikipedia articles, Wikidata dates and web searches. They are a guide, not sourced end dates.
 
 | Ship | Item | Description | Period | Wikipedia | Three Decks |
 |---|---|---|---|---|---|
-| Active | [Q16970435](https://www.wikidata.org/wiki/Q16970435) | cutter hired by the Royal Navy | 1794–1814 | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Active) |  |
-| Ann | [Q5769611](https://www.wikidata.org/wiki/Q5769611) | brig hired by Royal Navy | 1804–1813 | [article](https://en.wikipedia.org/wiki/Hired_armed_brig_Ann) |  |
 | Black Joke | [Q5769675](https://www.wikidata.org/wiki/Q5769675) | lugger hired by the Royal Navy | 1808–1810 | [article](https://en.wikipedia.org/wiki/Hired_armed_lugger_Black_Joke) |  |
-| Courier | [Q5769623](https://www.wikidata.org/wiki/Q5769623) | British cutter | 1798–1806 | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Courier) |  |
 | Cymric | [Q5199857](https://www.wikidata.org/wiki/Q5199857) | ship | built 1893; Q-ship in the First World War | [article](https://en.wikipedia.org/wiki/Cymric_%28schooner%29) |  |
-| Duchess of Cumberland | [Q5769626](https://www.wikidata.org/wiki/Q5769626) | cutter hired by Royal Navy | 1783–1805 | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Duchess_of_Cumberland) |  |
-| Earl St Vincent | [Q5769630](https://www.wikidata.org/wiki/Q5769630) | cutter hired by Royal Navy | 1798–1806 | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Earl_St_Vincent) |  |
 | HDMS Ganges | [Q12316938](https://www.wikidata.org/wiki/Q12316938) |  | launched 1827 (Danish) |  |  |
 | HMS Bathurst | [Q66411727](https://www.wikidata.org/wiki/Q66411727) | warship | survey brig bought 1821 (match unconfirmed) |  |  |
-| HMS Dauphin Royal | [Q16948008](https://www.wikidata.org/wiki/Q16948008) |  | 1796–1801 | [article](https://en.wikipedia.org/wiki/HMS_Dauphin_Royal) |  |
 | HMS Dee | [Q131402038](https://www.wikidata.org/wiki/Q131402038) |  | launched 1832 |  |  |
 | HMS Diana | [Q5632136](https://www.wikidata.org/wiki/Q5632136) | Boat | built 1823 (East India Company steamer) | [article](https://en.wikipedia.org/wiki/Diana_%281823_ship%29) |  |
 | HMS Holland 6 | [Q5632806](https://www.wikidata.org/wiki/Q5632806) | submarine of the Royal Navy | early 1900s | [article](https://en.wikipedia.org/wiki/HMS_Holland_6) |  |
 | HMS Hong Kong | [Q105821149](https://www.wikidata.org/wiki/Q105821149) | paddle river tender | 1856–1858 | [article](https://en.wikipedia.org/wiki/HMS_Hong_Kong_%281857%29) |  |
-| HMS Janissary | [Q16987918](https://www.wikidata.org/wiki/Q16987918) | gunvessel of the Royal Navy | 1801 | [article](https://en.wikipedia.org/wiki/HMS_Janissary) |  |
-| HMS Oriana | [Q142586048](https://www.wikidata.org/wiki/Q142586048) | destroyer of the Royal Navy | 1916–1921 | [article](https://en.wikipedia.org/wiki/HMS_Oriana) |  |
 | HMS Proserpine | [Q130600986](https://www.wikidata.org/wiki/Q130600986) |  | frigate launched 1830 (match unconfirmed) |  |  |
 | HMS TB 37 | [Q131295451](https://www.wikidata.org/wiki/Q131295451) |  | launched 1886 |  |  |
 | HMS Wolf | [Q131400747](https://www.wikidata.org/wiki/Q131400747) |  | launched 1826 |  |  |
 | HMS Wolf | [Q131400754](https://www.wikidata.org/wiki/Q131400754) |  | launched 1826 |  |  |
-| Hero | [Q5769632](https://www.wikidata.org/wiki/Q5769632) | cutter hired by the Royal Navy | 1804–1811 | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Hero) |  |
-| Kent | [Q5769639](https://www.wikidata.org/wiki/Q5769639) | cutter hired by the Royal Navy | 1798–1804 | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Kent) |  |
-| Lion | [Q16996375](https://www.wikidata.org/wiki/Q16996375) | cutter hired by the Royal Navy | 1793–1805 | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Lion) |  |
-| Lord Nelson | [Q5769644](https://www.wikidata.org/wiki/Q5769644) | name for three hired armed vessels of the Royal Navy | 1798–1809 | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Lord_Nelson) |  |
-| Nile | [Q5769648](https://www.wikidata.org/wiki/Q5769648) | cutter hired by the Royal Navy | 1799–1806 | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Nile) |  |
-| Nimrod | [Q16999052](https://www.wikidata.org/wiki/Q16999052) | cutter hired by the Royal Navy | 1794–1814 | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Nimrod) |  |
 | PS Glen Rosa | [Q7120840](https://www.wikidata.org/wiki/Q7120840) |  | built 1893; served in the First World War | [article](https://en.wikipedia.org/wiki/PS_Glen_Rosa) |  |
 | SS Shepperton Ferry | [Q16224148](https://www.wikidata.org/wiki/Q16224148) | ship built in 1935 | 1939–1945 | [article](https://en.wikipedia.org/wiki/SS_Shepperton_Ferry) |  |
-| Swan | [Q5769668](https://www.wikidata.org/wiki/Q5769668) | cutter hired by Royal Navy | 1799–1811 | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Swan) |  |
