@@ -140,5 +140,9 @@ Facts where VesselFinder disagrees with Wikidata, or a ship needs its status che
 
 | Ship | IMO | Item | Wikidata | VesselFinder | Action | Link |
 |---|---|---|---|---|---|---|
-| CMA CGM Andromaque | 1021116 | Q143121594 | Gross tonnage 155,503 | Gross tonnage 155,613 | Verify gross tonnage against the class register or Equasis | [page](https://www.vesselfinder.com/vessels/details/1021116) |
-| Ding Xiang Fu Xing | 1155462 | Q143223552 | Gross tonnage 45,694; no build year | Gross tonnage 45,700; build year 2027 | GISIS confirms MMSI 413085000 and gives build date 2026-12 (batch adds it), but gives gross tonnage 45,317; verify the tonnage | [page](https://www.vesselfinder.com/vessels/details/1155462) |
+| CMA CGM Andromaque | 1021116 | Q143121594 | Gross tonnage 155,503 | Gross tonnage 155,613 | IACS lists Bureau Veritas, delivered, but BV's fleet search has no record for IMO 1021116, so the tonnage stays unverified | [page](https://www.vesselfinder.com/vessels/details/1021116) |
+
+## Class register checks, 28 December 2026
+
+- **Ding Xiang Fu Xing (IMO 1155462):** CCS register, class number 25B0126. Gross tonnage 45,317, the same as GISIS, so the VesselFinder 45,700 is the outlier. Built 7 December 2026 at Taizhou Jianxing Heavy Industry, which matches Wikidata. The batch adds gross tonnage 45,317 next to the sourced 45,694, the build date and a CCS reference on the builder. CCS names Seacon Star Fujian Ships as operator, while Wikidata has CNC; that needs checking.
+- **CMA CGM Andromaque (IMO 1021116):** IACS lists Bureau Veritas, delivered 3 December 2026. Bureau Veritas's fleet search returns no record for the IMO, so its gross tonnage can't be verified from the register. Wikidata 155,503 and VesselFinder 155,613 still disagree.
