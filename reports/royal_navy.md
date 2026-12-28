@@ -23,9 +23,9 @@ Judgement calls:
 - **Huntsend:** end is 1923, when British service as a whole ended.
 - **Melik:** the Egyptian Army end of 1925 is inferred.
 
-## Current ships (62)
+## Current ships (61)
 
-From `data/wikidata/royal_navy.csv` and Wikidata on 28 December 2026. An asterisk marks a number that is queued in `next_quickstatements.txt` and not yet on Wikidata. The invalid and mistyped numbers that batch removes are not shown. Deadweight and vessel type are not counted: warships have no deadweight here, and the data file leaves type blank for every ship.
+From `data/wikidata/royal_navy.csv` and Wikidata on 28 December 2026. HMS Vega, merged and ended in 1947, is left out though the data file still lists her. An asterisk marks a number that is queued in `next_quickstatements.txt` and not yet on Wikidata. The invalid and mistyped numbers that batch removes are not shown. Deadweight and vessel type are not counted: warships have no deadweight here, and the data file leaves type blank for every ship.
 
 | Ship | IMO | MMSI | Missing |
 |---|---|---|---|
@@ -84,7 +84,6 @@ From `data/wikidata/royal_navy.csv` and Wikidata on 28 December 2026. An asteris
 | [HMS Trumpeter](https://www.wikidata.org/wiki/Q5634701) | — | 232002978* | IMO, start date, length, tonnage |
 | [HMS Tyne](https://www.wikidata.org/wiki/Q5634722) | 9261322 | 234605000 | start date, tonnage |
 | [HMS Vanguard](https://www.wikidata.org/wiki/Q1565648) | — | — | IMO, MMSI, flag, start date, length, tonnage |
-| [HMS Vega](https://www.wikidata.org/wiki/Q5412056) | — | — | IMO, MMSI, pennant no., flag, start date, year built, length, tonnage |
 | [HMS Vengeance](https://www.wikidata.org/wiki/Q2524872) | — | — | IMO, MMSI, start date, tonnage |
 | [HMS Victorious](https://www.wikidata.org/wiki/Q2265666) | — | — | IMO, MMSI, start date, tonnage |
 | [HMS Victory](https://www.wikidata.org/wiki/Q213958) | — | — | IMO, MMSI, pennant no., flag, start date, tonnage |
@@ -104,7 +103,6 @@ From `data/wikidata/royal_navy.csv` and Wikidata on 28 December 2026. An asteris
 
 ## For you
 
-- **Duplicate to merge:** HMS Vega [Q5412056](https://www.wikidata.org/wiki/Q5412056) and [Q16222771](https://www.wikidata.org/wiki/Q16222771). The second already ends her Royal Navy service in 1947.
 - **Duplicates to merge:** Holland 6 [Q5632806](https://www.wikidata.org/wiki/Q5632806) and HMS A1 [Q3492947](https://www.wikidata.org/wiki/Q3492947); Cavendish [Q131310157](https://www.wikidata.org/wiki/Q131310157) and Vindictive [Q4346773](https://www.wikidata.org/wiki/Q4346773). The two Wolf items ([Q131400747](https://www.wikidata.org/wiki/Q131400747), [Q131400754](https://www.wikidata.org/wiki/Q131400754)) look like one ship, but their "different from" statements must be removed first.
 - **Golden Hind:** the 1580 end date assumes she was a Royal Navy ship. From my own knowledge, Drake's voyage was privately backed, so removing the operator statement is the alternative.
 
