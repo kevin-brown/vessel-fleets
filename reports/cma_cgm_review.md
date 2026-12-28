@@ -17,7 +17,7 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 
 | Source | Ships | Items |
 |---|---|---|
-| CMA CGM ship pages | 78 | 150 |
+| CMA CGM ship pages | 74 | 138 |
 | IMO GISIS | 21 | 33 |
 | ABS | 1 | 5 |
 | Bureau Veritas | 1 | 1 |
@@ -26,10 +26,6 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 
 | Ship | IMO | Could fill | Link |
 |---|---|---|---|
-| CMA CGM Diamond | 9405033 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9405033/cma-cgm-diamond) |
-| CMA CGM George Sand | 9332884 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9332884/cma-cgm-george-sand) |
-| CMA CGM Guild | 9348467 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9348467/cma-cgm-guild) |
-| CMA CGM Hong Kong | 9218686 | deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9218686/cma-cgm-hong-kong) |
 | CMA CGM Iskenderun | 9321902 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9321902/cma-cgm-iskenderun) |
 | CMA CGM Lekki | 9694555 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9694555/cma-cgm-lekki) |
 | CMA CGM Lisa Marie | 9729099 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729099/cma-cgm-lisa-marie) |
