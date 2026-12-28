@@ -18,8 +18,8 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | Source | Ships | Items |
 |---|---|---|
 | CMA CGM ship pages | 172 | 386 |
+| IMO GISIS | 24 | 42 |
 | Bureau Veritas | 17 | 40 |
-| IMO GISIS | 22 | 40 |
 | ABS | 1 | 9 |
 
 ## CMA CGM ship pages
@@ -199,6 +199,35 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | ZHU CHENG 01 | 1152915 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1152915/zhu-cheng-01) |
 | ZHUO YUE YUAN YANG | 1121667 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1121667/zhuo-yue-yuan-yang) |
 
+## IMO GISIS
+
+| Ship | IMO | Could fill | Link |
+|---|---|---|---|
+| ARISTOFANIS | 1123471 | flag, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1123471) |
+| BELITAKI | 9152923 | flag, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9152923) |
+| DE XIN SHANG HAI | 1061843 | flag, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1061843) |
+| DING XIANG FU XING | 1155462 | flag, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1155462) |
+| HE RUN XIANG MAO | 1054840 | flag, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1054840) |
+| SEATRADE BELGIE | 1108471 | flag, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1108471) |
+| SIMPLY THE BEST | 1146631 | flag, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1146631) |
+| TB TAIYUAN | 9157648 | flag, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9157648) |
+| XUAN TENG JI YUN | 1023164 | flag, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1023164) |
+| CMA CGM Abidjan | 9323481 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9323481) |
+| CMA CGM Estoril | 9964297 | name history | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9964297) |
+| CMA CGM Figaro | 9450600 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9450600) |
+| CMA CGM Fort St Georges | 9261918 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9261918) |
+| CMA CGM Ivanhoe | 9365805 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9365805) |
+| CMA CGM Le Mans | 9994125 | name history | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9994125) |
+| CMA CGM Osaka | 9400291 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9400291) |
+| CMA CGM Pemba | 9374442 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9374442) |
+| CMA CGM Shakespeare | 9780653 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9780653) |
+| CMA CGM Silverstone | 9953793 | delivery date (month) | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9953793) |
+| CMA CGM Surabaya | 9412830 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9412830) |
+| CMA CGM Verdi | 9331165 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9331165) |
+| CMA CGM Vitoria | 9434905 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9434905) |
+| CMA CGM Xiamen | 9400069 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9400069) |
+| CMA CGM Zingaro | 9926192 | delivery date (month) | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9926192) |
+
 ## Bureau Veritas
 
 | Ship | IMO | Could fill | Link |
@@ -220,33 +249,6 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | CMA CGM Sorbonne | 9839210 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
 | CMA CGM Tanya | 9722704 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
 | CMA CGM Ural | 9705079 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-
-## IMO GISIS
-
-| Ship | IMO | Could fill | Link |
-|---|---|---|---|
-| ARISTOFANIS | 1123471 | flag, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1123471) |
-| BELITAKI | 9152923 | flag, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9152923) |
-| DE XIN SHANG HAI | 1061843 | flag, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1061843) |
-| DING XIANG FU XING | 1155462 | flag, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1155462) |
-| HE RUN XIANG MAO | 1054840 | flag, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1054840) |
-| SEATRADE BELGIE | 1108471 | flag, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1108471) |
-| SIMPLY THE BEST | 1146631 | flag, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1146631) |
-| TB TAIYUAN | 9157648 | flag, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9157648) |
-| XUAN TENG JI YUN | 1023164 | flag, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1023164) |
-| CMA CGM Abidjan | 9323481 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9323481) |
-| CMA CGM Figaro | 9450600 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9450600) |
-| CMA CGM Fort St Georges | 9261918 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9261918) |
-| CMA CGM Ivanhoe | 9365805 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9365805) |
-| CMA CGM Osaka | 9400291 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9400291) |
-| CMA CGM Pemba | 9374442 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9374442) |
-| CMA CGM Shakespeare | 9780653 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9780653) |
-| CMA CGM Silverstone | 9953793 | delivery date (month) | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9953793) |
-| CMA CGM Surabaya | 9412830 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9412830) |
-| CMA CGM Verdi | 9331165 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9331165) |
-| CMA CGM Vitoria | 9434905 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9434905) |
-| CMA CGM Xiamen | 9400069 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9400069) |
-| CMA CGM Zingaro | 9926192 | delivery date (month) | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9926192) |
 
 ## ABS
 
