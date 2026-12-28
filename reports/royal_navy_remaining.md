@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 10
+- **No end date:** 9
 - **A date but no source:** 0
 
 Current as of 28 December 2026. It assumes the lines in next_quickstatements.txt are run. The unknown-value lines in royal_navy_ends_unknown.txt cover the ships under No end date. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -44,13 +44,12 @@ I cannot fetch these myself. Save any you can and upload them.
 |---|---|---|---|---|
 | HMS Helmuth | [Q5632753](https://www.wikidata.org/wiki/Q5632753) | 1910s picket boat | [article](https://en.wikipedia.org/wiki/HMS_Helmuth) |  |
 
-### Year not in the description (7)
+### Year not in the description (6)
 
 Periods come from the saved Wikipedia articles, Wikidata dates and web searches. They are a guide, not sourced end dates.
 
 | Ship | Item | Description | Period | Wikipedia | Three Decks |
 |---|---|---|---|---|---|
-| Black Joke | [Q5769675](https://www.wikidata.org/wiki/Q5769675) | lugger hired by the Royal Navy | 1808–1810 | [article](https://en.wikipedia.org/wiki/Hired_armed_lugger_Black_Joke) |  |
 | HDMS Ganges | [Q12316938](https://www.wikidata.org/wiki/Q12316938) |  | launched 1827 (Danish) |  |  |
 | HMS Bathurst | [Q66411727](https://www.wikidata.org/wiki/Q66411727) | warship | survey brig bought 1821 (match unconfirmed) |  |  |
 | HMS Diana | [Q5632136](https://www.wikidata.org/wiki/Q5632136) | Boat | built 1823 (East India Company steamer) | [article](https://en.wikipedia.org/wiki/Diana_%281823_ship%29) |  |

@@ -149,3 +149,8 @@ Q131308252|P1093|186|S854|"https://www.naval-history.net/Oxon01-ShipList2.htm"|S
 Q13431646|P137|Q172771|P582|+1923-00-00T00:00:00Z/9|S854|"https://www.awm.gov.au/collection/C1115337"|S813|+2026-12-28T00:00:00Z/11
 Q13431646|P137|Q172771|P582|+1923-00-00T00:00:00Z/9|S854|"https://www.ggarchives.com/OT/Ships/Lutzow.html"|S813|+2026-12-28T00:00:00Z/11
 Q13431646|P137|Q172771|P582|+1923-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=SS_Huntsend&oldid=1350105675"|S813|+2026-12-28T00:00:00Z/11
+Q5769675|P137|Q172771|P580|+1808-05-22T00:00:00Z/11|S854|"https://threedecks.org/index.php?display_type=show_ship&id=11846"|S813|+2026-12-28T00:00:00Z/11
+Q5769675|P137|Q172771|P582|+1810-00-00T00:00:00Z/9|S854|"https://threedecks.org/index.php?display_type=show_ship&id=11846"|S813|+2026-12-28T00:00:00Z/11
+Q5769675|P137|Q172771|P580|+1808-05-22T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Hired_armed_lugger_Black_Joke&oldid=1166546261"|S813|+2026-12-28T00:00:00Z/11
+Q5769675|P137|Q172771|P582|+1810-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Hired_armed_lugger_Black_Joke&oldid=1166546261"|S813|+2026-12-28T00:00:00Z/11
+Q5769675|P11085|"11846"|S854|"https://threedecks.org/index.php?display_type=show_ship&id=11846"|S813|+2026-12-28T00:00:00Z/11
