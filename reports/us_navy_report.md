@@ -420,9 +420,9 @@ Grouped by reason. Each ship is in the first group that fits. Only ships still i
 | Royal Navy names | 12 | 3 |
 | Built before 1900, with no leaving date on record | 221 | 248 |
 | Built 1900 to 1945, with no leaving date on record | 262 | 598 |
-| Built 1946 to 1991, with no leaving date on record | 42 | 29 |
+| Built 1946 to 1991, with no leaving date on record | 41 | 29 |
 
-Total still listed: **592**. Not listed: 236 current ships in the register, 37 others from 1992 on, and 413 with no date. Thirty more ships with pending fixes are listed in their own section at the end. Some of those are probably stale too.
+Total still listed: **591**. Not listed: 236 current ships in the register, 37 others from 1992 on, and 413 with no date. Thirty-one more ships with pending fixes are listed in their own section at the end. Some of those are probably stale too.
 
 ### 1. The register says it is gone (2)
 
@@ -1007,7 +1007,7 @@ Pending in: `next_danfs_quickstatements.txt` (36), `next_unmatched_more_quicksta
 - [USS Summit County](https://www.wikidata.org/wiki/Q7874453): 1945
 - [USS Sweetwater County](https://www.wikidata.org/wiki/Q108207913): 1945
 
-### 6. Built 1946 to 1991, with no leaving date on record (42)
+### 6. Built 1946 to 1991, with no leaving date on record (41)
 
 Weaker: not among the register's commissioned ships, and no leaving date found. The year is the earliest on record.
 
@@ -1052,7 +1052,6 @@ Pending in: `next_danfs_quickstatements.txt` (1), `next_unmatched_more_quickstat
 - [USS Santaquin](https://www.wikidata.org/wiki/Q7873837): 1973
 - [Hughes Mining Barge](https://www.wikidata.org/wiki/Q1634687): 1974
 - [MV Cory Chouest](https://www.wikidata.org/wiki/Q6719413): 1974
-- [SS Cape Inscription](https://www.wikidata.org/wiki/Q7393319): 1974
 - [Shippingport](https://www.wikidata.org/wiki/Q7874109): 1977
 - [USS Hurricane](https://www.wikidata.org/wiki/Q7870312): 1991
 
@@ -1090,4 +1089,5 @@ Ships that were in the reason groups above but now have a line in an unrun file.
 - [MV Buffalo Soldier](https://www.wikidata.org/wiki/Q6719325): 1977. The article says the ship was chartered to Military Sealift Command as a Maritime Prepositioning ship at Diego Garcia, and returned to its owners at the end of the MSC charter in 2001. The US Navy statement is replaced with an MSC statement with an unknown start, ending in 2001. The item also lists France as the flag, which the article does not cover. Fix in `next_sourced_quickstatements.txt`.
 - [SS Bridgeton](https://www.wikidata.org/wiki/Q7393272): 1976. A Kuwaiti oil tanker, reflagged to the US in 1987 and never a Navy ship. The article says it was later reflagged to Panama, renamed Pacific Blue, and scrapped at Alang in 2002. The US Navy statement is removed, and the 2002 scrapping is added as an event with year precision. Fix in `next_sourced_quickstatements.txt`.
 - [SS Cape Isabel](https://www.wikidata.org/wiki/Q7393322): 1975. The article gives the Maritime Administration as owner, and as acquiring the ship on 9 June 1986. The MARAD owner statement is added from that date, citing the article revision. The US Navy operator statement is replaced with an MSC statement with an unknown start. NavSource says the ship is one of MSC's Sealift Program Office roll-on/roll-off ships. Fix in `next_sourced_quickstatements.txt`.
+- [SS Cape Inscription](https://www.wikidata.org/wiki/Q7393319): 1974. NavSource says the Maritime Administration acquired the ship on 8 September 1987, and that it is laid up in the National Defense Reserve Fleet at Long Beach. It also says the ship is one of MSC's Sealift Program Office roll-on/roll-off ships. The MARAD owner statement is added from 8 September 1987, and the US Navy operator statement is replaced with an MSC statement with an unknown start. Fix in `next_sourced_quickstatements.txt`.
 - [NOAAS Nancy Foster](https://www.wikidata.org/wiki/Q6954827): 1990. US Navy statement ends at the 2001 transfer, and a NOAA statement starts the same year. Fix in `next_nancy_foster_quickstatements.txt`.
