@@ -1,6 +1,6 @@
 # Royal Navy fleet review, 28 December 2026
 
-**Earlier batches have been run** (92874, 92890, 93030, 93094 and 93457, plus the items created in 93352 and 93368). A new batch of IMO and MMSI numbers, `next_quickstatements.txt` (60 lines: IMO, MMSI, flags and a pennant number), is waiting to run.
+**Earlier batches have been run** (92874, 92890, 93030, 93094 and 93457, plus the items created in 93352 and 93368). A new batch of IMO and MMSI numbers, `next_quickstatements.txt` (62 lines: IMO, MMSI, flags and a pennant number), is waiting to run.
 
 Scope: ships and submarines commissioned in the Royal Navy, and chartered ships. The Royal Fleet Auxiliary and uncommissioned XV craft are left out.
 
@@ -75,10 +75,10 @@ From `data/wikidata/royal_navy.csv` and Wikidata on 28 December 2026. HMS Vega, 
 | [HMS Severn](https://www.wikidata.org/wiki/Q5634294) | 9261334 | 234623000 | start date |
 | [HMS Smiter](https://www.wikidata.org/wiki/Q5634357) | — | 235009950* | IMO, start date, length, tonnage |
 | [HMS Somerset](https://www.wikidata.org/wiki/Q5634380) | 8949680 | 234635000 | flag, start date, length, tonnage |
-| [HMS Spey](https://www.wikidata.org/wiki/Q85765349) | 9819313 | 232018807 | start date, year built, length, tonnage |
+| [HMS Spey](https://www.wikidata.org/wiki/Q85765349) | 9819313 | 232018807, 232015624* | start date, year built, length, tonnage |
 | [HMS St Albans](https://www.wikidata.org/wiki/Q5634430) | 8949721 | 234638000* | flag, start date, tonnage |
 | [HMS Sutherland](https://www.wikidata.org/wiki/Q5634528) | 8949707 | 234639000* | flag, start date, length, tonnage |
-| [HMS Tamar](https://www.wikidata.org/wiki/Q60749869) | 9819301 | 232015625 | start date |
+| [HMS Tamar](https://www.wikidata.org/wiki/Q60749869) | 9819301 | 232015625, 232015652* | start date |
 | [HMS Tracker](https://www.wikidata.org/wiki/Q5634668) | — | 235009960 | IMO, start date, length, tonnage |
 | [HMS Trent](https://www.wikidata.org/wiki/Q30605743) | 9752072 | 232003590 | start date |
 | [HMS Trumpeter](https://www.wikidata.org/wiki/Q5634701) | — | 232002978* | IMO, start date, length, tonnage |
