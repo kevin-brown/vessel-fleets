@@ -2,7 +2,7 @@
 
 The tables show what the English Wikipedia dump of December 2026 says. Wikipedia is a lead, not a reference.
 
-The 27 Royal Navy lines in `next_quickstatements.txt` end the Navy statement for these ships, citing NavSource. Where NavSource differs from the tables below, the batch follows NavSource:
+The 27 Royal Navy lines, run in batch 93547, end the Navy statement for these ships, citing NavSource. Where NavSource differs from the tables below, the batch follows NavSource:
 
 - **Struck date used** where NavSource gives one, else the sale or handover.
 - **Affleck** ends at its sale on 24 January 1947, as it came back to the Navy after being struck.

@@ -10,13 +10,19 @@ Run and verified: every line is on Wikidata, with no doubled dates and no ended 
 
 Events (1,883), hull numbers (1,244), call signs (776), builders (219), and official names and aliases (40). Run and verified: every line is on Wikidata, with no doubled dates. References were not rechecked. The run file is deleted.
 
+## Batch run: 93547 (214 lines)
+
+Military Sealift Command moves (128), departures (59) and Royal Navy names (27). Run and verified: every line is on Wikidata, with no doubled dates. References were not rechecked. The run file is deleted.
+
+- Guam (HST 1, Q7866557): the ended Navy statement is still preferred rank, so plain queries still return it. Rank left unchanged.
+- 12 register references have a stray `&nbsp;&nbsp;` at the end of their title (Regulus, Denebola and ten tugs). Cosmetic.
+
 ## Not yet run
 
-These files are lint clean and have not been previewed against live items. Run each once.
+This file is lint clean and has not been previewed against live items. Run it once.
 
 | File | Lines | What |
 |---|---|---|
-| `next_quickstatements.txt` | 214 | Moves Military Sealift Command ships from the Navy to MSC (128), ends the Navy statement for ships the register or NavSource shows as gone (59) and for ships with Royal Navy names (27) |
 | `next_event_conflicts_quickstatements.txt` | 40 | Events that would sit beside a differently dated one on Wikidata. Check before running |
 
 ## NavSource
