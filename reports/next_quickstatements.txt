@@ -52,3 +52,232 @@ Q83650478|P137|Q466438|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/f
 Q83650478|P3437|Q187956|P2234|5780U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: APL Holland"|S813|+2026-12-27T00:00:00Z/11
 Q117082845|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: LOTUS"|S813|+2026-12-27T00:00:00Z/11
 Q117082845|P3437|Q187956|P2234|875U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: LOTUS"|S813|+2026-12-27T00:00:00Z/11
+Q15622495|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: MIDAS"|S813|+2026-12-27T00:00:00Z/11
+Q15622495|P3437|Q187956|P2234|120U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: MIDAS"|S813|+2026-12-27T00:00:00Z/11
+Q15622495|P5006|"G32686"|S854|"https://vesselregister.dnv.com/vesselregister/details/G32686"|S1476|en:"DNV Vessel Register: MIDAS (IMO 9002659)"|S813|+2026-12-27T00:00:00Z/11
+Q15622495|P8047|Q33|S854|"https://vesselregister.dnv.com/vesselregister/details/G32686"|S1476|en:"DNV Vessel Register: MIDAS (IMO 9002659)"|S813|+2026-12-27T00:00:00Z/11
+Q15622495|P2317|"OIZZ"|S854|"https://vesselregister.dnv.com/vesselregister/details/G32686"|S1476|en:"DNV Vessel Register: MIDAS (IMO 9002659)"|S813|+2026-12-27T00:00:00Z/11
+Q15622495|P571|+1990-03-09T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G32686"|S1476|en:"DNV Vessel Register: MIDAS (IMO 9002659)"|S813|+2026-12-27T00:00:00Z/11
+Q15622495|P2043|108.52U11573|P1013|Q2358152|S854|"https://vesselregister.dnv.com/vesselregister/details/G32686"|S1476|en:"DNV Vessel Register: MIDAS (IMO 9002659)"|S813|+2026-12-27T00:00:00Z/11
+Q15622495|P2261|17U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G32686"|S1476|en:"DNV Vessel Register: MIDAS (IMO 9002659)"|S813|+2026-12-27T00:00:00Z/11
+Q15622495|P2262|5.969U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G32686"|S1476|en:"DNV Vessel Register: MIDAS (IMO 9002659)"|S813|+2026-12-27T00:00:00Z/11
+Q15622495|P1093|5873|S854|"https://vesselregister.dnv.com/vesselregister/details/G32686"|S1476|en:"DNV Vessel Register: MIDAS (IMO 9002659)"|S813|+2026-12-27T00:00:00Z/11
+Q15622495|P2790|1762|S854|"https://vesselregister.dnv.com/vesselregister/details/G32686"|S1476|en:"DNV Vessel Register: MIDAS (IMO 9002659)"|S813|+2026-12-27T00:00:00Z/11
+Q15622495|P4519|4491U191118|P1013|Q1332978|S854|"https://vesselregister.dnv.com/vesselregister/details/G32686"|S1476|en:"DNV Vessel Register: MIDAS (IMO 9002659)"|S813|+2026-12-27T00:00:00Z/11
+Q15622495|P617|"1027"|S854|"https://vesselregister.dnv.com/vesselregister/details/G32686"|S1476|en:"DNV Vessel Register: MIDAS (IMO 9002659)"|S813|+2026-12-27T00:00:00Z/11
+Q15622495|P176|Q877321|S854|"https://vesselregister.dnv.com/vesselregister/details/G32686"|S1476|en:"DNV Vessel Register: MIDAS (IMO 9002659)"|S813|+2026-12-27T00:00:00Z/11
+Q84265529|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: JAGUAR"|S813|+2026-12-27T00:00:00Z/11
+Q84265529|P3437|Q187956|P2234|1122U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: JAGUAR"|S813|+2026-12-27T00:00:00Z/11
+Q84265529|P5006|"G90841"|S854|"https://vesselregister.dnv.com/vesselregister/details/G90841"|S1476|en:"DNV Vessel Register: JAGUAR (IMO 9127007)"|S813|+2026-12-27T00:00:00Z/11
+Q84265529|P8047|Q1014|S854|"https://vesselregister.dnv.com/vesselregister/details/G90841"|S1476|en:"DNV Vessel Register: JAGUAR (IMO 9127007)"|S813|+2026-12-27T00:00:00Z/11
+Q84265529|P532|Q3748|S854|"https://vesselregister.dnv.com/vesselregister/details/G90841"|S1476|en:"DNV Vessel Register: JAGUAR (IMO 9127007)"|S813|+2026-12-27T00:00:00Z/11
+Q84265529|P2317|"5LCR7"|S854|"https://vesselregister.dnv.com/vesselregister/details/G90841"|S1476|en:"DNV Vessel Register: JAGUAR (IMO 9127007)"|S813|+2026-12-27T00:00:00Z/11
+-STATEMENT|Q84265529$9D92FA3B-086F-402F-BE76-2148E5B68890
+Q84265529|P571|+1996-10-02T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G90841"|S1476|en:"DNV Vessel Register: JAGUAR (IMO 9127007)"|S813|+2026-12-27T00:00:00Z/11
+Q84265529|P2043|157.14U11573|P1013|Q2358152|S854|"https://vesselregister.dnv.com/vesselregister/details/G90841"|S1476|en:"DNV Vessel Register: JAGUAR (IMO 9127007)"|S813|+2026-12-27T00:00:00Z/11
+Q84265529|P2261|23.5U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G90841"|S1476|en:"DNV Vessel Register: JAGUAR (IMO 9127007)"|S813|+2026-12-27T00:00:00Z/11
+Q84265529|P2262|9.3U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G90841"|S1476|en:"DNV Vessel Register: JAGUAR (IMO 9127007)"|S813|+2026-12-27T00:00:00Z/11
+Q84265529|P1093|12029|S854|"https://vesselregister.dnv.com/vesselregister/details/G90841"|S1476|en:"DNV Vessel Register: JAGUAR (IMO 9127007)"|S813|+2026-12-27T00:00:00Z/11
+Q84265529|P2790|6171|S854|"https://vesselregister.dnv.com/vesselregister/details/G90841"|S1476|en:"DNV Vessel Register: JAGUAR (IMO 9127007)"|S813|+2026-12-27T00:00:00Z/11
+Q84265529|P4519|14587U191118|P1013|Q1332978|S854|"https://vesselregister.dnv.com/vesselregister/details/G90841"|S1476|en:"DNV Vessel Register: JAGUAR (IMO 9127007)"|S813|+2026-12-27T00:00:00Z/11
+Q84265529|P617|"410"|S854|"https://vesselregister.dnv.com/vesselregister/details/G90841"|S1476|en:"DNV Vessel Register: JAGUAR (IMO 9127007)"|S813|+2026-12-27T00:00:00Z/11
+Q84265529|P176|Q882348|S854|"https://vesselregister.dnv.com/vesselregister/details/G90841"|S1476|en:"DNV Vessel Register: JAGUAR (IMO 9127007)"|S813|+2026-12-27T00:00:00Z/11
+Q83600781|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: LION"|S813|+2026-12-27T00:00:00Z/11
+Q83600781|P3437|Q187956|P2234|1716U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: LION"|S813|+2026-12-27T00:00:00Z/11
+Q83600781|P5006|"G93716"|S854|"https://vesselregister.dnv.com/vesselregister/details/G93716"|S1476|en:"DNV Vessel Register: LION (IMO 9208356)"|S813|+2026-12-27T00:00:00Z/11
+Q83600781|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/G93716"|S1476|en:"DNV Vessel Register: LION (IMO 9208356)"|S813|+2026-12-27T00:00:00Z/11
+Q83600781|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/G93716"|S1476|en:"DNV Vessel Register: LION (IMO 9208356)"|S813|+2026-12-27T00:00:00Z/11
+Q83600781|P2317|"9HA3172"|S854|"https://vesselregister.dnv.com/vesselregister/details/G93716"|S1476|en:"DNV Vessel Register: LION (IMO 9208356)"|S813|+2026-12-27T00:00:00Z/11
+Q83600781|P571|+2000-02-01T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G93716"|S1476|en:"DNV Vessel Register: LION (IMO 9208356)"|S813|+2026-12-27T00:00:00Z/11
+Q83600781|P2043|188.56U11573|P1013|Q2358152|S854|"https://vesselregister.dnv.com/vesselregister/details/G93716"|S1476|en:"DNV Vessel Register: LION (IMO 9208356)"|S813|+2026-12-27T00:00:00Z/11
+Q83600781|P2261|26.5U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G93716"|S1476|en:"DNV Vessel Register: LION (IMO 9208356)"|S813|+2026-12-27T00:00:00Z/11
+Q83600781|P2262|10.502U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G93716"|S1476|en:"DNV Vessel Register: LION (IMO 9208356)"|S813|+2026-12-27T00:00:00Z/11
+Q83600781|P1093|19131|S854|"https://vesselregister.dnv.com/vesselregister/details/G93716"|S1476|en:"DNV Vessel Register: LION (IMO 9208356)"|S813|+2026-12-27T00:00:00Z/11
+Q83600781|P2790|10095|S854|"https://vesselregister.dnv.com/vesselregister/details/G93716"|S1476|en:"DNV Vessel Register: LION (IMO 9208356)"|S813|+2026-12-27T00:00:00Z/11
+Q83600781|P4519|25414U191118|P1013|Q1332978|S854|"https://vesselregister.dnv.com/vesselregister/details/G93716"|S1476|en:"DNV Vessel Register: LION (IMO 9208356)"|S813|+2026-12-27T00:00:00Z/11
+Q83600781|P617|"H1254A"|S854|"https://vesselregister.dnv.com/vesselregister/details/G93716"|S1476|en:"DNV Vessel Register: LION (IMO 9208356)"|S813|+2026-12-27T00:00:00Z/11
+Q83600781|Lpap|"Lion"
+Q83600781|Len|"Lion"
+Q83600781|Lmul|"Lion"
+Q83600781|Aen|"Turin Express"
+Q83600781|P1448|en:"Lion"|S854|"https://vesselregister.dnv.com/vesselregister/details/G93716"|S1476|en:"DNV Vessel Register: LION (IMO 9208356)"|S813|+2026-12-27T00:00:00Z/11
+Q83639632|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: BLPL TRUST"|S813|+2026-12-27T00:00:00Z/11
+Q83639632|P3437|Q187956|P2234|1512U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: BLPL TRUST"|S813|+2026-12-27T00:00:00Z/11
+Q83639632|P5006|"38317"|S854|"https://vesselregister.dnv.com/vesselregister/details/38317"|S1476|en:"DNV Vessel Register: BLPL TRUST (IMO 9119660)"|S813|+2026-12-27T00:00:00Z/11
+Q83639632|P8047|Q804|S854|"https://vesselregister.dnv.com/vesselregister/details/38317"|S1476|en:"DNV Vessel Register: BLPL TRUST (IMO 9119660)"|S813|+2026-12-27T00:00:00Z/11
+Q83639632|P532|Q3306|S854|"https://vesselregister.dnv.com/vesselregister/details/38317"|S1476|en:"DNV Vessel Register: BLPL TRUST (IMO 9119660)"|S813|+2026-12-27T00:00:00Z/11
+Q83639632|P2317|"3EPK4"|S854|"https://vesselregister.dnv.com/vesselregister/details/38317"|S1476|en:"DNV Vessel Register: BLPL TRUST (IMO 9119660)"|S813|+2026-12-27T00:00:00Z/11
+-STATEMENT|Q83639632$E39D00B6-FE4F-4981-B81F-04DFD0CF3527
+Q83639632|P571|+1996-12-06T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/38317"|S1476|en:"DNV Vessel Register: BLPL TRUST (IMO 9119660)"|S813|+2026-12-27T00:00:00Z/11
+Q83639632|P2043|166.87U11573|P1013|Q2358152|S854|"https://vesselregister.dnv.com/vesselregister/details/38317"|S1476|en:"DNV Vessel Register: BLPL TRUST (IMO 9119660)"|S813|+2026-12-27T00:00:00Z/11
+Q83639632|P2261|27.4U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/38317"|S1476|en:"DNV Vessel Register: BLPL TRUST (IMO 9119660)"|S813|+2026-12-27T00:00:00Z/11
+Q83639632|P2262|9.6U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/38317"|S1476|en:"DNV Vessel Register: BLPL TRUST (IMO 9119660)"|S813|+2026-12-27T00:00:00Z/11
+Q83639632|P1093|15741|S854|"https://vesselregister.dnv.com/vesselregister/details/38317"|S1476|en:"DNV Vessel Register: BLPL TRUST (IMO 9119660)"|S813|+2026-12-27T00:00:00Z/11
+Q83639632|P2790|7787|S854|"https://vesselregister.dnv.com/vesselregister/details/38317"|S1476|en:"DNV Vessel Register: BLPL TRUST (IMO 9119660)"|S813|+2026-12-27T00:00:00Z/11
+Q83639632|P4519|20058U191118|P1013|Q1332978|S854|"https://vesselregister.dnv.com/vesselregister/details/38317"|S1476|en:"DNV Vessel Register: BLPL TRUST (IMO 9119660)"|S813|+2026-12-27T00:00:00Z/11
+Q83639632|Len|"BLPL Trust"
+Q83639632|Lmul|"BLPL Trust"
+Q83639632|Aen|"San Felipe"
+Q83639632|P1448|en:"BLPL Trust"|S854|"https://vesselregister.dnv.com/vesselregister/details/38317"|S1476|en:"DNV Vessel Register: BLPL TRUST (IMO 9119660)"|S813|+2026-12-27T00:00:00Z/11
+Q83631993|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: WANEN"|S813|+2026-12-27T00:00:00Z/11
+Q83631993|P3437|Q187956|P2234|1738U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: WANEN"|S813|+2026-12-27T00:00:00Z/11
+Q83631993|P5006|"G93452"|S854|"https://vesselregister.dnv.com/vesselregister/details/G93452"|S1476|en:"DNV Vessel Register: WANEN (IMO 9155377)"|S813|+2026-12-27T00:00:00Z/11
+Q83631993|P8047|Q1014|S854|"https://vesselregister.dnv.com/vesselregister/details/G93452"|S1476|en:"DNV Vessel Register: WANEN (IMO 9155377)"|S813|+2026-12-27T00:00:00Z/11
+Q83631993|P532|Q3748|S854|"https://vesselregister.dnv.com/vesselregister/details/G93452"|S1476|en:"DNV Vessel Register: WANEN (IMO 9155377)"|S813|+2026-12-27T00:00:00Z/11
+Q83631993|P2317|"A8CF4"|S854|"https://vesselregister.dnv.com/vesselregister/details/G93452"|S1476|en:"DNV Vessel Register: WANEN (IMO 9155377)"|S813|+2026-12-27T00:00:00Z/11
+Q83631993|P571|+2000-09-01T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G93452"|S1476|en:"DNV Vessel Register: WANEN (IMO 9155377)"|S813|+2026-12-27T00:00:00Z/11
+Q83631993|P2043|175.58U11573|P1013|Q2358152|S854|"https://vesselregister.dnv.com/vesselregister/details/G93452"|S1476|en:"DNV Vessel Register: WANEN (IMO 9155377)"|S813|+2026-12-27T00:00:00Z/11
+Q83631993|P2261|27.4U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G93452"|S1476|en:"DNV Vessel Register: WANEN (IMO 9155377)"|S813|+2026-12-27T00:00:00Z/11
+Q83631993|P2262|10.91U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G93452"|S1476|en:"DNV Vessel Register: WANEN (IMO 9155377)"|S813|+2026-12-27T00:00:00Z/11
+Q83631993|P1093|18283|S854|"https://vesselregister.dnv.com/vesselregister/details/G93452"|S1476|en:"DNV Vessel Register: WANEN (IMO 9155377)"|S813|+2026-12-27T00:00:00Z/11
+Q83631993|P2790|10693|S854|"https://vesselregister.dnv.com/vesselregister/details/G93452"|S1476|en:"DNV Vessel Register: WANEN (IMO 9155377)"|S813|+2026-12-27T00:00:00Z/11
+Q83631993|P4519|23787U191118|P1013|Q1332978|S854|"https://vesselregister.dnv.com/vesselregister/details/G93452"|S1476|en:"DNV Vessel Register: WANEN (IMO 9155377)"|S813|+2026-12-27T00:00:00Z/11
+Q83631993|P617|"JY96122"|S854|"https://vesselregister.dnv.com/vesselregister/details/G93452"|S1476|en:"DNV Vessel Register: WANEN (IMO 9155377)"|S813|+2026-12-27T00:00:00Z/11
+Q83631993|Lde|"Wanen"
+Q83631993|Len|"Wanen"
+Q83631993|Lmul|"Wanen"
+Q83631993|Aen|"Hansa Rendsburg"
+Q83631993|P1448|en:"Wanen"|S854|"https://vesselregister.dnv.com/vesselregister/details/G93452"|S1476|en:"DNV Vessel Register: WANEN (IMO 9155377)"|S813|+2026-12-27T00:00:00Z/11
+Q84264321|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: DIMITRIS C"|S813|+2026-12-27T00:00:00Z/11
+Q84264321|P3437|Q187956|P2234|3430U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: DIMITRIS C"|S813|+2026-12-27T00:00:00Z/11
+Q84264321|P5006|"G130007"|S854|"https://vesselregister.dnv.com/vesselregister/details/G130007"|S1476|en:"DNV Vessel Register: DIMITRIS C (IMO 9210074)"|S813|+2026-12-27T00:00:00Z/11
+Q84264321|P8047|Q233|S854|"https://vesselregister.dnv.com/vesselregister/details/G130007"|S1476|en:"DNV Vessel Register: DIMITRIS C (IMO 9210074)"|S813|+2026-12-27T00:00:00Z/11
+Q84264321|P532|Q23800|S854|"https://vesselregister.dnv.com/vesselregister/details/G130007"|S1476|en:"DNV Vessel Register: DIMITRIS C (IMO 9210074)"|S813|+2026-12-27T00:00:00Z/11
+Q84264321|P2317|"9HA3500"|S854|"https://vesselregister.dnv.com/vesselregister/details/G130007"|S1476|en:"DNV Vessel Register: DIMITRIS C (IMO 9210074)"|S813|+2026-12-27T00:00:00Z/11
+Q84264321|P571|+2001-03-05T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G130007"|S1476|en:"DNV Vessel Register: DIMITRIS C (IMO 9210074)"|S813|+2026-12-27T00:00:00Z/11
+Q84264321|P2043|243.12U11573|P1013|Q2358152|S854|"https://vesselregister.dnv.com/vesselregister/details/G130007"|S1476|en:"DNV Vessel Register: DIMITRIS C (IMO 9210074)"|S813|+2026-12-27T00:00:00Z/11
+Q84264321|P2261|32.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G130007"|S1476|en:"DNV Vessel Register: DIMITRIS C (IMO 9210074)"|S813|+2026-12-27T00:00:00Z/11
+Q84264321|P2262|11.5U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G130007"|S1476|en:"DNV Vessel Register: DIMITRIS C (IMO 9210074)"|S813|+2026-12-27T00:00:00Z/11
+Q84264321|P1093|37113|S854|"https://vesselregister.dnv.com/vesselregister/details/G130007"|S1476|en:"DNV Vessel Register: DIMITRIS C (IMO 9210074)"|S813|+2026-12-27T00:00:00Z/11
+Q84264321|P2790|18597|S854|"https://vesselregister.dnv.com/vesselregister/details/G130007"|S1476|en:"DNV Vessel Register: DIMITRIS C (IMO 9210074)"|S813|+2026-12-27T00:00:00Z/11
+Q84264321|P4519|39999U191118|P1013|Q1332978|S854|"https://vesselregister.dnv.com/vesselregister/details/G130007"|S1476|en:"DNV Vessel Register: DIMITRIS C (IMO 9210074)"|S813|+2026-12-27T00:00:00Z/11
+-STATEMENT|Q84264321$6927B43E-06E2-4BC8-B276-C8E203AAF6E8
+Q84264321|P617|"1316"|S854|"https://vesselregister.dnv.com/vesselregister/details/G130007"|S1476|en:"DNV Vessel Register: DIMITRIS C (IMO 9210074)"|S813|+2026-12-27T00:00:00Z/11
+Q84264321|P176|Q489243|S854|"https://vesselregister.dnv.com/vesselregister/details/G130007"|S1476|en:"DNV Vessel Register: DIMITRIS C (IMO 9210074)"|S813|+2026-12-27T00:00:00Z/11
+Q84265892|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: CACHALOT"|S813|+2026-12-27T00:00:00Z/11
+Q84265892|P3437|Q187956|P2234|1216U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: CACHALOT"|S813|+2026-12-27T00:00:00Z/11
+Q84265892|P5006|"G94575"|S854|"https://vesselregister.dnv.com/vesselregister/details/G94575"|S1476|en:"DNV Vessel Register: CACHALOT (IMO 9212022)"|S813|+2026-12-27T00:00:00Z/11
+Q84265892|P8047|Q709|S854|"https://vesselregister.dnv.com/vesselregister/details/G94575"|S1476|en:"DNV Vessel Register: CACHALOT (IMO 9212022)"|S813|+2026-12-27T00:00:00Z/11
+Q84265892|P532|Q12919|S854|"https://vesselregister.dnv.com/vesselregister/details/G94575"|S1476|en:"DNV Vessel Register: CACHALOT (IMO 9212022)"|S813|+2026-12-27T00:00:00Z/11
+Q84265892|P2317|"V7AO8"|S854|"https://vesselregister.dnv.com/vesselregister/details/G94575"|S1476|en:"DNV Vessel Register: CACHALOT (IMO 9212022)"|S813|+2026-12-27T00:00:00Z/11
+Q84265892|P571|+2000-08-29T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G94575"|S1476|en:"DNV Vessel Register: CACHALOT (IMO 9212022)"|S813|+2026-12-27T00:00:00Z/11
+Q84265892|P2043|158.69U11573|P1013|Q2358152|S854|"https://vesselregister.dnv.com/vesselregister/details/G94575"|S1476|en:"DNV Vessel Register: CACHALOT (IMO 9212022)"|S813|+2026-12-27T00:00:00Z/11
+Q84265892|P2261|25.6U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G94575"|S1476|en:"DNV Vessel Register: CACHALOT (IMO 9212022)"|S813|+2026-12-27T00:00:00Z/11
+Q84265892|P2262|9.2U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G94575"|S1476|en:"DNV Vessel Register: CACHALOT (IMO 9212022)"|S813|+2026-12-27T00:00:00Z/11
+Q84265892|P1093|14278|S854|"https://vesselregister.dnv.com/vesselregister/details/G94575"|S1476|en:"DNV Vessel Register: CACHALOT (IMO 9212022)"|S813|+2026-12-27T00:00:00Z/11
+Q84265892|P2790|4914|S854|"https://vesselregister.dnv.com/vesselregister/details/G94575"|S1476|en:"DNV Vessel Register: CACHALOT (IMO 9212022)"|S813|+2026-12-27T00:00:00Z/11
+Q84265892|P4519|15299U191118|P1013|Q1332978|S854|"https://vesselregister.dnv.com/vesselregister/details/G94575"|S1476|en:"DNV Vessel Register: CACHALOT (IMO 9212022)"|S813|+2026-12-27T00:00:00Z/11
+Q84265892|P617|"645"|S854|"https://vesselregister.dnv.com/vesselregister/details/G94575"|S1476|en:"DNV Vessel Register: CACHALOT (IMO 9212022)"|S813|+2026-12-27T00:00:00Z/11
+Q84265892|P176|Q489195|S854|"https://vesselregister.dnv.com/vesselregister/details/G94575"|S1476|en:"DNV Vessel Register: CACHALOT (IMO 9212022)"|S813|+2026-12-27T00:00:00Z/11
+Q84265892|Lnb|"«Cachalot»"
+Q84265892|Lpap|"Cachalot"
+Q84265892|Len|"Cachalot"
+Q84265892|Lmul|"Cachalot"
+Q84265892|Aen|"Charlotte Borchard"
+Q84265892|P1448|en:"Cachalot"|S854|"https://vesselregister.dnv.com/vesselregister/details/G94575"|S1476|en:"DNV Vessel Register: CACHALOT (IMO 9212022)"|S813|+2026-12-27T00:00:00Z/11
+Q52350190|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: LODUR"|S813|+2026-12-27T00:00:00Z/11
+Q52350190|P3437|Q187956|P2234|3091U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: LODUR"|S813|+2026-12-27T00:00:00Z/11
+Q52350190|P5006|"G94818"|S854|"https://vesselregister.dnv.com/vesselregister/details/G94818"|S1476|en:"DNV Vessel Register: LODUR (IMO 9219381)"|S813|+2026-12-27T00:00:00Z/11
+Q52350190|P8047|Q45|S854|"https://vesselregister.dnv.com/vesselregister/details/G94818"|S1476|en:"DNV Vessel Register: LODUR (IMO 9219381)"|S813|+2026-12-27T00:00:00Z/11
+-STATEMENT|Q52350190$D5DC3FC6-D801-4487-9849-546C136EDAE3
+Q52350190|P532|Q26253|S854|"https://vesselregister.dnv.com/vesselregister/details/G94818"|S1476|en:"DNV Vessel Register: LODUR (IMO 9219381)"|S813|+2026-12-27T00:00:00Z/11
+-STATEMENT|Q52350190$5CE93251-E6F0-4CAF-996D-A6175EE99D20
+Q52350190|P2317|"CQ2845"|S854|"https://vesselregister.dnv.com/vesselregister/details/G94818"|S1476|en:"DNV Vessel Register: LODUR (IMO 9219381)"|S813|+2026-12-27T00:00:00Z/11
+-STATEMENT|Q52350190$7AAEBC29-83A1-4FDE-9347-0E27F9D2AF4C
+Q52350190|P571|+2003-04-08T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G94818"|S1476|en:"DNV Vessel Register: LODUR (IMO 9219381)"|S813|+2026-12-27T00:00:00Z/11
+Q52350190|P2043|220U11573|P1013|Q2358152|S854|"https://vesselregister.dnv.com/vesselregister/details/G94818"|S1476|en:"DNV Vessel Register: LODUR (IMO 9219381)"|S813|+2026-12-27T00:00:00Z/11
+Q52350190|P2261|32.24U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G94818"|S1476|en:"DNV Vessel Register: LODUR (IMO 9219381)"|S813|+2026-12-27T00:00:00Z/11
+Q52350190|P2262|13.4U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G94818"|S1476|en:"DNV Vessel Register: LODUR (IMO 9219381)"|S813|+2026-12-27T00:00:00Z/11
+Q52350190|P1093|35881|S854|"https://vesselregister.dnv.com/vesselregister/details/G94818"|S1476|en:"DNV Vessel Register: LODUR (IMO 9219381)"|S813|+2026-12-27T00:00:00Z/11
+Q52350190|P2790|17358|S854|"https://vesselregister.dnv.com/vesselregister/details/G94818"|S1476|en:"DNV Vessel Register: LODUR (IMO 9219381)"|S813|+2026-12-27T00:00:00Z/11
+Q52350190|P4519|49710U191118|P1013|Q1332978|S854|"https://vesselregister.dnv.com/vesselregister/details/G94818"|S1476|en:"DNV Vessel Register: LODUR (IMO 9219381)"|S813|+2026-12-27T00:00:00Z/11
+Q52350190|P617|"B178-I/5"|S854|"https://vesselregister.dnv.com/vesselregister/details/G94818"|S1476|en:"DNV Vessel Register: LODUR (IMO 9219381)"|S813|+2026-12-27T00:00:00Z/11
+Q52350190|P176|Q16607020|S854|"https://vesselregister.dnv.com/vesselregister/details/G94818"|S1476|en:"DNV Vessel Register: LODUR (IMO 9219381)"|S813|+2026-12-27T00:00:00Z/11
+Q52350190|Lnb|"«Lodur»"
+Q52350190|Lpap|"Lodur"
+Q52350190|Len|"Lodur"
+Q52350190|Lmul|"Lodur"
+Q52350190|Aen|"Louis S"
+Q52350190|P1448|en:"Lodur"|S854|"https://vesselregister.dnv.com/vesselregister/details/G94818"|S1476|en:"DNV Vessel Register: LODUR (IMO 9219381)"|S813|+2026-12-27T00:00:00Z/11
+Q56191687|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: KINGSTON TRADER"|S813|+2026-12-27T00:00:00Z/11
+Q56191687|P3437|Q187956|P2234|864U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: KINGSTON TRADER"|S813|+2026-12-27T00:00:00Z/11
+Q56191687|P5006|"G93498"|S854|"https://vesselregister.dnv.com/vesselregister/details/G93498"|S1476|en:"DNV Vessel Register: KINGSTON TRADER (IMO 9162679)"|S813|+2026-12-27T00:00:00Z/11
+Q56191687|P8047|Q1014|S854|"https://vesselregister.dnv.com/vesselregister/details/G93498"|S1476|en:"DNV Vessel Register: KINGSTON TRADER (IMO 9162679)"|S813|+2026-12-27T00:00:00Z/11
+-STATEMENT|Q56191687$1E91D606-6752-482B-A553-8DA7BE8B8D60
+Q56191687|P532|Q3748|S854|"https://vesselregister.dnv.com/vesselregister/details/G93498"|S1476|en:"DNV Vessel Register: KINGSTON TRADER (IMO 9162679)"|S813|+2026-12-27T00:00:00Z/11
+-STATEMENT|Q56191687$58D0F10E-6E13-4C10-8FB6-0528992F6E38
+Q56191687|P2317|"D5SC7"|S854|"https://vesselregister.dnv.com/vesselregister/details/G93498"|S1476|en:"DNV Vessel Register: KINGSTON TRADER (IMO 9162679)"|S813|+2026-12-27T00:00:00Z/11
+-STATEMENT|Q56191687$34F8B923-42D8-485D-8DEF-61E01BE6CC3D
+Q56191687|P571|+1997-12-01T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G93498"|S1476|en:"DNV Vessel Register: KINGSTON TRADER (IMO 9162679)"|S813|+2026-12-27T00:00:00Z/11
+Q56191687|P2043|138.5U11573|P1013|Q2358152|S854|"https://vesselregister.dnv.com/vesselregister/details/G93498"|S1476|en:"DNV Vessel Register: KINGSTON TRADER (IMO 9162679)"|S813|+2026-12-27T00:00:00Z/11
+Q56191687|P2261|21.75U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G93498"|S1476|en:"DNV Vessel Register: KINGSTON TRADER (IMO 9162679)"|S813|+2026-12-27T00:00:00Z/11
+Q56191687|P2262|8.36U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G93498"|S1476|en:"DNV Vessel Register: KINGSTON TRADER (IMO 9162679)"|S813|+2026-12-27T00:00:00Z/11
+Q56191687|P1093|7981|S854|"https://vesselregister.dnv.com/vesselregister/details/G93498"|S1476|en:"DNV Vessel Register: KINGSTON TRADER (IMO 9162679)"|S813|+2026-12-27T00:00:00Z/11
+Q56191687|P2790|3814|S854|"https://vesselregister.dnv.com/vesselregister/details/G93498"|S1476|en:"DNV Vessel Register: KINGSTON TRADER (IMO 9162679)"|S813|+2026-12-27T00:00:00Z/11
+Q56191687|P4519|11401U191118|P1013|Q1332978|S854|"https://vesselregister.dnv.com/vesselregister/details/G93498"|S1476|en:"DNV Vessel Register: KINGSTON TRADER (IMO 9162679)"|S813|+2026-12-27T00:00:00Z/11
+Q56191687|P617|"1111"|S854|"https://vesselregister.dnv.com/vesselregister/details/G93498"|S1476|en:"DNV Vessel Register: KINGSTON TRADER (IMO 9162679)"|S813|+2026-12-27T00:00:00Z/11
+Q56191687|P176|Q877321|S854|"https://vesselregister.dnv.com/vesselregister/details/G93498"|S1476|en:"DNV Vessel Register: KINGSTON TRADER (IMO 9162679)"|S813|+2026-12-27T00:00:00Z/11
+Q56191687|Len|"Kingston Trader"
+Q56191687|Lit|"Kingston Trader"
+Q56191687|Lde|"Kingston Trader"
+Q56191687|Lnb|"«Kingston Trader»"
+Q56191687|Lmul|"Kingston Trader"
+Q56191687|Aen|"Concordia"
+Q56191687|P1448|en:"Kingston Trader"|S854|"https://vesselregister.dnv.com/vesselregister/details/G93498"|S1476|en:"DNV Vessel Register: KINGSTON TRADER (IMO 9162679)"|S813|+2026-12-27T00:00:00Z/11
+Q84266162|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: LUCKY BLESSING"|S813|+2026-12-27T00:00:00Z/11
+Q84266162|P3437|Q187956|P2234|1510U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: LUCKY BLESSING"|S813|+2026-12-27T00:00:00Z/11
+Q84266162|P5006|"G99890"|S854|"https://vesselregister.dnv.com/vesselregister/details/G99890"|S1476|en:"DNV Vessel Register: LUCKY BLESSING (IMO 9182021)"|S813|+2026-12-27T00:00:00Z/11
+Q84266162|P8047|Q778|S854|"https://vesselregister.dnv.com/vesselregister/details/G99890"|S1476|en:"DNV Vessel Register: LUCKY BLESSING (IMO 9182021)"|S813|+2026-12-27T00:00:00Z/11
+-STATEMENT|Q84266162$0305F604-F2BC-44B7-B312-4EB64A3728A9
+Q84266162|P532|Q2467|S854|"https://vesselregister.dnv.com/vesselregister/details/G99890"|S1476|en:"DNV Vessel Register: LUCKY BLESSING (IMO 9182021)"|S813|+2026-12-27T00:00:00Z/11
+-STATEMENT|Q84266162$EC58E5F1-0CE5-468E-A8C5-E39F6554A3F0
+Q84266162|P2317|"C6KX9"|S854|"https://vesselregister.dnv.com/vesselregister/details/G99890"|S1476|en:"DNV Vessel Register: LUCKY BLESSING (IMO 9182021)"|S813|+2026-12-27T00:00:00Z/11
+-STATEMENT|Q84266162$940B74DB-CF0F-4768-94EA-B95A1C2A5F74
+Q84266162|P571|+1998-05-26T00:00:00Z/11|S854|"https://vesselregister.dnv.com/vesselregister/details/G99890"|S1476|en:"DNV Vessel Register: LUCKY BLESSING (IMO 9182021)"|S813|+2026-12-27T00:00:00Z/11
+Q84266162|P2043|182.8U11573|P1013|Q2358152|S854|"https://vesselregister.dnv.com/vesselregister/details/G99890"|S1476|en:"DNV Vessel Register: LUCKY BLESSING (IMO 9182021)"|S813|+2026-12-27T00:00:00Z/11
+Q84266162|P2261|28U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G99890"|S1476|en:"DNV Vessel Register: LUCKY BLESSING (IMO 9182021)"|S813|+2026-12-27T00:00:00Z/11
+Q84266162|P2262|9.53U11573|S854|"https://vesselregister.dnv.com/vesselregister/details/G99890"|S1476|en:"DNV Vessel Register: LUCKY BLESSING (IMO 9182021)"|S813|+2026-12-27T00:00:00Z/11
+Q84266162|P1093|17609|S854|"https://vesselregister.dnv.com/vesselregister/details/G99890"|S1476|en:"DNV Vessel Register: LUCKY BLESSING (IMO 9182021)"|S813|+2026-12-27T00:00:00Z/11
+Q84266162|P2790|8268|S854|"https://vesselregister.dnv.com/vesselregister/details/G99890"|S1476|en:"DNV Vessel Register: LUCKY BLESSING (IMO 9182021)"|S813|+2026-12-27T00:00:00Z/11
+Q84266162|P4519|24116U191118|P1013|Q1332978|S854|"https://vesselregister.dnv.com/vesselregister/details/G99890"|S1476|en:"DNV Vessel Register: LUCKY BLESSING (IMO 9182021)"|S813|+2026-12-27T00:00:00Z/11
+Q84266162|P617|"2948"|S854|"https://vesselregister.dnv.com/vesselregister/details/G99890"|S1476|en:"DNV Vessel Register: LUCKY BLESSING (IMO 9182021)"|S813|+2026-12-27T00:00:00Z/11
+Q84266162|P176|Q11502552|S854|"https://vesselregister.dnv.com/vesselregister/details/G99890"|S1476|en:"DNV Vessel Register: LUCKY BLESSING (IMO 9182021)"|S813|+2026-12-27T00:00:00Z/11
+Q84266162|Len|"Lucky Blessing"
+Q84266162|Lnb|"«Lucky Blessing»"
+Q84266162|Lpap|"Lucky Blessing"
+Q84266162|Lmul|"Lucky Blessing"
+Q84266162|Aen|"Wan Hai 282"
+Q84266162|P1448|en:"Lucky Blessing"|S854|"https://vesselregister.dnv.com/vesselregister/details/G99890"|S1476|en:"DNV Vessel Register: LUCKY BLESSING (IMO 9182021)"|S813|+2026-12-27T00:00:00Z/11
+Q83650630|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: BELITAKI"|S813|+2026-12-27T00:00:00Z/11
+Q83650630|P3437|Q187956|P2234|1684U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: BELITAKI"|S813|+2026-12-27T00:00:00Z/11
+Q52345430|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: TB TAIYUAN"|S813|+2026-12-27T00:00:00Z/11
+Q52345430|P3437|Q187956|P2234|3921U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: TB TAIYUAN"|S813|+2026-12-27T00:00:00Z/11
+Q83571563|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: KUO CHANG"|S813|+2026-12-27T00:00:00Z/11
+Q83571563|P3437|Q187956|P2234|1295U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: KUO CHANG"|S813|+2026-12-27T00:00:00Z/11
++Q83571563|P3437|Q187956|P2234|1195U488021|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: KUO CHANG (IMO 9172313), register number 06458W"|S813|+2026-12-27T00:00:00Z/11
+Q83571563|P8047|Q865|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: KUO CHANG (IMO 9172313), register number 06458W"|S813|+2026-12-27T00:00:00Z/11
+Q83571563|P532|Q249996|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: KUO CHANG (IMO 9172313), register number 06458W"|S813|+2026-12-27T00:00:00Z/11
+Q83571563|P571|+1999-01-21T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: KUO CHANG (IMO 9172313), register number 06458W"|S813|+2026-12-27T00:00:00Z/11
+Q83571563|P2043|168.77U11573|P1013|Q2358152|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: KUO CHANG (IMO 9172313), register number 06458W"|S813|+2026-12-27T00:00:00Z/11
+Q83571563|P2261|27.3U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: KUO CHANG (IMO 9172313), register number 06458W"|S813|+2026-12-27T00:00:00Z/11
+Q83571563|P2262|8.42U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: KUO CHANG (IMO 9172313), register number 06458W"|S813|+2026-12-27T00:00:00Z/11
+Q83571563|P1093|15095|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: KUO CHANG (IMO 9172313), register number 06458W"|S813|+2026-12-27T00:00:00Z/11
+Q83571563|P2790|6453|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: KUO CHANG (IMO 9172313), register number 06458W"|S813|+2026-12-27T00:00:00Z/11
+Q83571563|P4519|18583U191118|P1013|Q1332978|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: KUO CHANG (IMO 9172313), register number 06458W"|S813|+2026-12-27T00:00:00Z/11
+Q83571563|P617|"686"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: KUO CHANG (IMO 9172313), register number 06458W"|S813|+2026-12-27T00:00:00Z/11
+Q83571563|P176|Q703928|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: KUO CHANG (IMO 9172313), register number 06458W"|S813|+2026-12-27T00:00:00Z/11
+Q52351414|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: FLORA DELMAS"|S813|+2026-12-27T00:00:00Z/11
+Q52351414|P3437|Q187956|P2234|1641U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: FLORA DELMAS"|S813|+2026-12-27T00:00:00Z/11|!S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: FLORA DELMAS (IMO 9239862), register number 01984J"|S813|+2026-12-27T00:00:00Z/11
+Q52351414|P8047|Q45|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: FLORA DELMAS (IMO 9239862), register number 01984J"|S813|+2026-12-27T00:00:00Z/11
+-STATEMENT|Q52351414$D4FAD842-FC1C-486A-9825-DF91C7CB11C2
+Q52351414|P532|Q26253|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: FLORA DELMAS (IMO 9239862), register number 01984J"|S813|+2026-12-27T00:00:00Z/11
+Q52351414|P2317|"CQEZ"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: FLORA DELMAS (IMO 9239862), register number 01984J"|S813|+2026-12-27T00:00:00Z/11
+Q52351414|P571|+2002-06-18T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: FLORA DELMAS (IMO 9239862), register number 01984J"|S813|+2026-12-27T00:00:00Z/11
+Q52351414|P2043|169U11573|P1013|Q2358152|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: FLORA DELMAS (IMO 9239862), register number 01984J"|S813|+2026-12-27T00:00:00Z/11
+Q52351414|P2261|27.2U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: FLORA DELMAS (IMO 9239862), register number 01984J"|S813|+2026-12-27T00:00:00Z/11
+Q52351414|P2262|9.21U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: FLORA DELMAS (IMO 9239862), register number 01984J"|S813|+2026-12-27T00:00:00Z/11
+Q52351414|P1093|16916|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: FLORA DELMAS (IMO 9239862), register number 01984J"|S813|+2026-12-27T00:00:00Z/11
+Q52351414|P2790|7683|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: FLORA DELMAS (IMO 9239862), register number 01984J"|S813|+2026-12-27T00:00:00Z/11
+Q52351414|P4519|20929U191118|P1013|Q1332978|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: FLORA DELMAS (IMO 9239862), register number 01984J"|S813|+2026-12-27T00:00:00Z/11
+Q52351414|P617|"653"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: FLORA DELMAS (IMO 9239862), register number 01984J"|S813|+2026-12-27T00:00:00Z/11
+Q52351414|P176|Q489195|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: FLORA DELMAS (IMO 9239862), register number 01984J"|S813|+2026-12-27T00:00:00Z/11
