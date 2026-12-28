@@ -22,11 +22,6 @@ I cannot fetch these myself. Save any you can and upload them.
 - [HMS Holland 6 (A1)](https://en.wikipedia.org/wiki/HMS_A1) ([item](https://www.wikidata.org/wiki/Q5632806)): saved article: lost in 1911
 - [HMS TB 37](https://www.navypedia.org/ships/uk/brit_dd_tb34.htm) ([item](https://www.wikidata.org/wiki/Q131295451)): class page; no disposal date seen
 
-### Dreadnought Project (search links; there may be no page for a ship)
-
-- SS Huntsend: [search for Huntsend](https://www.dreadnoughtproject.org/tfs/index.php?search=Huntsend) ([item](https://www.wikidata.org/wiki/Q13431646))
-- HMS Helmuth: [search for Helmuth](https://www.dreadnoughtproject.org/tfs/index.php?search=Helmuth) ([item](https://www.wikidata.org/wiki/Q5632753))
-
 ### Three Decks (no link; search the site by name)
 
 - [HMS Investigator](https://www.wikidata.org/wiki/Q5632884), [HMS Ranger](https://www.wikidata.org/wiki/Q131401338), [HMS Bathurst](https://www.wikidata.org/wiki/Q66411727), [HMS Proserpine](https://www.wikidata.org/wiki/Q130600986)
