@@ -130,7 +130,7 @@ All 52 CMA CGM ships without an MMSI on Wikidata were checked on VesselFinder at
 - MMSI added for {mm} ships. CMA CGM Ding Xiang Fu Xing (IMO 1155462) is held back: MMSI 413085000 is already on Q117037085 (Peng Wei, IMO 8806890).
 - Call signs, gross tonnage, flags and build years that already match Wikidata gained the VesselFinder page as an extra reference. Build years were added only for ships with none.
 - Not changed, for a decision:
-  - CMA CGM Luxembourg (IMO 1028061): VesselFinder shows France and call sign FPDL; Wikidata shows Malta and 9HA6687. The last AIS position is 6 October 2026, the oldest on the list.
+  - CMA CGM Luxembourg (IMO 1028061): resolved by GISIS (28 December 2026), which gives Malta, call sign 9HA6687 and MMSI 248575000. The VesselFinder France flag and MMSI 228503800 were stale, so the batch uses the GISIS MMSI.
   - CMA CGM Andromaque (IMO 1021116): gross tonnage 155,613 on VesselFinder, 155,503 on Wikidata.
   - Ding Xiang Fu Xing (IMO 1155462): build year 2027 on VesselFinder, so it is not yet delivered. Gross tonnage 45,700 against 45,694.
   - Renamed on VesselFinder: Sofrana Tourville (IMO 9404613) now CNC Pilipinas; Amoliani (IMO 9635640) now CMA CGM Rimbaud; NileDutch Orca (IMO 9674517) now APL Danube; Sabre Trader (IMO 9817884) now CNC Venus.
@@ -141,11 +141,12 @@ Facts where VesselFinder disagrees with Wikidata, or a ship needs its status che
 
 | Ship | IMO | Item | Wikidata | VesselFinder | Action | Link |
 |---|---|---|---|---|---|---|
-| CMA CGM Luxembourg | 1028061 | Q143121601 | Flag Malta; call sign 9HA6687 | Flag France; call sign FPDL; last AIS 6 Oct 2026 | Verify flag and call sign; the page is three months old | [page](https://www.vesselfinder.com/vessels/details/1028061) |
+| CMA CGM Luxembourg | 1028061 | Q143121601 | Flag Malta; call sign 9HA6687; MMSI 248575000 | Flag France; call sign FPDL; last AIS 6 Oct 2026 | Resolved by GISIS, which gives Malta and 9HA6687; the batch now uses MMSI 248575000 from GISIS | [page](https://www.vesselfinder.com/vessels/details/1028061) |
 | CMA CGM Andromaque | 1021116 | Q143121594 | Gross tonnage 155,503 | Gross tonnage 155,613 | Verify gross tonnage against the class register or Equasis | [page](https://www.vesselfinder.com/vessels/details/1021116) |
-| Ding Xiang Fu Xing | 1155462 | Q143223552 | Gross tonnage 45,694; no build year | Gross tonnage 45,700; build year 2027 (not yet delivered) | Verify delivery status and gross tonnage; MMSI shared with Peng Wei | [page](https://www.vesselfinder.com/vessels/details/1155462) |
+| Ding Xiang Fu Xing | 1155462 | Q143223552 | Gross tonnage 45,694; no build year | Gross tonnage 45,700; build year 2027 | GISIS confirms MMSI 413085000 and gives build date 2026-12 (batch adds it), but gives gross tonnage 45,317; verify the tonnage | [page](https://www.vesselfinder.com/vessels/details/1155462) |
 | Sofrana Tourville | 9404613 | Q85982408 | Name CNC Pilipinas | Name CNC PILIPINAS | Name matches the Wikidata label; confirm the former name Sofrana Tourville | [page](https://www.vesselfinder.com/vessels/details/9404613) |
 | Amoliani | 9635640 | Q83652564 | Name Amoliani | Name CMA CGM RIMBAUD | Verify the rename and its date | [page](https://www.vesselfinder.com/vessels/details/9635640) |
 | NileDutch Orca | 9674517 | Q101921189 | Name NileDutch Orca | Name APL DANUBE | Verify the rename and its date | [page](https://www.vesselfinder.com/vessels/details/9674517) |
 | Sabre Trader | 9817884 | Q84259689 | Name Sabre Trader | Name CNC VENUS | Verify the rename and its date | [page](https://www.vesselfinder.com/vessels/details/9817884) |
-| Peng Wei (MMSI holder) | 8806890 | Q117037085 | MMSI 413085000, no end date | No AIS signal, no MMSI, flag Unknown | Verify whether the ship is still in service and whether its MMSI has ended | [page](https://www.vesselfinder.com/vessels/details/8806890) |
+| Peng Wei (MMSI holder) | 8806890 | Q117037085 | MMSI 413085000, no end date | No AIS signal, no MMSI, flag Unknown | GISIS now lists 413085000 on Ding Xiang, so end Peng Wei's MMSI once a source shows its end | [page](https://www.vesselfinder.com/vessels/details/8806890) |
+| Amadeus (Seaways Kolberg on VesselFinder) | 9700469 | Q104034359 | MMSI 248575000, no end date | Seaways Kolberg, MMSI 538009592, Marshall Islands | The MMSI 248575000 is out of date; end it, and check the item's other facts | [page](https://www.vesselfinder.com/vessels/details/9700469) |
