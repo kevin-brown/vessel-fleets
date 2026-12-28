@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 33
+- **No end date:** 27
 - **A date but no source:** 2
 
 Current as of 28 December 2026. It assumes the lines in next_quickstatements.txt are run. The unknown-value lines in royal_navy_ends_unknown.txt cover the ships under No end date. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -19,12 +19,6 @@ I cannot fetch these myself. Save any you can and upload them.
 
 ### Naval-History.net (the page exists; my request was turned away)
 
-- [HMS Avoca](https://www.naval-history.net/OWShips-WW1-08-HMS_Avoca.htm) ([item](https://www.wikidata.org/wiki/Q131303777))
-- [HMS City of London](https://www.naval-history.net/OWShips-WW1-08-HMS_City_of_London.htm) ([item](https://www.wikidata.org/wiki/Q131303834))
-- [HMS Andes](https://www.naval-history.net/OWShips-WW1-08-HMS_Andes.htm) ([item](https://www.wikidata.org/wiki/Q131303516))
-- [SS Patuca](https://www.naval-history.net/OWShips-WW1-08-HMS_Patuca.htm) ([item](https://www.wikidata.org/wiki/Q131304771))
-- [HMS Endeavour](https://www.naval-history.net/OWShips-WW1-18-HMS_Endeavour.htm) ([item](https://www.wikidata.org/wiki/Q131302904))
-- [HMS Lord Minto](https://www.naval-history.net/OWShips-WW1-31-HMS_Lord_Minto.htm) ([item](https://www.wikidata.org/wiki/Q131308238))
 
 ### Direct pages found by web search
 
@@ -43,10 +37,6 @@ I cannot fetch these myself. Save any you can and upload them.
 
 ### Dreadnought Project (search links; there may be no page for a ship)
 
-- HMS Avoca: [search for Avoca](https://www.dreadnoughtproject.org/tfs/index.php?search=Avoca) ([item](https://www.wikidata.org/wiki/Q131303777))
-- HMS City of London: [search for City of London](https://www.dreadnoughtproject.org/tfs/index.php?search=City+of+London) ([item](https://www.wikidata.org/wiki/Q131303834))
-- HMS Andes: [search for Andes](https://www.dreadnoughtproject.org/tfs/index.php?search=Andes) ([item](https://www.wikidata.org/wiki/Q131303516))
-- SS Patuca: [search for Patuca](https://www.dreadnoughtproject.org/tfs/index.php?search=Patuca) ([item](https://www.wikidata.org/wiki/Q131304771))
 - HMS Northbrook: [search for Northbrook](https://www.dreadnoughtproject.org/tfs/index.php?search=Northbrook) ([item](https://www.wikidata.org/wiki/Q131303247))
 - SS Huntsend: [search for Huntsend](https://www.dreadnoughtproject.org/tfs/index.php?search=Huntsend) ([item](https://www.wikidata.org/wiki/Q13431646))
 - Emil L. Boas: [search for Emil L. Boas](https://www.dreadnoughtproject.org/tfs/index.php?search=Emil+L.+Boas) ([item](https://www.wikidata.org/wiki/Q131304069))
@@ -81,27 +71,21 @@ I cannot fetch these myself. Save any you can and upload them.
 | HMS Investigator | [Q5632884](https://www.wikidata.org/wiki/Q5632884) | 1823 survey vessel | [article](https://en.wikipedia.org/wiki/HMS_Investigator_%281823%29) |  |
 | HMS Ranger | [Q131401338](https://www.wikidata.org/wiki/Q131401338) | 1840 Alert-class brig-sloop |  |  |
 
-### 1860 to 1913 (11)
+### 1860 to 1913 (6)
 
 | Ship | Item | Description | Wikipedia | Three Decks |
 |---|---|---|---|---|
 | HMS Melik | [Q131303085](https://www.wikidata.org/wiki/Q131303085) | 1898 Woodcock-class river gunboat |  |  |
 | HMS Merlin | [Q131308252](https://www.wikidata.org/wiki/Q131308252) | 1899 naval trawler |  |  |
-| HMS Avoca | [Q131303777](https://www.wikidata.org/wiki/Q131303777) | 1907 armed merchant cruiser |  |  |
-| HMS City of London | [Q131303834](https://www.wikidata.org/wiki/Q131303834) | 1907 armed merchant cruiser |  |  |
 | HMS Northbrook | [Q131303247](https://www.wikidata.org/wiki/Q131303247) | 1907 troopship |  |  |
 | SS Huntsend | [Q13431646](https://www.wikidata.org/wiki/Q13431646) | 1907 passenger ship converted to troopship and hospital ship | [article](https://en.wikipedia.org/wiki/SS_Huntsend) |  |
 | HMS Helmuth | [Q5632753](https://www.wikidata.org/wiki/Q5632753) | 1910s picket boat | [article](https://en.wikipedia.org/wiki/HMS_Helmuth) |  |
 | Emil L. Boas | [Q131304069](https://www.wikidata.org/wiki/Q131304069) | 1912 reefer ship converted to armed merchant cruiser |  |  |
-| HMS Endeavour | [Q131302904](https://www.wikidata.org/wiki/Q131302904) | 1912 survey vessel |  |  |
-| HMS Andes | [Q131303516](https://www.wikidata.org/wiki/Q131303516) | 1913 armed merchant cruiser |  |  |
-| SS Patuca | [Q131304771](https://www.wikidata.org/wiki/Q131304771) | 1913 reefer ship converted to armed merchant cruiser |  |  |
 
-### 1914 to 1945 (4)
+### 1914 to 1945 (3)
 
 | Ship | Item | Description | Wikipedia | Three Decks |
 |---|---|---|---|---|
-| HMS Lord Minto | [Q131308238](https://www.wikidata.org/wiki/Q131308238) | 1914 naval trawler |  |  |
 | HMS Mimi and HMS Toutou | [Q550478](https://www.wikidata.org/wiki/Q550478) | 1915 motor launches | [article](https://en.wikipedia.org/wiki/HMS_Mimi_and_HMS_Toutou) |  |
 | HMS Omega | [Q129168735](https://www.wikidata.org/wiki/Q129168735) | 1917 ship |  |  |
 | HMS Tomahawk | [Q130580054](https://www.wikidata.org/wiki/Q130580054) | 1918 S-class destroyer |  |  |
