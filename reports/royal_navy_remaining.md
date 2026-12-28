@@ -32,6 +32,16 @@ I cannot fetch these myself. Save any you can and upload them.
 - [HMS Northbrook](https://www.naval-history.net/OWShips-WW1-75-RIMS_Northbrook.htm) ([item](https://www.wikidata.org/wiki/Q131303247)): listed as Royal Indian Marine, so she may not belong on this list
 - [HMS Dee (1832)](https://www.pdavis.nl/ShowShip.php?id=1330) ([item](https://www.wikidata.org/wiki/Q131402038)): search result gives her fate as 1871
 - [HMS Wolf (1826)](https://pdavis.nl/ShowShip.php?id=2308) ([item](https://www.wikidata.org/wiki/Q131400747)): search result gives 1878; two items share this ship and may be duplicates
+- [HMS Vindictive (ex-Cavendish)](https://en.wikipedia.org/wiki/HMS_Vindictive_(1918)) ([item](https://www.wikidata.org/wiki/Q131310157)): saved article: paid off 8 September 1945, sold 24 January 1946
+- [HMS Shepperton](https://tynebuiltships.co.uk/S-Ships/sheppertonferry1935.html) ([item](https://www.wikidata.org/wiki/Q16224148)): search result: returned to her owners in 1945
+- [HMS LC(G)T 1](https://en.wikipedia.org/wiki/Landing_Craft_(Gun)_Tower) ([item](https://www.wikidata.org/wiki/Q6484591)): saved article: never used, sold after the war
+- [HMS Holland 6 (A1)](https://en.wikipedia.org/wiki/HMS_A1) ([item](https://www.wikidata.org/wiki/Q5632806)): saved article: lost in 1911
+- [HMS Tomahawk](https://military-history.fandom.com/wiki/S-class_destroyer_(1916)) ([item](https://www.wikidata.org/wiki/Q130580054)): search result: sold 26 June 1928 (wiki copy; better source needed)
+- [Cymric](https://www.maritimequest.com/daily_event_archive/2015/02_feb/23_cymric.htm) ([item](https://www.wikidata.org/wiki/Q5199857)): search result: released April 1919
+- [PS Glen Rosa (HMS Glencross)](https://www.dalmadan.com/?p=814) ([item](https://www.wikidata.org/wiki/Q7120840)): search result: released September 1919, source is muddled
+- [HMS Melik](https://www.melik.org.uk/discover/nile-gunboats/gunboats/) ([item](https://www.wikidata.org/wiki/Q131303085)): search results: went to the Blue Nile Sailing Club in 1925 or 1926
+- [HMS Omega](https://www.adls.org.uk/omega) ([item](https://www.wikidata.org/wiki/Q129168735)): may be a different vessel: a yacht built at Devonport in 1917
+- [HMS TB 37](https://www.navypedia.org/ships/uk/brit_dd_tb34.htm) ([item](https://www.wikidata.org/wiki/Q131295451)): class page; no disposal date seen
 
 ### Dreadnought Project (search links; there may be no page for a ship)
 
