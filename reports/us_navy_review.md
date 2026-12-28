@@ -16,9 +16,7 @@ These files are lint clean and have not been previewed against live items. Run e
 
 | File | Lines | What |
 |---|---|---|
-| `next_departures_quickstatements.txt` | 59 | Ends the operator statement for ships the register or NavSource shows as gone |
-| `next_msc_quickstatements.txt` | 128 | Moves the register's Military Sealift Command ships from the Navy to MSC |
-| `next_royal_navy_quickstatements.txt` | 27 | Ends the Navy statement for ships with Royal Navy names |
+| `next_quickstatements.txt` | 214 | Moves Military Sealift Command ships from the Navy to MSC (128), ends the Navy statement for ships the register or NavSource shows as gone (59) and for ships with Royal Navy names (27) |
 | `next_event_conflicts_quickstatements.txt` | 40 | Events that would sit beside a differently dated one on Wikidata. Check before running |
 
 ## NavSource
