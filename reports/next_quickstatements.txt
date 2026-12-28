@@ -19,9 +19,9 @@ Q48816697|P587|"232015144"|P585|+2026-10-28T00:00:00Z/11|S854|"https://www.vesse
 Q5632833|P587|"234600000"|P585|+2026-12-16T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/234600000"|S813|+2026-12-28T00:00:00Z/11
 Q5631495|P587|"234567000"|P585|+2026-11-04T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/4906783"|S813|+2026-12-28T00:00:00Z/11
 Q5631812|P587|"234580000"|P585|+2026-12-15T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/4906599"|S813|+2026-12-28T00:00:00Z/11
-Q5634430|P587|"234638000"|P585|+2026-11-23T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/8949721"|S813|+2026-12-28T00:00:00Z/11
+Q5634430|P587|"234638000"|P585|+2026-11-23T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/8949721"|S813|+2026-12-28T00:00:00Z/11|!S854|"https://www.marinevesseltraffic.com/nato-navy-warships/type/Frigate"|S813|+2026-12-28T00:00:00Z/11
 Q5633092|P587|"234607000"|P585|+2026-12-15T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/4906587"|S813|+2026-12-28T00:00:00Z/11
-Q5634528|P587|"234639000"|P585|+2026-07-08T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/8949707"|S813|+2026-12-28T00:00:00Z/11
+Q5634528|P587|"234639000"|P585|+2026-07-08T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/8949707"|S813|+2026-12-28T00:00:00Z/11|!S854|"https://www.marinevesseltraffic.com/nato-navy-warships/type/Frigate"|S813|+2026-12-28T00:00:00Z/11
 Q5633846|P587|"234627000"|P585|+2026-07-06T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/234627000"|S813|+2026-12-28T00:00:00Z/11
 Q113512012|P587|"232040743"|P585|+2026-12-28T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9762302"|S813|+2026-12-28T00:00:00Z/11
 Q5633922|P458|"8937895"|S854|"https://www.vesselfinder.com/vessels/details/8937895"|S813|+2026-12-28T00:00:00Z/11
@@ -80,3 +80,5 @@ Q5634668|P2317|"GCUU"|S854|"https://www.marinevesseltraffic.com/nato-navy-warshi
 Q5634701|P2317|"GAAZ"|S854|"https://www.marinevesseltraffic.com/nato-navy-warships/type/Patrol%20Ship"|S813|+2026-12-28T00:00:00Z/11
 -STATEMENT|Q3643936$BF85BD98-9E66-43E7-8E7B-C95A4194C0DF
 Q3643936|P2317|"GPLB"|S854|"https://www.marinevesseltraffic.com/nato-navy-warships/type/Destroyer"|S813|+2026-12-28T00:00:00Z/11
+Q5632986|P587|"234606000"|P585|+2026-12-28T00:00:00Z/11|S854|"https://www.marinevesseltraffic.com/nato-navy-warships/type/Frigate"|S813|+2026-12-28T00:00:00Z/11
+Q5633846|P2317|"GDIS"|S854|"https://www.marinevesseltraffic.com/nato-navy-warships/type/Frigate"|S813|+2026-12-28T00:00:00Z/11

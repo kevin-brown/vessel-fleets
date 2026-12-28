@@ -1,6 +1,6 @@
 # Royal Navy fleet review, 28 December 2026
 
-**Earlier batches have been run** (92874, 92890, 93030, 93094 and 93457, plus the items created in 93352 and 93368). A new batch of IMO and MMSI numbers, `next_quickstatements.txt` (82 lines: IMO, MMSI, flags and a pennant number, call signs), is waiting to run.
+**Earlier batches have been run** (92874, 92890, 93030, 93094 and 93457, plus the items created in 93352 and 93368). A new batch of IMO and MMSI numbers, `next_quickstatements.txt` (84 lines: IMO, MMSI, flags and a pennant number, call signs), is waiting to run.
 
 Scope: ships and submarines commissioned in the Royal Navy, and chartered ships. The Royal Fleet Auxiliary and uncommissioned XV craft are left out.
 
@@ -57,7 +57,7 @@ From `data/wikidata/royal_navy.csv` and Wikidata on 28 December 2026. HMS Vega, 
 | [HMS Express](https://www.wikidata.org/wiki/Q5632365) | — | 235009920* | IMO, start date, length, tonnage |
 | [HMS Forth](https://www.wikidata.org/wiki/Q30602795) | 9752058 | 232005742 | start date |
 | [HMS Hurworth](https://www.wikidata.org/wiki/Q5632833) | 8401509 | 234600000* | start date |
-| [HMS Kent](https://www.wikidata.org/wiki/Q5632986) | 8949719 | 232002833 | flag, start date, tonnage |
+| [HMS Kent](https://www.wikidata.org/wiki/Q5632986) | 8949719 | 232002833, 234606000* | flag, start date, tonnage |
 | [HMS Ledbury](https://www.wikidata.org/wiki/Q5633092) | 4906587 | 232002833, 234607000* | start date, tonnage |
 | [HMS Magpie](https://www.wikidata.org/wiki/Q48816697) | — | 232015144* | IMO, flag, start date, year built, length, tonnage |
 | [HMS Medway](https://www.wikidata.org/wiki/Q29578366) | 9752060 | 232005753 | start date |
