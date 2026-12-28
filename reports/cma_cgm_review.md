@@ -127,7 +127,7 @@ The fleet is about 700 ships. Chartered ships that do not carry a CMA CGM name a
 
 All 52 CMA CGM ships without an MMSI on Wikidata were checked on VesselFinder at one ship every 10 seconds. The MMSI and the other facts in the batch take the last AIS position date as their point in time and reference date.
 
-- MMSI added for {mm} ships. CMA CGM Ding Xiang Fu Xing (IMO 1155462) is held back: MMSI 413085000 is already on Q117037085 (Peng Wei, IMO 8806890).
+- MMSI added for 52 ships. Ding Xiang Fu Xing (IMO 1155462) shares MMSI 413085000 with Peng Wei (Q117037085, IMO 8806890). VesselFinder shows Peng Wei with no AIS signal, no MMSI and an unknown flag, and GISIS now lists the MMSI on Ding Xiang, so the MMSI has likely been reused. Its Wikidata statement has no end date, so it is left for you to decide.
 - Call signs, gross tonnage, flags and build years that already match Wikidata gained the VesselFinder page as an extra reference. Build years were added only for ships with none.
 - Not changed, for a decision:
   - CMA CGM Luxembourg (IMO 1028061): resolved by GISIS (28 December 2026), which gives Malta, call sign 9HA6687 and MMSI 248575000. The VesselFinder France flag and MMSI 228503800 were stale, so the batch uses the GISIS MMSI.
