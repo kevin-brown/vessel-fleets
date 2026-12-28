@@ -18,4 +18,4 @@ Q1576783|P127|Q819094|P582|+2008-00-00T00:00:00Z/9|S854|"https://cache.pressmail
 Q1576783|P127|Q573103|P580|+2008-00-00T00:00:00Z/9|S854|"https://cache.pressmailing.net/content/29cfddb6-2cf8-4dd2-aa29-d192888c9bf6/DE000TUAG000-Q3-2008-NA-E-01.pdf"|S1476|en:"TUI AG Interim Report 1 January - 30 September 2008"|S813|+2026-12-28T00:00:00Z/11
 Q1576783|P31|Q946499|S854|"https://corporate.tuicruises.com/en/about-us"|S1476|en:"TUI Cruises: About us"|S813|+2026-12-28T00:00:00Z/11
 Q1576783|P856|"https://www.hl-cruises.com"|S854|"https://www.hl-cruises.com"|S1476|en:"Hapag-Lloyd Cruises"|S813|+2026-12-28T00:00:00Z/11
--STATEMENT|Q1576783$608391FB-8764-4894-BAEF-77FF1222B438
+Q1576783|P856|"http://www.hlkf.de"|R-|P2241|Q1193907|S854|"https://www.hlkf.de"|S813|+2026-12-28T00:00:00Z/11
