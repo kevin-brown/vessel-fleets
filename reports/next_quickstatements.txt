@@ -154,3 +154,5 @@ Q5769675|P137|Q172771|P582|+1810-00-00T00:00:00Z/9|S854|"https://threedecks.org/
 Q5769675|P137|Q172771|P580|+1808-05-22T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Hired_armed_lugger_Black_Joke&oldid=1166546261"|S813|+2026-12-28T00:00:00Z/11
 Q5769675|P137|Q172771|P582|+1810-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Hired_armed_lugger_Black_Joke&oldid=1166546261"|S813|+2026-12-28T00:00:00Z/11
 Q5769675|P11085|"11846"|S854|"https://threedecks.org/index.php?display_type=show_ship&id=11846"|S813|+2026-12-28T00:00:00Z/11
+Q12316938|P137|Q2006452|P580|+1845-11-11T00:00:00Z/11|S854|"https://navalhistory.dk/Danish/Skibene/G/Ganges(1845).htm"|S813|+2026-12-28T00:00:00Z/11
+Q12316938|P137|Q2006452|P582|+1848-02-12T00:00:00Z/11|S854|"https://navalhistory.dk/Danish/Skibene/G/Ganges(1845).htm"|S813|+2026-12-28T00:00:00Z/11
