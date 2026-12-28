@@ -1,0 +1,360 @@
+Q11705742|P137|Q11220|P582|+1919-02-18T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/179988.htm"|S1476|en:"NavSource Online: Tenadores ()"|S813|+2026-12-28T00:00:00Z/11
+Q11705742|P137|Q11220|P580|+1918-04-12T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/179988.htm"|S1476|en:"NavSource Online: Tenadores ()"|S813|+2026-12-28T00:00:00Z/11
+Q11706053|P137|Q11220|P582|+1919-02-18T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170056.htm"|S1476|en:"NavSource Online: Patrol No. 8 (SP-56)"|S813|+2026-12-28T00:00:00Z/11
+Q11706053|P137|Q11220|P580|+1917-05-10T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170056.htm"|S1476|en:"NavSource Online: Patrol No. 8 (SP-56)"|S813|+2026-12-28T00:00:00Z/11
+Q11707660|P137|Q11220|P582|+1919-08-07T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/179943.htm"|S1476|en:"NavSource Online: Mona II ()"|S813|+2026-12-28T00:00:00Z/11
+Q11707660|P137|Q11220|P580|+1918-09-19T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/179943.htm"|S1476|en:"NavSource Online: Mona II ()"|S813|+2026-12-28T00:00:00Z/11
+Q1703705|P137|Q11220|P582|+1919-06-23T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170110.htm"|S1476|en:"NavSource Online: Coco (SP-110)"|S813|+2026-12-28T00:00:00Z/11
+Q1703705|P137|Q11220|P580|+1917-06-23T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170110.htm"|S1476|en:"NavSource Online: Coco (SP-110)"|S813|+2026-12-28T00:00:00Z/11
+Q1741701|P137|Q11220|P582|+1919-01-07T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170202.htm"|S1476|en:"NavSource Online: Minnemac II (SP-202)"|S813|+2026-12-28T00:00:00Z/11
+Q1741701|P137|Q11220|P580|+1917-07-03T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170202.htm"|S1476|en:"NavSource Online: Minnemac II (SP-202)"|S813|+2026-12-28T00:00:00Z/11
+Q17985785|P137|Q11220|P582|+1919-10-11T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/172640.htm"|S1476|en:"NavSource Online: Bayocean (SP-2640)"|S813|+2026-12-28T00:00:00Z/11
+Q17985785|P137|Q11220|P580|+1918-06-18T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/172640.htm"|S1476|en:"NavSource Online: Bayocean (SP-2640)"|S813|+2026-12-28T00:00:00Z/11
+Q28455000|P137|Q11220|P582|+1939-00-00T00:00:00Z/9|S854|"https://www.navsource.net/archives/12/170585.htm"|S1476|en:"NavSource Online: Helianthus (SP-585)"|S813|+2026-12-28T00:00:00Z/11
+Q28455000|P137|Q11220|P580|+1917-06-11T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170585.htm"|S1476|en:"NavSource Online: Helianthus (SP-585)"|S813|+2026-12-28T00:00:00Z/11
+Q7866984|P137|Q11220|P582|+1919-03-04T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/172581.htm"|S1476|en:"NavSource Online: Absaroka (ID-2581)"|S813|+2026-12-28T00:00:00Z/11
+Q7866984|P137|Q11220|P580|+1918-09-17T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/172581.htm"|S1476|en:"NavSource Online: Absaroka (ID-2581)"|S813|+2026-12-28T00:00:00Z/11
+Q7867114|P137|Q11220|P582|+1919-05-15T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171793.htm"|S1476|en:"NavSource Online: Akela (SP-1793)"|S813|+2026-12-28T00:00:00Z/11
+Q7867114|P137|Q11220|P580|+1917-12-24T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171793.htm"|S1476|en:"NavSource Online: Akela (SP-1793)"|S813|+2026-12-28T00:00:00Z/11
+Q7867172|P137|Q11220|P582|+1919-01-11T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170630.htm"|S1476|en:"NavSource Online: Alcalda (SP-630)"|S813|+2026-12-28T00:00:00Z/11
+Q7867172|P137|Q11220|P580|+1917-05-12T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170630.htm"|S1476|en:"NavSource Online: Alcalda (SP-630)"|S813|+2026-12-28T00:00:00Z/11
+Q7867293|P137|Q11220|P582|+1919-02-26T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170455.htm"|S1476|en:"NavSource Online: Anado (SP-455)"|S813|+2026-12-28T00:00:00Z/11
+Q7867293|P137|Q11220|P580|+1917-07-08T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170455.htm"|S1476|en:"NavSource Online: Anado (SP-455)"|S813|+2026-12-28T00:00:00Z/11
+Q7867311|P137|Q11220|P582|+1918-12-20T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171206.htm"|S1476|en:"NavSource Online: Annabelle (SP-1206)"|S813|+2026-12-28T00:00:00Z/11
+Q7867311|P137|Q11220|P580|+1917-06-15T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171206.htm"|S1476|en:"NavSource Online: Annabelle (SP-1206)"|S813|+2026-12-28T00:00:00Z/11
+Q7867344|P137|Q11220|P582|+1919-07-12T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170135.htm"|S1476|en:"NavSource Online: Aphrodite (SP-135)"|S813|+2026-12-28T00:00:00Z/11
+Q7867344|P137|Q11220|P580|+1917-05-11T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170135.htm"|S1476|en:"NavSource Online: Aphrodite (SP-135)"|S813|+2026-12-28T00:00:00Z/11
+Q7867360|P137|Q11220|P582|+1919-11-11T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/173434.htm"|S1476|en:"NavSource Online: Arabia (ID-3434)"|S813|+2026-12-28T00:00:00Z/11
+Q7867360|P137|Q11220|P580|+1918-08-13T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/173434.htm"|S1476|en:"NavSource Online: Arabia (ID-3434)"|S813|+2026-12-28T00:00:00Z/11
+Q7867440|P137|Q11220|P582|+1919-03-12T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170752.htm"|S1476|en:"NavSource Online: Arvilla (SP-752)"|S813|+2026-12-28T00:00:00Z/11
+Q7867440|P137|Q11220|P580|+1917-05-05T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170752.htm"|S1476|en:"NavSource Online: Arvilla (SP-752)"|S813|+2026-12-28T00:00:00Z/11
+Q7867467|P137|Q11220|P582|+1920-03-31T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170560.htm"|S1476|en:"NavSource Online: Astrea (SP-560)"|S813|+2026-12-28T00:00:00Z/11
+Q7867467|P137|Q11220|P580|+1917-06-21T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170560.htm"|S1476|en:"NavSource Online: Astrea (SP-560)"|S813|+2026-12-28T00:00:00Z/11
+Q7867536|P137|Q11220|P582|+1918-12-31T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170116.htm"|S1476|en:"NavSource Online: Bab (SP-116)"|S813|+2026-12-28T00:00:00Z/11
+Q7867536|P137|Q11220|P580|+1917-08-16T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170116.htm"|S1476|en:"NavSource Online: Bab (SP-116)"|S813|+2026-12-28T00:00:00Z/11
+Q7867543|P137|Q11220|P582|+1919-02-05T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170963.htm"|S1476|en:"NavSource Online: Bagheera (SP-963)"|S813|+2026-12-28T00:00:00Z/11
+Q7867543|P137|Q11220|P580|+1917-06-22T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170963.htm"|S1476|en:"NavSource Online: Bagheera (SP-963)"|S813|+2026-12-28T00:00:00Z/11
+Q7867572|P137|Q11220|P582|+1919-01-10T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170704.htm"|S1476|en:"NavSource Online: Barbara (SP-704)"|S813|+2026-12-28T00:00:00Z/11
+Q7867572|P137|Q11220|P580|+1917-06-11T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170704.htm"|S1476|en:"NavSource Online: Barbara (SP-704)"|S813|+2026-12-28T00:00:00Z/11
+Q7867673|P137|Q11220|P582|+1918-11-25T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170536.htm"|S1476|en:"NavSource Online: Beluga (SP-536)"|S813|+2026-12-28T00:00:00Z/11
+Q7867673|P137|Q11220|P580|+1917-05-14T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170536.htm"|S1476|en:"NavSource Online: Beluga (SP-536)"|S813|+2026-12-28T00:00:00Z/11
+Q7867708|P137|Q11220|P582|+1919-01-17T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/173458.htm"|S1476|en:"NavSource Online: Betty Jane I (SP-3458)"|S813|+2026-12-28T00:00:00Z/11
+Q7867708|P137|Q11220|P580|+1917-09-04T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/173458.htm"|S1476|en:"NavSource Online: Betty Jane I (SP-3458)"|S813|+2026-12-28T00:00:00Z/11
+Q7867801|P137|Q11220|P582|+1921-08-00T00:00:00Z/10|S854|"https://www.navsource.net/archives/12/171275.htm"|S1476|en:"NavSource Online: Bouker No. 2 (SP-1275)"|S813|+2026-12-28T00:00:00Z/11
+Q7867801|P137|Q11220|P580|+1917-12-14T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171275.htm"|S1476|en:"NavSource Online: Bouker No. 2 (SP-1275)"|S813|+2026-12-28T00:00:00Z/11
+Q7867987|P137|Q11220|P582|+1917-08-00T00:00:00Z/10|S854|"https://www.navsource.net/archives/12/170108.htm"|S1476|en:"NavSource Online: Calabash (SP-108)"|S813|+2026-12-28T00:00:00Z/11
+Q7867987|P137|Q11220|P580|+1917-07-25T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170108.htm"|S1476|en:"NavSource Online: Calabash (SP-108)"|S813|+2026-12-28T00:00:00Z/11
+Q7868154|P137|Q11220|P582|+1932-09-29T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170390.htm"|S1476|en:"NavSource Online: Catherine Johnson (SP-390)"|S813|+2026-12-28T00:00:00Z/11
+Q7868154|P137|Q11220|P580|+1918-07-24T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170390.htm"|S1476|en:"NavSource Online: Catherine Johnson (SP-390)"|S813|+2026-12-28T00:00:00Z/11
+Q7868173|P137|Q11220|P582|+1919-05-17T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170665.htm"|S1476|en:"NavSource Online: Celeritas (SP-665)"|S813|+2026-12-28T00:00:00Z/11
+Q7868173|P137|Q11220|P580|+1917-05-28T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170665.htm"|S1476|en:"NavSource Online: Celeritas (SP-665)"|S813|+2026-12-28T00:00:00Z/11
+Q7868225|P137|Q11220|P582|+1919-08-12T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170366.htm"|S1476|en:"NavSource Online: Charles P. Crawford (SP-366)"|S813|+2026-12-28T00:00:00Z/11
+Q7868225|P137|Q11220|P580|+1917-09-22T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170366.htm"|S1476|en:"NavSource Online: Charles P. Crawford (SP-366)"|S813|+2026-12-28T00:00:00Z/11
+Q7868226|P137|Q11220|P582|+1919-07-21T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171235.htm"|S1476|en:"NavSource Online: Charles P. Kuper (SP-1235)"|S813|+2026-12-28T00:00:00Z/11
+Q7868226|P137|Q11220|P580|+1917-08-30T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171235.htm"|S1476|en:"NavSource Online: Charles P. Kuper (SP-1235)"|S813|+2026-12-28T00:00:00Z/11
+Q7868361|P137|Q11220|P582|+1920-10-29T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171234.htm"|S1476|en:"NavSource Online: Cigarette (SP-1234)"|S813|+2026-12-28T00:00:00Z/11
+Q7868361|P137|Q11220|P580|+1917-09-17T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171234.htm"|S1476|en:"NavSource Online: Cigarette (SP-1234)"|S813|+2026-12-28T00:00:00Z/11
+Q7868418|P137|Q11220|P582|+1919-09-09T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170626.htm"|S1476|en:"NavSource Online: Cobra (SP-626)"|S813|+2026-12-28T00:00:00Z/11
+Q7868418|P137|Q11220|P580|+1917-09-19T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170626.htm"|S1476|en:"NavSource Online: Cobra (SP-626)"|S813|+2026-12-28T00:00:00Z/11
+Q7868538|P137|Q11220|P582|+1922-09-05T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170633.htm"|S1476|en:"NavSource Online: Constance II (SP-633)"|S813|+2026-12-28T00:00:00Z/11
+Q7868538|P137|Q11220|P580|+1917-07-06T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170633.htm"|S1476|en:"NavSource Online: Constance II (SP-633)"|S813|+2026-12-28T00:00:00Z/11
+Q7868577|P137|Q11220|P582|+1919-08-05T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170194.htm"|S1476|en:"NavSource Online: Coronet (SP-194)"|S813|+2026-12-28T00:00:00Z/11
+Q7868577|P137|Q11220|P580|+1917-07-20T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170194.htm"|S1476|en:"NavSource Online: Coronet (SP-194)"|S813|+2026-12-28T00:00:00Z/11
+Q7868612|P137|Q11220|P582|+1918-12-12T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170899.htm"|S1476|en:"NavSource Online: Courtenay P. (SP-899)"|S813|+2026-12-28T00:00:00Z/11
+Q7868612|P137|Q11220|P580|+1917-07-05T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170899.htm"|S1476|en:"NavSource Online: Courtenay P. (SP-899)"|S813|+2026-12-28T00:00:00Z/11
+Q7868624|P137|Q11220|P582|+1919-06-17T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170084.htm"|S1476|en:"NavSource Online: Coyote (SP-84)"|S813|+2026-12-28T00:00:00Z/11
+Q7868624|P137|Q11220|P580|+1917-04-07T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170084.htm"|S1476|en:"NavSource Online: Coyote (SP-84)"|S813|+2026-12-28T00:00:00Z/11
+Q7868625|P137|Q11220|P582|+1918-12-20T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170556.htm"|S1476|en:"NavSource Online: Cozy (SP-556)"|S813|+2026-12-28T00:00:00Z/11
+Q7868625|P137|Q11220|P580|+1917-11-15T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170556.htm"|S1476|en:"NavSource Online: Cozy (SP-556)"|S813|+2026-12-28T00:00:00Z/11
+Q7868838|P137|Q11220|P582|+1919-07-24T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171391.htm"|S1476|en:"NavSource Online: Derry (ID-1391)"|S813|+2026-12-28T00:00:00Z/11
+Q7868838|P137|Q11220|P580|+1917-11-24T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171391.htm"|S1476|en:"NavSource Online: Derry (ID-1391)"|S813|+2026-12-28T00:00:00Z/11
+Q7868891|P137|Q11220|P582|+1919-03-11T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170046.htm"|S1476|en:"NavSource Online: Dodger II (SP-46)"|S813|+2026-12-28T00:00:00Z/11
+Q7868891|P137|Q11220|P580|+1917-05-25T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170046.htm"|S1476|en:"NavSource Online: Dodger II (SP-46)"|S813|+2026-12-28T00:00:00Z/11
+Q7868896|P137|Q11220|P582|+1919-03-04T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171062.htm"|S1476|en:"NavSource Online: Doloma (SP-1062)"|S813|+2026-12-28T00:00:00Z/11
+Q7868896|P137|Q11220|P580|+1917-07-26T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171062.htm"|S1476|en:"NavSource Online: Doloma (SP-1062)"|S813|+2026-12-28T00:00:00Z/11
+Q7868928|P137|Q11220|P582|+1918-12-03T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170733.htm"|S1476|en:"NavSource Online: Doris B. III (SP-733)"|S813|+2026-12-28T00:00:00Z/11
+Q7868928|P137|Q11220|P580|+1917-06-05T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170733.htm"|S1476|en:"NavSource Online: Doris B. III (SP-733)"|S813|+2026-12-28T00:00:00Z/11
+Q7869037|P137|Q11220|P582|+1919-01-06T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170417.htm"|S1476|en:"NavSource Online: Eclipse (SP-417)"|S813|+2026-12-28T00:00:00Z/11
+Q7869037|P137|Q11220|P580|+1917-08-31T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170417.htm"|S1476|en:"NavSource Online: Eclipse (SP-417)"|S813|+2026-12-28T00:00:00Z/11
+Q7869038|P137|Q11220|P582|+1919-02-14T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170014.htm"|S1476|en:"NavSource Online: Edamena II (SP-14)"|S813|+2026-12-28T00:00:00Z/11
+Q7869038|P137|Q11220|P580|+1917-05-22T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170014.htm"|S1476|en:"NavSource Online: Edamena II (SP-14)"|S813|+2026-12-28T00:00:00Z/11
+Q7869055|P137|Q11220|P582|+1919-10-21T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170624.htm"|S1476|en:"NavSource Online: Edithena (SP-624)"|S813|+2026-12-28T00:00:00Z/11
+Q7869055|P137|Q11220|P580|+1917-06-30T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170624.htm"|S1476|en:"NavSource Online: Edithena (SP-624)"|S813|+2026-12-28T00:00:00Z/11
+Q7869107|P137|Q11220|P582|+1918-12-18T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170015.htm"|S1476|en:"NavSource Online: Elithro II (SP-15)"|S813|+2026-12-28T00:00:00Z/11
+Q7869107|P137|Q11220|P580|+1917-11-10T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170015.htm"|S1476|en:"NavSource Online: Elithro II (SP-15)"|S813|+2026-12-28T00:00:00Z/11
+Q7869129|P137|Q11220|P582|+1919-02-26T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170776.htm"|S1476|en:"NavSource Online: Ellington (SP-776)"|S813|+2026-12-28T00:00:00Z/11
+Q7869129|P137|Q11220|P580|+1917-08-18T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170776.htm"|S1476|en:"NavSource Online: Ellington (SP-776)"|S813|+2026-12-28T00:00:00Z/11
+Q7869136|P137|Q11220|P582|+1919-05-20T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170109.htm"|S1476|en:"NavSource Online: Elmasada (SP-109)"|S813|+2026-12-28T00:00:00Z/11
+Q7869136|P137|Q11220|P580|+1917-05-31T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170109.htm"|S1476|en:"NavSource Online: Elmasada (SP-109)"|S813|+2026-12-28T00:00:00Z/11
+Q7869140|P137|Q11220|P582|+1919-04-21T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170708.htm"|S1476|en:"NavSource Online: Elsie III (SP-708)"|S813|+2026-12-28T00:00:00Z/11
+Q7869140|P137|Q11220|P580|+1917-06-01T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170708.htm"|S1476|en:"NavSource Online: Elsie III (SP-708)"|S813|+2026-12-28T00:00:00Z/11
+Q7869161|P137|Q11220|P582|+1918-12-31T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170578.htm"|S1476|en:"NavSource Online: Enaj (SP-578)"|S813|+2026-12-28T00:00:00Z/11
+Q7869161|P137|Q11220|P580|+1917-06-12T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170578.htm"|S1476|en:"NavSource Online: Enaj (SP-578)"|S813|+2026-12-28T00:00:00Z/11
+Q7869163|P137|Q11220|P582|+1921-03-19T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170707.htm"|S1476|en:"NavSource Online: Endion (SP-707)"|S813|+2026-12-28T00:00:00Z/11
+Q7869163|P137|Q11220|P580|+1917-05-01T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170707.htm"|S1476|en:"NavSource Online: Endion (SP-707)"|S813|+2026-12-28T00:00:00Z/11
+Q7869187|P137|Q11220|P582|+1919-01-30T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171051.htm"|S1476|en:"NavSource Online: Ensign (SP-1051)"|S813|+2026-12-28T00:00:00Z/11
+Q7869187|P137|Q11220|P580|+1917-07-30T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171051.htm"|S1476|en:"NavSource Online: Ensign (SP-1051)"|S813|+2026-12-28T00:00:00Z/11
+Q7869223|P137|Q11220|P582|+1919-06-13T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170537.htm"|S1476|en:"NavSource Online: Estella (SP-537)"|S813|+2026-12-28T00:00:00Z/11
+Q7869223|P137|Q11220|P580|+1917-05-17T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170537.htm"|S1476|en:"NavSource Online: Estella (SP-537)"|S813|+2026-12-28T00:00:00Z/11
+Q7869237|P137|Q11220|P582|+1919-02-03T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170542.htm"|S1476|en:"NavSource Online: Etta M. Burns (SP-542)"|S813|+2026-12-28T00:00:00Z/11
+Q7869237|P137|Q11220|P580|+1917-04-30T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170542.htm"|S1476|en:"NavSource Online: Etta M. Burns (SP-542)"|S813|+2026-12-28T00:00:00Z/11
+Q7869247|P137|Q11220|P582|+1919-05-17T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170839.htm"|S1476|en:"NavSource Online: Eugene F. Price (SP-839)"|S813|+2026-12-28T00:00:00Z/11
+Q7869247|P137|Q11220|P580|+1917-06-08T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170839.htm"|S1476|en:"NavSource Online: Eugene F. Price (SP-839)"|S813|+2026-12-28T00:00:00Z/11
+Q7869250|P137|Q11220|P582|+1919-10-21T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170539.htm"|S1476|en:"NavSource Online: Euphemia (SP-539)"|S813|+2026-12-28T00:00:00Z/11
+Q7869250|P137|Q11220|P580|+1917-06-21T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170539.htm"|S1476|en:"NavSource Online: Euphemia (SP-539)"|S813|+2026-12-28T00:00:00Z/11
+Q7869427|P137|Q11220|P582|+1919-03-02T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/172496.htm"|S1476|en:"NavSource Online: Foam (ID-2496)"|S813|+2026-12-28T00:00:00Z/11
+Q7869427|P137|Q11220|P580|+1918-05-29T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/172496.htm"|S1476|en:"NavSource Online: Foam (ID-2496)"|S813|+2026-12-28T00:00:00Z/11
+Q7869500|P137|Q11220|P582|+1919-04-17T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170347.htm"|S1476|en:"NavSource Online: Freehold (SP-347)"|S813|+2026-12-28T00:00:00Z/11
+Q7869500|P137|Q11220|P580|+1917-04-30T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170347.htm"|S1476|en:"NavSource Online: Freehold (SP-347)"|S813|+2026-12-28T00:00:00Z/11
+Q7869694|P137|Q11220|P582|+1919-05-06T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170327.htm"|S1476|en:"NavSource Online: George H. Bradley (SP-327)"|S813|+2026-12-28T00:00:00Z/11
+Q7869694|P137|Q11220|P580|+1917-05-18T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170327.htm"|S1476|en:"NavSource Online: George H. Bradley (SP-327)"|S813|+2026-12-28T00:00:00Z/11
+Q7869709|P137|Q11220|P582|+1918-12-17T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171011.htm"|S1476|en:"NavSource Online: Geraldine (SP-1011)"|S813|+2026-12-28T00:00:00Z/11
+Q7869709|P137|Q11220|P580|+1917-09-27T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171011.htm"|S1476|en:"NavSource Online: Geraldine (SP-1011)"|S813|+2026-12-28T00:00:00Z/11
+Q7869959|P137|Q11220|P582|+1919-07-31T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170582.htm"|S1476|en:"NavSource Online: Halcyon II (SP-582)"|S813|+2026-12-28T00:00:00Z/11
+Q7869959|P137|Q11220|P580|+1917-08-27T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170582.htm"|S1476|en:"NavSource Online: Halcyon II (SP-582)"|S813|+2026-12-28T00:00:00Z/11
+Q7870074|P137|Q11220|P582|+1919-01-11T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171770.htm"|S1476|en:"NavSource Online: Hazleton (SP-1770)"|S813|+2026-12-28T00:00:00Z/11
+Q7870074|P137|Q11220|P580|+1917-12-19T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171770.htm"|S1476|en:"NavSource Online: Hazleton (SP-1770)"|S813|+2026-12-28T00:00:00Z/11
+Q7870079|P137|Q11220|P582|+1918-12-14T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170966.htm"|S1476|en:"NavSource Online: Hebe (SP-966)"|S813|+2026-12-28T00:00:00Z/11
+Q7870079|P137|Q11220|P580|+1917-07-19T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170966.htm"|S1476|en:"NavSource Online: Hebe (SP-966)"|S813|+2026-12-28T00:00:00Z/11
+Q7870099|P137|Q11220|P582|+1919-02-00T00:00:00Z/10|S854|"https://www.navsource.net/archives/12/173096.htm"|S1476|en:"NavSource Online: Helvetia (SP-3096)"|S813|+2026-12-28T00:00:00Z/11
+Q7870099|P137|Q11220|P580|+1918-07-18T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/173096.htm"|S1476|en:"NavSource Online: Helvetia (SP-3096)"|S813|+2026-12-28T00:00:00Z/11
+Q7870100|P137|Q11220|P582|+1925-09-17T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170181.htm"|S1476|en:"NavSource Online: Helori (SP-181)"|S813|+2026-12-28T00:00:00Z/11
+Q7870100|P137|Q11220|P580|+1917-04-23T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170181.htm"|S1476|en:"NavSource Online: Helori (SP-181)"|S813|+2026-12-28T00:00:00Z/11
+Q7870112|P137|Q11220|P582|+1918-03-27T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170385.htm"|S1476|en:"NavSource Online: Henlopen (SP-385)"|S813|+2026-12-28T00:00:00Z/11
+Q7870112|P137|Q11220|P580|+1917-12-12T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170385.htm"|S1476|en:"NavSource Online: Henlopen (SP-385)"|S813|+2026-12-28T00:00:00Z/11
+Q7870151|P137|Q11220|P582|+1922-12-01T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171841.htm"|S1476|en:"NavSource Online: Herreshoff No. 306 (SP-1841)"|S813|+2026-12-28T00:00:00Z/11
+Q7870151|P137|Q11220|P580|+1918-02-04T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171841.htm"|S1476|en:"NavSource Online: Herreshoff No. 306 (SP-1841)"|S813|+2026-12-28T00:00:00Z/11
+Q7870155|P137|Q11220|P582|+1918-12-31T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171218.htm"|S1476|en:"NavSource Online: Herreshoff No. 309 (SP-1218)"|S813|+2026-12-28T00:00:00Z/11
+Q7870155|P137|Q11220|P580|+1917-08-01T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171218.htm"|S1476|en:"NavSource Online: Herreshoff No. 309 (SP-1218)"|S813|+2026-12-28T00:00:00Z/11
+Q7870156|P137|Q11220|P582|+1921-07-18T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/172373.htm"|S1476|en:"NavSource Online: Herreshoff No. 322 (SP-2373)"|S813|+2026-12-28T00:00:00Z/11
+Q7870156|P137|Q11220|P580|+1918-03-22T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/172373.htm"|S1476|en:"NavSource Online: Herreshoff No. 322 (SP-2373)"|S813|+2026-12-28T00:00:00Z/11
+Q7870157|P137|Q11220|P582|+1927-05-03T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/172840.htm"|S1476|en:"NavSource Online: Herreshoff No. 323 (SP-2840)"|S813|+2026-12-28T00:00:00Z/11
+Q7870157|P137|Q11220|P580|+1918-06-06T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/172840.htm"|S1476|en:"NavSource Online: Herreshoff No. 323 (SP-2840)"|S813|+2026-12-28T00:00:00Z/11
+Q7870203|P137|Q11220|P582|+1919-02-17T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170783.htm"|S1476|en:"NavSource Online: Hobo II (SP-783)"|S813|+2026-12-28T00:00:00Z/11
+Q7870203|P137|Q11220|P580|+1917-06-22T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170783.htm"|S1476|en:"NavSource Online: Hobo II (SP-783)"|S813|+2026-12-28T00:00:00Z/11
+Q7870204|P137|Q11220|P582|+1918-11-18T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170252.htm"|S1476|en:"NavSource Online: Hobcaw (SP-252)"|S813|+2026-12-28T00:00:00Z/11
+Q7870204|P137|Q11220|P580|+1917-08-27T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170252.htm"|S1476|en:"NavSource Online: Hobcaw (SP-252)"|S813|+2026-12-28T00:00:00Z/11
+Q7870238|P137|Q11220|P582|+1919-08-21T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170191.htm"|S1476|en:"NavSource Online: Hopestill (SP-191)"|S813|+2026-12-28T00:00:00Z/11
+Q7870238|P137|Q11220|P580|+1917-05-02T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170191.htm"|S1476|en:"NavSource Online: Hopestill (SP-191)"|S813|+2026-12-28T00:00:00Z/11
+Q7870246|P137|Q11220|P582|+1919-02-06T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170142.htm"|S1476|en:"NavSource Online: Hoqua (SP-142)"|S813|+2026-12-28T00:00:00Z/11
+Q7870246|P137|Q11220|P580|+1917-06-11T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170142.htm"|S1476|en:"NavSource Online: Hoqua (SP-142)"|S813|+2026-12-28T00:00:00Z/11
+Q7870269|P137|Q11220|P582|+1919-03-31T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170144.htm"|S1476|en:"NavSource Online: Howarda (SP-144)"|S813|+2026-12-28T00:00:00Z/11
+Q7870269|P137|Q11220|P580|+1917-06-11T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170144.htm"|S1476|en:"NavSource Online: Howarda (SP-144)"|S813|+2026-12-28T00:00:00Z/11
+Q7870308|P137|Q11220|P582|+1919-10-25T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170650.htm"|S1476|en:"NavSource Online: Hupa (SP-650)"|S813|+2026-12-28T00:00:00Z/11
+Q7870308|P137|Q11220|P580|+1917-06-09T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170650.htm"|S1476|en:"NavSource Online: Hupa (SP-650)"|S813|+2026-12-28T00:00:00Z/11
+Q7870319|P137|Q11220|P582|+1918-11-26T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170216.htm"|S1476|en:"NavSource Online: Hyac (SP-216)"|S813|+2026-12-28T00:00:00Z/11
+Q7870319|P137|Q11220|P580|+1917-07-05T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170216.htm"|S1476|en:"NavSource Online: Hyac (SP-216)"|S813|+2026-12-28T00:00:00Z/11
+Q7870329|P137|Q11220|P582|+1919-01-23T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/172584.htm"|S1476|en:"NavSource Online: Hydraulic (SP-2584)"|S813|+2026-12-28T00:00:00Z/11
+Q7870329|P137|Q11220|P580|+1918-05-29T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/172584.htm"|S1476|en:"NavSource Online: Hydraulic (SP-2584)"|S813|+2026-12-28T00:00:00Z/11
+Q7870349|P137|Q11220|P582|+1919-03-22T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170270.htm"|S1476|en:"NavSource Online: Idalis (SP-270)"|S813|+2026-12-28T00:00:00Z/11
+Q7870349|P137|Q11220|P580|+1917-06-18T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170270.htm"|S1476|en:"NavSource Online: Idalis (SP-270)"|S813|+2026-12-28T00:00:00Z/11
+Q7870352|P137|Q11220|P582|+1919-04-30T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170119.htm"|S1476|en:"NavSource Online: Idylease (SP-119)"|S813|+2026-12-28T00:00:00Z/11
+Q7870352|P137|Q11220|P580|+1917-07-12T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170119.htm"|S1476|en:"NavSource Online: Idylease (SP-119)"|S813|+2026-12-28T00:00:00Z/11
+Q7870416|P137|Q11220|P582|+1919-11-20T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170388.htm"|S1476|en:"NavSource Online: Ionita (SP-388)"|S813|+2026-12-28T00:00:00Z/11
+Q7870416|P137|Q11220|P580|+1917-08-16T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170388.htm"|S1476|en:"NavSource Online: Ionita (SP-388)"|S813|+2026-12-28T00:00:00Z/11
+Q7870448|P137|Q11220|P582|+1919-12-06T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170952.htm"|S1476|en:"NavSource Online: Itty E (SP-952)"|S813|+2026-12-28T00:00:00Z/11
+Q7870448|P137|Q11220|P580|+1917-07-06T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170952.htm"|S1476|en:"NavSource Online: Itty E (SP-952)"|S813|+2026-12-28T00:00:00Z/11
+Q7870457|P137|Q11220|P582|+1919-10-13T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170319.htm"|S1476|en:"NavSource Online: J. A. Palmer (SP-319)"|S813|+2026-12-28T00:00:00Z/11
+Q7870457|P137|Q11220|P580|+1917-03-29T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170319.htm"|S1476|en:"NavSource Online: J. A. Palmer (SP-319)"|S813|+2026-12-28T00:00:00Z/11
+Q7870492|P137|Q11220|P582|+1921-05-16T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170759.htm"|S1476|en:"NavSource Online: James H. Clark (SP-759)"|S813|+2026-12-28T00:00:00Z/11
+Q7870492|P137|Q11220|P580|+1917-07-19T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170759.htm"|S1476|en:"NavSource Online: James H. Clark (SP-759)"|S813|+2026-12-28T00:00:00Z/11
+Q7870519|P137|Q11220|P582|+1919-03-07T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170692.htm"|S1476|en:"NavSource Online: Jaydee III (SP-692)"|S813|+2026-12-28T00:00:00Z/11
+Q7870519|P137|Q11220|P580|+1917-05-19T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170692.htm"|S1476|en:"NavSource Online: Jaydee III (SP-692)"|S813|+2026-12-28T00:00:00Z/11
+Q7870593|P137|Q11220|P582|+1919-07-02T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170323.htm"|S1476|en:"NavSource Online: Joseph F. Bellows (SP-323)"|S813|+2026-12-28T00:00:00Z/11
+Q7870593|P137|Q11220|P580|+1917-05-16T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170323.htm"|S1476|en:"NavSource Online: Joseph F. Bellows (SP-323)"|S813|+2026-12-28T00:00:00Z/11
+Q7870678|P137|Q11220|P582|+1919-03-31T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170439.htm"|S1476|en:"NavSource Online: Kanised (SP-439)"|S813|+2026-12-28T00:00:00Z/11
+Q7870678|P137|Q11220|P580|+1917-05-08T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170439.htm"|S1476|en:"NavSource Online: Kanised (SP-439)"|S813|+2026-12-28T00:00:00Z/11
+Q7870694|P137|Q11220|P582|+1919-09-10T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170220.htm"|S1476|en:"NavSource Online: Katherine K. (SP-220)"|S813|+2026-12-28T00:00:00Z/11
+Q7870694|P137|Q11220|P580|+1917-07-10T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170220.htm"|S1476|en:"NavSource Online: Katherine K. (SP-220)"|S813|+2026-12-28T00:00:00Z/11
+Q7870697|P137|Q11220|P582|+1919-02-15T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171144.htm"|S1476|en:"NavSource Online: Katrina (SP-1144)"|S813|+2026-12-28T00:00:00Z/11
+Q7870697|P137|Q11220|P580|+1917-05-18T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171144.htm"|S1476|en:"NavSource Online: Katrina (SP-1144)"|S813|+2026-12-28T00:00:00Z/11
+Q7870785|P137|Q11220|P582|+1919-11-03T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170219.htm"|S1476|en:"NavSource Online: Killarney (SP-219)"|S813|+2026-12-28T00:00:00Z/11
+Q7870785|P137|Q11220|P580|+1917-04-30T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170219.htm"|S1476|en:"NavSource Online: Killarney (SP-219)"|S813|+2026-12-28T00:00:00Z/11
+Q7870859|P137|Q11220|P582|+1918-12-05T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170594.htm"|S1476|en:"NavSource Online: Kuwana II (SP-594)"|S813|+2026-12-28T00:00:00Z/11
+Q7870859|P137|Q11220|P580|+1917-06-02T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170594.htm"|S1476|en:"NavSource Online: Kuwana II (SP-594)"|S813|+2026-12-28T00:00:00Z/11
+Q7871104|P137|Q11220|P582|+1918-12-09T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170212.htm"|S1476|en:"NavSource Online: Lady Mary (SP-212)"|S813|+2026-12-28T00:00:00Z/11
+Q7871104|P137|Q11220|P580|+1917-07-21T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170212.htm"|S1476|en:"NavSource Online: Lady Mary (SP-212)"|S813|+2026-12-28T00:00:00Z/11
+Q7871173|P137|Q11220|P582|+1919-01-07T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/172009.htm"|S1476|en:"NavSource Online: Laura Reed (SP-2009)"|S813|+2026-12-28T00:00:00Z/11
+Q7871173|P137|Q11220|P580|+1917-12-03T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/172009.htm"|S1476|en:"NavSource Online: Laura Reed (SP-2009)"|S813|+2026-12-28T00:00:00Z/11
+Q7871233|P137|Q11220|P582|+1919-04-29T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170732.htm"|S1476|en:"NavSource Online: Letter B (SP-732)"|S813|+2026-12-28T00:00:00Z/11
+Q7871233|P137|Q11220|P580|+1917-05-07T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170732.htm"|S1476|en:"NavSource Online: Letter B (SP-732)"|S813|+2026-12-28T00:00:00Z/11
+Q7871319|P137|Q11220|P582|+1919-06-30T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170636.htm"|S1476|en:"NavSource Online: Lomado (SP-636)"|S813|+2026-12-28T00:00:00Z/11
+Q7871319|P137|Q11220|P580|+1917-05-29T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170636.htm"|S1476|en:"NavSource Online: Lomado (SP-636)"|S813|+2026-12-28T00:00:00Z/11
+Q7871371|P137|Q11220|P582|+1919-06-03T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171211.htm"|S1476|en:"NavSource Online: Lucille Ross (SP-1211)"|S813|+2026-12-28T00:00:00Z/11
+Q7871371|P137|Q11220|P580|+1917-04-18T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171211.htm"|S1476|en:"NavSource Online: Lucille Ross (SP-1211)"|S813|+2026-12-28T00:00:00Z/11
+Q7871430|P137|Q11220|P582|+1919-02-15T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170143.htm"|S1476|en:"NavSource Online: Magistrate (SP-143)"|S813|+2026-12-28T00:00:00Z/11
+Q7871430|P137|Q11220|P580|+1917-05-01T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170143.htm"|S1476|en:"NavSource Online: Magistrate (SP-143)"|S813|+2026-12-28T00:00:00Z/11
+Q7871462|P137|Q11220|P582|+1919-03-01T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170735.htm"|S1476|en:"NavSource Online: Malay (SP-735)"|S813|+2026-12-28T00:00:00Z/11
+Q7871462|P137|Q11220|P580|+1917-04-28T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170735.htm"|S1476|en:"NavSource Online: Malay (SP-735)"|S813|+2026-12-28T00:00:00Z/11
+Q7871488|P137|Q11220|P582|+1920-03-25T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170262.htm"|S1476|en:"NavSource Online: Manito II (SP-262)"|S813|+2026-12-28T00:00:00Z/11
+Q7871488|P137|Q11220|P580|+1917-05-10T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170262.htm"|S1476|en:"NavSource Online: Manito II (SP-262)"|S813|+2026-12-28T00:00:00Z/11
+Q7871521|P137|Q11220|P582|+1917-12-31T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171203.htm"|S1476|en:"NavSource Online: Margaret Anderson (SP-1203)"|S813|+2026-12-28T00:00:00Z/11
+Q7871521|P137|Q11220|P580|+1917-06-15T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171203.htm"|S1476|en:"NavSource Online: Margaret Anderson (SP-1203)"|S813|+2026-12-28T00:00:00Z/11
+Q7871522|P137|Q11220|P582|+1919-04-24T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170614.htm"|S1476|en:"NavSource Online: Margaret O (SP-614)"|S813|+2026-12-28T00:00:00Z/11
+Q7871522|P137|Q11220|P580|+1917-12-13T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170614.htm"|S1476|en:"NavSource Online: Margaret O (SP-614)"|S813|+2026-12-28T00:00:00Z/11
+Q7871523|P137|Q11220|P582|+1919-04-01T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/172119.htm"|S1476|en:"NavSource Online: Margin (SP-2119)"|S813|+2026-12-28T00:00:00Z/11
+Q7871523|P137|Q11220|P580|+1918-03-21T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/172119.htm"|S1476|en:"NavSource Online: Margin (SP-2119)"|S813|+2026-12-28T00:00:00Z/11
+Q7871524|P137|Q11220|P582|+1918-12-04T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170870.htm"|S1476|en:"NavSource Online: Margo (SP-870)"|S813|+2026-12-28T00:00:00Z/11
+Q7871524|P137|Q11220|P580|+1917-06-14T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170870.htm"|S1476|en:"NavSource Online: Margo (SP-870)"|S813|+2026-12-28T00:00:00Z/11
+Q7871552|P137|Q11220|P582|+1918-11-23T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171080.htm"|S1476|en:"NavSource Online: Marjorie M. (SP-1080)"|S813|+2026-12-28T00:00:00Z/11
+Q7871552|P137|Q11220|P580|+1917-08-18T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171080.htm"|S1476|en:"NavSource Online: Marjorie M. (SP-1080)"|S813|+2026-12-28T00:00:00Z/11
+Q7871560|P137|Q11220|P582|+1919-05-09T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170737.htm"|S1476|en:"NavSource Online: Marold (SP-737)"|S813|+2026-12-28T00:00:00Z/11
+Q7871560|P137|Q11220|P580|+1917-06-02T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170737.htm"|S1476|en:"NavSource Online: Marold (SP-737)"|S813|+2026-12-28T00:00:00Z/11
+Q7871561|P137|Q11220|P582|+1919-01-07T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170787.htm"|S1476|en:"NavSource Online: Marpessa (SP-787)"|S813|+2026-12-28T00:00:00Z/11
+Q7871561|P137|Q11220|P580|+1917-08-18T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170787.htm"|S1476|en:"NavSource Online: Marpessa (SP-787)"|S813|+2026-12-28T00:00:00Z/11
+Q7871578|P137|Q11220|P582|+1917-10-30T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170356.htm"|S1476|en:"NavSource Online: Mary Louise (SP-356)"|S813|+2026-12-28T00:00:00Z/11
+Q7871578|P137|Q11220|P580|+1917-08-24T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170356.htm"|S1476|en:"NavSource Online: Mary Louise (SP-356)"|S813|+2026-12-28T00:00:00Z/11
+Q7871582|P137|Q11220|P582|+1919-03-31T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170291.htm"|S1476|en:"NavSource Online: Mary Pope (SP-291)"|S813|+2026-12-28T00:00:00Z/11
+Q7871582|P137|Q11220|P580|+1917-07-07T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170291.htm"|S1476|en:"NavSource Online: Mary Pope (SP-291)"|S813|+2026-12-28T00:00:00Z/11
+Q7871608|P137|Q11220|P582|+1919-01-07T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171009.htm"|S1476|en:"NavSource Online: Maud (SP-1009)"|S813|+2026-12-28T00:00:00Z/11
+Q7871608|P137|Q11220|P580|+1917-06-15T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171009.htm"|S1476|en:"NavSource Online: Maud (SP-1009)"|S813|+2026-12-28T00:00:00Z/11
+Q7871673|P137|Q11220|P582|+1919-12-01T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170155.htm"|S1476|en:"NavSource Online: Me-Too (SP-155)"|S813|+2026-12-28T00:00:00Z/11
+Q7871673|P137|Q11220|P580|+1917-05-08T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170155.htm"|S1476|en:"NavSource Online: Me-Too (SP-155)"|S813|+2026-12-28T00:00:00Z/11
+Q7871739|P137|Q11220|P582|+1917-12-19T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170279.htm"|S1476|en:"NavSource Online: Merito (SP-279)"|S813|+2026-12-28T00:00:00Z/11
+Q7871739|P137|Q11220|P580|+1917-05-23T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170279.htm"|S1476|en:"NavSource Online: Merito (SP-279)"|S813|+2026-12-28T00:00:00Z/11
+Q7871855|P137|Q11220|P582|+1919-01-17T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170151.htm"|S1476|en:"NavSource Online: Miss Betsy (SP-151)"|S813|+2026-12-28T00:00:00Z/11
+Q7871855|P137|Q11220|P580|+1918-04-00T00:00:00Z/10|S854|"https://www.navsource.net/archives/12/170151.htm"|S1476|en:"NavSource Online: Miss Betsy (SP-151)"|S813|+2026-12-28T00:00:00Z/11
+Q7871900|P137|Q11220|P582|+1919-02-11T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170049.htm"|S1476|en:"NavSource Online: Momo (SP-49)"|S813|+2026-12-28T00:00:00Z/11
+Q7871900|P137|Q11220|P580|+1917-07-11T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170049.htm"|S1476|en:"NavSource Online: Momo (SP-49)"|S813|+2026-12-28T00:00:00Z/11
+Q7872028|P137|Q11220|P582|+1918-09-24T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171288.htm"|S1476|en:"NavSource Online: Music (SP-1288)"|S813|+2026-12-28T00:00:00Z/11
+Q7872028|P137|Q11220|P580|+1917-08-17T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171288.htm"|S1476|en:"NavSource Online: Music (SP-1288)"|S813|+2026-12-28T00:00:00Z/11
+Q7872128|P137|Q11220|P582|+1918-07-05T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171251.htm"|S1476|en:"NavSource Online: Natalia (SP-1251)"|S813|+2026-12-28T00:00:00Z/11
+Q7872128|P137|Q11220|P580|+1917-05-08T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171251.htm"|S1476|en:"NavSource Online: Natalia (SP-1251)"|S813|+2026-12-28T00:00:00Z/11
+Q7872161|P137|Q11220|P582|+1919-09-27T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170298.htm"|S1476|en:"NavSource Online: Navajo III (SP-298)"|S813|+2026-12-28T00:00:00Z/11
+Q7872161|P137|Q11220|P580|+1917-06-15T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170298.htm"|S1476|en:"NavSource Online: Navajo III (SP-298)"|S813|+2026-12-28T00:00:00Z/11
+Q7872174|P137|Q11220|P582|+1919-08-18T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170649.htm"|S1476|en:"NavSource Online: Needle (SP-649)"|S813|+2026-12-28T00:00:00Z/11
+Q7872174|P137|Q11220|P580|+1917-06-09T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170649.htm"|S1476|en:"NavSource Online: Needle (SP-649)"|S813|+2026-12-28T00:00:00Z/11
+Q7872189|P137|Q11220|P582|+1917-10-05T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170112.htm"|S1476|en:"NavSource Online: Nepenthe (SP-112)"|S813|+2026-12-28T00:00:00Z/11
+Q7872189|P137|Q11220|P580|+1917-06-07T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170112.htm"|S1476|en:"NavSource Online: Nepenthe (SP-112)"|S813|+2026-12-28T00:00:00Z/11
+Q7872289|P137|Q11220|P582|+1919-01-21T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170033.htm"|S1476|en:"NavSource Online: Niji (SP-33)"|S813|+2026-12-28T00:00:00Z/11
+Q7872289|P137|Q11220|P580|+1917-06-21T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170033.htm"|S1476|en:"NavSource Online: Niji (SP-33)"|S813|+2026-12-28T00:00:00Z/11
+Q7872318|P137|Q11220|P582|+1919-07-15T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170131.htm"|S1476|en:"NavSource Online: Noma (SP-131)"|S813|+2026-12-28T00:00:00Z/11
+Q7872318|P137|Q11220|P580|+1917-05-17T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170131.htm"|S1476|en:"NavSource Online: Noma (SP-131)"|S813|+2026-12-28T00:00:00Z/11
+Q7872324|P137|Q11220|P582|+1918-12-23T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170756.htm"|S1476|en:"NavSource Online: Normannia (SP-756)"|S813|+2026-12-28T00:00:00Z/11
+Q7872324|P137|Q11220|P580|+1917-07-10T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170756.htm"|S1476|en:"NavSource Online: Normannia (SP-756)"|S813|+2026-12-28T00:00:00Z/11
+Q7872393|P137|Q11220|P582|+1918-07-05T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171208.htm"|S1476|en:"NavSource Online: Ocoee (SP-1208)"|S813|+2026-12-28T00:00:00Z/11
+Q7872393|P137|Q11220|P580|+1917-08-24T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171208.htm"|S1476|en:"NavSource Online: Ocoee (SP-1208)"|S813|+2026-12-28T00:00:00Z/11
+Q7872546|P137|Q11220|P582|+1919-01-11T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170659.htm"|S1476|en:"NavSource Online: Owaissa (SP-659)"|S813|+2026-12-28T00:00:00Z/11
+Q7872546|P137|Q11220|P580|+1917-07-11T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170659.htm"|S1476|en:"NavSource Online: Owaissa (SP-659)"|S813|+2026-12-28T00:00:00Z/11
+Q7872569|P137|Q11220|P582|+1918-01-12T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170377.htm"|S1476|en:"NavSource Online: P. K. Bauman (SP-377)"|S813|+2026-12-28T00:00:00Z/11
+Q7872569|P137|Q11220|P580|+1917-05-28T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170377.htm"|S1476|en:"NavSource Online: P. K. Bauman (SP-377)"|S813|+2026-12-28T00:00:00Z/11
+Q7872705|P137|Q11220|P582|+1921-08-05T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170085.htm"|S1476|en:"NavSource Online: Patrol No. 10 (SP-85)"|S813|+2026-12-28T00:00:00Z/11
+Q7872705|P137|Q11220|P580|+1917-05-03T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170085.htm"|S1476|en:"NavSource Online: Patrol No. 10 (SP-85)"|S813|+2026-12-28T00:00:00Z/11
+Q7872706|P137|Q11220|P582|+1918-12-05T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171106.htm"|S1476|en:"NavSource Online: Patrol No. 11 (SP-1106)"|S813|+2026-12-28T00:00:00Z/11
+Q7872706|P137|Q11220|P580|+1917-08-27T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171106.htm"|S1476|en:"NavSource Online: Patrol No. 11 (SP-1106)"|S813|+2026-12-28T00:00:00Z/11
+Q7872708|P137|Q11220|P582|+1919-03-17T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170008.htm"|S1476|en:"NavSource Online: Patrol No. 4 (SP-8)"|S813|+2026-12-28T00:00:00Z/11
+Q7872708|P137|Q11220|P580|+1917-04-21T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170008.htm"|S1476|en:"NavSource Online: Patrol No. 4 (SP-8)"|S813|+2026-12-28T00:00:00Z/11
+Q7872710|P137|Q11220|P582|+1919-01-20T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170409.htm"|S1476|en:"NavSource Online: Patrol No. 2 (SP-409)"|S813|+2026-12-28T00:00:00Z/11
+Q7872710|P137|Q11220|P580|+1917-04-26T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170409.htm"|S1476|en:"NavSource Online: Patrol No. 2 (SP-409)"|S813|+2026-12-28T00:00:00Z/11
+Q7872711|P137|Q11220|P582|+1919-04-23T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170029.htm"|S1476|en:"NavSource Online: Patrol No. 5 (SP-29)"|S813|+2026-12-28T00:00:00Z/11
+Q7872711|P137|Q11220|P580|+1917-04-07T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170029.htm"|S1476|en:"NavSource Online: Patrol No. 5 (SP-29)"|S813|+2026-12-28T00:00:00Z/11
+Q7872712|P137|Q11220|P582|+1919-11-07T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170054.htm"|S1476|en:"NavSource Online: Patrol No. 6 (SP-54)"|S813|+2026-12-28T00:00:00Z/11
+Q7872712|P137|Q11220|P580|+1917-06-16T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170054.htm"|S1476|en:"NavSource Online: Patrol No. 6 (SP-54)"|S813|+2026-12-28T00:00:00Z/11
+Q7872718|P137|Q11220|P582|+1919-02-19T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170675.htm"|S1476|en:"NavSource Online: Pattina (SP-675)"|S813|+2026-12-28T00:00:00Z/11
+Q7872718|P137|Q11220|P580|+1917-09-10T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170675.htm"|S1476|en:"NavSource Online: Pattina (SP-675)"|S813|+2026-12-28T00:00:00Z/11
+Q7872735|P137|Q11220|P582|+1919-01-28T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170658.htm"|S1476|en:"NavSource Online: Pauline (SP-658)"|S813|+2026-12-28T00:00:00Z/11
+Q7872735|P137|Q11220|P580|+1917-06-28T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170658.htm"|S1476|en:"NavSource Online: Pauline (SP-658)"|S813|+2026-12-28T00:00:00Z/11
+Q7872765|P137|Q11220|P582|+1918-11-23T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171072.htm"|S1476|en:"NavSource Online: Peggy (SP-1072)"|S813|+2026-12-28T00:00:00Z/11
+Q7872765|P137|Q11220|P580|+1917-08-14T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171072.htm"|S1476|en:"NavSource Online: Peggy (SP-1072)"|S813|+2026-12-28T00:00:00Z/11
+Q7872783|P137|Q11220|P582|+1919-01-02T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170679.htm"|S1476|en:"NavSource Online: Pennsylvania R. R. No. 9 (SP-679)"|S813|+2026-12-28T00:00:00Z/11
+Q7872783|P137|Q11220|P580|+1917-09-18T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170679.htm"|S1476|en:"NavSource Online: Pennsylvania R. R. No. 9 (SP-679)"|S813|+2026-12-28T00:00:00Z/11
+Q7872988|P137|Q11220|P582|+1919-05-29T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170662.htm"|S1476|en:"NavSource Online: Politesse (SP-662)"|S813|+2026-12-28T00:00:00Z/11
+Q7872988|P137|Q11220|P580|+1917-04-17T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170662.htm"|S1476|en:"NavSource Online: Politesse (SP-662)"|S813|+2026-12-28T00:00:00Z/11
+Q7872996|P137|Q11220|P582|+1919-01-22T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171048.htm"|S1476|en:"NavSource Online: Pollyanna (SP-1048)"|S813|+2026-12-28T00:00:00Z/11
+Q7872996|P137|Q11220|P580|+1917-07-31T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171048.htm"|S1476|en:"NavSource Online: Pollyanna (SP-1048)"|S813|+2026-12-28T00:00:00Z/11
+Q7872997|P137|Q11220|P582|+1919-03-11T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170690.htm"|S1476|en:"NavSource Online: Polly (SP-690)"|S813|+2026-12-28T00:00:00Z/11
+Q7872997|P137|Q11220|P580|+1917-05-14T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170690.htm"|S1476|en:"NavSource Online: Polly (SP-690)"|S813|+2026-12-28T00:00:00Z/11
+Q7873142|P137|Q11220|P582|+1919-06-16T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170009.htm"|S1476|en:"NavSource Online: Psyche V (SP-9)"|S813|+2026-12-28T00:00:00Z/11
+Q7873142|P137|Q11220|P580|+1917-04-23T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170009.htm"|S1476|en:"NavSource Online: Psyche V (SP-9)"|S813|+2026-12-28T00:00:00Z/11
+Q7873240|P137|Q11220|P582|+1919-01-07T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170310.htm"|S1476|en:"NavSource Online: Raboco (SP-310)"|S813|+2026-12-28T00:00:00Z/11
+Q7873240|P137|Q11220|P580|+1917-05-19T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170310.htm"|S1476|en:"NavSource Online: Raboco (SP-310)"|S813|+2026-12-28T00:00:00Z/11
+Q7873301|P137|Q11220|P582|+1919-09-12T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170103.htm"|S1476|en:"NavSource Online: Raven III (SP-103)"|S813|+2026-12-28T00:00:00Z/11
+Q7873301|P137|Q11220|P580|+1917-06-14T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170103.htm"|S1476|en:"NavSource Online: Raven III (SP-103)"|S813|+2026-12-28T00:00:00Z/11
+Q7873348|P137|Q11220|P582|+1919-01-25T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171083.htm"|S1476|en:"NavSource Online: Regis II (SP-1083)"|S813|+2026-12-28T00:00:00Z/11
+Q7873348|P137|Q11220|P580|+1917-07-16T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171083.htm"|S1476|en:"NavSource Online: Regis II (SP-1083)"|S813|+2026-12-28T00:00:00Z/11
+Q7873431|P137|Q11220|P582|+1919-03-00T00:00:00Z/10|S854|"https://www.navsource.net/archives/12/171195.htm"|S1476|en:"NavSource Online: Rhebal (SP-1195)"|S813|+2026-12-28T00:00:00Z/11
+Q7873431|P137|Q11220|P580|+1917-08-15T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171195.htm"|S1476|en:"NavSource Online: Rhebal (SP-1195)"|S813|+2026-12-28T00:00:00Z/11
+Q7873457|P137|Q11220|P582|+1919-03-03T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170597.htm"|S1476|en:"NavSource Online: Rickwood (SP-597)"|S813|+2026-12-28T00:00:00Z/11
+Q7873457|P137|Q11220|P580|+1917-06-18T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170597.htm"|S1476|en:"NavSource Online: Rickwood (SP-597)"|S813|+2026-12-28T00:00:00Z/11
+Q7873459|P137|Q11220|P582|+1919-09-27T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170107.htm"|S1476|en:"NavSource Online: Riette (SP-107)"|S813|+2026-12-28T00:00:00Z/11
+Q7873459|P137|Q11220|P580|+1917-09-10T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170107.htm"|S1476|en:"NavSource Online: Riette (SP-107)"|S813|+2026-12-28T00:00:00Z/11
+Q7873474|P137|Q11220|P582|+1918-07-05T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170063.htm"|S1476|en:"NavSource Online: Rivalen (SP-63)"|S813|+2026-12-28T00:00:00Z/11
+Q7873474|P137|Q11220|P580|+1917-04-17T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170063.htm"|S1476|en:"NavSource Online: Rivalen (SP-63)"|S813|+2026-12-28T00:00:00Z/11
+Q7873602|P137|Q11220|P582|+1919-06-13T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170078.htm"|S1476|en:"NavSource Online: Rutoma (SP-78)"|S813|+2026-12-28T00:00:00Z/11
+Q7873602|P137|Q11220|P580|+1917-04-18T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170078.htm"|S1476|en:"NavSource Online: Rutoma (SP-78)"|S813|+2026-12-28T00:00:00Z/11
+Q7873653|P137|Q11220|P582|+1919-06-23T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170267.htm"|S1476|en:"NavSource Online: S. T. Co. No. 2 (SP-267)"|S813|+2026-12-28T00:00:00Z/11
+Q7873653|P137|Q11220|P580|+1917-09-24T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170267.htm"|S1476|en:"NavSource Online: S. T. Co. No. 2 (SP-267)"|S813|+2026-12-28T00:00:00Z/11
+Q7873726|P137|Q11220|P582|+1920-08-06T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170736.htm"|S1476|en:"NavSource Online: Sadie Ross (SP-736)"|S813|+2026-12-28T00:00:00Z/11
+Q7873726|P137|Q11220|P580|+1917-06-02T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170736.htm"|S1476|en:"NavSource Online: Sadie Ross (SP-736)"|S813|+2026-12-28T00:00:00Z/11
+Q7873804|P137|Q11220|P582|+1919-02-20T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170996.htm"|S1476|en:"NavSource Online: San Toy II (SP-996)"|S813|+2026-12-28T00:00:00Z/11
+Q7873804|P137|Q11220|P580|+1917-11-03T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170996.htm"|S1476|en:"NavSource Online: San Toy II (SP-996)"|S813|+2026-12-28T00:00:00Z/11
+Q7873878|P137|Q11220|P582|+1919-11-07T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170687.htm"|S1476|en:"NavSource Online: Satilla (SP-687)"|S813|+2026-12-28T00:00:00Z/11
+Q7873878|P137|Q11220|P580|+1917-05-17T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170687.htm"|S1476|en:"NavSource Online: Satilla (SP-687)"|S813|+2026-12-28T00:00:00Z/11
+Q7873906|P137|Q11220|P582|+1919-04-10T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170587.htm"|S1476|en:"NavSource Online: Sayonara II (SP-587)"|S813|+2026-12-28T00:00:00Z/11
+Q7873906|P137|Q11220|P580|+1917-04-28T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170587.htm"|S1476|en:"NavSource Online: Sayonara II (SP-587)"|S813|+2026-12-28T00:00:00Z/11
+Q7873910|P137|Q11220|P582|+1919-05-16T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170713.htm"|S1476|en:"NavSource Online: Scarpe (SP-713)"|S813|+2026-12-28T00:00:00Z/11
+Q7873910|P137|Q11220|P580|+1917-05-01T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170713.htm"|S1476|en:"NavSource Online: Scarpe (SP-713)"|S813|+2026-12-28T00:00:00Z/11
+Q7874122|P137|Q11220|P582|+1919-09-16T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170070.htm"|S1476|en:"NavSource Online: Shrewsbury (SP-70)"|S813|+2026-12-28T00:00:00Z/11
+Q7874122|P137|Q11220|P580|+1917-04-13T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170070.htm"|S1476|en:"NavSource Online: Shrewsbury (SP-70)"|S813|+2026-12-28T00:00:00Z/11
+Q7874161|P137|Q11220|P582|+1918-10-19T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170096.htm"|S1476|en:"NavSource Online: Simplicity (SP-96)"|S813|+2026-12-28T00:00:00Z/11
+Q7874161|P137|Q11220|P580|+1917-05-12T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170096.htm"|S1476|en:"NavSource Online: Simplicity (SP-96)"|S813|+2026-12-28T00:00:00Z/11
+Q7874179|P137|Q11220|P582|+1919-06-17T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170822.htm"|S1476|en:"NavSource Online: Sister (SP-822)"|S813|+2026-12-28T00:00:00Z/11
+Q7874179|P137|Q11220|P580|+1917-05-00T00:00:00Z/10|S854|"https://www.navsource.net/archives/12/170822.htm"|S1476|en:"NavSource Online: Sister (SP-822)"|S813|+2026-12-28T00:00:00Z/11
+Q7874283|P137|Q11220|P582|+1919-09-20T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170336.htm"|S1476|en:"NavSource Online: Spartan (SP-336)"|S813|+2026-12-28T00:00:00Z/11
+Q7874283|P137|Q11220|P580|+1917-04-27T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170336.htm"|S1476|en:"NavSource Online: Spartan (SP-336)"|S813|+2026-12-28T00:00:00Z/11
+Q7874284|P137|Q11220|P582|+1919-06-30T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/173231.htm"|S1476|en:"NavSource Online: Sparrow II (SP-3231)"|S813|+2026-12-28T00:00:00Z/11
+Q7874284|P137|Q11220|P580|+1918-09-00T00:00:00Z/10|S854|"https://www.navsource.net/archives/12/173231.htm"|S1476|en:"NavSource Online: Sparrow II (SP-3231)"|S813|+2026-12-28T00:00:00Z/11
+Q7874291|P137|Q11220|P582|+1919-02-14T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170407.htm"|S1476|en:"NavSource Online: Speedway (SP-407)"|S813|+2026-12-28T00:00:00Z/11
+Q7874291|P137|Q11220|P580|+1917-05-29T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170407.htm"|S1476|en:"NavSource Online: Speedway (SP-407)"|S813|+2026-12-28T00:00:00Z/11
+Q7874462|P137|Q11220|P582|+1919-01-20T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170251.htm"|S1476|en:"NavSource Online: Sunbeam III (SP-251)"|S813|+2026-12-28T00:00:00Z/11
+Q7874462|P137|Q11220|P580|+1917-06-16T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170251.htm"|S1476|en:"NavSource Online: Sunbeam III (SP-251)"|S813|+2026-12-28T00:00:00Z/11
+Q7874515|P137|Q11220|P582|+1918-12-28T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170510.htm"|S1476|en:"NavSource Online: Suzanne (SP-510)"|S813|+2026-12-28T00:00:00Z/11
+Q7874515|P137|Q11220|P580|+1917-05-18T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170510.htm"|S1476|en:"NavSource Online: Suzanne (SP-510)"|S813|+2026-12-28T00:00:00Z/11
+Q7874601|P137|Q11220|P582|+1919-02-21T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170561.htm"|S1476|en:"NavSource Online: Tamarack (SP-561)"|S813|+2026-12-28T00:00:00Z/11
+Q7874601|P137|Q11220|P580|+1917-06-25T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170561.htm"|S1476|en:"NavSource Online: Tamarack (SP-561)"|S813|+2026-12-28T00:00:00Z/11
+Q7874610|P137|Q11220|P582|+1919-04-07T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170126.htm"|S1476|en:"NavSource Online: Tanguingui (SP-126)"|S813|+2026-12-28T00:00:00Z/11
+Q7874610|P137|Q11220|P580|+1917-06-28T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170126.htm"|S1476|en:"NavSource Online: Tanguingui (SP-126)"|S813|+2026-12-28T00:00:00Z/11
+Q7874626|P137|Q11220|P582|+1919-05-22T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170502.htm"|S1476|en:"NavSource Online: Tasco (SP-502)"|S813|+2026-12-28T00:00:00Z/11
+Q7874626|P137|Q11220|P580|+1917-08-04T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170502.htm"|S1476|en:"NavSource Online: Tasco (SP-502)"|S813|+2026-12-28T00:00:00Z/11
+Q7874789|P137|Q11220|P582|+1919-01-27T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/179923.htm"|S1476|en:"NavSource Online: Toad ()"|S813|+2026-12-28T00:00:00Z/11
+Q7874789|P137|Q11220|P580|+1918-08-04T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/179923.htm"|S1476|en:"NavSource Online: Toad ()"|S813|+2026-12-28T00:00:00Z/11
+Q7874832|P137|Q11220|P582|+1918-12-02T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170743.htm"|S1476|en:"NavSource Online: Toxaway (SP-743)"|S813|+2026-12-28T00:00:00Z/11
+Q7874832|P137|Q11220|P580|+1917-06-09T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170743.htm"|S1476|en:"NavSource Online: Toxaway (SP-743)"|S813|+2026-12-28T00:00:00Z/11
+Q7874862|P137|Q11220|P582|+1918-07-05T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170673.htm"|S1476|en:"NavSource Online: Trilby (SP-673)"|S813|+2026-12-28T00:00:00Z/11
+Q7874862|P137|Q11220|P580|+1917-06-29T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170673.htm"|S1476|en:"NavSource Online: Trilby (SP-673)"|S813|+2026-12-28T00:00:00Z/11
+Q7875043|P137|Q11220|P582|+1919-02-06T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171258.htm"|S1476|en:"NavSource Online: Velocipede (SP-1258)"|S813|+2026-12-28T00:00:00Z/11
+Q7875043|P137|Q11220|P580|+1917-10-27T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171258.htm"|S1476|en:"NavSource Online: Velocipede (SP-1258)"|S813|+2026-12-28T00:00:00Z/11
+Q7875064|P137|Q11220|P582|+1919-01-07T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170979.htm"|S1476|en:"NavSource Online: Verdi (SP-979)"|S813|+2026-12-28T00:00:00Z/11
+Q7875064|P137|Q11220|P580|+1917-06-30T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170979.htm"|S1476|en:"NavSource Online: Verdi (SP-979)"|S813|+2026-12-28T00:00:00Z/11
+Q7875066|P137|Q11220|P582|+1922-02-25T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170519.htm"|S1476|en:"NavSource Online: Vergana (SP-519)"|S813|+2026-12-28T00:00:00Z/11
+Q7875066|P137|Q11220|P580|+1917-07-10T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170519.htm"|S1476|en:"NavSource Online: Vergana (SP-519)"|S813|+2026-12-28T00:00:00Z/11
+Q7875073|P137|Q11220|P582|+1918-11-30T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171187.htm"|S1476|en:"NavSource Online: Verna & Esther (SP-1187)"|S813|+2026-12-28T00:00:00Z/11
+Q7875073|P137|Q11220|P580|+1917-08-06T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171187.htm"|S1476|en:"NavSource Online: Verna & Esther (SP-1187)"|S813|+2026-12-28T00:00:00Z/11
+Q7875166|P137|Q11220|P582|+1919-06-13T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171239.htm"|S1476|en:"NavSource Online: W. F. Babcock (ID-1239)"|S813|+2026-12-28T00:00:00Z/11
+Q7875166|P137|Q11220|P580|+1917-10-18T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171239.htm"|S1476|en:"NavSource Online: W. F. Babcock (ID-1239)"|S813|+2026-12-28T00:00:00Z/11
+Q7875385|P137|Q11220|P582|+1920-09-28T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170450.htm"|S1476|en:"NavSource Online: Weepoose (SP-450)"|S813|+2026-12-28T00:00:00Z/11
+Q7875385|P137|Q11220|P580|+1917-07-02T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170450.htm"|S1476|en:"NavSource Online: Weepoose (SP-450)"|S813|+2026-12-28T00:00:00Z/11
+Q7875396|P137|Q11220|P582|+1919-03-07T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171175.htm"|S1476|en:"NavSource Online: Welcome (SP-1175)"|S813|+2026-12-28T00:00:00Z/11
+Q7875396|P137|Q11220|P580|+1917-08-07T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171175.htm"|S1476|en:"NavSource Online: Welcome (SP-1175)"|S813|+2026-12-28T00:00:00Z/11
+Q7875400|P137|Q11220|P582|+1919-06-13T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170201.htm"|S1476|en:"NavSource Online: Wemootah (SP-201)"|S813|+2026-12-28T00:00:00Z/11
+Q7875400|P137|Q11220|P580|+1917-06-16T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170201.htm"|S1476|en:"NavSource Online: Wemootah (SP-201)"|S813|+2026-12-28T00:00:00Z/11
+Q7875420|P137|Q11220|P582|+1919-01-21T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/172159.htm"|S1476|en:"NavSource Online: West Haven (ID-2159)"|S813|+2026-12-28T00:00:00Z/11
+Q7875420|P137|Q11220|P580|+1918-06-18T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/172159.htm"|S1476|en:"NavSource Online: West Haven (ID-2159)"|S813|+2026-12-28T00:00:00Z/11
+Q7875623|P137|Q11220|P582|+1918-01-18T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170153.htm"|S1476|en:"NavSource Online: Wissoe II (SP-153)"|S813|+2026-12-28T00:00:00Z/11
+Q7875623|P137|Q11220|P580|+1917-04-23T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170153.htm"|S1476|en:"NavSource Online: Wissoe II (SP-153)"|S813|+2026-12-28T00:00:00Z/11
+Q7875627|P137|Q11220|P582|+1919-01-17T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170250.htm"|S1476|en:"NavSource Online: Wiwoka (SP-250)"|S813|+2026-12-28T00:00:00Z/11
+Q7875627|P137|Q11220|P580|+1917-07-25T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170250.htm"|S1476|en:"NavSource Online: Wiwoka (SP-250)"|S813|+2026-12-28T00:00:00Z/11
+Q7875702|P137|Q11220|P582|+1919-03-07T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171010.htm"|S1476|en:"NavSource Online: Yarrow (SP-1010)"|S813|+2026-12-28T00:00:00Z/11
+Q7875702|P137|Q11220|P580|+1917-07-27T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/171010.htm"|S1476|en:"NavSource Online: Yarrow (SP-1010)"|S813|+2026-12-28T00:00:00Z/11
+Q7875714|P137|Q11220|P582|+1919-06-02T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170463.htm"|S1476|en:"NavSource Online: Yo Ho (SP-463)"|S813|+2026-12-28T00:00:00Z/11
+Q7875714|P137|Q11220|P580|+1917-05-12T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170463.htm"|S1476|en:"NavSource Online: Yo Ho (SP-463)"|S813|+2026-12-28T00:00:00Z/11
+Q7875740|P137|Q11220|P582|+1918-08-26T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/172746.htm"|S1476|en:"NavSource Online: Zaanland (ID-2746)"|S813|+2026-12-28T00:00:00Z/11
+Q7875740|P137|Q11220|P580|+1918-03-25T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/172746.htm"|S1476|en:"NavSource Online: Zaanland (ID-2746)"|S813|+2026-12-28T00:00:00Z/11
+Q7875759|P137|Q11220|P582|+1919-01-30T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170688.htm"|S1476|en:"NavSource Online: Zenda (SP-688)"|S813|+2026-12-28T00:00:00Z/11
+Q7875759|P137|Q11220|P580|+1917-05-19T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170688.htm"|S1476|en:"NavSource Online: Zenda (SP-688)"|S813|+2026-12-28T00:00:00Z/11
+Q7875767|P137|Q11220|P582|+1919-09-09T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170106.htm"|S1476|en:"NavSource Online: Zigzag (SP-106)"|S813|+2026-12-28T00:00:00Z/11
+Q7875767|P137|Q11220|P580|+1917-06-27T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170106.htm"|S1476|en:"NavSource Online: Zigzag (SP-106)"|S813|+2026-12-28T00:00:00Z/11
+Q7875776|P137|Q11220|P582|+1919-02-08T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170235.htm"|S1476|en:"NavSource Online: Zoraya (SP-235)"|S813|+2026-12-28T00:00:00Z/11
+Q7875776|P137|Q11220|P580|+1917-08-16T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/170235.htm"|S1476|en:"NavSource Online: Zoraya (SP-235)"|S813|+2026-12-28T00:00:00Z/11
+Q823262|P137|Q11220|P582|+1919-09-00T00:00:00Z/10|S854|"https://www.navsource.net/archives/12/172290.htm"|S1476|en:"NavSource Online: Princess Matoika (ID-2290)"|S813|+2026-12-28T00:00:00Z/11
+Q823262|P137|Q11220|P580|+1917-04-06T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/172290.htm"|S1476|en:"NavSource Online: Princess Matoika (ID-2290)"|S813|+2026-12-28T00:00:00Z/11

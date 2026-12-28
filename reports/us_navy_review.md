@@ -60,13 +60,14 @@ These files are lint clean and have not been previewed against live items. Run e
 | File | Lines | What |
 |---|---|---|
 | `next_unmatched_quickstatements.txt` | 113 | Ends the Navy statement for ships matching had missed: HM landing ships and patrol craft, 26 war losses from the Navy's casualty list, 47 other ships NavSource shows as lost in service, Vigra and Hessa, and 11 other ships now in foreign navies |
+| `next_sp_quickstatements.txt` | 360 | Ends the Navy statement for 180 First World War patrol boats and auxiliaries, with 180 start dates, from NavSource |
 | `next_event_conflicts_quickstatements.txt` | 3 | Events whose date disagrees with Wikidata, with no second source yet. Do not run |
 
 ## In progress
 
 - **Yard and district tugs:** the four NavSource tug lists are crawled (581 pages) and 564 tugs added to `data/navsource/us_navy_ships.csv`. 84 ships on the Navy list share a name with a tug page. No lines yet: tug names were reused, so each needs its identity settled first.
 - **Wikipedia:** downloading the articles for 2,130 listed ships from the data dump, to find when each left the Navy. Lines from them will cite "imported from English Wikipedia" with a link to the revision, in a separate file.
-- **Section patrol craft (SP):** every page on https://www.navsource.net/archives/12/17idx.htm is already downloaded. About 400 ships on the Navy list share a name with one of them, and most of those pages have wording about leaving service. Not yet matched or turned into lines.
+- **Section patrol craft (SP):** 180 ships are in `next_sp_quickstatements.txt`. Another 257 name matches wait on the Wikipedia articles to settle which boat each item is. A few are left out: no dated exit, or the ship came back.
 
 ## NavSource
 
