@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 124
+- **No end date:** 123
 - **A date but no source:** 2
 
 Current as of 27 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -27,11 +27,10 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Safeguard | [Q131370264](https://www.wikidata.org/wiki/Q131370264) | 1797 gun-brig |  |
 | HMS Swinger | [Q5634548](https://www.wikidata.org/wiki/Q5634548) | 1798 schooner | [article](https://en.wikipedia.org/wiki/HMS_Swinger_%281798%29) |
 
-### 1800 to 1859 (19)
+### 1800 to 1859 (18)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
-| HMS Acute | [Q131367542](https://www.wikidata.org/wiki/Q131367542) | 1804 Archer-class gun-brig |  |
 | HMS Combatant | [Q131400205](https://www.wikidata.org/wiki/Q131400205) | 1804 combatant-class ship-sloop |  |
 | HMS Espigle | [Q131400254](https://www.wikidata.org/wiki/Q131400254) | 1804 ship-sloop |  |
 | HMS Prince Arthur | [Q131361823](https://www.wikidata.org/wiki/Q131361823) | 1808 Cherokee-class brig-sloop |  |
