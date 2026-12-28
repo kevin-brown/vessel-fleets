@@ -429,3 +429,8 @@ Q114987966|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance
 Q114987966|P3437|Q187956|P2234|3013U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: WADI ALRAYAN"|S813|+2026-12-27T00:00:00Z/11
 Q114987966|P8047|Q79|S854|"https://www.lr.org/en/about-us/who-we-are/lr-ships-in-class/"|S1476|en:"LR Ships in Class: WADI ALRAYAN (IMO 9208875)"|S813|+2026-12-28T00:00:00Z/11
 Q114987966|P571|+2000-06-14T00:00:00Z/11|S854|"https://www.lr.org/en/about-us/who-we-are/lr-ships-in-class/"|S1476|en:"LR Ships in Class: WADI ALRAYAN (IMO 9208875)"|S813|+2026-12-28T00:00:00Z/11
+Q83650630|P587|"636018081"|P585|+2026-12-28T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9152923"|S1476|en:"VesselFinder: BELITAKI (IMO 9152923)"|S813|+2026-12-28T00:00:00Z/11
+Q52345430|P587|"577748000"|P585|+2026-12-28T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9157648"|S1476|en:"VesselFinder: TB TAIYUAN (IMO 9157648)"|S813|+2026-12-28T00:00:00Z/11
+Q114987966|P587|"622121427"|P585|+2026-12-28T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9208875"|S1476|en:"VesselFinder: WADI ALRAYAN (IMO 9208875)"|S813|+2026-12-28T00:00:00Z/11
+Q117019728|P587|"352002356"|P585|+2026-12-28T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9159646"|S1476|en:"VesselFinder: SHUN LONG (IMO 9159646)"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q117019728$88A3175C-71ED-41C7-9B1E-B425DF2AD0ED
