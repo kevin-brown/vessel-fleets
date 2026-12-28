@@ -33,6 +33,7 @@ class WikidataUSNavySpider(WikidataOperatorSpider):
     # United States Coast Guard, Military Sealift Command
     exclude_operator_qids = ("Q11224", "Q333386")
     exclude_name_pattern = r"(USCGC|USCGD|USRC|USLHT)\b"
+    exclude_instance_of = ("Q4827316",)  # auxiliary repair dock
 
     name = "wikidata_us_navy"
     default_operator = "United States Navy"

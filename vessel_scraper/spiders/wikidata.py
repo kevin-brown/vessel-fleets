@@ -112,6 +112,8 @@ class WikidataOperatorSpider(scrapy.Spider):
     # whose name matches the regex (e.g. a hull prefix).
     exclude_operator_qids = ()
     exclude_name_pattern = None
+    # Leave out ships that are an instance of (P31) any of these classes.
+    exclude_instance_of = ()
     # With current_only, also leave out these ship items: for example ships in
     # long-term lay-up, which Wikidata has no settled way to mark.
     exclude_ship_qids = ()
@@ -268,6 +270,13 @@ class WikidataOperatorSpider(scrapy.Spider):
                 continue
             # Checked here because a SPARQL filter can time out a large query.
             if self._current_operators(entity) & set(self.exclude_operator_qids):
+                continue
+            if any(
+                s.get("rank") != "deprecated"
+                and s.get("mainsnak", {}).get("datavalue", {}).get("value", {}).get("id")
+                in self.exclude_instance_of
+                for s in (entity.get("claims") or {}).get("P31", [])
+            ):
                 continue
             if (self.current_only and self.exclude_decommissioned
                     and self._is_decommissioned(entity)):
