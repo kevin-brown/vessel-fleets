@@ -1,61 +1,42 @@
 # CMA CGM fleet: what is still missing
 
-28 December 2026, after batch 93056. CMA CGM, APL, Mercosul Line, ANL and CNC ships (418).
+28 December 2026, after batch 93432. CMA CGM, APL, Mercosul Line, ANL and CNC ships (490).
 
 | Missing | Ships | Where to look |
 |---|---|---|
-| deadweight | 64 | CMA CGM page |
-| TEU | 87 | CMA CGM page; class register |
-| yard no. | 40 | Class register; shipbuilder releases |
-| home port | 25 | Class register; EU MRV |
-| builder | 7 | CMA CGM page; class register |
-| beam | 4 | Class register |
-
-The table above counts fleet ships on Wikidata before `next_quickstatements.txt` is run. The sections below leave out what that batch adds.
+| yard no. | 66 | Class register; shipbuilder releases |
+| home port | 43 | Class register; EU MRV |
+| builder | 20 | CMA CGM page; class register |
+| TEU | 11 | CMA CGM page; class register |
+| beam | 5 | Class register |
+| deadweight | 4 | CMA CGM page |
 
 ## Sources, by how much each could fill
 
 | Source | Ships | Items |
 |---|---|---|
-| IMO GISIS | 20 | 32 |
-| CMA CGM ship pages | 27 | 27 |
-
-## IMO GISIS
-
-| Ship | IMO | Could fill | Link |
-|---|---|---|---|
-| DE XIN SHANG HAI | 1061843 | flag, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1061843) |
-| DING XIANG FU XING | 1155462 | flag, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1155462) |
-| HE RUN XIANG MAO | 1054840 | flag, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1054840) |
-| SEATRADE BELGIE | 1108471 | flag, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1108471) |
-| SIMPLY THE BEST | 1146631 | flag, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1146631) |
-| XUAN TENG JI YUN | 1023164 | flag, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1023164) |
-| CMA CGM Abidjan | 9323481 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9323481) |
-| CMA CGM Estoril | 9964297 | name history | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9964297) |
-| CMA CGM Figaro | 9450600 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9450600) |
-| CMA CGM Ivanhoe | 9365805 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9365805) |
-| CMA CGM Le Mans | 9994125 | name history | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9994125) |
-| CMA CGM Osaka | 9400291 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9400291) |
-| CMA CGM Pemba | 9374442 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9374442) |
-| CMA CGM Shakespeare | 9780653 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9780653) |
-| CMA CGM Silverstone | 9953793 | delivery date (month) | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9953793) |
-| CMA CGM Surabaya | 9412830 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9412830) |
-| CMA CGM Verdi | 9331165 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9331165) |
-| CMA CGM Vitoria | 9434905 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9434905) |
-| CMA CGM Xiamen | 9400069 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9400069) |
-| CMA CGM Zingaro | 9926192 | delivery date (month) | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9926192) |
+| CMA CGM ship pages | 32 | 64 |
+| IMO GISIS | 20 | 20 |
+| Bureau Veritas | 8 | 19 |
+| DNV | 7 | 12 |
+| ClassNK | 1 | 4 |
+| RINA | 2 | 4 |
 
 ## CMA CGM ship pages
 
 | Ship | IMO | Could fill | Link |
 |---|---|---|---|
+| CMA CGM Andromaque | 1021116 | deadweight, builder, speed, call sign, net tonnage, length, beam, draught | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1021116/cma-cgm-andromaque) |
+| CMA CGM Luxembourg | 1028061 | deadweight, builder, speed, call sign, net tonnage, length, beam, draught | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1028061/cma-cgm-luxembourg) |
+| CMA CGM Xenon | 1075985 | deadweight, builder, speed, call sign, net tonnage, length, beam, draught | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1075985/cma-cgm-xenon) |
+| Lotus | 9193525 | builder, speed, call sign, net tonnage, beam, draught, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9193525/lotus) |
+| APL Holland | 9218674 | deadweight, speed, net tonnage, beam, draught, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9218674/apl-holland) |
 | APL Boston | 9597496 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597496/apl-boston) |
 | APL Columbus | 9597525 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597525/apl-columbus) |
 | APL New York | 9597484 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597484/apl-new-york) |
 | APL Vancouver | 9597472 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597472/apl-vancouver) |
-| BELITAKI | 9152923 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9152923/belitaki) |
-| BLPL TRUST | 9119660 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9119660/blpl-trust) |
-| CACHALOT | 9212022 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9212022/cachalot) |
+| BLPL Trust | 9119660 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9119660/blpl-trust) |
+| Belitaki | 9152923 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9152923/belitaki) |
 | CMA CGM Amazon | 9706308 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9706308/cma-cgm-amazon) |
 | CMA CGM Baalbeck | 9977713 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9977713/cma-cgm-baalbeck) |
 | CMA CGM Barracuda | 9322475 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9322475/cma-cgm-barracuda) |
@@ -71,11 +52,75 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | CMA CGM Puerto Antioquia | 9275050 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9275050/cma-cgm-puerto-antioquia) |
 | CMA CGM Rigoletto | 9299654 | net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9299654/cma-cgm-rigoletto) |
 | CMA CGM San Antonio | 9294173 | net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9294173/cma-cgm-san-antonio) |
-| KINGSTON TRADER | 9162679 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9162679/kingston-trader) |
-| LODUR | 9219381 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9219381/lodur) |
-| LUCKY BLESSING | 9182021 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9182021/lucky-blessing) |
-| TB TAIYUAN | 9157648 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9157648/tb-taiyuan) |
-| TONSBERG | 9216999 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9216999/tonsberg) |
+| Cachalot | 9212022 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9212022/cachalot) |
+| Kingston Trader | 9162679 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9162679/kingston-trader) |
+| Lodur | 9219381 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9219381/lodur) |
+| Lucky Blessing | 9182021 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9182021/lucky-blessing) |
+| TB Taiyuan | 9157648 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9157648/tb-taiyuan) |
+| Tonsberg | 9216999 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9216999/tonsberg) |
+
+## IMO GISIS
+
+| Ship | IMO | Could fill | Link |
+|---|---|---|---|
+| CMA CGM Abidjan | 9323481 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9323481) |
+| CMA CGM Estoril | 9964297 | name history | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9964297) |
+| CMA CGM Figaro | 9450600 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9450600) |
+| CMA CGM Fort St Georges | 9261918 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9261918) |
+| CMA CGM Ivanhoe | 9365805 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9365805) |
+| CMA CGM Le Mans | 9994125 | name history | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9994125) |
+| CMA CGM Osaka | 9400291 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9400291) |
+| CMA CGM Pemba | 9374442 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9374442) |
+| CMA CGM Shakespeare | 9780653 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9780653) |
+| CMA CGM Silverstone | 9953793 | delivery date (month) | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9953793) |
+| CMA CGM Surabaya | 9412830 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9412830) |
+| CMA CGM Verdi | 9331165 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9331165) |
+| CMA CGM Vitoria | 9434905 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9434905) |
+| CMA CGM Xiamen | 9400069 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9400069) |
+| CMA CGM Zingaro | 9926192 | delivery date (month) | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9926192) |
+| De Xin Shang Hai | 1061843 | build date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1061843) |
+| Ding Xiang Fu Xing | 1155462 | build date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1155462) |
+| He Run Xiang Mao | 1054840 | build date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1054840) |
+| Seatrade Belgie | 1108471 | build date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1108471) |
+| Xuan Teng Ji Yun | 1023164 | build date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1023164) |
+
+## Bureau Veritas
+
+| Ship | IMO | Could fill | Link |
+|---|---|---|---|
+| CMA CGM Andromaque | 1021116 | yard no., home port, builder, beam, deadweight | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
+| CMA CGM Luxembourg | 1028061 | yard no., home port, builder, beam, deadweight | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
+| CMA CGM Homere | 9362322 | yard no., home port | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
+| CMA CGM Perth | 9477787 | yard no., home port | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
+| CMA CGM Rimbaud | 9635640 | yard no., home port | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
+| CMA CGM East | 9396622 | home port | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
+| CMA CGM Virginia | 9351139 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
+| CMA CGM Zanzibar | 9367827 | home port | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
+
+## DNV
+
+| Ship | IMO | Could fill | Link |
+|---|---|---|---|
+| APL Holland | 9218674 | yard no., beam, deadweight | [search](https://vesselregister.dnv.com/vesselregister) |
+| CMA CGM Andalucia | 9331206 | yard no., home port | [search](https://vesselregister.dnv.com/vesselregister) |
+| CMA CGM Beira | 9302956 | yard no., home port | [search](https://vesselregister.dnv.com/vesselregister) |
+| CMA CGM Don Pascuale | 9318101 | yard no., home port | [search](https://vesselregister.dnv.com/vesselregister) |
+| CMA CGM Aqaba | 9334820 | home port | [search](https://vesselregister.dnv.com/vesselregister) |
+| CMA CGM Jane | 9780665 | home port | [search](https://vesselregister.dnv.com/vesselregister) |
+| CMA CGM West | 9396610 | home port | [search](https://vesselregister.dnv.com/vesselregister) |
+
+## ClassNK
+
+| Ship | IMO | Could fill | Link |
+|---|---|---|---|
+| Lotus | 9193525 | yard no., home port, builder, beam | [search](https://www.classnk.or.jp/register/regships/regships.aspx) |
+
+## RINA
+
+| Ship | IMO | Could fill | Link |
+|---|---|---|---|
+| CMA CGM America | 9295971 | yard no., home port | [search](https://www.leonardoinfo.com/) |
+| CMA CGM Sambhar | 9295969 | yard no., home port | [search](https://www.leonardoinfo.com/) |
 
 ## Needs another source
 
@@ -84,6 +129,8 @@ Their register and CMA CGM page have been read or cannot supply these (Lloyd's R
 | Ship | IMO | Missing |
 |---|---|---|
 | CMA CGM Lorenzaccio | [1021104](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1021104) | yard no., home port, builder |
+| He Run Xiang Mao | [1054840](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1054840) | yard no., home port, builder |
+| Xuan Teng Ji Yun | [1023164](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1023164) | yard no., home port, builder |
 | CMA CGM Chile | [9839935](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9839935) | yard no., home port |
 | CMA CGM Daytona | [9976654](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9976654) | yard no., TEU |
 | CMA CGM Dolomites | [9926221](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9926221) | yard no., home port |
@@ -94,8 +141,20 @@ Their register and CMA CGM page have been read or cannot supply these (Lloyd's R
 | CMA CGM Monza | [9953808](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9953808) | yard no., TEU |
 | CMA CGM Silverstone | [9953793](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9953793) | yard no., TEU |
 | CMA CGM Valencia | [9322358](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9322358) | yard no., home port |
+| CMA CGM Xenon | [1075985](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1075985) | yard no., home port |
 | CMA CGM Zingaro | [9926192](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9926192) | yard no., home port |
+| De Xin Shang Hai | [1061843](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1061843) | yard no., home port |
+| Ding Xiang Fu Xing | [1155462](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1155462) | yard no., home port |
 | Edison | [9463011](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9463011) | yard no., home port |
+| Hua Chuang 66 | [1033602](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1033602) | yard no., builder |
+| Hua Da 618 | [1160194](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1160194) | yard no., builder |
+| Lan Hai Chang An | [1032232](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1032232) | yard no., builder |
+| Mont Ventoux | [9129586](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9129586) | yard no., builder |
+| Seatrade Belgie | [1108471](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1108471) | yard no., home port |
+| Shun Long | [9159646](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9159646) | yard no., home port |
+| Simply The Best | [1146631](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1146631) | yard no., home port |
+| Wadi Alrayan | [9208875](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9208875) | yard no., home port |
+| BLPL Trust | [9119660](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9119660) | yard no. |
 | CMA CGM Abu Dhabi | [9802499](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9802499) | yard no. |
 | CMA CGM Alhambra | [9961336](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9961336) | home port |
 | CMA CGM Aristote | [9360154](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9360154) | yard no. |
@@ -118,10 +177,23 @@ Their register and CMA CGM page have been read or cannot supply these (Lloyd's R
 | CMA CGM Unity | [9897767](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9897767) | yard no. |
 | CMA CGM Visby | [9961324](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9961324) | home port |
 | CMA CGM Xiamen | [9400069](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9400069) | yard no. |
+| Chang Shun Tai Zhou | [1116088](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1116088) | yard no. |
+| HG Skyline | [1107348](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1107348) | yard no. |
+| Hong Run Yang Zhou | [1158658](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1158658) | yard no. |
+| Hua Xiang 936 | [9159153](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9159153) | yard no. |
+| Hua Yuan Fu Jian | [1160352](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1160352) | yard no. |
+| Hui Zhou Jin Hai | [1138658](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1138658) | yard no. |
+| Iseaco Fortune | [9138159](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9138159) | yard no. |
+| Jin Yu Fu Tong | [1150046](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1150046) | yard no. |
+| Lake Rotorua | [1051680](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1051680) | TEU |
+| Midas | [9002659](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9002659) | home port |
 | President Grant | [9938339](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9938339) | home port |
 | President JQ Adams | [9938327](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9938327) | home port |
 | President LB Johnson | [9938377](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9938377) | home port |
 | President Monroe | [9938365](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9938365) | home port |
+| Xin Yong Chang 28 | [1140390](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1140390) | yard no. |
+| Zhong Kuan Oceangoing | [1156662](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1156662) | yard no. |
+| Zhuo Yue Yuan Yang | [1121667](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1121667) | yard no. |
 
 ## Ships missing from the fleet
 
@@ -130,75 +202,9 @@ Sources: the [CMA CGM fleet list](https://www.cmacgm-group.com/en/group/at-a-gla
 | Ship | IMO | Built | TEU | What is known |
 |---|---|---|---|---|
 | CMA CGM Lotus (newbuild) | [1093963](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1093963) | – | – | Newbuild with an item but no operator; keel laid 10 November 2026; CMA CGM page 404s |
-| [CMA CGM AMERICA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9295971/cma-cgm-america) | [9295971](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9295971) | 2006 | – | Equasis name, Malta flag; operator is in the pending batch; EU MRV 2025: CMA CGM AMERICA, company TECHNOMAR SHIPPING INC-LIB, port Valletta |
-| [CMA CGM ALASKA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9469572/cma-cgm-alaska) | [9469572](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9469572) | 2011 | – | Equasis name, Malta flag; operator is in the pending batch; USCG: CMA CGM ALASKA, Malta, certificate 2026-05-25 |
-| [CMA CGM ANDALUCIA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9331206/cma-cgm-andalucia) | [9331206](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9331206) | 2007 | – | Equasis name, Portugal flag; operator is in the pending batch; EU MRV 2025: ANDALUCIA EXPRESS, company Bernhard Schulte Canarias S.A.U., port MADEIRA |
-| [CMA CGM AQABA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334820/cma-cgm-aqaba) | [9334820](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9334820) | 2007 | – | Equasis name, Malta flag; operator is in the pending batch; EU MRV 2024: CMA CGM AQABA, company CMA CGM SA, port Valletta |
-| [CMA CGM AIDA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9450349/cma-cgm-aida) | [9450349](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9450349) | 2009 | – | Equasis name, Portugal flag; operator is in the pending batch; USCG: CMA CGM AIDA, Portugal, certificate 2026-07-02; [ABS record](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9450349) read, added to the batch |
-| [CMA CGM BEIRA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9302956/cma-cgm-beira) | [9302956](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9302956) | 2006 | – | Equasis name, Malta flag; operator is in the pending batch; EU MRV 2024: CMA CGM BEIRA, company CMA CGM SA, port Valletta |
-| [CMA CGM EAST](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9396622/cma-cgm-east) | [9396622](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9396622) | 2008 | – | Equasis name, Bahamas flag; operator is in the pending batch; EU MRV 2025: CMA CGM EAST, company CMA CGM SA, port Nassau |
-| [CMA CGM DON PASCUALE](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9318101/cma-cgm-don-pascuale) | [9318101](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9318101) | 2007 | – | Equasis name, Malta flag; operator is in the pending batch |
-| [CMA CGM HOMERE](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9362322/cma-cgm-homere) | [9362322](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9362322) | 2007 | – | Equasis name, Indonesia flag; operator is in the pending batch; EU MRV 2024: CMA CGM HOMERE, company CMA CGM INTERNATIONAL SHIPPING COMPANY PTE LTD, port Jakarta; USCG: CMA CGM HOMERE, Indonesia, certificate 2025-12-09 |
 | CMA CGM JASMIN | [7819371](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7819371) | 1980 | – | Equasis name, Liberia flag; item has no operator; CMA CGM page 404s |
-| [CMA CGM JANE](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9780665/cma-cgm-jane) | [9780665](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9780665) | 2017 | – | Equasis name, United Kingdom flag; operator is in the pending batch; EU MRV 2025: DELPHIS RIGA, company Anglo-Eastern (Germany) GmbH, port Hong Kong |
-| [CMA CGM MEKONG](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9718105/cma-cgm-mekong) | [9718105](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9718105) | 2015 | – | Equasis name, Malta flag; operator is in the pending batch; USCG: CMA CGM MEKONG, Malta, certificate 2025-11-28 |
 | [CMA CGM OKAPI](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9189160/cma-cgm-okapi) | [9189160](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9189160) | 2000 | – | Equasis name, Bahamas flag; item has no operator; CMA CGM page 404s |
 | CMA CGM POTOMAC | [7809869](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7809869) | 1980 | – | Equasis name, United Kingdom flag; item has no operator; CMA CGM page 404s |
-| [CMA CGM RIMBAUD](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9635640/cma-cgm-rimbaud) | [9635640](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9635640) | 2013 | – | Equasis name, Malta flag; operator is in the pending batch; EU MRV 2024: CMA CGM RIMBAUD, company CMA CGM SA, port Valletta; USCG: CMA CGM RIMBAUD, Malta, certificate 2025-03-02 |
-| [CMA CGM SAMBHAR](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9295969/cma-cgm-sambhar) | [9295969](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9295969) | 2006 | – | Equasis name, Malta flag; operator is in the pending batch; EU MRV 2025: CMA CGM SAMBHAR, company TECHNOMAR SHIPPING INC-LIB, port Valletta; USCG: CMA CGM SAMBHAR, Cyprus, certificate 2025-10-01 |
-| [CMA CGM ZANZIBAR](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9367827/cma-cgm-zanzibar) | [9367827](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9367827) | 2009 | – | Equasis name, Malta flag; operator is in the pending batch |
-| [CMA CGM WEST](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9396610/cma-cgm-west) | [9396610](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9396610) | 2008 | – | Equasis name, Bahamas flag; operator is in the pending batch; EU MRV 2025: CMA CGM WEST, company CMA CGM SA, port NASSAU |
-| [CMA CGM VIRGINIA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9351139/cma-cgm-virginia) | [9351139](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9351139) | 2008 | – | Equasis name, Malta flag; operator is in the pending batch; USCG: CMA CGM VIRGINIA, Malta, certificate 2029-06-13 |
-| [APL SCOTLAND](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9218662/apl-scotland) | [9218662](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9218662) | 2001 | 5,780 | On the fleet list; IACS: DNV; new item is in the pending batch; DNV: Singapore, call sign 9VDD3 |
-| [APL JEDDAH](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234111/apl-jeddah) | [9234111](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9234111) | 2001 | 2,478 | On the fleet list; IACS: DNV; new item is in the pending batch; DNV: Singapore, call sign S6HU4 |
-| [XUAN TENG JI YUN](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1023164/xuan-teng-ji-yun) | [1023164](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1023164) | 2023 | 1,318 | On the fleet list; IMO from VesselFinder; new item is in the pending batch [VesselFinder record](https://www.vesselfinder.com/vessels/details/1023164): MMSI 352003830, call sign 3E5915. |
-| [LAN HAI CHANG AN](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1032232/lan-hai-chang-an) | [1032232](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1032232) | 2024 | 2,206 | On the fleet list; IACS: CCS; new item is in the pending batch [CCS record](https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=23W0227): flag China, port YANGPU CHINA, call sign BPLF3, GT 23,875, DWT 37449.60, LOA 184.8 m, beam 30.5 m, built 2024-03-14 by Yizheng Yangzi Marine Co., Ltd.; operator there SEACON STAR FUJIAN SHIPS CO., LTD. |
-| [HUA CHUANG 66](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1033602/hua-chuang-66) | [1033602](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1033602) | 2024 | 1,759 | On the fleet list; IACS: CCS; new item is in the pending batch [CCS record](https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=22T0380): flag China, port Quanzhou, call sign BPLM8, GT 19,731, DWT 29164.80, LOA 171.9 m, beam 27.5 m, built 2024-05-20 by Jiangxi Huadong Shipbuilding Co., Ltd; operator there SEACON STAR FUJIAN SHIPS CO., LTD. |
-| [LAKE ROTORUA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1051680/lake-rotorua) | [1051680](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1051680) | 2026 | 0 | On the fleet list; IACS: DNV; new item is in the pending batch; DNV: Liberia, call sign 5LOL4 |
-| [HE RUN XIANG MAO](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1054840/he-run-xiang-mao) | [1054840](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1054840) | 2024 | 1,510 | On the fleet list; IMO from VesselFinder; new item is in the pending batch [VesselFinder record](https://www.vesselfinder.com/vessels/details/1054840): MMSI 352005127, call sign 3E8300. |
-| [DE XIN SHANG HAI](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1061843/de-xin-shang-hai) | [1061843](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1061843) | 2024 | 2,076 | On the fleet list; IMO from VesselFinder; new item is in the pending batch [VesselFinder record](https://www.vesselfinder.com/vessels/details/1061843): MMSI 352004491, call sign 3E6783. |
-| [HG SKYLINE](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1107348/hg-skyline) | [1107348](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1107348) | 2025 | 3,316 | On the fleet list; IMO from VesselFinder; IACS: CCS, as Kawa Zhoushan; new item is in the pending batch [CCS record](https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=24R0296): flag China, port YANGPU CHINA, call sign BQBZ8, GT 39,069, DWT 61059.10, LOA 197 m, beam 34.8 m, built 2025-11-04 by Zhejiang Donghong Shipbuilding Co., Ltd; operator there Huige Shipping (Hainan) Co., Ltd. |
-| [SEATRADE NEDERLAND](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1108469/seatrade-nederland) | [1108469](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1108469) | 2026 | 1,781 | On the fleet list; IACS: BV; new item is in the pending batch; BV: Liberia, call sign A8KQ9 |
-| [SEATRADE BELGIE](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1108471/seatrade-belgie) | [1108471](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1108471) | 2026 | 1,781 | On the fleet list; IMO from VesselFinder; new item is in the pending batch [VesselFinder record](https://www.vesselfinder.com/vessels/details/1108471): MMSI 636093444, call sign A8XC7. |
-| [CHANG SHUN TAI ZHOU](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1116088/chang-shun-tai-zhou) | [1116088](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1116088) | 2026 | 4,810 | On the fleet list; IACS: CCS; new item is in the pending batch [CCS record](https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=24F0861): flag China, port Shanghai, call sign BQPG9, GT 51,705, DWT 80280.00, LOA 243.98 m, beam 37.3 m, built 2026-11-25 by Yangzhou Guoyu Shipbuilding Co., Ltd.; operator there Shanghai Changhong Ships Management Co., Ltd. |
-| [ZHUO YUE YUAN YANG](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1121667/zhuo-yue-yuan-yang) | [1121667](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1121667) | 2025 | 2,206 | On the fleet list; IACS: CCS; new item is in the pending batch [CCS record](https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=24V0484): flag China, port YANGPU CHINA, call sign BQIP6, GT 23,978, DWT 37500.00, LOA 184.8 m, beam 30.5 m, built 2025-11-04 by Kangping Ship-buliding Company in Yizheng City; operator there Shanghai Oriental Ark Ship Management Co., Ltd. |
-| [ARISTOFANIS](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1123471/aristofanis) | [1123471](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1123471) | 2026 | 1,800 | On the fleet list; IACS: ABS; new item is in the pending batch [VesselFinder record](https://www.vesselfinder.com/vessels/details/1123471): MMSI 538013026, call sign V7B3637. [ABS record](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1123471): flag Marshall Islands, port Majuro, call sign V7B3637, GT 17748, NT 8467, DWT 22465, LOA 172.09 m, beam 27.4 m, design TEU 1800, built 2026-10-28 by HD Hyundai Heavy Industries, hull 4299. |
-| [HUI ZHOU JIN HAI](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1138658/hui-zhou-jin-hai) | [1138658](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1138658) | 2026 | 2,206 | On the fleet list; IACS: CCS; new item is in the pending batch (Q84727906, Volunda, is a 1920 ship that wrongly held this IMO number) [CCS record](https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=24Q0548): flag China, port YANGPU CHINA, call sign BQMZ9, GT 23,989, DWT 37324.40, LOA 184.8 m, beam 30.5 m, built 2026-07-10 by Global Shipbuilding (Yangzhou) Co., Ltd.; operator there Seacon Ships Management Co., Limited (Qingdao). |
-| [XIN YONG CHANG 28](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1140390/xin-yong-chang-28) | [1140390](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1140390) | 2026 | 4,626 | On the fleet list; IACS: CCS; new item is in the pending batch [CCS record](https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=24R0618): flag China, port Quanzhou, call sign BQMJ4, GT 54,466, DWT 87571.50, LOA 228 m, beam 40 m, built 2026-06-11 by TAIZHOU JIANXING HEAVY INDUSTRY CO.,LTD.; operator there SHISHI YONGLI SHIPPING CO.,LTD. |
-| [SIMPLY THE BEST](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1146631/simply-the-best) | [1146631](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1146631) | – | 1,928 | On the fleet list; IMO from VesselFinder; new item is in the pending batch [VesselFinder record](https://www.vesselfinder.com/vessels/details/1146631): MMSI 311001950, call sign C6JQ8. |
-| [JIN YU FU TONG](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1150046/jin-yu-fu-tong) | [1150046](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1150046) | 2026 | 2,340 | On the fleet list; IACS: CCS; new item is in the pending batch [CCS record](https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=24M0637): flag China, port YANGPU CHINA, call sign BQNU6, GT 25,204, DWT 33540.80, LOA 187.9 m, beam 30.5 m, built 2026-07-22 by Zhejiang Zhenxing Ship Repairing And Building Co., Ltd.; operator there Jintu Runyu(Hainan) Shipping Co.,Ltd. |
-| [ZHU CHENG 01](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1152915/zhu-cheng-01) | [1152915](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1152915) | 2026 | 2,206 | On the fleet list; IACS: RINA; new item is in the pending batch |
-| [DING XIANG FU XING](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1155462/ding-xiang-fu-xing) | [1155462](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1155462) | 2027 | 4,222 | On the fleet list; IMO from VesselFinder; new item is in the pending batch [VesselFinder record](https://www.vesselfinder.com/vessels/details/1155462): MMSI 413085000, call sign BQPM5. |
-| [ZHONG KUAN OCEANGOING](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1156662/zhong-kuan-oceangoing) | [1156662](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1156662) | 2026 | 2,206 | On the fleet list; IMO from VesselFinder; not yet in the IACS list; new item is in the pending batch [CCS record](https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=25R0301): flag China, port YANGPU CHINA, call sign BQPT7, GT 23,989, DWT 37218.60, LOA 184.8 m, beam 30.5 m, built 2026-12-11 by Jiangsu Huatai Shipbuilding Co.,Ltd.; operator there Shanghai Oriental Ark Ship Management Co., Ltd.. [VesselFinder record](https://www.vesselfinder.com/vessels/details/1156662): MMSI 412553280, call sign BQPT7. |
-| [HONG RUN YANG ZHOU](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1158658/hong-run-yang-zhou) | [1158658](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1158658) | 2026 | 2,206 | On the fleet list; IACS: CCS; new item is in the pending batch [CCS record](https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=24C0858): flag China, port XIA MEN, call sign BQPA5, GT 23,982, DWT 37500.00, LOA 184.8 m, beam 30.5 m, built 2026-11-12 by Yizheng Kangping Ship Repair Yard; operator there XIAMEN HONGRUN SHIPPING CO., LTD. |
-| [HUA DA 618](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1160194/hua-da-618) | [1160194](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1160194) | 2026 | 3,316 | On the fleet list; IACS: CCS; new item is in the pending batch [CCS record](https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=24Y0717): flag China, port Quanzhou, call sign BQNB4, GT 39,069, DWT 60922.70, LOA 197 m, beam 34.8 m, built 2026-10-29 by Ningbo Boda Shipbuilding Co.,Ltd.; operator there Shishi xinda shipping co.,Itd. |
-| [HUA YUAN FU JIAN](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1160352/hua-yuan-fu-jian) | [1160352](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1160352) | 2026 | 3,316 | On the fleet list; IACS: CCS; new item is in the pending batch [CCS record](https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=24C0444): flag China, port Xiamen, call sign BQNK2, GT 39,069, DWT 63520.30, LOA 197 m, beam 34.8 m, built 2026-09-09 by Zhejiang Donghong Shipbuilding Co., Ltd; operator there Xiamen Shengyuan Shipping Co., Ltd. |
-| [MIDAS](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9002659/midas) | [9002659](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9002659) | 1990 | 120 | On the fleet list; IACS: DNV; Wikidata [Q15622495](https://www.wikidata.org/wiki/Q15622495)operator is in the pending batch; DNV: Finland, call sign OIZZ |
-| [BLPL TRUST](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9119660/blpl-trust) | [9119660](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9119660) | 1996 | 1,512 | On the fleet list; IACS: DNV; Wikidata [Q83639632](https://www.wikidata.org/wiki/Q83639632) (San Felipe), no operator; DNV: Panama, call sign 3EPK4 |
-| [JAGUAR](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9127007/jaguar) | [9127007](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9127007) | 1996 | 1,122 | On the fleet list; IACS: DNV; Wikidata [Q84265529](https://www.wikidata.org/wiki/Q84265529)operator is in the pending batch; DNV: Liberia, call sign 5LCR7 |
-| [ISEACO FORTUNE](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9138159/iseaco-fortune) | [9138159](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9138159) | 1997 | 1,367 | On the fleet list; IACS: CCS; Wikidata [Q117011980](https://www.wikidata.org/wiki/Q117011980)operator is in the pending batch [CCS record](https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=97U3355): flag Panama, port Panama, call sign 3FRS7, GT 15,075, DWT 18585.00, LOA 166.97 m, beam 27.3 m, built 1997-09-24 by CHINA SHIPBUILDING CORP.KEELUNG SHIPYARD; operator there ISEACO INVESTMENT PTE LTD. |
-| [BELITAKI](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9152923/belitaki) | [9152923](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9152923) | 1998 | 1,684 | On the fleet list; IACS: BV; Wikidata [Q83650630](https://www.wikidata.org/wiki/Q83650630), no operator [VesselFinder record](https://www.vesselfinder.com/vessels/details/9152923): MMSI 636018081, call sign D5OC2. |
-| [WANEN](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9155377/wanen) | [9155377](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9155377) | 2000 | 1,738 | On the fleet list; IACS: DNV; Wikidata [Q83631993](https://www.wikidata.org/wiki/Q83631993) (Hansa Rendsburg)operator is in the pending batch; DNV: Liberia, call sign A8CF4 |
-| [TB TAIYUAN](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9157648/tb-taiyuan) | [9157648](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9157648) | 1997 | 3,921 | On the fleet list; IACS: BV; Wikidata [Q52345430](https://www.wikidata.org/wiki/Q52345430) (YM Hamburg), no operator [VesselFinder record](https://www.vesselfinder.com/vessels/details/9157648): MMSI 577748000, call sign YJSC8. |
-| [HUA XIANG 936](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9159153/hua-xiang-936) | [9159153](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9159153) | – | 1,675 | On the fleet list; IACS: CCS; Wikidata [Q117019717](https://www.wikidata.org/wiki/Q117019717)operator is in the pending batch [CCS record](https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=97H3344): flag Panama, port Panama, call sign 3E2790, GT 18,502, DWT 24548.00, LOA 193.03 m, beam 28 m, built 1997-08-21 by Kanasashi Co.,Ltd., Toyohashi Works; operator there Prime Master Company Limited. |
-| [SHUN LONG](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9159646/shun-long) | [9159646](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9159646) | 1998 | 1,725 | On the fleet list; IACS: Lloyd's Register; Wikidata [Q117019728](https://www.wikidata.org/wiki/Q117019728) (Diyala)operator is in the pending batch [VesselFinder record](https://www.vesselfinder.com/vessels/details/9159646): MMSI 352002356, call sign 3E2286. |
-| [ELREEDY STAR](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9161182/elreedy-star) | [9161182](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9161182) | 1998 | 1,300 | On the fleet list; IACS: ClassNK; Wikidata [Q117019740](https://www.wikidata.org/wiki/Q117019740)operator is in the pending batch |
-| [KINGSTON TRADER](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9162679/kingston-trader) | [9162679](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9162679) | 1997 | 864 | On the fleet list; IMO from VesselFinder; IACS: DNV, as Rainer D; DNV register confirms the name; Wikidata [Q56191687](https://www.wikidata.org/wiki/Q56191687) (Concordia); DNV: Liberia, call sign D5SC7 |
-| [NICOLA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9179567/nicola) | [9179567](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9179567) | 1999 | 847 | On the fleet list; IACS: KR; Wikidata [Q83646944](https://www.wikidata.org/wiki/Q83646944)operator is in the pending batch |
-| [LUCKY BLESSING](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9182021/lucky-blessing) | [9182021](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9182021) | 1998 | 1,510 | On the fleet list; IMO from VesselFinder; IACS: DNV, as Star Source; DNV register confirms the name; Wikidata [Q84266162](https://www.wikidata.org/wiki/Q84266162) (Wan Hai 282); DNV: Bahamas, call sign C6KX9 |
-| [BANGKOK](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9197349/bangkok) | [9197349](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9197349) | 1999 | 1,620 | On the fleet list; IACS: KR; Wikidata [Q117021396](https://www.wikidata.org/wiki/Q117021396)operator is in the pending batch |
-| [PAULINE RUSS](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9198989/pauline-russ) | [9198989](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9198989) | 1999 | 303 | On the fleet list; IACS: RINA; Wikidata [Q18763104](https://www.wikidata.org/wiki/Q18763104) and [Q83570989](https://www.wikidata.org/wiki/Q83570989) (two items: merge) |
-| [SEA OF LUCK](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9202481/sea-of-luck) | [9202481](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9202481) | 2000 | 1,644 | On the fleet list; IACS: ClassNK; Wikidata [Q117021866](https://www.wikidata.org/wiki/Q117021866)operator is in the pending batch |
-| [MAIRA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9203502/maira) | [9203502](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9203502) | 2000 | 2,506 | On the fleet list; IACS: RINA; Wikidata [Q117022695](https://www.wikidata.org/wiki/Q117022695)operator is in the pending batch |
-| [NIKOLAS](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9203526/nikolas) | [9203526](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9203526) | 2000 | 2,506 | On the fleet list; IACS: RINA; Wikidata [Q117022696](https://www.wikidata.org/wiki/Q117022696)operator is in the pending batch |
-| [LION](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208356/lion) | [9208356](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9208356) | 2000 | 1,716 | On the fleet list; IACS: DNV; Wikidata [Q83600781](https://www.wikidata.org/wiki/Q83600781)operator is in the pending batch; DNV: Malta, call sign 9HA3172 |
-| [WADI ALRAYAN](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208875/wadi-alrayan) | [9208875](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9208875) | 2000 | 3,013 | On the fleet list; IACS: Lloyd's Register; Wikidata [Q114987966](https://www.wikidata.org/wiki/Q114987966)operator is in the pending batch [VesselFinder record](https://www.vesselfinder.com/vessels/details/9208875): MMSI 622121427, call sign SSCC. |
-| [DIMITRIS C](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9210074/dimitris-c) | [9210074](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9210074) | 2001 | 3,430 | On the fleet list; IACS: DNV; Wikidata [Q84264321](https://www.wikidata.org/wiki/Q84264321)operator is in the pending batch; DNV: Malta, call sign 9HA3500 |
-| [CACHALOT](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9212022/cachalot) | [9212022](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9212022) | 2000 | 1,216 | On the fleet list; IACS: DNV; Wikidata [Q84265892](https://www.wikidata.org/wiki/Q84265892), no operator; DNV: Marshall Islands, call sign V7AO8 |
-| [TONSBERG](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9216999/tonsberg) | [9216999](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9216999) | 2000 | 6,077 | On the fleet list; IACS: RINA; Wikidata [Q84054609](https://www.wikidata.org/wiki/Q84054609), operator Hapag-Lloyd |
-| [LODUR](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9219381/lodur) | [9219381](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9219381) | 2003 | 3,091 | On the fleet list; IACS: DNV; Wikidata [Q52350190](https://www.wikidata.org/wiki/Q52350190), no operator; DNV: Portugal (Madeira), call sign CQ2845 |
-| [KUO CHANG](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9172313/kuo-chang) | [9172313](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9172313) | 1998 | 1,295 | On the fleet list; IACS: BV; Wikidata [Q83571563](https://www.wikidata.org/wiki/Q83571563)operator is in the pending batch; BV: Taiwan, China |
-| [FLORA DELMAS](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9239862/flora-delmas) | [9239862](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9239862) | 2002 | 1,641 | On the fleet list; IACS: BV; Wikidata [Q52351414](https://www.wikidata.org/wiki/Q52351414)operator is in the pending batch; BV: Portugal, call sign CQEZ |
 
 Another 44 ships on the list are due in 2027 or 2028 and have no item.
 
@@ -210,10 +216,36 @@ Ships built in 2005 or earlier whose history is incomplete on Wikidata and in th
 
 | Ship | IMO | Built | Missing | Search |
 |---|---|---|---|---|
+| [BLPL Trust](https://www.wikidata.org/wiki/Q83639632) | 9119660 | 1996 | yard number, keel date, launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229119660%22) |
+| [Hua Xiang 936](https://www.wikidata.org/wiki/Q117019717) | 9159153 | 1997 | yard number, keel date, launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229159153%22) |
+| [Iseaco Fortune](https://www.wikidata.org/wiki/Q117011980) | 9138159 | 1997 | yard number, keel date, launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229138159%22) |
+| [Shun Long](https://www.wikidata.org/wiki/Q117019728) | 9159646 | 1998 | yard number, keel date, launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229159646%22) |
+| [Lotus](https://www.wikidata.org/wiki/Q117082845) | 9193525 | 1999 | yard number, keel date, launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229193525%22) |
+| [Wadi Alrayan](https://www.wikidata.org/wiki/Q114987966) | 9208875 | 2000 | yard number, keel date, launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229208875%22) |
+| [APL Holland](https://www.wikidata.org/wiki/Q83650478) | 9218674 | 2001 | yard number, keel date, launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229218674%22) |
+| [Midas](https://www.wikidata.org/wiki/Q15622495) | 9002659 | 1990 | keel date, launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229002659%22) |
+| [Jaguar](https://www.wikidata.org/wiki/Q84265529) | 9127007 | 1996 | keel date, launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229127007%22) |
+| [Belitaki](https://www.wikidata.org/wiki/Q83650630) | 9152923 | 1998 | keel date, launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229152923%22) |
+| [Lucky Blessing](https://www.wikidata.org/wiki/Q84266162) | 9182021 | 1998 | keel date, launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229182021%22) |
+| [Bangkok](https://www.wikidata.org/wiki/Q117021396) | 9197349 | 1999 | keel date, launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229197349%22) |
+| [Pauline Russ](https://www.wikidata.org/wiki/Q18763104) | 9198989 | 1999 | keel date, launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229198989%22) |
+| [Cachalot](https://www.wikidata.org/wiki/Q84265892) | 9212022 | 2000 | keel date, launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229212022%22) |
+| [Lion](https://www.wikidata.org/wiki/Q83600781) | 9208356 | 2000 | keel date, launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229208356%22) |
+| [Maira](https://www.wikidata.org/wiki/Q117022695) | 9203502 | 2000 | keel date, launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229203502%22) |
+| [Nikolas](https://www.wikidata.org/wiki/Q117022696) | 9203526 | 2000 | keel date, launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229203526%22) |
+| [Sea of Luck](https://www.wikidata.org/wiki/Q117021866) | 9202481 | 2000 | keel date, launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229202481%22) |
+| [Dimitris C](https://www.wikidata.org/wiki/Q84264321) | 9210074 | 2001 | keel date, launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229210074%22) |
 | [Mont Ventoux](https://www.wikidata.org/wiki/Q83632048) | 9129586 | 1996 | yard number, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229129586%22) |
+| [Kingston Trader](https://www.wikidata.org/wiki/Q56191687) | 9162679 | 1997 | keel date, launch date, completion date | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229162679%22) |
+| [TB Taiyuan](https://www.wikidata.org/wiki/Q52345430) | 9157648 | 1997 | keel date, launch date, completion date | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229157648%22) |
+| [Nicola](https://www.wikidata.org/wiki/Q83646944) | 9179567 | 1999 | keel date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229179567%22) |
+| [Wanen](https://www.wikidata.org/wiki/Q83631993) | 9155377 | 2000 | keel date, launch date, completion date | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229155377%22) |
 | [APL Cairo](https://www.wikidata.org/wiki/Q84266010) | 9234109 | 2001 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229234109%22) |
+| [APL Jeddah](https://www.wikidata.org/wiki/Q143223531) | 9234111 | 2001 | launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229234111%22) |
+| [APL Scotland](https://www.wikidata.org/wiki/Q143223537) | 9218662 | 2001 | launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229218662%22) |
 | [CMA CGM Asini](https://www.wikidata.org/wiki/Q83604707) | 9224518 | 2001 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229224518%22) |
 | [CMA CGM Chiwan](https://www.wikidata.org/wiki/Q114988068) | 9224312 | 2001 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229224312%22) |
+| [Tonsberg](https://www.wikidata.org/wiki/Q84054609) | 9216999 | 2001 | keel date, launch date, completion date | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229216999%22) |
 | [APL Pusan](https://www.wikidata.org/wiki/Q84266014) | 9234123 | 2002 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229234123%22) |
 | [CMA CGM Eiffel](https://www.wikidata.org/wiki/Q106319806) | 9248112 | 2002 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229248112%22) |
 | [CMA CGM Guarani](https://www.wikidata.org/wiki/Q84266016) | 9234135 | 2002 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229234135%22) |
@@ -221,6 +253,7 @@ Ships built in 2005 or earlier whose history is incomplete on Wikidata and in th
 | [CMA CGM Sahara](https://www.wikidata.org/wiki/Q52350310) | 9220861 | 2002 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229220861%22) |
 | [CMA CGM Fort St Louis](https://www.wikidata.org/wiki/Q96099060) | 9261889 | 2003 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229261889%22) |
 | [CMA CGM Fort St Pierre](https://www.wikidata.org/wiki/Q2931718) | 9261891 | 2003 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229261891%22) |
+| [Lodur](https://www.wikidata.org/wiki/Q52350190) | 9219381 | 2003 | keel date, launch date, completion date | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229219381%22) |
 | [CMA CGM Malta](https://www.wikidata.org/wiki/Q84260816) | 9301433 | 2004 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229301433%22) |
 | [CMA CGM Alexandria](https://www.wikidata.org/wiki/Q83632218) | 9306483 | 2005 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229306483%22) |
 | [CMA CGM Ningbo](https://www.wikidata.org/wiki/Q84264430) | 9295218 | 2005 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229295218%22) |
@@ -231,9 +264,11 @@ Ships built in 2005 or earlier whose history is incomplete on Wikidata and in th
 | [CMA CGM Shanghai](https://www.wikidata.org/wiki/Q52354793) | 9295220 | 2005 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229295220%22) |
 | [CMA CGM Tosca](https://www.wikidata.org/wiki/Q2931722) | 9299783 | 2005 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229299783%22) |
 | [Aknoul](https://www.wikidata.org/wiki/Q15621465) | 8917883 | 1993 | launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%228917883%22) |
+| [Kuo Chang](https://www.wikidata.org/wiki/Q83571563) | 9172313 | 1999 | launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229172313%22) |
 | [APL Saipan](https://www.wikidata.org/wiki/Q143076033) | 9239850 | 2002 | launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229239850%22) |
 | [CMA CGM Gulf Express](https://www.wikidata.org/wiki/Q143076034) | 9239874 | 2002 | launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229239874%22) |
 | [CMA CGM Puget](https://www.wikidata.org/wiki/Q83631968) | 9248124 | 2002 | launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229248124%22) |
+| [Flora Delmas](https://www.wikidata.org/wiki/Q52351414) | 9239862 | 2002 | launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229239862%22) |
 | [CMA CGM Fort St Georges](https://www.wikidata.org/wiki/Q18611010) | 9261918 | 2003 | launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229261918%22) |
 | [CMA CGM Fort Ste Marie](https://www.wikidata.org/wiki/Q22248256) | 9261906 | 2003 | launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229261906%22) |
 | [CMA CGM Chopin](https://www.wikidata.org/wiki/Q83630920) | 9280603 | 2004 | launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229280603%22) |
