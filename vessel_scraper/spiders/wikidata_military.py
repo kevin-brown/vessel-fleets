@@ -25,13 +25,13 @@ class WikidataRussianNavySpider(WikidataOperatorSpider):
 
 
 class WikidataUSNavySpider(WikidataOperatorSpider):
-    """Military Sealift Command is a separate operator item and not included.
+    """The Coast Guard and Military Sealift Command are separate fleets.
 
-    The Coast Guard is a separate fleet, though many of its cutters also name the
-    Navy as operator.
+    Many of their ships also name the Navy as operator.
     """
 
-    exclude_operator_qids = ("Q11224",)  # United States Coast Guard
+    # United States Coast Guard, Military Sealift Command
+    exclude_operator_qids = ("Q11224", "Q333386")
     exclude_name_pattern = r"(USCGC|USCGD|USRC|USLHT)\b"
 
     name = "wikidata_us_navy"

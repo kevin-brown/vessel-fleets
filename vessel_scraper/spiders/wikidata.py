@@ -162,12 +162,6 @@ class WikidataOperatorSpider(scrapy.Spider):
         else:
             instance_filter = ""
         current_filter = CURRENT_FILTER if self.current_only else ""
-        if self.exclude_operator_qids:
-            others = " ".join(f"wd:{q}" for q in self.exclude_operator_qids)
-            instance_filter += (
-                f"\n  FILTER NOT EXISTS {{ VALUES ?other {{ {others} }} "
-                "?ship wdt:P137 ?other . }"
-            )
         imo_filter = "?ship wdt:P458 ?requiredImo ." if self.require_imo else ""
         query = (
             SPARQL_QUERY.replace("{entity_values}", values)
@@ -272,6 +266,9 @@ class WikidataOperatorSpider(scrapy.Spider):
                 for name in (merged["ship_name"], self._pick_label(entity))
             ):
                 continue
+            # Checked here because a SPARQL filter can time out a large query.
+            if self._current_operators(entity) & set(self.exclude_operator_qids):
+                continue
             if (self.current_only and self.exclude_decommissioned
                     and self._is_decommissioned(entity)):
                 continue
@@ -342,6 +339,23 @@ class WikidataOperatorSpider(scrapy.Spider):
         for label in labels.values():
             return label["value"]
         return None
+
+    @staticmethod
+    def _current_operators(entity):
+        """QIDs of the operators (P137) whose statements apply today."""
+        today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+        operators = set()
+        for statement in (entity.get("claims") or {}).get("P137", []):
+            ended = any(
+                snak.get("snaktype") == "somevalue"
+                or snak.get("snaktype") == "value"
+                and snak["datavalue"]["value"]["time"].lstrip("+")[:10] <= today
+                for snak in (statement.get("qualifiers") or {}).get("P582", [])
+            )
+            value = statement.get("mainsnak", {}).get("datavalue", {}).get("value", {})
+            if statement.get("rank") != "deprecated" and not ended and "id" in value:
+                operators.add(value["id"])
+        return operators
 
     @staticmethod
     def _is_decommissioned(entity):
