@@ -42,6 +42,17 @@ class WikidataUSNavySpider(WikidataOperatorSpider):
     exclude_decommissioned = True
 
 
+class WikidataMilitarySealiftCommandSpider(WikidataOperatorSpider):
+    """The US Navy's civilian-crewed transport and support ships."""
+
+    name = "wikidata_military_sealift_command"
+    default_operator = "Military Sealift Command"
+    default_entity_qids = ("Q333386",)
+    default_instance_of = WATERCRAFT_CLASSES
+    default_fleet_slug = "military_sealift_command"
+    exclude_decommissioned = True
+
+
 class WikidataUSCoastGuardSpider(WikidataOperatorSpider):
     name = "wikidata_us_coast_guard"
     default_operator = "United States Coast Guard"

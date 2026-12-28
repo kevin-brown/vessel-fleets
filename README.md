@@ -66,6 +66,7 @@ There is one spider per operator. Each queries the Wikidata Query Service for th
 | People's Liberation Army Navy | `wikidata_pla_navy` | [Q755179](https://www.wikidata.org/wiki/Q755179) |
 | Russian Navy | `wikidata_russian_navy` | [Q465283](https://www.wikidata.org/wiki/Q465283) |
 | United States Navy | `wikidata_us_navy` | [Q11220](https://www.wikidata.org/wiki/Q11220) |
+| Military Sealift Command | `wikidata_military_sealift_command` | [Q333386](https://www.wikidata.org/wiki/Q333386) |
 | United States Coast Guard | `wikidata_us_coast_guard` | [Q11224](https://www.wikidata.org/wiki/Q11224) |
 | Korean People's Navy | `wikidata_korean_peoples_navy` | [Q1363476](https://www.wikidata.org/wiki/Q1363476) |
 | İDO | `wikidata_ido` | [Q2905397](https://www.wikidata.org/wiki/Q2905397) |
