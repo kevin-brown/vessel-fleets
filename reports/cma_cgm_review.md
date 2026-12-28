@@ -17,7 +17,7 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 
 | Source | Ships | Items |
 |---|---|---|
-| CMA CGM ship pages | 93 | 196 |
+| CMA CGM ship pages | 87 | 177 |
 | IMO GISIS | 21 | 33 |
 | ABS | 1 | 5 |
 | Bureau Veritas | 1 | 1 |
@@ -26,12 +26,6 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 
 | Ship | IMO | Could fill | Link |
 |---|---|---|---|
-| SHUN LONG | 9159646 | speed, net tonnage, beam, draught | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9159646/shun-long) |
-| APL Islander | 9360142 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9360142/apl-islander) |
-| CMA CGM Adventure | 9951575 | deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9951575/cma-cgm-adventure) |
-| CMA CGM Argentina | 9839909 | TEU, net tonnage, beam | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839909/cma-cgm-argentina) |
-| CMA CGM Arica | 9395094 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9395094/cma-cgm-arica) |
-| CMA CGM Aristote | 9360154 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9360154/cma-cgm-aristote) |
 | CMA CGM Caimep | 9431757 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9431757/cma-cgm-caimep) |
 | CMA CGM Callao | 9395068 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9395068/cma-cgm-callao) |
 | CMA CGM Canarias | 9331191 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9331191/cma-cgm-canarias) |
@@ -263,7 +257,7 @@ Sources: the [CMA CGM fleet list](https://www.cmacgm-group.com/en/group/at-a-gla
 | [WANEN](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9155377/wanen) | [9155377](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9155377) | 2000 | 1,738 | On the fleet list; IACS: DNV; Wikidata [Q83631993](https://www.wikidata.org/wiki/Q83631993) (Hansa Rendsburg), no operator; DNV: Liberia, call sign A8CF4 |
 | [TB TAIYUAN](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9157648/tb-taiyuan) | [9157648](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9157648) | 1997 | 3,921 | On the fleet list; IACS: BV; Wikidata [Q52345430](https://www.wikidata.org/wiki/Q52345430) (YM Hamburg), no operator [VesselFinder record](https://www.vesselfinder.com/vessels/details/9157648): MMSI 577748000, call sign YJSC8. |
 | [HUA XIANG 936](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9159153/hua-xiang-936) | [9159153](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9159153) | – | 1,675 | On the fleet list; IACS: CCS; Wikidata [Q117019717](https://www.wikidata.org/wiki/Q117019717), no operator [CCS record](https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=97H3344): flag Panama, port Panama, call sign 3E2790, GT 18,502, DWT 24548.00, LOA 193.03 m, beam 28 m, built 1997-08-21 by Kanasashi Co.,Ltd., Toyohashi Works; operator there Prime Master Company Limited. |
-| [SHUN LONG](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9159646/shun-long) | [9159646](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9159646) | 1998 | 1,725 | On the fleet list; IACS: Lloyd's Register; Wikidata [Q117019728](https://www.wikidata.org/wiki/Q117019728) (Diyala), no operator [VesselFinder record](https://www.vesselfinder.com/vessels/details/9159646): MMSI 352002356, call sign 3E2286. |
+| [SHUN LONG](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9159646/shun-long) | [9159646](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9159646) | 1998 | 1,725 | On the fleet list; IACS: Lloyd's Register; Wikidata [Q117019728](https://www.wikidata.org/wiki/Q117019728) (Diyala)operator is in the pending batch [VesselFinder record](https://www.vesselfinder.com/vessels/details/9159646): MMSI 352002356, call sign 3E2286. |
 | [ELREEDY STAR](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9161182/elreedy-star) | [9161182](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9161182) | 1998 | 1,300 | On the fleet list; IACS: ClassNK; Wikidata [Q117019740](https://www.wikidata.org/wiki/Q117019740), no operator |
 | [KINGSTON TRADER](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9162679/kingston-trader) | [9162679](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9162679) | 1997 | 864 | On the fleet list; IMO from VesselFinder; IACS: DNV, as Rainer D; DNV register confirms the name; Wikidata [Q56191687](https://www.wikidata.org/wiki/Q56191687) (Concordia); DNV: Liberia, call sign D5SC7 |
 | [NICOLA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9179567/nicola) | [9179567](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9179567) | 1999 | 847 | On the fleet list; IACS: KR; Wikidata [Q83646944](https://www.wikidata.org/wiki/Q83646944), no operator |
