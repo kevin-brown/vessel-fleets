@@ -29,7 +29,8 @@ Three batches, all verified on Wikidata: 92407 (51 lines), 92860 (79) and 92906 
 - **Deadweight:** DNV and VesselFinder values are now current for Europa (2,557, was 3,252), Hanseatic nature (2,268) and Hanseatic inspiration (2,188). The older sourced values remain on Wikidata.
 - **Hanseatic nature length:** kept at 138.2 m, although DNV and VesselFinder give 139 m.
 - **Lengths removed:** the unsourced 139 m (inspiration) and 138.78 m (spirit), replaced by DNV figures.
-- **German flag:** GISIS lists it for Europa, nature and inspiration beside the Bahamas, at delivery. Left out.
+- **German flag:** GISIS lists it for Europa, nature and inspiration beside the Bahamas at delivery, and for Europa 2 in July 2020. Left out.
+- **Europa 2 before delivery:** GISIS lists the Bahamas from March 2013, then Malta from April 2013. The Bahamas entry is left out, as the ship was delivered on 26 April 2013.
 - **Inferred end dates:** old call signs, an old MMSI, a Nassau port and Europa's previous owner end when the new flag or owner starts.
 - **Start dates** come from CruiseMapper. For Hanseatic nature it gives 2 May 2019; DNV and GISIS give 30 April as the build and service date.
 - **Bremen's departure:** 1 November 2020, from CruiseMapper.
@@ -39,9 +40,7 @@ Three batches, all verified on Wikidata: 92407 (51 lines), 92860 (79) and 92906 
 
 | Item | What to do |
 |---|---|
-| Europa 2 (9616230) | A GISIS screenshot would date the Malta flag and TUI Cruises ownership |
-| Hanseatic spirit (9857640) | The same |
-| [Q1576783](https://www.wikidata.org/wiki/Q1576783) (company) | A batch in `reports/next_quickstatements.txt` moves the owner to TUI Cruises (8 July 2020) and dates the 2016 rename. The old website hlkf.de is unchanged. The 2008 move from Hapag-Lloyd AG to TUI AG has no source yet |
+| [Q1576783](https://www.wikidata.org/wiki/Q1576783) (company) | The batch in `reports/next_quickstatements.txt` (not yet run; it also dates Europa 2 and Hanseatic spirit from GISIS) moves the owner to TUI Cruises (8 July 2020) and dates the 2016 rename. The old website hlkf.de is unchanged. The 2008 move from Hapag-Lloyd AG to TUI AG has no source yet |
 | Europa and Seaventure | Their ended Hapag-Lloyd AG ownership is dated 2020. If the cruise company left Hapag-Lloyd AG in 2008, those end dates are doubtful |
 
 ## Class register pulls
