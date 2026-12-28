@@ -209,100 +209,82 @@ Search by IMO number.
 |---|---|---|
 | CMA CGM Lyra | [9410806](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9410806) | yard no. |
 
-## Ships with no Wikidata item
+## Ships missing from the fleet
 
-Each needs a source for its operator.
+Sources: the [CMA CGM fleet list](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships) (the 100 names sent on 28 December 2026) and the Equasis list of 446 ships with CMA CGM in the name (26 December 2026). A name does not show who operates a ship, so for the Equasis ones send the CMA CGM page or the Equasis history. For the fleet-list ones, send the detail page: the list gives no IMO numbers.
 
-| Ship | IMO | What is known |
-|---|---|---|
-| CMA CGM Lotus (newbuild) | [1093963](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1093963) | Created with no operator. Keel laid 10 November 2026; Equasis dates the name from May 2027. CMA CGM page 404s |
-
-## On CMA CGM's fleet list, not in our data
-
-From the part of the [fleet list](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships) sent on 28 December 2026 (100 names). The list gives no IMO numbers, so each needs its detail page. APL Scotland and APL Jeddah were not found on Wikidata by name.
-
-| Ship | TEU | Built |
-|---|---|---|
-| APL SCOTLAND | 5,780 | 2001 |
-| APL JEDDAH | 2,478 | 2001 |
-| XUAN TENG JI YUN | 1,318 | – |
-| LAN HAI CHANG AN | 2,206 | – |
-| HUA CHUANG 66 | 1,759 | – |
-| LAKE ROTORUA | 0 | – |
-| HE RUN XIANG MAO | 1,510 | – |
-| DE XIN SHANG HAI | 2,076 | – |
-| HG SKYLINE | 3,316 | – |
-| SEATRADE NEDERLAND | 1,781 | – |
-| SEATRADE BELGIE | 1,781 | – |
-| CHANG SHUN TAI ZHOU | 4,810 | – |
-| ZHUO YUE YUAN YANG | 2,206 | – |
-| ARISTOFANIS | 1,800 | – |
-| HUI ZHOU JIN HAI | 2,206 | – |
-| XIN YONG CHANG 28 | 4,626 | – |
-| SIMPLY THE BEST | 1,928 | – |
-| JIN YU FU TONG | 2,340 | – |
-| ZHU CHENG 01 | 2,206 | – |
-| DING XIANG FU XING | 4,222 | – |
-| ZHONG KUAN OCEANGOING | 2,206 | – |
-| HONG RUN YANG ZHOU | 2,206 | – |
-| HUA DA 618 | 3,316 | – |
-| HUA YUAN FU JIAN | 3,316 | – |
-| MIDAS | 120 | 1990 |
-| BLPL TRUST | 1,512 | 1996 |
-| JAGUAR | 1,122 | 1996 |
-| ISEACO FORTUNE | 1,367 | 1997 |
-| BELITAKI | 1,684 | 1998 |
-| WANEN | 1,738 | 2000 |
-| TB TAIYUAN | 3,921 | – |
-| HUA XIANG 936 | 1,675 | – |
-| SHUN LONG | 1,725 | 1998 |
-| ELREEDY STAR | 1,300 | 1998 |
-| KINGSTON TRADER | 864 | 1997 |
-| NICOLA | 847 | 1999 |
-| LUCKY BLESSING | 1,510 | 1998 |
-| BANGKOK | 1,620 | 1999 |
-| PAULINE RUSS | 303 | – |
-| SEA OF LUCK | 1,644 | 2000 |
-| MAIRA | 2,506 | – |
-| NIKOLAS | 2,506 | 2000 |
-| LION | 1,716 | 2000 |
-| WADI ALRAYAN | 3,013 | 2000 |
-| DIMITRIS C | 3,430 | 2001 |
-| CACHALOT | 1,216 | – |
-| TONSBERG | 6,077 | 2000 |
-| LODUR | 3,091 | 2003 |
-| KUO CHANG | 1,295 | 1998 |
-| FLORA DELMAS | 1,641 | 2002 |
-
-## Listed by Equasis, not on Wikidata as CMA CGM
-
-From the Equasis list of 446 ships with CMA CGM in the name (26 December 2026). A name does not show who operates a ship.
-
-### Items with no CMA CGM operator
-
-Send the CMA CGM ship page or the Equasis history for any that are still in the fleet. The two 1980 ships (Jasmin and Potomac) have no CMA CGM page (404).
-
-| Ship | IMO | Built | Equasis flag |
-|---|---|---|---|
-| [CMA CGM AMERICA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9295971/cma-cgm-america) | [9295971](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9295971) | 2006 | Malta |
-| [CMA CGM ALASKA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9469572/cma-cgm-alaska) | [9469572](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9469572) | 2011 | Malta |
-| [CMA CGM ANDALUCIA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9331206/cma-cgm-andalucia) | [9331206](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9331206) | 2007 | Portugal |
-| [CMA CGM AQABA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334820/cma-cgm-aqaba) | [9334820](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9334820) | 2007 | Malta |
-| [CMA CGM AIDA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9450349/cma-cgm-aida) | [9450349](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9450349) | 2009 | Portugal |
-| [CMA CGM BEIRA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9302956/cma-cgm-beira) | [9302956](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9302956) | 2006 | Malta |
-| [CMA CGM EAST](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9396622/cma-cgm-east) | [9396622](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9396622) | 2008 | Bahamas |
-| [CMA CGM DON PASCUALE](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9318101/cma-cgm-don-pascuale) | [9318101](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9318101) | 2007 | Malta |
-| [CMA CGM HOMERE](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9362322/cma-cgm-homere) | [9362322](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9362322) | 2007 | Indonesia |
-| CMA CGM JASMIN | [7819371](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7819371) | 1980 | Liberia |
-| [CMA CGM JANE](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9780665/cma-cgm-jane) | [9780665](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9780665) | 2017 | United Kingdom |
-| [CMA CGM MEKONG](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9718105/cma-cgm-mekong) | [9718105](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9718105) | 2015 | Malta |
-| [CMA CGM OKAPI](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9189160/cma-cgm-okapi) | [9189160](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9189160) | 2000 | Bahamas |
-| CMA CGM POTOMAC | [7809869](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7809869) | 1980 | United Kingdom |
-| [CMA CGM RIMBAUD](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9635640/cma-cgm-rimbaud) | [9635640](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9635640) | 2013 | Malta |
-| [CMA CGM SAMBHAR](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9295969/cma-cgm-sambhar) | [9295969](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9295969) | 2006 | Malta |
-| [CMA CGM ZANZIBAR](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9367827/cma-cgm-zanzibar) | [9367827](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9367827) | 2009 | Malta |
-| [CMA CGM WEST](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9396610/cma-cgm-west) | [9396610](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9396610) | 2008 | Bahamas |
-| [CMA CGM VIRGINIA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9351139/cma-cgm-virginia) | [9351139](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9351139) | 2008 | Malta |
+| Ship | IMO | Built | TEU | What is known |
+|---|---|---|---|---|
+| CMA CGM Lotus (newbuild) | [1093963](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1093963) | – | – | Newbuild with an item but no operator; keel laid 10 November 2026; CMA CGM page 404s |
+| [CMA CGM AMERICA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9295971/cma-cgm-america) | [9295971](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9295971) | 2006 | – | Equasis name, Malta flag; item has no operator |
+| [CMA CGM ALASKA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9469572/cma-cgm-alaska) | [9469572](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9469572) | 2011 | – | Equasis name, Malta flag; item has no operator |
+| [CMA CGM ANDALUCIA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9331206/cma-cgm-andalucia) | [9331206](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9331206) | 2007 | – | Equasis name, Portugal flag; item has no operator |
+| [CMA CGM AQABA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334820/cma-cgm-aqaba) | [9334820](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9334820) | 2007 | – | Equasis name, Malta flag; item has no operator |
+| [CMA CGM AIDA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9450349/cma-cgm-aida) | [9450349](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9450349) | 2009 | – | Equasis name, Portugal flag; item has no operator |
+| [CMA CGM BEIRA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9302956/cma-cgm-beira) | [9302956](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9302956) | 2006 | – | Equasis name, Malta flag; item has no operator |
+| [CMA CGM EAST](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9396622/cma-cgm-east) | [9396622](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9396622) | 2008 | – | Equasis name, Bahamas flag; item has no operator |
+| [CMA CGM DON PASCUALE](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9318101/cma-cgm-don-pascuale) | [9318101](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9318101) | 2007 | – | Equasis name, Malta flag; item has no operator |
+| [CMA CGM HOMERE](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9362322/cma-cgm-homere) | [9362322](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9362322) | 2007 | – | Equasis name, Indonesia flag; item has no operator |
+| CMA CGM JASMIN | [7819371](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7819371) | 1980 | – | Equasis name, Liberia flag; item has no operator; CMA CGM page 404s |
+| [CMA CGM JANE](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9780665/cma-cgm-jane) | [9780665](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9780665) | 2017 | – | Equasis name, United Kingdom flag; item has no operator |
+| [CMA CGM MEKONG](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9718105/cma-cgm-mekong) | [9718105](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9718105) | 2015 | – | Equasis name, Malta flag; item has no operator |
+| [CMA CGM OKAPI](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9189160/cma-cgm-okapi) | [9189160](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9189160) | 2000 | – | Equasis name, Bahamas flag; item has no operator |
+| CMA CGM POTOMAC | [7809869](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7809869) | 1980 | – | Equasis name, United Kingdom flag; item has no operator; CMA CGM page 404s |
+| [CMA CGM RIMBAUD](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9635640/cma-cgm-rimbaud) | [9635640](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9635640) | 2013 | – | Equasis name, Malta flag; item has no operator |
+| [CMA CGM SAMBHAR](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9295969/cma-cgm-sambhar) | [9295969](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9295969) | 2006 | – | Equasis name, Malta flag; item has no operator |
+| [CMA CGM ZANZIBAR](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9367827/cma-cgm-zanzibar) | [9367827](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9367827) | 2009 | – | Equasis name, Malta flag; item has no operator |
+| [CMA CGM WEST](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9396610/cma-cgm-west) | [9396610](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9396610) | 2008 | – | Equasis name, Bahamas flag; item has no operator |
+| [CMA CGM VIRGINIA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9351139/cma-cgm-virginia) | [9351139](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9351139) | 2008 | – | Equasis name, Malta flag; item has no operator |
+| APL SCOTLAND | – | 2001 | 5,780 | On the fleet list; not found on Wikidata by name |
+| APL JEDDAH | – | 2001 | 2,478 | On the fleet list; not found on Wikidata by name |
+| XUAN TENG JI YUN | – | – | 1,318 | On the fleet list |
+| LAN HAI CHANG AN | – | – | 2,206 | On the fleet list |
+| HUA CHUANG 66 | – | – | 1,759 | On the fleet list |
+| LAKE ROTORUA | – | – | 0 | On the fleet list |
+| HE RUN XIANG MAO | – | – | 1,510 | On the fleet list |
+| DE XIN SHANG HAI | – | – | 2,076 | On the fleet list |
+| HG SKYLINE | – | – | 3,316 | On the fleet list |
+| SEATRADE NEDERLAND | – | – | 1,781 | On the fleet list |
+| SEATRADE BELGIE | – | – | 1,781 | On the fleet list |
+| CHANG SHUN TAI ZHOU | – | – | 4,810 | On the fleet list |
+| ZHUO YUE YUAN YANG | – | – | 2,206 | On the fleet list |
+| ARISTOFANIS | – | – | 1,800 | On the fleet list |
+| HUI ZHOU JIN HAI | – | – | 2,206 | On the fleet list |
+| XIN YONG CHANG 28 | – | – | 4,626 | On the fleet list |
+| SIMPLY THE BEST | – | – | 1,928 | On the fleet list |
+| JIN YU FU TONG | – | – | 2,340 | On the fleet list |
+| ZHU CHENG 01 | – | – | 2,206 | On the fleet list |
+| DING XIANG FU XING | – | – | 4,222 | On the fleet list |
+| ZHONG KUAN OCEANGOING | – | – | 2,206 | On the fleet list |
+| HONG RUN YANG ZHOU | – | – | 2,206 | On the fleet list |
+| HUA DA 618 | – | – | 3,316 | On the fleet list |
+| HUA YUAN FU JIAN | – | – | 3,316 | On the fleet list |
+| MIDAS | – | 1990 | 120 | On the fleet list |
+| BLPL TRUST | – | 1996 | 1,512 | On the fleet list |
+| JAGUAR | – | 1996 | 1,122 | On the fleet list |
+| ISEACO FORTUNE | – | 1997 | 1,367 | On the fleet list |
+| BELITAKI | – | 1998 | 1,684 | On the fleet list |
+| WANEN | – | 2000 | 1,738 | On the fleet list |
+| TB TAIYUAN | – | – | 3,921 | On the fleet list |
+| HUA XIANG 936 | – | – | 1,675 | On the fleet list |
+| SHUN LONG | – | 1998 | 1,725 | On the fleet list |
+| ELREEDY STAR | – | 1998 | 1,300 | On the fleet list |
+| KINGSTON TRADER | – | 1997 | 864 | On the fleet list |
+| NICOLA | – | 1999 | 847 | On the fleet list |
+| LUCKY BLESSING | – | 1998 | 1,510 | On the fleet list |
+| BANGKOK | – | 1999 | 1,620 | On the fleet list |
+| PAULINE RUSS | – | – | 303 | On the fleet list |
+| SEA OF LUCK | – | 2000 | 1,644 | On the fleet list |
+| MAIRA | – | – | 2,506 | On the fleet list |
+| NIKOLAS | – | 2000 | 2,506 | On the fleet list |
+| LION | – | 2000 | 1,716 | On the fleet list |
+| WADI ALRAYAN | – | 2000 | 3,013 | On the fleet list |
+| DIMITRIS C | – | 2001 | 3,430 | On the fleet list |
+| CACHALOT | – | – | 1,216 | On the fleet list |
+| TONSBERG | – | 2000 | 6,077 | On the fleet list |
+| LODUR | – | 2003 | 3,091 | On the fleet list |
+| KUO CHANG | – | 1998 | 1,295 | On the fleet list |
+| FLORA DELMAS | – | 2002 | 1,641 | On the fleet list |
 
 Another 44 ships on the list are due in 2027 or 2028 and have no item.
 
