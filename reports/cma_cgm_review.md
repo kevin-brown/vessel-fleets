@@ -18,7 +18,7 @@ Ships lacking only TEU or deadweight are listed in `cma_pages.md`.
 
 Search by IMO number. A linked name is a CMA CGM page not read yet.
 
-### Register not recorded (40)
+### Others (Equasis or GISIS by IMO number) (40)
 
 | Ship | IMO | Missing |
 |---|---|---|
