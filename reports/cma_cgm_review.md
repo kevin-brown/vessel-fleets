@@ -122,3 +122,15 @@ No delivered ship is still waiting to be added: the ones found so far are on Wik
 Another 44 ships on the list are due in 2027 or 2028 and have no item.
 
 The fleet is about 700 ships. Chartered ships that do not carry a CMA CGM name are not covered here.
+
+## VesselFinder MMSI lookups, 28 December 2026
+
+All 52 CMA CGM ships without an MMSI on Wikidata were checked on VesselFinder at one ship every 10 seconds. The MMSI and the other facts in the batch take the last AIS position date as their point in time and reference date.
+
+- MMSI added for {mm} ships. CMA CGM Ding Xiang Fu Xing (IMO 1155462) is held back: MMSI 413085000 is already on Q117037085 (Peng Wei, IMO 8806890).
+- Call signs, gross tonnage, flags and build years that already match Wikidata gained the VesselFinder page as an extra reference. Build years were added only for ships with none.
+- Not changed, for a decision:
+  - CMA CGM Luxembourg (IMO 1028061): VesselFinder shows France and call sign FPDL; Wikidata shows Malta and 9HA6687. The last AIS position is 6 October 2026, the oldest on the list.
+  - CMA CGM Andromaque (IMO 1021116): gross tonnage 155,613 on VesselFinder, 155,503 on Wikidata.
+  - Ding Xiang Fu Xing (IMO 1155462): build year 2027 on VesselFinder, so it is not yet delivered. Gross tonnage 45,700 against 45,694.
+  - Renamed on VesselFinder: Sofrana Tourville (IMO 9404613) now CNC Pilipinas; Amoliani (IMO 9635640) now CMA CGM Rimbaud; NileDutch Orca (IMO 9674517) now APL Danube; Sabre Trader (IMO 9817884) now CNC Venus.
