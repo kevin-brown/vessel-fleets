@@ -2123,3 +2123,98 @@ LAST|Len|"Yizheng Kangping Shipyard"
 LAST|Den|"shipyard in China"
 LAST|P31|Q190928|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=24V0484"|S1476|en:"CCS ship registration details: ZHUO YUE YUAN YANG (IMO 1121667), class number 24V0484"|S813|+2026-12-28T00:00:00Z/11|!S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=24C0858"|S1476|en:"CCS ship registration details: HONG RUN YANG ZHOU (IMO 1158658), class number 24C0858"|S813|+2026-12-28T00:00:00Z/11
 LAST|P17|Q148|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=24V0484"|S1476|en:"CCS ship registration details: ZHUO YUE YUAN YANG (IMO 1121667), class number 24V0484"|S813|+2026-12-28T00:00:00Z/11
+Q104035392|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9718105/cma-cgm-mekong"|S1476|en:"CMA CGM Group fleet: CMA CGM MEKONG"|S813|+2026-12-28T00:00:00Z/11
+Q104035392|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9718105/cma-cgm-mekong"|S1476|en:"CMA CGM Group fleet: CMA CGM MEKONG"|S813|+2026-12-28T00:00:00Z/11
+Q104035392|P176|Q483231|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9718105/cma-cgm-mekong"|S1476|en:"CMA CGM Group fleet: CMA CGM MEKONG"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q104035392$E8FFC52F-610F-44F6-868C-B8ABBAF21283
+Q104035392|P2317|"9HA5698"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9718105/cma-cgm-mekong"|S1476|en:"CMA CGM Group fleet: CMA CGM MEKONG"|S813|+2026-12-28T00:00:00Z/11
+Q104035392|P2052|22U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9718105/cma-cgm-mekong"|S1476|en:"CMA CGM Group fleet: CMA CGM MEKONG"|S813|+2026-12-28T00:00:00Z/11
+Q104035392|P4519|111040U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9718105/cma-cgm-mekong"|S1476|en:"CMA CGM Group fleet: CMA CGM MEKONG"|S813|+2026-12-28T00:00:00Z/11
+Q104035392|P2262|14.5U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9718105/cma-cgm-mekong"|S1476|en:"CMA CGM Group fleet: CMA CGM MEKONG"|S813|+2026-12-28T00:00:00Z/11
+Q104035392|P2043|299.9U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9718105/cma-cgm-mekong"|S1476|en:"CMA CGM Group fleet: CMA CGM MEKONG"|S813|+2026-12-28T00:00:00Z/11
+Q104035392|P2261|48.2U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9718105/cma-cgm-mekong"|S1476|en:"CMA CGM Group fleet: CMA CGM MEKONG"|S813|+2026-12-28T00:00:00Z/11
+Q104035392|P1093|94730|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9718105/cma-cgm-mekong"|S1476|en:"CMA CGM Group fleet: CMA CGM MEKONG"|S813|+2026-12-28T00:00:00Z/11
+Q104035392|P2790|48730|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9718105/cma-cgm-mekong"|S1476|en:"CMA CGM Group fleet: CMA CGM MEKONG"|S813|+2026-12-28T00:00:00Z/11
+Q104035392|P3437|Q187956|P2234|9971U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9718105/cma-cgm-mekong"|S1476|en:"CMA CGM Group fleet: CMA CGM MEKONG"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q104035392$262CD579-5771-4909-9615-0E4858673344
+Q104035392|P729|+2015-07-10T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9718105/cma-cgm-mekong"|S1476|en:"CMA CGM Group fleet: CMA CGM MEKONG"|S813|+2026-12-28T00:00:00Z/11
+Q104035392|P1448|en:"CMA CGM Mekong"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9718105/cma-cgm-mekong"|S1476|en:"CMA CGM Group fleet: CMA CGM MEKONG"|S813|+2026-12-28T00:00:00Z/11
+Q52377260|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9351139/cma-cgm-virginia"|S1476|en:"CMA CGM Group fleet: CMA CGM VIRGINIA"|S813|+2026-12-28T00:00:00Z/11
+Q52377260|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9351139/cma-cgm-virginia"|S1476|en:"CMA CGM Group fleet: CMA CGM VIRGINIA"|S813|+2026-12-28T00:00:00Z/11
+Q52377260|P176|Q483231|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9351139/cma-cgm-virginia"|S1476|en:"CMA CGM Group fleet: CMA CGM VIRGINIA"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q52377260$365E4B6C-4752-4BD0-8A83-AF8928AE73FA
+Q52377260|P2317|"9HA4990"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9351139/cma-cgm-virginia"|S1476|en:"CMA CGM Group fleet: CMA CGM VIRGINIA"|S813|+2026-12-28T00:00:00Z/11
+Q52377260|P2052|21.5U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9351139/cma-cgm-virginia"|S1476|en:"CMA CGM Group fleet: CMA CGM VIRGINIA"|S813|+2026-12-28T00:00:00Z/11
+Q52377260|P4519|65932U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9351139/cma-cgm-virginia"|S1476|en:"CMA CGM Group fleet: CMA CGM VIRGINIA"|S813|+2026-12-28T00:00:00Z/11
+Q52377260|P2262|13.5U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9351139/cma-cgm-virginia"|S1476|en:"CMA CGM Group fleet: CMA CGM VIRGINIA"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q52377260$F3282E06-367B-49CF-96C9-DE70DE55F8B0
+Q52377260|P2043|294.11U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9351139/cma-cgm-virginia"|S1476|en:"CMA CGM Group fleet: CMA CGM VIRGINIA"|S813|+2026-12-28T00:00:00Z/11
+Q52377260|P2261|32.2U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9351139/cma-cgm-virginia"|S1476|en:"CMA CGM Group fleet: CMA CGM VIRGINIA"|S813|+2026-12-28T00:00:00Z/11
+Q52377260|P1093|54309|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9351139/cma-cgm-virginia"|S1476|en:"CMA CGM Group fleet: CMA CGM VIRGINIA"|S813|+2026-12-28T00:00:00Z/11
+Q52377260|P2790|34011|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9351139/cma-cgm-virginia"|S1476|en:"CMA CGM Group fleet: CMA CGM VIRGINIA"|S813|+2026-12-28T00:00:00Z/11
+Q52377260|P3437|Q187956|P2234|5095U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9351139/cma-cgm-virginia"|S1476|en:"CMA CGM Group fleet: CMA CGM VIRGINIA"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q52377260$645DC4CA-C619-4CCD-8E2A-44110C8D3285
+Q52377260|P729|+2008-08-22T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9351139/cma-cgm-virginia"|S1476|en:"CMA CGM Group fleet: CMA CGM VIRGINIA"|S813|+2026-12-28T00:00:00Z/11
+Q52377260|P1448|en:"CMA CGM Virginia"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9351139/cma-cgm-virginia"|S1476|en:"CMA CGM Group fleet: CMA CGM VIRGINIA"|S813|+2026-12-28T00:00:00Z/11
+Q83646186|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9396610/cma-cgm-west"|S1476|en:"CMA CGM Group fleet: CMA CGM WEST"|S813|+2026-12-28T00:00:00Z/11
+Q83646186|P8047|Q778|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9396610/cma-cgm-west"|S1476|en:"CMA CGM Group fleet: CMA CGM WEST"|S813|+2026-12-28T00:00:00Z/11
+Q83646186|P176|Q115162051|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9396610/cma-cgm-west"|S1476|en:"CMA CGM Group fleet: CMA CGM WEST"|S813|+2026-12-28T00:00:00Z/11
+Q83646186|P2317|"C6IT7"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9396610/cma-cgm-west"|S1476|en:"CMA CGM Group fleet: CMA CGM WEST"|S813|+2026-12-28T00:00:00Z/11
+Q83646186|P2052|18.8U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9396610/cma-cgm-west"|S1476|en:"CMA CGM Group fleet: CMA CGM WEST"|S813|+2026-12-28T00:00:00Z/11
+Q83646186|P4519|17248U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9396610/cma-cgm-west"|S1476|en:"CMA CGM Group fleet: CMA CGM WEST"|S813|+2026-12-28T00:00:00Z/11
+Q83646186|P2262|9.5U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9396610/cma-cgm-west"|S1476|en:"CMA CGM Group fleet: CMA CGM WEST"|S813|+2026-12-28T00:00:00Z/11
+Q83646186|P2043|161.3U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9396610/cma-cgm-west"|S1476|en:"CMA CGM Group fleet: CMA CGM WEST"|S813|+2026-12-28T00:00:00Z/11
+Q83646186|P2261|25U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9396610/cma-cgm-west"|S1476|en:"CMA CGM Group fleet: CMA CGM WEST"|S813|+2026-12-28T00:00:00Z/11
+Q83646186|P1093|16162|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9396610/cma-cgm-west"|S1476|en:"CMA CGM Group fleet: CMA CGM WEST"|S813|+2026-12-28T00:00:00Z/11
+Q83646186|P2790|6128|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9396610/cma-cgm-west"|S1476|en:"CMA CGM Group fleet: CMA CGM WEST"|S813|+2026-12-28T00:00:00Z/11
+Q83646186|P3437|Q187956|P2234|1338U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9396610/cma-cgm-west"|S1476|en:"CMA CGM Group fleet: CMA CGM WEST"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q83646186$3E8D0310-F6C7-440E-8552-8832BA793895
+Q83646186|P729|+2008-05-26T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9396610/cma-cgm-west"|S1476|en:"CMA CGM Group fleet: CMA CGM WEST"|S813|+2026-12-28T00:00:00Z/11
+Q83646186|P1448|en:"CMA CGM West"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9396610/cma-cgm-west"|S1476|en:"CMA CGM Group fleet: CMA CGM WEST"|S813|+2026-12-28T00:00:00Z/11
+Q83646186|Len|"CMA CGM West"
+Q83646186|Aen|"Atlantic West"
+Q83646186|Lhi|"CMA CGM वेस्ट"
+Q83646186|Ahi|"अटलांटिक वेस्ट"
+Q114987966|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208875/wadi-alrayan"|S1476|en:"CMA CGM Group fleet: WADI ALRAYAN"|S813|+2026-12-28T00:00:00Z/11
+Q114987966|P8047|Q79|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208875/wadi-alrayan"|S1476|en:"CMA CGM Group fleet: WADI ALRAYAN"|S813|+2026-12-28T00:00:00Z/11
+Q114987966|P176|Q497860|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208875/wadi-alrayan"|S1476|en:"CMA CGM Group fleet: WADI ALRAYAN"|S813|+2026-12-28T00:00:00Z/11
+Q114987966|P2317|"SSCC"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208875/wadi-alrayan"|S1476|en:"CMA CGM Group fleet: WADI ALRAYAN"|S813|+2026-12-28T00:00:00Z/11
+Q114987966|P2052|16U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208875/wadi-alrayan"|S1476|en:"CMA CGM Group fleet: WADI ALRAYAN"|S813|+2026-12-28T00:00:00Z/11
+Q114987966|P4519|40302U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208875/wadi-alrayan"|S1476|en:"CMA CGM Group fleet: WADI ALRAYAN"|S813|+2026-12-28T00:00:00Z/11
+Q114987966|P2262|12U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208875/wadi-alrayan"|S1476|en:"CMA CGM Group fleet: WADI ALRAYAN"|S813|+2026-12-28T00:00:00Z/11
+Q114987966|P2043|215U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208875/wadi-alrayan"|S1476|en:"CMA CGM Group fleet: WADI ALRAYAN"|S813|+2026-12-28T00:00:00Z/11
+Q114987966|P2261|32.2U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208875/wadi-alrayan"|S1476|en:"CMA CGM Group fleet: WADI ALRAYAN"|S813|+2026-12-28T00:00:00Z/11
+Q114987966|P1093|34749.51|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208875/wadi-alrayan"|S1476|en:"CMA CGM Group fleet: WADI ALRAYAN"|S813|+2026-12-28T00:00:00Z/11
+Q114987966|P2790|18712.7|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208875/wadi-alrayan"|S1476|en:"CMA CGM Group fleet: WADI ALRAYAN"|S813|+2026-12-28T00:00:00Z/11
+Q114987966|P3437|Q187956|P2234|3013U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208875/wadi-alrayan"|S1476|en:"CMA CGM Group fleet: WADI ALRAYAN"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q114987966$EEDDE75B-AD3A-4A3F-9E8A-FB9429506947
+Q114987966|P729|+2002-06-23T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208875/wadi-alrayan"|S1476|en:"CMA CGM Group fleet: WADI ALRAYAN"|S813|+2026-12-28T00:00:00Z/11
+Q114987966|P1448|en:"Wadi Alrayan"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208875/wadi-alrayan"|S1476|en:"CMA CGM Group fleet: WADI ALRAYAN"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q84727906$40168A6A-1D1E-456B-A88E-36DF3ED6D85C
+CREATE
+LAST|Len|"Hui Zhou Jin Hai"
+LAST|Lmul|"Hui Zhou Jin Hai"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=24Q0548"|S1476|en:"CCS ship registration details: HUI ZHOU JIN HAI (IMO 1138658), class number 24Q0548"|S813|+2026-12-28T00:00:00Z/11|!S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1138658/hui-zhou-jin-hai"|S1476|en:"CMA CGM Group fleet: HUI ZHOU JIN HAI"|S813|+2026-12-28T00:00:00Z/11
+LAST|P458|"1138658"|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=24Q0548"|S1476|en:"CCS ship registration details: HUI ZHOU JIN HAI (IMO 1138658), class number 24Q0548"|S813|+2026-12-28T00:00:00Z/11|!S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1138658/hui-zhou-jin-hai"|S1476|en:"CMA CGM Group fleet: HUI ZHOU JIN HAI"|S813|+2026-12-28T00:00:00Z/11
+LAST|P1448|en:"Hui Zhou Jin Hai"|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=24Q0548"|S1476|en:"CCS ship registration details: HUI ZHOU JIN HAI (IMO 1138658), class number 24Q0548"|S813|+2026-12-28T00:00:00Z/11|!S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1138658/hui-zhou-jin-hai"|S1476|en:"CMA CGM Group fleet: HUI ZHOU JIN HAI"|S813|+2026-12-28T00:00:00Z/11
+LAST|P137|Q143172355|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1138658/hui-zhou-jin-hai"|S1476|en:"CMA CGM Group fleet: HUI ZHOU JIN HAI"|S813|+2026-12-28T00:00:00Z/11
+LAST|P8047|Q148|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1138658/hui-zhou-jin-hai"|S1476|en:"CMA CGM Group fleet: HUI ZHOU JIN HAI"|S813|+2026-12-28T00:00:00Z/11|!S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=24Q0548"|S1476|en:"CCS ship registration details: HUI ZHOU JIN HAI (IMO 1138658), class number 24Q0548"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2317|"BQMZ9"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1138658/hui-zhou-jin-hai"|S1476|en:"CMA CGM Group fleet: HUI ZHOU JIN HAI"|S813|+2026-12-28T00:00:00Z/11|!S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=24Q0548"|S1476|en:"CCS ship registration details: HUI ZHOU JIN HAI (IMO 1138658), class number 24Q0548"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2052|14U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1138658/hui-zhou-jin-hai"|S1476|en:"CMA CGM Group fleet: HUI ZHOU JIN HAI"|S813|+2026-12-28T00:00:00Z/11
+LAST|P4519|37500U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1138658/hui-zhou-jin-hai"|S1476|en:"CMA CGM Group fleet: HUI ZHOU JIN HAI"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2262|10.4U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1138658/hui-zhou-jin-hai"|S1476|en:"CMA CGM Group fleet: HUI ZHOU JIN HAI"|S813|+2026-12-28T00:00:00Z/11|!S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=24Q0548"|S1476|en:"CCS ship registration details: HUI ZHOU JIN HAI (IMO 1138658), class number 24Q0548"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2043|184.8U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1138658/hui-zhou-jin-hai"|S1476|en:"CMA CGM Group fleet: HUI ZHOU JIN HAI"|S813|+2026-12-28T00:00:00Z/11|!S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=24Q0548"|S1476|en:"CCS ship registration details: HUI ZHOU JIN HAI (IMO 1138658), class number 24Q0548"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2261|30.5U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1138658/hui-zhou-jin-hai"|S1476|en:"CMA CGM Group fleet: HUI ZHOU JIN HAI"|S813|+2026-12-28T00:00:00Z/11|!S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=24Q0548"|S1476|en:"CCS ship registration details: HUI ZHOU JIN HAI (IMO 1138658), class number 24Q0548"|S813|+2026-12-28T00:00:00Z/11
+LAST|P1093|23989|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1138658/hui-zhou-jin-hai"|S1476|en:"CMA CGM Group fleet: HUI ZHOU JIN HAI"|S813|+2026-12-28T00:00:00Z/11|!S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=24Q0548"|S1476|en:"CCS ship registration details: HUI ZHOU JIN HAI (IMO 1138658), class number 24Q0548"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2790|12878|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1138658/hui-zhou-jin-hai"|S1476|en:"CMA CGM Group fleet: HUI ZHOU JIN HAI"|S813|+2026-12-28T00:00:00Z/11|!S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=24Q0548"|S1476|en:"CCS ship registration details: HUI ZHOU JIN HAI (IMO 1138658), class number 24Q0548"|S813|+2026-12-28T00:00:00Z/11
+LAST|P3437|Q187956|P2234|2206U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1138658/hui-zhou-jin-hai"|S1476|en:"CMA CGM Group fleet: HUI ZHOU JIN HAI"|S813|+2026-12-28T00:00:00Z/11
+LAST|P532|Q7231299|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=24Q0548"|S1476|en:"CCS ship registration details: HUI ZHOU JIN HAI (IMO 1138658), class number 24Q0548"|S813|+2026-12-28T00:00:00Z/11
+LAST|P4519|37324.4U191118|P1013|Q1332978|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=24Q0548"|S1476|en:"CCS ship registration details: HUI ZHOU JIN HAI (IMO 1138658), class number 24Q0548"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2052|13.5U128822|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=24Q0548"|S1476|en:"CCS ship registration details: HUI ZHOU JIN HAI (IMO 1138658), class number 24Q0548"|S813|+2026-12-28T00:00:00Z/11
+LAST|P571|+2026-07-10T00:00:00Z/11|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=24Q0548"|S1476|en:"CCS ship registration details: HUI ZHOU JIN HAI (IMO 1138658), class number 24Q0548"|S813|+2026-12-28T00:00:00Z/11
+CREATE
+LAST|Len|"Yangzhou Guoyu Shipbuilding"
+LAST|Den|"shipyard in China"
+LAST|P31|Q190928|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=24F0861"|S1476|en:"CCS ship registration details: CHANG SHUN TAI ZHOU (IMO 1116088), class number 24F0861"|S813|+2026-12-28T00:00:00Z/11|!S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1138658/hui-zhou-jin-hai"|S1476|en:"CMA CGM Group fleet: HUI ZHOU JIN HAI"|S813|+2026-12-28T00:00:00Z/11
+LAST|P17|Q148|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=24F0861"|S1476|en:"CCS ship registration details: CHANG SHUN TAI ZHOU (IMO 1116088), class number 24F0861"|S813|+2026-12-28T00:00:00Z/11
