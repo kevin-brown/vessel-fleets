@@ -134,3 +134,18 @@ All 52 CMA CGM ships without an MMSI on Wikidata were checked on VesselFinder at
   - CMA CGM Andromaque (IMO 1021116): gross tonnage 155,613 on VesselFinder, 155,503 on Wikidata.
   - Ding Xiang Fu Xing (IMO 1155462): build year 2027 on VesselFinder, so it is not yet delivered. Gross tonnage 45,700 against 45,694.
   - Renamed on VesselFinder: Sofrana Tourville (IMO 9404613) now CNC Pilipinas; Amoliani (IMO 9635640) now CMA CGM Rimbaud; NileDutch Orca (IMO 9674517) now APL Danube; Sabre Trader (IMO 9817884) now CNC Venus.
+
+### Needs verification
+
+Facts where VesselFinder disagrees with Wikidata, or a ship needs its status checked. Each row links to the VesselFinder page.
+
+| Ship | IMO | Item | Wikidata | VesselFinder | Action | Link |
+|---|---|---|---|---|---|---|
+| CMA CGM Luxembourg | 1028061 | Q143121601 | Flag Malta; call sign 9HA6687 | Flag France; call sign FPDL; last AIS 6 Oct 2026 | Verify flag and call sign; the page is three months old | [page](https://www.vesselfinder.com/vessels/details/1028061) |
+| CMA CGM Andromaque | 1021116 | Q143121594 | Gross tonnage 155,503 | Gross tonnage 155,613 | Verify gross tonnage against the class register or Equasis | [page](https://www.vesselfinder.com/vessels/details/1021116) |
+| Ding Xiang Fu Xing | 1155462 | Q143223552 | Gross tonnage 45,694; no build year | Gross tonnage 45,700; build year 2027 (not yet delivered) | Verify delivery status and gross tonnage; MMSI shared with Peng Wei | [page](https://www.vesselfinder.com/vessels/details/1155462) |
+| Sofrana Tourville | 9404613 | Q85982408 | Name CNC Pilipinas | Name CNC PILIPINAS | Name matches the Wikidata label; confirm the former name Sofrana Tourville | [page](https://www.vesselfinder.com/vessels/details/9404613) |
+| Amoliani | 9635640 | Q83652564 | Name Amoliani | Name CMA CGM RIMBAUD | Verify the rename and its date | [page](https://www.vesselfinder.com/vessels/details/9635640) |
+| NileDutch Orca | 9674517 | Q101921189 | Name NileDutch Orca | Name APL DANUBE | Verify the rename and its date | [page](https://www.vesselfinder.com/vessels/details/9674517) |
+| Sabre Trader | 9817884 | Q84259689 | Name Sabre Trader | Name CNC VENUS | Verify the rename and its date | [page](https://www.vesselfinder.com/vessels/details/9817884) |
+| Peng Wei (MMSI holder) | 8806890 | Q117037085 | MMSI 413085000, no end date | No AIS signal, no MMSI, flag Unknown | Verify whether the ship is still in service and whether its MMSI has ended | [page](https://www.vesselfinder.com/vessels/details/8806890) |
