@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 76
+- **No end date:** 75
 - **A date but no source:** 2
 
 Current as of 28 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -27,11 +27,10 @@ Current as of 28 December 2026. It assumes the lines already in the other QuickS
 | HMS Investigator | [Q5632884](https://www.wikidata.org/wiki/Q5632884) | 1823 survey vessel | [article](https://en.wikipedia.org/wiki/HMS_Investigator_%281823%29) |  |
 | HMS Ranger | [Q131401338](https://www.wikidata.org/wiki/Q131401338) | 1840 Alert-class brig-sloop |  |  |
 
-### 1860 to 1913 (35)
+### 1860 to 1913 (34)
 
 | Ship | Item | Description | Wikipedia | Three Decks |
 |---|---|---|---|---|
-| Orotava | [Q131304258](https://www.wikidata.org/wiki/Q131304258) | 1889 steamship converted to armed merchantman |  |  |
 | HMS Enterprise | [Q131302919](https://www.wikidata.org/wiki/Q131302919) | 1890 survey vessel |  |  |
 | RMS Empress of Japan | [Q2124391](https://www.wikidata.org/wiki/Q2124391) | 1890 ocean liner | [article](https://en.wikipedia.org/wiki/RMS_Empress_of_Japan_%281890%29) |  |
 | Parramatta | [Q131308261](https://www.wikidata.org/wiki/Q131308261) | 1891 naval trawler |  |  |
