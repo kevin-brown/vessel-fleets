@@ -420,9 +420,9 @@ Grouped by reason. Each ship is in the first group that fits. Only ships still i
 | Royal Navy names | 12 | 3 |
 | Built before 1900, with no leaving date on record | 221 | 248 |
 | Built 1900 to 1945, with no leaving date on record | 262 | 598 |
-| Built 1946 to 1991, with no leaving date on record | 40 | 29 |
+| Built 1946 to 1991, with no leaving date on record | 21 | 48 |
 
-Total still listed: **590**. Not listed: 236 current ships in the register, 37 others from 1992 on, and 413 with no date. Thirty-two more ships with pending fixes are listed in their own section at the end. Some of those are probably stale too.
+Total still listed: **571**. Not listed: 236 current ships in the register, 37 others from 1992 on, and 413 with no date. Fifty-one more ships with pending fixes are listed in their own section at the end. Some of those are probably stale too.
 
 ### 1. The register says it is gone (2)
 
@@ -1007,7 +1007,7 @@ Pending in: `next_danfs_quickstatements.txt` (36), `next_unmatched_more_quicksta
 - [USS Summit County](https://www.wikidata.org/wiki/Q7874453): 1945
 - [USS Sweetwater County](https://www.wikidata.org/wiki/Q108207913): 1945
 
-### 6. Built 1946 to 1991, with no leaving date on record (40)
+### 6. Built 1946 to 1991, with no leaving date on record (21)
 
 Weaker: not among the register's commissioned ships, and no leaving date found. The year is the earliest on record.
 
@@ -1015,44 +1015,25 @@ Pending in: `next_danfs_quickstatements.txt` (1), `next_unmatched_more_quickstat
 
 - [CCGS Labrador](https://www.wikidata.org/wiki/Q3334393): 1949
 - [ST Beaujolais](https://www.wikidata.org/wiki/Q7394907): 1954
-- [USS X-1](https://www.wikidata.org/wiki/Q289152): 1954
 - [Sicherungsboot 27m](https://www.wikidata.org/wiki/Q108800475): 1956
 - [SS Fredericksburg](https://www.wikidata.org/wiki/Q7393719): 1958
 - [SS Cape Jacob](https://www.wikidata.org/wiki/Q7393324): 1961
 - [SS Diamond State](https://www.wikidata.org/wiki/Q7393484): 1961
 - [SS Manhattan](https://www.wikidata.org/wiki/Q492522): 1961
 - [SS Green Mountain State](https://www.wikidata.org/wiki/Q7393769): 1963
-- [USS Naugatuck](https://www.wikidata.org/wiki/Q7872147): 1963
 - [Asherah](https://www.wikidata.org/wiki/Q4804864): 1964
 - [DSV Alvin](https://www.wikidata.org/wiki/Q449016): 1964
 - [SS Beaver State](https://www.wikidata.org/wiki/Q7393229): 1964
-- [USS Mascoutah](https://www.wikidata.org/wiki/Q7871585): 1964
-- [USS Menasha](https://www.wikidata.org/wiki/Q7871705): 1964
-- [SS Gem State](https://www.wikidata.org/wiki/Q7393736): 1965
 - [HNLMS Tijgerhaai](https://www.wikidata.org/wiki/Q5030451): 1966
 - [Kennedy](https://www.wikidata.org/wiki/Q7671785): 1967
 - [SS Cornhusker State](https://www.wikidata.org/wiki/Q7393434): 1967
-- [SS Flickertail State](https://www.wikidata.org/wiki/Q7393703): 1967
 - [SS Cape Gibson](https://www.wikidata.org/wiki/Q17063949): 1968
-- [SS Curtiss](https://www.wikidata.org/wiki/Q7393448): 1968
 - [SS Wilson](https://www.wikidata.org/wiki/Q7394560): 1968
-- [SS Wright](https://www.wikidata.org/wiki/Q7394569): 1968
-- [SS Algol](https://www.wikidata.org/wiki/Q7393140): 1971
-- [SS Cape May](https://www.wikidata.org/wiki/Q11708601): 1971
-- [SS Gopher State](https://www.wikidata.org/wiki/Q7393757): 1971
 - [BAP Río Chira](https://www.wikidata.org/wiki/Q4834630): 1972
 - [GSF Explorer](https://www.wikidata.org/wiki/Q1564035): 1972
-- [MV Cape Ducato](https://www.wikidata.org/wiki/Q6719343): 1972
-- [SS Antares](https://www.wikidata.org/wiki/Q7393168): 1972
-- [SS Capella](https://www.wikidata.org/wiki/Q7393328): 1972
-- [USS Wanamassa](https://www.wikidata.org/wiki/Q7875254): 1972
 - [Pisces V](https://www.wikidata.org/wiki/Q7198244): 1973
-- [SS Altair](https://www.wikidata.org/wiki/Q434007): 1973
-- [SS Bellatrix](https://www.wikidata.org/wiki/Q7393239): 1973
-- [USS Santaquin](https://www.wikidata.org/wiki/Q7873837): 1973
 - [Hughes Mining Barge](https://www.wikidata.org/wiki/Q1634687): 1974
 - [Shippingport](https://www.wikidata.org/wiki/Q7874109): 1977
-- [USS Hurricane](https://www.wikidata.org/wiki/Q7870312): 1991
 
 ## Ships with pending fixes
 
@@ -1090,4 +1071,23 @@ Ships that were in the reason groups above but now have a line in an unrun file.
 - [SS Cape Isabel](https://www.wikidata.org/wiki/Q7393322): 1975. The article gives the Maritime Administration as owner, and as acquiring the ship on 9 June 1986. The MARAD owner statement is added from that date, citing the article revision. The US Navy operator statement is replaced with an MSC statement with an unknown start. NavSource says the ship is one of MSC's Sealift Program Office roll-on/roll-off ships. Fix in `next_sourced_quickstatements.txt`.
 - [SS Cape Inscription](https://www.wikidata.org/wiki/Q7393319): 1974. NavSource says the Maritime Administration acquired the ship on 8 September 1987, and that it is laid up in the National Defense Reserve Fleet at Long Beach. It also says the ship is one of MSC's Sealift Program Office roll-on/roll-off ships. The MARAD owner statement is added from 8 September 1987, and the US Navy operator statement is replaced with an MSC statement with an unknown start. Fix in `next_sourced_quickstatements.txt`.
 - [MV Cory Chouest](https://www.wikidata.org/wiki/Q6719413): 1974. The article says the Navy leased the ship in 1989 as an ocean surveillance ship, and that it went off charter and was returned to its owners in October 2008. The US Navy statement is ended with a start of 1989 and an end of October 2008, citing the article revision. The owner is not changed, per the rule that the operator decides the list. Fix in `next_sourced_quickstatements.txt`.
+- [USS X-1](https://www.wikidata.org/wiki/Q289152): 1955. NavSource gives the Navy service from 7 October 1955 and the struck date of 16 February 1973. The US Navy statement is ended on 16 February 1973. Fix in `next_sourced_quickstatements.txt`.
+- [USS Hurricane](https://www.wikidata.org/wiki/Q7870312): 1993. NavSource and Wikipedia both give commissioning on 15 October 1993 and decommissioning on 20 March 2023. The US Navy statement is dated to those dates. Fix in `next_sourced_quickstatements.txt`.
+- [Mascoutah (YTB-772)](https://www.wikidata.org/wiki/Q7871585): 1964. NavSource gives service from 11 October 1964 and transfer to MARAD on 15 June 1986. The US Navy statement is dated to those dates. Fix in `next_sourced_quickstatements.txt`.
+- [Menasha (YTB-773)](https://www.wikidata.org/wiki/Q7871705): 1965. NavSource gives service from January 1965 and transfer to MARAD on 15 June 1986. The US Navy statement is dated to those dates. Fix in `next_sourced_quickstatements.txt`.
+- [Santaquin (YTB-824)](https://www.wikidata.org/wiki/Q7873837): 1973. NavSource and Wikipedia both give delivery and service from 30 September 1973, and NavSource says the tug is still active. The US Navy statement is dated from that day, with no end. Fix in `next_sourced_quickstatements.txt`.
+- [Wanamassa (YTB-820)](https://www.wikidata.org/wiki/Q7875254): 1973. NavSource gives delivery to the Navy on 28 July 1973, and says the tug is still active. The US Navy statement is dated from that day, with no end. Fix in `next_sourced_quickstatements.txt`.
+- [USS Naugatuck (YTM-753)](https://www.wikidata.org/wiki/Q7872147): 1963. Wikipedia gives naming and reclassification as Navy ship on 21 January 1963 and scrapping in 1974. No NavSource page for this hull was found, so the source is Wikipedia only. The US Navy statement is dated from 1963 with no end, and a scrapping event for 1974 is added. Fix in `next_sourced_quickstatements.txt`.
+- [MV Cape Ducato](https://www.wikidata.org/wiki/Q6719343): 1972. NavSource says it is one of MSC's 31 roll-on/roll-off ships and is laid up in the NDRF. Wikipedia gives MARAD acquisition on 18 November 1985. The US Navy statement is replaced with an MSC statement with an unknown start, and MARAD is added as owner from 1985. Fix in `next_sourced_quickstatements.txt`.
+- [SS Altair](https://www.wikidata.org/wiki/Q434007): 1973. NavSource and Wikipedia both say it was acquired by the Navy and assigned to MSC in 1982, and returned to MARAD custody on 1 October 2007. The US Navy statement is replaced with an MSC statement from 1982 to 2007. The dates differ slightly between sources (5 January vs 1 May 1982), so the year is used. Fix in `next_sourced_quickstatements.txt`.
+- [SS Antares](https://www.wikidata.org/wiki/Q7393168): 1972. NavSource and Wikipedia both give acquisition by the Navy on 16 April 1982, assignment to MSC, and return to MARAD custody on 1 October 2007. The US Navy statement is replaced with an MSC statement for that period. Fix in `next_sourced_quickstatements.txt`.
+- [SS Bellatrix](https://www.wikidata.org/wiki/Q7393239): 1973. NavSource gives acquisition in 1981 and Wikipedia gives October 1981. Both give return to MARAD custody on 1 October 2007. The US Navy statement is replaced with an MSC statement from October 1981 to 2007. Fix in `next_sourced_quickstatements.txt`.
+- [SS Capella](https://www.wikidata.org/wiki/Q7393328): 1972. Wikipedia gives acquisition on 16 April 1982. NavSource gives no acquisition date and gives return to MARAD custody on 1 October 2007. The US Navy statement is replaced with an MSC statement from 1982 to 2007. Fix in `next_sourced_quickstatements.txt`.
+- [SS Algol](https://www.wikidata.org/wiki/Q7393140): 1972. NavSource and Wikipedia both give acquisition by the Navy in October 1981 and return to MARAD custody on 1 October 2007. The US Navy statement is replaced with an MSC statement from October 1981 to 2007. The Wikipedia infobox gives MARAD from 1981, which the body does not support, so it is not used. Fix in `next_sourced_quickstatements.txt`.
+- [SS Cape May](https://www.wikidata.org/wiki/Q11708601): 1972. NavSource says MARAD acquired it on 25 July 1986 and assigned it to MSC's Ready Reserve Force. The US Navy statement is replaced with an MSC statement from that date, and MARAD is added as owner. Fix in `next_sourced_quickstatements.txt`.
+- [SS Gem State](https://www.wikidata.org/wiki/Q7393736): 1965. Wikipedia gives placement in service as ACS-2 with MSC on 7 May 1984. NavSource gives MARAD assignment to MSC's Ready Reserve Force, with no date. The US Navy statement is replaced with an MSC statement from 1984, with no end. Fix in `next_sourced_quickstatements.txt`.
+- [SS Flickertail State](https://www.wikidata.org/wiki/Q7393703): 1968. NavSource gives service with MSC from 6 February 1988 and Wikipedia gives 9 February 1988, so the year is used. The US Navy statement is replaced with an MSC statement from 1988, with no end. Fix in `next_sourced_quickstatements.txt`.
+- [SS Gopher State](https://www.wikidata.org/wiki/Q7393757): 1972. Wikipedia gives service with MSC from 12 October 1987. NavSource gives no date. The US Navy statement is replaced with an MSC statement from that date, with no end. Fix in `next_sourced_quickstatements.txt`.
+- [SS Curtiss](https://www.wikidata.org/wiki/Q7393448): 1968. NavSource and Wikipedia both give the rename to T-AVB-4 on 14 May 1986, and assignment to MSC's Sealift Program Office. The US Navy statement is replaced with an MSC statement from that date. Fix in `next_sourced_quickstatements.txt`.
+- [SS Wright](https://www.wikidata.org/wiki/Q7394569): 1968. NavSource and Wikipedia both give the rename to T-AVB-3 on 14 May 1986, and assignment to MSC's Sealift Program Office. The US Navy statement is replaced with an MSC statement from that date. Fix in `next_sourced_quickstatements.txt`.
 - [NOAAS Nancy Foster](https://www.wikidata.org/wiki/Q6954827): 1990. US Navy statement ends at the 2001 transfer, and a NOAA statement starts the same year. Fix in `next_nancy_foster_quickstatements.txt`.

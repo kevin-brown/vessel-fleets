@@ -54,3 +54,14 @@ Nothing here is a Wikidata line yet. Each row says what the article shows and wh
 - **No article**: 1 (Sicherungsboot 27m).
 
 Not done: no Wikidata lines written, and no source has been checked beyond these articles. Dates taken from Wikipedia need a citation of the article revision, and NavSource or a Navy page should back up each Navy date before it goes in a batch.
+
+## Update: the Act ships were checked and written
+
+NavSource was checked for each Act ship, and the current Wikidata statements were read (each has one unqualified US Navy statement). Lines for the 19 ships are in `next_sourced_quickstatements.txt` (lines added after the earlier 49). They are not run.
+
+- The Fast Sealift ships (Altair, Antares, Bellatrix, Capella, Algol) were Navy-owned and MSC-operated. Their US Navy statement is replaced with an MSC statement, ending 1 October 2007 when NavSource says they went back to MARAD custody. This is a decision: the operator is MSC, so the ships leave the Navy list.
+- Where the sources differ, the year is used: Altair (5 Jan vs 1 May 1982) and Flickertail State (6 vs 9 Feb 1988).
+- Naugatuck (YTM-753) has no NavSource page in the data file. The data file's NavSource entry for "Naugatuck" is a different, Civil War ship. The line relies on Wikipedia alone.
+- Cape Ducato, Cape May: a MARAD owner statement is added, following Cape Isabel.
+
+Still to check or decide (the Check rows above): not changed.
