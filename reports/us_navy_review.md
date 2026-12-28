@@ -14,15 +14,16 @@ Events (1,883), hull numbers (1,244), call signs (776), builders (219), and offi
 
 Military Sealift Command moves (128), departures (59) and Royal Navy names (27). Run and verified: every line is on Wikidata, with no doubled dates. References were not rechecked. The run file is deleted.
 
-- Guam (HST 1, Q7866557): the ended Navy statement is still preferred rank, so plain queries still return it. Rank left unchanged.
+- Guam (HST 1, Q7866557): the ended Navy statement is still preferred rank, so plain queries still return it. The next batch sets it back to normal.
 - 12 register references have a stray `&nbsp;&nbsp;` at the end of their title (Regulus, Denebola and ten tugs). Cosmetic.
 
 ## Not yet run
 
-This file is lint clean and has not been previewed against live items. Run it once.
+These files are lint clean and have not been previewed against live items. Run each once.
 
 | File | Lines | What |
 |---|---|---|
+| `next_quickstatements.txt` | 1 | Sets the ended Navy statement on Guam (HST 1) back to normal rank |
 | `next_event_conflicts_quickstatements.txt` | 40 | Events that would sit beside a differently dated one on Wikidata. Check before running |
 
 ## NavSource
