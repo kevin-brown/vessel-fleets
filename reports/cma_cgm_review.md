@@ -17,7 +17,7 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 
 | Source | Ships | Items |
 |---|---|---|
-| CMA CGM ship pages | 132 | 325 |
+| CMA CGM ship pages | 155 | 701 |
 | IMO GISIS | 21 | 33 |
 | Bureau Veritas | 1 | 1 |
 
@@ -25,138 +25,161 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 
 | Ship | IMO | Could fill | Link |
 |---|---|---|---|
-| CMA CGM AIDA | 9450349 | operator, TEU, deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9450349/cma-cgm-aida) |
-| CMA CGM ALASKA | 9469572 | operator, TEU, deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9469572/cma-cgm-alaska) |
-| CMA CGM AMERICA | 9295971 | operator, TEU, deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9295971/cma-cgm-america) |
-| CMA CGM ANDALUCIA | 9331206 | operator, TEU, deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9331206/cma-cgm-andalucia) |
-| CMA CGM AQABA | 9334820 | operator, TEU, deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334820/cma-cgm-aqaba) |
-| CMA CGM BEIRA | 9302956 | operator, TEU, deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9302956/cma-cgm-beira) |
-| CMA CGM DON PASCUALE | 9318101 | operator, TEU, deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9318101/cma-cgm-don-pascuale) |
-| CMA CGM EAST | 9396622 | operator, TEU, deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9396622/cma-cgm-east) |
-| CMA CGM HOMERE | 9362322 | operator, TEU, deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9362322/cma-cgm-homere) |
-| CMA CGM JANE | 9780665 | operator, TEU, deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9780665/cma-cgm-jane) |
-| CMA CGM MEKONG | 9718105 | operator, TEU, deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9718105/cma-cgm-mekong) |
-| CMA CGM OKAPI | 9189160 | operator, TEU, deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9189160/cma-cgm-okapi) |
-| CMA CGM RIMBAUD | 9635640 | operator, TEU, deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9635640/cma-cgm-rimbaud) |
-| CMA CGM SAMBHAR | 9295969 | operator, TEU, deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9295969/cma-cgm-sambhar) |
-| CMA CGM VIRGINIA | 9351139 | operator, TEU, deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9351139/cma-cgm-virginia) |
-| CMA CGM WEST | 9396610 | operator, TEU, deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9396610/cma-cgm-west) |
-| CMA CGM ZANZIBAR | 9367827 | operator, TEU, deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9367827/cma-cgm-zanzibar) |
-| DE XIN SHANG HAI | 1061843 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1061843/de-xin-shang-hai) |
-| DING XIANG FU XING | 1155462 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1155462/ding-xiang-fu-xing) |
-| HE RUN XIANG MAO | 1054840 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1054840/he-run-xiang-mao) |
-| SEATRADE BELGIE | 1108471 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1108471/seatrade-belgie) |
-| SIMPLY THE BEST | 1146631 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1146631/simply-the-best) |
-| XUAN TENG JI YUN | 1023164 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1023164/xuan-teng-ji-yun) |
-| APL Oceania | 9436070 | beam, TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436070/apl-oceania) |
-| CMA CGM Agatha | 9763722 | TEU, deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9763722/cma-cgm-agatha) |
-| CMA CGM Alexandria | 9306483 | TEU, deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9306483/cma-cgm-alexandria) |
-| CMA CGM Aliaga | 9323039 | TEU, deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9323039/cma-cgm-aliaga) |
-| CMA CGM Ambarli | 9436422 | TEU, deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436422/cma-cgm-ambarli) |
-| CMA CGM Argentina | 9839909 | beam, TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839909/cma-cgm-argentina) |
-| CMA CGM Cleveland | 9526502 | TEU, deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9526502/cma-cgm-cleveland) |
-| CMA CGM Congo | 9679892 | TEU, deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9679892/cma-cgm-congo) |
-| CMA CGM Helium | 9996721 | TEU, deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996721/cma-cgm-helium) |
-| CMA CGM Iron | 9996678 | TEU, deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996678/cma-cgm-iron) |
-| CMA CGM Kribi | 9694543 | TEU, deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9694543/cma-cgm-kribi) |
-| CMA CGM Krypton | 9996733 | TEU, deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996733/cma-cgm-krypton) |
-| CMA CGM Manaus | 9434917 | TEU, deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9434917/cma-cgm-manaus) |
-| CMA CGM Medea | 9299800 | TEU, deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9299800/cma-cgm-medea) |
-| CMA CGM Nansha | 9538658 | TEU, deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9538658/cma-cgm-nansha) |
-| CMA CGM Nevada | 9471408 | TEU, deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9471408/cma-cgm-nevada) |
-| CMA CGM Norma | 9299812 | TEU, deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9299812/cma-cgm-norma) |
-| CMA CGM Nouadhibou | 9376892 | TEU, deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9376892/cma-cgm-nouadhibou) |
-| CMA CGM Pelleas | 9365788 | TEU, deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9365788/cma-cgm-pelleas) |
-| CMA CGM Veracruz | 9418377 | TEU, deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9418377/cma-cgm-veracruz) |
-| CMA CGM Vila Do Conde | 9434929 | TEU, deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9434929/cma-cgm-vila-do-conde) |
-| APL Islander | 9360142 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9360142/apl-islander) |
-| APL JEDDAH | 9234111 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234111/apl-jeddah) |
-| APL SCOTLAND | 9218662 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9218662/apl-scotland) |
-| ARISTOFANIS | 1123471 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1123471/aristofanis) |
-| BANGKOK | 9197349 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9197349/bangkok) |
-| BELITAKI | 9152923 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9152923/belitaki) |
-| BLPL TRUST | 9119660 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9119660/blpl-trust) |
-| CACHALOT | 9212022 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9212022/cachalot) |
-| CHANG SHUN TAI ZHOU | 1116088 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1116088/chang-shun-tai-zhou) |
-| CMA CGM Adventure | 9951575 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9951575/cma-cgm-adventure) |
-| CMA CGM Arica | 9395094 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9395094/cma-cgm-arica) |
-| CMA CGM Aristote | 9360154 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9360154/cma-cgm-aristote) |
-| CMA CGM Balboa | 9344655 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9344655/cma-cgm-balboa) |
-| CMA CGM Caimep | 9431757 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9431757/cma-cgm-caimep) |
-| CMA CGM Callao | 9395068 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9395068/cma-cgm-callao) |
-| CMA CGM Canarias | 9331191 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9331191/cma-cgm-canarias) |
-| CMA CGM Cebu | 9362736 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9362736/cma-cgm-cebu) |
-| CMA CGM Chiwan | 9224312 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9224312/cma-cgm-chiwan) |
-| CMA CGM Dakar | 9448827 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9448827/cma-cgm-dakar) |
-| CMA CGM Davao | 9347293 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9347293/cma-cgm-davao) |
-| CMA CGM Diamond | 9405033 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9405033/cma-cgm-diamond) |
-| CMA CGM Fidelio | 9299642 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9299642/cma-cgm-fidelio) |
-| CMA CGM Flora | 9389394 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9389394/cma-cgm-flora) |
-| CMA CGM Fuzhou | 9596313 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9596313/cma-cgm-fuzhou) |
-| CMA CGM George Sand | 9332884 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9332884/cma-cgm-george-sand) |
-| CMA CGM Guild | 9348467 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9348467/cma-cgm-guild) |
-| CMA CGM Hong Kong | 9218686 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9218686/cma-cgm-hong-kong) |
-| CMA CGM Iskenderun | 9321902 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9321902/cma-cgm-iskenderun) |
-| CMA CGM Lebu | 9443463 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9443463/cma-cgm-lebu) |
-| CMA CGM Lekki | 9694555 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9694555/cma-cgm-lekki) |
-| CMA CGM Lisa Marie | 9729099 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729099/cma-cgm-lisa-marie) |
-| CMA CGM Lisbon | 9431800 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9431800/cma-cgm-lisbon) |
-| CMA CGM Louga | 9745550 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9745550/cma-cgm-louga) |
+| APL JEDDAH | 9234111 | operator, TEU, deadweight, builder, delivery date, speed, flag, call sign, gross tonnage, net tonnage, length, beam, draught, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234111/apl-jeddah) |
+| APL SCOTLAND | 9218662 | operator, TEU, deadweight, builder, delivery date, speed, flag, call sign, gross tonnage, net tonnage, length, beam, draught, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9218662/apl-scotland) |
+| CHANG SHUN TAI ZHOU | 1116088 | operator, TEU, deadweight, builder, delivery date, speed, flag, call sign, gross tonnage, net tonnage, length, beam, draught, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1116088/chang-shun-tai-zhou) |
+| DE XIN SHANG HAI | 1061843 | operator, TEU, deadweight, builder, delivery date, speed, flag, call sign, gross tonnage, net tonnage, length, beam, draught, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1061843/de-xin-shang-hai) |
+| DING XIANG FU XING | 1155462 | operator, TEU, deadweight, builder, delivery date, speed, flag, call sign, gross tonnage, net tonnage, length, beam, draught, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1155462/ding-xiang-fu-xing) |
+| HE RUN XIANG MAO | 1054840 | operator, TEU, deadweight, builder, delivery date, speed, flag, call sign, gross tonnage, net tonnage, length, beam, draught, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1054840/he-run-xiang-mao) |
+| HG SKYLINE | 1107348 | operator, TEU, deadweight, builder, delivery date, speed, flag, call sign, gross tonnage, net tonnage, length, beam, draught, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1107348/hg-skyline) |
+| HONG RUN YANG ZHOU | 1158658 | operator, TEU, deadweight, builder, delivery date, speed, flag, call sign, gross tonnage, net tonnage, length, beam, draught, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1158658/hong-run-yang-zhou) |
+| HUA CHUANG 66 | 1033602 | operator, TEU, deadweight, builder, delivery date, speed, flag, call sign, gross tonnage, net tonnage, length, beam, draught, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1033602/hua-chuang-66) |
+| HUA DA 618 | 1160194 | operator, TEU, deadweight, builder, delivery date, speed, flag, call sign, gross tonnage, net tonnage, length, beam, draught, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1160194/hua-da-618) |
+| HUA YUAN FU JIAN | 1160352 | operator, TEU, deadweight, builder, delivery date, speed, flag, call sign, gross tonnage, net tonnage, length, beam, draught, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1160352/hua-yuan-fu-jian) |
+| JIN YU FU TONG | 1150046 | operator, TEU, deadweight, builder, delivery date, speed, flag, call sign, gross tonnage, net tonnage, length, beam, draught, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1150046/jin-yu-fu-tong) |
+| LAKE ROTORUA | 1051680 | operator, TEU, deadweight, builder, delivery date, speed, flag, call sign, gross tonnage, net tonnage, length, beam, draught, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1051680/lake-rotorua) |
+| LAN HAI CHANG AN | 1032232 | operator, TEU, deadweight, builder, delivery date, speed, flag, call sign, gross tonnage, net tonnage, length, beam, draught, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1032232/lan-hai-chang-an) |
+| SEATRADE BELGIE | 1108471 | operator, TEU, deadweight, builder, delivery date, speed, flag, call sign, gross tonnage, net tonnage, length, beam, draught, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1108471/seatrade-belgie) |
+| SEATRADE NEDERLAND | 1108469 | operator, TEU, deadweight, builder, delivery date, speed, flag, call sign, gross tonnage, net tonnage, length, beam, draught, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1108469/seatrade-nederland) |
+| SIMPLY THE BEST | 1146631 | operator, TEU, deadweight, builder, delivery date, speed, flag, call sign, gross tonnage, net tonnage, length, beam, draught, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1146631/simply-the-best) |
+| XIN YONG CHANG 28 | 1140390 | operator, TEU, deadweight, builder, delivery date, speed, flag, call sign, gross tonnage, net tonnage, length, beam, draught, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1140390/xin-yong-chang-28) |
+| XUAN TENG JI YUN | 1023164 | operator, TEU, deadweight, builder, delivery date, speed, flag, call sign, gross tonnage, net tonnage, length, beam, draught, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1023164/xuan-teng-ji-yun) |
+| ZHU CHENG 01 | 1152915 | operator, TEU, deadweight, builder, delivery date, speed, flag, call sign, gross tonnage, net tonnage, length, beam, draught, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1152915/zhu-cheng-01) |
+| ZHUO YUE YUAN YANG | 1121667 | operator, TEU, deadweight, builder, delivery date, speed, flag, call sign, gross tonnage, net tonnage, length, beam, draught, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1121667/zhuo-yue-yuan-yang) |
+| CMA CGM OKAPI | 9189160 | operator, TEU, deadweight, speed, call sign, net tonnage, length, beam, draught, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9189160/cma-cgm-okapi) |
+| HUI ZHOU JIN HAI | 1138658 | operator, TEU, deadweight, builder, speed, call sign, net tonnage, length, beam, draught | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1138658/hui-zhou-jin-hai) |
+| CMA CGM MEKONG | 9718105 | operator, TEU, builder, speed, net tonnage, beam, draught, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9718105/cma-cgm-mekong) |
+| CMA CGM VIRGINIA | 9351139 | operator, TEU, deadweight, speed, net tonnage, beam, draught, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9351139/cma-cgm-virginia) |
+| CMA CGM WEST | 9396610 | operator, TEU, deadweight, speed, net tonnage, beam, draught, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9396610/cma-cgm-west) |
+| WADI ALRAYAN | 9208875 | deadweight, speed, gross tonnage, net tonnage, length, beam, draught, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208875/wadi-alrayan) |
+| CMA CGM EAST | 9396622 | operator, TEU, speed, net tonnage, beam, draught, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9396622/cma-cgm-east) |
+| CMA CGM JANE | 9780665 | operator, TEU, deadweight, speed, net tonnage, beam, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9780665/cma-cgm-jane) |
+| CMA CGM ZANZIBAR | 9367827 | operator, TEU, speed, net tonnage, beam, draught, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9367827/cma-cgm-zanzibar) |
+| CMA CGM ALASKA | 9469572 | operator, TEU, deadweight, speed, net tonnage, beam | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9469572/cma-cgm-alaska) |
+| CMA CGM AMERICA | 9295971 | operator, TEU, deadweight, speed, net tonnage, beam | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9295971/cma-cgm-america) |
+| CMA CGM ANDALUCIA | 9331206 | operator, TEU, speed, net tonnage, beam, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9331206/cma-cgm-andalucia) |
+| CMA CGM AQABA | 9334820 | operator, TEU, speed, net tonnage, beam, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334820/cma-cgm-aqaba) |
+| CMA CGM BEIRA | 9302956 | operator, TEU, builder, net tonnage, beam, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9302956/cma-cgm-beira) |
+| CMA CGM RIMBAUD | 9635640 | operator, TEU, deadweight, net tonnage, beam, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9635640/cma-cgm-rimbaud) |
+| CMA CGM SAMBHAR | 9295969 | operator, TEU, deadweight, speed, net tonnage, beam | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9295969/cma-cgm-sambhar) |
+| CMA CGM AIDA | 9450349 | operator, TEU, net tonnage, beam, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9450349/cma-cgm-aida) |
+| CMA CGM DON PASCUALE | 9318101 | operator, TEU, net tonnage, beam, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9318101/cma-cgm-don-pascuale) |
+| APL Oceania | 9436070 | TEU, speed, net tonnage, beam | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436070/apl-oceania) |
+| CMA CGM Agatha | 9763722 | TEU, deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9763722/cma-cgm-agatha) |
+| CMA CGM Alexandria | 9306483 | TEU, deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9306483/cma-cgm-alexandria) |
+| CMA CGM Aliaga | 9323039 | TEU, deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9323039/cma-cgm-aliaga) |
+| CMA CGM Ambarli | 9436422 | TEU, deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436422/cma-cgm-ambarli) |
+| CMA CGM Cleveland | 9526502 | TEU, deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9526502/cma-cgm-cleveland) |
+| CMA CGM Congo | 9679892 | TEU, deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9679892/cma-cgm-congo) |
+| CMA CGM HOMERE | 9362322 | operator, TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9362322/cma-cgm-homere) |
+| CMA CGM Helium | 9996721 | TEU, deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996721/cma-cgm-helium) |
+| CMA CGM Iron | 9996678 | TEU, deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996678/cma-cgm-iron) |
+| CMA CGM Kribi | 9694543 | TEU, deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9694543/cma-cgm-kribi) |
+| CMA CGM Krypton | 9996733 | TEU, deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996733/cma-cgm-krypton) |
+| CMA CGM Manaus | 9434917 | TEU, deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9434917/cma-cgm-manaus) |
+| CMA CGM Medea | 9299800 | TEU, deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9299800/cma-cgm-medea) |
+| CMA CGM Nansha | 9538658 | TEU, deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9538658/cma-cgm-nansha) |
+| CMA CGM Nevada | 9471408 | TEU, deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9471408/cma-cgm-nevada) |
+| CMA CGM Norma | 9299812 | TEU, deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9299812/cma-cgm-norma) |
+| CMA CGM Nouadhibou | 9376892 | TEU, deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9376892/cma-cgm-nouadhibou) |
+| CMA CGM Pelleas | 9365788 | TEU, deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9365788/cma-cgm-pelleas) |
+| CMA CGM Veracruz | 9418377 | TEU, deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9418377/cma-cgm-veracruz) |
+| CMA CGM Vila Do Conde | 9434929 | TEU, deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9434929/cma-cgm-vila-do-conde) |
+| SHUN LONG | 9159646 | speed, net tonnage, beam, draught | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9159646/shun-long) |
+| APL Islander | 9360142 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9360142/apl-islander) |
+| CMA CGM Adventure | 9951575 | deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9951575/cma-cgm-adventure) |
+| CMA CGM Argentina | 9839909 | TEU, net tonnage, beam | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839909/cma-cgm-argentina) |
+| CMA CGM Arica | 9395094 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9395094/cma-cgm-arica) |
+| CMA CGM Aristote | 9360154 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9360154/cma-cgm-aristote) |
+| CMA CGM Caimep | 9431757 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9431757/cma-cgm-caimep) |
+| CMA CGM Callao | 9395068 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9395068/cma-cgm-callao) |
+| CMA CGM Canarias | 9331191 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9331191/cma-cgm-canarias) |
+| CMA CGM Cebu | 9362736 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9362736/cma-cgm-cebu) |
+| CMA CGM Chiwan | 9224312 | deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9224312/cma-cgm-chiwan) |
+| CMA CGM Dakar | 9448827 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9448827/cma-cgm-dakar) |
+| CMA CGM Davao | 9347293 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9347293/cma-cgm-davao) |
+| CMA CGM Diamond | 9405033 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9405033/cma-cgm-diamond) |
+| CMA CGM Fidelio | 9299642 | deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9299642/cma-cgm-fidelio) |
+| CMA CGM Flora | 9389394 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9389394/cma-cgm-flora) |
+| CMA CGM George Sand | 9332884 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9332884/cma-cgm-george-sand) |
+| CMA CGM Guild | 9348467 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9348467/cma-cgm-guild) |
+| CMA CGM Hong Kong | 9218686 | deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9218686/cma-cgm-hong-kong) |
+| CMA CGM Iskenderun | 9321902 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9321902/cma-cgm-iskenderun) |
+| CMA CGM Lekki | 9694555 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9694555/cma-cgm-lekki) |
+| CMA CGM Lisa Marie | 9729099 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729099/cma-cgm-lisa-marie) |
+| CMA CGM Lisbon | 9431800 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9431800/cma-cgm-lisbon) |
+| CMA CGM Louga | 9745550 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9745550/cma-cgm-louga) |
+| CMA CGM Mississippi | 9679907 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9679907/cma-cgm-mississippi) |
+| CMA CGM Missouri | 9679919 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9679919/cma-cgm-missouri) |
+| CMA CGM Montoir | 9348443 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9348443/cma-cgm-montoir) |
+| CMA CGM Montreal | 9363417 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9363417/cma-cgm-montreal) |
+| CMA CGM Nacala | 9550307 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9550307/cma-cgm-nacala) |
+| CMA CGM Platon | 9362437 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9362437/cma-cgm-platon) |
+| CMA CGM Semarang | 9377133 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9377133/cma-cgm-semarang) |
+| CMA CGM Shanghai | 9295220 | deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9295220/cma-cgm-shanghai) |
+| CMA CGM Suez | 9312652 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9312652/cma-cgm-suez) |
+| CMA CGM Tarragona | 9471214 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9471214/cma-cgm-tarragona) |
+| CMA CGM Valparaiso | 9294185 | deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9294185/cma-cgm-valparaiso) |
+| CMA CGM Ventania | 9376907 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9376907/cma-cgm-ventania) |
+| APL Cairo | 9234109 | speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234109/apl-cairo) |
+| APL Pusan | 9234123 | speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234123/apl-pusan) |
+| ARISTOFANIS | 1123471 | speed, draught | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1123471/aristofanis) |
+| BANGKOK | 9197349 | speed, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9197349/bangkok) |
+| CMA CGM Asini | 9224518 | speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9224518/cma-cgm-asini) |
+| CMA CGM Balboa | 9344655 | TEU, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9344655/cma-cgm-balboa) |
+| CMA CGM Fuzhou | 9596313 | TEU, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9596313/cma-cgm-fuzhou) |
+| CMA CGM Guarani | 9234135 | speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234135/cma-cgm-guarani) |
+| CMA CGM Gulf Express | 9239874 | speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9239874/cma-cgm-gulf-express) |
+| CMA CGM Lebu | 9443463 | TEU, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9443463/cma-cgm-lebu) |
+| CMA CGM Malta | 9301433 | TEU, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9301433/cma-cgm-malta) |
+| CMA CGM Mendelssohn | 9449106 | TEU, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9449106/cma-cgm-mendelssohn) |
+| CMA CGM Neva | 9745548 | TEU, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9745548/cma-cgm-neva) |
+| CMA CGM Paranagua | 9246683 | speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9246683/cma-cgm-paranagua) |
+| CMA CGM Pregolia | 9745500 | TEU, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9745500/cma-cgm-pregolia) |
+| CMA CGM Savannah | 9348431 | TEU, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9348431/cma-cgm-savannah) |
+| CMA CGM Seattle | 9290098 | speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9290098/cma-cgm-seattle) |
+| ELREEDY STAR | 9161182 | speed, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9161182/elreedy-star) |
+| FLORA DELMAS | 9239862 | speed, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9239862/flora-delmas) |
+| HUA XIANG 936 | 9159153 | speed, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9159153/hua-xiang-936) |
+| ISEACO FORTUNE | 9138159 | speed, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9138159/iseaco-fortune) |
+| JAGUAR | 9127007 | speed, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9127007/jaguar) |
+| LION | 9208356 | builder, speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208356/lion) |
+| MAIRA | 9203502 | speed, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9203502/maira) |
+| MIDAS | 9002659 | speed, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9002659/midas) |
+| NICOLA | 9179567 | speed, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9179567/nicola) |
+| NIKOLAS | 9203526 | speed, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9203526/nikolas) |
+| PAULINE RUSS | 9198989 | speed, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9198989/pauline-russ) |
+| SEA OF LUCK | 9202481 | speed, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9202481/sea-of-luck) |
+| WANEN | 9155377 | builder, speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9155377/wanen) |
+| APL Boston | 9597496 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597496/apl-boston) |
+| APL Columbus | 9597525 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597525/apl-columbus) |
+| APL New York | 9597484 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597484/apl-new-york) |
+| APL Vancouver | 9597472 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597472/apl-vancouver) |
+| BELITAKI | 9152923 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9152923/belitaki) |
+| BLPL TRUST | 9119660 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9119660/blpl-trust) |
+| CACHALOT | 9212022 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9212022/cachalot) |
+| CMA CGM Amazon | 9706308 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9706308/cma-cgm-amazon) |
+| CMA CGM Baalbeck | 9977713 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9977713/cma-cgm-baalbeck) |
+| CMA CGM Barracuda | 9322475 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9322475/cma-cgm-barracuda) |
+| CMA CGM Buzios | 9938250 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938250/cma-cgm-buzios) |
+| CMA CGM Dolphin | 9322487 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9322487/cma-cgm-dolphin) |
+| CMA CGM Ganges | 9718117 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9718117/cma-cgm-ganges) |
 | CMA CGM Louvre | 9839143 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839143/cma-cgm-louvre) |
-| CMA CGM Malta | 9301433 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9301433/cma-cgm-malta) |
-| CMA CGM Mendelssohn | 9449106 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9449106/cma-cgm-mendelssohn) |
-| CMA CGM Mississippi | 9679907 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9679907/cma-cgm-mississippi) |
-| CMA CGM Missouri | 9679919 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9679919/cma-cgm-missouri) |
+| CMA CGM Manta Ray | 9322499 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9322499/cma-cgm-manta-ray) |
 | CMA CGM Montmartre | 9839155 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839155/cma-cgm-montmartre) |
-| CMA CGM Montoir | 9348443 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9348443/cma-cgm-montoir) |
-| CMA CGM Montreal | 9363417 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9363417/cma-cgm-montreal) |
-| CMA CGM Nacala | 9550307 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9550307/cma-cgm-nacala) |
 | CMA CGM Navegantes | 9303780 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9303780/cma-cgm-navegantes) |
-| CMA CGM Neva | 9745548 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9745548/cma-cgm-neva) |
-| CMA CGM Platon | 9362437 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9362437/cma-cgm-platon) |
-| CMA CGM Pregolia | 9745500 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9745500/cma-cgm-pregolia) |
-| CMA CGM Savannah | 9348431 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9348431/cma-cgm-savannah) |
-| CMA CGM Semarang | 9377133 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9377133/cma-cgm-semarang) |
-| CMA CGM Shanghai | 9295220 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9295220/cma-cgm-shanghai) |
-| CMA CGM Suez | 9312652 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9312652/cma-cgm-suez) |
-| CMA CGM Tarragona | 9471214 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9471214/cma-cgm-tarragona) |
-| CMA CGM Valparaiso | 9294185 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9294185/cma-cgm-valparaiso) |
-| CMA CGM Ventania | 9376907 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9376907/cma-cgm-ventania) |
-| DIMITRIS C | 9210074 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9210074/dimitris-c) |
-| ELREEDY STAR | 9161182 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9161182/elreedy-star) |
-| FLORA DELMAS | 9239862 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9239862/flora-delmas) |
-| HG SKYLINE | 1107348 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1107348/hg-skyline) |
-| HONG RUN YANG ZHOU | 1158658 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1158658/hong-run-yang-zhou) |
-| HUA CHUANG 66 | 1033602 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1033602/hua-chuang-66) |
-| HUA DA 618 | 1160194 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1160194/hua-da-618) |
-| HUA XIANG 936 | 9159153 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9159153/hua-xiang-936) |
-| HUA YUAN FU JIAN | 1160352 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1160352/hua-yuan-fu-jian) |
-| HUI ZHOU JIN HAI | 1138658 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1138658/hui-zhou-jin-hai) |
-| ISEACO FORTUNE | 9138159 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9138159/iseaco-fortune) |
-| JAGUAR | 9127007 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9127007/jaguar) |
-| JIN YU FU TONG | 1150046 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1150046/jin-yu-fu-tong) |
-| KINGSTON TRADER | 9162679 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9162679/kingston-trader) |
-| KUO CHANG | 9172313 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9172313/kuo-chang) |
-| LAKE ROTORUA | 1051680 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1051680/lake-rotorua) |
-| LAN HAI CHANG AN | 1032232 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1032232/lan-hai-chang-an) |
-| LION | 9208356 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208356/lion) |
-| LODUR | 9219381 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9219381/lodur) |
-| LUCKY BLESSING | 9182021 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9182021/lucky-blessing) |
-| MAIRA | 9203502 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9203502/maira) |
-| MIDAS | 9002659 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9002659/midas) |
-| NICOLA | 9179567 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9179567/nicola) |
-| NIKOLAS | 9203526 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9203526/nikolas) |
-| PAULINE RUSS | 9198989 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9198989/pauline-russ) |
-| SEA OF LUCK | 9202481 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9202481/sea-of-luck) |
-| SEATRADE NEDERLAND | 1108469 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1108469/seatrade-nederland) |
-| SHUN LONG | 9159646 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9159646/shun-long) |
-| TB TAIYUAN | 9157648 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9157648/tb-taiyuan) |
-| TONSBERG | 9216999 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9216999/tonsberg) |
-| WADI ALRAYAN | 9208875 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208875/wadi-alrayan) |
-| WANEN | 9155377 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9155377/wanen) |
-| XIN YONG CHANG 28 | 1140390 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1140390/xin-yong-chang-28) |
-| ZHU CHENG 01 | 1152915 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1152915/zhu-cheng-01) |
-| ZHUO YUE YUAN YANG | 1121667 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1121667/zhuo-yue-yuan-yang) |
+| CMA CGM Ningbo | 9295218 | net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9295218/cma-cgm-ningbo) |
+| CMA CGM Phoenix | 9597501 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597501/cma-cgm-phoenix) |
+| CMA CGM Puerto Antioquia | 9275050 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9275050/cma-cgm-puerto-antioquia) |
+| CMA CGM Rigoletto | 9299654 | net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9299654/cma-cgm-rigoletto) |
+| CMA CGM San Antonio | 9294173 | net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9294173/cma-cgm-san-antonio) |
+| DIMITRIS C | 9210074 | official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9210074/dimitris-c) |
+| KINGSTON TRADER | 9162679 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9162679/kingston-trader) |
+| KUO CHANG | 9172313 | official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9172313/kuo-chang) |
+| LODUR | 9219381 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9219381/lodur) |
+| LUCKY BLESSING | 9182021 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9182021/lucky-blessing) |
+| TB TAIYUAN | 9157648 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9157648/tb-taiyuan) |
+| TONSBERG | 9216999 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9216999/tonsberg) |
 
 ## IMO GISIS
 
