@@ -14,6 +14,7 @@ These files are lint clean and have not been previewed against live items. Run e
 |---|---|---|
 | `next_quickstatements.txt` | 4,162 | Events (1,883), hull numbers (1,244), official names (40), builders (219), call signs (776) |
 | `next_departures_quickstatements.txt` | 59 | Ends the operator statement for ships the register or NavSource shows as gone |
+| `next_msc_quickstatements.txt` | 128 | Moves the register's Military Sealift Command ships from the Navy to MSC |
 | `next_event_conflicts_quickstatements.txt` | 40 | Events that would sit beside a differently dated one on Wikidata. Check before running |
 
 ## NavSource
