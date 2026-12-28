@@ -157,3 +157,4 @@ Q103928092|P137|Q172771|P582|+1945-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en
 Q131379504|P137|Q172771|P582|+1724-00-00T00:00:00Z/9|S854|"https://threedecks.org/index.php?display_type=show_ship&id=4600"|S813|+2026-12-28T00:00:00Z/11
 Q111944484|P137|Q172771|P582|+1693-00-00T00:00:00Z/9|S854|"https://threedecks.org/index.php?display_type=show_ship&id=4219"|S813|+2026-12-28T00:00:00Z/11
 Q6709608|P137|Q172771|P582|+1654-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Lyon%27s_Whelp&oldid=1382095279"|S813|+2026-12-28T00:00:00Z/11
+Q131375244|P137|Q172771|P582|+1745-00-00T00:00:00Z/9|S854|"https://threedecks.org/index.php?display_type=show_ship&id=4019"|S813|+2026-12-28T00:00:00Z/11
