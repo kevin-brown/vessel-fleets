@@ -16,7 +16,7 @@
 | Source | Ships | Items |
 |---|---|---|
 | CMA CGM ship pages | 26 | 26 |
-| IMO GISIS | 21 | 21 |
+| IMO GISIS | 25 | 25 |
 
 ## CMA CGM ship pages
 
@@ -57,10 +57,14 @@
 | CMA CGM Estoril | 9964297 | name history | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9964297) |
 | CMA CGM Figaro | 9450600 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9450600) |
 | CMA CGM Fort St Georges | 9261918 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9261918) |
+| CMA CGM Fort St Louis | 9261889 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9261889) |
+| CMA CGM Fort St Pierre | 9261891 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9261891) |
 | CMA CGM Ivanhoe | 9365805 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9365805) |
 | CMA CGM Le Mans | 9994125 | name history | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9994125) |
 | CMA CGM Osaka | 9400291 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9400291) |
+| CMA CGM Otello | 9299628 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9299628) |
 | CMA CGM Pemba | 9374442 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9374442) |
+| CMA CGM San Antonio | 9294173 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9294173) |
 | CMA CGM Shakespeare | 9780653 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9780653) |
 | CMA CGM Silverstone | 9953793 | delivery date (month) | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9953793) |
 | CMA CGM Surabaya | 9412830 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9412830) |
@@ -172,12 +176,6 @@ Ships built in 2005 or earlier whose history is incomplete on Wikidata and in th
 
 | Ship | IMO | Built | Missing | History page |
 |---|---|---|---|---|
-| [APL Holland](https://www.wikidata.org/wiki/Q83650478) | 9218674 | 2001 | launch date, completion date, dated former names | [page](https://www.scheepvaartwest.be/CMS/index.php/containerships/8062-apl-holland-imo-9218674) |
-| [CMA CGM Fort St Louis](https://www.wikidata.org/wiki/Q96099060) | 9261889 | 2003 | keel date, launch date, dated former names | [page](https://www.scheepvaartwest.be/CMS/index.php/containerships/8107-cma-cgm-fort-st-louis-imo-9261889) |
-| [CMA CGM Fort St Pierre](https://www.wikidata.org/wiki/Q2931718) | 9261891 | 2003 | keel date, launch date, dated former names | [page](https://www.scheepvaartwest.be/CMS/index.php/containerships/7718-cma-cgm-fort-st-pierre-imo-9261891) |
-| [CMA CGM Otello](https://www.wikidata.org/wiki/Q2931719) | 9299628 | 2005 | keel date, launch date, dated former names | [page](https://www.scheepvaartwest.be/CMS/index.php/containerships/722-cma-cgm-otello-imo-9299628) |
-| [CMA CGM San Antonio](https://www.wikidata.org/wiki/Q84264432) | 9294173 | 2005 | keel date, launch date, dated former names | [page](https://www.scheepvaartwest.be/CMS/index.php/containerships/11460-cma-cgm-pointe-caraibe-imo-9294173) |
-| [CMA CGM Tosca](https://www.wikidata.org/wiki/Q2931722) | 9299783 | 2005 | keel date, launch date, dated former names | [page](https://www.scheepvaartwest.be/CMS/index.php/containerships/737-cma-cgm-tosca-imo-9299783) |
 | [CMA CGM Puget](https://www.wikidata.org/wiki/Q83631968) | 9248124 | 2002 | launch date, dated former names | [page](https://www.scheepvaartwest.be/CMS/index.php/containerships/727-cma-cgm-puget-imo-9248124) |
 | [CMA CGM Fort St Georges](https://www.wikidata.org/wiki/Q18611010) | 9261918 | 2003 | launch date, dated former names | [page](https://www.scheepvaartwest.be/CMS/index.php/containerships/698-cma-cgm-fort-st-georges-imo-9261918) |
 | [CMA CGM Fort Ste Marie](https://www.wikidata.org/wiki/Q22248256) | 9261906 | 2003 | launch date, dated former names | [page](https://www.scheepvaartwest.be/CMS/index.php/containerships/699-cma-cgm-fort-ste-marie-imo-9261906) |
