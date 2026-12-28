@@ -484,6 +484,19 @@ LAST|P176|Q483231|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum
 LAST|P617|"4299"|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1123471"|S1476|en:"ABS Record: ARISTOFANIS (IMO 1123471)"|S813|+2026-12-28T00:00:00Z/11
 LAST|P587|"538013026"|P585|+2026-12-28T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/1123471"|S1476|en:"VesselFinder: ARISTOFANIS (IMO 1123471)"|S813|+2026-12-28T00:00:00Z/11
 LAST|P3437|Q187956|P2234|1800U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: ARISTOFANIS"|S813|+2026-12-27T00:00:00Z/11|!S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1123471"|S1476|en:"ABS Record: ARISTOFANIS (IMO 1123471)"|S813|+2026-12-28T00:00:00Z/11
+LAST|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1123471/aristofanis"|S1476|en:"CMA CGM Group fleet: ARISTOFANIS"|S813|+2026-12-28T00:00:00Z/11
+LAST|P8047|Q709|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1123471/aristofanis"|S1476|en:"CMA CGM Group fleet: ARISTOFANIS"|S813|+2026-12-28T00:00:00Z/11
+LAST|P176|Q626585|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1123471/aristofanis"|S1476|en:"CMA CGM Group fleet: ARISTOFANIS"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2317|"V7B3637"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1123471/aristofanis"|S1476|en:"CMA CGM Group fleet: ARISTOFANIS"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2052|19U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1123471/aristofanis"|S1476|en:"CMA CGM Group fleet: ARISTOFANIS"|S813|+2026-12-28T00:00:00Z/11
+LAST|P4519|22465U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1123471/aristofanis"|S1476|en:"CMA CGM Group fleet: ARISTOFANIS"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2262|9.88U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1123471/aristofanis"|S1476|en:"CMA CGM Group fleet: ARISTOFANIS"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2043|172.09U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1123471/aristofanis"|S1476|en:"CMA CGM Group fleet: ARISTOFANIS"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2261|27.4U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1123471/aristofanis"|S1476|en:"CMA CGM Group fleet: ARISTOFANIS"|S813|+2026-12-28T00:00:00Z/11
+LAST|P1093|17748|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1123471/aristofanis"|S1476|en:"CMA CGM Group fleet: ARISTOFANIS"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2790|8467|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1123471/aristofanis"|S1476|en:"CMA CGM Group fleet: ARISTOFANIS"|S813|+2026-12-28T00:00:00Z/11
+LAST|P3437|Q187956|P2234|1800U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1123471/aristofanis"|S1476|en:"CMA CGM Group fleet: ARISTOFANIS"|S813|+2026-12-28T00:00:00Z/11
+LAST|P1448|en:"Aristofanis"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1123471/aristofanis"|S1476|en:"CMA CGM Group fleet: ARISTOFANIS"|S813|+2026-12-28T00:00:00Z/11
 Q52345430|P8047|Q686|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: TB TAIYUAN (IMO 9157648), register number 00325F"|S813|+2026-12-28T00:00:00Z/11
 Q52345430|P532|Q37806|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: TB TAIYUAN (IMO 9157648), register number 00325F"|S813|+2026-12-28T00:00:00Z/11
 Q52345430|P2317|"YJSC8"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: TB TAIYUAN (IMO 9157648), register number 00325F"|S813|+2026-12-28T00:00:00Z/11
@@ -3374,3 +3387,46 @@ Q83640878|P3437|Q187956|P2234|1713U488021|S854|"https://www.cmacgm-group.com/en/
 -STATEMENT|Q83640878$B4F41469-4307-441B-9887-883516DF1CA0
 Q83640878|P729|+2007-10-11T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9362437/cma-cgm-platon"|S1476|en:"CMA CGM Group fleet: CMA CGM PLATON"|S813|+2026-12-28T00:00:00Z/11
 Q83640878|P1448|en:"CMA CGM Platon"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9362437/cma-cgm-platon"|S1476|en:"CMA CGM Group fleet: CMA CGM PLATON"|S813|+2026-12-28T00:00:00Z/11
+Q117021396|P137|Q143172355|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9197349/bangkok"|S1476|en:"CMA CGM Group fleet: BANGKOK"|S813|+2026-12-28T00:00:00Z/11
+Q117021396|P8047|Q804|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9197349/bangkok"|S1476|en:"CMA CGM Group fleet: BANGKOK"|S813|+2026-12-28T00:00:00Z/11
+Q117021396|P176|Q489195|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9197349/bangkok"|S1476|en:"CMA CGM Group fleet: BANGKOK"|S813|+2026-12-28T00:00:00Z/11
+Q117021396|P2317|"3FAJ3"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9197349/bangkok"|S1476|en:"CMA CGM Group fleet: BANGKOK"|S813|+2026-12-28T00:00:00Z/11
+Q117021396|P2052|17.8U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9197349/bangkok"|S1476|en:"CMA CGM Group fleet: BANGKOK"|S813|+2026-12-28T00:00:00Z/11
+Q117021396|P4519|19474U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9197349/bangkok"|S1476|en:"CMA CGM Group fleet: BANGKOK"|S813|+2026-12-28T00:00:00Z/11
+Q117021396|P2262|9.21U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9197349/bangkok"|S1476|en:"CMA CGM Group fleet: BANGKOK"|S813|+2026-12-28T00:00:00Z/11
+Q117021396|P2043|168U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9197349/bangkok"|S1476|en:"CMA CGM Group fleet: BANGKOK"|S813|+2026-12-28T00:00:00Z/11
+Q117021396|P2261|27.2U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9197349/bangkok"|S1476|en:"CMA CGM Group fleet: BANGKOK"|S813|+2026-12-28T00:00:00Z/11
+Q117021396|P1093|16986|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9197349/bangkok"|S1476|en:"CMA CGM Group fleet: BANGKOK"|S813|+2026-12-28T00:00:00Z/11
+Q117021396|P2790|7538|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9197349/bangkok"|S1476|en:"CMA CGM Group fleet: BANGKOK"|S813|+2026-12-28T00:00:00Z/11
+Q117021396|P3437|Q187956|P2234|1620U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9197349/bangkok"|S1476|en:"CMA CGM Group fleet: BANGKOK"|S813|+2026-12-28T00:00:00Z/11
+Q117021396|P1448|en:"Bangkok"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9197349/bangkok"|S1476|en:"CMA CGM Group fleet: BANGKOK"|S813|+2026-12-28T00:00:00Z/11
+Q84266010|P137|Q143172355|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234109/apl-cairo"|S1476|en:"CMA CGM Group fleet: APL CAIRO"|S813|+2026-12-28T00:00:00Z/11
+Q84266010|P8047|Q334|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234109/apl-cairo"|S1476|en:"CMA CGM Group fleet: APL CAIRO"|S813|+2026-12-28T00:00:00Z/11
+Q84266010|P176|Q884303|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234109/apl-cairo"|S1476|en:"CMA CGM Group fleet: APL CAIRO"|S813|+2026-12-28T00:00:00Z/11
+Q84266010|P2317|"S6HU3"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234109/apl-cairo"|S1476|en:"CMA CGM Group fleet: APL CAIRO"|S813|+2026-12-28T00:00:00Z/11
+Q84266010|P2052|20.5U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234109/apl-cairo"|S1476|en:"CMA CGM Group fleet: APL CAIRO"|S813|+2026-12-28T00:00:00Z/11
+Q84266010|P4519|34133U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234109/apl-cairo"|S1476|en:"CMA CGM Group fleet: APL CAIRO"|S813|+2026-12-28T00:00:00Z/11
+Q84266010|P2262|11.4U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234109/apl-cairo"|S1476|en:"CMA CGM Group fleet: APL CAIRO"|S813|+2026-12-28T00:00:00Z/11
+Q84266010|P2043|207.4U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234109/apl-cairo"|S1476|en:"CMA CGM Group fleet: APL CAIRO"|S813|+2026-12-28T00:00:00Z/11
+Q84266010|P2261|29.8U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234109/apl-cairo"|S1476|en:"CMA CGM Group fleet: APL CAIRO"|S813|+2026-12-28T00:00:00Z/11
+Q84266010|P1093|25305|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234109/apl-cairo"|S1476|en:"CMA CGM Group fleet: APL CAIRO"|S813|+2026-12-28T00:00:00Z/11
+Q84266010|P2790|12733|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234109/apl-cairo"|S1476|en:"CMA CGM Group fleet: APL CAIRO"|S813|+2026-12-28T00:00:00Z/11
+Q84266010|P3437|Q187956|P2234|2478U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234109/apl-cairo"|S1476|en:"CMA CGM Group fleet: APL CAIRO"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q84266010$4FB762FF-C93C-463F-8A40-8C2041C63831
+Q84266010|P729|+2001-08-24T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234109/apl-cairo"|S1476|en:"CMA CGM Group fleet: APL CAIRO"|S813|+2026-12-28T00:00:00Z/11
+Q84266010|P1448|en:"APL Cairo"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234109/apl-cairo"|S1476|en:"CMA CGM Group fleet: APL CAIRO"|S813|+2026-12-28T00:00:00Z/11
+Q84266014|P137|Q143172355|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234123/apl-pusan"|S1476|en:"CMA CGM Group fleet: APL PUSAN"|S813|+2026-12-28T00:00:00Z/11
+Q84266014|P8047|Q334|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234123/apl-pusan"|S1476|en:"CMA CGM Group fleet: APL PUSAN"|S813|+2026-12-28T00:00:00Z/11
+Q84266014|P176|Q884303|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234123/apl-pusan"|S1476|en:"CMA CGM Group fleet: APL PUSAN"|S813|+2026-12-28T00:00:00Z/11
+Q84266014|P2317|"S6HU5"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234123/apl-pusan"|S1476|en:"CMA CGM Group fleet: APL PUSAN"|S813|+2026-12-28T00:00:00Z/11
+Q84266014|P2052|20.5U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234123/apl-pusan"|S1476|en:"CMA CGM Group fleet: APL PUSAN"|S813|+2026-12-28T00:00:00Z/11
+Q84266014|P4519|34122U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234123/apl-pusan"|S1476|en:"CMA CGM Group fleet: APL PUSAN"|S813|+2026-12-28T00:00:00Z/11
+Q84266014|P2262|11.4U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234123/apl-pusan"|S1476|en:"CMA CGM Group fleet: APL PUSAN"|S813|+2026-12-28T00:00:00Z/11
+Q84266014|P2043|207.4U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234123/apl-pusan"|S1476|en:"CMA CGM Group fleet: APL PUSAN"|S813|+2026-12-28T00:00:00Z/11
+Q84266014|P2261|29.8U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234123/apl-pusan"|S1476|en:"CMA CGM Group fleet: APL PUSAN"|S813|+2026-12-28T00:00:00Z/11
+Q84266014|P1093|25305|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234123/apl-pusan"|S1476|en:"CMA CGM Group fleet: APL PUSAN"|S813|+2026-12-28T00:00:00Z/11
+Q84266014|P2790|12733|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234123/apl-pusan"|S1476|en:"CMA CGM Group fleet: APL PUSAN"|S813|+2026-12-28T00:00:00Z/11
+Q84266014|P3437|Q187956|P2234|2478U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234123/apl-pusan"|S1476|en:"CMA CGM Group fleet: APL PUSAN"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q84266014$1FB1A020-7149-4738-BBD9-76CBBFBF61D9
+Q84266014|P729|+2002-06-27T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234123/apl-pusan"|S1476|en:"CMA CGM Group fleet: APL PUSAN"|S813|+2026-12-28T00:00:00Z/11
+Q84266014|P1448|en:"APL Pusan"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234123/apl-pusan"|S1476|en:"CMA CGM Group fleet: APL PUSAN"|S813|+2026-12-28T00:00:00Z/11

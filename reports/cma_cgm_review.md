@@ -17,7 +17,7 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 
 | Source | Ships | Items |
 |---|---|---|
-| CMA CGM ship pages | 62 | 103 |
+| CMA CGM ship pages | 58 | 95 |
 | IMO GISIS | 21 | 33 |
 
 ## CMA CGM ship pages
@@ -30,10 +30,6 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | CMA CGM Tarragona | 9471214 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9471214/cma-cgm-tarragona) |
 | CMA CGM Valparaiso | 9294185 | deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9294185/cma-cgm-valparaiso) |
 | CMA CGM Ventania | 9376907 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9376907/cma-cgm-ventania) |
-| APL Cairo | 9234109 | speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234109/apl-cairo) |
-| APL Pusan | 9234123 | speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234123/apl-pusan) |
-| ARISTOFANIS | 1123471 | speed, draught | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1123471/aristofanis) |
-| BANGKOK | 9197349 | speed, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9197349/bangkok) |
 | CMA CGM Asini | 9224518 | speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9224518/cma-cgm-asini) |
 | CMA CGM Balboa | 9344655 | TEU, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9344655/cma-cgm-balboa) |
 | CMA CGM Fuzhou | 9596313 | TEU, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9596313/cma-cgm-fuzhou) |
@@ -223,7 +219,7 @@ Sources: the [CMA CGM fleet list](https://www.cmacgm-group.com/en/group/at-a-gla
 | [KINGSTON TRADER](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9162679/kingston-trader) | [9162679](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9162679) | 1997 | 864 | On the fleet list; IMO from VesselFinder; IACS: DNV, as Rainer D; DNV register confirms the name; Wikidata [Q56191687](https://www.wikidata.org/wiki/Q56191687) (Concordia); DNV: Liberia, call sign D5SC7 |
 | [NICOLA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9179567/nicola) | [9179567](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9179567) | 1999 | 847 | On the fleet list; IACS: KR; Wikidata [Q83646944](https://www.wikidata.org/wiki/Q83646944), no operator |
 | [LUCKY BLESSING](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9182021/lucky-blessing) | [9182021](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9182021) | 1998 | 1,510 | On the fleet list; IMO from VesselFinder; IACS: DNV, as Star Source; DNV register confirms the name; Wikidata [Q84266162](https://www.wikidata.org/wiki/Q84266162) (Wan Hai 282); DNV: Bahamas, call sign C6KX9 |
-| [BANGKOK](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9197349/bangkok) | [9197349](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9197349) | 1999 | 1,620 | On the fleet list; IACS: KR; Wikidata [Q117021396](https://www.wikidata.org/wiki/Q117021396), no operator |
+| [BANGKOK](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9197349/bangkok) | [9197349](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9197349) | 1999 | 1,620 | On the fleet list; IACS: KR; Wikidata [Q117021396](https://www.wikidata.org/wiki/Q117021396)operator is in the pending batch |
 | [PAULINE RUSS](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9198989/pauline-russ) | [9198989](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9198989) | 1999 | 303 | On the fleet list; IACS: RINA; Wikidata [Q18763104](https://www.wikidata.org/wiki/Q18763104) and [Q83570989](https://www.wikidata.org/wiki/Q83570989) (two items: merge) |
 | [SEA OF LUCK](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9202481/sea-of-luck) | [9202481](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9202481) | 2000 | 1,644 | On the fleet list; IACS: ClassNK; Wikidata [Q117021866](https://www.wikidata.org/wiki/Q117021866), no operator |
 | [MAIRA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9203502/maira) | [9203502](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9203502) | 2000 | 2,506 | On the fleet list; IACS: RINA; Wikidata [Q117022695](https://www.wikidata.org/wiki/Q117022695), no operator |
