@@ -63,13 +63,16 @@ These files are lint clean and have not been previewed against live items. Run e
 | `next_sp_quickstatements.txt` | 360 | Ends the Navy statement for 180 First World War patrol boats and auxiliaries, with 180 start dates, from NavSource |
 | `next_danfs_quickstatements.txt` | 54 | Ends the Navy statement from the printed Dictionary of American Naval Fighting Ships, volumes 1-8, cited by volume |
 | `next_wikipedia_quickstatements.txt` | 793 | Ends the Navy statement from English Wikipedia: 787 cited as imported from Wikipedia, 6 cited to DANFS |
+| `next_more_quickstatements.txt` | 29 | 18 more ships settled by the hull number in their Wikipedia article: section patrol boats, tugs, a dry dock and three from DANFS |
 | `next_event_conflicts_quickstatements.txt` | 3 | Events whose date disagrees with Wikidata, with no second source yet. Do not run |
 
 ## In progress
 
+- **Coverage:** 1,141 ships have an end line across the unrun files, out of 2,268 on the list.
+
 - **DANFS volumes 1-8:** 54 lines written. More than 400 name matches are not settled, mostly because the item gives no hull number or date; the Wikipedia articles may settle some.
 
-- **Yard and district tugs:** the four NavSource tug lists are crawled (581 pages) and 564 tugs added to `data/navsource/us_navy_ships.csv`. 84 ships on the Navy list share a name with a tug page. No lines yet: tug names were reused, so each needs its identity settled first.
+- **Yard and district tugs:** the four NavSource tug lists are crawled (581 pages) and 564 tugs added to `data/navsource/us_navy_ships.csv`. 84 ships on the Navy list share a name with a tug page. Tug names were reused, so only those settled by a hull number have lines.
 - **Wikipedia:** all 2,130 articles read; 793 lines written. Six were left out because NavSource gives a different year: [Mission San Gabriel](https://www.wikidata.org/wiki/Q7866632), [Mission Solano](https://www.wikidata.org/wiki/Q7866648), [Mission Soledad](https://www.wikidata.org/wiki/Q7866649), [Mission San Carlos](https://www.wikidata.org/wiki/Q7866628), [Restless](https://www.wikidata.org/wiki/Q7873414) and [Pansy](https://www.wikidata.org/wiki/Q7872642).
 - **Section patrol craft (SP):** 180 ships are in `next_sp_quickstatements.txt`. Another 257 name matches wait on the Wikipedia articles to settle which boat each item is. A few are left out: no dated exit, or the ship came back.
 
