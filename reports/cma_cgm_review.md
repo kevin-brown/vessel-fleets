@@ -1,108 +1,94 @@
 # CMA CGM fleet: what is still missing
 
-26 December 2026. CMA CGM, APL and Mercosul Line ships, as on Wikidata after batches 92318 and 92326, counting `next_quickstatements.txt` as run.
-
-60 of 418 ships are missing something.
+28 December 2026, after batch 93026. CMA CGM, APL, Mercosul Line, ANL and CNC ships (418).
 
 | Missing | Ships | Where to look |
 |---|---|---|
-| yard no. | 39 | Class register; shipbuilder releases |
-| home port | 27 | Class register; EU MRV |
-| builder | 22 | Class register; shipbuilder releases |
-| beam | 2 | Class register |
-| build date | 1 | Class register; Equasis (year) |
+| deadweight | 190 | CMA CGM page |
+| TEU | 87 | CMA CGM page; class register |
+| yard no. | 40 | Class register; shipbuilder releases |
+| home port | 25 | Class register; EU MRV |
+| builder | 8 | CMA CGM page; class register |
+| beam | 4 | Class register |
 
-## By class register
+Ships lacking only TEU or deadweight are listed in `cma_pages.md`.
+143 more lack one of these although their page screenshot is already held.
 
-Search by IMO number. A linked ship name opens its CMA CGM page, which you have not sent yet and may fill a gap. Registers do not give MMSI.
+## Yard number, home port, builder and beam
 
-### Lloyd's Register (17)
+Search by IMO number. A linked name is a CMA CGM page not read yet.
 
-[Lloyd's Register](https://www.lr.org)
-
-| Ship | IMO | Missing |
-|---|---|---|
-| CMA CGM Daytona | 9976654 | yard no., builder, home port |
-| CMA CGM Dolomites | 9926221 | yard no., builder, home port |
-| CMA CGM Estoril | 9964297 | yard no., builder, home port |
-| CMA CGM Etosha | 9926219 | yard no., builder, home port |
-| CMA CGM Le Mans | 9994125 | yard no., builder, home port |
-| CMA CGM Masai Mara | 9925825 | yard no., builder, home port |
-| CMA CGM Monza | 9953808 | yard no., builder, home port |
-| CMA CGM Silverstone | 9953793 | yard no., builder, home port |
-| CMA CGM Zingaro | 9926192 | yard no., builder, home port |
-| [Edison](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9463011/edison) | 9463011 | build date, yard no., home port |
-| CMA CGM Chile | 9839935 | yard no., home port |
-| CMA CGM Hope | 9897755 | yard no., home port |
-| CMA CGM Unity | 9897767 | yard no., home port |
-| CMA CGM Valencia | 9322358 | yard no., home port |
-| CMA CGM Iguacu | 9859131 | yard no. |
-| CMA CGM Longoni | 9673654 | builder |
-| CMA CGM Scandola | 9859129 | yard no. |
-
-### Not listed by IACS (1)
-
-Equasis names the class
+### Register not recorded (40)
 
 | Ship | IMO | Missing |
 |---|---|---|
-| CMA CGM Lyra | 9410806 | yard no. |
-
-## Builders with no Wikidata item
-
-The builder is known from Bureau Veritas. Shanghai Jiangnan Changxing Heavy Industry now has an item (Q143121481), and its ships are linked to it. The rest have no clear item.
-
-| Builder, as BV names it | Ships |
-|---|---|
-| Jiangsu New Yangzi Shipbuilding Co.,Ltd. | CMA CGM Sinnamary |
-| Qingdao Yangfan Shipbuilding Co.,Ltd | CMA CGM Baikal |
-| Shanghai Jiangnan Changxing Shipbuilding Co.,Ltd. | CMA CGM Apollon |
-
-## Gaps a class register has not filled
-
-A register record is already used for these, or a register would not have the fact. Equasis or GISIS, by IMO number.
-
-| Ship | IMO | Missing |
-|---|---|---|
-| CMA CGM Lorenzaccio | 1021104 | yard no., builder, home port |
-| [CMA CGM Abu Dhabi](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9802499/cma-cgm-abu-dhabi) | 9802499 | yard no., builder |
-| CMA CGM Santos | 9649835 | yard no., builder |
-| Mont Ventoux | 9129586 | yard no., builder |
+| [APL Oceania](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436070/apl-oceania) | 9436070 | beam |
+| CMA CGM Abu Dhabi | 9802499 | yard no. |
 | CMA CGM Alhambra | 9961336 | home port |
-| CMA CGM Aristote | 9360154 | yard no. |
+| [CMA CGM Argentina](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839909/cma-cgm-argentina) | 9839909 | beam |
+| [CMA CGM Aristote](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9360154/cma-cgm-aristote) | 9360154 | yard no. |
 | CMA CGM Arkansas | 9722651 | yard no. |
 | CMA CGM Concorde | 9839208 | yard no. |
+| [CMA CGM Debussy](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9445576/cma-cgm-debussy) | 9445576 | beam |
 | CMA CGM Escurial | 9961374 | home port |
 | CMA CGM Francoise Sagan | 9356696 | yard no. |
 | CMA CGM Grand Palais | 9987225 | home port |
 | CMA CGM Indianapolis | 9953717 | builder |
 | CMA CGM Jacques Junior | 9722716 | yard no. |
-| CMA CGM Khao Sok | 9925837 | builder |
-| CMA CGM Kribi | 9694543 | yard no. |
+| [CMA CGM Kribi](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9694543/cma-cgm-kribi) | 9694543 | yard no. |
 | CMA CGM Laguna | 9938171 | home port |
-| CMA CGM Lekki | 9694555 | yard no. |
+| [CMA CGM Lekki](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9694555/cma-cgm-lekki) | 9694555 | yard no. |
 | CMA CGM Leo | 9399208 | yard no. |
 | CMA CGM Libra | 9399193 | yard no. |
+| CMA CGM Lorenzaccio | 1021104 | yard no., home port, builder |
 | CMA CGM Monaco | 9946075 | builder |
-| CMA CGM Niagara | 9722675 | yard no. |
-| CMA CGM Norma | 9299812 | yard no. |
+| [CMA CGM Niagara](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9722675/cma-cgm-niagara) | 9722675 | yard no. |
+| [CMA CGM Norma](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9299812/cma-cgm-norma) | 9299812 | yard no. |
 | CMA CGM Osaka | 9400291 | yard no. |
 | CMA CGM Petra | 9977701 | home port |
-| CMA CGM Phoenix | 9597501 | home port |
-| CMA CGM Platon | 9362437 | yard no. |
-| CMA CGM Puget | 9248124 | yard no. |
-| [CMA CGM Rodolphe](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729075/cma-cgm-rodolphe) | 9729075 | builder |
-| CMA CGM Saigon | 9357547 | builder |
+| [CMA CGM Platon](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9362437/cma-cgm-platon) | 9362437 | yard no. |
+| [CMA CGM Puget](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9248124/cma-cgm-puget) | 9248124 | yard no. |
+| CMA CGM Rodolphe | 9729075 | builder |
+| CMA CGM Santos | 9649835 | yard no. |
 | CMA CGM Sorbonne | 9839210 | yard no. |
 | CMA CGM Tanya | 9722704 | yard no. |
-| CMA CGM Tokyo | 9629380 | beam |
+| [CMA CGM Tigris](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9705067/cma-cgm-tigris) | 9705067 | yard no. |
+| [CMA CGM Tokyo](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9629380/cma-cgm-tokyo) | 9629380 | beam |
+| [CMA CGM Ural](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9705079/cma-cgm-ural) | 9705079 | yard no. |
 | CMA CGM Visby | 9961324 | home port |
 | CMA CGM Xiamen | 9400069 | yard no. |
-| President Grant | 9938339 | home port |
+| Mont Ventoux | 9129586 | yard no., builder |
+| [President Grant](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938339/president-grant) | 9938339 | home port |
 | President JQ Adams | 9938327 | home port |
-| President LB Johnson | 9938377 | home port |
-| President Monroe | 9938365 | home port |
+| [President LB Johnson](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938377/president-lb-johnson) | 9938377 | home port |
+| [President Monroe](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938365/president-monroe) | 9938365 | home port |
 
+### Lloyd's Register (16)
+
+| Ship | IMO | Missing |
+|---|---|---|
+| CMA CGM Chile | 9839935 | yard no., home port |
+| CMA CGM Daytona | 9976654 | yard no., home port, builder |
+| CMA CGM Dolomites | 9926221 | yard no., home port |
+| CMA CGM Estoril | 9964297 | yard no., home port |
+| CMA CGM Etosha | 9926219 | yard no., home port |
+| CMA CGM Hope | 9897755 | yard no., home port |
+| CMA CGM Iguacu | 9859131 | yard no. |
+| CMA CGM Le Mans | 9994125 | yard no., home port, builder |
+| CMA CGM Masai Mara | 9925825 | yard no., home port |
+| CMA CGM Monza | 9953808 | yard no., home port, builder |
+| CMA CGM Scandola | 9859129 | yard no. |
+| CMA CGM Silverstone | 9953793 | yard no., home port |
+| CMA CGM Unity | 9897767 | yard no., home port |
+| CMA CGM Valencia | 9322358 | yard no., home port |
+| CMA CGM Zingaro | 9926192 | yard no., home port |
+| Edison | 9463011 | yard no., home port |
+
+### Not listed by IACS (1)
+
+| Ship | IMO | Missing |
+|---|---|---|
+| CMA CGM Lyra | 9410806 | yard no. |
 
 ## Ships with no Wikidata item
 
