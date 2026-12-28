@@ -3,7 +3,15 @@
 - **No end date:** 35
 - **A date but no source:** 2
 
-Current as of 28 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
+Current as of 28 December 2026. It assumes the lines in next_quickstatements.txt are run. The unknown-value lines in royal_navy_ends_unknown.txt cover the ships under No end date. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
+
+## Questions for you
+
+- **HMS Diana** ([Q5632136](https://www.wikidata.org/wiki/Q5632136)): The article calls her an East India Company steamer. Should she be on the Royal Navy list?
+- **HMS Northbrook** ([Q131303247](https://www.wikidata.org/wiki/Q131303247)): Listed as a Royal Indian Marine troopship. Did the Royal Navy ever operate her?
+- **HMS Melik** ([Q131303085](https://www.wikidata.org/wiki/Q131303085)): The Melik Society says she was ordered for the Egyptian Army. Should she be on the list?
+- **HMS Wolf (1826)** ([Q131400747](https://www.wikidata.org/wiki/Q131400747), [Q131400754](https://www.wikidata.org/wiki/Q131400754)): Are these two items the same ship? If so, please merge them.
+- **HMS Ranger (1840)** ([Q131401338](https://www.wikidata.org/wiki/Q131401338)): I found no Alert-class Ranger of 1840. Is this item a mistake or a duplicate?
 
 ## Pages to save
 
