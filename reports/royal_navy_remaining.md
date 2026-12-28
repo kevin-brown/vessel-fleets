@@ -18,6 +18,13 @@ I cannot fetch these myself. Save any you can and upload them.
 - [HMS Endeavour](https://www.naval-history.net/OWShips-WW1-18-HMS_Endeavour.htm) ([item](https://www.wikidata.org/wiki/Q131302904))
 - [HMS Lord Minto](https://www.naval-history.net/OWShips-WW1-31-HMS_Lord_Minto.htm) ([item](https://www.wikidata.org/wiki/Q131308238))
 
+### Direct pages found by web search
+
+- [Emil L. Boas](https://www.tynebuiltships.co.uk/E-Ships/emillboas1912.html) ([item](https://www.wikidata.org/wiki/Q131304069)): search result says she was returned to her owners in December 1919
+- [HMS Northbrook](https://www.naval-history.net/OWShips-WW1-75-RIMS_Northbrook.htm) ([item](https://www.wikidata.org/wiki/Q131303247)): listed as Royal Indian Marine, so she may not belong on this list
+- [HMS Dee (1832)](https://www.pdavis.nl/ShowShip.php?id=1330) ([item](https://www.wikidata.org/wiki/Q131402038)): search result gives her fate as 1871
+- [HMS Wolf (1826)](https://pdavis.nl/ShowShip.php?id=2308) ([item](https://www.wikidata.org/wiki/Q131400747)): search result gives 1878; two items share this ship and may be duplicates
+
 ### Dreadnought Project (search links; there may be no page for a ship)
 
 - HMS Avoca: [search for Avoca](https://www.dreadnoughtproject.org/tfs/index.php?search=Avoca) ([item](https://www.wikidata.org/wiki/Q131303777))
