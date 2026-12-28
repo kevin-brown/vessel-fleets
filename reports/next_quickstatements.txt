@@ -143,3 +143,6 @@ Q5631611|P879|"M2608"|S854|"https://www.battleships-cruisers.co.uk/ship.php?Ship
 Q550478|P527|Q143221255|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=HMS_Mimi_and_HMS_Toutou&oldid=1376052960"|S813|+2026-12-28T00:00:00Z/11
 Q550478|P527|Q143221256|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=HMS_Mimi_and_HMS_Toutou&oldid=1376052960"|S813|+2026-12-28T00:00:00Z/11
 Q143221255|P137|Q172771|P582|+1920-00-00T00:00:00Z/8|S854|"https://web.archive.org/web/20110721100923/http://www.nhcra-online.org/20c/africa15.htm"|S813|+2026-12-28T00:00:00Z/11
+Q131308252|P137|Q172771|P580|+1915-05-00T00:00:00Z/10|S854|"https://www.naval-history.net/Oxon01-ShipList2.htm"|S813|+2026-12-28T00:00:00Z/11
+Q131308252|P137|Q172771|P582|+1920-00-00T00:00:00Z/9|S854|"https://www.naval-history.net/Oxon01-ShipList2.htm"|S813|+2026-12-28T00:00:00Z/11
+Q131308252|P1093|186|S854|"https://www.naval-history.net/Oxon01-ShipList2.htm"|S813|+2026-12-28T00:00:00Z/11
