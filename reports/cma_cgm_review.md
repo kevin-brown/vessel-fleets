@@ -17,7 +17,7 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 
 | Source | Ships | Items |
 |---|---|---|
-| CMA CGM ship pages | 111 | 268 |
+| CMA CGM ship pages | 105 | 244 |
 | IMO GISIS | 21 | 33 |
 | ABS | 1 | 5 |
 | Bureau Veritas | 1 | 1 |
@@ -26,12 +26,6 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 
 | Ship | IMO | Could fill | Link |
 |---|---|---|---|
-| CMA CGM Alexandria | 9306483 | TEU, deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9306483/cma-cgm-alexandria) |
-| CMA CGM Aliaga | 9323039 | TEU, deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9323039/cma-cgm-aliaga) |
-| CMA CGM Ambarli | 9436422 | TEU, deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436422/cma-cgm-ambarli) |
-| CMA CGM Cleveland | 9526502 | TEU, deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9526502/cma-cgm-cleveland) |
-| CMA CGM Congo | 9679892 | TEU, deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9679892/cma-cgm-congo) |
-| CMA CGM Helium | 9996721 | TEU, deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996721/cma-cgm-helium) |
 | CMA CGM Iron | 9996678 | TEU, deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996678/cma-cgm-iron) |
 | CMA CGM Kribi | 9694543 | TEU, deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9694543/cma-cgm-kribi) |
 | CMA CGM Krypton | 9996733 | TEU, deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996733/cma-cgm-krypton) |
