@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 79
+- **No end date:** 78
 - **A date but no source:** 2
 
 Current as of 28 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -27,11 +27,10 @@ Current as of 28 December 2026. It assumes the lines already in the other QuickS
 | HMS Investigator | [Q5632884](https://www.wikidata.org/wiki/Q5632884) | 1823 survey vessel | [article](https://en.wikipedia.org/wiki/HMS_Investigator_%281823%29) |  |
 | HMS Ranger | [Q131401338](https://www.wikidata.org/wiki/Q131401338) | 1840 Alert-class brig-sloop |  |  |
 
-### 1860 to 1913 (38)
+### 1860 to 1913 (37)
 
 | Ship | Item | Description | Wikipedia | Three Decks |
 |---|---|---|---|---|
-| HMS Thistle | [Q131308289](https://www.wikidata.org/wiki/Q131308289) | 1881 steam yacht |  |  |
 | HMS Dalhousie | [Q131303237](https://www.wikidata.org/wiki/Q131303237) | 1886 troopship |  |  |
 | HMS Marathon | [Q122147721](https://www.wikidata.org/wiki/Q122147721) | 1887 Marathon-class cruiser |  |  |
 | Orotava | [Q131304258](https://www.wikidata.org/wiki/Q131304258) | 1889 steamship converted to armed merchantman |  |  |
