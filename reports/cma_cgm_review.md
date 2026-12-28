@@ -15,20 +15,22 @@
 
 | Source | Ships | Items |
 |---|---|---|
-| IMO GISIS | 26 | 26 |
-| CMA CGM ship pages | 16 | 16 |
+| IMO GISIS | 28 | 28 |
+| CMA CGM ship pages | 11 | 11 |
 
 ## IMO GISIS
 
 | Ship | IMO | Could fill | Link |
 |---|---|---|---|
 | CMA CGM Abidjan | 9323481 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9323481) |
+| CMA CGM Chiwan | 9224312 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9224312) |
 | CMA CGM Chopin | 9280603 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9280603) |
 | CMA CGM Estoril | 9964297 | name history | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9964297) |
 | CMA CGM Figaro | 9450600 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9450600) |
 | CMA CGM Fort St Georges | 9261918 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9261918) |
 | CMA CGM Ivanhoe | 9365805 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9365805) |
 | CMA CGM Le Mans | 9994125 | name history | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9994125) |
+| CMA CGM Malta | 9301433 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9301433) |
 | CMA CGM Mozart | 9280615 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9280615) |
 | CMA CGM Osaka | 9400291 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9400291) |
 | CMA CGM Pemba | 9374442 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9374442) |
@@ -53,11 +55,6 @@
 
 | Ship | IMO | Could fill | Link |
 |---|---|---|---|
-| APL Columbus | 9597525 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597525/apl-columbus) |
-| APL New York | 9597484 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597484/apl-new-york) |
-| APL Vancouver | 9597472 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597472/apl-vancouver) |
-| BLPL Trust | 9119660 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9119660/blpl-trust) |
-| Belitaki | 9152923 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9152923/belitaki) |
 | CMA CGM Amazon | 9706308 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9706308/cma-cgm-amazon) |
 | CMA CGM Baalbeck | 9977713 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9977713/cma-cgm-baalbeck) |
 | CMA CGM Barracuda | 9322475 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9322475/cma-cgm-barracuda) |
@@ -186,7 +183,6 @@ Ships built in 2005 or earlier whose history is incomplete on Wikidata and in th
 | [APL Jeddah](https://www.wikidata.org/wiki/Q143223531) | 9234111 | 2001 | launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229234111%22) |
 | [APL Scotland](https://www.wikidata.org/wiki/Q143223537) | 9218662 | 2001 | launch date, completion date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229218662%22) |
 | [CMA CGM Asini](https://www.wikidata.org/wiki/Q83604707) | 9224518 | 2001 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229224518%22) |
-| [CMA CGM Chiwan](https://www.wikidata.org/wiki/Q114988068) | 9224312 | 2001 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229224312%22) |
 | [Tonsberg](https://www.wikidata.org/wiki/Q84054609) | 9216999 | 2001 | keel date, launch date, completion date | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229216999%22) |
 | [APL Pusan](https://www.wikidata.org/wiki/Q84266014) | 9234123 | 2002 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229234123%22) |
 | [CMA CGM Eiffel](https://www.wikidata.org/wiki/Q106319806) | 9248112 | 2002 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229248112%22) |
@@ -194,7 +190,6 @@ Ships built in 2005 or earlier whose history is incomplete on Wikidata and in th
 | [CMA CGM Hong Kong](https://www.wikidata.org/wiki/Q83644916) | 9218686 | 2002 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229218686%22) |
 | [CMA CGM Sahara](https://www.wikidata.org/wiki/Q52350310) | 9220861 | 2002 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229220861%22) |
 | [Lodur](https://www.wikidata.org/wiki/Q52350190) | 9219381 | 2003 | keel date, launch date, completion date | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229219381%22) |
-| [CMA CGM Malta](https://www.wikidata.org/wiki/Q84260816) | 9301433 | 2004 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229301433%22) |
 | [CMA CGM Alexandria](https://www.wikidata.org/wiki/Q83632218) | 9306483 | 2005 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229306483%22) |
 | [CMA CGM Ningbo](https://www.wikidata.org/wiki/Q84264430) | 9295218 | 2005 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229295218%22) |
 | [CMA CGM Paranagua](https://www.wikidata.org/wiki/Q84260670) | 9246683 | 2005 | keel date, launch date, dated former names | [search](https://www.google.com/search?q=site%3Ascheepvaartwest.be%20%229246683%22) |
