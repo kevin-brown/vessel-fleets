@@ -219,17 +219,15 @@ Their register and CMA CGM page have been read or cannot supply these (Lloyd's R
 
 | Ship | IMO | Missing |
 |---|---|---|
-| CMA CGM Daytona | [9976654](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9976654) | yard no., builder, TEU |
-| CMA CGM Le Mans | [9994125](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9994125) | yard no., builder, TEU |
 | CMA CGM Lorenzaccio | [1021104](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1021104) | yard no., home port, builder |
-| CMA CGM Monza | [9953808](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9953808) | yard no., builder, TEU |
 | CMA CGM Chile | [9839935](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9839935) | yard no., home port |
+| CMA CGM Daytona | [9976654](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9976654) | yard no., TEU |
 | CMA CGM Dolomites | [9926221](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9926221) | yard no., home port |
 | CMA CGM Estoril | [9964297](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9964297) | yard no., TEU |
 | CMA CGM Etosha | [9926219](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9926219) | yard no., home port |
-| CMA CGM Indianapolis | [9953717](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9953717) | builder, TEU |
+| CMA CGM Le Mans | [9994125](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9994125) | yard no., TEU |
 | CMA CGM Masai Mara | [9925825](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9925825) | yard no., home port |
-| CMA CGM Monaco | [9946075](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9946075) | builder, TEU |
+| CMA CGM Monza | [9953808](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9953808) | yard no., TEU |
 | CMA CGM Silverstone | [9953793](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9953793) | yard no., TEU |
 | CMA CGM Valencia | [9322358](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9322358) | yard no., home port |
 | CMA CGM Zingaro | [9926192](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9926192) | yard no., home port |
@@ -242,11 +240,13 @@ Their register and CMA CGM page have been read or cannot supply these (Lloyd's R
 | CMA CGM Francoise Sagan | [9356696](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9356696) | yard no. |
 | CMA CGM Hope | [9897755](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9897755) | yard no. |
 | CMA CGM Iguacu | [9859131](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9859131) | yard no. |
+| CMA CGM Indianapolis | [9953717](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9953717) | TEU |
 | CMA CGM Kribi | [9694543](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9694543) | yard no. |
 | CMA CGM Laguna | [9938171](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9938171) | home port |
 | CMA CGM Lekki | [9694555](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9694555) | yard no. |
 | CMA CGM Leo | [9399208](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9399208) | yard no. |
 | CMA CGM Libra | [9399193](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9399193) | yard no. |
+| CMA CGM Monaco | [9946075](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9946075) | TEU |
 | CMA CGM Norma | [9299812](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9299812) | yard no. |
 | CMA CGM Petra | [9977701](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9977701) | home port |
 | CMA CGM Platon | [9362437](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9362437) | yard no. |
