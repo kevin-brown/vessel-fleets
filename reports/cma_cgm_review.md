@@ -15,14 +15,12 @@
 
 | Source | Ships | Items |
 |---|---|---|
-| IMO GISIS | 28 | 28 |
+| IMO GISIS | 26 | 26 |
 
 ## IMO GISIS
 
 | Ship | IMO | Could fill | Link |
 |---|---|---|---|
-| CMA CGM Chiwan | 9224312 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9224312) |
-| CMA CGM Chopin | 9280603 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9280603) |
 | CMA CGM Figaro | 9450600 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9450600) |
 | CMA CGM Fort St Georges | 9261918 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9261918) |
 | CMA CGM Ivanhoe | 9365805 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9365805) |
