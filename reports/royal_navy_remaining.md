@@ -5,6 +5,38 @@
 
 Current as of 28 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
 
+## Pages to save
+
+I cannot fetch these myself. Save any you can and upload them.
+
+### Naval-History.net (the page exists; my request was turned away)
+
+- [HMS Avoca](https://www.naval-history.net/OWShips-WW1-08-HMS_Avoca.htm) ([item](https://www.wikidata.org/wiki/Q131303777))
+- [HMS City of London](https://www.naval-history.net/OWShips-WW1-08-HMS_City_of_London.htm) ([item](https://www.wikidata.org/wiki/Q131303834))
+- [HMS Andes](https://www.naval-history.net/OWShips-WW1-08-HMS_Andes.htm) ([item](https://www.wikidata.org/wiki/Q131303516))
+- [SS Patuca](https://www.naval-history.net/OWShips-WW1-08-HMS_Patuca.htm) ([item](https://www.wikidata.org/wiki/Q131304771))
+- [HMS Endeavour](https://www.naval-history.net/OWShips-WW1-18-HMS_Endeavour.htm) ([item](https://www.wikidata.org/wiki/Q131302904))
+- [HMS Lord Minto](https://www.naval-history.net/OWShips-WW1-31-HMS_Lord_Minto.htm) ([item](https://www.wikidata.org/wiki/Q131308238))
+
+### Dreadnought Project (search links; there may be no page for a ship)
+
+- HMS Avoca: [search for Avoca](https://www.dreadnoughtproject.org/tfs/index.php?search=Avoca) ([item](https://www.wikidata.org/wiki/Q131303777))
+- HMS City of London: [search for City of London](https://www.dreadnoughtproject.org/tfs/index.php?search=City+of+London) ([item](https://www.wikidata.org/wiki/Q131303834))
+- HMS Andes: [search for Andes](https://www.dreadnoughtproject.org/tfs/index.php?search=Andes) ([item](https://www.wikidata.org/wiki/Q131303516))
+- SS Patuca: [search for Patuca](https://www.dreadnoughtproject.org/tfs/index.php?search=Patuca) ([item](https://www.wikidata.org/wiki/Q131304771))
+- HMS Northbrook: [search for Northbrook](https://www.dreadnoughtproject.org/tfs/index.php?search=Northbrook) ([item](https://www.wikidata.org/wiki/Q131303247))
+- SS Huntsend: [search for Huntsend](https://www.dreadnoughtproject.org/tfs/index.php?search=Huntsend) ([item](https://www.wikidata.org/wiki/Q13431646))
+- Emil L. Boas: [search for Emil L. Boas](https://www.dreadnoughtproject.org/tfs/index.php?search=Emil+L.+Boas) ([item](https://www.wikidata.org/wiki/Q131304069))
+- HMS Helmuth: [search for Helmuth](https://www.dreadnoughtproject.org/tfs/index.php?search=Helmuth) ([item](https://www.wikidata.org/wiki/Q5632753))
+- SS Cavendish: [search for Cavendish](https://www.dreadnoughtproject.org/tfs/index.php?search=Cavendish) ([item](https://www.wikidata.org/wiki/Q131310157))
+- HMS Tomahawk: [search for Tomahawk](https://www.dreadnoughtproject.org/tfs/index.php?search=Tomahawk) ([item](https://www.wikidata.org/wiki/Q130580054))
+- HMS Omega: [search for Omega](https://www.dreadnoughtproject.org/tfs/index.php?search=Omega) ([item](https://www.wikidata.org/wiki/Q129168735))
+- HMS Melik: [search for Melik](https://www.dreadnoughtproject.org/tfs/index.php?search=Melik) ([item](https://www.wikidata.org/wiki/Q131303085))
+
+### Three Decks (no link; search the site by name)
+
+- [HMS Investigator](https://www.wikidata.org/wiki/Q5632884), [HMS Ranger](https://www.wikidata.org/wiki/Q131401338), [HMS Wolf](https://www.wikidata.org/wiki/Q131400747), [HMS Wolf](https://www.wikidata.org/wiki/Q131400754), [HMS Dee](https://www.wikidata.org/wiki/Q131402038), [HMS Bathurst](https://www.wikidata.org/wiki/Q66411727), [HMS Proserpine](https://www.wikidata.org/wiki/Q130600986)
+
 ## A date but no source
 
 | Ship | Item | Description | Date | Wikipedia | Three Decks |
