@@ -2187,8 +2187,6 @@ Q114987966|P2261|32.2U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-gla
 Q114987966|P1093|34749.51|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208875/wadi-alrayan"|S1476|en:"CMA CGM Group fleet: WADI ALRAYAN"|S813|+2026-12-28T00:00:00Z/11
 Q114987966|P2790|18712.7|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208875/wadi-alrayan"|S1476|en:"CMA CGM Group fleet: WADI ALRAYAN"|S813|+2026-12-28T00:00:00Z/11
 Q114987966|P3437|Q187956|P2234|3013U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208875/wadi-alrayan"|S1476|en:"CMA CGM Group fleet: WADI ALRAYAN"|S813|+2026-12-28T00:00:00Z/11
--STATEMENT|Q114987966$EEDDE75B-AD3A-4A3F-9E8A-FB9429506947
-Q114987966|P729|+2002-06-23T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208875/wadi-alrayan"|S1476|en:"CMA CGM Group fleet: WADI ALRAYAN"|S813|+2026-12-28T00:00:00Z/11
 Q114987966|P1448|en:"Wadi Alrayan"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208875/wadi-alrayan"|S1476|en:"CMA CGM Group fleet: WADI ALRAYAN"|S813|+2026-12-28T00:00:00Z/11
 -STATEMENT|Q84727906$40168A6A-1D1E-456B-A88E-36DF3ED6D85C
 CREATE
