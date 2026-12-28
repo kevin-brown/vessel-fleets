@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 89
+- **No end date:** 85
 - **A date but no source:** 2
 
 Current as of 28 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -20,16 +20,12 @@ Current as of 28 December 2026. It assumes the lines already in the other QuickS
 |---|---|---|---|---|
 | Golden Hind | [Q546198](https://www.wikidata.org/wiki/Q546198) | 1577 galleon, flagship of Francis Drake's circumnavigation | [article](https://en.wikipedia.org/wiki/Golden_Hind) |  |
 
-### 1800 to 1859 (12)
+### 1800 to 1859 (8)
 
 | Ship | Item | Description | Wikipedia | Three Decks |
 |---|---|---|---|---|
 | HMS Chatham | [Q130388160](https://www.wikidata.org/wiki/Q130388160) | 1811 Aid-class storeship |  |  |
-| HMS Tanais | [Q130600971](https://www.wikidata.org/wiki/Q130600971) | 1813 Leda-class fifth-rate frigate |  | [7067](https://threedecks.org/index.php?display_type=show_ship&id=7067) |
-| HMS Tiber | [Q130600969](https://www.wikidata.org/wiki/Q130600969) | 1813 Leda-class fifth-rate frigate |  | [7068](https://threedecks.org/index.php?display_type=show_ship&id=7068) |
-| HMS Psyche | [Q5633912](https://www.wikidata.org/wiki/Q5633912) | 1814 fourth-rate frigate | [article](https://en.wikipedia.org/wiki/HMS_Psyche_%281814%29) | [6016](https://threedecks.org/index.php?display_type=show_ship&id=6016) |
 | HMS Investigator | [Q5632884](https://www.wikidata.org/wiki/Q5632884) | 1823 survey vessel | [article](https://en.wikipedia.org/wiki/HMS_Investigator_%281823%29) |  |
-| HMS Crocodile | [Q130609962](https://www.wikidata.org/wiki/Q130609962) | 1825 Atholl-class corvette |  | [3745](https://threedecks.org/index.php?display_type=show_ship&id=3745) |
 | HMS Swift | [Q131401331](https://www.wikidata.org/wiki/Q131401331) | 1835 Alert-class brig-sloop |  |  |
 | HMS Ranger | [Q131401338](https://www.wikidata.org/wiki/Q131401338) | 1840 Alert-class brig-sloop |  |  |
 | HMS Spy | [Q131401059](https://www.wikidata.org/wiki/Q131401059) | 1841 Pandora-class brig-sloop |  |  |
