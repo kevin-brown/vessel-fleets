@@ -288,3 +288,53 @@ Q143076208|P532|Q23800|S854|"https://mrv.emsa.europa.eu/#public/emission-report"
 Q143076112|P532|Q3748|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v121-25122026-EU MRV Publication of information"|S577|+2026-12-25T00:00:00Z/11|S813|+2026-12-28T00:00:00Z/11
 Q143076117|P532|Q23800|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v121-25122026-EU MRV Publication of information"|S577|+2026-12-25T00:00:00Z/11|S813|+2026-12-28T00:00:00Z/11
 Q143076218|P532|Q3748|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v121-25122026-EU MRV Publication of information"|S577|+2026-12-25T00:00:00Z/11|S813|+2026-12-28T00:00:00Z/11
+Q117022695|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: MAIRA"|S813|+2026-12-27T00:00:00Z/11
+Q117022695|P3437|Q187956|P2234|2506U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: MAIRA"|S813|+2026-12-27T00:00:00Z/11
+Q117022695|P8047|Q804|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/18084/202611"|S1476|en:"RINA Register Book: MAIRA (IMO 9203502), number 88548"|S813|+2026-12-28T00:00:00Z/11
+Q117022695|P532|Q3306|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/18084/202611"|S1476|en:"RINA Register Book: MAIRA (IMO 9203502), number 88548"|S813|+2026-12-28T00:00:00Z/11
+Q117022695|P2317|"3FHC3"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/18084/202611"|S1476|en:"RINA Register Book: MAIRA (IMO 9203502), number 88548"|S813|+2026-12-28T00:00:00Z/11
+Q117022695|P1093|25294|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/18084/202611"|S1476|en:"RINA Register Book: MAIRA (IMO 9203502), number 88548"|S813|+2026-12-28T00:00:00Z/11
+Q117022695|P2790|13795|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/18084/202611"|S1476|en:"RINA Register Book: MAIRA (IMO 9203502), number 88548"|S813|+2026-12-28T00:00:00Z/11
+Q117022695|P4519|33364U191118|P1013|Q1332978|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/18084/202611"|S1476|en:"RINA Register Book: MAIRA (IMO 9203502), number 88548"|S813|+2026-12-28T00:00:00Z/11
+Q117022695|P2043|207U11573|P1013|Q2358152|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/18084/202611"|S1476|en:"RINA Register Book: MAIRA (IMO 9203502), number 88548"|S813|+2026-12-28T00:00:00Z/11
+Q117022695|P2261|29.8U11573|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/18084/202611"|S1476|en:"RINA Register Book: MAIRA (IMO 9203502), number 88548"|S813|+2026-12-28T00:00:00Z/11
+Q117022695|P2262|11.605U11573|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/18084/202611"|S1476|en:"RINA Register Book: MAIRA (IMO 9203502), number 88548"|S813|+2026-12-28T00:00:00Z/11
+Q117022695|P617|"1303"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/18084/202611"|S1476|en:"RINA Register Book: MAIRA (IMO 9203502), number 88548"|S813|+2026-12-28T00:00:00Z/11
+Q117022696|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: NIKOLAS"|S813|+2026-12-27T00:00:00Z/11
+Q117022696|P3437|Q187956|P2234|2506U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: NIKOLAS"|S813|+2026-12-27T00:00:00Z/11
+Q117022696|P8047|Q804|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/18083/202611"|S1476|en:"RINA Register Book: NIKOLAS (IMO 9203526), number 88547"|S813|+2026-12-28T00:00:00Z/11
+Q117022696|P532|Q3306|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/18083/202611"|S1476|en:"RINA Register Book: NIKOLAS (IMO 9203526), number 88547"|S813|+2026-12-28T00:00:00Z/11
+Q117022696|P2317|"3FIJ"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/18083/202611"|S1476|en:"RINA Register Book: NIKOLAS (IMO 9203526), number 88547"|S813|+2026-12-28T00:00:00Z/11
+Q117022696|P1093|25294|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/18083/202611"|S1476|en:"RINA Register Book: NIKOLAS (IMO 9203526), number 88547"|S813|+2026-12-28T00:00:00Z/11
+Q117022696|P2790|13795|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/18083/202611"|S1476|en:"RINA Register Book: NIKOLAS (IMO 9203526), number 88547"|S813|+2026-12-28T00:00:00Z/11
+Q117022696|P4519|33443U191118|P1013|Q1332978|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/18083/202611"|S1476|en:"RINA Register Book: NIKOLAS (IMO 9203526), number 88547"|S813|+2026-12-28T00:00:00Z/11
+Q117022696|P2043|207U11573|P1013|Q2358152|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/18083/202611"|S1476|en:"RINA Register Book: NIKOLAS (IMO 9203526), number 88547"|S813|+2026-12-28T00:00:00Z/11
+Q117022696|P2261|29.8U11573|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/18083/202611"|S1476|en:"RINA Register Book: NIKOLAS (IMO 9203526), number 88547"|S813|+2026-12-28T00:00:00Z/11
+Q117022696|P2262|11.605U11573|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/18083/202611"|S1476|en:"RINA Register Book: NIKOLAS (IMO 9203526), number 88547"|S813|+2026-12-28T00:00:00Z/11
+Q117022696|P617|"1307"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/18083/202611"|S1476|en:"RINA Register Book: NIKOLAS (IMO 9203526), number 88547"|S813|+2026-12-28T00:00:00Z/11
+Q84054609|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: TONSBERG"|S813|+2026-12-27T00:00:00Z/11
+Q84054609|P3437|Q187956|P2234|6077U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: TONSBERG"|S813|+2026-12-27T00:00:00Z/11
+Q84054609|P8047|Q1014|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/29087/202611"|S1476|en:"RINA Register Book: TONSBERG (IMO 9216999), number 100864"|S813|+2026-12-28T00:00:00Z/11
+Q84054609|P532|Q3748|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/29087/202611"|S1476|en:"RINA Register Book: TONSBERG (IMO 9216999), number 100864"|S813|+2026-12-28T00:00:00Z/11
+Q84054609|P2317|"A8HL5"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/29087/202611"|S1476|en:"RINA Register Book: TONSBERG (IMO 9216999), number 100864"|S813|+2026-12-28T00:00:00Z/11
+Q84054609|P1093|65059|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/29087/202611"|S1476|en:"RINA Register Book: TONSBERG (IMO 9216999), number 100864"|S813|+2026-12-28T00:00:00Z/11
+Q84054609|P2790|38115|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/29087/202611"|S1476|en:"RINA Register Book: TONSBERG (IMO 9216999), number 100864"|S813|+2026-12-28T00:00:00Z/11
+Q84054609|P4519|72650U191118|P1013|Q1332978|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/29087/202611"|S1476|en:"RINA Register Book: TONSBERG (IMO 9216999), number 100864"|S813|+2026-12-28T00:00:00Z/11
+Q84054609|P2043|274.67U11573|P1013|Q2358152|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/29087/202611"|S1476|en:"RINA Register Book: TONSBERG (IMO 9216999), number 100864"|S813|+2026-12-28T00:00:00Z/11
+Q84054609|P2261|40U11573|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/29087/202611"|S1476|en:"RINA Register Book: TONSBERG (IMO 9216999), number 100864"|S813|+2026-12-28T00:00:00Z/11
+Q84054609|P2262|14.5U11573|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/29087/202611"|S1476|en:"RINA Register Book: TONSBERG (IMO 9216999), number 100864"|S813|+2026-12-28T00:00:00Z/11
+Q84054609|P617|"1309"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/29087/202611"|S1476|en:"RINA Register Book: TONSBERG (IMO 9216999), number 100864"|S813|+2026-12-28T00:00:00Z/11
+Q18763104|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: PAULINE RUSS"|S813|+2026-12-27T00:00:00Z/11
+Q18763104|P3437|Q187956|P2234|303U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: PAULINE RUSS"|S813|+2026-12-27T00:00:00Z/11
+Q18763104|P8047|Q45|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/23555/202611"|S1476|en:"RINA Register Book: PAULINE RUSS (IMO 9198989), number 95487"|S813|+2026-12-28T00:00:00Z/11
+Q18763104|P2317|"CQIE7"|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/23555/202611"|S1476|en:"RINA Register Book: PAULINE RUSS (IMO 9198989), number 95487"|S813|+2026-12-28T00:00:00Z/11
+Q18763104|P1093|10488|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/23555/202611"|S1476|en:"RINA Register Book: PAULINE RUSS (IMO 9198989), number 95487"|S813|+2026-12-28T00:00:00Z/11
+Q18763104|P2790|3146|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/23555/202611"|S1476|en:"RINA Register Book: PAULINE RUSS (IMO 9198989), number 95487"|S813|+2026-12-28T00:00:00Z/11
+Q18763104|P4519|7296U191118|P1013|Q1332978|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/23555/202611"|S1476|en:"RINA Register Book: PAULINE RUSS (IMO 9198989), number 95487"|S813|+2026-12-28T00:00:00Z/11
+Q18763104|P2043|153.42U11573|P1013|Q2358152|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/23555/202611"|S1476|en:"RINA Register Book: PAULINE RUSS (IMO 9198989), number 95487"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q18763104$2E28B253-650A-44C1-881E-02723906752D
+Q18763104|P2261|20.6U11573|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/23555/202611"|S1476|en:"RINA Register Book: PAULINE RUSS (IMO 9198989), number 95487"|S813|+2026-12-28T00:00:00Z/11
+Q18763104|P2262|14.15U11573|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/23555/202611"|S1476|en:"RINA Register Book: PAULINE RUSS (IMO 9198989), number 95487"|S813|+2026-12-28T00:00:00Z/11
+Q117022695|P176|Q489243|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/18084/202611"|S1476|en:"RINA Register Book: MAIRA (IMO 9203502), number 88548"|S813|+2026-12-28T00:00:00Z/11
+Q117022696|P176|Q489243|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/18083/202611"|S1476|en:"RINA Register Book: NIKOLAS (IMO 9203526), number 88547"|S813|+2026-12-28T00:00:00Z/11
+Q18763104|P532|Q26253|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/23555/202611"|S1476|en:"RINA Register Book: PAULINE RUSS (IMO 9198989), number 95487"|S813|+2026-12-28T00:00:00Z/11

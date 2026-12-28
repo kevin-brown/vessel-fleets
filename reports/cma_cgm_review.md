@@ -17,10 +17,9 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 
 | Source | Ships | Items |
 |---|---|---|
-| CMA CGM ship pages | 172 | 530 |
-| IMO GISIS | 46 | 178 |
+| CMA CGM ship pages | 172 | 500 |
+| IMO GISIS | 41 | 153 |
 | China Classification Society | 13 | 104 |
-| RINA | 5 | 45 |
 | Lloyd's Register | 17 | 43 |
 | Bureau Veritas | 17 | 40 |
 | ClassNK | 2 | 18 |
@@ -66,20 +65,15 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | ISEACO FORTUNE | 9138159 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9138159/iseaco-fortune) |
 | JIN YU FU TONG | 1150046 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1150046/jin-yu-fu-tong) |
 | LAN HAI CHANG AN | 1032232 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1032232/lan-hai-chang-an) |
-| MAIRA | 9203502 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9203502/maira) |
 | NICOLA | 9179567 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9179567/nicola) |
-| NIKOLAS | 9203526 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9203526/nikolas) |
-| PAULINE RUSS | 9198989 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9198989/pauline-russ) |
 | SEA OF LUCK | 9202481 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9202481/sea-of-luck) |
 | SEATRADE BELGIE | 1108471 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1108471/seatrade-belgie) |
 | SHUN LONG | 9159646 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9159646/shun-long) |
 | SIMPLY THE BEST | 1146631 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1146631/simply-the-best) |
 | TB TAIYUAN | 9157648 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9157648/tb-taiyuan) |
-| TONSBERG | 9216999 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9216999/tonsberg) |
 | WADI ALRAYAN | 9208875 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208875/wadi-alrayan) |
 | XIN YONG CHANG 28 | 1140390 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1140390/xin-yong-chang-28) |
 | XUAN TENG JI YUN | 1023164 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1023164/xuan-teng-ji-yun) |
-| ZHU CHENG 01 | 1152915 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1152915/zhu-cheng-01) |
 | ZHUO YUE YUAN YANG | 1121667 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1121667/zhuo-yue-yuan-yang) |
 | CMA CGM Tokyo | 9629380 | beam, TEU, deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9629380/cma-cgm-tokyo) |
 | APL Oceania | 9436070 | beam, TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436070/apl-oceania) |
@@ -195,14 +189,19 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | LION | 9208356 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208356/lion) |
 | LODUR | 9219381 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9219381/lodur) |
 | LUCKY BLESSING | 9182021 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9182021/lucky-blessing) |
+| MAIRA | 9203502 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9203502/maira) |
 | MIDAS | 9002659 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9002659/midas) |
+| NIKOLAS | 9203526 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9203526/nikolas) |
+| PAULINE RUSS | 9198989 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9198989/pauline-russ) |
 | President Bush | 9938353 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938353/president-bush) |
 | President Carter | 9938389 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938389/president-carter) |
 | President Grant | 9938339 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938339/president-grant) |
 | President LB Johnson | 9938377 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938377/president-lb-johnson) |
 | President Monroe | 9938365 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938365/president-monroe) |
 | SEATRADE NEDERLAND | 1108469 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1108469/seatrade-nederland) |
+| TONSBERG | 9216999 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9216999/tonsberg) |
 | WANEN | 9155377 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9155377/wanen) |
+| ZHU CHENG 01 | 1152915 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1152915/zhu-cheng-01) |
 
 ## IMO GISIS
 
@@ -226,20 +225,15 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | ISEACO FORTUNE | 9138159 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9138159) |
 | JIN YU FU TONG | 1150046 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1150046) |
 | LAN HAI CHANG AN | 1032232 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1032232) |
-| MAIRA | 9203502 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9203502) |
 | NICOLA | 9179567 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9179567) |
-| NIKOLAS | 9203526 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9203526) |
-| PAULINE RUSS | 9198989 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9198989) |
 | SEA OF LUCK | 9202481 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9202481) |
 | SEATRADE BELGIE | 1108471 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1108471) |
 | SHUN LONG | 9159646 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9159646) |
 | SIMPLY THE BEST | 1146631 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1146631) |
 | TB TAIYUAN | 9157648 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9157648) |
-| TONSBERG | 9216999 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9216999) |
 | WADI ALRAYAN | 9208875 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9208875) |
 | XIN YONG CHANG 28 | 1140390 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1140390) |
 | XUAN TENG JI YUN | 1023164 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1023164) |
-| ZHU CHENG 01 | 1152915 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1152915) |
 | ZHUO YUE YUAN YANG | 1121667 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1121667) |
 | CMA CGM Abidjan | 9323481 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9323481) |
 | CMA CGM Figaro | 9450600 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9450600) |
@@ -272,16 +266,6 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | LAN HAI CHANG AN | 1032232 | deadweight, home port, builder, beam, flag, call sign, build date, tonnage | [search](https://www.ccs.org.cn/ccswzen/) |
 | XIN YONG CHANG 28 | 1140390 | deadweight, home port, builder, beam, flag, call sign, build date, tonnage | [search](https://www.ccs.org.cn/ccswzen/) |
 | ZHUO YUE YUAN YANG | 1121667 | deadweight, home port, builder, beam, flag, call sign, build date, tonnage | [search](https://www.ccs.org.cn/ccswzen/) |
-
-## RINA
-
-| Ship | IMO | Could fill | Link |
-|---|---|---|---|
-| MAIRA | 9203502 | deadweight, yard no., home port, builder, beam, flag, call sign, build date, tonnage | [search](https://www.leonardoinfo.com/) |
-| NIKOLAS | 9203526 | deadweight, yard no., home port, builder, beam, flag, call sign, build date, tonnage | [search](https://www.leonardoinfo.com/) |
-| PAULINE RUSS | 9198989 | deadweight, yard no., home port, builder, beam, flag, call sign, build date, tonnage | [search](https://www.leonardoinfo.com/) |
-| TONSBERG | 9216999 | deadweight, yard no., home port, builder, beam, flag, call sign, build date, tonnage | [search](https://www.leonardoinfo.com/) |
-| ZHU CHENG 01 | 1152915 | deadweight, yard no., home port, builder, beam, flag, call sign, build date, tonnage | [search](https://www.leonardoinfo.com/) |
 
 ## Lloyd's Register
 
