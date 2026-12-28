@@ -420,9 +420,9 @@ Grouped by reason. Each ship is in the first group that fits. Only ships still i
 | Royal Navy names | 12 | 3 |
 | Built before 1900, with no leaving date on record | 221 | 248 |
 | Built 1900 to 1945, with no leaving date on record | 262 | 598 |
-| Built 1946 to 1991, with no leaving date on record | 67 | 29 |
+| Built 1946 to 1991, with no leaving date on record | 66 | 29 |
 
-Total still listed: **617**. Not listed: 236 current ships in the register, 37 others from 1992 on, and 413 with no date. Six more ships with pending fixes are listed in their own section at the end. Some of those are probably stale too.
+Total still listed: **616**. Not listed: 236 current ships in the register, 37 others from 1992 on, and 413 with no date. Seven more ships with pending fixes are listed in their own section at the end. Some of those are probably stale too.
 
 ### 1. The register says it is gone (2)
 
@@ -1007,7 +1007,7 @@ Pending in: `next_danfs_quickstatements.txt` (36), `next_unmatched_more_quicksta
 - [USS Summit County](https://www.wikidata.org/wiki/Q7874453): 1945
 - [USS Sweetwater County](https://www.wikidata.org/wiki/Q108207913): 1945
 
-### 6. Built 1946 to 1991, with no leaving date on record (67)
+### 6. Built 1946 to 1991, with no leaving date on record (66)
 
 Weaker: not among the register's commissioned ships, and no leaving date found. The year is the earliest on record.
 
@@ -1074,7 +1074,6 @@ Pending in: `next_danfs_quickstatements.txt` (1), `next_unmatched_more_quickstat
 - [MV Virginian](https://www.wikidata.org/wiki/Q6720175): 1983
 - [MV Capt. Steven L. Bennett](https://www.wikidata.org/wiki/Q6719355): 1984
 - [MV Maj. Bernard F. Fisher](https://www.wikidata.org/wiki/Q6719792): 1984
-- [RV Pacific Escort I](https://www.wikidata.org/wiki/Q7278060): 1985
 - [USS Leyte Gulf](https://www.wikidata.org/wiki/Q495509): 1985
 - [Golden Bear](https://www.wikidata.org/wiki/Q2512671): 1986
 - [MV American Tern](https://www.wikidata.org/wiki/Q11705386): 1989
@@ -1090,4 +1089,5 @@ Ships that were in the reason groups above but now have a line in an unrun file.
 - [HNLMS Zwaardvis](https://www.wikidata.org/wiki/Q13728696): 1966. Royal Netherlands Navy submarine, not a US Navy ship. The US Navy statement is removed. Fix in `next_wrong_fleet_quickstatements.txt`.
 - [HMAS Melbourne](https://www.wikidata.org/wiki/Q744351): 1985. Built for the Royal Australian Navy, never a US Navy ship. The US Navy statement is removed. Fix in `next_wrong_fleet_quickstatements.txt`.
 - [HMAS Newcastle](https://www.wikidata.org/wiki/Q644877): 1989. Built for the Royal Australian Navy, never a US Navy ship. The US Navy statement is removed. Fix in `next_wrong_fleet_quickstatements.txt`.
+- [RV Pacific Escort I](https://www.wikidata.org/wiki/Q7278060): 1985. US Navy from 1985, struck at an unknown date and sold commercially. The Navy start and an unknown end are added. Fix in `next_pacific_escort_quickstatements.txt`.
 - [NOAAS Nancy Foster](https://www.wikidata.org/wiki/Q6954827): 1990. US Navy statement ends at the 2001 transfer, and a NOAA statement starts the same year. Fix in `next_nancy_foster_quickstatements.txt`.
