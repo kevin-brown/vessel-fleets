@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 20
+- **No end date:** 18
 - **A date but no source:** 2
 
 Current as of 28 December 2026. It assumes the lines in next_quickstatements.txt are run. The unknown-value lines in royal_navy_ends_unknown.txt cover the ships under No end date. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -21,10 +21,8 @@ I cannot fetch these myself. Save any you can and upload them.
 ### Direct pages found by web search
 
 - [HMS Holland 6 (A1)](https://en.wikipedia.org/wiki/HMS_A1) ([item](https://www.wikidata.org/wiki/Q5632806)): saved article: lost in 1911
-- [Cymric](https://www.maritimequest.com/daily_event_archive/2015/02_feb/23_cymric.htm) ([item](https://www.wikidata.org/wiki/Q5199857)): search result: released April 1919
-- [PS Glen Rosa (HMS Glencross)](https://www.dalmadan.com/?p=814) ([item](https://www.wikidata.org/wiki/Q7120840)): search result: released September 1919, source is muddled
 - [HMS Melik](https://www.melik.org.uk/discover/nile-gunboats/gunboats/) ([item](https://www.wikidata.org/wiki/Q131303085)): search results: went to the Blue Nile Sailing Club in 1925 or 1926
-- [HMS Omega](https://www.adls.org.uk/omega) ([item](https://www.wikidata.org/wiki/Q129168735)): may be a different vessel: a yacht built at Devonport in 1917
+- [HMS Omega](https://www.adls.org.uk/omega) ([item](https://www.wikidata.org/wiki/Q129168735)): same vessel; the page says she was returned to her previous owner but gives no year
 - [HMS TB 37](https://www.navypedia.org/ships/uk/brit_dd_tb34.htm) ([item](https://www.wikidata.org/wiki/Q131295451)): class page; no disposal date seen
 
 ### Dreadnought Project (search links; there may be no page for a ship)
@@ -82,14 +80,13 @@ I cannot fetch these myself. Save any you can and upload them.
 |---|---|---|---|---|
 | HMS Blunham | [Q5631611](https://www.wikidata.org/wiki/Q5631611) | 1953 Ham-class inshore minesweeper | [article](https://en.wikipedia.org/wiki/HMS_Blunham) |  |
 
-### Year not in the description (10)
+### Year not in the description (8)
 
 Periods come from the saved Wikipedia articles, Wikidata dates and web searches. They are a guide, not sourced end dates.
 
 | Ship | Item | Description | Period | Wikipedia | Three Decks |
 |---|---|---|---|---|---|
 | Black Joke | [Q5769675](https://www.wikidata.org/wiki/Q5769675) | lugger hired by the Royal Navy | 1808–1810 | [article](https://en.wikipedia.org/wiki/Hired_armed_lugger_Black_Joke) |  |
-| Cymric | [Q5199857](https://www.wikidata.org/wiki/Q5199857) | ship | built 1893; Q-ship in the First World War | [article](https://en.wikipedia.org/wiki/Cymric_%28schooner%29) |  |
 | HDMS Ganges | [Q12316938](https://www.wikidata.org/wiki/Q12316938) |  | launched 1827 (Danish) |  |  |
 | HMS Bathurst | [Q66411727](https://www.wikidata.org/wiki/Q66411727) | warship | survey brig bought 1821 (match unconfirmed) |  |  |
 | HMS Diana | [Q5632136](https://www.wikidata.org/wiki/Q5632136) | Boat | built 1823 (East India Company steamer) | [article](https://en.wikipedia.org/wiki/Diana_%281823_ship%29) |  |
@@ -97,4 +94,3 @@ Periods come from the saved Wikipedia articles, Wikidata dates and web searches.
 | HMS Hong Kong | [Q105821149](https://www.wikidata.org/wiki/Q105821149) | paddle river tender | 1856–1858 | [article](https://en.wikipedia.org/wiki/HMS_Hong_Kong_%281857%29) |  |
 | HMS Proserpine | [Q130600986](https://www.wikidata.org/wiki/Q130600986) |  | frigate launched 1830 (match unconfirmed) |  |  |
 | HMS TB 37 | [Q131295451](https://www.wikidata.org/wiki/Q131295451) |  | launched 1886 |  |  |
-| PS Glen Rosa | [Q7120840](https://www.wikidata.org/wiki/Q7120840) |  | built 1893; served in the First World War | [article](https://en.wikipedia.org/wiki/PS_Glen_Rosa) |  |
