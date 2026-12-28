@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 156
+- **No end date:** 150
 - **A date but no source:** 2
 
 Current as of 27 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -43,7 +43,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Safeguard | [Q131370264](https://www.wikidata.org/wiki/Q131370264) | 1797 gun-brig |  |
 | HMS Swinger | [Q5634548](https://www.wikidata.org/wiki/Q5634548) | 1798 schooner | [article](https://en.wikipedia.org/wiki/HMS_Swinger_%281798%29) |
 
-### 1800 to 1859 (25)
+### 1800 to 1859 (19)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -55,17 +55,11 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Maidstone | [Q130388217](https://www.wikidata.org/wiki/Q130388217) | 1811 Apollo-class fifth-rate frigate |  |
 | HMS Lacedemonian | [Q130600949](https://www.wikidata.org/wiki/Q130600949) | 1812 Leda-class fifth-rate frigate |  |
 | HMS Araxes | [Q130600970](https://www.wikidata.org/wiki/Q130600970) | 1813 Leda-class fifth-rate frigate |  |
-| HMS Eridanus | [Q130613730](https://www.wikidata.org/wiki/Q130613730) | 1813 Scamander-class fifth-rate frigate |  |
-| HMS Granicus | [Q130613697](https://www.wikidata.org/wiki/Q130613697) | 1813 Scamander-class fifth-rate frigate |  |
-| HMS Ister | [Q130613716](https://www.wikidata.org/wiki/Q130613716) | 1813 Scamander-class fifth-rate frigate |  |
-| HMS Tagus | [Q130613722](https://www.wikidata.org/wiki/Q130613722) | 1813 Scamander-class fifth-rate frigate |  |
 | HMS Tanais | [Q130600971](https://www.wikidata.org/wiki/Q130600971) | 1813 Leda-class fifth-rate frigate |  |
 | HMS Tiber | [Q130600969](https://www.wikidata.org/wiki/Q130600969) | 1813 Leda-class fifth-rate frigate |  |
-| HMS Menai | [Q130611099](https://www.wikidata.org/wiki/Q130611099) | 1814 Conway-class post ship |  |
 | HMS Psyche | [Q5633912](https://www.wikidata.org/wiki/Q5633912) | 1814 fourth-rate frigate | [article](https://en.wikipedia.org/wiki/HMS_Psyche_%281814%29) |
-| HMS Towey | [Q130611102](https://www.wikidata.org/wiki/Q130611102) | 1814 Conway-class post ship |  |
-| HMS Atholl | [Q122073057](https://www.wikidata.org/wiki/Q122073057) | 1820 Atholl-class corvette |  |
 | HMS Investigator | [Q5632884](https://www.wikidata.org/wiki/Q5632884) | 1823 survey vessel | [article](https://en.wikipedia.org/wiki/HMS_Investigator_%281823%29) |
+| HMS Crocodile | [Q130609962](https://www.wikidata.org/wiki/Q130609962) | 1825 Atholl-class corvette |  |
 | HMS Swift | [Q131401331](https://www.wikidata.org/wiki/Q131401331) | 1835 Alert-class brig-sloop |  |
 | HMS Ranger | [Q131401338](https://www.wikidata.org/wiki/Q131401338) | 1840 Alert-class brig-sloop |  |
 | HMS Spy | [Q131401059](https://www.wikidata.org/wiki/Q131401059) | 1841 Pandora-class brig-sloop |  |
