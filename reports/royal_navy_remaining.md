@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 126
+- **No end date:** 125
 - **A date but no source:** 2
 
 Current as of 27 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -20,11 +20,10 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 |---|---|---|---|
 | Golden Hind | [Q546198](https://www.wikidata.org/wiki/Q546198) | 1577 galleon, flagship of Francis Drake's circumnavigation | [article](https://en.wikipedia.org/wiki/Golden_Hind) |
 
-### 1700s (4)
+### 1700s (3)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
-| HMS Assault | [Q131369936](https://www.wikidata.org/wiki/Q131369936) | 1797 Acute-class gun-brig |  |
 | HMS Clinker | [Q131370012](https://www.wikidata.org/wiki/Q131370012) | 1797 Acute-class gun-brig |  |
 | HMS Safeguard | [Q131370264](https://www.wikidata.org/wiki/Q131370264) | 1797 gun-brig |  |
 | HMS Swinger | [Q5634548](https://www.wikidata.org/wiki/Q5634548) | 1798 schooner | [article](https://en.wikipedia.org/wiki/HMS_Swinger_%281798%29) |
