@@ -3496,3 +3496,58 @@ Q84262120|P3437|Q187956|P2234|4231U488021|S854|"https://www.cmacgm-group.com/en/
 -STATEMENT|Q84262120$ED97115E-1704-4CD2-992B-5CC4C0F4C050
 Q84262120|P729|+2010-08-25T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9471214/cma-cgm-tarragona"|S1476|en:"CMA CGM Group fleet: CMA CGM TARRAGONA"|S813|+2026-12-28T00:00:00Z/11
 Q84262120|P1448|en:"CMA CGM Tarragona"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9471214/cma-cgm-tarragona"|S1476|en:"CMA CGM Group fleet: CMA CGM TARRAGONA"|S813|+2026-12-28T00:00:00Z/11
+Q117019740|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9161182/elreedy-star"|S1476|en:"CMA CGM Group fleet: ELREEDY STAR"|S813|+2026-12-28T00:00:00Z/11
+Q117019740|P8047|Q79|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9161182/elreedy-star"|S1476|en:"CMA CGM Group fleet: ELREEDY STAR"|S813|+2026-12-28T00:00:00Z/11
+Q117019740|P2317|"6ALJ"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9161182/elreedy-star"|S1476|en:"CMA CGM Group fleet: ELREEDY STAR"|S813|+2026-12-28T00:00:00Z/11
+Q117019740|P2052|15.5U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9161182/elreedy-star"|S1476|en:"CMA CGM Group fleet: ELREEDY STAR"|S813|+2026-12-28T00:00:00Z/11
+Q117019740|P4519|20572U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9161182/elreedy-star"|S1476|en:"CMA CGM Group fleet: ELREEDY STAR"|S813|+2026-12-28T00:00:00Z/11
+Q117019740|P2262|9.73U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9161182/elreedy-star"|S1476|en:"CMA CGM Group fleet: ELREEDY STAR"|S813|+2026-12-28T00:00:00Z/11
+Q117019740|P2043|153.2U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9161182/elreedy-star"|S1476|en:"CMA CGM Group fleet: ELREEDY STAR"|S813|+2026-12-28T00:00:00Z/11
+Q117019740|P2261|23.6U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9161182/elreedy-star"|S1476|en:"CMA CGM Group fleet: ELREEDY STAR"|S813|+2026-12-28T00:00:00Z/11
+Q117019740|P1093|13066|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9161182/elreedy-star"|S1476|en:"CMA CGM Group fleet: ELREEDY STAR"|S813|+2026-12-28T00:00:00Z/11
+Q117019740|P2790|6914|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9161182/elreedy-star"|S1476|en:"CMA CGM Group fleet: ELREEDY STAR"|S813|+2026-12-28T00:00:00Z/11
+Q117019740|P3437|Q187956|P2234|1300U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9161182/elreedy-star"|S1476|en:"CMA CGM Group fleet: ELREEDY STAR"|S813|+2026-12-28T00:00:00Z/11
+Q117019740|P1448|en:"Elreedy Star"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9161182/elreedy-star"|S1476|en:"CMA CGM Group fleet: ELREEDY STAR"|S813|+2026-12-28T00:00:00Z/11
+Q52351414|P137|Q143172073|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9239862/flora-delmas"|S1476|en:"CMA CGM Group fleet: FLORA DELMAS"|S813|+2026-12-28T00:00:00Z/11
+Q52351414|P8047|Q45|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9239862/flora-delmas"|S1476|en:"CMA CGM Group fleet: FLORA DELMAS"|S813|+2026-12-28T00:00:00Z/11
+Q52351414|P176|Q489195|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9239862/flora-delmas"|S1476|en:"CMA CGM Group fleet: FLORA DELMAS"|S813|+2026-12-28T00:00:00Z/11
+Q52351414|P2317|"CQEZ"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9239862/flora-delmas"|S1476|en:"CMA CGM Group fleet: FLORA DELMAS"|S813|+2026-12-28T00:00:00Z/11
+Q52351414|P2052|21.2U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9239862/flora-delmas"|S1476|en:"CMA CGM Group fleet: FLORA DELMAS"|S813|+2026-12-28T00:00:00Z/11
+Q52351414|P4519|20929U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9239862/flora-delmas"|S1476|en:"CMA CGM Group fleet: FLORA DELMAS"|S813|+2026-12-28T00:00:00Z/11
+Q52351414|P2262|9.22U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9239862/flora-delmas"|S1476|en:"CMA CGM Group fleet: FLORA DELMAS"|S813|+2026-12-28T00:00:00Z/11
+Q52351414|P2043|168.8U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9239862/flora-delmas"|S1476|en:"CMA CGM Group fleet: FLORA DELMAS"|S813|+2026-12-28T00:00:00Z/11
+Q52351414|P2261|27.2U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9239862/flora-delmas"|S1476|en:"CMA CGM Group fleet: FLORA DELMAS"|S813|+2026-12-28T00:00:00Z/11
+Q52351414|P1093|16916|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9239862/flora-delmas"|S1476|en:"CMA CGM Group fleet: FLORA DELMAS"|S813|+2026-12-28T00:00:00Z/11
+Q52351414|P2790|7683|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9239862/flora-delmas"|S1476|en:"CMA CGM Group fleet: FLORA DELMAS"|S813|+2026-12-28T00:00:00Z/11
+Q52351414|P3437|Q187956|P2234|1641U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9239862/flora-delmas"|S1476|en:"CMA CGM Group fleet: FLORA DELMAS"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q52351414$EC764407-7D5B-4E34-AE8B-A233D65248A4
+Q52351414|P729|+2002-06-18T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9239862/flora-delmas"|S1476|en:"CMA CGM Group fleet: FLORA DELMAS"|S813|+2026-12-28T00:00:00Z/11
+Q52351414|P1448|en:"Flora Delmas"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9239862/flora-delmas"|S1476|en:"CMA CGM Group fleet: FLORA DELMAS"|S813|+2026-12-28T00:00:00Z/11
+Q117019717|P137|Q143172355|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9159153/hua-xiang-936"|S1476|en:"CMA CGM Group fleet: HUA XIANG 936"|S813|+2026-12-28T00:00:00Z/11
+Q117019717|P8047|Q804|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9159153/hua-xiang-936"|S1476|en:"CMA CGM Group fleet: HUA XIANG 936"|S813|+2026-12-28T00:00:00Z/11
+Q117019717|P176|Q11502552|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9159153/hua-xiang-936"|S1476|en:"CMA CGM Group fleet: HUA XIANG 936"|S813|+2026-12-28T00:00:00Z/11
+Q117019717|P2317|"3E2790"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9159153/hua-xiang-936"|S1476|en:"CMA CGM Group fleet: HUA XIANG 936"|S813|+2026-12-28T00:00:00Z/11
+Q117019717|P2052|15U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9159153/hua-xiang-936"|S1476|en:"CMA CGM Group fleet: HUA XIANG 936"|S813|+2026-12-28T00:00:00Z/11
+Q117019717|P4519|24548U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9159153/hua-xiang-936"|S1476|en:"CMA CGM Group fleet: HUA XIANG 936"|S813|+2026-12-28T00:00:00Z/11
+Q117019717|P2262|9.53U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9159153/hua-xiang-936"|S1476|en:"CMA CGM Group fleet: HUA XIANG 936"|S813|+2026-12-28T00:00:00Z/11
+Q117019717|P2043|193.03U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9159153/hua-xiang-936"|S1476|en:"CMA CGM Group fleet: HUA XIANG 936"|S813|+2026-12-28T00:00:00Z/11
+Q117019717|P2261|28U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9159153/hua-xiang-936"|S1476|en:"CMA CGM Group fleet: HUA XIANG 936"|S813|+2026-12-28T00:00:00Z/11
+Q117019717|P1093|18502|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9159153/hua-xiang-936"|S1476|en:"CMA CGM Group fleet: HUA XIANG 936"|S813|+2026-12-28T00:00:00Z/11
+Q117019717|P2790|9221|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9159153/hua-xiang-936"|S1476|en:"CMA CGM Group fleet: HUA XIANG 936"|S813|+2026-12-28T00:00:00Z/11
+Q117019717|P3437|Q187956|P2234|1675U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9159153/hua-xiang-936"|S1476|en:"CMA CGM Group fleet: HUA XIANG 936"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q117019717$B5723302-2246-46A8-8081-B8BFF4A7721C
+Q117019717|P729|+1997-08-01T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9159153/hua-xiang-936"|S1476|en:"CMA CGM Group fleet: HUA XIANG 936"|S813|+2026-12-28T00:00:00Z/11
+Q117019717|P1448|en:"Hua Xiang 936"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9159153/hua-xiang-936"|S1476|en:"CMA CGM Group fleet: HUA XIANG 936"|S813|+2026-12-28T00:00:00Z/11
+Q83631993|P137|Q143172355|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9155377/wanen"|S1476|en:"CMA CGM Group fleet: WANEN"|S813|+2026-12-28T00:00:00Z/11
+Q83631993|P8047|Q1014|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9155377/wanen"|S1476|en:"CMA CGM Group fleet: WANEN"|S813|+2026-12-28T00:00:00Z/11
+Q83631993|P176|Q81472|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9155377/wanen"|S1476|en:"CMA CGM Group fleet: WANEN"|S813|+2026-12-28T00:00:00Z/11
+Q83631993|P2317|"A8CF4"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9155377/wanen"|S1476|en:"CMA CGM Group fleet: WANEN"|S813|+2026-12-28T00:00:00Z/11
+Q83631993|P2052|18U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9155377/wanen"|S1476|en:"CMA CGM Group fleet: WANEN"|S813|+2026-12-28T00:00:00Z/11
+Q83631993|P4519|23631U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9155377/wanen"|S1476|en:"CMA CGM Group fleet: WANEN"|S813|+2026-12-28T00:00:00Z/11
+Q83631993|P2262|10.9U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9155377/wanen"|S1476|en:"CMA CGM Group fleet: WANEN"|S813|+2026-12-28T00:00:00Z/11
+Q83631993|P2043|175.58U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9155377/wanen"|S1476|en:"CMA CGM Group fleet: WANEN"|S813|+2026-12-28T00:00:00Z/11
+Q83631993|P2261|27.4U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9155377/wanen"|S1476|en:"CMA CGM Group fleet: WANEN"|S813|+2026-12-28T00:00:00Z/11
+Q83631993|P1093|18335|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9155377/wanen"|S1476|en:"CMA CGM Group fleet: WANEN"|S813|+2026-12-28T00:00:00Z/11
+Q83631993|P2790|10744|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9155377/wanen"|S1476|en:"CMA CGM Group fleet: WANEN"|S813|+2026-12-28T00:00:00Z/11
+Q83631993|P3437|Q187956|P2234|1738U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9155377/wanen"|S1476|en:"CMA CGM Group fleet: WANEN"|S813|+2026-12-28T00:00:00Z/11
+Q83631993|P1448|en:"Wanen"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9155377/wanen"|S1476|en:"CMA CGM Group fleet: WANEN"|S813|+2026-12-28T00:00:00Z/11
