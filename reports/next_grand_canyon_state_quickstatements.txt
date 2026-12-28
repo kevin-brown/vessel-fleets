@@ -1,0 +1,6 @@
+-STATEMENT|Q7393766$14701000-8531-4905-BB5A-228A9112A89E
+Q7393766|P137|Q333386|P580|+1987-10-27T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=SS_Grand_Canyon_State&oldid=1385398829"
+Q7393766|P1448|en:"SS President Polk"|P580|+1964-03-20T00:00:00Z/11|P582|+1987-10-27T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=SS_Grand_Canyon_State&oldid=1385398829"
+Q7393766|P1448|en:"SS Grand Canyon State"|P580|+1987-10-27T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=SS_Grand_Canyon_State&oldid=1385398829"
++Q7393766|P793|Q596643|P585|+1965-01-23T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=SS_Grand_Canyon_State&oldid=1385398829"
+Q7393766|Aen|"SS President Polk"
