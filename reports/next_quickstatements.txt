@@ -1714,3 +1714,6 @@ Q83646138|P2317|"C6GD7"|S854|"https://scheepvaartwest.be/CMS/index.php/container
 Q83646138|P532|Q2467|S854|"https://scheepvaartwest.be/CMS/index.php/containerships/6717-maersk-nottingham-imo-9275050"|S1476|en:"Maersk Nottingham - IMO 9275050"|S577|+2016-10-14T00:00:00Z/11|S813|+2026-12-28T00:00:00Z/11
 Q83646138|P2317|"A8DH2"|P582|+2022-09-00T00:00:00Z/10|S854|"https://scheepvaartwest.be/CMS/index.php/containerships/6717-maersk-nottingham-imo-9275050"|S1476|en:"Maersk Nottingham - IMO 9275050"|S577|+2016-10-14T00:00:00Z/11|S813|+2026-12-28T00:00:00Z/11
 Q83646138|P532|Q3748|P582|+2022-09-00T00:00:00Z/10|S854|"https://scheepvaartwest.be/CMS/index.php/containerships/6717-maersk-nottingham-imo-9275050"|S1476|en:"Maersk Nottingham - IMO 9275050"|S577|+2016-10-14T00:00:00Z/11|S813|+2026-12-28T00:00:00Z/11
+-Q18611010|Aen|"CMA CGM Fort Saint Louis"
+-Q18611010|Afr|"CMA CGM Fort Saint Louis"
+-Q18611010|Aga|"CMA CGM Fort Saint Louis"

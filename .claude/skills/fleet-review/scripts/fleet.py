@@ -299,6 +299,9 @@ def parse_line(tokens):
     if head == "REMOVE_QUAL" and len(tokens) == 6:
         return {"op": "unqualify", "item": tokens[1], "prop": tokens[2],
                 "value": from_token(tokens[3]), "qual": (tokens[4], from_token(tokens[5]))}
+    if head.startswith("-") and len(tokens) > 2 and re.fullmatch(r"A[a-z-]+", tokens[1]):
+        command = parse_line([head[1:], *tokens[1:]])
+        return {**command, "op": "unalias"}
     plus = head.startswith("+")
     subject = head.lstrip("+")
     if not re.fullmatch(r"Q\d+|LAST", subject):
@@ -370,6 +373,11 @@ def apply(items, command):
     elif op == "alias":
         have = item["aliases"].setdefault(command["lang"], [])
         have += [t for t in command["texts"] if t not in have]
+    elif op == "unalias":
+        have = item["aliases"].get(command["lang"], [])
+        if not set(command["texts"]) <= set(have):
+            return "no such alias"
+        item["aliases"][command["lang"]] = [t for t in have if t not in command["texts"]]
     elif op == "delete":
         for statements in item["claims"].values():
             for s in statements:
@@ -417,6 +425,8 @@ def is_live(command, item, later, renamed=frozenset()):
         if (command["item"], command["lang"]) not in renamed:
             have.append(item["labels"].get(command["lang"]))
         return set(command["texts"]) <= set(have)
+    if op == "unalias":
+        return not set(command["texts"]) & set(item["aliases"].get(command["lang"], []))
     if op == "delete":
         return not any(s["id"] == command["sid"] for v in item["claims"].values() for s in v)
 
