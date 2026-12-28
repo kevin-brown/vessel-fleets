@@ -19,7 +19,7 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 |---|---|---|
 | CMA CGM ship pages | 132 | 325 |
 | IMO GISIS | 21 | 33 |
-| Bureau Veritas | 3 | 3 |
+| Bureau Veritas | 1 | 1 |
 
 ## CMA CGM ship pages
 
@@ -189,8 +189,6 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | Ship | IMO | Could fill | Link |
 |---|---|---|---|
 | CMA CGM Lyra | 9410806 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Tanya | 9722704 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Ural | 9705079 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
 
 ## Needs another source
 

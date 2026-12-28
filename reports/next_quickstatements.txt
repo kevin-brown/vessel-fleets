@@ -1454,3 +1454,14 @@ Q85981109|P2052|26U128822|S854|"https://marine-offshore.bureauveritas.com/bv-fle
 Q85981109|P2109|36560U3320608|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM OSAKA (IMO 9400291), register number 43604X"|S813|+2026-12-28T00:00:00Z/11
 Q110471341|P2052|22U128822|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM SORBONNE (IMO 9839210), register number 34641F"|S813|+2026-12-28T00:00:00Z/11
 Q110471341|P2109|63840U3320608|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM SORBONNE (IMO 9839210), register number 34641F"|S813|+2026-12-28T00:00:00Z/11
+Q83641554|P532|Q23800|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM TANYA (IMO 9722704), register number 26594J"|S813|+2026-12-28T00:00:00Z/11
+Q83641554|P617|"2116"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM TANYA (IMO 9722704), register number 26594J"|S813|+2026-12-28T00:00:00Z/11
+Q83641554|P2052|22U128822|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM TANYA (IMO 9722704), register number 26594J"|S813|+2026-12-28T00:00:00Z/11
+Q83641554|P2109|33600U3320608|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM TANYA (IMO 9722704), register number 26594J"|S813|+2026-12-28T00:00:00Z/11
+Q83641554|P571|+2016-02-18T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM TANYA (IMO 9722704), register number 26594J"|S813|+2026-12-28T00:00:00Z/11
+Q101922824|P617|"0209203"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM URAL (IMO 9705079), register number 25326F"|S813|+2026-12-28T00:00:00Z/11
+Q101922824|P2052|22U128822|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM URAL (IMO 9705079), register number 25326F"|S813|+2026-12-28T00:00:00Z/11
+Q101922824|P2109|47430U3320608|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM URAL (IMO 9705079), register number 25326F"|S813|+2026-12-28T00:00:00Z/11
+Q101922824|P571|+2015-02-09T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM URAL (IMO 9705079), register number 25326F"|S813|+2026-12-28T00:00:00Z/11
+Q83641554|P1448|en:"CMA CGM Tanya"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM TANYA (IMO 9722704), register number 26594J"|S813|+2026-12-28T00:00:00Z/11
+Q101922824|P1448|en:"CMA CGM Ural"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM URAL (IMO 9705079), register number 25326F"|S813|+2026-12-28T00:00:00Z/11
