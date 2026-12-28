@@ -16,7 +16,6 @@
 | Source | Ships | Items |
 |---|---|---|
 | IMO GISIS | 28 | 28 |
-| CMA CGM ship pages | 7 | 7 |
 
 ## IMO GISIS
 
@@ -50,18 +49,6 @@
 | Seatrade Belgie | 1108471 | build date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1108471) |
 | TB Taiyuan | 9157648 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9157648) |
 | Xuan Teng Ji Yun | 1023164 | build date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1023164) |
-
-## CMA CGM ship pages
-
-| Ship | IMO | Could fill | Link |
-|---|---|---|---|
-| CMA CGM Amazon | 9706308 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9706308/cma-cgm-amazon) |
-| CMA CGM Baalbeck | 9977713 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9977713/cma-cgm-baalbeck) |
-| CMA CGM Barracuda | 9322475 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9322475/cma-cgm-barracuda) |
-| CMA CGM Buzios | 9938250 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938250/cma-cgm-buzios) |
-| CMA CGM Dolphin | 9322487 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9322487/cma-cgm-dolphin) |
-| CMA CGM Ganges | 9718117 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9718117/cma-cgm-ganges) |
-| CMA CGM Manta Ray | 9322499 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9322499/cma-cgm-manta-ray) |
 
 ## Needs another source
 
