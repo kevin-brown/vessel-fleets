@@ -2,7 +2,7 @@
 
 Scope: ships operated by the United States Navy (Q11220). Military Sealift Command and the Coast Guard are separate fleets.
 
-## Batch: `next_quickstatements.txt` (6,285 lines on 1,837 items)
+## Batch: `next_quickstatements.txt` (6,285 lines on 1,827 items)
 
 Lint: 0 errors, 0 warnings. Preview: 0 failing lines. Run the whole file, once.
 
