@@ -1,16 +1,46 @@
-# Royal Navy fleet review, 27 December 2026
+# Royal Navy fleet review, 28 December 2026
 
-**Run so far:** `next_quickstatements.txt` ran as [batch 92874](https://qs-dev.toolforge.org/batch/92874/), 1,412 of 1,412 done, and the Wikipedia file as [batch 92890](https://qs-dev.toolforge.org/batch/92890/), 3,650 of 3,650 done. Both files were then deleted. The sections below describe what they did. Still to run: a new `royal_navy_ends_wikipedia.txt` (986 lines, name pages and class articles), then the unknown (1,226) and dated (36) files. Line counts further down are from before the runs.
+**Earlier batches have been run** (92874, 92890, 93030 and 93094, plus the items created in 93352 and 93368). **One batch is waiting:** `next_quickstatements.txt`.
 
-Scope: ships and submarines commissioned in the Royal Navy. The Royal Fleet Auxiliary and uncommissioned XV craft are left out.
+Scope: ships and submarines commissioned in the Royal Navy, and chartered ships. The Royal Fleet Auxiliary and uncommissioned XV craft are left out.
 
-## Result
+## Waiting to run: `next_quickstatements.txt`
 
-- Every ship on the current roster has a Royal Navy operator statement on Wikidata. The roster is Wikipedia's list of active ships, a lead only; the Royal Navy's class pages were used as a partial check.
-- `data/wikidata/royal_navy.csv` has 6,345 rows, mostly historical ships that Wikidata has never closed off.
-- `next_quickstatements.txt` ends the Royal Navy operator statement on 26 ships that have left or were lost, and has 40 lines fixing leftover ships and ships still being built (below). Lint passes.
+135 lines on 67 items.
 
-## Judgement calls in the batch
+- **End dates:** 59 ships get a sourced Royal Navy end date, many with a start date too.
+- **Unknown end:** 5 ships get "unknown value", with no reference. `fleet.py lint` reports these 5 lines as errors; that is expected.
+- **Removals:** Royal Navy statements on Melik (replaced by Egyptian Army), HMS Navigator (replaced by Holland Maas Shipping) and the combined Mimi and Toutou item (each boat has its own). One more removal is on HMS Dartmouth.
+- **Other operators:** HDMS Ganges (Royal Danish Navy dates, Royal Indian Navy) and the paddle steamer Diana (Royal Indian Navy).
+- **Other facts:** pennant numbers, gross tonnage, Diana's break-up and Black Joke's Three Decks ID.
+
+Judgement calls:
+
+- **Black Joke:** end year only; her sources give June and July 1810.
+- **Diana:** Royal Navy end 1826, the end of the Burma war. The 1837 ship of the same name is a different vessel and is left out.
+- **Proserpine (1830):** end is her 1864 sale, although one source says she was never completed.
+- **Hong Kong:** end is "circa 1858".
+- **Huntsend:** end is 1923, when British service as a whole ended.
+- **Melik:** the Egyptian Army end of 1925 is inferred.
+
+## Still undated
+
+| Ship | What would settle it |
+|---|---|
+| [HMS Investigator (1823)](https://www.wikidata.org/wiki/Q5632884) | Colledge or Three Decks: sale or break-up date. Not the 1848 Arctic ship |
+| [HMS Ranger (1840)](https://www.wikidata.org/wiki/Q131401338) | I found no Alert-class Ranger of 1840; the item may be a mistake |
+| [HMS Bathurst](https://www.wikidata.org/wiki/Q66411727) | Phillip Parker King's survey brig; when she was paid off or sold |
+| [HMS Helmuth](https://www.wikidata.org/wiki/Q5632753) | Last seen in 1916 |
+| [HMS Toutou](https://www.wikidata.org/wiki/Q143221256) | Displayed at Cape Town after the Lake Tanganyika campaign; no date found |
+
+## For you
+
+- **Duplicates to merge:** Holland 6 [Q5632806](https://www.wikidata.org/wiki/Q5632806) and HMS A1 [Q3492947](https://www.wikidata.org/wiki/Q3492947); Cavendish [Q131310157](https://www.wikidata.org/wiki/Q131310157) and Vindictive [Q4346773](https://www.wikidata.org/wiki/Q4346773). The two Wolf items ([Q131400747](https://www.wikidata.org/wiki/Q131400747), [Q131400754](https://www.wikidata.org/wiki/Q131400754)) look like one ship, but their "different from" statements must be removed first.
+- **Golden Hind:** the 1580 end date assumes she was a Royal Navy ship. From my own knowledge, Drake's voyage was privately backed, so removing the operator statement is the alternative.
+
+## Earlier batches
+
+### Judgement calls
 
 - **Lancaster:** end month is her last arrival in Bahrain (December 2025), not a stated decommissioning date.
 - **Argyll, Westminster:** year 2025. They were still being decommissioned in April 2025 and Westminster was towed for disposal in September.
@@ -20,12 +50,12 @@ Scope: ships and submarines commissioned in the Royal Navy. The Royal Fleet Auxi
 - **Sales:** where only a sale date is known, the sale month is the end date (your call). Cochrane, Lynch and Bijoy have no sale month and stay "unknown value". London keeps 1999, her decommissioning.
 - **Ocean, Montrose, Sheffield D80, Antelope, Coventry:** day precision, as sourced.
 
-## Not changed
+### Not changed
 
 - **Kingfisher, Tiger Bay, Navigator, Manxman:** still listed; no usable source checked.
 - **Flags:** many current ships have none. I found no per-ship source.
 
-## Historical ships
+### Historical ships
 
 The remaining Royal Navy statements are ended by the sourced lines now in `next_quickstatements.txt` (1,287 ships) and three more files. No ship is ended twice.
 
@@ -40,13 +70,13 @@ The remaining Royal Navy statements are ended by the sourced lines now in `next_
 - Held back: cancelled, planned or replica ships (30), items with two or more Royal Navy statements (3), and ships that may still be in use or are not yet built (Brecon, Cromer, the Type 26s, Patrick Blackett, Chiddingfold and one blank item).
 - Better sources exist but refuse Claude's crawler: Three Decks, uboat.net and the Dreadnought Project. Three Decks IDs are on about 2,000 items, if you want to check ships by hand.
 
-## From Parkes, *Ships of the Royal Navy* (1922)
+### From Parkes, *Ships of the Royal Navy* (1922)
 
 - **Invincible:** year 1916. The book says "sunk at Jutland" without giving the year.
 - **J-class submarines:** unknown value. The book says they were presented to Australia in 1918; I believe it was 1919.
 - **Chatham (Q729875):** left unknown and unsourced. The book has her going to New Zealand in 1920, but I recall that she later returned to the Royal Navy.
 
-## From the Royal Navy Loss List
+### From the Royal Navy Loss List
 
 - **Matching:** same name and a launch year within one of the item's. 12 without a launch year were matched on name and ship type, the only candidate either way.
 - **End date:** the date of loss. 01/01 dates and those flagged "year only" are written as the year.
@@ -54,7 +84,7 @@ The remaining Royal Navy statements are ended by the sourced lines now in `next_
 - **Also not used:** losses whose notes mention salvage or recovery, ships matching several losses, and dates that disagree with an event on the item.
 - **Reference:** the list page, with the ship's name as given there. The list has no per-ship link that I know of.
 
-## From uboat.net (your saved page)
+### From uboat.net (your saved page)
 
 It gives a date of loss and a page for each ship. Of the ships already dated from the Loss List, 140 agree with it exactly and 25 do not. I kept the Loss List date; these differ by more than two days:
 
@@ -72,21 +102,21 @@ It gives a date of loss and a page for each ship. Of the ships already dated fro
 | HMS Syrtis (Q1304106) | 1944-03-28 | 1944-03-00 |
 | HMS Sickle (Q1565360) | 1944-06-18 | 1944-06-00 |
 
-## From GlobalSecurity and Forces News
+### From GlobalSecurity and Forces News
 
 - **GlobalSecurity disposals 1982–2010 (22 ships):** dated to the sale month. Rows left blank on the page share the date of the row above.
 - **Sold before being lost (24 ships):** dated to the sale given in the Loss List notes.
 - **Monmouth** 30 June 2021 and **Walney** 2010, from Forces News.
 - **Bristol:** left unknown. Forces News says decommissioned in 1991 in one article and about 2020 in another.
 
-## From Wikipedia
+### From Wikipedia
 
 - **How it was read:** the Royal Navy career box in each ship's article: decommissioning date from 1945 on, otherwise the dated fate (sold, broken up, lost and so on).
 - **Accuracy:** against 317 ships already dated from other sources, the year agrees for 288 and the date as precisely as both give it for 243. The articles are read by script, not by eye; a random sample of 20 matched its article text.
 - **Several references:** where sources agree, the line carries each, and takes the most precise date among them.
 - **Held back:** another operator started earlier (43), the year does not fit the ship (10), the item mentions a later year (5), or it disagrees with an event on the item (29).
 
-## Sources that disagree (kept the non-Wikipedia date)
+### Sources that disagree (kept the non-Wikipedia date)
 
 Check these before running; some may be the wrong ship.
 
@@ -104,7 +134,7 @@ Check these before running; some may be the wrong ship.
 - **Sold before being handed over (your call):** Apollo, Amazon, Arrow, Alacrity, Avenger, Broadsword, Battleaxe, Brazen, Brilliant and Peacock take the later decommissioning date. Only Wikipedia gives it, so they are in the Wikipedia file.
 - **Andromeda, Sheffield F96, Cottesmore:** Wikipedia has the ship decommissioned before the sale month used.
 
-## Leftover ships (also in `next_quickstatements.txt`)
+### Leftover ships (in an earlier batch)
 
 - **Never completed, statement removed (16):** Aztec, Balm, Gloriosa, Harebell, Hemlock, Ivy, Ling, Conqueror, Temeraire, Lion, Thunderer, Hollesley Bay, R5, R6, Zealous and L32. Wikidata types most as "abandoned entity"; Wikipedia lists L32 as broken up after being started.
 - **Replicas, statement removed (2):** Beagle (Q110615751) and K1 Britannia.
@@ -114,7 +144,7 @@ Check these before running; some may be the wrong ship.
 - **Not yet delivered, statement removed (15):** the eight Type 26 frigates, five Type 31 frigates, Achilles and Dreadnought. Add each statement back, with a start date, when the ship commissions.
 - **Left alone:** XV Patrick Blackett.
 
-## Owners (also in `next_quickstatements.txt`)
+### Owners (in an earlier batch)
 
 - **59 serving ships** get the Ministry of Defence as owner. None had an owner statement.
 - **Source:** the Defence Maritime Regulator notice DMR/RN/2025/09, which gives the Ministry of Defence as owner of all MOD ships that need IMO registration. It does not name ships, and not every warship has an IMO number.
@@ -122,7 +152,7 @@ Check these before running; some may be the wrong ship.
 - **HMS Protector** already has the Ministry as owner.
 - Ships that have left, and ships not yet delivered, get no owner.
 
-## From the "HMS name" list pages
+### From the "HMS name" list pages
 
 - **833 more ships** get an end date from the entry for them on the Wikipedia page listing ships of that name, mostly a year only.
 - **Matching:** the entry's link to the ship's article, or else its launch year and ship type.
@@ -130,13 +160,9 @@ Check these before running; some may be the wrong ship.
 - **Left out:** entries with more than one end year, or where it is unclear whether a capture was how the ship was acquired or lost.
 - **Source copy:** some pages came from the live site, the rest from Wikimedia's database dump of early December 2026. Each reference links the revision read.
 
-## From the class articles
+### From the class articles
 
 - **153 more ships** get an end date from the table or list in their class's Wikipedia article.
 - **Matching:** within the ship's own class, by article link, or else name and launch year.
 - **Test:** on ships dated from other sources, the year agreed for 101 of 104.
 - **Left out:** rows where the ship went to another navy or owner before its final date.
-
-## Question for you
-
-- **Duplicate to merge:** HMS Dagger Q115804600 and Q110140958. The Cutlass class has only two boats, Cutlass and Dagger.
