@@ -54,3 +54,5 @@ Q213958|P8047|Q145|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=H
 Q1236027|P458|"4908432"|S854|"https://www.marinetraffic.org/navy-vessels/HMS-Astute-(S119)/1384"|S813|+2026-12-28T00:00:00Z/11
 Q4352515|P458|"4908444"|S854|"https://www.marinetraffic.org/navy-vessels/HMS-Astute-(S119)/1384"|S813|+2026-12-28T00:00:00Z/11
 Q4352397|P458|"4908456"|S854|"https://www.marinetraffic.org/navy-vessels/HMS-Astute-(S119)/1384"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q5631230$7711B28C-16D3-4AFB-8C12-70E3B307E3E7
+Q5631230|P879|"S124"|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=HMS_Agamemnon_(S124)&oldid=1385081821"|S813|+2026-12-28T00:00:00Z/11
