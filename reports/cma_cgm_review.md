@@ -159,7 +159,6 @@ Sources: the [CMA CGM fleet list](https://www.cmacgm-group.com/en/group/at-a-gla
 | ANL Rotorua | [9670107](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9670107) | 2015 | – | On the BV register under an ANL name; its item has no operator and its CMA CGM page 404s |
 | CMA CGM Lotus (newbuild) | [1093963](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1093963) | – | – | Newbuild with an item but no operator; keel laid 10 November 2026; CMA CGM page 404s |
 | CMA CGM JASMIN | [7819371](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7819371) | 1980 | – | Equasis name, Liberia flag; item has no operator; CMA CGM page 404s |
-| [CMA CGM OKAPI](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9189160/cma-cgm-okapi) | [9189160](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9189160) | 2000 | – | Equasis name, Bahamas flag; item has no operator; CMA CGM page 404s |
 | CMA CGM POTOMAC | [7809869](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7809869) | 1980 | – | Equasis name, United Kingdom flag; item has no operator; CMA CGM page 404s |
 
 Another 44 ships on the list are due in 2027 or 2028 and have no item.
