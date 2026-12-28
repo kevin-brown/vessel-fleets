@@ -113,7 +113,7 @@ From Wikidata on 28 December 2026, after batch 93508. The data file on main matc
 
 ## For you
 
-- **Stirling Castle (IMO 9630535):** a short batch, `next_quickstatements.txt`, dates her flags from [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9630535): Bahamas 2013–2017, Norway 2017–2023, United Kingdom from 2023. Her Cyprus flag, which the data file reads, is not on GISIS. Remove it once you confirm.
+- **Stirling Castle (IMO 9630535):** a short batch, `next_quickstatements.txt`, dates her flags from [GISIS](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9630535): Bahamas 2013–2017, Norway 2017–2023, United Kingdom from 2023. Her Cyprus flag, which the data file reads, is not on GISIS, so the batch removes it.
 - **Shared MMSI:** 232002833 is still on HMS Kent and HMS Ledbury, and probably belongs to neither alone.
 - **HMS Hurworth IMO:** Wikipedia gives 4906678, Wikidata has 8401509.
 - **Disputed:** HMS Sutherland's call sign (GCOG on Wikidata, GCOZ on marinevesseltraffic.com) and HMS Tamar's MMSI.
