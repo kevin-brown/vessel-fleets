@@ -38,7 +38,7 @@ Guam rank reset, 23 service events and the DANFS date corrections. Run and verif
 
 ## Foreign-named ships left alone
 
-- Vigra and Hessa: merge the duplicates first (Q5635422 with Q11979819; Q5635367 with Q20111646). NavSource does not say when Norway took them over.
+- Vigra and Hessa (merged, lines added): the end date is unknown. NavSource says 12 October 1945, which conflicts with its own account of their wartime service under Norway; other accounts say October 1943.
 - HMAS Melbourne and Newcastle: Adelaide-class frigates carrying a US Navy statement; no source settles it.
 - ROCS Thái Nguyên: the item's alias is USS Riley, which went to Taiwan, not Vietnam. Not clear which ship it is.
 
@@ -48,7 +48,7 @@ These files are lint clean and have not been previewed against live items. Run e
 
 | File | Lines | What |
 |---|---|---|
-| `next_unmatched_quickstatements.txt` | 64 | Ends the Navy statement for ships matching had missed: HM landing ships and patrol craft, 26 war losses from the Navy's casualty list, and 11 ships now in foreign navies |
+| `next_unmatched_quickstatements.txt` | 66 | Ends the Navy statement for ships matching had missed: HM landing ships and patrol craft, 26 war losses from the Navy's casualty list, Vigra and Hessa, and 11 other ships now in foreign navies |
 | `next_event_conflicts_quickstatements.txt` | 3 | Events whose date disagrees with Wikidata, with no second source yet. Do not run |
 
 ## NavSource

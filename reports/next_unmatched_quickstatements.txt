@@ -62,3 +62,5 @@ Q1671149|P137|Q11220|P582|+1995-01-11T00:00:00Z/11|S854|"https://www.navsource.n
 Q1671149|P137|Q702116|P580|+1999-10-18T00:00:00Z/11|S854|"https://www.navsource.net/archives/06/06021096.htm"|S1476|en:"NavSource Online: FF-1096 Valdez"|S813|+2026-12-28T00:00:00Z/11
 Q4653863|P137|Q11220|P582|+1982-02-24T00:00:00Z/11|S854|"https://www.navsource.net/archives/05/863.htm"|S1476|en:"NavSource Online: DD-863 Steinaker"|S813|+2026-12-27T00:00:00Z/11
 Q4653863|P137|Q2528358|P580|+1982-02-24T00:00:00Z/11|S854|"https://www.navsource.net/archives/05/863.htm"|S1476|en:"NavSource Online: DD-863 Steinaker"|S813|+2026-12-27T00:00:00Z/11
+Q5635422|P137|Q11220|P582|somevalue|S854|"https://www.navsource.net/archives/12/151061.htm"|S1476|en:"NavSource Online: SC-1061"|S813|+2026-12-28T00:00:00Z/11
+Q5635367|P137|Q11220|P582|somevalue|S854|"https://www.navsource.net/archives/12/150683.htm"|S1476|en:"NavSource Online: SC-683"|S813|+2026-12-28T00:00:00Z/11
