@@ -1,6 +1,6 @@
 # Royal Navy fleet review, 28 December 2026
 
-**Earlier batches have been run** (92874, 92890, 93030, 93094 and 93457, plus the items created in 93352 and 93368). A new batch of IMO and MMSI numbers, `next_quickstatements.txt` (29 lines), is waiting to run.
+**Earlier batches have been run** (92874, 92890, 93030, 93094 and 93457, plus the items created in 93352 and 93368). A new batch of IMO and MMSI numbers, `next_quickstatements.txt` (53 lines: IMO, MMSI and flags), is waiting to run.
 
 Scope: ships and submarines commissioned in the Royal Navy, and chartered ships. The Royal Fleet Auxiliary and uncommissioned XV craft are left out.
 
@@ -104,6 +104,7 @@ From `data/wikidata/royal_navy.csv` and Wikidata on 28 December 2026. An asteris
 
 ## For you
 
+- **Duplicate to merge:** HMS Vega [Q5412056](https://www.wikidata.org/wiki/Q5412056) and [Q16222771](https://www.wikidata.org/wiki/Q16222771). The second already ends her Royal Navy service in 1947.
 - **Duplicates to merge:** Holland 6 [Q5632806](https://www.wikidata.org/wiki/Q5632806) and HMS A1 [Q3492947](https://www.wikidata.org/wiki/Q3492947); Cavendish [Q131310157](https://www.wikidata.org/wiki/Q131310157) and Vindictive [Q4346773](https://www.wikidata.org/wiki/Q4346773). The two Wolf items ([Q131400747](https://www.wikidata.org/wiki/Q131400747), [Q131400754](https://www.wikidata.org/wiki/Q131400754)) look like one ship, but their "different from" statements must be removed first.
 - **Golden Hind:** the 1580 end date assumes she was a Royal Navy ship. From my own knowledge, Drake's voyage was privately backed, so removing the operator statement is the alternative.
 
