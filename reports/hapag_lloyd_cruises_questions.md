@@ -40,8 +40,8 @@ Three batches, all verified on Wikidata: 92407 (51 lines), 92860 (79) and 92906 
 
 | Item | What to do |
 |---|---|
-| [Q1576783](https://www.wikidata.org/wiki/Q1576783) (company) | The batch in `reports/next_quickstatements.txt` (not yet run; it also dates Europa 2 and Hanseatic spirit from GISIS) moves the owner to TUI Cruises (8 July 2020) and dates the 2016 rename. The old website hlkf.de is unchanged. The 2008 move from Hapag-Lloyd AG to TUI AG has no source yet |
-| Europa and Seaventure | Their ended Hapag-Lloyd AG ownership is dated 2020. If the cruise company left Hapag-Lloyd AG in 2008, those end dates are doubtful |
+| [Q1576783](https://www.wikidata.org/wiki/Q1576783) (company) | The batch in `reports/next_quickstatements.txt` (not yet run) records Hapag-Lloyd AG until 2008, TUI from 2008 to 8 July 2020, then TUI Cruises; dates the 2016 rename; adds the cruise line class and replaces the website. It also dates Europa 2 and Hanseatic spirit from GISIS. Legal form (GmbH) and the register number HRB 90034 are unchecked |
+| Europa and Seaventure | Their ended Hapag-Lloyd AG ownership is dated 2020, but TUI's 2008 report puts the cruise business under TUI from 2008. Those end dates are doubtful and unchanged |
 
 ## Class register pulls
 
