@@ -1,15 +1,13 @@
 # CMA CGM fleet: what is still missing
 
-28 December 2026, after batch 93432. CMA CGM, APL, Mercosul Line, ANL and CNC ships (490).
+28 December 2026, after batch 93578. CMA CGM, APL, Mercosul Line, ANL and CNC ships (507).
 
 | Missing | Ships | Where to look |
 |---|---|---|
-| yard no. | 66 | Class register; shipbuilder releases |
-| home port | 43 | Class register; EU MRV |
-| builder | 20 | CMA CGM page; class register |
-| TEU | 11 | CMA CGM page; class register |
-| beam | 5 | Class register |
-| deadweight | 4 | CMA CGM page |
+| yard no. | 54 | Class register; shipbuilder releases |
+| home port | 29 | Class register; EU MRV |
+| builder | 9 | CMA CGM page; class register |
+| TEU | 8 | CMA CGM page; class register |
 
 ## Sources, by how much each could fill
 
@@ -123,7 +121,7 @@ Their register and CMA CGM page have been read or cannot supply these (Lloyd's R
 
 ## Ships missing from the fleet
 
-No delivered ship is still waiting to be added: the pending batch covers the ones found so far.
+No delivered ship is still waiting to be added: the ones found so far are on Wikidata.
 
 Another 44 ships on the list are due in 2027 or 2028 and have no item.
 
