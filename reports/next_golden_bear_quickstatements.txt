@@ -1,2 +1,0 @@
-Q2512671|P137|Q11220|P582|+1994-10-01T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=TS_Golden_Bear&oldid=1352082199"
-+Q2512671|P127|Q679743|P580|+1994-10-01T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=TS_Golden_Bear&oldid=1352082199"

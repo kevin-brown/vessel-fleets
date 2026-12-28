@@ -1,2 +1,0 @@
-Q6954827|P137|Q11220|P582|+2001-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=NOAAS_Nancy_Foster&oldid=1374282212"
-Q6954827|P137|Q214700|P580|+2001-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=NOAAS_Nancy_Foster&oldid=1374282212"
