@@ -281,3 +281,10 @@ Q52351414|P2790|7683|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S
 Q52351414|P4519|20929U191118|P1013|Q1332978|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: FLORA DELMAS (IMO 9239862), register number 01984J"|S813|+2026-12-27T00:00:00Z/11
 Q52351414|P617|"653"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: FLORA DELMAS (IMO 9239862), register number 01984J"|S813|+2026-12-27T00:00:00Z/11
 Q52351414|P176|Q489195|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: FLORA DELMAS (IMO 9239862), register number 01984J"|S813|+2026-12-27T00:00:00Z/11
+Q143076232|P532|Q23800|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v121-25122026-EU MRV Publication of information"|S577|+2026-12-25T00:00:00Z/11|S813|+2026-12-28T00:00:00Z/11
+Q143076169|P532|Q23800|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v121-25122026-EU MRV Publication of information"|S577|+2026-12-25T00:00:00Z/11|S813|+2026-12-28T00:00:00Z/11
+Q143076176|P532|Q23800|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v121-25122026-EU MRV Publication of information"|S577|+2026-12-25T00:00:00Z/11|S813|+2026-12-28T00:00:00Z/11
+Q143076208|P532|Q23800|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v121-25122026-EU MRV Publication of information"|S577|+2026-12-25T00:00:00Z/11|S813|+2026-12-28T00:00:00Z/11
+Q143076112|P532|Q3748|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v121-25122026-EU MRV Publication of information"|S577|+2026-12-25T00:00:00Z/11|S813|+2026-12-28T00:00:00Z/11
+Q143076117|P532|Q23800|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v121-25122026-EU MRV Publication of information"|S577|+2026-12-25T00:00:00Z/11|S813|+2026-12-28T00:00:00Z/11
+Q143076218|P532|Q3748|S854|"https://mrv.emsa.europa.eu/#public/emission-report"|S1476|en:"2025-v121-25122026-EU MRV Publication of information"|S577|+2026-12-25T00:00:00Z/11|S813|+2026-12-28T00:00:00Z/11

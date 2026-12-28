@@ -20,8 +20,8 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | CMA CGM ship pages | 172 | 530 |
 | IMO GISIS | 46 | 178 |
 | China Classification Society | 13 | 104 |
-| Lloyd's Register | 17 | 50 |
 | RINA | 5 | 45 |
+| Lloyd's Register | 17 | 43 |
 | Bureau Veritas | 17 | 40 |
 | ClassNK | 2 | 18 |
 | Korean Register | 2 | 18 |
@@ -273,28 +273,6 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | XIN YONG CHANG 28 | 1140390 | deadweight, home port, builder, beam, flag, call sign, build date, tonnage | [search](https://www.ccs.org.cn/ccswzen/) |
 | ZHUO YUE YUAN YANG | 1121667 | deadweight, home port, builder, beam, flag, call sign, build date, tonnage | [search](https://www.ccs.org.cn/ccswzen/) |
 
-## Lloyd's Register
-
-| Ship | IMO | Could fill | Link |
-|---|---|---|---|
-| SHUN LONG | 9159646 | deadweight, yard no., home port, builder, beam, flag, call sign, build date, tonnage | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
-| WADI ALRAYAN | 9208875 | deadweight, yard no., home port, builder, beam, flag, call sign, build date, tonnage | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
-| CMA CGM Daytona | 9976654 | yard no., home port, builder | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
-| CMA CGM Le Mans | 9994125 | yard no., home port, builder | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
-| CMA CGM Monza | 9953808 | yard no., home port, builder | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
-| CMA CGM Chile | 9839935 | yard no., home port | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
-| CMA CGM Dolomites | 9926221 | yard no., home port | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
-| CMA CGM Estoril | 9964297 | yard no., home port | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
-| CMA CGM Etosha | 9926219 | yard no., home port | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
-| CMA CGM Hope | 9897755 | yard no., home port | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
-| CMA CGM Masai Mara | 9925825 | yard no., home port | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
-| CMA CGM Silverstone | 9953793 | yard no., home port | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
-| CMA CGM Unity | 9897767 | yard no., home port | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
-| CMA CGM Valencia | 9322358 | yard no., home port | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
-| CMA CGM Zingaro | 9926192 | yard no., home port | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
-| Edison | 9463011 | yard no., home port | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
-| CMA CGM Argentina | 9839909 | beam | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
-
 ## RINA
 
 | Ship | IMO | Could fill | Link |
@@ -304,6 +282,28 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | PAULINE RUSS | 9198989 | deadweight, yard no., home port, builder, beam, flag, call sign, build date, tonnage | [search](https://www.leonardoinfo.com/) |
 | TONSBERG | 9216999 | deadweight, yard no., home port, builder, beam, flag, call sign, build date, tonnage | [search](https://www.leonardoinfo.com/) |
 | ZHU CHENG 01 | 1152915 | deadweight, yard no., home port, builder, beam, flag, call sign, build date, tonnage | [search](https://www.leonardoinfo.com/) |
+
+## Lloyd's Register
+
+| Ship | IMO | Could fill | Link |
+|---|---|---|---|
+| SHUN LONG | 9159646 | deadweight, yard no., home port, builder, beam, flag, call sign, build date, tonnage | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
+| WADI ALRAYAN | 9208875 | deadweight, yard no., home port, builder, beam, flag, call sign, build date, tonnage | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
+| CMA CGM Chile | 9839935 | yard no., home port | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
+| CMA CGM Daytona | 9976654 | yard no., builder | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
+| CMA CGM Dolomites | 9926221 | yard no., home port | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
+| CMA CGM Etosha | 9926219 | yard no., home port | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
+| CMA CGM Le Mans | 9994125 | yard no., builder | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
+| CMA CGM Masai Mara | 9925825 | yard no., home port | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
+| CMA CGM Monza | 9953808 | yard no., builder | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
+| CMA CGM Valencia | 9322358 | yard no., home port | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
+| CMA CGM Zingaro | 9926192 | yard no., home port | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
+| Edison | 9463011 | yard no., home port | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
+| CMA CGM Argentina | 9839909 | beam | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
+| CMA CGM Estoril | 9964297 | yard no. | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
+| CMA CGM Hope | 9897755 | yard no. | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
+| CMA CGM Silverstone | 9953793 | yard no. | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
+| CMA CGM Unity | 9897767 | yard no. | [search](https://www.lr.org/en/services/classification-certification/lr-class-direct/) |
 
 ## Bureau Veritas
 
@@ -393,25 +393,25 @@ Sources: the [CMA CGM fleet list](https://www.cmacgm-group.com/en/group/at-a-gla
 | Ship | IMO | Built | TEU | What is known |
 |---|---|---|---|---|
 | CMA CGM Lotus (newbuild) | [1093963](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1093963) | – | – | Newbuild with an item but no operator; keel laid 10 November 2026; CMA CGM page 404s |
-| [CMA CGM AMERICA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9295971/cma-cgm-america) | [9295971](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9295971) | 2006 | – | Equasis name, Malta flag; item has no operator |
-| [CMA CGM ALASKA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9469572/cma-cgm-alaska) | [9469572](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9469572) | 2011 | – | Equasis name, Malta flag; item has no operator |
-| [CMA CGM ANDALUCIA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9331206/cma-cgm-andalucia) | [9331206](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9331206) | 2007 | – | Equasis name, Portugal flag; item has no operator |
-| [CMA CGM AQABA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334820/cma-cgm-aqaba) | [9334820](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9334820) | 2007 | – | Equasis name, Malta flag; item has no operator |
-| [CMA CGM AIDA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9450349/cma-cgm-aida) | [9450349](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9450349) | 2009 | – | Equasis name, Portugal flag; item has no operator |
-| [CMA CGM BEIRA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9302956/cma-cgm-beira) | [9302956](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9302956) | 2006 | – | Equasis name, Malta flag; item has no operator |
-| [CMA CGM EAST](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9396622/cma-cgm-east) | [9396622](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9396622) | 2008 | – | Equasis name, Bahamas flag; item has no operator |
+| [CMA CGM AMERICA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9295971/cma-cgm-america) | [9295971](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9295971) | 2006 | – | Equasis name, Malta flag; item has no operator; EU MRV 2025: CMA CGM AMERICA, company TECHNOMAR SHIPPING INC-LIB, port Valletta |
+| [CMA CGM ALASKA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9469572/cma-cgm-alaska) | [9469572](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9469572) | 2011 | – | Equasis name, Malta flag; item has no operator; USCG: CMA CGM ALASKA, Malta, certificate 2026-05-25 |
+| [CMA CGM ANDALUCIA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9331206/cma-cgm-andalucia) | [9331206](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9331206) | 2007 | – | Equasis name, Portugal flag; item has no operator; EU MRV 2025: ANDALUCIA EXPRESS, company Bernhard Schulte Canarias S.A.U., port MADEIRA |
+| [CMA CGM AQABA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334820/cma-cgm-aqaba) | [9334820](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9334820) | 2007 | – | Equasis name, Malta flag; item has no operator; EU MRV 2024: CMA CGM AQABA, company CMA CGM SA, port Valletta |
+| [CMA CGM AIDA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9450349/cma-cgm-aida) | [9450349](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9450349) | 2009 | – | Equasis name, Portugal flag; item has no operator; USCG: CMA CGM AIDA, Portugal, certificate 2026-07-02 |
+| [CMA CGM BEIRA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9302956/cma-cgm-beira) | [9302956](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9302956) | 2006 | – | Equasis name, Malta flag; item has no operator; EU MRV 2024: CMA CGM BEIRA, company CMA CGM SA, port Valletta |
+| [CMA CGM EAST](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9396622/cma-cgm-east) | [9396622](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9396622) | 2008 | – | Equasis name, Bahamas flag; item has no operator; EU MRV 2025: CMA CGM EAST, company CMA CGM SA, port Nassau |
 | [CMA CGM DON PASCUALE](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9318101/cma-cgm-don-pascuale) | [9318101](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9318101) | 2007 | – | Equasis name, Malta flag; item has no operator |
-| [CMA CGM HOMERE](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9362322/cma-cgm-homere) | [9362322](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9362322) | 2007 | – | Equasis name, Indonesia flag; item has no operator |
+| [CMA CGM HOMERE](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9362322/cma-cgm-homere) | [9362322](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9362322) | 2007 | – | Equasis name, Indonesia flag; item has no operator; EU MRV 2024: CMA CGM HOMERE, company CMA CGM INTERNATIONAL SHIPPING COMPANY PTE LTD, port Jakarta; USCG: CMA CGM HOMERE, Indonesia, certificate 2025-12-09 |
 | CMA CGM JASMIN | [7819371](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7819371) | 1980 | – | Equasis name, Liberia flag; item has no operator; CMA CGM page 404s |
-| [CMA CGM JANE](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9780665/cma-cgm-jane) | [9780665](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9780665) | 2017 | – | Equasis name, United Kingdom flag; item has no operator |
-| [CMA CGM MEKONG](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9718105/cma-cgm-mekong) | [9718105](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9718105) | 2015 | – | Equasis name, Malta flag; item has no operator |
+| [CMA CGM JANE](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9780665/cma-cgm-jane) | [9780665](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9780665) | 2017 | – | Equasis name, United Kingdom flag; item has no operator; EU MRV 2025: DELPHIS RIGA, company Anglo-Eastern (Germany) GmbH, port Hong Kong |
+| [CMA CGM MEKONG](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9718105/cma-cgm-mekong) | [9718105](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9718105) | 2015 | – | Equasis name, Malta flag; item has no operator; USCG: CMA CGM MEKONG, Malta, certificate 2025-11-28 |
 | [CMA CGM OKAPI](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9189160/cma-cgm-okapi) | [9189160](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9189160) | 2000 | – | Equasis name, Bahamas flag; item has no operator |
 | CMA CGM POTOMAC | [7809869](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7809869) | 1980 | – | Equasis name, United Kingdom flag; item has no operator; CMA CGM page 404s |
-| [CMA CGM RIMBAUD](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9635640/cma-cgm-rimbaud) | [9635640](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9635640) | 2013 | – | Equasis name, Malta flag; item has no operator |
-| [CMA CGM SAMBHAR](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9295969/cma-cgm-sambhar) | [9295969](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9295969) | 2006 | – | Equasis name, Malta flag; item has no operator |
+| [CMA CGM RIMBAUD](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9635640/cma-cgm-rimbaud) | [9635640](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9635640) | 2013 | – | Equasis name, Malta flag; item has no operator; EU MRV 2024: CMA CGM RIMBAUD, company CMA CGM SA, port Valletta; USCG: CMA CGM RIMBAUD, Malta, certificate 2025-03-02 |
+| [CMA CGM SAMBHAR](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9295969/cma-cgm-sambhar) | [9295969](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9295969) | 2006 | – | Equasis name, Malta flag; item has no operator; EU MRV 2025: CMA CGM SAMBHAR, company TECHNOMAR SHIPPING INC-LIB, port Valletta; USCG: CMA CGM SAMBHAR, Cyprus, certificate 2025-10-01 |
 | [CMA CGM ZANZIBAR](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9367827/cma-cgm-zanzibar) | [9367827](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9367827) | 2009 | – | Equasis name, Malta flag; item has no operator |
-| [CMA CGM WEST](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9396610/cma-cgm-west) | [9396610](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9396610) | 2008 | – | Equasis name, Bahamas flag; item has no operator |
-| [CMA CGM VIRGINIA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9351139/cma-cgm-virginia) | [9351139](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9351139) | 2008 | – | Equasis name, Malta flag; item has no operator |
+| [CMA CGM WEST](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9396610/cma-cgm-west) | [9396610](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9396610) | 2008 | – | Equasis name, Bahamas flag; item has no operator; EU MRV 2025: CMA CGM WEST, company CMA CGM SA, port NASSAU |
+| [CMA CGM VIRGINIA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9351139/cma-cgm-virginia) | [9351139](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9351139) | 2008 | – | Equasis name, Malta flag; item has no operator; USCG: CMA CGM VIRGINIA, Malta, certificate 2029-06-13 |
 | [APL SCOTLAND](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9218662/apl-scotland) | [9218662](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9218662) | 2001 | 5,780 | On the fleet list; IACS: DNV; no Wikidata item; DNV: Singapore, call sign 9VDD3 |
 | [APL JEDDAH](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234111/apl-jeddah) | [9234111](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9234111) | 2001 | 2,478 | On the fleet list; IACS: DNV; no Wikidata item; DNV: Singapore, call sign S6HU4 |
 | [XUAN TENG JI YUN](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1023164/xuan-teng-ji-yun) | [1023164](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1023164) | 2023 | 1,318 | On the fleet list; IMO from VesselFinder; no Wikidata item |
