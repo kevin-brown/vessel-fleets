@@ -178,7 +178,6 @@ Q52350190|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/
 Q52350190|P3437|Q187956|P2234|3091U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: LODUR"|S813|+2026-12-27T00:00:00Z/11
 Q52350190|P5006|"G94818"|S854|"https://vesselregister.dnv.com/vesselregister/details/G94818"|S1476|en:"DNV Vessel Register: LODUR (IMO 9219381)"|S813|+2026-12-27T00:00:00Z/11
 Q52350190|P8047|Q45|S854|"https://vesselregister.dnv.com/vesselregister/details/G94818"|S1476|en:"DNV Vessel Register: LODUR (IMO 9219381)"|S813|+2026-12-27T00:00:00Z/11
--STATEMENT|Q52350190$D5DC3FC6-D801-4487-9849-546C136EDAE3
 Q52350190|P532|Q26253|S854|"https://vesselregister.dnv.com/vesselregister/details/G94818"|S1476|en:"DNV Vessel Register: LODUR (IMO 9219381)"|S813|+2026-12-27T00:00:00Z/11
 -STATEMENT|Q52350190$5CE93251-E6F0-4CAF-996D-A6175EE99D20
 Q52350190|P2317|"CQ2845"|S854|"https://vesselregister.dnv.com/vesselregister/details/G94818"|S1476|en:"DNV Vessel Register: LODUR (IMO 9219381)"|S813|+2026-12-27T00:00:00Z/11
@@ -198,6 +197,24 @@ Q52350190|Len|"Lodur"
 Q52350190|Lmul|"Lodur"
 Q52350190|Aen|"Louis S"
 Q52350190|P1448|en:"Lodur"|S854|"https://vesselregister.dnv.com/vesselregister/details/G94818"|S1476|en:"DNV Vessel Register: LODUR (IMO 9219381)"|S813|+2026-12-27T00:00:00Z/11
+-STATEMENT|Q52350190$3AD76D81-055B-4127-AD7F-5406DBDBE1FE
+-STATEMENT|Q52350190$679F0BEA-F2A2-4A54-9D80-DEC5E0CF8539
+-STATEMENT|Q52350190$B8B95D24-315F-4775-ADFF-FBD5CCDE6955
+-STATEMENT|Q52350190$E4500C7D-E551-454D-8824-535389BC73E3
+Q52350190|P1448|en:"Patricia"|P580|+2003-04-00T00:00:00Z/10|P582|+2003-05-00T00:00:00Z/10|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9219381"|S1476|en:"IMO GISIS Ship Particulars: LODUR (IMO 9219381)"|S813|+2026-12-28T00:00:00Z/11
+Q52350190|P1448|en:"Amasia"|P580|+2003-05-00T00:00:00Z/10|P582|+2004-02-00T00:00:00Z/10|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9219381"|S1476|en:"IMO GISIS Ship Particulars: LODUR (IMO 9219381)"|S813|+2026-12-28T00:00:00Z/11
+Q52350190|P1448|en:"Libra Santos"|P580|+2004-02-00T00:00:00Z/10|P582|+2012-05-00T00:00:00Z/10|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9219381"|S1476|en:"IMO GISIS Ship Particulars: LODUR (IMO 9219381)"|S813|+2026-12-28T00:00:00Z/11
+Q52350190|P1448|en:"Louis S"|P580|+2012-05-00T00:00:00Z/10|P582|+2021-02-00T00:00:00Z/10|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9219381"|S1476|en:"IMO GISIS Ship Particulars: LODUR (IMO 9219381)"|S813|+2026-12-28T00:00:00Z/11
+Q52350190|P1448|en:"Lodur"|P580|+2021-02-00T00:00:00Z/10|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9219381"|S1476|en:"IMO GISIS Ship Particulars: LODUR (IMO 9219381)"|S813|+2026-12-28T00:00:00Z/11
+Q52350190|P8047|Q781|P580|+2003-04-00T00:00:00Z/10|P582|+2025-12-00T00:00:00Z/10|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9219381"|S1476|en:"IMO GISIS Ship Particulars: LODUR (IMO 9219381)"|S813|+2026-12-28T00:00:00Z/11
+Q52350190|P8047|Q45|P580|+2025-12-00T00:00:00Z/10|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9219381"|S1476|en:"IMO GISIS Ship Particulars: LODUR (IMO 9219381)"|S813|+2026-12-28T00:00:00Z/11
+Q52350190|P2317|"CQ2845"|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9219381"|S1476|en:"IMO GISIS Ship Particulars: LODUR (IMO 9219381)"|S813|+2026-12-28T00:00:00Z/11
+Q52350190|P1093|35881|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9219381"|S1476|en:"IMO GISIS Ship Particulars: LODUR (IMO 9219381)"|S813|+2026-12-28T00:00:00Z/11
+Q52350190|P587|"255916596"|P585|+2026-12-28T00:00:00Z/11|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9219381"|S1476|en:"IMO GISIS Ship Particulars: LODUR (IMO 9219381)"|S813|+2026-12-28T00:00:00Z/11
+Q52350190|Aen|"Patricia"
+Q52350190|Aen|"Amasia"
+Q52350190|Aen|"Libra Santos"
+-STATEMENT|Q52350190$530D409E-BCB5-4BB9-93EF-30FF850F6679
 Q56191687|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: KINGSTON TRADER"|S813|+2026-12-27T00:00:00Z/11
 Q56191687|P3437|Q187956|P2234|864U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: KINGSTON TRADER"|S813|+2026-12-27T00:00:00Z/11
 Q56191687|P5006|"G93498"|S854|"https://vesselregister.dnv.com/vesselregister/details/G93498"|S1476|en:"DNV Vessel Register: KINGSTON TRADER (IMO 9162679)"|S813|+2026-12-27T00:00:00Z/11
@@ -3585,6 +3602,19 @@ Q83631993|P1093|18335|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fl
 Q83631993|P2790|10744|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9155377/wanen"|S1476|en:"CMA CGM Group fleet: WANEN"|S813|+2026-12-28T00:00:00Z/11
 Q83631993|P3437|Q187956|P2234|1738U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9155377/wanen"|S1476|en:"CMA CGM Group fleet: WANEN"|S813|+2026-12-28T00:00:00Z/11
 Q83631993|P1448|en:"Wanen"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9155377/wanen"|S1476|en:"CMA CGM Group fleet: WANEN"|S813|+2026-12-28T00:00:00Z/11
+Q83631993|P1448|en:"Hansa Rendsburg"|P580|+2006-04-00T00:00:00Z/10|P582|+2024-01-00T00:00:00Z/10|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9155377"|S1476|en:"IMO GISIS Ship Particulars: WANEN (IMO 9155377)"|S813|+2026-12-28T00:00:00Z/11
++Q83631993|P1448|en:"Hansa Rendsburg"|P580|+2000-00-00T00:00:00Z/9|P582|+2005-07-00T00:00:00Z/10|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9155377"|S1476|en:"IMO GISIS Ship Particulars: WANEN (IMO 9155377)"|S813|+2026-12-28T00:00:00Z/11
+Q83631993|P1448|en:"Direct Jabiru"|P580|+2000-00-00T00:00:00Z/9|P582|+2000-00-00T00:00:00Z/9|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9155377"|S1476|en:"IMO GISIS Ship Particulars: WANEN (IMO 9155377)"|S813|+2026-12-28T00:00:00Z/11
+Q83631993|P1448|en:"CP Jabiru"|P580|+2005-07-00T00:00:00Z/10|P582|+2006-04-00T00:00:00Z/10|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9155377"|S1476|en:"IMO GISIS Ship Particulars: WANEN (IMO 9155377)"|S813|+2026-12-28T00:00:00Z/11
+Q83631993|P1448|en:"SLS Azure"|P580|+2024-01-00T00:00:00Z/10|P582|+2025-08-00T00:00:00Z/10|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9155377"|S1476|en:"IMO GISIS Ship Particulars: WANEN (IMO 9155377)"|S813|+2026-12-28T00:00:00Z/11
+Q83631993|P1448|en:"Wanen"|P580|+2025-08-00T00:00:00Z/10|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9155377"|S1476|en:"IMO GISIS Ship Particulars: WANEN (IMO 9155377)"|S813|+2026-12-28T00:00:00Z/11
+Q83631993|P8047|Q1014|P580|+2000-09-00T00:00:00Z/10|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9155377"|S1476|en:"IMO GISIS Ship Particulars: WANEN (IMO 9155377)"|S813|+2026-12-28T00:00:00Z/11
+Q83631993|P2317|"A8CF4"|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9155377"|S1476|en:"IMO GISIS Ship Particulars: WANEN (IMO 9155377)"|S813|+2026-12-28T00:00:00Z/11
+Q83631993|P1093|18283|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9155377"|S1476|en:"IMO GISIS Ship Particulars: WANEN (IMO 9155377)"|S813|+2026-12-28T00:00:00Z/11
+Q83631993|P587|"636023689"|P585|+2026-12-28T00:00:00Z/11|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9155377"|S1476|en:"IMO GISIS Ship Particulars: WANEN (IMO 9155377)"|S813|+2026-12-28T00:00:00Z/11
+Q83631993|Aen|"Direct Jabiru"
+Q83631993|Aen|"CP Jabiru"
+Q83631993|Aen|"SLS Azure"
 Q83632170|P137|Q143172355|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9294185/cma-cgm-valparaiso"|S1476|en:"CMA CGM Group fleet: CMA CGM VALPARAISO"|S813|+2026-12-28T00:00:00Z/11
 Q83632170|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9294185/cma-cgm-valparaiso"|S1476|en:"CMA CGM Group fleet: CMA CGM VALPARAISO"|S813|+2026-12-28T00:00:00Z/11
 Q83632170|P176|Q626585|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9294185/cma-cgm-valparaiso"|S1476|en:"CMA CGM Group fleet: CMA CGM VALPARAISO"|S813|+2026-12-28T00:00:00Z/11
