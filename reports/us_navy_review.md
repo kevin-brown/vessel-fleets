@@ -6,13 +6,16 @@ Scope: ships operated by the United States Navy (Q11220). Military Sealift Comma
 
 Run and verified: every line is on Wikidata, with no doubled dates and no ended statement still preferred. References were not rechecked. The run file is deleted.
 
+## Batch run: 93511 (4,162 lines)
+
+Events (1,883), hull numbers (1,244), call signs (776), builders (219), and official names and aliases (40). Run and verified: every line is on Wikidata, with no doubled dates. References were not rechecked. The run file is deleted.
+
 ## Not yet run
 
 These files are lint clean and have not been previewed against live items. Run each once.
 
 | File | Lines | What |
 |---|---|---|
-| `next_quickstatements.txt` | 4,162 | Events (1,883), hull numbers (1,244), official names (40), builders (219), call signs (776) |
 | `next_departures_quickstatements.txt` | 59 | Ends the operator statement for ships the register or NavSource shows as gone |
 | `next_msc_quickstatements.txt` | 128 | Moves the register's Military Sealift Command ships from the Navy to MSC |
 | `next_royal_navy_quickstatements.txt` | 27 | Ends the Navy statement for ships with Royal Navy names |
