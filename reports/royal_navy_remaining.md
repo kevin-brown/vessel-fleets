@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 14
+- **No end date:** 13
 - **A date but no source:** 0
 
 Current as of 28 December 2026. It assumes the lines in next_quickstatements.txt are run. The unknown-value lines in royal_navy_ends_unknown.txt cover the ships under No end date. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -30,12 +30,6 @@ I cannot fetch these myself. Save any you can and upload them.
 |---|---|---|---|---|---|
 
 ## No end date
-
-### Before 1700 (1)
-
-| Ship | Item | Description | Wikipedia | Three Decks |
-|---|---|---|---|---|
-| Golden Hind | [Q546198](https://www.wikidata.org/wiki/Q546198) | 1577 galleon, flagship of Francis Drake's circumnavigation | [article](https://en.wikipedia.org/wiki/Golden_Hind) |  |
 
 ### 1800 to 1859 (2)
 
