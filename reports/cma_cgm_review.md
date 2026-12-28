@@ -17,9 +17,9 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 
 | Source | Ships | Items |
 |---|---|---|
-| CMA CGM ship pages | 171 | 364 |
+| CMA CGM ship pages | 132 | 325 |
 | IMO GISIS | 21 | 33 |
-| Bureau Veritas | 4 | 6 |
+| Bureau Veritas | 3 | 3 |
 
 ## CMA CGM ship pages
 
@@ -79,46 +79,24 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | CACHALOT | 9212022 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9212022/cachalot) |
 | CHANG SHUN TAI ZHOU | 1116088 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1116088/chang-shun-tai-zhou) |
 | CMA CGM Adventure | 9951575 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9951575/cma-cgm-adventure) |
-| CMA CGM Africa Three | 9451939 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9451939/cma-cgm-africa-three) |
-| CMA CGM Alceste | 9997036 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9997036/cma-cgm-alceste) |
-| CMA CGM Alhambra | 9961336 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9961336/cma-cgm-alhambra) |
-| CMA CGM Almaviva | 9450648 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9450648/cma-cgm-almaviva) |
-| CMA CGM Amazonia | 9938298 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938298/cma-cgm-amazonia) |
-| CMA CGM Andromeda | 9410727 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9410727/cma-cgm-andromeda) |
-| CMA CGM Antigone | 9996989 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996989/cma-cgm-antigone) |
-| CMA CGM Antoine de Saint Exupery | 9776418 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9776418/cma-cgm-antoine-de-saint-exupery) |
 | CMA CGM Arica | 9395094 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9395094/cma-cgm-arica) |
 | CMA CGM Aristote | 9360154 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9360154/cma-cgm-aristote) |
-| CMA CGM Bahia | 9938248 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938248/cma-cgm-bahia) |
 | CMA CGM Balboa | 9344655 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9344655/cma-cgm-balboa) |
-| CMA CGM Belem | 9938286 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938286/cma-cgm-belem) |
-| CMA CGM Berenice | 9997024 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9997024/cma-cgm-berenice) |
-| CMA CGM Blue Whale | 9317963 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9317963/cma-cgm-blue-whale) |
 | CMA CGM Caimep | 9431757 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9431757/cma-cgm-caimep) |
 | CMA CGM Callao | 9395068 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9395068/cma-cgm-callao) |
-| CMA CGM Callisto | 9410753 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9410753/cma-cgm-callisto) |
 | CMA CGM Canarias | 9331191 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9331191/cma-cgm-canarias) |
 | CMA CGM Cebu | 9362736 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9362736/cma-cgm-cebu) |
-| CMA CGM Cendrillon | 9449819 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9449819/cma-cgm-cendrillon) |
-| CMA CGM Centaurus | 9410777 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9410777/cma-cgm-centaurus) |
 | CMA CGM Chiwan | 9224312 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9224312/cma-cgm-chiwan) |
-| CMA CGM Chopin | 9280603 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9280603/cma-cgm-chopin) |
-| CMA CGM Columba | 9410789 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9410789/cma-cgm-columba) |
-| CMA CGM Columbia | 9722663 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9722663/cma-cgm-columbia) |
 | CMA CGM Dakar | 9448827 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9448827/cma-cgm-dakar) |
 | CMA CGM Davao | 9347293 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9347293/cma-cgm-davao) |
 | CMA CGM Diamond | 9405033 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9405033/cma-cgm-diamond) |
 | CMA CGM Fidelio | 9299642 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9299642/cma-cgm-fidelio) |
 | CMA CGM Flora | 9389394 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9389394/cma-cgm-flora) |
 | CMA CGM Fuzhou | 9596313 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9596313/cma-cgm-fuzhou) |
-| CMA CGM Gemini | 9410791 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9410791/cma-cgm-gemini) |
 | CMA CGM George Sand | 9332884 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9332884/cma-cgm-george-sand) |
 | CMA CGM Guild | 9348467 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9348467/cma-cgm-guild) |
 | CMA CGM Hong Kong | 9218686 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9218686/cma-cgm-hong-kong) |
 | CMA CGM Iskenderun | 9321902 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9321902/cma-cgm-iskenderun) |
-| CMA CGM Jules Verne | 9454450 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9454450/cma-cgm-jules-verne) |
-| CMA CGM La Traviata | 9299795 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9299795/cma-cgm-la-traviata) |
-| CMA CGM Lamartine | 9409194 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9409194/cma-cgm-lamartine) |
 | CMA CGM Lebu | 9443463 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9443463/cma-cgm-lebu) |
 | CMA CGM Lekki | 9694555 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9694555/cma-cgm-lekki) |
 | CMA CGM Lisa Marie | 9729099 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729099/cma-cgm-lisa-marie) |
@@ -129,33 +107,21 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | CMA CGM Mendelssohn | 9449106 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9449106/cma-cgm-mendelssohn) |
 | CMA CGM Mississippi | 9679907 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9679907/cma-cgm-mississippi) |
 | CMA CGM Missouri | 9679919 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9679919/cma-cgm-missouri) |
-| CMA CGM Monte Cristo | 1021051 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1021051/cma-cgm-monte-cristo) |
 | CMA CGM Montmartre | 9839155 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9839155/cma-cgm-montmartre) |
 | CMA CGM Montoir | 9348443 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9348443/cma-cgm-montoir) |
 | CMA CGM Montreal | 9363417 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9363417/cma-cgm-montreal) |
-| CMA CGM Mozart | 9280615 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9280615/cma-cgm-mozart) |
-| CMA CGM Nabucco | 9299630 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9299630/cma-cgm-nabucco) |
 | CMA CGM Nacala | 9550307 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9550307/cma-cgm-nacala) |
 | CMA CGM Navegantes | 9303780 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9303780/cma-cgm-navegantes) |
 | CMA CGM Neva | 9745548 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9745548/cma-cgm-neva) |
-| CMA CGM Niagara | 9722675 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9722675/cma-cgm-niagara) |
-| CMA CGM Orsay | 1028059 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1028059/cma-cgm-orsay) |
 | CMA CGM Platon | 9362437 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9362437/cma-cgm-platon) |
 | CMA CGM Pregolia | 9745500 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9745500/cma-cgm-pregolia) |
-| CMA CGM Red | 9690107 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9690107/cma-cgm-red) |
-| CMA CGM Rundale | 9961300 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9961300/cma-cgm-rundale) |
-| CMA CGM Saint Germain | 9987201 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9987201/cma-cgm-saint-germain) |
 | CMA CGM Savannah | 9348431 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9348431/cma-cgm-savannah) |
-| CMA CGM Seine | 9987196 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9987196/cma-cgm-seine) |
 | CMA CGM Semarang | 9377133 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9377133/cma-cgm-semarang) |
 | CMA CGM Shanghai | 9295220 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9295220/cma-cgm-shanghai) |
 | CMA CGM Suez | 9312652 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9312652/cma-cgm-suez) |
 | CMA CGM Tarragona | 9471214 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9471214/cma-cgm-tarragona) |
-| CMA CGM Titan | 9399222 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9399222/cma-cgm-titan) |
-| CMA CGM Tokyo | 9629380 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9629380/cma-cgm-tokyo) |
 | CMA CGM Valparaiso | 9294185 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9294185/cma-cgm-valparaiso) |
 | CMA CGM Ventania | 9376907 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9376907/cma-cgm-ventania) |
-| CMA CGM White | 9756092 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9756092/cma-cgm-white) |
 | DIMITRIS C | 9210074 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9210074/dimitris-c) |
 | ELREEDY STAR | 9161182 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9161182/elreedy-star) |
 | FLORA DELMAS | 9239862 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9239862/flora-delmas) |
@@ -181,11 +147,6 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | NICOLA | 9179567 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9179567/nicola) |
 | NIKOLAS | 9203526 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9203526/nikolas) |
 | PAULINE RUSS | 9198989 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9198989/pauline-russ) |
-| President Bush | 9938353 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938353/president-bush) |
-| President Carter | 9938389 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938389/president-carter) |
-| President Grant | 9938339 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938339/president-grant) |
-| President LB Johnson | 9938377 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938377/president-lb-johnson) |
-| President Monroe | 9938365 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938365/president-monroe) |
 | SEA OF LUCK | 9202481 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9202481/sea-of-luck) |
 | SEATRADE NEDERLAND | 1108469 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1108469/seatrade-nederland) |
 | SHUN LONG | 9159646 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9159646/shun-long) |
@@ -227,7 +188,6 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 
 | Ship | IMO | Could fill | Link |
 |---|---|---|---|
-| CMA CGM Lorenzaccio | 1021104 | yard no., home port, builder | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
 | CMA CGM Lyra | 9410806 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
 | CMA CGM Tanya | 9722704 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
 | CMA CGM Ural | 9705079 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
@@ -240,6 +200,7 @@ Their register and CMA CGM page have been read or cannot supply these (Lloyd's R
 |---|---|---|
 | CMA CGM Daytona | [9976654](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9976654) | yard no., builder, TEU |
 | CMA CGM Le Mans | [9994125](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9994125) | yard no., builder, TEU |
+| CMA CGM Lorenzaccio | [1021104](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1021104) | yard no., home port, builder |
 | CMA CGM Monza | [9953808](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9953808) | yard no., builder, TEU |
 | CMA CGM Chile | [9839935](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9839935) | yard no., home port |
 | CMA CGM Dolomites | [9926221](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9926221) | yard no., home port |
@@ -258,7 +219,6 @@ Their register and CMA CGM page have been read or cannot supply these (Lloyd's R
 | CMA CGM Aristote | [9360154](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9360154) | yard no. |
 | CMA CGM Escurial | [9961374](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9961374) | home port |
 | CMA CGM Francoise Sagan | [9356696](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9356696) | yard no. |
-| CMA CGM Grand Palais | [9987225](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9987225) | home port |
 | CMA CGM Hope | [9897755](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9897755) | yard no. |
 | CMA CGM Iguacu | [9859131](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9859131) | yard no. |
 | CMA CGM Kribi | [9694543](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9694543) | yard no. |
@@ -271,7 +231,6 @@ Their register and CMA CGM page have been read or cannot supply these (Lloyd's R
 | CMA CGM Platon | [9362437](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9362437) | yard no. |
 | CMA CGM Santos | [9649835](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9649835) | yard no. |
 | CMA CGM Scandola | [9859129](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9859129) | yard no. |
-| CMA CGM Tigris | [9705067](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9705067) | yard no. |
 | CMA CGM Unity | [9897767](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9897767) | yard no. |
 | CMA CGM Visby | [9961324](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9961324) | home port |
 | CMA CGM Xiamen | [9400069](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9400069) | yard no. |
