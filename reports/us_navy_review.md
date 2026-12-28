@@ -1,4 +1,4 @@
-# US Navy fleet review (27 December 2026)
+# US Navy fleet review (27-28 December 2026)
 
 Scope: ships operated by the United States Navy (Q11220). Military Sealift Command and the Coast Guard are separate fleets.
 
@@ -39,19 +39,30 @@ Lint: 0 errors, 0 warnings. Preview: 0 failing lines. Run the whole file, once.
 
 ## NavSource
 
-The LST lines cite NavSource, a volunteer-run archive, not an official record. Drop lines containing `navsource.net` if you want official sources only.
+4,044 lines on 999 items cite NavSource, a volunteer-run archive, not an official record. Drop lines containing `navsource.net` if you want official sources only.
 
-- 452 pages read, one every five seconds. 8 had no date for leaving the Navy, 1 was about another ship, and 8 LSTs had no page link.
-- A ship transferred to the Military Sea Transportation Service is ended at that date, as MSC is a separate fleet.
-- A struck date can be later than the last service. The 1949 register rows use the disposal month, which can be later than the strike.
+### Covered
 
-- **T-AGOS (ocean surveillance ships):** 10 that have left are ended. No Navy start dates, as they went to Military Sealift Command on delivery. Victorious, Able, Effective, Loyal and Impeccable are MSC ships still listed under the Navy; Invincible and Prevail were reclassified and left as they are.
+Amphibious ships (LSTs and the rest), fleet oilers, T-AGOS, destroyers, Old Navy steam and sail, mine warfare and patrol vessels. `data/navsource/us_navy_ships.csv` keeps the facts from 13,527 entries, 1,422 of them matched to a Wikidata item. Unmatched rows can be matched later or used for new items.
 
-- **Fleet oilers (AO):** most ships on that index are not on the US Navy list, or their item has no hull number to match. A ship that left and came back gets one start and one end, so the gap does not show.
+### Still downloading
 
-- **Other amphibious ships:** every ship page under the amphibious index was downloaded. Most ships matched to the Navy list already had an end date in the batch.
-- `data/navsource/us_navy_ships.csv` keeps the facts from 13,527 pages, with the Wikidata item where one was matched (1,422). Unmatched rows can be matched later or used for new items.
-- **Old Navy (Civil War and earlier):** no hull numbers, so matched on name and year together. A start date is left out where the page's first commissioning is unclear.
+Auxiliaries, then frigates and destroyer escorts, then submarines. None of these are in the batch yet.
+
+### How ships were matched
+
+- **Hull-numbered ships:** on hull number, plus name where the ship had one.
+- **Old Navy:** no hull numbers, so name and year together. A start date is left out where the page's first commissioning is unclear.
+- **Patrol vessels:** 278 pages had no US hull number I could read and were not matched.
+- **Fleet oilers:** most ships on that index are not on the US Navy list, or their item has no hull number to match.
+- **LSTs:** 452 pages read. 8 had no date for leaving the Navy, 1 was about another ship, and 8 LSTs had no page link.
+
+### What the dates mean
+
+- The end is the first date the page shows the ship leaving: struck, sold, transferred, returned to its owner or lost. A struck date can be later than the last service.
+- A ship that left and came back gets one start and one end, so the gap does not show.
+- A ship transferred to the Military Sea Transportation Service or the Coast Guard is ended at that date, as those are separate fleets.
+- **T-AGOS:** no Navy start dates, as they went to Military Sealift Command on delivery. Victorious, Able, Effective, Loyal and Impeccable are MSC ships still listed under the Navy; Invincible and Prevail were reclassified and left as they are.
 
 ## How the scans were read
 
@@ -66,12 +77,13 @@ The online register lists 237 ships in commission, and all have a Wikidata item.
 
 ## Not settled
 
-- **Still on the list:** `us_navy.csv` has 3,919 rows; this batch ends 1,406 of them and adds 7.
+- **Still on the list:** `us_navy.csv` has 3,919 rows; this batch ends 1,406 of them and adds 7. A further 20 ended items have already left the list, in the re-pull that dropped shipwrecks.
 - **17 struck or disposed ships** in the online register have no usable date.
 - **SP/ID items left out:** 32 had no single matching row, 6 no full date, 8 were unclear.
 - **Ships' Data 1920 to 1938:** most entries have no number to match, and Navy names are reused too often to match on name alone.
 - `us_navy_stale_candidates.csv`: made before this batch, so some are now covered.
 - Service craft and MSC ships were not checked against a current roster.
+- The 1949 register rows use the disposal month, which can be later than the strike.
 
 ## Sources that added nothing
 
