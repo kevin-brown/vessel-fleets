@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 12
+- **No end date:** 13
 - **A date but no source:** 0
 
 Current as of 28 December 2026. It assumes the lines in next_quickstatements.txt are run. The unknown-value lines in royal_navy_ends_unknown.txt cover the ships under No end date. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -46,13 +46,7 @@ I cannot fetch these myself. Save any you can and upload them.
 | SS Huntsend | [Q13431646](https://www.wikidata.org/wiki/Q13431646) | 1907 passenger ship converted to troopship and hospital ship | [article](https://en.wikipedia.org/wiki/SS_Huntsend) |  |
 | HMS Helmuth | [Q5632753](https://www.wikidata.org/wiki/Q5632753) | 1910s picket boat | [article](https://en.wikipedia.org/wiki/HMS_Helmuth) |  |
 
-### 1914 to 1945 (1)
-
-| Ship | Item | Description | Wikipedia | Three Decks |
-|---|---|---|---|---|
-| HMS Mimi and HMS Toutou | [Q550478](https://www.wikidata.org/wiki/Q550478) | 1915 motor launches | [article](https://en.wikipedia.org/wiki/HMS_Mimi_and_HMS_Toutou) |  |
-
-### Year not in the description (6)
+### Year not in the description (8)
 
 Periods come from the saved Wikipedia articles, Wikidata dates and web searches. They are a guide, not sourced end dates.
 
@@ -63,4 +57,6 @@ Periods come from the saved Wikipedia articles, Wikidata dates and web searches.
 | HMS Bathurst | [Q66411727](https://www.wikidata.org/wiki/Q66411727) | warship | survey brig bought 1821 (match unconfirmed) |  |  |
 | HMS Diana | [Q5632136](https://www.wikidata.org/wiki/Q5632136) | Boat | built 1823 (East India Company steamer) | [article](https://en.wikipedia.org/wiki/Diana_%281823_ship%29) |  |
 | HMS Hong Kong | [Q105821149](https://www.wikidata.org/wiki/Q105821149) | paddle river tender | 1856–1858 | [article](https://en.wikipedia.org/wiki/HMS_Hong_Kong_%281857%29) |  |
+| HMS Mimi | [Q143221255](https://www.wikidata.org/wiki/Q143221255) | First World War motor launch on Lake Tanganyika |  |  |  |
 | HMS Proserpine | [Q130600986](https://www.wikidata.org/wiki/Q130600986) |  | frigate launched 1830 (match unconfirmed) |  |  |
+| HMS Toutou | [Q143221256](https://www.wikidata.org/wiki/Q143221256) | First World War motor launch on Lake Tanganyika |  |  |  |

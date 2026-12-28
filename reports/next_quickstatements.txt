@@ -139,3 +139,6 @@ Q546198|P137|Q172771|P582|+1580-00-00T00:00:00Z/9|S854|"https://goldenhind.co.uk
 Q5631611|P137|Q172771|P582|+1967-00-00T00:00:00Z/9|S854|"https://www.battleships-cruisers.co.uk/ship.php?ShipID=5080"|S813|+2026-12-28T00:00:00Z/11
 Q5631611|P137|Q172771|P582|+1967-00-00T00:00:00Z/9|S854|"https://web.archive.org/web/20241209182942/http://www.navypedia.org/ships/uk/brit_ms_ham.htm"|S813|+2026-12-28T00:00:00Z/11
 Q5631611|P879|"M2608"|S854|"https://www.battleships-cruisers.co.uk/ship.php?ShipID=5080"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q550478$5ADCE19E-678F-4930-9401-733C5228C80B
+Q550478|P527|Q143221255|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=HMS_Mimi_and_HMS_Toutou&oldid=1376052960"|S813|+2026-12-28T00:00:00Z/11
+Q550478|P527|Q143221256|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=HMS_Mimi_and_HMS_Toutou&oldid=1376052960"|S813|+2026-12-28T00:00:00Z/11
