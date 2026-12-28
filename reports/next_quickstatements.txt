@@ -3179,9 +3179,7 @@ Q83600781|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fle
 Q83600781|P176|Q15411288|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208356/lion"|S1476|en:"CMA CGM Group fleet: LION"|S813|+2026-12-28T00:00:00Z/11
 Q83600781|P2317|"9HA3172"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208356/lion"|S1476|en:"CMA CGM Group fleet: LION"|S813|+2026-12-28T00:00:00Z/11
 Q83600781|P2052|20U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208356/lion"|S1476|en:"CMA CGM Group fleet: LION"|S813|+2026-12-28T00:00:00Z/11
--STATEMENT|Q83600781$9DA27718-533B-4917-8314-EDE7DDCCEAEB
 Q83600781|P4519|25331U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208356/lion"|S1476|en:"CMA CGM Group fleet: LION"|S813|+2026-12-28T00:00:00Z/11
--STATEMENT|Q83600781$32DB2BBE-A7EA-4D51-9076-F6038E09ED9D
 Q83600781|P2262|10.51U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208356/lion"|S1476|en:"CMA CGM Group fleet: LION"|S813|+2026-12-28T00:00:00Z/11
 Q83600781|P2043|188.56U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208356/lion"|S1476|en:"CMA CGM Group fleet: LION"|S813|+2026-12-28T00:00:00Z/11
 Q83600781|P2261|26.5U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208356/lion"|S1476|en:"CMA CGM Group fleet: LION"|S813|+2026-12-28T00:00:00Z/11
