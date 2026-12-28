@@ -26,7 +26,7 @@ Q5633846|P587|"234627000"|P585|+2026-07-06T00:00:00Z/11|S854|"https://www.vessel
 Q113512012|P587|"232040743"|P585|+2026-12-28T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/9762302"|S813|+2026-12-28T00:00:00Z/11
 Q5633922|P458|"8937895"|S854|"https://www.vesselfinder.com/vessels/details/8937895"|S813|+2026-12-28T00:00:00Z/11
 Q113512012|P458|"9762302"|S854|"https://www.vesselfinder.com/vessels/details/9762302"|S813|+2026-12-28T00:00:00Z/11
-Q5632224|P458|"4907880"|S854|"https://www.vesselfinder.com/vessels/details/4907880"|S813|+2026-12-28T00:00:00Z/11
+Q5632224|P458|"4907880"|S854|"https://www.vesselfinder.com/vessels/details/4907880"|S813|+2026-12-28T00:00:00Z/11|!S854|"https://www.marinevesseltraffic.com/nato-navy-warships/type/Destroyer"|S813|+2026-12-28T00:00:00Z/11
 Q4352515|P8047|Q145|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=HMS_Ambush_(S120)&oldid=1374660506"|S813|+2026-12-28T00:00:00Z/11
 Q11707701|P8047|Q145|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=HMS_Anson_(S123)&oldid=1382778894"|S813|+2026-12-28T00:00:00Z/11
 Q5631390|P8047|Q145|S854|"https://www.vesselfinder.com/vessels/details/232002840"|S813|+2026-12-28T00:00:00Z/11
