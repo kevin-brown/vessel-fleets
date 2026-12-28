@@ -372,7 +372,7 @@ USNS or T- hull. MSC is a separate fleet. Some of these are long gone as well.
 
 ### Royal Navy names (42)
 
-Probably never in US Navy service, or only before transfer. Check each one.
+Many did serve. See [us_navy_royal_navy.md](us_navy_royal_navy.md) for what each article shows.
 
 - [HMS Affleck](https://www.wikidata.org/wiki/Q5631224): Royal Navy name
 - [HMS Alert](https://www.wikidata.org/wiki/Q65063623): Royal Navy name
