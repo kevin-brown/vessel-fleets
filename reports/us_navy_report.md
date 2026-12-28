@@ -420,9 +420,9 @@ Grouped by reason. Each ship is in the first group that fits. Only ships still i
 | Royal Navy names | 12 | 3 |
 | Built before 1900, with no leaving date on record | 221 | 248 |
 | Built 1900 to 1945, with no leaving date on record | 262 | 598 |
-| Built 1946 to 1991, with no leaving date on record | 43 | 29 |
+| Built 1946 to 1991, with no leaving date on record | 42 | 29 |
 
-Total still listed: **593**. Not listed: 236 current ships in the register, 37 others from 1992 on, and 413 with no date. Thirty more ships with pending fixes are listed in their own section at the end. Some of those are probably stale too.
+Total still listed: **592**. Not listed: 236 current ships in the register, 37 others from 1992 on, and 413 with no date. Thirty more ships with pending fixes are listed in their own section at the end. Some of those are probably stale too.
 
 ### 1. The register says it is gone (2)
 
@@ -1007,7 +1007,7 @@ Pending in: `next_danfs_quickstatements.txt` (36), `next_unmatched_more_quicksta
 - [USS Summit County](https://www.wikidata.org/wiki/Q7874453): 1945
 - [USS Sweetwater County](https://www.wikidata.org/wiki/Q108207913): 1945
 
-### 6. Built 1946 to 1991, with no leaving date on record (43)
+### 6. Built 1946 to 1991, with no leaving date on record (42)
 
 Weaker: not among the register's commissioned ships, and no leaving date found. The year is the earliest on record.
 
@@ -1053,7 +1053,6 @@ Pending in: `next_danfs_quickstatements.txt` (1), `next_unmatched_more_quickstat
 - [Hughes Mining Barge](https://www.wikidata.org/wiki/Q1634687): 1974
 - [MV Cory Chouest](https://www.wikidata.org/wiki/Q6719413): 1974
 - [SS Cape Inscription](https://www.wikidata.org/wiki/Q7393319): 1974
-- [USS Dekanawida](https://www.wikidata.org/wiki/Q7868807): 1974
 - [Shippingport](https://www.wikidata.org/wiki/Q7874109): 1977
 - [USS Hurricane](https://www.wikidata.org/wiki/Q7870312): 1991
 
