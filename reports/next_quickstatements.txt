@@ -2021,8 +2021,6 @@ Q105764487|P2317|"9HA5614"|S854|"https://www.cmacgm-group.com/en/group/at-a-glan
 Q105764487|P458|"9322475"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9322475/cma-cgm-barracuda"|S1476|en:"CMA CGM Group fleet: CMA CGM BARRACUDA"|S813|+2026-12-28T00:00:00Z/11
 Q105764487|P1448|en:"CMA CGM Barracuda"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9322475/cma-cgm-barracuda"|S1476|en:"CMA CGM Group fleet: CMA CGM BARRACUDA"|S813|+2026-12-28T00:00:00Z/11
 Q105764487|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9322475/cma-cgm-barracuda"|S1476|en:"CMA CGM Group fleet: CMA CGM BARRACUDA"|S813|+2026-12-28T00:00:00Z/11
-Q105764487|P729|+2007-02-14T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9322475/cma-cgm-barracuda"|S1476|en:"CMA CGM Group fleet: CMA CGM BARRACUDA"|S813|+2026-12-28T00:00:00Z/11
--STATEMENT|Q105764487$24728FDB-6BF0-4E93-93BE-EF28EF535ED1
 Q105764487|P571|+2006-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9322475/cma-cgm-barracuda"|S1476|en:"CMA CGM Group fleet: CMA CGM BARRACUDA"|S813|+2026-12-28T00:00:00Z/11
 Q105764487|P1093|54152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9322475/cma-cgm-barracuda"|S1476|en:"CMA CGM Group fleet: CMA CGM BARRACUDA"|S813|+2026-12-28T00:00:00Z/11
 Q105764487|P2790|30973|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9322475/cma-cgm-barracuda"|S1476|en:"CMA CGM Group fleet: CMA CGM BARRACUDA"|S813|+2026-12-28T00:00:00Z/11
@@ -2054,8 +2052,6 @@ Q83631953|P2317|"9HA5638"|S854|"https://www.cmacgm-group.com/en/group/at-a-glanc
 Q83631953|P458|"9322487"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9322487/cma-cgm-dolphin"|S1476|en:"CMA CGM Group fleet: CMA CGM DOLPHIN"|S813|+2026-12-28T00:00:00Z/11
 Q83631953|P1448|en:"CMA CGM Dolphin"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9322487/cma-cgm-dolphin"|S1476|en:"CMA CGM Group fleet: CMA CGM DOLPHIN"|S813|+2026-12-28T00:00:00Z/11
 Q83631953|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9322487/cma-cgm-dolphin"|S1476|en:"CMA CGM Group fleet: CMA CGM DOLPHIN"|S813|+2026-12-28T00:00:00Z/11
-Q83631953|P729|+2007-04-02T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9322487/cma-cgm-dolphin"|S1476|en:"CMA CGM Group fleet: CMA CGM DOLPHIN"|S813|+2026-12-28T00:00:00Z/11
--STATEMENT|Q83631953$3AE44F90-C2D6-49AE-982D-CAED06F1009B
 Q83631953|P571|+2007-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9322487/cma-cgm-dolphin"|S1476|en:"CMA CGM Group fleet: CMA CGM DOLPHIN"|S813|+2026-12-28T00:00:00Z/11
 Q83631953|P1093|54152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9322487/cma-cgm-dolphin"|S1476|en:"CMA CGM Group fleet: CMA CGM DOLPHIN"|S813|+2026-12-28T00:00:00Z/11
 Q83631953|P2790|30973|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9322487/cma-cgm-dolphin"|S1476|en:"CMA CGM Group fleet: CMA CGM DOLPHIN"|S813|+2026-12-28T00:00:00Z/11
@@ -2087,8 +2083,6 @@ Q52375687|P2317|"9HA5683"|S854|"https://www.cmacgm-group.com/en/group/at-a-glanc
 Q52375687|P458|"9322499"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9322499/cma-cgm-manta-ray"|S1476|en:"CMA CGM Group fleet: CMA CGM MANTA RAY"|S813|+2026-12-28T00:00:00Z/11
 Q52375687|P1448|en:"CMA CGM Manta Ray"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9322499/cma-cgm-manta-ray"|S1476|en:"CMA CGM Group fleet: CMA CGM MANTA RAY"|S813|+2026-12-28T00:00:00Z/11
 Q52375687|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9322499/cma-cgm-manta-ray"|S1476|en:"CMA CGM Group fleet: CMA CGM MANTA RAY"|S813|+2026-12-28T00:00:00Z/11
-Q52375687|P729|+2007-05-21T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9322499/cma-cgm-manta-ray"|S1476|en:"CMA CGM Group fleet: CMA CGM MANTA RAY"|S813|+2026-12-28T00:00:00Z/11
--STATEMENT|Q52375687$066F104A-B5EF-48FD-92C8-8027ED7B252D
 Q52375687|P571|+2007-00-00T00:00:00Z/9|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9322499/cma-cgm-manta-ray"|S1476|en:"CMA CGM Group fleet: CMA CGM MANTA RAY"|S813|+2026-12-28T00:00:00Z/11
 Q52375687|P1093|54152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9322499/cma-cgm-manta-ray"|S1476|en:"CMA CGM Group fleet: CMA CGM MANTA RAY"|S813|+2026-12-28T00:00:00Z/11
 Q52375687|P2790|30973|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9322499/cma-cgm-manta-ray"|S1476|en:"CMA CGM Group fleet: CMA CGM MANTA RAY"|S813|+2026-12-28T00:00:00Z/11
