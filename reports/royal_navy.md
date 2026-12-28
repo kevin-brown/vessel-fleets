@@ -1,15 +1,15 @@
 # Royal Navy fleet review, 28 December 2026
 
-**Earlier batches have been run** (92874, 92890, 93030 and 93094, plus the items created in 93352 and 93368). **One batch is waiting:** `next_quickstatements.txt`.
+**Earlier batches have been run** (92874, 92890, 93030, 93094 and 93457, plus the items created in 93352 and 93368). Nothing is waiting to run.
 
 Scope: ships and submarines commissioned in the Royal Navy, and chartered ships. The Royal Fleet Auxiliary and uncommissioned XV craft are left out.
 
-## Waiting to run: `next_quickstatements.txt`
+## Last batch: 93457
 
-135 lines on 67 items.
+135 of 135 lines done on 67 items, and checked on Wikidata. The file is deleted.
 
 - **End dates:** 59 ships get a sourced Royal Navy end date, many with a start date too.
-- **Unknown end:** 5 ships get "unknown value", with no reference. `fleet.py lint` reports these 5 lines as errors; that is expected.
+- **Unknown end:** 5 ships get "unknown value", with no reference.
 - **Removals:** Royal Navy statements on Melik (replaced by Egyptian Army), HMS Navigator (replaced by Holland Maas Shipping) and the combined Mimi and Toutou item (each boat has its own). One more removal is on HMS Dartmouth.
 - **Other operators:** HDMS Ganges (Royal Danish Navy dates, Royal Indian Navy) and the paddle steamer Diana (Royal Indian Navy).
 - **Other facts:** pennant numbers, gross tonnage, Diana's break-up and Black Joke's Three Decks ID.
