@@ -451,3 +451,36 @@ Q52345430|Lnb|"TB Taiyuan"
 Q52345430|Lpap|"TB Taiyuan"
 Q52345430|Lmul|"TB Taiyuan"
 Q52345430|Aen|"YM Hamburg"
+Q83650630|P8047|Q1014|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: BELITAKI (IMO 9152923), register number 18507T"|S813|+2026-12-28T00:00:00Z/11
+Q83650630|P532|Q3748|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: BELITAKI (IMO 9152923), register number 18507T"|S813|+2026-12-28T00:00:00Z/11
+Q83650630|P2317|"D5OC2"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: BELITAKI (IMO 9152923), register number 18507T"|S813|+2026-12-28T00:00:00Z/11
+Q83650630|P1093|16281|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: BELITAKI (IMO 9152923), register number 18507T"|S813|+2026-12-28T00:00:00Z/11
+Q83650630|P2790|8916|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: BELITAKI (IMO 9152923), register number 18507T"|S813|+2026-12-28T00:00:00Z/11
+Q83650630|P4519|22362U191118|P1013|Q1332978|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: BELITAKI (IMO 9152923), register number 18507T"|S813|+2026-12-28T00:00:00Z/11
+Q83650630|P2043|179.23U11573|P1013|Q2358152|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: BELITAKI (IMO 9152923), register number 18507T"|S813|+2026-12-28T00:00:00Z/11
+Q83650630|P2261|25.3U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: BELITAKI (IMO 9152923), register number 18507T"|S813|+2026-12-28T00:00:00Z/11
+Q83650630|P2262|9.94U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: BELITAKI (IMO 9152923), register number 18507T"|S813|+2026-12-28T00:00:00Z/11
+Q83650630|P176|Q16607020|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: BELITAKI (IMO 9152923), register number 18507T"|S813|+2026-12-28T00:00:00Z/11
+Q83650630|P617|"B186/6/15"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: BELITAKI (IMO 9152923), register number 18507T"|S813|+2026-12-28T00:00:00Z/11
+Q83650630|P1448|en:"Belitaki"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: BELITAKI (IMO 9152923), register number 18507T"|S813|+2026-12-28T00:00:00Z/11
+CREATE
+LAST|Len|"Aristofanis"
+LAST|Lmul|"Aristofanis"
+LAST|Den|"container ship"
+LAST|P31|Q17210|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1123471"|S1476|en:"ABS Record: ARISTOFANIS (IMO 1123471)"|S813|+2026-12-28T00:00:00Z/11
+LAST|P458|"1123471"|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1123471"|S1476|en:"ABS Record: ARISTOFANIS (IMO 1123471)"|S813|+2026-12-28T00:00:00Z/11
+LAST|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: ARISTOFANIS"|S813|+2026-12-27T00:00:00Z/11
+LAST|P1448|en:"Aristofanis"|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1123471"|S1476|en:"ABS Record: ARISTOFANIS (IMO 1123471)"|S813|+2026-12-28T00:00:00Z/11
+LAST|P8047|Q709|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1123471"|S1476|en:"ABS Record: ARISTOFANIS (IMO 1123471)"|S813|+2026-12-28T00:00:00Z/11
+LAST|P532|Q12919|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1123471"|S1476|en:"ABS Record: ARISTOFANIS (IMO 1123471)"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2317|"V7B3637"|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1123471"|S1476|en:"ABS Record: ARISTOFANIS (IMO 1123471)"|S813|+2026-12-28T00:00:00Z/11
+LAST|P1093|17748|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1123471"|S1476|en:"ABS Record: ARISTOFANIS (IMO 1123471)"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2790|8467|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1123471"|S1476|en:"ABS Record: ARISTOFANIS (IMO 1123471)"|S813|+2026-12-28T00:00:00Z/11
+LAST|P4519|22465U191118|P1013|Q1332978|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1123471"|S1476|en:"ABS Record: ARISTOFANIS (IMO 1123471)"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2043|172.09U11573|P1013|Q2358152|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1123471"|S1476|en:"ABS Record: ARISTOFANIS (IMO 1123471)"|S813|+2026-12-28T00:00:00Z/11
+LAST|P2261|27.4U11573|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1123471"|S1476|en:"ABS Record: ARISTOFANIS (IMO 1123471)"|S813|+2026-12-28T00:00:00Z/11
+LAST|P571|+2026-10-28T00:00:00Z/11|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1123471"|S1476|en:"ABS Record: ARISTOFANIS (IMO 1123471)"|S813|+2026-12-28T00:00:00Z/11
+LAST|P176|Q483231|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1123471"|S1476|en:"ABS Record: ARISTOFANIS (IMO 1123471)"|S813|+2026-12-28T00:00:00Z/11
+LAST|P617|"4299"|S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1123471"|S1476|en:"ABS Record: ARISTOFANIS (IMO 1123471)"|S813|+2026-12-28T00:00:00Z/11
+LAST|P587|"538013026"|P585|+2026-12-28T00:00:00Z/11|S854|"https://www.vesselfinder.com/vessels/details/1123471"|S1476|en:"VesselFinder: ARISTOFANIS (IMO 1123471)"|S813|+2026-12-28T00:00:00Z/11
+LAST|P3437|Q187956|P2234|1800U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: ARISTOFANIS"|S813|+2026-12-27T00:00:00Z/11|!S854|"https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1123471"|S1476|en:"ABS Record: ARISTOFANIS (IMO 1123471)"|S813|+2026-12-28T00:00:00Z/11

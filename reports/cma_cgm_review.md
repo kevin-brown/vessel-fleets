@@ -17,9 +17,9 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 
 | Source | Ships | Items |
 |---|---|---|
-| CMA CGM ship pages | 172 | 380 |
-| Bureau Veritas | 17 | 40 |
-| IMO GISIS | 23 | 39 |
+| CMA CGM ship pages | 172 | 374 |
+| IMO GISIS | 22 | 36 |
+| Bureau Veritas | 16 | 31 |
 
 ## CMA CGM ship pages
 
@@ -42,7 +42,6 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | CMA CGM VIRGINIA | 9351139 | operator, TEU, deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9351139/cma-cgm-virginia) |
 | CMA CGM WEST | 9396610 | operator, TEU, deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9396610/cma-cgm-west) |
 | CMA CGM ZANZIBAR | 9367827 | operator, TEU, deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9367827/cma-cgm-zanzibar) |
-| BELITAKI | 9152923 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9152923/belitaki) |
 | DE XIN SHANG HAI | 1061843 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1061843/de-xin-shang-hai) |
 | DING XIANG FU XING | 1155462 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1155462/ding-xiang-fu-xing) |
 | HE RUN XIANG MAO | 1054840 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1054840/he-run-xiang-mao) |
@@ -78,6 +77,7 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | APL SCOTLAND | 9218662 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9218662/apl-scotland) |
 | ARISTOFANIS | 1123471 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1123471/aristofanis) |
 | BANGKOK | 9197349 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9197349/bangkok) |
+| BELITAKI | 9152923 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9152923/belitaki) |
 | BLPL TRUST | 9119660 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9119660/blpl-trust) |
 | CACHALOT | 9212022 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9212022/cachalot) |
 | CHANG SHUN TAI ZHOU | 1116088 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1116088/chang-shun-tai-zhou) |
@@ -198,33 +198,10 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | ZHU CHENG 01 | 1152915 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1152915/zhu-cheng-01) |
 | ZHUO YUE YUAN YANG | 1121667 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1121667/zhuo-yue-yuan-yang) |
 
-## Bureau Veritas
-
-| Ship | IMO | Could fill | Link |
-|---|---|---|---|
-| BELITAKI | 9152923 | deadweight, yard no., home port, builder, beam, flag, call sign, build date, tonnage | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| TB TAIYUAN | 9157648 | deadweight, yard no., home port, builder, beam, flag, call sign, build date, tonnage | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Lorenzaccio | 1021104 | yard no., home port, builder | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Niagara | 9722675 | yard no., TEU, deadweight | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Tokyo | 9629380 | beam, TEU, deadweight | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Puget | 9248124 | yard no., deadweight | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Arkansas | 9722651 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Columbia | 9722663 | TEU | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Concorde | 9839208 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Jacques Junior | 9722716 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Louvre | 9839143 | TEU | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Lyra | 9410806 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Montmartre | 9839155 | TEU | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Osaka | 9400291 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Sorbonne | 9839210 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Tanya | 9722704 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Ural | 9705079 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-
 ## IMO GISIS
 
 | Ship | IMO | Could fill | Link |
 |---|---|---|---|
-| BELITAKI | 9152923 | flag, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9152923) |
 | DE XIN SHANG HAI | 1061843 | flag, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1061843) |
 | DING XIANG FU XING | 1155462 | flag, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1155462) |
 | HE RUN XIANG MAO | 1054840 | flag, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1054840) |
@@ -247,6 +224,27 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | CMA CGM Vitoria | 9434905 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9434905) |
 | CMA CGM Xiamen | 9400069 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9400069) |
 | CMA CGM Zingaro | 9926192 | delivery date (month) | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9926192) |
+
+## Bureau Veritas
+
+| Ship | IMO | Could fill | Link |
+|---|---|---|---|
+| TB TAIYUAN | 9157648 | deadweight, yard no., home port, builder, beam, flag, call sign, build date, tonnage | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
+| CMA CGM Lorenzaccio | 1021104 | yard no., home port, builder | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
+| CMA CGM Niagara | 9722675 | yard no., TEU, deadweight | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
+| CMA CGM Tokyo | 9629380 | beam, TEU, deadweight | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
+| CMA CGM Puget | 9248124 | yard no., deadweight | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
+| CMA CGM Arkansas | 9722651 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
+| CMA CGM Columbia | 9722663 | TEU | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
+| CMA CGM Concorde | 9839208 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
+| CMA CGM Jacques Junior | 9722716 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
+| CMA CGM Louvre | 9839143 | TEU | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
+| CMA CGM Lyra | 9410806 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
+| CMA CGM Montmartre | 9839155 | TEU | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
+| CMA CGM Osaka | 9400291 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
+| CMA CGM Sorbonne | 9839210 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
+| CMA CGM Tanya | 9722704 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
+| CMA CGM Ural | 9705079 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
 
 ## Needs another source
 
