@@ -2345,3 +2345,133 @@ Q84255508|Lnl|"CMA CGM Jane"
 Q84255508|Llv|"CMA CGM Jane"
 Q84260961|Lhi|"CMA CGM अंडालूसिया"
 Q84260961|Ahi|"OPDR अंडालूसिया"
+Q84261038|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334820/cma-cgm-aqaba"|S1476|en:"CMA CGM Group fleet: CMA CGM AQABA"|S813|+2026-12-28T00:00:00Z/11
+Q84261038|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334820/cma-cgm-aqaba"|S1476|en:"CMA CGM Group fleet: CMA CGM AQABA"|S813|+2026-12-28T00:00:00Z/11
+Q84261038|P176|Q8637936|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334820/cma-cgm-aqaba"|S1476|en:"CMA CGM Group fleet: CMA CGM AQABA"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q84261038$83ABD290-EFA2-4CAC-82F3-0B979C855466
+Q84261038|P2317|"9HA5713"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334820/cma-cgm-aqaba"|S1476|en:"CMA CGM Group fleet: CMA CGM AQABA"|S813|+2026-12-28T00:00:00Z/11
+Q84261038|P2052|21U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334820/cma-cgm-aqaba"|S1476|en:"CMA CGM Group fleet: CMA CGM AQABA"|S813|+2026-12-28T00:00:00Z/11
+Q84261038|P4519|23451.7U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334820/cma-cgm-aqaba"|S1476|en:"CMA CGM Group fleet: CMA CGM AQABA"|S813|+2026-12-28T00:00:00Z/11
+Q84261038|P2262|10.905U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334820/cma-cgm-aqaba"|S1476|en:"CMA CGM Group fleet: CMA CGM AQABA"|S813|+2026-12-28T00:00:00Z/11
+Q84261038|P2043|175.57U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334820/cma-cgm-aqaba"|S1476|en:"CMA CGM Group fleet: CMA CGM AQABA"|S813|+2026-12-28T00:00:00Z/11
+Q84261038|P2261|27.4U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334820/cma-cgm-aqaba"|S1476|en:"CMA CGM Group fleet: CMA CGM AQABA"|S813|+2026-12-28T00:00:00Z/11
+Q84261038|P1093|18327|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334820/cma-cgm-aqaba"|S1476|en:"CMA CGM Group fleet: CMA CGM AQABA"|S813|+2026-12-28T00:00:00Z/11
+Q84261038|P2790|10883|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334820/cma-cgm-aqaba"|S1476|en:"CMA CGM Group fleet: CMA CGM AQABA"|S813|+2026-12-28T00:00:00Z/11
+Q84261038|P3437|Q187956|P2234|1740U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334820/cma-cgm-aqaba"|S1476|en:"CMA CGM Group fleet: CMA CGM AQABA"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q84261038$0B35DAEA-1077-4D7F-B9FF-81F3D0BB65CA
+Q84261038|P729|+2007-04-02T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334820/cma-cgm-aqaba"|S1476|en:"CMA CGM Group fleet: CMA CGM AQABA"|S813|+2026-12-28T00:00:00Z/11
+Q84261038|P1448|en:"CMA CGM Aqaba"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334820/cma-cgm-aqaba"|S1476|en:"CMA CGM Group fleet: CMA CGM AQABA"|S813|+2026-12-28T00:00:00Z/11
+Q105303504|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9302956/cma-cgm-beira"|S1476|en:"CMA CGM Group fleet: CMA CGM BEIRA"|S813|+2026-12-28T00:00:00Z/11
+Q105303504|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9302956/cma-cgm-beira"|S1476|en:"CMA CGM Group fleet: CMA CGM BEIRA"|S813|+2026-12-28T00:00:00Z/11
+Q105303504|P176|Q483564|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9302956/cma-cgm-beira"|S1476|en:"CMA CGM Group fleet: CMA CGM BEIRA"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q105303504$AEDE972C-9118-4EDD-A14D-F6C166E35AF1
+Q105303504|P2317|"9HA2792"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9302956/cma-cgm-beira"|S1476|en:"CMA CGM Group fleet: CMA CGM BEIRA"|S813|+2026-12-28T00:00:00Z/11
+Q105303504|P2052|22.1U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9302956/cma-cgm-beira"|S1476|en:"CMA CGM Group fleet: CMA CGM BEIRA"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q105303504$78547876-B04D-4703-BC98-39BD548E24F6
+Q105303504|P4519|34448U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9302956/cma-cgm-beira"|S1476|en:"CMA CGM Group fleet: CMA CGM BEIRA"|S813|+2026-12-28T00:00:00Z/11
+Q105303504|P2262|11.5U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9302956/cma-cgm-beira"|S1476|en:"CMA CGM Group fleet: CMA CGM BEIRA"|S813|+2026-12-28T00:00:00Z/11
+Q105303504|P2043|210U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9302956/cma-cgm-beira"|S1476|en:"CMA CGM Group fleet: CMA CGM BEIRA"|S813|+2026-12-28T00:00:00Z/11
+Q105303504|P2261|30.1U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9302956/cma-cgm-beira"|S1476|en:"CMA CGM Group fleet: CMA CGM BEIRA"|S813|+2026-12-28T00:00:00Z/11
+Q105303504|P1093|26671|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9302956/cma-cgm-beira"|S1476|en:"CMA CGM Group fleet: CMA CGM BEIRA"|S813|+2026-12-28T00:00:00Z/11
+Q105303504|P2790|12679|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9302956/cma-cgm-beira"|S1476|en:"CMA CGM Group fleet: CMA CGM BEIRA"|S813|+2026-12-28T00:00:00Z/11
+Q105303504|P3437|Q187956|P2234|2572U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9302956/cma-cgm-beira"|S1476|en:"CMA CGM Group fleet: CMA CGM BEIRA"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q105303504$96313E33-02D8-4995-99BC-E4D1FC9DB2B6
+Q105303504|P729|+2006-12-01T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9302956/cma-cgm-beira"|S1476|en:"CMA CGM Group fleet: CMA CGM BEIRA"|S813|+2026-12-28T00:00:00Z/11
+Q105303504|P1448|en:"CMA CGM Beira"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9302956/cma-cgm-beira"|S1476|en:"CMA CGM Group fleet: CMA CGM BEIRA"|S813|+2026-12-28T00:00:00Z/11
+Q83652564|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9635640/cma-cgm-rimbaud"|S1476|en:"CMA CGM Group fleet: CMA CGM RIMBAUD"|S813|+2026-12-28T00:00:00Z/11
+Q83652564|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9635640/cma-cgm-rimbaud"|S1476|en:"CMA CGM Group fleet: CMA CGM RIMBAUD"|S813|+2026-12-28T00:00:00Z/11
+Q83652564|P176|Q489251|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9635640/cma-cgm-rimbaud"|S1476|en:"CMA CGM Group fleet: CMA CGM RIMBAUD"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q83652564$147668DB-5287-4C20-9F3D-9668E3ED646A
+Q83652564|P2317|"9HA5860"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9635640/cma-cgm-rimbaud"|S1476|en:"CMA CGM Group fleet: CMA CGM RIMBAUD"|S813|+2026-12-28T00:00:00Z/11
+Q83652564|P2052|22.5U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9635640/cma-cgm-rimbaud"|S1476|en:"CMA CGM Group fleet: CMA CGM RIMBAUD"|S813|+2026-12-28T00:00:00Z/11
+Q83652564|P4519|80163U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9635640/cma-cgm-rimbaud"|S1476|en:"CMA CGM Group fleet: CMA CGM RIMBAUD"|S813|+2026-12-28T00:00:00Z/11
+Q83652564|P2262|14.5U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9635640/cma-cgm-rimbaud"|S1476|en:"CMA CGM Group fleet: CMA CGM RIMBAUD"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q83652564$9E18C0A4-1B02-4FEE-B297-A4E9D3AEA34C
+Q83652564|P2043|270.07U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9635640/cma-cgm-rimbaud"|S1476|en:"CMA CGM Group fleet: CMA CGM RIMBAUD"|S813|+2026-12-28T00:00:00Z/11
+Q83652564|P2261|42.8U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9635640/cma-cgm-rimbaud"|S1476|en:"CMA CGM Group fleet: CMA CGM RIMBAUD"|S813|+2026-12-28T00:00:00Z/11
+Q83652564|P1093|71112|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9635640/cma-cgm-rimbaud"|S1476|en:"CMA CGM Group fleet: CMA CGM RIMBAUD"|S813|+2026-12-28T00:00:00Z/11
+Q83652564|P2790|41072|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9635640/cma-cgm-rimbaud"|S1476|en:"CMA CGM Group fleet: CMA CGM RIMBAUD"|S813|+2026-12-28T00:00:00Z/11
+Q83652564|P3437|Q187956|P2234|6881U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9635640/cma-cgm-rimbaud"|S1476|en:"CMA CGM Group fleet: CMA CGM RIMBAUD"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q83652564$1EEB9491-82B7-4487-A707-0A823C9D1BC1
+Q83652564|P729|+2013-01-21T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9635640/cma-cgm-rimbaud"|S1476|en:"CMA CGM Group fleet: CMA CGM RIMBAUD"|S813|+2026-12-28T00:00:00Z/11
+Q83652564|P1448|en:"CMA CGM Rimbaud"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9635640/cma-cgm-rimbaud"|S1476|en:"CMA CGM Group fleet: CMA CGM RIMBAUD"|S813|+2026-12-28T00:00:00Z/11
+Q83632047|P137|Q143172355|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9295969/cma-cgm-sambhar"|S1476|en:"CMA CGM Group fleet: CMA CGM SAMBHAR"|S813|+2026-12-28T00:00:00Z/11
+Q83632047|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9295969/cma-cgm-sambhar"|S1476|en:"CMA CGM Group fleet: CMA CGM SAMBHAR"|S813|+2026-12-28T00:00:00Z/11
+Q83632047|P176|Q703928|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9295969/cma-cgm-sambhar"|S1476|en:"CMA CGM Group fleet: CMA CGM SAMBHAR"|S813|+2026-12-28T00:00:00Z/11
+Q83632047|P2317|"9HA5224"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9295969/cma-cgm-sambhar"|S1476|en:"CMA CGM Group fleet: CMA CGM SAMBHAR"|S813|+2026-12-28T00:00:00Z/11
+Q83632047|P2052|24U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9295969/cma-cgm-sambhar"|S1476|en:"CMA CGM Group fleet: CMA CGM SAMBHAR"|S813|+2026-12-28T00:00:00Z/11
+Q83632047|P4519|51870U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9295969/cma-cgm-sambhar"|S1476|en:"CMA CGM Group fleet: CMA CGM SAMBHAR"|S813|+2026-12-28T00:00:00Z/11
+Q83632047|P2262|12.51U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9295969/cma-cgm-sambhar"|S1476|en:"CMA CGM Group fleet: CMA CGM SAMBHAR"|S813|+2026-12-28T00:00:00Z/11
+Q83632047|P2043|268.8U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9295969/cma-cgm-sambhar"|S1476|en:"CMA CGM Group fleet: CMA CGM SAMBHAR"|S813|+2026-12-28T00:00:00Z/11
+Q83632047|P2261|32.2U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9295969/cma-cgm-sambhar"|S1476|en:"CMA CGM Group fleet: CMA CGM SAMBHAR"|S813|+2026-12-28T00:00:00Z/11
+Q83632047|P1093|42382|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9295969/cma-cgm-sambhar"|S1476|en:"CMA CGM Group fleet: CMA CGM SAMBHAR"|S813|+2026-12-28T00:00:00Z/11
+Q83632047|P2790|19338|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9295969/cma-cgm-sambhar"|S1476|en:"CMA CGM Group fleet: CMA CGM SAMBHAR"|S813|+2026-12-28T00:00:00Z/11
+Q83632047|P3437|Q187956|P2234|4045U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9295969/cma-cgm-sambhar"|S1476|en:"CMA CGM Group fleet: CMA CGM SAMBHAR"|S813|+2026-12-28T00:00:00Z/11
+Q83632047|P1448|en:"CMA CGM Sambhar"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9295969/cma-cgm-sambhar"|S1476|en:"CMA CGM Group fleet: CMA CGM SAMBHAR"|S813|+2026-12-28T00:00:00Z/11
+Q84262261|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9450349/cma-cgm-aida"|S1476|en:"CMA CGM Group fleet: CMA CGM AIDA"|S813|+2026-12-28T00:00:00Z/11
+Q84262261|P8047|Q45|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9450349/cma-cgm-aida"|S1476|en:"CMA CGM Group fleet: CMA CGM AIDA"|S813|+2026-12-28T00:00:00Z/11
+Q84262261|P176|Q497860|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9450349/cma-cgm-aida"|S1476|en:"CMA CGM Group fleet: CMA CGM AIDA"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q84262261$CE57291D-D2C7-4568-848C-779ABDE1B54D
+Q84262261|P2317|"CQIQ4"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9450349/cma-cgm-aida"|S1476|en:"CMA CGM Group fleet: CMA CGM AIDA"|S813|+2026-12-28T00:00:00Z/11
+Q84262261|P2052|23.8U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9450349/cma-cgm-aida"|S1476|en:"CMA CGM Group fleet: CMA CGM AIDA"|S813|+2026-12-28T00:00:00Z/11
+Q84262261|P4519|108827.6U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9450349/cma-cgm-aida"|S1476|en:"CMA CGM Group fleet: CMA CGM AIDA"|S813|+2026-12-28T00:00:00Z/11
+Q84262261|P2262|14.5U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9450349/cma-cgm-aida"|S1476|en:"CMA CGM Group fleet: CMA CGM AIDA"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q84262261$F7739454-1014-4B68-9D54-6CCFD741D994
+Q84262261|P2043|332.41U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9450349/cma-cgm-aida"|S1476|en:"CMA CGM Group fleet: CMA CGM AIDA"|S813|+2026-12-28T00:00:00Z/11
+Q84262261|P2261|43.2U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9450349/cma-cgm-aida"|S1476|en:"CMA CGM Group fleet: CMA CGM AIDA"|S813|+2026-12-28T00:00:00Z/11
+Q84262261|P1093|94419|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9450349/cma-cgm-aida"|S1476|en:"CMA CGM Group fleet: CMA CGM AIDA"|S813|+2026-12-28T00:00:00Z/11
+Q84262261|P2790|54884|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9450349/cma-cgm-aida"|S1476|en:"CMA CGM Group fleet: CMA CGM AIDA"|S813|+2026-12-28T00:00:00Z/11
+Q84262261|P3437|Q187956|P2234|8814U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9450349/cma-cgm-aida"|S1476|en:"CMA CGM Group fleet: CMA CGM AIDA"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q84262261$82EC99BD-3802-4FD7-8F50-7EF65F1CF9A6
+Q84262261|P729|+2009-12-18T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9450349/cma-cgm-aida"|S1476|en:"CMA CGM Group fleet: CMA CGM AIDA"|S813|+2026-12-28T00:00:00Z/11
+Q84262261|P1448|en:"CMA CGM Aida"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9450349/cma-cgm-aida"|S1476|en:"CMA CGM Group fleet: CMA CGM AIDA"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q84264500$2754062F-AD5F-43F1-8876-095BC59C6141
+Q84264500|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9318101/cma-cgm-don-pascuale"|S1476|en:"CMA CGM Group fleet: CMA CGM DON PASCUALE"|S813|+2026-12-28T00:00:00Z/11
+Q84264500|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9318101/cma-cgm-don-pascuale"|S1476|en:"CMA CGM Group fleet: CMA CGM DON PASCUALE"|S813|+2026-12-28T00:00:00Z/11
+Q84264500|P176|Q489251|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9318101/cma-cgm-don-pascuale"|S1476|en:"CMA CGM Group fleet: CMA CGM DON PASCUALE"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q84264500$42B86F4E-AEE7-4109-A8BE-2CEC5633664B
+Q84264500|P2317|"9HA5468"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9318101/cma-cgm-don-pascuale"|S1476|en:"CMA CGM Group fleet: CMA CGM DON PASCUALE"|S813|+2026-12-28T00:00:00Z/11
+Q84264500|P2052|25.4U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9318101/cma-cgm-don-pascuale"|S1476|en:"CMA CGM Group fleet: CMA CGM DON PASCUALE"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q84264500$726A9A5B-8C6A-4B8A-AD22-3FC2A59C4B4B
+Q84264500|P4519|103390U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9318101/cma-cgm-don-pascuale"|S1476|en:"CMA CGM Group fleet: CMA CGM DON PASCUALE"|S813|+2026-12-28T00:00:00Z/11
+Q84264500|P2262|14.673U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9318101/cma-cgm-don-pascuale"|S1476|en:"CMA CGM Group fleet: CMA CGM DON PASCUALE"|S813|+2026-12-28T00:00:00Z/11
+Q84264500|P2043|334.07U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9318101/cma-cgm-don-pascuale"|S1476|en:"CMA CGM Group fleet: CMA CGM DON PASCUALE"|S813|+2026-12-28T00:00:00Z/11
+Q84264500|P2261|42.8U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9318101/cma-cgm-don-pascuale"|S1476|en:"CMA CGM Group fleet: CMA CGM DON PASCUALE"|S813|+2026-12-28T00:00:00Z/11
+Q84264500|P1093|91649|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9318101/cma-cgm-don-pascuale"|S1476|en:"CMA CGM Group fleet: CMA CGM DON PASCUALE"|S813|+2026-12-28T00:00:00Z/11
+Q84264500|P2790|56693|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9318101/cma-cgm-don-pascuale"|S1476|en:"CMA CGM Group fleet: CMA CGM DON PASCUALE"|S813|+2026-12-28T00:00:00Z/11
+Q84264500|P3437|Q187956|P2234|8533U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9318101/cma-cgm-don-pascuale"|S1476|en:"CMA CGM Group fleet: CMA CGM DON PASCUALE"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q84264500$8B9B59FA-166A-4916-8332-EDBA46F880B0
+Q84264500|P729|+2007-01-04T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9318101/cma-cgm-don-pascuale"|S1476|en:"CMA CGM Group fleet: CMA CGM DON PASCUALE"|S813|+2026-12-28T00:00:00Z/11
+Q84264500|P1448|en:"CMA CGM Don Pascuale"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9318101/cma-cgm-don-pascuale"|S1476|en:"CMA CGM Group fleet: CMA CGM DON PASCUALE"|S813|+2026-12-28T00:00:00Z/11
+Q84261038|Len|"CMA CGM Aqaba"
+Q84261038|Aen|"ANL Elanora"
+Q84261038|Lnb|"CMA CGM Aqaba"
+Q84261038|Anb|"ANL Elanora"
+Q84261038|Lpap|"CMA CGM Aqaba"
+Q84261038|Apap|"ANL Elanora"
+Q84262261|Len|"CMA CGM Aida"
+Q84262261|Aen|"Northern Juvenile"
+Q84262261|Lnb|"CMA CGM Aida"
+Q84262261|Anb|"Northern Juvenile"
+Q84262261|Lpap|"CMA CGM Aida"
+Q84262261|Apap|"Northern Juvenile"
+Q84264500|Len|"CMA CGM Don Pascuale"
+Q84264500|Aen|"Lloyd Don Pascuale"
+Q84264500|Lnb|"CMA CGM Don Pascuale"
+Q84264500|Anb|"Lloyd Don Pascuale"
+Q84264500|Lpap|"CMA CGM Don Pascuale"
+Q84264500|Apap|"Lloyd Don Pascuale"
+Q105303504|Len|"CMA CGM Beira"
+Q105303504|Aen|"Cosmos"
+Q105303504|Lde|"CMA CGM Beira"
+Q105303504|Ade|"Cosmos"
+Q105303504|Lnb|"CMA CGM Beira"
+Q105303504|Anb|"Cosmos"
+Q105303504|Lpap|"CMA CGM Beira"
+Q105303504|Apap|"Cosmos"
+Q84261038|Lhi|"CMA CGM अक़ाबा"
+Q84261038|Ahi|"ANL एलानोरा"
+Q84262261|Lhi|"CMA CGM ऐडा"
+Q84262261|Ahi|"नॉर्दर्न जुवेनाइल"
+Q84264500|Lhi|"CMA CGM डॉन पास्कुएल"
+Q84264500|Ahi|"लॉयड डॉन पास्कुएल"
