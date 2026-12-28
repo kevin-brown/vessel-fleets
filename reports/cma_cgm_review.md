@@ -13,16 +13,12 @@
 
 | Source | Ships | Items |
 |---|---|---|
-| IMO GISIS | 24 | 24 |
+| IMO GISIS | 20 | 20 |
 
 ## IMO GISIS
 
 | Ship | IMO | Could fill | Link |
 |---|---|---|---|
-| CMA CGM Ivanhoe | 9365805 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9365805) |
-| CMA CGM Malta | 9301433 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9301433) |
-| CMA CGM Mozart | 9280615 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9280615) |
-| CMA CGM Osaka | 9400291 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9400291) |
 | CMA CGM Pemba | 9374442 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9374442) |
 | CMA CGM Puccini | 9280627 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9280627) |
 | CMA CGM Puget | 9248124 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9248124) |
