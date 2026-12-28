@@ -94,15 +94,11 @@ Q10386324|P879|"LST-1143"|S854|"https://www.navsource.net/archives/10/19/1935.ht
 Q10386328|P879|"LST-1147"|S854|"https://www.navsource.net/archives/10/19/1937.htm"|S1476|en:"NavSource Online: LST-1147"|S813|+2026-12-27T00:00:00Z/11
 Q10386329|P879|"LST-1148"|S854|"https://www.navsource.net/archives/10/16/161148.htm"|S1476|en:"NavSource Online: LST-1148 Sumner County"|S813|+2026-12-27T00:00:00Z/11
 Q10386331|P879|"LST-1150"|S854|"https://www.navsource.net/archives/10/16/161150.htm"|S1476|en:"NavSource Online: LST-1150 Sutter County"|S813|+2026-12-27T00:00:00Z/11
-Q10386334|P879|"LST / LST(H)-117"|S854|"https://www.navsource.net/archives/10/16/160117.htm"|S1476|en:"NavSource Online: LST / LST(H)-117"|S813|+2026-12-27T00:00:00Z/11
 Q10386334|P879|"LST(H)-117"|S854|"https://www.navsource.net/archives/10/16/160117.htm"|S1476|en:"NavSource Online: LST / LST(H)-117"|S813|+2026-12-27T00:00:00Z/11
-Q10386335|P879|"LST / LST(H)-118"|S854|"https://www.navsource.net/archives/10/16/160118.htm"|S1476|en:"NavSource Online: LST / LST(H)-118"|S813|+2026-12-27T00:00:00Z/11
 Q10386335|P879|"LST(H)-118"|S854|"https://www.navsource.net/archives/10/16/160118.htm"|S1476|en:"NavSource Online: LST / LST(H)-118"|S813|+2026-12-27T00:00:00Z/11
 Q10386336|P879|"LST-12"|S854|"https://www.navsource.net/archives/10/16/160012.htm"|S1476|en:"NavSource Online: LST-12"|S813|+2026-12-27T00:00:00Z/11
-Q10386338|P879|"LST / LST(H)-121"|S854|"https://www.navsource.net/archives/10/16/160121.htm"|S1476|en:"NavSource Online: LST / LST(H)-121"|S813|+2026-12-27T00:00:00Z/11
 Q10386338|P879|"LST(H)-121"|S854|"https://www.navsource.net/archives/10/16/160121.htm"|S1476|en:"NavSource Online: LST / LST(H)-121"|S813|+2026-12-27T00:00:00Z/11
 Q10386339|P879|"LST-122"|S854|"https://www.navsource.net/archives/10/16/160122.htm"|S1476|en:"NavSource Online: LST-122"|S813|+2026-12-27T00:00:00Z/11
-Q10386340|P879|"LST / LST(H)-123"|S854|"https://www.navsource.net/archives/10/16/160123.htm"|S1476|en:"NavSource Online: LST / LST(H)-123"|S813|+2026-12-27T00:00:00Z/11
 Q10386340|P879|"LST(H)-123"|S854|"https://www.navsource.net/archives/10/16/160123.htm"|S1476|en:"NavSource Online: LST / LST(H)-123"|S813|+2026-12-27T00:00:00Z/11
 Q10386341|P879|"LST-125"|S854|"https://www.navsource.net/archives/10/16/160125.htm"|S1476|en:"NavSource Online: LST-125"|S813|+2026-12-27T00:00:00Z/11
 Q10386342|P879|"LST-124"|S854|"https://www.navsource.net/archives/10/16/160124.htm"|S1476|en:"NavSource Online: LST-124"|S813|+2026-12-27T00:00:00Z/11
@@ -154,7 +150,6 @@ Q10386398|P879|"LST-208"|S854|"https://www.navsource.net/archives/10/16/160208.h
 Q10386399|P879|"LST-210"|S854|"https://www.navsource.net/archives/10/16/160210.htm"|S1476|en:"NavSource Online: LST-210"|S813|+2026-12-27T00:00:00Z/11
 Q10386401|P879|"LST-211"|S854|"https://www.navsource.net/archives/10/16/160211.htm"|S1476|en:"NavSource Online: LST-211"|S813|+2026-12-27T00:00:00Z/11
 Q10386402|P879|"LST-212"|S854|"https://www.navsource.net/archives/10/16/160212.htm"|S1476|en:"NavSource Online: LST-212"|S813|+2026-12-27T00:00:00Z/11
-Q10386403|P879|"LST / LST(H)-213"|S854|"https://www.navsource.net/archives/10/16/160213.htm"|S1476|en:"NavSource Online: LST / LST(H)-213"|S813|+2026-12-27T00:00:00Z/11
 Q10386403|P879|"LST(H)-213"|S854|"https://www.navsource.net/archives/10/16/160213.htm"|S1476|en:"NavSource Online: LST / LST(H)-213"|S813|+2026-12-27T00:00:00Z/11
 Q10386404|P879|"LST-214"|S854|"https://www.navsource.net/archives/10/16/160214.htm"|S1476|en:"NavSource Online: LST-214"|S813|+2026-12-27T00:00:00Z/11
 Q10386405|P879|"LST-215"|S854|"https://www.navsource.net/archives/10/16/160215.htm"|S1476|en:"NavSource Online: LST-215"|S813|+2026-12-27T00:00:00Z/11
@@ -163,7 +158,6 @@ Q10386409|P879|"LST-217"|S854|"https://www.navsource.net/archives/10/16/160217.h
 Q10386410|P879|"LST-219"|S854|"https://www.navsource.net/archives/10/16/160219.htm"|S1476|en:"NavSource Online: LST-219"|S813|+2026-12-27T00:00:00Z/11
 Q10386411|P879|"LST-220"|S854|"https://www.navsource.net/archives/10/16/160220.htm"|S1476|en:"NavSource Online: LST-220"|S813|+2026-12-27T00:00:00Z/11
 Q10386412|P879|"LST-221"|S854|"https://www.navsource.net/archives/10/16/160221.htm"|S1476|en:"NavSource Online: LST-221"|S813|+2026-12-27T00:00:00Z/11
-Q10386414|P879|"LST / LST(H)-222"|S854|"https://www.navsource.net/archives/10/16/160222.htm"|S1476|en:"NavSource Online: LST / LST(H)-222"|S813|+2026-12-27T00:00:00Z/11
 Q10386414|P879|"LST(H)-222"|S854|"https://www.navsource.net/archives/10/16/160222.htm"|S1476|en:"NavSource Online: LST / LST(H)-222"|S813|+2026-12-27T00:00:00Z/11
 Q10386416|P879|"LST-224"|S854|"https://www.navsource.net/archives/10/16/160224.htm"|S1476|en:"NavSource Online: LST-224"|S813|+2026-12-27T00:00:00Z/11
 Q10386418|P879|"LST-226"|S854|"https://www.navsource.net/archives/10/16/160226.htm"|S1476|en:"NavSource Online: LST-226"|S813|+2026-12-27T00:00:00Z/11
@@ -173,9 +167,7 @@ Q10386422|P879|"LST-237"|S854|"https://www.navsource.net/archives/10/16/160237.h
 Q10386425|P879|"LST-239"|S854|"https://www.navsource.net/archives/10/16/160239.htm"|S1476|en:"NavSource Online: LST-239"|S813|+2026-12-27T00:00:00Z/11
 Q10386427|P879|"LST-240"|S854|"https://www.navsource.net/archives/10/16/160240.htm"|S1476|en:"NavSource Online: LST-240"|S813|+2026-12-27T00:00:00Z/11
 Q10386428|P879|"LST-241"|S854|"https://www.navsource.net/archives/10/16/160241.htm"|S1476|en:"NavSource Online: LST-241"|S813|+2026-12-27T00:00:00Z/11
-Q10386429|P879|"LST / LST(H)-242"|S854|"https://www.navsource.net/archives/10/16/160242.htm"|S1476|en:"NavSource Online: LST / LST(H)-242"|S813|+2026-12-27T00:00:00Z/11
 Q10386429|P879|"LST(H)-242"|S854|"https://www.navsource.net/archives/10/16/160242.htm"|S1476|en:"NavSource Online: LST / LST(H)-242"|S813|+2026-12-27T00:00:00Z/11
-Q10386430|P879|"LST / LST(H)-243"|S854|"https://www.navsource.net/archives/10/16/160243.htm"|S1476|en:"NavSource Online: LST / LST(H)-243"|S813|+2026-12-27T00:00:00Z/11
 Q10386430|P879|"LST(H)-243"|S854|"https://www.navsource.net/archives/10/16/160243.htm"|S1476|en:"NavSource Online: LST / LST(H)-243"|S813|+2026-12-27T00:00:00Z/11
 Q10386431|P879|"LST-245"|S854|"https://www.navsource.net/archives/10/16/160245.htm"|S1476|en:"NavSource Online: LST-245"|S813|+2026-12-27T00:00:00Z/11
 Q10386432|P879|"LST-244"|S854|"https://www.navsource.net/archives/10/16/160244.htm"|S1476|en:"NavSource Online: LST-244"|S813|+2026-12-27T00:00:00Z/11
@@ -184,14 +176,12 @@ Q10386436|P879|"LST-261"|S854|"https://www.navsource.net/archives/10/16/160261.h
 Q10386437|P879|"LST-262"|S854|"https://www.navsource.net/archives/10/16/160262.htm"|S1476|en:"NavSource Online: LST-262"|S813|+2026-12-27T00:00:00Z/11
 Q10386438|P879|"LST-264"|S854|"https://www.navsource.net/archives/10/16/160264.htm"|S1476|en:"NavSource Online: LST-264"|S813|+2026-12-27T00:00:00Z/11
 Q10386441|P879|"LST-267"|S854|"https://www.navsource.net/archives/10/16/160267.htm"|S1476|en:"NavSource Online: LST-267"|S813|+2026-12-27T00:00:00Z/11
-Q10386442|P879|"LST / LST(H)-268"|S854|"https://www.navsource.net/archives/10/16/160268.htm"|S1476|en:"NavSource Online: LST / LST(H)-268"|S813|+2026-12-27T00:00:00Z/11
 Q10386442|P879|"LST(H)-268"|S854|"https://www.navsource.net/archives/10/16/160268.htm"|S1476|en:"NavSource Online: LST / LST(H)-268"|S813|+2026-12-27T00:00:00Z/11
 Q10386443|P879|"LST-269"|S854|"https://www.navsource.net/archives/10/16/160269.htm"|S1476|en:"NavSource Online: LST-269"|S813|+2026-12-27T00:00:00Z/11
 Q10386445|P879|"LST-271"|S854|"https://www.navsource.net/archives/10/16/160271.htm"|S1476|en:"NavSource Online: LST-271"|S813|+2026-12-27T00:00:00Z/11
 Q10386446|P879|"LST-270"|S854|"https://www.navsource.net/archives/10/16/160270.htm"|S1476|en:"NavSource Online: LST-270"|S813|+2026-12-27T00:00:00Z/11
 Q10386447|P879|"LST-272"|S854|"https://www.navsource.net/archives/10/16/160272.htm"|S1476|en:"NavSource Online: LST-272"|S813|+2026-12-27T00:00:00Z/11
 Q10386449|P879|"LST-273"|S854|"https://www.navsource.net/archives/10/16/160273.htm"|S1476|en:"NavSource Online: LST-273"|S813|+2026-12-27T00:00:00Z/11
-Q10386450|P879|"LST / LST(H)-276"|S854|"https://www.navsource.net/archives/10/16/160276.htm"|S1476|en:"NavSource Online: LST / LST(H)-276"|S813|+2026-12-27T00:00:00Z/11
 Q10386450|P879|"LST(H)-276"|S854|"https://www.navsource.net/archives/10/16/160276.htm"|S1476|en:"NavSource Online: LST / LST(H)-276"|S813|+2026-12-27T00:00:00Z/11
 Q10386451|P879|"LST-275"|S854|"https://www.navsource.net/archives/10/16/160275.htm"|S1476|en:"NavSource Online: LST-275"|S813|+2026-12-27T00:00:00Z/11
 Q10386452|P879|"LST-278"|S854|"https://www.navsource.net/archives/10/16/160278.htm"|S1476|en:"NavSource Online: LST-278"|S813|+2026-12-27T00:00:00Z/11
@@ -290,7 +280,6 @@ Q10386565|P879|"LST-408"|S854|"https://www.navsource.net/archives/10/16/160408.h
 Q10386568|P879|"LST-410"|S854|"https://www.navsource.net/archives/10/16/160410.htm"|S1476|en:"NavSource Online: LST-410"|S813|+2026-12-27T00:00:00Z/11
 Q10386575|P879|"LST-417"|S854|"https://www.navsource.net/archives/10/16/160417.htm"|S1476|en:"NavSource Online: LST-417"|S813|+2026-12-27T00:00:00Z/11
 Q10386577|P879|"LST-419"|S854|"https://www.navsource.net/archives/10/16/160419.htm"|S1476|en:"NavSource Online: LST-419"|S813|+2026-12-27T00:00:00Z/11
-Q10386578|P879|"LST / LST(H)-42"|S854|"https://www.navsource.net/archives/10/16/160042.htm"|S1476|en:"NavSource Online: LST / LST(H)-42"|S813|+2026-12-27T00:00:00Z/11
 Q10386578|P879|"LST(H)-42"|S854|"https://www.navsource.net/archives/10/16/160042.htm"|S1476|en:"NavSource Online: LST / LST(H)-42"|S813|+2026-12-27T00:00:00Z/11
 Q10386580|P879|"LST-421"|S854|"https://www.navsource.net/archives/10/16/160421.htm"|S1476|en:"NavSource Online: LST-421"|S813|+2026-12-27T00:00:00Z/11
 Q10386583|P879|"LST-424"|S854|"https://www.navsource.net/archives/10/16/160424.htm"|S1476|en:"NavSource Online: LST-424"|S813|+2026-12-27T00:00:00Z/11
@@ -346,7 +335,6 @@ Q10386697|P879|"LST-587"|S854|"https://www.navsource.net/archives/10/16/160587.h
 Q10386698|P879|"LST-586"|S854|"https://www.navsource.net/archives/10/16/160586.htm"|S1476|en:"NavSource Online: LST-586"|S813|+2026-12-27T00:00:00Z/11
 Q10386700|P879|"LST-589"|S854|"https://www.navsource.net/archives/10/16/160589.htm"|S1476|en:"NavSource Online: LST-589"|S813|+2026-12-27T00:00:00Z/11
 Q10386701|P879|"LST-590"|S854|"https://www.navsource.net/archives/10/16/160590.htm"|S1476|en:"NavSource Online: LST-590 / LST-T-590"|S813|+2026-12-27T00:00:00Z/11
-Q10386701|P879|"T-590"|S854|"https://www.navsource.net/archives/10/16/160590.htm"|S1476|en:"NavSource Online: LST-590 / LST-T-590"|S813|+2026-12-27T00:00:00Z/11
 Q10386702|P879|"LST-591"|S854|"https://www.navsource.net/archives/10/16/160591.htm"|S1476|en:"NavSource Online: LST-591"|S813|+2026-12-27T00:00:00Z/11
 Q10386703|P879|"LST-592"|S854|"https://www.navsource.net/archives/10/16/160592.htm"|S1476|en:"NavSource Online: LST-592"|S813|+2026-12-27T00:00:00Z/11
 Q10386704|P879|"LST-593"|S854|"https://www.navsource.net/archives/10/16/160593.htm"|S1476|en:"NavSource Online: LST-593"|S813|+2026-12-27T00:00:00Z/11
@@ -437,7 +425,6 @@ Q10386802|P879|"LST-690"|S854|"https://www.navsource.net/archives/10/16/160690.h
 Q10386803|P879|"LST-691"|S854|"https://www.navsource.net/archives/10/16/160691.htm"|S1476|en:"NavSource Online: LST-691"|S813|+2026-12-27T00:00:00Z/11
 Q10386804|P879|"LST-693"|S854|"https://www.navsource.net/archives/10/16/160693.htm"|S1476|en:"NavSource Online: LST-693"|S813|+2026-12-27T00:00:00Z/11
 Q10386805|P879|"LST-694"|S854|"https://www.navsource.net/archives/10/16/160694.htm"|S1476|en:"NavSource Online: LST-694/LST-T-694"|S813|+2026-12-27T00:00:00Z/11
-Q10386805|P879|"T-694"|S854|"https://www.navsource.net/archives/10/16/160694.htm"|S1476|en:"NavSource Online: LST-694/LST-T-694"|S813|+2026-12-27T00:00:00Z/11
 Q10386806|P879|"LST-695"|S854|"https://www.navsource.net/archives/10/16/160695.htm"|S1476|en:"NavSource Online: LST-695"|S813|+2026-12-27T00:00:00Z/11
 Q10386808|P879|"LST-697"|S854|"https://www.navsource.net/archives/10/16/160697.htm"|S1476|en:"NavSource Online: LST-697"|S813|+2026-12-27T00:00:00Z/11
 Q10386809|P879|"LST-698"|S854|"https://www.navsource.net/archives/10/16/160698.htm"|S1476|en:"NavSource Online: LST-698"|S813|+2026-12-27T00:00:00Z/11
@@ -513,7 +500,6 @@ Q10386892|P879|"LST-787"|S854|"https://www.navsource.net/archives/10/16/160787.h
 Q10386894|P879|"LST-789"|S854|"https://www.navsource.net/archives/10/16/160789.htm"|S1476|en:"NavSource Online: LST-789"|S813|+2026-12-27T00:00:00Z/11
 Q10386895|P879|"LST-788"|S854|"https://www.navsource.net/archives/10/16/160788.htm"|S1476|en:"NavSource Online: LST-788"|S813|+2026-12-27T00:00:00Z/11
 Q10386896|P879|"LST-79"|S854|"https://www.navsource.net/archives/10/16/160079.htm"|S1476|en:"NavSource Online: LST-79"|S813|+2026-12-27T00:00:00Z/11
-Q10386897|P879|"LST / LST(H)-790"|S854|"https://www.navsource.net/archives/10/16/160790.htm"|S1476|en:"NavSource Online: LST / LST(H)-790"|S813|+2026-12-27T00:00:00Z/11
 Q10386897|P879|"LST(H)-790"|S854|"https://www.navsource.net/archives/10/16/160790.htm"|S1476|en:"NavSource Online: LST / LST(H)-790"|S813|+2026-12-27T00:00:00Z/11
 Q10386898|P879|"LST-791"|S854|"https://www.navsource.net/archives/10/16/160791.htm"|S1476|en:"NavSource Online: LST-791"|S813|+2026-12-27T00:00:00Z/11
 Q10386899|P879|"LST-792"|S854|"https://www.navsource.net/archives/10/16/160792.htm"|S1476|en:"NavSource Online: LST-792"|S813|+2026-12-27T00:00:00Z/11
@@ -597,16 +583,12 @@ Q1136398|P879|"DD-364"|S854|"https://www.navsource.net/archives/05/364.htm"|S147
 Q11671934|P879|"SC-1329"|S854|"https://www.navsource.net/archives/12/151329.htm"|S1476|en:"NavSource Online: SC-1329"|S813|+2026-12-28T00:00:00Z/11
 Q11681841|P879|"AMS-190"|S854|"https://www.navsource.net/archives/11/05190.htm"|S1476|en:"NavSource Online: AMS / MSC-190 Falcon"|S813|+2026-12-27T00:00:00Z/11
 Q11681841|P879|"MSC-190"|S854|"https://www.navsource.net/archives/11/05190.htm"|S1476|en:"NavSource Online: AMS / MSC-190 Falcon"|S813|+2026-12-27T00:00:00Z/11
-Q11701342|P879|"AMC-93"|S854|"https://www.navsource.net/archives/11/03093.htm"|S1476|en:"NavSource Online: AMc-93 Peerless"|S813|+2026-12-27T00:00:00Z/11
 Q11701342|P879|"AMc-93"|S854|"https://www.navsource.net/archives/11/03093.htm"|S1476|en:"NavSource Online: AMc-93 Peerless"|S813|+2026-12-27T00:00:00Z/11
-Q11701458|P879|"AMC-68"|S854|"https://www.navsource.net/archives/11/03068.htm"|S1476|en:"NavSource Online: AMc-68 Bulwark"|S813|+2026-12-27T00:00:00Z/11
 Q11701458|P879|"AMc-68"|S854|"https://www.navsource.net/archives/11/03068.htm"|S1476|en:"NavSource Online: AMc-68 Bulwark"|S813|+2026-12-27T00:00:00Z/11
 Q11705216|P879|"LCI(L)-449"|S854|"https://www.navsource.net/archives/10/15/150449.htm"|S1476|en:"NavSource Online: LCI(L)-449 / LCI(G)-449"|S813|+2026-12-27T00:00:00Z/11
 Q11705216|P879|"LCI(G)-449"|S854|"https://www.navsource.net/archives/10/15/150449.htm"|S1476|en:"NavSource Online: LCI(L)-449 / LCI(G)-449"|S813|+2026-12-27T00:00:00Z/11
 Q11705908|P879|"T-AO-196"|S854|"https://www.navsource.net/archives/09/19/19196.htm"|S1476|en:"NavSource Online: T-AO-196 Kanawha"|S813|+2026-12-27T00:00:00Z/11
-Q11705908|P879|"AO-196"|S854|"https://www.navsource.net/archives/09/19/19196.htm"|S1476|en:"NavSource Online: T-AO-196 Kanawha"|S813|+2026-12-27T00:00:00Z/11
 Q11705927|P879|"T-AO-193"|S854|"https://www.navsource.net/archives/09/19/19193.htm"|S1476|en:"NavSource Online: T-AO-193 Walter S. Diehl"|S813|+2026-12-27T00:00:00Z/11
-Q11705927|P879|"AO-193"|S854|"https://www.navsource.net/archives/09/19/19193.htm"|S1476|en:"NavSource Online: T-AO-193 Walter S. Diehl"|S813|+2026-12-27T00:00:00Z/11
 Q11706227|P879|"SC-499"|S854|"https://www.navsource.net/archives/12/150499.htm"|S1476|en:"NavSource Online: SC-499"|S813|+2026-12-28T00:00:00Z/11
 Q11707679|P879|"SC-6"|S854|"https://www.navsource.net/archives/12/150006.htm"|S1476|en:"NavSource Online: SC-6"|S813|+2026-12-28T00:00:00Z/11
 Q11707689|P879|"SC-27"|S854|"https://www.navsource.net/archives/12/150027.htm"|S1476|en:"NavSource Online: SC-27"|S813|+2026-12-28T00:00:00Z/11
@@ -675,7 +657,6 @@ Q22061021|P879|"LCS-21"|S854|"https://www.navsource.net/archives/15/1521.htm"|S1
 Q2245586|P879|"SS-176"|S854|"https://www.navsource.net/archives/08/08176.htm"|S1476|en:"NavSource Online: SS-176 Perch"|S813|+2026-12-28T00:00:00Z/11
 Q2281947|P879|"DD-762"|S854|"https://www.navsource.net/archives/05/762.htm"|S1476|en:"NavSource Online: DD 762 HENLEY"|S813|+2026-12-27T00:00:00Z/11
 Q22935630|P879|"T-AO-205"|S854|"https://www.navsource.net/archives/09/19/19205.htm"|S1476|en:"NavSource Online: T-AO-205 John Lewis"|S813|+2026-12-27T00:00:00Z/11
-Q22935630|P879|"AO-205"|S854|"https://www.navsource.net/archives/09/19/19205.htm"|S1476|en:"NavSource Online: T-AO-205 John Lewis"|S813|+2026-12-27T00:00:00Z/11
 Q23003110|P879|"PCS-1450"|S854|"https://www.navsource.net/archives/12/071450.htm"|S1476|en:"NavSource Online: PCS-1450"|S813|+2026-12-28T00:00:00Z/11
 Q23018405|P879|"LCI(L)-713"|S854|"https://www.navsource.net/archives/10/15/150713.htm"|S1476|en:"NavSource Online: LCI(L)-713"|S813|+2026-12-27T00:00:00Z/11
 Q2302375|P879|"SSN-769"|S854|"https://www.navsource.net/archives/08/08769.htm"|S1476|en:"NavSource Online: SSN-769 Toledo"|S813|+2026-12-28T00:00:00Z/11
@@ -765,96 +746,54 @@ Q747983|P879|"SSN-771"|S854|"https://www.navsource.net/archives/08/08771.htm"|S1
 Q748373|P879|"SSN-754"|S854|"https://www.navsource.net/archives/08/08754.htm"|S1476|en:"NavSource Online: SSN-754 Topeka"|S813|+2026-12-28T00:00:00Z/11
 Q749868|P879|"SSN-756"|S854|"https://www.navsource.net/archives/08/08756.htm"|S1476|en:"NavSource Online: SSN-756 Scranton"|S813|+2026-12-28T00:00:00Z/11
 Q7866483|P879|"T-AO-158"|S854|"https://www.navsource.net/archives/09/19/19158.htm"|S1476|en:"NavSource Online: T-AO-158 Abiqua"|S813|+2026-12-27T00:00:00Z/11
-Q7866483|P879|"AO-158"|S854|"https://www.navsource.net/archives/09/19/19158.htm"|S1476|en:"NavSource Online: T-AO-158 Abiqua"|S813|+2026-12-27T00:00:00Z/11
 Q7866487|P879|"T-AGOS-13"|S854|"https://www.navsource.net/archives/09/66/6613.htm"|S1476|en:"NavSource Online: T-AGOS-13 Adventurous"|S813|+2026-12-27T00:00:00Z/11
-Q7866487|P879|"AGOS-13"|S854|"https://www.navsource.net/archives/09/66/6613.htm"|S1476|en:"NavSource Online: T-AGOS-13 Adventurous"|S813|+2026-12-27T00:00:00Z/11
 Q7866492|P879|"T-AO-165"|S854|"https://www.navsource.net/archives/09/19/19165.htm"|S1476|en:"NavSource Online: T-AO-165 / T-AOT-165 American Explorer"|S813|+2026-12-27T00:00:00Z/11
-Q7866492|P879|"AO-165"|S854|"https://www.navsource.net/archives/09/19/19165.htm"|S1476|en:"NavSource Online: T-AO-165 / T-AOT-165 American Explorer"|S813|+2026-12-27T00:00:00Z/11
 Q7866492|P879|"AOT-165"|S854|"https://www.navsource.net/archives/09/19/19165.htm"|S1476|en:"NavSource Online: T-AO-165 / T-AOT-165 American Explorer"|S813|+2026-12-27T00:00:00Z/11
 Q7866496|P879|"T-AGOS-9"|S854|"https://www.navsource.net/archives/09/66/6609.htm"|S1476|en:"NavSource Online: T-AGOS-9 Assertive"|S813|+2026-12-27T00:00:00Z/11
-Q7866496|P879|"AGOS-9"|S854|"https://www.navsource.net/archives/09/66/6609.htm"|S1476|en:"NavSource Online: T-AGOS-9 Assertive"|S813|+2026-12-27T00:00:00Z/11
 Q7866503|P879|"T-AO-198"|S854|"https://www.navsource.net/archives/09/19/19198.htm"|S1476|en:"NavSource Online: T-AO-198 Big Horn"|S813|+2026-12-27T00:00:00Z/11
-Q7866503|P879|"AO-198"|S854|"https://www.navsource.net/archives/09/19/19198.htm"|S1476|en:"NavSource Online: T-AO-198 Big Horn"|S813|+2026-12-27T00:00:00Z/11
 Q7866507|P879|"T-AGOS-12"|S854|"https://www.navsource.net/archives/09/66/6612.htm"|S1476|en:"NavSource Online: T-AGOS-12 Bold"|S813|+2026-12-27T00:00:00Z/11
-Q7866507|P879|"AGOS-12"|S854|"https://www.navsource.net/archives/09/66/6612.htm"|S1476|en:"NavSource Online: T-AGOS-12 Bold"|S813|+2026-12-27T00:00:00Z/11
 Q7866515|P879|"T-AGOS-16"|S854|"https://www.navsource.net/archives/09/66/6616.htm"|S1476|en:"NavSource Online: T-AGOS-16 Capable"|S813|+2026-12-27T00:00:00Z/11
-Q7866515|P879|"AGOS-16"|S854|"https://www.navsource.net/archives/09/66/6616.htm"|S1476|en:"NavSource Online: T-AGOS-16 Capable"|S813|+2026-12-27T00:00:00Z/11
 Q7866532|P879|"T-AGOS-2"|S854|"https://www.navsource.net/archives/09/66/6602.htm"|S1476|en:"NavSource Online: T-AGOS-2 Contender"|S813|+2026-12-27T00:00:00Z/11
-Q7866532|P879|"AGOS-2"|S854|"https://www.navsource.net/archives/09/66/6602.htm"|S1476|en:"NavSource Online: T-AGOS-2 Contender"|S813|+2026-12-27T00:00:00Z/11
 Q7866563|P879|"AG-179"|S854|"https://www.navsource.net/archives/09/49/49179.htm"|S1476|en:"NavSource Online: AG-179 Havenford"|S813|+2026-12-28T00:00:00Z/11
 Q7866572|P879|"T-AO-187"|S854|"https://www.navsource.net/archives/09/19/19187.htm"|S1476|en:"NavSource Online: T-AO-187 Henry J. Kaiser"|S813|+2026-12-27T00:00:00Z/11
-Q7866572|P879|"AO-187"|S854|"https://www.navsource.net/archives/09/19/19187.htm"|S1476|en:"NavSource Online: T-AO-187 Henry J. Kaiser"|S813|+2026-12-27T00:00:00Z/11
 Q7866581|P879|"T-AO-194"|S854|"https://www.navsource.net/archives/09/19/19194.htm"|S1476|en:"NavSource Online: T-AO-194 John Ericsson"|S813|+2026-12-27T00:00:00Z/11
-Q7866581|P879|"AO-194"|S854|"https://www.navsource.net/archives/09/19/19194.htm"|S1476|en:"NavSource Online: T-AO-194 John Ericsson"|S813|+2026-12-27T00:00:00Z/11
 Q7866584|P879|"T-AO-189"|S854|"https://www.navsource.net/archives/09/19/19189.htm"|S1476|en:"NavSource Online: T-AO-189 John Lenthall"|S813|+2026-12-27T00:00:00Z/11
-Q7866584|P879|"AO-189"|S854|"https://www.navsource.net/archives/09/19/19189.htm"|S1476|en:"NavSource Online: T-AO-189 John Lenthall"|S813|+2026-12-27T00:00:00Z/11
 Q7866586|P879|"T-AO-188"|S854|"https://www.navsource.net/archives/09/19/19188.htm"|S1476|en:"NavSource Online: T-AO-188 Joshua Humphreys"|S813|+2026-12-27T00:00:00Z/11
-Q7866586|P879|"AO-188"|S854|"https://www.navsource.net/archives/09/19/19188.htm"|S1476|en:"NavSource Online: T-AO-188 Joshua Humphreys"|S813|+2026-12-27T00:00:00Z/11
 Q7866592|P879|"T-AO-203"|S854|"https://www.navsource.net/archives/09/19/19203.htm"|S1476|en:"NavSource Online: T-AO-203 Laramie"|S813|+2026-12-27T00:00:00Z/11
-Q7866592|P879|"AO-203"|S854|"https://www.navsource.net/archives/09/19/19203.htm"|S1476|en:"NavSource Online: T-AO-203 Laramie"|S813|+2026-12-27T00:00:00Z/11
 Q7866594|P879|"T-AO-195"|S854|"https://www.navsource.net/archives/09/19/19195.htm"|S1476|en:"NavSource Online: T-AO-195 Leroy Grumman"|S813|+2026-12-27T00:00:00Z/11
-Q7866594|P879|"AO-195"|S854|"https://www.navsource.net/archives/09/19/19195.htm"|S1476|en:"NavSource Online: T-AO-195 Leroy Grumman"|S813|+2026-12-27T00:00:00Z/11
 Q7866606|P879|"AG-182"|S854|"https://www.navsource.net/archives/09/49/49182.htm"|S1476|en:"NavSource Online: AG-182 Lynn"|S813|+2026-12-28T00:00:00Z/11
 Q7866619|P879|"T-AO-112"|S854|"https://www.navsource.net/archives/09/19/19112.htm"|S1476|en:"NavSource Online: T-AO-112 Mission Capistrano"|S813|+2026-12-27T00:00:00Z/11
-Q7866619|P879|"AO-112"|S854|"https://www.navsource.net/archives/09/19/19112.htm"|S1476|en:"NavSource Online: T-AO-112 Mission Capistrano"|S813|+2026-12-27T00:00:00Z/11
 Q7866622|P879|"T-AO-115"|S854|"https://www.navsource.net/archives/09/19/19115.htm"|S1476|en:"NavSource Online: T-AO-115 Mission Dolores"|S813|+2026-12-27T00:00:00Z/11
-Q7866622|P879|"AO-115"|S854|"https://www.navsource.net/archives/09/19/19115.htm"|S1476|en:"NavSource Online: T-AO-115 Mission Dolores"|S813|+2026-12-27T00:00:00Z/11
 Q7866623|P879|"T-AO-116"|S854|"https://www.navsource.net/archives/09/19/19116.htm"|S1476|en:"NavSource Online: T-AO-116 Mission Loreto"|S813|+2026-12-27T00:00:00Z/11
-Q7866623|P879|"AO-116"|S854|"https://www.navsource.net/archives/09/19/19116.htm"|S1476|en:"NavSource Online: T-AO-116 Mission Loreto"|S813|+2026-12-27T00:00:00Z/11
 Q7866626|P879|"T-AO-118"|S854|"https://www.navsource.net/archives/09/19/19118.htm"|S1476|en:"NavSource Online: T-AO-118 Mission Purisima"|S813|+2026-12-27T00:00:00Z/11
-Q7866626|P879|"AO-118"|S854|"https://www.navsource.net/archives/09/19/19118.htm"|S1476|en:"NavSource Online: T-AO-118 Mission Purisima"|S813|+2026-12-27T00:00:00Z/11
 Q7866627|P879|"T-AO-119"|S854|"https://www.navsource.net/archives/09/19/19119.htm"|S1476|en:"NavSource Online: T-AO-119 Mission San Antonio"|S813|+2026-12-27T00:00:00Z/11
-Q7866627|P879|"AO-119"|S854|"https://www.navsource.net/archives/09/19/19119.htm"|S1476|en:"NavSource Online: T-AO-119 Mission San Antonio"|S813|+2026-12-27T00:00:00Z/11
 Q7866628|P879|"T-AO-120"|S854|"https://www.navsource.net/archives/09/19/19120.htm"|S1476|en:"NavSource Online: T-AO-120 Mission San Carlos"|S813|+2026-12-27T00:00:00Z/11
-Q7866628|P879|"AO-120"|S854|"https://www.navsource.net/archives/09/19/19120.htm"|S1476|en:"NavSource Online: T-AO-120 Mission San Carlos"|S813|+2026-12-27T00:00:00Z/11
 Q7866632|P879|"T-AO-124"|S854|"https://www.navsource.net/archives/09/19/19124.htm"|S1476|en:"NavSource Online: T-AO-124 Mission San Gabriel"|S813|+2026-12-27T00:00:00Z/11
-Q7866632|P879|"AO-124"|S854|"https://www.navsource.net/archives/09/19/19124.htm"|S1476|en:"NavSource Online: T-AO-124 Mission San Gabriel"|S813|+2026-12-27T00:00:00Z/11
 Q7866634|P879|"T-AO-125"|S854|"https://www.navsource.net/archives/09/19/19125.htm"|S1476|en:"NavSource Online: T-AO-125 Mission San Jose"|S813|+2026-12-27T00:00:00Z/11
-Q7866634|P879|"AO-125"|S854|"https://www.navsource.net/archives/09/19/19125.htm"|S1476|en:"NavSource Online: T-AO-125 Mission San Jose"|S813|+2026-12-27T00:00:00Z/11
 Q7866636|P879|"T-AO-127"|S854|"https://www.navsource.net/archives/09/19/19127.htm"|S1476|en:"NavSource Online: T-AO-127 Mission San Luis Obispo"|S813|+2026-12-27T00:00:00Z/11
-Q7866636|P879|"AO-127"|S854|"https://www.navsource.net/archives/09/19/19127.htm"|S1476|en:"NavSource Online: T-AO-127 Mission San Luis Obispo"|S813|+2026-12-27T00:00:00Z/11
 Q7866643|P879|"T-AO-131"|S854|"https://www.navsource.net/archives/09/19/19131.htm"|S1476|en:"NavSource Online: T-AO-131 Mission Santa Barbara"|S813|+2026-12-27T00:00:00Z/11
-Q7866643|P879|"AO-131"|S854|"https://www.navsource.net/archives/09/19/19131.htm"|S1476|en:"NavSource Online: T-AO-131 Mission Santa Barbara"|S813|+2026-12-27T00:00:00Z/11
 Q7866646|P879|"T-AO-134"|S854|"https://www.navsource.net/archives/09/19/19134.htm"|S1476|en:"NavSource Online: T-AO-134 / T-AOT-134 Mission Santa Ynez"|S813|+2026-12-27T00:00:00Z/11
-Q7866646|P879|"AO-134"|S854|"https://www.navsource.net/archives/09/19/19134.htm"|S1476|en:"NavSource Online: T-AO-134 / T-AOT-134 Mission Santa Ynez"|S813|+2026-12-27T00:00:00Z/11
 Q7866646|P879|"AOT-134"|S854|"https://www.navsource.net/archives/09/19/19134.htm"|S1476|en:"NavSource Online: T-AO-134 / T-AOT-134 Mission Santa Ynez"|S813|+2026-12-27T00:00:00Z/11
 Q7866648|P879|"T-AO-135"|S854|"https://www.navsource.net/archives/09/19/19135.htm"|S1476|en:"NavSource Online: T-AO-135 Mission Solano"|S813|+2026-12-27T00:00:00Z/11
-Q7866648|P879|"AO-135"|S854|"https://www.navsource.net/archives/09/19/19135.htm"|S1476|en:"NavSource Online: T-AO-135 Mission Solano"|S813|+2026-12-27T00:00:00Z/11
 Q7866649|P879|"T-AO-136"|S854|"https://www.navsource.net/archives/09/19/19136.htm"|S1476|en:"NavSource Online: T-AO-136 Mission Soledad"|S813|+2026-12-27T00:00:00Z/11
-Q7866649|P879|"AO-136"|S854|"https://www.navsource.net/archives/09/19/19136.htm"|S1476|en:"NavSource Online: T-AO-136 Mission Soledad"|S813|+2026-12-27T00:00:00Z/11
 Q7866658|P879|"T-AO-163"|S854|"https://www.navsource.net/archives/09/19/19163.htm"|S1476|en:"NavSource Online: T-AO-163 Parkersburg"|S813|+2026-12-27T00:00:00Z/11
-Q7866658|P879|"AO-163"|S854|"https://www.navsource.net/archives/09/19/19163.htm"|S1476|en:"NavSource Online: T-AO-163 Parkersburg"|S813|+2026-12-27T00:00:00Z/11
 Q7866660|P879|"T-AO-201"|S854|"https://www.navsource.net/archives/09/19/19201.htm"|S1476|en:"NavSource Online: T-AO-201 Patuxent"|S813|+2026-12-27T00:00:00Z/11
-Q7866660|P879|"AO-201"|S854|"https://www.navsource.net/archives/09/19/19201.htm"|S1476|en:"NavSource Online: T-AO-201 Patuxent"|S813|+2026-12-27T00:00:00Z/11
 Q7866664|P879|"T-AGOS-6"|S854|"https://www.navsource.net/archives/09/66/6606.htm"|S1476|en:"NavSource Online: T-AGOS-6 Persistent"|S813|+2026-12-27T00:00:00Z/11
-Q7866664|P879|"AGOS-6"|S854|"https://www.navsource.net/archives/09/66/6606.htm"|S1476|en:"NavSource Online: T-AGOS-6 Persistent"|S813|+2026-12-27T00:00:00Z/11
 Q7866665|P879|"T-AO-164"|S854|"https://www.navsource.net/archives/09/19/19164.htm"|S1476|en:"NavSource Online: T-AO-164 Petrolite"|S813|+2026-12-27T00:00:00Z/11
-Q7866665|P879|"AO-164"|S854|"https://www.navsource.net/archives/09/19/19164.htm"|S1476|en:"NavSource Online: T-AO-164 Petrolite"|S813|+2026-12-27T00:00:00Z/11
 Q7866674|P879|"T-AO-150"|S854|"https://www.navsource.net/archives/09/19/19150.htm"|S1476|en:"NavSource Online: T-AO-150 Potomac"|S813|+2026-12-27T00:00:00Z/11
-Q7866674|P879|"AO-150"|S854|"https://www.navsource.net/archives/09/19/19150.htm"|S1476|en:"NavSource Online: T-AO-150 Potomac"|S813|+2026-12-27T00:00:00Z/11
 Q7866691|P879|"T-AO-204"|S854|"https://www.navsource.net/archives/09/19/19204.htm"|S1476|en:"NavSource Online: T-AO-204 Rappahannock"|S813|+2026-12-27T00:00:00Z/11
-Q7866691|P879|"AO-204"|S854|"https://www.navsource.net/archives/09/19/19204.htm"|S1476|en:"NavSource Online: T-AO-204 Rappahannock"|S813|+2026-12-27T00:00:00Z/11
 Q7866694|P879|"T-AGOS-18"|S854|"https://www.navsource.net/archives/09/66/6618.htm"|S1476|en:"NavSource Online: T-AGOS-18 Relentless"|S813|+2026-12-27T00:00:00Z/11
-Q7866694|P879|"AGOS-18"|S854|"https://www.navsource.net/archives/09/66/6618.htm"|S1476|en:"NavSource Online: T-AGOS-18 Relentless"|S813|+2026-12-27T00:00:00Z/11
 Q7866738|P879|"T-AGOS-1"|S854|"https://www.navsource.net/archives/09/66/6601.htm"|S1476|en:"NavSource Online: T-AGOS-1 Stalwart"|S813|+2026-12-27T00:00:00Z/11
-Q7866738|P879|"AGOS-1"|S854|"https://www.navsource.net/archives/09/66/6601.htm"|S1476|en:"NavSource Online: T-AGOS-1 Stalwart"|S813|+2026-12-27T00:00:00Z/11
 Q7866751|P879|"T-AGOS-4"|S854|"https://www.navsource.net/archives/09/66/6604.htm"|S1476|en:"NavSource Online: T-AGOS-4 Triumph"|S813|+2026-12-27T00:00:00Z/11
-Q7866751|P879|"AGOS-4"|S854|"https://www.navsource.net/archives/09/66/6604.htm"|S1476|en:"NavSource Online: T-AGOS-4 Triumph"|S813|+2026-12-27T00:00:00Z/11
 Q7866767|P879|"T-AGOS-14"|S854|"https://www.navsource.net/archives/09/66/6614.htm"|S1476|en:"NavSource Online: T-AGOS-14 Worthy"|S813|+2026-12-27T00:00:00Z/11
-Q7866767|P879|"AGOS-14"|S854|"https://www.navsource.net/archives/09/66/6614.htm"|S1476|en:"NavSource Online: T-AGOS-14 Worthy"|S813|+2026-12-27T00:00:00Z/11
 Q7866773|P879|"T-AO-202"|S854|"https://www.navsource.net/archives/09/19/19202.htm"|S1476|en:"NavSource Online: T-AO-202 Yukon"|S813|+2026-12-27T00:00:00Z/11
-Q7866773|P879|"AO-202"|S854|"https://www.navsource.net/archives/09/19/19202.htm"|S1476|en:"NavSource Online: T-AO-202 Yukon"|S813|+2026-12-27T00:00:00Z/11
 Q7866949|P879|"APc-21"|S854|"https://www.navsource.net/archives/09/23/23021.htm"|S1476|en:"NavSource Online: APc-21"|S813|+2026-12-27T00:00:00Z/11
-Q7867027|P879|"AMC-62"|S854|"https://www.navsource.net/archives/11/03062.htm"|S1476|en:"NavSource Online: AMc-62 Adamant"|S813|+2026-12-27T00:00:00Z/11
 Q7867027|P879|"AMc-62"|S854|"https://www.navsource.net/archives/11/03062.htm"|S1476|en:"NavSource Online: AMc-62 Adamant"|S813|+2026-12-27T00:00:00Z/11
 Q7867041|P879|"ID-1270"|S854|"https://www.navsource.net/archives/12/171270.htm"|S1476|en:"NavSource Online: ID-1270 Adirondack"|S813|+2026-12-28T00:00:00Z/11
 Q7867042|P879|"SP-541"|S854|"https://www.navsource.net/archives/12/170541.htm"|S1476|en:"NavSource Online: SP-541 Admiral"|S813|+2026-12-28T00:00:00Z/11
-Q7867073|P879|"AMC-63"|S854|"https://www.navsource.net/archives/11/03063.htm"|S1476|en:"NavSource Online: AMc-63 Advance"|S813|+2026-12-27T00:00:00Z/11
 Q7867073|P879|"AMc-63"|S854|"https://www.navsource.net/archives/11/03063.htm"|S1476|en:"NavSource Online: AMc-63 Advance"|S813|+2026-12-27T00:00:00Z/11
-Q7867082|P879|"AMC-112"|S854|"https://www.navsource.net/archives/11/03112.htm"|S1476|en:"NavSource Online: AMc-112 Affray"|S813|+2026-12-27T00:00:00Z/11
 Q7867082|P879|"AMc-112"|S854|"https://www.navsource.net/archives/11/03112.htm"|S1476|en:"NavSource Online: AMc-112 Affray"|S813|+2026-12-27T00:00:00Z/11
 Q7867091|P879|"SP-570"|S854|"https://www.navsource.net/archives/12/170570.htm"|S1476|en:"NavSource Online: SP-570 Natick"|S813|+2026-12-28T00:00:00Z/11
-Q7867097|P879|"AMC-64"|S854|"https://www.navsource.net/archives/11/03064.htm"|S1476|en:"NavSource Online: AMc-64 Aggressor"|S813|+2026-12-27T00:00:00Z/11
 Q7867097|P879|"AMc-64"|S854|"https://www.navsource.net/archives/11/03064.htm"|S1476|en:"NavSource Online: AMc-64 Aggressor"|S813|+2026-12-27T00:00:00Z/11
 Q7867098|P879|"IX-203"|S854|"https://www.navsource.net/archives/11/03111.htm"|S1476|en:"NavSource Online: IX-203 Agile"|S813|+2026-12-27T00:00:00Z/11
 Q7867144|P879|"ID-3035"|S854|"https://www.navsource.net/archives/12/173035.htm"|S1476|en:"NavSource Online: ID-3035 Alaska"|S813|+2026-12-28T00:00:00Z/11
@@ -868,21 +807,17 @@ Q7867374|P879|"SP-856"|S854|"https://www.navsource.net/archives/12/170856.htm"|S
 Q7867390|P879|"SP-680"|S854|"https://www.navsource.net/archives/12/170680.htm"|S1476|en:"NavSource Online: SP-680 Ardent"|S813|+2026-12-28T00:00:00Z/11
 Q7867408|P879|"AF-22"|S854|"https://www.navsource.net/archives/09/06/0622.htm"|S1476|en:"NavSource Online: AF-22 Ariel"|S813|+2026-12-28T00:00:00Z/11
 Q7867446|P879|"PG-21"|S854|"https://www.navsource.net/archives/12/09021.htm"|S1476|en:"NavSource Online: PG-21 Asheville"|S813|+2026-12-27T00:00:00Z/11
-Q7867459|P879|"AMC-65"|S854|"https://www.navsource.net/archives/11/03065.htm"|S1476|en:"NavSource Online: AMc-65 Assertive"|S813|+2026-12-27T00:00:00Z/11
 Q7867459|P879|"AMc-65"|S854|"https://www.navsource.net/archives/11/03065.htm"|S1476|en:"NavSource Online: AMc-65 Assertive"|S813|+2026-12-27T00:00:00Z/11
 Q7867478|P879|"AK-101"|S854|"https://www.navsource.net/archives/12/171608.htm"|S1476|en:"NavSource Online: AK-101 Atik"|S813|+2026-12-28T00:00:00Z/11
-Q7867518|P879|"AMC-66"|S854|"https://www.navsource.net/archives/11/03066.htm"|S1476|en:"NavSource Online: AMc-66 Avenge"|S813|+2026-12-27T00:00:00Z/11
 Q7867518|P879|"AMc-66"|S854|"https://www.navsource.net/archives/11/03066.htm"|S1476|en:"NavSource Online: AMc-66 Avenge"|S813|+2026-12-27T00:00:00Z/11
 Q7867702|P879|"SP-1671"|S854|"https://www.navsource.net/archives/12/171671.htm"|S1476|en:"NavSource Online: SP-1671 Berwind"|S813|+2026-12-28T00:00:00Z/11
 Q7867730|P879|"AM-36"|S854|"https://www.navsource.net/archives/11/02036.htm"|S1476|en:"NavSource Online: AM-36 Bittern"|S813|+2026-12-27T00:00:00Z/11
 Q7867750|P879|"SP-465"|S854|"https://www.navsource.net/archives/12/170465.htm"|S1476|en:"NavSource Online: SP-465 Blue Bird"|S813|+2026-12-28T00:00:00Z/11
-Q7867753|P879|"AMC-23"|S854|"https://www.navsource.net/archives/11/03023.htm"|S1476|en:"NavSource Online: AMc-23 Blue Jay"|S813|+2026-12-27T00:00:00Z/11
 Q7867753|P879|"AMc-23"|S854|"https://www.navsource.net/archives/11/03023.htm"|S1476|en:"NavSource Online: AMc-23 Blue Jay"|S813|+2026-12-27T00:00:00Z/11
 Q7867757|P879|"ID-2432"|S854|"https://www.navsource.net/archives/12/172432.htm"|S1476|en:"NavSource Online: ID-2432 Blue Ridge"|S813|+2026-12-28T00:00:00Z/11
 Q7867782|P879|"SP-540"|S854|"https://www.navsource.net/archives/12/170540.htm"|S1476|en:"NavSource Online: SP-540 Bonita"|S813|+2026-12-28T00:00:00Z/11
 Q7867929|P879|"AM-425"|S854|"https://www.navsource.net/archives/11/02425.htm"|S1476|en:"NavSource Online: AM / MSO-425 Bulwark"|S813|+2026-12-27T00:00:00Z/11
 Q7867929|P879|"MSO-425"|S854|"https://www.navsource.net/archives/11/02425.htm"|S1476|en:"NavSource Online: AM / MSO-425 Bulwark"|S813|+2026-12-27T00:00:00Z/11
-Q7867934|P879|"AMC-7"|S854|"https://www.navsource.net/archives/11/03007.htm"|S1476|en:"NavSource Online: AMc-7 Bunting"|S813|+2026-12-27T00:00:00Z/11
 Q7867934|P879|"AMc-7"|S854|"https://www.navsource.net/archives/11/03007.htm"|S1476|en:"NavSource Online: AMc-7 Bunting"|S813|+2026-12-27T00:00:00Z/11
 Q7867954|P879|"APA-68"|S854|"https://www.navsource.net/archives/10/03/03068.htm"|S1476|en:"NavSource Online: APA-68 Butte"|S813|+2026-12-27T00:00:00Z/11
 Q7868014|P879|"AP-65"|S854|"https://www.navsource.net/archives/10/03/03032.htm"|S1476|en:"NavSource Online: AP-65 Calvert"|S813|+2026-12-27T00:00:00Z/11
@@ -892,7 +827,6 @@ Q7868052|P879|"AS-9"|S854|"https://www.navsource.net/archives/09/36/3609.htm"|S1
 Q7868088|P879|"IX-152"|S854|"https://www.navsource.net/archives/09/46/46152.htm"|S1476|en:"NavSource Online: IX-152 Carmita"|S813|+2026-12-28T00:00:00Z/11
 Q7868184|P879|"SP-1189"|S854|"https://www.navsource.net/archives/12/171189.htm"|S1476|en:"NavSource Online: SP-1189 Cero"|S813|+2026-12-28T00:00:00Z/11
 Q7868209|P879|"SP-663"|S854|"https://www.navsource.net/archives/12/170663.htm"|S1476|en:"NavSource Online: SP-663 Chanticleer"|S813|+2026-12-28T00:00:00Z/11
-Q7868260|P879|"AMC-16"|S854|"https://www.navsource.net/archives/11/03016.htm"|S1476|en:"NavSource Online: AMc-16 Chatterer"|S813|+2026-12-27T00:00:00Z/11
 Q7868260|P879|"AMc-16"|S854|"https://www.navsource.net/archives/11/03016.htm"|S1476|en:"NavSource Online: AMc-16 Chatterer"|S813|+2026-12-27T00:00:00Z/11
 Q7868263|P879|"AGS-11"|S854|"https://www.navsource.net/archives/11/19195.htm"|S1476|en:"NavSource Online: AGS-11 Chauvenet"|S813|+2026-12-27T00:00:00Z/11
 Q7868266|P879|"AOG-48"|S854|"https://www.navsource.net/archives/09/20/2048.htm"|S1476|en:"NavSource Online: AOG-48 Chehalis"|S813|+2026-12-28T00:00:00Z/11
@@ -900,43 +834,32 @@ Q7868332|P879|"PC-9"|S854|"https://www.navsource.net/archives/12/0309.htm"|S1476
 Q7868333|P879|"SP-644"|S854|"https://www.navsource.net/archives/12/170644.htm"|S1476|en:"NavSource Online: SP-644 Chinook"|S813|+2026-12-28T00:00:00Z/11
 Q7868337|P879|"SP-1049"|S854|"https://www.navsource.net/archives/12/171049.htm"|S1476|en:"NavSource Online: SP-1049 Chipper"|S813|+2026-12-28T00:00:00Z/11
 Q7868339|P879|"SP-256"|S854|"https://www.navsource.net/archives/12/170256.htm"|S1476|en:"NavSource Online: SP-256 Chipper"|S813|+2026-12-28T00:00:00Z/11
-Q7868421|P879|"AMC-8"|S854|"https://www.navsource.net/archives/11/03008.htm"|S1476|en:"NavSource Online: AMc-8 Cockatoo"|S813|+2026-12-27T00:00:00Z/11
 Q7868421|P879|"AMc-8"|S854|"https://www.navsource.net/archives/11/03008.htm"|S1476|en:"NavSource Online: AMc-8 Cockatoo"|S813|+2026-12-27T00:00:00Z/11
-Q7868468|P879|"AMC-69"|S854|"https://www.navsource.net/archives/11/03069.htm"|S1476|en:"NavSource Online: AMc-69 Combat"|S813|+2026-12-27T00:00:00Z/11
 Q7868468|P879|"AMc-69"|S854|"https://www.navsource.net/archives/11/03069.htm"|S1476|en:"NavSource Online: AMc-69 Combat"|S813|+2026-12-27T00:00:00Z/11
 Q7868470|P879|"SP-344"|S854|"https://www.navsource.net/archives/12/170344.htm"|S1476|en:"NavSource Online: SP-344 Comber"|S813|+2026-12-28T00:00:00Z/11
 Q7868477|P879|"SP-772"|S854|"https://www.navsource.net/archives/12/170772.htm"|S1476|en:"NavSource Online: SP-772 Comet"|S813|+2026-12-28T00:00:00Z/11
 Q7868487|P879|"SP-1425"|S854|"https://www.navsource.net/archives/12/171425.htm"|S1476|en:"NavSource Online: SP-1425 Commodore"|S813|+2026-12-28T00:00:00Z/11
 Q7868505|P879|"SP-773"|S854|"https://www.navsource.net/archives/12/170773.htm"|S1476|en:"NavSource Online: SP-773 Concord"|S813|+2026-12-28T00:00:00Z/11
-Q7868508|P879|"AMC-14"|S854|"https://www.navsource.net/archives/11/03014.htm"|S1476|en:"NavSource Online: AMc-14 Condor"|S813|+2026-12-27T00:00:00Z/11
 Q7868508|P879|"AMc-14"|S854|"https://www.navsource.net/archives/11/03014.htm"|S1476|en:"NavSource Online: AMc-14 Condor"|S813|+2026-12-27T00:00:00Z/11
 Q7868523|P879|"ID-3698"|S854|"https://www.navsource.net/archives/12/173698.htm"|S1476|en:"NavSource Online: ID-3698 Congress"|S813|+2026-12-28T00:00:00Z/11
-Q7868535|P879|"AMC-71"|S854|"https://www.navsource.net/archives/11/03071.htm"|S1476|en:"NavSource Online: AMc-71 Conquest"|S813|+2026-12-27T00:00:00Z/11
 Q7868535|P879|"AMc-71"|S854|"https://www.navsource.net/archives/11/03071.htm"|S1476|en:"NavSource Online: AMc-71 Conquest"|S813|+2026-12-27T00:00:00Z/11
 Q7868554|P879|"APD-130"|S854|"https://www.navsource.net/archives/10/04/04130.htm"|S1476|en:"NavSource Online: APD-130 Cook"|S813|+2026-12-27T00:00:00Z/11
 Q7868570|P879|"AMS-122"|S854|"https://www.navsource.net/archives/11/05122.htm"|S1476|en:"NavSource Online: AMS / MSC-122 Cormorant"|S813|+2026-12-27T00:00:00Z/11
 Q7868570|P879|"MSC-122"|S854|"https://www.navsource.net/archives/11/05122.htm"|S1476|en:"NavSource Online: AMS / MSC-122 Cormorant"|S813|+2026-12-27T00:00:00Z/11
 Q7868594|P879|"SP-695"|S854|"https://www.navsource.net/archives/12/170695.htm"|S1476|en:"NavSource Online: SP-695 Cossack"|S813|+2026-12-28T00:00:00Z/11
-Q7868604|P879|"AMC-72"|S854|"https://www.navsource.net/archives/11/03072.htm"|S1476|en:"NavSource Online: AMc-72 Courier"|S813|+2026-12-27T00:00:00Z/11
 Q7868604|P879|"AMc-72"|S854|"https://www.navsource.net/archives/11/03072.htm"|S1476|en:"NavSource Online: AMc-72 Courier"|S813|+2026-12-27T00:00:00Z/11
-Q7868607|P879|"AMC-44"|S854|"https://www.navsource.net/archives/11/03044.htm"|S1476|en:"NavSource Online: AMc-44 Courlan"|S813|+2026-12-27T00:00:00Z/11
 Q7868607|P879|"AMc-44"|S854|"https://www.navsource.net/archives/11/03044.htm"|S1476|en:"NavSource Online: AMc-44 Courlan"|S813|+2026-12-27T00:00:00Z/11
-Q7868611|P879|"AMC-32"|S854|"https://www.navsource.net/archives/11/03032.htm"|S1476|en:"NavSource Online: AMc-32 Courser"|S813|+2026-12-27T00:00:00Z/11
 Q7868611|P879|"AMc-32"|S854|"https://www.navsource.net/archives/11/03032.htm"|S1476|en:"NavSource Online: AMc-32 Courser"|S813|+2026-12-27T00:00:00Z/11
 Q7868613|P879|"DE-1021"|S854|"https://www.navsource.net/archives/06/06021021.htm"|S1476|en:"NavSource Online: DE 1021 Courtney"|S813|+2026-12-28T00:00:00Z/11
 Q7868643|P879|"APA-148"|S854|"https://www.navsource.net/archives/10/03/03148.htm"|S1476|en:"NavSource Online: APA-148 Crockett"|S813|+2026-12-27T00:00:00Z/11
 Q7868649|P879|"DE-1014"|S854|"https://www.navsource.net/archives/06/06021014.htm"|S1476|en:"NavSource Online: DE 1014 Cromwell"|S813|+2026-12-28T00:00:00Z/11
-Q7868657|P879|"AMC-9"|S854|"https://www.navsource.net/archives/11/03009.htm"|S1476|en:"NavSource Online: AMc-9 Crossbill"|S813|+2026-12-27T00:00:00Z/11
 Q7868657|P879|"AMc-9"|S854|"https://www.navsource.net/archives/11/03009.htm"|S1476|en:"NavSource Online: AMc-9 Crossbill"|S813|+2026-12-27T00:00:00Z/11
-Q7868659|P879|"AMC-20"|S854|"https://www.navsource.net/archives/11/03020.htm"|S1476|en:"NavSource Online: AMc-20 Crow"|S813|+2026-12-27T00:00:00Z/11
 Q7868659|P879|"AMc-20"|S854|"https://www.navsource.net/archives/11/03020.htm"|S1476|en:"NavSource Online: AMc-20 Crow"|S813|+2026-12-27T00:00:00Z/11
 Q7868751|P879|"SP-1002"|S854|"https://www.navsource.net/archives/12/171002.htm"|S1476|en:"NavSource Online: SP-1002 Dauntless"|S813|+2026-12-28T00:00:00Z/11
 Q7868765|P879|"SP-26"|S854|"https://www.navsource.net/archives/12/170026.htm"|S1476|en:"NavSource Online: SP-26 Dawn"|S813|+2026-12-28T00:00:00Z/11
-Q7868797|P879|"AMC-73"|S854|"https://www.navsource.net/archives/11/03073.htm"|S1476|en:"NavSource Online: AMc-73 Defiance"|S813|+2026-12-27T00:00:00Z/11
 Q7868797|P879|"AMc-73"|S854|"https://www.navsource.net/archives/11/03073.htm"|S1476|en:"NavSource Online: AMc-73 Defiance"|S813|+2026-12-27T00:00:00Z/11
 Q7868800|P879|"PG-95"|S854|"https://www.navsource.net/archives/12/11095.htm"|S1476|en:"NavSource Online: PG-95 Defiance"|S813|+2026-12-27T00:00:00Z/11
 Q7868837|P879|"ADG-10"|S854|"https://www.navsource.net/archives/12/02883.htm"|S1476|en:"NavSource Online: ADG-10 Deperm"|S813|+2026-12-28T00:00:00Z/11
-Q7868850|P879|"AMC-75"|S854|"https://www.navsource.net/archives/11/03075.htm"|S1476|en:"NavSource Online: AMc-75 Detector"|S813|+2026-12-27T00:00:00Z/11
 Q7868850|P879|"AMc-75"|S854|"https://www.navsource.net/archives/11/03075.htm"|S1476|en:"NavSource Online: AMc-75 Detector"|S813|+2026-12-27T00:00:00Z/11
 Q7868857|P879|"LCS-7"|S854|"https://www.navsource.net/archives/15/1507.htm"|S1476|en:"NavSource Online: LCS 7 Detroit"|S813|+2026-12-28T00:00:00Z/11
 Q7868904|P879|"SP-874"|S854|"https://www.navsource.net/archives/12/170874.htm"|S1476|en:"NavSource Online: SP-874 Dolphin"|S813|+2026-12-28T00:00:00Z/11
@@ -953,29 +876,23 @@ Q7869147|P879|"AM-434"|S854|"https://www.navsource.net/archives/11/02434.htm"|S1
 Q7869147|P879|"MSO-434"|S854|"https://www.navsource.net/archives/11/02434.htm"|S1476|en:"NavSource Online: AM / MSO-434 Embattle"|S813|+2026-12-27T00:00:00Z/11
 Q7869152|P879|"SP-177"|S854|"https://www.navsource.net/archives/12/170177.htm"|S1476|en:"NavSource Online: SP-177 Emerald"|S813|+2026-12-28T00:00:00Z/11
 Q7869156|P879|"SP-1223"|S854|"https://www.navsource.net/archives/12/171223.htm"|S1476|en:"NavSource Online: SP-1223 Emma"|S813|+2026-12-28T00:00:00Z/11
-Q7869166|P879|"AMC-77"|S854|"https://www.navsource.net/archives/11/03077.htm"|S1476|en:"NavSource Online: AMc-77 Endurance"|S813|+2026-12-27T00:00:00Z/11
 Q7869166|P879|"AMc-77"|S854|"https://www.navsource.net/archives/11/03077.htm"|S1476|en:"NavSource Online: AMc-77 Endurance"|S813|+2026-12-27T00:00:00Z/11
 Q7869192|P879|"SP-790"|S854|"https://www.navsource.net/archives/12/170790.htm"|S1476|en:"NavSource Online: SP-790 Enterprise"|S813|+2026-12-28T00:00:00Z/11
 Q7869208|P879|"PG-50"|S854|"https://www.navsource.net/archives/12/09050.htm"|S1476|en:"NavSource Online: PG-50 Erie"|S813|+2026-12-27T00:00:00Z/11
 Q7869218|P879|"IX-10"|S854|"https://www.navsource.net/archives/09/46/46010.htm"|S1476|en:"NavSource Online: IX-10 Essex"|S813|+2026-12-27T00:00:00Z/11
 Q7869269|P879|"DE-404"|S854|"https://www.navsource.net/archives/06/404.htm"|S1476|en:"NavSource Online: DE 404 Eversole"|S813|+2026-12-28T00:00:00Z/11
-Q7869284|P879|"AMC-79"|S854|"https://www.navsource.net/archives/11/03079.htm"|S1476|en:"NavSource Online: AMc-79 Exultant"|S813|+2026-12-27T00:00:00Z/11
 Q7869284|P879|"AMc-79"|S854|"https://www.navsource.net/archives/11/03079.htm"|S1476|en:"NavSource Online: AMc-79 Exultant"|S813|+2026-12-27T00:00:00Z/11
-Q7869337|P879|"AMC-80"|S854|"https://www.navsource.net/archives/11/03080.htm"|S1476|en:"NavSource Online: AMc-80 Fearless"|S813|+2026-12-27T00:00:00Z/11
 Q7869337|P879|"AMc-80"|S854|"https://www.navsource.net/archives/11/03080.htm"|S1476|en:"NavSource Online: AMc-80 Fearless"|S813|+2026-12-27T00:00:00Z/11
 Q7869339|P879|"SP-724"|S854|"https://www.navsource.net/archives/12/170724.htm"|S1476|en:"NavSource Online: SP-724 Fearless"|S813|+2026-12-28T00:00:00Z/11
-Q7869377|P879|"AMC-33"|S854|"https://www.navsource.net/archives/11/03033.htm"|S1476|en:"NavSource Online: AMc-33 Firecrest"|S813|+2026-12-27T00:00:00Z/11
 Q7869377|P879|"AMc-33"|S854|"https://www.navsource.net/archives/11/03033.htm"|S1476|en:"NavSource Online: AMc-33 Firecrest"|S813|+2026-12-27T00:00:00Z/11
 Q7869400|P879|"IX-180"|S854|"https://www.navsource.net/archives/11/03022.htm"|S1476|en:"NavSource Online: IX-180 Flamingo"|S813|+2026-12-27T00:00:00Z/11
 Q7869437|P879|"AM-445"|S854|"https://www.navsource.net/archives/11/02445.htm"|S1476|en:"NavSource Online: AM / MSO-445 Force"|S813|+2026-12-27T00:00:00Z/11
 Q7869437|P879|"MSO-445"|S854|"https://www.navsource.net/archives/11/02445.htm"|S1476|en:"NavSource Online: AM / MSO-445 Force"|S813|+2026-12-27T00:00:00Z/11
-Q7869462|P879|"AMC-81"|S854|"https://www.navsource.net/archives/14/4002.htm"|S1476|en:"NavSource Online: AMc-81 Fortitude"|S813|+2026-12-27T00:00:00Z/11
 Q7869462|P879|"AMc-81"|S854|"https://www.navsource.net/archives/14/4002.htm"|S1476|en:"NavSource Online: AMc-81 Fortitude"|S813|+2026-12-27T00:00:00Z/11
 Q7869469|P879|"TB-13"|S854|"https://www.navsource.net/archives/05/tb/050313.htm"|S1476|en:"NavSource Online: TB 13 FOX"|S813|+2026-12-27T00:00:00Z/11
 Q7869493|P879|"LST-1184"|S854|"https://www.navsource.net/archives/10/16/161184.htm"|S1476|en:"NavSource Online: LST-1184 Frederick"|S813|+2026-12-27T00:00:00Z/11
 Q7869508|P879|"AMS-191"|S854|"https://www.navsource.net/archives/11/05191.htm"|S1476|en:"NavSource Online: AMS / MSC-191 Frigate Bird"|S813|+2026-12-27T00:00:00Z/11
 Q7869508|P879|"MSC-191"|S854|"https://www.navsource.net/archives/11/05191.htm"|S1476|en:"NavSource Online: AMS / MSC-191 Frigate Bird"|S813|+2026-12-27T00:00:00Z/11
-Q7869510|P879|"AMC-27"|S854|"https://www.navsource.net/archives/11/03027.htm"|S1476|en:"NavSource Online: AMc-27 Frigate Bird"|S813|+2026-12-27T00:00:00Z/11
 Q7869510|P879|"AMc-27"|S854|"https://www.navsource.net/archives/11/03027.htm"|S1476|en:"NavSource Online: AMc-27 Frigate Bird"|S813|+2026-12-27T00:00:00Z/11
 Q7869513|P879|"SP-1336"|S854|"https://www.navsource.net/archives/12/171336.htm"|S1476|en:"NavSource Online: SP-1336 Frolic"|S813|+2026-12-28T00:00:00Z/11
 Q7869530|P879|"SP-247"|S854|"https://www.navsource.net/archives/12/170247.htm"|S1476|en:"NavSource Online: SP-247 Fulton"|S813|+2026-12-28T00:00:00Z/11
@@ -1002,9 +919,7 @@ Q7870169|P879|"SP-183"|S854|"https://www.navsource.net/archives/12/170183.htm"|S
 Q7870182|P879|"SP-947"|S854|"https://www.navsource.net/archives/12/170947.htm"|S1476|en:"NavSource Online: SP-947 High Ball"|S813|+2026-12-28T00:00:00Z/11
 Q7870214|P879|"DE-401"|S854|"https://www.navsource.net/archives/06/401.htm"|S1476|en:"NavSource Online: DE 401 Holder"|S813|+2026-12-28T00:00:00Z/11
 Q7870242|P879|"SP-3294"|S854|"https://www.navsource.net/archives/12/173294.htm"|S1476|en:"NavSource Online: SP-3294 Hopkins"|S813|+2026-12-28T00:00:00Z/11
-Q7870251|P879|"AMC-13"|S854|"https://www.navsource.net/archives/11/03013.htm"|S1476|en:"NavSource Online: AMc-13 Hornbill"|S813|+2026-12-27T00:00:00Z/11
 Q7870251|P879|"AMc-13"|S854|"https://www.navsource.net/archives/11/03013.htm"|S1476|en:"NavSource Online: AMc-13 Hornbill"|S813|+2026-12-27T00:00:00Z/11
-Q7870289|P879|"AMC-26"|S854|"https://www.navsource.net/archives/11/03026.htm"|S1476|en:"NavSource Online: AMc-26 Humming Bird"|S813|+2026-12-27T00:00:00Z/11
 Q7870289|P879|"AMc-26"|S854|"https://www.navsource.net/archives/11/03026.htm"|S1476|en:"NavSource Online: AMc-26 Humming Bird"|S813|+2026-12-27T00:00:00Z/11
 Q7870290|P879|"AMS-192"|S854|"https://www.navsource.net/archives/11/05192.htm"|S1476|en:"NavSource Online: AMS / MSC-192 Hummingbird"|S813|+2026-12-27T00:00:00Z/11
 Q7870290|P879|"MSC-192"|S854|"https://www.navsource.net/archives/11/05192.htm"|S1476|en:"NavSource Online: AMS / MSC-192 Hummingbird"|S813|+2026-12-27T00:00:00Z/11
@@ -1074,7 +989,6 @@ Q7871546|P879|"SP-1136"|S854|"https://www.navsource.net/archives/12/171136.htm"|
 Q7871722|P879|"AF-21"|S854|"https://www.navsource.net/archives/09/06/0621.htm"|S1476|en:"NavSource Online: AF-21 Merak"|S813|+2026-12-28T00:00:00Z/11
 Q7871798|P879|"SP-309"|S854|"https://www.navsource.net/archives/12/170309.htm"|S1476|en:"NavSource Online: SP-309 Mikawe"|S813|+2026-12-28T00:00:00Z/11
 Q7871815|P879|"LCS-5"|S854|"https://www.navsource.net/archives/15/1505.htm"|S1476|en:"NavSource Online: LCS 5 Milwaukee"|S813|+2026-12-28T00:00:00Z/11
-Q7871819|P879|"AMC-204"|S854|"https://www.navsource.net/archives/12/071465.htm"|S1476|en:"NavSource Online: AMc-204 Minah"|S813|+2026-12-27T00:00:00Z/11
 Q7871819|P879|"AMc-204"|S854|"https://www.navsource.net/archives/12/071465.htm"|S1476|en:"NavSource Online: AMc-204 Minah"|S813|+2026-12-27T00:00:00Z/11
 Q7871836|P879|"AM-371"|S854|"https://www.navsource.net/archives/11/02371.htm"|S1476|en:"NavSource Online: AM-371 Minivet"|S813|+2026-12-27T00:00:00Z/11
 Q7871864|P879|"SP-567"|S854|"https://www.navsource.net/archives/12/170567.htm"|S1476|en:"NavSource Online: SP-567 Mist"|S813|+2026-12-28T00:00:00Z/11
@@ -1102,7 +1016,6 @@ Q7872262|P879|"IX-33"|S854|"https://www.navsource.net/archives/09/46/46033.htm"|
 Q7872269|P879|"AGP-1"|S854|"https://www.navsource.net/archives/12/09052.htm"|S1476|en:"NavSource Online: AGP-1 Niagara"|S813|+2026-12-27T00:00:00Z/11
 Q7872271|P879|"SP-246"|S854|"https://www.navsource.net/archives/12/170246.htm"|S1476|en:"NavSource Online: SP-246 Niagara"|S813|+2026-12-28T00:00:00Z/11
 Q7872279|P879|"TB-29"|S854|"https://www.navsource.net/archives/05/tb/050329.htm"|S1476|en:"NavSource Online: TB 29 NICHOLSON"|S813|+2026-12-27T00:00:00Z/11
-Q7872285|P879|"AMC-18"|S854|"https://www.navsource.net/archives/11/03018.htm"|S1476|en:"NavSource Online: AMc-18 Nightingale"|S813|+2026-12-27T00:00:00Z/11
 Q7872285|P879|"AMc-18"|S854|"https://www.navsource.net/archives/11/03018.htm"|S1476|en:"NavSource Online: AMc-18 Nightingale"|S813|+2026-12-27T00:00:00Z/11
 Q7872286|P879|"IX-177"|S854|"https://www.navsource.net/archives/11/03149.htm"|S1476|en:"NavSource Online: IX-177 Nightingale"|S813|+2026-12-27T00:00:00Z/11
 Q7872287|P879|"SP-523"|S854|"https://www.navsource.net/archives/12/170523.htm"|S1476|en:"NavSource Online: SP-523 Nightingale"|S813|+2026-12-28T00:00:00Z/11
@@ -1110,7 +1023,6 @@ Q7872332|P879|"SP-670"|S854|"https://www.navsource.net/archives/12/170670.htm"|S
 Q7872337|P879|"AM-460"|S854|"https://www.navsource.net/archives/11/02460.htm"|S1476|en:"NavSource Online: AM / MSO-460 Notable"|S813|+2026-12-27T00:00:00Z/11
 Q7872337|P879|"MSO-460"|S854|"https://www.navsource.net/archives/11/02460.htm"|S1476|en:"NavSource Online: AM / MSO-460 Notable"|S813|+2026-12-27T00:00:00Z/11
 Q7872355|P879|"TB-30"|S854|"https://www.navsource.net/archives/05/tb/050330.htm"|S1476|en:"NavSource Online: TB 30 O'BRIEN"|S813|+2026-12-27T00:00:00Z/11
-Q7872382|P879|"AMC-91"|S854|"https://www.navsource.net/archives/11/03091.htm"|S1476|en:"NavSource Online: AMc-91 Observer"|S813|+2026-12-27T00:00:00Z/11
 Q7872382|P879|"AMc-91"|S854|"https://www.navsource.net/archives/11/03091.htm"|S1476|en:"NavSource Online: AMc-91 Observer"|S813|+2026-12-27T00:00:00Z/11
 Q7872384|P879|"AM-461"|S854|"https://www.navsource.net/archives/11/02461.htm"|S1476|en:"NavSource Online: AM / MSO-461 Observer"|S813|+2026-12-27T00:00:00Z/11
 Q7872384|P879|"MSO-461"|S854|"https://www.navsource.net/archives/11/02461.htm"|S1476|en:"NavSource Online: AM / MSO-461 Observer"|S813|+2026-12-27T00:00:00Z/11
@@ -1118,7 +1030,6 @@ Q7872442|P879|"SP-128"|S854|"https://www.navsource.net/archives/12/170128.htm"|S
 Q7872472|P879|"AVP-49"|S854|"https://www.navsource.net/archives/09/43/4349.htm"|S1476|en:"NavSource Online: AVP-49 Orca"|S813|+2026-12-28T00:00:00Z/11
 Q7872498|P879|"IX-157"|S854|"https://www.navsource.net/archives/09/46/46157.htm"|S1476|en:"NavSource Online: IX-157 Orvetta"|S813|+2026-12-28T00:00:00Z/11
 Q7872505|P879|"AT-47"|S854|"https://www.navsource.net/archives/09/47/47047.htm"|S1476|en:"NavSource Online: AT-47 Osceola"|S813|+2026-12-28T00:00:00Z/11
-Q7872523|P879|"AMC-51"|S854|"https://www.navsource.net/archives/11/03051.htm"|S1476|en:"NavSource Online: AMc-51 Ostrich"|S813|+2026-12-27T00:00:00Z/11
 Q7872523|P879|"AMc-51"|S854|"https://www.navsource.net/archives/11/03051.htm"|S1476|en:"NavSource Online: AMc-51 Ostrich"|S813|+2026-12-27T00:00:00Z/11
 Q7872570|P879|"PC-1129"|S854|"https://www.navsource.net/archives/12/011129.htm"|S1476|en:"NavSource Online: PC-1129"|S813|+2026-12-28T00:00:00Z/11
 Q7872581|P879|"PC-1217"|S854|"https://www.navsource.net/archives/12/011217.htm"|S1476|en:"NavSource Online: PC-1217"|S813|+2026-12-28T00:00:00Z/11
@@ -1130,7 +1041,6 @@ Q7872596|P879|"PC-815"|S854|"https://www.navsource.net/archives/12/010815.htm"|S
 Q7872600|P879|"PCS-1379"|S854|"https://www.navsource.net/archives/12/071379.htm"|S1476|en:"NavSource Online: PCS / PCSC-1379"|S813|+2026-12-28T00:00:00Z/11
 Q7872600|P879|"PCSC-1379"|S854|"https://www.navsource.net/archives/12/071379.htm"|S1476|en:"NavSource Online: PCS / PCSC-1379"|S813|+2026-12-28T00:00:00Z/11
 Q7872636|P879|"AGC-13"|S854|"https://www.navsource.net/archives/10/01/0113.htm"|S1476|en:"NavSource Online: AGC-13 Panamint"|S813|+2026-12-27T00:00:00Z/11
-Q7872663|P879|"AMC-34"|S854|"https://www.navsource.net/archives/11/03034.htm"|S1476|en:"NavSource Online: AMc-34 Parrakeet"|S813|+2026-12-27T00:00:00Z/11
 Q7872663|P879|"AMc-34"|S854|"https://www.navsource.net/archives/11/03034.htm"|S1476|en:"NavSource Online: AMc-34 Parrakeet"|S813|+2026-12-27T00:00:00Z/11
 Q7872672|P879|"LCI(L)-1001"|S854|"https://www.navsource.net/archives/10/15/151001.htm"|S1476|en:"NavSource Online: LCI(L)-1001"|S813|+2026-12-27T00:00:00Z/11
 Q7872673|P879|"AT-138"|S854|"https://www.navsource.net/archives/11/02016.htm"|S1476|en:"NavSource Online: AT-138 Partridge"|S813|+2026-12-27T00:00:00Z/11
@@ -1146,7 +1056,6 @@ Q7872786|P879|"ATA-188"|S854|"https://www.navsource.net/archives/09/38/38188.htm
 Q7872787|P879|"SP-982"|S854|"https://www.navsource.net/archives/12/170982.htm"|S1476|en:"NavSource Online: SP-982 Penobscot"|S813|+2026-12-28T00:00:00Z/11
 Q7872804|P879|"ID-2998"|S854|"https://www.navsource.net/archives/12/172998.htm"|S1476|en:"NavSource Online: ID-2998 Pequot"|S813|+2026-12-28T00:00:00Z/11
 Q7872831|P879|"DE-152"|S854|"https://www.navsource.net/archives/06/152.htm"|S1476|en:"NavSource Online: DE 152 Peterson"|S813|+2026-12-28T00:00:00Z/11
-Q7872852|P879|"AMC-57"|S854|"https://www.navsource.net/archives/11/03057.htm"|S1476|en:"NavSource Online: AMc-57 Phoebe"|S813|+2026-12-27T00:00:00Z/11
 Q7872852|P879|"AMc-57"|S854|"https://www.navsource.net/archives/11/03057.htm"|S1476|en:"NavSource Online: AMc-57 Phoebe"|S813|+2026-12-27T00:00:00Z/11
 Q7872861|P879|"SS-177"|S854|"https://www.navsource.net/archives/08/08177.htm"|S1476|en:"NavSource Online: SS-177 Pickerel"|S813|+2026-12-28T00:00:00Z/11
 Q7872871|P879|"AF-54"|S854|"https://www.navsource.net/archives/09/06/0654.htm"|S1476|en:"NavSource Online: AF-54 Pictor"|S813|+2026-12-28T00:00:00Z/11
@@ -1158,7 +1067,6 @@ Q7872919|P879|"AM-275"|S854|"https://www.navsource.net/archives/11/02275.htm"|S1
 Q7872920|P879|"SP-229"|S854|"https://www.navsource.net/archives/12/170229.htm"|S1476|en:"NavSource Online: SP-229 Pirate"|S813|+2026-12-28T00:00:00Z/11
 Q7872939|P879|"AO-24"|S854|"https://www.navsource.net/archives/09/19/19024.htm"|S1476|en:"NavSource Online: AO-24 Platte"|S813|+2026-12-27T00:00:00Z/11
 Q7872940|P879|"AM-277"|S854|"https://www.navsource.net/archives/11/02277.htm"|S1476|en:"NavSource Online: AM-277 Pledge"|S813|+2026-12-27T00:00:00Z/11
-Q7872948|P879|"AMC-94"|S854|"https://www.navsource.net/archives/11/03094.htm"|S1476|en:"NavSource Online: AMc-94 Pluck"|S813|+2026-12-27T00:00:00Z/11
 Q7872948|P879|"AMc-94"|S854|"https://www.navsource.net/archives/11/03094.htm"|S1476|en:"NavSource Online: AMc-94 Pluck"|S813|+2026-12-27T00:00:00Z/11
 Q7872961|P879|"PG-57"|S854|"https://www.navsource.net/archives/12/09057.htm"|S1476|en:"NavSource Online: PG-57 Plymouth"|S813|+2026-12-27T00:00:00Z/11
 Q7872972|P879|"SP-265"|S854|"https://www.navsource.net/archives/14/08043.htm"|S1476|en:"NavSource Online: SP-265 Pocomoke"|S813|+2026-12-28T00:00:00Z/11
@@ -1167,7 +1075,6 @@ Q7872993|P879|"AKS-2"|S854|"https://www.navsource.net/archives/09/16/1602.htm"|S
 Q7873013|P879|"AF-20"|S854|"https://www.navsource.net/archives/09/06/0620.htm"|S1476|en:"NavSource Online: AF-20 Pontiac"|S813|+2026-12-28T00:00:00Z/11
 Q7873023|P879|"IX-126"|S854|"https://www.navsource.net/archives/09/46/46126.htm"|S1476|en:"NavSource Online: IX-126 Porcupine"|S813|+2026-12-28T00:00:00Z/11
 Q7873027|P879|"SP-4"|S854|"https://www.navsource.net/archives/12/170004.htm"|S1476|en:"NavSource Online: SP-4 Porpoise"|S813|+2026-12-28T00:00:00Z/11
-Q7873087|P879|"AMC-97"|S854|"https://www.navsource.net/archives/11/03097.htm"|S1476|en:"NavSource Online: AMc-97 Prestige"|S813|+2026-12-27T00:00:00Z/11
 Q7873087|P879|"AMc-97"|S854|"https://www.navsource.net/archives/11/03097.htm"|S1476|en:"NavSource Online: AMc-97 Prestige"|S813|+2026-12-27T00:00:00Z/11
 Q7873088|P879|"AM-465"|S854|"https://www.navsource.net/archives/11/02465.htm"|S1476|en:"NavSource Online: AM / MSO-465 Prestige"|S813|+2026-12-27T00:00:00Z/11
 Q7873088|P879|"MSO-465"|S854|"https://www.navsource.net/archives/11/02465.htm"|S1476|en:"NavSource Online: AM / MSO-465 Prestige"|S813|+2026-12-27T00:00:00Z/11
@@ -1180,32 +1087,25 @@ Q7873175|P879|"AM-15"|S854|"https://www.navsource.net/archives/11/02015.htm"|S14
 Q7873191|P879|"AM-281"|S854|"https://www.navsource.net/archives/11/02281.htm"|S1476|en:"NavSource Online: AM-281 Quest"|S813|+2026-12-27T00:00:00Z/11
 Q7873192|P879|"SP-171"|S854|"https://www.navsource.net/archives/12/170171.htm"|S1476|en:"NavSource Online: SP-171 Quest"|S813|+2026-12-28T00:00:00Z/11
 Q7873245|P879|"SP-506"|S854|"https://www.navsource.net/archives/12/170506.htm"|S1476|en:"NavSource Online: SP-506 Raccoon"|S813|+2026-12-28T00:00:00Z/11
-Q7873252|P879|"AMC-99"|S854|"https://www.navsource.net/archives/11/03099.htm"|S1476|en:"NavSource Online: AMc-99 Radiant"|S813|+2026-12-27T00:00:00Z/11
 Q7873252|P879|"AMc-99"|S854|"https://www.navsource.net/archives/11/03099.htm"|S1476|en:"NavSource Online: AMc-99 Radiant"|S813|+2026-12-27T00:00:00Z/11
 Q7873285|P879|"SP-369"|S854|"https://www.navsource.net/archives/12/170369.htm"|S1476|en:"NavSource Online: SP-369 Ranger"|S813|+2026-12-28T00:00:00Z/11
 Q7873313|P879|"PGM-87"|S854|"https://www.navsource.net/archives/12/11087.htm"|S1476|en:"NavSource Online: PGM / PG-87 Ready"|S813|+2026-12-27T00:00:00Z/11
 Q7873313|P879|"PG-87"|S854|"https://www.navsource.net/archives/12/11087.htm"|S1476|en:"NavSource Online: PGM / PG-87 Ready"|S813|+2026-12-27T00:00:00Z/11
-Q7873314|P879|"AMC-96"|S854|"https://www.navsource.net/archives/11/03096.htm"|S1476|en:"NavSource Online: AMc-96 Reaper"|S813|+2026-12-27T00:00:00Z/11
 Q7873314|P879|"AMc-96"|S854|"https://www.navsource.net/archives/11/03096.htm"|S1476|en:"NavSource Online: AMc-96 Reaper"|S813|+2026-12-27T00:00:00Z/11
 Q7873333|P879|"ARS-4"|S854|"https://www.navsource.net/archives/11/02048.htm"|S1476|en:"NavSource Online: ARS-4 Redwing"|S813|+2026-12-27T00:00:00Z/11
-Q7873341|P879|"AMC-30"|S854|"https://www.navsource.net/archives/11/03030.htm"|S1476|en:"NavSource Online: AMc-30 Reedbird"|S813|+2026-12-27T00:00:00Z/11
 Q7873341|P879|"AMc-30"|S854|"https://www.navsource.net/archives/11/03030.htm"|S1476|en:"NavSource Online: AMc-30 Reedbird"|S813|+2026-12-27T00:00:00Z/11
 Q7873358|P879|"SP-384"|S854|"https://www.navsource.net/archives/12/170384.htm"|S1476|en:"NavSource Online: SP-384 Rehoboth"|S813|+2026-12-28T00:00:00Z/11
-Q7873372|P879|"AMC-100"|S854|"https://www.navsource.net/archives/11/03100.htm"|S1476|en:"NavSource Online: AMc-100 Reliable"|S813|+2026-12-27T00:00:00Z/11
 Q7873372|P879|"AMc-100"|S854|"https://www.navsource.net/archives/11/03100.htm"|S1476|en:"NavSource Online: AMc-100 Reliable"|S813|+2026-12-27T00:00:00Z/11
 Q7873382|P879|"ID-2170"|S854|"https://www.navsource.net/archives/12/172170.htm"|S1476|en:"NavSource Online: ID-2170 Relief"|S813|+2026-12-28T00:00:00Z/11
 Q7873411|P879|"SP-3003"|S854|"https://www.navsource.net/archives/12/173003.htm"|S1476|en:"NavSource Online: SP-3003 Resolute"|S813|+2026-12-28T00:00:00Z/11
 Q7873413|P879|"SP-3218"|S854|"https://www.navsource.net/archives/12/173218.htm"|S1476|en:"NavSource Online: SP-3218 Resolute"|S813|+2026-12-28T00:00:00Z/11
-Q7873430|P879|"AMC-58"|S854|"https://www.navsource.net/archives/11/03058.htm"|S1476|en:"NavSource Online: AMc-58 Rhea"|S813|+2026-12-27T00:00:00Z/11
 Q7873430|P879|"AMc-58"|S854|"https://www.navsource.net/archives/11/03058.htm"|S1476|en:"NavSource Online: AMc-58 Rhea"|S813|+2026-12-27T00:00:00Z/11
 Q7873463|P879|"AF-58"|S854|"https://www.navsource.net/archives/09/06/0658.htm"|S1476|en:"NavSource Online: AF-58 / T-AF-58 Rigel"|S813|+2026-12-28T00:00:00Z/11
 Q7873488|P879|"ID-1695"|S854|"https://www.navsource.net/archives/11/0699.htm"|S1476|en:"NavSource Online: ID-1695 Roanoke"|S813|+2026-12-27T00:00:00Z/11
-Q7873524|P879|"AMC-101"|S854|"https://www.navsource.net/archives/11/03101.htm"|S1476|en:"NavSource Online: AMc-101 Rocket"|S813|+2026-12-27T00:00:00Z/11
 Q7873524|P879|"AMc-101"|S854|"https://www.navsource.net/archives/11/03101.htm"|S1476|en:"NavSource Online: AMc-101 Rocket"|S813|+2026-12-27T00:00:00Z/11
 Q7873557|P879|"SP-90"|S854|"https://www.navsource.net/archives/12/170090.htm"|S1476|en:"NavSource Online: SP-90 Rondo"|S813|+2026-12-28T00:00:00Z/11
 Q7873567|P879|"SP-350"|S854|"https://www.navsource.net/archives/12/170350.htm"|S1476|en:"NavSource Online: SP-350 Roselle"|S813|+2026-12-28T00:00:00Z/11
 Q7873572|P879|"DD-405"|S854|"https://www.navsource.net/archives/05/405.htm"|S1476|en:"NavSource Online: DD 405 ROWAN"|S813|+2026-12-27T00:00:00Z/11
-Q7873587|P879|"AMC-59"|S854|"https://www.navsource.net/archives/11/03059.htm"|S1476|en:"NavSource Online: AMc-59 Ruff"|S813|+2026-12-27T00:00:00Z/11
 Q7873587|P879|"AMc-59"|S854|"https://www.navsource.net/archives/11/03059.htm"|S1476|en:"NavSource Online: AMc-59 Ruff"|S813|+2026-12-27T00:00:00Z/11
 Q7873593|P879|"SP-712"|S854|"https://www.navsource.net/archives/12/170712.htm"|S1476|en:"NavSource Online: SP-712 Rush"|S813|+2026-12-28T00:00:00Z/11
 Q7873598|P879|"DE-774"|S854|"https://www.navsource.net/archives/06/774.htm"|S1476|en:"NavSource Online: DE 774 Russell M. Cox"|S813|+2026-12-28T00:00:00Z/11
@@ -1264,14 +1164,12 @@ Q7874058|P879|"SP-551"|S854|"https://www.navsource.net/archives/12/170551.htm"|S
 Q7874071|P879|"SP-534"|S854|"https://www.navsource.net/archives/12/170534.htm"|S1476|en:"NavSource Online: SP-534 Shark"|S813|+2026-12-28T00:00:00Z/11
 Q7874175|P879|"AF-60"|S854|"https://www.navsource.net/archives/09/06/0660.htm"|S1476|en:"NavSource Online: AF-60 Sirius"|S813|+2026-12-28T00:00:00Z/11
 Q7874193|P879|"AM-115"|S854|"https://www.navsource.net/archives/11/02115.htm"|S1476|en:"NavSource Online: AM-115 Skill"|S813|+2026-12-27T00:00:00Z/11
-Q7874197|P879|"AMC-53"|S854|"https://www.navsource.net/archives/11/03053.htm"|S1476|en:"NavSource Online: AMc-53 Skimmer"|S813|+2026-12-27T00:00:00Z/11
 Q7874197|P879|"AMc-53"|S854|"https://www.navsource.net/archives/11/03053.htm"|S1476|en:"NavSource Online: AMc-53 Skimmer"|S813|+2026-12-27T00:00:00Z/11
 Q7874204|P879|"AM-63"|S854|"https://www.navsource.net/archives/11/02063.htm"|S1476|en:"NavSource Online: AM-63 Skylark"|S813|+2026-12-27T00:00:00Z/11
 Q7874217|P879|"SP-2714"|S854|"https://www.navsource.net/archives/12/172714.htm"|S1476|en:"NavSource Online: SP-2714 Snapper"|S813|+2026-12-28T00:00:00Z/11
 Q7874249|P879|"AT-12"|S854|"https://www.navsource.net/archives/09/64/64012.htm"|S1476|en:"NavSource Online: AT-12 Sonoma"|S813|+2026-12-28T00:00:00Z/11
 Q7874255|P879|"AO-93"|S854|"https://www.navsource.net/archives/09/19/19093.htm"|S1476|en:"NavSource Online: AO-93 / T-AO-93 Soubarissen"|S813|+2026-12-27T00:00:00Z/11
 Q7874273|P879|"SP-170"|S854|"https://www.navsource.net/archives/12/170170.htm"|S1476|en:"NavSource Online: SP-170 Sovereign"|S813|+2026-12-28T00:00:00Z/11
-Q7874282|P879|"AMC-31"|S854|"https://www.navsource.net/archives/11/03031.htm"|S1476|en:"NavSource Online: AMc-31 Sparrow"|S813|+2026-12-27T00:00:00Z/11
 Q7874282|P879|"AMc-31"|S854|"https://www.navsource.net/archives/11/03031.htm"|S1476|en:"NavSource Online: AMc-31 Sparrow"|S813|+2026-12-27T00:00:00Z/11
 Q7874311|P879|"ID-2491"|S854|"https://www.navsource.net/archives/12/172491.htm"|S1476|en:"NavSource Online: ID-2491 Spray"|S813|+2026-12-28T00:00:00Z/11
 Q7874320|P879|"DD-577"|S854|"https://www.navsource.net/archives/05/577.htm"|S1476|en:"NavSource Online: DD 577 SPROSTON"|S813|+2026-12-27T00:00:00Z/11
@@ -1309,12 +1207,9 @@ Q7874935|P879|"DD-591"|S854|"https://www.navsource.net/archives/05/591.htm"|S147
 Q7874961|P879|"SP-689"|S854|"https://www.navsource.net/archives/12/170689.htm"|S1476|en:"NavSource Online: SP-689 Uncas"|S813|+2026-12-28T00:00:00Z/11
 Q7875007|P879|"AM-472"|S854|"https://www.navsource.net/archives/11/02472.htm"|S1476|en:"NavSource Online: AM / MSO-472 Valor"|S813|+2026-12-27T00:00:00Z/11
 Q7875007|P879|"MSO-472"|S854|"https://www.navsource.net/archives/11/02472.htm"|S1476|en:"NavSource Online: AM / MSO-472 Valor"|S813|+2026-12-27T00:00:00Z/11
-Q7875009|P879|"AMC-108"|S854|"https://www.navsource.net/archives/11/03108.htm"|S1476|en:"NavSource Online: AMc-108 Valor"|S813|+2026-12-27T00:00:00Z/11
 Q7875009|P879|"AMc-108"|S854|"https://www.navsource.net/archives/11/03108.htm"|S1476|en:"NavSource Online: AMc-108 Valor"|S813|+2026-12-27T00:00:00Z/11
 Q7875037|P879|"SP-163"|S854|"https://www.navsource.net/archives/12/170163.htm"|S1476|en:"NavSource Online: SP-163 Vedette"|S813|+2026-12-28T00:00:00Z/11
-Q7875085|P879|"AMC-109"|S854|"https://www.navsource.net/archives/11/03109.htm"|S1476|en:"NavSource Online: AMc-109 Victor"|S813|+2026-12-27T00:00:00Z/11
 Q7875085|P879|"AMc-109"|S854|"https://www.navsource.net/archives/11/03109.htm"|S1476|en:"NavSource Online: AMc-109 Victor"|S813|+2026-12-27T00:00:00Z/11
-Q7875103|P879|"AMC-110"|S854|"https://www.navsource.net/archives/11/03110.htm"|S1476|en:"NavSource Online: AMc-110 Vigor"|S813|+2026-12-27T00:00:00Z/11
 Q7875103|P879|"AMc-110"|S854|"https://www.navsource.net/archives/11/03110.htm"|S1476|en:"NavSource Online: AMc-110 Vigor"|S813|+2026-12-27T00:00:00Z/11
 Q7875106|P879|"ARS-1"|S854|"https://www.navsource.net/archives/11/02032.htm"|S1476|en:"NavSource Online: ARS-1 Viking"|S813|+2026-12-27T00:00:00Z/11
 Q7875107|P879|"SP-3314"|S854|"https://www.navsource.net/archives/12/173314.htm"|S1476|en:"NavSource Online: SP-3314 Viking"|S813|+2026-12-28T00:00:00Z/11
@@ -1327,7 +1222,6 @@ Q7875262|P879|"SP-2440"|S854|"https://www.navsource.net/archives/12/172440.htm"|
 Q7875299|P879|"DD-383"|S854|"https://www.navsource.net/archives/05/383.htm"|S1476|en:"NavSource Online: DD 383 WARRINGTON"|S813|+2026-12-27T00:00:00Z/11
 Q7875338|P879|"ATA-174"|S854|"https://www.navsource.net/archives/09/38/38174.htm"|S1476|en:"NavSource Online: ATA-174 Wateree"|S813|+2026-12-28T00:00:00Z/11
 Q7875386|P879|"SP-1196"|S854|"https://www.navsource.net/archives/12/171196.htm"|S1476|en:"NavSource Online: SP-1196 Wego"|S813|+2026-12-28T00:00:00Z/11
-Q7875390|P879|"APD/LPR-135"|S854|"https://www.navsource.net/archives/10/04/04135.htm"|S1476|en:"NavSource Online: APD/LPR-135 Weiss"|S813|+2026-12-27T00:00:00Z/11
 Q7875390|P879|"LPR-135"|S854|"https://www.navsource.net/archives/10/04/04135.htm"|S1476|en:"NavSource Online: APD/LPR-135 Weiss"|S813|+2026-12-27T00:00:00Z/11
 Q7875508|P879|"SP-562"|S854|"https://www.navsource.net/archives/12/170562.htm"|S1476|en:"NavSource Online: SP-562 Wild Goose"|S813|+2026-12-28T00:00:00Z/11
 Q7875509|P879|"SP-891"|S854|"https://www.navsource.net/archives/12/170891.htm"|S1476|en:"NavSource Online: SP-891 Wild Goose II"|S813|+2026-12-28T00:00:00Z/11
