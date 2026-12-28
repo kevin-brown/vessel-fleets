@@ -420,9 +420,9 @@ Grouped by reason. Each ship is in the first group that fits. Only ships still i
 | Royal Navy names | 12 | 3 |
 | Built before 1900, with no leaving date on record | 221 | 248 |
 | Built 1900 to 1945, with no leaving date on record | 262 | 598 |
-| Built 1946 to 1991, with no leaving date on record | 73 | 29 |
+| Built 1946 to 1991, with no leaving date on record | 68 | 29 |
 
-Total still listed: **623**. Not listed: 236 current ships in the register, 37 others from 1992 on, and 413 with no date. Some of those are probably stale too.
+Total still listed: **618**. Not listed: 236 current ships in the register, 37 others from 1992 on, and 413 with no date. Five more ships with pending fixes are listed in their own section at the end. Some of those are probably stale too.
 
 ### 1. The register says it is gone (2)
 
@@ -1007,7 +1007,7 @@ Pending in: `next_danfs_quickstatements.txt` (36), `next_unmatched_more_quicksta
 - [USS Summit County](https://www.wikidata.org/wiki/Q7874453): 1945
 - [USS Sweetwater County](https://www.wikidata.org/wiki/Q108207913): 1945
 
-### 6. Built 1946 to 1991, with no leaving date on record (73)
+### 6. Built 1946 to 1991, with no leaving date on record (68)
 
 Weaker: not among the register's commissioned ships, and no leaving date found. The year is the earliest on record.
 
@@ -1017,7 +1017,6 @@ Pending in: `next_danfs_quickstatements.txt` (1), `next_unmatched_more_quickstat
 - [ST Beaujolais](https://www.wikidata.org/wiki/Q7394907): 1954
 - [USS X-1](https://www.wikidata.org/wiki/Q289152): 1954
 - [Sicherungsboot 27m](https://www.wikidata.org/wiki/Q108800475): 1956
-- [High-speed No. 11 special boat](https://www.wikidata.org/wiki/Q117168341): 1958
 - [SS Fredericksburg](https://www.wikidata.org/wiki/Q7393719): 1958
 - [SS Cape Jacob](https://www.wikidata.org/wiki/Q7393324): 1961
 - [SS Diamond State](https://www.wikidata.org/wiki/Q7393484): 1961
@@ -1027,12 +1026,10 @@ Pending in: `next_danfs_quickstatements.txt` (1), `next_unmatched_more_quickstat
 - [Asherah](https://www.wikidata.org/wiki/Q4804864): 1964
 - [DSV Alvin](https://www.wikidata.org/wiki/Q449016): 1964
 - [SS Beaver State](https://www.wikidata.org/wiki/Q7393229): 1964
-- [SS Grand Canyon State](https://www.wikidata.org/wiki/Q7393766): 1964
 - [USS Mascoutah](https://www.wikidata.org/wiki/Q7871585): 1964
 - [USS Menasha](https://www.wikidata.org/wiki/Q7871705): 1964
 - [SS Gem State](https://www.wikidata.org/wiki/Q7393736): 1965
 - [HNLMS Tijgerhaai](https://www.wikidata.org/wiki/Q5030451): 1966
-- [HNLMS Zwaardvis](https://www.wikidata.org/wiki/Q13728696): 1966
 - [Kennedy](https://www.wikidata.org/wiki/Q7671785): 1967
 - [SS Cornhusker State](https://www.wikidata.org/wiki/Q7393434): 1967
 - [SS Flickertail State](https://www.wikidata.org/wiki/Q7393703): 1967
@@ -1077,12 +1074,20 @@ Pending in: `next_danfs_quickstatements.txt` (1), `next_unmatched_more_quickstat
 - [MV Virginian](https://www.wikidata.org/wiki/Q6720175): 1983
 - [MV Capt. Steven L. Bennett](https://www.wikidata.org/wiki/Q6719355): 1984
 - [MV Maj. Bernard F. Fisher](https://www.wikidata.org/wiki/Q6719792): 1984
-- [HMAS Melbourne](https://www.wikidata.org/wiki/Q744351): 1985
 - [RV Pacific Escort I](https://www.wikidata.org/wiki/Q7278060): 1985
 - [USS Leyte Gulf](https://www.wikidata.org/wiki/Q495509): 1985
 - [Golden Bear](https://www.wikidata.org/wiki/Q2512671): 1986
 - [HMAS Newcastle](https://www.wikidata.org/wiki/Q644877): 1989
 - [MV American Tern](https://www.wikidata.org/wiki/Q11705386): 1989
 - [USS Cape Flattery](https://www.wikidata.org/wiki/Q139831920): 1989
-- [NOAAS Nancy Foster](https://www.wikidata.org/wiki/Q6954827): 1990
 - [USS Hurricane](https://www.wikidata.org/wiki/Q7870312): 1991
+
+## Ships with pending fixes
+
+Ships that were in the reason groups above but now have a line in an unrun file. Each has a fix for its operator or class, not just a leaving date. They are listed here, not in the groups.
+
+- [High-speed No. 11 special boat](https://www.wikidata.org/wiki/Q117168341): 1958. Class item, not a ship. Its US Navy statement stays. Its P31 "auxiliary vessel" is removed and "ship class" is added, cited to Japanese Wikipedia. Fix in `next_wrong_fleet_quickstatements.txt`.
+- [SS Grand Canyon State](https://www.wikidata.org/wiki/Q7393766): 1964. Operator changed to Military Sealift Command from 27 October 1987, and the US Navy statement removed. Official names "SS President Polk" and "SS Grand Canyon State" added, with launch and alias. Fix in `next_grand_canyon_state_quickstatements.txt`.
+- [HNLMS Zwaardvis](https://www.wikidata.org/wiki/Q13728696): 1966. Royal Netherlands Navy submarine, not a US Navy ship. The US Navy statement is removed. Fix in `next_wrong_fleet_quickstatements.txt`.
+- [HMAS Melbourne](https://www.wikidata.org/wiki/Q744351): 1985. Built for the Royal Australian Navy, never a US Navy ship. The US Navy statement is removed. Fix in `next_wrong_fleet_quickstatements.txt`.
+- [NOAAS Nancy Foster](https://www.wikidata.org/wiki/Q6954827): 1990. US Navy statement ends at the 2001 transfer, and a NOAA statement starts the same year. Fix in `next_nancy_foster_quickstatements.txt`.
