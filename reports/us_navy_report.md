@@ -420,9 +420,9 @@ Grouped by reason. Each ship is in the first group that fits. Only ships still i
 | Royal Navy names | 12 | 3 |
 | Built before 1900, with no leaving date on record | 221 | 248 |
 | Built 1900 to 1945, with no leaving date on record | 262 | 598 |
-| Built 1946 to 1991, with no leaving date on record | 21 | 48 |
+| Built 1946 to 1991, with no leaving date on record | 8 | 61 |
 
-Total still listed: **571**. Not listed: 236 current ships in the register, 37 others from 1992 on, and 413 with no date. Fifty-one more ships with pending fixes are listed in their own section at the end. Some of those are probably stale too.
+Total still listed: **558**. Not listed: 236 current ships in the register, 37 others from 1992 on, and 413 with no date. Sixty-four more ships with pending fixes are listed in their own section at the end. Some of those are probably stale too.
 
 ### 1. The register says it is gone (2)
 
@@ -1007,29 +1007,16 @@ Pending in: `next_danfs_quickstatements.txt` (36), `next_unmatched_more_quicksta
 - [USS Summit County](https://www.wikidata.org/wiki/Q7874453): 1945
 - [USS Sweetwater County](https://www.wikidata.org/wiki/Q108207913): 1945
 
-### 6. Built 1946 to 1991, with no leaving date on record (21)
+### 6. Built 1946 to 1991, with no leaving date on record (8)
 
 Weaker: not among the register's commissioned ships, and no leaving date found. The year is the earliest on record.
 
 Pending in: `next_danfs_quickstatements.txt` (1), `next_unmatched_more_quickstatements.txt` (8), `next_wikipedia_quickstatements.txt` (20)
 
-- [CCGS Labrador](https://www.wikidata.org/wiki/Q3334393): 1949
-- [ST Beaujolais](https://www.wikidata.org/wiki/Q7394907): 1954
 - [Sicherungsboot 27m](https://www.wikidata.org/wiki/Q108800475): 1956
-- [SS Fredericksburg](https://www.wikidata.org/wiki/Q7393719): 1958
-- [SS Cape Jacob](https://www.wikidata.org/wiki/Q7393324): 1961
-- [SS Diamond State](https://www.wikidata.org/wiki/Q7393484): 1961
-- [SS Manhattan](https://www.wikidata.org/wiki/Q492522): 1961
-- [SS Green Mountain State](https://www.wikidata.org/wiki/Q7393769): 1963
 - [Asherah](https://www.wikidata.org/wiki/Q4804864): 1964
 - [DSV Alvin](https://www.wikidata.org/wiki/Q449016): 1964
-- [SS Beaver State](https://www.wikidata.org/wiki/Q7393229): 1964
-- [HNLMS Tijgerhaai](https://www.wikidata.org/wiki/Q5030451): 1966
 - [Kennedy](https://www.wikidata.org/wiki/Q7671785): 1967
-- [SS Cornhusker State](https://www.wikidata.org/wiki/Q7393434): 1967
-- [SS Cape Gibson](https://www.wikidata.org/wiki/Q17063949): 1968
-- [SS Wilson](https://www.wikidata.org/wiki/Q7394560): 1968
-- [BAP Río Chira](https://www.wikidata.org/wiki/Q4834630): 1972
 - [GSF Explorer](https://www.wikidata.org/wiki/Q1564035): 1972
 - [Pisces V](https://www.wikidata.org/wiki/Q7198244): 1973
 - [Hughes Mining Barge](https://www.wikidata.org/wiki/Q1634687): 1974
@@ -1090,4 +1077,17 @@ Ships that were in the reason groups above but now have a line in an unrun file.
 - [SS Gopher State](https://www.wikidata.org/wiki/Q7393757): 1972. Wikipedia gives service with MSC from 12 October 1987. NavSource gives no date. The US Navy statement is replaced with an MSC statement from that date, with no end. Fix in `next_sourced_quickstatements.txt`.
 - [SS Curtiss](https://www.wikidata.org/wiki/Q7393448): 1968. NavSource and Wikipedia both give the rename to T-AVB-4 on 14 May 1986, and assignment to MSC's Sealift Program Office. The US Navy statement is replaced with an MSC statement from that date. Fix in `next_sourced_quickstatements.txt`.
 - [SS Wright](https://www.wikidata.org/wiki/Q7394569): 1968. NavSource and Wikipedia both give the rename to T-AVB-3 on 14 May 1986, and assignment to MSC's Sealift Program Office. The US Navy statement is replaced with an MSC statement from that date. Fix in `next_sourced_quickstatements.txt`.
+- [SS Diamond State](https://www.wikidata.org/wiki/Q7393484): 1961. NavSource says it was in MSC's Ready Reserve Force from 22 February 1989, and withdrawn to the NDRF on 28 July 2006. The US Navy statement is replaced with an MSC statement for that period. Fix in `next_sourced_quickstatements.txt`.
+- [SS Green Mountain State](https://www.wikidata.org/wiki/Q7393769): 1963. NavSource gives MSC Ready Reserve Force service from 15 March 1992, and withdrawal to the NDRF on 28 July 2006. The US Navy statement is replaced with an MSC statement for that period. Fix in `next_sourced_quickstatements.txt`.
+- [SS Beaver State](https://www.wikidata.org/wiki/Q7393229): 1964. NavSource says it was in MSC's Ready Reserve Force, and withdrawn to the NDRF on 28 July 2006. The start is not reliable (NavSource gives 1997 for service, which looks like a typo), so the MSC start is unknown. The label is "SS Beaver State" but the article is "Pacific Tracker", which is the same ship renamed in 2009. Fix in `next_sourced_quickstatements.txt`.
+- [SS Cornhusker State](https://www.wikidata.org/wiki/Q7393434): 1969. NavSource says it was placed in service with MSC on 7 May 1984 and is still in reserve status. The US Navy statement is replaced with an MSC statement from that date, with no end. Fix in `next_sourced_quickstatements.txt`.
+- [SS Cape Jacob](https://www.wikidata.org/wiki/Q7393324): 1962. NavSource says it was a MARAD ship operated by States Steamship, and was renamed Cape Jacob and assigned to the Maritime Prepositioning Ship Squadron Three on 1 June 1993. The US Navy statement is replaced with an MSC statement from that date. Fix in `next_sourced_quickstatements.txt`.
+- [SS Cape Gibson](https://www.wikidata.org/wiki/Q17063949): 1968. NavSource says it was a MARAD ship in the Ready Reserve Fleet, assigned to MSC when activated, and reassigned to Texas A&M as a training ship on 19 October 2009. It arrived for recycling on 3 October 2020. The US Navy statement is replaced with an MSC statement with an unknown start and an end of October 2009, and a scrapping event is added for 2020. Fix in `next_sourced_quickstatements.txt`.
+- [CCGS Labrador](https://www.wikidata.org/wiki/Q3334393): 1949. The article and the item describe a Royal Canadian Navy ship. There is no US Navy service, so the US Navy statement is removed. Fix in `next_sourced_quickstatements.txt`.
+- [HNLMS Tijgerhaai](https://www.wikidata.org/wiki/Q5030451): 1966. The article describes a Dutch Navy ship, commissioned 1972. There is no US Navy service, so the US Navy statement is removed. Fix in `next_sourced_quickstatements.txt`.
+- [BAP Río Chira](https://www.wikidata.org/wiki/Q4834630): 1972. NavSource says it was built for Peru as PGM-111 and commissioned as BAP Rio Chira in 1972. There is no US Navy service, so the US Navy statement is removed. Fix in `next_sourced_quickstatements.txt`.
+- [SS Manhattan](https://www.wikidata.org/wiki/Q492522): 1961. The article describes an Esso tanker scrapped in China c.1987. No NavSource page matches, and there is no US Navy service, so the US Navy statement is removed. Fix in `next_sourced_quickstatements.txt`.
+- [ST Beaujolais](https://www.wikidata.org/wiki/Q7394907): 1954. The article describes a Tide Water tanker, later MARAD, sold for scrap in 2006. There is no US Navy service, so the US Navy statement is removed. Fix in `next_sourced_quickstatements.txt`.
+- [SS Wilson](https://www.wikidata.org/wiki/Q7394560): 1968. The article describes the Hong Kong Mail, a commercial ship for Sealift Inc., scrapped June 2008. There is no US Navy service, so the US Navy statement is removed. Fix in `next_sourced_quickstatements.txt`.
+- [SS Fredericksburg](https://www.wikidata.org/wiki/Q7393719): 1958. The article describes a commercial tanker, scrapped in 2004. NavSource's page with this name is a Civil War ironclad. There is no US Navy service, so the US Navy statement is removed. Fix in `next_sourced_quickstatements.txt`.
 - [NOAAS Nancy Foster](https://www.wikidata.org/wiki/Q6954827): 1990. US Navy statement ends at the 2001 transfer, and a NOAA statement starts the same year. Fix in `next_nancy_foster_quickstatements.txt`.
