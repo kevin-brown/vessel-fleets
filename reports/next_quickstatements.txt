@@ -212,3 +212,4 @@ Q131401916|P11085|"4133"|S854|"https://threedecks.org/index.php?display_type=sho
 Q131401306|P137|Q172771|P582|+1905-07-11T00:00:00Z/11|S854|"https://sites.rootsweb.com/~pbtyc/18-1900/L/02716.html"|S813|+2026-12-28T00:00:00Z/11
 Q131401306|P137|Q172771|P582|+1905-07-11T00:00:00Z/11|S854|"https://www.pdavis.nl/ShowShip.php?id=1691"|S813|+2026-12-28T00:00:00Z/11
 Q9001759|P137|Q172771|P582|+1901-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=HMY_Victoria_and_Albert_(1855)&oldid=1355819259"|S813|+2026-12-28T00:00:00Z/11
+Q130388160|P137|Q172771|P582|+1825-09-01T00:00:00Z/11|S854|"https://www.theroyalnavylosslist.co.uk/list"|S1476|en:"The Royal Navy Loss List"|S1810|"Chatham"|S813|+2026-12-27T00:00:00Z/11
