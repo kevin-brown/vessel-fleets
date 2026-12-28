@@ -17,7 +17,7 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 
 | Source | Ships | Items |
 |---|---|---|
-| CMA CGM ship pages | 87 | 177 |
+| CMA CGM ship pages | 82 | 162 |
 | IMO GISIS | 21 | 33 |
 | ABS | 1 | 5 |
 | Bureau Veritas | 1 | 1 |
@@ -26,11 +26,6 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 
 | Ship | IMO | Could fill | Link |
 |---|---|---|---|
-| CMA CGM Caimep | 9431757 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9431757/cma-cgm-caimep) |
-| CMA CGM Callao | 9395068 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9395068/cma-cgm-callao) |
-| CMA CGM Canarias | 9331191 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9331191/cma-cgm-canarias) |
-| CMA CGM Cebu | 9362736 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9362736/cma-cgm-cebu) |
-| CMA CGM Chiwan | 9224312 | deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9224312/cma-cgm-chiwan) |
 | CMA CGM Dakar | 9448827 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9448827/cma-cgm-dakar) |
 | CMA CGM Davao | 9347293 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9347293/cma-cgm-davao) |
 | CMA CGM Diamond | 9405033 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9405033/cma-cgm-diamond) |
