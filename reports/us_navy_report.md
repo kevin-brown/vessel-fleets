@@ -420,9 +420,9 @@ Grouped by reason. Each ship is in the first group that fits. Only ships still i
 | Royal Navy names | 12 | 3 |
 | Built before 1900, with no leaving date on record | 221 | 248 |
 | Built 1900 to 1945, with no leaving date on record | 262 | 598 |
-| Built 1946 to 1991, with no leaving date on record | 64 | 29 |
+| Built 1946 to 1991, with no leaving date on record | 62 | 29 |
 
-Total still listed: **614**. Not listed: 236 current ships in the register, 37 others from 1992 on, and 413 with no date. Nine more ships with pending fixes are listed in their own section at the end. Some of those are probably stale too.
+Total still listed: **612**. Not listed: 236 current ships in the register, 37 others from 1992 on, and 413 with no date. Eleven more ships with pending fixes are listed in their own section at the end. Some of those are probably stale too.
 
 ### 1. The register says it is gone (2)
 
@@ -1007,7 +1007,7 @@ Pending in: `next_danfs_quickstatements.txt` (36), `next_unmatched_more_quicksta
 - [USS Summit County](https://www.wikidata.org/wiki/Q7874453): 1945
 - [USS Sweetwater County](https://www.wikidata.org/wiki/Q108207913): 1945
 
-### 6. Built 1946 to 1991, with no leaving date on record (64)
+### 6. Built 1946 to 1991, with no leaving date on record (62)
 
 Weaker: not among the register's commissioned ships, and no leaving date found. The year is the earliest on record.
 
@@ -1062,7 +1062,6 @@ Pending in: `next_danfs_quickstatements.txt` (1), `next_unmatched_more_quickstat
 - [MV TSgt John A. Chapman](https://www.wikidata.org/wiki/Q2659868): 1977
 - [Shippingport](https://www.wikidata.org/wiki/Q7874109): 1977
 - [Dolores Chouest](https://www.wikidata.org/wiki/Q6719452): 1978
-- [Iran Ajr](https://www.wikidata.org/wiki/Q10323640): 1978
 - [MV Cape Kennedy](https://www.wikidata.org/wiki/Q11698191): 1978
 - [MV Cape Knox](https://www.wikidata.org/wiki/Q6719347): 1978
 - [ROCS Ma Kong](https://www.wikidata.org/wiki/Q7277332): 1978
@@ -1073,7 +1072,6 @@ Pending in: `next_danfs_quickstatements.txt` (1), `next_unmatched_more_quickstat
 - [MV Sea Isle City](https://www.wikidata.org/wiki/Q6720029): 1981
 - [MV Virginian](https://www.wikidata.org/wiki/Q6720175): 1983
 - [MV Capt. Steven L. Bennett](https://www.wikidata.org/wiki/Q6719355): 1984
-- [MV Maj. Bernard F. Fisher](https://www.wikidata.org/wiki/Q6719792): 1984
 - [USS Leyte Gulf](https://www.wikidata.org/wiki/Q495509): 1985
 - [USS Cape Flattery](https://www.wikidata.org/wiki/Q139831920): 1989
 - [USS Hurricane](https://www.wikidata.org/wiki/Q7870312): 1991
@@ -1090,4 +1088,6 @@ Ships that were in the reason groups above but now have a line in an unrun file.
 - [RV Pacific Escort I](https://www.wikidata.org/wiki/Q7278060): 1985. US Navy from 1985, struck at an unknown date and sold commercially. The Navy start and an unknown end are added. Fix in `next_pacific_escort_quickstatements.txt`.
 - [MV American Tern](https://www.wikidata.org/wiki/Q11705386): 1989. Chartered to the Military Sealift Command from 2002 and scrapped in 2010. The US Navy statement is replaced with an MSC statement from 2002 to 2010. Fix in `next_american_tern_quickstatements.txt`.
 - [TS Golden Bear](https://www.wikidata.org/wiki/Q2512671): 1986. Stricken from the Navy and transferred to the Maritime Administration on 1 October 1994. The US Navy statement ends then, and MARAD is added as owner from the same day. Fix in `next_golden_bear_quickstatements.txt`.
+- [Iran Ajr](https://www.wikidata.org/wiki/Q10323640): 1978. An Iranian navy landing craft, never a US Navy ship. The US Navy statement is replaced with an Imperial Iranian Navy statement from 1978 to the seizure and scuttling on 26 September 1987. Fix in `next_chartered_and_seized_quickstatements.txt`.
+- [MV Maj. Bernard F. Fisher](https://www.wikidata.org/wiki/Q6719792): 1984. A Military Sealift Command charter from October 1999, not a US Navy ship. The US Navy statement is replaced with an MSC statement from that date. Fix in `next_chartered_and_seized_quickstatements.txt`.
 - [NOAAS Nancy Foster](https://www.wikidata.org/wiki/Q6954827): 1990. US Navy statement ends at the 2001 transfer, and a NOAA statement starts the same year. Fix in `next_nancy_foster_quickstatements.txt`.
