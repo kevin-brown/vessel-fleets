@@ -2506,3 +2506,80 @@ Q143076105|P1448|en:"CMA CGM Indian"|S854|"https://absrecord.eagle.org/#/absreco
 Q104034827|P1448|en:"CMA CGM Amazon"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM AMAZON (IMO 9706308), class number 15291601"|S813|+2026-12-26T00:00:00Z/11
 Q143076037|P1448|en:"CMA CGM Ganges"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM GANGES (IMO 9718117), class number 15255475"|S813|+2026-12-26T00:00:00Z/11
 Q143076034|P1448|en:"CMA CGM Gulf Express"|S854|"https://absrecord.eagle.org/#/absrecord/details"|S1476|en:"ABS Record: CMA CGM GULF EXPRESS (IMO 9239874), class number 02269753"|S813|+2026-12-26T00:00:00Z/11
+Q84261682|P8047|Q30|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436070/apl-oceania"|S1476|en:"CMA CGM Group fleet: APL OCEANIA"|S813|+2026-12-28T00:00:00Z/11
+Q84261682|P176|Q8637936|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436070/apl-oceania"|S1476|en:"CMA CGM Group fleet: APL OCEANIA"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q84261682$1B487FAD-14BC-42FD-BD4D-FEC0D46442F1
+Q84261682|P2317|"KDAB"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436070/apl-oceania"|S1476|en:"CMA CGM Group fleet: APL OCEANIA"|S813|+2026-12-28T00:00:00Z/11
+Q84261682|P2052|20.6U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436070/apl-oceania"|S1476|en:"CMA CGM Group fleet: APL OCEANIA"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q84261682$6E7A74DB-9AC1-4887-ABE2-60C99DC975FC
+Q84261682|P4519|23689U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436070/apl-oceania"|S1476|en:"CMA CGM Group fleet: APL OCEANIA"|S813|+2026-12-28T00:00:00Z/11
+Q84261682|P2262|10.9U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436070/apl-oceania"|S1476|en:"CMA CGM Group fleet: APL OCEANIA"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q84261682$F7B157E6-AE1A-4831-890C-E1CB9646DE08
+Q84261682|P2043|176.91U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436070/apl-oceania"|S1476|en:"CMA CGM Group fleet: APL OCEANIA"|S813|+2026-12-28T00:00:00Z/11
+Q84261682|P2261|27.4U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436070/apl-oceania"|S1476|en:"CMA CGM Group fleet: APL OCEANIA"|S813|+2026-12-28T00:00:00Z/11
+Q84261682|P1093|18485|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436070/apl-oceania"|S1476|en:"CMA CGM Group fleet: APL OCEANIA"|S813|+2026-12-28T00:00:00Z/11
+Q84261682|P2790|10282|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436070/apl-oceania"|S1476|en:"CMA CGM Group fleet: APL OCEANIA"|S813|+2026-12-28T00:00:00Z/11
+Q84261682|P3437|Q187956|P2234|1732U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436070/apl-oceania"|S1476|en:"CMA CGM Group fleet: APL OCEANIA"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q84261682$4FA43B68-E3BF-4B04-B32F-5844BFE6EE3B
+Q84261682|P729|+2010-05-27T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436070/apl-oceania"|S1476|en:"CMA CGM Group fleet: APL OCEANIA"|S813|+2026-12-28T00:00:00Z/11
+Q84261682|P1448|en:"APL Oceania"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436070/apl-oceania"|S1476|en:"CMA CGM Group fleet: APL OCEANIA"|S813|+2026-12-28T00:00:00Z/11
+Q83649417|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9763722/cma-cgm-agatha"|S1476|en:"CMA CGM Group fleet: CMA CGM AGATHA"|S813|+2026-12-28T00:00:00Z/11
+Q83649417|P8047|Q145|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9763722/cma-cgm-agatha"|S1476|en:"CMA CGM Group fleet: CMA CGM AGATHA"|S813|+2026-12-28T00:00:00Z/11
+Q83649417|P176|Q489195|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9763722/cma-cgm-agatha"|S1476|en:"CMA CGM Group fleet: CMA CGM AGATHA"|S813|+2026-12-28T00:00:00Z/11
+Q83649417|P2317|"MRUD2"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9763722/cma-cgm-agatha"|S1476|en:"CMA CGM Group fleet: CMA CGM AGATHA"|S813|+2026-12-28T00:00:00Z/11
+Q83649417|P2052|18.5U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9763722/cma-cgm-agatha"|S1476|en:"CMA CGM Group fleet: CMA CGM AGATHA"|S813|+2026-12-28T00:00:00Z/11
+Q83649417|P4519|24413U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9763722/cma-cgm-agatha"|S1476|en:"CMA CGM Group fleet: CMA CGM AGATHA"|S813|+2026-12-28T00:00:00Z/11
+Q83649417|P2262|9.5U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9763722/cma-cgm-agatha"|S1476|en:"CMA CGM Group fleet: CMA CGM AGATHA"|S813|+2026-12-28T00:00:00Z/11
+Q83649417|P2043|177.5U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9763722/cma-cgm-agatha"|S1476|en:"CMA CGM Group fleet: CMA CGM AGATHA"|S813|+2026-12-28T00:00:00Z/11
+Q83649417|P2261|30.5U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9763722/cma-cgm-agatha"|S1476|en:"CMA CGM Group fleet: CMA CGM AGATHA"|S813|+2026-12-28T00:00:00Z/11
+Q83649417|P1093|25715|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9763722/cma-cgm-agatha"|S1476|en:"CMA CGM Group fleet: CMA CGM AGATHA"|S813|+2026-12-28T00:00:00Z/11
+Q83649417|P2790|7715|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9763722/cma-cgm-agatha"|S1476|en:"CMA CGM Group fleet: CMA CGM AGATHA"|S813|+2026-12-28T00:00:00Z/11
+Q83649417|P3437|Q187956|P2234|1926U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9763722/cma-cgm-agatha"|S1476|en:"CMA CGM Group fleet: CMA CGM AGATHA"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q83649417$B096DBAA-6888-4CB5-8BD9-65C90CA1D880
+Q83649417|P729|+2016-11-22T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9763722/cma-cgm-agatha"|S1476|en:"CMA CGM Group fleet: CMA CGM AGATHA"|S813|+2026-12-28T00:00:00Z/11
+Q83649417|P1448|en:"CMA CGM Agatha"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9763722/cma-cgm-agatha"|S1476|en:"CMA CGM Group fleet: CMA CGM AGATHA"|S813|+2026-12-28T00:00:00Z/11
+Q83648692|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9362322/cma-cgm-homere"|S1476|en:"CMA CGM Group fleet: CMA CGM HOMERE"|S813|+2026-12-28T00:00:00Z/11
+Q83648692|P8047|Q252|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9362322/cma-cgm-homere"|S1476|en:"CMA CGM Group fleet: CMA CGM HOMERE"|S813|+2026-12-28T00:00:00Z/11
+Q83648692|P176|Q483231|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9362322/cma-cgm-homere"|S1476|en:"CMA CGM Group fleet: CMA CGM HOMERE"|S813|+2026-12-28T00:00:00Z/11
+Q83648692|P2317|"YDDM2"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9362322/cma-cgm-homere"|S1476|en:"CMA CGM Group fleet: CMA CGM HOMERE"|S813|+2026-12-28T00:00:00Z/11
+Q83648692|P2052|19.8U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9362322/cma-cgm-homere"|S1476|en:"CMA CGM Group fleet: CMA CGM HOMERE"|S813|+2026-12-28T00:00:00Z/11
+Q83648692|P4519|21264U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9362322/cma-cgm-homere"|S1476|en:"CMA CGM Group fleet: CMA CGM HOMERE"|S813|+2026-12-28T00:00:00Z/11
+Q83648692|P2262|9.36U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9362322/cma-cgm-homere"|S1476|en:"CMA CGM Group fleet: CMA CGM HOMERE"|S813|+2026-12-28T00:00:00Z/11
+Q83648692|P2043|170.06U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9362322/cma-cgm-homere"|S1476|en:"CMA CGM Group fleet: CMA CGM HOMERE"|S813|+2026-12-28T00:00:00Z/11
+Q83648692|P2261|27.2U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9362322/cma-cgm-homere"|S1476|en:"CMA CGM Group fleet: CMA CGM HOMERE"|S813|+2026-12-28T00:00:00Z/11
+Q83648692|P1093|17594|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9362322/cma-cgm-homere"|S1476|en:"CMA CGM Group fleet: CMA CGM HOMERE"|S813|+2026-12-28T00:00:00Z/11
+Q83648692|P2790|7181|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9362322/cma-cgm-homere"|S1476|en:"CMA CGM Group fleet: CMA CGM HOMERE"|S813|+2026-12-28T00:00:00Z/11
+Q83648692|P3437|Q187956|P2234|1713U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9362322/cma-cgm-homere"|S1476|en:"CMA CGM Group fleet: CMA CGM HOMERE"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q83648692$04612AF5-8300-436F-8695-655E9501D903
+Q83648692|P729|+2007-04-23T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9362322/cma-cgm-homere"|S1476|en:"CMA CGM Group fleet: CMA CGM HOMERE"|S813|+2026-12-28T00:00:00Z/11
+Q83648692|P1448|en:"CMA CGM Homere"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9362322/cma-cgm-homere"|S1476|en:"CMA CGM Group fleet: CMA CGM HOMERE"|S813|+2026-12-28T00:00:00Z/11
+Q83571563|P137|Q143172355|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9172313/kuo-chang"|S1476|en:"CMA CGM Group fleet: KUO CHANG"|S813|+2026-12-28T00:00:00Z/11
+Q83571563|P8047|Q865|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9172313/kuo-chang"|S1476|en:"CMA CGM Group fleet: KUO CHANG"|S813|+2026-12-28T00:00:00Z/11
+Q83571563|P176|Q703928|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9172313/kuo-chang"|S1476|en:"CMA CGM Group fleet: KUO CHANG"|S813|+2026-12-28T00:00:00Z/11
+Q83571563|P2317|"BIBM"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9172313/kuo-chang"|S1476|en:"CMA CGM Group fleet: KUO CHANG"|S813|+2026-12-28T00:00:00Z/11
+Q83571563|P2052|18.2U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9172313/kuo-chang"|S1476|en:"CMA CGM Group fleet: KUO CHANG"|S813|+2026-12-28T00:00:00Z/11
+Q83571563|P4519|18583U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9172313/kuo-chang"|S1476|en:"CMA CGM Group fleet: KUO CHANG"|S813|+2026-12-28T00:00:00Z/11
+Q83571563|P2262|8.4U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9172313/kuo-chang"|S1476|en:"CMA CGM Group fleet: KUO CHANG"|S813|+2026-12-28T00:00:00Z/11
+Q83571563|P2043|168.77U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9172313/kuo-chang"|S1476|en:"CMA CGM Group fleet: KUO CHANG"|S813|+2026-12-28T00:00:00Z/11
+Q83571563|P2261|27.3U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9172313/kuo-chang"|S1476|en:"CMA CGM Group fleet: KUO CHANG"|S813|+2026-12-28T00:00:00Z/11
+Q83571563|P1093|15095|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9172313/kuo-chang"|S1476|en:"CMA CGM Group fleet: KUO CHANG"|S813|+2026-12-28T00:00:00Z/11
+Q83571563|P2790|6453|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9172313/kuo-chang"|S1476|en:"CMA CGM Group fleet: KUO CHANG"|S813|+2026-12-28T00:00:00Z/11
+Q83571563|P3437|Q187956|P2234|1295U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9172313/kuo-chang"|S1476|en:"CMA CGM Group fleet: KUO CHANG"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q83571563$FBAC4156-7A10-4E7E-AB09-50F759A3B230
+Q83571563|P729|+1999-01-21T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9172313/kuo-chang"|S1476|en:"CMA CGM Group fleet: KUO CHANG"|S813|+2026-12-28T00:00:00Z/11
+Q83571563|P1448|en:"Kuo Chang"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9172313/kuo-chang"|S1476|en:"CMA CGM Group fleet: KUO CHANG"|S813|+2026-12-28T00:00:00Z/11
+Q84264321|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9210074/dimitris-c"|S1476|en:"CMA CGM Group fleet: DIMITRIS C"|S813|+2026-12-28T00:00:00Z/11
+Q84264321|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9210074/dimitris-c"|S1476|en:"CMA CGM Group fleet: DIMITRIS C"|S813|+2026-12-28T00:00:00Z/11
+Q84264321|P176|Q489243|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9210074/dimitris-c"|S1476|en:"CMA CGM Group fleet: DIMITRIS C"|S813|+2026-12-28T00:00:00Z/11
+Q84264321|P2317|"9HA3500"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9210074/dimitris-c"|S1476|en:"CMA CGM Group fleet: DIMITRIS C"|S813|+2026-12-28T00:00:00Z/11
+Q84264321|P2052|22.5U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9210074/dimitris-c"|S1476|en:"CMA CGM Group fleet: DIMITRIS C"|S813|+2026-12-28T00:00:00Z/11
+Q84264321|P4519|39999U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9210074/dimitris-c"|S1476|en:"CMA CGM Group fleet: DIMITRIS C"|S813|+2026-12-28T00:00:00Z/11
+Q84264321|P2262|11.5U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9210074/dimitris-c"|S1476|en:"CMA CGM Group fleet: DIMITRIS C"|S813|+2026-12-28T00:00:00Z/11
+Q84264321|P2043|243.12U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9210074/dimitris-c"|S1476|en:"CMA CGM Group fleet: DIMITRIS C"|S813|+2026-12-28T00:00:00Z/11
+Q84264321|P2261|32.2U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9210074/dimitris-c"|S1476|en:"CMA CGM Group fleet: DIMITRIS C"|S813|+2026-12-28T00:00:00Z/11
+Q84264321|P1093|37113|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9210074/dimitris-c"|S1476|en:"CMA CGM Group fleet: DIMITRIS C"|S813|+2026-12-28T00:00:00Z/11
+Q84264321|P2790|18650|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9210074/dimitris-c"|S1476|en:"CMA CGM Group fleet: DIMITRIS C"|S813|+2026-12-28T00:00:00Z/11
+Q84264321|P3437|Q187956|P2234|3430U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9210074/dimitris-c"|S1476|en:"CMA CGM Group fleet: DIMITRIS C"|S813|+2026-12-28T00:00:00Z/11
+Q84264321|P1448|en:"Dimitris C"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9210074/dimitris-c"|S1476|en:"CMA CGM Group fleet: DIMITRIS C"|S813|+2026-12-28T00:00:00Z/11
+Q84261682|Lhi|"APL ओशिआनिया"
+Q84261682|Ahi|"सीबॉक्सर III"

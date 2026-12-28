@@ -17,7 +17,7 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 
 | Source | Ships | Items |
 |---|---|---|
-| CMA CGM ship pages | 116 | 282 |
+| CMA CGM ship pages | 111 | 268 |
 | IMO GISIS | 21 | 33 |
 | ABS | 1 | 5 |
 | Bureau Veritas | 1 | 1 |
@@ -26,14 +26,11 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 
 | Ship | IMO | Could fill | Link |
 |---|---|---|---|
-| APL Oceania | 9436070 | TEU, speed, net tonnage, beam | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436070/apl-oceania) |
-| CMA CGM Agatha | 9763722 | TEU, deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9763722/cma-cgm-agatha) |
 | CMA CGM Alexandria | 9306483 | TEU, deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9306483/cma-cgm-alexandria) |
 | CMA CGM Aliaga | 9323039 | TEU, deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9323039/cma-cgm-aliaga) |
 | CMA CGM Ambarli | 9436422 | TEU, deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436422/cma-cgm-ambarli) |
 | CMA CGM Cleveland | 9526502 | TEU, deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9526502/cma-cgm-cleveland) |
 | CMA CGM Congo | 9679892 | TEU, deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9679892/cma-cgm-congo) |
-| CMA CGM HOMERE | 9362322 | operator, TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9362322/cma-cgm-homere) |
 | CMA CGM Helium | 9996721 | TEU, deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996721/cma-cgm-helium) |
 | CMA CGM Iron | 9996678 | TEU, deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996678/cma-cgm-iron) |
 | CMA CGM Kribi | 9694543 | TEU, deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9694543/cma-cgm-kribi) |
@@ -135,9 +132,7 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | CMA CGM Puerto Antioquia | 9275050 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9275050/cma-cgm-puerto-antioquia) |
 | CMA CGM Rigoletto | 9299654 | net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9299654/cma-cgm-rigoletto) |
 | CMA CGM San Antonio | 9294173 | net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9294173/cma-cgm-san-antonio) |
-| DIMITRIS C | 9210074 | official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9210074/dimitris-c) |
 | KINGSTON TRADER | 9162679 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9162679/kingston-trader) |
-| KUO CHANG | 9172313 | official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9172313/kuo-chang) |
 | LODUR | 9219381 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9219381/lodur) |
 | LUCKY BLESSING | 9182021 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9182021/lucky-blessing) |
 | TB TAIYUAN | 9157648 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9157648/tb-taiyuan) |
@@ -243,7 +238,7 @@ Sources: the [CMA CGM fleet list](https://www.cmacgm-group.com/en/group/at-a-gla
 | [CMA CGM BEIRA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9302956/cma-cgm-beira) | [9302956](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9302956) | 2006 | – | Equasis name, Malta flag; operator is in the pending batch; EU MRV 2024: CMA CGM BEIRA, company CMA CGM SA, port Valletta |
 | [CMA CGM EAST](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9396622/cma-cgm-east) | [9396622](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9396622) | 2008 | – | Equasis name, Bahamas flag; operator is in the pending batch; EU MRV 2025: CMA CGM EAST, company CMA CGM SA, port Nassau |
 | [CMA CGM DON PASCUALE](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9318101/cma-cgm-don-pascuale) | [9318101](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9318101) | 2007 | – | Equasis name, Malta flag; operator is in the pending batch |
-| [CMA CGM HOMERE](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9362322/cma-cgm-homere) | [9362322](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9362322) | 2007 | – | Equasis name, Indonesia flag; item has no operator; EU MRV 2024: CMA CGM HOMERE, company CMA CGM INTERNATIONAL SHIPPING COMPANY PTE LTD, port Jakarta; USCG: CMA CGM HOMERE, Indonesia, certificate 2025-12-09 |
+| [CMA CGM HOMERE](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9362322/cma-cgm-homere) | [9362322](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9362322) | 2007 | – | Equasis name, Indonesia flag; operator is in the pending batch; EU MRV 2024: CMA CGM HOMERE, company CMA CGM INTERNATIONAL SHIPPING COMPANY PTE LTD, port Jakarta; USCG: CMA CGM HOMERE, Indonesia, certificate 2025-12-09 |
 | CMA CGM JASMIN | [7819371](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7819371) | 1980 | – | Equasis name, Liberia flag; item has no operator; CMA CGM page 404s |
 | [CMA CGM JANE](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9780665/cma-cgm-jane) | [9780665](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9780665) | 2017 | – | Equasis name, United Kingdom flag; operator is in the pending batch; EU MRV 2025: DELPHIS RIGA, company Anglo-Eastern (Germany) GmbH, port Hong Kong |
 | [CMA CGM MEKONG](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9718105/cma-cgm-mekong) | [9718105](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9718105) | 2015 | – | Equasis name, Malta flag; operator is in the pending batch; USCG: CMA CGM MEKONG, Malta, certificate 2025-11-28 |
@@ -298,11 +293,11 @@ Sources: the [CMA CGM fleet list](https://www.cmacgm-group.com/en/group/at-a-gla
 | [NIKOLAS](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9203526/nikolas) | [9203526](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9203526) | 2000 | 2,506 | On the fleet list; IACS: RINA; Wikidata [Q117022696](https://www.wikidata.org/wiki/Q117022696), no operator |
 | [LION](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208356/lion) | [9208356](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9208356) | 2000 | 1,716 | On the fleet list; IACS: DNV; Wikidata [Q83600781](https://www.wikidata.org/wiki/Q83600781), no operator; DNV: Malta, call sign 9HA3172 |
 | [WADI ALRAYAN](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208875/wadi-alrayan) | [9208875](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9208875) | 2000 | 3,013 | On the fleet list; IACS: Lloyd's Register; Wikidata [Q114987966](https://www.wikidata.org/wiki/Q114987966)operator is in the pending batch [VesselFinder record](https://www.vesselfinder.com/vessels/details/9208875): MMSI 622121427, call sign SSCC. |
-| [DIMITRIS C](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9210074/dimitris-c) | [9210074](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9210074) | 2001 | 3,430 | On the fleet list; IACS: DNV; Wikidata [Q84264321](https://www.wikidata.org/wiki/Q84264321), no operator; DNV: Malta, call sign 9HA3500 |
+| [DIMITRIS C](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9210074/dimitris-c) | [9210074](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9210074) | 2001 | 3,430 | On the fleet list; IACS: DNV; Wikidata [Q84264321](https://www.wikidata.org/wiki/Q84264321)operator is in the pending batch; DNV: Malta, call sign 9HA3500 |
 | [CACHALOT](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9212022/cachalot) | [9212022](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9212022) | 2000 | 1,216 | On the fleet list; IACS: DNV; Wikidata [Q84265892](https://www.wikidata.org/wiki/Q84265892), no operator; DNV: Marshall Islands, call sign V7AO8 |
 | [TONSBERG](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9216999/tonsberg) | [9216999](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9216999) | 2000 | 6,077 | On the fleet list; IACS: RINA; Wikidata [Q84054609](https://www.wikidata.org/wiki/Q84054609), operator Hapag-Lloyd |
 | [LODUR](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9219381/lodur) | [9219381](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9219381) | 2003 | 3,091 | On the fleet list; IACS: DNV; Wikidata [Q52350190](https://www.wikidata.org/wiki/Q52350190), no operator; DNV: Portugal (Madeira), call sign CQ2845 |
-| [KUO CHANG](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9172313/kuo-chang) | [9172313](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9172313) | 1998 | 1,295 | On the fleet list; IACS: BV; Wikidata [Q83571563](https://www.wikidata.org/wiki/Q83571563), no operator; BV: Taiwan, China |
+| [KUO CHANG](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9172313/kuo-chang) | [9172313](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9172313) | 1998 | 1,295 | On the fleet list; IACS: BV; Wikidata [Q83571563](https://www.wikidata.org/wiki/Q83571563)operator is in the pending batch; BV: Taiwan, China |
 | [FLORA DELMAS](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9239862/flora-delmas) | [9239862](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9239862) | 2002 | 1,641 | On the fleet list; IACS: BV; Wikidata [Q52351414](https://www.wikidata.org/wiki/Q52351414), no operator; BV: Portugal, call sign CQEZ |
 
 Another 44 ships on the list are due in 2027 or 2028 and have no item.
