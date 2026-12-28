@@ -420,9 +420,9 @@ Grouped by reason. Each ship is in the first group that fits. Only ships still i
 | Royal Navy names | 12 | 3 |
 | Built before 1900, with no leaving date on record | 221 | 248 |
 | Built 1900 to 1945, with no leaving date on record | 262 | 598 |
-| Built 1946 to 1991, with no leaving date on record | 48 | 29 |
+| Built 1946 to 1991, with no leaving date on record | 47 | 29 |
 
-Total still listed: **598**. Not listed: 236 current ships in the register, 37 others from 1992 on, and 413 with no date. Twenty-five more ships with pending fixes are listed in their own section at the end. Some of those are probably stale too.
+Total still listed: **597**. Not listed: 236 current ships in the register, 37 others from 1992 on, and 413 with no date. Twenty-six more ships with pending fixes are listed in their own section at the end. Some of those are probably stale too.
 
 ### 1. The register says it is gone (2)
 
@@ -1007,7 +1007,7 @@ Pending in: `next_danfs_quickstatements.txt` (36), `next_unmatched_more_quicksta
 - [USS Summit County](https://www.wikidata.org/wiki/Q7874453): 1945
 - [USS Sweetwater County](https://www.wikidata.org/wiki/Q108207913): 1945
 
-### 6. Built 1946 to 1991, with no leaving date on record (48)
+### 6. Built 1946 to 1991, with no leaving date on record (47)
 
 Weaker: not among the register's commissioned ships, and no leaving date found. The year is the earliest on record.
 
@@ -1058,7 +1058,6 @@ Pending in: `next_danfs_quickstatements.txt` (1), `next_unmatched_more_quickstat
 - [SS Bridgeton](https://www.wikidata.org/wiki/Q7393272): 1976
 - [MV Buffalo Soldier](https://www.wikidata.org/wiki/Q6719325): 1977
 - [MV Cape Ray](https://www.wikidata.org/wiki/Q15720576): 1977
-- [MV Cape Rise](https://www.wikidata.org/wiki/Q16954380): 1977
 - [Shippingport](https://www.wikidata.org/wiki/Q7874109): 1977
 - [USS Hurricane](https://www.wikidata.org/wiki/Q7870312): 1991
 
@@ -1091,4 +1090,5 @@ Ships that were in the reason groups above but now have a line in an unrun file.
 - [USS Leyte Gulf](https://www.wikidata.org/wiki/Q495509): 1985. Commissioned 26 September 1987 and decommissioned 20 September 2024, per the article revision. The US Navy statement is dated from commissioning to decommissioning, and the decommissioning event is added. Fix in `next_sourced_quickstatements.txt`.
 - [Dolores Chouest](https://www.wikidata.org/wiki/Q6719452): 1978. The article gives Military Sealift Command as operator, in service from 15 February 2007. The US Navy statement is replaced with an MSC statement from that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
 - [MV TSgt John A. Chapman](https://www.wikidata.org/wiki/Q2659868): 1977. Chartered to Military Sealift Command, with Sealift Incorporated as owner and operator under that charter. The article gives 8 April 2005 as the start, and the MSC end is not dated. The US Navy statement is replaced with an MSC statement from that date, with an unknown end, and the 2014 scrapping at Alang is added as an event. Fix in `next_sourced_quickstatements.txt`.
+- [MV Cape Rise](https://www.wikidata.org/wiki/Q16954380): 1977. The article gives the Maritime Administration as owner, and as purchaser on 9 August 1993. The MARAD owner statement is added from that date, citing the article by title. The US Navy operator statement is unchanged, because the article names no operator. Fix in `next_sourced_quickstatements.txt`.
 - [NOAAS Nancy Foster](https://www.wikidata.org/wiki/Q6954827): 1990. US Navy statement ends at the 2001 transfer, and a NOAA statement starts the same year. Fix in `next_nancy_foster_quickstatements.txt`.
