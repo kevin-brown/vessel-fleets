@@ -56,6 +56,7 @@ Their register and CMA CGM page have been read or cannot supply these (Lloyd's R
 | CMA CGM Estoril | [9964297](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9964297) | yard no., TEU |
 | CMA CGM Etosha | [9926219](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9926219) | yard no., home port |
 | CMA CGM Le Mans | [9994125](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9994125) | yard no., TEU |
+| CMA CGM Luxembourg | [1028061](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1028061) | yard no., home port |
 | CMA CGM Masai Mara | [9925825](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9925825) | yard no., home port |
 | CMA CGM Monza | [9953808](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9953808) | yard no., TEU |
 | CMA CGM Silverstone | [9953793](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9953793) | yard no., TEU |
