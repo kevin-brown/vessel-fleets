@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 18
+- **No end date:** 16
 - **A date but no source:** 2
 
 Current as of 28 December 2026. It assumes the lines in next_quickstatements.txt are run. The unknown-value lines in royal_navy_ends_unknown.txt cover the ships under No end date. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -8,7 +8,6 @@ Current as of 28 December 2026. It assumes the lines in next_quickstatements.txt
 ## Questions for you
 
 - **HMS Diana** ([Q5632136](https://www.wikidata.org/wiki/Q5632136)): The article calls her an East India Company steamer. Should she be on the Royal Navy list?
-- **HMS Melik** ([Q131303085](https://www.wikidata.org/wiki/Q131303085)): The Melik Society says she was ordered for the Egyptian Army. Should she be on the list?
 - **HMS Ranger (1840)** ([Q131401338](https://www.wikidata.org/wiki/Q131401338)): I found no Alert-class Ranger of 1840. Is this item a mistake or a duplicate?
 
 ## Pages to save
@@ -21,16 +20,12 @@ I cannot fetch these myself. Save any you can and upload them.
 ### Direct pages found by web search
 
 - [HMS Holland 6 (A1)](https://en.wikipedia.org/wiki/HMS_A1) ([item](https://www.wikidata.org/wiki/Q5632806)): saved article: lost in 1911
-- [HMS Melik](https://www.melik.org.uk/discover/nile-gunboats/gunboats/) ([item](https://www.wikidata.org/wiki/Q131303085)): search results: went to the Blue Nile Sailing Club in 1925 or 1926
-- [HMS Omega](https://www.adls.org.uk/omega) ([item](https://www.wikidata.org/wiki/Q129168735)): same vessel; the page says she was returned to her previous owner but gives no year
 - [HMS TB 37](https://www.navypedia.org/ships/uk/brit_dd_tb34.htm) ([item](https://www.wikidata.org/wiki/Q131295451)): class page; no disposal date seen
 
 ### Dreadnought Project (search links; there may be no page for a ship)
 
 - SS Huntsend: [search for Huntsend](https://www.dreadnoughtproject.org/tfs/index.php?search=Huntsend) ([item](https://www.wikidata.org/wiki/Q13431646))
 - HMS Helmuth: [search for Helmuth](https://www.dreadnoughtproject.org/tfs/index.php?search=Helmuth) ([item](https://www.wikidata.org/wiki/Q5632753))
-- HMS Omega: [search for Omega](https://www.dreadnoughtproject.org/tfs/index.php?search=Omega) ([item](https://www.wikidata.org/wiki/Q129168735))
-- HMS Melik: [search for Melik](https://www.dreadnoughtproject.org/tfs/index.php?search=Melik) ([item](https://www.wikidata.org/wiki/Q131303085))
 
 ### Three Decks (no link; search the site by name)
 
@@ -58,21 +53,19 @@ I cannot fetch these myself. Save any you can and upload them.
 | HMS Investigator | [Q5632884](https://www.wikidata.org/wiki/Q5632884) | 1823 survey vessel | [article](https://en.wikipedia.org/wiki/HMS_Investigator_%281823%29) |  |
 | HMS Ranger | [Q131401338](https://www.wikidata.org/wiki/Q131401338) | 1840 Alert-class brig-sloop |  |  |
 
-### 1860 to 1913 (4)
+### 1860 to 1913 (3)
 
 | Ship | Item | Description | Wikipedia | Three Decks |
 |---|---|---|---|---|
-| HMS Melik | [Q131303085](https://www.wikidata.org/wiki/Q131303085) | 1898 Woodcock-class river gunboat |  |  |
 | HMS Merlin | [Q131308252](https://www.wikidata.org/wiki/Q131308252) | 1899 naval trawler |  |  |
 | SS Huntsend | [Q13431646](https://www.wikidata.org/wiki/Q13431646) | 1907 passenger ship converted to troopship and hospital ship | [article](https://en.wikipedia.org/wiki/SS_Huntsend) |  |
 | HMS Helmuth | [Q5632753](https://www.wikidata.org/wiki/Q5632753) | 1910s picket boat | [article](https://en.wikipedia.org/wiki/HMS_Helmuth) |  |
 
-### 1914 to 1945 (2)
+### 1914 to 1945 (1)
 
 | Ship | Item | Description | Wikipedia | Three Decks |
 |---|---|---|---|---|
 | HMS Mimi and HMS Toutou | [Q550478](https://www.wikidata.org/wiki/Q550478) | 1915 motor launches | [article](https://en.wikipedia.org/wiki/HMS_Mimi_and_HMS_Toutou) |  |
-| HMS Omega | [Q129168735](https://www.wikidata.org/wiki/Q129168735) | 1917 ship |  |  |
 
 ### After 1945 (1)
 
