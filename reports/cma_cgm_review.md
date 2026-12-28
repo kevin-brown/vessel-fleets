@@ -17,7 +17,7 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 
 | Source | Ships | Items |
 |---|---|---|
-| CMA CGM ship pages | 133 | 326 |
+| CMA CGM ship pages | 132 | 325 |
 | IMO GISIS | 21 | 33 |
 | Bureau Veritas | 1 | 1 |
 
@@ -155,7 +155,6 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | WADI ALRAYAN | 9208875 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208875/wadi-alrayan) |
 | WANEN | 9155377 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9155377/wanen) |
 | XIN YONG CHANG 28 | 1140390 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1140390/xin-yong-chang-28) |
-| ZHONG KUAN OCEANGOING | 1156662 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1156662/zhong-kuan-oceangoing) |
 | ZHU CHENG 01 | 1152915 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1152915/zhu-cheng-01) |
 | ZHUO YUE YUAN YANG | 1121667 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1121667/zhuo-yue-yuan-yang) |
 
