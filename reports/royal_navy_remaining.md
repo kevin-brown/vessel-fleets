@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 135
+- **No end date:** 134
 - **A date but no source:** 2
 
 Current as of 27 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -20,11 +20,10 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 |---|---|---|---|
 | Golden Hind | [Q546198](https://www.wikidata.org/wiki/Q546198) | 1577 galleon, flagship of Francis Drake's circumnavigation | [article](https://en.wikipedia.org/wiki/Golden_Hind) |
 
-### 1700s (13)
+### 1700s (12)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
-| HMS Dolphin's Prize | [Q28232253](https://www.wikidata.org/wiki/Q28232253) | 1740s brig-sloop | [article](https://en.wikipedia.org/wiki/HMS_Dolphins_Prize) |
 | HMS Arundel | [Q131377562](https://www.wikidata.org/wiki/Q131377562) | 1746 sixth-rate frigate of the 1745 Establishment Group |  |
 | HMS Deal Castle | [Q131377522](https://www.wikidata.org/wiki/Q131377522) | 1746 sixth-rate frigate of the Modified 1741 Establishment Group |  |
 | HMS Roman Emperor | [Q131382096](https://www.wikidata.org/wiki/Q131382096) | 1757 sloop-of-war |  |
