@@ -8,11 +8,12 @@ Run and verified: every line is on Wikidata, with no doubled dates and no ended 
 
 ## Not yet run
 
-Both files are lint clean and have not been previewed against live items. Run each once.
+These files are lint clean and have not been previewed against live items. Run each once.
 
 | File | Lines | What |
 |---|---|---|
 | `next_quickstatements.txt` | 4,162 | Events (1,883), hull numbers (1,244), official names (40), builders (219), call signs (776) |
+| `next_departures_quickstatements.txt` | 59 | Ends the operator statement for ships the register or NavSource shows as gone |
 | `next_event_conflicts_quickstatements.txt` | 40 | Events that would sit beside a differently dated one on Wikidata. Check before running |
 
 ## NavSource
@@ -99,21 +100,21 @@ By name prefix: 1,794 USS, 180 USNS, 137 SS, 42 HMS, 19 MV, 7 USAT and 229 other
 
 ## Ships still listed that probably should not be
 
-1,729 of the 2,415 ships in the re-pulled `us_navy.csv`. Nothing here is a batch line: each still needs a source for a date. Each ship is in the first group that fits.
+1,722 of the 2,415 ships in the re-pulled `us_navy.csv`. Nothing here is a batch line: each still needs a source for a date. Each ship is in the first group that fits.
 
 | Group | Ships |
 |---|---|
-| The register says it is gone | 19 |
-| NavSource shows it leaving | 49 |
+| The register says it is gone | 14 |
+| NavSource shows it leaving | 47 |
 | Military Sealift Command names | 179 |
 | Royal Navy names | 42 |
 | From 1945 or earlier | 1,338 |
 | From 1946 to 1991 | 102 |
-| **Total** | **1,729** |
+| **Total** | **1,722** |
 
 Not listed: 236 current ships in the register, 37 others from 1992 on, and 413 with no date. Some of those are probably stale too.
 
-### The register says it is gone (19)
+### The register says it is gone (14)
 
 The online Naval Vessel Register lists the same name and hull number as stricken or disposed of.
 
@@ -122,22 +123,17 @@ The online Naval Vessel Register lists the same name and hull number as stricken
 - [SS Cape Mohican](https://www.wikidata.org/wiki/Q7393327): AKR 5065: [register](https://www.nvr.navy.mil/nvr/getHull.htm?shipId=129) says disposed
 - [SS Denebola](https://www.wikidata.org/wiki/Q7393474): AKR 289: [register](https://www.nvr.navy.mil/nvr/getHull.htm?shipId=2827) says disposed
 - [USS Eufaula](https://www.wikidata.org/wiki/Q7869240): YTB 800: [register](https://www.nvr.navy.mil/nvr/getHull.htm?shipId=1267) says disposed
-- [USS Harry L. Glucksman](https://www.wikidata.org/wiki/Q7870032): MSS 1: [register](https://www.nvr.navy.mil/nvr/getHull.htm?shipId=2517) says reclassed
 - [SS Keystone State](https://www.wikidata.org/wiki/Q7393924): ACS 1: [register](https://www.nvr.navy.mil/nvr/getHull.htm?shipId=1316) says disposed
 - [USS Kittaton](https://www.wikidata.org/wiki/Q7870822): YTM 406: [register](https://www.nvr.navy.mil/nvr/getHull.htm?shipId=1168) says disposed
-- [USS Manhattan](https://www.wikidata.org/wiki/Q11707208): YTB 779: [register](https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5439) says reclassed
 - [USS Mecosta](https://www.wikidata.org/wiki/Q7871681): YTM 392: [register](https://www.nvr.navy.mil/nvr/getHull.htm?shipId=3441) says disposed
-- [USS Neodesha](https://www.wikidata.org/wiki/Q7872185): YTB 815: [register](https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5194) says reclassed
 - [SS Regulus](https://www.wikidata.org/wiki/Q7394278): AKR 292: [register](https://www.nvr.navy.mil/nvr/getHull.htm?shipId=2702) says disposed
 - [USS Tensaw](https://www.wikidata.org/wiki/Q7874669): YTM 418: [register](https://www.nvr.navy.mil/nvr/getHull.htm?shipId=3227) says disposed
 - [Tonkawa](https://www.wikidata.org/wiki/Q7874814): YTB 786: [register](https://www.nvr.navy.mil/nvr/getHull.htm?shipId=1266) says disposed
 - [USS Tuscumbia](https://www.wikidata.org/wiki/Q7874923): YTB 762: [register](https://www.nvr.navy.mil/nvr/getHull.htm?shipId=1263) says disposed
 - [USS Wahpeton](https://www.wikidata.org/wiki/Q7875210): YTM 757: [register](https://www.nvr.navy.mil/nvr/getHull.htm?shipId=3018) says disposed
-- [USS Washtucna](https://www.wikidata.org/wiki/Q7875314): YTB 826: [register](https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5205) says reclassed
-- [USS Waxahachie](https://www.wikidata.org/wiki/Q7875363): YTB 814: [register](https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5193) says reclassed
 - [USS Yuma](https://www.wikidata.org/wiki/Q7875739): YTM 748: [register](https://www.nvr.navy.mil/nvr/getHull.htm?shipId=1133) says disposed
 
-### NavSource shows it leaving (49)
+### NavSource shows it leaving (47)
 
 The matched NavSource page has a line about the ship being struck, sold, transferred, returned or lost. It was not used in the batch, often for want of a full date or because the line is unclear.
 
@@ -152,14 +148,12 @@ The matched NavSource page has a line about the ship being struck, sold, transfe
 - [USS Dale](https://www.wikidata.org/wiki/Q7868719): [NavSource](https://www.navsource.net/archives/09/86/86018.htm): Final Disposition, sold in November 1921, fate unknown
 - [USS Delaware](https://www.wikidata.org/wiki/Q3547390): [NavSource](https://www.navsource.net/archives/09/86/86327.htm): Delaware returned to Baltimore, where she was sold early in June 1801
 - [USS Elizabeth](https://www.wikidata.org/wiki/Q7869110): [NavSource](https://www.navsource.net/archives/12/171092.htm): struck from the Navy list.
-- [Enterprise](https://www.wikidata.org/wiki/Q285801): [NavSource](https://www.navsource.net/archives/02/80.htm): its timeline table includes decommissioned and stricken
 - [USS Fox](https://www.wikidata.org/wiki/Q7869468): [NavSource](https://www.navsource.net/archives/09/86/86886.htm): Detached from duty, 1 June 1865, Fox was sold 28 June 1865
 - [USS Gannet](https://www.wikidata.org/wiki/Q11682148): [NavSource](https://www.navsource.net/archives/11/05290.htm): struck from the Naval Register
 - [USS George Washington](https://www.wikidata.org/wiki/Q2893092): [NavSource](https://www.navsource.net/archives/09/86/861036.htm): George Washington was sold in May 1802 by the Philadelphia Navy Agent, George Harrison
 - [USS Glance](https://www.wikidata.org/wiki/Q7869743): [NavSource](https://www.navsource.net/archives/09/86/861048.htm): She continued yard tug duties at Philadelphia until sold, 27 September 1883 at League Island, to Mr. W. H. Swi…
 - [USS Gudgeon](https://www.wikidata.org/wiki/Q6141575): [NavSource](https://www.navsource.net/archives/08/08211.htm): Final Disposition: Sunk as a result of aerial attack at 06:30 AM of 18 April 1944, from two 250 kilogram bombs…
 - [USS Humming Bird](https://www.wikidata.org/wiki/Q7870289): [NavSource](https://www.navsource.net/archives/11/03026.htm): Transferred to the Maritime Commission
-- [John F. Kennedy](https://www.wikidata.org/wiki/Q240666): [NavSource](https://www.navsource.net/archives/02/79.htm): its timeline table includes decommissioned and stricken
 - [USS LSM-86](https://www.wikidata.org/wiki/Q113553855): [NavSource](https://www.navsource.net/archives/10/14/14086.htm): Sold, 17 February 1948, to Clark Sales Co., Pittsburgh, PA.
 - [USNS Mission Los Angeles](https://www.wikidata.org/wiki/Q7866625): [NavSource](https://www.navsource.net/archives/09/19/19117.htm): Control transferred to the Military Sea Transportation Service (MSTS), 1 October 1949 and placed in service as…
 - [USS Nautilus](https://www.wikidata.org/wiki/Q7872154): [NavSource](https://www.navsource.net/archives/09/86/86525.htm): The Admiralty sold her for ?900 in August 1817. [1]A first-class share of the prize money, that of a captain,…
