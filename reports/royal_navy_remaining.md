@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 144
+- **No end date:** 141
 - **A date but no source:** 2
 
 Current as of 27 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -67,7 +67,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Liberty | [Q131401306](https://www.wikidata.org/wiki/Q131401306) | 1850 Racer-class brig-sloop |  |
 | HMY Victoria and Albert II | [Q9001759](https://www.wikidata.org/wiki/Q9001759) | 1855 royal yacht | [article](https://en.wikipedia.org/wiki/HMY_Victoria_and_Albert_%281855%29) |
 
-### 1860 to 1913 (42)
+### 1860 to 1913 (41)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -86,7 +86,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Merlin | [Q131308252](https://www.wikidata.org/wiki/Q131308252) | 1899 naval trawler |  |
 | RMS Kildonan Castle | [Q115805525](https://www.wikidata.org/wiki/Q115805525) | 1899 liner converted to armed merchant cruiser | [article](https://en.wikipedia.org/wiki/RMS_Kildonan_Castle) |
 | HMS Kinsha | [Q131303205](https://www.wikidata.org/wiki/Q131303205) | 1900 river gunboat |  |
-| HMS Teal | [Q131303184](https://www.wikidata.org/wiki/Q131303184) | 1901 Teal-class river gunboat |  |
 | SS Carrigan Head | [Q131304846](https://www.wikidata.org/wiki/Q131304846) | 1901 steamship converted to armed merchant cruiser |  |
 | HMS Atalanta | [Q131308286](https://www.wikidata.org/wiki/Q131308286) | 1903 steam yacht |  |
 | HMS Poonah | [Q103922786](https://www.wikidata.org/wiki/Q103922786) | 1903 minesweeper |  |
@@ -114,7 +113,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | SS Digby | [Q131303606](https://www.wikidata.org/wiki/Q131303606) | 1913 armed merchant cruiser |  |
 | SS Patuca | [Q131304771](https://www.wikidata.org/wiki/Q131304771) | 1913 reefer ship converted to armed merchant cruiser |  |
 
-### 1914 to 1945 (11)
+### 1914 to 1945 (9)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -124,11 +123,9 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | SS Coronado | [Q131304921](https://www.wikidata.org/wiki/Q131304921) | 1915 armed merchant cruiser |  |
 | HMS Omega | [Q129168735](https://www.wikidata.org/wiki/Q129168735) | 1917 ship |  |
 | HMS Tomahawk | [Q130580054](https://www.wikidata.org/wiki/Q130580054) | 1918 S-class destroyer |  |
-| HMS Tryphon | [Q11321757](https://www.wikidata.org/wiki/Q11321757) | 1918 S-class destroyer |  |
 | SS Cavendish | [Q131310157](https://www.wikidata.org/wiki/Q131310157) | 1918 merchanman converted to aircraft carrier |  |
 | LCT 527 | [Q103902821](https://www.wikidata.org/wiki/Q103902821) | 1942 Landing Craft tank (Rocket) converted to dump ammunition |  |
 | HMS LC(G)T 1 | [Q6484591](https://www.wikidata.org/wiki/Q6484591) | 1943 catamaran gun platform | [article](https://en.wikipedia.org/wiki/Landing_Craft_%28Gun%29_Tower) |
-| HMS Oudenarde | [Q18762953](https://www.wikidata.org/wiki/Q18762953) | 1945 Battle-class destroyer |  |
 
 ### After 1945 (1)
 
