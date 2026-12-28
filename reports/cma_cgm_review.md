@@ -19,6 +19,7 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 |---|---|---|
 | CMA CGM ship pages | 116 | 282 |
 | IMO GISIS | 21 | 33 |
+| ABS | 1 | 4 |
 | Bureau Veritas | 1 | 1 |
 
 ## CMA CGM ship pages
@@ -168,6 +169,12 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | CMA CGM Xiamen | 9400069 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9400069) |
 | CMA CGM Zingaro | 9926192 | delivery date (month) | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9926192) |
 
+## ABS
+
+| Ship | IMO | Could fill | Link |
+|---|---|---|---|
+| CMA CGM MEKONG | 9718105 | home port, yard no., keel date, build date | [record](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9718105) |
+
 ## Bureau Veritas
 
 | Ship | IMO | Could fill | Link |
@@ -232,7 +239,7 @@ Sources: the [CMA CGM fleet list](https://www.cmacgm-group.com/en/group/at-a-gla
 | [CMA CGM ALASKA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9469572/cma-cgm-alaska) | [9469572](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9469572) | 2011 | – | Equasis name, Malta flag; operator is in the pending batch; USCG: CMA CGM ALASKA, Malta, certificate 2026-05-25 |
 | [CMA CGM ANDALUCIA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9331206/cma-cgm-andalucia) | [9331206](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9331206) | 2007 | – | Equasis name, Portugal flag; operator is in the pending batch; EU MRV 2025: ANDALUCIA EXPRESS, company Bernhard Schulte Canarias S.A.U., port MADEIRA |
 | [CMA CGM AQABA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9334820/cma-cgm-aqaba) | [9334820](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9334820) | 2007 | – | Equasis name, Malta flag; operator is in the pending batch; EU MRV 2024: CMA CGM AQABA, company CMA CGM SA, port Valletta |
-| [CMA CGM AIDA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9450349/cma-cgm-aida) | [9450349](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9450349) | 2009 | – | Equasis name, Portugal flag; operator is in the pending batch; USCG: CMA CGM AIDA, Portugal, certificate 2026-07-02 |
+| [CMA CGM AIDA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9450349/cma-cgm-aida) | [9450349](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9450349) | 2009 | – | Equasis name, Portugal flag; operator is in the pending batch; USCG: CMA CGM AIDA, Portugal, certificate 2026-07-02; [ABS record](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9450349) read, added to the batch |
 | [CMA CGM BEIRA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9302956/cma-cgm-beira) | [9302956](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9302956) | 2006 | – | Equasis name, Malta flag; operator is in the pending batch; EU MRV 2024: CMA CGM BEIRA, company CMA CGM SA, port Valletta |
 | [CMA CGM EAST](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9396622/cma-cgm-east) | [9396622](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9396622) | 2008 | – | Equasis name, Bahamas flag; operator is in the pending batch; EU MRV 2025: CMA CGM EAST, company CMA CGM SA, port Nassau |
 | [CMA CGM DON PASCUALE](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9318101/cma-cgm-don-pascuale) | [9318101](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9318101) | 2007 | – | Equasis name, Malta flag; operator is in the pending batch |
