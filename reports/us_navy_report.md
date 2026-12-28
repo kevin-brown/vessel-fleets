@@ -420,9 +420,9 @@ Grouped by reason. Each ship is in the first group that fits. Only ships still i
 | Royal Navy names | 12 | 3 |
 | Built before 1900, with no leaving date on record | 221 | 248 |
 | Built 1900 to 1945, with no leaving date on record | 262 | 598 |
-| Built 1946 to 1991, with no leaving date on record | 50 | 29 |
+| Built 1946 to 1991, with no leaving date on record | 49 | 29 |
 
-Total still listed: **600**. Not listed: 236 current ships in the register, 37 others from 1992 on, and 413 with no date. Twenty-three more ships with pending fixes are listed in their own section at the end. Some of those are probably stale too.
+Total still listed: **599**. Not listed: 236 current ships in the register, 37 others from 1992 on, and 413 with no date. Twenty-four more ships with pending fixes are listed in their own section at the end. Some of those are probably stale too.
 
 ### 1. The register says it is gone (2)
 
@@ -1007,7 +1007,7 @@ Pending in: `next_danfs_quickstatements.txt` (36), `next_unmatched_more_quicksta
 - [USS Summit County](https://www.wikidata.org/wiki/Q7874453): 1945
 - [USS Sweetwater County](https://www.wikidata.org/wiki/Q108207913): 1945
 
-### 6. Built 1946 to 1991, with no leaving date on record (50)
+### 6. Built 1946 to 1991, with no leaving date on record (49)
 
 Weaker: not among the register's commissioned ships, and no leaving date found. The year is the earliest on record.
 
@@ -1061,7 +1061,6 @@ Pending in: `next_danfs_quickstatements.txt` (1), `next_unmatched_more_quickstat
 - [MV Cape Rise](https://www.wikidata.org/wiki/Q16954380): 1977
 - [MV TSgt John A. Chapman](https://www.wikidata.org/wiki/Q2659868): 1977
 - [Shippingport](https://www.wikidata.org/wiki/Q7874109): 1977
-- [Dolores Chouest](https://www.wikidata.org/wiki/Q6719452): 1978
 - [USS Hurricane](https://www.wikidata.org/wiki/Q7870312): 1991
 
 ## Ships with pending fixes
@@ -1091,4 +1090,5 @@ Ships that were in the reason groups above but now have a line in an unrun file.
 - [ROCS Su Ao](https://www.wikidata.org/wiki/Q7277336): 1978. Formerly USS Callaghan (DDG-994). Decommissioned from the US Navy on 31 March 1998 and sold to Taiwan on 30 May 2003. The US Navy statement ends on the decommissioning date and the Republic of China Navy statement starts on the sale date. Fix in `next_sourced_quickstatements.txt`.
 - [ROCS Tso Ying](https://www.wikidata.org/wiki/Q7277338): 1978. Formerly USS Kidd (DDG-993). Acquired by Taiwan on 30 May 2003 and commissioned on 3 November 2006. The US Navy statement ends on the acquisition date and the Republic of China Navy statement starts on commissioning. Fix in `next_sourced_quickstatements.txt`.
 - [USS Leyte Gulf](https://www.wikidata.org/wiki/Q495509): 1985. Commissioned 26 September 1987 and decommissioned 20 September 2024, per the article revision. The US Navy statement is dated from commissioning to decommissioning, and the decommissioning event is added. Fix in `next_sourced_quickstatements.txt`.
+- [Dolores Chouest](https://www.wikidata.org/wiki/Q6719452): 1978. The article gives Military Sealift Command as operator, in service from 15 February 2007. The US Navy statement is replaced with an MSC statement from that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
 - [NOAAS Nancy Foster](https://www.wikidata.org/wiki/Q6954827): 1990. US Navy statement ends at the 2001 transfer, and a NOAA statement starts the same year. Fix in `next_nancy_foster_quickstatements.txt`.
