@@ -631,3 +631,16 @@ Q85981109|P2261|32.25U11573|S854|"https://marine-offshore.bureauveritas.com/bv-f
 Q85981109|P2262|12.6U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM OSAKA (IMO 9400291), register number 43604X"|S813|+2026-12-28T00:00:00Z/11
 Q85981109|P176|Q489243|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM OSAKA (IMO 9400291), register number 43604X"|S813|+2026-12-28T00:00:00Z/11
 Q85981109|P1448|en:"CMA CGM Osaka"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM OSAKA (IMO 9400291), register number 43604X"|S813|+2026-12-28T00:00:00Z/11
+Q110471341|P8047|Q142|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM SORBONNE (IMO 9839210), register number 34641F"|S813|+2026-12-28T00:00:00Z/11
+Q110471341|P532|Q23482|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM SORBONNE (IMO 9839210), register number 34641F"|S813|+2026-12-28T00:00:00Z/11
+Q110471341|P2317|"FMPF"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM SORBONNE (IMO 9839210), register number 34641F"|S813|+2026-12-28T00:00:00Z/11
+Q110471341|P617|"H3037"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM SORBONNE (IMO 9839210), register number 34641F"|S813|+2026-12-28T00:00:00Z/11
+Q110471341|P1093|236583|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM SORBONNE (IMO 9839210), register number 34641F"|S813|+2026-12-28T00:00:00Z/11
+Q110471341|P2790|101823|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM SORBONNE (IMO 9839210), register number 34641F"|S813|+2026-12-28T00:00:00Z/11
+Q110471341|P4519|221191U191118|P1013|Q1332978|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM SORBONNE (IMO 9839210), register number 34641F"|S813|+2026-12-28T00:00:00Z/11
+Q110471341|P2043|399.9U11573|P1013|Q2358152|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM SORBONNE (IMO 9839210), register number 34641F"|S813|+2026-12-28T00:00:00Z/11
+Q110471341|P2261|61.3U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM SORBONNE (IMO 9839210), register number 34641F"|S813|+2026-12-28T00:00:00Z/11
+Q110471341|P2262|16U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM SORBONNE (IMO 9839210), register number 34641F"|S813|+2026-12-28T00:00:00Z/11
+Q110471341|P571|+2021-07-07T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM SORBONNE (IMO 9839210), register number 34641F"|S813|+2026-12-28T00:00:00Z/11
+Q110471341|P176|Q81472|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM SORBONNE (IMO 9839210), register number 34641F"|S813|+2026-12-28T00:00:00Z/11
+Q110471341|P1448|en:"CMA CGM Sorbonne"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM SORBONNE (IMO 9839210), register number 34641F"|S813|+2026-12-28T00:00:00Z/11
