@@ -57,3 +57,4 @@ Q4352397|P458|"4908456"|S854|"https://www.marinetraffic.org/navy-vessels/HMS-Ast
 -STATEMENT|Q5631230$7711B28C-16D3-4AFB-8C12-70E3B307E3E7
 Q5631230|P879|"S124"|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=HMS_Agamemnon_(S124)&oldid=1385081821"|S813|+2026-12-28T00:00:00Z/11
 Q1565648|P458|"4666199"|S854|"https://www.marinevesseltraffic.com/nato-navy-warships/type/Submarine"|S813|+2026-12-28T00:00:00Z/11
+Q548979|P458|"4666278"|S854|"https://www.marinevesseltraffic.com/nato-navy-warships/type/Submarine"|S813|+2026-12-28T00:00:00Z/11
