@@ -1,4 +1,3 @@
-+Q1094412|P793|Q14475832|P585|+1903-01-12T00:00:00Z/11|S854|"https://www.navsource.net/archives/01/11a.htm"|S1476|en:"NavSource Online: Missouri (BB-11)"|S813|+2026-12-28T00:00:00Z/11
 +Q11707679|P793|Q14475832|P585|+1918-02-19T00:00:00Z/11|S854|"https://www.navsource.net/archives/12/150006.htm"|S1476|en:"NavSource Online: SC-6"|S813|+2026-12-28T00:00:00Z/11
 +Q1701704|P793|Q14475832|P585|+1939-09-18T00:00:00Z/11|S854|"https://www.navsource.net/archives/04/050/04050.htm"|S1476|en:"NavSource Online: CL 50 HELENA"|S813|+2026-12-28T00:00:00Z/11
 +Q4358477|P793|Q7497952|P585|+1922-08-03T00:00:00Z/11|S854|"https://www.navsource.net/archives/05/089.htm"|S1476|en:"NavSource Online: DD 89 RINGGOLD"|S813|+2026-12-27T00:00:00Z/11
