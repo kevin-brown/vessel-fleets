@@ -15,22 +15,17 @@
 
 | Source | Ships | Items |
 |---|---|---|
-| CMA CGM ship pages | 32 | 64 |
+| CMA CGM ship pages | 27 | 27 |
 | IMO GISIS | 20 | 20 |
-| Bureau Veritas | 8 | 19 |
-| DNV | 7 | 12 |
-| ClassNK | 1 | 4 |
+| Bureau Veritas | 8 | 14 |
+| DNV | 7 | 10 |
 | RINA | 2 | 4 |
+| ClassNK | 1 | 3 |
 
 ## CMA CGM ship pages
 
 | Ship | IMO | Could fill | Link |
 |---|---|---|---|
-| CMA CGM Andromaque | 1021116 | deadweight, builder, speed, call sign, net tonnage, length, beam, draught | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1021116/cma-cgm-andromaque) |
-| CMA CGM Luxembourg | 1028061 | deadweight, builder, speed, call sign, net tonnage, length, beam, draught | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1028061/cma-cgm-luxembourg) |
-| CMA CGM Xenon | 1075985 | deadweight, builder, speed, call sign, net tonnage, length, beam, draught | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1075985/cma-cgm-xenon) |
-| Lotus | 9193525 | builder, speed, call sign, net tonnage, beam, draught, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9193525/lotus) |
-| APL Holland | 9218674 | deadweight, speed, net tonnage, beam, draught, official name | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9218674/apl-holland) |
 | APL Boston | 9597496 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597496/apl-boston) |
 | APL Columbus | 9597525 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597525/apl-columbus) |
 | APL New York | 9597484 | speed | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9597484/apl-new-york) |
@@ -88,9 +83,9 @@
 
 | Ship | IMO | Could fill | Link |
 |---|---|---|---|
-| CMA CGM Andromaque | 1021116 | yard no., home port, builder, beam, deadweight | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Luxembourg | 1028061 | yard no., home port, builder, beam, deadweight | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
+| CMA CGM Andromaque | 1021116 | yard no., home port, builder | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
 | CMA CGM Homere | 9362322 | yard no., home port | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
+| CMA CGM Luxembourg | 1028061 | yard no., home port | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
 | CMA CGM Perth | 9477787 | yard no., home port | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
 | CMA CGM Rimbaud | 9635640 | yard no., home port | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
 | CMA CGM East | 9396622 | home port | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
@@ -101,19 +96,13 @@
 
 | Ship | IMO | Could fill | Link |
 |---|---|---|---|
-| APL Holland | 9218674 | yard no., beam, deadweight | [search](https://vesselregister.dnv.com/vesselregister) |
 | CMA CGM Andalucia | 9331206 | yard no., home port | [search](https://vesselregister.dnv.com/vesselregister) |
 | CMA CGM Beira | 9302956 | yard no., home port | [search](https://vesselregister.dnv.com/vesselregister) |
 | CMA CGM Don Pascuale | 9318101 | yard no., home port | [search](https://vesselregister.dnv.com/vesselregister) |
+| APL Holland | 9218674 | yard no. | [search](https://vesselregister.dnv.com/vesselregister) |
 | CMA CGM Aqaba | 9334820 | home port | [search](https://vesselregister.dnv.com/vesselregister) |
 | CMA CGM Jane | 9780665 | home port | [search](https://vesselregister.dnv.com/vesselregister) |
 | CMA CGM West | 9396610 | home port | [search](https://vesselregister.dnv.com/vesselregister) |
-
-## ClassNK
-
-| Ship | IMO | Could fill | Link |
-|---|---|---|---|
-| Lotus | 9193525 | yard no., home port, builder, beam | [search](https://www.classnk.or.jp/register/regships/regships.aspx) |
 
 ## RINA
 
@@ -121,6 +110,12 @@
 |---|---|---|---|
 | CMA CGM America | 9295971 | yard no., home port | [search](https://www.leonardoinfo.com/) |
 | CMA CGM Sambhar | 9295969 | yard no., home port | [search](https://www.leonardoinfo.com/) |
+
+## ClassNK
+
+| Ship | IMO | Could fill | Link |
+|---|---|---|---|
+| Lotus | 9193525 | yard no., home port, builder | [search](https://www.classnk.or.jp/register/regships/regships.aspx) |
 
 ## Needs another source
 
