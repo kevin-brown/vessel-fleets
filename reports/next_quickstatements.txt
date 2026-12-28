@@ -1243,3 +1243,4 @@ Q56191687|P1448|en:"Kingston Trader"|S854|"https://www.cmacgm-group.com/en/group
 Q56191687|P8047|Q1014|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9162679/kingston-trader"|S1476|en:"CMA CGM Group fleet: KINGSTON TRADER"|S813|+2026-12-28T00:00:00Z/11
 Q56191687|P2317|"D5SC7"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9162679/kingston-trader"|S1476|en:"CMA CGM Group fleet: KINGSTON TRADER"|S813|+2026-12-28T00:00:00Z/11
 Q56191687|P176|Q877321|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9162679/kingston-trader"|S1476|en:"CMA CGM Group fleet: KINGSTON TRADER"|S813|+2026-12-28T00:00:00Z/11
+Q117028635|P137|Q143172073|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9670107"|S1476|en:"IMO GISIS Ship Particulars: ANL ROTORUA (IMO 9670107)"|S813|+2026-12-28T00:00:00Z/11

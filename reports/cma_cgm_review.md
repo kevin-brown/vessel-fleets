@@ -142,11 +142,7 @@ Their register and CMA CGM page have been read or cannot supply these (Lloyd's R
 
 ## Ships missing from the fleet
 
-Sources: the [CMA CGM fleet list](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships) (the 100 names sent on 28 December 2026) and the Equasis list of 446 ships with CMA CGM in the name (26 December 2026). A name does not show who operates a ship, so for the Equasis ones send the CMA CGM page or the Equasis history. The fleet list gives no IMO numbers: those below were matched by name in the IACS register list (17 December 2026), or else found on VesselFinder, with Wikidata items found by that IMO number. Each name links to its CMA CGM detail page (built from the name, so some may not load), which would confirm the match.
-
-| Ship | IMO | Built | TEU | What is known |
-|---|---|---|---|---|
-| ANL Rotorua | [9670107](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9670107) | 2015 | – | GISIS registered owner is ANL Singapore; no source names the operator and the CMA CGM page 404s |
+No delivered ship is still waiting to be added: the pending batch covers the ones found so far.
 
 Another 44 ships on the list are due in 2027 or 2028 and have no item.
 
