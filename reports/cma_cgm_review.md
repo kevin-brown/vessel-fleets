@@ -238,7 +238,7 @@ From the Equasis list of 446 ships with CMA CGM in the name (26 December 2026). 
 
 ### Items with no CMA CGM operator
 
-Send the CMA CGM ship page or the Equasis history for any that are still in the fleet. The two 1980 ships may be long gone.
+Send the CMA CGM ship page or the Equasis history for any that are still in the fleet. The two 1980 ships (Jasmin and Potomac) have no CMA CGM page (404).
 
 | Ship | IMO | Built | Equasis flag |
 |---|---|---|---|
@@ -251,12 +251,11 @@ Send the CMA CGM ship page or the Equasis history for any that are still in the 
 | [CMA CGM EAST](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9396622/cma-cgm-east) | 9396622 | 2008 | Bahamas |
 | [CMA CGM DON PASCUALE](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9318101/cma-cgm-don-pascuale) | 9318101 | 2007 | Malta |
 | [CMA CGM HOMERE](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9362322/cma-cgm-homere) | 9362322 | 2007 | Indonesia |
-| [CMA CGM JASMIN](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/7819371/cma-cgm-jasmin) | 7819371 | 1980 | Liberia |
+| CMA CGM JASMIN | 7819371 | 1980 | Liberia |
 | [CMA CGM JANE](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9780665/cma-cgm-jane) | 9780665 | 2017 | United Kingdom |
 | [CMA CGM MEKONG](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9718105/cma-cgm-mekong) | 9718105 | 2015 | Malta |
 | [CMA CGM OKAPI](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9189160/cma-cgm-okapi) | 9189160 | 2000 | Bahamas |
-| [CMA CGM PERTH](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9477787/cma-cgm-perth) | 9477787 | 2012 | Malta |
-| [CMA CGM POTOMAC](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/7809869/cma-cgm-potomac) | 7809869 | 1980 | United Kingdom |
+| CMA CGM POTOMAC | 7809869 | 1980 | United Kingdom |
 | [CMA CGM RIMBAUD](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9635640/cma-cgm-rimbaud) | 9635640 | 2013 | Malta |
 | [CMA CGM SAMBHAR](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9295969/cma-cgm-sambhar) | 9295969 | 2006 | Malta |
 | [CMA CGM ZANZIBAR](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9367827/cma-cgm-zanzibar) | 9367827 | 2009 | Malta |

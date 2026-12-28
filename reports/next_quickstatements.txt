@@ -1,0 +1,15 @@
+Q105769051|P137|Q143172355|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9477787/cma-cgm-perth"|S1476|en:"CMA CGM Group fleet: CMA CGM Perth"|S813|+2026-12-27T00:00:00Z/11
+Q105769051|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9477787/cma-cgm-perth"|S1476|en:"CMA CGM Group fleet: CMA CGM Perth"|S813|+2026-12-27T00:00:00Z/11
+Q105769051|P176|Q107072485|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9477787/cma-cgm-perth"|S1476|en:"CMA CGM Group fleet: CMA CGM Perth"|S813|+2026-12-27T00:00:00Z/11
+Q105769051|P729|+2012-02-28T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9477787/cma-cgm-perth"|S1476|en:"CMA CGM Group fleet: CMA CGM Perth"|S813|+2026-12-27T00:00:00Z/11
+Q105769051|P2317|"9HA5584"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9477787/cma-cgm-perth"|S1476|en:"CMA CGM Group fleet: CMA CGM Perth"|S813|+2026-12-27T00:00:00Z/11
+Q105769051|P1093|40542|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9477787/cma-cgm-perth"|S1476|en:"CMA CGM Group fleet: CMA CGM Perth"|S813|+2026-12-27T00:00:00Z/11
+Q105769051|P2790|23747|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9477787/cma-cgm-perth"|S1476|en:"CMA CGM Group fleet: CMA CGM Perth"|S813|+2026-12-27T00:00:00Z/11
+Q105769051|P4519|49837U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9477787/cma-cgm-perth"|S1476|en:"CMA CGM Group fleet: CMA CGM Perth"|S813|+2026-12-27T00:00:00Z/11
+Q105769051|P2043|261.1U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9477787/cma-cgm-perth"|S1476|en:"CMA CGM Group fleet: CMA CGM Perth"|S813|+2026-12-27T00:00:00Z/11
+Q105769051|P2261|32.25U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9477787/cma-cgm-perth"|S1476|en:"CMA CGM Group fleet: CMA CGM Perth"|S813|+2026-12-27T00:00:00Z/11
+Q105769051|P2262|12.6U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9477787/cma-cgm-perth"|S1476|en:"CMA CGM Group fleet: CMA CGM Perth"|S813|+2026-12-27T00:00:00Z/11
+Q105769051|P3437|Q187956|P2234|4253U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9477787/cma-cgm-perth"|S1476|en:"CMA CGM Group fleet: CMA CGM Perth"|S813|+2026-12-27T00:00:00Z/11
+-STATEMENT|Q105769051$1F4E4ABD-4433-4A99-9CEC-EF9698AD5DF3
+-STATEMENT|Q105769051$E2529EE8-057E-424D-BD07-46266484B621
+-STATEMENT|Q105769051$9BFDC30D-CF92-486A-B027-797D37E744A5
