@@ -82,3 +82,4 @@ Q5634701|P2317|"GAAZ"|S854|"https://www.marinevesseltraffic.com/nato-navy-warshi
 Q3643936|P2317|"GPLB"|S854|"https://www.marinevesseltraffic.com/nato-navy-warships/type/Destroyer"|S813|+2026-12-28T00:00:00Z/11
 Q5632986|P587|"234606000"|P585|+2026-12-28T00:00:00Z/11|S854|"https://www.marinevesseltraffic.com/nato-navy-warships/type/Frigate"|S813|+2026-12-28T00:00:00Z/11
 Q5633846|P2317|"GDIS"|S854|"https://www.marinevesseltraffic.com/nato-navy-warships/type/Frigate"|S813|+2026-12-28T00:00:00Z/11
+Q5634063|P587|"234630000"|P585|+2026-12-28T00:00:00Z/11|S854|"https://www.marinevesseltraffic.com/nato-navy-warships/type/Frigate"|S813|+2026-12-28T00:00:00Z/11
