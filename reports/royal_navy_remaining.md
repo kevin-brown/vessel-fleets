@@ -3,171 +3,171 @@
 - **No end date:** 123
 - **A date but no source:** 2
 
-Current as of 27 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
+Current as of 28 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
 
 ## A date but no source
 
-| Ship | Item | Description | Date | Wikipedia |
-|---|---|---|---|---|
-| HMS Navigator | [Q83603741](https://www.wikidata.org/wiki/Q83603741) | ship built in 1985 | 2021 |  |
-| Kinfauns Castle | [Q74072036](https://www.wikidata.org/wiki/Q74072036) | passenger ship | 1927-03-10 |  |
+| Ship | Item | Description | Date | Wikipedia | Three Decks |
+|---|---|---|---|---|---|
+| HMS Navigator | [Q83603741](https://www.wikidata.org/wiki/Q83603741) | ship built in 1985 | 2021 |  |  |
+| Kinfauns Castle | [Q74072036](https://www.wikidata.org/wiki/Q74072036) | passenger ship | 1927-03-10 |  |  |
 
 ## No end date
 
 ### Before 1700 (1)
 
-| Ship | Item | Description | Wikipedia |
-|---|---|---|---|
-| Golden Hind | [Q546198](https://www.wikidata.org/wiki/Q546198) | 1577 galleon, flagship of Francis Drake's circumnavigation | [article](https://en.wikipedia.org/wiki/Golden_Hind) |
+| Ship | Item | Description | Wikipedia | Three Decks |
+|---|---|---|---|---|
+| Golden Hind | [Q546198](https://www.wikidata.org/wiki/Q546198) | 1577 galleon, flagship of Francis Drake's circumnavigation | [article](https://en.wikipedia.org/wiki/Golden_Hind) |  |
 
 ### 1700s (2)
 
-| Ship | Item | Description | Wikipedia |
-|---|---|---|---|
-| HMS Safeguard | [Q131370264](https://www.wikidata.org/wiki/Q131370264) | 1797 gun-brig |  |
-| HMS Swinger | [Q5634548](https://www.wikidata.org/wiki/Q5634548) | 1798 schooner | [article](https://en.wikipedia.org/wiki/HMS_Swinger_%281798%29) |
+| Ship | Item | Description | Wikipedia | Three Decks |
+|---|---|---|---|---|
+| HMS Safeguard | [Q131370264](https://www.wikidata.org/wiki/Q131370264) | 1797 gun-brig |  |  |
+| HMS Swinger | [Q5634548](https://www.wikidata.org/wiki/Q5634548) | 1798 schooner | [article](https://en.wikipedia.org/wiki/HMS_Swinger_%281798%29) |  |
 
 ### 1800 to 1859 (18)
 
-| Ship | Item | Description | Wikipedia |
-|---|---|---|---|
-| HMS Combatant | [Q131400205](https://www.wikidata.org/wiki/Q131400205) | 1804 combatant-class ship-sloop |  |
-| HMS Espigle | [Q131400254](https://www.wikidata.org/wiki/Q131400254) | 1804 ship-sloop |  |
-| HMS Prince Arthur | [Q131361823](https://www.wikidata.org/wiki/Q131361823) | 1808 Cherokee-class brig-sloop |  |
-| HMS Chatham | [Q130388160](https://www.wikidata.org/wiki/Q130388160) | 1811 Aid-class storeship |  |
-| HMS Maidstone | [Q130388217](https://www.wikidata.org/wiki/Q130388217) | 1811 Apollo-class fifth-rate frigate |  |
-| HMS Lacedemonian | [Q130600949](https://www.wikidata.org/wiki/Q130600949) | 1812 Leda-class fifth-rate frigate |  |
-| HMS Araxes | [Q130600970](https://www.wikidata.org/wiki/Q130600970) | 1813 Leda-class fifth-rate frigate |  |
-| HMS Tanais | [Q130600971](https://www.wikidata.org/wiki/Q130600971) | 1813 Leda-class fifth-rate frigate |  |
-| HMS Tiber | [Q130600969](https://www.wikidata.org/wiki/Q130600969) | 1813 Leda-class fifth-rate frigate |  |
-| HMS Psyche | [Q5633912](https://www.wikidata.org/wiki/Q5633912) | 1814 fourth-rate frigate | [article](https://en.wikipedia.org/wiki/HMS_Psyche_%281814%29) |
-| HMS Investigator | [Q5632884](https://www.wikidata.org/wiki/Q5632884) | 1823 survey vessel | [article](https://en.wikipedia.org/wiki/HMS_Investigator_%281823%29) |
-| HMS Crocodile | [Q130609962](https://www.wikidata.org/wiki/Q130609962) | 1825 Atholl-class corvette |  |
-| HMS Swift | [Q131401331](https://www.wikidata.org/wiki/Q131401331) | 1835 Alert-class brig-sloop |  |
-| HMS Ranger | [Q131401338](https://www.wikidata.org/wiki/Q131401338) | 1840 Alert-class brig-sloop |  |
-| HMS Spy | [Q131401059](https://www.wikidata.org/wiki/Q131401059) | 1841 Pandora-class brig-sloop |  |
-| HMS Espigle | [Q131401916](https://www.wikidata.org/wiki/Q131401916) | 1844 gun-brig |  |
-| HMS Liberty | [Q131401306](https://www.wikidata.org/wiki/Q131401306) | 1850 Racer-class brig-sloop |  |
-| HMY Victoria and Albert II | [Q9001759](https://www.wikidata.org/wiki/Q9001759) | 1855 royal yacht | [article](https://en.wikipedia.org/wiki/HMY_Victoria_and_Albert_%281855%29) |
+| Ship | Item | Description | Wikipedia | Three Decks |
+|---|---|---|---|---|
+| HMS Combatant | [Q131400205](https://www.wikidata.org/wiki/Q131400205) | 1804 combatant-class ship-sloop |  | [3644](https://threedecks.org/index.php?display_type=show_ship&id=3644) |
+| HMS Espigle | [Q131400254](https://www.wikidata.org/wiki/Q131400254) | 1804 ship-sloop |  |  |
+| HMS Prince Arthur | [Q131361823](https://www.wikidata.org/wiki/Q131361823) | 1808 Cherokee-class brig-sloop |  | [5934](https://threedecks.org/index.php?display_type=show_ship&id=5934) |
+| HMS Chatham | [Q130388160](https://www.wikidata.org/wiki/Q130388160) | 1811 Aid-class storeship |  |  |
+| HMS Maidstone | [Q130388217](https://www.wikidata.org/wiki/Q130388217) | 1811 Apollo-class fifth-rate frigate |  | [5231](https://threedecks.org/index.php?display_type=show_ship&id=5231) |
+| HMS Lacedemonian | [Q130600949](https://www.wikidata.org/wiki/Q130600949) | 1812 Leda-class fifth-rate frigate |  |  |
+| HMS Araxes | [Q130600970](https://www.wikidata.org/wiki/Q130600970) | 1813 Leda-class fifth-rate frigate |  | [3100](https://threedecks.org/index.php?display_type=show_ship&id=3100) |
+| HMS Tanais | [Q130600971](https://www.wikidata.org/wiki/Q130600971) | 1813 Leda-class fifth-rate frigate |  | [7067](https://threedecks.org/index.php?display_type=show_ship&id=7067) |
+| HMS Tiber | [Q130600969](https://www.wikidata.org/wiki/Q130600969) | 1813 Leda-class fifth-rate frigate |  | [7068](https://threedecks.org/index.php?display_type=show_ship&id=7068) |
+| HMS Psyche | [Q5633912](https://www.wikidata.org/wiki/Q5633912) | 1814 fourth-rate frigate | [article](https://en.wikipedia.org/wiki/HMS_Psyche_%281814%29) | [6016](https://threedecks.org/index.php?display_type=show_ship&id=6016) |
+| HMS Investigator | [Q5632884](https://www.wikidata.org/wiki/Q5632884) | 1823 survey vessel | [article](https://en.wikipedia.org/wiki/HMS_Investigator_%281823%29) |  |
+| HMS Crocodile | [Q130609962](https://www.wikidata.org/wiki/Q130609962) | 1825 Atholl-class corvette |  | [3745](https://threedecks.org/index.php?display_type=show_ship&id=3745) |
+| HMS Swift | [Q131401331](https://www.wikidata.org/wiki/Q131401331) | 1835 Alert-class brig-sloop |  |  |
+| HMS Ranger | [Q131401338](https://www.wikidata.org/wiki/Q131401338) | 1840 Alert-class brig-sloop |  |  |
+| HMS Spy | [Q131401059](https://www.wikidata.org/wiki/Q131401059) | 1841 Pandora-class brig-sloop |  |  |
+| HMS Espigle | [Q131401916](https://www.wikidata.org/wiki/Q131401916) | 1844 gun-brig |  |  |
+| HMS Liberty | [Q131401306](https://www.wikidata.org/wiki/Q131401306) | 1850 Racer-class brig-sloop |  |  |
+| HMY Victoria and Albert II | [Q9001759](https://www.wikidata.org/wiki/Q9001759) | 1855 royal yacht | [article](https://en.wikipedia.org/wiki/HMY_Victoria_and_Albert_%281855%29) |  |
 
 ### 1860 to 1913 (41)
 
-| Ship | Item | Description | Wikipedia |
-|---|---|---|---|
-| HMS Thistle | [Q131308289](https://www.wikidata.org/wiki/Q131308289) | 1881 steam yacht |  |
-| HMS Dalhousie | [Q131303237](https://www.wikidata.org/wiki/Q131303237) | 1886 troopship |  |
-| HMS Marathon | [Q122147721](https://www.wikidata.org/wiki/Q122147721) | 1887 Marathon-class cruiser |  |
-| Orotava | [Q131304258](https://www.wikidata.org/wiki/Q131304258) | 1889 steamship converted to armed merchantman |  |
-| HMS Enterprise | [Q131302919](https://www.wikidata.org/wiki/Q131302919) | 1890 survey vessel |  |
-| RMS Empress of Japan | [Q2124391](https://www.wikidata.org/wiki/Q2124391) | 1890 ocean liner | [article](https://en.wikipedia.org/wiki/RMS_Empress_of_Japan_%281890%29) |
-| Parramatta | [Q131308261](https://www.wikidata.org/wiki/Q131308261) | 1891 naval trawler |  |
-| Aoeta | [Q131305082](https://www.wikidata.org/wiki/Q131305082) | 1894 armed merchant cruiser |  |
-| HMS Sandpiper | [Q131302990](https://www.wikidata.org/wiki/Q131302990) | 1897 Heron-class river gunboat |  |
-| HMS Ivanhoe | [Q103772046](https://www.wikidata.org/wiki/Q103772046) | 1898 naval trawler |  |
-| HMS Melik | [Q131303085](https://www.wikidata.org/wiki/Q131303085) | 1898 Woodcock-class river gunboat |  |
-| HMS Woodcock | [Q131303018](https://www.wikidata.org/wiki/Q131303018) | 1898 Heron-class river gunboat |  |
-| HMS Merlin | [Q131308252](https://www.wikidata.org/wiki/Q131308252) | 1899 naval trawler |  |
-| RMS Kildonan Castle | [Q115805525](https://www.wikidata.org/wiki/Q115805525) | 1899 liner converted to armed merchant cruiser | [article](https://en.wikipedia.org/wiki/RMS_Kildonan_Castle) |
-| HMS Kinsha | [Q131303205](https://www.wikidata.org/wiki/Q131303205) | 1900 river gunboat |  |
-| SS Carrigan Head | [Q131304846](https://www.wikidata.org/wiki/Q131304846) | 1901 steamship converted to armed merchant cruiser |  |
-| HMS Atalanta | [Q131308286](https://www.wikidata.org/wiki/Q131308286) | 1903 steam yacht |  |
-| HMS Poonah | [Q103922786](https://www.wikidata.org/wiki/Q103922786) | 1903 minesweeper |  |
-| Macedonia | [Q131303989](https://www.wikidata.org/wiki/Q131303989) | 1903 liner converted to armed merchant cruiser |  |
-| SS Wonga Fell | [Q131308181](https://www.wikidata.org/wiki/Q131308181) | 1904 merchant ship converted to a Q-ship |  |
-| SS Lama | [Q131305101](https://www.wikidata.org/wiki/Q131305101) | 1905 steamship converted into armed merchant cruiser |  |
-| SS Lunka | [Q131305109](https://www.wikidata.org/wiki/Q131305109) | 1905 armed boarding steamer |  |
-| HMS Merlin | [Q131310119](https://www.wikidata.org/wiki/Q131310119) | 1906 naval trawler |  |
-| HMS Avoca | [Q131303777](https://www.wikidata.org/wiki/Q131303777) | 1907 armed merchant cruiser |  |
-| HMS City of London | [Q131303834](https://www.wikidata.org/wiki/Q131303834) | 1907 armed merchant cruiser |  |
-| HMS Northbrook | [Q131303247](https://www.wikidata.org/wiki/Q131303247) | 1907 troopship |  |
-| HMS Saxon | [Q131308278](https://www.wikidata.org/wiki/Q131308278) | 1907 naval trawler |  |
-| SS Huntsend | [Q13431646](https://www.wikidata.org/wiki/Q13431646) | 1907 passenger ship converted to troopship and hospital ship | [article](https://en.wikipedia.org/wiki/SS_Huntsend) |
-| Morea | [Q131304047](https://www.wikidata.org/wiki/Q131304047) | 1908 ocean liner converted to armed merchant cruiser |  |
-| Orcoma | [Q131304228](https://www.wikidata.org/wiki/Q131304228) | 1908 screw steamer converted to armed merchant cruiser |  |
-| Orvieto | [Q131304298](https://www.wikidata.org/wiki/Q131304298) | 1909 ocean liner converted to armed merchant cruiser |  |
-| HMS Gloucestershire | [Q131303933](https://www.wikidata.org/wiki/Q131303933) | 1910 armed merchant cruiser |  |
-| HMS Helmuth | [Q5632753](https://www.wikidata.org/wiki/Q5632753) | 1910s picket boat | [article](https://en.wikipedia.org/wiki/HMS_Helmuth) |
-| HMS Hildebrand | [Q131303952](https://www.wikidata.org/wiki/Q131303952) | 1911 armed merchant cruiser |  |
-| Emil L. Boas | [Q131304069](https://www.wikidata.org/wiki/Q131304069) | 1912 reefer ship converted to armed merchant cruiser |  |
-| HMS Changuinola | [Q131303809](https://www.wikidata.org/wiki/Q131303809) | 1912 armed merchantman |  |
-| HMS Endeavour | [Q131302904](https://www.wikidata.org/wiki/Q131302904) | 1912 survey vessel |  |
-| HMS Southesk | [Q103901263](https://www.wikidata.org/wiki/Q103901263) | 1912 naval trawler |  |
-| HMS Andes | [Q131303516](https://www.wikidata.org/wiki/Q131303516) | 1913 armed merchant cruiser |  |
-| SS Digby | [Q131303606](https://www.wikidata.org/wiki/Q131303606) | 1913 armed merchant cruiser |  |
-| SS Patuca | [Q131304771](https://www.wikidata.org/wiki/Q131304771) | 1913 reefer ship converted to armed merchant cruiser |  |
+| Ship | Item | Description | Wikipedia | Three Decks |
+|---|---|---|---|---|
+| HMS Thistle | [Q131308289](https://www.wikidata.org/wiki/Q131308289) | 1881 steam yacht |  |  |
+| HMS Dalhousie | [Q131303237](https://www.wikidata.org/wiki/Q131303237) | 1886 troopship |  |  |
+| HMS Marathon | [Q122147721](https://www.wikidata.org/wiki/Q122147721) | 1887 Marathon-class cruiser |  |  |
+| Orotava | [Q131304258](https://www.wikidata.org/wiki/Q131304258) | 1889 steamship converted to armed merchantman |  |  |
+| HMS Enterprise | [Q131302919](https://www.wikidata.org/wiki/Q131302919) | 1890 survey vessel |  |  |
+| RMS Empress of Japan | [Q2124391](https://www.wikidata.org/wiki/Q2124391) | 1890 ocean liner | [article](https://en.wikipedia.org/wiki/RMS_Empress_of_Japan_%281890%29) |  |
+| Parramatta | [Q131308261](https://www.wikidata.org/wiki/Q131308261) | 1891 naval trawler |  |  |
+| Aoeta | [Q131305082](https://www.wikidata.org/wiki/Q131305082) | 1894 armed merchant cruiser |  |  |
+| HMS Sandpiper | [Q131302990](https://www.wikidata.org/wiki/Q131302990) | 1897 Heron-class river gunboat |  |  |
+| HMS Ivanhoe | [Q103772046](https://www.wikidata.org/wiki/Q103772046) | 1898 naval trawler |  |  |
+| HMS Melik | [Q131303085](https://www.wikidata.org/wiki/Q131303085) | 1898 Woodcock-class river gunboat |  |  |
+| HMS Woodcock | [Q131303018](https://www.wikidata.org/wiki/Q131303018) | 1898 Heron-class river gunboat |  |  |
+| HMS Merlin | [Q131308252](https://www.wikidata.org/wiki/Q131308252) | 1899 naval trawler |  |  |
+| RMS Kildonan Castle | [Q115805525](https://www.wikidata.org/wiki/Q115805525) | 1899 liner converted to armed merchant cruiser | [article](https://en.wikipedia.org/wiki/RMS_Kildonan_Castle) |  |
+| HMS Kinsha | [Q131303205](https://www.wikidata.org/wiki/Q131303205) | 1900 river gunboat |  |  |
+| SS Carrigan Head | [Q131304846](https://www.wikidata.org/wiki/Q131304846) | 1901 steamship converted to armed merchant cruiser |  |  |
+| HMS Atalanta | [Q131308286](https://www.wikidata.org/wiki/Q131308286) | 1903 steam yacht |  |  |
+| HMS Poonah | [Q103922786](https://www.wikidata.org/wiki/Q103922786) | 1903 minesweeper |  |  |
+| Macedonia | [Q131303989](https://www.wikidata.org/wiki/Q131303989) | 1903 liner converted to armed merchant cruiser |  |  |
+| SS Wonga Fell | [Q131308181](https://www.wikidata.org/wiki/Q131308181) | 1904 merchant ship converted to a Q-ship |  |  |
+| SS Lama | [Q131305101](https://www.wikidata.org/wiki/Q131305101) | 1905 steamship converted into armed merchant cruiser |  |  |
+| SS Lunka | [Q131305109](https://www.wikidata.org/wiki/Q131305109) | 1905 armed boarding steamer |  |  |
+| HMS Merlin | [Q131310119](https://www.wikidata.org/wiki/Q131310119) | 1906 naval trawler |  |  |
+| HMS Avoca | [Q131303777](https://www.wikidata.org/wiki/Q131303777) | 1907 armed merchant cruiser |  |  |
+| HMS City of London | [Q131303834](https://www.wikidata.org/wiki/Q131303834) | 1907 armed merchant cruiser |  |  |
+| HMS Northbrook | [Q131303247](https://www.wikidata.org/wiki/Q131303247) | 1907 troopship |  |  |
+| HMS Saxon | [Q131308278](https://www.wikidata.org/wiki/Q131308278) | 1907 naval trawler |  |  |
+| SS Huntsend | [Q13431646](https://www.wikidata.org/wiki/Q13431646) | 1907 passenger ship converted to troopship and hospital ship | [article](https://en.wikipedia.org/wiki/SS_Huntsend) |  |
+| Morea | [Q131304047](https://www.wikidata.org/wiki/Q131304047) | 1908 ocean liner converted to armed merchant cruiser |  |  |
+| Orcoma | [Q131304228](https://www.wikidata.org/wiki/Q131304228) | 1908 screw steamer converted to armed merchant cruiser |  |  |
+| Orvieto | [Q131304298](https://www.wikidata.org/wiki/Q131304298) | 1909 ocean liner converted to armed merchant cruiser |  |  |
+| HMS Gloucestershire | [Q131303933](https://www.wikidata.org/wiki/Q131303933) | 1910 armed merchant cruiser |  |  |
+| HMS Helmuth | [Q5632753](https://www.wikidata.org/wiki/Q5632753) | 1910s picket boat | [article](https://en.wikipedia.org/wiki/HMS_Helmuth) |  |
+| HMS Hildebrand | [Q131303952](https://www.wikidata.org/wiki/Q131303952) | 1911 armed merchant cruiser |  |  |
+| Emil L. Boas | [Q131304069](https://www.wikidata.org/wiki/Q131304069) | 1912 reefer ship converted to armed merchant cruiser |  |  |
+| HMS Changuinola | [Q131303809](https://www.wikidata.org/wiki/Q131303809) | 1912 armed merchantman |  |  |
+| HMS Endeavour | [Q131302904](https://www.wikidata.org/wiki/Q131302904) | 1912 survey vessel |  |  |
+| HMS Southesk | [Q103901263](https://www.wikidata.org/wiki/Q103901263) | 1912 naval trawler |  |  |
+| HMS Andes | [Q131303516](https://www.wikidata.org/wiki/Q131303516) | 1913 armed merchant cruiser |  |  |
+| SS Digby | [Q131303606](https://www.wikidata.org/wiki/Q131303606) | 1913 armed merchant cruiser |  |  |
+| SS Patuca | [Q131304771](https://www.wikidata.org/wiki/Q131304771) | 1913 reefer ship converted to armed merchant cruiser |  |  |
 
 ### 1914 to 1945 (9)
 
-| Ship | Item | Description | Wikipedia |
-|---|---|---|---|
-| HMS Almanzora | [Q131303501](https://www.wikidata.org/wiki/Q131303501) | 1914 mail ship converted to armed merchantman |  |
-| HMS Lord Minto | [Q131308238](https://www.wikidata.org/wiki/Q131308238) | 1914 naval trawler |  |
-| HMS Mimi and HMS Toutou | [Q550478](https://www.wikidata.org/wiki/Q550478) | 1915 motor launches | [article](https://en.wikipedia.org/wiki/HMS_Mimi_and_HMS_Toutou) |
-| SS Coronado | [Q131304921](https://www.wikidata.org/wiki/Q131304921) | 1915 armed merchant cruiser |  |
-| HMS Omega | [Q129168735](https://www.wikidata.org/wiki/Q129168735) | 1917 ship |  |
-| HMS Tomahawk | [Q130580054](https://www.wikidata.org/wiki/Q130580054) | 1918 S-class destroyer |  |
-| SS Cavendish | [Q131310157](https://www.wikidata.org/wiki/Q131310157) | 1918 merchanman converted to aircraft carrier |  |
-| LCT 527 | [Q103902821](https://www.wikidata.org/wiki/Q103902821) | 1942 Landing Craft tank (Rocket) converted to dump ammunition |  |
-| HMS LC(G)T 1 | [Q6484591](https://www.wikidata.org/wiki/Q6484591) | 1943 catamaran gun platform | [article](https://en.wikipedia.org/wiki/Landing_Craft_%28Gun%29_Tower) |
+| Ship | Item | Description | Wikipedia | Three Decks |
+|---|---|---|---|---|
+| HMS Almanzora | [Q131303501](https://www.wikidata.org/wiki/Q131303501) | 1914 mail ship converted to armed merchantman |  |  |
+| HMS Lord Minto | [Q131308238](https://www.wikidata.org/wiki/Q131308238) | 1914 naval trawler |  |  |
+| HMS Mimi and HMS Toutou | [Q550478](https://www.wikidata.org/wiki/Q550478) | 1915 motor launches | [article](https://en.wikipedia.org/wiki/HMS_Mimi_and_HMS_Toutou) |  |
+| SS Coronado | [Q131304921](https://www.wikidata.org/wiki/Q131304921) | 1915 armed merchant cruiser |  |  |
+| HMS Omega | [Q129168735](https://www.wikidata.org/wiki/Q129168735) | 1917 ship |  |  |
+| HMS Tomahawk | [Q130580054](https://www.wikidata.org/wiki/Q130580054) | 1918 S-class destroyer |  |  |
+| SS Cavendish | [Q131310157](https://www.wikidata.org/wiki/Q131310157) | 1918 merchanman converted to aircraft carrier |  |  |
+| LCT 527 | [Q103902821](https://www.wikidata.org/wiki/Q103902821) | 1942 Landing Craft tank (Rocket) converted to dump ammunition |  |  |
+| HMS LC(G)T 1 | [Q6484591](https://www.wikidata.org/wiki/Q6484591) | 1943 catamaran gun platform | [article](https://en.wikipedia.org/wiki/Landing_Craft_%28Gun%29_Tower) |  |
 
 ### After 1945 (1)
 
-| Ship | Item | Description | Wikipedia |
-|---|---|---|---|
-| HMS Blunham | [Q5631611](https://www.wikidata.org/wiki/Q5631611) | 1953 Ham-class inshore minesweeper | [article](https://en.wikipedia.org/wiki/HMS_Blunham) |
+| Ship | Item | Description | Wikipedia | Three Decks |
+|---|---|---|---|---|
+| HMS Blunham | [Q5631611](https://www.wikidata.org/wiki/Q5631611) | 1953 Ham-class inshore minesweeper | [article](https://en.wikipedia.org/wiki/HMS_Blunham) |  |
 
 ### Year not in the description (51)
 
-| Ship | Item | Description | Wikipedia |
-|---|---|---|---|
-| Active | [Q16970435](https://www.wikidata.org/wiki/Q16970435) | cutter hired by the Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Active) |
-| Ann | [Q5769611](https://www.wikidata.org/wiki/Q5769611) | brig hired by Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_brig_Ann) |
-| Black Joke | [Q5769675](https://www.wikidata.org/wiki/Q5769675) | lugger hired by the Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_lugger_Black_Joke) |
-| Courier | [Q5769623](https://www.wikidata.org/wiki/Q5769623) | British cutter | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Courier) |
-| Cymric | [Q5199857](https://www.wikidata.org/wiki/Q5199857) | ship | [article](https://en.wikipedia.org/wiki/Cymric_%28schooner%29) |
-| Duchess of Cumberland | [Q5769626](https://www.wikidata.org/wiki/Q5769626) | cutter hired by Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Duchess_of_Cumberland) |
-| Earl St Vincent | [Q5769630](https://www.wikidata.org/wiki/Q5769630) | cutter hired by Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Earl_St_Vincent) |
-| HDMS Ganges | [Q12316938](https://www.wikidata.org/wiki/Q12316938) |  |  |
-| HMS Ann | [Q115708378](https://www.wikidata.org/wiki/Q115708378) | shipwreck, 1.60 km from Dinas Dinlle |  |
-| HMS Barking | [Q115712467](https://www.wikidata.org/wiki/Q115712467) | shipwreck, 2.39 km from Dale |  |
-| HMS Bathurst | [Q66411727](https://www.wikidata.org/wiki/Q66411727) | warship |  |
-| HMS Dauphin Royal | [Q16948008](https://www.wikidata.org/wiki/Q16948008) |  | [article](https://en.wikipedia.org/wiki/HMS_Dauphin_Royal) |
-| HMS Dee | [Q131402038](https://www.wikidata.org/wiki/Q131402038) |  |  |
-| HMS Diana | [Q5632136](https://www.wikidata.org/wiki/Q5632136) | Boat | [article](https://en.wikipedia.org/wiki/Diana_%281823_ship%29) |
-| HMS Elise | [Q103906125](https://www.wikidata.org/wiki/Q103906125) | shipwreck off the Scottish coast |  |
-| HMS Empire Spruce | [Q103902976](https://www.wikidata.org/wiki/Q103902976) | naval tug wrecked off the Scottish coast |  |
-| HMS Eveline | [Q115708366](https://www.wikidata.org/wiki/Q115708366) | shipwreck, 1.40 km from Milford Haven |  |
-| HMS Examination Vessel No 10 | [Q115708239](https://www.wikidata.org/wiki/Q115708239) | shipwreck, 2.30 km from St Ishmael's |  |
-| HMS Fox | [Q115708836](https://www.wikidata.org/wiki/Q115708836) | shipwreck, 2.60 km from Holyhead |  |
-| HMS Holland 6 | [Q5632806](https://www.wikidata.org/wiki/Q5632806) | submarine of the Royal Navy | [article](https://en.wikipedia.org/wiki/HMS_Holland_6) |
-| HMS Hong Kong | [Q105821149](https://www.wikidata.org/wiki/Q105821149) | paddle river tender | [article](https://en.wikipedia.org/wiki/HMS_Hong_Kong_%281857%29) |
-| HMS Increase | [Q115709242](https://www.wikidata.org/wiki/Q115709242) | shipwreck, 2.50 km from Swansea |  |
-| HMS Janissary | [Q16987918](https://www.wikidata.org/wiki/Q16987918) | gunvessel of the Royal Navy | [article](https://en.wikipedia.org/wiki/HMS_Janissary) |
-| HMS Lewiston | [Q115711118](https://www.wikidata.org/wiki/Q115711118) | shipwreck, 32.90 km from Gwbert |  |
-| HMS Lively | [Q103774737](https://www.wikidata.org/wiki/Q103774737) | shipwreck off the Scottish coast |  |
-| HMS Minicoy | [Q115709544](https://www.wikidata.org/wiki/Q115709544) | shipwreck, 3.80 km from Angle |  |
-| HMS Oriana | [Q142586048](https://www.wikidata.org/wiki/Q142586048) | destroyer of the Royal Navy | [article](https://en.wikipedia.org/wiki/HMS_Oriana) |
-| HMS Pansy | [Q115714279](https://www.wikidata.org/wiki/Q115714279) | shipwreck, 595 m from Bull Bay |  |
-| HMS Patia | [Q103904835](https://www.wikidata.org/wiki/Q103904835) | steamship |  |
-| HMS Proserpine | [Q130600986](https://www.wikidata.org/wiki/Q130600986) |  |  |
-| HMS Psyche | [Q103918565](https://www.wikidata.org/wiki/Q103918565) | shipwreck off the Scottish coast |  |
-| HMS Royal Scot | [Q115709492](https://www.wikidata.org/wiki/Q115709492) | shipwreck, 4.60 km from Penarth |  |
-| HMS Strumble | [Q115709478](https://www.wikidata.org/wiki/Q115709478) | shipwreck, 20.90 km from Goodwick |  |
-| HMS TB 37 | [Q131295451](https://www.wikidata.org/wiki/Q131295451) |  |  |
-| HMS Wolf | [Q131400747](https://www.wikidata.org/wiki/Q131400747) |  |  |
-| HMS Wolf | [Q131400754](https://www.wikidata.org/wiki/Q131400754) |  |  |
-| Hero | [Q5769632](https://www.wikidata.org/wiki/Q5769632) | cutter hired by the Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Hero) |
-| Kent | [Q5769639](https://www.wikidata.org/wiki/Q5769639) | cutter hired by the Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Kent) |
-| LCT 398 | [Q103924939](https://www.wikidata.org/wiki/Q103924939) | shipwreck off the Scottish coast |  |
-| Lion | [Q16996375](https://www.wikidata.org/wiki/Q16996375) | cutter hired by the Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Lion) |
-| Lord Nelson | [Q5769644](https://www.wikidata.org/wiki/Q5769644) | name for three hired armed vessels of the Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Lord_Nelson) |
-| MTB 489 | [Q103928225](https://www.wikidata.org/wiki/Q103928225) | shipwreck off the Scottish coast |  |
-| MTB 702 | [Q103926014](https://www.wikidata.org/wiki/Q103926014) | shipwreck off the Scottish coast |  |
-| Nile | [Q5769648](https://www.wikidata.org/wiki/Q5769648) | cutter hired by the Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Nile) |
-| Nimrod | [Q16999052](https://www.wikidata.org/wiki/Q16999052) | cutter hired by the Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Nimrod) |
-| PS Glen Rosa | [Q7120840](https://www.wikidata.org/wiki/Q7120840) |  | [article](https://en.wikipedia.org/wiki/PS_Glen_Rosa) |
-| SS Shepperton Ferry | [Q16224148](https://www.wikidata.org/wiki/Q16224148) | ship built in 1935 | [article](https://en.wikipedia.org/wiki/SS_Shepperton_Ferry) |
-| Swan | [Q5769668](https://www.wikidata.org/wiki/Q5769668) | cutter hired by Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Swan) |
-| bow section of HMS Albacore | [Q103903421](https://www.wikidata.org/wiki/Q103903421) | shipwreck off the Scottish coast |  |
-| bow section of HMS Brisk | [Q103905462](https://www.wikidata.org/wiki/Q103905462) | shipwreck off the Scottish coast |  |
-| bow section of HMS Bullen | [Q103905746](https://www.wikidata.org/wiki/Q103905746) | shipwreck off the Scottish coast |  |
+| Ship | Item | Description | Wikipedia | Three Decks |
+|---|---|---|---|---|
+| Active | [Q16970435](https://www.wikidata.org/wiki/Q16970435) | cutter hired by the Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Active) |  |
+| Ann | [Q5769611](https://www.wikidata.org/wiki/Q5769611) | brig hired by Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_brig_Ann) |  |
+| Black Joke | [Q5769675](https://www.wikidata.org/wiki/Q5769675) | lugger hired by the Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_lugger_Black_Joke) |  |
+| Courier | [Q5769623](https://www.wikidata.org/wiki/Q5769623) | British cutter | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Courier) |  |
+| Cymric | [Q5199857](https://www.wikidata.org/wiki/Q5199857) | ship | [article](https://en.wikipedia.org/wiki/Cymric_%28schooner%29) |  |
+| Duchess of Cumberland | [Q5769626](https://www.wikidata.org/wiki/Q5769626) | cutter hired by Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Duchess_of_Cumberland) |  |
+| Earl St Vincent | [Q5769630](https://www.wikidata.org/wiki/Q5769630) | cutter hired by Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Earl_St_Vincent) |  |
+| HDMS Ganges | [Q12316938](https://www.wikidata.org/wiki/Q12316938) |  |  |  |
+| HMS Ann | [Q115708378](https://www.wikidata.org/wiki/Q115708378) | shipwreck, 1.60 km from Dinas Dinlle |  |  |
+| HMS Barking | [Q115712467](https://www.wikidata.org/wiki/Q115712467) | shipwreck, 2.39 km from Dale |  |  |
+| HMS Bathurst | [Q66411727](https://www.wikidata.org/wiki/Q66411727) | warship |  |  |
+| HMS Dauphin Royal | [Q16948008](https://www.wikidata.org/wiki/Q16948008) |  | [article](https://en.wikipedia.org/wiki/HMS_Dauphin_Royal) |  |
+| HMS Dee | [Q131402038](https://www.wikidata.org/wiki/Q131402038) |  |  |  |
+| HMS Diana | [Q5632136](https://www.wikidata.org/wiki/Q5632136) | Boat | [article](https://en.wikipedia.org/wiki/Diana_%281823_ship%29) |  |
+| HMS Elise | [Q103906125](https://www.wikidata.org/wiki/Q103906125) | shipwreck off the Scottish coast |  |  |
+| HMS Empire Spruce | [Q103902976](https://www.wikidata.org/wiki/Q103902976) | naval tug wrecked off the Scottish coast |  |  |
+| HMS Eveline | [Q115708366](https://www.wikidata.org/wiki/Q115708366) | shipwreck, 1.40 km from Milford Haven |  |  |
+| HMS Examination Vessel No 10 | [Q115708239](https://www.wikidata.org/wiki/Q115708239) | shipwreck, 2.30 km from St Ishmael's |  |  |
+| HMS Fox | [Q115708836](https://www.wikidata.org/wiki/Q115708836) | shipwreck, 2.60 km from Holyhead |  |  |
+| HMS Holland 6 | [Q5632806](https://www.wikidata.org/wiki/Q5632806) | submarine of the Royal Navy | [article](https://en.wikipedia.org/wiki/HMS_Holland_6) |  |
+| HMS Hong Kong | [Q105821149](https://www.wikidata.org/wiki/Q105821149) | paddle river tender | [article](https://en.wikipedia.org/wiki/HMS_Hong_Kong_%281857%29) |  |
+| HMS Increase | [Q115709242](https://www.wikidata.org/wiki/Q115709242) | shipwreck, 2.50 km from Swansea |  |  |
+| HMS Janissary | [Q16987918](https://www.wikidata.org/wiki/Q16987918) | gunvessel of the Royal Navy | [article](https://en.wikipedia.org/wiki/HMS_Janissary) |  |
+| HMS Lewiston | [Q115711118](https://www.wikidata.org/wiki/Q115711118) | shipwreck, 32.90 km from Gwbert |  |  |
+| HMS Lively | [Q103774737](https://www.wikidata.org/wiki/Q103774737) | shipwreck off the Scottish coast |  |  |
+| HMS Minicoy | [Q115709544](https://www.wikidata.org/wiki/Q115709544) | shipwreck, 3.80 km from Angle |  |  |
+| HMS Oriana | [Q142586048](https://www.wikidata.org/wiki/Q142586048) | destroyer of the Royal Navy | [article](https://en.wikipedia.org/wiki/HMS_Oriana) |  |
+| HMS Pansy | [Q115714279](https://www.wikidata.org/wiki/Q115714279) | shipwreck, 595 m from Bull Bay |  |  |
+| HMS Patia | [Q103904835](https://www.wikidata.org/wiki/Q103904835) | steamship |  |  |
+| HMS Proserpine | [Q130600986](https://www.wikidata.org/wiki/Q130600986) |  |  |  |
+| HMS Psyche | [Q103918565](https://www.wikidata.org/wiki/Q103918565) | shipwreck off the Scottish coast |  |  |
+| HMS Royal Scot | [Q115709492](https://www.wikidata.org/wiki/Q115709492) | shipwreck, 4.60 km from Penarth |  |  |
+| HMS Strumble | [Q115709478](https://www.wikidata.org/wiki/Q115709478) | shipwreck, 20.90 km from Goodwick |  |  |
+| HMS TB 37 | [Q131295451](https://www.wikidata.org/wiki/Q131295451) |  |  |  |
+| HMS Wolf | [Q131400747](https://www.wikidata.org/wiki/Q131400747) |  |  |  |
+| HMS Wolf | [Q131400754](https://www.wikidata.org/wiki/Q131400754) |  |  |  |
+| Hero | [Q5769632](https://www.wikidata.org/wiki/Q5769632) | cutter hired by the Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Hero) |  |
+| Kent | [Q5769639](https://www.wikidata.org/wiki/Q5769639) | cutter hired by the Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Kent) |  |
+| LCT 398 | [Q103924939](https://www.wikidata.org/wiki/Q103924939) | shipwreck off the Scottish coast |  |  |
+| Lion | [Q16996375](https://www.wikidata.org/wiki/Q16996375) | cutter hired by the Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Lion) |  |
+| Lord Nelson | [Q5769644](https://www.wikidata.org/wiki/Q5769644) | name for three hired armed vessels of the Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Lord_Nelson) |  |
+| MTB 489 | [Q103928225](https://www.wikidata.org/wiki/Q103928225) | shipwreck off the Scottish coast |  |  |
+| MTB 702 | [Q103926014](https://www.wikidata.org/wiki/Q103926014) | shipwreck off the Scottish coast |  |  |
+| Nile | [Q5769648](https://www.wikidata.org/wiki/Q5769648) | cutter hired by the Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Nile) |  |
+| Nimrod | [Q16999052](https://www.wikidata.org/wiki/Q16999052) | cutter hired by the Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Nimrod) |  |
+| PS Glen Rosa | [Q7120840](https://www.wikidata.org/wiki/Q7120840) |  | [article](https://en.wikipedia.org/wiki/PS_Glen_Rosa) |  |
+| SS Shepperton Ferry | [Q16224148](https://www.wikidata.org/wiki/Q16224148) | ship built in 1935 | [article](https://en.wikipedia.org/wiki/SS_Shepperton_Ferry) |  |
+| Swan | [Q5769668](https://www.wikidata.org/wiki/Q5769668) | cutter hired by Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Swan) |  |
+| bow section of HMS Albacore | [Q103903421](https://www.wikidata.org/wiki/Q103903421) | shipwreck off the Scottish coast |  |  |
+| bow section of HMS Brisk | [Q103905462](https://www.wikidata.org/wiki/Q103905462) | shipwreck off the Scottish coast |  |  |
+| bow section of HMS Bullen | [Q103905746](https://www.wikidata.org/wiki/Q103905746) | shipwreck off the Scottish coast |  |  |
