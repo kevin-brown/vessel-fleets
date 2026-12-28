@@ -142,7 +142,3 @@ Facts where VesselFinder disagrees with Wikidata, or a ship needs its status che
 |---|---|---|---|---|---|---|
 | CMA CGM Andromaque | 1021116 | Q143121594 | Gross tonnage 155,503 | Gross tonnage 155,613 | Verify gross tonnage against the class register or Equasis | [page](https://www.vesselfinder.com/vessels/details/1021116) |
 | Ding Xiang Fu Xing | 1155462 | Q143223552 | Gross tonnage 45,694; no build year | Gross tonnage 45,700; build year 2027 | GISIS confirms MMSI 413085000 and gives build date 2026-12 (batch adds it), but gives gross tonnage 45,317; verify the tonnage | [page](https://www.vesselfinder.com/vessels/details/1155462) |
-| NileDutch Orca | 9674517 | Q101921189 | Name NileDutch Orca | Name APL DANUBE | Verify the rename and its date | [page](https://www.vesselfinder.com/vessels/details/9674517) |
-| Sabre Trader | 9817884 | Q84259689 | Name Sabre Trader | Name CNC VENUS | Verify the rename and its date | [page](https://www.vesselfinder.com/vessels/details/9817884) |
-| Peng Wei (MMSI holder) | 8806890 | Q117037085 | MMSI 413085000, no end date | No AIS signal, no MMSI, flag Unknown | GISIS now lists 413085000 on Ding Xiang, so end Peng Wei's MMSI once a source shows its end | [page](https://www.vesselfinder.com/vessels/details/8806890) |
-| Amadeus (Seaways Kolberg on VesselFinder) | 9700469 | Q104034359 | MMSI 248575000, no end date | Seaways Kolberg, MMSI 538009592, Marshall Islands | The MMSI 248575000 is out of date; end it, and check the item's other facts | [page](https://www.vesselfinder.com/vessels/details/9700469) |
