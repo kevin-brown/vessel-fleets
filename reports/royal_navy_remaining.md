@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 150
+- **No end date:** 148
 - **A date but no source:** 2
 
 Current as of 27 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -67,11 +67,10 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Liberty | [Q131401306](https://www.wikidata.org/wiki/Q131401306) | 1850 Racer-class brig-sloop |  |
 | HMY Victoria and Albert II | [Q9001759](https://www.wikidata.org/wiki/Q9001759) | 1855 royal yacht | [article](https://en.wikipedia.org/wiki/HMY_Victoria_and_Albert_%281855%29) |
 
-### 1860 to 1913 (45)
+### 1860 to 1913 (44)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
-| HMS Ister | [Q122147603](https://www.wikidata.org/wiki/Q122147603) | 1860 Ister-class screw frigate |  |
 | RMS Oceanic | [Q1968832](https://www.wikidata.org/wiki/Q1968832) | 1870 Oceanic-class ocean liner | [article](https://en.wikipedia.org/wiki/SS_Oceanic_%281870%29) |
 | HMS Heroine | [Q130621347](https://www.wikidata.org/wiki/Q130621347) | 1881 Hermione-class fifth-rate frigate |  |
 | HMS Thistle | [Q131308289](https://www.wikidata.org/wiki/Q131308289) | 1881 steam yacht |  |
@@ -117,7 +116,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | SS Digby | [Q131303606](https://www.wikidata.org/wiki/Q131303606) | 1913 armed merchant cruiser |  |
 | SS Patuca | [Q131304771](https://www.wikidata.org/wiki/Q131304771) | 1913 reefer ship converted to armed merchant cruiser |  |
 
-### 1914 to 1945 (14)
+### 1914 to 1945 (13)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -133,7 +132,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | SS Cavendish | [Q131310157](https://www.wikidata.org/wiki/Q131310157) | 1918 merchanman converted to aircraft carrier |  |
 | LCT 527 | [Q103902821](https://www.wikidata.org/wiki/Q103902821) | 1942 Landing Craft tank (Rocket) converted to dump ammunition |  |
 | HMS LC(G)T 1 | [Q6484591](https://www.wikidata.org/wiki/Q6484591) | 1943 catamaran gun platform | [article](https://en.wikipedia.org/wiki/Landing_Craft_%28Gun%29_Tower) |
-| HMS Pegasus | [Q5633711](https://www.wikidata.org/wiki/Q5633711) | 1944 aircraft carrier, never built |  |
 | HMS Oudenarde | [Q18762953](https://www.wikidata.org/wiki/Q18762953) | 1945 Battle-class destroyer |  |
 
 ### After 1945 (1)

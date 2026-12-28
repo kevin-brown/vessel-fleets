@@ -145,3 +145,4 @@ Q130613730|P137|Q172771|P582|+1818-01-29T00:00:00Z/11|S143|Q328|S4656|"https://e
 Q130611099|P137|Q172771|P582|+1853-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Conway-class_post_ship&oldid=1330831987"|S813|+2026-12-28T00:00:00Z/11
 Q130611102|P137|Q172771|P582|+1822-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Conway-class_post_ship&oldid=1330831987"|S813|+2026-12-28T00:00:00Z/11
 Q122073057|P137|Q172771|P582|+1863-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Atholl-class_corvette&oldid=1330826263"|S813|+2026-12-28T00:00:00Z/11
+Q122147603|P31|Q30620203|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Ister-class_frigate&oldid=1327495563"|S813|+2026-12-28T00:00:00Z/11
