@@ -13,7 +13,7 @@
 
 | Source | Ships | Items |
 |---|---|---|
-| IMO GISIS | 20 | 20 |
+| IMO GISIS | 18 | 18 |
 
 ## IMO GISIS
 
@@ -31,9 +31,7 @@
 | CMA CGM Vitoria | 9434905 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9434905) |
 | CMA CGM Xiamen | 9400069 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9400069) |
 | CMA CGM Zingaro | 9926192 | delivery date (month) | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9926192) |
-| CNC Pilipinas | 9404613 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9404613) |
 | De Xin Shang Hai | 1061843 | build date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1061843) |
-| Ding Xiang Fu Xing | 1155462 | build date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1155462) |
 | He Run Xiang Mao | 1054840 | build date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1054840) |
 | Lion | 9208356 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9208356) |
 | Seatrade Belgie | 1108471 | build date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1108471) |
