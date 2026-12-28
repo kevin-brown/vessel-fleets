@@ -254,3 +254,4 @@ Q5632310|P879|"H88"|S854|"https://www.marinevesseltraffic.com/nato-navy-warships
 Q5633946|P458|"4906692"|S854|"https://www.marinevesseltraffic.com/nato-navy-warships/type/Mine%20Hunter"|S813|+2026-12-28T00:00:00Z/11
 Q5633946|P587|"234628000"|S854|"https://www.marinevesseltraffic.com/nato-navy-warships/type/Mine%20Hunter"|S813|+2026-12-28T00:00:00Z/11
 Q5633946|P879|"M41"|S854|"https://www.marinevesseltraffic.com/nato-navy-warships/type/Mine%20Hunter"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q5631404$2b16656e-442c-02f0-aa20-f9f2a7c1044b
