@@ -1,6 +1,15 @@
 # Royal Navy names on the US Navy list
 
-Dates are from the English Wikipedia dump of December 2026. Wikipedia is a lead, not a reference, so none of these is ready to run.
+The tables show what the English Wikipedia dump of December 2026 says. Wikipedia is a lead, not a reference.
+
+`next_royal_navy_quickstatements.txt` ends the Navy statement for 27 ships, citing NavSource. Where NavSource differs from the tables below, the batch follows NavSource:
+
+- **Struck date used** where NavSource gives one, else the sale or handover.
+- **Affleck** ends at its sale on 24 January 1947, as it came back to the Navy after being struck.
+- **Goodson** ends at its transfer on 9 October 1943. NavSource says it was never commissioned in the US Navy, was torpedoed in June 1944 and did not return.
+- **Confiance** ends in 1820, when NavSource says it was abandoned.
+
+Not in the batch, with no NavSource page found: Little Belt, Detroit, Duke of Gloucester, Ambush and Ariel.
 
 ## Lend-Lease ships (20)
 
