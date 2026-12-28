@@ -78,28 +78,28 @@ SHIP_COMPLETED = "Q27581330"
 LENGTH_OVERALL = "Q2358152"
 LENGTH_BETWEEN_PERPENDICULARS = "Q2716072"
 
+# Watercraft (and any subclass), for fleets whose vessels mostly lack an IMO
+# number. It leaves out the aircraft, piers and routes those operators also run.
+WATERCRAFT_CLASSES = ("Q1229765",)
+
 BATCH_SIZE = 50
 MAX_SPARQL_RETRIES = 3
 
 
 class WikidataOperatorSpider(scrapy.Spider):
-    """List the ships operated by a set of Wikidata entities.
+    """Base class: list the ships operated by a set of Wikidata entities.
 
     Ships are matched when any of the given QIDs is their operator (P137). Owner
-    (P127) is ignored: an owner can charter a ship to someone else. Generic
-    spider; operator-specific spiders subclass it and override the class
-    attributes below (see ``wikidata_operators.py``).
-
-    Run:
-        uv run scrapy crawl wikidata -a qids=Q446750,Q18224 -a operator=Maersk
+    (P127) is ignored: an owner can charter a ship to someone else. It has no
+    spider name of its own; the per-operator spiders in ``wikidata_operators.py``
+    subclass it and set the class attributes below. Military, cruise and ferry
+    operators are in ``wikidata_military.py``, ``wikidata_cruises.py`` and
+    ``wikidata_ferries.py``.
     """
 
-    name = "wikidata"
-
-    # Overridable defaults for subclasses; -a arguments still take precedence.
+    # Set by subclasses.
     output_subdir = "wikidata"  # CSVs are written to data/wikidata/
     default_operator = None   # display name used for the fleet/operator columns
-    default_pattern = None    # optional regex filter on ship names
     default_entity_qids = ()  # operator QIDs to match
     default_fleet_slug = None  # output CSV slug (defaults to the display name)
     # If set, keep only ships whose instance of (P31) is one of these classes or
@@ -124,25 +124,13 @@ class WikidataOperatorSpider(scrapy.Spider):
     # Override per run with -a current_only=false.
     current_only = True
 
-    def __init__(self, operator=None, pattern=None, qids=None, current_only=None, *args, **kwargs):
+    def __init__(self, current_only=None, *args, **kwargs):
         super().__init__(*args, **kwargs)
         if current_only is not None:
             self.current_only = str(current_only).strip().lower() not in ("0", "false", "no")
         self.instance_of = list(self.default_instance_of)
-        if qids:
-            self.entity_qids = [q.strip().upper() for q in qids.split(",") if q.strip()]
-        else:
-            self.entity_qids = list(self.default_entity_qids)
-        if not self.entity_qids:
-            raise ValueError("Provide -a qids=<QID>[,<QID>...] (operator entities)")
-
-        pattern = (pattern or self.default_pattern or "").strip()
-        self.pattern = pattern or None
-        self.pattern_re = re.compile(pattern, re.IGNORECASE) if pattern else None
-
-        self.operator_label = (
-            (operator or self.default_operator or "").strip() or ",".join(self.entity_qids)
-        )
+        self.entity_qids = list(self.default_entity_qids)
+        self.operator_label = self.default_operator
         self.operator_qid = ",".join(self.entity_qids)
         self.fleet_slug = self.default_fleet_slug or self._slug(self.operator_label)
 
@@ -174,12 +162,6 @@ class WikidataOperatorSpider(scrapy.Spider):
         else:
             instance_filter = ""
         current_filter = CURRENT_FILTER if self.current_only else ""
-        if self.exclude_operator_qids:
-            others = " ".join(f"wd:{q}" for q in self.exclude_operator_qids)
-            instance_filter += (
-                f"\n  FILTER NOT EXISTS {{ VALUES ?other {{ {others} }} "
-                "?ship wdt:P137 ?other . }"
-            )
         imo_filter = "?ship wdt:P458 ?requiredImo ." if self.require_imo else ""
         query = (
             SPARQL_QUERY.replace("{entity_values}", values)
@@ -278,13 +260,14 @@ class WikidataOperatorSpider(scrapy.Spider):
                 or merged.get("ship_name")
                 or self._pick_label(entity)
             )
-            # Name pattern filter (if pattern given).
-            if self.pattern_re and not self.pattern_re.search(merged["ship_name"] or ""):
-                continue
+            # Leave out another service's ships by name.
             if self.exclude_name_pattern and any(
                 re.match(self.exclude_name_pattern, name or "")
                 for name in (merged["ship_name"], self._pick_label(entity))
             ):
+                continue
+            # Checked here because a SPARQL filter can time out a large query.
+            if self._current_operators(entity) & set(self.exclude_operator_qids):
                 continue
             if (self.current_only and self.exclude_decommissioned
                     and self._is_decommissioned(entity)):
@@ -356,6 +339,23 @@ class WikidataOperatorSpider(scrapy.Spider):
         for label in labels.values():
             return label["value"]
         return None
+
+    @staticmethod
+    def _current_operators(entity):
+        """QIDs of the operators (P137) whose statements apply today."""
+        today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+        operators = set()
+        for statement in (entity.get("claims") or {}).get("P137", []):
+            ended = any(
+                snak.get("snaktype") == "somevalue"
+                or snak.get("snaktype") == "value"
+                and snak["datavalue"]["value"]["time"].lstrip("+")[:10] <= today
+                for snak in (statement.get("qualifiers") or {}).get("P582", [])
+            )
+            value = statement.get("mainsnak", {}).get("datavalue", {}).get("value", {})
+            if statement.get("rank") != "deprecated" and not ended and "id" in value:
+                operators.add(value["id"])
+        return operators
 
     @staticmethod
     def _is_decommissioned(entity):

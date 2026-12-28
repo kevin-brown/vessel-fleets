@@ -31,7 +31,12 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[4]
 sys.path.insert(0, str(ROOT))
-from vessel_scraper.spiders import wikidata_operators  # noqa: F401  registers fleets
+from vessel_scraper.spiders import (  # noqa: F401  registers fleets
+    wikidata_cruises,
+    wikidata_ferries,
+    wikidata_military,
+    wikidata_operators,
+)
 from vessel_scraper.spiders.wikidata import WikidataOperatorSpider
 
 UA = "fleet-review/1.0 (generic research client)"
@@ -299,9 +304,12 @@ def parse_line(tokens):
     if head == "REMOVE_QUAL" and len(tokens) == 6:
         return {"op": "unqualify", "item": tokens[1], "prop": tokens[2],
                 "value": from_token(tokens[3]), "qual": (tokens[4], from_token(tokens[5]))}
-    if head.startswith("-") and len(tokens) > 2 and re.fullmatch(r"A[a-z-]+", tokens[1]):
-        command = parse_line([head[1:], *tokens[1:]])
-        return {**command, "op": "unalias"}
+    if re.fullmatch(r"-Q\d+", head) and re.fullmatch(r"A[a-z-]+", tokens[1]):
+        texts = [re.fullmatch(r'"(.*)"', t) for t in tokens[2:]]
+        if not texts or not all(texts):
+            raise ValueError("labels, aliases and descriptions need quoted text")
+        return {"op": "unalias", "item": head[1:], "lang": tokens[1][1:],
+                "texts": [m[1] for m in texts]}
     plus = head.startswith("+")
     subject = head.lstrip("+")
     if not re.fullmatch(r"Q\d+|LAST", subject):
@@ -419,14 +427,19 @@ def is_live(command, item, later, renamed=frozenset()):
         return bool(same_lang) or item["labels"].get(command["lang"]) == command["texts"][0]
     if op == "description":
         return bool(same_lang) or item["descriptions"].get(command["lang"]) == command["texts"][0]
+    def changed_later(by):
+        return {t for c in later if c["op"] == by and c["item"] == command["item"]
+                and c["lang"] == command["lang"] for t in c["texts"]}
+
+    if op == "unalias":
+        have = set(item["aliases"].get(command["lang"], []))
+        return not (set(command["texts"]) - changed_later("alias")) & have
     if op == "alias":
         have = list(item["aliases"].get(command["lang"], []))
         # The label stands in for an alias only if the batch leaves it alone.
         if (command["item"], command["lang"]) not in renamed:
             have.append(item["labels"].get(command["lang"]))
-        return set(command["texts"]) <= set(have)
-    if op == "unalias":
-        return not set(command["texts"]) & set(item["aliases"].get(command["lang"], []))
+        return set(command["texts"]) - changed_later("unalias") <= set(have)
     if op == "delete":
         return not any(s["id"] == command["sid"] for v in item["claims"].values() for s in v)
 
@@ -488,7 +501,7 @@ def fleet_spider(slug):
         if spider.default_fleet_slug == slug:
             return spider
         pending += spider.__subclasses__()
-    sys.exit(f"no spider has the fleet slug {slug!r}; see spiders/wikidata_operators.py")
+    sys.exit(f"no spider has the fleet slug {slug!r}; see spiders/wikidata_*.py")
 
 
 _parents = {}

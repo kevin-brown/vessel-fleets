@@ -80,4 +80,3 @@ The English index is about 290 MB, so download it once to the scratch directory.
 | Wikipedia fleet tables and ship articles | Finding candidate ships and the sources they cite |
 | [MarineTraffic](https://www.marinetraffic.com) (browser only), [VesselFinder](https://www.vesselfinder.com) | Current name, flag, MMSI and other up-to-date details. One request every 10 seconds |
 | [Wikimedia Commons](https://commons.wikimedia.org), [ShipSpotting](https://www.shipspotting.com) | Dated photos: the stern shows name and port of registry |
-| The repo's `seafarerindex` and `imwo` spiders | Open snapshots for spotting ships a roster lacks |

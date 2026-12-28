@@ -5,7 +5,7 @@ description: Investigate and update the ships of a cruise, ferry or cargo fleet.
 
 # Fleet review
 
-A fleet is the ships a company **operates**. Each has a spider in `vessel_scraper/spiders/wikidata_operators.py` that reads Wikidata and writes `data/wikidata/<slug>.csv`. To fix a list, fix Wikidata: research the facts, write QuickStatements, and let the user run them.
+A fleet is the ships a company **operates**. Each has a spider in `vessel_scraper/spiders/wikidata_*.py` that reads Wikidata and writes `data/wikidata/<slug>.csv`. To fix a list, fix Wikidata: research the facts, write QuickStatements, and let the user run them.
 
 Read these when you reach the step that needs them:
 
@@ -130,4 +130,4 @@ Anything for the user goes in `reports/`. Keep it short: what changed, the judge
 
 ## Adding a fleet
 
-Add a subclass in `vessel_scraper/spiders/wikidata_operators.py` with `name`, `default_operator`, `default_entity_qids` (every operator item the company uses), `default_fleet_slug`, and either `default_instance_of` or `require_imo = True`. Cruise fleets use the cruise ship class (`Q39804`). Ferries and most cargo fleets do better with `require_imo`. Add the spider to `README.md`.
+Add a subclass in `vessel_scraper/spiders/` (`wikidata_military.py`, `wikidata_cruises.py`, `wikidata_ferries.py`, or `wikidata_operators.py` for anything else) with `name`, `default_operator`, `default_entity_qids` (every operator item the company uses), `default_fleet_slug`, and either `default_instance_of` or `require_imo = True`. Cruise fleets subclass `WikidataCruiseOperatorSpider` in `wikidata_cruises.py`, which sets the cruise ship class (`Q39804`). Ferries and most cargo fleets do better with `require_imo`. Add the spider to `README.md`.

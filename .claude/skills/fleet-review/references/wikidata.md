@@ -75,7 +75,7 @@ Fields are separated by `|`.
 | `Q1\|P8047\|Q34\|R0` | Sets rank, written right after the value: `R+` preferred, `R0` normal, `R-` deprecated |
 | `Q1\|Len\|"Name"` | Sets a label (`Lmul` for all languages) |
 | `Q1\|Aen\|"Old name"\|"Older name"` | Adds aliases |
-| `-Q1\|Aen\|"Wrong name"` | Removes an alias |
+| `-Q1\|Aen\|"Wrong name"` | Removes an alias; the text must match exactly |
 | `Q1\|Den\|"Swedish ferry"` | Sets a description |
 | `CREATE` then `LAST\|…` | Creates an item and fills it |
 
