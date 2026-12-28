@@ -205,3 +205,5 @@ Q131401380|P11085|"2987"|S854|"https://threedecks.org/index.php?display_type=sho
 Q131401335|P11085|"3790"|S854|"https://threedecks.org/index.php?display_type=show_ship&id=3790"|S813|+2026-12-28T00:00:00Z/11
 Q131401313|P137|Q172771|P582|+1899-00-00T00:00:00Z/9|S854|"https://threedecks.org/index.php?display_type=show_ship&id=6894"|S813|+2026-12-28T00:00:00Z/11
 Q131401313|P11085|"6894"|S854|"https://threedecks.org/index.php?display_type=show_ship&id=6894"|S813|+2026-12-28T00:00:00Z/11
+Q131401059|P137|Q172771|P582|+1862-01-20T00:00:00Z/11|S854|"https://threedecks.org/index.php?display_type=show_ship&id=6874"|S813|+2026-12-28T00:00:00Z/11
+Q131401059|P11085|"6874"|S854|"https://threedecks.org/index.php?display_type=show_ship&id=6874"|S813|+2026-12-28T00:00:00Z/11
