@@ -15,9 +15,15 @@ Hercules Q143166271, Hermes Q143166272, Hera Q143166273, Hebe Q143166275, Heros
 Q143166277, Tyr Q143166279, Ran Q143166281, Eir Q143166282, Rödnäbba
 Q143166283.
 
-- There is no batch waiting. The line restoring the Navy as operator on
+- The line restoring the Navy as operator on
   Q10513202 (Gotlands långresor) was withdrawn while you investigate, along
   with any change to its class (now "cruiser"). The cruiser itself is Q2594353.
+
+## Next batch: identifiers from VesselFinder
+
+`reports/next_quickstatements.txt`, 21 lines: MMSI for 19 ships and IMO numbers
+for the tugs Hector and Hercules, each citing its VesselFinder page. Left out:
+the 46/47 series "IMO numbers" VesselFinder shows without an MMSI or position.
 
 Left to look at:
 
