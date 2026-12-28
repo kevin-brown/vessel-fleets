@@ -129,3 +129,9 @@ Q131295451|P137|Q172771|P582|+1919-11-27T00:00:00Z/11|S854|"https://www.dreadnou
 Q131295451|P137|Q172771|P582|+1919-11-27T00:00:00Z/11|S854|"https://www.naval-history.net/OWShips-WW1-10-HM_TB_037.htm"|S813|+2026-12-28T00:00:00Z/11
 -STATEMENT|Q83603741$FB4A272E-F80D-4516-A8A1-B8C27C6DAB59
 Q83603741|P137|Q143220958|S854|"https://www.shipsnostalgia.com/media/hms-navigator.94240/"|S813|+2026-12-28T00:00:00Z/11
+Q74072036|P137|Q172771|P580|+1914-08-05T00:00:00Z/11|S854|"https://www.naval-history.net/OWShips-WW1-08-HMS_Kinfauns_Castle.htm"|S813|+2026-12-28T00:00:00Z/11
+Q74072036|P137|Q172771|P582|+1915-09-16T00:00:00Z/11|S854|"https://www.naval-history.net/OWShips-WW1-08-HMS_Kinfauns_Castle.htm"|S813|+2026-12-28T00:00:00Z/11
+Q74072036|P879|"M.64"|S854|"https://www.naval-history.net/OWShips-WW1-08-HMS_Kinfauns_Castle.htm"|S813|+2026-12-28T00:00:00Z/11
+Q74072036|P137|Q172771|P580|+1914-08-05T00:00:00Z/11|S854|"https://www.dreadnoughtproject.org/tfs/index.php/H.M.S._Kinfauns_Castle_(1899)"|S813|+2026-12-28T00:00:00Z/11
+Q74072036|P137|Q172771|P582|+1915-09-16T00:00:00Z/11|S854|"https://www.dreadnoughtproject.org/tfs/index.php/H.M.S._Kinfauns_Castle_(1899)"|S813|+2026-12-28T00:00:00Z/11
+Q74072036|P879|"M.64"|S854|"https://www.dreadnoughtproject.org/tfs/index.php/H.M.S._Kinfauns_Castle_(1899)"|S813|+2026-12-28T00:00:00Z/11
