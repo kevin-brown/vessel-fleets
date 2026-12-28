@@ -304,6 +304,12 @@ def parse_line(tokens):
     if head == "REMOVE_QUAL" and len(tokens) == 6:
         return {"op": "unqualify", "item": tokens[1], "prop": tokens[2],
                 "value": from_token(tokens[3]), "qual": (tokens[4], from_token(tokens[5]))}
+    if re.fullmatch(r"-Q\d+", head) and re.fullmatch(r"A[a-z-]+", tokens[1]):
+        texts = [re.fullmatch(r'"(.*)"', t) for t in tokens[2:]]
+        if not texts or not all(texts):
+            raise ValueError("labels, aliases and descriptions need quoted text")
+        return {"op": "unalias", "item": head[1:], "lang": tokens[1][1:],
+                "texts": [m[1] for m in texts]}
     plus = head.startswith("+")
     subject = head.lstrip("+")
     if not re.fullmatch(r"Q\d+|LAST", subject):
@@ -375,6 +381,11 @@ def apply(items, command):
     elif op == "alias":
         have = item["aliases"].setdefault(command["lang"], [])
         have += [t for t in command["texts"] if t not in have]
+    elif op == "unalias":
+        have = item["aliases"].get(command["lang"], [])
+        if not set(command["texts"]) <= set(have):
+            return "no such alias"
+        item["aliases"][command["lang"]] = [t for t in have if t not in command["texts"]]
     elif op == "delete":
         for statements in item["claims"].values():
             for s in statements:
@@ -416,12 +427,19 @@ def is_live(command, item, later, renamed=frozenset()):
         return bool(same_lang) or item["labels"].get(command["lang"]) == command["texts"][0]
     if op == "description":
         return bool(same_lang) or item["descriptions"].get(command["lang"]) == command["texts"][0]
+    def changed_later(by):
+        return {t for c in later if c["op"] == by and c["item"] == command["item"]
+                and c["lang"] == command["lang"] for t in c["texts"]}
+
+    if op == "unalias":
+        have = set(item["aliases"].get(command["lang"], []))
+        return not (set(command["texts"]) - changed_later("alias")) & have
     if op == "alias":
         have = list(item["aliases"].get(command["lang"], []))
         # The label stands in for an alias only if the batch leaves it alone.
         if (command["item"], command["lang"]) not in renamed:
             have.append(item["labels"].get(command["lang"]))
-        return set(command["texts"]) <= set(have)
+        return set(command["texts"]) - changed_later("unalias") <= set(have)
     if op == "delete":
         return not any(s["id"] == command["sid"] for v in item["claims"].values() for s in v)
 
