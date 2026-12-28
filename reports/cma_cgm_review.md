@@ -17,7 +17,6 @@
 |---|---|---|
 | CMA CGM ship pages | 27 | 27 |
 | IMO GISIS | 20 | 20 |
-| Bureau Veritas | 8 | 14 |
 
 ## CMA CGM ship pages
 
@@ -76,25 +75,13 @@
 | Seatrade Belgie | 1108471 | build date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1108471) |
 | Xuan Teng Ji Yun | 1023164 | build date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1023164) |
 
-## Bureau Veritas
-
-| Ship | IMO | Could fill | Link |
-|---|---|---|---|
-| CMA CGM Andromaque | 1021116 | yard no., home port, builder | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Homere | 9362322 | yard no., home port | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Luxembourg | 1028061 | yard no., home port | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Perth | 9477787 | yard no., home port | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Rimbaud | 9635640 | yard no., home port | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM East | 9396622 | home port | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Virginia | 9351139 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Zanzibar | 9367827 | home port | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-
 ## Needs another source
 
 Their register and CMA CGM page have been read or cannot supply these (Lloyd's Register's public search gives only name, flag, owner, type and build date), or they are in neither. Home ports may be in EU MRV; yard numbers in shipbuilder releases. Mont Ventoux's builder, Visentini, has no Wikidata item.
 
 | Ship | IMO | Missing |
 |---|---|---|
+| CMA CGM Andromaque | [1021116](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1021116) | yard no., home port, builder |
 | CMA CGM Lorenzaccio | [1021104](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1021104) | yard no., home port, builder |
 | He Run Xiang Mao | [1054840](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1054840) | yard no., home port, builder |
 | Xuan Teng Ji Yun | [1023164](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1023164) | yard no., home port, builder |
@@ -104,6 +91,7 @@ Their register and CMA CGM page have been read or cannot supply these (Lloyd's R
 | CMA CGM Estoril | [9964297](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9964297) | yard no., TEU |
 | CMA CGM Etosha | [9926219](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9926219) | yard no., home port |
 | CMA CGM Le Mans | [9994125](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9994125) | yard no., TEU |
+| CMA CGM Luxembourg | [1028061](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1028061) | yard no., home port |
 | CMA CGM Masai Mara | [9925825](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9925825) | yard no., home port |
 | CMA CGM Monza | [9953808](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9953808) | yard no., TEU |
 | CMA CGM Silverstone | [9953793](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9953793) | yard no., TEU |
