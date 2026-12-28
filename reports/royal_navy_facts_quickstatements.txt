@@ -85,3 +85,5 @@ Q131303989|P1093|10512|S854|"https://www.benjidog.co.uk/MClass/Macedonia1904.php
 Q131303989|P576|+1931-00-00T00:00:00Z/9|S854|"https://www.benjidog.co.uk/MClass/Macedonia1904.php"|S813|+2026-12-28T00:00:00Z/11
 Q131303989|P879|"M.59"|S854|"https://www.dreadnoughtproject.org/tfs/index.php/H.M.S._Macedonia_(1904)"|S813|+2026-12-28T00:00:00Z/11
 Q131303989|P879|"MI.76"|S854|"https://www.dreadnoughtproject.org/tfs/index.php/H.M.S._Macedonia_(1904)"|S813|+2026-12-28T00:00:00Z/11
+Q131308181|P137|Q172771|P580|+1915-11-18T00:00:00Z/11|S854|"https://www.naval-history.net/OWShips-WW1-40-HMS_Wonganella.htm"|S813|+2026-12-28T00:00:00Z/11
+Q131308181|P1093|3848|S854|"https://www.naval-history.net/OWShips-WW1-40-HMS_Wonganella.htm"|S813|+2026-12-28T00:00:00Z/11

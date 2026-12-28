@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 63
+- **No end date:** 62
 - **A date but no source:** 2
 
 Current as of 28 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -27,13 +27,12 @@ Current as of 28 December 2026. It assumes the lines already in the other QuickS
 | HMS Investigator | [Q5632884](https://www.wikidata.org/wiki/Q5632884) | 1823 survey vessel | [article](https://en.wikipedia.org/wiki/HMS_Investigator_%281823%29) |  |
 | HMS Ranger | [Q131401338](https://www.wikidata.org/wiki/Q131401338) | 1840 Alert-class brig-sloop |  |  |
 
-### 1860 to 1913 (22)
+### 1860 to 1913 (21)
 
 | Ship | Item | Description | Wikipedia | Three Decks |
 |---|---|---|---|---|
 | HMS Melik | [Q131303085](https://www.wikidata.org/wiki/Q131303085) | 1898 Woodcock-class river gunboat |  |  |
 | HMS Merlin | [Q131308252](https://www.wikidata.org/wiki/Q131308252) | 1899 naval trawler |  |  |
-| SS Wonga Fell | [Q131308181](https://www.wikidata.org/wiki/Q131308181) | 1904 merchant ship converted to a Q-ship |  |  |
 | SS Lama | [Q131305101](https://www.wikidata.org/wiki/Q131305101) | 1905 steamship converted into armed merchant cruiser |  |  |
 | SS Lunka | [Q131305109](https://www.wikidata.org/wiki/Q131305109) | 1905 armed boarding steamer |  |  |
 | HMS Avoca | [Q131303777](https://www.wikidata.org/wiki/Q131303777) | 1907 armed merchant cruiser |  |  |
