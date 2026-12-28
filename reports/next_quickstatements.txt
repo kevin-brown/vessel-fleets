@@ -338,3 +338,79 @@ Q18763104|P2262|14.15U11573|S854|"https://www.leonardoinfo.com/libroRegistro/inf
 Q117022695|P176|Q489243|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/18084/202611"|S1476|en:"RINA Register Book: MAIRA (IMO 9203502), number 88548"|S813|+2026-12-28T00:00:00Z/11
 Q117022696|P176|Q489243|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/18083/202611"|S1476|en:"RINA Register Book: NIKOLAS (IMO 9203526), number 88547"|S813|+2026-12-28T00:00:00Z/11
 Q18763104|P532|Q26253|S854|"https://www.leonardoinfo.com/libroRegistro/infoship/23555/202611"|S1476|en:"RINA Register Book: PAULINE RUSS (IMO 9198989), number 95487"|S813|+2026-12-28T00:00:00Z/11
+Q117019717|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: HUA XIANG 936"|S813|+2026-12-27T00:00:00Z/11
+Q117019717|P3437|Q187956|P2234|1675U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: HUA XIANG 936"|S813|+2026-12-27T00:00:00Z/11
+Q117019717|P8047|Q804|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=97H3344"|S1476|en:"CCS ship registration details: HUA XIANG 936 (IMO 9159153), class number 97H3344"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q117019717$26CE7057-5C24-4E31-82EE-B06777BA41E3
+Q117019717|P2317|"3E2790"|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=97H3344"|S1476|en:"CCS ship registration details: HUA XIANG 936 (IMO 9159153), class number 97H3344"|S813|+2026-12-28T00:00:00Z/11
+Q117019717|P1093|18502|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=97H3344"|S1476|en:"CCS ship registration details: HUA XIANG 936 (IMO 9159153), class number 97H3344"|S813|+2026-12-28T00:00:00Z/11
+Q117019717|P2790|9221|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=97H3344"|S1476|en:"CCS ship registration details: HUA XIANG 936 (IMO 9159153), class number 97H3344"|S813|+2026-12-28T00:00:00Z/11
+Q117019717|P4519|24548U191118|P1013|Q1332978|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=97H3344"|S1476|en:"CCS ship registration details: HUA XIANG 936 (IMO 9159153), class number 97H3344"|S813|+2026-12-28T00:00:00Z/11
+Q117019717|P2043|193U11573|P1013|Q2358152|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=97H3344"|S1476|en:"CCS ship registration details: HUA XIANG 936 (IMO 9159153), class number 97H3344"|S813|+2026-12-28T00:00:00Z/11
+Q117019717|P2261|28U11573|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=97H3344"|S1476|en:"CCS ship registration details: HUA XIANG 936 (IMO 9159153), class number 97H3344"|S813|+2026-12-28T00:00:00Z/11
+Q117019717|P2262|9.15U11573|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=97H3344"|S1476|en:"CCS ship registration details: HUA XIANG 936 (IMO 9159153), class number 97H3344"|S813|+2026-12-28T00:00:00Z/11
+Q117011980|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: ISEACO FORTUNE"|S813|+2026-12-27T00:00:00Z/11
+Q117011980|P3437|Q187956|P2234|1367U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: ISEACO FORTUNE"|S813|+2026-12-27T00:00:00Z/11
+Q117011980|P8047|Q804|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=97U3355"|S1476|en:"CCS ship registration details: ISEACO FORTUNE (IMO 9138159), class number 97U3355"|S813|+2026-12-28T00:00:00Z/11
+Q117011980|P2317|"3FRS7"|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=97U3355"|S1476|en:"CCS ship registration details: ISEACO FORTUNE (IMO 9138159), class number 97U3355"|S813|+2026-12-28T00:00:00Z/11
+Q117011980|P1093|15075|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=97U3355"|S1476|en:"CCS ship registration details: ISEACO FORTUNE (IMO 9138159), class number 97U3355"|S813|+2026-12-28T00:00:00Z/11
+Q117011980|P2790|5976|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=97U3355"|S1476|en:"CCS ship registration details: ISEACO FORTUNE (IMO 9138159), class number 97U3355"|S813|+2026-12-28T00:00:00Z/11
+Q117011980|P4519|18585U191118|P1013|Q1332978|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=97U3355"|S1476|en:"CCS ship registration details: ISEACO FORTUNE (IMO 9138159), class number 97U3355"|S813|+2026-12-28T00:00:00Z/11
+Q117011980|P2043|166.97U11573|P1013|Q2358152|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=97U3355"|S1476|en:"CCS ship registration details: ISEACO FORTUNE (IMO 9138159), class number 97U3355"|S813|+2026-12-28T00:00:00Z/11
+Q117011980|P2261|27.3U11573|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=97U3355"|S1476|en:"CCS ship registration details: ISEACO FORTUNE (IMO 9138159), class number 97U3355"|S813|+2026-12-28T00:00:00Z/11
+Q117011980|P2262|8U11573|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=97U3355"|S1476|en:"CCS ship registration details: ISEACO FORTUNE (IMO 9138159), class number 97U3355"|S813|+2026-12-28T00:00:00Z/11
+Q117021396|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: BANGKOK"|S813|+2026-12-27T00:00:00Z/11
+Q117021396|P3437|Q187956|P2234|1620U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: BANGKOK"|S813|+2026-12-27T00:00:00Z/11
+Q117021396|P8047|Q804|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_Search.aspx"|S1476|en:"KR Register of Ships: BANGKOK (IMO 9197349)"|S813|+2026-12-28T00:00:00Z/11
+Q117021396|P2317|"3FAJ3"|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_Search.aspx"|S1476|en:"KR Register of Ships: BANGKOK (IMO 9197349)"|S813|+2026-12-28T00:00:00Z/11
+Q117021396|P1093|16986|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_Search.aspx"|S1476|en:"KR Register of Ships: BANGKOK (IMO 9197349)"|S813|+2026-12-28T00:00:00Z/11
+Q117021396|P2790|7537|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_Search.aspx"|S1476|en:"KR Register of Ships: BANGKOK (IMO 9197349)"|S813|+2026-12-28T00:00:00Z/11
+Q117021396|P4519|21184U191118|P1013|Q1332978|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_Search.aspx"|S1476|en:"KR Register of Ships: BANGKOK (IMO 9197349)"|S813|+2026-12-28T00:00:00Z/11
+Q117021396|P2043|168U11573|P1013|Q2358152|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_Search.aspx"|S1476|en:"KR Register of Ships: BANGKOK (IMO 9197349)"|S813|+2026-12-28T00:00:00Z/11
+Q117021396|P2261|27.2U11573|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_Search.aspx"|S1476|en:"KR Register of Ships: BANGKOK (IMO 9197349)"|S813|+2026-12-28T00:00:00Z/11
+Q117021396|P2262|9.215U11573|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_Search.aspx"|S1476|en:"KR Register of Ships: BANGKOK (IMO 9197349)"|S813|+2026-12-28T00:00:00Z/11
+Q117021396|P617|"640"|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_Search.aspx"|S1476|en:"KR Register of Ships: BANGKOK (IMO 9197349)"|S813|+2026-12-28T00:00:00Z/11
+Q83646944|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: NICOLA"|S813|+2026-12-27T00:00:00Z/11
+Q83646944|P3437|Q187956|P2234|847U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: NICOLA"|S813|+2026-12-27T00:00:00Z/11
+Q83646944|P8047|Q781|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_Search.aspx"|S1476|en:"KR Register of Ships: NICOLA (IMO 9179567)"|S813|+2026-12-28T00:00:00Z/11
+Q83646944|P2317|"V2BV2"|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_Search.aspx"|S1476|en:"KR Register of Ships: NICOLA (IMO 9179567)"|S813|+2026-12-28T00:00:00Z/11
+Q83646944|P1093|9068|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_Search.aspx"|S1476|en:"KR Register of Ships: NICOLA (IMO 9179567)"|S813|+2026-12-28T00:00:00Z/11
+Q83646944|P2790|4186|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_Search.aspx"|S1476|en:"KR Register of Ships: NICOLA (IMO 9179567)"|S813|+2026-12-28T00:00:00Z/11
+Q83646944|P4519|11425U191118|P1013|Q1332978|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_Search.aspx"|S1476|en:"KR Register of Ships: NICOLA (IMO 9179567)"|S813|+2026-12-28T00:00:00Z/11
+Q83646944|P2043|131.8U11573|P1013|Q2358152|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_Search.aspx"|S1476|en:"KR Register of Ships: NICOLA (IMO 9179567)"|S813|+2026-12-28T00:00:00Z/11
+Q83646944|P2261|22.8U11573|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_Search.aspx"|S1476|en:"KR Register of Ships: NICOLA (IMO 9179567)"|S813|+2026-12-28T00:00:00Z/11
+Q83646944|P2262|8U11573|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_Search.aspx"|S1476|en:"KR Register of Ships: NICOLA (IMO 9179567)"|S813|+2026-12-28T00:00:00Z/11
+Q83646944|P617|"QSJ96"|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_Search.aspx"|S1476|en:"KR Register of Ships: NICOLA (IMO 9179567)"|S813|+2026-12-28T00:00:00Z/11
+Q83646944|P176|Q53909604|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_Search.aspx"|S1476|en:"KR Register of Ships: NICOLA (IMO 9179567)"|S813|+2026-12-28T00:00:00Z/11
+Q117019740|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: ELREEDY STAR"|S813|+2026-12-27T00:00:00Z/11
+Q117019740|P3437|Q187956|P2234|1300U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: ELREEDY STAR"|S813|+2026-12-27T00:00:00Z/11
+Q117019740|P8047|Q79|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: ELREEDY STAR (IMO 9161182), classification number 989730"|S813|+2026-12-28T00:00:00Z/11
+Q117019740|P2317|"6ALJ"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: ELREEDY STAR (IMO 9161182), classification number 989730"|S813|+2026-12-28T00:00:00Z/11
+Q117019740|P1093|13066|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: ELREEDY STAR (IMO 9161182), classification number 989730"|S813|+2026-12-28T00:00:00Z/11
+Q117019740|P2790|6914|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: ELREEDY STAR (IMO 9161182), classification number 989730"|S813|+2026-12-28T00:00:00Z/11
+Q117019740|P4519|20537U191118|P1013|Q1332978|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: ELREEDY STAR (IMO 9161182), classification number 989730"|S813|+2026-12-28T00:00:00Z/11
+Q117019740|P2043|153.2U11573|P1013|Q2358152|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: ELREEDY STAR (IMO 9161182), classification number 989730"|S813|+2026-12-28T00:00:00Z/11
+Q117019740|P2261|23.6U11573|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: ELREEDY STAR (IMO 9161182), classification number 989730"|S813|+2026-12-28T00:00:00Z/11
+Q117019740|P2262|9.748U11573|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: ELREEDY STAR (IMO 9161182), classification number 989730"|S813|+2026-12-28T00:00:00Z/11
+Q117019740|P617|"696"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: ELREEDY STAR (IMO 9161182), classification number 989730"|S813|+2026-12-28T00:00:00Z/11
+Q117019740|P176|Q323531|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: ELREEDY STAR (IMO 9161182), classification number 989730"|S813|+2026-12-28T00:00:00Z/11
+Q117021866|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: SEA OF LUCK"|S813|+2026-12-27T00:00:00Z/11
+Q117021866|P3437|Q187956|P2234|1644U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: SEA OF LUCK"|S813|+2026-12-27T00:00:00Z/11
+Q117021866|P8047|Q804|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: SEA OF LUCK (IMO 9202481), classification number 009541"|S813|+2026-12-28T00:00:00Z/11
+Q117021866|P2317|"3FZM6"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: SEA OF LUCK (IMO 9202481), classification number 009541"|S813|+2026-12-28T00:00:00Z/11
+Q117021866|P1093|17167|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: SEA OF LUCK (IMO 9202481), classification number 009541"|S813|+2026-12-28T00:00:00Z/11
+Q117021866|P2790|7648|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: SEA OF LUCK (IMO 9202481), classification number 009541"|S813|+2026-12-28T00:00:00Z/11
+Q117021866|P4519|21139U191118|P1013|Q1332978|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: SEA OF LUCK (IMO 9202481), classification number 009541"|S813|+2026-12-28T00:00:00Z/11
+Q117021866|P2043|168.8U11573|P1013|Q2358152|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: SEA OF LUCK (IMO 9202481), classification number 009541"|S813|+2026-12-28T00:00:00Z/11
+Q117021866|P2261|27.2U11573|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: SEA OF LUCK (IMO 9202481), classification number 009541"|S813|+2026-12-28T00:00:00Z/11
+Q117021866|P2262|9.215U11573|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: SEA OF LUCK (IMO 9202481), classification number 009541"|S813|+2026-12-28T00:00:00Z/11
+Q117021866|P617|"643"|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: SEA OF LUCK (IMO 9202481), classification number 009541"|S813|+2026-12-28T00:00:00Z/11
+Q117019717|P532|Q3306|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=97H3344"|S1476|en:"CCS ship registration details: HUA XIANG 936 (IMO 9159153), class number 97H3344"|S813|+2026-12-28T00:00:00Z/11
+Q117011980|P532|Q3306|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=97U3355"|S1476|en:"CCS ship registration details: ISEACO FORTUNE (IMO 9138159), class number 97U3355"|S813|+2026-12-28T00:00:00Z/11
+Q117021396|P532|Q3306|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_Search.aspx"|S1476|en:"KR Register of Ships: BANGKOK (IMO 9197349)"|S813|+2026-12-28T00:00:00Z/11
+Q83646944|P532|Q36262|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_Search.aspx"|S1476|en:"KR Register of Ships: NICOLA (IMO 9179567)"|S813|+2026-12-28T00:00:00Z/11
+Q117019740|P532|Q87|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: ELREEDY STAR (IMO 9161182), classification number 989730"|S813|+2026-12-28T00:00:00Z/11
+Q117021866|P532|Q3306|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: SEA OF LUCK (IMO 9202481), classification number 009541"|S813|+2026-12-28T00:00:00Z/11
+Q117011980|P176|Q703928|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=97U3355"|S1476|en:"CCS ship registration details: ISEACO FORTUNE (IMO 9138159), class number 97U3355"|S813|+2026-12-28T00:00:00Z/11
+Q117021396|P176|Q489195|S854|"https://www.krs.co.kr/Eng/Exclusive/Ship_Search.aspx"|S1476|en:"KR Register of Ships: BANGKOK (IMO 9197349)"|S813|+2026-12-28T00:00:00Z/11
+Q117021866|P176|Q489195|S854|"https://www.classnk.or.jp/register/regships/regships.aspx"|S1476|en:"ClassNK Register of Ships: SEA OF LUCK (IMO 9202481), classification number 009541"|S813|+2026-12-28T00:00:00Z/11

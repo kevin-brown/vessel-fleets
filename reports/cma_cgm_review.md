@@ -17,13 +17,10 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 
 | Source | Ships | Items |
 |---|---|---|
-| CMA CGM ship pages | 172 | 500 |
-| IMO GISIS | 41 | 153 |
-| China Classification Society | 13 | 104 |
+| CMA CGM ship pages | 172 | 398 |
+| IMO GISIS | 24 | 68 |
 | Lloyd's Register | 17 | 43 |
 | Bureau Veritas | 17 | 40 |
-| ClassNK | 2 | 18 |
-| Korean Register | 2 | 18 |
 | ABS | 1 | 9 |
 
 ## CMA CGM ship pages
@@ -48,33 +45,16 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | CMA CGM WEST | 9396610 | operator, TEU, deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9396610/cma-cgm-west) |
 | CMA CGM ZANZIBAR | 9367827 | operator, TEU, deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9367827/cma-cgm-zanzibar) |
 | ARISTOFANIS | 1123471 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1123471/aristofanis) |
-| BANGKOK | 9197349 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9197349/bangkok) |
 | BELITAKI | 9152923 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9152923/belitaki) |
-| CHANG SHUN TAI ZHOU | 1116088 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1116088/chang-shun-tai-zhou) |
 | DE XIN SHANG HAI | 1061843 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1061843/de-xin-shang-hai) |
 | DING XIANG FU XING | 1155462 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1155462/ding-xiang-fu-xing) |
-| ELREEDY STAR | 9161182 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9161182/elreedy-star) |
 | HE RUN XIANG MAO | 1054840 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1054840/he-run-xiang-mao) |
-| HG SKYLINE | 1107348 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1107348/hg-skyline) |
-| HONG RUN YANG ZHOU | 1158658 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1158658/hong-run-yang-zhou) |
-| HUA CHUANG 66 | 1033602 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1033602/hua-chuang-66) |
-| HUA DA 618 | 1160194 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1160194/hua-da-618) |
-| HUA XIANG 936 | 9159153 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9159153/hua-xiang-936) |
-| HUA YUAN FU JIAN | 1160352 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1160352/hua-yuan-fu-jian) |
-| HUI ZHOU JIN HAI | 1138658 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1138658/hui-zhou-jin-hai) |
-| ISEACO FORTUNE | 9138159 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9138159/iseaco-fortune) |
-| JIN YU FU TONG | 1150046 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1150046/jin-yu-fu-tong) |
-| LAN HAI CHANG AN | 1032232 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1032232/lan-hai-chang-an) |
-| NICOLA | 9179567 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9179567/nicola) |
-| SEA OF LUCK | 9202481 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9202481/sea-of-luck) |
 | SEATRADE BELGIE | 1108471 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1108471/seatrade-belgie) |
 | SHUN LONG | 9159646 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9159646/shun-long) |
 | SIMPLY THE BEST | 1146631 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1146631/simply-the-best) |
 | TB TAIYUAN | 9157648 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9157648/tb-taiyuan) |
 | WADI ALRAYAN | 9208875 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208875/wadi-alrayan) |
-| XIN YONG CHANG 28 | 1140390 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1140390/xin-yong-chang-28) |
 | XUAN TENG JI YUN | 1023164 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1023164/xuan-teng-ji-yun) |
-| ZHUO YUE YUAN YANG | 1121667 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1121667/zhuo-yue-yuan-yang) |
 | CMA CGM Tokyo | 9629380 | beam, TEU, deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9629380/cma-cgm-tokyo) |
 | APL Oceania | 9436070 | beam, TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9436070/apl-oceania) |
 | CMA CGM Agatha | 9763722 | TEU, deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9763722/cma-cgm-agatha) |
@@ -101,8 +81,10 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | APL Islander | 9360142 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9360142/apl-islander) |
 | APL JEDDAH | 9234111 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234111/apl-jeddah) |
 | APL SCOTLAND | 9218662 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9218662/apl-scotland) |
+| BANGKOK | 9197349 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9197349/bangkok) |
 | BLPL TRUST | 9119660 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9119660/blpl-trust) |
 | CACHALOT | 9212022 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9212022/cachalot) |
+| CHANG SHUN TAI ZHOU | 1116088 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1116088/chang-shun-tai-zhou) |
 | CMA CGM Adventure | 9951575 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9951575/cma-cgm-adventure) |
 | CMA CGM Africa Three | 9451939 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9451939/cma-cgm-africa-three) |
 | CMA CGM Alceste | 9997036 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9997036/cma-cgm-alceste) |
@@ -181,16 +163,28 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | CMA CGM Ventania | 9376907 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9376907/cma-cgm-ventania) |
 | CMA CGM White | 9756092 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9756092/cma-cgm-white) |
 | DIMITRIS C | 9210074 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9210074/dimitris-c) |
+| ELREEDY STAR | 9161182 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9161182/elreedy-star) |
 | FLORA DELMAS | 9239862 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9239862/flora-delmas) |
+| HG SKYLINE | 1107348 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1107348/hg-skyline) |
+| HONG RUN YANG ZHOU | 1158658 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1158658/hong-run-yang-zhou) |
+| HUA CHUANG 66 | 1033602 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1033602/hua-chuang-66) |
+| HUA DA 618 | 1160194 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1160194/hua-da-618) |
+| HUA XIANG 936 | 9159153 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9159153/hua-xiang-936) |
+| HUA YUAN FU JIAN | 1160352 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1160352/hua-yuan-fu-jian) |
+| HUI ZHOU JIN HAI | 1138658 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1138658/hui-zhou-jin-hai) |
+| ISEACO FORTUNE | 9138159 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9138159/iseaco-fortune) |
 | JAGUAR | 9127007 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9127007/jaguar) |
+| JIN YU FU TONG | 1150046 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1150046/jin-yu-fu-tong) |
 | KINGSTON TRADER | 9162679 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9162679/kingston-trader) |
 | KUO CHANG | 9172313 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9172313/kuo-chang) |
 | LAKE ROTORUA | 1051680 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1051680/lake-rotorua) |
+| LAN HAI CHANG AN | 1032232 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1032232/lan-hai-chang-an) |
 | LION | 9208356 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9208356/lion) |
 | LODUR | 9219381 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9219381/lodur) |
 | LUCKY BLESSING | 9182021 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9182021/lucky-blessing) |
 | MAIRA | 9203502 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9203502/maira) |
 | MIDAS | 9002659 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9002659/midas) |
+| NICOLA | 9179567 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9179567/nicola) |
 | NIKOLAS | 9203526 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9203526/nikolas) |
 | PAULINE RUSS | 9198989 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9198989/pauline-russ) |
 | President Bush | 9938353 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938353/president-bush) |
@@ -198,43 +192,29 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | President Grant | 9938339 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938339/president-grant) |
 | President LB Johnson | 9938377 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938377/president-lb-johnson) |
 | President Monroe | 9938365 | deadweight | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938365/president-monroe) |
+| SEA OF LUCK | 9202481 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9202481/sea-of-luck) |
 | SEATRADE NEDERLAND | 1108469 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1108469/seatrade-nederland) |
 | TONSBERG | 9216999 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9216999/tonsberg) |
 | WANEN | 9155377 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9155377/wanen) |
+| XIN YONG CHANG 28 | 1140390 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1140390/xin-yong-chang-28) |
 | ZHU CHENG 01 | 1152915 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1152915/zhu-cheng-01) |
+| ZHUO YUE YUAN YANG | 1121667 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1121667/zhuo-yue-yuan-yang) |
 
 ## IMO GISIS
 
 | Ship | IMO | Could fill | Link |
 |---|---|---|---|
 | ARISTOFANIS | 1123471 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1123471) |
-| BANGKOK | 9197349 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9197349) |
 | BELITAKI | 9152923 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9152923) |
-| CHANG SHUN TAI ZHOU | 1116088 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1116088) |
 | DE XIN SHANG HAI | 1061843 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1061843) |
 | DING XIANG FU XING | 1155462 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1155462) |
-| ELREEDY STAR | 9161182 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9161182) |
 | HE RUN XIANG MAO | 1054840 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1054840) |
-| HG SKYLINE | 1107348 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1107348) |
-| HONG RUN YANG ZHOU | 1158658 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1158658) |
-| HUA CHUANG 66 | 1033602 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1033602) |
-| HUA DA 618 | 1160194 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1160194) |
-| HUA XIANG 936 | 9159153 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9159153) |
-| HUA YUAN FU JIAN | 1160352 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1160352) |
-| HUI ZHOU JIN HAI | 1138658 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1138658) |
-| ISEACO FORTUNE | 9138159 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9138159) |
-| JIN YU FU TONG | 1150046 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1150046) |
-| LAN HAI CHANG AN | 1032232 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1032232) |
-| NICOLA | 9179567 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9179567) |
-| SEA OF LUCK | 9202481 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9202481) |
 | SEATRADE BELGIE | 1108471 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1108471) |
 | SHUN LONG | 9159646 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9159646) |
 | SIMPLY THE BEST | 1146631 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1146631) |
 | TB TAIYUAN | 9157648 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9157648) |
 | WADI ALRAYAN | 9208875 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9208875) |
-| XIN YONG CHANG 28 | 1140390 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1140390) |
 | XUAN TENG JI YUN | 1023164 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1023164) |
-| ZHUO YUE YUAN YANG | 1121667 | flag, call sign, MMSI, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1121667) |
 | CMA CGM Abidjan | 9323481 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9323481) |
 | CMA CGM Figaro | 9450600 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9450600) |
 | CMA CGM Fort St Georges | 9261918 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9261918) |
@@ -248,24 +228,6 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | CMA CGM Vitoria | 9434905 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9434905) |
 | CMA CGM Xiamen | 9400069 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9400069) |
 | CMA CGM Zingaro | 9926192 | delivery date (month) | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9926192) |
-
-## China Classification Society
-
-| Ship | IMO | Could fill | Link |
-|---|---|---|---|
-| CHANG SHUN TAI ZHOU | 1116088 | deadweight, home port, builder, beam, flag, call sign, build date, tonnage | [search](https://www.ccs.org.cn/ccswzen/) |
-| HG SKYLINE | 1107348 | deadweight, home port, builder, beam, flag, call sign, build date, tonnage | [search](https://www.ccs.org.cn/ccswzen/) |
-| HONG RUN YANG ZHOU | 1158658 | deadweight, home port, builder, beam, flag, call sign, build date, tonnage | [search](https://www.ccs.org.cn/ccswzen/) |
-| HUA CHUANG 66 | 1033602 | deadweight, home port, builder, beam, flag, call sign, build date, tonnage | [search](https://www.ccs.org.cn/ccswzen/) |
-| HUA DA 618 | 1160194 | deadweight, home port, builder, beam, flag, call sign, build date, tonnage | [search](https://www.ccs.org.cn/ccswzen/) |
-| HUA XIANG 936 | 9159153 | deadweight, home port, builder, beam, flag, call sign, build date, tonnage | [search](https://www.ccs.org.cn/ccswzen/) |
-| HUA YUAN FU JIAN | 1160352 | deadweight, home port, builder, beam, flag, call sign, build date, tonnage | [search](https://www.ccs.org.cn/ccswzen/) |
-| HUI ZHOU JIN HAI | 1138658 | deadweight, home port, builder, beam, flag, call sign, build date, tonnage | [search](https://www.ccs.org.cn/ccswzen/) |
-| ISEACO FORTUNE | 9138159 | deadweight, home port, builder, beam, flag, call sign, build date, tonnage | [search](https://www.ccs.org.cn/ccswzen/) |
-| JIN YU FU TONG | 1150046 | deadweight, home port, builder, beam, flag, call sign, build date, tonnage | [search](https://www.ccs.org.cn/ccswzen/) |
-| LAN HAI CHANG AN | 1032232 | deadweight, home port, builder, beam, flag, call sign, build date, tonnage | [search](https://www.ccs.org.cn/ccswzen/) |
-| XIN YONG CHANG 28 | 1140390 | deadweight, home port, builder, beam, flag, call sign, build date, tonnage | [search](https://www.ccs.org.cn/ccswzen/) |
-| ZHUO YUE YUAN YANG | 1121667 | deadweight, home port, builder, beam, flag, call sign, build date, tonnage | [search](https://www.ccs.org.cn/ccswzen/) |
 
 ## Lloyd's Register
 
@@ -310,20 +272,6 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | CMA CGM Sorbonne | 9839210 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
 | CMA CGM Tanya | 9722704 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
 | CMA CGM Ural | 9705079 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-
-## ClassNK
-
-| Ship | IMO | Could fill | Link |
-|---|---|---|---|
-| ELREEDY STAR | 9161182 | deadweight, yard no., home port, builder, beam, flag, call sign, build date, tonnage | [search](https://www.classnk.or.jp/register/regships/regships.aspx) |
-| SEA OF LUCK | 9202481 | deadweight, yard no., home port, builder, beam, flag, call sign, build date, tonnage | [search](https://www.classnk.or.jp/register/regships/regships.aspx) |
-
-## Korean Register
-
-| Ship | IMO | Could fill | Link |
-|---|---|---|---|
-| BANGKOK | 9197349 | deadweight, yard no., home port, builder, beam, flag, call sign, build date, tonnage | [search](https://e-fleet.krs.co.kr/) |
-| NICOLA | 9179567 | deadweight, yard no., home port, builder, beam, flag, call sign, build date, tonnage | [search](https://e-fleet.krs.co.kr/) |
 
 ## ABS
 
@@ -399,35 +347,35 @@ Sources: the [CMA CGM fleet list](https://www.cmacgm-group.com/en/group/at-a-gla
 | [APL SCOTLAND](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9218662/apl-scotland) | [9218662](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9218662) | 2001 | 5,780 | On the fleet list; IACS: DNV; no Wikidata item; DNV: Singapore, call sign 9VDD3 |
 | [APL JEDDAH](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234111/apl-jeddah) | [9234111](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9234111) | 2001 | 2,478 | On the fleet list; IACS: DNV; no Wikidata item; DNV: Singapore, call sign S6HU4 |
 | [XUAN TENG JI YUN](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1023164/xuan-teng-ji-yun) | [1023164](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1023164) | 2023 | 1,318 | On the fleet list; IMO from VesselFinder; no Wikidata item |
-| [LAN HAI CHANG AN](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1032232/lan-hai-chang-an) | [1032232](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1032232) | 2024 | 2,206 | On the fleet list; IACS: CCS; no Wikidata item |
-| [HUA CHUANG 66](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1033602/hua-chuang-66) | [1033602](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1033602) | 2024 | 1,759 | On the fleet list; IACS: CCS; no Wikidata item |
+| [LAN HAI CHANG AN](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1032232/lan-hai-chang-an) | [1032232](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1032232) | 2024 | 2,206 | On the fleet list; IACS: CCS; no Wikidata item [CCS record](https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=23W0227): flag China, port YANGPU CHINA, call sign BPLF3, GT 23,875, DWT 37449.60, LOA 184.8 m, beam 30.5 m, built 2024-03-14 by Yizheng Yangzi Marine Co., Ltd.; operator there SEACON STAR FUJIAN SHIPS CO., LTD. |
+| [HUA CHUANG 66](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1033602/hua-chuang-66) | [1033602](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1033602) | 2024 | 1,759 | On the fleet list; IACS: CCS; no Wikidata item [CCS record](https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=22T0380): flag China, port Quanzhou, call sign BPLM8, GT 19,731, DWT 29164.80, LOA 171.9 m, beam 27.5 m, built 2024-05-20 by Jiangxi Huadong Shipbuilding Co., Ltd; operator there SEACON STAR FUJIAN SHIPS CO., LTD. |
 | [LAKE ROTORUA](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1051680/lake-rotorua) | [1051680](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1051680) | 2026 | 0 | On the fleet list; IACS: DNV; no Wikidata item; DNV: Liberia, call sign 5LOL4 |
 | [HE RUN XIANG MAO](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1054840/he-run-xiang-mao) | [1054840](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1054840) | 2024 | 1,510 | On the fleet list; IMO from VesselFinder; no Wikidata item |
 | [DE XIN SHANG HAI](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1061843/de-xin-shang-hai) | [1061843](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1061843) | 2024 | 2,076 | On the fleet list; IMO from VesselFinder; no Wikidata item |
-| [HG SKYLINE](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1107348/hg-skyline) | [1107348](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1107348) | 2025 | 3,316 | On the fleet list; IMO from VesselFinder; IACS: CCS, as Kawa Zhoushan; no Wikidata item |
+| [HG SKYLINE](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1107348/hg-skyline) | [1107348](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1107348) | 2025 | 3,316 | On the fleet list; IMO from VesselFinder; IACS: CCS, as Kawa Zhoushan; no Wikidata item [CCS record](https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=24R0296): flag China, port YANGPU CHINA, call sign BQBZ8, GT 39,069, DWT 61059.10, LOA 197 m, beam 34.8 m, built 2025-11-04 by Zhejiang Donghong Shipbuilding Co., Ltd; operator there Huige Shipping (Hainan) Co., Ltd. |
 | [SEATRADE NEDERLAND](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1108469/seatrade-nederland) | [1108469](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1108469) | 2026 | 1,781 | On the fleet list; IACS: BV; no Wikidata item; BV: Liberia, call sign A8KQ9 |
 | [SEATRADE BELGIE](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1108471/seatrade-belgie) | [1108471](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1108471) | 2026 | 1,781 | On the fleet list; IMO from VesselFinder; no Wikidata item |
-| [CHANG SHUN TAI ZHOU](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1116088/chang-shun-tai-zhou) | [1116088](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1116088) | 2026 | 4,810 | On the fleet list; IACS: CCS; no Wikidata item |
-| [ZHUO YUE YUAN YANG](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1121667/zhuo-yue-yuan-yang) | [1121667](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1121667) | 2025 | 2,206 | On the fleet list; IACS: CCS; no Wikidata item |
+| [CHANG SHUN TAI ZHOU](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1116088/chang-shun-tai-zhou) | [1116088](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1116088) | 2026 | 4,810 | On the fleet list; IACS: CCS; no Wikidata item [CCS record](https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=24F0861): flag China, port Shanghai, call sign BQPG9, GT 51,705, DWT 80280.00, LOA 243.98 m, beam 37.3 m, built 2026-11-25 by Yangzhou Guoyu Shipbuilding Co., Ltd.; operator there Shanghai Changhong Ships Management Co., Ltd. |
+| [ZHUO YUE YUAN YANG](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1121667/zhuo-yue-yuan-yang) | [1121667](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1121667) | 2025 | 2,206 | On the fleet list; IACS: CCS; no Wikidata item [CCS record](https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=24V0484): flag China, port YANGPU CHINA, call sign BQIP6, GT 23,978, DWT 37500.00, LOA 184.8 m, beam 30.5 m, built 2025-11-04 by Kangping Ship-buliding Company in Yizheng City; operator there Shanghai Oriental Ark Ship Management Co., Ltd. |
 | [ARISTOFANIS](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1123471/aristofanis) | [1123471](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1123471) | 2026 | 1,800 | On the fleet list; IACS: ABS; no Wikidata item |
-| [HUI ZHOU JIN HAI](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1138658/hui-zhou-jin-hai) | [1138658](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1138658) | 2026 | 2,206 | On the fleet list; IACS: CCS; Wikidata [Q84727906](https://www.wikidata.org/wiki/Q84727906) (Volunda), no operator |
-| [XIN YONG CHANG 28](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1140390/xin-yong-chang-28) | [1140390](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1140390) | 2026 | 4,626 | On the fleet list; IACS: CCS; no Wikidata item |
+| [HUI ZHOU JIN HAI](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1138658/hui-zhou-jin-hai) | [1138658](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1138658) | 2026 | 2,206 | On the fleet list; IACS: CCS; Wikidata [Q84727906](https://www.wikidata.org/wiki/Q84727906) (Volunda), no operator [CCS record](https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=24Q0548): flag China, port YANGPU CHINA, call sign BQMZ9, GT 23,989, DWT 37324.40, LOA 184.8 m, beam 30.5 m, built 2026-07-10 by Global Shipbuilding (Yangzhou) Co., Ltd.; operator there Seacon Ships Management Co., Limited (Qingdao). |
+| [XIN YONG CHANG 28](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1140390/xin-yong-chang-28) | [1140390](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1140390) | 2026 | 4,626 | On the fleet list; IACS: CCS; no Wikidata item [CCS record](https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=24R0618): flag China, port Quanzhou, call sign BQMJ4, GT 54,466, DWT 87571.50, LOA 228 m, beam 40 m, built 2026-06-11 by TAIZHOU JIANXING HEAVY INDUSTRY CO.,LTD.; operator there SHISHI YONGLI SHIPPING CO.,LTD. |
 | [SIMPLY THE BEST](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1146631/simply-the-best) | [1146631](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1146631) | – | 1,928 | On the fleet list; IMO from VesselFinder; no Wikidata item |
-| [JIN YU FU TONG](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1150046/jin-yu-fu-tong) | [1150046](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1150046) | 2026 | 2,340 | On the fleet list; IACS: CCS; no Wikidata item |
+| [JIN YU FU TONG](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1150046/jin-yu-fu-tong) | [1150046](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1150046) | 2026 | 2,340 | On the fleet list; IACS: CCS; no Wikidata item [CCS record](https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=24M0637): flag China, port YANGPU CHINA, call sign BQNU6, GT 25,204, DWT 33540.80, LOA 187.9 m, beam 30.5 m, built 2026-07-22 by Zhejiang Zhenxing Ship Repairing And Building Co., Ltd.; operator there Jintu Runyu(Hainan) Shipping Co.,Ltd. |
 | [ZHU CHENG 01](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1152915/zhu-cheng-01) | [1152915](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1152915) | 2026 | 2,206 | On the fleet list; IACS: RINA; no Wikidata item |
 | [DING XIANG FU XING](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1155462/ding-xiang-fu-xing) | [1155462](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1155462) | 2027 | 4,222 | On the fleet list; IMO from VesselFinder; no Wikidata item |
 | ZHONG KUAN OCEANGOING | – | – | 2,206 | On the fleet list; not in the IACS list by name |
-| [HONG RUN YANG ZHOU](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1158658/hong-run-yang-zhou) | [1158658](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1158658) | 2026 | 2,206 | On the fleet list; IACS: CCS; no Wikidata item |
-| [HUA DA 618](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1160194/hua-da-618) | [1160194](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1160194) | 2026 | 3,316 | On the fleet list; IACS: CCS; no Wikidata item |
-| [HUA YUAN FU JIAN](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1160352/hua-yuan-fu-jian) | [1160352](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1160352) | 2026 | 3,316 | On the fleet list; IACS: CCS; no Wikidata item |
+| [HONG RUN YANG ZHOU](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1158658/hong-run-yang-zhou) | [1158658](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1158658) | 2026 | 2,206 | On the fleet list; IACS: CCS; no Wikidata item [CCS record](https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=24C0858): flag China, port XIA MEN, call sign BQPA5, GT 23,982, DWT 37500.00, LOA 184.8 m, beam 30.5 m, built 2026-11-12 by Yizheng Kangping Ship Repair Yard; operator there XIAMEN HONGRUN SHIPPING CO., LTD. |
+| [HUA DA 618](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1160194/hua-da-618) | [1160194](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1160194) | 2026 | 3,316 | On the fleet list; IACS: CCS; no Wikidata item [CCS record](https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=24Y0717): flag China, port Quanzhou, call sign BQNB4, GT 39,069, DWT 60922.70, LOA 197 m, beam 34.8 m, built 2026-10-29 by Ningbo Boda Shipbuilding Co.,Ltd.; operator there Shishi xinda shipping co.,Itd. |
+| [HUA YUAN FU JIAN](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1160352/hua-yuan-fu-jian) | [1160352](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1160352) | 2026 | 3,316 | On the fleet list; IACS: CCS; no Wikidata item [CCS record](https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=24C0444): flag China, port Xiamen, call sign BQNK2, GT 39,069, DWT 63520.30, LOA 197 m, beam 34.8 m, built 2026-09-09 by Zhejiang Donghong Shipbuilding Co., Ltd; operator there Xiamen Shengyuan Shipping Co., Ltd. |
 | [MIDAS](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9002659/midas) | [9002659](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9002659) | 1990 | 120 | On the fleet list; IACS: DNV; Wikidata [Q15622495](https://www.wikidata.org/wiki/Q15622495), no operator; DNV: Finland, call sign OIZZ |
 | [BLPL TRUST](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9119660/blpl-trust) | [9119660](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9119660) | 1996 | 1,512 | On the fleet list; IACS: DNV; Wikidata [Q83639632](https://www.wikidata.org/wiki/Q83639632) (San Felipe), no operator; DNV: Panama, call sign 3EPK4 |
 | [JAGUAR](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9127007/jaguar) | [9127007](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9127007) | 1996 | 1,122 | On the fleet list; IACS: DNV; Wikidata [Q84265529](https://www.wikidata.org/wiki/Q84265529), no operator; DNV: Liberia, call sign 5LCR7 |
-| [ISEACO FORTUNE](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9138159/iseaco-fortune) | [9138159](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9138159) | 1997 | 1,367 | On the fleet list; IACS: CCS; Wikidata [Q117011980](https://www.wikidata.org/wiki/Q117011980), no operator |
+| [ISEACO FORTUNE](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9138159/iseaco-fortune) | [9138159](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9138159) | 1997 | 1,367 | On the fleet list; IACS: CCS; Wikidata [Q117011980](https://www.wikidata.org/wiki/Q117011980), no operator [CCS record](https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=97U3355): flag Panama, port Panama, call sign 3FRS7, GT 15,075, DWT 18585.00, LOA 166.97 m, beam 27.3 m, built 1997-09-24 by CHINA SHIPBUILDING CORP.KEELUNG SHIPYARD; operator there ISEACO INVESTMENT PTE LTD. |
 | [BELITAKI](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9152923/belitaki) | [9152923](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9152923) | 1998 | 1,684 | On the fleet list; IACS: BV; Wikidata [Q83650630](https://www.wikidata.org/wiki/Q83650630), no operator |
 | [WANEN](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9155377/wanen) | [9155377](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9155377) | 2000 | 1,738 | On the fleet list; IACS: DNV; Wikidata [Q83631993](https://www.wikidata.org/wiki/Q83631993) (Hansa Rendsburg), no operator; DNV: Liberia, call sign A8CF4 |
 | [TB TAIYUAN](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9157648/tb-taiyuan) | [9157648](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9157648) | 1997 | 3,921 | On the fleet list; IACS: BV; Wikidata [Q52345430](https://www.wikidata.org/wiki/Q52345430) (YM Hamburg), no operator |
-| [HUA XIANG 936](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9159153/hua-xiang-936) | [9159153](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9159153) | – | 1,675 | On the fleet list; IACS: CCS; Wikidata [Q117019717](https://www.wikidata.org/wiki/Q117019717), no operator |
+| [HUA XIANG 936](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9159153/hua-xiang-936) | [9159153](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9159153) | – | 1,675 | On the fleet list; IACS: CCS; Wikidata [Q117019717](https://www.wikidata.org/wiki/Q117019717), no operator [CCS record](https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=97H3344): flag Panama, port Panama, call sign 3E2790, GT 18,502, DWT 24548.00, LOA 193.03 m, beam 28 m, built 1997-08-21 by Kanasashi Co.,Ltd., Toyohashi Works; operator there Prime Master Company Limited. |
 | [SHUN LONG](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9159646/shun-long) | [9159646](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9159646) | 1998 | 1,725 | On the fleet list; IACS: Lloyd's Register; Wikidata [Q117019728](https://www.wikidata.org/wiki/Q117019728) (Diyala), no operator |
 | [ELREEDY STAR](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9161182/elreedy-star) | [9161182](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9161182) | 1998 | 1,300 | On the fleet list; IACS: ClassNK; Wikidata [Q117019740](https://www.wikidata.org/wiki/Q117019740), no operator |
 | [KINGSTON TRADER](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9162679/kingston-trader) | [9162679](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9162679) | 1997 | 864 | On the fleet list; IMO from VesselFinder; IACS: DNV, as Rainer D; DNV register confirms the name; Wikidata [Q56191687](https://www.wikidata.org/wiki/Q56191687) (Concordia); DNV: Liberia, call sign D5SC7 |
