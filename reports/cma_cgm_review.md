@@ -15,14 +15,12 @@
 
 | Source | Ships | Items |
 |---|---|---|
-| IMO GISIS | 26 | 26 |
+| IMO GISIS | 24 | 24 |
 
 ## IMO GISIS
 
 | Ship | IMO | Could fill | Link |
 |---|---|---|---|
-| CMA CGM Figaro | 9450600 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9450600) |
-| CMA CGM Fort St Georges | 9261918 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9261918) |
 | CMA CGM Ivanhoe | 9365805 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9365805) |
 | CMA CGM Malta | 9301433 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9301433) |
 | CMA CGM Mozart | 9280615 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9280615) |
