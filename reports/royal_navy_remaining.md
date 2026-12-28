@@ -51,8 +51,8 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS Combatant | [Q131400205](https://www.wikidata.org/wiki/Q131400205) | 1804 combatant-class ship-sloop |  |
 | HMS Espigle | [Q131400254](https://www.wikidata.org/wiki/Q131400254) | 1804 ship-sloop |  |
 | HMS Prince Arthur | [Q131361823](https://www.wikidata.org/wiki/Q131361823) | 1808 Cherokee-class brig-sloop |  |
-| HMS Theban | [Q130388206](https://www.wikidata.org/wiki/Q130388206) | 1809 Apollo-class fifth-rate frigate |  |
 | HMS Chatham | [Q130388160](https://www.wikidata.org/wiki/Q130388160) | 1811 Aid-class storeship |  |
+| HMS Maidstone | [Q130388217](https://www.wikidata.org/wiki/Q130388217) | 1811 Apollo-class fifth-rate frigate |  |
 | HMS Lacedemonian | [Q130600949](https://www.wikidata.org/wiki/Q130600949) | 1812 Leda-class fifth-rate frigate |  |
 | HMS Araxes | [Q130600970](https://www.wikidata.org/wiki/Q130600970) | 1813 Leda-class fifth-rate frigate |  |
 | HMS Eridanus | [Q130613730](https://www.wikidata.org/wiki/Q130613730) | 1813 Scamander-class fifth-rate frigate |  |
