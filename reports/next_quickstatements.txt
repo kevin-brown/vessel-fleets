@@ -223,3 +223,4 @@ Q131304258|P137|Q172771|P582|+1919-01-01T00:00:00Z/11|S854|"https://www.naval-hi
 Q131302919|P137|Q172771|P582|+1919-00-00T00:00:00Z/9|S854|"https://www.naval-history.net/OWShips-WW1-18-HMS_Enterprise.htm"|S813|+2026-12-28T00:00:00Z/11
 Q2124391|P137|Q172771|P582|+1915-10-27T00:00:00Z/11|S854|"https://www.dreadnoughtproject.org/tfs/index.php/H.M.S._Empress_of_Japan_(1890)"|S813|+2026-12-28T00:00:00Z/11
 Q131308261|P137|Q172771|P582|+1915-09-00T00:00:00Z/10|S854|"https://www.naval-history.net/OWShips-WW1-31-HMS_Parramatta.htm"|S813|+2026-12-28T00:00:00Z/11
+Q131305082|P137|Q172771|P582|+1919-03-00T00:00:00Z/10|S854|"https://www.rmg.co.uk/collections/objects/rmgc-object-12872"|S813|+2026-12-28T00:00:00Z/11
