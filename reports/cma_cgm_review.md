@@ -17,19 +17,13 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 
 | Source | Ships | Items |
 |---|---|---|
-| CMA CGM ship pages | 73 | 136 |
+| CMA CGM ship pages | 68 | 121 |
 | IMO GISIS | 21 | 33 |
-| Bureau Veritas | 1 | 1 |
 
 ## CMA CGM ship pages
 
 | Ship | IMO | Could fill | Link |
 |---|---|---|---|
-| CMA CGM Iskenderun | 9321902 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9321902/cma-cgm-iskenderun) |
-| CMA CGM Lekki | 9694555 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9694555/cma-cgm-lekki) |
-| CMA CGM Lisa Marie | 9729099 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9729099/cma-cgm-lisa-marie) |
-| CMA CGM Lisbon | 9431800 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9431800/cma-cgm-lisbon) |
-| CMA CGM Louga | 9745550 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9745550/cma-cgm-louga) |
 | CMA CGM Mississippi | 9679907 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9679907/cma-cgm-mississippi) |
 | CMA CGM Missouri | 9679919 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9679919/cma-cgm-missouri) |
 | CMA CGM Montoir | 9348443 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9348443/cma-cgm-montoir) |
@@ -124,12 +118,6 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | CMA CGM Vitoria | 9434905 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9434905) |
 | CMA CGM Xiamen | 9400069 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9400069) |
 | CMA CGM Zingaro | 9926192 | delivery date (month) | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9926192) |
-
-## Bureau Veritas
-
-| Ship | IMO | Could fill | Link |
-|---|---|---|---|
-| CMA CGM Lyra | 9410806 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
 
 ## Needs another source
 
