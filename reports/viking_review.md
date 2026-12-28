@@ -171,3 +171,21 @@ All 115 ships looked up, one every 20 seconds. It is a tracker, so it is cited o
 | Viking Vilhjalm | – | 07002034 | IMO |
 | Viking Vili | – | 07002026 | IMO |
 | Viking Yi Dun | 9725433 | – | deadweight |
+
+## De Binnenvaart differences
+
+[De Binnenvaart](https://www.debinnenvaart.nl) lists 56 of the river ships. Where it differs from Wikidata, or looks doubtful, the value was left out of the batch.
+
+| Ship | Fact | De Binnenvaart | Wikidata or expected |
+|---|---|---|---|
+| Viking Alsvin | shipyard | Meyer Werft in Papenburg | none |
+| Viking Eistla | shipyard | Meyer Werft in Papenburg | none |
+| Viking Embla | length | 134.83 m | 135 m |
+| Viking Mimir | beam | 11.08 m | sister ships 11.45 m |
+| Viking Mimir | length | 134.72 m | 135 m |
+| Viking Prestige | year built | 2009 | 2011 |
+| Viking Rolf | year built | 2015 | 2016 |
+| Viking Rolf | length | 134.64 m | 135 m |
+| Viking Sigyn | beam | 11.45 m | 12 m |
+| Viking Tialfi | length | 134.9 m | 135 m |
+| Viking Ullur | length | 135 m | 125 m |
