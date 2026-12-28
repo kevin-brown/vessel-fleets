@@ -12,7 +12,7 @@
 | beam | 4 | Class register |
 
 Ships lacking only TEU or deadweight are listed in `cma_pages.md`.
-143 more lack one of these although their page screenshot is already held.
+Those whose screenshots are held are in `next_quickstatements.txt`.
 
 ## Yard number, home port, builder and beam
 

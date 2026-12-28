@@ -123,3 +123,13 @@ Their pages have been read; these gaps need another source.
 | [President Grant](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938339/president-grant) | 9938339 | deadweight |
 | [President LB Johnson](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938377/president-lb-johnson) | 9938377 | deadweight |
 | [President Monroe](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938365/president-monroe) | 9938365 | deadweight |
+| [CMA CGM Monte Cristo](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1021051/cma-cgm-monte-cristo) | 1021051 | deadweight |
+| [CMA CGM Almaviva](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9450648/cma-cgm-almaviva) | 9450648 | deadweight |
+| [CMA CGM Bahia](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938248/cma-cgm-bahia) | 9938248 | deadweight |
+| [CMA CGM Belem](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938286/cma-cgm-belem) | 9938286 | deadweight |
+| [CMA CGM Amazonia](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9938298/cma-cgm-amazonia) | 9938298 | deadweight |
+| [CMA CGM Adventure](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9951575/cma-cgm-adventure) | 9951575 | deadweight |
+| [CMA CGM Alhambra](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9961336/cma-cgm-alhambra) | 9961336 | deadweight |
+| [CMA CGM Antigone](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9996989/cma-cgm-antigone) | 9996989 | deadweight |
+| [CMA CGM Berenice](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9997024/cma-cgm-berenice) | 9997024 | deadweight |
+| [CMA CGM Alceste](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9997036/cma-cgm-alceste) | 9997036 | deadweight |
