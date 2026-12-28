@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 141
+- **No end date:** 140
 - **A date but no source:** 2
 
 Current as of 27 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -133,7 +133,7 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 |---|---|---|---|
 | HMS Blunham | [Q5631611](https://www.wikidata.org/wiki/Q5631611) | 1953 Ham-class inshore minesweeper | [article](https://en.wikipedia.org/wiki/HMS_Blunham) |
 
-### Year not in the description (52)
+### Year not in the description (51)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
@@ -173,7 +173,6 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | HMS TB 37 | [Q131295451](https://www.wikidata.org/wiki/Q131295451) |  |  |
 | HMS Wolf | [Q131400747](https://www.wikidata.org/wiki/Q131400747) |  |  |
 | HMS Wolf | [Q131400754](https://www.wikidata.org/wiki/Q131400754) |  |  |
-| HMS XT 4 | [Q103928092](https://www.wikidata.org/wiki/Q103928092) | X-class midget submarine |  |
 | Hero | [Q5769632](https://www.wikidata.org/wiki/Q5769632) | cutter hired by the Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Hero) |
 | Kent | [Q5769639](https://www.wikidata.org/wiki/Q5769639) | cutter hired by the Royal Navy | [article](https://en.wikipedia.org/wiki/Hired_armed_cutter_Kent) |
 | LCT 398 | [Q103924939](https://www.wikidata.org/wiki/Q103924939) | shipwreck off the Scottish coast |  |
