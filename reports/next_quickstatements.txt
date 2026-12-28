@@ -173,7 +173,6 @@ Q84265892|Lnb|"«Cachalot»"
 Q84265892|Lpap|"Cachalot"
 Q84265892|Len|"Cachalot"
 Q84265892|Lmul|"Cachalot"
-Q84265892|Aen|"Charlotte Borchard"
 Q84265892|P1448|en:"Cachalot"|S854|"https://vesselregister.dnv.com/vesselregister/details/G94575"|S1476|en:"DNV Vessel Register: CACHALOT (IMO 9212022)"|S813|+2026-12-27T00:00:00Z/11
 Q52350190|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: LODUR"|S813|+2026-12-27T00:00:00Z/11
 Q52350190|P3437|Q187956|P2234|3091U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships"|S1476|en:"The CMA CGM Group Vessel Fleet: LODUR"|S813|+2026-12-27T00:00:00Z/11
@@ -744,7 +743,6 @@ Q143076185|P2109|37000U3320608|S854|"https://marine-offshore.bureauveritas.com/b
 +Q143076185|P3437|Q187956|P2234|13000U488021|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM SAO PAULO (IMO 9938274), register number 41308C"|S813|+2026-12-26T00:00:00Z/11
 Q143076185|P571|+2024-05-23T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM SAO PAULO (IMO 9938274), register number 41308C"|S813|+2026-12-26T00:00:00Z/11
 Q143076185|P793|Q14592615|P585|+2023-07-20T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM SAO PAULO (IMO 9938274), register number 41308C"|S813|+2026-12-26T00:00:00Z/11
-Q83632048|P8047|Q778|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: MONT VENTOUX (IMO 9129586), register number 42016W"|S813|+2026-12-26T00:00:00Z/11
 Q83632048|P2052|17U128822|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: MONT VENTOUX (IMO 9129586), register number 42016W"|S813|+2026-12-26T00:00:00Z/11
 Q83632048|P2109|11120U3320608|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: MONT VENTOUX (IMO 9129586), register number 42016W"|S813|+2026-12-26T00:00:00Z/11
 Q83632048|P571|+1996-04-01T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: MONT VENTOUX (IMO 9129586), register number 42016W"|S813|+2026-12-26T00:00:00Z/11
@@ -879,7 +877,6 @@ Q136745445|P2052|20U128822|S854|"https://marine-offshore.bureauveritas.com/bv-fl
 Q136745445|P2109|23500U3320608|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM TIGA (IMO 9938418), register number 41513A"|S813|+2026-12-26T00:00:00Z/11
 Q136745445|P571|+2025-04-03T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM TIGA (IMO 9938418), register number 41513A"|S813|+2026-12-26T00:00:00Z/11
 Q136745445|P793|Q14592615|P585|+2024-07-19T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM TIGA (IMO 9938418), register number 41513A"|S813|+2026-12-26T00:00:00Z/11
-Q15621465|P8047|Q778|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: AKNOUL (IMO 8917883), register number 17354Q"|S813|+2026-12-26T00:00:00Z/11
 Q15621465|P2052|16.5U128822|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: AKNOUL (IMO 8917883), register number 17354Q"|S813|+2026-12-26T00:00:00Z/11
 Q15621465|P2109|5920U3320608|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: AKNOUL (IMO 8917883), register number 17354Q"|S813|+2026-12-26T00:00:00Z/11
 Q15621465|P571|+1993-01-01T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: AKNOUL (IMO 8917883), register number 17354Q"|S813|+2026-12-26T00:00:00Z/11
@@ -1386,12 +1383,10 @@ Q83638036|P793|Q14592615|P585|+2009-06-16T00:00:00Z/11|S854|"https://marine-offs
 Q143076140|P571|+2025-02-11T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM BAALBECK (IMO 9977713), register number 43107H"|S813|+2026-12-26T00:00:00Z/11
 Q143076122|P571|+2024-02-02T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM BUZIOS (IMO 9938250), register number 41306A"|S813|+2026-12-26T00:00:00Z/11
 Q141255687|P571|+2021-10-19T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM HERMES (IMO 9882499), register number 37719B"|S813|+2026-12-26T00:00:00Z/11
-Q85977452|P8047|Q1014|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM LAPIS (IMO 9386495), register number 10249S"|S813|+2026-12-26T00:00:00Z/11
 Q85977452|P793|Q27581330|P585|+2009-06-17T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM LAPIS (IMO 9386495), register number 10249S"|S813|+2026-12-26T00:00:00Z/11
 Q85977452|P176|Q5629591|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM LAPIS (IMO 9386495), register number 10249S"|S813|+2026-12-26T00:00:00Z/11
 Q2931719|P571|+2005-11-25T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM OTELLO (IMO 9299628), register number 04764F"|S813|+2026-12-26T00:00:00Z/11
 Q52350310|P176|Q703928|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM SAHARA (IMO 9220861), register number 01411L"|S813|+2026-12-26T00:00:00Z/11
-Q143121289|P8047|Q30|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT JQ ADAMS (IMO 9938327), register number 41504Q"|S813|+2026-12-26T00:00:00Z/11
 Q143121289|P571|+2024-02-01T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT JQ ADAMS (IMO 9938327), register number 41504Q"|S813|+2026-12-26T00:00:00Z/11
 Q2931722|P571|+2005-12-30T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM TOSCA (IMO 9299783), register number 04760B"|S813|+2026-12-26T00:00:00Z/11
 Q5012850|P571|+2010-09-10T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM LAPEROUSE (IMO 9454412), register number 14493F"|S813|+2026-12-26T00:00:00Z/11
@@ -1425,7 +1420,6 @@ Q1023858|P2052|24.1U128822|S854|"https://marine-offshore.bureauveritas.com/bv-fl
 Q1023858|P2109|75275U3320608|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CHRISTOPHE COLOMB (IMO 9453559), register number 14111Q"|S813|+2026-12-26T00:00:00Z/11
 Q1023858|P571|+2009-11-10T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CHRISTOPHE COLOMB (IMO 9453559), register number 14111Q"|S813|+2026-12-26T00:00:00Z/11
 Q1023858|P793|Q14592615|P585|+2009-03-04T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM CHRISTOPHE COLOMB (IMO 9453559), register number 14111Q"|S813|+2026-12-26T00:00:00Z/11
-Q143121297|P8047|Q30|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT REAGAN (IMO 9938341), register number 41506S"|S813|+2026-12-26T00:00:00Z/11
 Q143121297|P571|+2024-06-06T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: PRESIDENT REAGAN (IMO 9938341), register number 41506S"|S813|+2026-12-26T00:00:00Z/11
 Q761593|P8047|Q778|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM MARCO POLO (IMO 9454436), register number 14495H"|S813|+2026-12-26T00:00:00Z/11
 Q761593|P2052|25.1U128822|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM MARCO POLO (IMO 9454436), register number 14495H"|S813|+2026-12-26T00:00:00Z/11
@@ -2330,7 +2324,6 @@ Q84255508|Aen|"Delphis Riga"
 Q84260961|Len|"CMA CGM Andalucia"
 Q84260961|Aen|"OPDR Andalucia"
 Q84260961|Lnb|"CMA CGM Andalucia"
-Q84260961|Anb|"OPDR Andalucia"
 Q84260961|Lpap|"CMA CGM Andalucia"
 Q84260961|Apap|"OPDR Andalucia"
 Q105766162|Lde|"CMA CGM Zanzibar"
@@ -2338,7 +2331,6 @@ Q105766162|Ade|"Glacier Bay"
 Q105766162|Len|"CMA CGM Zanzibar"
 Q105766162|Aen|"Glacier Bay"
 Q105766162|Lnb|"CMA CGM Zanzibar"
-Q105766162|Anb|"Glacier Bay"
 Q105766162|Lpap|"CMA CGM Zanzibar"
 Q105766162|Apap|"Glacier Bay"
 Q105767008|Lde|"CMA CGM East"
@@ -2346,7 +2338,6 @@ Q105767008|Ade|"Atlantic Silver"
 Q105767008|Len|"CMA CGM East"
 Q105767008|Aen|"Atlantic Silver"
 Q105767008|Lnb|"CMA CGM East"
-Q105767008|Anb|"Atlantic Silver"
 Q105767008|Lpap|"CMA CGM East"
 Q105767008|Apap|"Atlantic Silver"
 Q84255508|Lde|"CMA CGM Jane"
@@ -2456,19 +2447,16 @@ Q84264500|P1448|en:"CMA CGM Don Pascuale"|S854|"https://www.cmacgm-group.com/en/
 Q84261038|Len|"CMA CGM Aqaba"
 Q84261038|Aen|"ANL Elanora"
 Q84261038|Lnb|"CMA CGM Aqaba"
-Q84261038|Anb|"ANL Elanora"
 Q84261038|Lpap|"CMA CGM Aqaba"
 Q84261038|Apap|"ANL Elanora"
 Q84262261|Len|"CMA CGM Aida"
 Q84262261|Aen|"Northern Juvenile"
 Q84262261|Lnb|"CMA CGM Aida"
-Q84262261|Anb|"Northern Juvenile"
 Q84262261|Lpap|"CMA CGM Aida"
 Q84262261|Apap|"Northern Juvenile"
 Q84264500|Len|"CMA CGM Don Pascuale"
 Q84264500|Aen|"Lloyd Don Pascuale"
 Q84264500|Lnb|"CMA CGM Don Pascuale"
-Q84264500|Anb|"Lloyd Don Pascuale"
 Q84264500|Lpap|"CMA CGM Don Pascuale"
 Q84264500|Apap|"Lloyd Don Pascuale"
 Q105303504|Len|"CMA CGM Beira"
@@ -2476,7 +2464,6 @@ Q105303504|Aen|"Cosmos"
 Q105303504|Lde|"CMA CGM Beira"
 Q105303504|Ade|"Cosmos"
 Q105303504|Lnb|"CMA CGM Beira"
-Q105303504|Anb|"Cosmos"
 Q105303504|Lpap|"CMA CGM Beira"
 Q105303504|Apap|"Cosmos"
 Q84261038|Lhi|"CMA CGM अक़ाबा"
