@@ -17,10 +17,9 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 
 | Source | Ships | Items |
 |---|---|---|
-| CMA CGM ship pages | 172 | 386 |
-| IMO GISIS | 24 | 42 |
+| CMA CGM ship pages | 172 | 380 |
 | Bureau Veritas | 17 | 40 |
-| ABS | 1 | 9 |
+| IMO GISIS | 23 | 39 |
 
 ## CMA CGM ship pages
 
@@ -43,7 +42,6 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | CMA CGM VIRGINIA | 9351139 | operator, TEU, deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9351139/cma-cgm-virginia) |
 | CMA CGM WEST | 9396610 | operator, TEU, deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9396610/cma-cgm-west) |
 | CMA CGM ZANZIBAR | 9367827 | operator, TEU, deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9367827/cma-cgm-zanzibar) |
-| ARISTOFANIS | 1123471 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1123471/aristofanis) |
 | BELITAKI | 9152923 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9152923/belitaki) |
 | DE XIN SHANG HAI | 1061843 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1061843/de-xin-shang-hai) |
 | DING XIANG FU XING | 1155462 | deadweight, builder, delivery date, tonnage, beam, flag, call sign | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1155462/ding-xiang-fu-xing) |
@@ -78,6 +76,7 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | APL Islander | 9360142 | TEU | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9360142/apl-islander) |
 | APL JEDDAH | 9234111 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234111/apl-jeddah) |
 | APL SCOTLAND | 9218662 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9218662/apl-scotland) |
+| ARISTOFANIS | 1123471 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1123471/aristofanis) |
 | BANGKOK | 9197349 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9197349/bangkok) |
 | BLPL TRUST | 9119660 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9119660/blpl-trust) |
 | CACHALOT | 9212022 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9212022/cachalot) |
@@ -199,11 +198,32 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | ZHU CHENG 01 | 1152915 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1152915/zhu-cheng-01) |
 | ZHUO YUE YUAN YANG | 1121667 | delivery date | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1121667/zhuo-yue-yuan-yang) |
 
+## Bureau Veritas
+
+| Ship | IMO | Could fill | Link |
+|---|---|---|---|
+| BELITAKI | 9152923 | deadweight, yard no., home port, builder, beam, flag, call sign, build date, tonnage | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
+| TB TAIYUAN | 9157648 | deadweight, yard no., home port, builder, beam, flag, call sign, build date, tonnage | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
+| CMA CGM Lorenzaccio | 1021104 | yard no., home port, builder | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
+| CMA CGM Niagara | 9722675 | yard no., TEU, deadweight | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
+| CMA CGM Tokyo | 9629380 | beam, TEU, deadweight | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
+| CMA CGM Puget | 9248124 | yard no., deadweight | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
+| CMA CGM Arkansas | 9722651 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
+| CMA CGM Columbia | 9722663 | TEU | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
+| CMA CGM Concorde | 9839208 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
+| CMA CGM Jacques Junior | 9722716 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
+| CMA CGM Louvre | 9839143 | TEU | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
+| CMA CGM Lyra | 9410806 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
+| CMA CGM Montmartre | 9839155 | TEU | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
+| CMA CGM Osaka | 9400291 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
+| CMA CGM Sorbonne | 9839210 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
+| CMA CGM Tanya | 9722704 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
+| CMA CGM Ural | 9705079 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
+
 ## IMO GISIS
 
 | Ship | IMO | Could fill | Link |
 |---|---|---|---|
-| ARISTOFANIS | 1123471 | flag, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1123471) |
 | BELITAKI | 9152923 | flag, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9152923) |
 | DE XIN SHANG HAI | 1061843 | flag, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1061843) |
 | DING XIANG FU XING | 1155462 | flag, build date, tonnage | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1155462) |
@@ -227,34 +247,6 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 | CMA CGM Vitoria | 9434905 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9434905) |
 | CMA CGM Xiamen | 9400069 | old flag end date | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9400069) |
 | CMA CGM Zingaro | 9926192 | delivery date (month) | [particulars](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9926192) |
-
-## Bureau Veritas
-
-| Ship | IMO | Could fill | Link |
-|---|---|---|---|
-| BELITAKI | 9152923 | deadweight, yard no., home port, builder, beam, flag, call sign, build date, tonnage | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| TB TAIYUAN | 9157648 | deadweight, yard no., home port, builder, beam, flag, call sign, build date, tonnage | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Lorenzaccio | 1021104 | yard no., home port, builder | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Niagara | 9722675 | yard no., TEU, deadweight | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Tokyo | 9629380 | beam, TEU, deadweight | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Puget | 9248124 | yard no., deadweight | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Arkansas | 9722651 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Columbia | 9722663 | TEU | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Concorde | 9839208 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Jacques Junior | 9722716 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Louvre | 9839143 | TEU | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Lyra | 9410806 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Montmartre | 9839155 | TEU | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Osaka | 9400291 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Sorbonne | 9839210 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Tanya | 9722704 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| CMA CGM Ural | 9705079 | yard no. | [search](https://marine-offshore.bureauveritas.com/bv-fleet) |
-
-## ABS
-
-| Ship | IMO | Could fill | Link |
-|---|---|---|---|
-| ARISTOFANIS | 1123471 | deadweight, yard no., home port, builder, beam, flag, call sign, build date, tonnage | [record](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1123471) |
 
 ## Needs another source
 
@@ -343,7 +335,7 @@ Sources: the [CMA CGM fleet list](https://www.cmacgm-group.com/en/group/at-a-gla
 | [SEATRADE BELGIE](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1108471/seatrade-belgie) | [1108471](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1108471) | 2026 | 1,781 | On the fleet list; IMO from VesselFinder; no Wikidata item [VesselFinder record](https://www.vesselfinder.com/vessels/details/1108471): MMSI 636093444, call sign A8XC7. |
 | [CHANG SHUN TAI ZHOU](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1116088/chang-shun-tai-zhou) | [1116088](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1116088) | 2026 | 4,810 | On the fleet list; IACS: CCS; no Wikidata item [CCS record](https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=24F0861): flag China, port Shanghai, call sign BQPG9, GT 51,705, DWT 80280.00, LOA 243.98 m, beam 37.3 m, built 2026-11-25 by Yangzhou Guoyu Shipbuilding Co., Ltd.; operator there Shanghai Changhong Ships Management Co., Ltd. |
 | [ZHUO YUE YUAN YANG](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1121667/zhuo-yue-yuan-yang) | [1121667](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1121667) | 2025 | 2,206 | On the fleet list; IACS: CCS; no Wikidata item [CCS record](https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=24V0484): flag China, port YANGPU CHINA, call sign BQIP6, GT 23,978, DWT 37500.00, LOA 184.8 m, beam 30.5 m, built 2025-11-04 by Kangping Ship-buliding Company in Yizheng City; operator there Shanghai Oriental Ark Ship Management Co., Ltd. |
-| [ARISTOFANIS](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1123471/aristofanis) | [1123471](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1123471) | 2026 | 1,800 | On the fleet list; IACS: ABS; no Wikidata item [VesselFinder record](https://www.vesselfinder.com/vessels/details/1123471): MMSI 538013026, call sign V7B3637. |
+| [ARISTOFANIS](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1123471/aristofanis) | [1123471](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1123471) | 2026 | 1,800 | On the fleet list; IACS: ABS; no Wikidata item [VesselFinder record](https://www.vesselfinder.com/vessels/details/1123471): MMSI 538013026, call sign V7B3637. [ABS record](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1123471): flag Marshall Islands, port Majuro, call sign V7B3637, GT 17748, NT 8467, DWT 22465, LOA 172.09 m, beam 27.4 m, design TEU 1800, built 2026-10-28 by HD Hyundai Heavy Industries, hull 4299. |
 | [HUI ZHOU JIN HAI](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1138658/hui-zhou-jin-hai) | [1138658](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1138658) | 2026 | 2,206 | On the fleet list; IACS: CCS; Wikidata [Q84727906](https://www.wikidata.org/wiki/Q84727906) (Volunda), no operator [CCS record](https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=24Q0548): flag China, port YANGPU CHINA, call sign BQMZ9, GT 23,989, DWT 37324.40, LOA 184.8 m, beam 30.5 m, built 2026-07-10 by Global Shipbuilding (Yangzhou) Co., Ltd.; operator there Seacon Ships Management Co., Limited (Qingdao). |
 | [XIN YONG CHANG 28](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1140390/xin-yong-chang-28) | [1140390](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1140390) | 2026 | 4,626 | On the fleet list; IACS: CCS; no Wikidata item [CCS record](https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=24R0618): flag China, port Quanzhou, call sign BQMJ4, GT 54,466, DWT 87571.50, LOA 228 m, beam 40 m, built 2026-06-11 by TAIZHOU JIANXING HEAVY INDUSTRY CO.,LTD.; operator there SHISHI YONGLI SHIPPING CO.,LTD. |
 | [SIMPLY THE BEST](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/1146631/simply-the-best) | [1146631](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1146631) | – | 1,928 | On the fleet list; IMO from VesselFinder; no Wikidata item [VesselFinder record](https://www.vesselfinder.com/vessels/details/1146631): MMSI 311001950, call sign C6JQ8. |
