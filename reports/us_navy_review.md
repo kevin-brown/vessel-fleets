@@ -2,9 +2,21 @@
 
 Scope: ships operated by the United States Navy (Q11220). Military Sealift Command and the Coast Guard are separate fleets.
 
-## Batch: `next_quickstatements.txt` (6,429 lines on 1,865 items)
+## Batch run: 93303 (6,429 lines on 1,865 items)
 
-Lint: 0 errors, 0 warnings. Preview: 0 failing lines. Run the whole file, once.
+Run and verified: every line is on Wikidata, with no doubled dates and no ended statement still preferred. References were not rechecked. The run file is deleted.
+
+## Not yet run
+
+Built and lint clean, but not previewed. Preview each before running it.
+
+| File | Lines |
+|---|---|
+| `next_events_quickstatements.txt` | 1,923 |
+| `next_hull_numbers_quickstatements.txt` | 1,244 |
+| `next_official_names_quickstatements.txt` | 40 |
+| `next_builders_quickstatements.txt` | 219 |
+| `next_call_signs_quickstatements.txt` | 776 |
 
 ### 1,531 Navy operator statements ended
 
@@ -81,7 +93,7 @@ The online register lists 237 ships in commission, and all have a Wikidata item.
 
 ## What is left after the batch
 
-About 2,415 ships: the 2,408 below plus the 7 added. This is worked out from the current `us_navy.csv` minus the batch, so re-run the spider to confirm it.
+2,415 ships in the re-pulled `us_navy.csv`: the 2,408 below plus the 7 added.
 
 The year is the earliest on record for the ship (built, launched, commissioned or acquired), not the year it left. The type comes from the Wikidata hull number, class and description, so a few ships will be in the wrong row. The 7 added ships are not in the table.
 
@@ -111,7 +123,6 @@ By name prefix: 1,794 USS, 180 USNS, 137 SS, 42 HMS, 19 MV, 7 USAT and 229 other
 
 ## Not settled
 
-- **Still on the list:** `us_navy.csv` has 3,919 rows; this batch ends 1,511 of them and adds 7. A further 20 ended items have already left the list, in the re-pull that dropped shipwrecks.
 - **17 struck or disposed ships** in the online register have no usable date.
 - **SP/ID items left out:** 32 had no single matching row, 6 no full date, 8 were unclear.
 - **Ships' Data 1920 to 1938:** most entries have no number to match, and Navy names are reused too often to match on name alone.
@@ -122,3 +133,1778 @@ By name prefix: 1,794 USS, 180 USNS, 137 SS, 42 HMS, 19 MV, 7 USAT and 229 other
 
 - `Army_Hulls_ocr.pdf`: Army hull and design numbers only.
 - Shipscribe's "Auxiliary Vessel Types, 1946-1980": a menu of links.
+
+## Ships still listed that probably should not be
+
+1,729 of the 2,415 ships in the re-pulled `us_navy.csv`. Nothing here is a batch line: each still needs a source for a date. Each ship is in the first group that fits.
+
+| Group | Ships |
+|---|---|
+| The register says it is gone | 19 |
+| NavSource shows it leaving | 49 |
+| Military Sealift Command names | 179 |
+| Royal Navy names | 42 |
+| From 1945 or earlier | 1,338 |
+| From 1946 to 1991 | 102 |
+| **Total** | **1,729** |
+
+Not listed: 236 current ships in the register, 37 others from 1992 on, and 413 with no date. Some of those are probably stale too.
+
+### The register says it is gone (19)
+
+The online Naval Vessel Register lists the same name and hull number as stricken or disposed of.
+
+- [USS Abinago](https://www.wikidata.org/wiki/Q7866978): YTM 493: [register](https://www.nvr.navy.mil/nvr/getHull.htm?shipId=1162) says disposed
+- [USS Anamosa](https://www.wikidata.org/wiki/Q7867295): YTM 409: [register](https://www.nvr.navy.mil/nvr/getHull.htm?shipId=3474) says disposed
+- [SS Cape Mohican](https://www.wikidata.org/wiki/Q7393327): AKR 5065: [register](https://www.nvr.navy.mil/nvr/getHull.htm?shipId=129) says disposed
+- [SS Denebola](https://www.wikidata.org/wiki/Q7393474): AKR 289: [register](https://www.nvr.navy.mil/nvr/getHull.htm?shipId=2827) says disposed
+- [USS Eufaula](https://www.wikidata.org/wiki/Q7869240): YTB 800: [register](https://www.nvr.navy.mil/nvr/getHull.htm?shipId=1267) says disposed
+- [USS Harry L. Glucksman](https://www.wikidata.org/wiki/Q7870032): MSS 1: [register](https://www.nvr.navy.mil/nvr/getHull.htm?shipId=2517) says reclassed
+- [SS Keystone State](https://www.wikidata.org/wiki/Q7393924): ACS 1: [register](https://www.nvr.navy.mil/nvr/getHull.htm?shipId=1316) says disposed
+- [USS Kittaton](https://www.wikidata.org/wiki/Q7870822): YTM 406: [register](https://www.nvr.navy.mil/nvr/getHull.htm?shipId=1168) says disposed
+- [USS Manhattan](https://www.wikidata.org/wiki/Q11707208): YTB 779: [register](https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5439) says reclassed
+- [USS Mecosta](https://www.wikidata.org/wiki/Q7871681): YTM 392: [register](https://www.nvr.navy.mil/nvr/getHull.htm?shipId=3441) says disposed
+- [USS Neodesha](https://www.wikidata.org/wiki/Q7872185): YTB 815: [register](https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5194) says reclassed
+- [SS Regulus](https://www.wikidata.org/wiki/Q7394278): AKR 292: [register](https://www.nvr.navy.mil/nvr/getHull.htm?shipId=2702) says disposed
+- [USS Tensaw](https://www.wikidata.org/wiki/Q7874669): YTM 418: [register](https://www.nvr.navy.mil/nvr/getHull.htm?shipId=3227) says disposed
+- [Tonkawa](https://www.wikidata.org/wiki/Q7874814): YTB 786: [register](https://www.nvr.navy.mil/nvr/getHull.htm?shipId=1266) says disposed
+- [USS Tuscumbia](https://www.wikidata.org/wiki/Q7874923): YTB 762: [register](https://www.nvr.navy.mil/nvr/getHull.htm?shipId=1263) says disposed
+- [USS Wahpeton](https://www.wikidata.org/wiki/Q7875210): YTM 757: [register](https://www.nvr.navy.mil/nvr/getHull.htm?shipId=3018) says disposed
+- [USS Washtucna](https://www.wikidata.org/wiki/Q7875314): YTB 826: [register](https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5205) says reclassed
+- [USS Waxahachie](https://www.wikidata.org/wiki/Q7875363): YTB 814: [register](https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5193) says reclassed
+- [USS Yuma](https://www.wikidata.org/wiki/Q7875739): YTM 748: [register](https://www.nvr.navy.mil/nvr/getHull.htm?shipId=1133) says disposed
+
+### NavSource shows it leaving (49)
+
+The matched NavSource page has a line about the ship being struck, sold, transferred, returned or lost. It was not used in the batch, often for want of a full date or because the line is unclear.
+
+- [USS Albuquerque](https://www.wikidata.org/wiki/Q7867169): [NavSource](https://www.navsource.net/archives/12/08007.htm): Transferred on loan to Japan 30 November 1953 and renamed Tochi (PF 296)
+- [USS Ariel](https://www.wikidata.org/wiki/Q7867407): [NavSource](https://www.navsource.net/archives/09/86/86425.htm): Following the end of the war Ariel was sold at Key West, 28 June 1865
+- [USS Augusta](https://www.wikidata.org/wiki/Q3547377): [NavSource](https://www.navsource.net/archives/09/86/86110.htm): Laid up in Norfolk, mid-March 1801 and sold sometime between 1 April and 30 June of that year
+- [USS Cambridge](https://www.wikidata.org/wiki/Q2468769): [NavSource](https://www.navsource.net/archives/09/86/86128.htm): Decommissioned at Philadelphia and sold 20 June 1865
+- [USS Charlotte](https://www.wikidata.org/wiki/Q7868239): [NavSource](https://www.navsource.net/archives/09/86/86883.htm): Placed out of service at Pensacola and sold there 27 April 1867
+- [USS Cohasset](https://www.wikidata.org/wiki/Q7868432): [NavSource](https://www.navsource.net/archives/09/86/86536.htm): Transferred to Newport, R.I. in 1882 where she was sold 9 May 1892
+- [USS Courser](https://www.wikidata.org/wiki/Q7868611): [NavSource](https://www.navsource.net/archives/11/03032.htm): Struck from the Naval Register 23 September 1944
+- [USS Courtney](https://www.wikidata.org/wiki/Q7868615): [NavSource](https://www.navsource.net/archives/12/170375.htm): struck from the Navy list the same day.
+- [USS Dale](https://www.wikidata.org/wiki/Q7868719): [NavSource](https://www.navsource.net/archives/09/86/86018.htm): Final Disposition, sold in November 1921, fate unknown
+- [USS Delaware](https://www.wikidata.org/wiki/Q3547390): [NavSource](https://www.navsource.net/archives/09/86/86327.htm): Delaware returned to Baltimore, where she was sold early in June 1801
+- [USS Elizabeth](https://www.wikidata.org/wiki/Q7869110): [NavSource](https://www.navsource.net/archives/12/171092.htm): struck from the Navy list.
+- [Enterprise](https://www.wikidata.org/wiki/Q285801): [NavSource](https://www.navsource.net/archives/02/80.htm): its timeline table includes decommissioned and stricken
+- [USS Fox](https://www.wikidata.org/wiki/Q7869468): [NavSource](https://www.navsource.net/archives/09/86/86886.htm): Detached from duty, 1 June 1865, Fox was sold 28 June 1865
+- [USS Gannet](https://www.wikidata.org/wiki/Q11682148): [NavSource](https://www.navsource.net/archives/11/05290.htm): struck from the Naval Register
+- [USS George Washington](https://www.wikidata.org/wiki/Q2893092): [NavSource](https://www.navsource.net/archives/09/86/861036.htm): George Washington was sold in May 1802 by the Philadelphia Navy Agent, George Harrison
+- [USS Glance](https://www.wikidata.org/wiki/Q7869743): [NavSource](https://www.navsource.net/archives/09/86/861048.htm): She continued yard tug duties at Philadelphia until sold, 27 September 1883 at League Island, to Mr. W. H. Swi…
+- [USS Gudgeon](https://www.wikidata.org/wiki/Q6141575): [NavSource](https://www.navsource.net/archives/08/08211.htm): Final Disposition: Sunk as a result of aerial attack at 06:30 AM of 18 April 1944, from two 250 kilogram bombs…
+- [USS Humming Bird](https://www.wikidata.org/wiki/Q7870289): [NavSource](https://www.navsource.net/archives/11/03026.htm): Transferred to the Maritime Commission
+- [John F. Kennedy](https://www.wikidata.org/wiki/Q240666): [NavSource](https://www.navsource.net/archives/02/79.htm): its timeline table includes decommissioned and stricken
+- [USS LSM-86](https://www.wikidata.org/wiki/Q113553855): [NavSource](https://www.navsource.net/archives/10/14/14086.htm): Sold, 17 February 1948, to Clark Sales Co., Pittsburgh, PA.
+- [USNS Mission Los Angeles](https://www.wikidata.org/wiki/Q7866625): [NavSource](https://www.navsource.net/archives/09/19/19117.htm): Control transferred to the Military Sea Transportation Service (MSTS), 1 October 1949 and placed in service as…
+- [USS Nautilus](https://www.wikidata.org/wiki/Q7872154): [NavSource](https://www.navsource.net/archives/09/86/86525.htm): The Admiralty sold her for ?900 in August 1817. [1]A first-class share of the prize money, that of a captain,…
+- [USS Perkins](https://www.wikidata.org/wiki/Q4052266): [NavSource](https://www.navsource.net/archives/05/377.htm): Fate Sunk after collision with the Australian troop ship HMAS Duntroon
+- [USS Pledge](https://www.wikidata.org/wiki/Q7872940): [NavSource](https://www.navsource.net/archives/11/02277.htm): Struck a mine and sank 10 October 1950 off Wonsan, Korea.
+- [USS Pope](https://www.wikidata.org/wiki/Q3503562): [NavSource](https://www.navsource.net/archives/05/225.htm): Fate Sunk by gun fire from Japanese warships and aircraft
+- [USS Preble](https://www.wikidata.org/wiki/Q11705151): [NavSource](https://www.navsource.net/archives/09/86/86821.htm): Laid up after the battle, Preble was sold at Whitehall, N.Y., in July 1815
+- [USS Preston](https://www.wikidata.org/wiki/Q7873090): [NavSource](https://www.navsource.net/archives/09/86/86914.htm): The decommissioned Preston was sent to New York to be sold at public auction on 30 November 1865
+- [USS Reid](https://www.wikidata.org/wiki/Q4052274): [NavSource](https://www.navsource.net/archives/05/369.htm): Fate Sunk after being hit by 2 Kamikaze Planes in Ormoc Bay Leyte
+- [USS Runner](https://www.wikidata.org/wiki/Q6141495): [NavSource](https://www.navsource.net/archives/08/08275.htm): Sunk on 3rd patrol by a mine, June-July 1943, between Japan and Midway Island, all hands lost
+- [USS San Jacinto](https://www.wikidata.org/wiki/Q3471488): [NavSource](https://www.navsource.net/archives/09/86/86298.htm): Hulk sold at Nassau, New Providence, 17 May 1871
+- [USS SC-18](https://www.wikidata.org/wiki/Q7873660): [NavSource](https://www.navsource.net/archives/12/150018.htm): Transferred in 1920 to the War Department and reclassified as Artillery Steamer, V-6
+- [USS SC-20](https://www.wikidata.org/wiki/Q7873663): [NavSource](https://www.navsource.net/archives/12/150020.htm): Transferred in 1920 to the War Department and reclassified Artillery Steamer V-7
+- [USS Sciota](https://www.wikidata.org/wiki/Q7873918): [NavSource](https://www.navsource.net/archives/09/86/86289.htm): Raised in July 1865 and sold at public auction at New York, 25 October 1865
+- [USS Sciota](https://www.wikidata.org/wiki/Q7873920): [NavSource](https://www.navsource.net/archives/09/38/38205.htm): Struck from the Naval Register, 1 September 1962
+- [USS Scorpion](https://www.wikidata.org/wiki/Q6141545): [NavSource](https://www.navsource.net/archives/08/08278.htm): Sunk on 4th patrol by mine in January-February 1944 in the Yellow Sea, all hands lost
+- [USS Scoter](https://www.wikidata.org/wiki/Q7873928): [NavSource](https://www.navsource.net/archives/12/170020.htm): Struck from the Navy list in 1919
+- [USNS Shoshone](https://www.wikidata.org/wiki/Q11705930): [NavSource](https://www.navsource.net/archives/09/19/19151.htm): Title transferred to the Maritime Administration, 7 October 1994, downgraded to NDRF and for laid up in the Na…
+- [USS Skylark](https://www.wikidata.org/wiki/Q7874204): [NavSource](https://www.navsource.net/archives/11/02063.htm): Struck two mines off Hagushi beaches, Okinawa 28 April 1945, sank,
+- [USS Sovereign](https://www.wikidata.org/wiki/Q7874272): [NavSource](https://www.navsource.net/archives/09/86/861143.htm): Following the collapse of the Confederacy, Sovereign was sold at public auction there, 29 November 1865, to S.…
+- [USS Spitfire](https://www.wikidata.org/wiki/Q7874307): [NavSource](https://www.navsource.net/archives/09/86/86555.htm): Spitfire returned home to the United States and was sold 3 April 1816
+- [USS T. D. Horner](https://www.wikidata.org/wiki/Q7874561): [NavSource](https://www.navsource.net/archives/09/86/86616.htm): After the Civil War ended, T.D. Horner was sold by the Government, 17 August 1865
+- [USS Ticonderoga](https://www.wikidata.org/wiki/Q11659743): [NavSource](https://www.navsource.net/archives/09/86/86532.htm): Final Disposition and sold at public sale, 19 July 1825, fate unknown
+- [USS Ulua](https://www.wikidata.org/wiki/Q5234774): [NavSource](https://www.navsource.net/archives/08/08428.htm): laid down on 13 November 1943 at Philadelphia, Pa., by the Cramp Shipbuilding Co., but the curtailment of nava…
+- [USS United States](https://www.wikidata.org/wiki/Q927318): [NavSource](https://www.navsource.net/archives/09/86/86254.htm): Sunk in the Elizabeth River at Portsmouth, VA. to obstruct the passage of Union vessels in May 1862
+- [USS Vincennes](https://www.wikidata.org/wiki/Q3487983): [NavSource](https://www.navsource.net/archives/04/044/04044.htm): Fate: Sunk by Japanese gunfire 09 August 1942 during the Battle of Savo Island
+- [USS Virginia](https://www.wikidata.org/wiki/Q7875124): [NavSource](https://www.navsource.net/archives/09/86/86896.htm): Sold at public auction at New York City to Perry Brothers on 30 November, documented on 14 December and was re…
+- [USS Wanderer](https://www.wikidata.org/wiki/Q7875260): [NavSource](https://www.navsource.net/archives/09/86/86265.htm): Deteriorated rapidly during her relative inactivity, Wanderer was sold at public auction, 28 June 1865, at Key…
+- [USS Wild Goose II](https://www.wikidata.org/wiki/Q7875509): [NavSource](https://www.navsource.net/archives/12/170891.htm): Struck from the Navy list in 1920
+- [USS YMS-50](https://www.wikidata.org/wiki/Q7875675): [NavSource](https://www.navsource.net/archives/11/19050.htm): Struck a mine off Balikpapan area, Borneo (01?18'S, 116?49'E), 18 June 1945
+
+### Military Sealift Command names (179)
+
+USNS or T- hull. MSC is a separate fleet. Some of these are long gone as well.
+
+- [USNS Able](https://www.wikidata.org/wiki/Q7866485): 1989
+- [USNS Aiken Victory](https://www.wikidata.org/wiki/Q7866488): 1944
+- [USNS Alan Shepard](https://www.wikidata.org/wiki/Q5228120): 2006
+- [USNS Alatna](https://www.wikidata.org/wiki/Q7866489): 1956
+- [USNS Albert J. Myer](https://www.wikidata.org/wiki/Q11682526): 1945
+- [USNS Amelia Earhart](https://www.wikidata.org/wiki/Q7866491): 2007
+- [USNS Andrew J. Higgins](https://www.wikidata.org/wiki/Q7866493): 1985
+- [USNS Apache](https://www.wikidata.org/wiki/Q478051): 1979
+- [USNS Apalachicola](https://www.wikidata.org/wiki/Q66429800): 2021
+- [USNS Asterion](https://www.wikidata.org/wiki/Q7866498): 1944
+- [USNS Balboa](https://www.wikidata.org/wiki/Q124250345): no date
+- [USNS Bald Eagle](https://www.wikidata.org/wiki/Q7866499): 1942
+- [USNS Bartlett](https://www.wikidata.org/wiki/Q7866500): 1965
+- [USNS Benavidez](https://www.wikidata.org/wiki/Q7866501): 1999
+- [USNS Benjamin Isherwood](https://www.wikidata.org/wiki/Q7866502): 1986
+- [USNS Bethesda](https://www.wikidata.org/wiki/Q122852975): no date
+- [USNS Big Horn](https://www.wikidata.org/wiki/Q7866503): 1989
+- [USNS Bob Hope](https://www.wikidata.org/wiki/Q7866506): 1995
+- [USNS Brittin](https://www.wikidata.org/wiki/Q7866511): 1999
+- [USNS Bruce C. Heezen](https://www.wikidata.org/wiki/Q7866513): 1997
+- [USNS Bull Run](https://www.wikidata.org/wiki/Q7866514): 1943
+- [USNS Captain Arlo L. Olson](https://www.wikidata.org/wiki/Q11705900): 1945
+- [USNS Carl Brashear](https://www.wikidata.org/wiki/Q7866517): 2007
+- [USNS Catawba](https://www.wikidata.org/wiki/Q174780): 1977
+- [USNS Cesar Chavez](https://www.wikidata.org/wiki/Q11707758): 2011
+- [USNS Charles Drew](https://www.wikidata.org/wiki/Q7866518): 2009
+- [USNS Charlton](https://www.wikidata.org/wiki/Q7866520): 1999
+- [USNS Chattahoochee](https://www.wikidata.org/wiki/Q7866521): 1956
+- [USNS Cheyenne](https://www.wikidata.org/wiki/Q7866522): 1945
+- [USNS Clarksburg](https://www.wikidata.org/wiki/Q11706323): 1945
+- [USNS Coastal Crusader](https://www.wikidata.org/wiki/Q7866525): 1945
+- [USNS Coastal Sentry](https://www.wikidata.org/wiki/Q7866526): 1944
+- [USNS Colonel William J. O'Brien](https://www.wikidata.org/wiki/Q7866528): 1945
+- [USNS Comet](https://www.wikidata.org/wiki/Q7866529): 1957
+- [USNS Comfort](https://www.wikidata.org/wiki/Q738550): 1975
+- [USNS Courier](https://www.wikidata.org/wiki/Q7866533): 1961
+- [USNS Cumberland](https://www.wikidata.org/wiki/Q7866535): 1944
+- [USNS Dahl](https://www.wikidata.org/wiki/Q7866537): 1997
+- [USNS David C. Shanks](https://www.wikidata.org/wiki/Q7866538): no date
+- [USNS De Steiguer](https://www.wikidata.org/wiki/Q7866539): 1965
+- [USNS Dutton](https://www.wikidata.org/wiki/Q7866540): 1945
+- [USNS Earl Warren](https://www.wikidata.org/wiki/Q111941013): no date
+- [USNS Effective](https://www.wikidata.org/wiki/Q7866541): 1991
+- [USNS Eltanin](https://www.wikidata.org/wiki/Q3563512): 1957
+- [USNS Fall River](https://www.wikidata.org/wiki/Q11707282): 2013
+- [USNS Fisher](https://www.wikidata.org/wiki/Q7866543): 1996
+- [USNS Flyer](https://www.wikidata.org/wiki/Q7866544): 1944
+- [USNS Fred C. Ainsworth](https://www.wikidata.org/wiki/Q7866545): 1942
+- [USNS General Maurice Rose](https://www.wikidata.org/wiki/Q112008617): no date
+- [USNS General Simon B. Buckner](https://www.wikidata.org/wiki/Q110884369): no date
+- [USNS George W. Goethals](https://www.wikidata.org/wiki/Q7866549): 1941
+- [USNS Gilliland](https://www.wikidata.org/wiki/Q11707192): 1972
+- [USNS Grommet Reefer](https://www.wikidata.org/wiki/Q7866555): 1944
+- [USNS Guadalupe](https://www.wikidata.org/wiki/Q7866556): 1990
+- [USNS Gyre](https://www.wikidata.org/wiki/Q7866561): 1972
+- [USNS Henry Eckford](https://www.wikidata.org/wiki/Q7866567): 1987
+- [USNS Henry Gibbins](https://www.wikidata.org/wiki/Q7866569): 1941
+- [USNS Henry J. Kaiser](https://www.wikidata.org/wiki/Q7866572): 1984
+- [USNS Henson](https://www.wikidata.org/wiki/Q7866573): 1995
+- [USNS Howard O. Lorenzen](https://www.wikidata.org/wiki/Q7866575): 2008
+- [USNS Huntsville](https://www.wikidata.org/wiki/Q7866576): 1945
+- [USNS Impeccable](https://www.wikidata.org/wiki/Q1491599): 1992
+- [USNS Invincible](https://www.wikidata.org/wiki/Q7866580): 1986
+- [USNS James M. Gilliss](https://www.wikidata.org/wiki/Q5653894): 1961
+- [USNS John Ericsson](https://www.wikidata.org/wiki/Q7866581): 1989
+- [USNS John Lenthall](https://www.wikidata.org/wiki/Q7866584): 1985
+- [USNS John Lewis](https://www.wikidata.org/wiki/Q22935630): 2019
+- [USNS Kanawha](https://www.wikidata.org/wiki/Q11705908): 1989
+- [USNS Laramie](https://www.wikidata.org/wiki/Q7866592): 1994
+- [USNS Lawrence H. Gianella](https://www.wikidata.org/wiki/Q7866593): 1985
+- [USNS Leroy Grumman](https://www.wikidata.org/wiki/Q7866594): 1987
+- [USNS Lewis and Clark](https://www.wikidata.org/wiki/Q2468199): 2004
+- [USNS Lone Jack](https://www.wikidata.org/wiki/Q7866596): 1944
+- [USNS Loyal](https://www.wikidata.org/wiki/Q7866598): 1991
+- [USNS Lt. George W. G. Boyce](https://www.wikidata.org/wiki/Q7866597): 1945
+- [USNS Lt. James E. Robinson](https://www.wikidata.org/wiki/Q7866600): 1943
+- [USNS Lt. Raymond O. Beaudoin](https://www.wikidata.org/wiki/Q7866601): 1945
+- [USNS Lt. Robert Craig](https://www.wikidata.org/wiki/Q7866602): 1945
+- [USNS Lucy Stone](https://www.wikidata.org/wiki/Q134778000): no date
+- [USNS Lynch](https://www.wikidata.org/wiki/Q7866603): 1962
+- [USNS Marine Adder](https://www.wikidata.org/wiki/Q7866605): 1945
+- [USNS Matthew Perry](https://www.wikidata.org/wiki/Q7866609): 2008
+- [USNS Maumee](https://www.wikidata.org/wiki/Q7866610): 1955
+- [USNS Maury](https://www.wikidata.org/wiki/Q7866611): 2011
+- [USNS Medgar Evers](https://www.wikidata.org/wiki/Q7866614): 2010
+- [USNS Mendonca](https://www.wikidata.org/wiki/Q7866612): 1997
+- [USNS Mercy](https://www.wikidata.org/wiki/Q2714105): 1974
+- [USNS Michelson](https://www.wikidata.org/wiki/Q7866615): 1944
+- [USNS Milford](https://www.wikidata.org/wiki/Q11706321): 1945
+- [USNS Millinocket](https://www.wikidata.org/wiki/Q7866617): 2012
+- [USNS Mission Buenaventura](https://www.wikidata.org/wiki/Q7866618): 1944
+- [USNS Mission San Carlos](https://www.wikidata.org/wiki/Q7866628): 1943
+- [USNS Mission San Francisco](https://www.wikidata.org/wiki/Q7866631): 1945
+- [USNS Mission San Gabriel](https://www.wikidata.org/wiki/Q7866632): 1944
+- [USNS Mission San Luis Rey](https://www.wikidata.org/wiki/Q7866637): 1943
+- [USNS Mission San Miguel](https://www.wikidata.org/wiki/Q7866639): 1943
+- [USNS Mission San Rafael](https://www.wikidata.org/wiki/Q7866640): 1943
+- [USNS Mission Santa Ana](https://www.wikidata.org/wiki/Q7866641): 1944
+- [USNS Mission Santa Clara](https://www.wikidata.org/wiki/Q7866644): 1944
+- [USNS Mission Santa Cruz](https://www.wikidata.org/wiki/Q7866645): 1943
+- [USNS Mission Solano](https://www.wikidata.org/wiki/Q7866648): 1943
+- [USNS Mission Soledad](https://www.wikidata.org/wiki/Q7866649): 1943
+- [USNS Mizar](https://www.wikidata.org/wiki/Q583779): 1957
+- [USNS Mohawk](https://www.wikidata.org/wiki/Q2468193): 1979
+- [USNS Montford Point](https://www.wikidata.org/wiki/Q7866652): 2012
+- [USNS Narragansett](https://www.wikidata.org/wiki/Q1115924): 1977
+- [USNS Navajo](https://www.wikidata.org/wiki/Q72669648): no date
+- [USNS Neptune](https://www.wikidata.org/wiki/Q7866653): 1945
+- [USNS Pathfinder](https://www.wikidata.org/wiki/Q7866659): 1992
+- [USNS Patuxent](https://www.wikidata.org/wiki/Q7866660): 1991
+- [USNS Paul Buck](https://www.wikidata.org/wiki/Q7866661): 1985
+- [USNS PFC Dewayne T. Williams](https://www.wikidata.org/wiki/Q7866656): 1985
+- [USNS Phoenix](https://www.wikidata.org/wiki/Q7866666): 1945
+- [USNS Pililaau](https://www.wikidata.org/wiki/Q11708529): 1998
+- [USNS Point Loma](https://www.wikidata.org/wiki/Q107750489): 2024
+- [USNS Potomac](https://www.wikidata.org/wiki/Q7866676): no date
+- [USNS Powhatan](https://www.wikidata.org/wiki/Q2468207): 1976
+- [USNS Prevail](https://www.wikidata.org/wiki/Q7866677): 1985
+- [USNS Private Frank J. Petrarca](https://www.wikidata.org/wiki/Q7866679): 1945
+- [USNS Private John F. Thorson](https://www.wikidata.org/wiki/Q7866682): 1945
+- [USNS Private John R. Towle](https://www.wikidata.org/wiki/Q7866683): 1944
+- [USNS Private Jose F. Valdez](https://www.wikidata.org/wiki/Q11676458): 1944
+- [USNS Private Leonard C. Brostrom](https://www.wikidata.org/wiki/Q7866685): 1942
+- [USNS Provo](https://www.wikidata.org/wiki/Q7866686): 1945
+- [USNS Puerto Rico](https://www.wikidata.org/wiki/Q28433203): 2018
+- [USNS Rappahannock](https://www.wikidata.org/wiki/Q7866691): 1992
+- [USNS Red Cloud](https://www.wikidata.org/wiki/Q7866693): 1998
+- [USNS Richard E. Byrd](https://www.wikidata.org/wiki/Q7866695): 2006
+- [USNS Richard G. Matthiesen](https://www.wikidata.org/wiki/Q7866696): 1986
+- [USNS Richfield](https://www.wikidata.org/wiki/Q11705845): 1945
+- [USNS Rincon](https://www.wikidata.org/wiki/Q7866697): 1945
+- [USNS Robert D. Conrad](https://www.wikidata.org/wiki/Q11705850): 1961
+- [USNS Robert E. Peary](https://www.wikidata.org/wiki/Q7866699): 2006
+- [USNS Robert F. Kennedy](https://www.wikidata.org/wiki/Q134765150): no date
+- [USNS Rollins](https://www.wikidata.org/wiki/Q7866701): 1945
+- [USNS Sacagawea](https://www.wikidata.org/wiki/Q6127379): 2004
+- [USNS Sagitta](https://www.wikidata.org/wiki/Q7866704): 1944
+- [USNS Sampan Hitch](https://www.wikidata.org/wiki/Q7866706): 1945
+- [USNS Samuel L. Cobb](https://www.wikidata.org/wiki/Q7866707): 1985
+- [USNS Schuyler Otis Bland](https://www.wikidata.org/wiki/Q2252460): 1950
+- [USNS Sea Lift](https://www.wikidata.org/wiki/Q7866709): 1964
+- [USNS Seay](https://www.wikidata.org/wiki/Q7866711): 1997
+- [USNS Sgt. Andrew Miller](https://www.wikidata.org/wiki/Q7866712): 1945
+- [USNS Sgt. Curtis F. Shoup](https://www.wikidata.org/wiki/Q7866715): 1945
+- [USNS Sgt. George D Keathley](https://www.wikidata.org/wiki/Q7866716): 1944
+- [USNS Sgt. George Peterson](https://www.wikidata.org/wiki/Q7866717): 1945
+- [USNS Sgt. Jonah E. Kelley](https://www.wikidata.org/wiki/Q11680342): 1945
+- [USNS Sgt. Joseph E. Muller](https://www.wikidata.org/wiki/Q7866720): 1945
+- [USNS Shearwater](https://www.wikidata.org/wiki/Q7866725): 1944
+- [USNS Short Splice](https://www.wikidata.org/wiki/Q7866726): 1945
+- [USNS Shughart](https://www.wikidata.org/wiki/Q7866729): 1996
+- [USNS Silas Bent](https://www.wikidata.org/wiki/Q7866728): 1964
+- [USNS Sioux](https://www.wikidata.org/wiki/Q915557): 1979
+- [USNS Sirius](https://www.wikidata.org/wiki/Q7866731): 1965
+- [USNS Sisler](https://www.wikidata.org/wiki/Q7866732): 1997
+- [USNS Spearhead](https://www.wikidata.org/wiki/Q7866735): 2010
+- [USNS S. P. Lee](https://www.wikidata.org/wiki/Q7866702): 1966
+- [USNS Sumner](https://www.wikidata.org/wiki/Q7866740): 1992
+- [USNS Sword Knot](https://www.wikidata.org/wiki/Q7866742): 1945
+- [USNS Taurus](https://www.wikidata.org/wiki/Q7866743): 1944
+- [USNS Thomas G. Thompson](https://www.wikidata.org/wiki/Q11705853): 1963
+- [USNS Timber Hitch](https://www.wikidata.org/wiki/Q7866747): 1944
+- [USNS Tippecanoe](https://www.wikidata.org/wiki/Q7866748): 1990
+- [USNS Tonti](https://www.wikidata.org/wiki/Q11706489): 1945
+- [USNS Trenton](https://www.wikidata.org/wiki/Q16222735): 2014
+- [USNS Twin Falls](https://www.wikidata.org/wiki/Q7866752): 1944
+- [USNS Vela](https://www.wikidata.org/wiki/Q7866753): 1944
+- [USNS Victorious](https://www.wikidata.org/wiki/Q7866755): 1988
+- [USNS Wally Schirra](https://www.wikidata.org/wiki/Q5950261): 2008
+- [USNS Washington Chambers](https://www.wikidata.org/wiki/Q7866758): 2009
+- [USNS Waters](https://www.wikidata.org/wiki/Q7866759): 1991
+- [USNS Watertown](https://www.wikidata.org/wiki/Q7866760): 1944
+- [USNS Watson](https://www.wikidata.org/wiki/Q7866763): 1996
+- [USNS Wheeling](https://www.wikidata.org/wiki/Q7866764): 1945
+- [USNS Wyman](https://www.wikidata.org/wiki/Q7866768): 1968
+- [USNS Yano](https://www.wikidata.org/wiki/Q7866769): 1980
+- [USNS Yukon](https://www.wikidata.org/wiki/Q7866772): 1955
+- [USNS Yukon](https://www.wikidata.org/wiki/Q7866773): 1991
+- [USNS Zeus](https://www.wikidata.org/wiki/Q7866774): 1981
+
+### Royal Navy names (42)
+
+Probably never in US Navy service, or only before transfer. Check each one.
+
+- [HMS Affleck](https://www.wikidata.org/wiki/Q5631224): Royal Navy name
+- [HMS Alert](https://www.wikidata.org/wiki/Q65063623): Royal Navy name
+- [HMS Ambush](https://www.wikidata.org/wiki/Q5631302): Royal Navy name
+- [HMS Ariel](https://www.wikidata.org/wiki/Q5631410): Royal Navy name
+- [HMS Atalanta](https://www.wikidata.org/wiki/Q5631443): Royal Navy name
+- [HMS Begum](https://www.wikidata.org/wiki/Q5631533): Royal Navy name
+- [HMS Bentinck](https://www.wikidata.org/wiki/Q5631548): Royal Navy name
+- [HMS Berry](https://www.wikidata.org/wiki/Q5631558): Royal Navy name
+- [HMS Bligh](https://www.wikidata.org/wiki/Q5631601): Royal Navy name
+- [HMS Braithwaite](https://www.wikidata.org/wiki/Q5631652): Royal Navy name
+- [HMS Burges](https://www.wikidata.org/wiki/Q5631713): Royal Navy name
+- [HMS Calder](https://www.wikidata.org/wiki/Q5631740): Royal Navy name
+- [HMS Candytuft](https://www.wikidata.org/wiki/Q12804976): Royal Navy name
+- [HMS Chippeway](https://www.wikidata.org/wiki/Q5631880): Royal Navy name
+- [HMS Columbia](https://www.wikidata.org/wiki/Q107418514): Royal Navy name
+- [HMS Confiance](https://www.wikidata.org/wiki/Q5631935): Royal Navy name
+- [HMS Conn](https://www.wikidata.org/wiki/Q5631939): Royal Navy name
+- [HMS Deane](https://www.wikidata.org/wiki/Q5632087): Royal Navy name
+- [HMS Detroit](https://www.wikidata.org/wiki/Q5632117): Royal Navy name
+- [HMS Diligent](https://www.wikidata.org/wiki/Q22570288): Royal Navy name
+- [HMS Duke of Gloucester](https://www.wikidata.org/wiki/Q5632216): Royal Navy name
+- [HMS Epervier](https://www.wikidata.org/wiki/Q614369): Royal Navy name
+- [HMS Fencer](https://www.wikidata.org/wiki/Q74860): Royal Navy name
+- [HMS Florizel](https://www.wikidata.org/wiki/Q16974862): Royal Navy name
+- [HMS Goodson](https://www.wikidata.org/wiki/Q5632595): Royal Navy name
+- [HMS Grindall](https://www.wikidata.org/wiki/Q11713697): Royal Navy name
+- [HMS Highflyer](https://www.wikidata.org/wiki/Q5632779): Royal Navy name
+- [HMS Honesty](https://www.wikidata.org/wiki/Q5632813): Royal Navy name
+- [HMS Inglis](https://www.wikidata.org/wiki/Q5632881): Royal Navy name
+- [HMS Linaria](https://www.wikidata.org/wiki/Q5633133): Royal Navy name
+- [HMS Linnet](https://www.wikidata.org/wiki/Q5633137): Royal Navy name
+- [HMS Linnet](https://www.wikidata.org/wiki/Q5633138): Royal Navy name
+- [HMS Little Belt](https://www.wikidata.org/wiki/Q1565021): Royal Navy name
+- [HMS Loyalist](https://www.wikidata.org/wiki/Q5633203): Royal Navy name
+- [HMS Pictou](https://www.wikidata.org/wiki/Q1565193): Royal Navy name
+- [HMS Rosebay](https://www.wikidata.org/wiki/Q5634104): Royal Navy name
+- [HMS Saint Lucia](https://www.wikidata.org/wiki/Q5634167): Royal Navy name
+- [HMS Shiel](https://www.wikidata.org/wiki/Q130583272): Royal Navy name
+- [HMS Statice](https://www.wikidata.org/wiki/Q5634477): Royal Navy name
+- [HMS Tattoo](https://www.wikidata.org/wiki/Q5634573): Royal Navy name
+- [HMS Walney](https://www.wikidata.org/wiki/Q5634898): Royal Navy name
+- [HMS Zanzibar](https://www.wikidata.org/wiki/Q5635032): Royal Navy name
+
+### From 1945 or earlier (1,338)
+
+Not among the register's commissioned ships, and nothing else is known about its leaving. The year is the earliest on record.
+
+- [USS A-1](https://www.wikidata.org/wiki/Q3544619): 1917
+- [USS Aaron V. Brown](https://www.wikidata.org/wiki/Q3544660): 1861
+- [SS A. B. Hammond](https://www.wikidata.org/wiki/Q7393103): 1943
+- [SS Abner Doubleday](https://www.wikidata.org/wiki/Q7393110): 1942
+- [SS Abraham Clark](https://www.wikidata.org/wiki/Q7393111): 1941
+- [USS Absaroka](https://www.wikidata.org/wiki/Q7866984): 1917
+- [USS Absecon](https://www.wikidata.org/wiki/Q7866986): 1917
+- [USS Accohanoc](https://www.wikidata.org/wiki/Q7866994): 1945
+- [USS Achigan](https://www.wikidata.org/wiki/Q7867001): 1944
+- [USS Acoma](https://www.wikidata.org/wiki/Q7867010): 1945
+- [USS Acontius](https://www.wikidata.org/wiki/Q7867012): 1943
+- [USS Active](https://www.wikidata.org/wiki/Q7867015): 1779
+- [USS Active](https://www.wikidata.org/wiki/Q7867018): 1837
+- [USS Active](https://www.wikidata.org/wiki/Q7867020): 1917
+- [USS Adams](https://www.wikidata.org/wiki/Q3547369): 1798
+- [Adela](https://www.wikidata.org/wiki/Q4681597): 1863
+- [USS Adept](https://www.wikidata.org/wiki/Q7867035): 1944
+- [USS Adirondack](https://www.wikidata.org/wiki/Q7867037): 1862
+- [USS Admiral E. W. Eberle](https://www.wikidata.org/wiki/Q11707203): 1943
+- [USS Admiral Glass](https://www.wikidata.org/wiki/Q7867047): 1916
+- [USS Admiral H. T. Mayo](https://www.wikidata.org/wiki/Q7867049): 1944
+- [USS Admiral R. E. Coontz](https://www.wikidata.org/wiki/Q7867051): 1943
+- [USS Admiral W. S. Benson](https://www.wikidata.org/wiki/Q7867054): 1942
+- [USS Admiral W. S. Sims](https://www.wikidata.org/wiki/Q7867055): 1944
+- [USS Admittance](https://www.wikidata.org/wiki/Q11671872): 1847
+- [USS Advance](https://www.wikidata.org/wiki/Q11702436): 1917
+- [USS Advance](https://www.wikidata.org/wiki/Q7867069): 1847
+- [Adventuress](https://www.wikidata.org/wiki/Q2825403): 1913
+- [SS A. Frank Lever](https://www.wikidata.org/wiki/Q7393104): 1943
+- [SS A. J. Cermak](https://www.wikidata.org/wiki/Q7393105): 1943
+- [USS Akela](https://www.wikidata.org/wiki/Q7867114): 1918
+- [USS Ala](https://www.wikidata.org/wiki/Q7867116): 1939
+- [USS Alabama](https://www.wikidata.org/wiki/Q7867118): 1838
+- [USS Alameda](https://www.wikidata.org/wiki/Q7867132): 1883
+- [USS Alamingo](https://www.wikidata.org/wiki/Q11707236): 1944
+- [USS Alamogordo](https://www.wikidata.org/wiki/Q7867136): 1944
+- [USS Alamuchee](https://www.wikidata.org/wiki/Q11707246): 1944
+- [USS Alarka](https://www.wikidata.org/wiki/Q7867139): 1944
+- [USS Alarm](https://www.wikidata.org/wiki/Q7867140): 1873
+- [USS Albany](https://www.wikidata.org/wiki/Q7867149): 1843
+- [USS Albert Gallatin](https://www.wikidata.org/wiki/Q7867165): 1871
+- [SS Albert M. Boe](https://www.wikidata.org/wiki/Q7393131): 1945
+- [USS Alcalda](https://www.wikidata.org/wiki/Q7867172): 1917
+- [USS Alcedo](https://www.wikidata.org/wiki/Q7867171): 1917
+- [USS Algol](https://www.wikidata.org/wiki/Q7867198): 1942
+- [USS Algonquin](https://www.wikidata.org/wiki/Q7867201): 1863
+- [USS Allegheny](https://www.wikidata.org/wiki/Q7867216): 1847
+- [USS Allen](https://www.wikidata.org/wiki/Q16821301): 1814
+- [USS Alliance](https://www.wikidata.org/wiki/Q7867222): 1778
+- [Alligator](https://www.wikidata.org/wiki/Q1134427): 1862
+- [USS Alligator](https://www.wikidata.org/wiki/Q7867226): 1809
+- [USS Alligator](https://www.wikidata.org/wiki/Q7867228): 1820
+- [USS Alligator](https://www.wikidata.org/wiki/Q7867229): 1813
+- [USS Alsea](https://www.wikidata.org/wiki/Q7867247): 1942
+- [Ambrose Light](https://www.wikidata.org/wiki/Q4741816): 1885
+- [SS Amelia Earhart](https://www.wikidata.org/wiki/Q7393158): 1942
+- [USS America](https://www.wikidata.org/wiki/Q7867270): 1782
+- [SS American](https://www.wikidata.org/wiki/Q7393150): 1900
+- [USS American](https://www.wikidata.org/wiki/Q7867271): 1861
+- [SS Amerigo Vespucci](https://www.wikidata.org/wiki/Q7393151): 1944
+- [SS A. Mitchell Palmer](https://www.wikidata.org/wiki/Q7393106): 1943
+- [USS Ammonoosuc](https://www.wikidata.org/wiki/Q7867280): 1864
+- [USS Ampere](https://www.wikidata.org/wiki/Q7867282): 1943
+- [USS Anado](https://www.wikidata.org/wiki/Q7867293): 1917
+- [USS Angler](https://www.wikidata.org/wiki/Q6142945): 1942
+- [USS Annabelle](https://www.wikidata.org/wiki/Q7867311): 1917
+- [USS Antelope](https://www.wikidata.org/wiki/Q7867322): 1861
+- [USS Antietam](https://www.wikidata.org/wiki/Q7867326): 1869
+- [SS Antigua](https://www.wikidata.org/wiki/Q16222767): 1931
+- [USS Aphrodite](https://www.wikidata.org/wiki/Q7867344): 1898
+- [USS Arabia](https://www.wikidata.org/wiki/Q7867360): 1918
+- [USS Arabian](https://www.wikidata.org/wiki/Q7867361): 1918
+- [ARA Moreno](https://www.wikidata.org/wiki/Q9565): 1910
+- [USS Arctic](https://www.wikidata.org/wiki/Q11713831): 1873
+- [USS Argus](https://www.wikidata.org/wiki/Q3547372): 1803
+- [Arisan Maru](https://www.wikidata.org/wiki/Q4790874): 1944
+- [USS Arivaca](https://www.wikidata.org/wiki/Q7867415): 1944
+- [ARM Netzahualcóyotl](https://www.wikidata.org/wiki/Q4653863): 1945
+- [USS Arthur](https://www.wikidata.org/wiki/Q7867436): 1861
+- [USS Arvilla](https://www.wikidata.org/wiki/Q7867440): 1917
+- [USS Ashley](https://www.wikidata.org/wiki/Q7867449): 1942
+- [USS Ashuelot](https://www.wikidata.org/wiki/Q7867451): 1865
+- [USS Asp](https://www.wikidata.org/wiki/Q7867454): 1812
+- [USS Asp](https://www.wikidata.org/wiki/Q7867455): 1917
+- [USS Assertive](https://www.wikidata.org/wiki/Q7867459): 1941
+- [USS Aster](https://www.wikidata.org/wiki/Q7867463): 1864
+- [USS Astrea](https://www.wikidata.org/wiki/Q7867467): 1917
+- [USS ATA-214](https://www.wikidata.org/wiki/Q7866957): 1943
+- [USS ATA-215](https://www.wikidata.org/wiki/Q7866958): 1943
+- [USS Atakapa](https://www.wikidata.org/wiki/Q7867472): 1944
+- [USS ATR-46](https://www.wikidata.org/wiki/Q63967907): 1943
+- [USS Avalon](https://www.wikidata.org/wiki/Q7867514): 1908
+- [USS Avenge](https://www.wikidata.org/wiki/Q7867518): 1941
+- [USS Aventinus](https://www.wikidata.org/wiki/Q139831967): 1945
+- [USS Avery Island](https://www.wikidata.org/wiki/Q7867522): 1944
+- [USS Awatobi](https://www.wikidata.org/wiki/Q7867528): 1944
+- [USS Bab](https://www.wikidata.org/wiki/Q7867536): 1917
+- [USS Badoeng Strait](https://www.wikidata.org/wiki/Q6150200): 1944
+- [USS Bagheera](https://www.wikidata.org/wiki/Q7867543): 1917
+- [USS Bainbridge](https://www.wikidata.org/wiki/Q1603655): 1842
+- [USS Baltimore](https://www.wikidata.org/wiki/Q1994406): 1777
+- [USS Baltimore](https://www.wikidata.org/wiki/Q2479290): 1798
+- [BAP Pacocha](https://www.wikidata.org/wiki/Q4834624): 1943
+- [USS Barbara](https://www.wikidata.org/wiki/Q7867572): 1917
+- [USS Barbet](https://www.wikidata.org/wiki/Q11701961): 1941
+- [USS Barite](https://www.wikidata.org/wiki/Q7867580): 1943
+- [USS Baron DeKalb](https://www.wikidata.org/wiki/Q7867594): 1861
+- [USS Bateleur](https://www.wikidata.org/wiki/Q7867612): 1941
+- [USS Bates](https://www.wikidata.org/wiki/Q7867613): 1943
+- [USS Bauxite](https://www.wikidata.org/wiki/Q7867620): 1943
+- [Bayocean](https://www.wikidata.org/wiki/Q17985785): 1911
+- [USS Beagle](https://www.wikidata.org/wiki/Q7867629): 1822
+- [USS Bear](https://www.wikidata.org/wiki/Q7867635): 1874
+- [USS Beaufort](https://www.wikidata.org/wiki/Q7867637): 1799
+- [USS Beaumere II](https://www.wikidata.org/wiki/Q7867644): 1917
+- [USS Belle](https://www.wikidata.org/wiki/Q7867660): 1864
+- [USS Bellerophon](https://www.wikidata.org/wiki/Q7867665): 1945
+- [USS Bellona](https://www.wikidata.org/wiki/Q7867668): 1944
+- [USS Beluga](https://www.wikidata.org/wiki/Q7867673): 1917
+- [USS Benefit](https://www.wikidata.org/wiki/Q11703590): 1863
+- [SS Benjamin Harrison](https://www.wikidata.org/wiki/Q7393247): 1941
+- [SS Ben Robertson](https://www.wikidata.org/wiki/Q7393242): 1943
+- [SS Bessemer Victory](https://www.wikidata.org/wiki/Q7393255): 1945
+- [USS Betty Jane I](https://www.wikidata.org/wiki/Q7867708): 1917
+- [USS Bienville](https://www.wikidata.org/wiki/Q7867717): 1861
+- [USS Big Horn River](https://www.wikidata.org/wiki/Q18456544): 1945
+- [USS Bismarck Sea](https://www.wikidata.org/wiki/Q659127): 1944
+- [USS Black Hawk](https://www.wikidata.org/wiki/Q7867732): 1848
+- [SS Black Osprey](https://www.wikidata.org/wiki/Q11705866): 1917
+- [USS Block Island](https://www.wikidata.org/wiki/Q1130972): 1942
+- [USS Bloomer](https://www.wikidata.org/wiki/Q7867746): 1863
+- [USS Bomazeen](https://www.wikidata.org/wiki/Q7867777): 1942
+- [Bonetta](https://www.wikidata.org/wiki/Q85748186): 1800
+- [SS Booker T. Washington](https://www.wikidata.org/wiki/Q7393262): 1942
+- [USS Boston](https://www.wikidata.org/wiki/Q1893673): 1776
+- [USS Boston](https://www.wikidata.org/wiki/Q1993048): 1776
+- [USS Boston](https://www.wikidata.org/wiki/Q2410297): 1883
+- [USS Bouker No. 2](https://www.wikidata.org/wiki/Q7867801): 1904
+- [USS Bourbon](https://www.wikidata.org/wiki/Q7867805): 1783
+- [USS Boxer](https://www.wikidata.org/wiki/Q7867812): 1831
+- [USS Braziliera](https://www.wikidata.org/wiki/Q7867837): 1861
+- [USS Breaker](https://www.wikidata.org/wiki/Q7867841): 1862
+- [USS Brister](https://www.wikidata.org/wiki/Q7867868): 1943
+- [Bronenosets](https://www.wikidata.org/wiki/Q7382228): 1863
+- [USS Brough](https://www.wikidata.org/wiki/Q7867885): 1943
+- [USS Brown](https://www.wikidata.org/wiki/Q7867890): 1917
+- [BRP Datu Sikatuna](https://www.wikidata.org/wiki/Q4836404): 1942
+- [BRP Iloilo](https://www.wikidata.org/wiki/Q4836419): 1942
+- [USS Buckeye](https://www.wikidata.org/wiki/Q7867910): 1941
+- [USS Buckley](https://www.wikidata.org/wiki/Q2468729): 1942
+- [USS Buena Ventura](https://www.wikidata.org/wiki/Q7867917): 1913
+- [USS Cabot](https://www.wikidata.org/wiki/Q7867971): 1775
+- [USS Cacapon](https://www.wikidata.org/wiki/Q7867972): 1943
+- [USS Cahokia](https://www.wikidata.org/wiki/Q7867983): 1944
+- [USS Cahto](https://www.wikidata.org/wiki/Q7867984): 1944
+- [USS Calabash](https://www.wikidata.org/wiki/Q7867987): 1917
+- [USS Caledonia](https://www.wikidata.org/wiki/Q7867993): 1807
+- [USS Californian](https://www.wikidata.org/wiki/Q7868002): 1900
+- [Callao](https://www.wikidata.org/wiki/Q7573398): 1888
+- [Camanche](https://www.wikidata.org/wiki/Q5024924): 1942
+- [USS Camanche](https://www.wikidata.org/wiki/Q7868019): 1864
+- [USS Camelia](https://www.wikidata.org/wiki/Q7868028): 1863
+- [USS Camp](https://www.wikidata.org/wiki/Q7868030): 1943
+- [USS Canandaigua](https://www.wikidata.org/wiki/Q7868036): 1922
+- [USS Canonicus](https://www.wikidata.org/wiki/Q7868047): 1863
+- [USS Canonicus](https://www.wikidata.org/wiki/Q7868049): 1941
+- [USS Capelin](https://www.wikidata.org/wiki/Q1638812): 1942
+- [MV Cape Pine](https://www.wikidata.org/wiki/Q5635487): 1942
+- [USS Caracara](https://www.wikidata.org/wiki/Q7868074): 1940
+- [USS Cardinal](https://www.wikidata.org/wiki/Q7868078): 1942
+- [USS Cardinal](https://www.wikidata.org/wiki/Q9364076): 1917
+- [USS Carlinville](https://www.wikidata.org/wiki/Q7868084): 1942
+- [USS Carlisle](https://www.wikidata.org/wiki/Q7868085): 1944
+- [USS Carolina](https://www.wikidata.org/wiki/Q7868094): 1812
+- [USS Carolina](https://www.wikidata.org/wiki/Q7868096): 1906
+- [USS Castle Rock](https://www.wikidata.org/wiki/Q11705756): 1943
+- [USS Catawba](https://www.wikidata.org/wiki/Q7868151): 1864
+- [USS Cavalier](https://www.wikidata.org/wiki/Q7868162): 1942
+- [USS Cayuga County](https://www.wikidata.org/wiki/Q7868168): 1943
+- [USS Celeritas](https://www.wikidata.org/wiki/Q7868173): 1917
+- [USS Chachalaca](https://www.wikidata.org/wiki/Q7868186): 1940
+- [USS Champion](https://www.wikidata.org/wiki/Q7868199): 1777
+- [SS Charles Bulfinch](https://www.wikidata.org/wiki/Q7393349): 1943
+- [SS Charles H. Cugle](https://www.wikidata.org/wiki/Q7393352): 1945
+- [SS Charles H. Herty](https://www.wikidata.org/wiki/Q7393353): 1943
+- [USS Charles P. Crawford](https://www.wikidata.org/wiki/Q7868225): 1917
+- [USS Charles P. Kuper](https://www.wikidata.org/wiki/Q7868226): 1917
+- [USS Charleston](https://www.wikidata.org/wiki/Q2701192): 1887
+- [USS Charleston](https://www.wikidata.org/wiki/Q7868233): 1798
+- [USS Chateau Thierry](https://www.wikidata.org/wiki/Q7868250): 1919
+- [USS Chatham](https://www.wikidata.org/wiki/Q7868251): 1836
+- [USS Cheboygan County](https://www.wikidata.org/wiki/Q7868265): 1943
+- [USS Cheng Ho](https://www.wikidata.org/wiki/Q7868277): 1941
+- [USS Cherokee](https://www.wikidata.org/wiki/Q7868280): 1859
+- [USS Chesterfield County](https://www.wikidata.org/wiki/Q7868289): 1944
+- [Chilean submarine Rucumilla](https://www.wikidata.org/wiki/Q4299625): 1915
+- [USS Chillicothe](https://www.wikidata.org/wiki/Q7868319): 1862
+- [USS Chilton](https://www.wikidata.org/wiki/Q7868317): 1942
+- [USS Chincoteague](https://www.wikidata.org/wiki/Q11705741): 1941
+- [USS Chipola](https://www.wikidata.org/wiki/Q7868336): 1944
+- [USS Chippewa](https://www.wikidata.org/wiki/Q7868340): 1814
+- [USS Chippewa](https://www.wikidata.org/wiki/Q7868341): 1815
+- [USS Churchill County](https://www.wikidata.org/wiki/Q7868360): 1944
+- [USS Cigarette](https://www.wikidata.org/wiki/Q7868361): 1917
+- [USS Cinnabar](https://www.wikidata.org/wiki/Q7868370): 1944
+- [SS City of Flint](https://www.wikidata.org/wiki/Q7393374): 1919
+- [SS City of Peking](https://www.wikidata.org/wiki/Q7393386): 1874
+- [City of Seattle](https://www.wikidata.org/wiki/Q5123910): 1888
+- [SS Clara Barton](https://www.wikidata.org/wiki/Q7393408): 1942
+- [USS Clarke County](https://www.wikidata.org/wiki/Q7868388): 1943
+- [USS Clearwater County](https://www.wikidata.org/wiki/Q7868392): 1943
+- [SS Cleveland](https://www.wikidata.org/wiki/Q1100677): 1908
+- [USS Clifton](https://www.wikidata.org/wiki/Q7868402): 1861
+- [USS Cobra](https://www.wikidata.org/wiki/Q7868418): 1917
+- [USS Cochino](https://www.wikidata.org/wiki/Q123502): 1944
+- [USS Coco](https://www.wikidata.org/wiki/Q1703705): 1917
+- [USS Coconino County](https://www.wikidata.org/wiki/Q7868424): 1943
+- [USS Cohoes](https://www.wikidata.org/wiki/Q7868435): 1865
+- [USS Colington](https://www.wikidata.org/wiki/Q7868443): 1945
+- [USS Colleton](https://www.wikidata.org/wiki/Q7868444): 1945
+- [USS Colonel Kinsman](https://www.wikidata.org/wiki/Q7868448): 1862
+- [USS Colonial](https://www.wikidata.org/wiki/Q7868447): 1944
+- [USS Columbia](https://www.wikidata.org/wiki/Q11654117): 1836
+- [USS Columbus](https://www.wikidata.org/wiki/Q7868466): 1774
+- [USS Comet](https://www.wikidata.org/wiki/Q7868473): 1810
+- [USS Commodore](https://www.wikidata.org/wiki/Q7868482): 1863
+- [USS Commodore Jones](https://www.wikidata.org/wiki/Q7868490): 1863
+- [USS Concord](https://www.wikidata.org/wiki/Q11707875): 1828
+- [USS Condor](https://www.wikidata.org/wiki/Q7868507): 1942
+- [USS Confederacy](https://www.wikidata.org/wiki/Q7868516): 1778
+- [USS Congress](https://www.wikidata.org/wiki/Q2603830): 1776
+- [USS Congress](https://www.wikidata.org/wiki/Q7868522): 1777
+- [USS Congress](https://www.wikidata.org/wiki/Q931229): 1799
+- [USS Connecticut](https://www.wikidata.org/wiki/Q778722): 1799
+- [USS Connewango](https://www.wikidata.org/wiki/Q7868528): 1944
+- [USS Conqueror](https://www.wikidata.org/wiki/Q7868531): 1941
+- [USS Conquest](https://www.wikidata.org/wiki/Q7868533): 1812
+- [USS Constance II](https://www.wikidata.org/wiki/Q7868538): 1917
+- [USS Constellation](https://www.wikidata.org/wiki/Q9364084): 1923
+- [USS Cooper](https://www.wikidata.org/wiki/Q1129148): 1943
+- [USS Coronet](https://www.wikidata.org/wiki/Q7868577): 1917
+- [USS Corry](https://www.wikidata.org/wiki/Q3180303): 1940
+- [USS Corundum](https://www.wikidata.org/wiki/Q7868588): 1943
+- [USS Corwin](https://www.wikidata.org/wiki/Q7868592): 1849
+- [USS Courier](https://www.wikidata.org/wiki/Q7868603): 1861
+- [USS Courser](https://www.wikidata.org/wiki/Q7868610): 1942
+- [USS Courtenay P](https://www.wikidata.org/wiki/Q7868612): 1917
+- [USS Cowslip](https://www.wikidata.org/wiki/Q7868623): 1864
+- [USS Coyote](https://www.wikidata.org/wiki/Q7868624): 1917
+- [USS Cozy](https://www.wikidata.org/wiki/Q7868625): 1917
+- [USS Cree](https://www.wikidata.org/wiki/Q7868635): 1942
+- [USS Crocus](https://www.wikidata.org/wiki/Q7868646): 1862
+- [USS Crossbill](https://www.wikidata.org/wiki/Q7868656): 1941
+- [USS Crow](https://www.wikidata.org/wiki/Q7868658): 1942
+- [CSS Louisiana](https://www.wikidata.org/wiki/Q5014311): 1861
+- [CSS Nashville](https://www.wikidata.org/wiki/Q5014326): 1853
+- [CSS Patrick Henry](https://www.wikidata.org/wiki/Q5014335): 1859
+- [USS Curlew](https://www.wikidata.org/wiki/Q7868676): 1942
+- [USS Currituck](https://www.wikidata.org/wiki/Q7868681): 1843
+- [USS Curtis W. Howard](https://www.wikidata.org/wiki/Q7868684): 1943
+- [USS Cyane](https://www.wikidata.org/wiki/Q1564562): 1806
+- [USS Cyclops](https://www.wikidata.org/wiki/Q1694882): 1910
+- [USS Dahlia](https://www.wikidata.org/wiki/Q7868712): 1862
+- [USS Dai Ching](https://www.wikidata.org/wiki/Q7868714): 1863
+- [SS Daniel Webster](https://www.wikidata.org/wiki/Q7393457): 1942
+- [USS Daraga](https://www.wikidata.org/wiki/Q7868736): 1917
+- [USS Dart](https://www.wikidata.org/wiki/Q7868742): 1861
+- [USS Dart](https://www.wikidata.org/wiki/Q7868743): 1899
+- [SS David C. Reid](https://www.wikidata.org/wiki/Q7393463): 1918
+- [SS David E. Hughes](https://www.wikidata.org/wiki/Q7393464): 1943
+- [USS Daviess County](https://www.wikidata.org/wiki/Q7868756): 1944
+- [USS Deane](https://www.wikidata.org/wiki/Q7868788): 1778
+- [Defence](https://www.wikidata.org/wiki/Q5251142): 1779
+- [USS Defense](https://www.wikidata.org/wiki/Q7868795): 1942
+- [USS Deimos](https://www.wikidata.org/wiki/Q7868806): 1942
+- [USS DeKalb County](https://www.wikidata.org/wiki/Q7868770): 1944
+- [USS Dekanawida](https://www.wikidata.org/wiki/Q7868805): 1942
+- [USS Delaware](https://www.wikidata.org/wiki/Q7868808): 1776
+- [USS Deliver](https://www.wikidata.org/wiki/Q7868814): 1943
+- [USS Delta](https://www.wikidata.org/wiki/Q7868818): 1864
+- [USS Demand](https://www.wikidata.org/wiki/Q7868821): 1941
+- [Demologos](https://www.wikidata.org/wiki/Q2469350): 1814
+- [USS De Soto](https://www.wikidata.org/wiki/Q7868781): 1859
+- [USS Despatch](https://www.wikidata.org/wiki/Q7868844): 1814
+- [USS Despatch](https://www.wikidata.org/wiki/Q7868846): 1902
+- [USS Detroit](https://www.wikidata.org/wiki/Q7868852): 1813
+- [USS Deucalion](https://www.wikidata.org/wiki/Q44077635): 1944
+- [USS Develin](https://www.wikidata.org/wiki/Q7868859): 1941
+- [USS Dewey](https://www.wikidata.org/wiki/Q7868863): 1905
+- [USS Diamond Head](https://www.wikidata.org/wiki/Q1852763): 1945
+- [USS Diana](https://www.wikidata.org/wiki/Q11703279): 1862
+- [USS Dionysus](https://www.wikidata.org/wiki/Q7868875): 1944
+- [USS Dodger II](https://www.wikidata.org/wiki/Q7868891): 1917
+- [USS Dogfish](https://www.wikidata.org/wiki/Q4384558): 1944
+- [USS Doloma](https://www.wikidata.org/wiki/Q7868896): 1917
+- [USS Dolphin](https://www.wikidata.org/wiki/Q3015131): 1821
+- [USS Dolphin](https://www.wikidata.org/wiki/Q7868898): 1777
+- [USS Domino](https://www.wikidata.org/wiki/Q7868909): 1918
+- [USS Don Marquis](https://www.wikidata.org/wiki/Q7868912): 1943
+- [USS Doris B. III](https://www.wikidata.org/wiki/Q7868928): 1917
+- [USS Duc de Lauzun](https://www.wikidata.org/wiki/Q628193): 1782
+- [USS Dukes County](https://www.wikidata.org/wiki/Q5236953): 1944
+- [USS Durant](https://www.wikidata.org/wiki/Q7868986): 1943
+- [USS Eagle](https://www.wikidata.org/wiki/Q7869009): 1812
+- [USS Eagle](https://www.wikidata.org/wiki/Q7869010): 1814
+- [USS Eagle 56](https://www.wikidata.org/wiki/Q7869014): 1919
+- [USS Eaglet](https://www.wikidata.org/wiki/Q7869015): 1917
+- [USS Eclipse](https://www.wikidata.org/wiki/Q7869037): 1917
+- [USS Edamena II](https://www.wikidata.org/wiki/Q7869038): 1917
+- [SS Edenton](https://www.wikidata.org/wiki/Q7393521): 1918
+- [USS Edith](https://www.wikidata.org/wiki/Q656704): 1849
+- [USS Edithena](https://www.wikidata.org/wiki/Q7869055): 1917
+- [USS Edward Rutledge](https://www.wikidata.org/wiki/Q7869064): 1931
+- [USS Effingham](https://www.wikidata.org/wiki/Q9364097): 1777
+- [USS Egeria](https://www.wikidata.org/wiki/Q7869075): 1943
+- [USS Egret](https://www.wikidata.org/wiki/Q7869077): 1942
+- [USS Elfin](https://www.wikidata.org/wiki/Q7869104): 1864
+- [USS Elithro II](https://www.wikidata.org/wiki/Q7869107): 1917
+- [USS Ellington](https://www.wikidata.org/wiki/Q7869129): 1917
+- [USS Elmasada](https://www.wikidata.org/wiki/Q7869136): 1917
+- [USS Elokomin](https://www.wikidata.org/wiki/Q7869139): 1943
+- [USS Elsie III](https://www.wikidata.org/wiki/Q7869140): 1917
+- [USS Emerald](https://www.wikidata.org/wiki/Q11705018): 1864
+- [USS Emmons](https://www.wikidata.org/wiki/Q4052213): 1940
+- [SS Empire Arrow](https://www.wikidata.org/wiki/Q7393555): 1920
+- [SS Empire Barracuda](https://www.wikidata.org/wiki/Q7393570): 1918
+- [USS Enaj](https://www.wikidata.org/wiki/Q7869161): 1917
+- [USS Endion](https://www.wikidata.org/wiki/Q7869163): 1917
+- [USS Ensign](https://www.wikidata.org/wiki/Q7869187): 1917
+- [Enterprise](https://www.wikidata.org/wiki/Q5380272): 1776
+- [USS Enterprise](https://www.wikidata.org/wiki/Q11653060): 1775
+- [Era No. 5](https://www.wikidata.org/wiki/Q5384780): 1860
+- [USS Erie](https://www.wikidata.org/wiki/Q7869207): 1813
+- [USS Essex](https://www.wikidata.org/wiki/Q461843): 1798
+- [USS Estella](https://www.wikidata.org/wiki/Q7869223): 1917
+- [USS Etlah](https://www.wikidata.org/wiki/Q11675288): 1864
+- [USS Etta M. Burns](https://www.wikidata.org/wiki/Q7869237): 1917
+- [USS Eugene F. Price](https://www.wikidata.org/wiki/Q7869247): 1917
+- [USS Euphemia](https://www.wikidata.org/wiki/Q7869250): 1917
+- [SS Exodus](https://www.wikidata.org/wiki/Q1384118): 1928
+- [USS Experiment](https://www.wikidata.org/wiki/Q2339911): 1799
+- [USS Experiment](https://www.wikidata.org/wiki/Q4680606): 1832
+- [USS Express No. 4](https://www.wikidata.org/wiki/Q7869279): 1917
+- [USS Extractor](https://www.wikidata.org/wiki/Q7869280): 1943
+- [USS F-1](https://www.wikidata.org/wiki/Q7869287): 1909
+- [USS F-4](https://www.wikidata.org/wiki/Q7869290): 1909
+- [USS Fabius](https://www.wikidata.org/wiki/Q139831981): 1945
+- [USS Fairfax](https://www.wikidata.org/wiki/Q4052215): 1917
+- [Fanny](https://www.wikidata.org/wiki/Q5434000): 1812
+- [USS Fearless](https://www.wikidata.org/wiki/Q7869337): 1941
+- [USS Fern](https://www.wikidata.org/wiki/Q7869355): 1862
+- [USS Ferret](https://www.wikidata.org/wiki/Q16222881): 1822
+- [USS Fierce](https://www.wikidata.org/wiki/Q7869366): 1941
+- [USS Firecrest](https://www.wikidata.org/wiki/Q7869376): 1942
+- [USS Flamingo](https://www.wikidata.org/wiki/Q7869399): 1942
+- [USS Flicker](https://www.wikidata.org/wiki/Q7869406): 1942
+- [USS Flusser](https://www.wikidata.org/wiki/Q7869422): 1864
+- [USS Foam](https://www.wikidata.org/wiki/Q7869427): 1918
+- [USS Ford County](https://www.wikidata.org/wiki/Q7869440): 1944
+- [SS Fort Lee](https://www.wikidata.org/wiki/Q7393712): 1942
+- [SS Fort Mercer](https://www.wikidata.org/wiki/Q18210270): 1945
+- [USS Fox](https://www.wikidata.org/wiki/Q7869469): 1897
+- [USS Frances](https://www.wikidata.org/wiki/Q7869472): 1813
+- [USS Franklin](https://www.wikidata.org/wiki/Q7869487): 1775
+- [USS Franklin](https://www.wikidata.org/wiki/Q7869488): 1815
+- [USS Frederick C. Davis](https://www.wikidata.org/wiki/Q7869496): 1942
+- [USS Frederick Funston](https://www.wikidata.org/wiki/Q7869495): 1941
+- [USS Freehold](https://www.wikidata.org/wiki/Q7869500): 1917
+- [French aircraft carrier La Fayette](https://www.wikidata.org/wiki/Q15054061): 1942
+- [French frigate Oise](https://www.wikidata.org/wiki/Q5502212): 1943
+- [USS Frolic](https://www.wikidata.org/wiki/Q6311902): 1813
+- [FS-255](https://www.wikidata.org/wiki/Q5427104): 1944
+- [USS Fulmar](https://www.wikidata.org/wiki/Q7869523): 1942
+- [FV Wizard](https://www.wikidata.org/wiki/Q5427351): 1945
+- [USS Gamma](https://www.wikidata.org/wiki/Q7869568): 1863
+- [USS Ganadoga](https://www.wikidata.org/wiki/Q7869569): 1944
+- [USS Ganges](https://www.wikidata.org/wiki/Q3547397): 1794
+- [USS Gannet](https://www.wikidata.org/wiki/Q649530): 1918
+- [USS Garfield County](https://www.wikidata.org/wiki/Q7869579): 1944
+- [USS Garland](https://www.wikidata.org/wiki/Q7869582): 1815
+- [USS General A. W. Brewster](https://www.wikidata.org/wiki/Q7869606): 1944
+- [USS General Burnside](https://www.wikidata.org/wiki/Q7869610): 1864
+- [USS General C. G. Morton](https://www.wikidata.org/wiki/Q7869612): 1944
+- [USAT General Frank M. Coxe](https://www.wikidata.org/wiki/Q7865769): 1921
+- [USS General Greene](https://www.wikidata.org/wiki/Q951697): 1799
+- [USAT General John McE. Hyde](https://www.wikidata.org/wiki/Q7865770): 1921
+- [USS General Pike](https://www.wikidata.org/wiki/Q7869642): 1813
+- [USS General Pillow](https://www.wikidata.org/wiki/Q7869643): 1862
+- [USS General Sherman](https://www.wikidata.org/wiki/Q7869653): 1864
+- [USS General Thomas](https://www.wikidata.org/wiki/Q7869658): 1864
+- [USS General W. C. Gorgas](https://www.wikidata.org/wiki/Q786453): 1901
+- [USS General W. H. Gordon](https://www.wikidata.org/wiki/Q7869665): 1943
+- [USS General William Mitchell](https://www.wikidata.org/wiki/Q7869667): 1943
+- [USS George A. Johnson](https://www.wikidata.org/wiki/Q7869679): 1943
+- [USS George Eastman](https://www.wikidata.org/wiki/Q7869687): 1943
+- [SS George E. Badger](https://www.wikidata.org/wiki/Q7393739): 1942
+- [USS George H. Bradley](https://www.wikidata.org/wiki/Q7869694): 1917
+- [USS George M. Campbell](https://www.wikidata.org/wiki/Q7869699): 1943
+- [SS George W. Elder](https://www.wikidata.org/wiki/Q16838720): 1874
+- [USS Geraldine](https://www.wikidata.org/wiki/Q7869709): 1917
+- [SS Geronimo](https://www.wikidata.org/wiki/Q7393746): 1943
+- [USS Gilbert Islands](https://www.wikidata.org/wiki/Q7869720): 1943
+- [USS Gilliam](https://www.wikidata.org/wiki/Q7869723): 1944
+- [USS Gladiator](https://www.wikidata.org/wiki/Q7869737): 1876
+- [USS Glide](https://www.wikidata.org/wiki/Q7869752): 1862
+- [USS Glide](https://www.wikidata.org/wiki/Q7869754): 1863
+- [USS Gloucester](https://www.wikidata.org/wiki/Q3284191): 1891
+- [USS Golet](https://www.wikidata.org/wiki/Q947781): 1943
+- [SS Gouverneur Morris](https://www.wikidata.org/wiki/Q7393760): 1943
+- [USS Governor](https://www.wikidata.org/wiki/Q7869787): 1941
+- [USS Graffias](https://www.wikidata.org/wiki/Q7869794): 1943
+- [USS Grampus](https://www.wikidata.org/wiki/Q7869800): 1821
+- [USS Granite City](https://www.wikidata.org/wiki/Q7869813): 1862
+- [USS Granville S. Hall](https://www.wikidata.org/wiki/Q7869819): 1944
+- [USS Great Northern](https://www.wikidata.org/wiki/Q7869830): 1913
+- [USS Great Sitkin](https://www.wikidata.org/wiki/Q7869831): 1945
+- [USS Grebe](https://www.wikidata.org/wiki/Q11682373): 1918
+- [USS Greenwich Bay](https://www.wikidata.org/wiki/Q7869844): 1944
+- [USS Growler](https://www.wikidata.org/wiki/Q6142417): 1941
+- [USS Growler](https://www.wikidata.org/wiki/Q7869885): 1812
+- [USS Growler](https://www.wikidata.org/wiki/Q7869886): 1812
+- [USS Grunion](https://www.wikidata.org/wiki/Q6147254): 1941
+- [SS Gustavus Victory](https://www.wikidata.org/wiki/Q16224235): 1945
+- [SS Gyōkū Maru](https://www.wikidata.org/wiki/Q7393777): 1941
+- [USS Halcyon II](https://www.wikidata.org/wiki/Q7869959): 1917
+- [USS Halligan](https://www.wikidata.org/wiki/Q7869965): 1942
+- [USS Hancock](https://www.wikidata.org/wiki/Q7869991): 1776
+- [USS Hancock](https://www.wikidata.org/wiki/Q7869992): 1775
+- [USS Hannah](https://www.wikidata.org/wiki/Q7869995): 1775
+- [USS Harvard](https://www.wikidata.org/wiki/Q7870044): 1888
+- [USS Harvest Moon](https://www.wikidata.org/wiki/Q7870047): 1864
+- [USS Hatak](https://www.wikidata.org/wiki/Q7870051): 1944
+- [SS Hat Creek](https://www.wikidata.org/wiki/Q7393791): 1943
+- [USS Hawk](https://www.wikidata.org/wiki/Q7870061): 1942
+- [USS Hazleton](https://www.wikidata.org/wiki/Q7870074): 1918
+- [USS Heath Hen](https://www.wikidata.org/wiki/Q7870078): 1941
+- [USS Hebe](https://www.wikidata.org/wiki/Q7870079): 1917
+- [USS Hecla](https://www.wikidata.org/wiki/Q7870081): 1846
+- [USS Hector](https://www.wikidata.org/wiki/Q7870083): 1909
+- [USS Helianthus](https://www.wikidata.org/wiki/Q28455000): 1912
+- [USS Helori](https://www.wikidata.org/wiki/Q7870100): 1917
+- [USS Helvetia](https://www.wikidata.org/wiki/Q7870099): 1918
+- [USS Henlopen](https://www.wikidata.org/wiki/Q7870112): 1918
+- [USS Henry Andrew](https://www.wikidata.org/wiki/Q7870116): 1861
+- [SS Henry R. Schoolcraft](https://www.wikidata.org/wiki/Q7393805): 1943
+- [USS Herald](https://www.wikidata.org/wiki/Q370892): 1797
+- [USS Herbert](https://www.wikidata.org/wiki/Q6462807): 1918
+- [USS Herreshoff No. 306](https://www.wikidata.org/wiki/Q7870151): 1918
+- [USS Herreshoff No. 308](https://www.wikidata.org/wiki/Q7870153): 1918
+- [USS Herreshoff No. 309](https://www.wikidata.org/wiki/Q7870155): 1917
+- [USS Herreshoff No. 321](https://www.wikidata.org/wiki/Q7870154): 1918
+- [USS Herreshoff No. 322](https://www.wikidata.org/wiki/Q7870156): 1918
+- [USS Herreshoff No. 323](https://www.wikidata.org/wiki/Q7870157): 1918
+- [USS Herring](https://www.wikidata.org/wiki/Q6142989): 1941
+- [USS Hetzel](https://www.wikidata.org/wiki/Q7870160): 1861
+- [USS Hiawatha](https://www.wikidata.org/wiki/Q7870170): 1942
+- [USS Hickman County](https://www.wikidata.org/wiki/Q7870175): 1944
+- [USS Hidatsa](https://www.wikidata.org/wiki/Q110933618): 1943
+- [USS High Ball](https://www.wikidata.org/wiki/Q7870180): 1905
+- [USS Hippocampus](https://www.wikidata.org/wiki/Q7870196): 1917
+- [HM LST-407](https://www.wikidata.org/wiki/Q10386564): 1942
+- [HM LST-411](https://www.wikidata.org/wiki/Q10386569): 1942
+- [HM LST-414](https://www.wikidata.org/wiki/Q10386572): 1942
+- [HM LST-415](https://www.wikidata.org/wiki/Q10386571): 1942
+- [HM LST-420](https://www.wikidata.org/wiki/Q10386579): 1942
+- [HM LST-422](https://www.wikidata.org/wiki/Q10386581): 1942
+- [HNoMS Hessa](https://www.wikidata.org/wiki/Q5635367): 1942
+- [HNoMS Vigra](https://www.wikidata.org/wiki/Q5635422): 1942
+- [USS Hobcaw](https://www.wikidata.org/wiki/Q7870204): 1917
+- [USS Hobo II](https://www.wikidata.org/wiki/Q7870203): 1917
+- [USS Hobson](https://www.wikidata.org/wiki/Q3180685): 1940
+- [USS Hoga](https://www.wikidata.org/wiki/Q11674986): 1940
+- [Holland I](https://www.wikidata.org/wiki/Q5880982): 1878
+- [Holland III](https://www.wikidata.org/wiki/Q5880984): 1883
+- [USS Holly](https://www.wikidata.org/wiki/Q7870221): 1881
+- [USS Hollyhock](https://www.wikidata.org/wiki/Q7870222): 1863
+- [USS Honolulu](https://www.wikidata.org/wiki/Q7870232): 1918
+- [USS Hopestill](https://www.wikidata.org/wiki/Q7870238): 1917
+- [USS Hoqua](https://www.wikidata.org/wiki/Q7870246): 1917
+- [USS Hornbill](https://www.wikidata.org/wiki/Q7870252): 1942
+- [USS Hornet](https://www.wikidata.org/wiki/Q2290440): 1805
+- [USS Hornet](https://www.wikidata.org/wiki/Q2347010): 1775
+- [USS Hornet](https://www.wikidata.org/wiki/Q5470283): 1813
+- [USS Hovey](https://www.wikidata.org/wiki/Q7870265): 1918
+- [USS Howarda](https://www.wikidata.org/wiki/Q7870269): 1917
+- [USS Howell Cobb](https://www.wikidata.org/wiki/Q11704088): 1861
+- [USS Hoyt](https://www.wikidata.org/wiki/Q7870275): 1863
+- [USS Hudson](https://www.wikidata.org/wiki/Q7870278): 1826
+- [USS Hugh L. Scott](https://www.wikidata.org/wiki/Q7870280): 1920
+- [USS Hupa](https://www.wikidata.org/wiki/Q7870308): 1917
+- [Huron](https://www.wikidata.org/wiki/Q7892543): 1918
+- [USS Hurst](https://www.wikidata.org/wiki/Q11705675): 1918
+- [USS Huse](https://www.wikidata.org/wiki/Q7870316): 1943
+- [USS Hyac](https://www.wikidata.org/wiki/Q7870319): 1917
+- [USS Hyacinth](https://www.wikidata.org/wiki/Q7870320): 1862
+- [USS Hydraulic](https://www.wikidata.org/wiki/Q7870329): 1918
+- [USS Hyman](https://www.wikidata.org/wiki/Q7870334): 1943
+- [USS Idalis](https://www.wikidata.org/wiki/Q7870349): 1917
+- [USS Ideal](https://www.wikidata.org/wiki/Q7870350): 1941
+- [USS Idylease](https://www.wikidata.org/wiki/Q7870352): 1917
+- [USS Inca](https://www.wikidata.org/wiki/Q7870366): 1911
+- [SS Indiana](https://www.wikidata.org/wiki/Q7393850): 1873
+- [USS Indianola](https://www.wikidata.org/wiki/Q7870382): 1862
+- [USS Indra](https://www.wikidata.org/wiki/Q7870384): 1945
+- [USS Insurgent](https://www.wikidata.org/wiki/Q3022581): 1790
+- [Intelligent Whale](https://www.wikidata.org/wiki/Q1520677): 1863
+- [USS Intrepid](https://www.wikidata.org/wiki/Q2472277): 1798
+- [USS Iona](https://www.wikidata.org/wiki/Q7870414): 1944
+- [USS Ionita](https://www.wikidata.org/wiki/Q7870416): 1917
+- [Iowa](https://www.wikidata.org/wiki/Q6064232): 1838
+- [USS Iris](https://www.wikidata.org/wiki/Q7870424): 1863
+- [USS Iron Age](https://www.wikidata.org/wiki/Q7870426): 1863
+- [USS Isaac N. Seymour](https://www.wikidata.org/wiki/Q7870432): 1865
+- [USS Isaac Smith](https://www.wikidata.org/wiki/Q7870433): 1861
+- [USS Island Belle](https://www.wikidata.org/wiki/Q7870440): 1861
+- [USS Itty E](https://www.wikidata.org/wiki/Q7870448): 1917
+- [USS Ivy](https://www.wikidata.org/wiki/Q7870454): 1862
+- [USS Jacamar](https://www.wikidata.org/wiki/Q7870467): 1944
+- [USS Jackdaw](https://www.wikidata.org/wiki/Q7870478): 1942
+- [USS James H. Clark](https://www.wikidata.org/wiki/Q7870492): 1917
+- [USS James L. Davis](https://www.wikidata.org/wiki/Q7870494): 1861
+- [SS James Longstreet](https://www.wikidata.org/wiki/Q7393888): 1942
+- [USS James O'Hara](https://www.wikidata.org/wiki/Q7870499): 1941
+- [USS J. A. Palmer](https://www.wikidata.org/wiki/Q7870457): 1917
+- [Japanese minelayer Aotaka](https://www.wikidata.org/wiki/Q6158829): 1938
+- [Japanese minelayer Hatsutaka](https://www.wikidata.org/wiki/Q11396606): 1938
+- [Japanese submarine I-23](https://www.wikidata.org/wiki/Q11379203): 1938
+- [Japanese submarine I-28](https://www.wikidata.org/wiki/Q4386735): 1940
+- [Japanese submarine I-73](https://www.wikidata.org/wiki/Q11379200): 1935
+- [USS Java](https://www.wikidata.org/wiki/Q11667047): 1814
+- [USS Jaydee III](https://www.wikidata.org/wiki/Q7870519): 1917
+- [USS J. C. Kuhn](https://www.wikidata.org/wiki/Q7870459): 1861
+- [USS Jeannette](https://www.wikidata.org/wiki/Q2713398): 1860
+- [USS Jefferson](https://www.wikidata.org/wiki/Q7870524): 1814
+- [USS John Adams](https://www.wikidata.org/wiki/Q3547409): 1799
+- [John B. Caddell](https://www.wikidata.org/wiki/Q6219861): 1941
+- [SS John Harvey](https://www.wikidata.org/wiki/Q7393901): 1942
+- [USS John J. Van Buren](https://www.wikidata.org/wiki/Q7870556): 1943
+- [USAT John L. Clem](https://www.wikidata.org/wiki/Q7865772): 1917
+- [USS John Penn](https://www.wikidata.org/wiki/Q7870567): 1930
+- [USS John R. Pierce](https://www.wikidata.org/wiki/Q7870570): 1944
+- [USS Jones](https://www.wikidata.org/wiki/Q7870586): 1814
+- [USS Joseph F. Bellows](https://www.wikidata.org/wiki/Q7870593): 1917
+- [MV Joyita](https://www.wikidata.org/wiki/Q3841718): 1931
+- [USS Julia](https://www.wikidata.org/wiki/Q11703646): 1863
+- [USS Julia](https://www.wikidata.org/wiki/Q7870620): 1812
+- [USAT J. W. McAndrew](https://www.wikidata.org/wiki/Q7865771): 1939
+- [K-1](https://www.wikidata.org/wiki/Q6322525): 1929
+- [USS Kabout](https://www.wikidata.org/wiki/Q7870648): 1944
+- [USS Kajeruna](https://www.wikidata.org/wiki/Q7870651): 1902
+- [USS Kanised](https://www.wikidata.org/wiki/Q7870678): 1917
+- [USS Kankakee](https://www.wikidata.org/wiki/Q7870679): 1942
+- [USS Kaskaskia](https://www.wikidata.org/wiki/Q7870687): 1939
+- [USS Kasota](https://www.wikidata.org/wiki/Q7870689): 1944
+- [USS Katherine K.](https://www.wikidata.org/wiki/Q7870694): 1917
+- [USS Katrina](https://www.wikidata.org/wiki/Q7870697): 1917
+- [USS Katydid](https://www.wikidata.org/wiki/Q7870699): 1917
+- [USS Kearsarge](https://www.wikidata.org/wiki/Q920520): 1861
+- [USS Keokuk](https://www.wikidata.org/wiki/Q9364135): 1862
+- [USS Keosauqua](https://www.wikidata.org/wiki/Q11705983): 1864
+- [USS Kete](https://www.wikidata.org/wiki/Q3544157): 1943
+- [USS Key West](https://www.wikidata.org/wiki/Q11703560): 1862
+- [USS Killarney](https://www.wikidata.org/wiki/Q7870785): 1917
+- [Kinai Maru](https://www.wikidata.org/wiki/Q6410353): 1930
+- [USS Kingfisher](https://www.wikidata.org/wiki/Q7870803): 1861
+- [USS Kiowa](https://www.wikidata.org/wiki/Q7870811): 1942
+- [USS Klamath](https://www.wikidata.org/wiki/Q7870831): 1865
+- [USS Koka](https://www.wikidata.org/wiki/Q7870850): 1865
+- [USS Koka](https://www.wikidata.org/wiki/Q7870852): 1944
+- [USS Kuwana II](https://www.wikidata.org/wiki/Q7870859): 1917
+- [USS Lady Mary](https://www.wikidata.org/wiki/Q7871104): 1917
+- [USS Lady of the Lake](https://www.wikidata.org/wiki/Q7871108): 1813
+- [USS Lady Washington](https://www.wikidata.org/wiki/Q11664963): 1776
+- [USS Laertes](https://www.wikidata.org/wiki/Q11703897): 1944
+- [USS Lancaster](https://www.wikidata.org/wiki/Q383596): 1855
+- [USS Laura Reed](https://www.wikidata.org/wiki/Q7871173): 1917
+- [USS Lawrence](https://www.wikidata.org/wiki/Q7871181): 1813
+- [USS LCS(L)(3)-102](https://www.wikidata.org/wiki/Q16304808): 1945
+- [USS Lee](https://www.wikidata.org/wiki/Q11705851): 1776
+- [USS Lee](https://www.wikidata.org/wiki/Q7871202): 1775
+- [USS Leopold](https://www.wikidata.org/wiki/Q7871228): 1943
+- [USS Leslie](https://www.wikidata.org/wiki/Q7871227): 1861
+- [USS Letter B](https://www.wikidata.org/wiki/Q7871233): 1917
+- [USS Levant](https://www.wikidata.org/wiki/Q3547415): 1837
+- [USS Lexington](https://www.wikidata.org/wiki/Q7871243): 1776
+- [USS Leyden](https://www.wikidata.org/wiki/Q7871249): 1865
+- [Libertad](https://www.wikidata.org/wiki/Q16242503): 1847
+- [USS Liberty](https://www.wikidata.org/wiki/Q7871257): 1775
+- [USS Lignite](https://www.wikidata.org/wiki/Q7871266): 1943
+- [USS Liguria](https://www.wikidata.org/wiki/Q7871267): 1944
+- [USS Limestone](https://www.wikidata.org/wiki/Q7871278): 1944
+- [USS Linden](https://www.wikidata.org/wiki/Q7871280): 1863
+- [USS Lindenwald](https://www.wikidata.org/wiki/Q7871281): 1943
+- [USS Liscome Bay](https://www.wikidata.org/wiki/Q1758469): 1942
+- [USS Lodestone](https://www.wikidata.org/wiki/Q7871314): 1943
+- [USS Logic](https://www.wikidata.org/wiki/Q7871320): 1942
+- [USS Lomado](https://www.wikidata.org/wiki/Q7871319): 1917
+- [USS Long](https://www.wikidata.org/wiki/Q7871321): 1918
+- [USS Longshaw](https://www.wikidata.org/wiki/Q11350799): 1942
+- [USS Louisiana](https://www.wikidata.org/wiki/Q7871345): 1812
+- [USS Louisiana](https://www.wikidata.org/wiki/Q7871346): 1861
+- [USS LSM-135](https://www.wikidata.org/wiki/Q7870905): 1944
+- [USS LSM(R)-190](https://www.wikidata.org/wiki/Q7870892): 1944
+- [USS LSM(R)-195](https://www.wikidata.org/wiki/Q7870897): 1944
+- [USS LSM(R)-519](https://www.wikidata.org/wiki/Q7870903): 1945
+- [USS LSM-60](https://www.wikidata.org/wiki/Q7870914): 1944
+- [USS LST-1003](https://www.wikidata.org/wiki/Q10386189): 1944
+- [USS LST-1036](https://www.wikidata.org/wiki/Q10386222): 1944
+- [USS LST-1086](https://www.wikidata.org/wiki/Q10386269): 1944
+- [USS LST-1119](https://www.wikidata.org/wiki/Q10386300): 1944
+- [USS LST-222](https://www.wikidata.org/wiki/Q10386414): 1943
+- [USS LST-391](https://www.wikidata.org/wiki/Q7870957): 1942
+- [USS LST-635](https://www.wikidata.org/wiki/Q10386744): 1944
+- [USS LST-748](https://www.wikidata.org/wiki/Q10386857): 1944
+- [USS Lucille Ross](https://www.wikidata.org/wiki/Q7871371): 1917
+- [Lyndonia](https://www.wikidata.org/wiki/Q11713846): 1920
+- [USS Lynx](https://www.wikidata.org/wiki/Q7871396): 1814
+- [USS Macaw](https://www.wikidata.org/wiki/Q7871409): 1941
+- [USS Macedonian](https://www.wikidata.org/wiki/Q11664557): 1836
+- [USS Madera County](https://www.wikidata.org/wiki/Q7871427): 1944
+- [USS Madison](https://www.wikidata.org/wiki/Q7871429): 1812
+- [USS Magistrate](https://www.wikidata.org/wiki/Q7871430): 1917
+- [USS Mahnomen County](https://www.wikidata.org/wiki/Q7871446): 1944
+- [USS Mahopac](https://www.wikidata.org/wiki/Q7871453): 1864
+- [Major General Wallace F. Randolph](https://www.wikidata.org/wiki/Q2468057): 1942
+- [USS Malay](https://www.wikidata.org/wiki/Q7871462): 1917
+- [USS Manada](https://www.wikidata.org/wiki/Q7871468): 1944
+- [USS Manhattan](https://www.wikidata.org/wiki/Q7871481): 1863
+- [USS Manistee](https://www.wikidata.org/wiki/Q7871484): 1941
+- [USS Manito II](https://www.wikidata.org/wiki/Q7871488): 1917
+- [USS Maquinna](https://www.wikidata.org/wiki/Q7871504): 1944
+- [USS Margaret Anderson](https://www.wikidata.org/wiki/Q7871521): 1917
+- [USS Margaret O](https://www.wikidata.org/wiki/Q7871522): 1917
+- [USS Margin](https://www.wikidata.org/wiki/Q7871523): 1918
+- [USS Margo](https://www.wikidata.org/wiki/Q7871524): 1917
+- [USS Marguerite](https://www.wikidata.org/wiki/Q7871525): 1917
+- [USS Maria J. Carlton](https://www.wikidata.org/wiki/Q7871529): 1862
+- [USS Marietta](https://www.wikidata.org/wiki/Q7871536): 1805
+- [USS Marigold](https://www.wikidata.org/wiki/Q7871539): 1863
+- [SS Marine Electric](https://www.wikidata.org/wiki/Q7394019): 1944
+- [USS Mariner](https://www.wikidata.org/wiki/Q7871544): 1906
+- [SS Marine Sulphur Queen](https://www.wikidata.org/wiki/Q3943934): 1944
+- [USS Marjorie M.](https://www.wikidata.org/wiki/Q7871552): 1917
+- [USS Marl](https://www.wikidata.org/wiki/Q7871556): 1943
+- [USS Marold](https://www.wikidata.org/wiki/Q7871560): 1917
+- [USS Marpessa](https://www.wikidata.org/wiki/Q7871561): 1917
+- [SS Martin Behrman](https://www.wikidata.org/wiki/Q7394027): 1944
+- [USS Martin H. Ray](https://www.wikidata.org/wiki/Q7871572): 1943
+- [USS Mary Alice](https://www.wikidata.org/wiki/Q7871577): 1917
+- [USS Mary Pope](https://www.wikidata.org/wiki/Q7871582): 1917
+- [USS Massachusetts](https://www.wikidata.org/wiki/Q7871588): 1845
+- [USS Mattaponi](https://www.wikidata.org/wiki/Q7871605): 1942
+- [USS Maud](https://www.wikidata.org/wiki/Q7871608): 1917
+- [USS Maui](https://www.wikidata.org/wiki/Q7871611): 1916
+- [USS Maurice J. Manuel](https://www.wikidata.org/wiki/Q7871620): 1943
+- [Mayasan Maru](https://www.wikidata.org/wiki/Q6796875): 1941
+- [USS McAnn](https://www.wikidata.org/wiki/Q4352976): 1943
+- [USS McCawley](https://www.wikidata.org/wiki/Q7871638): 1928
+- [USS McKeever Brothers](https://www.wikidata.org/wiki/Q7871665): 1917
+- [USS Meeker County](https://www.wikidata.org/wiki/Q7871686): 1943
+- [SS Melville E. Stone](https://www.wikidata.org/wiki/Q16224217): 1943
+- [USS Memorable](https://www.wikidata.org/wiki/Q7871701): 1941
+- [USS Menemsha](https://www.wikidata.org/wiki/Q7871712): 1942
+- [USS Menges](https://www.wikidata.org/wiki/Q7871713): 1943
+- [USS Menoquet](https://www.wikidata.org/wiki/Q7871720): 1943
+- [USS Merit](https://www.wikidata.org/wiki/Q7871738): 1941
+- [USS Merito](https://www.wikidata.org/wiki/Q7871739): 1917
+- [SS Meriwether Lewis](https://www.wikidata.org/wiki/Q7394047): 1941
+- [USS Merrimac](https://www.wikidata.org/wiki/Q7871743): 1862
+- [USS Merrimac](https://www.wikidata.org/wiki/Q7871744): 1894
+- [Metapan](https://www.wikidata.org/wiki/Q124031750): 1909
+- [USS Metcalf](https://www.wikidata.org/wiki/Q7871754): 1943
+- [USS Meteor](https://www.wikidata.org/wiki/Q7871758): 1819
+- [USS Me-Too](https://www.wikidata.org/wiki/Q7871673): 1917
+- [USS Miantonomah](https://www.wikidata.org/wiki/Q7871777): 1937
+- [Michel](https://www.wikidata.org/wiki/Q571358): 1939
+- [USS Midas](https://www.wikidata.org/wiki/Q7871787): 1943
+- [USS Mignonette](https://www.wikidata.org/wiki/Q7871795): 1862
+- [USS Milwaukee](https://www.wikidata.org/wiki/Q7871812): 1864
+- [USS Mindanao](https://www.wikidata.org/wiki/Q7871822): 1926
+- [USS Mindoro](https://www.wikidata.org/wiki/Q7871825): 1945
+- [USS Mingo](https://www.wikidata.org/wiki/Q7871830): 1862
+- [USS Mingoe](https://www.wikidata.org/wiki/Q7871832): 1863
+- [USS Minidoka](https://www.wikidata.org/wiki/Q7871833): 1944
+- [USS Minnemac II](https://www.wikidata.org/wiki/Q1741701): 1917
+- [USS Minnetonka](https://www.wikidata.org/wiki/Q7871843): 1867
+- [USS Miramar](https://www.wikidata.org/wiki/Q7871850): 1917
+- [USS Miss Betsy](https://www.wikidata.org/wiki/Q7871855): 1918
+- [USS Mississippi](https://www.wikidata.org/wiki/Q3486721): 1841
+- [USS Missouri](https://www.wikidata.org/wiki/Q7871862): 1841
+- [USS Mistletoe](https://www.wikidata.org/wiki/Q7871869): 1872
+- [USS Moccasin](https://www.wikidata.org/wiki/Q7871887): 1864
+- [USS Mockingbird](https://www.wikidata.org/wiki/Q7871889): 1943
+- [USS Modoc](https://www.wikidata.org/wiki/Q11677119): 1865
+- [USS Mohawk](https://www.wikidata.org/wiki/Q7871892): 1814
+- [USS Momo](https://www.wikidata.org/wiki/Q7871900): 1917
+- [USS Monadnock](https://www.wikidata.org/wiki/Q7871906): 1942
+- [USS Mona II](https://www.wikidata.org/wiki/Q11707660): 1918
+- [USS Mona Island](https://www.wikidata.org/wiki/Q11692069): 1944
+- [SS Mongolia](https://www.wikidata.org/wiki/Q965225): 1902
+- [USS Monitor](https://www.wikidata.org/wiki/Q857891): 1861
+- [USS Monrovia](https://www.wikidata.org/wiki/Q7871925): 1942
+- [SS Montanan](https://www.wikidata.org/wiki/Q7394070): 1913
+- [USS Montauk](https://www.wikidata.org/wiki/Q7871933): 1862
+- [USS Monterey](https://www.wikidata.org/wiki/Q7871941): 1862
+- [SS Montevideo Maru](https://www.wikidata.org/wiki/Q7394081): 1926
+- [SS Montfort Stokes](https://www.wikidata.org/wiki/Q7394074): 1943
+- [USS Moonstone](https://www.wikidata.org/wiki/Q7871955): 1941
+- [USS Morning Light](https://www.wikidata.org/wiki/Q7871968): 1853
+- [USS Morris](https://www.wikidata.org/wiki/Q11705736): 1846
+- [USS Morrison](https://www.wikidata.org/wiki/Q7871975): 1942
+- [Motor Torpedo Boat PT 105](https://www.wikidata.org/wiki/Q11680674): 1942
+- [Motor Torpedo Boat PT-121](https://www.wikidata.org/wiki/Q11696885): 1942
+- [Motor Torpedo Boat PT-337](https://www.wikidata.org/wiki/Q11677113): 1943
+- [Motor Torpedo Boat PT-34](https://www.wikidata.org/wiki/Q6918158): 1941
+- [Motor Torpedo Boat PT-346](https://www.wikidata.org/wiki/Q6918161): 1943
+- [Motor Torpedo Boat PT-37](https://www.wikidata.org/wiki/Q21164934): 1941
+- [Motor Torpedo Boat PT-41](https://www.wikidata.org/wiki/Q3359896): 1941
+- [Motor Torpedo Boat PT-59](https://www.wikidata.org/wiki/Q6918162): 1941
+- [Motor torpedo boat PT-617](https://www.wikidata.org/wiki/Q6918164): 1945
+- [Motor Torpedo Boat PT-658](https://www.wikidata.org/wiki/Q6918163): 1945
+- [Motor Torpedo Boat PT 796](https://www.wikidata.org/wiki/Q6918167): 1945
+- [USS Mound City](https://www.wikidata.org/wiki/Q4548346): 1861
+- [USS Mount Washington](https://www.wikidata.org/wiki/Q11703529): 1846
+- [MS Sunnhordland](https://www.wikidata.org/wiki/Q1526963): 1942
+- [MS Transpet](https://www.wikidata.org/wiki/Q6718263): 1945
+- [USS Muir](https://www.wikidata.org/wiki/Q7871997): 1943
+- [USS Munargo](https://www.wikidata.org/wiki/Q7872006): 1920
+- [USS Music](https://www.wikidata.org/wiki/Q7872028): 1917
+- [USS Mystic](https://www.wikidata.org/wiki/Q7872053): 1853
+- [USS Nabigwon](https://www.wikidata.org/wiki/Q7872063): 1945
+- [USS Nacheninga](https://www.wikidata.org/wiki/Q7872065): 1945
+- [USS Nahant](https://www.wikidata.org/wiki/Q7872067): 1862
+- [USS Nahasho](https://www.wikidata.org/wiki/Q7872071): 1944
+- [USS Nahoke](https://www.wikidata.org/wiki/Q7872077): 1944
+- [USS Nahunta](https://www.wikidata.org/wiki/Q7872075): 1917
+- [USS Nakarna](https://www.wikidata.org/wiki/Q11671667): 1944
+- [USS Namequa](https://www.wikidata.org/wiki/Q7872084): 1942
+- [USS Nanigo](https://www.wikidata.org/wiki/Q7872086): 1944
+- [Nankai Maru](https://www.wikidata.org/wiki/Q6963727): 1932
+- [USS Nantasket](https://www.wikidata.org/wiki/Q7872095): 1867
+- [USS Napa](https://www.wikidata.org/wiki/Q7872105): 1864
+- [USS Narcissus](https://www.wikidata.org/wiki/Q7872109): 1863
+- [USS Narkeeta](https://www.wikidata.org/wiki/Q7872115): 1938
+- [USS Natahki](https://www.wikidata.org/wiki/Q7872126): 1944
+- [USS Natalia](https://www.wikidata.org/wiki/Q7872128): 1917
+- [USS Natchez](https://www.wikidata.org/wiki/Q7872131): 1827
+- [USS Naubuc](https://www.wikidata.org/wiki/Q7872144): 1864
+- [USS Nauset](https://www.wikidata.org/wiki/Q11679889): 1942
+- [USS Nautilus](https://www.wikidata.org/wiki/Q4052257): 1838
+- [USS Navajo III](https://www.wikidata.org/wiki/Q7872161): 1917
+- [USS Nedeva II](https://www.wikidata.org/wiki/Q11706095): 1917
+- [USS Needle](https://www.wikidata.org/wiki/Q7872174): 1917
+- [USS Nelson](https://www.wikidata.org/wiki/Q3537725): 1942
+- [USS Neoga](https://www.wikidata.org/wiki/Q7872186): 1943
+- [USS Neshaminy](https://www.wikidata.org/wiki/Q7872203): 1865
+- [USS Nespelen](https://www.wikidata.org/wiki/Q7872206): 1944
+- [USS Neunzer](https://www.wikidata.org/wiki/Q7872214): 1943
+- [USS Neville](https://www.wikidata.org/wiki/Q7872217): 1918
+- [USS New England](https://www.wikidata.org/wiki/Q7872222): 1861
+- [USS New Haven](https://www.wikidata.org/wiki/Q7872230): 1776
+- [USS New York](https://www.wikidata.org/wiki/Q3547428): 1798
+- [USS New York](https://www.wikidata.org/wiki/Q7872244): 1820
+- [USS Niagara](https://www.wikidata.org/wiki/Q7872265): 1813
+- [USS Niblack](https://www.wikidata.org/wiki/Q4052258): 1938
+- [USS Nightingale](https://www.wikidata.org/wiki/Q7872284): 1943
+- [USS Niji](https://www.wikidata.org/wiki/Q7872289): 1917
+- [USS Nina](https://www.wikidata.org/wiki/Q7872294): 1865
+- [USS Noble](https://www.wikidata.org/wiki/Q7872311): 1861
+- [USS Nokomis](https://www.wikidata.org/wiki/Q11705748): 1939
+- [USS Noma](https://www.wikidata.org/wiki/Q7872318): 1902
+- [USS Nomad](https://www.wikidata.org/wiki/Q7872319): 1917
+- [USS Norfolk](https://www.wikidata.org/wiki/Q3547429): 1798
+- [USS Normannia](https://www.wikidata.org/wiki/Q7872324): 1917
+- [USS North Carolina](https://www.wikidata.org/wiki/Q7872328): 1820
+- [SS Northwestern](https://www.wikidata.org/wiki/Q17510986): 1889
+- [NRP Sagres](https://www.wikidata.org/wiki/Q604597): 1936
+- [USS Nutmeg](https://www.wikidata.org/wiki/Q7872345): 1940
+- [USS O-9](https://www.wikidata.org/wiki/Q7872370): 1917
+- [USS Oahu](https://www.wikidata.org/wiki/Q7872374): 1927
+- [USS Oceanus](https://www.wikidata.org/wiki/Q7872389): 1942
+- [USS Ocoee](https://www.wikidata.org/wiki/Q7872393): 1917
+- [USS O'Flaherty](https://www.wikidata.org/wiki/Q7872356): 1943
+- [USS Ohio](https://www.wikidata.org/wiki/Q7872413): 1812
+- [USS Olympic](https://www.wikidata.org/wiki/Q7872427): 1917
+- [Ōmi Maru](https://www.wikidata.org/wiki/Q8081612): 1912
+- [USS Ommaney Bay](https://www.wikidata.org/wiki/Q930940): 1943
+- [USS O. M. Pettit](https://www.wikidata.org/wiki/Q7872371): 1861
+- [USS Oneida](https://www.wikidata.org/wiki/Q7872432): 1809
+- [USS Oneyana](https://www.wikidata.org/wiki/Q11707240): 1943
+- [USS Ontario](https://www.wikidata.org/wiki/Q11665003): 1812
+- [USS Ontario](https://www.wikidata.org/wiki/Q7872451): 1813
+- [USS Ontario](https://www.wikidata.org/wiki/Q7872452): 1863
+- [USS Oosterdijk](https://www.wikidata.org/wiki/Q7872460): 1918
+- [USS Opal](https://www.wikidata.org/wiki/Q7872461): 1941
+- [USS Ora](https://www.wikidata.org/wiki/Q7872465): 1917
+- [USS Orca](https://www.wikidata.org/wiki/Q7872472): 1942
+- [USS Oregon](https://www.wikidata.org/wiki/Q7872475): 1841
+- [USS Orion](https://www.wikidata.org/wiki/Q16250543): 1861
+- [ORP Jastrząb](https://www.wikidata.org/wiki/Q7072942): 1918
+- [USS Osberg](https://www.wikidata.org/wiki/Q7872502): 1943
+- [USS Osceola](https://www.wikidata.org/wiki/Q7872507): 1938
+- [USS Osprey](https://www.wikidata.org/wiki/Q7872512): 1943
+- [USS Osprey II](https://www.wikidata.org/wiki/Q7872514): 1917
+- [USS Oswald A. Powers](https://www.wikidata.org/wiki/Q7872526): 1943
+- [USS Otis W. Douglas](https://www.wikidata.org/wiki/Q7872527): 1917
+- [USS Otsego](https://www.wikidata.org/wiki/Q7872529): 1863
+- [USS Otter](https://www.wikidata.org/wiki/Q7872535): 1943
+- [USS Owaissa](https://www.wikidata.org/wiki/Q7872546): 1917
+- [USS Ozette](https://www.wikidata.org/wiki/Q7872565): 1918
+- [USS Ozette](https://www.wikidata.org/wiki/Q7872566): 1945
+- [USS Paddle](https://www.wikidata.org/wiki/Q6141277): 1942
+- [USS Palisana](https://www.wikidata.org/wiki/Q7872621): 1944
+- [USS Palmer](https://www.wikidata.org/wiki/Q7872624): 1918
+- [SS Palo Alto](https://www.wikidata.org/wiki/Q2048338): 1919
+- [USS Panama](https://www.wikidata.org/wiki/Q7872635): 1917
+- [USS Panameta](https://www.wikidata.org/wiki/Q136108536): 1945
+- [USS Panay](https://www.wikidata.org/wiki/Q955606): 1927
+- [USS Pansy](https://www.wikidata.org/wiki/Q7872642): 1862
+- [USS Panther](https://www.wikidata.org/wiki/Q7872646): 1889
+- [SS Papoose](https://www.wikidata.org/wiki/Q7394180): 1920
+- [USS Paramount](https://www.wikidata.org/wiki/Q7872652): 1941
+- [USS Park County](https://www.wikidata.org/wiki/Q7872656): 1945
+- [USS Parks](https://www.wikidata.org/wiki/Q7872659): 1942
+- [USS Patapsco](https://www.wikidata.org/wiki/Q3547432): 1799
+- [USS Patapsco](https://www.wikidata.org/wiki/Q7872690): 1862
+- [USS Patchogue](https://www.wikidata.org/wiki/Q7872693): 1917
+- [USS Patriot](https://www.wikidata.org/wiki/Q7872698): 1861
+- [USS Patrol](https://www.wikidata.org/wiki/Q7872703): 1917
+- [USS Patrol No. 1](https://www.wikidata.org/wiki/Q7872707): 1917
+- [USS Patrol No. 10](https://www.wikidata.org/wiki/Q7872705): 1917
+- [USS Patrol No. 11](https://www.wikidata.org/wiki/Q7872706): 1917
+- [USS Patrol No. 2](https://www.wikidata.org/wiki/Q7872710): 1917
+- [USS Patrol No. 4](https://www.wikidata.org/wiki/Q7872708): 1917
+- [USS Patrol No. 5](https://www.wikidata.org/wiki/Q7872711): 1917
+- [USS Patrol No. 6](https://www.wikidata.org/wiki/Q7872712): 1917
+- [USS Patrol No. 7](https://www.wikidata.org/wiki/Q7872713): 1917
+- [USS Patrol No. 8](https://www.wikidata.org/wiki/Q11706053): 1917
+- [USS Pattina](https://www.wikidata.org/wiki/Q7872718): 1917
+- [SS Paul Hamilton](https://www.wikidata.org/wiki/Q7394190): 1942
+- [USS Pauline](https://www.wikidata.org/wiki/Q7872735): 1917
+- [USS PC-1140](https://www.wikidata.org/wiki/Q7872574): 1943
+- [USS PC-1142](https://www.wikidata.org/wiki/Q7872576): 1943
+- [USS PC-470](https://www.wikidata.org/wiki/Q7872588): 1942
+- [USS PC-586](https://www.wikidata.org/wiki/Q9364170): 1942
+- [USS Peacock](https://www.wikidata.org/wiki/Q16204381): 1813
+- [USS Peggy](https://www.wikidata.org/wiki/Q7872765): 1917
+- [USS Pemiscot](https://www.wikidata.org/wiki/Q7872774): 1944
+- [SS Pennsylvania](https://www.wikidata.org/wiki/Q7394194): 1872
+- [USS Pennsylvania](https://www.wikidata.org/wiki/Q1414955): 1837
+- [USS Pennsylvania R. R. No. 9](https://www.wikidata.org/wiki/Q7872783): 1917
+- [SS Peralta](https://www.wikidata.org/wiki/Q7394197): 1921
+- [USS Perry](https://www.wikidata.org/wiki/Q7872819): 1920
+- [USS Petrel](https://www.wikidata.org/wiki/Q7872833): 1862
+- [USS PGM-1](https://www.wikidata.org/wiki/Q7872601): 1941
+- [USS PGM-18](https://www.wikidata.org/wiki/Q11706028): 1943
+- [USS PGM-2](https://www.wikidata.org/wiki/Q7872606): 1942
+- [USS PGM-3](https://www.wikidata.org/wiki/Q7872607): 1942
+- [USS PGM-32](https://www.wikidata.org/wiki/Q24525679): 1944
+- [USS PGM-4](https://www.wikidata.org/wiki/Q7872608): 1942
+- [USS PGM-5](https://www.wikidata.org/wiki/Q7872609): 1942
+- [USS PGM-7](https://www.wikidata.org/wiki/Q7872612): 1943
+- [USS PGM-8](https://www.wikidata.org/wiki/Q7872613): 1942
+- [USS Phaon](https://www.wikidata.org/wiki/Q11680924): 1942
+- [USS Pheasant](https://www.wikidata.org/wiki/Q7872841): 1942
+- [USS Philadelphia](https://www.wikidata.org/wiki/Q2022439): 1798
+- [USS Phoenix](https://www.wikidata.org/wiki/Q17984797): 1841
+- [USS Phoenix](https://www.wikidata.org/wiki/Q7872856): 1861
+- [USS Pickering](https://www.wikidata.org/wiki/Q7872865): 1798
+- [SS Pierre L'Enfant](https://www.wikidata.org/wiki/Q7394211): 1943
+- [USS Pilot](https://www.wikidata.org/wiki/Q7872890): 1941
+- [USS Pinellas](https://www.wikidata.org/wiki/Q7872894): 1944
+- [USS Pink](https://www.wikidata.org/wiki/Q7872895): 1864
+- [USS Pintail](https://www.wikidata.org/wiki/Q7872909): 1937
+- [USS Pioneer](https://www.wikidata.org/wiki/Q7872910): 1836
+- [USS Pipestone](https://www.wikidata.org/wiki/Q7872913): 1945
+- [USS P. K. Bauman](https://www.wikidata.org/wiki/Q7872569): 1917
+- [USS Planter](https://www.wikidata.org/wiki/Q7872934): 1860
+- [USS Plover](https://www.wikidata.org/wiki/Q7872945): 1943
+- [USS Plumas County](https://www.wikidata.org/wiki/Q7872950): 1944
+- [USS Plunger](https://www.wikidata.org/wiki/Q7872953): 1897
+- [USS Plymouth](https://www.wikidata.org/wiki/Q7872957): 1843
+- [USS Pocahontas](https://www.wikidata.org/wiki/Q7872966): 1941
+- [USS Pocotagligo](https://www.wikidata.org/wiki/Q7872976): 1942
+- [USS Poinsett](https://www.wikidata.org/wiki/Q7872979): 1840
+- [USS Point Cruz](https://www.wikidata.org/wiki/Q6150157): 1944
+- [USS Polaris](https://www.wikidata.org/wiki/Q7872812): 1864
+- [USS Politesse](https://www.wikidata.org/wiki/Q7872988): 1917
+- [USS Polly](https://www.wikidata.org/wiki/Q7872997): 1917
+- [USS Pollyanna](https://www.wikidata.org/wiki/Q7872996): 1917
+- [USS Pompon](https://www.wikidata.org/wiki/Q6142436): 1941
+- [USS Pontiac](https://www.wikidata.org/wiki/Q7873015): 1911
+- [USS Poole](https://www.wikidata.org/wiki/Q7873018): 1943
+- [USS Porcupine](https://www.wikidata.org/wiki/Q7873022): 1813
+- [USS Porpoise](https://www.wikidata.org/wiki/Q637355): 1820
+- [USS Portent](https://www.wikidata.org/wiki/Q7873032): 1941
+- [USS Port Fire](https://www.wikidata.org/wiki/Q7873029): 1864
+- [USS Portsmouth](https://www.wikidata.org/wiki/Q3547435): 1798
+- [USS Positive](https://www.wikidata.org/wiki/Q7873048): 1941
+- [USS Potomac](https://www.wikidata.org/wiki/Q7873050): 1861
+- [USS Powhatan](https://www.wikidata.org/wiki/Q7873064): 1938
+- [USS Preble](https://www.wikidata.org/wiki/Q7873070): 1839
+- [USS President](https://www.wikidata.org/wiki/Q644880): 1800
+- [USS President](https://www.wikidata.org/wiki/Q7873076): 1812
+- [USS President Lincoln](https://www.wikidata.org/wiki/Q2108844): 1903
+- [USS Primrose](https://www.wikidata.org/wiki/Q7873101): 1863
+- [USS Princess Matoika](https://www.wikidata.org/wiki/Q823262): 1900
+- [USS Princeton](https://www.wikidata.org/wiki/Q583051): 1943
+- [USS Princeton](https://www.wikidata.org/wiki/Q7873106): 1842
+- [USS Pringle](https://www.wikidata.org/wiki/Q2470789): 1941
+- [SS Prinz Eitel Friedrich](https://www.wikidata.org/wiki/Q320975): 1904
+- [USS Progress](https://www.wikidata.org/wiki/Q7873118): 1941
+- [USS Prometheus](https://www.wikidata.org/wiki/Q765804): 1814
+- [USS Providence](https://www.wikidata.org/wiki/Q7873130): 1775
+- [USS Providence](https://www.wikidata.org/wiki/Q7873132): 1776
+- [USS Providence](https://www.wikidata.org/wiki/Q7873134): 1776
+- [USS Prowess](https://www.wikidata.org/wiki/Q7873136): 1943
+- [USS Psyche V](https://www.wikidata.org/wiki/Q7873142): 1917
+- [USS Pulaski County](https://www.wikidata.org/wiki/Q7873154): 1944
+- [USS Purdy](https://www.wikidata.org/wiki/Q7873157): 1943
+- [USS Puritan](https://www.wikidata.org/wiki/Q7873160): 1943
+- [USS Puritan](https://www.wikidata.org/wiki/Q7873158): 1864
+- [USS Quartz](https://www.wikidata.org/wiki/Q7873180): 1943
+- [USS Queen City](https://www.wikidata.org/wiki/Q7873184): 1863
+- [USS Queen of the West](https://www.wikidata.org/wiki/Q7873186): 1854
+- [USS Quileute](https://www.wikidata.org/wiki/Q7873195): 1945
+- [SS Quinault Victory](https://www.wikidata.org/wiki/Q7394261): 1944
+- [USS Rabaul](https://www.wikidata.org/wiki/Q7873239): 1945
+- [USS Raboco](https://www.wikidata.org/wiki/Q7873240): 1917
+- [SS Rakuyō Maru](https://www.wikidata.org/wiki/Q7394267): 1921
+- [USS Randolph](https://www.wikidata.org/wiki/Q7873279): 1776
+- [USS Ranger](https://www.wikidata.org/wiki/Q7873282): 1814
+- [USS Raritan](https://www.wikidata.org/wiki/Q7873293): 1843
+- [USS Raton](https://www.wikidata.org/wiki/Q6141383): 1942
+- [USS Rattler](https://www.wikidata.org/wiki/Q7873299): 1862
+- [USS Rattlesnake](https://www.wikidata.org/wiki/Q7873298): 1813
+- [USS Raven](https://www.wikidata.org/wiki/Q7873300): 1813
+- [USS Raven III](https://www.wikidata.org/wiki/Q7873301): 1917
+- [SS Rebecca Lukens](https://www.wikidata.org/wiki/Q17511020): 1944
+- [USS Reefer](https://www.wikidata.org/wiki/Q7873343): 1846
+- [USS Regis II](https://www.wikidata.org/wiki/Q7873348): 1917
+- [SS Registan](https://www.wikidata.org/wiki/Q17183247): 1910
+- [USS Reign](https://www.wikidata.org/wiki/Q7873362): 1943
+- [USS Reliance](https://www.wikidata.org/wiki/Q7873374): 1861
+- [USS Relief](https://www.wikidata.org/wiki/Q7873380): 1904
+- [USS Renshaw](https://www.wikidata.org/wiki/Q7873393): 1862
+- [USS Reprisal](https://www.wikidata.org/wiki/Q11661250): 1776
+- [SS Republic](https://www.wikidata.org/wiki/Q471944): 1853
+- [USS Republic](https://www.wikidata.org/wiki/Q1676983): 1903
+- [USS Resaca](https://www.wikidata.org/wiki/Q7873401): 1865
+- [USS Rescue](https://www.wikidata.org/wiki/Q7873402): 1850
+- [USS Rescuer](https://www.wikidata.org/wiki/Q7873407): 1942
+- [USS Resolute](https://www.wikidata.org/wiki/Q7873411): 1918
+- [USS Restless](https://www.wikidata.org/wiki/Q7873414): 1861
+- [USS Retaliation](https://www.wikidata.org/wiki/Q11661454): 1798
+- [Retvizan](https://www.wikidata.org/wiki/Q2032888): 1899
+- [USS Revenge](https://www.wikidata.org/wiki/Q7873420): 1776
+- [USS Revenge](https://www.wikidata.org/wiki/Q7873422): 1777
+- [USS Rhebal](https://www.wikidata.org/wiki/Q7873431): 1917
+- [SS Richard K. Call](https://www.wikidata.org/wiki/Q7394283): 1944
+- [USS Richard S. Bull](https://www.wikidata.org/wiki/Q7873447): 1943
+- [USS Richey](https://www.wikidata.org/wiki/Q6621334): 1943
+- [USS Richmond](https://www.wikidata.org/wiki/Q3547444): 1798
+- [SS Richmond P. Hobson](https://www.wikidata.org/wiki/Q7394284): 1943
+- [USS Rickwood](https://www.wikidata.org/wiki/Q7873457): 1917
+- [USS Riddle](https://www.wikidata.org/wiki/Q7873458): 1943
+- [USS Riette](https://www.wikidata.org/wiki/Q7873459): 1917
+- [USS Rivalen](https://www.wikidata.org/wiki/Q7873474): 1918
+- [River Queen](https://www.wikidata.org/wiki/Q3433489): 1864
+- [Ro-45](https://www.wikidata.org/wiki/Q6159089): 1942
+- [USS Road Runner](https://www.wikidata.org/wiki/Q7873479): 1941
+- [USS Robert L. Barnes](https://www.wikidata.org/wiki/Q7873500): 1918
+- [SS Robert M. T. Hunter](https://www.wikidata.org/wiki/Q7394297): 1943
+- [SS Robin Moor](https://www.wikidata.org/wiki/Q7394300): 1919
+- [USS Roche](https://www.wikidata.org/wiki/Q7873515): 1943
+- [USS Rockville](https://www.wikidata.org/wiki/Q110516853): 1944
+- [ROCS Thái Nguyên](https://www.wikidata.org/wiki/Q123511881): 1943
+- [USS Rodgers](https://www.wikidata.org/wiki/Q7873533): 1879
+- [USS Rodolph](https://www.wikidata.org/wiki/Q7873537): 1864
+- [USS Roller](https://www.wikidata.org/wiki/Q7873550): 1940
+- [USS Rose](https://www.wikidata.org/wiki/Q7873563): 1864
+- [USS Royal](https://www.wikidata.org/wiki/Q7873579): 1941
+- [RPS Leyte](https://www.wikidata.org/wiki/Q7277590): 1944
+- [USS Russell M. Cox](https://www.wikidata.org/wiki/Q7873598): 1943
+- [Russian monitor Edinorog](https://www.wikidata.org/wiki/Q7382230): 1863
+- [Russian monitor Koldun](https://www.wikidata.org/wiki/Q7382229): 1863
+- [Russian monitor Latnik](https://www.wikidata.org/wiki/Q7382231): 1863
+- [Russian monitor Lava](https://www.wikidata.org/wiki/Q7382234): 1863
+- [Russian monitor Perun](https://www.wikidata.org/wiki/Q7382236): 1863
+- [Russian monitor Strelets](https://www.wikidata.org/wiki/Q7382241): 1863
+- [Russian monitor Tifon](https://www.wikidata.org/wiki/Q7382239): 1863
+- [Russian monitor Uragan](https://www.wikidata.org/wiki/Q7382240): 1863
+- [Russian monitor Veschun](https://www.wikidata.org/wiki/Q11711401): 1863
+- [USS Rutoma](https://www.wikidata.org/wiki/Q7873602): 1917
+- [RV Albatross III](https://www.wikidata.org/wiki/Q16970632): 1944
+- [RV Calypso](https://www.wikidata.org/wiki/Q1027849): 1941
+- [RV Crest](https://www.wikidata.org/wiki/Q79117696): 1944
+- [Ryoyo Maru](https://www.wikidata.org/wiki/Q7385347): 1930
+- [USS S-26](https://www.wikidata.org/wiki/Q7873621): 1919
+- [USS S-28](https://www.wikidata.org/wiki/Q7873623): 1919
+- [USS S-36](https://www.wikidata.org/wiki/Q7873631): 1918
+- [USS S-44](https://www.wikidata.org/wiki/Q11242278): 1921
+- [USS S-5](https://www.wikidata.org/wiki/Q7873647): 1917
+- [USS S-51](https://www.wikidata.org/wiki/Q4052276): 1919
+- [USS Sachem](https://www.wikidata.org/wiki/Q7873716): 1776
+- [USS Sachem](https://www.wikidata.org/wiki/Q7873717): 1861
+- [SS Sackett's Harbor](https://www.wikidata.org/wiki/Q7394313): 1943
+- [USS Sacramento](https://www.wikidata.org/wiki/Q7873722): 1862
+- [USS Sadie Ross](https://www.wikidata.org/wiki/Q7873726): 1917
+- [USS Sage](https://www.wikidata.org/wiki/Q7873735): 1942
+- [USS Saginaw](https://www.wikidata.org/wiki/Q7873737): 1858
+- [USS Salamonie](https://www.wikidata.org/wiki/Q7873748): 1940
+- [USS Sallie Wood](https://www.wikidata.org/wiki/Q7873755): 1862
+- [SS Samarkand](https://www.wikidata.org/wiki/Q7394320): 1943
+- [USS Sam Houston](https://www.wikidata.org/wiki/Q7873767): 1861
+- [USS Sangamon](https://www.wikidata.org/wiki/Q7873828): 1862
+- [SS San Jacinto](https://www.wikidata.org/wiki/Q7394328): 1903
+- [SS Santa Paula](https://www.wikidata.org/wiki/Q7394339): 1916
+- [SS Santa Rosa](https://www.wikidata.org/wiki/Q7394343): 1916
+- [SS Santa Teresa](https://www.wikidata.org/wiki/Q7394346): 1918
+- [USS Santee](https://www.wikidata.org/wiki/Q9364193): 1855
+- [USS San Toy II](https://www.wikidata.org/wiki/Q7873804): 1917
+- [USS Sarah and Caroline](https://www.wikidata.org/wiki/Q11704215): 1861
+- [USS Saranac](https://www.wikidata.org/wiki/Q7873854): 1899
+- [USS Saratoga](https://www.wikidata.org/wiki/Q11671089): 1814
+- [USS Saratoga](https://www.wikidata.org/wiki/Q7873858): 1780
+- [USS Sassaba](https://www.wikidata.org/wiki/Q139831729): 1944
+- [USS Sassacus](https://www.wikidata.org/wiki/Q7873875): 1942
+- [USS Satellite](https://www.wikidata.org/wiki/Q7873877): 1854
+- [USS Satilla](https://www.wikidata.org/wiki/Q7873878): 1917
+- [USS Savannah](https://www.wikidata.org/wiki/Q7873897): 1798
+- [USS Sayonara II](https://www.wikidata.org/wiki/Q7873906): 1917
+- [USS SC-142](https://www.wikidata.org/wiki/Q7873658): 1917
+- [USS SC-21](https://www.wikidata.org/wiki/Q7873664): 1917
+- [USS SC-23](https://www.wikidata.org/wiki/Q7873667): 1917
+- [USS SC-521](https://www.wikidata.org/wiki/Q7873695): 1941
+- [USS Scarpe](https://www.wikidata.org/wiki/Q7873910): 1917
+- [SS Schenectady](https://www.wikidata.org/wiki/Q3023231): 1942
+- [Schooner Black Douglas](https://www.wikidata.org/wiki/Q7432739): 1930
+- [USS Scorpion](https://www.wikidata.org/wiki/Q7873923): 1813
+- [USS Scourge](https://www.wikidata.org/wiki/Q7873932): 1796
+- [USS Sea Gull](https://www.wikidata.org/wiki/Q7873956): 1818
+- [USS Sea Gull](https://www.wikidata.org/wiki/Q7873958): 1838
+- [USS Sea Horse](https://www.wikidata.org/wiki/Q7873963): 1812
+- [USS Seaman](https://www.wikidata.org/wiki/Q7873978): 1945
+- [USAT Sea Marlin](https://www.wikidata.org/wiki/Q7865775): 1943
+- [SS Sea Scamp](https://www.wikidata.org/wiki/Q7394368): 1943
+- [USS Secota](https://www.wikidata.org/wiki/Q7873990): 1944
+- [USS Security](https://www.wikidata.org/wiki/Q7873992): 1941
+- [USS Segwarusa](https://www.wikidata.org/wiki/Q7874001): 1944
+- [Seisho Maru](https://www.wikidata.org/wiki/Q7446943): 1918
+- [USS Sellstrom](https://www.wikidata.org/wiki/Q7874009): 1943
+- [USS Seneca](https://www.wikidata.org/wiki/Q7874018): 1942
+- [USS Sequoia](https://www.wikidata.org/wiki/Q3547447): 1925
+- [USS Seven Seas](https://www.wikidata.org/wiki/Q7874044): 1942
+- [USS Severn](https://www.wikidata.org/wiki/Q7874048): 1918
+- [USS Seymour D. Owens](https://www.wikidata.org/wiki/Q7874052): 1944
+- [USS Shark](https://www.wikidata.org/wiki/Q7874070): 1821
+- [Shearwater](https://www.wikidata.org/wiki/Q7492220): 1929
+- [USS Shearwater](https://www.wikidata.org/wiki/Q7874088): 1887
+- [USS Sheehan](https://www.wikidata.org/wiki/Q7874091): 1943
+- [USS Sheepscot](https://www.wikidata.org/wiki/Q7874092): 1943
+- [USS Shelikof](https://www.wikidata.org/wiki/Q7874096): 1942
+- [USS Shelter](https://www.wikidata.org/wiki/Q11680379): 1943
+- [USS Shepherd Knapp](https://www.wikidata.org/wiki/Q11704232): 1861
+- [USS Shokokon](https://www.wikidata.org/wiki/Q7874113): 1863
+- [USS Shrewsbury](https://www.wikidata.org/wiki/Q7874122): 1917
+- [USS Sicily](https://www.wikidata.org/wiki/Q6149459): 1944
+- [USS Sidney C. Jones](https://www.wikidata.org/wiki/Q7874139): 1862
+- [USS Signal](https://www.wikidata.org/wiki/Q7874144): 1862
+- [USS Signet](https://www.wikidata.org/wiki/Q7874145): 1943
+- [USS Simplicity](https://www.wikidata.org/wiki/Q7874161): 1917
+- [USS Sister](https://www.wikidata.org/wiki/Q7874179): 1917
+- [USS Skipper](https://www.wikidata.org/wiki/Q7874200): 1941
+- [USS Skirmish](https://www.wikidata.org/wiki/Q7874202): 1943
+- [USS Snowden](https://www.wikidata.org/wiki/Q7874225): 1942
+- [USS Snowdrop](https://www.wikidata.org/wiki/Q3544649): 1863
+- [SS Solomon Juneau](https://www.wikidata.org/wiki/Q7394391): 1943
+- [USS Somers](https://www.wikidata.org/wiki/Q7874238): 1812
+- [USS Somersworth](https://www.wikidata.org/wiki/Q110469933): 1943
+- [Soviet minesweeper T-111](https://www.wikidata.org/wiki/Q7571766): 1942
+- [Soviet minesweeper T-112](https://www.wikidata.org/wiki/Q7571762): 1942
+- [Soviet minesweeper T-113](https://www.wikidata.org/wiki/Q11697456): 1942
+- [Soviet minesweeper T-114](https://www.wikidata.org/wiki/Q7571769): 1942
+- [Soviet minesweeper T-115](https://www.wikidata.org/wiki/Q7571768): 1942
+- [Soviet minesweeper T-116](https://www.wikidata.org/wiki/Q4448773): 1942
+- [Soviet minesweeper T-117](https://www.wikidata.org/wiki/Q7571770): 1942
+- [Soviet minesweeper T-118](https://www.wikidata.org/wiki/Q7571771): 1942
+- [Soviet minesweeper T-119](https://www.wikidata.org/wiki/Q7571772): 1942
+- [Soviet minesweeper T-120](https://www.wikidata.org/wiki/Q7571773): 1942
+- [USS Spark](https://www.wikidata.org/wiki/Q7874280): 1813
+- [USS Spark](https://www.wikidata.org/wiki/Q7874281): 1831
+- [USS Sparrow II](https://www.wikidata.org/wiki/Q7874284): 1918
+- [USS Spartan](https://www.wikidata.org/wiki/Q7874283): 1917
+- [USS Specter](https://www.wikidata.org/wiki/Q7874289): 1943
+- [USS Speedway](https://www.wikidata.org/wiki/Q7874291): 1917
+- [USS Spence](https://www.wikidata.org/wiki/Q2471203): 1942
+- [USS Spitfire](https://www.wikidata.org/wiki/Q7874304): 1776
+- [USS Spitfire](https://www.wikidata.org/wiki/Q7874309): 1846
+- [USS Sprig](https://www.wikidata.org/wiki/Q7874315): 1944
+- [USS Spuyten Duyvil](https://www.wikidata.org/wiki/Q7874322): 1864
+- [USS Standish](https://www.wikidata.org/wiki/Q7874358): 1871
+- [SS Star of Oregon](https://www.wikidata.org/wiki/Q7394412): 1941
+- [USS St. Augustine](https://www.wikidata.org/wiki/Q7874327): 1941
+- [USS Staunch](https://www.wikidata.org/wiki/Q7874368): 1943
+- [St. Christopher](https://www.wikidata.org/wiki/Q5632944): 1943
+- [USS S. T. Co. No. 2](https://www.wikidata.org/wiki/Q7873653): 1917
+- [USS Stentor](https://www.wikidata.org/wiki/Q7874378): 1944
+- [USS Stephen Young](https://www.wikidata.org/wiki/Q16900700): 1861
+- [USS Steuben County](https://www.wikidata.org/wiki/Q11706388): 1945
+- [USS St. Francis River](https://www.wikidata.org/wiki/Q16222894): 1945
+- [USS Stickleback](https://www.wikidata.org/wiki/Q1515243): 1944
+- [USS Stiletto](https://www.wikidata.org/wiki/Q7874396): 1885
+- [USS St. Lo](https://www.wikidata.org/wiki/Q1365876): 1943
+- [USS St. Mary's](https://www.wikidata.org/wiki/Q7874336): 1797
+- [USS St. Mary's](https://www.wikidata.org/wiki/Q7874337): 1844
+- [USS St. Mary's](https://www.wikidata.org/wiki/Q7874339): 1917
+- [USS St. Mary's River](https://www.wikidata.org/wiki/Q11679475): 1945
+- [USS St. Mihiel](https://www.wikidata.org/wiki/Q7874341): 1918
+- [USS Storm King](https://www.wikidata.org/wiki/Q7874412): 1943
+- [USS Stranger](https://www.wikidata.org/wiki/Q7874414): 1898
+- [USS St. Sebastian](https://www.wikidata.org/wiki/Q7874343): 1917
+- [USS Sturtevant](https://www.wikidata.org/wiki/Q7874440): 1918
+- [Sue H. Elmore](https://www.wikidata.org/wiki/Q18155543): 1900
+- [USS Summit County](https://www.wikidata.org/wiki/Q7874453): 1945
+- [USS Sunbeam III](https://www.wikidata.org/wiki/Q7874462): 1917
+- [USS Suncook](https://www.wikidata.org/wiki/Q7874466): 1865
+- [USS Superior](https://www.wikidata.org/wiki/Q7874477): 1814
+- [Surprise](https://www.wikidata.org/wiki/Q7646566): 1776
+- [USS Surprise](https://www.wikidata.org/wiki/Q7874492): 1815
+- [USS Surveyor](https://www.wikidata.org/wiki/Q7874496): 1917
+- [USS Susan B. Anthony](https://www.wikidata.org/wiki/Q7874497): 1942
+- [USS Suzanne](https://www.wikidata.org/wiki/Q7874515): 1917
+- [USS Sweetwater County](https://www.wikidata.org/wiki/Q108207913): 1945
+- [USS Swift](https://www.wikidata.org/wiki/Q7874538): 1864
+- [USS Sylph](https://www.wikidata.org/wiki/Q7874544): 1813
+- [S/Y Manitou](https://www.wikidata.org/wiki/Q16048284): 1937
+- [USS Syren](https://www.wikidata.org/wiki/Q2742568): 1803
+- [USS Tacoma](https://www.wikidata.org/wiki/Q7874567): 1900
+- [USS Tahgayuta](https://www.wikidata.org/wiki/Q7874574): 1863
+- [USS Tamarack](https://www.wikidata.org/wiki/Q7874601): 1917
+- [USS Tanguingui](https://www.wikidata.org/wiki/Q7874610): 1917
+- [USS Tasco](https://www.wikidata.org/wiki/Q7874626): 1917
+- [USS Tasker H. Bliss](https://www.wikidata.org/wiki/Q7874629): 1920
+- [USS Teak](https://www.wikidata.org/wiki/Q7874646): 1940
+- [USS Tecumseh](https://www.wikidata.org/wiki/Q11667764): 1863
+- [USS Tenadores](https://www.wikidata.org/wiki/Q11705742): 1913
+- [USS Terrier](https://www.wikidata.org/wiki/Q7874679): 1822
+- [Texas Clipper](https://www.wikidata.org/wiki/Q11680356): 1944
+- [USS Theta](https://www.wikidata.org/wiki/Q7874701): 1864
+- [USAT Thomas](https://www.wikidata.org/wiki/Q9364216): 1894
+- [USS Thomas Freeborn](https://www.wikidata.org/wiki/Q7874715): 1860
+- [SS Thomas Heyward](https://www.wikidata.org/wiki/Q7394448): 1942
+- [USS Thuban](https://www.wikidata.org/wiki/Q11679479): 1943
+- [USS Ticonderoga](https://www.wikidata.org/wiki/Q7874745): 1918
+- [USS Tigress](https://www.wikidata.org/wiki/Q7874753): 1813
+- [USS Tigress](https://www.wikidata.org/wiki/Q7874755): 1861
+- [USS Tigress](https://www.wikidata.org/wiki/Q7874757): 1871
+- [USS Tigress](https://www.wikidata.org/wiki/Q7874758): 1905
+- [USS Timor](https://www.wikidata.org/wiki/Q16889791): 1861
+- [SS Timothy Pickering](https://www.wikidata.org/wiki/Q7394457): 1941
+- [USS Tinian](https://www.wikidata.org/wiki/Q7874776): 1945
+- [USS Toad](https://www.wikidata.org/wiki/Q7874789): 1918
+- [Tōfuku Maru](https://www.wikidata.org/wiki/Q7813012): 1919
+- [USS Tolovana](https://www.wikidata.org/wiki/Q7874795): 1944
+- [USS Tommy Traddles](https://www.wikidata.org/wiki/Q7874806): 1906
+- [USS Tonawanda](https://www.wikidata.org/wiki/Q7874809): 1864
+- [USS Toxaway](https://www.wikidata.org/wiki/Q7874832): 1917
+- [Trabajador](https://www.wikidata.org/wiki/Q16224123): 1931
+- [USS Trathen](https://www.wikidata.org/wiki/Q7874839): 1942
+- [USS Traveller](https://www.wikidata.org/wiki/Q7874842): 1805
+- [USS Trident](https://www.wikidata.org/wiki/Q7874859): 1941
+- [USS Trilby](https://www.wikidata.org/wiki/Q7874862): 1917
+- [USS Tritonia](https://www.wikidata.org/wiki/Q7874871): 1864
+- [USS Trumbull](https://www.wikidata.org/wiki/Q245869): 1800
+- [USS Trumbull](https://www.wikidata.org/wiki/Q7874883): 1776
+- [USS Tucker](https://www.wikidata.org/wiki/Q4052285): 1934
+- [USS Tulip](https://www.wikidata.org/wiki/Q7874895): 1862
+- [USS Tunxis](https://www.wikidata.org/wiki/Q7874907): 1864
+- [Turtle](https://www.wikidata.org/wiki/Q758540): 1775
+- [USS Twining](https://www.wikidata.org/wiki/Q7874936): 1942
+- [USS Two Sisters](https://www.wikidata.org/wiki/Q7874938): 1863
+- [USS Typhon](https://www.wikidata.org/wiki/Q7874940): 1944
+- [U-1228](https://www.wikidata.org/wiki/Q3551958): 1941
+- [U-2513](https://www.wikidata.org/wiki/Q563378): 1944
+- [U-3008](https://www.wikidata.org/wiki/Q549253): 1943
+- [U-505](https://www.wikidata.org/wiki/Q698787): 1939
+- [USS Uhlmann](https://www.wikidata.org/wiki/Q7874943): 1943
+- [SS Ulysses](https://www.wikidata.org/wiki/Q7394485): 1914
+- [USS Umpqua](https://www.wikidata.org/wiki/Q7874950): 1865
+- [USS Underhill](https://www.wikidata.org/wiki/Q7874966): 1943
+- [USS Undine](https://www.wikidata.org/wiki/Q7874971): 1863
+- [USS Union](https://www.wikidata.org/wiki/Q7874977): 1842
+- [USS Union](https://www.wikidata.org/wiki/Q7874979): 1846
+- [SS Ural Maru](https://www.wikidata.org/wiki/Q7394492): 1928
+- [SS Uriah M. Rose](https://www.wikidata.org/wiki/Q7394491): 1943
+- [USAS Report](https://www.wikidata.org/wiki/Q7865761): 1943
+- [USC&GS Arago](https://www.wikidata.org/wiki/Q7865919): 1854
+- [USC&GS Arago](https://www.wikidata.org/wiki/Q7865920): 1871
+- [USC&GS Carlile P. Patterson](https://www.wikidata.org/wiki/Q7865923): 1884
+- [USC&GS Eagre](https://www.wikidata.org/wiki/Q11706197): 1875
+- [USC&GS Surveyor](https://www.wikidata.org/wiki/Q11706059): 1917
+- [USS U. S. Grant](https://www.wikidata.org/wiki/Q1795963): 1907
+- [SS U.S.O.](https://www.wikidata.org/wiki/Q7394481): 1943
+- [SS V. A. Fogg](https://www.wikidata.org/wiki/Q7394493): 1943
+- [USS Valiant](https://www.wikidata.org/wiki/Q7875001): 1941
+- [USS Valley City](https://www.wikidata.org/wiki/Q7875006): 1861
+- [USS Vandalia](https://www.wikidata.org/wiki/Q7875026): 1876
+- [USS Varuna](https://www.wikidata.org/wiki/Q7875031): 1861
+- [USS Vedette](https://www.wikidata.org/wiki/Q7875036): 1914
+- [USS Vella Gulf](https://www.wikidata.org/wiki/Q7875042): 1944
+- [USS Velocipede](https://www.wikidata.org/wiki/Q7875043): 1917
+- [USS Velocity](https://www.wikidata.org/wiki/Q7875044): 1862
+- [USS Vengeance](https://www.wikidata.org/wiki/Q7875054): 1805
+- [USS Verdi](https://www.wikidata.org/wiki/Q7875064): 1917
+- [USS Vergana](https://www.wikidata.org/wiki/Q7875066): 1917
+- [USS Vermont](https://www.wikidata.org/wiki/Q7875072): 1848
+- [USS Verna & Esther](https://www.wikidata.org/wiki/Q7875073): 1917
+- [USS Vesuvius](https://www.wikidata.org/wiki/Q7875079): 1846
+- [USS Vigilant](https://www.wikidata.org/wiki/Q7875100): 1898
+- [USS Vincent](https://www.wikidata.org/wiki/Q7875110): 1917
+- [USS Violet](https://www.wikidata.org/wiki/Q7875113): 1863
+- [USS Viper](https://www.wikidata.org/wiki/Q7875116): 1806
+- [USS Viper](https://www.wikidata.org/wiki/Q7875118): 1814
+- [USS Virginia](https://www.wikidata.org/wiki/Q7875121): 1776
+- [USS Virginia](https://www.wikidata.org/wiki/Q7875123): 1825
+- [USS Virginian](https://www.wikidata.org/wiki/Q7875129): 1904
+- [USS Vixen](https://www.wikidata.org/wiki/Q7875141): 1803
+- [USS Vixen](https://www.wikidata.org/wiki/Q7875143): 1813
+- [USS Vixen](https://www.wikidata.org/wiki/Q7875144): 1846
+- [USS Waban](https://www.wikidata.org/wiki/Q7875175): 1898
+- [USS Wabanquot](https://www.wikidata.org/wiki/Q7875176): 1945
+- [USS Wabaquasset](https://www.wikidata.org/wiki/Q7875177): 1941
+- [USS Wachapreague](https://www.wikidata.org/wiki/Q7875185): 1943
+- [USS Wagner](https://www.wikidata.org/wiki/Q7875197): 1943
+- [USS Wahaka](https://www.wikidata.org/wiki/Q7875200): 1945
+- [USS Wahneta](https://www.wikidata.org/wiki/Q7875203): 1892
+- [USS Wahtah](https://www.wikidata.org/wiki/Q9364226): 1939
+- [USS Wakiva II](https://www.wikidata.org/wiki/Q11705906): 1907
+- [USS Wallacut](https://www.wikidata.org/wiki/Q7875229): 1944
+- [USS Walter S. Gorka](https://www.wikidata.org/wiki/Q7875241): 1945
+- [USS Waneta](https://www.wikidata.org/wiki/Q7875268): 1943
+- [USS Wannalancet](https://www.wikidata.org/wiki/Q7875270): 1944
+- [USS Ward](https://www.wikidata.org/wiki/Q623576): 1918
+- [USS Warren](https://www.wikidata.org/wiki/Q7875283): 1775
+- [USS Warren](https://www.wikidata.org/wiki/Q7875285): 1776
+- [USS Warren](https://www.wikidata.org/wiki/Q7875286): 1799
+- [USS Washakie](https://www.wikidata.org/wiki/Q7875298): 1943
+- [USS Washington](https://www.wikidata.org/wiki/Q7875302): 1775
+- [USS Washington](https://www.wikidata.org/wiki/Q7875303): 1776
+- [USS Washington](https://www.wikidata.org/wiki/Q7875304): 1776
+- [USS Washington](https://www.wikidata.org/wiki/Q7875306): 1776
+- [USS Washington](https://www.wikidata.org/wiki/Q7875309): 1813
+- [SS Washingtonian](https://www.wikidata.org/wiki/Q7394527): 1913
+- [USS Wasmuth](https://www.wikidata.org/wiki/Q7875317): 1919
+- [USS Wasp](https://www.wikidata.org/wiki/Q677346): 1936
+- [USS Wasp](https://www.wikidata.org/wiki/Q7875318): 1775
+- [USS Wasp](https://www.wikidata.org/wiki/Q7875319): 1806
+- [USS Wasp](https://www.wikidata.org/wiki/Q7875320): 1810
+- [USS Wasp](https://www.wikidata.org/wiki/Q7875321): 1813
+- [USS Wasp](https://www.wikidata.org/wiki/Q7875323): 1865
+- [USS Wasp](https://www.wikidata.org/wiki/Q9364230): 1813
+- [USS Wassuc](https://www.wikidata.org/wiki/Q7875328): 1865
+- [USS Water Witch](https://www.wikidata.org/wiki/Q7875334): 1845
+- [USS Watts](https://www.wikidata.org/wiki/Q7875349): 1943
+- [USS Waubansee](https://www.wikidata.org/wiki/Q7875350): 1944
+- [USS Wave](https://www.wikidata.org/wiki/Q7875357): 1836
+- [USS Wave](https://www.wikidata.org/wiki/Q7875358): 1863
+- [USS Wawasee](https://www.wikidata.org/wiki/Q7875362): 1944
+- [USS Waxsaw](https://www.wikidata.org/wiki/Q7875368): 1865
+- [USS Weber](https://www.wikidata.org/wiki/Q7875377): 1943
+- [USS Weehawken](https://www.wikidata.org/wiki/Q7875381): 1862
+- [USS Weepoose](https://www.wikidata.org/wiki/Q7875385): 1917
+- [USS Welcome](https://www.wikidata.org/wiki/Q7875396): 1917
+- [USS Wemootah](https://www.wikidata.org/wiki/Q7875400): 1917
+- [USS Wenonah](https://www.wikidata.org/wiki/Q7875406): 1942
+- [USS West Carnifax](https://www.wikidata.org/wiki/Q7875411): 1918
+- [SS West Cressey](https://www.wikidata.org/wiki/Q7394532): 1918
+- [SS West Elcajon](https://www.wikidata.org/wiki/Q7394531): 1918
+- [SS West Eldara](https://www.wikidata.org/wiki/Q7394533): 1918
+- [USS Western Front](https://www.wikidata.org/wiki/Q7875436): 1917
+- [USS West Gate](https://www.wikidata.org/wiki/Q7875419): 1918
+- [SS West Gotomska](https://www.wikidata.org/wiki/Q7394534): 1918
+- [USS West Haven](https://www.wikidata.org/wiki/Q7875420): 1917
+- [USS West Hobomac](https://www.wikidata.org/wiki/Q7875421): 1918
+- [SS West Hosokie](https://www.wikidata.org/wiki/Q7394535): 1918
+- [SS West Humhaw](https://www.wikidata.org/wiki/Q7394536): 1918
+- [SS West Lashaway](https://www.wikidata.org/wiki/Q7394537): 1918
+- [SS West Loquassuck](https://www.wikidata.org/wiki/Q7394538): 1918
+- [SS West Mahomet](https://www.wikidata.org/wiki/Q7394540): 1918
+- [USS Westover](https://www.wikidata.org/wiki/Q7875449): 1918
+- [USS W. F. Babcock](https://www.wikidata.org/wiki/Q7875166): 1917
+- [USS White Marsh](https://www.wikidata.org/wiki/Q7875480): 1943
+- [USS White Sands](https://www.wikidata.org/wiki/Q7875483): 1943
+- [USS Wild Cat](https://www.wikidata.org/wiki/Q16222900): 1822
+- [USS Willamette](https://www.wikidata.org/wiki/Q7875523): 1865
+- [SS William A. Graham](https://www.wikidata.org/wiki/Q7394554): 1942
+- [USS William G. Putnam](https://www.wikidata.org/wiki/Q7875542): 1857
+- [USS William J. Pattison](https://www.wikidata.org/wiki/Q7875546): 1944
+- [USS Windham Bay](https://www.wikidata.org/wiki/Q7875585): 1944
+- [USS Wingina](https://www.wikidata.org/wiki/Q7875596): 1944
+- [USS Winnebago](https://www.wikidata.org/wiki/Q7875599): 1863
+- [USS Winnipec](https://www.wikidata.org/wiki/Q7875603): 1864
+- [USS Winston](https://www.wikidata.org/wiki/Q7875612): 1944
+- [USS Wiseman](https://www.wikidata.org/wiki/Q7875618): 1943
+- [USS Wissahickon](https://www.wikidata.org/wiki/Q7875620): 1861
+- [USS Wissoe II](https://www.wikidata.org/wiki/Q7875623): 1917
+- [USS Wiwoka](https://www.wikidata.org/wiki/Q7875627): 1917
+- [USS W. L. Messick](https://www.wikidata.org/wiki/Q7875169): 1917
+- [USS Woolsey](https://www.wikidata.org/wiki/Q2681870): 1917
+- [USS Worcester](https://www.wikidata.org/wiki/Q7875646): 1866
+- [USS Wyandance](https://www.wikidata.org/wiki/Q7875655): 1917
+- [USS Xanthus](https://www.wikidata.org/wiki/Q7875665): 1944
+- [USS Yacal](https://www.wikidata.org/wiki/Q7875679): 1932
+- [USS Yale](https://www.wikidata.org/wiki/Q7875686): 1888
+- [Yankee](https://www.wikidata.org/wiki/Q8048729): 1907
+- [Yankee Clipper](https://www.wikidata.org/wiki/Q30079714): 1941
+- [USS Yankee Hero](https://www.wikidata.org/wiki/Q7875695): 1776
+- [USS Yantic](https://www.wikidata.org/wiki/Q7875697): 1864
+- [USS Yarrow](https://www.wikidata.org/wiki/Q7875702): 1917
+- [Yasukuni Maru](https://www.wikidata.org/wiki/Q8050027): 1929
+- [USS Yazoo](https://www.wikidata.org/wiki/Q7875703): 1865
+- [USS Yo Ho](https://www.wikidata.org/wiki/Q7875714): 1917
+- [USS Yorktown](https://www.wikidata.org/wiki/Q7875716): 1839
+- [USS Yosemite](https://www.wikidata.org/wiki/Q969822): 1892
+- [USS Young Rover](https://www.wikidata.org/wiki/Q7875727): 1861
+- [USS YP-422](https://www.wikidata.org/wiki/Q7875678): 1942
+- [YT-18](https://www.wikidata.org/wiki/Q7866998): 1898
+- [USS Yuma](https://www.wikidata.org/wiki/Q7875736): 1865
+- [USS Yuma](https://www.wikidata.org/wiki/Q7875738): 1943
+- [USS Zaanland](https://www.wikidata.org/wiki/Q7875740): 1900
+- [SS Zachary Taylor](https://www.wikidata.org/wiki/Q7394576): 1941
+- [USS Zelima](https://www.wikidata.org/wiki/Q7875757): 1944
+- [USS Zellars](https://www.wikidata.org/wiki/Q7875758): 1943
+- [USS Zenda](https://www.wikidata.org/wiki/Q7875759): 1917
+- [USS Zeta](https://www.wikidata.org/wiki/Q7875764): 1844
+- [USS Zigzag](https://www.wikidata.org/wiki/Q7875767): 1917
+- [USS Zoraya](https://www.wikidata.org/wiki/Q7875776): 1917
+
+### From 1946 to 1991 (102)
+
+Weaker: not among the register's commissioned ships. The year is the earliest on record.
+
+- [SS Algol](https://www.wikidata.org/wiki/Q7393140): 1971
+- [SS Altair](https://www.wikidata.org/wiki/Q434007): 1973
+- [MV American Tern](https://www.wikidata.org/wiki/Q11705386): 1989
+- [SS Antares](https://www.wikidata.org/wiki/Q7393168): 1972
+- [USS Arco](https://www.wikidata.org/wiki/Q7867381): 1983
+- [Asherah](https://www.wikidata.org/wiki/Q4804864): 1964
+- [BAP Paita](https://www.wikidata.org/wiki/Q4834623): 1952
+- [BAP Río Chira](https://www.wikidata.org/wiki/Q4834630): 1972
+- [SS Beaver State](https://www.wikidata.org/wiki/Q7393229): 1964
+- [SS Bellatrix](https://www.wikidata.org/wiki/Q7393239): 1973
+- [SS Bridgeton](https://www.wikidata.org/wiki/Q7393272): 1976
+- [MV Buffalo Soldier](https://www.wikidata.org/wiki/Q6719325): 1977
+- [MV Cape Ducato](https://www.wikidata.org/wiki/Q6719343): 1972
+- [USS Cape Flattery](https://www.wikidata.org/wiki/Q139831920): 1989
+- [SS Cape Gibson](https://www.wikidata.org/wiki/Q17063949): 1968
+- [SS Cape Inscription](https://www.wikidata.org/wiki/Q7393319): 1974
+- [SS Cape Isabel](https://www.wikidata.org/wiki/Q7393322): 1975
+- [SS Cape Jacob](https://www.wikidata.org/wiki/Q7393324): 1961
+- [MV Cape Kennedy](https://www.wikidata.org/wiki/Q11698191): 1978
+- [MV Cape Knox](https://www.wikidata.org/wiki/Q6719347): 1978
+- [SS Capella](https://www.wikidata.org/wiki/Q7393328): 1972
+- [SS Cape May](https://www.wikidata.org/wiki/Q11708601): 1971
+- [MV Cape Orlando](https://www.wikidata.org/wiki/Q6719349): 1980
+- [MV Cape Ray](https://www.wikidata.org/wiki/Q15720576): 1977
+- [MV Cape Rise](https://www.wikidata.org/wiki/Q16954380): 1977
+- [MV Capt. Steven L. Bennett](https://www.wikidata.org/wiki/Q6719355): 1984
+- [CCGS Labrador](https://www.wikidata.org/wiki/Q3334393): 1949
+- [USS Claud Jones](https://www.wikidata.org/wiki/Q7678395): 1958
+- [USS Copeland](https://www.wikidata.org/wiki/Q7868561): 1979
+- [SS Cornhusker State](https://www.wikidata.org/wiki/Q7393434): 1967
+- [MV Cory Chouest](https://www.wikidata.org/wiki/Q6719413): 1974
+- [SS Curtiss](https://www.wikidata.org/wiki/Q7393448): 1968
+- [USS Deal](https://www.wikidata.org/wiki/Q7868783): 1947
+- [USS Dekanawida](https://www.wikidata.org/wiki/Q7868807): 1974
+- [SS Diamond State](https://www.wikidata.org/wiki/Q7393484): 1961
+- [Dolores Chouest](https://www.wikidata.org/wiki/Q6719452): 1978
+- [DSV Alvin](https://www.wikidata.org/wiki/Q449016): 1964
+- [SS Equality State](https://www.wikidata.org/wiki/Q7393667): 1961
+- [SS Flickertail State](https://www.wikidata.org/wiki/Q7393703): 1967
+- [SS Fredericksburg](https://www.wikidata.org/wiki/Q7393719): 1958
+- [SS Gem State](https://www.wikidata.org/wiki/Q7393736): 1965
+- [Golden Bear](https://www.wikidata.org/wiki/Q2512671): 1986
+- [SS Gopher State](https://www.wikidata.org/wiki/Q7393757): 1971
+- [SS Grand Canyon State](https://www.wikidata.org/wiki/Q7393766): 1964
+- [SS Green Mountain State](https://www.wikidata.org/wiki/Q7393769): 1963
+- [GSF Explorer](https://www.wikidata.org/wiki/Q1564035): 1972
+- [USS Hammerberg](https://www.wikidata.org/wiki/Q7869978): 1953
+- [High-speed No. 11 special boat](https://www.wikidata.org/wiki/Q117168341): 1958
+- [HMAS Melbourne](https://www.wikidata.org/wiki/Q744351): 1985
+- [HMAS Newcastle](https://www.wikidata.org/wiki/Q644877): 1989
+- [HMNZS Tui](https://www.wikidata.org/wiki/Q5631142): 1961
+- [HNLMS Tijgerhaai](https://www.wikidata.org/wiki/Q5030451): 1966
+- [HNLMS Zwaardvis](https://www.wikidata.org/wiki/Q13728696): 1966
+- [Hughes Mining Barge](https://www.wikidata.org/wiki/Q1634687): 1974
+- [USS Hurricane](https://www.wikidata.org/wiki/Q7870312): 1991
+- [INS Jalashwa](https://www.wikidata.org/wiki/Q3595557): 1966
+- [Iran Ajr](https://www.wikidata.org/wiki/Q10323640): 1978
+- [USS Jacana](https://www.wikidata.org/wiki/Q7870469): 1954
+- [USS John R. Perry](https://www.wikidata.org/wiki/Q7870569): 1957
+- [USS John Willis](https://www.wikidata.org/wiki/Q7870577): 1955
+- [Kennedy](https://www.wikidata.org/wiki/Q7671785): 1967
+- [USS Leyte Gulf](https://www.wikidata.org/wiki/Q495509): 1985
+- [MV Maj. Bernard F. Fisher](https://www.wikidata.org/wiki/Q6719792): 1984
+- [SS Manhattan](https://www.wikidata.org/wiki/Q492522): 1961
+- [USS Mascoutah](https://www.wikidata.org/wiki/Q7871585): 1964
+- [USS Meadowlark](https://www.wikidata.org/wiki/Q7871677): 1953
+- [USS Menasha](https://www.wikidata.org/wiki/Q7871705): 1964
+- [USS Mobile Bay](https://www.wikidata.org/wiki/Q838421): 1984
+- [SS Mount Washington](https://www.wikidata.org/wiki/Q7394093): 1963
+- [USS Naugatuck](https://www.wikidata.org/wiki/Q7872147): 1963
+- [USS Niagara Falls](https://www.wikidata.org/wiki/Q7872272): 1965
+- [NOAAS Nancy Foster](https://www.wikidata.org/wiki/Q6954827): 1990
+- [USS Nogalesen](https://www.wikidata.org/wiki/Q7872314): 1964
+- [NRP Almirante Gago Coutinho](https://www.wikidata.org/wiki/Q6955183): 1985
+- [ORP Generał Kazimierz Pułaski](https://www.wikidata.org/wiki/Q7072936): 1978
+- [ORP Generał Tadeusz Kościuszko](https://www.wikidata.org/wiki/Q4132290): 1977
+- [SS Petersburg](https://www.wikidata.org/wiki/Q7394202): 1963
+- [Pisces V](https://www.wikidata.org/wiki/Q7198244): 1973
+- [USS Prestige](https://www.wikidata.org/wiki/Q7873088): 1952
+- [RFA Stromness](https://www.wikidata.org/wiki/Q7276543): 1965
+- [ROCS Kee Lung](https://www.wikidata.org/wiki/Q7277330): 1979
+- [ROCS Ma Kong](https://www.wikidata.org/wiki/Q7277332): 1978
+- [ROCS Su Ao](https://www.wikidata.org/wiki/Q7277336): 1978
+- [ROCS Tso Ying](https://www.wikidata.org/wiki/Q7277338): 1978
+- [ROCS Yi Yang](https://www.wikidata.org/wiki/Q1671149): 1972
+- [RV Pacific Escort I](https://www.wikidata.org/wiki/Q7278060): 1985
+- [USS Santaquin](https://www.wikidata.org/wiki/Q7873837): 1973
+- [MV Sea Isle City](https://www.wikidata.org/wiki/Q6720029): 1981
+- [USS Sharps](https://www.wikidata.org/wiki/Q7874074): 1947
+- [Shippingport](https://www.wikidata.org/wiki/Q7874109): 1977
+- [Sicherungsboot 27m](https://www.wikidata.org/wiki/Q108800475): 1956
+- [ST Beaujolais](https://www.wikidata.org/wiki/Q7394907): 1954
+- [USS Tontogany](https://www.wikidata.org/wiki/Q7874815): 1972
+- [USS Traverse County](https://www.wikidata.org/wiki/Q7874843): 1952
+- [MV TSgt John A. Chapman](https://www.wikidata.org/wiki/Q2659868): 1977
+- [USS Tucumcari](https://www.wikidata.org/wiki/Q2321981): 1966
+- [MV Virginian](https://www.wikidata.org/wiki/Q6720175): 1983
+- [USS Wanamassa](https://www.wikidata.org/wiki/Q7875254): 1972
+- [USS Washtenaw County](https://www.wikidata.org/wiki/Q7875313): 1951
+- [SS Wilson](https://www.wikidata.org/wiki/Q7394560): 1968
+- [SS Wright](https://www.wikidata.org/wiki/Q7394569): 1968
+- [USS X-1](https://www.wikidata.org/wiki/Q289152): 1954
