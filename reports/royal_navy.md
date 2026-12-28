@@ -1,6 +1,6 @@
 # Royal Navy fleet review, 28 December 2026
 
-**Earlier batches have been run** (92874, 92890, 93030, 93094 and 93457, plus the items created in 93352 and 93368). A new batch of IMO and MMSI numbers, `next_quickstatements.txt` (53 lines: IMO, MMSI and flags), is waiting to run.
+**Earlier batches have been run** (92874, 92890, 93030, 93094 and 93457, plus the items created in 93352 and 93368). A new batch of IMO and MMSI numbers, `next_quickstatements.txt` (56 lines: IMO, MMSI and flags), is waiting to run.
 
 Scope: ships and submarines commissioned in the Royal Navy, and chartered ships. The Royal Fleet Auxiliary and uncommissioned XV craft are left out.
 
@@ -30,11 +30,11 @@ From `data/wikidata/royal_navy.csv` and Wikidata on 28 December 2026. HMS Vega, 
 | Ship | IMO | MMSI | Missing |
 |---|---|---|---|
 | [HMS Agamemnon](https://www.wikidata.org/wiki/Q5631230) | — | — | IMO, MMSI, start date, tonnage |
-| [HMS Ambush](https://www.wikidata.org/wiki/Q4352515) | — | — | IMO, MMSI, flag, start date, tonnage |
+| [HMS Ambush](https://www.wikidata.org/wiki/Q4352515) | 4908444* | — | MMSI, flag, start date, tonnage |
 | [HMS Anson](https://www.wikidata.org/wiki/Q11707701) | — | — | IMO, MMSI, flag, start date, year built, tonnage |
 | [HMS Archer](https://www.wikidata.org/wiki/Q5631390) | — | 232002840* | IMO, flag, start date, year built, length, tonnage |
-| [HMS Artful](https://www.wikidata.org/wiki/Q4352397) | — | — | IMO, MMSI, flag, start date, tonnage |
-| [HMS Astute](https://www.wikidata.org/wiki/Q1236027) | — | — | IMO, MMSI, flag, start date, tonnage |
+| [HMS Artful](https://www.wikidata.org/wiki/Q4352397) | 4908456* | — | MMSI, flag, start date, tonnage |
+| [HMS Astute](https://www.wikidata.org/wiki/Q1236027) | 4908432* | — | MMSI, flag, start date, tonnage |
 | [HMS Audacious](https://www.wikidata.org/wiki/Q5631457) | — | — | IMO, MMSI, flag, start date, length, tonnage |
 | [HMS Bangor](https://www.wikidata.org/wiki/Q5631495) | 4906783 | 234567000* | flag, start date, length, tonnage |
 | [HMS Biter](https://www.wikidata.org/wiki/Q5631574) | — | 235009860 | IMO, flag, start date, length, tonnage |
