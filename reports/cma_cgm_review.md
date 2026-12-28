@@ -157,8 +157,6 @@ Sources: the [CMA CGM fleet list](https://www.cmacgm-group.com/en/group/at-a-gla
 | Ship | IMO | Built | TEU | What is known |
 |---|---|---|---|---|
 | ANL Rotorua | [9670107](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9670107) | 2015 | – | GISIS registered owner is ANL Singapore; no source names the operator and the CMA CGM page 404s |
-| CMA CGM JASMIN | [7819371](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7819371) | 1980 | – | Equasis name, Liberia flag; item has no operator; CMA CGM page 404s |
-| CMA CGM POTOMAC | [7809869](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=7809869) | 1980 | – | Equasis name, United Kingdom flag; item has no operator; CMA CGM page 404s |
 
 Another 44 ships on the list are due in 2027 or 2028 and have no item.
 
