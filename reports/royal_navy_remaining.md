@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 120
+- **No end date:** 119
 - **A date but no source:** 2
 
 Current as of 28 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -20,11 +20,10 @@ Current as of 28 December 2026. It assumes the lines already in the other QuickS
 |---|---|---|---|---|
 | Golden Hind | [Q546198](https://www.wikidata.org/wiki/Q546198) | 1577 galleon, flagship of Francis Drake's circumnavigation | [article](https://en.wikipedia.org/wiki/Golden_Hind) |  |
 
-### 1800 to 1859 (17)
+### 1800 to 1859 (16)
 
 | Ship | Item | Description | Wikipedia | Three Decks |
 |---|---|---|---|---|
-| HMS Espigle | [Q131400254](https://www.wikidata.org/wiki/Q131400254) | 1804 ship-sloop |  |  |
 | HMS Prince Arthur | [Q131361823](https://www.wikidata.org/wiki/Q131361823) | 1808 Cherokee-class brig-sloop |  | [5934](https://threedecks.org/index.php?display_type=show_ship&id=5934) |
 | HMS Chatham | [Q130388160](https://www.wikidata.org/wiki/Q130388160) | 1811 Aid-class storeship |  |  |
 | HMS Maidstone | [Q130388217](https://www.wikidata.org/wiki/Q130388217) | 1811 Apollo-class fifth-rate frigate |  | [5231](https://threedecks.org/index.php?display_type=show_ship&id=5231) |
