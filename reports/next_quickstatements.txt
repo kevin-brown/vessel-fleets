@@ -154,3 +154,4 @@ Q131303184|P137|Q172771|P582|+1931-10-00T00:00:00Z/10|S854|"https://www.dreadnou
 Q11321757|P137|Q172771|P582|+1920-09-27T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=S-class_destroyer_(1917)&oldid=1345233734"|S813|+2026-12-28T00:00:00Z/11
 Q18762953|P31|Q30620203|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=Battle-class_destroyer&oldid=1383923994"|S813|+2026-12-28T00:00:00Z/11
 Q103928092|P137|Q172771|P582|+1945-00-00T00:00:00Z/9|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=X-class_submarine&oldid=1378470021"|S813|+2026-12-28T00:00:00Z/11
+Q131379504|P137|Q172771|P582|+1724-00-00T00:00:00Z/9|S854|"https://threedecks.org/index.php?display_type=show_ship&id=4600"|S813|+2026-12-28T00:00:00Z/11

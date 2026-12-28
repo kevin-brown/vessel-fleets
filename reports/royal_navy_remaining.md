@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 140
+- **No end date:** 139
 - **A date but no source:** 2
 
 Current as of 27 December 2026. It assumes the lines already in the other QuickStatements files are run. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -22,11 +22,10 @@ Current as of 27 December 2026. It assumes the lines already in the other QuickS
 | Lyon's Whelp | [Q6709608](https://www.wikidata.org/wiki/Q6709608) | 1628 full-rigged pinnace | [article](https://en.wikipedia.org/wiki/Lyon%27s_Whelp) |
 | HMS Fanfan | [Q111944484](https://www.wikidata.org/wiki/Q111944484) | 1666 ketch | [article](https://en.wikipedia.org/wiki/HMS_Fanfan_%281666%29) |
 
-### 1700s (16)
+### 1700s (15)
 
 | Ship | Item | Description | Wikipedia |
 |---|---|---|---|
-| HMS Happy | [Q131379504](https://www.wikidata.org/wiki/Q131379504) | 1711 Hazard-class sloop-of-war |  |
 | HMS Dursley Galley | [Q131375244](https://www.wikidata.org/wiki/Q131375244) | 1718 sixth-rate frigate |  |
 | HMS Lyme | [Q131375256](https://www.wikidata.org/wiki/Q131375256) | 1720 sixth-rate frigate of the 1719 Establishment Group |  |
 | HMS Dolphin's Prize | [Q28232253](https://www.wikidata.org/wiki/Q28232253) | 1740s brig-sloop | [article](https://en.wikipedia.org/wiki/HMS_Dolphins_Prize) |
