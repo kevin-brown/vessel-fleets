@@ -484,3 +484,69 @@ Q105766162|P127|Q1023867|S854|"https://marine-offshore.bureauveritas.com/bv-flee
 Q105766162|P1448|en:"CMA CGM Zanzibar"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM ZANZIBAR (IMO 9367827), register number 42652N"|S813|+2026-12-28T00:00:00Z/11
 Q105766162|P1448|en:"Glacier Bay"|P582|+2009-00-00T00:00:00Z/9|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: CMA CGM ZANZIBAR (IMO 9367827), register number 42652N"|S813|+2026-12-28T00:00:00Z/11
 Q105766162|Aen|"Glacier Bay"
+Q101921189|P8047|Q233|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: APL DANUBE (IMO 9674517), register number 24316H"|S813|+2026-12-28T00:00:00Z/11
+Q101921189|P532|Q23800|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: APL DANUBE (IMO 9674517), register number 24316H"|S813|+2026-12-28T00:00:00Z/11
+Q101921189|P2317|"9HA3553"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: APL DANUBE (IMO 9674517), register number 24316H"|S813|+2026-12-28T00:00:00Z/11
+Q101921189|P1093|96253|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: APL DANUBE (IMO 9674517), register number 24316H"|S813|+2026-12-28T00:00:00Z/11
+Q101921189|P2790|39892|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: APL DANUBE (IMO 9674517), register number 24316H"|S813|+2026-12-28T00:00:00Z/11
+Q101921189|P4519|116749U191118|P1013|Q1332978|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: APL DANUBE (IMO 9674517), register number 24316H"|S813|+2026-12-28T00:00:00Z/11
+Q101921189|P2043|299.95U11573|P1013|Q2358152|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: APL DANUBE (IMO 9674517), register number 24316H"|S813|+2026-12-28T00:00:00Z/11
+Q101921189|P2261|48.2U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: APL DANUBE (IMO 9674517), register number 24316H"|S813|+2026-12-28T00:00:00Z/11
+Q101921189|P2262|15.24U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: APL DANUBE (IMO 9674517), register number 24316H"|S813|+2026-12-28T00:00:00Z/11
+Q101921189|P176|Q5210936|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: APL DANUBE (IMO 9674517), register number 24316H"|S813|+2026-12-28T00:00:00Z/11
+Q101921189|P571|+2014-06-25T00:00:00Z/11|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: APL DANUBE (IMO 9674517), register number 24316H"|S813|+2026-12-28T00:00:00Z/11
+Q101921189|P617|"C9200-1"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: APL DANUBE (IMO 9674517), register number 24316H"|S813|+2026-12-28T00:00:00Z/11
+Q101921189|P127|Q1023867|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: APL DANUBE (IMO 9674517), register number 24316H"|S813|+2026-12-28T00:00:00Z/11
+Q101921189|P1448|en:"APL Danube"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: APL DANUBE (IMO 9674517), register number 24316H"|S813|+2026-12-28T00:00:00Z/11
+Q101921189|P1448|en:"NileDutch Orca"|P582|+2016-00-00T00:00:00Z/9|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: APL DANUBE (IMO 9674517), register number 24316H"|S813|+2026-12-28T00:00:00Z/11
+Q101921189|Aen|"NileDutch Orca"
+Q101921189|P1448|en:"CMA CGM Danube"|P582|+2014-00-00T00:00:00Z/9|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: APL DANUBE (IMO 9674517), register number 24316H"|S813|+2026-12-28T00:00:00Z/11
+Q101921189|Aen|"CMA CGM Danube"
+-STATEMENT|Q101921189$cb008b97-4d9c-8f98-00e6-ca350349e891
+Q117028635|P8047|Q233|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL ROTORUA (IMO 9670107), register number 30302P"|S813|+2026-12-28T00:00:00Z/11
+Q117028635|P532|Q23800|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL ROTORUA (IMO 9670107), register number 30302P"|S813|+2026-12-28T00:00:00Z/11
+Q117028635|P2317|"9HA3953"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL ROTORUA (IMO 9670107), register number 30302P"|S813|+2026-12-28T00:00:00Z/11
+Q117028635|P1093|24528|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL ROTORUA (IMO 9670107), register number 30302P"|S813|+2026-12-28T00:00:00Z/11
+Q117028635|P2790|8098|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL ROTORUA (IMO 9670107), register number 30302P"|S813|+2026-12-28T00:00:00Z/11
+Q117028635|P4519|25044U191118|P1013|Q1332978|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL ROTORUA (IMO 9670107), register number 30302P"|S813|+2026-12-28T00:00:00Z/11
+Q117028635|P2043|184.94U11573|P1013|Q2358152|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL ROTORUA (IMO 9670107), register number 30302P"|S813|+2026-12-28T00:00:00Z/11
+Q117028635|P2261|30U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL ROTORUA (IMO 9670107), register number 30302P"|S813|+2026-12-28T00:00:00Z/11
+Q117028635|P2262|9.5U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL ROTORUA (IMO 9670107), register number 30302P"|S813|+2026-12-28T00:00:00Z/11
+Q117028635|P176|Q8637936|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL ROTORUA (IMO 9670107), register number 30302P"|S813|+2026-12-28T00:00:00Z/11
+Q117028635|P617|"GWS446"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL ROTORUA (IMO 9670107), register number 30302P"|S813|+2026-12-28T00:00:00Z/11
+Q117028635|P1448|en:"ANL Rotorua"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL ROTORUA (IMO 9670107), register number 30302P"|S813|+2026-12-28T00:00:00Z/11
+Q117028635|P1448|en:"Orea"|P582|+2015-00-00T00:00:00Z/9|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL ROTORUA (IMO 9670107), register number 30302P"|S813|+2026-12-28T00:00:00Z/11
+Q117028635|Aen|"Orea"
+Q83489424|P8047|Q233|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL WANGARATTA (IMO 9334167), register number 13105W"|S813|+2026-12-28T00:00:00Z/11
+Q83489424|P532|Q23800|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL WANGARATTA (IMO 9334167), register number 13105W"|S813|+2026-12-28T00:00:00Z/11
+Q83489424|P2317|"9HA4991"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL WANGARATTA (IMO 9334167), register number 13105W"|S813|+2026-12-28T00:00:00Z/11
+Q83489424|P1093|39906|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL WANGARATTA (IMO 9334167), register number 13105W"|S813|+2026-12-28T00:00:00Z/11
+Q83489424|P2790|24504|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL WANGARATTA (IMO 9334167), register number 13105W"|S813|+2026-12-28T00:00:00Z/11
+Q83489424|P4519|50596U191118|P1013|Q1332978|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL WANGARATTA (IMO 9334167), register number 13105W"|S813|+2026-12-28T00:00:00Z/11
+Q83489424|P2043|260U11573|P1013|Q2358152|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL WANGARATTA (IMO 9334167), register number 13105W"|S813|+2026-12-28T00:00:00Z/11
+Q83489424|P2261|32.25U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL WANGARATTA (IMO 9334167), register number 13105W"|S813|+2026-12-28T00:00:00Z/11
+Q83489424|P2262|11U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL WANGARATTA (IMO 9334167), register number 13105W"|S813|+2026-12-28T00:00:00Z/11
+Q83489424|P176|Q5210936|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL WANGARATTA (IMO 9334167), register number 13105W"|S813|+2026-12-28T00:00:00Z/11
+Q83489424|P617|"CS4250-8"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL WANGARATTA (IMO 9334167), register number 13105W"|S813|+2026-12-28T00:00:00Z/11
+Q83489424|P127|Q1023867|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL WANGARATTA (IMO 9334167), register number 13105W"|S813|+2026-12-28T00:00:00Z/11
+Q83489424|P1448|en:"ANL Wangaratta"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL WANGARATTA (IMO 9334167), register number 13105W"|S813|+2026-12-28T00:00:00Z/11
+Q105764889|P8047|Q233|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL WYONG (IMO 9334155), register number 13106X"|S813|+2026-12-28T00:00:00Z/11
+Q105764889|P532|Q23800|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL WYONG (IMO 9334155), register number 13106X"|S813|+2026-12-28T00:00:00Z/11
+Q105764889|P2317|"9HA5013"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL WYONG (IMO 9334155), register number 13106X"|S813|+2026-12-28T00:00:00Z/11
+Q105764889|P1093|39906|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL WYONG (IMO 9334155), register number 13106X"|S813|+2026-12-28T00:00:00Z/11
+Q105764889|P2790|24504|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL WYONG (IMO 9334155), register number 13106X"|S813|+2026-12-28T00:00:00Z/11
+Q105764889|P4519|50647U191118|P1013|Q1332978|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL WYONG (IMO 9334155), register number 13106X"|S813|+2026-12-28T00:00:00Z/11
+Q105764889|P2043|260U11573|P1013|Q2358152|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL WYONG (IMO 9334155), register number 13106X"|S813|+2026-12-28T00:00:00Z/11
+Q105764889|P2261|32.25U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL WYONG (IMO 9334155), register number 13106X"|S813|+2026-12-28T00:00:00Z/11
+Q105764889|P2262|11U11573|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL WYONG (IMO 9334155), register number 13106X"|S813|+2026-12-28T00:00:00Z/11
+Q105764889|P176|Q5210936|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL WYONG (IMO 9334155), register number 13106X"|S813|+2026-12-28T00:00:00Z/11
+Q105764889|P617|"CS4250-7"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL WYONG (IMO 9334155), register number 13106X"|S813|+2026-12-28T00:00:00Z/11
+Q105764889|P127|Q1023867|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL WYONG (IMO 9334155), register number 13106X"|S813|+2026-12-28T00:00:00Z/11
+Q105764889|P1448|en:"ANL Wyong"|S854|"https://marine-offshore.bureauveritas.com/bv-fleet"|S1476|en:"BV Fleet: ANL WYONG (IMO 9334155), register number 13106X"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q105764889$72C95ADD-FD30-4F82-8153-0D690FE1F17D
+Q117028635|Len|"ANL Rotorua"
+Q117028635|Lde|"ANL Rotorua"
+Q117028635|Lnb|"ANL Rotorua"
+Q117028635|Ade|"Orea"
+Q117028635|Anb|"Orea"
+Q105764889|Len|"ANL Wyong"
