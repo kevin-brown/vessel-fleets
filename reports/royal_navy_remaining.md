@@ -1,6 +1,6 @@
 # Royal Navy: ships still missing an end date or a source
 
-- **No end date:** 7
+- **No end date:** 6
 - **A date but no source:** 0
 
 Current as of 28 December 2026. It assumes the lines in next_quickstatements.txt are run. The unknown-value lines in royal_navy_ends_unknown.txt cover the ships under No end date. Ships are grouped by the year at the start of their Wikidata description, which is usually the launch year.
@@ -43,13 +43,12 @@ I cannot fetch these myself. Save any you can and upload them.
 |---|---|---|---|---|
 | HMS Helmuth | [Q5632753](https://www.wikidata.org/wiki/Q5632753) | 1910s picket boat | [article](https://en.wikipedia.org/wiki/HMS_Helmuth) |  |
 
-### Year not in the description (4)
+### Year not in the description (3)
 
 Periods come from the saved Wikipedia articles, Wikidata dates and web searches. They are a guide, not sourced end dates.
 
 | Ship | Item | Description | Period | Wikipedia | Three Decks |
 |---|---|---|---|---|---|
 | HMS Bathurst | [Q66411727](https://www.wikidata.org/wiki/Q66411727) | warship | survey brig bought 1821 (match unconfirmed) |  |  |
-| HMS Hong Kong | [Q105821149](https://www.wikidata.org/wiki/Q105821149) | paddle river tender | 1856–1858 | [article](https://en.wikipedia.org/wiki/HMS_Hong_Kong_%281857%29) |  |
 | HMS Proserpine | [Q130600986](https://www.wikidata.org/wiki/Q130600986) |  | frigate launched 1830 (match unconfirmed) |  |  |
 | HMS Toutou | [Q143221256](https://www.wikidata.org/wiki/Q143221256) | First World War motor launch on Lake Tanganyika |  |  |  |
