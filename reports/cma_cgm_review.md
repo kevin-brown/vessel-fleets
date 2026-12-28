@@ -17,17 +17,13 @@ The table above counts fleet ships on Wikidata before `next_quickstatements.txt`
 
 | Source | Ships | Items |
 |---|---|---|
-| CMA CGM ship pages | 58 | 95 |
+| CMA CGM ship pages | 54 | 83 |
 | IMO GISIS | 21 | 33 |
 
 ## CMA CGM ship pages
 
 | Ship | IMO | Could fill | Link |
 |---|---|---|---|
-| CMA CGM Semarang | 9377133 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9377133/cma-cgm-semarang) |
-| CMA CGM Shanghai | 9295220 | deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9295220/cma-cgm-shanghai) |
-| CMA CGM Suez | 9312652 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9312652/cma-cgm-suez) |
-| CMA CGM Tarragona | 9471214 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9471214/cma-cgm-tarragona) |
 | CMA CGM Valparaiso | 9294185 | deadweight, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9294185/cma-cgm-valparaiso) |
 | CMA CGM Ventania | 9376907 | TEU, speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9376907/cma-cgm-ventania) |
 | CMA CGM Asini | 9224518 | speed, net tonnage | [page](https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9224518/cma-cgm-asini) |

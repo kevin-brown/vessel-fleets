@@ -3430,3 +3430,69 @@ Q84266014|P3437|Q187956|P2234|2478U488021|S854|"https://www.cmacgm-group.com/en/
 -STATEMENT|Q84266014$1FB1A020-7149-4738-BBD9-76CBBFBF61D9
 Q84266014|P729|+2002-06-27T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234123/apl-pusan"|S1476|en:"CMA CGM Group fleet: APL PUSAN"|S813|+2026-12-28T00:00:00Z/11
 Q84266014|P1448|en:"APL Pusan"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9234123/apl-pusan"|S1476|en:"CMA CGM Group fleet: APL PUSAN"|S813|+2026-12-28T00:00:00Z/11
+Q84261344|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9377133/cma-cgm-semarang"|S1476|en:"CMA CGM Group fleet: CMA CGM SEMARANG"|S813|+2026-12-28T00:00:00Z/11
+Q84261344|P8047|Q668|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9377133/cma-cgm-semarang"|S1476|en:"CMA CGM Group fleet: CMA CGM SEMARANG"|S813|+2026-12-28T00:00:00Z/11
+Q84261344|P176|Q700418|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9377133/cma-cgm-semarang"|S1476|en:"CMA CGM Group fleet: CMA CGM SEMARANG"|S813|+2026-12-28T00:00:00Z/11
+Q84261344|P2317|"ATIP2"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9377133/cma-cgm-semarang"|S1476|en:"CMA CGM Group fleet: CMA CGM SEMARANG"|S813|+2026-12-28T00:00:00Z/11
+Q84261344|P2052|21.75U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9377133/cma-cgm-semarang"|S1476|en:"CMA CGM Group fleet: CMA CGM SEMARANG"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q84261344$F6F32FAA-D712-4221-BEB0-D34CF8EDF219
+Q84261344|P4519|38069U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9377133/cma-cgm-semarang"|S1476|en:"CMA CGM Group fleet: CMA CGM SEMARANG"|S813|+2026-12-28T00:00:00Z/11
+Q84261344|P2262|11.55U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9377133/cma-cgm-semarang"|S1476|en:"CMA CGM Group fleet: CMA CGM SEMARANG"|S813|+2026-12-28T00:00:00Z/11
+Q84261344|P2043|215.47U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9377133/cma-cgm-semarang"|S1476|en:"CMA CGM Group fleet: CMA CGM SEMARANG"|S813|+2026-12-28T00:00:00Z/11
+Q84261344|P2261|29.8U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9377133/cma-cgm-semarang"|S1476|en:"CMA CGM Group fleet: CMA CGM SEMARANG"|S813|+2026-12-28T00:00:00Z/11
+Q84261344|P1093|28050|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9377133/cma-cgm-semarang"|S1476|en:"CMA CGM Group fleet: CMA CGM SEMARANG"|S813|+2026-12-28T00:00:00Z/11
+Q84261344|P2790|14099|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9377133/cma-cgm-semarang"|S1476|en:"CMA CGM Group fleet: CMA CGM SEMARANG"|S813|+2026-12-28T00:00:00Z/11
+Q84261344|P3437|Q187956|P2234|2702U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9377133/cma-cgm-semarang"|S1476|en:"CMA CGM Group fleet: CMA CGM SEMARANG"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q84261344$D7F2172E-3A57-487F-A2E0-70F6FB6D6147
+Q84261344|P729|+2007-09-07T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9377133/cma-cgm-semarang"|S1476|en:"CMA CGM Group fleet: CMA CGM SEMARANG"|S813|+2026-12-28T00:00:00Z/11
+Q84261344|P1448|en:"CMA CGM Semarang"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9377133/cma-cgm-semarang"|S1476|en:"CMA CGM Group fleet: CMA CGM SEMARANG"|S813|+2026-12-28T00:00:00Z/11
+Q52354793|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9295220/cma-cgm-shanghai"|S1476|en:"CMA CGM Group fleet: CMA CGM SHANGHAI"|S813|+2026-12-28T00:00:00Z/11
+Q52354793|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9295220/cma-cgm-shanghai"|S1476|en:"CMA CGM Group fleet: CMA CGM SHANGHAI"|S813|+2026-12-28T00:00:00Z/11
+Q52354793|P176|Q483231|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9295220/cma-cgm-shanghai"|S1476|en:"CMA CGM Group fleet: CMA CGM SHANGHAI"|S813|+2026-12-28T00:00:00Z/11
+Q52354793|P2317|"9HA6056"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9295220/cma-cgm-shanghai"|S1476|en:"CMA CGM Group fleet: CMA CGM SHANGHAI"|S813|+2026-12-28T00:00:00Z/11
+Q52354793|P2052|24.3U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9295220/cma-cgm-shanghai"|S1476|en:"CMA CGM Group fleet: CMA CGM SHANGHAI"|S813|+2026-12-28T00:00:00Z/11
+Q52354793|P4519|93559U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9295220/cma-cgm-shanghai"|S1476|en:"CMA CGM Group fleet: CMA CGM SHANGHAI"|S813|+2026-12-28T00:00:00Z/11
+Q52354793|P2262|14.5U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9295220/cma-cgm-shanghai"|S1476|en:"CMA CGM Group fleet: CMA CGM SHANGHAI"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q52354793$7484CF1A-41E3-495F-98B7-F45E30776F6F
+Q52354793|P2043|299.9U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9295220/cma-cgm-shanghai"|S1476|en:"CMA CGM Group fleet: CMA CGM SHANGHAI"|S813|+2026-12-28T00:00:00Z/11
+Q52354793|P2261|42.8U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9295220/cma-cgm-shanghai"|S1476|en:"CMA CGM Group fleet: CMA CGM SHANGHAI"|S813|+2026-12-28T00:00:00Z/11
+Q52354793|P1093|82794|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9295220/cma-cgm-shanghai"|S1476|en:"CMA CGM Group fleet: CMA CGM SHANGHAI"|S813|+2026-12-28T00:00:00Z/11
+Q52354793|P2790|48047|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9295220/cma-cgm-shanghai"|S1476|en:"CMA CGM Group fleet: CMA CGM SHANGHAI"|S813|+2026-12-28T00:00:00Z/11
+Q52354793|P3437|Q187956|P2234|7831U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9295220/cma-cgm-shanghai"|S1476|en:"CMA CGM Group fleet: CMA CGM SHANGHAI"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q52354793$63DB71B3-7E74-4F0F-9CB6-990364DDF2F7
+Q52354793|P729|+2005-12-08T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9295220/cma-cgm-shanghai"|S1476|en:"CMA CGM Group fleet: CMA CGM SHANGHAI"|S813|+2026-12-28T00:00:00Z/11
+Q52354793|P1448|en:"CMA CGM Shanghai"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9295220/cma-cgm-shanghai"|S1476|en:"CMA CGM Group fleet: CMA CGM SHANGHAI"|S813|+2026-12-28T00:00:00Z/11
+Q84261029|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9312652/cma-cgm-suez"|S1476|en:"CMA CGM Group fleet: CMA CGM SUEZ"|S813|+2026-12-28T00:00:00Z/11
+Q84261029|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9312652/cma-cgm-suez"|S1476|en:"CMA CGM Group fleet: CMA CGM SUEZ"|S813|+2026-12-28T00:00:00Z/11
+Q84261029|P176|Q8637936|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9312652/cma-cgm-suez"|S1476|en:"CMA CGM Group fleet: CMA CGM SUEZ"|S813|+2026-12-28T00:00:00Z/11
+Q84261029|P2317|"9HA4587"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9312652/cma-cgm-suez"|S1476|en:"CMA CGM Group fleet: CMA CGM SUEZ"|S813|+2026-12-28T00:00:00Z/11
+Q84261029|P2052|20.4U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9312652/cma-cgm-suez"|S1476|en:"CMA CGM Group fleet: CMA CGM SUEZ"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q84261029$C6903688-75C7-46EE-8E48-1C62C9C7ACB9
+Q84261029|P4519|23377U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9312652/cma-cgm-suez"|S1476|en:"CMA CGM Group fleet: CMA CGM SUEZ"|S813|+2026-12-28T00:00:00Z/11
+Q84261029|P2262|10.9U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9312652/cma-cgm-suez"|S1476|en:"CMA CGM Group fleet: CMA CGM SUEZ"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q84261029$F8581071-80C3-4DA7-A7E3-C79DC10891EA
+Q84261029|P2043|175U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9312652/cma-cgm-suez"|S1476|en:"CMA CGM Group fleet: CMA CGM SUEZ"|S813|+2026-12-28T00:00:00Z/11
+Q84261029|P2261|27.4U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9312652/cma-cgm-suez"|S1476|en:"CMA CGM Group fleet: CMA CGM SUEZ"|S813|+2026-12-28T00:00:00Z/11
+Q84261029|P1093|18327|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9312652/cma-cgm-suez"|S1476|en:"CMA CGM Group fleet: CMA CGM SUEZ"|S813|+2026-12-28T00:00:00Z/11
+Q84261029|P2790|10908|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9312652/cma-cgm-suez"|S1476|en:"CMA CGM Group fleet: CMA CGM SUEZ"|S813|+2026-12-28T00:00:00Z/11
+Q84261029|P3437|Q187956|P2234|1740U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9312652/cma-cgm-suez"|S1476|en:"CMA CGM Group fleet: CMA CGM SUEZ"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q84261029$1E1ABD8B-5D47-4CDE-8F01-D43348C7886D
+Q84261029|P729|+2006-07-07T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9312652/cma-cgm-suez"|S1476|en:"CMA CGM Group fleet: CMA CGM SUEZ"|S813|+2026-12-28T00:00:00Z/11
+Q84261029|P1448|en:"CMA CGM Suez"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9312652/cma-cgm-suez"|S1476|en:"CMA CGM Group fleet: CMA CGM SUEZ"|S813|+2026-12-28T00:00:00Z/11
+Q84262120|P137|Q1023867|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9471214/cma-cgm-tarragona"|S1476|en:"CMA CGM Group fleet: CMA CGM TARRAGONA"|S813|+2026-12-28T00:00:00Z/11
+Q84262120|P8047|Q233|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9471214/cma-cgm-tarragona"|S1476|en:"CMA CGM Group fleet: CMA CGM TARRAGONA"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q84262120$AA634054-BBDF-4C84-83F5-832857F24F22
+Q84262120|P176|Q107072485|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9471214/cma-cgm-tarragona"|S1476|en:"CMA CGM Group fleet: CMA CGM TARRAGONA"|S813|+2026-12-28T00:00:00Z/11
+Q84262120|P2317|"9HA5743"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9471214/cma-cgm-tarragona"|S1476|en:"CMA CGM Group fleet: CMA CGM TARRAGONA"|S813|+2026-12-28T00:00:00Z/11
+Q84262120|P2052|24U128822|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9471214/cma-cgm-tarragona"|S1476|en:"CMA CGM Group fleet: CMA CGM TARRAGONA"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q84262120$3DE30E8A-1F61-4312-A43F-75A6788BEAB1
+Q84262120|P4519|50089U191118|P1013|Q1332978|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9471214/cma-cgm-tarragona"|S1476|en:"CMA CGM Group fleet: CMA CGM TARRAGONA"|S813|+2026-12-28T00:00:00Z/11
+Q84262120|P2262|12.6U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9471214/cma-cgm-tarragona"|S1476|en:"CMA CGM Group fleet: CMA CGM TARRAGONA"|S813|+2026-12-28T00:00:00Z/11
+Q84262120|P2043|261.1U11573|P1013|Q2358152|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9471214/cma-cgm-tarragona"|S1476|en:"CMA CGM Group fleet: CMA CGM TARRAGONA"|S813|+2026-12-28T00:00:00Z/11
+Q84262120|P2261|32.25U11573|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9471214/cma-cgm-tarragona"|S1476|en:"CMA CGM Group fleet: CMA CGM TARRAGONA"|S813|+2026-12-28T00:00:00Z/11
+Q84262120|P1093|40542|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9471214/cma-cgm-tarragona"|S1476|en:"CMA CGM Group fleet: CMA CGM TARRAGONA"|S813|+2026-12-28T00:00:00Z/11
+Q84262120|P2790|23747|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9471214/cma-cgm-tarragona"|S1476|en:"CMA CGM Group fleet: CMA CGM TARRAGONA"|S813|+2026-12-28T00:00:00Z/11
+Q84262120|P3437|Q187956|P2234|4231U488021|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9471214/cma-cgm-tarragona"|S1476|en:"CMA CGM Group fleet: CMA CGM TARRAGONA"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q84262120$ED97115E-1704-4CD2-992B-5CC4C0F4C050
+Q84262120|P729|+2010-08-25T00:00:00Z/11|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9471214/cma-cgm-tarragona"|S1476|en:"CMA CGM Group fleet: CMA CGM TARRAGONA"|S813|+2026-12-28T00:00:00Z/11
+Q84262120|P1448|en:"CMA CGM Tarragona"|S854|"https://www.cmacgm-group.com/en/group/at-a-glance/fleet/ships/9471214/cma-cgm-tarragona"|S1476|en:"CMA CGM Group fleet: CMA CGM TARRAGONA"|S813|+2026-12-28T00:00:00Z/11
