@@ -14,7 +14,7 @@ No uboat.net name match,Q20642494,HMS Redbreast,,,,,,,,0,,
 No uboat.net name match,Q96413997,Vierge-de-Grâce,,,,,,,,0,,
 No uboat.net name match,Q110670371,,,,,,,,,0,,
 No uboat.net name match,Q131308181,SS Wonga Fell,,,,,,,,0,,
-"Name only, no class label",Q1560034,HMS Triton,,3484,Triton,T,Submarine,N 15,18 Dec 1940,1,2,
+"Name only, no class label",Q1560034,HMS Triton,,3484,Triton,T,Submarine,N 15,18 Dec 1940,1,2,Q1560034
 Linked by class mapping,Q1562030,HMS Sea Scout,S-class submarine,3467,Sea Scout,S,Submarine,P 253,,1,0,Q1562030
 No uboat.net name match,Q1564627,HMS E19,E-class submarine,,,,,,,0,,
 No uboat.net name match,Q1564625,HMS E13,,,,,,,,0,,
@@ -671,7 +671,7 @@ No uboat.net name match,Q85765329,HMS Redbridge,,,,,,,,0,,
 "Name only, no class label",Q85765361,HMS Union,,3533,Union,U,Submarine,N 56,20 Jul 1941,1,1,
 No uboat.net name match,Q97273493,HMS Juniper,Shamrock-class schooner,,,,,,,0,,
 No uboat.net name match,Q97355149,HMS Rapide,,,,,,,,0,,
-"Name only, no class label",Q104789530,HMS Thistle,,3375,Thistle,T,Submarine,N 24,10 Apr 1940,1,2,
+"Name only, no class label",Q104789530,HMS Thistle,,3375,Thistle,T,Submarine,N 24,10 Apr 1940,1,2,Q970043
 No uboat.net name match,Q104789534,HMS Bramble,Shamrock-class schooner,,,,,,,0,,
 "Name only, no class label",Q104789536,HMS Holly,,6966,Holly,No specific class (MS Trawler),MS Trawler,T 19,,1,1,Q104789536
 No uboat.net name match,Q104790301,HMS Fox,,,,,,,,0,,
@@ -1280,7 +1280,7 @@ No uboat.net name match,Q131382243,HMS Fairy,Swan-class ship-sloop,,,,,,,0,,
 No uboat.net name match,Q131382240,HMS Cameleon,Swan-class ship-sloop,,,,,,,0,,
 No uboat.net name match,Q131382245,HMS Delight,,,,,,,,0,,
 No uboat.net name match,Q131382250,HMS Bonetta,Swan-class ship-sloop,,,,,,,0,,
-Class conflicts,Q131382248,HMS Thorn,Swan-class ship-sloop,3500,Thorn,T,Submarine,N 11,7 Aug 1942,1,0,
+Class conflicts,Q131382248,HMS Thorn,Swan-class ship-sloop,3500,Thorn,T,Submarine,N 11,7 Aug 1942,1,0,Q1565536
 Class conflicts,Q131382259,HMS Alligator,Swan-class ship-sloop,7535,Alligator,Alligator,Tug,W 51,Feb 1945,1,0,
 No uboat.net name match,Q131382256,HMS Shark,,,,,,,,0,,
 No uboat.net name match,Q131382268,HMS Scorpion,,,,,,,,0,,
@@ -1532,7 +1532,7 @@ No uboat.net name match,Q1533191,HMS Oakley,Hunt-class destroyer,,,,,,,0,,
 No uboat.net name match,Q1564283,HMS Amazon,,,,,,,,0,,
 Class conflicts,Q1565028,HMS Lydiard,Laforey-class destroyer,6416,Lydiard,No specific class (ASW Trawler),ASW Trawler,FY 177,,1,0,Q1565028
 No uboat.net name match,Q1565076,HMS Meteor,Thornycroft M-class destroyer,,,,,,,0,,
-"Name only, no class label",Q1565593,HMS Turbulent,,3505,Turbulent,T,Submarine,N 98,6 Mar 1943,1,1,
+"Name only, no class label",Q1565593,HMS Turbulent,,3505,Turbulent,T,Submarine,N 98,6 Mar 1943,1,1,Q1565597
 No uboat.net name match,Q5631480,HMS Badger,,,,,,,,0,,
 No uboat.net name match,Q5631534,HMS Belleisle,,,,,,,,0,,
 "Name only, no class label",Q5631736,HMS Calcutta,,1195,Calcutta,Carlisle,Light cruiser,D 82,1 Jun 1941,1,2,
@@ -1595,7 +1595,7 @@ No uboat.net name match,Q2856051,HMS Shark,Acasta-class destroyer,,,,,,,0,,
 No uboat.net name match,Q5634271,HMS Sealark,,,,,,,,0,,
 No uboat.net name match,Q20111217,Mozaffari,,,,,,,,0,,
 "Name only, no class label",Q106959155,HMS Tuscarora,,22442,Tuscarora,No specific class (Armed Yacht),Armed Yacht,FY 044,,1,1,Q106959155
-"Name only, no class label",Q131308289,HMS Thistle,,3375,Thistle,T,Submarine,N 24,10 Apr 1940,1,2,
+"Name only, no class label",Q131308289,HMS Thistle,,3375,Thistle,T,Submarine,N 24,10 Apr 1940,1,2,Q970043
 No uboat.net name match,Q213958,HMS Victory,,,,,,,,0,,
 No uboat.net name match,Q338910,HMS Royal James,,,,,,,,0,,
 No uboat.net name match,Q378279,HMS Impregnable,London-class second-rate ship of the line,,,,,,,0,,
@@ -1663,10 +1663,10 @@ No uboat.net name match,Q5634847,HMS Victoria,,,,,,,,0,,
 No uboat.net name match,Q5634919,HMS Waterloo,Caledonia-class first-rate ship of the line,,,,,,,0,,
 No uboat.net name match,Q5634988,HMS Windsor Castle,,,,,,,,0,,
 No uboat.net name match,Q6117835,HMS Salvador del Mundo,Santa Ana-class first-rate ship of the line,,,,,,,0,,
-"Name only, no class label",Q4040145,HMS Louis,,5669,Louis,Captain,Frigate,K 515,,1,1,
+"Name only, no class label",Q4040145,HMS Louis,,5669,Louis,Captain,Frigate,K 515,,1,1,Q11713744
 No uboat.net name match,Q4040243,HMS Spitfire,Acasta-class destroyer,,,,,,,0,,
 "Name only, no class label",Q5633466,HMS Myrmidon,,3837,Myrmidon,Algerine,Minesweeper,J 454,,1,2,
-Class conflicts,Q5633478,HMS Narborough,Admiralty M-class destroyer,5683,Narborough,Captain,Frigate,K 578,,1,0,
+Class conflicts,Q5633478,HMS Narborough,Admiralty M-class destroyer,5683,Narborough,Captain,Frigate,K 578,,1,0,Q11713363
 "Name only, no class label",Q5633505,HMS Nestor,,4480,Nestor,N,Destroyer,G 02,16 Jun 1942,1,1,
 No uboat.net name match,Q5633532,HMS Nomad,,,,,,,,0,,
 Class conflicts,Q5633553,HMS Oak,Acheron-class destroyer,7083,Oak,No specific class (MS Trawler),MS Trawler,T 54,,1,0,Q5633553
@@ -1681,7 +1681,7 @@ No uboat.net name match,Q5633640,HMS Otter,Avon-class destroyer; C-class destroy
 No uboat.net name match,Q5633650,HMS Owl,Acasta-class destroyer,,,,,,,0,,
 "Type only (weak, not a match)",Q5633688,HMS Panther,B-class destroyer; Earnest-class destroyer,4491,Panther,P,Destroyer,G 41,9 Oct 1943,1,3,
 No uboat.net name match,Q5633689,HMS Paragon,,,,,,,,0,,
-Class conflicts,Q5633697,HMS Pasley,Admiralty M-class destroyer,5671,Pasley,Captain,Frigate,K 564,,1,0,
+Class conflicts,Q5633697,HMS Pasley,Admiralty M-class destroyer,5671,Pasley,Captain,Frigate,K 564,,1,0,Q11713270
 No uboat.net name match,Q5633700,HMS Patriot,,,,,,,,0,,
 "Type only (weak, not a match)",Q5633755,HMS Petard,Admiralty M-class destroyer,4495,Petard,P,Destroyer,G 56,,1,1,
 No uboat.net name match,Q5633758,HMS Peterel,B-class destroyer; Spiteful-class destroyer,,,,,,,0,,
@@ -1703,7 +1703,7 @@ No uboat.net name match,Q5634557,HMS Syren,B-class destroyer; Myrmidon-class des
 "Name and class match, but pre-1900 class",Q5634572,HMS Tartar,Tribal-class destroyer,4229,Tartar,Tribal,Destroyer,F 43,,1,4,
 Class conflicts,Q5634606,HMS Test,Stour-class destroyer,96,Test,River,Frigate,K 239,,1,0,Q130583142
 Class conflicts,Q5634630,HMS Thrasher,B-class destroyer; Quail-class destroyer,3501,Thrasher,T,Submarine,N 37,,1,1,Q104791222
-Class conflicts,Q5634715,HMS Turbulent,S-class destroyer,3505,Turbulent,T,Submarine,N 98,6 Mar 1943,1,1,
+Class conflicts,Q5634715,HMS Turbulent,S-class destroyer,3505,Turbulent,T,Submarine,N 98,6 Mar 1943,1,1,Q1565597
 No uboat.net name match,Q5634801,HMS Vancouver,V and W-class destroyer,,,,,,,0,,
 Class conflicts,Q5634866,HMS Violet,C-class destroyer; Violet-class destroyer,5565,Violet,Flower,Corvette,K 35,,1,0,
 No uboat.net name match,Q5634870,HMS Virago,B-class destroyer; Quail-class destroyer,,,,,,,0,,
@@ -2267,7 +2267,7 @@ No uboat.net name match,Q16222957,HMS Fawn,C-class destroyer; Fawn-class destroy
 No uboat.net name match,Q16222960,HMS Brazen,Brazen-class destroyer,,,,,,,0,,
 "Name only, no class label",Q16222961,HMS Recruit,,3774,Recruit,Algerine,Minesweeper,J 298,,1,4,
 No uboat.net name match,Q16222964,HMS Vulture,Brazen-class destroyer,,,,,,,0,,
-Class conflicts,Q16222965,HMS Thorn,C-class destroyer,3500,Thorn,T,Submarine,N 11,7 Aug 1942,1,0,
+Class conflicts,Q16222965,HMS Thorn,C-class destroyer,3500,Thorn,T,Submarine,N 11,7 Aug 1942,1,0,Q1565536
 Class conflicts,Q16304814,HMS Radiant,R-class destroyer,13685,Radiant,No specific class (Armed Yacht),Armed Yacht,FY 022,,1,0,Q16304814
 No uboat.net name match,Q16981576,HMS Gala,,,,,,,,0,,
 No uboat.net name match,Q18644906,HMS Glaisdale,Hunt-class destroyer,,,,,,,0,,
@@ -2490,7 +2490,7 @@ No uboat.net name match,Q5634078,HMS Rochfort,,,,,,,,0,,
 No uboat.net name match,Q5634083,HMS Rodney,Vengeur-class third-rate ship of the line,,,,,,,0,,
 Class conflicts,Q5634133,HMS Royal Oak,Fame-class third-rate ship of the line,4063,Royal Oak,Royal Sovereign,Battleship,08,14 Oct 1939,1,2,
 No uboat.net name match,Q5634147,HMS Russell,,,,,,,,0,,
-Class conflicts,Q5634144,HMS Rupert,1719 Establishment Group,5687,Rupert,Captain,Frigate,K 561,,1,1,
+Class conflicts,Q5634144,HMS Rupert,1719 Establishment Group,5687,Rupert,Captain,Frigate,K 561,,1,1,Q11713421
 No uboat.net name match,Q5634150,HMS Russell,Vengeur-class third-rate ship of the line,,,,,,,0,,
 No uboat.net name match,Q5634189,HMS San Antonio,,,,,,,,0,,
 No uboat.net name match,Q5634193,HMS San Nicolas,,,,,,,,0,,
@@ -2518,7 +2518,7 @@ No uboat.net name match,Q5634545,HMS Swiftsure,1706 Establishment; 1719 Establis
 No uboat.net name match,Q5634561,HMS Talavera,,,,,,,,0,,
 No uboat.net name match,Q5634588,HMS Temple,,,,,,,,0,,
 No uboat.net name match,Q5634603,HMS Terrible,Culloden-class third-rate ship of the line,,,,,,,0,,
-Class conflicts,Q5634656,HMS Torbay,1706 Establishment,3498,Torbay,T,Submarine,N 79,,1,0,
+Class conflicts,Q5634656,HMS Torbay,1706 Establishment,3498,Torbay,T,Submarine,N 79,,1,0,Q1322740
 No uboat.net name match,Q5634805,HMS Vanguard,1745 Establishment Group,,,,,,,0,,
 Class conflicts,Q5634815,HMS Venerable,Repulse-class third-rate ship of the line,3244,Venerable,Colossus,Aircraft carrier,04,,1,1,
 "Name only, no class label",Q5634812,HMS Venerable,,3244,Venerable,Colossus,Aircraft carrier,04,,1,1,
@@ -2564,7 +2564,7 @@ No uboat.net name match,Q18763013,HMS Swift,,,,,,,,0,,
 No uboat.net name match,Q18763044,HMS Violent,V-class destroyer,,,,,,,0,,
 "Type only (weak, not a match)",Q18763045,HMS Vivien,V-class destroyer,5442,Vivien,Admiralty V & W,Destroyer,L 33,,1,1,
 "Name only, no class label",Q19840194,HMS Hoste,,5673,Hoste,Captain,Frigate,K 566,,1,1,Q11713154
-Class conflicts,Q20642575,HMS Tempest,R-class destroyer,3499,Tempest,T,Submarine,N 86,13 Feb 1942,1,0,
+Class conflicts,Q20642575,HMS Tempest,R-class destroyer,3499,Tempest,T,Submarine,N 86,13 Feb 1942,1,0,Q1565512
 "Name only, no class label",Q20916103,HMS Maori,,4425,Maori,Tribal,Destroyer,F 24,12 Feb 1942,1,1,
 No uboat.net name match,Q22662037,HMS Laverock,Laforey-class destroyer; Laforey-class destroyer (1913),,,,,,,0,,
 No uboat.net name match,Q25339046,HMS Marksman,Marksman-class flotilla leader,,,,,,,0,,
@@ -2735,7 +2735,7 @@ No uboat.net name match,Q321154,U-1105,Type VII C/41 submarine,,,,,,,0,,
 No uboat.net name match,Q569391,U-2511,,,,,,,,0,,
 Class conflicts,Q26723667,HMS Minstrel,Acorn-class destroyer,3836,Minstrel,Algerine,Minesweeper,J 445,,1,0,
 No uboat.net name match,Q26723668,HMS Nemesis,Acorn-class destroyer,,,,,,,0,,
-Class conflicts,Q27627757,HMS Tarpon,R-class destroyer,3490,Tarpon,T,Submarine,N 17,10 Apr 1940,1,0,
+Class conflicts,Q27627757,HMS Tarpon,R-class destroyer,3490,Tarpon,T,Submarine,N 17,10 Apr 1940,1,0,Q1565497
 No uboat.net name match,Q27954913,HMS Murray,Admiralty M-class destroyer,,,,,,,0,,
 No uboat.net name match,Q28454970,HMS Torrent,,,,,,,,0,,
 No uboat.net name match,Q28454971,HMS Surprise,,,,,,,,0,,
@@ -2750,7 +2750,7 @@ Class conflicts,Q30347989,HMS Nereide,Acorn-class destroyer,3938,Nereide,Modifie
 "Type only (weak, not a match)",Q30348006,HMS Martin,Acorn-class destroyer,4473,Martin,M,Destroyer,G 44,10 Nov 1942,1,5,
 No uboat.net name match,Q30348014,HMS Lyra,Acorn-class destroyer,,,,,,,0,,
 No uboat.net name match,Q30599232,HMS Rosalind,R-class destroyer,,,,,,,0,,
-Class conflicts,Q30599236,HMS Taurus,R-class destroyer,3508,Taurus,T,Submarine,P 339,,1,0,
+Class conflicts,Q30599236,HMS Taurus,R-class destroyer,3508,Taurus,T,Submarine,P 339,,1,0,Q1853078
 No uboat.net name match,Q30599241,HMS Teazer,R-class destroyer,,,,,,,0,,
 No uboat.net name match,Q30599812,HMS Rob Roy,R-class destroyer,,,,,,,0,,
 "Name only, no class label",Q30599813,HMS Recruit,,3774,Recruit,Algerine,Minesweeper,J 298,,1,4,
@@ -2763,7 +2763,7 @@ No uboat.net name match,Q53611964,HMS Thruster,R-class destroyer,,,,,,,0,,
 No uboat.net name match,Q53864921,HMS Undine,,,,,,,,0,,
 No uboat.net name match,Q53864952,HMS Ulster,R-class destroyer,,,,,,,0,,
 No uboat.net name match,Q54869961,HMS Manly,Yarrow M-class destroyer,,,,,,,0,,
-Class conflicts,Q55062445,HMS Telemachus,R-class destroyer,3519,Telemachus,T,Submarine,P 321,,1,0,
+Class conflicts,Q55062445,HMS Telemachus,R-class destroyer,3519,Telemachus,T,Submarine,P 321,,1,0,Q1565501
 "Name only, no class label",Q55062482,HMS Medusa,,13681,Medusa,No specific class (Armed Yacht),Armed Yacht,FY 018,17 Mar 1941,1,1,
 No uboat.net name match,Q55062507,HMS Tristram,R-class destroyer; R-class destroyer (1916),,,,,,,0,,
 No uboat.net name match,Q55613215,HMS Landrail,Laforey-class destroyer,,,,,,,0,,
@@ -2772,7 +2772,7 @@ No uboat.net name match,Q55613238,HMS TB 13,,,,,,,,0,,
 No uboat.net name match,Q55613236,HMS TB 11,Cricket-class destroyer,,,,,,,0,,
 No uboat.net name match,Q55613237,HMS TB 12,Cricket-class destroyer,,,,,,,0,,
 No uboat.net name match,Q55613242,HMS TB 9,Cricket-class destroyer,,,,,,,0,,
-Class conflicts,Q55613243,HMS Trenchant,R-class destroyer,3525,Trenchant,T,Submarine,P 331,,1,0,
+Class conflicts,Q55613243,HMS Trenchant,R-class destroyer,3525,Trenchant,T,Submarine,P 331,,1,0,Q5634680
 Class conflicts,Q55613247,HMS Ursula,R-class destroyer,3386,Ursula,U,Submarine,N 59,,1,0,
 No uboat.net name match,Q55613244,HMS Urchin,R-class destroyer,,,,,,,0,,
 No uboat.net name match,Q55613245,HMS Ursa,R-class destroyer,,,,,,,0,,
@@ -2839,7 +2839,7 @@ No uboat.net name match,Q130607430,HMS TB 17,Cricket-class destroyer,,,,,,,0,,
 No uboat.net name match,Q130607477,HMS TB 21,Cricket-class destroyer,,,,,,,0,,
 No uboat.net name match,Q130607558,HMS TB 28,Cricket-class destroyer,,,,,,,0,,
 No uboat.net name match,Q131367305,HMS Observer,Admiralty M-class destroyer,,,,,,,0,,
-Class conflicts,Q133566002,HMS Taku,Hai Long-class destroyer,3489,Taku,T,Submarine,N 38,,1,0,
+Class conflicts,Q133566002,HMS Taku,Hai Long-class destroyer,3489,Taku,T,Submarine,N 38,,1,0,Q1565482
 No uboat.net name match,Q25393720,HMS Experiment,,,,,,,,0,,
 No uboat.net name match,Q110245511,HMS Norge,,,,,,,,0,,
 No uboat.net name match,Q113461584,HMS Antelope,,,,,,,,0,,
@@ -2866,7 +2866,7 @@ No uboat.net name match,Q105320278,HMS Llewellyn,Laforey-class destroyer,,,,,,,0
 Class conflicts,Q105563820,HMS Narwhal,Admiralty M-class destroyer,3414,Narwhal,Porpoise,Submarine,N 45,23 Jul 1940,1,0,
 No uboat.net name match,Q105626503,HMS Setter,,,,,,,,0,,
 No uboat.net name match,Q105626523,HMS Lochinvar,Laforey-class destroyer,,,,,,,0,,
-Class conflicts,Q105730733,HMS Mounsey,Yarrow M-class destroyer,5676,Mounsey,Captain,Frigate,K 569,,1,0,
+Class conflicts,Q105730733,HMS Mounsey,Yarrow M-class destroyer,5676,Mounsey,Captain,Frigate,K 569,,1,0,Q11713763
 Class conflicts,Q106180370,HMS Lawford,Laforey-class destroyer,5668,Lawford,Captain,Frigate,K 514,8 Jun 1944,1,0,
 Class conflicts,Q106516546,HMS Parthian,Admiralty M-class destroyer,3400,Parthian,P (submarine),Submarine,N 75,Aug 1943,1,1,
 Class conflicts,Q106638635,HMS Maenad,Admiralty M-class destroyer,3827,Maenad,Algerine,Minesweeper,J 335,,1,0,Q106638635
@@ -2887,7 +2887,7 @@ No uboat.net name match,Q109229561,HMS Trojan,S-class destroyer; S-class destroy
 Class conflicts,Q109229593,HMS Tribune,S-class destroyer,3486,Tribune,T,Submarine,N 76,,1,1,
 Class conflicts,Q109284968,HMS Trinidad,S-class destroyer,4030,Trinidad,Fiji,Light cruiser,46,15 May 1942,1,0,
 Class conflicts,Q109285032,HMS Trusty,S-class destroyer,3504,Trusty,T,Submarine,N 45,,1,0,Q1261379
-Class conflicts,Q109286323,HMS Truant,S-class destroyer; S-class destroyer (1917),3494,Truant,T,Submarine,N 68,,1,0,
+Class conflicts,Q109286323,HMS Truant,S-class destroyer; S-class destroyer (1917),3494,Truant,T,Submarine,N 68,,1,0,Q1565587
 No uboat.net name match,Q109297795,HMS Sepoy,S-class destroyer,,,,,,,0,,
 No uboat.net name match,Q109701701,HMS Senator,S-class destroyer; S-class destroyer (1917),,,,,,,0,,
 "Class matches, type differs",Q109767682,HMS Seraph,S-class destroyer,3438,Seraph,S,Submarine,P 219,,1,1,
@@ -2897,7 +2897,7 @@ No uboat.net name match,Q110314191,HMS Pelican,Admiralty M-class destroyer,,,,,,
 No uboat.net name match,Q110401701,HMS Peregrine,Admiralty M-class destroyer,,,,,,,0,,
 No uboat.net name match,Q110419451,HMS Penn,Admiralty M-class destroyer,,,,,,,0,,
 Class conflicts,Q110618177,HMS Mystic,Admiralty M-class destroyer,3838,Mystic,Algerine,Minesweeper,J 455,,1,0,Q110618177
-Class conflicts,Q110618233,HMS Moorsom,Admiralty M-class destroyer,5674,Moorsom,Captain,Frigate,K 567,,1,0,
+Class conflicts,Q110618233,HMS Moorsom,Admiralty M-class destroyer,5674,Moorsom,Captain,Frigate,K 567,,1,0,Q11713757
 No uboat.net name match,Q110720789,HMS Morris,Admiralty M-class destroyer,,,,,,,0,,
 No uboat.net name match,Q110933658,HMS Marne,Admiralty M-class destroyer,,,,,,,0,,
 No uboat.net name match,Q111166257,HMS Mons,Admiralty M-class destroyer,,,,,,,0,,
@@ -2957,7 +2957,7 @@ No uboat.net name match,Q5634802,HMS Vanguard,,,,,,,,0,,
 No uboat.net name match,Q7573465,Spanish ship San Ildefonso,,,,,,,,0,,
 Class conflicts,Q16527577,HMS Charon,Roebuck-class fifth-rate frigate,7377,Charon,Assurance,Rescue Tug,W 109,,1,1,
 No uboat.net name match,Q122059520,HMS Menace,Admiralty M-class destroyer,,,,,,,0,,
-Class conflicts,Q122060728,HMS Talisman,Talisman-class destroyer,3496,Talisman,T,Submarine,N 78,17 Sep 1942,1,0,
+Class conflicts,Q122060728,HMS Talisman,Talisman-class destroyer,3496,Talisman,T,Submarine,N 78,17 Sep 1942,1,0,Q1565488
 Class conflicts,Q122144242,HMS Nonsuch,Admiralty M-class destroyer,3939,Nonsuch,Modified Black Swan,Sloop,U 54,,1,4,
 No uboat.net name match,Q122146161,HMS Cricket,Cricket-class destroyer,,,,,,,0,,
 No uboat.net name match,Q122147948,HMS Medea,Medea-class destroyer,,,,,,,0,,
@@ -2971,7 +2971,7 @@ No uboat.net name match,Q123907417,HMS Tenacious,R-class destroyer,,,,,,,0,,
 "Type only (weak, not a match)",Q123914170,HMS Nizam,Admiralty M-class destroyer,4476,Nizam,N,Destroyer,G 38,,1,1,
 No uboat.net name match,Q123965248,HMS Sterling,S-class destroyer; S-class destroyer (1917),,,,,,,0,,
 "Class matches, type differs",Q124077925,HMS Sirdar,S-class destroyer; S-class destroyer (1917),3444,Sirdar,S,Submarine,P 226,,1,1,
-Class conflicts,Q124408914,HMS Tetrarch,R-class destroyer,3497,Tetrarch,T,Submarine,N 77,2 Nov 1941,1,0,
+Class conflicts,Q124408914,HMS Tetrarch,R-class destroyer,3497,Tetrarch,T,Submarine,N 77,2 Nov 1941,1,0,Q1454380
 No uboat.net name match,Q124936995,HMS Tintagel,S-class destroyer; S-class destroyer (1917),,,,,,,0,,
 "Name only, no class label",Q126009601,HMS Stonehenge,,3449,Stonehenge,S,Submarine,P 232,22 Mar 1944,1,1,
 "Type only (weak, not a match)",Q130306909,HMS Norman,Admiralty M-class destroyer,5924,Norman,N,Destroyer,G 49,,2,1,
@@ -2984,12 +2984,12 @@ Class conflicts,Q130569727,HMS Rival,Yarrow M-class destroyer,7507,Rival,No spec
 No uboat.net name match,Q130569725,HMS Relentless,Yarrow M-class destroyer,,,,,,,0,,
 No uboat.net name match,Q130569730,HMS Sabrina,Yarrow R-class destroyer,,,,,,,0,,
 No uboat.net name match,Q130569739,HMS Sybille,Yarrow Later M-class destroyer; Yarrow R-class destroyer,,,,,,,0,,
-Class conflicts,Q130569745,HMS Truculent,Yarrow Later M-class destroyer; Yarrow R-class destroyer,3514,Truculent,T,Submarine,P 315,,1,0,
+Class conflicts,Q130569745,HMS Truculent,Yarrow Later M-class destroyer; Yarrow R-class destroyer,3514,Truculent,T,Submarine,P 315,,1,0,Q5634698
 No uboat.net name match,Q130569759,HMS Tyrant,Yarrow Later M-class destroyer; Yarrow R-class destroyer,,,,,,,0,,
 Class conflicts,Q130572950,HMS Mandate,Admiralty M-class destroyer,3830,Mandate,Algerine,Minesweeper,J 438,,1,0,Q130572950
 Class conflicts,Q130572948,HMS Michael,Admiralty M-class destroyer,3833,Michael,Algerine,Minesweeper,J 444,,1,0,Q130572948
 No uboat.net name match,Q130572955,HMS Martial,Admiralty M-class destroyer,,,,,,,0,,
-Class conflicts,Q130572953,HMS Manners,Admiralty M-class destroyer,5675,Manners,Captain,Frigate,K 568,,1,0,
+Class conflicts,Q130572953,HMS Manners,Admiralty M-class destroyer,5675,Manners,Captain,Frigate,K 568,,1,0,Q11713751
 No uboat.net name match,Q130572958,HMS Mischief,Admiralty M-class destroyer,,,,,,,0,,
 No uboat.net name match,Q130572963,HMS Norseman,Admiralty M-class destroyer,,,,,,,0,,
 No uboat.net name match,Q130572987,HMS Offa,Admiralty M-class destroyer,,,,,,,0,,
@@ -3368,7 +3368,7 @@ No uboat.net name match,Q5633869,HMS Prince Eugene,Lord Clive-class monitor,,,,,
 No uboat.net name match,Q5633876,HMS Prince Rupert,Lord Clive-class monitor,,,,,,,0,,
 No uboat.net name match,Q5634037,HMS Resistance,,,,,,,,0,,
 No uboat.net name match,Q5634076,HMS Roberts,Abercrombie-class monitor,,,,,,,0,,
-"Name only, no class label",Q5634145,HMS Rupert,,5687,Rupert,Captain,Frigate,K 561,,1,1,
+"Name only, no class label",Q5634145,HMS Rupert,,5687,Rupert,Captain,Frigate,K 561,,1,1,Q11713421
 No uboat.net name match,Q5634246,HMS Scorpion,,,,,,,,0,,
 No uboat.net name match,Q5634295,HMS Severn,Humber-class monitor,,,,,,,0,,
 No uboat.net name match,Q5634342,HMS Sir Thomas Picton,Lord Clive-class monitor,,,,,,,0,,
@@ -3506,7 +3506,7 @@ No uboat.net name match,Q131401963,HMS Hermes,Messenger-class paddle sloop,,,,,,
 No uboat.net name match,Q131402038,HMS Dee,,,,,,,,0,,
 "Name only, no class label",Q131402040,HMS Janus,,4450,Janus,J,Destroyer,F 53,23 Jan 1944,1,3,
 No uboat.net name match,Q131402073,HMS Antelope,Antelope-class paddle sloop,,,,,,,0,,
-Class conflicts,Q131402082,HMS Triton,Antelope-class paddle sloop,3484,Triton,T,Submarine,N 15,18 Dec 1940,1,2,
+Class conflicts,Q131402082,HMS Triton,Antelope-class paddle sloop,3484,Triton,T,Submarine,N 15,18 Dec 1940,1,2,Q1560034
 "Name only, no class label",Q131402080,HMS Oberon,,3391,Oberon,O (submarine),Submarine,N 21,,1,1,
 No uboat.net name match,Q131402087,HMS Buzzard,,,,,,,,0,,
 No uboat.net name match,Q131402091,HMS Argus,,,,,,,,0,,
@@ -3652,7 +3652,7 @@ No uboat.net name match,Q109543937,HMS LST-364,,,,,,,,0,,
 No uboat.net name match,Q85765263,HMS Grenville,Parker-class destroyer leader,,,,,,,0,,
 No uboat.net name match,Q85765318,HMS Parker,Parker-class destroyer leader,,,,,,,0,,
 No uboat.net name match,Q85765336,HMS Saumarez,Parker-class destroyer leader,,,,,,,0,,
-Class conflicts,Q85765343,HMS Seymour,Parker-class destroyer leader,5649,Seymour,Captain,Frigate,K 563,,1,0,
+Class conflicts,Q85765343,HMS Seymour,Parker-class destroyer leader,5649,Seymour,Captain,Frigate,K 563,,1,0,Q11713433
 No uboat.net name match,Q131304069,Emil L. Boas,,,,,,,,0,,
 Class conflicts,Q65120953,HMS Starling,Confounder-class gun-brig,3948,Starling,Modified Black Swan,Sloop,U 66,,1,1,
 No uboat.net name match,Q85765285,HMS Keppel,,,,,,,,0,,
@@ -3816,7 +3816,7 @@ No uboat.net name match,Q5634266,HMS Seaforth,,,,,,,,0,,
 No uboat.net name match,Q5634531,HMS Swaggerer,,,,,,,,0,,
 No uboat.net name match,Q5634569,HMS Tarleton,,,,,,,,0,,
 No uboat.net name match,Q5634639,HMS Tigress,,,,,,,,0,,
-Class conflicts,Q5634713,HMS Turbulent,Confounder-class gun-brig,3505,Turbulent,T,Submarine,N 98,6 Mar 1943,1,1,
+Class conflicts,Q5634713,HMS Turbulent,Confounder-class gun-brig,3505,Turbulent,T,Submarine,N 98,6 Mar 1943,1,1,Q1565597
 No uboat.net name match,Q5634911,HMS Wasp,,,,,,,,0,,
 No uboat.net name match,Q7875116,USS Viper,,,,,,,,0,,
 No uboat.net name match,Q11706649,Sylphe,Abeille-class gun-brig,,,,,,,0,,
@@ -3844,7 +3844,7 @@ No uboat.net name match,Q23461838,HMS Constant,Archer-class gun-brig (1801 batch
 "Name only, no class label",Q25171891,HMS Speedwell,,3668,Speedwell,Halcyon,Minesweeper,J 87,,1,2,
 No uboat.net name match,Q25171938,HMS Spider,,,,,,,,0,,
 No uboat.net name match,Q25171950,HMS Hirondelle,,,,,,,,0,,
-Class conflicts,Q26883494,HMS Thistle,Bold-class gun-brig,3375,Thistle,T,Submarine,N 24,10 Apr 1940,1,2,
+Class conflicts,Q26883494,HMS Thistle,Bold-class gun-brig,3375,Thistle,T,Submarine,N 24,10 Apr 1940,1,2,Q970043
 No uboat.net name match,Q26883505,HMS Morgiana,,,,,,,,0,,
 No uboat.net name match,Q26883558,HMS Foxhound,Curieux-class gun-brig,,,,,,,0,,
 No uboat.net name match,Q4040064,HMS Cyclops,Cyclops-class breastwork monitor,,,,,,,0,,
@@ -4273,7 +4273,7 @@ No uboat.net name match,Q131377463,HMS Wager,,,,,,,,0,,
 No uboat.net name match,Q131377468,HMS Shoreham,1741 Establishment Group,,,,,,,0,,
 "Name only, no class label",Q131377474,HMS Bridgewater,,3878,Bridgewater,Bridgewater,Sloop,L 01 / U 01,,1,4,
 No uboat.net name match,Q131377477,HMS Glasgow,1741 Establishment Group,,,,,,,0,,
-Class conflicts,Q131377482,HMS Triton,1741 Establishment Group,3484,Triton,T,Submarine,N 15,18 Dec 1940,1,2,
+Class conflicts,Q131377482,HMS Triton,1741 Establishment Group,3484,Triton,T,Submarine,N 15,18 Dec 1940,1,2,Q1560034
 No uboat.net name match,Q131377486,HMS Mercury,,,,,,,,0,,
 No uboat.net name match,Q131377494,HMS Fox,,,,,,,,0,,
 No uboat.net name match,Q131377518,HMS Centaur,Modified 1741 Establishment Group,,,,,,,0,,
@@ -4571,7 +4571,7 @@ No uboat.net name match,Q96380115,HMS Iphigenia,,,,,,,,0,,
 No uboat.net name match,Q96380142,HMS Thetis,,,,,,,,0,,
 No uboat.net name match,Q97357189,HMS Danae,,,,,,,,0,,
 No uboat.net name match,Q106040818,HMS Minerva,Thames-class fifth-rate frigate,,,,,,,0,,
-"Name only, no class label",Q106254654,HMS Triton,,3484,Triton,T,Submarine,N 15,18 Dec 1940,1,2,
+"Name only, no class label",Q106254654,HMS Triton,,3484,Triton,T,Submarine,N 15,18 Dec 1940,1,2,Q1560034
 No uboat.net name match,Q106692688,HMS Artois,,,,,,,,0,,
 No uboat.net name match,Q106953446,HMS Caroline,Phoebe-class fifth-rate frigate,,,,,,,0,,
 No uboat.net name match,Q108085002,HMS Humber,,,,,,,,0,,
@@ -4581,7 +4581,7 @@ Class conflicts,Q110245516,HMS Nymphe,Lively-class fifth-rate frigate,3940,Nymph
 No uboat.net name match,Q110618282,HMS Resistance,,,,,,,,0,,
 Class conflicts,Q5634623,HMS Thisbe,Enterprise-class sixth-rate frigate,3758,Thisbe,Algerine,Minesweeper,J 302,,1,0,
 "Type only (weak, not a match)",Q5634679,HMS Trent,Coventry-class sixth-rate frigate,145,Trent,River,Frigate,K 243,,1,2,Q130583149
-Class conflicts,Q5634688,HMS Triton,Mermaid-class sixth-rate frigate,3484,Triton,T,Submarine,N 15,18 Dec 1940,1,2,
+Class conflicts,Q5634688,HMS Triton,Mermaid-class sixth-rate frigate,3484,Triton,T,Submarine,N 15,18 Dec 1940,1,2,Q1560034
 No uboat.net name match,Q5634743,HMS Unicorn,Lyme-class frigate,,,,,,,0,,
 No uboat.net name match,Q5634792,HMS Valeur,,,,,,,,0,,
 No uboat.net name match,Q5634813,HMS Vengeance,,,,,,,,0,,
@@ -4774,7 +4774,7 @@ No uboat.net name match,Q130613172,HMS Dover,,,,,,,,0,,
 No uboat.net name match,Q130613183,HMS Ceres,Active-class fifth-rate frigate; Active-class frigate,,,,,,,0,,
 No uboat.net name match,Q130613197,HMS Cerberus,,,,,,,,0,,
 No uboat.net name match,Q130613697,HMS Granicus,Scamander-class fifth-rate frigate; Scamander-class frigate,,,,,,,0,,
-Class conflicts,Q130613707,HMS Tigris,Scamander-class fifth-rate frigate; Scamander-class frigate,3492,Tigris,T,Submarine,N 63,10 Mar 1943,1,0,
+Class conflicts,Q130613707,HMS Tigris,Scamander-class fifth-rate frigate; Scamander-class frigate,3492,Tigris,T,Submarine,N 63,10 Mar 1943,1,0,Q1565549
 No uboat.net name match,Q130613716,HMS Ister,Scamander-class fifth-rate frigate; Scamander-class frigate,,,,,,,0,,
 No uboat.net name match,Q130613722,HMS Tagus,Scamander-class fifth-rate frigate; Scamander-class frigate,,,,,,,0,,
 No uboat.net name match,Q130613730,HMS Eridanus,Scamander-class fifth-rate frigate; Scamander-class frigate,,,,,,,0,,
