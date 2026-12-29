@@ -13,13 +13,12 @@ Rows are grouped in three parts:
 | Wikidata item | Wikidata name | Wikidata class | uboat.net ship | uboat.net name | uboat.net class | uboat.net type | uboat.net pennant | Note |
 |---|---|---|---|---|---|---|---|---|
 
-## 2a. Next class check: U-class and Loch-class (25)
+## 2a. Next class check: U-class and Loch-class (24)
 
 These are the next classes to test, because each maps one Wikidata label to one uboat.net class. The mapping will be extended from whichever of these you confirm.
 
 | Wikidata item | Wikidata name | Wikidata class | uboat.net ship | uboat.net name | uboat.net class | uboat.net type | uboat.net pennant | Flags |
 |---|---|---|---|---|---|---|---|---|
-| [Q130596660](https://www.wikidata.org/wiki/Q130596660) | HMS Loch Assynt | Loch-class frigate | [7820](https://uboat.net/allies/warships/ship/7820.html) | Loch Assynt | Loch | Frigate | K 438 | no dated source |
 | [Q130596667](https://www.wikidata.org/wiki/Q130596667) | HMS Loch Craggie | Loch-class frigate | [238](https://uboat.net/allies/warships/ship/238.html) | Loch Craggie | Loch | Frigate | K 609 | no dated source |
 | [Q130596674](https://www.wikidata.org/wiki/Q130596674) | HMS Loch Gorm | Loch-class frigate | [241](https://uboat.net/allies/warships/ship/241.html) | Loch Gorm | Loch | Frigate | K 620 | no dated source |
 | [Q130596688](https://www.wikidata.org/wiki/Q130596688) | HMS Loch Quoich | Loch-class frigate | [246](https://uboat.net/allies/warships/ship/246.html) | Loch Quoich | Loch | Frigate | K 434 | no dated source |

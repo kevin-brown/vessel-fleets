@@ -18,20 +18,20 @@ A match needs both: the Wikidata item's class label contains the uboat.net class
 
 | Category | Items | Meaning |
 |---|---|---|
-| Name and class match | 107 | Candidates. Need checking before any pennant is added. |
+| Name and class match | 106 | Candidates. Need checking before any pennant is added. |
 | Pre-1900 class with the same name | 14 | Probably a different ship. CSV only. |
 | Class matches, type differs | 17 | Probably a different ship. CSV only. |
 | Type only (weak) | 71 | Only the generic type word agrees. Not a match. CSV only. |
 | Name only, no class label cached | 481 | Needs a class label before it can be matched. CSV only. |
 | Class conflicts | 668 | Probably a different ship. CSV only. |
-| Confirmed by user (spot check) | 18 | Checked and confirmed. See the Confirmed section. |
+| Confirmed by user (spot check) | 19 | Checked and confirmed. See the Confirmed section. |
 | Rejected by user (spot check) | 3 | Checked and not a match. CSV only. |
 | No uboat.net name match | 3675 | CSV only. |
 | **Total** | **5054** | |
 
 The full list for all 5,054 items is in `reports/royal_navy_no_pennant_class_matches.csv`.
 
-## Confirmed by user (18)
+## Confirmed by user (19)
 
 Confirmed in a spot check. Each Wikidata item and uboat.net ship is recorded in `reports/royal_navy_sourced_pennants.csv`, with status `new_pennant`. Nothing has been written to Wikidata, and no QuickStatements batch has been made.
 
@@ -49,6 +49,7 @@ Confirmed in a spot check. Each Wikidata item and uboat.net ship is recorded in 
 | Q130583247 | HMS Ribble | River-class frigate | [129.html](https://uboat.net/allies/warships/ship/129.html) | River | Frigate | K 525 |
 | Q130583244 | HMS Parret | River-class frigate | [131.html](https://uboat.net/allies/warships/ship/131.html) | River | Frigate | K 304 |
 | Q130583289 | HMS Tees | River-class frigate | [133.html](https://uboat.net/allies/warships/ship/133.html) | River | Frigate | K 293 |
+| Q130596660 | HMS Loch Assynt | Loch-class frigate | [7820.html](https://uboat.net/allies/warships/ship/7820.html) | Loch | Frigate | K 438 |
 | Q19874328 | HMS Lowestoft | Grimsby-class sloop-of-war | [3895.html](https://uboat.net/allies/warships/ship/3895.html) | Grimsby | Sloop | L 59 / U 59 |
 | Q85765237 | HMS Dart | River-class frigate | [107.html](https://uboat.net/allies/warships/ship/107.html) | River | Frigate | K 21 |
 | Q96380107 | HMS Chelmer | River-class frigate | [125.html](https://uboat.net/allies/warships/ship/125.html) | River | Frigate | K 221 |
@@ -65,12 +66,13 @@ Built from the confirmed pairs above. Each Wikidata class label is matched to th
 | River-class frigate | River | Frigate | 13 | yes (frigate) |
 | Grimsby-class sloop-of-war | Grimsby | Sloop | 2 | yes (sloop) |
 | S-class submarine | S | Submarine | 2 | yes (submarine) |
+| Loch-class frigate | Loch | Frigate | 1 | yes (frigate) |
 | O and P-class destroyer | P | Destroyer | 1 | yes (destroyer) |
 
-These 4 label-to-type pairs come from 18 confirmed items. Other classes, such as Tribal, Hunt, Flower, Black Swan, Arethusa, Dido and Royal Sovereign, have no confirmation yet and are not mapped. A label can match a type word without being the same class, so each new match still needs a confirmation.
+These 5 label-to-type pairs come from 19 confirmed items. Other classes, such as Tribal, Hunt, Flower, Black Swan, Arethusa, Dido and Royal Sovereign, have no confirmation yet and are not mapped. A label can match a type word without being the same class, so each new match still needs a confirmation.
 
 
-## Name and class match (107)
+## Name and class match (106)
 
 | Wikidata item | Wikidata name | Wikidata class | uboat.net ship | uboat.net class | uboat.net type | uboat.net pennant | Flags |
 |---|---|---|---|---|---|---|---|
@@ -111,7 +113,6 @@ These 4 label-to-type pairs come from 18 confirmed items. Other classes, such as
 | Q130583230 | HMS Inver | River-class frigate | [117.html](https://uboat.net/allies/warships/ship/117.html) | River | Frigate | K 302 | already linked to this item in the sourced CSV |
 | Q96380118 | HMS Lagan | River-class frigate | [99.html](https://uboat.net/allies/warships/ship/99.html) | River | Frigate | K 259 | already linked to this item in the sourced CSV |
 | Q11861000 | HMS Lauderdale | Hunt-class destroyer | [4655.html](https://uboat.net/allies/warships/ship/4655.html) | Hunt (Type II) | Escort destroyer | L 95 | already linked to this item in the sourced CSV |
-| Q130596660 | HMS Loch Assynt | Loch-class frigate | [7820.html](https://uboat.net/allies/warships/ship/7820.html) | Loch | Frigate | K 438 | already linked to this item in the sourced CSV |
 | Q130596667 | HMS Loch Craggie | Loch-class frigate | [238.html](https://uboat.net/allies/warships/ship/238.html) | Loch | Frigate | K 609 | already linked to this item in the sourced CSV |
 | Q130596674 | HMS Loch Gorm | Loch-class frigate | [241.html](https://uboat.net/allies/warships/ship/241.html) | Loch | Frigate | K 620 | already linked to this item in the sourced CSV |
 | Q130596688 | HMS Loch Quoich | Loch-class frigate | [246.html](https://uboat.net/allies/warships/ship/246.html) | Loch | Frigate | K 434 | already linked to this item in the sourced CSV |
