@@ -69,22 +69,23 @@ Matching had missed losses worded as "sank", "wrecked" or "captured". These look
 
 ## Not yet run
 
-These files are lint clean and have not been previewed against live items. Run each once.
+Only `next_sourced_quickstatements.txt` has lines that have not been run. Lint is clean, with no duplicate lines.
 
 | File | Lines | What |
 |---|---|---|
-| `next_unmatched_more_quickstatements.txt` | 142 | Combines two earlier files. Ends the Navy statement for 114 ships: HM landing ships and patrol craft, 26 war losses from the Navy's casualty list, 47 other ships NavSource shows as lost in service, Vigra and Hessa (end set to 12 October 1945 from NavSource, as the operator chose), 11 ships now in foreign navies, and 18 ships settled by hull number in their Wikipedia article (section patrol boats, tugs, a dry dock, and three from DANFS) |
-| `next_sp_quickstatements.txt` | 360 | Ends the Navy statement for 180 First World War patrol boats and auxiliaries, with 180 start dates, from NavSource |
-| `next_danfs_quickstatements.txt` | 40 | Ends the Navy statement from the printed Dictionary of American Naval Fighting Ships, volumes 1-8, cited by volume. Checked against the scanned entries: 2 items with no matching entry were removed (Vigilant, Mariner), and 12 unverified or conflicting items were moved to a held file; two dates were corrected (Tacoma to 7 February 1924, St. Marys River to 1 October 1958); Rockville is year-precision. The held items are: Provo, West Gotomska, West Mahomet, Uncas, Ivy, Modoc, Sellstrom, Shokokon, Yazoo, Yuma, Short Splice, OO'O (Wawasee). |
-| `next_wikipedia_quickstatements.txt` | 793 | Ends the Navy statement from English Wikipedia: 787 cited as imported from Wikipedia, 6 cited to DANFS |
+| `next_sourced_quickstatements.txt` | 345 | All sourced changes since batch 93711: ships moved to MSC, US Navy end dates from Wikipedia and NavSource, and wrong US Navy statements removed. 166 ships |
+| `next_new_items_quickstatements.txt` | 12 | Creations for the Cape Flattery-class craft, held until duplicates are checked. Do not run yet |
+| `next_grand_canyon_state_quickstatements.txt` | 6 | Held: the 1964–65 and 1987 dates are not settled |
 | `next_event_conflicts_quickstatements.txt` | 3 | Events whose date disagrees with Wikidata, with no second source yet. Do not run |
+
+The earlier pending files (DANFS, section patrol craft, Wikipedia and the unmatched batch) were run in batch 93711. Checked on Wikidata: all 1,127 ships they covered now have no open US Navy statement. Their "Pending in" counts were stale and are now replaced with the live counts above.
 
 ## In progress
 
-- **Coverage:** 1,141 of the 2,268 ships in `us_navy.csv` have an end line in an unrun file. The rest are in the reasons list below.
-- **Yard and district craft:** the YP, ARD and unnumbered tug pages are crawled and added to `data/navsource/us_navy_ships.csv` (426 rows). Earlier, the four tug lists added 564 rows. A tug name is reused across many hulls, so a tug has a line only where its hull number settles it (`next_unmatched_more_quickstatements.txt`).
+- **Coverage:** 166 ships have an end line in the unrun file, `next_sourced_quickstatements.txt`. The rest are in the reasons list below.
+- **Yard and district craft:** the YP, ARD and unnumbered tug pages are crawled and added to `data/navsource/us_navy_ships.csv` (426 rows). Earlier, the four tug lists added 564 rows. A tug name is reused across many hulls, so a tug has a line only where its hull number settles it. Those lines ran in batch 93711.
 - **Wikipedia:** all 2,130 articles read; 793 lines written. Six were left out because NavSource gives a different year: [Mission San Gabriel](https://www.wikidata.org/wiki/Q7866632), [Mission Solano](https://www.wikidata.org/wiki/Q7866648), [Mission Soledad](https://www.wikidata.org/wiki/Q7866649), [Mission San Carlos](https://www.wikidata.org/wiki/Q7866628), [Restless](https://www.wikidata.org/wiki/Q7873414) and [Pansy](https://www.wikidata.org/wiki/Q7872642).
-- **Section patrol craft (SP):** 360 lines (180 ships) in `next_sp_quickstatements.txt`. Other name matches that have no settled hull number are not in any file.
+- **Section patrol craft (SP):** 360 lines (180 ships), run in batch 93711. Other name matches that have no settled hull number are not in any file.
 - **DANFS:** 54 lines from volumes 1-8. The ship details from those volumes are in `data/danfs/us_navy_ships.csv`: 5,691 entries, 651 with a Wikidata ID. Only the `hull` and `name` matches are reliable enough to use without checking.
 
 ## NavSource
@@ -416,11 +417,11 @@ Grouped by reason. Each ship is in the first group that fits. Only ships still i
 | Reason | Still in the file, no pending line | Pending in an unrun file |
 |---|---|---|
 | The register says it is gone | 2 | 0 |
-| Belongs to Military Sealift Command | 37 | 91 |
+| Belongs to Military Sealift Command | 37 | 16 |
 | Royal Navy names | 12 | 3 |
-| Built before 1900, with no leaving date on record | 196 | 273 |
-| Built 1900 to 1945, with no leaving date on record | 189 | 671 |
-| Built 1946 to 1991, with no leaving date on record | 8 | 61 |
+| Built before 1900, with no leaving date on record | 196 | 25 |
+| Built 1900 to 1945, with no leaving date on record | 189 | 73 |
+| Built 1946 to 1991, with no leaving date on record | 8 | 37 |
 
 Total still listed: **444**. Not listed: 236 current ships in the register, 37 others from 1992 on, and 413 with no date. One hundred and seventy-eight more ships with pending fixes are listed in their own section at the end. Some of those are probably stale too.
 
@@ -435,7 +436,7 @@ The online Naval Vessel Register lists the same name and hull as stricken or dis
 
 USNS or T- hull. MSC is a separate fleet, so these should not be on the US Navy item.
 
-Pending in: `next_danfs_quickstatements.txt` (4), `next_unmatched_more_quickstatements.txt` (1), `next_wikipedia_quickstatements.txt` (70)
+Pending in: `next_sourced_quickstatements.txt` (16)
 
 - [USNS Asterion](https://www.wikidata.org/wiki/Q7866498): 1944
 - [USNS Balboa](https://www.wikidata.org/wiki/Q124250345): no date
@@ -479,7 +480,7 @@ Pending in: `next_danfs_quickstatements.txt` (4), `next_unmatched_more_quickstat
 
 Many did serve. See the Royal Navy section below for what each article shows.
 
-Pending in: `next_wikipedia_quickstatements.txt` (3)
+No pending lines in an unrun file. The earlier Wikipedia lines for these ships ran in batch 93711.
 
 - [HMS Ambush](https://www.wikidata.org/wiki/Q5631302): Royal Navy name
 - [HMS Atalanta](https://www.wikidata.org/wiki/Q5631443): Royal Navy name
@@ -498,7 +499,7 @@ Pending in: `next_wikipedia_quickstatements.txt` (3)
 
 Not among the register's commissioned ships, and nothing else is known about its leaving. Most of these were gone long ago. The year is the earliest on record.
 
-Pending in: `next_danfs_quickstatements.txt` (9), `next_sp_quickstatements.txt` (1), `next_unmatched_more_quickstatements.txt` (9), `next_wikipedia_quickstatements.txt` (229)
+Pending in: `next_sourced_quickstatements.txt` (25)
 
 - [Turtle](https://www.wikidata.org/wiki/Q758540): 1775
 - [USS Hannah](https://www.wikidata.org/wiki/Q7869995): 1775
@@ -701,7 +702,7 @@ Pending in: `next_danfs_quickstatements.txt` (9), `next_sp_quickstatements.txt` 
 
 Not among the register's commissioned ships, and nothing else is known about its leaving. The year is the earliest on record.
 
-Pending in: `next_danfs_quickstatements.txt` (36), `next_unmatched_more_quickstatements.txt` (76), `next_sp_quickstatements.txt` (175), `next_wikipedia_quickstatements.txt` (311)
+Pending in: `next_sourced_quickstatements.txt` (73)
 
 - [Sue H. Elmore](https://www.wikidata.org/wiki/Q18155543): 1900
 - [USS General W. C. Gorgas](https://www.wikidata.org/wiki/Q786453): 1901
@@ -897,7 +898,7 @@ Pending in: `next_danfs_quickstatements.txt` (36), `next_unmatched_more_quicksta
 
 Weaker: not among the register's commissioned ships, and no leaving date found. The year is the earliest on record.
 
-Pending in: `next_danfs_quickstatements.txt` (1), `next_unmatched_more_quickstatements.txt` (8), `next_wikipedia_quickstatements.txt` (20)
+Pending in: `next_sourced_quickstatements.txt` (37)
 
 - [Sicherungsboot 27m](https://www.wikidata.org/wiki/Q108800475): 1956
 - [Asherah](https://www.wikidata.org/wiki/Q4804864): 1964
