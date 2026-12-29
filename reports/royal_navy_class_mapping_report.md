@@ -3,11 +3,11 @@
 Wikipedia ship classes here are the Wikidata vessel-class items (property P289) on the Royal Navy ship items in the uploaded file, labelled from the uploaded class labels file. A class counts as known only where a user-confirmed Wikidata pair shows which uboat.net class it corresponds to. Everything else is unknown.
 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
-- Known (mapped to one uboat.net class): 54
+- Known (mapped to one uboat.net class): 55
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 614
+- Unknown: 613
 - uboat.net classes in the sourced CSV: 155
-- uboat.net classes with a known Wikidata counterpart: 53
+- uboat.net classes with a known Wikidata counterpart: 54
 
 ## Known Wikidata class to uboat.net class
 
@@ -67,6 +67,7 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | Town-class destroyer | [Q2976015](https://www.wikidata.org/wiki/Q2976015) | Town | 37 |
 | Tribal-class destroyer | [Q1577502](https://www.wikidata.org/wiki/Q1577502) | Tribal | 4 |
 | U-class submarine | [Q2663305](https://www.wikidata.org/wiki/Q2663305) | U | 45 |
+| V and W-class destroyer | [Q2256923](https://www.wikidata.org/wiki/Q2256923) | Admiralty V & W | 47 |
 | V-class submarine | [Q2331600](https://www.wikidata.org/wiki/Q2331600) | V | 7 |
 | York-class heavy cruiser | [Q2990110](https://www.wikidata.org/wiki/Q2990110) | York | 1 |
 
@@ -85,7 +86,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | S-class destroyer | [Q3792326](https://www.wikidata.org/wiki/Q3792326) | 59 |
 | 1706 Establishment | [Q4474805](https://www.wikidata.org/wiki/Q4474805) | 56 |
 | R-class destroyer | [Q3793036](https://www.wikidata.org/wiki/Q3793036) | 53 |
-| V and W-class destroyer | [Q2256923](https://www.wikidata.org/wiki/Q2256923) | 48 |
 | Archer-class gun-brig (1804 batch) | [Q118640101](https://www.wikidata.org/wiki/Q118640101) | 46 |
 | Leda-class fifth-rate frigate | [Q6512523](https://www.wikidata.org/wiki/Q6512523) | 44 |
 | 1745 Establishment Group | [Q4552789](https://www.wikidata.org/wiki/Q4552789) | 42 |
