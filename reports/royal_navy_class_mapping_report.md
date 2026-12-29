@@ -5,7 +5,7 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
 - Known (mapped to one uboat.net class): 53
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 617
+- Unknown: 616
 - uboat.net classes in the sourced CSV: 155
 - uboat.net classes with a known Wikidata counterpart: 52
 
@@ -677,7 +677,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | Penelope-class fifth-rate frigate | [Q130394983](https://www.wikidata.org/wiki/Q130394983) | 1 |
 | King Salvor-class ocean salvage vessel | [Q118640295](https://www.wikidata.org/wiki/Q118640295) | 1 |
 | Castle-class naval trawler | [Q4027435](https://www.wikidata.org/wiki/Q4027435) | 1 |
-| S-class submarine | [Q2975986](https://www.wikidata.org/wiki/Q2975986) | 1 |
 | Victoria-class ironclad battleship | [Q94560](https://www.wikidata.org/wiki/Q94560) | 1 |
 | frigate | [Q161705](https://www.wikidata.org/wiki/Q161705) | 1 |
 | Vengeance class frigate | [Q20642607](https://www.wikidata.org/wiki/Q20642607) | 1 |
@@ -854,7 +853,7 @@ Each uboat.net class in the sourced CSV, with its number of ships. Marked as hav
 
 A class is likely when the uboat.net class name equals the Wikidata class name, and the uboat.net type (from its class page) agrees with the type word in the Wikidata label. Nothing here is linked or confirmed. Each sample pair is one unlinked Wikidata item with the same name as an unlinked uboat.net ship in the matching class. Please confirm one sample per class before any class is used for matching.
 
-Likely pairs: 4. With a sample ship: 0. Without: 4.
+Likely pairs: 3. With a sample ship: 0. Without: 3.
 
 Rows whose sample pair the user has confirmed or rejected have been removed from this list. The 29 rows left have no sample ship yet.
 
@@ -863,7 +862,6 @@ Rows whose sample pair the user has confirmed or rejected have been removed from
 | Admiralty M-class destroyer ([Q359276](https://www.wikidata.org/wiki/Q359276)) | 82 | M | Destroyer | none found | none found | |
 | N-class destroyer ([Q11237019](https://www.wikidata.org/wiki/Q11237019)) | 3 | N | Destroyer | none found | none found | |
 | Bangor-class minesweeper ([Q4855531](https://www.wikidata.org/wiki/Q4855531)) | 1 | Bangor | Minesweeper | none found | none found | |
-| S-class submarine ([Q2975986](https://www.wikidata.org/wiki/Q2975986)) | 1 | S | Submarine | none found | none found | |
 
 
 ## Ruled out: no uboat.net counterpart
@@ -875,6 +873,7 @@ The user has ruled these out because they predate the uboat.net WWII coverage.
 | B-class destroyer ([Q2975762](https://www.wikidata.org/wiki/Q2975762)) | 21 | Predates uboat.net's WWII coverage, so not on uboat.net. Not the same as the WWII B-class destroyer Q795112, which is linked to uboat.net class B. |
 | A-class submarine ([Q2481447](https://www.wikidata.org/wiki/Q2481447)) | 12 | Predates uboat.net's WWII coverage, so not on uboat.net. |
 | V-class submarine ([Q2976020](https://www.wikidata.org/wiki/Q2976020)) | 2 | Too early for uboat.net, so not on uboat.net. Not the same as the V-class submarine Q2331600, which is linked to uboat.net class V. |
+| S-class submarine ([Q2975986](https://www.wikidata.org/wiki/Q2975986)) | 1 | Predates uboat.net's WWII coverage (HMS S1), so not on uboat.net. Not the same as the S-class submarine Q1785843, which is linked to uboat.net class S. |
 
 ## Possible matches (name only, type differs)
 
