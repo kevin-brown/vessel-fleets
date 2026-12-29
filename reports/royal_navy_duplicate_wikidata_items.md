@@ -121,8 +121,8 @@ uboat.net row: [90](https://uboat.net/allies/warships/ship/90.html), class River
 
 | Wikidata item | Wikidata name | Wikidata class | Match | Items sharing this uboat.net row |
 |---|---|---|---|---|
-| [Q130583134](https://www.wikidata.org/wiki/Q130583134) | HMS Rother | River-class frigate | Name and class match | 2 |
-| [Q16222938](https://www.wikidata.org/wiki/Q16222938) | HMS Rother | River-class destroyer | Class matches, type differs | 2 |
+| [Q130583134](https://www.wikidata.org/wiki/Q130583134) | HMS Rother | River-class frigate | Confirmed by user (spot check) | 1 |
+| [Q16222938](https://www.wikidata.org/wiki/Q16222938) | HMS Rother | River-class destroyer | Class matches, type differs | 1 |
 
 ## 11. HMS Sealion (2 items)
 
