@@ -5,6 +5,29 @@
 
 Scope: 211 items with a `USCGC` label and a US Navy (Q11220) operator statement. Batch file: `reports/held_uscgc_quickstatements.txt` (lint clean; 106 items: 106 Navy removals, 61 Coast Guard additions).
 
+## Unsourced Coast Guard statements (16)
+
+These Coast Guard statements in `reports/held_uscgc_quickstatements.txt` have no S854 source. Wikipedia is the only source on them so far. The Coast Guard links below were taken from the Wikipedia revisions the batch cites; none has been opened from here, because uscg.mil refuses automated requests.
+
+| Ship (QID) | Batch dates | Coast Guard history links found |
+|---|---|---|
+| USCGC Sycamore (Q11704551) | 1941-09-09 to 1977-06-30 | none found yet |
+| USCGC Cape Fox (Q11708062) | 1955-08-22 to 1989-06-30 | http://www.uscg.mil/history/webcutters/CapeFox1955.asp |
+| USCGC Harriet Lane (Q18148700) | 1927-00-00 to 1946-04-29 | none found yet |
+| USCGC Acacia (Q7865990) | 1944-09-01 to 2006-06-07 | https://www.history.uscg.mil/Browse-by-Topic/Assets/Article/2132093/acacia-1944-wlb-406/ |
+| USCGC Alert (Q7865997) | 1927-01-27 to 1969-01-10 | none found yet |
+| USCGC Balsam (Q7866004) | 1942-10-14 to 1975-03-06 | none found yet |
+| USCGC Clover (Q7866040) | 1942-11-08 to 1990-06-01 | none found yet |
+| USCGC Dallas (Q7866054) | 1967-10-26 to 2012-03-30 | none found yet |
+| USCGC Dogwood (Q7866063) | 1941-09-17 to 1989-08-11 | none found yet |
+| USCGC Evergreen (Q7866078) | 1943-04-30 to 1990-06-26 | none found yet |
+| USCGC Iroquois (Q7866112) | 1946-02-09 to 1965-01-13 | none found yet |
+| USCGC Kiska (Q7866121) | 1990-00-00 to open | none found yet |
+| USCGC Matagorda (Q7866142) | 1986-04-24 to 2003-01-23 | none found yet |
+| USCGC Mesquite (Q7866147) | 1943-08-27 to 1990-01-31 | none found yet |
+| USCGC Mohawk (Q7866154) | 1935-01-19 to 1946-01-08 | none found yet |
+| USCGC Sundew (Q7866256) | 1944-08-24 to 2004-05-27 | none found yet |
+
 ## Status
 
 HELD. Do not run `reports/held_uscgc_quickstatements.txt` until the cited sources have been checked.
