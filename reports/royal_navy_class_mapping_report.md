@@ -5,7 +5,7 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
 - Known (mapped to one uboat.net class): 65
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 508
+- Unknown: 507
 - uboat.net classes in the sourced CSV: 155
 - uboat.net classes with a known Wikidata counterpart: 71
 
@@ -89,7 +89,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 
 | Wikidata class | Item | Items in upload |
 |---|---|---|
-| Rapana-class merchant aircraft carrier | [Q131427297](https://www.wikidata.org/wiki/Q131427297) | 9 |
 | D-class destroyer | [Q2975830](https://www.wikidata.org/wiki/Q2975830) | 9 |
 | Comus-class corvette | [Q4096954](https://www.wikidata.org/wiki/Q4096954) | 9 |
 | Crown Colony-class light cruiser | [Q1141749](https://www.wikidata.org/wiki/Q1141749) | 9 |
@@ -866,6 +865,7 @@ The user has ruled these out because they predate the uboat.net WWII coverage.
 | Seringapatam-class fifth-rate frigate ([Q7454857](https://www.wikidata.org/wiki/Q7454857)) | 9 | Ruled out by the user. Note: the class dates from the early 1800s. Some item names match CSV ships in other classes (Seahorse in S; Leda in Halcyon; Hotspur in H destroyer). None of the items is linked. |
 | Rothesay-class frigate ([Q1123916](https://www.wikidata.org/wiki/Q1123916)) | 9 | Ruled out by the user. Note: the items carry WWII-era names, and some match CSV ships in other classes (Berwick in Kent; Brighton in Town; Londonderry and Lowestoft in Grimsby; Rhyl in Bangor). Three items are already linked in the CSV (two Bangor, one Town). The overlap was not resolved before ruling out. |
 | Pearl-class cruiser ([Q3210746](https://www.wikidata.org/wiki/Q3210746)) | 9 | Ruled out by the user. Note: some item names match CSV ships in other classes (Pearl in ASW trawler; Phoebe in Dido). None of the items is linked. |
+| Rapana-class merchant aircraft carrier ([Q131427297](https://www.wikidata.org/wiki/Q131427297)) | 9 | Ruled out by the user. Note: no item name matches a CSV ship, and none of the items is linked. |
 
 ## Possible matches (name only, type differs)
 
