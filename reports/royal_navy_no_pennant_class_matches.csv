@@ -696,7 +696,7 @@ No uboat.net name match,Q7872154,USS Nautilus,,,,,,,,0,,
 No uboat.net name match,Q7873923,USS Scorpion,,,,,,,,0,,
 No uboat.net name match,Q11706462,Kronprinzessin Cecilie,,,,,,,,0,,
 No uboat.net name match,Q11707095,HMS Capelin,,,,,,,,0,,
-"Name only, no class label",Q11707493,HMS Dart,,107,Dart,River,Frigate,K 21,,2,2,
+"Name only, no class label",Q11707493,HMS Dart,,107,Dart,River,Frigate,K 21,,2,2,Q85765237
 No uboat.net name match,Q16222764,HMS Malta,,,,,,,,0,,
 No uboat.net name match,Q16222882,HMS Sealark,,,,,,,,0,,
 No uboat.net name match,Q16222883,HMS Spitfire,,,,,,,,0,,
@@ -1221,7 +1221,7 @@ Name and class match,Q19874328,HMS Lowestoft,Grimsby-class sloop-of-war,3895,Low
 No uboat.net name match,Q19899410,HMS Wren,Black Swan-class sloop,,,,,,,0,,
 "Type only (weak, not a match)",Q20010467,HMS Peacock,Black Swan-class sloop,3943,Peacock,Modified Black Swan,Sloop,U 96,,1,2,
 No uboat.net name match,Q20055590,HMS Wolf,,,,,,,,0,,
-Class conflicts,Q20642285,HMS Dart,Dart-class ship-sloop,107,Dart,River,Frigate,K 21,,2,2,
+Class conflicts,Q20642285,HMS Dart,Dart-class ship-sloop,107,Dart,River,Frigate,K 21,,2,2,Q85765237
 No uboat.net name match,Q20642304,HMS Ferret,,,,,,,,0,,
 "Name only, no class label",Q20642324,HMS Hind,,3931,Hind,Modified Black Swan,Sloop,U 39,,1,3,
 "Name only, no class label",Q20642341,HMS Jamaica,,4033,Jamaica,Fiji,Light cruiser,44,,1,2,
@@ -1357,7 +1357,7 @@ Class conflicts,Q5634388,HMS Spartan,Lively-class fifth-rate frigate,4025,Sparta
 Class conflicts,Q5634414,HMS Squirrel,Frigate; frigate,3779,Squirrel,Algerine,Minesweeper,J 301,24 Jul 1945,1,2,
 Class conflicts,Q5634685,HMS Tribune,Galathée-class frigate,3486,Tribune,T,Submarine,N 76,,1,1,
 No uboat.net name match,Q103901870,HMS St Briac,,,,,,,,0,,
-Name and class match,Q85765237,HMS Dart,River-class frigate,107,Dart,River,Frigate,K 21,,2,2,
+Name and class match,Q85765237,HMS Dart,River-class frigate,107,Dart,River,Frigate,K 21,,2,2,Q85765237
 Class conflicts,Q96380100,HMS Amethyst,Minerve-class frigate,6295,Amethyst,No specific class (ASW Trawler),ASW Trawler,T 12,24 Nov 1940,2,1,
 Name and class match,Q96380107,HMS Chelmer,River-class frigate,125,Chelmer,River,Frigate,K 221,,1,2,
 Name and class match,Q96380108,HMS Cuckmere,River-class frigate,110,Cuckmere,River,Frigate,K 299,,1,1,Q96380108
@@ -3412,7 +3412,7 @@ No uboat.net name match,Q131400550,HMS Star,Albatross-class brig-sloop,,,,,,,0,,
 No uboat.net name match,Q131400855,HMS Pantaloon,,,,,,,,0,,
 No uboat.net name match,Q131400897,HMS Snake,,,,,,,,0,,
 No uboat.net name match,Q131400900,HMS Serpent,Snake-class brig-sloop,,,,,,,0,,
-Class conflicts,Q131401048,HMS Dart,Pandora-class brig-sloop,107,Dart,River,Frigate,K 21,,2,2,
+Class conflicts,Q131401048,HMS Dart,Pandora-class brig-sloop,107,Dart,River,Frigate,K 21,,2,2,Q85765237
 No uboat.net name match,Q131401053,HMS Dolphin,Pandora-class brig-sloop,,,,,,,0,,
 No uboat.net name match,Q131401059,HMS Spy,,,,,,,,0,,
 No uboat.net name match,Q131401066,HMS Rapid,Pandora-class brig-sloop,,,,,,,0,,
