@@ -5,7 +5,7 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
 - Known (mapped to one uboat.net class): 57
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 599
+- Unknown: 598
 - uboat.net classes in the sourced CSV: 155
 - uboat.net classes with a known Wikidata counterpart: 56
 
@@ -81,7 +81,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 
 | Wikidata class | Item | Items in upload |
 |---|---|---|
-| Buckley-class destroyer escort | [Q999831](https://www.wikidata.org/wiki/Q999831) | 40 |
 | L-class submarine | [Q2520129](https://www.wikidata.org/wiki/Q2520129) | 34 |
 | H-class submarine | [Q2975881](https://www.wikidata.org/wiki/Q2975881) | 34 |
 | Cormorant-class sloop-of-war | [Q5170990](https://www.wikidata.org/wiki/Q5170990) | 33 |
