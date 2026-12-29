@@ -772,7 +772,7 @@ Confirmed by user (spot check),Q130583122,HMS Ness,River-class frigate,102,Ness,
 Confirmed by user (spot check),Q130583134,HMS Rother,River-class frigate,90,Rother,River,Frigate,K 224,,1,1,Q130583134
 Confirmed by user (spot check),Q130583142,HMS Test,River-class frigate,96,Test,River,Frigate,K 239,,1,0,Q130583142
 Confirmed by user (spot check),Q130583149,HMS Trent,River-class frigate,145,Trent,River,Frigate,K 243,,1,2,Q130583149
-Name and class match,Q130583173,HMS Wear,River-class frigate,97,Wear,River,Frigate,K 230,,1,2,
+Confirmed by user (spot check),Q130583173,HMS Wear,River-class frigate,97,Wear,River,Frigate,K 230,,1,1,Q130583173
 Name and class match,Q130583186,HMS Braid,River-class frigate,150,Braid,River,Frigate,K 263,,1,1,Q130583186
 Name and class match,Q130583192,HMS Dovey,River-class frigate,7893,Dovey,River,Frigate,K 523,,1,1,Q130583192
 Name and class match,Q130583197,HMS Findhorn,River-class frigate,114,Findhorn,River,Frigate,K 301,,1,1,Q130583197
@@ -2254,7 +2254,7 @@ No uboat.net name match,Q16222933,HMS Garry,River-class destroyer,,,,,,,0,,
 "Class matches, type differs",Q16222938,HMS Rother,River-class destroyer,90,Rother,River,Frigate,K 224,,1,1,Q130583134
 "Class matches, type differs",Q16222939,HMS Swale,River-class destroyer,92,Swale,River,Frigate,K 217,,1,1,
 "Name only, no class label",Q16222942,HMS Jed,,101,Jed,River,Frigate,K 235,,1,1,
-"Class matches, type differs",Q16222940,HMS Wear,River-class destroyer,97,Wear,River,Frigate,K 230,,1,2,
+"Class matches, type differs",Q16222940,HMS Wear,River-class destroyer,97,Wear,River,Frigate,K 230,,1,1,Q130583173
 No uboat.net name match,Q16222944,HMS Ure,River-class destroyer,,,,,,,0,,
 No uboat.net name match,Q16222945,HMS Desperate,D-class destroyer,,,,,,,0,,
 No uboat.net name match,Q16222951,HMS Angler,D-class destroyer,,,,,,,0,,

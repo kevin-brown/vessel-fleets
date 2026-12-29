@@ -175,5 +175,5 @@ uboat.net row: [97](https://uboat.net/allies/warships/ship/97.html), class River
 
 | Wikidata item | Wikidata name | Wikidata class | Match | Items sharing this uboat.net row |
 |---|---|---|---|---|
-| [Q130583173](https://www.wikidata.org/wiki/Q130583173) | HMS Wear | River-class frigate | Name and class match | 2 |
-| [Q16222940](https://www.wikidata.org/wiki/Q16222940) | HMS Wear | River-class destroyer | Class matches, type differs | 2 |
+| [Q130583173](https://www.wikidata.org/wiki/Q130583173) | HMS Wear | River-class frigate | Confirmed by user (spot check) | 1 |
+| [Q16222940](https://www.wikidata.org/wiki/Q16222940) | HMS Wear | River-class destroyer | Class matches, type differs | 1 |

@@ -18,20 +18,20 @@ A match needs both: the Wikidata item's class label contains the uboat.net class
 
 | Category | Items | Meaning |
 |---|---|---|
-| Name and class match | 108 | Candidates. Need checking before any pennant is added. |
+| Name and class match | 107 | Candidates. Need checking before any pennant is added. |
 | Pre-1900 class with the same name | 14 | Probably a different ship. CSV only. |
 | Class matches, type differs | 17 | Probably a different ship. CSV only. |
 | Type only (weak) | 71 | Only the generic type word agrees. Not a match. CSV only. |
 | Name only, no class label cached | 481 | Needs a class label before it can be matched. CSV only. |
 | Class conflicts | 668 | Probably a different ship. CSV only. |
-| Confirmed by user (spot check) | 15 | Checked and confirmed. See the Confirmed section. |
+| Confirmed by user (spot check) | 16 | Checked and confirmed. See the Confirmed section. |
 | Rejected by user (spot check) | 3 | Checked and not a match. CSV only. |
 | No uboat.net name match | 3677 | CSV only. |
 | **Total** | **5054** | |
 
 The full list for all 5,054 items is in `reports/royal_navy_no_pennant_class_matches.csv`.
 
-## Confirmed by user (15)
+## Confirmed by user (16)
 
 Confirmed in a spot check. Each Wikidata item and uboat.net ship is recorded in `reports/royal_navy_sourced_pennants.csv`, with status `new_pennant`. Nothing has been written to Wikidata, and no QuickStatements batch has been made.
 
@@ -45,6 +45,7 @@ Confirmed in a spot check. Each Wikidata item and uboat.net ship is recorded in 
 | Q130583134 | HMS Rother | River-class frigate | [90.html](https://uboat.net/allies/warships/ship/90.html) | River | Frigate | K 224 |
 | Q130583142 | HMS Test | River-class frigate | [96.html](https://uboat.net/allies/warships/ship/96.html) | River | Frigate | K 239 |
 | Q130583149 | HMS Trent | River-class frigate | [145.html](https://uboat.net/allies/warships/ship/145.html) | River | Frigate | K 243 |
+| Q130583173 | HMS Wear | River-class frigate | [97.html](https://uboat.net/allies/warships/ship/97.html) | River | Frigate | K 230 |
 | Q130583289 | HMS Tees | River-class frigate | [133.html](https://uboat.net/allies/warships/ship/133.html) | River | Frigate | K 293 |
 | Q19874328 | HMS Lowestoft | Grimsby-class sloop-of-war | [3895.html](https://uboat.net/allies/warships/ship/3895.html) | Grimsby | Sloop | L 59 / U 59 |
 | Q85765237 | HMS Dart | River-class frigate | [107.html](https://uboat.net/allies/warships/ship/107.html) | River | Frigate | K 21 |
@@ -53,7 +54,7 @@ Confirmed in a spot check. Each Wikidata item and uboat.net ship is recorded in 
 | Q1496831 | HMS Deptford | Grimsby-class sloop-of-war | [3897.html](https://uboat.net/allies/warships/ship/3897.html) | Grimsby | Sloop | L 53 / U 53 |
 | Q375629 | HMS Porcupine | O and P-class destroyer | [4496.html](https://uboat.net/allies/warships/ship/4496.html) | P | Destroyer | G 93 |
 
-## Name and class match (108)
+## Name and class match (107)
 
 | Wikidata item | Wikidata name | Wikidata class | uboat.net ship | uboat.net class | uboat.net type | uboat.net pennant | Flags |
 |---|---|---|---|---|---|---|---|
@@ -159,7 +160,6 @@ Confirmed in a spot check. Each Wikidata item and uboat.net ship is recorded in 
 | Q25212081 | HMS Vengeful | V-class submarine | [7757.html](https://uboat.net/allies/warships/ship/7757.html) | V | Submarine | P 86 | already linked to this item in the sourced CSV |
 | Q20870489 | HMS Vigorous | V-class submarine | [3588.html](https://uboat.net/allies/warships/ship/3588.html) | V | Submarine | P 74 | already linked to this item in the sourced CSV |
 | Q85765365 | HMS Vox | V-class submarine | [3599.html](https://uboat.net/allies/warships/ship/3599.html) | V | Submarine | P 73 | already linked to this item in the sourced CSV |
-| Q130583173 | HMS Wear | River-class frigate | [97.html](https://uboat.net/allies/warships/ship/97.html) | River | Frigate | K 230 | uboat row also claimed by 1 other item(s); 2 no-pennant items share this name |
 | Q5634925 | HMS Wellington | Grimsby-class sloop-of-war | [3896.html](https://uboat.net/allies/warships/ship/3896.html) | Grimsby | Sloop | L 65 / U 65 | already linked to this item in the sourced CSV |
 | Q5634943 | HMS Wheatland | Hunt-class destroyer | [4664.html](https://uboat.net/allies/warships/ship/4664.html) | Hunt (Type II) | Escort destroyer | L 122 | already linked to this item in the sourced CSV |
 | Q11861062 | HMS Wilton | Hunt-class destroyer | [4665.html](https://uboat.net/allies/warships/ship/4665.html) | Hunt (Type II) | Escort destroyer | L 128 | already linked to this item in the sourced CSV |
