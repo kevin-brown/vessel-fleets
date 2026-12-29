@@ -9,13 +9,19 @@
 | P587 | MMSI | P729 / P730 | service entry / retirement |
 | P2317 | call sign | P576 | scrapped |
 | P8047 | country of registry (flag) | P532 | port of registry |
-| P137 | operator | P176 / P617 | builder / yard number |
+| P137 | operator | P176 | builder; yard number (P617) is its qualifier |
 | P127 | owner | P1093 / P2043 | gross tonnage / length |
 | P3437 | carries (passengers or cargo) | P2234 | volume as quantity |
 
 Container capacity goes on P3437, never on maximum capacity (P1083). Intermodal container is `Q187956` and the TEU unit is `Q488021`:
 
 `Q1|P3437|Q187956|P2234|10622U488021|S854|"url"|S813|+2026-12-27T00:00:00Z/11`
+
+The yard number (P617) belongs to the builder, so make it a qualifier on manufacturer (P176) rather than a statement of its own:
+
+`Q1|P176|Q705377|P617|"2345"|S854|"url"|S813|+2026-12-27T00:00:00Z/11`
+
+If the item already names that builder, the same line adds the yard number to the existing statement. Leave existing yard number statements in place unless the user asks to move them.
 
 ## Flag countries
 
@@ -34,7 +40,7 @@ Container capacity goes on P3437, never on maximum capacity (P1083). Intermodal 
 | Japan Q17 | South Korea Q884 | Taiwan Q865 | India Q668 |
 | Australia Q408 | Tuvalu Q672 | | |
 
-## What the spider reads
+## What the CSV shows
 
 - **Listed:** some operator statement for the fleet's QIDs is not deprecated and has not ended, the item has no retirement or demolition date, and it passes the class or IMO filter. Owner is ignored.
 - **Flag:** among statements not deprecated or ended, preferred rank first, then the latest start date, then the first listed.
@@ -75,6 +81,7 @@ Fields are separated by `|`.
 | `Q1\|P8047\|Q34\|R0` | Sets rank, written right after the value: `R+` preferred, `R0` normal, `R-` deprecated |
 | `Q1\|Len\|"Name"` | Sets a label (`Lmul` for all languages) |
 | `Q1\|Aen\|"Old name"\|"Older name"` | Adds aliases |
+| `-Q1\|Aen\|"Wrong name"` | Removes an alias; the text must match exactly |
 | `Q1\|Den\|"Swedish ferry"` | Sets a description |
 | `CREATE` then `LAST\|…` | Creates an item and fills it |
 
