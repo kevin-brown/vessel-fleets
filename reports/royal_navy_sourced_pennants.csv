@@ -3077,7 +3077,7 @@ Viscount,Admiralty V & W,Long range escort,D 92,https://uboat.net/allies/warship
 Walker,Admiralty V & W,Long range escort,D 27,https://uboat.net/allies/warships/ship/4266.html,,,https://uboat.net/allies/warships/class/23.html,no,Q1565686,D27; H88,agrees
 Warwick,Admiralty V & W,Long range escort,D 25,https://uboat.net/allies/warships/ship/4267.html,20 Feb 1944,,https://uboat.net/allies/warships/class/23.html,no,,,name_collision (ambiguous: 3 Wikidata items share this name)
 Watchman,Admiralty V & W,Long range escort,D 26,https://uboat.net/allies/warships/ship/4268.html,,,https://uboat.net/allies/warships/class/23.html,no,Q16222875,A31; D26,agrees
-Westcott,Admiralty V & W,Long range escort,D 47 / I 47,https://uboat.net/allies/warships/ship/4269.html,,,https://uboat.net/allies/warships/class/23.html,no,Q5634932,D47,conflict
+Westcott,Admiralty V & W,Long range escort,D 47 / I 47,https://uboat.net/allies/warships/ship/4269.html,,,https://uboat.net/allies/warships/class/23.html,no,Q5634932,D47,agrees
 Winchelsea,Admiralty V & W,Long range escort,D 46,https://uboat.net/allies/warships/ship/4270.html,,,https://uboat.net/allies/warships/class/23.html,no,,,name_collision (ambiguous: 4 Wikidata items share this name)
 Wrestler,Admiralty V & W,Long range escort,D 35,https://uboat.net/allies/warships/ship/4271.html,,,https://uboat.net/allies/warships/class/23.html,no,Q5635024,D35,agrees
 Vivacious,Admiralty V & W,Short range escort,D 36,https://uboat.net/allies/warships/ship/4264.html,,,https://uboat.net/allies/warships/class/23.html,no,Q11713958,D36,agrees
@@ -4348,7 +4348,7 @@ Lulworth,Banff,,Y 60,https://uboat.net/allies/warships/ship/45.html,,,https://ub
 Sennen,Banff,,Y 21,https://uboat.net/allies/warships/ship/46.html,,,https://uboat.net/allies/warships/class/3.html,no,,,not_on_wikidata
 Totland,Banff,,Y 88,https://uboat.net/allies/warships/ship/47.html,,,https://uboat.net/allies/warships/class/3.html,no,,,not_on_wikidata
 Walney,Banff,,Y 04,https://uboat.net/allies/warships/ship/48.html,8 Nov 1942,,https://uboat.net/allies/warships/class/3.html,no,,,not_on_wikidata
-Aberdeen,Grimsby,,L 97 / U 97,https://uboat.net/allies/warships/ship/3904.html,,,https://uboat.net/allies/warships/class/142.html,no,Q305470,U97; L97,conflict
+Aberdeen,Grimsby,,L 97 / U 97,https://uboat.net/allies/warships/ship/3904.html,,,https://uboat.net/allies/warships/class/142.html,no,Q305470,U97; L97,agrees
 Deptford,Grimsby,,L 53 / U 53,https://uboat.net/allies/warships/ship/3897.html,,,https://uboat.net/allies/warships/class/142.html,no,,,name_collision (ambiguous: 3 Wikidata items share this name)
 Fleetwood,Grimsby,,L 47 / U 47,https://uboat.net/allies/warships/ship/3905.html,,,https://uboat.net/allies/warships/class/142.html,no,Q18762798,,new_pennant_unverified_item (no class check: class not on Wikidata)
 Grimsby,Grimsby,,L 16 / U 16,https://uboat.net/allies/warships/ship/3893.html,25 May 1941,,https://uboat.net/allies/warships/class/142.html,no,Q11860979,,new_pennant_unverified_item (no class check: class not on Wikidata)
@@ -4356,9 +4356,9 @@ Leith,Grimsby,,L 36 / U 36,https://uboat.net/allies/warships/ship/3894.html,,,ht
 Londonderry,Grimsby,,L 76 / U 76,https://uboat.net/allies/warships/ship/3898.html,,,https://uboat.net/allies/warships/class/142.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
 Lowestoft,Grimsby,,L 59 / U 59,https://uboat.net/allies/warships/ship/3895.html,,,https://uboat.net/allies/warships/class/142.html,no,,,name_collision (ambiguous: 3 Wikidata items share this name)
 Wellington,Grimsby,,L 65 / U 65,https://uboat.net/allies/warships/ship/3896.html,,,https://uboat.net/allies/warships/class/142.html,no,Q5634925,,new_pennant_unverified_item (no class check: class not on Wikidata)
-Black Swan,Black Swan,,L 57 / U 57,https://uboat.net/allies/warships/ship/3872.html,,,https://uboat.net/allies/warships/class/2.html,no,Q5631581,F57; L57,conflict
+Black Swan,Black Swan,,L 57 / U 57,https://uboat.net/allies/warships/ship/3872.html,,,https://uboat.net/allies/warships/class/2.html,no,Q5631581,F57; L57,agrees
 Erne,Black Swan,,U 03,https://uboat.net/allies/warships/ship/3913.html,,,https://uboat.net/allies/warships/class/2.html,no,,,name_collision (ambiguous: 3 Wikidata items share this name)
-Flamingo,Black Swan,,L 18 / U 18,https://uboat.net/allies/warships/ship/3912.html,,,https://uboat.net/allies/warships/class/2.html,no,Q18786340,L18,conflict
+Flamingo,Black Swan,,L 18 / U 18,https://uboat.net/allies/warships/ship/3912.html,,,https://uboat.net/allies/warships/class/2.html,no,Q18786340,L18,agrees
 Ibis,Black Swan,,U 99,https://uboat.net/allies/warships/ship/3914.html,10 Nov 1942,,https://uboat.net/allies/warships/class/2.html,no,Q5632850,U99,agrees
 Actaeon,Modified Black Swan,,U 07,https://uboat.net/allies/warships/ship/3924.html,,,https://uboat.net/allies/warships/class/324.html,no,,,name_collision (ambiguous: 5 Wikidata items share this name)
 Alacrity,Modified Black Swan,,U 60,https://uboat.net/allies/warships/ship/3925.html,,,https://uboat.net/allies/warships/class/324.html,no,,,name_collision (ambiguous: 7 Wikidata items share this name)
@@ -4396,7 +4396,7 @@ Bittern,Bittern,Lost only (from index),L 07,https://uboat.net/allies/warships/sh
 Penzance,Folkestone,Lost only (from index),L 28,https://uboat.net/allies/warships/ship/3882.html,24 Aug 1940,,https://uboat.net/allies/warships/class/169.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
 Dundee,Falmouth,Lost only (from index),L 84,https://uboat.net/allies/warships/ship/3889.html,15 Sep 1940,,https://uboat.net/allies/warships/class/323.html,no,Q5632230,L84,agrees
 Auckland,Egret,Lost only (from index),L 61 / U 61,https://uboat.net/allies/warships/ship/3910.html,24 Jun 1941,,https://uboat.net/allies/warships/class/167.html,no,Q86685742,,new_pennant_unverified_item (no class check: class not on Wikidata)
-Egret,Egret,Lost only (from index),L 75 / U 75,https://uboat.net/allies/warships/ship/3909.html,27 Aug 1943,,https://uboat.net/allies/warships/class/167.html,no,Q5632273,L75,conflict
+Egret,Egret,Lost only (from index),L 75 / U 75,https://uboat.net/allies/warships/ship/3909.html,27 Aug 1943,,https://uboat.net/allies/warships/class/167.html,no,Q5632273,L75,agrees
 Curlew,Ceres,Lost only (from index),D 42,https://uboat.net/allies/warships/ship/1200.html,26 May 1940,,https://uboat.net/allies/warships/class/406.html,no,,,name_collision (ambiguous: 5 Wikidata items share this name)
 Coventry,Ceres,Lost only (from index),D 43,https://uboat.net/allies/warships/ship/1198.html,14 Sep 1942,,https://uboat.net/allies/warships/class/406.html,no,,,name_collision (ambiguous: 5 Wikidata items share this name)
 Curacoa,Ceres,Lost only (from index),D 41,https://uboat.net/allies/warships/ship/1199.html,2 Oct 1942,,https://uboat.net/allies/warships/class/406.html,no,,,name_collision (ambiguous: 4 Wikidata items share this name)
