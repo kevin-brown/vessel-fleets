@@ -1700,7 +1700,7 @@ No uboat.net name match,Q5634466,HMS Star,C-class destroyer,,,,,,,0,,
 No uboat.net name match,Q5634489,HMS Stour,Stour-class destroyer,,,,,,,0,,
 No uboat.net name match,Q5634500,HMS Success,,,,,,,,0,,
 No uboat.net name match,Q5634557,HMS Syren,B-class destroyer; Myrmidon-class destroyer,,,,,,,0,,
-"Name and class match, but pre-1900 class",Q5634572,HMS Tartar,Tribal-class destroyer,4229,Tartar,Tribal,Destroyer,F 43,,1,4,
+"Name and class match, but pre-1900 class",Q5634572,HMS Tartar,Tribal-class destroyer,4229,Tartar,Tribal,Destroyer,F 43,,1,4,Q1354348
 Class conflicts,Q5634606,HMS Test,Stour-class destroyer,96,Test,River,Frigate,K 239,,1,0,Q130583142
 Class conflicts,Q5634630,HMS Thrasher,B-class destroyer; Quail-class destroyer,3501,Thrasher,T,Submarine,N 37,,1,1,Q104791222
 Class conflicts,Q5634715,HMS Turbulent,S-class destroyer,3505,Turbulent,T,Submarine,N 98,6 Mar 1943,1,1,Q1565597
@@ -1798,7 +1798,7 @@ No uboat.net name match,Q5403353,HMS Centurion,Centurion-class pre-dreadnought b
 "Class matches, type differs",Q5406083,HMS Teviot,River-class destroyer,109,Teviot,River,Frigate,K 222,,1,1,Q96380141
 Class conflicts,Q5474498,HMS Seal,Earnest-class destroyer,3417,Seal,Porpoise,Submarine,37 M,,1,0,
 "Class matches, type differs",Q5483558,HMS Ettrick,River-class destroyer,121,Ettrick,River,Frigate,K 254,,1,1,
-"Name and class match, but pre-1900 class",Q5483719,HMS Nubian,Tribal-class destroyer; Tribal-class destroyer (1905),4427,Nubian,Tribal,Destroyer,F 36,,1,1,
+"Name and class match, but pre-1900 class",Q5483719,HMS Nubian,Tribal-class destroyer; Tribal-class destroyer (1905),4427,Nubian,Tribal,Destroyer,F 36,,1,1,Q1126666
 No uboat.net name match,Q5486966,HMS Ambuscade,Acasta-class destroyer,,,,,,,0,,
 No uboat.net name match,Q5630759,HMCS Champlain,S-class destroyer,,,,,,,0,,
 No uboat.net name match,Q5631194,HMS Acheron,Acheron-class destroyer,,,,,,,0,,
@@ -4217,7 +4217,7 @@ No uboat.net name match,Q2161390,HMS Roebuck,,,,,,,,0,,
 No uboat.net name match,Q2866195,HMS Arethusa,,,,,,,,0,,
 No uboat.net name match,Q2892845,HMS Acasta,,,,,,,,0,,
 No uboat.net name match,Q2899449,HMS Belvidera,Apollo-class fifth-rate frigate,,,,,,,0,,
-"Name only, no class label",Q3004117,HMS Tartar,,4229,Tartar,Tribal,Destroyer,F 43,,1,4,
+"Name only, no class label",Q3004117,HMS Tartar,,4229,Tartar,Tribal,Destroyer,F 43,,1,4,Q1354348
 No uboat.net name match,Q3006680,HMS Shannon,Leda-class fifth-rate frigate,,,,,,,0,,
 No uboat.net name match,Q3124940,HMS Aeolus,Amphion-class frigate,,,,,,,0,,
 "Name only, no class label",Q3124949,HMS Amphion,,3622,Amphion,A,Submarine,P 439,,1,4,Q5631313
@@ -4244,7 +4244,7 @@ No uboat.net name match,Q5502133,French frigate Aigle,,,,,,,,0,,
 No uboat.net name match,Q6578188,Tsukuba,,,,,,,,0,,
 No uboat.net name match,Q112150936,Infante Don Henrique,,,,,,,,0,,
 No uboat.net name match,Q113372289,HMS Lowestoffe,1719 Establishment Group,,,,,,,0,,
-Class conflicts,Q113396333,HMS Tartar,1733 Establishment Group,4229,Tartar,Tribal,Destroyer,F 43,,1,4,
+Class conflicts,Q113396333,HMS Tartar,1733 Establishment Group,4229,Tartar,Tribal,Destroyer,F 43,,1,4,Q1354348
 No uboat.net name match,Q113484913,HMS Bideford,,,,,,,,0,,
 No uboat.net name match,Q122146635,HMS Diamond,Diamond-class sixth-rate frigate,,,,,,,0,,
 No uboat.net name match,Q122151260,HMS Seaford,Seaford-class sixth-rate frigate,,,,,,,0,,
@@ -4303,7 +4303,7 @@ No uboat.net name match,Q4040095,HMS Fox,Enterprise-class sixth-rate frigate,,,,
 Class conflicts,Q4040211,HMS Resource,Enterprise-class sixth-rate frigate,7289,Resource,No specific class (Repair Ship),Repair Ship,F 79,,1,0,
 No uboat.net name match,Q4040251,HMS Surprize,1741 Establishment Group,,,,,,,0,,
 No uboat.net name match,Q4040252,HMS Surprise,Enterprise-class frigate; Enterprise-class sixth-rate frigate,,,,,,,0,,
-"Name only, no class label",Q4040256,HMS Tartar,,4229,Tartar,Tribal,Destroyer,F 43,,1,4,
+"Name only, no class label",Q4040256,HMS Tartar,,4229,Tartar,Tribal,Destroyer,F 43,,1,4,Q1354348
 Class conflicts,Q5631196,HMS Actaeon,Coventry-class sixth-rate frigate,3924,Actaeon,Modified Black Swan,Sloop,U 07,,1,3,
 "Name only, no class label",Q5631197,HMS Actaeon,,3924,Actaeon,Modified Black Swan,Sloop,U 07,,1,3,
 No uboat.net name match,Q5631259,HMS Albemarle,,,,,,,,0,,
@@ -4378,7 +4378,7 @@ No uboat.net name match,Q9001758,HMS Serpent,,,,,,,,0,,
 No uboat.net name match,Q9001759,HMY Victoria and Albert II,,,,,,,,0,,
 "Name only, no class label",Q11713006,HMS Royal Sovereign,,5402,Royal Sovereign,Royal Sovereign,Battleship,,,1,3,
 Class conflicts,Q129992525,HMS Scout,Scout-class torpedo cruiser,4238,Scout,Admiralty S,Destroyer,H 51,,1,3,
-Class conflicts,Q130377148,HMS Tartar,Archer-class torpedo cruiser,4229,Tartar,Tribal,Destroyer,F 43,,1,4,
+Class conflicts,Q130377148,HMS Tartar,Archer-class torpedo cruiser,4229,Tartar,Tribal,Destroyer,F 43,,1,4,Q1354348
 No uboat.net name match,Q130611783,HMS Brisk,Archer-class torpedo cruiser,,,,,,,0,,
 No uboat.net name match,Q130611787,HMS Cossack,Archer-class torpedo cruiser,,,,,,,0,,
 No uboat.net name match,Q130614371,HMS Fearless,Scout-class torpedo cruiser,,,,,,,0,,
@@ -4724,7 +4724,7 @@ Class conflicts,Q130388206,HMS Theban,Apollo-class fifth-rate frigate; Apollo-cl
 Class conflicts,Q130388205,HMS Leda,Apollo-class fifth-rate frigate; Apollo-class frigate,3678,Leda,Halcyon,Minesweeper,J 93,20 Sep 1942,1,2,
 Class conflicts,Q130388217,HMS Maidstone,Apollo-class frigate,7275,Maidstone,Maidstone,Destroyer Depot Ship,F 44,,1,4,
 Class conflicts,Q130388221,HMS Magicienne,Apollo-class fifth-rate frigate,3828,Magicienne,Algerine,Minesweeper,J 436,,1,0,
-Class conflicts,Q130388229,HMS Tartar,Apollo-class fifth-rate frigate; Apollo-class frigate,4229,Tartar,Tribal,Destroyer,F 43,,1,4,
+Class conflicts,Q130388229,HMS Tartar,Apollo-class fifth-rate frigate; Apollo-class frigate,4229,Tartar,Tribal,Destroyer,F 43,,1,4,Q1354348
 No uboat.net name match,Q130388234,HMS Brilliant,Apollo-class fifth-rate frigate; Apollo-class frigate,,,,,,,0,,
 No uboat.net name match,Q130485017,HMS Regulus,Roebuck-class fifth-rate frigate,,,,,,,0,,
 No uboat.net name match,Q130598390,HMS Diamond,,,,,,,,0,,
@@ -4898,7 +4898,7 @@ No uboat.net name match,Q85765324,HMS Racoon,Pearl-class corvette,,,,,,,0,,
 No uboat.net name match,Q85765334,HMS Satellite,Pearl-class corvette,,,,,,,0,,
 Class conflicts,Q85765337,HMS Scout,Pearl-class corvette,4238,Scout,Admiralty S,Destroyer,H 51,,1,3,
 Class conflicts,Q85765340,HMS Scylla,Pearl-class corvette,4019,Scylla,Dido,Light cruiser,98,,1,1,
-"Name only, no class label",Q86754998,HMS Tartar,,4229,Tartar,Tribal,Destroyer,F 43,,1,4,
+"Name only, no class label",Q86754998,HMS Tartar,,4229,Tartar,Tribal,Destroyer,F 43,,1,4,Q1354348
 Confirmed by user (spot check),Q104789884,HMS Maiden Castle,Castle-class corvette,7914,Maiden Castle,Castle,Corvette,K 443,,1,0,Q104789884
 Linked by class mapping,Q104790999,HMS Morpeth Castle,Castle-class corvette,62,Morpeth Castle,Castle,Corvette,K 693,,1,0,Q104790999
 Linked by class mapping,Q104791002,HMS Tintagel Castle,Castle-class corvette,66,Tintagel Castle,Castle,Corvette,K 399,,1,0,Q104791002

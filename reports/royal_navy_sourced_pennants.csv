@@ -3010,20 +3010,20 @@ St. Kitts,Battle,,R 18,https://uboat.net/allies/warships/ship/4581.html,,,https:
 Trafalgar,Battle,,R 77,https://uboat.net/allies/warships/ship/4585.html,,,https://uboat.net/allies/warships/class/40.html,no,,,name_collision (ambiguous: 5 Wikidata items share this name)
 Vigo,Battle,,R 31,https://uboat.net/allies/warships/ship/4586.html,,Wikidata item Q279291 confirmed by user (Battle-class destroyer),https://uboat.net/allies/warships/class/40.html,no,Q279291,,new_pennant
 Afridi,Tribal,,F 07,https://uboat.net/allies/warships/ship/4422.html,2 May 1940,,https://uboat.net/allies/warships/class/1.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
-Ashanti,Tribal,,F 51,https://uboat.net/allies/warships/ship/4230.html,,,https://uboat.net/allies/warships/class/1.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
+Ashanti,Tribal,,F 51,https://uboat.net/allies/warships/ship/4230.html,,"Wikidata item Q763285 linked by class Q1577502 (confirmed sample Q1126666 for Tribal-class destroyer) and name, approved by user",https://uboat.net/allies/warships/class/1.html,no,Q763285,,new_pennant_class_mapped
 Bedouin,Tribal,,F 67,https://uboat.net/allies/warships/ship/4196.html,15 Jun 1942,,https://uboat.net/allies/warships/class/1.html,no,Q1548472,F67,agrees
 Cossack (i),Tribal,,F 03,https://uboat.net/allies/warships/ship/4423.html,24 Oct 1941,,https://uboat.net/allies/warships/class/1.html,no,,,name_collision (ambiguous: 6 Wikidata items share this name)
-Eskimo,Tribal,,F 75,https://uboat.net/allies/warships/ship/4430.html,,,https://uboat.net/allies/warships/class/1.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
+Eskimo,Tribal,,F 75,https://uboat.net/allies/warships/ship/4430.html,,"Wikidata item Q947296 linked by class Q1577502 (confirmed sample Q1126666 for Tribal-class destroyer) and name, approved by user",https://uboat.net/allies/warships/class/1.html,no,Q947296,,new_pennant_class_mapped
 Gurkha (i),Tribal,,F 20,https://uboat.net/allies/warships/ship/4424.html,9 Apr 1940,,https://uboat.net/allies/warships/class/1.html,no,,,name_collision (ambiguous: 3 Wikidata items share this name)
 Maori,Tribal,,F 24,https://uboat.net/allies/warships/ship/4425.html,12 Feb 1942,Wikidata item Q20916103 rejected by user: not the same ship,https://uboat.net/allies/warships/class/1.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
 Mashona,Tribal,,F 59,https://uboat.net/allies/warships/ship/4431.html,28 May 1941,,https://uboat.net/allies/warships/class/1.html,no,Q954416,F59,agrees
 Matabele,Tribal,,F 26,https://uboat.net/allies/warships/ship/4432.html,17 Jan 1942,,https://uboat.net/allies/warships/class/1.html,no,Q1565067,F26,agrees
 Mohawk,Tribal,,F 31,https://uboat.net/allies/warships/ship/4426.html,16 Apr 1941,,https://uboat.net/allies/warships/class/1.html,no,,,name_collision (ambiguous: 5 Wikidata items share this name)
-Nubian,Tribal,,F 36,https://uboat.net/allies/warships/ship/4427.html,,,https://uboat.net/allies/warships/class/1.html,no,,,name_collision (ambiguous: 3 Wikidata items share this name)
+Nubian,Tribal,,F 36,https://uboat.net/allies/warships/ship/4427.html,,Wikidata item Q1126666 confirmed by user (Tribal-class destroyer),https://uboat.net/allies/warships/class/1.html,no,Q1126666,,new_pennant
 Punjabi,Tribal,,F 21,https://uboat.net/allies/warships/ship/4433.html,1 May 1942,,https://uboat.net/allies/warships/class/1.html,no,Q4346333,F21,agrees
 Sikh,Tribal,,F 82,https://uboat.net/allies/warships/ship/4434.html,14 Sep 1942,,https://uboat.net/allies/warships/class/1.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
 Somali,Tribal,,F 33,https://uboat.net/allies/warships/ship/4435.html,20 Sep 1942,,https://uboat.net/allies/warships/class/1.html,no,Q954470,F33; G33,agrees
-Tartar,Tribal,,F 43,https://uboat.net/allies/warships/ship/4229.html,,,https://uboat.net/allies/warships/class/1.html,no,,,name_collision (ambiguous: 9 Wikidata items share this name)
+Tartar,Tribal,,F 43,https://uboat.net/allies/warships/ship/4229.html,,"Wikidata item Q1354348 linked by class Q1577502 (confirmed sample Q1126666 for Tribal-class destroyer) and name, approved by user",https://uboat.net/allies/warships/class/1.html,no,Q1354348,,new_pennant_class_mapped
 Zulu,Tribal,,F 18,https://uboat.net/allies/warships/ship/4428.html,14 Sep 1942,,https://uboat.net/allies/warships/class/1.html,no,,,name_collision (ambiguous: 3 Wikidata items share this name)
 Campbell,Admiralty Leader,,D 60,https://uboat.net/allies/warships/ship/4282.html,,,https://uboat.net/allies/warships/class/197.html,no,Q11860941,D60,agrees
 Douglas,Admiralty Leader,,D 90,https://uboat.net/allies/warships/ship/4284.html,,,https://uboat.net/allies/warships/class/197.html,no,Q11860965,,new_pennant_unverified_item (no class check: class not on Wikidata)
