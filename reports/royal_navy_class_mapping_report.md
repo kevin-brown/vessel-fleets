@@ -3,11 +3,11 @@
 Wikipedia ship classes here are the Wikidata vessel-class items (property P289) on the Royal Navy ship items in the uploaded file, labelled from the uploaded class labels file. A class counts as known only where a user-confirmed Wikidata pair shows which uboat.net class it corresponds to. Everything else is unknown.
 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
-- Known (mapped to one uboat.net class): 49
+- Known (mapped to one uboat.net class): 50
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 621
+- Unknown: 620
 - uboat.net classes in the sourced CSV: 155
-- uboat.net classes with a known Wikidata counterpart: 48
+- uboat.net classes with a known Wikidata counterpart: 49
 
 ## Known Wikidata class to uboat.net class
 
@@ -15,6 +15,7 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 
 | Wikidata class | Item | uboat.net class | Items in upload |
 |---|---|---|---|
+| Algerine-class minesweeper | [Q2975739](https://www.wikidata.org/wiki/Q2975739) | Algerine | 1 |
 | Arethusa-class light cruiser | [Q1564323](https://www.wikidata.org/wiki/Q1564323) | Arethusa | 7 |
 | Arethusa-class light cruiser | [Q498823](https://www.wikidata.org/wiki/Q498823) | Arethusa | 2 |
 | Attacker-class escort carrier | [Q2975763](https://www.wikidata.org/wiki/Q2975763) | Attacker | 10 |
@@ -634,7 +635,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | LCT Mark 3 | [Q21029663](https://www.wikidata.org/wiki/Q21029663) | 1 |
 | Stickleback-class submarine | [Q2975993](https://www.wikidata.org/wiki/Q2975993) | 1 |
 | Type VII C/41 submarine | [Q16334439](https://www.wikidata.org/wiki/Q16334439) | 1 |
-| Algerine-class minesweeper | [Q2975739](https://www.wikidata.org/wiki/Q2975739) | 1 |
 | Norfolk-class heavy cruiser | [Q1687468](https://www.wikidata.org/wiki/Q1687468) | 1 |
 | Type XVII submarine | [Q2558183](https://www.wikidata.org/wiki/Q2558183) | 1 |
 | Majestic-class aircraft carrier | [Q2539830](https://www.wikidata.org/wiki/Q2539830) | 1 |
@@ -854,7 +854,7 @@ Each uboat.net class in the sourced CSV, with its number of ships. Marked as hav
 
 A class is likely when the uboat.net class name equals the Wikidata class name, and the uboat.net type (from its class page) agrees with the type word in the Wikidata label. Nothing here is linked or confirmed. Each sample pair is one unlinked Wikidata item with the same name as an unlinked uboat.net ship in the matching class. Please confirm one sample per class before any class is used for matching.
 
-Likely pairs: 8. With a sample ship: 0. Without: 8.
+Likely pairs: 7. With a sample ship: 0. Without: 7.
 
 Rows whose sample pair the user has confirmed or rejected have been removed from this list. The 29 rows left have no sample ship yet.
 
@@ -864,7 +864,6 @@ Rows whose sample pair the user has confirmed or rejected have been removed from
 | N-class destroyer ([Q11237019](https://www.wikidata.org/wiki/Q11237019)) | 3 | N | Destroyer | none found | none found | |
 | Bangor-class minesweeper ([Q4855531](https://www.wikidata.org/wiki/Q4855531)) | 1 | Bangor | Minesweeper | none found | none found | |
 | Dance-class naval trawler ([Q11702641](https://www.wikidata.org/wiki/Q11702641)) | 1 | Dance | ASW Trawler | none found | none found | |
-| Algerine-class minesweeper ([Q2975739](https://www.wikidata.org/wiki/Q2975739)) | 1 | Algerine | Minesweeper | none found | none found | |
 | Military-class trawler ([Q11713782](https://www.wikidata.org/wiki/Q11713782)) | 1 | Military | ASW Trawler | none found | none found | |
 | Ceres-class light cruiser ([Q12060431](https://www.wikidata.org/wiki/Q12060431)) | 1 | Ceres | Light cruiser | none found | none found | |
 | S-class submarine ([Q2975986](https://www.wikidata.org/wiki/Q2975986)) | 1 | S | Submarine | none found | none found | |
