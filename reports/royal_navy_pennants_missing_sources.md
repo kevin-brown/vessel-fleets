@@ -2,17 +2,21 @@
 
 Source files: `reports/royal_navy_pennant_numbers.csv` (rows with `needs_source = yes`) compared with `reports/royal_navy_sourced_pennants.csv` (uboat.net sourced list). Comparison rules: a pennant counts as matched when one of its values, after splitting on `;` or `/`, equals a uboat.net pennant. Ships are matched by Wikidata item, then by normalised name, then by pennant alone.
 
-Scope: ships where uboat.net agrees with the Wikidata pennant are left out, so this report lists 561 pennants that still need a source. The 49 already marked sourced and the 5,054 ships with no pennant on Wikidata are also not included.
+Scope: ships where uboat.net agrees with the Wikidata pennant are left out, so this report lists 538 pennants that still need a source. The 49 already marked sourced and the 5,054 ships with no pennant on Wikidata are also not included.
+
+Update: after the uboat.net search pages for HMS M, HMS L and HMS I were added to the sourced CSV, 35 pennants left section D (now agree with uboat.net, or match only on pennant) and 12 pennants were added to section C, including HMS Grafton (F51) and HMS Fury (H76). The rest of the report is unchanged.
 
 ## Summary
 
 | Category | Ships | What is needed |
 |---|---|---|
-| C. uboat.net pennant differs | 128 | Decide which pennant is right before adding any reference. |
-| D. Ship not in the sourced CSV | 428 | No uboat.net source yet. Needs another source or a new uboat.net page. |
+| C. uboat.net pennant differs | 140 | Decide which pennant is right before adding any reference. |
+| D. Ship not in the sourced CSV | 393 | No uboat.net source yet. Needs another source or a new uboat.net page. |
 | E. Sourced row with no uboat.net pennant | 5 | Needs a source other than uboat.net. |
 
-## C. uboat.net pennant differs (128)
+## C. uboat.net pennant differs (140)
+
+Name matching ignores the navy prefix, so a row can pair two different ships with the same name. Check each one before use. For example, HMS Fury H76 is matched to USS Fury (PG-69), and HMS Leander F109 to the cruiser HMS Leander (75).
 
 | Ship | Wikidata item | Pennant on Wikidata | uboat.net pennant | uboat.net page | Class | Match basis |
 |---|---|---|---|---|---|---|
@@ -28,8 +32,8 @@ Scope: ships where uboat.net agrees with the Wikidata pennant are left out, so t
 | HMS Affleck | Q5631224 | DE 71; K462 | K 362 | [5885.html](https://uboat.net/allies/warships/ship/5885.html) | Captain | item or name |
 | HMS Alacrity | Q4352868 | F174 | U 60 | [3925.html](https://uboat.net/allies/warships/ship/3925.html) | Modified Black Swan | item or name |
 | HMS Amethyst | Q2702749 | F116 | T 12 | [6295.html](https://uboat.net/allies/warships/ship/6295.html) | No specific class (ASW Trawler) | item or name |
-| HMS Ardent | Q464078 | F184 | P 437 | [3632.html](https://uboat.net/allies/warships/ship/3632.html) | A | item or name |
 | HMS Ardent | Q1285139 | H41 | P 437 | [3632.html](https://uboat.net/allies/warships/ship/3632.html) | A | item or name |
+| HMS Ardent | Q464078 | F184 | P 437 | [3632.html](https://uboat.net/allies/warships/ship/3632.html) | A | item or name |
 | HMS Argonaut | Q1564327 | F56 | 61 | [4020.html](https://uboat.net/allies/warships/ship/4020.html) | Dido | item or name |
 | HMS Armada | Q5413663 | D14 | R 14 | [4571.html](https://uboat.net/allies/warships/ship/4571.html) | Battle | item or name |
 | HMS Ashanti | Q5631427 | F117 | F 51 | [4230.html](https://uboat.net/allies/warships/ship/4230.html) | Tribal | item or name |
@@ -54,28 +58,37 @@ Scope: ships where uboat.net agrees with the Wikidata pennant are left out, so t
 | HMS Coventry | Q2143484 | D118 | D 43 | [1198.html](https://uboat.net/allies/warships/ship/1198.html) | Ceres | item or name |
 | HMS Cygnet | Q1564180 | H83 | U 38 | [3929.html](https://uboat.net/allies/warships/ship/3929.html) | Modified Black Swan | item or name |
 | HMS Dido | Q5632149 | F104 | 37 | [4010.html](https://uboat.net/allies/warships/ship/4010.html) | Dido | item or name |
+| HMS Eagle | Q210651 | R05 | 94 | [3255.html](https://uboat.net/allies/warships/ship/3255.html) | Eagle | item or name |
 | HMS Eastbourne | Q5632249 | F73 | J 127 | [3183.html](https://uboat.net/allies/warships/ship/3183.html) | Bangor | item or name |
 | HMS Edinburgh | Q119617 | D97 | 16 | [1237.html](https://uboat.net/allies/warships/ship/1237.html) | Belfast | item or name |
 | HMS Eskimo | Q5632320 | F119 | F 75 | [4430.html](https://uboat.net/allies/warships/ship/4430.html) | Tribal | item or name |
 | HMS Euryalus | Q5632347 | F15 | 42 | [4011.html](https://uboat.net/allies/warships/ship/4011.html) | Dido | item or name |
 | HMS Finisterre | Q5491631 | D55 | R 55 | [4575.html](https://uboat.net/allies/warships/ship/4575.html) | Battle | item or name |
+| HMS Fury | Q1564726 | H76 | PG-69 | [5519.html](https://uboat.net/allies/warships/ship/5519.html) | Flower | item or name |
 | HMS Gabbard | Q5632527 | D47 | R 47 | [4576.html](https://uboat.net/allies/warships/ship/4576.html) | Battle | item or name |
 | HMS Galatea | Q5632541 | F18 | 71 | [4006.html](https://uboat.net/allies/warships/ship/4006.html) | Arethusa | item or name |
 | HMS Gladiolus | Q65233672 | T50; T38 | K 34 | [4761.html](https://uboat.net/allies/warships/ship/4761.html) | Flower | item or name |
 | HMS Gloucester | Q930140 | D96 | 62 | [1233.html](https://uboat.net/allies/warships/ship/1233.html) | Gloucester | item or name |
+| HMS Grafton | Q5632605 | F51 | H 89 | [4395.html](https://uboat.net/allies/warships/ship/4395.html) | G | item or name |
 | HMS Gravelines | Q5632620 | D24 | R 24 | [4577.html](https://uboat.net/allies/warships/ship/4577.html) | Battle | item or name |
-| HMS Gurkha | Q5632656 | F122 | F 20 | [4424.html](https://uboat.net/allies/warships/ship/4424.html) | Tribal | item or name |
 | HMS Gurkha | Q13581185 | G63 | F 20 | [4424.html](https://uboat.net/allies/warships/ship/4424.html) | Tribal | item or name |
+| HMS Gurkha | Q5632656 | F122 | F 20 | [4424.html](https://uboat.net/allies/warships/ship/4424.html) | Tribal | item or name |
 | HMS Hampshire | Q5632685 | D06 | FY 173 | [6350.html](https://uboat.net/allies/warships/ship/6350.html) | No specific class (ASW Trawler) | item or name |
 | HMS Hecla | Q5632748 | A133 | F 175 | [7299.html](https://uboat.net/allies/warships/ship/7299.html) | Assistance | item or name |
 | HMS Hermione | Q5632763 | F58 | 74 | [4016.html](https://uboat.net/allies/warships/ship/4016.html) | Dido | item or name |
 | HMS Hogue | Q5632803 | D74 | R 74 | [4578.html](https://uboat.net/allies/warships/ship/4578.html) | Battle | item or name |
 | HMS Hunter | Q1564846 | H35 | D 80 | [3267.html](https://uboat.net/allies/warships/ship/3267.html) | Attacker | item or name |
 | HMS Hydra | Q4262090 | 932; A144 | J 275 | [3790.html](https://uboat.net/allies/warships/ship/3790.html) | Algerine | item or name |
+| HMS Illustrious | Q1141754 | R06 | 87 | [3258.html](https://uboat.net/allies/warships/ship/3258.html) | Illustrious | item or name |
 | HMS Inglis | Q5632881 | K566 | K 570 | [5478.html](https://uboat.net/allies/warships/ship/5478.html) | Captain | item or name |
 | HMS Jonquil | Q65233678 | M-46; T-20; T-48 | K 68 | [4778.html](https://uboat.net/allies/warships/ship/4778.html) | Flower | item or name |
 | HMS Lapwing | Q84957577 | U82 | U 62 | [3933.html](https://uboat.net/allies/warships/ship/3933.html) | Modified Black Swan | item or name |
+| HMS Leander | Q5633086 | F109 | 75 | [7946.html](https://uboat.net/allies/warships/ship/7946.html) | Leander | item or name |
+| HMS Lightning | Q5633129 | W1 | G 55 | [4466.html](https://uboat.net/allies/warships/ship/4466.html) | L | item or name |
 | HMS Lincoln | Q5633135 | F99 | G 42 | [5894.html](https://uboat.net/allies/warships/ship/5894.html) | Town | item or name |
+| HMS London | Q1637905 | F222; F95 | 69 | [1178.html](https://uboat.net/allies/warships/ship/1178.html) | London | item or name |
+| HMS London | Q2553660 | C69 | 69 | [1178.html](https://uboat.net/allies/warships/ship/1178.html) | London | item or name |
+| HMS London | Q5633185 | D16 | 69 | [1178.html](https://uboat.net/allies/warships/ship/1178.html) | London | item or name |
 | HMS Londonderry | Q5633184 | F108 | L 76 / U 76 | [3898.html](https://uboat.net/allies/warships/ship/3898.html) | Grimsby | item or name |
 | HMS Lowestoft | Q5633199 | F103; S48 | L 59 / U 59 | [3895.html](https://uboat.net/allies/warships/ship/3895.html) | Grimsby | item or name |
 | HMS Malcolm | Q5633272 | F88 | D 19 | [4285.html](https://uboat.net/allies/warships/ship/4285.html) | Admiralty Leader | item or name |
@@ -94,6 +107,7 @@ Scope: ships where uboat.net agrees with the Wikidata pennant are left out, so t
 | HMS Orpheus | Q5633624 | S11 | FY 1780 | [7093.html](https://uboat.net/allies/warships/ship/7093.html) | No specific class (MS Trawler) | item or name |
 | HMS Penelope | Q1565178 | F127 | 97 | [4007.html](https://uboat.net/allies/warships/ship/4007.html) | Arethusa | item or name |
 | HMS Phoebe | Q5633770 | F42 | 43 | [4013.html](https://uboat.net/allies/warships/ship/4013.html) | Dido | item or name |
+| HMS Pioneer | Q2629087 | R76 | D 76 | [3240.html](https://uboat.net/allies/warships/ship/3240.html) | Colossus | item or name |
 | HMS Regulus | Q5634014 | N88 | J 327 | [3826.html](https://uboat.net/allies/warships/ship/3826.html) | Algerine | item or name |
 | HMS Rhyl | Q5634047 | F129 | J 36 | [3188.html](https://uboat.net/allies/warships/ship/3188.html) | Bangor | item or name |
 | HMS Rifleman | Q5634057 | H82 | J 299 | [3775.html](https://uboat.net/allies/warships/ship/3775.html) | Algerine | item or name |
@@ -107,8 +121,8 @@ Scope: ships where uboat.net agrees with the Wikidata pennant are left out, so t
 | HMS Sirius | Q5394427 | F40 | 82 | [4014.html](https://uboat.net/allies/warships/ship/4014.html) | Dido | item or name |
 | HMS Sluys | Q5634356 | D60 | R 60 | [4583.html](https://uboat.net/allies/warships/ship/4583.html) | Battle | item or name |
 | HMS Solebay | Q5634372 | D70 | R 70 | [4584.html](https://uboat.net/allies/warships/ship/4584.html) | Battle | item or name |
-| HMS Southampton | Q659894 | C83 | 83 | [1235.html](https://uboat.net/allies/warships/ship/1235.html) | Southampton | item or name |
 | HMS Southampton | Q1565383 | D90 | 83 | [1235.html](https://uboat.net/allies/warships/ship/1235.html) | Southampton | item or name |
+| HMS Southampton | Q659894 | C83 | 83 | [1235.html](https://uboat.net/allies/warships/ship/1235.html) | Southampton | item or name |
 | HMS Spartan | Q4352269 | S105 | 95 | [4025.html](https://uboat.net/allies/warships/ship/4025.html) | Bellona | item or name |
 | HMS Splendid | Q4352296 | S106 | P 228 | [3446.html](https://uboat.net/allies/warships/ship/3446.html) | S | item or name |
 | HMS St. James | Q5634422 | D65 | R 65 | [4580.html](https://uboat.net/allies/warships/ship/4580.html) | Battle | item or name |
@@ -133,8 +147,10 @@ Scope: ships where uboat.net agrees with the Wikidata pennant are left out, so t
 | HMS Upholder | Q1748965 | P37 | N 99 | [3535.html](https://uboat.net/allies/warships/ship/3535.html) | U | item or name |
 | HMS Urchin | Q5634781 | R99; D28 | N 97 | [3537.html](https://uboat.net/allies/warships/ship/3537.html) | U | item or name |
 | HMS Vehement | Q5493041 | H2 | P 25 | [3583.html](https://uboat.net/allies/warships/ship/3583.html) | V | item or name |
+| HMS Venerable | Q13415967 | R63 | 04 | [3244.html](https://uboat.net/allies/warships/ship/3244.html) | Colossus | item or name |
 | HMS Venetia | Q16222774 | W1 | D 53 | [4247.html](https://uboat.net/allies/warships/ship/4247.html) | Admiralty V & W | item or name |
 | HMS Veronica | Q5634829 | T67 | K 37 | [4812.html](https://uboat.net/allies/warships/ship/4812.html) | Flower | item or name |
+| HMS Victorious | Q1565666 | R38 | 38 | [3259.html](https://uboat.net/allies/warships/ship/3259.html) | Illustrious | item or name |
 | HMS Vigo | Q279291 | D31 | R 31 | [4586.html](https://uboat.net/allies/warships/ship/4586.html) | Battle | item or name |
 | HMS Wakeful | Q5634896 | M01; R00 | H 88 | [4249.html](https://uboat.net/allies/warships/ship/4249.html) | Admiralty V & W | item or name |
 | HMS Wessex | Q371534 | R78 | D 43 | [4251.html](https://uboat.net/allies/warships/ship/4251.html) | Admiralty V & W | item or name |
@@ -145,7 +161,7 @@ Scope: ships where uboat.net agrees with the Wikidata pennant are left out, so t
 | HMS Zulu | Q5635049 | F124 | F 18 | [4428.html](https://uboat.net/allies/warships/ship/4428.html) | Tribal | item or name |
 | Montrose | Q5632474 | F30 | D 01 | [4286.html](https://uboat.net/allies/warships/ship/4286.html) | Admiralty Leader | item or name |
 
-## D. Ship not in the sourced CSV (428)
+## D. Ship not in the sourced CSV (393)
 
 | Ship | Wikidata item | Pennant on Wikidata |
 |---|---|---|
@@ -169,10 +185,8 @@ Scope: ships where uboat.net agrees with the Wikidata pennant are left out, so t
 | HMCS Sioux | Q5630918 | R64 |
 | HMNZS Achilles | Q785096 | 70 |
 | HMNZS Hawea | Q5631095 | F422 |
-| HMNZS Leander | Q519544 | 75 |
 | HMNZS Pukaki | Q5631124 | F424 |
 | HMNZS Rotoiti | Q5631129 | F625 |
-| HMS Abercrombie | Q2269597 | F109 |
 | HMS Active | Q4352612 | F171 |
 | HMS Active | Q1469320 | H14 |
 | HMS Adamant | Q5631204 | A164 |
@@ -202,7 +216,6 @@ Scope: ships where uboat.net agrees with the Wikidata pennant are left out, so t
 | HMS Aurora | Q5631465 | F10 |
 | HMS Bacchante | Q5631481 | F69 |
 | HMS Bachaquero | Q21717746 | F 110 |
-| HMS Barham | Q598079 | 04 |
 | HMS Barrosa | Q4351664 | D68 |
 | HMS Basilisk | Q1469140 | H11 |
 | HMS Battleaxe | Q4351674 | D118 |
@@ -221,7 +234,6 @@ Scope: ships where uboat.net agrees with the Wikidata pennant are left out, so t
 | HMS Boreas | Q1471664 | H77 |
 | HMS Boxer | Q5631645 | F 121; F121; F 127 |
 | HMS Brazen | Q502757 | H80 |
-| HMS Bridgewater | Q5631675 | L01 |
 | HMS Brilliant | Q1564440 | F90 |
 | HMS Brilliant | Q502761 | H84 |
 | HMS Bulldog | Q1564459 | H91 |
@@ -236,7 +248,6 @@ Scope: ships where uboat.net agrees with the Wikidata pennant are left out, so t
 | HMS Ceres | Q4355088 | D59 |
 | HMS Chaplet | Q5547680 | D52 |
 | HMS Charity | Q5631838 | R29 |
-| HMS Chatham | Q4352491 | F87 |
 | HMS Chequers | Q18736957 | R61 |
 | HMS Cicero | Q5631881 | F170 |
 | HMS Clyde | Q1636865 | N12 |
@@ -254,7 +265,6 @@ Scope: ships where uboat.net agrees with the Wikidata pennant are left out, so t
 | HMS Cumberland | Q2549360 | 57 |
 | HMS Dainty | Q1404225 | H53 |
 | HMS Dainty | Q5632064 | D108 |
-| HMS Danae | Q1564568 | D44 |
 | HMS Daring | Q1468235 | H16 |
 | HMS Daring | Q5632074 | D05 |
 | HMS Dauntless | Q4141158 | D45 |
@@ -274,8 +284,6 @@ Scope: ships where uboat.net agrees with the Wikidata pennant are left out, so t
 | HMS Duncan | Q5632226 | F80 |
 | HMS Dundas | Q5632228 | F48 |
 | HMS E11 | Q4040074 | E11 |
-| HMS Eagle | Q9568 | 94 |
-| HMS Eagle | Q210651 | R05 |
 | HMS Echo | Q1564633 | H23 |
 | HMS Eclipse | Q1494511 | H08 |
 | HMS Electra | Q1564643 | H27 |
@@ -304,21 +312,17 @@ Scope: ships where uboat.net agrees with the Wikidata pennant are left out, so t
 | HMS Foxhound | Q1408520 | H69 |
 | HMS Frobisher | Q3269356 | D81 |
 | HMS Furious | Q1515294 | 47 |
-| HMS Fury | Q1564726 | H76 |
-| HMS Gallant | Q1564738 | H59 |
 | HMS Garland | Q1469371 | H37 |
 | HMS Gipsy | Q1469403 | H63 |
 | HMS Glasgow | Q1301596 | C21 |
 | HMS Glorious | Q927741 | 77 |
 | HMS Glory | Q2632996 | R62 |
 | HMS Glowworm | Q710732 | H92 |
-| HMS Grafton | Q1564771 | H89 |
 | HMS Grampus | Q5632615 | S04 |
 | HMS Graph | Q339032 | P715 |
 | HMS Grenade | Q1469958 | H86 |
 | HMS Grenville | Q1564777 | H03 |
 | HMS Grenville | Q5409439 | R97; F197 |
-| HMS Greyhound | Q503398 | H05 |
 | HMS Griffin | Q503867 | H31 |
 | HMS Hardy | Q1564791 | H24; H87 |
 | HMS Hardy | Q5632698 | R08 |
@@ -337,18 +341,12 @@ Scope: ships where uboat.net agrees with the Wikidata pennant are left out, so t
 | HMS Hotspur | Q1564840 | H01; D101 |
 | HMS Howe | Q177344 | 32 |
 | HMS Hurricane | Q1564849 | H06 |
-| HMS Hyperion | Q1564854 | H97 |
-| HMS Illustrious | Q1141754 | R06 |
-| HMS Illustrious | Q1140782 | 87 |
-| HMS Imogen | Q1472830 | D44 |
 | HMS Implacable | Q1032037 | R86 |
 | HMS Impulsive | Q1564877 | D11 |
 | HMS Inconstant | Q5632876 | H49 |
 | HMS Indefatigable | Q1032045 | R10 |
 | HMS Indomitable | Q2442155 | 92 |
 | HMS Invincible | Q280710 | R05 |
-| HMS Ithuriel | Q1952405 | H05 |
-| HMS Ivanhoe | Q1471780 | D16 |
 | HMS J1 | Q5632905 | J1 |
 | HMS J2 | Q5632906 | J2 |
 | HMS J3 | Q5632907 | J3 |
@@ -371,30 +369,20 @@ Scope: ships where uboat.net agrees with the Wikidata pennant are left out, so t
 | HMS Kingston | Q4347117 | G64; F64 |
 | HMS Laburnum | Q5633042 | T48 |
 | HMS Laforey | Q5554979 | G99 |
-| HMS Lance | Q1126608 | G87 |
-| HMS Leander | Q5633086 | F109 |
 | HMS Legion | Q477526 | G74 |
 | HMS Leopard | Q5633115 | F14 |
 | HMS Leviathan | Q4355608 | R97 |
-| HMS Lightning | Q5633129 | W1 |
-| HMS Lightning | Q5633131 | G55 |
 | HMS Lion | Q4354991 | C34 |
-| HMS Lively | Q4353691 | G40 |
 | HMS Liverpool | Q1122802 | C11 |
-| HMS London | Q1637905 | F222; F95 |
-| HMS London | Q2553660 | C69 |
-| HMS London | Q5633185 | D16 |
 | HMS Lookout | Q116605 | G32 |
 | HMS Loyal | Q5633202 | G15 |
 | HMS LST 3002 | Q5633041 | LST-3002 |
 | HMS LST-413 | Q5635119 | LST-413 |
 | HMS Lynx | Q5404452 | F27; H2 |
 | HMS M22 | Q5633228 | M22 |
-| HMS Mahratta | Q5633263 | G23 |
 | HMS Malaya | Q1300547 | 01 |
 | HMS Marlborough | Q4350507 | FF-06; F233 |
 | HMS Marne | Q1565059 | G35 |
-| HMS Martin | Q3782113 | G44 |
 | HMS Matchless | Q5633319 | G52 |
 | HMS Melton | Q5633349 | J30 |
 | HMS Menestheus | Q15781836 | M93 |
@@ -441,12 +429,10 @@ Scope: ships where uboat.net agrees with the Wikidata pennant are left out, so t
 | HMS Perseus | Q4040174 | N36 |
 | HMS Perseus | Q3268197 | R51 |
 | HMS Phoenix | Q5633774 | N96 |
-| HMS Pioneer | Q2629087 | R76 |
 | HMS Plymouth | Q1129811 | F126 |
 | HMS Porpoise | Q5633829 | N14 |
 | HMS Porpoise | Q5392840 | S01 |
 | HMS Poseidon | Q5633843 | P99 |
-| HMS Prince of Wales | Q724919 | 53 |
 | HMS Proteus | Q5633907 | N29 |
 | HMS Quail | Q5633937 | G45 |
 | HMS Quality | Q5633936 | G62 |
@@ -520,15 +506,12 @@ Scope: ships where uboat.net agrees with the Wikidata pennant are left out, so t
 | HMS Unicorn | Q1565614 | I72 |
 | HMS Urania | Q5634777 | R05 |
 | HMS Ursa | Q5634786 | R22; R05 |
-| HMS Valhalla | Q5634794 | D44 |
 | HMS Valiant | Q524324 | 02 |
 | HMS Valiant | Q1565629 | S102 |
 | HMS Vanguard | Q1360660 | 23 |
-| HMS Venerable | Q13415967 | R63 |
 | HMS Vengeance | Q3267611 | R71 |
 | HMS Venus | Q5634822 | F50; R50 |
 | HMS Verulam | Q5634834 | R28 |
-| HMS Victorious | Q1565666 | R38 |
 | HMS Vigilant | Q5634858 | R93 |
 | HMS Vindex | Q2712972 | D15 |
 | HMS Violent | Q14950165 | D57 |
@@ -549,7 +532,6 @@ Scope: ships where uboat.net agrees with the Wikidata pennant are left out, so t
 | HMS Zebra | Q1032111 | R81 |
 | HMS Zenith | Q11513460 | 921; R95 |
 | HMS Zephyr | Q11861070 | R19 |
-| HMS Zest | Q5635047 | R02; F102 |
 | HNLMS Van Galen | Q4352942 | D803; G84 |
 | HNoMS Oslo | Q11979806 | D303 |
 | HNoMS Stavanger | Q11979813 | D306; R38 |
@@ -558,7 +540,6 @@ Scope: ships where uboat.net agrees with the Wikidata pennant are left out, so t
 | HNoMS Uredd | Q5635413 | P41 |
 | INS Viraat | Q1058351 | R22 |
 | KD Hang Tuah | Q3489626 | F76 |
-| ORP Orkan | Q1760614 | G90 |
 | RV Sir Lancelot | Q55630998 | T228 |
 | Southern Prince | Q15942311 | M47 |
 | USS Abel P. Upshur | Q5977740 | 193 |
