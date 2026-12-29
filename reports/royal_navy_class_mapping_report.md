@@ -3,11 +3,11 @@
 Wikipedia ship classes here are the Wikidata vessel-class items (property P289) on the Royal Navy ship items in the uploaded file, labelled from the uploaded class labels file. A class counts as known only where a user-confirmed Wikidata pair shows which uboat.net class it corresponds to. Everything else is unknown.
 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
-- Known (mapped to one uboat.net class): 62
+- Known (mapped to one uboat.net class): 63
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 544
+- Unknown: 543
 - uboat.net classes in the sourced CSV: 155
-- uboat.net classes with a known Wikidata counterpart: 66
+- uboat.net classes with a known Wikidata counterpart: 67
 
 ## Known Wikidata class to uboat.net class
 
@@ -35,6 +35,7 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | Captain-class frigate | [Q3793595](https://www.wikidata.org/wiki/Q3793595) | Captain | 69 |
 | Castle-class corvette | [Q3211329](https://www.wikidata.org/wiki/Q3211329) | Castle | 27 |
 | Ceres-class light cruiser | [Q12060431](https://www.wikidata.org/wiki/Q12060431) | Ceres | 1 |
+| Clemson-class destroyer | [Q1100454](https://www.wikidata.org/wiki/Q1100454) | Clemson | 12 |
 | Colony-class frigate | [Q3793581](https://www.wikidata.org/wiki/Q3793581) | Colony | 17 |
 | Colossus-class light aircraft carrier | [Q1111863](https://www.wikidata.org/wiki/Q1111863) | Colossus | 13 |
 | Dance-class naval trawler | [Q11702641](https://www.wikidata.org/wiki/Q11702641) | Dance | 1 |
@@ -86,7 +87,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 
 | Wikidata class | Item | Items in upload |
 |---|---|---|
-| Clemson-class destroyer | [Q1100454](https://www.wikidata.org/wiki/Q1100454) | 12 |
 | R-class submarine | [Q732680](https://www.wikidata.org/wiki/Q732680) | 12 |
 | Type 42 guided missile destroyer | [Q1545471](https://www.wikidata.org/wiki/Q1545471) | 12 |
 | Arrogant-class third-rate ship of the line | [Q2975754](https://www.wikidata.org/wiki/Q2975754) | 12 |
