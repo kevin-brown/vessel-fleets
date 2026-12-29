@@ -5,7 +5,7 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
 - Known (mapped to one uboat.net class): 59
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 584
+- Unknown: 580
 - uboat.net classes in the sourced CSV: 155
 - uboat.net classes with a known Wikidata counterpart: 61
 
@@ -84,10 +84,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | Wikidata class | Item | Items in upload |
 |---|---|---|
 | 24-class sloop-of-war | [Q4631912](https://www.wikidata.org/wiki/Q4631912) | 22 |
-| Laforey-class destroyer | [Q1681595](https://www.wikidata.org/wiki/Q1681595) | 21 |
-| Confounder-class gun-brig | [Q118640119](https://www.wikidata.org/wiki/Q118640119) | 21 |
-| Merlin-class sloop-of-war | [Q6819748](https://www.wikidata.org/wiki/Q6819748) | 21 |
-| Swan-class ship-sloop | [Q7653411](https://www.wikidata.org/wiki/Q7653411) | 21 |
 | B-class destroyer | [Q2975762](https://www.wikidata.org/wiki/Q2975762) | 21 |
 | C-class light cruiser | [Q2472379](https://www.wikidata.org/wiki/Q2472379) | 21 |
 | Acheron-class destroyer | [Q3662906](https://www.wikidata.org/wiki/Q3662906) | 20 |
@@ -869,6 +865,10 @@ The user has ruled these out because they predate the uboat.net WWII coverage.
 | Acacia-class sloop-of-war ([Q113613518](https://www.wikidata.org/wiki/Q113613518)) | 24 | Ruled out by the user as too early, and removed from the list. Note: the 24 upload items are WWII-era ships (Anemone, Aster, Daffodil, Dahlia, Daphne, Honeysuckle), so this is not a pre-WWII case. No CSV links to these items were checked in this entry. |
 | Ruler-class escort carrier ([Q3024444](https://www.wikidata.org/wiki/Q3024444)) | 23 | Ruled out by the user as not on uboat.net. Note: the 23 upload items are WWII-era escort carriers (Reaper, Ameer, Arbiter, Emperor, Speaker, Nabob). This was not checked against the uboat.net pages in this entry. |
 | Type 15 frigate ([Q3486743](https://www.wikidata.org/wiki/Q3486743)) | 22 | Ruled out by the user as too late. Note: the 22 upload items are postwar Type 15 frigates (Ulysses, Undaunted, Rapid, Rocket, Grenville and others), and none is linked in the CSV. |
+| Laforey-class destroyer ([Q1681595](https://www.wikidata.org/wiki/Q1681595)) | 21 | Ruled out by the user as too early. Note: the item names are Algerine-class minesweepers (Lysander, Laertes, Lennox, Liberty and others), and 6 are already linked in the CSV to uboat.net Algerine, Captain and other classes. The overlap was not resolved before ruling out. |
+| Confounder-class gun-brig ([Q118640119](https://www.wikidata.org/wiki/Q118640119)) | 21 | Ruled out by the user as too early. Note: HMS Fancy is linked to uboat.net Algerine class (J 308), and Richmond, Virago, Turbulent and Starling match CSV ships in other classes. The overlap was not resolved before ruling out. |
+| Merlin-class sloop-of-war ([Q6819748](https://www.wikidata.org/wiki/Q6819748)) | 21 | Ruled out by the user as too early. Note: Hound is linked to uboat.net Algerine class, Speedwell and Hazard to Halcyon, and Falcon, Saltash and Scorpion match CSV ships. The overlap was not resolved before ruling out. |
+| Swan-class ship-sloop ([Q7653411](https://www.wikidata.org/wiki/Q7653411)) | 21 | Ruled out by the user as too early. Note: Fury is linked to uboat.net Flower class, and Hound, Fly, Alligator, Savage and others match CSV ships. The overlap was not resolved before ruling out. |
 
 ## Possible matches (name only, type differs)
 
