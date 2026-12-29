@@ -5,7 +5,7 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
 - Known (mapped to one uboat.net class): 69
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 492
+- Unknown: 482
 - uboat.net classes in the sourced CSV: 155
 - uboat.net classes with a known Wikidata counterpart: 74
 
@@ -93,14 +93,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 
 | Wikidata class | Item | Items in upload |
 |---|---|---|
-| Racer-class brig-sloop | [Q130389474](https://www.wikidata.org/wiki/Q130389474) | 8 |
-| Adventure-class fifth-rate frigate | [Q4686472](https://www.wikidata.org/wiki/Q4686472) | 8 |
-| Elizabeth-class third-rate ship of the line | [Q421999](https://www.wikidata.org/wiki/Q421999) | 8 |
-| Ballahoo-class schooner | [Q11707088](https://www.wikidata.org/wiki/Q11707088) | 8 |
-| Camelion-class screw sloop | [Q11294838](https://www.wikidata.org/wiki/Q11294838) | 8 |
-| Archer-class torpedo cruiser | [Q43306990](https://www.wikidata.org/wiki/Q43306990) | 8 |
-| Astraea-class cruiser | [Q750365](https://www.wikidata.org/wiki/Q750365) | 8 |
-| Bonetta-class sloop-of-war | [Q20642240](https://www.wikidata.org/wiki/Q20642240) | 8 |
 | Kingfisher-class sloop | [Q6412734](https://www.wikidata.org/wiki/Q6412734) | 8 |
 | U-class destroyer | [Q130582847](https://www.wikidata.org/wiki/Q130582847) | 8 |
 | Doterel-class screw sloop | [Q5299424](https://www.wikidata.org/wiki/Q5299424) | 8 |
@@ -257,7 +249,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | Rainbow-class patrol submarine | [Q604884](https://www.wikidata.org/wiki/Q604884) | 4 |
 | Daphne-class corvette | [Q118581569](https://www.wikidata.org/wiki/Q118581569) | 3 |
 | Hydra-class sloop | [Q5954129](https://www.wikidata.org/wiki/Q5954129) | 3 |
-| Bonetta-class sloop-of-war | [Q28458658](https://www.wikidata.org/wiki/Q28458658) | 3 |
 | Pigmy-class schooner | [Q130420594](https://www.wikidata.org/wiki/Q130420594) | 3 |
 | Amazon-class fifth-rate frigate | [Q124607837](https://www.wikidata.org/wiki/Q124607837) | 3 |
 | Nightingale Group | [Q111939712](https://www.wikidata.org/wiki/Q111939712) | 3 |
@@ -378,7 +369,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | Modified 1741 Establishment Group | [Q131377505](https://www.wikidata.org/wiki/Q131377505) | 2 |
 | Juno-class corvette | [Q96384847](https://www.wikidata.org/wiki/Q96384847) | 2 |
 | Hazard-class sloop-of-war | [Q131379461](https://www.wikidata.org/wiki/Q131379461) | 2 |
-| Bonetta-class sloop-of-war | [Q131379570](https://www.wikidata.org/wiki/Q131379570) | 2 |
 | Otter-class sloop-of-war | [Q131379582](https://www.wikidata.org/wiki/Q131379582) | 2 |
 | Shark-class sloop-of-war | [Q131379630](https://www.wikidata.org/wiki/Q131379630) | 2 |
 | Drake-class sloop-of-war | [Q131379652](https://www.wikidata.org/wiki/Q131379652) | 2 |
@@ -866,6 +856,16 @@ The user has ruled these out because they predate the uboat.net WWII coverage.
 | Eclipse-class cruiser ([Q1281940](https://www.wikidata.org/wiki/Q1281940)) | 9 | Ruled out by the user. Note: some item names match CSV ships in other classes (Diana in D destroyer; Dido; Isis in I; Juno in J; Venus in V destroyer). None of the items is linked. |
 | Pelorus-class protected cruiser ([Q3211419](https://www.wikidata.org/wiki/Q3211419)) | 9 | Ruled out by the user. Note: some item names match CSV ships in other classes (Pandora in P submarine; Pelorus in Algerine; Perseus in Colossus). None of the items is linked. |
 | Canadian River-class destroyer ([Q2975982](https://www.wikidata.org/wiki/Q2975982)) | 8 | Ruled out by the user. Note: only one item (Kempenfelt, I 18) matches a ship on the uboat.net C class page (Canadian River class), and that uboat.net page also gives I 18 to Assiniboine, so the pennant does not settle it. Hero, Griffin and Fortune are already linked in the CSV to other classes, and the other items (Foxhound, Comet, Cygnet, Decoy) are not on the C class page. None of the items is linked. |
+| Racer-class brig-sloop ([Q130389474](https://www.wikidata.org/wiki/Q130389474)) | 8 | Ruled out by the user. Note: some item names match CSV ships in other classes (Liberty and Squirrel in Algerine; Wanderer in Admiralty modified W). None of the items is linked. |
+| Adventure-class fifth-rate frigate ([Q4686472](https://www.wikidata.org/wiki/Q4686472)) | 8 | Ruled out by the user. Note: two item names match CSV ships in other classes (Adventure in repair ship; Severn in River submarine). None of the items is linked. |
+| Elizabeth-class third-rate ship of the line ([Q421999](https://www.wikidata.org/wiki/Q421999)) | 8 | Ruled out by the user. Note: some item names match CSV ships in other classes (Swiftsure in Minotaur; Cumberland and Berwick in Kent). None of the items is linked. |
+| Ballahoo-class schooner ([Q11707088](https://www.wikidata.org/wiki/Q11707088)) | 8 | Ruled out by the user. Note: one item name (Herring) matches a CSV ship in the Fish class. None of the items is linked. |
+| Camelion-class screw sloop ([Q11294838](https://www.wikidata.org/wiki/Q11294838)) | 8 | Ruled out by the user. Note: some item names match CSV ships in other classes (Rinaldo and Rattler in Algerine; Pelican in Egret; Zebra in Z destroyer). None of the items is linked. |
+| Archer-class torpedo cruiser ([Q43306990](https://www.wikidata.org/wiki/Q43306990)) | 8 | Ruled out by the user. Note: some item names match CSV ships in other classes (Tartar, Cossack and Mohawk in Tribal; Porpoise in Porpoise). None of the items is linked. |
+| Astraea-class cruiser ([Q750365](https://www.wikidata.org/wiki/Q750365)) | 8 | Ruled out by the user. Note: some item names match CSV ships in other classes (Charybdis, Bonaventure and Hermione in Dido). None of the items is linked. |
+| Bonetta-class sloop-of-war ([Q20642240](https://www.wikidata.org/wiki/Q20642240)) | 8 | Ruled out by the user, given by class name without a Q number. Note: some item names match CSV ships in other classes (Hound and Fly in Algerine; Saltash in Hunt; Shark in S). None of the items is linked. |
+| Bonetta-class sloop-of-war ([Q28458658](https://www.wikidata.org/wiki/Q28458658)) | 3 | Ruled out by the user, given by class name without a Q number. No item name matches a CSV ship, and none of the items is linked. |
+| Bonetta-class sloop-of-war ([Q131379570](https://www.wikidata.org/wiki/Q131379570)) | 2 | Ruled out by the user, given by class name without a Q number. No item name matches a CSV ship, and none of the items is linked. |
 
 ## Possible matches (name only, type differs)
 
