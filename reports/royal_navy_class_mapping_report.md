@@ -5,7 +5,7 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
 - Known (mapped to one uboat.net class): 59
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 572
+- Unknown: 571
 - uboat.net classes in the sourced CSV: 155
 - uboat.net classes with a known Wikidata counterpart: 61
 
@@ -83,7 +83,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 
 | Wikidata class | Item | Items in upload |
 |---|---|---|
-| Amazon-class fifth-rate frigate | [Q42896934](https://www.wikidata.org/wiki/Q42896934) | 18 |
 | Coventry-class sixth-rate frigate | [Q5179033](https://www.wikidata.org/wiki/Q5179033) | 18 |
 | Acasta-class destroyer | [Q338135](https://www.wikidata.org/wiki/Q338135) | 17 |
 | 1733 Establishment Group | [Q131375595](https://www.wikidata.org/wiki/Q131375595) | 16 |
@@ -868,6 +867,7 @@ The user has ruled these out because they predate the uboat.net WWII coverage.
 | Maidstone Group ([Q111946209](https://www.wikidata.org/wiki/Q111946209)) | 18 | Ruled out by the user as too early. Note: the class dates from the 17th century. Some item names match CSV ships in other classes (Newport, linked to the uboat.net Town class; Solebay, Seahorse, Penzance, Swan, Jersey and Falcon). The overlap was not resolved before ruling out. |
 | Acorn-class destroyer ([Q3662922](https://www.wikidata.org/wiki/Q3662922)) | 18 | Ruled out by the user as too early. Note: some item names match CSV ships in other classes (Redpole, Nymphe and Nereide in Modified Black Swan; Alarm, Larne, Minstrel and Rifleman in Algerine; Fury in Flower; Ruby, Staunch and others). None of the items is linked. The overlap was not resolved before ruling out. |
 | Bold-class gun-brig ([Q130420536](https://www.wikidata.org/wiki/Q130420536)) | 18 | Ruled out by the user as too early. Note: some item names match CSV ships in other classes (Snapper, Mastiff, Thistle, Bold and Griper). None of the items is linked. The overlap was not resolved before ruling out. |
+| Amazon-class fifth-rate frigate ([Q42896934](https://www.wikidata.org/wiki/Q42896934)) | 18 | Ruled out by the user as too early. Note: the class dates from the 18th century. Some item names match CSV ships in other classes (Cleopatra and Naiad in Dido, Solebay in Battle, Juno, Success and Orpheus). None of the items is linked. The overlap was not resolved before ruling out. |
 
 ## Possible matches (name only, type differs)
 
