@@ -3,11 +3,11 @@
 Wikipedia ship classes here are the Wikidata vessel-class items (property P289) on the Royal Navy ship items in the uploaded file, labelled from the uploaded class labels file. A class counts as known only where a user-confirmed Wikidata pair shows which uboat.net class it corresponds to. Everything else is unknown.
 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
-- Known (mapped to one uboat.net class): 58
+- Known (mapped to one uboat.net class): 59
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 586
+- Unknown: 585
 - uboat.net classes in the sourced CSV: 155
-- uboat.net classes with a known Wikidata counterpart: 60
+- uboat.net classes with a known Wikidata counterpart: 61
 
 ## Known Wikidata class to uboat.net class
 
@@ -72,6 +72,7 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | U-class submarine | [Q2663305](https://www.wikidata.org/wiki/Q2663305) | U | 45 |
 | V and W-class destroyer | [Q2256923](https://www.wikidata.org/wiki/Q2256923) | Admiralty V & W | 47 |
 | V-class submarine | [Q2331600](https://www.wikidata.org/wiki/Q2331600) | V | 7 |
+| Wickes-class destroyer | [Q1359690](https://www.wikidata.org/wiki/Q1359690) | Wickes | 22 |
 | York-class heavy cruiser | [Q2990110](https://www.wikidata.org/wiki/Q2990110) | York | 1 |
 
 ## Ambiguous
@@ -82,7 +83,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 
 | Wikidata class | Item | Items in upload |
 |---|---|---|
-| Wickes-class destroyer | [Q1359690](https://www.wikidata.org/wiki/Q1359690) | 22 |
 | 24-class sloop-of-war | [Q4631912](https://www.wikidata.org/wiki/Q4631912) | 22 |
 | Type 15 frigate | [Q3486743](https://www.wikidata.org/wiki/Q3486743) | 22 |
 | Laforey-class destroyer | [Q1681595](https://www.wikidata.org/wiki/Q1681595) | 21 |
