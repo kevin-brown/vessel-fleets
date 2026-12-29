@@ -5,7 +5,7 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
 - Known (mapped to one uboat.net class): 59
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 571
+- Unknown: 570
 - uboat.net classes in the sourced CSV: 155
 - uboat.net classes with a known Wikidata counterpart: 61
 
@@ -83,7 +83,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 
 | Wikidata class | Item | Items in upload |
 |---|---|---|
-| Coventry-class sixth-rate frigate | [Q5179033](https://www.wikidata.org/wiki/Q5179033) | 18 |
 | Acasta-class destroyer | [Q338135](https://www.wikidata.org/wiki/Q338135) | 17 |
 | 1733 Establishment Group | [Q131375595](https://www.wikidata.org/wiki/Q131375595) | 16 |
 | Merlin-class ship-sloop | [Q122007259](https://www.wikidata.org/wiki/Q122007259) | 16 |
@@ -868,6 +867,7 @@ The user has ruled these out because they predate the uboat.net WWII coverage.
 | Acorn-class destroyer ([Q3662922](https://www.wikidata.org/wiki/Q3662922)) | 18 | Ruled out by the user as too early. Note: some item names match CSV ships in other classes (Redpole, Nymphe and Nereide in Modified Black Swan; Alarm, Larne, Minstrel and Rifleman in Algerine; Fury in Flower; Ruby, Staunch and others). None of the items is linked. The overlap was not resolved before ruling out. |
 | Bold-class gun-brig ([Q130420536](https://www.wikidata.org/wiki/Q130420536)) | 18 | Ruled out by the user as too early. Note: some item names match CSV ships in other classes (Snapper, Mastiff, Thistle, Bold and Griper). None of the items is linked. The overlap was not resolved before ruling out. |
 | Amazon-class fifth-rate frigate ([Q42896934](https://www.wikidata.org/wiki/Q42896934)) | 18 | Ruled out by the user as too early. Note: the class dates from the 18th century. Some item names match CSV ships in other classes (Cleopatra and Naiad in Dido, Solebay in Battle, Juno, Success and Orpheus). None of the items is linked. The overlap was not resolved before ruling out. |
+| Coventry-class sixth-rate frigate ([Q5179033](https://www.wikidata.org/wiki/Q5179033)) | 18 | Ruled out by the user as too early. Note: the class dates from the 18th century. Some item names match CSV ships in other classes (Hind and Actaeon in Modified Black Swan, Active in A, Boreas in B, Coventry in Ceres, Hussar in Halcyon). None of the items is linked. The overlap was not resolved before ruling out. |
 
 ## Possible matches (name only, type differs)
 
