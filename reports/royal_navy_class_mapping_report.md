@@ -3,11 +3,11 @@
 Wikipedia ship classes here are the Wikidata vessel-class items (property P289) on the Royal Navy ship items in the uploaded file, labelled from the uploaded class labels file. A class counts as known only where a user-confirmed Wikidata pair shows which uboat.net class it corresponds to. Everything else is unknown.
 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
-- Known (mapped to one uboat.net class): 67
+- Known (mapped to one uboat.net class): 68
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 501
+- Unknown: 500
 - uboat.net classes in the sourced CSV: 155
-- uboat.net classes with a known Wikidata counterpart: 73
+- uboat.net classes with a known Wikidata counterpart: 74
 
 ## Known Wikidata class to uboat.net class
 
@@ -78,6 +78,7 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | Tribal-class destroyer | [Q1577502](https://www.wikidata.org/wiki/Q1577502) | Tribal | 4 |
 | U-class submarine | [Q2663305](https://www.wikidata.org/wiki/Q2663305) | U | 45 |
 | V and W-class destroyer | [Q2256923](https://www.wikidata.org/wiki/Q2256923) | Admiralty V & W | 47 |
+| V-class destroyer | [Q11253131](https://www.wikidata.org/wiki/Q11253131) | V (destroyer) | 9 |
 | V-class submarine | [Q2331600](https://www.wikidata.org/wiki/Q2331600) | V | 7 |
 | W and Z-class destroyer | [Q262287](https://www.wikidata.org/wiki/Q262287) | W, Z | 14 |
 | Wickes-class destroyer | [Q1359690](https://www.wikidata.org/wiki/Q1359690) | Wickes | 22 |
@@ -91,7 +92,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 
 | Wikidata class | Item | Items in upload |
 |---|---|---|
-| V-class destroyer | [Q11253131](https://www.wikidata.org/wiki/Q11253131) | 9 |
 | Caledonia-class first-rate ship of the line | [Q2975802](https://www.wikidata.org/wiki/Q2975802) | 9 |
 | Ramillies-class third-rate ship of the line | [Q4253311](https://www.wikidata.org/wiki/Q4253311) | 9 |
 | Fame-class third-rate ship of the line | [Q4253323](https://www.wikidata.org/wiki/Q4253323) | 9 |
