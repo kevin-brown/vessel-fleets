@@ -5,7 +5,7 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
 - Known (mapped to one uboat.net class): 54
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 615
+- Unknown: 614
 - uboat.net classes in the sourced CSV: 155
 - uboat.net classes with a known Wikidata counterpart: 53
 
@@ -85,7 +85,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | S-class destroyer | [Q3792326](https://www.wikidata.org/wiki/Q3792326) | 59 |
 | 1706 Establishment | [Q4474805](https://www.wikidata.org/wiki/Q4474805) | 56 |
 | R-class destroyer | [Q3793036](https://www.wikidata.org/wiki/Q3793036) | 53 |
-| E-class submarine | [Q2590674](https://www.wikidata.org/wiki/Q2590674) | 50 |
 | V and W-class destroyer | [Q2256923](https://www.wikidata.org/wiki/Q2256923) | 48 |
 | Archer-class gun-brig (1804 batch) | [Q118640101](https://www.wikidata.org/wiki/Q118640101) | 46 |
 | Leda-class fifth-rate frigate | [Q6512523](https://www.wikidata.org/wiki/Q6512523) | 44 |
@@ -873,6 +872,7 @@ The user has ruled these out because they predate the uboat.net WWII coverage.
 | A-class submarine ([Q2481447](https://www.wikidata.org/wiki/Q2481447)) | 12 | Predates uboat.net's WWII coverage, so not on uboat.net. |
 | V-class submarine ([Q2976020](https://www.wikidata.org/wiki/Q2976020)) | 2 | Too early for uboat.net, so not on uboat.net. Not the same as the V-class submarine Q2331600, which is linked to uboat.net class V. |
 | S-class submarine ([Q2975986](https://www.wikidata.org/wiki/Q2975986)) | 1 | Predates uboat.net's WWII coverage (HMS S1), so not on uboat.net. Not the same as the S-class submarine Q1785843, which is linked to uboat.net class S. |
+| E-class submarine ([Q2590674](https://www.wikidata.org/wiki/Q2590674)) | 50 | Predates uboat.net's WWII coverage (WWI E-class boats such as E1 to E19), so not on uboat.net. |
 
 ## Possible matches (name only, type differs)
 
