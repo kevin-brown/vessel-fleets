@@ -3,11 +3,11 @@
 Wikipedia ship classes here are the Wikidata vessel-class items (property P289) on the Royal Navy ship items in the uploaded file, labelled from the uploaded class labels file. A class counts as known only where a user-confirmed Wikidata pair shows which uboat.net class it corresponds to. Everything else is unknown.
 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
-- Known (mapped to one uboat.net class): 39
+- Known (mapped to one uboat.net class): 40
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 631
+- Unknown: 630
 - uboat.net classes in the sourced CSV: 155
-- uboat.net classes with a known Wikidata counterpart: 39
+- uboat.net classes with a known Wikidata counterpart: 40
 
 ## Known Wikidata class to uboat.net class
 
@@ -20,6 +20,7 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | B-class destroyer | [Q795112](https://www.wikidata.org/wiki/Q795112) | B | 4 |
 | Battle-class destroyer | [Q2519420](https://www.wikidata.org/wiki/Q2519420) | Battle | 24 |
 | Bay-class frigate | [Q3496296](https://www.wikidata.org/wiki/Q3496296) | Bay | 25 |
+| Beachy Head-class repair ship | [Q28403799](https://www.wikidata.org/wiki/Q28403799) | Beachy Head | 3 |
 | Bellona-class light cruiser | [Q4273043](https://www.wikidata.org/wiki/Q4273043) | Bellona | 4 |
 | Black Swan-class sloop | [Q879981](https://www.wikidata.org/wiki/Q879981) | Black Swan | 27 |
 | Bridgewater-class sloop-of-war | [Q4353787](https://www.wikidata.org/wiki/Q4353787) | Bridgewater | 2 |
@@ -360,7 +361,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | Invincible-class aircraft carrier | [Q1061474](https://www.wikidata.org/wiki/Q1061474) | 3 |
 | Sunfish-class destroyer | [Q3793610](https://www.wikidata.org/wiki/Q3793610) | 3 |
 | Arrogant-class protected cruiser | [Q700249](https://www.wikidata.org/wiki/Q700249) | 3 |
-| Beachy Head-class repair ship | [Q28403799](https://www.wikidata.org/wiki/Q28403799) | 3 |
 | Seaford-class sixth-rate frigate | [Q122048757](https://www.wikidata.org/wiki/Q122048757) | 3 |
 | Scimitar-class fast training boat | [Q49203725](https://www.wikidata.org/wiki/Q49203725) | 3 |
 | Flora-class fifth-rate frigate | [Q55062612](https://www.wikidata.org/wiki/Q55062612) | 3 |
@@ -854,14 +854,13 @@ Each uboat.net class in the sourced CSV, with its number of ships. Marked as hav
 
 A class is likely when the uboat.net class name equals the Wikidata class name, and the uboat.net type (from its class page) agrees with the type word in the Wikidata label. Nothing here is linked or confirmed. Each sample pair is one unlinked Wikidata item with the same name as an unlinked uboat.net ship in the matching class. Please confirm one sample per class before any class is used for matching.
 
-Likely pairs: 19. With a sample ship: 0. Without: 19.
+Likely pairs: 18. With a sample ship: 0. Without: 18.
 
 Rows whose sample pair the user has confirmed or rejected have been removed from this list. The 29 rows left have no sample ship yet.
 
 | Wikidata class | Items | uboat.net class | uboat.net type | Sample Wikidata item | Sample uboat.net ship | Pennant |
 |---|---|---|---|---|---|---|
 | Admiralty M-class destroyer ([Q359276](https://www.wikidata.org/wiki/Q359276)) | 82 | M | Destroyer | none found | none found | |
-| Beachy Head-class repair ship ([Q28403799](https://www.wikidata.org/wiki/Q28403799)) | 3 | Beachy Head | Repair Ship | none found | none found | |
 | Southampton-class light cruiser ([Q3493468](https://www.wikidata.org/wiki/Q3493468)) | 3 | Southampton | Light cruiser | none found | none found | |
 | N-class destroyer ([Q11237019](https://www.wikidata.org/wiki/Q11237019)) | 3 | N | Destroyer | none found | none found | |
 | Minotaur-class light cruiser ([Q2592369](https://www.wikidata.org/wiki/Q2592369)) | 3 | Minotaur | Light cruiser | none found | none found | |

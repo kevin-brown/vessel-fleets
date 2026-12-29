@@ -4671,8 +4671,8 @@ Dungeness,Beachy Head,,F 46,https://uboat.net/allies/warships/ship/7321.html,,,h
 Fife Ness,Beachy Head,,F 29,https://uboat.net/allies/warships/ship/7317.html,,,https://uboat.net/allies/warships/class/349.html,no,,,not_on_wikidata
 Flamborough Head,Beachy Head,,F 88,https://uboat.net/allies/warships/ship/7329.html,,,https://uboat.net/allies/warships/class/349.html,no,,,not_on_wikidata
 Hartland Point,Beachy Head,,F 25,https://uboat.net/allies/warships/ship/7315.html,,,https://uboat.net/allies/warships/class/349.html,no,,,not_on_wikidata
-Mull of Galloway,Beachy Head,,F 26,https://uboat.net/allies/warships/ship/7316.html,,,https://uboat.net/allies/warships/class/349.html,no,Q118875956,,new_pennant_unverified_item (no class check: class not on Wikidata)
-Mull of Kintyre,Beachy Head,,F 86,https://uboat.net/allies/warships/ship/7328.html,,,https://uboat.net/allies/warships/class/349.html,no,Q118875759,,new_pennant_unverified_item (no class check: class not on Wikidata)
+Mull of Galloway,Beachy Head,,F 26,https://uboat.net/allies/warships/ship/7316.html,,"Wikidata item Q118875956 linked by class Q28403799 (Beachy Head class, confirmed by user) and name, approved by user; Wikidata has no pennant",https://uboat.net/allies/warships/class/349.html,no,Q118875956,,new_pennant_class_mapped
+Mull of Kintyre,Beachy Head,,F 86,https://uboat.net/allies/warships/ship/7328.html,,"Wikidata item Q118875759 linked by class Q28403799 (Beachy Head class, confirmed by user) and name, approved by user; Wikidata has no pennant",https://uboat.net/allies/warships/class/349.html,no,Q118875759,,new_pennant_class_mapped
 Mull of Oa,Beachy Head,,F 96,https://uboat.net/allies/warships/ship/7330.html,,,https://uboat.net/allies/warships/class/349.html,no,,,not_on_wikidata
 Orfordness,Beachy Head,,F 67,https://uboat.net/allies/warships/ship/7325.html,,,https://uboat.net/allies/warships/class/349.html,no,,,not_on_wikidata
 Portland Bill,Beachy Head,,F 05,https://uboat.net/allies/warships/ship/7312.html,,,https://uboat.net/allies/warships/class/349.html,no,,,not_on_wikidata
@@ -4681,7 +4681,7 @@ Rattray Head,Beachy Head,,F 73,https://uboat.net/allies/warships/ship/7326.html,
 Selsey Bill,Beachy Head,,F 54,https://uboat.net/allies/warships/ship/7323.html,,,https://uboat.net/allies/warships/class/349.html,no,,,not_on_wikidata
 Spurn Point,Beachy Head,,F 42,https://uboat.net/allies/warships/ship/7320.html,,,https://uboat.net/allies/warships/class/349.html,no,,,not_on_wikidata
 Tarbart Ness,Beachy Head,,F 84,https://uboat.net/allies/warships/ship/7327.html,,,https://uboat.net/allies/warships/class/349.html,no,,,not_on_wikidata
-Girdle Ness,Beachy Head,,F 04,https://uboat.net/allies/warships/ship/7311.html,,,https://uboat.net/allies/warships/class/349.html,no,Q42896539,,new_pennant_unverified_item (no class check: class not on Wikidata)
+Girdle Ness,Beachy Head,,F 04,https://uboat.net/allies/warships/ship/7311.html,,"Wikidata item Q42896539 linked by class Q28403799 (Beachy Head class, confirmed by user) and name, approved by user; Wikidata has no pennant",https://uboat.net/allies/warships/class/349.html,no,Q42896539,,new_pennant_class_mapped
 Ark Royal,Ark Royal,Search result (partial),91,https://uboat.net/allies/warships/ship/3257.html,13 Nov 1941,From uboat.net search page; replace when class page is added,https://uboat.net/allies/warships/class/99.html,no,,,not_checked
 Fortune,F,Search result (partial),H 70,https://uboat.net/allies/warships/ship/4227.html,,Wikidata item Q1564715 confirmed by user (F-class destroyer),https://uboat.net/allies/warships/class/14.html,no,Q1564715,,new_pennant
 Laforey,L,Search result (partial),G 99,https://uboat.net/allies/warships/ship/4206.html,30 Mar 1944,From uboat.net search page; replace when class page is added,https://uboat.net/allies/warships/class/30.html,no,,,not_checked
