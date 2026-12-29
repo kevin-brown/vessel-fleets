@@ -934,6 +934,7 @@ Additional pair rejected by the user later:
 | [Q3296205](https://www.wikidata.org/wiki/Q3296205) | [uboat.net 4327](https://uboat.net/allies/warships/ship/4327.html) (Churchill, Town, I 45) | Rejected by the user as not the same ship. |
 | [Q16970859](https://www.wikidata.org/wiki/Q16970859) | [uboat.net 7892](https://uboat.net/allies/warships/ship/7892.html) (Annan (i), River, K 297) | Rejected by the user. The item is uboat.net ship 5691 (HMCS Annan (ii), K 404), not 7892. |
 | [Q5631381](https://www.wikidata.org/wiki/Q5631381) | [uboat.net 5580](https://uboat.net/allies/warships/ship/5580.html) (Arabis (ii), K 385) | Rejected by the user as not the same ship. The item matches uboat.net 5521 (Arabis, K 73), which is linked separately. |
+| [Q5635026](https://www.wikidata.org/wiki/Q5635026) | [uboat.net 3950](https://uboat.net/allies/warships/ship/3950.html) (Wryneck (ii), Modified Black Swan, U 31) | Rejected by the user as not the same ship. |
 
 ## Match status of ships from uboat.net class pages
 
