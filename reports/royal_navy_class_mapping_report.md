@@ -5,7 +5,7 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
 - Known (mapped to one uboat.net class): 64
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 531
+- Unknown: 530
 - uboat.net classes in the sourced CSV: 155
 - uboat.net classes with a known Wikidata counterpart: 69
 
@@ -88,7 +88,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 
 | Wikidata class | Item | Items in upload |
 |---|---|---|
-| M15-class monitor | [Q6713558](https://www.wikidata.org/wiki/Q6713558) | 11 |
 | Crocus-class brig-sloop | [Q5187435](https://www.wikidata.org/wiki/Q5187435) | 10 |
 | Yarrow M-class destroyer | [Q1330564](https://www.wikidata.org/wiki/Q1330564) | 10 |
 | Archer-class gun-brig (1801 batch) | [Q118640110](https://www.wikidata.org/wiki/Q118640110) | 10 |
@@ -866,6 +865,7 @@ The user has ruled these out because they predate the uboat.net WWII coverage.
 | A-class submarine ([Q2481447](https://www.wikidata.org/wiki/Q2481447)) | 12 | Ruled out by the user, as directed. Note: eleven items are the early A1 to A13 boats (too early). The item HMS Anchorite (Q5631325, pennant P 422) is a WWII submarine already linked to uboat.net's A class (205) as agrees. This ruling is not a pure predates-WWII case. |
 | A-class destroyer ([Q2975735](https://www.wikidata.org/wiki/Q2975735)) | 11 | Ruled out by the user as too early for uboat.net. Note: the class is WWI-era. Some item names match CSV ships in other classes (Teazer in T destroyer; Wizard in W; Shark and Snapper in S; Dasher in Avenger and Charger; Opossum in Modified Black Swan). None of the items is linked. The Possible matches entry for this class is unchanged. |
 | Repulse-class third-rate ship of the line ([Q4252709](https://www.wikidata.org/wiki/Q4252709)) | 11 | Ruled out by the user as too early. Note: the class dates from the 18th century. Some item names match CSV ships in other classes (Repulse in Renown; Cumberland in Kent; Eagle; Sceptre in S; Venerable in Colossus). None of the items is linked. The overlap was not resolved before ruling out. |
+| M15-class monitor ([Q6713558](https://www.wikidata.org/wiki/Q6713558)) | 11 | Ruled out for uboat.net, as the user directed when there is no overlap. Checked against uboat.net Erebus class (232, Erebus and Terror): no item name matches either ship, and no item name matches a CSV ship. None of the items is linked. |
 
 ## Possible matches (name only, type differs)
 
