@@ -15,27 +15,27 @@ No uboat.net name match,Q96413997,Vierge-de-Grâce,,,,,,,,0,,
 No uboat.net name match,Q110670371,,,,,,,,,0,,
 No uboat.net name match,Q131308181,SS Wonga Fell,,,,,,,,0,,
 "Name only, no class label",Q1560034,HMS Triton,,3484,Triton,T,Submarine,N 15,18 Dec 1940,1,2,
-Name and class match,Q1562030,HMS Sea Scout,S-class submarine,3467,Sea Scout,S,Submarine,P 253,,1,1,Q1562030
+Linked by class mapping,Q1562030,HMS Sea Scout,S-class submarine,3467,Sea Scout,S,Submarine,P 253,,1,0,Q1562030
 No uboat.net name match,Q1564627,HMS E19,E-class submarine,,,,,,,0,,
 No uboat.net name match,Q1564625,HMS E13,,,,,,,,0,,
 "Name only, no class label",Q1565161,HMS P311,,3506,P 311,T,Submarine,P 311,8 Jan 1943,1,1,Q123739283
-Name and class match,Q1565321,HMS Scorcher,S-class submarine,3472,Scorcher,S,Submarine,P 258,,1,1,Q1565321
+Linked by class mapping,Q1565321,HMS Scorcher,S-class submarine,3472,Scorcher,S,Submarine,P 258,,1,0,Q1565321
 "Name only, no class label",Q1565334,HMS Seadog,,3435,Seadog,S,Submarine,P 216,,1,1,Q1565334
-Name and class match,Q1565339,HMS Sea Rover,S-class submarine,3437,Sea Rover,S,Submarine,P 218,,1,1,Q1565339
+Linked by class mapping,Q1565339,HMS Sea Rover,S-class submarine,3437,Sea Rover,S,Submarine,P 218,,1,0,Q1565339
 "Name only, no class label",Q1565345,HMS Seawolf,,3426,Seawolf,S,Submarine,N 47,,1,2,
-Name and class match,Q1565351,HMS Shalimar,S-class submarine,3458,Shalimar,S,Submarine,P 242,,1,1,Q1565351
-Name and class match,Q1565348,HMS Seneschal,S-class submarine,3469,Seneschal,S,Submarine,P 255,,1,1,Q1565348
+Linked by class mapping,Q1565351,HMS Shalimar,S-class submarine,3458,Shalimar,S,Submarine,P 242,,1,0,Q1565351
+Linked by class mapping,Q1565348,HMS Seneschal,S-class submarine,3469,Seneschal,S,Submarine,P 255,,1,0,Q1565348
 No uboat.net name match,Q1565355,HMS Shark,,,,,,,,0,,
 "Name only, no class label",Q1565360,HMS Sickle,,3442,Sickle,S,Submarine,P 224,Jun 1944,1,1,Q1565360
 "Name only, no class label",Q1565370,HMS Snapper,,3425,Snapper,S,Submarine,N 39,12 Feb 1941,1,2,
-Name and class match,Q1565399,HMS Sportsman,S-class submarine,3447,Sportsman,S,Submarine,P 229,,1,1,Q1565399
-Name and class match,Q1565402,HMS Springer,S-class submarine,3477,Springer,S,Submarine,P 264,,1,1,Q1565402
+Linked by class mapping,Q1565399,HMS Sportsman,S-class submarine,3447,Sportsman,S,Submarine,P 229,,1,0,Q1565399
+Linked by class mapping,Q1565402,HMS Springer,S-class submarine,3477,Springer,S,Submarine,P 264,,1,0,Q1565402
 "Name only, no class label",Q1565414,HMS Starfish,,3421,Starfish,S,Submarine,19 S,9 Jan 1940,1,1,
 "Name only, no class label",Q1565419,HMS Sterlet,,3429,Sterlet,S,Submarine,N 22,18 Apr 1940,1,1,Q1565419
-Name and class match,Q1565427,HMS Storm,S-class submarine,3450,Storm,S,Submarine,P 233,,1,1,Q1565427
+Linked by class mapping,Q1565427,HMS Storm,S-class submarine,3450,Storm,S,Submarine,P 233,,1,0,Q1565427
 "Name only, no class label",Q1565431,HMS Stubborn,,3455,Stubborn,S,Submarine,P 238,,1,1,Q1565431
 Confirmed by user (spot check),Q1565446,HMS Sunfish,S-class submarine,3428,Sunfish,S,Submarine,N 81,,1,0,Q1565446
-Name and class match,Q1565457,HMS Surf,S-class submarine,3456,Surf,S,Submarine,P 239,,1,1,Q1565457
+Linked by class mapping,Q1565457,HMS Surf,S-class submarine,3456,Surf,S,Submarine,P 239,,1,0,Q1565457
 Name and class match,Q1565490,HMS Tally-Ho,T-class submarine,3516,Tally-Ho,T,Submarine,P 317,,1,1,Q1565490
 No uboat.net name match,Q1573165,HMS C27,British C-class submarine; C-class submarine,,,,,,,0,,
 No uboat.net name match,Q1573197,HMS C26,British C-class submarine; C-class submarine,,,,,,,0,,
@@ -59,20 +59,20 @@ No uboat.net name match,Q688917,HMS M3,British M-class submarine; M-class submar
 No uboat.net name match,Q688965,HMS M2,,,,,,,,0,,
 No uboat.net name match,Q821233,LR5,,,,,,,,0,,
 "Name only, no class label",Q898189,HMS Spearfish,,3427,Spearfish,S,Submarine,N 69,1 Aug 1940,1,1,Q898189
-Name and class match,Q948968,HMS Sanguine,British S-class submarine (1931); S-class submarine,3479,Sanguine,S,Submarine,P 266,,1,1,Q948968
+Linked by class mapping,Q948968,HMS Sanguine,British S-class submarine (1931); S-class submarine,3479,Sanguine,S,Submarine,P 266,,1,0,Q948968
 Confirmed by user (spot check),Q1030246,HMS Sealion,S-class submarine,3422,Sealion,S,Submarine,N 72,,1,1,Q1030246
 No uboat.net name match,Q1115442,HMS E18,,,,,,,,0,,
 No uboat.net name match,Q1129281,HNLMS Zwaardvisch,T-class submarine; Zwaardvisch-class submarine,,,,,,,0,,
 No uboat.net name match,Q1139953,INS Dakar,British T-class submarine; T-class submarine,,,,,,,0,,
-Name and class match,Q1337006,HMS Stoic,S-class submarine,3448,Stoic,S,Submarine,P 231,,1,1,Q1337006
-Name and class match,Q1360471,HMS Scythian,S-class submarine,3454,Scythian,S,Submarine,P 237,,1,1,Q1360471
-Name and class match,Q1391942,HMS Sleuth,S-class submarine,3474,Sleuth,S,Submarine,P 261,,1,1,Q1391942
-Name and class match,Q1404657,HMS Selene,S-class submarine,3468,Selene,S,Submarine,P 254,,1,1,Q1404657
+Linked by class mapping,Q1337006,HMS Stoic,S-class submarine,3448,Stoic,S,Submarine,P 231,,1,0,Q1337006
+Linked by class mapping,Q1360471,HMS Scythian,S-class submarine,3454,Scythian,S,Submarine,P 237,,1,0,Q1360471
+Linked by class mapping,Q1391942,HMS Sleuth,S-class submarine,3474,Sleuth,S,Submarine,P 261,,1,0,Q1391942
+Linked by class mapping,Q1404657,HMS Selene,S-class submarine,3468,Selene,S,Submarine,P 254,,1,0,Q1404657
 "Name only, no class label",Q1422470,HMS Vandal,,3568,Vandal,U,Submarine,P 64,24 Feb 1943,1,1,Q1422470
 No uboat.net name match,Q1446432,ORP Sokół,U-class submarine,,,,,,,0,,
-Name and class match,Q1451657,HMS Statesman,S-class submarine,3462,Statesman,S,Submarine,P 246,,1,1,Q1451657
-Name and class match,Q1511276,HMS Spirit,S-class submarine,3461,Spirit,S,Submarine,P 245,,1,1,Q1511276
-Name and class match,Q1536519,HMS Supreme,S-class submarine,3466,Supreme,S,Submarine,P 252,,1,1,Q1536519
+Linked by class mapping,Q1451657,HMS Statesman,S-class submarine,3462,Statesman,S,Submarine,P 246,,1,0,Q1451657
+Linked by class mapping,Q1511276,HMS Spirit,S-class submarine,3461,Spirit,S,Submarine,P 245,,1,0,Q1511276
+Linked by class mapping,Q1536519,HMS Supreme,S-class submarine,3466,Supreme,S,Submarine,P 252,,1,0,Q1536519
 "Name only, no class label",Q1803107,HMS Oxley,,3393,Oxley,O (submarine),Submarine,55 P,10 Sep 1939,1,1,
 No uboat.net name match,Q1823875,HMS C17,C-class submarine,,,,,,,0,,
 No uboat.net name match,Q1823885,HMS C16,C-class submarine,,,,,,,0,,
@@ -493,20 +493,20 @@ No uboat.net name match,Q5633643,HMS Otway,Odin-class submarine,,,,,,,0,,
 Confirmed by user (spot check),Q5633661,HMS P39,British U-class submarine,3549,P 39,U,Submarine,P 39,26 Mar 1942,1,0,Q5633661
 "Name only, no class label",Q5633664,HMS P48,,3555,P 48,U,Submarine,P 48,25 Dec 1942,1,1,Q123739283
 No uboat.net name match,Q5634154,HMS S1,S-class submarine,,,,,,,0,,
-Name and class match,Q5634726,HMS Ultor,U-class submarine,3558,Ultor,U,Submarine,P 53,,1,1,Q5634726
-Name and class match,Q5634731,HMS Una,U-class submarine,3388,Una,U,Submarine,N 87,,1,1,Q5634731
-Name and class match,Q5634728,HMS Umbra,U-class submarine,3545,Umbra,U,Submarine,P 35,,1,1,Q5634728
+Linked by class mapping,Q5634726,HMS Ultor,U-class submarine,3558,Ultor,U,Submarine,P 53,,1,0,Q5634726
+Linked by class mapping,Q5634731,HMS Una,U-class submarine,3388,Una,U,Submarine,N 87,,1,0,Q5634731
+Linked by class mapping,Q5634728,HMS Umbra,U-class submarine,3545,Umbra,U,Submarine,P 35,,1,0,Q5634728
 Confirmed by user (spot check),Q5634729,HMS Ultimatum,U-class submarine,3544,Ultimatum,U,Submarine,P 34,,1,0,Q5634729
-Name and class match,Q5634732,HMS Unbroken,U-class submarine,3550,Unbroken,U,Submarine,P 42,,1,1,Q5634732
-Name and class match,Q5634733,HMS Unbending,U-class submarine,3547,Unbending,U,Submarine,P 37,,1,1,Q5634733
-Name and class match,Q5634756,HMS United,U-class submarine,3552,United,U,Submarine,P 44,,1,1,Q5634756
-Name and class match,Q5634762,HMS Unrivalled,U-class submarine,3553,Unrivalled,U,Submarine,P 45,,1,1,Q5634762
-Name and class match,Q5634761,HMS Universal,U-class submarine,3562,Universal,U,Submarine,P 57,,1,1,Q5634761
-Name and class match,Q5634767,HMS Unshaken,U-class submarine,3559,Unshaken,U,Submarine,P 54,,1,1,Q5634767
-Name and class match,Q5634771,HMS Upstart,U-class submarine,3569,Upstart,U,Submarine,P 65,,1,1,Q5634771
-Name and class match,Q5634768,HMS Unsparing,U-class submarine,3560,Unsparing,U,Submarine,P 55,,1,1,Q5634768
-Name and class match,Q5634775,HMS Upright,U-class submarine,3536,Upright,U,Submarine,N 89,,1,1,Q5634775
-Name and class match,Q5634772,HMS Uproar,British U-class submarine; U-class submarine,3541,Uproar,U,Submarine,P 31,,1,1,Q5634772
+Linked by class mapping,Q5634732,HMS Unbroken,U-class submarine,3550,Unbroken,U,Submarine,P 42,,1,0,Q5634732
+Linked by class mapping,Q5634733,HMS Unbending,U-class submarine,3547,Unbending,U,Submarine,P 37,,1,0,Q5634733
+Linked by class mapping,Q5634756,HMS United,U-class submarine,3552,United,U,Submarine,P 44,,1,0,Q5634756
+Linked by class mapping,Q5634762,HMS Unrivalled,U-class submarine,3553,Unrivalled,U,Submarine,P 45,,1,0,Q5634762
+Linked by class mapping,Q5634761,HMS Universal,U-class submarine,3562,Universal,U,Submarine,P 57,,1,0,Q5634761
+Linked by class mapping,Q5634767,HMS Unshaken,U-class submarine,3559,Unshaken,U,Submarine,P 54,,1,0,Q5634767
+Linked by class mapping,Q5634771,HMS Upstart,U-class submarine,3569,Upstart,U,Submarine,P 65,,1,0,Q5634771
+Linked by class mapping,Q5634768,HMS Unsparing,U-class submarine,3560,Unsparing,U,Submarine,P 55,,1,0,Q5634768
+Linked by class mapping,Q5634775,HMS Upright,U-class submarine,3536,Upright,U,Submarine,N 89,,1,0,Q5634775
+Linked by class mapping,Q5634772,HMS Uproar,British U-class submarine; U-class submarine,3541,Uproar,U,Submarine,P 31,,1,0,Q5634772
 "Name only, no class label",Q5634778,HMS Urge,,3538,Urge,U,Submarine,N 17,27 Apr 1942,1,1,Q5634778
 "Name only, no class label",Q5634787,HMS Usurper,,3561,Usurper,U,Submarine,P 56,Oct 1943,1,1,Q5634787
 "Name only, no class label",Q5634788,HMS Utmost,,3540,Utmost,U,Submarine,N 19,Nov 1942,1,1,Q5634788
@@ -720,7 +720,7 @@ No uboat.net name match,Q163519,HMS Trincomalee,Leda-class fifth-rate frigate; L
 No uboat.net name match,Q544894,Mary Rose,,,,,,,,0,,
 No uboat.net name match,Q1300790,USS Chesapeake,Original six frigates of the United States Navy,,,,,,,0,,
 No uboat.net name match,Q1514047,Jesus of Lübeck,,,,,,,,0,,
-Name and class match,Q1564208,HMSAS Natal,Loch-class frigate,252,Natal,Loch,Frigate,K 10,,1,2,
+Linked by class mapping,Q1564208,HMSAS Natal,Loch-class frigate,252,Natal,Loch,Frigate,K 10,,1,1,Q1564208
 "Name only, no class label",Q1893673,USS Boston,,3210,Boston,Bangor,Minesweeper,J 14,,1,1,
 No uboat.net name match,Q2668798,MV Macoma,Rapana-class merchant aircraft carrier,,,,,,,0,,
 No uboat.net name match,Q2677293,MV Gadila,Rapana-class merchant aircraft carrier,,,,,,,0,,
@@ -764,8 +764,8 @@ No uboat.net name match,Q15621164,HMS Pallas,Pearl-class cruiser,,,,,,,0,,
 No uboat.net name match,Q16224148,SS Shepperton Ferry,,,,,,,,0,,
 No uboat.net name match,Q17194068,HMS Warrior,1942 Design Light Fleet Carrier,,,,,,,0,,
 No uboat.net name match,Q129990135,HMS Flora,,,,,,,,0,,
-Name and class match,Q130400961,HMS Glenarm,River-class frigate,124,Glenarm,River,Frigate,K 258,,1,1,Q130400961
-Name and class match,Q130583110,HMS Derg,River-class frigate,119,Derg,River,Frigate,K 257,,1,1,Q130583110
+Linked by class mapping,Q130400961,HMS Glenarm,River-class frigate,124,Glenarm,River,Frigate,K 258,,1,0,Q130400961
+Linked by class mapping,Q130583110,HMS Derg,River-class frigate,119,Derg,River,Frigate,K 257,,1,0,Q130583110
 Confirmed by user (spot check),Q130583113,HMS Exe,River-class frigate,94,Exe,River,Frigate,K 92,,1,1,Q130583113
 Confirmed by user (spot check),Q130583118,HMS Kale,River-class frigate,98,Kale,River,Frigate,K 241,,1,1,Q130583118
 Confirmed by user (spot check),Q130583122,HMS Ness,River-class frigate,102,Ness,River,Frigate,K 219,,1,1,Q130583122
@@ -773,34 +773,34 @@ Confirmed by user (spot check),Q130583134,HMS Rother,River-class frigate,90,Roth
 Confirmed by user (spot check),Q130583142,HMS Test,River-class frigate,96,Test,River,Frigate,K 239,,1,0,Q130583142
 Confirmed by user (spot check),Q130583149,HMS Trent,River-class frigate,145,Trent,River,Frigate,K 243,,1,2,Q130583149
 Confirmed by user (spot check),Q130583173,HMS Wear,River-class frigate,97,Wear,River,Frigate,K 230,,1,1,Q130583173
-Name and class match,Q130583186,HMS Braid,River-class frigate,150,Braid,River,Frigate,K 263,,1,1,Q130583186
-Name and class match,Q130583192,HMS Dovey,River-class frigate,7893,Dovey,River,Frigate,K 523,,1,1,Q130583192
-Name and class match,Q130583197,HMS Findhorn,River-class frigate,114,Findhorn,River,Frigate,K 301,,1,1,Q130583197
-Name and class match,Q130583213,HMS Halladale,River-class frigate,154,Halladale,River,Frigate,K 417,,1,1,Q130583213
-Name and class match,Q130583223,HMS Helford,River-class frigate,122,Helford,River,Frigate,K 252,,1,1,Q130583223
-Name and class match,Q130583226,HMS Helmsdale,River-class frigate,136,Helmsdale,River,Frigate,K 253,,1,1,Q130583226
-Name and class match,Q130583230,HMS Inver,River-class frigate,117,Inver,River,Frigate,K 302,,1,1,Q130583230
-Name and class match,Q130583235,HMS Lochy,River-class frigate,147,Lochy,River,Frigate,K 365,,1,1,Q130583235
-Name and class match,Q130583239,HMS Moyola,River-class frigate,103,Moyola,River,Frigate,K 260,,1,1,Q130583239
+Linked by class mapping,Q130583186,HMS Braid,River-class frigate,150,Braid,River,Frigate,K 263,,1,0,Q130583186
+Linked by class mapping,Q130583192,HMS Dovey,River-class frigate,7893,Dovey,River,Frigate,K 523,,1,0,Q130583192
+Linked by class mapping,Q130583197,HMS Findhorn,River-class frigate,114,Findhorn,River,Frigate,K 301,,1,0,Q130583197
+Linked by class mapping,Q130583213,HMS Halladale,River-class frigate,154,Halladale,River,Frigate,K 417,,1,0,Q130583213
+Linked by class mapping,Q130583223,HMS Helford,River-class frigate,122,Helford,River,Frigate,K 252,,1,0,Q130583223
+Linked by class mapping,Q130583226,HMS Helmsdale,River-class frigate,136,Helmsdale,River,Frigate,K 253,,1,0,Q130583226
+Linked by class mapping,Q130583230,HMS Inver,River-class frigate,117,Inver,River,Frigate,K 302,,1,0,Q130583230
+Linked by class mapping,Q130583235,HMS Lochy,River-class frigate,147,Lochy,River,Frigate,K 365,,1,0,Q130583235
+Linked by class mapping,Q130583239,HMS Moyola,River-class frigate,103,Moyola,River,Frigate,K 260,,1,0,Q130583239
 Confirmed by user (spot check),Q130583247,HMS Ribble,River-class frigate,129,Ribble (ii),River,Frigate,K 525,,1,0,Q130583247
 Confirmed by user (spot check),Q130583244,HMS Parret,River-class frigate,131,Parrett,River,Frigate,K 304,,1,0,Q130583244
-Name and class match,Q130583272,HMS Shiel,River-class frigate,134,Shiel,River,Frigate,K 305,,1,1,Q130583272
-Name and class match,Q130583279,HMS Taff,River-class frigate,143,Taff,River,Frigate,K 637,,1,1,Q130583279
-Name and class match,Q130583285,HMS Tavy,River-class frigate,126,Tavy,River,Frigate,K 272,,1,1,Q130583285
+Linked by class mapping,Q130583272,HMS Shiel,River-class frigate,134,Shiel,River,Frigate,K 305,,1,0,Q130583272
+Linked by class mapping,Q130583279,HMS Taff,River-class frigate,143,Taff,River,Frigate,K 637,,1,0,Q130583279
+Linked by class mapping,Q130583285,HMS Tavy,River-class frigate,126,Tavy,River,Frigate,K 272,,1,0,Q130583285
 Confirmed by user (spot check),Q130583289,HMS Tees,River-class frigate,133,Tees,River,Frigate,K 293,,1,0,Q130583289
-Name and class match,Q130583298,HMS Torridge,River-class frigate,141,Torridge,River,Frigate,K 292,,1,1,Q130583298
-Name and class match,Q130583308,HMS Towy,River-class frigate,123,Towy,River,Frigate,K 294,,1,1,Q130583308
-Name and class match,Q130583320,HMS Windrush,River-class frigate,137,Windrush,River,Frigate,K 370,,1,1,Q130583320
-Name and class match,Q130587781,HMS Evenlode,River-class frigate,111,Evenlode,River,Frigate,K 300,,1,1,Q130587781
+Linked by class mapping,Q130583298,HMS Torridge,River-class frigate,141,Torridge,River,Frigate,K 292,,1,0,Q130583298
+Linked by class mapping,Q130583308,HMS Towy,River-class frigate,123,Towy,River,Frigate,K 294,,1,0,Q130583308
+Linked by class mapping,Q130583320,HMS Windrush,River-class frigate,137,Windrush,River,Frigate,K 370,,1,0,Q130583320
+Linked by class mapping,Q130587781,HMS Evenlode,River-class frigate,111,Evenlode,River,Frigate,K 300,,1,0,Q130587781
 Confirmed by user (spot check),Q130596660,HMS Loch Assynt,Loch-class frigate,7820,Loch Assynt,Loch,Frigate,K 438,,1,0,Q130596660
-Name and class match,Q130596667,HMS Loch Craggie,Loch-class frigate,238,Loch Craggie,Loch,Frigate,K 609,,1,1,Q130596667
-Name and class match,Q130596674,HMS Loch Gorm,Loch-class frigate,241,Loch Gorm,Loch,Frigate,K 620,,1,1,Q130596674
-Name and class match,Q130596691,HMS Loch Ruthven,Loch-class frigate,240,Loch Ruthven,Loch,Frigate,K 645,,1,1,Q130596691
-Name and class match,Q130596688,HMS Loch Quoich,Loch-class frigate,246,Loch Quoich,Loch,Frigate,K 434,,1,1,Q130596688
-Name and class match,Q130596695,HMS Loch Scavaig,Loch-class frigate,247,Loch Scavaig,Loch,Frigate,K 648,,1,1,Q130596695
-Name and class match,Q130596712,HMS Loch Tarbert,Loch-class frigate,250,Loch Tarbert,Loch,Frigate,K 431,,1,1,Q130596712
-Name and class match,Q130596734,HMS Loch Tralaig,Loch-class frigate,251,Loch Tralaig,Loch,Frigate,K 655,,1,1,Q130596734
-Name and class match,Q130596770,HMS Loch Veyatie,Loch-class frigate,7819,Loch Veyatie,Loch,Frigate,K 658,,1,1,Q130596770
+Linked by class mapping,Q130596667,HMS Loch Craggie,Loch-class frigate,238,Loch Craggie,Loch,Frigate,K 609,,1,0,Q130596667
+Linked by class mapping,Q130596674,HMS Loch Gorm,Loch-class frigate,241,Loch Gorm,Loch,Frigate,K 620,,1,0,Q130596674
+Linked by class mapping,Q130596691,HMS Loch Ruthven,Loch-class frigate,240,Loch Ruthven,Loch,Frigate,K 645,,1,0,Q130596691
+Linked by class mapping,Q130596688,HMS Loch Quoich,Loch-class frigate,246,Loch Quoich,Loch,Frigate,K 434,,1,0,Q130596688
+Linked by class mapping,Q130596695,HMS Loch Scavaig,Loch-class frigate,247,Loch Scavaig,Loch,Frigate,K 648,,1,0,Q130596695
+Linked by class mapping,Q130596712,HMS Loch Tarbert,Loch-class frigate,250,Loch Tarbert,Loch,Frigate,K 431,,1,0,Q130596712
+Linked by class mapping,Q130596734,HMS Loch Tralaig,Loch-class frigate,251,Loch Tralaig,Loch,Frigate,K 655,,1,0,Q130596734
+Linked by class mapping,Q130596770,HMS Loch Veyatie,Loch-class frigate,7819,Loch Veyatie,Loch,Frigate,K 658,,1,0,Q130596770
 Class conflicts,Q130604314,HMS Algerine,Cherokee-class brig-sloop,3751,Algerine,Algerine,Minesweeper,J 213,15 Nov 1942,1,1,
 No uboat.net name match,Q130604315,HMS Griffon,Cherokee-class brig-sloop,,,,,,,0,,
 No uboat.net name match,Q130604313,HMS Delight,Cherokee-class brig-sloop,,,,,,,0,,
@@ -1040,7 +1040,7 @@ No uboat.net name match,Q5502234,French frigate Thétis,Nymphe-class frigate,,,,
 No uboat.net name match,Q5502235,French frigate Topaze,Gloire-class frigate,,,,,,,0,,
 No uboat.net name match,Q5502628,HMS Flora,,,,,,,,0,,
 No uboat.net name match,Q5629237,HDMS Najaden,,,,,,,,0,,
-Class conflicts,Q5631149,HMNZS Wellington,Leander-class frigate,3896,Wellington,Grimsby,Sloop,L 65 / U 65,,1,1,Q5634925
+Class conflicts,Q5631149,HMNZS Wellington,Leander-class frigate,3896,Wellington,Grimsby,Sloop,L 65 / U 65,,1,0,Q5634925
 No uboat.net name match,Q5631235,HMS Agincourt,Minotaur-class ironclad,,,,,,,0,,
 No uboat.net name match,Q5631793,HMS Carrere,,,,,,,,0,,
 No uboat.net name match,Q5631817,HMS Centurion,1650 Programme Group fourth-rate frigate,,,,,,,0,,
@@ -1171,7 +1171,7 @@ No uboat.net name match,Q5634683,HMS Trepassey,Placentia-class sloop,,,,,,,0,,
 No uboat.net name match,Q5634692,HMS Trompeuse,,,,,,,,0,,
 Class conflicts,Q5634796,HMS Valorous,Combatant-class ship-sloop,4256,Valorous,Admiralty V & W,Destroyer,L 00,,1,0,
 No uboat.net name match,Q5634879,HMS Volcano,,,,,,,,0,,
-Name and class match,Q5634925,HMS Wellington,Grimsby-class sloop-of-war,3896,Wellington,Grimsby,Sloop,L 65 / U 65,,1,1,Q5634925
+Linked by class mapping,Q5634925,HMS Wellington,Grimsby-class sloop-of-war,3896,Wellington,Grimsby,Sloop,L 65 / U 65,,1,0,Q5634925
 "Name only, no class label",Q5635000,HMS Wolfe,,3373,Wolfe,No specific class (Armed Merchant Cruiser),Armed Merchant Cruiser,F 37,,1,2,
 No uboat.net name match,Q5635036,HMS Zebra,Zebra-class sloop-of-war,,,,,,,0,,
 No uboat.net name match,Q5635037,HMS Zebra,,,,,,,,0,,
@@ -1210,7 +1210,7 @@ No uboat.net name match,Q18736952,BNS Ali Haider,Leopard-class anti-aircraft def
 No uboat.net name match,Q18748701,HMS Hawk,Drake-class sloop-of-war,,,,,,,0,,
 No uboat.net name match,Q18748719,HMS Swift,,,,,,,,0,,
 "Type only (weak, not a match)",Q18762640,HMS Alacrity,Black Swan-class sloop,3925,Alacrity,Modified Black Swan,Sloop,U 60,,1,5,
-Name and class match,Q18762798,HMS Fleetwood,Grimsby-class sloop-of-war,3905,Fleetwood,Grimsby,Sloop,L 47 / U 47,,1,1,Q18762798
+Linked by class mapping,Q18762798,HMS Fleetwood,Grimsby-class sloop-of-war,3905,Fleetwood,Grimsby,Sloop,L 47 / U 47,,1,0,Q18762798
 "Type only (weak, not a match)",Q18762833,HMS Hind,Black Swan-class sloop,3931,Hind,Modified Black Swan,Sloop,U 39,,1,3,
 "Type only (weak, not a match)",Q18762931,HMS Modeste,Black Swan-class sloop,3937,Modeste,Modified Black Swan,Sloop,U 42,,1,3,
 No uboat.net name match,Q18762928,HMS Milford,Shoreham-class sloop,,,,,,,0,,
@@ -1360,8 +1360,8 @@ No uboat.net name match,Q103901870,HMS St Briac,,,,,,,,0,,
 Confirmed by user (spot check),Q85765237,HMS Dart,River-class frigate,107,Dart,River,Frigate,K 21,,2,1,Q85765237
 Class conflicts,Q96380100,HMS Amethyst,Minerve-class frigate,6295,Amethyst,No specific class (ASW Trawler),ASW Trawler,T 12,24 Nov 1940,2,1,
 Confirmed by user (spot check),Q96380107,HMS Chelmer,River-class frigate,125,Chelmer,River,Frigate,K 221,,1,1,Q96380107
-Name and class match,Q96380108,HMS Cuckmere,River-class frigate,110,Cuckmere,River,Frigate,K 299,,1,1,Q96380108
-Name and class match,Q96380118,HMS Lagan,River-class frigate,99,Lagan,River,Frigate,K 259,,1,1,Q96380118
+Linked by class mapping,Q96380108,HMS Cuckmere,River-class frigate,110,Cuckmere,River,Frigate,K 299,,1,0,Q96380108
+Linked by class mapping,Q96380118,HMS Lagan,River-class frigate,99,Lagan,River,Frigate,K 259,,1,0,Q96380118
 "Name only, no class label",Q96380116,HMS Itchen,,100,Itchen,River,Frigate,K 227,23 Sep 1943,1,2,
 "Name only, no class label",Q96380123,HMS Mourne,,104,Mourne,River,Frigate,K 261,15 Jun 1944,1,1,Q96380123
 Confirmed by user (spot check),Q96380141,HMS Teviot,River-class frigate,109,Teviot,River,Frigate,K 222,,1,1,Q96380141
@@ -1443,7 +1443,7 @@ No uboat.net name match,Q130621665,HMS Carcass,Serpent-class bomb vessel,,,,,,,0
 No uboat.net name match,Q130621669,HMS Furnace,Serpent-class bomb vessel,,,,,,,0,,
 Class conflicts,Q130621674,HMS Comet,Serpent-class bomb vessel,6844,Comet,No specific class (MS Trawler),MS Trawler,,30 Sep 1940,1,1,
 No uboat.net name match,Q130621689,HMS Dreadful,,,,,,,,0,,
-Name and class match,Q18762696,HMS Cam,River-class frigate,139,Cam,River,Frigate,K 264,,1,1,Q18762696
+Linked by class mapping,Q18762696,HMS Cam,River-class frigate,139,Cam,River,Frigate,K 264,,1,0,Q18762696
 No uboat.net name match,Q18762786,HMS Emerald,,,,,,,,0,,
 Class conflicts,Q22681726,HMS Tribune,Tribune-class frigate,3486,Tribune,T,Submarine,N 76,,1,1,
 No uboat.net name match,Q23581680,HMS Malacca,Apollo-class fifth-rate frigate,,,,,,,0,,
@@ -4149,7 +4149,7 @@ No uboat.net name match,Q4355095,HMS Conquest,C-class light cruiser,,,,,,,0,,
 No uboat.net name match,Q4355103,HMS Constance,C-class light cruiser,,,,,,,0,,
 No uboat.net name match,Q4355100,HMS Castor,C-class light cruiser,,,,,,,0,,
 No uboat.net name match,Q4383510,HMS Phaeton,Arethusa-class light cruiser,,,,,,,0,,
-"Name only, no class label",Q910287,HMS Natal,,252,Natal,Loch,Frigate,K 10,,1,2,
+"Name only, no class label",Q910287,HMS Natal,,252,Natal,Loch,Frigate,K 10,,1,1,Q1564208
 "Name only, no class label",Q1032039,HMS Good Hope,,253,Good Hope,Loch,Frigate,K 432,,1,1,
 No uboat.net name match,Q1032063,HMS Monmouth,,,,,,,,0,,
 "Name only, no class label",Q1060785,HMS Hampshire,,6350,Hampshire,No specific class (ASW Trawler),ASW Trawler,FY 173,,1,3,

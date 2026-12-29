@@ -65,13 +65,13 @@ Undine (i),U,First Group,N 48,https://uboat.net/allies/warships/ship/3384.html,7
 Unity,U,First Group,N 66,https://uboat.net/allies/warships/ship/3385.html,29 Apr 1940,,https://uboat.net/allies/warships/class/50.html,no,,,name_collision (not a submarine: Acasta-class destroyer)
 Ursula,U,First Group,N 59,https://uboat.net/allies/warships/ship/3386.html,,Became the Soviet submarine V-4,https://uboat.net/allies/warships/class/50.html,no,,,name_collision (not a submarine: R-class destroyer)
 Umpire,U,Second Group,N 82,https://uboat.net/allies/warships/ship/3387.html,19 Jul 1941,,https://uboat.net/allies/warships/class/50.html,no,,,name_collision (not a submarine: R-class destroyer)
-Una,U,Second Group,N 87,https://uboat.net/allies/warships/ship/3388.html,,,https://uboat.net/allies/warships/class/50.html,no,Q5634731,,new_pennant
+Una,U,Second Group,N 87,https://uboat.net/allies/warships/ship/3388.html,,"Wikidata item Q5634731 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/50.html,no,Q5634731,,new_pennant_class_mapped
 Unbeaten,U,Second Group,N 93,https://uboat.net/allies/warships/ship/3389.html,11 Nov 1942,,https://uboat.net/allies/warships/class/50.html,no,Q5483413,,new_pennant
 Undaunted (i),U,Second Group,N 55,https://uboat.net/allies/warships/ship/4222.html,11 May 1941,,https://uboat.net/allies/warships/class/50.html,no,,,name_collision (not a submarine: Lively-class fifth-rate frigate)
 Union,U,Second Group,N 56,https://uboat.net/allies/warships/ship/3533.html,20 Jul 1941,,https://uboat.net/allies/warships/class/50.html,no,,,name_collision (not a submarine: Boyne-class ship of the line)
 Unique,U,Second Group,N 95,https://uboat.net/allies/warships/ship/3534.html,24 Oct 1942,,https://uboat.net/allies/warships/class/50.html,no,Q5634753,,new_pennant_unverified_item
 Upholder,U,Second Group,N 99,https://uboat.net/allies/warships/ship/3535.html,14 Apr 1942,,https://uboat.net/allies/warships/class/50.html,no,Q1748965,P37,conflict
-Upright,U,Second Group,N 89,https://uboat.net/allies/warships/ship/3536.html,,,https://uboat.net/allies/warships/class/50.html,no,Q5634775,,new_pennant
+Upright,U,Second Group,N 89,https://uboat.net/allies/warships/ship/3536.html,,"Wikidata item Q5634775 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/50.html,no,Q5634775,,new_pennant_class_mapped
 Urchin (i),U,Second Group,N 97,https://uboat.net/allies/warships/ship/3537.html,,Became the Polish submarine Sokol,https://uboat.net/allies/warships/class/50.html,no,,,name_collision (not a submarine: R-class destroyer)
 Urge,U,Second Group,N 17,https://uboat.net/allies/warships/ship/3538.html,27 Apr 1942,,https://uboat.net/allies/warships/class/50.html,no,Q5634778,,new_pennant
 Usk (i),U,Second Group,N 65,https://uboat.net/allies/warships/ship/3539.html,3 May 1941,,https://uboat.net/allies/warships/class/50.html,no,,,name_collision (not a submarine: River-class destroyer)
@@ -83,24 +83,24 @@ P 38,U,Third Group,P 38,https://uboat.net/allies/warships/ship/3548.html,23 Feb 
 P 39,U,Third Group,P 39,https://uboat.net/allies/warships/ship/3549.html,26 Mar 1942,Wikidata item Q5633661 (HMS P39) confirmed by user (British U-class submarine); previously linked to Q123739283,https://uboat.net/allies/warships/class/50.html,no,Q5633661,,new_pennant
 P 48,U,Third Group,P 48,https://uboat.net/allies/warships/ship/3555.html,25 Dec 1942,,https://uboat.net/allies/warships/class/50.html,no,Q123739283,,new_pennant
 Ultimatum,U,Third Group,P 34,https://uboat.net/allies/warships/ship/3544.html,,Wikidata item Q5634729 confirmed by user (U-class submarine),https://uboat.net/allies/warships/class/50.html,no,Q5634729,,new_pennant
-Ultor,U,Third Group,P 53,https://uboat.net/allies/warships/ship/3558.html,,,https://uboat.net/allies/warships/class/50.html,no,Q5634726,,new_pennant
-Umbra,U,Third Group,P 35,https://uboat.net/allies/warships/ship/3545.html,,,https://uboat.net/allies/warships/class/50.html,no,Q5634728,,new_pennant
-Unbending,U,Third Group,P 37,https://uboat.net/allies/warships/ship/3547.html,,,https://uboat.net/allies/warships/class/50.html,no,Q5634733,,new_pennant
-Unbroken,U,Third Group,P 42,https://uboat.net/allies/warships/ship/3550.html,,Became the Soviet submarine B-2,https://uboat.net/allies/warships/class/50.html,no,Q5634732,,new_pennant
+Ultor,U,Third Group,P 53,https://uboat.net/allies/warships/ship/3558.html,,"Wikidata item Q5634726 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/50.html,no,Q5634726,,new_pennant_class_mapped
+Umbra,U,Third Group,P 35,https://uboat.net/allies/warships/ship/3545.html,,"Wikidata item Q5634728 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/50.html,no,Q5634728,,new_pennant_class_mapped
+Unbending,U,Third Group,P 37,https://uboat.net/allies/warships/ship/3547.html,,"Wikidata item Q5634733 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/50.html,no,Q5634733,,new_pennant_class_mapped
+Unbroken,U,Third Group,P 42,https://uboat.net/allies/warships/ship/3550.html,,"Became the Soviet submarine B-2; Wikidata item Q5634732 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/50.html,no,Q5634732,,new_pennant_class_mapped
 Unison,U,Third Group,P 43,https://uboat.net/allies/warships/ship/3551.html,,Became the Soviet submarine B-3,https://uboat.net/allies/warships/class/50.html,no,Q5634755,P43,agrees
-United,U,Third Group,P 44,https://uboat.net/allies/warships/ship/3552.html,,,https://uboat.net/allies/warships/class/50.html,no,Q5634756,,new_pennant
-Universal,U,Third Group,P 57,https://uboat.net/allies/warships/ship/3562.html,,,https://uboat.net/allies/warships/class/50.html,no,Q5634761,,new_pennant
-Unrivalled,U,Third Group,P 45,https://uboat.net/allies/warships/ship/3553.html,,,https://uboat.net/allies/warships/class/50.html,no,Q5634762,,new_pennant
+United,U,Third Group,P 44,https://uboat.net/allies/warships/ship/3552.html,,"Wikidata item Q5634756 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/50.html,no,Q5634756,,new_pennant_class_mapped
+Universal,U,Third Group,P 57,https://uboat.net/allies/warships/ship/3562.html,,"Wikidata item Q5634761 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/50.html,no,Q5634761,,new_pennant_class_mapped
+Unrivalled,U,Third Group,P 45,https://uboat.net/allies/warships/ship/3553.html,,"Wikidata item Q5634762 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/50.html,no,Q5634762,,new_pennant_class_mapped
 Unruffled,U,Third Group,P 46,https://uboat.net/allies/warships/ship/3554.html,,,https://uboat.net/allies/warships/class/50.html,no,Q5634763,P46,agrees
 Unruly,U,Third Group,P 49,https://uboat.net/allies/warships/ship/3556.html,,,https://uboat.net/allies/warships/class/50.html,no,Q5634764,P49,agrees
 Unseen,U,Third Group,P 51,https://uboat.net/allies/warships/ship/3557.html,,,https://uboat.net/allies/warships/class/50.html,no,Q5634766,P51,agrees
-Unshaken,U,Third Group,P 54,https://uboat.net/allies/warships/ship/3559.html,,,https://uboat.net/allies/warships/class/50.html,no,Q5634767,,new_pennant
-Unsparing,U,Third Group,P 55,https://uboat.net/allies/warships/ship/3560.html,,,https://uboat.net/allies/warships/class/50.html,no,Q5634768,,new_pennant
+Unshaken,U,Third Group,P 54,https://uboat.net/allies/warships/ship/3559.html,,"Wikidata item Q5634767 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/50.html,no,Q5634767,,new_pennant_class_mapped
+Unsparing,U,Third Group,P 55,https://uboat.net/allies/warships/ship/3560.html,,"Wikidata item Q5634768 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/50.html,no,Q5634768,,new_pennant_class_mapped
 Unswerving,U,Third Group,P 63,https://uboat.net/allies/warships/ship/3567.html,,,https://uboat.net/allies/warships/class/50.html,no,Q5634769,P63,agrees
 Untamed,U,Third Group,P 58,https://uboat.net/allies/warships/ship/3563.html,,,https://uboat.net/allies/warships/class/50.html,no,Q1565616,P58,agrees
 Untiring,U,Third Group,P 59,https://uboat.net/allies/warships/ship/3564.html,,,https://uboat.net/allies/warships/class/50.html,no,Q5634770,Y-10; P59,agrees
-Uproar,U,Third Group,P 31,https://uboat.net/allies/warships/ship/3541.html,,,https://uboat.net/allies/warships/class/50.html,no,Q5634772,,new_pennant
-Upstart,U,Third Group,P 65,https://uboat.net/allies/warships/ship/3569.html,,,https://uboat.net/allies/warships/class/50.html,no,Q5634771,,new_pennant
+Uproar,U,Third Group,P 31,https://uboat.net/allies/warships/ship/3541.html,,"Wikidata item Q5634772 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/50.html,no,Q5634772,,new_pennant_class_mapped
+Upstart,U,Third Group,P 65,https://uboat.net/allies/warships/ship/3569.html,,"Wikidata item Q5634771 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/50.html,no,Q5634771,,new_pennant_class_mapped
 Usurper,U,Third Group,P 56,https://uboat.net/allies/warships/ship/3561.html,Oct 1943,,https://uboat.net/allies/warships/class/50.html,no,Q5634787,,new_pennant
 Uther,U,Third Group,P 62,https://uboat.net/allies/warships/ship/3566.html,,,https://uboat.net/allies/warships/class/50.html,no,Q5634789,P62,agrees
 Vandal,U,Third Group,P 64,https://uboat.net/allies/warships/ship/3568.html,24 Feb 1943,,https://uboat.net/allies/warships/class/50.html,no,Q1422470,,new_pennant
@@ -186,24 +186,24 @@ Starfish,S,First Group,19 S,https://uboat.net/allies/warships/ship/3421.html,9 J
 Sturgeon,S,First Group,N 73,https://uboat.net/allies/warships/ship/3418.html,,To the Royal Netherlands Navy as HrMs Zeehond,https://uboat.net/allies/warships/class/52.html,no,,,name_collision (not a submarine: R-class destroyer)
 Swordfish,S,First Group,N 61,https://uboat.net/allies/warships/ship/3419.html,7 Nov 1940,,https://uboat.net/allies/warships/class/52.html,no,,,name_collision (not a submarine: Swordfish-class destroyer)
 Saga,S,Fourth Group,P 257,https://uboat.net/allies/warships/ship/3471.html,,,https://uboat.net/allies/warships/class/52.html,no,Q1565302,S 161; P257,agrees
-Sanguine,S,Fourth Group,P 266,https://uboat.net/allies/warships/ship/3479.html,,,https://uboat.net/allies/warships/class/52.html,no,Q948968,,new_pennant
-Scorcher,S,Fourth Group,P 258,https://uboat.net/allies/warships/ship/3472.html,,,https://uboat.net/allies/warships/class/52.html,no,Q1565321,,new_pennant
+Sanguine,S,Fourth Group,P 266,https://uboat.net/allies/warships/ship/3479.html,,"Wikidata item Q948968 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/52.html,no,Q948968,,new_pennant_class_mapped
+Scorcher,S,Fourth Group,P 258,https://uboat.net/allies/warships/ship/3472.html,,"Wikidata item Q1565321 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/52.html,no,Q1565321,,new_pennant_class_mapped
 Sea Robin,S,Fourth Group,,https://uboat.net/allies/warships/ship/3480.html,,,https://uboat.net/allies/warships/class/52.html,yes,,,no_pennant_on_uboat
-Sea Scout,S,Fourth Group,P 253,https://uboat.net/allies/warships/ship/3467.html,,,https://uboat.net/allies/warships/class/52.html,no,Q1562030,,new_pennant
-Selene,S,Fourth Group,P 254,https://uboat.net/allies/warships/ship/3468.html,,,https://uboat.net/allies/warships/class/52.html,no,Q1404657,,new_pennant
-Seneschal,S,Fourth Group,P 255,https://uboat.net/allies/warships/ship/3469.html,,,https://uboat.net/allies/warships/class/52.html,no,Q1565348,,new_pennant
+Sea Scout,S,Fourth Group,P 253,https://uboat.net/allies/warships/ship/3467.html,,"Wikidata item Q1562030 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/52.html,no,Q1562030,,new_pennant_class_mapped
+Selene,S,Fourth Group,P 254,https://uboat.net/allies/warships/ship/3468.html,,"Wikidata item Q1404657 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/52.html,no,Q1404657,,new_pennant_class_mapped
+Seneschal,S,Fourth Group,P 255,https://uboat.net/allies/warships/ship/3469.html,,"Wikidata item Q1565348 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/52.html,no,Q1565348,,new_pennant_class_mapped
 Sentinel,S,Fourth Group,P 256,https://uboat.net/allies/warships/ship/3470.html,,,https://uboat.net/allies/warships/class/52.html,no,,,name_collision (not a submarine: Sentinel-class scout cruiser)
 Sidon,S,Fourth Group,P 259,https://uboat.net/allies/warships/ship/3473.html,16 Jun 1955,,https://uboat.net/allies/warships/class/52.html,no,Q5634333,,new_pennant_unverified_item
-Sleuth,S,Fourth Group,P 261,https://uboat.net/allies/warships/ship/3474.html,,,https://uboat.net/allies/warships/class/52.html,no,Q1391942,,new_pennant
+Sleuth,S,Fourth Group,P 261,https://uboat.net/allies/warships/ship/3474.html,,"Wikidata item Q1391942 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/52.html,no,Q1391942,,new_pennant_class_mapped
 Solent,S,Fourth Group,P 262,https://uboat.net/allies/warships/ship/3475.html,,,https://uboat.net/allies/warships/class/52.html,no,Q1565372,P262,agrees
 Spearhead,S,Fourth Group,P 263,https://uboat.net/allies/warships/ship/3476.html,,,https://uboat.net/allies/warships/class/52.html,no,Q1565386,S 162; P263,agrees
 Sprightly,S,Fourth Group,,https://uboat.net/allies/warships/ship/3481.html,,,https://uboat.net/allies/warships/class/52.html,yes,,,name_collision (not a submarine: B-class destroyer)
-Springer,S,Fourth Group,P 264,https://uboat.net/allies/warships/ship/3477.html,,,https://uboat.net/allies/warships/class/52.html,no,Q1565402,,new_pennant
+Springer,S,Fourth Group,P 264,https://uboat.net/allies/warships/ship/3477.html,,"Wikidata item Q1565402 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/52.html,no,Q1565402,,new_pennant_class_mapped
 Spur,S,Fourth Group,P 265,https://uboat.net/allies/warships/ship/3478.html,,,https://uboat.net/allies/warships/class/52.html,no,Q535817,P265; S 160,agrees
 Sturdy (ii),S,Fourth Group,P 248,https://uboat.net/allies/warships/ship/3463.html,,,https://uboat.net/allies/warships/class/52.html,no,,,name_collision (not a submarine: S-class destroyer)
 Stygian,S,Fourth Group,P 249,https://uboat.net/allies/warships/ship/3464.html,,,https://uboat.net/allies/warships/class/52.html,no,Q1565439,P249,agrees
 Subtle,S,Fourth Group,P 251,https://uboat.net/allies/warships/ship/3465.html,,,https://uboat.net/allies/warships/class/52.html,no,Q20642567,,new_pennant_unverified_item
-Supreme,S,Fourth Group,P 252,https://uboat.net/allies/warships/ship/3466.html,,,https://uboat.net/allies/warships/class/52.html,no,Q1536519,,new_pennant
+Supreme,S,Fourth Group,P 252,https://uboat.net/allies/warships/ship/3466.html,,"Wikidata item Q1536519 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/52.html,no,Q1536519,,new_pennant_class_mapped
 Surface,S,Fourth Group,,https://uboat.net/allies/warships/ship/3482.html,,,https://uboat.net/allies/warships/class/52.html,yes,,,no_pennant_on_uboat
 Surge,S,Fourth Group,,https://uboat.net/allies/warships/ship/3483.html,,,https://uboat.net/allies/warships/class/52.html,yes,,,no_pennant_on_uboat
 Salmon,S,Second Group,N 65,https://uboat.net/allies/warships/ship/3424.html,16 Jul 1940,,https://uboat.net/allies/warships/class/52.html,no,,,name_collision (not a submarine: R-class destroyer)
@@ -228,31 +228,31 @@ Saracen,S,Third Group,P 247,https://uboat.net/allies/warships/ship/3432.html,14 
 Satyr,S,Third Group,P 214,https://uboat.net/allies/warships/ship/3433.html,,,https://uboat.net/allies/warships/class/52.html,no,,,name_collision (not a submarine: R-class destroyer)
 Sceptre,S,Third Group,P 215,https://uboat.net/allies/warships/ship/3434.html,,,https://uboat.net/allies/warships/class/52.html,no,,,name_collision (modern submarine class: Swiftsure-class submarine)
 Scotsman,S,Third Group,P 243,https://uboat.net/allies/warships/ship/3459.html,,,https://uboat.net/allies/warships/class/52.html,no,,,name_collision (not a submarine: S-class destroyer)
-Scythian,S,Third Group,P 237,https://uboat.net/allies/warships/ship/3454.html,,,https://uboat.net/allies/warships/class/52.html,no,Q1360471,,new_pennant
+Scythian,S,Third Group,P 237,https://uboat.net/allies/warships/ship/3454.html,,"Wikidata item Q1360471 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/52.html,no,Q1360471,,new_pennant_class_mapped
 Sea Devil,S,Third Group,P 244,https://uboat.net/allies/warships/ship/3460.html,,,https://uboat.net/allies/warships/class/52.html,no,Q266616,P244,agrees
 Sea Nymph,S,Third Group,P 223,https://uboat.net/allies/warships/ship/3441.html,,,https://uboat.net/allies/warships/class/52.html,no,Q1565336,P223,agrees
-Sea Rover,S,Third Group,P 218,https://uboat.net/allies/warships/ship/3437.html,,,https://uboat.net/allies/warships/class/52.html,no,Q1565339,,new_pennant
+Sea Rover,S,Third Group,P 218,https://uboat.net/allies/warships/ship/3437.html,,"Wikidata item Q1565339 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/52.html,no,Q1565339,,new_pennant_class_mapped
 Seadog,S,Third Group,P 216,https://uboat.net/allies/warships/ship/3435.html,,,https://uboat.net/allies/warships/class/52.html,no,Q1565334,,new_pennant
 Seraph,S,Third Group,P 219,https://uboat.net/allies/warships/ship/3438.html,,,https://uboat.net/allies/warships/class/52.html,no,,,name_collision (not a submarine: S-class destroyer)
 Shakespeare,S,Third Group,P 221,https://uboat.net/allies/warships/ship/3439.html,,,https://uboat.net/allies/warships/class/52.html,no,,,name_collision (not a submarine: Thornycroft type destroyer leader)
-Shalimar,S,Third Group,P 242,https://uboat.net/allies/warships/ship/3458.html,,,https://uboat.net/allies/warships/class/52.html,no,Q1565351,,new_pennant
+Shalimar,S,Third Group,P 242,https://uboat.net/allies/warships/ship/3458.html,,"Wikidata item Q1565351 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/52.html,no,Q1565351,,new_pennant_class_mapped
 Sibyl,S,Third Group,P 217,https://uboat.net/allies/warships/ship/3436.html,,,https://uboat.net/allies/warships/class/52.html,no,,,name_collision (not a submarine: Enterprise-class sixth-rate frigate)
 Sickle,S,Third Group,P 224,https://uboat.net/allies/warships/ship/3442.html,Jun 1944,,https://uboat.net/allies/warships/class/52.html,no,Q1565360,,new_pennant
 Simoom,S,Third Group,P 225,https://uboat.net/allies/warships/ship/3443.html,Nov 1943,,https://uboat.net/allies/warships/class/52.html,no,Q65068087,,new_pennant_unverified_item
 Sirdar,S,Third Group,P 226,https://uboat.net/allies/warships/ship/3444.html,,,https://uboat.net/allies/warships/class/52.html,no,,,name_collision (not a submarine: S-class destroyer)
 Spark,S,Third Group,P 236,https://uboat.net/allies/warships/ship/3453.html,,,https://uboat.net/allies/warships/class/52.html,no,Q1565384,P236,agrees
-Spirit,S,Third Group,P 245,https://uboat.net/allies/warships/ship/3461.html,,,https://uboat.net/allies/warships/class/52.html,no,Q1511276,,new_pennant
+Spirit,S,Third Group,P 245,https://uboat.net/allies/warships/ship/3461.html,,"Wikidata item Q1511276 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/52.html,no,Q1511276,,new_pennant_class_mapped
 Spiteful,S,Third Group,P 227,https://uboat.net/allies/warships/ship/3445.html,,,https://uboat.net/allies/warships/class/52.html,no,,,name_collision (not a submarine: Acute-class gun-brig)
 Splendid,S,Third Group,P 228,https://uboat.net/allies/warships/ship/3446.html,21 Apr 1943,,https://uboat.net/allies/warships/class/52.html,no,,,name_collision (modern submarine class: Swiftsure-class submarine)
-Sportsman,S,Third Group,P 229,https://uboat.net/allies/warships/ship/3447.html,,,https://uboat.net/allies/warships/class/52.html,no,Q1565399,,new_pennant
-Statesman,S,Third Group,P 246,https://uboat.net/allies/warships/ship/3462.html,,,https://uboat.net/allies/warships/class/52.html,no,Q1451657,,new_pennant
-Stoic,S,Third Group,P 231,https://uboat.net/allies/warships/ship/3448.html,,,https://uboat.net/allies/warships/class/52.html,no,Q1337006,,new_pennant
+Sportsman,S,Third Group,P 229,https://uboat.net/allies/warships/ship/3447.html,,"Wikidata item Q1565399 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/52.html,no,Q1565399,,new_pennant_class_mapped
+Statesman,S,Third Group,P 246,https://uboat.net/allies/warships/ship/3462.html,,"Wikidata item Q1451657 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/52.html,no,Q1451657,,new_pennant_class_mapped
+Stoic,S,Third Group,P 231,https://uboat.net/allies/warships/ship/3448.html,,"Wikidata item Q1337006 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/52.html,no,Q1337006,,new_pennant_class_mapped
 Stonehenge,S,Third Group,P 232,https://uboat.net/allies/warships/ship/3449.html,22 Mar 1944,,https://uboat.net/allies/warships/class/52.html,no,,,name_collision (not a submarine: S-class destroyer)
-Storm,S,Third Group,P 233,https://uboat.net/allies/warships/ship/3450.html,,,https://uboat.net/allies/warships/class/52.html,no,Q1565427,,new_pennant
+Storm,S,Third Group,P 233,https://uboat.net/allies/warships/ship/3450.html,,"Wikidata item Q1565427 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/52.html,no,Q1565427,,new_pennant_class_mapped
 Stratagem,S,Third Group,P 234,https://uboat.net/allies/warships/ship/3451.html,22 Nov 1944,,https://uboat.net/allies/warships/class/52.html,no,Q1551211,P234,agrees
 Strongbow,S,Third Group,P 235,https://uboat.net/allies/warships/ship/3452.html,,,https://uboat.net/allies/warships/class/52.html,no,,,name_collision (not a submarine: Yarrow R-class destroyer)
 Stubborn,S,Third Group,P 238,https://uboat.net/allies/warships/ship/3455.html,,,https://uboat.net/allies/warships/class/52.html,no,Q1565431,,new_pennant
-Surf,S,Third Group,P 239,https://uboat.net/allies/warships/ship/3456.html,,,https://uboat.net/allies/warships/class/52.html,no,Q1565457,,new_pennant
+Surf,S,Third Group,P 239,https://uboat.net/allies/warships/ship/3456.html,,"Wikidata item Q1565457 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/52.html,no,Q1565457,,new_pennant_class_mapped
 Syrtis,S,Third Group,P 241,https://uboat.net/allies/warships/ship/3457.html,Mar 1944,,https://uboat.net/allies/warships/class/52.html,no,Q1304106,P241,agrees
 LCT 1,LCT (Mk 1),,,https://uboat.net/allies/warships/ship/13637.html,1941,pennant not given on uboat.net; LCT number is part of the name,https://uboat.net/allies/warships/class/682.html,no,,,no_pennant_on_uboat
 LCT 2,LCT (Mk 1),,,https://uboat.net/allies/warships/ship/17580.html,12 Oct 1941,pennant not given on uboat.net; LCT number is part of the name,https://uboat.net/allies/warships/class/682.html,no,,,no_pennant_on_uboat
@@ -3165,7 +3165,7 @@ Loch Badcall,Loch,,,https://uboat.net/allies/warships/ship/7843.html,,,https://u
 Loch Caroy,Loch,,,https://uboat.net/allies/warships/ship/7844.html,,,https://uboat.net/allies/warships/class/6.html,yes,,,not_on_wikidata
 Loch Clunie,Loch,,K 607,https://uboat.net/allies/warships/ship/7823.html,,,https://uboat.net/allies/warships/class/6.html,yes,,,not_on_wikidata
 Loch Coulside,Loch,,,https://uboat.net/allies/warships/ship/13371.html,,,https://uboat.net/allies/warships/class/6.html,yes,,,not_on_wikidata
-Loch Craggie,Loch,,K 609,https://uboat.net/allies/warships/ship/238.html,,,https://uboat.net/allies/warships/class/6.html,no,Q130596667,,new_pennant_unverified_item (no class check: class not on Wikidata)
+Loch Craggie,Loch,,K 609,https://uboat.net/allies/warships/ship/238.html,,"Wikidata item Q130596667 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/6.html,no,Q130596667,,new_pennant_class_mapped
 Loch Creran,Loch,,,https://uboat.net/allies/warships/ship/7835.html,,,https://uboat.net/allies/warships/class/6.html,yes,,,not_on_wikidata
 Loch Doine,Loch,,,https://uboat.net/allies/warships/ship/7836.html,,,https://uboat.net/allies/warships/class/6.html,yes,,,not_on_wikidata
 Loch Dunvegan,Loch,,K 425,https://uboat.net/allies/warships/ship/234.html,,,https://uboat.net/allies/warships/class/6.html,no,Q5633161,K425,agrees
@@ -3182,7 +3182,7 @@ Loch Garve,Loch,,K 617,https://uboat.net/allies/warships/ship/7826.html,,,https:
 Loch Glashan,Loch,,K 618,https://uboat.net/allies/warships/ship/13366.html,,,https://uboat.net/allies/warships/class/6.html,yes,,,not_on_wikidata
 Loch Glendhu,Loch,,K 619,https://uboat.net/allies/warships/ship/249.html,,,https://uboat.net/allies/warships/class/6.html,no,Q5633165,K619,agrees
 Loch Goil,Loch,,,https://uboat.net/allies/warships/ship/7857.html,,,https://uboat.net/allies/warships/class/6.html,yes,,,not_on_wikidata
-Loch Gorm,Loch,,K 620,https://uboat.net/allies/warships/ship/241.html,,,https://uboat.net/allies/warships/class/6.html,no,Q130596674,,new_pennant_unverified_item (no class check: class not on Wikidata)
+Loch Gorm,Loch,,K 620,https://uboat.net/allies/warships/ship/241.html,,"Wikidata item Q130596674 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/6.html,no,Q130596674,,new_pennant_class_mapped
 Loch Griam,Loch,,K 621,https://uboat.net/allies/warships/ship/7828.html,,,https://uboat.net/allies/warships/class/6.html,yes,,,not_on_wikidata
 Loch Harport,Loch,,,https://uboat.net/allies/warships/ship/13370.html,,,https://uboat.net/allies/warships/class/6.html,yes,,,not_on_wikidata
 Loch Harray,Loch,,K 623,https://uboat.net/allies/warships/ship/7830.html,,,https://uboat.net/allies/warships/class/6.html,yes,,,not_on_wikidata
@@ -3210,11 +3210,11 @@ Loch Morlich,Loch,,K 517,https://uboat.net/allies/warships/ship/13369.html,,,htt
 Loch Nell,Loch,,K 641,https://uboat.net/allies/warships/ship/7846.html,,,https://uboat.net/allies/warships/class/6.html,yes,,,not_on_wikidata
 Loch Odairn,Loch,,K 642,https://uboat.net/allies/warships/ship/7847.html,,,https://uboat.net/allies/warships/class/6.html,yes,,,not_on_wikidata
 Loch Ossian,Loch,,K 643,https://uboat.net/allies/warships/ship/7834.html,,,https://uboat.net/allies/warships/class/6.html,yes,,,not_on_wikidata
-Loch Quoich,Loch,,K 434,https://uboat.net/allies/warships/ship/246.html,,,https://uboat.net/allies/warships/class/6.html,no,Q130596688,,new_pennant_unverified_item (no class check: class not on Wikidata)
+Loch Quoich,Loch,,K 434,https://uboat.net/allies/warships/ship/246.html,,"Wikidata item Q130596688 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/6.html,no,Q130596688,,new_pennant_class_mapped
 Loch Ronald,Loch,,,https://uboat.net/allies/warships/ship/7863.html,,,https://uboat.net/allies/warships/class/6.html,yes,,,not_on_wikidata
-Loch Ruthven,Loch,,K 645,https://uboat.net/allies/warships/ship/240.html,,,https://uboat.net/allies/warships/class/6.html,no,Q130596691,,new_pennant_unverified_item (no class check: class not on Wikidata)
+Loch Ruthven,Loch,,K 645,https://uboat.net/allies/warships/ship/240.html,,"Wikidata item Q130596691 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/6.html,no,Q130596691,,new_pennant_class_mapped
 Loch Ryan,Loch,,K 646,https://uboat.net/allies/warships/ship/7841.html,,,https://uboat.net/allies/warships/class/6.html,yes,,,not_on_wikidata
-Loch Scavaig,Loch,,K 648,https://uboat.net/allies/warships/ship/247.html,,,https://uboat.net/allies/warships/class/6.html,no,Q130596695,,new_pennant_unverified_item (no class check: class not on Wikidata)
+Loch Scavaig,Loch,,K 648,https://uboat.net/allies/warships/ship/247.html,,"Wikidata item Q130596695 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/6.html,no,Q130596695,,new_pennant_class_mapped
 Loch Scridain,Loch,,K 649,https://uboat.net/allies/warships/ship/13367.html,,,https://uboat.net/allies/warships/class/6.html,yes,,,not_on_wikidata
 Loch Seaforth,Loch,,,https://uboat.net/allies/warships/ship/13372.html,,,https://uboat.net/allies/warships/class/6.html,yes,,,not_on_wikidata
 Loch Sheallag,Loch,,,https://uboat.net/allies/warships/ship/7864.html,,,https://uboat.net/allies/warships/class/6.html,yes,,,not_on_wikidata
@@ -3228,15 +3228,15 @@ Loch Striven,Loch,,,https://uboat.net/allies/warships/ship/7867.html,,,https://u
 Loch Sunart,Loch,,,https://uboat.net/allies/warships/ship/7868.html,,,https://uboat.net/allies/warships/class/6.html,yes,,,not_on_wikidata
 Loch Swin,Loch,,,https://uboat.net/allies/warships/ship/7869.html,,,https://uboat.net/allies/warships/class/6.html,yes,,,not_on_wikidata
 Loch Tanna,Loch,,K 652,https://uboat.net/allies/warships/ship/7849.html,,,https://uboat.net/allies/warships/class/6.html,yes,,,not_on_wikidata
-Loch Tarbert,Loch,,K 431,https://uboat.net/allies/warships/ship/250.html,,,https://uboat.net/allies/warships/class/6.html,no,Q130596712,,new_pennant_unverified_item (no class check: class not on Wikidata)
+Loch Tarbert,Loch,,K 431,https://uboat.net/allies/warships/ship/250.html,,"Wikidata item Q130596712 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/6.html,no,Q130596712,,new_pennant_class_mapped
 Loch Tilt,Loch,,K 653,https://uboat.net/allies/warships/ship/7842.html,,,https://uboat.net/allies/warships/class/6.html,yes,,,not_on_wikidata
 Loch Torridon,Loch,,K 654,https://uboat.net/allies/warships/ship/7821.html,,,https://uboat.net/allies/warships/class/6.html,yes,,,not_on_wikidata
-Loch Tralaig,Loch,,K 655,https://uboat.net/allies/warships/ship/251.html,,,https://uboat.net/allies/warships/class/6.html,no,Q130596734,,new_pennant_unverified_item (no class check: class not on Wikidata)
+Loch Tralaig,Loch,,K 655,https://uboat.net/allies/warships/ship/251.html,,"Wikidata item Q130596734 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/6.html,no,Q130596734,,new_pennant_class_mapped
 Loch Tummell,Loch,,,https://uboat.net/allies/warships/ship/7870.html,,,https://uboat.net/allies/warships/class/6.html,yes,,,not_on_wikidata
 Loch Urigill,Loch,,K 656,https://uboat.net/allies/warships/ship/7850.html,,,https://uboat.net/allies/warships/class/6.html,yes,,,not_on_wikidata
 Loch Vanavie,Loch,,,https://uboat.net/allies/warships/ship/7871.html,,,https://uboat.net/allies/warships/class/6.html,yes,,,not_on_wikidata
 Loch Vennacher,Loch,,K 657,https://uboat.net/allies/warships/ship/7851.html,,,https://uboat.net/allies/warships/class/6.html,yes,,,not_on_wikidata
-Loch Veyatie,Loch,,K 658,https://uboat.net/allies/warships/ship/7819.html,,,https://uboat.net/allies/warships/class/6.html,no,Q130596770,,new_pennant_unverified_item (no class check: class not on Wikidata)
+Loch Veyatie,Loch,,K 658,https://uboat.net/allies/warships/ship/7819.html,,"Wikidata item Q130596770 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/6.html,no,Q130596770,,new_pennant_class_mapped
 Loch Watten,Loch,,K 659,https://uboat.net/allies/warships/ship/7852.html,,,https://uboat.net/allies/warships/class/6.html,yes,,,not_on_wikidata
 Anguilla,Colony,,K 500,https://uboat.net/allies/warships/ship/274.html,,,https://uboat.net/allies/warships/class/8.html,no,Q6089961,K500,agrees
 Antigua,Colony,,K 501,https://uboat.net/allies/warships/ship/275.html,,,https://uboat.net/allies/warships/class/8.html,no,,,name_collision (ambiguous: 4 Wikidata items share this name)
@@ -3346,35 +3346,35 @@ Awe,River,,K 526,https://uboat.net/allies/warships/ship/152.html,,,https://uboat
 Ballinderry,River,,K 255,https://uboat.net/allies/warships/ship/115.html,,,https://uboat.net/allies/warships/class/5.html,no,Q95965972,K255,agrees
 Bann,River,,K 256,https://uboat.net/allies/warships/ship/118.html,,,https://uboat.net/allies/warships/class/5.html,no,Q130609811,,new_pennant_unverified_item (no class check: class not on Wikidata)
 Barle,River,,K 298,https://uboat.net/allies/warships/ship/106.html,,,https://uboat.net/allies/warships/class/5.html,no,Q18913258,K298,agrees
-Braid,River,,K 263,https://uboat.net/allies/warships/ship/150.html,,To the Free French as L'Aventure,https://uboat.net/allies/warships/class/5.html,no,Q130583186,,new_pennant_unverified_item (no class check: class not on Wikidata)
-Cam,River,,K 264,https://uboat.net/allies/warships/ship/139.html,,,https://uboat.net/allies/warships/class/5.html,no,Q18762696,,new_pennant_unverified_item (no class check: class not on Wikidata)
+Braid,River,,K 263,https://uboat.net/allies/warships/ship/150.html,,"To the Free French as L'Aventure; Wikidata item Q130583186 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/5.html,no,Q130583186,,new_pennant_class_mapped
+Cam,River,,K 264,https://uboat.net/allies/warships/ship/139.html,,"Wikidata item Q18762696 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/5.html,no,Q18762696,,new_pennant_class_mapped
 Chelmer,River,,K 221,https://uboat.net/allies/warships/ship/125.html,,Wikidata item Q96380107 confirmed by user (River-class frigate),https://uboat.net/allies/warships/class/5.html,no,Q96380107,,new_pennant
-Cuckmere,River,,K 299,https://uboat.net/allies/warships/ship/110.html,,,https://uboat.net/allies/warships/class/5.html,no,Q96380108,,new_pennant_unverified_item (no class check: class not on Wikidata)
+Cuckmere,River,,K 299,https://uboat.net/allies/warships/ship/110.html,,"Wikidata item Q96380108 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/5.html,no,Q96380108,,new_pennant_class_mapped
 Dart,River,,K 21,https://uboat.net/allies/warships/ship/107.html,,Wikidata item Q85765237 confirmed by user (River-class frigate),https://uboat.net/allies/warships/class/5.html,no,Q85765237,,new_pennant
-Derg,River,,K 257,https://uboat.net/allies/warships/ship/119.html,,,https://uboat.net/allies/warships/class/5.html,no,Q130583110,,new_pennant_unverified_item (no class check: class not on Wikidata)
+Derg,River,,K 257,https://uboat.net/allies/warships/ship/119.html,,"Wikidata item Q130583110 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/5.html,no,Q130583110,,new_pennant_class_mapped
 Deveron,River,,K 265,https://uboat.net/allies/warships/ship/108.html,,,https://uboat.net/allies/warships/class/5.html,no,,,not_on_wikidata
-Dovey,River,,K 523,https://uboat.net/allies/warships/ship/7893.html,,,https://uboat.net/allies/warships/class/5.html,no,Q130583192,,new_pennant_unverified_item (no class check: class not on Wikidata)
+Dovey,River,,K 523,https://uboat.net/allies/warships/ship/7893.html,,"Wikidata item Q130583192 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/5.html,no,Q130583192,,new_pennant_class_mapped
 Ettrick,River,,K 254,https://uboat.net/allies/warships/ship/121.html,,To the Royal Canadian Navy as Ettrick,https://uboat.net/allies/warships/class/5.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
-Evenlode,River,,K 300,https://uboat.net/allies/warships/ship/111.html,,,https://uboat.net/allies/warships/class/5.html,no,Q130587781,,new_pennant_unverified_item (no class check: class not on Wikidata)
+Evenlode,River,,K 300,https://uboat.net/allies/warships/ship/111.html,,"Wikidata item Q130587781 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/5.html,no,Q130587781,,new_pennant_class_mapped
 Exe,River,,K 92,https://uboat.net/allies/warships/ship/94.html,,Wikidata item Q130583113 confirmed by user (River-class frigate),https://uboat.net/allies/warships/class/5.html,no,Q130583113,,new_pennant
 Fal,River,,K 266,https://uboat.net/allies/warships/ship/112.html,,,https://uboat.net/allies/warships/class/5.html,no,,,not_on_wikidata
-Findhorn,River,,K 301,https://uboat.net/allies/warships/ship/114.html,,,https://uboat.net/allies/warships/class/5.html,no,Q130583197,,new_pennant_unverified_item (no class check: class not on Wikidata)
+Findhorn,River,,K 301,https://uboat.net/allies/warships/ship/114.html,,"Wikidata item Q130583197 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/5.html,no,Q130583197,,new_pennant_class_mapped
 Frome,River,,K 267,https://uboat.net/allies/warships/ship/135.html,,To the Free French as L'Escarmouche,https://uboat.net/allies/warships/class/5.html,no,,,not_on_wikidata
-Glenarm,River,,K 258,https://uboat.net/allies/warships/ship/124.html,,To the Free French as Croix de Lorraine,https://uboat.net/allies/warships/class/5.html,no,Q130400961,,new_pennant_unverified_item (no class check: class not on Wikidata)
-Halladale,River,,K 417,https://uboat.net/allies/warships/ship/154.html,,,https://uboat.net/allies/warships/class/5.html,no,Q130583213,,new_pennant_unverified_item (no class check: class not on Wikidata)
-Helford,River,,K 252,https://uboat.net/allies/warships/ship/122.html,,,https://uboat.net/allies/warships/class/5.html,no,Q130583223,,new_pennant_unverified_item (no class check: class not on Wikidata)
-Helmsdale,River,,K 253,https://uboat.net/allies/warships/ship/136.html,,,https://uboat.net/allies/warships/class/5.html,no,Q130583226,,new_pennant_unverified_item (no class check: class not on Wikidata)
-Inver,River,,K 302,https://uboat.net/allies/warships/ship/117.html,,,https://uboat.net/allies/warships/class/5.html,no,Q130583230,,new_pennant_unverified_item (no class check: class not on Wikidata)
+Glenarm,River,,K 258,https://uboat.net/allies/warships/ship/124.html,,"To the Free French as Croix de Lorraine; Wikidata item Q130400961 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/5.html,no,Q130400961,,new_pennant_class_mapped
+Halladale,River,,K 417,https://uboat.net/allies/warships/ship/154.html,,"Wikidata item Q130583213 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/5.html,no,Q130583213,,new_pennant_class_mapped
+Helford,River,,K 252,https://uboat.net/allies/warships/ship/122.html,,"Wikidata item Q130583223 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/5.html,no,Q130583223,,new_pennant_class_mapped
+Helmsdale,River,,K 253,https://uboat.net/allies/warships/ship/136.html,,"Wikidata item Q130583226 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/5.html,no,Q130583226,,new_pennant_class_mapped
+Inver,River,,K 302,https://uboat.net/allies/warships/ship/117.html,,"Wikidata item Q130583230 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/5.html,no,Q130583230,,new_pennant_class_mapped
 Itchen,River,,K 227,https://uboat.net/allies/warships/ship/100.html,23 Sep 1943,,https://uboat.net/allies/warships/class/5.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
 Jed,River,,K 235,https://uboat.net/allies/warships/ship/101.html,,,https://uboat.net/allies/warships/class/5.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
 Kale,River,,K 241,https://uboat.net/allies/warships/ship/98.html,,Wikidata item Q130583118 confirmed by user (River-class frigate),https://uboat.net/allies/warships/class/5.html,no,Q130583118,,new_pennant
-Lagan,River,,K 259,https://uboat.net/allies/warships/ship/99.html,,,https://uboat.net/allies/warships/class/5.html,no,Q96380118,,new_pennant_unverified_item (no class check: class not on Wikidata)
-Lochy,River,,K 365,https://uboat.net/allies/warships/ship/147.html,,,https://uboat.net/allies/warships/class/5.html,no,Q130583235,,new_pennant_unverified_item (no class check: class not on Wikidata)
+Lagan,River,,K 259,https://uboat.net/allies/warships/ship/99.html,,"Wikidata item Q96380118 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/5.html,no,Q96380118,,new_pennant_class_mapped
+Lochy,River,,K 365,https://uboat.net/allies/warships/ship/147.html,,"Wikidata item Q130583235 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/5.html,no,Q130583235,,new_pennant_class_mapped
 Lossie,River,,K 303,https://uboat.net/allies/warships/ship/130.html,,,https://uboat.net/allies/warships/class/5.html,no,Q5633190,K303,agrees
 Meon,River,,K 269,https://uboat.net/allies/warships/ship/140.html,,"To the Royal Canadian Navy as HMCS Meon; Also uboat.net ship/5693 (HMCS Meon K269; built for RN, RCN from Feb 1944)",https://uboat.net/allies/warships/class/5.html,no,Q18161798,K269,agrees
 Monnow,River,,K 441,https://uboat.net/allies/warships/ship/151.html,,"To the Royal Canadian Navy as Monnow; Also uboat.net ship/5694 (HMCS Monnow K441; built for RN, RCN loan 1944, returned RN 1945)",https://uboat.net/allies/warships/class/5.html,no,Q18347843,K441; F338,agrees
 Mourne,River,,K 261,https://uboat.net/allies/warships/ship/104.html,15 Jun 1944,,https://uboat.net/allies/warships/class/5.html,no,Q96380123,,new_pennant_unverified_item (no class check: class not on Wikidata)
-Moyola,River,,K 260,https://uboat.net/allies/warships/ship/103.html,,To the Free French as Tonkinois,https://uboat.net/allies/warships/class/5.html,no,Q130583239,,new_pennant_unverified_item (no class check: class not on Wikidata)
+Moyola,River,,K 260,https://uboat.net/allies/warships/ship/103.html,,"To the Free French as Tonkinois; Wikidata item Q130583239 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/5.html,no,Q130583239,,new_pennant_class_mapped
 Nadder,River,,K 392,https://uboat.net/allies/warships/ship/144.html,,,https://uboat.net/allies/warships/class/5.html,no,Q5633470,K392,agrees
 Naver,River,,,https://uboat.net/allies/warships/ship/13340.html,,,https://uboat.net/allies/warships/class/5.html,yes,,,not_on_wikidata
 Nene,River,,K 270,https://uboat.net/allies/warships/ship/116.html,,"To the Royal Canadian Navy as HMCS Nene; Also uboat.net ship/5695 (HMCS Nene, K 270; same hull, RCN service 1944-45)",https://uboat.net/allies/warships/class/5.html,no,,,not_on_wikidata
@@ -3386,24 +3386,24 @@ Plym,River,,K 271,https://uboat.net/allies/warships/ship/120.html,,,https://uboa
 Ribble (i),River,,K 251,https://uboat.net/allies/warships/ship/7883.html,,To the Royal Netherlands Navy as HrMs Johan Maurits van Nassau,https://uboat.net/allies/warships/class/5.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
 Ribble (ii),River,,K 525,https://uboat.net/allies/warships/ship/129.html,,"To the Royal Canadian Navy as HMCS Ribble; Wikidata item Q130583247 confirmed by user (River-class frigate, Ribble (ii))",https://uboat.net/allies/warships/class/5.html,no,Q130583247,,new_pennant
 Rother,River,,K 224,https://uboat.net/allies/warships/ship/90.html,,Wikidata item Q130583134 confirmed by user (River-class frigate),https://uboat.net/allies/warships/class/5.html,no,Q130583134,,new_pennant
-Shiel,River,,K 305,https://uboat.net/allies/warships/ship/134.html,,,https://uboat.net/allies/warships/class/5.html,no,Q130583272,,new_pennant_unverified_item (no class check: class not on Wikidata)
+Shiel,River,,K 305,https://uboat.net/allies/warships/ship/134.html,,"Wikidata item Q130583272 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/5.html,no,Q130583272,,new_pennant_class_mapped
 Spey,River,,K 246,https://uboat.net/allies/warships/ship/91.html,,,https://uboat.net/allies/warships/class/5.html,no,,,name_collision (ambiguous: 3 Wikidata items share this name)
 Swale,River,,K 217,https://uboat.net/allies/warships/ship/92.html,,To South Africa as Swale,https://uboat.net/allies/warships/class/5.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
-Taff,River,,K 637,https://uboat.net/allies/warships/ship/143.html,,,https://uboat.net/allies/warships/class/5.html,no,Q130583279,,new_pennant_unverified_item (no class check: class not on Wikidata)
-Tavy,River,,K 272,https://uboat.net/allies/warships/ship/126.html,,,https://uboat.net/allies/warships/class/5.html,no,Q130583285,,new_pennant_unverified_item (no class check: class not on Wikidata)
+Taff,River,,K 637,https://uboat.net/allies/warships/ship/143.html,,"Wikidata item Q130583279 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/5.html,no,Q130583279,,new_pennant_class_mapped
+Tavy,River,,K 272,https://uboat.net/allies/warships/ship/126.html,,"Wikidata item Q130583285 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/5.html,no,Q130583285,,new_pennant_class_mapped
 Tay,River,,K 232,https://uboat.net/allies/warships/ship/93.html,,,https://uboat.net/allies/warships/class/5.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
 Tees,River,,K 293,https://uboat.net/allies/warships/ship/133.html,,Wikidata item Q130583289 confirmed by user (River-class frigate),https://uboat.net/allies/warships/class/5.html,no,Q130583289,,new_pennant
 Teme,River,,K 458,https://uboat.net/allies/warships/ship/149.html,,"To the Royal Canadian Navy as Teme; Also uboat.net ship/5697 (HMCS Teme, K 458; RCN page for the same hull, transferred 28 Feb 1944)",https://uboat.net/allies/warships/class/5.html,no,Q25171791,K458,agrees
 Test,River,,K 239,https://uboat.net/allies/warships/ship/96.html,,Wikidata item Q130583142 confirmed by user (River-class frigate),https://uboat.net/allies/warships/class/5.html,no,Q130583142,,new_pennant
 Teviot,River,,K 222,https://uboat.net/allies/warships/ship/109.html,,"To South Africa as Teviot; Also uboat.net ship/7881 (HMSAS Teviot, K 222; South African loan 1945-46); Wikidata item Q96380141 confirmed by user (River-class frigate)",https://uboat.net/allies/warships/class/5.html,no,Q96380141,,new_pennant
-Torridge,River,,K 292,https://uboat.net/allies/warships/ship/141.html,,To the Free French as La Surprise,https://uboat.net/allies/warships/class/5.html,no,Q130583298,,new_pennant_unverified_item (no class check: class not on Wikidata)
-Towy,River,,K 294,https://uboat.net/allies/warships/ship/123.html,,,https://uboat.net/allies/warships/class/5.html,no,Q130583308,,new_pennant_unverified_item (no class check: class not on Wikidata)
+Torridge,River,,K 292,https://uboat.net/allies/warships/ship/141.html,,"To the Free French as La Surprise; Wikidata item Q130583298 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/5.html,no,Q130583298,,new_pennant_class_mapped
+Towy,River,,K 294,https://uboat.net/allies/warships/ship/123.html,,"Wikidata item Q130583308 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/5.html,no,Q130583308,,new_pennant_class_mapped
 Trent,River,,K 243,https://uboat.net/allies/warships/ship/145.html,,Wikidata item Q130583149 confirmed by user (River-class frigate),https://uboat.net/allies/warships/class/5.html,no,Q130583149,,new_pennant
 Tweed,River,,K 250,https://uboat.net/allies/warships/ship/113.html,7 Jan 1944,,https://uboat.net/allies/warships/class/5.html,no,,,name_collision (ambiguous: 4 Wikidata items share this name)
 Usk (ii),River,,K 295,https://uboat.net/allies/warships/ship/127.html,,,https://uboat.net/allies/warships/class/5.html,no,,,name_collision (ambiguous: 3 Wikidata items share this name)
 Waveney,River,,K 248,https://uboat.net/allies/warships/ship/95.html,,,https://uboat.net/allies/warships/class/5.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
 Wear,River,,K 230,https://uboat.net/allies/warships/ship/97.html,,Wikidata item Q130583173 confirmed by user (River-class frigate),https://uboat.net/allies/warships/class/5.html,no,Q130583173,,new_pennant
-Windrush,River,,K 370,https://uboat.net/allies/warships/ship/137.html,,To the Free French as La Découverte,https://uboat.net/allies/warships/class/5.html,no,Q130583320,,new_pennant_unverified_item (no class check: class not on Wikidata)
+Windrush,River,,K 370,https://uboat.net/allies/warships/ship/137.html,,"To the Free French as La Découverte; Wikidata item Q130583320 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/5.html,no,Q130583320,,new_pennant_class_mapped
 Wye,River,,K 371,https://uboat.net/allies/warships/ship/142.html,,,https://uboat.net/allies/warships/class/5.html,no,Q130611094,,new_pennant_unverified_item (no class check: class not on Wikidata)
 Sabre,Admiralty S,,H 18,https://uboat.net/allies/warships/ship/4234.html,,,https://uboat.net/allies/warships/class/20.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
 Saladin,Admiralty S,,H 54,https://uboat.net/allies/warships/ship/4235.html,,,https://uboat.net/allies/warships/class/20.html,no,Q11861029,,new_pennant_unverified_item (no class check: class not on Wikidata)
@@ -4350,12 +4350,12 @@ Totland,Banff,,Y 88,https://uboat.net/allies/warships/ship/47.html,,,https://ubo
 Walney,Banff,,Y 04,https://uboat.net/allies/warships/ship/48.html,8 Nov 1942,,https://uboat.net/allies/warships/class/3.html,no,,,not_on_wikidata
 Aberdeen,Grimsby,,L 97 / U 97,https://uboat.net/allies/warships/ship/3904.html,,,https://uboat.net/allies/warships/class/142.html,no,Q305470,U97; L97,agrees
 Deptford,Grimsby,,L 53 / U 53,https://uboat.net/allies/warships/ship/3897.html,,Wikidata item Q1496831 confirmed by user (Grimsby-class sloop),https://uboat.net/allies/warships/class/142.html,no,Q1496831,,new_pennant
-Fleetwood,Grimsby,,L 47 / U 47,https://uboat.net/allies/warships/ship/3905.html,,,https://uboat.net/allies/warships/class/142.html,no,Q18762798,,new_pennant_unverified_item (no class check: class not on Wikidata)
+Fleetwood,Grimsby,,L 47 / U 47,https://uboat.net/allies/warships/ship/3905.html,,"Wikidata item Q18762798 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/142.html,no,Q18762798,,new_pennant_class_mapped
 Grimsby,Grimsby,,L 16 / U 16,https://uboat.net/allies/warships/ship/3893.html,25 May 1941,,https://uboat.net/allies/warships/class/142.html,no,Q11860979,,new_pennant_unverified_item (no class check: class not on Wikidata)
 Leith,Grimsby,,L 36 / U 36,https://uboat.net/allies/warships/ship/3894.html,,,https://uboat.net/allies/warships/class/142.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
 Londonderry,Grimsby,,L 76 / U 76,https://uboat.net/allies/warships/ship/3898.html,,,https://uboat.net/allies/warships/class/142.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
 Lowestoft,Grimsby,,L 59 / U 59,https://uboat.net/allies/warships/ship/3895.html,,Wikidata item Q19874328 confirmed by user (Grimsby-class sloop),https://uboat.net/allies/warships/class/142.html,no,Q19874328,,new_pennant
-Wellington,Grimsby,,L 65 / U 65,https://uboat.net/allies/warships/ship/3896.html,,,https://uboat.net/allies/warships/class/142.html,no,Q5634925,,new_pennant_unverified_item (no class check: class not on Wikidata)
+Wellington,Grimsby,,L 65 / U 65,https://uboat.net/allies/warships/ship/3896.html,,"Wikidata item Q5634925 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/142.html,no,Q5634925,,new_pennant_class_mapped
 Black Swan,Black Swan,,L 57 / U 57,https://uboat.net/allies/warships/ship/3872.html,,,https://uboat.net/allies/warships/class/2.html,no,Q5631581,F57; L57,agrees
 Erne,Black Swan,,U 03,https://uboat.net/allies/warships/ship/3913.html,,,https://uboat.net/allies/warships/class/2.html,no,,,name_collision (ambiguous: 3 Wikidata items share this name)
 Flamingo,Black Swan,,L 18 / U 18,https://uboat.net/allies/warships/ship/3912.html,,,https://uboat.net/allies/warships/class/2.html,no,Q18786340,L18,agrees
@@ -4820,7 +4820,7 @@ LST 418,LST (Mk 2),Search result (partial),LST 418,https://uboat.net/allies/wars
 LST 422,LST (Mk 2),Search result (partial),LST 422,https://uboat.net/allies/warships/ship/12310.html,26 Jan 1944,From uboat.net search page; replace when class page is added,https://uboat.net/allies/warships/class/595.html,no,,,not_checked
 LST 429,LST (Mk 2),Search result (partial),LST 429,https://uboat.net/allies/warships/ship/12317.html,3 Jul 1943,From uboat.net search page; replace when class page is added,https://uboat.net/allies/warships/class/595.html,no,,,not_checked
 LST 80,LST (Mk 2),Search result (partial),LST 80,https://uboat.net/allies/warships/ship/12328.html,20 Mar 1945,From uboat.net search page; replace when class page is added,https://uboat.net/allies/warships/class/595.html,no,,,not_checked
-Natal,Loch,Search result (partial),K 10,https://uboat.net/allies/warships/ship/252.html,,Built as HMS Loch Cree; transferred to South African Navy before completion (1945 per one source),https://uboat.net/allies/warships/class/6.html,no,,,not_checked
+Natal,Loch,Search result (partial),K 10,https://uboat.net/allies/warships/ship/252.html,,"Built as HMS Loch Cree; transferred to South African Navy before completion (1945 per one source); Wikidata item Q1564208 linked by class mapping, not individually confirmed",https://uboat.net/allies/warships/class/6.html,no,Q1564208,,new_pennant_class_mapped
 Pol II,No specific class (MS Whaler),Search result (partial),FY 701,https://uboat.net/allies/warships/ship/12548.html,,From uboat.net search page; replace when class page is added,https://uboat.net/allies/warships/class/603.html,no,,,not_checked
 Rajputana (RIN),Bangor,Search result (partial),J 197,https://uboat.net/allies/warships/ship/3747.html,,"Ordered for RN as HMS Lyme Regis (Lobnitz, 1940); transferred to RIN",https://uboat.net/allies/warships/class/132.html,no,,,not_checked
 Shoshone,Lake,Search result (partial),,https://uboat.net/allies/warships/ship/11119.html,,Lend-Lease to Britain 1941 as HMS Landguard (Y 56),https://uboat.net/allies/warships/class/587.html,no,,,not_checked
