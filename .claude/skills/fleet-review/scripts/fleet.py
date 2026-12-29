@@ -545,6 +545,9 @@ def cmd_lint(args):
                     warnings.append(f"{where}: URL without a retrieved date (S813)")
         if c["op"] == "set" and c["prop"] == "P1083" and c["value"][-1] == "Q488021":
             errors.append(f"{where}: TEU goes on P3437 Q187956 with P2234, not P1083: {c['raw'][:120]}")
+        if c["op"] == "set" and c["prop"] == "P617":
+            errors.append(f"{where}: yard number goes on the builder (P176) as a P617 qualifier: "
+                          f"{c['raw'][:120]}")
         for number in re.findall(r'(?:P458\|"|IMO )(\d+)', c["raw"]):
             if not valid_imo(number):
                 errors.append(f"{where}: {number} fails the IMO check digit")

@@ -9,13 +9,19 @@
 | P587 | MMSI | P729 / P730 | service entry / retirement |
 | P2317 | call sign | P576 | scrapped |
 | P8047 | country of registry (flag) | P532 | port of registry |
-| P137 | operator | P176 / P617 | builder / yard number |
+| P137 | operator | P176 | builder; yard number (P617) is its qualifier |
 | P127 | owner | P1093 / P2043 | gross tonnage / length |
 | P3437 | carries (passengers or cargo) | P2234 | volume as quantity |
 
 Container capacity goes on P3437, never on maximum capacity (P1083). Intermodal container is `Q187956` and the TEU unit is `Q488021`:
 
 `Q1|P3437|Q187956|P2234|10622U488021|S854|"url"|S813|+2026-12-27T00:00:00Z/11`
+
+The yard number (P617) belongs to the builder, so make it a qualifier on manufacturer (P176) rather than a statement of its own:
+
+`Q1|P176|Q705377|P617|"2345"|S854|"url"|S813|+2026-12-27T00:00:00Z/11`
+
+If the item already names that builder, the same line adds the yard number to the existing statement. Leave existing yard number statements in place unless the user asks to move them.
 
 ## Flag countries
 
