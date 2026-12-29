@@ -2886,7 +2886,7 @@ Class conflicts,Q109116581,HMS Serene,S-class destroyer,3824,Serene,Algerine,Min
 No uboat.net name match,Q109229561,HMS Trojan,S-class destroyer; S-class destroyer (1917),,,,,,,0,,
 Class conflicts,Q109229593,HMS Tribune,S-class destroyer,3486,Tribune,T,Submarine,N 76,,1,1,
 Class conflicts,Q109284968,HMS Trinidad,S-class destroyer,4030,Trinidad,Fiji,Light cruiser,46,15 May 1942,1,0,
-Class conflicts,Q109285032,HMS Trusty,S-class destroyer,3504,Trusty,T,Submarine,N 45,,1,0,
+Class conflicts,Q109285032,HMS Trusty,S-class destroyer,3504,Trusty,T,Submarine,N 45,,1,0,Q1261379
 Class conflicts,Q109286323,HMS Truant,S-class destroyer; S-class destroyer (1917),3494,Truant,T,Submarine,N 68,,1,0,
 No uboat.net name match,Q109297795,HMS Sepoy,S-class destroyer,,,,,,,0,,
 No uboat.net name match,Q109701701,HMS Senator,S-class destroyer; S-class destroyer (1917),,,,,,,0,,
@@ -3562,7 +3562,7 @@ No uboat.net name match,Q7394191,SS Peel Castle,,,,,,,,0,,
 No uboat.net name match,Q7866955,USS ARL-5,Achelous-class repair ship,,,,,,,0,,
 No uboat.net name match,Q7866956,USS ARL-6,Achelous-class repair ship,,,,,,,0,,
 No uboat.net name match,Q11707588,TSS Duke of Albany,,,,,,,,0,,
-Class conflicts,Q11708323,HMS Trusty,Aetna-class ironclad floating battery,3504,Trusty,T,Submarine,N 45,,1,0,
+Class conflicts,Q11708323,HMS Trusty,Aetna-class ironclad floating battery,3504,Trusty,T,Submarine,N 45,,1,0,Q1261379
 No uboat.net name match,Q18129340,HMS Perth,,,,,,,,0,,
 No uboat.net name match,Q21995593,SS Sarnia,,,,,,,,0,,
 "Name only, no class label",Q65068087,HMS Simoom,,3443,Simoom,S,Submarine,P 225,Nov 1943,1,3,Q65068087
