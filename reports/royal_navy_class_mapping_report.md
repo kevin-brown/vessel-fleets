@@ -5,7 +5,7 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
 - Known (mapped to one uboat.net class): 58
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 594
+- Unknown: 593
 - uboat.net classes in the sourced CSV: 155
 - uboat.net classes with a known Wikidata counterpart: 60
 
@@ -82,7 +82,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 
 | Wikidata class | Item | Items in upload |
 |---|---|---|
-| River-class destroyer | [Q780329](https://www.wikidata.org/wiki/Q780329) | 30 |
 | Evarts-class destroyer escort | [Q1381563](https://www.wikidata.org/wiki/Q1381563) | 29 |
 | Apollo-class fifth-rate frigate | [Q4780256](https://www.wikidata.org/wiki/Q4780256) | 27 |
 | Enterprise-class sixth-rate frigate | [Q5380271](https://www.wikidata.org/wiki/Q5380271) | 26 |
@@ -871,6 +870,7 @@ The user has ruled these out because they predate the uboat.net WWII coverage.
 | L-class submarine ([Q2520129](https://www.wikidata.org/wiki/Q2520129)) | 34 | Too early for uboat.net (WWI L-class boats such as L1 to L69), so not on uboat.net. No overlap with the uboat.net L (submarine) rows (HMS L 23, L 26, L 27), which remain unmatched. |
 | Cormorant-class sloop-of-war ([Q5170990](https://www.wikidata.org/wiki/Q5170990)) | 33 | Predates uboat.net's WWII coverage (19th-century sloops such as Partridge and Tweed), so not on uboat.net. Shared names with uboat.net ships (for example Rosamund, Minstrel and Myrtle) are name collisions. The CSV link of Q131387304 (HMS Rosamund, this class only) to uboat.net Rosamund 3860 (Algerine, J 439) is unverified and needs review. |
 | C-class destroyer ([Q941069](https://www.wikidata.org/wiki/Q941069)) | 32 | Predates uboat.net's WWII coverage (WWI-era C-class destroyers such as Leven and Kestrel), so not on uboat.net. Shared names with uboat.net ships (for example Velox, Falcon and Bat) are name collisions. The CSV link of Wikidata item Q4352401 (HMS Bat, this class only) to uboat.net Bat (7547, tug) is unverified and needs review. |
+| River-class destroyer ([Q780329](https://www.wikidata.org/wiki/Q780329)) | 30 | Ruled out by the user. Note: 12 of its item names match ships in the CSV under uboat.net River class (WWII frigates), so this is not a pure predates-WWII case. The Possible matches entries for this class are unchanged. |
 
 ## Possible matches (name only, type differs)
 
