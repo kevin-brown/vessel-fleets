@@ -3,11 +3,11 @@
 Wikipedia ship classes here are the Wikidata vessel-class items (property P289) on the Royal Navy ship items in the uploaded file, labelled from the uploaded class labels file. A class counts as known only where a user-confirmed Wikidata pair shows which uboat.net class it corresponds to. Everything else is unknown.
 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
-- Known (mapped to one uboat.net class): 57
+- Known (mapped to one uboat.net class): 58
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 595
+- Unknown: 594
 - uboat.net classes in the sourced CSV: 155
-- uboat.net classes with a known Wikidata counterpart: 56
+- uboat.net classes with a known Wikidata counterpart: 60
 
 ## Known Wikidata class to uboat.net class
 
@@ -28,6 +28,7 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | Bittern-class sloop-of-war | [Q4919054](https://www.wikidata.org/wiki/Q4919054) | Bittern | 2 |
 | Black Swan-class sloop | [Q879981](https://www.wikidata.org/wiki/Q879981) | Black Swan | 27 |
 | Bridgewater-class sloop-of-war | [Q4353787](https://www.wikidata.org/wiki/Q4353787) | Bridgewater | 2 |
+| C-class destroyer | [Q2406192](https://www.wikidata.org/wiki/Q2406192) | Ca, Ch, Co, Cr | 31 |
 | Caldwell-class destroyer | [Q928631](https://www.wikidata.org/wiki/Q928631) | Caldwell | 2 |
 | Caledon-class light cruiser | [Q4273039](https://www.wikidata.org/wiki/Q4273039) | Caledon | 2 |
 | Captain-class frigate | [Q3793595](https://www.wikidata.org/wiki/Q3793595) | Captain | 69 |
@@ -81,7 +82,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 
 | Wikidata class | Item | Items in upload |
 |---|---|---|
-| C-class destroyer | [Q2406192](https://www.wikidata.org/wiki/Q2406192) | 31 |
 | River-class destroyer | [Q780329](https://www.wikidata.org/wiki/Q780329) | 30 |
 | Evarts-class destroyer escort | [Q1381563](https://www.wikidata.org/wiki/Q1381563) | 29 |
 | Apollo-class fifth-rate frigate | [Q4780256](https://www.wikidata.org/wiki/Q4780256) | 27 |
