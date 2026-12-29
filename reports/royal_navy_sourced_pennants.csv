@@ -4345,7 +4345,7 @@ Gorleston,Banff,,Y 92,https://uboat.net/allies/warships/ship/50.html,,,https://u
 Hartland,Banff,,Y 00,https://uboat.net/allies/warships/ship/44.html,8 Nov 1942,,https://uboat.net/allies/warships/class/3.html,no,,,not_on_wikidata
 Landguard,Banff,,Y 56,https://uboat.net/allies/warships/ship/49.html,,,https://uboat.net/allies/warships/class/3.html,no,,,not_on_wikidata
 Lulworth,Banff,,Y 60,https://uboat.net/allies/warships/ship/45.html,,,https://uboat.net/allies/warships/class/3.html,no,,,not_on_wikidata
-Sennen,Banff,,Y 21,https://uboat.net/allies/warships/ship/46.html,,,https://uboat.net/allies/warships/class/3.html,no,,,not_on_wikidata
+Sennen,Banff,,Y 21,https://uboat.net/allies/warships/ship/46.html,,"Also uboat.net ship/11112 (USCGC Champlain, same hull, transferred to RN 1941 under Lend-Lease)",https://uboat.net/allies/warships/class/3.html,no,,,not_on_wikidata
 Totland,Banff,,Y 88,https://uboat.net/allies/warships/ship/47.html,,,https://uboat.net/allies/warships/class/3.html,no,,,not_on_wikidata
 Walney,Banff,,Y 04,https://uboat.net/allies/warships/ship/48.html,8 Nov 1942,,https://uboat.net/allies/warships/class/3.html,no,,,not_on_wikidata
 Aberdeen,Grimsby,,L 97 / U 97,https://uboat.net/allies/warships/ship/3904.html,,,https://uboat.net/allies/warships/class/142.html,no,Q305470,U97; L97,agrees
@@ -4687,7 +4687,7 @@ Fortune,F,Search result (partial),H 70,https://uboat.net/allies/warships/ship/42
 Laforey,L,Search result (partial),G 99,https://uboat.net/allies/warships/ship/4206.html,30 Mar 1944,From uboat.net search page; replace when class page is added,https://uboat.net/allies/warships/class/30.html,no,,,not_checked
 Boadicea,B,Search result (partial),H 65,https://uboat.net/allies/warships/ship/4354.html,13 Jun 1944,From uboat.net search page; replace when class page is added,https://uboat.net/allies/warships/class/10.html,no,,,not_checked
 Boreas,B,Search result (partial),H 77,https://uboat.net/allies/warships/ship/4355.html,,From uboat.net search page; replace when class page is added,https://uboat.net/allies/warships/class/10.html,no,,,not_checked
-P 714,Platino,Search result (partial),P 714,https://uboat.net/allies/warships/ship/7754.html,,From uboat.net search page; replace when class page is added,https://uboat.net/allies/warships/class/386.html,no,,,not_checked
+P 714,Platino,Search result (partial),P 714,https://uboat.net/allies/warships/ship/7754.html,,"From uboat.net search page; replace when class page is added; Also uboat.net ship/7755 (FFL Narval (ii), same pennant and class)",https://uboat.net/allies/warships/class/386.html,no,,,not_checked
 Gos 6,No specific class (MS Whaler),Search result (partial),,https://uboat.net/allies/warships/ship/12520.html,,From uboat.net search page; replace when class page is added,https://uboat.net/allies/warships/class/603.html,no,,,not_checked
 Rorqual,Porpoise,Search result (partial),N 74,https://uboat.net/allies/warships/ship/3415.html,,From uboat.net search page; replace when class page is added,https://uboat.net/allies/warships/class/49.html,no,,,not_checked
 Royal Oak,Royal Sovereign,Search result (partial),08,https://uboat.net/allies/warships/ship/4063.html,14 Oct 1939,From uboat.net search page; replace when class page is added,https://uboat.net/allies/warships/class/55.html,no,,,not_checked
@@ -4696,3 +4696,4 @@ Skate,Admiralty R,Search result (partial),H 39,https://uboat.net/allies/warships
 Empire Gauntlet,Empire Battleaxe,Search result (partial),F 123,https://uboat.net/allies/warships/ship/13453.html,,From uboat.net search page; replace when class page is added,https://uboat.net/allies/warships/class/626.html,no,,,not_checked
 Seal,Porpoise,Search result (partial),37 M,https://uboat.net/allies/warships/ship/3417.html,,From uboat.net search page; replace when class page is added,https://uboat.net/allies/warships/class/49.html,no,,,not_checked
 Sevra,No specific class (MS Whaler),Search result (partial),FY 1652,https://uboat.net/allies/warships/ship/12558.html,6 Nov 1940,From uboat.net search page; replace when class page is added,https://uboat.net/allies/warships/class/603.html,no,,,not_checked
+P 551,S-1,Search result (partial),P 551,https://uboat.net/allies/warships/ship/5433.html,2 May 1942,"Built as USS S-25 (SS-130), transferred to RN 4 Nov 1941 and loaned to Poland as ORP Jastrzab; uboat.net ship/4820 is the US listing. RN pennant differs by source (P 551 / P 511). Replace when class page is added",https://uboat.net/allies/warships/class/206.html,no,,,not_checked
