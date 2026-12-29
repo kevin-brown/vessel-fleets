@@ -3,11 +3,11 @@
 Wikipedia ship classes here are the Wikidata vessel-class items (property P289) on the Royal Navy ship items in the uploaded file, labelled from the uploaded class labels file. A class counts as known only where a user-confirmed Wikidata pair shows which uboat.net class it corresponds to. Everything else is unknown.
 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
-- Known (mapped to one uboat.net class): 66
+- Known (mapped to one uboat.net class): 67
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 504
+- Unknown: 501
 - uboat.net classes in the sourced CSV: 155
-- uboat.net classes with a known Wikidata counterpart: 72
+- uboat.net classes with a known Wikidata counterpart: 73
 
 ## Known Wikidata class to uboat.net class
 
@@ -62,6 +62,7 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | Military-class trawler | [Q11713782](https://www.wikidata.org/wiki/Q11713782) | Military | 1 |
 | Minotaur-class light cruiser | [Q2592369](https://www.wikidata.org/wiki/Q2592369) | Minotaur | 3 |
 | O and P-class destroyer | [Q2633354](https://www.wikidata.org/wiki/Q2633354) | P | 12 |
+| Odin-class submarine | [Q531597](https://www.wikidata.org/wiki/Q531597) | O (submarine) | 9 |
 | Q and R-class destroyer | [Q794661](https://www.wikidata.org/wiki/Q794661) | Q (destroyer), R (destroyer) | 12 |
 | Queen Elizabeth-class battleship | [Q1511199](https://www.wikidata.org/wiki/Q1511199) | Queen Elizabeth | 4 |
 | Renown-class battlecruiser | [Q1536906](https://www.wikidata.org/wiki/Q1536906) | Renown | 1 |
@@ -90,9 +91,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 
 | Wikidata class | Item | Items in upload |
 |---|---|---|
-| Porcupine-class post ship | [Q7230017](https://www.wikidata.org/wiki/Q7230017) | 9 |
-| Monmouth-class armored cruiser | [Q2587107](https://www.wikidata.org/wiki/Q2587107) | 9 |
-| Odin-class submarine | [Q531597](https://www.wikidata.org/wiki/Q531597) | 9 |
 | V-class destroyer | [Q11253131](https://www.wikidata.org/wiki/Q11253131) | 9 |
 | Caledonia-class first-rate ship of the line | [Q2975802](https://www.wikidata.org/wiki/Q2975802) | 9 |
 | Ramillies-class third-rate ship of the line | [Q4253311](https://www.wikidata.org/wiki/Q4253311) | 9 |
@@ -866,6 +864,8 @@ The user has ruled these out because they predate the uboat.net WWII coverage.
 | Rapana-class merchant aircraft carrier ([Q131427297](https://www.wikidata.org/wiki/Q131427297)) | 9 | Ruled out by the user. Note: no item name matches a CSV ship, and none of the items is linked. |
 | D-class destroyer ([Q2975830](https://www.wikidata.org/wiki/Q2975830)) | 9 | Ruled out by the user. Note: one item name (Cygnet) matches a CSV ship in the Modified Black Swan class. None of the items is linked. |
 | Comus-class corvette ([Q4096954](https://www.wikidata.org/wiki/Q4096954)) | 9 | Ruled out by the user. Note: some item names match CSV ships in other classes (Cleopatra in Dido; Curacoa in Ceres; Champion in rescue tug). None of the items is linked. The overlap was not resolved before ruling out. |
+| Porcupine-class post ship ([Q7230017](https://www.wikidata.org/wiki/Q7230017)) | 9 | Ruled out by the user. Note: some item names match CSV ships in other classes (Penelope in Arethusa; Crocodile in Alligator; Pelican in Egret; Porcupine in P submarine; Champion in rescue tug). None of the items is linked. The overlap was not resolved before ruling out. |
+| Monmouth-class armored cruiser ([Q2587107](https://www.wikidata.org/wiki/Q2587107)) | 9 | Ruled out by the user. Note: some item names match CSV ships in other classes (Cumberland, Cornwall, Kent, Berwick and Suffolk in Kent; Lancaster in Town). None of the items is linked. The overlap was not resolved before ruling out. |
 
 ## Possible matches (name only, type differs)
 

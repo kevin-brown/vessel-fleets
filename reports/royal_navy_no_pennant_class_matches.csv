@@ -73,7 +73,7 @@ No uboat.net name match,Q1446432,ORP Sokół,U-class submarine,,,,,,,0,,
 Linked by class mapping,Q1451657,HMS Statesman,S-class submarine,3462,Statesman,S,Submarine,P 246,,1,0,Q1451657
 Linked by class mapping,Q1511276,HMS Spirit,S-class submarine,3461,Spirit,S,Submarine,P 245,,1,0,Q1511276
 Linked by class mapping,Q1536519,HMS Supreme,S-class submarine,3466,Supreme,S,Submarine,P 252,,1,0,Q1536519
-"Name only, no class label",Q1803107,HMS Oxley,,3393,Oxley,O (submarine),Submarine,55 P,10 Sep 1939,1,1,
+"Name only, no class label",Q1803107,HMS Oxley,,3393,Oxley,O (submarine),Submarine,55 P,10 Sep 1939,1,1,Q1803107
 No uboat.net name match,Q1823875,HMS C17,C-class submarine,,,,,,,0,,
 No uboat.net name match,Q1823885,HMS C16,C-class submarine,,,,,,,0,,
 No uboat.net name match,Q1823895,HMS C15,C-class submarine,,,,,,,0,,
@@ -2903,7 +2903,7 @@ No uboat.net name match,Q110933658,HMS Marne,Admiralty M-class destroyer,,,,,,,0
 No uboat.net name match,Q111166257,HMS Mons,Admiralty M-class destroyer,,,,,,,0,,
 Class conflicts,Q111169825,HMS Mameluke,Admiralty M-class destroyer,3829,Mameluke,Algerine,Minesweeper,J 437,,1,0,Q111169825
 Class conflicts,Q111950474,HMS Octavia,Admiralty M-class destroyer,3845,Octavia,Algerine,Minesweeper,J 290,,1,0,
-Class conflicts,Q111950524,HMS Oberon,Admiralty M-class destroyer,3391,Oberon,O (submarine),Submarine,N 21,,1,1,
+Class conflicts,Q111950524,HMS Oberon,Admiralty M-class destroyer,3391,Oberon,O (submarine),Submarine,N 21,,1,1,Q19840197
 Class conflicts,Q111950742,HMS Salmon,R-class destroyer,3424,Salmon,S,Submarine,N 65,16 Jul 1940,1,0,
 No uboat.net name match,Q111950851,HMS Tancred,R-class destroyer,,,,,,,0,,
 No uboat.net name match,Q111951208,HMS Northesk,Admiralty M-class destroyer,,,,,,,0,,
@@ -3068,7 +3068,7 @@ Class conflicts,Q5633254,HMS Magnet,Cruizer-class brig-sloop,7699,Magnet,Net,Boo
 No uboat.net name match,Q5633455,HMS Musquito,Cruizer-class brig-sloop,,,,,,,0,,
 Class conflicts,Q5633458,HMS Mutine,Cruizer-class brig-sloop,3767,Mutine,Algerine,Minesweeper,J 227,,1,1,
 Class conflicts,Q5633457,HMS Mutine,Belliqueuse-class brig,3767,Mutine,Algerine,Minesweeper,J 227,,1,1,
-Class conflicts,Q5633556,HMS Oberon,Seagull-class brig-sloop,3391,Oberon,O (submarine),Submarine,N 21,,1,1,
+Class conflicts,Q5633556,HMS Oberon,Seagull-class brig-sloop,3391,Oberon,O (submarine),Submarine,N 21,,1,1,Q19840197
 "Name only, no class label",Q5633600,HMS Orestes,,3795,Orestes,Algerine,Minesweeper,J 277,,1,3,
 "Name only, no class label",Q5633678,HMS Pandora,,3404,Pandora,P (submarine),Submarine,N 42,1 Apr 1942,1,2,
 No uboat.net name match,Q5633714,HMS Pelican,Cruizer-class brig-sloop,,,,,,,0,,
@@ -3507,7 +3507,7 @@ No uboat.net name match,Q131402038,HMS Dee,,,,,,,,0,,
 "Name only, no class label",Q131402040,HMS Janus,,4450,Janus,J,Destroyer,F 53,23 Jan 1944,1,3,
 No uboat.net name match,Q131402073,HMS Antelope,Antelope-class paddle sloop,,,,,,,0,,
 Class conflicts,Q131402082,HMS Triton,Antelope-class paddle sloop,3484,Triton,T,Submarine,N 15,18 Dec 1940,1,2,Q1560034
-"Name only, no class label",Q131402080,HMS Oberon,,3391,Oberon,O (submarine),Submarine,N 21,,1,1,
+"Name only, no class label",Q131402080,HMS Oberon,,3391,Oberon,O (submarine),Submarine,N 21,,1,1,Q19840197
 No uboat.net name match,Q131402087,HMS Buzzard,,,,,,,,0,,
 No uboat.net name match,Q131402091,HMS Argus,,,,,,,,0,,
 No uboat.net name match,Q5632423,HMS Finwhale,Porpoise-class attack submarine,,,,,,,0,,
