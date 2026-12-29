@@ -5,7 +5,7 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
 - Known (mapped to one uboat.net class): 58
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 588
+- Unknown: 587
 - uboat.net classes in the sourced CSV: 155
 - uboat.net classes with a known Wikidata counterpart: 60
 
@@ -82,7 +82,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 
 | Wikidata class | Item | Items in upload |
 |---|---|---|
-| Acacia-class sloop-of-war | [Q113613518](https://www.wikidata.org/wiki/Q113613518) | 24 |
 | Ruler-class escort carrier | [Q3024444](https://www.wikidata.org/wiki/Q3024444) | 23 |
 | Wickes-class destroyer | [Q1359690](https://www.wikidata.org/wiki/Q1359690) | 22 |
 | 24-class sloop-of-war | [Q4631912](https://www.wikidata.org/wiki/Q4631912) | 22 |
@@ -869,6 +868,7 @@ The user has ruled these out because they predate the uboat.net WWII coverage.
 | Apollo-class fifth-rate frigate ([Q4780256](https://www.wikidata.org/wiki/Q4780256)) | 27 | Predates uboat.net's WWII coverage (18th-century frigates), so not on uboat.net. Any shared names with uboat.net ships are name collisions. |
 | Enterprise-class sixth-rate frigate ([Q5380271](https://www.wikidata.org/wiki/Q5380271)) | 26 | Predates uboat.net's WWII coverage (18th-century frigates), so not on uboat.net. Any shared names with uboat.net ships are name collisions. |
 | Leander-class frigate ([Q1810627](https://www.wikidata.org/wiki/Q1810627)) | 25 | Ruled out by the user as too late. Note: the 25 upload items are mostly WWII ships (Ajax, Achilles, Penelope, Aurora, Arethusa and others), not 1960s frigates. None is linked in the CSV, and the uboat.net Leander class (class 67) is linked to other Wikidata items. The Possible matches entry is unchanged. |
+| Acacia-class sloop-of-war ([Q113613518](https://www.wikidata.org/wiki/Q113613518)) | 24 | Ruled out by the user as too early, and removed from the list. Note: the 24 upload items are WWII-era ships (Anemone, Aster, Daffodil, Dahlia, Daphne, Honeysuckle), so this is not a pre-WWII case. No CSV links to these items were checked in this entry. |
 
 ## Possible matches (name only, type differs)
 
