@@ -5,7 +5,7 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
 - Known (mapped to one uboat.net class): 64
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 520
+- Unknown: 519
 - uboat.net classes in the sourced CSV: 155
 - uboat.net classes with a known Wikidata counterpart: 69
 
@@ -88,7 +88,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 
 | Wikidata class | Item | Items in upload |
 |---|---|---|
-| Aubrietia-class sloop-of-war | [Q4819065](https://www.wikidata.org/wiki/Q4819065) | 10 |
 | Téméraire-class third-rate ship of the line | [Q2240070](https://www.wikidata.org/wiki/Q2240070) | 10 |
 | Vanguard-class second-rate ship of the line | [Q4266917](https://www.wikidata.org/wiki/Q4266917) | 10 |
 | B-class submarine | [Q2975771](https://www.wikidata.org/wiki/Q2975771) | 10 |
@@ -866,6 +865,7 @@ The user has ruled these out because they predate the uboat.net WWII coverage.
 | Portland-class fourth-rate ship of the line ([Q114346753](https://www.wikidata.org/wiki/Q114346753)) | 10 | Ruled out by the user as too early. Note: some item names match CSV ships in other classes (Renown in Renown; Assistance; Jupiter in J; Isis in I; Leander in Leander). None of the items is linked. The overlap was not resolved before ruling out. |
 | Serpent-class bomb vessel ([Q118581527](https://www.wikidata.org/wiki/Q118581527)) | 10 | Ruled out by the user as too early. Note: the class dates from the 1800s. Two item names match CSV ships in other classes (Terror in Erebus; Comet in MS trawler). None of the items is linked. The overlap was not resolved before ruling out. |
 | Bloodhound-class gun-brig ([Q130397149](https://www.wikidata.org/wiki/Q130397149)) | 10 | Ruled out by the user as too early. Note: the class dates from the 1800s. Some item names match CSV ships in other classes (Vixen in V destroyer and tug; Jackal in J; Snipe and Starling in Modified Black Swan). None of the items is linked. The overlap was not resolved before ruling out. |
+| Aubrietia-class sloop-of-war ([Q4819065](https://www.wikidata.org/wiki/Q4819065)) | 10 | Ruled out by the user as too early for uboat.net. Note: the items are WWII-era sloops, not a pre-WWII class. Eight item names (Heather, Salvia, Tamarisk, Tulip, Hibiscus, Montbretia, Polyanthus and others) match CSV ships in the uboat.net Flower class (WWII corvettes). None of the items is linked. The overlap was not resolved before ruling out. |
 
 ## Possible matches (name only, type differs)
 
