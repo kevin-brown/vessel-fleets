@@ -1638,7 +1638,7 @@ No uboat.net name match,Q4040202,HMS Queen Charlotte,,,,,,,,0,,
 Class conflicts,Q4040223,HMS Royal Sovereign,1719 Establishment Group,5402,Royal Sovereign,Royal Sovereign,Battleship,,,1,3,
 No uboat.net name match,Q4040240,HMS St George,Caledonia-class first-rate ship of the line,,,,,,,0,,
 No uboat.net name match,Q4250335,HMS Ville de Paris,,,,,,,,0,,
-"Name only, no class label",Q4347111,HMS London,,1178,London,London,Heavy cruiser,69,,1,4,
+"Name only, no class label",Q4347111,HMS London,,1178,London,London,Heavy cruiser,69,,1,4,Q2553660
 "Name only, no class label",Q5631942,HMS Conqueror,,13670,Conqueror,No specific class (Armed Yacht),Armed Yacht,FY 006 / F 33,,1,3,
 No uboat.net name match,Q5632166,HMS Donegal,Conqueror-class steam screw first-rate ship of the line,,,,,,,0,,
 No uboat.net name match,Q5632826,HMS Howe,Nelson-class first-rate ship of the line,,,,,,,0,,
@@ -1714,7 +1714,7 @@ No uboat.net name match,Q432251,HMS Marlborough,Iron Duke-class dreadnought batt
 No uboat.net name match,Q587356,HMS Thunderer,Orion-class dreadnought battleship,,,,,,,0,,
 Class conflicts,Q689740,HMS Venerable,London-class pre-dreadnought battleship,3244,Venerable,Colossus,Aircraft carrier,04,,1,1,Q13415967
 No uboat.net name match,Q689766,HMS Bulwark,,,,,,,,0,,
-"Name and class match, but pre-1900 class",Q689783,HMS London,London-class pre-dreadnought battleship,1178,London,London,Heavy cruiser,69,,1,4,
+"Name and class match, but pre-1900 class",Q689783,HMS London,London-class pre-dreadnought battleship,1178,London,London,Heavy cruiser,69,,1,4,Q2553660
 No uboat.net name match,Q689795,HMS Prince of Wales,Queen-class pre-dreadnought battleship,,,,,,,0,,
 No uboat.net name match,Q694516,HMS Implacable,Formidable-class pre-dreadnought battleship,,,,,,,0,,
 "Name only, no class label",Q1165641,HMS Ocean,,3241,Ocean,Colossus,Aircraft carrier,68,,1,2,Q1565144
@@ -2364,8 +2364,8 @@ No uboat.net name match,Q4040028,HMS Blenheim,,,,,,,,0,,
 No uboat.net name match,Q4040048,HMS Collingwood,Vanguard-class second-rate ship of the line,,,,,,,0,,
 No uboat.net name match,Q4040071,HMS Duke,Duke-class second-rate ship of the line,,,,,,,0,,
 No uboat.net name match,Q4040106,HMS Glory,Duke-class second-rate ship of the line,,,,,,,0,,
-"Name and class match, but pre-1900 class",Q4040143,HMS London,London-class second-rate ship of the line,1178,London,London,Heavy cruiser,69,,1,4,
-Class conflicts,Q4040144,HMS London,Rodney-class second-rate ship of the line,1178,London,London,Heavy cruiser,69,,1,4,
+"Name and class match, but pre-1900 class",Q4040143,HMS London,London-class second-rate ship of the line,1178,London,London,Heavy cruiser,69,,1,4,Q2553660
+Class conflicts,Q4040144,HMS London,Rodney-class second-rate ship of the line,1178,London,London,Heavy cruiser,69,,1,4,Q2553660
 No uboat.net name match,Q4040161,HMS Nile,Rodney-class second-rate ship of the line,,,,,,,0,,
 Class conflicts,Q4040167,HMS Ocean,Sandwich-class second-rate ship of the line,3241,Ocean,Colossus,Aircraft carrier,68,,1,2,Q1565144
 "Name only, no class label",Q4040201,HMS Queen,,3289,Queen,Ameer,,D 19,,1,2,
@@ -2392,7 +2392,7 @@ No uboat.net name match,Q5632867,HMS Impregnable,,,,,,,,0,,
 No uboat.net name match,Q5632879,HMS Indus,,,,,,,,0,,
 No uboat.net name match,Q5632919,HMS James,,,,,,,,0,,
 No uboat.net name match,Q5633139,HMS Lion,Vanguard-class second-rate ship of the line,,,,,,,0,,
-"Name only, no class label",Q5633181,HMS London,,1178,London,London,Heavy cruiser,69,,1,4,
+"Name only, no class label",Q5633181,HMS London,,1178,London,London,Heavy cruiser,69,,1,4,Q2553660
 No uboat.net name match,Q5633209,HMS Loyal London,,,,,,,,0,,
 No uboat.net name match,Q5633264,HMS Majestic,,,,,,,,0,,
 No uboat.net name match,Q5633303,HMS Mars,Vanguard-class second-rate ship of the line,,,,,,,0,,
