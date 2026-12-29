@@ -5,7 +5,7 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
 - Known (mapped to one uboat.net class): 59
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 560
+- Unknown: 559
 - uboat.net classes in the sourced CSV: 155
 - uboat.net classes with a known Wikidata counterpart: 61
 
@@ -84,7 +84,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | Wikidata class | Item | Items in upload |
 |---|---|---|
 | Amphion-class submarine | [Q1462910](https://www.wikidata.org/wiki/Q1462910) | 15 |
-| Intrepid-class third-rate ship of the line | [Q4253295](https://www.wikidata.org/wiki/Q4253295) | 15 |
 | W and Z-class destroyer | [Q262287](https://www.wikidata.org/wiki/Q262287) | 14 |
 | S and T-class destroyer | [Q2464628](https://www.wikidata.org/wiki/Q2464628) | 14 |
 | Atholl-class corvette | [Q4815648](https://www.wikidata.org/wiki/Q4815648) | 14 |
@@ -867,6 +866,7 @@ The user has ruled these out because they predate the uboat.net WWII coverage.
 | Acute-class gun-brig ([Q118274578](https://www.wikidata.org/wiki/Q118274578)) | 15 | Ruled out by the user as too early. Note: the class dates from the early 19th century. Two item names match CSV ships in other classes (Acute in Algerine, Spiteful in S). None of the items is linked. The overlap was not resolved before ruling out. |
 | K-class submarine ([Q2296558](https://www.wikidata.org/wiki/Q2296558)) | 15 | Ruled out by the user as too early. Note: the class is WWI-era (K1 to K26), and no item name matches a CSV ship. None of the items is linked. |
 | Beagle-class destroyer ([Q812904](https://www.wikidata.org/wiki/Q812904)) | 15 | Ruled out by the user as too early. Note: the class dates from the 1870s. Some item names match CSV ships in other classes (Rattlesnake and Pincher in Algerine; Scourge, Savage and Scorpion in S destroyer). None of the items is linked. The overlap was not resolved before ruling out. |
+| Intrepid-class third-rate ship of the line ([Q4253295](https://www.wikidata.org/wiki/Q4253295)) | 15 | Ruled out by the user as too early. Note: the class dates from the 18th century. Some item names match CSV ships in other classes (Nonsuch in Modified Black Swan, Vigilant in V and W, Diadem in Bellona, Eagle, Intrepid in I, Ruby). None of the items is linked. The overlap was not resolved before ruling out. |
 
 ## Possible matches (name only, type differs)
 
