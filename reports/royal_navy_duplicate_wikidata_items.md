@@ -103,8 +103,8 @@ uboat.net row: [3895](https://uboat.net/allies/warships/ship/3895.html), class G
 
 | Wikidata item | Wikidata name | Wikidata class | Match | Items sharing this uboat.net row |
 |---|---|---|---|---|
-| [Q19874328](https://www.wikidata.org/wiki/Q19874328) | HMS Lowestoft | Grimsby-class sloop-of-war | Name and class match | 1 |
-| [Q201432](https://www.wikidata.org/wiki/Q201432) | HMS Lowestoft | Birmingham-class light cruiser | Class conflicts | 1 |
+| [Q19874328](https://www.wikidata.org/wiki/Q19874328) | HMS Lowestoft | Grimsby-class sloop-of-war | Confirmed by user (spot check) | 0 |
+| [Q201432](https://www.wikidata.org/wiki/Q201432) | HMS Lowestoft | Birmingham-class light cruiser | Class conflicts | 0 |
 
 ## 9. HMS Ness (2 items)
 

@@ -1217,7 +1217,7 @@ No uboat.net name match,Q18762928,HMS Milford,Shoreham-class sloop,,,,,,,0,,
 "Type only (weak, not a match)",Q18762941,HMS Nereide,Black Swan-class sloop,3938,Nereide,Modified Black Swan,Sloop,U 64,,1,1,
 "Type only (weak, not a match)",Q18762999,HMS Snipe,Black Swan-class sloop,3946,Snipe,Modified Black Swan,Sloop,U 20,,1,1,
 "Type only (weak, not a match)",Q18763003,HMS Sparrow,Black Swan-class sloop,3947,Sparrow,Modified Black Swan,Sloop,U 71,,1,2,
-Name and class match,Q19874328,HMS Lowestoft,Grimsby-class sloop-of-war,3895,Lowestoft,Grimsby,Sloop,L 59 / U 59,,1,1,
+Confirmed by user (spot check),Q19874328,HMS Lowestoft,Grimsby-class sloop-of-war,3895,Lowestoft,Grimsby,Sloop,L 59 / U 59,,1,0,Q19874328
 No uboat.net name match,Q19899410,HMS Wren,Black Swan-class sloop,,,,,,,0,,
 "Type only (weak, not a match)",Q20010467,HMS Peacock,Black Swan-class sloop,3943,Peacock,Modified Black Swan,Sloop,U 96,,1,2,
 No uboat.net name match,Q20055590,HMS Wolf,,,,,,,,0,,
@@ -4100,7 +4100,7 @@ No uboat.net name match,Q130391561,HMS Aeolus,Apollo-class protected cruiser,,,,
 No uboat.net name match,Q130391606,HMS Pique,Apollo-class protected cruiser,,,,,,,0,,
 No uboat.net name match,Q130391612,HMS Retribution,Apollo-class protected cruiser,,,,,,,0,,
 No uboat.net name match,Q130614840,HMS Bellona,Barham-class protected cruiser,,,,,,,0,,
-Class conflicts,Q201432,HMS Lowestoft,Birmingham-class light cruiser,3895,Lowestoft,Grimsby,Sloop,L 59 / U 59,,1,1,
+Class conflicts,Q201432,HMS Lowestoft,Birmingham-class light cruiser,3895,Lowestoft,Grimsby,Sloop,L 59 / U 59,,1,0,Q19874328
 No uboat.net name match,Q520363,HMS Dublin,Chatham-class light cruiser,,,,,,,0,,
 No uboat.net name match,Q648831,HMS Bristol,Bristol-class light cruiser,,,,,,,0,,
 "Name only, no class label",Q659585,HMS Durban,,1207,Durban,D,Light cruiser,D 99,9 Jun 1944,1,1,Q659585
