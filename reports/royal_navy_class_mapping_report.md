@@ -5,7 +5,7 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
 - Known (mapped to one uboat.net class): 64
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 539
+- Unknown: 536
 - uboat.net classes in the sourced CSV: 155
 - uboat.net classes with a known Wikidata counterpart: 69
 
@@ -90,9 +90,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 |---|---|---|
 | Tribal-class destroyer | [Q953894](https://www.wikidata.org/wiki/Q953894) | 12 |
 | A-class submarine | [Q2481447](https://www.wikidata.org/wiki/Q2481447) | 12 |
-| Blackwood-class  anti-submarine frigate | [Q3486758](https://www.wikidata.org/wiki/Q3486758) | 12 |
-| Cuckoo-class schooner | [Q5192372](https://www.wikidata.org/wiki/Q5192372) | 12 |
-| Niger-class fifth-rate frigate | [Q11704452](https://www.wikidata.org/wiki/Q11704452) | 11 |
 | Perseverance-class fifth-rate frigate | [Q112331942](https://www.wikidata.org/wiki/Q112331942) | 11 |
 | A-class destroyer | [Q2975735](https://www.wikidata.org/wiki/Q2975735) | 11 |
 | Repulse-class third-rate ship of the line | [Q4252709](https://www.wikidata.org/wiki/Q4252709) | 11 |
@@ -866,6 +863,9 @@ The user has ruled these out because they predate the uboat.net WWII coverage.
 | R-class submarine ([Q732680](https://www.wikidata.org/wiki/Q732680)) | 12 | Ruled out by the user as too early. Note: the class is WWI-era (R1 to R12, and USS R-3 and R-17). No item name matches a CSV ship, and none of the items is linked. |
 | Type 42 guided missile destroyer ([Q1545471](https://www.wikidata.org/wiki/Q1545471)) | 12 | Ruled out by the user as too late. Note: the items are postwar destroyers, but several names match WWII ships in other classes (Edinburgh in Belfast; Southampton, Glasgow and Birmingham in Southampton; Cardiff in Ceres; York; Liverpool, Manchester and Gloucester in Gloucester). None of the items is linked. The overlap was not resolved before ruling out. |
 | Arrogant-class third-rate ship of the line ([Q2975754](https://www.wikidata.org/wiki/Q2975754)) | 12 | Ruled out by the user as too early. Note: the class dates from the 1790s. Some item names match CSV ships in other classes (Illustrious in Illustrious; Cornwall in Kent; Goliath, Excellent and Saturn in tug and trawler entries). Three items are already linked in the CSV to trawler and tug entries. The overlap was not resolved before ruling out. |
+| Blackwood-class anti-submarine frigate ([Q3486758](https://www.wikidata.org/wiki/Q3486758)) | 12 | Ruled out by the user as too late for uboat.net. Note: the items are postwar frigates, but some names match CSV ships in other classes (Blackwood in Captain; Duncan in D destroyer; Grafton in G; Hardy in V and W; Malcolm in Admiralty Leader). None of the items is linked. The overlap was not resolved before ruling out. |
+| Cuckoo-class schooner ([Q5192372](https://www.wikidata.org/wiki/Q5192372)) | 12 | Ruled out by the user as too early. Note: the class dates from the early 19th century. Some names match CSV ships in Modified Black Swan (Crane, Magpie and Woodcock). None of the items is linked. The overlap was not resolved before ruling out. |
+| Niger-class fifth-rate frigate ([Q11704452](https://www.wikidata.org/wiki/Q11704452)) | 11 | Ruled out by the user as too early. Note: the class dates from the early 19th century. Some names match CSV ships in other classes (Aurora in Arethusa; Winchelsea in V and W; Pearl; Alarm and Niger in Algerine). None of the items is linked. The overlap was not resolved before ruling out. |
 
 ## Possible matches (name only, type differs)
 
