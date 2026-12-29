@@ -98,3 +98,17 @@ Q2265666|P137|Q172771|P580|+1995-01-07T00:00:00Z/11|S854|"https://www.royalnavy.
 Q2265259|P137|Q172771|P580|+1996-11-02T00:00:00Z/11|S854|"https://www.royalnavy.mod.uk/our-organisation/the-fighting-arms/submarine-service/ballistic-submarines/hms-vigilant"|S813|+2026-12-28T00:00:00Z/11
 -STATEMENT|Q113512012$2b3fc8b7-4f00-7c5e-eb79-d5dc6535291c
 Q113512012|P137|Q172771|S854|"https://www.royalnavy.mod.uk/news-and-latest-activity/news/2022/july/29/20220729-new-testbed-ship-to-enhance-experimentation-in-royal-navy"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q4352515$0971FEBB-8456-4C46-AE12-5E47F8B4FF49
+Q4352515|P137|Q172771|P580|+2013-03-01T00:00:00Z/11|S854|"https://www.royalnavy.mod.uk/organisation/units-and-squadrons/astute-class/hms-ambush"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q1236027$548E8975-D9FF-49E6-8172-960E3BF8F8B0
+Q1236027|P137|Q172771|P580|+2010-08-27T00:00:00Z/11|S854|"https://www.royalnavy.mod.uk/organisation/units-and-squadrons/astute-class/hms-astute"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q5631597$843FFE50-8786-4B7A-894D-33A33EA43A20
+Q5631597|P137|Q172771|P580|+1988-00-00T00:00:00Z/9|S854|"https://www.royalnavy.mod.uk/organisation/units-and-squadrons/archer-class/hms-blazer"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q3500597$449F6282-B5E2-41D6-AD13-02DA8B2A9897
+Q3500597|P137|Q172771|P580|+2009-07-23T00:00:00Z/11|S854|"https://www.royalnavy.mod.uk/organisation/units-and-squadrons/destroyers/hms-daring"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q3643936$461FDAFF-9DBF-4B55-9FF8-951AC74ADF7A
+Q3643936|P137|Q172771|P580|+2010-06-03T00:00:00Z/11|S854|"https://www.royalnavy.mod.uk/organisation/units-and-squadrons/destroyers/hms-dauntless"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q5632224$13C4F72F-59D3-4154-B7E5-DD8E0071EA49
+Q5632224|P137|Q172771|P580|+2013-09-26T00:00:00Z/11|S854|"https://www.royalnavy.mod.uk/organisation/units-and-squadrons/destroyers/hms-duncan"|S813|+2026-12-28T00:00:00Z/11
+-STATEMENT|Q1565648$B59D5B90-360A-409F-B7A9-F16CAD27B27D
+Q1565648|P137|Q172771|P580|+1993-08-14T00:00:00Z/11|S854|"https://www.royalnavy.mod.uk/organisation/units-and-squadrons/ballistic-submarines/hms-vanguard"|S813|+2026-12-28T00:00:00Z/11
