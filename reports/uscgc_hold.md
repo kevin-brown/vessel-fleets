@@ -1,0 +1,140 @@
+# USCGC Navy fix: hold list and cited sources
+
+Scope: 211 items with a `USCGC` label and a US Navy (Q11220) operator statement. Batch file: `reports/next_uscgc_quickstatements.txt` (lint clean; 106 items: 106 Navy removals, 61 Coast Guard additions).
+
+## Sourcing
+
+- The additions cite the Wikipedia revision (P143 Q328 with P4656 revision URL), which is what the Navy statements also cite.
+- The sources Wikipedia cites are mostly on uscg.mil. The proxy refused them ("Access Denied", www.uscg.mil, history.uscg.mil, pacificarea.uscg.mil), and www.dco.uscg.mil was refused with HTTP 403. Those dates are not verified yet. archive.today was also refused.
+- To use the cited sources, either the uscg.mil hosts need to be allowed in this environment, or someone with access needs to open them.
+
+## Held (not in the batch)
+
+### Navy flag in infobox: review by hand (22)
+USCGC Acushnet (Q11667231), USCGC Conifer (Q11671870), USCGC Escanaba (Q11679464), USCGC Tallapoosa (Q11704168), USCGC Bitt (Q16199627), USCGC North Star (Q16204068), USCGC Southwind (Q46159), USCGC Bollard (Q7866015), USCGC Cape Upright (Q7866027), USCGC Catenary (Q7866032), USCGC Decisive (Q7866056), USCGC Edisto (Q7866071), USCGC Fir (Q7866082), USCGC Gentian (Q7866092), USCGC Madrona (Q7866134), USCGC Nettle (Q7866162), USCGC Onondaga (Q7866169), USCGC Ossipee (Q7866170), USCGC Sorrel (Q7866246), USCGC Tamaroa (Q7866266), USCGC Triton (Q7866275), USCGC Tupelo (Q7866277)
+
+### article prose describes Navy operation or transfer (59)
+USCGC Morgenthau (Q11671871), USCGC Hamilton (Q11679760), USCGC Point Glover (Q11707418), USCGC Point Hudson (Q11707708), USCGC Earp (Q11713622), USCGC Crawford (Q16209368), USCGC Unalga (Q16959684), USCGC Staten Island (Q46225), USCGC Northland (Q733409), USCGC Active (Q7865993), USCGC Boutwell (Q7866017), USCGC Campbell (Q7866025), USCGC Citrus (Q7866038), USCGC Cobb (Q7866039), USCGC Comanche (Q7866041), USCGC Cuyahoga (Q7866050), USCGC Dexter (Q7866059), USCGC Duane (Q7866066), USCGC Durable (Q7866073), USCGC Escanaba (Q7866077), USCGC Icarus (Q7866110), USCGC Jarvis (Q7866117), USCGC Kangaroo (Q7866119), USCGC Mendota (Q7866146), USCGC Modoc (Q7866152), USCGC Mojave (Q7866156), USCGC Monomoy (Q7866158), USCGC Owasco (Q7866171), USCGC Patrol (Q7866174), USCGC Point Arden (Q7866177), USCGC Point Banks (Q7866179), USCGC Point Caution (Q7866181), USCGC Point Comfort (Q7866183), USCGC Point Clear (Q7866184), USCGC Point Dume (Q7866187), USCGC Point Cypress (Q7866188), USCGC Point Ellis (Q7866189), USCGC Point Gammon (Q7866193), USCGC Point Garnet (Q7866194), USCGC Point Grace (Q7866197), USCGC Point Grey (Q7866198), USCGC Point Jefferson (Q7866204), USCGC Point Kennedy (Q7866206), USCGC Point League (Q7866207), USCGC Point Lomas (Q7866210), USCGC Point Marone (Q7866211), USCGC Point Mast (Q7866212), USCGC Point Partridge (Q7866213), USCGC Point Orient (Q7866214), USCGC Point Slocum (Q7866216), USCGC Point Welcome (Q7866222), USCGC Point White (Q7866223), USCGC Point Young (Q7866224), USCGC Redbud (Q7866227), USCGC Seneca (Q7866240), USCGC Spencer (Q7866251), USCGC Tampa (Q7866267), USCGC Tampa (Q7866269), USCGC Vidette (Q7866281)
+
+### article title does not match item label (7)
+USCGC Chase (Q336562), USCGC Gallatin (Q7866087), USCGC Grand Isle (Q7866091), USCGC Midgett (Q7866148), USCGC Point Baker (Q7866178), USCGC Point Countess (Q7866186), USCGC Sherman (Q7866244)
+
+### commissioning date missing or not parseable (4)
+USCGC Chincoteague (Q7866035), USCGC Greenbrier (Q7866095), USCGC Greenbrier (Q7866096), USCGC Hollyhock (Q7866108)
+
+### no Wikipedia article (title mismatch or fetch failed) (12)
+USCGC Courageous (Q7866046), USCGC Westwind (Q7866288), USCGC Winnebago (Q7866293), USCGC Winnisimmet (Q7866294), USCGC Winona (Q7866295), USCGC Woodbine (Q7866296), USCGC Woodrush (Q7866297), USCGC Wyaconda (Q7866298), USCGC Yamacraw (Q7866301), USCGC Glacier (Q7869734), USCGC Mellon (Q935045), USCGC Cactus (Q9364059)
+
+### no flag recognised (1)
+USCGC Itasca (Q7866113)
+
+## Cited sources for batch items (uscg.mil and NavSource only)
+
+| Item | Article | Cited sources |
+|---|---|---|
+| USCGC Alert (Q11679940) | USCGC Alert (WMEC-630) | https://www.pacificarea.uscg.mil/Our-Organization/Area-Cutters/CGC-Alert/History/; https://www.pacificarea.uscg.mil/Our-Organization/Cutters/cgcAlert/ |
+| USCGC Waesche (Q11680016) | USCGC Waesche | http://www.uscg.mil/deepwater/media/feature-nsc2keel.htm; http://www.uscg.mil/history/people/RRWaescheSRBio.asp; https://www.news.uscg.mil/Press-Releases/Article/3609652/multimedia-release-coast-guard-crew-offloads-more-than-239-million-worth-of-coc/https%3A%2F%2Fwww.news.uscg.mil%2FPress-Releases%2FArticle%2F3609652%2Fmultimedia-release-coast-guard-crew-offloads-more-than-239-million-worth-of-coc%2F |
+| USCGC Klamath (Q11704105) | USCGC Klamath | http://www.uscg.mil/history/webcutters/Klamath1946.pdf; http://www.uscg.mil/history/faqs/Designations.asp; http://www.uscg.mil/history/webcutters/Klamath_1946.html |
+| USCGC Androscoggin (Q11704122) | USCGC Androscoggin (WHEC-68) | https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Article/2150538/androscoggin-1946-wpgwhec-68/ |
+| USCGC Sycamore (Q11704551) | USCGC Sycamore (WAGL-268) | http://www.uscg.mil/history/webcutters/Sycamore_1941.asp |
+| USCGC General Greene (Q11707990) | USCGC General Greene | https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Article/2474896/general-greene-1927-wmec-140/; http://www.uscg.mil/history/articles/RecordofMovements.pdf |
+| USCGC Cape Fox (Q11708062) | USCGC Cape Fox | http://www.uscg.mil/history/webcutters/CapeFox1955.asp |
+| USCGC Cypress (Q11708632) | USCGC Cypress | http://www.uscg.mil/history/webcutters/Cypress1908.pdf; https://www.dcms.uscg.mil/Our-Organization/Operational-Logistics-Command-LOGCOM/Bases/Base-Kodiak/Team-Kodiak/USCGC-CYPRESS/; http://www.uscg.mil/d8/cgcCypress/ |
+| USCGC Healy (Q1563220) | USCGC Healy | http://www.uscg.mil/pacarea/cgcHealy; http://www.uscg.mil/pacarea/cgchealy/history.asp; http://www.uscg.mil/pacarea/cgchealy/ship.asp |
+| USCGC Aspen (Q16161921) | USCGC Aspen | http://www.uscg.mil/datasheet/225wlb.asp; http://www.uscg.mil/d11/cgcAspen/history.asp; http://www.uscg.mil/d11/cgcAspen/Aspen_fact_sheet.pdf |
+| USCGC Kukui (Q16201938) | USCGC Kukui (WLB-203) | https://www.dcms.uscg.mil/Our-Organization/Assistant-Commandant-for-Acquisitions-CG-9/Newsroom/Latest-Acquisition-News/Article/1613764/renovation-begins-on-third-225-foot-seagoing-buoy-tender/; https://www.dcms.uscg.mil/Our-Organization/Assistant-Commandant-for-Acquisitions-CG-9/Newsroom/Latest-Acquisition-News/Article/1600805/renovation-completed-on-third-225-foot-seagoing-buoy-tender/; http://www.uscg.mil/datasheet/225wlb.asp |
+| USCGC Joshua Appleby (Q16223002) | USCGC Joshua Appleby | http://www.uscg.mil/history/weblighthouses/lhfl.asp; http://www.uscg.mil/d7/cgcJoshuaAppleby/; http://www.uscg.mil/history/webcutters/WLB_Photo_Index.asp |
+| USCGC Marion (Q16224089) | USCGC Marion | http://www.uscg.mil/history/webcutters/Marion1927.pdf; http://www.uscg.mil/history/articles/RecordofMovements.pdf; http://www.uscg.mil/history/weboralhistory/ENS_W_Prindle_Journal.asp |
+| USCGC Munro (Q16850938) | USCGC Munro (WMSL-755) | https://www.uscg.mil/acquisition/nsc/features.asp; https://www.dcms.uscg.mil/Portals/10/CG-9/Newsroom/In%20The%20News%20Archives/2013/nsc043013.pdf?ver=2017-05-23-124538-803; https://www.dcms.uscg.mil/Portals/10/CG-9/Newsroom/In%20The%20News%20Archives/2013/nsc100713.pdf?ver=2017-05-23-124538-443 |
+| USCGC Halibut (Q18148683) | USCGC Halibut | http://www.uscg.mil/d11/cgchalibut/history.asp; http://www.uscg.mil/d11/cgchalibut/; http://www.uscg.mil/history/people/awards/CGM/CGMedalHorneT.pdf |
+| USCGC Harriet Lane (Q18148700) | USCGC Harriet Lane (WSC-141) | http://www.uscg.mil/LANTAREA/CGCHARRIETLANE/History.asp |
+| USCGC Polar Star (Q4369538) | USCGC Polar Star | http://www.uscg.mil/history/webcutters/Cutternicknames.pdf; http://www.uscg.mil/pacarea/cgcPolarStar/History.asp; https://www.dcms.uscg.mil/Our-Organization/Assistant-Commandant-for-Acquisitions-CG-9/Newsroom/Latest-Acquisition-News/Article/2471356/coast-guard-awards-polar-star-service-life-extension-contract/ |
+| USCGC Acacia (Q7865990) | USCGC Acacia (WLB-406) | https://www.history.uscg.mil/Browse-by-Topic/Assets/Article/2132093/acacia-1944-wlb-406/ |
+| USCGC Active (Q7865992) | USCGC Active (WMEC-618) | https://www.pacificarea.uscg.mil/Our-Organization/Area-Cutters/CGC-Active/HISTORY/; http://www.uscg.mil/pacarea/active/welcome.htm#_MISSIONS; https://www.pacificarea.uscg.mil/Our-Organization/Cutters/cgcActive/ |
+| USCGC Alert (Q7865997) | USCGC Alert (WMEC-127) | https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Article/2148701/alert-1927-wsc-wmec-127/ |
+| USCGC Alexander Hamilton (Q7866000) | USCGC Alexander Hamilton | http://www.uscg.mil/history/webcutters/AlexanderHamilton1937.pdf; http://www.uscg.mil/history/webcutters/WPG_Photo_Index.asp; http://www.uscg.mil/history/articles/Hamiltonsinking.asp |
+| USCGC Anacapa (Q7866001) | USCGC Anacapa | https://www.news.uscg.mil/Press-Releases/Article/3759112/us-coast-guard-cutter-anacapa-decommissioned-after-34-years-of-service/ |
+| USCGC Balsam (Q7866004) | USCGC Balsam | https://www.history.uscg.mil/Browse-by-Topic/Assets/Article/2160503/balsam-1941-wagl-62-wlb-62/; https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Article/2483693/hemlock-1934-wagl-217/ |
+| USCGC Bibb (Q7866010) | USCGC Bibb | http://www.uscg.mil/flag/lantaread.asp; http://www.uscg.mil/history/webcutters/Bibb1935.asp; https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Article/2081996/bibb-1937/ |
+| USCGC Biscayne Bay (Q7866011) | USCGC Biscayne Bay | http://www.uscg.mil/d9/cgcBiscayneBay/docs/Cutter%20Characteristics.pdf |
+| USCGC Bittersweet (Q7866013) | USCGC Bittersweet | http://www.uscg.mil/history/webcutters/Bittersweet1943.pdf; https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Article/2409250/bittersweet-1944-wlb-389/; http://www.uscg.mil/history/webcutters/NPS_180_HAER_Report.pdf |
+| USCGC Blackthorn (Q7866014) | USCGC Blackthorn | https://www.dco.uscg.mil/Portals/9/DCO%20Documents/5p/CG-5PC/INV/docs/boards/blackthorn.pdf |
+| USCGC Blue Shark (Q7866016) | USCGC Blue Shark | http://www.uscg.mil/acquisition/programs/pdf/cpb.pdf; http://www.uscg.mil/datasheet/87wpb.asp |
+| USCGC Cape Henlopen (Q7866028) | USCGC Cape Henlopen | http://www.uscg.mil/history/webcutters/CapeHenlopen1958.pdf |
+| USCGC Clover (Q7866040) | USCGC Clover | http://www.uscg.mil/history/default.asp; http://www.uscg.mil/history/webcutters/Clover1941.asp |
+| USCGC Cowslip (Q7866048) | USCGC Cowslip | http://www.uscg.mil/history/webcutters/Cowslip1942.asp; http://www.uscg.mil/History/webcutters/NPS_180_HAER_Report.pdf |
+| USCGC Dauntless (Q7866053) | USCGC Dauntless | https://www.news.uscg.mil/Press-Releases/Article/3814233/us-coast-guard-cutter-dauntless-celebrated-for-56-years-service-during-heritage/; https://www.atlanticarea.uscg.mil/Area-Cutters/CGCGCDAUNTLESS/History/ |
+| USCGC Dallas (Q7866054) | USCGC Dallas (WHEC-716) | http://www.uscg.mil/ccs/carc/WhatsNew/DALLAS_decomm.pdf; http://www.uscg.mil/lantarea/cgcDallas/default.asp |
+| USCGC Dependable (Q7866057) | USCGC Dependable | https://www.atlanticarea.uscg.mil/Our-Organization/Area-Cutters/CGCDEPENDABLE/History/; https://www.atlanticarea.uscg.mil/Area-Cutters/CGCDEPENDABLE/ |
+| USCGC Dogwood (Q7866063) | USCGC Dogwood | http://www.uscg.mil/history/webcutters/Dogwood1941.asp; http://www.uscg.mil/history/webcutters/Cutternicknames.pdf |
+| USCGC Dorado (Q7866064) | USCGC Dorado | http://www.uscg.mil/d11/cgcdorado/photos.asp; http://www.uscg.mil/d11/cgcDorado/default.asp |
+| USCGC Eastwind (Q7866069) | USCGC Eastwind | http://www.uscg.mil/history/webcutters/Eastwind_1944.asp; http://www.uscg.mil/history/webcutters/Icebreakers.asp; http://www.uscg.mil/history/faqs/firstsindex.asp |
+| USCGC Elm (Q7866072) | USCGC Elm (WLB-204) | https://www.uscg.mil/Assets/Display/Article/1822406/225-foot-juniper-class/; https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Cutters-65-ft-or-greater/igphoto/2002205592/; https://www.pacificarea.uscg.mil/Our-Organization/District-13/Units/USCGC-Elm-WLB-204/ |
+| USCGC Escanaba (Q7866075) | USCGC Escanaba (WHEC-64) | http://www.uscg.mil/history/webcutters/Escanaba1946.pdf; http://www.uscg.mil/history/faqs/Designations.asp; https://www.atlanticarea.uscg.mil/Area-Cutters/CGCESCANABA/History/ |
+| USCGC Evergreen (Q7866078) | USCGC Evergreen | https://www.dco.uscg.mil/Portals/9/DCO%20Documents/Proceedings%20Magazine/Archive/2018/Vol75_No3_Wint2018.pdf |
+| USCGC Fir (Q7866080) | USCGC Fir (WLB-213) | https://www.pacificarea.uscg.mil/Our-Organization/District-13/Units/USCGC-Fir/; http://www.uscg.mil/d13/cgcFir/History.asp; http://www.uscg.mil/datasheet/225wlb.asp |
+| USCGC Forsythia (Q7866083) | USCGC Forsythia | http://www.uscg.mil/history/webcutters/Forsythia_1943.pdf |
+| USCGC Galveston Island (Q7866088) | USCGC Galveston Island | http://www.uscg.mil/d14/cgcGalvestonIsland/docs/History.pdf; http://www.uscg.mil/datasheet/110wpb.asp |
+| USCGC Gasconade (Q7866089) | USCGC Gasconade | https://www.atlanticarea.uscg.mil/Our-Organization/District-8/District-Units/Sector-Upper-Mississippi-River/Cutters/ |
+| USCGC Haida (Q7866099) | USCGC Haida | http://www.uscg.mil/history/webcutters/Haida_1921.asp; https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Article/2483632/haida-1921-wpg-45/ |
+| USCGC Henry Blake (Q7866105) | USCGC Henry Blake | https://www.pacificarea.uscg.mil/Our-Organization/District-13/Units/USCGC-Henry-Blake/; https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx; https://www.pacificarea.uscg.mil/Portals/8/District_13/lib/doc/factsheet/uscgc_henry_blake.pdf |
+| USCGC Hickory (Q7866106) | USCGC Hickory | https://www.news.uscg.mil/Press-Releases/Article/3523990/change-of-command-ceremony-marks-new-chapter-for-uscgc-hickory-wlb-212; https://www.news.uscg.mil/Press-Releases/Article/4378815/uscgc-hickory-arrives-in-guam-restoring-full-buoy-tender-capacity-in-oceania/; https://www.pacificarea.uscg.mil/Our-Organization/District-14/D14-Cutters/CGC-HICKORY-WLB-212/ |
+| USCGC Ingham (Q7866111) | USCGC Ingham (WHEC-35) | https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Article/2055201/ingham-1936/fbclid/IwAR1S4YF9owqP8zZRI5UamIdwyiZtS4CkGLwuVhfH9CCv2Pxz-bam5GoyE6k/; http://www.uscg.mil/history/WEBCUTTERS/Ingham_WPG_35.asp; http://www.uscg.mil/history/webcutters/Ingham_WPG_35.asp |
+| USCGC Iroquois (Q7866112) | USCGC Iroquois | http://www.uscg.mil/history/webcutters/Iroquois_1946.pdf |
+| USCGC Itasca (Q7866115) | USCGC Itasca (1929) | https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Article/2489592/itasca-1930/; https://www.history.uscg.mil/Browse-by-Topic/History-Heritage-Traditions/ |
+| USCGC Katmai Bay (Q7866120) | USCGC Katmai Bay | https://www.atlanticarea.uscg.mil/Our-Organization/District-9/Ninth-District-Staff/Prevention-Division/Cutters/KATMAI-BAY/; https://www.uscg.mil/d9/sectSaultSteMarie/ |
+| USCGC Kiska (Q7866121) | USCGC Kiska | http://www.uscg.mil/d13/docs/factsheets/110.pdf |
+| USCGC Laurel (Q7866124) | USCGC Laurel | https://www.uscg.mil/hq/cg5/cg545/docs/boards/gulfoil.pdf; http://www.uscg.mil/History/webcutters/Laurel1942.asp |
+| USCGC Mackinaw (Q7866132) | USCGC Mackinaw (WAGB-83) | http://www.uscg.mil/d9/cgcMackinaw/history.asp; http://www.uscg.mil/history/webcutters/Icebreakers.asp; https://www.history.uscg.mil/Browse-by-Topic/Notable-People/All/Article/1762688/admiral-edwin-j-roland/ |
+| USCGC Manowar (Q7866135) | USCGC Manowar | https://www.atlanticarea.uscg.mil/Our-Organization/District-8/District-Units/Sector-Mobile/Units/; http://www.uscg.mil/d8/cgcManowar/; http://www.uscg.mil/d11/cgcManowar/default.asp |
+| USCGC Maple (Q7866136) | USCGC Maple | https://www.uscg.mil/Assets/Display/Article/1822406/225-foot-juniper-class/; https://www.dcms.uscg.mil/Our-Organization/Assistant-Commandant-for-Acquisitions-CG-9/Newsroom/Latest-Acquisition-News/Article/1687232/renovation-completed-on-fourth-225-foot-seagoing-buoy-tender/ |
+| USCGC Matagorda (Q7866142) | USCGC Matagorda (WPB-1303) | none found |
+| USCGC Mesquite (Q7866147) | USCGC Mesquite | https://www.dcms.uscg.mil/Portals/10/CG-1/cg113/docs/TCT/tctigcases.pdf |
+| USCGC Minnetonka (Q7866149) | USCGC Minnetonka | http://www.uscg.mil/history/webcutters/Minnetonka1946.pdf; http://www.uscg.mil/history/faqs/Designations.asp; http://www.uscg.mil/history/webcutters/Minnetonka1946.pdf/ |
+| USCGC Mobile Bay (Q7866151) | USCGC Mobile Bay | http://www.uscg.mil/d9/cgcMobileBay/; http://www.uscg.mil/d9/cgcMobileBay/Cutter_Characteristics.asp; http://www.uscg.mil/d9/sectLakeMichigan/CGCMobileBay.asp |
+| USCGC Mohawk (Q7866153) | USCGC Mohawk (WMEC-913) | https://www.atlanticarea.uscg.mil/Area-Cutters/CGCMOHAWK/ |
+| USCGC Mohawk (Q7866154) | USCGC Mohawk (WPG-78) | https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Article/2518648/mohawk-1935-wpg-78/; http://www.uscg.mil/history/WEBORALHISTORY/Sinclair18.pdf; http://www.uscg.mil/lantarea/cutter/CGCMohawk/about_mohawk.htm |
+| USCGC Northland (Q7866163) | USCGC Northland (WMEC-904) | http://www.uscg.mil/lantarea/cutter/northland/history.htm; https://www.atlanticarea.uscg.mil/Area-Cutters/CGCNORTHLAND/ |
+| USCGC Northwind (Q7866166) | USCGC Northwind | http://www.uscg.mil/history/webcutters/Icebreakers.asp; http://www.uscg.mil/history/webcutters/Northwind1945.pdf; http://www.uscg.mil/history/uscghist/USCGPolarIceOpsChron.pdf |
+| USCGC Oak (Q7866167) | USCGC Oak | http://www.uscg.mil/d7/cgcOak/; http://www.uscg.mil/datasheet/225wlb.asp; http://www.uscg.mil/d7/cgcOak/Missions.asp |
+| USCGC Papaw (Q7866172) | USCGC Papaw | http://www.uscg.mil/history/WEBCUTTERS/NPS_180_HAER_Report.pdf; http://www.uscg.mil/history/WEBCUTTERS/WLB_Photo_Index.asp |
+| USCGC Point Brown (Q7866180) | USCGC Point Brown | http://www.uscg.mil/history/webcutters/Point_Class_WPB_Index.asp; http://www.uscg.mil/history/webcutters/Point_Brown.pdf |
+| USCGC Point Chico (Q7866182) | USCGC Point Chico | https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Article/2537380/point-chico-1962-wpb-82339/; http://www.uscg.mil/history/webcutters/Point_Class_WPB_Index.asp |
+| USCGC Point Franklin (Q7866192) | USCGC Point Franklin | http://www.uscg.mil/history/webcutters/Point_Franklin.pdf; http://www.uscg.mil/history/webcutters/Point_Class_WPB_Index.asp |
+| USCGC Point Glass (Q7866195) | USCGC Point Glass | https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Article/2538972/point-glass-1962-wpb-82336/; http://www.uscg.mil/history/webcutters/Point_Class_WPB_Index.asp |
+| USCGC Point Hannon (Q7866199) | USCGC Point Hannon | https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Article/2538994/point-hannon-1967-wpb-82355/ |
+| USCGC Point Herron (Q7866200) | USCGC Point Herron | http://www.uscg.mil/history/webcutters/Point_Class_WPB_Index.asp |
+| USCGC Point Highland (Q7866201) | USCGC Point Highland | http://www.uscg.mil/history/webcutters/Point_Class_WPB_Index.asp |
+| USCGC Point Hope (Q7866202) | USCGC Point Hope | http://www.uscg.mil/history/webcutters/Point_Class_WPB_Index.asp |
+| USCGC Point Judith (Q7866205) | USCGC Point Judith | http://www.uscg.mil/history/webcutters/Point_Judith.pdf; http://www.uscg.mil/history/webcutters/Point_Class_WPB_Index.asp |
+| USCGC Point Ledge (Q7866208) | USCGC Point Ledge | http://www.uscg.mil/history/webcutters/Point_Class_WPB_Index.asp |
+| USCGC Point Roberts (Q7866215) | USCGC Point Roberts | http://www.uscg.mil/history/webcutters/Point_Class_WPB_Index.asp |
+| USCGC Point Steele (Q7866217) | USCGC Point Steele | http://www.uscg.mil/history/webcutters/Point_Steele.pdf; https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Article/2540815/point-steele-1967-wpb-82359 |
+| USCGC Point Swift (Q7866218) | USCGC Point Swift | http://www.uscg.mil/history/webcutters/Point_Class_WPB_Index.asp |
+| USCGC Point Thatcher (Q7866219) | USCGC Point Thatcher | https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Article/2541941/point-thatcher-1961-wpb-82314/ |
+| USCGC Point Verde (Q7866220) | USCGC Point Verde | http://www.uscg.mil/history/webcutters/Point_Class_WPB_Index.asp |
+| USCGC Polar Sea (Q7866225) | USCGC Polar Sea | http://www.uscg.mil/history/webcutters/Cutternicknames.pdf; http://www.uscg.mil/pacarea/cgcpolarsea/ship.asp; http://www.uscg.mil/pacarea/cgcpolarsea/default.asp |
+| USCGC Reliance (Q7866228) | USCGC Reliance (WMEC-615) | https://www.atlanticarea.uscg.mil/Area-Cutters/CGCRELIANCE/History/; https://www.atlanticarea.uscg.mil/Area-Cutters/CGCRELIANCE/ |
+| USCGC Resolute (Q7866230) | USCGC Resolute | https://www.atlanticarea.uscg.mil/Area-Cutters/CGCRESOLUTE/History/; https://www.atlanticarea.uscg.mil/Area-Cutters/CGCRESOLUTE/ |
+| USCGC Sagebrush (Q7866235) | USCGC Sagebrush | http://www.uscg.mil/history/webcutters/Sagebrush1944.asp; http://www.uscg.mil/tcyorktown/info/History/Museum/ATON%20Brochure2.pdf |
+| USCGC Sassafras (Q7866236) | USCGC Sassafras | https://www.uscg.mil/history/webcutters/Sassafras1943.pdf; http://www.uscg.mil/systems/gse/180%20histcontextno%20pics.html; http://www.uscg.mil/history/webcutters/WLB_Photo_Index.asp |
+| USCGC Sebago (Q7866238) | USCGC Sebago (WHEC-42) | http://www.uscg.mil/history/webcutters/Sebago1945.pdf; http://www.uscg.mil/history/faqs/Designations.asp; http://www.uscg.mil/history/webcutters/Sebago_1945.html |
+| USCGC Sequoia (Q7866242) | USCGC Sequoia | https://www.pacificarea.uscg.mil/Our-Organization/District-14/D14-Cutters/CGC-SEQUOIA/CGC-SEQUOIA-Seal/; https://www.uscg.mil/datasheet/225wlb.asp; https://www.pacificarea.uscg.mil/Our-Organization/District-14/D14-Cutters/CGC-SEQUOIA/CGC-SEQUOIA-History/ |
+| USCGC Smilax (Q7866245) | USCGC Smilax | none found |
+| USCGC Spar (Q7866247) | USCGC Spar (WLB-403) | http://www.uscg.mil/history/webcutters/Spar1944.asp; http://www.uscg.mil/history/WEBCUTTERS/NPS_180_HAER_Report.pdf |
+| USCGC Spar (Q7866248) | USCGC Spar (WLB-206) | https://www.dcms.uscg.mil/Our-Organization/Director-of-Operational-Logistics-DOL/Bases/Base-Kodiak/Team-Kodiak/USCGC-SPAR/History/; https://www.uscg.mil/Assets/Display/Article/1822406/225-foot-juniper-class/ |
+| USCGC Steadfast (Q7866252) | USCGC Steadfast | https://www.news.uscg.mil/Press-Releases/Article/3814233/us-coast-guard-cutter-dauntless-celebrated-for-56-years-service-during-heritage/; https://www.pacificarea.uscg.mil/Our-Organization/Area-Cutters/CGC-Steadfast/History/; https://www.pacificarea.uscg.mil/Our-Organization/Cutters/cgcSteadfast/ |
+| USCGC Storis (Q7866253) | USCGC Storis (WMEC-38) | http://www.uscg.mil/history/webcutters/Storis1942.pdf |
+| USCGC Stratton (Q7866254) | USCGC Stratton | https://www.uscg.mil/acquisition/nsc/features.asp; http://www.dcms.uscg.mil/Portals/10/CG-9/Newsroom/In%20The%20News%20Archives/2016/uas062816.pdf?ver=2017-06-13-142928-460; http://www.uscg.mil/comdt/blog/2009/07/first-lady-leaves-her-mark-on-future.asp |
+| USCGC Sundew (Q7866256) | USCGC Sundew | http://www.uscg.mil/history/WEBCUTTERS/NPS_180_HAER_Report.pdf; http://www.uscg.mil/history/webcutters/WLB_Photo_Index.asp |
+| USCGC Sturgeon Bay (Q7866257) | USCGC Sturgeon Bay | http://www.uscg.mil/d1/cgcSturgeonBay/ |
+| USCGC Swivel (Q7866258) | USCGC Swivel | http://www.uscg.mil/History/webcutters/Swivel_1961.asp |
+| USCGC Tahoma (Q7866262) | USCGC Tahoma (WPG-80) | http://www.uscg.mil/history/webcutters/Tahoma_WPG_80.asp |
+| USCGC Tern (Q7866272) | USCGC Tern | https://www.uscg.mil// |
+| USCGC Thetis (Q7866273) | USCGC Thetis (WMEC-910) | https://www.atlanticarea.uscg.mil/Area-Cutters/CGCTHETIS/History/; https://www.atlanticarea.uscg.mil/Area-Cutters/CGCTHETIS/ |
+| USCGC Valiant (Q7866279) | USCGC Valiant | https://www.atlanticarea.uscg.mil/Area-Cutters/CGCVALIANT/History/; https://www.news.uscg.mil/Press-Releases/Article/4219645/coast-guard-cutter-valiant-celebrated-for-over-57-years-of-service-during-herit/; https://www.atlanticarea.uscg.mil/Area-Cutters/CGCVALIANT/ |
+| USCGC Venturous (Q7866280) | USCGC Venturous | https://www.atlanticarea.uscg.mil/Area-Cutters/CGCVENTUROUS/History/; https://www.atlanticarea.uscg.mil/Area-Cutters/CGCVENTUROUS/ |
+| USCGC Vigilant (Q7866283) | USCGC Vigilant (WMEC-617) | https://www.atlanticarea.uscg.mil/Area-Cutters/CGCVIGILANT/ |
+| USCGC Vigilant (Q7866284) | USCGC Vigilant (WPC-154) | http://www.uscg.mil/history/webcutters/Vigilant1927.asp |
+| USCGC Vigorous (Q7866285) | USCGC Vigorous | https://www.news.uscg.mil/Press-Releases/Article/4232577/coast-guard-cutter-vigorous-returns-home-after-51-day-counter-migration-patrol/; https://www.atlanticarea.uscg.mil/Area-Cutters/CGCVIGOROUS/ |
+| USCGC Wachusett (Q7866286) | USCGC Wachusett (WHEC-44) | http://www.uscg.mil/history/webcutters/Wachusett1946.pdf; http://www.uscg.mil/history/faqs/Designations.asp; http://www.uscg.mil/history/webcutters/Wachusett_1946.html |
