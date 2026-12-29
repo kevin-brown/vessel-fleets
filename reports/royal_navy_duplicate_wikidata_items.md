@@ -112,8 +112,8 @@ uboat.net row: [102](https://uboat.net/allies/warships/ship/102.html), class Riv
 
 | Wikidata item | Wikidata name | Wikidata class | Match | Items sharing this uboat.net row |
 |---|---|---|---|---|
-| [Q130583122](https://www.wikidata.org/wiki/Q130583122) | HMS Ness | River-class frigate | Name and class match | 2 |
-| [Q16222928](https://www.wikidata.org/wiki/Q16222928) | HMS Ness | River-class destroyer | Class matches, type differs | 2 |
+| [Q130583122](https://www.wikidata.org/wiki/Q130583122) | HMS Ness | River-class frigate | Confirmed by user (spot check) | 1 |
+| [Q16222928](https://www.wikidata.org/wiki/Q16222928) | HMS Ness | River-class destroyer | Class matches, type differs | 1 |
 
 ## 10. HMS Rother (2 items)
 

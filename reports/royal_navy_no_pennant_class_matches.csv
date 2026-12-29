@@ -768,7 +768,7 @@ Name and class match,Q130400961,HMS Glenarm,River-class frigate,124,Glenarm,Rive
 Name and class match,Q130583110,HMS Derg,River-class frigate,119,Derg,River,Frigate,K 257,,1,1,Q130583110
 Confirmed by user (spot check),Q130583113,HMS Exe,River-class frigate,94,Exe,River,Frigate,K 92,,1,1,Q130583113
 Confirmed by user (spot check),Q130583118,HMS Kale,River-class frigate,98,Kale,River,Frigate,K 241,,1,1,Q130583118
-Name and class match,Q130583122,HMS Ness,River-class frigate,102,Ness,River,Frigate,K 219,,1,2,
+Confirmed by user (spot check),Q130583122,HMS Ness,River-class frigate,102,Ness,River,Frigate,K 219,,1,1,Q130583122
 Name and class match,Q130583134,HMS Rother,River-class frigate,90,Rother,River,Frigate,K 224,,1,2,
 Name and class match,Q130583142,HMS Test,River-class frigate,96,Test,River,Frigate,K 239,,1,1,
 Confirmed by user (spot check),Q130583149,HMS Trent,River-class frigate,145,Trent,River,Frigate,K 243,,1,2,Q130583149
@@ -2247,7 +2247,7 @@ No uboat.net name match,Q16222920,HMS Arun,River-class destroyer,,,,,,,0,,
 No uboat.net name match,Q16222926,HMS Liffey,River-class destroyer,,,,,,,0,,
 No uboat.net name match,Q16222927,HMS Moy,River-class destroyer; River-class destroyer (1903),,,,,,,0,,
 No uboat.net name match,Q16222930,HMS Ribble,River-class destroyer,,,,,,,0,,
-"Class matches, type differs",Q16222928,HMS Ness,River-class destroyer,102,Ness,River,Frigate,K 219,,1,2,
+"Class matches, type differs",Q16222928,HMS Ness,River-class destroyer,102,Ness,River,Frigate,K 219,,1,1,Q130583122
 "Class matches, type differs",Q16222929,HMS Nith,River-class destroyer,105,Nith,River,Frigate,K 215,,1,1,
 No uboat.net name match,Q16222932,HMS Usk,River-class destroyer,,,,,,,0,,
 No uboat.net name match,Q16222933,HMS Garry,River-class destroyer,,,,,,,0,,
