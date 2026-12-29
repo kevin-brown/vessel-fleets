@@ -418,11 +418,11 @@ Grouped by reason. Each ship is in the first group that fits. Only ships still i
 | The register says it is gone | 2 | 0 |
 | Belongs to Military Sealift Command | 37 | 91 |
 | Royal Navy names | 12 | 3 |
-| Built before 1900, with no leaving date on record | 221 | 248 |
-| Built 1900 to 1945, with no leaving date on record | 262 | 598 |
+| Built before 1900, with no leaving date on record | 196 | 273 |
+| Built 1900 to 1945, with no leaving date on record | 189 | 671 |
 | Built 1946 to 1991, with no leaving date on record | 8 | 61 |
 
-Total still listed: **542**. Not listed: 236 current ships in the register, 37 others from 1992 on, and 413 with no date. Eighty more ships with pending fixes are listed in their own section at the end. Some of those are probably stale too.
+Total still listed: **444**. Not listed: 236 current ships in the register, 37 others from 1992 on, and 413 with no date. One hundred and seventy-eight more ships with pending fixes are listed in their own section at the end. Some of those are probably stale too.
 
 ### 1. The register says it is gone (2)
 
@@ -494,7 +494,7 @@ Pending in: `next_wikipedia_quickstatements.txt` (3)
 - [HMS Shiel](https://www.wikidata.org/wiki/Q130583272): Royal Navy name
 - [HMS Walney](https://www.wikidata.org/wiki/Q5634898): Royal Navy name
 
-### 4. Built before 1900, with no leaving date on record (221)
+### 4. Built before 1900, with no leaving date on record (196)
 
 Not among the register's commissioned ships, and nothing else is known about its leaving. Most of these were gone long ago. The year is the earliest on record.
 
@@ -505,9 +505,7 @@ Pending in: `next_danfs_quickstatements.txt` (9), `next_sp_quickstatements.txt` 
 - [USS Hornet](https://www.wikidata.org/wiki/Q2347010): 1775
 - [USS Warren](https://www.wikidata.org/wiki/Q7875283): 1775
 - [USS Washington](https://www.wikidata.org/wiki/Q7875302): 1775
-- [Enterprise](https://www.wikidata.org/wiki/Q5380272): 1776
 - [USS Boston](https://www.wikidata.org/wiki/Q1893673): 1776
-- [USS Boston](https://www.wikidata.org/wiki/Q1993048): 1776
 - [USS Delaware](https://www.wikidata.org/wiki/Q7868808): 1776
 - [USS Hancock](https://www.wikidata.org/wiki/Q7869991): 1776
 - [USS Lady Washington](https://www.wikidata.org/wiki/Q11664963): 1776
@@ -519,7 +517,6 @@ Pending in: `next_danfs_quickstatements.txt` (9), `next_sp_quickstatements.txt` 
 - [USS Spitfire](https://www.wikidata.org/wiki/Q7874304): 1776
 - [USS Washington](https://www.wikidata.org/wiki/Q7875304): 1776
 - [USS Yankee Hero](https://www.wikidata.org/wiki/Q7875695): 1776
-- [USS Champion](https://www.wikidata.org/wiki/Q7868199): 1777
 - [USS Congress](https://www.wikidata.org/wiki/Q7868522): 1777
 - [USS Dolphin](https://www.wikidata.org/wiki/Q7868898): 1777
 - [USS Effingham](https://www.wikidata.org/wiki/Q9364097): 1777
@@ -560,7 +557,6 @@ Pending in: `next_danfs_quickstatements.txt` (9), `next_sp_quickstatements.txt` 
 - [USS General Pike](https://www.wikidata.org/wiki/Q7869642): 1813
 - [USS Niagara](https://www.wikidata.org/wiki/Q7872265): 1813
 - [USS Ontario](https://www.wikidata.org/wiki/Q7872451): 1813
-- [USS Peacock](https://www.wikidata.org/wiki/Q16204381): 1813
 - [USS Scorpion](https://www.wikidata.org/wiki/Q7873923): 1813
 - [USS Sylph](https://www.wikidata.org/wiki/Q7874544): 1813
 - [USS Washington](https://www.wikidata.org/wiki/Q7875309): 1813
@@ -579,7 +575,6 @@ Pending in: `next_danfs_quickstatements.txt` (9), `next_sp_quickstatements.txt` 
 - [USS Porpoise](https://www.wikidata.org/wiki/Q637355): 1820
 - [USS Dolphin](https://www.wikidata.org/wiki/Q3015131): 1821
 - [USS Shark](https://www.wikidata.org/wiki/Q7874070): 1821
-- [USS Beagle](https://www.wikidata.org/wiki/Q7867629): 1822
 - [USS Ferret](https://www.wikidata.org/wiki/Q16222881): 1822
 - [USS Virginia](https://www.wikidata.org/wiki/Q7875123): 1825
 - [USS Hudson](https://www.wikidata.org/wiki/Q7870278): 1826
@@ -587,14 +582,11 @@ Pending in: `next_danfs_quickstatements.txt` (9), `next_sp_quickstatements.txt` 
 - [USS Experiment](https://www.wikidata.org/wiki/Q4680606): 1832
 - [USS Columbia](https://www.wikidata.org/wiki/Q11654117): 1836
 - [USS Pioneer](https://www.wikidata.org/wiki/Q7872910): 1836
-- [USS Active](https://www.wikidata.org/wiki/Q7867018): 1837
 - [USS Pennsylvania](https://www.wikidata.org/wiki/Q1414955): 1837
 - [Iowa](https://www.wikidata.org/wiki/Q6064232): 1838
 - [USS Alabama](https://www.wikidata.org/wiki/Q7867118): 1838
 - [USS Nautilus](https://www.wikidata.org/wiki/Q4052257): 1838
-- [USS Yorktown](https://www.wikidata.org/wiki/Q7875716): 1839
 - [USS Bainbridge](https://www.wikidata.org/wiki/Q1603655): 1842
-- [USS Princeton](https://www.wikidata.org/wiki/Q7873106): 1842
 - [USS Raritan](https://www.wikidata.org/wiki/Q7873293): 1843
 - [USS St. Mary's](https://www.wikidata.org/wiki/Q7874337): 1844
 - [USS Water Witch](https://www.wikidata.org/wiki/Q7875334): 1845
@@ -607,7 +599,6 @@ Pending in: `next_danfs_quickstatements.txt` (9), `next_sp_quickstatements.txt` 
 - [USS Rescue](https://www.wikidata.org/wiki/Q7873402): 1850
 - [CSS Nashville](https://www.wikidata.org/wiki/Q5014326): 1853
 - [SS Republic](https://www.wikidata.org/wiki/Q471944): 1853
-- [USS Saginaw](https://www.wikidata.org/wiki/Q7873737): 1858
 - [CSS Patrick Henry](https://www.wikidata.org/wiki/Q5014335): 1859
 - [USS Cherokee](https://www.wikidata.org/wiki/Q7868280): 1859
 - [Era No. 5](https://www.wikidata.org/wiki/Q5384780): 1860
@@ -616,10 +607,8 @@ Pending in: `next_danfs_quickstatements.txt` (9), `next_sp_quickstatements.txt` 
 - [USS Antelope](https://www.wikidata.org/wiki/Q7867322): 1861
 - [USS Arthur](https://www.wikidata.org/wiki/Q7867436): 1861
 - [USS Clifton](https://www.wikidata.org/wiki/Q7868402): 1861
-- [USS Courier](https://www.wikidata.org/wiki/Q7868603): 1861
 - [USS Dart](https://www.wikidata.org/wiki/Q7868742): 1861
 - [USS Henry Andrew](https://www.wikidata.org/wiki/Q7870116): 1861
-- [USS Howell Cobb](https://www.wikidata.org/wiki/Q11704088): 1861
 - [USS Kingfisher](https://www.wikidata.org/wiki/Q7870803): 1861
 - [USS Mound City](https://www.wikidata.org/wiki/Q4548346): 1861
 - [USS New England](https://www.wikidata.org/wiki/Q7872222): 1861
@@ -636,15 +625,10 @@ Pending in: `next_danfs_quickstatements.txt` (9), `next_sp_quickstatements.txt` 
 - [USS Stephen Young](https://www.wikidata.org/wiki/Q16900700): 1861
 - [USS Timor](https://www.wikidata.org/wiki/Q16889791): 1861
 - [USS Wissahickon](https://www.wikidata.org/wiki/Q7875620): 1861
-- [USS Adirondack](https://www.wikidata.org/wiki/Q7867037): 1862
 - [USS Breaker](https://www.wikidata.org/wiki/Q7867841): 1862
 - [USS Colonel Kinsman](https://www.wikidata.org/wiki/Q7868448): 1862
-- [USS Diana](https://www.wikidata.org/wiki/Q11703279): 1862
-- [USS Fern](https://www.wikidata.org/wiki/Q7869355): 1862
-- [USS General Pillow](https://www.wikidata.org/wiki/Q7869643): 1862
 - [USS Mingo](https://www.wikidata.org/wiki/Q7871830): 1862
 - [USS Pansy](https://www.wikidata.org/wiki/Q7872642): 1862
-- [USS Sacramento](https://www.wikidata.org/wiki/Q7873722): 1862
 - [USS Sallie Wood](https://www.wikidata.org/wiki/Q7873755): 1862
 - [USS Sangamon](https://www.wikidata.org/wiki/Q7873828): 1862
 - [USS Velocity](https://www.wikidata.org/wiki/Q7875044): 1862
@@ -660,7 +644,6 @@ Pending in: `next_danfs_quickstatements.txt` (9), `next_sp_quickstatements.txt` 
 - [Russian monitor Uragan](https://www.wikidata.org/wiki/Q7382240): 1863
 - [Russian monitor Veschun](https://www.wikidata.org/wiki/Q11711401): 1863
 - [USS Algonquin](https://www.wikidata.org/wiki/Q7867201): 1863
-- [USS Canonicus](https://www.wikidata.org/wiki/Q7868047): 1863
 - [USS Julia](https://www.wikidata.org/wiki/Q11703646): 1863
 - [USS Ontario](https://www.wikidata.org/wiki/Q7872452): 1863
 - [USS Queen City](https://www.wikidata.org/wiki/Q7873184): 1863
@@ -669,19 +652,15 @@ Pending in: `next_danfs_quickstatements.txt` (9), `next_sp_quickstatements.txt` 
 - [USS Two Sisters](https://www.wikidata.org/wiki/Q7874938): 1863
 - [USS Wave](https://www.wikidata.org/wiki/Q7875358): 1863
 - [River Queen](https://www.wikidata.org/wiki/Q3433489): 1864
-- [USS Ammonoosuc](https://www.wikidata.org/wiki/Q7867280): 1864
 - [USS Catawba](https://www.wikidata.org/wiki/Q7868151): 1864
 - [USS Emerald](https://www.wikidata.org/wiki/Q11705018): 1864
 - [USS Keosauqua](https://www.wikidata.org/wiki/Q11705983): 1864
-- [USS Mahopac](https://www.wikidata.org/wiki/Q7871453): 1864
 - [USS Napa](https://www.wikidata.org/wiki/Q7872105): 1864
 - [USS Naubuc](https://www.wikidata.org/wiki/Q7872144): 1864
 - [USS Polaris](https://www.wikidata.org/wiki/Q7872812): 1864
 - [USS Puritan](https://www.wikidata.org/wiki/Q7873158): 1864
 - [USS Spuyten Duyvil](https://www.wikidata.org/wiki/Q7874322): 1864
 - [USS Swift](https://www.wikidata.org/wiki/Q7874538): 1864
-- [USS Tonawanda](https://www.wikidata.org/wiki/Q7874809): 1864
-- [USS Tunxis](https://www.wikidata.org/wiki/Q7874907): 1864
 - [USS Winnipec](https://www.wikidata.org/wiki/Q7875603): 1864
 - [USS Ashuelot](https://www.wikidata.org/wiki/Q7867451): 1865
 - [USS Isaac N. Seymour](https://www.wikidata.org/wiki/Q7870432): 1865
@@ -702,27 +681,23 @@ Pending in: `next_danfs_quickstatements.txt` (9), `next_sp_quickstatements.txt` 
 - [USS Arctic](https://www.wikidata.org/wiki/Q11713831): 1873
 - [SS City of Peking](https://www.wikidata.org/wiki/Q7393386): 1874
 - [USC&GS Eagre](https://www.wikidata.org/wiki/Q11706197): 1875
-- [USS Gladiator](https://www.wikidata.org/wiki/Q7869737): 1876
 - [USS Vandalia](https://www.wikidata.org/wiki/Q7875026): 1876
 - [Holland I](https://www.wikidata.org/wiki/Q5880982): 1878
 - [USS Rodgers](https://www.wikidata.org/wiki/Q7873533): 1879
 - [Holland III](https://www.wikidata.org/wiki/Q5880984): 1883
-- [USS Boston](https://www.wikidata.org/wiki/Q2410297): 1883
 - [USC&GS Carlile P. Patterson](https://www.wikidata.org/wiki/Q7865923): 1884
 - [Ambrose Light](https://www.wikidata.org/wiki/Q4741816): 1885
-- [USS Charleston](https://www.wikidata.org/wiki/Q2701192): 1887
 - [Callao](https://www.wikidata.org/wiki/Q7573398): 1888
 - [City of Seattle](https://www.wikidata.org/wiki/Q5123910): 1888
 - [USS Harvard](https://www.wikidata.org/wiki/Q7870044): 1888
 - [USS Yale](https://www.wikidata.org/wiki/Q7875686): 1888
 - [SS Northwestern](https://www.wikidata.org/wiki/Q17510986): 1889
-- [USS Panther](https://www.wikidata.org/wiki/Q7872646): 1889
 - [USS Merrimac](https://www.wikidata.org/wiki/Q7871744): 1894
 - [USS Plunger](https://www.wikidata.org/wiki/Q7872953): 1897
 - [Retvizan](https://www.wikidata.org/wiki/Q2032888): 1899
 - [USS Saranac](https://www.wikidata.org/wiki/Q7873854): 1899
 
-### 5. Built 1900 to 1945, with no leaving date on record (262)
+### 5. Built 1900 to 1945, with no leaving date on record (189)
 
 Not among the register's commissioned ships, and nothing else is known about its leaving. The year is the earliest on record.
 
@@ -730,7 +705,6 @@ Pending in: `next_danfs_quickstatements.txt` (36), `next_unmatched_more_quicksta
 
 - [Sue H. Elmore](https://www.wikidata.org/wiki/Q18155543): 1900
 - [USS General W. C. Gorgas](https://www.wikidata.org/wiki/Q786453): 1901
-- [SS Mongolia](https://www.wikidata.org/wiki/Q965225): 1902
 - [USS Despatch](https://www.wikidata.org/wiki/Q7868846): 1902
 - [USS Republic](https://www.wikidata.org/wiki/Q1676983): 1903
 - [SS Prinz Eitel Friedrich](https://www.wikidata.org/wiki/Q320975): 1904
@@ -750,11 +724,8 @@ Pending in: `next_danfs_quickstatements.txt` (36), `next_unmatched_more_quicksta
 - [SS Black Osprey](https://www.wikidata.org/wiki/Q11705866): 1917
 - [USC&GS Surveyor](https://www.wikidata.org/wiki/Q11706059): 1917
 - [USS A-1](https://www.wikidata.org/wiki/Q3544619): 1917
-- [USS Absecon](https://www.wikidata.org/wiki/Q7866986): 1917
 - [USS Advance](https://www.wikidata.org/wiki/Q11702436): 1917
-- [USS Fairfax](https://www.wikidata.org/wiki/Q4052215): 1917
 - [USS Nedeva II](https://www.wikidata.org/wiki/Q11706095): 1917
-- [USS O-9](https://www.wikidata.org/wiki/Q7872370): 1917
 - [USS Olympic](https://www.wikidata.org/wiki/Q7872427): 1917
 - [USS Ora](https://www.wikidata.org/wiki/Q7872465): 1917
 - [USS Patrol](https://www.wikidata.org/wiki/Q7872703): 1917
@@ -773,13 +744,10 @@ Pending in: `next_danfs_quickstatements.txt` (36), `next_unmatched_more_quicksta
 - [Seisho Maru](https://www.wikidata.org/wiki/Q7446943): 1918
 - [USS Domino](https://www.wikidata.org/wiki/Q7868909): 1918
 - [USS Grebe](https://www.wikidata.org/wiki/Q11682373): 1918
-- [USS Herbert](https://www.wikidata.org/wiki/Q6462807): 1918
 - [USS Hurst](https://www.wikidata.org/wiki/Q11705675): 1918
 - [USS Ozette](https://www.wikidata.org/wiki/Q7872565): 1918
-- [USS Palmer](https://www.wikidata.org/wiki/Q7872624): 1918
 - [USS Resolute](https://www.wikidata.org/wiki/Q7873411): 1918
 - [USS St. Mihiel](https://www.wikidata.org/wiki/Q7874341): 1918
-- [USS Ward](https://www.wikidata.org/wiki/Q623576): 1918
 - [SS City of Flint](https://www.wikidata.org/wiki/Q7393374): 1919
 - [SS Palo Alto](https://www.wikidata.org/wiki/Q2048338): 1919
 - [SS Robin Moor](https://www.wikidata.org/wiki/Q7394300): 1919
@@ -788,7 +756,6 @@ Pending in: `next_danfs_quickstatements.txt` (36), `next_unmatched_more_quicksta
 - [Lyndonia](https://www.wikidata.org/wiki/Q11713846): 1920
 - [SS Empire Arrow](https://www.wikidata.org/wiki/Q7393555): 1920
 - [SS Papoose](https://www.wikidata.org/wiki/Q7394180): 1920
-- [USS Munargo](https://www.wikidata.org/wiki/Q7872006): 1920
 - [SS Peralta](https://www.wikidata.org/wiki/Q7394197): 1921
 - [SS Rakuyō Maru](https://www.wikidata.org/wiki/Q7394267): 1921
 - [USS Canandaigua](https://www.wikidata.org/wiki/Q7868036): 1922
@@ -827,15 +794,10 @@ Pending in: `next_danfs_quickstatements.txt` (36), `next_unmatched_more_quicksta
 - [SS Timothy Pickering](https://www.wikidata.org/wiki/Q7394457): 1941
 - [SS Zachary Taylor](https://www.wikidata.org/wiki/Q7394576): 1941
 - [U-1228](https://www.wikidata.org/wiki/Q3551958): 1941
-- [USS Fierce](https://www.wikidata.org/wiki/Q7869366): 1941
 - [USS Frederick Funston](https://www.wikidata.org/wiki/Q7869495): 1941
-- [USS Governor](https://www.wikidata.org/wiki/Q7869787): 1941
 - [USS Ideal](https://www.wikidata.org/wiki/Q7870350): 1941
 - [USS PGM-1](https://www.wikidata.org/wiki/Q7872601): 1941
-- [USS Pilot](https://www.wikidata.org/wiki/Q7872890): 1941
 - [USS Pocahontas](https://www.wikidata.org/wiki/Q7872966): 1941
-- [USS Pompon](https://www.wikidata.org/wiki/Q6142436): 1941
-- [USS St. Augustine](https://www.wikidata.org/wiki/Q7874327): 1941
 - [USS Wabaquasset](https://www.wikidata.org/wiki/Q7875177): 1941
 - [Yankee Clipper](https://www.wikidata.org/wiki/Q30079714): 1941
 - [Camanche](https://www.wikidata.org/wiki/Q5024924): 1942
@@ -855,37 +817,14 @@ Pending in: `next_danfs_quickstatements.txt` (36), `next_unmatched_more_quicksta
 - [SS Schenectady](https://www.wikidata.org/wiki/Q3023231): 1942
 - [SS Thomas Heyward](https://www.wikidata.org/wiki/Q7394448): 1942
 - [SS William A. Graham](https://www.wikidata.org/wiki/Q7394554): 1942
-- [Soviet minesweeper T-111](https://www.wikidata.org/wiki/Q7571766): 1942
-- [Soviet minesweeper T-112](https://www.wikidata.org/wiki/Q7571762): 1942
-- [Soviet minesweeper T-113](https://www.wikidata.org/wiki/Q11697456): 1942
-- [Soviet minesweeper T-114](https://www.wikidata.org/wiki/Q7571769): 1942
-- [Soviet minesweeper T-115](https://www.wikidata.org/wiki/Q7571768): 1942
-- [Soviet minesweeper T-116](https://www.wikidata.org/wiki/Q4448773): 1942
-- [Soviet minesweeper T-117](https://www.wikidata.org/wiki/Q7571770): 1942
-- [Soviet minesweeper T-118](https://www.wikidata.org/wiki/Q7571771): 1942
-- [Soviet minesweeper T-119](https://www.wikidata.org/wiki/Q7571772): 1942
-- [Soviet minesweeper T-120](https://www.wikidata.org/wiki/Q7571773): 1942
-- [USS Admiral W. S. Benson](https://www.wikidata.org/wiki/Q7867054): 1942
-- [USS Algol](https://www.wikidata.org/wiki/Q7867198): 1942
-- [USS Angler](https://www.wikidata.org/wiki/Q6142945): 1942
-- [USS Cardinal](https://www.wikidata.org/wiki/Q7868078): 1942
-- [USS Condor](https://www.wikidata.org/wiki/Q7868507): 1942
 - [USS Courser](https://www.wikidata.org/wiki/Q7868610): 1942
 - [USS Flamingo](https://www.wikidata.org/wiki/Q7869399): 1942
-- [USS Hawk](https://www.wikidata.org/wiki/Q7870061): 1942
-- [USS Hornbill](https://www.wikidata.org/wiki/Q7870252): 1942
-- [USS Kankakee](https://www.wikidata.org/wiki/Q7870679): 1942
-- [USS Mattaponi](https://www.wikidata.org/wiki/Q7871605): 1942
 - [USS Orca](https://www.wikidata.org/wiki/Q7872472): 1942
 - [USS PGM-3](https://www.wikidata.org/wiki/Q7872607): 1942
 - [USS PGM-4](https://www.wikidata.org/wiki/Q7872608): 1942
 - [USS PGM-5](https://www.wikidata.org/wiki/Q7872609): 1942
 - [USS PGM-8](https://www.wikidata.org/wiki/Q7872613): 1942
-- [USS Paddle](https://www.wikidata.org/wiki/Q6141277): 1942
 - [USS Sassacus](https://www.wikidata.org/wiki/Q7873875): 1942
-- [USS Shelikof](https://www.wikidata.org/wiki/Q7874096): 1942
-- [USS Twining](https://www.wikidata.org/wiki/Q7874936): 1942
-- [French frigate Oise](https://www.wikidata.org/wiki/Q5502212): 1943
 - [ROCS Thái Nguyên](https://www.wikidata.org/wiki/Q123511881): 1943
 - [SS A. B. Hammond](https://www.wikidata.org/wiki/Q7393103): 1943
 - [SS A. Frank Lever](https://www.wikidata.org/wiki/Q7393104): 1943
@@ -909,38 +848,20 @@ Pending in: `next_danfs_quickstatements.txt` (36), `next_unmatched_more_quicksta
 - [SS Solomon Juneau](https://www.wikidata.org/wiki/Q7394391): 1943
 - [SS U.S.O.](https://www.wikidata.org/wiki/Q7394481): 1943
 - [SS Uriah M. Rose](https://www.wikidata.org/wiki/Q7394491): 1943
-- [USAT Sea Marlin](https://www.wikidata.org/wiki/Q7865775): 1943
-- [USS ATA-214](https://www.wikidata.org/wiki/Q7866957): 1943
 - [USS ATR-46](https://www.wikidata.org/wiki/Q63967907): 1943
 - [USS Acontius](https://www.wikidata.org/wiki/Q7867012): 1943
 - [USS Admiral E. W. Eberle](https://www.wikidata.org/wiki/Q11707203): 1943
-- [USS Admiral R. E. Coontz](https://www.wikidata.org/wiki/Q7867051): 1943
-- [USS Cayuga County](https://www.wikidata.org/wiki/Q7868168): 1943
-- [USS Cheboygan County](https://www.wikidata.org/wiki/Q7868265): 1943
-- [USS Clarke County](https://www.wikidata.org/wiki/Q7868388): 1943
-- [USS Clearwater County](https://www.wikidata.org/wiki/Q7868392): 1943
-- [USS Coconino County](https://www.wikidata.org/wiki/Q7868424): 1943
-- [USS Corundum](https://www.wikidata.org/wiki/Q7868588): 1943
 - [USS Curtis W. Howard](https://www.wikidata.org/wiki/Q7868684): 1943
-- [USS Egeria](https://www.wikidata.org/wiki/Q7869075): 1943
 - [USS General W. H. Gordon](https://www.wikidata.org/wiki/Q7869665): 1943
 - [USS General William Mitchell](https://www.wikidata.org/wiki/Q7869667): 1943
-- [USS George Eastman](https://www.wikidata.org/wiki/Q7869687): 1943
 - [USS George M. Campbell](https://www.wikidata.org/wiki/Q7869699): 1943
 - [USS Graffias](https://www.wikidata.org/wiki/Q7869794): 1943
-- [USS Hidatsa](https://www.wikidata.org/wiki/Q110933618): 1943
 - [USS John J. Van Buren](https://www.wikidata.org/wiki/Q7870556): 1943
-- [USS Lindenwald](https://www.wikidata.org/wiki/Q7871281): 1943
 - [USS Meeker County](https://www.wikidata.org/wiki/Q7871686): 1943
-- [USS PGM-18](https://www.wikidata.org/wiki/Q11706028): 1943
 - [USS PGM-7](https://www.wikidata.org/wiki/Q7872612): 1943
-- [USS Princeton](https://www.wikidata.org/wiki/Q583051): 1943
 - [USS Prowess](https://www.wikidata.org/wiki/Q7873136): 1943
 - [USS Russell M. Cox](https://www.wikidata.org/wiki/Q7873598): 1943
-- [USS Wachapreague](https://www.wikidata.org/wiki/Q7875185): 1943
-- [USS White Sands](https://www.wikidata.org/wiki/Q7875483): 1943
 - [Arisan Maru](https://www.wikidata.org/wiki/Q4790874): 1944
-- [RV Albatross III](https://www.wikidata.org/wiki/Q16970632): 1944
 - [RV Crest](https://www.wikidata.org/wiki/Q79117696): 1944
 - [SS Amerigo Vespucci](https://www.wikidata.org/wiki/Q7393151): 1944
 - [SS Marine Electric](https://www.wikidata.org/wiki/Q7394019): 1944
@@ -948,33 +869,17 @@ Pending in: `next_danfs_quickstatements.txt` (36), `next_unmatched_more_quicksta
 - [SS Martin Behrman](https://www.wikidata.org/wiki/Q7394027): 1944
 - [SS Richard K. Call](https://www.wikidata.org/wiki/Q7394283): 1944
 - [USS Adept](https://www.wikidata.org/wiki/Q7867035): 1944
-- [USS Admiral H. T. Mayo](https://www.wikidata.org/wiki/Q7867049): 1944
-- [USS Admiral W. S. Sims](https://www.wikidata.org/wiki/Q7867055): 1944
-- [USS Alamogordo](https://www.wikidata.org/wiki/Q7867136): 1944
 - [USS Arivaca](https://www.wikidata.org/wiki/Q7867415): 1944
-- [USS Avery Island](https://www.wikidata.org/wiki/Q7867522): 1944
-- [USS Chesterfield County](https://www.wikidata.org/wiki/Q7868289): 1944
-- [USS Churchill County](https://www.wikidata.org/wiki/Q7868360): 1944
-- [USS Daviess County](https://www.wikidata.org/wiki/Q7868756): 1944
-- [USS DeKalb County](https://www.wikidata.org/wiki/Q7868770): 1944
 - [USS Deucalion](https://www.wikidata.org/wiki/Q44077635): 1944
-- [USS Dukes County](https://www.wikidata.org/wiki/Q5236953): 1944
-- [USS Ford County](https://www.wikidata.org/wiki/Q7869440): 1944
 - [USS Garfield County](https://www.wikidata.org/wiki/Q7869579): 1944
-- [USS Hickman County](https://www.wikidata.org/wiki/Q7870175): 1944
 - [USS Koka](https://www.wikidata.org/wiki/Q7870852): 1944
 - [USS LST-748](https://www.wikidata.org/wiki/Q10386857): 1944
 - [USS Liguria](https://www.wikidata.org/wiki/Q7871267): 1944
 - [USS Madera County](https://www.wikidata.org/wiki/Q7871427): 1944
-- [USS Mahnomen County](https://www.wikidata.org/wiki/Q7871446): 1944
 - [USS Nahasho](https://www.wikidata.org/wiki/Q7872071): 1944
 - [USS Nakarna](https://www.wikidata.org/wiki/Q11671667): 1944
 - [USS Plumas County](https://www.wikidata.org/wiki/Q7872950): 1944
-- [USS Pulaski County](https://www.wikidata.org/wiki/Q7873154): 1944
 - [USS Sassaba](https://www.wikidata.org/wiki/Q139831729): 1944
-- [USS Stentor](https://www.wikidata.org/wiki/Q7874378): 1944
-- [USS Stickleback](https://www.wikidata.org/wiki/Q1515243): 1944
-- [USS Winston](https://www.wikidata.org/wiki/Q7875612): 1944
 - [FV Wizard](https://www.wikidata.org/wiki/Q5427351): 1945
 - [MS Transpet](https://www.wikidata.org/wiki/Q6718263): 1945
 - [Motor Torpedo Boat PT 796](https://www.wikidata.org/wiki/Q6918167): 1945
@@ -987,9 +892,6 @@ Pending in: `next_danfs_quickstatements.txt` (36), `next_unmatched_more_quicksta
 - [USS Fabius](https://www.wikidata.org/wiki/Q139831981): 1945
 - [USS Indra](https://www.wikidata.org/wiki/Q7870384): 1945
 - [USS Panameta](https://www.wikidata.org/wiki/Q136108536): 1945
-- [USS Park County](https://www.wikidata.org/wiki/Q7872656): 1945
-- [USS Summit County](https://www.wikidata.org/wiki/Q7874453): 1945
-- [USS Sweetwater County](https://www.wikidata.org/wiki/Q108207913): 1945
 
 ### 6. Built 1946 to 1991, with no leaving date on record (8)
 
@@ -1090,4 +992,102 @@ Ships that were in the reason groups above but now have a line in an unrun file.
 - [USNS Fall River](https://www.wikidata.org/wiki/Q11707282): 2013. NavSource gives delivery and service from 16 September 2014, and says it is still in service. The US Navy statement is replaced with an MSC statement from that date, with no end. Fix in `next_sourced_quickstatements.txt`.
 - [USNS Spearhead](https://www.wikidata.org/wiki/Q7866735): 2010. NavSource gives delivery and service from 5 December 2012, and says it is still in service. The US Navy statement is replaced with an MSC statement from that date, with no end. Fix in `next_sourced_quickstatements.txt`.
 - [USNS James M. Gilliss](https://www.wikidata.org/wiki/Q5653894): 1961. NavSource gives service with MSC from 5 November 1962 and laid up in the NDRF on 18 March 1980. The US Navy statement is replaced with an MSC statement for that period. The later Mexican service is already recorded on Wikidata. Fix in `next_sourced_quickstatements.txt`.
+- [Enterprise](https://www.wikidata.org/wiki/Q5380272): 1776. Wikipedia infobox gives the end as February 1777 (*Returned to the). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Boston](https://www.wikidata.org/wiki/Q1993048): 1776. Wikipedia infobox gives the end as 13 October 1776 (Burned to prevent capture). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Champion](https://www.wikidata.org/wiki/Q7868199): 1777. Wikipedia infobox gives the end as 21 November 1777 (Scuttled on 21 November 1777). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Peacock](https://www.wikidata.org/wiki/Q16204381): 1813. Wikipedia infobox gives the end as October 1827 (Wrecked, 17–19 July 1841). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Beagle](https://www.wikidata.org/wiki/Q7867629): 1822. Wikipedia infobox gives the end as March 1825 (Sold). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Active](https://www.wikidata.org/wiki/Q7867018): 1837. Wikipedia infobox gives the end as July 1838 (Sold). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Yorktown](https://www.wikidata.org/wiki/Q7875716): 1839. Wikipedia infobox gives the end as 11 August 1843 (Sunk, 6 September 1850). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Princeton](https://www.wikidata.org/wiki/Q7873106): 1842. Wikipedia infobox gives the end as October 1849 (Broken up). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Saginaw](https://www.wikidata.org/wiki/Q7873737): 1858. Wikipedia infobox gives the end as 3 January 1862 (Wrecked 29 October 1870). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Courier](https://www.wikidata.org/wiki/Q7868603): 1861. Wikipedia infobox gives the end as 14 June 1864 (Wrecked 14 June 1864). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Howell Cobb](https://www.wikidata.org/wiki/Q11704088): 1861. Wikipedia infobox gives the end as circa July 1862 (Returned to the United States Coast and Geodetic Survey|Unit). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Adirondack](https://www.wikidata.org/wiki/Q7867037): 1862. Wikipedia infobox gives the end as 23 August 1862 (Wrecked 23 August 1862). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Diana](https://www.wikidata.org/wiki/Q11703279): 1862. Wikipedia infobox gives the end as 28 March 1863 (Recaptured by Confederate forces, 28 March 1863). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Fern](https://www.wikidata.org/wiki/Q7869355): 1862. Wikipedia infobox gives the end as 12 August 1865 (Sold). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS General Pillow](https://www.wikidata.org/wiki/Q7869643): 1862. Wikipedia infobox gives the end as July 1865 (Sold, 26 November 1865). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Sacramento](https://www.wikidata.org/wiki/Q7873722): 1862. Wikipedia infobox gives the end as 21 August 1865 (Grounded and wrecked, 19 June 1867). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Canonicus](https://www.wikidata.org/wiki/Q7868047): 1863. Wikipedia infobox gives the end as 30 June 1869 (Sold, 19 February 1908). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Ammonoosuc](https://www.wikidata.org/wiki/Q7867280): 1864. Wikipedia infobox gives the end as 26 June 1883 (*Sold for scrap 27 September 1883). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Mahopac](https://www.wikidata.org/wiki/Q7871453): 1864. Wikipedia infobox gives the end as 14 January 1902 (Sold, 25 March 1902). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Tonawanda](https://www.wikidata.org/wiki/Q7874809): 1864. Wikipedia infobox gives the end as 22 December 1865 (ship breaking|Scrapped, 1873–1874). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Tunxis](https://www.wikidata.org/wiki/Q7874907): 1864. Wikipedia infobox gives the end as September 1864 (Broken up, 1874). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Gladiator](https://www.wikidata.org/wiki/Q7869737): 1876. Wikipedia infobox gives the end as 20 December 1918 (Both vessels returned to owner). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Boston](https://www.wikidata.org/wiki/Q2410297): 1883. Wikipedia infobox gives the end as 4 November 1893 (Scuttled 7 April 1946). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Charleston](https://www.wikidata.org/wiki/Q2701192): 1887. Wikipedia infobox gives the end as 27 July 1896 (Grounded 2 November 1899 near Camiguin Island, Philippines a). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Panther](https://www.wikidata.org/wiki/Q7872646): 1889. Wikipedia infobox gives the end as 20 October 1899 (Sold, 24 March 1923). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [SS Mongolia](https://www.wikidata.org/wiki/Q965225): 1902. Wikipedia infobox gives the end as September 1919 (Scrapped 1946 (Shanghai, China)). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Absecon](https://www.wikidata.org/wiki/Q7866986): 1917. Wikipedia infobox gives the end as 5 November 1918 (Scrapped 1962). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Fairfax](https://www.wikidata.org/wiki/Q4052215): 1917. Wikipedia infobox gives the end as 8 January 1941 (Transferred to United Kingdom, 26&nbsp;November&nbsp;1940). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS O-9](https://www.wikidata.org/wiki/Q7872370): 1917. Wikipedia infobox gives the end as 23 October 1941 (Foundered, 20 June 1941). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Herbert](https://www.wikidata.org/wiki/Q6462807): 1918. Wikipedia infobox gives the end as 24 October 1945 (Sold for scrapping 23&nbsp;May&nbsp;1946). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Palmer](https://www.wikidata.org/wiki/Q7872624): 1918. Wikipedia infobox gives the end as 31 May 1922 (Sunk in battle, 7 January 1945). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Ward](https://www.wikidata.org/wiki/Q623576): 1918. Wikipedia infobox gives the end as 21 July 1921 (Sunk by ''kamikaze''). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Munargo](https://www.wikidata.org/wiki/Q7872006): 1920. Wikipedia infobox gives the end as March 1946 (Scrapped in 1957). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Fierce](https://www.wikidata.org/wiki/Q7869366): 1941. Wikipedia infobox gives the end as December 1945 (Transferred to the Maritime Commission, 15 June 1948). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Governor](https://www.wikidata.org/wiki/Q7869787): 1941. Wikipedia infobox gives the end as 11 April 1947 (Sold to a private purchaser). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Pilot](https://www.wikidata.org/wiki/Q7872890): 1941. Wikipedia infobox gives the end as 1 July 1972 (Sold to Mexico, 19 July 1972). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Pompon](https://www.wikidata.org/wiki/Q6142436): 1941. Wikipedia infobox gives the end as 1 April 1960 (Sold for scrap, 22 December 1960). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS St. Augustine](https://www.wikidata.org/wiki/Q7874327): 1941. Wikipedia infobox gives the end as 22 January 1944 (Sold in 1938). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [Soviet minesweeper T-111](https://www.wikidata.org/wiki/Q7571766): 1942. Wikipedia infobox gives the end as 1 January 1983 (Transferred to the Soviet Union, 25 June 1943). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [Soviet minesweeper T-112](https://www.wikidata.org/wiki/Q7571762): 1942. Wikipedia infobox gives the end as 1 January 1983 (Transferred to the Soviet Union|USSR, 10 July 1943). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [Soviet minesweeper T-113](https://www.wikidata.org/wiki/Q11697456): 1942. Wikipedia infobox gives the end as 1 January 1983 (Transferred to the Soviet Union|USSR, 5 August 1943). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [Soviet minesweeper T-114](https://www.wikidata.org/wiki/Q7571769): 1942. Wikipedia infobox gives the end as 1 January 1983 (Transferred to the Soviet Union|USSR, 11 August 1943). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [Soviet minesweeper T-115](https://www.wikidata.org/wiki/Q7571768): 1942. Wikipedia infobox gives the end as 1 January 1983 (Transferred to the Soviet Union, 17 August 1943). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [Soviet minesweeper T-116](https://www.wikidata.org/wiki/Q4448773): 1942. Wikipedia infobox gives the end as 1 January 1983 (Transferred to the Soviet Union, 26 August 1943). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [Soviet minesweeper T-117](https://www.wikidata.org/wiki/Q7571770): 1942. Wikipedia infobox gives the end as 1 January 1983 (Transferred to the Soviet Union, 6 September 1943). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [Soviet minesweeper T-118](https://www.wikidata.org/wiki/Q7571771): 1942. Wikipedia infobox gives the end as 1 January 1983 (Transferred to the Soviet Union|USSR, 16 September 1943). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [Soviet minesweeper T-119](https://www.wikidata.org/wiki/Q7571772): 1942. Wikipedia infobox gives the end as 1 January 1983 (Transferred to the Soviet Union, 29 September 1943). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [Soviet minesweeper T-120](https://www.wikidata.org/wiki/Q7571773): 1942. Wikipedia infobox gives the end as 1 January 1983 (Transferred to the Soviet Union|USSR, 5 October 1943). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Admiral W. S. Benson](https://www.wikidata.org/wiki/Q7867054): 1942. Wikipedia infobox gives the end as 7 November 1968 (Scrapped in Taiwan, 1987). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Algol](https://www.wikidata.org/wiki/Q7867198): 1942. Wikipedia infobox gives the end as 1 January 1977 (Sunk as part of the Shark River (New Jersey)|New Jersey Shar). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Angler](https://www.wikidata.org/wiki/Q6142945): 1942. Wikipedia infobox gives the end as 15 December 1971 (Sold for scrap, 1 February 1974). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Cardinal](https://www.wikidata.org/wiki/Q7868078): 1942. Wikipedia infobox gives the end as 1 November 1959 (Transferred to Brazil, 15 August 1960). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Condor](https://www.wikidata.org/wiki/Q7868507): 1942. Wikipedia infobox gives the end as 31 March 1967 (Transferred to Japan, March 1955). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Hawk](https://www.wikidata.org/wiki/Q7870061): 1942. Wikipedia infobox gives the end as 17 October 1957 (Sold; ultimate fate unknown). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Hornbill](https://www.wikidata.org/wiki/Q7870252): 1942. Wikipedia infobox gives the end as 1 November 1959 (Sold, 30 June 1960; Later sank at Santa Cruz Island). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Kankakee](https://www.wikidata.org/wiki/Q7870679): 1942. Wikipedia infobox gives the end as 1 January 1973 (Scrapped May 1976). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Mattaponi](https://www.wikidata.org/wiki/Q7871605): 1942. Wikipedia infobox gives the end as 1 February 1959 (*Transferred to the Maritime Administration for disposal, 22). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Paddle](https://www.wikidata.org/wiki/Q6141277): 1942. Wikipedia infobox gives the end as 30 June 1968 (Transferred to Brazil unmodified, 18 January 1957). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Shelikof](https://www.wikidata.org/wiki/Q7874096): 1942. Wikipedia infobox gives the end as 1 May 1960 (Sold 20 December 1960). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Twining](https://www.wikidata.org/wiki/Q7874936): 1942. Wikipedia infobox gives the end as 1 July 1971 (Sold to Taiwan, 16 August 1971). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [French frigate Oise](https://www.wikidata.org/wiki/Q5502212): 1943. Wikipedia infobox gives the end as 14 May 1952 (Transferred to France, 23 January 1944). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USAT Sea Marlin](https://www.wikidata.org/wiki/Q7865775): 1943. Wikipedia infobox gives the end as 2 May 1946 (6 March 1956 Isthmian was sold to States Marine Lines.). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS ATA-214](https://www.wikidata.org/wiki/Q7866957): 1943. Wikipedia infobox gives the end as September 1945 (Wrecked off Syria, 9 September 1953). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Admiral R. E. Coontz](https://www.wikidata.org/wiki/Q7867051): 1943. Wikipedia infobox gives the end as 20 August 1990 (Sold for scrapping, 4 June 2001, to Esco Marine Inc., Browns). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Cayuga County](https://www.wikidata.org/wiki/Q7868168): 1943. Wikipedia infobox gives the end as 7 June 1946 (Transferred to the Republic of Vietnam, 17 December 1963). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Cheboygan County](https://www.wikidata.org/wiki/Q7868265): 1943. Wikipedia infobox gives the end as 15 September 1974 (Sold for scrapping, 1 December 1975). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Clarke County](https://www.wikidata.org/wiki/Q7868388): 1943. Wikipedia infobox gives the end as 23 November 1955 (Sold to Indonesian Navy, c. 1979). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Clearwater County](https://www.wikidata.org/wiki/Q7868392): 1943. Wikipedia infobox gives the end as 1 May 1972 (Transferred to United States Air Force 1957). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Coconino County](https://www.wikidata.org/wiki/Q7868424): 1943. Wikipedia infobox gives the end as 12 May 1955 (Transferred to South Vietnam, 4 April 1969). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Corundum](https://www.wikidata.org/wiki/Q7868588): 1943. Wikipedia infobox gives the end as 8 August 1946 (Returned to the War Shipping Administration|WSA). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Egeria](https://www.wikidata.org/wiki/Q7869075): 1943. Wikipedia infobox gives the end as January 1947 (Scrapped, 1980). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS George Eastman](https://www.wikidata.org/wiki/Q7869687): 1943. Wikipedia infobox gives the end as 21 October 1957 (Sold for scrapping, 15 June 1976). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Hidatsa](https://www.wikidata.org/wiki/Q110933618): 1943. Wikipedia infobox gives the end as 5 May 1948 (Sold to Colombia, 1979). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Lindenwald](https://www.wikidata.org/wiki/Q7871281): 1943. Wikipedia infobox gives the end as 1 December 1967 (Sold for scrap, 25 September 1968). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS PGM-18](https://www.wikidata.org/wiki/Q11706028): 1943. Wikipedia infobox gives the end as October 1944 (Sunk by mine (naval)|mine, 8 April 1945). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Princeton](https://www.wikidata.org/wiki/Q583051): 1943. Wikipedia infobox gives the end as 30 January 1970 (Ship breaking|Scrapped, September 1972). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Wachapreague](https://www.wikidata.org/wiki/Q7875185): 1943. Wikipedia infobox gives the end as 5 June 1946 (Transferred to United States Coast Guard 27 May 1946). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS White Sands](https://www.wikidata.org/wiki/Q7875483): 1943. Wikipedia infobox gives the end as September 1974 (Struck from US Navy Register 1974). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [RV Albatross III](https://www.wikidata.org/wiki/Q16970632): 1944. Wikipedia infobox gives the end as March 1959 (Sold to United States Government|U.S. Government 1939). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Admiral H. T. Mayo](https://www.wikidata.org/wiki/Q7867049): 1944. Wikipedia infobox gives the end as January 1959 (Scrapped in 2005). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Admiral W. S. Sims](https://www.wikidata.org/wiki/Q7867055): 1944. Wikipedia infobox gives the end as 26 October 1993 (Sold for scrapping). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Alamogordo](https://www.wikidata.org/wiki/Q7867136): 1944. Wikipedia infobox gives the end as 23 November 1993 (Transferred to Ecuador, 18 December 2000). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Avery Island](https://www.wikidata.org/wiki/Q7867522): 1944. Wikipedia infobox gives the end as 24 December 1944 (transferred to the U.S. Maritime Administration, 4 January 1). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Chesterfield County](https://www.wikidata.org/wiki/Q7868289): 1944. Wikipedia infobox gives the end as 1 June 1970 (Sold for scrapping, February 1971). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Churchill County](https://www.wikidata.org/wiki/Q7868360): 1944. Wikipedia infobox gives the end as 15 September 1974 (Sold, 1 August 1975). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Daviess County](https://www.wikidata.org/wiki/Q7868756): 1944. Wikipedia infobox gives the end as 1 June 1964 (Transferred to the Philippines, 13 September 1976). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS DeKalb County](https://www.wikidata.org/wiki/Q7868770): 1944. Wikipedia infobox gives the end as 29 September 1947 (Transferred to the Transportation Corps (United States Army)). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Dukes County](https://www.wikidata.org/wiki/Q5236953): 1944. Wikipedia infobox gives the end as 1 November 1974 (Transferred to the Republic of China, May 1957). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Ford County](https://www.wikidata.org/wiki/Q7869440): 1944. Wikipedia infobox gives the end as 19 March 1958 (Sunk as a target ship, 19 March 1958). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Hickman County](https://www.wikidata.org/wiki/Q7870175): 1944. Wikipedia infobox gives the end as 15 September 1979 (Transferred to the Philippines, 26 November 1969). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Mahnomen County](https://www.wikidata.org/wiki/Q7871446): 1944. Wikipedia infobox gives the end as 31 July 1967 (ran aground, 30 December 1966 and demolished). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Pulaski County](https://www.wikidata.org/wiki/Q7873154): 1944. Wikipedia infobox gives the end as 1 November 1973 (Sold for scrapping, 1 January 1975, to Abdul Sattar Chbib, o). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Stentor](https://www.wikidata.org/wiki/Q7874378): 1944. Wikipedia infobox gives the end as 1 July 1960 (Sold for scrap, 23 January 1961). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Stickleback](https://www.wikidata.org/wiki/Q1515243): 1944. Wikipedia infobox gives the end as 26 June 1946 (Sunk in collision with  off Oahu 29 May 1958). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Winston](https://www.wikidata.org/wiki/Q7875612): 1944. Wikipedia infobox gives the end as 1 September 1976 (Sold for scrap, 15 November 1979). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Park County](https://www.wikidata.org/wiki/Q7872656): 1945. Wikipedia infobox gives the end as 15 April 1978 (Sold to Mexico, 1 July 1978). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Summit County](https://www.wikidata.org/wiki/Q7874453): 1945. Wikipedia infobox gives the end as 1 November 1976 (* Sold to Ecuador,). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
+- [USS Sweetwater County](https://www.wikidata.org/wiki/Q108207913): 1945. Wikipedia infobox gives the end as 6 February 1959 (Transferred to the Republic of China (1912–1949)|Republic of). The US Navy statement is ended on that date, citing the article revision. Fix in `next_sourced_quickstatements.txt`.
 - [NOAAS Nancy Foster](https://www.wikidata.org/wiki/Q6954827): 1990. US Navy statement ends at the 2001 transfer, and a NOAA statement starts the same year. Fix in `next_nancy_foster_quickstatements.txt`.
