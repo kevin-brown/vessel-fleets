@@ -33,11 +33,11 @@ uboat.net row: [4496](https://uboat.net/allies/warships/ship/4496.html), class P
 
 | Wikidata item | Wikidata name | Wikidata class | Match | Items sharing this uboat.net row |
 |---|---|---|---|---|
-| [Q375629](https://www.wikidata.org/wiki/Q375629) | HMS Porcupine | O and P-class destroyer | Name and class match | 3 |
-| [Q131382069](https://www.wikidata.org/wiki/Q131382069) | HMS Porcupine | (no class label) | Name only, no class label | 3 |
-| [Q5633822](https://www.wikidata.org/wiki/Q5633822) | HMS Porcupine | Porcupine-class post ship | Class conflicts | 3 |
-| [Q5633823](https://www.wikidata.org/wiki/Q5633823) | HMS Porcupine | Banterer-class post ship | Class conflicts | 3 |
-| [Q5633827](https://www.wikidata.org/wiki/Q5633827) | HMS Porcupine | Janus-class destroyer | Type only (weak, not a match) | 3 |
+| [Q375629](https://www.wikidata.org/wiki/Q375629) | HMS Porcupine | O and P-class destroyer | Confirmed by user (spot check) | 2 |
+| [Q131382069](https://www.wikidata.org/wiki/Q131382069) | HMS Porcupine | (no class label) | Name only, no class label | 2 |
+| [Q5633822](https://www.wikidata.org/wiki/Q5633822) | HMS Porcupine | Porcupine-class post ship | Class conflicts | 2 |
+| [Q5633823](https://www.wikidata.org/wiki/Q5633823) | HMS Porcupine | Banterer-class post ship | Class conflicts | 2 |
+| [Q5633827](https://www.wikidata.org/wiki/Q5633827) | HMS Porcupine | Janus-class destroyer | Type only (weak, not a match) | 2 |
 
 ## 2. HMS Dart (4 items)
 
@@ -45,10 +45,10 @@ uboat.net row: [107](https://uboat.net/allies/warships/ship/107.html), class Riv
 
 | Wikidata item | Wikidata name | Wikidata class | Match | Items sharing this uboat.net row |
 |---|---|---|---|---|
-| [Q85765237](https://www.wikidata.org/wiki/Q85765237) | HMS Dart | River-class frigate | Name and class match | 2 |
-| [Q11707493](https://www.wikidata.org/wiki/Q11707493) | HMS Dart | (no class label) | Name only, no class label | 2 |
-| [Q131401048](https://www.wikidata.org/wiki/Q131401048) | HMS Dart | Pandora-class brig-sloop | Class conflicts | 2 |
-| [Q20642285](https://www.wikidata.org/wiki/Q20642285) | HMS Dart | Dart-class ship-sloop | Class conflicts | 2 |
+| [Q85765237](https://www.wikidata.org/wiki/Q85765237) | HMS Dart | River-class frigate | Confirmed by user (spot check) | 1 |
+| [Q11707493](https://www.wikidata.org/wiki/Q11707493) | HMS Dart | (no class label) | Name only, no class label | 1 |
+| [Q131401048](https://www.wikidata.org/wiki/Q131401048) | HMS Dart | Pandora-class brig-sloop | Class conflicts | 1 |
+| [Q20642285](https://www.wikidata.org/wiki/Q20642285) | HMS Dart | Dart-class ship-sloop | Class conflicts | 1 |
 
 ## 3. HMS Deptford (3 items)
 

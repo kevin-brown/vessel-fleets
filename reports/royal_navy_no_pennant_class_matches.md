@@ -18,19 +18,29 @@ A match needs both: the Wikidata item's class label contains the uboat.net class
 
 | Category | Items | Meaning |
 |---|---|---|
-| Name and class match | 123 | Candidates. Need checking before any pennant is added. |
+| Name and class match | 121 | Candidates. Need checking before any pennant is added. |
 | Pre-1900 class with the same name | 14 | Probably a different ship. CSV only. |
 | Class matches, type differs | 17 | Probably a different ship. CSV only. |
 | Type only (weak) | 71 | Only the generic type word agrees. Not a match. CSV only. |
 | Name only, no class label cached | 481 | Needs a class label before it can be matched. CSV only. |
 | Class conflicts | 668 | Probably a different ship. CSV only. |
+| Confirmed by user (spot check) | 2 | Checked and confirmed. See the Confirmed section. |
 | Rejected by user (spot check) | 3 | Checked and not a match. CSV only. |
 | No uboat.net name match | 3677 | CSV only. |
 | **Total** | **5054** | |
 
 The full list for all 5,054 items is in `reports/royal_navy_no_pennant_class_matches.csv`.
 
-## Name and class match (123)
+## Confirmed by user (2)
+
+Confirmed in a spot check. Each Wikidata item and uboat.net ship is recorded in `reports/royal_navy_sourced_pennants.csv`, with status `new_pennant`. Nothing has been written to Wikidata, and no QuickStatements batch has been made.
+
+| Wikidata item | Wikidata name | Wikidata class | uboat.net ship | uboat.net class | uboat.net type | uboat.net pennant |
+|---|---|---|---|---|---|---|
+| Q85765237 | HMS Dart | River-class frigate | [107.html](https://uboat.net/allies/warships/ship/107.html) | River | Frigate | K 21 |
+| Q375629 | HMS Porcupine | O and P-class destroyer | [4496.html](https://uboat.net/allies/warships/ship/4496.html) | P | Destroyer | G 93 |
+
+## Name and class match (121)
 
 | Wikidata item | Wikidata name | Wikidata class | uboat.net ship | uboat.net class | uboat.net type | uboat.net pennant | Flags |
 |---|---|---|---|---|---|---|---|
@@ -51,7 +61,6 @@ The full list for all 5,054 items is in `reports/royal_navy_no_pennant_class_mat
 | Q11860954 | HMS Cottesmore | Hunt-class destroyer | [4617.html](https://uboat.net/allies/warships/ship/4617.html) | Hunt (Type I) | Escort destroyer | L 78 | already linked to this item in the sourced CSV |
 | Q11860955 | HMS Cowdray | Hunt-class destroyer | [4645.html](https://uboat.net/allies/warships/ship/4645.html) | Hunt (Type II) | Escort destroyer | L 52 | already linked to this item in the sourced CSV |
 | Q96380108 | HMS Cuckmere | River-class frigate | [110.html](https://uboat.net/allies/warships/ship/110.html) | River | Frigate | K 299 | already linked to this item in the sourced CSV |
-| Q85765237 | HMS Dart | River-class frigate | [107.html](https://uboat.net/allies/warships/ship/107.html) | River | Frigate | K 21 | uboat row also claimed by 1 other item(s); 4 no-pennant items share this name; already linked to this item in the sourced CSV; 2 uboat rows with this name |
 | Q1496831 | HMS Deptford | Grimsby-class sloop-of-war | [3897.html](https://uboat.net/allies/warships/ship/3897.html) | Grimsby | Sloop | L 53 / U 53 | 3 no-pennant items share this name |
 | Q130583110 | HMS Derg | River-class frigate | [119.html](https://uboat.net/allies/warships/ship/119.html) | River | Frigate | K 257 | already linked to this item in the sourced CSV |
 | Q130583192 | HMS Dovey | River-class frigate | [7893.html](https://uboat.net/allies/warships/ship/7893.html) | River | Frigate | K 523 | already linked to this item in the sourced CSV |
@@ -97,7 +106,6 @@ The full list for all 5,054 items is in `reports/royal_navy_no_pennant_class_mat
 | Q130583122 | HMS Ness | River-class frigate | [102.html](https://uboat.net/allies/warships/ship/102.html) | River | Frigate | K 219 | uboat row also claimed by 1 other item(s); 2 no-pennant items share this name |
 | Q22115614 | HMS Oakham Castle | Castle-class corvette | [75.html](https://uboat.net/allies/warships/ship/75.html) | Castle | Corvette | K 530 | already linked to this item in the sourced CSV |
 | Q5633661 | HMS P39 | British U-class submarine | [3549.html](https://uboat.net/allies/warships/ship/3549.html) | U | Submarine | P 39 | uboat row linked to a different item (Q123739283) |
-| Q375629 | HMS Porcupine | O and P-class destroyer | [4496.html](https://uboat.net/allies/warships/ship/4496.html) | P | Destroyer | G 93 | uboat row also claimed by 2 other item(s); 5 no-pennant items share this name; already linked to this item in the sourced CSV |
 | Q11861023 | HMS Pytchley | Hunt-class destroyer | [4626.html](https://uboat.net/allies/warships/ship/4626.html) | Hunt (Type I) | Escort destroyer | L 92 | already linked to this item in the sourced CSV |
 | Q11861026 | HMS Quantock | Hunt-class destroyer | [4627.html](https://uboat.net/allies/warships/ship/4627.html) | Hunt (Type I) | Escort destroyer | L 58 | already linked to this item in the sourced CSV |
 | Q11861031 | HMS Rockwood | Hunt-class destroyer | [4689.html](https://uboat.net/allies/warships/ship/4689.html) | Hunt (Type III) | Escort destroyer | L 39 | already linked to this item in the sourced CSV |
