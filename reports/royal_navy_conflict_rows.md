@@ -46,7 +46,8 @@ Checked against the upload snapshot and, for Cadiz and Venetia, the Wikidata ite
 |---|---|---|---|
 | Q10335143 Fort York | P289 Almirante Lacerda-class minesweeper (Q18469141) | Conflict, unsourced | uboat.net 3202 gives Bangor only |
 | Q10335143 Fort York | P289 Bangor-class minesweeper (Q4855531) | Unsourced | uboat.net 3202 supports it |
-| Q10335143 Fort York | P137 Q588089 and Q25387 | Unsourced, no dates | Not on uboat.net; QIDs not labelled |
+| Q10335143 Fort York | P137 Portuguese Navy (Q588089), no dates | Unsourced | Not on uboat.net; looks wrong for this ship |
+| Q10335143 Fort York | P137 Royal Canadian Navy (Q25387), start 1941 | Unsourced | Not on uboat.net; plausible for an RCN ship |
 | Q10335143 Fort York | P137 Royal Navy (Q172771) start 1950 | Conflict, unsourced | uboat.net 3202 commissioned 27 Feb 1942 |
 | Q10335143 Fort York | P729 1950 and 1941 | Conflict, unsourced | uboat.net 3202 commissioned 27 Feb 1942 |
 | Q10335143 Fort York | P730 1971 | Unsourced | uboat.net 3202 gives no end date |
@@ -54,7 +55,7 @@ Checked against the upload snapshot and, for Cadiz and Venetia, the Wikidata ite
 | Q1185743 Thomas | P289 Town-class destroyer (Q2976015) | Unsourced | uboat.net 5886 supports it |
 | Q1185743 Thomas | P137 US Navy (Q11220), no dates | Missing dates | Candidate: end 23 Sep 1940 (uboat.net 2220); `royal_navy_multi_operator_dates_candidates.txt` |
 | Q1185743 Thomas | P137 Royal Navy (Q172771), no dates | Missing dates | Candidate: start 23 Sep 1940 (uboat.net 5886); `royal_navy_multi_operator_dates_candidates.txt` |
-| Q1185743 Thomas | P137 Q2083573 | Referenced, not named | Not checked |
+| Q1185743 Thomas | P137 Royal Norwegian Navy (Q2083573) | Referenced, no dates | No Norwegian ship on the item's uboat.net pages; source needs checking |
 | Q1185743 Thomas | Soviet Navy (uboat.net 5874) | Missing | Not on the item; the USSR ship adds no pennant (decision) |
 | Q1185743 Thomas | P729 1918 | Conflict, unsourced | uboat.net 2220 commissioned 25 Apr 1919 |
 | Q1185743 Thomas | P730 1949 | Conflict, unsourced | uboat.net 2220 ends 23 Sep 1940 |
@@ -73,14 +74,14 @@ Checked against the upload snapshot and, for Cadiz and Venetia, the Wikidata ite
 | Q5977740 Abel P. Upshur | P289 Town-class destroyer (Q2976015) | Conflict, referenced | uboat.net 2231 says Clemson; kept pending decision |
 | Q5977740 Abel P. Upshur | P137 US Navy (Q11220), no dates | Missing dates | Candidate: end 9 Sep 1940 (uboat.net 2231); `royal_navy_multi_operator_dates_candidates.txt` |
 | Q5977740 Abel P. Upshur | P137 Royal Navy (Q172771), no dates | Missing dates | Candidate: start 9 Sep 1940 (uboat.net 2231); `royal_navy_multi_operator_dates_candidates.txt` |
-| Q5977740 Abel P. Upshur | P137 Q11224 | Unsourced, not named | Not checked |
-| Q5977740 Abel P. Upshur | US Coast Guard (CG 15, 1930 to 1934) | Missing | Not on the item (uboat.net 2231) |
+| Q5977740 Abel P. Upshur | P137 United States Coast Guard (Q11224), no dates | Unsourced | Candidate: 5 Nov 1930 to 21 May 1934 (uboat.net 2231, loan as CG-15); not yet written |
+
 | Q5977740 Abel P. Upshur | P730 Aug 1945 | Conflict, unsourced | uboat.net 2231 ends 9 Sep 1940 (transfer) |
 | Q5977740 Abel P. Upshur | P729 23 Nov 1920 | Unsourced | Matches uboat.net 2231 commissioned date |
 | Q5634896 Wakeful | P289 Type 15 frigate (Q3486743) | Unsourced | Not covered by uboat.net (F 159 decision open) |
 | Q5634896 Wakeful | P729 1943 | Conflict, unsourced | uboat.net 4526 commissioned 17 Feb 1944 |
 | Q5630545 Queenborough | P879 D 19 | Unsourced, kept | Source is naval-history.net; add it to the line |
-| Q5630545 Queenborough | P137 Q741691 | Referenced, not named | uboat.net 4501 says Royal Navy only |
+| Q5630545 Queenborough | P137 Royal Australian Navy (Q741691), no dates | Referenced | Fits HMAS Queenborough; uboat.net 4501 lists Royal Navy only; dates needed |
 | Q5630545 Queenborough | P137 Royal Navy end Sep 1945 | Imprecise | uboat.net 4501 gives 29 Oct 1945 |
 | Q5630545 Queenborough | P729 15 Sep 1942 | Conflict, unsourced | uboat.net 4501 commissioned 10 Dec 1942 |
 | Q5634618 Thane | P137 US Navy | Missing | uboat.net 7971 (Sunset) is US Navy; item has Royal Navy only |
@@ -117,7 +118,7 @@ Checked against the upload snapshot and, for Cadiz and Venetia, the Wikidata ite
 | Q11659877 Cadiz | P729 12 Apr 1946 | Unsourced | Matches uboat.net 4573; candidate in `royal_navy_cadiz_venetia_candidates.txt` |
 | Q11659877 Cadiz | P730 1971 | Conflict, unsourced | uboat.net 4573 ends 1 Feb 1957 |
 | Q11659877 Cadiz | P137 Royal Navy, no end | Missing date | Candidate: end 1 Feb 1957 (uboat.net 4573); `royal_navy_multi_operator_dates_candidates.txt` |
-| Q11659877 Cadiz | P137 Q2258261 (start 1956) | Unsourced, not named | Not checked |
+| Q11659877 Cadiz | P137 Pakistan Navy (Q2258261), start 1956 | Unsourced | uboat.net says Royal Navy until 1 Feb 1957, so the periods overlap; check |
 | Q16222774 Venetia | P729 19 Dec 1917 | Unsourced | Matches uboat.net 4247; candidate in `royal_navy_cadiz_venetia_candidates.txt` |
-| Q16222774 Venetia | P31 Q852190 | Unsourced, not named | Not checked |
+| Q16222774 Venetia | P31 shipwreck (Q852190) | Unsourced | Probably wrong for this ship; uboat.net 4247 shows no wreck; decision needed |
 | Q5634896 Wakeful | P879 M01 and R00 | Being removed | Decision (R 59 only) |
