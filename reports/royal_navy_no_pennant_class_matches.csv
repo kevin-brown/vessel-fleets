@@ -787,7 +787,7 @@ No uboat.net name match,Q130583244,HMS Parret,River-class frigate,,,,,,,0,,
 Name and class match,Q130583272,HMS Shiel,River-class frigate,134,Shiel,River,Frigate,K 305,,1,1,Q130583272
 Name and class match,Q130583279,HMS Taff,River-class frigate,143,Taff,River,Frigate,K 637,,1,1,Q130583279
 Name and class match,Q130583285,HMS Tavy,River-class frigate,126,Tavy,River,Frigate,K 272,,1,1,Q130583285
-Name and class match,Q130583289,HMS Tees,River-class frigate,133,Tees,River,Frigate,K 293,,1,1,
+Confirmed by user (spot check),Q130583289,HMS Tees,River-class frigate,133,Tees,River,Frigate,K 293,,1,0,Q130583289
 Name and class match,Q130583298,HMS Torridge,River-class frigate,141,Torridge,River,Frigate,K 292,,1,1,Q130583298
 Name and class match,Q130583308,HMS Towy,River-class frigate,123,Towy,River,Frigate,K 294,,1,1,Q130583308
 Name and class match,Q130583320,HMS Windrush,River-class frigate,137,Windrush,River,Frigate,K 370,,1,1,Q130583320
@@ -4876,7 +4876,7 @@ Class conflicts,Q20027844,HMS Cleopatra,Comus-class corvette,4018,Cleopatra,Dido
 "Name only, no class label",Q20642330,HMS Modeste,,3937,Modeste,Modified Black Swan,Sloop,U 42,,1,3,
 No uboat.net name match,Q20642328,HMS Daphne,Daphne-class corvette,,,,,,,0,,
 Name and class match,Q22115614,HMS Oakham Castle,Castle-class corvette,75,Oakham Castle,Castle,Corvette,K 530,,1,1,Q22115614
-Class conflicts,Q23461881,HMS Tees,Conway-class post ship,133,Tees,River,Frigate,K 293,,1,1,
+Class conflicts,Q23461881,HMS Tees,Conway-class post ship,133,Tees,River,Frigate,K 293,,1,0,Q130583289
 No uboat.net name match,Q25171749,HMS Talbot,Atholl-class corvette,,,,,,,0,,
 Class conflicts,Q25171769,HMS Dido,Daphne-class corvette,4010,Dido,Dido,Light cruiser,37,,1,1,
 No uboat.net name match,Q5634877,HMS Volage,Volage-class corvette,,,,,,,0,,

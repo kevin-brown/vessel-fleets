@@ -148,8 +148,8 @@ uboat.net row: [133](https://uboat.net/allies/warships/ship/133.html), class Riv
 
 | Wikidata item | Wikidata name | Wikidata class | Match | Items sharing this uboat.net row |
 |---|---|---|---|---|
-| [Q130583289](https://www.wikidata.org/wiki/Q130583289) | HMS Tees | River-class frigate | Name and class match | 1 |
-| [Q23461881](https://www.wikidata.org/wiki/Q23461881) | HMS Tees | Conway-class post ship | Class conflicts | 1 |
+| [Q130583289](https://www.wikidata.org/wiki/Q130583289) | HMS Tees | River-class frigate | Confirmed by user (spot check) | 0 |
+| [Q23461881](https://www.wikidata.org/wiki/Q23461881) | HMS Tees | Conway-class post ship | Class conflicts | 0 |
 
 ## 14. HMS Test (2 items)
 
