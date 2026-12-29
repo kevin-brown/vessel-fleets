@@ -6,18 +6,18 @@
 
 This report covers ten properties. Structural properties and identifiers (different from, instance of, image, Freebase, Commons, Dreadnought and Three Decks IDs) are left out.
 
-| Property | Unsourced statements | Ships |
-|---|---|---|
-| significant event (P793) | 16,299 | |
-| operator (P137) | 8,332 | |
-| name (P2561) | 8,304 | |
-| vessel class (P289) | 6,516 | |
-| country of origin (P495) | 5,308 | |
-| service entry (P729) | 4,603 | |
-| manufacturer (P176) | 4,378 | |
-| participated in conflict (P607) | 2,225 | |
-| pennant number (P879) | 2,096 | |
-| country of registry (P8047) | 1,129 | |
+| Property | Unsourced statements |
+|---|---|
+| significant event (P793) | 16,299 |
+| operator (P137) | 8,332 |
+| name (P2561) | 8,304 |
+| vessel class (P289) | 6,516 |
+| country of origin (P495) | 5,308 |
+| service entry (P729) | 4,603 |
+| manufacturer (P176) | 4,378 |
+| participated in conflict (P607) | 2,225 |
+| pennant number (P879) | 2,096 |
+| country of registry (P8047) | 1,129 |
 
 Total: **59,190 unsourced statements** across **7,808 ships**. A statement counts as unsourced if it has no reference, or only an import reference (P143, P4656, P813).
 
@@ -32,6 +32,8 @@ The operator statements are the most urgent, since the end and start dates depen
 - With a specific source: 1,268
 
 ## Where to look
+
+These are suggestions from general knowledge. None has been checked against the source yet.
 
 **Royal Navy ships and dates (operator, service entry, significant events, pennant numbers, flags)**
 - Naval-history.net: Royal Navy ship lists and convoy and operation records, good for WWI and WWII.
