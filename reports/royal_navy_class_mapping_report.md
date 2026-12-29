@@ -5,7 +5,7 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
 - Known (mapped to one uboat.net class): 56
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 608
+- Unknown: 605
 - uboat.net classes in the sourced CSV: 155
 - uboat.net classes with a known Wikidata counterpart: 55
 
@@ -80,9 +80,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 
 | Wikidata class | Item | Items in upload |
 |---|---|---|
-| 1719 Establishment Group | [Q111944486](https://www.wikidata.org/wiki/Q111944486) | 126 |
-| Cruizer-class brig-sloop | [Q5190011](https://www.wikidata.org/wiki/Q5190011) | 103 |
-| Cherokee-class brig-sloop | [Q1070297](https://www.wikidata.org/wiki/Q1070297) | 102 |
 | S-class destroyer | [Q3792326](https://www.wikidata.org/wiki/Q3792326) | 59 |
 | 1706 Establishment | [Q4474805](https://www.wikidata.org/wiki/Q4474805) | 56 |
 | Archer-class gun-brig (1804 batch) | [Q118640101](https://www.wikidata.org/wiki/Q118640101) | 46 |
@@ -872,6 +869,9 @@ The user has ruled these out because they predate the uboat.net WWII coverage.
 | Cricket-class destroyer ([Q15424605](https://www.wikidata.org/wiki/Q15424605)) | 35 | Predates uboat.net's WWII coverage (WWI-era torpedo boats such as TB 2 to TB 23), so not on uboat.net. |
 | R-class destroyer ([Q3793036](https://www.wikidata.org/wiki/Q3793036)) | 53 | Too early for uboat.net, so not on uboat.net. Exception: HMS Skate (Q5634349) is in this class and is linked to uboat.net 4233 (Admiralty R class) by name and pennant H 39, see the CSV. |
 | Admiralty M-class destroyer ([Q359276](https://www.wikidata.org/wiki/Q359276)) | 82 | Too early for uboat.net (WWI-era Admiralty M class, such as Medina and Medway), so not on uboat.net. Not the same as the WWII M-class destroyer Q1565059 group, which is linked to uboat.net class M. |
+| 1719 Establishment Group ([Q111944486](https://www.wikidata.org/wiki/Q111944486)) | 126 | Predates uboat.net's WWII coverage (18th-century establishment group), so not on uboat.net. |
+| Cruizer-class brig-sloop ([Q5190011](https://www.wikidata.org/wiki/Q5190011)) | 103 | Predates uboat.net's WWII coverage (19th-century brig-sloops), so not on uboat.net. |
+| Cherokee-class brig-sloop ([Q1070297](https://www.wikidata.org/wiki/Q1070297)) | 102 | Predates uboat.net's WWII coverage (19th-century brig-sloops). Some items carry only this class in the upload but have WWII names (for example Woodlark, Redpole, Rinaldo, Lyra, Parthian), so check those before linking. |
 
 ## Possible matches (name only, type differs)
 
