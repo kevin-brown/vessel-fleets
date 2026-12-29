@@ -2612,7 +2612,7 @@ Name and class match,Q11860955,HMS Cowdray,Hunt-class destroyer,4645,Cowdray,Hun
 Class conflicts,Q11860958,HMS Cygnet,D-class destroyer,3929,Cygnet,Modified Black Swan,Sloop,U 38,,1,5,
 No uboat.net name match,Q11860959,HMS Dee,River-class destroyer,,,,,,,0,,
 Name and class match,Q11860963,HMS Easton,Hunt-class destroyer,4677,Easton,Hunt (Type III),Escort destroyer,L 09,,1,1,Q11860963
-"Name only, no class label",Q11860970,HMS Erne,,3913,Erne,Black Swan,Sloop,U 03,,1,2,
+"Name only, no class label",Q11860970,HMS Erne,,3913,Erne,Black Swan,Sloop,U 03,,1,2,Q5632317
 "Class matches, type differs",Q11860971,HMS Exe,River-class destroyer,94,Exe,River,Frigate,K 92,,1,1,Q130583113
 No uboat.net name match,Q11860974,HMS Foam,D-class destroyer,,,,,,,0,,
 Name and class match,Q11860972,HMS Fernie,Hunt-class destroyer,4620,Fernie,Hunt (Type I),Escort destroyer,L 11,,1,1,Q11860972
@@ -3978,7 +3978,7 @@ Class conflicts,Q122147654,HMS Laurel,Laurel-class post ship,7002,Laurel,No spec
 Class conflicts,Q122151343,HMS Sphinx,Sphinx-class post ship,3684,Sphinx,Halcyon,Minesweeper,J 69,3 Feb 1940,1,0,
 "Name only, no class label",Q123481716,HMS Vestal,,3780,Vestal,Algerine,Minesweeper,J 215,26 Jul 1945,1,1,
 No uboat.net name match,Q130609793,HMS Medina,Cyrus-class post ship,,,,,,,0,,
-"Name only, no class label",Q130609802,HMS Erne,,3913,Erne,Black Swan,Sloop,U 03,,1,2,
+"Name only, no class label",Q130609802,HMS Erne,,3913,Erne,Black Swan,Sloop,U 03,,1,2,Q5632317
 No uboat.net name match,Q130609800,HMS Slaney,Cyrus-class post ship,,,,,,,0,,
 No uboat.net name match,Q130609806,HMS Falmouth,Cyrus-class post ship,,,,,,,0,,
 Class conflicts,Q130609811,HMS Bann,Cyrus-class post ship,118,Bann,River,Frigate,K 256,,1,0,Q130609811
