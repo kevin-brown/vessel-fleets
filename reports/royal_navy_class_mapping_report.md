@@ -3,11 +3,11 @@
 Wikipedia ship classes here are the Wikidata vessel-class items (property P289) on the Royal Navy ship items in the uploaded file, labelled from the uploaded class labels file. A class counts as known only where a user-confirmed Wikidata pair shows which uboat.net class it corresponds to. Everything else is unknown.
 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
-- Known (mapped to one uboat.net class): 31
+- Known (mapped to one uboat.net class): 32
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 639
+- Unknown: 638
 - uboat.net classes in the sourced CSV: 155
-- uboat.net classes with a known Wikidata counterpart: 31
+- uboat.net classes with a known Wikidata counterpart: 32
 
 ## Known Wikidata class to uboat.net class
 
@@ -35,6 +35,7 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | L-class destroyer | [Q11230681](https://www.wikidata.org/wiki/Q11230681) | L | 4 |
 | Loch-class frigate | [Q6664858](https://www.wikidata.org/wiki/Q6664858) | Loch | 28 |
 | London-class heavy cruiser | [Q4467919](https://www.wikidata.org/wiki/Q4467919) | London | 1 |
+| M-class destroyer | [Q11880097](https://www.wikidata.org/wiki/Q11880097) | M | 5 |
 | O and P-class destroyer | [Q2633354](https://www.wikidata.org/wiki/Q2633354) | P | 12 |
 | Queen Elizabeth-class battleship | [Q1511199](https://www.wikidata.org/wiki/Q1511199) | Queen Elizabeth | 4 |
 | River-class frigate | [Q2500278](https://www.wikidata.org/wiki/Q2500278) | River | 60 |
@@ -267,7 +268,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | Hound-class sloop-of-war | [Q122012964](https://www.wikidata.org/wiki/Q122012964) | 5 |
 | Danae-class light cruiser | [Q1159253](https://www.wikidata.org/wiki/Q1159253) | 5 |
 | M29-class monitor | [Q1353473](https://www.wikidata.org/wiki/Q1353473) | 5 |
-| M-class destroyer | [Q11880097](https://www.wikidata.org/wiki/Q11880097) | 5 |
 | Hecla-class bomb vessel | [Q5696496](https://www.wikidata.org/wiki/Q5696496) | 5 |
 | Albion-class third-rate ship of the line | [Q4253365](https://www.wikidata.org/wiki/Q4253365) | 5 |
 | Ganges-class third-rate ship of the line | [Q4252799](https://www.wikidata.org/wiki/Q4252799) | 5 |
@@ -854,7 +854,7 @@ Each uboat.net class in the sourced CSV, with its number of ships. Marked as hav
 
 A class is likely when the uboat.net class name equals the Wikidata class name, and the uboat.net type (from its class page) agrees with the type word in the Wikidata label. Nothing here is linked or confirmed. Each sample pair is one unlinked Wikidata item with the same name as an unlinked uboat.net ship in the matching class. Please confirm one sample per class before any class is used for matching.
 
-Likely pairs: 29. With a sample ship: 0. Without: 29.
+Likely pairs: 28. With a sample ship: 0. Without: 28.
 
 Rows whose sample pair the user has confirmed or rejected have been removed from this list. The 29 rows left have no sample ship yet.
 
@@ -866,7 +866,6 @@ Rows whose sample pair the user has confirmed or rejected have been removed from
 | A-class submarine ([Q2481447](https://www.wikidata.org/wiki/Q2481447)) | 12 | A | Submarine | none found | none found | |
 | S-class submarine ([Q1530956](https://www.wikidata.org/wiki/Q1530956)) | 6 | S | Submarine | none found | none found | |
 | Leander-class light cruiser ([Q733506](https://www.wikidata.org/wiki/Q733506)) | 5 | Leander | Light cruiser | none found | none found | |
-| M-class destroyer ([Q11880097](https://www.wikidata.org/wiki/Q11880097)) | 5 | M | Destroyer | none found | none found | |
 | Isles-class naval trawler ([Q111986484](https://www.wikidata.org/wiki/Q111986484)) | 5 | Isles | MS Trawler | none found | none found | |
 | Bellona-class light cruiser ([Q4273043](https://www.wikidata.org/wiki/Q4273043)) | 4 | Bellona | Light cruiser | none found | none found | |
 | Kent-class heavy cruiser ([Q11301309](https://www.wikidata.org/wiki/Q11301309)) | 4 | Kent | Heavy cruiser | none found | none found | |
