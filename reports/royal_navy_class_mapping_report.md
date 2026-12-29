@@ -3,11 +3,11 @@
 Wikipedia ship classes here are the Wikidata vessel-class items (property P289) on the Royal Navy ship items in the uploaded file, labelled from the uploaded class labels file. A class counts as known only where a user-confirmed Wikidata pair shows which uboat.net class it corresponds to. Everything else is unknown.
 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
-- Known (mapped to one uboat.net class): 33
+- Known (mapped to one uboat.net class): 34
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 637
+- Unknown: 636
 - uboat.net classes in the sourced CSV: 155
-- uboat.net classes with a known Wikidata counterpart: 33
+- uboat.net classes with a known Wikidata counterpart: 34
 
 ## Known Wikidata class to uboat.net class
 
@@ -33,6 +33,7 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | Hunt-class destroyer | [Q282411](https://www.wikidata.org/wiki/Q282411) | Hunt (Type I) | 58 |
 | I-class destroyer | [Q1652860](https://www.wikidata.org/wiki/Q1652860) | I | 5 |
 | Illustrious-class aircraft carrier | [Q685555](https://www.wikidata.org/wiki/Q685555) | Illustrious | 4 |
+| J-class destroyer | [Q11227230](https://www.wikidata.org/wiki/Q11227230) | J | 1 |
 | L-class destroyer | [Q11230681](https://www.wikidata.org/wiki/Q11230681) | L | 4 |
 | Loch-class frigate | [Q6664858](https://www.wikidata.org/wiki/Q6664858) | Loch | 28 |
 | London-class heavy cruiser | [Q4467919](https://www.wikidata.org/wiki/Q4467919) | London | 1 |
@@ -606,7 +607,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | LST Mk. 2-class tank-landing ship | [Q21712063](https://www.wikidata.org/wiki/Q21712063) | 1 |
 | Gloucester-class light cruiser | [Q11300840](https://www.wikidata.org/wiki/Q11300840) | 1 |
 | Zwaardvisch-class submarine | [Q131425387](https://www.wikidata.org/wiki/Q131425387) | 1 |
-| J-class destroyer | [Q11227230](https://www.wikidata.org/wiki/Q11227230) | 1 |
 | Vesuvius-class bomb vessel | [Q33137508](https://www.wikidata.org/wiki/Q33137508) | 1 |
 | Leaf-class tanker | [Q6508819](https://www.wikidata.org/wiki/Q6508819) | 1 |
 | Tacoma-class frigate | [Q3390966](https://www.wikidata.org/wiki/Q3390966) | 1 |
@@ -854,7 +854,7 @@ Each uboat.net class in the sourced CSV, with its number of ships. Marked as hav
 
 A class is likely when the uboat.net class name equals the Wikidata class name, and the uboat.net type (from its class page) agrees with the type word in the Wikidata label. Nothing here is linked or confirmed. Each sample pair is one unlinked Wikidata item with the same name as an unlinked uboat.net ship in the matching class. Please confirm one sample per class before any class is used for matching.
 
-Likely pairs: 27. With a sample ship: 0. Without: 27.
+Likely pairs: 26. With a sample ship: 0. Without: 26.
 
 Rows whose sample pair the user has confirmed or rejected have been removed from this list. The 29 rows left have no sample ship yet.
 
@@ -880,7 +880,6 @@ Rows whose sample pair the user has confirmed or rejected have been removed from
 | Caldwell-class destroyer ([Q928631](https://www.wikidata.org/wiki/Q928631)) | 2 | Caldwell | Destroyer | none found | none found | |
 | Bangor-class minesweeper ([Q4855531](https://www.wikidata.org/wiki/Q4855531)) | 1 | Bangor | Minesweeper | none found | none found | |
 | Gloucester-class light cruiser ([Q11300840](https://www.wikidata.org/wiki/Q11300840)) | 1 | Gloucester | Light cruiser | none found | none found | |
-| J-class destroyer ([Q11227230](https://www.wikidata.org/wiki/Q11227230)) | 1 | J | Destroyer | none found | none found | |
 | Renown-class battlecruiser ([Q1536906](https://www.wikidata.org/wiki/Q1536906)) | 1 | Renown | Battlecruiser | none found | none found | |
 | Dance-class naval trawler ([Q11702641](https://www.wikidata.org/wiki/Q11702641)) | 1 | Dance | ASW Trawler | none found | none found | |
 | Algerine-class minesweeper ([Q2975739](https://www.wikidata.org/wiki/Q2975739)) | 1 | Algerine | Minesweeper | none found | none found | |
