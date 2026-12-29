@@ -3,11 +3,11 @@
 Wikipedia ship classes here are the Wikidata vessel-class items (property P289) on the Royal Navy ship items in the uploaded file, labelled from the uploaded class labels file. A class counts as known only where a user-confirmed Wikidata pair shows which uboat.net class it corresponds to. Everything else is unknown.
 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
-- Known (mapped to one uboat.net class): 60
+- Known (mapped to one uboat.net class): 61
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 558
+- Unknown: 557
 - uboat.net classes in the sourced CSV: 155
-- uboat.net classes with a known Wikidata counterpart: 62
+- uboat.net classes with a known Wikidata counterpart: 64
 
 ## Known Wikidata class to uboat.net class
 
@@ -73,6 +73,7 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | U-class submarine | [Q2663305](https://www.wikidata.org/wiki/Q2663305) | U | 45 |
 | V and W-class destroyer | [Q2256923](https://www.wikidata.org/wiki/Q2256923) | Admiralty V & W | 47 |
 | V-class submarine | [Q2331600](https://www.wikidata.org/wiki/Q2331600) | V | 7 |
+| W and Z-class destroyer | [Q262287](https://www.wikidata.org/wiki/Q262287) | W, Z | 14 |
 | Wickes-class destroyer | [Q1359690](https://www.wikidata.org/wiki/Q1359690) | Wickes | 22 |
 | York-class heavy cruiser | [Q2990110](https://www.wikidata.org/wiki/Q2990110) | York | 1 |
 
@@ -84,7 +85,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 
 | Wikidata class | Item | Items in upload |
 |---|---|---|
-| W and Z-class destroyer | [Q262287](https://www.wikidata.org/wiki/Q262287) | 14 |
 | S and T-class destroyer | [Q2464628](https://www.wikidata.org/wiki/Q2464628) | 14 |
 | Atholl-class corvette | [Q4815648](https://www.wikidata.org/wiki/Q4815648) | 14 |
 | 1741 Establishment Group | [Q131377131](https://www.wikidata.org/wiki/Q131377131) | 14 |
