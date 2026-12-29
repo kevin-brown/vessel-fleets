@@ -6,7 +6,7 @@ Total: 40 rows.
 
 | # | Ship | uboat.net class | uboat.net pennant | uboat.net ship | Wikidata item | Wikidata pennant | uboat.net class page | Note |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Upholder | U | N 99 | [ship](https://uboat.net/allies/warships/ship/3535.html) | [Q1748965](https://www.wikidata.org/wiki/Q1748965) | P37 | [class](https://uboat.net/allies/warships/class/50.html) | - |
+| 1 | Upholder | U | N 99 | [ship](https://uboat.net/allies/warships/ship/3535.html) | [Q1748965](https://www.wikidata.org/wiki/Q1748965) | P37 | [class](https://uboat.net/allies/warships/class/50.html) | Wikidata pennant P37 is not a valid pennant. Decided by user: replace it on Wikidata with N 99, citing uboat.net ship 3535. Status stays conflict until the user has run the Wikidata edit. |
 | 2 | Brave | Algerine | J 305 | [ship](https://uboat.net/allies/warships/ship/3752.html) | [Q5631660](https://www.wikidata.org/wiki/Q5631660) | F94 | [class](https://uboat.net/allies/warships/class/140.html) | - |
 | 3 | Cheerful | Algerine | J 388 | [ship](https://uboat.net/allies/warships/ship/3755.html) | [Q5631855](https://www.wikidata.org/wiki/Q5631855) | D49 | [class](https://uboat.net/allies/warships/class/140.html) | - |
 | 4 | Blackpool | Bangor | J 27 | [ship](https://uboat.net/allies/warships/ship/3167.html) | [Q5631587](https://www.wikidata.org/wiki/Q5631587) | F77 | [class](https://uboat.net/allies/warships/class/132.html) | - |
