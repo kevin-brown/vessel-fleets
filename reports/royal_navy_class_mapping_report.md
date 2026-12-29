@@ -854,14 +854,13 @@ Each uboat.net class in the sourced CSV, with its number of ships. Marked as hav
 
 A class is likely when the uboat.net class name equals the Wikidata class name, and the uboat.net type (from its class page) agrees with the type word in the Wikidata label. Nothing here is linked or confirmed. Each sample pair is one unlinked Wikidata item with the same name as an unlinked uboat.net ship in the matching class. Please confirm one sample per class before any class is used for matching.
 
-Likely pairs: 25. With a sample ship: 0. Without: 25.
+Likely pairs: 24. With a sample ship: 0. Without: 24.
 
 Rows whose sample pair the user has confirmed or rejected have been removed from this list. The 29 rows left have no sample ship yet.
 
 | Wikidata class | Items | uboat.net class | uboat.net type | Sample Wikidata item | Sample uboat.net ship | Pennant |
 |---|---|---|---|---|---|---|
 | Admiralty M-class destroyer ([Q359276](https://www.wikidata.org/wiki/Q359276)) | 82 | M | Destroyer | none found | none found | |
-| A-class submarine ([Q2481447](https://www.wikidata.org/wiki/Q2481447)) | 12 | A | Submarine | none found | none found | |
 | S-class submarine ([Q1530956](https://www.wikidata.org/wiki/Q1530956)) | 6 | S | Submarine | none found | none found | |
 | Leander-class light cruiser ([Q733506](https://www.wikidata.org/wiki/Q733506)) | 5 | Leander | Light cruiser | none found | none found | |
 | Isles-class naval trawler ([Q111986484](https://www.wikidata.org/wiki/Q111986484)) | 5 | Isles | MS Trawler | none found | none found | |
@@ -894,6 +893,7 @@ The user has ruled these out because they predate the uboat.net WWII coverage.
 | Wikidata class | Items | Reason |
 |---|---|---|
 | B-class destroyer ([Q2975762](https://www.wikidata.org/wiki/Q2975762)) | 21 | Predates uboat.net's WWII coverage, so not on uboat.net. Not the same as the WWII B-class destroyer Q795112, which is linked to uboat.net class B. |
+| A-class submarine ([Q2481447](https://www.wikidata.org/wiki/Q2481447)) | 12 | Predates uboat.net's WWII coverage, so not on uboat.net. |
 
 ## Possible matches (name only, type differs)
 
