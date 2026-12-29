@@ -2554,7 +2554,7 @@ Ilfracombe,Bangor,Turbine engined,J 95,https://uboat.net/allies/warships/ship/32
 Llandudno,Bangor,Turbine engined,J 67,https://uboat.net/allies/warships/ship/3864.html,,,https://uboat.net/allies/warships/class/132.html,no,,,not_on_wikidata
 Lyme Regis (ii),Bangor,Turbine engined,J 193,https://uboat.net/allies/warships/ship/3186.html,,,https://uboat.net/allies/warships/class/132.html,no,,,not_on_wikidata
 Middlesbrough,Bangor,Turbine engined,J 164,https://uboat.net/allies/warships/ship/7982.html,,To the Royal Indian Navy as HMIS Kumaon,https://uboat.net/allies/warships/class/132.html,no,,,not_on_wikidata
-Newhaven,Bangor,Turbine engined,J 199,https://uboat.net/allies/warships/ship/3173.html,,To the Royal Indian Navy as HMIS Carnatic,https://uboat.net/allies/warships/class/132.html,no,,,not_on_wikidata
+Newhaven,Bangor,Turbine engined,J 199,https://uboat.net/allies/warships/ship/3173.html,,"To the Royal Indian Navy as HMIS Carnatic; Also uboat.net ship/3222 (HMIS Carnatic, J 199; same hull)",https://uboat.net/allies/warships/class/132.html,no,,,not_on_wikidata
 Padstow,Bangor,Turbine engined,J 180,https://uboat.net/allies/warships/ship/7984.html,,"To the Royal Indian Navy as HMIS Rohilkhand; Also uboat.net ship/3223 (HMIS Rohilkhand, J 180; same hull, transferred to Royal Indian Navy before launch)",https://uboat.net/allies/warships/class/132.html,no,,,not_on_wikidata
 Polruan,Bangor,Turbine engined,J 97,https://uboat.net/allies/warships/ship/3224.html,,,https://uboat.net/allies/warships/class/132.html,no,,,not_on_wikidata
 Poole,Bangor,Turbine engined,J 147,https://uboat.net/allies/warships/ship/3225.html,,,https://uboat.net/allies/warships/class/132.html,no,Q113372201,,new_pennant_unverified_item (no class check: class not on Wikidata)
@@ -3115,7 +3115,7 @@ Mansfield,Town,,G 76,https://uboat.net/allies/warships/ship/5892.html,,,https://
 Montgomery,Town,,G 95,https://uboat.net/allies/warships/ship/4299.html,,,https://uboat.net/allies/warships/class/24.html,no,,,not_on_wikidata
 Newark,Town,,G 08,https://uboat.net/allies/warships/ship/4310.html,,,https://uboat.net/allies/warships/class/24.html,no,Q5633507,,new_pennant_unverified_item (no class check: class not on Wikidata)
 Newmarket,Town,,G 47,https://uboat.net/allies/warships/ship/4311.html,,,https://uboat.net/allies/warships/class/24.html,no,,,not_on_wikidata
-Newport,Town,,G 54,https://uboat.net/allies/warships/ship/4312.html,,,https://uboat.net/allies/warships/class/24.html,no,Q111938649,,new_pennant_unverified_item (no class check: class not on Wikidata)
+Newport,Town,,G 54,https://uboat.net/allies/warships/ship/4312.html,,"Also uboat.net ship/5893 (HNoMS Newport, G 54; ex-USS Sigourney, Norwegian loan 1942)",https://uboat.net/allies/warships/class/24.html,no,Q111938649,,new_pennant_unverified_item (no class check: class not on Wikidata)
 Ramsey,Town,,G 60,https://uboat.net/allies/warships/ship/4329.html,,,https://uboat.net/allies/warships/class/24.html,no,,,not_on_wikidata
 Reading,Town,,G 71,https://uboat.net/allies/warships/ship/4330.html,,,https://uboat.net/allies/warships/class/24.html,no,,,not_on_wikidata
 Richmond,Town,,G 88,https://uboat.net/allies/warships/ship/4300.html,,to Soviet Union as USSR Zivuchij,https://uboat.net/allies/warships/class/24.html,no,,,name_collision (ambiguous: 3 Wikidata items share this name)
@@ -3377,7 +3377,7 @@ Mourne,River,,K 261,https://uboat.net/allies/warships/ship/104.html,15 Jun 1944,
 Moyola,River,,K 260,https://uboat.net/allies/warships/ship/103.html,,To the Free French as Tonkinois,https://uboat.net/allies/warships/class/5.html,no,Q130583239,,new_pennant_unverified_item (no class check: class not on Wikidata)
 Nadder,River,,K 392,https://uboat.net/allies/warships/ship/144.html,,,https://uboat.net/allies/warships/class/5.html,no,Q5633470,K392,agrees
 Naver,River,,,https://uboat.net/allies/warships/ship/13340.html,,,https://uboat.net/allies/warships/class/5.html,yes,,,not_on_wikidata
-Nene,River,,K 270,https://uboat.net/allies/warships/ship/116.html,,To the Royal Canadian Navy as HMCS Nene,https://uboat.net/allies/warships/class/5.html,no,,,not_on_wikidata
+Nene,River,,K 270,https://uboat.net/allies/warships/ship/116.html,,"To the Royal Canadian Navy as HMCS Nene; Also uboat.net ship/5695 (HMCS Nene, K 270; same hull, RCN service 1944-45)",https://uboat.net/allies/warships/class/5.html,no,,,not_on_wikidata
 Ness,River,,K 219,https://uboat.net/allies/warships/ship/102.html,,,https://uboat.net/allies/warships/class/5.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
 Nith,River,,K 215,https://uboat.net/allies/warships/ship/105.html,,,https://uboat.net/allies/warships/class/5.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
 Odzani,River,,K 356,https://uboat.net/allies/warships/ship/132.html,,,https://uboat.net/allies/warships/class/5.html,no,Q5633569,K356,agrees
@@ -3766,7 +3766,7 @@ Linaria,Flower (rev.),,K 282,https://uboat.net/allies/warships/ship/5609.html,,,
 Mandrake,Flower (rev.),,K 287,https://uboat.net/allies/warships/ship/5612.html,,To the United States Navy as USS Haste,https://uboat.net/allies/warships/class/41.html,no,,,not_on_wikidata
 Milfoil,Flower (rev.),,K 288,https://uboat.net/allies/warships/ship/5614.html,,To the United States Navy as USS Intensity,https://uboat.net/allies/warships/class/41.html,no,Q5633391,K288,agrees
 Musk,Flower (rev.),,K 289,https://uboat.net/allies/warships/ship/5616.html,,To the United States Navy as USS Might,https://uboat.net/allies/warships/class/41.html,no,,,not_on_wikidata
-Nepeta,Flower (rev.),,K 290,https://uboat.net/allies/warships/ship/5590.html,,To the United States Navy as USS Pert,https://uboat.net/allies/warships/class/41.html,no,,,not_on_wikidata
+Nepeta,Flower (rev.),,K 290,https://uboat.net/allies/warships/ship/5590.html,,"To the United States Navy as USS Pert; Also uboat.net ship/2122 (USS Pert, PG-95; same hull)",https://uboat.net/allies/warships/class/41.html,no,,,not_on_wikidata
 Privet,Flower (rev.),,K 291,https://uboat.net/allies/warships/ship/5588.html,,"To the United States as Prudent; Also uboat.net ship/2210 (USS Prudent, PG-96; same hull, Reverse Lend-Lease to USN 1943)",https://uboat.net/allies/warships/class/41.html,no,,,not_on_wikidata
 Rosebay,Flower (rev.),,K 286,https://uboat.net/allies/warships/ship/5587.html,,,https://uboat.net/allies/warships/class/41.html,no,Q5634104,K286,agrees
 Smilax,Flower (rev.),,K 280,https://uboat.net/allies/warships/ship/5586.html,,,https://uboat.net/allies/warships/class/41.html,no,Q5275846,K280,agrees
@@ -4431,7 +4431,7 @@ Begum,Ameer,,D 38,https://uboat.net/allies/warships/ship/3276.html,,,https://ubo
 Emperor,Ameer,,D 98,https://uboat.net/allies/warships/ship/3274.html,,,https://uboat.net/allies/warships/class/114.html,no,Q4346558,D98; ACV-34; AVG-34; CVE-34,agrees
 Empress,Ameer,,D 42,https://uboat.net/allies/warships/ship/3278.html,,,https://uboat.net/allies/warships/class/114.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
 Khedive,Ameer,,D 62,https://uboat.net/allies/warships/ship/3279.html,,,https://uboat.net/allies/warships/class/114.html,no,Q5632991,D62,agrees
-Nabob,Ameer,,D 77,https://uboat.net/allies/warships/ship/3281.html,,,https://uboat.net/allies/warships/class/114.html,no,Q5226460,D77,agrees
+Nabob,Ameer,,D 77,https://uboat.net/allies/warships/ship/3281.html,,"Also uboat.net ship/7964 (USS Edisto, CVE 41; same hull, Lend-Lease to UK 1943 as HMS Nabob)",https://uboat.net/allies/warships/class/114.html,no,Q5226460,D77,agrees
 Patroller,Ameer,,D 07,https://uboat.net/allies/warships/ship/3284.html,,,https://uboat.net/allies/warships/class/114.html,no,Q5232215,D07,agrees
 Premier,Ameer,,D 23,https://uboat.net/allies/warships/ship/3282.html,,,https://uboat.net/allies/warships/class/114.html,no,Q5229900,D23,agrees
 Puncher,Ameer,,D 79,https://uboat.net/allies/warships/ship/3293.html,,,https://uboat.net/allies/warships/class/114.html,no,Q5633926,D79,agrees
@@ -4766,3 +4766,16 @@ Orpheus (i),O (submarine),Search result (partial),N 46,https://uboat.net/allies/
 Oswald,O (submarine),Search result (partial),N 58,https://uboat.net/allies/warships/ship/3398.html,1 Aug 1940,From uboat.net search page; replace when class page is added,https://uboat.net/allies/warships/class/43.html,no,,,not_checked
 Oxley,O (submarine),Search result (partial),55 P,https://uboat.net/allies/warships/ship/3393.html,10 Sep 1939,From uboat.net search page; replace when class page is added,https://uboat.net/allies/warships/class/43.html,no,,,not_checked
 Pol VI,No specific class (MS Whaler),Search result (partial),FY 907,https://uboat.net/allies/warships/ship/12550.html,,From uboat.net search page; replace when class page is added,https://uboat.net/allies/warships/class/603.html,no,,,not_checked
+Nerissa,N,Search result (partial),G 65,https://uboat.net/allies/warships/ship/4479.html,,Same hull as ORP Piorun (uboat.net ship 5423; Polish service from Oct 1940). Not the Algerine Nerissa (J 456),https://uboat.net/allies/warships/class/29.html,no,,,not_checked
+Nepal,N,Search result (partial),G 25,https://uboat.net/allies/warships/ship/10896.html,,Same hull as HMAS Nepal (uboat.net ship 5491; RAN loan 1942),https://uboat.net/allies/warships/class/29.html,no,,,not_checked
+Vestfold I,No specific class (MS Whaler),Search result (partial),J 104,https://uboat.net/allies/warships/ship/12581.html,,From uboat.net search page; replace when class page is added,https://uboat.net/allies/warships/class/603.html,no,,,not_checked
+Vestfold II,No specific class (MS Whaler),Search result (partial),J 133,https://uboat.net/allies/warships/ship/12582.html,,From uboat.net search page; replace when class page is added,https://uboat.net/allies/warships/class/603.html,no,,,not_checked
+Napier,N,Search result (partial),G 97,https://uboat.net/allies/warships/ship/4478.html,,Ordered for the Royal Navy; loaned to the RAN 1940 (remained RN property),https://uboat.net/allies/warships/class/29.html,no,,,not_checked
+Nizam,N,Search result (partial),G 38,https://uboat.net/allies/warships/ship/4476.html,,Ordered for the Royal Navy; loaned to the RAN 1940,https://uboat.net/allies/warships/class/29.html,no,,,not_checked
+Nestor,N,Search result (partial),G 02,https://uboat.net/allies/warships/ship/4480.html,16 Jun 1942,Ordered for the Royal Navy; loaned to the RAN 1941,https://uboat.net/allies/warships/class/29.html,no,,,not_checked
+Norman,N,Search result (partial),G 49,https://uboat.net/allies/warships/ship/5924.html,,Ordered for the Royal Navy; loaned to the RAN 1941,https://uboat.net/allies/warships/class/29.html,no,,,not_checked
+Nepal (RAN),N,Search result (partial),G 25,https://uboat.net/allies/warships/ship/5491.html,,"HMAS Nepal, loaned to the RAN 1942; same hull as HMS Nepal (uboat.net ship 10896)",https://uboat.net/allies/warships/class/29.html,no,,,not_checked
+Tjerk Hiddes (ii),N,Search result (partial),G 16,https://uboat.net/allies/warships/ship/5495.html,,Ex-HMS Nonpareil; transferred to the Royal Netherlands Navy 1942,https://uboat.net/allies/warships/class/29.html,no,,,not_checked
+Van Galen (ii),N,Search result (partial),G 84,https://uboat.net/allies/warships/ship/5494.html,,Ex-HMS Noble (G 84); transferred to the Royal Netherlands Navy 1941-42,https://uboat.net/allies/warships/class/29.html,no,,,not_checked
+Bowmanville,Castle,Search result (partial),K 493,https://uboat.net/allies/warships/ship/79.html,,Laid down as HMS Nunney Castle; completed for the Royal Canadian Navy 1944. Replace when class page is added,https://uboat.net/allies/warships/class/4.html,no,,,not_checked
+Humberstone,Castle,Search result (partial),K 497,https://uboat.net/allies/warships/ship/82.html,,Laid down as HMS Norham Castle; completed for the Royal Canadian Navy 1944. Replace when class page is added,https://uboat.net/allies/warships/class/4.html,no,,,not_checked
