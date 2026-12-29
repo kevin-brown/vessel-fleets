@@ -770,7 +770,7 @@ Confirmed by user (spot check),Q130583113,HMS Exe,River-class frigate,94,Exe,Riv
 Confirmed by user (spot check),Q130583118,HMS Kale,River-class frigate,98,Kale,River,Frigate,K 241,,1,1,Q130583118
 Confirmed by user (spot check),Q130583122,HMS Ness,River-class frigate,102,Ness,River,Frigate,K 219,,1,1,Q130583122
 Confirmed by user (spot check),Q130583134,HMS Rother,River-class frigate,90,Rother,River,Frigate,K 224,,1,1,Q130583134
-Name and class match,Q130583142,HMS Test,River-class frigate,96,Test,River,Frigate,K 239,,1,1,
+Confirmed by user (spot check),Q130583142,HMS Test,River-class frigate,96,Test,River,Frigate,K 239,,1,0,Q130583142
 Confirmed by user (spot check),Q130583149,HMS Trent,River-class frigate,145,Trent,River,Frigate,K 243,,1,2,Q130583149
 Name and class match,Q130583173,HMS Wear,River-class frigate,97,Wear,River,Frigate,K 230,,1,2,
 Name and class match,Q130583186,HMS Braid,River-class frigate,150,Braid,River,Frigate,K 263,,1,1,Q130583186
@@ -1701,7 +1701,7 @@ No uboat.net name match,Q5634489,HMS Stour,Stour-class destroyer,,,,,,,0,,
 No uboat.net name match,Q5634500,HMS Success,,,,,,,,0,,
 No uboat.net name match,Q5634557,HMS Syren,B-class destroyer; Myrmidon-class destroyer,,,,,,,0,,
 "Name and class match, but pre-1900 class",Q5634572,HMS Tartar,Tribal-class destroyer,4229,Tartar,Tribal,Destroyer,F 43,,1,4,
-Class conflicts,Q5634606,HMS Test,Stour-class destroyer,96,Test,River,Frigate,K 239,,1,1,
+Class conflicts,Q5634606,HMS Test,Stour-class destroyer,96,Test,River,Frigate,K 239,,1,0,Q130583142
 Class conflicts,Q5634630,HMS Thrasher,B-class destroyer; Quail-class destroyer,3501,Thrasher,T,Submarine,N 37,,1,1,Q104791222
 Class conflicts,Q5634715,HMS Turbulent,S-class destroyer,3505,Turbulent,T,Submarine,N 98,6 Mar 1943,1,1,
 No uboat.net name match,Q5634801,HMS Vancouver,V and W-class destroyer,,,,,,,0,,

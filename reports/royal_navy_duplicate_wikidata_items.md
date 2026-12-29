@@ -157,8 +157,8 @@ uboat.net row: [96](https://uboat.net/allies/warships/ship/96.html), class River
 
 | Wikidata item | Wikidata name | Wikidata class | Match | Items sharing this uboat.net row |
 |---|---|---|---|---|
-| [Q130583142](https://www.wikidata.org/wiki/Q130583142) | HMS Test | River-class frigate | Name and class match | 1 |
-| [Q5634606](https://www.wikidata.org/wiki/Q5634606) | HMS Test | Stour-class destroyer | Class conflicts | 1 |
+| [Q130583142](https://www.wikidata.org/wiki/Q130583142) | HMS Test | River-class frigate | Confirmed by user (spot check) | 0 |
+| [Q5634606](https://www.wikidata.org/wiki/Q5634606) | HMS Test | Stour-class destroyer | Class conflicts | 0 |
 
 ## 15. HMS Teviot (2 items)
 
