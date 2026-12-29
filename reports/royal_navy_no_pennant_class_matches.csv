@@ -1359,7 +1359,7 @@ Class conflicts,Q5634685,HMS Tribune,Galathée-class frigate,3486,Tribune,T,Subm
 No uboat.net name match,Q103901870,HMS St Briac,,,,,,,,0,,
 Confirmed by user (spot check),Q85765237,HMS Dart,River-class frigate,107,Dart,River,Frigate,K 21,,2,1,Q85765237
 Class conflicts,Q96380100,HMS Amethyst,Minerve-class frigate,6295,Amethyst,No specific class (ASW Trawler),ASW Trawler,T 12,24 Nov 1940,2,1,
-Name and class match,Q96380107,HMS Chelmer,River-class frigate,125,Chelmer,River,Frigate,K 221,,1,2,
+Confirmed by user (spot check),Q96380107,HMS Chelmer,River-class frigate,125,Chelmer,River,Frigate,K 221,,1,1,Q96380107
 Name and class match,Q96380108,HMS Cuckmere,River-class frigate,110,Cuckmere,River,Frigate,K 299,,1,1,Q96380108
 Name and class match,Q96380118,HMS Lagan,River-class frigate,99,Lagan,River,Frigate,K 259,,1,1,Q96380118
 "Name only, no class label",Q96380116,HMS Itchen,,100,Itchen,River,Frigate,K 227,23 Sep 1943,1,2,
@@ -2604,7 +2604,7 @@ No uboat.net name match,Q11860931,HMS Blackwater,,,,,,,,0,,
 Name and class match,Q11860934,HMS Brissenden,Hunt-class destroyer,4695,Brissenden,Hunt (Type IV),Escort destroyer,L 79,,1,1,Q11860934
 No uboat.net name match,Q11860933,HMS Brisk,Acorn-class destroyer,,,,,,,0,,
 Name and class match,Q11860942,HMS Catterick,Hunt-class destroyer,4675,Catterick,Hunt (Type III),Escort destroyer,L 81,,1,1,Q11860942
-"Class matches, type differs",Q11860943,HMS Chelmer,River-class destroyer,125,Chelmer,River,Frigate,K 221,,1,2,
+"Class matches, type differs",Q11860943,HMS Chelmer,River-class destroyer,125,Chelmer,River,Frigate,K 221,,1,1,Q96380107
 No uboat.net name match,Q11860940,HMS Bulldog,Beagle-class destroyer,,,,,,,0,,
 Class conflicts,Q11860950,HMS Cockatrice,Acasta-class destroyer,3782,Cockatrice,Algerine,Minesweeper,J 229,,1,0,
 Name and class match,Q11860954,HMS Cottesmore,Hunt-class destroyer,4617,Cottesmore,Hunt (Type I),Escort destroyer,L 78,,1,1,Q11860954

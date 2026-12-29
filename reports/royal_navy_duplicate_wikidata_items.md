@@ -76,8 +76,8 @@ uboat.net row: [125](https://uboat.net/allies/warships/ship/125.html), class Riv
 
 | Wikidata item | Wikidata name | Wikidata class | Match | Items sharing this uboat.net row |
 |---|---|---|---|---|
-| [Q96380107](https://www.wikidata.org/wiki/Q96380107) | HMS Chelmer | River-class frigate | Name and class match | 2 |
-| [Q11860943](https://www.wikidata.org/wiki/Q11860943) | HMS Chelmer | River-class destroyer | Class matches, type differs | 2 |
+| [Q96380107](https://www.wikidata.org/wiki/Q96380107) | HMS Chelmer | River-class frigate | Confirmed by user (spot check) | 1 |
+| [Q11860943](https://www.wikidata.org/wiki/Q11860943) | HMS Chelmer | River-class destroyer | Class matches, type differs | 1 |
 
 ## 6. HMS Exe (2 items)
 

@@ -18,20 +18,20 @@ A match needs both: the Wikidata item's class label contains the uboat.net class
 
 | Category | Items | Meaning |
 |---|---|---|
-| Name and class match | 119 | Candidates. Need checking before any pennant is added. |
+| Name and class match | 118 | Candidates. Need checking before any pennant is added. |
 | Pre-1900 class with the same name | 14 | Probably a different ship. CSV only. |
 | Class matches, type differs | 17 | Probably a different ship. CSV only. |
 | Type only (weak) | 71 | Only the generic type word agrees. Not a match. CSV only. |
 | Name only, no class label cached | 481 | Needs a class label before it can be matched. CSV only. |
 | Class conflicts | 668 | Probably a different ship. CSV only. |
-| Confirmed by user (spot check) | 4 | Checked and confirmed. See the Confirmed section. |
+| Confirmed by user (spot check) | 5 | Checked and confirmed. See the Confirmed section. |
 | Rejected by user (spot check) | 3 | Checked and not a match. CSV only. |
 | No uboat.net name match | 3677 | CSV only. |
 | **Total** | **5054** | |
 
 The full list for all 5,054 items is in `reports/royal_navy_no_pennant_class_matches.csv`.
 
-## Confirmed by user (4)
+## Confirmed by user (5)
 
 Confirmed in a spot check. Each Wikidata item and uboat.net ship is recorded in `reports/royal_navy_sourced_pennants.csv`, with status `new_pennant`. Nothing has been written to Wikidata, and no QuickStatements batch has been made.
 
@@ -39,10 +39,11 @@ Confirmed in a spot check. Each Wikidata item and uboat.net ship is recorded in 
 |---|---|---|---|---|---|---|
 | Q130583149 | HMS Trent | River-class frigate | [145.html](https://uboat.net/allies/warships/ship/145.html) | River | Frigate | K 243 |
 | Q85765237 | HMS Dart | River-class frigate | [107.html](https://uboat.net/allies/warships/ship/107.html) | River | Frigate | K 21 |
+| Q96380107 | HMS Chelmer | River-class frigate | [125.html](https://uboat.net/allies/warships/ship/125.html) | River | Frigate | K 221 |
 | Q1496831 | HMS Deptford | Grimsby-class sloop-of-war | [3897.html](https://uboat.net/allies/warships/ship/3897.html) | Grimsby | Sloop | L 53 / U 53 |
 | Q375629 | HMS Porcupine | O and P-class destroyer | [4496.html](https://uboat.net/allies/warships/ship/4496.html) | P | Destroyer | G 93 |
 
-## Name and class match (119)
+## Name and class match (118)
 
 | Wikidata item | Wikidata name | Wikidata class | uboat.net ship | uboat.net class | uboat.net type | uboat.net pennant | Flags |
 |---|---|---|---|---|---|---|---|
@@ -57,7 +58,6 @@ Confirmed in a spot check. Each Wikidata item and uboat.net ship is recorded in 
 | Q11860942 | HMS Catterick | Hunt-class destroyer | [4675.html](https://uboat.net/allies/warships/ship/4675.html) | Hunt (Type III) | Escort destroyer | L 81 | already linked to this item in the sourced CSV |
 | Q18762706 | HMS Cattistock | Hunt-class destroyer | [4614.html](https://uboat.net/allies/warships/ship/4614.html) | Hunt (Type I) | Escort destroyer | L 35 | already linked to this item in the sourced CSV |
 | Q12790638 | HMS Ceanothos | Flower-class corvette | [5595.html](https://uboat.net/allies/warships/ship/5595.html) | Flower (rev.) | Corvette | K 486 | already linked to this item in the sourced CSV |
-| Q96380107 | HMS Chelmer | River-class frigate | [125.html](https://uboat.net/allies/warships/ship/125.html) | River | Frigate | K 221 | uboat row also claimed by 1 other item(s); 2 no-pennant items share this name |
 | Q19933949 | HMS Comfrey | Flower-class corvette | [5593.html](https://uboat.net/allies/warships/ship/5593.html) | Flower (rev.) | Corvette | K 277 | already linked to this item in the sourced CSV |
 | Q11178068 | HMS Cotswold | Hunt-class destroyer | [4616.html](https://uboat.net/allies/warships/ship/4616.html) | Hunt (Type I) | Escort destroyer | L 54 | already linked to this item in the sourced CSV |
 | Q11860954 | HMS Cottesmore | Hunt-class destroyer | [4617.html](https://uboat.net/allies/warships/ship/4617.html) | Hunt (Type I) | Escort destroyer | L 78 | already linked to this item in the sourced CSV |
