@@ -14,7 +14,7 @@ None left. HMS Parret was confirmed, and the Ribble (i) row was removed at the u
 | Wikidata item | Wikidata name | Wikidata class | uboat.net ship | uboat.net name | uboat.net class | uboat.net type | uboat.net pennant | Note |
 |---|---|---|---|---|---|---|---|---|
 
-## 2. Name-and-class matches not yet confirmed (42)
+## 2. Name-and-class matches not yet confirmed (41)
 
 These share a name and a class with a uboat.net ship. Rows marked "no dated source" have no Wikipedia year to check against.
 
@@ -30,7 +30,6 @@ These share a name and a class with a uboat.net ship. Rows marked "no dated sour
 | [Q18762706](https://www.wikidata.org/wiki/Q18762706) | HMS Cattistock | Hunt-class destroyer | [4614](https://uboat.net/allies/warships/ship/4614.html) | Cattistock | Hunt (Type I) | Escort destroyer | L 35 | no dated source |
 | [Q12790638](https://www.wikidata.org/wiki/Q12790638) | HMS Ceanothos | Flower-class corvette | [5595](https://uboat.net/allies/warships/ship/5595.html) | Ceanothos | Flower (rev.) | Corvette | K 486 | no dated source |
 | [Q19933949](https://www.wikidata.org/wiki/Q19933949) | HMS Comfrey | Flower-class corvette | [5593](https://uboat.net/allies/warships/ship/5593.html) | Comfrey | Flower (rev.) | Corvette | K 277 | no dated source |
-| [Q11178068](https://www.wikidata.org/wiki/Q11178068) | HMS Cotswold | Hunt-class destroyer | [4616](https://uboat.net/allies/warships/ship/4616.html) | Cotswold | Hunt (Type I) | Escort destroyer | L 54 | no dated source |
 | [Q11860954](https://www.wikidata.org/wiki/Q11860954) | HMS Cottesmore | Hunt-class destroyer | [4617](https://uboat.net/allies/warships/ship/4617.html) | Cottesmore | Hunt (Type I) | Escort destroyer | L 78 | no dated source |
 | [Q11860955](https://www.wikidata.org/wiki/Q11860955) | HMS Cowdray | Hunt-class destroyer | [4645](https://uboat.net/allies/warships/ship/4645.html) | Cowdray | Hunt (Type II) | Escort destroyer | L 52 | no dated source |
 | [Q11860963](https://www.wikidata.org/wiki/Q11860963) | HMS Easton | Hunt-class destroyer | [4677](https://uboat.net/allies/warships/ship/4677.html) | Easton | Hunt (Type III) | Escort destroyer | L 09 | no dated source |

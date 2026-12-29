@@ -18,13 +18,13 @@ A match needs both: the Wikidata item's class label contains the uboat.net class
 
 | Category | Items | Meaning |
 |---|---|---|
-| Name and class match | 42 | Candidates. Need checking before any pennant is added. |
+| Name and class match | 41 | Candidates. Need checking before any pennant is added. |
 | Pre-1900 class with the same name | 14 | Probably a different ship. CSV only. |
 | Class matches, type differs | 17 | Probably a different ship. CSV only. |
 | Type only (weak) | 71 | Only the generic type word agrees. Not a match. CSV only. |
 | Name only, no class label cached | 481 | Needs a class label before it can be matched. CSV only. |
 | Class conflicts | 668 | Probably a different ship. CSV only. |
-| Confirmed by user (spot check) | 21 | Checked and confirmed. See the Confirmed section. |
+| Confirmed by user (spot check) | 22 | Checked and confirmed. See the Confirmed section. |
 | Linked by class mapping | 62 | Linked through the class mapping, not individually confirmed. See its section. |
 | Rejected by user (spot check) | 3 | Checked and not a match. CSV only. |
 | No uboat.net name match | 3675 | CSV only. |
@@ -32,7 +32,7 @@ A match needs both: the Wikidata item's class label contains the uboat.net class
 
 The full list for all 5,054 items is in `reports/royal_navy_no_pennant_class_matches.csv`.
 
-## Confirmed by user (21)
+## Confirmed by user (22)
 
 Confirmed in a spot check. Each Wikidata item and uboat.net ship is recorded in `reports/royal_navy_sourced_pennants.csv`, with status `new_pennant`. Nothing has been written to Wikidata, and no QuickStatements batch has been made.
 
@@ -59,6 +59,7 @@ Confirmed in a spot check. Each Wikidata item and uboat.net ship is recorded in 
 | Q96380141 | HMS Teviot | River-class frigate | [109.html](https://uboat.net/allies/warships/ship/109.html) | River | Frigate | K 222 |
 | Q1496831 | HMS Deptford | Grimsby-class sloop-of-war | [3897.html](https://uboat.net/allies/warships/ship/3897.html) | Grimsby | Sloop | L 53 / U 53 |
 | Q375629 | HMS Porcupine | O and P-class destroyer | [4496.html](https://uboat.net/allies/warships/ship/4496.html) | P | Destroyer | G 93 |
+| Q11178068 | HMS Cotswold | Hunt-class destroyer | [4616.html](https://uboat.net/allies/warships/ship/4616.html) | Hunt (Type I) | Escort destroyer | L 54 |
 
 ## Wikidata class to uboat.net type mapping
 
@@ -70,11 +71,12 @@ Built from the confirmed pairs above. Each Wikidata class label is matched to th
 | Grimsby-class sloop-of-war | Grimsby | Sloop | 2 | yes (sloop) |
 | S-class submarine | S | Submarine | 2 | yes (submarine) |
 | British U-class submarine | U | Submarine | 1 | yes (submarine) |
+| Hunt-class destroyer | Hunt (Type I) | Escort destroyer | 1 | yes (destroyer) |
 | Loch-class frigate | Loch | Frigate | 1 | yes (frigate) |
 | O and P-class destroyer | P | Destroyer | 1 | yes (destroyer) |
 | U-class submarine | U | Submarine | 1 | yes (submarine) |
 
-These 7 label-to-type pairs come from 21 confirmed items. Other classes, such as Tribal, Hunt, Flower, Black Swan, Arethusa, Dido and Royal Sovereign, have no confirmation yet and are not mapped. A label can match a type word without being the same class, so each new match still needs a confirmation.
+These 8 label-to-type pairs come from 22 confirmed items. Other classes, such as Tribal, Hunt, Flower, Black Swan, Arethusa, Dido and Royal Sovereign, have no confirmation yet and are not mapped. A label can match a type word without being the same class, so each new match still needs a confirmation.
 
 
 ## Linked by class mapping (62)
@@ -146,7 +148,7 @@ Linked to uboat.net through the class mapping above, not individually confirmed.
 | Q5634772 | HMS Uproar | British U-class submarine; U-class submarine | [3541.html](https://uboat.net/allies/warships/ship/3541.html) | U | Submarine | P 31 |
 | Q5634771 | HMS Upstart | U-class submarine | [3569.html](https://uboat.net/allies/warships/ship/3569.html) | U | Submarine | P 65 |
 
-## Name and class match (42)
+## Name and class match (41)
 
 | Wikidata item | Wikidata name | Wikidata class | uboat.net ship | uboat.net class | uboat.net type | uboat.net pennant | Flags |
 |---|---|---|---|---|---|---|---|
@@ -160,7 +162,6 @@ Linked to uboat.net through the class mapping above, not individually confirmed.
 | Q18762706 | HMS Cattistock | Hunt-class destroyer | [4614.html](https://uboat.net/allies/warships/ship/4614.html) | Hunt (Type I) | Escort destroyer | L 35 | already linked to this item in the sourced CSV |
 | Q12790638 | HMS Ceanothos | Flower-class corvette | [5595.html](https://uboat.net/allies/warships/ship/5595.html) | Flower (rev.) | Corvette | K 486 | already linked to this item in the sourced CSV |
 | Q19933949 | HMS Comfrey | Flower-class corvette | [5593.html](https://uboat.net/allies/warships/ship/5593.html) | Flower (rev.) | Corvette | K 277 | already linked to this item in the sourced CSV |
-| Q11178068 | HMS Cotswold | Hunt-class destroyer | [4616.html](https://uboat.net/allies/warships/ship/4616.html) | Hunt (Type I) | Escort destroyer | L 54 | already linked to this item in the sourced CSV |
 | Q11860954 | HMS Cottesmore | Hunt-class destroyer | [4617.html](https://uboat.net/allies/warships/ship/4617.html) | Hunt (Type I) | Escort destroyer | L 78 | already linked to this item in the sourced CSV |
 | Q11860955 | HMS Cowdray | Hunt-class destroyer | [4645.html](https://uboat.net/allies/warships/ship/4645.html) | Hunt (Type II) | Escort destroyer | L 52 | already linked to this item in the sourced CSV |
 | Q11860963 | HMS Easton | Hunt-class destroyer | [4677.html](https://uboat.net/allies/warships/ship/4677.html) | Hunt (Type III) | Escort destroyer | L 09 | already linked to this item in the sourced CSV |
