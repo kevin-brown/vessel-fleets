@@ -14,7 +14,7 @@ None left. HMS Parret was confirmed, and the Ribble (i) row was removed at the u
 | Wikidata item | Wikidata name | Wikidata class | uboat.net ship | uboat.net name | uboat.net class | uboat.net type | uboat.net pennant | Note |
 |---|---|---|---|---|---|---|---|---|
 
-## 2. Name-and-class matches not yet confirmed (41)
+## 2. Name-and-class matches not yet confirmed (40)
 
 These share a name and a class with a uboat.net ship. Rows marked "no dated source" have no Wikipedia year to check against.
 
@@ -23,7 +23,6 @@ These share a name and a class with a uboat.net ship. Rows marked "no dated sour
 | [Q4346556](https://www.wikidata.org/wiki/Q4346556) | HMCS Ontario | Minotaur-class light cruiser | [4038](https://uboat.net/allies/warships/ship/4038.html) | Ontario | Minotaur | Light cruiser | 53 | no dated source |
 | [Q12790642](https://www.wikidata.org/wiki/Q12790642) | HMS Betony | Flower-class corvette | [5582](https://uboat.net/allies/warships/ship/5582.html) | Betony | Flower (rev.) | Corvette | K 274 | no dated source |
 | [Q11860934](https://www.wikidata.org/wiki/Q11860934) | HMS Brissenden | Hunt-class destroyer | [4695](https://uboat.net/allies/warships/ship/4695.html) | Brissenden | Hunt (Type IV) | Escort destroyer | L 79 | no dated source |
-| [Q12790640](https://www.wikidata.org/wiki/Q12790640) | HMS Bugloss | Flower-class corvette | [5599](https://uboat.net/allies/warships/ship/5599.html) | Bugloss | Flower (rev.) | Corvette | K 306 | no dated source |
 | [Q12790637](https://www.wikidata.org/wiki/Q12790637) | HMS Bullrush | Flower-class corvette | [5597](https://uboat.net/allies/warships/ship/5597.html) | Bullrush | Flower (rev.) | Corvette | K 307 | no dated source |
 | [Q12790641](https://www.wikidata.org/wiki/Q12790641) | HMS Burnet | Flower-class corvette | [5601](https://uboat.net/allies/warships/ship/5601.html) | Burnet | Flower (rev.) | Corvette | K 348 | no dated source |
 | [Q11860942](https://www.wikidata.org/wiki/Q11860942) | HMS Catterick | Hunt-class destroyer | [4675](https://uboat.net/allies/warships/ship/4675.html) | Catterick | Hunt (Type III) | Escort destroyer | L 81 | no dated source |
