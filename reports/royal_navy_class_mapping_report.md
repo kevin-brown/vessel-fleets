@@ -5,7 +5,7 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
 - Known (mapped to one uboat.net class): 71
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 478
+- Unknown: 475
 - uboat.net classes in the sourced CSV: 155
 - uboat.net classes with a known Wikidata counterpart: 76
 
@@ -95,9 +95,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 
 | Wikidata class | Item | Items in upload |
 |---|---|---|
-| Thames-class fifth-rate frigate | [Q107293076](https://www.wikidata.org/wiki/Q107293076) | 7 |
-| Albatross-class brig-sloop | [Q15942197](https://www.wikidata.org/wiki/Q15942197) | 7 |
-| Fly-class brig-sloop | [Q5463075](https://www.wikidata.org/wiki/Q5463075) | 7 |
 | Shoreham-class sloop | [Q4353274](https://www.wikidata.org/wiki/Q4353274) | 7 |
 | Yarrow R-class destroyer | [Q8049570](https://www.wikidata.org/wiki/Q8049570) | 7 |
 | Admiralty type flotilla leader | [Q72268](https://www.wikidata.org/wiki/Q72268) | 7 |
@@ -866,6 +863,9 @@ The user has ruled these out because they predate the uboat.net WWII coverage.
 | Bonetta-class sloop-of-war ([Q131379570](https://www.wikidata.org/wiki/Q131379570)) | 2 | Ruled out by the user, given by class name without a Q number. No item name matches a CSV ship, and none of the items is linked. |
 | Lord Clive-class monitor ([Q4252787](https://www.wikidata.org/wiki/Q4252787)) | 8 | Ruled out. No overlap with the uboat.net Erebus class (232): its ships are Erebus (I 02) and Terror (I 03), and neither is an item in this class. No item name matches a CSV ship, and none of the items is linked. |
 | Doterel-class screw sloop ([Q5299424](https://www.wikidata.org/wiki/Q5299424)) | 8 | Ruled out by the user. Note: some item names match CSV ships in other classes (Espiegle and Mutine in Algerine; Kingfisher in the Kingfisher class, which is linked to Q6412734, not to this item). None of the items is linked. |
+| Thames-class fifth-rate frigate ([Q107293076](https://www.wikidata.org/wiki/Q107293076)) | 7 | Ruled out by the user. Note: some item names match CSV ships in other classes (Thames in rescue tug; Hebe and Jason in Halcyon; Circe in Algerine). None of the items is linked. |
+| Albatross-class brig-sloop ([Q15942197](https://www.wikidata.org/wiki/Q15942197)) | 7 | Ruled out by the user. Note: some item names match CSV ships in other classes (Albatross in repair ship; Pelican in Egret; Kite in Modified Black Swan). None of the items is linked. |
+| Fly-class brig-sloop ([Q5463075](https://www.wikidata.org/wiki/Q5463075)) | 7 | Ruled out by the user. Note: some item names match CSV ships in other classes (Fly in Algerine; Kite and Sparrow in Modified Black Swan; Wizard in W destroyer). None of the items is linked. |
 
 ## Possible matches (name only, type differs)
 
