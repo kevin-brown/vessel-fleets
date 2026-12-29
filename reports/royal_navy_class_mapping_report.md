@@ -5,7 +5,7 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
 - Known (mapped to one uboat.net class): 72
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 464
+- Unknown: 455
 - uboat.net classes in the sourced CSV: 155
 - uboat.net classes with a known Wikidata counterpart: 77
 
@@ -96,15 +96,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 
 | Wikidata class | Item | Items in upload |
 |---|---|---|
-| Eclipse-class screw sloop | [Q5332973](https://www.wikidata.org/wiki/Q5332973) | 7 |
-| Courageux-class third-rate ship of the line | [Q4252740](https://www.wikidata.org/wiki/Q4252740) | 7 |
-| Diligence-class brig-sloop | [Q15942194](https://www.wikidata.org/wiki/Q15942194) | 7 |
-| Culloden-class third-rate ship of the line | [Q5193054](https://www.wikidata.org/wiki/Q5193054) | 7 |
-| Majestic-class pre-dreadnought battleship | [Q677268](https://www.wikidata.org/wiki/Q677268) | 7 |
-| Dublin-class third-rate ship of the line | [Q4253059](https://www.wikidata.org/wiki/Q4253059) | 7 |
-| Edgar-class protected cruiser | [Q1283740](https://www.wikidata.org/wiki/Q1283740) | 7 |
-| D-class submarine | [Q2257275](https://www.wikidata.org/wiki/Q2257275) | 7 |
-| Orlando-class armored cruiser | [Q2504523](https://www.wikidata.org/wiki/Q2504523) | 7 |
 | Daring-class destroyer | [Q2031756](https://www.wikidata.org/wiki/Q2031756) | 7 |
 | Porpoise-class attack submarine | [Q2366375](https://www.wikidata.org/wiki/Q2366375) | 7 |
 | Diadem-class protected cruiser | [Q993960](https://www.wikidata.org/wiki/Q993960) | 7 |
@@ -866,6 +857,15 @@ The user has ruled these out because they predate the uboat.net WWII coverage.
 | Rosario-class screw sloop ([Q7367372](https://www.wikidata.org/wiki/Q7367372)) | 7 | Ruled out by the user as too early. Note: some item names match CSV ships in other classes (Shearwater in Kingfisher; Columbine in Flower; Royalist in Bellona; Rapid in R destroyer; Rosario in Algerine). None of the items is linked. The overlap was not resolved before ruling out. |
 | Trafalgar-class attack submarine ([Q628759](https://www.wikidata.org/wiki/Q628759)) | 7 | Ruled out by the user as too late. Note: all seven item names match WWII ships already in the CSV: Tireless, Talent, Torbay, Turbulent, Trenchant and Triumph (T submarine class), and Trafalgar (Battle class). The Wikidata items carry postwar S-pennants (S87 to S107), which differ from the uboat.net pennants. None of the items is linked. |
 | County-class guided missile destroyer ([Q1137269](https://www.wikidata.org/wiki/Q1137269)) | 7 | Ruled out by the user as too late. Note: three item names match CSV ships in other classes (Hampshire in ASW trawler; Kent and London in their own classes). None of the items is linked. The overlap was not resolved before ruling out. |
+| Eclipse-class screw sloop ([Q5332973](https://www.wikidata.org/wiki/Q5332973)) | 7 | Ruled out by the user. Note: some item names match CSV ships in other classes (Sirius and Dido in Dido; Spartan in Bellona; Tenedos in Admiralty S). None of the items is linked. |
+| Courageux-class third-rate ship of the line ([Q4252740](https://www.wikidata.org/wiki/Q4252740)) | 7 | Ruled out by the user. Note: one item name (Minotaur) matches a CSV ship in the Minotaur class. None of the items is linked. |
+| Diligence-class brig-sloop ([Q15942194](https://www.wikidata.org/wiki/Q15942194)) | 7 | Ruled out by the user. Note: some item names match CSV ships in other classes (Diligence in Assistance; Hound in Algerine; Seagull in Halcyon). None of the items is linked. |
+| Culloden-class third-rate ship of the line ([Q5193054](https://www.wikidata.org/wiki/Q5193054)) | 7 | Ruled out by the user. Note: some item names match CSV ships in other classes (Theseus and Venerable in Colossus; Victorious in Illustrious). None of the items is linked. |
+| Majestic-class pre-dreadnought battleship ([Q677268](https://www.wikidata.org/wiki/Q677268)) | 7 | Ruled out by the user. Note: some item names match CSV ships in other classes (Victorious and Illustrious in Illustrious; Jupiter in J). None of the items is linked. |
+| Dublin-class third-rate ship of the line ([Q4253059](https://www.wikidata.org/wiki/Q4253059)) | 7 | Ruled out by the user. Note: one item name (Warspite) matches a CSV ship in the Queen Elizabeth class. None of the items is linked. |
+| Edgar-class protected cruiser ([Q1283740](https://www.wikidata.org/wiki/Q1283740)) | 7 | Ruled out by the user. Note: some item names match CSV ships in other classes (Grafton in G; Theseus in Colossus). The St George item carries a pennant value (T08111901) that does not look like a pennant; it was not checked. None of the items is linked. |
+| D-class submarine ([Q2257275](https://www.wikidata.org/wiki/Q2257275)) | 7 | Ruled out by the user. No item name matches a CSV ship, and none of the items is linked. |
+| Orlando-class armored cruiser ([Q2504523](https://www.wikidata.org/wiki/Q2504523)) | 7 | Ruled out by the user. Note: some item names match CSV ships in other classes (Aurora and Galatea in Arethusa; Narcissus in Flower; Undaunted in U destroyer). None of the items is linked. |
 
 ## Possible matches (name only, type differs)
 
