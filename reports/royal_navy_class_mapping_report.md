@@ -3,11 +3,11 @@
 Wikipedia ship classes here are the Wikidata vessel-class items (property P289) on the Royal Navy ship items in the uploaded file, labelled from the uploaded class labels file. A class counts as known only where a user-confirmed Wikidata pair shows which uboat.net class it corresponds to. Everything else is unknown.
 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
-- Known (mapped to one uboat.net class): 63
+- Known (mapped to one uboat.net class): 64
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 540
+- Unknown: 539
 - uboat.net classes in the sourced CSV: 155
-- uboat.net classes with a known Wikidata counterpart: 67
+- uboat.net classes with a known Wikidata counterpart: 69
 
 ## Known Wikidata class to uboat.net class
 
@@ -60,6 +60,7 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | Military-class trawler | [Q11713782](https://www.wikidata.org/wiki/Q11713782) | Military | 1 |
 | Minotaur-class light cruiser | [Q2592369](https://www.wikidata.org/wiki/Q2592369) | Minotaur | 3 |
 | O and P-class destroyer | [Q2633354](https://www.wikidata.org/wiki/Q2633354) | P | 12 |
+| Q and R-class destroyer | [Q794661](https://www.wikidata.org/wiki/Q794661) | Q (destroyer), R (destroyer) | 12 |
 | Queen Elizabeth-class battleship | [Q1511199](https://www.wikidata.org/wiki/Q1511199) | Queen Elizabeth | 4 |
 | Renown-class battlecruiser | [Q1536906](https://www.wikidata.org/wiki/Q1536906) | Renown | 1 |
 | River-class frigate | [Q2500278](https://www.wikidata.org/wiki/Q2500278) | River | 60 |
@@ -88,7 +89,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | Wikidata class | Item | Items in upload |
 |---|---|---|
 | Tribal-class destroyer | [Q953894](https://www.wikidata.org/wiki/Q953894) | 12 |
-| Q and R-class destroyer | [Q794661](https://www.wikidata.org/wiki/Q794661) | 12 |
 | A-class submarine | [Q2481447](https://www.wikidata.org/wiki/Q2481447) | 12 |
 | Blackwood-class  anti-submarine frigate | [Q3486758](https://www.wikidata.org/wiki/Q3486758) | 12 |
 | Cuckoo-class schooner | [Q5192372](https://www.wikidata.org/wiki/Q5192372) | 12 |
