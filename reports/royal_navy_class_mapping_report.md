@@ -5,7 +5,7 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
 - Known (mapped to one uboat.net class): 59
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 563
+- Unknown: 562
 - uboat.net classes in the sourced CSV: 155
 - uboat.net classes with a known Wikidata counterpart: 61
 
@@ -83,7 +83,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 
 | Wikidata class | Item | Items in upload |
 |---|---|---|
-| Acasta-class destroyer | [Q338135](https://www.wikidata.org/wiki/Q338135) | 17 |
 | K-class submarine | [Q2296558](https://www.wikidata.org/wiki/Q2296558) | 15 |
 | Beagle-class destroyer | [Q812904](https://www.wikidata.org/wiki/Q812904) | 15 |
 | Amphion-class submarine | [Q1462910](https://www.wikidata.org/wiki/Q1462910) | 15 |
