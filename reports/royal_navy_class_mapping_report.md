@@ -852,53 +852,30 @@ Each uboat.net class in the sourced CSV, with its number of ships. Marked as hav
 
 A class is likely when the uboat.net class name equals the Wikidata class name, and the uboat.net type (from its class page) agrees with the type word in the Wikidata label. Nothing here is linked or confirmed. Each sample pair is one unlinked Wikidata item with the same name as an unlinked uboat.net ship in the matching class. Please confirm one sample per class before any class is used for matching.
 
-Likely pairs: 56. With a sample ship: 27. Without: 29.
+Likely pairs: 29. With a sample ship: 0. Without: 29.
+
+Rows whose sample pair the user has confirmed or rejected have been removed from this list. The 29 rows left have no sample ship yet.
 
 | Wikidata class | Items | uboat.net class | uboat.net type | Sample Wikidata item | Sample uboat.net ship | Pennant |
 |---|---|---|---|---|---|---|
 | Admiralty M-class destroyer ([Q359276](https://www.wikidata.org/wiki/Q359276)) | 82 | M | Destroyer | none found | none found | |
-| Captain-class frigate ([Q3793595](https://www.wikidata.org/wiki/Q3793595)) | 69 | Captain | Frigate | [HMS Hoste](https://www.wikidata.org/wiki/Q11713154) | [Hoste](https://uboat.net/allies/warships/ship/5673.html) | K 566 |
-| T-class submarine ([Q2299009](https://www.wikidata.org/wiki/Q2299009)) | 49 | T | Submarine | [HMS Trusty](https://www.wikidata.org/wiki/Q1261379) | [Trusty](https://uboat.net/allies/warships/ship/3504.html) | N 45 |
-| Town-class destroyer ([Q2976015](https://www.wikidata.org/wiki/Q2976015)) | 37 | Town | Destroyer | [HMS Campbeltown](https://www.wikidata.org/wiki/Q1859617) | [Campbeltown](https://uboat.net/allies/warships/ship/4291.html) | I 42 |
-| Black Swan-class sloop ([Q879981](https://www.wikidata.org/wiki/Q879981)) | 27 | Black Swan | Sloop | [HMS Erne](https://www.wikidata.org/wiki/Q5632317) | [Erne](https://uboat.net/allies/warships/ship/3913.html) | U 03 |
 | Bay-class frigate ([Q3496296](https://www.wikidata.org/wiki/Q3496296)) | 25 | Bay | Frigate | none found | none found | |
-| Battle-class destroyer ([Q2519420](https://www.wikidata.org/wiki/Q2519420)) | 24 | Battle | Destroyer | [HMS Vigo](https://www.wikidata.org/wiki/Q279291) | [Vigo](https://uboat.net/allies/warships/ship/4586.html) | R 31 |
 | B-class destroyer ([Q2975762](https://www.wikidata.org/wiki/Q2975762)) | 21 | B | Destroyer | none found | none found | |
-| Colony-class frigate ([Q3793581](https://www.wikidata.org/wiki/Q3793581)) | 17 | Colony | Frigate | [HMS Antigua](https://www.wikidata.org/wiki/Q11712923) | [Antigua](https://uboat.net/allies/warships/ship/275.html) | K 501 |
-| Colossus-class light aircraft carrier ([Q1111863](https://www.wikidata.org/wiki/Q1111863)) | 13 | Colossus | Aircraft carrier | [HMS Venerable](https://www.wikidata.org/wiki/Q13415967) | [Venerable](https://uboat.net/allies/warships/ship/3244.html) | 04 |
-| Tribal-class destroyer ([Q953894](https://www.wikidata.org/wiki/Q953894)) | 12 | Tribal | Destroyer | [HMS Maori](https://www.wikidata.org/wiki/Q20916103) | [Maori](https://uboat.net/allies/warships/ship/4425.html) | F 24 |
 | A-class submarine ([Q2481447](https://www.wikidata.org/wiki/Q2481447)) | 12 | A | Submarine | none found | none found | |
-| Dido-class light cruiser ([Q1210639](https://www.wikidata.org/wiki/Q1210639)) | 10 | Dido | Light cruiser | [HMS Phoebe](https://www.wikidata.org/wiki/Q1112470) | [Phoebe](https://uboat.net/allies/warships/ship/4013.html) | 43 |
-| Attacker-class escort carrier ([Q2975763](https://www.wikidata.org/wiki/Q2975763)) | 10 | Attacker | Escort carrier | [HMS Stalker](https://www.wikidata.org/wiki/Q74751) | [Stalker](https://uboat.net/allies/warships/ship/3266.html) | D 91 |
-| Arethusa-class light cruiser ([Q1564323](https://www.wikidata.org/wiki/Q1564323)) | 7 | Arethusa | Light cruiser | [HMS Galatea](https://www.wikidata.org/wiki/Q4346356) | [Galatea](https://uboat.net/allies/warships/ship/4006.html) | 71 |
-| Porpoise-class attack submarine ([Q2366375](https://www.wikidata.org/wiki/Q2366375)) | 7 | Porpoise | Submarine | [HMS Porpoise](https://www.wikidata.org/wiki/Q5392840) | [Porpoise](https://uboat.net/allies/warships/ship/3412.html) | N 14 |
-| F-class destroyer ([Q19833896](https://www.wikidata.org/wiki/Q19833896)) | 6 | F | Destroyer | [HMS Fortune](https://www.wikidata.org/wiki/Q1564715) | [Fortune](https://uboat.net/allies/warships/ship/4227.html) | H 70 |
 | S-class submarine ([Q1530956](https://www.wikidata.org/wiki/Q1530956)) | 6 | S | Submarine | none found | none found | |
-| Royal Sovereign-class pre-dreadnought battleship ([Q1117781](https://www.wikidata.org/wiki/Q1117781)) | 6 | Royal Sovereign | Battleship | [HMS Royal Oak](https://www.wikidata.org/wiki/Q3782132) | [Royal Oak](https://uboat.net/allies/warships/ship/4063.html) | 08 |
 | Leander-class light cruiser ([Q733506](https://www.wikidata.org/wiki/Q733506)) | 5 | Leander | Light cruiser | none found | none found | |
-| I-class destroyer ([Q1652860](https://www.wikidata.org/wiki/Q1652860)) | 5 | I | Destroyer | [HMS Ithuriel](https://www.wikidata.org/wiki/Q1952405) | [Ithuriel](https://uboat.net/allies/warships/ship/4421.html) | H 05 |
 | M-class destroyer ([Q11880097](https://www.wikidata.org/wiki/Q11880097)) | 5 | M | Destroyer | none found | none found | |
 | Isles-class naval trawler ([Q111986484](https://www.wikidata.org/wiki/Q111986484)) | 5 | Isles | MS Trawler | none found | none found | |
-| L-class destroyer ([Q11230681](https://www.wikidata.org/wiki/Q11230681)) | 4 | L | Destroyer | [HMS Lance](https://www.wikidata.org/wiki/Q1126608) | [Lance](https://uboat.net/allies/warships/ship/4463.html) | G 87 |
-| Tribal-class destroyer ([Q1577502](https://www.wikidata.org/wiki/Q1577502)) | 4 | Tribal | Destroyer | [HMS Nubian](https://www.wikidata.org/wiki/Q1126666) | [Nubian](https://uboat.net/allies/warships/ship/4427.html) | F 36 |
-| Illustrious-class aircraft carrier ([Q685555](https://www.wikidata.org/wiki/Q685555)) | 4 | Illustrious | Aircraft Carrier | [HMS Illustrious](https://www.wikidata.org/wiki/Q1140782) | [Illustrious](https://uboat.net/allies/warships/ship/3258.html) | 87 |
-| Queen Elizabeth-class battleship ([Q1511199](https://www.wikidata.org/wiki/Q1511199)) | 4 | Queen Elizabeth | Battleship | [HMS Warspite](https://www.wikidata.org/wiki/Q1318636) | [Warspite](https://uboat.net/allies/warships/ship/4057.html) | 03 |
-| Bittern-class ship-sloop ([Q131399884](https://www.wikidata.org/wiki/Q131399884)) | 4 | Bittern | Sloop | [HMS Bittern](https://www.wikidata.org/wiki/Q131399901) | [Bittern](https://uboat.net/allies/warships/ship/3908.html) | L 07 |
-| B-class destroyer ([Q795112](https://www.wikidata.org/wiki/Q795112)) | 4 | B | Destroyer | [HMS Boreas](https://www.wikidata.org/wiki/Q1471664) | [Boreas](https://uboat.net/allies/warships/ship/4355.html) | H 77 |
 | Bellona-class light cruiser ([Q4273043](https://www.wikidata.org/wiki/Q4273043)) | 4 | Bellona | Light cruiser | none found | none found | |
 | Kent-class heavy cruiser ([Q11301309](https://www.wikidata.org/wiki/Q11301309)) | 4 | Kent | Heavy cruiser | none found | none found | |
 | Beachy Head-class repair ship ([Q28403799](https://www.wikidata.org/wiki/Q28403799)) | 3 | Beachy Head | Repair Ship | none found | none found | |
 | Southampton-class light cruiser ([Q3493468](https://www.wikidata.org/wiki/Q3493468)) | 3 | Southampton | Light cruiser | none found | none found | |
 | N-class destroyer ([Q11237019](https://www.wikidata.org/wiki/Q11237019)) | 3 | N | Destroyer | none found | none found | |
-| River-class submarine ([Q1087053](https://www.wikidata.org/wiki/Q1087053)) | 3 | River (submarine) | Submarine | [HMS Thames](https://www.wikidata.org/wiki/Q5634616) | [Thames](https://uboat.net/allies/warships/ship/3409.html) | N 71 |
 | Minotaur-class light cruiser ([Q2592369](https://www.wikidata.org/wiki/Q2592369)) | 3 | Minotaur | Light cruiser | none found | none found | |
-| Leander-class protected cruiser ([Q3211561](https://www.wikidata.org/wiki/Q3211561)) | 3 | Leander | Light cruiser | [HMS Leander](https://www.wikidata.org/wiki/Q5633084) | [Leander](https://uboat.net/allies/warships/ship/7946.html) | 75 |
-| Bridgewater-class sloop-of-war ([Q4353787](https://www.wikidata.org/wiki/Q4353787)) | 2 | Bridgewater | Sloop | [HMS Bridgewater](https://www.wikidata.org/wiki/Q5631675) | [Bridgewater](https://uboat.net/allies/warships/ship/3878.html) | L 01 / U 01 |
 | V-class submarine ([Q2976020](https://www.wikidata.org/wiki/Q2976020)) | 2 | V | Submarine | none found | none found | |
 | Caledon-class light cruiser ([Q4273039](https://www.wikidata.org/wiki/Q4273039)) | 2 | Caledon | Light cruiser | none found | none found | |
 | Egret-class sloop-of-war ([Q891662](https://www.wikidata.org/wiki/Q891662)) | 2 | Egret | Sloop | none found | none found | |
 | Bittern-class sloop-of-war ([Q4919054](https://www.wikidata.org/wiki/Q4919054)) | 2 | Bittern | Sloop | none found | none found | |
-| Minotaur-class armored cruiser ([Q2983759](https://www.wikidata.org/wiki/Q2983759)) | 2 | Minotaur | Light cruiser | [HMS Minotaur](https://www.wikidata.org/wiki/Q2118602) | [Minotaur](https://uboat.net/allies/warships/ship/7950.html) | 53 |
 | Arethusa-class light cruiser ([Q498823](https://www.wikidata.org/wiki/Q498823)) | 2 | Arethusa | Light cruiser | none found | none found | |
 | Caldwell-class destroyer ([Q928631](https://www.wikidata.org/wiki/Q928631)) | 2 | Caldwell | Destroyer | none found | none found | |
 | Bangor-class minesweeper ([Q4855531](https://www.wikidata.org/wiki/Q4855531)) | 1 | Bangor | Minesweeper | none found | none found | |
@@ -907,8 +884,6 @@ Likely pairs: 56. With a sample ship: 27. Without: 29.
 | Renown-class battlecruiser ([Q1536906](https://www.wikidata.org/wiki/Q1536906)) | 1 | Renown | Battlecruiser | none found | none found | |
 | Dance-class naval trawler ([Q11702641](https://www.wikidata.org/wiki/Q11702641)) | 1 | Dance | ASW Trawler | none found | none found | |
 | Algerine-class minesweeper ([Q2975739](https://www.wikidata.org/wiki/Q2975739)) | 1 | Algerine | Minesweeper | none found | none found | |
-| London-class heavy cruiser ([Q4467919](https://www.wikidata.org/wiki/Q4467919)) | 1 | London | Heavy cruiser | [HMS London](https://www.wikidata.org/wiki/Q2553660) | [London](https://uboat.net/allies/warships/ship/1178.html) | 69 |
-| York-class heavy cruiser ([Q2990110](https://www.wikidata.org/wiki/Q2990110)) | 1 | York | Heavy cruiser | [HMS York](https://www.wikidata.org/wiki/Q2631516) | [York](https://uboat.net/allies/warships/ship/1187.html) | 90 |
 | Military-class trawler ([Q11713782](https://www.wikidata.org/wiki/Q11713782)) | 1 | Military | ASW Trawler | none found | none found | |
 | Ceres-class light cruiser ([Q12060431](https://www.wikidata.org/wiki/Q12060431)) | 1 | Ceres | Light cruiser | none found | none found | |
 | S-class submarine ([Q2975986](https://www.wikidata.org/wiki/Q2975986)) | 1 | S | Submarine | none found | none found | |
