@@ -56,9 +56,9 @@ uboat.net row: [3897](https://uboat.net/allies/warships/ship/3897.html), class G
 
 | Wikidata item | Wikidata name | Wikidata class | Match | Items sharing this uboat.net row |
 |---|---|---|---|---|
-| [Q1496831](https://www.wikidata.org/wiki/Q1496831) | HMS Deptford | Grimsby-class sloop-of-war | Name and class match | 1 |
-| [Q5632108](https://www.wikidata.org/wiki/Q5632108) | HMS Deptford | 1706 Establishment | Class conflicts | 1 |
-| [Q5632109](https://www.wikidata.org/wiki/Q5632109) | HMS Deptford | 1719 Establishment Group | Class conflicts | 1 |
+| [Q1496831](https://www.wikidata.org/wiki/Q1496831) | HMS Deptford | Grimsby-class sloop-of-war | Confirmed by user (spot check) | 0 |
+| [Q5632108](https://www.wikidata.org/wiki/Q5632108) | HMS Deptford | 1706 Establishment | Class conflicts | 0 |
+| [Q5632109](https://www.wikidata.org/wiki/Q5632109) | HMS Deptford | 1719 Establishment Group | Class conflicts | 0 |
 
 ## 4. HMS Trent (3 items)
 
