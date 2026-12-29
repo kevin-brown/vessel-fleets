@@ -127,3 +127,24 @@ Checked against the upload snapshot and, for Cadiz and Venetia, the Wikidata ite
 | Q16222774 Venetia | P729 19 Dec 1917 | Unsourced | Matches uboat.net 4247; candidate in `royal_navy_cadiz_venetia_candidates.txt` |
 | Q16222774 Venetia | P31 shipwreck (Q852190) | Unsourced | Probably wrong for this ship; uboat.net 4247 shows no wreck; decision needed |
 | Q5634896 Wakeful | P879 M01 and R00 | Being removed | Decision (R 59 only) |
+
+## English Wikipedia pages
+
+Only ships with statements that still have no QuickStatements line. Titles are the English Wikipedia sitelinks on each Wikidata item.
+
+| Ship | Wikidata item | English Wikipedia | Note |
+|---|---|---|---|
+| Fort York | [Q10335143](https://www.wikidata.org/wiki/Q10335143) | - | No English Wikipedia sitelink on Wikidata |
+| Thomas | [Q1185743](https://www.wikidata.org/wiki/Q1185743) | [USS Thomas (DD-182)](https://en.wikipedia.org/wiki/USS_Thomas_(DD-182)) | Sitelink is the US period (uboat.net 2220); the item also covers 5886 and 5874 |
+| Affleck | [Q5631224](https://www.wikidata.org/wiki/Q5631224) | [HMS Affleck](https://en.wikipedia.org/wiki/HMS_Affleck) | - |
+| Inglis | [Q5632881](https://www.wikidata.org/wiki/Q5632881) | [HMS Inglis](https://en.wikipedia.org/wiki/HMS_Inglis) | - |
+| Abel P. Upshur | [Q5977740](https://www.wikidata.org/wiki/Q5977740) | [USS Abel P. Upshur](https://en.wikipedia.org/wiki/USS_Abel_P._Upshur) | - |
+| Wakeful | [Q5634896](https://www.wikidata.org/wiki/Q5634896) | [HMS Wakeful (1943)](https://en.wikipedia.org/wiki/HMS_Wakeful_(1943)) | - |
+| Queenborough | [Q5630545](https://www.wikidata.org/wiki/Q5630545) | [HMAS Queenborough](https://en.wikipedia.org/wiki/HMAS_Queenborough) | - |
+| Thane | [Q5634618](https://www.wikidata.org/wiki/Q5634618) | [HMS Thane](https://en.wikipedia.org/wiki/HMS_Thane) | Item also covers USS Sunset (uboat.net 7971) |
+| Hedingham Castle | [Q5632749](https://www.wikidata.org/wiki/Q5632749) | [HMS Hedingham Castle (K529)](https://en.wikipedia.org/wiki/HMS_Hedingham_Castle_(K529)) | Item also covers HMCS Orangeville (uboat.net 86) |
+| Lotus | [Q5633197](https://www.wikidata.org/wiki/Q5633197) | [HMS Lotus (K130)](https://en.wikipedia.org/wiki/HMS_Lotus_(K130)) | - |
+| Wolsey | [Q11861066](https://www.wikidata.org/wiki/Q11861066) | [HMS Wolsey](https://en.wikipedia.org/wiki/HMS_Wolsey) | - |
+| Woolston | [Q5635013](https://www.wikidata.org/wiki/Q5635013) | [HMS Woolston](https://en.wikipedia.org/wiki/HMS_Woolston) | - |
+| Cadiz | [Q11659877](https://www.wikidata.org/wiki/Q11659877) | [HMS Cadiz (D79)](https://en.wikipedia.org/wiki/HMS_Cadiz_(D79)) | - |
+| Venetia | [Q16222774](https://www.wikidata.org/wiki/Q16222774) | [HMS Venetia](https://en.wikipedia.org/wiki/HMS_Venetia) | - |
