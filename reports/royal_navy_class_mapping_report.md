@@ -3,11 +3,11 @@
 Wikipedia ship classes here are the Wikidata vessel-class items (property P289) on the Royal Navy ship items in the uploaded file, labelled from the uploaded class labels file. A class counts as known only where a user-confirmed Wikidata pair shows which uboat.net class it corresponds to. Everything else is unknown.
 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
-- Known (mapped to one uboat.net class): 64
+- Known (mapped to one uboat.net class): 65
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 514
+- Unknown: 513
 - uboat.net classes in the sourced CSV: 155
-- uboat.net classes with a known Wikidata counterpart: 69
+- uboat.net classes with a known Wikidata counterpart: 71
 
 ## Known Wikidata class to uboat.net class
 
@@ -43,6 +43,7 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | Egret-class sloop-of-war | [Q891662](https://www.wikidata.org/wiki/Q891662) | Egret | 2 |
 | F-class destroyer | [Q19833896](https://www.wikidata.org/wiki/Q19833896) | F | 6 |
 | Flower-class corvette | [Q404394](https://www.wikidata.org/wiki/Q404394) | Flower (rev.) | 152 |
+| G and H-class destroyer | [Q581627](https://www.wikidata.org/wiki/Q581627) | G, H | 9 |
 | Gloucester-class light cruiser | [Q11300840](https://www.wikidata.org/wiki/Q11300840) | Gloucester | 1 |
 | Grimsby-class sloop-of-war | [Q1546914](https://www.wikidata.org/wiki/Q1546914) | Grimsby | 7 |
 | Hunt-class destroyer | [Q282411](https://www.wikidata.org/wiki/Q282411) | Hunt (Type I) | 58 |
@@ -88,7 +89,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 
 | Wikidata class | Item | Items in upload |
 |---|---|---|
-| G and H-class destroyer | [Q581627](https://www.wikidata.org/wiki/Q581627) | 9 |
 | Artois-class fifth-rate frigate | [Q11711076](https://www.wikidata.org/wiki/Q11711076) | 9 |
 | Conway-class post ship | [Q5166690](https://www.wikidata.org/wiki/Q5166690) | 9 |
 | Seringapatam-class fifth-rate frigate | [Q7454857](https://www.wikidata.org/wiki/Q7454857) | 9 |
