@@ -3,11 +3,11 @@
 Wikipedia ship classes here are the Wikidata vessel-class items (property P289) on the Royal Navy ship items in the uploaded file, labelled from the uploaded class labels file. A class counts as known only where a user-confirmed Wikidata pair shows which uboat.net class it corresponds to. Everything else is unknown.
 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
-- Known (mapped to one uboat.net class): 70
+- Known (mapped to one uboat.net class): 71
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 481
+- Unknown: 480
 - uboat.net classes in the sourced CSV: 155
-- uboat.net classes with a known Wikidata counterpart: 75
+- uboat.net classes with a known Wikidata counterpart: 76
 
 ## Known Wikidata class to uboat.net class
 
@@ -78,6 +78,7 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | Town-class destroyer | [Q2976015](https://www.wikidata.org/wiki/Q2976015) | Town | 37 |
 | Tribal-class destroyer | [Q1577502](https://www.wikidata.org/wiki/Q1577502) | Tribal | 4 |
 | U and V-class destroyer | [Q2267988](https://www.wikidata.org/wiki/Q2267988) | V (destroyer) | 2 |
+| U-class destroyer | [Q130582847](https://www.wikidata.org/wiki/Q130582847) | U (destroyer) | 8 |
 | U-class submarine | [Q2663305](https://www.wikidata.org/wiki/Q2663305) | U | 45 |
 | V and W-class destroyer | [Q2256923](https://www.wikidata.org/wiki/Q2256923) | Admiralty V & W | 47 |
 | V-class destroyer | [Q11253131](https://www.wikidata.org/wiki/Q11253131) | V (destroyer) | 9 |
@@ -94,7 +95,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 
 | Wikidata class | Item | Items in upload |
 |---|---|---|
-| U-class destroyer | [Q130582847](https://www.wikidata.org/wiki/Q130582847) | 8 |
 | Doterel-class screw sloop | [Q5299424](https://www.wikidata.org/wiki/Q5299424) | 8 |
 | Lord Clive-class monitor | [Q4252787](https://www.wikidata.org/wiki/Q4252787) | 8 |
 | Thames-class fifth-rate frigate | [Q107293076](https://www.wikidata.org/wiki/Q107293076) | 7 |
