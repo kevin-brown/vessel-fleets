@@ -925,6 +925,7 @@ Additional pair rejected by the user later:
 | [Q5631660](https://www.wikidata.org/wiki/Q5631660) (HMS Brave, F94) | [uboat.net 3752](https://uboat.net/allies/warships/ship/3752.html) (Brave, Algerine, J 305) | Rejected by the user as not the same ship. The Wikidata item is a Type 22 frigate (class Q922727). |
 | [Q5631855](https://www.wikidata.org/wiki/Q5631855) (HMS Cheerful, D49) | [uboat.net 3755](https://uboat.net/allies/warships/ship/3755.html) (Cheerful, Algerine, J 388) | Rejected by the user as not the same ship. |
 | [Q5631587](https://www.wikidata.org/wiki/Q5631587) | [uboat.net 3167](https://uboat.net/allies/warships/ship/3167.html) (Blackpool, Bangor, J 27) | Rejected by the user as not the same ship. |
+| [Q5634047](https://www.wikidata.org/wiki/Q5634047) | [uboat.net 3188](https://uboat.net/allies/warships/ship/3188.html) (Rhyl, Bangor, J 36) | Rejected by the user as not the same ship. |
 
 ## Match status of ships from uboat.net class pages
 
