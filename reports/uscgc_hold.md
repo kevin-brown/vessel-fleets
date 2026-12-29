@@ -10,6 +10,10 @@ HELD. Do not run `reports/held_uscgc_quickstatements.txt` until the cited source
 - NavSource has no pages for the batch cutters. Its index pages match some names only by coincidence. The one matching page is USRC Itasca (1892), a different ship from Q7866115 (USCGC Itasca, 1929).
 - The file was renamed from `next_uscgc_quickstatements.txt` to `held_uscgc_quickstatements.txt`.
 
+## Removed from the batch after the uscg.mil check
+
+- USCGC General Greene (Q11707990): removed from the batch. The uscg.mil history (uploaded copy) says the Navy assigned the cutter hull number WSC-140 in early 1942 and that she served with the Navy during the war, so the Navy statement is supported and can't simply be removed. The page doesn't give an end date for that period. It also gives the commissioning as 18 March 1927 in the text but 7 April 1927 in its specification block; Wikipedia has 7 April 1927. Decommissioning on 15 November 1968 matches.
+
 ## Sourcing
 
 - The additions cite the Wikipedia revision (P143 Q328 with P4656 revision URL), which is what the Navy statements also cite.
