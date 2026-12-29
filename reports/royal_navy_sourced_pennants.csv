@@ -3001,7 +3001,7 @@ Finisterre,Battle,,R 55,https://uboat.net/allies/warships/ship/4575.html,,,https
 Gabbard,Battle,,R 47,https://uboat.net/allies/warships/ship/4576.html,,,https://uboat.net/allies/warships/class/40.html,no,Q5632527,D47,conflict
 Gravelines,Battle,,R 24,https://uboat.net/allies/warships/ship/4577.html,,,https://uboat.net/allies/warships/class/40.html,no,Q5632620,D24,conflict
 Hogue,Battle,,R 74,https://uboat.net/allies/warships/ship/4578.html,,,https://uboat.net/allies/warships/class/40.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
-Lagos,Battle,,R 44,https://uboat.net/allies/warships/ship/4579.html,,,https://uboat.net/allies/warships/class/40.html,no,Q5633052,R44; D44,conflict
+Lagos,Battle,,R 44,https://uboat.net/allies/warships/ship/4579.html,,,https://uboat.net/allies/warships/class/40.html,no,Q5633052,R44; D44,agrees
 Saintes,Battle,,R 84,https://uboat.net/allies/warships/ship/4582.html,,,https://uboat.net/allies/warships/class/40.html,no,Q5478533,D84,conflict
 Sluys,Battle,,R 60,https://uboat.net/allies/warships/ship/4583.html,,,https://uboat.net/allies/warships/class/40.html,no,Q5634356,D60,conflict
 Solebay,Battle,,R 70,https://uboat.net/allies/warships/ship/4584.html,,,https://uboat.net/allies/warships/class/40.html,no,,,name_collision (ambiguous: 6 Wikidata items share this name)
@@ -3022,7 +3022,7 @@ Mohawk,Tribal,,F 31,https://uboat.net/allies/warships/ship/4426.html,16 Apr 1941
 Nubian,Tribal,,F 36,https://uboat.net/allies/warships/ship/4427.html,,,https://uboat.net/allies/warships/class/1.html,no,,,name_collision (ambiguous: 3 Wikidata items share this name)
 Punjabi,Tribal,,F 21,https://uboat.net/allies/warships/ship/4433.html,1 May 1942,,https://uboat.net/allies/warships/class/1.html,no,Q4346333,F21,agrees
 Sikh,Tribal,,F 82,https://uboat.net/allies/warships/ship/4434.html,14 Sep 1942,,https://uboat.net/allies/warships/class/1.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
-Somali,Tribal,,F 33,https://uboat.net/allies/warships/ship/4435.html,20 Sep 1942,,https://uboat.net/allies/warships/class/1.html,no,Q954470,F33; G33,conflict
+Somali,Tribal,,F 33,https://uboat.net/allies/warships/ship/4435.html,20 Sep 1942,,https://uboat.net/allies/warships/class/1.html,no,Q954470,F33; G33,agrees
 Tartar,Tribal,,F 43,https://uboat.net/allies/warships/ship/4229.html,,,https://uboat.net/allies/warships/class/1.html,no,,,name_collision (ambiguous: 9 Wikidata items share this name)
 Zulu,Tribal,,F 18,https://uboat.net/allies/warships/ship/4428.html,14 Sep 1942,,https://uboat.net/allies/warships/class/1.html,no,,,name_collision (ambiguous: 3 Wikidata items share this name)
 Campbell,Admiralty Leader,,D 60,https://uboat.net/allies/warships/ship/4282.html,,,https://uboat.net/allies/warships/class/197.html,no,Q11860941,D60,agrees
@@ -3032,14 +3032,14 @@ Malcolm,Admiralty Leader,,D 19,https://uboat.net/allies/warships/ship/4285.html,
 Montrose,Admiralty Leader,,D 01,https://uboat.net/allies/warships/ship/4286.html,,,https://uboat.net/allies/warships/class/197.html,no,,,name_collision (ambiguous: 3 Wikidata items share this name)
 Worcester,Admiralty Modified W,,D 96,https://uboat.net/allies/warships/ship/4254.html,,,https://uboat.net/allies/warships/class/393.html,no,,,name_collision (ambiguous: 5 Wikidata items share this name)
 Wren (i),Admiralty Modified W,,D 88,https://uboat.net/allies/warships/ship/4253.html,27 Jul 1940,,https://uboat.net/allies/warships/class/393.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
-Vansittart,Admiralty Modified W,Long range escort,D 64,https://uboat.net/allies/warships/ship/4272.html,,,https://uboat.net/allies/warships/class/393.html,no,Q5481395,D64; I64,conflict
-Venomous,Admiralty Modified W,Long range escort,D 75,https://uboat.net/allies/warships/ship/4273.html,,,https://uboat.net/allies/warships/class/393.html,no,Q11861054,D75; G98,conflict
+Vansittart,Admiralty Modified W,Long range escort,D 64,https://uboat.net/allies/warships/ship/4272.html,,,https://uboat.net/allies/warships/class/393.html,no,Q5481395,D64; I64,agrees
+Venomous,Admiralty Modified W,Long range escort,D 75,https://uboat.net/allies/warships/ship/4273.html,,,https://uboat.net/allies/warships/class/393.html,no,Q11861054,D75; G98,agrees
 Verity,Admiralty Modified W,Long range escort,D 63,https://uboat.net/allies/warships/ship/4274.html,,,https://uboat.net/allies/warships/class/393.html,no,Q5634826,D63,agrees
 Volunteer,Admiralty Modified W,Long range escort,D 71,https://uboat.net/allies/warships/ship/4275.html,,,https://uboat.net/allies/warships/class/393.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
 Wanderer,Admiralty Modified W,Long range escort,D 74,https://uboat.net/allies/warships/ship/4276.html,,,https://uboat.net/allies/warships/class/393.html,no,,,name_collision (ambiguous: 3 Wikidata items share this name)
 Whitehall,Admiralty Modified W,Long range escort,D 94,https://uboat.net/allies/warships/ship/4277.html,,,https://uboat.net/allies/warships/class/393.html,no,Q16222937,D94,agrees
 Veteran,Admiralty Modified W,Short range escort,D 72,https://uboat.net/allies/warships/ship/5440.html,26 Sep 1942,,https://uboat.net/allies/warships/class/393.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
-Whitshed,Admiralty Modified W,Short range escort,D 77,https://uboat.net/allies/warships/ship/4698.html,,,https://uboat.net/allies/warships/class/393.html,no,Q5634967,D67; D77; I77,conflict
+Whitshed,Admiralty Modified W,Short range escort,D 77,https://uboat.net/allies/warships/ship/4698.html,,,https://uboat.net/allies/warships/class/393.html,no,Q5634967,D67; D77; I77,agrees
 Wild Swan,Admiralty Modified W,Short range escort,D 62,https://uboat.net/allies/warships/ship/4699.html,17 Jun 1942,,https://uboat.net/allies/warships/class/393.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
 Wishart,Admiralty Modified W,Short range escort,D 67,https://uboat.net/allies/warships/ship/5452.html,,,https://uboat.net/allies/warships/class/393.html,no,Q15080911,D67,agrees
 Witch,Admiralty Modified W,Short range escort,D 89,https://uboat.net/allies/warships/ship/5453.html,,,https://uboat.net/allies/warships/class/393.html,no,Q16222738,D89,agrees
@@ -3050,12 +3050,12 @@ Venetia,Admiralty V & W,,D 53,https://uboat.net/allies/warships/ship/4247.html,1
 Wakeful (i),Admiralty V & W,,H 88,https://uboat.net/allies/warships/ship/4249.html,29 May 1940,,https://uboat.net/allies/warships/class/23.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
 Wessex (i),Admiralty V & W,,D 43,https://uboat.net/allies/warships/ship/4251.html,24 May 1940,,https://uboat.net/allies/warships/class/23.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
 Whirlwind (i),Admiralty V & W,,D 30,https://uboat.net/allies/warships/ship/4252.html,5 Jul 1940,,https://uboat.net/allies/warships/class/23.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
-Valentine (i),Admiralty V & W,Fast escort,L 69,https://uboat.net/allies/warships/ship/4255.html,15 May 1940,,https://uboat.net/allies/warships/class/23.html,no,Q4957903,D54; L69,conflict
+Valentine (i),Admiralty V & W,Fast escort,L 69,https://uboat.net/allies/warships/ship/4255.html,15 May 1940,,https://uboat.net/allies/warships/class/23.html,no,Q4957903,D54; L69,agrees
 Valorous,Admiralty V & W,Fast escort,L 00,https://uboat.net/allies/warships/ship/4256.html,,,https://uboat.net/allies/warships/class/23.html,no,,,name_collision (ambiguous: 4 Wikidata items share this name)
-Vanity,Admiralty V & W,Fast escort,L 38,https://uboat.net/allies/warships/ship/4257.html,,,https://uboat.net/allies/warships/class/23.html,no,Q11861052,L38; D28,conflict
-Vega,Admiralty V & W,Fast escort,L 41,https://uboat.net/allies/warships/ship/4258.html,,,https://uboat.net/allies/warships/class/23.html,no,Q5412056,L41; W1,conflict
+Vanity,Admiralty V & W,Fast escort,L 38,https://uboat.net/allies/warships/ship/4257.html,,,https://uboat.net/allies/warships/class/23.html,no,Q11861052,L38; D28,agrees
+Vega,Admiralty V & W,Fast escort,L 41,https://uboat.net/allies/warships/ship/4258.html,,,https://uboat.net/allies/warships/class/23.html,no,Q5412056,L41; W1,agrees
 Verdun,Admiralty V & W,Fast escort,L 93,https://uboat.net/allies/warships/ship/4259.html,,,https://uboat.net/allies/warships/class/23.html,no,Q5634823,L93,agrees
-Viceroy,Admiralty V & W,Fast escort,L 21,https://uboat.net/allies/warships/ship/5443.html,,,https://uboat.net/allies/warships/class/23.html,no,Q16222896,D91; L21,conflict
+Viceroy,Admiralty V & W,Fast escort,L 21,https://uboat.net/allies/warships/ship/5443.html,,,https://uboat.net/allies/warships/class/23.html,no,Q16222896,D91; L21,agrees
 Vimiera,Admiralty V & W,Fast escort,L 29,https://uboat.net/allies/warships/ship/5439.html,9 Jan 1942,,https://uboat.net/allies/warships/class/23.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
 Vivien,Admiralty V & W,Fast escort,L 33,https://uboat.net/allies/warships/ship/5442.html,,,https://uboat.net/allies/warships/class/23.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
 Westminster,Admiralty V & W,Fast escort,L 40,https://uboat.net/allies/warships/ship/5444.html,,,https://uboat.net/allies/warships/class/23.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
@@ -3064,19 +3064,19 @@ Winchester,Admiralty V & W,Fast escort,L 55,https://uboat.net/allies/warships/sh
 Wolfhound,Admiralty V & W,Fast escort,I 56,https://uboat.net/allies/warships/ship/5446.html,,,https://uboat.net/allies/warships/class/23.html,no,Q5635005,L56,conflict
 Wolsey,Admiralty V & W,Fast escort,L 02,https://uboat.net/allies/warships/ship/5447.html,,,https://uboat.net/allies/warships/class/23.html,no,Q11861066,D46; D98,conflict
 Woolston,Admiralty V & W,Fast escort,L 49,https://uboat.net/allies/warships/ship/5448.html,,,https://uboat.net/allies/warships/class/23.html,no,Q5635013,W2,conflict
-Wryneck (i),Admiralty V & W,Fast escort,L 04,https://uboat.net/allies/warships/ship/5437.html,27 Apr 1941,,https://uboat.net/allies/warships/class/23.html,no,Q5635026,D21; L04,conflict
+Wryneck (i),Admiralty V & W,Fast escort,L 04,https://uboat.net/allies/warships/ship/5437.html,27 Apr 1941,,https://uboat.net/allies/warships/class/23.html,no,Q5635026,D21; L04,agrees
 Vanessa,Admiralty V & W,Long range escort,D 29,https://uboat.net/allies/warships/ship/5455.html,,,https://uboat.net/allies/warships/class/23.html,no,Q11861051,D29,agrees
 Vanoc,Admiralty V & W,Long range escort,H 33,https://uboat.net/allies/warships/ship/5456.html,,,https://uboat.net/allies/warships/class/23.html,no,Q655995,H33,agrees
 Vanquisher,Admiralty V & W,Long range escort,D 54,https://uboat.net/allies/warships/ship/5457.html,,,https://uboat.net/allies/warships/class/23.html,no,Q16222755,D54,agrees
 Velox,Admiralty V & W,Long range escort,D 34,https://uboat.net/allies/warships/ship/4260.html,,,https://uboat.net/allies/warships/class/23.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
-Versatile,Admiralty V & W,Long range escort,D 32,https://uboat.net/allies/warships/ship/4262.html,,,https://uboat.net/allies/warships/class/23.html,no,Q16222786,D32; I32,conflict
+Versatile,Admiralty V & W,Long range escort,D 32,https://uboat.net/allies/warships/ship/4262.html,,,https://uboat.net/allies/warships/class/23.html,no,Q16222786,D32; I32,agrees
 Vesper,Admiralty V & W,Long range escort,D 55,https://uboat.net/allies/warships/ship/4261.html,,,https://uboat.net/allies/warships/class/23.html,no,Q11713952,D55,agrees
 Vidette,Admiralty V & W,Long range escort,D 48,https://uboat.net/allies/warships/ship/4263.html,,,https://uboat.net/allies/warships/class/23.html,no,Q5634855,D48,agrees
 Vimy,Admiralty V & W,Long range escort,D 33,https://uboat.net/allies/warships/ship/5454.html,,,https://uboat.net/allies/warships/class/23.html,no,,,not_on_wikidata
-Viscount,Admiralty V & W,Long range escort,D 92,https://uboat.net/allies/warships/ship/4265.html,,,https://uboat.net/allies/warships/class/23.html,no,Q14514926,D92; I92; L05,conflict
-Walker,Admiralty V & W,Long range escort,D 27,https://uboat.net/allies/warships/ship/4266.html,,,https://uboat.net/allies/warships/class/23.html,no,Q1565686,D27; H88,conflict
+Viscount,Admiralty V & W,Long range escort,D 92,https://uboat.net/allies/warships/ship/4265.html,,,https://uboat.net/allies/warships/class/23.html,no,Q14514926,D92; I92; L05,agrees
+Walker,Admiralty V & W,Long range escort,D 27,https://uboat.net/allies/warships/ship/4266.html,,,https://uboat.net/allies/warships/class/23.html,no,Q1565686,D27; H88,agrees
 Warwick,Admiralty V & W,Long range escort,D 25,https://uboat.net/allies/warships/ship/4267.html,20 Feb 1944,,https://uboat.net/allies/warships/class/23.html,no,,,name_collision (ambiguous: 3 Wikidata items share this name)
-Watchman,Admiralty V & W,Long range escort,D 26,https://uboat.net/allies/warships/ship/4268.html,,,https://uboat.net/allies/warships/class/23.html,no,Q16222875,A31; D26,conflict
+Watchman,Admiralty V & W,Long range escort,D 26,https://uboat.net/allies/warships/ship/4268.html,,,https://uboat.net/allies/warships/class/23.html,no,Q16222875,A31; D26,agrees
 Westcott,Admiralty V & W,Long range escort,D 47 / I 47,https://uboat.net/allies/warships/ship/4269.html,,,https://uboat.net/allies/warships/class/23.html,no,Q5634932,D47,conflict
 Winchelsea,Admiralty V & W,Long range escort,D 46,https://uboat.net/allies/warships/ship/4270.html,,,https://uboat.net/allies/warships/class/23.html,no,,,name_collision (ambiguous: 4 Wikidata items share this name)
 Wrestler,Admiralty V & W,Long range escort,D 35,https://uboat.net/allies/warships/ship/4271.html,,,https://uboat.net/allies/warships/class/23.html,no,Q5635024,D35,agrees
@@ -3128,9 +3128,9 @@ St Albans,Town,,I 15,https://uboat.net/allies/warships/ship/5886.html,,to Soviet
 St Marys,Town,,I 12,https://uboat.net/allies/warships/ship/4317.html,,,https://uboat.net/allies/warships/class/24.html,no,Q18763004,,new_pennant_unverified_item (no class check: class not on Wikidata)
 Stanley,Town,,I 73,https://uboat.net/allies/warships/ship/4336.html,19 Dec 1941,,https://uboat.net/allies/warships/class/24.html,no,,,not_on_wikidata
 Wells,Town,,I 95,https://uboat.net/allies/warships/ship/4302.html,,,https://uboat.net/allies/warships/class/24.html,no,,,not_on_wikidata
-Bigbury Bay,Bay,,K 606,https://uboat.net/allies/warships/ship/263.html,,,https://uboat.net/allies/warships/class/7.html,no,Q5631571,K606; F 337,conflict
-Burghead Bay,Bay,,K 622,https://uboat.net/allies/warships/ship/270.html,,,https://uboat.net/allies/warships/class/7.html,no,Q5631714,F622; K622; F 336,conflict
-Cardigan Bay,Bay,,K 630,https://uboat.net/allies/warships/ship/266.html,,,https://uboat.net/allies/warships/class/7.html,no,Q5631784,F630; K630,conflict
+Bigbury Bay,Bay,,K 606,https://uboat.net/allies/warships/ship/263.html,,,https://uboat.net/allies/warships/class/7.html,no,Q5631571,K606; F 337,agrees
+Burghead Bay,Bay,,K 622,https://uboat.net/allies/warships/ship/270.html,,,https://uboat.net/allies/warships/class/7.html,no,Q5631714,F622; K622; F 336,agrees
+Cardigan Bay,Bay,,K 630,https://uboat.net/allies/warships/ship/266.html,,,https://uboat.net/allies/warships/class/7.html,no,Q5631784,F630; K630,agrees
 Carnarvon Bay,Bay,,K 636,https://uboat.net/allies/warships/ship/271.html,,,https://uboat.net/allies/warships/class/7.html,no,Q5631788,K630,conflict
 Cawsand Bay,Bay,,K 644,https://uboat.net/allies/warships/ship/269.html,,,https://uboat.net/allies/warships/class/7.html,no,Q5631809,K644,agrees
 Dundrum Bay,Bay,,K 647,https://uboat.net/allies/warships/ship/7876.html,,,https://uboat.net/allies/warships/class/7.html,yes,,,not_on_wikidata
@@ -3140,14 +3140,14 @@ Herne Bay,Bay,,K 611,https://uboat.net/allies/warships/ship/7877.html,,,https://
 Hollesley Bay,Bay,,K 614,https://uboat.net/allies/warships/ship/7874.html,,,https://uboat.net/allies/warships/class/7.html,yes,,,not_on_wikidata
 Largo Bay,Bay,,K 423,https://uboat.net/allies/warships/ship/258.html,,,https://uboat.net/allies/warships/class/7.html,no,Q5633062,K423,agrees
 Luce Bay,Bay,,K 427,https://uboat.net/allies/warships/ship/7878.html,,,https://uboat.net/allies/warships/class/7.html,yes,,,not_on_wikidata
-Morecambe Bay,Bay,,K 624,https://uboat.net/allies/warships/ship/261.html,,,https://uboat.net/allies/warships/class/7.html,no,Q5633437,F 749; K624,conflict
-Mounts Bay,Bay,,K 627,https://uboat.net/allies/warships/ship/6242.html,,,https://uboat.net/allies/warships/class/7.html,no,Q5633448,F 478; K627,conflict
+Morecambe Bay,Bay,,K 624,https://uboat.net/allies/warships/ship/261.html,,,https://uboat.net/allies/warships/class/7.html,no,Q5633437,F 749; K624,agrees
+Mounts Bay,Bay,,K 627,https://uboat.net/allies/warships/ship/6242.html,,,https://uboat.net/allies/warships/class/7.html,no,Q5633448,F 478; K627,agrees
 Padstow Bay,Bay,,K 608,https://uboat.net/allies/warships/ship/6241.html,,,https://uboat.net/allies/warships/class/7.html,no,Q5633670,K608,agrees
 Pegwell Bay,Bay,,K 638,https://uboat.net/allies/warships/ship/7879.html,,,https://uboat.net/allies/warships/class/7.html,yes,,,not_on_wikidata
-Porlock Bay,Bay,,K 650,https://uboat.net/allies/warships/ship/6243.html,,,https://uboat.net/allies/warships/class/7.html,no,Q4357877,F650; K650,conflict
+Porlock Bay,Bay,,K 650,https://uboat.net/allies/warships/ship/6243.html,,,https://uboat.net/allies/warships/class/7.html,no,Q4357877,F650; K650,agrees
 St. Austell Bay,Bay,,K 634,https://uboat.net/allies/warships/ship/264.html,,,https://uboat.net/allies/warships/class/7.html,no,Q5634431,K634,agrees
 St. Brides Bay,Bay,,K 600,https://uboat.net/allies/warships/ship/267.html,,,https://uboat.net/allies/warships/class/7.html,no,Q5634432,K600,agrees
-Start Bay,Bay,,K 604,https://uboat.net/allies/warships/ship/268.html,,,https://uboat.net/allies/warships/class/7.html,no,Q5634469,F604; K604,conflict
+Start Bay,Bay,,K 604,https://uboat.net/allies/warships/ship/268.html,,,https://uboat.net/allies/warships/class/7.html,no,Q5634469,F604; K604,agrees
 Thurso Bay,Bay,,K 640,https://uboat.net/allies/warships/ship/7880.html,,,https://uboat.net/allies/warships/class/7.html,yes,,,not_on_wikidata
 Tremadoc Bay,Bay,,K 605,https://uboat.net/allies/warships/ship/272.html,,,https://uboat.net/allies/warships/class/7.html,no,Q5634676,K605,agrees
 Veryan Bay,Bay,,K 651,https://uboat.net/allies/warships/ship/262.html,,,https://uboat.net/allies/warships/class/7.html,no,Q5634832,K651,agrees
@@ -3155,7 +3155,7 @@ Whitesand Bay,Bay,,K 633,https://uboat.net/allies/warships/ship/265.html,,,https
 Widemouth Bay,Bay,,K 615,https://uboat.net/allies/warships/ship/259.html,,,https://uboat.net/allies/warships/class/7.html,no,Q11680090,K615,agrees
 Wigtown Bay,Bay,,K 616,https://uboat.net/allies/warships/ship/273.html,,,https://uboat.net/allies/warships/class/7.html,no,Q5634968,K616,agrees
 Loch Achanalt,Loch,,K 424,https://uboat.net/allies/warships/ship/13365.html,,,https://uboat.net/allies/warships/class/6.html,no,,,not_on_wikidata
-Loch Achray,Loch,,K 426,https://uboat.net/allies/warships/ship/244.html,,,https://uboat.net/allies/warships/class/6.html,no,Q5633156,K426; F426,conflict
+Loch Achray,Loch,,K 426,https://uboat.net/allies/warships/ship/244.html,,,https://uboat.net/allies/warships/class/6.html,no,Q5633156,K426; F426,agrees
 Loch Affric,Loch,,K 601,https://uboat.net/allies/warships/ship/7822.html,,,https://uboat.net/allies/warships/class/6.html,yes,,,not_on_wikidata
 Loch Alvie,Loch,,K 428,https://uboat.net/allies/warships/ship/13368.html,,,https://uboat.net/allies/warships/class/6.html,no,Q5633159,K428,agrees
 Loch Arkaig,Loch,,K 603,https://uboat.net/allies/warships/ship/7818.html,,,https://uboat.net/allies/warships/class/6.html,no,Q5633160,K603,agrees
@@ -3177,7 +3177,7 @@ Loch Erisort,Loch,,K 613,https://uboat.net/allies/warships/ship/7825.html,,,http
 Loch Eye,Loch,,,https://uboat.net/allies/warships/ship/7855.html,,,https://uboat.net/allies/warships/class/6.html,yes,,,not_on_wikidata
 Loch Eynort,Loch,,,https://uboat.net/allies/warships/ship/7856.html,,,https://uboat.net/allies/warships/class/6.html,yes,,,not_on_wikidata
 Loch Fada,Loch,,K 390,https://uboat.net/allies/warships/ship/230.html,,,https://uboat.net/allies/warships/class/6.html,no,Q5633163,K390,agrees
-Loch Fyne,Loch,,K 429,https://uboat.net/allies/warships/ship/239.html,,,https://uboat.net/allies/warships/class/6.html,no,Q5633164,P421; F429; K429,conflict
+Loch Fyne,Loch,,K 429,https://uboat.net/allies/warships/ship/239.html,,,https://uboat.net/allies/warships/class/6.html,no,Q5633164,P421; F429; K429,agrees
 Loch Garve,Loch,,K 617,https://uboat.net/allies/warships/ship/7826.html,,,https://uboat.net/allies/warships/class/6.html,yes,,,not_on_wikidata
 Loch Glashan,Loch,,K 618,https://uboat.net/allies/warships/ship/13366.html,,,https://uboat.net/allies/warships/class/6.html,yes,,,not_on_wikidata
 Loch Glendhu,Loch,,K 619,https://uboat.net/allies/warships/ship/249.html,,,https://uboat.net/allies/warships/class/6.html,no,Q5633165,K619,agrees
@@ -3188,11 +3188,11 @@ Loch Harport,Loch,,,https://uboat.net/allies/warships/ship/13370.html,,,https://
 Loch Harray,Loch,,K 623,https://uboat.net/allies/warships/ship/7830.html,,,https://uboat.net/allies/warships/class/6.html,yes,,,not_on_wikidata
 Loch Hourne,Loch,,,https://uboat.net/allies/warships/ship/7858.html,,,https://uboat.net/allies/warships/class/6.html,yes,,,not_on_wikidata
 Loch Inchard,Loch,,,https://uboat.net/allies/warships/ship/7859.html,,,https://uboat.net/allies/warships/class/6.html,yes,,,not_on_wikidata
-Loch Insh,Loch,,K 433,https://uboat.net/allies/warships/ship/237.html,,,https://uboat.net/allies/warships/class/6.html,no,Q5633170,F 443; K433,conflict
+Loch Insh,Loch,,K 433,https://uboat.net/allies/warships/ship/237.html,,,https://uboat.net/allies/warships/class/6.html,no,Q5633170,F 443; K433,agrees
 Loch Katrine,Loch,,K 625,https://uboat.net/allies/warships/ship/245.html,,,https://uboat.net/allies/warships/class/6.html,no,Q5633166,K625,agrees
 Loch Ken,Loch,,K 626,https://uboat.net/allies/warships/ship/7831.html,,,https://uboat.net/allies/warships/class/6.html,yes,,,not_on_wikidata
 Loch Killin,Loch,,K 391,https://uboat.net/allies/warships/ship/229.html,,,https://uboat.net/allies/warships/class/6.html,no,Q5633167,K391,agrees
-Loch Killisport,Loch,,K 628,https://uboat.net/allies/warships/ship/243.html,,,https://uboat.net/allies/warships/class/6.html,no,Q5633168,F628; K628,conflict
+Loch Killisport,Loch,,K 628,https://uboat.net/allies/warships/ship/243.html,,,https://uboat.net/allies/warships/class/6.html,no,Q5633168,F628; K628,agrees
 Loch Kirbister,Loch,,K 629,https://uboat.net/allies/warships/ship/7839.html,,,https://uboat.net/allies/warships/class/6.html,yes,,,not_on_wikidata
 Loch Kirkaig,Loch,,,https://uboat.net/allies/warships/ship/7860.html,,,https://uboat.net/allies/warships/class/6.html,yes,,,not_on_wikidata
 Loch Kishorn,Loch,,,https://uboat.net/allies/warships/ship/7848.html,,,https://uboat.net/allies/warships/class/6.html,yes,,,not_on_wikidata
@@ -3206,7 +3206,7 @@ Loch Lyon,Loch,,K 635,https://uboat.net/allies/warships/ship/7829.html,,,https:/
 Loch Maberry,Loch,,,https://uboat.net/allies/warships/ship/7827.html,,,https://uboat.net/allies/warships/class/6.html,yes,,,not_on_wikidata
 Loch Minnick,Loch,,K 637,https://uboat.net/allies/warships/ship/7833.html,,,https://uboat.net/allies/warships/class/6.html,yes,,,not_on_wikidata
 Loch More,Loch,,K 639,https://uboat.net/allies/warships/ship/248.html,,,https://uboat.net/allies/warships/class/6.html,no,Q5633172,K639,agrees
-Loch Morlich,Loch,,K 517,https://uboat.net/allies/warships/ship/13369.html,,,https://uboat.net/allies/warships/class/6.html,no,Q5633173,K517; F517,conflict
+Loch Morlich,Loch,,K 517,https://uboat.net/allies/warships/ship/13369.html,,,https://uboat.net/allies/warships/class/6.html,no,Q5633173,K517; F517,agrees
 Loch Nell,Loch,,K 641,https://uboat.net/allies/warships/ship/7846.html,,,https://uboat.net/allies/warships/class/6.html,yes,,,not_on_wikidata
 Loch Odairn,Loch,,K 642,https://uboat.net/allies/warships/ship/7847.html,,,https://uboat.net/allies/warships/class/6.html,yes,,,not_on_wikidata
 Loch Ossian,Loch,,K 643,https://uboat.net/allies/warships/ship/7834.html,,,https://uboat.net/allies/warships/class/6.html,yes,,,not_on_wikidata
@@ -3243,13 +3243,13 @@ Antigua,Colony,,K 501,https://uboat.net/allies/warships/ship/275.html,,,https://
 Ascension,Colony,,K 502,https://uboat.net/allies/warships/ship/276.html,,,https://uboat.net/allies/warships/class/8.html,no,Q5631426,K502,agrees
 Bahamas,Colony,,K 503,https://uboat.net/allies/warships/ship/277.html,,,https://uboat.net/allies/warships/class/8.html,no,Q11712973,K503,agrees
 Barbados,Colony,,K 504,https://uboat.net/allies/warships/ship/278.html,,,https://uboat.net/allies/warships/class/8.html,no,Q11712987,K504,agrees
-Caicos,Colony,,K 505,https://uboat.net/allies/warships/ship/279.html,,,https://uboat.net/allies/warships/class/8.html,no,Q11706972,P-34; K505,conflict
-Cayman,Colony,,K 506,https://uboat.net/allies/warships/ship/280.html,,,https://uboat.net/allies/warships/class/8.html,no,Q11712993,K506; PF-78; PG-186,conflict
+Caicos,Colony,,K 505,https://uboat.net/allies/warships/ship/279.html,,,https://uboat.net/allies/warships/class/8.html,no,Q11706972,P-34; K505,agrees
+Cayman,Colony,,K 506,https://uboat.net/allies/warships/ship/280.html,,,https://uboat.net/allies/warships/class/8.html,no,Q11712993,K506; PF-78; PG-186,agrees
 Dominica,Colony,,K 507,https://uboat.net/allies/warships/ship/281.html,,,https://uboat.net/allies/warships/class/8.html,no,,,name_collision (ambiguous: 4 Wikidata items share this name)
 Labuan,Colony,,K 584,https://uboat.net/allies/warships/ship/282.html,,,https://uboat.net/allies/warships/class/8.html,no,Q11713016,K584,agrees
 Montserrat,Colony,,K 586,https://uboat.net/allies/warships/ship/284.html,,,https://uboat.net/allies/warships/class/8.html,no,Q11713033,K586,agrees
 Nyasaland,Colony,,K 587,https://uboat.net/allies/warships/ship/285.html,,,https://uboat.net/allies/warships/class/8.html,no,Q11713053,K587,agrees
-Papua,Colony,,K 588,https://uboat.net/allies/warships/ship/286.html,,,https://uboat.net/allies/warships/class/8.html,no,Q11713059,K588; K587,conflict
+Papua,Colony,,K 588,https://uboat.net/allies/warships/ship/286.html,,,https://uboat.net/allies/warships/class/8.html,no,Q11713059,K588; K587,agrees
 Perim,Colony,,K 593,https://uboat.net/allies/warships/ship/291.html,,,https://uboat.net/allies/warships/class/8.html,no,Q11713072,K593,agrees
 Pitcairn,Colony,,K 589,https://uboat.net/allies/warships/ship/287.html,,,https://uboat.net/allies/warships/class/8.html,no,Q11713104,K589,agrees
 Sarawak,Colony,,K 591,https://uboat.net/allies/warships/ship/289.html,,,https://uboat.net/allies/warships/class/8.html,no,Q11713086,K591,agrees
@@ -3262,7 +3262,7 @@ Zanzibar,Colony,,K 596,https://uboat.net/allies/warships/ship/294.html,,,https:/
 Affleck,Captain,,K 362,https://uboat.net/allies/warships/ship/5885.html,,,https://uboat.net/allies/warships/class/234.html,no,Q5631224,DE 71; K462,conflict
 Aylmer,Captain,,K 463,https://uboat.net/allies/warships/ship/5640.html,,,https://uboat.net/allies/warships/class/234.html,no,Q5631474,K463,agrees
 Balfour,Captain,,K 464,https://uboat.net/allies/warships/ship/5644.html,,,https://uboat.net/allies/warships/class/234.html,no,Q5631488,K464,agrees
-Bayntun,Captain,,K 310,https://uboat.net/allies/warships/ship/5642.html,,,https://uboat.net/allies/warships/class/234.html,no,Q5631512,DE-1; K310,conflict
+Bayntun,Captain,,K 310,https://uboat.net/allies/warships/ship/5642.html,,,https://uboat.net/allies/warships/class/234.html,no,Q5631512,DE-1; K310,agrees
 Bazely,Captain,,K 311,https://uboat.net/allies/warships/ship/5643.html,,,https://uboat.net/allies/warships/class/234.html,no,Q5631510,K311,agrees
 Bentinck,Captain,,K 314,https://uboat.net/allies/warships/ship/5634.html,,,https://uboat.net/allies/warships/class/234.html,no,Q5631548,K314,agrees
 Bentley,Captain,,K 465,https://uboat.net/allies/warships/ship/5645.html,,,https://uboat.net/allies/warships/class/234.html,no,Q5631550,K465,agrees
@@ -3287,14 +3287,14 @@ Curzon,Captain,,K 513,https://uboat.net/allies/warships/ship/5655.html,,,https:/
 Dacres,Captain,,K 472,https://uboat.net/allies/warships/ship/5472.html,,,https://uboat.net/allies/warships/class/234.html,no,Q5632052,K472,agrees
 Dakins,Captain,,K 550,https://uboat.net/allies/warships/ship/5656.html,,,https://uboat.net/allies/warships/class/234.html,no,Q11713284,K550,agrees
 Deane,Captain,,K 551,https://uboat.net/allies/warships/ship/5657.html,,,https://uboat.net/allies/warships/class/234.html,no,Q5632087,K551,agrees
-Domett,Captain,,K 473,https://uboat.net/allies/warships/ship/5471.html,,,https://uboat.net/allies/warships/class/234.html,no,Q11713595,DE-269; K473,conflict
+Domett,Captain,,K 473,https://uboat.net/allies/warships/ship/5471.html,,,https://uboat.net/allies/warships/class/234.html,no,Q11713595,DE-269; K473,agrees
 Drury,Captain,,K 316,https://uboat.net/allies/warships/ship/5480.html,,,https://uboat.net/allies/warships/class/234.html,no,Q5632201,K316,agrees
 Duckworth,Captain,,K 351,https://uboat.net/allies/warships/ship/5641.html,,,https://uboat.net/allies/warships/class/234.html,no,Q5632212,K351,agrees
 Duff,Captain,,K 352,https://uboat.net/allies/warships/ship/5637.html,,,https://uboat.net/allies/warships/class/234.html,no,Q11713295,K352,agrees
 Ekins,Captain,,K 552,https://uboat.net/allies/warships/ship/5658.html,,,https://uboat.net/allies/warships/class/234.html,no,Q11713321,K552,agrees
 Essington,Captain,,K 353,https://uboat.net/allies/warships/ship/5638.html,,,https://uboat.net/allies/warships/class/234.html,no,Q11713340,K353,agrees
 Fitzroy (ii),Captain,,K 553,https://uboat.net/allies/warships/ship/5659.html,,,https://uboat.net/allies/warships/class/234.html,no,Q11713346,K553,agrees
-Foley,Captain,,K 474,https://uboat.net/allies/warships/ship/5470.html,,,https://uboat.net/allies/warships/class/234.html,no,Q11713634,K474; DE-270,conflict
+Foley,Captain,,K 474,https://uboat.net/allies/warships/ship/5470.html,,,https://uboat.net/allies/warships/class/234.html,no,Q11713634,K474; DE-270,agrees
 Gardiner,Captain,,K 478,https://uboat.net/allies/warships/ship/5466.html,,,https://uboat.net/allies/warships/class/234.html,no,Q11713652,K478,agrees
 Garlies,Captain,,K 475,https://uboat.net/allies/warships/ship/5469.html,,,https://uboat.net/allies/warships/class/234.html,no,Q11713658,K475,agrees
 Goodall,Captain,,K 479,https://uboat.net/allies/warships/ship/5481.html,29 Apr 1945,,https://uboat.net/allies/warships/class/234.html,no,Q11713664,K479,agrees
@@ -3331,8 +3331,8 @@ Seymour,Captain,,K 563,https://uboat.net/allies/warships/ship/5649.html,,,https:
 Spragge,Captain,,K 572,https://uboat.net/allies/warships/ship/5677.html,,,https://uboat.net/allies/warships/class/234.html,no,Q11713439,K572,agrees
 Stayner,Captain,,K 573,https://uboat.net/allies/warships/ship/5678.html,,,https://uboat.net/allies/warships/class/234.html,no,Q11713487,K573,agrees
 Stockham,Captain,,K 562,https://uboat.net/allies/warships/ship/5648.html,,,https://uboat.net/allies/warships/class/234.html,no,Q11713526,K562,agrees
-Thornborough,Captain,,K 574,https://uboat.net/allies/warships/ship/5679.html,,,https://uboat.net/allies/warships/class/234.html,no,Q11713538,K574; K572,conflict
-Torrington,Captain,,K 577,https://uboat.net/allies/warships/ship/5682.html,,,https://uboat.net/allies/warships/class/234.html,no,Q11713544,K562; K577,conflict
+Thornborough,Captain,,K 574,https://uboat.net/allies/warships/ship/5679.html,,,https://uboat.net/allies/warships/class/234.html,no,Q11713538,K574; K572,agrees
+Torrington,Captain,,K 577,https://uboat.net/allies/warships/ship/5682.html,,,https://uboat.net/allies/warships/class/234.html,no,Q11713544,K562; K577,agrees
 Trollope,Captain,,K 575,https://uboat.net/allies/warships/ship/5680.html,,,https://uboat.net/allies/warships/class/234.html,no,Q11713556,K575,agrees
 Tyler,Captain,,K 576,https://uboat.net/allies/warships/ship/5681.html,,,https://uboat.net/allies/warships/class/234.html,no,Q11713560,K576,agrees
 Waldegrave,Captain,,K 579,https://uboat.net/allies/warships/ship/5684.html,,,https://uboat.net/allies/warships/class/234.html,no,Q11713565,K579,agrees
@@ -3340,9 +3340,9 @@ Whitaker,Captain,,K 580,https://uboat.net/allies/warships/ship/5685.html,,,https
 Adur,River,,K 269,https://uboat.net/allies/warships/ship/7888.html,,To the United States as USS Asheville,https://uboat.net/allies/warships/class/5.html,no,,,not_on_wikidata
 Aire,River,,K 262,https://uboat.net/allies/warships/ship/128.html,,,https://uboat.net/allies/warships/class/5.html,no,Q11860908,K262,agrees
 Annan (i),River,,K 297,https://uboat.net/allies/warships/ship/7892.html,,"To the Royal Canadian Navy as HMCS Annan (i), later to the United States Navy as USS Natchez",https://uboat.net/allies/warships/class/5.html,no,Q16970859,F 339; K404,conflict
-Annan (ii),River,,K 404,https://uboat.net/allies/warships/ship/153.html,,To the Royal Canadian Navy as HMCS Annan,https://uboat.net/allies/warships/class/5.html,no,Q16970859,F 339; K404,conflict
+Annan (ii),River,,K 404,https://uboat.net/allies/warships/ship/153.html,,To the Royal Canadian Navy as HMCS Annan,https://uboat.net/allies/warships/class/5.html,no,Q16970859,F 339; K404,agrees
 Avon,River,,K 97,https://uboat.net/allies/warships/ship/138.html,,,https://uboat.net/allies/warships/class/5.html,no,,,name_collision (ambiguous: 4 Wikidata items share this name)
-Awe,River,,K 526,https://uboat.net/allies/warships/ship/152.html,,,https://uboat.net/allies/warships/class/5.html,no,Q11860925,K526; F 331,conflict
+Awe,River,,K 526,https://uboat.net/allies/warships/ship/152.html,,,https://uboat.net/allies/warships/class/5.html,no,Q11860925,K526; F 331,agrees
 Ballinderry,River,,K 255,https://uboat.net/allies/warships/ship/115.html,,,https://uboat.net/allies/warships/class/5.html,no,Q95965972,K255,agrees
 Bann,River,,K 256,https://uboat.net/allies/warships/ship/118.html,,,https://uboat.net/allies/warships/class/5.html,no,Q130609811,,new_pennant_unverified_item (no class check: class not on Wikidata)
 Barle,River,,K 298,https://uboat.net/allies/warships/ship/106.html,,,https://uboat.net/allies/warships/class/5.html,no,Q18913258,K298,agrees
@@ -3372,7 +3372,7 @@ Lagan,River,,K 259,https://uboat.net/allies/warships/ship/99.html,,,https://uboa
 Lochy,River,,K 365,https://uboat.net/allies/warships/ship/147.html,,,https://uboat.net/allies/warships/class/5.html,no,Q130583235,,new_pennant_unverified_item (no class check: class not on Wikidata)
 Lossie,River,,K 303,https://uboat.net/allies/warships/ship/130.html,,,https://uboat.net/allies/warships/class/5.html,no,Q5633190,K303,agrees
 Meon,River,,K 269,https://uboat.net/allies/warships/ship/140.html,,To the Royal Canadian Navy as HMCS Meon,https://uboat.net/allies/warships/class/5.html,no,Q18161798,K269,agrees
-Monnow,River,,K 441,https://uboat.net/allies/warships/ship/151.html,,To the Royal Canadian Navy as Monnow,https://uboat.net/allies/warships/class/5.html,no,Q18347843,K441; F338,conflict
+Monnow,River,,K 441,https://uboat.net/allies/warships/ship/151.html,,To the Royal Canadian Navy as Monnow,https://uboat.net/allies/warships/class/5.html,no,Q18347843,K441; F338,agrees
 Mourne,River,,K 261,https://uboat.net/allies/warships/ship/104.html,15 Jun 1944,,https://uboat.net/allies/warships/class/5.html,no,Q96380123,,new_pennant_unverified_item (no class check: class not on Wikidata)
 Moyola,River,,K 260,https://uboat.net/allies/warships/ship/103.html,,To the Free French as Tonkinois,https://uboat.net/allies/warships/class/5.html,no,Q130583239,,new_pennant_unverified_item (no class check: class not on Wikidata)
 Nadder,River,,K 392,https://uboat.net/allies/warships/ship/144.html,,,https://uboat.net/allies/warships/class/5.html,no,Q5633470,K392,agrees
@@ -3710,7 +3710,7 @@ Guildford Castle,Castle,,K 489,https://uboat.net/allies/warships/ship/7937.html,
 Hadleigh Castle,Castle,,K 355,https://uboat.net/allies/warships/ship/51.html,,,https://uboat.net/allies/warships/class/4.html,no,Q5632668,K355,agrees
 Hedingham Castle (i),Castle,,K 491,https://uboat.net/allies/warships/ship/7942.html,,To the Royal Canadian Navy as HMCS Orangeville,https://uboat.net/allies/warships/class/4.html,no,Q5632749,K529,conflict
 Hedingham Castle (ii),Castle,,K 529,https://uboat.net/allies/warships/ship/77.html,,,https://uboat.net/allies/warships/class/4.html,no,Q5632749,K529,agrees
-Hever Castle,Castle,,K 495,https://uboat.net/allies/warships/ship/7936.html,,To the Royal Canadian Navy as HMCS Copper Cliff,https://uboat.net/allies/warships/class/4.html,no,Q22115593,K495; K521,conflict
+Hever Castle,Castle,,K 495,https://uboat.net/allies/warships/ship/7936.html,,To the Royal Canadian Navy as HMCS Copper Cliff,https://uboat.net/allies/warships/class/4.html,no,Q22115593,K495; K521,agrees
 Hurst Castle,Castle,,K 416,https://uboat.net/allies/warships/ship/69.html,1 Sep 1944,,https://uboat.net/allies/warships/class/4.html,no,Q5632832,,new_pennant_unverified_item (no class check: class not on Wikidata)
 Kenilworth Castle,Castle,,K 420,https://uboat.net/allies/warships/ship/56.html,,,https://uboat.net/allies/warships/class/4.html,no,Q5632978,K420,agrees
 Knaresborough Castle,Castle,,K 389,https://uboat.net/allies/warships/ship/60.html,,,https://uboat.net/allies/warships/class/4.html,no,Q5633001,K389,agrees
@@ -3770,7 +3770,7 @@ Nepeta,Flower (rev.),,K 290,https://uboat.net/allies/warships/ship/5590.html,,To
 Privet,Flower (rev.),,K 291,https://uboat.net/allies/warships/ship/5588.html,,To the United States as Prudent,https://uboat.net/allies/warships/class/41.html,no,,,not_on_wikidata
 Rosebay,Flower (rev.),,K 286,https://uboat.net/allies/warships/ship/5587.html,,,https://uboat.net/allies/warships/class/41.html,no,Q5634104,K286,agrees
 Smilax,Flower (rev.),,K 280,https://uboat.net/allies/warships/ship/5586.html,,,https://uboat.net/allies/warships/class/41.html,no,Q5275846,K280,agrees
-Statice,Flower (rev.),,K 281,https://uboat.net/allies/warships/ship/5585.html,,,https://uboat.net/allies/warships/class/41.html,no,Q5634477,K281; PG-99,conflict
+Statice,Flower (rev.),,K 281,https://uboat.net/allies/warships/ship/5585.html,,,https://uboat.net/allies/warships/class/41.html,no,Q5634477,K281; PG-99,agrees
 Willowherb,Flower (rev.),,K 283,https://uboat.net/allies/warships/ship/5584.html,,,https://uboat.net/allies/warships/class/41.html,no,Q5634976,K283,agrees
 Arrowhead,Flower,,K 145,https://uboat.net/allies/warships/ship/4805.html,,To the Royal Canadian Navy as HMCS Arrowhead,https://uboat.net/allies/warships/class/42.html,no,Q16161783,K145,agrees
 Bittersweet,Flower,,K 182,https://uboat.net/allies/warships/ship/7900.html,,To the Royal Canadian Navy as HMCS Bittersweet,https://uboat.net/allies/warships/class/42.html,no,Q5630724,K182,agrees
@@ -3790,7 +3790,7 @@ Alyssum,Flower,,K 100,https://uboat.net/allies/warships/ship/5569.html,,To the F
 Amaranthus,Flower,,K 17,https://uboat.net/allies/warships/ship/4708.html,,,https://uboat.net/allies/warships/class/42.html,no,Q18752706,K17,agrees
 Anchusa,Flower,,K 186,https://uboat.net/allies/warships/ship/4709.html,,,https://uboat.net/allies/warships/class/42.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
 Anemone,Flower,,K 48,https://uboat.net/allies/warships/ship/4806.html,,,https://uboat.net/allies/warships/class/42.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
-Arabis,Flower,,K 73,https://uboat.net/allies/warships/ship/5521.html,,To the United States Navy as USS Saucy,https://uboat.net/allies/warships/class/42.html,no,Q5631381,PG-65; K73,conflict
+Arabis,Flower,,K 73,https://uboat.net/allies/warships/ship/5521.html,,To the United States Navy as USS Saucy,https://uboat.net/allies/warships/class/42.html,no,Q5631381,PG-65; K73,agrees
 Arbutus (i),Flower,,K 86,https://uboat.net/allies/warships/ship/4710.html,5 Feb 1942,,https://uboat.net/allies/warships/class/42.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
 Armeria,Flower,,K 187,https://uboat.net/allies/warships/ship/4711.html,,,https://uboat.net/allies/warships/class/42.html,no,Q21029018,K187,agrees
 Asphodel,Flower,,K 56,https://uboat.net/allies/warships/ship/4712.html,10 Mar 1944,,https://uboat.net/allies/warships/class/42.html,no,Q11860920,K56,agrees
@@ -3800,14 +3800,14 @@ Auricula,Flower,,K 12,https://uboat.net/allies/warships/ship/4715.html,6 May 194
 Azalea,Flower,,K 25,https://uboat.net/allies/warships/ship/4716.html,,,https://uboat.net/allies/warships/class/42.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
 Balsam,Flower,,K 72,https://uboat.net/allies/warships/ship/4717.html,,,https://uboat.net/allies/warships/class/42.html,no,Q21056509,K72,agrees
 Begonia,Flower,,K 66,https://uboat.net/allies/warships/ship/4718.html,,To the United States Navy as USS Impulse,https://uboat.net/allies/warships/class/42.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
-Bellwort,Flower,,K 114,https://uboat.net/allies/warships/ship/4719.html,,,https://uboat.net/allies/warships/class/42.html,no,Q5631541,K114; 03,conflict
+Bellwort,Flower,,K 114,https://uboat.net/allies/warships/ship/4719.html,,,https://uboat.net/allies/warships/class/42.html,no,Q5631541,K114; 03,agrees
 Bergamot,Flower,,K 189,https://uboat.net/allies/warships/ship/4720.html,,,https://uboat.net/allies/warships/class/42.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
 Bluebell,Flower,,K 80,https://uboat.net/allies/warships/ship/4721.html,17 Feb 1945,,https://uboat.net/allies/warships/class/42.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
 Borage,Flower,,K 120,https://uboat.net/allies/warships/ship/4722.html,,,https://uboat.net/allies/warships/class/42.html,no,Q16224242,K120,agrees
 Bryony,Flower,,K 192,https://uboat.net/allies/warships/ship/4724.html,,,https://uboat.net/allies/warships/class/42.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
 Burdock,Flower,,K 126,https://uboat.net/allies/warships/ship/4725.html,,,https://uboat.net/allies/warships/class/42.html,no,Q21045171,K126,agrees
-Buttercup,Flower,,K 193,https://uboat.net/allies/warships/ship/4726.html,,To the Royal Norwegian Navy as Buttercup,https://uboat.net/allies/warships/class/42.html,no,Q11868628,F309; K193,conflict
-Calendula,Flower,,K 28,https://uboat.net/allies/warships/ship/4727.html,,To the United States Navy as USS Ready,https://uboat.net/allies/warships/class/42.html,no,Q16222773,K28; PG-67,conflict
+Buttercup,Flower,,K 193,https://uboat.net/allies/warships/ship/4726.html,,To the Royal Norwegian Navy as Buttercup,https://uboat.net/allies/warships/class/42.html,no,Q11868628,F309; K193,agrees
+Calendula,Flower,,K 28,https://uboat.net/allies/warships/ship/4727.html,,To the United States Navy as USS Ready,https://uboat.net/allies/warships/class/42.html,no,Q16222773,K28; PG-67,agrees
 Camellia,Flower,,K 31,https://uboat.net/allies/warships/ship/4728.html,,,https://uboat.net/allies/warships/class/42.html,no,Q5631765,K31,agrees
 Campanula,Flower,,K 18,https://uboat.net/allies/warships/ship/4729.html,,,https://uboat.net/allies/warships/class/42.html,no,Q11138631,K18,agrees
 Campion,Flower,,K 108,https://uboat.net/allies/warships/ship/4730.html,,,https://uboat.net/allies/warships/class/42.html,no,Q21045101,K108,agrees
@@ -3825,7 +3825,7 @@ Coreopsis,Flower,,K 32,https://uboat.net/allies/warships/ship/4740.html,,To the 
 Coriander,Flower,,K 183,https://uboat.net/allies/warships/ship/4775.html,,To the Free French Navy as Commandant Detroyant,https://uboat.net/allies/warships/class/42.html,no,,,not_on_wikidata
 Cowslip,Flower,,K 196,https://uboat.net/allies/warships/ship/4741.html,,,https://uboat.net/allies/warships/class/42.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
 Crocus,Flower,,K 49,https://uboat.net/allies/warships/ship/4742.html,,,https://uboat.net/allies/warships/class/42.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
-Cyclamen,Flower,,K 83,https://uboat.net/allies/warships/ship/4748.html,,,https://uboat.net/allies/warships/class/42.html,no,Q22681266,K83; M82,conflict
+Cyclamen,Flower,,K 83,https://uboat.net/allies/warships/ship/4748.html,,,https://uboat.net/allies/warships/class/42.html,no,Q22681266,K83; M82,agrees
 Dahlia,Flower,,K 59,https://uboat.net/allies/warships/ship/4750.html,,,https://uboat.net/allies/warships/class/42.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
 Delphinium,Flower,,K 77,https://uboat.net/allies/warships/ship/4751.html,,,https://uboat.net/allies/warships/class/42.html,no,Q60707820,K77,agrees
 Dianella,Flower,,K 07,https://uboat.net/allies/warships/ship/4749.html,,,https://uboat.net/allies/warships/class/42.html,no,Q85765240,K07,agrees
@@ -3838,7 +3838,7 @@ Fritillary,Flower,,K 199,https://uboat.net/allies/warships/ship/4756.html,,,http
 Gardenia,Flower,,K 99,https://uboat.net/allies/warships/ship/4757.html,9 Nov 1942,,https://uboat.net/allies/warships/class/42.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
 Genista,Flower,,K 200,https://uboat.net/allies/warships/ship/4758.html,,,https://uboat.net/allies/warships/class/42.html,no,Q19933952,K200,agrees
 Gentian,Flower,,K 90,https://uboat.net/allies/warships/ship/4759.html,,,https://uboat.net/allies/warships/class/42.html,no,Q5632560,K90,agrees
-Geranium,Flower,,K 16,https://uboat.net/allies/warships/ship/4760.html,,,https://uboat.net/allies/warships/class/42.html,no,Q12790650,K16; F340,conflict
+Geranium,Flower,,K 16,https://uboat.net/allies/warships/ship/4760.html,,,https://uboat.net/allies/warships/class/42.html,no,Q12790650,K16; F340,agrees
 Gladiolus,Flower,,K 34,https://uboat.net/allies/warships/ship/4761.html,17 Oct 1941,,https://uboat.net/allies/warships/class/42.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
 Gloriosa,Flower,,K 201,https://uboat.net/allies/warships/ship/4762.html,,,https://uboat.net/allies/warships/class/42.html,yes,,,not_on_wikidata
 Gloxinia,Flower,,K 22,https://uboat.net/allies/warships/ship/4763.html,,,https://uboat.net/allies/warships/class/42.html,no,Q12790652,K22,agrees
@@ -3885,7 +3885,7 @@ Oxlip,Flower,,K 123,https://uboat.net/allies/warships/ship/4800.html,,,https://u
 Pennywort,Flower,,K 111,https://uboat.net/allies/warships/ship/4802.html,,,https://uboat.net/allies/warships/class/42.html,no,Q12790677,K111,agrees
 Pentstemon,Flower,,K 61,https://uboat.net/allies/warships/ship/4804.html,,,https://uboat.net/allies/warships/class/42.html,no,Q12790676,K61,agrees
 Peony,Flower,,K 40,https://uboat.net/allies/warships/ship/4803.html,,To the Royal Hellenic Navy as Sakhtouris,https://uboat.net/allies/warships/class/42.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
-Periwinkle,Flower,,K 55,https://uboat.net/allies/warships/ship/5522.html,,To the United States Navy as USS Restless.,https://uboat.net/allies/warships/class/42.html,no,Q12790674,K55; PG-66,conflict
+Periwinkle,Flower,,K 55,https://uboat.net/allies/warships/ship/5522.html,,To the United States Navy as USS Restless.,https://uboat.net/allies/warships/class/42.html,no,Q12790674,K55; PG-66,agrees
 Petunia,Flower,,K 79,https://uboat.net/allies/warships/ship/5574.html,,,https://uboat.net/allies/warships/class/42.html,no,Q19933961,K79,agrees
 Picotee,Flower,,K 63,https://uboat.net/allies/warships/ship/834.html,12 Aug 1941,,https://uboat.net/allies/warships/class/42.html,no,Q4351680,K63,agrees
 Pimpernel,Flower,,K 71,https://uboat.net/allies/warships/ship/5572.html,,,https://uboat.net/allies/warships/class/42.html,no,Q12790681,K71,agrees
@@ -4235,7 +4235,7 @@ Barwind,Bar,,Z 58,https://uboat.net/allies/warships/ship/7642.html,,,https://ubo
 Brecon,Hunt (Type IV),,L 76,https://uboat.net/allies/warships/ship/4694.html,,,https://uboat.net/allies/warships/class/403.html,no,Q5631663,L76,agrees
 Brissenden,Hunt (Type IV),,L 79,https://uboat.net/allies/warships/ship/4695.html,,,https://uboat.net/allies/warships/class/403.html,no,Q11860934,,new_pennant_unverified_item (no class check: class not on Wikidata)
 Airedale,Hunt (Type III),,L 07,https://uboat.net/allies/warships/ship/4667.html,15 Jun 1942,,https://uboat.net/allies/warships/class/402.html,no,Q11860912,L07,agrees
-Albrighton,Hunt (Type III),,L 12,https://uboat.net/allies/warships/ship/4668.html,,,https://uboat.net/allies/warships/class/402.html,no,Q2133269,L12; F217,conflict
+Albrighton,Hunt (Type III),,L 12,https://uboat.net/allies/warships/ship/4668.html,,,https://uboat.net/allies/warships/class/402.html,no,Q2133269,L12; F217,agrees
 Aldenham,Hunt (Type III),,L 22,https://uboat.net/allies/warships/ship/4669.html,14 Dec 1944,,https://uboat.net/allies/warships/class/402.html,no,Q5410667,L22,agrees
 Belvoir,Hunt (Type III),,L 32,https://uboat.net/allies/warships/ship/4670.html,,,https://uboat.net/allies/warships/class/402.html,no,Q11860927,L32,agrees
 Blean,Hunt (Type III),,L 47,https://uboat.net/allies/warships/ship/4671.html,11 Dec 1942,,https://uboat.net/allies/warships/class/402.html,no,Q5631600,L47,agrees
@@ -4258,7 +4258,7 @@ Penylan,Hunt (Type III),,L 89,https://uboat.net/allies/warships/ship/4688.html,3
 Rockwood,Hunt (Type III),,L 39,https://uboat.net/allies/warships/ship/4689.html,,,https://uboat.net/allies/warships/class/402.html,no,Q11861031,,new_pennant_unverified_item (no class check: class not on Wikidata)
 Stevenstone,Hunt (Type III),,L 16,https://uboat.net/allies/warships/ship/4690.html,,,https://uboat.net/allies/warships/class/402.html,no,Q5634478,L16,agrees
 Talybont,Hunt (Type III),,L 18,https://uboat.net/allies/warships/ship/4691.html,,,https://uboat.net/allies/warships/class/402.html,no,Q11861048,,new_pennant_unverified_item (no class check: class not on Wikidata)
-Tanatside,Hunt (Type III),,L 69,https://uboat.net/allies/warships/ship/4692.html,,,https://uboat.net/allies/warships/class/402.html,no,Q3565750,L69; D06,conflict
+Tanatside,Hunt (Type III),,L 69,https://uboat.net/allies/warships/ship/4692.html,,,https://uboat.net/allies/warships/class/402.html,no,Q3565750,L69; D06,agrees
 Wensleydale,Hunt (Type III),,L 86,https://uboat.net/allies/warships/ship/4693.html,,,https://uboat.net/allies/warships/class/402.html,no,Q5634929,L86,agrees
 Atherstone,Hunt (Type I),,L 05,https://uboat.net/allies/warships/ship/4612.html,,,https://uboat.net/allies/warships/class/22.html,no,Q15941103,L05,agrees
 Berkeley,Hunt (Type I),,L 17,https://uboat.net/allies/warships/ship/4613.html,19 Aug 1942,,https://uboat.net/allies/warships/class/22.html,no,Q18762682,,new_pennant_unverified_item (no class check: class not on Wikidata)
@@ -4280,12 +4280,12 @@ Quorn,Hunt (Type I),,L 66,https://uboat.net/allies/warships/ship/4628.html,3 Aug
 Southdown,Hunt (Type I),,L 25,https://uboat.net/allies/warships/ship/4629.html,,,https://uboat.net/allies/warships/class/22.html,no,Q11861042,L25,agrees
 Tynedale,Hunt (Type I),,L 96,https://uboat.net/allies/warships/ship/4630.html,12 Dec 1943,,https://uboat.net/allies/warships/class/22.html,no,Q3022548,L96,agrees
 Whaddon,Hunt (Type I),,L 45,https://uboat.net/allies/warships/ship/4631.html,,,https://uboat.net/allies/warships/class/22.html,no,Q5634946,L45,agrees
-Avon Vale,Hunt (Type II),,L 06,https://uboat.net/allies/warships/ship/4632.html,,,https://uboat.net/allies/warships/class/401.html,no,Q5631473,L06; J1569,conflict
+Avon Vale,Hunt (Type II),,L 06,https://uboat.net/allies/warships/ship/4632.html,,,https://uboat.net/allies/warships/class/401.html,no,Q5631473,L06; J1569,agrees
 Badsworth,Hunt (Type II),,L 03,https://uboat.net/allies/warships/ship/4633.html,,To the Royal Norwegian Navy as Arendal,https://uboat.net/allies/warships/class/401.html,no,Q3377814,L03,agrees
-Beaufort,Hunt (Type II),,L 14,https://uboat.net/allies/warships/ship/4634.html,,,https://uboat.net/allies/warships/class/401.html,no,Q3375672,F312; L14,conflict
+Beaufort,Hunt (Type II),,L 14,https://uboat.net/allies/warships/ship/4634.html,,,https://uboat.net/allies/warships/class/401.html,no,Q3375672,F312; L14,agrees
 Bedale,Hunt (Type II),,L 26,https://uboat.net/allies/warships/ship/4635.html,,To the Polish Navy as Slazak,https://uboat.net/allies/warships/class/401.html,no,,,not_on_wikidata
-Bicester,Hunt (Type II),,L 34,https://uboat.net/allies/warships/ship/4636.html,,,https://uboat.net/allies/warships/class/401.html,no,Q5399772,J4210; L34,conflict
-Blackmore,Hunt (Type II),,L 43,https://uboat.net/allies/warships/ship/4637.html,,,https://uboat.net/allies/warships/class/401.html,no,Q5631589,L43; F341,conflict
+Bicester,Hunt (Type II),,L 34,https://uboat.net/allies/warships/ship/4636.html,,,https://uboat.net/allies/warships/class/401.html,no,Q5399772,J4210; L34,agrees
+Blackmore,Hunt (Type II),,L 43,https://uboat.net/allies/warships/ship/4637.html,,,https://uboat.net/allies/warships/class/401.html,no,Q5631589,L43; F341,agrees
 Blankney,Hunt (Type II),,L 30,https://uboat.net/allies/warships/ship/4638.html,,,https://uboat.net/allies/warships/class/401.html,no,Q1564414,L30,agrees
 Blencathra,Hunt (Type II),,L 24,https://uboat.net/allies/warships/ship/4639.html,,,https://uboat.net/allies/warships/class/401.html,no,Q5399756,L24,agrees
 Bramham,Hunt (Type II),,L 51,https://uboat.net/allies/warships/ship/4640.html,,To the Royal Hellenic Navy as Themistocles,https://uboat.net/allies/warships/class/401.html,no,Q5631657,L51,agrees
@@ -4302,7 +4302,7 @@ Grove,Hunt (Type II),,L 77,https://uboat.net/allies/warships/ship/4650.html,12 J
 Heythrop,Hunt (Type II),,L 85,https://uboat.net/allies/warships/ship/4651.html,20 Mar 1942,,https://uboat.net/allies/warships/class/401.html,no,Q11860990,L85,agrees
 Hursley,Hunt (Type II),,L 84,https://uboat.net/allies/warships/ship/4652.html,,To the Royal Hellenic Navy as Kriti,https://uboat.net/allies/warships/class/401.html,no,Q5391246,L84,agrees
 Hurworth,Hunt (Type II),,L 28,https://uboat.net/allies/warships/ship/4653.html,22 Oct 1943,,https://uboat.net/allies/warships/class/401.html,no,Q11860992,L28,agrees
-Lamerton,Hunt (Type II),,L 88,https://uboat.net/allies/warships/ship/4654.html,,,https://uboat.net/allies/warships/class/401.html,no,Q2656574,D93; L88,conflict
+Lamerton,Hunt (Type II),,L 88,https://uboat.net/allies/warships/ship/4654.html,,,https://uboat.net/allies/warships/class/401.html,no,Q2656574,D93; L88,agrees
 Lauderdale,Hunt (Type II),,L 95,https://uboat.net/allies/warships/ship/4655.html,,,https://uboat.net/allies/warships/class/401.html,no,Q11861000,,new_pennant_unverified_item (no class check: class not on Wikidata)
 Ledbury,Hunt (Type II),,L 90,https://uboat.net/allies/warships/ship/4656.html,,,https://uboat.net/allies/warships/class/401.html,no,Q5633091,L90,agrees
 Liddesdale,Hunt (Type II),,L 100,https://uboat.net/allies/warships/ship/4657.html,,,https://uboat.net/allies/warships/class/401.html,no,Q18762896,L100,agrees
@@ -4315,7 +4315,7 @@ Southwold,Hunt (Type II),,L 10,https://uboat.net/allies/warships/ship/5496.html,
 Tetcott,Hunt (Type II),,L 99,https://uboat.net/allies/warships/ship/4662.html,,,https://uboat.net/allies/warships/class/401.html,no,Q5634605,L99,agrees
 Wheatland,Hunt (Type II),,L 122,https://uboat.net/allies/warships/ship/4664.html,,,https://uboat.net/allies/warships/class/401.html,no,Q5634943,,new_pennant_unverified_item (no class check: class not on Wikidata)
 Wilton,Hunt (Type II),,L 128,https://uboat.net/allies/warships/ship/4665.html,,,https://uboat.net/allies/warships/class/401.html,no,Q11861062,,new_pennant_unverified_item (no class check: class not on Wikidata)
-Zetland,Hunt (Type II),,L 59,https://uboat.net/allies/warships/ship/4666.html,,,https://uboat.net/allies/warships/class/401.html,no,Q5635048,L59; F311,conflict
+Zetland,Hunt (Type II),,L 59,https://uboat.net/allies/warships/ship/4666.html,,,https://uboat.net/allies/warships/class/401.html,no,Q5635048,L59; F311,agrees
 Argonaut,Dido,,61,https://uboat.net/allies/warships/ship/4020.html,,,https://uboat.net/allies/warships/class/72.html,no,,,name_collision (ambiguous: 4 Wikidata items share this name)
 Bonaventure (i),Dido,,31,https://uboat.net/allies/warships/ship/4015.html,31 Mar 1941,,https://uboat.net/allies/warships/class/72.html,no,,,name_collision (ambiguous: 5 Wikidata items share this name)
 Cleopatra,Dido,,33,https://uboat.net/allies/warships/ship/4018.html,,,https://uboat.net/allies/warships/class/72.html,no,,,name_collision (ambiguous: 6 Wikidata items share this name)
@@ -4330,14 +4330,14 @@ Scylla,Dido,AA Cruiser,98,https://uboat.net/allies/warships/ship/4019.html,,,htt
 Bermuda,Fiji,,52,https://uboat.net/allies/warships/ship/4035.html,,,https://uboat.net/allies/warships/class/73.html,no,,,name_collision (ambiguous: 4 Wikidata items share this name)
 Ceylon,Fiji,,30,https://uboat.net/allies/warships/ship/4031.html,,,https://uboat.net/allies/warships/class/73.html,no,Q2428322,30,agrees
 Fiji,Fiji,,58,https://uboat.net/allies/warships/ship/4026.html,22 May 1941,,https://uboat.net/allies/warships/class/73.html,no,Q1281259,58,agrees
-Gambia,Fiji,,48,https://uboat.net/allies/warships/ship/4032.html,,To the Royal New Zealand Navy as HMNZS Gambia,https://uboat.net/allies/warships/class/73.html,no,Q898346,C48; 48,conflict
+Gambia,Fiji,,48,https://uboat.net/allies/warships/ship/4032.html,,To the Royal New Zealand Navy as HMNZS Gambia,https://uboat.net/allies/warships/class/73.html,no,Q898346,C48; 48,agrees
 Jamaica,Fiji,,44,https://uboat.net/allies/warships/ship/4033.html,,,https://uboat.net/allies/warships/class/73.html,no,,,name_collision (ambiguous: 3 Wikidata items share this name)
 Kenya,Fiji,,14,https://uboat.net/allies/warships/ship/4027.html,,,https://uboat.net/allies/warships/class/73.html,no,Q2627543,14,agrees
 Mauritius,Fiji,,80,https://uboat.net/allies/warships/ship/4028.html,,,https://uboat.net/allies/warships/class/73.html,no,Q2627556,C80,conflict
 Newfoundland,Fiji,,59,https://uboat.net/allies/warships/ship/4036.html,,,https://uboat.net/allies/warships/class/73.html,no,Q2636359,59,agrees
 Nigeria,Fiji,,60,https://uboat.net/allies/warships/ship/4029.html,,,https://uboat.net/allies/warships/class/73.html,no,Q2608867,C60,conflict
 Trinidad,Fiji,,46,https://uboat.net/allies/warships/ship/4030.html,15 May 1942,,https://uboat.net/allies/warships/class/73.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
-Uganda,Fiji,,66,https://uboat.net/allies/warships/ship/4034.html,,To the Royal Canadian Navy as HMCS Uganda,https://uboat.net/allies/warships/class/73.html,no,Q1565602,C66; 66,conflict
+Uganda,Fiji,,66,https://uboat.net/allies/warships/ship/4034.html,,To the Royal Canadian Navy as HMCS Uganda,https://uboat.net/allies/warships/class/73.html,no,Q1565602,C66; 66,agrees
 Banff,Banff,,Y 43,https://uboat.net/allies/warships/ship/41.html,,,https://uboat.net/allies/warships/class/3.html,no,,,not_on_wikidata
 Culver,Banff,,Y 87,https://uboat.net/allies/warships/ship/42.html,31 Jan 1942,,https://uboat.net/allies/warships/class/3.html,no,,,not_on_wikidata
 Fishguard,Banff,,Y 59,https://uboat.net/allies/warships/ship/43.html,,,https://uboat.net/allies/warships/class/3.html,no,,,not_on_wikidata
@@ -4387,7 +4387,7 @@ Sparrow,Modified Black Swan,,U 71,https://uboat.net/allies/warships/ship/3947.ht
 Starling,Modified Black Swan,,U 66,https://uboat.net/allies/warships/ship/3948.html,,,https://uboat.net/allies/warships/class/324.html,no,,,name_collision (ambiguous: 3 Wikidata items share this name)
 Waterhen (ii),Modified Black Swan,,U 05,https://uboat.net/allies/warships/ship/3949.html,,,https://uboat.net/allies/warships/class/324.html,yes,,,not_on_wikidata
 Whimbrel,Modified Black Swan,,U 29,https://uboat.net/allies/warships/ship/3917.html,,,https://uboat.net/allies/warships/class/324.html,no,Q5634945,U29,agrees
-Wild Goose,Modified Black Swan,,U 45,https://uboat.net/allies/warships/ship/3918.html,,,https://uboat.net/allies/warships/class/324.html,no,Q1565694,U45; F45,conflict
+Wild Goose,Modified Black Swan,,U 45,https://uboat.net/allies/warships/ship/3918.html,,,https://uboat.net/allies/warships/class/324.html,no,Q1565694,U45; F45,agrees
 Woodcock,Modified Black Swan,,U 90,https://uboat.net/allies/warships/ship/3919.html,,,https://uboat.net/allies/warships/class/324.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
 Woodpecker,Modified Black Swan,,U 08,https://uboat.net/allies/warships/ship/3920.html,27 Feb 1944,,https://uboat.net/allies/warships/class/324.html,no,Q1565697,U08,agrees
 Wren (ii),Modified Black Swan,,U 28,https://uboat.net/allies/warships/ship/3921.html,,,https://uboat.net/allies/warships/class/324.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
@@ -4416,9 +4416,9 @@ Spartan,Bellona,Lost only (from index),95,https://uboat.net/allies/warships/ship
 Attacker,Attacker,,D 02,https://uboat.net/allies/warships/ship/3264.html,,,https://uboat.net/allies/warships/class/409.html,no,Q74858,D02,agrees
 Battler,Attacker,,D 18,https://uboat.net/allies/warships/ship/3265.html,,,https://uboat.net/allies/warships/class/409.html,no,Q4346607,D18,agrees
 Chaser,Attacker,,D 32,https://uboat.net/allies/warships/ship/3269.html,,,https://uboat.net/allies/warships/class/409.html,no,Q286454,D32,agrees
-Fencer,Attacker,,D 64,https://uboat.net/allies/warships/ship/3268.html,,,https://uboat.net/allies/warships/class/409.html,no,Q74860,AVG-14; D64,conflict
+Fencer,Attacker,,D 64,https://uboat.net/allies/warships/ship/3268.html,,,https://uboat.net/allies/warships/class/409.html,no,Q74860,AVG-14; D64,agrees
 Hunter (ii),Attacker,,D 80,https://uboat.net/allies/warships/ship/3267.html,,,https://uboat.net/allies/warships/class/409.html,no,,,name_collision (ambiguous: 5 Wikidata items share this name)
-Pursuer,Attacker,,D 73,https://uboat.net/allies/warships/ship/3271.html,,,https://uboat.net/allies/warships/class/409.html,no,Q4346505,D73; CVE-17,conflict
+Pursuer,Attacker,,D 73,https://uboat.net/allies/warships/ship/3271.html,,,https://uboat.net/allies/warships/class/409.html,no,Q4346505,D73; CVE-17,agrees
 Ravager,Attacker,,D 70,https://uboat.net/allies/warships/ship/3261.html,,,https://uboat.net/allies/warships/class/409.html,no,Q5634003,D70,agrees
 Searcher,Attacker,,D 40,https://uboat.net/allies/warships/ship/3263.html,,,https://uboat.net/allies/warships/class/409.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
 Stalker,Attacker,,D 91,https://uboat.net/allies/warships/ship/3266.html,,,https://uboat.net/allies/warships/class/409.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
@@ -4426,9 +4426,9 @@ Striker,Attacker,,D 12,https://uboat.net/allies/warships/ship/3270.html,,,https:
 Tracker,Attacker,,D 24,https://uboat.net/allies/warships/ship/3262.html,,,https://uboat.net/allies/warships/class/409.html,no,Q5634672,D24,agrees
 Ameer,Ameer,,D 01,https://uboat.net/allies/warships/ship/3275.html,,,https://uboat.net/allies/warships/class/114.html,no,Q4346542,D01,agrees
 Arbiter,Ameer,,D 31,https://uboat.net/allies/warships/ship/3291.html,,,https://uboat.net/allies/warships/class/114.html,no,Q4346548,D31,agrees
-Atheling,Ameer,,D 51,https://uboat.net/allies/warships/ship/3273.html,,,https://uboat.net/allies/warships/class/114.html,no,Q5631448,AVG-33; D51,conflict
-Begum,Ameer,,D 38,https://uboat.net/allies/warships/ship/3276.html,,,https://uboat.net/allies/warships/class/114.html,no,Q5631533,D38; ACV-36; AVG-36; CVE-36,conflict
-Emperor,Ameer,,D 98,https://uboat.net/allies/warships/ship/3274.html,,,https://uboat.net/allies/warships/class/114.html,no,Q4346558,D98; ACV-34; AVG-34; CVE-34,conflict
+Atheling,Ameer,,D 51,https://uboat.net/allies/warships/ship/3273.html,,,https://uboat.net/allies/warships/class/114.html,no,Q5631448,AVG-33; D51,agrees
+Begum,Ameer,,D 38,https://uboat.net/allies/warships/ship/3276.html,,,https://uboat.net/allies/warships/class/114.html,no,Q5631533,D38; ACV-36; AVG-36; CVE-36,agrees
+Emperor,Ameer,,D 98,https://uboat.net/allies/warships/ship/3274.html,,,https://uboat.net/allies/warships/class/114.html,no,Q4346558,D98; ACV-34; AVG-34; CVE-34,agrees
 Empress,Ameer,,D 42,https://uboat.net/allies/warships/ship/3278.html,,,https://uboat.net/allies/warships/class/114.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
 Khedive,Ameer,,D 62,https://uboat.net/allies/warships/ship/3279.html,,,https://uboat.net/allies/warships/class/114.html,no,Q5632991,D62,agrees
 Nabob,Ameer,,D 77,https://uboat.net/allies/warships/ship/3281.html,,,https://uboat.net/allies/warships/class/114.html,no,Q5226460,D77,agrees
@@ -4438,7 +4438,7 @@ Puncher,Ameer,,D 79,https://uboat.net/allies/warships/ship/3293.html,,,https://u
 Queen,Ameer,,D 19,https://uboat.net/allies/warships/ship/3289.html,,,https://uboat.net/allies/warships/class/114.html,no,,,name_collision (ambiguous: 4 Wikidata items share this name)
 Rajah,Ameer,,D 10,https://uboat.net/allies/warships/ship/3285.html,,,https://uboat.net/allies/warships/class/114.html,no,Q5234785,D10,agrees
 Ranee,Ameer,,D 03,https://uboat.net/allies/warships/ship/3286.html,,,https://uboat.net/allies/warships/class/114.html,no,Q5633990,D03,agrees
-Reaper,Ameer,,D 82,https://uboat.net/allies/warships/ship/3294.html,,,https://uboat.net/allies/warships/class/114.html,no,Q2571365,D82; CVE-54,conflict
+Reaper,Ameer,,D 82,https://uboat.net/allies/warships/ship/3294.html,,,https://uboat.net/allies/warships/class/114.html,no,Q2571365,D82; CVE-54,agrees
 Ruler,Ameer,,D 72,https://uboat.net/allies/warships/ship/3290.html,,,https://uboat.net/allies/warships/class/114.html,no,Q5634146,D72,agrees
 Shah,Ameer,,D 21,https://uboat.net/allies/warships/ship/3283.html,,,https://uboat.net/allies/warships/class/114.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
 Slinger,Ameer,,D 26,https://uboat.net/allies/warships/ship/3272.html,,,https://uboat.net/allies/warships/class/114.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
