@@ -5,7 +5,7 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
 - Known (mapped to one uboat.net class): 56
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 609
+- Unknown: 608
 - uboat.net classes in the sourced CSV: 155
 - uboat.net classes with a known Wikidata counterpart: 55
 
@@ -83,7 +83,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | 1719 Establishment Group | [Q111944486](https://www.wikidata.org/wiki/Q111944486) | 126 |
 | Cruizer-class brig-sloop | [Q5190011](https://www.wikidata.org/wiki/Q5190011) | 103 |
 | Cherokee-class brig-sloop | [Q1070297](https://www.wikidata.org/wiki/Q1070297) | 102 |
-| Admiralty M-class destroyer | [Q359276](https://www.wikidata.org/wiki/Q359276) | 82 |
 | S-class destroyer | [Q3792326](https://www.wikidata.org/wiki/Q3792326) | 59 |
 | 1706 Establishment | [Q4474805](https://www.wikidata.org/wiki/Q4474805) | 56 |
 | Archer-class gun-brig (1804 batch) | [Q118640101](https://www.wikidata.org/wiki/Q118640101) | 46 |
@@ -849,13 +848,12 @@ Each uboat.net class in the sourced CSV, with its number of ships. Marked as hav
 
 A class is likely when the uboat.net class name equals the Wikidata class name, and the uboat.net type (from its class page) agrees with the type word in the Wikidata label. Nothing here is linked or confirmed. Each sample pair is one unlinked Wikidata item with the same name as an unlinked uboat.net ship in the matching class. Please confirm one sample per class before any class is used for matching.
 
-Likely pairs: 2. With a sample ship: 0. Without: 2.
+Likely pairs: 1. With a sample ship: 0. Without: 1.
 
 Rows whose sample pair the user has confirmed or rejected have been removed from this list. The 29 rows left have no sample ship yet.
 
 | Wikidata class | Items | uboat.net class | uboat.net type | Sample Wikidata item | Sample uboat.net ship | Pennant |
 |---|---|---|---|---|---|---|
-| Admiralty M-class destroyer ([Q359276](https://www.wikidata.org/wiki/Q359276)) | 82 | M | Destroyer | none found | none found | |
 | N-class destroyer ([Q11237019](https://www.wikidata.org/wiki/Q11237019)) | 3 | N | Destroyer | none found | none found | |
 
 
@@ -873,6 +871,7 @@ The user has ruled these out because they predate the uboat.net WWII coverage.
 | C-class submarine ([Q2657561](https://www.wikidata.org/wiki/Q2657561)) | 37 | Predates uboat.net's WWII coverage (WWI C-class boats such as C21 to C28), so not on uboat.net. |
 | Cricket-class destroyer ([Q15424605](https://www.wikidata.org/wiki/Q15424605)) | 35 | Predates uboat.net's WWII coverage (WWI-era torpedo boats such as TB 2 to TB 23), so not on uboat.net. |
 | R-class destroyer ([Q3793036](https://www.wikidata.org/wiki/Q3793036)) | 53 | Too early for uboat.net, so not on uboat.net. Exception: HMS Skate (Q5634349) is in this class and is linked to uboat.net 4233 (Admiralty R class) by name and pennant H 39, see the CSV. |
+| Admiralty M-class destroyer ([Q359276](https://www.wikidata.org/wiki/Q359276)) | 82 | Too early for uboat.net (WWI-era Admiralty M class, such as Medina and Medway), so not on uboat.net. Not the same as the WWII M-class destroyer Q1565059 group, which is linked to uboat.net class M. |
 
 ## Possible matches (name only, type differs)
 
