@@ -1,6 +1,14 @@
 # USCGC Navy fix: hold list and cited sources
 
-Scope: 211 items with a `USCGC` label and a US Navy (Q11220) operator statement. Batch file: `reports/next_uscgc_quickstatements.txt` (lint clean; 106 items: 106 Navy removals, 61 Coast Guard additions).
+Scope: 211 items with a `USCGC` label and a US Navy (Q11220) operator statement. Batch file: `reports/held_uscgc_quickstatements.txt` (lint clean; 106 items: 106 Navy removals, 61 Coast Guard additions).
+
+## Status
+
+HELD. Do not run `reports/held_uscgc_quickstatements.txt` until the cited sources have been checked.
+
+- uscg.mil pages are refused by the site (Akamai "Access Denied") even though the hosts are on the allowlist.
+- NavSource has no pages for the batch cutters. Its index pages match some names only by coincidence. The one matching page is USRC Itasca (1892), a different ship from Q7866115 (USCGC Itasca, 1929).
+- The file was renamed from `next_uscgc_quickstatements.txt` to `held_uscgc_quickstatements.txt`.
 
 ## Sourcing
 
