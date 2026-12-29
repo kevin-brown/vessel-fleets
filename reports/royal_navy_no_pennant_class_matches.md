@@ -54,6 +54,20 @@ Confirmed in a spot check. Each Wikidata item and uboat.net ship is recorded in 
 | Q1496831 | HMS Deptford | Grimsby-class sloop-of-war | [3897.html](https://uboat.net/allies/warships/ship/3897.html) | Grimsby | Sloop | L 53 / U 53 |
 | Q375629 | HMS Porcupine | O and P-class destroyer | [4496.html](https://uboat.net/allies/warships/ship/4496.html) | P | Destroyer | G 93 |
 
+## Wikidata class to uboat.net type mapping
+
+Built from the confirmed pairs above. Each Wikidata class label is matched to the uboat.net class name and type it was confirmed against. The type rule the matcher uses is: the last word of the uboat.net type (for example "Frigate", "Sloop", "Submarine") must appear in the Wikidata class label.
+
+| Wikidata class label | uboat.net class | uboat.net type | Confirmed items | Type word in label |
+|---|---|---|---|---|
+| River-class frigate | River | Frigate | 11 | yes (frigate) |
+| Grimsby-class sloop-of-war | Grimsby | Sloop | 2 | yes (sloop) |
+| S-class submarine | S | Submarine | 2 | yes (submarine) |
+| O and P-class destroyer | P | Destroyer | 1 | yes (destroyer) |
+
+These 4 label-to-type pairs come from 16 confirmed items. Other classes, such as Tribal, Hunt, Flower, Black Swan, Arethusa, Dido and Royal Sovereign, have no confirmation yet and are not mapped. A label can match a type word without being the same class, so each new match still needs a confirmation.
+
+
 ## Name and class match (107)
 
 | Wikidata item | Wikidata name | Wikidata class | uboat.net ship | uboat.net class | uboat.net type | uboat.net pennant | Flags |
