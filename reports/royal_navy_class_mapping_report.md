@@ -5,7 +5,7 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
 - Known (mapped to one uboat.net class): 63
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 543
+- Unknown: 541
 - uboat.net classes in the sourced CSV: 155
 - uboat.net classes with a known Wikidata counterpart: 67
 
@@ -87,8 +87,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 
 | Wikidata class | Item | Items in upload |
 |---|---|---|
-| R-class submarine | [Q732680](https://www.wikidata.org/wiki/Q732680) | 12 |
-| Type 42 guided missile destroyer | [Q1545471](https://www.wikidata.org/wiki/Q1545471) | 12 |
 | Arrogant-class third-rate ship of the line | [Q2975754](https://www.wikidata.org/wiki/Q2975754) | 12 |
 | Tribal-class destroyer | [Q953894](https://www.wikidata.org/wiki/Q953894) | 12 |
 | Q and R-class destroyer | [Q794661](https://www.wikidata.org/wiki/Q794661) | 12 |
@@ -866,6 +864,8 @@ The user has ruled these out because they predate the uboat.net WWII coverage.
 | Driver-class paddle sloop ([Q60791493](https://www.wikidata.org/wiki/Q60791493)) | 12 | Ruled out by the user as too early. Note: the class dates from the 1820s to 1840s. Some item names match CSV ships in other classes (Vixen and Virago in V destroyer; Styx in Algerine; Thunderbolt in T; Spiteful in S; Sphinx in Halcyon). One item is linked in the CSV to the uboat.net Algerine class. The overlap was not resolved before ruling out. |
 | Oberon-class submarine ([Q1124859](https://www.wikidata.org/wiki/Q1124859)) | 13 | Ruled out as too late for uboat.net. Note: six item names match uboat.net O class (class 43) ships (Oberon, Odin, Olympus, Orpheus, Osiris, Otus), but the pennants differ. Wikidata gives S09 to S18 (postwar Oberon class), and uboat.net gives N pennants for the same names. None of the items is linked. |
 | Gibraltar Group ([Q111942302](https://www.wikidata.org/wiki/Q111942302)) | 12 | Ruled out by the user as too early. Note: the group dates from the 1700s. Some item names match CSV ships in other classes (Hind in Modified Black Swan; Lively in L; Success in S destroyer; Rose in Flower; Solebay in Battle; Seahorse in S; Speedwell in Halcyon). None of the items is linked. The overlap was not resolved before ruling out. |
+| R-class submarine ([Q732680](https://www.wikidata.org/wiki/Q732680)) | 12 | Ruled out by the user as too early. Note: the class is WWI-era (R1 to R12, and USS R-3 and R-17). No item name matches a CSV ship, and none of the items is linked. |
+| Type 42 guided missile destroyer ([Q1545471](https://www.wikidata.org/wiki/Q1545471)) | 12 | Ruled out by the user as too late. Note: the items are postwar destroyers, but several names match WWII ships in other classes (Edinburgh in Belfast; Southampton, Glasgow and Birmingham in Southampton; Cardiff in Ceres; York; Liverpool, Manchester and Gloucester in Gloucester). None of the items is linked. The overlap was not resolved before ruling out. |
 
 ## Possible matches (name only, type differs)
 
