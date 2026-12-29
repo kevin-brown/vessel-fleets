@@ -5,7 +5,7 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
 - Known (mapped to one uboat.net class): 69
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 499
+- Unknown: 493
 - uboat.net classes in the sourced CSV: 155
 - uboat.net classes with a known Wikidata counterpart: 74
 
@@ -93,12 +93,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 
 | Wikidata class | Item | Items in upload |
 |---|---|---|
-| Caledonia-class first-rate ship of the line | [Q2975802](https://www.wikidata.org/wiki/Q2975802) | 9 |
-| Ramillies-class third-rate ship of the line | [Q4253311](https://www.wikidata.org/wiki/Q4253311) | 9 |
-| Fame-class third-rate ship of the line | [Q4253323](https://www.wikidata.org/wiki/Q4253323) | 9 |
-| Canopus-class second-rate ship of the line | [Q4252729](https://www.wikidata.org/wiki/Q4252729) | 9 |
-| Eclipse-class cruiser | [Q1281940](https://www.wikidata.org/wiki/Q1281940) | 9 |
-| Pelorus-class protected cruiser | [Q3211419](https://www.wikidata.org/wiki/Q3211419) | 9 |
 | Canadian River-class destroyer | [Q2975982](https://www.wikidata.org/wiki/Q2975982) | 8 |
 | Racer-class brig-sloop | [Q130389474](https://www.wikidata.org/wiki/Q130389474) | 8 |
 | Adventure-class fifth-rate frigate | [Q4686472](https://www.wikidata.org/wiki/Q4686472) | 8 |
@@ -866,6 +860,12 @@ The user has ruled these out because they predate the uboat.net WWII coverage.
 | Comus-class corvette ([Q4096954](https://www.wikidata.org/wiki/Q4096954)) | 9 | Ruled out by the user. Note: some item names match CSV ships in other classes (Cleopatra in Dido; Curacoa in Ceres; Champion in rescue tug). None of the items is linked. The overlap was not resolved before ruling out. |
 | Porcupine-class post ship ([Q7230017](https://www.wikidata.org/wiki/Q7230017)) | 9 | Ruled out by the user. Note: some item names match CSV ships in other classes (Penelope in Arethusa; Crocodile in Alligator; Pelican in Egret; Porcupine in P submarine; Champion in rescue tug). None of the items is linked. The overlap was not resolved before ruling out. |
 | Monmouth-class armored cruiser ([Q2587107](https://www.wikidata.org/wiki/Q2587107)) | 9 | Ruled out by the user. Note: some item names match CSV ships in other classes (Cumberland, Cornwall, Kent, Berwick and Suffolk in Kent; Lancaster in Town). None of the items is linked. The overlap was not resolved before ruling out. |
+| Caledonia-class first-rate ship of the line ([Q2975802](https://www.wikidata.org/wiki/Q2975802)) | 9 | Ruled out by the user. Note: two item names match CSV ships in other classes (Neptune in Leander; Trafalgar in Battle). None of the items is linked. |
+| Ramillies-class third-rate ship of the line ([Q4253311](https://www.wikidata.org/wiki/Q4253311)) | 9 | Ruled out by the user. Note: the CSV's Robust row (uboat 7490) is already linked to one item in this class (Q4040216, status new_pennant_unverified_item), and that link is not changed. No other item is linked. The overlap was not resolved before ruling out. |
+| Fame-class third-rate ship of the line ([Q4253323](https://www.wikidata.org/wiki/Q4253323)) | 9 | Ruled out by the user. Note: some item names match CSV ships in other classes (Hero in H destroyer; Illustrious; Royal Oak in Royal Sovereign; York in York). None of the items is linked. |
+| Canopus-class second-rate ship of the line ([Q4252729](https://www.wikidata.org/wiki/Q4252729)) | 9 | Ruled out by the user. No item name matches a CSV ship, and none of the items is linked. |
+| Eclipse-class cruiser ([Q1281940](https://www.wikidata.org/wiki/Q1281940)) | 9 | Ruled out by the user. Note: some item names match CSV ships in other classes (Diana in D destroyer; Dido; Isis in I; Juno in J; Venus in V destroyer). None of the items is linked. |
+| Pelorus-class protected cruiser ([Q3211419](https://www.wikidata.org/wiki/Q3211419)) | 9 | Ruled out by the user. Note: some item names match CSV ships in other classes (Pandora in P submarine; Pelorus in Algerine; Perseus in Colossus). None of the items is linked. |
 
 ## Possible matches (name only, type differs)
 
