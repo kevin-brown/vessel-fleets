@@ -27,7 +27,7 @@ Linked by class mapping,Q1565351,HMS Shalimar,S-class submarine,3458,Shalimar,S,
 Linked by class mapping,Q1565348,HMS Seneschal,S-class submarine,3469,Seneschal,S,Submarine,P 255,,1,0,Q1565348
 No uboat.net name match,Q1565355,HMS Shark,,,,,,,,0,,
 "Name only, no class label",Q1565360,HMS Sickle,,3442,Sickle,S,Submarine,P 224,Jun 1944,1,1,Q1565360
-"Name only, no class label",Q1565370,HMS Snapper,,3425,Snapper,S,Submarine,N 39,12 Feb 1941,1,2,
+"Name only, no class label",Q1565370,HMS Snapper,,3425,Snapper,S,Submarine,N 39,12 Feb 1941,1,2,Q1565370
 Linked by class mapping,Q1565399,HMS Sportsman,S-class submarine,3447,Sportsman,S,Submarine,P 229,,1,0,Q1565399
 Linked by class mapping,Q1565402,HMS Springer,S-class submarine,3477,Springer,S,Submarine,P 264,,1,0,Q1565402
 "Name only, no class label",Q1565414,HMS Starfish,,3421,Starfish,S,Submarine,19 S,9 Jan 1940,1,1,
@@ -388,7 +388,7 @@ No uboat.net name match,Q5634167,HMS Saint Lucia,,,,,,,,0,,
 No uboat.net name match,Q5634199,HMS Sandfly,Beagle-class schooner,,,,,,,0,,
 No uboat.net name match,Q5634270,HMS Sealark,,,,,,,,0,,
 No uboat.net name match,Q5634318,HMS Shelburne,,,,,,,,0,,
-"Name only, no class label",Q5634364,HMS Snapper,,3425,Snapper,S,Submarine,N 39,12 Feb 1941,1,2,
+"Name only, no class label",Q5634364,HMS Snapper,,3425,Snapper,S,Submarine,N 39,12 Feb 1941,1,2,Q1565370
 "Name only, no class label",Q5634395,HMS Speedy,,3683,Speedy,Halcyon,Minesweeper,J 17,,1,3,
 No uboat.net name match,Q5634445,HMS St John,,,,,,,,0,,
 No uboat.net name match,Q5634448,HMS St Lawrence,,,,,,,,0,,
@@ -993,7 +993,7 @@ No uboat.net name match,Q105657899,HMS George,,,,,,,,0,,
 No uboat.net name match,Q106194301,HMS Camilla,,,,,,,,0,,
 No uboat.net name match,Q106282290,HMS Tavistock,Merlin-class sloop-of-war,,,,,,,0,,
 No uboat.net name match,Q106707485,HMS Favorite,Cormorant-class sloop-of-war,,,,,,,0,,
-"Name only, no class label",Q107242126,HMS Tweed,,113,Tweed,River,Frigate,K 250,7 Jan 1944,1,3,
+"Name only, no class label",Q107242126,HMS Tweed,,113,Tweed,River,Frigate,K 250,7 Jan 1944,1,3,Q96380148
 No uboat.net name match,Q107348705,HMS Demerara,,,,,,,,0,,
 No uboat.net name match,Q107571121,HMS Wolf,,,,,,,,0,,
 No uboat.net name match,Q107720882,HMS Bulldog,,,,,,,,0,,
@@ -1362,10 +1362,10 @@ Class conflicts,Q96380100,HMS Amethyst,Minerve-class frigate,6295,Amethyst,No sp
 Confirmed by user (spot check),Q96380107,HMS Chelmer,River-class frigate,125,Chelmer,River,Frigate,K 221,,1,1,Q96380107
 Linked by class mapping,Q96380108,HMS Cuckmere,River-class frigate,110,Cuckmere,River,Frigate,K 299,,1,0,Q96380108
 Linked by class mapping,Q96380118,HMS Lagan,River-class frigate,99,Lagan,River,Frigate,K 259,,1,0,Q96380118
-"Name only, no class label",Q96380116,HMS Itchen,,100,Itchen,River,Frigate,K 227,23 Sep 1943,1,2,
+"Name only, no class label",Q96380116,HMS Itchen,,100,Itchen,River,Frigate,K 227,23 Sep 1943,1,2,Q96380116
 "Name only, no class label",Q96380123,HMS Mourne,,104,Mourne,River,Frigate,K 261,15 Jun 1944,1,1,Q96380123
 Confirmed by user (spot check),Q96380141,HMS Teviot,River-class frigate,109,Teviot,River,Frigate,K 222,,1,1,Q96380141
-"Name only, no class label",Q96380148,HMS Tweed,,113,Tweed,River,Frigate,K 250,7 Jan 1944,1,3,
+"Name only, no class label",Q96380148,HMS Tweed,,113,Tweed,River,Frigate,K 250,7 Jan 1944,1,3,Q96380148
 No uboat.net name match,Q97358474,HMS Stag,,,,,,,,0,,
 No uboat.net name match,Q106391269,HMS Cyclops,Cyclops-class frigate,,,,,,,0,,
 No uboat.net name match,Q108166671,HMS Bucephalus,,,,,,,,0,,
@@ -1837,7 +1837,7 @@ No uboat.net name match,Q5634082,HMS Rocket,Rocket-class destroyer,,,,,,,0,,
 Class conflicts,Q5634182,HMS Salmon,Salmon-class destroyer,3424,Salmon,S,Submarine,N 65,16 Jul 1940,1,0,
 No uboat.net name match,Q5634311,HMS Shark,A-class destroyer; Rocket-class destroyer,,,,,,,0,,
 "Type only (weak, not a match)",Q5634351,HMS Skate,Sturgeon-class destroyer,4233,Skate,Admiralty R,Destroyer,H 39,,1,1,
-Class conflicts,Q5634368,HMS Snapper,A-class destroyer; Salmon-class destroyer,3425,Snapper,S,Submarine,N 39,12 Feb 1941,1,2,
+Class conflicts,Q5634368,HMS Snapper,A-class destroyer; Salmon-class destroyer,3425,Snapper,S,Submarine,N 39,12 Feb 1941,1,2,Q1565370
 No uboat.net name match,Q5634412,HMS Spitfire,A-class destroyer; Swordfish-class destroyer,,,,,,,0,,
 Class conflicts,Q5634468,HMS Starfish,Sturgeon-class destroyer,3421,Starfish,S,Submarine,19 S,9 Jan 1940,1,1,
 Class conflicts,Q5634498,HMS Sturgeon,Sturgeon-class destroyer,3418,Sturgeon,S,Submarine,N 73,,1,0,
@@ -2242,7 +2242,7 @@ No uboat.net name match,Q15265234,HMS Ostrich,C-class destroyer; Gipsy-class des
 Class conflicts,Q16208139,HMS Albatross,C-class destroyer,7294,Albatross,No specific class (Repair Ship),Repair Ship,I 22,,1,2,
 Class conflicts,Q16222778,HMS Starfish,R-class destroyer,3421,Starfish,S,Submarine,19 S,9 Jan 1940,1,1,
 No uboat.net name match,Q16222904,HMS Scythe,S-class destroyer,,,,,,,0,,
-"Name only, no class label",Q16222923,HMS Itchen,,100,Itchen,River,Frigate,K 227,23 Sep 1943,1,2,
+"Name only, no class label",Q16222923,HMS Itchen,,100,Itchen,River,Frigate,K 227,23 Sep 1943,1,2,Q96380116
 No uboat.net name match,Q16222920,HMS Arun,River-class destroyer,,,,,,,0,,
 No uboat.net name match,Q16222926,HMS Liffey,River-class destroyer,,,,,,,0,,
 No uboat.net name match,Q16222927,HMS Moy,River-class destroyer; River-class destroyer (1903),,,,,,,0,,
@@ -3884,7 +3884,7 @@ No uboat.net name match,Q131369588,HMS Plumper,Bold-class gun-brig,,,,,,,0,,
 No uboat.net name match,Q131369598,HMS Clinker,Bold-class gun-brig,,,,,,,0,,
 No uboat.net name match,Q131369599,HMS Pelter,Bold-class gun-brig,,,,,,,0,,
 No uboat.net name match,Q131369596,HMS Adder,,,,,,,,0,,
-Class conflicts,Q131369605,HMS Snapper,Bold-class gun-brig,3425,Snapper,S,Submarine,N 39,12 Feb 1941,1,2,
+Class conflicts,Q131369605,HMS Snapper,Bold-class gun-brig,3425,Snapper,S,Submarine,N 39,12 Feb 1941,1,2,Q1565370
 No uboat.net name match,Q131369659,HMS Pelter,Conquest-class gun-brig,,,,,,,0,,
 Class conflicts,Q131369657,HMS Aimwell,Conquest-class gun-brig,7405,Aimwell,Favourite,Rescue Tug,W 113,,1,0,Q131369657
 No uboat.net name match,Q131369667,HMS Plumper,Conquest-class gun-brig,,,,,,,0,,
@@ -4506,7 +4506,7 @@ No uboat.net name match,Q5634520,HMS Surprise,Leda-class fifth-rate frigate,,,,,
 No uboat.net name match,Q5634554,HMS Syren,Amazon-class fifth-rate frigate,,,,,,,0,,
 No uboat.net name match,Q5634598,HMS Terpsichore,Amazon-class fifth-rate frigate,,,,,,,0,,
 Class conflicts,Q5634611,HMS Thames,Richmond-class fifth-rate frigate,7477,Thames,No specific class (Rescue Tug),Rescue Tug,,,2,1,
-"Name only, no class label",Q5634719,HMS Tweed,,113,Tweed,River,Frigate,K 250,7 Jan 1944,1,3,
+"Name only, no class label",Q5634719,HMS Tweed,,113,Tweed,River,Frigate,K 250,7 Jan 1944,1,3,Q96380148
 No uboat.net name match,Q5634744,HMS Unicorn,Pallas-class fifth-rate frigate,,,,,,,0,,
 No uboat.net name match,Q5634814,HMS Vengeance,Vengeance class frigate; Vengeance-class frigate,,,,,,,0,,
 No uboat.net name match,Q5634819,HMS Venus,Venus-class fifth-rate frigate,,,,,,,0,,
@@ -4917,7 +4917,7 @@ No uboat.net name match,Q130391625,HMS Conquest,Comus-class corvette,,,,,,,0,,
 Class conflicts,Q130417064,HMS Spartan,Spartan-class corvette,4025,Spartan,Bellona,Light cruiser,95,29 Jan 1944,1,1,
 No uboat.net name match,Q130609943,HMS Niemen,Atholl-class corvette,,,,,,,0,,
 No uboat.net name match,Q130609950,HMS Ranger,Atholl-class corvette,,,,,,,0,,
-Class conflicts,Q130609955,HMS Tweed,Atholl-class corvette,113,Tweed,River,Frigate,K 250,7 Jan 1944,1,3,
+Class conflicts,Q130609955,HMS Tweed,Atholl-class corvette,113,Tweed,River,Frigate,K 250,7 Jan 1944,1,3,Q96380148
 Class conflicts,Q130609962,HMS Crocodile,Atholl-class corvette,7536,Crocodile,Alligator,Tug,W 88,,1,1,
 No uboat.net name match,Q130609966,HMS Nimrod,Atholl-class corvette,,,,,,,0,,
 Class conflicts,Q130614255,HMS Euryalus,Bacchante-class corvette,4011,Euryalus,Dido,Light cruiser,42,,1,1,
