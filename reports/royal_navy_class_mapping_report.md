@@ -5,7 +5,7 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
 - Known (mapped to one uboat.net class): 59
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 585
+- Unknown: 584
 - uboat.net classes in the sourced CSV: 155
 - uboat.net classes with a known Wikidata counterpart: 61
 
@@ -84,7 +84,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | Wikidata class | Item | Items in upload |
 |---|---|---|
 | 24-class sloop-of-war | [Q4631912](https://www.wikidata.org/wiki/Q4631912) | 22 |
-| Type 15 frigate | [Q3486743](https://www.wikidata.org/wiki/Q3486743) | 22 |
 | Laforey-class destroyer | [Q1681595](https://www.wikidata.org/wiki/Q1681595) | 21 |
 | Confounder-class gun-brig | [Q118640119](https://www.wikidata.org/wiki/Q118640119) | 21 |
 | Merlin-class sloop-of-war | [Q6819748](https://www.wikidata.org/wiki/Q6819748) | 21 |
@@ -869,6 +868,7 @@ The user has ruled these out because they predate the uboat.net WWII coverage.
 | Leander-class frigate ([Q1810627](https://www.wikidata.org/wiki/Q1810627)) | 25 | Ruled out by the user as too late. Note: the 25 upload items are mostly WWII ships (Ajax, Achilles, Penelope, Aurora, Arethusa and others), not 1960s frigates. None is linked in the CSV, and the uboat.net Leander class (class 67) is linked to other Wikidata items. The Possible matches entry is unchanged. |
 | Acacia-class sloop-of-war ([Q113613518](https://www.wikidata.org/wiki/Q113613518)) | 24 | Ruled out by the user as too early, and removed from the list. Note: the 24 upload items are WWII-era ships (Anemone, Aster, Daffodil, Dahlia, Daphne, Honeysuckle), so this is not a pre-WWII case. No CSV links to these items were checked in this entry. |
 | Ruler-class escort carrier ([Q3024444](https://www.wikidata.org/wiki/Q3024444)) | 23 | Ruled out by the user as not on uboat.net. Note: the 23 upload items are WWII-era escort carriers (Reaper, Ameer, Arbiter, Emperor, Speaker, Nabob). This was not checked against the uboat.net pages in this entry. |
+| Type 15 frigate ([Q3486743](https://www.wikidata.org/wiki/Q3486743)) | 22 | Ruled out by the user as too late. Note: the 22 upload items are postwar Type 15 frigates (Ulysses, Undaunted, Rapid, Rocket, Grenville and others), and none is linked in the CSV. |
 
 ## Possible matches (name only, type differs)
 
