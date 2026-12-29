@@ -5,7 +5,7 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
 - Known (mapped to one uboat.net class): 64
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 519
+- Unknown: 514
 - uboat.net classes in the sourced CSV: 155
 - uboat.net classes with a known Wikidata counterpart: 69
 
@@ -88,11 +88,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 
 | Wikidata class | Item | Items in upload |
 |---|---|---|
-| Téméraire-class third-rate ship of the line | [Q2240070](https://www.wikidata.org/wiki/Q2240070) | 10 |
-| Vanguard-class second-rate ship of the line | [Q4266917](https://www.wikidata.org/wiki/Q4266917) | 10 |
-| B-class submarine | [Q2975771](https://www.wikidata.org/wiki/Q2975771) | 10 |
-| Speaker-class frigate | [Q115803482](https://www.wikidata.org/wiki/Q115803482) | 10 |
-| Type 16 frigate | [Q3486737](https://www.wikidata.org/wiki/Q3486737) | 10 |
 | G and H-class destroyer | [Q581627](https://www.wikidata.org/wiki/Q581627) | 9 |
 | Artois-class fifth-rate frigate | [Q11711076](https://www.wikidata.org/wiki/Q11711076) | 9 |
 | Conway-class post ship | [Q5166690](https://www.wikidata.org/wiki/Q5166690) | 9 |
@@ -866,6 +861,11 @@ The user has ruled these out because they predate the uboat.net WWII coverage.
 | Serpent-class bomb vessel ([Q118581527](https://www.wikidata.org/wiki/Q118581527)) | 10 | Ruled out by the user as too early. Note: the class dates from the 1800s. Two item names match CSV ships in other classes (Terror in Erebus; Comet in MS trawler). None of the items is linked. The overlap was not resolved before ruling out. |
 | Bloodhound-class gun-brig ([Q130397149](https://www.wikidata.org/wiki/Q130397149)) | 10 | Ruled out by the user as too early. Note: the class dates from the 1800s. Some item names match CSV ships in other classes (Vixen in V destroyer and tug; Jackal in J; Snipe and Starling in Modified Black Swan). None of the items is linked. The overlap was not resolved before ruling out. |
 | Aubrietia-class sloop-of-war ([Q4819065](https://www.wikidata.org/wiki/Q4819065)) | 10 | Ruled out by the user as too early for uboat.net. Note: the items are WWII-era sloops, not a pre-WWII class. Eight item names (Heather, Salvia, Tamarisk, Tulip, Hibiscus, Montbretia, Polyanthus and others) match CSV ships in the uboat.net Flower class (WWII corvettes). None of the items is linked. The overlap was not resolved before ruling out. |
+| Téméraire-class third-rate ship of the line ([Q2240070](https://www.wikidata.org/wiki/Q2240070)) | 10 | Ruled out by the user. Note: the class dates from the 1790s and 1800s. No item name matches a CSV ship, and none of the items is linked. |
+| Vanguard-class second-rate ship of the line ([Q4266917](https://www.wikidata.org/wiki/Q4266917)) | 10 | Ruled out by the user. Note: the class dates from the 1800s. Two item names match CSV ships in other classes (Goliath in Rescue Tug; Superb in Minotaur). None of the items is linked. |
+| B-class submarine ([Q2975771](https://www.wikidata.org/wiki/Q2975771)) | 10 | Ruled out by the user. Note: the class is WWI-era (B3 to B11). No item name matches a CSV ship, and none of the items is linked. |
+| Speaker-class frigate ([Q115803482](https://www.wikidata.org/wiki/Q115803482)) | 10 | Ruled out by the user. Note: two item names match CSV ships in other classes (Fairfax in Wickes; York in York). None of the items is linked. |
+| Type 16 frigate ([Q3486737](https://www.wikidata.org/wiki/Q3486737)) | 10 | Ruled out by the user. Note: the items carry WWII T-class destroyer names (Tuscan, Teazer, Tenacious, Termagant, Terpsichore and others), and seven of them are already linked in the CSV to the uboat.net T (destroyer) class. The overlap was not resolved before ruling out. |
 
 ## Possible matches (name only, type differs)
 
