@@ -24,15 +24,15 @@ A match needs both: the Wikidata item's class label contains the uboat.net class
 | Type only (weak) | 71 | Only the generic type word agrees. Not a match. CSV only. |
 | Name only, no class label cached | 480 | Needs a class label before it can be matched. CSV only. |
 | Class conflicts | 668 | Probably a different ship. CSV only. |
-| Confirmed by user (spot check) | 26 | Checked and confirmed. See the Confirmed section. |
+| Confirmed by user (spot check) | 27 | Checked and confirmed. See the Confirmed section. |
 | Linked by class mapping | 65 | Linked through the class mapping, not individually confirmed. See its section. |
-| Rejected by user (spot check) | 5 | Checked and not a match. CSV only. |
+| Rejected by user (spot check) | 4 | Checked and not a match. CSV only. |
 | No uboat.net name match | 3675 | CSV only. |
 | **Total** | **5054** | |
 
 The full list for all 5,054 items is in `reports/royal_navy_no_pennant_class_matches.csv`.
 
-## Confirmed by user (26)
+## Confirmed by user (27)
 
 Confirmed in a spot check. Each Wikidata item and uboat.net ship is recorded in `reports/royal_navy_sourced_pennants.csv`, with status `new_pennant`. Nothing has been written to Wikidata, and no QuickStatements batch has been made.
 
@@ -62,6 +62,7 @@ Confirmed in a spot check. Each Wikidata item and uboat.net ship is recorded in 
 | Q375629 | HMS Porcupine | O and P-class destroyer | [4496.html](https://uboat.net/allies/warships/ship/4496.html) | P | Destroyer | G 93 |
 | Q11178068 | HMS Cotswold | Hunt-class destroyer | [4616.html](https://uboat.net/allies/warships/ship/4616.html) | Hunt (Type I) | Escort destroyer | L 54 |
 | Q11861023 | HMS Pytchley | Hunt-class destroyer | [4626.html](https://uboat.net/allies/warships/ship/4626.html) | Hunt (Type I) | Escort destroyer | L 92 |
+| Q4346356 | HMS Galatea | Arethusa-class light cruiser | [4006.html](https://uboat.net/allies/warships/ship/4006.html) | Arethusa | Light cruiser | 71 |
 | Q12790640 | HMS Bugloss | Flower-class corvette | [5599.html](https://uboat.net/allies/warships/ship/5599.html) | Flower (rev.) | Corvette | K 306 |
 | Q104789884 | HMS Maiden Castle | Castle-class corvette | [7914.html](https://uboat.net/allies/warships/ship/7914.html) | Castle | Corvette | K 443 |
 
@@ -75,6 +76,7 @@ Built from the confirmed pairs above. Each Wikidata class label is matched to th
 | Grimsby-class sloop-of-war | Grimsby | Sloop | 2 | yes (sloop) |
 | Hunt-class destroyer | Hunt (Type I) | Escort destroyer | 2 | yes (destroyer) |
 | S-class submarine | S | Submarine | 2 | yes (submarine) |
+| Arethusa-class light cruiser | Arethusa | Light cruiser | 1 | yes (cruiser) |
 | British U-class submarine | U | Submarine | 1 | yes (submarine) |
 | Castle-class corvette | Castle | Corvette | 1 | yes (corvette) |
 | Flower-class corvette | Flower (rev.) | Corvette | 1 | yes (corvette) |
@@ -83,7 +85,7 @@ Built from the confirmed pairs above. Each Wikidata class label is matched to th
 | U-class submarine | U | Submarine | 1 | yes (submarine) |
 | V-class submarine | V | Submarine | 1 | yes (submarine) |
 
-These 11 label-to-type pairs come from 26 confirmed items. Other classes, such as Tribal, Hunt, Flower, Black Swan, Arethusa, Dido and Royal Sovereign, have no confirmation yet and are not mapped. A label can match a type word without being the same class, so each new match still needs a confirmation.
+These 12 label-to-type pairs come from 27 confirmed items. Other classes, such as Tribal, Hunt, Flower, Black Swan, Arethusa, Dido and Royal Sovereign, have no confirmation yet and are not mapped. A label can match a type word without being the same class, so each new match still needs a confirmation.
 
 
 ## Linked by class mapping (65)
