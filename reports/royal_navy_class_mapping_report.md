@@ -5,7 +5,7 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
 - Known (mapped to one uboat.net class): 72
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 453
+- Unknown: 452
 - uboat.net classes in the sourced CSV: 155
 - uboat.net classes with a known Wikidata counterpart: 77
 
@@ -96,7 +96,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 
 | Wikidata class | Item | Items in upload |
 |---|---|---|
-| Porpoise-class attack submarine | [Q2366375](https://www.wikidata.org/wiki/Q2366375) | 7 |
 | Diadem-class protected cruiser | [Q993960](https://www.wikidata.org/wiki/Q993960) | 7 |
 | Adonis-class schooner | [Q4684540](https://www.wikidata.org/wiki/Q4684540) | 7 |
 | Tribal-class frigate | [Q3486771](https://www.wikidata.org/wiki/Q3486771) | 7 |
@@ -866,6 +865,7 @@ The user has ruled these out because they predate the uboat.net WWII coverage.
 | Orlando-class armored cruiser ([Q2504523](https://www.wikidata.org/wiki/Q2504523)) | 7 | Ruled out by the user. Note: some item names match CSV ships in other classes (Aurora and Galatea in Arethusa; Narcissus in Flower; Undaunted in U destroyer). None of the items is linked. |
 | Daring-class destroyer ([Q2031756](https://www.wikidata.org/wiki/Q2031756)) | 7 | Ruled out by the user as too late. Note: six item names (Defender, Dainty, Daring, Delight, Diamond, Diana) match CSV ships in the uboat.net D (destroyer) class, whose rows are not yet linked to any Wikidata item. Pennants on the items (D114, D108, D05, D119, D35, D126) are not checked against uboat.net. None of the items is linked. |
 | Daring-class destroyer ([Q1165902](https://www.wikidata.org/wiki/Q1165902)) | 2 | Ruled out by the user as too late. Note: both item names (Daring and Decoy) match CSV ships in the uboat.net D (destroyer) class, whose rows are not yet linked to any Wikidata item. None of the items is linked. |
+| Porpoise-class attack submarine ([Q2366375](https://www.wikidata.org/wiki/Q2366375)) | 7 | Ruled out by the user as too late. Note: four item names match CSV ships in other classes (Porpoise, Narwhal and Rorqual in the Porpoise class; Sealion in S submarine). The items carry postwar S-pennants (S01 to S08), which differ from the uboat.net pennants. None of the items is linked. |
 
 ## Possible matches (name only, type differs)
 
