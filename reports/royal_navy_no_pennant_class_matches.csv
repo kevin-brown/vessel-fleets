@@ -771,7 +771,7 @@ Name and class match,Q130583118,HMS Kale,River-class frigate,98,Kale,River,Friga
 Name and class match,Q130583122,HMS Ness,River-class frigate,102,Ness,River,Frigate,K 219,,1,2,
 Name and class match,Q130583134,HMS Rother,River-class frigate,90,Rother,River,Frigate,K 224,,1,2,
 Name and class match,Q130583142,HMS Test,River-class frigate,96,Test,River,Frigate,K 239,,1,1,
-Name and class match,Q130583149,HMS Trent,River-class frigate,145,Trent,River,Frigate,K 243,,1,3,
+Confirmed by user (spot check),Q130583149,HMS Trent,River-class frigate,145,Trent,River,Frigate,K 243,,1,2,Q130583149
 Name and class match,Q130583173,HMS Wear,River-class frigate,97,Wear,River,Frigate,K 230,,1,2,
 Name and class match,Q130583186,HMS Braid,River-class frigate,150,Braid,River,Frigate,K 263,,1,1,Q130583186
 Name and class match,Q130583192,HMS Dovey,River-class frigate,7893,Dovey,River,Frigate,K 523,,1,1,Q130583192
@@ -4580,7 +4580,7 @@ No uboat.net name match,Q109657294,HMS Seringapatam,Seringapatam-class fifth-rat
 Class conflicts,Q110245516,HMS Nymphe,Lively-class fifth-rate frigate,3940,Nymphe,Modified Black Swan,Sloop,U 84,,1,2,
 No uboat.net name match,Q110618282,HMS Resistance,,,,,,,,0,,
 Class conflicts,Q5634623,HMS Thisbe,Enterprise-class sixth-rate frigate,3758,Thisbe,Algerine,Minesweeper,J 302,,1,0,
-"Type only (weak, not a match)",Q5634679,HMS Trent,Coventry-class sixth-rate frigate,145,Trent,River,Frigate,K 243,,1,3,
+"Type only (weak, not a match)",Q5634679,HMS Trent,Coventry-class sixth-rate frigate,145,Trent,River,Frigate,K 243,,1,2,Q130583149
 Class conflicts,Q5634688,HMS Triton,Mermaid-class sixth-rate frigate,3484,Triton,T,Submarine,N 15,18 Dec 1940,1,2,
 No uboat.net name match,Q5634743,HMS Unicorn,Lyme-class frigate,,,,,,,0,,
 No uboat.net name match,Q5634792,HMS Valeur,,,,,,,,0,,
@@ -4711,7 +4711,7 @@ No uboat.net name match,Q122151227,HMS Scamander,Scamander-class fifth-rate frig
 No uboat.net name match,Q123134748,HMS Blanche,,,,,,,,0,,
 No uboat.net name match,Q123244030,HMS Stag,Apollo-class fifth-rate frigate,,,,,,,0,,
 No uboat.net name match,Q123481870,HMS Pallas,Apollo-class fifth-rate frigate,,,,,,,0,,
-"Type only (weak, not a match)",Q123631161,HMS Trent,Amazon-class fifth-rate frigate,145,Trent,River,Frigate,K 243,,1,3,
+"Type only (weak, not a match)",Q123631161,HMS Trent,Amazon-class fifth-rate frigate,145,Trent,River,Frigate,K 243,,1,2,Q130583149
 No uboat.net name match,Q123677498,HMS Alpheus,Scamander-class fifth-rate frigate,,,,,,,0,,
 No uboat.net name match,Q124032031,HMS Endymion,,,,,,,,0,,
 No uboat.net name match,Q124040413,HMS Euphrates,Scamander-class fifth-rate frigate,,,,,,,0,,

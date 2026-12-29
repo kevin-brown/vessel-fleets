@@ -66,9 +66,9 @@ uboat.net row: [145](https://uboat.net/allies/warships/ship/145.html), class Riv
 
 | Wikidata item | Wikidata name | Wikidata class | Match | Items sharing this uboat.net row |
 |---|---|---|---|---|
-| [Q130583149](https://www.wikidata.org/wiki/Q130583149) | HMS Trent | River-class frigate | Name and class match | 3 |
-| [Q123631161](https://www.wikidata.org/wiki/Q123631161) | HMS Trent | Amazon-class fifth-rate frigate | Type only (weak, not a match) | 3 |
-| [Q5634679](https://www.wikidata.org/wiki/Q5634679) | HMS Trent | Coventry-class sixth-rate frigate | Type only (weak, not a match) | 3 |
+| [Q130583149](https://www.wikidata.org/wiki/Q130583149) | HMS Trent | River-class frigate | Confirmed by user (spot check) | 2 |
+| [Q123631161](https://www.wikidata.org/wiki/Q123631161) | HMS Trent | Amazon-class fifth-rate frigate | Type only (weak, not a match) | 2 |
+| [Q5634679](https://www.wikidata.org/wiki/Q5634679) | HMS Trent | Coventry-class sixth-rate frigate | Type only (weak, not a match) | 2 |
 
 ## 5. HMS Chelmer (2 items)
 
