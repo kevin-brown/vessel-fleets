@@ -1008,3 +1008,7 @@ Total: 40 possible links. With an example: 10. Without: 30.
 | Erebus-class monitor ([Q166083](https://www.wikidata.org/wiki/Q166083)) | Erebus (Monitor) | none | none |
 | Maidstone-class fifth-rate frigate ([Q106972528](https://www.wikidata.org/wiki/Q106972528)) | Maidstone (Destroyer Depot Ship) | [HMS Maidstone Q5633261](https://www.wikidata.org/wiki/Q5633261) | [Maidstone 7275](https://uboat.net/allies/warships/ship/7275.html), F 44 |
 | Castle-class naval trawler ([Q4027435](https://www.wikidata.org/wiki/Q4027435)) | Castle (Corvette) | none | none |
+
+## Example pairs rejected by user
+
+All ten example pairs above were rejected by the user as not the same ship. They are recorded as rejected and no class link is made from them.
