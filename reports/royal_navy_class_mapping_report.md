@@ -5,7 +5,7 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
 - Known (mapped to one uboat.net class): 57
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 602
+- Unknown: 599
 - uboat.net classes in the sourced CSV: 155
 - uboat.net classes with a known Wikidata counterpart: 56
 
@@ -81,9 +81,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 
 | Wikidata class | Item | Items in upload |
 |---|---|---|
-| Leda-class fifth-rate frigate | [Q6512523](https://www.wikidata.org/wiki/Q6512523) | 44 |
-| 1745 Establishment Group | [Q4552789](https://www.wikidata.org/wiki/Q4552789) | 42 |
-| Vengeur-class third-rate ship of the line | [Q4267740](https://www.wikidata.org/wiki/Q4267740) | 40 |
 | Buckley-class destroyer escort | [Q999831](https://www.wikidata.org/wiki/Q999831) | 40 |
 | L-class submarine | [Q2520129](https://www.wikidata.org/wiki/Q2520129) | 34 |
 | H-class submarine | [Q2975881](https://www.wikidata.org/wiki/Q2975881) | 34 |
@@ -872,6 +869,9 @@ The user has ruled these out because they predate the uboat.net WWII coverage.
 | Cherokee-class brig-sloop ([Q1070297](https://www.wikidata.org/wiki/Q1070297)) | 102 | Predates uboat.net's WWII coverage (19th-century brig-sloops). Some items carry only this class in the upload but have WWII names (for example Woodlark, Redpole, Rinaldo, Lyra, Parthian), so check those before linking. |
 | 1706 Establishment ([Q4474805](https://www.wikidata.org/wiki/Q4474805)) | 56 | Predates uboat.net's WWII coverage (18th-century establishment), so not on uboat.net. |
 | Archer-class gun-brig (1804 batch) ([Q118640101](https://www.wikidata.org/wiki/Q118640101)) | 46 | Predates uboat.net's WWII coverage (1804 gun-brigs), so not on uboat.net. |
+| Leda-class fifth-rate frigate ([Q6512523](https://www.wikidata.org/wiki/Q6512523)) | 44 | Predates uboat.net's WWII coverage (18th-century frigates), so not on uboat.net. |
+| 1745 Establishment Group ([Q4552789](https://www.wikidata.org/wiki/Q4552789)) | 42 | Predates uboat.net's WWII coverage (18th-century establishment), so not on uboat.net. |
+| Vengeur-class third-rate ship of the line ([Q4267740](https://www.wikidata.org/wiki/Q4267740)) | 40 | Predates uboat.net's WWII coverage (18th-century ships of the line), so not on uboat.net. |
 
 ## Possible matches (name only, type differs)
 
