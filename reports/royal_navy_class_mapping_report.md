@@ -3,11 +3,11 @@
 Wikipedia ship classes here are the Wikidata vessel-class items (property P289) on the Royal Navy ship items in the uploaded file, labelled from the uploaded class labels file. A class counts as known only where a user-confirmed Wikidata pair shows which uboat.net class it corresponds to. Everything else is unknown.
 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
-- Known (mapped to one uboat.net class): 46
+- Known (mapped to one uboat.net class): 47
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 624
+- Unknown: 623
 - uboat.net classes in the sourced CSV: 155
-- uboat.net classes with a known Wikidata counterpart: 45
+- uboat.net classes with a known Wikidata counterpart: 46
 
 ## Known Wikidata class to uboat.net class
 
@@ -26,6 +26,7 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | Bittern-class sloop-of-war | [Q4919054](https://www.wikidata.org/wiki/Q4919054) | Bittern | 2 |
 | Black Swan-class sloop | [Q879981](https://www.wikidata.org/wiki/Q879981) | Black Swan | 27 |
 | Bridgewater-class sloop-of-war | [Q4353787](https://www.wikidata.org/wiki/Q4353787) | Bridgewater | 2 |
+| Caldwell-class destroyer | [Q928631](https://www.wikidata.org/wiki/Q928631) | Caldwell | 2 |
 | Caledon-class light cruiser | [Q4273039](https://www.wikidata.org/wiki/Q4273039) | Caledon | 2 |
 | Captain-class frigate | [Q3793595](https://www.wikidata.org/wiki/Q3793595) | Captain | 69 |
 | Castle-class corvette | [Q3211329](https://www.wikidata.org/wiki/Q3211329) | Castle | 27 |
@@ -534,7 +535,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | Mars-class third-rate ship of the line | [Q4252766](https://www.wikidata.org/wiki/Q4252766) | 2 |
 | Pompée-class third-rate ship of the line | [Q2271558](https://www.wikidata.org/wiki/Q2271558) | 2 |
 | Boyne-class second-rate ship of the line | [Q2975786](https://www.wikidata.org/wiki/Q2975786) | 2 |
-| Caldwell-class destroyer | [Q928631](https://www.wikidata.org/wiki/Q928631) | 2 |
 | Ardent-class destroyer | [Q639007](https://www.wikidata.org/wiki/Q639007) | 2 |
 | Blake-class protected cruiser | [Q881241](https://www.wikidata.org/wiki/Q881241) | 2 |
 | Temple-class third-rate ship of the line | [Q7698413](https://www.wikidata.org/wiki/Q7698413) | 2 |
@@ -854,7 +854,7 @@ Each uboat.net class in the sourced CSV, with its number of ships. Marked as hav
 
 A class is likely when the uboat.net class name equals the Wikidata class name, and the uboat.net type (from its class page) agrees with the type word in the Wikidata label. Nothing here is linked or confirmed. Each sample pair is one unlinked Wikidata item with the same name as an unlinked uboat.net ship in the matching class. Please confirm one sample per class before any class is used for matching.
 
-Likely pairs: 11. With a sample ship: 0. Without: 11.
+Likely pairs: 10. With a sample ship: 0. Without: 10.
 
 Rows whose sample pair the user has confirmed or rejected have been removed from this list. The 29 rows left have no sample ship yet.
 
@@ -862,7 +862,6 @@ Rows whose sample pair the user has confirmed or rejected have been removed from
 |---|---|---|---|---|---|---|
 | Admiralty M-class destroyer ([Q359276](https://www.wikidata.org/wiki/Q359276)) | 82 | M | Destroyer | none found | none found | |
 | N-class destroyer ([Q11237019](https://www.wikidata.org/wiki/Q11237019)) | 3 | N | Destroyer | none found | none found | |
-| Caldwell-class destroyer ([Q928631](https://www.wikidata.org/wiki/Q928631)) | 2 | Caldwell | Destroyer | none found | none found | |
 | Bangor-class minesweeper ([Q4855531](https://www.wikidata.org/wiki/Q4855531)) | 1 | Bangor | Minesweeper | none found | none found | |
 | Gloucester-class light cruiser ([Q11300840](https://www.wikidata.org/wiki/Q11300840)) | 1 | Gloucester | Light cruiser | none found | none found | |
 | Renown-class battlecruiser ([Q1536906](https://www.wikidata.org/wiki/Q1536906)) | 1 | Renown | Battlecruiser | none found | none found | |
