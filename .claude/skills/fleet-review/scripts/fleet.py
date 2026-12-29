@@ -31,15 +31,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[4]
 sys.path.insert(0, str(ROOT))
-from vessel_scraper.spiders import (  # noqa: F401  registers fleets
-    wikidata_cruises,
-    wikidata_ferries,
-    wikidata_military,
-    wikidata_operators,
-)
-from vessel_scraper.spiders.wikidata import WikidataOperatorSpider
+from vessel_fleets import rules
+from vessel_fleets.cli import CACHE
+from vessel_fleets.config import load_fleets
+from vessel_fleets.wikidata import USER_AGENT, Wikidata
 
-UA = "fleet-review/1.0 (generic research client)"
 API = "https://www.wikidata.org/w/api.php"
 TODAY = "+" + datetime.date.today().isoformat()
 PROPS = {"P8047": "flag", "P137": "operator", "P127": "owner", "P1448": "name"}
@@ -55,7 +51,7 @@ def fetch(url, params=None, accept="application/json", tries=5):
         url += "?" + urllib.parse.urlencode(params)
     for attempt in range(tries):
         try:
-            request = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": accept})
+            request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": accept})
             with urllib.request.urlopen(request, timeout=90) as response:
                 return response.read().decode(errors="replace")
         except OSError as error:
@@ -198,8 +194,8 @@ def current(item, prop):
             if s["rank"] != "deprecated" and not ended(s)]
 
 
-def spider_flag(item):
-    """The flag the spider would write, using the spider's own rule."""
+def csv_flag(item):
+    """The flag the CSV would show, using the fleet tool's own rule."""
     def raw(s):
         quals = {}
         for p, v in s["quals"]:
@@ -211,7 +207,7 @@ def spider_flag(item):
         return {"rank": s["rank"], "qualifiers": quals,
                 "mainsnak": {"datavalue": {"value": s["value"]}}}
 
-    chosen = WikidataOperatorSpider._current_statement(
+    chosen = rules.current(
         [raw(s) for s in item["claims"].get("P8047", []) if s["value"][0] == "item"])
     return chosen["mainsnak"]["datavalue"]["value"][1] if chosen else None
 
@@ -282,8 +278,8 @@ def describe(qid, item, ids=False):
             refs = f"  ({len(s['refs'])} ref{'s' * (len(s['refs']) != 1)})" if prop in PROPS else ""
             guid = f"  {s['id']}" if ids and s["id"] else ""
             print(f"    {label:9}{text}{extra}{rank}{refs}{guid}")
-    flag = spider_flag(item)
-    print(f"    spider reads flag: {names([flag])[flag] if flag else 'none'}")
+    flag = csv_flag(item)
+    print(f"    flag in the CSV: {names([flag])[flag] if flag else 'none'}")
     for problem in problems(item):
         print(f"    ! {problem}")
 
@@ -494,56 +490,10 @@ def cmd_show(args):
         describe(qid, items[qid], args.ids_)
 
 
-def fleet_spider(slug):
-    pending = [WikidataOperatorSpider]
-    while pending:
-        spider = pending.pop()
-        if spider.default_fleet_slug == slug:
-            return spider
-        pending += spider.__subclasses__()
-    sys.exit(f"no spider has the fleet slug {slug!r}; see spiders/wikidata_*.py")
-
-
-_parents = {}
-
-
-def is_instance(item, classes):
-    """True if the item's class is one of these, or a subclass of one (P279)."""
-    seen, pending = set(), {s["value"][1] for s in item["claims"].get("P31", [])
-                           if s["value"][0] == "item"}
-    while pending:
-        if pending & set(classes):
-            return True
-        seen |= pending
-        unknown = sorted(pending - _parents.keys())
-        for qid, found in entities(unknown).items() if unknown else ():
-            _parents[qid] = {s["value"][1] for s in found["claims"].get("P279", [])
-                             if s["value"][0] == "item"}
-        pending = set().union(*(_parents.get(q, set()) for q in pending)) - seen
-    return False
-
-
-def why_missing(qid, item, spider):
-    """Why the fleet's spider would not list this item."""
-    reasons = []
-    mine = [s for s in item["claims"].get("P137", [])
-            if s["value"][0] == "item" and s["value"][1] in spider.default_entity_qids]
-    if not mine:
-        others = [value_text(s["value"]) for s in current(item, "P137")]
-        reasons.append(f"no operator statement for this fleet (current: {', '.join(others) or 'none'})")
-    elif not any(s["rank"] != "deprecated" and not ended(s) for s in mine):
-        reasons.append("its operator statement has ended or is deprecated")
-    for prop, word in (("P730", "retirement"), ("P576", "demolition")):
-        if item["claims"].get(prop):
-            reasons.append(f"has a {word} date")
-    if spider.default_instance_of and not is_instance(item, spider.default_instance_of):
-        need = ", ".join(names(spider.default_instance_of)[q] for q in spider.default_instance_of)
-        reasons.append(f"class is not one of: {need}")
-    return reasons or ["matches the spider now, so the CSV is out of date"]
-
-
 def cmd_roster(args):
-    spider = fleet_spider(args.slug)
+    fleet = load_fleets().get(args.slug)
+    if not fleet:
+        sys.exit(f"no fleet {args.slug!r}; see vessel_fleets/fleets.toml")
     found = re.findall(r"(?<!\d)\d{7}(?!\d)", Path(args.file).read_text())
     for bad in sorted({n for n in found if not valid_imo(n)}):
         print(f"! {bad} fails the IMO check digit; ignored")
@@ -559,17 +509,20 @@ def cmd_roster(args):
     missing = [n for n in roster if n not in listed]
     print(f"{len(roster)} on your list, {len(rows)} in the CSV, {len(missing)} missing\n")
     print("MISSING FROM THE CSV")
-    for imo in missing:
-        qids = search_imo(imo)
+    hits = {imo: search_imo(imo) for imo in missing}
+    wikidata = Wikidata(CACHE)
+    members = wikidata.with_subclasses(fleet.classes)
+    items = wikidata.items(dict.fromkeys(q for qids in hits.values() for q in qids))
+    for imo, qids in hits.items():
         if not qids:
             print(f"  {imo}: no Wikidata item (search the name too before creating one)")
-            continue
-        items = entities(qids)
         if len(qids) > 1:
             print(f"  {imo}: duplicates {', '.join(qids)}; ask the user to merge")
         for qid in qids:
-            print(f"  {imo} {qid} {title_of(items[qid], qid)}: "
-                  f"{'; '.join(why_missing(qid, items[qid], spider))}")
+            why = "; ".join(rules.reasons_to_skip(items[qid], fleet, members)
+                            or ["matches the fleet now, so the CSV is out of date"])
+            print(f"  {imo} {qid} {rules.label(items[qid]) or qid}: "
+                  f"{wikidata.with_names([why])[0]}")
     print("\nIN THE CSV BUT NOT ON YOUR LIST (sold, chartered out, scrapped, or your list is short)")
     for row in rows:
         if row["imo"] not in roster:
@@ -623,7 +576,7 @@ def cmd_preview(args):
             describe(qid, item)
             continue
         changes = []
-        for what, get in (("flag", lambda i: {spider_flag(i)} - {None}),
+        for what, get in (("flag", lambda i: {csv_flag(i)} - {None}),
                           ("operator", lambda i: {s["value"][1] for s in current(i, "P137")
                                                   if s["value"][0] == "item"})):
             was, now = get(old), get(item)

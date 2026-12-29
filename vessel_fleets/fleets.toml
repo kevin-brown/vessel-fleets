@@ -1,0 +1,481 @@
+# The fleets, one table each: [group.slug]. The CSV is data/wikidata/<slug>.csv.
+#
+# Settings at the top of a group apply to its fleets, and a fleet can override them.
+#
+#   name                    display name, for the fleet and operator columns
+#   operators               Wikidata items of the operator (P137). Owners are never
+#                           matched: an owner can charter a ship to someone else.
+#   classes                 keep only instances (P31) of these classes or a subclass
+#   require_imo             keep only items with an IMO number. Ships have one, and
+#                           ports, routes and companies do not. Many ships are typed
+#                           only as "ship", so this often works better than classes.
+#   exclude_operators       leave out ships that these currently operate
+#   exclude_classes         leave out instances of these classes
+#   exclude_name            leave out names that start with this regular expression
+#   exclude_ships           leave out these ships
+#   exclude_decommissioned  leave out ships whose last decommissioning (P793) has no
+#                           later commissioning. Many warships record no other end.
+#
+# Q1229765 is watercraft. It is for fleets whose vessels mostly lack an IMO number,
+# and leaves out the aircraft, piers and routes those operators also run.
+
+# Cargo, towage, offshore and other fleets.
+[cargo]
+require_imo = true
+
+[cargo.maersk]
+name = "Maersk"
+# Operator entities: Q18224 (Maersk) and Q446750 (Maersk Line).
+operators = ["Q446750", "Q18224"]
+
+# Maersk Tankers. Sold by A.P. Moller - Maersk in 2017; a separate fleet.
+[cargo.maersk_tankers]
+name = "Maersk Tankers"
+operators = ["Q4164062"]
+
+# Farrell Lines. Maersk Line, Limited's US-flag ro-ro arm.
+[cargo.farrell_lines]
+name = "Farrell Lines"
+operators = ["Q1397107"]
+
+# Aliança Navegação e Logística. Maersk's Brazilian coastal shipping arm.
+[cargo.alianca]
+name = "Aliança"
+operators = ["Q1378087"]
+
+# MSC container ships (the cruise line is a separate operator item).
+[cargo.msc]
+name = "Mediterranean Shipping Company"
+operators = ["Q869570"]
+require_imo = false
+classes = ["Q105999", "Q17210"]  # cargo ship, container ship
+
+[cargo.cma_cgm]
+name = "CMA CGM"
+# CMA CGM, and its container lines APL (American President Lines),
+# Mercosul Line, ANL and CNC.
+operators = [
+    "Q1023867",
+    "Q466438",
+    "Q138792895",
+    "Q143172073",
+    "Q143172355",
+]
+
+# Hapag-Lloyd container ships (Hapag-Lloyd Cruises is a separate item).
+[cargo.hapag_lloyd]
+name = "Hapag-Lloyd"
+operators = ["Q819094"]
+
+# Ocean Network Express, not the NYK, MOL or K Line fleets behind it.
+[cargo.one]
+name = "ONE"
+operators = ["Q30642747"]
+
+[cargo.evergreen]
+name = "Evergreen"
+# Evergreen Marine, a second item for Evergreen Marine Corp. (Taiwan), and
+# its Italian line Italia Marittima.
+operators = ["Q706946", "Q131882719", "Q1675041"]
+
+[cargo.hmm]
+name = "HMM"  # formerly Hyundai Merchant Marine
+operators = ["Q486923"]
+
+[cargo.yang_ming]
+name = "Yang Ming"
+operators = ["Q710318"]
+
+[cargo.zim]
+name = "ZIM"
+operators = ["Q203386"]
+
+# COSCO Shipping. OOCL, its subsidiary, is a separate fleet.
+[cargo.cosco]
+name = "COSCO"
+# China COSCO Shipping (group), China Ocean Shipping, COSCO Shipping Lines
+# and China Shipping Container Lines (merged into the group in 2016).
+operators = ["Q26263180", "Q117286", "Q2677734", "Q1013412"]
+
+[cargo.oocl]
+name = "OOCL"
+# Orient Overseas Container Line, and a second item labelled "OOCL".
+operators = ["Q727161", "Q142275670"]
+
+# Mitsui O.S.K. Lines. Its container ships are in the ONE fleet.
+[cargo.mol]
+name = "Mitsui O.S.K. Lines"
+operators = ["Q1778084"]
+
+# NYK Line. Its container ships are in the ONE fleet.
+[cargo.nyk_line]
+name = "NYK Line"
+operators = ["Q1478918"]
+
+# K Line. Its container ships are in the ONE fleet.
+[cargo.k_line]
+name = "K Line"
+operators = ["Q425880"]
+
+# The US-flag Great Lakes fleets of the Lake Carriers' Association.
+# One fleet for all member companies, rather than many small ones. Only
+# active ships are listed.
+[cargo.lake_carriers]
+name = "Lake Carriers' Association"
+operators = [
+    "Q4745178",  # American Steamship Company
+    "Q110612585",  # Great Lakes Fleet
+    "Q25326998",  # Interlake Steamship Company
+    "Q108619379",  # Lake Michigan Carferry Service
+    "Q85812730",  # VanEnkevort Tug & Barge
+    "Q108919209",  # Interlake Maritime Services (Interlake Logistics Solutions)
+    "Q143114608",  # Andrie
+    "Q143114609",  # Central Marine Logistics
+    "Q143114610",  # Inland Lakes Management
+    "Q143114612",  # Port City Marine Services
+    "Q143114613",  # Original Soo Locks Boat Tours
+    "Q143114614",  # Soo Marine Supply
+]
+require_imo = false
+classes = ["Q1229765"]  # tour boats have no IMO number
+# Only active ships: these are in long-term lay-up (checked December 2026).
+exclude_ships = [
+    "Q48816544",  # John Sherwin, since 1981
+    "Q52295417",  # Edward L. Ryerson, since 2009
+    "Q52295307",  # Cason J. Callaway, since 2023
+    "Q83599506",  # Philip R. Clarke, since January 2025
+]
+
+[cargo.svitzer]
+name = "Svitzer"
+operators = ["Q10686364"]
+require_imo = false
+classes = ["Q1229765"]
+
+[cargo.boluda_towage]
+name = "Boluda Towage"
+# Wikidata has several items for Boluda Corporacion Maritima, one of them for
+# its Rotterdam towage business (Q113458667).
+operators = ["Q114508605", "Q113458667", "Q108187167", "Q136311109"]
+require_imo = false
+classes = ["Q1229765"]
+
+[cargo.fairplay_towage]
+name = "Fairplay Towage"
+operators = ["Q1393379"]
+require_imo = false
+classes = ["Q1229765"]
+
+[cargo.wan_hai]
+name = "Wan Hai Lines"
+operators = ["Q2547786"]
+
+[cargo.x_press_feeders]
+name = "X-Press Feeders"
+operators = ["Q26794611"]
+
+[cargo.pil]
+name = "Pacific International Lines"
+operators = ["Q1499313"]
+
+[cargo.cmb_tech]
+name = "CMB.TECH"
+operators = ["Q2188613"]
+
+[cargo.navios]
+name = "Navios Group"
+operators = ["Q6982488"]
+
+[cargo.star_bulk]
+name = "Star Bulk Carriers"
+operators = ["Q142381373"]
+
+[cargo.berge_bulk]
+name = "Berge Bulk"
+operators = ["Q98636449"]
+
+[cargo.torm]
+name = "TORM"
+operators = ["Q694872"]
+
+[cargo.bahri]
+name = "Bahri"
+operators = ["Q12188930"]
+
+[cargo.frontline]
+name = "Frontline"
+operators = ["Q529157"]
+
+[cargo.nitc]
+name = "National Iranian Tanker Company"
+operators = ["Q6973855"]
+
+[cargo.tidewater]
+name = "Tidewater"
+# Tidewater and its Norwegian subsidiary, Tidewater Marine AS.
+operators = ["Q7800873", "Q30338699"]
+require_imo = false
+classes = ["Q1229765"]
+
+[cargo.grimaldi_lines]
+name = "Grimaldi Lines"
+# Grimaldi Lines and Grimaldi Group. Finnlines, Minoan Lines and Atlantic
+# Container Line are separate fleets.
+operators = ["Q1546804", "Q1057367"]
+
+[cargo.atlantic_container_line]
+name = "Atlantic Container Line"
+operators = ["Q756363"]
+
+[cargo.wallenius_wilhelmsen]
+name = "Wallenius Wilhelmsen"
+operators = [
+    "Q2090767",  # Wallenius Wilhelmsen
+    "Q96414217",  # Wallenius Wilhelmsen Logistics
+    "Q944620",  # Wallenius Lines
+    "Q947372",  # Wilh. Wilhelmsen
+    "Q43453233",  # EUKOR Car Carriers
+]
+
+[cargo.hyundai_glovis]
+name = "Hyundai Glovis"
+operators = ["Q5962598"]
+
+[cargo.odfjell]
+name = "Odfjell"
+operators = ["Q1060378"]
+
+[cargo.stolt_tankers]
+name = "Stolt Tankers"
+# Stolt-Nielsen, the parent of Stolt Tankers.
+operators = ["Q3179970"]
+
+[cargo.spliethoff]
+name = "Spliethoff"
+operators = ["Q2147316"]
+
+[cargo.royal_wagenborg]
+name = "Royal Wagenborg"
+operators = ["Q1614910"]
+
+# Cruise lines, ocean and river.
+[cruises]
+classes = ["Q39804"]  # cruise ship
+
+[cruises.msc_cruises]
+name = "MSC Cruises"
+operators = ["Q663626"]
+
+[cruises.royal_caribbean]
+name = "Royal Caribbean Group"
+operators = ["Q929872"]
+
+[cruises.princess_cruises]
+name = "Princess Cruises"
+operators = ["Q745700"]
+
+[cruises.norwegian_cruise_line]
+name = "Norwegian Cruise Line"
+operators = ["Q130309"]
+
+[cruises.cunard]
+name = "Cunard"
+operators = ["Q730587"]
+
+[cruises.celebrity_cruises]
+name = "Celebrity Cruises"
+operators = ["Q1052823"]
+
+[cruises.holland_america]
+name = "Holland America Line"
+operators = ["Q1624735"]
+
+[cruises.aida]
+name = "AIDA Cruises"
+operators = ["Q293469"]
+
+[cruises.costa]
+name = "Costa Cruises"
+operators = ["Q1136349"]
+
+[cruises.po_cruises]
+name = "P&O Cruises"
+operators = ["Q1759468"]
+
+[cruises.carnival]
+name = "Carnival Cruise Line"
+operators = ["Q656554"]
+
+[cruises.hapag_lloyd_cruises]
+name = "Hapag-Lloyd Cruises"
+operators = ["Q1576783"]
+
+[cruises.viking_river_cruises]
+name = "Viking River Cruises"
+operators = ["Q2524174"]
+
+[cruises.viking_ocean_cruises]
+name = "Viking Ocean Cruises"
+operators = ["Q17091043"]
+
+[cruises.viking_expeditions]
+name = "Viking Expeditions"
+operators = ["Q142911514"]
+
+[cruises.disney_cruise_line]
+name = "Disney Cruise Line"
+operators = ["Q420947"]
+
+[cruises.tui_cruises]
+name = "TUI Cruises"
+# TUI Cruises (Mein Schiff) and Marella Cruises. Hapag-Lloyd Cruises is a
+# separate fleet.
+operators = ["Q325780", "Q18636345"]
+
+[cruises.croisieurope]
+name = "CroisiEurope"
+operators = ["Q1147111"]
+
+[cruises.amawaterways]
+name = "AmaWaterways"
+operators = ["Q4738966"]
+
+# Ferry operators.
+[ferries]
+require_imo = true
+
+[ferries.stena_line]
+name = "Stena Line"
+operators = ["Q833903"]
+
+[ferries.dfds]
+name = "DFDS"
+operators = ["Q1243964", "Q15410089"]  # DFDS, DFDS Seaways
+
+[ferries.tallink_silja]
+name = "Tallink Silja"
+operators = ["Q1536909", "Q1755621"]  # Tallink, Silja Line
+
+[ferries.viking_line]
+name = "Viking Line"
+operators = ["Q1544900"]
+
+[ferries.color_line]
+name = "Color Line"
+operators = ["Q702833"]
+
+[ferries.wasaline]
+name = "Wasaline"
+# Q65240814 is NLC Ferry, which trades as Wasaline. Aurora Botnia is filed
+# under Q3463109, the item for the former Wasa Line.
+operators = ["Q65240814", "Q3463109"]
+
+[ferries.africa_morocco_link]
+name = "Africa Morocco Link"
+operators = ["Q43445487"]
+
+# İstanbul Deniz Otobüsleri.
+[ferries.ido]
+name = "İDO"
+operators = ["Q2905397"]
+require_imo = false
+classes = ["Q1229765"]
+
+[ferries.asdp_indonesia_ferry]
+name = "ASDP Indonesia Ferry"
+operators = ["Q97671497"]
+require_imo = false
+classes = ["Q1229765"]
+
+[ferries.fjord1]
+name = "Fjord1"
+operators = ["Q697074"]
+require_imo = false
+classes = ["Q1229765"]
+
+[ferries.bc_ferries]
+name = "BC Ferries"
+operators = ["Q795723"]
+require_imo = false
+classes = ["Q1229765"]
+
+[ferries.attica_group]
+name = "Attica Group"
+# Attica Group and its brands Blue Star Ferries, Superfast Ferries, Hellenic
+# Seaways and ANEK Lines. Africa Morocco Link is a separate fleet.
+operators = ["Q4818342", "Q885881", "Q1758918", "Q3129859", "Q295671"]
+
+[ferries.finnlines]
+name = "Finnlines"
+operators = ["Q1418246"]
+
+[ferries.minoan_lines]
+name = "Minoan Lines"
+operators = ["Q1759533"]
+
+# Navies, coast guards and naval auxiliaries.
+[military]
+classes = ["Q1229765"]  # watercraft
+exclude_decommissioned = true
+
+[military.pla_navy]
+name = "People's Liberation Army Navy"
+operators = ["Q755179"]
+
+[military.russian_navy]
+name = "Russian Navy"
+operators = ["Q465283"]
+
+# The Coast Guard and Military Sealift Command are separate fleets.
+# Many of their ships also name the Navy as operator.
+[military.us_navy]
+name = "United States Navy"
+operators = ["Q11220"]
+# United States Coast Guard, Military Sealift Command
+exclude_operators = ["Q11224", "Q333386"]
+exclude_name = '(USCGC|USCGD|USRC|USLHT)\b'
+exclude_classes = ["Q4827316"]  # auxiliary repair dock
+
+# The US Navy's civilian-crewed transport and support ships.
+[military.military_sealift_command]
+name = "Military Sealift Command"
+operators = ["Q333386"]
+
+[military.us_coast_guard]
+name = "United States Coast Guard"
+operators = ["Q11224"]
+
+# North Korea's navy.
+[military.korean_peoples_navy]
+name = "Korean People's Navy"
+operators = ["Q1363476"]
+
+[military.indian_navy]
+name = "Indian Navy"
+operators = ["Q356359"]
+
+[military.royal_thai_navy]
+name = "Royal Thai Navy"
+operators = ["Q2427907"]
+
+# The Royal Italian Navy (to 1946) is a separate item and not included.
+[military.italian_navy]
+name = "Italian Navy"
+operators = ["Q833040"]
+
+[military.swedish_navy]
+name = "Swedish Navy"
+operators = ["Q1141396"]
+
+[military.royal_navy]
+name = "Royal Navy"
+operators = ["Q172771"]
+
+# The Royal Navy's civilian-crewed support ships.
+[military.royal_fleet_auxiliary]
+name = "Royal Fleet Auxiliary"
+operators = ["Q1508488"]
+
+[military.french_navy]
+name = "French Navy"
+operators = ["Q217406"]

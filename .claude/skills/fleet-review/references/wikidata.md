@@ -34,7 +34,7 @@ Container capacity goes on P3437, never on maximum capacity (P1083). Intermodal 
 | Japan Q17 | South Korea Q884 | Taiwan Q865 | India Q668 |
 | Australia Q408 | Tuvalu Q672 | | |
 
-## What the spider reads
+## What the CSV shows
 
 - **Listed:** some operator statement for the fleet's QIDs is not deprecated and has not ended, the item has no retirement or demolition date, and it passes the class or IMO filter. Owner is ignored.
 - **Flag:** among statements not deprecated or ended, preferred rank first, then the latest start date, then the first listed.
