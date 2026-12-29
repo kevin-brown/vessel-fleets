@@ -13,7 +13,39 @@ Rows are grouped in three parts:
 | Wikidata item | Wikidata name | Wikidata class | uboat.net ship | uboat.net name | uboat.net class | uboat.net type | uboat.net pennant | Note |
 |---|---|---|---|---|---|---|---|---|
 
-## 2. Name-and-class matches not yet confirmed (107)
+## 2a. Next class check: U-class and Loch-class (25)
+
+These are the next classes to test, because each maps one Wikidata label to one uboat.net class. The mapping will be extended from whichever of these you confirm.
+
+| Wikidata item | Wikidata name | Wikidata class | uboat.net ship | uboat.net name | uboat.net class | uboat.net type | uboat.net pennant | Flags |
+|---|---|---|---|---|---|---|---|---|
+| [Q130596660](https://www.wikidata.org/wiki/Q130596660) | HMS Loch Assynt | Loch-class frigate | [7820](https://uboat.net/allies/warships/ship/7820.html) | Loch Assynt | Loch | Frigate | K 438 | no dated source |
+| [Q130596667](https://www.wikidata.org/wiki/Q130596667) | HMS Loch Craggie | Loch-class frigate | [238](https://uboat.net/allies/warships/ship/238.html) | Loch Craggie | Loch | Frigate | K 609 | no dated source |
+| [Q130596674](https://www.wikidata.org/wiki/Q130596674) | HMS Loch Gorm | Loch-class frigate | [241](https://uboat.net/allies/warships/ship/241.html) | Loch Gorm | Loch | Frigate | K 620 | no dated source |
+| [Q130596688](https://www.wikidata.org/wiki/Q130596688) | HMS Loch Quoich | Loch-class frigate | [246](https://uboat.net/allies/warships/ship/246.html) | Loch Quoich | Loch | Frigate | K 434 | no dated source |
+| [Q130596691](https://www.wikidata.org/wiki/Q130596691) | HMS Loch Ruthven | Loch-class frigate | [240](https://uboat.net/allies/warships/ship/240.html) | Loch Ruthven | Loch | Frigate | K 645 | no dated source |
+| [Q130596695](https://www.wikidata.org/wiki/Q130596695) | HMS Loch Scavaig | Loch-class frigate | [247](https://uboat.net/allies/warships/ship/247.html) | Loch Scavaig | Loch | Frigate | K 648 | no dated source |
+| [Q130596712](https://www.wikidata.org/wiki/Q130596712) | HMS Loch Tarbert | Loch-class frigate | [250](https://uboat.net/allies/warships/ship/250.html) | Loch Tarbert | Loch | Frigate | K 431 | no dated source |
+| [Q130596734](https://www.wikidata.org/wiki/Q130596734) | HMS Loch Tralaig | Loch-class frigate | [251](https://uboat.net/allies/warships/ship/251.html) | Loch Tralaig | Loch | Frigate | K 655 | no dated source |
+| [Q130596770](https://www.wikidata.org/wiki/Q130596770) | HMS Loch Veyatie | Loch-class frigate | [7819](https://uboat.net/allies/warships/ship/7819.html) | Loch Veyatie | Loch | Frigate | K 658 | no dated source |
+| [Q5633661](https://www.wikidata.org/wiki/Q5633661) | HMS P39 | British U-class submarine | [3549](https://uboat.net/allies/warships/ship/3549.html) | P 39 | U | Submarine | P 39 | no dated source |
+| [Q5634729](https://www.wikidata.org/wiki/Q5634729) | HMS Ultimatum | U-class submarine | [3544](https://uboat.net/allies/warships/ship/3544.html) | Ultimatum | U | Submarine | P 34 | no dated source |
+| [Q5634726](https://www.wikidata.org/wiki/Q5634726) | HMS Ultor | U-class submarine | [3558](https://uboat.net/allies/warships/ship/3558.html) | Ultor | U | Submarine | P 53 | no dated source |
+| [Q5634728](https://www.wikidata.org/wiki/Q5634728) | HMS Umbra | U-class submarine | [3545](https://uboat.net/allies/warships/ship/3545.html) | Umbra | U | Submarine | P 35 | no dated source |
+| [Q5634731](https://www.wikidata.org/wiki/Q5634731) | HMS Una | U-class submarine | [3388](https://uboat.net/allies/warships/ship/3388.html) | Una | U | Submarine | N 87 | no dated source |
+| [Q5634733](https://www.wikidata.org/wiki/Q5634733) | HMS Unbending | U-class submarine | [3547](https://uboat.net/allies/warships/ship/3547.html) | Unbending | U | Submarine | P 37 | no dated source |
+| [Q5634732](https://www.wikidata.org/wiki/Q5634732) | HMS Unbroken | U-class submarine | [3550](https://uboat.net/allies/warships/ship/3550.html) | Unbroken | U | Submarine | P 42 | no dated source |
+| [Q5634756](https://www.wikidata.org/wiki/Q5634756) | HMS United | U-class submarine | [3552](https://uboat.net/allies/warships/ship/3552.html) | United | U | Submarine | P 44 | no dated source |
+| [Q5634761](https://www.wikidata.org/wiki/Q5634761) | HMS Universal | U-class submarine | [3562](https://uboat.net/allies/warships/ship/3562.html) | Universal | U | Submarine | P 57 | no dated source |
+| [Q5634762](https://www.wikidata.org/wiki/Q5634762) | HMS Unrivalled | U-class submarine | [3553](https://uboat.net/allies/warships/ship/3553.html) | Unrivalled | U | Submarine | P 45 | no dated source |
+| [Q5634767](https://www.wikidata.org/wiki/Q5634767) | HMS Unshaken | U-class submarine | [3559](https://uboat.net/allies/warships/ship/3559.html) | Unshaken | U | Submarine | P 54 | no dated source |
+| [Q5634768](https://www.wikidata.org/wiki/Q5634768) | HMS Unsparing | U-class submarine | [3560](https://uboat.net/allies/warships/ship/3560.html) | Unsparing | U | Submarine | P 55 | no dated source |
+| [Q5634775](https://www.wikidata.org/wiki/Q5634775) | HMS Upright | U-class submarine | [3536](https://uboat.net/allies/warships/ship/3536.html) | Upright | U | Submarine | N 89 | no dated source |
+| [Q5634772](https://www.wikidata.org/wiki/Q5634772) | HMS Uproar | British U-class submarine; U-class submarine | [3541](https://uboat.net/allies/warships/ship/3541.html) | Uproar | U | Submarine | P 31 | no dated source |
+| [Q5634771](https://www.wikidata.org/wiki/Q5634771) | HMS Upstart | U-class submarine | [3569](https://uboat.net/allies/warships/ship/3569.html) | Upstart | U | Submarine | P 65 | no dated source |
+| [Q1564208](https://www.wikidata.org/wiki/Q1564208) | HMSAS Natal | Loch-class frigate | [252](https://uboat.net/allies/warships/ship/252.html) | Natal | Loch | Frigate | K 10 | no dated source |
+
+## 2. Name-and-class matches not yet confirmed (82)
 
 These share a name and a class with a uboat.net ship. Rows marked "no dated source" have no Wikipedia year to check against.
 
@@ -56,15 +88,6 @@ These share a name and a class with a uboat.net ship. Rows marked "no dated sour
 | [Q130583230](https://www.wikidata.org/wiki/Q130583230) | HMS Inver | River-class frigate | [117](https://uboat.net/allies/warships/ship/117.html) | Inver | River | Frigate | K 302 | no dated source |
 | [Q96380118](https://www.wikidata.org/wiki/Q96380118) | HMS Lagan | River-class frigate | [99](https://uboat.net/allies/warships/ship/99.html) | Lagan | River | Frigate | K 259 | no dated source |
 | [Q11861000](https://www.wikidata.org/wiki/Q11861000) | HMS Lauderdale | Hunt-class destroyer | [4655](https://uboat.net/allies/warships/ship/4655.html) | Lauderdale | Hunt (Type II) | Escort destroyer | L 95 | no dated source |
-| [Q130596660](https://www.wikidata.org/wiki/Q130596660) | HMS Loch Assynt | Loch-class frigate | [7820](https://uboat.net/allies/warships/ship/7820.html) | Loch Assynt | Loch | Frigate | K 438 | no dated source |
-| [Q130596667](https://www.wikidata.org/wiki/Q130596667) | HMS Loch Craggie | Loch-class frigate | [238](https://uboat.net/allies/warships/ship/238.html) | Loch Craggie | Loch | Frigate | K 609 | no dated source |
-| [Q130596674](https://www.wikidata.org/wiki/Q130596674) | HMS Loch Gorm | Loch-class frigate | [241](https://uboat.net/allies/warships/ship/241.html) | Loch Gorm | Loch | Frigate | K 620 | no dated source |
-| [Q130596688](https://www.wikidata.org/wiki/Q130596688) | HMS Loch Quoich | Loch-class frigate | [246](https://uboat.net/allies/warships/ship/246.html) | Loch Quoich | Loch | Frigate | K 434 | no dated source |
-| [Q130596691](https://www.wikidata.org/wiki/Q130596691) | HMS Loch Ruthven | Loch-class frigate | [240](https://uboat.net/allies/warships/ship/240.html) | Loch Ruthven | Loch | Frigate | K 645 | no dated source |
-| [Q130596695](https://www.wikidata.org/wiki/Q130596695) | HMS Loch Scavaig | Loch-class frigate | [247](https://uboat.net/allies/warships/ship/247.html) | Loch Scavaig | Loch | Frigate | K 648 | no dated source |
-| [Q130596712](https://www.wikidata.org/wiki/Q130596712) | HMS Loch Tarbert | Loch-class frigate | [250](https://uboat.net/allies/warships/ship/250.html) | Loch Tarbert | Loch | Frigate | K 431 | no dated source |
-| [Q130596734](https://www.wikidata.org/wiki/Q130596734) | HMS Loch Tralaig | Loch-class frigate | [251](https://uboat.net/allies/warships/ship/251.html) | Loch Tralaig | Loch | Frigate | K 655 | no dated source |
-| [Q130596770](https://www.wikidata.org/wiki/Q130596770) | HMS Loch Veyatie | Loch-class frigate | [7819](https://uboat.net/allies/warships/ship/7819.html) | Loch Veyatie | Loch | Frigate | K 658 | no dated source |
 | [Q130583235](https://www.wikidata.org/wiki/Q130583235) | HMS Lochy | River-class frigate | [147](https://uboat.net/allies/warships/ship/147.html) | Lochy | River | Frigate | K 365 | no dated source |
 | [Q104789884](https://www.wikidata.org/wiki/Q104789884) | HMS Maiden Castle | Castle-class corvette | [7914](https://uboat.net/allies/warships/ship/7914.html) | Maiden Castle | Castle | Corvette | K 443 | no dated source |
 | [Q18762924](https://www.wikidata.org/wiki/Q18762924) | HMS Melbreak | Hunt-class destroyer | [4686](https://uboat.net/allies/warships/ship/4686.html) | Melbreak | Hunt (Type III) | Escort destroyer | L 73 | no dated source |
@@ -74,7 +97,6 @@ These share a name and a class with a uboat.net ship. Rows marked "no dated sour
 | [Q118875956](https://www.wikidata.org/wiki/Q118875956) | HMS Mull of Galloway | Beachy Head-class repair ship | [7316](https://uboat.net/allies/warships/ship/7316.html) | Mull of Galloway | Beachy Head | Repair Ship | F 26 | no dated source |
 | [Q118875759](https://www.wikidata.org/wiki/Q118875759) | HMS Mull Of Kintyre | Beachy Head-class repair ship | [7328](https://uboat.net/allies/warships/ship/7328.html) | Mull of Kintyre | Beachy Head | Repair Ship | F 86 | no dated source |
 | [Q22115614](https://www.wikidata.org/wiki/Q22115614) | HMS Oakham Castle | Castle-class corvette | [75](https://uboat.net/allies/warships/ship/75.html) | Oakham Castle | Castle | Corvette | K 530 | no dated source |
-| [Q5633661](https://www.wikidata.org/wiki/Q5633661) | HMS P39 | British U-class submarine | [3549](https://uboat.net/allies/warships/ship/3549.html) | P 39 | U | Submarine | P 39 | no dated source |
 | [Q11861023](https://www.wikidata.org/wiki/Q11861023) | HMS Pytchley | Hunt-class destroyer | [4626](https://uboat.net/allies/warships/ship/4626.html) | Pytchley | Hunt (Type I) | Escort destroyer | L 92 | no dated source |
 | [Q11861026](https://www.wikidata.org/wiki/Q11861026) | HMS Quantock | Hunt-class destroyer | [4627](https://uboat.net/allies/warships/ship/4627.html) | Quantock | Hunt (Type I) | Escort destroyer | L 58 | no dated source |
 | [Q11861031](https://www.wikidata.org/wiki/Q11861031) | HMS Rockwood | Hunt-class destroyer | [4689](https://uboat.net/allies/warships/ship/4689.html) | Rockwood | Hunt (Type III) | Escort destroyer | L 39 | no dated source |
@@ -104,20 +126,6 @@ These share a name and a class with a uboat.net ship. Rows marked "no dated sour
 | [Q104791002](https://www.wikidata.org/wiki/Q104791002) | HMS Tintagel Castle | Castle-class corvette | [66](https://uboat.net/allies/warships/ship/66.html) | Tintagel Castle | Castle | Corvette | K 399 | no dated source |
 | [Q130583298](https://www.wikidata.org/wiki/Q130583298) | HMS Torridge | River-class frigate | [141](https://uboat.net/allies/warships/ship/141.html) | Torridge | River | Frigate | K 292 | no dated source |
 | [Q130583308](https://www.wikidata.org/wiki/Q130583308) | HMS Towy | River-class frigate | [123](https://uboat.net/allies/warships/ship/123.html) | Towy | River | Frigate | K 294 | no dated source |
-| [Q5634729](https://www.wikidata.org/wiki/Q5634729) | HMS Ultimatum | U-class submarine | [3544](https://uboat.net/allies/warships/ship/3544.html) | Ultimatum | U | Submarine | P 34 | no dated source |
-| [Q5634726](https://www.wikidata.org/wiki/Q5634726) | HMS Ultor | U-class submarine | [3558](https://uboat.net/allies/warships/ship/3558.html) | Ultor | U | Submarine | P 53 | no dated source |
-| [Q5634728](https://www.wikidata.org/wiki/Q5634728) | HMS Umbra | U-class submarine | [3545](https://uboat.net/allies/warships/ship/3545.html) | Umbra | U | Submarine | P 35 | no dated source |
-| [Q5634731](https://www.wikidata.org/wiki/Q5634731) | HMS Una | U-class submarine | [3388](https://uboat.net/allies/warships/ship/3388.html) | Una | U | Submarine | N 87 | no dated source |
-| [Q5634733](https://www.wikidata.org/wiki/Q5634733) | HMS Unbending | U-class submarine | [3547](https://uboat.net/allies/warships/ship/3547.html) | Unbending | U | Submarine | P 37 | no dated source |
-| [Q5634732](https://www.wikidata.org/wiki/Q5634732) | HMS Unbroken | U-class submarine | [3550](https://uboat.net/allies/warships/ship/3550.html) | Unbroken | U | Submarine | P 42 | no dated source |
-| [Q5634756](https://www.wikidata.org/wiki/Q5634756) | HMS United | U-class submarine | [3552](https://uboat.net/allies/warships/ship/3552.html) | United | U | Submarine | P 44 | no dated source |
-| [Q5634761](https://www.wikidata.org/wiki/Q5634761) | HMS Universal | U-class submarine | [3562](https://uboat.net/allies/warships/ship/3562.html) | Universal | U | Submarine | P 57 | no dated source |
-| [Q5634762](https://www.wikidata.org/wiki/Q5634762) | HMS Unrivalled | U-class submarine | [3553](https://uboat.net/allies/warships/ship/3553.html) | Unrivalled | U | Submarine | P 45 | no dated source |
-| [Q5634767](https://www.wikidata.org/wiki/Q5634767) | HMS Unshaken | U-class submarine | [3559](https://uboat.net/allies/warships/ship/3559.html) | Unshaken | U | Submarine | P 54 | no dated source |
-| [Q5634768](https://www.wikidata.org/wiki/Q5634768) | HMS Unsparing | U-class submarine | [3560](https://uboat.net/allies/warships/ship/3560.html) | Unsparing | U | Submarine | P 55 | no dated source |
-| [Q5634775](https://www.wikidata.org/wiki/Q5634775) | HMS Upright | U-class submarine | [3536](https://uboat.net/allies/warships/ship/3536.html) | Upright | U | Submarine | N 89 | no dated source |
-| [Q5634772](https://www.wikidata.org/wiki/Q5634772) | HMS Uproar | British U-class submarine; U-class submarine | [3541](https://uboat.net/allies/warships/ship/3541.html) | Uproar | U | Submarine | P 31 | no dated source |
-| [Q5634771](https://www.wikidata.org/wiki/Q5634771) | HMS Upstart | U-class submarine | [3569](https://uboat.net/allies/warships/ship/3569.html) | Upstart | U | Submarine | P 65 | no dated source |
 | [Q25212081](https://www.wikidata.org/wiki/Q25212081) | HMS Vengeful | V-class submarine | [7757](https://uboat.net/allies/warships/ship/7757.html) | Vengeful | V | Submarine | P 86 | no dated source |
 | [Q20870489](https://www.wikidata.org/wiki/Q20870489) | HMS Vigorous | V-class submarine | [3588](https://uboat.net/allies/warships/ship/3588.html) | Vigorous | V | Submarine | P 74 | no dated source |
 | [Q85765365](https://www.wikidata.org/wiki/Q85765365) | HMS Vox | V-class submarine | [3599](https://uboat.net/allies/warships/ship/3599.html) | Vox | V | Submarine | P 73 | no dated source |
@@ -125,7 +133,6 @@ These share a name and a class with a uboat.net ship. Rows marked "no dated sour
 | [Q5634943](https://www.wikidata.org/wiki/Q5634943) | HMS Wheatland | Hunt-class destroyer | [4664](https://uboat.net/allies/warships/ship/4664.html) | Wheatland | Hunt (Type II) | Escort destroyer | L 122 | no dated source |
 | [Q11861062](https://www.wikidata.org/wiki/Q11861062) | HMS Wilton | Hunt-class destroyer | [4665](https://uboat.net/allies/warships/ship/4665.html) | Wilton | Hunt (Type II) | Escort destroyer | L 128 | no dated source |
 | [Q130583320](https://www.wikidata.org/wiki/Q130583320) | HMS Windrush | River-class frigate | [137](https://uboat.net/allies/warships/ship/137.html) | Windrush | River | Frigate | K 370 | no dated source |
-| [Q1564208](https://www.wikidata.org/wiki/Q1564208) | HMSAS Natal | Loch-class frigate | [252](https://uboat.net/allies/warships/ship/252.html) | Natal | Loch | Frigate | K 10 | no dated source |
 
 ## 3. Excluded by the date rule (14)
 
