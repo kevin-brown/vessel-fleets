@@ -18,21 +18,21 @@ A match needs both: the Wikidata item's class label contains the uboat.net class
 
 | Category | Items | Meaning |
 |---|---|---|
-| Name and class match | 40 | Candidates. Need checking before any pennant is added. |
-| Pre-1900 class with the same name | 14 | Probably a different ship. CSV only. |
+| Name and class match | 37 | Candidates. Need checking before any pennant is added. |
+| Pre-1900 class with the same name | 13 | Probably a different ship. CSV only. |
 | Class matches, type differs | 17 | Probably a different ship. CSV only. |
 | Type only (weak) | 71 | Only the generic type word agrees. Not a match. CSV only. |
 | Name only, no class label cached | 481 | Needs a class label before it can be matched. CSV only. |
 | Class conflicts | 668 | Probably a different ship. CSV only. |
-| Confirmed by user (spot check) | 23 | Checked and confirmed. See the Confirmed section. |
+| Confirmed by user (spot check) | 26 | Checked and confirmed. See the Confirmed section. |
 | Linked by class mapping | 62 | Linked through the class mapping, not individually confirmed. See its section. |
-| Rejected by user (spot check) | 3 | Checked and not a match. CSV only. |
+| Rejected by user (spot check) | 4 | Checked and not a match. CSV only. |
 | No uboat.net name match | 3675 | CSV only. |
 | **Total** | **5054** | |
 
 The full list for all 5,054 items is in `reports/royal_navy_no_pennant_class_matches.csv`.
 
-## Confirmed by user (23)
+## Confirmed by user (26)
 
 Confirmed in a spot check. Each Wikidata item and uboat.net ship is recorded in `reports/royal_navy_sourced_pennants.csv`, with status `new_pennant`. Nothing has been written to Wikidata, and no QuickStatements batch has been made.
 
@@ -40,6 +40,7 @@ Confirmed in a spot check. Each Wikidata item and uboat.net ship is recorded in 
 |---|---|---|---|---|---|---|
 | Q1565446 | HMS Sunfish | S-class submarine | [3428.html](https://uboat.net/allies/warships/ship/3428.html) | S | Submarine | N 81 |
 | Q1030246 | HMS Sealion | S-class submarine | [3422.html](https://uboat.net/allies/warships/ship/3422.html) | S | Submarine | N 72 |
+| Q25212081 | HMS Vengeful | V-class submarine | [7757.html](https://uboat.net/allies/warships/ship/7757.html) | V | Submarine | P 86 |
 | Q5633661 | HMS P39 | British U-class submarine | [3549.html](https://uboat.net/allies/warships/ship/3549.html) | U | Submarine | P 39 |
 | Q5634729 | HMS Ultimatum | U-class submarine | [3544.html](https://uboat.net/allies/warships/ship/3544.html) | U | Submarine | P 34 |
 | Q130583113 | HMS Exe | River-class frigate | [94.html](https://uboat.net/allies/warships/ship/94.html) | River | Frigate | K 92 |
@@ -60,7 +61,9 @@ Confirmed in a spot check. Each Wikidata item and uboat.net ship is recorded in 
 | Q1496831 | HMS Deptford | Grimsby-class sloop-of-war | [3897.html](https://uboat.net/allies/warships/ship/3897.html) | Grimsby | Sloop | L 53 / U 53 |
 | Q375629 | HMS Porcupine | O and P-class destroyer | [4496.html](https://uboat.net/allies/warships/ship/4496.html) | P | Destroyer | G 93 |
 | Q11178068 | HMS Cotswold | Hunt-class destroyer | [4616.html](https://uboat.net/allies/warships/ship/4616.html) | Hunt (Type I) | Escort destroyer | L 54 |
+| Q11861023 | HMS Pytchley | Hunt-class destroyer | [4626.html](https://uboat.net/allies/warships/ship/4626.html) | Hunt (Type I) | Escort destroyer | L 92 |
 | Q12790640 | HMS Bugloss | Flower-class corvette | [5599.html](https://uboat.net/allies/warships/ship/5599.html) | Flower (rev.) | Corvette | K 306 |
+| Q104789884 | HMS Maiden Castle | Castle-class corvette | [7914.html](https://uboat.net/allies/warships/ship/7914.html) | Castle | Corvette | K 443 |
 
 ## Wikidata class to uboat.net type mapping
 
@@ -70,15 +73,17 @@ Built from the confirmed pairs above. Each Wikidata class label is matched to th
 |---|---|---|---|---|
 | River-class frigate | River | Frigate | 13 | yes (frigate) |
 | Grimsby-class sloop-of-war | Grimsby | Sloop | 2 | yes (sloop) |
+| Hunt-class destroyer | Hunt (Type I) | Escort destroyer | 2 | yes (destroyer) |
 | S-class submarine | S | Submarine | 2 | yes (submarine) |
 | British U-class submarine | U | Submarine | 1 | yes (submarine) |
+| Castle-class corvette | Castle | Corvette | 1 | yes (corvette) |
 | Flower-class corvette | Flower (rev.) | Corvette | 1 | yes (corvette) |
-| Hunt-class destroyer | Hunt (Type I) | Escort destroyer | 1 | yes (destroyer) |
 | Loch-class frigate | Loch | Frigate | 1 | yes (frigate) |
 | O and P-class destroyer | P | Destroyer | 1 | yes (destroyer) |
 | U-class submarine | U | Submarine | 1 | yes (submarine) |
+| V-class submarine | V | Submarine | 1 | yes (submarine) |
 
-These 9 label-to-type pairs come from 23 confirmed items. Other classes, such as Tribal, Hunt, Flower, Black Swan, Arethusa, Dido and Royal Sovereign, have no confirmation yet and are not mapped. A label can match a type word without being the same class, so each new match still needs a confirmation.
+These 11 label-to-type pairs come from 26 confirmed items. Other classes, such as Tribal, Hunt, Flower, Black Swan, Arethusa, Dido and Royal Sovereign, have no confirmation yet and are not mapped. A label can match a type word without being the same class, so each new match still needs a confirmation.
 
 
 ## Linked by class mapping (62)
@@ -150,7 +155,7 @@ Linked to uboat.net through the class mapping above, not individually confirmed.
 | Q5634772 | HMS Uproar | British U-class submarine; U-class submarine | [3541.html](https://uboat.net/allies/warships/ship/3541.html) | U | Submarine | P 31 |
 | Q5634771 | HMS Upstart | U-class submarine | [3569.html](https://uboat.net/allies/warships/ship/3569.html) | U | Submarine | P 65 |
 
-## Name and class match (40)
+## Name and class match (37)
 
 | Wikidata item | Wikidata name | Wikidata class | uboat.net ship | uboat.net class | uboat.net type | uboat.net pennant | Flags |
 |---|---|---|---|---|---|---|---|
@@ -175,21 +180,18 @@ Linked to uboat.net through the class mapping above, not individually confirmed.
 | Q19933954 | HMS Heartsease | Flower-class corvette | [4801.html](https://uboat.net/allies/warships/ship/4801.html) | Flower | Corvette | K 15 | already linked to this item in the sourced CSV |
 | Q18762840 | HMS Holderness | Hunt-class destroyer | [4623.html](https://uboat.net/allies/warships/ship/4623.html) | Hunt (Type I) | Escort destroyer | L 48 | already linked to this item in the sourced CSV |
 | Q11861000 | HMS Lauderdale | Hunt-class destroyer | [4655.html](https://uboat.net/allies/warships/ship/4655.html) | Hunt (Type II) | Escort destroyer | L 95 | already linked to this item in the sourced CSV |
-| Q104789884 | HMS Maiden Castle | Castle-class corvette | [7914.html](https://uboat.net/allies/warships/ship/7914.html) | Castle | Corvette | K 443 | already linked to this item in the sourced CSV |
 | Q18762924 | HMS Melbreak | Hunt-class destroyer | [4686.html](https://uboat.net/allies/warships/ship/4686.html) | Hunt (Type III) | Escort destroyer | L 73 | already linked to this item in the sourced CSV |
 | Q11723171 | HMS Meynell | Hunt-class destroyer | [4625.html](https://uboat.net/allies/warships/ship/4625.html) | Hunt (Type I) | Escort destroyer | L 82 | already linked to this item in the sourced CSV |
 | Q104790999 | HMS Morpeth Castle | Castle-class corvette | [62.html](https://uboat.net/allies/warships/ship/62.html) | Castle | Corvette | K 693 | already linked to this item in the sourced CSV |
 | Q118875956 | HMS Mull of Galloway | Beachy Head-class repair ship | [7316.html](https://uboat.net/allies/warships/ship/7316.html) | Beachy Head | Repair Ship | F 26 | already linked to this item in the sourced CSV |
 | Q118875759 | HMS Mull Of Kintyre | Beachy Head-class repair ship | [7328.html](https://uboat.net/allies/warships/ship/7328.html) | Beachy Head | Repair Ship | F 86 | already linked to this item in the sourced CSV |
 | Q22115614 | HMS Oakham Castle | Castle-class corvette | [75.html](https://uboat.net/allies/warships/ship/75.html) | Castle | Corvette | K 530 | already linked to this item in the sourced CSV |
-| Q11861023 | HMS Pytchley | Hunt-class destroyer | [4626.html](https://uboat.net/allies/warships/ship/4626.html) | Hunt (Type I) | Escort destroyer | L 92 | already linked to this item in the sourced CSV |
 | Q11861026 | HMS Quantock | Hunt-class destroyer | [4627.html](https://uboat.net/allies/warships/ship/4627.html) | Hunt (Type I) | Escort destroyer | L 58 | already linked to this item in the sourced CSV |
 | Q11861031 | HMS Rockwood | Hunt-class destroyer | [4689.html](https://uboat.net/allies/warships/ship/4689.html) | Hunt (Type III) | Escort destroyer | L 39 | already linked to this item in the sourced CSV |
 | Q18763004 | HMS St. Marys | Town-class destroyer | [4317.html](https://uboat.net/allies/warships/ship/4317.html) | Town | Destroyer | I 12 | already linked to this item in the sourced CSV |
 | Q1565490 | HMS Tally-Ho | T-class submarine | [3516.html](https://uboat.net/allies/warships/ship/3516.html) | T | Submarine | P 317 | already linked to this item in the sourced CSV |
 | Q11861048 | HMS Talybont | Hunt-class destroyer | [4691.html](https://uboat.net/allies/warships/ship/4691.html) | Hunt (Type III) | Escort destroyer | L 18 | already linked to this item in the sourced CSV |
 | Q104791002 | HMS Tintagel Castle | Castle-class corvette | [66.html](https://uboat.net/allies/warships/ship/66.html) | Castle | Corvette | K 399 | already linked to this item in the sourced CSV |
-| Q25212081 | HMS Vengeful | V-class submarine | [7757.html](https://uboat.net/allies/warships/ship/7757.html) | V | Submarine | P 86 | already linked to this item in the sourced CSV |
 | Q20870489 | HMS Vigorous | V-class submarine | [3588.html](https://uboat.net/allies/warships/ship/3588.html) | V | Submarine | P 74 | already linked to this item in the sourced CSV |
 | Q85765365 | HMS Vox | V-class submarine | [3599.html](https://uboat.net/allies/warships/ship/3599.html) | V | Submarine | P 73 | already linked to this item in the sourced CSV |
 | Q5634943 | HMS Wheatland | Hunt-class destroyer | [4664.html](https://uboat.net/allies/warships/ship/4664.html) | Hunt (Type II) | Escort destroyer | L 122 | already linked to this item in the sourced CSV |

@@ -117,7 +117,7 @@ Vagabond,V,,P 18,https://uboat.net/allies/warships/ship/3579.html,,,https://uboa
 Vampire,V,,P 72,https://uboat.net/allies/warships/ship/3580.html,,,https://uboat.net/allies/warships/class/51.html,no,Q5634798,P72,agrees
 Varne,V,,P 81,https://uboat.net/allies/warships/ship/3582.html,,,https://uboat.net/allies/warships/class/51.html,no,,,not_on_wikidata
 Vehement,V,,P 25,https://uboat.net/allies/warships/ship/3583.html,,,https://uboat.net/allies/warships/class/51.html,yes,,,name_collision (not a submarine: V and W-class destroyer)
-Vengeful,V,,P 86,https://uboat.net/allies/warships/ship/7757.html,,To Greece as Delphin,https://uboat.net/allies/warships/class/51.html,no,Q25212081,,new_pennant
+Vengeful,V,,P 86,https://uboat.net/allies/warships/ship/7757.html,,To Greece as Delphin; Wikidata item Q25212081 confirmed by user (V-class submarine),https://uboat.net/allies/warships/class/51.html,no,Q25212081,,new_pennant
 Venom,V,,P 27,https://uboat.net/allies/warships/ship/3584.html,,,https://uboat.net/allies/warships/class/51.html,yes,Q20642608,,new_pennant_unverified_item
 Venturer,V,,P 68,https://uboat.net/allies/warships/ship/3585.html,,,https://uboat.net/allies/warships/class/51.html,no,Q85765363,,new_pennant_unverified_item
 Verve,V,,P 28,https://uboat.net/allies/warships/ship/3586.html,,,https://uboat.net/allies/warships/class/51.html,yes,,,not_on_wikidata
@@ -3717,7 +3717,7 @@ Knaresborough Castle,Castle,,K 389,https://uboat.net/allies/warships/ship/60.htm
 Lancaster Castle,Castle,,K 691,https://uboat.net/allies/warships/ship/71.html,,,https://uboat.net/allies/warships/class/4.html,no,Q5633053,K691,agrees
 Launceston Castle,Castle,,K 397,https://uboat.net/allies/warships/ship/63.html,,,https://uboat.net/allies/warships/class/4.html,no,Q5633071,K397,agrees
 Leeds Castle,Castle,,K 384,https://uboat.net/allies/warships/ship/61.html,,,https://uboat.net/allies/warships/class/4.html,no,Q5633094,K384,agrees
-Maiden Castle,Castle,,K 443,https://uboat.net/allies/warships/ship/7914.html,,,https://uboat.net/allies/warships/class/4.html,yes,Q104789884,,new_pennant_unverified_item (no class check: class not on Wikidata)
+Maiden Castle,Castle,,K 443,https://uboat.net/allies/warships/ship/7914.html,,Wikidata item Q104789884 confirmed by user (Castle-class corvette),https://uboat.net/allies/warships/class/4.html,yes,Q104789884,,new_pennant
 Monmouth Castle,Castle,,,https://uboat.net/allies/warships/ship/7930.html,,,https://uboat.net/allies/warships/class/4.html,yes,,,not_on_wikidata
 Morpeth Castle,Castle,,K 693,https://uboat.net/allies/warships/ship/62.html,,,https://uboat.net/allies/warships/class/4.html,no,Q104790999,,new_pennant_unverified_item (no class check: class not on Wikidata)
 Norham Castle,Castle,,K 497,https://uboat.net/allies/warships/ship/7938.html,,To the Royal Canadian Navy as HMCS Humberstone,https://uboat.net/allies/warships/class/4.html,no,,,not_on_wikidata
@@ -4274,7 +4274,7 @@ Hambledon,Hunt (Type I),,L 37,https://uboat.net/allies/warships/ship/4622.html,,
 Holderness,Hunt (Type I),,L 48,https://uboat.net/allies/warships/ship/4623.html,,,https://uboat.net/allies/warships/class/22.html,no,Q18762840,,new_pennant_unverified_item (no class check: class not on Wikidata)
 Mendip,Hunt (Type I),,L 60,https://uboat.net/allies/warships/ship/4624.html,,,https://uboat.net/allies/warships/class/22.html,no,Q2635768,L60,agrees
 Meynell,Hunt (Type I),,L 82,https://uboat.net/allies/warships/ship/4625.html,,,https://uboat.net/allies/warships/class/22.html,no,Q11723171,,new_pennant_unverified_item (no class check: class not on Wikidata)
-Pytchley,Hunt (Type I),,L 92,https://uboat.net/allies/warships/ship/4626.html,,,https://uboat.net/allies/warships/class/22.html,no,Q11861023,,new_pennant_unverified_item (no class check: class not on Wikidata)
+Pytchley,Hunt (Type I),,L 92,https://uboat.net/allies/warships/ship/4626.html,,Wikidata item Q11861023 confirmed by user (Hunt-class destroyer),https://uboat.net/allies/warships/class/22.html,no,Q11861023,,new_pennant
 Quantock,Hunt (Type I),,L 58,https://uboat.net/allies/warships/ship/4627.html,,,https://uboat.net/allies/warships/class/22.html,no,Q11861026,,new_pennant_unverified_item (no class check: class not on Wikidata)
 Quorn,Hunt (Type I),,L 66,https://uboat.net/allies/warships/ship/4628.html,3 Aug 1944,,https://uboat.net/allies/warships/class/22.html,no,Q5633944,L66,agrees
 Southdown,Hunt (Type I),,L 25,https://uboat.net/allies/warships/ship/4629.html,,,https://uboat.net/allies/warships/class/22.html,no,Q11861042,L25,agrees
@@ -4408,7 +4408,7 @@ Calcutta,Carlisle,Lost only (from index),D 82,https://uboat.net/allies/warships/
 Cairo,Carlisle,Lost only (from index),D 87,https://uboat.net/allies/warships/ship/1194.html,12 Aug 1942,,https://uboat.net/allies/warships/class/407.html,no,Q2397126,D87,agrees
 Dunedin,D,Lost only (from index),D 93,https://uboat.net/allies/warships/ship/1206.html,24 Nov 1941,,https://uboat.net/allies/warships/class/63.html,no,Q1164760,D93,agrees
 Durban,D,Lost only (from index),D 99,https://uboat.net/allies/warships/ship/1207.html,9 Jun 1944,,https://uboat.net/allies/warships/class/63.html,no,Q659585,,new_pennant_unverified_item (no class check: class not on Wikidata)
-Galatea,Arethusa,Lost only (from index),71,https://uboat.net/allies/warships/ship/4006.html,15 Dec 1941,,https://uboat.net/allies/warships/class/69.html,no,,,name_collision (ambiguous: 8 Wikidata items share this name)
+Galatea,Arethusa,Lost only (from index),71,https://uboat.net/allies/warships/ship/4006.html,15 Dec 1941,"Wikidata item Q4346356 (HMS Galatea, Arethusa-class light cruiser, 1914) rejected by user: not the same ship",https://uboat.net/allies/warships/class/69.html,no,,,name_collision (ambiguous: 8 Wikidata items share this name)
 Penelope,Arethusa,Lost only (from index),97,https://uboat.net/allies/warships/ship/4007.html,18 Feb 1944,,https://uboat.net/allies/warships/class/69.html,no,,,name_collision (ambiguous: 8 Wikidata items share this name)
 Neptune,Leander,Lost only (from index),20,https://uboat.net/allies/warships/ship/4004.html,19 Dec 1941,,https://uboat.net/allies/warships/class/67.html,no,,,name_collision (ambiguous: 7 Wikidata items share this name)
 Edinburgh,Belfast,Lost only (from index),16,https://uboat.net/allies/warships/ship/1237.html,2 May 1942,,https://uboat.net/allies/warships/class/71.html,no,,,name_collision (ambiguous: 4 Wikidata items share this name)
