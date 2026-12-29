@@ -24,14 +24,14 @@ A match needs both: the Wikidata item's class label contains the uboat.net class
 | Type only (weak) | 71 | Only the generic type word agrees. Not a match. CSV only. |
 | Name only, no class label cached | 481 | Needs a class label before it can be matched. CSV only. |
 | Class conflicts | 668 | Probably a different ship. CSV only. |
-| Confirmed by user (spot check) | 17 | Checked and confirmed. See the Confirmed section. |
+| Confirmed by user (spot check) | 18 | Checked and confirmed. See the Confirmed section. |
 | Rejected by user (spot check) | 3 | Checked and not a match. CSV only. |
-| No uboat.net name match | 3676 | CSV only. |
+| No uboat.net name match | 3675 | CSV only. |
 | **Total** | **5054** | |
 
 The full list for all 5,054 items is in `reports/royal_navy_no_pennant_class_matches.csv`.
 
-## Confirmed by user (17)
+## Confirmed by user (18)
 
 Confirmed in a spot check. Each Wikidata item and uboat.net ship is recorded in `reports/royal_navy_sourced_pennants.csv`, with status `new_pennant`. Nothing has been written to Wikidata, and no QuickStatements batch has been made.
 
@@ -47,6 +47,7 @@ Confirmed in a spot check. Each Wikidata item and uboat.net ship is recorded in 
 | Q130583149 | HMS Trent | River-class frigate | [145.html](https://uboat.net/allies/warships/ship/145.html) | River | Frigate | K 243 |
 | Q130583173 | HMS Wear | River-class frigate | [97.html](https://uboat.net/allies/warships/ship/97.html) | River | Frigate | K 230 |
 | Q130583247 | HMS Ribble | River-class frigate | [129.html](https://uboat.net/allies/warships/ship/129.html) | River | Frigate | K 525 |
+| Q130583244 | HMS Parret | River-class frigate | [131.html](https://uboat.net/allies/warships/ship/131.html) | River | Frigate | K 304 |
 | Q130583289 | HMS Tees | River-class frigate | [133.html](https://uboat.net/allies/warships/ship/133.html) | River | Frigate | K 293 |
 | Q19874328 | HMS Lowestoft | Grimsby-class sloop-of-war | [3895.html](https://uboat.net/allies/warships/ship/3895.html) | Grimsby | Sloop | L 59 / U 59 |
 | Q85765237 | HMS Dart | River-class frigate | [107.html](https://uboat.net/allies/warships/ship/107.html) | River | Frigate | K 21 |
@@ -61,12 +62,12 @@ Built from the confirmed pairs above. Each Wikidata class label is matched to th
 
 | Wikidata class label | uboat.net class | uboat.net type | Confirmed items | Type word in label |
 |---|---|---|---|---|
-| River-class frigate | River | Frigate | 12 | yes (frigate) |
+| River-class frigate | River | Frigate | 13 | yes (frigate) |
 | Grimsby-class sloop-of-war | Grimsby | Sloop | 2 | yes (sloop) |
 | S-class submarine | S | Submarine | 2 | yes (submarine) |
 | O and P-class destroyer | P | Destroyer | 1 | yes (destroyer) |
 
-These 4 label-to-type pairs come from 17 confirmed items. Other classes, such as Tribal, Hunt, Flower, Black Swan, Arethusa, Dido and Royal Sovereign, have no confirmation yet and are not mapped. A label can match a type word without being the same class, so each new match still needs a confirmation.
+These 4 label-to-type pairs come from 18 confirmed items. Other classes, such as Tribal, Hunt, Flower, Black Swan, Arethusa, Dido and Royal Sovereign, have no confirmation yet and are not mapped. A label can match a type word without being the same class, so each new match still needs a confirmation.
 
 
 ## Name and class match (107)

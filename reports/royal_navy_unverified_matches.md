@@ -12,7 +12,6 @@ Rows are grouped in three parts:
 
 | Wikidata item | Wikidata name | Wikidata class | uboat.net ship | uboat.net name | uboat.net class | uboat.net type | uboat.net pennant | Note |
 |---|---|---|---|---|---|---|---|---|
-| [Q130583244](https://www.wikidata.org/wiki/Q130583244) | HMS Parret | River-class frigate | [131](https://uboat.net/allies/warships/ship/131.html) | Parrett | River | Frigate | K 304 | Probable spelling variant: Parret / Parrett |
 
 ## 2. Name-and-class matches not yet confirmed (107)
 
