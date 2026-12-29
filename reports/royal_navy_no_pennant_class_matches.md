@@ -18,24 +18,24 @@ A match needs both: the Wikidata item's class label contains the uboat.net class
 
 | Category | Items | Meaning |
 |---|---|---|
-| Name and class match | 124 | Candidates. Need checking before any pennant is added. |
+| Name and class match | 123 | Candidates. Need checking before any pennant is added. |
 | Pre-1900 class with the same name | 14 | Probably a different ship. CSV only. |
 | Class matches, type differs | 17 | Probably a different ship. CSV only. |
-| Type only (weak) | 72 | Only the generic type word agrees. Not a match. CSV only. |
-| Name only, no class label cached | 482 | Needs a class label before it can be matched. CSV only. |
+| Type only (weak) | 71 | Only the generic type word agrees. Not a match. CSV only. |
+| Name only, no class label cached | 481 | Needs a class label before it can be matched. CSV only. |
 | Class conflicts | 668 | Probably a different ship. CSV only. |
+| Rejected by user (spot check) | 3 | Checked and not a match. CSV only. |
 | No uboat.net name match | 3677 | CSV only. |
 | **Total** | **5054** | |
 
 The full list for all 5,054 items is in `reports/royal_navy_no_pennant_class_matches.csv`.
 
-## Name and class match (124)
+## Name and class match (123)
 
 | Wikidata item | Wikidata name | Wikidata class | uboat.net ship | uboat.net class | uboat.net type | uboat.net pennant | Flags |
 |---|---|---|---|---|---|---|---|
 | Q4346556 | HMCS Ontario | Minotaur-class light cruiser | [4038.html](https://uboat.net/allies/warships/ship/4038.html) | Minotaur | Light cruiser | 53 | uboat row also claimed by 1 other item(s) |
 | Q12790642 | HMS Betony | Flower-class corvette | [5582.html](https://uboat.net/allies/warships/ship/5582.html) | Flower (rev.) | Corvette | K 274 | already linked to this item in the sourced CSV |
-| Q131399901 | HMS Bittern | Bittern-class ship-sloop | [3908.html](https://uboat.net/allies/warships/ship/3908.html) | Bittern | Sloop | L 07 | uboat row also claimed by 2 other item(s); 3 no-pennant items share this name |
 | Q130583186 | HMS Braid | River-class frigate | [150.html](https://uboat.net/allies/warships/ship/150.html) | River | Frigate | K 263 | already linked to this item in the sourced CSV |
 | Q11860934 | HMS Brissenden | Hunt-class destroyer | [4695.html](https://uboat.net/allies/warships/ship/4695.html) | Hunt (Type IV) | Escort destroyer | L 79 | already linked to this item in the sourced CSV |
 | Q12790640 | HMS Bugloss | Flower-class corvette | [5599.html](https://uboat.net/allies/warships/ship/5599.html) | Flower (rev.) | Corvette | K 306 | already linked to this item in the sourced CSV |
