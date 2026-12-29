@@ -2321,7 +2321,7 @@ No uboat.net name match,Q4040266,HMS Vengeance,Royal Oak-class third-rate ship o
 No uboat.net name match,Q4040265,HMS Valiant,Repulse-class third-rate ship of the line,,,,,,,0,,
 No uboat.net name match,Q4040274,HMS Yarmouth,1719 Establishment Group,,,,,,,0,,
 No uboat.net name match,Q4272330,HMS Swiftsure,Swiftsure-class third-rate ship of the line,,,,,,,0,,
-Class conflicts,Q4352849,HMS Warspite,Dublin-class third-rate ship of the line,4057,Warspite,Queen Elizabeth,Battleship,03,,1,1,
+Class conflicts,Q4352849,HMS Warspite,Dublin-class third-rate ship of the line,4057,Warspite,Queen Elizabeth,Battleship,03,,1,1,Q1318636
 No uboat.net name match,Q4354632,HMS Barham,Vengeur-class third-rate ship of the line,,,,,,,0,,
 No uboat.net name match,Q5222623,HMS Bellona,Bellona-class third-rate ship of the line,,,,,,,0,,
 No uboat.net name match,Q5225464,HMS Africa,Essex-class third-rate ship of the line,,,,,,,0,,
@@ -2703,8 +2703,8 @@ Class conflicts,Q5634848,HMS Victorious,Swiftsure-class ship of the line; Swifts
 Class conflicts,Q5634849,HMS Victorious,Culloden-class third-rate ship of the line,3259,Victorious,Illustrious,Aircraft Carrier,38,,1,0,
 Class conflicts,Q5634856,HMS Vigo,Vengeur-class third-rate ship of the line,4586,Vigo,Battle,Destroyer,R 31,,1,0,Q279291
 "Name only, no class label",Q5634860,HMS Vindictive,,1212,Vindictive,No specific class (Repair Ship),Repair Ship,,,1,2,
-Class conflicts,Q5634906,HMS Warspite,1719 Establishment Group,4057,Warspite,Queen Elizabeth,Battleship,03,,1,1,
-"Name only, no class label",Q5634907,HMS Warspite,,4057,Warspite,Queen Elizabeth,Battleship,03,,1,1,
+Class conflicts,Q5634906,HMS Warspite,1719 Establishment Group,4057,Warspite,Queen Elizabeth,Battleship,03,,1,1,Q1318636
+"Name only, no class label",Q5634907,HMS Warspite,,4057,Warspite,Queen Elizabeth,Battleship,03,,1,1,Q1318636
 No uboat.net name match,Q5634917,HMS Waterloo,,,,,,,,0,,
 No uboat.net name match,Q5634926,HMS Wellesley,Black Prince-class ship of the line; Black Prince-class third-rate ship of the line,,,,,,,0,,
 No uboat.net name match,Q5635025,HMS Yarmouth,1706 Establishment,,,,,,,0,,
@@ -4174,7 +4174,7 @@ No uboat.net name match,Q4354224,HMS Achilles,Warrior-class armored cruiser,,,,,
 No uboat.net name match,Q4357059,HMS Cochrane,Warrior-class armored cruiser; Warrior-class cruiser,,,,,,,0,,
 No uboat.net name match,Q4993776,HMS Northampton,Nelson-class armored cruiser,,,,,,,0,,
 No uboat.net name match,Q4993782,HMS Nelson,Nelson-class armored cruiser,,,,,,,0,,
-Class conflicts,Q4993896,HMS Warspite,Imperieuse-class armored cruiser,4057,Warspite,Queen Elizabeth,Battleship,03,,1,1,
+Class conflicts,Q4993896,HMS Warspite,Imperieuse-class armored cruiser,4057,Warspite,Queen Elizabeth,Battleship,03,,1,1,Q1318636
 No uboat.net name match,Q5308624,HMS Devonshire,Devonshire-class armored cruiser,,,,,,,0,,
 No uboat.net name match,Q5399188,HMS Sutlej,Cressy-class armored cruiser,,,,,,,0,,
 No uboat.net name match,Q5631463,HMS Aurora,Orlando-class armored cruiser,,,,,,,0,,
