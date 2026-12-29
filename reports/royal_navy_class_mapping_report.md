@@ -854,14 +854,13 @@ Each uboat.net class in the sourced CSV, with its number of ships. Marked as hav
 
 A class is likely when the uboat.net class name equals the Wikidata class name, and the uboat.net type (from its class page) agrees with the type word in the Wikidata label. Nothing here is linked or confirmed. Each sample pair is one unlinked Wikidata item with the same name as an unlinked uboat.net ship in the matching class. Please confirm one sample per class before any class is used for matching.
 
-Likely pairs: 26. With a sample ship: 0. Without: 26.
+Likely pairs: 25. With a sample ship: 0. Without: 25.
 
 Rows whose sample pair the user has confirmed or rejected have been removed from this list. The 29 rows left have no sample ship yet.
 
 | Wikidata class | Items | uboat.net class | uboat.net type | Sample Wikidata item | Sample uboat.net ship | Pennant |
 |---|---|---|---|---|---|---|
 | Admiralty M-class destroyer ([Q359276](https://www.wikidata.org/wiki/Q359276)) | 82 | M | Destroyer | none found | none found | |
-| B-class destroyer ([Q2975762](https://www.wikidata.org/wiki/Q2975762)) | 21 | B | Destroyer | none found | none found | |
 | A-class submarine ([Q2481447](https://www.wikidata.org/wiki/Q2481447)) | 12 | A | Submarine | none found | none found | |
 | S-class submarine ([Q1530956](https://www.wikidata.org/wiki/Q1530956)) | 6 | S | Submarine | none found | none found | |
 | Leander-class light cruiser ([Q733506](https://www.wikidata.org/wiki/Q733506)) | 5 | Leander | Light cruiser | none found | none found | |
@@ -886,6 +885,15 @@ Rows whose sample pair the user has confirmed or rejected have been removed from
 | Military-class trawler ([Q11713782](https://www.wikidata.org/wiki/Q11713782)) | 1 | Military | ASW Trawler | none found | none found | |
 | Ceres-class light cruiser ([Q12060431](https://www.wikidata.org/wiki/Q12060431)) | 1 | Ceres | Light cruiser | none found | none found | |
 | S-class submarine ([Q2975986](https://www.wikidata.org/wiki/Q2975986)) | 1 | S | Submarine | none found | none found | |
+
+
+## Ruled out: no uboat.net counterpart
+
+The user has ruled these out because they predate the uboat.net WWII coverage.
+
+| Wikidata class | Items | Reason |
+|---|---|---|
+| B-class destroyer ([Q2975762](https://www.wikidata.org/wiki/Q2975762)) | 21 | Predates uboat.net's WWII coverage, so not on uboat.net. Not the same as the WWII B-class destroyer Q795112, which is linked to uboat.net class B. |
 
 ## Possible matches (name only, type differs)
 
