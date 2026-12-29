@@ -5,7 +5,7 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
 - Known (mapped to one uboat.net class): 69
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 493
+- Unknown: 492
 - uboat.net classes in the sourced CSV: 155
 - uboat.net classes with a known Wikidata counterpart: 74
 
@@ -93,7 +93,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 
 | Wikidata class | Item | Items in upload |
 |---|---|---|
-| Canadian River-class destroyer | [Q2975982](https://www.wikidata.org/wiki/Q2975982) | 8 |
 | Racer-class brig-sloop | [Q130389474](https://www.wikidata.org/wiki/Q130389474) | 8 |
 | Adventure-class fifth-rate frigate | [Q4686472](https://www.wikidata.org/wiki/Q4686472) | 8 |
 | Elizabeth-class third-rate ship of the line | [Q421999](https://www.wikidata.org/wiki/Q421999) | 8 |
@@ -866,6 +865,7 @@ The user has ruled these out because they predate the uboat.net WWII coverage.
 | Canopus-class second-rate ship of the line ([Q4252729](https://www.wikidata.org/wiki/Q4252729)) | 9 | Ruled out by the user. No item name matches a CSV ship, and none of the items is linked. |
 | Eclipse-class cruiser ([Q1281940](https://www.wikidata.org/wiki/Q1281940)) | 9 | Ruled out by the user. Note: some item names match CSV ships in other classes (Diana in D destroyer; Dido; Isis in I; Juno in J; Venus in V destroyer). None of the items is linked. |
 | Pelorus-class protected cruiser ([Q3211419](https://www.wikidata.org/wiki/Q3211419)) | 9 | Ruled out by the user. Note: some item names match CSV ships in other classes (Pandora in P submarine; Pelorus in Algerine; Perseus in Colossus). None of the items is linked. |
+| Canadian River-class destroyer ([Q2975982](https://www.wikidata.org/wiki/Q2975982)) | 8 | Ruled out by the user. Note: only one item (Kempenfelt, I 18) matches a ship on the uboat.net C class page (Canadian River class), and that uboat.net page also gives I 18 to Assiniboine, so the pennant does not settle it. Hero, Griffin and Fortune are already linked in the CSV to other classes, and the other items (Foxhound, Comet, Cygnet, Decoy) are not on the C class page. None of the items is linked. |
 
 ## Possible matches (name only, type differs)
 
