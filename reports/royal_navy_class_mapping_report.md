@@ -5,7 +5,7 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
 - Known (mapped to one uboat.net class): 59
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 578
+- Unknown: 577
 - uboat.net classes in the sourced CSV: 155
 - uboat.net classes with a known Wikidata counterpart: 61
 
@@ -84,7 +84,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | Wikidata class | Item | Items in upload |
 |---|---|---|
 | 24-class sloop-of-war | [Q4631912](https://www.wikidata.org/wiki/Q4631912) | 22 |
-| Acheron-class destroyer | [Q3662906](https://www.wikidata.org/wiki/Q3662906) | 20 |
 | Apollo-class protected cruiser | [Q618938](https://www.wikidata.org/wiki/Q618938) | 20 |
 | Maidstone Group | [Q111946209](https://www.wikidata.org/wiki/Q111946209) | 18 |
 | Acorn-class destroyer | [Q3662922](https://www.wikidata.org/wiki/Q3662922) | 18 |
@@ -868,6 +867,7 @@ The user has ruled these out because they predate the uboat.net WWII coverage.
 | Merlin-class sloop-of-war ([Q6819748](https://www.wikidata.org/wiki/Q6819748)) | 21 | Ruled out by the user as too early. Note: Hound is linked to uboat.net Algerine class, Speedwell and Hazard to Halcyon, and Falcon, Saltash and Scorpion match CSV ships. The overlap was not resolved before ruling out. |
 | Swan-class ship-sloop ([Q7653411](https://www.wikidata.org/wiki/Q7653411)) | 21 | Ruled out by the user as too early. Note: Fury is linked to uboat.net Flower class, and Hound, Fly, Alligator, Savage and others match CSV ships. The overlap was not resolved before ruling out. |
 | C-class light cruiser ([Q2472379](https://www.wikidata.org/wiki/Q2472379)) | 21 | Ruled out by the user as too early. Note: this is the Caledon and Ceres class. Caledon and Ceres are already linked in the CSV, and Caradoc, Cardiff, Cleopatra and Carlisle match CSV ships. The overlap was not resolved before ruling out. |
+| Acheron-class destroyer ([Q3662906](https://www.wikidata.org/wiki/Q3662906)) | 20 | Ruled out by the user as too early. Note: the item names include WWII-era destroyers (Tigress, Forester, Acheron, Firedrake, Druid and others). Seven names match CSV ships in other classes (Acheron, Defender, Hind, Hydra, Jackal, Lapwing, Oak). The overlap was not resolved before ruling out. |
 
 ## Possible matches (name only, type differs)
 
