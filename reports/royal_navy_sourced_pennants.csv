@@ -140,7 +140,7 @@ Abelard,A,,P 451,https://uboat.net/allies/warships/ship/3601.html,,,https://uboa
 Acasta (ii),A,,P 452,https://uboat.net/allies/warships/ship/3602.html,,,https://uboat.net/allies/warships/class/205.html,yes,Q2892845,,new_pennant_unverified_item
 Ace,A,,P 414,https://uboat.net/allies/warships/ship/3603.html,,,https://uboat.net/allies/warships/class/205.html,no,Q4355325,P414,agrees
 Achates (ii),A,,P 433,https://uboat.net/allies/warships/ship/3604.html,,,https://uboat.net/allies/warships/class/205.html,no,,,name_collision (not a submarine: Acasta-class destroyer)
-Acheron (ii),A,,P 411,https://uboat.net/allies/warships/ship/3605.html,,,https://uboat.net/allies/warships/class/205.html,no,,,name_collision (not a submarine: Hermes-class sloop)
+Acheron (ii),A,,P 411,https://uboat.net/allies/warships/ship/3605.html,,"Wikidata item Q5631195 is an Amphion-class submarine (Q1462910, approved by user) with a matching pennant",https://uboat.net/allies/warships/class/205.html,no,Q5631195,P411,agrees
 Admirable,A,,P 434,https://uboat.net/allies/warships/ship/3607.html,,,https://uboat.net/allies/warships/class/205.html,yes,,,not_on_wikidata
 Adversary,A,,P 457,https://uboat.net/allies/warships/ship/3608.html,,,https://uboat.net/allies/warships/class/205.html,yes,,,not_on_wikidata
 Aeneas,A,,P 427,https://uboat.net/allies/warships/ship/3609.html,,,https://uboat.net/allies/warships/class/205.html,no,Q4355293,P427,agrees
@@ -151,11 +151,11 @@ Agile,A,,P 443,https://uboat.net/allies/warships/ship/3613.html,,,https://uboat.
 Aladdin,A,,P 454,https://uboat.net/allies/warships/ship/3614.html,,,https://uboat.net/allies/warships/class/205.html,yes,,,not_on_wikidata
 Alaric,A,,P 441,https://uboat.net/allies/warships/ship/3615.html,,,https://uboat.net/allies/warships/class/205.html,no,Q5631250,P441,agrees
 Alcestis,A,,P 453,https://uboat.net/allies/warships/ship/3616.html,,,https://uboat.net/allies/warships/class/205.html,yes,,,not_on_wikidata
-Alcide,A,,P 415,https://uboat.net/allies/warships/ship/3617.html,,,https://uboat.net/allies/warships/class/205.html,no,,,name_collision (not a submarine: Albion-class third-rate ship of the line)
-Alderney,A,,P 416,https://uboat.net/allies/warships/ship/3618.html,,,https://uboat.net/allies/warships/class/205.html,no,,,name_collision (not a submarine: 1741 Establishment Group)
+Alcide,A,,P 415,https://uboat.net/allies/warships/ship/3617.html,,"Wikidata item Q5631267 is an Amphion-class submarine (Q1462910, approved by user) with a matching pennant",https://uboat.net/allies/warships/class/205.html,no,Q5631267,P415,agrees
+Alderney,A,,P 416,https://uboat.net/allies/warships/ship/3618.html,,"Wikidata item Q5631273 is an Amphion-class submarine (Q1462910, approved by user) with a matching pennant",https://uboat.net/allies/warships/class/205.html,no,Q5631273,P416,agrees
 Alliance,A,,P 417,https://uboat.net/allies/warships/ship/3619.html,,,https://uboat.net/allies/warships/class/205.html,no,Q2321810,P417; P147,agrees
-Ambush,A,,P 418,https://uboat.net/allies/warships/ship/3620.html,,,https://uboat.net/allies/warships/class/205.html,no,,,name_collision (modern submarine class: Astute-class submarine)
-Amphion,A,,P 439,https://uboat.net/allies/warships/ship/3622.html,,,https://uboat.net/allies/warships/class/205.html,no,Q5631313,,new_pennant_unverified_item
+Ambush,A,,P 418,https://uboat.net/allies/warships/ship/3620.html,,"Wikidata item Q5631303 is an Amphion-class submarine (Q1462910, approved by user) with a matching pennant",https://uboat.net/allies/warships/class/205.html,no,Q5631303,P418,agrees
+Amphion,A,,P 439,https://uboat.net/allies/warships/ship/3622.html,,"Wikidata item Q5631320 is an Amphion-class submarine (Q1462910, approved by user) with a matching pennant",https://uboat.net/allies/warships/class/205.html,no,Q5631320,P439,agrees
 Anchorite,A,,P 422,https://uboat.net/allies/warships/ship/3621.html,,,https://uboat.net/allies/warships/class/205.html,no,Q5631325,P422,agrees
 Andrew,A,,P 423,https://uboat.net/allies/warships/ship/3623.html,,,https://uboat.net/allies/warships/class/205.html,no,Q5631329,P423,agrees
 Andromache,A,,P 424,https://uboat.net/allies/warships/ship/3624.html,,,https://uboat.net/allies/warships/class/205.html,yes,,,name_collision (not a submarine: Amazon-class fifth-rate frigate)
@@ -169,12 +169,12 @@ Arcadian,A,,P 436,https://uboat.net/allies/warships/ship/3631.html,,,https://ubo
 Ardent (ii),A,,P 437,https://uboat.net/allies/warships/ship/3632.html,,,https://uboat.net/allies/warships/class/205.html,yes,,,name_collision (not a submarine: Crown-class third-rate ship of the line)
 Argosy,A,,P 438,https://uboat.net/allies/warships/ship/3633.html,,,https://uboat.net/allies/warships/class/205.html,yes,,,not_on_wikidata
 Artemis,A,,P 449,https://uboat.net/allies/warships/ship/3634.html,1 Jul 1971,,https://uboat.net/allies/warships/class/205.html,no,Q5631421,P449,agrees
-Artful,A,,P 456,https://uboat.net/allies/warships/ship/3635.html,,,https://uboat.net/allies/warships/class/205.html,no,,,name_collision (modern submarine class: Astute-class submarine)
+Artful,A,,P 456,https://uboat.net/allies/warships/ship/3635.html,,"Wikidata item Q5631422 is an Amphion-class submarine (Q1462910, approved by user) with a matching pennant",https://uboat.net/allies/warships/class/205.html,no,Q5631422,P456,agrees
 Asgard,A,,P 458,https://uboat.net/allies/warships/ship/3636.html,,,https://uboat.net/allies/warships/class/205.html,yes,,,not_on_wikidata
 Asperity,A,,P 444,https://uboat.net/allies/warships/ship/3637.html,,,https://uboat.net/allies/warships/class/205.html,yes,,,not_on_wikidata
 Assurance (ii),A,,P 462,https://uboat.net/allies/warships/ship/3638.html,,,https://uboat.net/allies/warships/class/205.html,yes,,,name_collision (not a submarine: Roebuck-class fifth-rate frigate)
 Astarte,A,,P 461,https://uboat.net/allies/warships/ship/3639.html,,,https://uboat.net/allies/warships/class/205.html,yes,,,not_on_wikidata
-Astute,A,,P 447,https://uboat.net/allies/warships/ship/3640.html,,,https://uboat.net/allies/warships/class/205.html,no,,,name_collision (modern submarine class: Astute-class submarine)
+Astute,A,,P 447,https://uboat.net/allies/warships/ship/3640.html,,"Wikidata item Q4351689 is an Amphion-class submarine (Q1462910, approved by user) with a matching pennant",https://uboat.net/allies/warships/class/205.html,no,Q4351689,P447,agrees
 Atlantis,A,,P 442,https://uboat.net/allies/warships/ship/3641.html,,,https://uboat.net/allies/warships/class/205.html,yes,,,not_on_wikidata
 Auriga,A,,P 419,https://uboat.net/allies/warships/ship/3642.html,,,https://uboat.net/allies/warships/class/205.html,no,Q5631461,P419,agrees
 Aurochs,A,,P 426,https://uboat.net/allies/warships/ship/3643.html,,,https://uboat.net/allies/warships/class/205.html,no,Q5631462,P246; P426,agrees

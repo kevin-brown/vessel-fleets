@@ -926,7 +926,7 @@ No uboat.net name match,Q11861579,HMS Newcastle,,,,,,,,0,,
 No uboat.net name match,Q16009041,HMS Melpomene,Minerve-class frigate,,,,,,,0,,
 No uboat.net name match,Q16224211,HMS Crescent,,,,,,,,0,,
 No uboat.net name match,Q28457795,HMS Stork,Alderney-class sloop-of-war,,,,,,,0,,
-Class conflicts,Q28457814,HMS Alderney,Alderney-class sloop-of-war,3618,Alderney,A,Submarine,P 416,,1,0,
+Class conflicts,Q28457814,HMS Alderney,Alderney-class sloop-of-war,3618,Alderney,A,Submarine,P 416,,1,0,Q5631273
 "Name only, no class label",Q28458004,HMS Avenger,,3247,Avenger,Avenger / Charger,Escort carrier,D 14,15 Nov 1942,1,4,
 No uboat.net name match,Q29018588,HMS Germaine,,,,,,,,0,,
 No uboat.net name match,Q29018595,HMS Cruizer,Snake-class ship-sloop,,,,,,,0,,
@@ -1872,7 +1872,7 @@ No uboat.net name match,Q2704794,HMS Triumph,Valiant-class third-rate ship of th
 No uboat.net name match,Q2707827,HMS Indefatigable,Ardent-class third-rate ship of the line,,,,,,,0,,
 Class conflicts,Q2708899,HMS Nonsuch,Intrepid-class third-rate ship of the line,3939,Nonsuch,Modified Black Swan,Sloop,U 54,,1,4,
 No uboat.net name match,Q2710477,HMS Resolution,Elizabeth-class third-rate ship of the line,,,,,,,0,,
-Class conflicts,Q2710503,HMS Alcide,Albion-class third-rate ship of the line,3617,Alcide,A,Submarine,P 415,,1,0,
+Class conflicts,Q2710503,HMS Alcide,Albion-class third-rate ship of the line,3617,Alcide,A,Submarine,P 415,,1,0,Q5631267
 No uboat.net name match,Q2710830,HMS Arrogant,Arrogant-class third-rate ship of the line,,,,,,,0,,
 No uboat.net name match,Q2713224,HMS Valiant,Valiant-class third-rate ship of the line,,,,,,,0,,
 No uboat.net name match,Q2749138,HMS Europa,Exeter-class third-rate ship of the line,,,,,,,0,,
@@ -3533,7 +3533,7 @@ No uboat.net name match,Q4017598,HMS W4,British W-class submarine; W-class subma
 No uboat.net name match,Q4017596,HMS W1,British W-class submarine; W-class submarine,,,,,,,0,,
 No uboat.net name match,Q4017597,HMS W3,British W-class submarine; W-class submarine,,,,,,,0,,
 No uboat.net name match,Q5631223,HMS Aetna,Aetna-class ironclad floating battery,,,,,,,0,,
-"Name only, no class label",Q5631314,HMS Amphion,,3622,Amphion,A,Submarine,P 439,,1,4,Q5631313
+"Name only, no class label",Q5631314,HMS Amphion,,3622,Amphion,A,Submarine,P 439,,1,4,Q5631320
 No uboat.net name match,Q5631419,HMS Arrogant,,,,,,,,0,,
 No uboat.net name match,Q5631540,HMS Bellerophon,,,,,,,,0,,
 No uboat.net name match,Q5631684,HMS Bristol,Bristol-class frigate,,,,,,,0,,
@@ -4009,7 +4009,7 @@ No uboat.net name match,Q280863,HMS Active,Active-class scout cruiser,,,,,,,0,,
 "Name only, no class label",Q447807,HMS Pathfinder,,4493,Pathfinder,P,Destroyer,G 10,,1,1,
 Class conflicts,Q513634,HMS Boadicea,Boadicea-class scout cruiser,4354,Boadicea,B,Destroyer,H 65,13 Jun 1944,1,1,
 No uboat.net name match,Q934571,HMS Blonde,Blonde-class scout cruiser,,,,,,,0,,
-"Name only, no class label",Q1032000,HMS Amphion,,3622,Amphion,A,Submarine,P 439,,1,4,Q5631313
+"Name only, no class label",Q1032000,HMS Amphion,,3622,Amphion,A,Submarine,P 439,,1,4,Q5631320
 No uboat.net name match,Q1032010,HMS Bellona,Boadicea-class scout cruiser,,,,,,,0,,
 No uboat.net name match,Q1032011,HMS Blanche,Blonde-class scout cruiser,,,,,,,0,,
 No uboat.net name match,Q1032027,HMS Fearless,Active-class scout cruiser,,,,,,,0,,
@@ -4038,7 +4038,7 @@ No uboat.net name match,Q4351570,HMS Pomone,Pelorus-class protected cruiser,,,,,
 No uboat.net name match,Q4351933,HMAS Encounter,Challenger-class cruiser; Challenger-class protected cruiser,,,,,,,0,,
 No uboat.net name match,Q5409742,HMS Diadem,Diadem-class protected cruiser,,,,,,,0,,
 No uboat.net name match,Q5630542,HMAS Psyche,Pelorus-class protected cruiser,,,,,,,0,,
-Class conflicts,Q5631315,HMS Amphion,Leander-class protected cruiser,3622,Amphion,A,Submarine,P 439,,1,4,Q5631313
+Class conflicts,Q5631315,HMS Amphion,Leander-class protected cruiser,3622,Amphion,A,Submarine,P 439,,1,4,Q5631320
 No uboat.net name match,Q5631321,HMS Amphitrite,Diadem-class protected cruiser,,,,,,,0,,
 Class conflicts,Q5631331,HMS Andromache,Apollo-class protected cruiser,3624,Andromache,A,Submarine,P 424,,1,0,
 Class conflicts,Q5631337,HMS Andromeda,Diadem-class protected cruiser,7545,Andromeda,No specific class (Tug),Tug,,18 Apr 1942,1,1,
@@ -4220,7 +4220,7 @@ No uboat.net name match,Q2899449,HMS Belvidera,Apollo-class fifth-rate frigate,,
 "Name only, no class label",Q3004117,HMS Tartar,,4229,Tartar,Tribal,Destroyer,F 43,,1,4,Q1354348
 No uboat.net name match,Q3006680,HMS Shannon,Leda-class fifth-rate frigate,,,,,,,0,,
 No uboat.net name match,Q3124940,HMS Aeolus,Amphion-class frigate,,,,,,,0,,
-"Name only, no class label",Q3124949,HMS Amphion,,3622,Amphion,A,Submarine,P 439,,1,4,Q5631313
+"Name only, no class label",Q3124949,HMS Amphion,,3622,Amphion,A,Submarine,P 439,,1,4,Q5631320
 No uboat.net name match,Q3124978,HMS Blonde,Apollo-class fifth-rate frigate,,,,,,,0,,
 Class conflicts,Q3125026,HMS Euryalus,Apollo-class fifth-rate frigate,4011,Euryalus,Dido,Light cruiser,42,,1,1,Q209434
 No uboat.net name match,Q3125081,HMS Pallas,,,,,,,,0,,
@@ -4267,7 +4267,7 @@ Class conflicts,Q131377086,HMS Solebay,1733 Establishment Group,4584,Solebay,Bat
 No uboat.net name match,Q131377109,HMS Bideford,1733 Establishment Group,,,,,,,0,,
 No uboat.net name match,Q131377129,HMS Blandford,Modified 1733 Establishment Group,,,,,,,0,,
 No uboat.net name match,Q131377165,HMS Lowestoffe,1741 Establishment Group,,,,,,,0,,
-Class conflicts,Q131377191,HMS Alderney,1741 Establishment Group,3618,Alderney,A,Submarine,P 416,,1,0,
+Class conflicts,Q131377191,HMS Alderney,1741 Establishment Group,3618,Alderney,A,Submarine,P 416,,1,0,Q5631273
 No uboat.net name match,Q131377459,HMS Phoenix,1741 Establishment Group,,,,,,,0,,
 No uboat.net name match,Q131377463,HMS Wager,,,,,,,,0,,
 No uboat.net name match,Q131377468,HMS Shoreham,1741 Establishment Group,,,,,,,0,,
@@ -4398,7 +4398,7 @@ No uboat.net name match,Q5631299,HMS Ambuscade,Amazon-class fifth-rate frigate,,
 No uboat.net name match,Q5631304,HMS Amelia,Hébé-class frigate,,,,,,,0,,
 "Name only, no class label",Q5631310,HMS Amethyst,,6295,Amethyst,No specific class (ASW Trawler),ASW Trawler,T 12,24 Nov 1940,2,1,
 No uboat.net name match,Q5631312,HMS Amfitrite,,,,,,,,0,,
-"Name only, no class label",Q5631313,HMS Amphion,,3622,Amphion,A,Submarine,P 439,,1,4,Q5631313
+"Name only, no class label",Q5631313,HMS Amphion,,3622,Amphion,A,Submarine,P 439,,1,4,Q5631320
 Class conflicts,Q5631332,HMS Andromeda,Hermione-class fifth-rate frigate,7545,Andromeda,No specific class (Tug),Tug,,18 Apr 1942,1,1,
 No uboat.net name match,Q5631363,HMS Apollo,,,,,,,,0,,
 "Type only (weak, not a match)",Q5631360,HMS Antigua,Galathée-class frigate,275,Antigua,Colony,Frigate,K 501,,1,3,Q11712923

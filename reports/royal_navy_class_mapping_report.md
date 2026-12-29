@@ -3,11 +3,11 @@
 Wikipedia ship classes here are the Wikidata vessel-class items (property P289) on the Royal Navy ship items in the uploaded file, labelled from the uploaded class labels file. A class counts as known only where a user-confirmed Wikidata pair shows which uboat.net class it corresponds to. Everything else is unknown.
 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
-- Known (mapped to one uboat.net class): 59
+- Known (mapped to one uboat.net class): 60
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 559
+- Unknown: 558
 - uboat.net classes in the sourced CSV: 155
-- uboat.net classes with a known Wikidata counterpart: 61
+- uboat.net classes with a known Wikidata counterpart: 62
 
 ## Known Wikidata class to uboat.net class
 
@@ -16,6 +16,7 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | Wikidata class | Item | uboat.net class | Items in upload |
 |---|---|---|---|
 | Algerine-class minesweeper | [Q2975739](https://www.wikidata.org/wiki/Q2975739) | Algerine | 1 |
+| Amphion-class submarine | [Q1462910](https://www.wikidata.org/wiki/Q1462910) | A | 15 |
 | Arethusa-class light cruiser | [Q1564323](https://www.wikidata.org/wiki/Q1564323) | Arethusa | 7 |
 | Arethusa-class light cruiser | [Q498823](https://www.wikidata.org/wiki/Q498823) | Arethusa | 2 |
 | Attacker-class escort carrier | [Q2975763](https://www.wikidata.org/wiki/Q2975763) | Attacker | 10 |
@@ -83,7 +84,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 
 | Wikidata class | Item | Items in upload |
 |---|---|---|
-| Amphion-class submarine | [Q1462910](https://www.wikidata.org/wiki/Q1462910) | 15 |
 | W and Z-class destroyer | [Q262287](https://www.wikidata.org/wiki/Q262287) | 14 |
 | S and T-class destroyer | [Q2464628](https://www.wikidata.org/wiki/Q2464628) | 14 |
 | Atholl-class corvette | [Q4815648](https://www.wikidata.org/wiki/Q4815648) | 14 |
