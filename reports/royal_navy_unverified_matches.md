@@ -14,7 +14,7 @@ None left. HMS Parret was confirmed, and the Ribble (i) row was removed at the u
 | Wikidata item | Wikidata name | Wikidata class | uboat.net ship | uboat.net name | uboat.net class | uboat.net type | uboat.net pennant | Note |
 |---|---|---|---|---|---|---|---|---|
 
-## 2. Name-and-class matches not yet confirmed (37)
+## 2. Name-and-class matches not yet confirmed (34)
 
 These share a name and a class with a uboat.net ship. Rows marked "no dated source" have no Wikipedia year to check against.
 
@@ -42,8 +42,6 @@ These share a name and a class with a uboat.net ship. Rows marked "no dated sour
 | [Q18762840](https://www.wikidata.org/wiki/Q18762840) | HMS Holderness | Hunt-class destroyer | [4623](https://uboat.net/allies/warships/ship/4623.html) | Holderness | Hunt (Type I) | Escort destroyer | L 48 | no dated source |
 | [Q11861000](https://www.wikidata.org/wiki/Q11861000) | HMS Lauderdale | Hunt-class destroyer | [4655](https://uboat.net/allies/warships/ship/4655.html) | Lauderdale | Hunt (Type II) | Escort destroyer | L 95 | no dated source |
 | [Q18762924](https://www.wikidata.org/wiki/Q18762924) | HMS Melbreak | Hunt-class destroyer | [4686](https://uboat.net/allies/warships/ship/4686.html) | Melbreak | Hunt (Type III) | Escort destroyer | L 73 | no dated source |
-| [Q11723171](https://www.wikidata.org/wiki/Q11723171) | HMS Meynell | Hunt-class destroyer | [4625](https://uboat.net/allies/warships/ship/4625.html) | Meynell | Hunt (Type I) | Escort destroyer | L 82 | no dated source |
-| [Q104790999](https://www.wikidata.org/wiki/Q104790999) | HMS Morpeth Castle | Castle-class corvette | [62](https://uboat.net/allies/warships/ship/62.html) | Morpeth Castle | Castle | Corvette | K 693 | no dated source |
 | [Q118875956](https://www.wikidata.org/wiki/Q118875956) | HMS Mull of Galloway | Beachy Head-class repair ship | [7316](https://uboat.net/allies/warships/ship/7316.html) | Mull of Galloway | Beachy Head | Repair Ship | F 26 | no dated source |
 | [Q118875759](https://www.wikidata.org/wiki/Q118875759) | HMS Mull Of Kintyre | Beachy Head-class repair ship | [7328](https://uboat.net/allies/warships/ship/7328.html) | Mull of Kintyre | Beachy Head | Repair Ship | F 86 | no dated source |
 | [Q22115614](https://www.wikidata.org/wiki/Q22115614) | HMS Oakham Castle | Castle-class corvette | [75](https://uboat.net/allies/warships/ship/75.html) | Oakham Castle | Castle | Corvette | K 530 | no dated source |
@@ -52,7 +50,6 @@ These share a name and a class with a uboat.net ship. Rows marked "no dated sour
 | [Q18763004](https://www.wikidata.org/wiki/Q18763004) | HMS St. Marys | Town-class destroyer | [4317](https://uboat.net/allies/warships/ship/4317.html) | St Marys | Town | Destroyer | I 12 | no dated source |
 | [Q1565490](https://www.wikidata.org/wiki/Q1565490) | HMS Tally-Ho | T-class submarine | [3516](https://uboat.net/allies/warships/ship/3516.html) | Tally-Ho | T | Submarine | P 317 | no dated source |
 | [Q11861048](https://www.wikidata.org/wiki/Q11861048) | HMS Talybont | Hunt-class destroyer | [4691](https://uboat.net/allies/warships/ship/4691.html) | Talybont | Hunt (Type III) | Escort destroyer | L 18 | no dated source |
-| [Q104791002](https://www.wikidata.org/wiki/Q104791002) | HMS Tintagel Castle | Castle-class corvette | [66](https://uboat.net/allies/warships/ship/66.html) | Tintagel Castle | Castle | Corvette | K 399 | no dated source |
 | [Q20870489](https://www.wikidata.org/wiki/Q20870489) | HMS Vigorous | V-class submarine | [3588](https://uboat.net/allies/warships/ship/3588.html) | Vigorous | V | Submarine | P 74 | no dated source |
 | [Q85765365](https://www.wikidata.org/wiki/Q85765365) | HMS Vox | V-class submarine | [3599](https://uboat.net/allies/warships/ship/3599.html) | Vox | V | Submarine | P 73 | no dated source |
 | [Q5634943](https://www.wikidata.org/wiki/Q5634943) | HMS Wheatland | Hunt-class destroyer | [4664](https://uboat.net/allies/warships/ship/4664.html) | Wheatland | Hunt (Type II) | Escort destroyer | L 122 | no dated source |

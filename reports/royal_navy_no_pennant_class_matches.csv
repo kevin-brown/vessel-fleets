@@ -2594,7 +2594,7 @@ No uboat.net name match,Q11706728,HMS Tigress,Acheron-class destroyer,,,,,,,0,,
 No uboat.net name match,Q11707025,HMS Forester,Acheron-class destroyer,,,,,,,0,,
 No uboat.net name match,Q11707200,HMS Mary Rose,,,,,,,,0,,
 No uboat.net name match,Q11712762,HMS Leven,C-class destroyer; Gipsy-class destroyer,,,,,,,0,,
-Name and class match,Q11723171,HMS Meynell,Hunt-class destroyer,4625,Meynell,Hunt (Type I),Escort destroyer,L 82,,1,1,Q11723171
+Linked by class mapping,Q11723171,HMS Meynell,Hunt-class destroyer,4625,Meynell,Hunt (Type I),Escort destroyer,L 82,,1,0,Q11723171
 No uboat.net name match,Q11860910,HMS Acorn,Acorn-class destroyer,,,,,,,0,,
 Class conflicts,Q11860911,HMS Alarm,Acorn-class destroyer,3748,Alarm,Algerine,Minesweeper,J 140,2 Jan 1943,1,0,
 No uboat.net name match,Q11860913,HMS Albuera,Battle-class destroyer,,,,,,,0,,
@@ -4900,8 +4900,8 @@ Class conflicts,Q85765337,HMS Scout,Pearl-class corvette,4238,Scout,Admiralty S,
 Class conflicts,Q85765340,HMS Scylla,Pearl-class corvette,4019,Scylla,Dido,Light cruiser,98,,1,1,
 "Name only, no class label",Q86754998,HMS Tartar,,4229,Tartar,Tribal,Destroyer,F 43,,1,4,
 Confirmed by user (spot check),Q104789884,HMS Maiden Castle,Castle-class corvette,7914,Maiden Castle,Castle,Corvette,K 443,,1,0,Q104789884
-Name and class match,Q104790999,HMS Morpeth Castle,Castle-class corvette,62,Morpeth Castle,Castle,Corvette,K 693,,1,1,Q104790999
-Name and class match,Q104791002,HMS Tintagel Castle,Castle-class corvette,66,Tintagel Castle,Castle,Corvette,K 399,,1,1,Q104791002
+Linked by class mapping,Q104790999,HMS Morpeth Castle,Castle-class corvette,62,Morpeth Castle,Castle,Corvette,K 693,,1,0,Q104790999
+Linked by class mapping,Q104791002,HMS Tintagel Castle,Castle-class corvette,66,Tintagel Castle,Castle,Corvette,K 399,,1,0,Q104791002
 Class conflicts,Q108328648,HMS Calypso,Daphne-class corvette,1196,Calypso,Caledon,Light cruiser,D 61,12 Jun 1940,1,1,
 No uboat.net name match,Q110275938,HMS Dover,,,,,,,,0,,
 No uboat.net name match,Q110565479,Dutch corvette Waakzaamheid,,,,,,,,0,,
