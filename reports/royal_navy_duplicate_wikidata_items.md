@@ -94,8 +94,8 @@ uboat.net row: [98](https://uboat.net/allies/warships/ship/98.html), class River
 
 | Wikidata item | Wikidata name | Wikidata class | Match | Items sharing this uboat.net row |
 |---|---|---|---|---|
-| [Q130583118](https://www.wikidata.org/wiki/Q130583118) | HMS Kale | River-class frigate | Name and class match | 2 |
-| [Q5632971](https://www.wikidata.org/wiki/Q5632971) | HMS Kale | (no class label) | Name only, no class label | 2 |
+| [Q130583118](https://www.wikidata.org/wiki/Q130583118) | HMS Kale | River-class frigate | Confirmed by user (spot check) | 1 |
+| [Q5632971](https://www.wikidata.org/wiki/Q5632971) | HMS Kale | (no class label) | Name only, no class label | 1 |
 
 ## 8. HMS Lowestoft (2 items)
 

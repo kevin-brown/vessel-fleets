@@ -767,7 +767,7 @@ No uboat.net name match,Q129990135,HMS Flora,,,,,,,,0,,
 Name and class match,Q130400961,HMS Glenarm,River-class frigate,124,Glenarm,River,Frigate,K 258,,1,1,Q130400961
 Name and class match,Q130583110,HMS Derg,River-class frigate,119,Derg,River,Frigate,K 257,,1,1,Q130583110
 Confirmed by user (spot check),Q130583113,HMS Exe,River-class frigate,94,Exe,River,Frigate,K 92,,1,1,Q130583113
-Name and class match,Q130583118,HMS Kale,River-class frigate,98,Kale,River,Frigate,K 241,,1,2,
+Confirmed by user (spot check),Q130583118,HMS Kale,River-class frigate,98,Kale,River,Frigate,K 241,,1,1,Q130583118
 Name and class match,Q130583122,HMS Ness,River-class frigate,102,Ness,River,Frigate,K 219,,1,2,
 Name and class match,Q130583134,HMS Rother,River-class frigate,90,Rother,River,Frigate,K 224,,1,2,
 Name and class match,Q130583142,HMS Test,River-class frigate,96,Test,River,Frigate,K 239,,1,1,
@@ -1999,7 +1999,7 @@ No uboat.net name match,Q5632828,HMS Howe,Admiral-class pre-dreadnought battlesh
 Class conflicts,Q5632901,HMS Ithuriel,Marksman-class flotilla leader,4421,Ithuriel,I,Destroyer,H 05,28 Nov 1942,1,0,
 No uboat.net name match,Q5632913,HMS Jackal,Acheron-class destroyer,,,,,,,0,,
 No uboat.net name match,Q5632945,HMS Jupiter,Majestic-class pre-dreadnought battleship,,,,,,,0,,
-"Name only, no class label",Q5632971,HMS Kale,,98,Kale,River,Frigate,K 241,,1,2,
+"Name only, no class label",Q5632971,HMS Kale,,98,Kale,River,Frigate,K 241,,1,1,Q130583118
 No uboat.net name match,Q5633048,HMS Laertes,Laforey-class destroyer,,,,,,,0,,
 "Name only, no class label",Q5633049,HMS Laforey,,4206,Laforey,L,Destroyer,G 99,30 Mar 1944,1,1,
 "Type only (weak, not a match)",Q5633054,HMS Lance,Laforey-class destroyer; Laforey-class destroyer (1913),4463,Lance,L,Destroyer,G 87,9 Apr 1942,1,1,

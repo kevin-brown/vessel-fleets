@@ -18,33 +18,34 @@ A match needs both: the Wikidata item's class label contains the uboat.net class
 
 | Category | Items | Meaning |
 |---|---|---|
-| Name and class match | 117 | Candidates. Need checking before any pennant is added. |
+| Name and class match | 116 | Candidates. Need checking before any pennant is added. |
 | Pre-1900 class with the same name | 14 | Probably a different ship. CSV only. |
 | Class matches, type differs | 17 | Probably a different ship. CSV only. |
 | Type only (weak) | 71 | Only the generic type word agrees. Not a match. CSV only. |
 | Name only, no class label cached | 481 | Needs a class label before it can be matched. CSV only. |
 | Class conflicts | 668 | Probably a different ship. CSV only. |
-| Confirmed by user (spot check) | 6 | Checked and confirmed. See the Confirmed section. |
+| Confirmed by user (spot check) | 7 | Checked and confirmed. See the Confirmed section. |
 | Rejected by user (spot check) | 3 | Checked and not a match. CSV only. |
 | No uboat.net name match | 3677 | CSV only. |
 | **Total** | **5054** | |
 
 The full list for all 5,054 items is in `reports/royal_navy_no_pennant_class_matches.csv`.
 
-## Confirmed by user (6)
+## Confirmed by user (7)
 
 Confirmed in a spot check. Each Wikidata item and uboat.net ship is recorded in `reports/royal_navy_sourced_pennants.csv`, with status `new_pennant`. Nothing has been written to Wikidata, and no QuickStatements batch has been made.
 
 | Wikidata item | Wikidata name | Wikidata class | uboat.net ship | uboat.net class | uboat.net type | uboat.net pennant |
 |---|---|---|---|---|---|---|
 | Q130583113 | HMS Exe | River-class frigate | [94.html](https://uboat.net/allies/warships/ship/94.html) | River | Frigate | K 92 |
+| Q130583118 | HMS Kale | River-class frigate | [98.html](https://uboat.net/allies/warships/ship/98.html) | River | Frigate | K 241 |
 | Q130583149 | HMS Trent | River-class frigate | [145.html](https://uboat.net/allies/warships/ship/145.html) | River | Frigate | K 243 |
 | Q85765237 | HMS Dart | River-class frigate | [107.html](https://uboat.net/allies/warships/ship/107.html) | River | Frigate | K 21 |
 | Q96380107 | HMS Chelmer | River-class frigate | [125.html](https://uboat.net/allies/warships/ship/125.html) | River | Frigate | K 221 |
 | Q1496831 | HMS Deptford | Grimsby-class sloop-of-war | [3897.html](https://uboat.net/allies/warships/ship/3897.html) | Grimsby | Sloop | L 53 / U 53 |
 | Q375629 | HMS Porcupine | O and P-class destroyer | [4496.html](https://uboat.net/allies/warships/ship/4496.html) | P | Destroyer | G 93 |
 
-## Name and class match (117)
+## Name and class match (116)
 
 | Wikidata item | Wikidata name | Wikidata class | uboat.net ship | uboat.net class | uboat.net type | uboat.net pennant | Flags |
 |---|---|---|---|---|---|---|---|
@@ -83,7 +84,6 @@ Confirmed in a spot check. Each Wikidata item and uboat.net ship is recorded in 
 | Q130583226 | HMS Helmsdale | River-class frigate | [136.html](https://uboat.net/allies/warships/ship/136.html) | River | Frigate | K 253 | already linked to this item in the sourced CSV |
 | Q18762840 | HMS Holderness | Hunt-class destroyer | [4623.html](https://uboat.net/allies/warships/ship/4623.html) | Hunt (Type I) | Escort destroyer | L 48 | already linked to this item in the sourced CSV |
 | Q130583230 | HMS Inver | River-class frigate | [117.html](https://uboat.net/allies/warships/ship/117.html) | River | Frigate | K 302 | already linked to this item in the sourced CSV |
-| Q130583118 | HMS Kale | River-class frigate | [98.html](https://uboat.net/allies/warships/ship/98.html) | River | Frigate | K 241 | uboat row also claimed by 1 other item(s); 2 no-pennant items share this name |
 | Q96380118 | HMS Lagan | River-class frigate | [99.html](https://uboat.net/allies/warships/ship/99.html) | River | Frigate | K 259 | already linked to this item in the sourced CSV |
 | Q11861000 | HMS Lauderdale | Hunt-class destroyer | [4655.html](https://uboat.net/allies/warships/ship/4655.html) | Hunt (Type II) | Escort destroyer | L 95 | already linked to this item in the sourced CSV |
 | Q130596660 | HMS Loch Assynt | Loch-class frigate | [7820.html](https://uboat.net/allies/warships/ship/7820.html) | Loch | Frigate | K 438 | already linked to this item in the sourced CSV |
