@@ -3,11 +3,11 @@
 Wikipedia ship classes here are the Wikidata vessel-class items (property P289) on the Royal Navy ship items in the uploaded file, labelled from the uploaded class labels file. A class counts as known only where a user-confirmed Wikidata pair shows which uboat.net class it corresponds to. Everything else is unknown.
 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
-- Known (mapped to one uboat.net class): 56
+- Known (mapped to one uboat.net class): 57
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 605
+- Unknown: 602
 - uboat.net classes in the sourced CSV: 155
-- uboat.net classes with a known Wikidata counterpart: 55
+- uboat.net classes with a known Wikidata counterpart: 56
 
 ## Known Wikidata class to uboat.net class
 
@@ -61,6 +61,7 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | Renown-class battlecruiser | [Q1536906](https://www.wikidata.org/wiki/Q1536906) | Renown | 1 |
 | River-class frigate | [Q2500278](https://www.wikidata.org/wiki/Q2500278) | River | 60 |
 | River-class submarine | [Q1087053](https://www.wikidata.org/wiki/Q1087053) | River (submarine) | 3 |
+| S-class destroyer (also includes submarines) | [Q3792326](https://www.wikidata.org/wiki/Q3792326) | Admiralty S | 59 |
 | S-class submarine | [Q1785843](https://www.wikidata.org/wiki/Q1785843) | S | 44 |
 | S-class submarine (US S-1 class) | [Q1530956](https://www.wikidata.org/wiki/Q1530956) | S-1 | 6 |
 | Southampton-class light cruiser | [Q3493468](https://www.wikidata.org/wiki/Q3493468) | Southampton | 3 |
@@ -80,9 +81,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 
 | Wikidata class | Item | Items in upload |
 |---|---|---|
-| S-class destroyer | [Q3792326](https://www.wikidata.org/wiki/Q3792326) | 59 |
-| 1706 Establishment | [Q4474805](https://www.wikidata.org/wiki/Q4474805) | 56 |
-| Archer-class gun-brig (1804 batch) | [Q118640101](https://www.wikidata.org/wiki/Q118640101) | 46 |
 | Leda-class fifth-rate frigate | [Q6512523](https://www.wikidata.org/wiki/Q6512523) | 44 |
 | 1745 Establishment Group | [Q4552789](https://www.wikidata.org/wiki/Q4552789) | 42 |
 | Vengeur-class third-rate ship of the line | [Q4267740](https://www.wikidata.org/wiki/Q4267740) | 40 |
@@ -872,6 +870,8 @@ The user has ruled these out because they predate the uboat.net WWII coverage.
 | 1719 Establishment Group ([Q111944486](https://www.wikidata.org/wiki/Q111944486)) | 126 | Predates uboat.net's WWII coverage (18th-century establishment group), so not on uboat.net. |
 | Cruizer-class brig-sloop ([Q5190011](https://www.wikidata.org/wiki/Q5190011)) | 103 | Predates uboat.net's WWII coverage (19th-century brig-sloops), so not on uboat.net. |
 | Cherokee-class brig-sloop ([Q1070297](https://www.wikidata.org/wiki/Q1070297)) | 102 | Predates uboat.net's WWII coverage (19th-century brig-sloops). Some items carry only this class in the upload but have WWII names (for example Woodlark, Redpole, Rinaldo, Lyra, Parthian), so check those before linking. |
+| 1706 Establishment ([Q4474805](https://www.wikidata.org/wiki/Q4474805)) | 56 | Predates uboat.net's WWII coverage (18th-century establishment), so not on uboat.net. |
+| Archer-class gun-brig (1804 batch) ([Q118640101](https://www.wikidata.org/wiki/Q118640101)) | 46 | Predates uboat.net's WWII coverage (1804 gun-brigs), so not on uboat.net. |
 
 ## Possible matches (name only, type differs)
 
