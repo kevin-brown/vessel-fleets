@@ -1781,7 +1781,7 @@ No uboat.net name match,Q4353847,HMS Africa,King Edward VII-class pre-dreadnough
 No uboat.net name match,Q4355120,HMS Lord Nelson,Lord Nelson-class pre-dreadnought battleship,,,,,,,0,,
 No uboat.net name match,Q4388130,HMS Renown,,,,,,,,0,,
 No uboat.net name match,Q5309205,HMS Resolution,Royal Sovereign-class pre-dreadnought battleship,,,,,,,0,,
-Class conflicts,Q5309239,HMS Illustrious,Majestic-class pre-dreadnought battleship,3258,Illustrious,Illustrious,Aircraft Carrier,87,,1,1,
+Class conflicts,Q5309239,HMS Illustrious,Majestic-class pre-dreadnought battleship,3258,Illustrious,Illustrious,Aircraft Carrier,87,,1,1,Q1140782
 No uboat.net name match,Q5392991,HMS Patrician,,,,,,,,0,,
 No uboat.net name match,Q5393727,HMS Albemarle,Duncan-class pre-dreadnought battleship,,,,,,,0,,
 "Name only, no class label",Q5393931,HMS Scott,,3682,Scott,Halcyon,Minesweeper,J 79,,1,1,Q5393931
@@ -2439,7 +2439,7 @@ Class conflicts,Q5632770,HMS Hero,Vengeur-class third-rate ship of the line,4402
 No uboat.net name match,Q5632798,HMS La Hogue,Vengeur-class third-rate ship of the line,,,,,,,0,,
 No uboat.net name match,Q5632811,HMS Hope,,,,,,,,0,,
 No uboat.net name match,Q5632829,HMS Humber,1706 Establishment; 1719 Establishment Group,,,,,,,0,,
-"Name only, no class label",Q5632854,HMS Illustrious,,3258,Illustrious,Illustrious,Aircraft Carrier,87,,1,1,
+"Name only, no class label",Q5632854,HMS Illustrious,,3258,Illustrious,Illustrious,Aircraft Carrier,87,,1,1,Q1140782
 No uboat.net name match,Q5632853,HMS Imaun,,,,,,,,0,,
 No uboat.net name match,Q5632880,HMS Indus,Vengeur-class third-rate ship of the line,,,,,,,0,,
 No uboat.net name match,Q5632887,HMS Invincible,Ganges-class third-rate ship of the line,,,,,,,0,,
@@ -2948,7 +2948,7 @@ No uboat.net name match,Q5502590,French ship Solitaire,,,,,,,,0,,
 No uboat.net name match,Q5502592,Sainte Anne,,,,,,,,0,,
 No uboat.net name match,Q5551483,U-1023,,,,,,,,0,,
 No uboat.net name match,Q5632498,HMS Frederick William,,,,,,,,0,,
-Class conflicts,Q5632855,HMS Illustrious,Fame-class third-rate ship of the line,3258,Illustrious,Illustrious,Aircraft Carrier,87,,1,1,
+Class conflicts,Q5632855,HMS Illustrious,Fame-class third-rate ship of the line,3258,Illustrious,Illustrious,Aircraft Carrier,87,,1,1,Q1140782
 No uboat.net name match,Q5633299,HMS Marlborough,Duke of Wellington-class first-rate ship of the line,,,,,,,0,,
 No uboat.net name match,Q5633435,HMS Mordaunt,,,,,,,,0,,
 No uboat.net name match,Q5634427,HMS St Andrew,,,,,,,,0,,
