@@ -34,7 +34,7 @@ Name and class match,Q1565402,HMS Springer,S-class submarine,3477,Springer,S,Sub
 "Name only, no class label",Q1565419,HMS Sterlet,,3429,Sterlet,S,Submarine,N 22,18 Apr 1940,1,1,Q1565419
 Name and class match,Q1565427,HMS Storm,S-class submarine,3450,Storm,S,Submarine,P 233,,1,1,Q1565427
 "Name only, no class label",Q1565431,HMS Stubborn,,3455,Stubborn,S,Submarine,P 238,,1,1,Q1565431
-Name and class match,Q1565446,HMS Sunfish,S-class submarine,3428,Sunfish,S,Submarine,N 81,,1,1,
+Confirmed by user (spot check),Q1565446,HMS Sunfish,S-class submarine,3428,Sunfish,S,Submarine,N 81,,1,0,Q1565446
 Name and class match,Q1565457,HMS Surf,S-class submarine,3456,Surf,S,Submarine,P 239,,1,1,Q1565457
 Name and class match,Q1565490,HMS Tally-Ho,T-class submarine,3516,Tally-Ho,T,Submarine,P 317,,1,1,Q1565490
 No uboat.net name match,Q1573165,HMS C27,British C-class submarine; C-class submarine,,,,,,,0,,
@@ -1856,7 +1856,7 @@ No uboat.net name match,Q5769644,Lord Nelson,,,,,,,,0,,
 No uboat.net name match,Q5769654,Norfolk,,,,,,,,0,,
 No uboat.net name match,Q5769686,Harlequin,,,,,,,,0,,
 No uboat.net name match,Q5769688,Kitty,,,,,,,,0,,
-Class conflicts,Q11457293,HMS Sunfish,Sunfish-class destroyer,3428,Sunfish,S,Submarine,N 81,,1,1,
+Class conflicts,Q11457293,HMS Sunfish,Sunfish-class destroyer,3428,Sunfish,S,Submarine,N 81,,1,0,Q1565446
 Class conflicts,Q15623449,HMS Opossum,A-class destroyer; Sunfish-class destroyer,3941,Opossum,Modified Black Swan,Sloop,U 33,,1,2,
 No uboat.net name match,Q48771651,HMS Roebuck,,,,,,,,0,,
 No uboat.net name match,Q1639222,HMS Superb,,,,,,,,0,,

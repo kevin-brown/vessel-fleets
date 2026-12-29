@@ -18,25 +18,26 @@ A match needs both: the Wikidata item's class label contains the uboat.net class
 
 | Category | Items | Meaning |
 |---|---|---|
-| Name and class match | 112 | Candidates. Need checking before any pennant is added. |
+| Name and class match | 111 | Candidates. Need checking before any pennant is added. |
 | Pre-1900 class with the same name | 14 | Probably a different ship. CSV only. |
 | Class matches, type differs | 17 | Probably a different ship. CSV only. |
 | Type only (weak) | 71 | Only the generic type word agrees. Not a match. CSV only. |
 | Name only, no class label cached | 481 | Needs a class label before it can be matched. CSV only. |
 | Class conflicts | 668 | Probably a different ship. CSV only. |
-| Confirmed by user (spot check) | 11 | Checked and confirmed. See the Confirmed section. |
+| Confirmed by user (spot check) | 12 | Checked and confirmed. See the Confirmed section. |
 | Rejected by user (spot check) | 3 | Checked and not a match. CSV only. |
 | No uboat.net name match | 3677 | CSV only. |
 | **Total** | **5054** | |
 
 The full list for all 5,054 items is in `reports/royal_navy_no_pennant_class_matches.csv`.
 
-## Confirmed by user (11)
+## Confirmed by user (12)
 
 Confirmed in a spot check. Each Wikidata item and uboat.net ship is recorded in `reports/royal_navy_sourced_pennants.csv`, with status `new_pennant`. Nothing has been written to Wikidata, and no QuickStatements batch has been made.
 
 | Wikidata item | Wikidata name | Wikidata class | uboat.net ship | uboat.net class | uboat.net type | uboat.net pennant |
 |---|---|---|---|---|---|---|
+| Q1565446 | HMS Sunfish | S-class submarine | [3428.html](https://uboat.net/allies/warships/ship/3428.html) | S | Submarine | N 81 |
 | Q1030246 | HMS Sealion | S-class submarine | [3422.html](https://uboat.net/allies/warships/ship/3422.html) | S | Submarine | N 72 |
 | Q130583113 | HMS Exe | River-class frigate | [94.html](https://uboat.net/allies/warships/ship/94.html) | River | Frigate | K 92 |
 | Q130583118 | HMS Kale | River-class frigate | [98.html](https://uboat.net/allies/warships/ship/98.html) | River | Frigate | K 241 |
@@ -49,7 +50,7 @@ Confirmed in a spot check. Each Wikidata item and uboat.net ship is recorded in 
 | Q1496831 | HMS Deptford | Grimsby-class sloop-of-war | [3897.html](https://uboat.net/allies/warships/ship/3897.html) | Grimsby | Sloop | L 53 / U 53 |
 | Q375629 | HMS Porcupine | O and P-class destroyer | [4496.html](https://uboat.net/allies/warships/ship/4496.html) | P | Destroyer | G 93 |
 
-## Name and class match (112)
+## Name and class match (111)
 
 | Wikidata item | Wikidata name | Wikidata class | uboat.net ship | uboat.net class | uboat.net type | uboat.net pennant | Flags |
 |---|---|---|---|---|---|---|---|
@@ -129,7 +130,6 @@ Confirmed in a spot check. Each Wikidata item and uboat.net ship is recorded in 
 | Q1451657 | HMS Statesman | S-class submarine | [3462.html](https://uboat.net/allies/warships/ship/3462.html) | S | Submarine | P 246 | already linked to this item in the sourced CSV |
 | Q1337006 | HMS Stoic | S-class submarine | [3448.html](https://uboat.net/allies/warships/ship/3448.html) | S | Submarine | P 231 | already linked to this item in the sourced CSV |
 | Q1565427 | HMS Storm | S-class submarine | [3450.html](https://uboat.net/allies/warships/ship/3450.html) | S | Submarine | P 233 | already linked to this item in the sourced CSV |
-| Q1565446 | HMS Sunfish | S-class submarine | [3428.html](https://uboat.net/allies/warships/ship/3428.html) | S | Submarine | N 81 | 2 no-pennant items share this name |
 | Q1536519 | HMS Supreme | S-class submarine | [3466.html](https://uboat.net/allies/warships/ship/3466.html) | S | Submarine | P 252 | already linked to this item in the sourced CSV |
 | Q1565457 | HMS Surf | S-class submarine | [3456.html](https://uboat.net/allies/warships/ship/3456.html) | S | Submarine | P 239 | already linked to this item in the sourced CSV |
 | Q130583279 | HMS Taff | River-class frigate | [143.html](https://uboat.net/allies/warships/ship/143.html) | River | Frigate | K 637 | already linked to this item in the sourced CSV |

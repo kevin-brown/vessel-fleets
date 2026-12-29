@@ -139,8 +139,8 @@ uboat.net row: [3428](https://uboat.net/allies/warships/ship/3428.html), class S
 
 | Wikidata item | Wikidata name | Wikidata class | Match | Items sharing this uboat.net row |
 |---|---|---|---|---|
-| [Q1565446](https://www.wikidata.org/wiki/Q1565446) | HMS Sunfish | S-class submarine | Name and class match | 1 |
-| [Q11457293](https://www.wikidata.org/wiki/Q11457293) | HMS Sunfish | Sunfish-class destroyer | Class conflicts | 1 |
+| [Q1565446](https://www.wikidata.org/wiki/Q1565446) | HMS Sunfish | S-class submarine | Confirmed by user (spot check) | 0 |
+| [Q11457293](https://www.wikidata.org/wiki/Q11457293) | HMS Sunfish | Sunfish-class destroyer | Class conflicts | 0 |
 
 ## 13. HMS Tees (2 items)
 
