@@ -2470,7 +2470,7 @@ Acute,Algerine,Turbine engined,J 106,https://uboat.net/allies/warships/ship/3750
 Alarm,Algerine,Turbine engined,J 140,https://uboat.net/allies/warships/ship/3748.html,2 Jan 1943,,https://uboat.net/allies/warships/class/140.html,no,,,name_collision (ambiguous: 3 Wikidata items share this name)
 Albacore,Algerine,Turbine engined,J 101,https://uboat.net/allies/warships/ship/3749.html,,,https://uboat.net/allies/warships/class/140.html,no,,,name_collision (ambiguous: 3 Wikidata items share this name)
 Algerine,Algerine,Turbine engined,J 213,https://uboat.net/allies/warships/ship/3751.html,15 Nov 1942,,https://uboat.net/allies/warships/class/140.html,no,,,name_collision (ambiguous: 4 Wikidata items share this name)
-Brave,Algerine,Turbine engined,J 305,https://uboat.net/allies/warships/ship/3752.html,,,https://uboat.net/allies/warships/class/140.html,no,Q5631660,F94,conflict
+Brave,Algerine,Turbine engined,J 305,https://uboat.net/allies/warships/ship/3752.html,,"Rejected by user: Wikidata item Q5631660 (HMS Brave, F94; class Q922727, a Type 22 frigate) is not the same ship as uboat.net ship 3752 (Brave, J 305). Link removed.",https://uboat.net/allies/warships/class/140.html,no,,,not_checked
 Cadmus,Algerine,Turbine engined,J 230,https://uboat.net/allies/warships/ship/3753.html,,,https://uboat.net/allies/warships/class/140.html,no,,,name_collision (ambiguous: 3 Wikidata items share this name)
 Chameleon,Algerine,Turbine engined,J 387,https://uboat.net/allies/warships/ship/3754.html,,,https://uboat.net/allies/warships/class/140.html,no,,,not_on_wikidata
 Cheerful,Algerine,Turbine engined,J 388,https://uboat.net/allies/warships/ship/3755.html,,,https://uboat.net/allies/warships/class/140.html,no,Q5631855,D49,conflict

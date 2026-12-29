@@ -918,6 +918,12 @@ Same class name, but the uboat.net type doesn't agree with the Wikidata label, o
 
 All ten example pairs above were rejected by the user as not the same ship. They are recorded as rejected and no class link is made from them.
 
+Additional pair rejected by the user later:
+
+| Wikidata item | uboat.net ship | Note |
+|---|---|---|
+| [Q5631660](https://www.wikidata.org/wiki/Q5631660) (HMS Brave, F94) | [uboat.net 3752](https://uboat.net/allies/warships/ship/3752.html) (Brave, Algerine, J 305) | Rejected by the user as not the same ship. The Wikidata item is a Type 22 frigate (class Q922727). |
+
 ## Match status of ships from uboat.net class pages
 
 Each ship below is a row added from a uboat.net class page (A, S, U, V and D destroyers, River, H and L submarines). Status is from name matching against Wikidata items with no pennant: **matched** means the row is linked; **possible** means an unlinked Wikidata item has the same name, to be checked; **unmatched** means no such item was found.
