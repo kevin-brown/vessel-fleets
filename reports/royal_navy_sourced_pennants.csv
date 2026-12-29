@@ -2995,7 +2995,7 @@ MMS 312,MMS I,,J 812,https://uboat.net/allies/warships/ship/14017.html,,,https:/
 MMS 313,MMS I,,J 813,https://uboat.net/allies/warships/ship/14018.html,,,https://uboat.net/allies/warships/class/139.html,no,,,not_on_wikidata
 Armada,Battle,,R 14,https://uboat.net/allies/warships/ship/4571.html,,,https://uboat.net/allies/warships/class/40.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
 Barfleur,Battle,,R 80,https://uboat.net/allies/warships/ship/4572.html,,,https://uboat.net/allies/warships/class/40.html,no,,,name_collision (ambiguous: 4 Wikidata items share this name)
-Cadiz,Battle,,R 09,https://uboat.net/allies/warships/ship/4573.html,,,https://uboat.net/allies/warships/class/40.html,no,Q11659877,D79,conflict
+Cadiz,Battle,,R 09,https://uboat.net/allies/warships/ship/4573.html,,User confirmed that Wikidata item Q11659877 (HMS Cadiz) and uboat.net ship 4573 are the same ship. The Wikidata item is missing R 09 as the Royal Navy operated pennant (its pennant is D79). Decided by user: add R 09 to the item with uboat.net ship 4573 as the reference. Status stays conflict until the user has run the Wikidata edit.,https://uboat.net/allies/warships/class/40.html,no,Q11659877,D79,conflict
 Camperdown,Battle,,R 32,https://uboat.net/allies/warships/ship/4574.html,,,https://uboat.net/allies/warships/class/40.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
 Finisterre,Battle,,R 55,https://uboat.net/allies/warships/ship/4575.html,,,https://uboat.net/allies/warships/class/40.html,no,Q5491631,D55,conflict
 Gabbard,Battle,,R 47,https://uboat.net/allies/warships/ship/4576.html,,,https://uboat.net/allies/warships/class/40.html,no,Q5632527,D47,conflict
