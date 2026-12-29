@@ -7,28 +7,28 @@ Scope: 211 items with a `USCGC` label and a US Navy (Q11220) operator statement.
 
 ## Unsourced Coast Guard statements (16)
 
-These Coast Guard statements in `reports/held_uscgc_quickstatements.txt` have no S854 source. Wikipedia is the only source on them so far. The Coast Guard links below come from the Wikipedia revisions the batch cites. None has been opened from here, because uscg.mil refuses automated requests. Links that name a different ship (Balsam's Hemlock links) or a generic index page (Clover's history index) are left out.
+These Coast Guard statements in `reports/held_uscgc_quickstatements.txt` have no S854 source. The web check below was run to confirm the batch dates. Coast Guard history pages are the primary sources and are listed first where found. Links were not opened from the batch's own citations; the search results name them.
 
-The Wikipedia lookup was rate-limited and then stopped before finishing. Nine ships (Dallas, Dogwood, Evergreen, Iroquois, Kiska, Matagorda, Mesquite, Mohawk, Sundew) still need checking.
+Four ships have a date conflict to resolve before citing: Evergreen (end date), Harriet Lane (start year), Mohawk (end date, Coast Guard page 1948 vs batch 1946) and Matagorda (end date, no source for 2003). Acacia has not been checked.
 
-| Ship (QID) | Batch dates | Coast Guard history links found |
-|---|---|---|
-| USCGC Sycamore (Q11704551) | 1941-09-09 to 1977-06-30 | http://www.uscg.mil/history/webcutters/Sycamore_1941.asp |
-| USCGC Cape Fox (Q11708062) | 1955-08-22 to 1989-06-30 | http://www.uscg.mil/history/webcutters/CapeFox1955.asp |
-| USCGC Harriet Lane (Q18148700) | 1927-00-00 to 1946-04-29 | http://www.uscg.mil/LANTAREA/CGCHARRIETLANE/History.asp |
-| USCGC Acacia (Q7865990) | 1944-09-01 to 2006-06-07 | https://www.history.uscg.mil/Browse-by-Topic/Assets/Article/2132093/acacia-1944-wlb-406/ |
-| USCGC Alert (Q7865997) | 1927-01-27 to 1969-01-10 | https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Article/2148701/alert-1927-wsc-wmec-127/ |
-| USCGC Balsam (Q7866004) | 1942-10-14 to 1975-03-06 | https://www.history.uscg.mil/Browse-by-Topic/Assets/Article/2160503/balsam-1941-wagl-62-wlb-62/ |
-| USCGC Clover (Q7866040) | 1942-11-08 to 1990-06-01 | http://www.uscg.mil/history/webcutters/Clover1941.asp |
-| USCGC Dallas (Q7866054) | 1967-10-26 to 2012-03-30 | not checked yet (Wikipedia lookup stopped) |
-| USCGC Dogwood (Q7866063) | 1941-09-17 to 1989-08-11 | not checked yet (Wikipedia lookup stopped) |
-| USCGC Evergreen (Q7866078) | 1943-04-30 to 1990-06-26 | not checked yet (Wikipedia lookup stopped) |
-| USCGC Iroquois (Q7866112) | 1946-02-09 to 1965-01-13 | not checked yet (Wikipedia lookup stopped) |
-| USCGC Kiska (Q7866121) | 1990-00-00 to open | not checked yet (Wikipedia lookup stopped) |
-| USCGC Matagorda (Q7866142) | 1986-04-24 to 2003-01-23 | not checked yet (Wikipedia lookup stopped) |
-| USCGC Mesquite (Q7866147) | 1943-08-27 to 1990-01-31 | not checked yet (Wikipedia lookup stopped) |
-| USCGC Mohawk (Q7866154) | 1935-01-19 to 1946-01-08 | not checked yet (Wikipedia lookup stopped) |
-| USCGC Sundew (Q7866256) | 1944-08-24 to 2004-05-27 | not checked yet (Wikipedia lookup stopped) |
+| Ship (QID) | Batch dates | Web check and links | Result |
+|---|---|---|---|
+| USCGC Sycamore (Q11704551) | 1941-09-09 to 1977-06-30 | Coast Guard history: commissioned 9 Sep 1941, decommissioned 30 Jun 1977. https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Article/2851861/sycamore-1941-wagl-268/ | Matches |
+| USCGC Cape Fox (Q11708062) | 1955-08-22 to 1989-06-30 | Commissioned 22 Aug 1955, decommissioned 30 Jun 1989 (Wikipedia; Naval Cover Museum notes a 1964-1982 gap that no other source gives). No Coast Guard history page found. | Matches; secondary sources only |
+| USCGC Harriet Lane (Q18148700) | 1927-00-00 to 1946-04-29 | Decommissioned 29 Apr 1946 (Wikipedia, ship index). Commissioning 4 Jan 1927 in one table; Pacific Area page gives service 1926-1946. https://www.pacificarea.uscg.mil/Cutters/CGCHARRIETLANE/History/ | End matches; start year conflicts (1926 vs 1927) |
+| USCGC Acacia (Q7865990) | 1944-09-01 to 2006-06-07 | Not searched yet (Wikipedia lookup only). https://www.history.uscg.mil/Browse-by-Topic/Assets/Article/2132093/acacia-1944-wlb-406/ | Not checked |
+| USCGC Alert (Q7865997) | 1927-01-27 to 1969-01-10 | Commissioned 27 Jan 1927, decommissioned 10 Jan 1969 (Coast Guard history and Naval Cover Museum). https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Article/2148701/alert-1927-wsc-wmec-127/ | Matches |
+| USCGC Balsam (Q7866004) | 1942-10-14 to 1975-03-06 | Commissioned 14 Oct 1942, decommissioned 6 Mar 1975 (Coast Guard history). https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Article/2160503/balsam-1941-wagl-62-wlb-62/ | Matches (one mirror gives 13 Oct 1942) |
+| USCGC Clover (Q7866040) | 1942-11-08 to 1990-06-01 | Commissioned 8 Nov 1942, decommissioned 1 Jun 1990 (Wikipedia, Naval Cover Museum). No Coast Guard history page found. | Matches; secondary sources only |
+| USCGC Dallas (Q7866054) | 1967-10-26 to 2012-03-30 | Commissioned 26 Oct 1967, decommissioned 30 Mar 2012 (Coast Guard history). https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Article/2095053/dallas-1967-whec-716/ | Matches (one fan site gives 1968) |
+| USCGC Dogwood (Q7866063) | 1941-09-17 to 1989-08-11 | Commissioned 17 Sep 1941, decommissioned 11 Aug 1989 (Coast Guard history). https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Article/2457460/dogwood-1941-wlr-259/ | Matches |
+| USCGC Evergreen (Q7866078) | 1943-04-30 to 1990-06-26 | Commissioned 30 Apr 1943 (Coast Guard history). Decommissioning: Coast Guard history gives 13 Jun 1990; Wikipedia and Naval Cover Museum give 26 Jun 1990. https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Article/2461264/evergreen-1943-wmec-295/ | End date conflicts; Coast Guard page says 13 Jun 1990 |
+| USCGC Iroquois (Q7866112) | 1946-02-09 to 1965-01-13 | Commissioned 9 Feb 1946, decommissioned 13 Jan 1965 (Coast Guard history listing). https://history.uscg.mil/Browse-by-Topic/Assets/Water/All/Article/2489589/iroquois-1946-whec-43 | Matches |
+| USCGC Kiska (Q7866121) | 1990-00-00 to open | Entered service 1990 at Bollinger, based in Hilo (Coast Guard Pacific Area history). https://pacificarea.uscg.mil/Our-Organization/District-14/D14-Cutters/CGC-KISKA/CGC-KISKA-History | Start year matches; no end date in batch |
+| USCGC Matagorda (Q7866142) | 1986-04-24 to 2003-01-23 | Commissioned 24 Apr 1986 (Wikipedia, WPB-1303). Wikipedia says out of service around Dec 2006. No source found for a 2003 decommissioning. | End date unconfirmed; conflicts with Wikipedia's 2006 |
+| USCGC Mesquite (Q7866147) | 1943-08-27 to 1990-01-31 | Commissioned 27 Aug 1943 (several sources). Decommissioned 31 Jan 1990 (Wikipedia); one mirror says only January 1990. Michigan Tech archive: https://www.mtu.edu/library/archives/collections/documents/ms-917-united-states-coast-guard-cutter-mesquite-investigation-report-and-photograph.pdf | Matches; day uncertain |
+| USCGC Mohawk (Q7866154) | 1935-01-19 to 1946-01-08 | Commissioned 19 Jan 1935 (all sources). Coast Guard history gives decommissioning 8 Jan 1948; Wikipedia infobox gives 8 Jan 1946. https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Article/2518648/mohawk-1935-wpg-78/ | End date conflicts; Coast Guard page says 1948 |
+| USCGC Sundew (Q7866256) | 1944-08-24 to 2004-05-27 | Commissioned 24 Aug 1944. Decommissioned 27 May 2004 (Wikipedia and one other source). No Coast Guard history page for Sundew found. | Matches; secondary sources only |
 
 ## Status
 
