@@ -5,7 +5,7 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
 - Known (mapped to one uboat.net class): 62
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 548
+- Unknown: 547
 - uboat.net classes in the sourced CSV: 155
 - uboat.net classes with a known Wikidata counterpart: 66
 
@@ -88,7 +88,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 |---|---|---|
 | LST(3)-class tank landing ship | [Q21735938](https://www.wikidata.org/wiki/Q21735938) | 14 |
 | Oberon-class submarine | [Q1124859](https://www.wikidata.org/wiki/Q1124859) | 13 |
-| Driver-class paddle sloop | [Q60791493](https://www.wikidata.org/wiki/Q60791493) | 12 |
 | Gibraltar Group | [Q111942302](https://www.wikidata.org/wiki/Q111942302) | 12 |
 | Clemson-class destroyer | [Q1100454](https://www.wikidata.org/wiki/Q1100454) | 12 |
 | R-class submarine | [Q732680](https://www.wikidata.org/wiki/Q732680) | 12 |
@@ -867,6 +866,7 @@ The user has ruled these out because they predate the uboat.net WWII coverage.
 | Seagull-class brig-sloop ([Q7440456](https://www.wikidata.org/wiki/Q7440456)) | 13 | Ruled out by the user as too early. Note: the class dates from the early 19th century. Some item names match CSV ships in other classes (Delight in D destroyer; Imogen in I; Orestes in Algerine; Savage in S destroyer; Oberon in O submarine; Seagull in Halcyon). None of the items is linked. The overlap was not resolved before ruling out. |
 | G-class submarine ([Q2975870](https://www.wikidata.org/wiki/Q2975870)) | 13 | Ruled out by the user as too early. Note: the class is WWI-era (G1 to G14). No item name matches a CSV ship, and none of the items is linked. |
 | Conquest-class gun-brig ([Q131367555](https://www.wikidata.org/wiki/Q131367555)) | 12 | Ruled out by the user as too early. Note: the class dates from the early 19th century. Some item names match CSV ships in other classes (Aimwell in Favourite, which is linked; Teazer in T destroyer; Force in MS Trawler). The overlap was not resolved before ruling out. |
+| Driver-class paddle sloop ([Q60791493](https://www.wikidata.org/wiki/Q60791493)) | 12 | Ruled out by the user as too early. Note: the class dates from the 1820s to 1840s. Some item names match CSV ships in other classes (Vixen and Virago in V destroyer; Styx in Algerine; Thunderbolt in T; Spiteful in S; Sphinx in Halcyon). One item is linked in the CSV to the uboat.net Algerine class. The overlap was not resolved before ruling out. |
 
 ## Possible matches (name only, type differs)
 
