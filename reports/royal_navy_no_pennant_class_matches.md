@@ -19,14 +19,14 @@ A match needs both: the Wikidata item's class label contains the uboat.net class
 | Category | Items | Meaning |
 |---|---|---|
 | Name and class match | 34 | Candidates. Need checking before any pennant is added. |
-| Pre-1900 class with the same name | 12 | Probably a different ship. CSV only. |
+| Pre-1900 class with the same name | 11 | Probably a different ship. CSV only. |
 | Class matches, type differs | 17 | Probably a different ship. CSV only. |
 | Type only (weak) | 71 | Only the generic type word agrees. Not a match. CSV only. |
 | Name only, no class label cached | 480 | Needs a class label before it can be matched. CSV only. |
 | Class conflicts | 668 | Probably a different ship. CSV only. |
 | Confirmed by user (spot check) | 27 | Checked and confirmed. See the Confirmed section. |
 | Linked by class mapping | 65 | Linked through the class mapping, not individually confirmed. See its section. |
-| Rejected by user (spot check) | 5 | Checked and not a match. CSV only. |
+| Rejected by user (spot check) | 6 | Checked and not a match. CSV only. |
 | No uboat.net name match | 3675 | CSV only. |
 | **Total** | **5054** | |
 
