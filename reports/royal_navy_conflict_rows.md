@@ -40,6 +40,8 @@ Total: 31 rows.
 
 ## Statements lacking a source, or in conflict
 
+Where an unsourced date conflicts with uboat.net, the replacement is written in `reports/royal_navy_conflict_date_replacements.txt`: Fort York, Thomas, Affleck, Wakeful, Queenborough, Carnarvon Bay, Mauritius, Cadiz and Abel P. Upshur. Sourced conflicts (for example Inglis, US Navy end 1947) are not replaced and need your decision.
+
 Checked against the upload snapshot and, for Cadiz and Venetia, the Wikidata item. Dates are compared with the uboat.net ship page. "Unsourced" means no reference on the statement. "Candidate" means a reference-only QuickStatements line exists in `reports/` (see the file named). These are not yet written to Wikidata, and nothing has been run.
 
 | Item | Statement | Status | Note |
