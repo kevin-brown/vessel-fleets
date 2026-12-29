@@ -1364,7 +1364,7 @@ Name and class match,Q96380108,HMS Cuckmere,River-class frigate,110,Cuckmere,Riv
 Name and class match,Q96380118,HMS Lagan,River-class frigate,99,Lagan,River,Frigate,K 259,,1,1,Q96380118
 "Name only, no class label",Q96380116,HMS Itchen,,100,Itchen,River,Frigate,K 227,23 Sep 1943,1,2,
 "Name only, no class label",Q96380123,HMS Mourne,,104,Mourne,River,Frigate,K 261,15 Jun 1944,1,1,Q96380123
-Name and class match,Q96380141,HMS Teviot,River-class frigate,109,Teviot,River,Frigate,K 222,,1,2,
+Confirmed by user (spot check),Q96380141,HMS Teviot,River-class frigate,109,Teviot,River,Frigate,K 222,,1,1,Q96380141
 "Name only, no class label",Q96380148,HMS Tweed,,113,Tweed,River,Frigate,K 250,7 Jan 1944,1,3,
 No uboat.net name match,Q97358474,HMS Stag,,,,,,,,0,,
 No uboat.net name match,Q106391269,HMS Cyclops,Cyclops-class frigate,,,,,,,0,,
@@ -1795,7 +1795,7 @@ No uboat.net name match,Q5398824,HMS Achates,Acasta-class destroyer,,,,,,,0,,
 No uboat.net name match,Q5401433,HMS Quail,B-class destroyer; Quail-class destroyer,,,,,,,0,,
 No uboat.net name match,Q5403353,HMS Centurion,Centurion-class pre-dreadnought battleship,,,,,,,0,,
 "Name only, no class label",Q5405531,HMS Holcombe,,4684,Holcombe,Hunt (Type III),Escort destroyer,L 56,12 Dec 1943,1,1,Q5405531
-"Class matches, type differs",Q5406083,HMS Teviot,River-class destroyer,109,Teviot,River,Frigate,K 222,,1,2,
+"Class matches, type differs",Q5406083,HMS Teviot,River-class destroyer,109,Teviot,River,Frigate,K 222,,1,1,Q96380141
 Class conflicts,Q5474498,HMS Seal,Earnest-class destroyer,3417,Seal,Porpoise,Submarine,37 M,,1,0,
 "Class matches, type differs",Q5483558,HMS Ettrick,River-class destroyer,121,Ettrick,River,Frigate,K 254,,1,1,
 "Name and class match, but pre-1900 class",Q5483719,HMS Nubian,Tribal-class destroyer; Tribal-class destroyer (1905),4427,Nubian,Tribal,Destroyer,F 36,,1,1,

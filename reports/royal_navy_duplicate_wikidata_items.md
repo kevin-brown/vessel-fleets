@@ -166,8 +166,8 @@ uboat.net row: [109](https://uboat.net/allies/warships/ship/109.html), class Riv
 
 | Wikidata item | Wikidata name | Wikidata class | Match | Items sharing this uboat.net row |
 |---|---|---|---|---|
-| [Q96380141](https://www.wikidata.org/wiki/Q96380141) | HMS Teviot | River-class frigate | Name and class match | 2 |
-| [Q5406083](https://www.wikidata.org/wiki/Q5406083) | HMS Teviot | River-class destroyer | Class matches, type differs | 2 |
+| [Q96380141](https://www.wikidata.org/wiki/Q96380141) | HMS Teviot | River-class frigate | Confirmed by user (spot check) | 1 |
+| [Q5406083](https://www.wikidata.org/wiki/Q5406083) | HMS Teviot | River-class destroyer | Class matches, type differs | 1 |
 
 ## 16. HMS Wear (2 items)
 

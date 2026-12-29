@@ -18,20 +18,20 @@ A match needs both: the Wikidata item's class label contains the uboat.net class
 
 | Category | Items | Meaning |
 |---|---|---|
-| Name and class match | 109 | Candidates. Need checking before any pennant is added. |
+| Name and class match | 108 | Candidates. Need checking before any pennant is added. |
 | Pre-1900 class with the same name | 14 | Probably a different ship. CSV only. |
 | Class matches, type differs | 17 | Probably a different ship. CSV only. |
 | Type only (weak) | 71 | Only the generic type word agrees. Not a match. CSV only. |
 | Name only, no class label cached | 481 | Needs a class label before it can be matched. CSV only. |
 | Class conflicts | 668 | Probably a different ship. CSV only. |
-| Confirmed by user (spot check) | 14 | Checked and confirmed. See the Confirmed section. |
+| Confirmed by user (spot check) | 15 | Checked and confirmed. See the Confirmed section. |
 | Rejected by user (spot check) | 3 | Checked and not a match. CSV only. |
 | No uboat.net name match | 3677 | CSV only. |
 | **Total** | **5054** | |
 
 The full list for all 5,054 items is in `reports/royal_navy_no_pennant_class_matches.csv`.
 
-## Confirmed by user (14)
+## Confirmed by user (15)
 
 Confirmed in a spot check. Each Wikidata item and uboat.net ship is recorded in `reports/royal_navy_sourced_pennants.csv`, with status `new_pennant`. Nothing has been written to Wikidata, and no QuickStatements batch has been made.
 
@@ -49,10 +49,11 @@ Confirmed in a spot check. Each Wikidata item and uboat.net ship is recorded in 
 | Q19874328 | HMS Lowestoft | Grimsby-class sloop-of-war | [3895.html](https://uboat.net/allies/warships/ship/3895.html) | Grimsby | Sloop | L 59 / U 59 |
 | Q85765237 | HMS Dart | River-class frigate | [107.html](https://uboat.net/allies/warships/ship/107.html) | River | Frigate | K 21 |
 | Q96380107 | HMS Chelmer | River-class frigate | [125.html](https://uboat.net/allies/warships/ship/125.html) | River | Frigate | K 221 |
+| Q96380141 | HMS Teviot | River-class frigate | [109.html](https://uboat.net/allies/warships/ship/109.html) | River | Frigate | K 222 |
 | Q1496831 | HMS Deptford | Grimsby-class sloop-of-war | [3897.html](https://uboat.net/allies/warships/ship/3897.html) | Grimsby | Sloop | L 53 / U 53 |
 | Q375629 | HMS Porcupine | O and P-class destroyer | [4496.html](https://uboat.net/allies/warships/ship/4496.html) | P | Destroyer | G 93 |
 
-## Name and class match (109)
+## Name and class match (108)
 
 | Wikidata item | Wikidata name | Wikidata class | uboat.net ship | uboat.net class | uboat.net type | uboat.net pennant | Flags |
 |---|---|---|---|---|---|---|---|
@@ -138,7 +139,6 @@ Confirmed in a spot check. Each Wikidata item and uboat.net ship is recorded in 
 | Q1565490 | HMS Tally-Ho | T-class submarine | [3516.html](https://uboat.net/allies/warships/ship/3516.html) | T | Submarine | P 317 | already linked to this item in the sourced CSV |
 | Q11861048 | HMS Talybont | Hunt-class destroyer | [4691.html](https://uboat.net/allies/warships/ship/4691.html) | Hunt (Type III) | Escort destroyer | L 18 | already linked to this item in the sourced CSV |
 | Q130583285 | HMS Tavy | River-class frigate | [126.html](https://uboat.net/allies/warships/ship/126.html) | River | Frigate | K 272 | already linked to this item in the sourced CSV |
-| Q96380141 | HMS Teviot | River-class frigate | [109.html](https://uboat.net/allies/warships/ship/109.html) | River | Frigate | K 222 | uboat row also claimed by 1 other item(s); 2 no-pennant items share this name |
 | Q104791002 | HMS Tintagel Castle | Castle-class corvette | [66.html](https://uboat.net/allies/warships/ship/66.html) | Castle | Corvette | K 399 | already linked to this item in the sourced CSV |
 | Q130583298 | HMS Torridge | River-class frigate | [141.html](https://uboat.net/allies/warships/ship/141.html) | River | Frigate | K 292 | already linked to this item in the sourced CSV |
 | Q130583308 | HMS Towy | River-class frigate | [123.html](https://uboat.net/allies/warships/ship/123.html) | River | Frigate | K 294 | already linked to this item in the sourced CSV |
