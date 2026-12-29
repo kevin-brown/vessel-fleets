@@ -3,11 +3,11 @@
 Wikipedia ship classes here are the Wikidata vessel-class items (property P289) on the Royal Navy ship items in the uploaded file, labelled from the uploaded class labels file. A class counts as known only where a user-confirmed Wikidata pair shows which uboat.net class it corresponds to. Everything else is unknown.
 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
-- Known (mapped to one uboat.net class): 52
+- Known (mapped to one uboat.net class): 53
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 618
+- Unknown: 617
 - uboat.net classes in the sourced CSV: 155
-- uboat.net classes with a known Wikidata counterpart: 51
+- uboat.net classes with a known Wikidata counterpart: 52
 
 ## Known Wikidata class to uboat.net class
 
@@ -31,6 +31,7 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | Caledon-class light cruiser | [Q4273039](https://www.wikidata.org/wiki/Q4273039) | Caledon | 2 |
 | Captain-class frigate | [Q3793595](https://www.wikidata.org/wiki/Q3793595) | Captain | 69 |
 | Castle-class corvette | [Q3211329](https://www.wikidata.org/wiki/Q3211329) | Castle | 27 |
+| Ceres-class light cruiser | [Q12060431](https://www.wikidata.org/wiki/Q12060431) | Ceres | 1 |
 | Colony-class frigate | [Q3793581](https://www.wikidata.org/wiki/Q3793581) | Colony | 17 |
 | Colossus-class light aircraft carrier | [Q1111863](https://www.wikidata.org/wiki/Q1111863) | Colossus | 13 |
 | Dance-class naval trawler | [Q11702641](https://www.wikidata.org/wiki/Q11702641) | Dance | 1 |
@@ -651,7 +652,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | Swiftsure-class pre-dreadnought battleship | [Q2299728](https://www.wikidata.org/wiki/Q2299728) | 1 |
 | C and D-class destroyer | [Q1022326](https://www.wikidata.org/wiki/Q1022326) | 1 |
 | Cambrian-class light cruiser | [Q12060425](https://www.wikidata.org/wiki/Q12060425) | 1 |
-| Ceres-class light cruiser | [Q12060431](https://www.wikidata.org/wiki/Q12060431) | 1 |
 | Blackburn-class aircraft transport | [Q130394235](https://www.wikidata.org/wiki/Q130394235) | 1 |
 | Preneuse-class frigate | [Q7240541](https://www.wikidata.org/wiki/Q7240541) | 1 |
 | Hortense-class frigate | [Q5906672](https://www.wikidata.org/wiki/Q5906672) | 1 |
@@ -854,7 +854,7 @@ Each uboat.net class in the sourced CSV, with its number of ships. Marked as hav
 
 A class is likely when the uboat.net class name equals the Wikidata class name, and the uboat.net type (from its class page) agrees with the type word in the Wikidata label. Nothing here is linked or confirmed. Each sample pair is one unlinked Wikidata item with the same name as an unlinked uboat.net ship in the matching class. Please confirm one sample per class before any class is used for matching.
 
-Likely pairs: 5. With a sample ship: 0. Without: 5.
+Likely pairs: 4. With a sample ship: 0. Without: 4.
 
 Rows whose sample pair the user has confirmed or rejected have been removed from this list. The 29 rows left have no sample ship yet.
 
@@ -863,7 +863,6 @@ Rows whose sample pair the user has confirmed or rejected have been removed from
 | Admiralty M-class destroyer ([Q359276](https://www.wikidata.org/wiki/Q359276)) | 82 | M | Destroyer | none found | none found | |
 | N-class destroyer ([Q11237019](https://www.wikidata.org/wiki/Q11237019)) | 3 | N | Destroyer | none found | none found | |
 | Bangor-class minesweeper ([Q4855531](https://www.wikidata.org/wiki/Q4855531)) | 1 | Bangor | Minesweeper | none found | none found | |
-| Ceres-class light cruiser ([Q12060431](https://www.wikidata.org/wiki/Q12060431)) | 1 | Ceres | Light cruiser | none found | none found | |
 | S-class submarine ([Q2975986](https://www.wikidata.org/wiki/Q2975986)) | 1 | S | Submarine | none found | none found | |
 
 
