@@ -3245,7 +3245,7 @@ Bahamas,Colony,,K 503,https://uboat.net/allies/warships/ship/277.html,,,https://
 Barbados,Colony,,K 504,https://uboat.net/allies/warships/ship/278.html,,,https://uboat.net/allies/warships/class/8.html,no,Q11712987,K504,agrees
 Caicos,Colony,,K 505,https://uboat.net/allies/warships/ship/279.html,,,https://uboat.net/allies/warships/class/8.html,no,Q11706972,P-34; K505,agrees
 Cayman,Colony,,K 506,https://uboat.net/allies/warships/ship/280.html,,,https://uboat.net/allies/warships/class/8.html,no,Q11712993,K506; PF-78; PG-186,agrees
-Dominica,Colony,,K 507,https://uboat.net/allies/warships/ship/281.html,,,https://uboat.net/allies/warships/class/8.html,no,,,name_collision (ambiguous: 4 Wikidata items share this name)
+Dominica,Colony,,K 507,https://uboat.net/allies/warships/ship/281.html,,"Wikidata item Q5632163 linked by class Q3793581 (confirmed sample Q11712923 for Colony-class) and name, approved by user",https://uboat.net/allies/warships/class/8.html,no,Q5632163,,new_pennant_class_mapped
 Labuan,Colony,,K 584,https://uboat.net/allies/warships/ship/282.html,,,https://uboat.net/allies/warships/class/8.html,no,Q11713016,K584,agrees
 Montserrat,Colony,,K 586,https://uboat.net/allies/warships/ship/284.html,,,https://uboat.net/allies/warships/class/8.html,no,Q11713033,K586,agrees
 Nyasaland,Colony,,K 587,https://uboat.net/allies/warships/ship/285.html,,,https://uboat.net/allies/warships/class/8.html,no,Q11713053,K587,agrees
@@ -3256,7 +3256,7 @@ Sarawak,Colony,,K 591,https://uboat.net/allies/warships/ship/289.html,,,https://
 Seychelles,Colony,,K 592,https://uboat.net/allies/warships/ship/290.html,,,https://uboat.net/allies/warships/class/8.html,no,Q11713093,K592,agrees
 Somaliland,Colony,,K 594,https://uboat.net/allies/warships/ship/292.html,,,https://uboat.net/allies/warships/class/8.html,no,Q11713112,K594,agrees
 St. Helena,Colony,,K 590,https://uboat.net/allies/warships/ship/288.html,,,https://uboat.net/allies/warships/class/8.html,no,Q11713078,K590,agrees
-Tobago,Colony,,K 585,https://uboat.net/allies/warships/ship/283.html,,,https://uboat.net/allies/warships/class/8.html,no,,,name_collision (ambiguous: 3 Wikidata items share this name)
+Tobago,Colony,,K 585,https://uboat.net/allies/warships/ship/283.html,,"Wikidata item Q11713043 linked by class Q3793581 (confirmed sample Q11712923 for Colony-class) and name, approved by user",https://uboat.net/allies/warships/class/8.html,no,Q11713043,,new_pennant_class_mapped
 Tortola,Colony,,K 595,https://uboat.net/allies/warships/ship/293.html,,,https://uboat.net/allies/warships/class/8.html,no,Q11713100,K595,agrees
 Zanzibar,Colony,,K 596,https://uboat.net/allies/warships/ship/294.html,,,https://uboat.net/allies/warships/class/8.html,no,Q5635032,K596,agrees
 Affleck,Captain,,K 362,https://uboat.net/allies/warships/ship/5885.html,,,https://uboat.net/allies/warships/class/234.html,no,Q5631224,DE 71; K462,conflict

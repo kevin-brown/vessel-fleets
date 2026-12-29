@@ -341,9 +341,9 @@ No uboat.net name match,Q5632034,HMS Cumberland,,,,,,,,0,,
 No uboat.net name match,Q5632043,HMS Cuttle,,,,,,,,0,,
 No uboat.net name match,Q5632132,HMS Diana,,,,,,,,0,,
 No uboat.net name match,Q5632156,HMS Dolphin,,,,,,,,0,,
-"Name only, no class label",Q5632162,HMS Dominica,,281,Dominica,Colony,Frigate,K 507,,1,3,
-"Name only, no class label",Q5632160,HMS Dominica,,281,Dominica,Colony,Frigate,K 507,,1,3,
-"Name only, no class label",Q5632161,HMS Dominica,,281,Dominica,Colony,Frigate,K 507,,1,3,
+"Name only, no class label",Q5632162,HMS Dominica,,281,Dominica,Colony,Frigate,K 507,,1,3,Q5632163
+"Name only, no class label",Q5632160,HMS Dominica,,281,Dominica,Colony,Frigate,K 507,,1,3,Q5632163
+"Name only, no class label",Q5632161,HMS Dominica,,281,Dominica,Colony,Frigate,K 507,,1,3,Q5632163
 No uboat.net name match,Q5632254,HMS Eclair,,,,,,,,0,,
 No uboat.net name match,Q5632438,HMS Fleur de la Mer,,,,,,,,0,,
 "Name only, no class label",Q5632454,HMS Flying Fish,,3757,Flying Fish,Algerine,Minesweeper,J 370,,1,4,
@@ -649,7 +649,7 @@ No uboat.net name match,Q1565547,HMS Tiger,,,,,,,,0,,
 No uboat.net name match,Q28457594,HMS Monkey,,,,,,,,0,,
 No uboat.net name match,Q28457749,HMS Express,,,,,,,,0,,
 No uboat.net name match,Q28457772,HMS Bacchus,,,,,,,,0,,
-"Name only, no class label",Q28457808,HMS Tobago,,283,Tobago,Colony,Frigate,K 585,,1,1,
+"Name only, no class label",Q28457808,HMS Tobago,,283,Tobago,Colony,Frigate,K 585,,1,1,Q11713043
 No uboat.net name match,Q30598126,HMS Berbice,,,,,,,,0,,
 No uboat.net name match,Q30598147,HMS Berbice,,,,,,,,0,,
 No uboat.net name match,Q30598172,HMS Alexander,,,,,,,,0,,
@@ -2846,7 +2846,7 @@ No uboat.net name match,Q113461584,HMS Antelope,,,,,,,,0,,
 "Name only, no class label",Q96380135,HMS Speedy,,3683,Speedy,Halcyon,Minesweeper,J 17,,1,3,
 Class conflicts,Q96380133,HMS Rowena,R-class destroyer; R-class destroyer (1916),3798,Rowena,Algerine,Minesweeper,J 384,,1,0,Q96380133
 No uboat.net name match,Q96380138,HMS Springbok,R-class destroyer; R-class destroyer (1916),,,,,,,0,,
-Class conflicts,Q96380143,HMS Tobago,S-class destroyer,283,Tobago,Colony,Frigate,K 585,,1,1,
+Class conflicts,Q96380143,HMS Tobago,S-class destroyer,283,Tobago,Colony,Frigate,K 585,,1,1,Q11713043
 Class conflicts,Q97357328,HMS Tourmaline,S-class destroyer,6489,Tourmaline,No specific class (ASW Trawler),ASW Trawler,T 42,5 Feb 1941,1,0,
 Class conflicts,Q97798531,HMS Liberty,Laforey-class destroyer,3764,Liberty,Algerine,Minesweeper,J 391,,1,2,
 "Name only, no class label",Q99317039,HMS Staunch,,6789,Staunch,No specific class (MS Trawler),MS Trawler,FY 1591,,1,3,
