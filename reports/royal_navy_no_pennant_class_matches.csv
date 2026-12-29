@@ -1398,7 +1398,7 @@ No uboat.net name match,Q4353140,HMS Ascot,,,,,,,,0,,
 Class conflicts,Q5630457,HMAS Marguerite,Arabis-class minesweeper,4787,Marguerite,Flower,Corvette,K 54,,1,0,Q12790662
 No uboat.net name match,Q5631234,HMS Aglaia,,,,,,,,0,,
 No uboat.net name match,Q5631324,HMS Anacreon,,,,,,,,0,,
-"Name only, no class label",Q5631357,HMS Antigua,,275,Antigua,Colony,Frigate,K 501,,1,3,
+"Name only, no class label",Q5631357,HMS Antigua,,275,Antigua,Colony,Frigate,K 501,,1,3,Q11712923
 No uboat.net name match,Q5631388,HMS Ardent,Alecto-class sloop,,,,,,,0,,
 No uboat.net name match,Q5631417,HMS Arrow,,,,,,,,0,,
 No uboat.net name match,Q5631440,HMS Atalanta,Swan-class ship-sloop,,,,,,,0,,
@@ -3030,7 +3030,7 @@ No uboat.net name match,Q5401409,HMS Clio,Cruizer-class brig-sloop,,,,,,,0,,
 "Type only (weak, not a match)",Q5631246,HMS Alacrity,Cruizer-class brig-sloop,3925,Alacrity,Modified Black Swan,Sloop,U 60,,1,5,
 No uboat.net name match,Q5631289,HMS Amaranthe,Cruizer-class brig-sloop,,,,,,,0,,
 No uboat.net name match,Q5631322,HMS Anaconda,,,,,,,,0,,
-"Name only, no class label",Q5631356,HMS Antigua,,275,Antigua,Colony,Frigate,K 501,,1,3,
+"Name only, no class label",Q5631356,HMS Antigua,,275,Antigua,Colony,Frigate,K 501,,1,3,Q11712923
 No uboat.net name match,Q5631442,HMS Atalante,,,,,,,,0,,
 "Name only, no class label",Q5631467,HMS Avon,,138,Avon,River,Frigate,K 97,,1,2,
 No uboat.net name match,Q5631513,HMS Beagle,Cruizer-class brig-sloop,,,,,,,0,,
@@ -4401,7 +4401,7 @@ No uboat.net name match,Q5631312,HMS Amfitrite,,,,,,,,0,,
 "Name only, no class label",Q5631313,HMS Amphion,,3622,Amphion,A,Submarine,P 439,,1,4,Q5631313
 Class conflicts,Q5631332,HMS Andromeda,Hermione-class fifth-rate frigate,7545,Andromeda,No specific class (Tug),Tug,,18 Apr 1942,1,1,
 No uboat.net name match,Q5631363,HMS Apollo,,,,,,,,0,,
-"Type only (weak, not a match)",Q5631360,HMS Antigua,Galathée-class frigate,275,Antigua,Colony,Frigate,K 501,,1,3,
+"Type only (weak, not a match)",Q5631360,HMS Antigua,Galathée-class frigate,275,Antigua,Colony,Frigate,K 501,,1,3,Q11712923
 No uboat.net name match,Q5631367,HMS Apollo,Lively-class fifth-rate frigate,,,,,,,0,,
 No uboat.net name match,Q5631392,HMS Arethusa,,,,,,,,0,,
 No uboat.net name match,Q5631398,HMS Argo,Roebuck-class fifth-rate frigate,,,,,,,0,,
