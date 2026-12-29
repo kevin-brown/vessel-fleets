@@ -5,7 +5,7 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
 - Known (mapped to one uboat.net class): 59
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 576
+- Unknown: 575
 - uboat.net classes in the sourced CSV: 155
 - uboat.net classes with a known Wikidata counterpart: 61
 
@@ -83,7 +83,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 
 | Wikidata class | Item | Items in upload |
 |---|---|---|
-| 24-class sloop-of-war | [Q4631912](https://www.wikidata.org/wiki/Q4631912) | 22 |
 | Maidstone Group | [Q111946209](https://www.wikidata.org/wiki/Q111946209) | 18 |
 | Acorn-class destroyer | [Q3662922](https://www.wikidata.org/wiki/Q3662922) | 18 |
 | Bold-class gun-brig | [Q130420536](https://www.wikidata.org/wiki/Q130420536) | 18 |
@@ -868,6 +867,7 @@ The user has ruled these out because they predate the uboat.net WWII coverage.
 | C-class light cruiser ([Q2472379](https://www.wikidata.org/wiki/Q2472379)) | 21 | Ruled out by the user as too early. Note: this is the Caledon and Ceres class. Caledon and Ceres are already linked in the CSV, and Caradoc, Cardiff, Cleopatra and Carlisle match CSV ships. The overlap was not resolved before ruling out. |
 | Acheron-class destroyer ([Q3662906](https://www.wikidata.org/wiki/Q3662906)) | 20 | Ruled out by the user as too early. Note: the item names include WWII-era destroyers (Tigress, Forester, Acheron, Firedrake, Druid and others). Seven names match CSV ships in other classes (Acheron, Defender, Hind, Hydra, Jackal, Lapwing, Oak). The overlap was not resolved before ruling out. |
 | Apollo-class protected cruiser ([Q618938](https://www.wikidata.org/wiki/Q618938)) | 20 | Ruled out by the user as too early. Note: the class dates from the 1890s. Some item names match WWII ships in the CSV (Scylla, Naiad and Sirius in Dido class; Tribune, Latona, Intrepid and Spartan in other classes), and none of the items is linked. The overlap was not resolved before ruling out. |
+| 24-class sloop-of-war ([Q4631912](https://www.wikidata.org/wiki/Q4631912)) | 22 | Moved to ruled out by the user. Note: uboat.net class 158 (24 class) has 4 ships (HMAS Moresby, HMIS Clive, HMIS Lawrence, HMS Herald). Only HMAS Moresby matches an item by name. The other 21 items do not appear on that page, and none is linked in the CSV. |
 
 ## Possible matches (name only, type differs)
 
