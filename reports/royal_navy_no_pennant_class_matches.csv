@@ -1712,7 +1712,7 @@ No uboat.net name match,Q288299,HMS Audacious,,,,,,,,0,,
 No uboat.net name match,Q308909,HMS Dreadnought,,,,,,,,0,,
 No uboat.net name match,Q432251,HMS Marlborough,Iron Duke-class dreadnought battleship,,,,,,,0,,
 No uboat.net name match,Q587356,HMS Thunderer,Orion-class dreadnought battleship,,,,,,,0,,
-Class conflicts,Q689740,HMS Venerable,London-class pre-dreadnought battleship,3244,Venerable,Colossus,Aircraft carrier,04,,1,1,
+Class conflicts,Q689740,HMS Venerable,London-class pre-dreadnought battleship,3244,Venerable,Colossus,Aircraft carrier,04,,1,1,Q13415967
 No uboat.net name match,Q689766,HMS Bulwark,,,,,,,,0,,
 "Name and class match, but pre-1900 class",Q689783,HMS London,London-class pre-dreadnought battleship,1178,London,London,Heavy cruiser,69,,1,4,
 No uboat.net name match,Q689795,HMS Prince of Wales,Queen-class pre-dreadnought battleship,,,,,,,0,,
@@ -2520,8 +2520,8 @@ No uboat.net name match,Q5634588,HMS Temple,,,,,,,,0,,
 No uboat.net name match,Q5634603,HMS Terrible,Culloden-class third-rate ship of the line,,,,,,,0,,
 Class conflicts,Q5634656,HMS Torbay,1706 Establishment,3498,Torbay,T,Submarine,N 79,,1,0,Q1322740
 No uboat.net name match,Q5634805,HMS Vanguard,1745 Establishment Group,,,,,,,0,,
-Class conflicts,Q5634815,HMS Venerable,Repulse-class third-rate ship of the line,3244,Venerable,Colossus,Aircraft carrier,04,,1,1,
-"Name only, no class label",Q5634812,HMS Venerable,,3244,Venerable,Colossus,Aircraft carrier,04,,1,1,
+Class conflicts,Q5634815,HMS Venerable,Repulse-class third-rate ship of the line,3244,Venerable,Colossus,Aircraft carrier,04,,1,1,Q13415967
+"Name only, no class label",Q5634812,HMS Venerable,,3244,Venerable,Colossus,Aircraft carrier,04,,1,1,Q13415967
 No uboat.net name match,Q5634817,HMS Vengeur,Vengeur-class third-rate ship of the line,,,,,,,0,,
 No uboat.net name match,Q5634511,HMS Superb,1719 Establishment Group,,,,,,,0,,
 No uboat.net name match,Q5634527,HMS Sutherland,1719 Establishment Group,,,,,,,0,,
