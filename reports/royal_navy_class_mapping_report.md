@@ -963,3 +963,77 @@ Same class name, but the uboat.net type doesn't agree with the Wikidata label, o
 ## Example pairs rejected by user
 
 All ten example pairs above were rejected by the user as not the same ship. They are recorded as rejected and no class link is made from them.
+
+## Match status of ships from uboat.net class pages
+
+Each ship below is a row added from a uboat.net class page (A, S, U, V and D destroyers, River, H and L submarines). Status is from name matching against Wikidata items with no pennant: **matched** means the row is linked; **possible** means an unlinked Wikidata item has the same name, to be checked; **unmatched** means no such item was found.
+
+Totals: 65 ships. Matched: 1. Possible: 0. Unmatched: 64.
+
+| Class | Ship | uboat.net | Pennant | Status |
+|---|---|---|---|---|
+| U (destroyer) | HMS Grenville (ii) | [4219](https://uboat.net/allies/warships/ship/4219.html) | R 97 | unmatched |
+| U (destroyer) | HMS Ulster | [4220](https://uboat.net/allies/warships/ship/4220.html) | R 83 | unmatched |
+| U (destroyer) | HMS Ulysses | [4221](https://uboat.net/allies/warships/ship/4221.html) | R 69 | unmatched |
+| U (destroyer) | HMS Undine (ii) | [4223](https://uboat.net/allies/warships/ship/4223.html) | R 42 | unmatched |
+| U (destroyer) | HMS Urania | [4224](https://uboat.net/allies/warships/ship/4224.html) | R 05 | unmatched |
+| U (destroyer) | HMS Urchin (ii) | [4225](https://uboat.net/allies/warships/ship/4225.html) | R 99 | unmatched |
+| U (destroyer) | HMS Ursa | [4226](https://uboat.net/allies/warships/ship/4226.html) | R 22 | unmatched |
+| U (destroyer) | HMS Undaunted (ii) | [5803](https://uboat.net/allies/warships/ship/5803.html) | R 53 | unmatched |
+| D (destroyer) | HMS Duncan | [4365](https://uboat.net/allies/warships/ship/4365.html) | D 99 | unmatched |
+| D (destroyer) | HMS Dainty | [4366](https://uboat.net/allies/warships/ship/4366.html) | H 53 | unmatched |
+| D (destroyer) | HMS Daring | [4367](https://uboat.net/allies/warships/ship/4367.html) | H 16 | unmatched |
+| D (destroyer) | HMS Defender | [4369](https://uboat.net/allies/warships/ship/4369.html) | H 07 | unmatched |
+| D (destroyer) | HMS Delight | [4370](https://uboat.net/allies/warships/ship/4370.html) | H 38 | unmatched |
+| D (destroyer) | HMS Diamond | [4371](https://uboat.net/allies/warships/ship/4371.html) | H 22 | unmatched |
+| D (destroyer) | HMS Diana | [4372](https://uboat.net/allies/warships/ship/4372.html) | H 49 | unmatched |
+| D (destroyer) | HMS Duchess | [4373](https://uboat.net/allies/warships/ship/4373.html) | H 64 | unmatched |
+| D (destroyer) | HMCS Margaree | [5419](https://uboat.net/allies/warships/ship/5419.html) | H 49 | unmatched |
+| D (destroyer) | HMCS Kootenay | [5623](https://uboat.net/allies/warships/ship/5623.html) | H 75 | unmatched |
+| D (destroyer) | HMS Decoy | [5629](https://uboat.net/allies/warships/ship/5629.html) | H 75 | unmatched |
+| L (submarine) | HMS L 23 | [7747](https://uboat.net/allies/warships/ship/7747.html) | N 23 | unmatched |
+| L (submarine) | HMS L 26 | [7748](https://uboat.net/allies/warships/ship/7748.html) | N 26 | unmatched |
+| L (submarine) | HMS L 27 | [7749](https://uboat.net/allies/warships/ship/7749.html) | N 27 | unmatched |
+| A (destroyer) | HMS Antelope | [4202](https://uboat.net/allies/warships/ship/4202.html) | H 36 | unmatched |
+| A (destroyer) | HMS Codrington | [4339](https://uboat.net/allies/warships/ship/4339.html) | D 65 | unmatched |
+| A (destroyer) | HMS Acasta | [4340](https://uboat.net/allies/warships/ship/4340.html) | H 09 | unmatched |
+| A (destroyer) | HMS Achates (i) | [4341](https://uboat.net/allies/warships/ship/4341.html) | H 12 | unmatched |
+| A (destroyer) | HMS Acheron (i) | [4342](https://uboat.net/allies/warships/ship/4342.html) | H 45 | unmatched |
+| A (destroyer) | HMS Active | [4343](https://uboat.net/allies/warships/ship/4343.html) | H 14 | unmatched |
+| A (destroyer) | Anthony | [4344](https://uboat.net/allies/warships/ship/4344.html) | H 40 | unmatched |
+| A (destroyer) | HMS Ardent | [4345](https://uboat.net/allies/warships/ship/4345.html) | H 41 | unmatched |
+| A (destroyer) | HMS Arrow | [4346](https://uboat.net/allies/warships/ship/4346.html) | H 42 | unmatched |
+| A (destroyer) | HMCS Saguenay | [4347](https://uboat.net/allies/warships/ship/4347.html) | D 79 | unmatched |
+| A (destroyer) | HMCS Skeena | [4348](https://uboat.net/allies/warships/ship/4348.html) | D 59 | unmatched |
+| H (submarine) | HMS H 28 | [3647](https://uboat.net/allies/warships/ship/3647.html) | N 28 | unmatched |
+| H (submarine) | HMS H 31 | [3648](https://uboat.net/allies/warships/ship/3648.html) | N 31 | unmatched |
+| H (submarine) | HMS H 32 | [3649](https://uboat.net/allies/warships/ship/3649.html) | N 32 | unmatched |
+| H (submarine) | HMS H 33 | [3650](https://uboat.net/allies/warships/ship/3650.html) | N 33 | unmatched |
+| H (submarine) | HMS H 34 | [3651](https://uboat.net/allies/warships/ship/3651.html) | N 34 | unmatched |
+| H (submarine) | HMS H 43 | [3652](https://uboat.net/allies/warships/ship/3652.html) | N 43 | unmatched |
+| H (submarine) | HMS H 44 | [3653](https://uboat.net/allies/warships/ship/3653.html) | N 44 | unmatched |
+| H (submarine) | HMS H 49 | [3654](https://uboat.net/allies/warships/ship/3654.html) | N 49 | unmatched |
+| H (submarine) | HMS H 50 | [3655](https://uboat.net/allies/warships/ship/3655.html) | N 50 | unmatched |
+| S (destroyer) | HMS Scorpion (ii) | [4197](https://uboat.net/allies/warships/ship/4197.html) | G 72 | unmatched |
+| S (destroyer) | HMS Serapis | [4207](https://uboat.net/allies/warships/ship/4207.html) | G 94 | unmatched |
+| S (destroyer) | HMS Shark (ii) | [4208](https://uboat.net/allies/warships/ship/4208.html) | G 03 | unmatched |
+| S (destroyer) | HMS Success | [4209](https://uboat.net/allies/warships/ship/4209.html) | G 26 | unmatched |
+| S (destroyer) | HMS Swift | [4210](https://uboat.net/allies/warships/ship/4210.html) | G 46 | unmatched |
+| S (destroyer) | HMS Saumarez | [4513](https://uboat.net/allies/warships/ship/4513.html) | G 12 | unmatched |
+| S (destroyer) | HMS Savage | [4514](https://uboat.net/allies/warships/ship/4514.html) | G 20 | unmatched |
+| S (destroyer) | HMS Scourge | [4515](https://uboat.net/allies/warships/ship/4515.html) | G 01 | unmatched |
+| S (destroyer) | HNoMS Stord | [5413](https://uboat.net/allies/warships/ship/5413.html) | G 26 | unmatched |
+| S (destroyer) | HNoMS Svenner | [712](https://uboat.net/allies/warships/ship/712.html) | G 03 | unmatched |
+| River (submarine) | Thames | [3409](https://uboat.net/allies/warships/ship/3409.html) | N 71 | matched (Q5634616) |
+| River (submarine) | HMS Severn | [3410](https://uboat.net/allies/warships/ship/3410.html) | N 57 | unmatched |
+| River (submarine) | HMS Clyde | [3411](https://uboat.net/allies/warships/ship/3411.html) | N 12 | unmatched |
+| V (destroyer) | HMCS Algonquin | [3366](https://uboat.net/allies/warships/ship/3366.html) | R 17 | unmatched |
+| V (destroyer) | HMCS Sioux | [3367](https://uboat.net/allies/warships/ship/3367.html) | R 64 | unmatched |
+| V (destroyer) | HMS Virago | [4200](https://uboat.net/allies/warships/ship/4200.html) | R 75 | unmatched |
+| V (destroyer) | HMS Hardy (ii) | [4516](https://uboat.net/allies/warships/ship/4516.html) | R 08 | unmatched |
+| V (destroyer) | HMS Valentine (ii) | [4517](https://uboat.net/allies/warships/ship/4517.html) | R 17 | unmatched |
+| V (destroyer) | HMS Venus | [4518](https://uboat.net/allies/warships/ship/4518.html) | R 50 | unmatched |
+| V (destroyer) | HMS Verulam | [4519](https://uboat.net/allies/warships/ship/4519.html) | R 28 | unmatched |
+| V (destroyer) | HMS Vigilant | [4520](https://uboat.net/allies/warships/ship/4520.html) | R 93 | unmatched |
+| V (destroyer) | HMS Vixen | [4522](https://uboat.net/allies/warships/ship/4522.html) | R 64 | unmatched |
+| V (destroyer) | HMS Volage | [4523](https://uboat.net/allies/warships/ship/4523.html) | R 41 | unmatched |
