@@ -3,11 +3,11 @@
 Wikipedia ship classes here are the Wikidata vessel-class items (property P289) on the Royal Navy ship items in the uploaded file, labelled from the uploaded class labels file. A class counts as known only where a user-confirmed Wikidata pair shows which uboat.net class it corresponds to. Everything else is unknown.
 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
-- Known (mapped to one uboat.net class): 61
+- Known (mapped to one uboat.net class): 62
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 557
+- Unknown: 553
 - uboat.net classes in the sourced CSV: 155
-- uboat.net classes with a known Wikidata counterpart: 64
+- uboat.net classes with a known Wikidata counterpart: 66
 
 ## Known Wikidata class to uboat.net class
 
@@ -63,6 +63,7 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | Renown-class battlecruiser | [Q1536906](https://www.wikidata.org/wiki/Q1536906) | Renown | 1 |
 | River-class frigate | [Q2500278](https://www.wikidata.org/wiki/Q2500278) | River | 60 |
 | River-class submarine | [Q1087053](https://www.wikidata.org/wiki/Q1087053) | River (submarine) | 3 |
+| S and T-class destroyer | [Q2464628](https://www.wikidata.org/wiki/Q2464628) | S (destroyer), T (destroyer) | 14 |
 | S-class destroyer (also includes submarines) | [Q3792326](https://www.wikidata.org/wiki/Q3792326) | Admiralty S | 59 |
 | S-class submarine | [Q1785843](https://www.wikidata.org/wiki/Q1785843) | S | 44 |
 | S-class submarine (US S-1 class) | [Q1530956](https://www.wikidata.org/wiki/Q1530956) | S-1 | 6 |
@@ -85,10 +86,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 
 | Wikidata class | Item | Items in upload |
 |---|---|---|
-| S and T-class destroyer | [Q2464628](https://www.wikidata.org/wiki/Q2464628) | 14 |
-| Atholl-class corvette | [Q4815648](https://www.wikidata.org/wiki/Q4815648) | 14 |
-| 1741 Establishment Group | [Q131377131](https://www.wikidata.org/wiki/Q131377131) | 14 |
-| Alert-class brig-sloop | [Q130388364](https://www.wikidata.org/wiki/Q130388364) | 14 |
 | Acorn-class brig-sloop | [Q130389442](https://www.wikidata.org/wiki/Q130389442) | 14 |
 | Type 22 frigate | [Q922727](https://www.wikidata.org/wiki/Q922727) | 14 |
 | LST(3)-class tank landing ship | [Q21735938](https://www.wikidata.org/wiki/Q21735938) | 14 |
@@ -867,6 +864,9 @@ The user has ruled these out because they predate the uboat.net WWII coverage.
 | K-class submarine ([Q2296558](https://www.wikidata.org/wiki/Q2296558)) | 15 | Ruled out by the user as too early. Note: the class is WWI-era (K1 to K26), and no item name matches a CSV ship. None of the items is linked. |
 | Beagle-class destroyer ([Q812904](https://www.wikidata.org/wiki/Q812904)) | 15 | Ruled out by the user as too early. Note: the class dates from the 1870s. Some item names match CSV ships in other classes (Rattlesnake and Pincher in Algerine; Scourge, Savage and Scorpion in S destroyer). None of the items is linked. The overlap was not resolved before ruling out. |
 | Intrepid-class third-rate ship of the line ([Q4253295](https://www.wikidata.org/wiki/Q4253295)) | 15 | Ruled out by the user as too early. Note: the class dates from the 18th century. Some item names match CSV ships in other classes (Nonsuch in Modified Black Swan, Vigilant in V and W, Diadem in Bellona, Eagle, Intrepid in I, Ruby). None of the items is linked. The overlap was not resolved before ruling out. |
+| Atholl-class corvette ([Q4815648](https://www.wikidata.org/wiki/Q4815648)) | 14 | Ruled out by the user as too early. Note: some item names match CSV ships in other classes (Tweed in River; Crocodile and Alligator in Alligator; Success in S destroyer; Rattlesnake in Algerine). None of the items is linked. The overlap was not resolved before ruling out. |
+| 1741 Establishment Group ([Q131377131](https://www.wikidata.org/wiki/Q131377131)) | 14 | Ruled out by the user as too early. Note: the group dates from the 1740s. Some item names match CSV ships in other classes (Alderney in A; Wager in W; Bridgewater; Glasgow in Southampton; Triton in T). None of the items is linked. The overlap was not resolved before ruling out. |
+| Alert-class brig-sloop ([Q130388364](https://www.wikidata.org/wiki/Q130388364)) | 14 | Ruled out by the user as too early. Note: some item names match CSV ships in other classes (Swift in S destroyer, now linked to Q2464628; Crane and Cygnet in Modified Black Swan; Heroine; Hound in Algerine). None of these items is linked. The overlap was not resolved before ruling out. |
 
 ## Possible matches (name only, type differs)
 
