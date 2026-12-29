@@ -3,11 +3,11 @@
 Wikipedia ship classes here are the Wikidata vessel-class items (property P289) on the Royal Navy ship items in the uploaded file, labelled from the uploaded class labels file. A class counts as known only where a user-confirmed Wikidata pair shows which uboat.net class it corresponds to. Everything else is unknown.
 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
-- Known (mapped to one uboat.net class): 38
+- Known (mapped to one uboat.net class): 39
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 632
+- Unknown: 631
 - uboat.net classes in the sourced CSV: 155
-- uboat.net classes with a known Wikidata counterpart: 38
+- uboat.net classes with a known Wikidata counterpart: 39
 
 ## Known Wikidata class to uboat.net class
 
@@ -36,6 +36,7 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | Illustrious-class aircraft carrier | [Q685555](https://www.wikidata.org/wiki/Q685555) | Illustrious | 4 |
 | Isles-class naval trawler | [Q111986484](https://www.wikidata.org/wiki/Q111986484) | Isles | 5 |
 | J-class destroyer | [Q11227230](https://www.wikidata.org/wiki/Q11227230) | J | 1 |
+| Kent-class heavy cruiser | [Q11301309](https://www.wikidata.org/wiki/Q11301309) | Kent | 4 |
 | L-class destroyer | [Q11230681](https://www.wikidata.org/wiki/Q11230681) | L | 4 |
 | Leander-class light cruiser | [Q733506](https://www.wikidata.org/wiki/Q733506) | Leander | 5 |
 | Loch-class frigate | [Q6664858](https://www.wikidata.org/wiki/Q6664858) | Loch | 28 |
@@ -333,7 +334,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | Peacock-class corvette | [Q11331717](https://www.wikidata.org/wiki/Q11331717) | 4 |
 | Canada-class third-rate ship of the line | [Q4253289](https://www.wikidata.org/wiki/Q4253289) | 4 |
 | Hermes-class post ship | [Q5741329](https://www.wikidata.org/wiki/Q5741329) | 4 |
-| Kent-class heavy cruiser | [Q11301309](https://www.wikidata.org/wiki/Q11301309) | 4 |
 | Bogue-class escort carrier | [Q770449](https://www.wikidata.org/wiki/Q770449) | 4 |
 | Ardent-class third-rate ship of the line | [Q4253068](https://www.wikidata.org/wiki/Q4253068) | 4 |
 | Exeter-class third-rate ship of the line | [Q4252821](https://www.wikidata.org/wiki/Q4252821) | 4 |
@@ -854,14 +854,13 @@ Each uboat.net class in the sourced CSV, with its number of ships. Marked as hav
 
 A class is likely when the uboat.net class name equals the Wikidata class name, and the uboat.net type (from its class page) agrees with the type word in the Wikidata label. Nothing here is linked or confirmed. Each sample pair is one unlinked Wikidata item with the same name as an unlinked uboat.net ship in the matching class. Please confirm one sample per class before any class is used for matching.
 
-Likely pairs: 20. With a sample ship: 0. Without: 20.
+Likely pairs: 19. With a sample ship: 0. Without: 19.
 
 Rows whose sample pair the user has confirmed or rejected have been removed from this list. The 29 rows left have no sample ship yet.
 
 | Wikidata class | Items | uboat.net class | uboat.net type | Sample Wikidata item | Sample uboat.net ship | Pennant |
 |---|---|---|---|---|---|---|
 | Admiralty M-class destroyer ([Q359276](https://www.wikidata.org/wiki/Q359276)) | 82 | M | Destroyer | none found | none found | |
-| Kent-class heavy cruiser ([Q11301309](https://www.wikidata.org/wiki/Q11301309)) | 4 | Kent | Heavy cruiser | none found | none found | |
 | Beachy Head-class repair ship ([Q28403799](https://www.wikidata.org/wiki/Q28403799)) | 3 | Beachy Head | Repair Ship | none found | none found | |
 | Southampton-class light cruiser ([Q3493468](https://www.wikidata.org/wiki/Q3493468)) | 3 | Southampton | Light cruiser | none found | none found | |
 | N-class destroyer ([Q11237019](https://www.wikidata.org/wiki/Q11237019)) | 3 | N | Destroyer | none found | none found | |
