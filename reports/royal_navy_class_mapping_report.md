@@ -5,7 +5,7 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
 - Known (mapped to one uboat.net class): 72
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 466
+- Unknown: 465
 - uboat.net classes in the sourced CSV: 155
 - uboat.net classes with a known Wikidata counterpart: 77
 
@@ -97,7 +97,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | Wikidata class | Item | Items in upload |
 |---|---|---|
 | Eclipse-class screw sloop | [Q5332973](https://www.wikidata.org/wiki/Q5332973) | 7 |
-| Trafalgar-class attack submarine | [Q628759](https://www.wikidata.org/wiki/Q628759) | 7 |
 | County-class guided missile destroyer | [Q1137269](https://www.wikidata.org/wiki/Q1137269) | 7 |
 | Courageux-class third-rate ship of the line | [Q4252740](https://www.wikidata.org/wiki/Q4252740) | 7 |
 | Diligence-class brig-sloop | [Q15942194](https://www.wikidata.org/wiki/Q15942194) | 7 |
@@ -866,6 +865,7 @@ The user has ruled these out because they predate the uboat.net WWII coverage.
 | Hermione-class fifth-rate frigate ([Q104864061](https://www.wikidata.org/wiki/Q104864061)) | 7 | Ruled out by the user as too early. Note: some item names match CSV ships in other classes (Penelope in Arethusa; Heroine in MS trawler; Hermione in Dido; Andromeda in tug). None of the items is linked. The overlap was not resolved before ruling out. |
 | Pandora-class brig-sloop ([Q131400915](https://www.wikidata.org/wiki/Q131400915)) | 7 | Ruled out by the user as too early. Note: some item names match CSV ships in other classes (Dart in tug; Rapid in R destroyer; Pandora in P submarine). None of the items is linked. The overlap was not resolved before ruling out. |
 | Rosario-class screw sloop ([Q7367372](https://www.wikidata.org/wiki/Q7367372)) | 7 | Ruled out by the user as too early. Note: some item names match CSV ships in other classes (Shearwater in Kingfisher; Columbine in Flower; Royalist in Bellona; Rapid in R destroyer; Rosario in Algerine). None of the items is linked. The overlap was not resolved before ruling out. |
+| Trafalgar-class attack submarine ([Q628759](https://www.wikidata.org/wiki/Q628759)) | 7 | Ruled out by the user as too late. Note: all seven item names match WWII ships already in the CSV: Tireless, Talent, Torbay, Turbulent, Trenchant and Triumph (T submarine class), and Trafalgar (Battle class). The Wikidata items carry postwar S-pennants (S87 to S107), which differ from the uboat.net pennants. None of the items is linked. |
 
 ## Possible matches (name only, type differs)
 
