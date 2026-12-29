@@ -3,11 +3,11 @@
 Wikipedia ship classes here are the Wikidata vessel-class items (property P289) on the Royal Navy ship items in the uploaded file, labelled from the uploaded class labels file. A class counts as known only where a user-confirmed Wikidata pair shows which uboat.net class it corresponds to. Everything else is unknown.
 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
-- Known (mapped to one uboat.net class): 34
+- Known (mapped to one uboat.net class): 35
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 636
+- Unknown: 635
 - uboat.net classes in the sourced CSV: 155
-- uboat.net classes with a known Wikidata counterpart: 34
+- uboat.net classes with a known Wikidata counterpart: 35
 
 ## Known Wikidata class to uboat.net class
 
@@ -43,6 +43,7 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | River-class frigate | [Q2500278](https://www.wikidata.org/wiki/Q2500278) | River | 60 |
 | River-class submarine | [Q1087053](https://www.wikidata.org/wiki/Q1087053) | River (submarine) | 3 |
 | S-class submarine | [Q1785843](https://www.wikidata.org/wiki/Q1785843) | S | 44 |
+| S-class submarine (US S-1 class) | [Q1530956](https://www.wikidata.org/wiki/Q1530956) | S-1 | 6 |
 | T-class submarine | [Q2299009](https://www.wikidata.org/wiki/Q2299009) | T | 49 |
 | Town-class destroyer | [Q2976015](https://www.wikidata.org/wiki/Q2976015) | Town | 37 |
 | Tribal-class destroyer | [Q1577502](https://www.wikidata.org/wiki/Q1577502) | Tribal | 4 |
@@ -244,7 +245,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | Parker-class destroyer leader | [Q3793568](https://www.wikidata.org/wiki/Q3793568) | 6 |
 | Type 21 frigate | [Q456033](https://www.wikidata.org/wiki/Q456033) | 6 |
 | County-class heavy cruiser | [Q287978](https://www.wikidata.org/wiki/Q287978) | 6 |
-| S-class submarine | [Q1530956](https://www.wikidata.org/wiki/Q1530956) | 6 |
 | Marksman-class flotilla leader | [Q3792377](https://www.wikidata.org/wiki/Q3792377) | 6 |
 | King Edward VII-class pre-dreadnought battleship | [Q373893](https://www.wikidata.org/wiki/Q373893) | 6 |
 | Racecourse-class minesweeper | [Q7278990](https://www.wikidata.org/wiki/Q7278990) | 6 |
@@ -854,14 +854,13 @@ Each uboat.net class in the sourced CSV, with its number of ships. Marked as hav
 
 A class is likely when the uboat.net class name equals the Wikidata class name, and the uboat.net type (from its class page) agrees with the type word in the Wikidata label. Nothing here is linked or confirmed. Each sample pair is one unlinked Wikidata item with the same name as an unlinked uboat.net ship in the matching class. Please confirm one sample per class before any class is used for matching.
 
-Likely pairs: 24. With a sample ship: 0. Without: 24.
+Likely pairs: 23. With a sample ship: 0. Without: 23.
 
 Rows whose sample pair the user has confirmed or rejected have been removed from this list. The 29 rows left have no sample ship yet.
 
 | Wikidata class | Items | uboat.net class | uboat.net type | Sample Wikidata item | Sample uboat.net ship | Pennant |
 |---|---|---|---|---|---|---|
 | Admiralty M-class destroyer ([Q359276](https://www.wikidata.org/wiki/Q359276)) | 82 | M | Destroyer | none found | none found | |
-| S-class submarine ([Q1530956](https://www.wikidata.org/wiki/Q1530956)) | 6 | S | Submarine | none found | none found | |
 | Leander-class light cruiser ([Q733506](https://www.wikidata.org/wiki/Q733506)) | 5 | Leander | Light cruiser | none found | none found | |
 | Isles-class naval trawler ([Q111986484](https://www.wikidata.org/wiki/Q111986484)) | 5 | Isles | MS Trawler | none found | none found | |
 | Bellona-class light cruiser ([Q4273043](https://www.wikidata.org/wiki/Q4273043)) | 4 | Bellona | Light cruiser | none found | none found | |
