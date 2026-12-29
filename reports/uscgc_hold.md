@@ -12,7 +12,8 @@ HELD. Do not run `reports/held_uscgc_quickstatements.txt` until the cited source
 
 ## Removed from the batch after the uscg.mil check
 
-- USCGC General Greene (Q11707990): removed from the batch. The uscg.mil history (uploaded copy) says the Navy assigned the cutter hull number WSC-140 in early 1942 and that she served with the Navy during the war, so the Navy statement is supported and can't simply be removed. The page doesn't give an end date for that period. It also gives the commissioning as 18 March 1927 in the text but 7 April 1927 in its specification block; Wikipedia has 7 April 1927. Decommissioning on 15 November 1968 matches.
+- USCGC General Greene (Q11707990): the Coast Guard statement is back in the batch from 7 April 1927 to 15 November 1968. Its Navy statement is not removed, because the page supports a Navy period from 1942. That period has no end date, so it needs a decision.
+- Earlier note: removed from the batch. The uscg.mil history (uploaded copy) says the Navy assigned the cutter hull number WSC-140 in early 1942 and that she served with the Navy during the war, so the Navy statement is supported and can't simply be removed. The page doesn't give an end date for that period. It also gives the commissioning as 18 March 1927 in the text but 7 April 1927 in its specification block; Wikipedia has 7 April 1927. Decommissioning on 15 November 1968 matches.
 
 ## Sourcing
 
