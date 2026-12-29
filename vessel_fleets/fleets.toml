@@ -433,7 +433,6 @@ name = "United States Navy"
 operators = ["Q11220"]
 # United States Coast Guard, Military Sealift Command
 exclude_operators = ["Q11224", "Q333386"]
-exclude_name = '(USCGC|USCGD|USRC|USLHT)\b'
 exclude_classes = ["Q4827316"]  # auxiliary repair dock
 
 # The US Navy's civilian-crewed transport and support ships.
