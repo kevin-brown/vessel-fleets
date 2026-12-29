@@ -416,13 +416,13 @@ Grouped by reason. Each ship is in the first group that fits. Only ships still i
 | Reason | Still in the file, no pending line | Pending in an unrun file |
 |---|---|---|
 | The register says it is gone | 2 | 0 |
-| Belongs to Military Sealift Command | 53 | 75 |
+| Belongs to Military Sealift Command | 37 | 91 |
 | Royal Navy names | 12 | 3 |
 | Built before 1900, with no leaving date on record | 221 | 248 |
 | Built 1900 to 1945, with no leaving date on record | 262 | 598 |
 | Built 1946 to 1991, with no leaving date on record | 8 | 61 |
 
-Total still listed: **558**. Not listed: 236 current ships in the register, 37 others from 1992 on, and 413 with no date. Sixty-four more ships with pending fixes are listed in their own section at the end. Some of those are probably stale too.
+Total still listed: **542**. Not listed: 236 current ships in the register, 37 others from 1992 on, and 413 with no date. Eighty more ships with pending fixes are listed in their own section at the end. Some of those are probably stale too.
 
 ### 1. The register says it is gone (2)
 
@@ -431,7 +431,7 @@ The online Naval Vessel Register lists the same name and hull as stricken or dis
 - [SS Cape Mohican](https://www.wikidata.org/wiki/Q7393327): AKR 5065: [register](https://www.nvr.navy.mil/nvr/getHull.htm?shipId=129) says disposed
 - [SS Keystone State](https://www.wikidata.org/wiki/Q7393924): ACS 1: [register](https://www.nvr.navy.mil/nvr/getHull.htm?shipId=1316) says disposed
 
-### 2. Belongs to Military Sealift Command (53)
+### 2. Belongs to Military Sealift Command (37)
 
 USNS or T- hull. MSC is a separate fleet, so these should not be on the US Navy item.
 
@@ -441,30 +441,19 @@ Pending in: `next_danfs_quickstatements.txt` (4), `next_unmatched_more_quickstat
 - [USNS Balboa](https://www.wikidata.org/wiki/Q124250345): no date
 - [USNS Bald Eagle](https://www.wikidata.org/wiki/Q7866499): 1942
 - [USNS Bethesda](https://www.wikidata.org/wiki/Q122852975): no date
-- [USNS Big Horn](https://www.wikidata.org/wiki/Q7866503): 1989
-- [USNS Bob Hope](https://www.wikidata.org/wiki/Q7866506): 1995
-- [USNS Charlton](https://www.wikidata.org/wiki/Q7866520): 1999
 - [USNS Clarksburg](https://www.wikidata.org/wiki/Q11706323): 1945
 - [USNS Coastal Crusader](https://www.wikidata.org/wiki/Q7866525): 1945
 - [USNS Coastal Sentry](https://www.wikidata.org/wiki/Q7866526): 1944
-- [USNS Comet](https://www.wikidata.org/wiki/Q7866529): 1957
 - [USNS Courier](https://www.wikidata.org/wiki/Q7866533): 1961
 - [USNS Cumberland](https://www.wikidata.org/wiki/Q7866535): 1944
 - [USNS David C. Shanks](https://www.wikidata.org/wiki/Q7866538): no date
-- [USNS Fall River](https://www.wikidata.org/wiki/Q11707282): 2013
 - [USNS General Maurice Rose](https://www.wikidata.org/wiki/Q112008617): no date
 - [USNS General Simon B. Buckner](https://www.wikidata.org/wiki/Q110884369): no date
 - [USNS George W. Goethals](https://www.wikidata.org/wiki/Q7866549): 1941
 - [USNS Gyre](https://www.wikidata.org/wiki/Q7866561): 1972
 - [USNS Henry Gibbins](https://www.wikidata.org/wiki/Q7866569): 1941
-- [USNS Invincible](https://www.wikidata.org/wiki/Q7866580): 1986
-- [USNS James M. Gilliss](https://www.wikidata.org/wiki/Q5653894): 1961
-- [USNS John Ericsson](https://www.wikidata.org/wiki/Q7866581): 1989
-- [USNS Lawrence H. Gianella](https://www.wikidata.org/wiki/Q7866593): 1985
 - [USNS Marine Adder](https://www.wikidata.org/wiki/Q7866605): 1945
-- [USNS Maury](https://www.wikidata.org/wiki/Q7866611): 2011
 - [USNS Milford](https://www.wikidata.org/wiki/Q11706321): 1945
-- [USNS Millinocket](https://www.wikidata.org/wiki/Q7866617): 2012
 - [USNS Mission Buenaventura](https://www.wikidata.org/wiki/Q7866618): 1944
 - [USNS Mission San Carlos](https://www.wikidata.org/wiki/Q7866628): 1943
 - [USNS Mission San Gabriel](https://www.wikidata.org/wiki/Q7866632): 1944
@@ -472,24 +461,19 @@ Pending in: `next_danfs_quickstatements.txt` (4), `next_unmatched_more_quickstat
 - [USNS Mission Santa Cruz](https://www.wikidata.org/wiki/Q7866645): 1943
 - [USNS Mission Solano](https://www.wikidata.org/wiki/Q7866648): 1943
 - [USNS Mission Soledad](https://www.wikidata.org/wiki/Q7866649): 1943
-- [USNS Narragansett](https://www.wikidata.org/wiki/Q1115924): 1977
 - [USNS Navajo](https://www.wikidata.org/wiki/Q72669648): no date
 - [USNS Potomac](https://www.wikidata.org/wiki/Q7866676): no date
 - [USNS Prevail](https://www.wikidata.org/wiki/Q7866677): 1985
 - [USNS Private Frank J. Petrarca](https://www.wikidata.org/wiki/Q7866679): 1945
 - [USNS Private Jose F. Valdez](https://www.wikidata.org/wiki/Q11676458): 1944
-- [USNS Red Cloud](https://www.wikidata.org/wiki/Q7866693): 1998
 - [USNS Rincon](https://www.wikidata.org/wiki/Q7866697): 1945
 - [USNS Rollins](https://www.wikidata.org/wiki/Q7866701): 1945
 - [USNS Sgt. George D Keathley](https://www.wikidata.org/wiki/Q7866716): 1944
 - [USNS Sgt. George Peterson](https://www.wikidata.org/wiki/Q7866717): 1945
-- [USNS Spearhead](https://www.wikidata.org/wiki/Q7866735): 2010
 - [USNS Sword Knot](https://www.wikidata.org/wiki/Q7866742): 1945
 - [USNS Timber Hitch](https://www.wikidata.org/wiki/Q7866747): 1944
 - [USNS Twin Falls](https://www.wikidata.org/wiki/Q7866752): 1944
 - [USNS Vela](https://www.wikidata.org/wiki/Q7866753): 1944
-- [USNS Watson](https://www.wikidata.org/wiki/Q7866763): 1996
-- [USNS Zeus](https://www.wikidata.org/wiki/Q7866774): 1981
 
 ### 3. Royal Navy names (12)
 
@@ -1090,4 +1074,20 @@ Ships that were in the reason groups above but now have a line in an unrun file.
 - [ST Beaujolais](https://www.wikidata.org/wiki/Q7394907): 1954. The article describes a Tide Water tanker, later MARAD, sold for scrap in 2006. There is no US Navy service, so the US Navy statement is removed. Fix in `next_sourced_quickstatements.txt`.
 - [SS Wilson](https://www.wikidata.org/wiki/Q7394560): 1968. The article describes the Hong Kong Mail, a commercial ship for Sealift Inc., scrapped June 2008. There is no US Navy service, so the US Navy statement is removed. Fix in `next_sourced_quickstatements.txt`.
 - [SS Fredericksburg](https://www.wikidata.org/wiki/Q7393719): 1958. The article describes a commercial tanker, scrapped in 2004. NavSource's page with this name is a Civil War ironclad. There is no US Navy service, so the US Navy statement is removed. Fix in `next_sourced_quickstatements.txt`.
+- [USNS Big Horn](https://www.wikidata.org/wiki/Q7866503): 1989. NavSource says it was placed in service with MSC on 21 May 1992 and is still in service. The US Navy statement is replaced with an MSC statement from that date, with no end. Fix in `next_sourced_quickstatements.txt`.
+- [USNS Bob Hope](https://www.wikidata.org/wiki/Q7866506): 1995. NavSource gives delivery on 18 November 1998 and struck from the Naval Register on 19 December 2022. The US Navy statement is replaced with an MSC statement for that period. Fix in `next_sourced_quickstatements.txt`.
+- [USNS Charlton](https://www.wikidata.org/wiki/Q7866520): 1999. NavSource gives delivery on 23 May 2000 and says it is still in service. The US Navy statement is replaced with an MSC statement from that date, with no end. Fix in `next_sourced_quickstatements.txt`.
+- [USNS Comet](https://www.wikidata.org/wiki/Q7866529): 1957. NavSource gives placement in service under MSC on 24 January 1958, and removal to the NDRF on 28 July 2006. The US Navy statement is replaced with an MSC statement for that period. Fix in `next_sourced_quickstatements.txt`.
+- [USNS Invincible](https://www.wikidata.org/wiki/Q7866580): 1986. NavSource gives service with MSC from 30 January 1987. It was reclassified as a range instrumentation ship in 2000, with custody still held by MSC, so no end is given. The US Navy statement is replaced with an MSC statement from 1987, with no end. Fix in `next_sourced_quickstatements.txt`.
+- [USNS John Ericsson](https://www.wikidata.org/wiki/Q7866581): 1989. NavSource gives service with MSC from 18 March 1991 and says it is still in service. The US Navy statement is replaced with an MSC statement from that date, with no end. Fix in `next_sourced_quickstatements.txt`.
+- [USNS Lawrence H. Gianella](https://www.wikidata.org/wiki/Q7866593): 1985. NavSource gives service with MSC from 19 April 1986 and placed out of service on 23 May 2019. The US Navy statement is replaced with an MSC statement for that period. Fix in `next_sourced_quickstatements.txt`.
+- [USNS Maury](https://www.wikidata.org/wiki/Q7866611): 2011. NavSource gives service with MSC from 31 March 1989, placed out of service in September 1994 and struck on 1 October 1994. The US Navy statement is replaced with an MSC statement ending September 1994. Fix in `next_sourced_quickstatements.txt`.
+- [USNS Millinocket](https://www.wikidata.org/wiki/Q7866617): 2012. NavSource gives delivery on 25 March 2014 and struck and laid up on 2 May 2025. The US Navy statement is replaced with an MSC statement for that period. Fix in `next_sourced_quickstatements.txt`.
+- [USNS Narragansett](https://www.wikidata.org/wiki/Q1115924): 1977. NavSource gives delivery and assignment to MSC on 9 November 1979, and placed out of service on 18 October 1999. The US Navy statement is replaced with an MSC statement for that period. Fix in `next_sourced_quickstatements.txt`.
+- [USNS Red Cloud](https://www.wikidata.org/wiki/Q7866693): 1998. NavSource gives service with MSC from 18 January 2000 and says it is still in service. The US Navy statement is replaced with an MSC statement from that date, with no end. Fix in `next_sourced_quickstatements.txt`.
+- [USNS Watson](https://www.wikidata.org/wiki/Q7866763): 1996. NavSource gives delivery on 23 June 1998 and service with MSC, and says it is still in service. The US Navy statement is replaced with an MSC statement from 23 June 1998, with no end. Fix in `next_sourced_quickstatements.txt`.
+- [USNS Zeus](https://www.wikidata.org/wiki/Q7866774): 1981. NavSource gives delivery on 19 March 1984 and assignment to MSC, and says it is still in service. The US Navy statement is replaced with an MSC statement from that date, with no end. Fix in `next_sourced_quickstatements.txt`.
+- [USNS Fall River](https://www.wikidata.org/wiki/Q11707282): 2013. NavSource gives delivery and service from 16 September 2014, and says it is still in service. The US Navy statement is replaced with an MSC statement from that date, with no end. Fix in `next_sourced_quickstatements.txt`.
+- [USNS Spearhead](https://www.wikidata.org/wiki/Q7866735): 2010. NavSource gives delivery and service from 5 December 2012, and says it is still in service. The US Navy statement is replaced with an MSC statement from that date, with no end. Fix in `next_sourced_quickstatements.txt`.
+- [USNS James M. Gilliss](https://www.wikidata.org/wiki/Q5653894): 1961. NavSource gives service with MSC from 5 November 1962 and laid up in the NDRF on 18 March 1980. The US Navy statement is replaced with an MSC statement for that period. The later Mexican service is already recorded on Wikidata. Fix in `next_sourced_quickstatements.txt`.
 - [NOAAS Nancy Foster](https://www.wikidata.org/wiki/Q6954827): 1990. US Navy statement ends at the 2001 transfer, and a NOAA statement starts the same year. Fix in `next_nancy_foster_quickstatements.txt`.
