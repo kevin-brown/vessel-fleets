@@ -5,7 +5,7 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
 - Known (mapped to one uboat.net class): 62
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 553
+- Unknown: 551
 - uboat.net classes in the sourced CSV: 155
 - uboat.net classes with a known Wikidata counterpart: 66
 
@@ -86,8 +86,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 
 | Wikidata class | Item | Items in upload |
 |---|---|---|
-| Acorn-class brig-sloop | [Q130389442](https://www.wikidata.org/wiki/Q130389442) | 14 |
-| Type 22 frigate | [Q922727](https://www.wikidata.org/wiki/Q922727) | 14 |
 | LST(3)-class tank landing ship | [Q21735938](https://www.wikidata.org/wiki/Q21735938) | 14 |
 | Seagull-class brig-sloop | [Q7440456](https://www.wikidata.org/wiki/Q7440456) | 13 |
 | Oberon-class submarine | [Q1124859](https://www.wikidata.org/wiki/Q1124859) | 13 |
@@ -867,6 +865,8 @@ The user has ruled these out because they predate the uboat.net WWII coverage.
 | Atholl-class corvette ([Q4815648](https://www.wikidata.org/wiki/Q4815648)) | 14 | Ruled out by the user as too early. Note: some item names match CSV ships in other classes (Tweed in River; Crocodile and Alligator in Alligator; Success in S destroyer; Rattlesnake in Algerine). None of the items is linked. The overlap was not resolved before ruling out. |
 | 1741 Establishment Group ([Q131377131](https://www.wikidata.org/wiki/Q131377131)) | 14 | Ruled out by the user as too early. Note: the group dates from the 1740s. Some item names match CSV ships in other classes (Alderney in A; Wager in W; Bridgewater; Glasgow in Southampton; Triton in T). None of the items is linked. The overlap was not resolved before ruling out. |
 | Alert-class brig-sloop ([Q130388364](https://www.wikidata.org/wiki/Q130388364)) | 14 | Ruled out by the user as too early. Note: some item names match CSV ships in other classes (Swift in S destroyer, now linked to Q2464628; Crane and Cygnet in Modified Black Swan; Heroine; Hound in Algerine). None of these items is linked. The overlap was not resolved before ruling out. |
+| Acorn-class brig-sloop ([Q130389442](https://www.wikidata.org/wiki/Q130389442)) | 14 | Ruled out by the user as too early. Note: some item names match CSV ships in other classes (Fantome, Mariner and Persian in Algerine; Bittern in Bittern; Martin in M; Albatross in Repair Ship). None of the items is linked. The overlap was not resolved before ruling out. |
+| Type 22 frigate ([Q922727](https://www.wikidata.org/wiki/Q922727)) | 14 | Ruled out by the user as too late for uboat.net. Note: the items are postwar frigates (Cumberland, Brilliant, London, Brazen, Battleaxe and others). Some names match CSV ships in other classes (London; Campbeltown in Town; Sheffield in Southampton; Brave in Algerine; Cumberland and Cornwall in Kent). One item is linked in the CSV to the uboat.net Algerine class. |
 
 ## Possible matches (name only, type differs)
 
