@@ -5,7 +5,7 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
 - Known (mapped to one uboat.net class): 56
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 610
+- Unknown: 609
 - uboat.net classes in the sourced CSV: 155
 - uboat.net classes with a known Wikidata counterpart: 55
 
@@ -86,7 +86,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | Admiralty M-class destroyer | [Q359276](https://www.wikidata.org/wiki/Q359276) | 82 |
 | S-class destroyer | [Q3792326](https://www.wikidata.org/wiki/Q3792326) | 59 |
 | 1706 Establishment | [Q4474805](https://www.wikidata.org/wiki/Q4474805) | 56 |
-| R-class destroyer | [Q3793036](https://www.wikidata.org/wiki/Q3793036) | 53 |
 | Archer-class gun-brig (1804 batch) | [Q118640101](https://www.wikidata.org/wiki/Q118640101) | 46 |
 | Leda-class fifth-rate frigate | [Q6512523](https://www.wikidata.org/wiki/Q6512523) | 44 |
 | 1745 Establishment Group | [Q4552789](https://www.wikidata.org/wiki/Q4552789) | 42 |
@@ -873,6 +872,7 @@ The user has ruled these out because they predate the uboat.net WWII coverage.
 | E-class submarine ([Q2590674](https://www.wikidata.org/wiki/Q2590674)) | 50 | Predates uboat.net's WWII coverage (WWI E-class boats such as E1 to E19), so not on uboat.net. |
 | C-class submarine ([Q2657561](https://www.wikidata.org/wiki/Q2657561)) | 37 | Predates uboat.net's WWII coverage (WWI C-class boats such as C21 to C28), so not on uboat.net. |
 | Cricket-class destroyer ([Q15424605](https://www.wikidata.org/wiki/Q15424605)) | 35 | Predates uboat.net's WWII coverage (WWI-era torpedo boats such as TB 2 to TB 23), so not on uboat.net. |
+| R-class destroyer ([Q3793036](https://www.wikidata.org/wiki/Q3793036)) | 53 | Too early for uboat.net, so not on uboat.net. Exception: HMS Skate (Q5634349) is in this class and is linked to uboat.net 4233 (Admiralty R class) by name and pennant H 39, see the CSV. |
 
 ## Possible matches (name only, type differs)
 
