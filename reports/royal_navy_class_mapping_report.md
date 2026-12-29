@@ -5,7 +5,7 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
 - Known (mapped to one uboat.net class): 64
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 528
+- Unknown: 527
 - uboat.net classes in the sourced CSV: 155
 - uboat.net classes with a known Wikidata counterpart: 69
 
@@ -88,7 +88,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 
 | Wikidata class | Item | Items in upload |
 |---|---|---|
-| Yarrow M-class destroyer | [Q1330564](https://www.wikidata.org/wiki/Q1330564) | 10 |
 | Azalea-class sloop-of-war | [Q4832128](https://www.wikidata.org/wiki/Q4832128) | 10 |
 | Scamander-class fifth-rate frigate | [Q7429856](https://www.wikidata.org/wiki/Q7429856) | 10 |
 | Pearl-class corvette | [Q2065867](https://www.wikidata.org/wiki/Q2065867) | 10 |
@@ -866,6 +865,7 @@ The user has ruled these out because they predate the uboat.net WWII coverage.
 | M15-class monitor ([Q6713558](https://www.wikidata.org/wiki/Q6713558)) | 11 | Ruled out for uboat.net, as the user directed when there is no overlap. Checked against uboat.net Erebus class (232, Erebus and Terror): no item name matches either ship, and no item name matches a CSV ship. None of the items is linked. |
 | Crocus-class brig-sloop ([Q5187435](https://www.wikidata.org/wiki/Q5187435)) | 10 | Ruled out by the user as too early. Note: the class dates from the early 19th century. Two item names match CSV ships in other classes (Zephyr in Z; Crocus in Flower). None of the items is linked. The overlap was not resolved before ruling out. |
 | Archer-class gun-brig (1801 batch) ([Q118640110](https://www.wikidata.org/wiki/Q118640110)) | 10 | Ruled out by the user. Note: the class dates from the 1800s. Three item names match CSV ships in other classes (Aggressor in A; Mariner in Algerine; Bold in Favourite). None of the items is linked. The overlap was not resolved before ruling out. |
+| Yarrow M-class destroyer ([Q1330564](https://www.wikidata.org/wiki/Q1330564)) | 10 | Ruled out by the user as too early for uboat.net. Note: four items are already linked in the CSV to uboat.net Algerine class (three) and a tug entry (one), and some item names match CSV ships in other classes (Musketeer in M; Relentless in R destroyer; Mounsey in Captain). The overlap was not resolved before ruling out. |
 
 ## Possible matches (name only, type differs)
 
