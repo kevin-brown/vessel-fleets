@@ -13,7 +13,6 @@ Rows are grouped in three parts:
 | Wikidata item | Wikidata name | Wikidata class | uboat.net ship | uboat.net name | uboat.net class | uboat.net type | uboat.net pennant | Note |
 |---|---|---|---|---|---|---|---|---|
 | [Q130583244](https://www.wikidata.org/wiki/Q130583244) | HMS Parret | River-class frigate | [131](https://uboat.net/allies/warships/ship/131.html) | Parrett | River | Frigate | K 304 | Probable spelling variant: Parret / Parrett |
-| [Q130583247](https://www.wikidata.org/wiki/Q130583247) | HMS Ribble | River-class frigate | [7883](https://uboat.net/allies/warships/ship/7883.html) | Ribble (i) | River | Frigate | K 251 | Ribble (i): no longer a candidate for Q130583247, since that item is now confirmed as Ribble (ii). No other Wikidata item found yet. |
 
 ## 2. Name-and-class matches not yet confirmed (107)
 
