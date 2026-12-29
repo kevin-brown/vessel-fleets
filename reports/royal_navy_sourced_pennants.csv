@@ -4413,3 +4413,119 @@ Penelope,Arethusa,Lost only (from index),97,https://uboat.net/allies/warships/sh
 Neptune,Leander,Lost only (from index),20,https://uboat.net/allies/warships/ship/4004.html,19 Dec 1941,,https://uboat.net/allies/warships/class/67.html,no,,,name_collision (ambiguous: 7 Wikidata items share this name)
 Edinburgh,Belfast,Lost only (from index),16,https://uboat.net/allies/warships/ship/1237.html,2 May 1942,,https://uboat.net/allies/warships/class/71.html,no,,,name_collision (ambiguous: 4 Wikidata items share this name)
 Spartan,Bellona,Lost only (from index),95,https://uboat.net/allies/warships/ship/4025.html,29 Jan 1944,,https://uboat.net/allies/warships/class/74.html,no,,,name_collision (ambiguous: 6 Wikidata items share this name)
+Attacker,Attacker,,D 02,https://uboat.net/allies/warships/ship/3264.html,,,https://uboat.net/allies/warships/class/409.html,no,Q74858,D02,agrees
+Battler,Attacker,,D 18,https://uboat.net/allies/warships/ship/3265.html,,,https://uboat.net/allies/warships/class/409.html,no,Q4346607,D18,agrees
+Chaser,Attacker,,D 32,https://uboat.net/allies/warships/ship/3269.html,,,https://uboat.net/allies/warships/class/409.html,no,Q286454,D32,agrees
+Fencer,Attacker,,D 64,https://uboat.net/allies/warships/ship/3268.html,,,https://uboat.net/allies/warships/class/409.html,no,Q74860,AVG-14; D64,conflict
+Hunter (ii),Attacker,,D 80,https://uboat.net/allies/warships/ship/3267.html,,,https://uboat.net/allies/warships/class/409.html,no,,,name_collision (ambiguous: 5 Wikidata items share this name)
+Pursuer,Attacker,,D 73,https://uboat.net/allies/warships/ship/3271.html,,,https://uboat.net/allies/warships/class/409.html,no,Q4346505,D73; CVE-17,conflict
+Ravager,Attacker,,D 70,https://uboat.net/allies/warships/ship/3261.html,,,https://uboat.net/allies/warships/class/409.html,no,Q5634003,D70,agrees
+Searcher,Attacker,,D 40,https://uboat.net/allies/warships/ship/3263.html,,,https://uboat.net/allies/warships/class/409.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
+Stalker,Attacker,,D 91,https://uboat.net/allies/warships/ship/3266.html,,,https://uboat.net/allies/warships/class/409.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
+Striker,Attacker,,D 12,https://uboat.net/allies/warships/ship/3270.html,,,https://uboat.net/allies/warships/class/409.html,no,Q5634495,D12,agrees
+Tracker,Attacker,,D 24,https://uboat.net/allies/warships/ship/3262.html,,,https://uboat.net/allies/warships/class/409.html,no,Q5634672,D24,agrees
+Ameer,Ameer,,D 01,https://uboat.net/allies/warships/ship/3275.html,,,https://uboat.net/allies/warships/class/114.html,no,Q4346542,D01,agrees
+Arbiter,Ameer,,D 31,https://uboat.net/allies/warships/ship/3291.html,,,https://uboat.net/allies/warships/class/114.html,no,Q4346548,D31,agrees
+Atheling,Ameer,,D 51,https://uboat.net/allies/warships/ship/3273.html,,,https://uboat.net/allies/warships/class/114.html,no,Q5631448,AVG-33; D51,conflict
+Begum,Ameer,,D 38,https://uboat.net/allies/warships/ship/3276.html,,,https://uboat.net/allies/warships/class/114.html,no,Q5631533,D38; ACV-36; AVG-36; CVE-36,conflict
+Emperor,Ameer,,D 98,https://uboat.net/allies/warships/ship/3274.html,,,https://uboat.net/allies/warships/class/114.html,no,Q4346558,D98; ACV-34; AVG-34; CVE-34,conflict
+Empress,Ameer,,D 42,https://uboat.net/allies/warships/ship/3278.html,,,https://uboat.net/allies/warships/class/114.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
+Khedive,Ameer,,D 62,https://uboat.net/allies/warships/ship/3279.html,,,https://uboat.net/allies/warships/class/114.html,no,Q5632991,D62,agrees
+Nabob,Ameer,,D 77,https://uboat.net/allies/warships/ship/3281.html,,,https://uboat.net/allies/warships/class/114.html,no,Q5226460,D77,agrees
+Patroller,Ameer,,D 07,https://uboat.net/allies/warships/ship/3284.html,,,https://uboat.net/allies/warships/class/114.html,no,Q5232215,D07,agrees
+Premier,Ameer,,D 23,https://uboat.net/allies/warships/ship/3282.html,,,https://uboat.net/allies/warships/class/114.html,no,Q5229900,D23,agrees
+Puncher,Ameer,,D 79,https://uboat.net/allies/warships/ship/3293.html,,,https://uboat.net/allies/warships/class/114.html,no,Q5633926,D79,agrees
+Queen,Ameer,,D 19,https://uboat.net/allies/warships/ship/3289.html,,,https://uboat.net/allies/warships/class/114.html,no,,,name_collision (ambiguous: 4 Wikidata items share this name)
+Rajah,Ameer,,D 10,https://uboat.net/allies/warships/ship/3285.html,,,https://uboat.net/allies/warships/class/114.html,no,Q5234785,D10,agrees
+Ranee,Ameer,,D 03,https://uboat.net/allies/warships/ship/3286.html,,,https://uboat.net/allies/warships/class/114.html,no,Q5633990,D03,agrees
+Reaper,Ameer,,D 82,https://uboat.net/allies/warships/ship/3294.html,,,https://uboat.net/allies/warships/class/114.html,no,Q2571365,D82; CVE-54,conflict
+Ruler,Ameer,,D 72,https://uboat.net/allies/warships/ship/3290.html,,,https://uboat.net/allies/warships/class/114.html,no,Q5634146,D72,agrees
+Shah,Ameer,,D 21,https://uboat.net/allies/warships/ship/3283.html,,,https://uboat.net/allies/warships/class/114.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
+Slinger,Ameer,,D 26,https://uboat.net/allies/warships/ship/3272.html,,,https://uboat.net/allies/warships/class/114.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
+Smiter,Ameer,,D 55,https://uboat.net/allies/warships/ship/3292.html,,,https://uboat.net/allies/warships/class/114.html,no,Q5634365,D55,agrees
+Speaker,Ameer,,D 90,https://uboat.net/allies/warships/ship/3280.html,,,https://uboat.net/allies/warships/class/114.html,no,Q5225024,D90,agrees
+Thane,Ameer,,D 83,https://uboat.net/allies/warships/ship/3288.html,,,https://uboat.net/allies/warships/class/114.html,no,Q5634618,D48,conflict
+Trouncer,Ameer,,D 85,https://uboat.net/allies/warships/ship/3287.html,,,https://uboat.net/allies/warships/class/114.html,no,Q5634700,D85,agrees
+Trumpeter,Ameer,,D 09,https://uboat.net/allies/warships/ship/3277.html,,,https://uboat.net/allies/warships/class/114.html,no,Q5634706,D09,agrees
+Acavus,Merchantile Conversion,,,https://uboat.net/allies/warships/ship/3310.html,,,https://uboat.net/allies/warships/class/185.html,no,,,not_on_wikidata
+Adula,Merchantile Conversion,,,https://uboat.net/allies/warships/ship/3311.html,,,https://uboat.net/allies/warships/class/185.html,no,,,not_on_wikidata
+Alexia,Merchantile Conversion,,,https://uboat.net/allies/warships/ship/3312.html,,,https://uboat.net/allies/warships/class/185.html,no,,,not_on_wikidata
+Amastra,Merchantile Conversion,,,https://uboat.net/allies/warships/ship/3313.html,,,https://uboat.net/allies/warships/class/185.html,no,,,not_on_wikidata
+Ancylus,Merchantile Conversion,,,https://uboat.net/allies/warships/ship/3314.html,,,https://uboat.net/allies/warships/class/185.html,no,,,not_on_wikidata
+Empire Macandrew,Merchantile Conversion,,,https://uboat.net/allies/warships/ship/3302.html,,,https://uboat.net/allies/warships/class/185.html,no,,,not_on_wikidata
+Empire Maccabe,Merchantile Conversion,,,https://uboat.net/allies/warships/ship/3309.html,,,https://uboat.net/allies/warships/class/185.html,no,,,not_on_wikidata
+Empire Maccallum,Merchantile Conversion,,MN,https://uboat.net/allies/warships/ship/3305.html,,,https://uboat.net/allies/warships/class/185.html,no,,,not_on_wikidata
+Empire Macdermott,Merchantile Conversion,,,https://uboat.net/allies/warships/ship/3303.html,,,https://uboat.net/allies/warships/class/185.html,no,,,not_on_wikidata
+Empire Mackay,Merchantile Conversion,,,https://uboat.net/allies/warships/ship/3306.html,,,https://uboat.net/allies/warships/class/185.html,no,,,not_on_wikidata
+Empire Macmahon,Merchantile Conversion,,,https://uboat.net/allies/warships/ship/3308.html,,,https://uboat.net/allies/warships/class/185.html,no,,,not_on_wikidata
+Empire MacRae,Merchantile Conversion,,MU,https://uboat.net/allies/warships/ship/3304.html,,,https://uboat.net/allies/warships/class/185.html,no,,,not_on_wikidata
+Miralda,Merchantile Conversion,,,https://uboat.net/allies/warships/ship/3317.html,,,https://uboat.net/allies/warships/class/185.html,no,,,not_on_wikidata
+Rapana,Merchantile Conversion,,,https://uboat.net/allies/warships/ship/3318.html,,,https://uboat.net/allies/warships/class/185.html,no,,,not_on_wikidata
+Empire Macalpine,Merchantile Conversion,,,https://uboat.net/allies/warships/ship/3300.html,,,https://uboat.net/allies/warships/class/185.html,no,,,not_on_wikidata
+Empire Maccoll,Merchantile Conversion,,,https://uboat.net/allies/warships/ship/3307.html,,,https://uboat.net/allies/warships/class/185.html,no,,,not_on_wikidata
+Empire MacKendrick,Merchantile Conversion,,,https://uboat.net/allies/warships/ship/3301.html,,,https://uboat.net/allies/warships/class/185.html,no,,,not_on_wikidata
+Aarla,No specific class (Armed Yacht),,FY 001,https://uboat.net/allies/warships/ship/13665.html,,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+Adventuress,No specific class (Armed Yacht),,,https://uboat.net/allies/warships/ship/13698.html,,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+Alice,No specific class (Armed Yacht),,FY 003,https://uboat.net/allies/warships/ship/13656.html,,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+Alisdair,No specific class (Armed Yacht),,4.384,https://uboat.net/allies/warships/ship/13701.html,,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+Altair,No specific class (Armed Yacht),,FY 029,https://uboat.net/allies/warships/ship/13666.html,,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+Anna Marie,No specific class (Armed Yacht),,FY 004,https://uboat.net/allies/warships/ship/13667.html,6 Apr 1941,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+Bluebird,No specific class (Armed Yacht),,4.130,https://uboat.net/allies/warships/ship/13648.html,,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+Breda,No specific class (Armed Yacht),,4.84,https://uboat.net/allies/warships/ship/13647.html,18 Feb 1944,,https://uboat.net/allies/warships/class/692.html,no,,,name_collision (ambiguous: 4 Wikidata items share this name)
+Calanthe,No specific class (Armed Yacht),,,https://uboat.net/allies/warships/ship/13652.html,24 Apr 1941,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+Campeador V,No specific class (Armed Yacht),,FY 002,https://uboat.net/allies/warships/ship/13668.html,22 Jun 1940,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+Carina,No specific class (Armed Yacht),,,https://uboat.net/allies/warships/ship/22444.html,,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+Charles McIver,No specific class (Armed Yacht),,4.37,https://uboat.net/allies/warships/ship/13669.html,,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+Coila,No specific class (Armed Yacht),,FY 005,https://uboat.net/allies/warships/ship/13660.html,,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+Conqueror,No specific class (Armed Yacht),,FY 006 / F 33,https://uboat.net/allies/warships/ship/13670.html,,,https://uboat.net/allies/warships/class/692.html,no,,,name_collision (ambiguous: 7 Wikidata items share this name)
+Cutty Sark,No specific class (Armed Yacht),,FY 007,https://uboat.net/allies/warships/ship/13671.html,,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+Cynara,No specific class (Armed Yacht),,FY 008,https://uboat.net/allies/warships/ship/13658.html,,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+Essex Maid,No specific class (Armed Yacht),,,https://uboat.net/allies/warships/ship/13672.html,,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+Evadne,No specific class (Armed Yacht),,FY 009,https://uboat.net/allies/warships/ship/13673.html,,,https://uboat.net/allies/warships/class/692.html,no,Q16223735,,new_pennant_unverified_item (no class check: class not on Wikidata)
+Glen Strathallan,No specific class (Armed Yacht),,FY 010,https://uboat.net/allies/warships/ship/13674.html,,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+Hiniesta,No specific class (Armed Yacht),,FY 011,https://uboat.net/allies/warships/ship/13675.html,,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+Iolare,No specific class (Armed Yacht),,FY 012,https://uboat.net/allies/warships/ship/13676.html,,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+Jester,No specific class (Armed Yacht),,,https://uboat.net/allies/warships/ship/13702.html,,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+Kihna,No specific class (Armed Yacht),,4.242,https://uboat.net/allies/warships/ship/22443.html,,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+Lady Blanche,No specific class (Armed Yacht),,FY 014,https://uboat.net/allies/warships/ship/13677.html,,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+Lady Sharazad,No specific class (Armed Yacht),,FY 015,https://uboat.net/allies/warships/ship/13678.html,,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+Lady Vagrant,No specific class (Armed Yacht),,FY 016,https://uboat.net/allies/warships/ship/13653.html,,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+Lorna,No specific class (Armed Yacht),,4.65,https://uboat.net/allies/warships/ship/13679.html,,,https://uboat.net/allies/warships/class/692.html,no,Q28126856,,new_pennant_unverified_item (no class check: class not on Wikidata)
+Maid Marion,No specific class (Armed Yacht),,FY 017,https://uboat.net/allies/warships/ship/13680.html,,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+Malahne,No specific class (Armed Yacht),,4.67,https://uboat.net/allies/warships/ship/13659.html,,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+Martinetta,No specific class (Armed Yacht),,,https://uboat.net/allies/warships/ship/22427.html,,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+Medusa,No specific class (Armed Yacht),,FY 018,https://uboat.net/allies/warships/ship/13681.html,17 Mar 1941,,https://uboat.net/allies/warships/class/692.html,no,,,name_collision (ambiguous: 3 Wikidata items share this name)
+Migrante,No specific class (Armed Yacht),,FY 019,https://uboat.net/allies/warships/ship/13682.html,,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+Narcissus,No specific class (Armed Yacht),,,https://uboat.net/allies/warships/ship/13683.html,1 Jun 1940,,https://uboat.net/allies/warships/class/692.html,no,,,name_collision (ambiguous: 5 Wikidata items share this name)
+Ombra,No specific class (Armed Yacht),,4.66,https://uboat.net/allies/warships/ship/13703.html,,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+Oracle,No specific class (Armed Yacht),,FY 020,https://uboat.net/allies/warships/ship/13661.html,29 Jan 1944,,https://uboat.net/allies/warships/class/692.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
+Philante,No specific class (Armed Yacht),,4.12,https://uboat.net/allies/warships/ship/13699.html,,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+Princess,No specific class (Armed Yacht),,FY 021,https://uboat.net/allies/warships/ship/13684.html,11 Jan 1940,,https://uboat.net/allies/warships/class/692.html,no,,,name_collision (ambiguous: 3 Wikidata items share this name)
+Radiant,No specific class (Armed Yacht),,FY 022,https://uboat.net/allies/warships/ship/13685.html,,,https://uboat.net/allies/warships/class/692.html,no,Q16304814,,new_pennant_unverified_item (no class check: class not on Wikidata)
+Rhodora,No specific class (Armed Yacht),,FY 023,https://uboat.net/allies/warships/ship/13686.html,7 Sep 1940,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+Rion,No specific class (Armed Yacht),,FY 024,https://uboat.net/allies/warships/ship/13687.html,,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+Rosabelle,No specific class (Armed Yacht),,,https://uboat.net/allies/warships/ship/13662.html,11 Dec 1941,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+Sargasso,No specific class (Armed Yacht),,FY 053,https://uboat.net/allies/warships/ship/13706.html,6 Jun 1943,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+Sayonara,No specific class (Armed Yacht),,4.72,https://uboat.net/allies/warships/ship/13690.html,,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+Sea Belle II,No specific class (Armed Yacht),,F 60,https://uboat.net/allies/warships/ship/13691.html,,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+Shemara,No specific class (Armed Yacht),,FY 026,https://uboat.net/allies/warships/ship/13692.html,,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+Shiona,No specific class (Armed Yacht),,,https://uboat.net/allies/warships/ship/13693.html,,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+Sona,No specific class (Armed Yacht),,FY 027,https://uboat.net/allies/warships/ship/13663.html,4 Jan 1942,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+Spitfire III,No specific class (Armed Yacht),,4.79,https://uboat.net/allies/warships/ship/13707.html,,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+St. Adrian,No specific class (Armed Yacht),,4.63,https://uboat.net/allies/warships/ship/13688.html,,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+St. Dominica,No specific class (Armed Yacht),,4.59,https://uboat.net/allies/warships/ship/13704.html,,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+St. Katherine,No specific class (Armed Yacht),,4.56,https://uboat.net/allies/warships/ship/13705.html,,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+St. Modwen,No specific class (Armed Yacht),,FY 025,https://uboat.net/allies/warships/ship/13689.html,,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+Taransay,No specific class (Armed Yacht),,FY 057,https://uboat.net/allies/warships/ship/13708.html,,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+Tiercel,No specific class (Armed Yacht),,4.83,https://uboat.net/allies/warships/ship/13694.html,,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+Titan,No specific class (Armed Yacht),,4.381,https://uboat.net/allies/warships/ship/13695.html,,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+Tuscarora,No specific class (Armed Yacht),,FY 044,https://uboat.net/allies/warships/ship/22442.html,,,https://uboat.net/allies/warships/class/692.html,no,Q106959155,,new_pennant_unverified_item (no class check: class not on Wikidata)
+Valena,No specific class (Armed Yacht),,FY 028,https://uboat.net/allies/warships/ship/13654.html,,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+Virginia,No specific class (Armed Yacht),,FY 031,https://uboat.net/allies/warships/ship/13696.html,,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+Viva II,No specific class (Armed Yacht),,FY 030,https://uboat.net/allies/warships/ship/13697.html,8 May 1941,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+White Bear,No specific class (Armed Yacht),,4.02,https://uboat.net/allies/warships/ship/13651.html,,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+Wilna,No specific class (Armed Yacht),,FY 323,https://uboat.net/allies/warships/ship/13655.html,24 Mar 1941,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+Zaza,No specific class (Armed Yacht),,FY 033,https://uboat.net/allies/warships/ship/13664.html,,,https://uboat.net/allies/warships/class/692.html,no,,,not_on_wikidata
+Audacity,Audacity,Lost only (from index),D 10,https://uboat.net/allies/warships/ship/3246.html,21 Dec 1941,,https://uboat.net/allies/warships/class/161.html,no,Q1564348,D10,agrees
+Avenger,Avenger / Charger,Lost only (from index),D 14,https://uboat.net/allies/warships/ship/3247.html,15 Nov 1942,,https://uboat.net/allies/warships/class/112.html,no,,,name_collision (ambiguous: 6 Wikidata items share this name)
+Dasher,Avenger / Charger,Lost only (from index),D 37,https://uboat.net/allies/warships/ship/3260.html,27 Mar 1943,,https://uboat.net/allies/warships/class/112.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
