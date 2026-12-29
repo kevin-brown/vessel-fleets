@@ -60,7 +60,7 @@ No uboat.net name match,Q688965,HMS M2,,,,,,,,0,,
 No uboat.net name match,Q821233,LR5,,,,,,,,0,,
 "Name only, no class label",Q898189,HMS Spearfish,,3427,Spearfish,S,Submarine,N 69,1 Aug 1940,1,1,Q898189
 Name and class match,Q948968,HMS Sanguine,British S-class submarine (1931); S-class submarine,3479,Sanguine,S,Submarine,P 266,,1,1,Q948968
-Name and class match,Q1030246,HMS Sealion,S-class submarine,3422,Sealion,S,Submarine,N 72,,1,2,
+Confirmed by user (spot check),Q1030246,HMS Sealion,S-class submarine,3422,Sealion,S,Submarine,N 72,,1,1,Q1030246
 No uboat.net name match,Q1115442,HMS E18,,,,,,,,0,,
 No uboat.net name match,Q1129281,HNLMS Zwaardvisch,T-class submarine; Zwaardvisch-class submarine,,,,,,,0,,
 No uboat.net name match,Q1139953,INS Dakar,British T-class submarine; T-class submarine,,,,,,,0,,
@@ -308,7 +308,7 @@ No uboat.net name match,Q11861049,HMS Thomas Thresher,Mersey-class naval trawler
 No uboat.net name match,Q11861063,HMS William Honnor,Mersey-class naval trawler; Mersey-class trawler,,,,,,,0,,
 No uboat.net name match,Q27958214,HMS Castle Harbour,,,,,,,,0,,
 Name and class match,Q85765365,HMS Vox,V-class submarine,3599,Vox,V,Submarine,P 73,,1,1,Q85765365
-"Name only, no class label",Q103773432,HMS Sealion,,3422,Sealion,S,Submarine,N 72,,1,2,
+"Name only, no class label",Q103773432,HMS Sealion,,3422,Sealion,S,Submarine,N 72,,1,1,Q1030246
 No uboat.net name match,Q1565191,HMS Pictou,,,,,,,,0,,
 No uboat.net name match,Q1565193,HMS Pictou,,,,,,,,0,,
 No uboat.net name match,Q4040115,HMS Halifax,,,,,,,,0,,

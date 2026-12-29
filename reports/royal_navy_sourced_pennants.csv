@@ -207,7 +207,7 @@ Supreme,S,Fourth Group,P 252,https://uboat.net/allies/warships/ship/3466.html,,,
 Surface,S,Fourth Group,,https://uboat.net/allies/warships/ship/3482.html,,,https://uboat.net/allies/warships/class/52.html,yes,,,no_pennant_on_uboat
 Surge,S,Fourth Group,,https://uboat.net/allies/warships/ship/3483.html,,,https://uboat.net/allies/warships/class/52.html,yes,,,no_pennant_on_uboat
 Salmon,S,Second Group,N 65,https://uboat.net/allies/warships/ship/3424.html,16 Jul 1940,,https://uboat.net/allies/warships/class/52.html,no,,,name_collision (not a submarine: R-class destroyer)
-Sealion,S,Second Group,N 72,https://uboat.net/allies/warships/ship/3422.html,,,https://uboat.net/allies/warships/class/52.html,no,,,name_collision (modern submarine class: Porpoise-class attack submarine)
+Sealion,S,Second Group,N 72,https://uboat.net/allies/warships/ship/3422.html,,Wikidata item Q1030246 confirmed by user (S-class submarine),https://uboat.net/allies/warships/class/52.html,no,Q1030246,,new_pennant
 Seawolf,S,Second Group,N 47,https://uboat.net/allies/warships/ship/3426.html,,,https://uboat.net/allies/warships/class/52.html,no,,,name_collision (not a submarine: S-class destroyer)
 Shark (i),S,Second Group,N 54,https://uboat.net/allies/warships/ship/3423.html,6 Jul 1940,,https://uboat.net/allies/warships/class/52.html,no,,,name_collision (not a submarine: S-class destroyer)
 Snapper,S,Second Group,N 39,https://uboat.net/allies/warships/ship/3425.html,12 Feb 1941,,https://uboat.net/allies/warships/class/52.html,no,,,name_collision (not a submarine: Bold-class gun-brig)

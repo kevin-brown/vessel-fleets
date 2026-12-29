@@ -130,8 +130,8 @@ uboat.net row: [3422](https://uboat.net/allies/warships/ship/3422.html), class S
 
 | Wikidata item | Wikidata name | Wikidata class | Match | Items sharing this uboat.net row |
 |---|---|---|---|---|
-| [Q1030246](https://www.wikidata.org/wiki/Q1030246) | HMS Sealion | S-class submarine | Name and class match | 2 |
-| [Q103773432](https://www.wikidata.org/wiki/Q103773432) | HMS Sealion | (no class label) | Name only, no class label | 2 |
+| [Q1030246](https://www.wikidata.org/wiki/Q1030246) | HMS Sealion | S-class submarine | Confirmed by user (spot check) | 1 |
+| [Q103773432](https://www.wikidata.org/wiki/Q103773432) | HMS Sealion | (no class label) | Name only, no class label | 1 |
 
 ## 12. HMS Sunfish (2 items)
 
