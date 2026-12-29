@@ -141,7 +141,7 @@ From Wikidata on 28 December 2026, after batch 93508. The data file on main matc
 
 ### Historical ships
 
-The remaining Royal Navy statements are ended by the sourced lines now in `next_quickstatements.txt` (1,287 ships) and three more files. No ship is ended twice.
+The remaining Royal Navy statements are ended by the sourced lines now in `next_quickstatements.txt` (100 lines: replaces the Royal Navy operator statements on 50 ships with a sourced one each, citing the Royal Navy or MoD page the Wikipedia article uses) and three more files. No ship is ended twice.
 
 | File | Lines | End date | Reference |
 |---|---|---|---|
