@@ -5,7 +5,7 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
 - Known (mapped to one uboat.net class): 72
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 473
+- Unknown: 472
 - uboat.net classes in the sourced CSV: 155
 - uboat.net classes with a known Wikidata counterpart: 77
 
@@ -96,7 +96,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 
 | Wikidata class | Item | Items in upload |
 |---|---|---|
-| Admiralty type flotilla leader | [Q72268](https://www.wikidata.org/wiki/Q72268) | 7 |
 | Mersey-class naval trawler | [Q16039155](https://www.wikidata.org/wiki/Q16039155) | 7 |
 | Eclipse-class screw sloop | [Q5332973](https://www.wikidata.org/wiki/Q5332973) | 7 |
 | Satellite-class screw sloop | [Q7425997](https://www.wikidata.org/wiki/Q7425997) | 7 |
@@ -866,6 +865,7 @@ The user has ruled these out because they predate the uboat.net WWII coverage.
 | Albatross-class brig-sloop ([Q15942197](https://www.wikidata.org/wiki/Q15942197)) | 7 | Ruled out by the user. Note: some item names match CSV ships in other classes (Albatross in repair ship; Pelican in Egret; Kite in Modified Black Swan). None of the items is linked. |
 | Fly-class brig-sloop ([Q5463075](https://www.wikidata.org/wiki/Q5463075)) | 7 | Ruled out by the user. Note: some item names match CSV ships in other classes (Fly in Algerine; Kite and Sparrow in Modified Black Swan; Wizard in W destroyer). None of the items is linked. |
 | Yarrow R-class destroyer ([Q8049570](https://www.wikidata.org/wiki/Q8049570)) | 7 | Ruled out by the user as a subclass. Note: the Wikidata data does not record a subclass relation, so the parent class was not checked. Two item names match CSV ships in other classes (Truculent in T; Strongbow in S). None of the items is linked. |
+| Admiralty type flotilla leader ([Q72268](https://www.wikidata.org/wiki/Q72268)) | 7 | Ruled out by the user as too early. Note: four items are already linked in the CSV (Campbell, Douglas, Mackay and Montrose to the Admiralty Leader class; Scott to Halcyon). Malcolm and Bruce match Admiralty Leader ship names but are not linked. The overlap was not resolved before ruling out. |
 
 ## Possible matches (name only, type differs)
 
