@@ -40,6 +40,8 @@ Total: 31 rows.
 
 ## Statements lacking a source, or in conflict
 
+Thomas (Q1185743) is one hull with three uboat.net pages: 2220 (US Navy, to 23 Sep 1940), 5886 (Royal Navy, 23 Sep 1940 to 16 Jul 1944) and 5874 (Soviet Navy, 16 Jul 1944 to 5 Apr 1949, former name HMS St Albans). Service dates for each period are in `reports/royal_navy_thomas_service_periods.txt`, and the 2220 dates in `reports/royal_navy_conflict_date_replacements.txt`.
+
 Dates that were missing but have a sourced uboat.net date are in `reports/royal_navy_conflict_missing_dates.txt`: Oberon service dates, Inglis service entry, Gabbard end and Queenborough end. The missing operator dates (Thomas, Affleck, Inglis, Abel P. Upshur and Cadiz) are in `reports/royal_navy_multi_operator_dates_candidates.txt`.
 
 Where an unsourced date conflicts with uboat.net, the replacement is written in `reports/royal_navy_conflict_date_replacements.txt`: Fort York, Thomas, Affleck, Wakeful, Queenborough, Carnarvon Bay, Mauritius, Cadiz and Abel P. Upshur. Sourced conflicts (for example Inglis, US Navy end 1947) are not replaced and need your decision.
