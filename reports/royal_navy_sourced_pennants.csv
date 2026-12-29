@@ -4421,7 +4421,7 @@ Hunter (ii),Attacker,,D 80,https://uboat.net/allies/warships/ship/3267.html,,,ht
 Pursuer,Attacker,,D 73,https://uboat.net/allies/warships/ship/3271.html,,,https://uboat.net/allies/warships/class/409.html,no,Q4346505,D73; CVE-17,agrees
 Ravager,Attacker,,D 70,https://uboat.net/allies/warships/ship/3261.html,,,https://uboat.net/allies/warships/class/409.html,no,Q5634003,D70,agrees
 Searcher,Attacker,,D 40,https://uboat.net/allies/warships/ship/3263.html,,,https://uboat.net/allies/warships/class/409.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
-Stalker,Attacker,,D 91,https://uboat.net/allies/warships/ship/3266.html,,,https://uboat.net/allies/warships/class/409.html,no,,,name_collision (ambiguous: 2 Wikidata items share this name)
+Stalker,Attacker,,D 91,https://uboat.net/allies/warships/ship/3266.html,,Wikidata item Q74751 confirmed by user (Attacker-class escort carrier),https://uboat.net/allies/warships/class/409.html,no,Q74751,,new_pennant
 Striker,Attacker,,D 12,https://uboat.net/allies/warships/ship/3270.html,,,https://uboat.net/allies/warships/class/409.html,no,Q5634495,D12,agrees
 Tracker,Attacker,,D 24,https://uboat.net/allies/warships/ship/3262.html,,,https://uboat.net/allies/warships/class/409.html,no,Q5634672,D24,agrees
 Ameer,Ameer,,D 01,https://uboat.net/allies/warships/ship/3275.html,,,https://uboat.net/allies/warships/class/114.html,no,Q4346542,D01,agrees
