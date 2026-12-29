@@ -2563,7 +2563,7 @@ Name and class match,Q18763004,HMS St. Marys,Town-class destroyer,4317,St Marys,
 No uboat.net name match,Q18763013,HMS Swift,,,,,,,,0,,
 No uboat.net name match,Q18763044,HMS Violent,V-class destroyer,,,,,,,0,,
 "Type only (weak, not a match)",Q18763045,HMS Vivien,V-class destroyer,5442,Vivien,Admiralty V & W,Destroyer,L 33,,1,1,
-"Name only, no class label",Q19840194,HMS Hoste,,5673,Hoste,Captain,Frigate,K 566,,1,1,
+"Name only, no class label",Q19840194,HMS Hoste,,5673,Hoste,Captain,Frigate,K 566,,1,1,Q11713154
 Class conflicts,Q20642575,HMS Tempest,R-class destroyer,3499,Tempest,T,Submarine,N 86,13 Feb 1942,1,0,
 "Name only, no class label",Q20916103,HMS Maori,,4425,Maori,Tribal,Destroyer,F 24,12 Feb 1942,1,1,
 No uboat.net name match,Q22662037,HMS Laverock,Laforey-class destroyer; Laforey-class destroyer (1913),,,,,,,0,,
