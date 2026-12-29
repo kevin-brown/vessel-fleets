@@ -6,3 +6,8 @@ Q7874012|P176|Q27432|S854|"https://www.navsource.net/archives/09/39/39065.htm"|S
 Q7872159|P176|Q2082380|S854|"https://www.navsource.net/archives/09/39/39064.htm"|S1476|en:"NavSource Online: Navajo (AT-64)"|S813|+2026-12-28T00:00:00Z/11
 Q7869647|P176|Q2597892|S854|"https://www.navsource.net/archives/12/172284.htm"|S1476|en:"NavSource Online: General Putnam (SP-2284)"|S813|+2026-12-28T00:00:00Z/11
 Q7872046|P176|Q4916181|S854|"https://www.navsource.net/archives/12/179747.htm"|S1476|en:"NavSource Online: Myrtle (II)"|S813|+2026-12-28T00:00:00Z/11
+Q7871357|P176|Q105638349|S854|"https://www.navsource.net/archives/11/02457.htm"|S1476|en:"NavSource Online: Loyalty (AM-457)"|S813|+2026-12-28T00:00:00Z/11
+Q7873341|P176|Q105702337|S854|"https://www.navsource.net/archives/11/03030.htm"|S1476|en:"NavSource Online: Reedbird (AMC-30)"|S813|+2026-12-28T00:00:00Z/11
+Q7873695|P176|Q131806524|S854|"https://www.navsource.net/archives/12/150521.htm"|S1476|en:"NavSource Online: SC-521"|S813|+2026-12-28T00:00:00Z/11
+Q7867757|P176|Q134312411|S854|"https://www.navsource.net/archives/12/172432.htm"|S1476|en:"NavSource Online: Blue Ridge (ID-2432)"|S813|+2026-12-28T00:00:00Z/11
+Q7870605|P176|Q131806486|S854|"https://www.navsource.net/archives/12/173295.htm"|S1476|en:"NavSource Online: Josephine (SP-3295)"|S813|+2026-12-28T00:00:00Z/11
