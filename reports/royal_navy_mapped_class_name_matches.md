@@ -1,6 +1,6 @@
 # Closer name match for no-pennant Wikidata items with a mapped class
 
-Scope: the 12 Wikidata items with no pennant that carry one of the four mapped class labels and had no name match on uboat.net. The four labels are River-class frigate, Grimsby-class sloop-of-war, S-class submarine and O and P-class destroyer, each mapped to a uboat.net class and type in `reports/royal_niavy_no_pennant_class_matches.md`.
+Scope: the 12 Wikidata items with no pennant that carry one of the four mapped class labels and had no name match on uboat.net. The four labels are River-class frigate, Grimsby-class sloop-of-war, S-class submarine and O and P-class destroyer, each mapped to a uboat.net class and type in `reports/royal_navy_no_pennant_class_matches.md`.
 
 Each name was compared with the 156 uboat.net rows in those four uboat.net classes, using names with the navy prefix removed, lowercase, punctuation removed, and "Saint" written as "St". Pairs scoring 0.70 or higher were kept. Nothing has been confirmed, and nothing has been written to Wikidata.
 
