@@ -15,6 +15,12 @@ HELD. Do not run `reports/held_uscgc_quickstatements.txt` until the cited source
 - USCGC General Greene (Q11707990): the Coast Guard statement is back in the batch from 7 April 1927 to 15 November 1968. Its Navy statement is not removed, because the page supports a Navy period from 1942. That period has no end date, so it needs a decision.
 - Earlier note: removed from the batch. The uscg.mil history (uploaded copy) says the Navy assigned the cutter hull number WSC-140 in early 1942 and that she served with the Navy during the war, so the Navy statement is supported and can't simply be removed. The page doesn't give an end date for that period. It also gives the commissioning as 18 March 1927 in the text but 7 April 1927 in its specification block; Wikipedia has 7 April 1927. Decommissioning on 15 November 1968 matches.
 
+## CG start dates added (held)
+
+- USCGC Alex Haley (Q7865999): start 16 December 1999 added to the existing Coast Guard statement, from the commissioning ceremony page on pacificarea.uscg.mil (screenshot).
+- USCGC Kimball (Q48741229) and USCGC Midgett WMSL-757 (Q56283891): no start added. Their sources give no commissioning date.
+- 1908 Cypress (WAGL-211): no start added. Its 1908 date is for the Lighthouse Service, and the source gives no date for the transfer to the Coast Guard.
+
 ## Sourcing
 
 - The additions cite the Wikipedia revision (P143 Q328 with P4656 revision URL), which is what the Navy statements also cite.
