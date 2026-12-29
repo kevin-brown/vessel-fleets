@@ -959,3 +959,52 @@ Same class name, but the uboat.net type doesn't agree with the Wikidata label, o
 | Erebus-class monitor ([Q166083](https://www.wikidata.org/wiki/Q166083)) | 1 | Erebus | Monitor |
 | Maidstone-class fifth-rate frigate ([Q106972528](https://www.wikidata.org/wiki/Q106972528)) | 1 | Maidstone | Destroyer Depot Ship |
 | Castle-class naval trawler ([Q4027435](https://www.wikidata.org/wiki/Q4027435)) | 1 | Castle | Corvette |
+
+## Examples for possible class links
+
+Each possible class link from the table above has one example, where one exists: an unlinked Wikidata item in that class and an unlinked uboat.net ship with the same name. Examples are for checking only. Nothing here is linked or confirmed. The Leander (7946) and Minotaur (7950) examples are uboat.net ships that were rejected earlier for other Wikidata items, so those new items need checking first.
+
+Total: 40 possible links. With an example: 10. Without: 30.
+
+| Wikidata class | Item | uboat.net class (type) | Example Wikidata item | Example uboat.net ship |
+|---|---|---|---|---|
+| S-class destroyer ([Q3792326](https://www.wikidata.org/wiki/Q3792326)) | S (Submarine) | [HMS Seraph Q109767682](https://www.wikidata.org/wiki/Q109767682) | [Seraph 3438](https://uboat.net/allies/warships/ship/3438.html), P 219 |
+| L-class submarine ([Q2520129](https://www.wikidata.org/wiki/Q2520129)) | L (Destroyer) | none | none |
+| H-class submarine ([Q2975881](https://www.wikidata.org/wiki/Q2975881)) | H (Destroyer) | none | none |
+| River-class destroyer ([Q780329](https://www.wikidata.org/wiki/Q780329)) | River (Frigate) | [HMS Nith Q16222929](https://www.wikidata.org/wiki/Q16222929) | [Nith 105](https://uboat.net/allies/warships/ship/105.html), K 215 |
+| River-class destroyer ([Q780329](https://www.wikidata.org/wiki/Q780329)) | River (submarine) (Submarine) | none | none |
+| Leander-class frigate ([Q1810627](https://www.wikidata.org/wiki/Q1810627)) | Leander (Light cruiser) | [HMS Leander Q5633086](https://www.wikidata.org/wiki/Q5633086) | [Leander 7946](https://uboat.net/allies/warships/ship/7946.html), 75 |
+| G-class submarine ([Q2975870](https://www.wikidata.org/wiki/Q2975870)) | G (Destroyer) | none | none |
+| A-class destroyer ([Q2975735](https://www.wikidata.org/wiki/Q2975735)) | A (Submarine) | none | none |
+| B-class submarine ([Q2975771](https://www.wikidata.org/wiki/Q2975771)) | B (Destroyer) | none | none |
+| D-class destroyer ([Q2975830](https://www.wikidata.org/wiki/Q2975830)) | D (Light cruiser) | none | none |
+| V-class destroyer ([Q11253131](https://www.wikidata.org/wiki/Q11253131)) | V (Submarine) | none | none |
+| U-class destroyer ([Q130582847](https://www.wikidata.org/wiki/Q130582847)) | U (Submarine) | none | none |
+| D-class submarine ([Q2257275](https://www.wikidata.org/wiki/Q2257275)) | D (Light cruiser) | none | none |
+| Tribal-class frigate ([Q3486771](https://www.wikidata.org/wiki/Q3486771)) | Tribal (Destroyer) | [HMS Mohawk Q5633415](https://www.wikidata.org/wiki/Q5633415) | [Mohawk 4426](https://uboat.net/allies/warships/ship/4426.html), F 31 |
+| Admiral-class pre-dreadnought battleship ([Q117473](https://www.wikidata.org/wiki/Q117473)) | Admiral (Battlecruiser) | none | none |
+| Town-class light cruiser ([Q1852705](https://www.wikidata.org/wiki/Q1852705)) | Town (Destroyer) | none | none |
+| Hecla-class bomb vessel ([Q5696496](https://www.wikidata.org/wiki/Q5696496)) | Hecla (Destroyer Depot Ship) | none | none |
+| J-class submarine ([Q1720127](https://www.wikidata.org/wiki/Q1720127)) | J (Destroyer) | none | none |
+| London-class second-rate ship of the line ([Q2975929](https://www.wikidata.org/wiki/Q2975929)) | London (Heavy cruiser) | none | none |
+| Bellona-class third-rate ship of the line ([Q816023](https://www.wikidata.org/wiki/Q816023)) | Bellona (Light cruiser) | none | none |
+| Renown-class ([Q130385299](https://www.wikidata.org/wiki/Q130385299)) | Renown (Battlecruiser) | none | none |
+| Southampton-class fourth-rate frigate ([Q7569093](https://www.wikidata.org/wiki/Q7569093)) | Southampton (Light cruiser) | [HMS Southampton Q1452859](https://www.wikidata.org/wiki/Q1452859) | [Southampton 1235](https://uboat.net/allies/warships/ship/1235.html), 83 |
+| A-class destroyer ([Q277821](https://www.wikidata.org/wiki/Q277821)) | A (Submarine) | [HMS Anthony Q1466092](https://www.wikidata.org/wiki/Q1466092) | [Anthony 4344](https://uboat.net/allies/warships/ship/4344.html), H 40 |
+| Southampton-class fifth-rate frigate ([Q7569181](https://www.wikidata.org/wiki/Q7569181)) | Southampton (Light cruiser) | [HMS Southampton Q1565378](https://www.wikidata.org/wiki/Q1565378) | [Southampton 1235](https://uboat.net/allies/warships/ship/1235.html), 83 |
+| River-class submarine ([Q1087053](https://www.wikidata.org/wiki/Q1087053)) | River (Frigate) | none | none |
+| Hecla-class survey vessel ([Q5696501](https://www.wikidata.org/wiki/Q5696501)) | Hecla (Destroyer Depot Ship) | none | none |
+| Minotaur-class ironclad ([Q6869366](https://www.wikidata.org/wiki/Q6869366)) | Minotaur (Light cruiser) | [HMS Minotaur Q5633406](https://www.wikidata.org/wiki/Q5633406) | [Minotaur 7950](https://uboat.net/allies/warships/ship/7950.html), 53 |
+| Favourite-class sloop-of-war ([Q131382077](https://www.wikidata.org/wiki/Q131382077)) | Favourite (Rescue Tug) | [HMS Favourite Q131382083](https://www.wikidata.org/wiki/Q131382083) | [Favourite 7411](https://uboat.net/allies/warships/ship/7411.html), W 119 |
+| Queen Elizabeth-class aircraft carrier ([Q948494](https://www.wikidata.org/wiki/Q948494)) | Queen Elizabeth (Battleship) | none | none |
+| Colossus-class dreadnought battleship ([Q1111841](https://www.wikidata.org/wiki/Q1111841)) | Colossus (Aircraft carrier) | none | none |
+| D-class destroyer ([Q19573932](https://www.wikidata.org/wiki/Q19573932)) | D (Light cruiser) | none | none |
+| Colossus-class battleship ([Q968806](https://www.wikidata.org/wiki/Q968806)) | Colossus (Aircraft carrier) | none | none |
+| F-class submarine ([Q2975858](https://www.wikidata.org/wiki/Q2975858)) | F (Destroyer) | none | none |
+| M-class submarine ([Q1207283](https://www.wikidata.org/wiki/Q1207283)) | M (Destroyer) | none | none |
+| London-class pre-dreadnought battleship ([Q60790212](https://www.wikidata.org/wiki/Q60790212)) | London (Heavy cruiser) | none | none |
+| Flower-class sloop ([Q1408443](https://www.wikidata.org/wiki/Q1408443)) | Flower (rev.) (Corvette) | none | none |
+| Flower-class sloop ([Q1408443](https://www.wikidata.org/wiki/Q1408443)) | Flower (Corvette) | none | none |
+| Erebus-class monitor ([Q166083](https://www.wikidata.org/wiki/Q166083)) | Erebus (Monitor) | none | none |
+| Maidstone-class fifth-rate frigate ([Q106972528](https://www.wikidata.org/wiki/Q106972528)) | Maidstone (Destroyer Depot Ship) | [HMS Maidstone Q5633261](https://www.wikidata.org/wiki/Q5633261) | [Maidstone 7275](https://uboat.net/allies/warships/ship/7275.html), F 44 |
+| Castle-class naval trawler ([Q4027435](https://www.wikidata.org/wiki/Q4027435)) | Castle (Corvette) | none | none |
