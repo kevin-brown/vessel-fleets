@@ -1,32 +1,34 @@
 # Royal Navy ships on Wikidata with no pennant: matches by name and class
 
-Source files: `reports/royal_navy_pennant_numbers.csv` (the 5,054 rows marked `no pennant number on Wikidata`) and `reports/royal_navy_sourced_pennants.csv` (uboat.net rows, 4,866). Each Wikidata ship was compared with uboat.net rows of the same name, prefix removed (HMS, USS, and so on). The class was then checked: the Wikidata vessel class (for example "Flower-class corvette") against the uboat.net class name, and the Wikidata class against the uboat.net type (for example Corvette).
+Source files: `reports/royal_navy_pennant_numbers.csv` (the 5,054 rows marked `no pennant number on Wikidata`) and `reports/royal_navy_sourced_pennants.csv` (uboat.net rows, 4,866).
 
-**Nothing has been written to Wikidata.** These are candidates only. A pennant from a matched row would be added later with the uboat.net ship page as its reference, but only after you say the collection is finished.
+A match needs both: the Wikidata item's class label contains the uboat.net class name followed by "class" (for example "Hunt-class destroyer" for uboat.net class Hunt), and its type word agrees with the uboat.net type. Labels for pre-1900 classes (ship of the line, establishment groups, ironclads, post ships, rated frigates) are treated as different ships, so they are not matched.
+
+**Nothing has been written to Wikidata.** These are candidates only, to be checked before any pennant is added.
 
 ## Caveats
 
-- Wikidata's query service and API returned HTTP 429 (rate limit) during this run, so class labels could not be refreshed. Labels come from a cache made in an earlier run. 2063 of the 5,054 items have no cached class label, so they can only match by name. Re-run the class check once the limit lifts.
-- Names are matched after removing the navy prefix. Across navies the same name can be a different ship (for example HMS Fury against USS Fury), so check each row. Suffixes such as "(i)" and "(ii)" are not removed, so "HMS Cossack" will not match "Cossack (i)" and such pairs are missing from the matches.
-- Several Wikidata items often exist for one ship (HMS Porpoise has four). Flags show when a uboat.net row or a name is shared, so duplicates can be merged before any pennant is added.
+- Class labels come from a cache made in an earlier run, because the Wikidata API was rate limited during this run. 2,063 of the 5,054 items have no cached class label and cannot match on class. Re-run once the limit lifts.
+- Names are matched after removing the navy prefix. The same name can be a different ship in another navy (for example HMS Fury against USS Fury), so check each row.
+- Several Wikidata items often exist for one ship. The flags show shared uboat.net rows and shared names.
+- An earlier version matched on type alone (for example "destroyer" matching "B-class destroyer" for HMS Lively). That was wrong and has been removed. Type-only overlaps are kept in the CSV as weak, not as matches.
 
 ## Summary
 
 | Category | Items | Meaning |
 |---|---|---|
-| Name and class match | 138 | Name and Wikidata class agree with a uboat.net class. Strongest candidates. |
-| Name and class match, type differs | 21 | Class name agrees, but the uboat.net type does not match the Wikidata class type. Check. |
-| Name and type match | 68 | Wikidata class type agrees with the uboat.net type, but the class name differs. |
-| Name only, no class label cached | 482 | Name matches, but no class label is cached to compare. Not in the tables; see the CSV. |
-| Name matches, class conflicts | 668 | Name matches, but the classes disagree. Probably a different ship. Not in the tables; see the CSV. |
-| No uboat.net name match | 3677 | No uboat.net row with this name. |
+| Name and class match | 130 | Candidates. Need checking before any pennant is added. |
+| Pre-1900 class with the same name | 8 | Probably a different ship. CSV only. |
+| Class matches, type differs | 17 | Probably a different ship. CSV only. |
+| Type only (weak) | 72 | Only the generic type word agrees. Not a match. CSV only. |
+| Name only, no class label cached | 482 | Needs a class label before it can be matched. CSV only. |
+| Class conflicts | 668 | Probably a different ship. CSV only. |
+| No uboat.net name match | 3677 | CSV only. |
 | **Total** | **5054** | |
 
-Of the 227 class or type matches, 107 are already linked to the same Wikidata item in the sourced CSV, so the earlier pennant work already identified their uboat.net pennant (status new_pennant or new_pennant_unverified_item). Check whether that batch has been run before counting them as new. 2 point to a uboat.net row that is already linked to a different Wikidata item and need a decision first. The rest (118) are new candidates.
+The full list for all 5,054 items is in `reports/royal_navy_no_pennant_class_matches.csv`.
 
-The full list for all 5,054 items, with the category of each, is in `reports/royal_navy_no_pennant_class_matches.csv`.
-
-## Name and class match (138)
+## Name and class match (130)
 
 | Wikidata item | Wikidata name | Wikidata class | uboat.net ship | uboat.net class | uboat.net type | uboat.net pennant | Flags |
 |---|---|---|---|---|---|---|---|
@@ -74,7 +76,6 @@ The full list for all 5,054 items, with the category of each, is in `reports/roy
 | Q130583118 | HMS Kale | River-class frigate | [98.html](https://uboat.net/allies/warships/ship/98.html) | River | Frigate | K 241 | uboat row also claimed by 1 other item(s); 2 no-pennant items share this name |
 | Q96380118 | HMS Lagan | River-class frigate | [99.html](https://uboat.net/allies/warships/ship/99.html) | River | Frigate | K 259 | already linked to this item in the sourced CSV |
 | Q11861000 | HMS Lauderdale | Hunt-class destroyer | [4655.html](https://uboat.net/allies/warships/ship/4655.html) | Hunt (Type II) | Escort destroyer | L 95 | already linked to this item in the sourced CSV |
-| Q5633084 | HMS Leander | Leander-class protected cruiser | [7946.html](https://uboat.net/allies/warships/ship/7946.html) | Leander | Light cruiser | 75 | uboat row also claimed by 2 other item(s); 4 no-pennant items share this name |
 | Q130596660 | HMS Loch Assynt | Loch-class frigate | [7820.html](https://uboat.net/allies/warships/ship/7820.html) | Loch | Frigate | K 438 | already linked to this item in the sourced CSV |
 | Q130596667 | HMS Loch Craggie | Loch-class frigate | [238.html](https://uboat.net/allies/warships/ship/238.html) | Loch | Frigate | K 609 | already linked to this item in the sourced CSV |
 | Q130596674 | HMS Loch Gorm | Loch-class frigate | [241.html](https://uboat.net/allies/warships/ship/241.html) | Loch | Frigate | K 620 | already linked to this item in the sourced CSV |
@@ -87,10 +88,8 @@ The full list for all 5,054 items, with the category of each, is in `reports/roy
 | Q130583235 | HMS Lochy | River-class frigate | [147.html](https://uboat.net/allies/warships/ship/147.html) | River | Frigate | K 365 | already linked to this item in the sourced CSV |
 | Q19874328 | HMS Lowestoft | Grimsby-class sloop-of-war | [3895.html](https://uboat.net/allies/warships/ship/3895.html) | Grimsby | Sloop | L 59 / U 59 | 2 no-pennant items share this name |
 | Q104789884 | HMS Maiden Castle | Castle-class corvette | [7914.html](https://uboat.net/allies/warships/ship/7914.html) | Castle | Corvette | K 443 | already linked to this item in the sourced CSV |
-| Q111942896 | HMS Maidstone | Maidstone Group | [7275.html](https://uboat.net/allies/warships/ship/7275.html) | Maidstone | Destroyer Depot Ship | F 44 | uboat row also claimed by 4 other item(s); 7 no-pennant items share this name |
 | Q18762924 | HMS Melbreak | Hunt-class destroyer | [4686.html](https://uboat.net/allies/warships/ship/4686.html) | Hunt (Type III) | Escort destroyer | L 73 | already linked to this item in the sourced CSV |
 | Q11723171 | HMS Meynell | Hunt-class destroyer | [4625.html](https://uboat.net/allies/warships/ship/4625.html) | Hunt (Type I) | Escort destroyer | L 82 | already linked to this item in the sourced CSV |
-| Q2118602 | HMS Minotaur | Minotaur-class armored cruiser | [7950.html](https://uboat.net/allies/warships/ship/7950.html) | Minotaur | Light cruiser | 53 | uboat row also claimed by 2 other item(s); 4 no-pennant items share this name |
 | Q5633417 | HMS Mohawk | Tribal-class destroyer | [4426.html](https://uboat.net/allies/warships/ship/4426.html) | Tribal | Destroyer | F 31 | uboat row also claimed by 1 other item(s); 3 no-pennant items share this name |
 | Q104790999 | HMS Morpeth Castle | Castle-class corvette | [62.html](https://uboat.net/allies/warships/ship/62.html) | Castle | Corvette | K 693 | already linked to this item in the sourced CSV |
 | Q130583239 | HMS Moyola | River-class frigate | [103.html](https://uboat.net/allies/warships/ship/103.html) | River | Frigate | K 260 | already linked to this item in the sourced CSV |
@@ -99,7 +98,6 @@ The full list for all 5,054 items, with the category of each, is in `reports/roy
 | Q130583122 | HMS Ness | River-class frigate | [102.html](https://uboat.net/allies/warships/ship/102.html) | River | Frigate | K 219 | uboat row also claimed by 1 other item(s); 2 no-pennant items share this name |
 | Q5483719 | HMS Nubian | Tribal-class destroyer; Tribal-class destroyer (1905) | [4427.html](https://uboat.net/allies/warships/ship/4427.html) | Tribal | Destroyer | F 36 |  |
 | Q22115614 | HMS Oakham Castle | Castle-class corvette | [75.html](https://uboat.net/allies/warships/ship/75.html) | Castle | Corvette | K 530 | already linked to this item in the sourced CSV |
-| Q5633607 | HMS Oribi | O and P-class destroyer | [4487.html](https://uboat.net/allies/warships/ship/4487.html) | O | Destroyer | G 66 |  |
 | Q5633661 | HMS P39 | British U-class submarine | [3549.html](https://uboat.net/allies/warships/ship/3549.html) | U | Submarine | P 39 | uboat row linked to a different item (Q123739283) |
 | Q4354260 | HMS Penelope | Arethusa-class light cruiser | [4007.html](https://uboat.net/allies/warships/ship/4007.html) | Arethusa | Light cruiser | 97 | uboat row also claimed by 2 other item(s); 6 no-pennant items share this name |
 | Q375629 | HMS Porcupine | O and P-class destroyer | [4496.html](https://uboat.net/allies/warships/ship/4496.html) | P | Destroyer | G 93 | uboat row also claimed by 2 other item(s); 5 no-pennant items share this name |
@@ -107,8 +105,6 @@ The full list for all 5,054 items, with the category of each, is in `reports/roy
 | Q11861026 | HMS Quantock | Hunt-class destroyer | [4627.html](https://uboat.net/allies/warships/ship/4627.html) | Hunt (Type I) | Escort destroyer | L 58 | already linked to this item in the sourced CSV |
 | Q11861031 | HMS Rockwood | Hunt-class destroyer | [4689.html](https://uboat.net/allies/warships/ship/4689.html) | Hunt (Type III) | Escort destroyer | L 39 | already linked to this item in the sourced CSV |
 | Q130583134 | HMS Rother | River-class frigate | [90.html](https://uboat.net/allies/warships/ship/90.html) | River | Frigate | K 224 | uboat row also claimed by 1 other item(s); 2 no-pennant items share this name |
-| Q3782132 | HMS Royal Oak | Royal Sovereign-class pre-dreadnought battleship | [4063.html](https://uboat.net/allies/warships/ship/4063.html) | Royal Sovereign | Battleship | 08 | uboat row also claimed by 1 other item(s); 6 no-pennant items share this name |
-| Q4351910 | HMS Royal Sovereign | Royal Sovereign-class pre-dreadnought battleship | [5402.html](https://uboat.net/allies/warships/ship/5402.html) | Royal Sovereign | Battleship |  | uboat row also claimed by 2 other item(s); 5 no-pennant items share this name; no pennant on uboat.net |
 | Q948968 | HMS Sanguine | British S-class submarine (1931); S-class submarine | [3479.html](https://uboat.net/allies/warships/ship/3479.html) | S | Submarine | P 266 | already linked to this item in the sourced CSV |
 | Q1565321 | HMS Scorcher | S-class submarine | [3472.html](https://uboat.net/allies/warships/ship/3472.html) | S | Submarine | P 258 | already linked to this item in the sourced CSV |
 | Q1360471 | HMS Scythian | S-class submarine | [3454.html](https://uboat.net/allies/warships/ship/3454.html) | S | Submarine | P 237 | already linked to this item in the sourced CSV |
@@ -166,112 +162,10 @@ The full list for all 5,054 items, with the category of each, is in `reports/roy
 | Q130583320 | HMS Windrush | River-class frigate | [137.html](https://uboat.net/allies/warships/ship/137.html) | River | Frigate | K 370 | already linked to this item in the sourced CSV |
 | Q5635052 | HMS Zulu | Tribal-class destroyer; Tribal-class destroyer (1905) | [4428.html](https://uboat.net/allies/warships/ship/4428.html) | Tribal | Destroyer | F 18 |  |
 | Q1564208 | HMSAS Natal | Loch-class frigate | [252.html](https://uboat.net/allies/warships/ship/252.html) | Loch | Frigate | K 10 | uboat row also claimed by 1 other item(s) |
-| Q19654984 | LCT 7074 | LCT Mark 3 | [18081.html](https://uboat.net/allies/warships/ship/18081.html) | LCT (Mk 3) | Landing Craft Tank |  | no pennant on uboat.net |
-| Q10386379 | USS LST-178 | LST-1-class tank landing ship | [12224.html](https://uboat.net/allies/warships/ship/12224.html) | LST (Mk 2) | Tank landing ship | LST 178 |  |
-
-## Name and type match (68)
-
-| Wikidata item | Wikidata name | Wikidata class | uboat.net ship | uboat.net class | uboat.net type | uboat.net pennant | Flags |
-|---|---|---|---|---|---|---|---|
-| Q1619963 | HMS Actaeon | Black Swan-class sloop | [3924.html](https://uboat.net/allies/warships/ship/3924.html) | Modified Black Swan | Sloop | U 07 | uboat row also claimed by 2 other item(s); 5 no-pennant items share this name |
-| Q130604259 | HMS Alacrity | Cherokee-class brig-sloop | [3925.html](https://uboat.net/allies/warships/ship/3925.html) | Modified Black Swan | Sloop | U 60 | uboat row also claimed by 4 other item(s); 6 no-pennant items share this name |
-| Q18762640 | HMS Alacrity | Black Swan-class sloop | [3925.html](https://uboat.net/allies/warships/ship/3925.html) | Modified Black Swan | Sloop | U 60 | uboat row also claimed by 4 other item(s); 6 no-pennant items share this name |
-| Q5631246 | HMS Alacrity | Cruizer-class brig-sloop | [3925.html](https://uboat.net/allies/warships/ship/3925.html) | Modified Black Swan | Sloop | U 60 | uboat row also claimed by 4 other item(s); 6 no-pennant items share this name |
-| Q5631360 | HMS Antigua | Galathée-class frigate | [275.html](https://uboat.net/allies/warships/ship/275.html) | Colony | Frigate | K 501 | uboat row also claimed by 2 other item(s); 3 no-pennant items share this name |
-| Q5631402 | HMS Argonaut | Diadem-class protected cruiser | [4020.html](https://uboat.net/allies/warships/ship/4020.html) | Dido | Light cruiser | 61 | uboat row also claimed by 1 other item(s); 2 no-pennant items share this name |
-| Q131401445 | HMS Bittern | Acorn-class brig-sloop | [3908.html](https://uboat.net/allies/warships/ship/3908.html) | Bittern | Sloop | L 07 | uboat row also claimed by 2 other item(s); 3 no-pennant items share this name |
-| Q5631831 | HMS Chanticleer | Cherokee-class brig-sloop | [3927.html](https://uboat.net/allies/warships/ship/3927.html) | Modified Black Swan | Sloop | U 05 |  |
-| Q130611807 | HMS Charybdis | Astraea-class cruiser | [4017.html](https://uboat.net/allies/warships/ship/4017.html) | Dido | Light cruiser | 88 | 4 no-pennant items share this name |
-| Q4354983 | HMS Cleopatra | C-class light cruiser | [4018.html](https://uboat.net/allies/warships/ship/4018.html) | Dido | Light cruiser | 33 | 4 no-pennant items share this name |
-| Q1564535 | HMS Cornwall | Monmouth-class armored cruiser | [1184.html](https://uboat.net/allies/warships/ship/1184.html) | Kent | Heavy cruiser | 56 | uboat row also claimed by 1 other item(s); 4 no-pennant items share this name |
-| Q131401333 | HMS Crane | Alert-class brig-sloop | [3928.html](https://uboat.net/allies/warships/ship/3928.html) | Modified Black Swan | Sloop | U 23 | uboat row also claimed by 3 other item(s); 5 no-pennant items share this name |
-| Q86724789 | HMS Crane | Black Swan-class sloop | [3928.html](https://uboat.net/allies/warships/ship/3928.html) | Modified Black Swan | Sloop | U 23 | uboat row also claimed by 3 other item(s); 5 no-pennant items share this name |
-| Q130604266 | HMS Cygnet | Cherokee-class brig-sloop | [3929.html](https://uboat.net/allies/warships/ship/3929.html) | Modified Black Swan | Sloop | U 38 | uboat row also claimed by 4 other item(s); 6 no-pennant items share this name |
-| Q5632047 | HMS Cygnet | Swan-class ship-sloop | [3929.html](https://uboat.net/allies/warships/ship/3929.html) | Modified Black Swan | Sloop | U 38 | uboat row also claimed by 4 other item(s); 6 no-pennant items share this name |
-| Q86724822 | HMS Cygnet | Black Swan-class sloop | [3929.html](https://uboat.net/allies/warships/ship/3929.html) | Modified Black Swan | Sloop | U 38 | uboat row also claimed by 4 other item(s); 6 no-pennant items share this name |
-| Q5632144 | HMS Dido | Eclipse-class cruiser | [4010.html](https://uboat.net/allies/warships/ship/4010.html) | Dido | Light cruiser | 37 | 4 no-pennant items share this name |
-| Q1564684 | HMS Euryalus | Cressy-class armored cruiser | [4011.html](https://uboat.net/allies/warships/ship/4011.html) | Dido | Light cruiser | 42 | 4 no-pennant items share this name |
-| Q5632481 | HMS Fortune | Acasta-class destroyer | [4227.html](https://uboat.net/allies/warships/ship/4227.html) | F | Destroyer | H 70 | uboat row also claimed by 2 other item(s); 4 no-pennant items share this name |
-| Q5632539 | HMS Galatea | Orlando-class armored cruiser | [4006.html](https://uboat.net/allies/warships/ship/4006.html) | Arethusa | Light cruiser | 71 | uboat row also claimed by 2 other item(s); 6 no-pennant items share this name |
-| Q901729 | HMS Gloucester | Bristol-class light cruiser | [1233.html](https://uboat.net/allies/warships/ship/1233.html) | Gloucester | Light cruiser | 62 | uboat row also claimed by 2 other item(s); 7 no-pennant items share this name |
-| Q5632765 | HMS Hermione | Astraea-class cruiser | [4016.html](https://uboat.net/allies/warships/ship/4016.html) | Dido | Light cruiser | 74 | 2 no-pennant items share this name |
-| Q18762833 | HMS Hind | Black Swan-class sloop | [3931.html](https://uboat.net/allies/warships/ship/3931.html) | Modified Black Swan | Sloop | U 39 | uboat row also claimed by 2 other item(s); 7 no-pennant items share this name |
-| Q5632924 | HMS Janus | Janus-class destroyer | [4450.html](https://uboat.net/allies/warships/ship/4450.html) | J | Destroyer | F 53 | uboat row also claimed by 2 other item(s); 4 no-pennant items share this name |
-| Q130621522 | HMS Kite | Fly-class brig-sloop | [3932.html](https://uboat.net/allies/warships/ship/3932.html) | Modified Black Swan | Sloop | U 87 | uboat row also claimed by 1 other item(s); 2 no-pennant items share this name |
-| Q131400547 | HMS Kite | Albatross-class brig-sloop | [3932.html](https://uboat.net/allies/warships/ship/3932.html) | Modified Black Swan | Sloop | U 87 | uboat row also claimed by 1 other item(s); 2 no-pennant items share this name |
-| Q5633054 | HMS Lance | Laforey-class destroyer; Laforey-class destroyer (1913) | [4463.html](https://uboat.net/allies/warships/ship/4463.html) | L | Destroyer | G 87 |  |
-| Q130604295 | HMS Lapwing | Cherokee-class brig-sloop | [3933.html](https://uboat.net/allies/warships/ship/3933.html) | Modified Black Swan | Sloop | U 62 | 3 no-pennant items share this name |
-| Q5633151 | HMS Lively | B-class destroyer | [4467.html](https://uboat.net/allies/warships/ship/4467.html) | L | Destroyer | G 40 | uboat row also claimed by 4 other item(s); 8 no-pennant items share this name |
-| Q5633258 | HMS Magpie | Black Swan-class sloop | [3935.html](https://uboat.net/allies/warships/ship/3935.html) | Modified Black Swan | Sloop | U 82 | uboat row also claimed by 2 other item(s); 3 no-pennant items share this name |
-| Q121297648 | HMS Mansfield | Hawthorn M-class destroyer | [5892.html](https://uboat.net/allies/warships/ship/5892.html) | Town | Destroyer | G 76 | already linked to this item in the sourced CSV |
-| Q30348006 | HMS Martin | Acorn-class destroyer | [4473.html](https://uboat.net/allies/warships/ship/4473.html) | M | Destroyer | G 44 | uboat row also claimed by 4 other item(s); 7 no-pennant items share this name |
-| Q18762931 | HMS Modeste | Black Swan-class sloop | [3937.html](https://uboat.net/allies/warships/ship/3937.html) | Modified Black Swan | Sloop | U 42 | uboat row also claimed by 2 other item(s); 5 no-pennant items share this name |
-| Q30609916 | HMS Naiad | Apollo-class protected cruiser | [4012.html](https://uboat.net/allies/warships/ship/4012.html) | Dido | Light cruiser | 93 | 2 no-pennant items share this name |
-| Q111951891 | HMS Napier | Admiralty M-class destroyer | [4478.html](https://uboat.net/allies/warships/ship/4478.html) | N | Destroyer | G 97 |  |
-| Q18762941 | HMS Nereide | Black Swan-class sloop | [3938.html](https://uboat.net/allies/warships/ship/3938.html) | Modified Black Swan | Sloop | U 64 | 2 no-pennant items share this name |
-| Q130569707 | HMS Nerissa | Yarrow M-class destroyer | [4479.html](https://uboat.net/allies/warships/ship/4479.html) | N | Destroyer | G 65 | 2 uboat rows with this name |
-| Q123914170 | HMS Nizam | Admiralty M-class destroyer | [4476.html](https://uboat.net/allies/warships/ship/4476.html) | N | Destroyer | G 38 |  |
-| Q130306909 | HMS Norman | Admiralty M-class destroyer | [5924.html](https://uboat.net/allies/warships/ship/5924.html) | N | Destroyer | G 49 | 2 uboat rows with this name |
-| Q20055525 | HMS Nymphe | Nymphe-class screw sloop | [3940.html](https://uboat.net/allies/warships/ship/3940.html) | Modified Black Swan | Sloop | U 84 | uboat row also claimed by 1 other item(s); 5 no-pennant items share this name |
-| Q5633550 | HMS Nymphe | Amazon-class screw sloop | [3940.html](https://uboat.net/allies/warships/ship/3940.html) | Modified Black Swan | Sloop | U 84 | uboat row also claimed by 1 other item(s); 5 no-pennant items share this name |
-| Q112190568 | HMS Onslaught | Admiralty M-class destroyer | [4486.html](https://uboat.net/allies/warships/ship/4486.html) | O | Destroyer | G 04 |  |
-| Q5633580 | HMS Onslow | Admiralty M-class destroyer | [4482.html](https://uboat.net/allies/warships/ship/4482.html) | O | Destroyer | G 17 |  |
-| Q130604242 | HMS Opossum | Cherokee-class brig-sloop | [3941.html](https://uboat.net/allies/warships/ship/3941.html) | Modified Black Swan | Sloop | U 33 | uboat row also claimed by 1 other item(s); 3 no-pennant items share this name |
-| Q130604281 | HMS Opossum | Cherokee-class brig-sloop | [3941.html](https://uboat.net/allies/warships/ship/3941.html) | Modified Black Swan | Sloop | U 33 | uboat row also claimed by 1 other item(s); 3 no-pennant items share this name |
-| Q5633688 | HMS Panther | B-class destroyer; Earnest-class destroyer | [4491.html](https://uboat.net/allies/warships/ship/4491.html) | P | Destroyer | G 41 | uboat row also claimed by 2 other item(s); 6 no-pennant items share this name |
-| Q20010467 | HMS Peacock | Black Swan-class sloop | [3943.html](https://uboat.net/allies/warships/ship/3943.html) | Modified Black Swan | Sloop | U 96 | uboat row also claimed by 1 other item(s); 3 no-pennant items share this name |
-| Q5633755 | HMS Petard | Admiralty M-class destroyer | [4495.html](https://uboat.net/allies/warships/ship/4495.html) | P | Destroyer | G 56 |  |
-| Q5633763 | HMS Pheasant | Merlin-class ship-sloop | [3944.html](https://uboat.net/allies/warships/ship/3944.html) | Modified Black Swan | Sloop | U 49 | uboat row also claimed by 1 other item(s); 2 no-pennant items share this name |
-| Q165748 | HMS Phoebe | Pearl-class cruiser | [4013.html](https://uboat.net/allies/warships/ship/4013.html) | Dido | Light cruiser | 43 | 3 no-pennant items share this name |
-| Q5633827 | HMS Porcupine | Janus-class destroyer | [4496.html](https://uboat.net/allies/warships/ship/4496.html) | P | Destroyer | G 93 | uboat row also claimed by 2 other item(s); 5 no-pennant items share this name |
-| Q86724880 | HMS Redpole | Black Swan-class sloop | [3945.html](https://uboat.net/allies/warships/ship/3945.html) | Modified Black Swan | Sloop | U 69 | uboat row also claimed by 1 other item(s); 2 no-pennant items share this name |
-| Q11861029 | HMS Saladin | S-class destroyer; S-class destroyer (1917) | [4235.html](https://uboat.net/allies/warships/ship/4235.html) | Admiralty S | Destroyer | H 54 | already linked to this item in the sourced CSV |
-| Q11861032 | HMS Sardonyx | S-class destroyer; S-class destroyer (1917) | [4236.html](https://uboat.net/allies/warships/ship/4236.html) | Admiralty S | Destroyer | H 26 | already linked to this item in the sourced CSV |
-| Q107354899 | HMS Scimitar | S-class destroyer | [4237.html](https://uboat.net/allies/warships/ship/4237.html) | Admiralty S | Destroyer | H 21 | 2 no-pennant items share this name |
-| Q3065973 | HMS Scout | S-class destroyer | [4238.html](https://uboat.net/allies/warships/ship/4238.html) | Admiralty S | Destroyer | H 51 | uboat row also claimed by 2 other item(s); 6 no-pennant items share this name |
-| Q123455501 | HMS Scylla | Apollo-class cruiser; Apollo-class protected cruiser | [4019.html](https://uboat.net/allies/warships/ship/4019.html) | Dido | Light cruiser | 98 | 3 no-pennant items share this name |
-| Q130580667 | HMS Sikh | S-class destroyer | [4434.html](https://uboat.net/allies/warships/ship/4434.html) | Tribal | Destroyer | F 82 |  |
-| Q5634351 | HMS Skate | Sturgeon-class destroyer | [4233.html](https://uboat.net/allies/warships/ship/4233.html) | Admiralty R | Destroyer | H 39 |  |
-| Q18762999 | HMS Snipe | Black Swan-class sloop | [3946.html](https://uboat.net/allies/warships/ship/3946.html) | Modified Black Swan | Sloop | U 20 | 2 no-pennant items share this name |
-| Q901580 | HMS Southampton | Chatham-class light cruiser | [1235.html](https://uboat.net/allies/warships/ship/1235.html) | Southampton | Light cruiser | 83 | uboat row also claimed by 3 other item(s); 4 no-pennant items share this name |
-| Q130621525 | HMS Sparrow | Fly-class brig-sloop | [3947.html](https://uboat.net/allies/warships/ship/3947.html) | Modified Black Swan | Sloop | U 71 | uboat row also claimed by 1 other item(s); 2 no-pennant items share this name |
-| Q18763003 | HMS Sparrow | Black Swan-class sloop | [3947.html](https://uboat.net/allies/warships/ship/3947.html) | Modified Black Swan | Sloop | U 71 | uboat row also claimed by 1 other item(s); 2 no-pennant items share this name |
-| Q5634389 | HMS Spartan | Apollo-class protected cruiser | [4025.html](https://uboat.net/allies/warships/ship/4025.html) | Bellona | Light cruiser | 95 | 4 no-pennant items share this name |
-| Q123631161 | HMS Trent | Amazon-class fifth-rate frigate | [145.html](https://uboat.net/allies/warships/ship/145.html) | River | Frigate | K 243 | uboat row also claimed by 2 other item(s); 3 no-pennant items share this name |
-| Q5634679 | HMS Trent | Coventry-class sixth-rate frigate | [145.html](https://uboat.net/allies/warships/ship/145.html) | River | Frigate | K 243 | uboat row also claimed by 2 other item(s); 3 no-pennant items share this name |
-| Q18763045 | HMS Vivien | V-class destroyer | [5442.html](https://uboat.net/allies/warships/ship/5442.html) | Admiralty V & W | Destroyer | L 33 |  |
-| Q86724282 | HMS Woodcock | Black Swan-class sloop | [3919.html](https://uboat.net/allies/warships/ship/3919.html) | Modified Black Swan | Sloop | U 90 | uboat row also claimed by 1 other item(s); 2 no-pennant items share this name |
-
-## Name and class match, type differs (21)
-
-| Wikidata item | Wikidata name | Wikidata class | uboat.net ship | uboat.net class | uboat.net type | uboat.net pennant | Flags |
-|---|---|---|---|---|---|---|---|
-| Q11860943 | HMS Chelmer | River-class destroyer | [125.html](https://uboat.net/allies/warships/ship/125.html) | River | Frigate | K 221 | uboat row also claimed by 1 other item(s); 2 no-pennant items share this name |
-| Q5483558 | HMS Ettrick | River-class destroyer | [121.html](https://uboat.net/allies/warships/ship/121.html) | River | Frigate | K 254 |  |
-| Q11860971 | HMS Exe | River-class destroyer | [94.html](https://uboat.net/allies/warships/ship/94.html) | River | Frigate | K 92 | uboat row also claimed by 1 other item(s); 2 no-pennant items share this name |
-| Q131382083 | HMS Favourite | Favourite-class sloop-of-war | [7411.html](https://uboat.net/allies/warships/ship/7411.html) | Favourite | Rescue Tug | W 119 | 3 no-pennant items share this name |
-| Q4040143 | HMS London | London-class second-rate ship of the line | [1178.html](https://uboat.net/allies/warships/ship/1178.html) | London | Heavy cruiser | 69 | uboat row also claimed by 3 other item(s); 5 no-pennant items share this name |
-| Q689783 | HMS London | London-class pre-dreadnought battleship | [1178.html](https://uboat.net/allies/warships/ship/1178.html) | London | Heavy cruiser | 69 | uboat row also claimed by 3 other item(s); 5 no-pennant items share this name |
-| Q5633406 | HMS Minotaur | Minotaur-class ironclad | [7950.html](https://uboat.net/allies/warships/ship/7950.html) | Minotaur | Light cruiser | 53 | uboat row also claimed by 2 other item(s); 4 no-pennant items share this name |
-| Q16222928 | HMS Ness | River-class destroyer | [102.html](https://uboat.net/allies/warships/ship/102.html) | River | Frigate | K 219 | uboat row also claimed by 1 other item(s); 2 no-pennant items share this name |
-| Q16222929 | HMS Nith | River-class destroyer | [105.html](https://uboat.net/allies/warships/ship/105.html) | River | Frigate | K 215 |  |
-| Q16222938 | HMS Rother | River-class destroyer | [90.html](https://uboat.net/allies/warships/ship/90.html) | River | Frigate | K 224 | uboat row also claimed by 1 other item(s); 2 no-pennant items share this name |
-| Q118436041 | HMS Scotsman | S-class destroyer; S-class destroyer (1917) | [3459.html](https://uboat.net/allies/warships/ship/3459.html) | S | Submarine | P 243 |  |
-| Q121027567 | HMS Seawolf | S-class destroyer | [3426.html](https://uboat.net/allies/warships/ship/3426.html) | S | Submarine | N 47 | uboat row also claimed by 1 other item(s); 2 no-pennant items share this name |
-| Q109767682 | HMS Seraph | S-class destroyer | [3438.html](https://uboat.net/allies/warships/ship/3438.html) | S | Submarine | P 219 |  |
-| Q65046059 | HMS Simoom | S-class destroyer | [3443.html](https://uboat.net/allies/warships/ship/3443.html) | S | Submarine | P 225 | uboat row also claimed by 2 other item(s); 3 no-pennant items share this name; uboat row linked to a different item (Q65068087) |
-| Q124077925 | HMS Sirdar | S-class destroyer; S-class destroyer (1917) | [3444.html](https://uboat.net/allies/warships/ship/3444.html) | S | Submarine | P 226 |  |
-| Q1452859 | HMS Southampton | Southampton-class fourth-rate frigate | [1235.html](https://uboat.net/allies/warships/ship/1235.html) | Southampton | Light cruiser | 83 | uboat row also claimed by 3 other item(s); 4 no-pennant items share this name |
-| Q130580562 | HMS Splendid | S-class destroyer | [3446.html](https://uboat.net/allies/warships/ship/3446.html) | S | Submarine | P 228 |  |
-| Q16222939 | HMS Swale | River-class destroyer | [92.html](https://uboat.net/allies/warships/ship/92.html) | River | Frigate | K 217 |  |
-| Q5406083 | HMS Teviot | River-class destroyer | [109.html](https://uboat.net/allies/warships/ship/109.html) | River | Frigate | K 222 | uboat row also claimed by 1 other item(s); 2 no-pennant items share this name |
-| Q5634923 | HMS Waveney | River-class destroyer | [95.html](https://uboat.net/allies/warships/ship/95.html) | River | Frigate | K 248 |  |
-| Q16222940 | HMS Wear | River-class destroyer | [97.html](https://uboat.net/allies/warships/ship/97.html) | River | Frigate | K 230 | uboat row also claimed by 1 other item(s); 2 no-pennant items share this name |
 
 ## Next steps
 
-1. Decide the duplicate Wikidata items (same ship, several items) and the uboat.net rows that point to two items, before any pennant is added to either.
-2. Check the 107 rows already linked to the same item: confirm whether their earlier pennant batch was run.
-3. Name-only and class-conflict rows are in the CSV only. Review them when the class labels can be refreshed.
-4. Re-run the class check for the 2,063 items with no cached class label once the Wikidata rate limit lifts.
+1. Check the rows flagged as already linked to the same item: confirm whether their earlier pennant batch was run.
+2. Decide the duplicate Wikidata items and the uboat.net rows claimed by two items, before any pennant is added.
+3. Re-run the class check for items with no cached label once the Wikidata rate limit lifts.
 
