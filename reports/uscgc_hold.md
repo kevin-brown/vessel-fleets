@@ -100,6 +100,8 @@ HELD. Do not run `reports/held_uscgc_quickstatements.txt` until the cited source
 - uscg.mil pages are refused by the site (Akamai "Access Denied") even though the hosts are on the allowlist.
 - NavSource has no pages for the batch cutters. Its index pages match some names only by coincidence. The one matching page is USRC Itasca (1892), a different ship from Q7866115 (USCGC Itasca, 1929).
 - The file was renamed from `next_uscgc_quickstatements.txt` to `held_uscgc_quickstatements.txt`.
+- Open: USCGC Courageous (Q7866046) has a Coast Guard statement with an end date of 2001 but no start date. The web gives commissioning on 19 Apr 1968 (Coast Guard history page 2440732). Not yet added to Wikidata or the batch; needs a decision.
+- Open: USCGC Glacier (Q7869734) has Navy and Coast Guard statements with the correct dates, but neither has a reference. Needs a reference before any change; not yet added to the batch.
 
 ## Removed from the batch after the uscg.mil check
 
