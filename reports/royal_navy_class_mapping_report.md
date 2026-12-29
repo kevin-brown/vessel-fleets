@@ -3,9 +3,9 @@
 Wikipedia ship classes here are the Wikidata vessel-class items (property P289) on the Royal Navy ship items in the uploaded file, labelled from the uploaded class labels file. A class counts as known only where a user-confirmed Wikidata pair shows which uboat.net class it corresponds to. Everything else is unknown.
 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
-- Known (mapped to one uboat.net class): 68
+- Known (mapped to one uboat.net class): 69
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 500
+- Unknown: 499
 - uboat.net classes in the sourced CSV: 155
 - uboat.net classes with a known Wikidata counterpart: 74
 
@@ -76,6 +76,7 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | T-class submarine | [Q2299009](https://www.wikidata.org/wiki/Q2299009) | T | 49 |
 | Town-class destroyer | [Q2976015](https://www.wikidata.org/wiki/Q2976015) | Town | 37 |
 | Tribal-class destroyer | [Q1577502](https://www.wikidata.org/wiki/Q1577502) | Tribal | 4 |
+| U and V-class destroyer | [Q2267988](https://www.wikidata.org/wiki/Q2267988) | V (destroyer) | 2 |
 | U-class submarine | [Q2663305](https://www.wikidata.org/wiki/Q2663305) | U | 45 |
 | V and W-class destroyer | [Q2256923](https://www.wikidata.org/wiki/Q2256923) | Admiralty V & W | 47 |
 | V-class destroyer | [Q11253131](https://www.wikidata.org/wiki/Q11253131) | V (destroyer) | 9 |
@@ -466,7 +467,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | Hébé-class frigate | [Q2975888](https://www.wikidata.org/wiki/Q2975888) | 2 |
 | Nymphe-class frigate | [Q7071197](https://www.wikidata.org/wiki/Q7071197) | 2 |
 | Arabis-class minesweeper | [Q4783466](https://www.wikidata.org/wiki/Q4783466) | 2 |
-| U and V-class destroyer | [Q2267988](https://www.wikidata.org/wiki/Q2267988) | 2 |
 | Volage-class corvette | [Q7939966](https://www.wikidata.org/wiki/Q7939966) | 2 |
 | Adventure-class scout cruiser | [Q2613285](https://www.wikidata.org/wiki/Q2613285) | 2 |
 | Phoenix-class screw sloop | [Q7186743](https://www.wikidata.org/wiki/Q7186743) | 2 |
