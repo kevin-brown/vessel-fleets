@@ -1,0 +1,8 @@
+Q10387017|P176|Q27432|S854|"https://www.navsource.net/archives/10/19/1924.htm"|S1476|en:"NavSource Online: LST-963"|S813|+2026-12-28T00:00:00Z/11
+Q10387018|P176|Q27432|S854|"https://www.navsource.net/archives/10/19/1922.htm"|S1476|en:"NavSource Online: LST-962"|S813|+2026-12-28T00:00:00Z/11
+Q10386562|P176|Q27432|S854|"https://www.navsource.net/archives/10/16/160406.htm"|S1476|en:"NavSource Online: LST-406"|S813|+2026-12-28T00:00:00Z/11
+Q7874049|P176|Q27432|S854|"https://www.navsource.net/archives/09/19/19061.htm"|S1476|en:"NavSource Online: Severn (AO-61)"|S813|+2026-12-28T00:00:00Z/11
+Q7874012|P176|Q27432|S854|"https://www.navsource.net/archives/09/39/39065.htm"|S1476|en:"NavSource Online: Seminole (AT-65)"|S813|+2026-12-28T00:00:00Z/11
+Q7872159|P176|Q2082380|S854|"https://www.navsource.net/archives/09/39/39064.htm"|S1476|en:"NavSource Online: Navajo (AT-64)"|S813|+2026-12-28T00:00:00Z/11
+Q7869647|P176|Q2597892|S854|"https://www.navsource.net/archives/12/172284.htm"|S1476|en:"NavSource Online: General Putnam (SP-2284)"|S813|+2026-12-28T00:00:00Z/11
+Q7872046|P176|Q4916181|S854|"https://www.navsource.net/archives/12/179747.htm"|S1476|en:"NavSource Online: Myrtle (II)"|S813|+2026-12-28T00:00:00Z/11
