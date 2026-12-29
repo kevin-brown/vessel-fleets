@@ -3,11 +3,11 @@
 Wikipedia ship classes here are the Wikidata vessel-class items (property P289) on the Royal Navy ship items in the uploaded file, labelled from the uploaded class labels file. A class counts as known only where a user-confirmed Wikidata pair shows which uboat.net class it corresponds to. Everything else is unknown.
 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
-- Known (mapped to one uboat.net class): 48
+- Known (mapped to one uboat.net class): 49
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 622
+- Unknown: 621
 - uboat.net classes in the sourced CSV: 155
-- uboat.net classes with a known Wikidata counterpart: 47
+- uboat.net classes with a known Wikidata counterpart: 48
 
 ## Known Wikidata class to uboat.net class
 
@@ -52,6 +52,7 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | Minotaur-class light cruiser | [Q2592369](https://www.wikidata.org/wiki/Q2592369) | Minotaur | 3 |
 | O and P-class destroyer | [Q2633354](https://www.wikidata.org/wiki/Q2633354) | P | 12 |
 | Queen Elizabeth-class battleship | [Q1511199](https://www.wikidata.org/wiki/Q1511199) | Queen Elizabeth | 4 |
+| Renown-class battlecruiser | [Q1536906](https://www.wikidata.org/wiki/Q1536906) | Renown | 1 |
 | River-class frigate | [Q2500278](https://www.wikidata.org/wiki/Q2500278) | River | 60 |
 | River-class submarine | [Q1087053](https://www.wikidata.org/wiki/Q1087053) | River (submarine) | 3 |
 | S-class submarine | [Q1785843](https://www.wikidata.org/wiki/Q1785843) | S | 44 |
@@ -618,7 +619,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | Barracouta-class protected cruiser | [Q101247390](https://www.wikidata.org/wiki/Q101247390) | 1 |
 | Original six frigates of the United States Navy | [Q2339798](https://www.wikidata.org/wiki/Q2339798) | 1 |
 | Swift-class sloop-of-war | [Q131382121](https://www.wikidata.org/wiki/Q131382121) | 1 |
-| Renown-class battlecruiser | [Q1536906](https://www.wikidata.org/wiki/Q1536906) | 1 |
 | Hai Long-class destroyer | [Q63407282](https://www.wikidata.org/wiki/Q63407282) | 1 |
 | Dance-class naval trawler | [Q11702641](https://www.wikidata.org/wiki/Q11702641) | 1 |
 | Erebus-class monitor | [Q166083](https://www.wikidata.org/wiki/Q166083) | 1 |
@@ -854,7 +854,7 @@ Each uboat.net class in the sourced CSV, with its number of ships. Marked as hav
 
 A class is likely when the uboat.net class name equals the Wikidata class name, and the uboat.net type (from its class page) agrees with the type word in the Wikidata label. Nothing here is linked or confirmed. Each sample pair is one unlinked Wikidata item with the same name as an unlinked uboat.net ship in the matching class. Please confirm one sample per class before any class is used for matching.
 
-Likely pairs: 9. With a sample ship: 0. Without: 9.
+Likely pairs: 8. With a sample ship: 0. Without: 8.
 
 Rows whose sample pair the user has confirmed or rejected have been removed from this list. The 29 rows left have no sample ship yet.
 
@@ -863,7 +863,6 @@ Rows whose sample pair the user has confirmed or rejected have been removed from
 | Admiralty M-class destroyer ([Q359276](https://www.wikidata.org/wiki/Q359276)) | 82 | M | Destroyer | none found | none found | |
 | N-class destroyer ([Q11237019](https://www.wikidata.org/wiki/Q11237019)) | 3 | N | Destroyer | none found | none found | |
 | Bangor-class minesweeper ([Q4855531](https://www.wikidata.org/wiki/Q4855531)) | 1 | Bangor | Minesweeper | none found | none found | |
-| Renown-class battlecruiser ([Q1536906](https://www.wikidata.org/wiki/Q1536906)) | 1 | Renown | Battlecruiser | none found | none found | |
 | Dance-class naval trawler ([Q11702641](https://www.wikidata.org/wiki/Q11702641)) | 1 | Dance | ASW Trawler | none found | none found | |
 | Algerine-class minesweeper ([Q2975739](https://www.wikidata.org/wiki/Q2975739)) | 1 | Algerine | Minesweeper | none found | none found | |
 | Military-class trawler ([Q11713782](https://www.wikidata.org/wiki/Q11713782)) | 1 | Military | ASW Trawler | none found | none found | |
