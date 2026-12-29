@@ -26,6 +26,11 @@ HELD. Do not run `reports/held_uscgc_quickstatements.txt` until the cited source
 - USCGC Active (WMEC-618), Q7865992: the page gives commissioning as a Coast Guard cutter on 1 September 1966, which matches the batch. No change.
 - USCGC Active (WPC-125), Q7865993: stays held. The page gives it as built in 1926, decommissioned in 1962, with WWII convoy escort duty in the Caribbean and on Greenland-Iceland patrols, but doesn't name the Navy. The Wikipedia article has 1947 for decommissioning and describes Navy control. The 1947 and 1962 dates conflict, and the Navy period needs a decision.
 
+## Bibb (Q7866010): Navy removal taken out
+
+- The uploaded history says the Navy transferred the cutter under the 1941 agreement and designated her WPG-31. She then served on Navy convoy escort and was converted to an AGC (WAGC-31) in 1944-45 before returning to Coast Guard control. The page gives no exact transfer or return dates. So the Navy statement is supported and its removal is out of the batch, the same as General Greene.
+- The Coast Guard statement stays: commissioned 10 March 1937, and decommissioned 30 September 1985 per the page header. The page's narrative says 30 September 1984, so the dates conflict within the page. The header matches Wikipedia.
+
 ## Sourcing
 
 - The additions cite the Wikipedia revision (P143 Q328 with P4656 revision URL), which is what the Navy statements also cite.
