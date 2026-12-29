@@ -928,6 +928,7 @@ Additional pair rejected by the user later:
 | [Q5634047](https://www.wikidata.org/wiki/Q5634047) | [uboat.net 3188](https://uboat.net/allies/warships/ship/3188.html) (Rhyl, Bangor, J 36) | Rejected by the user as not the same ship. |
 | [Q5632249](https://www.wikidata.org/wiki/Q5632249) | [uboat.net 3183](https://uboat.net/allies/warships/ship/3183.html) (Eastbourne, Bangor, J 127) | Rejected by the user as not the same ship. |
 | [Q5634107](https://www.wikidata.org/wiki/Q5634107) | [uboat.net 3226](https://uboat.net/allies/warships/ship/3226.html) (Rothesay, Bangor, J 19) | Rejected by the user as not the same ship. |
+| [Q5634591](https://www.wikidata.org/wiki/Q5634591) | [uboat.net 3229](https://uboat.net/allies/warships/ship/3229.html) (Tenby, Bangor, J 34) | Rejected by the user as not the same ship. |
 
 ## Match status of ships from uboat.net class pages
 
