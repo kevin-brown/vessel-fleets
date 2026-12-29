@@ -3419,7 +3419,7 @@ Thracian,Admiralty S,,D 86,https://uboat.net/allies/warships/ship/4244.html,Dec 
 Bombardier,Military,,T 304,https://uboat.net/allies/warships/ship/6282.html,,,https://uboat.net/allies/warships/class/331.html,no,,,not_on_wikidata
 Coldstreamer,Military,,T 337,https://uboat.net/allies/warships/ship/6287.html,,,https://uboat.net/allies/warships/class/331.html,no,,,not_on_wikidata
 Fusilier,Military,,T 305,https://uboat.net/allies/warships/ship/6283.html,,,https://uboat.net/allies/warships/class/331.html,no,,,not_on_wikidata
-Grenadier,Military,,T 334,https://uboat.net/allies/warships/ship/6284.html,,,https://uboat.net/allies/warships/class/331.html,no,Q40890326,,new_pennant_unverified_item (no class check: class not on Wikidata)
+Grenadier,Military,,T 334,https://uboat.net/allies/warships/ship/6284.html,,"Wikidata item Q40890326 linked by class Q11713782 (Military-class trawler, confirmed by user) and name, approved by user; Wikidata has no pennant",https://uboat.net/allies/warships/class/331.html,no,Q40890326,,class_linked_no_pennant
 Guardsman,Military,,T 393,https://uboat.net/allies/warships/ship/6288.html,,,https://uboat.net/allies/warships/class/331.html,no,,,not_on_wikidata
 Home Guard,Military,,T 394,https://uboat.net/allies/warships/ship/6289.html,,,https://uboat.net/allies/warships/class/331.html,no,,,not_on_wikidata
 Lancer,Military,,T 335,https://uboat.net/allies/warships/ship/6285.html,,,https://uboat.net/allies/warships/class/331.html,no,,,not_on_wikidata
