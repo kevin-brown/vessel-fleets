@@ -1,27 +1,55 @@
-# Royal Navy items imported from Wikipedia
+# Royal Navy items: unsourced statements
 
-28 December 2026 · from Wikidata, items with a Royal Navy (Q172771) operator statement
+28 December 2026 · from Wikidata, Royal Navy items with statements imported from English Wikipedia
 
-## Summary
+## Scope
 
-- **Royal Navy items checked:** 8,664, including historic ships, submarines and ships since sold or lost.
-- **Items with at least one statement imported from English Wikipedia:** 7,809 (90%).
-- **Statements imported from English Wikipedia:** 20,916.
-- **Statements on those items lacking a specific source:** 123,205. These have no reference, or only an import reference.
-- **Royal Navy operator statements on those items:** 9,600.
-  - imported from Wikipedia only: 6,677
-  - no reference: 1,564
-  - imported from another wiki only: 91
-  - with a specific source: 1,268
+This report covers ten properties. Structural properties and identifiers (different from, instance of, image, Freebase, Commons, Dreadnought and Three Decks IDs) are left out.
 
-"Lacking a specific source" means the statement has no reference, or only references that say it was imported (P143, P4656, P813). Most unsourced statements are structural, such as instance-of, different-from, image and Wikidata-ID properties, not facts about the ship.
+| Property | Unsourced statements | Ships |
+|---|---|---|
+| significant event (P793) | 16,299 | |
+| operator (P137) | 8,332 | |
+| name (P2561) | 8,304 | |
+| vessel class (P289) | 6,516 | |
+| country of origin (P495) | 5,308 | |
+| service entry (P729) | 4,603 | |
+| manufacturer (P176) | 4,378 | |
+| participated in conflict (P607) | 2,225 | |
+| pennant number (P879) | 2,096 | |
+| country of registry (P8047) | 1,129 | |
 
-## Files
+Total: **59,190 unsourced statements** across **7,808 ships**. A statement counts as unsourced if it has no reference, or only an import reference (P143, P4656, P813).
 
-- [`royal_navy_wikipedia_imports.csv`](royal_navy_wikipedia_imports.csv): one row per ship, with name, Wikidata item, the count of statements imported from Wikipedia, the count lacking a specific source, and which properties lack one.
-- [`royal_navy_operator_statements.csv`](royal_navy_operator_statements.csv): one row per Royal Navy operator statement on those ships, with its reference status.
+## Royal Navy operator statements
 
-## Notes
+The operator statements are the most urgent, since the end and start dates depend on them.
 
-- Most of these items seem to have been created from English Wikipedia. Only the current list of 61 ships was checked against the data file; the rest are historic ships on Wikidata.
-- Sourcing a ship's operator statement is a separate job. Copy the Royal Navy start and end dates from a specific source before changing them.
+- Operator statements on these ships: 9,600
+- Imported from Wikipedia only: 6,677
+- No reference: 1,564
+- Imported from another wiki only: 91
+- With a specific source: 1,268
+
+## Where to look
+
+**Royal Navy ships and dates (operator, service entry, significant events, pennant numbers, flags)**
+- Naval-history.net: Royal Navy ship lists and convoy and operation records, good for WWI and WWII.
+- The National Archives (ADM ship records) and the Navy Lists in the National Library of Scotland digital archive.
+- Royal Navy and Ministry of Defence news releases and fleet pages, for current ships.
+- Equasis and EU MRV, for flags.
+
+**Vessel class and conflicts**
+- Navypedia, for class lists and pennant numbers.
+- Naval-history.net, for operations and battles.
+- Wikipedia class and battle articles, which can be cited directly.
+
+**Country of origin and manufacturer**
+- Builder histories: Clyde-built, Tyne Built Ships and Sunderland-built registers.
+- Miramar Ship Index, which is paid.
+- Lloyd's Register, for historic ships.
+
+**Names**
+- The same sources as the ship's dates, which usually give the name at each period.
+
+**Blocked for automated access:** the Dreadnought Project, Three Decks and uboat.net refuse crawlers. Ask the user to open these pages and share screenshots or text.
