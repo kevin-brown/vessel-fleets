@@ -100,6 +100,8 @@ uv run python .claude/skills/fleet-review/scripts/fleet.py lint reports/next_qui
 uv run python .claude/skills/fleet-review/scripts/fleet.py preview reports/next_quickstatements.txt
 ```
 
+The preview is complete only if its last line counts the commands (`… commands on … items, … that would fail`). `verify` starts with its count. After `INCOMPLETE` or a traceback, run it again. Do not rely on the exit code when the output goes through a pipe such as `| tail`: the shell reports the pipe's last command, so a failure looks like success.
+
 There must be no errors, no failing lines and no new problems. Read every change of current flag or operator that the preview lists, and tell the user about them.
 
 ## 6. Hand over, then verify
