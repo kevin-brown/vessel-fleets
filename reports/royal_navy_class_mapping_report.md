@@ -3,11 +3,11 @@
 Wikipedia ship classes here are the Wikidata vessel-class items (property P289) on the Royal Navy ship items in the uploaded file, labelled from the uploaded class labels file. A class counts as known only where a user-confirmed Wikidata pair shows which uboat.net class it corresponds to. Everything else is unknown.
 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
-- Known (mapped to one uboat.net class): 55
+- Known (mapped to one uboat.net class): 56
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 613
+- Unknown: 612
 - uboat.net classes in the sourced CSV: 155
-- uboat.net classes with a known Wikidata counterpart: 54
+- uboat.net classes with a known Wikidata counterpart: 55
 
 ## Known Wikidata class to uboat.net class
 
@@ -49,6 +49,7 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | J-class destroyer | [Q11227230](https://www.wikidata.org/wiki/Q11227230) | J | 1 |
 | Kent-class heavy cruiser | [Q11301309](https://www.wikidata.org/wiki/Q11301309) | Kent | 4 |
 | L-class destroyer | [Q11230681](https://www.wikidata.org/wiki/Q11230681) | L | 4 |
+| LST-1-class tank landing ship | [Q21718851](https://www.wikidata.org/wiki/Q21718851) | LST (Mk 2) | 38 |
 | Leander-class light cruiser | [Q733506](https://www.wikidata.org/wiki/Q733506) | Leander | 5 |
 | Loch-class frigate | [Q6664858](https://www.wikidata.org/wiki/Q6664858) | Loch | 28 |
 | London-class heavy cruiser | [Q4467919](https://www.wikidata.org/wiki/Q4467919) | London | 1 |
@@ -91,7 +92,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | 1745 Establishment Group | [Q4552789](https://www.wikidata.org/wiki/Q4552789) | 42 |
 | Vengeur-class third-rate ship of the line | [Q4267740](https://www.wikidata.org/wiki/Q4267740) | 40 |
 | Buckley-class destroyer escort | [Q999831](https://www.wikidata.org/wiki/Q999831) | 40 |
-| LST-1-class tank landing ship | [Q21718851](https://www.wikidata.org/wiki/Q21718851) | 38 |
 | C-class submarine | [Q2657561](https://www.wikidata.org/wiki/Q2657561) | 37 |
 | Cricket-class destroyer | [Q15424605](https://www.wikidata.org/wiki/Q15424605) | 35 |
 | L-class submarine | [Q2520129](https://www.wikidata.org/wiki/Q2520129) | 34 |
