@@ -109,25 +109,25 @@ Q7866195|P137|Q11224|P580|+1962-08-29T00:00:00Z/11|P582|+2000-04-03T00:00:00Z/11
 -STATEMENT|Q7866199$F0B10D1C-6B77-4452-9456-3C9219C25EEE
 Q7866199|P137|Q11224|P580|+1967-01-23T00:00:00Z/11|P582|+2001-01-11T00:00:00Z/11|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Article/2538994/point-hannon-1967-wpb-82355/"|S1476|en:"Point Hannon, 1967 (WPB 82355), U.S. Coast Guard history"|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=USCGC_Point_Hannon&oldid=1393084877"|S813|+2026-12-29T00:00:00Z/11
 -STATEMENT|Q7866200$8D96000B-076A-435D-88F8-4A3D7249B9A2
-Q7866200|P137|Q11224|P580|+1961-06-14T00:00:00Z/11|P582|+1991-07-27T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=USCGC_Point_Herron&oldid=1385400515"|S813|+2026-12-29T00:00:00Z/11
+Q7866200|P137|Q11224|P580|+1961-06-14T00:00:00Z/11|P582|+1991-07-27T00:00:00Z/11|S854|"https://web.archive.org/web/20080924121436/http://www.uscg.mil/history/webcutters/Point_Herron.pdf"|S1476|en:"Point Herron, 1961 (WPB-82318), U.S. Coast Guard History Program"|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=USCGC_Point_Herron&oldid=1385400515"|S813|+2026-12-29T00:00:00Z/11
 -STATEMENT|Q7866201$5F768D4E-B782-44EA-A649-16A4D3515706
-Q7866201|P137|Q11224|P580|+1962-06-27T00:00:00Z/11|P582|+2001-07-24T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=USCGC_Point_Highland&oldid=1385400517"|S813|+2026-12-29T00:00:00Z/11
+Q7866201|P137|Q11224|P580|+1962-06-27T00:00:00Z/11|P582|+2001-07-24T00:00:00Z/11|S854|"https://web.archive.org/web/20080924121436/http://www.uscg.mil/history/webcutters/Point_Highland.pdf"|S1476|en:"Point Highland, 1962 (WPB-82333), U.S. Coast Guard History Program"|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=USCGC_Point_Highland&oldid=1385400517"|S813|+2026-12-29T00:00:00Z/11
 -STATEMENT|Q7866202$13919D50-2681-4DDA-9621-7DE25CDA6A87
-Q7866202|P137|Q11224|P580|+1960-10-05T00:00:00Z/11|P582|+1991-05-03T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=USCGC_Point_Hope&oldid=1385400523"|S813|+2026-12-29T00:00:00Z/11
+Q7866202|P137|Q11224|P580|+1960-10-05T00:00:00Z/11|P582|+1991-05-03T00:00:00Z/11|S854|"https://web.archive.org/web/20080924121436/http://www.uscg.mil/history/webcutters/Point_Hope.pdf"|S1476|en:"Point Hope, 1960 (WPB-82302), U.S. Coast Guard History Program"|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=USCGC_Point_Hope&oldid=1385400523"|S813|+2026-12-29T00:00:00Z/11
 -STATEMENT|Q7866205$4ECC8BFB-DF2A-49E0-BA5C-97DFF82A9BEC
 Q7866205|P137|Q11224|P580|+1966-07-26T00:00:00Z/11|P582|+1992-01-15T00:00:00Z/11|S854|"http://www.uscg.mil/history/webcutters/Point_Judith.pdf"|S1476|en:"Point Judith, 1966 (WPB 82345), U.S. Coast Guard Cutter History"|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=USCGC_Point_Judith&oldid=1327330415"|S813|+2026-12-29T00:00:00Z/11
 -STATEMENT|Q7866208$072C3104-6827-4E7D-9468-D2B61F50D3F3
-Q7866208|P137|Q11224|P580|+1962-07-18T00:00:00Z/11|P582|+1998-08-03T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=USCGC_Point_Ledge&oldid=1385400556"|S813|+2026-12-29T00:00:00Z/11
+Q7866208|P137|Q11224|P580|+1962-07-18T00:00:00Z/11|P582|+1998-08-03T00:00:00Z/11|S854|"https://web.archive.org/web/20080924121436/http://www.uscg.mil/history/webcutters/Point_Ledge.pdf"|S1476|en:"Point Ledge, 1962 (WPB-82334), U.S. Coast Guard History Program"|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=USCGC_Point_Ledge&oldid=1385400556"|S813|+2026-12-29T00:00:00Z/11
 -STATEMENT|Q7866215$265A0DA8-08AF-4DFA-BD61-AACB62C3F31A
-Q7866215|P137|Q11224|P580|+1962-06-06T00:00:00Z/11|P582|+1992-02-14T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=USCGC_Point_Roberts&oldid=1385400592"|S813|+2026-12-29T00:00:00Z/11
+Q7866215|P137|Q11224|P580|+1962-06-06T00:00:00Z/11|P582|+1992-02-00T00:00:00Z/10|S854|"https://web.archive.org/web/20080924121436/http://www.uscg.mil/history/webcutters/Point_Roberts.pdf"|S1476|en:"Point Roberts, 1962 (WPB-82332), U.S. Coast Guard History Program"|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=USCGC_Point_Roberts&oldid=1385400592"|S813|+2026-12-29T00:00:00Z/11
 -STATEMENT|Q7866217$30462B49-6F8E-4E4A-BD0A-585466E0E010
 Q7866217|P137|Q11224|P580|+1967-04-26T00:00:00Z/11|P582|+1998-07-09T00:00:00Z/11|S854|"http://www.uscg.mil/history/webcutters/Point_Steele.pdf"|S1476|en:"Point Steele, WPB 82359, U.S. Coast Guard Cutter History"|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=USCGC_Point_Steele&oldid=1327489691"|S813|+2026-12-29T00:00:00Z/11
 -STATEMENT|Q7866218$5045B5C1-2A5C-4E94-9C54-ED063D185052
-Q7866218|P137|Q11224|P580|+1961-03-22T00:00:00Z/11|P582|+1995-03-30T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=USCGC_Point_Swift&oldid=1385400602"|S813|+2026-12-29T00:00:00Z/11
+Q7866218|P137|Q11224|P580|+1961-03-22T00:00:00Z/11|P582|+1995-03-30T00:00:00Z/11|S854|"https://web.archive.org/web/20080924121436/http://www.uscg.mil/history/webcutters/Point_Swift.pdf"|S1476|en:"Point Swift, 1961 (WPB-82312), U.S. Coast Guard History Program"|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=USCGC_Point_Swift&oldid=1385400602"|S813|+2026-12-29T00:00:00Z/11
 -STATEMENT|Q7866219$31C334CA-6463-4C4D-A0BC-CCFFE4BB9E47
 Q7866219|P137|Q11224|P580|+1961-09-13T00:00:00Z/11|P582|+1992-03-13T00:00:00Z/11|S854|"https://www.history.uscg.mil/Browse-by-Topic/Assets/Water/All/Article/2541941/point-thatcher-1961-wpb-82314/"|S1476|en:"Point Thatcher, 1961 (WPB 82314), U.S. Coast Guard history"|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=USCGC_Point_Thatcher&oldid=1385400608"|S813|+2026-12-29T00:00:00Z/11
 -STATEMENT|Q7866220$80B2D3B7-CD88-4044-88C2-8AA512A19502
-Q7866220|P137|Q11224|P580|+1961-03-15T00:00:00Z/11|P582|+1991-06-12T00:00:00Z/11|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=USCGC_Point_Verde&oldid=1385400613"|S813|+2026-12-29T00:00:00Z/11
+Q7866220|P137|Q11224|P580|+1961-03-15T00:00:00Z/11|P582|+1991-06-12T00:00:00Z/11|S854|"https://web.archive.org/web/20080924121436/http://www.uscg.mil/history/webcutters/Point_Verde.pdf"|S1476|en:"Point Verde, 1961 (WPB-82311), U.S. Coast Guard History Program"|S143|Q328|S4656|"https://en.wikipedia.org/w/index.php?title=USCGC_Point_Verde&oldid=1385400613"|S813|+2026-12-29T00:00:00Z/11
 -STATEMENT|Q7866225$E0A10151-68EC-4349-8AC3-632263BD2ABC
 -STATEMENT|Q7866228$E88735C3-9E26-4193-9432-6D1AF30538D8
 -STATEMENT|Q7866230$BC6698E0-95E2-4825-9CAE-0A8E9FA87E6D
