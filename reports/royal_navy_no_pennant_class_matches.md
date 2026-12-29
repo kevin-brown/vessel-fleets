@@ -18,20 +18,20 @@ A match needs both: the Wikidata item's class label contains the uboat.net class
 
 | Category | Items | Meaning |
 |---|---|---|
-| Name and class match | 106 | Candidates. Need checking before any pennant is added. |
+| Name and class match | 105 | Candidates. Need checking before any pennant is added. |
 | Pre-1900 class with the same name | 14 | Probably a different ship. CSV only. |
 | Class matches, type differs | 17 | Probably a different ship. CSV only. |
 | Type only (weak) | 71 | Only the generic type word agrees. Not a match. CSV only. |
 | Name only, no class label cached | 481 | Needs a class label before it can be matched. CSV only. |
 | Class conflicts | 668 | Probably a different ship. CSV only. |
-| Confirmed by user (spot check) | 19 | Checked and confirmed. See the Confirmed section. |
+| Confirmed by user (spot check) | 20 | Checked and confirmed. See the Confirmed section. |
 | Rejected by user (spot check) | 3 | Checked and not a match. CSV only. |
 | No uboat.net name match | 3675 | CSV only. |
 | **Total** | **5054** | |
 
 The full list for all 5,054 items is in `reports/royal_navy_no_pennant_class_matches.csv`.
 
-## Confirmed by user (19)
+## Confirmed by user (20)
 
 Confirmed in a spot check. Each Wikidata item and uboat.net ship is recorded in `reports/royal_navy_sourced_pennants.csv`, with status `new_pennant`. Nothing has been written to Wikidata, and no QuickStatements batch has been made.
 
@@ -39,6 +39,7 @@ Confirmed in a spot check. Each Wikidata item and uboat.net ship is recorded in 
 |---|---|---|---|---|---|---|
 | Q1565446 | HMS Sunfish | S-class submarine | [3428.html](https://uboat.net/allies/warships/ship/3428.html) | S | Submarine | N 81 |
 | Q1030246 | HMS Sealion | S-class submarine | [3422.html](https://uboat.net/allies/warships/ship/3422.html) | S | Submarine | N 72 |
+| Q5633661 | HMS P39 | British U-class submarine | [3549.html](https://uboat.net/allies/warships/ship/3549.html) | U | Submarine | P 39 |
 | Q130583113 | HMS Exe | River-class frigate | [94.html](https://uboat.net/allies/warships/ship/94.html) | River | Frigate | K 92 |
 | Q130583118 | HMS Kale | River-class frigate | [98.html](https://uboat.net/allies/warships/ship/98.html) | River | Frigate | K 241 |
 | Q130583122 | HMS Ness | River-class frigate | [102.html](https://uboat.net/allies/warships/ship/102.html) | River | Frigate | K 219 |
@@ -66,13 +67,14 @@ Built from the confirmed pairs above. Each Wikidata class label is matched to th
 | River-class frigate | River | Frigate | 13 | yes (frigate) |
 | Grimsby-class sloop-of-war | Grimsby | Sloop | 2 | yes (sloop) |
 | S-class submarine | S | Submarine | 2 | yes (submarine) |
+| British U-class submarine | U | Submarine | 1 | yes (submarine) |
 | Loch-class frigate | Loch | Frigate | 1 | yes (frigate) |
 | O and P-class destroyer | P | Destroyer | 1 | yes (destroyer) |
 
-These 5 label-to-type pairs come from 19 confirmed items. Other classes, such as Tribal, Hunt, Flower, Black Swan, Arethusa, Dido and Royal Sovereign, have no confirmation yet and are not mapped. A label can match a type word without being the same class, so each new match still needs a confirmation.
+These 6 label-to-type pairs come from 20 confirmed items. Other classes, such as Tribal, Hunt, Flower, Black Swan, Arethusa, Dido and Royal Sovereign, have no confirmation yet and are not mapped. A label can match a type word without being the same class, so each new match still needs a confirmation.
 
 
-## Name and class match (106)
+## Name and class match (105)
 
 | Wikidata item | Wikidata name | Wikidata class | uboat.net ship | uboat.net class | uboat.net type | uboat.net pennant | Flags |
 |---|---|---|---|---|---|---|---|
@@ -130,7 +132,6 @@ These 5 label-to-type pairs come from 19 confirmed items. Other classes, such as
 | Q118875956 | HMS Mull of Galloway | Beachy Head-class repair ship | [7316.html](https://uboat.net/allies/warships/ship/7316.html) | Beachy Head | Repair Ship | F 26 | already linked to this item in the sourced CSV |
 | Q118875759 | HMS Mull Of Kintyre | Beachy Head-class repair ship | [7328.html](https://uboat.net/allies/warships/ship/7328.html) | Beachy Head | Repair Ship | F 86 | already linked to this item in the sourced CSV |
 | Q22115614 | HMS Oakham Castle | Castle-class corvette | [75.html](https://uboat.net/allies/warships/ship/75.html) | Castle | Corvette | K 530 | already linked to this item in the sourced CSV |
-| Q5633661 | HMS P39 | British U-class submarine | [3549.html](https://uboat.net/allies/warships/ship/3549.html) | U | Submarine | P 39 | uboat row linked to a different item (Q123739283) |
 | Q11861023 | HMS Pytchley | Hunt-class destroyer | [4626.html](https://uboat.net/allies/warships/ship/4626.html) | Hunt (Type I) | Escort destroyer | L 92 | already linked to this item in the sourced CSV |
 | Q11861026 | HMS Quantock | Hunt-class destroyer | [4627.html](https://uboat.net/allies/warships/ship/4627.html) | Hunt (Type I) | Escort destroyer | L 58 | already linked to this item in the sourced CSV |
 | Q11861031 | HMS Rockwood | Hunt-class destroyer | [4689.html](https://uboat.net/allies/warships/ship/4689.html) | Hunt (Type III) | Escort destroyer | L 39 | already linked to this item in the sourced CSV |

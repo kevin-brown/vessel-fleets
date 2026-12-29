@@ -490,7 +490,7 @@ No uboat.net name match,Q5633643,HMS Otway,Odin-class submarine,,,,,,,0,,
 "Name only, no class label",Q5633658,HMS P36,,3546,P 36,U,Submarine,P 36,1 Apr 1942,1,1,Q123739283
 "Name only, no class label",Q5633656,HMS P33,,3543,P 33,U,Submarine,P 33,Aug 1941,1,1,Q123739283
 "Name only, no class label",Q5633660,HMS P38,,3548,P 38,U,Submarine,P 38,23 Feb 1942,1,1,Q123739283
-Name and class match,Q5633661,HMS P39,British U-class submarine,3549,P 39,U,Submarine,P 39,26 Mar 1942,1,1,Q123739283
+Confirmed by user (spot check),Q5633661,HMS P39,British U-class submarine,3549,P 39,U,Submarine,P 39,26 Mar 1942,1,0,Q5633661
 "Name only, no class label",Q5633664,HMS P48,,3555,P 48,U,Submarine,P 48,25 Dec 1942,1,1,Q123739283
 No uboat.net name match,Q5634154,HMS S1,S-class submarine,,,,,,,0,,
 Name and class match,Q5634726,HMS Ultor,U-class submarine,3558,Ultor,U,Submarine,P 53,,1,1,Q5634726

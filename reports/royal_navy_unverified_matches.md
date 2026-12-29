@@ -13,7 +13,7 @@ Rows are grouped in three parts:
 | Wikidata item | Wikidata name | Wikidata class | uboat.net ship | uboat.net name | uboat.net class | uboat.net type | uboat.net pennant | Note |
 |---|---|---|---|---|---|---|---|---|
 
-## 2a. Next class check: U-class and Loch-class (24)
+## 2a. Next class check: U-class and Loch-class (23)
 
 These are the next classes to test, because each maps one Wikidata label to one uboat.net class. The mapping will be extended from whichever of these you confirm.
 
@@ -27,7 +27,6 @@ These are the next classes to test, because each maps one Wikidata label to one 
 | [Q130596712](https://www.wikidata.org/wiki/Q130596712) | HMS Loch Tarbert | Loch-class frigate | [250](https://uboat.net/allies/warships/ship/250.html) | Loch Tarbert | Loch | Frigate | K 431 | no dated source |
 | [Q130596734](https://www.wikidata.org/wiki/Q130596734) | HMS Loch Tralaig | Loch-class frigate | [251](https://uboat.net/allies/warships/ship/251.html) | Loch Tralaig | Loch | Frigate | K 655 | no dated source |
 | [Q130596770](https://www.wikidata.org/wiki/Q130596770) | HMS Loch Veyatie | Loch-class frigate | [7819](https://uboat.net/allies/warships/ship/7819.html) | Loch Veyatie | Loch | Frigate | K 658 | no dated source |
-| [Q5633661](https://www.wikidata.org/wiki/Q5633661) | HMS P39 | British U-class submarine | [3549](https://uboat.net/allies/warships/ship/3549.html) | P 39 | U | Submarine | P 39 | no dated source |
 | [Q5634729](https://www.wikidata.org/wiki/Q5634729) | HMS Ultimatum | U-class submarine | [3544](https://uboat.net/allies/warships/ship/3544.html) | Ultimatum | U | Submarine | P 34 | no dated source |
 | [Q5634726](https://www.wikidata.org/wiki/Q5634726) | HMS Ultor | U-class submarine | [3558](https://uboat.net/allies/warships/ship/3558.html) | Ultor | U | Submarine | P 53 | no dated source |
 | [Q5634728](https://www.wikidata.org/wiki/Q5634728) | HMS Umbra | U-class submarine | [3545](https://uboat.net/allies/warships/ship/3545.html) | Umbra | U | Submarine | P 35 | no dated source |
