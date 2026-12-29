@@ -5,7 +5,7 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
 - Known (mapped to one uboat.net class): 59
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 564
+- Unknown: 563
 - uboat.net classes in the sourced CSV: 155
 - uboat.net classes with a known Wikidata counterpart: 61
 
@@ -84,7 +84,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | Wikidata class | Item | Items in upload |
 |---|---|---|
 | Acasta-class destroyer | [Q338135](https://www.wikidata.org/wiki/Q338135) | 17 |
-| Acute-class gun-brig | [Q118274578](https://www.wikidata.org/wiki/Q118274578) | 15 |
 | K-class submarine | [Q2296558](https://www.wikidata.org/wiki/Q2296558) | 15 |
 | Beagle-class destroyer | [Q812904](https://www.wikidata.org/wiki/Q812904) | 15 |
 | Amphion-class submarine | [Q1462910](https://www.wikidata.org/wiki/Q1462910) | 15 |
@@ -868,6 +867,7 @@ The user has ruled these out because they predate the uboat.net WWII coverage.
 | Cyrus-class post ship ([Q5201054](https://www.wikidata.org/wiki/Q5201054)) | 16 | Ruled out by the user as too early. Note: one item is linked in the CSV to the uboat.net River class (Bann or Tay). Other item names match CSV ships in other classes (Erne in Black Swan, Hind in Modified Black Swan, Larne in Algerine). The overlap was not resolved before ruling out. |
 | Lively-class fifth-rate frigate ([Q6658180](https://www.wikidata.org/wiki/Q6658180)) | 16 | Ruled out by the user as too early. Note: the class dates from the early 19th century. Some item names match CSV ships in other classes (Nymphe in Modified Black Swan, Hussar in Halcyon, Sirius in Dido, Undaunted in U, Lively in L, Laurel). None of the items is linked. The overlap was not resolved before ruling out. |
 | Type 23 frigate ([Q1264384](https://www.wikidata.org/wiki/Q1264384)) | 16 | Ruled out by the user as too late. Note: the items are postwar frigates (Lancaster, Marlborough, Argyll, Iron Duke and others). Some names match CSV ships in other classes (Lancaster, Richmond and St Albans in Town; Kent; Montrose in Admiralty Leader; Westminster in Admiralty V and W). None of the items is linked. |
+| Acute-class gun-brig ([Q118274578](https://www.wikidata.org/wiki/Q118274578)) | 15 | Ruled out by the user as too early. Note: the class dates from the early 19th century. Two item names match CSV ships in other classes (Acute in Algerine, Spiteful in S). None of the items is linked. The overlap was not resolved before ruling out. |
 
 ## Possible matches (name only, type differs)
 
