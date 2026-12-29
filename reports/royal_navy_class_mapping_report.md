@@ -5,7 +5,7 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
 - Known (mapped to one uboat.net class): 62
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 545
+- Unknown: 544
 - uboat.net classes in the sourced CSV: 155
 - uboat.net classes with a known Wikidata counterpart: 66
 
@@ -86,7 +86,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 
 | Wikidata class | Item | Items in upload |
 |---|---|---|
-| Gibraltar Group | [Q111942302](https://www.wikidata.org/wiki/Q111942302) | 12 |
 | Clemson-class destroyer | [Q1100454](https://www.wikidata.org/wiki/Q1100454) | 12 |
 | R-class submarine | [Q732680](https://www.wikidata.org/wiki/Q732680) | 12 |
 | Type 42 guided missile destroyer | [Q1545471](https://www.wikidata.org/wiki/Q1545471) | 12 |
@@ -866,6 +865,7 @@ The user has ruled these out because they predate the uboat.net WWII coverage.
 | Conquest-class gun-brig ([Q131367555](https://www.wikidata.org/wiki/Q131367555)) | 12 | Ruled out by the user as too early. Note: the class dates from the early 19th century. Some item names match CSV ships in other classes (Aimwell in Favourite, which is linked; Teazer in T destroyer; Force in MS Trawler). The overlap was not resolved before ruling out. |
 | Driver-class paddle sloop ([Q60791493](https://www.wikidata.org/wiki/Q60791493)) | 12 | Ruled out by the user as too early. Note: the class dates from the 1820s to 1840s. Some item names match CSV ships in other classes (Vixen and Virago in V destroyer; Styx in Algerine; Thunderbolt in T; Spiteful in S; Sphinx in Halcyon). One item is linked in the CSV to the uboat.net Algerine class. The overlap was not resolved before ruling out. |
 | Oberon-class submarine ([Q1124859](https://www.wikidata.org/wiki/Q1124859)) | 13 | Ruled out as too late for uboat.net. Note: six item names match uboat.net O class (class 43) ships (Oberon, Odin, Olympus, Orpheus, Osiris, Otus), but the pennants differ. Wikidata gives S09 to S18 (postwar Oberon class), and uboat.net gives N pennants for the same names. None of the items is linked. |
+| Gibraltar Group ([Q111942302](https://www.wikidata.org/wiki/Q111942302)) | 12 | Ruled out by the user as too early. Note: the group dates from the 1700s. Some item names match CSV ships in other classes (Hind in Modified Black Swan; Lively in L; Success in S destroyer; Rose in Flower; Solebay in Battle; Seahorse in S; Speedwell in Halcyon). None of the items is linked. The overlap was not resolved before ruling out. |
 
 ## Possible matches (name only, type differs)
 
