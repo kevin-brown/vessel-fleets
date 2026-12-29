@@ -55,3 +55,11 @@ These are suggestions from general knowledge. None has been checked against the 
 - The same sources as the ship's dates, which usually give the name at each period.
 
 **Blocked for automated access:** the Dreadnought Project, Three Decks and uboat.net refuse crawlers. Ask the user to open these pages and share screenshots or text.
+
+## Sourcing progress
+
+- **Operator statements, batch ready:** `reports/next_quickstatements.txt` (100 lines) replaces the Royal Navy operator statement on 50 current ships. Each new statement cites the official Royal Navy or MoD page the ship's Wikipedia article uses. Those pages are listed in `reports/royal_navy_operator_sources.csv`.
+- **Start dates:** the new statements keep each ship's existing start date. Many cited pages are news items, which show the ship is Royal Navy but not always her commissioning date. Those dates still need a date source.
+- **Removing the Wikipedia import:** QuickStatements can't remove one reference from a statement. The batch does it by removing each statement and adding a new one, so the statement IDs change. I checked the QuickStatements help page but couldn't load it. The only removal syntax the skill documents is `-STATEMENT`, and I found no documented way to delete a single reference.
+- **Not yet sourced:** Ambush, Astute, Blazer, Daring, Dauntless, Duncan, Scott, Vanguard and Victory have no live official page. Protector and Stirling Castle have no Wikipedia article.
+- **Historic ships:** the other operator statements on the ships in this report have not been started.
