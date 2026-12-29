@@ -930,6 +930,7 @@ Additional pair rejected by the user later:
 | [Q5634107](https://www.wikidata.org/wiki/Q5634107) | [uboat.net 3226](https://uboat.net/allies/warships/ship/3226.html) (Rothesay, Bangor, J 19) | Rejected by the user as not the same ship. |
 | [Q5634591](https://www.wikidata.org/wiki/Q5634591) | [uboat.net 3229](https://uboat.net/allies/warships/ship/3229.html) (Tenby, Bangor, J 34) | Rejected by the user as not the same ship. |
 | [Q11713346](https://www.wikidata.org/wiki/Q11713346) | [uboat.net 6506](https://uboat.net/allies/warships/ship/6506.html) (Fitzroy (i), Hunt, J 03) | Rejected by the user as not the same ship. The item is Fitzroy (ii), uboat.net 5659 (K 553), which is linked separately. |
+| [Q5631674](https://www.wikidata.org/wiki/Q5631674) | [uboat.net 4305](https://uboat.net/allies/warships/ship/4305.html) (Brighton, Town, I 08) | Rejected by the user as not the same ship. |
 
 ## Match status of ships from uboat.net class pages
 
