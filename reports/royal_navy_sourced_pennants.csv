@@ -2503,7 +2503,7 @@ Spanker,Algerine,Turbine engined,J 226,https://uboat.net/allies/warships/ship/37
 Squirrel,Algerine,Turbine engined,J 301,https://uboat.net/allies/warships/ship/3779.html,24 Jul 1945,,https://uboat.net/allies/warships/class/140.html,no,,,name_collision (ambiguous: 7 Wikidata items share this name)
 Vestal,Algerine,Turbine engined,J 215,https://uboat.net/allies/warships/ship/3780.html,26 Jul 1945,,https://uboat.net/allies/warships/class/140.html,no,,,name_collision (ambiguous: 6 Wikidata items share this name)
 Bangor,Bangor,Diesel engined,J 00,https://uboat.net/allies/warships/ship/3166.html,,,https://uboat.net/allies/warships/class/132.html,no,,,not_on_wikidata
-Blackpool,Bangor,Diesel engined,J 27,https://uboat.net/allies/warships/ship/3167.html,,,https://uboat.net/allies/warships/class/132.html,no,Q5631587,F77,conflict
+Blackpool,Bangor,Diesel engined,J 27,https://uboat.net/allies/warships/ship/3167.html,,"Rejected by user: Wikidata item Q5631587 is not the same ship as uboat.net ship 3167 (Blackpool, Bangor, J 27). Link removed.",https://uboat.net/allies/warships/class/132.html,no,,,not_checked
 Bridlington,Bangor,Diesel engined,J 65,https://uboat.net/allies/warships/ship/3168.html,,,https://uboat.net/allies/warships/class/132.html,no,,,not_on_wikidata
 Bridport,Bangor,Diesel engined,J 50,https://uboat.net/allies/warships/ship/3169.html,,,https://uboat.net/allies/warships/class/132.html,no,,,not_on_wikidata
 Bayfield,Bangor,Reciprocating engined,J 08,https://uboat.net/allies/warships/ship/3170.html,,Became HMCS Bayfield,https://uboat.net/allies/warships/class/132.html,no,,,not_on_wikidata
