@@ -3,11 +3,11 @@
 Wikipedia ship classes here are the Wikidata vessel-class items (property P289) on the Royal Navy ship items in the uploaded file, labelled from the uploaded class labels file. A class counts as known only where a user-confirmed Wikidata pair shows which uboat.net class it corresponds to. Everything else is unknown.
 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
-- Known (mapped to one uboat.net class): 71
+- Known (mapped to one uboat.net class): 72
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 475
+- Unknown: 474
 - uboat.net classes in the sourced CSV: 155
-- uboat.net classes with a known Wikidata counterpart: 76
+- uboat.net classes with a known Wikidata counterpart: 77
 
 ## Known Wikidata class to uboat.net class
 
@@ -73,6 +73,7 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | S-class destroyer (also includes submarines) | [Q3792326](https://www.wikidata.org/wiki/Q3792326) | Admiralty S | 59 |
 | S-class submarine | [Q1785843](https://www.wikidata.org/wiki/Q1785843) | S | 44 |
 | S-class submarine (US S-1 class) | [Q1530956](https://www.wikidata.org/wiki/Q1530956) | S-1 | 6 |
+| Shoreham-class sloop | [Q4353274](https://www.wikidata.org/wiki/Q4353274) | Shoreham | 7 |
 | Southampton-class light cruiser | [Q3493468](https://www.wikidata.org/wiki/Q3493468) | Southampton | 3 |
 | T-class submarine | [Q2299009](https://www.wikidata.org/wiki/Q2299009) | T | 49 |
 | Town-class destroyer | [Q2976015](https://www.wikidata.org/wiki/Q2976015) | Town | 37 |
@@ -95,7 +96,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 
 | Wikidata class | Item | Items in upload |
 |---|---|---|
-| Shoreham-class sloop | [Q4353274](https://www.wikidata.org/wiki/Q4353274) | 7 |
 | Yarrow R-class destroyer | [Q8049570](https://www.wikidata.org/wiki/Q8049570) | 7 |
 | Admiralty type flotilla leader | [Q72268](https://www.wikidata.org/wiki/Q72268) | 7 |
 | Mersey-class naval trawler | [Q16039155](https://www.wikidata.org/wiki/Q16039155) | 7 |
