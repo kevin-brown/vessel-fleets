@@ -5,7 +5,7 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
 - Known (mapped to one uboat.net class): 59
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 568
+- Unknown: 566
 - uboat.net classes in the sourced CSV: 155
 - uboat.net classes with a known Wikidata counterpart: 61
 
@@ -84,8 +84,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | Wikidata class | Item | Items in upload |
 |---|---|---|
 | Acasta-class destroyer | [Q338135](https://www.wikidata.org/wiki/Q338135) | 17 |
-| Roebuck-class fifth-rate frigate | [Q2161384](https://www.wikidata.org/wiki/Q2161384) | 16 |
-| Cyrus-class post ship | [Q5201054](https://www.wikidata.org/wiki/Q5201054) | 16 |
 | Lively-class fifth-rate frigate | [Q6658180](https://www.wikidata.org/wiki/Q6658180) | 16 |
 | Type 23 frigate | [Q1264384](https://www.wikidata.org/wiki/Q1264384) | 16 |
 | Acute-class gun-brig | [Q118274578](https://www.wikidata.org/wiki/Q118274578) | 15 |
@@ -868,6 +866,8 @@ The user has ruled these out because they predate the uboat.net WWII coverage.
 | Coventry-class sixth-rate frigate ([Q5179033](https://www.wikidata.org/wiki/Q5179033)) | 18 | Ruled out by the user as too early. Note: the class dates from the 18th century. Some item names match CSV ships in other classes (Hind and Actaeon in Modified Black Swan, Active in A, Boreas in B, Coventry in Ceres, Hussar in Halcyon). None of the items is linked. The overlap was not resolved before ruling out. |
 | 1733 Establishment Group ([Q131375595](https://www.wikidata.org/wiki/Q131375595)) | 16 | Ruled out by the user as too early. Note: the group dates from the 1730s. Some item names match CSV ships in other classes (Success, Tartar, Rye, Lively, Rose, Solebay, Bridgewater and Winchelsea). None of the items is linked. The overlap was not resolved before ruling out. |
 | Merlin-class ship-sloop ([Q122007259](https://www.wikidata.org/wiki/Q122007259)) | 16 | Ruled out by the user as too early. Note: some item names match CSV ships in other classes (Martin in M, Fly and Albacore in Algerine, Cygnet and Pheasant in Modified Black Swan, Rose in Flower). None of the items is linked. The overlap was not resolved before ruling out. |
+| Roebuck-class fifth-rate frigate ([Q2161384](https://www.wikidata.org/wiki/Q2161384)) | 16 | Ruled out by the user as too early. Note: the class dates from the early 19th century. Some item names match CSV ships in other classes (Serapis in S, Assurance in A, Actaeon in Modified Black Swan, Regulus in Algerine, Janus in J, Ulysses in U). None of the items is linked. The overlap was not resolved before ruling out. |
+| Cyrus-class post ship ([Q5201054](https://www.wikidata.org/wiki/Q5201054)) | 16 | Ruled out by the user as too early. Note: one item is linked in the CSV to the uboat.net River class (Bann or Tay). Other item names match CSV ships in other classes (Erne in Black Swan, Hind in Modified Black Swan, Larne in Algerine). The overlap was not resolved before ruling out. |
 
 ## Possible matches (name only, type differs)
 
