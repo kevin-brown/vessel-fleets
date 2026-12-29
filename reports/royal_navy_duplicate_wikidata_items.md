@@ -85,8 +85,8 @@ uboat.net row: [94](https://uboat.net/allies/warships/ship/94.html), class River
 
 | Wikidata item | Wikidata name | Wikidata class | Match | Items sharing this uboat.net row |
 |---|---|---|---|---|
-| [Q130583113](https://www.wikidata.org/wiki/Q130583113) | HMS Exe | River-class frigate | Name and class match | 2 |
-| [Q11860971](https://www.wikidata.org/wiki/Q11860971) | HMS Exe | River-class destroyer | Class matches, type differs | 2 |
+| [Q130583113](https://www.wikidata.org/wiki/Q130583113) | HMS Exe | River-class frigate | Confirmed by user (spot check) | 1 |
+| [Q11860971](https://www.wikidata.org/wiki/Q11860971) | HMS Exe | River-class destroyer | Class matches, type differs | 1 |
 
 ## 7. HMS Kale (2 items)
 

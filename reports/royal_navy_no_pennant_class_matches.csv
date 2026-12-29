@@ -766,7 +766,7 @@ No uboat.net name match,Q17194068,HMS Warrior,1942 Design Light Fleet Carrier,,,
 No uboat.net name match,Q129990135,HMS Flora,,,,,,,,0,,
 Name and class match,Q130400961,HMS Glenarm,River-class frigate,124,Glenarm,River,Frigate,K 258,,1,1,Q130400961
 Name and class match,Q130583110,HMS Derg,River-class frigate,119,Derg,River,Frigate,K 257,,1,1,Q130583110
-Name and class match,Q130583113,HMS Exe,River-class frigate,94,Exe,River,Frigate,K 92,,1,2,
+Confirmed by user (spot check),Q130583113,HMS Exe,River-class frigate,94,Exe,River,Frigate,K 92,,1,1,Q130583113
 Name and class match,Q130583118,HMS Kale,River-class frigate,98,Kale,River,Frigate,K 241,,1,2,
 Name and class match,Q130583122,HMS Ness,River-class frigate,102,Ness,River,Frigate,K 219,,1,2,
 Name and class match,Q130583134,HMS Rother,River-class frigate,90,Rother,River,Frigate,K 224,,1,2,
@@ -2613,7 +2613,7 @@ Class conflicts,Q11860958,HMS Cygnet,D-class destroyer,3929,Cygnet,Modified Blac
 No uboat.net name match,Q11860959,HMS Dee,River-class destroyer,,,,,,,0,,
 Name and class match,Q11860963,HMS Easton,Hunt-class destroyer,4677,Easton,Hunt (Type III),Escort destroyer,L 09,,1,1,Q11860963
 "Name only, no class label",Q11860970,HMS Erne,,3913,Erne,Black Swan,Sloop,U 03,,1,2,
-"Class matches, type differs",Q11860971,HMS Exe,River-class destroyer,94,Exe,River,Frigate,K 92,,1,2,
+"Class matches, type differs",Q11860971,HMS Exe,River-class destroyer,94,Exe,River,Frigate,K 92,,1,1,Q130583113
 No uboat.net name match,Q11860974,HMS Foam,D-class destroyer,,,,,,,0,,
 Name and class match,Q11860972,HMS Fernie,Hunt-class destroyer,4620,Fernie,Hunt (Type I),Escort destroyer,L 11,,1,1,Q11860972
 No uboat.net name match,Q11860973,HMS Foyle,,,,,,,,0,,
