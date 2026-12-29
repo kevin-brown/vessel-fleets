@@ -4271,7 +4271,7 @@ Class conflicts,Q131377191,HMS Alderney,1741 Establishment Group,3618,Alderney,A
 No uboat.net name match,Q131377459,HMS Phoenix,1741 Establishment Group,,,,,,,0,,
 No uboat.net name match,Q131377463,HMS Wager,,,,,,,,0,,
 No uboat.net name match,Q131377468,HMS Shoreham,1741 Establishment Group,,,,,,,0,,
-"Name only, no class label",Q131377474,HMS Bridgewater,,3878,Bridgewater,Bridgewater,Sloop,L 01 / U 01,,1,4,
+"Name only, no class label",Q131377474,HMS Bridgewater,,3878,Bridgewater,Bridgewater,Sloop,L 01 / U 01,,1,4,Q5631675
 No uboat.net name match,Q131377477,HMS Glasgow,1741 Establishment Group,,,,,,,0,,
 Class conflicts,Q131377482,HMS Triton,1741 Establishment Group,3484,Triton,T,Submarine,N 15,18 Dec 1940,1,2,Q1560034
 No uboat.net name match,Q131377486,HMS Mercury,,,,,,,,0,,
@@ -4285,7 +4285,7 @@ Class conflicts,Q131377587,HMS Boston,1745 Establishment; 1745 Establishment Gro
 Class conflicts,Q131377604,HMS Penelope,Porcupine-class post ship,4007,Penelope,Arethusa,Light cruiser,97,18 Feb 1944,1,3,Q4354260
 "Name only, no class label",Q131379198,HMS Myrmidon,,3837,Myrmidon,Algerine,Minesweeper,J 454,,1,2,
 "Name only, no class label",Q131379230,HMS Sapphire,,6468,Sapphire,No specific class (ASW Trawler),ASW Trawler,T 27,,1,4,
-"Name only, no class label",Q135959569,HMS Bridgewater,,3878,Bridgewater,Bridgewater,Sloop,L 01 / U 01,,1,4,
+"Name only, no class label",Q135959569,HMS Bridgewater,,3878,Bridgewater,Bridgewater,Sloop,L 01 / U 01,,1,4,Q5631675
 No uboat.net name match,Q359623,HMS Enterprise,,,,,,,,0,,
 "Name only, no class label",Q608339,HMS Hussar,,3667,Hussar,Halcyon,Minesweeper,J 82,27 Aug 1944,1,4,
 "Name only, no class label",Q647905,HMS Hussar,,3667,Hussar,Halcyon,Minesweeper,J 82,27 Aug 1944,1,4,
@@ -4593,7 +4593,7 @@ No uboat.net name match,Q16222762,HMS Poulette,,,,,,,,0,,
 No uboat.net name match,Q16224224,HNLMS Alliantie,,,,,,,,0,,
 No uboat.net name match,Q16224231,HMS Fowey,,,,,,,,0,,
 No uboat.net name match,Q16984482,HMS Flamborough,1719 Establishment Group; Flamborough Group,,,,,,,0,,
-"Name only, no class label",Q17513128,HMS Bridgewater,,3878,Bridgewater,Bridgewater,Sloop,L 01 / U 01,,1,4,
+"Name only, no class label",Q17513128,HMS Bridgewater,,3878,Bridgewater,Bridgewater,Sloop,L 01 / U 01,,1,4,Q5631675
 Class conflicts,Q18162952,HMS Vestal,Vestal-class sixth-rate frigate,3780,Vestal,Algerine,Minesweeper,J 215,26 Jul 1945,1,1,
 No uboat.net name match,Q18750912,HMS Aldborough,,,,,,,,0,,
 No uboat.net name match,Q20313215,HMS Aldborough,1741 Establishment Group,,,,,,,0,,
@@ -4698,7 +4698,7 @@ No uboat.net name match,Q113372117,HMS Looe,1694 Programme Group,,,,,,,0,,
 No uboat.net name match,Q113372128,HMS Gosport,,,,,,,,0,,
 "Name only, no class label",Q113372201,HMS Poole,,3225,Poole,Bangor,Minesweeper,J 147,,1,1,Q113372201
 "Name only, no class label",Q113380220,HMS Ludlow,,4290,Ludlow,Town,Destroyer,G 57,,1,1,Q113380220
-"Name only, no class label",Q113380346,HMS Bridgewater,,3878,Bridgewater,Bridgewater,Sloop,L 01 / U 01,,1,4,
+"Name only, no class label",Q113380346,HMS Bridgewater,,3878,Bridgewater,Bridgewater,Sloop,L 01 / U 01,,1,4,Q5631675
 No uboat.net name match,Q113396028,HMS Fowey,,,,,,,,0,,
 "Name only, no class label",Q113396042,HMS Falcon,,7563,Falcon,No specific class (Tug),Tug,W 129,,1,4,
 Class conflicts,Q115802916,HMS Hussar,Lively-class fifth-rate frigate; Lively-class frigate,3667,Hussar,Halcyon,Minesweeper,J 82,27 Aug 1944,1,4,
