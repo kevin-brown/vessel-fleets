@@ -5,7 +5,7 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
 - Known (mapped to one uboat.net class): 56
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 611
+- Unknown: 610
 - uboat.net classes in the sourced CSV: 155
 - uboat.net classes with a known Wikidata counterpart: 55
 
@@ -92,7 +92,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | 1745 Establishment Group | [Q4552789](https://www.wikidata.org/wiki/Q4552789) | 42 |
 | Vengeur-class third-rate ship of the line | [Q4267740](https://www.wikidata.org/wiki/Q4267740) | 40 |
 | Buckley-class destroyer escort | [Q999831](https://www.wikidata.org/wiki/Q999831) | 40 |
-| Cricket-class destroyer | [Q15424605](https://www.wikidata.org/wiki/Q15424605) | 35 |
 | L-class submarine | [Q2520129](https://www.wikidata.org/wiki/Q2520129) | 34 |
 | H-class submarine | [Q2975881](https://www.wikidata.org/wiki/Q2975881) | 34 |
 | Cormorant-class sloop-of-war | [Q5170990](https://www.wikidata.org/wiki/Q5170990) | 33 |
@@ -873,6 +872,7 @@ The user has ruled these out because they predate the uboat.net WWII coverage.
 | S-class submarine ([Q2975986](https://www.wikidata.org/wiki/Q2975986)) | 1 | Predates uboat.net's WWII coverage (HMS S1), so not on uboat.net. Not the same as the S-class submarine Q1785843, which is linked to uboat.net class S. |
 | E-class submarine ([Q2590674](https://www.wikidata.org/wiki/Q2590674)) | 50 | Predates uboat.net's WWII coverage (WWI E-class boats such as E1 to E19), so not on uboat.net. |
 | C-class submarine ([Q2657561](https://www.wikidata.org/wiki/Q2657561)) | 37 | Predates uboat.net's WWII coverage (WWI C-class boats such as C21 to C28), so not on uboat.net. |
+| Cricket-class destroyer ([Q15424605](https://www.wikidata.org/wiki/Q15424605)) | 35 | Predates uboat.net's WWII coverage (WWI-era torpedo boats such as TB 2 to TB 23), so not on uboat.net. |
 
 ## Possible matches (name only, type differs)
 
