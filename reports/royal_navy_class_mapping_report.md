@@ -854,7 +854,7 @@ Each uboat.net class in the sourced CSV, with its number of ships. Marked as hav
 
 A class is likely when the uboat.net class name equals the Wikidata class name, and the uboat.net type (from its class page) agrees with the type word in the Wikidata label. Nothing here is linked or confirmed. Each sample pair is one unlinked Wikidata item with the same name as an unlinked uboat.net ship in the matching class. Please confirm one sample per class before any class is used for matching.
 
-Likely pairs: 16. With a sample ship: 0. Without: 16.
+Likely pairs: 15. With a sample ship: 0. Without: 15.
 
 Rows whose sample pair the user has confirmed or rejected have been removed from this list. The 29 rows left have no sample ship yet.
 
@@ -862,7 +862,6 @@ Rows whose sample pair the user has confirmed or rejected have been removed from
 |---|---|---|---|---|---|---|
 | Admiralty M-class destroyer ([Q359276](https://www.wikidata.org/wiki/Q359276)) | 82 | M | Destroyer | none found | none found | |
 | N-class destroyer ([Q11237019](https://www.wikidata.org/wiki/Q11237019)) | 3 | N | Destroyer | none found | none found | |
-| V-class submarine ([Q2976020](https://www.wikidata.org/wiki/Q2976020)) | 2 | V | Submarine | none found | none found | |
 | Caledon-class light cruiser ([Q4273039](https://www.wikidata.org/wiki/Q4273039)) | 2 | Caledon | Light cruiser | none found | none found | |
 | Egret-class sloop-of-war ([Q891662](https://www.wikidata.org/wiki/Q891662)) | 2 | Egret | Sloop | none found | none found | |
 | Bittern-class sloop-of-war ([Q4919054](https://www.wikidata.org/wiki/Q4919054)) | 2 | Bittern | Sloop | none found | none found | |
@@ -886,6 +885,7 @@ The user has ruled these out because they predate the uboat.net WWII coverage.
 |---|---|---|
 | B-class destroyer ([Q2975762](https://www.wikidata.org/wiki/Q2975762)) | 21 | Predates uboat.net's WWII coverage, so not on uboat.net. Not the same as the WWII B-class destroyer Q795112, which is linked to uboat.net class B. |
 | A-class submarine ([Q2481447](https://www.wikidata.org/wiki/Q2481447)) | 12 | Predates uboat.net's WWII coverage, so not on uboat.net. |
+| V-class submarine ([Q2976020](https://www.wikidata.org/wiki/Q2976020)) | 2 | Too early for uboat.net, so not on uboat.net. Not the same as the V-class submarine Q2331600, which is linked to uboat.net class V. |
 
 ## Possible matches (name only, type differs)
 
