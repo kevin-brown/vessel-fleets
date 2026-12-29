@@ -69,11 +69,12 @@ Matching had missed losses worded as "sank", "wrecked" or "captured". These look
 
 ## Not yet run
 
-Only `next_sourced_quickstatements.txt` has lines that have not been run. Lint is clean, with no duplicate lines.
+`next_sourced_quickstatements.txt` ran as batch 93805: 470 of 491 commands done, and 21 errors. Twenty of the errors were removals of Navy statements that had already been replaced. The other, a retry removal on Q2000932, is now in the builder file. Verify has not been run. The files below have lines not yet run.
 
 | File | Lines | What |
 |---|---|---|
-| `next_sourced_quickstatements.txt` | 345 | All sourced changes since batch 93711: ships moved to MSC, US Navy end dates from Wikipedia and NavSource, and wrong US Navy statements removed. 166 ships |
+| `next_builder_quickstatements.txt` | 14 | Builders (P176) for 13 ships, and the retry removal of an unsourced commissioning event on Q2000932. Lint is clean. Ready to run |
+| `next_sourced_quickstatements.txt` | 491 | Ran as batch 93805 (see above) | All sourced changes since batch 93711: ships moved to MSC, US Navy end dates from Wikipedia and NavSource, and wrong US Navy statements removed. 166 ships |
 | `next_new_items_quickstatements.txt` | 12 | Creations for the Cape Flattery-class craft, held until duplicates are checked. Do not run yet |
 | `next_grand_canyon_state_quickstatements.txt` | 6 | Held: the 1964–65 and 1987 dates are not settled |
 | `next_event_conflicts_quickstatements.txt` | 3 | Events whose date disagrees with Wikidata, with no second source yet. Do not run |
@@ -82,7 +83,7 @@ The earlier pending files (DANFS, section patrol craft, Wikipedia and the unmatc
 
 ## In progress
 
-- **Coverage:** 166 ships have an end line in the unrun file, `next_sourced_quickstatements.txt`. The rest are in the reasons list below.
+- **Coverage:** the sourced batch (93805) has ended 173 of the 178 pending-fix ships. The rest are in the reasons list below.
 - **Yard and district craft:** the YP, ARD and unnumbered tug pages are crawled and added to `data/navsource/us_navy_ships.csv` (426 rows). Earlier, the four tug lists added 564 rows. A tug name is reused across many hulls, so a tug has a line only where its hull number settles it. Those lines ran in batch 93711.
 - **Wikipedia:** all 2,130 articles read; 793 lines written. Six were left out because NavSource gives a different year: [Mission San Gabriel](https://www.wikidata.org/wiki/Q7866632), [Mission Solano](https://www.wikidata.org/wiki/Q7866648), [Mission Soledad](https://www.wikidata.org/wiki/Q7866649), [Mission San Carlos](https://www.wikidata.org/wiki/Q7866628), [Restless](https://www.wikidata.org/wiki/Q7873414) and [Pansy](https://www.wikidata.org/wiki/Q7872642).
 - **Section patrol craft (SP):** 360 lines (180 ships), run in batch 93711. Other name matches that have no settled hull number are not in any file.
@@ -129,9 +130,7 @@ The online register lists 237 ships in commission, and all have a Wikidata item.
 
 ## What is left after the batch
 
-Snapshot taken before the Military Sealift Command ships were removed from the US Navy list and before the later batches. The current file has 2,268 ships.
-
-2,415 ships in the re-pulled `us_navy.csv`: the 2,408 below plus the 7 added.
+The `main` copy of `data/wikidata/us_navy.csv` (commit 91ded8a) has 2,235 ships. Of those, 1,275 have US Navy end dates that are already past on Wikidata, so the file has not been re-pulled with the current-operator filter. Under the spider's rules, 960 ships are on the Navy list today. That figure is from a check of live data, not a spider run. The spider should be re-run before the group counts are compared with the file again.
 
 The year is the earliest on record for the ship (built, launched, commissioned or acquired), not the year it left. The type comes from the Wikidata hull number, class and description, so a few ships will be in the wrong row. The 7 added ships are not in the table.
 
@@ -417,13 +416,13 @@ Grouped by reason. Each ship is in the first group that fits. Only ships still i
 | Reason | Still in the file, no pending line | Pending in an unrun file |
 |---|---|---|
 | The register says it is gone | 2 | 0 |
-| Belongs to Military Sealift Command | 37 | 16 |
-| Royal Navy names | 12 | 3 |
-| Built before 1900, with no leaving date on record | 196 | 25 |
-| Built 1900 to 1945, with no leaving date on record | 189 | 73 |
-| Built 1946 to 1991, with no leaving date on record | 8 | 37 |
+| Belongs to Military Sealift Command | 33 | 0 |
+| Royal Navy names | 12 | 0 |
+| Built before 1900, with no leaving date on record | 194 | 0 |
+| Built 1900 to 1945, with no leaving date on record | 187 | 0 |
+| Built 1946 to 1991, with no leaving date on record | 7 | 0 |
 
-Total still listed: **444**. Not listed: 236 current ships in the register, 37 others from 1992 on, and 413 with no date. One hundred and seventy-eight more ships with pending fixes are listed in their own section at the end. Some of those are probably stale too.
+Total still listed: **435**. Not listed: 236 current ships in the register, 37 others from 1992 on, and 413 with no date. One hundred and seventy-eight more ships with pending fixes are listed in their own section at the end. 173 of them have now ended on Wikidata. The other five are intended or held: Santaquin, Wanamassa, SS Grand Canyon State, RV Pacific Escort I and the High-speed No. 11 special boat.
 
 ### 1. The register says it is gone (2)
 
@@ -436,7 +435,7 @@ The online Naval Vessel Register lists the same name and hull as stricken or dis
 
 USNS or T- hull. MSC is a separate fleet, so these should not be on the US Navy item.
 
-Pending in: `next_sourced_quickstatements.txt` (16)
+Pending in: none. The sourced lines ran in batch 93805.
 
 - [USNS Asterion](https://www.wikidata.org/wiki/Q7866498): 1944
 - [USNS Balboa](https://www.wikidata.org/wiki/Q124250345): no date
@@ -499,7 +498,7 @@ No pending lines in an unrun file. The earlier Wikipedia lines for these ships r
 
 Not among the register's commissioned ships, and nothing else is known about its leaving. Most of these were gone long ago. The year is the earliest on record.
 
-Pending in: `next_sourced_quickstatements.txt` (25)
+Pending in: none. The sourced lines ran in batch 93805.
 
 - [Turtle](https://www.wikidata.org/wiki/Q758540): 1775
 - [USS Hannah](https://www.wikidata.org/wiki/Q7869995): 1775
@@ -702,7 +701,7 @@ Pending in: `next_sourced_quickstatements.txt` (25)
 
 Not among the register's commissioned ships, and nothing else is known about its leaving. The year is the earliest on record.
 
-Pending in: `next_sourced_quickstatements.txt` (73)
+Pending in: none. The sourced lines ran in batch 93805.
 
 - [Sue H. Elmore](https://www.wikidata.org/wiki/Q18155543): 1900
 - [USS General W. C. Gorgas](https://www.wikidata.org/wiki/Q786453): 1901
@@ -898,7 +897,7 @@ Pending in: `next_sourced_quickstatements.txt` (73)
 
 Weaker: not among the register's commissioned ships, and no leaving date found. The year is the earliest on record.
 
-Pending in: `next_sourced_quickstatements.txt` (37)
+Pending in: none. The sourced lines ran in batch 93805.
 
 - [Sicherungsboot 27m](https://www.wikidata.org/wiki/Q108800475): 1956
 - [Asherah](https://www.wikidata.org/wiki/Q4804864): 1964
