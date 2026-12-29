@@ -21,6 +21,11 @@ HELD. Do not run `reports/held_uscgc_quickstatements.txt` until the cited source
 - USCGC Kimball (Q48741229) and USCGC Midgett WMSL-757 (Q56283891): no start added. Their sources give no commissioning date.
 - 1908 Cypress (WAGL-211): no start added. Its 1908 date is for the Lighthouse Service, and the source gives no date for the transfer to the Coast Guard.
 
+## Active (uploaded history, checked)
+
+- USCGC Active (WMEC-618), Q7865992: the page gives commissioning as a Coast Guard cutter on 1 September 1966, which matches the batch. No change.
+- USCGC Active (WPC-125), Q7865993: stays held. The page gives it as built in 1926, decommissioned in 1962, with WWII convoy escort duty in the Caribbean and on Greenland-Iceland patrols, but doesn't name the Navy. The Wikipedia article has 1947 for decommissioning and describes Navy control. The 1947 and 1962 dates conflict, and the Navy period needs a decision.
+
 ## Sourcing
 
 - The additions cite the Wikipedia revision (P143 Q328 with P4656 revision URL), which is what the Navy statements also cite.
