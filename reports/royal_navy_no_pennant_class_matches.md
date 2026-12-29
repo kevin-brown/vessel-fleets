@@ -164,7 +164,7 @@ Linked to uboat.net through the class mapping above, not individually confirmed.
 
 | Wikidata item | Wikidata name | Wikidata class | uboat.net ship | uboat.net class | uboat.net type | uboat.net pennant | Flags |
 |---|---|---|---|---|---|---|---|
-| Q4346556 | HMCS Ontario | Minotaur-class light cruiser | [4038.html](https://uboat.net/allies/warships/ship/4038.html) | Minotaur | Light cruiser | 53 | uboat row also claimed by 1 other item(s) |
+| Q4346556 | HMCS Ontario | Minotaur-class light cruiser | [4038.html](https://uboat.net/allies/warships/ship/4038.html) | Minotaur | Light cruiser | 53 | uboat row also claimed by 1 other item(s); already linked to this item in the sourced CSV |
 | Q12790642 | HMS Betony | Flower-class corvette | [5582.html](https://uboat.net/allies/warships/ship/5582.html) | Flower (rev.) | Corvette | K 274 | already linked to this item in the sourced CSV |
 | Q11860934 | HMS Brissenden | Hunt-class destroyer | [4695.html](https://uboat.net/allies/warships/ship/4695.html) | Hunt (Type IV) | Escort destroyer | L 79 | already linked to this item in the sourced CSV |
 | Q12790637 | HMS Bullrush | Flower-class corvette | [5597.html](https://uboat.net/allies/warships/ship/5597.html) | Flower (rev.) | Corvette | K 307 | already linked to this item in the sourced CSV |

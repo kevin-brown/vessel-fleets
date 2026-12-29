@@ -1092,7 +1092,7 @@ No uboat.net name match,Q130389452,HMS Elk,Cruizer-class brig-sloop,,,,,,,0,,
 Class conflicts,Q130389465,HMS Confiance,Cruizer-class brig-sloop,7498,Confiance,No specific class (Tug),Tug,,,1,1,
 No uboat.net name match,Q130389481,HMS Harlequin,Cruizer-class brig-sloop,,,,,,,0,,
 Class conflicts,Q130391495,HMS Harrier,Cruizer-class brig-sloop,3666,Harrier,Halcyon,Minesweeper,J 71,,1,3,
-Class conflicts,Q130391500,HMS Ontario,Cruizer-class brig-sloop,4038,Ontario,Minotaur,Light cruiser,53,,1,2,
+Class conflicts,Q130391500,HMS Ontario,Cruizer-class brig-sloop,4038,Ontario,Minotaur,Light cruiser,53,,1,2,Q4346556
 No uboat.net name match,Q130581269,HMS Swallow,Merlin-class sloop-of-war,,,,,,,0,,
 No uboat.net name match,Q130596626,HMS Gannet,Cruizer-class brig-sloop,,,,,,,0,,
 No uboat.net name match,Q130604204,HMS Rolla,Cherokee-class brig-sloop,,,,,,,0,,
@@ -4125,7 +4125,7 @@ No uboat.net name match,Q2888023,HMS Inconstant,Arethusa-class light cruiser,,,,
 No uboat.net name match,Q4040156,HMS Mersey,Mersey-class light cruiser,,,,,,,0,,
 Confirmed by user (spot check),Q4346356,HMS Galatea,Arethusa-class light cruiser,4006,Galatea,Arethusa,Light cruiser,71,15 Dec 1941,1,2,Q4346356
 No uboat.net name match,Q4346551,HMS Cassandra,,,,,,,,0,,
-Name and class match,Q4346556,HMCS Ontario,Minotaur-class light cruiser,4038,Ontario,Minotaur,Light cruiser,53,,1,2,
+Name and class match,Q4346556,HMCS Ontario,Minotaur-class light cruiser,4038,Ontario,Minotaur,Light cruiser,53,,1,2,Q4346556
 No uboat.net name match,Q4346746,HMS Royalist,Arethusa-class light cruiser,,,,,,,0,,
 Class conflicts,Q4353260,HMAS Pioneer,Pelorus-class protected cruiser,3240,Pioneer,Colossus,Aircraft carrier,D 76,,1,0,Q2629087
 No uboat.net name match,Q4354164,HMS Aurora,Arethusa-class light cruiser,,,,,,,0,,
@@ -4291,7 +4291,7 @@ No uboat.net name match,Q359623,HMS Enterprise,,,,,,,,0,,
 "Name only, no class label",Q647905,HMS Hussar,,3667,Hussar,Halcyon,Minesweeper,J 82,27 Aug 1944,1,4,
 No uboat.net name match,Q933175,HMS Dolphin,1745 Establishment Group,,,,,,,0,,
 No uboat.net name match,Q1529544,HMY Britannia,,,,,,,,0,,
-"Name only, no class label",Q1565147,HMS Ontario,,4038,Ontario,Minotaur,Light cruiser,53,,1,2,
+"Name only, no class label",Q1565147,HMS Ontario,,4038,Ontario,Minotaur,Light cruiser,53,,1,2,Q4346556
 No uboat.net name match,Q1565680,HMS Volage,,,,,,,,0,,
 No uboat.net name match,Q2654282,HMS Liverpool,,,,,,,,0,,
 Class conflicts,Q3125045,HMS Hind,Coventry-class sixth-rate frigate,3931,Hind,Modified Black Swan,Sloop,U 39,,1,3,
