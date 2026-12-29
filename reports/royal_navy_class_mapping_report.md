@@ -3,25 +3,49 @@
 Wikipedia ship classes here are the Wikidata vessel-class items (property P289) on the Royal Navy ship items in the uploaded file, labelled from the uploaded class labels file. A class counts as known only where a user-confirmed Wikidata pair shows which uboat.net class it corresponds to. Everything else is unknown.
 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
-- Known (mapped to one uboat.net class): 9
+- Known (mapped to one uboat.net class): 31
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 661
-- uboat.net classes in the sourced CSV: 148
-- uboat.net classes with a known Wikidata counterpart: 9
+- Unknown: 639
+- uboat.net classes in the sourced CSV: 155
+- uboat.net classes with a known Wikidata counterpart: 31
 
 ## Known Wikidata class to uboat.net class
 
+A Wikidata class is known when a user-confirmed sample pair links one of its items to a uboat.net ship in the class of the same name. Where an item carries more than one Royal Navy vessel class, only the class whose name matches is used. For example, Hoste is also tagged with an Evarts-class escort carrier class, which is not used. Porcupine, Sealion and Sunfish are confirmed samples, but their items are not in the uploaded file, so the O and P-class and S-class links come from the earlier mapping.
+
 | Wikidata class | Item | uboat.net class | Items in upload |
 |---|---|---|---|
-| Flower-class corvette | [Q404394](https://www.wikidata.org/wiki/Q404394) | Flower (rev.) | 152 |
-| River-class frigate | [Q2500278](https://www.wikidata.org/wiki/Q2500278) | River | 60 |
-| Hunt-class destroyer | [Q282411](https://www.wikidata.org/wiki/Q282411) | Hunt (Type I) | 58 |
-| U-class submarine | [Q2663305](https://www.wikidata.org/wiki/Q2663305) | U | 45 |
-| S-class submarine | [Q1785843](https://www.wikidata.org/wiki/Q1785843) | S | 44 |
-| Loch-class frigate | [Q6664858](https://www.wikidata.org/wiki/Q6664858) | Loch | 28 |
+| Arethusa-class light cruiser | [Q1564323](https://www.wikidata.org/wiki/Q1564323) | Arethusa | 7 |
+| Attacker-class escort carrier | [Q2975763](https://www.wikidata.org/wiki/Q2975763) | Attacker | 10 |
+| B-class destroyer | [Q795112](https://www.wikidata.org/wiki/Q795112) | B | 4 |
+| Battle-class destroyer | [Q2519420](https://www.wikidata.org/wiki/Q2519420) | Battle | 24 |
+| Black Swan-class sloop | [Q879981](https://www.wikidata.org/wiki/Q879981) | Black Swan | 27 |
+| Bridgewater-class sloop-of-war | [Q4353787](https://www.wikidata.org/wiki/Q4353787) | Bridgewater | 2 |
+| Captain-class frigate | [Q3793595](https://www.wikidata.org/wiki/Q3793595) | Captain | 69 |
 | Castle-class corvette | [Q3211329](https://www.wikidata.org/wiki/Q3211329) | Castle | 27 |
-| V-class submarine | [Q2331600](https://www.wikidata.org/wiki/Q2331600) | V | 7 |
+| Colony-class frigate | [Q3793581](https://www.wikidata.org/wiki/Q3793581) | Colony | 17 |
+| Colossus-class light aircraft carrier | [Q1111863](https://www.wikidata.org/wiki/Q1111863) | Colossus | 13 |
+| Dido-class light cruiser | [Q1210639](https://www.wikidata.org/wiki/Q1210639) | Dido | 10 |
+| F-class destroyer | [Q19833896](https://www.wikidata.org/wiki/Q19833896) | F | 6 |
+| Flower-class corvette | [Q404394](https://www.wikidata.org/wiki/Q404394) | Flower (rev.) | 152 |
 | Grimsby-class sloop-of-war | [Q1546914](https://www.wikidata.org/wiki/Q1546914) | Grimsby | 7 |
+| Hunt-class destroyer | [Q282411](https://www.wikidata.org/wiki/Q282411) | Hunt (Type I) | 58 |
+| I-class destroyer | [Q1652860](https://www.wikidata.org/wiki/Q1652860) | I | 5 |
+| Illustrious-class aircraft carrier | [Q685555](https://www.wikidata.org/wiki/Q685555) | Illustrious | 4 |
+| L-class destroyer | [Q11230681](https://www.wikidata.org/wiki/Q11230681) | L | 4 |
+| Loch-class frigate | [Q6664858](https://www.wikidata.org/wiki/Q6664858) | Loch | 28 |
+| London-class heavy cruiser | [Q4467919](https://www.wikidata.org/wiki/Q4467919) | London | 1 |
+| O and P-class destroyer | [Q2633354](https://www.wikidata.org/wiki/Q2633354) | P | 12 |
+| Queen Elizabeth-class battleship | [Q1511199](https://www.wikidata.org/wiki/Q1511199) | Queen Elizabeth | 4 |
+| River-class frigate | [Q2500278](https://www.wikidata.org/wiki/Q2500278) | River | 60 |
+| River-class submarine | [Q1087053](https://www.wikidata.org/wiki/Q1087053) | River (submarine) | 3 |
+| S-class submarine | [Q1785843](https://www.wikidata.org/wiki/Q1785843) | S | 44 |
+| T-class submarine | [Q2299009](https://www.wikidata.org/wiki/Q2299009) | T | 49 |
+| Town-class destroyer | [Q2976015](https://www.wikidata.org/wiki/Q2976015) | Town | 37 |
+| Tribal-class destroyer | [Q1577502](https://www.wikidata.org/wiki/Q1577502) | Tribal | 4 |
+| U-class submarine | [Q2663305](https://www.wikidata.org/wiki/Q2663305) | U | 45 |
+| V-class submarine | [Q2331600](https://www.wikidata.org/wiki/Q2331600) | V | 7 |
+| York-class heavy cruiser | [Q2990110](https://www.wikidata.org/wiki/Q2990110) | York | 1 |
 
 ## Ambiguous
 
@@ -35,12 +59,10 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 | Cruizer-class brig-sloop | [Q5190011](https://www.wikidata.org/wiki/Q5190011) | 103 |
 | Cherokee-class brig-sloop | [Q1070297](https://www.wikidata.org/wiki/Q1070297) | 102 |
 | Admiralty M-class destroyer | [Q359276](https://www.wikidata.org/wiki/Q359276) | 82 |
-| Captain-class frigate | [Q3793595](https://www.wikidata.org/wiki/Q3793595) | 69 |
 | S-class destroyer | [Q3792326](https://www.wikidata.org/wiki/Q3792326) | 59 |
 | 1706 Establishment | [Q4474805](https://www.wikidata.org/wiki/Q4474805) | 56 |
 | R-class destroyer | [Q3793036](https://www.wikidata.org/wiki/Q3793036) | 53 |
 | E-class submarine | [Q2590674](https://www.wikidata.org/wiki/Q2590674) | 50 |
-| T-class submarine | [Q2299009](https://www.wikidata.org/wiki/Q2299009) | 49 |
 | V and W-class destroyer | [Q2256923](https://www.wikidata.org/wiki/Q2256923) | 48 |
 | Archer-class gun-brig (1804 batch) | [Q118640101](https://www.wikidata.org/wiki/Q118640101) | 46 |
 | Leda-class fifth-rate frigate | [Q6512523](https://www.wikidata.org/wiki/Q6512523) | 44 |
@@ -48,7 +70,6 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 | Vengeur-class third-rate ship of the line | [Q4267740](https://www.wikidata.org/wiki/Q4267740) | 40 |
 | Buckley-class destroyer escort | [Q999831](https://www.wikidata.org/wiki/Q999831) | 40 |
 | LST-1-class tank landing ship | [Q21718851](https://www.wikidata.org/wiki/Q21718851) | 38 |
-| Town-class destroyer | [Q2976015](https://www.wikidata.org/wiki/Q2976015) | 37 |
 | C-class submarine | [Q2657561](https://www.wikidata.org/wiki/Q2657561) | 37 |
 | Cricket-class destroyer | [Q15424605](https://www.wikidata.org/wiki/Q15424605) | 35 |
 | L-class submarine | [Q2520129](https://www.wikidata.org/wiki/Q2520129) | 34 |
@@ -59,12 +80,10 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 | River-class destroyer | [Q780329](https://www.wikidata.org/wiki/Q780329) | 30 |
 | Evarts-class destroyer escort | [Q1381563](https://www.wikidata.org/wiki/Q1381563) | 29 |
 | Apollo-class fifth-rate frigate | [Q4780256](https://www.wikidata.org/wiki/Q4780256) | 27 |
-| Black Swan-class sloop | [Q879981](https://www.wikidata.org/wiki/Q879981) | 27 |
 | Enterprise-class sixth-rate frigate | [Q5380271](https://www.wikidata.org/wiki/Q5380271) | 26 |
 | Bay-class frigate | [Q3496296](https://www.wikidata.org/wiki/Q3496296) | 25 |
 | Anchusa-class sloop-of-war | [Q4752773](https://www.wikidata.org/wiki/Q4752773) | 25 |
 | Leander-class frigate | [Q1810627](https://www.wikidata.org/wiki/Q1810627) | 25 |
-| Battle-class destroyer | [Q2519420](https://www.wikidata.org/wiki/Q2519420) | 24 |
 | Acacia-class sloop-of-war | [Q113613518](https://www.wikidata.org/wiki/Q113613518) | 24 |
 | Ruler-class escort carrier | [Q3024444](https://www.wikidata.org/wiki/Q3024444) | 23 |
 | Wickes-class destroyer | [Q1359690](https://www.wikidata.org/wiki/Q1359690) | 22 |
@@ -83,7 +102,6 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 | Bold-class gun-brig | [Q130420536](https://www.wikidata.org/wiki/Q130420536) | 18 |
 | Amazon-class fifth-rate frigate | [Q42896934](https://www.wikidata.org/wiki/Q42896934) | 18 |
 | Coventry-class sixth-rate frigate | [Q5179033](https://www.wikidata.org/wiki/Q5179033) | 18 |
-| Colony-class frigate | [Q3793581](https://www.wikidata.org/wiki/Q3793581) | 17 |
 | Acasta-class destroyer | [Q338135](https://www.wikidata.org/wiki/Q338135) | 17 |
 | 1733 Establishment Group | [Q131375595](https://www.wikidata.org/wiki/Q131375595) | 16 |
 | Merlin-class ship-sloop | [Q122007259](https://www.wikidata.org/wiki/Q122007259) | 16 |
@@ -104,7 +122,6 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 | Acorn-class brig-sloop | [Q130389442](https://www.wikidata.org/wiki/Q130389442) | 14 |
 | Type 22 frigate | [Q922727](https://www.wikidata.org/wiki/Q922727) | 14 |
 | LST(3)-class tank landing ship | [Q21735938](https://www.wikidata.org/wiki/Q21735938) | 14 |
-| Colossus-class light aircraft carrier | [Q1111863](https://www.wikidata.org/wiki/Q1111863) | 13 |
 | Seagull-class brig-sloop | [Q7440456](https://www.wikidata.org/wiki/Q7440456) | 13 |
 | Oberon-class submarine | [Q1124859](https://www.wikidata.org/wiki/Q1124859) | 13 |
 | G-class submarine | [Q2975870](https://www.wikidata.org/wiki/Q2975870) | 13 |
@@ -113,7 +130,6 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 | Gibraltar Group | [Q111942302](https://www.wikidata.org/wiki/Q111942302) | 12 |
 | Clemson-class destroyer | [Q1100454](https://www.wikidata.org/wiki/Q1100454) | 12 |
 | R-class submarine | [Q732680](https://www.wikidata.org/wiki/Q732680) | 12 |
-| O and P-class destroyer | [Q2633354](https://www.wikidata.org/wiki/Q2633354) | 12 |
 | Type 42 guided missile destroyer | [Q1545471](https://www.wikidata.org/wiki/Q1545471) | 12 |
 | Arrogant-class third-rate ship of the line | [Q2975754](https://www.wikidata.org/wiki/Q2975754) | 12 |
 | Tribal-class destroyer | [Q953894](https://www.wikidata.org/wiki/Q953894) | 12 |
@@ -129,7 +145,6 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 | Crocus-class brig-sloop | [Q5187435](https://www.wikidata.org/wiki/Q5187435) | 10 |
 | Yarrow M-class destroyer | [Q1330564](https://www.wikidata.org/wiki/Q1330564) | 10 |
 | Archer-class gun-brig (1801 batch) | [Q118640110](https://www.wikidata.org/wiki/Q118640110) | 10 |
-| Dido-class light cruiser | [Q1210639](https://www.wikidata.org/wiki/Q1210639) | 10 |
 | Azalea-class sloop-of-war | [Q4832128](https://www.wikidata.org/wiki/Q4832128) | 10 |
 | Scamander-class fifth-rate frigate | [Q7429856](https://www.wikidata.org/wiki/Q7429856) | 10 |
 | Pearl-class corvette | [Q2065867](https://www.wikidata.org/wiki/Q2065867) | 10 |
@@ -141,7 +156,6 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 | Téméraire-class third-rate ship of the line | [Q2240070](https://www.wikidata.org/wiki/Q2240070) | 10 |
 | Vanguard-class second-rate ship of the line | [Q4266917](https://www.wikidata.org/wiki/Q4266917) | 10 |
 | B-class submarine | [Q2975771](https://www.wikidata.org/wiki/Q2975771) | 10 |
-| Attacker-class escort carrier | [Q2975763](https://www.wikidata.org/wiki/Q2975763) | 10 |
 | Speaker-class frigate | [Q115803482](https://www.wikidata.org/wiki/Q115803482) | 10 |
 | Type 16 frigate | [Q3486737](https://www.wikidata.org/wiki/Q3486737) | 10 |
 | G and H-class destroyer | [Q581627](https://www.wikidata.org/wiki/Q581627) | 9 |
@@ -182,7 +196,6 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 | Fly-class brig-sloop | [Q5463075](https://www.wikidata.org/wiki/Q5463075) | 7 |
 | Shoreham-class sloop | [Q4353274](https://www.wikidata.org/wiki/Q4353274) | 7 |
 | Yarrow R-class destroyer | [Q8049570](https://www.wikidata.org/wiki/Q8049570) | 7 |
-| Arethusa-class light cruiser | [Q1564323](https://www.wikidata.org/wiki/Q1564323) | 7 |
 | Admiralty type flotilla leader | [Q72268](https://www.wikidata.org/wiki/Q72268) | 7 |
 | Mersey-class naval trawler | [Q16039155](https://www.wikidata.org/wiki/Q16039155) | 7 |
 | Eclipse-class screw sloop | [Q5332973](https://www.wikidata.org/wiki/Q5332973) | 7 |
@@ -224,7 +237,6 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 | Condor-class screw sloop | [Q5159333](https://www.wikidata.org/wiki/Q5159333) | 6 |
 | Cadmus-class screw sloop | [Q5016551](https://www.wikidata.org/wiki/Q5016551) | 6 |
 | Helena-class gun-brig | [Q130416961](https://www.wikidata.org/wiki/Q130416961) | 6 |
-| F-class destroyer | [Q19833896](https://www.wikidata.org/wiki/Q19833896) | 6 |
 | Minerve-class frigate | [Q15942152](https://www.wikidata.org/wiki/Q15942152) | 6 |
 | Leopard-class anti-aircraft defence frigate | [Q3496124](https://www.wikidata.org/wiki/Q3496124) | 6 |
 | Parker-class destroyer leader | [Q3793568](https://www.wikidata.org/wiki/Q3793568) | 6 |
@@ -254,7 +266,6 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 | Racer-class screw sloop | [Q7279011](https://www.wikidata.org/wiki/Q7279011) | 5 |
 | Hound-class sloop-of-war | [Q122012964](https://www.wikidata.org/wiki/Q122012964) | 5 |
 | Danae-class light cruiser | [Q1159253](https://www.wikidata.org/wiki/Q1159253) | 5 |
-| I-class destroyer | [Q1652860](https://www.wikidata.org/wiki/Q1652860) | 5 |
 | M29-class monitor | [Q1353473](https://www.wikidata.org/wiki/Q1353473) | 5 |
 | M-class destroyer | [Q11880097](https://www.wikidata.org/wiki/Q11880097) | 5 |
 | Hecla-class bomb vessel | [Q5696496](https://www.wikidata.org/wiki/Q5696496) | 5 |
@@ -277,11 +288,8 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 | Tisiphone-class fireship | [Q122034723](https://www.wikidata.org/wiki/Q122034723) | 4 |
 | Bulldog-class paddle sloop | [Q111948728](https://www.wikidata.org/wiki/Q111948728) | 4 |
 | Alecto-class sloop | [Q111946503](https://www.wikidata.org/wiki/Q111946503) | 4 |
-| L-class destroyer | [Q11230681](https://www.wikidata.org/wiki/Q11230681) | 4 |
-| Tribal-class destroyer | [Q1577502](https://www.wikidata.org/wiki/Q1577502) | 4 |
 | Albion-class second-rate ship of the line | [Q4121227](https://www.wikidata.org/wiki/Q4121227) | 4 |
 | King George V-class battleship | [Q903700](https://www.wikidata.org/wiki/Q903700) | 4 |
-| Illustrious-class aircraft carrier | [Q685555](https://www.wikidata.org/wiki/Q685555) | 4 |
 | Duke of Wellington-class first-rate ship of the line | [Q59505679](https://www.wikidata.org/wiki/Q59505679) | 4 |
 | London-class second-rate ship of the line | [Q2975929](https://www.wikidata.org/wiki/Q2975929) | 4 |
 | Abeille-class gun-brig | [Q23640711](https://www.wikidata.org/wiki/Q23640711) | 4 |
@@ -291,7 +299,6 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 | Swallow-class screw sloop | [Q7653085](https://www.wikidata.org/wiki/Q7653085) | 4 |
 | Medea-class destroyer | [Q1916053](https://www.wikidata.org/wiki/Q1916053) | 4 |
 | Bellona-class third-rate ship of the line | [Q816023](https://www.wikidata.org/wiki/Q816023) | 4 |
-| Queen Elizabeth-class battleship | [Q1511199](https://www.wikidata.org/wiki/Q1511199) | 4 |
 | Renown-class | [Q130385299](https://www.wikidata.org/wiki/Q130385299) | 4 |
 | Snake-class ship-sloop | [Q29018596](https://www.wikidata.org/wiki/Q29018596) | 4 |
 | Constance-class fourth-rate frigate | [Q130394601](https://www.wikidata.org/wiki/Q130394601) | 4 |
@@ -304,7 +311,6 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 | Favorite-class brig-sloop | [Q130417660](https://www.wikidata.org/wiki/Q130417660) | 4 |
 | Southampton-class fourth-rate frigate | [Q7569093](https://www.wikidata.org/wiki/Q7569093) | 4 |
 | A-class destroyer | [Q277821](https://www.wikidata.org/wiki/Q277821) | 4 |
-| B-class destroyer | [Q795112](https://www.wikidata.org/wiki/Q795112) | 4 |
 | Canopus-class pre-dreadnought battleship | [Q1033613](https://www.wikidata.org/wiki/Q1033613) | 4 |
 | Orion-class dreadnought battleship | [Q2306671](https://www.wikidata.org/wiki/Q2306671) | 4 |
 | Bellona-class light cruiser | [Q4273043](https://www.wikidata.org/wiki/Q4273043) | 4 |
@@ -377,7 +383,6 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 | Revenge-class super-dreadnought battleship | [Q1536882](https://www.wikidata.org/wiki/Q1536882) | 3 |
 | Neptuno-class submarine | [Q18469341](https://www.wikidata.org/wiki/Q18469341) | 3 |
 | Southampton-class fifth-rate frigate | [Q7569181](https://www.wikidata.org/wiki/Q7569181) | 3 |
-| River-class submarine | [Q1087053](https://www.wikidata.org/wiki/Q1087053) | 3 |
 | Minotaur-class light cruiser | [Q2592369](https://www.wikidata.org/wiki/Q2592369) | 3 |
 | Drake-class sloop-of-war | [Q20642291](https://www.wikidata.org/wiki/Q20642291) | 3 |
 | Vestal-class sixth-rate frigate | [Q19828430](https://www.wikidata.org/wiki/Q19828430) | 3 |
@@ -454,7 +459,6 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 | Aetna-class ironclad floating battery | [Q4688756](https://www.wikidata.org/wiki/Q4688756) | 2 |
 | Etna-class corvette | [Q11713577](https://www.wikidata.org/wiki/Q11713577) | 2 |
 | Diogo Gomes-class frigate | [Q20053729](https://www.wikidata.org/wiki/Q20053729) | 2 |
-| Bridgewater-class sloop-of-war | [Q4353787](https://www.wikidata.org/wiki/Q4353787) | 2 |
 | Barham-class protected cruiser | [Q4096949](https://www.wikidata.org/wiki/Q4096949) | 2 |
 | Alert-class screw sloop | [Q4716213](https://www.wikidata.org/wiki/Q4716213) | 2 |
 | Duncan-class steam screw ship of the line | [Q3093761](https://www.wikidata.org/wiki/Q3093761) | 2 |
@@ -633,9 +637,7 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 | Algerine-class minesweeper | [Q2975739](https://www.wikidata.org/wiki/Q2975739) | 1 |
 | Norfolk-class heavy cruiser | [Q1687468](https://www.wikidata.org/wiki/Q1687468) | 1 |
 | Type XVII submarine | [Q2558183](https://www.wikidata.org/wiki/Q2558183) | 1 |
-| London-class heavy cruiser | [Q4467919](https://www.wikidata.org/wiki/Q4467919) | 1 |
 | Majestic-class aircraft carrier | [Q2539830](https://www.wikidata.org/wiki/Q2539830) | 1 |
-| York-class heavy cruiser | [Q2990110](https://www.wikidata.org/wiki/Q2990110) | 1 |
 | fearless-class landing platform dock | [Q3023655](https://www.wikidata.org/wiki/Q3023655) | 1 |
 | Long Island-class escort carrier | [Q384628](https://www.wikidata.org/wiki/Q384628) | 1 |
 | Mermaid-class destroyer | [Q165759](https://www.wikidata.org/wiki/Q165759) | 1 |
