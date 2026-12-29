@@ -1255,7 +1255,7 @@ No uboat.net name match,Q131381997,HMS Merlin,Bonetta-class sloop; Bonetta-class
 No uboat.net name match,Q131382038,HMS Viper,Hunter-class sloop,,,,,,,0,,
 No uboat.net name match,Q131382041,HMS Hunter,Hunter-class sloop; Hunter-class sloop-of-war,,,,,,,0,,
 No uboat.net name match,Q131382058,HMS Druid,,,,,,,,0,,
-"Name only, no class label",Q131382069,HMS Porcupine,,4496,Porcupine,P,Destroyer,G 93,,1,3,
+"Name only, no class label",Q131382069,HMS Porcupine,,4496,Porcupine,P,Destroyer,G 93,,1,3,Q375629
 "Class matches, type differs",Q131382083,HMS Favourite,Favourite-class sloop-of-war,7411,Favourite,Favourite,Rescue Tug,W 119,,1,1,
 No uboat.net name match,Q131382092,HMS Pelican,,,,,,,,0,,
 No uboat.net name match,Q131382096,HMS Roman Emperor,,,,,,,,0,,
@@ -1484,7 +1484,7 @@ No uboat.net name match,Q194550,HMS Roebuck,C-class destroyer; Greyhound-class d
 No uboat.net name match,Q245795,HMS Viper,,,,,,,,0,,
 No uboat.net name match,Q247987,HMS Electra,Brazen-class destroyer,,,,,,,0,,
 Class conflicts,Q289870,HMS Mermaid,C-class destroyer; Mermaid-class destroyer,3936,Mermaid,Modified Black Swan,Sloop,U 30,,1,2,
-Name and class match,Q375629,HMS Porcupine,O and P-class destroyer,4496,Porcupine,P,Destroyer,G 93,,1,3,
+Name and class match,Q375629,HMS Porcupine,O and P-class destroyer,4496,Porcupine,P,Destroyer,G 93,,1,3,Q375629
 "Name only, no class label",Q131400671,HMS Orestes,,3795,Orestes,Algerine,Minesweeper,J 277,,1,3,
 No uboat.net name match,Q131400677,HMS Favorite,Favorite-class brig-sloop,,,,,,,0,,
 No uboat.net name match,Q131400702,HMS Racehorse,Favorite-class brig-sloop,,,,,,,0,,
@@ -1832,7 +1832,7 @@ No uboat.net name match,Q5632719,HMS Haughty,A-class destroyer; Hardy-class dest
 No uboat.net name match,Q5632717,HMS Hasty,A-class destroyer; Charger-class destroyer,,,,,,,0,,
 "Type only (weak, not a match)",Q5632924,HMS Janus,Janus-class destroyer,4450,Janus,J,Destroyer,F 53,23 Jan 1944,1,3,
 No uboat.net name match,Q5633219,HMS Lynx,Ferret-class destroyer,,,,,,,0,,
-"Type only (weak, not a match)",Q5633827,HMS Porcupine,Janus-class destroyer,4496,Porcupine,P,Destroyer,G 93,,1,3,
+"Type only (weak, not a match)",Q5633827,HMS Porcupine,Janus-class destroyer,4496,Porcupine,P,Destroyer,G 93,,1,3,Q375629
 No uboat.net name match,Q5634082,HMS Rocket,Rocket-class destroyer,,,,,,,0,,
 Class conflicts,Q5634182,HMS Salmon,Salmon-class destroyer,3424,Salmon,S,Submarine,N 65,16 Jul 1940,1,0,
 No uboat.net name match,Q5634311,HMS Shark,A-class destroyer; Rocket-class destroyer,,,,,,,0,,
@@ -3955,8 +3955,8 @@ No uboat.net name match,Q5633141,HMS Little Belt,,,,,,,,0,,
 No uboat.net name match,Q5633371,HMS Mersey,Conway-class post ship,,,,,,,0,,
 "Name only, no class label",Q5633479,HMS Narcissus,,4796,Narcissus,Flower,Corvette,K 74,,2,1,
 No uboat.net name match,Q5633713,HMS Pelican,,,,,,,,0,,
-Class conflicts,Q5633822,HMS Porcupine,Porcupine-class post ship,4496,Porcupine,P,Destroyer,G 93,,1,3,
-Class conflicts,Q5633823,HMS Porcupine,Banterer-class post ship,4496,Porcupine,P,Destroyer,G 93,,1,3,
+Class conflicts,Q5633822,HMS Porcupine,Porcupine-class post ship,4496,Porcupine,P,Destroyer,G 93,,1,3,Q375629
+Class conflicts,Q5633823,HMS Porcupine,Banterer-class post ship,4496,Porcupine,P,Destroyer,G 93,,1,3,Q375629
 "Name only, no class label",Q5634416,HMS Squirrel,,3779,Squirrel,Algerine,Minesweeper,J 301,24 Jul 1945,1,2,
 No uboat.net name match,Q5634562,HMS Tamar,Conway-class post ship,,,,,,,0,,
 No uboat.net name match,Q11679588,HMS Babet,,,,,,,,0,,
