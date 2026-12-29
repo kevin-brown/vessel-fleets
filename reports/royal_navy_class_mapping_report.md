@@ -3,11 +3,11 @@
 Wikipedia ship classes here are the Wikidata vessel-class items (property P289) on the Royal Navy ship items in the uploaded file, labelled from the uploaded class labels file. A class counts as known only where a user-confirmed Wikidata pair shows which uboat.net class it corresponds to. Everything else is unknown.
 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
-- Known (mapped to one uboat.net class): 44
+- Known (mapped to one uboat.net class): 45
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 626
+- Unknown: 625
 - uboat.net classes in the sourced CSV: 155
-- uboat.net classes with a known Wikidata counterpart: 44
+- uboat.net classes with a known Wikidata counterpart: 45
 
 ## Known Wikidata class to uboat.net class
 
@@ -22,6 +22,7 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | Bay-class frigate | [Q3496296](https://www.wikidata.org/wiki/Q3496296) | Bay | 25 |
 | Beachy Head-class repair ship | [Q28403799](https://www.wikidata.org/wiki/Q28403799) | Beachy Head | 3 |
 | Bellona-class light cruiser | [Q4273043](https://www.wikidata.org/wiki/Q4273043) | Bellona | 4 |
+| Bittern-class sloop-of-war | [Q4919054](https://www.wikidata.org/wiki/Q4919054) | Bittern | 2 |
 | Black Swan-class sloop | [Q879981](https://www.wikidata.org/wiki/Q879981) | Black Swan | 27 |
 | Bridgewater-class sloop-of-war | [Q4353787](https://www.wikidata.org/wiki/Q4353787) | Bridgewater | 2 |
 | Caledon-class light cruiser | [Q4273039](https://www.wikidata.org/wiki/Q4273039) | Caledon | 2 |
@@ -519,7 +520,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | Speedy-class gun-brig | [Q7575713](https://www.wikidata.org/wiki/Q7575713) | 2 |
 | Birmingham-class light cruiser | [Q11328602](https://www.wikidata.org/wiki/Q11328602) | 2 |
 | Dart-class ship-sloop | [Q131399861](https://www.wikidata.org/wiki/Q131399861) | 2 |
-| Bittern-class sloop-of-war | [Q4919054](https://www.wikidata.org/wiki/Q4919054) | 2 |
 | Infernal-class bomb vessel | [Q131421319](https://www.wikidata.org/wiki/Q131421319) | 2 |
 | Audacious-class aircraft carrier | [Q758686](https://www.wikidata.org/wiki/Q758686) | 2 |
 | Minotaur-class armored cruiser | [Q2983759](https://www.wikidata.org/wiki/Q2983759) | 2 |
@@ -854,7 +854,7 @@ Each uboat.net class in the sourced CSV, with its number of ships. Marked as hav
 
 A class is likely when the uboat.net class name equals the Wikidata class name, and the uboat.net type (from its class page) agrees with the type word in the Wikidata label. Nothing here is linked or confirmed. Each sample pair is one unlinked Wikidata item with the same name as an unlinked uboat.net ship in the matching class. Please confirm one sample per class before any class is used for matching.
 
-Likely pairs: 13. With a sample ship: 0. Without: 13.
+Likely pairs: 12. With a sample ship: 0. Without: 12.
 
 Rows whose sample pair the user has confirmed or rejected have been removed from this list. The 29 rows left have no sample ship yet.
 
@@ -862,7 +862,6 @@ Rows whose sample pair the user has confirmed or rejected have been removed from
 |---|---|---|---|---|---|---|
 | Admiralty M-class destroyer ([Q359276](https://www.wikidata.org/wiki/Q359276)) | 82 | M | Destroyer | none found | none found | |
 | N-class destroyer ([Q11237019](https://www.wikidata.org/wiki/Q11237019)) | 3 | N | Destroyer | none found | none found | |
-| Bittern-class sloop-of-war ([Q4919054](https://www.wikidata.org/wiki/Q4919054)) | 2 | Bittern | Sloop | none found | none found | |
 | Arethusa-class light cruiser ([Q498823](https://www.wikidata.org/wiki/Q498823)) | 2 | Arethusa | Light cruiser | none found | none found | |
 | Caldwell-class destroyer ([Q928631](https://www.wikidata.org/wiki/Q928631)) | 2 | Caldwell | Destroyer | none found | none found | |
 | Bangor-class minesweeper ([Q4855531](https://www.wikidata.org/wiki/Q4855531)) | 1 | Bangor | Minesweeper | none found | none found | |
