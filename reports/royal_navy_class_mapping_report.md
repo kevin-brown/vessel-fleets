@@ -5,7 +5,7 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
 - Known (mapped to one uboat.net class): 57
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 596
+- Unknown: 597
 - uboat.net classes in the sourced CSV: 155
 - uboat.net classes with a known Wikidata counterpart: 56
 
@@ -677,6 +677,7 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | Indefatigable-class battlecruiser | [Q2460379](https://www.wikidata.org/wiki/Q2460379) | 1 |
 | Viper-class destroyer | [Q7933442](https://www.wikidata.org/wiki/Q7933442) | 1 |
 | Almirante Latorre-class super-dreadnought battleship | [Q9566](https://www.wikidata.org/wiki/Q9566) | 1 |
+| H-class submarine | [Q2975881](https://www.wikidata.org/wiki/Q2975881) | 34 |
 
 ## uboat.net classes
 
@@ -870,7 +871,6 @@ The user has ruled these out because they predate the uboat.net WWII coverage.
 | 1745 Establishment Group ([Q4552789](https://www.wikidata.org/wiki/Q4552789)) | 42 | Predates uboat.net's WWII coverage (18th-century establishment), so not on uboat.net. |
 | Vengeur-class third-rate ship of the line ([Q4267740](https://www.wikidata.org/wiki/Q4267740)) | 40 | Predates uboat.net's WWII coverage (18th-century ships of the line), so not on uboat.net. |
 | L-class submarine ([Q2520129](https://www.wikidata.org/wiki/Q2520129)) | 34 | Too early for uboat.net (WWI L-class boats such as L1 to L69), so not on uboat.net. No overlap with the uboat.net L (submarine) rows (HMS L 23, L 26, L 27), which remain unmatched. |
-| H-class submarine ([Q2975881](https://www.wikidata.org/wiki/Q2975881)) | 34 | Too early for uboat.net (WWI H-class boats such as H1 to H42), so not on uboat.net. No overlap with the uboat.net H (submarine) rows (such as HMS H 28 and H 31), which remain unmatched. |
 
 ## Possible matches (name only, type differs)
 
