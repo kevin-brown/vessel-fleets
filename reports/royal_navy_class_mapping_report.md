@@ -3,11 +3,11 @@
 Wikipedia ship classes here are the Wikidata vessel-class items (property P289) on the Royal Navy ship items in the uploaded file, labelled from the uploaded class labels file. A class counts as known only where a user-confirmed Wikidata pair shows which uboat.net class it corresponds to. Everything else is unknown.
 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
-- Known (mapped to one uboat.net class): 65
+- Known (mapped to one uboat.net class): 66
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 505
+- Unknown: 504
 - uboat.net classes in the sourced CSV: 155
-- uboat.net classes with a known Wikidata counterpart: 71
+- uboat.net classes with a known Wikidata counterpart: 72
 
 ## Known Wikidata class to uboat.net class
 
@@ -38,6 +38,7 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | Clemson-class destroyer | [Q1100454](https://www.wikidata.org/wiki/Q1100454) | Clemson | 12 |
 | Colony-class frigate | [Q3793581](https://www.wikidata.org/wiki/Q3793581) | Colony | 17 |
 | Colossus-class light aircraft carrier | [Q1111863](https://www.wikidata.org/wiki/Q1111863) | Colossus | 13 |
+| Crown Colony-class light cruiser | [Q1141749](https://www.wikidata.org/wiki/Q1141749) | Fiji | 9 |
 | Dance-class naval trawler | [Q11702641](https://www.wikidata.org/wiki/Q11702641) | Dance | 1 |
 | Dido-class light cruiser | [Q1210639](https://www.wikidata.org/wiki/Q1210639) | Dido | 10 |
 | Egret-class sloop-of-war | [Q891662](https://www.wikidata.org/wiki/Q891662) | Egret | 2 |
@@ -89,7 +90,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 
 | Wikidata class | Item | Items in upload |
 |---|---|---|
-| Crown Colony-class light cruiser | [Q1141749](https://www.wikidata.org/wiki/Q1141749) | 9 |
 | Porcupine-class post ship | [Q7230017](https://www.wikidata.org/wiki/Q7230017) | 9 |
 | Monmouth-class armored cruiser | [Q2587107](https://www.wikidata.org/wiki/Q2587107) | 9 |
 | Odin-class submarine | [Q531597](https://www.wikidata.org/wiki/Q531597) | 9 |
