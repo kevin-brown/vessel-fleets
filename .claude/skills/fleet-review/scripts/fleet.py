@@ -34,7 +34,7 @@ sys.path.insert(0, str(ROOT))
 from vessel_fleets import rules
 from vessel_fleets.cli import CACHE
 from vessel_fleets.config import load_fleets
-from vessel_fleets.wikidata import USER_AGENT, Wikidata
+from vessel_fleets.wikidata import USER_AGENT, Wikidata, WikidataError
 
 API = "https://www.wikidata.org/w/api.php"
 TODAY = "+" + datetime.date.today().isoformat()
@@ -46,18 +46,32 @@ RANKS = {"R-": "deprecated", "R0": "normal", "R+": "preferred", "Rdeprecated": "
 # ---------------------------------------------------------------- web
 
 
-def fetch(url, params=None, accept="application/json", tries=5):
+class Unavailable(Exception):
+    """A site could not be read, so the command cannot give a full answer."""
+
+
+def fetch(url, params=None, accept="application/json", tries=5, limit_tries=15):
+    """The page. Waits as long as a rate limit (429) asks, up to limit_tries times."""
     if params:
         url += "?" + urllib.parse.urlencode(params)
-    for attempt in range(tries):
+    failed = limited = 0
+    while True:
         try:
             request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": accept})
             with urllib.request.urlopen(request, timeout=90) as response:
                 return response.read().decode(errors="replace")
         except OSError as error:
-            if attempt == tries - 1:
-                raise
-            time.sleep(65 if getattr(error, "code", 0) == 429 else 5 * (attempt + 1))
+            if getattr(error, "code", 0) == 429:
+                limited += 1
+                asked = error.headers.get("Retry-After") or ""
+                wait = int(asked) + 1 if asked.isdigit() else 65
+            else:
+                failed += 1
+                wait = 5 * failed
+            if failed == tries or limited == limit_tries:
+                raise Unavailable(f"{urllib.parse.urlsplit(url).netloc}: {error}") from error
+            print(f"  {error}; trying again in {wait} s", file=sys.stderr)
+            time.sleep(wait)
 
 
 def api(**params):
@@ -72,7 +86,7 @@ def search_imo(imo):
         if "query" in reply:
             return [hit["title"] for hit in reply["query"]["search"]]
         time.sleep(15 * (attempt + 1))
-    raise RuntimeError("Wikidata search is busy; try again later")
+    raise Unavailable("Wikidata search is busy")
 
 
 def entities(qids):
@@ -659,4 +673,10 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    try:
+        sys.exit(main())
+    except (Unavailable, WikidataError) as problem:
+        # On both streams, so it is seen when only one is kept.
+        message = f"INCOMPLETE: stopped early, do not use this result. {problem}"
+        print(message, flush=True)
+        sys.exit(message)
