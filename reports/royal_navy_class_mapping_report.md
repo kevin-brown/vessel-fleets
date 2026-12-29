@@ -5,7 +5,7 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
 - Known (mapped to one uboat.net class): 64
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 535
+- Unknown: 533
 - uboat.net classes in the sourced CSV: 155
 - uboat.net classes with a known Wikidata counterpart: 69
 
@@ -88,8 +88,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 
 | Wikidata class | Item | Items in upload |
 |---|---|---|
-| Tribal-class destroyer | [Q953894](https://www.wikidata.org/wiki/Q953894) | 12 |
-| A-class submarine | [Q2481447](https://www.wikidata.org/wiki/Q2481447) | 12 |
 | A-class destroyer | [Q2975735](https://www.wikidata.org/wiki/Q2975735) | 11 |
 | Repulse-class third-rate ship of the line | [Q4252709](https://www.wikidata.org/wiki/Q4252709) | 11 |
 | M15-class monitor | [Q6713558](https://www.wikidata.org/wiki/Q6713558) | 11 |
@@ -866,6 +864,8 @@ The user has ruled these out because they predate the uboat.net WWII coverage.
 | Cuckoo-class schooner ([Q5192372](https://www.wikidata.org/wiki/Q5192372)) | 12 | Ruled out by the user as too early. Note: the class dates from the early 19th century. Some names match CSV ships in Modified Black Swan (Crane, Magpie and Woodcock). None of the items is linked. The overlap was not resolved before ruling out. |
 | Niger-class fifth-rate frigate ([Q11704452](https://www.wikidata.org/wiki/Q11704452)) | 11 | Ruled out by the user as too early. Note: the class dates from the early 19th century. Some names match CSV ships in other classes (Aurora in Arethusa; Winchelsea in V and W; Pearl; Alarm and Niger in Algerine). None of the items is linked. The overlap was not resolved before ruling out. |
 | Perseverance-class fifth-rate frigate ([Q112331942](https://www.wikidata.org/wiki/Q112331942)) | 11 | Ruled out by the user as too early. Note: the class dates from the early 19th century. Two item names match CSV ships in other classes (Tribune in T; Leda in Halcyon). None of the items is linked. The overlap was not resolved before ruling out. |
+| Tribal-class destroyer ([Q953894](https://www.wikidata.org/wiki/Q953894)) | 12 | Ruled out by the user, as directed. Note: the items are WWII destroyers, and nine item names match CSV ships already linked to uboat.net's Tribal class. The Known table maps a different Tribal-class destroyer item (Q1577502) to the Tribal class. This ruling is not a predates-WWII case, and the overlap was not resolved before ruling out. |
+| A-class submarine ([Q2481447](https://www.wikidata.org/wiki/Q2481447)) | 12 | Ruled out by the user, as directed. Note: eleven items are the early A1 to A13 boats (too early). The item HMS Anchorite (Q5631325, pennant P 422) is a WWII submarine already linked to uboat.net's A class (205) as agrees. This ruling is not a pure predates-WWII case. |
 
 ## Possible matches (name only, type differs)
 
