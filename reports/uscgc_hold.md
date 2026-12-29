@@ -60,6 +60,39 @@ Ships in the 'Held (not in the batch)' sections that have no source. Nothing in 
 | USCGC Sherman (Q7866244) | WHEC-720: commissioned 3 Sep 1968 (Wikipedia); decommissioned 29 Mar 2018 (press release). https://www.pacom.mil/Media/News/News-Articles/Article/1482610/coast-guard-decommissions-9th-high-endurance-cutter-after-nearly-50-years/ | Decommissioning agrees; no Coast Guard history page found |
 | USCGC Itasca (Q7866113) | Lake-class cutter: commissioned 12 Jul 1930; decommissioned 30 May 1941 (lent to Britain, returned 23 Apr 1946); sold for scrap 28 Sep 1950. https://history.uscg.mil/Browse-by-Topic/Assets/Water/All/Article/2489592/itasca-1930 | Sources agree. The item may duplicate the other Itasca (1907 brigantine); check before any line is written |
 
+## Wikidata statements for the same ships (pulled 2026-12-29)
+
+Operator (P137) statements from the Wikidata API, compared with the web dates above. Every item except the three noted below has only a Navy statement, and the Navy statement has no dates. "Index" means the statement cites the generic Coast Guard category page (history.uscg.mil, Cutters 65 ft or greater), which does not name the ship's dates.
+
+| Ship (QID) | Wikidata operator statements | Compared with the web dates |
+|---|---|---|
+| USCGC Courageous (Q7866046) | Navy, no dates (1 ref). CG, end 2001 at year precision, no start (2 refs: the category index and the Decisive press release) | End year agrees with 19 Sep 2001. Start missing (web: commissioned 19 Apr 1968) |
+| USCGC Westwind (Q7866288) | Navy, no dates | No CG statement. Web: CG 1952 to 1988 |
+| USCGC Winnebago (Q7866293) | Navy, no dates | No CG statement. Web: CG 1945 to 1973 |
+| USCGC Winnisimmet (Q7866294) | Navy, no dates | No CG statement. Web: revenue cutter 1903 to 1945 |
+| USCGC Winona (Q7866295) | Navy, no dates | No CG statement. Web: CG 1946 to 1974 |
+| USCGC Woodbine (Q7866296) | Navy, no dates | No CG statement. Web: CG 1942 to 1972 |
+| USCGC Woodrush (Q7866297) | Navy, no dates | No CG statement. Web: CG 1944 to 2001 |
+| USCGC Wyaconda (Q7866298) | CG, no dates (cites the index only). Navy, no dates | Web: commissioned 30 May 1965, no end found. The CG statement has no date to check |
+| USCGC Yamacraw (Q7866301) | Navy, no dates | No CG statement. Two ships share the name (see above) |
+| USCGC Glacier (Q7869734) | Navy 27 May 1955 to 30 Jun 1966; CG 1 Jul 1966 to 7 Jul 1987. No references on either | Agrees with the web: Navy from 27 May 1955; transfer 30 Jun 1966; CG decommissioned 7 Jul 1987. Both statements need a reference |
+| USCGC Mellon (Q935045) | Navy, no dates | No CG statement. Web: CG 1968 to 2020 |
+| USCGC Cactus (Q9364059) | Navy, no dates | No CG statement. Web: CG to 23 Nov 1971 (ShipIndex only) |
+| USCGC Chincoteague (Q7866035) | Navy, no dates | No CG statement. Several ships share the name |
+| USCGC Greenbrier (Q7866095) | Navy, no dates | No CG statement |
+| USCGC Greenbrier (Q7866096) | CG, no dates (cites the index only). Navy, no dates | Cannot tell which ship this is from the statements. Web: WAGL-214 1924 to 1947; WLR-75501 from 1990 |
+| USCGC Hollyhock (Q7866108) | CG, no dates (cites the index only). Navy, no dates | Web: WLM-220 CG 1939 to 1982. The CG statement has no date to check |
+| USCGC Chase (Q336562) | Navy, no dates | No CG statement. Web: CG to 29 Mar 2011 |
+| USCGC Gallatin (Q7866087) | Navy, no dates | No CG statement. Web: CG to 31 Mar 2014 |
+| USCGC Grand Isle (Q7866091) | Navy, no dates | No CG statement. Web: CG 1991 to about Mar 2015 |
+| USCGC Midgett (Q7866148) | Navy, no dates | No CG statement. Two ships share the name |
+| USCGC Point Baker (Q7866178) | Navy, no dates | No CG statement. Web: CG 30 Oct 1963 to 6 Feb 2002 |
+| USCGC Point Countess (Q7866186) | Navy, no dates | No CG statement. Web: CG 8 Aug 1962 to 25 May 2000 |
+| USCGC Sherman (Q7866244) | Navy, no dates | No CG statement. Web: CG 3 Sep 1968 to 29 Mar 2018 |
+| USCGC Itasca (Q7866113) | Navy, no dates | No CG statement. Web: CG 12 Jul 1930 to 30 May 1941; 23 Apr 1946 to 28 Sep 1950 |
+
+Nothing in Wikidata was changed. Reference points for the batch: Courageous's CG statement lacks a start date, and Glacier's two statements lack references. The three CG statements that cite only the index (Wyaconda, Greenbrier Q7866096, Hollyhock) cannot be checked against a date until a ship-specific source is found.
+
 ## Status
 
 HELD. Do not run `reports/held_uscgc_quickstatements.txt` until the cited sources have been checked.
