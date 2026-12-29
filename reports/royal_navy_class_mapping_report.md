@@ -3,11 +3,11 @@
 Wikipedia ship classes here are the Wikidata vessel-class items (property P289) on the Royal Navy ship items in the uploaded file, labelled from the uploaded class labels file. A class counts as known only where a user-confirmed Wikidata pair shows which uboat.net class it corresponds to. Everything else is unknown.
 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
-- Known (mapped to one uboat.net class): 53
+- Known (mapped to one uboat.net class): 54
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 616
+- Unknown: 615
 - uboat.net classes in the sourced CSV: 155
-- uboat.net classes with a known Wikidata counterpart: 52
+- uboat.net classes with a known Wikidata counterpart: 53
 
 ## Known Wikidata class to uboat.net class
 
@@ -20,6 +20,7 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | Arethusa-class light cruiser | [Q498823](https://www.wikidata.org/wiki/Q498823) | Arethusa | 2 |
 | Attacker-class escort carrier | [Q2975763](https://www.wikidata.org/wiki/Q2975763) | Attacker | 10 |
 | B-class destroyer | [Q795112](https://www.wikidata.org/wiki/Q795112) | B | 4 |
+| Bangor-class minesweeper | [Q4855531](https://www.wikidata.org/wiki/Q4855531) | Bangor | 1 |
 | Battle-class destroyer | [Q2519420](https://www.wikidata.org/wiki/Q2519420) | Battle | 24 |
 | Bay-class frigate | [Q3496296](https://www.wikidata.org/wiki/Q3496296) | Bay | 25 |
 | Beachy Head-class repair ship | [Q28403799](https://www.wikidata.org/wiki/Q28403799) | Beachy Head | 3 |
@@ -608,7 +609,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | Perth-class light cruiser | [Q16144371](https://www.wikidata.org/wiki/Q16144371) | 1 |
 | Alcyon-class gun-brig | [Q131597399](https://www.wikidata.org/wiki/Q131597399) | 1 |
 | Almirante Lacerda-class minesweeper | [Q18469141](https://www.wikidata.org/wiki/Q18469141) | 1 |
-| Bangor-class minesweeper | [Q4855531](https://www.wikidata.org/wiki/Q4855531) | 1 |
 | Quail-class schooner | [Q130419711](https://www.wikidata.org/wiki/Q130419711) | 1 |
 | LST Mk. 2-class tank-landing ship | [Q21712063](https://www.wikidata.org/wiki/Q21712063) | 1 |
 | Zwaardvisch-class submarine | [Q131425387](https://www.wikidata.org/wiki/Q131425387) | 1 |
@@ -853,7 +853,7 @@ Each uboat.net class in the sourced CSV, with its number of ships. Marked as hav
 
 A class is likely when the uboat.net class name equals the Wikidata class name, and the uboat.net type (from its class page) agrees with the type word in the Wikidata label. Nothing here is linked or confirmed. Each sample pair is one unlinked Wikidata item with the same name as an unlinked uboat.net ship in the matching class. Please confirm one sample per class before any class is used for matching.
 
-Likely pairs: 3. With a sample ship: 0. Without: 3.
+Likely pairs: 2. With a sample ship: 0. Without: 2.
 
 Rows whose sample pair the user has confirmed or rejected have been removed from this list. The 29 rows left have no sample ship yet.
 
@@ -861,7 +861,6 @@ Rows whose sample pair the user has confirmed or rejected have been removed from
 |---|---|---|---|---|---|---|
 | Admiralty M-class destroyer ([Q359276](https://www.wikidata.org/wiki/Q359276)) | 82 | M | Destroyer | none found | none found | |
 | N-class destroyer ([Q11237019](https://www.wikidata.org/wiki/Q11237019)) | 3 | N | Destroyer | none found | none found | |
-| Bangor-class minesweeper ([Q4855531](https://www.wikidata.org/wiki/Q4855531)) | 1 | Bangor | Minesweeper | none found | none found | |
 
 
 ## Ruled out: no uboat.net counterpart
