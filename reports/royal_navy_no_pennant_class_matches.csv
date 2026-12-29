@@ -2002,7 +2002,7 @@ No uboat.net name match,Q5632945,HMS Jupiter,Majestic-class pre-dreadnought batt
 "Name only, no class label",Q5632971,HMS Kale,,98,Kale,River,Frigate,K 241,,1,1,Q130583118
 No uboat.net name match,Q5633048,HMS Laertes,Laforey-class destroyer,,,,,,,0,,
 "Name only, no class label",Q5633049,HMS Laforey,,4206,Laforey,L,Destroyer,G 99,30 Mar 1944,1,1,
-"Type only (weak, not a match)",Q5633054,HMS Lance,Laforey-class destroyer; Laforey-class destroyer (1913),4463,Lance,L,Destroyer,G 87,9 Apr 1942,1,1,
+"Type only (weak, not a match)",Q5633054,HMS Lance,Laforey-class destroyer; Laforey-class destroyer (1913),4463,Lance,L,Destroyer,G 87,9 Apr 1942,1,1,Q1126608
 Class conflicts,Q5633060,HMS Lapwing,Acheron-class destroyer,3933,Lapwing,Modified Black Swan,Sloop,U 62,20 Mar 1945,1,1,
 No uboat.net name match,Q5633070,HMS Lassoo,,,,,,,,0,,
 No uboat.net name match,Q5633096,HMS Legion,Laforey-class destroyer,,,,,,,0,,
