@@ -5,7 +5,7 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
 - Known (mapped to one uboat.net class): 64
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 532
+- Unknown: 531
 - uboat.net classes in the sourced CSV: 155
 - uboat.net classes with a known Wikidata counterpart: 69
 
@@ -88,7 +88,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 
 | Wikidata class | Item | Items in upload |
 |---|---|---|
-| Repulse-class third-rate ship of the line | [Q4252709](https://www.wikidata.org/wiki/Q4252709) | 11 |
 | M15-class monitor | [Q6713558](https://www.wikidata.org/wiki/Q6713558) | 11 |
 | Crocus-class brig-sloop | [Q5187435](https://www.wikidata.org/wiki/Q5187435) | 10 |
 | Yarrow M-class destroyer | [Q1330564](https://www.wikidata.org/wiki/Q1330564) | 10 |
@@ -866,6 +865,7 @@ The user has ruled these out because they predate the uboat.net WWII coverage.
 | Tribal-class destroyer ([Q953894](https://www.wikidata.org/wiki/Q953894)) | 12 | Ruled out by the user, as directed. Note: the items are WWII destroyers, and nine item names match CSV ships already linked to uboat.net's Tribal class. The Known table maps a different Tribal-class destroyer item (Q1577502) to the Tribal class. This ruling is not a predates-WWII case, and the overlap was not resolved before ruling out. |
 | A-class submarine ([Q2481447](https://www.wikidata.org/wiki/Q2481447)) | 12 | Ruled out by the user, as directed. Note: eleven items are the early A1 to A13 boats (too early). The item HMS Anchorite (Q5631325, pennant P 422) is a WWII submarine already linked to uboat.net's A class (205) as agrees. This ruling is not a pure predates-WWII case. |
 | A-class destroyer ([Q2975735](https://www.wikidata.org/wiki/Q2975735)) | 11 | Ruled out by the user as too early for uboat.net. Note: the class is WWI-era. Some item names match CSV ships in other classes (Teazer in T destroyer; Wizard in W; Shark and Snapper in S; Dasher in Avenger and Charger; Opossum in Modified Black Swan). None of the items is linked. The Possible matches entry for this class is unchanged. |
+| Repulse-class third-rate ship of the line ([Q4252709](https://www.wikidata.org/wiki/Q4252709)) | 11 | Ruled out by the user as too early. Note: the class dates from the 18th century. Some item names match CSV ships in other classes (Repulse in Renown; Cumberland in Kent; Eagle; Sceptre in S; Venerable in Colossus). None of the items is linked. The overlap was not resolved before ruling out. |
 
 ## Possible matches (name only, type differs)
 
