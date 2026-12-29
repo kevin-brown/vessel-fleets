@@ -5,7 +5,7 @@ Wikipedia ship classes here are the Wikidata vessel-class items (property P289) 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
 - Known (mapped to one uboat.net class): 65
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 507
+- Unknown: 505
 - uboat.net classes in the sourced CSV: 155
 - uboat.net classes with a known Wikidata counterpart: 71
 
@@ -89,8 +89,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 
 | Wikidata class | Item | Items in upload |
 |---|---|---|
-| D-class destroyer | [Q2975830](https://www.wikidata.org/wiki/Q2975830) | 9 |
-| Comus-class corvette | [Q4096954](https://www.wikidata.org/wiki/Q4096954) | 9 |
 | Crown Colony-class light cruiser | [Q1141749](https://www.wikidata.org/wiki/Q1141749) | 9 |
 | Porcupine-class post ship | [Q7230017](https://www.wikidata.org/wiki/Q7230017) | 9 |
 | Monmouth-class armored cruiser | [Q2587107](https://www.wikidata.org/wiki/Q2587107) | 9 |
@@ -866,6 +864,8 @@ The user has ruled these out because they predate the uboat.net WWII coverage.
 | Rothesay-class frigate ([Q1123916](https://www.wikidata.org/wiki/Q1123916)) | 9 | Ruled out by the user. Note: the items carry WWII-era names, and some match CSV ships in other classes (Berwick in Kent; Brighton in Town; Londonderry and Lowestoft in Grimsby; Rhyl in Bangor). Three items are already linked in the CSV (two Bangor, one Town). The overlap was not resolved before ruling out. |
 | Pearl-class cruiser ([Q3210746](https://www.wikidata.org/wiki/Q3210746)) | 9 | Ruled out by the user. Note: some item names match CSV ships in other classes (Pearl in ASW trawler; Phoebe in Dido). None of the items is linked. |
 | Rapana-class merchant aircraft carrier ([Q131427297](https://www.wikidata.org/wiki/Q131427297)) | 9 | Ruled out by the user. Note: no item name matches a CSV ship, and none of the items is linked. |
+| D-class destroyer ([Q2975830](https://www.wikidata.org/wiki/Q2975830)) | 9 | Ruled out by the user. Note: one item name (Cygnet) matches a CSV ship in the Modified Black Swan class. None of the items is linked. |
+| Comus-class corvette ([Q4096954](https://www.wikidata.org/wiki/Q4096954)) | 9 | Ruled out by the user. Note: some item names match CSV ships in other classes (Cleopatra in Dido; Curacoa in Ceres; Champion in rescue tug). None of the items is linked. The overlap was not resolved before ruling out. |
 
 ## Possible matches (name only, type differs)
 
