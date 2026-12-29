@@ -3,11 +3,11 @@
 Wikipedia ship classes here are the Wikidata vessel-class items (property P289) on the Royal Navy ship items in the uploaded file, labelled from the uploaded class labels file. A class counts as known only where a user-confirmed Wikidata pair shows which uboat.net class it corresponds to. Everything else is unknown.
 
 - Wikidata vessel classes on the uploaded Royal Navy items: 671
-- Known (mapped to one uboat.net class): 69
+- Known (mapped to one uboat.net class): 70
 - Ambiguous (a group class spanning more than one uboat.net class, not used): 1
-- Unknown: 482
+- Unknown: 481
 - uboat.net classes in the sourced CSV: 155
-- uboat.net classes with a known Wikidata counterpart: 74
+- uboat.net classes with a known Wikidata counterpart: 75
 
 ## Known Wikidata class to uboat.net class
 
@@ -53,6 +53,7 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 | Isles-class naval trawler | [Q111986484](https://www.wikidata.org/wiki/Q111986484) | Isles | 5 |
 | J-class destroyer | [Q11227230](https://www.wikidata.org/wiki/Q11227230) | J | 1 |
 | Kent-class heavy cruiser | [Q11301309](https://www.wikidata.org/wiki/Q11301309) | Kent | 4 |
+| Kingfisher-class sloop | [Q6412734](https://www.wikidata.org/wiki/Q6412734) | Kingfisher | 8 |
 | L-class destroyer | [Q11230681](https://www.wikidata.org/wiki/Q11230681) | L | 4 |
 | LST-1-class tank landing ship | [Q21718851](https://www.wikidata.org/wiki/Q21718851) | LST (Mk 2) | 38 |
 | Leander-class light cruiser | [Q733506](https://www.wikidata.org/wiki/Q733506) | Leander | 5 |
@@ -93,7 +94,6 @@ A Wikidata class is known when a user-confirmed sample pair links one of its ite
 
 | Wikidata class | Item | Items in upload |
 |---|---|---|
-| Kingfisher-class sloop | [Q6412734](https://www.wikidata.org/wiki/Q6412734) | 8 |
 | U-class destroyer | [Q130582847](https://www.wikidata.org/wiki/Q130582847) | 8 |
 | Doterel-class screw sloop | [Q5299424](https://www.wikidata.org/wiki/Q5299424) | 8 |
 | Lord Clive-class monitor | [Q4252787](https://www.wikidata.org/wiki/Q4252787) | 8 |
