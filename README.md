@@ -94,7 +94,7 @@ A ship is listed when its current `operator (P137)` is one of the fleet's Wikida
 | Attica Group | `attica_group` | [Q4818342](https://www.wikidata.org/wiki/Q4818342), [Q885881](https://www.wikidata.org/wiki/Q885881), [Q1758918](https://www.wikidata.org/wiki/Q1758918), [Q3129859](https://www.wikidata.org/wiki/Q3129859), [Q295671](https://www.wikidata.org/wiki/Q295671) |
 | TUI Cruises | `tui_cruises` | [Q325780](https://www.wikidata.org/wiki/Q325780), [Q18636345](https://www.wikidata.org/wiki/Q18636345) |
 | Svitzer | `svitzer` | [Q10686364](https://www.wikidata.org/wiki/Q10686364) |
-| Boluda Towage | `boluda_towage` | [Q114508605](https://www.wikidata.org/wiki/Q114508605), [Q113458667](https://www.wikidata.org/wiki/Q113458667), [Q108187167](https://www.wikidata.org/wiki/Q108187167), [Q136311109](https://www.wikidata.org/wiki/Q136311109) |
+| Boluda Towage | `boluda_towage` | [Q108187167](https://www.wikidata.org/wiki/Q108187167), [Q113458667](https://www.wikidata.org/wiki/Q113458667), [Q114508605](https://www.wikidata.org/wiki/Q114508605) |
 | Fairplay Towage | `fairplay_towage` | [Q1393379](https://www.wikidata.org/wiki/Q1393379) |
 | Wan Hai Lines | `wan_hai` | [Q2547786](https://www.wikidata.org/wiki/Q2547786) |
 | X-Press Feeders | `x_press_feeders` | [Q26794611](https://www.wikidata.org/wiki/Q26794611) |

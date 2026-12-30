@@ -154,9 +154,9 @@ classes = ["Q1229765"]
 
 [cargo.boluda_towage]
 name = "Boluda Towage"
-# Wikidata has several items for Boluda Corporacion Maritima, one of them for
-# its Rotterdam towage business (Q113458667).
-operators = ["Q114508605", "Q113458667", "Q108187167", "Q136311109"]
+# The Spanish parent and its Rotterdam towage business (Q113458667). Q114508605 was
+# merged into Q108187167; remove it once no ship names it as operator.
+operators = ["Q108187167", "Q113458667", "Q114508605"]
 require_imo = false
 classes = ["Q1229765"]
 
