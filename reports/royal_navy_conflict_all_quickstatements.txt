@@ -306,3 +306,12 @@ Q5491631|P137|Q172771|P582|+1965-00-00T00:00:00Z/9|S854|"http://britainsnavy.uk/
 Q5491631|P793|Q596643|S854|"http://britainsnavy.uk/Ships/HMS%20Finisterre/HMS%20Finisterre%20(1945)%20DD%201.htm"|S813|+2026-12-30T00:00:00Z/11
 -STATEMENT|Q5491631$B7A971D5-CC16-49B9-93CA-25949C5E713E
 Q5491631|P793|Q14475832|P585|+1945-09-11T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/4575.html"|S813|+2026-12-30T00:00:00Z/11|!S854|"http://britainsnavy.uk/Ships/HMS%20Finisterre/HMS%20Finisterre%20(1945)%20DD%201.htm"|S813|+2026-12-30T00:00:00Z/11
+Q5632527|P793|Q14592615|S854|"https://uboat.net/allies/warships/ship/4576.html"|S813|+2026-12-30T00:00:00Z/11
+Q5632527|P793|Q596643|S854|"https://uboat.net/allies/warships/ship/4576.html"|S813|+2026-12-30T00:00:00Z/11
+Q5632527|P793|Q14475832|S854|"https://uboat.net/allies/warships/ship/4576.html"|S813|+2026-12-30T00:00:00Z/11
+Q5632527|P31|Q174736|S854|"https://uboat.net/allies/warships/ship/4576.html"|S813|+2026-12-30T00:00:00Z/11
+Q5632527|P495|Q145|S854|"https://uboat.net/allies/warships/ship/4576.html"|S813|+2026-12-30T00:00:00Z/11
+Q5632527|P2561|mul:"HMS Gabbard"|S854|"https://uboat.net/allies/warships/ship/4576.html"|S813|+2026-12-30T00:00:00Z/11
+Q5632527|P176|Q2061530|S854|"https://uboat.net/allies/warships/ship/4576.html"|S813|+2026-12-30T00:00:00Z/11
+-STATEMENT|Q5632527$184B760A-F79B-4200-9253-E05D2CCDC1B1
+Q5632527|P137|Q172771|P582|+1957-01-24T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/4576.html"|S813|+2026-12-30T00:00:00Z/11
