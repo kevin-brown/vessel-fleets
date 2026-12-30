@@ -130,13 +130,28 @@ The class of each ship is taken from [IACS Vessels in Class](https://iacs.org.uk
 
 | Class society | Ships |
 |---|---|
-| DNV | The 27 Seaspan ships, ZIM America, ZIM Atlantic, ZIM China, ZIM Iberia, ZIM Pacific, ZIM Vietnam, Vela, Vulpecula |
+| DNV | The 27 Seaspan ships, Vela, Vulpecula, and the 30 ZIM-named ships confirmed in the DNV search (below) |
 | Lloyd's Register | ZIM Asia, ZIM Australia, ZIM Canada, ZIM New Zealand, ZIM USA |
 | ABS | Ningbo, Tianjin, ZIM Virginia |
 | Bureau Veritas | Charleston, Shenzhen |
 | Korean Register | Antwerp, San Diego |
 
 Four Star is not listed.
+
+### DNV register search for "ZIM"
+
+The DNV register returned 32 results for "ZIM". Thirty are ZIM-named ships already on our list, each matched by IMO number, and all are in DNV class:
+
+ZIM Albatross, Alexandrite, Amber, America, Atlantic, Baltimore, China, Coral, Diamond, Eagle, Emerald, Falcon, Iberia, Mount Blanc, Mount Denali, Mount Elbrus, Mount Everest, Mount Fuji, Mount Kilimanjaro, Mount Olympus, Mount Rainier, Mount Vinson, Opal, Pacific, Pearl, Ruby, Sammy Ofer, Spinel, Topaz, Vietnam.
+
+The other two are false matches on "zim" in the name: KAZIMAH III (IMO 9329693, not in DNV class) and MINERAL ZIMBABWE (IMO 9882475, in DNV class). Neither is a ZIM ship.
+
+The search matches names, IMO numbers or DNV ids, so it cannot find ships without "ZIM" in the name. These need an IMO search:
+
+- Vela 9406180 and Vulpecula 9430789: the IACS list says DNV, but no IMO search has confirmed it yet.
+- Danube 9954151, Ganges 9954163, Pelican I 9960526, Seagull 9960538, Condor 9960552, Hawk I 9960564, Sapphire 9968011, Jade I 9968059, Jasper 9968061, Moonstone 9968073, Aquamarine 9968097: no class is known yet.
+
+The DNV results show no owner field, so they cannot confirm the ZIM-owned ships.
 
 ### ABS Record
 
@@ -195,15 +210,17 @@ Most statements in the batch have a single source, so these are the ones to stre
 |---|---|---|
 | 13 self-managed: ZIM New Zealand (9366471), Charleston (9461506), ZIM Virginia (9231808), ZIM Atlantic (9440801), Shenzhen (9461491), Tianjin (9398462), ZIM Australia (9366445), ZIM Asia (9464716), ZIM Iberia (9431719), ZIM Pacific (9440837), Antwerp (9398448), Ningbo (9398400), San Diego (9398412) | EU MRV, which shows the managing company, not the operator | ZIM's 20-F fleet and charter notes on sec.gov (open it in a browser); Equasis company history |
 | 27 Seaspan ships (added as new items) | Seaspan's fleet page | Seaspan's annual report and charter releases; ZIM's releases; Equasis |
-| ZIM Vietnam (9244922), Vulpecula (9430789), ZIM America (9244934), Vela (9406180) | Costamare's fleet list | Costamare's 20-F and quarterly reports; Equasis |
+| ZIM Vietnam (9244922), Vulpecula (9430789), ZIM America (9244934), Vela (9406180) | Costamare's 20-F charter table (PDF p. 47, as of 24 February 2026) names ZIM as charterer for all four | Equasis, for the IMO match on Vela and Vulpecula |
 
 The Korean Register also shows ZIM as manager of Antwerp and San Diego. Like EU MRV, that shows management, not operation.
+
+Costamare's older fleet table (PDF p. 93) also lists Yantian I, ex Zim Yantian (built 2006, 9,469 TEU), with no IMO number. It is not on ZIM's list. Check whether ZIM operated it and when that ended.
 
 ### Other facts
 
 | Fact | Weakness | Where to confirm |
 |---|---|---|
-| Vela (9406180) and Vulpecula (9430789) being Costamare's ships | Matched by name, build year and former JPO name; the list has no IMO numbers | Equasis company history; Costamare's 20-F |
+| Vela (9406180) and Vulpecula (9430789) being the Costamare ships in the 20-F | Matched by name, build year (2009 and 2010) and 4,258 TEU; the 20-F has no IMO numbers | Equasis company history for the IMO match |
 | Old flags and names ended with an unknown date (ZIM Australia, ZIM New Zealand, ZIM Iberia, ZIM Asia, Shenzhen, Charleston, Vela and the other renames) | The dates of the changes are not known, nor are all earlier flag periods | Equasis flag and name history; [Paris MoU](https://parismou.org/inspection-search) and [Tokyo MoU](https://apcis.tmou.org/public/) inspections to narrow a date |
 | Hong Kong flag on ZIM Amber, ZIM Ruby, Moonstone and Jade I | One year's MRV port of registry, no dates | Equasis flag history |
 | ZIM USA and ZIM Canada: Marshall Islands flag, call sign, MMSI | ITU only; US Coast Guard still shows older Hong Kong or other call signs | Equasis; the classification society |
@@ -261,7 +278,7 @@ The filing names almost no ships, so each group needs a source that does.
 
 | Group (20-F) | Count | Identified | Lead for the rest |
 |---|---|---|---|
-| Owned by ZIM | 16 container | None checked | Equasis or DNV owner field showing ZIM |
+| Owned by ZIM | 16 container | None checked | Equasis. The DNV search shows no owner field |
 | Seaspan LNG: 10 × 15,000 TEU and 15 × 8,000-class | 25 | 27 Seaspan-managed ships in our list | Check the two extra against the Seaspan fleet list |
 | Navios: 5 second-hand and 8 newbuilds (Feb 2022) | 13 | 8 newbuilds, plus ZIM Baltimore | Navios's list also shows Carmel I and Navios Bahamas, both 4,360 TEU. Unverified |
 | MPC and HJ Shipbuilding: 6 × 5,500 TEU wide-beam (Mar 2022) | 6 | Danube, Ganges | Four more HJ-built ships. Nestos (ex ZIM Yangtze, HJ yard no. SN00276) is a candidate |
