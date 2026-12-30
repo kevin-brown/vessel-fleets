@@ -287,7 +287,7 @@ Thirteen schedule dumps cover 11 US ports and 2 UK ports for the next 12 weeks. 
 
 - **ZIM-named ships not on our list:** ZIM Aries, ZIM Gemini and ZIM Scorpio are on the Pacific service out of Charleston and Savannah. ABS gives their IMO numbers: 9963217, 9963229 and 9963231. ZIM Thailand is on the Boston and Charleston services and has no IMO yet.
 - **Other ships in ZIM's network, not on our list:** Carmel I (IMO 9395927), Jamaica (9403229) and Mississippi (9954187), with IMO numbers from the ETA file. Agate, Box Endurance, Chiba C, Colorado, Contship Cup, Kobe C, Loncomilla, Marti Cloud, Melina, Navios Amarillo, Nestos, Oceana, Rotterdam, Seamaster, SL Falcon, Sparrow, Spyros V, St. John and Tzini have no IMO yet. Nestos may be the former ZIM Yangtze (9954175), which is still unverified.
-- **On our list but not in any source:** ZIM Diamond, ZIM Falcon, Vela and Condor. They may be out of service or on routes these files don't cover. Hawk I appears in the later batch below.
+- **On our list but not in any source:** ZIM Falcon, Vela and Condor. They may be out of service or on routes these files don't cover. Hawk I and ZIM Diamond appear in the later batches below.
 - **Total:** 41 ZIM-named ships appear across the schedules and the ETA file. Seven of them are not on our list: ZIM Aries, Gemini, Scorpio, Thailand, Bangkok, Norfolk and Xiamen.
 
 This is operator evidence for the three ABS ships, which had none before. The schedules name ZIM as the service operator, not the owner. Before anything is written, the schedule page address needs to be confirmed for the reference.
@@ -306,12 +306,38 @@ Sixteen more dumps cover Brazil (eight ports), Aruba, Barbados, Bermuda, Austral
   - Barbados, Guyana Soca Express: SL Hawk, CFS Horizon.
   - Aruba, Netherland Antilles Express: Crystal A, Contship Fox, SC Marigot.
 - **Mixed, not on our list, and not decided (9):** EA Breeze, Nina A, Tiger Mate, Tiger Plata, Tiger Gaucho, Log In Endurance, Log In Experience, Ever Cozy and MSC Meline. Each has ZIM-only calls and partner calls, so they could be shared slots or chartered ships. Settle them before writing any of them as ZIM-operated.
-- **A conflict to resolve:** Jamaica Express and Nicaragua Express have a partner voyage on every call in these dumps (709E and 708E, both on Falcon Service). The ETA file puts Jamaica (IMO 9403229) in ZIM's network. Its status is unsettled until a source says which is right.
+- **Correction: no conflict.** Jamaica Express (OV3) and Nicaragua Express have a partner voyage on every call (709E and 708E, both on Falcon Service), so they stay excluded. The ETA file's Jamaica (vessel code ZLD, IMO 9403229) is a different ship. It is ZIM-only, as shown in the Halifax dump below.
 - **Partner-only, not ZIM's, excluded:** Log-In Pantanal, NC Bravo, NC Breda, NC Brisa and NC Bruma, the MSC ships on the Brazil, Antwerp and Sydney services, and the Cotonou partner ships.
 - **Placeholder:** "TO BE NAMED" at Cotonou (ZIM voyage 1). It has no name, so it is ignored.
 - **Thailand:** the second batch table gives ZIM Thailand IMO 9936513, but the dumps have no IMO for it. That number is still unverified, and the schedule section above says so.
 
 This brings the ZIM-named ships missing from our list to eight: Aries, Gemini, Scorpio, Thailand, Bangkok, Norfolk, Xiamen and Wilmington. The source address for these dumps is still needed before any of them can be cited.
+
+## ZIM schedules: eight more dumps and the ships that need lookups
+
+Eight more files cover Abidjan, Halifax, Belize City, Freeport, Vitoria, Vancouver, Prince Rupert and Santos. The Santos file is byte-identical to the Santos dump already analysed, so it adds nothing. The other seven hold 74 calls, and the same method applies: a call with no partner voyage is ZIM's.
+
+ZIM vessel codes match across files. The Halifax code for Jamaica (ZLD) and Carmel I (UXH) also appears in the ETA file, which carries their IMO numbers. That is a useful check for other ships, but it is not a source for an item. Cite the ETA file, or a register, for the IMO.
+
+- **ZIM-only, not on our list, IMO known from the ETA file:**
+  - Jamaica (ZLD, IMO 9403229): ZIM Container Service Atlantic, Halifax (2 ZIM calls).
+  - Carmel I (UXH, IMO 9395927): ZIM Container Service Atlantic, Halifax (2 ZIM calls). This is now ZIM-only in two files, which strengthens the earlier unverified status.
+- **ZIM-only, not on our list, no IMO in any file (need a lookup):**
+
+  | Ship (vessel code) | Port and service | ZIM calls | What's needed |
+  |---|---|---|---|
+  | Contship Cup (WBT) | Halifax, ZIM Colibri Express | 3 | IMO search by name, then owner and flag check |
+  | St. John (SJ5) | Halifax, ZIM Colibri Express | 3 | Same |
+  | Oceana (ON4) | Halifax, ZIM Colibri Express | 2 | Same |
+  | Box Endurance (BX2) | Halifax, ZIM Colibri Express | 2 | Same |
+  | Emilia (EM7) | Belize City, Belize Kingston Xpress | 10 | Same |
+
+- **On our list and seen here, ZIM-only:** Sapphire (Freeport), ZIM Diamond (Abidjan), and ZIM Asia, ZIM Atlantic, ZIM China, ZIM Pacific, ZIM Iberia and ZIM Virginia (Halifax). Shenzhen, Ningbo and Hawk I also appear, on Falcon Service at Santos.
+- **Partner-only, excluded:** Jamaica Express, Greenfield (Prince Rupert, ZIM North Pacific, partner voyage UK650R), YM Throne and HMM Vancouver (Swap Deals Line), MSC Togo, and the Abidjan partner ships.
+- **Placeholder:** "TO BE NAMED" at Abidjan (2 calls, ZIM voyage 1). It is ignored until it has a name.
+- **Undecided:** no new mixed ships in these files.
+
+Four of the five ships in the table are needed before any new item can be made, because a new item needs an IMO and an operator source. The source address for these dumps is still needed too.
 
 ## Closing the gap: target and plan
 
