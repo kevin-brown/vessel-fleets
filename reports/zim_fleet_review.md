@@ -713,12 +713,24 @@ Global Ship Lease's "Ships & Contract Cover" page is dated as of 30 September 20
 |---|---|---|---|---|---|---|
 | ZIM Norfolk | 9,115 | 2015 / Hanjin | Liberia | ZIM | 2Q32 / 4Q32 | RINA 9710220 ZIM NORFOLK, by name |
 | ZIM Xiamen | 9,115 | 2015 / Hanjin | Liberia | ZIM | 3Q32 / 4Q32 | RINA 9710232 ZIM XIAMEN, by name |
-| GSL Valerie | 2,824 | 2005 / Hyundai | Liberia | ZIM | 2Q27 / 3Q27 (from Q1 PDF) | Not on our list; no IMO found |
+| GSL Valerie | 2,824 | 2005 / Hyundai | Liberia | ZIM | 2Q27 / 3Q27 (from Q1 PDF) | Not on our list; IMO 9315874 found on VesselFinder (see below) |
 
 - The page notes that ZIM Norfolk and ZIM Xiamen were forward extended for 60 to 63 months, with the extensions expected to start between 2Q and 3Q 2027.
 - Under the fleet-review rules a chartered-in ship joins its operator's list. GSL Valerie is therefore a candidate to add to ZIM's list. Its IMO is needed first (the page doesn't give one).
 - The page says GSL sold Manet, Kumasi, Julie and Ian H in 2Q 2026, and that Manet was delivered to its buyer on 4 November 2026. None of the four is chartered to ZIM.
 - The Norfolk and Xiamen IMOs are matched by name only; GSL gives no IMO on the page.
+
+### GSL Valerie: VesselFinder particulars (IMO 9315874)
+
+The VesselFinder detail page (https://www.vesselfinder.com/vessels/details/9315874), read 30 Dec 2026, gives:
+
+- **IMO 9315874, MMSI 636018693, call sign A8JM3.** Name GSL VALERIE, container ship, flag Liberia.
+- **Built 2005.** Length overall 221.00 m, beam 30.00 m, gross tonnage 28,927, deadweight 39,418 t. The page gives no TEU, builder or registered owner or manager (those fields are empty or behind the paywall).
+- **Former names on VesselFinder's history:** VALERIE SCHULTE (2006), KOTA PEMIMPIN (2005).
+- **Last AIS position:** 26 Dec 2026, 05:16 UTC, under way in South East Asia.
+- **Not in the EU MRV reports for 2024 or 2025.**
+
+Candidate for the batch once the user confirms: a new ZIM-operated item for IMO 9315874 (flag Liberia, call sign A8JM3, GT 28,927, DWT 39,418, length 221.00 m). The item doesn't exist on Wikidata under this IMO. Wikidata and our CSV have no entry for it, so creating an item is a separate decision.
 
 ## Korean Register screenshot: ANTWERP (IMO 9398448)
 
