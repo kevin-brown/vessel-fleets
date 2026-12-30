@@ -215,3 +215,4 @@ Q5634618|P793|Q14475832|S854|"https://uboat.net/allies/warships/ship/3288.html"|
 Q5634618|P289|Q3024444|S854|"https://uboat.net/allies/warships/ship/3288.html"|S813|+2026-12-30T00:00:00Z/11
 Q5634618|P137|Q172771|P580|+1943-11-19T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/3288.html"|S813|+2026-12-30T00:00:00Z/11
 -STATEMENT|Q5634618$A8CCA802-FD77-42B7-ABF3-AEDE9C87037A
+Q5634618|P31|Q253555|S854|"https://uboat.net/allies/warships/ship/3288.html"|S813|+2026-12-30T00:00:00Z/11
