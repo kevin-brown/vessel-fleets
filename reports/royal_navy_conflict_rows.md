@@ -153,7 +153,8 @@ Checked against the upload snapshot and, for Cadiz and Venetia, the Wikidata ite
 | Q5632749 Hedingham Castle | P793 commissioning 12 May 1945 | Sourced | uboat.net 77 gives commissioning 12 May 1945; Navypedia gives completion 5.1945. Line in `royal_navy_conflict_all_quickstatements.txt`. Royal Navy start is not yet set, which is a decision |
 | Q5632749 Hedingham Castle | P793 decommissioning 1 Aug 1945 (month precision) | Removed | User asked for removal. Removal line by GUID B2A553E7-2B76-4A1A-A812-BB6CD7686475 in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5632749 Hedingham Castle | P176 John Crown & Sons Ltd (Q6227785) | Sourced | User confirmed the label. uboat.net 77 (K 529) and Navypedia (Crown, Sunderland) give John Crown & Sons. Reference-only line in `royal_navy_conflict_all_quickstatements.txt`. The item has no builder for K 491, so uboat.net 7942 (Henry Robb, Leith) needs no line |
-| Q5632749 Hedingham Castle | P31 corvette (Q170013), P289 Castle class (Q3211329) | Sourced, labels to check | uboat.net 77 gives Corvette and Castle class; the labels have not been checked |
+| Q5632749 Hedingham Castle | P31 corvette (Q170013) | Sourced | User confirmed Q170013 is corvette; uboat.net 77 gives Corvette. Reference-only line in `royal_navy_conflict_all_quickstatements.txt` |
+| Q5632749 Hedingham Castle | P289 Castle class (Q3211329) | Sourced, label to check | uboat.net 77 gives Castle class; the label has not been checked yet |
 
 | Q5633197 Lotus | P729 1 May 1942 | Unsourced | uboat.net 4785 gives no commissioned date |
 | Q5631788 Carnarvon Bay | P729 1 Sep 1945 | Replaced | 20 Sep 1945 (uboat.net 271) in `royal_navy_conflict_all_quickstatements.txt` |
