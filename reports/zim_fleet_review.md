@@ -40,13 +40,13 @@ Antwerp gross tonnage differs by 64 tonnes (0.06%). It is treated as the same fi
 | Ship | IMO | Field | Our figure | Register figure | Source of register figure |
 |---|---|---|---|---|---|
 | Antwerp | 9398448 | deadweight | 116440 | 90269 | Coast Guard |
-| Aquamarine | 9968097 | flag | Singapore | Hong Kong | Coast Guard (undated) |
+| Aquamarine | 9968097 | flag (resolved by GISIS, section 4e) | Singapore from 2025-10; Hong Kong 2025-01 to 2025-10 | Hong Kong was the earlier flag, so the Coast Guard record is not a conflict | GISIS |
 | Ningbo | 9398400 | deadweight | 108427 | 84500 | Coast Guard |
-| Shenzhen | 9461491 | flag | Liberia | Hong Kong | Coast Guard (undated) |
+| Shenzhen | 9461491 | flag (resolved by GISIS, section 4e) | Liberia from 2025-02; Hong Kong 2021-06 to 2025-02 | Hong Kong was the earlier flag, so the Coast Guard record is not a conflict | GISIS |
 | Vela | 9406180 | deadweight | 50420.12 | 56535 | DNV |
 | ZIM Albatross | 9960540 | deadweight | 63055 | 69000 | Coast Guard |
 | ZIM Asia | 9464716 | deadweight | 54308 | 52360 | Coast Guard |
-| ZIM Asia | 9464716 | MMSI | 636021664 | 538090522 | ITU |
+| ZIM Asia | 9464716 | MMSI (resolved by point-in-time check, section 4e) | 636021664 (current, Liberia from 2022-03) | 538090522 (Marshall Islands era, MID 538) | ITU, GISIS |
 | ZIM Australia | 9366445 | flag | Liberia | Marshall Islands | Coast Guard (undated) |
 | ZIM Coral | 9967964 | length overall (ours) and convention length (Coast Guard), kept separate | 272 | 266.82 | Coast Guard (convention length) |
 | ZIM Diamond | 9968047 | length overall (ours) and convention length (Coast Guard), kept separate | 271.98 | 266.82 | Coast Guard (convention length) |
@@ -353,6 +353,21 @@ IACS gives the class society and a name for 23 of them. Three have no IACS match
 | 9980708 | KR, PEGASUS GLORY | No PSIX or Lloyd's record | Register, flag, owner |
 
 ClassNK gives flag, owner, manager and deadweight. Lloyd's gives flag and owner, but no manager or deadweight. Neither gives a builder. The Lloyd's pages were reached through its public search, which links to a restricted Class Direct record (classdirect.lr.org). Those records may need a login.
+
+### 4e. GISIS records for three ships: flag, name and MMSI by date
+
+GISIS gives the current MMSI only, with no dates. Each MMSI starts with a country code (MID), which can be checked against the flag in force at the time. A GISIS flag period with no MID match, or none on the list, is marked "no MMSI record".
+
+| IMO | Ship | Name history (GISIS) | Flag history (GISIS) | MMSI and MID check |
+|---|---|---|---|---|
+| 9968097 | Aquamarine | AQUAMARINE from 2025-10; Zim Aquamarine from 2025-01 | Singapore from 2025-10; Hong Kong from 2025-01 | 563291600 (MID 563, Singapore), current from 2025-10. Hong Kong period (MID 477): no MMSI record |
+| 9461491 | Shenzhen | SHENZHEN from 2025-02; Zim Shenzhen from 2023-03; Gulf Bridge from 2017-06; Hanjin Hamburg from 2011-01 | Liberia from 2025-02; Hong Kong from 2021-06; Marshall Islands from 2017-06; Panama from 2011-01 | 636024949 (MID 636, Liberia), current from 2025-02. Earlier periods: no MMSI record |
+| 9464716 | ZIM Asia | ZIM ASIA from 2022-04; Als Ceres from 2017-08; Sct Distinction from 2016-11; MOL Distinction from 2010-07 | Liberia from 2022-03; Marshall Islands from 2010-07 and 2017-05 | 636021664 (MID 636, Liberia), current from 2022-03. 538090522 (MID 538, Marshall Islands) is the earlier MMSI, so the ITU and CSV figures are not in conflict. The GISIS flag list also has Germany entries (2017-05 and 2022-03) that conflict with the Marshall Islands periods in the same month. The Germany MMSI is not on record |
+
+Points for the batch:
+- Each MMSI should carry a start date equal to the start of the flag period it matches. That date is inferred from GISIS, so the batch must say so.
+- ZIM Asia's Marshall Islands MMSI (538090522) needs an end date of 2022-03 and an ITU reference. ITU has no page URL on our list, so that line is blocked until a reference is found.
+- The new flag and name periods need the Wikidata items for Panama and for GISIS. The Wikidata API was rate-limited when this was written, so those lines are not in the batch yet.
 
 ## 5. Manual lookups still needed
 
