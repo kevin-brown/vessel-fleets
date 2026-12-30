@@ -51,7 +51,7 @@ Checked against the upload snapshot and, for Cadiz and Venetia, the Wikidata ite
 | Item | Statement | Status | Note |
 |---|---|---|---|
 | Q10335143 Fort York | P289 Almirante Lacerda-class minesweeper (Q18469141) | Conflict, unsourced | uboat.net 3202 gives Bangor only |
-| Q10335143 Fort York | P289 Bangor-class minesweeper (Q4855531) | Unsourced | uboat.net 3202 supports it |
+| Q10335143 Fort York | P289 Bangor-class minesweeper (Q4855531) | Sourced | uboat.net 3202 and Navypedia (Caraquet and Fort York, "Bangor class fleet minesweepers"); `royal_navy_fort_york_bangor_navypedia.txt` |
 | Q10335143 Fort York | P137 Portuguese Navy (Q588089), start 1950 | Sourced | Archived hidrografico.pt page (N.R.P. Comandante Almeida Carvalho, A 527); `royal_navy_fort_york_portugal_source.txt` |
 | Q10335143 Fort York | P137 Royal Canadian Navy (Q25387), start 1941 | Removal | Decided by user: the RCN references are incorrect; removal in `royal_navy_fort_york_corrections.txt` |
 | Q10335143 Fort York | P137 Royal Navy (Q172771) start 1950 | Replaced | Start 27 Feb 1942 (uboat.net 3202) in `royal_navy_conflict_date_replacements.txt` |
