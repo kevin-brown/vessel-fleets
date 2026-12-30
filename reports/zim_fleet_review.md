@@ -352,7 +352,7 @@ IACS gives the class society and a name for 23 of them. Three have no IACS match
 | 9974230 | NK, MTT BANGKOK (BV record withdrawn; class transferred to NK) | ClassNK: Panama, owner Lyra Carriers Company S.A., manager MTT Shipping Sdn Bhd, deadweight 24,510.6, built 17 Jul 2024 | Operator and builder |
 | 9980708 | KR, PEGASUS GLORY | No PSIX or Lloyd's record | Register, flag, owner |
 
-Lloyd's and ClassNK give flag, owner and manager, but not builder. The Lloyd's pages were reached through its public search, which links to a restricted Class Direct record (classdirect.lr.org). Those records may need a login.
+ClassNK gives flag, owner, manager and deadweight. Lloyd's gives flag and owner, but no manager or deadweight. Neither gives a builder. The Lloyd's pages were reached through its public search, which links to a restricted Class Direct record (classdirect.lr.org). Those records may need a login.
 
 ## 5. Manual lookups still needed
 
