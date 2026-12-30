@@ -65,7 +65,7 @@ Checked against the upload snapshot and, for Cadiz and Venetia, the Wikidata ite
 | Q1185743 Thomas | P289 Town-class destroyer (Q2976015) | Sourced | uboat.net 5886 (HMS St Albans); the source line is already in `royal_navy_conflict_class_candidates.txt` and the combined file |
 | Q1185743 Thomas | P137 US Navy (Q11220), no dates | Missing dates | Candidate: end 23 Sep 1940 (uboat.net 2220); `royal_navy_multi_operator_dates_candidates.txt` |
 | Q1185743 Thomas | P137 Royal Navy (Q172771), no dates | Missing dates | Candidate: start 23 Sep 1940 (uboat.net 5886); `royal_navy_multi_operator_dates_candidates.txt` |
-| Q1185743 Thomas | P137 Royal Norwegian Navy (Q2083573) | Referenced, no dates | No Norwegian ship on the item's uboat.net pages; source needs checking |
+| Q1185743 Thomas | P137 Royal Norwegian Navy (Q2083573) | Sourced, dates added | War Sailor Register (krigsseilerregisteret.no/skip/27193): HNoMS St. Albans, ex-Thomas, Norwegian service 14 Apr 1941 to 4 Feb 1944, inside the uboat.net Royal Navy period for 5886; `royal_navy_thomas_norway_dates.txt`. The current-operator question is still open |
 | Q1185743 Thomas | Royal Navy and Soviet periods (uboat.net 5886, 5874) | Missing dates | Service dates for both periods in `royal_navy_thomas_service_periods.txt`; 5874 is the same hull as HMS St Albans (5886) |
 | Q1185743 Thomas | P729 1918 | Replaced | 25 Apr 1919 (uboat.net 2220) in `royal_navy_conflict_date_replacements.txt` |
 | Q1185743 Thomas | P730 1949 | Replaced | 23 Sep 1940 (uboat.net 2220) in `royal_navy_conflict_date_replacements.txt` |
