@@ -542,7 +542,7 @@ ZIM Australia, New Zealand and Asia have ZIM operator lines in the batch, based 
 
 ### 7d. Other conflicts
 
-- **Gross tonnage:** ZIM Australia is 9,978 in ship-db and 10,308 in PSIX. ZIM America is 74,661 in ship-db and 74,656 in PSIX, EconDB and DNV.
+- **Gross tonnage:** PSIX is the value we use for ZIM Australia and ZIM America. ZIM Australia is 9,978 in ship-db and 10,308 in PSIX; Wikidata already has 10,308, sourced to PSIX. ZIM America is 74,661 in ship-db and 74,656 in PSIX, EconDB and DNV; Wikidata already has 74,656, sourced to GISIS and DNV, and the batch adds PSIX as a second source.
 - **Build year:** PSIX gives 1 year earlier for several ships, for example ZIM Savannah (2002 vs 2001) and ZIM Charleston (2011 vs 2010). ZIM Iberia has 0 in PSIX.
 - **Owner:** 13 differ, mostly ship-db giving the charter or operating company, for example ZIM Baltimore (ship-db MS "Bonaire" vs DNV Peran Maritime) and ZIM San Diego (Flamingo Navigation vs Korean Register ZIM San Diego LP).
 - **MMSI:** 33 differ. Most are the Hong Kong 477 MMSIs from 7a. The others are one-off spelling or history issues to check one by one.
