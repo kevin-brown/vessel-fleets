@@ -413,6 +413,14 @@ operators = ["Q1418246"]
 name = "Minoan Lines"
 operators = ["Q1759533"]
 
+[ferries.brittany_ferries]
+name = "Brittany Ferries"
+operators = ["Q2925773"]
+
+[ferries.irish_ferries]
+name = "Irish Ferries"
+operators = ["Q997355"]
+
 # Navies, coast guards and naval auxiliaries.
 [military]
 classes = ["Q1229765"]  # watercraft

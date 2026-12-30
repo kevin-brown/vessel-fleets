@@ -118,6 +118,8 @@ A ship is listed when its current `operator (P137)` is one of the fleet's Wikida
 | Grimaldi Lines | `grimaldi_lines` | [Q1546804](https://www.wikidata.org/wiki/Q1546804), [Q1057367](https://www.wikidata.org/wiki/Q1057367) |
 | Finnlines | `finnlines` | [Q1418246](https://www.wikidata.org/wiki/Q1418246) |
 | Minoan Lines | `minoan_lines` | [Q1759533](https://www.wikidata.org/wiki/Q1759533) |
+| Brittany Ferries | `brittany_ferries` | [Q2925773](https://www.wikidata.org/wiki/Q2925773) |
+| Irish Ferries | `irish_ferries` | [Q997355](https://www.wikidata.org/wiki/Q997355) |
 | Atlantic Container Line | `atlantic_container_line` | [Q756363](https://www.wikidata.org/wiki/Q756363) |
 | Wallenius Wilhelmsen | `wallenius_wilhelmsen` | [Q2090767](https://www.wikidata.org/wiki/Q2090767), [Q96414217](https://www.wikidata.org/wiki/Q96414217), [Q944620](https://www.wikidata.org/wiki/Q944620), [Q947372](https://www.wikidata.org/wiki/Q947372), [Q43453233](https://www.wikidata.org/wiki/Q43453233) |
 | Hyundai Glovis | `hyundai_glovis` | [Q5962598](https://www.wikidata.org/wiki/Q5962598) |
