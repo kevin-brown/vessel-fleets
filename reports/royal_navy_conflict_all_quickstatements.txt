@@ -53,7 +53,6 @@ Q5977740|P879|"DD 193"|S854|"https://uboat.net/allies/warships/ship/2231.html"|S
 Q5977740|P879|"CG 15"|S854|"https://uboat.net/allies/warships/ship/2231.html"|S813|+2026-12-29T00:00:00Z/11
 Q5977740|P879|"I 14"|S854|"https://uboat.net/allies/warships/ship/2231.html"|S813|+2026-12-29T00:00:00Z/11
 Q5630545|P879|"G 70"|S854|"https://www.naval-history.net/xGM-Chrono-10DD-51Q-HMS_Queenborough.htm"|S1476|en:"HMS Queenborough (G 70), service history"|S813|+2026-12-29T00:00:00Z/11
-Q5632749|P879|"K 491"|S854|"https://uboat.net/allies/warships/ship/7942.html"|S813|+2026-12-29T00:00:00Z/11|!S854|"https://uboat.net/allies/warships/ship/86.html"|S813|+2026-12-29T00:00:00Z/11
 Q5632527|P729|+1946-12-10T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/4576.html"|S813|+2026-12-29T00:00:00Z/11
 Q5478533|P729|+1946-09-27T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/4582.html"|S813|+2026-12-29T00:00:00Z/11
 Q5634356|P729|+1946-09-30T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/4583.html"|S813|+2026-12-29T00:00:00Z/11
