@@ -673,6 +673,24 @@ The file `reports/next_quickstatements.txt` now has 32 commands. The first 12 ar
 
 Not added: Virginia's deadweight, which is already in the earlier batch. RINA data is not used, because the two Leonardo links could not be matched to ships. The ships with no Wikidata item are not changed.
 
+## Partner ships: VesselFinder and EU MRV
+
+The schedules list 261 vessel codes on partner voyages (a sailing by another line's ship shown on ZIM's schedule). Each name was searched on VesselFinder, one ship every 10 seconds, and matched by exact name. The full table is `reports/partner_ships.csv`, with 261 rows and 34 columns, including the IMO, MMSI, call sign, flag, year built, GT, DWT, last AIS time and the MRV company.
+
+| VesselFinder result | Ships |
+|---|---|
+| Matched on exact name | 196 |
+| Matched, but not a container ship | 9 |
+| Ambiguous: two exact names (NEW CAMELLIA) | 1 |
+| Not found | 55 |
+
+- **IMO found for 197 of 261 ships.** Every match gives an IMO from the VesselFinder detail page.
+- **EU MRV matched 91 ships** (2024 or 2025 reports), giving the port of registry and the company that holds the Document of Compliance (DoC). The DoC company is a manager, not necessarily the operator, so it is not written to Wikidata.
+- **One name changed:** MSC COTE D'IVOIRE is MSC COTE DIVOIRE on AIS.
+- **Not found on VesselFinder (55 ships):** DA XIN 7, DE FENG 201, DE JIN 7, DE QI 6, FEI LI DA 1, FEI LI DA 2, HAIXIAFANGZHOU, HENG LONG 16, HONG HAO 5, HUAXIN117, HUAXIN858, JIA XING 18, JIANG XIN 12, JIANG YUAN JI 6, JINYUANRONGHE, LING YUN HE, LOG IN ENDURANCE, LOG IN EXPERIENCE, LOG-IN PANTANAL, MEKONG 20, NEW MINGZHOU 60, NEWPORT CYPRESS 02, PUHAI213, PUHAI215, PURUIYONGHANG, QIANKUN02, RONG MAO 3, SHENGJIEPINGAN, SHI LIAN DA CHANG JIANG 1, SHUNGANG2688, SHUNYUNZHIXING, TIAN YI FA ZHAN, TUO YUAN, WAN YUAN YANG 1, WU XIANG 76, XIANGYU101, XIANGYU102, XIN YANG SHAN 1, XIN YUAN HE 9, XINGLONG29, XINMINGZHOU80, XINMINGZHOU88, XINOU15, XIU HONG, YANGSHANJI01, YINGHAI28, YUANDASHIDAI, YUANDAWEILAI, ZHONG CHENG 19, ZHONG CHENG 26, ZHONG GU DI ZHONG HAI, ZHONG YI JI TONG, ZHONG YI RUN DA, ZHONG YI RUN JIANG, ZHONG YI ZE TAI. Most are Chinese, Vietnamese or Cambodian coastal and river vessels with names that VesselFinder does not index under the schedule spelling. Each needs a search by IMO or a corrected name.
+- **Not container ships:** CAMPECHE BAY, SEABOARD SUN, GLS 07, LONG SON 02, MEKONG 22, MEKONG 28, NEWPORT CYPRESS 96, PHUOC LONG 6 and SHUN ZE 1 are a general cargo ship, a Ro-Ro, or a fishing vessel. They are probably wrong matches or feeder vessels, so check them before use.
+- **Not added to the QuickStatements batch.** Partner ships are not ZIM ships. A partner ship joins the list only once a charter or operator source says so.
+
 ## Register lookups: what each register returned
 
 Every ship with an IMO in our data was looked up in each register that could be queried without a login or a CAPTCHA. The IMOs are the 74 in the [IACS list](https://iacs.org.uk/membership/vessels-in-class) section above. The 66 queue ships have no IMO, so no register could be searched for them.
