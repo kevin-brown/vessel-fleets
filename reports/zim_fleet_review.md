@@ -674,7 +674,7 @@ Every ship with an IMO in our data was looked up in each register that could be 
 | [ITU MARS](https://mmsapp.itu.int/mmsapp/ShipStation/list) | 74 | 45 | Automatic, by IMO | MMSI and call sign. The 29 without a record are not in the ITU list |
 | [Bureau Veritas fleet search](https://marine-offshore.bureauveritas.com/bv-fleet/) | 2 | 2 | Automatic, by IMO | Flag and ship type only |
 | [ClassNK](https://www.classnk.or.jp/register/regships/regships.aspx) | 3 | 0 | Automatic attempt | The search returned no result for any of the three IMOs. Manual |
-| [ABS Record](https://absrecord.eagle.org) | 5 | – | Not automated | Earlier pages were read by hand. The search shows a CAPTCHA. Manual |
+| [ABS Record](https://absrecord.eagle.org) | 8 | 8 | Manual: details pages, from screenshots supplied | Class, call sign, flag, official number, port, builder, dates, dimensions, tonnage. The Owner tab is still needed. The ABS search asks for a CAPTCHA, so this was not automated |
 | Lloyd's Register | 11 | – | Not automated | No register search we can use. Manual |
 | RINA | 2 | – | Not automated | No public register found. Manual |
 | Korean Register | 2 | – | Not automated | The ship search asks for a member login. Manual |
@@ -685,18 +685,35 @@ Each register below lists the ships that need a manual lookup in that register, 
 
 ### ABS Record
 
-[ABS Record](https://absrecord.eagle.org). The five ABS-classed ships are listed first. Aries, Gemini and Scorpio are below: ABS holds records for them but shows them as Not Classed, and IACS gives them to Lloyd's Register. Look for the Owner tab (registered owner and operator), since the search page asks for a CAPTCHA
+[ABS Record](https://absrecord.eagle.org). The five ABS-classed ships are listed first, followed by Aries, Gemini and Scorpio. ABS holds records for those three but shows them as Not Classed, and IACS gives them to Lloyd's Register. The ABS details for all eight ships are in the table below. The Owner tab is still needed for every ship in this list
 
 | Ship | IMO | Missing information |
 |---|---|---|
-| Ningbo | 9398400 | owner, manager (register), builder / yard, vessel type |
-| Tianjin | 9398462 | owner, manager (register), builder / yard, vessel type |
-| ZIM Alabama | 9677026 | operator (Wikidata), owner, manager (register), builder / yard, vessel type |
-| ZIM Virginia | 9231808 | owner, manager (register), builder / yard, vessel type |
-| ZIM Wilmington | 9699115 | operator (Wikidata), owner, manager (register), builder / yard, vessel type |
-| ZIM Aries | 9963217 | operator (Wikidata), owner, manager (register), year built, builder / yard, length overall, breadth, vessel type |
-| ZIM Gemini | 9963229 | operator (Wikidata), owner, manager (register), year built, builder / yard, length overall, breadth, vessel type |
-| ZIM Scorpio | 9963231 | operator (Wikidata), owner, manager (register), builder / yard, length overall, breadth, vessel type |
+| Ningbo | 9398400 | owner, manager (register) |
+| Tianjin | 9398462 | owner, manager (register) |
+| ZIM Alabama | 9677026 | operator (Wikidata), owner, manager (register) |
+| ZIM Virginia | 9231808 | owner, manager (register) |
+| ZIM Wilmington | 9699115 | operator (Wikidata), owner, manager (register) |
+| ZIM Aries | 9963217 | operator (Wikidata), owner, manager (register) |
+| ZIM Gemini | 9963229 | operator (Wikidata), owner, manager (register), length overall, breadth |
+| ZIM Scorpio | 9963231 | operator (Wikidata), owner, manager (register), length overall, breadth |
+
+### ABS details from screenshots
+
+Source for each row: the ABS Record details page for that IMO, from screenshots supplied on 30 Dec 2026. The search link for the sourcing is [ABS Record, search by IMO](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9632208) (the link supplied; it is for IMO 9632208, which is not in our data). Names and flags in the history column are the ABS timeline entries. Where the screenshot text was too small, the value is left out.
+
+| Ship | IMO | ABS class state | ABS class no. | Call sign | Flag | Official no. | Port | Builder (hull) | Built | DWT | GT (ITC) | LOA | Breadth | Previous class | Name history (ABS) | Flag history (ABS) |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| NINGBO | 9398400 | Classed | 09302257 | A8SI5 | Republic of Liberia | 14219 | Monrovia | HYUNDAI SAMHO HEAVY INDUSTRIES CO., LTD. (hull S350, contract 03-Jul-2006) | 14-Dec-2009 | 108574 | 91092 | 333.97 | 42.8 | Korean Register of Shipping | NINGBO (08-Dec-2025) | Republic of Liberia (08-Dec-2025) |
+| PANDA 006 | 9677026 | Classed | 13247674 | D5DG4 | Republic of Liberia | 15872 | Monrovia | HYUNDAI SAMHO HEAVY INDUSTRIES CO., LTD. (hull 5674, contract 07-Aug-2012) | 16-Aug-2013 | 80229.3 | 71112 | 270.07 | 42.8 | NOT SPECIFIED | PANDA 006 (14-Apr-2024); ZIM ALABAMA; KEA; MAERSK CERES (dates for the older entries not legible in the screenshot) | Republic of Liberia (16-Aug-2013) |
+| TIANJIN | 9398462 | Classed | 10302260 | A8SJ2 | Republic of Liberia | 14224 | Monrovia | HYUNDAI SAMHO HEAVY INDUSTRIES CO., LTD. (hull S348, contract 03-Jul-2006) | 26-Jul-2010 | 116440 | 113980 | 349.07 | 45.6 | Korean Register of Shipping | TIANJIN (08-Dec-2025) | Republic of Liberia (08-Dec-2025) |
+| ZIM ARIES | 9963217 | Not Classed | 24292552 | 5LLF5 | Republic of Liberia | 22953 | Monrovia | HYUNDAI SAMHO HEAVY INDUSTRIES CO., LTD. (hull 8158) | 24-Jan-2024 | 86950 | 74763 | 272 | 42.8 | OTHER | ZIM ARIES (03-Jun-2024) | Republic of Liberia (03-Jun-2024) |
+| ZIM GEMINI | 9963229 | Not Classed | 24293296 | – | Republic of Liberia | 22955 | Monrovia | HYUNDAI SAMHO HEAVY INDUSTRIES CO., LTD. (hull TBA) | 21-Mar-2024 | 67632 | 74763 | – | – | OTHER | ZIM GEMINI (05-Aug-2024) | Republic of Liberia (05-Aug-2024) |
+| ZIM SCORPIO | 9963231 | Not Classed | 24293567 | 5LLF8 | Republic of Liberia | – | Monrovia | HYUNDAI SAMHO HEAVY INDUSTRIES CO., LTD. (hull 8160) | 02-May-2024 | 86950 | 74763 | – | – | OTHER | ZIM SCORPIO (06-Sep-2024) | Republic of Liberia (06-Sep-2024) |
+| ZIM VIRGINIA | 9231808 | Classed | 02112186 | 4XFV | Israel | MS-370 | Haifa | HD HYUNDAI HEAVY INDUSTRIES CO., LTD. (hull 1388, contract 12-Dec-2001) | 30-Aug-2002 | 66685 | 53453 | 294.1 | 32.2 | NOT SPECIFIED | ZIM VIRGINIA (30-Aug-2002) | Republic of Malta (30-Aug-2002); Israel (15-Jan-2003) |
+| ZIM WILMINGTON | 9699115 | Classed | 14271227 | 9V9990 | Republic of Singapore | 403722 | Singapore | HYUNDAI SAMHO HEAVY INDUSTRIES CO., LTD. (hull S713, contract 26-Apr-2013) | 31-Jul-2014 | 112196 | 94784 | 299.92 | 48.2 | Det Norske Veritas | ZIM WILMINGTON (05-Jun-2021); SEAMAX NIANTIC (13-Aug-2020); UASC UMM QASR (27-Jan-2017) | Republic of Singapore (08-Jul-2024); Republic of the Marshall Islands (27-Jan-2017) |
+
+Where ABS and the CSV give different figures, see "Figures that disagree" below. Gemini's ABS deadweight (67632) differs from Aries and Scorpio (86950), both on ABS's own record, so check it before using it.
 
 ### Lloyd's Register
 
@@ -704,13 +721,13 @@ Lloyd's Register ship register (lr.org). Lloyd's Register does not have a search
 
 | Ship | IMO | Missing information |
 |---|---|---|
-| ZIM Aries | 9963217 | operator (Wikidata), owner, manager (register), year built, builder / yard, length overall, breadth, vessel type |
+| ZIM Aries | 9963217 | operator (Wikidata), owner, manager (register) |
 | ZIM Asia | 9464716 | owner, manager (register), builder / yard, vessel type |
 | ZIM Australia | 9366445 | owner, manager (register), builder / yard, vessel type |
 | ZIM Canada | 9945485 | owner, manager (register), builder / yard, breadth, deadweight, vessel type |
-| ZIM Gemini | 9963229 | operator (Wikidata), owner, manager (register), year built, builder / yard, length overall, breadth, vessel type |
+| ZIM Gemini | 9963229 | operator (Wikidata), owner, manager (register), length overall, breadth |
 | ZIM New Zealand | 9366471 | owner, manager (register), builder / yard, breadth, vessel type |
-| ZIM Scorpio | 9963231 | operator (Wikidata), owner, manager (register), builder / yard, length overall, breadth, vessel type |
+| ZIM Scorpio | 9963231 | operator (Wikidata), owner, manager (register), length overall, breadth |
 | ZIM Shekou | 9322322 | operator (Wikidata), owner, manager (register), builder / yard, vessel type |
 | ZIM USA | 9945473 | owner, manager (register), builder / yard, vessel type |
 | ZIM Vancouver | 9322334 | operator (Wikidata), owner, manager (register), builder / yard, vessel type |
@@ -767,7 +784,7 @@ Complete for all 48 DNV-class ships, so there is nothing to look up manually. DN
 
 ## Information missing across all ships
 
-The 74 ships with an IMO are checked against 15 fields. "Missing" means no source we have collected gives a value; a value from any source counts as present. The fields and their sources. The ABS detail pages for Aries, Gemini, Scorpio and Wilmington, earlier in this report, give builder, deadweight and tonnage that are not counted here, so their gaps are overstated:
+The 74 ships with an IMO are checked against 15 fields. "Missing" means no source we have collected gives a value; a value from any source counts as present. The fields and their sources:
 
 | Field | Ships missing it | Sources used | Could still come from |
 |---|---|---|---|
@@ -779,13 +796,13 @@ The 74 ships with an IMO are checked against 15 fields. "Missing" means no sourc
 | operator (Wikidata) | 18 | Wikidata (CSV) | Equasis, company releases, charter reports |
 | owner | 26 | DNV | ABS Owner tab, Lloyd's Register, RINA, ClassNK, Korean Register |
 | manager (register) | 26 | DNV | As for owner |
-| year built | 4 | CSV, DNV, Coast Guard | DNV, Coast Guard, ABS detail page |
-| builder / yard | 27 | DNV | DNV; ABS detail page; Lloyd's Register; ClassNK |
-| length overall | 5 | CSV, DNV, Coast Guard | CSV, DNV, Coast Guard |
-| breadth | 7 | DNV, Coast Guard | DNV, Coast Guard; ABS detail page |
+| year built | 2 | CSV, DNV, Coast Guard | DNV, Coast Guard, ABS detail page |
+| builder / yard | 19 | DNV | DNV; ABS detail page; Lloyd's Register; ClassNK |
+| length overall | 4 | CSV, DNV, Coast Guard | CSV, DNV, Coast Guard |
+| breadth | 6 | DNV, Coast Guard | DNV, Coast Guard; ABS detail page |
 | gross tonnage | 0 | CSV, DNV, Coast Guard | Already complete |
 | deadweight | 1 | CSV, DNV, Coast Guard | DNV, Coast Guard, ABS detail page |
-| vessel type | 24 | CSV, DNV, BV | Class registers |
+| vessel type | 16 | CSV, DNV, BV | Class registers |
 
 ### Ships with missing information
 
@@ -806,21 +823,21 @@ The 74 ships with an IMO are checked against 15 fields. "Missing" means no sourc
 | Mississippi | 9954187 | NV | 1 | operator (Wikidata) |
 | Moonstone | 9968073 | NV | 0 | – |
 | Nestos (ex ZIM Yangtze) | 9954175 | NV | 1 | operator (Wikidata) |
-| Ningbo | 9398400 | ABS | 4 | owner, manager (register), builder / yard, vessel type |
+| Ningbo | 9398400 | ABS | 2 | owner, manager (register) |
 | Pelican I | 9960526 | NV | 0 | – |
 | San Diego | 9398412 | KR | 4 | owner, manager (register), builder / yard, vessel type |
 | Sapphire | 9968011 | NV | 0 | – |
 | Seagull | 9960538 | NV | 0 | – |
 | Shenzhen | 9461491 | BV | 3 | owner, manager (register), builder / yard |
-| Tianjin | 9398462 | ABS | 4 | owner, manager (register), builder / yard, vessel type |
+| Tianjin | 9398462 | ABS | 2 | owner, manager (register) |
 | Vela | 9406180 | NV | 0 | – |
 | Vulpecula | 9430789 | NV | 0 | – |
-| ZIM Alabama | 9677026 | ABS | 5 | operator (Wikidata), owner, manager (register), builder / yard, vessel type |
+| ZIM Alabama | 9677026 | ABS | 3 | operator (Wikidata), owner, manager (register) |
 | ZIM Albatross | 9960540 | NV | 0 | – |
 | ZIM Alexandrite | 9968085 | NV | 0 | – |
 | ZIM Amber | 9967952 | NV | 0 | – |
 | ZIM America | 9244934 | NV | 0 | – |
-| ZIM Aries | 9963217 | LRS | 8 | operator (Wikidata), owner, manager (register), year built, builder / yard, length overall, breadth, vessel type |
+| ZIM Aries | 9963217 | LRS | 3 | operator (Wikidata), owner, manager (register) |
 | ZIM Asia | 9464716 | LRS | 4 | owner, manager (register), builder / yard, vessel type |
 | ZIM Atlantic | 9440801 | NV | 0 | – |
 | ZIM Australia | 9366445 | LRS | 4 | owner, manager (register), builder / yard, vessel type |
@@ -833,7 +850,7 @@ The 74 ships with an IMO are checked against 15 fields. "Missing" means no sourc
 | ZIM Eagle | 9960502 | NV | 0 | – |
 | ZIM Emerald | 9967976 | NV | 0 | – |
 | ZIM Falcon | 9960514 | NV | 0 | – |
-| ZIM Gemini | 9963229 | LRS | 8 | operator (Wikidata), owner, manager (register), year built, builder / yard, length overall, breadth, vessel type |
+| ZIM Gemini | 9963229 | LRS | 5 | operator (Wikidata), owner, manager (register), length overall, breadth |
 | ZIM Iberia | 9431719 | NV | 0 | – |
 | ZIM Mount Blanc | 9931111 | NV | 0 | – |
 | ZIM Mount Denali | 9931123 | NV | 0 | – |
@@ -852,7 +869,7 @@ The 74 ships with an IMO are checked against 15 fields. "Missing" means no sourc
 | ZIM Ruby | 9968009 | NV | 0 | – |
 | ZIM Sammy Ofer | 9931094 | NV | 0 | – |
 | ZIM Savannah | 9250971 | NKK | 5 | operator (Wikidata), owner, manager (register), builder / yard, vessel type |
-| ZIM Scorpio | 9963231 | LRS | 7 | operator (Wikidata), owner, manager (register), builder / yard, length overall, breadth, vessel type |
+| ZIM Scorpio | 9963231 | LRS | 5 | operator (Wikidata), owner, manager (register), length overall, breadth |
 | ZIM Shekou | 9322322 | LRS | 5 | operator (Wikidata), owner, manager (register), builder / yard, vessel type |
 | ZIM Sparrow | 9960497 | NV | 1 | operator (Wikidata) |
 | ZIM Spinel | 9968035 | NV | 0 | – |
@@ -861,8 +878,8 @@ The 74 ships with an IMO are checked against 15 fields. "Missing" means no sourc
 | ZIM USA | 9945473 | LRS | 4 | owner, manager (register), builder / yard, vessel type |
 | ZIM Vancouver | 9322334 | LRS | 5 | operator (Wikidata), owner, manager (register), builder / yard, vessel type |
 | ZIM Vietnam | 9244922 | NV | 0 | – |
-| ZIM Virginia | 9231808 | ABS | 4 | owner, manager (register), builder / yard, vessel type |
-| ZIM Wilmington | 9699115 | ABS | 5 | operator (Wikidata), owner, manager (register), builder / yard, vessel type |
+| ZIM Virginia | 9231808 | ABS | 2 | owner, manager (register) |
+| ZIM Wilmington | 9699115 | ABS | 3 | operator (Wikidata), owner, manager (register) |
 | ZIM Xiamen | 9710232 | RINA | 5 | operator (Wikidata), owner, manager (register), builder / yard, vessel type |
 | ZIM Yokohama | 9322346 | LRS | 5 | operator (Wikidata), owner, manager (register), builder / yard, vessel type |
 
