@@ -663,6 +663,16 @@ These 66 ships have no IMO yet. The IACS file lists ships by name, so each queue
 
 Next: confirm the candidates with an owner or operator source, then look up the rest by name.
 
+## QuickStatements batch: new sourced lines (30 Dec 2026)
+
+The file `reports/next_quickstatements.txt` now has 32 commands. The first 12 are the earlier ZIM Virginia and Costamare lines. The 20 below fill fields that Wikidata lacks, each with a register reference. Gross tonnage, deadweight, length and build year are added only where Wikidata has none. Lint reports 0 errors; preview reports 0 failing lines. Wikidata was rate-limited during the preview, so re-run it before handing the batch over.
+
+| Ship | IMO | Wikidata item | Property added |
+|---|---|---|---|
+| ZIM Shekou | 9322322 | Q83488955 | MMSI |\n| ZIM Shekou | 9322322 | Q83488955 | deadweight |\n| ZIM Australia | 9366445 | Q83637752 | deadweight |\n| Carmel I | 9395927 | Q84264552 | MMSI |\n| Tianjin | 9398462 | Q83632377 | deadweight |\n| Jamaica (ZLD) | 9403229 | Q85981943 | MMSI |\n| ZIM Alabama | 9677026 | Q83631850 | MMSI |\n| ZIM Alabama | 9677026 | Q83631850 | deadweight |\n| ZIM Norfolk | 9710220 | Q84264112 | MMSI |\n| ZIM Xiamen | 9710232 | Q84264116 | MMSI |\n| ZIM Thailand | 9936513 | Q141256307 | call sign |\n| ZIM Thailand | 9936513 | Q141256307 | gross tonnage |\n| ZIM Thailand | 9936513 | Q141256307 | deadweight |\n| ZIM Thailand | 9936513 | Q141256307 | length overall |\n| ZIM Thailand | 9936513 | Q141256307 | build year |\n| Nestos (ex ZIM Yangtze) | 9954175 | Q138034855 | MMSI |\n| Nestos (ex ZIM Yangtze) | 9954175 | Q138034855 | gross tonnage |\n| Nestos (ex ZIM Yangtze) | 9954175 | Q138034855 | deadweight |\n| Nestos (ex ZIM Yangtze) | 9954175 | Q138034855 | length overall |\n| Nestos (ex ZIM Yangtze) | 9954175 | Q138034855 | build year |
+
+Not added: Virginia's deadweight, which is already in the earlier batch. RINA data is not used, because the two Leonardo links could not be matched to ships. The ships with no Wikidata item are not changed.
+
 ## Register lookups: what each register returned
 
 Every ship with an IMO in our data was looked up in each register that could be queried without a login or a CAPTCHA. The IMOs are the 74 in the [IACS list](https://iacs.org.uk/membership/vessels-in-class) section above. The 66 queue ships have no IMO, so no register could be searched for them.
@@ -899,84 +909,86 @@ The 74 ships with an IMO are checked against 15 fields. "Missing" means no sourc
 | deadweight | 1 | CSV, DNV, Coast Guard | DNV, Coast Guard, ABS detail page |
 | vessel type | 1 | CSV, DNV, BV | Class registers |
 
-### Ships with missing information
+### Ships still needing information
 
-| Ship | IMO | Class | Missing (count) | Missing fields |
-|---|---|---|---|---|
-| Antwerp | 9398448 | no current row | 2 | class society, class status |
-| Aquamarine | 9968097 | NV | 0 | – |
-| Carmel I | 9395927 | NV | 1 | operator (Wikidata) |
-| Charleston | 9461506 | BV | 1 | manager (register) |
-| Condor | 9960552 | NV | 0 | – |
-| Danube | 9954151 | NV | 0 | – |
-| Four Star | 9280835 | not listed | 6 | class society, class status, owner, manager (register), builder / yard, vessel type |
-| Ganges | 9954163 | NV | 0 | – |
-| Hawk I | 9960564 | NV | 0 | – |
-| Jade I | 9968059 | NV | 0 | – |
-| Jamaica (ZLD) | 9403229 | NV | 1 | operator (Wikidata) |
-| Jasper | 9968061 | NV | 0 | – |
-| Mississippi | 9954187 | NV | 1 | operator (Wikidata) |
-| Moonstone | 9968073 | NV | 0 | – |
-| Nestos (ex ZIM Yangtze) | 9954175 | NV | 1 | operator (Wikidata) |
-| Ningbo | 9398400 | ABS | 2 | owner, manager (register) |
-| Pelican I | 9960526 | NV | 0 | – |
-| San Diego | 9398412 | KR | 0 | – |
-| Sapphire | 9968011 | NV | 0 | – |
-| Seagull | 9960538 | NV | 0 | – |
-| Shenzhen | 9461491 | BV | 1 | manager (register) |
-| Tianjin | 9398462 | ABS | 2 | owner, manager (register) |
-| Vela | 9406180 | NV | 0 | – |
-| Vulpecula | 9430789 | NV | 0 | – |
-| ZIM Alabama | 9677026 | ABS | 3 | operator (Wikidata), owner, manager (register) |
-| ZIM Albatross | 9960540 | NV | 0 | – |
-| ZIM Alexandrite | 9968085 | NV | 0 | – |
-| ZIM Amber | 9967952 | NV | 0 | – |
-| ZIM America | 9244934 | NV | 0 | – |
-| ZIM Aries | 9963217 | LRS | 2 | operator (Wikidata), manager (register) |
-| ZIM Asia | 9464716 | LRS | 2 | manager (register), builder / yard |
-| ZIM Atlantic | 9440801 | NV | 0 | – |
-| ZIM Australia | 9366445 | LRS | 2 | manager (register), builder / yard |
-| ZIM Baltimore | 9395953 | NV | 0 | – |
-| ZIM Bangkok | 9936525 | NKK | 2 | MMSI, operator (Wikidata) |
-| ZIM Canada | 9945485 | LRS | 4 | manager (register), builder / yard, breadth, deadweight |
-| ZIM China | 9389382 | NV | 1 | builder / yard |
-| ZIM Coral | 9967964 | NV | 0 | – |
-| ZIM Diamond | 9968047 | NV | 0 | – |
-| ZIM Eagle | 9960502 | NV | 0 | – |
-| ZIM Emerald | 9967976 | NV | 0 | – |
-| ZIM Falcon | 9960514 | NV | 0 | – |
-| ZIM Gemini | 9963229 | LRS | 4 | operator (Wikidata), manager (register), length overall, breadth |
-| ZIM Iberia | 9431719 | NV | 0 | – |
-| ZIM Mount Blanc | 9931111 | NV | 0 | – |
-| ZIM Mount Denali | 9931123 | NV | 0 | – |
-| ZIM Mount Elbrus | 9932529 | NV | 0 | – |
-| ZIM Mount Everest | 9931109 | NV | 0 | – |
-| ZIM Mount Fuji | 9932517 | NV | 0 | – |
-| ZIM Mount Kilimanjaro | 9932490 | NV | 0 | – |
-| ZIM Mount Olympus | 9932505 | NV | 0 | – |
-| ZIM Mount Rainier | 9931135 | NV | 0 | – |
-| ZIM Mount Vinson | 9932531 | NV | 0 | – |
-| ZIM New Zealand | 9366471 | LRS | 3 | manager (register), builder / yard, breadth |
-| ZIM Norfolk | 9710220 | RINA | 2 | operator (Wikidata), manager (register) |
-| ZIM Opal | 9967988 | NV | 0 | – |
-| ZIM Pacific | 9440837 | NV | 0 | – |
-| ZIM Pearl | 9967990 | NV | 0 | – |
-| ZIM Ruby | 9968009 | NV | 0 | – |
-| ZIM Sammy Ofer | 9931094 | NV | 0 | – |
-| ZIM Savannah | 9250971 | NKK | 1 | operator (Wikidata) |
-| ZIM Scorpio | 9963231 | LRS | 4 | operator (Wikidata), manager (register), length overall, breadth |
-| ZIM Shekou | 9322322 | LRS | 3 | operator (Wikidata), manager (register), builder / yard |
-| ZIM Sparrow | 9960497 | NV | 1 | operator (Wikidata) |
-| ZIM Spinel | 9968035 | NV | 0 | – |
-| ZIM Thailand | 9936513 | NKK | 2 | MMSI, operator (Wikidata) |
-| ZIM Topaz | 9968023 | NV | 0 | – |
-| ZIM USA | 9945473 | LRS | 2 | manager (register), builder / yard |
-| ZIM Vancouver | 9322334 | LRS | 3 | operator (Wikidata), manager (register), builder / yard |
-| ZIM Vietnam | 9244922 | NV | 0 | – |
-| ZIM Virginia | 9231808 | ABS | 2 | owner, manager (register) |
-| ZIM Wilmington | 9699115 | ABS | 3 | operator (Wikidata), owner, manager (register) |
-| ZIM Xiamen | 9710232 | RINA | 2 | operator (Wikidata), manager (register) |
-| ZIM Yokohama | 9322346 | LRS | 3 | operator (Wikidata), manager (register), builder / yard |
+Each ship below has at least one field that no source we have collected gives. The Wikidata column says whether the ship has an item (QID) that the QuickStatements batch can update; "no item" means a new item would be needed first. The 66 queue ships without an IMO are not in this list (see "Ships without an IMO").
+
+| Ship | IMO | Wikidata | Class | Missing (count) | Missing fields |
+|---|---|---|---|---|---|
+| Antwerp | 9398448 | Q84264842 | no current row | 2 | class society, class status |
+| Aquamarine | 9968097 | Q143002963 | NV | 0 | – |
+| Carmel I | 9395927 | Q84264552 | NV | 1 | operator (Wikidata) |
+| Charleston | 9461506 | Q105768286 | BV | 1 | manager (register) |
+| Condor | 9960552 | Q135905123 | NV | 0 | – |
+| Danube | 9954151 | Q143128037 | NV | 0 | – |
+| Four Star | 9280835 | Q52354063 | not listed | 6 | class society, class status, owner, manager (register), builder / yard, vessel type |
+| Ganges | 9954163 | Q143128038 | NV | 0 | – |
+| Hawk I | 9960564 | Q141256450 | NV | 0 | – |
+| Jade I | 9968059 | Q143002950 | NV | 0 | – |
+| Jamaica (ZLD) | 9403229 | Q85981943 | NV | 1 | operator (Wikidata) |
+| Jasper | 9968061 | Q143002955 | NV | 0 | – |
+| Mississippi | 9954187 | no item | NV | 1 | operator (Wikidata) |
+| Moonstone | 9968073 | Q143002990 | NV | 0 | – |
+| Nestos (ex ZIM Yangtze) | 9954175 | Q138034855 | NV | 1 | operator (Wikidata) |
+| Ningbo | 9398400 | Q84264845 | ABS | 2 | owner, manager (register) |
+| Pelican I | 9960526 | Q141256447 | NV | 0 | – |
+| San Diego | 9398412 | Q84264850 | KR | 0 | – |
+| Sapphire | 9968011 | Q143002959 | NV | 0 | – |
+| Seagull | 9960538 | Q141256448 | NV | 0 | – |
+| Shenzhen | 9461491 | Q83632016 | BV | 1 | manager (register) |
+| Tianjin | 9398462 | Q83632377 | ABS | 2 | owner, manager (register) |
+| Vela | 9406180 | Q84262091 | NV | 0 | – |
+| Vulpecula | 9430789 | Q83641665 | NV | 0 | – |
+| ZIM Alabama | 9677026 | Q83631850 | ABS | 3 | operator (Wikidata), owner, manager (register) |
+| ZIM Albatross | 9960540 | Q135750600 | NV | 0 | – |
+| ZIM Alexandrite | 9968085 | Q143002967 | NV | 0 | – |
+| ZIM Amber | 9967952 | Q143002971 | NV | 0 | – |
+| ZIM America | 9244934 | Q84260493 | NV | 0 | – |
+| ZIM Aries | 9963217 | no item | LRS | 2 | operator (Wikidata), manager (register) |
+| ZIM Asia | 9464716 | Q84257824 | LRS | 2 | manager (register), builder / yard |
+| ZIM Atlantic | 9440801 | Q52379110 | NV | 0 | – |
+| ZIM Australia | 9366445 | Q83637752 | LRS | 2 | manager (register), builder / yard |
+| ZIM Baltimore | 9395953 | Q84264551 | NV | 0 | – |
+| ZIM Bangkok | 9936525 | no item | NKK | 2 | MMSI, operator (Wikidata) |
+| ZIM Canada | 9945485 | Q143003006 | LRS | 4 | manager (register), builder / yard, breadth, deadweight |
+| ZIM China | 9389382 | Q84258118 | NV | 1 | builder / yard |
+| ZIM Coral | 9967964 | Q143002975 | NV | 0 | – |
+| ZIM Diamond | 9968047 | Q143002988 | NV | 0 | – |
+| ZIM Eagle | 9960502 | Q135904975 | NV | 0 | – |
+| ZIM Emerald | 9967976 | Q143002979 | NV | 0 | – |
+| ZIM Falcon | 9960514 | Q143128035 | NV | 0 | – |
+| ZIM Gemini | 9963229 | no item | LRS | 4 | operator (Wikidata), manager (register), length overall, breadth |
+| ZIM Iberia | 9431719 | Q84261751 | NV | 0 | – |
+| ZIM Mount Blanc | 9931111 | Q143002994 | NV | 0 | – |
+| ZIM Mount Denali | 9931123 | Q143002995 | NV | 0 | – |
+| ZIM Mount Elbrus | 9932529 | Q143003002 | NV | 0 | – |
+| ZIM Mount Everest | 9931109 | Q143002992 | NV | 0 | – |
+| ZIM Mount Fuji | 9932517 | Q143003001 | NV | 0 | – |
+| ZIM Mount Kilimanjaro | 9932490 | Q143002998 | NV | 0 | – |
+| ZIM Mount Olympus | 9932505 | Q143002999 | NV | 0 | – |
+| ZIM Mount Rainier | 9931135 | Q143002997 | NV | 0 | – |
+| ZIM Mount Vinson | 9932531 | Q143003004 | NV | 0 | – |
+| ZIM New Zealand | 9366471 | Q105766101 | LRS | 3 | manager (register), builder / yard, breadth |
+| ZIM Norfolk | 9710220 | Q84264112 | RINA | 2 | operator (Wikidata), manager (register) |
+| ZIM Opal | 9967988 | Q143002983 | NV | 0 | – |
+| ZIM Pacific | 9440837 | Q84262001 | NV | 0 | – |
+| ZIM Pearl | 9967990 | Q143002982 | NV | 0 | – |
+| ZIM Ruby | 9968009 | Q143002984 | NV | 0 | – |
+| ZIM Sammy Ofer | 9931094 | Q143002991 | NV | 0 | – |
+| ZIM Savannah | 9250971 | Q117023857 | NKK | 1 | operator (Wikidata) |
+| ZIM Scorpio | 9963231 | no item | LRS | 4 | operator (Wikidata), manager (register), length overall, breadth |
+| ZIM Shekou | 9322322 | Q83488955 | LRS | 3 | operator (Wikidata), manager (register), builder / yard |
+| ZIM Sparrow | 9960497 | no item | NV | 1 | operator (Wikidata) |
+| ZIM Spinel | 9968035 | Q143002987 | NV | 0 | – |
+| ZIM Thailand | 9936513 | Q141256307 | NKK | 2 | MMSI, operator (Wikidata) |
+| ZIM Topaz | 9968023 | Q143002985 | NV | 0 | – |
+| ZIM USA | 9945473 | Q143003005 | LRS | 2 | manager (register), builder / yard |
+| ZIM Vancouver | 9322334 | no item | LRS | 3 | operator (Wikidata), manager (register), builder / yard |
+| ZIM Vietnam | 9244922 | Q83488333 | NV | 0 | – |
+| ZIM Virginia | 9231808 | Q52350963 | ABS | 2 | owner, manager (register) |
+| ZIM Wilmington | 9699115 | no item | ABS | 3 | operator (Wikidata), owner, manager (register) |
+| ZIM Xiamen | 9710232 | Q84264116 | RINA | 2 | operator (Wikidata), manager (register) |
+| ZIM Yokohama | 9322346 | Q105764479 | LRS | 3 | operator (Wikidata), manager (register), builder / yard |
 
 ### Ships without an IMO
 
