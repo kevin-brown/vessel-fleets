@@ -42,7 +42,7 @@ Q5631788|P879|"K 636"|S854|"https://uboat.net/allies/warships/ship/271.html"|S81
 Q5631224|P879|"K 362"|S854|"https://uboat.net/allies/warships/ship/5885.html"|S813|+2026-12-29T00:00:00Z/11
 Q5632881|P879|"K 570"|S854|"https://uboat.net/allies/warships/ship/5478.html"|S813|+2026-12-29T00:00:00Z/11
 Q5632881|P879|"DE 525"|S854|"https://uboat.net/allies/warships/ship/5478.html"|S813|+2026-12-29T00:00:00Z/11
-Q5633197|P879|"K 93"|S854|"https://uboat.net/allies/warships/ship/4785.html"|S813|+2026-12-29T00:00:00Z/11
+Q5633197|P879|"K 130"|S854|"https://uboat.net/allies/warships/ship/5573.html"|S813|+2026-12-30T00:00:00Z/11
 Q2627556|P879|"80"|S854|"https://uboat.net/allies/warships/ship/4028.html"|S813|+2026-12-29T00:00:00Z/11
 Q2608867|P879|"60"|S854|"https://uboat.net/allies/warships/ship/4029.html"|S813|+2026-12-29T00:00:00Z/11
 Q5634618|P879|"D 83"|S854|"https://uboat.net/allies/warships/ship/3288.html"|S813|+2026-12-29T00:00:00Z/11
@@ -232,3 +232,10 @@ Q5632749|P793|Q14475832|P585|+1945-05-12T00:00:00Z/11|S854|"https://uboat.net/al
 -STATEMENT|Q5632749$B2A553E7-2B76-4A1A-A812-BB6CD7686475
 Q5632749|P31|Q170013|S854|"https://uboat.net/allies/warships/ship/77.html"|S813|+2026-12-30T00:00:00Z/11
 Q5632749|P289|Q3211329|S854|"https://uboat.net/allies/warships/ship/77.html"|S813|+2026-12-30T00:00:00Z/11
+-STATEMENT|Q5633197$607C967A-0AFC-41E4-BA70-A19DF3C29B4B
+Q5633197|P729|+1942-05-09T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/5573.html"|S813|+2026-12-30T00:00:00Z/11
+-STATEMENT|Q5633197$A5CC9A46-A47E-4F5F-B55C-2A26A3D783F6
+Q5633197|P793|Q14475832|P585|+1942-05-09T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/5573.html"|S813|+2026-12-30T00:00:00Z/11
+Q5633197|P793|Q596643|S854|"https://uboat.net/allies/warships/ship/5573.html"|S813|+2026-12-30T00:00:00Z/11
+Q5633197|P793|Q14592615|P585|+1941-03-26T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/5573.html"|S813|+2026-12-30T00:00:00Z/11
+Q5633197|P31|Q170013|S854|"https://uboat.net/allies/warships/ship/5573.html"|S813|+2026-12-30T00:00:00Z/11
