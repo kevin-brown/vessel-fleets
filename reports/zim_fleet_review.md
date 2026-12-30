@@ -281,6 +281,17 @@ The uploaded ETA file has 348 calls for 97 vessels. Every port is European (Vale
 - **23 of the 55 ships on our list appear in the file.** The other 32 do not, including the Mount ships, ZIM Falcon, ZIM Albatross, Vela and Vulpecula. The file covers only European ports, so their absence does not show they are out of use. They may be on transpacific or Asia services.
 - **Still needed:** the same export for the other trades, and the address the feed came from, so it can be cited.
 
+## ZIM schedules: US and UK ports
+
+Thirteen schedule dumps cover 11 US ports and 2 UK ports for the next 12 weeks. A vessel with no partner voyage is counted as ZIM-operated or chartered. Four names also have partner calls elsewhere (MSC Brunella, MSC Dorine V, MSC Floriana VI, Seaboard Ranger), so they are treated as partner ships. The dumps have no IMO numbers.
+
+- **ZIM-named ships not on our list:** ZIM Aries, ZIM Gemini and ZIM Scorpio are on the Pacific service out of Charleston and Savannah. ABS gives their IMO numbers: 9963217, 9963229 and 9963231. ZIM Thailand is on the Boston and Charleston services and has no IMO yet.
+- **Other ships in ZIM's network, not on our list:** Carmel I (IMO 9395927), Jamaica (9403229) and Mississippi (9954187), with IMO numbers from the ETA file. Agate, Box Endurance, Chiba C, Colorado, Contship Cup, Kobe C, Loncomilla, Marti Cloud, Melina, Navios Amarillo, Nestos, Oceana, Rotterdam, Seamaster, SL Falcon, Sparrow, Spyros V, St. John and Tzini have no IMO yet. Nestos may be the former ZIM Yangtze (9954175), which is still unverified.
+- **On our list but not in any source:** ZIM Diamond, ZIM Falcon, Vela, Condor and Hawk I. They may be out of service or on routes these files don't cover.
+- **Total:** 41 ZIM-named ships appear across the schedules and the ETA file. Seven of them are not on our list: ZIM Aries, Gemini, Scorpio, Thailand, Bangkok, Norfolk and Xiamen.
+
+This is operator evidence for the three ABS ships, which had none before. The schedules name ZIM as the service operator, not the owner. Before anything is written, the schedule page address needs to be confirmed for the reference.
+
 ## Closing the gap: target and plan
 
 **Target:** the ZIM 20-F for 2025 (filed 2026) reports **128 ships** at 31 December 2025, and still 128 at 1 March 2026: **115 container ships and 13 car carriers**. It owns 16 container ships and charters 112 (99 container, 13 car carriers).
