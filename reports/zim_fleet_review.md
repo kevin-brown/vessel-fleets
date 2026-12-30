@@ -794,6 +794,40 @@ Notes:
 - DNV has a record for 7 of the 12 (ISM, ISPS, MLC services only). None is a DNV class record.
 - No QuickStatements lines are drafted for these 12. Lines need an operator source first, and the three "probably ZIM" ships are the only ones that could be drafted.
 
+## IMO GISIS: ZIM search and four ship records (30 Dec 2026)
+
+Source: IMO GISIS public ship particulars, updated 30 Dec 2026, from the user's upload. The advanced search "ship name starts with ZIM" gave 76 results. Its rows have no IMO numbers, so matching was by name, gross tonnage and build year. Four detail pages (IMO 9280835, 9963217, 9963229, 9963231) and the company search for ZIM Integrated Shipping Services (company number 0177302) were also uploaded.
+
+### The four detail pages
+
+| Ship | IMO | Flag (GISIS) | Call sign | MMSI | Built | GT | Registered owner (GISIS) | Status and notes |
+|---|---|---|---|---|---|---|---|---|
+| Four Star (ex Zim Barcelona) | 9280835 | Palau (2019); Israel (2004); Malta (2004) | T8A3158 | none | 2004-04 | 53,453 | Greatwave Investment Holdings (BVI), from 2019-04-05 | **Broken up, effective 2019-04-20.** Not an active ZIM ship. |
+| ZIM Aries | 9963217 | Liberia (2024-01) | 5LLF5 | 636022953 | 2024-01 | 74,763 | Solt Holding Liberia 28 SA; c/o ZIM Integrated Shipping Services, Haifa | In service from 2024-01-24. No Wikidata item. |
+| ZIM Gemini | 9963229 | Liberia (2024-03) | 5LLF7 | 636022955 | 2024-03 | 74,763 | Solt Holding Liberia 29 SA; c/o Eastern Pacific Shipping, Singapore | In service from 2024-03-21. No Wikidata item. |
+| ZIM Scorpio | 9963231 | Liberia (2024-05) | 5LLF8 | 636022956 | 2024-05 | 74,763 | Solt Holding Liberia 30 SA; c/o ZIM Integrated Shipping Services, Haifa | In service from 2024-05-02. No Wikidata item. |
+
+- **Four Star should come off ZIM's list.** Wikidata item Q52354063 still lists ZIM as operator and owner, and zim.csv still lists the ship because it has no end date. A demolition date of 2019-04-20 (GISIS) and an end date for the operator statement are needed on the item.
+- **Aries, Gemini and Scorpio** each have a single-ship registered owner. Under the rules those owners are not added. Their operator statements need a source before any line is drafted.
+- **ZIM Wilmington** (9699115) is 94,784 GT, built 2014, Singapore flag, owner Selene RO Ltd, from the name match in the search results. No IMO detail page was uploaded.
+
+### Name matches that are not the same ship
+- **ZIM Yokohama** (1972, 26,270 GT, Malta) is not IMO 9322346, which is about 39,906 GT.
+- **ZIM Qingdao** (1972, 26,270 GT, Malta) is not IMO 9318163.
+- **ZIM Asia, Atlantic, Iberia and Pacific** each have a 1996 or 1997 entry (41,507 GT) as well as the 2009 or 2010 ship of the same name. The 1996 and 1997 ships are separate and are not on our list.
+
+### GISIS ZIM names not on our lists
+1. **Older ZIM-owned ships, built 1996–1997, 41,507 GT, Liberia:** ZIM Asia, ZIM Atlantic, ZIM Pacific, ZIM Iberia and ZIM Jamaica. Each is owned by a ZIM "Maritime Ltd" company. No IMO numbers are in the search results, so their status (sold, scrapped or still trading) is unknown.
+2. **Future ships, 105,674 GT, Marshall Islands, built 2027 or 2028:** ZIM Apex, Breakthrough, Crest, Edge, Excellence, Frontier, Genesis, Horizon, Inspiration and Momentum. Each has a single-ship "Owning Co Ltd" as owner. These are future ships, so they're not in the CSV. A ZIM operator source is needed.
+3. **Built 2015, owner unknown:** ZIM Amsterdam (108,000 GT), ZIM Brittania (108,000 GT) and ZIM Hamburg (107,940 GT). Flag is unknown.
+4. **Historic ZIM company ships, mostly pre-1980:** ZIM California, New York, Elat, Venezia, Colombo, Port Said, and the older Qingdao and Yokohama names. The company search lists about 15 ZIM-company ships of this age. None is current.
+5. **Not container ships (excluded):** Zimbru 4, Zimbrul, Zimbrul 2, Zimbrul 3, Zimcar and Zimic.
+
+### Matches confirmed by GISIS
+The name, gross tonnage and build year match our list for: ZIM Albatross, Alexandrite, Amber, America, Asia (2010), Atlantic (2009), Australia, Baltimore, Canada, China, Coral, Diamond, Eagle, Emerald, Falcon, Iberia (2009), the nine ZIM Mount ships, New Zealand, Norfolk (94,416 GT), Opal, Pacific (2009), Pearl, Ruby, Sammy Ofer, Spinel, Topaz, USA, Vietnam, Virginia (53,453 GT) and Xiamen (94,416 GT).
+
+Bangkok (118,523 GT, 2023) and Thailand (118,523 GT, 2022) have owners that are Thai companies (Thitti Bhum and Santi Bhum). Those are the GISIS values that our list lacks.
+
 ## Register lookups: what each register returned
 
 Every ship with an IMO in our data was looked up in each register that could be queried without a login or a CAPTCHA. The IMOs are the 74 in the [IACS list](https://iacs.org.uk/membership/vessels-in-class) section above. The 66 queue ships have no IMO, so no register could be searched for them.
