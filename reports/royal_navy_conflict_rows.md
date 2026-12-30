@@ -56,6 +56,7 @@ Checked against the upload snapshot and, for Cadiz and Venetia, the Wikidata ite
 | Q10335143 Fort York | P137 Royal Canadian Navy (Q25387), start 1941 | Removal | Decided by user: the RCN references are incorrect; removal in `royal_navy_fort_york_corrections.txt` |
 | Q10335143 Fort York | P137 Royal Navy (Q172771) start 1950 | Replaced | Start 27 Feb 1942 (uboat.net 3202) in `royal_navy_conflict_date_replacements.txt` |
 | Q10335143 Fort York | P729 1950 and 1941 | Replaced | Service entry 27 Feb 1942 (uboat.net 3202) in `royal_navy_conflict_date_replacements.txt` |
+| Q10335143 Fort York | Name Cacheu and type corvette (from 1 Jun 1963) | Written | Archived hidrografico.pt page: reclassified as corvette and renamed Cacheu on 1 Jun 1963 (Revista da Armada n.º 463). The same page's biography says 1964, so the dates conflict within the source; `royal_navy_fort_york_cacheu.txt` |
 | Q10335143 Fort York | Label HMCS Fort York; aliases HMS Mingan and HMCS Mingan | Unsourced | Label becomes Fort York and both Mingan aliases are removed (`royal_navy_fort_york_corrections.txt`) |
 | Q10335143 Fort York | P730 1971 | Unsourced | uboat.net 3202 gives no end date |
 | Q10335143 Fort York | P879 A 527 | Sourced | Archived hidrografico.pt page (`royal_navy_fort_york_portugal_source.txt`) |
