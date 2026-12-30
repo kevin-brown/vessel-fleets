@@ -26,7 +26,7 @@ Each pull prints the ships it added, removed (with the reason) and renamed, and 
 
 `uv run fleets list` lists the fleets.
 
-A ship is listed when its current `operator (P137)` is one of the fleet's Wikidata items. `owner (P127)` is ignored, so a ship its owner has chartered to someone else is not listed under the owner. Ships are left out once the operator statement has ended (`P582`) or is deprecated, or the ship has a retirement (`P730`) or demolition (`P576`) date. Future ships are left out too: those classed as a watercraft project or proposed entity with no completion, commissioning or service entry yet, and those with a build, service entry or operator start date still to come.
+A ship is listed when its current `operator (P137)` is one of the fleet's Wikidata items. `owner (P127)` is ignored, so a ship its owner has chartered to someone else is not listed under the owner. Ships are left out once the operator statement has ended (`P582`) or is deprecated, or the ship has a retirement (`P730`) or demolition (`P576`) date, or a ship breaking event (`P793`) with no later event. Future ships are left out too: those classed as a watercraft project or proposed entity with no completion, commissioning or service entry yet, and those with a build, service entry or operator start date still to come.
 
 **How it works:** one query to the Wikidata Query Service finds the candidates, and the Wikidata API supplies the details. Items are cached in `.cache/wikidata.sqlite` and only downloaded again after an edit, so the first pull of a large navy takes minutes and later ones are much quicker. Deleting the cache is safe. If Wikidata cannot be read, the CSV is left as it was.
 

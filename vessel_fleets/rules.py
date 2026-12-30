@@ -19,6 +19,7 @@ DECOMMISSIONING = "Q7497952"
 COMMISSIONING = "Q14475832"
 RECOMMISSIONING = "Q52681713"
 SHIP_COMPLETED = "Q27581330"
+SHIP_BREAKING = "Q336332"
 
 # Values of "criterion used" (P1013) on a length (P2043).
 LENGTH_OVERALL = "Q2358152"
@@ -173,6 +174,27 @@ def is_decommissioned(entity):
     )
 
 
+def is_broken_up(entity):
+    """Whether the ship was broken up, with no other event after that.
+
+    Dates are compared as far as both are known, so an event in 1954 does not
+    follow a breaking dated only 1954.
+    """
+    broken, others = [], []
+    for statement in claims(entity, "P793"):
+        if statement.get("rank") == "deprecated":
+            continue
+        date = max(times(statement, "P585"), default="").replace("-00", "")
+        if date <= today():  # a planned event has not happened yet
+            (broken if item_id(statement) == SHIP_BREAKING else others).append(date)
+    if not broken:
+        return False
+    last = max(broken)
+    return not last or not any(
+        date[: len(last)] > last[: len(date)] for date in others
+    )
+
+
 def is_future(entity):
     """Whether the ship is only planned, or still being built."""
     def past(dates):
@@ -314,6 +336,8 @@ def reasons_to_skip(entity, fleet, class_members, former=False):
             reasons.append("has a retirement date")
         if has_value(entity, "P576"):
             reasons.append("has a demolition date")
+        if is_broken_up(entity):
+            reasons.append("was broken up")
         if entity.get("id") in fleet.exclude_ships:
             reasons.append("is left out by name in fleets.toml")
         if fleet.exclude_decommissioned and is_decommissioned(entity):
