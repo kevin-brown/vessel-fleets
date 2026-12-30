@@ -763,6 +763,37 @@ What this means for the batch:
 - **Build year:** the KR record gives a sourced build date (16 Dec 2009) that Wikidata doesn't have. A new P793 / P585 line could be drafted from it.
 - **Class status:** the IACS row for KR says "Reassigned", but the KR record still shows KRS1 and KRM1. Neither source settles it alone.
 
+## Twelve tracker ships: register checks (30 Dec 2026)
+
+A MarineVesselTraffic page listed 44 ZIM container ships. Twelve of its IMOs are not in our 74-ship register data or in `zim.csv`. The IMOs are in the roster file `/tmp/claude-0/s/529788656044/scratchpad/new12_imos.txt`. Each was checked in the US Coast Guard PSIX, VesselFinder (AIS name, flag), EU MRV (2024 and 2025), DNV, and Wikidata. The tracker's names are not register names for most of them, so the tracker list is only a lead.
+
+The fleet-review rule is that a ship joins the list only when a source says ZIM operates it. None of the 12 has a ZIM operator statement on Wikidata yet.
+
+| Tracker name | IMO | PSIX (newest cert) | VesselFinder: name, flag, GT, built | EU MRV 2024 / 2025 | Wikidata item, operator | Verdict |
+|---|---|---|---|---|---|---|
+| ZIM Rotterdam | 9398450 | ROTTERDAM, Liberia (2026) | ROTTERDAM, Liberia, 113,980, 2010, call sign A8SI8 | ROTTERDAM, ZF ROTTERDAM LP, Monrovia / same | Q83592471 "Zim Rotterdam", none | Probably ZIM. Per-ship ZF LP owner, same pattern as ZIM Antwerp LP; GT and call sign series match the ZIM Antwerp KR record. Needs an operator source. |
+| ZIM Shanghai | 9305570 | SHANGHAI, Malta (2026) | SHANGHAI, Malta, 109,149, 2006 | **ZIM SHANGHAI**, RENA Maritime, Valletta / SHANGHAI, same | Q1024166, COSCO Shipping Lines | Probably ZIM in 2024 (MRV uses the ZIM name). Wikidata says COSCO. Needs a current operator source. |
+| ZIM Yantian | 9305582 | YANTIAN I, Malta (2022) | YANTIAN I, Malta, 109,149, 2006 | **ZIM YANTIAN**, Marina Maritime, Valletta / no 2025 row | Q52375137, COSCO Shipping Lines | Probably ZIM in 2024. Wikidata says COSCO. Needs a current operator source. |
+| ZIM Monaco | 9389708 | ZIM MONACO, Malta (2021) | MONACO, Malta, 40,030, 2009 | MONACO, Danaos Shipping, Valletta / same | No Wikidata item | Conflict. ZIM name only in a 2021 PSIX record; MRV names Danaos. Not added. |
+| ZIM Tampa | 9196840 | ZIM TAMPA, Liberia (2021) | TAMPA I, Liberia, 74,661, 2000 | TAMPA I, Achilleas Maritime, Monrovia / same | Q83488297, COSCO Shipping Lines | Conflict. ZIM name only in a 2021 PSIX record; MRV names Achilleas. Not added. |
+| ZIM Qingdao | 9318163 | ZIM QINGDAO, Israel (2022) | QINGDAO STAR, Marshall Islands, 39,854, 2006 | QINGDAO STAR, Chartworld Shipping, Majuro / no 2025 row | Q105764351 "Zim Qingdao", none | Conflict. PSIX and VesselFinder give different flags and names. Not added. |
+| ZIM Europe | 9189354 | ZIM EUROPE, Liberia (2023) | MSC MATERA VI, Liberia, 66,526, 2000 | none | Q52347133 "MSC Matera VI", MSC | Conflict. AIS and Wikidata say MSC. The ZIM name is from a 2023 PSIX record. Not added. |
+| ZIM Haifa | 9218650 | TORRANCE, Liberia (2025) | TORRANCE, Liberia, 65,792, 2001 | none | Q83489284, none | No ZIM name in any register. Not added. |
+| ZIM Hong Kong | 9290567 | SANTA LORETTA, Germany (2026) | SANTA LORETTA, Germany, 107,849, 2005 | none | Q6717715, CPO Containerschiffreederei | Not ZIM. |
+| ZIM Newark | 9290555 | SANTA LINEA, Germany (2026) | SANTA LINEA, Germany, 107,849, 2005 | none | Q6717719 labelled "ZIM Newark", CPO | Not ZIM. The Wikidata label "ZIM Newark" is on a CPO-operated item and needs checking. |
+| ZIM Kingston | 9389693 | KINGSTON, Malta (2024) | KINGSTON, Malta, 40,030, 2008 | KINGSTON, Danaos, Valletta / same | Q85978601, Ocean Network Express | Not ZIM. |
+| ZIM Pusan | 9200706 | ESL MUNDRA, Liberia (2025) | ESL MUNDRA, Liberia, 66,278, 2000 | ESL MUNDRA, Conti Croce, Germany / no 2025 row | Q52349107, Hapag-Lloyd | Not ZIM. |
+
+Summary:
+- **Probably ZIM, needs an operator source:** ZIM Rotterdam (9398450), ZIM Shanghai (9305570) and ZIM Yantian (9305582).
+- **Name conflicts or an old PSIX name only:** ZIM Europe (9189354), ZIM Qingdao (9318163), ZIM Tampa (9196840) and ZIM Monaco (9389708).
+- **Not ZIM by any source:** ZIM Haifa (9218650), ZIM Hong Kong (9290567), ZIM Newark (9290555), ZIM Kingston (9389693) and ZIM Pusan (9200706).
+
+Notes:
+- PSIX records are not cleared when a ship changes name, so the ZIM names from 2021 to 2023 may be out of date.
+- DNV has a record for 7 of the 12 (ISM, ISPS, MLC services only). None is a DNV class record.
+- No QuickStatements lines are drafted for these 12. Lines need an operator source first, and the three "probably ZIM" ships are the only ones that could be drafted.
+
 ## Register lookups: what each register returned
 
 Every ship with an IMO in our data was looked up in each register that could be queried without a login or a CAPTCHA. The IMOs are the 74 in the [IACS list](https://iacs.org.uk/membership/vessels-in-class) section above. The 66 queue ships have no IMO, so no register could be searched for them.
