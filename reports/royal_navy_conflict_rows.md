@@ -172,7 +172,7 @@ Checked against the upload snapshot and, for Cadiz and Venetia, the Wikidata ite
 | Q5631788 Carnarvon Bay | Former name Loch Maddy | Not added | naval-history.net says it was originally to have been named Loch Maddy, not a name it carried. Not added |
 | Q2627556 Mauritius | P729 4 Jan 1940 | Replaced | 1 Jan 1941 (uboat.net 4028) in `royal_navy_conflict_all_quickstatements.txt` |
 | Q2627556 Mauritius | P793 commissioning 4 Jan 1940 changed to 1 Jan 1941 | Replaced | uboat.net 4028 gives commissioned 1 Jan 1941. Removal and new line in `royal_navy_conflict_all_quickstatements.txt` |
-| Q2627556 Mauritius | P793 keel laying 31 Mar 1938, launch 19 Jul 1939 | Sourced, conflict on keel | uboat.net 4028 gives keel 31 Mar 1938 and launch 19 Jul 1939. naval-history.net gives keel 13 Mar 1938 and launch 19 Jul 1939. Launch is confirmed by both; keel is a conflict. Decision needed |
+| Q2627556 Mauritius | P793 keel laying 31 Mar 1938, launch 19 Jul 1939 | Sourced | User decided to use uboat.net for the keel conflict. uboat.net 4028 gives keel 31 Mar 1938 and launch 19 Jul 1939, both in the QS file. naval-history.net's 13 Mar 1938 keel is not used |
 | Q2627556 Mauritius | P137 Royal Navy end 27 Mar 1965 | Sourced | uboat.net 4028 and naval-history.net both give arrival at Inverkeithing for breaking up on 27 Mar 1965. Reference-only lines in `royal_navy_conflict_all_quickstatements.txt` |
 | Q2627556 Mauritius | P495 United Kingdom (Q145), P2561 HMS Mauritius | Sourced | uboat.net 4028 (Wallsend, U.K.; HMS Mauritius). Reference-only lines in `royal_navy_conflict_all_quickstatements.txt` |
 | Q2627556 Mauritius | P289 Crown Colony class light cruiser (Q1141749) | Sourced | naval-history.net (Mauritius) says "Fiji or Colony-Class cruiser". Reference-only line in `royal_navy_conflict_all_quickstatements.txt` |
@@ -180,7 +180,7 @@ Checked against the upload snapshot and, for Cadiz and Venetia, the Wikidata ite
 | Q2627556 Mauritius | P176 Swan Hunter (Q2061530) | Sourced | User confirmed the label. uboat.net 4028 gives Swan Hunter and Wigham Richardson Ltd (Wallsend-on-Tyne). Reference-only line in `royal_navy_conflict_all_quickstatements.txt` |
 | Q2627556 Mauritius | P607 World War II (Q362) | Unsourced | uboat.net 4028 is on the Allies in WWII site, but the page does not state the conflict directly. Decision needed |
 | Q2627556 Mauritius | P176 Swan Hunter (Q2061530) | Sourced | naval-history.net says ordered from Swan Hunter. Second reference added in `royal_navy_conflict_all_quickstatements.txt` |
-| Q2627556 Mauritius | P793 completion 14 Dec 1940 (naval-history.net) | Conflict | naval-history.net gives completion 14 Dec 1940. uboat.net 4028 gives commissioning 1 Jan 1941, which is what the item carries. Not a line yet. Decision needed |
+| Q2627556 Mauritius | P793 completion 14 Dec 1940 (naval-history.net) | Resolved | User decided to use uboat.net for this conflict. uboat.net 4028 gives commissioning 1 Jan 1941, already in the QS file. No completion line is added |
 | Q2608867 Nigeria | P289 Crown Colony-class light cruiser (Q1141749) | Unsourced | uboat.net 4029 supports it; candidate in `royal_navy_conflict_all_quickstatements.txt` |
 | Q2608867 Nigeria | P729 23 Sep 1940 | Unsourced | Matches uboat.net 4029; candidate in `royal_navy_conflict_all_quickstatements.txt` |
 | Q1748965 Upholder | P289 U-class submarine (Q2663305) | Unsourced | uboat.net 3535 supports it; candidate in `royal_navy_conflict_all_quickstatements.txt` |
