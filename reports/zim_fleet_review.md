@@ -730,7 +730,16 @@ The VesselFinder detail page (https://www.vesselfinder.com/vessels/details/93158
 - **Last AIS position:** 26 Dec 2026, 05:16 UTC, under way in South East Asia.
 - **Not in the EU MRV reports for 2024 or 2025.**
 
-Candidate for the batch once the user confirms: a new ZIM-operated item for IMO 9315874 (flag Liberia, call sign A8JM3, GT 28,927, DWT 39,418, length 221.00 m). The item doesn't exist on Wikidata under this IMO. Wikidata and our CSV have no entry for it, so creating an item is a separate decision.
+Wikidata already has an item for this IMO: **Q105333908 (GSL Valerie)**. It has the Liberian flag with no reference, the generic class "ship", and no operator. It is not in `zim.csv`. So no new item is needed. Ten sourced lines now update Q105333908 in `reports/next_quickstatements.txt`:
+
+- Instance of container ship (Q17210), from VesselFinder.
+- Operator ZIM (Q203386), from the GSL page, which names ZIM as charterer. Under the rules a chartered-in ship joins its operator's list. This is a current change that the user should read in the preview: operator goes from none to ZIM.
+- Official name "GSL Valerie", from the GSL page.
+- Call sign A8JM3, MMSI 636018693, gross tonnage 28,927, deadweight 39,418 and length overall 221.00 m, all from VesselFinder.
+- Build year 2005 (year precision, from VesselFinder).
+- A reference added to the existing Liberian flag statement, from VesselFinder.
+
+Lint: 42 commands, 0 errors. Preview: 0 failing lines. Not added: a builder, because the GSL page says only "Hyundai" and does not name the yard, and the owner, because a leasing company is not added as an owner.
 
 ## Korean Register screenshot: ANTWERP (IMO 9398448)
 
