@@ -275,8 +275,9 @@ Q2608867|P495|Q145|S854|"https://uboat.net/allies/warships/ship/4029.html"|S813|
 Q2608867|P793|Q14475832|S854|"https://uboat.net/allies/warships/ship/4029.html"|S813|+2026-12-30T00:00:00Z/11
 Q2608867|P793|Q596643|S854|"https://uboat.net/allies/warships/ship/4029.html"|S813|+2026-12-30T00:00:00Z/11
 Q2608867|P793|Q14592615|S854|"https://uboat.net/allies/warships/ship/4029.html"|S813|+2026-12-30T00:00:00Z/11
-Q2608867|P793|Q7497952|S854|"https://uboat.net/allies/warships/ship/4029.html"|S813|+2026-12-30T00:00:00Z/11
 Q2608867|P137|Q356359|P580|+1957-08-29T00:00:00Z/11|P582|+1985-08-20T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/4029.html"|S813|+2026-12-30T00:00:00Z/11|!S854|"https://www.naval-history.net/xGM-Chrono-06CL-HMS_Nigeria.htm"|S813|+2026-12-30T00:00:00Z/11
 Q2608867|P793|Q14592615|S854|"https://www.naval-history.net/xGM-Chrono-06CL-HMS_Nigeria.htm"|S813|+2026-12-30T00:00:00Z/11
 Q2608867|P793|Q596643|S854|"https://www.naval-history.net/xGM-Chrono-06CL-HMS_Nigeria.htm"|S813|+2026-12-30T00:00:00Z/11
 Q2608867|P2561|mul:"INS Mysore"|P137|Q356359|S854|"https://uboat.net/allies/warships/ship/4029.html"|S813|+2026-12-30T00:00:00Z/11|!S854|"https://www.naval-history.net/xGM-Chrono-06CL-HMS_Nigeria.htm"|S813|+2026-12-30T00:00:00Z/11
+-STATEMENT|Q2608867$AED6B3B5-0B69-4F2B-8B66-CC6F1A9D2977
+Q2608867|P793|Q7497952|P585|+1985-08-20T00:00:00Z/11|P137|Q356359|S854|"https://uboat.net/allies/warships/ship/4029.html"|S813|+2026-12-30T00:00:00Z/11
