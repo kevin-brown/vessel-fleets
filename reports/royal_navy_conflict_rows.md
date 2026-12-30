@@ -168,7 +168,7 @@ Checked against the upload snapshot and, for Cadiz and Venetia, the Wikidata ite
 | Q5631788 Carnarvon Bay | P289 Bay class (Q3496296) | Sourced, label to check | uboat.net 271 gives Bay class; the label has not been checked |
 | Q5631788 Carnarvon Bay | P793 decommissioning 1 May 1946 and P137 Royal Navy end May 1946 | Conflict | uboat.net 271 gives no 1946 end and scrapping on 28 Aug 1959. naval-history.net says it went to reserve and was sold to an Italian shipbreaker, arriving at Spezia on 28 Aug 1959, with no 1946 date. Decision needed |
 | Q5631788 Carnarvon Bay | P793 completed 20 Sep 1945 (Q27581330) | Sourced | naval-history.net (Carnarvon Bay): completed 20 Sep 1945. Reference-only line in `royal_navy_conflict_all_quickstatements.txt` |
-| Q5631788 Carnarvon Bay | P879 K 630 on naval-history.net | Conflict | naval-history.net gives HMS Carnarvon Bay (K 630); uboat.net 271 gives K 636, which is the decision. Kept K 636. Decision needed to confirm |
+| Q5631788 Carnarvon Bay | P879 K 630 on naval-history.net | Resolved | User says the naval-history.net K 630 is wrong. Pennant stays K 636 (uboat.net 271). naval-history.net is not cited for the pennant |
 | Q5631788 Carnarvon Bay | Former name Loch Maddy | Not added | naval-history.net says it was originally to have been named Loch Maddy, not a name it carried. Not added |
 | Q2627556 Mauritius | P729 4 Jan 1940 | Replaced | 1 Jan 1941 (uboat.net 4028) in `royal_navy_conflict_all_quickstatements.txt` |
 | Q2608867 Nigeria | P289 Crown Colony-class light cruiser (Q1141749) | Unsourced | uboat.net 4029 supports it; candidate in `royal_navy_conflict_all_quickstatements.txt` |
