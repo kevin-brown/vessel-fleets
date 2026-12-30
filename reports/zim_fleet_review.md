@@ -705,6 +705,21 @@ ABS's owner tab gives the registered owning company for each classed ship. The f
 
 Still open from ABS: ZIM Aries 9963217, ZIM Gemini 9963229 and ZIM Scorpio 9963231 need their owner tabs. Owner data from ABS is recorded here only. Under the fleet-review rules, owners are ignored for the operator list, and single-ship companies are not added as owners.
 
+## Global Ship Lease: ZIM-chartered ships (company fleet page, 30 Sep 2026)
+
+Global Ship Lease's "Ships & Contract Cover" page is dated as of 30 September 2026, so it is newer than the Q1 2026 results PDF (31 March 2026). The live page refuses automated access ("Access Denied"), so these figures come from the copy the user uploaded. The page gives no IMO numbers.
+
+| Ship (GSL name) | TEU | Built / yard | Flag (GSL) | Charterer | Earliest / latest charter expiry | Matches on our list |
+|---|---|---|---|---|---|---|
+| ZIM Norfolk | 9,115 | 2015 / Hanjin | Liberia | ZIM | 2Q32 / 4Q32 | RINA 9710220 ZIM NORFOLK, by name |
+| ZIM Xiamen | 9,115 | 2015 / Hanjin | Liberia | ZIM | 3Q32 / 4Q32 | RINA 9710232 ZIM XIAMEN, by name |
+| GSL Valerie | 2,824 | 2005 / Hyundai | Liberia | ZIM | 2Q27 / 3Q27 (from Q1 PDF) | Not on our list; no IMO found |
+
+- The page notes that ZIM Norfolk and ZIM Xiamen were forward extended for 60 to 63 months, with the extensions expected to start between 2Q and 3Q 2027.
+- Under the fleet-review rules a chartered-in ship joins its operator's list. GSL Valerie is therefore a candidate to add to ZIM's list. Its IMO is needed first (the page doesn't give one).
+- The page says GSL sold Manet, Kumasi, Julie and Ian H in 2Q 2026, and that Manet was delivered to its buyer on 4 November 2026. None of the four is chartered to ZIM.
+- The Norfolk and Xiamen IMOs are matched by name only; GSL gives no IMO on the page.
+
 ## Register lookups: what each register returned
 
 Every ship with an IMO in our data was looked up in each register that could be queried without a login or a CAPTCHA. The IMOs are the 74 in the [IACS list](https://iacs.org.uk/membership/vessels-in-class) section above. The 66 queue ships have no IMO, so no register could be searched for them.
