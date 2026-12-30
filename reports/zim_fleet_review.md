@@ -145,14 +145,33 @@ Four Star is not listed.
 | Ship | IMO | ABS class number | Status here |
 |---|---|---|---|
 | ZIM Virginia | 9231808 | 02112186 | Confirmed as ABS-classed |
-| ZIM Wilmington | 9699115 | 14271227 | New lead for the gap: not yet in the data file |
-| ZIM Scorpio | 9963231 | 24293567 | Kenon candidate; not yet in the data file |
-| ZIM Gemini | 9963229 | 24293296 | Kenon candidate; not yet in the data file |
-| ZIM Aries | 9963217 | 24292552 | Kenon candidate; not yet in the data file |
+| ZIM Wilmington | 9699115 | 14271227 | Classed. Detail page read; no charter source yet |
+| ZIM Scorpio | 9963231 | 24293567 | Not Classed. Detail page read; Kenon candidate |
+| ZIM Gemini | 9963229 | 24293296 | Not Classed. Detail page read; Kenon candidate |
+| ZIM Aries | 9963217 | 24292552 | Not Classed. Detail page read; Kenon candidate |
 
-ABS's detail pages list the registered owning company and operating company. Those fields are the operator evidence we need before adding any of these ships, so please open each page and send the two fields.
+"Not Classed" means ABS does not class the ship, but the ship still has an ABS record. None of the four has a Wikidata item yet.
 
-Still to check: Ningbo (9398400) and Tianjin (9398462). Tianjin's class moved to ABS in September 2026, so it should appear here if the search had covered it. A search by IMO number would confirm both.
+**What the detail pages show** (ABS's figures; the screenshots are the source):
+
+| | Aries | Gemini | Scorpio | Wilmington |
+|---|---|---|---|---|
+| Builder, hull number | Hyundai Samho, 8158 | Hyundai Samho, hull not given | Hyundai Samho, 8160 | Hyundai Samho, S713 |
+| Date built | 24 Jan 2024 | 21 Mar 2024 | 2 May 2024 | 31 Jul 2014 |
+| Flag now (from) | Liberia (3 Jun 2024) | Liberia (5 Aug 2024) | Liberia (6 Sep 2024) | Singapore (8 Jul 2024) |
+| Earlier names and flags | None shown | None shown | None shown | UASC UMM QASR and Marshall Islands (27 Jan 2017); SEAMAX NIANTIC (13 Aug 2020); ZIM WILMINGTON (5 Jun 2021) |
+| Design deadweight | 86,950 t | 67,632 t | 86,950 t | 112,196 t |
+| Gross tonnage | 74,763 | 74,763 | 74,763 | 94,784 |
+| Length overall, breadth | 272 m, 42.8 m | not shown | not shown | 299.92 m, 48.2 m |
+| Design TEU | 7,900 | not shown | not shown | 9,000 (label cut off in the screenshot) |
+| Call sign, official number | 5LLF5, 22953 | blank, 22955 | 5LLF8, blank | 9V9990, 403722 |
+| Previous class | Other | Other | Other | Det Norske Veritas (originally Germanischer Lloyd) |
+
+Wilmington's 9,000 TEU size matches the four 9,000 TEU charters in the 20-F, but no source names it as one of them. Gemini's and Aries's design deadweight differ, though they have the same gross tonnage. Check both against the owner's data before using either figure.
+
+**Still needed:** ABS's Owner tab for each of the four pages shows the registered owning company and the operating company. Those fields are the operator evidence the batch needs. Please send the Owner tab for Wilmington, Aries, Gemini and Scorpio.
+
+Still to check: Ningbo (9398400) and Tianjin (9398462), both on the IACS list as ABS-classed. A search by IMO number would show them.
 
 ### Classed by Lloyd's Register
 
@@ -210,7 +229,7 @@ The Korean Register also shows ZIM as manager of Antwerp and San Diego. Like EU 
 |---|---|---|
 | ZIM Norfolk (9710220), ZIM Xiamen (9710232) | Search results say Global Ship Lease extended both ZIM charters into 2032, but I could not open a source | Open the [Q1 2026 results](https://www.globalshiplease.com/node/15401/pdf) and send the fleet table |
 | ZIM Aries (9963217), ZIM Gemini (9963229), ZIM Scorpio (9963231) | Probably the three ships ZIM chartered from a Kenon affiliate, but no source I read names them | Equasis, or a charter report that names them |
-| ZIM Thailand (9936513), ZIM Bangkok (9936525), ZIM Wilmington (9699115) | No charter source found. Wilmington is ABS-classed under its ZIM name | Equasis; the owner's fleet list; ABS owning and operating company for Wilmington |
+| ZIM Thailand (9936513), ZIM Bangkok (9936525), ZIM Wilmington (9699115) | No charter source found. Wilmington is on ABS under its ZIM name | Equasis; the owner's fleet list; ABS Owner tab for Wilmington |
 | Sparrow (9960497) | Renamed, and Navios's listed charter ended in November 2026 | Navios's next fleet list |
 | Nestos, ex ZIM Yangtze (9954175) | Changed owner, manager and flag | ZIM or the new owner |
 | Jamaica ex ZIM Luanda (9403229), Panda 006 ex ZIM Alabama (9677026), Savannah (9250971), Shekou Star (9322322), Vancouver Star (9322334), Yokohama Star (9322346) | No longer ZIM names, and nothing shows a current charter | Probably returned to their owners |
@@ -246,7 +265,7 @@ The filing names almost no ships, so each group needs a source that does.
 | Seaspan LNG: 10 × 15,000 TEU and 15 × 8,000-class | 25 | 27 Seaspan-managed ships in our list | Check the two extra against the Seaspan fleet list |
 | Navios: 5 second-hand and 8 newbuilds (Feb 2022) | 13 | 8 newbuilds, plus ZIM Baltimore | Navios's list also shows Carmel I and Navios Bahamas, both 4,360 TEU. Unverified |
 | MPC and HJ Shipbuilding: 6 × 5,500 TEU wide-beam (Mar 2022) | 6 | Danube, Ganges | Four more HJ-built ships. Nestos (ex ZIM Yangtze, HJ yard no. SN00276) is a candidate |
-| Kenon affiliate: 3 × 8,000-class LNG (Jan 2022) | 3 | None | ZIM Aries, Gemini and Scorpio: ABS-classed under those names with IMO numbers. Operator still unverified |
+| Kenon affiliate: 3 × 8,000-class LNG (Jan 2022) | 3 | None | ZIM Aries, Gemini and Scorpio: ABS lists them under those names, with IMO numbers, but as Not Classed. Operator still unverified |
 | Non-affiliated: 4 × 8,000 TEU scrubber newbuilds (Nov 2024) | 4 | None | Due H2 2026 to H1 2027, so may have no IMO number yet |
 | TMS Group / Containers Ventures: 10 × 11,500 TEU LNG (Apr 2025) | 10 | None | Due 2027–28, not in service |
 | Short charters, Q4 2025: 20 at 3,000–5,000 TEU, 4 at 9,000 TEU | 24 | None | Not named in the filing |
@@ -255,7 +274,7 @@ The filing names almost no ships, so each group needs a source that does.
 **Next steps, in order:**
 1. Equasis: search by company "ZIM Integrated Shipping Services" to list every ship it manages. This covers the owned ships too, and needs a login, so please send screenshots.
 2. Seaspan, Navios and HJ-built ships: check the candidates above against their fleet lists and Equasis.
-3. Kenon-affiliated ships: check the three candidates in Equasis.
+3. Kenon-affiliated ships: send the ABS Owner tab for Aries, Gemini and Scorpio, or check them in Equasis.
 4. Car carriers: search for ZIM charter announcements and car-carrier owners' fleet lists.
 5. Ships not yet delivered: add them only once they have an IMO number, a delivery record and a reference.
 
