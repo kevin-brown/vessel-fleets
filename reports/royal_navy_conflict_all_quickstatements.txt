@@ -114,7 +114,7 @@ Q2627556|P729|+1941-01-01T00:00:00Z/11|S854|"https://uboat.net/allies/warships/s
 -STATEMENT|Q11659877$9661c6ae-4f5a-2b11-3a4f-aea3409d21f5
 Q11659877|P730|+1957-02-01T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/4573.html"|S813|+2026-12-29T00:00:00Z/11
 -STATEMENT|Q5977740$3634afdc-46fc-2734-a77b-e14d1c413002
-Q5977740|P730|+1940-09-09T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/2231.html"|S813|+2026-12-29T00:00:00Z/11
+Q5977740|P730|+1947-03-00T00:00:00Z/10|P137|Q172771|S854|"https://uboat.net/allies/warships/ship/4328.html"|S813|+2026-12-30T00:00:00Z/11
 Q19840197|P729|+1927-08-24T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/3391.html"|S813|+2026-12-29T00:00:00Z/11
 Q19840197|P730|+1944-07-05T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/3391.html"|S813|+2026-12-29T00:00:00Z/11
 Q5632881|P729|+1944-01-12T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/5478.html"|S813|+2026-12-29T00:00:00Z/11
@@ -165,3 +165,5 @@ Q5632881|P361|Q207637|S854|"https://www.navsource.net/archives/06/525.htm"|S813|
 Q5977740|P729|+1920-11-23T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/2231.html"|S813|+2026-12-30T00:00:00Z/11
 Q5977740|P137|Q11220|S854|"https://uboat.net/allies/warships/ship/2231.html"|S813|+2026-12-30T00:00:00Z/11
 Q5977740|P137|Q11224|S854|"https://uboat.net/allies/warships/ship/2231.html"|S813|+2026-12-30T00:00:00Z/11
+Q5977740|P137|Q172771|P582|+1947-03-00T00:00:00Z/10|S854|"https://uboat.net/allies/warships/ship/4328.html"|S813|+2026-12-30T00:00:00Z/11
+Q5977740|P137|Q172771|S854|"https://uboat.net/allies/warships/ship/4328.html"|S813|+2026-12-30T00:00:00Z/11

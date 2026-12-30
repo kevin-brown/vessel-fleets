@@ -94,9 +94,9 @@ Checked against the upload snapshot and, for Cadiz and Venetia, the Wikidata ite
 | Q5632881 Inglis | P729 (none) | Missing date | Written: 12 Jan 1944 (uboat.net 5478) in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5977740 Abel P. Upshur | P289 Town-class destroyer (Q2976015) | Conflict, referenced | uboat.net 2231 says Clemson; kept pending decision |
 | Q5977740 Abel P. Upshur | P137 US Navy (Q11220) | Sourced | uboat.net 2231 gives the US Navy operator and the end 9 Sep 1940; lines in `royal_navy_conflict_all_quickstatements.txt` |
-| Q5977740 Abel P. Upshur | P137 Royal Navy (Q172771), no dates | Missing dates | Candidate: start 9 Sep 1940 (uboat.net 2231); `royal_navy_conflict_all_quickstatements.txt` |
+| Q5977740 Abel P. Upshur | P137 Royal Navy (Q172771) | Sourced | Start 9 Sep 1940 (uboat.net 2231 and 4328) and end Mar 1947 (uboat.net 4328, HMS Clare, end of service field); lines in `royal_navy_conflict_all_quickstatements.txt`. uboat.net 4328's narrative says she was scrapped in 1945, which conflicts with the Mar 1947 field |
 | Q5977740 Abel P. Upshur | P137 United States Coast Guard (Q11224) | Sourced | uboat.net 2231 gives the operator and the loan as CG-15, 5 Nov 1930 to 21 May 1934; lines in `royal_navy_conflict_all_quickstatements.txt` |
-| Q5977740 Abel P. Upshur | P730 Aug 1945 | Replaced | 9 Sep 1940 (uboat.net 2231) in `royal_navy_conflict_all_quickstatements.txt` |
+| Q5977740 Abel P. Upshur | P730 Aug 1945 (Royal Navy) | Replaced | Mar 1947 with the Royal Navy qualifier (uboat.net 4328). The earlier line that used 9 Sep 1940 has been corrected, since that date is the transfer, not the end of service |
 | Q5977740 Abel P. Upshur | P729 23 Nov 1920 | Sourced | uboat.net 2231 commissioned 23 Nov 1920; line in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5634896 Wakeful | P289 Type 15 frigate (Q3486743) | Unsourced | Not covered by uboat.net (F 159 decision open) |
 | Q5634896 Wakeful | P729 1943 | Replaced | 17 Feb 1944 (uboat.net 4526) in `royal_navy_conflict_all_quickstatements.txt` |
