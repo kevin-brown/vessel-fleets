@@ -327,3 +327,11 @@ Q5632620|P495|Q145|S854|"https://uboat.net/allies/warships/ship/4577.html"|S813|
 Q5632620|P2561|mul:"HMS Gravelines"|S854|"https://uboat.net/allies/warships/ship/4577.html"|S813|+2026-12-30T00:00:00Z/11
 Q5632620|P137|Q172771|P582|+1961-00-00T00:00:00Z/9|S854|"https://uboat.net/allies/warships/ship/4577.html"|S813|+2026-12-30T00:00:00Z/11
 Q5632620|P176|Q1029631|S854|"https://uboat.net/allies/warships/ship/4577.html"|S813|+2026-12-30T00:00:00Z/11
+Q5634356|P793|Q14592615|S854|"https://uboat.net/allies/warships/ship/4583.html"|S813|+2026-12-30T00:00:00Z/11
+Q5634356|P793|Q596643|S854|"https://uboat.net/allies/warships/ship/4583.html"|S813|+2026-12-30T00:00:00Z/11
+Q5634356|P793|Q14475832|S854|"https://uboat.net/allies/warships/ship/4583.html"|S813|+2026-12-30T00:00:00Z/11
+-STATEMENT|Q5634356$E96EED32-4AB6-4196-910A-70218A3C0C31
+Q5634356|P31|Q174736|S854|"https://uboat.net/allies/warships/ship/4583.html"|S813|+2026-12-30T00:00:00Z/11
+Q5634356|P495|Q145|S854|"https://uboat.net/allies/warships/ship/4583.html"|S813|+2026-12-30T00:00:00Z/11
+Q5634356|P2561|mul:"HMS Sluys"|S854|"https://uboat.net/allies/warships/ship/4583.html"|S813|+2026-12-30T00:00:00Z/11
+Q5634356|P176|Q1029631|S854|"https://uboat.net/allies/warships/ship/4583.html"|S813|+2026-12-30T00:00:00Z/11
