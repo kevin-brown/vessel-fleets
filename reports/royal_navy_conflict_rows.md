@@ -171,6 +171,12 @@ Checked against the upload snapshot and, for Cadiz and Venetia, the Wikidata ite
 | Q5631788 Carnarvon Bay | P879 K 630 on naval-history.net | Resolved | User says the naval-history.net K 630 is wrong. Pennant stays K 636 (uboat.net 271). naval-history.net is not cited for the pennant |
 | Q5631788 Carnarvon Bay | Former name Loch Maddy | Not added | naval-history.net says it was originally to have been named Loch Maddy, not a name it carried. Not added |
 | Q2627556 Mauritius | P729 4 Jan 1940 | Replaced | 1 Jan 1941 (uboat.net 4028) in `royal_navy_conflict_all_quickstatements.txt` |
+| Q2627556 Mauritius | P793 commissioning 4 Jan 1940 changed to 1 Jan 1941 | Replaced | uboat.net 4028 gives commissioned 1 Jan 1941. Removal and new line in `royal_navy_conflict_all_quickstatements.txt` |
+| Q2627556 Mauritius | P793 keel laying 31 Mar 1938, launch 19 Jul 1939 | Sourced | uboat.net 4028; reference-only lines in `royal_navy_conflict_all_quickstatements.txt` |
+| Q2627556 Mauritius | P137 Royal Navy end 27 Mar 1965 | Sourced | uboat.net 4028: arrived at Inverkeithing to be scrapped on 27 Mar 1965. Reference-only line in `royal_navy_conflict_all_quickstatements.txt`. The page gives arrival, not end of service, so this is recorded as a reference for the existing end |
+| Q2627556 Mauritius | P495 United Kingdom (Q145), P2561 HMS Mauritius | Sourced | uboat.net 4028 (Wallsend, U.K.; HMS Mauritius). Reference-only lines in `royal_navy_conflict_all_quickstatements.txt` |
+| Q2627556 Mauritius | P176 Q2061530, P31 Q778129, P289 Q1141749 | Labels to check | uboat.net 4028 gives Swan Hunter and Wigham Richardson (Wallsend), light cruiser and Fiji class. The labels are not confirmed yet |
+| Q2627556 Mauritius | P607 World War II (Q362) | Unsourced | uboat.net 4028 is on the Allies in WWII site, but the page does not state the conflict directly. Decision needed |
 | Q2608867 Nigeria | P289 Crown Colony-class light cruiser (Q1141749) | Unsourced | uboat.net 4029 supports it; candidate in `royal_navy_conflict_all_quickstatements.txt` |
 | Q2608867 Nigeria | P729 23 Sep 1940 | Unsourced | Matches uboat.net 4029; candidate in `royal_navy_conflict_all_quickstatements.txt` |
 | Q1748965 Upholder | P289 U-class submarine (Q2663305) | Unsourced | uboat.net 3535 supports it; candidate in `royal_navy_conflict_all_quickstatements.txt` |
