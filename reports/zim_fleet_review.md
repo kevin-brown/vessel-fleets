@@ -392,6 +392,108 @@ The nine mixed ships from the 16-port batch (EA Breeze, Nina A, Tiger Mate, Tige
 
 Next step: look up each ship by name and by call sign, then check the owner and operator. The lookups have not been made yet.
 
+## ZIM schedules: 33 more dumps, Pusan, Kingston and Hong Kong complete
+
+Thirty-three files arrived this round: 16 in the first message, 16 in the second, and one more Kingston page in between. They cover 28 ports. Each file was checked against its own `totalItems`. Three ports have several pages, and all three are now complete:
+
+| Port | Pages | Rows | Total | Status |
+|---|---|---|---|---|
+| Pusan | 3 | 211 | 211 | complete |
+| Kingston | 3 | 253 | 253 | complete (page 1 arrived last) |
+| Hong Kong | 2 | 186 | 186 | complete |
+
+Every other port was a single page and complete. Calls were de-duplicated on port, vessel code, ZIM voyage, partner voyage, arrival and direction, so the 2,451 call records behind these counts each count once.
+
+Whether a ship is pure ZIM, mixed or partner-only is decided by vessel code across every dump received so far, not by one batch. Across all dumps: 118 vessel codes have ZIM-only calls, 82 have both ZIM-only and partner calls, and 179 have partner calls only. The first Kingston page changed several counts; for example, Emilia now has 27 ZIM-only calls and Seaboard Sun is now mixed. Counts will move again as more pages arrive, so the queue below is a snapshot.
+
+### Mixed ships to look up
+
+These ships have both ZIM-only and partner calls, and are not named elsewhere in this report. The ships already in the lookup queue (the Fuzhou group, Lakonia, X-Press Mekong, Yuandaweilai, Shungang 2688 and the nine from the 16-port batch) are unchanged and still need lookups.
+
+| Ship | Code | ZIM / partner calls | Ports |
+|---|---|---|---|
+| ATLANTIC SOUTH | AS6 | 1 / 1 | Pusan |
+| CONTI CONQUEST | QO4 | 1 / 3 | Baltimore (MD), Port Everglades (FL), Pusan |
+| DONGJIN VENUS | DN3 | 1 / 1 | Pusan, Tokyo |
+| EA BARU | FIU | 5 / 11 | Kingston |
+| ECO BORA | EB0 | 3 / 1 | Kingston |
+| ECO PONENTE | EC0 | 3 / 11 | Barcelona, Casablanca |
+| ECO UMANDE | EU7 | 1 / 3 | Kingston |
+| ECO ZEPHYR | ZP4 | 3 / 14 | Barcelona, Casablanca |
+| EGY FUTURE | EG5 | 22 / 11 | Alexandria, Port Said West |
+| ELBTOWER | E2T | 2 / 2 | Kingston, Miami (FL) |
+| EVER PRIDE | EFV | 5 / 2 | Thessaloniki |
+| GREEN VIEW | BWX | 1 / 3 | Hong Kong |
+| GSL EFFIE | LD2 | 1 / 2 | Baltimore (MD), Port Everglades (FL), Pusan |
+| HANSUNG WEIHAI | HS9 | 1 / 1 | Pusan |
+| HEUNG-A AKITA | QWA | 1 / 2 | Pusan |
+| HONOR GLORY | VSA | 10 / 3 | Kobe, Osaka, Pusan |
+| HONOR OCEAN | RBH | 13 / 5 | Kobe, Osaka, Pusan |
+| ITX EHIME | IE3 | 5 / 5 | Naha, Pusan |
+| ITX HIGO | UR4 | 4 / 4 | Pusan |
+| JIA DE | ZFY | 1 / 1 | Pusan |
+| JONA SOPHIE | HUV | 13 / 13 | Haifa |
+| MAERSK NARVIK | MV9 | 1 / 8 | Hakata, Kobe, Moji +3 |
+| MAERSK NORESUND | II6 | 1 / 11 | Hakata, Kobe, Moji +3 |
+| MAERSK SONGKHLA | KO3 | 2 / 1 | Pusan |
+| MAGELLAN STAR | DTQ | 11 / 6 | Kingston |
+| MEDKON PERLA | WKE | 9 / 2 | Haifa, Salerno |
+| MSC ALBANY | WCA | 1 / 7 | Barcelona, Navegantes (SC), Paranagua (PR) +2 |
+| MSC AMALFI | MA3 | 1 / 9 | Barcelona, Navegantes (SC), Paranagua (PR) +2 |
+| MSC LICIA X | M3S | 1 / 10 | Barcelona, Navegantes (SC), Paranagua (PR) +2 |
+| MSC TORONTO VIII | M2T | 1 / 2 | Baltimore (MD), Port Everglades (FL), Pusan |
+| NEW CAMELLIA | NW5 | 2 / 1 | Hakata, Pusan |
+| NEWPORT CYPRESS 02 | QNX | 20 / 1 | Phnom Penh |
+| OSAKA VOYAGER | OS5 | 1 / 1 | Pusan |
+| PEGASUS GLORY | PG5 | 4 / 5 | Pusan |
+| PEGASUS PETA | PP1 | 5 / 5 | Pusan |
+| POS SHANGHAI | PH4 | 4 / 2 | Gwangyang, Pusan |
+| POS YOKOHAMA | YPK | 9 / 2 | Pusan, Tokyo, Yokohama |
+| ROTTERDAM TRADER | TS5 | 2 / 1 | Kobe, Pusan |
+| SEABOARD SUN | SAY | 12 / 14 | Georgetown - Grand Cayman, Kingston, Montego Bay |
+| SINOKOR NIIGATA | GKW | 2 / 2 | Pusan |
+| STAR VOYAGER | SV1 | 9 / 2 | Pusan, Tokyo, Yokohama |
+| TOYAMA TRADER | TT8 | 1 / 1 | Pusan |
+| VALOR | VQL | 1 / 9 | Barcelona, Navegantes (SC), Paranagua (PR) +2 |
+| VOSTOCHNY VOYAGER | WGL | 2 / 2 | Pusan |
+| X-PRESS MOY | XM6 | 1 / 7 | Kingston |
+
+Not looked up. Lookup means searching by name, call sign and IMO, then checking owner and operator, as for the queue above.
+
+### Pure ZIM ships not on our list and not named before
+
+These ships have only ZIM-only calls in every dump, and are not in the CSV. None has an IMO in any dump. The Hong Kong barges and Trouper are unlikely to have IMO numbers; they may need another identifier.
+
+| Ship | Code | ZIM calls | Ports |
+|---|---|---|---|
+| BEIJIAO HONGKONG BARGE | BJB | 1 | Hong Kong |
+| CONTSHIP ART | TP4 | 8 | Kingston |
+| CONTSHIP ERA | OE4 | 11 | Haifa, Salerno |
+| DP WORLD ROTTERDAM | D1P | 4 | Aarhus, Fredericia |
+| EA GATUN | VQX | 1 | Pusan |
+| GLORY GUANDONG | GG2 | 3 | Hakata |
+| GSL AFRICA | LZH | 4 | Hong Kong |
+| HELGOLAND TRADER | FMQ | 6 | Kingston |
+| HONG KONG NANSHA BARGE | HDK | 7 | Hong Kong |
+| HONG KONG YANTIAN BARGE | HFY | 22 | Hong Kong |
+| JI YONG | HR1 | 2 | Pusan, Yokohama |
+| MACKENZIE | ZB7 | 2 | Barcelona, Haifa |
+| MARTI CARIBS | WTP | 8 | Kingston |
+| NAVIOS SUMMER | NA2 | 1 | Mombasa |
+| SHUN TAI 18 | UT6 | 5 | Hong Kong |
+| STAR COMET | WZZ | 1 | Kingston |
+| SUNNY PHOENIX | ZVB | 1 | Hong Kong |
+| TAVRIYA 5 | TYI | 8 | Hong Kong |
+| TROUPER | TU1 | 1 | Santa Cruz De Tenerife |
+| VISITOR | VOV | 6 | Kingston |
+| YONG SHUN | OA6 | 1 | Pusan |
+
+### Still needed
+
+- A source address for the schedule dumps, for citation.
+- Lookups for the mixed ships above and the pure ZIM ships, one ship at a time.
+- Lookups for the ships named in the earlier sections, as before.
+
 ## Closing the gap: target and plan
 
 **Target:** the ZIM 20-F for 2025 (filed 2026) reports **128 ships** at 31 December 2025, and still 128 at 1 March 2026: **115 container ships and 13 car carriers**. It owns 16 container ships and charters 112 (99 container, 13 car carriers).
