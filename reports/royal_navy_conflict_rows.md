@@ -106,7 +106,7 @@ Checked against the upload snapshot and, for Cadiz and Venetia, the Wikidata ite
 | Q5634896 Wakeful | P289 Type 15 frigate (Q3486743) | Unsourced | Not covered by uboat.net (F 159 decision open) |
 | Q5634896 Wakeful | P729 1943 | Replaced | 17 Feb 1944 (uboat.net 4526) in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5630545 Queenborough | P879 D19 (no space) | Replaced | Decision in row 28: D 19 replaces D19. Removal of the unsourced D19 and a sourced D 19 line (naval-history.net, pennant changed to D 19 in January 1945) are in `royal_navy_conflict_all_quickstatements.txt`. This row previously said kept; the decision text says replace. Confirm |
-| Q5630545 Queenborough | P137 Royal Australian Navy (Q741691), no dates | Referenced | Fits HMAS Queenborough; uboat.net 4501 lists Royal Navy only; dates needed |
+| Q5630545 Queenborough | P137 Royal Australian Navy (Q741691) | Sourced | uboat.net 4501: transferred and commissioned into the RAN 29 Oct 1945, decommissioned 7 Apr 1972 (sold for scrap 8 Apr 1975, not used as the end); line in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5630545 Queenborough | P137 Royal Navy end Sep 1945 | Imprecise | uboat.net 4501 gives 29 Oct 1945; the item's own end is added in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5630545 Queenborough | P729 15 Sep 1942 | Replaced | 10 Dec 1942 (uboat.net 4501) in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5634618 Thane | P137 US Navy | Missing | uboat.net 7971 (Sunset) is US Navy; item has Royal Navy only |
