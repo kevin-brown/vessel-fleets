@@ -177,7 +177,7 @@ Checked against the upload snapshot and, for Cadiz and Venetia, the Wikidata ite
 | Q2627556 Mauritius | P495 United Kingdom (Q145), P2561 HMS Mauritius | Sourced | uboat.net 4028 (Wallsend, U.K.; HMS Mauritius). Reference-only lines in `royal_navy_conflict_all_quickstatements.txt` |
 | Q2627556 Mauritius | P289 Crown Colony class light cruiser (Q1141749) | Decision needed | User says Q1141749 is Crown Colony class light cruiser. uboat.net 4028 says Fiji class, which does not name Crown Colony, so no line is added. Decision needed on whether to cite another source for the Crown Colony name |
 | Q2627556 Mauritius | P31 light cruiser (Q778129) | Sourced | User confirmed Q778129 is light cruiser; uboat.net 4028 gives Light cruiser. Reference-only line in `royal_navy_conflict_all_quickstatements.txt` |
-| Q2627556 Mauritius | P176 Q2061530 | Labels to check | uboat.net 4028 gives Swan Hunter and Wigham Richardson (Wallsend). The label is not confirmed yet |
+| Q2627556 Mauritius | P176 Swan Hunter (Q2061530) | Sourced | User confirmed the label. uboat.net 4028 gives Swan Hunter and Wigham Richardson Ltd (Wallsend-on-Tyne). Reference-only line in `royal_navy_conflict_all_quickstatements.txt` |
 | Q2627556 Mauritius | P607 World War II (Q362) | Unsourced | uboat.net 4028 is on the Allies in WWII site, but the page does not state the conflict directly. Decision needed |
 | Q2608867 Nigeria | P289 Crown Colony-class light cruiser (Q1141749) | Unsourced | uboat.net 4029 supports it; candidate in `royal_navy_conflict_all_quickstatements.txt` |
 | Q2608867 Nigeria | P729 23 Sep 1940 | Unsourced | Matches uboat.net 4029; candidate in `royal_navy_conflict_all_quickstatements.txt` |
