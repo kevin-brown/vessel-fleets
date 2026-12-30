@@ -79,9 +79,11 @@ Checked against the upload snapshot and, for Cadiz and Venetia, the Wikidata ite
 | Q5631224 Affleck | P137 Royal Navy end Aug 1945 | Replaced | Navsource DE-71 page gives "17 September 1945: Struck from the NVR"; the end is set to 17 Sep 1945 with Navsource as source (removes the month-only August date). uboat.net's end-of-service field is blank. Lines in `royal_navy_conflict_all_quickstatements.txt`; the striking date is taken as the end of service |
 | Q5631224 Affleck | P137 US Navy end 24 Jan 1947 | Sourced | Already on Wikidata with a Navsource reference (archives/06/071.htm), checked live; no line needed |
 | Q5631224 Affleck | P729 29 Sep 1943 | Replaced | 17 Sep 1943 (uboat.net 5885) in `royal_navy_conflict_all_quickstatements.txt` |
-| Q5632881 Inglis | P289 Evarts-class destroyer escort (Q1381563) | Unsourced | Not on uboat.net; decision needed |
+| Q5632881 Inglis | P289 Evarts-class destroyer escort (Q1381563) | Sourced | Navsource DE-525 (archives/06/525.htm) gives Evarts (Lend-Lease) for the US Navy ship; line in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5632881 Inglis | P289 Captain-class frigate (Q3793595) | Unsourced | uboat.net 5478 supports it |
-| Q5632881 Inglis | P137 US Navy end Sep 1947 | Conflict | uboat.net 5478: returned to the US Navy 20 Mar 1946 |
+| Q5632881 Inglis | P137 US Navy end Sep 1947 | Decision needed | uboat.net 5478: returned to the US Navy 20 Mar 1946. Navsource DE-525 (already on Wikidata): sold for scrapping Sep 1947, so the US Navy end can stay Sep 1947 if US Navy custody continued. Decision needed |
+| Q5632881 Inglis | P793 launched 2 Nov 1943 | Unsourced | uboat.net 5478 and Navsource give the same date; line in `royal_navy_conflict_all_quickstatements.txt` |
+| Q5632881 Inglis | P137 Royal Navy end 20 Mar 1946 | Unsourced | uboat.net 5478 says returned to the USN on 20 Mar 1946; line in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5632881 Inglis | P137 Royal Navy, no start | Missing date | Candidate: start 12 Jan 1944 (uboat.net 5478); `royal_navy_conflict_all_quickstatements.txt` |
 | Q5632881 Inglis | P729 (none) | Missing date | Written: 12 Jan 1944 (uboat.net 5478) in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5977740 Abel P. Upshur | P289 Town-class destroyer (Q2976015) | Conflict, referenced | uboat.net 2231 says Clemson; kept pending decision |
