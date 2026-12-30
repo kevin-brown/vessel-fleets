@@ -225,3 +225,7 @@ Q5632749|P793|Q596643|S854|"https://uboat.net/allies/warships/ship/77.html"|S813
 Q5632749|P2561|mul:"HMS Hedingham Castle"|S854|"https://uboat.net/allies/warships/ship/77.html"|S813|+2026-12-30T00:00:00Z/11
 Q5632749|P495|Q145|S854|"https://uboat.net/allies/warships/ship/77.html"|S813|+2026-12-30T00:00:00Z/11
 Q5632749|P176|Q6227785|S854|"https://uboat.net/allies/warships/ship/77.html"|S813|+2026-12-30T00:00:00Z/11
+Q5632749|P793|Q14592615|S854|"https://web.archive.org/web/20260123074710/https://navypedia.org/ships/uk/brit_o_esc_castle.htm"|S813|+2026-12-30T00:00:00Z/11
+Q5632749|P793|Q596643|S854|"https://web.archive.org/web/20260123074710/https://navypedia.org/ships/uk/brit_o_esc_castle.htm"|S813|+2026-12-30T00:00:00Z/11
+Q5632749|P176|Q6227785|S854|"https://web.archive.org/web/20260123074710/https://navypedia.org/ships/uk/brit_o_esc_castle.htm"|S813|+2026-12-30T00:00:00Z/11
+Q5632749|P793|Q14475832|P585|+1945-05-12T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/77.html"|S813|+2026-12-30T00:00:00Z/11
