@@ -52,12 +52,14 @@ Checked against the upload snapshot and, for Cadiz and Venetia, the Wikidata ite
 |---|---|---|---|
 | Q10335143 Fort York | P289 Almirante Lacerda-class minesweeper (Q18469141) | Conflict, unsourced | uboat.net 3202 gives Bangor only |
 | Q10335143 Fort York | P289 Bangor-class minesweeper (Q4855531) | Unsourced | uboat.net 3202 supports it |
-| Q10335143 Fort York | P137 Portuguese Navy (Q588089), no dates | Unsourced | Not on uboat.net; looks wrong for this ship |
-| Q10335143 Fort York | P137 Royal Canadian Navy (Q25387), start 1941 | Unsourced | Not on uboat.net; plausible for an RCN ship |
+| Q10335143 Fort York | P137 Portuguese Navy (Q588089), start 1950 | Sourced | Archived hidrografico.pt page (N.R.P. Comandante Almeida Carvalho, A 527); `royal_navy_fort_york_portugal_source.txt` |
+| Q10335143 Fort York | P137 Royal Canadian Navy (Q25387), start 1941 | Removal | Decided by user: the RCN references are incorrect; removal in `royal_navy_fort_york_corrections.txt` |
 | Q10335143 Fort York | P137 Royal Navy (Q172771) start 1950 | Replaced | Start 27 Feb 1942 (uboat.net 3202) in `royal_navy_conflict_date_replacements.txt` |
 | Q10335143 Fort York | P729 1950 and 1941 | Replaced | Service entry 27 Feb 1942 (uboat.net 3202) in `royal_navy_conflict_date_replacements.txt` |
+| Q10335143 Fort York | Label HMCS Fort York; aliases HMS Mingan and HMCS Mingan | Unsourced | Label becomes Fort York and both Mingan aliases are removed (`royal_navy_fort_york_corrections.txt`) |
 | Q10335143 Fort York | P730 1971 | Unsourced | uboat.net 3202 gives no end date |
-| Q10335143 Fort York | P879 A 527, F 470, J19 | Unsourced, kept | Not in the decision; J 119 is being added |
+| Q10335143 Fort York | P879 A 527 | Sourced | Archived hidrografico.pt page (`royal_navy_fort_york_portugal_source.txt`) |
+| Q10335143 Fort York | P879 F 470, J19 | Unsourced, kept | Not in the decision; J 119 is being added |
 | Q1185743 Thomas | P289 Town-class destroyer (Q2976015) | Unsourced | uboat.net 5886 supports it |
 | Q1185743 Thomas | P137 US Navy (Q11220), no dates | Missing dates | Candidate: end 23 Sep 1940 (uboat.net 2220); `royal_navy_multi_operator_dates_candidates.txt` |
 | Q1185743 Thomas | P137 Royal Navy (Q172771), no dates | Missing dates | Candidate: start 23 Sep 1940 (uboat.net 5886); `royal_navy_multi_operator_dates_candidates.txt` |
