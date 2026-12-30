@@ -218,3 +218,8 @@ Q5634618|P137|Q172771|P580|+1943-11-19T00:00:00Z/11|S854|"https://uboat.net/alli
 Q5634618|P31|Q253555|S854|"https://uboat.net/allies/warships/ship/3288.html"|S813|+2026-12-30T00:00:00Z/11
 Q5634618|P361|Q207637|S854|"https://www.navsource.net/archives/03/048.htm"|S813|+2026-12-30T00:00:00Z/11
 Q5634618|P176|Q7442043|S854|"https://uboat.net/allies/warships/ship/3288.html"|S813|+2026-12-30T00:00:00Z/11
+Q5632749|P879|"K529"|S854|"https://uboat.net/allies/warships/ship/77.html"|S813|+2026-12-30T00:00:00Z/11
+Q5632749|P793|Q14592615|S854|"https://uboat.net/allies/warships/ship/77.html"|S813|+2026-12-30T00:00:00Z/11
+Q5632749|P793|Q596643|S854|"https://uboat.net/allies/warships/ship/77.html"|S813|+2026-12-30T00:00:00Z/11
+Q5632749|P2561|mul:"HMS Hedingham Castle"|S854|"https://uboat.net/allies/warships/ship/77.html"|S813|+2026-12-30T00:00:00Z/11
+Q5632749|P495|Q145|S854|"https://uboat.net/allies/warships/ship/77.html"|S813|+2026-12-30T00:00:00Z/11
