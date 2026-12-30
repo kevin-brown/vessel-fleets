@@ -199,6 +199,11 @@ Checked against the upload snapshot and, for Cadiz and Venetia, the Wikidata ite
 | Q1748965 Upholder | P31 Q2811, P176 Q763052, P1071 Q671892 | Labels to check | uboat.net 3535 gives Submarine, Vickers Armstrong (Barrow-in-Furness). The labels are not confirmed yet |
 | Q19840197 Oberon | P289 Odin-class submarine (Q531597) | Unsourced | uboat.net 3391 (class O) supports it; candidate in `royal_navy_conflict_all_quickstatements.txt` |
 | Q19840197 Oberon | P729 and P730 (none) | Missing dates | Written: 24 Aug 1927 and 5 Jul 1944 (uboat.net 3391) in `royal_navy_conflict_all_quickstatements.txt` |
+| Q19840197 Oberon | P793 keel laying 22 Mar 1924, launch 24 Sep 1926, commissioning 24 Aug 1927, decommissioning 5 Jul 1944 | Sourced | uboat.net 3391 gives these dates, which match the item. Reference-only lines in `royal_navy_conflict_all_quickstatements.txt` |
+| Q19840197 Oberon | P137 Royal Navy end 1945 (year, Wikipedia only) | Replaced | uboat.net 3391 gives end of service 5 Jul 1944 and sale for scrap on 24 Aug 1945. The unsourced 1945 is removed by GUID 4a081eb1-44b8-a33b-1ae7-113ef19b09e7; end of service 5 Jul 1944 is added with uboat.net 3391 |
+| Q19840197 Oberon | P495 United Kingdom (Q145), P2561 HMS Oberon | Sourced | uboat.net 3391 (Chatham Dockyard, Chatham, U.K.; HMS Oberon (N 21)). Reference-only lines in `royal_navy_conflict_all_quickstatements.txt` |
+| Q19840197 Oberon | P176 builder | Missing | uboat.net 3391 gives Chatham Dockyard. The item has no builder. Not added yet, since the label is not checked |
+| Q19840197 Oberon | P31 Q2811, P1889 values, P18 image, P607 WWII | Labels or decisions | P31 needs its label confirmed. P1889 needs its values checked. WWII needs a decision, as with other ships |
 | Q5478533 Saintes | P289 Battle-class destroyer (Q2519420) | Unsourced | uboat.net 4582 supports it; candidate in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5491631 Finisterre | P289 Battle-class destroyer (Q2519420) | Unsourced | uboat.net 4575 supports it; candidate in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5632527 Gabbard | P289 Battle-class destroyer (Q2519420) | Unsourced | uboat.net 4576 supports it; candidate in `royal_navy_conflict_all_quickstatements.txt` |
