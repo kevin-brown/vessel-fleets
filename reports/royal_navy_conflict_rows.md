@@ -96,6 +96,7 @@ Checked against the upload snapshot and, for Cadiz and Venetia, the Wikidata ite
 | Q5977740 Abel P. Upshur | P289 Town-class destroyer (Q2976015) | Sourced | uboat.net 4328 (HMS Clare, Town class, Royal Navy period); line in `royal_navy_conflict_all_quickstatements.txt`. Neither page names both classes: 2231 gives Clemson and 4328 gives Town |
 | Q5977740 Abel P. Upshur | P137 US Navy (Q11220) | Sourced | uboat.net 2231 gives the US Navy operator and the end 9 Sep 1940; lines in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5977740 Abel P. Upshur | P2561 USS Abel P. Upshur (US Navy) | Sourced | uboat.net 2231 and Navsource DD-193 (archives/05/193.htm); lines in `royal_navy_conflict_all_quickstatements.txt` |
+| Q5977740 Abel P. Upshur | P31 destroyer (Q174736) | Sourced | uboat.net 2231 gives type Destroyer; line in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5977740 Abel P. Upshur | P2561 HMS Clare (Royal Navy) | Sourced | uboat.net 4328 and Navsource DD-193; lines in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5977740 Abel P. Upshur | P2561 USCGD Abel P. Upshur (US Coast Guard) | Unsourced | Neither uboat.net 2231 nor Navsource gives this name; they give CG-15 for the loan. Decision needed |
 | Q5977740 Abel P. Upshur | P137 Royal Navy (Q172771) | Sourced | Start 9 Sep 1940 (uboat.net 2231 and 4328) and end Mar 1947 (uboat.net 4328, HMS Clare, end of service field); lines in `royal_navy_conflict_all_quickstatements.txt`. uboat.net 4328's narrative says she was scrapped in 1945, which conflicts with the Mar 1947 field |
