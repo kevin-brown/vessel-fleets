@@ -517,8 +517,8 @@ ship-db is a curated source. Its entries with end dates are reliable, but its cu
 
 | IMO | Ship | ship-db | PSIX | Note |
 |---|---|---|---|---|
-| 9322334 | ZIM Vancouver | Liberia | Marshall Islands | GISIS: Marshall Islands from 2023-09 |
-| 9322346 | ZIM Yokohama | Liberia | Israel | GISIS: Israel 2019–2023, unverified |
+| 9322334 | ZIM Vancouver | Liberia | Marshall Islands | No GISIS flag history in our records (names only). No Wikidata item yet |
+| 9322346 | ZIM Yokohama | Liberia | Israel | GISIS: Marshall Islands from 2023-09; Israel 2019–2023 (the Israel item Q801 is still unverified) |
 | 9366445 | ZIM Australia | Liberia | Marshall Islands | GISIS: Liberia 2021-12 (batch line) |
 | 9366471 | ZIM New Zealand | Liberia | Marshall Islands | GISIS: Liberia 2022-01 (batch line) |
 | 9431719 | ZIM Iberia | Antigua & Barbuda | Liberia | Check PSIX date |
@@ -566,3 +566,21 @@ The full list is in the reconciliation CSV and the ship-db detail CSV. Deadweigh
 1. Confirm the current flag and MMSI for the 21 ships in 7a from Equasis or MRV. Equasis is blocked, so the user's screenshots or MRV are the options.
 2. Settle the charter facts for the 11 operator conflicts from public sources, and check the owner-based ZIM operator lines against them.
 3. Write second-source batch lines only for values that agree with an existing sourced statement, and new lines only for the gaps in 7e.
+
+### 7g. Flag conflicts: GISIS decides
+
+Where GISIS has a flag history for a ship, GISIS decides the flag, and ship-db and PSIX do not override it. The batch now contains GISIS-sourced lines for these ships:
+
+- **Dated current flags added:** ZIM Shanghai (Malta from 2015-08), ZIM Yantian I (Malta from 2015-09, Greece ended 2015-09), ZIM Kingston (Malta from 2008-11), ZIM Tampa I (Liberia from 2019-06), MSC Matera VI (Liberia from 2015-04, United Kingdom 2000-02 to 2015-04), Santa Linea (Germany from 2014-05), ESL Mundra (Liberia from 2020-04).
+- **Shenzhen periods fixed:** Marshall Islands 2017-06 to 2021-06 and Hong Kong 2021-06 to 2025-02, replacing undated statements. Liberia from 2025-02 was already in place.
+- **Yokohama Star:** the undated Israel statement has no reference, so the batch removes it. The dated Israel period 2019-04 to 2023-09 stays, and Israel (Q801) is still unverified.
+
+Not settled by GISIS, so no lines yet:
+
+- **ZIM Australia (Q83637752):** an undated Singapore flag with one reference. GISIS shows no Singapore period. Remove it, or end it with a date you confirm?
+- **ZIM New Zealand (Q105766101):** an undated Singapore flag, which conflicts with GISIS's Liberia from 2022-01 and its dated Singapore period 2016-02 to 2022-01. Same question.
+- **ZIM Ruby (Q143002984) and ZIM Spinel (Q143002987):** an undated Hong Kong flag duplicates the dated Hong Kong period. Same question.
+- **ZIM Qingdao Star (Q105764351):** the item is still to be confirmed, so no lines.
+- **ZIM Rotterdam, ZIM Torrance / Haifa:** items are still to be confirmed, so no lines.
+- **ZIM Monaco, ZIM Vancouver:** no Wikidata item, so no lines.
+- **The 21 Hong Kong ships in 7a:** no GISIS record, so PSIX stands until GISIS records or Equasis or MRV settle them.
