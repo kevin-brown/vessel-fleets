@@ -601,3 +601,48 @@ Not settled by GISIS, so no lines yet:
 - **Torrance label (Q83489284):** the batch sets the English label to Torrance, replacing the placeholder "IMO 9218650", and adds ZIM Haifa and APL England as aliases.
 - **Yokohama Star (Q105764479, IMO 9322346):** the batch adds ZIM as operator from 2007, with no end, sourced to the ship-db page you linked (wbn_nr=DNSDC42516330). That page lists ZIM names for 2007–2009 and 2012–2023 and ZIM Integrated as operator with no dates. The owner is Wellington Marine Investments, so the operator rests on your ruling, not the owner rule.
 - **Nestos, ex ZIM Yangtze (Q138034855, IMO 9954175):** the batch adds ZIM as operator from 2024 to 2025, sourced to the ship-db page you linked (wbn_nr=HS%26BSN276010E). That page lists the ZIM Yangtze name for 2024–2025 and Nestos from 2025, with ZIM Integrated as operator and no dates.
+
+## 8. ZIM-named ships without a ZIM operator
+
+Ships on our list with ZIM in their name, where Wikidata has no current ZIM operator (ZIM Integrated, Q203386). "Open" means no operator line is written yet. The Four Star entry (9280835) is not listed: the batch ends its ZIM operator line from 2019-04.
+
+### 8a. Item exists
+
+| IMO | Ship | Wikidata item | Wikidata operator | Owner (ship-db) | Status |
+|---|---|---|---|---|---|
+| 9189354 | ZIM Europe (MSC Matera VI) | Q52347133 | Q869570 (MSC) | Hudson Marine LLC | No ZIM line. Not ZIM-operated on current evidence |
+| 9196840 | ZIM Tampa | Q83488297 | Q2677734 | Achilles Maritime Corp. | Open. Costamare per ship-db |
+| 9200706 | ZIM Pusan (ESL Mundra) | Q52349107 | Q819094 | Conti Fremantle P Shipping Ltd. | Open. NSB per ship-db |
+| 9250971 | ZIM Savannah | Q117023857 | Q819094 | Actaea Co. Ltd. | Open. Danaos per ship-db |
+| 9290555 | ZIM Newark (Santa Linea) | Q6717719 | Q57315799 | KG MS "Santa Linea" | Open. German single-ship KG |
+| 9290567 | ZIM Hong Kong (Santa Loretta) | Q6717715 | Q57315799 | KG MS "Santa Loretta" | Open. German single-ship KG |
+| 9305570 | ZIM Shanghai | Q1024166 | Q2677734 | Rena Maritime Corp. | Open. MRV 2024 names ZIM; no operator source |
+| 9305582 | ZIM Yantian | Q52375137 | Q2677734 | Marine Maritime Corp. | Open. MRV 2024 names ZIM; no operator source |
+| 9318163 | ZIM Qingdao Star | Q105764351 | none | Konza Shipping | Open |
+| 9322322 | ZIM Shekou | Q83488955 | none | Bank Circus Maritime | Open |
+| 9389693 | ZIM Kingston | Q85978601 | Q30642747 | Balticsea Marine Inc. | Open |
+| 9395927 | ZIM Carmel | Q84264552 | none | Proteus Shiptrade S.A. | Open |
+| 9403229 | ZIM Luanda | Q85981943 | none | Blacksea Marine Inc. | Open |
+| 9677026 | ZIM Alabama | Q83631850 | none | Kea Maritime Corp. | Open. ship-db name 2021–2024 |
+| 9710220 | ZIM Norfolk | Q84264112 | none | Laertis Marine LLC | Open |
+| 9710232 | ZIM Xiamen | Q84264116 | none | Penelope Marine LLC | Open |
+| 9936513 | ZIM Thailand | Q141256307 | none | Santi Bhum Co. Ltd. | Open |
+| 9322346 | ZIM Yokohama (Yokohama Star) | Q105764479 | none | Wellington Marine Investments (ZIM Integrated as operator on ship-db) | In batch: ZIM from 2007, no end, ship-db |
+| 9954175 | ZIM Yangtze (Nestos) | Q138034855 | none | Elbconfidene GmbH & Co KG | In batch: ZIM 2024–2025, ship-db |
+| 9398450 | ZIM Rotterdam | Q83592471 | none | Pelican Maritime S347 Co. Ltd. (ZF Rotterdam LP per MRV) | In batch: ZIM from 2024, MRV 2024 |
+| 9218650 | ZIM Haifa / Torrance | Q83489284 | none | Klaipeda Maritime LLC | In batch: ZIM from 2021, no end, ship-db |
+
+### 8b. No Wikidata item yet
+
+| IMO | Ship | Owner (ship-db) | Status |
+|---|---|---|---|
+| 9322334 | ZIM Vancouver | ZIM Integrated Shpg. Services Ltd. | Open. Item needed |
+| 9389708 | ZIM Monaco | Continent Marine Inc. | Open. Item needed |
+| 9699115 | ZIM Wilmington | Mainstay LLC | Open. Item needed |
+| 9936525 | ZIM Bangkok | Regional Container Lines Pte. | Open. Item needed |
+| 9960497 | ZIM Sparrow | Melpomene Shipping Corp. | Open. Item needed |
+| 9963217 | ZIM Aries | Solt Holding Liberia 28 S.A. | Open. Item needed |
+| 9963229 | ZIM Gemini | Solt Holding Liberia 29 S.A. | Open. Item needed |
+| 9963231 | ZIM Scorpio | Solt Holding Liberia 30 S.A. | Open. Item needed |
+| 9973688 | ZIM Mackenzie | MPC Container Ships ASA | Open. Item needed |
+| 9973690 | ZIM Colorado | MPC Container Ships ASA | Open. Item needed |
