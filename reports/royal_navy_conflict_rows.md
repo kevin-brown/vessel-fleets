@@ -253,6 +253,8 @@ Checked against the upload snapshot and, for Cadiz and Venetia, the Wikidata ite
 | Q5634422 St. James | P176 Fairfield (Q1393251) | Labels to check | uboat.net 4580 gives Fairfield Shipbuilding & Engineering Co. (Govan, Scotland). The label of Q1393251 is not confirmed, so no reference line is added yet |
 | Q5634422 St. James | P1071 location Govan (Q1414040) | Labels to check | Unsourced. uboat.net 4580 gives Govan, Scotland. The label of Q1414040 is not confirmed |
 | Q5634422 St. James | P137 Royal Navy end 1961 (year) | Removed | User asked for removal. Removal line by GUID 928C0582-9AAC-4427-ACF7-16C4E621B162 in `royal_navy_conflict_all_quickstatements.txt`. uboat.net 4580 gives no end of service |
+| Q5634422 St. James | P879 pennant D 65 from 1948 (year) | Sourced | Navypedia Battle class page (archived 17 Jan 2026): R65 until 1948, D65 from 1948. The D65 statement is kept and given a start qualifier, replacing the earlier removal line, in `royal_navy_conflict_all_quickstatements.txt` |
+| Q5634422 St. James | P879 pennant R 65 until 1948 (year) | Sourced | Navypedia Battle class page (archived 17 Jan 2026): R65 until 1948. End qualifier line on the existing uboat.net R 65 statement in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5634422 St. James | P729 12 Jul 1946 | Unsourced | Matches uboat.net 4580; candidate in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5634425 St. Kitts | P289 Battle-class destroyer (Q2519420) | Unsourced | uboat.net 4581 supports it; candidate in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5634425 St. Kitts | P729 21 Jan 1946 | Unsourced | Matches uboat.net 4581; candidate in `royal_navy_conflict_all_quickstatements.txt` |
