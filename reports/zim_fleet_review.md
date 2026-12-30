@@ -486,3 +486,36 @@ VesselFinder rerun complete: all 76 ships in the rerun returned a numeric deadwe
 | Melina | 9401075 | EconDB | deadweight | 1 |
 | Spyros V | 9453365 | EconDB | deadweight | 1 |
 
+## 7. Register screenshots: ClassNK, ABS, Korean Register, RINA
+
+Uploaded screenshots and links from ClassNK, ABS, Korean Register and RINA. They fill 54 missing fields across 16 ships. Each row cites its register page; the owner and manager fields are as the register shows them. The IACS class society is already known for these ships, so class fields are not counted here.
+
+| Ship | IMO | Register | Fields filled | Count | Values from the register |
+|---|---|---|---|---|---|
+| GLORY GUANGZHOU | 9741982 | ClassNK | builder / yard, deadweight, manager (register), owner | 4 | builder / yard: TSUNEISHI GROUP (ZHOUSHAN) SHIPBUILDING INC.; deadweight: 12330; manager (register): SHANGHAI JINJIANG SHIPPING (GROUP) CO., LTD; owner: GLORY GUANGZHOU SHIPPING COMPANY LIMITED |
+| GREEN EARTH | 9865984 | ClassNK | builder / yard, deadweight, manager (register), owner | 4 | builder / yard: HYUNDAI MIPO DOCKYARD CO., LTD.; deadweight: 22330; manager (register): XT MANAGEMENT LTD; owner: SHINTO MARITIME PTE. LTD. |
+| KANWAY FORTUNE | 9923968 | ClassNK | builder / yard, deadweight, manager (register), owner | 4 | builder / yard: CSSC Huangpu Wenchong Shipbuilding Co., Ltd.; deadweight: 24713; manager (register): HAN YAO SHIPPING CO., LTD.; owner: KANWAY INTERNATIONAL LOGISTICS CO., LIMITED |
+| NAVIOS AMARILLO | 9324849 | ClassNK | builder / yard, deadweight, manager (register), owner | 4 | builder / yard: DALIAN SHIPBUILDING INDUSTRY CO., LTD.; deadweight: 50769; manager (register): NAVIOS CONTAINERS MANAGEMENT INC.; owner: ANTHIMAR MARINE INC. |
+| PACIFIC GRACE | 9154828 | ClassNK | builder / yard, deadweight, manager (register), owner | 4 | builder / yard: Kyokuyo Shipyard Corporation; deadweight: 12368; manager (register): GEMADEPT CORPORATION; owner: GEMADEPT SHIPPING SINGAPORE PTE. LTD. |
+| TIGER GAUCHO | 9405100 | KR | builder / yard, deadweight, manager (register), owner | 4 | builder / yard: China Changjiang National Shipping Group Nanjing Jinling Shipyard; deadweight: 13760; manager (register): Bravo Ship Management Pvt. Ltd.; owner: ANYA NAVIGATION S.A. |
+| CRYSTAL A | 9799915 | ABS | builder / yard, deadweight, owner | 3 | builder / yard: TSUNEISHI GROUP (ZHOUSHAN) SHIPBUILDING INC.; deadweight: 12310; owner: MASTER AND OWNER OF MV CRYSTAL A GRAMERCY SHIPPING PTE. LTD. |
+| EA BREEZE | 9366512 | ABS | builder / yard, deadweight, owner | 3 | builder / yard: SEDEF GEMI INSAATI AS; deadweight: 12900 (design); 12485 (freeboard); owner: TEMEGGONG SHIPPING PTE. LTD. |
+| HAIAN ALFA | 9967043 | ABS | builder / yard, deadweight, owner | 3 | builder / yard: HUANGHAI SHIPBUILDING CO., LTD; deadweight: 24405.2; owner: HAI AN TRANSPORT AND STEVEDORING JOINT STOCK COMPANY |
+| INFINITY | 9730866 | ABS | builder / yard, deadweight, owner | 3 | builder / yard: CSBC CORPORATION, TAIWAN; deadweight: 21512; owner: CONTINENT MARITIME, S.A. |
+| MARLA TIGER | 9932933 | ABS | builder / yard, deadweight, owner | 3 | builder / yard: IMABARI SHIPBUILDING CO., LTD.; deadweight: 22396; owner: ABBEY MARINE INC. |
+| MELINA | 9401075 | RINA | builder / yard, deadweight, owner | 3 | builder / yard: SAMSUNG HEAVY INDUSTRIES CO., LTD. (Geoje); deadweight: 50716; owner: CJV 1 LLC |
+| PONTRESINA | 9334521 | ABS | builder / yard, deadweight, owner | 3 | builder / yard: JURONG SHIPYARD PTE LTD; deadweight: 32949; owner: MS PONTRESINA GMBH & CO. KG |
+| SL FALCON | 9395020 | ABS | builder / yard, deadweight, owner | 3 | builder / yard: ZHEJIANG OUHUA SHIPBUILDING CO., LTD.; deadweight: 18993; owner: XIANG I9 INTERNATIONAL SHIP LEASE CO., LIMITED |
+| SL HAWK | 9395111 | ABS | builder / yard, deadweight, owner | 3 | builder / yard: ZHEJIANG OUHUA SHIPBUILDING CO., LTD.; deadweight: 18973; owner: YAMATOGAWA RIVER SHIPPING LIMITED |
+| SPYROS V | 9453365 | RINA | builder / yard, deadweight, owner | 3 | builder / yard: JIANGSU YANGZIJIANG SHIPBUILDING CO., LTD.; deadweight: 49892; owner: CJV 2 LLC |
+
+Notes:
+
+- **Not added as owners (rule: leasing and single-ship companies are not owners):** SL FALCON (9395020) owner XIANG I9 INTERNATIONAL SHIP LEASE CO., LIMITED is a ship-lease company; CRYSTAL A (9799915) owner is MASTER AND OWNER OF MV CRYSTAL A GRAMERCY SHIPPING PTE. LTD., a single-ship company; MELINA (9401075) owner CJV 1 LLC and SPYROS V (9453365) owner CJV 2 LLC look like single-ship vehicles. These are recorded here, not as Wikidata owner lines, until the operator and owner question is settled.
+- **Conflict:** EA BREEZE (9366512) ABS gives design deadweight 12900 t and freeboard deadweight 12485 t. Both are shown; the report does not pick one.
+- **Not found:** TVL Keelung (9698381) has no ABS record.
+- **Class status:** ClassNK pages show classification characters but no class status line, so ClassNK ships have no class status counted here. ABS pages show "Classed".
+- **Flag evidence for later:** the ABS timeline for SL FALCON (9395020) shows the flag changed to Republic of Liberia on 27-May-2026, after Portugal (MAR) from 08-Apr-2021. Check against Equasis when it is available. The ABS timeline for HAIAN ALFA (9967043) shows Viet Nam from 19-Dec-2023.
+- **Former names:** PACIFIC GRACE (9154828) shows former names BRIGHT SILVER and NANTAI DRAGON on ClassNK; check these against the item labels and aliases later.
+- **Links without a ship named:** two Leonardo register links (infoship 24801 and 25015) were sent without the ship name or IMO, so they are not counted.
+
