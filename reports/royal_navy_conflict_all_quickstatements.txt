@@ -303,3 +303,5 @@ Q5491631|P793|Q596643|P585|+1945-06-22T00:00:00Z/11|S854|"https://uboat.net/alli
 Q5491631|P31|Q174736|S854|"https://uboat.net/allies/warships/ship/4575.html"|S813|+2026-12-30T00:00:00Z/11
 Q5491631|P495|Q145|S854|"https://uboat.net/allies/warships/ship/4575.html"|S813|+2026-12-30T00:00:00Z/11
 Q5491631|P2561|mul:"HMS Finisterre"|S854|"https://uboat.net/allies/warships/ship/4575.html"|S813|+2026-12-30T00:00:00Z/11
+Q5491631|P793|Q7497952|P585|+1965-01-01T00:00:00Z/9|S854|"http://britainsnavy.uk/Ships/HMS%20Finisterre/HMS%20Finisterre%20(1945)%20DD%201.htm"|S813|+2026-12-30T00:00:00Z/11
+Q5491631|P137|Q172771|P582|+1965-00-00T00:00:00Z/9|S854|"http://britainsnavy.uk/Ships/HMS%20Finisterre/HMS%20Finisterre%20(1945)%20DD%201.htm"|S813|+2026-12-30T00:00:00Z/11
