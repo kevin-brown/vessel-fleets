@@ -316,4 +316,4 @@ Q5632527|P176|Q2061530|S854|"https://uboat.net/allies/warships/ship/4576.html"|S
 -STATEMENT|Q5632527$184B760A-F79B-4200-9253-E05D2CCDC1B1
 Q5632527|P137|Q172771|P582|+1957-01-24T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/4576.html"|S813|+2026-12-30T00:00:00Z/11
 Q5632527|P137|Q2258261|P580|+1957-01-24T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/4576.html"|S813|+2026-12-30T00:00:00Z/11
-Q5632527|P2561|mul:"Badr"|P137|Q2258261|S854|"https://uboat.net/allies/warships/ship/4576.html"|S813|+2026-12-30T00:00:00Z/11
+Q5632527|P2561|mul:"PNS Badr"|P137|Q2258261|S854|"https://uboat.net/allies/warships/ship/4576.html"|S813|+2026-12-30T00:00:00Z/11
