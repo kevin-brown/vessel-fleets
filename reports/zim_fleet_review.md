@@ -153,6 +153,8 @@ The search matches names, IMO numbers or DNV ids, so it cannot find ships withou
 
 The DNV results show no owner field, so they cannot confirm the ZIM-owned ships.
 
+The DNV register now asks for a sign-in (maritime.dnv.com), and the search pages and API return only the sign-in shell without one. I haven't logged in, so these 13 IMO searches still need a DNV login. Results in the same form as the name search would settle them.
+
 ### ABS Record
 
 [ABS](https://absrecord.eagle.org) returned these ZIM-named ships in a search for "ZIM". Each one matches the IMO number in our list or in the IACS list:
@@ -210,7 +212,7 @@ Most statements in the batch have a single source, so these are the ones to stre
 |---|---|---|
 | 13 self-managed: ZIM New Zealand (9366471), Charleston (9461506), ZIM Virginia (9231808), ZIM Atlantic (9440801), Shenzhen (9461491), Tianjin (9398462), ZIM Australia (9366445), ZIM Asia (9464716), ZIM Iberia (9431719), ZIM Pacific (9440837), Antwerp (9398448), Ningbo (9398400), San Diego (9398412) | EU MRV, which shows the managing company, not the operator | ZIM's 20-F fleet and charter notes on sec.gov (open it in a browser); Equasis company history |
 | 27 Seaspan ships (added as new items) | Seaspan's fleet page | Seaspan's annual report and charter releases; ZIM's releases; Equasis |
-| ZIM Vietnam (9244922), Vulpecula (9430789), ZIM America (9244934), Vela (9406180) | Costamare's 20-F charter table (PDF p. 47, as of 24 February 2026) names ZIM as charterer for all four | Equasis, for the IMO match on Vela and Vulpecula |
+| ZIM Vietnam (9244922), Vulpecula (9430789), ZIM America (9244934), Vela (9406180) | Costamare's 20-F charter table (PDF p. 47, as of 24 February 2026) names ZIM as charterer for all four. The batch adds it as a second reference on each operator statement | Equasis, for the IMO match on Vela and Vulpecula |
 
 The Korean Register also shows ZIM as manager of Antwerp and San Diego. Like EU MRV, that shows management, not operation.
 
@@ -253,7 +255,7 @@ Costamare's older fleet table (PDF p. 93) also lists Yantian I, ex Zim Yantian (
 
 ## ZIM Virginia: ABS detail page
 
-`reports/next_quickstatements.txt` has 8 commands from the ABS detail page for ZIM Virginia (9231808). It adds the following, each with an ABS reference:
+`reports/next_quickstatements.txt` has 12 commands. The first 8 come from the ABS detail page for ZIM Virginia (9231808), and the last 4 add a second reference to the operator statements (see Costamare below). The 8 Virginia commands add the following, each with an ABS reference:
 
 - **Builder yard number:** 1388, as a qualifier on the existing Hyundai Heavy Industries builder statement.
 - **Date built:** 30 August 2002. We had only the year.
