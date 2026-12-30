@@ -647,3 +647,4 @@ Ships on our list with ZIM in their name, where Wikidata has no current ZIM oper
 | 9973688 | ZIM Mackenzie | MPC Container Ships ASA | Open. Item needed |
 | 9973690 | ZIM Colorado | MPC Container Ships ASA | Open. Item needed |
 - **ZIM Qingdao / Qingdao Star (Q105764351, IMO 9318163):** the item carries IMO 9318163, so it is confirmed. The batch adds ZIM as operator from 2006 to 2023, sourced to the ship-db page (wbn_nr=DNSDC42509010E). That page lists the ZIM Qingdao name for 2006–2023 and Qingdao Star from 2023.
+- **Unknown end dates (preview check, 30 December):** four flag statements already have an end qualifier marked unknown (somevalue): MSC Matera VI UK, Yantian I Greece, Shenzhen Marshall Islands and Shenzhen Hong Kong. The batch removes each unknown end before adding the dated one, so the statements don't end up with two end dates.
