@@ -93,9 +93,9 @@ Checked against the upload snapshot and, for Cadiz and Venetia, the Wikidata ite
 | Q5632881 Inglis | P137 Royal Navy, no start | Missing date | Candidate: start 12 Jan 1944 (uboat.net 5478); `royal_navy_conflict_all_quickstatements.txt` |
 | Q5632881 Inglis | P729 (none) | Missing date | Written: 12 Jan 1944 (uboat.net 5478) in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5977740 Abel P. Upshur | P289 Town-class destroyer (Q2976015) | Conflict, referenced | uboat.net 2231 says Clemson; kept pending decision |
-| Q5977740 Abel P. Upshur | P137 US Navy (Q11220), no dates | Missing dates | Candidate: end 9 Sep 1940 (uboat.net 2231); `royal_navy_conflict_all_quickstatements.txt` |
+| Q5977740 Abel P. Upshur | P137 US Navy (Q11220) | Sourced | uboat.net 2231 gives the US Navy operator and the end 9 Sep 1940; lines in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5977740 Abel P. Upshur | P137 Royal Navy (Q172771), no dates | Missing dates | Candidate: start 9 Sep 1940 (uboat.net 2231); `royal_navy_conflict_all_quickstatements.txt` |
-| Q5977740 Abel P. Upshur | P137 United States Coast Guard (Q11224), no dates | Unsourced | Candidate: start 5 Nov 1930 and end 21 May 1934 (uboat.net 2231, loan as CG-15); lines in `royal_navy_conflict_all_quickstatements.txt` |
+| Q5977740 Abel P. Upshur | P137 United States Coast Guard (Q11224) | Sourced | uboat.net 2231 gives the operator and the loan as CG-15, 5 Nov 1930 to 21 May 1934; lines in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5977740 Abel P. Upshur | P730 Aug 1945 | Replaced | 9 Sep 1940 (uboat.net 2231) in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5977740 Abel P. Upshur | P729 23 Nov 1920 | Sourced | uboat.net 2231 commissioned 23 Nov 1920; line in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5634896 Wakeful | P289 Type 15 frigate (Q3486743) | Unsourced | Not covered by uboat.net (F 159 decision open) |
