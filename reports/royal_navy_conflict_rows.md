@@ -192,6 +192,11 @@ Checked against the upload snapshot and, for Cadiz and Venetia, the Wikidata ite
 | Q2608867 Nigeria | P176 builder (Q763052), P1071 location (Q7962191), P1366 (Q5969576) | Labels to check | uboat.net 4029 gives Vickers Armstrong (Newcastle-on-Tyne) and Parsons. The labels and P1366 property are not confirmed yet |
 | Q2608867 Nigeria | P607 World War II (Q362) | Unsourced | uboat.net 4029 does not state the conflict directly. Decision needed, as for Mauritius |
 | Q1748965 Upholder | P289 U-class submarine (Q2663305) | Unsourced | uboat.net 3535 supports it; candidate in `royal_navy_conflict_all_quickstatements.txt` |
+| Q1748965 Upholder | P793 keel laying 30 Oct 1939, launch 8 Jul 1940, commissioning 31 Oct 1940 | Sourced | uboat.net 3535 gives these dates, which match the item. Reference-only lines in `royal_navy_conflict_all_quickstatements.txt` |
+| Q1748965 Upholder | P137 Royal Navy end 14 Apr 1942 | Sourced | uboat.net 3535 gives Lost 14 Apr 1942. The item already has uboat.net 3535 as a reference |
+| Q1748965 Upholder | P495 United Kingdom (Q145), P2561 HMS Upholder | Sourced | uboat.net 3535 (Barrow-in-Furness, U.K.; HMS Upholder (N 99)). Reference-only lines in `royal_navy_conflict_all_quickstatements.txt` |
+| Q1748965 Upholder | P793 event Q906512 on 14 Apr 1942 | Labels to check | uboat.net 3535 gives the loss on 14 Apr 1942. The event label and the coordinate qualifier are not confirmed yet |
+| Q1748965 Upholder | P31 Q2811, P176 Q763052, P1071 Q671892 | Labels to check | uboat.net 3535 gives Submarine, Vickers Armstrong (Barrow-in-Furness). The labels are not confirmed yet |
 | Q19840197 Oberon | P289 Odin-class submarine (Q531597) | Unsourced | uboat.net 3391 (class O) supports it; candidate in `royal_navy_conflict_all_quickstatements.txt` |
 | Q19840197 Oberon | P729 and P730 (none) | Missing dates | Written: 24 Aug 1927 and 5 Jul 1944 (uboat.net 3391) in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5478533 Saintes | P289 Battle-class destroyer (Q2519420) | Unsourced | uboat.net 4582 supports it; candidate in `royal_navy_conflict_all_quickstatements.txt` |

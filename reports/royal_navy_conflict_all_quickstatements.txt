@@ -278,3 +278,8 @@ Q2608867|P793|Q14592615|S854|"https://uboat.net/allies/warships/ship/4029.html"|
 Q2608867|P793|Q14592615|S854|"https://www.naval-history.net/xGM-Chrono-06CL-HMS_Nigeria.htm"|S813|+2026-12-30T00:00:00Z/11
 Q2608867|P793|Q596643|S854|"https://www.naval-history.net/xGM-Chrono-06CL-HMS_Nigeria.htm"|S813|+2026-12-30T00:00:00Z/11
 -STATEMENT|Q2608867$AED6B3B5-0B69-4F2B-8B66-CC6F1A9D2977
+Q1748965|P793|Q14592615|S854|"https://uboat.net/allies/warships/ship/3535.html"|S813|+2026-12-30T00:00:00Z/11
+Q1748965|P793|Q596643|S854|"https://uboat.net/allies/warships/ship/3535.html"|S813|+2026-12-30T00:00:00Z/11
+Q1748965|P793|Q14475832|S854|"https://uboat.net/allies/warships/ship/3535.html"|S813|+2026-12-30T00:00:00Z/11
+Q1748965|P495|Q145|S854|"https://uboat.net/allies/warships/ship/3535.html"|S813|+2026-12-30T00:00:00Z/11
+Q1748965|P2561|mul:"HMS Upholder"|S854|"https://uboat.net/allies/warships/ship/3535.html"|S813|+2026-12-30T00:00:00Z/11
