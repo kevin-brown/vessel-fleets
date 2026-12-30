@@ -280,9 +280,9 @@ Lookups run: VesselFinder (lead only), DNV, Lloyd's Register, US Coast Guard PSI
 
 | Ship | Code | IACS IMOs | Next step |
 |---|---|---|---|
-| STAR VOYAGER | SV1 | 9754795 (KR) and 9968334 (NKK) | Two or more ships share this name. Settle with an AIS or call-sign match, or the operator's schedule. |
-| VALOR | VQL | 9258179 (NV), 9628154 (NV) and 9993717 (BV) | Two or more ships share this name. Settle with an AIS or call-sign match, or the operator's schedule. |
-| MACKENZIE | ZB7 | 9703588 (BV) and 9973688 (NV) | Two or more ships share this name. Settle with an AIS or call-sign match, or the operator's schedule. |
+| STAR VOYAGER | SV1 | 9754795 (KR) and 9968334 (NKK) | Candidate 9754795: KR record shows a container ship, Korea flag, built 2016. 9968334 is a bulk carrier (ClassNK, Panama, built 2024). Confirm with the operator's schedule before use. |
+| VALOR | VQL | 9258179 (NV), 9628154 (NV) and 9993717 (BV) | Candidate 9628154: DNV record shows a container ship, Malta flag, built 2013, Costamare-managed. 9258179 is a tanker (DNV, Liberia, 2004) and 9993717 a charter yacht (BV, Cayman Islands, 2025). Confirm with the operator's schedule before use. |
+| MACKENZIE | ZB7 | 9703588 (BV) and 9973688 (NV) | Candidate 9973688: DNV record shows a container ship, Madeira flag, built 2024, 65,922 dwt. 9703588 is a bulk carrier (BV, Liberia, 2016). Confirm with the operator's schedule before use. |
 | GREEN VIEW | BWX | none | Try AIS, former names or the operator's list. |
 | HONOR GLORY | VSA | none | Try AIS, former names or the operator's list. |
 | JIA DE | ZFY | none | Try AIS, former names or the operator's list. |
@@ -298,6 +298,26 @@ Lookups run: VesselFinder (lead only), DNV, Lloyd's Register, US Coast Guard PSI
 | TAVRIYA 5 | TYI | none | Try AIS, former names or the operator's list. |
 
 The 13 unmatched queue ships include five barges (names ending in BARGE), which may not be class-listed. The seven EconDB ships with no IMO and no IACS match are in section 3.
+
+### 4c. Register records supplied for the GISIS ships
+
+GISIS ship particulars give each ship's name and flag history with effective dates. Dates are as GISIS shows them. Wikidata is checked separately, and the lines will follow in the batch file.
+
+| Ship | IMO | Names, newest first (effective) | Flags, newest first (effective) | Wikidata item |
+|---|---|---|---|---|
+| ROTTERDAM | 9398450 | ROTTERDAM (2024-02); Zim Rotterdam (2010-03) | Liberia (2010-03) | Q83592471, to confirm |
+| SHANGHAI | 9305570 | SHANGHAI (2025-07); Zim Shanghai (2022-07); Cosco Guangzhou (2006-02) | Malta (2015-08); Greece (2006-02) | Q1024166 |
+| YANTIAN I | 9305582 | YANTIAN I (2025-01); Zim Yantian (2022-06); Cosco Ningbo (2006-03) | Malta (2015-09); Greece (2006-03) | Q52375137 |
+| MONACO | 9389708 | MONACO (2024-02); Zim Monaco (2009-01) | Malta (2009-01) | No item (new item needed) |
+| TAMPA I | 9196840 | TAMPA I (2024-07); Zim Tampa (2021-11); Kobe (2020-05); Maersk Kobe (2007-12); Safmarine Himalaya (2003-06); Sealand Virginia (2000-07) | Liberia (2019-06); Malta (2013-07); Greece (2000) | Q83488297 |
+| QINGDAO STAR | 9318163 | QINGDAO STAR (2023-10); Zim Qingdao (2006-08) | Marshall Islands (2023-10); Israel (2019-07); Liberia (2006-08) | Q105764351, to confirm |
+| MSC MATERA VI | 9189354 | MSC MATERA VI (2025-10); Dimitris Y (2024-04); Zim Europe (2021-04); Dimitris Y (2015-04); Nedlloyd Hudson (2006-02); P&O Nedlloyd Hudson (2000-05) | Liberia (2015-04); United Kingdom (2000-02); Netherlands (2000) | Q52347133 |
+| TORRANCE | 9218650 | TORRANCE (2024-03); Zim Haifa (2021-08); Torrance (2020-12); APL England (2001) | Liberia (2020-12); Singapore (2001) | Q83489284, to confirm |
+| SANTA LINEA | 9290555 | SANTA LINEA (2025-11); Zim Newark (2022-03); Santa Linea (2019-02); MSC Chicago (2005-11) | Germany (2014-05); Liberia (2007-05); Germany (2005-11) | Q6717719 |
+| KINGSTON | 9389693 | KINGSTON (2023-06); Zim Kingston (2017-05); OOCL Istanbul (2013-09); Zim Kingston (2008-11) | Malta (2008-11) | Q85978601 |
+| ESL MUNDRA | 9200706 | ESL MUNDRA (2025-06); Pusan (2024-04); Zim Pusan (2022-06); Conti Stockholm (2014-09); Hanjin Athens (2004-12); YM Athens (2003-02); Hanjin Athens (2000-09); Conti Fremantle (1999-10) | Liberia (2020-04); MAR Portugal (2017-07); Germany (2002-07); Liberia (2000-09); Panama (2000) | Q52349107 |
+
+SANTA LINEA resolves the held name conflict for 9290555: GISIS gives SANTA LINEA as the current name, which matches DNV. The Wikidata label ZIM Newark and official name MSC Chicago need correcting.
 
 ## 5. Manual lookups still needed
 
