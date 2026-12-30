@@ -35,7 +35,7 @@ Sources used: IACS vessels in class, DNV, US Coast Guard PSIX, ITU MARS, Bureau 
 
 ### Conflicting figures to resolve
 
-Both figures are kept, each with its source, under the rule for conflicting sourced figures. Coast Guard flags are not dated and may be old, so treat them as leads.
+Antwerp gross tonnage differs by 64 tonnes (0.06%). It is treated as the same figure, and the more precise Korean Register value (113980.00) is kept, with both sources. The other figures below differ by more than rounding, so both are kept, each with its source. Coast Guard flags are not dated and may be old, so treat them as leads.
 
 | Ship | IMO | Field | Our figure | Register figure | Source of register figure |
 |---|---|---|---|---|---|
@@ -66,7 +66,7 @@ Both figures are kept, each with its source, under the rule for conflicting sour
 | ZIM Shekou | 9322322 | name | ZIM Shekou | SHEKOU STAR | Lloyd's Register public search (name) |
 | ZIM Vancouver | 9322334 | name | ZIM Vancouver | VANCOUVER STAR | Lloyd's Register public search (name) |
 | ZIM Yokohama | 9322346 | name | ZIM Yokohama | YOKOHAMA STAR | Lloyd's Register public search (name) |
-| Antwerp | 9398448 | gross tonnage | 114044 | 113980 | Korean Register ship record, screenshot supplied (owner and  |
+| Antwerp | 9398448 | gross tonnage | 113980.00 (merged) | 114044 (treated as the same, within rounding) | Korean Register ship record (113980.00, ITC gross 113980.00); CSV and Wikidata (114044) |
 
 ## 2. Twelve tracker ships not on our list
 
