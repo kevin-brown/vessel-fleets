@@ -339,6 +339,24 @@ ZIM vessel codes match across files. The Halifax code for Jamaica (ZLD) and Carm
 
 Four of the five ships in the table are needed before any new item can be made, because a new item needs an IMO and an operator source. The source address for these dumps is still needed too.
 
+## ZIM schedules: ten more ports in China and Chile
+
+Ten ports, 271 calls, in eleven files. Changzhou comes in two pages: one file has 100 of its 125 rows and the other has the remaining 25, and both are counted. The Abidjan, Halifax, Belize City, Vancouver and Prince Rupert files in this upload repeat the earlier eight-dump batch line for line (checked item by item), so they add nothing.
+
+Ports: Fangcheng (GX), Fangcun, Doumen (GD), Beijiao (GD), Dalian (LN), Dafeng, Changzhou (JS), Changshu (JS), Lirquen (Chile) and San Antonio (Chile). The same method applies: a call with no partner voyage is ZIM's.
+
+- **ZIM-only, not on our list, needing lookups:**
+
+  | Ship (vessel code) | Ports and line | ZIM calls | IMO |
+  |---|---|---|---|
+  | Fengcheng Hong Kong Barge (FH7) | Beijiao, Doumen, Fangcheng, Fangcun; S. China including Pearl River Delta | 48 | None in any file. Not in the ETA feed |
+  | Zhaoqing Hong Kong Barge (ZE9) | Beijiao, Fangcheng; same line | 18 | None in any file. Not in the ETA feed |
+
+  Both are barges, not sea-going ships, and inland barges often have no IMO number. Look them up by name and call sign, and check the registry for another identifier, such as an official number or MMSI. A ship with no IMO fails the spider's `require_imo` filter, so decide how to handle barges before any batch is written.
+
+- **Mixed, not decided (4):** Lakonia (XZ2; Lirquen and San Antonio, 2 ZIM and 8 partner calls), X-Press Mekong (XM4; Lirquen and San Antonio, 4 and 6), Yuandaweilai (OQG; Dalian, 4 and 3), and Shungang 2688 (NB4; Changzhou, 6 and 5).
+- **Partner-only, excluded (29 Chinese ships, plus Myd Shenzhen at Chile):** every call has a partner voyage. These are the Yangtze and coastal feeders: Puruiyonghang, De Feng 201, Rong Mao 3, Cosco Fos, Yuandashidai, Xin Yuan He 9, Xin Yang Shan 1, Zhong Cheng 26 and 19, Zhong Yi Ji Tong, Zhong Yi Ze Tai, Zhong Yi Run Da, Zhong Yi Run Jiang, Qiankun02, De Jin 7, Puhai 213, Puhai 215, Da Xin 7, Jiang Yuan Ji 6, Shun Ze 1, Shi Lian Da Chang Jiang 1, Wu Xiang 76, Tian Yi Fa Zhan, Shunyun Zhixing, Yangshanji01, Fei Li Da 1, Fei Li Da 2, Jinyuanronghe and Heng Long 16.
+
 ## Closing the gap: target and plan
 
 **Target:** the ZIM 20-F for 2025 (filed 2026) reports **128 ships** at 31 December 2025, and still 128 at 1 March 2026: **115 container ships and 13 car carriers**. It owns 16 container ships and charters 112 (99 container, 13 car carriers).
