@@ -60,7 +60,7 @@ Checked against the upload snapshot and, for Cadiz and Venetia, the Wikidata ite
 | Q10335143 Fort York | Label HMCS Fort York; aliases HMS Mingan and HMCS Mingan | Unsourced | Label becomes Fort York and both Mingan aliases are removed (`royal_navy_fort_york_corrections.txt`) |
 | Q10335143 Fort York | P730 1971 | Unsourced | uboat.net 3202 gives no end date |
 | Q10335143 Fort York | P879 A 527 | Sourced | Archived hidrografico.pt page (`royal_navy_fort_york_portugal_source.txt`) |
-| Q10335143 Fort York | P879 F 470 | Unsourced, kept | Not in the decision; J 119 is being added |
+| Q10335143 Fort York | P879 F 470 | Removal | Decided by user: F 470 was assigned to NRP Afonso de Albuquerque (en.wikipedia.org/wiki/NRP_Afonso_de_Albuquerque_%281934%29); removal in `royal_navy_fort_york_f470.txt` |
 | Q10335143 Fort York | P879 J19 | Removal | Decided by user; removal in `royal_navy_fort_york_j19.txt` |
 | Q1185743 Thomas | P289 Town-class destroyer (Q2976015) | Unsourced | uboat.net 5886 supports it |
 | Q1185743 Thomas | P137 US Navy (Q11220), no dates | Missing dates | Candidate: end 23 Sep 1940 (uboat.net 2220); `royal_navy_multi_operator_dates_candidates.txt` |
