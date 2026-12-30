@@ -672,7 +672,7 @@ Every ship with an IMO in our data was looked up in each register that could be 
 | [DNV vessel register](https://vesselregister.dnv.com) | 48 DNV-class ships | 48 | Automatic, by IMO | Owner, manager, yard, dimensions, flag, call sign. Carmel I and Mississippi were added this round. The register answered without a sign-in this time |
 | [US Coast Guard PSIX](https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx) | 74 | 74 | Automatic, by IMO | Call sign, flag, convention length and breadth, tonnage, dead weight. Records are never cleared, so the flag and certificate dates need checking |
 | [ITU MARS](https://mmsapp.itu.int/mmsapp/ShipStation/list) | 74 | 45 | Automatic, by IMO | MMSI and call sign. The 29 without a record are not in the ITU list |
-| [Bureau Veritas fleet search](https://marine-offshore.bureauveritas.com/bv-fleet/) | 2 | 2 | Automatic, by IMO | Flag and ship type only |
+| [Bureau Veritas fleet search](https://marine-offshore.bureauveritas.com/bv-fleet/) | 2 | 2 | Automatic, by IMO; plus the ZIM search (page 1 of 3, uploaded) | Flag, ship type and status only |
 | [ClassNK](https://www.classnk.or.jp/register/regships/regships.aspx) | 3 | 3 | Manual: ship record, from screenshots supplied | Owner, management company, tonnage, dimensions, build date and yard. The automatic IMO search returned no result |
 | [ABS Record](https://absrecord.eagle.org) | 8 | 8 | Manual: details pages, from screenshots supplied | Class, call sign, flag, official number, port, builder, dates, dimensions, tonnage. The Owner tab is still needed. The ABS search asks for a CAPTCHA, so this was not automated |
 | [Lloyd's Register public search](https://www.lr.org/en/about-us/who-we-are/lr-ships-in-class/) | 12 | 11 | Automatic, by IMO (public search, no login or CAPTCHA) | IMO, name, class status, registered owner, build date, flag and type. The ClassDirect record (classification and survey detail) is behind a paywall. Four Star returned nothing by IMO |
@@ -813,12 +813,31 @@ Source: Korean Register ship record, screenshots supplied. Survey status is only
 
 ### Bureau Veritas
 
-[Bureau Veritas fleet search](https://marine-offshore.bureauveritas.com/bv-fleet/). The fleet search gives only flag and type. Owner, yard and dimensions need the full record
+[Bureau Veritas fleet search](https://marine-offshore.bureauveritas.com/bv-fleet/). The fleet search gives only flag, type and status. Owner, yard and dimensions need the full record. Shenzhen was not on page 1 of the ZIM search, and pages 2 and 3 were not supplied
 
 | Ship | IMO | Missing information |
 |---|---|---|
 | Charleston | 9461506 | owner, manager (register), builder / yard |
 | Shenzhen | 9461491 | owner, manager (register), builder / yard |
+
+### Bureau Veritas search for ZIM (page 1 of 3)
+
+Source: BV fleet search for "ZIM", uploaded as a text file (page 1 of 3, 24 results in all; 10 rows per page). The flag column was blank on the page for every row. Pages 2 and 3 were not supplied.
+
+| BV code | Ship name | IMO | BV status | BV type | On our list |
+|---|---|---|---|---|---|
+| 44157Y | AZIMUT | – | SNC in service | – | no |
+| 00139D | BOZKURT | 9171371 | Active | General cargo ship | no |
+| 36450W | CARMEL I | 9395927 | Classed by another class society | – | yes |
+| 33624A | CHARLESTON | 9461506 | Active | Container ship | yes |
+| 46348F | CONDOR | 9960552 | Classed by another class society | – | yes |
+| 38876J | DON ZIMMANI | – | SNC in service | General cargo vessel | no |
+| 38877K | DON ZIMMANI II | – | SNC in service | General cargo vessel | no |
+| 47547J | HAWK I | 9960564 | Classed by another class society | – | yes |
+| 52871V | KAZIM DADAYLI | 9984417 | Active | Bulk carrier | no |
+| 24343M | MERKUR ARCHIPELAGO | 9456977 | Classed by another class society | – | no |
+
+Four of the rows are ships on our list: Carmel I, Condor and Hawk I are classed by another society (IACS shows DNV for all three), and Charleston is active with BV. Bozkurt, Kazim Dadayli and Merkur Archipelago are not on our list; their names do not contain ZIM, so the match is probably on the company (the page does not say), and the company should be checked before any of them is added. Azimut and Don Zimmani I and II have no IMO on the page.
 
 ### Not in IACS
 
