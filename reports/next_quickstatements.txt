@@ -3,3 +3,33 @@ Q6717715|P4519|133086U191118|S854|"https://vesselregister.dnv.com/vesselregister
 Q52375731|P4519|50769U191118|S854|"https://www.classnk.or.jp/register/regships/one_dsp.aspx?imo=9324849"|S1476|en:"ClassNK register: NAVIOS AMARILLO (IMO 9324849)"|S813|+2026-12-30T00:00:00Z/11
 Q52375742|P4519|50608U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/G107197"|S1476|en:"DNV vessel register: NAVIOS INDIGO (IMO 9324875)"|S813|+2026-12-30T00:00:00Z/11
 Q52378348|P4519|67518U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/27792"|S1476|en:"DNV vessel register: SEASPAN EMERALD (IMO 9407134)"|S813|+2026-12-30T00:00:00Z/11
+CREATE
+LAST|Len|"Agate"
+LAST|P31|Q11446|S854|"https://vesselregister.dnv.com/vesselregister/details/114822"|S1476|en:"DNV vessel register: AGATE (IMO 1100637)"|S813|+2026-12-30T00:00:00Z/11
+LAST|P458|"1100637"|S854|"https://vesselregister.dnv.com/vesselregister/details/114822"|S1476|en:"DNV vessel register: AGATE (IMO 1100637)"|S813|+2026-12-30T00:00:00Z/11
+LAST|P4519|87342.5U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/114822"|S1476|en:"DNV vessel register: AGATE (IMO 1100637)"|S813|+2026-12-30T00:00:00Z/11
+CREATE
+LAST|Len|"Garnet"
+LAST|P31|Q11446|S854|"https://vesselregister.dnv.com/vesselregister/details/114823"|S1476|en:"DNV vessel register: GARNET (IMO 1100649)"|S813|+2026-12-30T00:00:00Z/11
+LAST|P458|"1100649"|S854|"https://vesselregister.dnv.com/vesselregister/details/114823"|S1476|en:"DNV vessel register: GARNET (IMO 1100649)"|S813|+2026-12-30T00:00:00Z/11
+LAST|P4519|87329.1U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/114823"|S1476|en:"DNV vessel register: GARNET (IMO 1100649)"|S813|+2026-12-30T00:00:00Z/11
+CREATE
+LAST|Len|"Monaco"
+LAST|P31|Q11446|S854|"https://vesselregister.dnv.com/vesselregister/details/27455"|S1476|en:"DNV vessel register: MONACO (IMO 9389708)"|S813|+2026-12-30T00:00:00Z/11
+LAST|P458|"9389708"|S854|"https://vesselregister.dnv.com/vesselregister/details/27455"|S1476|en:"DNV vessel register: MONACO (IMO 9389708)"|S813|+2026-12-30T00:00:00Z/11
+LAST|P4519|50775U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/27455"|S1476|en:"DNV vessel register: MONACO (IMO 9389708)"|S813|+2026-12-30T00:00:00Z/11
+CREATE
+LAST|Len|"Oleander"
+LAST|P31|Q11446|S854|"https://vesselregister.dnv.com/vesselregister/details/37743"|S1476|en:"DNV vessel register: OLEANDER (IMO 9827334)"|S813|+2026-12-30T00:00:00Z/11
+LAST|P458|"9827334"|S854|"https://vesselregister.dnv.com/vesselregister/details/37743"|S1476|en:"DNV vessel register: OLEANDER (IMO 9827334)"|S813|+2026-12-30T00:00:00Z/11
+LAST|P4519|6884U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/37743"|S1476|en:"DNV vessel register: OLEANDER (IMO 9827334)"|S813|+2026-12-30T00:00:00Z/11
+CREATE
+LAST|Len|"Mackenzie"
+LAST|P31|Q11446|S854|"https://vesselregister.dnv.com/vesselregister/details/44819"|S1476|en:"DNV vessel register: MACKENZIE (IMO 9973688)"|S813|+2026-12-30T00:00:00Z/11
+LAST|P458|"9973688"|S854|"https://vesselregister.dnv.com/vesselregister/details/44819"|S1476|en:"DNV vessel register: MACKENZIE (IMO 9973688)"|S813|+2026-12-30T00:00:00Z/11
+LAST|P4519|65922U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/44819"|S1476|en:"DNV vessel register: MACKENZIE (IMO 9973688)"|S813|+2026-12-30T00:00:00Z/11
+CREATE
+LAST|Len|"Colorado"
+LAST|P31|Q11446|S854|"https://vesselregister.dnv.com/vesselregister/details/44820"|S1476|en:"DNV vessel register: COLORADO (IMO 9973690)"|S813|+2026-12-30T00:00:00Z/11
+LAST|P458|"9973690"|S854|"https://vesselregister.dnv.com/vesselregister/details/44820"|S1476|en:"DNV vessel register: COLORADO (IMO 9973690)"|S813|+2026-12-30T00:00:00Z/11
+LAST|P4519|65924U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/44820"|S1476|en:"DNV vessel register: COLORADO (IMO 9973690)"|S813|+2026-12-30T00:00:00Z/11
