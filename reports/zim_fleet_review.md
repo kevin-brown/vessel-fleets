@@ -691,6 +691,20 @@ The schedules list 261 vessel codes on partner voyages (a sailing by another lin
 - **Not container ships:** CAMPECHE BAY, SEABOARD SUN, GLS 07, LONG SON 02, MEKONG 22, MEKONG 28, NEWPORT CYPRESS 96, PHUOC LONG 6 and SHUN ZE 1 are a general cargo ship, a Ro-Ro, or a fishing vessel. They are probably wrong matches or feeder vessels, so check them before use.
 - **Not added to the QuickStatements batch.** Partner ships are not ZIM ships. A partner ship joins the list only once a charter or operator source says so.
 
+## ABS owner tab: five screenshots (30 Dec 2026)
+
+ABS's owner tab gives the registered owning company for each classed ship. The five pages below were read from screenshots. ABS still shows Panda 006 as "Classed" and "In Operation", so ABS does class it, and the owner tab was not empty. The EU MRV cross-check uses the 2024 and 2025 reports.
+
+| Ship | IMO | ABS registered owning company | ABS flag, port | MRV company (2024 / 2025) | Notes |
+|---|---|---|---|---|---|
+| NINGBO | 9398400 | ZIM INTEGRATED SHIPPING SERVICES LTD. | Liberia, Monrovia | ZIM NINGBO LP / ZIM NINGBO LP | Owner is the operating company, not a single-ship LP. |
+| TIANJIN | 9398462 | ZIM TIANJIN LP | Liberia, Monrovia | ZIM TIANJIN LP / ZIM TIANJIN LP | Single-ship LP. Not added as owner under the rules. |
+| PANDA 006 (ZIM Alabama on our list) | 9677026 | KEA MARITIME CORP. | Liberia, Monrovia | KEA MARITIME CORPORATION / KEA MARITIME CORPORATION | KEA was already the DoC holder in the 2024 report, so the ABS owner does not show a recent sale. Its 2025 CO2 total is about double the 2024 total. Whether ZIM still operates the ship is not settled by these sources. |
+| ZIM VIRGINIA | 9231808 | YMIR INTERNATIONAL LIMITED | Israel, Haifa | ZIM Integrated Shipping Services / same | Single-ship company. Not added as owner under the rules. Its operator statement is already in the QS batch. |
+| ZIM WILMINGTON | 9699115 | SELENE RO LTD | Singapore | not in the 2024 or 2025 MRV files scanned | Single-ship company. Not added as owner under the rules. |
+
+Still open from ABS: ZIM Aries 9963217, ZIM Gemini 9963229 and ZIM Scorpio 9963231 need their owner tabs. Owner data from ABS is recorded here only. Under the fleet-review rules, owners are ignored for the operator list, and single-ship companies are not added as owners.
+
 ## Register lookups: what each register returned
 
 Every ship with an IMO in our data was looked up in each register that could be queried without a login or a CAPTCHA. The IMOs are the 74 in the [IACS list](https://iacs.org.uk/membership/vessels-in-class) section above. The 66 queue ships have no IMO, so no register could be searched for them.
