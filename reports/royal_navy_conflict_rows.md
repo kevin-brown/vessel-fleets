@@ -76,7 +76,7 @@ Checked against the upload snapshot and, for Cadiz and Venetia, the Wikidata ite
 | Q5631224 Affleck | P2561 USS Oswald, HMS Affleck | Unsourced | Navsource DE-71 page gives both names; reference-only lines in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5631224 Affleck | P31 frigate (Q161705) | Sourced | uboat.net 5885 gives type Frigate; line in `royal_navy_conflict_all_quickstatements.txt`. Navsource calls it a destroyer escort, which is a different type |
 | Q5631224 Affleck | P137 Royal Navy, no start | Missing date | Candidate: start 17 Sep 1943 (uboat.net 5885); `royal_navy_conflict_all_quickstatements.txt` |
-| Q5631224 Affleck | P137 Royal Navy end Aug 1945 | Unsourced | Not on uboat.net |
+| Q5631224 Affleck | P137 Royal Navy end Aug 1945 | Replaced | Navsource DE-71 page gives "17 September 1945: Struck from the NVR"; the end is set to 17 Sep 1945 with Navsource as source (removes the month-only August date). uboat.net's end-of-service field is blank. Lines in `royal_navy_conflict_all_quickstatements.txt`; the striking date is taken as the end of service |
 | Q5631224 Affleck | P137 US Navy end 24 Jan 1947 | Sourced | Already on Wikidata with a Navsource reference (archives/06/071.htm), checked live; no line needed |
 | Q5631224 Affleck | P729 29 Sep 1943 | Replaced | 17 Sep 1943 (uboat.net 5885) in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5632881 Inglis | P289 Evarts-class destroyer escort (Q1381563) | Unsourced | Not on uboat.net; decision needed |
