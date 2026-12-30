@@ -369,26 +369,83 @@ Points for the batch:
 - ZIM Asia's Marshall Islands MMSI (538090522) needs an end date of 2022-03 and an ITU reference. ITU has no page URL on our list, so that line is blocked until a reference is found.
 - The new flag and name periods need the Wikidata items for Panama and for GISIS. The Wikidata API was rate-limited when this was written, so those lines are not in the batch yet.
 
-## 5. Manual lookups still needed
+## 5. Ships that still need data pulls
 
-1. **Equasis substitute** (IHS Sea-web or Miramar, if available): flag history, registered owner and ISM manager for the 74 ships above, since Equasis is blocked this week.
-2. **Operator source** for ZIM Rotterdam (9398450), ZIM Shanghai (9305570) and ZIM Yantian (9305582): a ZIM charter or fleet page for the owners Danaos, RENA Maritime or Marina Maritime.
-3. **Jamaica (9403229)**: IACS names it Zim Luanda; the schedules say JAMAICA (ZLD). A Jamaica flag record or the owner's page would settle it.
-4. **Antwerp (9398448)**: the IACS row says "Reassigned" for Korean Register, but the KR record shows KRS1 and KRM1. The class status is open.
-5. **Four Star (9280835)**: broken up 19 April 2019 (GISIS). Wikidata Q52354063 still lists ZIM as operator and owner. Needs an end date and a demolition date.
-6. **EconDB ZIM tags** (section 3): a source for each ship that ZIM operates it, or removal from the candidate list.
-7. **Ships with no single IACS IMO** (sections 3 and 4b): STAR VOYAGER, VALOR and MACKENZIE each match several IMOs, and 13 queue ships and seven EconDB ships match none. Each needs an AIS match, a call sign or the operator's schedule before an IMO is taken. Nine ships in section 4a have a PSIX or MRV name that conflicts with IACS.
-8. **Older ZIM ships on GISIS** (ZIM Asia, Atlantic, Pacific, Iberia and Jamaica, all 1996–97, 41,507 GT, Liberian flag): their IMOs and status (sold, scrapped or trading).
-9. **Future ships on GISIS** (ZIM Apex, Breakthrough, Crest, Edge, Excellence, Frontier, Genesis, Horizon, Inspiration and Momentum, built 2027–28): IMOs and ZIM operator sources.
-10. **Owner-unknown ships on GISIS** (ZIM Amsterdam, Brittania and Hamburg, 2015): their IMOs and owners.
-11. **Owners not added.** The register owner is a single-ship company, a ship-lease company or a KG named after one ship, so no owner line is drafted: 9200706 (Conti Croce Schiffahrts-GmbH & Co. KG MS "CONTI FREMANTLE"); 9290555 (Kommanditgesellschaft MS "SANTA LINEA" Offen Reederei GmbH & Co.); 9290567 (Kommanditgesellschaft MS "SANTA LORETTA" Offen Reederei GmbH & Co.); 9334521 (MS PONTRESINA GMBH & CO. KG); 9395020 (XIANG I9 INTERNATIONAL SHIP LEASE CO., LIMITED); 9401075 (CJV 1 LLC); 9453365 (CJV 2 LLC); 9481520 (MS "PORTO" GmbH & Co. KG); 9634684 (MS "OCEANA" Schifffahrtsgesellschaft mbH & Co. KG); 9799915 (MASTER AND OWNER OF MV CRYSTAL A GRAMERCY SHIPPING PTE. LTD.). Confirm each before any owner line is written.
-12. **TVL Keelung (9698381)**: no ABS record. Still missing builder, deadweight, manager and owner from another source. VesselFinder lead 11775 dwt (not a reference).
-13. **SL FALCON (9395020) flag**: ABS timeline shows Republic of Liberia from 27-May-2026, after Portugal (MAR) from 8 April 2021. Check the Wikidata flag and Equasis when it is available.
-14. **Pacific Grace (9154828)**: ClassNK lists former names BRIGHT SILVER and NANTAI DRAGON. Check these against the labels and aliases before any rename line.
-15. **Two Leonardo links** (infoship 24801 and 25015) were sent with no ship name or IMO. Say which ships they are for.
-16. **Korean Register and RINA results** (Tiger Gaucho, Melina, Spyros V) were read from screenshots with no page URL. Their fields are counted in section 6, but a Wikidata line needs the register page address first.
+Updated 30 December 2026. This list covers only what is still open after the batch in `reports/next_quickstatements.txt`. Ships whose lines are in the batch have been removed. Each row gives the field still missing and the source to pull it from.
 
-Equasis was not searched, and EconDB pages were not requested in this session. Any EconDB page request should wait at least 10 seconds after the last one.
+### 5a. Ships with no Wikidata item yet
+
+| IMO | Ship (register name) | Register status | Still needed | Source to pull from |
+|---|---|---|---|---|
+| 1020629 | ECO BORA (IACS ABS); PSIX also lists TOMBOY | Two names, two flags | Current name and flag; item | ABS record, PSIX |
+| 1132290 | XIAN FENG JU HE / KEN LOVES HER (PSIX) | No IACS match | Current name, class, item | Lloyd's, ClassNK, PSIX |
+| 7801855 | none | No IACS, PSIX or Lloyd's record | All fields | GISIS, MarineTraffic |
+| 9122332 | VINASHIN LINER 1 (PSIX, Viet Nam) | No IACS match; Wikidata item "Phuc Hung" has a different IMO | Class, owner, and whether to create a new item | GISIS, Vietnam Register |
+| 9164603 | POS YOKOHAMA (IACS KR) | No PSIX record | Flag, owner, item | KR register (screenshot), GISIS |
+| 9322334 | VANCOUVER STAR (Lloyd's, IACS LRS) | GISIS names and flags received | Item, operator (ZIM, once confirmed) | Lloyd's, GISIS (screenshot received) |
+| 9329590 | VOSTOCHNY VOYAGER (IACS KR) | No PSIX or Lloyd's record | Flag, owner, item | KR register (screenshot), GISIS |
+| 9730866 | Santa Marina (IACS ABS) | No PSIX record | Flag, owner, item | ABS record (screenshot), GISIS |
+| 9938949 | ZHONG GU LAN ZHOU (IACS CCS) | No PSIX or Lloyd's record | Flag, owner, item | CCS register, GISIS |
+| 9938951 | ZHONG GU XI AN (IACS CCS) | No PSIX or Lloyd's record | Flag, owner, item | CCS register, GISIS |
+| 9941104 | XIN AN (IACS CCS) | No PSIX or Lloyd's record | Flag, owner, item | CCS register, GISIS |
+| 9960497 | SPARROW / Zim Sparrow (PSIX, IACS NV) | Names differ between IACS and PSIX | Item, GISIS names and flags | GISIS, NV register |
+| 9967043 | HAIAN ALFA (IACS ABS) | No PSIX or Lloyd's record | Flag, owner, item | ABS record (screenshot), GISIS |
+| 9968114 | TOYAMA TRADER (IACS KR) | No PSIX or Lloyd's record | Flag, owner, item | KR register (screenshot), GISIS |
+| 9980708 | PEGASUS GLORY (IACS KR) | No PSIX or Lloyd's record | Flag, owner, item | KR register (screenshot), GISIS |
+| 9974230 | MTT BANGKOK (ClassNK; IACS BV withdrawn) | ClassNK gives owner and deadweight | Item, builder, BV question | BV ship page, GISIS |
+
+### 5b. Ships with an item where data is still missing or in doubt
+
+| IMO | Ship | Still needed | Source to pull from |
+|---|---|---|---|
+| 9401075 | Melina | Deadweight: Wikidata 16,536.4 vs RINA 50,716 | RINA or a second register |
+| 9395020 | As Felicia | Deadweight: Wikidata 18,291.35 vs ABS 18,993. Flag: Liberia from 2026-05-27 per ABS, to check | ABS record, Equasis when available |
+| 9395111 | As Fiorella | Deadweight: Wikidata 18,270.45 vs ABS 18,973 | ABS record |
+| 9398450 | ZIM Rotterdam | Current name, flag, MMSI and former names from GISIS. Wikidata item Q83592471 to confirm | GISIS (screenshot received for name and flag; not yet written) |
+| 9318163 | ZIM Qingdao | Current name, flags and former names from GISIS. Wikidata item Q105764351 to confirm | GISIS (screenshot received; not yet written) |
+| 9218650 | ZIM Haifa / Torrance | Current name, flags and former names from GISIS. Wikidata item Q83489284 to confirm | GISIS (screenshot received; not yet written) |
+| 9154828 | Pacific Grace | Former names BRIGHT SILVER and NANTAI DRAGON to check against Wikidata aliases before any rename line | ClassNK, Wikidata |
+| 9698381 | TVL Keelung | No ABS record. Missing builder, deadweight, manager and owner | Another class register (not yet identified) |
+| 9305570 | ZIM Shanghai | Operator. The DNV manager is Navilands, not ZIM | ZIM fleet or charter page |
+| 9305582 | ZIM Yantian | Operator. The DNV manager is V.Ships Greece, not ZIM | ZIM fleet or charter page |
+| 9398448 | Antwerp | Class status: IACS says "Reassigned", but KR shows KRS1 and KRM1 | KR register |
+| 9280835 | Four Star | Wikidata Q52354063 still lists ZIM as operator and owner; broken up 2019-04-19 needs an end date and a demolition date | Wikidata, GISIS |
+| 9403229 | Jamaica (ZLD) | IACS says Zim Luanda; schedules say JAMAICA (ZLD). Flag record or owner page needed | Jamaica flag record, owner page |
+
+### 5c. ZIM operator lines waiting on the ZIM company item
+
+Owners named ZIM count as the operator, as you directed. The operator lines can't be written until the ZIM company's Wikidata item is confirmed.
+
+| IMO | Ship | Owner | Status |
+|---|---|---|---|
+| 9366445 | ZIM Australia | Zim Australia LP (from 2021-12-28) | Operator line waiting |
+| 9366471 | ZIM New Zealand | Zim New Zealand LP (from 2022-01-18) | Operator line waiting |
+| 9464716 | ZIM Asia | Zim Asia LP (from 2022-03-28) | Operator line waiting |
+| 9398450 | ZIM Rotterdam | ZF Rotterdam LP | Not ZIM-named. Your rule for "ZF" is needed |
+| 9461491 | Shenzhen | ZF Shenzhen LP | Not ZIM-named. Your rule for "ZF" is needed |
+
+### 5d. Lookups the registers cannot answer from here
+
+- **ABS, KR, CCS and NV:** their register pages need a screenshot. ABS and KR results so far come from screenshots, which carry no page address, so their lines need an S248 registry reference once the Wikidata item for each register is confirmed.
+- **Equasis:** blocked this week. It is the substitute source for flag history, owners and managers on the 74 ships in section 1.
+- **EconDB ZIM tags (section 3):** a ZIM source is needed for each ship, or remove it from the candidate list.
+- **Multiple IACS matches:** STAR VOYAGER (9754795 or 9968334) and VALOR (9628154, 9258179 or 9993717) need an AIS match, call sign or operator schedule before an IMO is taken. MACKENZIE was resolved to 9973688 and is in the batch.
+- **GISIS older, future and owner-unknown ships (earlier list items 8 to 10):** these have IMOs or operator sources still to pull.
+- **Leonardo links (infoship 24801 and 25015):** no ship name or IMO was given. Say which ships they are for.
+
+### 5e. Owners not added
+
+The register owner in each case is a single-ship company, a ship-lease company or a KG named after one ship, so no owner line is drafted: 9200706 (Conti Croce Schiffahrts-GmbH & Co. KG MS "CONTI FREMANTLE"); 9290555 (Kommanditgesellschaft MS "SANTA LINEA" Offen Reederei GmbH & Co.); 9290567 (Kommanditgesellschaft MS "SANTA LORETTA" Offen Reederei GmbH & Co.); 9334521 (MS PONTRESINA GMBH & CO. KG); 9395020 (XIANG I9 INTERNATIONAL SHIP LEASE CO., LIMITED); 9401075 (CJV 1 LLC); 9453365 (CJV 2 LLC); 9481520 (MS "PORTO" GmbH & Co. KG); 9634684 (MS "OCEANA" Schifffahrtsgesellschaft mbH & Co. KG); 9799915 (MASTER AND OWNER OF MV CRYSTAL A GRAMERCY SHIPPING PTE. LTD.). Confirm each before any owner line is written.
+
+### 5f. Removed from this list because they are now in the batch
+
+- Deadweight for Santa Linea, Santa Loretta, Navios Amarillo, Navios Indigo and Seaspan Emerald.
+- Six new items from DNV records: Agate, Garnet, Monaco, Oleander, Mackenzie and Colorado.
+- Nine new items from PSIX and ClassNK records: ZIM Aries, ZIM Gemini, ZIM Scorpio, ZIM Bangkok, ZIM Wilmington, Marla Tiger, Mississippi, Elbtower and Kanway Fortune.
+- Flags, names and MMSI dates from GISIS for Aquamarine, Shenzhen, ZIM Asia, ZIM Australia, ZIM Mount Denali, ZIM New Zealand, ZIM USA, ZIM Ruby, ZIM Spinel, Shekou Star, Yokohama Star and EA Baru.
+- Former names for Aquamarine, Shenzhen, ZIM Asia and ZIM Australia. Current-name start dates for 12 ships.
+- New item for Hansung Weihai (1056020) and MSC Licia X (1031226).
+
 
 ## 6. Register lookups
 
