@@ -159,6 +159,7 @@ Checked against the upload snapshot and, for Cadiz and Venetia, the Wikidata ite
 | Q5633197 Lotus | P793 commissioning 1 May 1942 changed to 9 May 1942 | Replaced | uboat.net 5573. Removal and new line in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5633197 Lotus | P793 launch 16 Jan 1942, keel laying 26 Mar 1941, corvette type | Sourced | uboat.net 5573. Reference-only lines in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5633197 Lotus | P289 Flower class corvette (Q404394) | Sourced | User confirmed Q404394 is Flower class corvette; uboat.net 5573 gives Flower class. Reference-only line in `royal_navy_conflict_all_quickstatements.txt` |
+| Q5633197 Lotus | P176 builder (Q16842471) | Sourced | User confirmed the builder. uboat.net 5573 lists Charles Hill & Sons (Bristol), Ailsa Shipbuilding (Troon) and N.E. Marine. Reference-only line in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5631788 Carnarvon Bay | P729 1 Sep 1945 | Replaced | 20 Sep 1945 (uboat.net 271) in `royal_navy_conflict_all_quickstatements.txt` |
 | Q2627556 Mauritius | P729 4 Jan 1940 | Replaced | 1 Jan 1941 (uboat.net 4028) in `royal_navy_conflict_all_quickstatements.txt` |
 | Q2608867 Nigeria | P289 Crown Colony-class light cruiser (Q1141749) | Unsourced | uboat.net 4029 supports it; candidate in `royal_navy_conflict_all_quickstatements.txt` |
