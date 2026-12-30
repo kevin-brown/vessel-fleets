@@ -179,3 +179,4 @@ Q5630545|P879|"D 19"|S854|"https://www.naval-history.net/xGM-Chrono-10DD-51Q-HMS
 Q5630545|P137|Q741691|P580|+1945-10-29T00:00:00Z/11|P582|+1972-04-07T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/4501.html"|S813|+2026-12-30T00:00:00Z/11
 REMOVE_QUAL|Q5630545|P137|Q172771|P582|+1945-09-00T00:00:00Z/10
 Q5630545|P137|Q172771|P582|+1945-10-29T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/4501.html"|S813|+2026-12-30T00:00:00Z/11
+Q5630545|P289|Q3486743|S854|"https://www.naval-history.net/xGM-Chrono-10DD-51Q-HMS_Queenborough.htm"|S1476|en:"HMS Queenborough (G 70), service history"|S813|+2026-12-30T00:00:00Z/11
