@@ -338,13 +338,14 @@ Q5634356|P176|Q1029631|S854|"https://uboat.net/allies/warships/ship/4583.html"|S
 Q5634356|P793|Q14592615|S854|"https://www.naval-history.net/xGM-Chrono-10DD-75Battle-HMS_Sluys.htm"|S813|+2026-12-30T00:00:00Z/11
 Q5634356|P793|Q596643|S854|"https://www.naval-history.net/xGM-Chrono-10DD-75Battle-HMS_Sluys.htm"|S813|+2026-12-30T00:00:00Z/11
 Q5634356|P793|Q14475832|S854|"https://www.naval-history.net/xGM-Chrono-10DD-75Battle-HMS_Sluys.htm"|S813|+2026-12-30T00:00:00Z/11
-Q5634356|P793|Q7497952|S854|"https://www.naval-history.net/xGM-Chrono-10DD-75Battle-HMS_Sluys.htm"|S813|+2026-12-30T00:00:00Z/11
 -STATEMENT|Q5634356$E86162BE-190D-465C-BB9A-B058818FF82A
 Q5634356|P137|Q172771|P582|+1966-00-00T00:00:00Z/9|S854|"https://www.naval-history.net/xGM-Chrono-10DD-75Battle-HMS_Sluys.htm"|S813|+2026-12-30T00:00:00Z/11
 Q5634356|P879|"D 60"|P580|+1948-00-00T00:00:00Z/9|P582|+1966-00-00T00:00:00Z/9|S854|"https://www.naval-history.net/xGM-Chrono-10DD-75Battle-HMS_Sluys.htm"|S813|+2026-12-30T00:00:00Z/11
 Q5634356|P879|"R 60"|P582|+1948-00-00T00:00:00Z/9|S854|"https://www.naval-history.net/xGM-Chrono-10DD-75Battle-HMS_Sluys.htm"|S813|+2026-12-30T00:00:00Z/11
-Q5634356|P137|Q2408298|P580|+1966-00-00T00:00:00Z/9|S854|"https://www.naval-history.net/xGM-Chrono-10DD-75Battle-HMS_Sluys.htm"|S813|+2026-12-30T00:00:00Z/11
+Q5634356|P137|Q2408298|P580|+1965-01-26T00:00:00Z/11|S854|"https://web.archive.org/web/20241218134729/http://www.navypedia.org/ships/iran/iran_dd_artemiz.htm"|S813|+2026-12-30T00:00:00Z/11
 Q5634356|P2561|mul:"Artemiz"|P137|Q2408298|P582|+1985-00-00T00:00:00Z/9|S854|"https://web.archive.org/web/20241218134729/http://www.navypedia.org/ships/iran/iran_dd_artemiz.htm"|S813|+2026-12-30T00:00:00Z/11
 Q5634356|P2561|mul:"Damavand"|P137|Q2408298|P580|+1985-00-00T00:00:00Z/9|S854|"https://web.archive.org/web/20241218134729/http://www.navypedia.org/ships/iran/iran_dd_artemiz.htm"|S813|+2026-12-30T00:00:00Z/11
 Q5634356|P879|"D 5"|P137|Q2408298|P582|+1976-00-00T00:00:00Z/9|S854|"https://web.archive.org/web/20241218134729/http://www.navypedia.org/ships/iran/iran_dd_artemiz.htm"|S813|+2026-12-30T00:00:00Z/11
 Q5634356|P879|"51"|P137|Q2408298|P580|+1976-00-00T00:00:00Z/9|S854|"https://web.archive.org/web/20241218134729/http://www.navypedia.org/ships/iran/iran_dd_artemiz.htm"|S813|+2026-12-30T00:00:00Z/11
+-STATEMENT|Q5634356$8C2EC579-AA8F-4938-827E-30A885045452
+Q5634356|P793|Q7497952|P585|+1953-00-00T00:00:00Z/9|S854|"https://www.naval-history.net/xGM-Chrono-10DD-75Battle-HMS_Sluys.htm"|S813|+2026-12-30T00:00:00Z/11
