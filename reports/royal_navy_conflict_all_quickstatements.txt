@@ -241,3 +241,11 @@ Q5633197|P793|Q14592615|P585|+1941-03-26T00:00:00Z/11|S854|"https://uboat.net/al
 Q5633197|P31|Q170013|S854|"https://uboat.net/allies/warships/ship/5573.html"|S813|+2026-12-30T00:00:00Z/11
 Q5633197|P289|Q404394|S854|"https://uboat.net/allies/warships/ship/5573.html"|S813|+2026-12-30T00:00:00Z/11
 -STATEMENT|Q5633197$661E0BA6-2BEA-45DD-9EAA-4305636457A5
+Q5631788|P176|Q16842471|S854|"https://uboat.net/allies/warships/ship/271.html"|S813|+2026-12-30T00:00:00Z/11
+Q5631788|P31|Q161705|S854|"https://uboat.net/allies/warships/ship/271.html"|S813|+2026-12-30T00:00:00Z/11
+Q5631788|P495|Q145|S854|"https://uboat.net/allies/warships/ship/271.html"|S813|+2026-12-30T00:00:00Z/11
+Q5631788|P2561|mul:"HMS Carnarvon Bay"|S854|"https://uboat.net/allies/warships/ship/271.html"|S813|+2026-12-30T00:00:00Z/11
+Q5631788|P793|Q596643|S854|"https://uboat.net/allies/warships/ship/271.html"|S813|+2026-12-30T00:00:00Z/11
+Q5631788|P793|Q14592615|S854|"https://uboat.net/allies/warships/ship/271.html"|S813|+2026-12-30T00:00:00Z/11
+-STATEMENT|Q5631788$E0240778-2C20-4A5B-964D-6297C13BBF26
+Q5631788|P793|Q14475832|P585|+1945-09-20T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/271.html"|S813|+2026-12-30T00:00:00Z/11
