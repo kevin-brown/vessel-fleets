@@ -276,7 +276,7 @@ Only fields a register returns in our lookups are counted. Class-society registe
 
 Each ship is searched by IMO, which gives a DNV id, then the vessel record for that id is read. The record gives class status, owner, manager, builder, deadweight and vessel type. The search response alone gives only the name and class relation, so the earlier DNV counts were too low. These are replaced by this section.
 
-Status: 46 ships have been queried. The batch is still running in the background for the remaining ships with DNV-fillable gaps, so later results will change these counts. DNV filled 63 fields across 16 ships. 30 queried ships have no DNV record; that means DNV does not hold them, not that a field is wrong.
+Status: all 88 ships with a DNV-fillable gap have been queried. DNV filled 94 fields across 24 ships. 63 queried ships have no DNV record; that means DNV does not hold them, not that a field is wrong.
 
 | Ship | IMO | Group | Fields filled | Count | Values from the DNV record |
 |---|---|---|---|---|---|
@@ -287,13 +287,21 @@ Status: 46 ships have been queried. The batch is still running in the background
 | (no name) | 9389708 | tracker | builder / yard, class society, class status, owner | 4 | builder / yard: Samsung Heavy Industries Co., Ltd. - Koje Shipyard; class society: DNV; class status: In DNV Class; owner: Continent Marine Inc. |
 | (no name) | 9389693 | tracker | builder / yard, class society, class status, owner | 4 | builder / yard: Samsung Heavy Industries Co., Ltd. - Koje Shipyard; class society: DNV; class status: In DNV Class; owner: Balticsea Marine Inc. |
 | (no name) | 9200706 | tracker | builder / yard, class society, class status, owner | 4 | builder / yard: Hanjin Heavy Industries Co., Ltd.; class society: DNV; class status: In DNV Class; owner: Conti Croce Schiffahrts-GmbH & Co. KG MS "CONTI FREMANTLE" |
+| Contship Cup | 9509803 | EconDB | builder / yard, deadweight, manager (register), owner | 4 | builder / yard: Zhejiang Ouhua Shipbuilding Co., Ltd.; deadweight: 21281 t; manager (register): Contships Management Inc.; owner: Corsica Navigation Co. |
 | Felixstowe | 9227039 | EconDB | builder / yard, class society, class status, owner | 4 | builder / yard: Samsung Heavy Industries Co. Ltd.,; class society: DNV; class status: In DNV Class; owner: Miki Kisen Inc. / N.T. Shipping S.A. |
+| Marti Cloud | 9477359 | EconDB | builder / yard, deadweight, manager (register), owner | 4 | builder / yard: Jiangsu Yangzijiang Shipbuilding Co., Ltd.; deadweight: 17152 t; manager (register): Schiffahrtsgesellschaft Oltmann mbH & Co. KG; owner: Marti Cloud Shipping Company Limited |
+| Oceana | 9634684 | EconDB | builder / yard, deadweight, manager (register), owner | 4 | builder / yard: Guangzhou Wenchong Shipyard Co., Ltd.; deadweight: 21773 t; manager (register): Leonhardt & Blumberg Shipmanagement GmbH & Co. KG; owner: MS "OCEANA" Schifffahrtsgesellschaft mbH & Co. KG |
+| Oleander | 9827334 | EconDB | builder / yard, deadweight, manager (register), owner | 4 | builder / yard: Jiangsu New Yangzi Shipbuilding Co., Ltd.; deadweight: 6884 t; manager (register): Nordic Hamburg Shipmanagement GmbH & Co. KG; owner: Sargasso Sea Inc |
+| Porto | 9481520 | EconDB | builder / yard, deadweight, manager (register), owner | 4 | builder / yard: Wadan Yards MTW GmbH; deadweight: 39268 t; manager (register): Reederei F. Laeisz GmbH; owner: MS "PORTO" GmbH & Co. KG |
+| Seaboard Ranger | 9383297 | EconDB | builder / yard, deadweight, manager (register), owner | 4 | builder / yard: Yangzhou Dayang Shipbuilding Co., Ltd.; deadweight: 13685 t; manager (register): Hartmann Dry Cargo Germany GmbH & Co. KG; owner: Bahour Mosharraq Ltd. (One Partner) |
 | Seaspan Emerald | 9407134 | EconDB | builder / yard, class society, class status, owner | 4 | builder / yard: Hyundai Heavy Industries Co., Ltd.; class society: DNV; class status: In DNV Class; owner: Seaspan 1970 Pte. Ltd. |
+| Tiger Plata | 9744685 | EconDB | builder / yard, deadweight, manager (register), owner | 4 | builder / yard: Zhejiang Ouhua Shipbuilding Co., Ltd.; deadweight: 23491 t; manager (register): Eastaway Ship Management Pte. Ltd.; owner: Kensington Shipping Pte. Ltd. |
 | ZIM Shanghai | 9305570 | tracker | builder / yard, class society, class status, owner | 4 | builder / yard: Hyundai Heavy Ind. Co., Ltd.; class society: DNV; class status: In DNV Class; owner: Rena Maritime Corp. |
 | ZIM Yantian | 9305582 | tracker | builder / yard, class society, class status, owner | 4 | builder / yard: Hyundai Heavy Ind. Co., Ltd.; class society: DNV; class status: In DNV Class; owner: Marina Maritime Corp. |
 | Agate | 1100637 | EconDB | builder / yard, manager (register), owner | 3 | builder / yard: HJ Shipbuilding & Construction Co., Ltd.; manager (register): Oceanroutes Management Inc.; owner: Coralie Owning Company Limited |
 | Colorado | 9973690 | EconDB | builder / yard, manager (register), owner | 3 | builder / yard: HJ Shipbuilding & Construction Co., Ltd.; manager (register): Wilhelmsen Ahrenkiel Ship Management GmbH & Co. KG; owner: MPC ECOBOX OPCO 6 GmbH & Co. KG |
 | Garnet | 1100649 | EconDB | builder / yard, manager (register), owner | 3 | builder / yard: HJ Shipbuilding & Construction Co., Ltd.; manager (register): Oceanroutes Management Inc.; owner: Sylvia Owning Company Limited |
+| Jona Sophie | 9144718 | EconDB | builder / yard, deadweight, owner | 3 | builder / yard: J.J. Sietas KG Schiffswerft GmbH & Co.; deadweight: 12950 t; owner: 8. NAVIGATOR Schiffsbeteiligungs GmbH & Co. KG |
 | Mackenzie | 9973688 | EconDB | builder / yard, manager (register), owner | 3 | builder / yard: HJ Shipbuilding & Construction Co., Ltd.; manager (register): Wilhelmsen Ahrenkiel Ship Management GmbH & Co. KG; owner: MPC ECOBOX OPCO 5 GmbH & Co. KG |
 | C Hamburg | 9450375 | EconDB | builder / yard, owner | 2 | builder / yard: Hyundai Heavy Industries Co., Ltd.; owner: Oceancarrier (No 3) Corp |
 
