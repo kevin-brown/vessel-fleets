@@ -134,6 +134,12 @@ Checked against the upload snapshot and, for Cadiz and Venetia, the Wikidata ite
 | Q5630545 Queenborough | P137 Royal Navy end Sep 1945 | Replaced | 29 Oct 1945 (uboat.net 4501, transfer to the RAN); the month-only Sep 1945 end is removed and the sourced date added in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5630545 Queenborough | P729 15 Sep 1942 | Replaced | 10 Dec 1942 (uboat.net 4501) in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5634618 Thane | P137 US Navy | Missing | uboat.net 7971 (Sunset) is US Navy; item has Royal Navy only |
+| Q5634618 Thane | P793 keel laying 23 Feb 1943, launching 15 Jul 1943, commissioning 19 Nov 1943 | Sourced | uboat.net 3288; reference-only lines in `royal_navy_conflict_all_quickstatements.txt` |
+| Q5634618 Thane | P289 Ameer-class escort carrier (Q3024444) | Sourced | uboat.net 3288 (Ameer class, escort carrier); reference-only line in `royal_navy_conflict_all_quickstatements.txt` |
+| Q5634618 Thane | P137 Royal Navy start 19 Nov 1943 | Sourced | uboat.net 3288 (commissioned 19 Nov 1943); line in `royal_navy_conflict_all_quickstatements.txt` |
+| Q5634618 Thane | P793 decommissioning 1 Oct 1945 | Conflict | uboat.net 3288: put on reserve March 1945 and returned to the US Navy 15 Dec 1945; the 1 Oct date is unsourced. Decision needed |
+| Q5634618 Thane | P137 Royal Navy end Oct 1945 | Conflict | uboat.net 3288 gives return to the US Navy on 15 Dec 1945. Decision needed on the end date and the US Navy start |
+| Q5634618 Thane | P31 escort carrier (Q253555) | Unsourced | uboat.net 3288 gives type Escort Carrier; the item's label has not been checked yet |
 | Q5634618 Thane | P729 19 Nov 1943 | Unsourced | Matches uboat.net 3288; candidate in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5632749 Hedingham Castle | P137 Royal Canadian Navy | Missing | uboat.net 86 (Orangeville) is Royal Canadian Navy; item has Royal Navy only |
 | Q5632749 Hedingham Castle | P879 K 529 | Unsourced, kept | uboat.net 77 gives K 529 (agrees in the CSV) |
