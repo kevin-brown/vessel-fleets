@@ -270,6 +270,17 @@ Costamare's older fleet table (PDF p. 93) also lists Yantian I, ex Zim Yantian (
 
 The "Missing information" table above predates this batch.
 
+## ZIM ETA feed
+
+The uploaded ETA file has 348 calls for 97 vessels. Every port is European (Valencia, Piraeus, Rotterdam, Koper, Hamburg, Fos, Constanta, Antwerp, Salerno, Varna and others), and the dates run from 4 July 2026 to 12 February 2027. It mixes ZIM's own ships with partners' ships, so a vessel in the file does not prove ZIM operates it.
+
+- **ZIM-named ships in the file: three.**
+  - ZIM Bangkok, IMO 9936525: not on our list and has no Wikidata item. It needs an item, with sourced operator and flag.
+  - ZIM Norfolk (IMO 9710220) and ZIM Xiamen (IMO 9710232): not on our list. Both have Wikidata items, labelled UASC Al Khor and Maira XL, with no operator. These are the Global Ship Lease charters in the table above.
+- **Carmel I (IMO 9395927)** calls at Valencia and Piraeus on the same service. It is not ZIM-named, and the file does not say whether it is ZIM's or a partner's. Wikidata item Q84264552, currently labelled Bermuda.
+- **23 of the 55 ships on our list appear in the file.** The other 32 do not, including the Mount ships, ZIM Falcon, ZIM Albatross, Vela and Vulpecula. The file covers only European ports, so their absence does not show they are out of use. They may be on transpacific or Asia services.
+- **Still needed:** the same export for the other trades, and the address the feed came from, so it can be cited.
+
 ## Closing the gap: target and plan
 
 **Target:** the ZIM 20-F for 2025 (filed 2026) reports **128 ships** at 31 December 2025, and still 128 at 1 March 2026: **115 container ships and 13 car carriers**. It owns 16 container ships and charters 112 (99 container, 13 car carriers).
