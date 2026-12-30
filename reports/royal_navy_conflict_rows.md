@@ -82,6 +82,7 @@ Checked against the upload snapshot and, for Cadiz and Venetia, the Wikidata ite
 | Q5632881 Inglis | P289 Evarts-class destroyer escort (Q1381563) | Sourced | Navsource DE-525 (archives/06/525.htm) gives Evarts (Lend-Lease) for the US Navy ship; line in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5632881 Inglis | P289 Captain-class frigate (Q3793595) | Unsourced | uboat.net 5478 supports it |
 | Q5632881 Inglis | P137 US Navy end Sep 1947 | Decision needed | uboat.net 5478: returned to the US Navy 20 Mar 1946. Navsource DE-525 (already on Wikidata): sold for scrapping Sep 1947, so the US Navy end can stay Sep 1947 if US Navy custody continued. Decision needed |
+| Q5632881 Inglis | P31 destroyer escort (Q1499623) | Sourced | Navsource DE-525 (archives/06/525.htm) is a destroyer escort page; user confirmed Q1499623 is destroyer escort; line in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5632881 Inglis | P793 launched 2 Nov 1943 | Unsourced | uboat.net 5478 and Navsource give the same date; line in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5632881 Inglis | P137 Royal Navy end 20 Mar 1946 | Unsourced | uboat.net 5478 says returned to the USN on 20 Mar 1946; line in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5632881 Inglis | P137 Royal Navy, no start | Missing date | Candidate: start 12 Jan 1944 (uboat.net 5478); `royal_navy_conflict_all_quickstatements.txt` |
