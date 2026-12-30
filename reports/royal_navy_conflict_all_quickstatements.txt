@@ -368,3 +368,5 @@ Q5634425|P2561|mul:"HMS St. Kitts"|S854|"https://uboat.net/allies/warships/ship/
 Q5634425|P176|Q2061530|S854|"https://uboat.net/allies/warships/ship/4581.html"|S813|+2026-12-30T00:00:00Z/11
 Q5634425|P879|"R 18"|P582|+1948-00-00T00:00:00Z/9|S854|"https://web.archive.org/web/20260117202152/http://www.navypedia.org/ships/uk/brit_dd_battle_1.htm"|S813|+2026-12-30T00:00:00Z/11
 Q5634425|P730|+1962-02-00T00:00:00Z/10|S854|"https://web.archive.org/web/20260117202152/http://www.navypedia.org/ships/uk/brit_dd_battle_1.htm"|S813|+2026-12-30T00:00:00Z/11
+-STATEMENT|Q5634425$E3524935-708C-4269-AC04-8F7A06E835F6
+Q5634425|P137|Q172771|P582|+1962-02-00T00:00:00Z/10|S854|"https://web.archive.org/web/20260117202152/http://www.navypedia.org/ships/uk/brit_dd_battle_1.htm"|S813|+2026-12-30T00:00:00Z/11
