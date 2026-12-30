@@ -140,6 +140,7 @@ Checked against the upload snapshot and, for Cadiz and Venetia, the Wikidata ite
 | Q5634618 Thane | P793 decommissioning 1 Oct 1945 | Conflict | uboat.net 3288: put on reserve March 1945 and returned to the US Navy 15 Dec 1945; the 1 Oct date is unsourced. Decision needed |
 | Q5634618 Thane | P137 Royal Navy end Oct 1945 | Conflict | uboat.net 3288 gives return to the US Navy on 15 Dec 1945. Decision needed on the end date and the US Navy start |
 | Q5634618 Thane | P31 escort carrier (Q253555) | Unsourced | uboat.net 3288 gives type Escort Carrier; the item's label has not been checked yet |
+| Q5634618 Thane | P1343 described by uboat.net 4243 | Removal | The uboat.net link points to ship 4243, not HMS Thane (uboat.net 3288) or USS Sunset (7971). Removal line in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5634618 Thane | P729 19 Nov 1943 | Unsourced | Matches uboat.net 3288; candidate in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5632749 Hedingham Castle | P137 Royal Canadian Navy | Missing | uboat.net 86 (Orangeville) is Royal Canadian Navy; item has Royal Navy only |
 | Q5632749 Hedingham Castle | P879 K 529 | Unsourced, kept | uboat.net 77 gives K 529 (agrees in the CSV) |
