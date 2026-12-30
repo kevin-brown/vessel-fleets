@@ -141,6 +141,7 @@ Checked against the upload snapshot and, for Cadiz and Venetia, the Wikidata ite
 | Q5634618 Thane | P137 Royal Navy end Oct 1945 | Conflict | uboat.net 3288 gives return to the US Navy on 15 Dec 1945. Decision needed on the end date and the US Navy start |
 | Q5634618 Thane | P31 escort carrier (Q253555) | Sourced | User confirmed Q253555 is escort carrier; uboat.net 3288 gives type Escort Carrier. Line in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5634618 Thane | P361 Lend-Lease (Q207637) | Sourced | Navsource 03/048 (Sunset / HMS Thane): transferred to the UK under Lend-Lease on 19 Nov 1943. Line in `royal_navy_conflict_all_quickstatements.txt`. The same page gives US Navy custody in Dec 1945, which bears on the US Navy operator decision |
+| Q5634618 Thane | P176 Seattle-Tacoma Shipbuilding Corporation (Q7442043) | Sourced | User confirmed the label; uboat.net 3288 gives the builder as Seattle-Tacoma Shipbuilding Corp. Line in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5634618 Thane | P1343 described by uboat.net 4243 | Removal | The uboat.net link points to ship 4243, not HMS Thane (uboat.net 3288) or USS Sunset (7971). Removal line in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5634618 Thane | P729 19 Nov 1943 | Unsourced | Matches uboat.net 3288; candidate in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5632749 Hedingham Castle | P137 Royal Canadian Navy | Missing | uboat.net 86 (Orangeville) is Royal Canadian Navy; item has Royal Navy only |
