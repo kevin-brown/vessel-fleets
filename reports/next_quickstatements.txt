@@ -1,2 +1,5 @@
+Q6717719|P4519|133078U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/G130138"|S1476|en:"DNV vessel register: SANTA LINEA (IMO 9290555)"|S813|+2026-12-30T00:00:00Z/11
 Q6717715|P4519|133086U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/G130139"|S1476|en:"DNV vessel register: SANTA LORETTA (IMO 9290567)"|S813|+2026-12-30T00:00:00Z/11
+Q52375731|P4519|50769U191118|S854|"https://www.classnk.or.jp/register/regships/one_dsp.aspx?imo=9324849"|S1476|en:"ClassNK register: NAVIOS AMARILLO (IMO 9324849)"|S813|+2026-12-30T00:00:00Z/11
 Q52375742|P4519|50608U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/G107197"|S1476|en:"DNV vessel register: NAVIOS INDIGO (IMO 9324875)"|S813|+2026-12-30T00:00:00Z/11
+Q52378348|P4519|67518U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/27792"|S1476|en:"DNV vessel register: SEASPAN EMERALD (IMO 9407134)"|S813|+2026-12-30T00:00:00Z/11
