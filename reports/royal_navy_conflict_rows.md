@@ -62,7 +62,7 @@ Checked against the upload snapshot and, for Cadiz and Venetia, the Wikidata ite
 | Q10335143 Fort York | P879 A 527 | Sourced | Archived hidrografico.pt page (`royal_navy_fort_york_portugal_source.txt`); second source Navypedia, which names Comandante Almeida Carvalho as A527 before its 1965 change (`royal_navy_fort_york_a527_navypedia.txt`) |
 | Q10335143 Fort York | P879 F 470 | Sourced, kept (second source: Navypedia, `royal_navy_fort_york_navypedia.txt`) | Arquivo Histórico da Marinha record 000003, "1964 F 470 corveta Cacheu" (arquivohistorico.marinha.pt/details?id=14889): F 470 was the pennant of the corvette Cacheu, which Fort York became. The earlier removal decision is withdrawn; source line in `royal_navy_fort_york_f470_source.txt` |
 | Q10335143 Fort York | P879 J19 | Removal | Decided by user; removal in `royal_navy_fort_york_j19.txt` |
-| Q1185743 Thomas | P289 Town-class destroyer (Q2976015) | Unsourced | uboat.net 5886 supports it |
+| Q1185743 Thomas | P289 Town-class destroyer (Q2976015) | Sourced | uboat.net 5886 (HMS St Albans); the source line is already in `royal_navy_conflict_class_candidates.txt` and the combined file |
 | Q1185743 Thomas | P137 US Navy (Q11220), no dates | Missing dates | Candidate: end 23 Sep 1940 (uboat.net 2220); `royal_navy_multi_operator_dates_candidates.txt` |
 | Q1185743 Thomas | P137 Royal Navy (Q172771), no dates | Missing dates | Candidate: start 23 Sep 1940 (uboat.net 5886); `royal_navy_multi_operator_dates_candidates.txt` |
 | Q1185743 Thomas | P137 Royal Norwegian Navy (Q2083573) | Referenced, no dates | No Norwegian ship on the item's uboat.net pages; source needs checking |
