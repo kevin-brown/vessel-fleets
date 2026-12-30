@@ -151,7 +151,7 @@ Checked against the upload snapshot and, for Cadiz and Venetia, the Wikidata ite
 | Q5632749 Hedingham Castle | P495 United Kingdom (Q145) | Sourced | uboat.net 77 (built at Sunderland, U.K.); line in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5632749 Hedingham Castle | P137 Royal Navy end Aug 1945 (month) | Sourced | naval-encyclopedia (castle-class-corvettes.php): decom. Aug 1945 and scrapped Apr 1958. Reference line on the existing end in `royal_navy_conflict_all_quickstatements.txt`. uboat.net 77 gives no 1945 end |
 | Q5632749 Hedingham Castle | P793 decommissioning 1 Aug 1945 (month precision) | Sourced, month only | naval-encyclopedia: decom. Aug 1945. The 1 Aug day is not in the source. Reference-only line in `royal_navy_conflict_all_quickstatements.txt` |
-| Q5632749 Hedingham Castle | P176 builder (Q6227785) | Conflict | uboat.net 77 gives John Crown & Sons (Sunderland) for K 529; naval-encyclopedia says K 529 was ordered to John Crown & Sons Ltd. uboat.net 7942 (K 491) gives Henry Robb (Leith). The Q6227785 label could not be checked (Wikidata rate limited). Decision needed on the label and the builder |
+| Q5632749 Hedingham Castle | P176 John Crown & Sons Ltd (Q6227785) | Sourced | User confirmed the label. uboat.net 77 (K 529) gives John Crown & Sons, Sunderland. Reference-only line in `royal_navy_conflict_all_quickstatements.txt`. The item has no builder for K 491, so uboat.net 7942 (Henry Robb, Leith) needs no line |
 | Q5632749 Hedingham Castle | P31 corvette (Q170013), P289 Castle class (Q3211329) | Sourced, labels to check | uboat.net 77 gives Corvette and Castle class; the labels have not been checked |
 
 | Q5633197 Lotus | P729 1 May 1942 | Unsourced | uboat.net 4785 gives no commissioned date |
