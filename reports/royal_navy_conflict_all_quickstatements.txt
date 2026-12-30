@@ -349,3 +349,9 @@ Q5634356|P879|"D 5"|P137|Q2408298|P582|+1976-00-00T00:00:00Z/9|S854|"https://web
 Q5634356|P879|"51"|P137|Q2408298|P580|+1976-00-00T00:00:00Z/9|S854|"https://web.archive.org/web/20241218134729/http://www.navypedia.org/ships/iran/iran_dd_artemiz.htm"|S813|+2026-12-30T00:00:00Z/11
 -STATEMENT|Q5634356$8C2EC579-AA8F-4938-827E-30A885045452
 Q5634356|P793|Q7497952|P585|+1953-00-00T00:00:00Z/9|S854|"https://www.naval-history.net/xGM-Chrono-10DD-75Battle-HMS_Sluys.htm"|S813|+2026-12-30T00:00:00Z/11
+Q5634422|P793|Q14592615|S854|"https://uboat.net/allies/warships/ship/4580.html"|S813|+2026-12-30T00:00:00Z/11
+Q5634422|P793|Q596643|S854|"https://uboat.net/allies/warships/ship/4580.html"|S813|+2026-12-30T00:00:00Z/11
+Q5634422|P793|Q14475832|S854|"https://uboat.net/allies/warships/ship/4580.html"|S813|+2026-12-30T00:00:00Z/11
+Q5634422|P31|Q174736|S854|"https://uboat.net/allies/warships/ship/4580.html"|S813|+2026-12-30T00:00:00Z/11
+Q5634422|P495|Q145|S854|"https://uboat.net/allies/warships/ship/4580.html"|S813|+2026-12-30T00:00:00Z/11
+Q5634422|P2561|mul:"HMS St. James"|S854|"https://uboat.net/allies/warships/ship/4580.html"|S813|+2026-12-30T00:00:00Z/11
