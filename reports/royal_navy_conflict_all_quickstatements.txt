@@ -291,3 +291,9 @@ Q19840197|P495|Q145|S854|"https://uboat.net/allies/warships/ship/3391.html"|S813
 Q19840197|P2561|mul:"HMS Oberon"|S854|"https://uboat.net/allies/warships/ship/3391.html"|S813|+2026-12-30T00:00:00Z/11
 -STATEMENT|Q19840197$4a081eb1-44b8-a33b-1ae7-113ef19b09e7
 Q19840197|P137|Q172771|P582|+1944-07-05T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/3391.html"|S813|+2026-12-30T00:00:00Z/11
+Q5478533|P793|Q14592615|S854|"https://uboat.net/allies/warships/ship/4582.html"|S813|+2026-12-30T00:00:00Z/11
+Q5478533|P793|Q596643|S854|"https://uboat.net/allies/warships/ship/4582.html"|S813|+2026-12-30T00:00:00Z/11
+Q5478533|P793|Q14475832|S854|"https://uboat.net/allies/warships/ship/4582.html"|S813|+2026-12-30T00:00:00Z/11
+Q5478533|P31|Q174736|S854|"https://uboat.net/allies/warships/ship/4582.html"|S813|+2026-12-30T00:00:00Z/11
+Q5478533|P495|Q145|S854|"https://uboat.net/allies/warships/ship/4582.html"|S813|+2026-12-30T00:00:00Z/11
+Q5478533|P2561|mul:"HMS Saintes"|S854|"https://uboat.net/allies/warships/ship/4582.html"|S813|+2026-12-30T00:00:00Z/11

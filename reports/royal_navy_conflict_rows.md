@@ -205,6 +205,10 @@ Checked against the upload snapshot and, for Cadiz and Venetia, the Wikidata ite
 | Q19840197 Oberon | P176 builder | Missing | uboat.net 3391 gives Chatham Dockyard. The item has no builder. Not added yet, since the label is not checked |
 | Q19840197 Oberon | P31 Q2811, P1889 values, P18 image, P607 WWII | Labels or decisions | P31 needs its label confirmed. P1889 needs its values checked. WWII needs a decision, as with other ships |
 | Q5478533 Saintes | P289 Battle-class destroyer (Q2519420) | Unsourced | uboat.net 4582 supports it; candidate in `royal_navy_conflict_all_quickstatements.txt` |
+| Q5478533 Saintes | P793 keel laying 8 Jun 1943, launch 19 Jul 1944, commissioning 27 Sep 1946 | Sourced | uboat.net 4582 gives these dates, which match the item. Reference-only lines in `royal_navy_conflict_all_quickstatements.txt` |
+| Q5478533 Saintes | P31 destroyer (Q174736), P495 United Kingdom (Q145), P2561 HMS Saintes | Sourced | uboat.net 4582 (Destroyer, Hebburn-on-Tyne, U.K., HMS Saintes (R 84)). Reference-only lines in `royal_navy_conflict_all_quickstatements.txt` |
+| Q5478533 Saintes | P137 Royal Navy end May 1962 and P793 decommissioning 1 May 1962 | Decision needed | uboat.net 4582 gives no end of service, so it cannot confirm 1962. The dates are Wikipedia imports only. Keep, or remove as with Carnarvon Bay? |
+| Q5478533 Saintes | P176 Q1548575, P617 660 | Labels to check | uboat.net 4582 gives Hawthorn Leslie & Co. (Hebburn-on-Tyne) as builder. The builder label and the P617 property are not confirmed yet |
 | Q5491631 Finisterre | P289 Battle-class destroyer (Q2519420) | Unsourced | uboat.net 4575 supports it; candidate in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5632527 Gabbard | P289 Battle-class destroyer (Q2519420) | Unsourced | uboat.net 4576 supports it; candidate in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5632527 Gabbard | P729 10 Dec 1946 | Unsourced | Matches uboat.net 4576; candidate in `royal_navy_conflict_all_quickstatements.txt` |
