@@ -261,3 +261,305 @@ These 66 ships are on the schedule lookup queue. None has an IMO in any schedule
 10. **Owner-unknown ships on GISIS** (ZIM Amsterdam, Brittania and Hamburg, 2015): their IMOs and owners.
 
 Equasis was not searched, and EconDB pages were not requested in this session. Any EconDB page request should wait at least 10 seconds after the last one.
+
+## 6. Register lookups, grouped by register
+
+Each section lists the ships a register could fill at least one missing field for. Registers are ordered by the total number of fields they could fill. Within each section, ships are ordered by how many fields that register could fill.
+
+Only the fields a register returns in our lookups are counted. Class-society registers (KR, ABS, BV, ClassNK, RINA) apply only to ships that IACS lists under that society. Fields a register could fill are not yet filled, so the counts are an upper bound until each lookup is run.
+
+Not listed as sections: **IACS** and **EU MRV** have already been run against every ship here, so they can fill nothing new. **DNV** returns the name, class relation and non-class services. Its section below counts class fields only, and only where the record shows a class relation.
+
+Deadweight counts for VesselFinder and PSIX are provisional. The VesselFinder rerun is still in progress and will update them.
+
+### Lloyd's Register public search
+
+73 ships, 125 fields. Fields: class society, class status, owner, vessel type.
+
+| Ship | IMO | Group | Fields it could fill | Count |
+|---|---|---|---|---|
+| Four Star | 9280835 | ours | class society, class status, owner, vessel type | 4 |
+| (no name) | 9389708 | tracker | class society, class status, owner | 3 |
+| (no name) | 9196840 | tracker | class society, class status, owner | 3 |
+| (no name) | 9318163 | tracker | class society, class status, owner | 3 |
+| (no name) | 9189354 | tracker | class society, class status, owner | 3 |
+| (no name) | 9218650 | tracker | class society, class status, owner | 3 |
+| (no name) | 9290567 | tracker | class society, class status, owner | 3 |
+| (no name) | 9290555 | tracker | class society, class status, owner | 3 |
+| (no name) | 9389693 | tracker | class society, class status, owner | 3 |
+| (no name) | 9200706 | tracker | class society, class status, owner | 3 |
+| Felixstowe | 9227039 | EconDB | class society, class status, owner | 3 |
+| GSL Alexandra | 9260457 | EconDB | class society, class status, owner | 3 |
+| Jin Xiu He | 9177624 | EconDB | class society, class status, owner | 3 |
+| Madeleine I | 7801855 | EconDB | class society, class status, owner | 3 |
+| Navios Indigo | 9324875 | EconDB | class society, class status, owner | 3 |
+| Phuc Hung | 9122332 | EconDB | class society, class status, owner | 3 |
+| Seaspan Emerald | 9407134 | EconDB | class society, class status, owner | 3 |
+| Shinseto | 9673185 | EconDB | class society, class status, owner | 3 |
+| Synergy Oakland | 9450583 | EconDB | class society, class status, owner | 3 |
+| Tropic Tide | 9039028 | EconDB | class society, class status, owner | 3 |
+| Vinafco 26 | 9138367 | EconDB | class society, class status, owner | 3 |
+| Xian Feng Ju He | 1132290 | EconDB | class society, class status, owner | 3 |
+| ZIM Rotterdam | 9398450 | tracker | class society, class status, owner | 3 |
+| ZIM Shanghai | 9305570 | tracker | class society, class status, owner | 3 |
+| ZIM Yantian | 9305582 | tracker | class society, class status, owner | 3 |
+| Antwerp | 9398448 | ours | class society, class status | 2 |
+| Admiral Mars | 9360984 | EconDB | owner | 1 |
+| Agate | 1100637 | EconDB | owner | 1 |
+| C Hamburg | 9450375 | EconDB | owner | 1 |
+| Colorado | 9973690 | EconDB | owner | 1 |
+| Contship Art | 9664275 | EconDB | owner | 1 |
+| Contship Cup | 9509803 | EconDB | owner | 1 |
+| Contship Era | 9507702 | EconDB | owner | 1 |
+| Crystal A | 9799915 | EconDB | owner | 1 |
+| EA Breeze | 9366512 | EconDB | owner | 1 |
+| Garnet | 1100649 | EconDB | owner | 1 |
+| Glory Guangzhou | 9741982 | EconDB | owner | 1 |
+| Green Earth | 9865984 | EconDB | owner | 1 |
+| Haian Alfa | 9967043 | EconDB | owner | 1 |
+| He Jin | 9138252 | EconDB | owner | 1 |
+| Infinity | 9730866 | EconDB | owner | 1 |
+| Jona Sophie | 9144718 | EconDB | owner | 1 |
+| Kanway Fortune | 9923968 | EconDB | owner | 1 |
+| Loncomilla | 9437385 | EconDB | owner | 1 |
+| Mackenzie | 9973688 | EconDB | owner | 1 |
+| Marla Tiger | 9932933 | EconDB | owner | 1 |
+| Marti Cloud | 9477359 | EconDB | owner | 1 |
+| Medkon Perla | 9366457 | EconDB | owner | 1 |
+| Melina | 9401075 | EconDB | owner | 1 |
+| MTT Bangkok | 9974230 | EconDB | owner | 1 |
+| Navios Amarillo | 9324849 | EconDB | owner | 1 |
+| New Mingzhou 68 | 9751755 | EconDB | owner | 1 |
+| Oceana | 9634684 | EconDB | owner | 1 |
+| OCEANA | 9667095 | EconDB | owner | 1 |
+| Oleander | 9827334 | EconDB | owner | 1 |
+| Pacific Grace | 9154828 | EconDB | owner | 1 |
+| PACIFIC TRADER | 9403839 | EconDB | owner | 1 |
+| Pontresina | 9334521 | EconDB | owner | 1 |
+| Porto | 9481520 | EconDB | owner | 1 |
+| Seaboard Ranger | 9383297 | EconDB | owner | 1 |
+| Seamaster | 9625920 | EconDB | owner | 1 |
+| SL Falcon | 9395020 | EconDB | owner | 1 |
+| SL Hawk | 9395111 | EconDB | owner | 1 |
+| Spyros V | 9453365 | EconDB | owner | 1 |
+| ST. John | 9634646 | EconDB | owner | 1 |
+| Tiger Gaucho | 9405100 | EconDB | owner | 1 |
+| Tiger Plata | 9744685 | EconDB | owner | 1 |
+| TVL Keelung | 9698381 | EconDB | owner | 1 |
+| Tzini | 9625906 | EconDB | owner | 1 |
+| Xin An | 9941104 | EconDB | owner | 1 |
+| Zhong Gu Lan Zhou | 9938949 | EconDB | owner | 1 |
+| Zhong Gu XI An | 9938951 | EconDB | owner | 1 |
+| Zoi | 9216987 | EconDB | owner | 1 |
+
+### VesselFinder
+
+52 ships, 52 fields. Fields: deadweight, vessel type.
+
+| Ship | IMO | Group | Fields it could fill | Count |
+|---|---|---|---|---|
+| Admiral Mars | 9360984 | EconDB | deadweight | 1 |
+| Box Endurance | 9733820 | EconDB | deadweight | 1 |
+| Contship Art | 9664275 | EconDB | deadweight | 1 |
+| Contship Cup | 9509803 | EconDB | deadweight | 1 |
+| Contship Era | 9507702 | EconDB | deadweight | 1 |
+| Crystal A | 9799915 | EconDB | deadweight | 1 |
+| EA Breeze | 9366512 | EconDB | deadweight | 1 |
+| Four Star | 9280835 | ours | vessel type | 1 |
+| Glory Guangzhou | 9741982 | EconDB | deadweight | 1 |
+| Green Earth | 9865984 | EconDB | deadweight | 1 |
+| Haian Alfa | 9967043 | EconDB | deadweight | 1 |
+| He Jin | 9138252 | EconDB | deadweight | 1 |
+| Infinity | 9730866 | EconDB | deadweight | 1 |
+| Jin Xiu He | 9177624 | EconDB | deadweight | 1 |
+| Jona Sophie | 9144718 | EconDB | deadweight | 1 |
+| Kanway Fortune | 9923968 | EconDB | deadweight | 1 |
+| Madeleine I | 7801855 | EconDB | deadweight | 1 |
+| Marla Tiger | 9932933 | EconDB | deadweight | 1 |
+| Marti Caribs | 9675834 | EconDB | deadweight | 1 |
+| Marti Cloud | 9477359 | EconDB | deadweight | 1 |
+| Medkon Perla | 9366457 | EconDB | deadweight | 1 |
+| Melina | 9401075 | EconDB | deadweight | 1 |
+| MTT Bangkok | 9974230 | EconDB | deadweight | 1 |
+| Navios Amarillo | 9324849 | EconDB | deadweight | 1 |
+| Navios Indigo | 9324875 | EconDB | deadweight | 1 |
+| New Mingzhou 68 | 9751755 | EconDB | deadweight | 1 |
+| Oceana | 9634684 | EconDB | deadweight | 1 |
+| OCEANA | 9667095 | EconDB | deadweight | 1 |
+| Oleander | 9827334 | EconDB | deadweight | 1 |
+| Pacific Grace | 9154828 | EconDB | deadweight | 1 |
+| PACIFIC TRADER | 9403839 | EconDB | deadweight | 1 |
+| Phuc Hung | 9122332 | EconDB | deadweight | 1 |
+| Pontresina | 9334521 | EconDB | deadweight | 1 |
+| Porto | 9481520 | EconDB | deadweight | 1 |
+| Seaboard Ranger | 9383297 | EconDB | deadweight | 1 |
+| Seamaster | 9783655 | EconDB | deadweight | 1 |
+| Seamaster | 9625920 | EconDB | deadweight | 1 |
+| Shinseto | 9673185 | EconDB | deadweight | 1 |
+| SL Falcon | 9395020 | EconDB | deadweight | 1 |
+| SL Hawk | 9395111 | EconDB | deadweight | 1 |
+| Spyros V | 9453365 | EconDB | deadweight | 1 |
+| ST. John | 9634646 | EconDB | deadweight | 1 |
+| Synergy Oakland | 9450583 | EconDB | deadweight | 1 |
+| Tiger Gaucho | 9405100 | EconDB | deadweight | 1 |
+| Tiger Plata | 9744685 | EconDB | deadweight | 1 |
+| Tropic Tide | 9039028 | EconDB | deadweight | 1 |
+| TVL Keelung | 9698381 | EconDB | deadweight | 1 |
+| Tzini | 9625906 | EconDB | deadweight | 1 |
+| Vinafco 26 | 9138367 | EconDB | deadweight | 1 |
+| Xian Feng Ju He | 1132290 | EconDB | deadweight | 1 |
+| Xin An | 9941104 | EconDB | deadweight | 1 |
+| ZIM Canada | 9945485 | ours | deadweight | 1 |
+
+### DNV public search
+
+26 ships, 52 fields. Fields: class society, class status.
+
+| Ship | IMO | Group | Fields it could fill | Count |
+|---|---|---|---|---|
+| (no name) | 9389708 | tracker | class society, class status | 2 |
+| (no name) | 9196840 | tracker | class society, class status | 2 |
+| (no name) | 9318163 | tracker | class society, class status | 2 |
+| (no name) | 9189354 | tracker | class society, class status | 2 |
+| (no name) | 9218650 | tracker | class society, class status | 2 |
+| (no name) | 9290567 | tracker | class society, class status | 2 |
+| (no name) | 9290555 | tracker | class society, class status | 2 |
+| (no name) | 9389693 | tracker | class society, class status | 2 |
+| (no name) | 9200706 | tracker | class society, class status | 2 |
+| Antwerp | 9398448 | ours | class society, class status | 2 |
+| Felixstowe | 9227039 | EconDB | class society, class status | 2 |
+| Four Star | 9280835 | ours | class society, class status | 2 |
+| GSL Alexandra | 9260457 | EconDB | class society, class status | 2 |
+| Jin Xiu He | 9177624 | EconDB | class society, class status | 2 |
+| Madeleine I | 7801855 | EconDB | class society, class status | 2 |
+| Navios Indigo | 9324875 | EconDB | class society, class status | 2 |
+| Phuc Hung | 9122332 | EconDB | class society, class status | 2 |
+| Seaspan Emerald | 9407134 | EconDB | class society, class status | 2 |
+| Shinseto | 9673185 | EconDB | class society, class status | 2 |
+| Synergy Oakland | 9450583 | EconDB | class society, class status | 2 |
+| Tropic Tide | 9039028 | EconDB | class society, class status | 2 |
+| Vinafco 26 | 9138367 | EconDB | class society, class status | 2 |
+| Xian Feng Ju He | 1132290 | EconDB | class society, class status | 2 |
+| ZIM Rotterdam | 9398450 | tracker | class society, class status | 2 |
+| ZIM Shanghai | 9305570 | tracker | class society, class status | 2 |
+| ZIM Yantian | 9305582 | tracker | class society, class status | 2 |
+
+### US Coast Guard PSIX
+
+51 ships, 51 fields. Fields: deadweight.
+
+| Ship | IMO | Group | Fields it could fill | Count |
+|---|---|---|---|---|
+| Admiral Mars | 9360984 | EconDB | deadweight | 1 |
+| Box Endurance | 9733820 | EconDB | deadweight | 1 |
+| Contship Art | 9664275 | EconDB | deadweight | 1 |
+| Contship Cup | 9509803 | EconDB | deadweight | 1 |
+| Contship Era | 9507702 | EconDB | deadweight | 1 |
+| Crystal A | 9799915 | EconDB | deadweight | 1 |
+| EA Breeze | 9366512 | EconDB | deadweight | 1 |
+| Glory Guangzhou | 9741982 | EconDB | deadweight | 1 |
+| Green Earth | 9865984 | EconDB | deadweight | 1 |
+| Haian Alfa | 9967043 | EconDB | deadweight | 1 |
+| He Jin | 9138252 | EconDB | deadweight | 1 |
+| Infinity | 9730866 | EconDB | deadweight | 1 |
+| Jin Xiu He | 9177624 | EconDB | deadweight | 1 |
+| Jona Sophie | 9144718 | EconDB | deadweight | 1 |
+| Kanway Fortune | 9923968 | EconDB | deadweight | 1 |
+| Madeleine I | 7801855 | EconDB | deadweight | 1 |
+| Marla Tiger | 9932933 | EconDB | deadweight | 1 |
+| Marti Caribs | 9675834 | EconDB | deadweight | 1 |
+| Marti Cloud | 9477359 | EconDB | deadweight | 1 |
+| Medkon Perla | 9366457 | EconDB | deadweight | 1 |
+| Melina | 9401075 | EconDB | deadweight | 1 |
+| MTT Bangkok | 9974230 | EconDB | deadweight | 1 |
+| Navios Amarillo | 9324849 | EconDB | deadweight | 1 |
+| Navios Indigo | 9324875 | EconDB | deadweight | 1 |
+| New Mingzhou 68 | 9751755 | EconDB | deadweight | 1 |
+| Oceana | 9634684 | EconDB | deadweight | 1 |
+| OCEANA | 9667095 | EconDB | deadweight | 1 |
+| Oleander | 9827334 | EconDB | deadweight | 1 |
+| Pacific Grace | 9154828 | EconDB | deadweight | 1 |
+| PACIFIC TRADER | 9403839 | EconDB | deadweight | 1 |
+| Phuc Hung | 9122332 | EconDB | deadweight | 1 |
+| Pontresina | 9334521 | EconDB | deadweight | 1 |
+| Porto | 9481520 | EconDB | deadweight | 1 |
+| Seaboard Ranger | 9383297 | EconDB | deadweight | 1 |
+| Seamaster | 9783655 | EconDB | deadweight | 1 |
+| Seamaster | 9625920 | EconDB | deadweight | 1 |
+| Shinseto | 9673185 | EconDB | deadweight | 1 |
+| SL Falcon | 9395020 | EconDB | deadweight | 1 |
+| SL Hawk | 9395111 | EconDB | deadweight | 1 |
+| Spyros V | 9453365 | EconDB | deadweight | 1 |
+| ST. John | 9634646 | EconDB | deadweight | 1 |
+| Synergy Oakland | 9450583 | EconDB | deadweight | 1 |
+| Tiger Gaucho | 9405100 | EconDB | deadweight | 1 |
+| Tiger Plata | 9744685 | EconDB | deadweight | 1 |
+| Tropic Tide | 9039028 | EconDB | deadweight | 1 |
+| TVL Keelung | 9698381 | EconDB | deadweight | 1 |
+| Tzini | 9625906 | EconDB | deadweight | 1 |
+| Vinafco 26 | 9138367 | EconDB | deadweight | 1 |
+| Xian Feng Ju He | 1132290 | EconDB | deadweight | 1 |
+| Xin An | 9941104 | EconDB | deadweight | 1 |
+| ZIM Canada | 9945485 | ours | deadweight | 1 |
+
+### Bureau Veritas (BV-classed ships)
+
+9 ships, 18 fields. Fields: builder / yard, deadweight.
+
+| Ship | IMO | Group | Fields it could fill | Count |
+|---|---|---|---|---|
+| Admiral Mars | 9360984 | EconDB | builder / yard, deadweight | 2 |
+| Contship Era | 9507702 | EconDB | builder / yard, deadweight | 2 |
+| Medkon Perla | 9366457 | EconDB | builder / yard, deadweight | 2 |
+| MTT Bangkok | 9974230 | EconDB | builder / yard, deadweight | 2 |
+| OCEANA | 9667095 | EconDB | builder / yard, deadweight | 2 |
+| PACIFIC TRADER | 9403839 | EconDB | builder / yard, deadweight | 2 |
+| Seamaster | 9625920 | EconDB | builder / yard, deadweight | 2 |
+| ST. John | 9634646 | EconDB | builder / yard, deadweight | 2 |
+| Tzini | 9625906 | EconDB | builder / yard, deadweight | 2 |
+
+### ClassNK (NKK-classed ships)
+
+5 ships, 10 fields. Fields: builder / yard, deadweight.
+
+| Ship | IMO | Group | Fields it could fill | Count |
+|---|---|---|---|---|
+| Glory Guangzhou | 9741982 | EconDB | builder / yard, deadweight | 2 |
+| Green Earth | 9865984 | EconDB | builder / yard, deadweight | 2 |
+| Kanway Fortune | 9923968 | EconDB | builder / yard, deadweight | 2 |
+| Navios Amarillo | 9324849 | EconDB | builder / yard, deadweight | 2 |
+| Pacific Grace | 9154828 | EconDB | builder / yard, deadweight | 2 |
+
+### ABS Record (ABS-classed ships)
+
+9 ships, 9 fields. Fields: owner.
+
+| Ship | IMO | Group | Fields it could fill | Count |
+|---|---|---|---|---|
+| Crystal A | 9799915 | EconDB | owner | 1 |
+| EA Breeze | 9366512 | EconDB | owner | 1 |
+| Haian Alfa | 9967043 | EconDB | owner | 1 |
+| Infinity | 9730866 | EconDB | owner | 1 |
+| Marla Tiger | 9932933 | EconDB | owner | 1 |
+| Pontresina | 9334521 | EconDB | owner | 1 |
+| SL Falcon | 9395020 | EconDB | owner | 1 |
+| SL Hawk | 9395111 | EconDB | owner | 1 |
+| TVL Keelung | 9698381 | EconDB | owner | 1 |
+
+### Korean Register (KR-classed ships)
+
+1 ships, 3 fields. Fields: builder / yard, deadweight, owner.
+
+| Ship | IMO | Group | Fields it could fill | Count |
+|---|---|---|---|---|
+| Tiger Gaucho | 9405100 | EconDB | builder / yard, deadweight, owner | 3 |
+
+### RINA (RINA-classed ships)
+
+2 ships, 2 fields. Fields: deadweight.
+
+| Ship | IMO | Group | Fields it could fill | Count |
+|---|---|---|---|---|
+| Melina | 9401075 | EconDB | deadweight | 1 |
+| Spyros V | 9453365 | EconDB | deadweight | 1 |
+
