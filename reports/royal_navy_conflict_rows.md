@@ -71,10 +71,10 @@ Checked against the upload snapshot and, for Cadiz and Venetia, the Wikidata ite
 | Q1185743 Thomas | P730 1949 | Replaced | 23 Sep 1940 (uboat.net 2220) in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5631224 Affleck | P289 Captain-class frigate (Q3793595) | Sourced | uboat.net 5885 and the Captain Class page (class/234.html), both in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5631224 Affleck | P289 Buckley-class destroyer escort (Q999831) | Sourced for the US Navy period | Navsource DE-71 (archives/06/071.htm) gives Buckley (lend-lease) as the class for the US Navy ship before transfer to Britain; the line is in `royal_navy_conflict_all_quickstatements.txt`. Navsource also gives the US Navy sale on 24 Jan 1947, which could source the US Navy end |
-| Q5631224 Affleck | P879 DE 71 | Unsourced, kept | Not in the decision |
+| Q5631224 Affleck | P879 DE 71 | Sourced, kept | Navsource DE-71 page (archives/06/071.htm) gives the hull number; line in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5631224 Affleck | P137 Royal Navy, no start | Missing date | Candidate: start 17 Sep 1943 (uboat.net 5885); `royal_navy_conflict_all_quickstatements.txt` |
 | Q5631224 Affleck | P137 Royal Navy end Aug 1945 | Unsourced | Not on uboat.net |
-| Q5631224 Affleck | P137 US Navy end 24 Jan 1947 | Unsourced | Not on uboat.net |
+| Q5631224 Affleck | P137 US Navy end 24 Jan 1947 | Sourced | Already on Wikidata with a Navsource reference (archives/06/071.htm), checked live; no line needed |
 | Q5631224 Affleck | P729 29 Sep 1943 | Replaced | 17 Sep 1943 (uboat.net 5885) in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5632881 Inglis | P289 Evarts-class destroyer escort (Q1381563) | Unsourced | Not on uboat.net; decision needed |
 | Q5632881 Inglis | P289 Captain-class frigate (Q3793595) | Unsourced | uboat.net 5478 supports it |
