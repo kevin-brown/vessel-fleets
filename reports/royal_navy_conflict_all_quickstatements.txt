@@ -326,3 +326,4 @@ Q5632620|P31|Q174736|S854|"https://uboat.net/allies/warships/ship/4577.html"|S81
 Q5632620|P495|Q145|S854|"https://uboat.net/allies/warships/ship/4577.html"|S813|+2026-12-30T00:00:00Z/11
 Q5632620|P2561|mul:"HMS Gravelines"|S854|"https://uboat.net/allies/warships/ship/4577.html"|S813|+2026-12-30T00:00:00Z/11
 Q5632620|P137|Q172771|P582|+1961-00-00T00:00:00Z/9|S854|"https://uboat.net/allies/warships/ship/4577.html"|S813|+2026-12-30T00:00:00Z/11
+Q5632620|P176|Q1029631|S854|"https://uboat.net/allies/warships/ship/4577.html"|S813|+2026-12-30T00:00:00Z/11
