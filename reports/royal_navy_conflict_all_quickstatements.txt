@@ -169,3 +169,7 @@ Q5977740|P137|Q172771|P582|+1947-03-00T00:00:00Z/10|S854|"https://uboat.net/alli
 Q5977740|P137|Q172771|S854|"https://uboat.net/allies/warships/ship/4328.html"|S813|+2026-12-30T00:00:00Z/11
 Q5977740|P289|Q1100454|S854|"https://uboat.net/allies/warships/ship/2231.html"|S813|+2026-12-30T00:00:00Z/11
 Q5977740|P289|Q2976015|S854|"https://uboat.net/allies/warships/ship/4328.html"|S813|+2026-12-30T00:00:00Z/11
+Q5977740|P2561|mul:"USS Abel P. Upshur"|S854|"https://uboat.net/allies/warships/ship/2231.html"|S813|+2026-12-30T00:00:00Z/11
+Q5977740|P2561|mul:"USS Abel P. Upshur"|S854|"https://www.navsource.net/archives/05/193.htm"|S813|+2026-12-30T00:00:00Z/11
+Q5977740|P2561|mul:"HMS Clare"|S854|"https://uboat.net/allies/warships/ship/4328.html"|S813|+2026-12-30T00:00:00Z/11
+Q5977740|P2561|mul:"HMS Clare"|S854|"https://www.navsource.net/archives/05/193.htm"|S813|+2026-12-30T00:00:00Z/11
