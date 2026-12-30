@@ -321,15 +321,23 @@ def reasons_to_skip(entity, fleet, class_members, former=False):
     return reasons
 
 
+def fleet_operator(statements):
+    """QID of the operator that applies today, else of the last one to end."""
+    return item_id(
+        current(statements)
+        or max(statements, key=lambda s: max(times(s, "P582"), default=""))
+    )
+
+
 def row(entity, fleet, former=False):
-    """The ship's CSV row. The flag is still a QID."""
+    """The ship's CSV row. The operator and flag are still QIDs."""
     periods = fleet_statements(entity, fleet, former)
     starts = [d[:4] for s in periods for d in times(s, "P580") if d]
     ends = [d[:4] for s in periods for d in (list(times(s, "P582")) or [""])]
     mmsi = current(claims(entity, "P587"))
     return {
         "fleet": fleet.name,
-        "operator": fleet.name,
+        "operator": fleet_operator(periods),
         "ship_name": ship_name(entity),
         "imo": imo(entity),
         "mmsi": value(mmsi) if mmsi else None,

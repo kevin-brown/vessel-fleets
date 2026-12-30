@@ -1,17 +1,17 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
-Fairplay Towage,Fairplay Towage,IMO 1050258,1050258,,Germany,,,2025,,,22.81,263,,,https://www.wikidata.org/wiki/Q139659193
-Fairplay Towage,Fairplay Towage,IMO 8116697,8116697,211290750,Germany,,,1982,,,27.96,218,,,https://www.wikidata.org/wiki/Q52325929
-Fairplay Towage,Fairplay Towage,IMO 8116702,8116702,,Germany,,,1982,,,27.96,218,,,https://www.wikidata.org/wiki/Q115125660
-Fairplay Towage,Fairplay Towage,IMO 8408480,8408480,211290770,Germany,,,1985,,,29.04,251,,,https://www.wikidata.org/wiki/Q83007849
-Fairplay Towage,Fairplay Towage,IMO 9036258,9036258,211207100,Germany,,,1992,,,31.34,368,,,https://www.wikidata.org/wiki/Q52339312
-Fairplay Towage,Fairplay Towage,IMO 9183398,9183398,,Germany,,,1998,,,30.58,359,,,https://www.wikidata.org/wiki/Q83626364
-Fairplay Towage,Fairplay Towage,IMO 9214989,9214989,,Antigua and Barbuda,,,2000,,,30.62,382,,,https://www.wikidata.org/wiki/Q52349837
-Fairplay Towage,Fairplay Towage,IMO 9338993,9338993,,Germany,,,2006,,,32.78,430,160,,https://www.wikidata.org/wiki/Q83594533
-Fairplay Towage,Fairplay Towage,Bugsier 5,9376206,218393000,Germany,,,2008,,,28,377,,,https://www.wikidata.org/wiki/Q52377921
-Fairplay Towage,Fairplay Towage,IMO 9565182,9565182,,Germany,,,2010,,,37,785,,,https://www.wikidata.org/wiki/Q83632260
-Fairplay Towage,Fairplay Towage,IMO 9763253,9763253,,Germany,,,2016,,,24.47,268,,,https://www.wikidata.org/wiki/Q83641621
-Fairplay Towage,Fairplay Towage,Fairplay-28,9765043,,Madeira,,,2015,,,32.5,466,,,https://www.wikidata.org/wiki/Q83651717
-Fairplay Towage,Fairplay Towage,IMO 9920485,9920485,,Poland,,,2023,,,,326,,,https://www.wikidata.org/wiki/Q134128030
-Fairplay Towage,Fairplay Towage,IMO 9932177,9932177,,Germany,,,2023,,,24.73,326,,,https://www.wikidata.org/wiki/Q124459394
-Fairplay Towage,Fairplay Towage,Fairplay-95,9964041,,Germany,,,2023,,,24.73,326,,,https://www.wikidata.org/wiki/Q126453685
-Fairplay Towage,Fairplay Towage,IMO 9964053,9964053,,Germany,,,2023,,,24.73,326,,,https://www.wikidata.org/wiki/Q130573356
+Fairplay Towage,Fairplay Towage Group,IMO 1050258,1050258,,Germany,,,2025,,,22.81,263,,,https://www.wikidata.org/wiki/Q139659193
+Fairplay Towage,Fairplay Towage Group,IMO 8116697,8116697,211290750,Germany,,,1982,,,27.96,218,,,https://www.wikidata.org/wiki/Q52325929
+Fairplay Towage,Fairplay Towage Group,IMO 8116702,8116702,,Germany,,,1982,,,27.96,218,,,https://www.wikidata.org/wiki/Q115125660
+Fairplay Towage,Fairplay Towage Group,IMO 8408480,8408480,211290770,Germany,,,1985,,,29.04,251,,,https://www.wikidata.org/wiki/Q83007849
+Fairplay Towage,Fairplay Towage Group,IMO 9036258,9036258,211207100,Germany,,,1992,,,31.34,368,,,https://www.wikidata.org/wiki/Q52339312
+Fairplay Towage,Fairplay Towage Group,IMO 9183398,9183398,,Germany,,,1998,,,30.58,359,,,https://www.wikidata.org/wiki/Q83626364
+Fairplay Towage,Fairplay Towage Group,IMO 9214989,9214989,,Antigua and Barbuda,,,2000,,,30.62,382,,,https://www.wikidata.org/wiki/Q52349837
+Fairplay Towage,Fairplay Towage Group,IMO 9338993,9338993,,Germany,,,2006,,,32.78,430,160,,https://www.wikidata.org/wiki/Q83594533
+Fairplay Towage,Fairplay Towage Group,Bugsier 5,9376206,218393000,Germany,,,2008,,,28,377,,,https://www.wikidata.org/wiki/Q52377921
+Fairplay Towage,Fairplay Towage Group,IMO 9565182,9565182,,Germany,,,2010,,,37,785,,,https://www.wikidata.org/wiki/Q83632260
+Fairplay Towage,Fairplay Towage Group,IMO 9763253,9763253,,Germany,,,2016,,,24.47,268,,,https://www.wikidata.org/wiki/Q83641621
+Fairplay Towage,Fairplay Towage Group,Fairplay-28,9765043,,Madeira,,,2015,,,32.5,466,,,https://www.wikidata.org/wiki/Q83651717
+Fairplay Towage,Fairplay Towage Group,IMO 9920485,9920485,,Poland,,,2023,,,,326,,,https://www.wikidata.org/wiki/Q134128030
+Fairplay Towage,Fairplay Towage Group,IMO 9932177,9932177,,Germany,,,2023,,,24.73,326,,,https://www.wikidata.org/wiki/Q124459394
+Fairplay Towage,Fairplay Towage Group,Fairplay-95,9964041,,Germany,,,2023,,,24.73,326,,,https://www.wikidata.org/wiki/Q126453685
+Fairplay Towage,Fairplay Towage Group,IMO 9964053,9964053,,Germany,,,2023,,,24.73,326,,,https://www.wikidata.org/wiki/Q130573356
