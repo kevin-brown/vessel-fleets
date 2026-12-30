@@ -91,74 +91,76 @@ GSL Valerie (IMO 9315874) is a ZIM charter from the Global Ship Lease page. Its 
 
 ## 3. EconDB ships tagged ZIM that are not on our lists
 
-EconDB lists 140 ships as operated by ZIM. 64 of them, with IMOs, are not on our 74-ship list or the tracker list. The EconDB operator field is a tag, so each one needs a check that ZIM actually operates it.
+EconDB lists 140 ships as operated by ZIM. 64 of them, with IMOs, are not on our 74-ship list or the tracker list. The EconDB operator field is a tag, so each ship needs a check that ZIM actually operates it.
 
-| Ship | IMO | Built | GT | EconDB owner | EconDB manager | Lookup needed |
-|---|---|---|---|---|---|---|
-| Admiral Mars | 9360984 | 2007 | 7112.0 | Peter Döhle Schiffahrts K.G. | ALBASHIPS DENIZCILIK ANONIM SIRKETI | Confirm ZIM operates it (EconDB tag only) |
-| Agate | 1100637 | – | – | – | – | Confirm ZIM operates it (EconDB tag only) |
-| Box Endurance | 9733820 | 2015 | 17907.0 | – | – | Confirm ZIM operates it (EconDB tag only) |
-| C Hamburg | 9450375 | 2009 | 91203.0 | Danaos Shipping Co.Ltd. | Danaos Shipping Co. Ltd. | Confirm ZIM operates it (EconDB tag only) |
-| Colorado | 9973690 | 2024 | 52228.0 | – | Wilhelmsen Ahrenkiel Ship Management GmbH & Co. KG | Confirm ZIM operates it (EconDB tag only) |
-| Contship Art | 9664275 | 2014 | 9950.0 | Contships Management Inc | – | Confirm ZIM operates it (EconDB tag only) |
-| Contship Cup | 9509803 | 2012 | 17068.0 | Marlow Navigation Co Ltd | Contships Management Inc. | Confirm ZIM operates it (EconDB tag only) |
-| Contship Era | 9507702 | 2009 | 9909.0 | – | CONTSHIPS MANAGEMENT INC. | Confirm ZIM operates it (EconDB tag only) |
-| Crystal A | 9799915 | 2017 | 9993.0 | X-Press Feeders | – | Confirm ZIM operates it (EconDB tag only) |
-| EA Breeze | 9366512 | 2009 | – | – | Spirit of Dubai GmbH & Cie. KG | Confirm ZIM operates it (EconDB tag only) |
-| Felixstowe | 9227039 | 2002 | 39941.0 | Seaspan | Seaspan Ship Management Ltd. | Confirm ZIM operates it (EconDB tag only) |
-| Garnet | 1100649 | – | – | – | – | Confirm ZIM operates it (EconDB tag only) |
-| Glory Guangzhou | 9741982 | 2016 | – | – | – | Confirm ZIM operates it (EconDB tag only) |
-| Green Earth | 9865984 | 2020 | 17954.0 | XT Shipping Group | – | Confirm ZIM operates it (EconDB tag only) |
-| GSL Alexandra | 9260457 | 2004 | 93496.0 | Maersk | – | Confirm ZIM operates it (EconDB tag only) |
-| Haian Alfa | 9967043 | 2023 | 18852.0 | Hai An Transport and Stevedoring JSC | – | Confirm ZIM operates it (EconDB tag only) |
-| He Jin | 9138252 | 1997 | 15906.0 | – | – | Confirm ZIM operates it (EconDB tag only) |
-| Infinity | 9730866 | 2017 | 17119.0 | Kotoku Kaiun KK | – | Confirm ZIM operates it (EconDB tag only) |
-| Jin Xiu He | 9177624 | 1998 | 18597.0 | – | – | Confirm ZIM operates it (EconDB tag only) |
-| Jona Sophie | 9144718 | 1997 | 9962.0 | – | Reederei Stefan Patjens GmbH & Co. KG | Confirm ZIM operates it (EconDB tag only) |
-| Kanway Fortune | 9923968 | 2022 | 18526.0 | – | – | Confirm ZIM operates it (EconDB tag only) |
-| Loncomilla | 9437385 | 2009 | 40541.0 | – | – | Confirm ZIM operates it (EconDB tag only) |
-| Mackenzie | 9973688 | 2024 | – | – | Wilhelmsen Ahrenkiel Ship Management GmbH & Co. KG | Confirm ZIM operates it (EconDB tag only) |
-| Madeleine I | 7801855 | 1980 | – | – | – | Confirm ZIM operates it (EconDB tag only) |
-| Marla Tiger | 9932933 | 2022 | – | Shoei Kisen Kaisha Ltd | MARLA DRY BULK SHIPMANAGEMENT | Confirm ZIM operates it (EconDB tag only) |
-| Marti Caribs | 9675834 | 2016 | – | – | – | Confirm ZIM operates it (EconDB tag only) |
-| Marti Cloud | 9477359 | 2010 | 16162.0 | Schiffahrtsgesellschaft Oltmann mbH & Co. KG | Schiffahrtsgesellschaft Oltmann mbH & Co. KG | Confirm ZIM operates it (EconDB tag only) |
-| Medkon Perla | 9366457 | 2007 | 9978.0 | – | Okyanus Ege Denizcilik Ticaret A.S. | Confirm ZIM operates it (EconDB tag only) |
-| Melina | 9401075 | 2009 | 40030.0 | – | TECHNOMAR SHIPPING INC-LIB | Confirm ZIM operates it (EconDB tag only) |
-| MTT Bangkok | 9974230 | 2024 | – | – | – | Confirm ZIM operates it (EconDB tag only) |
-| Navios Amarillo | 9324849 | 2007 | 39906.0 | Navios Corporation | – | Confirm ZIM operates it (EconDB tag only) |
-| Navios Indigo | 9324875 | 2007 | 39906.0 | Navios Corporation | Navios Containers Management Inc | Confirm ZIM operates it (EconDB tag only) |
-| New Mingzhou 68 | 9751755 | 2017 | – | – | – | Confirm ZIM operates it (EconDB tag only) |
-| Oceana | 9634684 | 2013 | 17769.0 | Buss Shipping GmbH & Co. KG | Leonhardt & Blumberg Shipmanagement GmbH & Co. KG | Confirm ZIM operates it (EconDB tag only) |
-| OCEANA | 9667095 | – | – | – | – | Confirm ZIM operates it (EconDB tag only) |
-| Oleander | 9827334 | 2019 | – | – | Nordic Hamburg Shipmanagement GmbH & Co. KG | Confirm ZIM operates it (EconDB tag only) |
-| Pacific Grace | 9154828 | 1997 | 9352.0 | – | – | Confirm ZIM operates it (EconDB tag only) |
-| PACIFIC TRADER | 9403839 | 2009 | 12164.0 | – | – | Confirm ZIM operates it (EconDB tag only) |
-| Phuc Hung | 9122332 | 1996 | – | – | – | Confirm ZIM operates it (EconDB tag only) |
-| Pontresina | 9334521 | 2008 | 28270.0 | – | – | Confirm ZIM operates it (EconDB tag only) |
-| Porto | 9481520 | 2010 | 28561.0 | – | Reederei F. Laeisz GmbH | Confirm ZIM operates it (EconDB tag only) |
-| Pusan C | 9307229 | 2006 | 108069.0 | Danaos Shipping Co.Ltd. | Danaos Shipping Co LTD | Confirm ZIM operates it (EconDB tag only) |
-| Seaboard Ranger | 9383297 | 2009 | – | – | Hartmann Dry Cargo Germany GmbH & Co. KG | Confirm ZIM operates it (EconDB tag only) |
-| Seamaster | 9783655 | 2018 | – | – | – | Confirm ZIM operates it (EconDB tag only) |
-| Seamaster | 9625920 | 2013 | 20239.0 | Eastern Mediterranean Maritime Limited | Eastern Mediterranean Maritime Limited | Confirm ZIM operates it (EconDB tag only) |
-| Seasmile | 9632820 | 2013 | 52467.0 | – | Thenamaris ConBulk Inc. | Confirm ZIM operates it (EconDB tag only) |
-| Seaspan Emerald | 9407134 | 2009 | – | Seaspan | Seaspan Ship Management Ltd. | Confirm ZIM operates it (EconDB tag only) |
-| Shinseto | 9673185 | 2013 | – | – | – | Confirm ZIM operates it (EconDB tag only) |
-| SL Falcon | 9395020 | 2006 | – | – | – | Confirm ZIM operates it (EconDB tag only) |
-| SL Hawk | 9395111 | 2007 | 15375.0 | – | – | Confirm ZIM operates it (EconDB tag only) |
-| Spyros V | 9453365 | 2011 | 40542.0 | – | TECHNOMAR SHIPPING INC-LIB | Confirm ZIM operates it (EconDB tag only) |
-| ST. John | 9634646 | 2014 | 16889.0 | Eastern Mediterranean Maritime Limited | Eastern Mediterranean Maritime Limited | Confirm ZIM operates it (EconDB tag only) |
-| Synergy Oakland | 9450583 | 2009 | 40030.0 | Euroseas LTD | Eurobulk Ltd. | Confirm ZIM operates it (EconDB tag only) |
-| Tiger Gaucho | 9405100 | 2008 | – | – | – | Confirm ZIM operates it (EconDB tag only) |
-| Tiger Plata | 9744685 | 2016 | 18826.0 | X-Press Feeders | Eastaway Ship Management Pte. Ltd. | Confirm ZIM operates it (EconDB tag only) |
-| Tropic Tide | 9039028 | 1993 | 6536.0 | – | – | Confirm ZIM operates it (EconDB tag only) |
-| TVL Keelung | 9698381 | 2015 | – | – | – | Confirm ZIM operates it (EconDB tag only) |
-| Tzini | 9625906 | 2013 | 20239.0 | Eastern Mediterranean Maritime Limited | Eastern Mediterranean Maritime Limited | Confirm ZIM operates it (EconDB tag only) |
-| Vinafco 26 | 9138367 | 1997 | – | – | – | Confirm ZIM operates it (EconDB tag only) |
-| Xian Feng Ju He | 1132290 | – | – | – | – | Confirm ZIM operates it (EconDB tag only) |
-| Xin An | 9941104 | 2022 | 18514.0 | Dandong Marine | – | Confirm ZIM operates it (EconDB tag only) |
-| Zhong Gu Lan Zhou | 9938949 | 2023 | – | – | – | Confirm ZIM operates it (EconDB tag only) |
-| Zhong Gu XI An | 9938951 | 2023 | 54466.0 | – | – | Confirm ZIM operates it (EconDB tag only) |
-| Zoi | 9216987 | 2000 | 65059.0 | Technomar Shipping Inc | – | Confirm ZIM operates it (EconDB tag only) |
+Lookups run in this update: VesselFinder, IACS, EU MRV, US Coast Guard PSIX, DNV and Lloyd's Register public search. 33 of 64 ships have every register checked so far. Ships marked pending are still being looked up. ITU MARS was not run.
+
+| Ship | IMO | VesselFinder (name, flag, GT, built) | IACS | PSIX (newest cert) | EU MRV company | DNV | Lloyd's | Verdict |
+|---|---|---|---|---|---|---|---|---|
+| Pusan C | 9307229 | PUSAN C, Cyprus, GT 108069, 2006 | LRS (Delivered) | PUSAN C, Cyprus, cert 2026-08-15 | Danaos Shipping Co LTD (2024) | not found | PUSAN C; Classed; owner Karlita Shipping Co Ltd | no ZIM link in these registers |
+| C Hamburg | 9450375 | C HAMBURG, Liberia, GT 91203, 2009 | NV (Delivered) | C HAMBURG, Liberia, cert 2026-03-27 | Danaos Shipping Co LTD (2024) | record (C HAMBURG; services MLC,ISPS,ISM-VE) | not found | no ZIM link in these registers |
+| GSL Alexandra | 9260457 | GSL ALEXANDRA, Liberia, GT 93496, 2004 | in IACS (row incomplete) | GSL ALEXANDRA, Liberia, cert 2026-04-29 | – | not found | not found | no ZIM link in these registers |
+| Agate | 1100637 | AGATE, Marshall Islands, GT 75680, 2026 | NV (Delivered) | MISS MARILYN, United States, cert none | – | record (AGATE; services ERS,MLC,ISPS,ISM-VE) | not found | no ZIM link in these registers |
+| Garnet | 1100649 | GARNET, Marshall Islands, GT 75680, 2026 | NV (Delivered) | MEDITATION, United States, cert none | – | record (GARNET; services ERS,MLC,ISPS,ISM-VE) | not found | no ZIM link in these registers |
+| Zoi | 9216987 | ZOI, Liberia, GT 65059, 2000 | RINA (Delivered) | ZOI, Liberia, cert 2022-04-22 | – | not found | not found | no ZIM link in these registers |
+| Colorado | 9973690 | COLORADO, Portugal, GT 52228, 2024 | NV (Delivered) | COLORADO, Portugal, cert 2025-07-03 | – | record (COLORADO; services ERS,MLC,ISPS,ISM-VE) | not found | no ZIM link in these registers |
+| Mackenzie | 9973688 | MACKENZIE, Portugal, GT 52228, 2024 | NV (Delivered) | MACKENZIE, Portugal, cert 2024-10-22 | – | record (MACKENZIE; services ERS,MLC,ISPS,ISM-VE) | not found | no ZIM link in these registers |
+| Seasmile | 9632820 | SEASMILE, Malta, GT 52467, 2013 | LRS (Delivered) | SEASMILE, Malta, cert 2017-06-29 | Thenamaris ConBulk Inc. (2025) | not found | SEASMILE; Classed; owner Quick Star Marine SA | no ZIM link in these registers |
+| Seaspan Emerald | 9407134 | SEASPAN EMERALD, Singapore, GT 54940, 2009 | in IACS (row incomplete) | SEASPAN EMERALD, Hong Kong, cert 2024-09-05 | Seaspan Ship Management Ltd. (2025) | record (SEASPAN EMERALD; services ERS,MLC,ISPS,ISM-VE) | not found | no ZIM link in these registers |
+| Zhong Gu Lan Zhou | 9938949 | ZHONG GU LAN ZHOU, China, GT 54466, 2023 | CCS (Delivered) | not found | – | not found | not found | no ZIM link in these registers |
+| Zhong Gu XI An | 9938951 | ZHONG GU XI AN, China, GT 54466, 2023 | CCS (Delivered) | not found | – | not found | not found | no ZIM link in these registers |
+| Loncomilla | 9437385 | LONCOMILLA, Liberia, GT 40541, 2009 | RINA (Delivered) | LONCOMILLA, Liberia, cert 2025-12-18 | – | not found | not found | no ZIM link in these registers |
+| Felixstowe | 9227039 | FELIXSTOWE, Bahamas, GT 39941, 2002 | in IACS (row incomplete) | FELIXSTOWE, Bahamas, cert 2026-01-09 | MIKI KISEN INC. (2025) | record (FELIXSTOWE; services ERS,MLC,ISPS,ISM-VE) | not found | no ZIM link in these registers |
+| Melina | 9401075 | MELINA, Marshall Islands, GT 40030, 2009 | RINA (Delivered) | MELINA, Marshall Islands, cert 2025-02-04 | TECHNOMAR SHIPPING INC-LIB (2024) | not found | not found | no ZIM link in these registers |
+| Synergy Oakland | 9450583 | SYNERGY OAKLAND, Cyprus, GT 40030, 2009 | in IACS (row incomplete) | SYNERGY OAKLAND, Cyprus, cert 2024-01-18 | – | record (SYNERGY OAKLAND; services none) | not found | no ZIM link in these registers |
+| Navios Indigo | 9324875 | NAVIOS INDIGO, Marshall Islands, GT 39906, 2007 | in IACS (row incomplete) | NAVIOS INDIGO, Marshall Islands, cert 2024-03-19 | Navios Containers Management (2024) | record (NAVIOS INDIGO; services ERS) | not found | no ZIM link in these registers |
+| Spyros V | 9453365 | SPYROS V, Malta, GT 40542, 2011 | RINA (Delivered) | SPYROS V, Malta, cert 2025-11-13 | TECHNOMAR SHIPPING INC-LIB (2025) | not found | not found | no ZIM link in these registers |
+| Navios Amarillo | 9324849 | NAVIOS AMARILLO, Marshall Islands, GT 39906, 2007 | NKK (Delivered) | NAVIOS AMARILLO, Marshall Islands, cert 2025-07-22 | – | record (NAVIOS AMARILLO; services ERS) | not found | no ZIM link in these registers |
+| Porto | 9481520 | PORTO, Liberia, GT 28561, 2010 | NV (Delivered) | PORTO, Liberia, cert 2025-05-29 | – | record (PORTO; services ERS,MLC,ISPS,ISM-VE) | not found | no ZIM link in these registers |
+| Pontresina | 9334521 | PONTRESINA, Liberia, GT 28270, 2008 | ABS (Delivered) | PONTRESINA, Liberia, cert 2023-05-19 | – | not found | not found | no ZIM link in these registers |
+| Kanway Fortune | 9923968 | KANWAY FORTUNE, Hong Kong, GT 18526, 2022 | NKK (Delivered) | not found | – | not found | not found | no ZIM link in these registers |
+| Green Earth | 9865984 | GREEN EARTH, Singapore, GT 17954, 2020 | NKK (Delivered) | not found | – | not found | not found | no ZIM link in these registers |
+| Infinity | 9730866 | INFINITY, Marshall Islands, GT 17119, 2017 | ABS (Delivered) | not found | – | not found | not found | no ZIM link in these registers |
+| MTT Bangkok | 9974230 | MTT BANGKOK, Panama, GT 18680, 2024 | BV (Withdrawn) | not found | – | not found | not found | no ZIM link in these registers |
+| Haian Alfa | 9967043 | HAIAN ALFA, Viet Nam, GT 18852, 2023 | ABS (Delivered) | not found | – | not found | not found | no ZIM link in these registers |
+| Xin An | 9941104 | XIN AN, Hong Kong, GT 18724, 2022 | CCS (Delivered) | not found | – | not found | not found | no ZIM link in these registers |
+| Seamaster | 9783655 | SEAMASTER, Panama, GT 22716, 2018 | LRS (Delivered) | SEAMASTER, Panama, cert 2024-03-25 | INTEROCEAN SHIP MANAGEMENT & SERVICES LTD. (2025) | not found | SEAMASTER; Classed; owner Master Maritime Co Ltd | no ZIM link in these registers |
+| Seamaster | 9625920 | SEAMASTER, Malta, GT 20239, 2013 | BV (Delivered) | SEAMASTER, Malta, cert 2023-08-28 | Eastern Mediterranean Maritime Limited (2025) | not found | not found | no ZIM link in these registers |
+| Tzini | 9625906 | TZINI, Malta, GT 20239, 2013 | BV (Delivered) | TZINI, Malta, cert 2026-04-28 | Eastern Mediterranean Maritime Limited (2025) | not found | not found | no ZIM link in these registers |
+| Oceana | 9634684 | OCEANA, Antigua & Barbuda, GT 17769, 2013 | NV (Delivered) | OCEANA, Antigua And Barbuda, cert 2023-09-08 | – | record (OCEANA; services MLC,ISPS,ISM-VE) | not found | no ZIM link in these registers |
+| Box Endurance | 9733820 | BOX ENDURANCE, Liberia, GT 17907, 2015 | LRS (Delivered) | BOX ENDURANCE, Liberia, cert 2026-10-30 | – | not found | BOX ENDURANCE; Classed; owner Aigli Navigation Inc | no ZIM link in these registers |
+| ST. John | 9634646 | ST. JOHN, Malta, GT 16889, 2014 | BV (Delivered) | ST. JOHN, Malta, cert 2025-04-07 | Eastern Mediterranean Maritime Limited (2025) | not found | not found | no ZIM link in these registers |
+| Marla Tiger | 9932933 | MARLA TIGER, Marshall Islands, GT 18658, 2022 | ABS (Delivered) | pending | MARLA DRY BULK SHIPMANAGEMENT (2025) | pending | pending | no ZIM link in these registers (pending: psix, dnv, lr) |
+| Tiger Plata | 9744685 | TIGER PLATA, Singapore, GT 18807, 2016 | NV (Delivered) | pending | – | pending | pending | no ZIM link in these registers (pending: psix, dnv, lr) |
+| Xian Feng Ju He | 1132290 | XIAN FENG JU HE, Jamaica, GT 18637, 2025 | not in IACS | pending | – | pending | pending | no ZIM link in these registers (pending: psix, dnv, lr) |
+| He Jin | 9138252 | HE JIN, China, GT 15906, 1997 | CCS (Delivered) | pending | – | pending | pending | no ZIM link in these registers (pending: psix, dnv, lr) |
+| Contship Cup | 9509803 | CONTSHIP CUP, Cyprus, GT 17068, 2012 | NV (Delivered) | pending | – | pending | pending | no ZIM link in these registers (pending: psix, dnv, lr) |
+| Marti Cloud | 9477359 | MARTI CLOUD, Liberia, GT 16137, 2010 | LRS (Delivered) | pending | – | pending | pending | no ZIM link in these registers (pending: psix, dnv, lr) |
+| SL Hawk | 9395111 | SL HAWK, Liberia, GT 15375, 2007 | ABS (Delivered) | pending | AS FIORELLA OpCo B.V. (2025) | pending | pending | no ZIM link in these registers (pending: psix, dnv, lr) |
+| SL Falcon | 9395020 | SL FALCON, Liberia, GT 15375, 2006 | ABS (Delivered) | pending | – | pending | pending | no ZIM link in these registers (pending: psix, dnv, lr) |
+| Jin Xiu He | 9177624 | JIN XIU HE, China, GT 18597, 1998 | not in IACS | pending | – | pending | pending | no ZIM link in these registers (pending: psix, dnv, lr) |
+| EA Breeze | 9366512 | EA BREEZE, Liberia, GT 10308, 2009 | ABS (Delivered) | pending | Spirit of Dubai GmbH & Cie. KG (2025) | pending | pending | no ZIM link in these registers (pending: psix, dnv, lr) |
+| Medkon Perla | 9366457 | MEDKON PERLA, Panama, GT 9978, 2007 | BV (Delivered) | pending | Okyanus Ege Denizcilik Ticaret A.S. (2025) | pending | pending | no ZIM link in these registers (pending: psix, dnv, lr) |
+| Contship Era | 9507702 | CONTSHIP ERA, Liberia, GT 9909, 2009 | BV (Withdrawn) | pending | CONTSHIPS MANAGEMENT INC. (2025) | pending | pending | no ZIM link in these registers (pending: psix, dnv, lr) |
+| Tiger Gaucho | 9405100 | TIGER GAUCHO, Panama, GT 9957, 2008 | KR (Delivered) | pending | – | pending | pending | no ZIM link in these registers (pending: psix, dnv, lr) |
+| Contship Art | 9664275 | pending | LRS (Withdrawn) | pending | – | pending | pending | no ZIM link in these registers (pending: vf, psix, dnv, lr) |
+| TVL Keelung | 9698381 | pending | ABS (Withdrawn) | pending | – | pending | pending | no ZIM link in these registers (pending: vf, psix, dnv, lr) |
+| Marti Caribs | 9675834 | pending | LRS (Delivered) | pending | – | pending | pending | no ZIM link in these registers (pending: vf, psix, dnv, lr) |
+| Seaboard Ranger | 9383297 | pending | NV (Delivered) | pending | – | pending | pending | no ZIM link in these registers (pending: vf, psix, dnv, lr) |
+| Crystal A | 9799915 | pending | ABS (Delivered) | pending | – | pending | pending | no ZIM link in these registers (pending: vf, psix, dnv, lr) |
+| Glory Guangzhou | 9741982 | pending | NKK (Delivered) | pending | – | pending | pending | no ZIM link in these registers (pending: vf, psix, dnv, lr) |
+| New Mingzhou 68 | 9751755 | pending | CCS (Delivered) | pending | – | pending | pending | no ZIM link in these registers (pending: vf, psix, dnv, lr) |
+| Jona Sophie | 9144718 | pending | NV (Reinstated) | pending | Reederei Stefan Patjens GmbH & Co. KG (2025) | pending | pending | no ZIM link in these registers (pending: vf, psix, dnv, lr) |
+| Pacific Grace | 9154828 | pending | NKK (Delivered) | pending | – | pending | pending | no ZIM link in these registers (pending: vf, psix, dnv, lr) |
+| Admiral Mars | 9360984 | pending | BV (Delivered) | pending | ALBASHIPS DENIZCILIK ANONIM SIRKETI (2025) | pending | pending | no ZIM link in these registers (pending: vf, psix, dnv, lr) |
+| Vinafco 26 | 9138367 | pending | not in IACS | pending | – | pending | pending | no ZIM link in these registers (pending: vf, psix, dnv, lr) |
+| Oleander | 9827334 | pending | NV (Delivered) | pending | – | pending | pending | no ZIM link in these registers (pending: vf, psix, dnv, lr) |
+| Phuc Hung | 9122332 | pending | not in IACS | pending | – | pending | pending | no ZIM link in these registers (pending: vf, psix, dnv, lr) |
+| Tropic Tide | 9039028 | pending | in IACS (row incomplete) | pending | – | pending | pending | no ZIM link in these registers (pending: vf, psix, dnv, lr) |
+| Madeleine I | 7801855 | pending | not in IACS | pending | – | pending | pending | no ZIM link in these registers (pending: vf, psix, dnv, lr) |
+| Shinseto | 9673185 | pending | not in IACS | pending | – | pending | pending | no ZIM link in these registers (pending: vf, psix, dnv, lr) |
+| OCEANA | 9667095 | pending | BV (Delivered) | pending | – | pending | pending | no ZIM link in these registers (pending: vf, psix, dnv, lr) |
+| PACIFIC TRADER | 9403839 | pending | BV (Delivered) | pending | – | pending | pending | no ZIM link in these registers (pending: vf, psix, dnv, lr) |
 
 ### EconDB ships without an IMO
 
