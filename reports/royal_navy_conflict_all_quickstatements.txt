@@ -317,3 +317,4 @@ Q5632527|P176|Q2061530|S854|"https://uboat.net/allies/warships/ship/4576.html"|S
 Q5632527|P137|Q172771|P582|+1957-01-24T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/4576.html"|S813|+2026-12-30T00:00:00Z/11
 Q5632527|P137|Q2258261|P580|+1957-01-24T00:00:00Z/11|P582|+1985-00-00T00:00:00Z/9|S854|"https://uboat.net/allies/warships/ship/4576.html"|S813|+2026-12-30T00:00:00Z/11|!S854|"https://web.archive.org/web/20250823205006/http://www.navypedia.org/ships/pakistan/pak_dd_badr.htm"|S813|+2026-12-30T00:00:00Z/11
 Q5632527|P2561|mul:"PNS Badr"|P137|Q2258261|S854|"https://uboat.net/allies/warships/ship/4576.html"|S813|+2026-12-30T00:00:00Z/11
+-STATEMENT|Q5632527$6EF5CBCB-9902-49CF-9FE1-C151AC408721
