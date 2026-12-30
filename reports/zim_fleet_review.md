@@ -35,7 +35,7 @@ Sources used: IACS vessels in class, DNV, US Coast Guard PSIX, ITU MARS, Bureau 
 
 ### Conflicting figures to resolve
 
-Antwerp gross tonnage differs by 64 tonnes (0.06%). It is treated as the same figure, and the more precise Korean Register value (113980.00) is kept, with both sources. The other figures below differ by more than rounding, so both are kept, each with its source. Coast Guard flags are not dated and may be old, so treat them as leads.
+Antwerp gross tonnage differs by 64 tonnes (0.06%). It is treated as the same figure, and the more precise Korean Register value (113980.00) is kept, with both sources. The other figures below differ by more than rounding, so both are kept, each with its source. Length pairs are kept separate. Each length is a separate P2043 statement, with P1013 naming what it measures: length overall (Q2358152) for our figures, and a criterion item for the Coast Guard convention length. That criterion item is not yet confirmed, and no qualifier has been added to Wikidata or the QuickStatements file. Coast Guard flags are not dated and may be old, so treat them as leads.
 
 | Ship | IMO | Field | Our figure | Register figure | Source of register figure |
 |---|---|---|---|---|---|
@@ -48,19 +48,19 @@ Antwerp gross tonnage differs by 64 tonnes (0.06%). It is treated as the same fi
 | ZIM Asia | 9464716 | deadweight | 54308 | 52360 | Coast Guard |
 | ZIM Asia | 9464716 | MMSI | 636021664 | 538090522 | ITU |
 | ZIM Australia | 9366445 | flag | Liberia | Marshall Islands | Coast Guard (undated) |
-| ZIM Coral | 9967964 | length overall | 272 | 266.82 | Coast Guard (convention length) |
-| ZIM Diamond | 9968047 | length overall | 271.98 | 266.82 | Coast Guard (convention length) |
+| ZIM Coral | 9967964 | length overall (ours) and convention length (Coast Guard), kept separate | 272 | 266.82 | Coast Guard (convention length) |
+| ZIM Diamond | 9968047 | length overall (ours) and convention length (Coast Guard), kept separate | 271.98 | 266.82 | Coast Guard (convention length) |
 | ZIM Falcon | 9960514 | deadweight | 63027 | 65275 | Coast Guard |
 | ZIM Iberia | 9431719 | deadweight | 50300 | 39272 | Coast Guard |
 | ZIM Mount Blanc | 9931111 | deadweight | 160978 | 81372 | Coast Guard |
-| ZIM Mount Denali | 9931123 | length overall | 366.08 | 360.0 | Coast Guard (convention length) |
+| ZIM Mount Denali | 9931123 | length overall (ours) and convention length (Coast Guard), kept separate | 366.08 | 360.0 | Coast Guard (convention length) |
 | ZIM Mount Denali | 9931123 | flag | Singapore | Hong Kong | Coast Guard (undated) |
-| ZIM Mount Vinson | 9932531 | length overall | 366.08 | 360.0 | Coast Guard (convention length) |
+| ZIM Mount Vinson | 9932531 | length overall (ours) and convention length (Coast Guard), kept separate | 366.08 | 360.0 | Coast Guard (convention length) |
 | ZIM New Zealand | 9366471 | deadweight | 12900 | 12595 | Coast Guard |
 | ZIM New Zealand | 9366471 | flag | Liberia | Marshall Islands | Coast Guard (undated) |
 | ZIM Ruby | 9968009 | flag | Singapore | Hong Kong | Coast Guard (undated) |
 | ZIM Spinel | 9968035 | flag | Singapore | Hong Kong | Coast Guard (undated) |
-| ZIM USA | 9945473 | length overall | 329.85 | 318.79 | Coast Guard (convention length) |
+| ZIM USA | 9945473 | length overall (ours) and convention length (Coast Guard), kept separate | 329.85 | 318.79 | Coast Guard (convention length) |
 | ZIM USA | 9945473 | flag | Marshall Islands | Hong Kong | Coast Guard (undated) |
 | ZIM Vietnam | 9244922 | deadweight | 101939 | 81208 | Coast Guard |
 | ZIM Shekou | 9322322 | name | ZIM Shekou | SHEKOU STAR | Lloyd's Register public search (name) |
