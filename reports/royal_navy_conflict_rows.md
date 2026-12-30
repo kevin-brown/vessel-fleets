@@ -97,7 +97,7 @@ Checked against the upload snapshot and, for Cadiz and Venetia, the Wikidata ite
 | Q5977740 Abel P. Upshur | P137 Royal Navy (Q172771), no dates | Missing dates | Candidate: start 9 Sep 1940 (uboat.net 2231); `royal_navy_conflict_all_quickstatements.txt` |
 | Q5977740 Abel P. Upshur | P137 United States Coast Guard (Q11224), no dates | Unsourced | Candidate: start 5 Nov 1930 and end 21 May 1934 (uboat.net 2231, loan as CG-15); lines in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5977740 Abel P. Upshur | P730 Aug 1945 | Replaced | 9 Sep 1940 (uboat.net 2231) in `royal_navy_conflict_all_quickstatements.txt` |
-| Q5977740 Abel P. Upshur | P729 23 Nov 1920 | Unsourced | Matches uboat.net 2231 commissioned date |
+| Q5977740 Abel P. Upshur | P729 23 Nov 1920 | Sourced | uboat.net 2231 commissioned 23 Nov 1920; line in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5634896 Wakeful | P289 Type 15 frigate (Q3486743) | Unsourced | Not covered by uboat.net (F 159 decision open) |
 | Q5634896 Wakeful | P729 1943 | Replaced | 17 Feb 1944 (uboat.net 4526) in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5630545 Queenborough | P879 D 19 | Unsourced, kept | Source is naval-history.net; add it to the line |
