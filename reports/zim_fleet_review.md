@@ -673,11 +673,11 @@ Every ship with an IMO in our data was looked up in each register that could be 
 | [US Coast Guard PSIX](https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx) | 74 | 74 | Automatic, by IMO | Call sign, flag, convention length and breadth, tonnage, dead weight. Records are never cleared, so the flag and certificate dates need checking |
 | [ITU MARS](https://mmsapp.itu.int/mmsapp/ShipStation/list) | 74 | 45 | Automatic, by IMO | MMSI and call sign. The 29 without a record are not in the ITU list |
 | [Bureau Veritas fleet search](https://marine-offshore.bureauveritas.com/bv-fleet/) | 2 | 2 | Automatic, by IMO | Flag and ship type only |
-| [ClassNK](https://www.classnk.or.jp/register/regships/regships.aspx) | 3 | 0 | Automatic attempt | The search returned no result for any of the three IMOs. Manual |
+| [ClassNK](https://www.classnk.or.jp/register/regships/regships.aspx) | 3 | 3 | Manual: ship record, from screenshots supplied | Owner, management company, tonnage, dimensions, build date and yard. The automatic IMO search returned no result |
 | [ABS Record](https://absrecord.eagle.org) | 8 | 8 | Manual: details pages, from screenshots supplied | Class, call sign, flag, official number, port, builder, dates, dimensions, tonnage. The Owner tab is still needed. The ABS search asks for a CAPTCHA, so this was not automated |
 | [Lloyd's Register public search](https://www.lr.org/en/about-us/who-we-are/lr-ships-in-class/) | 12 | 11 | Automatic, by IMO (public search, no login or CAPTCHA) | IMO, name, class status, registered owner, build date, flag and type. The ClassDirect record (classification and survey detail) is behind a paywall. Four Star returned nothing by IMO |
-| RINA | 2 | – | Not automated | No public register found. Manual |
-| Korean Register | 2 | – | Not automated | The ship search asks for a member login. Manual |
+| RINA register (Leonardo pages) | 2 | 2 | Manual: from screenshots supplied | Owner, flag, call sign, tonnage, shipyard. Norfolk's DWT is shown two ways in the record |
+| [Korean Register](https://www.krs.co.kr/eng/) | 2 | 2 | Manual: ship record, from screenshots supplied | Owner, manager, tonnage, dimensions, builder. Survey status needs the shipowner's consent |
 
 ## Manual register lookups
 
@@ -754,31 +754,62 @@ Source: [Lloyd's Register, ships in class](https://www.lr.org/en/about-us/who-we
 
 ### ClassNK
 
-[ClassNK register](https://www.classnk.or.jp/register/regships/regships.aspx). The automatic search returned no result for these three IMOs, so search each by hand
+[ClassNK register](https://www.classnk.or.jp/register/regships/regships.aspx). Screenshots of the ClassNK ship record were supplied for these three ships; the details are in the table below. The automatic IMO search returned no result
 
 | Ship | IMO | Missing information |
 |---|---|---|
-| ZIM Bangkok | 9936525 | MMSI, operator (Wikidata), owner, manager (register), year built, builder / yard, length overall, breadth, vessel type |
-| ZIM Savannah | 9250971 | operator (Wikidata), owner, manager (register), builder / yard, vessel type |
-| ZIM Thailand | 9936513 | MMSI, operator (Wikidata), owner, manager (register), year built, builder / yard, length overall, breadth, vessel type |
+| ZIM Bangkok | 9936525 | MMSI, operator (Wikidata) |
+| ZIM Savannah | 9250971 | operator (Wikidata) |
+| ZIM Thailand | 9936513 | MMSI, operator (Wikidata) |
+
+### ClassNK details from screenshots
+
+Source: ClassNK ship record, screenshots supplied.
+
+| Ship | IMO | Class no. | Call sign | Flag | Registered owner | Manager | Built | Yard | GT | DWT | LOA | Breadth | Notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| SAVANNAH | 9250971 | 020880 | 9HA3804 | Malta | ACTAEA COMPANY LIMITED | DANAOS SHIPPING CO. LTD | 2002-03-07 | Ishikawajima-Harima Heavy Industries Co., Ltd. Kure Shipyard (hull 3151) | 74071 | 74453 | 293.872 | 40.000 | former: SAVANNAH C; ZIM SAVANNAH; PERFORMANCE; MOL PERFORMANCE; TEU 6402 |
+| ZIM BANGKOK | 9936525 | 239019 | HSB 8544 | Thailand | THITTI BHUM CO., LTD. | RCL SHIPMANAGEMENT PTE. LTD. | 2023-02-16 | IMABARI SHIPBUILDING CO., LTD. HIROSHIMA SHIPYARD (hull 2713) | 118523 | 137022 | 333.950 | 48.400 | TEU 11714 |
+| ZIM THAILAND | 9936513 | 229119 | HSB8290 | Thailand | SANTI BHUM CO., LTD. | RCL SHIPMANAGEMENT PTE. LTD. | 2022-10-28 | IMABARI SHIPBUILDING CO., LTD. HIROSHIMA SHIPYARD (hull 2712) | 118523 | 137022 | 333.950 | 48.400 | – |
+
 
 ### RINA
 
-RINA (rina.org). RINA is the current society for these two ships; NV rows were withdrawn in 2026 for overdue surveys
+RINA (rina.org). RINA is the current society for these two ships; NV rows were withdrawn in 2026 for overdue surveys. The details below come from screenshots supplied; the two Leonardo links supplied with them could not be checked against the ships (they return an empty app page)
 
 | Ship | IMO | Missing information |
 |---|---|---|
-| ZIM Norfolk | 9710220 | operator (Wikidata), owner, manager (register), builder / yard, vessel type |
-| ZIM Xiamen | 9710232 | operator (Wikidata), owner, manager (register), builder / yard, vessel type |
+| ZIM Norfolk | 9710220 | operator (Wikidata), manager (register) |
+| ZIM Xiamen | 9710232 | operator (Wikidata), manager (register) |
+
+### RINA details from screenshots
+
+Source: RINA Register Book (screenshots supplied; Leonardo pages 21318 and 21319 were supplied with them, mapping to ships not verified)
+
+| Ship | IMO | Class no. | Call sign | Flag | Registered owner | Manager | Built | Yard | GT | DWT | LOA | Breadth | Notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| ZIM NORFOLK | 9710220 | 92746 | D5IS4 | Liberia | LAERTIS MARINE LLC | – | 2015 | HHIC-PHIL INC, Subic (building no. NCP0123) | 94416 | 94416 (register field; the additional notation reads DWT 86968.3) | 299.9 | 48.2 | former: UASC AL KHOR; class from 2015-06-12; first entry 2025-06-12 |
+| ZIM XIAMEN | 9710232 | 92747 | D5IS6 | Liberia | PENELOPE MARINE LLC | – | 2015 | HHIC-PHIL INC, Subic (building no. NCP0124) | 94416 | 110973 | 299.99 | 48.2 | former: MAIRA XL; class from 2015-08-24; first entry 2025-08-24; additional notation DWT 86968.3 |
+
 
 ### Korean Register
 
-[Korean Register](https://www.krs.co.kr/eng/). San Diego is delivered with Korean Register. Antwerp has only a Korean Register row marked Reassigned, so its current society is unclear. The ship search asks for a member login
+[Korean Register](https://www.krs.co.kr/eng/). San Diego is delivered with Korean Register. Antwerp's Korean Register record still shows KRS1 and KRM1 notations, but IACS lists its KR row as Reassigned with no reason, so its current society is still open. Survey status is only shown to the shipowner
 
 | Ship | IMO | Missing information |
 |---|---|---|
-| San Diego | 9398412 | owner, manager (register), builder / yard, vessel type |
-| Antwerp | 9398448 | class society, class status, owner, manager (register), builder / yard, vessel type |
+| San Diego | 9398412 | none |
+| Antwerp | 9398448 | class society, class status |
+
+### Korean Register details from screenshots
+
+Source: Korean Register ship record, screenshots supplied. Survey status is only shown to the shipowner, so it is not included.
+
+| Ship | IMO | Class no. | Call sign | Flag | Registered owner | Manager | Built | Yard | GT | DWT | LOA | Breadth | Notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| ANTWERP | 9398448 | – | A8SI6 | Liberia | ZIM Antwerp LP | ZIM Integrated Shipping Services Ltd. | 2009-12-16 | HD Hyundai Samho Co., Ltd., Mokpo (hull S346) | 113980 | 116440 | 349.00 | 45.60 | notation KRS1 (container ship, CLEAN1, ERS, CDG, IHM, LG(F), LI, UMA, BWT, HVSC), KRM1 |
+| SAN DIEGO | 9398412 | – | A8SI7 | Liberia | ZIM SAN DIEGO LP | ZIM Integrated Shipping Services Ltd. | 2010-01-31 | HD Hyundai Samho Co., Ltd., Mokpo (hull S351) | 91092 | 108574 | 333.97 | 42.80 | notation KRS1 (container ship, CLEAN1, ERS, CDG, IHM, LI, UMA, PMS, BWT, HVSC), KRM1 |
+
 
 ### Bureau Veritas
 
@@ -813,21 +844,21 @@ The 74 ships with an IMO are checked against 15 fields. "Missing" means no sourc
 | call sign | 0 | DNV, Coast Guard, ITU | Already complete |
 | MMSI | 2 | CSV, ITU | ITU; Equasis |
 | operator (Wikidata) | 18 | Wikidata (CSV) | Equasis, company releases, charter reports |
-| owner | 15 | DNV | ABS Owner tab, Lloyd's Register, RINA, ClassNK, Korean Register |
-| manager (register) | 26 | DNV | As for owner |
-| year built | 2 | CSV, DNV, Coast Guard | DNV, Coast Guard, ABS detail page |
-| builder / yard | 19 | DNV | DNV; ABS detail page; Lloyd's Register; ClassNK |
-| length overall | 4 | CSV, DNV, Coast Guard | CSV, DNV, Coast Guard |
-| breadth | 6 | DNV, Coast Guard | DNV, Coast Guard; ABS detail page |
+| owner | 8 | DNV | ABS Owner tab, Lloyd's Register, RINA, ClassNK, Korean Register |
+| manager (register) | 21 | DNV | As for owner |
+| year built | 0 | CSV, DNV, Coast Guard | DNV, Coast Guard, ABS detail page |
+| builder / yard | 12 | DNV | DNV; ABS detail page; Lloyd's Register; ClassNK |
+| length overall | 2 | CSV, DNV, Coast Guard | CSV, DNV, Coast Guard |
+| breadth | 4 | DNV, Coast Guard | DNV, Coast Guard; ABS detail page |
 | gross tonnage | 0 | CSV, DNV, Coast Guard | Already complete |
 | deadweight | 1 | CSV, DNV, Coast Guard | DNV, Coast Guard, ABS detail page |
-| vessel type | 8 | CSV, DNV, BV | Class registers |
+| vessel type | 1 | CSV, DNV, BV | Class registers |
 
 ### Ships with missing information
 
 | Ship | IMO | Class | Missing (count) | Missing fields |
 |---|---|---|---|---|
-| Antwerp | 9398448 | no current row | 6 | class society, class status, owner, manager (register), builder / yard, vessel type |
+| Antwerp | 9398448 | no current row | 2 | class society, class status |
 | Aquamarine | 9968097 | NV | 0 | – |
 | Carmel I | 9395927 | NV | 1 | operator (Wikidata) |
 | Charleston | 9461506 | BV | 3 | owner, manager (register), builder / yard |
@@ -844,7 +875,7 @@ The 74 ships with an IMO are checked against 15 fields. "Missing" means no sourc
 | Nestos (ex ZIM Yangtze) | 9954175 | NV | 1 | operator (Wikidata) |
 | Ningbo | 9398400 | ABS | 2 | owner, manager (register) |
 | Pelican I | 9960526 | NV | 0 | – |
-| San Diego | 9398412 | KR | 4 | owner, manager (register), builder / yard, vessel type |
+| San Diego | 9398412 | KR | 0 | – |
 | Sapphire | 9968011 | NV | 0 | – |
 | Seagull | 9960538 | NV | 0 | – |
 | Shenzhen | 9461491 | BV | 3 | owner, manager (register), builder / yard |
@@ -861,7 +892,7 @@ The 74 ships with an IMO are checked against 15 fields. "Missing" means no sourc
 | ZIM Atlantic | 9440801 | NV | 0 | – |
 | ZIM Australia | 9366445 | LRS | 2 | manager (register), builder / yard |
 | ZIM Baltimore | 9395953 | NV | 0 | – |
-| ZIM Bangkok | 9936525 | NKK | 9 | MMSI, operator (Wikidata), owner, manager (register), year built, builder / yard, length overall, breadth, vessel type |
+| ZIM Bangkok | 9936525 | NKK | 2 | MMSI, operator (Wikidata) |
 | ZIM Canada | 9945485 | LRS | 4 | manager (register), builder / yard, breadth, deadweight |
 | ZIM China | 9389382 | NV | 1 | builder / yard |
 | ZIM Coral | 9967964 | NV | 0 | – |
@@ -881,25 +912,25 @@ The 74 ships with an IMO are checked against 15 fields. "Missing" means no sourc
 | ZIM Mount Rainier | 9931135 | NV | 0 | – |
 | ZIM Mount Vinson | 9932531 | NV | 0 | – |
 | ZIM New Zealand | 9366471 | LRS | 3 | manager (register), builder / yard, breadth |
-| ZIM Norfolk | 9710220 | RINA | 5 | operator (Wikidata), owner, manager (register), builder / yard, vessel type |
+| ZIM Norfolk | 9710220 | RINA | 2 | operator (Wikidata), manager (register) |
 | ZIM Opal | 9967988 | NV | 0 | – |
 | ZIM Pacific | 9440837 | NV | 0 | – |
 | ZIM Pearl | 9967990 | NV | 0 | – |
 | ZIM Ruby | 9968009 | NV | 0 | – |
 | ZIM Sammy Ofer | 9931094 | NV | 0 | – |
-| ZIM Savannah | 9250971 | NKK | 5 | operator (Wikidata), owner, manager (register), builder / yard, vessel type |
+| ZIM Savannah | 9250971 | NKK | 1 | operator (Wikidata) |
 | ZIM Scorpio | 9963231 | LRS | 4 | operator (Wikidata), manager (register), length overall, breadth |
 | ZIM Shekou | 9322322 | LRS | 3 | operator (Wikidata), manager (register), builder / yard |
 | ZIM Sparrow | 9960497 | NV | 1 | operator (Wikidata) |
 | ZIM Spinel | 9968035 | NV | 0 | – |
-| ZIM Thailand | 9936513 | NKK | 9 | MMSI, operator (Wikidata), owner, manager (register), year built, builder / yard, length overall, breadth, vessel type |
+| ZIM Thailand | 9936513 | NKK | 2 | MMSI, operator (Wikidata) |
 | ZIM Topaz | 9968023 | NV | 0 | – |
 | ZIM USA | 9945473 | LRS | 2 | manager (register), builder / yard |
 | ZIM Vancouver | 9322334 | LRS | 3 | operator (Wikidata), manager (register), builder / yard |
 | ZIM Vietnam | 9244922 | NV | 0 | – |
 | ZIM Virginia | 9231808 | ABS | 2 | owner, manager (register) |
 | ZIM Wilmington | 9699115 | ABS | 3 | operator (Wikidata), owner, manager (register) |
-| ZIM Xiamen | 9710232 | RINA | 5 | operator (Wikidata), owner, manager (register), builder / yard, vessel type |
+| ZIM Xiamen | 9710232 | RINA | 2 | operator (Wikidata), manager (register) |
 | ZIM Yokohama | 9322346 | LRS | 3 | operator (Wikidata), manager (register), builder / yard |
 
 ### Ships without an IMO
@@ -939,6 +970,7 @@ Both figures are kept, each with its source, under the rule for conflicting sour
 | ZIM Shekou | 9322322 | name | ZIM Shekou | SHEKOU STAR | Lloyd's Register public search (name) |
 | ZIM Vancouver | 9322334 | name | ZIM Vancouver | VANCOUVER STAR | Lloyd's Register public search (name) |
 | ZIM Yokohama | 9322346 | name | ZIM Yokohama | YOKOHAMA STAR | Lloyd's Register public search (name) |
+| Antwerp | 9398448 | gross tonnage | 114044 | 113980 | Korean Register ship record, screenshot supplied (owner and  |
 
 ## Closing the gap: target and plan
 
