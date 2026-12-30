@@ -174,3 +174,5 @@ Q5977740|P2561|mul:"USS Abel P. Upshur"|S854|"https://www.navsource.net/archives
 Q5977740|P2561|mul:"HMS Clare"|S854|"https://uboat.net/allies/warships/ship/4328.html"|S813|+2026-12-30T00:00:00Z/11
 Q5977740|P2561|mul:"HMS Clare"|S854|"https://www.navsource.net/archives/05/193.htm"|S813|+2026-12-30T00:00:00Z/11
 Q5977740|P31|Q174736|S854|"https://uboat.net/allies/warships/ship/2231.html"|S813|+2026-12-30T00:00:00Z/11
+-STATEMENT|Q5630545$DA5F794F-BCD8-468B-A2F4-D27ACE13731C
+Q5630545|P879|"D 19"|S854|"https://www.naval-history.net/xGM-Chrono-10DD-51Q-HMS_Queenborough.htm"|S1476|en:"HMS Queenborough (G 70), service history"|S813|+2026-12-30T00:00:00Z/11
