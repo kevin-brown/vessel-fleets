@@ -287,10 +287,31 @@ Thirteen schedule dumps cover 11 US ports and 2 UK ports for the next 12 weeks. 
 
 - **ZIM-named ships not on our list:** ZIM Aries, ZIM Gemini and ZIM Scorpio are on the Pacific service out of Charleston and Savannah. ABS gives their IMO numbers: 9963217, 9963229 and 9963231. ZIM Thailand is on the Boston and Charleston services and has no IMO yet.
 - **Other ships in ZIM's network, not on our list:** Carmel I (IMO 9395927), Jamaica (9403229) and Mississippi (9954187), with IMO numbers from the ETA file. Agate, Box Endurance, Chiba C, Colorado, Contship Cup, Kobe C, Loncomilla, Marti Cloud, Melina, Navios Amarillo, Nestos, Oceana, Rotterdam, Seamaster, SL Falcon, Sparrow, Spyros V, St. John and Tzini have no IMO yet. Nestos may be the former ZIM Yangtze (9954175), which is still unverified.
-- **On our list but not in any source:** ZIM Diamond, ZIM Falcon, Vela, Condor and Hawk I. They may be out of service or on routes these files don't cover.
+- **On our list but not in any source:** ZIM Diamond, ZIM Falcon, Vela and Condor. They may be out of service or on routes these files don't cover. Hawk I appears in the later batch below.
 - **Total:** 41 ZIM-named ships appear across the schedules and the ETA file. Seven of them are not on our list: ZIM Aries, Gemini, Scorpio, Thailand, Bangkok, Norfolk and Xiamen.
 
 This is operator evidence for the three ABS ships, which had none before. The schedules name ZIM as the service operator, not the owner. Before anything is written, the schedule page address needs to be confirmed for the reference.
+
+## ZIM schedules: 16 more ports
+
+Sixteen more dumps cover Brazil (eight ports), Aruba, Barbados, Bermuda, Australia, Antwerp, Varna and Burgas, and Cotonou: 477 calls for 72 vessel names. The method is the same as the US and UK section. A call with no partner voyage is ZIM's, and a name with only partner calls is a partner ship. Eleven names have both kinds of call. Nine are listed below as undecided, and two (MSC Dorine V and MSC Floriana VI) are excluded, as in the US and UK section.
+
+- **ZIM-named ships not on our list: two.** ZIM Norfolk runs on Falcon Service in Brazil (six ZIM calls). ZIM Wilmington runs on the same service, and ABS gives its IMO as 9699115. Norfolk was previously known only from the ETA file.
+- **Ships on our list that appear here, all with ZIM-only calls:** Hawk I, Ningbo and Shenzhen (Falcon Service), and ZIM Vietnam and ZIM America (Antwerp, ZIM North Europe Israel). The Antwerp calls back up the operator evidence for those two.
+- **Other ZIM-only ships, not on our list, with no IMO in the dumps (14):**
+  - Australia, ZIM Australia Express: Seasmile, Synergy Oakland, Navios Indigo.
+  - Bermuda, Caribbean Feeders: Oleander.
+  - Brazil, Falcon Service: Garnet, Palena, Yantian Express.
+  - Black Sea: Elbsailor, Admiral Mars.
+  - Barbados, Guyana Soca Express: SL Hawk, CFS Horizon.
+  - Aruba, Netherland Antilles Express: Crystal A, Contship Fox, SC Marigot.
+- **Mixed, not on our list, and not decided (9):** EA Breeze, Nina A, Tiger Mate, Tiger Plata, Tiger Gaucho, Log In Endurance, Log In Experience, Ever Cozy and MSC Meline. Each has ZIM-only calls and partner calls, so they could be shared slots or chartered ships. Settle them before writing any of them as ZIM-operated.
+- **A conflict to resolve:** Jamaica Express and Nicaragua Express have a partner voyage on every call in these dumps (709E and 708E, both on Falcon Service). The ETA file puts Jamaica (IMO 9403229) in ZIM's network. Its status is unsettled until a source says which is right.
+- **Partner-only, not ZIM's, excluded:** Log-In Pantanal, NC Bravo, NC Breda, NC Brisa and NC Bruma, the MSC ships on the Brazil, Antwerp and Sydney services, and the Cotonou partner ships.
+- **Placeholder:** "TO BE NAMED" at Cotonou (ZIM voyage 1). It has no name, so it is ignored.
+- **Thailand:** the second batch table gives ZIM Thailand IMO 9936513, but the dumps have no IMO for it. That number is still unverified, and the schedule section above says so.
+
+This brings the ZIM-named ships missing from our list to eight: Aries, Gemini, Scorpio, Thailand, Bangkok, Norfolk, Xiamen and Wilmington. The source address for these dumps is still needed before any of them can be cited.
 
 ## Closing the gap: target and plan
 
