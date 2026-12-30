@@ -110,7 +110,14 @@ Checked against the upload snapshot and, for Cadiz and Venetia, the Wikidata ite
 | Q5977740 Abel P. Upshur | P137 United States Coast Guard (Q11224) | Sourced | uboat.net 2231 gives the operator and the loan as CG-15, 5 Nov 1930 to 21 May 1934; lines in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5977740 Abel P. Upshur | P730 Aug 1945 (Royal Navy) | Replaced | Mar 1947 with the Royal Navy qualifier (uboat.net 4328). The earlier line that used 9 Sep 1940 has been corrected, since that date is the transfer, not the end of service |
 | Q5977740 Abel P. Upshur | P729 23 Nov 1920 | Sourced | uboat.net 2231 commissioned 23 Nov 1920; line in `royal_navy_conflict_all_quickstatements.txt` |
-| Q5634896 Wakeful | P289 Type 15 frigate (Q3486743) | Unsourced | Not covered by uboat.net (F 159 decision open) |
+| Q5634896 Wakeful | P289 Type 15 frigate (Q3486743) | Sourced | uboat.net 4526: reconstructed as a Type 15 frigate in 1952 to 1953; line in `royal_navy_conflict_all_quickstatements.txt`. F 159 remains a separate decision |
+| Q5634896 Wakeful | P793 keel laying 3 Jun 1942, launching 30 Jun 1943, commissioning 17 Feb 1944 | Sourced | uboat.net 4526; reference-only lines in `royal_navy_conflict_all_quickstatements.txt` |
+| Q5634896 Wakeful | P31 destroyer (Q174736) | Sourced | uboat.net 4526 (type Destroyer, class W); line in `royal_navy_conflict_all_quickstatements.txt` |
+| Q5634896 Wakeful | P137 Royal Navy start 17 Feb 1944 | Sourced | uboat.net 4526 (commissioned 17 Feb 1944); line in `royal_navy_conflict_all_quickstatements.txt` |
+| Q5634896 Wakeful | P137 Royal Navy end 10 Jun 1971 | Unsourced | uboat.net 4526 says scrapped at Inverkeithing in July 1971, with no end-of-service date. Decision needed |
+| Q5634896 Wakeful | P31 frigate (Q161705) | Unsourced | uboat.net 4526 gives Destroyer; the frigate type fits only after the 1952 to 1953 reconstruction. Decision needed |
+| Q5634896 Wakeful | P289 Q262287 (existing class) | Unsourced | Wikipedia import only; check the label before sourcing to uboat.net class W |
+
 | Q5634896 Wakeful | P729 1943 | Replaced | 17 Feb 1944 (uboat.net 4526) in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5630545 Queenborough | P879 D19 (no space) | Replaced | Decision in row 28: D 19 replaces D19. Removal of the unsourced D19 and a sourced D 19 line (naval-history.net, pennant changed to D 19 in January 1945) are in `royal_navy_conflict_all_quickstatements.txt`. This row previously said kept; the decision text says replace. Confirm |
 | Q5630545 Queenborough | P289 Type 15 frigate (Q3486743) | Sourced, new statement | naval-history.net: converted to a Type 15 anti-submarine frigate in 1953 and recommissioned Dec 1954 in the RAN; the line is added without a start date in `royal_navy_conflict_all_quickstatements.txt`. The item has no Type 15 statement yet |

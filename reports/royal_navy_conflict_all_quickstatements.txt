@@ -199,3 +199,9 @@ Q5977740|P793|Q52681713|S854|"https://uboat.net/allies/warships/ship/2231.html"|
 Q5977740|P793|Q14475832|P585|+1920-11-23T00:00:00Z/11|P137|Q11220|S854|"https://uboat.net/allies/warships/ship/2231.html"|S813|+2026-12-30T00:00:00Z/11
 -STATEMENT|Q5977740$998164f8-46e5-163d-dfc3-e418be347236
 Q5977740|P793|Q7497952|P585|+1940-09-09T00:00:00Z/11|P137|Q11220|S854|"https://uboat.net/allies/warships/ship/2231.html"|S813|+2026-12-30T00:00:00Z/11
+Q5634896|P793|Q14592615|S854|"https://uboat.net/allies/warships/ship/4526.html"|S813|+2026-12-30T00:00:00Z/11
+Q5634896|P793|Q596643|S854|"https://uboat.net/allies/warships/ship/4526.html"|S813|+2026-12-30T00:00:00Z/11
+Q5634896|P793|Q14475832|S854|"https://uboat.net/allies/warships/ship/4526.html"|S813|+2026-12-30T00:00:00Z/11
+Q5634896|P289|Q3486743|S854|"https://uboat.net/allies/warships/ship/4526.html"|S813|+2026-12-30T00:00:00Z/11
+Q5634896|P31|Q174736|S854|"https://uboat.net/allies/warships/ship/4526.html"|S813|+2026-12-30T00:00:00Z/11
+Q5634896|P137|Q172771|P580|+1944-02-17T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/4526.html"|S813|+2026-12-30T00:00:00Z/11
