@@ -1,0 +1,8 @@
+Q52350963|P571|+2002-08-30T00:00:00Z/11|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record vessel details: ZIM VIRGINIA (IMO 9231808, class 02112186)"|S813|+2026-12-30T00:00:00Z/11
+Q52350963|P2261|32.2U11573|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record vessel details: ZIM VIRGINIA (IMO 9231808, class 02112186)"|S813|+2026-12-30T00:00:00Z/11
+Q52350963|P2262|12U11573|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record vessel details: ZIM VIRGINIA (IMO 9231808, class 02112186)"|S813|+2026-12-30T00:00:00Z/11
+Q52350963|P4519|66685U191118|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record vessel details: ZIM VIRGINIA (IMO 9231808, class 02112186)"|S813|+2026-12-30T00:00:00Z/11
+Q52350963|P4519|54570U191118|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel particulars: ZIM VIRGINIA (IMO 9231808)"|S813|+2026-12-30T00:00:00Z/11
+Q52350963|P176|Q483231|P617|"1388"|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record vessel details: ZIM VIRGINIA (IMO 9231808, class 02112186)"|S813|+2026-12-30T00:00:00Z/11
+Q52350963|P1093|53453|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record vessel details: ZIM VIRGINIA (IMO 9231808, class 02112186)"|S813|+2026-12-30T00:00:00Z/11
+Q52350963|P2317|"4XFV"|S854|"https://absrecord.eagle.org"|S1476|en:"ABS Record vessel details: ZIM VIRGINIA (IMO 9231808, class 02112186)"|S813|+2026-12-30T00:00:00Z/11

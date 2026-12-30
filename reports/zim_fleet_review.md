@@ -215,6 +215,23 @@ The Korean Register also shows ZIM as manager of Antwerp and San Diego. Like EU 
 | Nestos, ex ZIM Yangtze (9954175) | Changed owner, manager and flag | ZIM or the new owner |
 | Jamaica ex ZIM Luanda (9403229), Panda 006 ex ZIM Alabama (9677026), Savannah (9250971), Shekou Star (9322322), Vancouver Star (9322334), Yokohama Star (9322346) | No longer ZIM names, and nothing shows a current charter | Probably returned to their owners |
 
+## ZIM Virginia: ABS detail page
+
+`reports/next_quickstatements.txt` has 8 commands from the ABS detail page for ZIM Virginia (9231808). It adds the following, each with an ABS reference:
+
+- **Builder yard number:** 1388, as a qualifier on the existing Hyundai Heavy Industries builder statement.
+- **Date built:** 30 August 2002. We had only the year.
+- **Beam:** 32.2 m (moulded breadth).
+- **Design draught:** 12 m. This matches the Coast Guard's design draught of 12.01 m.
+- **Deadweight:** 66,685 t from ABS's freeboard assignment. The Coast Guard gives 54,570 t. Both are kept, each with its own source, under the rule for conflicting sourced figures.
+- **Gross tonnage** (53,453) and **call sign** (4XFV): ABS reference added to values already on Wikidata.
+
+**Flag history:** ABS's timeline shows Malta from 30 August 2002, the name ZIM VIRGINIA from the same day, and Israel from 15 January 2003. Wikidata has Israel only. The Malta period is not in the batch, because the existing Israel statement's dates need checking first.
+
+**Not on this page:** the owning and operating company, which is on ABS's Owner tab, and the MMSI, which ABS doesn't show. Please send the Owner tab.
+
+The "Missing information" table above predates this batch.
+
 ## Closing the gap: target and plan
 
 **Target:** the ZIM 20-F for 2025 (filed 2026) reports **128 ships** at 31 December 2025, and still 128 at 1 March 2026: **115 container ships and 13 car carriers**. It owns 16 container ships and charters 112 (99 container, 13 car carriers).
