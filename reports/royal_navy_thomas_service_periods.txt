@@ -1,4 +1,0 @@
-Q1185743|P729|+1940-09-23T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/5886.html"|S813|+2026-12-29T00:00:00Z/11
-Q1185743|P730|+1944-07-16T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/5886.html"|S813|+2026-12-29T00:00:00Z/11
-Q1185743|P729|+1944-07-16T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/5874.html"|S813|+2026-12-29T00:00:00Z/11
-Q1185743|P730|+1949-04-05T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/5874.html"|S813|+2026-12-29T00:00:00Z/11

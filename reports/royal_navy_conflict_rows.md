@@ -40,95 +40,95 @@ Total: 31 rows.
 
 ## Statements lacking a source, or in conflict
 
-Thomas (Q1185743) is one hull with three uboat.net pages: 2220 (US Navy, to 23 Sep 1940), 5886 (Royal Navy, 23 Sep 1940 to 16 Jul 1944) and 5874 (Soviet Navy, 16 Jul 1944 to 5 Apr 1949, former name HMS St Albans). Service dates for each period are in `reports/royal_navy_thomas_service_periods.txt`, and the 2220 dates in `reports/royal_navy_conflict_date_replacements.txt`.
+Thomas (Q1185743) is one hull with three uboat.net pages: 2220 (US Navy, to 23 Sep 1940), 5886 (Royal Navy, 23 Sep 1940 to 16 Jul 1944) and 5874 (Soviet Navy, 16 Jul 1944 to 5 Apr 1949, former name HMS St Albans). Service dates for each period are in `reports/royal_navy_conflict_all_quickstatements.txt`, and the 2220 dates in `reports/royal_navy_conflict_all_quickstatements.txt`.
 
-Dates that were missing but have a sourced uboat.net date are in `reports/royal_navy_conflict_missing_dates.txt`: Oberon service dates, Inglis service entry, Gabbard end and Queenborough end. The missing operator dates (Thomas, Affleck, Inglis, Abel P. Upshur and Cadiz) are in `reports/royal_navy_multi_operator_dates_candidates.txt`.
+Dates that were missing but have a sourced uboat.net date are in `reports/royal_navy_conflict_all_quickstatements.txt`: Oberon service dates, Inglis service entry, Gabbard end and Queenborough end. The missing operator dates (Thomas, Affleck, Inglis, Abel P. Upshur and Cadiz) are in `reports/royal_navy_conflict_all_quickstatements.txt`.
 
-Where an unsourced date conflicts with uboat.net, the replacement is written in `reports/royal_navy_conflict_date_replacements.txt`: Fort York, Thomas, Affleck, Wakeful, Queenborough, Carnarvon Bay, Mauritius, Cadiz and Abel P. Upshur. Sourced conflicts (for example Inglis, US Navy end 1947) are not replaced and need your decision.
+Where an unsourced date conflicts with uboat.net, the replacement is written in `reports/royal_navy_conflict_all_quickstatements.txt`: Fort York, Thomas, Affleck, Wakeful, Queenborough, Carnarvon Bay, Mauritius, Cadiz and Abel P. Upshur. Sourced conflicts (for example Inglis, US Navy end 1947) are not replaced and need your decision.
 
 Checked against the upload snapshot and, for Cadiz and Venetia, the Wikidata item. Dates are compared with the uboat.net ship page. "Unsourced" means no reference on the statement. "Candidate" means a reference-only QuickStatements line exists in `reports/` (see the file named). These are not yet written to Wikidata, and nothing has been run.
 
 | Item | Statement | Status | Note |
 |---|---|---|---|
 | Q10335143 Fort York | P289 Almirante Lacerda-class minesweeper (Q18469141) | Conflict, unsourced | uboat.net 3202 gives Bangor only |
-| Q10335143 Fort York | P289 Bangor-class minesweeper (Q4855531) | Sourced | uboat.net 3202 and Navypedia (Caraquet and Fort York, "Bangor class fleet minesweepers"); `royal_navy_fort_york_bangor_navypedia.txt` |
-| Q10335143 Fort York | P137 Portuguese Navy (Q588089), start 1950 | Sourced | Archived hidrografico.pt page (N.R.P. Comandante Almeida Carvalho, A 527); `royal_navy_fort_york_portugal_source.txt` |
-| Q10335143 Fort York | P137 Royal Canadian Navy (Q25387), start 1941 | Removal | Decided by user: the RCN references are incorrect; removal in `royal_navy_fort_york_corrections.txt` |
-| Q10335143 Fort York | P137 Royal Navy (Q172771) start 1950 | Replaced | Start 27 Feb 1942 (uboat.net 3202) in `royal_navy_conflict_date_replacements.txt` |
-| Q10335143 Fort York | P729 1950 and 1941 | Replaced | Service entry 27 Feb 1942 (uboat.net 3202) in `royal_navy_conflict_date_replacements.txt` |
-| Q10335143 Fort York | Name Cacheu and type corvette (from 1 Jun 1963) | Written; corvette conversion dated 1 Jun 1963 from the archived page | Navypedia's 1965 is not used (it conflicts); the archive's 1964 biography is also not used | Navypedia gives 1965 for the rename and reclassification; the archive gives 1 Jun 1963 and 1964. Navypedia also says Fort York served in the Royal Navy, not the Royal Canadian Navy | Archived hidrografico.pt page: reclassified as corvette and renamed Cacheu on 1 Jun 1963 (Revista da Armada n.º 463). The same page's biography says 1964, so the dates conflict within the source; `royal_navy_fort_york_cacheu.txt` |
-| Q10335143 Fort York | Label HMCS Fort York; aliases HMS Mingan and HMCS Mingan | Unsourced | Label becomes Fort York and both Mingan aliases are removed (`royal_navy_fort_york_corrections.txt`) |
-| Q10335143 Fort York | P730 1971 | Sourced | Navypedia (Cacheu page) gives 1971 (`royal_navy_fort_york_end_1971.txt`); its fate line reads "1965 discarded 1971", so the reading should be checked |
-| Q10335143 Fort York | P879 A 527 | Sourced | Archived hidrografico.pt page (`royal_navy_fort_york_portugal_source.txt`); second source Navypedia, which names Comandante Almeida Carvalho as A527 before its 1965 change (`royal_navy_fort_york_a527_navypedia.txt`) |
-| Q10335143 Fort York | P879 F 470 | Sourced, kept (second source: Navypedia, `royal_navy_fort_york_navypedia.txt`) | Arquivo Histórico da Marinha record 000003, "1964 F 470 corveta Cacheu" (arquivohistorico.marinha.pt/details?id=14889): F 470 was the pennant of the corvette Cacheu, which Fort York became. The earlier removal decision is withdrawn; source line in `royal_navy_fort_york_f470_source.txt` |
-| Q10335143 Fort York | P879 J19 | Removal | Decided by user; removal in `royal_navy_fort_york_j19.txt` |
-| Q1185743 Thomas | P289 Town-class destroyer (Q2976015) | Sourced | uboat.net 5886 (HMS St Albans); the source line is already in `royal_navy_conflict_class_candidates.txt` and the combined file |
-| Q1185743 Thomas | P137 US Navy (Q11220), no dates | Missing dates | Candidate: end 23 Sep 1940 (uboat.net 2220); `royal_navy_multi_operator_dates_candidates.txt` |
-| Q1185743 Thomas | P137 Royal Navy (Q172771), no dates | Missing dates | Candidate: start 23 Sep 1940 (uboat.net 5886); `royal_navy_multi_operator_dates_candidates.txt` |
-| Q1185743 Thomas | P137 Royal Norwegian Navy (Q2083573) | Sourced, dates added (second source uboat.net 5886 for the 14 Apr 1941 transfer; `royal_navy_thomas_norway_uboat.txt`; uboat.net gives no end date) | War Sailor Register (krigsseilerregisteret.no/skip/27193): HNoMS St. Albans, ex-Thomas, Norwegian service 14 Apr 1941 to 4 Feb 1944, inside the uboat.net Royal Navy period for 5886; `royal_navy_thomas_norway_dates.txt`. Decided by user: the Norwegian statement ends 4 Feb 1944, so it is no longer current |
-| Q1185743 Thomas | Royal Navy and Soviet periods (uboat.net 5886, 5874) | Missing dates | Service dates for both periods in `royal_navy_thomas_service_periods.txt`; 5874 is the same hull as HMS St Albans (5886) |
-| Q1185743 Thomas | P729 1918 | Replaced | 25 Apr 1919 (uboat.net 2220) in `royal_navy_conflict_date_replacements.txt` |
-| Q1185743 Thomas | P730 1949 | Replaced | 23 Sep 1940 (uboat.net 2220) in `royal_navy_conflict_date_replacements.txt` |
+| Q10335143 Fort York | P289 Bangor-class minesweeper (Q4855531) | Sourced | uboat.net 3202 and Navypedia (Caraquet and Fort York, "Bangor class fleet minesweepers"); `royal_navy_conflict_all_quickstatements.txt` |
+| Q10335143 Fort York | P137 Portuguese Navy (Q588089), start 1950 | Sourced | Archived hidrografico.pt page (N.R.P. Comandante Almeida Carvalho, A 527); `royal_navy_conflict_all_quickstatements.txt` |
+| Q10335143 Fort York | P137 Royal Canadian Navy (Q25387), start 1941 | Removal | Decided by user: the RCN references are incorrect; removal in `royal_navy_conflict_all_quickstatements.txt` |
+| Q10335143 Fort York | P137 Royal Navy (Q172771) start 1950 | Replaced | Start 27 Feb 1942 (uboat.net 3202) in `royal_navy_conflict_all_quickstatements.txt` |
+| Q10335143 Fort York | P729 1950 and 1941 | Replaced | Service entry 27 Feb 1942 (uboat.net 3202) in `royal_navy_conflict_all_quickstatements.txt` |
+| Q10335143 Fort York | Name Cacheu and type corvette (from 1 Jun 1963) | Written; corvette conversion dated 1 Jun 1963 from the archived page | Navypedia's 1965 is not used (it conflicts); the archive's 1964 biography is also not used | Navypedia gives 1965 for the rename and reclassification; the archive gives 1 Jun 1963 and 1964. Navypedia also says Fort York served in the Royal Navy, not the Royal Canadian Navy | Archived hidrografico.pt page: reclassified as corvette and renamed Cacheu on 1 Jun 1963 (Revista da Armada n.º 463). The same page's biography says 1964, so the dates conflict within the source; `royal_navy_conflict_all_quickstatements.txt` |
+| Q10335143 Fort York | Label HMCS Fort York; aliases HMS Mingan and HMCS Mingan | Unsourced | Label becomes Fort York and both Mingan aliases are removed (`royal_navy_conflict_all_quickstatements.txt`) |
+| Q10335143 Fort York | P730 1971 | Sourced | Navypedia (Cacheu page) gives 1971 (`royal_navy_conflict_all_quickstatements.txt`); its fate line reads "1965 discarded 1971", so the reading should be checked |
+| Q10335143 Fort York | P879 A 527 | Sourced | Archived hidrografico.pt page (`royal_navy_conflict_all_quickstatements.txt`); second source Navypedia, which names Comandante Almeida Carvalho as A527 before its 1965 change (`royal_navy_conflict_all_quickstatements.txt`) |
+| Q10335143 Fort York | P879 F 470 | Sourced, kept (second source: Navypedia, `royal_navy_conflict_all_quickstatements.txt`) | Arquivo Histórico da Marinha record 000003, "1964 F 470 corveta Cacheu" (arquivohistorico.marinha.pt/details?id=14889): F 470 was the pennant of the corvette Cacheu, which Fort York became. The earlier removal decision is withdrawn; source line in `royal_navy_conflict_all_quickstatements.txt` |
+| Q10335143 Fort York | P879 J19 | Removal | Decided by user; removal in `royal_navy_conflict_all_quickstatements.txt` |
+| Q1185743 Thomas | P289 Town-class destroyer (Q2976015) | Sourced | uboat.net 5886 (HMS St Albans); the source line is already in `royal_navy_conflict_all_quickstatements.txt` and the combined file |
+| Q1185743 Thomas | P137 US Navy (Q11220), no dates | Missing dates | Candidate: end 23 Sep 1940 (uboat.net 2220); `royal_navy_conflict_all_quickstatements.txt` |
+| Q1185743 Thomas | P137 Royal Navy (Q172771), no dates | Missing dates | Candidate: start 23 Sep 1940 (uboat.net 5886); `royal_navy_conflict_all_quickstatements.txt` |
+| Q1185743 Thomas | P137 Royal Norwegian Navy (Q2083573) | Sourced, dates added (second source uboat.net 5886 for the 14 Apr 1941 transfer; `royal_navy_conflict_all_quickstatements.txt`; uboat.net gives no end date) | War Sailor Register (krigsseilerregisteret.no/skip/27193): HNoMS St. Albans, ex-Thomas, Norwegian service 14 Apr 1941 to 4 Feb 1944, inside the uboat.net Royal Navy period for 5886; `royal_navy_conflict_all_quickstatements.txt`. Decided by user: the Norwegian statement ends 4 Feb 1944, so it is no longer current |
+| Q1185743 Thomas | Royal Navy and Soviet periods (uboat.net 5886, 5874) | Missing dates | Service dates for both periods in `royal_navy_conflict_all_quickstatements.txt`; 5874 is the same hull as HMS St Albans (5886) |
+| Q1185743 Thomas | P729 1918 | Replaced | 25 Apr 1919 (uboat.net 2220) in `royal_navy_conflict_all_quickstatements.txt` |
+| Q1185743 Thomas | P730 1949 | Replaced | 23 Sep 1940 (uboat.net 2220) in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5631224 Affleck | P289 Captain-class frigate (Q3793595) | Unsourced | uboat.net 5885 supports it |
 | Q5631224 Affleck | P289 Buckley-class destroyer escort (Q999831) | Unsourced | Not on uboat.net; decision needed |
 | Q5631224 Affleck | P879 DE 71 | Unsourced, kept | Not in the decision |
-| Q5631224 Affleck | P137 Royal Navy, no start | Missing date | Candidate: start 17 Sep 1943 (uboat.net 5885); `royal_navy_multi_operator_dates_candidates.txt` |
+| Q5631224 Affleck | P137 Royal Navy, no start | Missing date | Candidate: start 17 Sep 1943 (uboat.net 5885); `royal_navy_conflict_all_quickstatements.txt` |
 | Q5631224 Affleck | P137 Royal Navy end Aug 1945 | Unsourced | Not on uboat.net |
 | Q5631224 Affleck | P137 US Navy end 24 Jan 1947 | Unsourced | Not on uboat.net |
-| Q5631224 Affleck | P729 29 Sep 1943 | Replaced | 17 Sep 1943 (uboat.net 5885) in `royal_navy_conflict_date_replacements.txt` |
+| Q5631224 Affleck | P729 29 Sep 1943 | Replaced | 17 Sep 1943 (uboat.net 5885) in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5632881 Inglis | P289 Evarts-class destroyer escort (Q1381563) | Unsourced | Not on uboat.net; decision needed |
 | Q5632881 Inglis | P289 Captain-class frigate (Q3793595) | Unsourced | uboat.net 5478 supports it |
 | Q5632881 Inglis | P137 US Navy end Sep 1947 | Conflict | uboat.net 5478: returned to the US Navy 20 Mar 1946 |
-| Q5632881 Inglis | P137 Royal Navy, no start | Missing date | Candidate: start 12 Jan 1944 (uboat.net 5478); `royal_navy_multi_operator_dates_candidates.txt` |
-| Q5632881 Inglis | P729 (none) | Missing date | Written: 12 Jan 1944 (uboat.net 5478) in `royal_navy_conflict_missing_dates.txt` |
+| Q5632881 Inglis | P137 Royal Navy, no start | Missing date | Candidate: start 12 Jan 1944 (uboat.net 5478); `royal_navy_conflict_all_quickstatements.txt` |
+| Q5632881 Inglis | P729 (none) | Missing date | Written: 12 Jan 1944 (uboat.net 5478) in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5977740 Abel P. Upshur | P289 Town-class destroyer (Q2976015) | Conflict, referenced | uboat.net 2231 says Clemson; kept pending decision |
-| Q5977740 Abel P. Upshur | P137 US Navy (Q11220), no dates | Missing dates | Candidate: end 9 Sep 1940 (uboat.net 2231); `royal_navy_multi_operator_dates_candidates.txt` |
-| Q5977740 Abel P. Upshur | P137 Royal Navy (Q172771), no dates | Missing dates | Candidate: start 9 Sep 1940 (uboat.net 2231); `royal_navy_multi_operator_dates_candidates.txt` |
-| Q5977740 Abel P. Upshur | P137 United States Coast Guard (Q11224), no dates | Unsourced | Candidate: start 5 Nov 1930 and end 21 May 1934 (uboat.net 2231, loan as CG-15); lines in `royal_navy_multi_operator_dates_candidates.txt` |
-| Q5977740 Abel P. Upshur | P730 Aug 1945 | Replaced | 9 Sep 1940 (uboat.net 2231) in `royal_navy_conflict_date_replacements.txt` |
+| Q5977740 Abel P. Upshur | P137 US Navy (Q11220), no dates | Missing dates | Candidate: end 9 Sep 1940 (uboat.net 2231); `royal_navy_conflict_all_quickstatements.txt` |
+| Q5977740 Abel P. Upshur | P137 Royal Navy (Q172771), no dates | Missing dates | Candidate: start 9 Sep 1940 (uboat.net 2231); `royal_navy_conflict_all_quickstatements.txt` |
+| Q5977740 Abel P. Upshur | P137 United States Coast Guard (Q11224), no dates | Unsourced | Candidate: start 5 Nov 1930 and end 21 May 1934 (uboat.net 2231, loan as CG-15); lines in `royal_navy_conflict_all_quickstatements.txt` |
+| Q5977740 Abel P. Upshur | P730 Aug 1945 | Replaced | 9 Sep 1940 (uboat.net 2231) in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5977740 Abel P. Upshur | P729 23 Nov 1920 | Unsourced | Matches uboat.net 2231 commissioned date |
 | Q5634896 Wakeful | P289 Type 15 frigate (Q3486743) | Unsourced | Not covered by uboat.net (F 159 decision open) |
-| Q5634896 Wakeful | P729 1943 | Replaced | 17 Feb 1944 (uboat.net 4526) in `royal_navy_conflict_date_replacements.txt` |
+| Q5634896 Wakeful | P729 1943 | Replaced | 17 Feb 1944 (uboat.net 4526) in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5630545 Queenborough | P879 D 19 | Unsourced, kept | Source is naval-history.net; add it to the line |
 | Q5630545 Queenborough | P137 Royal Australian Navy (Q741691), no dates | Referenced | Fits HMAS Queenborough; uboat.net 4501 lists Royal Navy only; dates needed |
-| Q5630545 Queenborough | P137 Royal Navy end Sep 1945 | Imprecise | uboat.net 4501 gives 29 Oct 1945; the item's own end is added in `royal_navy_conflict_missing_dates.txt` |
-| Q5630545 Queenborough | P729 15 Sep 1942 | Replaced | 10 Dec 1942 (uboat.net 4501) in `royal_navy_conflict_date_replacements.txt` |
+| Q5630545 Queenborough | P137 Royal Navy end Sep 1945 | Imprecise | uboat.net 4501 gives 29 Oct 1945; the item's own end is added in `royal_navy_conflict_all_quickstatements.txt` |
+| Q5630545 Queenborough | P729 15 Sep 1942 | Replaced | 10 Dec 1942 (uboat.net 4501) in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5634618 Thane | P137 US Navy | Missing | uboat.net 7971 (Sunset) is US Navy; item has Royal Navy only |
-| Q5634618 Thane | P729 19 Nov 1943 | Unsourced | Matches uboat.net 3288; candidate in `royal_navy_conflict_source_candidates.txt` |
+| Q5634618 Thane | P729 19 Nov 1943 | Unsourced | Matches uboat.net 3288; candidate in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5632749 Hedingham Castle | P137 Royal Canadian Navy | Missing | uboat.net 86 (Orangeville) is Royal Canadian Navy; item has Royal Navy only |
 | Q5632749 Hedingham Castle | P879 K 529 | Unsourced, kept | uboat.net 77 gives K 529 (agrees in the CSV) |
 | Q5633197 Lotus | P729 1 May 1942 | Unsourced | uboat.net 4785 gives no commissioned date |
-| Q5631788 Carnarvon Bay | P729 1 Sep 1945 | Replaced | 20 Sep 1945 (uboat.net 271) in `royal_navy_conflict_date_replacements.txt` |
-| Q2627556 Mauritius | P729 4 Jan 1940 | Replaced | 1 Jan 1941 (uboat.net 4028) in `royal_navy_conflict_date_replacements.txt` |
-| Q2608867 Nigeria | P289 Crown Colony-class light cruiser (Q1141749) | Unsourced | uboat.net 4029 supports it; candidate in `royal_navy_conflict_class_candidates.txt` |
-| Q2608867 Nigeria | P729 23 Sep 1940 | Unsourced | Matches uboat.net 4029; candidate in `royal_navy_conflict_source_candidates.txt` |
-| Q1748965 Upholder | P289 U-class submarine (Q2663305) | Unsourced | uboat.net 3535 supports it; candidate in `royal_navy_conflict_class_candidates.txt` |
-| Q19840197 Oberon | P289 Odin-class submarine (Q531597) | Unsourced | uboat.net 3391 (class O) supports it; candidate in `royal_navy_conflict_class_candidates.txt` |
-| Q19840197 Oberon | P729 and P730 (none) | Missing dates | Written: 24 Aug 1927 and 5 Jul 1944 (uboat.net 3391) in `royal_navy_conflict_missing_dates.txt` |
-| Q5478533 Saintes | P289 Battle-class destroyer (Q2519420) | Unsourced | uboat.net 4582 supports it; candidate in `royal_navy_conflict_class_candidates.txt` |
-| Q5491631 Finisterre | P289 Battle-class destroyer (Q2519420) | Unsourced | uboat.net 4575 supports it; candidate in `royal_navy_conflict_class_candidates.txt` |
-| Q5632527 Gabbard | P289 Battle-class destroyer (Q2519420) | Unsourced | uboat.net 4576 supports it; candidate in `royal_navy_conflict_class_candidates.txt` |
-| Q5632527 Gabbard | P729 10 Dec 1946 | Unsourced | Matches uboat.net 4576; candidate in `royal_navy_conflict_source_candidates.txt` |
-| Q5632620 Gravelines | P289 Battle-class destroyer (Q2519420) | Unsourced | uboat.net 4577 supports it; candidate in `royal_navy_conflict_class_candidates.txt` |
-| Q5634356 Sluys | P289 Battle-class destroyer (Q2519420) | Unsourced | uboat.net 4583 supports it; candidate in `royal_navy_conflict_class_candidates.txt` |
-| Q5634356 Sluys | P729 30 Sep 1946 | Unsourced | Matches uboat.net 4583; candidate in `royal_navy_conflict_source_candidates.txt` |
-| Q5634422 St. James | P289 Battle-class destroyer (Q2519420) | Unsourced | uboat.net 4580 supports it; candidate in `royal_navy_conflict_class_candidates.txt` |
-| Q5634422 St. James | P729 12 Jul 1946 | Unsourced | Matches uboat.net 4580; candidate in `royal_navy_conflict_source_candidates.txt` |
-| Q5634425 St. Kitts | P289 Battle-class destroyer (Q2519420) | Unsourced | uboat.net 4581 supports it; candidate in `royal_navy_conflict_class_candidates.txt` |
-| Q5634425 St. Kitts | P729 21 Jan 1946 | Unsourced | Matches uboat.net 4581; candidate in `royal_navy_conflict_source_candidates.txt` |
-| Q5635005 Wolfhound | P289 V and W-class destroyer (Q2256923) | Unsourced | uboat.net 5446 supports it; candidate in `royal_navy_conflict_class_candidates.txt` |
-| Q5635005 Wolfhound | P729 27 Apr 1918 | Unsourced | Matches uboat.net 5446; candidate in `royal_navy_conflict_source_candidates.txt` |
-| Q11861066 Wolsey | P289 V and W-class destroyer (Q2256923) | Unsourced | uboat.net 5447 supports it; candidate in `royal_navy_conflict_class_candidates.txt` |
-| Q11861066 Wolsey | P729 14 May 1918 | Unsourced | Matches uboat.net 5447; candidate in `royal_navy_conflict_source_candidates.txt` |
+| Q5631788 Carnarvon Bay | P729 1 Sep 1945 | Replaced | 20 Sep 1945 (uboat.net 271) in `royal_navy_conflict_all_quickstatements.txt` |
+| Q2627556 Mauritius | P729 4 Jan 1940 | Replaced | 1 Jan 1941 (uboat.net 4028) in `royal_navy_conflict_all_quickstatements.txt` |
+| Q2608867 Nigeria | P289 Crown Colony-class light cruiser (Q1141749) | Unsourced | uboat.net 4029 supports it; candidate in `royal_navy_conflict_all_quickstatements.txt` |
+| Q2608867 Nigeria | P729 23 Sep 1940 | Unsourced | Matches uboat.net 4029; candidate in `royal_navy_conflict_all_quickstatements.txt` |
+| Q1748965 Upholder | P289 U-class submarine (Q2663305) | Unsourced | uboat.net 3535 supports it; candidate in `royal_navy_conflict_all_quickstatements.txt` |
+| Q19840197 Oberon | P289 Odin-class submarine (Q531597) | Unsourced | uboat.net 3391 (class O) supports it; candidate in `royal_navy_conflict_all_quickstatements.txt` |
+| Q19840197 Oberon | P729 and P730 (none) | Missing dates | Written: 24 Aug 1927 and 5 Jul 1944 (uboat.net 3391) in `royal_navy_conflict_all_quickstatements.txt` |
+| Q5478533 Saintes | P289 Battle-class destroyer (Q2519420) | Unsourced | uboat.net 4582 supports it; candidate in `royal_navy_conflict_all_quickstatements.txt` |
+| Q5491631 Finisterre | P289 Battle-class destroyer (Q2519420) | Unsourced | uboat.net 4575 supports it; candidate in `royal_navy_conflict_all_quickstatements.txt` |
+| Q5632527 Gabbard | P289 Battle-class destroyer (Q2519420) | Unsourced | uboat.net 4576 supports it; candidate in `royal_navy_conflict_all_quickstatements.txt` |
+| Q5632527 Gabbard | P729 10 Dec 1946 | Unsourced | Matches uboat.net 4576; candidate in `royal_navy_conflict_all_quickstatements.txt` |
+| Q5632620 Gravelines | P289 Battle-class destroyer (Q2519420) | Unsourced | uboat.net 4577 supports it; candidate in `royal_navy_conflict_all_quickstatements.txt` |
+| Q5634356 Sluys | P289 Battle-class destroyer (Q2519420) | Unsourced | uboat.net 4583 supports it; candidate in `royal_navy_conflict_all_quickstatements.txt` |
+| Q5634356 Sluys | P729 30 Sep 1946 | Unsourced | Matches uboat.net 4583; candidate in `royal_navy_conflict_all_quickstatements.txt` |
+| Q5634422 St. James | P289 Battle-class destroyer (Q2519420) | Unsourced | uboat.net 4580 supports it; candidate in `royal_navy_conflict_all_quickstatements.txt` |
+| Q5634422 St. James | P729 12 Jul 1946 | Unsourced | Matches uboat.net 4580; candidate in `royal_navy_conflict_all_quickstatements.txt` |
+| Q5634425 St. Kitts | P289 Battle-class destroyer (Q2519420) | Unsourced | uboat.net 4581 supports it; candidate in `royal_navy_conflict_all_quickstatements.txt` |
+| Q5634425 St. Kitts | P729 21 Jan 1946 | Unsourced | Matches uboat.net 4581; candidate in `royal_navy_conflict_all_quickstatements.txt` |
+| Q5635005 Wolfhound | P289 V and W-class destroyer (Q2256923) | Unsourced | uboat.net 5446 supports it; candidate in `royal_navy_conflict_all_quickstatements.txt` |
+| Q5635005 Wolfhound | P729 27 Apr 1918 | Unsourced | Matches uboat.net 5446; candidate in `royal_navy_conflict_all_quickstatements.txt` |
+| Q11861066 Wolsey | P289 V and W-class destroyer (Q2256923) | Unsourced | uboat.net 5447 supports it; candidate in `royal_navy_conflict_all_quickstatements.txt` |
+| Q11861066 Wolsey | P729 14 May 1918 | Unsourced | Matches uboat.net 5447; candidate in `royal_navy_conflict_all_quickstatements.txt` |
 | Q11861066 Wolsey | P879 D 98 | Unsourced, kept | Decision keeps D 98 |
-| Q5635013 Woolston | P289 V and W-class destroyer (Q2256923) | Unsourced | uboat.net 5448 supports it; candidate in `royal_navy_conflict_class_candidates.txt` |
+| Q5635013 Woolston | P289 V and W-class destroyer (Q2256923) | Unsourced | uboat.net 5448 supports it; candidate in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5635013 Woolston | P729 1918 (year only) | Less precise | uboat.net 5448 commissioned 26 Jun 1918 |
-| Q11659877 Cadiz | P289 Battle-class destroyer (Q2519420) | Unsourced | uboat.net 4573 supports it; candidate in `royal_navy_cadiz_venetia_candidates.txt` |
-| Q11659877 Cadiz | P729 12 Apr 1946 | Unsourced | Matches uboat.net 4573; candidate in `royal_navy_cadiz_venetia_candidates.txt` |
-| Q11659877 Cadiz | P730 1971 | Replaced | 1 Feb 1957 (uboat.net 4573) in `royal_navy_conflict_date_replacements.txt` |
-| Q11659877 Cadiz | P137 Royal Navy, no end | Missing date | Candidate: end 1 Feb 1957 (uboat.net 4573); `royal_navy_multi_operator_dates_candidates.txt` |
+| Q11659877 Cadiz | P289 Battle-class destroyer (Q2519420) | Unsourced | uboat.net 4573 supports it; candidate in `royal_navy_conflict_all_quickstatements.txt` |
+| Q11659877 Cadiz | P729 12 Apr 1946 | Unsourced | Matches uboat.net 4573; candidate in `royal_navy_conflict_all_quickstatements.txt` |
+| Q11659877 Cadiz | P730 1971 | Replaced | 1 Feb 1957 (uboat.net 4573) in `royal_navy_conflict_all_quickstatements.txt` |
+| Q11659877 Cadiz | P137 Royal Navy, no end | Missing date | Candidate: end 1 Feb 1957 (uboat.net 4573); `royal_navy_conflict_all_quickstatements.txt` |
 | Q11659877 Cadiz | P137 Pakistan Navy (Q2258261), start 1956 | Unsourced | uboat.net says Royal Navy until 1 Feb 1957, so the periods overlap; check |
-| Q16222774 Venetia | P729 19 Dec 1917 | Unsourced | Matches uboat.net 4247; candidate in `royal_navy_cadiz_venetia_candidates.txt` |
+| Q16222774 Venetia | P729 19 Dec 1917 | Unsourced | Matches uboat.net 4247; candidate in `royal_navy_conflict_all_quickstatements.txt` |
 | Q16222774 Venetia | P31 shipwreck (Q852190) | Unsourced | Probably wrong for this ship; uboat.net 4247 shows no wreck; decision needed |
 | Q5634896 Wakeful | P879 M01 and R00 | Being removed | Decision (R 59 only) |
 

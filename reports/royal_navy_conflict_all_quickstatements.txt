@@ -22,18 +22,6 @@
 -STATEMENT|Q5634896$77E044B5-2F46-4FF7-9373-178D31A6DA64
 -STATEMENT|Q5634896$EA72D9C6-4F04-42C8-A5E7-B21FED9B4599
 -STATEMENT|Q5977740$cc98357c-41d0-0036-e7f9-e2132e6c4a56
--STATEMENT|Q10335143$9D7E5EA5-38EB-41A9-89B0-6D338B613085
--STATEMENT|Q10335143$bf7e0cba-484c-7760-3474-4c78a94d45c4
-REMOVE_QUAL|Q10335143|P137|Q172771|P580|+1950-00-00T00:00:00Z/9
--STATEMENT|Q1185743$1783b871-4bf7-33bf-2de0-2c7e008e87df
--STATEMENT|Q1185743$1224ab9c-466f-acf3-622c-dc472675efb4
--STATEMENT|Q5631224$BA99A90F-935B-4750-9DB2-EE8A538BAE31
--STATEMENT|Q5634896$15F4D32A-F2E4-4718-97C1-2FE2B9E7F14E
--STATEMENT|Q5630545$35170236-5961-4BCC-BB6A-979D0607E247
--STATEMENT|Q5631788$300CC7D3-E4CB-40A6-8BDF-BE8071AD4F0C
--STATEMENT|Q2627556$C9C0B756-14E1-4AC1-83A6-6C1F9E351D84
--STATEMENT|Q11659877$9661c6ae-4f5a-2b11-3a4f-aea3409d21f5
--STATEMENT|Q5977740$3634afdc-46fc-2734-a77b-e14d1c413002
 Q1748965|P879|"N 99"|S854|"https://uboat.net/allies/warships/ship/3535.html"|S813|+2026-12-29T00:00:00Z/11
 Q10335143|P879|"J 119"|S854|"https://uboat.net/allies/warships/ship/3202.html"|S813|+2026-12-29T00:00:00Z/11
 Q11659877|P879|"R 09"|S854|"https://uboat.net/allies/warships/ship/4573.html"|S813|+2026-12-29T00:00:00Z/11
@@ -66,35 +54,6 @@ Q5977740|P879|"CG 15"|S854|"https://uboat.net/allies/warships/ship/2231.html"|S8
 Q5977740|P879|"I 14"|S854|"https://uboat.net/allies/warships/ship/2231.html"|S813|+2026-12-29T00:00:00Z/11
 Q5630545|P879|"G 70"|S854|"https://www.naval-history.net/xGM-Chrono-10DD-51Q-HMS_Queenborough.htm"|S1476|en:"HMS Queenborough (G 70), service history"|S813|+2026-12-29T00:00:00Z/11
 Q5632749|P879|"K 491"|S854|"https://uboat.net/allies/warships/ship/7942.html"|S813|+2026-12-29T00:00:00Z/11|!S854|"https://uboat.net/allies/warships/ship/86.html"|S813|+2026-12-29T00:00:00Z/11
-Q10335143|P729|+1942-02-27T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/3202.html"|S813|+2026-12-29T00:00:00Z/11
-Q10335143|P137|Q172771|P580|+1942-02-27T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/3202.html"|S813|+2026-12-29T00:00:00Z/11
-Q1185743|P729|+1919-04-25T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/2220.html"|S813|+2026-12-29T00:00:00Z/11
-Q1185743|P730|+1940-09-23T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/2220.html"|S813|+2026-12-29T00:00:00Z/11
-Q5631224|P729|+1943-09-17T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/5885.html"|S813|+2026-12-29T00:00:00Z/11
-Q5634896|P729|+1944-02-17T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/4526.html"|S813|+2026-12-29T00:00:00Z/11
-Q5630545|P729|+1942-12-10T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/4501.html"|S813|+2026-12-29T00:00:00Z/11
-Q5631788|P729|+1945-09-20T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/271.html"|S813|+2026-12-29T00:00:00Z/11
-Q2627556|P729|+1941-01-01T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/4028.html"|S813|+2026-12-29T00:00:00Z/11
-Q11659877|P730|+1957-02-01T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/4573.html"|S813|+2026-12-29T00:00:00Z/11
-Q5977740|P730|+1940-09-09T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/2231.html"|S813|+2026-12-29T00:00:00Z/11
-Q19840197|P729|+1927-08-24T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/3391.html"|S813|+2026-12-29T00:00:00Z/11
-Q19840197|P730|+1944-07-05T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/3391.html"|S813|+2026-12-29T00:00:00Z/11
-Q5632881|P729|+1944-01-12T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/5478.html"|S813|+2026-12-29T00:00:00Z/11
-Q5632527|P730|+1957-01-24T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/4576.html"|S813|+2026-12-29T00:00:00Z/11
-Q5630545|P730|+1945-10-29T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/4501.html"|S813|+2026-12-29T00:00:00Z/11
-Q1185743|P729|+1940-09-23T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/5886.html"|S813|+2026-12-29T00:00:00Z/11
-Q1185743|P730|+1944-07-16T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/5886.html"|S813|+2026-12-29T00:00:00Z/11
-Q1185743|P729|+1944-07-16T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/5874.html"|S813|+2026-12-29T00:00:00Z/11
-Q1185743|P730|+1949-04-05T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/5874.html"|S813|+2026-12-29T00:00:00Z/11
-Q1185743|P137|Q11220|P582|+1940-09-23T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/2220.html"|S813|+2026-12-29T00:00:00Z/11
-Q1185743|P137|Q172771|P580|+1940-09-23T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/5886.html"|S813|+2026-12-29T00:00:00Z/11
-Q5631224|P137|Q172771|P580|+1943-09-17T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/5885.html"|S813|+2026-12-29T00:00:00Z/11
-Q5632881|P137|Q172771|P580|+1944-01-12T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/5478.html"|S813|+2026-12-29T00:00:00Z/11
-Q5977740|P137|Q11220|P582|+1940-09-09T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/2231.html"|S813|+2026-12-29T00:00:00Z/11
-Q5977740|P137|Q172771|P580|+1940-09-09T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/2231.html"|S813|+2026-12-29T00:00:00Z/11
-Q11659877|P137|Q172771|P582|+1957-02-01T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/4573.html"|S813|+2026-12-29T00:00:00Z/11
-Q5977740|P137|Q11224|P580|+1930-11-05T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/2231.html"|S813|+2026-12-29T00:00:00Z/11
-Q5977740|P137|Q11224|P582|+1934-05-21T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/2231.html"|S813|+2026-12-29T00:00:00Z/11
 Q5632527|P729|+1946-12-10T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/4576.html"|S813|+2026-12-29T00:00:00Z/11
 Q5478533|P729|+1946-09-27T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/4582.html"|S813|+2026-12-29T00:00:00Z/11
 Q5634356|P729|+1946-09-30T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/4583.html"|S813|+2026-12-29T00:00:00Z/11
@@ -124,3 +83,60 @@ Q5635013|P289|Q2256923|S854|"https://uboat.net/allies/warships/ship/5448.html"|S
 Q11659877|P289|Q2519420|S854|"https://uboat.net/allies/warships/ship/4573.html"|S813|+2026-12-29T00:00:00Z/11
 Q11659877|P729|+1946-04-12T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/4573.html"|S813|+2026-12-29T00:00:00Z/11
 Q16222774|P729|+1917-12-19T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/4247.html"|S813|+2026-12-29T00:00:00Z/11
+Q1185743|P137|Q11220|P582|+1940-09-23T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/2220.html"|S813|+2026-12-29T00:00:00Z/11
+Q1185743|P137|Q172771|P580|+1940-09-23T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/5886.html"|S813|+2026-12-29T00:00:00Z/11
+Q5631224|P137|Q172771|P580|+1943-09-17T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/5885.html"|S813|+2026-12-29T00:00:00Z/11
+Q5632881|P137|Q172771|P580|+1944-01-12T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/5478.html"|S813|+2026-12-29T00:00:00Z/11
+Q5977740|P137|Q11220|P582|+1940-09-09T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/2231.html"|S813|+2026-12-29T00:00:00Z/11
+Q5977740|P137|Q172771|P580|+1940-09-09T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/2231.html"|S813|+2026-12-29T00:00:00Z/11
+Q11659877|P137|Q172771|P582|+1957-02-01T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/4573.html"|S813|+2026-12-29T00:00:00Z/11
+Q5977740|P137|Q11224|P580|+1930-11-05T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/2231.html"|S813|+2026-12-29T00:00:00Z/11
+Q5977740|P137|Q11224|P582|+1934-05-21T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/2231.html"|S813|+2026-12-29T00:00:00Z/11
+-STATEMENT|Q10335143$9D7E5EA5-38EB-41A9-89B0-6D338B613085
+-STATEMENT|Q10335143$bf7e0cba-484c-7760-3474-4c78a94d45c4
+REMOVE_QUAL|Q10335143|P137|Q172771|P580|+1950-00-00T00:00:00Z/9
+Q10335143|P729|+1942-02-27T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/3202.html"|S813|+2026-12-29T00:00:00Z/11
+Q10335143|P137|Q172771|P580|+1942-02-27T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/3202.html"|S813|+2026-12-29T00:00:00Z/11
+-STATEMENT|Q1185743$1783b871-4bf7-33bf-2de0-2c7e008e87df
+-STATEMENT|Q1185743$1224ab9c-466f-acf3-622c-dc472675efb4
+Q1185743|P729|+1919-04-25T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/2220.html"|S813|+2026-12-29T00:00:00Z/11
+Q1185743|P730|+1940-09-23T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/2220.html"|S813|+2026-12-29T00:00:00Z/11
+-STATEMENT|Q5631224$BA99A90F-935B-4750-9DB2-EE8A538BAE31
+Q5631224|P729|+1943-09-17T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/5885.html"|S813|+2026-12-29T00:00:00Z/11
+-STATEMENT|Q5634896$15F4D32A-F2E4-4718-97C1-2FE2B9E7F14E
+Q5634896|P729|+1944-02-17T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/4526.html"|S813|+2026-12-29T00:00:00Z/11
+-STATEMENT|Q5630545$35170236-5961-4BCC-BB6A-979D0607E247
+Q5630545|P729|+1942-12-10T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/4501.html"|S813|+2026-12-29T00:00:00Z/11
+-STATEMENT|Q5631788$300CC7D3-E4CB-40A6-8BDF-BE8071AD4F0C
+Q5631788|P729|+1945-09-20T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/271.html"|S813|+2026-12-29T00:00:00Z/11
+-STATEMENT|Q2627556$C9C0B756-14E1-4AC1-83A6-6C1F9E351D84
+Q2627556|P729|+1941-01-01T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/4028.html"|S813|+2026-12-29T00:00:00Z/11
+-STATEMENT|Q11659877$9661c6ae-4f5a-2b11-3a4f-aea3409d21f5
+Q11659877|P730|+1957-02-01T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/4573.html"|S813|+2026-12-29T00:00:00Z/11
+-STATEMENT|Q5977740$3634afdc-46fc-2734-a77b-e14d1c413002
+Q5977740|P730|+1940-09-09T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/2231.html"|S813|+2026-12-29T00:00:00Z/11
+Q19840197|P729|+1927-08-24T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/3391.html"|S813|+2026-12-29T00:00:00Z/11
+Q19840197|P730|+1944-07-05T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/3391.html"|S813|+2026-12-29T00:00:00Z/11
+Q5632881|P729|+1944-01-12T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/5478.html"|S813|+2026-12-29T00:00:00Z/11
+Q5632527|P730|+1957-01-24T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/4576.html"|S813|+2026-12-29T00:00:00Z/11
+Q5630545|P730|+1945-10-29T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/4501.html"|S813|+2026-12-29T00:00:00Z/11
+Q1185743|P729|+1940-09-23T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/5886.html"|S813|+2026-12-29T00:00:00Z/11
+Q1185743|P730|+1944-07-16T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/5886.html"|S813|+2026-12-29T00:00:00Z/11
+Q1185743|P729|+1944-07-16T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/5874.html"|S813|+2026-12-29T00:00:00Z/11
+Q1185743|P730|+1949-04-05T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/5874.html"|S813|+2026-12-29T00:00:00Z/11
+-STATEMENT|Q10335143$a07dd6cd-4501-6ab4-4505-a042417b55a6
+Q10335143|Len|"Fort York"
+-Q10335143|Aen|"HMS Mingan"
+-Q10335143|Aen|"HMCS Mingan"
+Q10335143|P879|"A 527"|S854|"https://web.archive.org/web/20180419205757/http://www.hidrografico.pt/n.r.p.-comandante-almeida-carvalho-a-527-1950-1963.php"|S1476|pt:"N.R.P. Comandante Almeida Carvalho (A 527) (1950-1963)"|S813|+2026-12-30T00:00:00Z/11
+Q10335143|P137|Q588089|S854|"https://web.archive.org/web/20180419205757/http://www.hidrografico.pt/n.r.p.-comandante-almeida-carvalho-a-527-1950-1963.php"|S1476|pt:"N.R.P. Comandante Almeida Carvalho (A 527) (1950-1963)"|S813|+2026-12-30T00:00:00Z/11
+Q10335143|P1448|pt:"NRP Cacheu"|P580|+1963-06-01T00:00:00Z/11|S854|"https://web.archive.org/web/20180419205757/http://www.hidrografico.pt/n.r.p.-comandante-almeida-carvalho-a-527-1950-1963.php"|S1476|pt:"N.R.P. Comandante Almeida Carvalho (A 527) (1950-1963)"|S813|+2026-12-30T00:00:00Z/11
+Q10335143|P31|Q170013|P580|+1963-06-01T00:00:00Z/11|S854|"https://web.archive.org/web/20180419205757/http://www.hidrografico.pt/n.r.p.-comandante-almeida-carvalho-a-527-1950-1963.php"|S1476|pt:"N.R.P. Comandante Almeida Carvalho (A 527) (1950-1963)"|S813|+2026-12-30T00:00:00Z/11
+-STATEMENT|Q10335143$770c0f32-4a0d-c7e6-402b-3e691e13299f
+Q10335143|P879|"F 470"|S854|"https://arquivohistorico.marinha.pt/details?id=14889"|S1476|pt:"1964 F 470 corveta Cacheu"|S813|+2026-12-30T00:00:00Z/11
+Q10335143|P879|"F 470"|S854|"https://web.archive.org/web/20241209154732/http://www.navypedia.org/ships/portugal/pr_es_cacheu.htm"|S1476|en:"Navypedia: Cacheu corvette (1941/1965)"|S813|+2026-12-30T00:00:00Z/11
+Q10335143|P730|+1971-00-00T00:00:00Z/9|S854|"https://web.archive.org/web/20241209154732/http://www.navypedia.org/ships/portugal/pr_es_cacheu.htm"|S1476|en:"Navypedia: Cacheu corvette (1941/1965)"|S813|+2026-12-30T00:00:00Z/11
+Q10335143|P879|"A 527"|S854|"https://web.archive.org/web/20241209154732/http://www.navypedia.org/ships/portugal/pr_es_cacheu.htm"|S1476|en:"Navypedia: Cacheu corvette (1941/1965)"|S813|+2026-12-30T00:00:00Z/11
+Q10335143|P289|Q4855531|S854|"https://web.archive.org/web/20241209154732/http://www.navypedia.org/ships/portugal/pr_es_cacheu.htm"|S1476|en:"Navypedia: Cacheu corvette (1941/1965)"|S813|+2026-12-30T00:00:00Z/11
+Q1185743|P137|Q2083573|P580|+1941-04-14T00:00:00Z/11|P582|+1944-02-04T00:00:00Z/11|S854|"https://www.krigsseilerregisteret.no/skip/27193"|S1476|en:"Chasing HNoMS St. Albans - War Sailor Register"|S813|+2026-12-30T00:00:00Z/11
+Q1185743|P137|Q2083573|S854|"https://uboat.net/allies/warships/ship/5886.html"|S813|+2026-12-30T00:00:00Z/11

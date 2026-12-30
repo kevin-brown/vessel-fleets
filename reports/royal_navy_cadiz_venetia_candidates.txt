@@ -1,3 +1,0 @@
-Q11659877|P289|Q2519420|S854|"https://uboat.net/allies/warships/ship/4573.html"|S813|+2026-12-29T00:00:00Z/11
-Q11659877|P729|+1946-04-12T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/4573.html"|S813|+2026-12-29T00:00:00Z/11
-Q16222774|P729|+1917-12-19T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/4247.html"|S813|+2026-12-29T00:00:00Z/11

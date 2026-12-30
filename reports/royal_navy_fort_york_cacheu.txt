@@ -1,2 +1,0 @@
-Q10335143|P1448|pt:"NRP Cacheu"|P580|+1963-06-01T00:00:00Z/11|S854|"https://web.archive.org/web/20180419205757/http://www.hidrografico.pt/n.r.p.-comandante-almeida-carvalho-a-527-1950-1963.php"|S1476|pt:"N.R.P. Comandante Almeida Carvalho (A 527) (1950-1963)"|S813|+2026-12-30T00:00:00Z/11
-Q10335143|P31|Q170013|P580|+1963-06-01T00:00:00Z/11|S854|"https://web.archive.org/web/20180419205757/http://www.hidrografico.pt/n.r.p.-comandante-almeida-carvalho-a-527-1950-1963.php"|S1476|pt:"N.R.P. Comandante Almeida Carvalho (A 527) (1950-1963)"|S813|+2026-12-30T00:00:00Z/11
