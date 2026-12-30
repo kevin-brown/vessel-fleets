@@ -84,6 +84,9 @@ Checked against the upload snapshot and, for Cadiz and Venetia, the Wikidata ite
 | Q5632881 Inglis | P137 US Navy end Sep 1947 | Decision needed | uboat.net 5478: returned to the US Navy 20 Mar 1946. Navsource DE-525 (already on Wikidata): sold for scrapping Sep 1947, so the US Navy end can stay Sep 1947 if US Navy custody continued. Decision needed |
 | Q5632881 Inglis | P2561 HMS Inglis (qualifier P137 Royal Navy) | Sourced | uboat.net 5478 (HMS Inglis (K 570)) and Navsource DE-525 (HMS Inglis (K.570)); lines in `royal_navy_conflict_all_quickstatements.txt`. The lines have no P137 qualifier, so the preview must show they attach to the existing name statement and do not create a new one |
 | Q5632881 Inglis | P1071 Boston (Q100) | Sourced | uboat.net 5478: built by Boston Navy Yard, Boston, Massachusetts; line in `royal_navy_conflict_all_quickstatements.txt`. The user confirmed Q100 is Boston |
+| Q5632881 Inglis | P495 United States (Q30) | Sourced | uboat.net 5478 (built in Boston, U.S.A.); line in `royal_navy_conflict_all_quickstatements.txt` |
+| Q5632881 Inglis | P607 World War II (Q362) | Sourced | uboat.net 5478 (Allied Warships of WWII); line in `royal_navy_conflict_all_quickstatements.txt` |
+| Q5632881 Inglis | P361 Lend-Lease (Q207637) | Sourced | Navsource DE-525 gives Evarts (Lend-Lease); line in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5632881 Inglis | P31 destroyer escort (Q1499623) | Sourced | Navsource DE-525 (archives/06/525.htm) is a destroyer escort page; user confirmed Q1499623 is destroyer escort; line in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5632881 Inglis | P793 launched 2 Nov 1943 | Sourced | uboat.net 5478 gives launch 2 Nov 1943 (same as Navsource); line in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5632881 Inglis | P137 Royal Navy end 20 Mar 1946 | Sourced | uboat.net 5478 says returned to the USN on 20 Mar 1946; line in `royal_navy_conflict_all_quickstatements.txt` |

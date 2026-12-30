@@ -159,3 +159,6 @@ Q5632881|P289|Q3793595|S854|"https://uboat.net/allies/warships/class/234.html"|S
 Q5632881|P2561|mul:"HMS Inglis"|S854|"https://uboat.net/allies/warships/ship/5478.html"|S813|+2026-12-30T00:00:00Z/11
 Q5632881|P2561|mul:"HMS Inglis"|S854|"https://www.navsource.net/archives/06/525.htm"|S813|+2026-12-30T00:00:00Z/11
 Q5632881|P1071|Q100|S854|"https://uboat.net/allies/warships/ship/5478.html"|S813|+2026-12-30T00:00:00Z/11
+Q5632881|P495|Q30|S854|"https://uboat.net/allies/warships/ship/5478.html"|S813|+2026-12-30T00:00:00Z/11
+Q5632881|P607|Q362|S854|"https://uboat.net/allies/warships/ship/5478.html"|S813|+2026-12-30T00:00:00Z/11
+Q5632881|P361|Q207637|S854|"https://www.navsource.net/archives/06/525.htm"|S813|+2026-12-30T00:00:00Z/11
