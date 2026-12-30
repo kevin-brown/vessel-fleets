@@ -124,7 +124,7 @@ Checked against the upload snapshot and, for Cadiz and Venetia, the Wikidata ite
 | Q5630545 Queenborough | P793 keel laying 6 Nov 1940, launching 16 Jan 1942, completion 10 Dec 1942 | Sourced | uboat.net 4501; reference-only lines in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5630545 Queenborough | P793 commissioning 15 Sep 1942 (RN) | Replaced | 10 Dec 1942 (uboat.net 4501); the unsourced 15 Sep statement is removed and the sourced one added in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5630545 Queenborough | P793 commissioning Sep 1945 (RAN) | Replaced | 29 Oct 1945 (uboat.net 4501); the unsourced month-only statement is removed and the sourced one added in `royal_navy_conflict_all_quickstatements.txt` |
-| Q5630545 Queenborough | P793 decommissioning 1 Sep 1945 (RN) | Unsourced | Neither source gives this date. Decision needed |
+| Q5630545 Queenborough | P793 decommissioning 1 Sep 1945 (RN) | Removed | No source gives this date. uboat.net 4501 and naval-history.net give the transfer to the RAN on 29 Oct 1945 and November 1945. Removal by GUID 6C240785-23D2-435F-B062-1BC9AF7AB447 in `royal_navy_queenborough_event_split_quickstatements.txt` |
 | Q5630545 Queenborough | P793 decommissioning 7 Apr 1972 (RAN) | Sourced, not added | uboat.net 4501 supports it, but the item has five decommissioning statements, so a plain line could attach to the wrong one. Needs a dated line |
 | Q5630545 Queenborough | P793 recommissioning 7 Dec 1954 (RAN) | Partly supported | naval-history.net: re-commissioned December 1954 (no day given), so the 7 Dec day is not supported |
 | Q5630545 Queenborough | P793 commissioning 7 Dec 1954 (RAN) | Unclear | Same event as the recommissioning above, recorded as commissioning; decision needed |
