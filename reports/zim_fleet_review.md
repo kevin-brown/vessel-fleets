@@ -167,88 +167,137 @@ Registers run for these ships: IACS, EU MRV, US Coast Guard PSIX, DNV, Lloyd's R
 
 ### EconDB ships without an IMO
 
-| Ship | Call sign | MMSI | Type | Built | Lookup needed |
-|---|---|---|---|---|---|
-| Zhong Hong 27 | BOQZ2 | 413285820 | Container | 2021 | No IMO; identify from MMSI or call sign |
-| Tian En 7 | – | 413696280 | Container | 2011 | No IMO; identify from MMSI or call sign |
-| Yuan Da Shi Dai | TEST | 413254340 | Container | 2020 | No IMO; identify from MMSI or call sign |
-| Xin Ou 15 | BQAZ9 | 413376010 | Container | 2010 | No IMO; identify from MMSI or call sign |
-| Tuo Yuan | BQHF3 | 413696150 | Container | – | No IMO; identify from MMSI or call sign |
-| Ze Yuan | BQHF4 | 413697940 | Container | – | No IMO; identify from MMSI or call sign |
-| Newport Cypress 99 | – | 574400594 | Cargo | – | No IMO; identify from MMSI or call sign |
+None of these seven has a unique IACS name match, so none can take an IMO under the IACS rule. VesselFinder accepts no MMSI lookup (its details page returns 404 for an MMSI), so each ship was searched by name and the MMSI compared on the candidate's page.
+
+| Ship | Call sign | MMSI | Type | Built | Result | Status |
+|---|---|---|---|---|---|---|
+| Zhong Hong 27 | BOQZ2 | 413285820 | Container | 2021 | Name search gives VesselFinder 9953171: Zhong Hong 27, container ship, China, built 2021, 25,427 dwt. The MMSI is not shown on the page. Not in PSIX, EU MRV, DNV or Lloyd's. | Possible match, not confirmed |
+| Tian En 7 | – | 413696280 | Container | 2011 | Name search returns nothing. | Not found |
+| Yuan Da Shi Dai | TEST | 413254340 | Container | 2020 | Name search gives VesselFinder 9916056, a general cargo ship, China, 8,800 dwt, built 2020. The type conflicts with the container entry. Not in PSIX, EU MRV, DNV or Lloyd's. | Doubtful |
+| Xin Ou 15 | BQAZ9 | 413376010 | Container | 2010 | Name search returns nothing. | Not found |
+| Tuo Yuan | BQHF3 | 413696150 | Container | – | Name search returns nothing. | Not found |
+| Ze Yuan | BQHF4 | 413697940 | Container | – | Name search gives FENG ZE YUAN, IMO 9336270, MMSI 477407600. The MMSI does not match. | Rejected |
+| Newport Cypress 99 | – | 574400594 | Cargo | – | Name search gives NEWPORT CYPRESS 96, IMO 574404073, Vietnam. The MMSI does not match. | Rejected |
+
+No IMO is taken from any of these. Zhong Hong 27 needs its MMSI or call sign confirmed on a page that shows it (AIS or a register) before its IMO is used.
+
 
 ## 4. Ships without an IMO
 
-These 66 ships are on the schedule lookup queue. None has an IMO in any schedule dump, so no register can be searched for them. The IACS names are candidates only: a name match is not an identification. Each needs an IMO from AIS, a call sign or the operator before any register lookup.
+The 66 ships on the schedule lookup queue have no IMO in any schedule dump. Each was matched by name against the IACS list (87,911 rows). Names were compared exactly, after removing punctuation and IACS date tags such as "(14/12/26)". IACS keeps several rows for one ship, so matches are counted by IMO.
 
-| Ship | Schedule code | IACS name candidates (IMO, class) |
-|---|---|---|
-| ATLANTIC SOUTH | AS6 | 9414137 (NV, ATLANTIC SOUTH) |
-| CONTI CONQUEST | QO4 | 9293818 (NV, CONTI CONQUEST) |
-| DONGJIN VENUS | DN3 | 9615339 (KR, DONGJIN VENUS) |
-| EA BARU | FIU | 9295517 (NV, EA BARU) |
-| ECO BORA | EB0 | 1020629 (ABS, ECO BORA) |
-| ECO PONENTE | EC0 | 9985966 (NV, ECO PONENTE) |
-| ECO UMANDE | EU7 | 9959541 (NV, ECO UMANDE) |
-| ECO ZEPHYR | ZP4 | 9985978 (NV, ECO ZEPHYR) |
-| EGY FUTURE | EG5 | 9127538 (NV, EGY FUTURE) |
-| ELBTOWER | E2T | 9968918 (ABS, ELBTOWER) |
-| EVER PRIDE | EFV | 9249233 (NKK, EVER PRIDE) |
-| GREEN VIEW | BWX | none found under this name |
-| GSL EFFIE | LD2 | 9260433 (RINA, GSL EFFIE) |
-| HANSUNG WEIHAI | HS9 | 1056020 (KR, HANSUNG WEIHAI) |
-| HEUNG-A AKITA | QWA | 9693953 (KR, HEUNG-A AKITA) |
-| HONOR GLORY | VSA | none found under this name |
-| HONOR OCEAN | RBH | 9158745 (NKK, HONOR OCEAN) |
-| ITX EHIME | IE3 | 9629407 (NKK, ITX EHIME) |
-| ITX HIGO | UR4 | 9669639 (NKK, ITX HIGO) |
-| JIA DE | ZFY | none found under this name |
-| JONA SOPHIE | HUV | 9144718 (NV, JONA SOPHIE) |
-| MAERSK NARVIK | MV9 | 9894648 (NKK, MAERSK NARVIK) |
-| MAERSK NORESUND | II6 | 9894686 (NKK, MAERSK NORESUND) |
-| MAERSK SONGKHLA | KO3 | 9840726 (NKK, MAERSK SONGKHLA) |
-| MAGELLAN STAR | DTQ | none found under this name |
-| MEDKON PERLA | WKE | 9366457 (BV, MEDKON PERLA) |
-| MSC ALBANY | WCA | 9619438 (RINA, MSC ALBANY) |
-| MSC AMALFI | MA3 | 9605279 (NV, MSC AMALFI) |
-| MSC LICIA X | M3S | 1031226 (LRS, MSC LICIA X) |
-| MSC TORONTO VIII | M2T | 9299525 (NV, MSC TORONTO VIII) |
-| NEW CAMELLIA | NW5 | none found under this name |
-| NEWPORT CYPRESS 02 | QNX | none found under this name |
-| OSAKA VOYAGER | OS5 | 9329576 (KR, OSAKA VOYAGER) |
-| PEGASUS GLORY | PG5 | 9980708 (KR, PEGASUS GLORY) |
-| PEGASUS PETA | PP1 | 9707522 (KR, PEGASUS PETA) |
-| POS SHANGHAI | PH4 | 9415985 (KR, POS SHANGHAI) |
-| POS YOKOHAMA | YPK | 9164603 (KR, POS YOKOHAMA) |
-| ROTTERDAM TRADER | TS5 | 9255751 (PRS, ROTTERDAM TRADER) |
-| SEABOARD SUN | SAY | 9014030 (RINA, SEABOARD SUN) |
-| SINOKOR NIIGATA | GKW | 9209908 (KR, SINOKOR NIIGATA) |
-| STAR VOYAGER | SV1 | 9754795 (KR, STAR VOYAGER); 9968334 (NKK, STAR VOYAGER) |
-| TOYAMA TRADER | TT8 | 9968114 (KR, TOYAMA TRADER) |
-| VALOR | VQL | 9258179 (NV, VALOR); 9628154 (NV, VALOR); 9993717 (BV, VALOR) |
-| VOSTOCHNY VOYAGER | WGL | 9329590 (KR, VOSTOCHNY VOYAGER) |
-| X-PRESS MOY | XM6 | 9629419 (NV, X-PRESS MOY) |
-| BEIJIAO HONGKONG BARGE | BJB | none found under this name |
-| CONTSHIP ART | TP4 | 9664275 (RINA, CONTSHIP ART) |
-| CONTSHIP ERA | OE4 | 9507702 (RINA, CONTSHIP ERA) |
-| DP WORLD ROTTERDAM | D1P | 1037218 (ABS, DP WORLD ROTTERDAM) |
-| EA GATUN | VQX | 9395109 (ABS, EA GATUN) |
-| GLORY GUANDONG | GG2 | 9742039 (NKK, GLORY GUANDONG) |
-| GSL AFRICA | LZH | none found under this name |
-| HELGOLAND TRADER | FMQ | none found under this name |
-| HONG KONG NANSHA BARGE | HDK | none found under this name |
-| HONG KONG YANTIAN BARGE | HFY | none found under this name |
-| JI YONG | HR1 | 9117820 (KR, JI YONG) |
-| MACKENZIE | ZB7 | 9703588 (BV, MACKENZIE); 9973688 (NV, MACKENZIE) |
-| MARTI CARIBS | WTP | 9675834 (LRS, MARTI CARIBS) |
-| NAVIOS SUMMER | NA2 | 9308003 (NV, NAVIOS SUMMER) |
-| SHUN TAI 18 | UT6 | none found under this name |
-| STAR COMET | WZZ | 9242596 (RINA, STAR COMET) |
-| SUNNY PHOENIX | ZVB | 9227027 (NV, SUNNY PHOENIX) |
-| TAVRIYA 5 | TYI | none found under this name |
-| TROUPER | TU1 | 9326952 (NV, TROUPER) |
-| VISITOR | VOV | 9297606 (NV, VISITOR) |
-| YONG SHUN | OA6 | 9528419 (BV, Yong Shun) |
+Under the rule for this review, a name that matches exactly one IMO takes that IMO, and the usual register lookups run on it. Ships with several IMOs, or none, are in 4b.
+
+Result: 50 ships match one IMO. Five of those IMOs are already in our ship lists (JONA SOPHIE, MEDKON PERLA, CONTSHIP ART, CONTSHIP ERA, MARTI CARIBS) and were not looked up again. The other 45 are new and are in 4a. Three ships match several IMOs and 13 match none (4b). The seven EconDB ships also match none (section 3).
+
+### 4a. One IACS match: 45 new ships
+
+Lookups run: VesselFinder (lead only), DNV, Lloyd's Register, US Coast Guard PSIX and EU MRV. DNV has a record for 14 ships, Lloyd's for 1 (MSC LICIA X), PSIX for 20, and EU MRV for 15. The PSIX column shows the name and flag returned for that IMO. A name that differs from IACS is marked **conflict**.
+
+| Ship | Code | IMO | IACS class | DNV id | USCG PSIX | EU MRV (latest year) | VesselFinder lead |
+|---|---|---|---|---|---|---|---|
+| ATLANTIC SOUTH | AS6 | 9414137 | NV | G107117 | no record | – | Container Ship, 8508 dwt, built 2007, Singapore |
+| CONTI CONQUEST | QO4 | 9293818 | NV | G130189 | CONTI CONQUEST (Liberia) | – | Container Ship, 106957 dwt, built 2006, Liberia |
+| DONGJIN VENUS | DN3 | 9615339 | KR | – | no record | – | Container Ship, 12844 dwt, built 2011, Korea |
+| EA BARU | FIU | 9295517 | NV, Reinstated | G142616 | FRANCOISE GILOT (Antigua And Barbuda) **conflict** | 2025: EA BARU, Eastaway Ship Management PTE. LTD. (+1 more) | Container Ship, 17350 dwt, built 2005, Liberia |
+| ECO BORA | EB0 | 1020629 | ABS | – | ECO BORA (Malta) | – | Container Ship, 14586 dwt, built 2025, Malta |
+| ECO PONENTE | EC0 | 9985966 | NV | 44657 | no record | 2025: ECO PONENTE, V.Ships France SAS | Container Ship, 13661 dwt, built 2024, France |
+| ECO UMANDE | EU7 | 9959541 | NV | 44237 | no record | 2025: ECO UMANDE, Eastaway Ship Management PTE. LTD. | Container Ship, 13736 dwt, built 2024, Malta |
+| ECO ZEPHYR | ZP4 | 9985978 | NV | 44658 | no record | 2025: ECO ZEPHYR, V.Ships France SAS | Container Ship, 13665 dwt, built 2024, France |
+| EGY FUTURE | EG5 | 9127538 | NV, Reinstated | G93293 | EGY FUTURE (Netherlands Antilles) | – | Container Ship, 18425 dwt, built 1998, Egypt |
+| ELBTOWER | E2T | 9968918 | ABS | – | ELBTOWER (Portugal) | 2025: ELBTOWER, ED JL 0296 GmbH & Co. KG | Container Ship, 20071 dwt, built 2024, Portugal |
+| EVER PRIDE | EFV | 9249233 | NKK | – | no record | 2025: EVER PRIDE, EVERGREEN MARINE CORP. (TAIWAN) LTD | Container Ship, 19309 dwt, built 2003, United Kingdom |
+| GSL EFFIE | LD2 | 9260433 | RINA | – | GSL EFFIE (Liberia) | – | Container Ship, 109000 dwt, built 2003, Liberia |
+| HANSUNG WEIHAI | HS9 | 1056020 | KR | – | SEACRET FORMULA (United States) **conflict** | – | Container Ship, 5095 dwt, built 2025, Panama |
+| HEUNG-A AKITA | QWA | 9693953 | KR | – | no record | – | Container Ship, 12447 dwt, built 2015, Korea |
+| HONOR OCEAN | RBH | 9158745 | NKK | – | no record | – | Container Ship, 8018 dwt, built 1998, Panama |
+| ITX EHIME | IE3 | 9629407 | NKK | – | no record | – | Container Ship, 12274 dwt, built 2013, Panama |
+| ITX HIGO | UR4 | 9669639 | KR, Withdrawn | – | no record | – | Container Ship, 12454 dwt, built 2013, Panama |
+| MAERSK NARVIK | MV9 | 9894648 | NKK | – | no record | – | Container Ship, 28697 dwt, built 2021, Panama |
+| MAERSK NORESUND | II6 | 9894686 | NKK | – | no record | – | Container Ship, 28697 dwt, built 2021, Singapore |
+| MAERSK SONGKHLA | KO3 | 9840726 | NKK | – | no record | – | Container Ship, 37398 dwt, built 2019, Singapore |
+| MSC ALBANY | WCA | 9619438 | LRS, Withdrawn | – | MSC ALBANY (Liberia) | 2025: MSC ALBANY, ASM Maritime BV | Container Ship, 118155 dwt, built 2013, Liberia |
+| MSC AMALFI | MA3 | 9605279 | NV | G116501 | MSC AMALFI (Malta) | 2025: MSC AMALFI, COSTAMARE SHIPPING COMPANY S.A | Container Ship, 117999 dwt, built 2014, Malta |
+| MSC LICIA X | M3S | 1031226 | LRS | – | BEST YET (United States) **conflict** | – | Container Ship, 141260 dwt, built 2026, Portugal |
+| MSC TORONTO VIII | M2T | 9299525 | NV | G130209 | MSC TORONTO (Portugal) **conflict** | 2025: MSC TORONTO, MSC SHIPMANAGEMENT LIMITED | Container Ship, 126123 dwt, built 2006, Portugal |
+| OSAKA VOYAGER | OS5 | 9329576 | KR | – | no record | – | Container Ship, 8212 dwt, built 2005, Korea |
+| PEGASUS GLORY | PG5 | 9980708 | KR | – | no record | – | Container Ship, 13041 dwt, built 2024, Liberia |
+| PEGASUS PETA | PP1 | 9707522 | KR | – | no record | – | Container Ship, 12217 dwt, built 2014, Korea |
+| POS SHANGHAI | PH4 | 9415985 | KR | – | no record | – | Container Ship, 12512 dwt, built 2009, Korea |
+| POS YOKOHAMA | YPK | 9164603 | KR | – | no record | – | Container Ship, 10298 dwt, built 1998, Korea |
+| ROTTERDAM TRADER | TS5 | 9255751 | PRS | – | no record | 2024: ROTTERDAM TRADER, Ada Marine Denizcilik Dis Ticaret Limited | Container Ship, 12262 dwt, built 2003, Antigua & Barbuda |
+| SEABOARD SUN | SAY | 9014030 | RINA | – | SEABOARD SUN (Liberia) | – | Ro-Ro Cargo Ship, 7748 dwt, built 1991, Liberia |
+| SINOKOR NIIGATA | GKW | 9209908 | KR | – | no record | – | Container Ship, 8516 dwt, built 1999, Korea |
+| TOYAMA TRADER | TT8 | 9968114 | KR | – | no record | – | Container Ship, 12681 dwt, built 2023, Liberia |
+| VOSTOCHNY VOYAGER | WGL | 9329590 | KR | – | no record | – | Container Ship, 8282 dwt, built 2005, Korea |
+| X-PRESS MOY | XM6 | 9629419 | NV | 33418 | X-PRESS MOY (Singapore) | – | Container Ship, 12268 dwt, built 2013, Singapore |
+| DP WORLD ROTTERDAM | D1P | 1037218 | ABS | – | SEA-YA! (United States) **conflict** | – | Container Ship, 14515 dwt, built 2026, Portugal |
+| EA GATUN | VQX | 9395109 | ABS | – | AS FABIANA (Portugal) **conflict** | 2025: AS FABIANA, AS FABIANA OpCo B.V. | Container Ship, 18278 dwt, built 2007, Portugal |
+| GLORY GUANDONG | GG2 | 9742039 | NKK | – | no record | – | Container Ship, 12343 dwt, built 2017, Hong Kong |
+| JI YONG | HR1 | 9117820 | KR | – | no record | – | Container Ship, 10354 dwt, built 1995, Panama |
+| NAVIOS SUMMER | NA2 | 9308003 | NV, Reinstated | G111355 | HENRY RICKMERS (Marshall Islands) **conflict** | – | Container Ship, 42822 dwt, built 2006, Marshall Islands |
+| STAR COMET | WZZ | 9242596 | RINA | – | STAR COMET (Antigua And Barbuda) | 2024: STAR COMET, ADW 3. Schifffahrtsgesellschaft mbH & Co. KG | Container Ship, 7970 dwt, built 2002, Antigua & Barbuda |
+| SUNNY PHOENIX | ZVB | 9227027 | NV | 23546 | SUNNY PHOENIX (Bahamas) | 2025: SUNNY PHOENIX, NOMA SHIPPING CO.,LTD. | Container Ship, 50789 dwt, built 2002, Bahamas |
+| TROUPER | TU1 | 9326952 | NV | G111452 | MSC CARAIBES (Antigua And Barbuda) **conflict** | 2025: TROUPER, MS “Trouper” Schiffahrtsgesellschaft mbH & Co. KG | Container Ship, 11404 dwt, built 2005, Portugal |
+| VISITOR | VOV | 9297606 | NV | G110630 | MAERSK FUNCHAL (Antigua And Barbuda) **conflict** | 2025: VISITOR, MS VISITOR Schiffahrtsgesellschaft mbH & Co KG | Container Ship, 11181 dwt, built 2004, Portugal |
+| YONG SHUN | OA6 | 9528419 | BV | – | no record | – | General Cargo Ship, 9107 dwt, built 2009, Panama |
+
+**Name conflicts to settle before any line is written.**
+
+- **EA BARU (9295517)** also has a partial EU MRV report for 2025 under the name AS FRANZISKA, so one IMO carries three names across the registers.
+- **EA BARU (9295517)**: IACS says EA BARU; FRANCOISE GILOT (Antigua And Barbuda).
+- **HANSUNG WEIHAI (1056020)**: IACS says HANSUNG WEIHAI; SEACRET FORMULA (United States).
+- **MSC LICIA X (1031226)**: IACS says MSC LICIA X; BEST YET (United States).
+- **MSC TORONTO VIII (9299525)**: IACS says MSC TORONTO VIII; MSC TORONTO (Portugal).
+- **DP WORLD ROTTERDAM (1037218)**: IACS says DP WORLD ROTTERDAM; SEA-YA! (United States).
+- **EA GATUN (9395109)**: IACS says EA GATUN; AS FABIANA (Portugal).
+- **NAVIOS SUMMER (9308003)**: IACS says NAVIOS SUMMER; HENRY RICKMERS (Marshall Islands).
+- **TROUPER (9326952)**: IACS says TROUPER; MSC CARAIBES (Antigua And Barbuda).
+- **VISITOR (9297606)**: IACS says VISITOR; MAERSK FUNCHAL (Antigua And Barbuda).
+
+**IMO numbers beginning with 1.** ECO BORA (1020629), MSC LICIA X (1031226), DP WORLD ROTTERDAM (1037218) and HANSUNG WEIHAI (1056020) have IMO numbers beginning with 1. Lloyd's Register confirms MSC LICIA X under its IMO. For the other three, PSIX gives different names, and ECO BORA returns two names under its IMO (TOMBOY and ECO BORA). Their IMOs rest on the IACS name match alone, so check them before any Wikidata line.
+
+**Owners from DNV.** These are shown as the register gives them. None is added to Wikidata. Each owner must pass the single-ship and lease check in section 5 first.
+
+| Ship | IMO | DNV owner | DNV manager | DNV builder (yard no.) | DNV deadweight |
+|---|---|---|---|---|---|
+| ATLANTIC SOUTH | 9414137 | Silver Maritime Pte. Ltd. | Columbia Shipmanagement Ltd. | Zhoushan Qiuzhen NDT Co., Ltd. (2040) | 8509 |
+| CONTI CONQUEST | 9293818 | Conti 17. Container Schiffahrts- GmbH & Co. KG MS "CONTI CONQUEST" | CPO Containerschiffreederei (GmbH & Co.) KG | Samsung Heavy Industries Co., Ltd. Geoje Shipyard (1528) | 106957 |
+| EA BARU | 9295517 | Fidelio Shipping Ltd | Eastaway Ship Management Pte. Ltd. | Jiangsu Yangzijiang Shipbuilding Co., Ltd. (YZJ2003-656C) | 17097 |
+| ECO PONENTE | 9985966 | SNC Diane 07 | Eastaway France | Jiangsu New Yangzi Shipbuilding Co., Ltd. (XL-197) | 13661 |
+| ECO UMANDE | 9959541 | Eastaway France | Eastaway France | New Dayang Shipbuilding Co., Ltd. (NDY2001DF) | 13736 |
+| ECO ZEPHYR | 9985978 | SNC Balos | Eastaway France | Jiangsu Yangzi Xinfu Shipbuilding Co., Ltd. (XL-198) | 13665 |
+| EGY FUTURE | 9127538 | EGYPTION FEEDER SERVICES | Akkad Shipping (AK Ships) | Stocznia Gdynia S.A. (8125/8) | 18425 |
+| MSC AMALFI | 9605279 | Cadence Shipping Co. | Costamare Shipping Co. S.A. | Shanghai Jiangnan Changxing Heavy Industry Co., Ltd. (H1070A) | 117999 |
+| MSC TORONTO VIII | 9299525 | Istria Oceanway Limited | MSC Shipmanagement Limited | Hanjin Heavy Industries & Construction Co., Ltd. (N-138) | 126123 |
+| X-PRESS MOY | 9629419 | Merryn Shipping Pte. Ltd. | Eastaway Ship Management Pte. Ltd. | Tsuneishi Group (Zhoushan) Shipbuilding Inc. | 12268 |
+| NAVIOS SUMMER | 9308003 | Silvanus Marine Company | Navios Containers Management Inc | Hyundai Mipo Dockyard Co., Ltd. (0395) | 42822 |
+| SUNNY PHOENIX | 9227027 | Noma shipping Co., Ltd. | Seaspan Ship Management Ltd. | Samsung Heavy Industries Co. Ltd., (1348) | 50789 |
+| TROUPER | 9326952 | MS "TROUPER" Schiffahrtsgesellschaft mbH & Co. KG | Reederei Friedhelm Dede GmbH & Co. KG | J.J. Sietas KG Schiffswerft GmbH & Co. (1252) | 11404 |
+| VISITOR | 9297606 | MS "VISITOR" Schiffahrtsgesellschaft mbH & Co. KG | Peter Döhle Schiffahrts-KG | J.J. Sietas KG Schiffswerft GmbH & Co. (1178) | 11181 |
+
+### 4b. Several IACS IMOs, or none
+
+| Ship | Code | IACS IMOs | Next step |
+|---|---|---|---|
+| STAR VOYAGER | SV1 | 9754795 (KR) and 9968334 (NKK) | Two or more ships share this name. Settle with an AIS or call-sign match, or the operator's schedule. |
+| VALOR | VQL | 9258179 (NV), 9628154 (NV) and 9993717 (BV) | Two or more ships share this name. Settle with an AIS or call-sign match, or the operator's schedule. |
+| MACKENZIE | ZB7 | 9703588 (BV) and 9973688 (NV) | Two or more ships share this name. Settle with an AIS or call-sign match, or the operator's schedule. |
+| GREEN VIEW | BWX | none | Try AIS, former names or the operator's list. |
+| HONOR GLORY | VSA | none | Try AIS, former names or the operator's list. |
+| JIA DE | ZFY | none | Try AIS, former names or the operator's list. |
+| MAGELLAN STAR | DTQ | none | Try AIS, former names or the operator's list. |
+| NEW CAMELLIA | NW5 | none | Try AIS, former names or the operator's list. |
+| NEWPORT CYPRESS 02 | QNX | none | Try AIS, former names or the operator's list. |
+| BEIJIAO HONGKONG BARGE | BJB | none | Try AIS, former names or the operator's list. |
+| GSL AFRICA | LZH | none | Try AIS, former names or the operator's list. |
+| HELGOLAND TRADER | FMQ | none | Try AIS, former names or the operator's list. |
+| HONG KONG NANSHA BARGE | HDK | none | Try AIS, former names or the operator's list. |
+| HONG KONG YANTIAN BARGE | HFY | none | Try AIS, former names or the operator's list. |
+| SHUN TAI 18 | UT6 | none | Try AIS, former names or the operator's list. |
+| TAVRIYA 5 | TYI | none | Try AIS, former names or the operator's list. |
+
+The 13 unmatched queue ships include five barges (names ending in BARGE), which may not be class-listed. The seven EconDB ships with no IMO and no IACS match are in section 3.
 
 ## 5. Manual lookups still needed
 
@@ -258,7 +307,7 @@ These 66 ships are on the schedule lookup queue. None has an IMO in any schedule
 4. **Antwerp (9398448)**: the IACS row says "Reassigned" for Korean Register, but the KR record shows KRS1 and KRM1. The class status is open.
 5. **Four Star (9280835)**: broken up 19 April 2019 (GISIS). Wikidata Q52354063 still lists ZIM as operator and owner. Needs an end date and a demolition date.
 6. **EconDB ZIM tags** (section 3): a source for each ship that ZIM operates it, or removal from the candidate list.
-7. **IMOs for the 66 queue ships** (section 4) and the seven EconDB ships without an IMO.
+7. **Ships with no single IACS IMO** (sections 3 and 4b): STAR VOYAGER, VALOR and MACKENZIE each match several IMOs, and 13 queue ships and seven EconDB ships match none. Each needs an AIS match, a call sign or the operator's schedule before an IMO is taken. Nine ships in section 4a have a PSIX or MRV name that conflicts with IACS.
 8. **Older ZIM ships on GISIS** (ZIM Asia, Atlantic, Pacific, Iberia and Jamaica, all 1996–97, 41,507 GT, Liberian flag): their IMOs and status (sold, scrapped or trading).
 9. **Future ships on GISIS** (ZIM Apex, Breakthrough, Crest, Edge, Excellence, Frontier, Genesis, Horizon, Inspiration and Momentum, built 2027–28): IMOs and ZIM operator sources.
 10. **Owner-unknown ships on GISIS** (ZIM Amsterdam, Brittania and Hamburg, 2015): their IMOs and owners.
@@ -284,10 +333,12 @@ Each register below has been run for the ships it covers, except Bureau Veritas.
 | Korean Register | 1 | 4 fields on 1 ship | Owner, manager, builder and deadweight. No page URL in the screenshot. |
 | RINA | 2 | 4 fields on 2 ships | Owner, builder and deadweight. No page URL in the screenshot. |
 | VesselFinder | 78 | 0 | Ship tracker. Its deadweight and type values are leads only, not references, so none is counted. Leads are shown in the tables. |
-| US Coast Guard PSIX | ships in sections 1 to 3 | 0 | Returns flag, status and newest certificate date only. None of these fills a missing field. An earlier version of this report said PSIX gives deadweight; that was wrong. |
+| US Coast Guard PSIX | ships in sections 1 to 4 | 0 | Returns flag, status and newest certificate date only. None of these fills a missing field. An earlier version of this report said PSIX gives deadweight; that was wrong. |
 | IACS and EU MRV | all | 0 | Already run for every ship. They fill nothing new. |
 
 Counts are for fields that were missing before the lookup. A register's owner is counted unless the owner name is a single-ship company, a ship-lease company or a KG named after one ship; those are listed in section 5. The single-ship status of other owners has not been checked.
+
+Section 4a found 14 DNV records, one Lloyd's record, 20 PSIX records and 15 EU MRV records for ships that were not in sections 1 to 3. They fill no missing field there, so the counts above are unchanged. VesselFinder ran on all 45 as leads only.
 
 Bureau Veritas has not been run for these fields. The BV fleet search gives only a BV code, status and type. The nine BV-classed ships below need BV ship pages for builder and deadweight.
 
