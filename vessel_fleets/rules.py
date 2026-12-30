@@ -10,6 +10,10 @@ from datetime import UTC, datetime
 # Never ships: ship classes, fleets, ships never built (abandoned entity) and wrecks.
 NOT_SHIPS = {"Q559026", "Q66049437", "Q30620203", "Q852190"}
 
+# Planned ships: watercraft project and proposed entity. Items often keep the class
+# after the ship enters service.
+PLANNED = {"Q16214696", "Q64728694"}
+
 # Significant events (P793).
 DECOMMISSIONING = "Q7497952"
 COMMISSIONING = "Q14475832"
@@ -169,6 +173,28 @@ def is_decommissioned(entity):
     )
 
 
+def is_future(entity):
+    """Whether the ship is only planned, or still being built."""
+    def past(dates):
+        return any("" < date <= today() for date in dates)
+
+    def day(prop):
+        found = claims(entity, prop)
+        date = value(found[0]) if found else None
+        return date["time"].lstrip("+")[:10] if date else ""
+
+    if max(day("P571"), day("P729")) > today():
+        return True
+    if not {item_id(s) for s in best(entity, "P31")} & PLANNED:
+        return False
+    in_service = past([day("P729")]) or any(
+        past(times(s, "P585"))
+        for s in claims(entity, "P793")
+        if s.get("rank") != "deprecated" and item_id(s) in (SHIP_COMPLETED, COMMISSIONING)
+    )
+    return not in_service
+
+
 def year(entity, prop):
     found = claims(entity, prop)
     date = value(found[0]) if found else None
@@ -256,6 +282,13 @@ def reasons_to_skip(entity, fleet, class_members, former=False):
         else:
             others = ", ".join(sorted(current_operators(entity))) or "none"
             reasons.append(f"no operator statement for this fleet (current: {others})")
+    elif all(
+        any(start > today() for start in times(s, "P580"))
+        for s in fleet_statements(entity, fleet, former)
+    ):
+        reasons.append("its operator statement starts in the future")
+    if is_future(entity):
+        reasons.append("is not in service yet")
     kinds = {item_id(s) for s in best(entity, "P31")} - {None}
     if found := kinds & NOT_SHIPS:
         reasons.append(f"is a {', '.join(sorted(found))}")

@@ -43,6 +43,7 @@ If the item already names that builder, the same line adds the yard number to th
 ## What the CSV shows
 
 - **Listed:** some operator statement for the fleet's QIDs is not deprecated and has not ended, the item has no retirement or demolition date, and it passes the class or IMO filter. Owner is ignored.
+- **Future ships:** not listed. The marks are the class watercraft project (`Q16214696`) or proposed entity (`Q64728694`) without a completion, commissioning or service entry date, or an inception, service entry or operator start date still to come. A ship under construction needs one of these.
 - **Flag:** among statements not deprecated or ended, preferred rank first, then the latest start date, then the first listed.
 - **Build year:** the date (P585) on a ship completed event (P793 `Q27581330`), the most precise one if there are several; then inception (P571); then service entry (P729).
 - **Length:** a current P2043 with criterion used (P1013) length overall (`Q2358152`), else one with no criterion. Length between perpendiculars (`Q2716072`) and other criteria are never used.
