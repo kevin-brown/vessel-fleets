@@ -211,15 +211,31 @@ The Korean Register also shows ZIM as manager of Antwerp and San Diego. Like EU 
 | Nestos, ex ZIM Yangtze (9954175) | Changed owner, manager and flag | ZIM or the new owner |
 | Jamaica ex ZIM Luanda (9403229), Panda 006 ex ZIM Alabama (9677026), Savannah (9250971), Shekou Star (9322322), Vancouver Star (9322334), Yokohama Star (9322346) | No longer ZIM names, and nothing shows a current charter | Probably returned to their owners |
 
-## Not covered
+## Closing the gap: target and plan
 
-ZIM reported about 112 container ships and 13 car carriers in its Q3 2026 results. Wikidata had 45, plus Four Star, which is listed in error; the second batch brought that to 55. The car carriers are not identified.
+**Target:** the ZIM 20-F for 2025 (filed 2026) reports **128 ships** at 31 December 2025, and still 128 at 1 March 2026: **115 container ships and 13 car carriers**. It owns 16 container ships and charters 112 (99 container, 13 car carriers).
 
-### Where to identify them
+**Gap:** we have **55** ZIM ships in the data file (Four Star excluded). That leaves **73 missing**: about 60 container ships and all 13 car carriers.
 
-| Ships | Where to look |
-|---|---|
-| Unidentified container ships | Fleet lists of Global Ship Lease, Danaos, MPC Container Ships, Euroseas and other tonnage providers (only Seaspan's, Costamare's and Navios's gave ZIM names so far); ZIM's charter releases |
-| Car carriers | ZIM's releases and 20-F; car-carrier owners' fleet lists; EU MRV to check names |
+The filing names almost no ships, so each group needs a source that does.
+
+| Group (20-F) | Count | Identified | Lead for the rest |
+|---|---|---|---|
+| Owned by ZIM | 16 container | None checked | Equasis or DNV owner field showing ZIM |
+| Seaspan LNG: 10 × 15,000 TEU and 15 × 8,000-class | 25 | 27 Seaspan-managed ships in our list | Check the two extra against the Seaspan fleet list |
+| Navios: 5 second-hand and 8 newbuilds (Feb 2022) | 13 | 8 newbuilds, plus ZIM Baltimore | Navios's list also shows Carmel I and Navios Bahamas, both 4,360 TEU. Unverified |
+| MPC and HJ Shipbuilding: 6 × 5,500 TEU wide-beam (Mar 2022) | 6 | Danube, Ganges | Four more HJ-built ships. Nestos (ex ZIM Yangtze, HJ yard no. SN00276) is a candidate |
+| Kenon affiliate: 3 × 8,000-class LNG (Jan 2022) | 3 | None | ZIM Aries, Gemini and Scorpio (2024 builds, IACS list). Unverified |
+| Non-affiliated: 4 × 8,000 TEU scrubber newbuilds (Nov 2024) | 4 | None | Due H2 2026 to H1 2027, so may have no IMO number yet |
+| TMS Group / Containers Ventures: 10 × 11,500 TEU LNG (Apr 2025) | 10 | None | Due 2027–28, not in service |
+| Short charters, Q4 2025: 20 at 3,000–5,000 TEU, 4 at 9,000 TEU | 24 | None | Not named in the filing |
+| Car carriers | 13 | None | Not named in the filing |
+
+**Next steps, in order:**
+1. Equasis: search by company "ZIM Integrated Shipping Services" to list every ship it manages. This covers the owned ships too, and needs a login, so please send screenshots.
+2. Seaspan, Navios and HJ-built ships: check the candidates above against their fleet lists and Equasis.
+3. Kenon-affiliated ships: check the three candidates in Equasis.
+4. Car carriers: search for ZIM charter announcements and car-carrier owners' fleet lists.
+5. Ships not yet delivered: add them only once they have an IMO number, a delivery record and a reference.
 
 Hapag-Lloyd's purchase of ZIM had not closed according to the latest report found (14 December 2026).
