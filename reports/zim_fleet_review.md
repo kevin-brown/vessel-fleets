@@ -494,6 +494,175 @@ These ships have only ZIM-only calls in every dump, and are not in the CSV. None
 - Lookups for the mixed ships above and the pure ZIM ships, one ship at a time.
 - Lookups for the ships named in the earlier sections, as before.
 
+## IACS class lookup for every ship in our list
+
+Source: the [IACS Vessels in Class](https://iacs.org.uk/membership/vessels-in-class) file dated 17 December 2026, 87,911 rows. Every ship with an IMO in our data was checked: the 56 rows in the CSV and the other IMOs in this report that pass the IMO check digit. Two of those IMOs are not ZIM ships, KAZIMAH III (9329693) and MINERAL ZIMBABWE (9882475), which the report already excludes; they are left out. That leaves 74 ships.
+
+The file gives class, ship name and survey dates. It does not give operator or owner, so it confirms the IMO, the name and the class, not who runs the ship.
+
+**Result:** 72 of 74 ships have a current class row. Four Star (9280835) is not in the file. Antwerp (9398448) has only a Korean Register row with status "Reassigned" and no reason, so its current society is unclear. By society: DNV 48, Lloyd's Register 11, ABS 5, ClassNK 3, Bureau Veritas 2, RINA 2, Korean Register 1.
+
+**Corrections to the class table above:**
+- Ningbo and Tianjin are ABS. Their Korean Register rows were withdrawn in February and March 2026 as transfers of class, so the earlier ABS statement is now confirmed by IACS.
+- ZIM Norfolk and ZIM Xiamen are RINA. Their DNV (NV) rows were withdrawn for overdue surveys in February and March 2026, so the "NV/RINA" entries should read RINA.
+- ZIM Aries, ZIM Gemini and ZIM Scorpio are Lloyd's Register, delivered, surveyed in 2024. The ABS "Not Classed" result still stands: ABS is not their class society.
+- ZIM Thailand (9936513) and ZIM Bangkok (9936525) are ClassNK. This confirms the IMOs; the report had Thailand's as unverified.
+- Nestos (9954175) is still Zim Yangtze in IACS. The IMO is confirmed, the new name is not.
+
+**Conflict to resolve:** IMO 9403229 is Jamaica (ZLD) in the schedules, but the IACS name is Zim Luanda (DNV, delivered). Check the name history before any batch uses this IMO.
+
+| Ship | IMO | IACS class | IACS name | Note |
+|---|---|---|---|---|
+| Antwerp | 9398448 | no current row |  | Only row is KR with status Reassigned, no reason given (latest 31 Mar 2020). Current society unclear |
+| Aquamarine | 9968097 | NV | Zim Aquamarine |  |
+| Carmel I | 9395927 | NV | CARMEL I | Confirms the IMO. Earlier IACS row named Bermuda |
+| Charleston | 9461506 | BV | CHARLESTON | Earlier IACS row named Mediterranean Bridge |
+| Condor | 9960552 | NV | Zim Condor |  |
+| Danube | 9954151 | NV | Zim Danube |  |
+| Four Star | 9280835 | not listed |  | Not in the IACS file |
+| Ganges | 9954163 | NV | Zim Ganges |  |
+| Hawk I | 9960564 | NV | Zim Hawk |  |
+| Jade I | 9968059 | NV | Zim Jade |  |
+| Jamaica (ZLD) | 9403229 | NV | Zim Luanda | CONFLICT: IACS name is Zim Luanda, schedules say JAMAICA (ZLD). Check the name history before any batch |
+| Jasper | 9968061 | NV | Zim Jasper |  |
+| Mississippi | 9954187 | NV | MISSISSIPPI |  |
+| Moonstone | 9968073 | NV | Zim Moonstone |  |
+| Nestos (ex ZIM Yangtze) | 9954175 | NV | Zim Yangtze | Confirms the IMO. IACS still uses the name Zim Yangtze |
+| Ningbo | 9398400 | ABS | Zim Ningbo | KR transfer of class to ABS: KR row withdrawn 19 Feb 2026 (transfer of class to another IACS member); ABS row current |
+| Pelican I | 9960526 | NV | Zim Pelican |  |
+| San Diego | 9398412 | KR | SAN DIEGO | Earlier IACS row named Zim San Diego |
+| Sapphire | 9968011 | NV | Zim Sapphire |  |
+| Seagull | 9960538 | NV | Zim Seagull |  |
+| Shenzhen | 9461491 | BV | SHENZHEN | Earlier IACS row named Gulf Bridge |
+| Tianjin | 9398462 | ABS | TIANJIN | KR transfer of class to ABS: both KR rows withdrawn 27 Mar 2026 (transfer of class to another IACS member); ABS row current |
+| Vela | 9406180 | NV | VELA |  |
+| Vulpecula | 9430789 | NV | VULPECULA | Earlier IACS row named VULPECULA; no conflict |
+| ZIM Alabama | 9677026 | ABS | Zim Alabama |  |
+| ZIM Albatross | 9960540 | NV | ZIM ALBATROSS |  |
+| ZIM Alexandrite | 9968085 | NV | ZIM ALEXANDRITE |  |
+| ZIM Amber | 9967952 | NV | ZIM AMBER |  |
+| ZIM America | 9244934 | NV | ZIM AMERICA | current row, status blank in file |
+| ZIM Aries | 9963217 | LRS | ZIM ARIES | Lloyd's Register, delivered; survey 24 Jan 2024. ABS shows Not Classed, which means ABS is not the class society |
+| ZIM Asia | 9464716 | LRS | ZIM ASIA | Earlier IACS row named Als Ceres |
+| ZIM Atlantic | 9440801 | NV | ZIM ATLANTIC |  |
+| ZIM Australia | 9366445 | LRS | ZIM AUSTRALIA |  |
+| ZIM Baltimore | 9395953 | NV | ZIM BALTIMORE | Earlier IACS row named Navios Felicitas |
+| ZIM Bangkok | 9936525 | NKK | ZIM BANGKOK | Confirms the IMO for ZIM Bangkok; first class record for this ship |
+| ZIM Canada | 9945485 | LRS | ZIM CANADA |  |
+| ZIM China | 9389382 | NV | ZIM CHINA |  |
+| ZIM Coral | 9967964 | NV | ZIM CORAL |  |
+| ZIM Diamond | 9968047 | NV | ZIM DIAMOND |  |
+| ZIM Eagle | 9960502 | NV | ZIM EAGLE |  |
+| ZIM Emerald | 9967976 | NV | ZIM EMERALD |  |
+| ZIM Falcon | 9960514 | NV | ZIM FALCON |  |
+| ZIM Gemini | 9963229 | LRS | ZIM GEMINI | Lloyd's Register, delivered; survey 21 Mar 2024. ABS shows Not Classed |
+| ZIM Iberia | 9431719 | NV | ZIM IBERIA | current row, status blank in file |
+| ZIM Mount Blanc | 9931111 | NV | ZIM MOUNT BLANC |  |
+| ZIM Mount Denali | 9931123 | NV | ZIM MOUNT DENALI |  |
+| ZIM Mount Elbrus | 9932529 | NV | ZIM MOUNT ELBRUS |  |
+| ZIM Mount Everest | 9931109 | NV | ZIM MOUNT EVEREST |  |
+| ZIM Mount Fuji | 9932517 | NV | ZIM MOUNT FUJI |  |
+| ZIM Mount Kilimanjaro | 9932490 | NV | ZIM MOUNT KILIMANJARO |  |
+| ZIM Mount Olympus | 9932505 | NV | ZIM MOUNT OLYMPUS |  |
+| ZIM Mount Rainier | 9931135 | NV | ZIM MOUNT RAINIER |  |
+| ZIM Mount Vinson | 9932531 | NV | ZIM MOUNT VINSON |  |
+| ZIM New Zealand | 9366471 | LRS | ZIM NEW ZEALAND |  |
+| ZIM Norfolk | 9710220 | RINA | ZIM NORFOLK | RINA is the current row. NV rows withdrawn 5 Mar 2026 (survey overdue); earlier name Uasc Al Khor |
+| ZIM Opal | 9967988 | NV | ZIM OPAL |  |
+| ZIM Pacific | 9440837 | NV | ZIM PACIFIC | Class reinstated 24 Sep 2014 (status Reinstated) |
+| ZIM Pearl | 9967990 | NV | ZIM PEARL |  |
+| ZIM Ruby | 9968009 | NV | ZIM RUBY |  |
+| ZIM Sammy Ofer | 9931094 | NV | ZIM SAMMY OFER |  |
+| ZIM Savannah | 9250971 | NKK | Zim Savannah |  |
+| ZIM Scorpio | 9963231 | LRS | ZIM SCORPIO | Lloyd's Register, delivered; survey 2 May 2024. ABS shows Not Classed |
+| ZIM Shekou | 9322322 | LRS | Zim Shekou |  |
+| ZIM Sparrow | 9960497 | NV | Zim Sparrow |  |
+| ZIM Spinel | 9968035 | NV | ZIM SPINEL |  |
+| ZIM Thailand | 9936513 | NKK | ZIM THAILAND | Confirms the IMO for ZIM Thailand, which was unverified |
+| ZIM Topaz | 9968023 | NV | ZIM TOPAZ |  |
+| ZIM USA | 9945473 | LRS | ZIM USA |  |
+| ZIM Vancouver | 9322334 | LRS | Zim Vancouver |  |
+| ZIM Vietnam | 9244922 | NV | ZIM VIETNAM | current row, status blank in file |
+| ZIM Virginia | 9231808 | ABS | ZIM VIRGINIA |  |
+| ZIM Wilmington | 9699115 | ABS | ZIM WILMINGTON | ABS, delivered; agrees with the ABS record |
+| ZIM Xiamen | 9710232 | RINA | ZIM XIAMEN | RINA is the current row. NV row withdrawn 24 Feb 2026 (survey overdue); earlier name Maira XL |
+| ZIM Yokohama | 9322346 | LRS | Zim Yokohama |  |
+
+## IACS names for the lookup queue
+
+These 66 ships have no IMO yet. The IACS file lists ships by name, so each queue name was searched there. **A name match is a candidate, not an identification.** Common names collide, and several names match more than one ship. Each candidate needs an owner or operator check before anything is written.
+
+| Ship | IACS candidates (IMO, class, IACS name) |
+|---|---|
+| ATLANTIC SOUTH | 9414137 (NV, ATLANTIC SOUTH) |
+| CONTI CONQUEST | 9293818 (NV, CONTI CONQUEST) |
+| DONGJIN VENUS | 9615339 (KR, DONGJIN VENUS) |
+| EA BARU | 9295517 (NV, EA BARU) |
+| ECO BORA | 1020629 (ABS, ECO BORA) |
+| ECO PONENTE | 9985966 (NV, ECO PONENTE) |
+| ECO UMANDE | 9959541 (NV, ECO UMANDE) |
+| ECO ZEPHYR | 9985978 (NV, ECO ZEPHYR) |
+| EGY FUTURE | 9127538 (NV, EGY FUTURE) |
+| ELBTOWER | 9968918 (ABS, ELBTOWER) |
+| EVER PRIDE | 9249233 (NKK, EVER PRIDE) |
+| GREEN VIEW | none found under this name |
+| GSL EFFIE | 9260433 (RINA, GSL EFFIE) |
+| HANSUNG WEIHAI | 1056020 (KR, HANSUNG WEIHAI) |
+| HEUNG-A AKITA | 9693953 (KR, HEUNG-A AKITA) |
+| HONOR GLORY | none found under this name |
+| HONOR OCEAN | 9158745 (NKK, HONOR OCEAN) |
+| ITX EHIME | 9629407 (NKK, ITX EHIME) |
+| ITX HIGO | 9669639 (NKK, ITX HIGO) |
+| JIA DE | none found under this name |
+| JONA SOPHIE | 9144718 (NV, JONA SOPHIE) |
+| MAERSK NARVIK | 9894648 (NKK, MAERSK NARVIK) |
+| MAERSK NORESUND | 9894686 (NKK, MAERSK NORESUND) |
+| MAERSK SONGKHLA | 9840726 (NKK, MAERSK SONGKHLA) |
+| MAGELLAN STAR | none found under this name |
+| MEDKON PERLA | 9366457 (BV, MEDKON PERLA) |
+| MSC ALBANY | 9619438 (RINA, MSC ALBANY) |
+| MSC AMALFI | 9605279 (NV, MSC AMALFI) |
+| MSC LICIA X | 1031226 (LRS, MSC LICIA X) |
+| MSC TORONTO VIII | 9299525 (NV, MSC TORONTO VIII) |
+| NEW CAMELLIA | none found under this name |
+| NEWPORT CYPRESS 02 | none found under this name |
+| OSAKA VOYAGER | 9329576 (KR, OSAKA VOYAGER) |
+| PEGASUS GLORY | 9980708 (KR, PEGASUS GLORY) |
+| PEGASUS PETA | 9707522 (KR, PEGASUS PETA) |
+| POS SHANGHAI | 9415985 (KR, POS SHANGHAI) |
+| POS YOKOHAMA | 9164603 (KR, POS YOKOHAMA) |
+| ROTTERDAM TRADER | 9255751 (PRS, ROTTERDAM TRADER) |
+| SEABOARD SUN | 9014030 (RINA, SEABOARD SUN) |
+| SINOKOR NIIGATA | 9209908 (KR, SINOKOR NIIGATA) |
+| STAR VOYAGER | 9754795 (KR, STAR VOYAGER); 9968334 (NKK, STAR VOYAGER) |
+| TOYAMA TRADER | 9968114 (KR, TOYAMA TRADER) |
+| VALOR | 9258179 (NV, VALOR); 9628154 (NV, VALOR); 9993717 (BV, VALOR) |
+| VOSTOCHNY VOYAGER | 9329590 (KR, VOSTOCHNY VOYAGER) |
+| X-PRESS MOY | 9629419 (NV, X-PRESS MOY) |
+| BEIJIAO HONGKONG BARGE | none found under this name |
+| CONTSHIP ART | 9664275 (RINA, CONTSHIP ART) |
+| CONTSHIP ERA | 9507702 (RINA, CONTSHIP ERA) |
+| DP WORLD ROTTERDAM | 1037218 (ABS, DP WORLD ROTTERDAM) |
+| EA GATUN | 9395109 (ABS, EA GATUN) |
+| GLORY GUANDONG | 9742039 (NKK, GLORY GUANDONG) |
+| GSL AFRICA | none found under this name |
+| HELGOLAND TRADER | none found under this name |
+| HONG KONG NANSHA BARGE | none found under this name |
+| HONG KONG YANTIAN BARGE | none found under this name |
+| JI YONG | 9117820 (KR, JI YONG) |
+| MACKENZIE | 9703588 (BV, MACKENZIE); 9973688 (NV, MACKENZIE) |
+| MARTI CARIBS | 9675834 (LRS, MARTI CARIBS) |
+| NAVIOS SUMMER | 9308003 (NV, NAVIOS SUMMER) |
+| SHUN TAI 18 | none found under this name |
+| STAR COMET | 9242596 (RINA, STAR COMET) |
+| SUNNY PHOENIX | 9227027 (NV, SUNNY PHOENIX) |
+| TAVRIYA 5 | none found under this name |
+| TROUPER | 9326952 (NV, TROUPER) |
+| VISITOR | 9297606 (NV, VISITOR) |
+| YONG SHUN | 9528419 (BV, Yong Shun) |
+
+Next: confirm the candidates with an owner or operator source, then look up the rest by name.
+
 ## Closing the gap: target and plan
 
 **Target:** the ZIM 20-F for 2025 (filed 2026) reports **128 ships** at 31 December 2025, and still 128 at 1 March 2026: **115 container ships and 13 car carriers**. It owns 16 container ships and charters 112 (99 container, 13 car carriers).
