@@ -96,9 +96,9 @@ GSL Valerie (IMO 9315874) is a ZIM charter from the Global Ship Lease page. Its 
 
 EconDB lists 140 ships as operated by ZIM. 64 of them, with IMOs, are not on our 74-ship list or the tracker list. The EconDB operator field is a tag, so each ship needs a check that ZIM actually operates it.
 
-Registers run for these ships: IACS, EU MRV, US Coast Guard PSIX, DNV, Lloyd's Register and VesselFinder (lead only). Register results that filled a field are removed from the "Still missing" column. Every ship still needs an operator check, because the EconDB operator field is only a tag. ITU MARS was not run.
+Registers run for these ships: IACS, EU MRV, US Coast Guard PSIX, DNV, Lloyd's Register, Bureau Veritas (seven ships) and VesselFinder (lead only). Register results that filled a field are removed from the "Still missing" column. Every ship still needs an operator check, because the EconDB operator field is only a tag. ITU MARS was not run.
 
-| Ship | IMO | Still missing (no reference yet) | VesselFinder lead (not a reference) | Verdict |
+| Ship | IMO | Still missing (no reference yet) | VesselFinder lead (not a reference), or value from a BV page | Verdict |
 |---|---|---|---|---|
 | Pusan C | 9307229 | builder / yard |  | no ZIM link in these registers |
 | C Hamburg | 9450375 | none (operator check still open) |  | no ZIM link in these registers |
@@ -128,11 +128,11 @@ Registers run for these ships: IACS, EU MRV, US Coast Guard PSIX, DNV, Lloyd's R
 | Haian Alfa | 9967043 | manager (register) |  | no ZIM link in these registers |
 | Xin An | 9941104 | builder / yard, deadweight, manager (register), owner | deadweight 24491 | no ZIM link in these registers |
 | Seamaster | 9783655 | builder / yard, deadweight | deadweight 36962 | no ZIM link in these registers |
-| Seamaster | 9625920 | builder / yard, deadweight, owner | deadweight 24129 | no ZIM link in these registers |
-| Tzini | 9625906 | builder / yard, deadweight, owner | deadweight 24157 | no ZIM link in these registers |
+| Seamaster | 9625920 | builder, owner | deadweight 24129, yard 4078 from BV page (builder not shown); BV owner PANSY SHIPPING LTD (single-ship check needed) | no ZIM link in these registers |
+| Tzini | 9625906 | builder, owner | deadweight 24157, yard H4076 from BV page (builder not shown); BV owner SEASHELL SHIPPING LTD. (single-ship check needed) | no ZIM link in these registers |
 | Oceana | 9634684 | owner |  | no ZIM link in these registers |
 | Box Endurance | 9733820 | builder / yard, deadweight, manager (register) | deadweight 21667 | no ZIM link in these registers |
-| ST. John | 9634646 | builder / yard, deadweight, owner | deadweight 21508 | no ZIM link in these registers |
+| ST. John | 9634646 | owner | deadweight 21508, builder GUANGZHOU WENCHONG SHIPYARD CO., LTD., yard GWS-418 from BV page; BV owner MARINE VENTURES SHIPPING LTD (single-ship check needed) | no ZIM link in these registers |
 | Marla Tiger | 9932933 | none (operator check still open) |  | no ZIM link in these registers |
 | Tiger Plata | 9744685 | none (operator check still open) |  | no ZIM link in these registers |
 | Xian Feng Ju He | 1132290 | builder / yard, class society, class status, deadweight, manager (register), owner | deadweight 29500 | no ZIM link in these registers |
@@ -143,7 +143,7 @@ Registers run for these ships: IACS, EU MRV, US Coast Guard PSIX, DNV, Lloyd's R
 | SL Falcon | 9395020 | manager (register), owner |  | no ZIM link in these registers |
 | Jin Xiu He | 9177624 | builder / yard, class society, class status, deadweight, manager (register), owner | deadweight 29500 | no ZIM link in these registers |
 | EA Breeze | 9366512 | deadweight | deadweight 12485 | no ZIM link in these registers |
-| Medkon Perla | 9366457 | builder / yard, deadweight, owner | deadweight 12560 | no ZIM link in these registers |
+| Medkon Perla | 9366457 | owner | deadweight 12560, builder Sedef Shipyard, yard 142 from BV page; BV owner WAVE SHIPPING AND TRADE LTD. (single-ship check needed) | no ZIM link in these registers |
 | Contship Era | 9507702 | builder / yard, deadweight, owner | deadweight 13874 | no ZIM link in these registers |
 | Tiger Gaucho | 9405100 | none (operator check still open) |  | no ZIM link in these registers |
 | Contship Art | 9664275 | builder / yard, deadweight, manager (register), owner | deadweight 13063 | no ZIM link in these registers |
@@ -155,15 +155,15 @@ Registers run for these ships: IACS, EU MRV, US Coast Guard PSIX, DNV, Lloyd's R
 | New Mingzhou 68 | 9751755 | builder / yard, deadweight, manager (register), owner | deadweight 13266 | no ZIM link in these registers |
 | Jona Sophie | 9144718 | none (operator check still open) |  | no ZIM link in these registers |
 | Pacific Grace | 9154828 | none (operator check still open) |  | no ZIM link in these registers |
-| Admiral Mars | 9360984 | builder / yard, deadweight, owner | deadweight 8820 | no ZIM link in these registers |
+| Admiral Mars | 9360984 | owner | deadweight 8820, builder PETERS SCHIFFBAU GmbH, yard 684 from BV page; BV owner ADMIRAL MARS (LIBERIA) SHIPPING COMPANY LIMITED (single-ship check needed) | no ZIM link in these registers |
 | Vinafco 26 | 9138367 | builder / yard, class society, class status, deadweight, manager (register), owner | deadweight 7200 | no ZIM link in these registers |
 | Oleander | 9827334 | none (operator check still open) |  | no ZIM link in these registers |
 | Phuc Hung | 9122332 | builder / yard, class society, class status, deadweight, manager (register), owner | deadweight 7040 | no ZIM link in these registers |
 | Tropic Tide | 9039028 | builder / yard, class society, class status, deadweight, manager (register), owner | deadweight 7430 | no ZIM link in these registers |
 | Madeleine I | 7801855 | builder / yard, class society, class status, deadweight, manager (register), owner | deadweight 3484 | no ZIM link in these registers |
 | Shinseto | 9673185 | builder / yard, class society, class status, deadweight, manager (register), owner | deadweight 1800 | no ZIM link in these registers |
-| OCEANA | 9667095 | builder / yard, deadweight, manager (register), owner | deadweight 81594 | no ZIM link in these registers |
-| PACIFIC TRADER | 9403839 | builder / yard, deadweight, manager (register), owner | deadweight 16934 | no ZIM link in these registers |
+| OCEANA | 9667095 | manager (register), owner | deadweight 81594, builder Shanghai Jiangnan Changxing, yard H1294 from BV page; BV owner HELMSMAN NAVIGATION CO.LTD. (single-ship check needed) | no ZIM link in these registers |
+| PACIFIC TRADER | 9403839 | manager (register), owner | deadweight 16934, builder TUZLA GEMI ENDUSTRISI A.S., yard 38 from BV page; BV owner SOPRAVVENTO SHIPPING S.A. (single-ship check needed) | no ZIM link in these registers |
 
 ### EconDB ships without an IMO
 
@@ -322,7 +322,7 @@ Equasis was not searched, and EconDB pages were not requested in this session. A
 
 ## 6. Register lookups
 
-Each register below has been run for the ships it covers, except Bureau Veritas. Results that filled a missing field are in the tables in sections 1 to 3. The fields each register filled, and its limits, are summarised here.
+Each register below has been run for the ships it covers. Bureau Veritas has been run for seven ships and not yet for two. Results that filled a missing field are in the tables in sections 1 to 3. The fields each register filled, and its limits, are summarised here.
 
 | Register | Ships looked up | Missing fields filled | What it returns, and limits |
 |---|---|---|---|
@@ -340,20 +340,13 @@ Counts are for fields that were missing before the lookup. A register's owner is
 
 Section 4a found 14 DNV records, one Lloyd's record, 20 PSIX records and 15 EU MRV records for ships that were not in sections 1 to 3. They fill no missing field there, so the counts above are unchanged. VesselFinder ran on all 45 as leads only.
 
-Bureau Veritas has not been run for these fields. The BV fleet search gives only a BV code, status and type. The nine BV-classed ships below need BV ship pages for builder and deadweight.
+Bureau Veritas ship pages were checked for seven ships; their values are in section 3. The BV fleet search gives only a BV code, status and type. The two BV-classed ships below still need BV ship pages for builder and deadweight.
 
 ### Bureau Veritas (BV-classed ships)
 
-9 ships, 18 fields. Fields: builder / yard, deadweight.
+2 ships, 4 fields. Fields: builder / yard, deadweight. The seven ships checked on BV pages are in section 3.
 
 | Ship | IMO | Group | Fields it could fill | Count |
 |---|---|---|---|---|
-| Admiral Mars | 9360984 | EconDB | builder / yard, deadweight | 2 |
 | Contship Era | 9507702 | EconDB | builder / yard, deadweight | 2 |
-| Medkon Perla | 9366457 | EconDB | builder / yard, deadweight | 2 |
 | MTT Bangkok | 9974230 | EconDB | builder / yard, deadweight | 2 |
-| OCEANA | 9667095 | EconDB | builder / yard, deadweight | 2 |
-| PACIFIC TRADER | 9403839 | EconDB | builder / yard, deadweight | 2 |
-| Seamaster | 9625920 | EconDB | builder / yard, deadweight | 2 |
-| ST. John | 9634646 | EconDB | builder / yard, deadweight | 2 |
-| Tzini | 9625906 | EconDB | builder / yard, deadweight | 2 |
