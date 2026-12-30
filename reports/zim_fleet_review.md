@@ -575,11 +575,16 @@ Where GISIS has a flag history for a ship, GISIS decides the flag, and ship-db a
 - **Shenzhen periods fixed:** Marshall Islands 2017-06 to 2021-06 and Hong Kong 2021-06 to 2025-02, replacing undated statements. Liberia from 2025-02 was already in place.
 - **Yokohama Star:** the undated Israel statement has no reference, so the batch removes it. The dated Israel period 2019-04 to 2023-09 stays, and Israel (Q801) is still unverified.
 
+Removed, as the end date for these periods is unknown (somevalue on Wikidata) and GISIS shows no such period:
+
+- **ZIM Australia (Q83637752):** Singapore flag with no start date and an unknown end. Its only reference is the 2025 EU MRV report, which the removal also drops.
+- **ZIM New Zealand (Q105766101):** Singapore flag with no start date and an unknown end. The dated Singapore period 2016-02 to 2022-01 stays. Its only reference is the 2025 EU MRV report, which the removal also drops.
+- **ZIM Ruby (Q143002984):** Hong Kong flag with no start date and an unknown end. The dated Hong Kong period 2024-04 to 2025-09 stays. Its only reference is the 2024 EU MRV report, which the removal also drops.
+
+ZIM Spinel has no such statement. Its Hong Kong period is dated, so no removal is needed.
+
 Not settled by GISIS, so no lines yet:
 
-- **ZIM Australia (Q83637752):** an undated Singapore flag with one reference. GISIS shows no Singapore period. Remove it, or end it with a date you confirm?
-- **ZIM New Zealand (Q105766101):** an undated Singapore flag, which conflicts with GISIS's Liberia from 2022-01 and its dated Singapore period 2016-02 to 2022-01. Same question.
-- **ZIM Ruby (Q143002984) and ZIM Spinel (Q143002987):** an undated Hong Kong flag duplicates the dated Hong Kong period. Same question.
 - **ZIM Qingdao Star (Q105764351):** the item is still to be confirmed, so no lines.
 - **ZIM Rotterdam, ZIM Torrance / Haifa:** items are still to be confirmed, so no lines.
 - **ZIM Monaco, ZIM Vancouver:** no Wikidata item, so no lines.
