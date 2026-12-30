@@ -148,3 +148,4 @@ Q5631224|P793|Q596643|S854|"https://www.navsource.net/archives/06/071.htm"|S813|
 Q5631224|P793|Q14475832|S854|"https://www.navsource.net/archives/06/071.htm"|S813|+2026-12-30T00:00:00Z/11
 Q5631224|P2561|mul:"USS Oswald"|S854|"https://www.navsource.net/archives/06/071.htm"|S813|+2026-12-30T00:00:00Z/11
 Q5631224|P2561|mul:"HMS Affleck"|S854|"https://www.navsource.net/archives/06/071.htm"|S813|+2026-12-30T00:00:00Z/11
+Q5631224|P31|Q161705|S854|"https://uboat.net/allies/warships/ship/5885.html"|S813|+2026-12-30T00:00:00Z/11
