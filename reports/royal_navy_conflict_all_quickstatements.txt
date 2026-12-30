@@ -343,3 +343,4 @@ Q5634356|P793|Q7497952|S854|"https://www.naval-history.net/xGM-Chrono-10DD-75Bat
 Q5634356|P137|Q172771|P582|+1966-00-00T00:00:00Z/9|S854|"https://www.naval-history.net/xGM-Chrono-10DD-75Battle-HMS_Sluys.htm"|S813|+2026-12-30T00:00:00Z/11
 Q5634356|P879|"D 60"|P580|+1948-00-00T00:00:00Z/9|P582|+1966-00-00T00:00:00Z/9|S854|"https://www.naval-history.net/xGM-Chrono-10DD-75Battle-HMS_Sluys.htm"|S813|+2026-12-30T00:00:00Z/11
 Q5634356|P879|"R 60"|P582|+1948-00-00T00:00:00Z/9|S854|"https://www.naval-history.net/xGM-Chrono-10DD-75Battle-HMS_Sluys.htm"|S813|+2026-12-30T00:00:00Z/11
+Q5634356|P137|Q2408298|P580|+1966-00-00T00:00:00Z/9|S854|"https://www.naval-history.net/xGM-Chrono-10DD-75Battle-HMS_Sluys.htm"|S813|+2026-12-30T00:00:00Z/11
