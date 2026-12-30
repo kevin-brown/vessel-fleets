@@ -33,3 +33,59 @@ LAST|Len|"Colorado"
 LAST|P31|Q11446|S854|"https://vesselregister.dnv.com/vesselregister/details/44820"|S1476|en:"DNV vessel register: COLORADO (IMO 9973690)"|S813|+2026-12-30T00:00:00Z/11
 LAST|P458|"9973690"|S854|"https://vesselregister.dnv.com/vesselregister/details/44820"|S1476|en:"DNV vessel register: COLORADO (IMO 9973690)"|S813|+2026-12-30T00:00:00Z/11
 LAST|P4519|65924U191118|S854|"https://vesselregister.dnv.com/vesselregister/details/44820"|S1476|en:"DNV vessel register: COLORADO (IMO 9973690)"|S813|+2026-12-30T00:00:00Z/11
+CREATE
+LAST|Len|"ZIM Aries"
+LAST|P31|Q11446|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM ARIES (IMO 9963217)"|S813|+2026-12-30T00:00:00Z/11
+LAST|P458|"9963217"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM ARIES (IMO 9963217)"|S813|+2026-12-30T00:00:00Z/11
+LAST|P1448|en:"ZIM ARIES"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM ARIES (IMO 9963217)"|S813|+2026-12-30T00:00:00Z/11
+LAST|P8047|Q1014|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM ARIES (IMO 9963217)"|S813|+2026-12-30T00:00:00Z/11
+CREATE
+LAST|Len|"ZIM Gemini"
+LAST|P31|Q11446|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM GEMINI (IMO 9963229)"|S813|+2026-12-30T00:00:00Z/11
+LAST|P458|"9963229"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM GEMINI (IMO 9963229)"|S813|+2026-12-30T00:00:00Z/11
+LAST|P1448|en:"ZIM GEMINI"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM GEMINI (IMO 9963229)"|S813|+2026-12-30T00:00:00Z/11
+LAST|P8047|Q1014|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM GEMINI (IMO 9963229)"|S813|+2026-12-30T00:00:00Z/11
+CREATE
+LAST|Len|"ZIM Scorpio"
+LAST|P31|Q11446|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM SCORPIO (IMO 9963231)"|S813|+2026-12-30T00:00:00Z/11
+LAST|P458|"9963231"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM SCORPIO (IMO 9963231)"|S813|+2026-12-30T00:00:00Z/11
+LAST|P1448|en:"ZIM SCORPIO"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM SCORPIO (IMO 9963231)"|S813|+2026-12-30T00:00:00Z/11
+LAST|P8047|Q1014|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM SCORPIO (IMO 9963231)"|S813|+2026-12-30T00:00:00Z/11
+CREATE
+LAST|Len|"ZIM Bangkok"
+LAST|P31|Q11446|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM BANGKOK (IMO 9936525)"|S813|+2026-12-30T00:00:00Z/11
+LAST|P458|"9936525"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM BANGKOK (IMO 9936525)"|S813|+2026-12-30T00:00:00Z/11
+LAST|P1448|en:"ZIM BANGKOK"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM BANGKOK (IMO 9936525)"|S813|+2026-12-30T00:00:00Z/11
+LAST|P8047|Q869|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM BANGKOK (IMO 9936525)"|S813|+2026-12-30T00:00:00Z/11
+LAST|P4519|137022U191118|S854|"https://www.classnk.or.jp/register/regships/one_dsp.aspx?imo=9936525"|S1476|en:"ClassNK register: ZIM BANGKOK (IMO 9936525)"|S813|+2026-12-30T00:00:00Z/11
+CREATE
+LAST|Len|"ZIM Wilmington"
+LAST|P31|Q11446|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM WILMINGTON (IMO 9699115)"|S813|+2026-12-30T00:00:00Z/11
+LAST|P458|"9699115"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM WILMINGTON (IMO 9699115)"|S813|+2026-12-30T00:00:00Z/11
+LAST|P1448|en:"ZIM WILMINGTON"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM WILMINGTON (IMO 9699115)"|S813|+2026-12-30T00:00:00Z/11
+LAST|P8047|Q334|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM WILMINGTON (IMO 9699115)"|S813|+2026-12-30T00:00:00Z/11
+CREATE
+LAST|Len|"Marla Tiger"
+LAST|P31|Q11446|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MARLA TIGER (IMO 9932933)"|S813|+2026-12-30T00:00:00Z/11
+LAST|P458|"9932933"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MARLA TIGER (IMO 9932933)"|S813|+2026-12-30T00:00:00Z/11
+LAST|P1448|en:"MARLA TIGER"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MARLA TIGER (IMO 9932933)"|S813|+2026-12-30T00:00:00Z/11
+LAST|P8047|Q709|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MARLA TIGER (IMO 9932933)"|S813|+2026-12-30T00:00:00Z/11
+CREATE
+LAST|Len|"Mississippi"
+LAST|P31|Q11446|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MISSISSIPPI (IMO 9954187)"|S813|+2026-12-30T00:00:00Z/11
+LAST|P458|"9954187"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MISSISSIPPI (IMO 9954187)"|S813|+2026-12-30T00:00:00Z/11
+LAST|P1448|en:"MISSISSIPPI"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MISSISSIPPI (IMO 9954187)"|S813|+2026-12-30T00:00:00Z/11
+LAST|P8047|Q45|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: MISSISSIPPI (IMO 9954187)"|S813|+2026-12-30T00:00:00Z/11
+CREATE
+LAST|Len|"Elbtower"
+LAST|P31|Q11446|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ELBTOWER (IMO 9968918)"|S813|+2026-12-30T00:00:00Z/11
+LAST|P458|"9968918"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ELBTOWER (IMO 9968918)"|S813|+2026-12-30T00:00:00Z/11
+LAST|P1448|en:"ELBTOWER"|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ELBTOWER (IMO 9968918)"|S813|+2026-12-30T00:00:00Z/11
+LAST|P8047|Q45|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ELBTOWER (IMO 9968918)"|S813|+2026-12-30T00:00:00Z/11
+CREATE
+LAST|Len|"Kanway Fortune"
+LAST|P31|Q11446|S854|"https://www.classnk.or.jp/register/regships/one_dsp.aspx?imo=9923968"|S1476|en:"ClassNK register: KANWAY FORTUNE (IMO 9923968)"|S813|+2026-12-30T00:00:00Z/11
+LAST|P458|"9923968"|S854|"https://www.classnk.or.jp/register/regships/one_dsp.aspx?imo=9923968"|S1476|en:"ClassNK register: KANWAY FORTUNE (IMO 9923968)"|S813|+2026-12-30T00:00:00Z/11
+LAST|P1448|en:"KANWAY FORTUNE"|S854|"https://www.classnk.or.jp/register/regships/one_dsp.aspx?imo=9923968"|S1476|en:"ClassNK register: KANWAY FORTUNE (IMO 9923968)"|S813|+2026-12-30T00:00:00Z/11
+LAST|P8047|Q8646|S854|"https://www.classnk.or.jp/register/regships/one_dsp.aspx?imo=9923968"|S1476|en:"ClassNK register: KANWAY FORTUNE (IMO 9923968)"|S813|+2026-12-30T00:00:00Z/11
+LAST|P4519|24713U191118|S854|"https://www.classnk.or.jp/register/regships/one_dsp.aspx?imo=9923968"|S1476|en:"ClassNK register: KANWAY FORTUNE (IMO 9923968)"|S813|+2026-12-30T00:00:00Z/11
