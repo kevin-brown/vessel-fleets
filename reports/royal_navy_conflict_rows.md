@@ -117,7 +117,6 @@ Checked against the upload snapshot and, for Cadiz and Venetia, the Wikidata ite
 | Q5634896 Wakeful | P137 Royal Navy end 10 Jun 1971 | Unsourced | uboat.net 4526 says scrapped at Inverkeithing in July 1971, with no end-of-service date. Decision needed |
 | Q5634896 Wakeful | P31 frigate (Q161705) | Unsourced | uboat.net 4526 gives Destroyer; the frigate type fits only after the 1952 to 1953 reconstruction. Decision needed |
 | Q5634896 Wakeful | P289 Q262287 (existing class) | Unsourced | Wikipedia import only; check the label before sourcing to uboat.net class W |
-
 | Q5634896 Wakeful | P729 1943 | Replaced | 17 Feb 1944 (uboat.net 4526) in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5630545 Queenborough | P879 D19 (no space) | Replaced | Decision in row 28: D 19 replaces D19. Removal of the unsourced D19 and a sourced D 19 line (naval-history.net, pennant changed to D 19 in January 1945) are in `royal_navy_conflict_all_quickstatements.txt`. This row previously said kept; the decision text says replace. Confirm |
 | Q5630545 Queenborough | P289 Type 15 frigate (Q3486743) | Sourced, new statement | naval-history.net: converted to a Type 15 anti-submarine frigate in 1953 and recommissioned Dec 1954 in the RAN; the line is added without a start date in `royal_navy_conflict_all_quickstatements.txt`. The item has no Type 15 statement yet |
