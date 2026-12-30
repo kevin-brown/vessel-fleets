@@ -183,6 +183,12 @@ Checked against the upload snapshot and, for Cadiz and Venetia, the Wikidata ite
 | Q2627556 Mauritius | P793 completion 14 Dec 1940 (naval-history.net) | Resolved | User decided to use uboat.net for this conflict. uboat.net 4028 gives commissioning 1 Jan 1941, already in the QS file. No completion line is added |
 | Q2608867 Nigeria | P289 Crown Colony-class light cruiser (Q1141749) | Unsourced | uboat.net 4029 supports it; candidate in `royal_navy_conflict_all_quickstatements.txt` |
 | Q2608867 Nigeria | P729 23 Sep 1940 | Unsourced | Matches uboat.net 4029; candidate in `royal_navy_conflict_all_quickstatements.txt` |
+| Q2608867 Nigeria | P137 Royal Navy end 29 Aug 1957 | Sourced | uboat.net 4029: sold to the Indian Navy on 29 Aug 1957 and renamed Mysore. Reference-only line on the existing end in `royal_navy_conflict_all_quickstatements.txt` |
+| Q2608867 Nigeria | P793 keel laying 8 Feb 1938, launch 18 Jul 1939, commissioning 23 Sep 1940 | Sourced | uboat.net 4029 gives these dates, which match the item. Reference-only lines in `royal_navy_conflict_all_quickstatements.txt` |
+| Q2608867 Nigeria | P793 decommissioning 20 Aug 1985 | Sourced, decision | uboat.net 4029 gives decommissioning by the Indian Navy on 20 Aug 1985, which matches the item. Decision needed on whether an Indian Navy event belongs on a Royal Navy item |
+| Q2608867 Nigeria | P2561 HMS Nigeria, P31 light cruiser (Q778129), P495 United Kingdom (Q145) | Sourced | uboat.net 4029 (Light cruiser, Newcastle-on-Tyne, U.K., HMS Nigeria (60)). Reference-only lines in `royal_navy_conflict_all_quickstatements.txt` |
+| Q2608867 Nigeria | P176 builder (Q763052), P1071 location (Q7962191), P1366 (Q5969576) | Labels to check | uboat.net 4029 gives Vickers Armstrong (Newcastle-on-Tyne) and Parsons. The labels and P1366 property are not confirmed yet |
+| Q2608867 Nigeria | P607 World War II (Q362) | Unsourced | uboat.net 4029 does not state the conflict directly. Decision needed, as for Mauritius |
 | Q1748965 Upholder | P289 U-class submarine (Q2663305) | Unsourced | uboat.net 3535 supports it; candidate in `royal_navy_conflict_all_quickstatements.txt` |
 | Q19840197 Oberon | P289 Odin-class submarine (Q531597) | Unsourced | uboat.net 3391 (class O) supports it; candidate in `royal_navy_conflict_all_quickstatements.txt` |
 | Q19840197 Oberon | P729 and P730 (none) | Missing dates | Written: 24 Aug 1927 and 5 Jul 1944 (uboat.net 3391) in `royal_navy_conflict_all_quickstatements.txt` |
