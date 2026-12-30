@@ -408,7 +408,7 @@ Updated 30 December 2026. This list covers only what is still open after the bat
 | 9401075 | Melina | Deadweight: Wikidata 16,536.4 vs RINA 50,716 | RINA or a second register |
 | 9395020 | As Felicia | Deadweight: Wikidata 18,291.35 vs ABS 18,993. Flag: Liberia from 2026-05-27 per ABS, to check | ABS record, Equasis when available |
 | 9395111 | As Fiorella | Deadweight: Wikidata 18,270.45 vs ABS 18,973 | ABS record |
-| 9398450 | ZIM Rotterdam | Current name, flag, MMSI and former names from GISIS. Wikidata item Q83592471 to confirm | GISIS (screenshot received for name and flag; not yet written) |
+| 9398450 | ZIM Rotterdam | Current name, flag, MMSI and former names from GISIS. Wikidata item Q83592471 (confirmed by IMO) | GISIS (screenshot received for name and flag; not yet written) |
 | 9318163 | ZIM Qingdao | Current name, flags and former names from GISIS. Wikidata item Q105764351 to confirm | GISIS (screenshot received; not yet written) |
 | 9218650 | ZIM Haifa / Torrance | Current name, flags and former names from GISIS. Wikidata item Q83489284 to confirm | GISIS (screenshot received; not yet written) |
 | 9154828 | Pacific Grace | Former names BRIGHT SILVER and NANTAI DRAGON to check against Wikidata aliases before any rename line | ClassNK, Wikidata |
@@ -428,7 +428,7 @@ Owners named ZIM count as the operator, as you directed. The operator lines can'
 | 9366445 | ZIM Australia | Zim Australia LP (from 2021-12-28) | Operator line waiting |
 | 9366471 | ZIM New Zealand | Zim New Zealand LP (from 2022-01-18) | Operator line waiting |
 | 9464716 | ZIM Asia | Zim Asia LP (from 2022-03-28) | Operator line waiting |
-| 9398450 | ZIM Rotterdam | ZF Rotterdam LP | Not ZIM-named. Your rule for "ZF" is needed |
+| 9398450 | ZIM Rotterdam | ZF Rotterdam LP | ZF treated as ZIM (30 December). Batch adds ZIM as operator from 2024 (MRV) |
 | 9461491 | Shenzhen | ZF Shenzhen LP | Not ZIM-named. Your rule for "ZF" is needed |
 
 ### 5d. Lookups the registers cannot answer from here
@@ -586,7 +586,7 @@ ZIM Spinel has no such statement. Its Hong Kong period is dated, so no removal i
 Not settled by GISIS, so no lines yet:
 
 - **ZIM Qingdao Star (Q105764351):** the item is still to be confirmed, so no lines.
-- **ZIM Rotterdam, ZIM Torrance / Haifa:** items are still to be confirmed, so no lines.
+- **ZIM Torrance / Haifa:** item still to be confirmed, so no lines. ZIM Rotterdam is covered in 7h.
 - **ZIM Monaco, ZIM Vancouver:** no Wikidata item, so no lines.
 - **The 21 Hong Kong ships in 7a:** no GISIS record, so PSIX stands until GISIS records or Equasis or MRV settle them.
 
