@@ -40,34 +40,41 @@ Antwerp gross tonnage differs by 64 tonnes (0.06%). It is treated as the same fi
 | Ship | IMO | Field | Our figure | Register figure | Source of register figure |
 |---|---|---|---|---|---|
 | Antwerp | 9398448 | deadweight | 116440 | 90269 | Coast Guard |
-| Aquamarine | 9968097 | flag (resolved by GISIS, section 4e) | Singapore from 2025-10; Hong Kong 2025-01 to 2025-10 | Hong Kong was the earlier flag, so the Coast Guard record is not a conflict | GISIS |
 | Ningbo | 9398400 | deadweight | 108427 | 84500 | Coast Guard |
-| Shenzhen | 9461491 | flag (resolved by GISIS, section 4e) | Liberia from 2025-02; Hong Kong 2021-06 to 2025-02 | Hong Kong was the earlier flag, so the Coast Guard record is not a conflict | GISIS |
 | Vela | 9406180 | deadweight | 50420.12 | 56535 | DNV |
 | ZIM Albatross | 9960540 | deadweight | 63055 | 69000 | Coast Guard |
 | ZIM Asia | 9464716 | deadweight | 54308 | 52360 | Coast Guard |
-| ZIM Asia | 9464716 | MMSI (resolved by point-in-time check, section 4e) | 636021664 (current, Liberia from 2022-03) | 538090522 (Marshall Islands era, MID 538) | ITU, GISIS |
-| ZIM Australia | 9366445 | flag | Liberia | Marshall Islands | Coast Guard (undated) |
 | ZIM Coral | 9967964 | length overall (ours) and convention length (Coast Guard), kept separate | 272 | 266.82 | Coast Guard (convention length) |
 | ZIM Diamond | 9968047 | length overall (ours) and convention length (Coast Guard), kept separate | 271.98 | 266.82 | Coast Guard (convention length) |
 | ZIM Falcon | 9960514 | deadweight | 63027 | 65275 | Coast Guard |
 | ZIM Iberia | 9431719 | deadweight | 50300 | 39272 | Coast Guard |
 | ZIM Mount Blanc | 9931111 | deadweight | 160978 | 81372 | Coast Guard |
 | ZIM Mount Denali | 9931123 | length overall (ours) and convention length (Coast Guard), kept separate | 366.08 | 360.0 | Coast Guard (convention length) |
-| ZIM Mount Denali | 9931123 | flag | Singapore | Hong Kong | Coast Guard (undated) |
 | ZIM Mount Vinson | 9932531 | length overall (ours) and convention length (Coast Guard), kept separate | 366.08 | 360.0 | Coast Guard (convention length) |
 | ZIM New Zealand | 9366471 | deadweight | 12900 | 12595 | Coast Guard |
-| ZIM New Zealand | 9366471 | flag | Liberia | Marshall Islands | Coast Guard (undated) |
-| ZIM Ruby | 9968009 | flag | Singapore | Hong Kong | Coast Guard (undated) |
-| ZIM Spinel | 9968035 | flag | Singapore | Hong Kong | Coast Guard (undated) |
 | ZIM USA | 9945473 | length overall (ours) and convention length (Coast Guard), kept separate | 329.85 | 318.79 | Coast Guard (convention length) |
-| ZIM USA | 9945473 | flag | Marshall Islands | Hong Kong | Coast Guard (undated) |
 | ZIM Vietnam | 9244922 | deadweight | 101939 | 81208 | Coast Guard |
-| ZIM Shekou | 9322322 | name | ZIM Shekou | SHEKOU STAR | Lloyd's Register public search (name) |
-| ZIM Vancouver | 9322334 | name | ZIM Vancouver | VANCOUVER STAR | Lloyd's Register public search (name) |
-| ZIM Yokohama | 9322346 | name | ZIM Yokohama | YOKOHAMA STAR | Lloyd's Register public search (name) |
 | Antwerp | 9398448 | gross tonnage | 113980.00 (merged) | 114044 (treated as the same, within rounding) | Korean Register ship record (113980.00, ITC gross 113980.00); CSV and Wikidata (114044) |
 | EA Breeze | 9366512 | deadweight | none recorded | 12900 (design) and 12485 (freeboard) | ABS Record, two figures on one page; not counted until one is chosen |
+
+### Conflicts resolved by GISIS
+
+These conflicts were in the table above. The GISIS ship particulars now settle them, with the dates given by GISIS (section 4c and 4e). The MMSI row was settled by checking each MMSI prefix against the flag in force at the time.
+
+| Ship | IMO | Field | Previously | Now | Settled by |
+|---|---|---|---|---|---|
+| Aquamarine | 9968097 | flag | Singapore vs Hong Kong (Coast Guard, undated) | Hong Kong 2025-01 to 2025-10; Singapore from 2025-10 | GISIS |
+| Shenzhen | 9461491 | flag | Liberia vs Hong Kong (Coast Guard, undated) | Hong Kong 2021-06 to 2025-02; Liberia from 2025-02 | GISIS |
+| ZIM Asia | 9464716 | MMSI | 636021664 vs 538090522 (ITU) | 538090522 is the Marshall Islands-era MMSI; 636021664 from 2022-03 | GISIS, MID check |
+| ZIM Australia | 9366445 | flag | Liberia vs Marshall Islands (Coast Guard, undated) | Marshall Islands was an earlier flag from 2008-04; Liberia from 2021-12 | GISIS |
+| ZIM New Zealand | 9366471 | flag | Liberia vs Marshall Islands (Coast Guard, undated) | Marshall Islands 2007-09 to 2016-02; Singapore 2016-02 to 2022-01; Liberia from 2022-01 | GISIS |
+| ZIM Mount Denali | 9931123 | flag | Singapore vs Hong Kong (Coast Guard, undated) | Hong Kong 2023-06 to 2025-09; Singapore from 2025-09 | GISIS |
+| ZIM Ruby | 9968009 | flag | Singapore vs Hong Kong (Coast Guard, undated) | Hong Kong 2024-04 to 2025-09; Singapore from 2025-09 | GISIS |
+| ZIM Spinel | 9968035 | flag | Singapore vs Hong Kong (Coast Guard, undated) | Hong Kong 2024-08 to 2025-09; Singapore from 2025-09 | GISIS |
+| ZIM USA | 9945473 | flag | Marshall Islands vs Hong Kong (Coast Guard, undated) | Hong Kong 2022-10 to 2025-10; Marshall Islands from 2025-10 | GISIS |
+| ZIM Shekou | 9322322 | name | ZIM Shekou vs SHEKOU STAR (Lloyd's) | SHEKOU STAR from 2023-09; Zim Shekou earlier | GISIS |
+| ZIM Vancouver | 9322334 | name | ZIM Vancouver vs VANCOUVER STAR (Lloyd's) | VANCOUVER STAR from 2023-09; Zim Vancouver earlier | GISIS |
+| ZIM Yokohama | 9322346 | name | ZIM Yokohama vs YOKOHAMA STAR (Lloyd's) | YOKOHAMA STAR from 2023-09; Zim Yokohama earlier | GISIS |
 
 ## 2. Twelve tracker ships not on our list
 
