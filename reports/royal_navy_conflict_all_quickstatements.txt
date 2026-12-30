@@ -297,3 +297,9 @@ Q5478533|P793|Q14475832|S854|"https://uboat.net/allies/warships/ship/4582.html"|
 Q5478533|P31|Q174736|S854|"https://uboat.net/allies/warships/ship/4582.html"|S813|+2026-12-30T00:00:00Z/11
 Q5478533|P495|Q145|S854|"https://uboat.net/allies/warships/ship/4582.html"|S813|+2026-12-30T00:00:00Z/11
 Q5478533|P2561|mul:"HMS Saintes"|S854|"https://uboat.net/allies/warships/ship/4582.html"|S813|+2026-12-30T00:00:00Z/11
+Q5491631|P793|Q14592615|S854|"https://uboat.net/allies/warships/ship/4575.html"|S813|+2026-12-30T00:00:00Z/11
+-STATEMENT|Q5491631$65954BFA-D46D-48FA-A064-104FFA15E434
+Q5491631|P793|Q596643|P585|+1945-06-22T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/4575.html"|S813|+2026-12-30T00:00:00Z/11
+Q5491631|P31|Q174736|S854|"https://uboat.net/allies/warships/ship/4575.html"|S813|+2026-12-30T00:00:00Z/11
+Q5491631|P495|Q145|S854|"https://uboat.net/allies/warships/ship/4575.html"|S813|+2026-12-30T00:00:00Z/11
+Q5491631|P2561|mul:"HMS Finisterre"|S854|"https://uboat.net/allies/warships/ship/4575.html"|S813|+2026-12-30T00:00:00Z/11
