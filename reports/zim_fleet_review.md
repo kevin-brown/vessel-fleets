@@ -672,7 +672,7 @@ Every ship with an IMO in our data was looked up in each register that could be 
 | [DNV vessel register](https://vesselregister.dnv.com) | 48 DNV-class ships | 48 | Automatic, by IMO | Owner, manager, yard, dimensions, flag, call sign. Carmel I and Mississippi were added this round. The register answered without a sign-in this time |
 | [US Coast Guard PSIX](https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx) | 74 | 74 | Automatic, by IMO | Call sign, flag, convention length and breadth, tonnage, dead weight. Records are never cleared, so the flag and certificate dates need checking |
 | [ITU MARS](https://mmsapp.itu.int/mmsapp/ShipStation/list) | 74 | 45 | Automatic, by IMO | MMSI and call sign. The 29 without a record are not in the ITU list |
-| [Bureau Veritas fleet search](https://marine-offshore.bureauveritas.com/bv-fleet/) | 2 | 2 | Automatic, by IMO; plus the ZIM search (page 1 of 3, uploaded) | Flag, ship type and status only |
+| [Bureau Veritas fleet search](https://marine-offshore.bureauveritas.com/bv-fleet/) | 2 | 2 | Automatic, by IMO; plus the ZIM search (24 results on one page, uploaded) | Flag, ship type and status only |
 | [ClassNK](https://www.classnk.or.jp/register/regships/regships.aspx) | 3 | 3 | Manual: ship record, from screenshots supplied | Owner, management company, tonnage, dimensions, build date and yard. The automatic IMO search returned no result |
 | [ABS Record](https://absrecord.eagle.org) | 8 | 8 | Manual: details pages, from screenshots supplied | Class, call sign, flag, official number, port, builder, dates, dimensions, tonnage. The Owner tab is still needed. The ABS search asks for a CAPTCHA, so this was not automated |
 | [Lloyd's Register public search](https://www.lr.org/en/about-us/who-we-are/lr-ships-in-class/) | 12 | 11 | Automatic, by IMO (public search, no login or CAPTCHA) | IMO, name, class status, registered owner, build date, flag and type. The ClassDirect record (classification and survey detail) is behind a paywall. Four Star returned nothing by IMO |
@@ -813,31 +813,57 @@ Source: Korean Register ship record, screenshots supplied. Survey status is only
 
 ### Bureau Veritas
 
-[Bureau Veritas fleet search](https://marine-offshore.bureauveritas.com/bv-fleet/). The fleet search gives only flag, type and status. Owner, yard and dimensions need the full record. Shenzhen was not on page 1 of the ZIM search, and pages 2 and 3 were not supplied
+[Bureau Veritas fleet search](https://marine-offshore.bureauveritas.com/bv-fleet/). The fleet search gives only flag, type and status. Owner, yard and dimensions need the full record. Particulars for Charleston and Shenzhen are in the table below
 
 | Ship | IMO | Missing information |
 |---|---|---|
-| Charleston | 9461506 | owner, manager (register), builder / yard |
-| Shenzhen | 9461491 | owner, manager (register), builder / yard |
+| Charleston | 9461506 | manager (register) |
+| Shenzhen | 9461491 | manager (register) |
 
-### Bureau Veritas search for ZIM (page 1 of 3)
+### Bureau Veritas search for ZIM
 
-Source: BV fleet search for "ZIM", uploaded as a text file (page 1 of 3, 24 results in all; 10 rows per page). The flag column was blank on the page for every row. Pages 2 and 3 were not supplied.
+Source: BV fleet search for "ZIM", uploaded as a text file. All 24 results are on one page. The flag column was blank on the page for every row.
 
-| BV code | Ship name | IMO | BV status | BV type | On our list |
-|---|---|---|---|---|---|
-| 44157Y | AZIMUT | – | SNC in service | – | no |
-| 00139D | BOZKURT | 9171371 | Active | General cargo ship | no |
-| 36450W | CARMEL I | 9395927 | Classed by another class society | – | yes |
-| 33624A | CHARLESTON | 9461506 | Active | Container ship | yes |
-| 46348F | CONDOR | 9960552 | Classed by another class society | – | yes |
-| 38876J | DON ZIMMANI | – | SNC in service | General cargo vessel | no |
-| 38877K | DON ZIMMANI II | – | SNC in service | General cargo vessel | no |
-| 47547J | HAWK I | 9960564 | Classed by another class society | – | yes |
-| 52871V | KAZIM DADAYLI | 9984417 | Active | Bulk carrier | no |
-| 24343M | MERKUR ARCHIPELAGO | 9456977 | Classed by another class society | – | no |
+| BV code | Ship name | IMO | BV status | BV type | On our list | IACS class |
+|---|---|---|---|---|---|---|
+| 44157Y | AZIMUT | – | SNC in service | – | no | – |
+| 00139D | BOZKURT | 9171371 | Active | General cargo ship | no | – |
+| 36450W | CARMEL I | 9395927 | Classed by another class society | – | yes | NV |
+| 33624A | CHARLESTON | 9461506 | Active | Container ship | yes | BV |
+| 46348F | CONDOR | 9960552 | Classed by another class society | – | yes | NV |
+| 38876J | DON ZIMMANI | – | SNC in service | General cargo vessel | no | – |
+| 38877K | DON ZIMMANI II | – | SNC in service | General cargo vessel | no | – |
+| 47547J | HAWK I | 9960564 | Classed by another class society | – | yes | NV |
+| 52871V | KAZIM DADAYLI | 9984417 | Active | Bulk carrier | no | – |
+| 24343M | MERKUR ARCHIPELAGO | 9456977 | Classed by another class society | – | no | – |
+| 17845Y | MERKUR HORIZON | 9456989 | Classed by another class society | – | no | – |
+| 13344G | MSC CANBERRA III | 9102722 | Active | Container ship | no | – |
+| 22932D | MSC MATERA VI | 9189354 | Active | Container ship | no | – |
+| 45562B | MUHANDIS SOLTAN KAZIMOV | – | Suspended | Dredger | no | – |
+| 20609D | NAVIOS AZIMUTH | 9589839 | Classed by another class society | – | no | – |
+| 48587P | PELICAN I | 9960526 | Classed by another class society | – | yes | NV |
+| 48920B | SEAGULL | 9960538 | Classed by another class society | – | yes | NV |
+| 33623Y | SHENZHEN | 9461491 | Active | Container ship | yes | BV |
+| 48423L | SK AZIMUTH | 1099876 | Active | Crew boat | no | – |
+| 45093R | SPARROW | 9960497 | Classed by another class society | – | yes | NV |
+| 49703C | ZIM ALBATROSS | 9960540 | Classed by another class society | – | yes | NV |
+| 34776C | ZIM BALTIMORE | 9395953 | Classed by another class society | – | yes | NV |
+| 45590G | ZIM EAGLE | 9960502 | Classed by another class society | – | yes | NV |
+| 48380P | ZIM FALCON | 9960514 | Classed by another class society | – | yes | NV |
 
-Four of the rows are ships on our list: Carmel I, Condor and Hawk I are classed by another society (IACS shows DNV for all three), and Charleston is active with BV. Bozkurt, Kazim Dadayli and Merkur Archipelago are not on our list; their names do not contain ZIM, so the match is probably on the company (the page does not say), and the company should be checked before any of them is added. Azimut and Don Zimmani I and II have no IMO on the page.
+Twelve rows are on our list. The ten that are not Charleston or Shenzhen are classed by DNV (NV) in IACS, and BV shows them as classed by another society, so the two sources agree. Charleston and Shenzhen are BV-classed and active. Eight rows with an IMO are not on our list: Bozkurt, Kazim Dadayli, Merkur Archipelago, Merkur Horizon, MSC Canberra III, MSC Matera VI, Navios Azimuth and SK Azimuth. Their names do not contain ZIM, so the match is probably on a company, which the page does not show, and that company should be checked before any of them is added. Azimut, Don Zimmani, Don Zimmani II and Muhandis Soltan Kazimov have no IMO on the page.
+
+### Bureau Veritas particulars from screenshots
+
+Source: BV ship particulars, screenshots supplied. BV gives the owner, builder and yard number, dimensions and tonnage; the year of build is not on the screenshots.
+
+| Ship | IMO | Register no. | Ex names | Call sign | Flag | Port | Owner | Builder (yard no.) | GT (ITC69) | Net (ITC69) | DWT | LOA | LPP | Breadth | Depth |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| CHARLESTON | 9461506 | 33624A | ZIM CHARLESTON (2021); MEDITERRANEAN BRIDGE (2017) | 5LVP8 | Liberia | Monrovia | ZF CHARLESTON LP | HD Hyundai Samho (S408) | 91761 | 56159 | 102517 t | 335.63 m | 319 m | 42.8 m | 24.8 m |
+| SHENZHEN | 9461491 | 33623Y | ZIM SHENZHEN (2023); GULF BRIDGE (2017) | 5LVB4 | Liberia | Monrovia | ZF SHENZHEN LP | HD Hyundai Samho (S407) | 91761 | 56159 | 102517 t | 335 m | 319 m | 42.8 m | 24.8 m |
+
+Both ships match the CSV on flag, gross tonnage, deadweight and length. The BV owners are named as per-ship LP companies (ZF CHARLESTON LP, ZF SHENZHEN LP); check them against the operator before using them, under the fleet-review rule.
+
 
 ### Not in IACS
 
@@ -863,10 +889,10 @@ The 74 ships with an IMO are checked against 15 fields. "Missing" means no sourc
 | call sign | 0 | DNV, Coast Guard, ITU | Already complete |
 | MMSI | 2 | CSV, ITU | ITU; Equasis |
 | operator (Wikidata) | 18 | Wikidata (CSV) | Equasis, company releases, charter reports |
-| owner | 8 | DNV | ABS Owner tab, Lloyd's Register, RINA, ClassNK, Korean Register |
+| owner | 6 | DNV | ABS Owner tab, Lloyd's Register, RINA, ClassNK, Korean Register |
 | manager (register) | 21 | DNV | As for owner |
 | year built | 0 | CSV, DNV, Coast Guard | DNV, Coast Guard, ABS detail page |
-| builder / yard | 12 | DNV | DNV; ABS detail page; Lloyd's Register; ClassNK |
+| builder / yard | 10 | DNV | DNV; ABS detail page; Lloyd's Register; ClassNK |
 | length overall | 2 | CSV, DNV, Coast Guard | CSV, DNV, Coast Guard |
 | breadth | 4 | DNV, Coast Guard | DNV, Coast Guard; ABS detail page |
 | gross tonnage | 0 | CSV, DNV, Coast Guard | Already complete |
@@ -880,7 +906,7 @@ The 74 ships with an IMO are checked against 15 fields. "Missing" means no sourc
 | Antwerp | 9398448 | no current row | 2 | class society, class status |
 | Aquamarine | 9968097 | NV | 0 | – |
 | Carmel I | 9395927 | NV | 1 | operator (Wikidata) |
-| Charleston | 9461506 | BV | 3 | owner, manager (register), builder / yard |
+| Charleston | 9461506 | BV | 1 | manager (register) |
 | Condor | 9960552 | NV | 0 | – |
 | Danube | 9954151 | NV | 0 | – |
 | Four Star | 9280835 | not listed | 6 | class society, class status, owner, manager (register), builder / yard, vessel type |
@@ -897,7 +923,7 @@ The 74 ships with an IMO are checked against 15 fields. "Missing" means no sourc
 | San Diego | 9398412 | KR | 0 | – |
 | Sapphire | 9968011 | NV | 0 | – |
 | Seagull | 9960538 | NV | 0 | – |
-| Shenzhen | 9461491 | BV | 3 | owner, manager (register), builder / yard |
+| Shenzhen | 9461491 | BV | 1 | manager (register) |
 | Tianjin | 9398462 | ABS | 2 | owner, manager (register) |
 | Vela | 9406180 | NV | 0 | – |
 | Vulpecula | 9430789 | NV | 0 | – |
