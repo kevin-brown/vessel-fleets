@@ -357,6 +357,41 @@ Ports: Fangcheng (GX), Fangcun, Doumen (GD), Beijiao (GD), Dalian (LN), Dafeng, 
 - **Mixed, not decided (4):** Lakonia (XZ2; Lirquen and San Antonio, 2 ZIM and 8 partner calls), X-Press Mekong (XM4; Lirquen and San Antonio, 4 and 6), Yuandaweilai (OQG; Dalian, 4 and 3), and Shungang 2688 (NB4; Changzhou, 6 and 5).
 - **Partner-only, excluded (29 Chinese ships, plus Myd Shenzhen at Chile):** every call has a partner voyage. These are the Yangtze and coastal feeders: Puruiyonghang, De Feng 201, Rong Mao 3, Cosco Fos, Yuandashidai, Xin Yuan He 9, Xin Yang Shan 1, Zhong Cheng 26 and 19, Zhong Yi Ji Tong, Zhong Yi Ze Tai, Zhong Yi Run Da, Zhong Yi Run Jiang, Qiankun02, De Jin 7, Puhai 213, Puhai 215, Da Xin 7, Jiang Yuan Ji 6, Shun Ze 1, Shi Lian Da Chang Jiang 1, Wu Xiang 76, Tian Yi Fa Zhan, Shunyun Zhixing, Yangshanji01, Fei Li Da 1, Fei Li Da 2, Jinyuanronghe and Heng Long 16.
 
+## ZIM schedules: seven more dumps, and the lookup queue
+
+Seven more files: Huai'an, Hefei, Haikou, Guigang, Gao Ming, and two pages of Fuzhou (100 rows and 10 rows, 110 in total, with no overlap). 213 calls.
+
+**Pure ZIM, running totals (no IMO in any file):**
+- **Fengcheng Hong Kong Barge (FH7):** 84 ZIM calls in total. This batch adds Haikou, Guigang and Gao Ming (36 calls). Total ports: Beijiao, Doumen, Fangcheng, Fangcun, Haikou, Guigang, Gao Ming.
+- **Zhaoqing Hong Kong Barge (ZE9):** 36 ZIM calls in total. This batch adds Haikou and Gao Ming (18 calls).
+- **Hengchun 1 (UH2):** 1 ZIM call at Fuzhou (Qingzhou container terminal), 4 January 2027, on the Fuzhou outside feeder. No IMO in any file, and not in the ETA feed.
+
+**Partner-only, excluded:** Xiangyu 101 and Xiangyu 102 (Huai'an); Hong Hao 5, Jia Xing 18, De Jin 7, Wan Yuan Yang 1 and Jia Xing 68 (Hefei); Jiang Xin 12 (Fuzhou).
+
+**Lookup queue: mixed ships.** Each has both ZIM and partner calls, so ZIM's status is not settled. These 24 ships are queued for lookup, with the ZIM and partner call counts from the dumps. None has an IMO in the dumps.
+
+| Ship (vessel code) | Ports and line | ZIM / partner calls | Source batch |
+|---|---|---|---|
+| De Qi 6 (DI6) | Fuzhou outside feeder | 7 / 6 | Fuzhou |
+| Xinglong 29 (XL2) | Fuzhou outside feeder | 10 / 11 | Fuzhou |
+| Tuo Yuan (YTK) | Fuzhou outside feeder | 10 / 11 | Fuzhou |
+| Huaxin 117 (HU7) | Fuzhou outside feeder | 6 / 5 | Fuzhou |
+| Shengjiepingan (EJ1) | Fuzhou outside feeder | 6 / 5 | Fuzhou |
+| Yinghai 28 (YG4) | Fuzhou outside feeder | 5 / 5 | Fuzhou |
+| Xinou 15 (OX2) | Fuzhou outside feeder | 4 / 3 | Fuzhou |
+| Xinmingzhou 80 (UX2) | Fuzhou outside feeder | 3 / 2 | Fuzhou |
+| Haixiafangzhou (HX8) | Fuzhou outside feeder | 2 / 3 | Fuzhou |
+| Huaxin 858 (UX6) | Fuzhou outside feeder | 1 / 1 | Fuzhou |
+| Xinmingzhou 88 (XZ4) | Fuzhou outside feeder | 1 / 1 | Fuzhou |
+| Lakonia (XZ2) | Lirquen and San Antonio, Chile Callao Express | 2 / 8 | Chile |
+| X-Press Mekong (XM4) | Lirquen and San Antonio, Chile Callao Express | 4 / 6 | Chile |
+| Yuandaweilai (OQG) | Dalian, Dalian to China Coast | 4 / 3 | Dalian |
+| Shungang 2688 (NB4) | Changzhou, Jiangsu to Shanghai | 6 / 5 | Changzhou |
+
+The nine mixed ships from the 16-port batch (EA Breeze, Nina A, Tiger Mate, Tiger Plata, Tiger Gaucho, Log In Endurance, Log In Experience, Ever Cozy and MSC Meline) are in the same queue. Their counts are in the section above.
+
+Next step: look up each ship by name and by call sign, then check the owner and operator. The lookups have not been made yet.
+
 ## Closing the gap: target and plan
 
 **Target:** the ZIM 20-F for 2025 (filed 2026) reports **128 ships** at 31 December 2025, and still 128 at 1 March 2026: **115 container ships and 13 car carriers**. It owns 16 container ships and charters 112 (99 container, 13 car carriers).
