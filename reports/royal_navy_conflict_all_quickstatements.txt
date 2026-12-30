@@ -140,3 +140,4 @@ Q10335143|P879|"A 527"|S854|"https://web.archive.org/web/20241209154732/http://w
 Q10335143|P289|Q4855531|S854|"https://web.archive.org/web/20241209154732/http://www.navypedia.org/ships/portugal/pr_es_cacheu.htm"|S1476|en:"Navypedia: Cacheu corvette (1941/1965)"|S813|+2026-12-30T00:00:00Z/11
 Q1185743|P137|Q2083573|P580|+1941-04-14T00:00:00Z/11|P582|+1944-02-04T00:00:00Z/11|S854|"https://www.krigsseilerregisteret.no/skip/27193"|S1476|en:"Chasing HNoMS St. Albans - War Sailor Register"|S813|+2026-12-30T00:00:00Z/11
 Q1185743|P137|Q2083573|S854|"https://uboat.net/allies/warships/ship/5886.html"|S813|+2026-12-30T00:00:00Z/11
+Q5631224|P289|Q3793595|S854|"https://uboat.net/allies/warships/class/234.html"|S813|+2026-12-30T00:00:00Z/11

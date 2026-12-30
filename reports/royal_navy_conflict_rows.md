@@ -69,7 +69,7 @@ Checked against the upload snapshot and, for Cadiz and Venetia, the Wikidata ite
 | Q1185743 Thomas | Royal Navy and Soviet periods (uboat.net 5886, 5874) | Missing dates | Service dates for both periods in `royal_navy_conflict_all_quickstatements.txt`; 5874 is the same hull as HMS St Albans (5886) |
 | Q1185743 Thomas | P729 1918 | Replaced | 25 Apr 1919 (uboat.net 2220) in `royal_navy_conflict_all_quickstatements.txt` |
 | Q1185743 Thomas | P730 1949 | Replaced | 23 Sep 1940 (uboat.net 2220) in `royal_navy_conflict_all_quickstatements.txt` |
-| Q5631224 Affleck | P289 Captain-class frigate (Q3793595) | Unsourced | uboat.net 5885 supports it |
+| Q5631224 Affleck | P289 Captain-class frigate (Q3793595) | Sourced | uboat.net 5885 and the Captain Class page (class/234.html), both in `royal_navy_conflict_all_quickstatements.txt` |
 | Q5631224 Affleck | P289 Buckley-class destroyer escort (Q999831) | Unsourced | Not on uboat.net; decision needed |
 | Q5631224 Affleck | P879 DE 71 | Unsourced, kept | Not in the decision |
 | Q5631224 Affleck | P137 Royal Navy, no start | Missing date | Candidate: start 17 Sep 1943 (uboat.net 5885); `royal_navy_conflict_all_quickstatements.txt` |
