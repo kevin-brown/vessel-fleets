@@ -720,6 +720,28 @@ Global Ship Lease's "Ships & Contract Cover" page is dated as of 30 September 20
 - The page says GSL sold Manet, Kumasi, Julie and Ian H in 2Q 2026, and that Manet was delivered to its buyer on 4 November 2026. None of the four is chartered to ZIM.
 - The Norfolk and Xiamen IMOs are matched by name only; GSL gives no IMO on the page.
 
+## Korean Register screenshot: ANTWERP (IMO 9398448)
+
+The Korean Register (KR) record for ANTWERP, from a screenshot the user provided, resolves the open Antwerp items in the report.
+
+| Field | KR record | Our data / Wikidata |
+|---|---|---|
+| Official number / signal letters | 14220 / A8SI6 | CSV and Wikidata call sign A8SI6 (matches) |
+| Owner | ZIM Antwerp LP | Single-ship LP, so not added as owner under the rules |
+| Manager | ZIM Integrated Shipping Services Ltd. | Operator company |
+| Port of registry / flag | Monrovia / Liberia | Liberia |
+| Class notations | KRS1, KRM1 (container ship; ERS, CLEAN1, IWS, BWT, HVSC, UMA) | IACS row shows "Reassigned" for KR. The KR record itself still shows KRS1 and KRM1, so the class status is unresolved. |
+| Gross tonnage | 113,980 (ITC gross 113,980.00) | Wikidata has both 113,980 and 114,044 (the CSV shows 114,044). KR supports 113,980. |
+| Net on ITC / deadweight | 58,784 / 116,440 | Wikidata DWT 116,440 (matches) |
+| Overall length | 349.00 m (registered 337.12 m, rule 335.80 m) | Not in Wikidata |
+| Shipbuilder / place / built | HD Hyundai Samho Co., Ltd., Mokpo, built 16 Dec 2009 (hull S346; keel laid 30 Mar 2009; launched 13 Jun 2009) | Build year not in Wikidata. KR gives the 2009 date, which is a sourced candidate for P793 / P585. |
+| Engine builder | HD Hyundai Heavy Industries Co., Ltd. (Ulsan) | Not in Wikidata |
+
+What this means for the batch:
+- **Gross tonnage conflict:** KR says 113,980. Wikidata has two values (113,980 and 114,044). The old value should be reviewed and removed by the user; I have not added or removed any statement.
+- **Build year:** the KR record gives a sourced build date (16 Dec 2009) that Wikidata doesn't have. A new P793 / P585 line could be drafted from it.
+- **Class status:** the IACS row for KR says "Reassigned", but the KR record still shows KRS1 and KRM1. Neither source settles it alone.
+
 ## Register lookups: what each register returned
 
 Every ship with an IMO in our data was looked up in each register that could be queried without a login or a CAPTCHA. The IMOs are the 74 in the [IACS list](https://iacs.org.uk/membership/vessels-in-class) section above. The 66 queue ships have no IMO, so no register could be searched for them.
