@@ -318,3 +318,11 @@ Q5632527|P137|Q172771|P582|+1957-01-24T00:00:00Z/11|S854|"https://uboat.net/alli
 Q5632527|P137|Q2258261|P580|+1957-01-24T00:00:00Z/11|P582|+1985-00-00T00:00:00Z/9|S854|"https://uboat.net/allies/warships/ship/4576.html"|S813|+2026-12-30T00:00:00Z/11|!S854|"https://web.archive.org/web/20250823205006/http://www.navypedia.org/ships/pakistan/pak_dd_badr.htm"|S813|+2026-12-30T00:00:00Z/11
 Q5632527|P2561|mul:"PNS Badr"|P137|Q2258261|S854|"https://uboat.net/allies/warships/ship/4576.html"|S813|+2026-12-30T00:00:00Z/11
 -STATEMENT|Q5632527$6EF5CBCB-9902-49CF-9FE1-C151AC408721
+Q5632620|P793|Q14592615|S854|"https://uboat.net/allies/warships/ship/4577.html"|S813|+2026-12-30T00:00:00Z/11
+Q5632620|P793|Q596643|S854|"https://uboat.net/allies/warships/ship/4577.html"|S813|+2026-12-30T00:00:00Z/11
+-STATEMENT|Q5632620$6423C906-D71F-48B2-B70F-B4FEEF4E6B93
+Q5632620|P793|Q14475832|P585|+1946-06-14T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/4577.html"|S813|+2026-12-30T00:00:00Z/11
+Q5632620|P31|Q174736|S854|"https://uboat.net/allies/warships/ship/4577.html"|S813|+2026-12-30T00:00:00Z/11
+Q5632620|P495|Q145|S854|"https://uboat.net/allies/warships/ship/4577.html"|S813|+2026-12-30T00:00:00Z/11
+Q5632620|P2561|mul:"HMS Gravelines"|S854|"https://uboat.net/allies/warships/ship/4577.html"|S813|+2026-12-30T00:00:00Z/11
+Q5632620|P137|Q172771|P582|+1961-00-00T00:00:00Z/9|S854|"https://uboat.net/allies/warships/ship/4577.html"|S813|+2026-12-30T00:00:00Z/11
