@@ -505,11 +505,13 @@ Source: ship-db detail pages for the 85 ZIM-named IMOs on our list (`reports/shi
 | Builder / yard | 46 | 44 | 2 | DNV, Korean Register |
 | Operator | 54 | 43 | 11 | EconDB |
 
-Nothing has been changed on Wikidata. The differences below need a decision before any batch line is written.
+Nothing has been changed on Wikidata. The second-source lines in the batch use only ship-db's IMO, deadweight and dated former names, which ship-db is reliable for. Flags and MMSIs are not used.
 
 ### 7a. Hong Kong flags and MMSIs in ship-db for 2023–24 ships
 
-21 ships are listed in ship-db as Hong Kong, with MMSIs starting 477, but PSIX lists Singapore. They are ZIM Sammy Ofer, Mount Everest, Mount Blanc, Mount Rainier, Mount Kilimanjaro, Mount Olympus, Mount Fuji, Mount Elbrus, Mount Vinson, Amber, Coral, Emerald, Opal, Pearl, Sapphire, Topaz, Diamond, Jade, Jasper, Moonstone and Alexandrite. The GISIS records give the same pattern for Aquamarine and Mount Denali: Hong Kong until 2025, then Singapore. ship-db may be an older snapshot. Equasis is blocked this week, so it can't settle the flag history yet. Do not change these flags until Equasis or MRV confirms the current flag.
+21 ships are listed in ship-db as Hong Kong, with MMSIs starting 477, but PSIX lists Singapore. They are ZIM Sammy Ofer, Mount Everest, Mount Blanc, Mount Rainier, Mount Kilimanjaro, Mount Olympus, Mount Fuji, Mount Elbrus, Mount Vinson, Amber, Coral, Emerald, Opal, Pearl, Sapphire, Topaz, Diamond, Jade, Jasper, Moonstone and Alexandrite.
+
+ship-db is a curated source. Its entries with end dates are reliable, but its current flag and MMSI are not dated and are not live data. So they cannot overrule PSIX or ITU, and they are not used as sources for flags or MMSIs. PSIX and GISIS decide these, and Equasis or MRV would settle the current flag if the GISIS pattern (Hong Kong until 2025, then Singapore) is confirmed.
 
 ### 7b. Other flag conflicts
 
