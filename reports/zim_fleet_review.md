@@ -87,6 +87,8 @@ These came from a MarineVesselTraffic list of 44 ZIM ships, checked against PSIX
 | ZIM Kingston | 9389693 | Not ZIM (Kingston, Malta; Danaos MRV; ONE operator) | operator, class, owner, builder, deadweight |
 | ZIM Pusan | 9200706 | Not ZIM (ESL Mundra, Liberia; Hapag-Lloyd operator) | operator, class, owner, builder, deadweight |
 
+The DNV vessel records for 9305570 and 9305582 name them SHANGHAI and YANTIAN I, with managers Navilands Container Management and V.Ships Greece. Neither manager is ZIM, so these two ships still need a ZIM source before any operator line is drafted.
+
 GSL Valerie (IMO 9315874) is a ZIM charter from the Global Ship Lease page. Its Wikidata lines are drafted in `reports/next_quickstatements.txt`, not yet run. Still missing: builder (the GSL page says only "Hyundai") and owner, which is a leasing company and so not added.
 
 ## 3. EconDB ships tagged ZIM that are not on our lists
@@ -264,93 +266,45 @@ Equasis was not searched, and EconDB pages were not requested in this session. A
 
 ## 6. Register lookups, grouped by register
 
-Each section lists the ships a register could fill at least one missing field for. Registers are ordered by the total number of fields they could fill. Within each section, ships are ordered by how many fields that register could fill.
+Lookups already run are listed first, then the registers still to run. Each section lists the ships a register filled, or could fill, at least one missing field for. Within each section, ships are ordered by how many fields the register filled (or could fill).
 
-Only the fields a register returns in our lookups are counted. Class-society registers (KR, ABS, BV, ClassNK, RINA) apply only to ships that IACS lists under that society. Fields a register could fill are not yet filled, so the counts are an upper bound until each lookup is run.
+Only fields a register returns in our lookups are counted. Class-society registers (KR, ABS, BV, ClassNK, RINA) apply only to ships that IACS lists under that society; their counts are still an upper bound until each lookup is run.
 
-Not listed as sections: **IACS** and **EU MRV** have already been run against every ship here, so they can fill nothing new. **DNV** returns the name, class relation and non-class services. Its section below counts class fields only, and only where the record shows a class relation.
+**IACS** and **EU MRV** have already been run against every ship here, so they can fill nothing new and have no section.
 
-Deadweight counts for VesselFinder and PSIX are provisional. The VesselFinder rerun is still in progress and will update them.
+### DNV vessel register (run)
 
-### Lloyd's Register public search
+Each ship is searched by IMO, which gives a DNV id, then the vessel record for that id is read. The record gives class status, owner, manager, builder, deadweight and vessel type. The search response alone gives only the name and class relation, so the earlier DNV counts were too low. These are replaced by this section.
 
-73 ships, 125 fields. Fields: class society, class status, owner, vessel type.
+Status: 46 ships have been queried. The batch is still running in the background for the remaining ships with DNV-fillable gaps, so later results will change these counts. DNV filled 63 fields across 16 ships. 30 queried ships have no DNV record; that means DNV does not hold them, not that a field is wrong.
 
-| Ship | IMO | Group | Fields it could fill | Count |
-|---|---|---|---|---|
-| Four Star | 9280835 | ours | class society, class status, owner, vessel type | 4 |
-| (no name) | 9389708 | tracker | class society, class status, owner | 3 |
-| (no name) | 9196840 | tracker | class society, class status, owner | 3 |
-| (no name) | 9318163 | tracker | class society, class status, owner | 3 |
-| (no name) | 9189354 | tracker | class society, class status, owner | 3 |
-| (no name) | 9218650 | tracker | class society, class status, owner | 3 |
-| (no name) | 9290567 | tracker | class society, class status, owner | 3 |
-| (no name) | 9290555 | tracker | class society, class status, owner | 3 |
-| (no name) | 9389693 | tracker | class society, class status, owner | 3 |
-| (no name) | 9200706 | tracker | class society, class status, owner | 3 |
-| Felixstowe | 9227039 | EconDB | class society, class status, owner | 3 |
-| GSL Alexandra | 9260457 | EconDB | class society, class status, owner | 3 |
-| Jin Xiu He | 9177624 | EconDB | class society, class status, owner | 3 |
-| Madeleine I | 7801855 | EconDB | class society, class status, owner | 3 |
-| Navios Indigo | 9324875 | EconDB | class society, class status, owner | 3 |
-| Phuc Hung | 9122332 | EconDB | class society, class status, owner | 3 |
-| Seaspan Emerald | 9407134 | EconDB | class society, class status, owner | 3 |
-| Shinseto | 9673185 | EconDB | class society, class status, owner | 3 |
-| Synergy Oakland | 9450583 | EconDB | class society, class status, owner | 3 |
-| Tropic Tide | 9039028 | EconDB | class society, class status, owner | 3 |
-| Vinafco 26 | 9138367 | EconDB | class society, class status, owner | 3 |
-| Xian Feng Ju He | 1132290 | EconDB | class society, class status, owner | 3 |
-| ZIM Rotterdam | 9398450 | tracker | class society, class status, owner | 3 |
-| ZIM Shanghai | 9305570 | tracker | class society, class status, owner | 3 |
-| ZIM Yantian | 9305582 | tracker | class society, class status, owner | 3 |
-| Antwerp | 9398448 | ours | class society, class status | 2 |
-| Admiral Mars | 9360984 | EconDB | owner | 1 |
-| Agate | 1100637 | EconDB | owner | 1 |
-| C Hamburg | 9450375 | EconDB | owner | 1 |
-| Colorado | 9973690 | EconDB | owner | 1 |
-| Contship Art | 9664275 | EconDB | owner | 1 |
-| Contship Cup | 9509803 | EconDB | owner | 1 |
-| Contship Era | 9507702 | EconDB | owner | 1 |
-| Crystal A | 9799915 | EconDB | owner | 1 |
-| EA Breeze | 9366512 | EconDB | owner | 1 |
-| Garnet | 1100649 | EconDB | owner | 1 |
-| Glory Guangzhou | 9741982 | EconDB | owner | 1 |
-| Green Earth | 9865984 | EconDB | owner | 1 |
-| Haian Alfa | 9967043 | EconDB | owner | 1 |
-| He Jin | 9138252 | EconDB | owner | 1 |
-| Infinity | 9730866 | EconDB | owner | 1 |
-| Jona Sophie | 9144718 | EconDB | owner | 1 |
-| Kanway Fortune | 9923968 | EconDB | owner | 1 |
-| Loncomilla | 9437385 | EconDB | owner | 1 |
-| Mackenzie | 9973688 | EconDB | owner | 1 |
-| Marla Tiger | 9932933 | EconDB | owner | 1 |
-| Marti Cloud | 9477359 | EconDB | owner | 1 |
-| Medkon Perla | 9366457 | EconDB | owner | 1 |
-| Melina | 9401075 | EconDB | owner | 1 |
-| MTT Bangkok | 9974230 | EconDB | owner | 1 |
-| Navios Amarillo | 9324849 | EconDB | owner | 1 |
-| New Mingzhou 68 | 9751755 | EconDB | owner | 1 |
-| Oceana | 9634684 | EconDB | owner | 1 |
-| OCEANA | 9667095 | EconDB | owner | 1 |
-| Oleander | 9827334 | EconDB | owner | 1 |
-| Pacific Grace | 9154828 | EconDB | owner | 1 |
-| PACIFIC TRADER | 9403839 | EconDB | owner | 1 |
-| Pontresina | 9334521 | EconDB | owner | 1 |
-| Porto | 9481520 | EconDB | owner | 1 |
-| Seaboard Ranger | 9383297 | EconDB | owner | 1 |
-| Seamaster | 9625920 | EconDB | owner | 1 |
-| SL Falcon | 9395020 | EconDB | owner | 1 |
-| SL Hawk | 9395111 | EconDB | owner | 1 |
-| Spyros V | 9453365 | EconDB | owner | 1 |
-| ST. John | 9634646 | EconDB | owner | 1 |
-| Tiger Gaucho | 9405100 | EconDB | owner | 1 |
-| Tiger Plata | 9744685 | EconDB | owner | 1 |
-| TVL Keelung | 9698381 | EconDB | owner | 1 |
-| Tzini | 9625906 | EconDB | owner | 1 |
-| Xin An | 9941104 | EconDB | owner | 1 |
-| Zhong Gu Lan Zhou | 9938949 | EconDB | owner | 1 |
-| Zhong Gu XI An | 9938951 | EconDB | owner | 1 |
-| Zoi | 9216987 | EconDB | owner | 1 |
+| Ship | IMO | Group | Fields filled | Count | Values from the DNV record |
+|---|---|---|---|---|---|
+| Synergy Oakland | 9450583 | EconDB | builder / yard, class society, class status, deadweight, manager (register), owner | 6 | builder / yard: Samsung Heavy Industries Co., Ltd., - Koje Shipyard; class society: DNV; class status: In DNV Class; deadweight: 50500 t; manager (register): Eurobulk Ltd.; owner: Oakland Shipping Ltd |
+| (no name) | 9290567 | tracker | builder / yard, class society, class status, manager (register), owner | 5 | builder / yard: Samsung Heavy Industries Co., Ltd. - Geoje Shipyard; class society: DNV; class status: In DNV Class; manager (register): CPO Containerschiffreederei (GmbH & Co.) KG; owner: Kommanditgesellschaft MS "SANTA LORETTA" Offen Reederei GmbH & Co. |
+| (no name) | 9290555 | tracker | builder / yard, class society, class status, manager (register), owner | 5 | builder / yard: Samsung Heavy Industries Co., Ltd. - Geoje Shipyard; class society: DNV; class status: In DNV Class; manager (register): CPO Containerschiffreederei (GmbH & Co.) KG; owner: Kommanditgesellschaft MS "SANTA LINEA" Offen Reederei GmbH & Co. |
+| Navios Indigo | 9324875 | EconDB | builder / yard, class society, class status, deadweight, owner | 5 | builder / yard: Dalian Shipyard Co., Ltd.; class society: DNV; class status: In DNV Class; deadweight: 50608 t; owner: Isolde Shipping Inc. |
+| (no name) | 9389708 | tracker | builder / yard, class society, class status, owner | 4 | builder / yard: Samsung Heavy Industries Co., Ltd. - Koje Shipyard; class society: DNV; class status: In DNV Class; owner: Continent Marine Inc. |
+| (no name) | 9389693 | tracker | builder / yard, class society, class status, owner | 4 | builder / yard: Samsung Heavy Industries Co., Ltd. - Koje Shipyard; class society: DNV; class status: In DNV Class; owner: Balticsea Marine Inc. |
+| (no name) | 9200706 | tracker | builder / yard, class society, class status, owner | 4 | builder / yard: Hanjin Heavy Industries Co., Ltd.; class society: DNV; class status: In DNV Class; owner: Conti Croce Schiffahrts-GmbH & Co. KG MS "CONTI FREMANTLE" |
+| Felixstowe | 9227039 | EconDB | builder / yard, class society, class status, owner | 4 | builder / yard: Samsung Heavy Industries Co. Ltd.,; class society: DNV; class status: In DNV Class; owner: Miki Kisen Inc. / N.T. Shipping S.A. |
+| Seaspan Emerald | 9407134 | EconDB | builder / yard, class society, class status, owner | 4 | builder / yard: Hyundai Heavy Industries Co., Ltd.; class society: DNV; class status: In DNV Class; owner: Seaspan 1970 Pte. Ltd. |
+| ZIM Shanghai | 9305570 | tracker | builder / yard, class society, class status, owner | 4 | builder / yard: Hyundai Heavy Ind. Co., Ltd.; class society: DNV; class status: In DNV Class; owner: Rena Maritime Corp. |
+| ZIM Yantian | 9305582 | tracker | builder / yard, class society, class status, owner | 4 | builder / yard: Hyundai Heavy Ind. Co., Ltd.; class society: DNV; class status: In DNV Class; owner: Marina Maritime Corp. |
+| Agate | 1100637 | EconDB | builder / yard, manager (register), owner | 3 | builder / yard: HJ Shipbuilding & Construction Co., Ltd.; manager (register): Oceanroutes Management Inc.; owner: Coralie Owning Company Limited |
+| Colorado | 9973690 | EconDB | builder / yard, manager (register), owner | 3 | builder / yard: HJ Shipbuilding & Construction Co., Ltd.; manager (register): Wilhelmsen Ahrenkiel Ship Management GmbH & Co. KG; owner: MPC ECOBOX OPCO 6 GmbH & Co. KG |
+| Garnet | 1100649 | EconDB | builder / yard, manager (register), owner | 3 | builder / yard: HJ Shipbuilding & Construction Co., Ltd.; manager (register): Oceanroutes Management Inc.; owner: Sylvia Owning Company Limited |
+| Mackenzie | 9973688 | EconDB | builder / yard, manager (register), owner | 3 | builder / yard: HJ Shipbuilding & Construction Co., Ltd.; manager (register): Wilhelmsen Ahrenkiel Ship Management GmbH & Co. KG; owner: MPC ECOBOX OPCO 5 GmbH & Co. KG |
+| C Hamburg | 9450375 | EconDB | builder / yard, owner | 2 | builder / yard: Hyundai Heavy Industries Co., Ltd.; owner: Oceancarrier (No 3) Corp |
+
+### Lloyd's Register public search (run)
+
+All 73 ships in this section were searched by IMO, at 10-second spacing. The search returned a record for 2 ships, filling 6 fields. The other 71 ships returned no record. That includes most of the DNV-classed ships, which is consistent with their class being DNV. The search covers only ships Lloyd's holds in its public index, so a missing record does not prove a ship is unclassed by Lloyd's.
+
+| Ship | IMO | Group | Fields filled | Count | Values from the Lloyd's record |
+|---|---|---|---|---|---|
+| TAMPA I | 9196840 | tracker | class society, class status, owner | 3 | class society: Lloyd's Register; class status: Classed; owner: Achilleas Maritime Corp |
+| QINGDAO STAR | 9318163 | tracker | class society, class status, owner | 3 | class society: Lloyd's Register; class status: Classed; owner: Adrian Marine Inc-LIB |
 
 ### VesselFinder
 
@@ -411,38 +365,7 @@ Deadweight counts for VesselFinder and PSIX are provisional. The VesselFinder re
 | Xin An | 9941104 | EconDB | deadweight | 1 |
 | ZIM Canada | 9945485 | ours | deadweight | 1 |
 
-### DNV public search
-
-26 ships, 52 fields. Fields: class society, class status.
-
-| Ship | IMO | Group | Fields it could fill | Count |
-|---|---|---|---|---|
-| (no name) | 9389708 | tracker | class society, class status | 2 |
-| (no name) | 9196840 | tracker | class society, class status | 2 |
-| (no name) | 9318163 | tracker | class society, class status | 2 |
-| (no name) | 9189354 | tracker | class society, class status | 2 |
-| (no name) | 9218650 | tracker | class society, class status | 2 |
-| (no name) | 9290567 | tracker | class society, class status | 2 |
-| (no name) | 9290555 | tracker | class society, class status | 2 |
-| (no name) | 9389693 | tracker | class society, class status | 2 |
-| (no name) | 9200706 | tracker | class society, class status | 2 |
-| Antwerp | 9398448 | ours | class society, class status | 2 |
-| Felixstowe | 9227039 | EconDB | class society, class status | 2 |
-| Four Star | 9280835 | ours | class society, class status | 2 |
-| GSL Alexandra | 9260457 | EconDB | class society, class status | 2 |
-| Jin Xiu He | 9177624 | EconDB | class society, class status | 2 |
-| Madeleine I | 7801855 | EconDB | class society, class status | 2 |
-| Navios Indigo | 9324875 | EconDB | class society, class status | 2 |
-| Phuc Hung | 9122332 | EconDB | class society, class status | 2 |
-| Seaspan Emerald | 9407134 | EconDB | class society, class status | 2 |
-| Shinseto | 9673185 | EconDB | class society, class status | 2 |
-| Synergy Oakland | 9450583 | EconDB | class society, class status | 2 |
-| Tropic Tide | 9039028 | EconDB | class society, class status | 2 |
-| Vinafco 26 | 9138367 | EconDB | class society, class status | 2 |
-| Xian Feng Ju He | 1132290 | EconDB | class society, class status | 2 |
-| ZIM Rotterdam | 9398450 | tracker | class society, class status | 2 |
-| ZIM Shanghai | 9305570 | tracker | class society, class status | 2 |
-| ZIM Yantian | 9305582 | tracker | class society, class status | 2 |
+VesselFinder rerun complete: all 76 ships in the rerun returned a numeric deadweight (the earlier parse read every deadweight as a unit label). Two ships were checked separately. ZIM Canada (9945485) returned 132069 dwt. Four Star (9280835) returned 66597 dwt and Container Ship, but GISIS records it broken up on 2019-04-20, so that VesselFinder listing is stale and should not be used.
 
 ### US Coast Guard PSIX
 
