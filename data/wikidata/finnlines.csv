@@ -1,0 +1,18 @@
+fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
+Finnlines,Finnlines,IMO 9010163,9010163,266262000,Sweden,,,1995,,,183,32534,,,https://www.wikidata.org/wiki/Q10573065
+Finnlines,Finnlines,Finntrader,9017769,266239000,Sweden,,,1995,,,183,32534,,,https://www.wikidata.org/wiki/Q1418265
+Finnlines,Finnlines,Finnfellow,9145164,230637000,Finland,,,2000,,,188.30,33724,,,https://www.wikidata.org/wiki/Q10573063
+Finnlines,Finnlines,Finnpulp,9212644,230643000,Finland,,,2002,,,187.06,25732,11170,,https://www.wikidata.org/wiki/Q15622493
+Finnlines,Finnlines,Finnmill,9212656,230642000,Finland,,,2002,,,186,25732,,,https://www.wikidata.org/wiki/Q15622492
+Finnlines,Finnlines,M/S Finnstar,9319442,230981000,Finland,,,2006,,,219,45923,,,https://www.wikidata.org/wiki/Q11880143
+Finnlines,Finnlines,Finnmaid,9319466,230982000,Finland,,,2006,,,219,45923,,,https://www.wikidata.org/wiki/Q47292560
+Finnlines,Finnlines,M/S Finnswan,9336256,230671000,Finland,,,2007,,,216,45923,,,https://www.wikidata.org/wiki/Q4357380
+Finnlines,Finnlines,M/S Finnlady,9336268,230987000,Finland,,,2007,,,219,45923,,,https://www.wikidata.org/wiki/Q15622490
+Finnlines,Finnlines,Finnbreeze,9468889,230617000,Finland,,,2011,,,217.6,33816,14509,,https://www.wikidata.org/wiki/Q105768589
+Finnlines,Finnlines,Finnsea,9468891,230618000,Finland,,,2011,,,188,28002,,,https://www.wikidata.org/wiki/Q52379480
+Finnlines,Finnlines,Finntide,9468920,,Finland,,,2012,,,217.6,33816,,,https://www.wikidata.org/wiki/Q83640069
+Finnlines,Finnlines,Finnwave,9468932,230632000,Finland,,,2012,,,217.7,33816,14509,,https://www.wikidata.org/wiki/Q105768591
+Finnlines,Finnlines,IMO 9856830,9856830,,Finland,,,2022,,,,60515,,,https://www.wikidata.org/wiki/Q138794710
+Finnlines,Finnlines,IMO 9856854,9856854,,Finland,,,2022,,,,60515,,,https://www.wikidata.org/wiki/Q140784801
+Finnlines,Finnlines,Finnsirius,9902419,230703000,Finland,,,2023,,,235.6,65692,,,https://www.wikidata.org/wiki/Q114081629
+Finnlines,Finnlines,Finncanopus,9902421,,Finland,,,2023,,,235,64600,,,https://www.wikidata.org/wiki/Q124461314

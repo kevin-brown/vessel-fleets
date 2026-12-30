@@ -1,0 +1,51 @@
+fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,RFA Empire Gull,5103704,,,,,,,,,,,,https://www.wikidata.org/wiki/Q7276464
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,RFA Orangeleaf,5264041,,United Kingdom,,,1955,,,169.6,,,,https://www.wikidata.org/wiki/Q7276508
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,RFA Pearleaf,5272593,,Saudi Arabia,,,1960,,,173.13,,,,https://www.wikidata.org/wiki/Q7276509
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,RFA Plumleaf,5279979,,United Kingdom,,,1960,,,170.69,,,,https://www.wikidata.org/wiki/Q7276510
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,RFA Reliant,5292646,,United Kingdom,,,1954,,,142.91,,,,https://www.wikidata.org/wiki/Q7276515
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,RFA Tidereach,5361021,,United Kingdom,,,1955,,,177.76,,,,https://www.wikidata.org/wiki/Q7276548
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,RFA Sir Lancelot,5413642,,United Kingdom,,,1964,,,125.61,,,,https://www.wikidata.org/wiki/Q7276534
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,RFA Olwen,6418572,,,,,1965,,,197.52,,,,https://www.wikidata.org/wiki/Q7276505
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,RFA Olmeda,6501331,,,,,1964,,,197.52,,,,https://www.wikidata.org/wiki/Q7276501
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,RFA Olna,6519467,,,,,1966,,,197.52,,,,https://www.wikidata.org/wiki/Q7276503
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,RFA Sir Bedivere,6617154,710482000,United Kingdom,,,1967,,,138,,,,https://www.wikidata.org/wiki/Q1784797
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,RFA Sir Geraint,6707894,,United Kingdom,,,1967,,,125.58,,,,https://www.wikidata.org/wiki/Q7276532
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,RFA Stromness,6709787,,United States,,,1967,,,,,,,https://www.wikidata.org/wiki/Q7276543
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,RFA Regent,6712112,,,,,1967,,,195.1,,,,https://www.wikidata.org/wiki/Q7276512
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,RFA Resource,6717423,,United Kingdom,,,1967,,,,,,,https://www.wikidata.org/wiki/Q7276516
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,RFA Sir Percivale,6728642,,,,,1968,,,126.02,,,,https://www.wikidata.org/wiki/Q7276536
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,RFA Engadine,6800684,,United Kingdom,,,1967,,,133.41,,,,https://www.wikidata.org/wiki/Q7276466
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,RFA Green Rover,6923034,,United Kingdom,,,1969,,,140.62,,,,https://www.wikidata.org/wiki/Q4264489
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,RFA Brambleleaf,7342029,,,,,1980,,,170.69,,,,https://www.wikidata.org/wiki/Q7276437
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,RFA Bayleaf,7342031,,United Kingdom,,,1982,,,,,,,https://www.wikidata.org/wiki/Q7276429
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,RFA Fort Austin,7342938,233261000,United Kingdom,,,1979,,,185.1,,,,https://www.wikidata.org/wiki/Q7276468
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,RFA Diligence,7814448,234084000,United Kingdom,,,1981,,,,,,,https://www.wikidata.org/wiki/Q7276450
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,RFA Oakleaf,7915814,,United Kingdom,,,1981,,,,,,,https://www.wikidata.org/wiki/Q7276497
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,RFA Fort Victoria,8606032,233135000,United Kingdom,,,1993,,,203,28821,,,https://www.wikidata.org/wiki/Q2124157
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,RFA Wave Knight,9168594,235491000,United Kingdom,,,2002,,,196.3,23294,,,https://www.wikidata.org/wiki/Q7276556
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,RFA Wave Ruler,9168609,235519000,United Kingdom,,,2003,,,196.3,23294,,,https://www.wikidata.org/wiki/Q7276564
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,HMAS Choules,9240756,503688000,Australia,,,2006,,,176.6,23569,,,https://www.wikidata.org/wiki/Q3935946
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,RFA Lyme Bay,9240768,235051012,United Kingdom,,,2007,,,177,23569,,,https://www.wikidata.org/wiki/Q7276486
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,RFA Mounts Bay,9240770,232697000,United Kingdom,,,2006,,,176.6,23569,,,https://www.wikidata.org/wiki/Q7276492
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,RFA Cardigan Bay,9240782,232779000,United Kingdom,,,2006,,,176.6,23569,,,https://www.wikidata.org/wiki/Q7276440
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,Stirling Castle,9630535,257245000,Cyprus,2023,,2013,,,97,5840,,,https://www.wikidata.org/wiki/Q19380785
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,RFA Tidespring,9655535,235109357,United Kingdom,,,2017,,,200.9,29324,,,https://www.wikidata.org/wiki/Q29119496
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,RFA Tiderace,9655547,235109337,United Kingdom,,,2018,,,201,29324,,,https://www.wikidata.org/wiki/Q41008801
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,RFA Tidesurge,9655559,235109338,United Kingdom,,,2018,,,200.9,29324,,,https://www.wikidata.org/wiki/Q41008714
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,RFA Tideforce,9655561,235109339,United Kingdom,,,,,,200.9,29324,,,https://www.wikidata.org/wiki/Q55063326
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,RFA Proteus,9792539,232047056,United Kingdom,2023,,2019,,,98.1,6133,,,https://www.wikidata.org/wiki/Q101928876
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,RFA Arndale,,,United Kingdom,,,,,,,,,,https://www.wikidata.org/wiki/Q11658359
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,RFA Fortol,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q131308300
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,RFA Rapidol,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q131308303
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,RFA Darkdale,,,United Kingdom,,,,,,,,,,https://www.wikidata.org/wiki/Q20870326
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,RFA Abbeydale,,,United Kingdom,,,,,,,,,,https://www.wikidata.org/wiki/Q7276419
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,RFA Aldersdale,,,United Kingdom,,,,,,,,,,https://www.wikidata.org/wiki/Q7276420
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,RFA Bacchus,,,United Kingdom,,,,,,,,,,https://www.wikidata.org/wiki/Q7276424
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,RFA Bishopdale,,,United Kingdom,,,,,,,,,,https://www.wikidata.org/wiki/Q7276432
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,RFA Broomdale,,,United Kingdom,,,,,,,,,,https://www.wikidata.org/wiki/Q7276438
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,RFA Cedardale,,,United Kingdom,,,,,,,,,,https://www.wikidata.org/wiki/Q7276441
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,RFA Echodale,,,United Kingdom,,,,,,,,,,https://www.wikidata.org/wiki/Q7276454
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,RFA King Salvor,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q7276484
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,RFA Tarbatness,,,United Kingdom,,,1967,,,,,,,https://www.wikidata.org/wiki/Q7276546
+Royal Fleet Auxiliary,Royal Fleet Auxiliary,RFA Wave Laird,,,United Kingdom,,,,,,,,,,https://www.wikidata.org/wiki/Q7276560

@@ -1,0 +1,15 @@
+fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
+TUI Cruises,TUI Cruises,MS Crown iris,8814744,370610000,Panama,,,1992,,,216,32396,,,https://www.wikidata.org/wiki/Q1678044
+TUI Cruises,TUI Cruises,Marella Discovery 2,9070620,311378000,The Bahamas,,,1995,,,264.26,69472,5200,,https://www.wikidata.org/wiki/Q2438583
+TUI Cruises,TUI Cruises,Marella Explorer 2,9072446,249054000,Malta,2019,,1995,,,246.50,72458,,,https://www.wikidata.org/wiki/Q655030
+TUI Cruises,TUI Cruises,Marella Explorer,9106297,249051000,Malta,2018,,1996,,,263.90,76998,6500,,https://www.wikidata.org/wiki/Q1917950
+TUI Cruises,TUI Cruises,Marella Voyager,9106302,249053000,Malta,2023,,1997,,,264,77713,9600,,https://www.wikidata.org/wiki/Q1474724
+TUI Cruises,TUI Cruises,Mein Schiff 3,9641730,229090000,Malta,,,2014,,,295,99700,7900,,https://www.wikidata.org/wiki/Q16323072
+TUI Cruises,TUI Cruises,Mein Schiff 4,9678408,229678000,Malta,,,2015,,,295,99500,7900,,https://www.wikidata.org/wiki/Q16854668
+TUI Cruises,TUI Cruises,Mein Schiff 5,9753193,256235000,Malta,,,2016,,,293.6,99500,7900,,https://www.wikidata.org/wiki/Q20827495
+TUI Cruises,TUI Cruises,Mein Schiff 6,9753208,249660000,Malta,,,2017,,,295,99500,7900,,https://www.wikidata.org/wiki/Q30014853
+TUI Cruises,TUI Cruises,Mein Schiff 1,9783564,248513000,Malta,,,2018,,,317.5,111554,7900,,https://www.wikidata.org/wiki/Q52213820
+TUI Cruises,TUI Cruises,Mein Schiff 2,9783576,248956000,,,,2019,,,315.7,111500,,,https://www.wikidata.org/wiki/Q60898083
+TUI Cruises,TUI Cruises,Mein Schiff 7,9851189,256750000,Malta,,,2024,,,315.7,112982,,,https://www.wikidata.org/wiki/Q124485480
+TUI Cruises,TUI Cruises,Mein Schiff Relax,9862657,249129000,Malta,,,2025,,,332.63,157651,,,https://www.wikidata.org/wiki/Q127506035
+TUI Cruises,TUI Cruises,Mein Schiff Flow,9862669,249712000,Malta,,,2026,,,,,,,https://www.wikidata.org/wiki/Q141248921

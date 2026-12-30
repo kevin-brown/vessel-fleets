@@ -1,0 +1,74 @@
+fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
+Royal Navy,Royal Navy,HMS Vanguard,4666199,,United Kingdom,1993,,1993,,,149.9,,,,https://www.wikidata.org/wiki/Q1565648
+Royal Navy,Royal Navy,HMS Cutlass,4764159,232035463,United Kingdom,2022,,2022,,,19,,,,https://www.wikidata.org/wiki/Q109827119
+Royal Navy,Royal Navy,HMS Ledbury,4906587,234607000,United Kingdom,1981,,1981,,,60,,,,https://www.wikidata.org/wiki/Q5633092
+Royal Navy,Royal Navy,HMS Cattistock,4906599,234580000,United Kingdom,1982,,1982,,,60,625,,,https://www.wikidata.org/wiki/Q5631812
+Royal Navy,Royal Navy,HMS Brocklesby,4906616,234577000,United Kingdom,1983,,1982,,,60,625,,,https://www.wikidata.org/wiki/Q5631690
+Royal Navy,Royal Navy,HMS Middleton,4906654,232311966,United Kingdom,1984,,2008,,,60,,,,https://www.wikidata.org/wiki/Q5633383
+Royal Navy,Royal Navy,HMS Bangor,4906783,234567000,United Kingdom,2000,,2000,,,52.5,,,,https://www.wikidata.org/wiki/Q5631495
+Royal Navy,Royal Navy,HMS Daring,4907749,234585000,United Kingdom,2009,,2009,,,152,10129,,,https://www.wikidata.org/wiki/Q3500597
+Royal Navy,Royal Navy,HMS Dauntless,4907751,234586000,United Kingdom,2010,,2010,,,152.4,10129,,,https://www.wikidata.org/wiki/Q3643936
+Royal Navy,Royal Navy,HMS Diamond,4907763,234569000,United Kingdom,2011,,2010,,,152.4,10129,,,https://www.wikidata.org/wiki/Q5632131
+Royal Navy,Royal Navy,HMS Dragon,4907866,235053408,United Kingdom,2012,,2010,,,152.4,10129,,,https://www.wikidata.org/wiki/Q3782091
+Royal Navy,Royal Navy,HMS Defender,4907878,235053421,United Kingdom,2013,,2011,,,152.4,10129,,,https://www.wikidata.org/wiki/Q5632099
+Royal Navy,Royal Navy,HMS Duncan,4907880,235053411,United Kingdom,2013,,2013,,,152.4,,,,https://www.wikidata.org/wiki/Q5632224
+Royal Navy,Royal Navy,HMS Queen Elizabeth,4907892,235107775,United Kingdom,2017,,2020,,,280,,,,https://www.wikidata.org/wiki/Q1444474
+Royal Navy,Royal Navy,HMS Prince of Wales,4907907,235118002,United Kingdom,2019,,2019,,,280,,,,https://www.wikidata.org/wiki/Q1565207
+Royal Navy,Royal Navy,HMS Astute,4908432,,United Kingdom,2010,,2010,,,97,,,,https://www.wikidata.org/wiki/Q1236027
+Royal Navy,Royal Navy,HMS Ambush,4908444,,United Kingdom,2013,,2013,,,97,,,,https://www.wikidata.org/wiki/Q4352515
+Royal Navy,Royal Navy,HMS Artful,4908456,,United Kingdom,2016,,2015,,,97,,,,https://www.wikidata.org/wiki/Q4352397
+Royal Navy,Royal Navy,HMS Hurworth,8401509,234600000,United Kingdom,1985,,1986,,,38,384,,,https://www.wikidata.org/wiki/Q5632833
+Royal Navy,Royal Navy,HMS Ranger,8937845,232696000,United Kingdom,1988,,1988,,,20.8,100,,,https://www.wikidata.org/wiki/Q5633987
+Royal Navy,Royal Navy,HMS Pursuer,8937895,235010470,United Kingdom,1988,,1988,,,20.8,,,,https://www.wikidata.org/wiki/Q5633922
+Royal Navy,Royal Navy,HMS Somerset,8949680,234635000,United Kingdom,1996,,1996,,,133,,,,https://www.wikidata.org/wiki/Q5634380
+Royal Navy,Royal Navy,HMS Sutherland,8949707,234639000,United Kingdom,1997,,1997,,,133,,,,https://www.wikidata.org/wiki/Q5634528
+Royal Navy,Royal Navy,HMS Kent,8949719,234606000,United Kingdom,2000,,2000,,,275.0,,,,https://www.wikidata.org/wiki/Q5632986
+Royal Navy,Royal Navy,HMS St Albans,8949721,234638000,United Kingdom,2002,,2002,,,133,,,,https://www.wikidata.org/wiki/Q5634430
+Royal Navy,Royal Navy,HMS Portland,8949733,234627000,United Kingdom,2001,,2001,,,133,,,,https://www.wikidata.org/wiki/Q5633846
+Royal Navy,Royal Navy,HMS Scott,9127289,233844000,United Kingdom,1997,,1997,,,131,9498,,,https://www.wikidata.org/wiki/Q5634251
+Royal Navy,Royal Navy,HMS Tracker,9179517,235009960,United Kingdom,1998,,1998,,,20.8,,,,https://www.wikidata.org/wiki/Q5634668
+Royal Navy,Royal Navy,HMS Protector,9233997,235086758,Norway,2011,,2001,,,89,4985,,,https://www.wikidata.org/wiki/Q6719921
+Royal Navy,Royal Navy,HMS Tyne,9261322,234605000,United Kingdom,2003,,2003,,,79.5,,,,https://www.wikidata.org/wiki/Q5634722
+Royal Navy,Royal Navy,HMS Severn,9261334,234623000,United Kingdom,2003,,2003,,,75,2109,,,https://www.wikidata.org/wiki/Q5634294
+Royal Navy,Royal Navy,HMS Mersey,9261346,234637000,United Kingdom,2003,,2003,,,79.5,2109,,,https://www.wikidata.org/wiki/Q5633374
+Royal Navy,Royal Navy,Stirling Castle,9630535,257245000,Cyprus,2025,,2013,,,97,5840,,,https://www.wikidata.org/wiki/Q19380785
+Royal Navy,Royal Navy,HMS Forth,9752058,232005742,United Kingdom,2018,,2018,,,90.5,2453,,,https://www.wikidata.org/wiki/Q30602795
+Royal Navy,Royal Navy,HMS Medway,9752060,232005753,United Kingdom,2019,,2019,,,90.5,2500,,,https://www.wikidata.org/wiki/Q29578366
+Royal Navy,Royal Navy,HMS Trent,9752072,232003590,United Kingdom,2020,,2020,,,90.5,2500,,,https://www.wikidata.org/wiki/Q30605743
+Royal Navy,Royal Navy,XV Patrick Blackett,9762302,232040743,United Kingdom,,,,,,42,,,,https://www.wikidata.org/wiki/Q113512012
+Royal Navy,Royal Navy,HMS Tamar,9819301,232015652,United Kingdom,2020,,2020,,,90,2453,2084,,https://www.wikidata.org/wiki/Q60749869
+Royal Navy,Royal Navy,HMS Spey,9819313,232015624,United Kingdom,2021,,2021,,,90.5,,,,https://www.wikidata.org/wiki/Q85765349
+Royal Navy,Royal Navy,HMS Bermuda,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q104862414
+Royal Navy,Royal Navy,HMS Barbadoes,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q105393873
+Royal Navy,Royal Navy,HMS Dagger,,232035462,United Kingdom,2022,,2022,,,19,,,,https://www.wikidata.org/wiki/Q110140958
+Royal Navy,Royal Navy,HMS England,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q111936486
+Royal Navy,Royal Navy,HMS Betty,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q111940231
+Royal Navy,Royal Navy,HMS Roebuck,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q111941400
+Royal Navy,Royal Navy,HMS Larke,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q111945211
+Royal Navy,Royal Navy,HMS Saudadoes,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q111947829
+Royal Navy,Royal Navy,HMS Anson,,,United Kingdom,2022,,2022,,,97,,,,https://www.wikidata.org/wiki/Q11707701
+Royal Navy,Royal Navy,HMS Colossus,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q18762726
+Royal Navy,Royal Navy,HMS Victory,,,United Kingdom,1778,,1778,,,69.34,,,,https://www.wikidata.org/wiki/Q213958
+Royal Navy,Royal Navy,HMS Vigilant,,,United Kingdom,1996,,1996,,,149.9,,,,https://www.wikidata.org/wiki/Q2265259
+Royal Navy,Royal Navy,HMS Victorious,,,United Kingdom,1995,,1995,,,149.9,,,,https://www.wikidata.org/wiki/Q2265666
+Royal Navy,Royal Navy,HMS Vengeance,,,United Kingdom,1999,,2001,,,149.9,,,,https://www.wikidata.org/wiki/Q2524872
+Royal Navy,Royal Navy,HMS Cardiff,,,United Kingdom,,,,,,,,,,https://www.wikidata.org/wiki/Q3679255
+Royal Navy,Royal Navy,HMS Magpie,,232015144,United Kingdom,2018,,2018,,,18,,,,https://www.wikidata.org/wiki/Q48816697
+Royal Navy,Royal Navy,HMS Glasgow,,,United Kingdom,,,,,,,,,,https://www.wikidata.org/wiki/Q55396971
+Royal Navy,Royal Navy,HMS Agamemnon,,,United Kingdom,2025,,2022,,,97,,,,https://www.wikidata.org/wiki/Q5631230
+Royal Navy,Royal Navy,HMS Archer,,232002840,United Kingdom,,,,,,19.9,,,,https://www.wikidata.org/wiki/Q5631390
+Royal Navy,Royal Navy,HMS Audacious,,,United Kingdom,2021,,2018,,,97,,,,https://www.wikidata.org/wiki/Q5631457
+Royal Navy,Royal Navy,HMS Biter,,235009860,United Kingdom,1986,,1986,,,20.8,,,,https://www.wikidata.org/wiki/Q5631574
+Royal Navy,Royal Navy,HMS Blazer,,235009870,United Kingdom,1988,,1988,,,20.8,,,,https://www.wikidata.org/wiki/Q5631597
+Royal Navy,Royal Navy,HMS Carnarvon Bay,,,,,,1945,,,,,,,https://www.wikidata.org/wiki/Q5631788
+Royal Navy,Royal Navy,HMS Charger,,235009880,United Kingdom,1988,,1988,,,20.8,,,,https://www.wikidata.org/wiki/Q5631834
+Royal Navy,Royal Navy,HMS Dasher,,235010480,United Kingdom,1988,,1988,,,20.8,,,,https://www.wikidata.org/wiki/Q5632080
+Royal Navy,Royal Navy,HMS Example,,235009890,United Kingdom,1994,,1994,,,20.8,,,,https://www.wikidata.org/wiki/Q5632348
+Royal Navy,Royal Navy,HMS Exploit,,235009900,United Kingdom,1988,,1988,,,20.8,,,,https://www.wikidata.org/wiki/Q5632360
+Royal Navy,Royal Navy,HMS Explorer,,235009910,United Kingdom,1986,,1986,,,20.8,,,,https://www.wikidata.org/wiki/Q5632363
+Royal Navy,Royal Navy,HMS Express,,235009920,United Kingdom,1988,,1988,,,20.8,,,,https://www.wikidata.org/wiki/Q5632365
+Royal Navy,Royal Navy,HMS Hedingham Castle,,,United Kingdom,,,,,,,,,,https://www.wikidata.org/wiki/Q5632749
+Royal Navy,Royal Navy,HMS Puncher,,232002940,United Kingdom,,,1988,,,20.8,,,,https://www.wikidata.org/wiki/Q5633917
+Royal Navy,Royal Navy,HMS Raider,,235009940,United Kingdom,1998,,1998,,,20.8,,,,https://www.wikidata.org/wiki/Q5633968
+Royal Navy,Royal Navy,HMS Smiter,,235009950,United Kingdom,1986,,1986,,,20.8,,,,https://www.wikidata.org/wiki/Q5634357
+Royal Navy,Royal Navy,HMS Trumpeter,,232002978,United Kingdom,1988,,1988,,,20.8,,,,https://www.wikidata.org/wiki/Q5634701

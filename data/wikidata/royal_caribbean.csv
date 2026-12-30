@@ -1,5 +1,4 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
-Royal Caribbean Group,Royal Caribbean Group,Hero of the Seas,1083023,,The Bahamas,,,2027,,,365,250800,21513,,https://www.wikidata.org/wiki/Q139546221
 Royal Caribbean Group,Royal Caribbean Group,Grandeur of the Seas,9102978,311315000,The Bahamas,,,1996,,,279.0,73817,,,https://www.wikidata.org/wiki/Q2635563
 Royal Caribbean Group,Royal Caribbean Group,Enchantment of the Seas,9111802,311733000,The Bahamas,,,1997,,,279.60,82910,,,https://www.wikidata.org/wiki/Q1340017
 Royal Caribbean Group,Royal Caribbean Group,Rhapsody of the Seas,9116864,311805000,The Bahamas,,,1997,,,279,78878,,,https://www.wikidata.org/wiki/Q2016648
@@ -25,7 +24,7 @@ Royal Caribbean Group,Royal Caribbean Group,Ovation of the Seas,9697753,31100039
 Royal Caribbean Group,Royal Caribbean Group,Symphony of the Seas,9744001,311000660,The Bahamas,,,2018,,,361.011,228081,19599,,https://www.wikidata.org/wiki/Q30125043
 Royal Caribbean Group,Royal Caribbean Group,Spectrum of the Seas,9778856,210563000,Cyprus,,,2019,,,347,169379,,,https://www.wikidata.org/wiki/Q62112735
 Royal Caribbean Group,Royal Caribbean Group,Odyssey of the Seas,9795737,311000912,The Bahamas,,,2021,,,348,,,,https://www.wikidata.org/wiki/Q62112747
-Royal Caribbean Group,Royal Caribbean Group,Icon of the Seas,9829930,311001178,The Bahamas,,,2024,,,364.754,248663,21513,,https://www.wikidata.org/wiki/Q111169252
+Royal Caribbean Group,Royal Caribbean Group,Icon of the Seas,9829930,311001178,The Bahamas,,,2023,,,364.754,248663,21513,,https://www.wikidata.org/wiki/Q111169252
 Royal Caribbean Group,Royal Caribbean Group,Star of the Seas,9829942,311001551,The Bahamas,,,2025,,,364.832,248663,20964,,https://www.wikidata.org/wiki/Q123134298
 Royal Caribbean Group,Royal Caribbean Group,Wonder of the Seas,9838345,311001033,The Bahamas,,,2022,,,362.04,235600,17100,,https://www.wikidata.org/wiki/Q101936512
 Royal Caribbean Group,Royal Caribbean Group,Utopia of the Seas,9880001,311001259,The Bahamas,,,2024,,,362.12,236473,17908,,https://www.wikidata.org/wiki/Q111936667

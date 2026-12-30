@@ -1,0 +1,4 @@
+fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
+Hyundai Glovis,Hyundai Glovis,Glovis Solomon,9445409,538005856,Marshall Islands,,,2011,,,232.39,72635,27200,,https://www.wikidata.org/wiki/Q15873651
+Hyundai Glovis,Hyundai Glovis,Rcc Passion,9453107,311048200,The Bahamas,,,2011,,,168.0,36834,11196,,https://www.wikidata.org/wiki/Q105768002
+Hyundai Glovis,Hyundai Glovis,IMO 9706994,9706994,538005981,Marshall Islands,,,2014,,,199.9,59968,20019,,https://www.wikidata.org/wiki/Q104034855

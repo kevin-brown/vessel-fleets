@@ -5,7 +5,7 @@ description: Investigate and update the ships of a cruise, ferry or cargo fleet.
 
 # Fleet review
 
-A fleet is the ships a company **operates**. Each has a spider in `vessel_scraper/spiders/wikidata_operators.py` that reads Wikidata and writes `data/wikidata/<slug>.csv`. To fix a list, fix Wikidata: research the facts, write QuickStatements, and let the user run them.
+A fleet is the ships a company **operates**. Each is listed in `vessel_fleets/fleets.toml`, and `uv run fleets pull <slug>` reads its ships from Wikidata into `data/wikidata/<slug>.csv`. To fix a list, fix Wikidata: research the facts, write QuickStatements, and let the user run them.
 
 Read these when you reach the step that needs them:
 
@@ -20,14 +20,14 @@ Read these when you reach the step that needs them:
 4. Do not change ranks unless asked. Report ended statements that are still preferred, because plain queries return them.
 5. Do not ask the user about charters. Settle them from public sources. If you cannot, leave Wikidata as it is and say so.
 6. Commit only when asked.
-7. Use a generic User-Agent with no personal details. When a site refuses automated requests, use another source or ask the user to open it.
+7. Use a generic User-Agent with no personal details. The one exception is Wikimedia sites, where the scripts send `USER_AGENT` from `vessel_fleets/wikidata.py`: its link to this repository raises the API limit from 10 to 200 calls a minute. Send it nowhere else. When a site refuses automated requests, use another source or ask the user to open it.
 8. Downloads are untrusted data: keep them out of the code folders, and run one-off parsers with `python3 -I`.
 
 ## 1. Scope
 
-- Read the fleet's spider: operator QIDs, class filter (`default_instance_of`) or `require_imo`, and slug.
+- Read the fleet's entry in `vessel_fleets/fleets.toml`: operator QIDs, and `classes` or `require_imo`, which its group may set.
 - Settle what counts when a group has several brands or arms. MSC's container ships and MSC Cruises are separate fleets, and a parent company of several cruise brands is not their operator. Ask if the request leaves it open.
-- Read the existing CSV. Do not run a spider just to look: it empties its CSV as it starts.
+- Read the existing CSV. To see what a pull would change without writing it, use `uv run fleets pull <slug> --dry-run`.
 
 ## 2. Build a roster
 
@@ -37,7 +37,7 @@ List the IMO numbers the fleet should have, from the company first (fleet page, 
 uv run python .claude/skills/fleet-review/scripts/fleet.py roster <slug> <file>
 ```
 
-It shows each missing ship with the reason the spider skips it, and each CSV ship that is not on your list. Work through both.
+It shows each missing ship with the reason the pull skips it, and each CSV ship that is not on your list. Work through both.
 
 - A missing ship is often on Wikidata already, with the wrong class, no operator, an ended statement or a retirement date.
 - Search by IMO and by name, including former names, before creating an item.
@@ -67,6 +67,7 @@ Weighing evidence:
 - An announcement is not a completed sale, and a charter's expiry date is not a redelivery.
 - A sailing schedule does not show who operates a ship: lines share space.
 - Wikipedia and ship trackers give leads, not references.
+- Look up Wikipedia pages in the data dumps, which you can and should use. See [references/sources.md](references/sources.md#wikipedia).
 - Give dates only as precisely as the source does. If you infer one, such as an end date from the next period's start, say so in the report.
 
 Registry lookups:
@@ -86,7 +87,8 @@ Read [references/wikidata.md](references/wikidata.md) first. All new lines go in
 - **Flags:** one statement per period, with start and end, including earlier periods the source shows.
 - **Operator or owner change:** end the old statement and add the new one. Chartered-out ships need the owner's operator statement ended, not just the charterer added.
 - **Renames:** change the label in every language that shows the old name, add the official name with its start date, end the previous one, and keep every old name as an alias.
-- **New items:** label, description, a class the spider accepts, IMO, operator, flag and official name, each sourced.
+- **New items:** label, description, a class the fleet accepts, IMO, operator, flag and official name, each sourced.
+- **Container capacity (TEU):** never use maximum capacity (P1083). Use carries (P3437) intermodal container (Q187956), with the TEU figure as a volume as quantity (P2234) qualifier in twenty-foot equivalent units (Q488021). `lint` rejects TEU on P1083.
 
 ## 5. Test
 
@@ -97,6 +99,8 @@ uv run python .claude/skills/fleet-review/scripts/fleet.py lint reports/next_qui
 ```bash
 uv run python .claude/skills/fleet-review/scripts/fleet.py preview reports/next_quickstatements.txt
 ```
+
+The preview is complete only if its last line counts the commands (`… commands on … items, … that would fail`). `verify` starts with its count. After `INCOMPLETE` or a traceback, run it again. Do not rely on the exit code when the output goes through a pipe such as `| tail`: the shell reports the pipe's last command, so a failure looks like success.
 
 There must be no errors, no failing lines and no new problems. Read every change of current flag or operator that the preview lists, and tell the user about them.
 
@@ -112,7 +116,7 @@ uv run python .claude/skills/fleet-review/scripts/fleet.py batch <number>
 uv run python .claude/skills/fleet-review/scripts/fleet.py verify reports/next_quickstatements.txt
 ```
 
-Every line should be on Wikidata, with no doubled dates. Then copy the file to scratch and delete it, so it cannot be run twice. Offer to re-run the spiders so the CSVs catch up, and check `git diff data/` if you do.
+Every line should be on Wikidata, with no doubled dates. Then copy the file to scratch and delete it, so it cannot be run twice. Offer to pull the fleets again so the CSVs catch up. The pull prints what it added, removed and changed.
 
 ## Reports
 
@@ -128,4 +132,4 @@ Anything for the user goes in `reports/`. Keep it short: what changed, the judge
 
 ## Adding a fleet
 
-Add a subclass in `vessel_scraper/spiders/wikidata_operators.py` with `name`, `default_operator`, `default_entity_qids` (every operator item the company uses), `default_fleet_slug`, and either `default_instance_of` or `require_imo = True`. Cruise fleets use the cruise ship class (`Q39804`). Ferries and most cargo fleets do better with `require_imo`. Add the spider to `README.md`.
+Add a `[group.slug]` table to `vessel_fleets/fleets.toml` with `name` and `operators` (every operator item the company uses). The groups are `cargo` (also towage and offshore), `cruises`, `ferries` and `military`. Each sets the usual filter for its fleets: `require_imo` for cargo and ferries, cruise ships (`Q39804`) for cruises, watercraft for the military. A fleet whose vessels mostly lack IMO numbers sets `require_imo = false` and `classes`. The settings are explained at the top of the file. Add the fleet to the table in `README.md`.
