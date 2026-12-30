@@ -1,0 +1,2 @@
+Q10335143|P879|"A 527"|S854|"https://web.archive.org/web/20180419205757/http://www.hidrografico.pt/n.r.p.-comandante-almeida-carvalho-a-527-1950-1963.php"|S1476|pt:"N.R.P. Comandante Almeida Carvalho (A 527) (1950-1963)"|S813|+2026-12-30T00:00:00Z/11
+Q10335143|P137|Q588089|S854|"https://web.archive.org/web/20180419205757/http://www.hidrografico.pt/n.r.p.-comandante-almeida-carvalho-a-527-1950-1963.php"|S1476|pt:"N.R.P. Comandante Almeida Carvalho (A 527) (1950-1963)"|S813|+2026-12-30T00:00:00Z/11
