@@ -155,3 +155,4 @@ Q5632881|P793|Q596643|S854|"https://uboat.net/allies/warships/ship/5478.html"|S8
 Q5632881|P289|Q1381563|S854|"https://www.navsource.net/archives/06/525.htm"|S813|+2026-12-30T00:00:00Z/11
 Q5632881|P137|Q172771|S854|"https://uboat.net/allies/warships/ship/5478.html"|S813|+2026-12-30T00:00:00Z/11
 Q5632881|P31|Q1499623|S854|"https://www.navsource.net/archives/06/525.htm"|S813|+2026-12-30T00:00:00Z/11
+Q5632881|P289|Q3793595|S854|"https://uboat.net/allies/warships/class/234.html"|S813|+2026-12-30T00:00:00Z/11
