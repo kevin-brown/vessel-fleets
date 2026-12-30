@@ -618,7 +618,7 @@ Ships on our list with ZIM in their name, where Wikidata has no current ZIM oper
 | 9290567 | ZIM Hong Kong (Santa Loretta) | Q6717715 | Q57315799 | KG MS "Santa Loretta" | Open. German single-ship KG |
 | 9305570 | ZIM Shanghai | Q1024166 | Q2677734 | Rena Maritime Corp. | Open. MRV 2024 names ZIM; no operator source |
 | 9305582 | ZIM Yantian | Q52375137 | Q2677734 | Marine Maritime Corp. | Open. MRV 2024 names ZIM; no operator source |
-| 9318163 | ZIM Qingdao Star | Q105764351 | none | Konza Shipping | Open |
+| 9318163 | ZIM Qingdao Star | Q105764351 | none | Konza Shipping | In batch: ZIM 2006–2023, ship-db |
 | 9322322 | ZIM Shekou | Q83488955 | none | Bank Circus Maritime | Open |
 | 9389693 | ZIM Kingston | Q85978601 | Q30642747 | Balticsea Marine Inc. | Open |
 | 9395927 | ZIM Carmel | Q84264552 | none | Proteus Shiptrade S.A. | Open |
@@ -646,3 +646,4 @@ Ships on our list with ZIM in their name, where Wikidata has no current ZIM oper
 | 9963231 | ZIM Scorpio | Solt Holding Liberia 30 S.A. | Open. Item needed |
 | 9973688 | ZIM Mackenzie | MPC Container Ships ASA | Open. Item needed |
 | 9973690 | ZIM Colorado | MPC Container Ships ASA | Open. Item needed |
+- **ZIM Qingdao / Qingdao Star (Q105764351, IMO 9318163):** the item carries IMO 9318163, so it is confirmed. The batch adds ZIM as operator from 2006 to 2023, sourced to the ship-db page (wbn_nr=DNSDC42509010E). That page lists the ZIM Qingdao name for 2006–2023 and Qingdao Star from 2023.
