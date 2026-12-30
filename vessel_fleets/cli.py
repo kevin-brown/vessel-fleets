@@ -81,9 +81,12 @@ def collect(wikidata, fleet, listed=(), former=False):
             by_imo[found["imo"]] = entity["id"]
         rows[entity["id"]] = found
 
-    flags = wikidata.labels({r["flag"] for r in rows.values() if r["flag"]})
+    names = wikidata.labels({
+        r[field] for r in rows.values() for field in ("operator", "flag") if r[field]
+    })
     for found in rows.values():
-        found["flag"] = flags.get(found["flag"])
+        for field in ("operator", "flag"):
+            found[field] = names.get(found[field])
     # By IMO number, then the ships without one by link address.
     order = sorted(rows, key=lambda q: (not rows[q]["imo"], rows[q]["imo"] or "", q))
     return {q: rows[q] for q in order}, skipped

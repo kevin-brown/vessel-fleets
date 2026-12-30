@@ -136,7 +136,8 @@ To add a fleet, add a table to [`vessel_fleets/fleets.toml`](vessel_fleets/fleet
 
 | Field | Meaning |
 |---|---|
-| `fleet` / `operator` | operator name the vessel was listed under |
+| `fleet` | name of the fleet, the same on every row |
+| `operator` | English name of the ship's operator (`P137`) on Wikidata. Only the fleet's own items count; with several, it is chosen like the flag |
 | `ship_name` | vessel name: the current official name (`P1448`, chosen like the flag, preferring English or multilingual), or the item's label when there is none |
 | `imo` | IMO ship number |
 | `mmsi` | MMSI |
