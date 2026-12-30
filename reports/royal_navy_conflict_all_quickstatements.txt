@@ -5,7 +5,7 @@
 -STATEMENT|Q5478533$AA64A56D-0DF9-4C99-8206-B8CE9A568E08
 -STATEMENT|Q5634356$FF216714-907B-4025-902A-A879E98E3D26
 Q5634422|P879|"D 65"|P580|+1948-00-00T00:00:00Z/9|S854|"https://web.archive.org/web/20260117202152/http://www.navypedia.org/ships/uk/brit_dd_battle_1.htm"|S813|+2026-12-30T00:00:00Z/11
--STATEMENT|Q5634425$BF7BCF9C-424D-45B9-B2FD-609F0D665341
+Q5634425|P879|"D 18"|P580|+1948-00-00T00:00:00Z/9|S854|"https://web.archive.org/web/20260117202152/http://www.navypedia.org/ships/uk/brit_dd_battle_1.htm"|S813|+2026-12-30T00:00:00Z/11
 -STATEMENT|Q16222774$254DF459-8B2E-4245-8753-17A674472D16
 -STATEMENT|Q5635005$D6A184B3-B08D-4C19-9A0E-A2AEC3A6DDCD
 -STATEMENT|Q11861066$215D0FAC-548B-43EE-9AB5-5D1D9670B881
@@ -359,3 +359,12 @@ Q5634422|P2561|mul:"HMS St. James"|S854|"https://uboat.net/allies/warships/ship/
 Q5634422|P879|"R 65"|P582|+1948-00-00T00:00:00Z/9|S854|"https://web.archive.org/web/20260117202152/http://www.navypedia.org/ships/uk/brit_dd_battle_1.htm"|S813|+2026-12-30T00:00:00Z/11
 Q5634422|P730|+1961-03-00T00:00:00Z/10|S854|"https://web.archive.org/web/20260117202152/http://www.navypedia.org/ships/uk/brit_dd_battle_1.htm"|S813|+2026-12-30T00:00:00Z/11
 Q5634422|P137|Q172771|P582|+1961-03-00T00:00:00Z/10|S854|"https://web.archive.org/web/20260117202152/http://www.navypedia.org/ships/uk/brit_dd_battle_1.htm"|S813|+2026-12-30T00:00:00Z/11
+Q5634425|P793|Q14592615|S854|"https://uboat.net/allies/warships/ship/4581.html"|S813|+2026-12-30T00:00:00Z/11
+Q5634425|P793|Q596643|S854|"https://uboat.net/allies/warships/ship/4581.html"|S813|+2026-12-30T00:00:00Z/11
+Q5634425|P793|Q14475832|S854|"https://uboat.net/allies/warships/ship/4581.html"|S813|+2026-12-30T00:00:00Z/11
+Q5634425|P31|Q174736|S854|"https://uboat.net/allies/warships/ship/4581.html"|S813|+2026-12-30T00:00:00Z/11
+Q5634425|P495|Q145|S854|"https://uboat.net/allies/warships/ship/4581.html"|S813|+2026-12-30T00:00:00Z/11
+Q5634425|P2561|mul:"HMS St. Kitts"|S854|"https://uboat.net/allies/warships/ship/4581.html"|S813|+2026-12-30T00:00:00Z/11
+Q5634425|P176|Q2061530|S854|"https://uboat.net/allies/warships/ship/4581.html"|S813|+2026-12-30T00:00:00Z/11
+Q5634425|P879|"R 18"|P582|+1948-00-00T00:00:00Z/9|S854|"https://web.archive.org/web/20260117202152/http://www.navypedia.org/ships/uk/brit_dd_battle_1.htm"|S813|+2026-12-30T00:00:00Z/11
+Q5634425|P730|+1962-02-00T00:00:00Z/10|S854|"https://web.archive.org/web/20260117202152/http://www.navypedia.org/ships/uk/brit_dd_battle_1.htm"|S813|+2026-12-30T00:00:00Z/11
