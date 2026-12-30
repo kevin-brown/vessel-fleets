@@ -586,7 +586,7 @@ ZIM Spinel has no such statement. Its Hong Kong period is dated, so no removal i
 Not settled by GISIS, so no lines yet:
 
 - **ZIM Qingdao Star (Q105764351):** the item is still to be confirmed, so no lines.
-- **ZIM Torrance / Haifa:** item still to be confirmed, so no lines. ZIM Rotterdam is covered in 7h.
+- **ZIM Torrance / Haifa:** covered in 7h.
 - **ZIM Monaco, ZIM Vancouver:** no Wikidata item, so no lines.
 - **The 21 Hong Kong ships in 7a:** no GISIS record, so PSIX stands until GISIS records or Equasis or MRV settle them.
 
@@ -596,3 +596,4 @@ Not settled by GISIS, so no lines yet:
 - **ZIM Rotterdam (Q83592471):** the Wikidata item has IMO 9398450, so the item is confirmed. The batch adds ZIM as operator from 2024. That start is the earliest MRV year that names ZF Rotterdam LP (the 2024 MRV report). The MRV reports don't give a start date, so 2024 is inferred and the line uses year precision. The 2025 MRV report also names ZF Rotterdam LP.
 - **ZIM Shenzhen (Q83632016):** Wikidata already has ZIM as operator from the existing statement, so no line is added.
 - **Four Star (Q52354063):** the batch ends ZIM as operator and as owner from 2019-04, and adds the scrapped date (P576) as 2019-04. Both dates are from GISIS, which section 1 gives as 2019-04-20 and section 5 as 2019-04-19. Month precision covers both, so the line doesn't pick one.
+- **ZIM Haifa / Torrance (Q83489284):** the item has IMO 9218650, so it's confirmed. Ship-db has the ZIM name for 2021 to 2024, which is a dated entry, so the batch adds ZIM as operator from 2021 to 2024, sourced to the ship-db page. Ship-db gives years only, so the line uses year precision. Ship-db's current operator entry is undated and isn't used. The item's label is still the placeholder "IMO 9218650", which needs a separate label fix. The GISIS name history agrees: ZIM Haifa from 2021-08, and Torrance from 2024-03.
