@@ -484,3 +484,83 @@ Bureau Veritas ship pages were checked for seven ships; their values are in sect
 |---|---|---|---|---|
 | Contship Era | 9507702 | EconDB | builder / yard, deadweight | 2 |
 | MTT Bangkok | 9974230 | EconDB | builder / yard, deadweight | 2 |
+
+## 7. Reconciliation with ship-db
+
+Source: ship-db detail pages for the 85 ZIM-named IMOs on our list (`reports/shipdb_zim_detail.csv`). Each page has a link we can cite. The full comparison is in `reports/shipdb_reconciliation.csv`: one row per ship and field, showing the ship-db value, the other source and value, and whether they agree.
+
+71 of the 85 ships are in the register data (`consolidated.json`). The other 14 come only from ship-db and our batch: ZIM Europe, Tampa, Pusan, Haifa, Newark, Hong Kong, Shanghai, Yantian, Qingdao, Kingston, Monaco, Rotterdam, Mackenzie and Colorado.
+
+| Field | Compared | Agree | Differ | Other sources |
+|---|---|---|---|---|
+| Flag | 213 | 105 | 108 | PSIX, ITU, EconDB, DNV, Korean Register |
+| MMSI | 88 | 55 | 33 | ITU, EconDB |
+| Call sign | 160 | 111 | 49 | PSIX, ITU, DNV, Korean Register |
+| Build year | 172 | 136 | 36 | PSIX, EconDB, DNV, Korean Register |
+| Gross tonnage | 168 | 140 | 28 | PSIX, EconDB, DNV, Korean Register |
+| Deadweight | 159 | 131 | 28 | PSIX, EconDB, DNV, Korean Register |
+| Length overall | 153 | 111 | 42 | PSIX, EconDB, DNV, Korean Register |
+| Breadth | 99 | 74 | 25 | PSIX, DNV, Korean Register |
+| Owner | 49 | 36 | 13 | DNV, Korean Register, BV |
+| Builder / yard | 46 | 44 | 2 | DNV, Korean Register |
+| Operator | 54 | 43 | 11 | EconDB |
+
+Nothing has been changed on Wikidata. The differences below need a decision before any batch line is written.
+
+### 7a. Hong Kong flags and MMSIs in ship-db for 2023–24 ships
+
+21 ships are listed in ship-db as Hong Kong, with MMSIs starting 477, but PSIX lists Singapore. They are ZIM Sammy Ofer, Mount Everest, Mount Blanc, Mount Rainier, Mount Kilimanjaro, Mount Olympus, Mount Fuji, Mount Elbrus, Mount Vinson, Amber, Coral, Emerald, Opal, Pearl, Sapphire, Topaz, Diamond, Jade, Jasper, Moonstone and Alexandrite. The GISIS records give the same pattern for Aquamarine and Mount Denali: Hong Kong until 2025, then Singapore. ship-db may be an older snapshot. Equasis is blocked this week, so it can't settle the flag history yet. Do not change these flags until Equasis or MRV confirms the current flag.
+
+### 7b. Other flag conflicts
+
+| IMO | Ship | ship-db | PSIX | Note |
+|---|---|---|---|---|
+| 9322334 | ZIM Vancouver | Liberia | Marshall Islands | GISIS: Marshall Islands from 2023-09 |
+| 9322346 | ZIM Yokohama | Liberia | Israel | GISIS: Israel 2019–2023, unverified |
+| 9366445 | ZIM Australia | Liberia | Marshall Islands | GISIS: Liberia 2021-12 (batch line) |
+| 9366471 | ZIM New Zealand | Liberia | Marshall Islands | GISIS: Liberia 2022-01 (batch line) |
+| 9431719 | ZIM Iberia | Antigua & Barbuda | Liberia | Check PSIX date |
+| 9461506 | ZIM Charleston | Hong Kong | Liberia | Check PSIX date |
+| 9699115 | ZIM Wilmington | Marshall Island | Singapore | ship-db spelling; batch line uses Singapore (Q334) |
+| 9954151 | ZIM Danube | Norway | Portugal | Check |
+| 9954163 | ZIM Ganges | Portugal (MAR) | Portugal | Agrees once the register label is ignored |
+| 9954175 | ZIM Yangtze | Portugal (MAR) | Marshall Islands | Check |
+| 9945485 | ZIM Canada | Hong Kong | Marshall Islands | Check |
+
+### 7c. Operator conflicts
+
+ship-db names a non-ZIM operator for 11 ships, all of which are on our ZIM list. Under the list rule, a charter-in ship joins its operator's list, so these need the charter facts from public sources before any change:
+
+- Hammonia Reederei: ZIM Australia, New Zealand, China, Asia
+- Seaspan Ship Management: ZIM Shenzhen, Charleston, Mount Vinson
+- Navios Containers Management: ZIM Baltimore, Pelican, Albatross
+- Costamare Shipping: ZIM Vietnam
+
+ZIM Australia, New Zealand and Asia have ZIM operator lines in the batch, based on the owner. Those lines conflict with the ship-db operator above, so the owner-based rule needs a second look for these three.
+
+### 7d. Other conflicts
+
+- **Gross tonnage:** ZIM Australia is 9,978 in ship-db and 10,308 in PSIX. ZIM America is 74,661 in ship-db and 74,656 in PSIX, EconDB and DNV.
+- **Build year:** PSIX gives 1 year earlier for several ships, for example ZIM Savannah (2002 vs 2001) and ZIM Charleston (2011 vs 2010). ZIM Iberia has 0 in PSIX.
+- **Owner:** 13 differ, mostly ship-db giving the charter or operating company, for example ZIM Baltimore (ship-db MS "Bonaire" vs DNV Peran Maritime) and ZIM San Diego (Flamingo Navigation vs Korean Register ZIM San Diego LP).
+- **MMSI:** 33 differ. Most are the Hong Kong 477 MMSIs from 7a. The others are one-off spelling or history issues to check one by one.
+
+### 7e. Gaps ship-db can fill
+
+Where none of the register sources has the field, ship-db is the only source we have. Each value needs its ship-db page as its reference (a second source only where an existing value agrees).
+
+| Field | Ships |
+|---|---|
+| Builder / yard | 25 |
+| Owner | 22 |
+| Build year | 6 |
+| MMSI | 2 |
+| Deadweight | 1 |
+
+The full list is in the reconciliation CSV and the ship-db detail CSV. Deadweight and build year need checking against PSIX before they are used, because PSIX and ship-db differ on several ships.
+
+### 7f. Next steps
+
+1. Confirm the current flag and MMSI for the 21 ships in 7a from Equasis or MRV. Equasis is blocked, so the user's screenshots or MRV are the options.
+2. Settle the charter facts for the 11 operator conflicts from public sources, and check the owner-based ZIM operator lines against them.
+3. Write second-source batch lines only for values that agree with an existing sourced statement, and new lines only for the gaps in 7e.
