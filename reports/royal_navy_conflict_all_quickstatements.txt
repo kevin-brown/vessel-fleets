@@ -276,3 +276,4 @@ Q2608867|P793|Q14475832|S854|"https://uboat.net/allies/warships/ship/4029.html"|
 Q2608867|P793|Q596643|S854|"https://uboat.net/allies/warships/ship/4029.html"|S813|+2026-12-30T00:00:00Z/11
 Q2608867|P793|Q14592615|S854|"https://uboat.net/allies/warships/ship/4029.html"|S813|+2026-12-30T00:00:00Z/11
 Q2608867|P793|Q7497952|S854|"https://uboat.net/allies/warships/ship/4029.html"|S813|+2026-12-30T00:00:00Z/11
+Q2608867|P137|Q356359|P582|+1985-08-20T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/4029.html"|S813|+2026-12-30T00:00:00Z/11
