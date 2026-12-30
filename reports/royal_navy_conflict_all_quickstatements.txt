@@ -258,7 +258,7 @@ Q2627556|P793|Q14592615|S854|"https://uboat.net/allies/warships/ship/4028.html"|
 Q2627556|P793|Q596643|S854|"https://uboat.net/allies/warships/ship/4028.html"|S813|+2026-12-30T00:00:00Z/11
 Q2627556|P495|Q145|S854|"https://uboat.net/allies/warships/ship/4028.html"|S813|+2026-12-30T00:00:00Z/11
 Q2627556|P2561|mul:"HMS Mauritius"|S854|"https://uboat.net/allies/warships/ship/4028.html"|S813|+2026-12-30T00:00:00Z/11
-Q2627556|P137|Q172771|P582|+1965-03-27T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/4028.html"|S813|+2026-12-30T00:00:00Z/11
+Q2627556|P137|Q172771|S854|"https://uboat.net/allies/warships/ship/4028.html"|S813|+2026-12-30T00:00:00Z/11
 -STATEMENT|Q2627556$C0239CD3-ADF8-4BF8-A8A5-24D552F714B9
 Q2627556|P793|Q14475832|P585|+1941-01-01T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/4028.html"|S813|+2026-12-30T00:00:00Z/11
 Q2627556|P31|Q778129|S854|"https://uboat.net/allies/warships/ship/4028.html"|S813|+2026-12-30T00:00:00Z/11
@@ -266,9 +266,9 @@ Q2627556|P176|Q2061530|S854|"https://uboat.net/allies/warships/ship/4028.html"|S
 Q2627556|P289|Q1141749|S854|"https://uboat.net/allies/warships/ship/4028.html"|S813|+2026-12-30T00:00:00Z/11
 Q2627556|P289|Q1141749|S854|"https://naval-history.net/xGM-Chrono-06CL-Mauritius.htm"|S813|+2026-12-30T00:00:00Z/11
 Q2627556|P793|Q596643|S854|"https://naval-history.net/xGM-Chrono-06CL-Mauritius.htm"|S813|+2026-12-30T00:00:00Z/11
-Q2627556|P137|Q172771|P582|+1965-03-27T00:00:00Z/11|S854|"https://naval-history.net/xGM-Chrono-06CL-Mauritius.htm"|S813|+2026-12-30T00:00:00Z/11
+Q2627556|P137|Q172771|S854|"https://naval-history.net/xGM-Chrono-06CL-Mauritius.htm"|S813|+2026-12-30T00:00:00Z/11
 Q2627556|P176|Q2061530|S854|"https://naval-history.net/xGM-Chrono-06CL-Mauritius.htm"|S813|+2026-12-30T00:00:00Z/11
-Q2608867|P137|Q172771|P582|+1957-08-29T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/4029.html"|S813|+2026-12-30T00:00:00Z/11
+Q2608867|P137|Q172771|S854|"https://uboat.net/allies/warships/ship/4029.html"|S813|+2026-12-30T00:00:00Z/11
 Q2608867|P2561|mul:"HMS Nigeria"|S854|"https://uboat.net/allies/warships/ship/4029.html"|S813|+2026-12-30T00:00:00Z/11
 Q2608867|P31|Q778129|S854|"https://uboat.net/allies/warships/ship/4029.html"|S813|+2026-12-30T00:00:00Z/11
 Q2608867|P495|Q145|S854|"https://uboat.net/allies/warships/ship/4029.html"|S813|+2026-12-30T00:00:00Z/11
@@ -302,7 +302,7 @@ Q5491631|P31|Q174736|S854|"https://uboat.net/allies/warships/ship/4575.html"|S81
 Q5491631|P495|Q145|S854|"https://uboat.net/allies/warships/ship/4575.html"|S813|+2026-12-30T00:00:00Z/11
 Q5491631|P2561|mul:"HMS Finisterre"|S854|"https://uboat.net/allies/warships/ship/4575.html"|S813|+2026-12-30T00:00:00Z/11
 Q5491631|P793|Q7497952|P585|+1965-01-01T00:00:00Z/9|S854|"http://britainsnavy.uk/Ships/HMS%20Finisterre/HMS%20Finisterre%20(1945)%20DD%201.htm"|S813|+2026-12-30T00:00:00Z/11
-Q5491631|P137|Q172771|P582|+1965-00-00T00:00:00Z/9|S854|"http://britainsnavy.uk/Ships/HMS%20Finisterre/HMS%20Finisterre%20(1945)%20DD%201.htm"|S813|+2026-12-30T00:00:00Z/11
+Q5491631|P137|Q172771|S854|"http://britainsnavy.uk/Ships/HMS%20Finisterre/HMS%20Finisterre%20(1945)%20DD%201.htm"|S813|+2026-12-30T00:00:00Z/11
 Q5491631|P793|Q596643|S854|"http://britainsnavy.uk/Ships/HMS%20Finisterre/HMS%20Finisterre%20(1945)%20DD%201.htm"|S813|+2026-12-30T00:00:00Z/11
 -STATEMENT|Q5491631$B7A971D5-CC16-49B9-93CA-25949C5E713E
 Q5491631|P793|Q14475832|P585|+1945-09-11T00:00:00Z/11|S854|"https://uboat.net/allies/warships/ship/4575.html"|S813|+2026-12-30T00:00:00Z/11|!S854|"http://britainsnavy.uk/Ships/HMS%20Finisterre/HMS%20Finisterre%20(1945)%20DD%201.htm"|S813|+2026-12-30T00:00:00Z/11
@@ -325,7 +325,7 @@ Q5632620|P793|Q14475832|P585|+1946-06-14T00:00:00Z/11|S854|"https://uboat.net/al
 Q5632620|P31|Q174736|S854|"https://uboat.net/allies/warships/ship/4577.html"|S813|+2026-12-30T00:00:00Z/11
 Q5632620|P495|Q145|S854|"https://uboat.net/allies/warships/ship/4577.html"|S813|+2026-12-30T00:00:00Z/11
 Q5632620|P2561|mul:"HMS Gravelines"|S854|"https://uboat.net/allies/warships/ship/4577.html"|S813|+2026-12-30T00:00:00Z/11
-Q5632620|P137|Q172771|P582|+1961-00-00T00:00:00Z/9|S854|"https://uboat.net/allies/warships/ship/4577.html"|S813|+2026-12-30T00:00:00Z/11
+Q5632620|P137|Q172771|S854|"https://uboat.net/allies/warships/ship/4577.html"|S813|+2026-12-30T00:00:00Z/11
 Q5632620|P176|Q1029631|S854|"https://uboat.net/allies/warships/ship/4577.html"|S813|+2026-12-30T00:00:00Z/11
 Q5634356|P793|Q14592615|S854|"https://uboat.net/allies/warships/ship/4583.html"|S813|+2026-12-30T00:00:00Z/11
 Q5634356|P793|Q596643|S854|"https://uboat.net/allies/warships/ship/4583.html"|S813|+2026-12-30T00:00:00Z/11
