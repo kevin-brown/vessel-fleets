@@ -105,12 +105,11 @@ ZIM Australia, New Zealand and Asia had ZIM operator lines written from the owne
 
 ### 3b. EconDB ships without an IMO
 
-EconDB lists 140 ships as operated by ZIM. 64 of them have IMOs and were checked against the registers. None shows a ZIM link, so none is added to ZIM's list; the 64 are not repeated here. The six ships below have no IMO and no IACS match, so none takes one. Zhong Hong 27 (9953171) has moved to sections 4a and 4c.
+EconDB lists 140 ships as operated by ZIM. 64 of them have IMOs and were checked against the registers. None shows a ZIM link, so none is added to ZIM's list; the 64 are not repeated here. The five ships below have no IMO and no IACS match. Tian En 7 is treated as an inland vessel without an IMO (per the user). Zhong Hong 27 (9953171) and Yuan Da Shi Dai (9916056) have moved to sections 4a and 4c.
 
 | Ship | Call sign | MMSI | Type | Built | Result | Status |
 |---|---|---|---|---|---|---|
-| Tian En 7 | – | 413696280 | Container | 2011 | Name search returns nothing. | Not found |
-| Yuan Da Shi Dai | TEST | 413254340 | Container | 2020 | Name search gives VesselFinder 9916056, a general cargo ship, China, 8,800 dwt, built 2020. The type conflicts with the container entry. Not in PSIX, EU MRV, DNV or Lloyd's. | Doubtful |
+| Tian En 7 | – | 413696280 | Container | 2011 | ITU MMSApp: MMSI 413696280 is confirmed, but the ITU record names it LIANGXIANG (GT 6967), with no IMO and no call sign. Name search returns nothing. The user says this is an inland vessel without an IMO. | Inland, no IMO (user) |
 | Xin Ou 15 | BQAZ9 | 413376010 | Container | 2010 | Name search returns nothing. | Not found |
 | Tuo Yuan | BQHF3 | 413696150 | Container | – | Name search returns nothing. | Not found |
 | Ze Yuan | BQHF4 | 413697940 | Container | – | Name search gives FENG ZE YUAN, IMO 9336270, MMSI 477407600. The MMSI does not match. | Rejected |
@@ -120,7 +119,7 @@ EconDB lists 140 ships as operated by ZIM. 64 of them have IMOs and were checked
 
 ### 4a. Current status of every ship with an IMO
 
-207 ships have a confirmed IMO: the 195 on the fleet list, GSL Valerie (9315874), and VALOR (9628154), STAR VOYAGER (9754795), GSL AFRICA (9473626), HELGOLAND TRADER (9266530), MAGELLAN STAR (9437115), HONOR GLORY (9172595), GREEN VIEW (9377145), JIA DE (9419060) and NEW CAMELLIA (9304497) and TAVRIYA 5 (8811651) formerly in section 3a, and Zhong Hong 27 (9953171) formerly in section 3b. NEW CAMELLIA is a near-certain name match, not yet confirmed: VesselFinder gives it as a Japanese passenger/Ro-Ro cargo ship, not a container ship. Checked live on 31 December, after batches 95238 and 95246: 203 of the 207 have a Wikidata item, and each has one item. Four still need creating (section 4c): **9122332 Phuc Hung**, which needs a new item because the item named Phuc Hung is IMO 9385568, a different ship; and **9730866 Santa Marina**, held until the name (INFINITY or Santa Marina) is decided; and **9754795 STAR VOYAGER**, which has no item; and **9953171 Zhong Hong 27**, which has no item and whose IMO rests on the user's Flexport citation (not opened here; VesselFinder shows MMSI 0 for that IMO). Batch 95238 created nine of the items, listed in section 4a with the batch as their source.
+208 ships have a confirmed IMO: the 195 on the fleet list, GSL Valerie (9315874), and VALOR (9628154), STAR VOYAGER (9754795), GSL AFRICA (9473626), HELGOLAND TRADER (9266530), MAGELLAN STAR (9437115), HONOR GLORY (9172595), GREEN VIEW (9377145), JIA DE (9419060) and NEW CAMELLIA (9304497) and TAVRIYA 5 (8811651) formerly in section 3a, Zhong Hong 27 (9953171) and Yuan Da Shi Dai (9916056) formerly in section 3b. NEW CAMELLIA is a near-certain name match, not yet confirmed: VesselFinder gives it as a Japanese passenger/Ro-Ro cargo ship, not a container ship. Checked live on 31 December, after batches 95238 and 95246: 203 of the 208 have a Wikidata item, and each has one item. Five still need creating (section 4c): **9122332 Phuc Hung**, which needs a new item because the item named Phuc Hung is IMO 9385568, a different ship; and **9730866 Santa Marina**, held until the name (INFINITY or Santa Marina) is decided; and **9754795 STAR VOYAGER**, which has no item; and **9953171 Zhong Hong 27**, which has no item and whose IMO rests on the user's Flexport citation (not opened here; VesselFinder shows MMSI 0 for that IMO); and **9916056 Yuan Da Shi Dai**, which has no item and whose IMO rests on the user's confirmation of MMSI 413254340 (VesselFinder shows MMSI 0 for that IMO). Batch 95238 created nine of the items, listed in section 4a with the batch as their source.
 
 Columns: **Registers with a record** are the sources that returned a record for the ship. **Searched, no record** are sources that were searched and returned nothing, so they need no repeat. **Missing, not in batch** are Wikidata fields with no statement and no line in the batch. **In batch** are the fields the batch fills. **Unreferenced** are statements with no source. **IACS** is the class and status from the IACS list (section 4d). Sorted by name.
 
@@ -281,6 +280,7 @@ Columns: **Registers with a record** are the sources that returned a record for 
 | 9941104 | XIN AN | Q143457559 | CCS (Delivered) | EconDB | PSIX, DNV, Lloyd's | owner, operator, length, builder, deadweight | created in 95238 | - |
 | 9305582 | Yantian I | Q52375137 | NV, NV | ship-db, GISIS | Lloyd's | owner | - | P587, P2317, P176 |
 | 9322346 | Yokohama Star | Q105764479 | LRS (Delivered) | PSIX, ITU, ship-db, GISIS | DNV | owner | - | P458, P587, P2317, P2043 |
+| 9916056 | Yuan Da Shi Dai | none | not in IACS | VesselFinder | PSIX, EU MRV, DNV, Lloyd's | all (no item) | - | - |
 | 9938949 | ZHONG GU LAN ZHOU | Q143457552 | CCS (Delivered) | EconDB | PSIX, DNV, Lloyd's | owner, operator, length, builder, deadweight | created in 95238 | - |
 | 9938951 | ZHONG GU XI AN | Q143457556 | CCS (Delivered) | EconDB | PSIX, DNV, Lloyd's | owner, operator, length, builder, deadweight | created in 95238 | - |
 | 9953171 | Zhong Hong 27 | none | not in IACS | - | PSIX, EU MRV, DNV, Lloyd's | all (no item) | - | - |
@@ -353,7 +353,7 @@ Still unreferenced on Wikidata, and why:
 
 ### 4c. Lookups for ships with no item
 
-Four ships have no Wikidata item: 9122332, 9730866, 9754795 and 9953171. IACS gives a class for 9730866 (ABS) and 9754795 (KR); 9122332 and 9953171 have no IACS match. Register results come from the checks in sections 4a and 5. The KR and ABS results are from the screenshots. Ships that now have an item (the nine created in batch 95238 and the earlier ones) are not listed here; their results are in section 4a.
+Five ships have no Wikidata item: 9122332, 9730866, 9754795, 9953171 and 9916056. IACS gives a class for 9730866 (ABS) and 9754795 (KR); 9122332, 9953171 and 9916056 have no IACS match. Register results come from the checks in sections 4a and 5. The KR and ABS results are from the screenshots. Ships that now have an item (the nine created in batch 95238 and the earlier ones) are not listed here; their results are in section 4a.
 
 | IMO | IACS (class, name) | Register results | Still needed |
 |---|---|---|---|
@@ -361,12 +361,13 @@ Four ships have no Wikidata item: 9122332, 9730866, 9754795 and 9953171. IACS gi
 | 9754795 | KR, STAR VOYAGER | KR record: container ship, Korea flag, built 2016, Namsung Shipping Co., Busan yard. VesselFinder matches the same IMO | Item, owner, operator, MMSI, call sign |
 | 9730866 | ABS, Santa Marina (ABS name INFINITY) | ABS: Marshall Islands, owner Continent Maritime S.A., GT 17119, dwt 21512, built 2017-06-27 at CSBC Taiwan (hull 1052) | Name (INFINITY or Santa Marina), operator, MMSI |
 | 9953171 | none | VesselFinder: Zhong Hong 27, container ship, China, built 2021, 25,427 dwt; MMSI shown as 0. Not in PSIX, EU MRV, DNV or Lloyd's. The user's Flexport link gives MMSI 413285820 (not opened here) | Item, name, owner, operator, MMSI, call sign |
+| 9916056 | none | VesselFinder: Yuan Da Shi Dai, general cargo ship, China, built 2020, 8,800 dwt, GT 8,071; MMSI shown as 0. Not in PSIX, EU MRV, DNV or Lloyd's. The user confirmed the IMO for MMSI 413254340 (no page shown here gives that link). EconDB has it as a container ship | Item, name, owner, operator, MMSI, call sign, type (container or general cargo) |
 
 ClassNK gives flag, owner, manager and deadweight. Lloyd's gives flag and owner, but no manager or deadweight. Neither gives a builder. The Lloyd's pages were reached through its public search, which links to a restricted Class Direct record (classdirect.lr.org). Those records may need a login.
 
 ### 4d. IACS check
 
-All 207 ships with a confirmed IMO were checked against the IACS list (Equasis export, 17 December 2026). 197 are in the list with one or more class rows; 10 are not. Classes: NV 93, LRS 22, ABS 20, KR 22, NKK 20, BV 14, RINA 15, CCS 6, PRS 1. 58 ships have more than one class row (the full result is in the IACS column of section 4a).
+All 208 ships with a confirmed IMO were checked against the IACS list (Equasis export, 17 December 2026). 197 are in the list with one or more class rows; 11 are not. Classes: NV 93, LRS 22, ABS 20, KR 22, NKK 20, BV 14, RINA 15, CCS 6, PRS 1. 58 ships have more than one class row (the full result is in the IACS column of section 4a).
 
 | IMO | Ship | Result | Next step |
 |---|---|---|---|
@@ -380,6 +381,7 @@ All 207 ships with a confirmed IMO were checked against the IACS list (Equasis e
 | 9304497 | New Camellia | Not in IACS list | Class and status: a class register; the VesselFinder type (passenger/Ro-Ro cargo) differs from the container entry |
 | 8811651 | TAVRIYA 5 | Not in IACS list | Class and status: a class register. The former name TAVRIYA is from the user, citing Shipspotting (not opened here) |
 | 9953171 | Zhong Hong 27 | Not in IACS list | Class and status: a class register. The IMO link rests on the user's Flexport citation, not opened here |
+| 9916056 | Yuan Da Shi Dai | Not in IACS list | Class and status: a class register. The IMO link rests on the user's confirmation |
 
 ## 5. Data pulls still needed, by place
 
