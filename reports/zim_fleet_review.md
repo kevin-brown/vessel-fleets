@@ -353,7 +353,7 @@ Still unreferenced on Wikidata, and why:
 
 ### 4c. Lookups for ships with no item
 
-Five ships have no Wikidata item: 9122332, 9730866, 9754795, 9953171 and 9916056. `reports/next_quickstatements.txt` creates 9730866, 9953171 and 9916056 from their GISIS records. STAR VOYAGER (9754795) and Phuc Hung (9122332) are not in the file, because their sources (KR and PSIX) have no reference item in the batch format yet. IACS gives a class for 9730866 (ABS) and 9754795 (KR); 9122332, 9953171 and 9916056 have no IACS match. Register results come from the checks in sections 4a and 5. The KR and ABS results are from the screenshots. Ships that now have an item (the nine created in batch 95238 and the earlier ones) are not listed here; their results are in section 4a.
+Five ships have no Wikidata item: 9122332, 9730866, 9754795, 9953171 and 9916056. `reports/next_quickstatements.txt` creates 9730866, 9953171 and 9916056 from their GISIS records, and 9122332 as VINASHIN LINER 1 from its PSIX record (name and flag only; PSIX gives no MMSI, call sign, tonnage or build date). STAR VOYAGER (9754795) is not in the file: its KR reference has no URL, and the linter needs a stated-in item or a URL. The Korean Register's Wikidata item ID is still needed. IACS gives a class for 9730866 (ABS) and 9754795 (KR); 9122332, 9953171 and 9916056 have no IACS match. Register results come from the checks in sections 4a and 5. The KR and ABS results are from the screenshots. Ships that now have an item (the nine created in batch 95238 and the earlier ones) are not listed here; their results are in section 4a.
 
 | IMO | IACS (class, name) | Register results | Still needed |
 |---|---|---|---|
