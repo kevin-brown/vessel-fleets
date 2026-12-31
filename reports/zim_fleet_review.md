@@ -2,7 +2,7 @@
 
 Updated 31 December 2026. This report lists only the ships that still have missing information or need a manual lookup. Earlier versions, with the full source notes, are in git history (commit `d47154e` and earlier).
 
-Sources used: IACS vessels in class, DNV, US Coast Guard PSIX, ITU MARS, Bureau Veritas, Lloyd's Register, ABS, Korean Register, ClassNK, RINA, IMO GISIS (user upload), VesselFinder, EU MRV, Wikidata, and EconDB (user upload, used only to fill gaps and marked as a secondary source). Equasis is blocked this week.
+Sources used: IACS vessels in class, DNV, US Coast Guard PSIX, ITU MARS, Bureau Veritas, Lloyd's Register, ABS, Korean Register, ClassNK, RINA, IMO GISIS (user upload), VesselFinder, EU MRV, Wikidata, and EconDB (user upload, used only to fill gaps and marked as a secondary source). Equasis needs a login, so user screenshots are used instead.
 
 > **Status note (31 December):** Batch 95311 (203 commands: the combined GISIS lines and the MMSI and call sign differences) ran with no errors, and verify finds all 203 lines on Wikidata. Batches 95020, 95026 and 95027 ran earlier, and verify found every line on Wikidata. The report has six sections: open conflicts and decisions (1), ZIM operator calls (2), ships without an IMO (3), current status and IACS check (4), data pulls (5) and GISIS lookups (6). Sections that only recorded data now on Wikidata have been removed. Where the text says a line is "in the batch", "will follow" or "not yet", that was true before those batches ran.
 
@@ -10,7 +10,7 @@ Sources used: IACS vessels in class, DNV, US Coast Guard PSIX, ITU MARS, Bureau 
 
 ### 1a. Flags and names left for your decision
 
-- **Same-month flags resolved.** GISIS lists flags most recent first. Where an older flag shares a start month with a newer one, the older flag is treated as a one-month period. This settles DP World Rotterdam, Eco Ponente, Eco Zephyr, Carmel I, Rotterdam Trader and Star Comet, and the other same-month ships in sections 1c and 2. The lines are in batch 95238.
+- **Same-month flags resolved.** GISIS lists flags most recent first. Where an older flag shares a start month with a newer one, the older flag is treated as a one-month period. This settles DP World Rotterdam, Eco Ponente, Eco Zephyr, Carmel I, Rotterdam Trader and Star Comet, and the other same-month ships in sections 1c and 2. The lines were in batch 95238, which has run.
 
 Open point: PSIX gives the name ZIM BARCELONA for IMO 9280835, which is Four Star. GISIS gives FOUR STAR for the same IMO. No name was added from PSIX. Please confirm which name to use.
 
@@ -27,7 +27,7 @@ Open point: PSIX gives the name ZIM BARCELONA for IMO 9280835, which is Four Sta
 2. Settle the charter facts for the 11 operator conflicts from public sources, and check the owner-based ZIM operator lines against them.
 3. Write second-source batch lines only for values that agree with an existing sourced statement, and new lines only for the gaps in item 5.
 4. Clean up Wikidata after the merge from main. The nine value changes brought in by the merge were sourced and are accepted. Still open: ZIM Vietnam, Albatross, Coral and Diamond keep the old DNV values as second statements beside the PSIX values. The Mount Denali and Mount Vinson length of 360.0 m is PSIX's convention length (1181.10 ft), not overall length (1200.80 ft and 1201.00 ft); the old DNV 366.08 m is still there. Deadweight also differs from PSIX: Denali 160978 against 160900, Vinson 161070 against 161002, and Diamond 81593 against 81583.
-5. Gaps from the ship-db field check (formerly section 1e): owners are not written for 22 ships. 43 of 81 names are checked, 38 are not, and many owners are single-ship companies, which the rules exclude. MMSI is not written for 2 ships, and ITU or another source is needed. Builders are left out for ZIM USA, ZIM Canada and ZIM Sparrow, because no Wikidata yard item was found. ZIM Aries and ZIM Gemini both have deadweight 86,950, which may be copied between sister ships; the check asked for before their batch ran is not confirmed.
+5. Gaps from the ship-db field check (formerly section 1e): Wikidata has no owner (P127) for 202 of the 208 ships, checked live on 31 December, and the earlier count of 22 ship-db owners not yet written has not been rechecked. 43 of 81 names are checked, 38 are not, and many owners are single-ship companies, which the rules exclude. Wikidata has no MMSI (P587) for 10 ships, checked live on 31 December: 9415985, 9395109, 9799915, 9936513, 9419060, 9122332, 9144718, 9754795, 9389708 and 9398450. ITU or another source is needed. Builders are left out for ZIM USA, ZIM Canada and ZIM Sparrow, because no Wikidata yard item was found. ZIM Aries and ZIM Gemini both have deadweight 86,950, which may be copied between sister ships; the check asked for before their batch ran is not confirmed.
 6. 31 of the 208 items have no official name (P1448), as checked live on 31 December. Their only source is a current name from ship-db (now usable) or a register, and for most of them neither is on hand.
 
 ## 2. ZIM operator calls
@@ -381,9 +381,9 @@ Each row is one place to pull from. The ship list is the IMOs that have no looku
 
 **ITU MARS note (31 December).** The 83 ITU records cover flag, MMSI and call sign. Comparing the latest ITU record with current Wikidata values gives these results:
 
-- **Agree:** ZIM Tampa (Q83488297) and ZIM Rotterdam (Q83592471) are both Liberia on Wikidata and in ITU. Neither has an MMSI on Wikidata, so ITU's MMSIs (636019355 and 636014222) are available as a source once you decide to add them.
-- **Gaps ITU can fill:** ZIM Torrance (Q83489284) has no open flag on Wikidata, and ITU gives Liberia. ZIM Canada (9945485), ZIM USA (9945473), Yokohama Star (9322346) and ZIM Xiamen (9710232) have no open flag on Wikidata, and ITU gives Marshall Islands or Liberia. A flag line needs GISIS to agree where GISIS has a record, so check GISIS before writing any of these.
-- **Open:** ZIM Wilmington (9699115) ITU gives Marshall Islands and MMSI 538007097. The report's GISIS and ABS records say Singapore. The flag stays open, and the MMSI waits on it.
+- **Agree:** ZIM Tampa (Q83488297) and ZIM Rotterdam (Q83592471) are both Liberia on Wikidata and in ITU. Wikidata already has ZIM Tampa's ITU MMSI, 636019355, with a reference. ZIM Rotterdam has no MMSI on Wikidata, so ITU's 636014222 is available as a source once you decide to add it.
+- **Gaps ITU can fill:** ZIM Torrance (Q83489284) still has no flag on Wikidata, and ITU gives Liberia. ZIM Canada (Q143003006), ZIM USA (Q143003005) and Yokohama Star (Q105764479) now have open Marshall Islands flags with references, which match ITU. ZIM Xiamen (IMO 9710232, item Q84264116) has an open Liberia flag, which matches ITU; its Wikidata label is still "Maira XL" and needs checking. A flag line needs GISIS to agree where GISIS has a record, so check GISIS before writing any of these.
+- **Open:** ZIM Wilmington (9699115) has an MMSI on Wikidata, 563233800, with a reference. ITU gives Marshall Islands and MMSI 538007097, which is not on Wikidata. Wikidata has Singapore and Marshall Islands flags, both referenced, and the report's GISIS and ABS records say Singapore. The flag question and the ITU MMSI both stay open.
 - **Conflicts across the fleet:** 17 ships have an ITU flag that differs from the open Wikidata flag, and 13 have an ITU MMSI that differs from Wikidata's MMSI. These are not written anywhere yet. Admiral Mars (9360984) is one example: ITU gives Liberia and MMSI 636020280, Wikidata gives Cyprus and MMSI 209350000. The full list is in the scratch folder as `itu_compare.json`.
 
 Also open: Bureau Veritas ship pages for Contship Era (9507702), MTT Bangkok (9974230). Bureau Veritas has no page for these two yet.
