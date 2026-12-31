@@ -4,7 +4,7 @@ Updated 30 December 2026. This report lists only the ships that still have missi
 
 Sources used: IACS vessels in class, DNV, US Coast Guard PSIX, ITU MARS, Bureau Veritas, Lloyd's Register, ABS, Korean Register, ClassNK, RINA, IMO GISIS (user upload), VesselFinder, EU MRV, Wikidata, and EconDB (user upload, used only to fill gaps and marked as a secondary source). Equasis is blocked this week.
 
-> **Status note (31 December):** Batch 95020 (269 commands) has run, and verify finds all 269 on Wikidata. The report has five sections: open conflicts and decisions (1), ZIM operator calls (2), ships without an IMO (3), current status and IACS check (4), and data pulls (5). Sections that only recorded data now on Wikidata have been removed. Where the text says a line is "in the batch", "will follow" or "not yet", that was true before 95020.
+> **Status note (31 December):** Batches 95020 (269 commands), 95026 (26 commands, Wilmington, Vancouver and Sparrow) and 95027 (34 commands, the flag lines and the section 1a changes) have run, and verify finds every line on Wikidata. The report has five sections: open conflicts and decisions (1), ZIM operator calls (2), ships without an IMO (3), current status and IACS check (4), and data pulls (5). Sections that only recorded data now on Wikidata have been removed. Where the text says a line is "in the batch", "will follow" or "not yet", that was true before those batches ran.
 
 ## 1. Open conflicts and decisions
 
