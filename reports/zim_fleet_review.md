@@ -107,7 +107,6 @@ ZIM Australia, New Zealand and Asia had ZIM operator lines written from the owne
 
 | Ship | Code | IACS IMOs | Next step |
 |---|---|---|---|
-| GREEN VIEW | BWX | none | Try AIS, former names or the operator's list. |
 | JIA DE | ZFY | none | Try AIS, former names or the operator's list. |
 | NEW CAMELLIA | NW5 | none | Try AIS, former names or the operator's list. |
 | NEWPORT CYPRESS 02 | QNX | none | Try AIS, former names or the operator's list. |
@@ -117,7 +116,7 @@ ZIM Australia, New Zealand and Asia had ZIM operator lines written from the owne
 | SHUN TAI 18 | UT6 | none | Try AIS, former names or the operator's list. |
 | TAVRIYA 5 | TYI | none | Try AIS, former names or the operator's list. |
 
-The 9 unmatched queue ships include five barges (names ending in BARGE), which may not be class-listed. The seven EconDB ships with no IMO and no IACS match are in section 3b.
+The 8 unmatched queue ships include five barges (names ending in BARGE), which may not be class-listed. The seven EconDB ships with no IMO and no IACS match are in section 3b.
 
 ### 3b. EconDB ships without an IMO
 
@@ -137,7 +136,7 @@ EconDB lists 140 ships as operated by ZIM. 64 of them have IMOs and were checked
 
 ### 4a. Current status of every ship with an IMO
 
-202 ships have a confirmed IMO: the 195 on the fleet list, GSL Valerie (9315874), and VALOR (9628154), STAR VOYAGER (9754795), GSL AFRICA (9473626), HELGOLAND TRADER (9266530), MAGELLAN STAR (9437115) and HONOR GLORY (9172595) from section 3a. Checked live on 31 December, after batches 95238 and 95246: 199 of the 202 have a Wikidata item, and each has one item. Three still need creating (section 4c): **9122332 Phuc Hung**, which needs a new item because the item named Phuc Hung is IMO 9385568, a different ship; and **9730866 Santa Marina**, held until the name (INFINITY or Santa Marina) is decided; and **9754795 STAR VOYAGER**, which has no item. Batch 95238 created nine of the items, listed in section 4a with the batch as their source.
+203 ships have a confirmed IMO: the 195 on the fleet list, GSL Valerie (9315874), and VALOR (9628154), STAR VOYAGER (9754795), GSL AFRICA (9473626), HELGOLAND TRADER (9266530), MAGELLAN STAR (9437115), HONOR GLORY (9172595) and GREEN VIEW (9377145) from section 3a. Checked live on 31 December, after batches 95238 and 95246: 200 of the 203 have a Wikidata item, and each has one item. Three still need creating (section 4c): **9122332 Phuc Hung**, which needs a new item because the item named Phuc Hung is IMO 9385568, a different ship; and **9730866 Santa Marina**, held until the name (INFINITY or Santa Marina) is decided; and **9754795 STAR VOYAGER**, which has no item. Batch 95238 created nine of the items, listed in section 4a with the batch as their source.
 
 Columns: **Registers with a record** are the sources that returned a record for the ship. **Searched, no record** are sources that were searched and returned nothing, so they need no repeat. **Missing, not in batch** are Wikidata fields with no statement and no line in the batch. **In batch** are the fields the batch fills. **Unreferenced** are statements with no source. **IACS** is the class and status from the IACS list (section 4d). Sorted by name.
 
@@ -185,6 +184,7 @@ Columns: **Registers with a record** are the sources that returned a record for 
 | 9742039 | Glory Guandong | Q104097902 | NKK (Delivered) | none | PSIX, DNV | name, owner, operator, build year, builder | - | P458, P8047, P587, P1093, P2317, P2043, P4519 |
 | 9741982 | Glory Guangzhou | Q104097900 | NKK (Delivered), NKK (Delivered) | EconDB | PSIX, DNV, Lloyd's | name, owner, operator, build year, builder | - | P458, P8047, P587, P1093, P2317, P2043, P4519 |
 | 9865984 | Green Earth | Q104380753 | NKK (Delivered), NKK (Delivered) | EconDB | PSIX, DNV, Lloyd's | name, owner, operator, build year | - | P458, P8047, P587, P1093, P2317, P2043, P4519 |
+| 9377145 | GREEN VIEW | Q84261347 | ABS (Delivered) | - | - | name, MMSI, owner, build year | - | P458, P8047, P1093, P2317, P2043, P176, P4519 |
 | 9473626 | GSL AFRICA | Q105768848 | NKK (Delivered), NKK (Delivered) | - | - | name, owner, operator, build year, builder | - | P458, P8047, P587, P1093, P2317, P2043, P4519 |
 | 9260457 | GSL Alexandra | Q117024061 | RINA | PSIX, EconDB | DNV, Lloyd's | owner, build year | - | P458, P1448, P176 |
 | 9260433 | GSL Effie | Q52353098 | RINA (Delivered) | PSIX | DNV | owner, build year, deadweight | - | P458, P1448, P1093, P2043, P176 |
@@ -377,7 +377,7 @@ ClassNK gives flag, owner, manager and deadweight. Lloyd's gives flag and owner,
 
 ### 4d. IACS check
 
-All 202 ships with a confirmed IMO were checked against the IACS list (Equasis export, 17 December 2026). 195 are in the list with one or more class rows; 7 are not. Classes: NV 93, LRS 22, ABS 19, KR 22, NKK 20, BV 14, RINA 15, CCS 5, PRS 1. 58 ships have more than one class row (the full result is in the IACS column of section 4a).
+All 203 ships with a confirmed IMO were checked against the IACS list (Equasis export, 17 December 2026). 196 are in the list with one or more class rows; 7 are not. Classes: NV 93, LRS 22, ABS 20, KR 22, NKK 20, BV 14, RINA 15, CCS 5, PRS 1. 58 ships have more than one class row (the full result is in the IACS column of section 4a).
 
 | IMO | Ship | Result | Next step |
 |---|---|---|---|
