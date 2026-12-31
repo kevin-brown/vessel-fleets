@@ -210,7 +210,7 @@ Columns: **Registers with a record** are the sources that returned a record for 
 | 9968097 | Aquamarine | Q143002963 | NV (Delivered) | PSIX, DNV, ship-db, GISIS | ITU | owner | - | - |
 | 9395109 | AS Fabiana | Q83641594 | ABS (Delivered) | PSIX, EU MRV, ABS | DNV | name, MMSI | - | P8047, P137, P2043 |
 | 9395020 | As Felicia | Q84261074 | ABS (Delivered) | PSIX, EconDB, ABS | DNV, Lloyd's | name, MMSI | - | P8047, P137, P4519, P1093, P2043, P458 |
-| 9395111 | As Fiorella | Q84261081 | ABS (Delivered) | PSIX, EU MRV, EconDB | DNV, Lloyd's | name, MMSI, owner, builder | - | P8047, P137, P4519, P1093, P2043, P458 |
+| 9395111 | As Fiorella | Q84261081 | ABS (Delivered) | PSIX, EU MRV, EconDB, ABS | DNV, Lloyd's | name, MMSI | - | P8047, P137, P4519, P1093, P2043, P458 |
 | 9366457 | Asiatic Wave | Q84260167 | BV (Delivered), NV (Withdrawn) | PSIX, EU MRV, EconDB | DNV, Lloyd's | name, MMSI, operator, owner, builder | - | P8047, P4519, P1093, P2043, P458 |
 | 9414137 | Atlantic South | Q84259982 | NV | DNV | PSIX | name, MMSI, operator, owner, builder | - | P8047, P4519, P1093, P2043, P458 |
 | 9453365 | Bella Schulte | Q83647897 | RINA (Delivered), NV (Withdrawn) | PSIX, EU MRV, EconDB | DNV, Lloyd's | flag, MMSI, operator, owner, deadweight | - | P176 |
@@ -222,13 +222,13 @@ Columns: **Registers with a record** are the sources that returned a record for 
 | 9960552 | Condor | Q135905123 | NV (Delivered) | PSIX, ITU, DNV, ship-db | - | owner | - | - |
 | 9507702 | Contship Era | Q105770228 | BV (Withdrawn), RINA (Delivered) | EU MRV, EconDB | PSIX, DNV, Lloyd's | name, operator, owner | - | P8047, P587, P176, P4519, P1093, P2043, P458 |
 | 9450375 | CPO Hamburg | Q84262195 | NV (Delivered), NV (Delivered) | PSIX, DNV, EU MRV, EconDB | Lloyd's | name, MMSI, owner | - | P8047, P137, P176, P4519, P1093, P2043, P458 |
-| 9799915 | Crystal Arrow | Q84257974 | ABS (Delivered) | PSIX, EconDB | DNV, Lloyd's | name, MMSI, operator, owner, builder | - | P8047, P4519, P1093, P2043, P458 |
+| 9799915 | Crystal Arrow | Q84257974 | ABS (Delivered) | PSIX, EconDB, ABS | DNV, Lloyd's | name, MMSI, operator | - | P8047, P4519, P1093, P2043, P458 |
 | 9307229 | CSCL Pusan | Q83631896 | LRS (Delivered), LRS (Delivered) | PSIX, Lloyd's, EU MRV, EconDB | DNV | MMSI, operator, owner, deadweight | - | P8047, P176 |
 | 9954151 | Danube | Q143128037 | NV (Delivered) | PSIX, ITU, DNV, ship-db | - | owner, builder | - | - |
 | 9615339 | Dongjin Venus | Q117116284 | KR (Delivered), KR (Delivered) | KR | PSIX, DNV | operator | - | P8047, P587, P458 |
-| 1037218 | DP WORLD ROTTERDAM | Q141302372 | ABS (Delivered) | PSIX, GISIS | DNV | flag, operator, owner, builder, deadweight | name, MMSI, GT | P2043, P458 |
+| 1037218 | DP WORLD ROTTERDAM | Q141302372 | ABS (Delivered) | PSIX, GISIS, ABS | DNV | operator | name, MMSI, GT | P2043, P458 |
 | 9295517 | EA Baru | Q83640973 | NV (Reinstated), NV (Reinstated) | PSIX, DNV, EU MRV | - | operator, owner, deadweight | - | P8047, P176 |
-| 1020629 | ECO BORA | created in 95020 | ABS (Delivered) | PSIX, GISIS | DNV | - | created in 95020 | - |
+| 1020629 | ECO BORA | created in 95020 | ABS (Delivered) | PSIX, GISIS, ABS | DNV | - | created in 95020 | - |
 | 9985966 | ECO PONENTE | Q132151531 | NV (Delivered) | DNV, EU MRV, GISIS | PSIX | flag, operator, owner, deadweight | name, MMSI | P176, P1093, P2043, P458 |
 | 9959541 | ECO UMANDE | Q131937292 | NV (Delivered) | DNV, EU MRV, GISIS | PSIX | operator, owner, builder, deadweight | name, MMSI | P8047, P1093, P2043, P458 |
 | 9985978 | ECO ZEPHYR | Q132133351 | NV (Delivered) | DNV, EU MRV, GISIS | PSIX | flag, operator, owner, builder, deadweight | name, MMSI, GT | P2043, P571, P458 |
@@ -422,7 +422,6 @@ IACS gives the class society and a name for 23 of them. Three have no IACS match
 
 | IMO | IACS (class, name) | Register results | Still needed |
 |---|---|---|---|
-| 1020629 | ABS, ECO BORA | PSIX gives two names: TOMBOY (United States) and ECO BORA (Malta) | Which name and flag are current |
 | 1132290 | created in 95020 | PSIX: KEN LOVES HER (United States) and XIAN FENG JU HE (Panama) | IACS and current name |
 | 7801855 | created in 95020 | No PSIX or Lloyd's record | All fields |
 | 9122332 | none | PSIX: VINASHIN LINER 1 (Viet Nam). The Wikidata item named Phuc Hung has IMO 9385568, a different ship | Class, owner, and whether the Wikidata name is the same ship |
@@ -473,7 +472,7 @@ Each row is one place to pull from. The ship list is the IMOs that have no looku
 | Class register: Lloyd's Register (lr.org) | Class status, owner, yard for LRS-classed ships | Done 31 December: 12 of 13 ships have a record (class status, registered owner, flag, build date, Lloyd's ID). 9619438 (MSC Albany) has none | 1 |
 | Class register: ClassNK | Class status, owner, yard for NKK-classed ships | Done 31 December through the ClassNK ship detail pages (register/regships/one_dsp.aspx?imo=): 17 of 18 ships have a record, with flag, registered owner and manager. No record for 9698381 (TVL Keelung) | 1 |
 | Class register: Korean Register (screenshot) | Owner, GT, dwt for KR-classed ships without a record. 9398400, 9669639 and 9398462 were checked on the KR register and returned no record | 9398400, 9669639, 9398462 | 3 |
-| Class register: ABS (screenshot) | Owner, GT, dwt for ABS-classed ships. ABS lookup: https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=<IMO> | [9395111](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9395111), [9799915](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9799915), [1037218](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1037218), [1020629](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1020629), [9968918](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9968918), [9967043](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9967043), [9932933](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9932933), [9398400](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9398400), [9334521](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9334521), [9730866](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9730866), [9366512](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9366512), [9698381](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9698381), [9398462](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9398462), [9677026](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9677026), [9231808](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9231808), [9699115](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9699115) | 16 |
+| Class register: ABS (screenshot) | Owner, GT, dwt for ABS-classed ships. ABS lookup: https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=<IMO> | [9968918](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9968918), [9967043](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9967043), [9932933](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9932933), [9398400](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9398400), [9334521](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9334521), [9730866](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9730866), [9366512](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9366512), [9698381](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9698381), [9398462](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9398462), [9677026](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9677026), [9231808](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9231808), [9699115](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9699115) | 12 |
 | Class register: Bureau Veritas | Owner, yard, dwt for BV-classed ships | Done 31 December through the BV Fleet ship particulars (browser, with retries): 12 of 14 ships with owner, builder, yard number, build date, GT and deadweight. Saved in reports/bv_particulars.csv. Two left: 9507702 (Contship Era, no BV result on 4 tries) and 9255751 (BV lists it as HERMANN SCHEPERS, class withdrawn; its particulars popup did not load on 4 tries) | 2 |
 | Class register: RINA, CCS, PRS | Class status and owner | RINA done (see above). CCS done through the CCS international ship list (ccs.org.cn, IMO search): 5 of 5 CCS-classed ships found, with flag, tonnage and type; owner and manager are not shown there. PRS: the sea-going register is not published online. prs.pl publishes only inland waterways and yacht registers, and neither lists these ships. Rotterdam Trader (9255751) is PRS-classed per IACS and not in the CCS list | 1 |
 | GISIS (user screenshots) | Names, flags, MMSI, owner, GT; decides flag conflicts | 155 ships with no GISIS screenshot yet; request IMOs in short lists | 155 |
@@ -534,7 +533,7 @@ The Ship column uses the current name on the ship's register where it differs fr
 | 32 | 9383297 | Seaboard Ranger | Q84261876 | name, MMSI, owner, build year | 4 | [search IMO 9383297](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9383297) |  |
 | 33 | 9395020 | SL FALCON | Q84261074 | MMSI | 1 | [search IMO 9395020](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9395020) |  |
 | 34 | 9395109 | AS Fabiana | Q83641594 | name, MMSI | 2 | [search IMO 9395109](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9395109) |  |
-| 35 | 9395111 | SL HAWK | Q84261081 | name, MMSI, owner, build year | 4 | [search IMO 9395111](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9395111) |  |
+| 35 | 9395111 | SL HAWK | Q84261081 | MMSI | 1 | [search IMO 9395111](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9395111) |  |
 | 36 | 9401075 | Melina | Q84259696 | name, MMSI, owner, build year | 4 | [search IMO 9401075](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9401075) |  |
 | 37 | 9414137 | Atlantic South | Q84259982 | name, MMSI, owner, build year | 4 | [search IMO 9414137](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9414137) |  |
 | 38 | 9437385 | LONCOMILLA | Q84262112 | name, MMSI, owner, build year | 4 | [search IMO 9437385](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9437385) |  |
@@ -547,7 +546,7 @@ The Ship column uses the current name on the ship's register where it differs fr
 | 45 | 9634684 | OCEANA | Q84263755 | name, MMSI, owner, build year | 4 | [search IMO 9634684](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9634684) |  |
 | 46 | 9664275 | CONTSHIP ART | Q83637952 | name, MMSI, owner, build year | 4 | [search IMO 9664275](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9664275) |  |
 | 47 | 9744685 | TIGER PLATA | Q84264263 | name, MMSI, owner, build year | 4 | [search IMO 9744685](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9744685) |  |
-| 48 | 9799915 | CRYSTAL A | Q84257974 | name, MMSI, owner, build year | 4 | [search IMO 9799915](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9799915) |  |
+| 48 | 9799915 | CRYSTAL A | Q84257974 | MMSI | 1 | [search IMO 9799915](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9799915) |  |
 | 49 | 9014030 | Seaboard Sun | Q117079710 | name, owner, call sign, build year | 4 | [search IMO 9014030](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9014030) |  |
 | 50 | 9039028 | Tropic Tide | Q117080063 | name, owner, call sign, build year | 4 | [search IMO 9039028](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9039028) |  |
 | 51 | 9117820 | Harbour Ruby | Q117081859 | name | 1 | [search IMO 9117820](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9117820) |  |
