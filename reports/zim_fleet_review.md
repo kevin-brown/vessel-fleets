@@ -501,16 +501,16 @@ These are the 155 ships in section 5 without a GISIS record or GISIS search resu
 
 Five ships were left out of the earlier version of this table because their only gaps were fields GISIS had not shown. Call sign and build year were not in that check, so those five have not been re-checked and may now belong in the table.
 
-The Ship column uses the current name on the ship's register where it differs from the name previously shown: ABS, KR, RINA, BV, ClassNK, DNV and Lloyd's Register, from the register CSVs in `reports/`. Former names are not shown here. Wikidata may still carry the old name for some of these ships; that is a separate correction. The GISIS column links to each ship's GISIS page, in the form https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=<IMO>. The GISIS upload column names the upload screenshot where one exists: 12 of the 150 ships have one. Those rows stay in the table until the user confirms their values.
+The Ship column uses the current name on the ship's register where it differs from the name previously shown: ABS, KR, RINA, BV, ClassNK, DNV and Lloyd's Register, from the register CSVs in `reports/`. Former names are not shown here. Wikidata may still carry the old name for some of these ships; that is a separate correction. The GISIS column links to each ship's GISIS page, in the form https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=<IMO>. The GISIS upload column names the upload screenshot where one exists: 17 of the 150 ships have one. Those rows stay in the table until the user confirms their values.
 
 | # | IMO | Ship | Item | Fields GISIS could fill | Count | GISIS lookup | GISIS upload |
 |---|---|---|---|---|---|---|---|
 | 1 | 1100637 | AGATE | none | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 1100637](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1100637) | 126.webp |
-| 2 | 1100649 | GARNET | none | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 1100649](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1100649) |  |
-| 3 | 9164603 | POS YOKOHAMA | none | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 9164603](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9164603) |  |
-| 4 | 9329590 | VOSTOCHNY VOYAGER | none | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 9329590](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9329590) |  |
-| 5 | 9730866 | INFINITY | none | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 9730866](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9730866) |  |
-| 6 | 9827334 | OLEANDER | none | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 9827334](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9827334) |  |
+| 2 | 1100649 | GARNET | none | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 1100649](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=1100649) | 127.webp |
+| 3 | 9164603 | POS YOKOHAMA | none | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 9164603](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9164603) | 128.webp |
+| 4 | 9329590 | VOSTOCHNY VOYAGER | none | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 9329590](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9329590) | 129.webp |
+| 5 | 9730866 | INFINITY | none | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 9730866](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9730866) | 130.webp |
+| 6 | 9827334 | OLEANDER | none | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 9827334](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9827334) | 131.webp |
 | 7 | 9923968 | KANWAY FORTUNE | none | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 9923968](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9923968) |  |
 | 8 | 9932933 | MARLA TIGER | none | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 9932933](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9932933) |  |
 | 9 | 9936525 | ZIM Bangkok | none | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 9936525](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9936525) |  |
