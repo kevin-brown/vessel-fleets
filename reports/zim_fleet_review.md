@@ -57,19 +57,21 @@ ship-db is a curated source. Its entries with end dates are reliable, but its cu
 
 ### 1d. Other flag conflicts in ship-db
 
-| IMO | Ship | ship-db | PSIX | Note |
+Where GISIS has a dated flag history for a ship, GISIS decides the flag, over ship-db and PSIX. Where there is no dated GISIS history, the row says so and the flag is still open.
+
+| IMO | Ship | ship-db | PSIX | Decision and status |
 |---|---|---|---|---|
-| 9322334 | ZIM Vancouver | Liberia | Marshall Islands | No GISIS flag history in our records (names only). No Wikidata item yet |
-| 9322346 | ZIM Yokohama | Liberia | Israel | GISIS: Marshall Islands from 2023-09; Israel 2019–2023 (the Israel item Q801 is still unverified) |
-| 9366445 | ZIM Australia | Liberia | Marshall Islands | GISIS: Liberia 2021-12 (batch line) |
-| 9366471 | ZIM New Zealand | Liberia | Marshall Islands | GISIS: Liberia 2022-01 (batch line) |
-| 9431719 | ZIM Iberia | Antigua & Barbuda | Liberia | Check PSIX date |
-| 9461506 | ZIM Charleston | Hong Kong | Liberia | Check PSIX date |
-| 9699115 | ZIM Wilmington | Marshall Island | Singapore | ship-db spelling; batch line uses Singapore (Q334) |
-| 9954151 | ZIM Danube | Norway | Portugal | Check |
-| 9954163 | ZIM Ganges | Portugal (MAR) | Portugal | Agrees once the register label is ignored |
-| 9954175 | ZIM Yangtze | Portugal (MAR) | Marshall Islands | Check |
-| 9945485 | ZIM Canada | Hong Kong | Marshall Islands | Check |
+| 9322334 | ZIM Vancouver (Vancouver Star) | Liberia | Marshall Islands | GISIS decides: Liberia 2007-08 to 2019-04, Israel 2019-04 to 2023-09, Marshall Islands from 2023-09. The item was created in batch 95020 with these periods, so it is done |
+| 9322346 | ZIM Yokohama (Yokohama Star) | Liberia | Israel | GISIS decides: Liberia 2007-08 to 2019-04, Israel 2019-04 to 2023-09, Marshall Islands from 2023-09. All three periods are already on Wikidata with GISIS references, so nothing to write |
+| 9366445 | ZIM Australia | Liberia | Marshall Islands | GISIS decides: Liberia from 2021-12, Marshall Islands 2008-04 to 2021-12. The batch adds a GISIS reference to the Liberia statement, and the Marshall Islands period, which is not on Wikidata yet |
+| 9366471 | ZIM New Zealand | Liberia | Marshall Islands | GISIS decides: Liberia from 2022-01, Singapore 2016-02 to 2022-01, Marshall Islands 2007-09 to 2016-02. The Singapore and Marshall Islands statements already have GISIS references. The batch adds a GISIS reference to the Liberia statement |
+| 9431719 | ZIM Iberia | Antigua & Barbuda | Liberia | Open. The GISIS pull was matched by name only, with no IMO on the record, so it is not used. Check the PSIX date |
+| 9461506 | ZIM Charleston | Hong Kong | Liberia | Open. No GISIS flag history pulled. Check the PSIX date |
+| 9699115 | ZIM Wilmington | Marshall Island | Singapore | Open. The GISIS snapshot shows Singapore as current, but gives no start date, so no line is written. Matched by name only |
+| 9954151 | ZIM Danube | Norway | Portugal | Open. No GISIS flag history pulled. Check |
+| 9954163 | ZIM Ganges | Portugal (MAR) | Portugal | Agrees once the register label is ignored. No GISIS history needed |
+| 9954175 | ZIM Yangtze | Portugal (MAR) | Marshall Islands | Open. No GISIS flag history pulled. Check |
+| 9945485 | ZIM Canada | Hong Kong | Marshall Islands | Open. The GISIS snapshot, matched by name only, shows Marshall Islands as current with no start date, so no line is written. PSIX agrees with that |
 
 ### 1e. Other conflicts in ship-db
 
