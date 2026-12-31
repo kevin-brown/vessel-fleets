@@ -57,7 +57,7 @@ ship-db is a curated source. Its entries with end dates are reliable, but its cu
 
 ### 1d. Other flag conflicts in ship-db
 
-Where GISIS has a dated flag history for a ship, GISIS decides the flag, over ship-db and PSIX. Where there is no dated GISIS history, the row says so and the flag is still open.
+Where GISIS has a dated flag history for a ship, GISIS decides the flag, over ship-db and PSIX. Where two GISIS periods share a start date, the order is unknown, so those periods are left for you to decide (the rule in section 1b). The GISIS screenshots are checked by IMO.
 
 | IMO | Ship | ship-db | PSIX | Decision and status |
 |---|---|---|---|---|
@@ -65,13 +65,13 @@ Where GISIS has a dated flag history for a ship, GISIS decides the flag, over sh
 | 9322346 | ZIM Yokohama (Yokohama Star) | Liberia | Israel | GISIS decides: Liberia 2007-08 to 2019-04, Israel 2019-04 to 2023-09, Marshall Islands from 2023-09. All three periods are already on Wikidata with GISIS references, so nothing to write |
 | 9366445 | ZIM Australia | Liberia | Marshall Islands | GISIS decides: Liberia from 2021-12, Marshall Islands 2008-04 to 2021-12. The batch adds a GISIS reference to the Liberia statement, and the Marshall Islands period, which is not on Wikidata yet |
 | 9366471 | ZIM New Zealand | Liberia | Marshall Islands | GISIS decides: Liberia from 2022-01, Singapore 2016-02 to 2022-01, Marshall Islands 2007-09 to 2016-02. The Singapore and Marshall Islands statements already have GISIS references. The batch adds a GISIS reference to the Liberia statement |
-| 9431719 | ZIM Iberia | Antigua & Barbuda | Liberia | Open. The GISIS pull was matched by name only, with no IMO on the record, so it is not used. Check the PSIX date |
-| 9461506 | ZIM Charleston | Hong Kong | Liberia | Open. No GISIS flag history pulled. Check the PSIX date |
-| 9699115 | ZIM Wilmington | Marshall Island | Singapore | Open. The GISIS snapshot shows Singapore as current, but gives no start date, so no line is written. Matched by name only |
-| 9954151 | ZIM Danube | Norway | Portugal | Open. No GISIS flag history pulled. Check |
-| 9954163 | ZIM Ganges | Portugal (MAR) | Portugal | Agrees once the register label is ignored. No GISIS history needed |
-| 9954175 | ZIM Yangtze | Portugal (MAR) | Marshall Islands | Open. No GISIS flag history pulled. Check |
-| 9945485 | ZIM Canada | Hong Kong | Marshall Islands | Open. The GISIS snapshot, matched by name only, shows Marshall Islands as current with no start date, so no line is written. PSIX agrees with that |
+| 9431719 | ZIM Iberia | Antigua & Barbuda | Liberia | GISIS (IMO 9431719): Liberia from 2021-03 (current); Singapore and Germany both from 2018-07; Antigua and Barbuda and Germany both from 2009-04. The batch adds Liberia from 2021-03. The 2018-07 and 2009-04 pairs have the same start date, so the order is unknown and left for you. The Singapore statement on Wikidata has an unknown end |
+| 9461506 | ZIM Charleston | Hong Kong | Liberia | GISIS (IMO 9461506): Liberia from 2025-04 (current), Hong Kong 2021-11 to 2025-04, Marshall Islands 2017-06 to 2021-11, Panama 2011-01 to 2017-06. The batch adds the GISIS reference and dates to each period, replacing the unknown ends on Hong Kong and Marshall Islands |
+| 9699115 | ZIM Wilmington | Marshall Island | Singapore | GISIS (IMO 9699115): Singapore 2014-07, Marshall Islands 2016-08, Singapore 2024-07, then Singapore and Marshall Islands both from 2025-02. The current flag is open because the 2025-02 pair shares a start date. No Wikidata item exists, so nothing can be written until one is created |
+| 9954151 | ZIM Danube | Norway | Portugal | GISIS (IMO 9954151): Portugal (MAR) from 2023-09. The batch adds this with the GISIS reference. The ship-db Norway is not used |
+| 9954163 | ZIM Ganges | Portugal (MAR) | Portugal | GISIS (IMO 9954163): Portugal (MAR) from 2023-12. The batch adds this with the GISIS reference |
+| 9954175 | ZIM Yangtze (Nestos) | Portugal (MAR) | Marshall Islands | GISIS (IMO 9954175): Malta from 2026-10 (current); Marshall Islands and Germany both from 2025-06; Portugal (MAR) and Germany both from 2024-02. The batch adds Malta from 2026-10. Wikidata has Liberia on this item with no start date and no reference, and GISIS does not list Liberia. The batch ends it at 2026-10. That end date is inferred from the start of the GISIS Malta period, not shown on GISIS. The 2024-02 to 2026-10 periods are open because of the shared dates |
+| 9945485 | ZIM Canada | Hong Kong | Marshall Islands | GISIS (IMO 9945485): Hong Kong from 2022-11 to 2025-11, Marshall Islands from 2025-11 (current). The batch adds both, with the GISIS reference |
 
 ### 1e. Other conflicts in ship-db
 
