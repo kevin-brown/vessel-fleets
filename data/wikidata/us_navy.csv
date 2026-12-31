@@ -1,9 +1,6 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
-United States Navy,United States Navy,SS Black Osprey,2216012,,,,,,,,,,,,https://www.wikidata.org/wiki/Q11705866
-United States Navy,United States Navy,Seisho Maru,2217547,,,,,,,,,,,,https://www.wikidata.org/wiki/Q7446943
 United States Navy,United States Navy,SS West Cheswald,2218797,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q7394530
 United States Navy,United States Navy,SS Papoose,2226583,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q7394180
-United States Navy,United States Navy,SS Hat Creek,5015062,,United States,,,1943,,,159.6,,,,https://www.wikidata.org/wiki/Q7393791
 United States Navy,United States Navy,SS Sackett's Harbor,5017462,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q7394313
 United States Navy,United States Navy,SS Bessemer Victory,5043162,,,,,1945,,,138.8,,,,https://www.wikidata.org/wiki/Q7393255
 United States Navy,United States Navy,USS Acontius,5061035,,,,,,,,,,,,https://www.wikidata.org/wiki/Q7867012
