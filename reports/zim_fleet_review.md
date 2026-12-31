@@ -114,13 +114,12 @@ ZIM Australia, New Zealand and Asia had ZIM operator lines written from the owne
 | NEW CAMELLIA | NW5 | none | Try AIS, former names or the operator's list. |
 | NEWPORT CYPRESS 02 | QNX | none | Try AIS, former names or the operator's list. |
 | BEIJIAO HONGKONG BARGE | BJB | none | Try AIS, former names or the operator's list. |
-| HELGOLAND TRADER | FMQ | none | Try AIS, former names or the operator's list. |
 | HONG KONG NANSHA BARGE | HDK | none | Try AIS, former names or the operator's list. |
 | HONG KONG YANTIAN BARGE | HFY | none | Try AIS, former names or the operator's list. |
 | SHUN TAI 18 | UT6 | none | Try AIS, former names or the operator's list. |
 | TAVRIYA 5 | TYI | none | Try AIS, former names or the operator's list. |
 
-The 12 unmatched queue ships include five barges (names ending in BARGE), which may not be class-listed. The seven EconDB ships with no IMO and no IACS match are in section 3b.
+The 11 unmatched queue ships include five barges (names ending in BARGE), which may not be class-listed. The seven EconDB ships with no IMO and no IACS match are in section 3b.
 
 ### 3b. EconDB ships without an IMO
 
@@ -140,7 +139,7 @@ EconDB lists 140 ships as operated by ZIM. 64 of them have IMOs and were checked
 
 ### 4a. Current status of every ship with an IMO
 
-199 ships have a confirmed IMO: the 195 on the fleet list, GSL Valerie (9315874), and VALOR (9628154), STAR VOYAGER (9754795) and GSL AFRICA (9473626) from section 3a. Checked live on 31 December, after batches 95238 and 95246: 196 of the 199 have a Wikidata item, and each has one item. Three still need creating (section 4c): **9122332 Phuc Hung**, which needs a new item because the item named Phuc Hung is IMO 9385568, a different ship; and **9730866 Santa Marina**, held until the name (INFINITY or Santa Marina) is decided; and **9754795 STAR VOYAGER**, which has no item. Batch 95238 created nine of the items, listed in section 4a with the batch as their source.
+200 ships have a confirmed IMO: the 195 on the fleet list, GSL Valerie (9315874), and VALOR (9628154), STAR VOYAGER (9754795), GSL AFRICA (9473626) and HELGOLAND TRADER (9266530) from section 3a. Checked live on 31 December, after batches 95238 and 95246: 197 of the 200 have a Wikidata item, and each has one item. Three still need creating (section 4c): **9122332 Phuc Hung**, which needs a new item because the item named Phuc Hung is IMO 9385568, a different ship; and **9730866 Santa Marina**, held until the name (INFINITY or Santa Marina) is decided; and **9754795 STAR VOYAGER**, which has no item. Batch 95238 created nine of the items, listed in section 4a with the batch as their source.
 
 Columns: **Registers with a record** are the sources that returned a record for the ship. **Searched, no record** are sources that were searched and returned nothing, so they need no repeat. **Missing, not in batch** are Wikidata fields with no statement and no line in the batch. **In batch** are the fields the batch fills. **Unreferenced** are statements with no source. **IACS** is the class and status from the IACS list (section 4d). Sorted by name.
 
@@ -197,6 +196,7 @@ Columns: **Registers with a record** are the sources that returned a record for 
 | 9117820 | Harbour Ruby | Q117081859 | KR (Delivered), KR (Delivered) | KR | PSIX, DNV | name, owner, operator, call sign, build year | - | P458, P8047, P587 |
 | 9960564 | Hawk I | Q141256450 | NV (Delivered) | PSIX, ITU, DNV, ship-db | - | owner | - | - |
 | 9138252 | He Jin | Q117011982 | CCS (Delivered) | PSIX, EconDB | DNV, Lloyd's | name, owner, operator, call sign, build year | - | P458, P8047, P587, P176 |
+| 9266530 | HELGOLAND TRADER | Q84260548 | NKK (Delivered) | - | - | name, MMSI, owner, operator, build year | - | P458, P8047, P1093, P2317, P2043, P176, P4519 |
 | 9255751 | Hermann Schepers | Q113520593 | PRS (Delivered) | EU MRV, GISIS | PSIX, DNV | owner, operator, call sign, deadweight | - | P458, P2043, P176 |
 | 9693953 | Heung A Akita | Q117110847 | KR (Delivered), KR (Delivered) | KR | PSIX, DNV | name, owner, operator, call sign, build year, builder | - | P458, P8047, P587 |
 | 9405100 | Iberian Express | Q105767142 | KR (Delivered) | PSIX, EconDB, KR | DNV, Lloyd's | name, owner, operator, build year | - | P458, P8047, P587, P1093, P2317, P2043, P176, P4519 |
@@ -377,7 +377,7 @@ ClassNK gives flag, owner, manager and deadweight. Lloyd's gives flag and owner,
 
 ### 4d. IACS check
 
-All 199 ships with a confirmed IMO were checked against the IACS list (Equasis export, 17 December 2026). 192 are in the list with one or more class rows; 7 are not. Classes: NV 93, LRS 22, ABS 18, KR 21, NKK 19, BV 14, RINA 14, CCS 5, PRS 1. 57 ships have more than one class row (the full result is in the IACS column of section 4a).
+All 200 ships with a confirmed IMO were checked against the IACS list (Equasis export, 17 December 2026). 193 are in the list with one or more class rows; 7 are not. Classes: NV 93, LRS 22, ABS 18, KR 21, NKK 20, BV 14, RINA 14, CCS 5, PRS 1. 57 ships have more than one class row (the full result is in the IACS column of section 4a).
 
 | IMO | Ship | Result | Next step |
 |---|---|---|---|
