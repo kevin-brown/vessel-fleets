@@ -80,6 +80,12 @@ uv run python .claude/skills/fleet-review/scripts/registries.py uscg <IMO>...
 uv run --with openpyxl python .claude/skills/fleet-review/scripts/registries.py mrv --dir <scratch>/mrv <IMO>...
 ```
 
+```bash
+uv run python .claude/skills/fleet-review/scripts/registries.py iacs <IMO>... [--name <part of a name>]
+```
+
+The IACS lookup reads the cached class register snapshot, so a ship's class and survey dates are checked without a browser. Its flag, owner and operator are not in the data, so settle those elsewhere. See [references/sources.md](references/sources.md#classification-societies).
+
 ## 4. Write the batch
 
 Read [references/wikidata.md](references/wikidata.md) first. All new lines go in one file, `reports/next_quickstatements.txt`.

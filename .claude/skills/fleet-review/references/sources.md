@@ -26,6 +26,8 @@ Current class, flag or port of registry, former names, build details. Each cover
 
 DNV and Bureau Veritas can also be requested in the browser. For the other class registers, ask the user for screenshots.
 
+[IACS vessels in class](https://iacs.org.uk/membership/vessels-in-class) is the one list that covers every IACS member at once. It is a weekly snapshot of the ships each member classes, sent to Equasis, as a zip of one semicolon-separated CSV. `registries.py iacs` caches the newest one in `.cache/iacs`, rechecks it when it is over a week old, and matches by IMO or by part of a name (`--name`). It gives the class society, the status (Delivered, Withdrawn, Suspended, Reassigned, Reinstated) with its reason, and the survey dates. It does not give flag, owner or operator. A ship can have several rows, one for each class, so read them all. Use it to confirm a ship is classed, by whom, and whether that class was withdrawn. It is IACS's own download, but it is derived from Equasis, so do not use it to republish Equasis data.
+
 [DNV](https://vesselregister.dnv.com), [Lloyd's Register](https://www.lr.org), [ABS](https://ww2.eagle.org), [Bureau Veritas](https://marine-offshore.bureauveritas.com), [RINA](https://www.rina.org), [ClassNK](https://www.classnk.or.jp)
 
 ## Company statements and filings

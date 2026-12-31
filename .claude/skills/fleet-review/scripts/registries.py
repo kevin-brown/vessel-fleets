@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
-"""Look ships up in the two public registries that can be queried automatically.
+"""Look ships up in the public registries that can be queried automatically.
 
     uv run python .claude/skills/fleet-review/scripts/registries.py uscg IMO...
     uv run --with openpyxl python .claude/skills/fleet-review/scripts/registries.py \\
         mrv --dir SCRATCH/mrv IMO...
+    uv run python .claude/skills/fleet-review/scripts/registries.py \\
+        iacs [--name TEXT] [--refresh] [IMO...]
 
 uscg  US Coast Guard PSIX: name, flag and newest certificate date. Only covers
       ships that have called at US ports, and old records are never cleared, so
@@ -11,16 +13,24 @@ uscg  US Coast Guard PSIX: name, flag and newest certificate date. Only covers
 mrv   EU THETIS-MRV emission reports: name, port of registry and company for each
       reporting year. Only covers ships over 5,000 GT calling at EEA ports.
       Downloads are kept in --dir (use a scratch directory).
+iacs  IACS vessels-in-class snapshot (Equasis data sent by IACS members): class
+      society, status and survey dates. Matches by IMO or by name. Covers only
+      ships classed by an IACS member, and carries no flag, owner or operator.
+      The newest weekly snapshot is cached in .cache/iacs and refreshed when it
+      is over a week old. A ship can have several rows, one per class.
 """
 
 import argparse
+import csv
 import html
 import json
+import os
 import re
 import sys
 import time
 import urllib.request
 import warnings
+import zipfile
 from pathlib import Path
 
 UA = "fleet-review/1.0 (generic research client)"
@@ -121,6 +131,80 @@ def mrv(args):
                       f"{cell(companies[1] if len(companies) > 1 else None) or '?'} | {sheet.title}")
 
 
+IACS_PAGE = "https://iacs.org.uk/membership/vessels-in-class"
+IACS_CACHE = Path(__file__).resolve().parents[4] / ".cache" / "iacs"
+IACS_MAX_AGE = 7 * 86400
+IACS_LINK = re.compile(r'https://[^"\s<>]*?EquasisToIACS_(\d{8})_[^"\s<>/]*\.zip')
+
+
+def iacs_latest(cache, refresh=False):
+    """Return the newest cached snapshot CSV, checking IACS when it is missing or over a week old."""
+    cache.mkdir(parents=True, exist_ok=True)
+    cached = sorted(cache.glob("EquasisToIACS_*.csv"))
+    if cached and not refresh and time.time() - cached[-1].stat().st_mtime < IACS_MAX_AGE:
+        return cached[-1]
+    page = fetch(IACS_PAGE).decode("utf-8", errors="replace").replace("\\u002F", "/")
+    links = {m.group(1): m.group(0) for m in IACS_LINK.finditer(page)}
+    if not links:
+        sys.exit("No snapshot links on the IACS page; its layout may have changed.")
+    date = max(links)
+    target = cache / f"EquasisToIACS_{date}.csv"
+    if not target.exists():
+        archive = cache / f"EquasisToIACS_{date}.zip.part"
+        archive.write_bytes(fetch(links[date]))
+        with zipfile.ZipFile(archive) as zf:
+            members = [i for i in zf.infolist()
+                       if i.filename.lower().endswith(".csv") and "/" not in i.filename]
+            if len(members) != 1:
+                sys.exit(f"Expected one CSV in the IACS archive, found {len(members)}.")
+            part = cache / f"EquasisToIACS_{date}.part"
+            part.write_bytes(zf.read(members[0]))  # read into memory; never extracted to disk
+        part.rename(target)
+        archive.unlink()
+        for old in cached:
+            old.unlink()
+    os.utime(target)  # records the check, so the next one waits a week
+    return target
+
+
+def iacs_key(name):
+    """Normalise a ship name: drop IACS's trailing (dd/mm/yy), case and punctuation."""
+    name = re.sub(r"\(\d{2}/\d{2}/\d{2}\)\s*$", "", name)
+    return " ".join(re.sub(r"[^a-z0-9]+", " ", name.casefold()).split())
+
+
+def iso_date(value):
+    value = (value or "").strip()
+    return f"{value[:4]}-{value[4:6]}-{value[6:8]}" if len(value) == 8 else "?"
+
+
+def iacs(args):
+    path = iacs_latest(Path(args.cache), args.refresh)
+    snapshot = re.search(r"EquasisToIACS_(\d{8})", path.name).group(1)
+    with path.open(newline="", encoding="utf-8", errors="replace") as handle:
+        rows = list(csv.DictReader(handle, delimiter=";"))
+    print(f"IACS snapshot {snapshot}: {len(rows)} class rows")
+    wanted_imos = set(args.imos)
+    wanted_names = [iacs_key(n) for n in args.name if iacs_key(n)]
+    matches = [r for r in rows
+               if r["IMO"].strip() in wanted_imos
+               or any(n in iacs_key(r["SHIP NAME"]) for n in wanted_names)]
+    for row in matches[:args.limit]:
+        imo = row["IMO"].strip()
+        name = row["SHIP NAME"].strip() or "(no name)"
+        reason = f" ({row['REASON FOR THE STATUS']})" if row["REASON FOR THE STATUS"] else ""
+        print(f"{imo}: {name} | class {row['CLASS']} | {row['STATUS']}{reason} | "
+              f"survey {iso_date(row['DATE OF SURVEY'])}, next {iso_date(row['DATE OF NEXT SURVEY'])}, "
+              f"status dated {iso_date(row['DATE OF LATEST STATUS'])}")
+        print(f'    reference: S854|"{IACS_PAGE}"|S1476|en:"IACS vessels in class, Equasis snapshot '
+              f'{snapshot}: {name} (IMO {imo})"')
+    if len(matches) > args.limit:
+        print(f"... {len(matches) - args.limit} more rows; narrow the --name")
+    for imo in args.imos:
+        if not any(r["IMO"].strip() == imo for r in matches):
+            print(f"{imo}: not classed by an IACS member in this snapshot")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__,
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -130,8 +214,17 @@ def main():
     emissions.add_argument("--dir", required=True, help="where to keep the downloads")
     emissions.add_argument("--years", type=int, default=2, help="newest reporting years to read")
     emissions.add_argument("imos", nargs="+")
+    classes = sub.add_parser("iacs")
+    classes.add_argument("--cache", default=str(IACS_CACHE), help="where the snapshot is kept")
+    classes.add_argument("--refresh", action="store_true", help="check IACS now")
+    classes.add_argument("--name", action="append", default=[],
+                         help="part of a ship name; repeat for several")
+    classes.add_argument("--limit", type=int, default=50, help="most rows to print")
+    classes.add_argument("imos", nargs="*")
     args = parser.parse_args()
-    {"uscg": uscg, "mrv": mrv}[args.source](args)
+    if args.source == "iacs" and not (args.imos or args.name):
+        parser.error("iacs needs IMO numbers or --name")
+    {"uscg": uscg, "mrv": mrv, "iacs": iacs}[args.source](args)
 
 
 if __name__ == "__main__":
