@@ -108,13 +108,10 @@ ZIM Australia, New Zealand and Asia had ZIM operator lines written from the owne
 | Ship | Code | IACS IMOs | Next step |
 |---|---|---|---|
 | NEWPORT CYPRESS 02 | QNX | none | Try AIS, former names or the operator's list. |
-| BEIJIAO HONGKONG BARGE | BJB | none | Try AIS, former names or the operator's list. |
-| HONG KONG NANSHA BARGE | HDK | none | Try AIS, former names or the operator's list. |
-| HONG KONG YANTIAN BARGE | HFY | none | Try AIS, former names or the operator's list. |
 | SHUN TAI 18 | UT6 | none | Try AIS, former names or the operator's list. |
 | TAVRIYA 5 | TYI | none | Try AIS, former names or the operator's list. |
 
-The 6 unmatched queue ships include five barges (names ending in BARGE), which may not be class-listed. The seven EconDB ships with no IMO and no IACS match are in section 3b.
+The three unmatched queue ships left are NEWPORT CYPRESS 02, SHUN TAI 18 and TAVRIYA 5. The three BARGE ships were removed from this list: they have no IMO or MMSI to match against. The seven EconDB ships with no IMO and no IACS match are in section 3b.
 
 ### 3b. EconDB ships without an IMO
 
