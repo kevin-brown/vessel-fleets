@@ -24,6 +24,10 @@ dnv   DNV Vessel Register: flag, call sign, owner and manager, class notation,
       documented for outside use; they were found in the register's JavaScript.
       Waits 3 seconds between ships, and each result is kept in .cache/dnv/<IMO>.json
       (a ship not in the register is kept too). --refresh fetches again.
+rina  RINA Register Book (leonardoinfo.com): flag, owner, type, year of build,
+      gross tonnage, length and power. One call per ship with the page's own
+      search request. Waits 2 seconds between ships, and each result is kept in
+      .cache/rina/<IMO>.json. Field names are Italian in the source.
 """
 
 import argparse
@@ -273,6 +277,69 @@ def dnv(args):
               f'{ident["vesselName"]} (IMO {imo}, DNV id {record["summary"]["id"]})"')
 
 
+RINA_URL = "https://www.leonardoinfo.com/libroRegistroWeb/rest/search/ships"
+RINA_PAGE = "https://www.leonardoinfo.com/libroRegistro/searchShip"
+RINA_CACHE = Path(__file__).resolve().parents[4] / ".cache" / "rina"
+RINA_PAUSE = 2
+
+
+def rina_header(imo):
+    """The search the Register Book page sends: IMO as a number, every other field empty."""
+    params = [
+        ["register", ""], ["name", ""], ["imoNumber", int(imo)], ["owner", ""],
+        ["service", ""], ["navigation", ""], ["flag", ""],
+        ["grossTonnageFrom", ""], ["grossTonnageTo", ""],
+        ["yearOfBuildFrom", ""], ["yearOfBuildTo", ""],
+        ["mouldedLengthFrom", ""], ["mouldedLengthTo", ""],
+        ["powerFrom", ""], ["powerTo", ""],
+    ]
+    body = {"params": params,
+            "paramsGET": {"filters": [], "fields": "", "sorting": "", "offset": 0, "limit": 10}}
+    return json.dumps(body, separators=(",", ":"))
+
+
+def rina_record(imo, refresh):
+    """Return the saved record for an IMO, fetching it first if needed (None: not in the register)."""
+    path = RINA_CACHE / f"{imo}.json"
+    if path.exists() and not refresh:
+        return json.loads(path.read_text(encoding="utf-8")), False
+    request = urllib.request.Request(RINA_URL, headers={
+        "User-Agent": UA,
+        "X-LeoInputData": rina_header(imo),
+        "Content-Type": "application/json",
+    })
+    try:
+        with urllib.request.urlopen(request, timeout=40) as response:
+            data = json.loads(response.read().decode())
+    except urllib.error.HTTPError as error:
+        raise SystemExit(f"RINA lookup for {imo} returned HTTP {error.code}; nothing saved.")
+    records = (data.get("result") or {}).get("records") or []
+    record = {"imo": imo, "record": records[0] if records else None}
+    RINA_CACHE.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(record, ensure_ascii=False, indent=1), encoding="utf-8")
+    return record, True
+
+
+def rina(args):
+    for imo in args.imos:
+        if not re.fullmatch(r"\d{7}", imo):
+            print(f"{imo}: not a seven-digit IMO number")
+            continue
+        record, fetched = rina_record(imo, args.refresh)
+        if fetched:
+            time.sleep(RINA_PAUSE)
+        r = record["record"]
+        if r is None:
+            print(f"{imo}: not in the RINA Register Book")
+            continue
+        print(f"{imo}: {r['nome']} | flag {r['bandiera'] or '?'} | {r['tipoNave'] or '?'} | "
+              f"owner {r['ragsoc'] or '?'} | built {r['dataCompLavCant'] or '?'} | "
+              f"GT {r['stazzaLorda'] or '?'} | length {r['lungStazza'] or '?'} m | "
+              f"power {r['potTotMotpri'] or '?'} kW")
+        print(f'    reference: S854|"{RINA_PAGE}"|S1476|en:"RINA Register Book: '
+              f'{r["nome"]} (IMO {imo}, RINA id {r["idNave"]})"')
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__,
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -292,10 +359,13 @@ def main():
     register = sub.add_parser("dnv")
     register.add_argument("--refresh", action="store_true", help="fetch again even if saved")
     register.add_argument("imos", nargs="+")
+    book = sub.add_parser("rina")
+    book.add_argument("--refresh", action="store_true", help="fetch again even if saved")
+    book.add_argument("imos", nargs="+")
     args = parser.parse_args()
     if args.source == "iacs" and not (args.imos or args.name):
         parser.error("iacs needs IMO numbers or --name")
-    {"uscg": uscg, "mrv": mrv, "iacs": iacs, "dnv": dnv}[args.source](args)
+    {"uscg": uscg, "mrv": mrv, "iacs": iacs, "dnv": dnv, "rina": rina}[args.source](args)
 
 
 if __name__ == "__main__":
