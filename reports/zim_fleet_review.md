@@ -913,3 +913,24 @@ Still unreferenced on Wikidata, and why:
 
 Open point: PSIX gives the name ZIM BARCELONA for IMO 9280835, which is Four Star. GISIS gives FOUR STAR for the same IMO. No name was added from PSIX. Please confirm which name to use.
 
+## 12. Official names and name history from ship-db
+
+The batch now has 207 commands on 52 items (preview clean, no new problems). These lines are added to the batch:
+
+- **75 ended name periods.** Former names and the ZIM name from the ship-db records, with start and end years, for ZIM-named ships already on Wikidata. Each one is sourced to the ship-db page for that ship. Years are used as given (year precision).
+- **2 ongoing names.** Names from ship-db with a start year and no end year, which you approved. Each is dated by its start year and has no end.
+- **15 start dates on existing names.** Where Wikidata already has the same name without a start date, the ship-db start year is added to that statement, so no duplicate is created.
+- **1 label.** ZIM Qingdao's label changed to Qingdao Star, to match its current ship-db name.
+
+Not added, for your decision:
+
+| IMO | Item | Wikidata now | Ship-db | Why |
+|---|---|---|---|---|
+| 9196840 | ZIM Tampa (Q83488297) | TAMPA I (twice, live) | TAMPA I from 2025 | Two live statements with the same name; needs one removed |
+| 9398450 | ZIM Rotterdam (Q83592471) | ZIM ROTTERDAM (live) | ROTTERDAM from 2024 | Name change: is ZIM ROTTERDAM now ended? |
+| 9403229 | ZIM Luanda (Q85981943) | ZIM LUANDA (live) | JAMAICA from 2025 | Name change: is ZIM LUANDA now ended? |
+| 9677026 | ZIM Alabama (Q83631850) | ZIM ALABAMA (live) | PANDA 006 from 2024 | Name change: is ZIM ALABAMA now ended? |
+| 9290567 | ZIM Hong Kong / Santa Loretta (Q6717715) | SANTA LORETTA (live) | SANTA LORETTA from 2025 | The batch already adds a SANTA LORETTA period 2017–2022, so this statement's start is unclear |
+
+Not covered: about 60 items still have no current official name. Their only source is a current name from ship-db (now usable) or a register, and for most of them neither is on hand.
+
