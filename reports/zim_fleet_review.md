@@ -103,14 +103,6 @@ ZIM Australia, New Zealand and Asia had ZIM operator lines written from the owne
 
 ## 3. Ships without an IMO
 
-### 3a. Several IACS matches, or none
-
-| Ship | Code | IACS IMOs | Next step |
-|---|---|---|---|
-| NEWPORT CYPRESS 02 | QNX | none | Try AIS, former names or the operator's list. |
-
-The one unmatched queue ship left is NEWPORT CYPRESS 02. The four BARGE ships (BEIJIAO HONGKONG BARGE, HONG KONG NANSHA BARGE, HONG KONG YANTIAN BARGE and SHUN TAI 18) were removed from this list: they have no IMO or MMSI to match against. The seven EconDB ships with no IMO and no IACS match are in section 3b.
-
 ### 3b. EconDB ships without an IMO
 
 EconDB lists 140 ships as operated by ZIM. 64 of them have IMOs and were checked against the registers. None shows a ZIM link, so none is added to ZIM's list; the 64 are not repeated here. The seven ships below have no IMO and no IACS match, so none takes one. Zhong Hong 27 needs its MMSI or call sign confirmed on a page that shows it before its IMO is used.
@@ -129,7 +121,7 @@ EconDB lists 140 ships as operated by ZIM. 64 of them have IMOs and were checked
 
 ### 4a. Current status of every ship with an IMO
 
-206 ships have a confirmed IMO: the 195 on the fleet list, GSL Valerie (9315874), and VALOR (9628154), STAR VOYAGER (9754795), GSL AFRICA (9473626), HELGOLAND TRADER (9266530), MAGELLAN STAR (9437115), HONOR GLORY (9172595), GREEN VIEW (9377145), JIA DE (9419060) and NEW CAMELLIA (9304497) and TAVRIYA 5 (8811651) from section 3a. NEW CAMELLIA is a near-certain name match, not yet confirmed: VesselFinder gives it as a Japanese passenger/Ro-Ro cargo ship, not a container ship. Checked live on 31 December, after batches 95238 and 95246: 203 of the 206 have a Wikidata item, and each has one item. Three still need creating (section 4c): **9122332 Phuc Hung**, which needs a new item because the item named Phuc Hung is IMO 9385568, a different ship; and **9730866 Santa Marina**, held until the name (INFINITY or Santa Marina) is decided; and **9754795 STAR VOYAGER**, which has no item. Batch 95238 created nine of the items, listed in section 4a with the batch as their source.
+206 ships have a confirmed IMO: the 195 on the fleet list, GSL Valerie (9315874), and VALOR (9628154), STAR VOYAGER (9754795), GSL AFRICA (9473626), HELGOLAND TRADER (9266530), MAGELLAN STAR (9437115), HONOR GLORY (9172595), GREEN VIEW (9377145), JIA DE (9419060) and NEW CAMELLIA (9304497) and TAVRIYA 5 (8811651) formerly in section 3a. NEW CAMELLIA is a near-certain name match, not yet confirmed: VesselFinder gives it as a Japanese passenger/Ro-Ro cargo ship, not a container ship. Checked live on 31 December, after batches 95238 and 95246: 203 of the 206 have a Wikidata item, and each has one item. Three still need creating (section 4c): **9122332 Phuc Hung**, which needs a new item because the item named Phuc Hung is IMO 9385568, a different ship; and **9730866 Santa Marina**, held until the name (INFINITY or Santa Marina) is decided; and **9754795 STAR VOYAGER**, which has no item. Batch 95238 created nine of the items, listed in section 4a with the batch as their source.
 
 Columns: **Registers with a record** are the sources that returned a record for the ship. **Searched, no record** are sources that were searched and returned nothing, so they need no repeat. **Missing, not in batch** are Wikidata fields with no statement and no line in the batch. **In batch** are the fields the batch fills. **Unreferenced** are statements with no source. **IACS** is the class and status from the IACS list (section 4d). Sorted by name.
 
