@@ -104,7 +104,7 @@ These came from a MarineVesselTraffic list of 44 ZIM ships, checked against PSIX
 
 The DNV vessel records for 9305570 and 9305582 name them SHANGHAI and YANTIAN I, with managers Navilands Container Management and V.Ships Greece. Neither manager is ZIM, so these two ships still need a ZIM source before any operator line is drafted.
 
-GSL Valerie (IMO 9315874) is a ZIM charter from the Global Ship Lease page. It has no Wikidata item and no lines in `reports/next_quickstatements.txt` yet; an earlier note said its lines were drafted there, which was wrong.. Still missing: builder (the GSL page says only "Hyundai") and owner, which is a leasing company and so not added.
+GSL Valerie (IMO 9315874) is a ZIM charter from the Global Ship Lease page. Its item is Q105333908; batch 94920 already added ZIM as operator, the flag, IMO, MMSI, tonnage and dimensions. This batch adds three references: instance of ship, IMO and length (221.00 m), from VesselFinder. Still open: the Wikidata beam (30.03 m, no source; VesselFinder says 30.00 m), a deadweight of 39,200 t with no source that duplicates the sourced 39,418 t, a builder (Q626585, no source; the GSL page says only "Hyundai"), and the owner, which is a leasing company and so not added.
 
 ## 3. EconDB ships tagged ZIM that are not on our lists
 
@@ -1004,7 +1004,7 @@ Notes:
 
 ## 14. Current status of every ship with an IMO
 
-196 ships have a confirmed IMO: the 195 on the fleet list and GSL Valerie (9315874). 164 have a Wikidata item; 32 do not. The batch creates four of those (Eco Bora, Xian Feng Ju He, Madeleine I, Vancouver Star). GSL Valerie has no item and no lines yet (section 2).
+196 ships have a confirmed IMO: the 195 on the fleet list and GSL Valerie (9315874). 165 have a Wikidata item; 31 do not. The batch creates four of those (Eco Bora, Xian Feng Ju He, Madeleine I, Vancouver Star). GSL Valerie has an item (Q105333908), so it is counted in the 165.
 
 Columns: **Registers with a record** are the sources that returned a record for the ship. **Searched, no record** are sources that were searched and returned nothing, so they need no repeat. **Missing, not in batch** are Wikidata fields with no statement and no line in the batch. **In batch** are the fields the batch fills. **Unreferenced** are statements with no source. **IACS** is the class and status from the IACS list (section 16). Sorted by name.
 
@@ -1054,7 +1054,7 @@ Columns: **Registers with a record** are the sources that returned a record for 
 | 9865984 | Green Earth | Q104380753 | NKK (Delivered), NKK (Delivered) | EconDB | PSIX, DNV, Lloyd's | name, operator, owner | - | P8047, P587, P4519, P1093, P2043, P458 |
 | 9260457 | GSL Alexandra | Q117024061 | RINA | PSIX, EconDB | DNV, Lloyd's | owner | - | P1448, P176, P458 |
 | 9260433 | GSL Effie | Q52353098 | RINA (Delivered) | PSIX | DNV | owner, deadweight | - | P1448, P176, P1093, P2043, P458 |
-| 9315874 | GSL VALERIE | none | NV, NV | none | - | all (no item) | no lines in batch | - |
+| 9315874 | GSL VALERIE | Q105333908 | NV, NV | VesselFinder, batch 94920 | - | - | GSL Valerie: 3 reference lines (instance of, IMO, length) | P31, P458, P2043 (221 m), P2049, P2262, P2052, P729, P532, P176, P4519 (39,200 t) |
 | 9967043 | HAIAN ALFA | none | ABS (Delivered) | EconDB | PSIX, DNV, Lloyd's | all (no item) | - | - |
 | 1056020 | Hansung Weihai | Q143390230 | KR (Delivered) | PSIX, GISIS | DNV | operator, owner, builder, deadweight, GT, length, build | GT and build date (2025-07) in batch | - |
 | 9117820 | Harbour Ruby | Q117081859 | KR (Delivered), KR (Delivered) | none | PSIX, DNV | name, operator, owner | - | P8047, P587, P458 |
@@ -1226,7 +1226,7 @@ Each row is one place to pull from. The ship list is the IMOs that have no looku
 | GISIS (user screenshots) | Names, flags, MMSI, owner, GT; decides flag conflicts | 155 ships with no GISIS screenshot yet; request IMOs in short lists | 155 |
 | Equasis (user login) | Flag and owner history where GISIS has no record | 9415985, 9395109, 9395020, 9395111, 9366457, 9414137, 9453365, 9216987, 9664275, 9450375, 9799915, 9307229, 9127538, 9293818, 9403839, 9936513, 9477359, 9326952, 9894648, 9634684, 9401075, 9619438, 9605279, 9299525, 9308003, 9744685, 9481520, 9144718, 9383297, 9437385, 9629407, 9297606, 9629419 | 33 |
 | ship-db (www.ship-db.de) | Dated names, owners, operators | Done for the 85 ZIM IMOs; no other pull planned | 0 |
-| Wikidata (fix, not a pull) | Ships with no item | 1100637, 1020629, 9968918, 1100649, 9315874, 9967043, 9923968, 7801855, 9932933, 9954187, 9974230, 9827334, 9980708, 9122332, 9164603, 9730866, 9968114, 9322334, 9329590, 1132290, 9941104, 9938949, 9938951, 9963217, 9936525, 9973690, 9963229, 9973688, 9389708, 9963231, 9960497, 9699115 | 32 |
+| Wikidata (fix, not a pull) | Ships with no item | 1100637, 1020629, 9968918, 1100649, 9967043, 9923968, 7801855, 9932933, 9954187, 9974230, 9827334, 9980708, 9122332, 9164603, 9730866, 9968114, 9322334, 9329590, 1132290, 9941104, 9938949, 9938951, 9963217, 9936525, 9973690, 9963229, 9973688, 9389708, 9963231, 9960497, 9699115 | 31 |
 
 ## 16. IACS check for every ship with an IMO
 
