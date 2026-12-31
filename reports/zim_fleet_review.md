@@ -96,7 +96,9 @@ The merge from main brought in a new `data/wikidata/zim.csv` (52 lines changed).
 | 9931123 | ZIM Mount Denali | length | 366.08 m | 360.0 m | 1200.80 ft (366.0 m) | Does not match PSIX. Set back to 366.0 m or check the source of 360.0 |
 | 9932531 | ZIM Mount Vinson | length | 366.08 m | 360.0 m | 1201.00 ft (366.1 m) | Does not match PSIX. Same check as Denali |
 
-Also seen, not changed by the merge: ZIM Mount Denali deadweight 160978 against PSIX 160900, and ZIM Mount Vinson 161070 against PSIX 161002. Several labels were changed to capitals (for example NINGBO, SAN DIEGO, ANTWERP, TIANJIN, CHARLESTON, DANUBE, GANGES). Those labels were not in our batches. Whether to keep them is for you to decide.
+Also seen, not changed by the merge: ZIM Mount Denali deadweight 160978 against PSIX 160900, and ZIM Mount Vinson 161070 against PSIX 161002. Several labels were changed to capitals (for example NINGBO, SAN DIEGO, ANTWERP, TIANJIN, CHARLESTON, DANUBE, GANGES). Those labels were not in our batches.
+
+**Name case fix (ready to run).** On 14 items, Wikidata holds two current official names that differ only in capitals. The uppercase one is ship-db's current name (start 2024 or 2025), and ship-db is approved for ongoing names. The title-case one is undated and came from our earlier ITU, DNV or Korean Register lines. `reports/quickstatements_name_case.txt` removes the 14 title-case statements, so the ship-db uppercase name is the only current name. Those statements' ITU, DNV and KR references are lost with them; the uppercase statements keep their ship-db references. Lint: 14 commands, 0 errors. Preview: 14 items, 0 failing. Not run: you run it.
 
 
 ## 2. ZIM operator calls
