@@ -631,21 +631,21 @@ Ships on our list with ZIM in their name, where Wikidata has no current ZIM oper
 | 9954175 | ZIM Yangtze (Nestos) | Q138034855 | none | Elbconfidene GmbH & Co KG | In batch: ZIM 2024–2025, ship-db |
 | 9398450 | ZIM Rotterdam | Q83592471 | none | Pelican Maritime S347 Co. Ltd. (ZF Rotterdam LP per MRV) | In batch: ZIM from 2024, MRV 2024 |
 | 9218650 | ZIM Haifa / Torrance | Q83489284 | none | Klaipeda Maritime LLC | In batch: ZIM from 2021, no end, ship-db |
+| 9936525 | ZIM Bangkok | Q143390178 | not checked | Regional Container Lines Pte. | Open. Item created by batch 94920; operator not yet checked |
+| 9389708 | ZIM Monaco | Q143390153 | not checked | Continent Marine Inc. | Open. Item created by batch 94920; operator not yet checked |
+| 9963217 | ZIM Aries | Q143390165 | not checked | Solt Holding Liberia 28 S.A. | Open. Item created by batch 94920; operator not yet checked |
+| 9973690 | ZIM Colorado | Q143390160 | not checked | MPC Container Ships ASA | Open. Item created by batch 94920; operator not yet checked |
+| 9973688 | ZIM Mackenzie | Q143390157 | not checked | MPC Container Ships ASA | Open. Item created by batch 94920; operator not yet checked |
+| 9963229 | ZIM Gemini | Q143390169 | not checked | Solt Holding Liberia 29 S.A. | Open. Item created by batch 94920; operator not yet checked |
+| 9963231 | ZIM Scorpio | Q143390175 | not checked | Solt Holding Liberia 30 S.A. | Open. Item created by batch 94920; operator not yet checked |
+| 9699115 | ZIM Wilmington | Q143390186 | not checked | Mainstay LLC | Open. Item created by batch 94920; operator not yet checked |
 
 ### 8b. No Wikidata item yet
 
 | IMO | Ship | Owner (ship-db) | Status |
 |---|---|---|---|
 | 9322334 | ZIM Vancouver | ZIM Integrated Shpg. Services Ltd. | Open. Item needed |
-| 9389708 | ZIM Monaco | Continent Marine Inc. | Open. Item needed |
-| 9699115 | ZIM Wilmington | Mainstay LLC | Open. Item needed |
-| 9936525 | ZIM Bangkok | Regional Container Lines Pte. | Open. Item needed |
 | 9960497 | ZIM Sparrow | Melpomene Shipping Corp. | Open. Item needed |
-| 9963217 | ZIM Aries | Solt Holding Liberia 28 S.A. | Open. Item needed |
-| 9963229 | ZIM Gemini | Solt Holding Liberia 29 S.A. | Open. Item needed |
-| 9963231 | ZIM Scorpio | Solt Holding Liberia 30 S.A. | Open. Item needed |
-| 9973688 | ZIM Mackenzie | MPC Container Ships ASA | Open. Item needed |
-| 9973690 | ZIM Colorado | MPC Container Ships ASA | Open. Item needed |
 - **ZIM Qingdao / Qingdao Star (Q105764351, IMO 9318163):** the item carries IMO 9318163, so it is confirmed. The batch adds ZIM as operator from 2006 to 2023, sourced to the ship-db page (wbn_nr=DNSDC42509010E). That page lists the ZIM Qingdao name for 2006–2023 and Qingdao Star from 2023.
 - **Unknown end dates (preview check, 30 December):** four flag statements already have an end qualifier marked unknown (somevalue): MSC Matera VI UK, Yantian I Greece, Shenzhen Marshall Islands and Shenzhen Hong Kong. The batch removes each unknown end before adding the dated one, so the statements don't end up with two end dates.
 - **Batch 94941 (run 30 December):** all 160 commands ran, and verify finds all 160 on Wikidata. The batch file has been removed from the repository and is kept in scratch. Two warnings remain. ESL Mundra (Q52349107) has two start dates on the Hanjin Athens name, which was already on the item and isn't from this batch. EA Baru (Q83640973) has two flags with no end date, which still needs a decision.
@@ -837,40 +837,26 @@ Every ship in the 195-IMO fleet list, checked against its current Wikidata item 
 
 ### 9c. Ships with no Wikidata item
 
-| IMO | Ship | Owner or source | Next step |
+Sixteen of the 32 ships with no item at the first check now have one: searched by IMO, they are in batch 94920 and the 2026 items listed in section 8. The 16 below have no item by IMO, and no item by name for the names searched. Name search (Wikidata label and alias) returned no ship match for these names. Four names failed on rate limits and need a retry. Matches for TOMBOY, SANTA MARINA, XIN AN and SPARROW were unrelated films, places or surnames.
+
+| IMO | Ship | Search result | Next step |
 |---|---|---|---|
-| 1020629 | - | - | Create item, then add fields |
-| 1056020 | - | - | Create item, then add fields |
-| 1100637 | - | - | Create item, then add fields |
-| 1100649 | - | - | Create item, then add fields |
-| 1132290 | - | - | Create item, then add fields |
-| 7801855 | - | - | Create item, then add fields |
-| 9122332 | - | - | Create item, then add fields |
-| 9164603 | - | - | Create item, then add fields |
-| 9322334 | ZIM Vancouver | - | Create item, then add fields |
-| 9329590 | - | - | Create item, then add fields |
-| 9389708 | ZIM MONACO | - | Create item, then add fields |
-| 9699115 | ZIM Wilmington | - | Create item, then add fields |
-| 9730866 | - | - | Create item, then add fields |
-| 9827334 | - | - | Create item, then add fields |
-| 9923968 | - | - | Create item, then add fields |
-| 9932933 | - | - | Create item, then add fields |
-| 9936525 | ZIM Bangkok | - | Create item, then add fields |
-| 9938949 | - | - | Create item, then add fields |
-| 9938951 | - | - | Create item, then add fields |
-| 9941104 | - | - | Create item, then add fields |
-| 9954187 | Mississippi | - | Create item, then add fields |
-| 9960497 | ZIM Sparrow | - | Create item, then add fields |
-| 9963217 | ZIM Aries | - | Create item, then add fields |
-| 9963229 | ZIM Gemini | - | Create item, then add fields |
-| 9963231 | ZIM Scorpio | - | Create item, then add fields |
-| 9967043 | - | - | Create item, then add fields |
-| 9968114 | - | - | Create item, then add fields |
-| 9968918 | - | - | Create item, then add fields |
-| 9973688 | ZIM MACKENZIE | - | Create item, then add fields |
-| 9973690 | ZIM COLORADO | - | Create item, then add fields |
-| 9974230 | - | - | Create item, then add fields |
-| 9980708 | - | - | Create item, then add fields |
+| 1020629 | ECO BORA (register name) | No item by IMO or name | No item by name (searched; no ship match) |
+| 1132290 | XIAN FENG JU HE / KEN LOVES HER | No item by IMO or name | Name search failed (rate limit); retry |
+| 7801855 | none on record | No item by IMO or name | No name to search; IMO search found nothing |
+| 9122332 | VINASHIN LINER 1 | No item by IMO or name | No item by name (searched; no ship match) |
+| 9164603 | POS YOKOHAMA | No item by IMO or name | No item by name (searched; no ship match) |
+| 9322334 | ZIM Vancouver / Vancouver Star | No item by IMO or name | No item by name (searched; no ship match) |
+| 9329590 | VOSTOCHNY VOYAGER | No item by IMO or name | Name search failed (rate limit); retry |
+| 9730866 | Santa Marina | No item by IMO or name | No item by name (searched; no ship match) |
+| 9938949 | ZHONG GU LAN ZHOU | No item by IMO or name | No item by name (searched; no ship match) |
+| 9938951 | ZHONG GU XI AN | No item by IMO or name | Name search failed (rate limit); retry |
+| 9941104 | XIN AN | No item by IMO or name | No item by name (searched; no ship match) |
+| 9960497 | ZIM Sparrow / Sparrow | No item by IMO or name | No item by name (searched; no ship match) |
+| 9967043 | HAIAN ALFA | No item by IMO or name | No item by name (searched; no ship match) |
+| 9968114 | TOYAMA TRADER | No item by IMO or name | Name search failed (rate limit); retry |
+| 9980708 | PEGASUS GLORY | No item by IMO or name | No item by name (searched; no ship match) |
+| 9974230 | MTT BANGKOK | No item by IMO or name | No item by name (searched; no ship match) |
 
 ## 10. GISIS screenshots (30 December)
 
