@@ -24,7 +24,7 @@ Also check ships' USCG (PSIX) and EU (THETIS-MRV) certificates. A certificate's 
 
 Current class, flag or port of registry, former names, build details. Each covers only the ships it classes.
 
-DNV and Bureau Veritas can also be requested in the browser. For the other class registers, ask the user for screenshots.
+DNV's register gives flag, call sign, owner and manager, class notation, certificates, surveys, yard and dimensions. `registries.py dnv` reads it with two calls per ship: the IMO lookup, then the details. These endpoints are not documented for outside use; they were found in the register's JavaScript, and they may change. The helper waits 3 seconds between ships and saves each result in `.cache/dnv`. Bureau Veritas can be requested in the browser. For the other class registers, ask the user for screenshots.
 
 [IACS vessels in class](https://iacs.org.uk/membership/vessels-in-class) is the one list that covers every IACS member at once. It is a weekly snapshot of the ships each member classes, sent to Equasis, as a zip of one semicolon-separated CSV. `registries.py iacs` caches the newest one in `.cache/iacs`, rechecks it when it is over a week old, and matches by IMO or by part of a name (`--name`). It gives the class society, the status (Delivered, Withdrawn, Suspended, Reassigned, Reinstated) with its reason, and the survey dates. It does not give flag, owner or operator. A ship can have several rows, one for each class, so read them all. Use it to confirm a ship is classed, by whom, and whether that class was withdrawn. It is IACS's own download, but it is derived from Equasis, so do not use it to republish Equasis data.
 

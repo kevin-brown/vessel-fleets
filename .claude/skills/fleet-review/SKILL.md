@@ -84,6 +84,12 @@ uv run --with openpyxl python .claude/skills/fleet-review/scripts/registries.py 
 uv run python .claude/skills/fleet-review/scripts/registries.py iacs <IMO>... [--name <part of a name>]
 ```
 
+```bash
+uv run python .claude/skills/fleet-review/scripts/registries.py dnv <IMO>...
+```
+
+The DNV lookup uses endpoints found in the register's JavaScript, not a documented API, and it waits 3 seconds per new ship. Each ship is saved in `.cache/dnv`, so a repeat is instant; `--refresh` fetches again.
+
 The IACS lookup reads the cached class register snapshot, so a ship's class and survey dates are checked without a browser. Its flag, owner and operator are not in the data, so settle those elsewhere. See [references/sources.md](references/sources.md#classification-societies).
 
 ## 4. Write the batch

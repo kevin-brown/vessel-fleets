@@ -18,6 +18,12 @@ iacs  IACS vessels-in-class snapshot (Equasis data sent by IACS members): class
       ships classed by an IACS member, and carries no flag, owner or operator.
       The newest weekly snapshot is cached in .cache/iacs and refreshed when it
       is over a week old. A ship can have several rows, one per class.
+dnv   DNV Vessel Register: flag, call sign, owner and manager, class notation,
+      certificates, surveys, yard, and dimensions. Two calls per ship: the IMO
+      lookup gives DNV's vessel id, then the details. The endpoints are not
+      documented for outside use; they were found in the register's JavaScript.
+      Waits 3 seconds between ships, and each result is kept in .cache/dnv/<IMO>.json
+      (a ship not in the register is kept too). --refresh fetches again.
 """
 
 import argparse
@@ -28,6 +34,7 @@ import os
 import re
 import sys
 import time
+import urllib.error
 import urllib.request
 import warnings
 import zipfile
@@ -205,6 +212,67 @@ def iacs(args):
             print(f"{imo}: not classed by an IACS member in this snapshot")
 
 
+DNV_API = "https://vesselregister.dnv.com/vesselregister"
+DNV_PAGE = "https://vesselregister.dnv.com"
+DNV_CACHE = Path(__file__).resolve().parents[4] / ".cache" / "dnv"
+DNV_PAUSE = 3
+
+
+def dnv_get(url):
+    """Return (status, body) for one request. Unlike fetch(), a 4xx answer is returned, not retried."""
+    request = urllib.request.Request(url, headers={"User-Agent": UA})
+    try:
+        with urllib.request.urlopen(request, timeout=60) as response:
+            return response.status, response.read()
+    except urllib.error.HTTPError as error:
+        return error.code, error.read()
+
+
+def dnv_record(imo, refresh):
+    """Return the saved record for an IMO, fetching it first if needed (None: not in the register)."""
+    path = DNV_CACHE / f"{imo}.json"
+    if path.exists() and not refresh:
+        return json.loads(path.read_text(encoding="utf-8")), False
+    status, body = dnv_get(f"{DNV_API}/Vessel/imo/{imo}")
+    record = {"imo": imo, "summary": None, "details": None}
+    if status == 200:
+        summary = json.loads(body)
+        record["summary"] = summary
+        status, body = dnv_get(f"{DNV_API}/VesselDetails?vesselId={summary['id']}")
+        if status != 200:
+            raise SystemExit(f"DNV details for {imo} returned HTTP {status}; nothing saved.")
+        record["details"] = json.loads(body)
+    elif status != 400:
+        raise SystemExit(f"DNV lookup for {imo} returned HTTP {status}; nothing saved.")
+    DNV_CACHE.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(record, indent=1), encoding="utf-8")
+    return record, True
+
+
+def dnv(args):
+    for imo in args.imos:
+        if not re.fullmatch(r"\d{7}", imo):
+            print(f"{imo}: not a seven-digit IMO number")
+            continue
+        record, fetched = dnv_record(imo, args.refresh)
+        if fetched:
+            time.sleep(DNV_PAUSE)
+        if record["details"] is None:
+            print(f"{imo}: not in the DNV Vessel Register")
+            continue
+        d = record["details"]
+        ident, owner = d["identification"], d["owner"]
+        cls, yard, dims = d["classification"], d["yard"], d["dimensions"]
+        print(f"{imo}: {ident['vesselName']} | flag {ident['flagName'] or '?'} | "
+              f"{ident['classStatusString']} | class {cls['classNotationStringMain'] or '?'} | "
+              f"owner {owner['ownerName'] or '?'} | manager {owner['managerName'] or '?'}")
+        print(f"    built {(yard['dateOfBuild'] or '?')[:10]} at {yard['hullYardName'] or '?'} "
+              f"(yard no. {yard['hullYardBuildNo'] or '?'}) | LOA {dims['lengthOverall']} m, "
+              f"dwt {dims['dwt']}, GT {dims['grossTon69']}")
+        print(f'    reference: S854|"{DNV_PAGE}"|S1476|en:"DNV Vessel Register: '
+              f'{ident["vesselName"]} (IMO {imo}, DNV id {record["summary"]["id"]})"')
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__,
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -221,10 +289,13 @@ def main():
                          help="part of a ship name; repeat for several")
     classes.add_argument("--limit", type=int, default=50, help="most rows to print")
     classes.add_argument("imos", nargs="*")
+    register = sub.add_parser("dnv")
+    register.add_argument("--refresh", action="store_true", help="fetch again even if saved")
+    register.add_argument("imos", nargs="+")
     args = parser.parse_args()
     if args.source == "iacs" and not (args.imos or args.name):
         parser.error("iacs needs IMO numbers or --name")
-    {"uscg": uscg, "mrv": mrv, "iacs": iacs}[args.source](args)
+    {"uscg": uscg, "mrv": mrv, "iacs": iacs, "dnv": dnv}[args.source](args)
 
 
 if __name__ == "__main__":
