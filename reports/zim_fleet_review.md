@@ -119,7 +119,7 @@ EconDB lists 140 ships as operated by ZIM. 64 of them have IMOs and were checked
 
 ### 4a. Current status of every ship with an IMO
 
-208 ships have a confirmed IMO: the 195 on the fleet list, GSL Valerie (9315874), and VALOR (9628154), STAR VOYAGER (9754795), GSL AFRICA (9473626), HELGOLAND TRADER (9266530), MAGELLAN STAR (9437115), HONOR GLORY (9172595), GREEN VIEW (9377145), JIA DE (9419060) and NEW CAMELLIA (9304497) and TAVRIYA 5 (8811651) formerly in section 3a, Zhong Hong 27 (9953171) and Yuan Da Shi Dai (9916056) formerly in section 3b. NEW CAMELLIA is a near-certain name match, not yet confirmed: VesselFinder gives it as a Japanese passenger/Ro-Ro cargo ship, not a container ship. Checked live on 31 December, after batches 95238 and 95246: 203 of the 208 have a Wikidata item, and each has one item. Five still need creating (section 4c): **9122332 Phuc Hung**, which needs a new item because the item named Phuc Hung is IMO 9385568, a different ship; and **9730866 Santa Marina**, named from GISIS (Santa Marina from June 2017; the ABS record's 2014 INFINITY change is not used); and **9754795 STAR VOYAGER**, which has no item; and **9953171 Zhong Hong 27** and **9916056 Yuan Da Shi Dai**, which have no item. GISIS screenshots confirm both IMOs and MMSIs (413285820 and 413254340). Batch 95238 created nine of the items, listed in section 4a with the batch as their source.
+208 ships have a confirmed IMO: the 195 on the fleet list, GSL Valerie (9315874), and VALOR (9628154), STAR VOYAGER (9754795), GSL AFRICA (9473626), HELGOLAND TRADER (9266530), MAGELLAN STAR (9437115), HONOR GLORY (9172595), GREEN VIEW (9377145), JIA DE (9419060) and NEW CAMELLIA (9304497) and TAVRIYA 5 (8811651) formerly in section 3a, Zhong Hong 27 (9953171) and Yuan Da Shi Dai (9916056) formerly in section 3b. NEW CAMELLIA is a near-certain name match, not yet confirmed: VesselFinder gives it as a Japanese passenger/Ro-Ro cargo ship, not a container ship. Checked live on 31 December, after batches 95238 and 95246: 203 of the 208 had a Wikidata item. Batch 95281 created the other five (9122332 VINASHIN LINER 1, 9730866 Santa Marina, 9754795 STAR VOYAGER, 9953171 ZHONG HONG 27 and 9916056 YUAN DA SHI DAI), and all 54 of its lines are on Wikidata, so all 208 now have one item each. Batch 95238 created nine of the items, listed in section 4a with the batch as their source.
 
 Columns: **Registers with a record** are the sources that returned a record for the ship. **Searched, no record** are sources that were searched and returned nothing, so they need no repeat. **Missing, not in batch** are Wikidata fields with no statement and no line in the batch. **In batch** are the fields the batch fills. **Unreferenced** are statements with no source. **IACS** is the class and status from the IACS list (section 4d). Sorted by name.
 
@@ -226,7 +226,7 @@ Columns: **Registers with a record** are the sources that returned a record for 
 | 9980708 | PEGASUS GLORY | Q143457576 | KR (Delivered) | KR | PSIX, DNV | owner, operator, length, builder, deadweight | created in 95238 | - |
 | 9707522 | Pegasus Peta | Q104034882 | KR (Delivered) | KR | PSIX, DNV | name, owner, operator, build year | - | P458, P8047, P587, P1093, P2317, P2043, P4519 |
 | 9960526 | Pelican I | Q141256447 | NV (Delivered) | PSIX, ITU, DNV, ship-db | - | owner | - | - |
-| 9122332 | Phuc Hung | none | not in IACS | PSIX, EconDB, GISIS | DNV, Lloyd's | all (no item) | - | - |
+| 9122332 | VINASHIN LINER 1 | Q143465340 | not in IACS | PSIX, EconDB, GISIS | DNV, Lloyd's | - (created in batch 95281) | - | - |
 | 9334521 | Pontresina | Q105764899 | ABS (Delivered) | PSIX, EconDB, ABS | DNV, Lloyd's | name, owner, operator, build year | - | P458, P8047, P587, P1093, P2317, P2043, P176, P4519 |
 | 9481520 | Porto | Q84262208 | NV (Delivered), NV (Delivered) | PSIX, DNV, EconDB | Lloyd's | name, MMSI, owner, operator, build year | - | P458, P8047, P1093, P2317, P2043, P176, P4519 |
 | 9164603 | POS YOKOHAMA | Q143457544 | KR (Delivered) | KR | PSIX, DNV | owner, operator, length, builder, deadweight | created in 95238 | - |
@@ -235,7 +235,7 @@ Columns: **Registers with a record** are the sources that returned a record for 
 | 9398412 | San Diego | Q84264850 | KR (Delivered), KR (Delivered) | PSIX, ITU, KR, ship-db | DNV | owner | - | - |
 | 9290555 | Santa Linea | Q6717719 | NV, NV | ship-db, GISIS | Lloyd's | owner | - | P137, P2317, P2043, P176 |
 | 9290567 | Santa Loretta | Q6717715 | NV, NV | ship-db | Lloyd's | owner | - | P137 |
-| 9730866 | Santa Marina | none | ABS (Delivered) | EconDB, ABS, GISIS | PSIX, DNV, Lloyd's | operator (no item); name and MMSI from GISIS | - | - |
+| 9730866 | Santa Marina | Q143465332 | ABS (Delivered) | EconDB, ABS, GISIS | PSIX, DNV, Lloyd's | operator (created in batch 95281); name and MMSI from GISIS | - | - |
 | 9968011 | Sapphire | Q143002959 | NV (Delivered) | PSIX, DNV, ship-db | ITU | owner | - | - |
 | 9250971 | Savannah | Q117023857 | NKK (Delivered) | PSIX, ITU, ship-db | DNV | owner | - | P458, P587, P176 |
 | 9383297 | Seaboard Ranger | Q84261876 | NV (Delivered) | PSIX, DNV, EconDB | Lloyd's | name, MMSI, owner, operator, build year | - | P458, P8047, P1093, P2317, P2043, P176, P4519 |
@@ -254,7 +254,7 @@ Columns: **Registers with a record** are the sources that returned a record for 
 | 9366512 | Spirit Of Dubai | Q105766103 | ABS (Delivered) | PSIX, EU MRV, EconDB, ABS | DNV, Lloyd's | name, owner, build year, builder | - | P458, P8047, P587, P1093, P2317, P2043 |
 | 9634646 | St. John | Q117028107 | BV (Delivered) | PSIX, EU MRV, EconDB | DNV, Lloyd's | name, owner, operator, call sign, build year, builder | - | P458, P8047, P587 |
 | 9242596 | Star Comet | Q83488881 | RINA (Delivered) | PSIX, EU MRV, GISIS | DNV | owner, operator, deadweight | - | P458, P2317, P176 |
-| 9754795 | STAR VOYAGER | none | KR (Delivered), KR (Delivered) | KR | - | all (no item) | - | - |
+| 9754795 | STAR VOYAGER | Q143465343 | KR (Delivered), KR (Delivered) | KR | - | - (created in batch 95281) | - | - |
 | 9698381 | Sunny Calla | Q117111018 | ABS (Withdrawn), KR (Delivered), NKK (Withdrawn) | EconDB, KR | PSIX, DNV, Lloyd's, ClassNK, ABS | name, owner, operator, call sign, build year, builder | - | P458, P8047, P587 |
 | 9669639 | Sunny Iris | Q117110156 | KR (Withdrawn), NKK (Delivered) | none | PSIX, DNV, KR | name, owner, operator, call sign, build year, builder | - | P458, P8047, P587 |
 | 9450583 | Synergy Oakland | Q105767910 | NV | PSIX, DNV, EconDB | Lloyd's | name, owner, operator, build year, builder | - | P458, P8047, P587, P1093, P2317, P2043, P4519 |
@@ -280,10 +280,10 @@ Columns: **Registers with a record** are the sources that returned a record for 
 | 9941104 | XIN AN | Q143457559 | CCS (Delivered) | EconDB | PSIX, DNV, Lloyd's | owner, operator, length, builder, deadweight | created in 95238 | - |
 | 9305582 | Yantian I | Q52375137 | NV, NV | ship-db, GISIS | Lloyd's | owner | - | P587, P2317, P176 |
 | 9322346 | Yokohama Star | Q105764479 | LRS (Delivered) | PSIX, ITU, ship-db, GISIS | DNV | owner | - | P458, P587, P2317, P2043 |
-| 9916056 | Yuan Da Shi Dai | none | not in IACS | VesselFinder, GISIS | PSIX, EU MRV, DNV, Lloyd's | all (no item) | - | - |
+| 9916056 | Yuan Da Shi Dai | Q143465339 | not in IACS | VesselFinder, GISIS | PSIX, EU MRV, DNV, Lloyd's | - (created in batch 95281) | - | - |
 | 9938949 | ZHONG GU LAN ZHOU | Q143457552 | CCS (Delivered) | EconDB | PSIX, DNV, Lloyd's | owner, operator, length, builder, deadweight | created in 95238 | - |
 | 9938951 | ZHONG GU XI AN | Q143457556 | CCS (Delivered) | EconDB | PSIX, DNV, Lloyd's | owner, operator, length, builder, deadweight | created in 95238 | - |
-| 9953171 | Zhong Hong 27 | none | not in IACS | GISIS | PSIX, EU MRV, DNV, Lloyd's | all (no item) | - | - |
+| 9953171 | Zhong Hong 27 | Q143465335 | not in IACS | GISIS | PSIX, EU MRV, DNV, Lloyd's | - (created in batch 95281) | - | - |
 | 9677026 | ZIM Alabama | Q83631850 | ABS (Delivered) | PSIX, ITU, ship-db | DNV | owner, operator | - | P2317, P176 |
 | 9960540 | ZIM Albatross | Q135750600 | NV (Delivered) | PSIX, ITU, DNV, ship-db | - | owner | - | - |
 | 9968085 | ZIM Alexandrite | Q143002967 | NV (Delivered) | PSIX, DNV, ship-db | ITU | owner | - | - |
@@ -353,17 +353,7 @@ Still unreferenced on Wikidata, and why:
 
 ### 4c. Lookups for ships with no item
 
-Five ships have no Wikidata item: 9122332, 9730866, 9754795, 9953171 and 9916056. `reports/next_quickstatements.txt` creates 9730866, 9953171 and 9916056 from their GISIS records, 9754795 (STAR VOYAGER) from its KR record, and 9122332 as VINASHIN LINER 1 from its PSIX record (name and flag only; PSIX gives no MMSI, call sign, tonnage or build date). STAR VOYAGER (9754795) is in the file from its KR record, referenced to the Korean Register item Q719505 (stated in), with no URL. Its MMSI is not in the file: no source here gives one. IACS gives a class for 9730866 (ABS) and 9754795 (KR); 9122332, 9953171 and 9916056 have no IACS match. Register results come from the checks in sections 4a and 5. The KR and ABS results are from the screenshots. Ships that now have an item (the nine created in batch 95238 and the earlier ones) are not listed here; their results are in section 4a.
-
-| IMO | IACS (class, name) | Register results | Still needed |
-|---|---|---|---|
-| 9122332 | none | PSIX: VINASHIN LINER 1 (Viet Nam). The Wikidata item named Phuc Hung has IMO 9385568, a different ship | Class, owner, and whether the Wikidata name is the same ship |
-| 9754795 | KR, STAR VOYAGER | KR record: container ship, Korea flag, built 2016, Namsung Shipping Co., Busan yard. VesselFinder matches the same IMO | Owner, operator, MMSI (item and call sign are in the QS file) |
-| 9730866 | ABS, Santa Marina (ABS name INFINITY); GISIS name Santa Marina from June 2017 | ABS: Marshall Islands, owner Continent Maritime S.A., GT 17119, dwt 21512, built 2017-06-27 at CSBC Taiwan (hull 1052). GISIS: MMSI 538007457, call sign V7OS2 | Item, operator |
-| 9953171 | none | GISIS: Zhong Hong 27, flag China (2021-08), MMSI 413285820, call sign BOQZ2, container ship (fully cellular), built 2021-08, GT 17,000, owner Xiamen Zhonghong Shipping. VesselFinder: 25,427 dwt. Not in PSIX, EU MRV, DNV or Lloyd's | Item, operator |
-| 9916056 | none | GISIS: Yuan Da Shi Dai, flag China (2020-11), MMSI 413254340, general cargo ship, built 2020-11, GT 8,071, owner Qingdao Yuanda Junsheng Shpg. No call sign on GISIS. VesselFinder: 8,800 dwt. GISIS and VesselFinder say general cargo, not the container type in EconDB. Not in PSIX, EU MRV, DNV or Lloyd's | Operator, call sign (none on GISIS) |
-
-ClassNK gives flag, owner, manager and deadweight. Lloyd's gives flag and owner, but no manager or deadweight. Neither gives a builder. The Lloyd's pages were reached through its public search, which links to a restricted Class Direct record (classdirect.lr.org). Those records may need a login.
+None. The five ships that had no Wikidata item were created in batch 95281 (see section 4a), so this section has no open rows.
 
 ### 4d. IACS check
 
@@ -402,7 +392,6 @@ Each row is one place to pull from. The ship list is the IMOs that have no looku
 | GISIS (user screenshots) | Names, flags, MMSI, owner, GT; decides flag conflicts | 156 ships with no GISIS screenshot yet; request IMOs in short lists | 156 |
 | Equasis (user login) | Flag and owner history where GISIS has no record | 9415985, 9395109, 9395020, 9395111, 9366457, 9414137, 9453365, 9216987, 9664275, 9450375, 9799915, 9307229, 9127538, 9293818, 9403839, 9936513, 9477359, 9326952, 9894648, 9634684, 9401075, 9619438, 9605279, 9299525, 9308003, 9744685, 9481520, 9144718, 9383297, 9437385, 9629407, 9297606, 9629419 | 33 |
 | ship-db (www.ship-db.de) | Dated names, owners, operators | Done for the 85 ZIM IMOs; no other pull planned | 0 |
-| Wikidata (fix, not a pull) | Ships with no item | 9122332, 9730866, 9754795, 9953171, 9916056 | 5 |
 
 **ITU MARS note (31 December).** The 83 ITU records cover flag, MMSI and call sign. Comparing the latest ITU record with current Wikidata values gives these results:
 
