@@ -275,7 +275,7 @@ Columns: **Registers with a record** are the sources that returned a record for 
 | 9954187 | Mississippi | none | NV (Delivered) | PSIX, ITU, DNV | - | all (no item) | - | - |
 | 9407134 | MOL Emerald | Q52378348 | NV | PSIX, DNV, EU MRV, EconDB | Lloyd's | name, operator, owner | - | P587, P176, P1093, P2043, P458 |
 | 9968073 | Moonstone | Q143002990 | NV (Delivered) | PSIX, DNV, ship-db | ITU | owner | - | - |
-| 9619438 | MSC Albany | Q83639830 | LRS (Withdrawn), RINA | PSIX, EU MRV | DNV | MMSI, operator, owner, deadweight | - | P176 |
+| 9619438 | MSC Albany | Q83639830 | LRS (Withdrawn), RINA | PSIX, EU MRV | DNV, Lloyd's | MMSI, operator, owner, deadweight | - | P176 |
 | 9605279 | MSC Amalfi | Q84263723 | NV (Delivered) | PSIX, DNV, EU MRV | - | MMSI, owner, builder | - | P8047, P4519, P1093, P2043, P458 |
 | 1031226 | MSC Licia X | Q142935814 | LRS (Delivered) | PSIX | DNV | owner, builder, deadweight, length, build | - | - |
 | 9189354 | MSC Matera VI | Q52347133 | BV (Delivered), BV (Delivered) | ship-db, GISIS | Lloyd's | ZIM operator, owner, deadweight | - | P1448, P587, P176, P2043 |
@@ -324,7 +324,7 @@ Columns: **Registers with a record** are the sources that returned a record for 
 | 9366512 | Spirit Of Dubai | Q105766103 | ABS (Delivered) | PSIX, EU MRV, EconDB, ABS | DNV, Lloyd's | name | - | P8047, P587, P4519, P1093, P2043, P458 |
 | 9634646 | St. John | Q117028107 | BV (Delivered) | PSIX, EU MRV, EconDB | DNV, Lloyd's | name, operator, owner, builder | - | P8047, P587, P458 |
 | 9242596 | Star Comet | Q83488881 | RINA (Delivered) | PSIX, EU MRV, GISIS | DNV | operator, owner, deadweight | name, MMSI | P8047, P176, P458 |
-| 9698381 | Sunny Calla | Q117111018 | ABS (Withdrawn), KR (Delivered), NKK (Withdrawn) | EconDB, KR | PSIX, DNV, Lloyd's | name, operator | - | P8047, P587, P458 |
+| 9698381 | Sunny Calla | Q117111018 | ABS (Withdrawn), KR (Delivered), NKK (Withdrawn) | EconDB, KR | PSIX, DNV, Lloyd's, ClassNK | name, operator | - | P8047, P587, P458 |
 | 9669639 | Sunny Iris | Q117110156 | KR (Withdrawn), NKK (Delivered) | none | PSIX, DNV, KR | name, operator, owner, builder | - | P8047, P587, P458 |
 | 9450583 | Synergy Oakland | Q105767910 | NV | PSIX, DNV, EconDB | Lloyd's | name, operator, owner, builder | - | P8047, P587, P4519, P1093, P2043, P458 |
 | 9196840 | Tampa I | Q83488297 | LRS (Delivered), LRS (Delivered) | Lloyd's, ship-db, GISIS | - | ZIM operator, MMSI, owner, deadweight | - | P176, P1093, P2043, P458 |
@@ -465,16 +465,16 @@ Each row is one place to pull from. The ship list is the IMOs that have no looku
 | US Coast Guard PSIX (cgmix.uscg.mil) | Flag, GT, LOA, dwt, build year for US callers | Done 31 December: 13 ships, all with a flag record (Liberia: ESL Mundra, GSL Valerie, ZIM Europe, ZIM Tampa, Torrance, Rotterdam; Malta: Kingston, Shanghai, Yantian I, ZIM Monaco; Germany: Santa Linea, Santa Loretta; Israel: ZIM Qingdao) | 0 |
 | ITU MARS ship stations (mmsapp.itu.int) | Flag and MMSI | Done 31 December: 122 IMOs looked up, 83 with a record, 39 with none (see the note below the table) | 0 |
 | Class register: DNV (vesselregister.dnv.com) | Owner, manager, yard, GT, dwt for NV-classed ships | Done 31 December: 8 ships, all with a record. Flags agree with PSIX. Four owners are single-ship companies | 0 |
-| Class register: Lloyd's Register (lr.org) | Class status, owner, yard for LRS-classed ships | Done 31 December: 12 of 13 ships have a record (class status, registered owner, flag, build date, Lloyd's ID). 9619438 (MSC Albany) has none | 1 |
-| Class register: ClassNK | Class status, owner, yard for NKK-classed ships | Done 31 December through the ClassNK ship detail pages (register/regships/one_dsp.aspx?imo=): 17 of 18 ships have a record, with flag, registered owner and manager. No record for 9698381 (TVL Keelung) | 1 |
-| Class register: Korean Register (screenshot) | Owner, GT, dwt for KR-classed ships without a record. 9398400, 9669639 and 9398462 were checked on the KR register and returned no record | 9398400, 9669639, 9398462 | 3 |
-| Class register: ABS (screenshot) | Owner, GT, dwt for ABS-classed ships. ABS lookup: https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=<IMO> | [9698381](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9698381), [9398462](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9398462), [9677026](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9677026), [9231808](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9231808), [9699115](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9699115) | 5 |
+| Class register: Lloyd's Register (lr.org) | Class status, owner, yard for LRS-classed ships | Done 31 December: 12 of 13 ships have a record (class status, registered owner, flag, build date, Lloyd's ID). 9619438 (MSC Albany) was checked and has no record | 0 |
+| Class register: ClassNK | Class status, owner, yard for NKK-classed ships | Done 31 December through the ClassNK ship detail pages (register/regships/one_dsp.aspx?imo=): 17 of 18 ships have a record, with flag, registered owner and manager. 9698381 (TVL Keelung) was checked and has no record | 0 |
+| Class register: Korean Register (screenshot) | Owner, GT, dwt for KR-classed ships without a record | None left. 9398400, 9669639 and 9398462 were checked on the KR register and have no record | 0 |
+| Class register: ABS (screenshot) | Owner, GT, dwt for ABS-classed ships. ABS lookup: https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=<IMO> | [9698381](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9698381) | 1 |
 | Class register: Bureau Veritas | Owner, yard, dwt for BV-classed ships | Done 31 December through the BV Fleet ship particulars (browser, with retries): 12 of 14 ships with owner, builder, yard number, build date, GT and deadweight. Saved in reports/bv_particulars.csv. Two left: 9507702 (Contship Era, no BV result on 4 tries) and 9255751 (BV lists it as HERMANN SCHEPERS, class withdrawn; its particulars popup did not load on 4 tries) | 2 |
 | Class register: RINA, CCS, PRS | Class status and owner | RINA done (see above). CCS done through the CCS international ship list (ccs.org.cn, IMO search): 5 of 5 CCS-classed ships found, with flag, tonnage and type; owner and manager are not shown there. PRS: the sea-going register is not published online. prs.pl publishes only inland waterways and yacht registers, and neither lists these ships. Rotterdam Trader (9255751) is PRS-classed per IACS and not in the CCS list | 1 |
 | GISIS (user screenshots) | Names, flags, MMSI, owner, GT; decides flag conflicts | 155 ships with no GISIS screenshot yet; request IMOs in short lists | 155 |
 | Equasis (user login) | Flag and owner history where GISIS has no record | 9415985, 9395109, 9395020, 9395111, 9366457, 9414137, 9453365, 9216987, 9664275, 9450375, 9799915, 9307229, 9127538, 9293818, 9403839, 9936513, 9477359, 9326952, 9894648, 9634684, 9401075, 9619438, 9605279, 9299525, 9308003, 9744685, 9481520, 9144718, 9383297, 9437385, 9629407, 9297606, 9629419 | 33 |
 | ship-db (www.ship-db.de) | Dated names, owners, operators | Done for the 85 ZIM IMOs; no other pull planned | 0 |
-| Wikidata (fix, not a pull) | Ships with no item | 1100637, 1020629, 9968918, 1100649, 9967043, 9923968, 7801855, 9932933, 9954187, 9974230, 9827334, 9980708, 9122332, 9164603, 9730866, 9968114, 9329590, 1132290, 9941104, 9938949, 9938951, 9936525, 9973690, 9973688, 9389708 | 25 |
+| Wikidata (fix, not a pull) | Ships with no item (checked against live Wikidata: 14 of the 25 listed earlier now have one) | 9967043, 9974230, 9980708, 9122332, 9164603, 9730866, 9968114, 9329590, 9941104, 9938949, 9938951 | 11 |
 
 **ITU MARS note (31 December).** The 83 ITU records cover flag, MMSI and call sign. Comparing the latest ITU record with current Wikidata values gives these results:
 
