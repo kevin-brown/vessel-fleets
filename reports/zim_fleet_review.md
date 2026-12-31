@@ -105,13 +105,13 @@ ZIM Australia, New Zealand and Asia had ZIM operator lines written from the owne
 
 ### 3b. EconDB ships without an IMO
 
-EconDB lists 140 ships as operated by ZIM. 64 of them have IMOs and were checked against the registers. None shows a ZIM link, so none is added to ZIM's list; the 64 are not repeated here. The five ships below have no IMO and no IACS match. Tian En 7 and Ze Yuan are treated as inland vessels without an IMO (per the user). Zhong Hong 27 (9953171) and Yuan Da Shi Dai (9916056) have moved to sections 4a and 4c.
+EconDB lists 140 ships as operated by ZIM. 64 of them have IMOs and were checked against the registers. None shows a ZIM link, so none is added to ZIM's list; the 64 are not repeated here. The five ships below have no IMO and no IACS match. Tian En 7, Ze Yuan and Tuo Yuan are treated as inland vessels without an IMO (per the user). Zhong Hong 27 (9953171) and Yuan Da Shi Dai (9916056) have moved to sections 4a and 4c.
 
 | Ship | Call sign | MMSI | Type | Built | Result | Status |
 |---|---|---|---|---|---|---|
 | Tian En 7 | – | 413696280 | Container | 2011 | ITU MMSApp: MMSI 413696280 is confirmed, but the ITU record names it LIANGXIANG (GT 6967), with no IMO and no call sign. Name search returns nothing. The user says this is an inland vessel without an IMO. | Inland, no IMO (user) |
 | Xin Ou 15 | BQAZ9 | 413376010 | Container | 2010 | Name search returns nothing. | Not found |
-| Tuo Yuan | BQHF3 | 413696150 | Container | – | Name search returns nothing. | Not found |
+| Tuo Yuan | BQHF3 | 413696150 | Container | – | Name search returns nothing. Per the user, this MMSI is an inland vessel. | Inland, no IMO (user) |
 | Ze Yuan | BQHF4 | 413697940 | Container | – | Name search gives FENG ZE YUAN, IMO 9336270, MMSI 477407600. That MMSI does not match, so the IMO is not used. | Inland, no IMO (user) |
 | Newport Cypress 99 | – | 574400594 | Cargo | – | Name search gives NEWPORT CYPRESS 96, IMO 574404073, Vietnam. The MMSI does not match. | Rejected |
 
