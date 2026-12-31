@@ -109,9 +109,8 @@ ZIM Australia, New Zealand and Asia had ZIM operator lines written from the owne
 |---|---|---|---|
 | NEWPORT CYPRESS 02 | QNX | none | Try AIS, former names or the operator's list. |
 | SHUN TAI 18 | UT6 | none | Try AIS, former names or the operator's list. |
-| TAVRIYA 5 | TYI | none | Stated by the user as IMO 8811651, not yet confirmed. VesselFinder shows that IMO as AIKOR, a Nigerian general cargo ship built 1988 (MMSI 657214200, call sign 5ORO1), with no former name listed; Wikidata has it as Alkor (Q117073381). Please confirm the name before moving the ship. |
 
-The three unmatched queue ships left are NEWPORT CYPRESS 02, SHUN TAI 18 and TAVRIYA 5. The three BARGE ships were removed from this list: they have no IMO or MMSI to match against. The seven EconDB ships with no IMO and no IACS match are in section 3b.
+The two unmatched queue ships left are NEWPORT CYPRESS 02 and SHUN TAI 18. The three BARGE ships were removed from this list: they have no IMO or MMSI to match against. The seven EconDB ships with no IMO and no IACS match are in section 3b.
 
 ### 3b. EconDB ships without an IMO
 
@@ -131,7 +130,7 @@ EconDB lists 140 ships as operated by ZIM. 64 of them have IMOs and were checked
 
 ### 4a. Current status of every ship with an IMO
 
-205 ships have a confirmed IMO: the 195 on the fleet list, GSL Valerie (9315874), and VALOR (9628154), STAR VOYAGER (9754795), GSL AFRICA (9473626), HELGOLAND TRADER (9266530), MAGELLAN STAR (9437115), HONOR GLORY (9172595), GREEN VIEW (9377145), JIA DE (9419060) and NEW CAMELLIA (9304497) from section 3a. NEW CAMELLIA is a near-certain name match, not yet confirmed: VesselFinder gives it as a Japanese passenger/Ro-Ro cargo ship, not a container ship. Checked live on 31 December, after batches 95238 and 95246: 202 of the 205 have a Wikidata item, and each has one item. Three still need creating (section 4c): **9122332 Phuc Hung**, which needs a new item because the item named Phuc Hung is IMO 9385568, a different ship; and **9730866 Santa Marina**, held until the name (INFINITY or Santa Marina) is decided; and **9754795 STAR VOYAGER**, which has no item. Batch 95238 created nine of the items, listed in section 4a with the batch as their source.
+206 ships have a confirmed IMO: the 195 on the fleet list, GSL Valerie (9315874), and VALOR (9628154), STAR VOYAGER (9754795), GSL AFRICA (9473626), HELGOLAND TRADER (9266530), MAGELLAN STAR (9437115), HONOR GLORY (9172595), GREEN VIEW (9377145), JIA DE (9419060) and NEW CAMELLIA (9304497) and TAVRIYA 5 (8811651) from section 3a. NEW CAMELLIA is a near-certain name match, not yet confirmed: VesselFinder gives it as a Japanese passenger/Ro-Ro cargo ship, not a container ship. Checked live on 31 December, after batches 95238 and 95246: 203 of the 206 have a Wikidata item, and each has one item. Three still need creating (section 4c): **9122332 Phuc Hung**, which needs a new item because the item named Phuc Hung is IMO 9385568, a different ship; and **9730866 Santa Marina**, held until the name (INFINITY or Santa Marina) is decided; and **9754795 STAR VOYAGER**, which has no item. Batch 95238 created nine of the items, listed in section 4a with the batch as their source.
 
 Columns: **Registers with a record** are the sources that returned a record for the ship. **Searched, no record** are sources that were searched and returned nothing, so they need no repeat. **Missing, not in batch** are Wikidata fields with no statement and no line in the batch. **In batch** are the fields the batch fills. **Unreferenced** are statements with no source. **IACS** is the class and status from the IACS list (section 4d). Sorted by name.
 
@@ -272,6 +271,7 @@ Columns: **Registers with a record** are the sources that returned a record for 
 | 9450583 | Synergy Oakland | Q105767910 | NV | PSIX, DNV, EconDB | Lloyd's | name, owner, operator, build year, builder | - | P458, P8047, P587, P1093, P2317, P2043, P4519 |
 | 9196840 | Tampa I | Q83488297 | LRS (Delivered), LRS (Delivered) | Lloyd's, ship-db, GISIS | - | MMSI, owner | - | P458, P1093, P2043, P176 |
 | 9675834 | Tampa Trader | Q117110350 | LRS (Delivered), LRS (Delivered) | PSIX, DNV, Lloyd's, EconDB | - | name, owner, operator, call sign, build year, builder | - | P458, P8047, P587 |
+| 8811651 | TAVRIYA 5 | Q117073381 | not in IACS | - | - | name, owner, operator, call sign, build year | - | P458, P8047, P587, P176 |
 | 9398462 | Tianjin | Q83632377 | ABS (Delivered), KR (Withdrawn), KR (Withdrawn) | PSIX, ITU, ship-db | DNV, KR | owner | - | P176 |
 | 9218650 | Torrance | Q83489284 | RINA (Delivered), RINA (Delivered) | ship-db, GISIS | Lloyd's | flag, MMSI, owner, call sign | - | P176 |
 | 9968114 | TOYAMA TRADER | Q143457567 | KR (Delivered) | KR | PSIX, DNV | owner, operator, length, builder, deadweight | created in 95238 | - |
@@ -374,7 +374,7 @@ ClassNK gives flag, owner, manager and deadweight. Lloyd's gives flag and owner,
 
 ### 4d. IACS check
 
-All 205 ships with a confirmed IMO were checked against the IACS list (Equasis export, 17 December 2026). 197 are in the list with one or more class rows; 8 are not. Classes: NV 93, LRS 22, ABS 20, KR 22, NKK 20, BV 14, RINA 15, CCS 6, PRS 1. 58 ships have more than one class row (the full result is in the IACS column of section 4a).
+All 206 ships with a confirmed IMO were checked against the IACS list (Equasis export, 17 December 2026). 197 are in the list with one or more class rows; 9 are not. Classes: NV 93, LRS 22, ABS 20, KR 22, NKK 20, BV 14, RINA 15, CCS 6, PRS 1. 58 ships have more than one class row (the full result is in the IACS column of section 4a).
 
 | IMO | Ship | Result | Next step |
 |---|---|---|---|
@@ -386,6 +386,7 @@ All 205 ships with a confirmed IMO were checked against the IACS list (Equasis e
 | 9177624 | Pacific Fighter | Not in IACS list | Class and status: a class register |
 | 9673185 | Shinseto | Not in IACS list | Class and status: a class register |
 | 9304497 | New Camellia | Not in IACS list | Class and status: a class register; the VesselFinder type (passenger/Ro-Ro cargo) differs from the container entry |
+| 8811651 | TAVRIYA 5 | Not in IACS list | Class and status: a class register. The former name TAVRIYA is from the user, citing Shipspotting (not opened here) |
 
 ## 5. Data pulls still needed, by place
 
