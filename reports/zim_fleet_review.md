@@ -208,8 +208,8 @@ Columns: **Registers with a record** are the sources that returned a record for 
 | 9324849 | ANL Windarra | Q52375731 | NKK (Delivered), NV | PSIX, DNV, EconDB | Lloyd's | operator, owner | - | P1448, P8047, P587, P176, P2043 |
 | 9398448 | Antwerp | Q84264842 | KR (Reassigned) | PSIX, ITU, KR, ship-db | DNV, Lloyd's | owner | - | - |
 | 9968097 | Aquamarine | Q143002963 | NV (Delivered) | PSIX, DNV, ship-db, GISIS | ITU | owner | - | - |
-| 9395109 | AS Fabiana | Q83641594 | ABS (Delivered) | PSIX, EU MRV | DNV | name, MMSI, owner, builder, deadweight | - | P8047, P137, P2043 |
-| 9395020 | As Felicia | Q84261074 | ABS (Delivered) | PSIX, EconDB | DNV, Lloyd's | name, MMSI, owner, builder | - | P8047, P137, P4519, P1093, P2043, P458 |
+| 9395109 | AS Fabiana | Q83641594 | ABS (Delivered) | PSIX, EU MRV, ABS | DNV | name, MMSI | - | P8047, P137, P2043 |
+| 9395020 | As Felicia | Q84261074 | ABS (Delivered) | PSIX, EconDB, ABS | DNV, Lloyd's | name, MMSI | - | P8047, P137, P4519, P1093, P2043, P458 |
 | 9395111 | As Fiorella | Q84261081 | ABS (Delivered) | PSIX, EU MRV, EconDB | DNV, Lloyd's | name, MMSI, owner, builder | - | P8047, P137, P4519, P1093, P2043, P458 |
 | 9366457 | Asiatic Wave | Q84260167 | BV (Delivered), NV (Withdrawn) | PSIX, EU MRV, EconDB | DNV, Lloyd's | name, MMSI, operator, owner, builder | - | P8047, P4519, P1093, P2043, P458 |
 | 9414137 | Atlantic South | Q84259982 | NV | DNV | PSIX | name, MMSI, operator, owner, builder | - | P8047, P4519, P1093, P2043, P458 |
@@ -473,7 +473,7 @@ Each row is one place to pull from. The ship list is the IMOs that have no looku
 | Class register: Lloyd's Register (lr.org) | Class status, owner, yard for LRS-classed ships | Done 31 December: 12 of 13 ships have a record (class status, registered owner, flag, build date, Lloyd's ID). 9619438 (MSC Albany) has none | 1 |
 | Class register: ClassNK | Class status, owner, yard for NKK-classed ships | Done 31 December through the ClassNK ship detail pages (register/regships/one_dsp.aspx?imo=): 17 of 18 ships have a record, with flag, registered owner and manager. No record for 9698381 (TVL Keelung) | 1 |
 | Class register: Korean Register (screenshot) | Owner, GT, dwt for KR-classed ships without a record. 9398400, 9669639 and 9398462 were checked on the KR register and returned no record | 9398400, 9669639, 9398462 | 3 |
-| Class register: ABS (screenshot) | Owner, GT, dwt for ABS-classed ships | 9395109, 9395020, 9395111, 9799915, 1037218, 1020629, 9968918, 9967043, 9932933, 9398400, 9334521, 9730866, 9366512, 9698381, 9398462, 9677026, 9231808, 9699115 | 18 |
+| Class register: ABS (screenshot) | Owner, GT, dwt for ABS-classed ships. ABS lookup: https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=<IMO> | 9395111, 9799915, 1037218, 1020629, 9968918, 9967043, 9932933, 9398400, 9334521, 9730866, 9366512, 9698381, 9398462, 9677026, 9231808, 9699115 | 16 |
 | Class register: Bureau Veritas | Owner, yard, dwt for BV-classed ships | Done 31 December through the BV Fleet ship particulars (browser, with retries): 12 of 14 ships with owner, builder, yard number, build date, GT and deadweight. Saved in reports/bv_particulars.csv. Two left: 9507702 (Contship Era, no BV result on 4 tries) and 9255751 (BV lists it as HERMANN SCHEPERS, class withdrawn; its particulars popup did not load on 4 tries) | 2 |
 | Class register: RINA, CCS, PRS | Class status and owner | RINA done (see above). CCS done through the CCS international ship list (ccs.org.cn, IMO search): 5 of 5 CCS-classed ships found, with flag, tonnage and type; owner and manager are not shown there. PRS: the sea-going register is not published online. prs.pl publishes only inland waterways and yacht registers, and neither lists these ships. Rotterdam Trader (9255751) is PRS-classed per IACS and not in the CCS list | 1 |
 | GISIS (user screenshots) | Names, flags, MMSI, owner, GT; decides flag conflicts | 155 ships with no GISIS screenshot yet; request IMOs in short lists | 155 |
@@ -532,8 +532,8 @@ The Ship column uses the current name on the ship's register where it differs fr
 | 30 | 9308003 | Navios Summer | Q84260925 | name, MMSI, owner, build year | 4 | [search IMO 9308003](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9308003) |  |
 | 31 | 9366457 | MEDKON PERLA | Q84260167 | name, MMSI, owner, build year | 4 | [search IMO 9366457](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9366457) |  |
 | 32 | 9383297 | Seaboard Ranger | Q84261876 | name, MMSI, owner, build year | 4 | [search IMO 9383297](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9383297) |  |
-| 33 | 9395020 | SL FALCON | Q84261074 | name, MMSI, owner, build year | 4 | [search IMO 9395020](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9395020) |  |
-| 34 | 9395109 | AS Fabiana | Q83641594 | name, MMSI, owner, build year | 4 | [search IMO 9395109](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9395109) |  |
+| 33 | 9395020 | SL FALCON | Q84261074 | MMSI | 1 | [search IMO 9395020](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9395020) |  |
+| 34 | 9395109 | AS Fabiana | Q83641594 | name, MMSI | 2 | [search IMO 9395109](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9395109) |  |
 | 35 | 9395111 | SL HAWK | Q84261081 | name, MMSI, owner, build year | 4 | [search IMO 9395111](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9395111) |  |
 | 36 | 9401075 | Melina | Q84259696 | name, MMSI, owner, build year | 4 | [search IMO 9401075](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9401075) |  |
 | 37 | 9414137 | Atlantic South | Q84259982 | name, MMSI, owner, build year | 4 | [search IMO 9414137](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9414137) |  |
