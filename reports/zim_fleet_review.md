@@ -61,18 +61,6 @@ ship-db names a non-ZIM operator for 11 ships, all of which are on our ZIM list.
 
 ZIM Australia, New Zealand and Asia had ZIM operator lines written from the owner rule. Those lines conflict with the ship-db operator above, so the owner-based rule needs a second look for these three.
 
-### 2c. Operator calls made 30 December
-
-- **ZF counts as ZIM.** ZF Rotterdam LP (ZIM Rotterdam) and ZF Shenzhen LP (ZIM Shenzhen) are treated as ZIM-named owners, so ZIM is the operator.
-- **ZIM Rotterdam (Q83592471):** the Wikidata item has IMO 9398450, so the item is confirmed. The batch adds ZIM as operator from 2024. That start is the earliest MRV year that names ZF Rotterdam LP (the 2024 MRV report). The MRV reports don't give a start date, so 2024 is inferred and the line uses year precision. The 2025 MRV report also names ZF Rotterdam LP.
-- **ZIM Shenzhen (Q83632016):** Wikidata already has ZIM as operator from the existing statement, so no line is added.
-- **Four Star (Q52354063):** the batch ends ZIM as operator and as owner from 2019-04, and adds the scrapped date (P576) as 2019-04. Both dates are from GISIS, which gives 2019-04-19 in one place and 2019-04-20 in another. Month precision covers both, so the line doesn't pick one.
-- **ZIM Haifa / Torrance (Q83489284):** the item has IMO 9218650, so it's confirmed. Ship-db has the ZIM name for 2021 to 2024, which is a dated entry, so the batch adds ZIM as operator from 2021, with no end, sourced to the ship-db page you linked (wbn_nr=SSHK1335320), which lists the ship as Torrance from 2024 with no end date and ZIM Integrated as operator. The operator entry on that page is undated, so the open end rests on your ruling; the ZIM Haifa name ends in 2024. Ship-db gives years only, so the start uses year precision. The item's label is still the placeholder "IMO 9218650", which needs a separate label fix. The GISIS name history agrees: ZIM Haifa from 2021-08, and Torrance from 2024-03.
-- **ZIM Haifa / Torrance name history (Q83489284):** the ZIM Haifa name ends in 2024, and the ZIM operator does not. The batch adds the name history from the ship-db page you linked: APL England 2001–2020, Torrance 2020–2021, ZIM Haifa 2021–2024, and Torrance from 2024. Each name is a separate statement with year precision, sourced to that page. The ZIM operator line from 2021 has no end date.
-- **Torrance label (Q83489284):** the batch sets the English label to Torrance, replacing the placeholder "IMO 9218650", and adds ZIM Haifa and APL England as aliases.
-- **Yokohama Star (Q105764479, IMO 9322346):** the batch adds ZIM as operator from 2007, with no end, sourced to the ship-db page you linked (wbn_nr=DNSDC42516330). That page lists ZIM names for 2007–2009 and 2012–2023 and ZIM Integrated as operator with no dates. The owner is Wellington Marine Investments, so the operator rests on your ruling, not the owner rule.
-- **Nestos, ex ZIM Yangtze (Q138034855, IMO 9954175):** the batch adds ZIM as operator from 2024 to 2025, sourced to the ship-db page you linked (wbn_nr=HS%26BSN276010E). That page lists the ZIM Yangtze name for 2024–2025 and Nestos from 2025, with ZIM Integrated as operator and no dates.
-
 ### 2d. ZIM-named ships with an item and no ZIM operator
 
 | IMO | Ship | Wikidata item | Wikidata operator | Owner (ship-db) | Status |
