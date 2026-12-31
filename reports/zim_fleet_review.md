@@ -10,38 +10,37 @@ Sources used: IACS vessels in class, DNV, US Coast Guard PSIX, ITU MARS, Bureau 
 
 ### 1a. Register figures that differ
 
-"Wikidata figure" is the value on each ship's Wikidata item, read on 31 December 2026. It is not a figure this review measured. The reference in brackets is the source Wikidata gives for that statement. "No reference" means the statement has none, so it needs one before it can count as sourced.
+Decisions made for each figure, and what the batch does. The Coast Guard (PSIX) figures were checked against the saved PSIX records, or a fresh PSIX pull for Albatross and Falcon. Deadweight is the PSIX "Dead Weight" type in metric tons. The convention lengths are the PSIX "Convention" dimension in feet, converted to metres.
 
-Antwerp gross tonnage differs by 64 tonnes (0.06%). Wikidata holds both values as separate statements: 113980.00 (Korean Register) and 114044 (Coast Guard). They are not merged on the item yet. The more precise Korean Register value is the one to keep, if you agree. The other figures below differ by more than rounding, so both are kept, each with its source. Length pairs are kept separate. Each length is a separate P2043 statement, with P1013 naming what it measures: length overall (Q2358152) for the Wikidata figures, and a criterion item for the Coast Guard convention length. That criterion item is not yet confirmed, and no qualifier has been added to Wikidata or the QuickStatements file. Coast Guard flags are not dated and may be old, so treat them as leads.
+Antwerp gross tonnage: Wikidata holds the Korean Register value (113980.00) and the Coast Guard value (114044) as two statements. The Korean Register value is kept, and no change is made. Antwerp deadweight: the Korean Register value (116440) is kept, and the Coast Guard figure (90269) is not added.
 
-"Traceable" says whether the register figure appears in a record saved during this review. A figure marked "not in saved records" needs to be pulled again before it is cited.
+The convention length is a separate P2043 statement, with the Coast Guard convention length in the reference title. It is written without a P1013 criterion, because the convention-length criterion item is not confirmed. Length overall (Q2358152) remains the criterion on the existing statements.
 
-| Ship | IMO | Field | Wikidata figure (reference) | Register figure | Register source | Traceable |
-|---|---|---|---|---|---|---|
-| Antwerp | 9398448 | deadweight | 116440 (Korean Register) | 90269 | Coast Guard | yes |
-| Ningbo | 9398400 | deadweight | 108427 (no reference) | 84500 | Coast Guard | yes |
-| Vela | 9406180 | deadweight | 50420.12 (Coast Guard); 56535 (DNV) also on the item | 56535 | DNV | yes (on the item) |
-| ZIM Albatross | 9960540 | deadweight | 63055 (DNV) | 69000 | Coast Guard | not in saved records |
-| ZIM Asia | 9464716 | deadweight | 54308 (no reference) | 52360 | Coast Guard | yes |
-| ZIM Coral | 9967964 | length overall (ours) and convention length (Coast Guard), kept separate | 272 (DNV) | 266.82 | Coast Guard (convention length) | yes (in the Coast Guard comparison file) |
-| ZIM Diamond | 9968047 | length overall (ours) and convention length (Coast Guard), kept separate | 271.98 (DNV) | 266.82 | Coast Guard (convention length) | not in saved records |
-| ZIM Falcon | 9960514 | deadweight | 63027 (DNV) | 65275 | Coast Guard | not in saved records |
-| ZIM Iberia | 9431719 | deadweight | 50300 (DNV) | 39272 | Coast Guard | yes |
-| ZIM Mount Blanc | 9931111 | deadweight | 160978 (DNV) | 81372 | Coast Guard | yes |
-| ZIM Mount Denali | 9931123 | length overall (ours) and convention length (Coast Guard), kept separate | 366.08 (DNV) | 360.0 | Coast Guard (convention length) | not in saved records |
-| ZIM Mount Vinson | 9932531 | length overall (ours) and convention length (Coast Guard), kept separate | 366.08 (DNV) | 360.0 | Coast Guard (convention length) | not in saved records |
-| ZIM New Zealand | 9366471 | deadweight | 12900 (no reference) | 12595 | Coast Guard | yes |
-| ZIM USA | 9945473 | length overall (ours) and convention length (Coast Guard), kept separate | 329.85 (Coast Guard) | 318.79 | Coast Guard (convention length) | not in saved records |
-| ZIM Vietnam | 9244922 | deadweight | 101939 (DNV) | 81208 | Coast Guard | yes |
-| Antwerp | 9398448 | gross tonnage | 113980.00 (Korean Register) and 114044 (Coast Guard), two statements | 114044 (Coast Guard) and 113980.00 (Korean Register) | Coast Guard; Korean Register | yes |
-| EA Breeze (item label: Spirit Of Dubai) | 9366512 | deadweight | 12900 (no reference) | 12900 (design) and 12485 (freeboard) | ABS Record | yes |
+| Ship | IMO | Field | Decision | Batch action |
+|---|---|---|---|---|
+| Antwerp | 9398448 | deadweight | Keep KR (116440) | None |
+| Antwerp | 9398448 | gross tonnage | Keep KR (113980.00) | None |
+| Ningbo | 9398400 | deadweight | Remove unsourced 108427; add CG 84500 | Remove, then add with PSIX reference |
+| Vela | 9406180 | deadweight | Both sourced, no change | None |
+| ZIM Albatross | 9960540 | deadweight | Add CG 69000 | Add with PSIX reference |
+| ZIM Asia | 9464716 | deadweight | Remove unsourced 54308; add CG 52360 | Remove, then add with PSIX reference |
+| ZIM Coral | 9967964 | convention length | Add CG 266.82 | Add with PSIX reference |
+| ZIM Diamond | 9968047 | convention length | Add CG 266.82 | Add with PSIX reference |
+| ZIM Falcon | 9960514 | deadweight | Add CG 65275 | Add with PSIX reference |
+| ZIM Iberia | 9431719 | deadweight | Add CG 39272 | Add with PSIX reference |
+| ZIM Mount Blanc | 9931111 | deadweight | Add CG 81372 | Add with PSIX reference |
+| ZIM Mount Denali | 9931123 | convention length | Add CG 360.0 | Add with PSIX reference |
+| ZIM Mount Vinson | 9932531 | convention length | Add CG 360.0 | Add with PSIX reference |
+| ZIM New Zealand | 9366471 | deadweight | Remove unsourced 12900; add CG 12595 | Remove, then add with PSIX reference |
+| ZIM USA | 9945473 | convention length | No change | None |
+| ZIM Vietnam | 9244922 | deadweight | Add CG 81208 | Add with PSIX reference |
+| EA Breeze | 9366512 | deadweight | Remove unsourced 12900; add ABS design 12900 and ABS freeboard 12485 | Remove, then add both with ABS references |
 
-Points to settle from this table:
+Open points from this table:
 
-- **Antwerp gross tonnage:** decide which value to keep. The Korean Register value is the more precise one.
-- **Traceability:** the four deadweight and length figures marked "not in saved records" need a fresh pull from the Coast Guard before they are cited.
-- **No-reference statements:** Ningbo, ZIM Asia, ZIM New Zealand and EA Breeze have deadweight figures on Wikidata with no reference. Each needs a source, or the value needs to be checked.
-- **EA Breeze:** the item is labelled "Spirit Of Dubai". Check the current name before writing anything for this ship.
+- **EA Breeze:** the two ABS figures are added as two deadweight statements, each with its own reference title (design or freeboard). The ABS page itself is not saved in this review, so the figures are taken from the earlier notes. Check them against the ABS record before the batch runs. The Wikidata label is "Spirit Of Dubai", so the current name needs checking too.
+- **Convention lengths:** if you want a P1013 criterion on these, the item needs confirming. Until then the convention lengths stand alone without one.
+- **Albatross and Falcon:** their Coast Guard figures came from a fresh PSIX pull, and were not in the saved records before.
 
 ### 1b. Flags and names left for your decision
 
