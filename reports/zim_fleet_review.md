@@ -10,37 +10,36 @@ Sources used: IACS vessels in class, DNV, US Coast Guard PSIX, ITU MARS, Bureau 
 
 ### 1a. Register figures that differ
 
-Decisions made for each figure, and what the batch does. The Coast Guard (PSIX) figures were checked against the saved PSIX records, or a fresh PSIX pull for Albatross and Falcon. Deadweight is the PSIX "Dead Weight" type in metric tons. The convention lengths are the PSIX "Convention" dimension in feet, converted to metres.
+Decisions made for each figure, and their status. The Coast Guard (PSIX) figures were checked against the saved PSIX records,. Deadweight is the PSIX "Dead Weight" type in metric tons. The convention lengths are the PSIX "Convention" dimension in feet, converted to metres.
 
 Antwerp gross tonnage: Wikidata holds the Korean Register value (113980.00) and the Coast Guard value (114044) as two statements. The Korean Register value is kept, and no change is made. Antwerp deadweight: the Korean Register value (116440) is kept, and the Coast Guard figure (90269) is not added.
 
 The convention length is a separate P2043 statement, with the Coast Guard convention length in the reference title. It is written without a P1013 criterion, because the convention-length criterion item is not confirmed. Length overall (Q2358152) remains the criterion on the existing statements.
 
-| Ship | IMO | Field | Decision | Batch action |
+| Ship | IMO | Field | Decision | Status |
 |---|---|---|---|---|
-| Antwerp | 9398448 | deadweight | Keep KR (116440) | None |
-| Antwerp | 9398448 | gross tonnage | Keep KR (113980.00) | None |
-| Ningbo | 9398400 | deadweight | Remove unsourced 108427; add CG 84500 | Remove, then add with PSIX reference |
-| Vela | 9406180 | deadweight | Both sourced, no change | None |
-| ZIM Albatross | 9960540 | deadweight | Add CG 69000 | Add with PSIX reference |
-| ZIM Asia | 9464716 | deadweight | Remove unsourced 54308; add CG 52360 | Remove, then add with PSIX reference |
-| ZIM Coral | 9967964 | convention length | Add CG 266.82 | Add with PSIX reference |
-| ZIM Diamond | 9968047 | convention length | Add CG 266.82 | Add with PSIX reference |
-| ZIM Falcon | 9960514 | deadweight | Add CG 65275 | Add with PSIX reference |
-| ZIM Iberia | 9431719 | deadweight | Add CG 39272 | Add with PSIX reference |
-| ZIM Mount Blanc | 9931111 | deadweight | Add CG 81372 | Add with PSIX reference |
-| ZIM Mount Denali | 9931123 | convention length | Add CG 360.0 | Add with PSIX reference |
-| ZIM Mount Vinson | 9932531 | convention length | Add CG 360.0 | Add with PSIX reference |
-| ZIM New Zealand | 9366471 | deadweight | Remove unsourced 12900; add CG 12595 | Remove, then add with PSIX reference |
-| ZIM USA | 9945473 | convention length | No change | None |
-| ZIM Vietnam | 9244922 | deadweight | Add CG 81208 | Add with PSIX reference |
-| EA Breeze | 9366512 | deadweight | Remove unsourced 12900; add ABS design 12900 and ABS freeboard 12485 | Remove, then add both with ABS references |
+| Antwerp | 9398448 | deadweight | Keep KR (116440) | No change |
+| Antwerp | 9398448 | gross tonnage | Keep KR (113980.00) | No change |
+| Ningbo | 9398400 | deadweight | Remove unsourced 108427; add CG 84500 | Done in 95027 |
+| Vela | 9406180 | deadweight | Both sourced, no change | No change |
+| ZIM Albatross | 9960540 | deadweight | Add CG 69000 | Done in 95027 |
+| ZIM Asia | 9464716 | deadweight | Remove unsourced 54308; add CG 52360 | Done in 95027 |
+| ZIM Coral | 9967964 | convention length | Add CG 266.82 | Done in 95027 |
+| ZIM Diamond | 9968047 | convention length | Add CG 266.82 | Done in 95027 |
+| ZIM Falcon | 9960514 | deadweight | Add CG 65275 | Done in 95027 |
+| ZIM Iberia | 9431719 | deadweight | Add CG 39272 | Done in 95027 |
+| ZIM Mount Blanc | 9931111 | deadweight | Add CG 81372 | Done in 95027 |
+| ZIM Mount Denali | 9931123 | convention length | Add CG 360.0 | Done in 95027 |
+| ZIM Mount Vinson | 9932531 | convention length | Add CG 360.0 | Done in 95027 |
+| ZIM New Zealand | 9366471 | deadweight | Remove unsourced 12900; add CG 12595 | Done in 95027 |
+| ZIM USA | 9945473 | convention length | No change | No change |
+| ZIM Vietnam | 9244922 | deadweight | Add CG 81208 | Done in 95027 |
+| EA Breeze | 9366512 | deadweight | Remove unsourced 12900; add ABS design 12900 and ABS freeboard 12485 | Done in 95027 |
 
 Open points from this table:
 
-- **EA Breeze:** the two ABS figures are added as two deadweight statements, each with its own reference title (design or freeboard). The ABS page itself is not saved in this review, so the figures are taken from the earlier notes. Check them against the ABS record before the batch runs. The Wikidata label is "Spirit Of Dubai", so the current name needs checking too.
+- **EA Breeze:** the two ABS figures are added as two deadweight statements, each with its own reference title (design or freeboard). The ABS page itself is not saved in this review, so the figures are taken from the earlier notes. Check them against the ABS record. The Wikidata label is "Spirit Of Dubai", so the current name needs checking too.
 - **Convention lengths:** if you want a P1013 criterion on these, the item needs confirming. Until then the convention lengths stand alone without one.
-- **Albatross and Falcon:** their Coast Guard figures came from a fresh PSIX pull, and were not in the saved records before.
 
 ### 1b. Flags and names left for your decision
 
@@ -60,17 +59,9 @@ Where GISIS has a dated flag history for a ship, GISIS decides the flag, over sh
 
 | IMO | Ship | ship-db | PSIX | Decision and status |
 |---|---|---|---|---|
-| 9322334 | ZIM Vancouver (Vancouver Star) | Liberia | Marshall Islands | GISIS decides: Liberia 2007-08 to 2019-04, Israel 2019-04 to 2023-09, Marshall Islands from 2023-09. The item was created in batch 95020 with these periods, so it is done |
-| 9322346 | ZIM Yokohama (Yokohama Star) | Liberia | Israel | GISIS decides: Liberia 2007-08 to 2019-04, Israel 2019-04 to 2023-09, Marshall Islands from 2023-09. All three periods are already on Wikidata with GISIS references, so nothing to write |
-| 9366445 | ZIM Australia | Liberia | Marshall Islands | GISIS decides: Liberia from 2021-12, Marshall Islands 2008-04 to 2021-12. The batch adds a GISIS reference to the Liberia statement, and the Marshall Islands period, which is not on Wikidata yet |
-| 9366471 | ZIM New Zealand | Liberia | Marshall Islands | GISIS decides: Liberia from 2022-01, Singapore 2016-02 to 2022-01, Marshall Islands 2007-09 to 2016-02. The Singapore and Marshall Islands statements already have GISIS references. The batch adds a GISIS reference to the Liberia statement |
-| 9431719 | ZIM Iberia | Antigua & Barbuda | Liberia | GISIS (IMO 9431719): Liberia from 2021-03 (current); Singapore and Germany both from 2018-07; Antigua and Barbuda and Germany both from 2009-04. The batch adds Liberia from 2021-03. The 2018-07 and 2009-04 pairs have the same start date, so the order is unknown and left for you. The Singapore statement on Wikidata has an unknown end |
-| 9461506 | ZIM Charleston | Hong Kong | Liberia | GISIS (IMO 9461506): Liberia from 2025-04 (current), Hong Kong 2021-11 to 2025-04, Marshall Islands 2017-06 to 2021-11, Panama 2011-01 to 2017-06. The batch adds the GISIS reference and dates to each period, replacing the unknown ends on Hong Kong and Marshall Islands |
-| 9699115 | ZIM Wilmington | Marshall Island | Singapore | GISIS (IMO 9699115): Singapore 2014-07, Marshall Islands 2016-08, Singapore 2024-07, then Singapore and Marshall Islands both from 2025-02. The current flag is open because the 2025-02 pair shares a start date. The Wikidata item is Q143390186, which has the IMO, ship class and Singapore flag only. Batch file reports/quickstatements_zim_three.txt adds the rest, and the flags are left open |
-| 9954151 | ZIM Danube | Norway | Portugal | GISIS (IMO 9954151): Portugal (MAR) from 2023-09. The batch adds this with the GISIS reference. The ship-db Norway is not used |
-| 9954163 | ZIM Ganges | Portugal (MAR) | Portugal | GISIS (IMO 9954163): Portugal (MAR) from 2023-12. The batch adds this with the GISIS reference |
-| 9954175 | ZIM Yangtze (Nestos) | Portugal (MAR) | Marshall Islands | GISIS (IMO 9954175): Malta from 2026-10 (current); Marshall Islands and Germany both from 2025-06; Portugal (MAR) and Germany both from 2024-02. The batch adds Malta from 2026-10. Wikidata has Liberia on this item with no start date and no reference, and GISIS does not list Liberia. The batch ends it at 2026-10. That end date is inferred from the start of the GISIS Malta period, not shown on GISIS. The 2024-02 to 2026-10 periods are open because of the shared dates |
-| 9945485 | ZIM Canada | Hong Kong | Marshall Islands | GISIS (IMO 9945485): Hong Kong from 2022-11 to 2025-11, Marshall Islands from 2025-11 (current). The batch adds both, with the GISIS reference |
+| 9431719 | ZIM Iberia | Antigua & Barbuda | Liberia | GISIS (IMO 9431719): Liberia from 2021-03 (current) is in batch 95027. Open: Singapore and Germany both from 2018-07, and Antigua and Barbuda and Germany both from 2009-04, because the order of each pair is unknown. The Singapore statement on Wikidata still has an unknown end |
+| 9699115 | ZIM Wilmington | Marshall Island | Singapore | GISIS (IMO 9699115): Singapore 2014-07, Marshall Islands 2016-08, Singapore 2024-07, then Singapore and Marshall Islands both from 2025-02. Open: the current flag, because the 2025-02 pair shares a start date. The MMSI and call sign wait on this too: GISIS and ABS say Singapore, while ITU and ship-db say Marshall Islands |
+| 9954175 | ZIM Yangtze (Nestos) | Portugal (MAR) | Marshall Islands | GISIS (IMO 9954175): Malta from 2026-10 (current) and the Liberia end at 2026-10 are in batch 95027. The 2026-10 end is inferred from the start of the GISIS Malta period, so check it. Open: Marshall Islands and Germany both from 2025-06, and Portugal (MAR) and Germany both from 2024-02, because the order of each pair is unknown |
 
 ### 1e. Other conflicts in ship-db
 
@@ -168,7 +159,6 @@ ZIM Australia, New Zealand and Asia had ZIM operator lines written from the owne
 | 9290567 | ZIM Hong Kong (Santa Loretta) | Q6717715 | Q57315799 | KG MS "Santa Loretta" | Open. German single-ship KG |
 | 9305570 | ZIM Shanghai | Q1024166 | Q2677734 | Rena Maritime Corp. | Open. MRV 2024 names ZIM; no operator source |
 | 9305582 | ZIM Yantian | Q52375137 | Q2677734 | Marine Maritime Corp. | Open. MRV 2024 names ZIM; no operator source |
-| 9318163 | ZIM Qingdao Star | Q105764351 | none | Konza Shipping | Done: ZIM 2006–2023, ship-db |
 | 9322322 | ZIM Shekou | Q83488955 | none | Bank Circus Maritime | Open |
 | 9389693 | ZIM Kingston | Q85978601 | Q30642747 | Balticsea Marine Inc. | Open |
 | 9395927 | ZIM Carmel | Q84264552 | none | Proteus Shiptrade S.A. | Open |
@@ -177,10 +167,6 @@ ZIM Australia, New Zealand and Asia had ZIM operator lines written from the owne
 | 9710220 | ZIM Norfolk | Q84264112 | none | Laertis Marine LLC | Open |
 | 9710232 | ZIM Xiamen | Q84264116 | none | Penelope Marine LLC | Open |
 | 9936513 | ZIM Thailand | Q141256307 | none | Santi Bhum Co. Ltd. | Open |
-| 9322346 | ZIM Yokohama (Yokohama Star) | Q105764479 | none | Wellington Marine Investments (ZIM Integrated as operator on ship-db) | Done: ZIM from 2007, no end, ship-db |
-| 9954175 | ZIM Yangtze (Nestos) | Q138034855 | none | Elbconfidene GmbH & Co KG | Done: ZIM 2024–2025, ship-db |
-| 9398450 | ZIM Rotterdam | Q83592471 | none | Pelican Maritime S347 Co. Ltd. (ZF Rotterdam LP per MRV) | Done: ZIM from 2024, MRV 2024 |
-| 9218650 | ZIM Haifa / Torrance | Q83489284 | none | Klaipeda Maritime LLC | Done: ZIM from 2021, no end, ship-db |
 | 9936525 | ZIM Bangkok | Q143390178 | not checked | Regional Container Lines Pte. | Open. Item found by IMO search after the earlier check; operator not yet checked |
 | 9389708 | ZIM Monaco | Q143390153 | not checked | Continent Marine Inc. | Open. Item found by IMO search after the earlier check; operator not yet checked |
 | 9963217 | ZIM Aries | Q143390165 | not checked | Solt Holding Liberia 28 S.A. | Open. Item found by IMO search after the earlier check; operator not yet checked |
@@ -188,14 +174,6 @@ ZIM Australia, New Zealand and Asia had ZIM operator lines written from the owne
 | 9973688 | ZIM Mackenzie | Q143390157 | not checked | MPC Container Ships ASA | Open. Item found by IMO search after the earlier check; operator not yet checked |
 | 9963229 | ZIM Gemini | Q143390169 | not checked | Solt Holding Liberia 29 S.A. | Open. Item found by IMO search after the earlier check; operator not yet checked |
 | 9963231 | ZIM Scorpio | Q143390175 | not checked | Solt Holding Liberia 30 S.A. | Open. Item found by IMO search after the earlier check; operator not yet checked |
-| 9699115 | ZIM Wilmington | Q143390186 | ZIM operator added in reports/quickstatements_zim_three.txt | Mainstay LLC | Item exists; operator line written, not yet run |
-
-### 2e. ZIM-named ships with no item
-
-| IMO | Ship | Owner (ship-db) | Status |
-|---|---|---|---|
-| 9322334 | ZIM Vancouver | ZIM Integrated Shpg. Services Ltd. | Open. Item needed |
-| 9960497 | ZIM Sparrow | Melpomene Shipping Corp. | Open. Item needed |
 
 ## 3. Ships without an IMO
 
