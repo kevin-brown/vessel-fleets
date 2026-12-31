@@ -41,12 +41,12 @@ Where GISIS has a dated flag history for a ship, GISIS decides the flag, over sh
 
 Where none of the register sources has the field, ship-db is the only source we have. Each value needs its ship-db page as its reference (a second source only where an existing value agrees).
 
-The counts below are the ships where no register source has the field. Lines for deadweight and build year are in `reports/quickstatements_dw_year.txt` (37 commands, not yet run). Where PSIX and ship-db differ, the PSIX value is written, as instructed. Before writing, each value was checked against the PSIX record for the ship. Where PSIX agrees, the PSIX page is the reference. Where PSIX has no value, the ship-db page is the reference.
+The counts below are the ships where no register source has the field. Lines for deadweight and build year are in `reports/quickstatements_dw_year.txt` (37 commands, batch 95032, run and verified: 37 on Wikidata, 0 not). Where PSIX and ship-db differ, the PSIX value is written, as instructed. Before writing, each value was checked against the PSIX record for the ship. Where PSIX agrees, the PSIX page is the reference. Where PSIX has no value, the ship-db page is the reference.
 
 | Field | Ships | Status |
 |---|---|---|
-| Builder / yard | 25 | Not written. Needs yard QIDs (lookup running in the background) |
-| Owner | 22 | Not written. Needs owner QIDs (lookup running in the background) |
+| Builder / yard | 25 | Not written. Needs yard QIDs (lookup in progress: 1 of 8 names checked) |
+| Owner | 22 | Not written. Needs owner QIDs (81 names still to check) |
 | Build year | 6 | 28 written in the batch file, 23 from ship-db and PSIX agreement and 5 from PSIX where they differed |
 | MMSI | 2 | Not written. The ship-db MMSI is not a source for MMSI, so ITU or another source is needed |
 | Deadweight | 1 | 9 written in the batch file, 3 where PSIX agrees or has no value and 6 from PSIX where they differed |
