@@ -299,6 +299,8 @@ Seven ships were checked on BV ship pages. The values are below. Each BV owner i
 | OCEANA | 9667095 | manager (register), owner | deadweight 81594, builder Shanghai Jiangnan Changxing, yard H1294 from BV page; BV owner HELMSMAN NAVIGATION CO.LTD. (single-ship check needed) |
 | PACIFIC TRADER | 9403839 | manager (register), owner | deadweight 16934, builder TUZLA GEMI ENDUSTRISI A.S., yard 38 from BV page; BV owner SOPRAVVENTO SHIPPING S.A. (single-ship check needed) |
 
+The batch now does the following with these values. OCEANA's deadweight changes from 81,600 t to the BV value of 81,594 t: the old statement is removed and the new one is sourced to BV. The BV fleet page is added as a reference to the existing deadweight for SEAMASTER, TZINI, ST. JOHN, MEDKON PERLA and ADMIRAL MARS (values already matched BV). PACIFIC TRADER gets its deadweight of 16,934 t from BV. No builder or owner line is added in this batch. The BV references point to the BV fleet page, since per-ship page URLs were not recorded.
+
 ## 5. Reconciliation with ship-db
 
 Source: ship-db detail pages for the 85 ZIM-named IMOs on our list (`reports/shipdb_zim_detail.csv`). Each page has a link we can cite. The full comparison is in `reports/shipdb_reconciliation.csv`: one row per ship and field, showing the ship-db value, the other source and value, and whether they agree.

@@ -260,3 +260,11 @@ LAST|P1093|39906|S248|Q127514601|S1476|en:"IMO GISIS ship particulars: VANCOUVER
 Q105333908|P31|Q11446|S854|"https://www.vesselfinder.com/vessels/details/9315874"|S1476|en:"GSL VALERIE, Container Ship - Details and current position - IMO 9315874 - VesselFinder"|S813|+2026-12-30T00:00:00Z/11
 Q105333908|P458|"9315874"|S854|"https://www.vesselfinder.com/vessels/details/9315874"|S1476|en:"GSL VALERIE, Container Ship - Details and current position - IMO 9315874 - VesselFinder"|S813|+2026-12-30T00:00:00Z/11
 Q105333908|P2043|221U11573|S854|"https://www.vesselfinder.com/vessels/details/9315874"|S1476|en:"GSL VALERIE, Container Ship - Details and current position - IMO 9315874 - VesselFinder"|S813|+2026-12-30T00:00:00Z/11
+-STATEMENT|Q117028584$FC6AA659-DE6F-477B-A282-ACBC8281B63D
+Q117028584|P4519|81594U191118|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas fleet search: OCEANA (IMO 9667095)"|S813|+2026-12-30T00:00:00Z/11
+Q117027922|P4519|24129U191118|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas fleet search: SEAMASTER (IMO 9625920)"|S813|+2026-12-30T00:00:00Z/11
+Q117027920|P4519|24157U191118|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas fleet search: TZINI (IMO 9625906)"|S813|+2026-12-30T00:00:00Z/11
+Q117028107|P4519|21508U191118|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas fleet search: ST. JOHN (IMO 9634646)"|S813|+2026-12-30T00:00:00Z/11
+Q84260167|P4519|12560U191118|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas fleet search: MEDKON PERLA (IMO 9366457)"|S813|+2026-12-30T00:00:00Z/11
+Q52377627|P4519|8820U191118|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas fleet search: ADMIRAL MARS (IMO 9360984)"|S813|+2026-12-30T00:00:00Z/11
+Q83571906|P4519|16934U191118|S854|"https://marine-offshore.bureauveritas.com/bv-fleet/"|S1476|en:"Bureau Veritas fleet search: PACIFIC TRADER (IMO 9403839)"|S813|+2026-12-30T00:00:00Z/11
