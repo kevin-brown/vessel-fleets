@@ -31,12 +31,11 @@ Open point: PSIX gives the name ZIM BARCELONA for IMO 9280835, which is Four Sta
 
 ### 1g. Name decisions for your call
 
-Open, for your decision (the other ship-db name dates were added in batch 95258). Section 1c was removed; its open points are below:
+Open, for your decision. The other ship-db name dates were added in batch 95258, and the ZIM Wilmington MMSI and call sign in batch 95263:
 
 | IMO | Item | Wikidata now | Ship-db | Why |
 |---|---|---|---|---|
-| 9196840 | ZIM Tampa (Q83488297) | Five older names carry ship-db years. `reports/quickstatements_1g_pending.txt` replaces them with GISIS name dates (not yet run) | TAMPA I from 2025 (ship-db, year only) | GISIS name history: Sealand Virginia 2000-07, Safmarine Himalaya 2003-06, Maersk Kobe 2007-12, Kobe 2020-05, Zim Tampa 2021-11 (each ends when the next starts), so ZIM TAMPA ends 2024-07 when TAMPA I begins. TAMPA I stays from 2024-07 (GISIS). Ship-db 2025 is not used |
-| 9699115 | ZIM Wilmington (Q143390186) | No MMSI or call sign on Wikidata. `reports/quickstatements_1g_pending.txt` adds MMSI 563233800 and call sign 9V9990 (not yet run) | MARSHALL ISLANDS (ITU: MMSI 538007097, call sign V7EM7; ship-db agrees) | Flag is Singapore from 2025-02 (GISIS, PSIX and ABS), so the MMSI and call sign follow it. GISIS gives both values; PSIX and ABS give call sign 9V9990 |
+| 9196840 | ZIM Tampa (Q83488297) | Batch 95263 (run and verified, 12 of 12) set the five older names to GISIS dates, and TAMPA I stays from 2024-07 | TAMPA I from 2025 (ship-db, year only) | Still to confirm: the 2024-07 start of TAMPA I. The GISIS name history in our CSV does not carry a date for TAMPA I, so check screenshot 80.png or the GISIS page |
 
 Not covered: about 60 items still have no current official name. Their only source is a current name from ship-db (now usable) or a register, and for most of them neither is on hand.
 
