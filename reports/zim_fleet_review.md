@@ -51,28 +51,23 @@ These conflicts were in the table above. The GISIS ship particulars now settle t
 | ZIM Vancouver | 9322334 | name | ZIM Vancouver vs VANCOUVER STAR (Lloyd's) | VANCOUVER STAR from 2023-09; Zim Vancouver earlier | GISIS |
 | ZIM Yokohama | 9322346 | name | ZIM Yokohama vs YOKOHAMA STAR (Lloyd's) | YOKOHAMA STAR from 2023-09; Zim Yokohama earlier | GISIS |
 
-## 2. Twelve tracker ships not on our list
+## 2. Nine tracker ships still open
 
-These came from a MarineVesselTraffic list of 44 ZIM ships, checked against PSIX, VesselFinder, EU MRV, DNV, Lloyd's Register and Wikidata. None has a ZIM operator statement on Wikidata yet. DNV and Lloyd's records filled class, owner, builder, deadweight and manager fields for nine of the twelve; the table lists what is still missing. VesselFinder deadweight values are leads only, since trackers are not references. Full check results are in the register section below.
+These came from a MarineVesselTraffic list of 44 ZIM ships, checked against PSIX, VesselFinder, EU MRV, DNV, Lloyd's Register and Wikidata. Four of the twelve are now resolved and are no longer listed here: ZIM Rotterdam and ZIM Haifa have ZIM as operator on Wikidata, ZIM Qingdao has ZIM as an ended operator (2006 to 2023), and GSL Valerie is in section 11. The nine below still have no ZIM operator on Wikidata. VesselFinder deadweight values are leads only, since trackers are not references. Full check results are in the register section below.
 
 | Ship | IMO | Finding | Missing fields |
 |---|---|---|---|
-| ZIM Rotterdam | 9398450 | Probably ZIM (MRV owner ZF Rotterdam LP; GT and call sign match ZIM Antwerp). No DNV or Lloyd's record | operator, class, owner (single-ship LP), builder, deadweight (VesselFinder lead 116499 t, not a reference) |
 | ZIM Shanghai | 9305570 | Probably ZIM in 2024 (MRV names it ZIM SHANGHAI); DNV names it SHANGHAI with manager Navilands; Wikidata says COSCO | operator (current) |
 | ZIM Yantian | 9305582 | Probably ZIM in 2024 (MRV names it ZIM YANTIAN); DNV names it YANTIAN I with manager V.Ships Greece; Wikidata says COSCO | operator (current) |
 | ZIM Monaco | 9389708 | Conflict: ZIM name only in a 2021 PSIX record; MRV names Danaos. DNV record matches (Continent Marine, Danaos, Samsung yard, 50775 dwt) | operator, Wikidata item |
 | ZIM Tampa | 9196840 | Conflict: ZIM name only in a 2021 PSIX record; MRV names Achilleas; Wikidata says COSCO. Lloyd's record: Achilleas Maritime, classed | operator, builder, deadweight (VesselFinder lead 81594 t, not a reference) |
-| ZIM Qingdao | 9318163 | Conflict: PSIX gives an Israeli flag; VesselFinder and MRV give Qingdao Star, Marshall Islands. Lloyd's record: Adrian Marine, classed | operator, builder, deadweight (VesselFinder lead 50689 t, not a reference), flag |
 | ZIM Europe | 9189354 | Conflict: AIS and Wikidata say MSC Matera VI (MSC); ZIM name from a 2023 PSIX record | operator, class, owner, builder, deadweight |
-| ZIM Haifa | 9218650 | No ZIM name in any register (Torrance, Liberia) | operator, class, owner, builder, deadweight |
 | ZIM Hong Kong | 9290567 | Not ZIM (Santa Loretta, Germany; CPO operator) | operator, owner (single-ship KG, not added) |
 | ZIM Newark | 9290555 | Not ZIM (Santa Linea, Germany); Wikidata label 'ZIM Newark' on a CPO item | operator, owner (single-ship KG, not added), Wikidata label |
 | ZIM Kingston | 9389693 | Not ZIM (Kingston, Malta; Danaos MRV; ONE operator) | operator |
 | ZIM Pusan | 9200706 | Not ZIM (ESL Mundra, Liberia; Hapag-Lloyd operator) | operator, owner (single-ship KG, not added) |
 
 The DNV vessel records for 9305570 and 9305582 name them SHANGHAI and YANTIAN I, with managers Navilands Container Management and V.Ships Greece. Neither manager is ZIM, so these two ships still need a ZIM source before any operator line is drafted.
-
-GSL Valerie (IMO 9315874) is a ZIM charter from the Global Ship Lease page. Its item is Q105333908; batch 94920 already added ZIM as operator, the flag, IMO, MMSI, tonnage and dimensions. This batch adds three references: instance of ship, IMO and length (221.00 m), from VesselFinder. Still open: the Wikidata beam (30.03 m, no source; VesselFinder says 30.00 m), a deadweight of 39,200 t with no source that duplicates the sourced 39,418 t, a builder (Q626585, no source; the GSL page says only "Hyundai"), and the owner, which is a leasing company and so not added.
 
 ## 3. Ships without an IMO
 
