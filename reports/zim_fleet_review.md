@@ -514,3 +514,161 @@ Each row is one place to pull from. The ship list is the IMOs that have no looku
 
 Also open: Bureau Veritas ship pages for Contship Era (9507702), MTT Bangkok (9974230). Bureau Veritas has no page for these two yet.
 
+## 6. Ships needing a GISIS lookup
+
+These are the 155 ships in section 5 without a GISIS record or GISIS search result. The table keeps the ones where GISIS could fill at least one gap, sorted by how many. The fields are the five the report already takes from GISIS screenshots: name, flag, MMSI, owner and GT. Operator, builder, deadweight, length and build year are left out because no GISIS screenshot has shown them. For ships with no item, all five fields are counted. Five ships are left out because their only gaps are fields GISIS has not shown.
+
+The GISIS column links to the public ships search page (https://gisis.imo.org/Public/SHIPS/Default.aspx). The per-IMO address could not be confirmed from this session, because that page did not respond here. Search each IMO on that page.
+
+| # | IMO | Ship | Item | Fields GISIS could fill | Count | GISIS lookup |
+|---|---|---|---|---|---|---|
+| 1 | 1100637 | AGATE | none | name, flag, MMSI, owner, GT | 5 | [search IMO 1100637](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 2 | 1100649 | GARNET | none | name, flag, MMSI, owner, GT | 5 | [search IMO 1100649](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 3 | 9164603 | POS YOKOHAMA | none | name, flag, MMSI, owner, GT | 5 | [search IMO 9164603](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 4 | 9329590 | VOSTOCHNY VOYAGER | none | name, flag, MMSI, owner, GT | 5 | [search IMO 9329590](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 5 | 9730866 | Santa Marina | none | name, flag, MMSI, owner, GT | 5 | [search IMO 9730866](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 6 | 9827334 | OLEANDER | none | name, flag, MMSI, owner, GT | 5 | [search IMO 9827334](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 7 | 9923968 | KANWAY FORTUNE | none | name, flag, MMSI, owner, GT | 5 | [search IMO 9923968](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 8 | 9932933 | MARLA TIGER | none | name, flag, MMSI, owner, GT | 5 | [search IMO 9932933](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 9 | 9936525 | ZIM Bangkok | none | name, flag, MMSI, owner, GT | 5 | [search IMO 9936525](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 10 | 9938949 | ZHONG GU LAN ZHOU | none | name, flag, MMSI, owner, GT | 5 | [search IMO 9938949](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 11 | 9938951 | ZHONG GU XI AN | none | name, flag, MMSI, owner, GT | 5 | [search IMO 9938951](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 12 | 9941104 | XIN AN | none | name, flag, MMSI, owner, GT | 5 | [search IMO 9941104](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 13 | 9954187 | Mississippi | none | name, flag, MMSI, owner, GT | 5 | [search IMO 9954187](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 14 | 9963217 | ZIM Aries | none | name, flag, MMSI, owner, GT | 5 | [search IMO 9963217](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 15 | 9963229 | ZIM Gemini | none | name, flag, MMSI, owner, GT | 5 | [search IMO 9963229](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 16 | 9963231 | ZIM Scorpio | none | name, flag, MMSI, owner, GT | 5 | [search IMO 9963231](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 17 | 9967043 | HAIAN ALFA | none | name, flag, MMSI, owner, GT | 5 | [search IMO 9967043](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 18 | 9968114 | TOYAMA TRADER | none | name, flag, MMSI, owner, GT | 5 | [search IMO 9968114](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 19 | 9968918 | ELBTOWER | none | name, flag, MMSI, owner, GT | 5 | [search IMO 9968918](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 20 | 9973688 | ZIM MACKENZIE | none | name, flag, MMSI, owner, GT | 5 | [search IMO 9973688](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 21 | 9973690 | ZIM COLORADO | none | name, flag, MMSI, owner, GT | 5 | [search IMO 9973690](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 22 | 9974230 | MTT BANGKOK | none | name, flag, MMSI, owner, GT | 5 | [search IMO 9974230](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 23 | 9980708 | PEGASUS GLORY | none | name, flag, MMSI, owner, GT | 5 | [search IMO 9980708](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 24 | 9216987 | Buenos Aires Express | Q84595025 | name, flag, MMSI, owner | 4 | [search IMO 9216987](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 25 | 9127538 | Egy Future | Q84265715 | name, MMSI, owner | 3 | [search IMO 9127538](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 26 | 9144718 | Renate P | Q83642582 | name, MMSI, owner | 3 | [search IMO 9144718](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 27 | 9293818 | Ever Conquest | Q83602958 | flag, MMSI, owner | 3 | [search IMO 9293818](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 28 | 9297606 | Visitor | Q84260697 | name, MMSI, owner | 3 | [search IMO 9297606](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 29 | 9308003 | Navios Summer | Q84260925 | name, MMSI, owner | 3 | [search IMO 9308003](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 30 | 9326952 | Lucy Borchard | Q83493381 | name, MMSI, owner | 3 | [search IMO 9326952](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 31 | 9366457 | Asiatic Wave | Q84260167 | name, MMSI, owner | 3 | [search IMO 9366457](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 32 | 9383297 | Seaboard Ranger | Q84261876 | name, MMSI, owner | 3 | [search IMO 9383297](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 33 | 9395020 | As Felicia | Q84261074 | name, MMSI, owner | 3 | [search IMO 9395020](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 34 | 9395109 | AS Fabiana | Q83641594 | name, MMSI, owner | 3 | [search IMO 9395109](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 35 | 9395111 | As Fiorella | Q84261081 | name, MMSI, owner | 3 | [search IMO 9395111](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 36 | 9401075 | Melina | Q84259696 | name, MMSI, owner | 3 | [search IMO 9401075](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 37 | 9403839 | Gan-Sea | Q83571906 | name, MMSI, owner | 3 | [search IMO 9403839](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 38 | 9414137 | Atlantic South | Q84259982 | name, MMSI, owner | 3 | [search IMO 9414137](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 39 | 9437385 | Seaspan Loncomilla | Q84262112 | name, MMSI, owner | 3 | [search IMO 9437385](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 40 | 9450375 | CPO Hamburg | Q84262195 | name, MMSI, owner | 3 | [search IMO 9450375](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 41 | 9453365 | Bella Schulte | Q83647897 | flag, MMSI, owner | 3 | [search IMO 9453365](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 42 | 9477359 | Jamila | Q84261988 | name, MMSI, owner | 3 | [search IMO 9477359](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 43 | 9481520 | Porto | Q84262208 | name, MMSI, owner | 3 | [search IMO 9481520](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 44 | 9629407 | Vega Sky | Q84253835 | name, MMSI, owner | 3 | [search IMO 9629407](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 45 | 9629419 | X-Press Moy | Q84253837 | name, MMSI, owner | 3 | [search IMO 9629419](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 46 | 9634684 | MCC Shanghai | Q84263755 | name, MMSI, owner | 3 | [search IMO 9634684](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 47 | 9664275 | Cap Avatele | Q83637952 | name, MMSI, owner | 3 | [search IMO 9664275](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 48 | 9744685 | Nordlily | Q84264263 | name, MMSI, owner | 3 | [search IMO 9744685](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 49 | 9799915 | Crystal Arrow | Q84257974 | name, MMSI, owner | 3 | [search IMO 9799915](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 50 | 9014030 | Seaboard Sun | Q117079710 | name, owner | 2 | [search IMO 9014030](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 51 | 9039028 | Tropic Tide | Q117080063 | name, owner | 2 | [search IMO 9039028](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 52 | 9117820 | Harbour Ruby | Q117081859 | name, owner | 2 | [search IMO 9117820](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 53 | 9138252 | He Jin | Q117011982 | name, owner | 2 | [search IMO 9138252](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 54 | 9138367 | IMO 9138367 | Q117082180 | name, owner | 2 | [search IMO 9138367](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 55 | 9154828 | Pacific Grace | Q117114085 | name, owner | 2 | [search IMO 9154828](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 56 | 9158745 | Ratha Bhum | Q117082422 | name, owner | 2 | [search IMO 9158745](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 57 | 9209908 | Sinokor Niigata | Q117083040 | name, owner | 2 | [search IMO 9209908](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 58 | 9227039 | Seaspan Felixstowe | Q117023063 | name, owner | 2 | [search IMO 9227039](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 59 | 9299525 | MSC Toronto VIII | Q84264451 | MMSI, owner | 2 | [search IMO 9299525](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 60 | 9307229 | CSCL Pusan | Q83631896 | MMSI, owner | 2 | [search IMO 9307229](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 61 | 9329576 | Osaka Voyager | Q105764699 | name, owner | 2 | [search IMO 9329576](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 62 | 9334521 | Pontresina | Q105764899 | name, owner | 2 | [search IMO 9334521](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 63 | 9366512 | Spirit Of Dubai | Q105766103 | name, owner | 2 | [search IMO 9366512](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 64 | 9405100 | Iberian Express | Q105767142 | name, owner | 2 | [search IMO 9405100](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 65 | 9407134 | MOL Emerald | Q52378348 | name, owner | 2 | [search IMO 9407134](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 66 | 9415985 | Al Yasra | Q86060079 | MMSI, owner | 2 | [search IMO 9415985](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 67 | 9450583 | Synergy Oakland | Q105767910 | name, owner | 2 | [search IMO 9450583](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 68 | 9507702 | Contship Era | Q105770228 | name, owner | 2 | [search IMO 9507702](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 69 | 9605279 | MSC Amalfi | Q84263723 | MMSI, owner | 2 | [search IMO 9605279](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 70 | 9615339 | Dongjin Venus | Q117116284 | name, owner | 2 | [search IMO 9615339](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 71 | 9619438 | MSC Albany | Q83639830 | MMSI, owner | 2 | [search IMO 9619438](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 72 | 9625906 | Tzini | Q117027920 | name, owner | 2 | [search IMO 9625906](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 73 | 9625920 | Seamaster | Q117027922 | name, owner | 2 | [search IMO 9625920](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 74 | 9632820 | Seasmile | Q117028074 | name, owner | 2 | [search IMO 9632820](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 75 | 9634646 | St. John | Q117028107 | name, owner | 2 | [search IMO 9634646](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 76 | 9667095 | Oceana | Q117028584 | name, owner | 2 | [search IMO 9667095](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 77 | 9669639 | Sunny Iris | Q117110156 | name, owner | 2 | [search IMO 9669639](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 78 | 9673185 | Shinseto | Q117110270 | name, owner | 2 | [search IMO 9673185](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 79 | 9675834 | Tampa Trader | Q117110350 | name, owner | 2 | [search IMO 9675834](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 80 | 9693953 | Heung A Akita | Q117110847 | name, owner | 2 | [search IMO 9693953](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 81 | 9698381 | Sunny Calla | Q117111018 | name, owner | 2 | [search IMO 9698381](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 82 | 9707522 | Pegasus Peta | Q104034882 | name, owner | 2 | [search IMO 9707522](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 83 | 9733820 | Box Endurance | Q104036045 | name, owner | 2 | [search IMO 9733820](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 84 | 9741982 | Glory Guangzhou | Q104097900 | name, owner | 2 | [search IMO 9741982](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 85 | 9742039 | Glory Guandong | Q104097902 | name, owner | 2 | [search IMO 9742039](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 86 | 9751755 | New Mingzhou 68 | Q104098386 | name, owner | 2 | [search IMO 9751755](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 87 | 9865984 | Green Earth | Q104380753 | name, owner | 2 | [search IMO 9865984](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 88 | 9894648 | Maersk Narvik | Q110378764 | MMSI, owner | 2 | [search IMO 9894648](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 89 | 9936513 | IMO 9936513 | Q141256307 | MMSI, owner | 2 | [search IMO 9936513](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 90 | 1031226 | MSC Licia X | Q142935814 | owner | 1 | [search IMO 1031226](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 91 | 9231808 | ZIM Virginia | Q52350963 | owner | 1 | [search IMO 9231808](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 92 | 9244922 | ZIM Vietnam | Q83488333 | owner | 1 | [search IMO 9244922](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 93 | 9244934 | ZIM America | Q84260493 | owner | 1 | [search IMO 9244934](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 94 | 9249233 | Ever Pride | Q83632074 | owner | 1 | [search IMO 9249233](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 95 | 9250971 | Savannah | Q117023857 | owner | 1 | [search IMO 9250971](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 96 | 9260433 | GSL Effie | Q52353098 | owner | 1 | [search IMO 9260433](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 97 | 9260457 | GSL Alexandra | Q117024061 | owner | 1 | [search IMO 9260457](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 98 | 9290567 | Santa Loretta | Q6717715 | owner | 1 | [search IMO 9290567](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 99 | 9295517 | EA Baru | Q83640973 | owner | 1 | [search IMO 9295517](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 100 | 9324849 | ANL Windarra | Q52375731 | owner | 1 | [search IMO 9324849](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 101 | 9324875 | Navios Indigo | Q52375742 | owner | 1 | [search IMO 9324875](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 102 | 9360984 | Admiral Mars | Q52377627 | owner | 1 | [search IMO 9360984](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 103 | 9395953 | ZIM Baltimore | Q84264551 | owner | 1 | [search IMO 9395953](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 104 | 9398400 | Ningbo | Q84264845 | owner | 1 | [search IMO 9398400](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 105 | 9398412 | San Diego | Q84264850 | owner | 1 | [search IMO 9398412](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 106 | 9398448 | Antwerp | Q84264842 | owner | 1 | [search IMO 9398448](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 107 | 9398462 | Tianjin | Q83632377 | owner | 1 | [search IMO 9398462](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 108 | 9403229 | ZIM Luanda | Q85981943 | owner | 1 | [search IMO 9403229](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 109 | 9406180 | Vela | Q84262091 | owner | 1 | [search IMO 9406180](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 110 | 9430789 | Vulpecula | Q83641665 | owner | 1 | [search IMO 9430789](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 111 | 9431719 | ZIM Iberia | Q84261751 | owner | 1 | [search IMO 9431719](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 112 | 9440801 | ZIM Atlantic | Q52379110 | owner | 1 | [search IMO 9440801](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 113 | 9440837 | ZIM Pacific | Q84262001 | owner | 1 | [search IMO 9440837](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 114 | 9461506 | Charleston | Q105768286 | owner | 1 | [search IMO 9461506](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 115 | 9677026 | ZIM Alabama | Q83631850 | owner | 1 | [search IMO 9677026](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 116 | 9710220 | UASC Al Khor | Q84264112 | owner | 1 | [search IMO 9710220](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 117 | 9710232 | Maira XL | Q84264116 | owner | 1 | [search IMO 9710232](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 118 | 9931094 | ZIM Sammy Ofer | Q143002991 | owner | 1 | [search IMO 9931094](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 119 | 9931109 | ZIM Mount Everest | Q143002992 | owner | 1 | [search IMO 9931109](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 120 | 9931111 | ZIM Mount Blanc | Q143002994 | owner | 1 | [search IMO 9931111](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 121 | 9931135 | ZIM Mount Rainier | Q143002997 | owner | 1 | [search IMO 9931135](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 122 | 9932490 | ZIM Mount Kilimanjaro | Q143002998 | owner | 1 | [search IMO 9932490](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 123 | 9932505 | ZIM Mount Olympus | Q143002999 | owner | 1 | [search IMO 9932505](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 124 | 9932517 | ZIM Mount Fuji | Q143003001 | owner | 1 | [search IMO 9932517](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 125 | 9932529 | ZIM Mount Elbrus | Q143003002 | owner | 1 | [search IMO 9932529](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 126 | 9932531 | ZIM Mount Vinson | Q143003004 | owner | 1 | [search IMO 9932531](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 127 | 9945485 | ZIM Canada | Q143003006 | owner | 1 | [search IMO 9945485](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 128 | 9954151 | Danube | Q143128037 | owner | 1 | [search IMO 9954151](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 129 | 9954163 | Ganges | Q143128038 | owner | 1 | [search IMO 9954163](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 130 | 9954175 | Nestos | Q138034855 | owner | 1 | [search IMO 9954175](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 131 | 9960497 | ZIM Sparrow | Q143414463 (item exists; flag Liberia, built 2023, dwt 62890 now on Wikidata) | owner | 1 | [search IMO 9960497](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 132 | 9960502 | ZIM Eagle | Q135904975 | owner | 1 | [search IMO 9960502](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 133 | 9960514 | ZIM Falcon | Q143128035 | owner | 1 | [search IMO 9960514](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 134 | 9960526 | Pelican I | Q141256447 | owner | 1 | [search IMO 9960526](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 135 | 9960538 | Seagull | Q141256448 | owner | 1 | [search IMO 9960538](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 136 | 9960540 | ZIM Albatross | Q135750600 | owner | 1 | [search IMO 9960540](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 137 | 9960552 | Condor | Q135905123 | owner | 1 | [search IMO 9960552](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 138 | 9960564 | Hawk I | Q141256450 | owner | 1 | [search IMO 9960564](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 139 | 9967952 | ZIM Amber | Q143002971 | owner | 1 | [search IMO 9967952](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 140 | 9967964 | ZIM Coral | Q143002975 | owner | 1 | [search IMO 9967964](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 141 | 9967976 | ZIM Emerald | Q143002979 | owner | 1 | [search IMO 9967976](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 142 | 9967988 | ZIM Opal | Q143002983 | owner | 1 | [search IMO 9967988](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 143 | 9967990 | ZIM Pearl | Q143002982 | owner | 1 | [search IMO 9967990](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 144 | 9968011 | Sapphire | Q143002959 | owner | 1 | [search IMO 9968011](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 145 | 9968023 | ZIM Topaz | Q143002985 | owner | 1 | [search IMO 9968023](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 146 | 9968047 | ZIM Diamond | Q143002988 | owner | 1 | [search IMO 9968047](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 147 | 9968059 | Jade I | Q143002950 | owner | 1 | [search IMO 9968059](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 148 | 9968061 | Jasper | Q143002955 | owner | 1 | [search IMO 9968061](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 149 | 9968073 | Moonstone | Q143002990 | owner | 1 | [search IMO 9968073](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
+| 150 | 9968085 | ZIM Alexandrite | Q143002967 | owner | 1 | [search IMO 9968085](https://gisis.imo.org/Public/SHIPS/Default.aspx) |
