@@ -109,7 +109,7 @@ ZIM Australia, New Zealand and Asia had ZIM operator lines written from the owne
 |---|---|---|---|
 | NEWPORT CYPRESS 02 | QNX | none | Try AIS, former names or the operator's list. |
 | SHUN TAI 18 | UT6 | none | Try AIS, former names or the operator's list. |
-| TAVRIYA 5 | TYI | none | Try AIS, former names or the operator's list. |
+| TAVRIYA 5 | TYI | none | Stated by the user as IMO 8811651, not yet confirmed. VesselFinder shows that IMO as AIKOR, a Nigerian general cargo ship built 1988 (MMSI 657214200, call sign 5ORO1), with no former name listed; Wikidata has it as Alkor (Q117073381). Please confirm the name before moving the ship. |
 
 The three unmatched queue ships left are NEWPORT CYPRESS 02, SHUN TAI 18 and TAVRIYA 5. The three BARGE ships were removed from this list: they have no IMO or MMSI to match against. The seven EconDB ships with no IMO and no IACS match are in section 3b.
 
