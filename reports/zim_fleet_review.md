@@ -351,10 +351,6 @@ Still unreferenced on Wikidata, and why:
 | Operator (P137) | 8 | 0 | Operators are the user's call (ZIM rules) |
 | Owner (P127) | not counted | 0 | Owners are mostly single-ship companies, which the skill says not to add |
 
-### 4c. Lookups for ships with no item
-
-None. The five ships that had no Wikidata item were created in batch 95281 (see section 4a), so this section has no open rows.
-
 ### 4d. IACS check
 
 All 208 ships with a confirmed IMO were checked against the IACS list (Equasis export, 17 December 2026). 197 are in the list with one or more class rows; 11 are not. Classes: NV 93, LRS 22, ABS 20, KR 22, NKK 20, BV 14, RINA 15, CCS 6, PRS 1. 58 ships have more than one class row (the full result is in the IACS column of section 4a).
