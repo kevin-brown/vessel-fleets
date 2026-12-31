@@ -40,7 +40,7 @@ These came from a MarineVesselTraffic list of 44 ZIM ships, checked against PSIX
 |---|---|---|---|
 | ZIM Shanghai | 9305570 | Probably ZIM in 2024 (MRV names it ZIM SHANGHAI); DNV names it SHANGHAI with manager Navilands; Wikidata says COSCO | operator (current) |
 | ZIM Yantian | 9305582 | Probably ZIM in 2024 (MRV names it ZIM YANTIAN); DNV names it YANTIAN I with manager V.Ships Greece; Wikidata says COSCO | operator (current) |
-| ZIM Monaco | 9389708 | Conflict: ZIM name only in a 2021 PSIX record; MRV names Danaos. DNV record matches (Continent Marine, Danaos, Samsung yard, 50775 dwt) | operator, Wikidata item |
+| ZIM Monaco | 9389708 | Conflict: ZIM name only in a 2021 PSIX record; MRV names Danaos. DNV record matches (Continent Marine, Danaos, Samsung yard, 50775 dwt) | operator (item now exists, Q143390153) |
 | ZIM Tampa | 9196840 | Conflict: ZIM name only in a 2021 PSIX record; MRV names Achilleas; Wikidata says COSCO. Lloyd's record: Achilleas Maritime, classed | operator, builder, deadweight (VesselFinder lead 81594 t, not a reference) |
 | ZIM Europe | 9189354 | Conflict: AIS and Wikidata say MSC Matera VI (MSC); ZIM name from a 2023 PSIX record | operator, class, owner, builder, deadweight |
 | ZIM Hong Kong | 9290567 | Not ZIM (Santa Loretta, Germany; CPO operator) | operator, owner (single-ship KG, not added) |
@@ -93,13 +93,13 @@ ZIM Australia, New Zealand and Asia had ZIM operator lines written from the owne
 | 9710220 | ZIM Norfolk | Q84264112 | none | Laertis Marine LLC | Open |
 | 9710232 | ZIM Xiamen | Q84264116 | none | Penelope Marine LLC | Open |
 | 9936513 | ZIM Thailand | Q141256307 | none | Santi Bhum Co. Ltd. | Open |
-| 9936525 | ZIM Bangkok | Q143390178 | not checked | Regional Container Lines Pte. | Open. Item found by IMO search after the earlier check; operator not yet checked |
-| 9389708 | ZIM Monaco | Q143390153 | not checked | Continent Marine Inc. | Open. Item found by IMO search after the earlier check; operator not yet checked |
-| 9963217 | ZIM Aries | Q143390165 | not checked | Solt Holding Liberia 28 S.A. | Open. Item found by IMO search after the earlier check; operator not yet checked |
-| 9973690 | ZIM Colorado | Q143390160 | not checked | MPC Container Ships ASA | Open. Item found by IMO search after the earlier check; operator not yet checked |
-| 9973688 | ZIM Mackenzie | Q143390157 | not checked | MPC Container Ships ASA | Open. Item found by IMO search after the earlier check; operator not yet checked |
-| 9963229 | ZIM Gemini | Q143390169 | not checked | Solt Holding Liberia 29 S.A. | Open. Item found by IMO search after the earlier check; operator not yet checked |
-| 9963231 | ZIM Scorpio | Q143390175 | not checked | Solt Holding Liberia 30 S.A. | Open. Item found by IMO search after the earlier check; operator not yet checked |
+| 9936525 | ZIM Bangkok | Q143390178 | none | Regional Container Lines Pte. | Open. Item found by IMO search; no operator statement on Wikidata |
+| 9389708 | ZIM Monaco | Q143390153 | none | Continent Marine Inc. | Open. Item found by IMO search; no operator statement on Wikidata |
+| 9963217 | ZIM Aries | Q143390165 | none | Solt Holding Liberia 28 S.A. | Open. Item found by IMO search; no operator statement on Wikidata |
+| 9973690 | ZIM Colorado | Q143390160 | none | MPC Container Ships ASA | Open. Item found by IMO search; no operator statement on Wikidata |
+| 9973688 | ZIM Mackenzie | Q143390157 | none | MPC Container Ships ASA | Open. Item found by IMO search; no operator statement on Wikidata |
+| 9963229 | ZIM Gemini | Q143390169 | none | Solt Holding Liberia 29 S.A. | Open. Item found by IMO search; no operator statement on Wikidata |
+| 9963231 | ZIM Scorpio | Q143390175 | none | Solt Holding Liberia 30 S.A. | Open. Item found by IMO search; no operator statement on Wikidata |
 
 ## 3. Ships without an IMO
 
