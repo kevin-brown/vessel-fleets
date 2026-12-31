@@ -26,9 +26,9 @@ Where GISIS has a dated flag history for a ship, GISIS decides the flag, over sh
 
 | IMO | Ship | ship-db | PSIX | Decision and status |
 |---|---|---|---|---|
-| 9431719 | ZIM Iberia | Antigua & Barbuda | Liberia | Resolved by the same-month rule (batch 95238). Germany is a one-month period in 2009-04 and in 2018-07. Antigua and Barbuda runs 2009-04 to 2018-07, Singapore from 2018-07 to 2021-03, and Liberia from 2021-03 (current). GISIS gives no Singapore end, so 2021-03 is taken from the start of the next period. Wikidata has an unknown end for Singapore; `reports/quickstatements_pending.txt` replaces it with 2018-07 to 2021-03 (not yet run) |
+| 9431719 | ZIM Iberia | Antigua & Barbuda | Liberia | Resolved by the same-month rule (batch 95238). Germany is a one-month period in 2009-04 and in 2018-07. Antigua and Barbuda runs 2009-04 to 2018-07, Singapore from 2018-07 to 2021-03, and Liberia from 2021-03 (current). GISIS gives no Singapore end, so 2021-03 is taken from the start of the next period. Wikidata has an unknown end for Singapore; batch 95258 replaced it with 2018-07 to 2021-03 (verified) |
 | 9699115 | ZIM Wilmington | Marshall Island | Singapore | Resolved by the same-month rule (batch 95238): Singapore is current from 2025-02, and Marshall Islands is a one-month period in 2025-02. Every period already matches GISIS on Wikidata, so no date change is needed. Still open: the MMSI and call sign. GISIS and ABS say Singapore, while ITU and ship-db say Marshall Islands |
-| 9954175 | ZIM Yangtze (Nestos) | Portugal (MAR) | Marshall Islands | GISIS (IMO 9954175): Portugal (MAR) 2024-02 to 2025-06, Marshall Islands 2025-06 to 2026-10, Malta from 2026-10 (current). Germany is a one-month period in 2024-02 and in 2025-06. Wikidata already has these periods (batch 95238). `reports/quickstatements_pending.txt` removes the Liberia statement on Wikidata (end 2026-10, no start), which GISIS does not show. That statement cites a GISIS page retrieved 2026-12-30, so re-check that page before running the batch |
+| 9954175 | ZIM Yangtze (Nestos) | Portugal (MAR) | Marshall Islands | GISIS (IMO 9954175): Portugal (MAR) 2024-02 to 2025-06, Marshall Islands 2025-06 to 2026-10, Malta from 2026-10 (current). Germany is a one-month period in 2024-02 and in 2025-06. Wikidata already has these periods (batch 95238). batch 95258 removed the Liberia statement on Wikidata (end 2026-10, no start), which GISIS does not show (verified). That statement cited a GISIS page retrieved 2026-12-30, which still needs re-checking |
 
 ### 1d. Other conflicts in ship-db
 
@@ -49,15 +49,11 @@ Where GISIS has a dated flag history for a ship, GISIS decides the flag, over sh
 
 ### 1g. Name decisions for your call
 
-Not added, for your decision:
+Open, for your decision (the other ship-db name dates were added in batch 95258):
 
 | IMO | Item | Wikidata now | Ship-db | Why |
 |---|---|---|---|---|
-| 9196840 | ZIM Tampa (Q83488297) | TAMPA I (twice, live) | TAMPA I from 2025 | Two live statements with the same name; needs one removed |
-| 9398450 | ZIM Rotterdam (Q83592471) | ZIM ROTTERDAM (live) | ROTTERDAM from 2024 | Name change: is ZIM ROTTERDAM now ended? |
-| 9403229 | ZIM Luanda (Q85981943) | ZIM LUANDA (live) | JAMAICA from 2025 | Name change: is ZIM LUANDA now ended? |
-| 9677026 | ZIM Alabama (Q83631850) | ZIM ALABAMA (live) | PANDA 006 from 2024 | Name change: is ZIM ALABAMA now ended? |
-| 9290567 | ZIM Hong Kong / Santa Loretta (Q6717715) | SANTA LORETTA (live) | SANTA LORETTA from 2025 | The batch already adds a SANTA LORETTA period 2017–2022, so this statement's start is unclear |
+| 9196840 | ZIM Tampa (Q83488297) | TAMPA I from 2024-07 (GISIS), and the undated duplicate is removed in batch 95258 | TAMPA I from 2025 | Start date: GISIS gives 2024-07 and ship-db 2025 (year only). Kept at 2024-07; confirm which to use |
 
 Not covered: about 60 items still have no current official name. Their only source is a current name from ship-db (now usable) or a register, and for most of them neither is on hand.
 
