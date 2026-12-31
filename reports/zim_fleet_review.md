@@ -65,6 +65,8 @@ The batch works from the gap on Wikidata, which is wider than the counts above: 
 1. Confirm the current flag and MMSI for the 21 ships in 1b from Equasis or MRV. Equasis is blocked, so the user's screenshots or MRV are the options.
 2. Settle the charter facts for the 11 operator conflicts from public sources, and check the owner-based ZIM operator lines against them.
 3. Write second-source batch lines only for values that agree with an existing sourced statement, and new lines only for the gaps in 1e.
+4. Clean up Wikidata after the merge from main. The nine changes in 1h were sourced and are accepted. Still open: ZIM Vietnam, Albatross, Coral and Diamond keep the old DNV values as second statements beside the PSIX values. The Mount Denali and Mount Vinson length of 360.0 m is PSIX's convention length (1181.10 ft), not overall length (1200.80 ft and 1201.00 ft); the old DNV 366.08 m is still there. Deadweight also differs from PSIX: Denali 160978 against 160900, Vinson 161070 against 161002, and Diamond 81593 against 81583.
+5. Name case: `reports/quickstatements_name_title.txt` (28 commands, lint and preview clean) switches 14 names to title case. Not run yet.
 
 ### 1g. Name decisions for your call
 
@@ -79,27 +81,6 @@ Not added, for your decision:
 | 9290567 | ZIM Hong Kong / Santa Loretta (Q6717715) | SANTA LORETTA (live) | SANTA LORETTA from 2025 | The batch already adds a SANTA LORETTA period 2017–2022, so this statement's start is unclear |
 
 Not covered: about 60 items still have no current official name. Their only source is a current name from ship-db (now usable) or a register, and for most of them neither is on hand.
-
-### 1h. Wikidata changes since the 31 December pulls (merge from main)
-
-The merge from main brought in a new `data/wikidata/zim.csv` (52 lines changed). Some of the changes are ours: the batch 95032 deadweight lines (Torrance, ZIM Canada, Rotterdam) and the items created earlier for Wilmington, Sparrow, Aries, Gemini and Vancouver. Others were not in our batches. The nine ships below were checked against PSIX, using the tonnage and dimension records from `psix_new/tonnage.py`:
-
-| IMO | Ship | Field | Before | Now on Wikidata | PSIX | Status |
-|---|---|---|---|---|---|---|
-| 9244922 | ZIM Vietnam | deadweight | 101939 | 81208 | 81208 Dead Weight | Matches PSIX |
-| 9398400 | Ningbo | deadweight | 108427 | 84500 | 84500 Dead Weight | Matches PSIX |
-| 9960540 | ZIM Albatross | deadweight | 63055 | 69000 | 69000 Dead Weight | Matches PSIX |
-| 9366471 | ZIM New Zealand | deadweight | 12900 | 12595 | 12595 Dead Weight | Matches PSIX. PSIX names this IMO ERKAN K, so check the name history |
-| 9464716 | ZIM Asia | deadweight | 54308 | 52360 | 52360 Dead Weight | Matches PSIX |
-| 9967964 | ZIM Coral | length | 272 m | 266.82 m | 875.40 ft (266.8 m) | Matches PSIX |
-| 9968047 | ZIM Diamond | length | 271.98 m | 266.82 m | 875.40 ft (266.8 m) | Matches PSIX. Deadweight is 81593 on Wikidata against 81583 on PSIX: a 10 t difference, not yet changed |
-| 9931123 | ZIM Mount Denali | length | 366.08 m | 360.0 m | 1200.80 ft (366.0 m) | Does not match PSIX. Set back to 366.0 m or check the source of 360.0 |
-| 9932531 | ZIM Mount Vinson | length | 366.08 m | 360.0 m | 1201.00 ft (366.1 m) | Does not match PSIX. Same check as Denali |
-
-Also seen, not changed by the merge: ZIM Mount Denali deadweight 160978 against PSIX 160900, and ZIM Mount Vinson 161070 against PSIX 161002. Several labels were changed to capitals (for example NINGBO, SAN DIEGO, ANTWERP, TIANJIN, CHARLESTON, DANUBE, GANGES). Those labels were not in our batches.
-
-**Name case fix (ready to run).** On 14 current names, Wikidata holds the ship-db name in capitals (for example NINGBO, JADE I), dated 2024 to 2026, and the title-case form (for example Ningbo) without a date, from our ITU, DNV and Korean Register lines. Operators use the title case, so the title case is the form to keep. `reports/quickstatements_name_title.txt` removes each uppercase statement and adds the title-case name with the same start year and the same ship-db reference. The undated title-case statements are left in place. Lint: 28 commands, 0 errors. Preview: 28 commands on 14 items, 0 failing. Not run: you run it. The former name JADE (2025, ended the same day) is also uppercase and was not changed.
-
 
 ## 2. ZIM operator calls
 
