@@ -871,3 +871,34 @@ Every ship in the 195-IMO fleet list, checked against its current Wikidata item 
 | 9973690 | ZIM COLORADO | - | Create item, then add fields |
 | 9974230 | - | - | Create item, then add fields |
 | 9980708 | - | - | Create item, then add fields |
+
+## 10. GISIS screenshots (30 December)
+
+Twelve GISIS ship particulars pages supplied by the user. All twelve ships are on the fleet list. The batch (98 commands, 12 items, preview clean) adds these, each sourced to GISIS (Q127514601), retrieved 30 December 2026:
+
+| IMO | Ship | Added |
+|---|---|---|
+| 1037218 | DP World Rotterdam | Official name, label, MMSI (point in time), build date, gross tonnage |
+| 9509803 | Contship Cup | Official names (Warnow Boatswain, then Contship Cup), label, MMSI, build date, flag start (Cyprus from 2012-03) |
+| 9959541 | Eco Umande | Official name, label, MMSI, build date, flag history (Liberia 2024-03 to 2024-06, Malta from 2024-06) |
+| 9985966 | Eco Ponente | Official name, label, MMSI, build date |
+| 9985978 | Eco Zephyr | Official name, label, MMSI, gross tonnage |
+| 9395927 | Carmel I | Official names (APL Bahrain, Zim Carmel, Carmel I), label, build date |
+| 9255751 | Rotterdam Trader | Ten official names, label, MMSI, build date, gross tonnage |
+| 9528419 | Yong Shun 8 | Five official names, label, MMSI, build date, gross tonnage, flags: Belize ended 2025-05 and Panama from 2025-05, earlier Comoros, India and St Vincent periods |
+| 9177624 | Jin Xiu He | Four official names, label, MMSI, build date, flag history (Bahamas, Singapore, Liberia, Malta, then China from 2016-04) |
+| 9242596 | Star Comet | Five official names, MMSI, build date |
+| 9227027 | Sunny Phoenix | Four official names, label, MMSI, build date, flags: Hong Kong ended 2023-01 and Bahamas from 2023-01 (GISIS decides the conflict), earlier Cyprus period |
+| 9783655 | Seamaster | Official name, label, MMSI, build date, gross tonnage, flag start (Panama from 2018-09) |
+
+Judgement calls:
+
+- **Dates.** GISIS gives the start of each name, flag and period. Where a name or flag has a later entry, its end is the next start date. Report precision: month where GISIS gives a month, year where it gives only a year.
+- **MMSI.** Added as a point in time (P585) of 30 December 2026, the date of the GISIS snapshot.
+- **Owners not added.** The registered owners are single-ship companies, which the skill says not to add. The owners of Contship Cup, Eco Umande, Eco Ponente, Eco Zephyr, Rotterdam Trader, Sunny Phoenix, Yong Shun 8 and Jin Xiu He are not in this batch.
+- **Not in GISIS.** Operator, builder and deadweight are not on these pages, so they are not in this batch.
+- **Flags left alone.** GISIS lists two flags with the same start date for DP World Rotterdam, Eco Ponente, Eco Zephyr, Carmel I, Rotterdam Trader and Star Comet. These look like a second register or a dual entry, and I could not tell which is the flag state, so the batch makes no flag change for them. Please say which flag to use for each.
+- **Names not used.** The "Bermuda" entries in the Carmel I name list look like flag values in the name column, so they are not used as names. The Carmel I label was "Bermuda" and is now "Carmel I".
+- **Comoros.** Q970 is Comoros, as confirmed by the user.
+- **Existing values.** Where an item already had the same value, nothing was added.
+
