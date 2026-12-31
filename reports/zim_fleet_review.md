@@ -649,3 +649,225 @@ Ships on our list with ZIM in their name, where Wikidata has no current ZIM oper
 - **ZIM Qingdao / Qingdao Star (Q105764351, IMO 9318163):** the item carries IMO 9318163, so it is confirmed. The batch adds ZIM as operator from 2006 to 2023, sourced to the ship-db page (wbn_nr=DNSDC42509010E). That page lists the ZIM Qingdao name for 2006–2023 and Qingdao Star from 2023.
 - **Unknown end dates (preview check, 30 December):** four flag statements already have an end qualifier marked unknown (somevalue): MSC Matera VI UK, Yantian I Greece, Shenzhen Marshall Islands and Shenzhen Hong Kong. The batch removes each unknown end before adding the dated one, so the statements don't end up with two end dates.
 - **Batch 94941 (run 30 December):** all 160 commands ran, and verify finds all 160 on Wikidata. The batch file has been removed from the repository and is kept in scratch. Two warnings remain. ESL Mundra (Q52349107) has two start dates on the Hanjin Athens name, which was already on the item and isn't from this batch. EA Baru (Q83640973) has two flags with no end date, which still needs a decision.
+
+## 9. Wikidata gaps by ship
+Every ship in the 195-IMO fleet list, checked against its current Wikidata item (163 items, fetched 31 December after batch 94941 ran). "Missing" means no current statement (ended statements do not count). "Source on hand" means a register or ship-db value we already hold for that field, so a line can be written with that source. Ship-db flags, MMSIs, owners and operators are not live data, so they are listed only where the rule allows them. "No source yet" fields need a lookup.
+### 9a. Summary
+- Items: 163. Ships with no item: 32.
+| Field | Items missing it | Of those, a source is on hand |
+|---|---|---|
+| name | 75 | 6 |
+| owner | 160 | 76 |
+| operator | 80 | 10 |
+| build date | 101 | 19 |
+| builder | 49 | 10 |
+| MMSI | 48 | 4 |
+| deadweight | 30 | 5 |
+| flag | 11 | 4 |
+| gross tonnage | 5 | 0 |
+| length | 4 | 0 |
+
+### 9b. Ships with a Wikidata item
+
+| IMO | Item | Ship | Missing on Wikidata | Source on hand | No source yet |
+|---|---|---|---|---|---|
+| 1037218 | Q141302372 |  | name, flag, MMSI, operator, owner, builder, deadweight, gross tonnage, build date | - | name, flag, MMSI, operator, owner, builder, deadweight, gross tonnage, build date |
+| 9244934 | Q84260493 |  | owner | owner (DNV owner, ship-db owner) | - |
+| 9509803 | Q84262132 |  | name, MMSI, operator, owner, builder, build date | - | name, MMSI, operator, owner, builder, build date |
+| 9931094 | Q143002991 |  | owner | owner (DNV owner, ship-db owner) | - |
+| 9931109 | Q143002992 |  | owner | owner (DNV owner, ship-db owner) | - |
+| 9931111 | Q143002994 |  | owner | owner (DNV owner, ship-db owner) | - |
+| 9931123 | Q143002995 |  | owner | owner (DNV owner, ship-db owner) | - |
+| 9931135 | Q143002997 |  | owner | owner (DNV owner, ship-db owner) | - |
+| 9932490 | Q143002998 |  | owner | owner (DNV owner, ship-db owner) | - |
+| 9932505 | Q143002999 |  | owner | owner (DNV owner, ship-db owner) | - |
+| 9932517 | Q143003001 |  | owner | owner (DNV owner, ship-db owner) | - |
+| 9932529 | Q143003002 |  | owner | owner (DNV owner, ship-db owner) | - |
+| 9932531 | Q143003004 |  | owner | owner (DNV owner, ship-db owner) | - |
+| 9945473 | Q143003005 |  | owner, builder | owner (ship-db owner); builder (ship-db shipyard) | - |
+| 9945485 | Q143003006 |  | owner, builder, deadweight | owner (ship-db owner); builder (ship-db shipyard); deadweight (ship-db deadweight) | - |
+| 9954151 | Q143128037 |  | owner, builder | owner (DNV owner, ship-db owner); builder (DNV yard, ship-db shipyard) | - |
+| 9954163 | Q143128038 |  | owner, builder | owner (DNV owner, ship-db owner); builder (DNV yard, ship-db shipyard) | - |
+| 9959541 | Q131937292 |  | name, MMSI, operator, owner, builder, deadweight, build date | - | name, MMSI, operator, owner, builder, deadweight, build date |
+| 9960502 | Q135904975 |  | owner | owner (DNV owner, ship-db owner) | - |
+| 9960514 | Q143128035 |  | owner | owner (DNV owner, ship-db owner) | - |
+| 9960540 | Q135750600 |  | owner | owner (DNV owner, ship-db owner) | - |
+| 9960552 | Q135905123 |  | owner | owner (DNV owner, ship-db owner) | - |
+| 9967952 | Q143002971 |  | owner | owner (DNV owner, ship-db owner) | - |
+| 9967964 | Q143002975 |  | owner | owner (DNV owner, ship-db owner) | - |
+| 9967976 | Q143002979 |  | owner | owner (DNV owner, ship-db owner) | - |
+| 9967988 | Q143002983 |  | owner | owner (DNV owner, ship-db owner) | - |
+| 9967990 | Q143002982 |  | owner | owner (DNV owner, ship-db owner) | - |
+| 9968009 | Q143002984 |  | owner | owner (DNV owner, ship-db owner) | - |
+| 9968011 | Q143002959 |  | owner | owner (DNV owner, ship-db owner) | - |
+| 9968023 | Q143002985 |  | owner | owner (DNV owner, ship-db owner) | - |
+| 9968035 | Q143002987 |  | owner | owner (DNV owner, ship-db owner) | - |
+| 9968047 | Q143002988 |  | owner | owner (DNV owner, ship-db owner) | - |
+| 9968059 | Q143002950 |  | owner | owner (DNV owner, ship-db owner) | - |
+| 9968061 | Q143002955 |  | owner | owner (DNV owner, ship-db owner) | - |
+| 9968073 | Q143002990 |  | owner | owner (DNV owner, ship-db owner) | - |
+| 9968085 | Q143002967 |  | owner | owner (DNV owner, ship-db owner) | - |
+| 9968097 | Q143002963 |  | owner | owner (DNV owner, ship-db owner) | - |
+| 9985966 | Q132151531 |  | name, flag, MMSI, operator, owner, deadweight, build date | - | name, flag, MMSI, operator, owner, deadweight, build date |
+| 9985978 | Q132133351 |  | name, flag, MMSI, operator, owner, builder, deadweight, gross tonnage | - | name, flag, MMSI, operator, owner, builder, deadweight, gross tonnage |
+| 9324849 | Q52375731 | ANL Windarra | operator, owner, build date | - | operator, owner, build date |
+| 9395109 | Q83641594 | AS Fabiana | name, MMSI, owner, builder, deadweight, build date | - | name, MMSI, owner, builder, deadweight, build date |
+| 9360984 | Q52377627 | Admiral Mars | operator, owner, build date | - | operator, owner, build date |
+| 9415985 | Q86060079 | Al Yasra | MMSI, operator, owner, builder, build date | - | MMSI, operator, owner, builder, build date |
+| 9398448 | Q84264842 | Antwerp | owner | owner (Korean Register owner, ship-db owner) | - |
+| 9395020 | Q84261074 | As Felicia | name, MMSI, owner, builder, build date | - | name, MMSI, owner, builder, build date |
+| 9395111 | Q84261081 | As Fiorella | name, MMSI, owner, builder, build date | - | name, MMSI, owner, builder, build date |
+| 9366457 | Q84260167 | Asiatic Wave | name, MMSI, operator, owner, builder, build date | - | name, MMSI, operator, owner, builder, build date |
+| 9414137 | Q84259982 | Atlantic South | name, MMSI, operator, owner, builder, build date | - | name, MMSI, operator, owner, builder, build date |
+| 9453365 | Q83647897 | Bella Schulte | flag, MMSI, operator, owner, deadweight, build date | - | flag, MMSI, operator, owner, deadweight, build date |
+| 9395927 | Q84264552 | Bermuda | name, operator, owner, build date | name (register name); operator (ship-db operator (not live)); owner (DNV owner, ship-db owner); build date (PSIX build year, DNV build date, ship-db built year) | - |
+| 9733820 | Q104036045 | Box Endurance | name, operator, owner, build date | - | name, operator, owner, build date |
+| 9216987 | Q84595025 | Buenos Aires Express | name, flag, MMSI, operator, owner, deadweight, build date | - | name, flag, MMSI, operator, owner, deadweight, build date |
+| 9450375 | Q84262195 | CPO Hamburg | name, MMSI, owner, build date | - | name, MMSI, owner, build date |
+| 9307229 | Q83631896 | CSCL Pusan | MMSI, operator, owner, deadweight, build date | - | MMSI, operator, owner, deadweight, build date |
+| 9664275 | Q83637952 | Cap Avatele | name, MMSI, operator, owner, deadweight, build date | - | name, MMSI, operator, owner, deadweight, build date |
+| 9461506 | Q105768286 | Charleston | owner | owner (BV owner, ship-db owner) | - |
+| 9507702 | Q105770228 | Contship Era | name, operator, owner, build date | - | name, operator, owner, build date |
+| 9799915 | Q84257974 | Crystal Arrow | name, MMSI, operator, owner, builder, build date | - | name, MMSI, operator, owner, builder, build date |
+| 9615339 | Q117116284 | Dongjin Venus | name, operator, owner, builder, build date | - | name, operator, owner, builder, build date |
+| 9295517 | Q83640973 | EA Baru | operator, owner, deadweight, build date | - | operator, owner, deadweight, build date |
+| 9200706 | Q52349107 | ESL Mundra | owner, build date | owner (ship-db owner); build date (ship-db built year) | - |
+| 9127538 | Q84265715 | Egy Future | name, MMSI, operator, owner, build date | - | name, MMSI, operator, owner, build date |
+| 9293818 | Q83602958 | Ever Conquest | flag, MMSI, owner, deadweight, build date | - | flag, MMSI, owner, deadweight, build date |
+| 9249233 | Q83632074 | Ever Pride | owner, builder, deadweight, build date | - | owner, builder, deadweight, build date |
+| 9280835 | Q52354063 | Four Star | name, flag, operator, owner | name (register name); flag (PSIX flag, ship-db flag (not live)); operator (EconDB operator tag, ship-db operator (not live)); owner (ship-db owner) | - |
+| 9260457 | Q117024061 | GSL Alexandra | owner, build date | - | owner, build date |
+| 9260433 | Q52353098 | GSL Effie | owner, deadweight, build date | - | owner, deadweight, build date |
+| 9403839 | Q83571906 | Gan-Sea | name, MMSI, operator, owner, builder, deadweight, build date | - | name, MMSI, operator, owner, builder, deadweight, build date |
+| 9742039 | Q104097902 | Glory Guandong | name, operator, owner, builder, build date | - | name, operator, owner, builder, build date |
+| 9741982 | Q104097900 | Glory Guangzhou | name, operator, owner, builder, build date | - | name, operator, owner, builder, build date |
+| 9865984 | Q104380753 | Green Earth | name, operator, owner, build date | - | name, operator, owner, build date |
+| 9117820 | Q117081859 | Harbour Ruby | name, operator, owner, build date | - | name, operator, owner, build date |
+| 9960564 | Q141256450 | Hawk I | owner | owner (DNV owner, ship-db owner) | - |
+| 9138252 | Q117011982 | He Jin | name, operator, owner, build date | - | name, operator, owner, build date |
+| 9255751 | Q113520593 | Hermann Schepers | name, flag, MMSI, operator, owner, deadweight, gross tonnage, build date | - | name, flag, MMSI, operator, owner, deadweight, gross tonnage, build date |
+| 9693953 | Q117110847 | Heung A Akita | name, operator, owner, builder, build date | - | name, operator, owner, builder, build date |
+| 9138367 | Q117082180 | IMO 9138367 | name, operator, owner | - | name, operator, owner |
+| 9783655 | Q89893388 | IMO 9783655 | name, MMSI, operator, owner, deadweight, gross tonnage, length, build date | - | name, MMSI, operator, owner, deadweight, gross tonnage, length, build date |
+| 9936513 | Q141256307 | IMO 9936513 | name, flag, MMSI, operator, owner, builder | name (register name); flag (PSIX flag, ship-db flag (not live)); MMSI (ship-db MMSI (not live)); operator (ship-db operator (not live)); owner (ship-db owner); builder (ship-db shipyard) | - |
+| 9405100 | Q105767142 | Iberian Express | name, operator, owner, build date | - | name, operator, owner, build date |
+| 9477359 | Q84261988 | Jamila | name, MMSI, operator, owner, build date | - | name, MMSI, operator, owner, build date |
+| 9389693 | Q85978601 | Kingston | MMSI, owner, build date | owner (ship-db owner); build date (ship-db built year) | MMSI |
+| 9326952 | Q83493381 | Lucy Borchard | name, MMSI, operator, owner | - | name, MMSI, operator, owner |
+| 9634684 | Q84263755 | MCC Shanghai | name, MMSI, operator, owner, builder, build date | - | name, MMSI, operator, owner, builder, build date |
+| 9407134 | Q52378348 | MOL Emerald | name, operator, owner, build date | - | name, operator, owner, build date |
+| 9619438 | Q83639830 | MSC Albany | MMSI, operator, owner, deadweight, build date | - | MMSI, operator, owner, deadweight, build date |
+| 9605279 | Q84263723 | MSC Amalfi | MMSI, owner, builder, build date | - | MMSI, owner, builder, build date |
+| 1031226 | Q142935814 | MSC Licia X | owner, builder, deadweight, length, build date | - | owner, builder, deadweight, length, build date |
+| 9189354 | Q52347133 | MSC Matera VI | owner, deadweight, build date | owner (ship-db owner); deadweight (ship-db deadweight); build date (ship-db built year) | - |
+| 9299525 | Q84264451 | MSC Toronto VIII | MMSI, owner, build date | - | MMSI, owner, build date |
+| 9528419 | Q20894598 | MV Jindal Kamakshi | name, MMSI, operator, owner, builder, deadweight, gross tonnage, length | - | name, MMSI, operator, owner, builder, deadweight, gross tonnage, length |
+| 9894648 | Q110378764 | Maersk Narvik | MMSI, owner, builder, deadweight, length, build date | - | MMSI, owner, builder, deadweight, length, build date |
+| 9894686 | Q142911512 | Maersk Noresund | deadweight, build date | - | deadweight, build date |
+| 9840726 | Q104379753 | Maersk Songkhla | builder, build date | - | builder, build date |
+| 9710232 | Q84264116 | Maira XL | name, operator, owner, build date | name (register name); operator (ship-db operator (not live)); owner (ship-db owner); build date (PSIX build year, ship-db built year) | - |
+| 9401075 | Q84259696 | Melina | name, MMSI, operator, owner, build date | - | name, MMSI, operator, owner, build date |
+| 9324875 | Q52375742 | Navios Indigo | operator, owner, build date | - | operator, owner, build date |
+| 9308003 | Q84260925 | Navios Summer | name, MMSI, operator, owner, build date | - | name, MMSI, operator, owner, build date |
+| 9954175 | Q138034855 | Nestos | name, operator, owner, builder | name (register name); operator (ship-db operator (not live)); owner (DNV owner, ship-db owner); builder (DNV yard, ship-db shipyard) | - |
+| 9751755 | Q104098386 | New Mingzhou 68 | name, operator, owner, builder, build date | - | name, operator, owner, builder, build date |
+| 9398400 | Q84264845 | Ningbo | owner | owner (ship-db owner) | - |
+| 9744685 | Q84264263 | Nordlily | name, MMSI, operator, owner, builder, build date | - | name, MMSI, operator, owner, builder, build date |
+| 9667095 | Q117028584 | Oceana | name, operator, owner, builder, build date | - | name, operator, owner, builder, build date |
+| 9329576 | Q105764699 | Osaka Voyager | name, operator, owner, build date | - | name, operator, owner, build date |
+| 9177624 | Q83641450 | Pacific Fighter | name, MMSI, operator, owner, deadweight, build date | - | name, MMSI, operator, owner, deadweight, build date |
+| 9154828 | Q117114085 | Pacific Grace | name, operator, owner, builder, build date | - | name, operator, owner, builder, build date |
+| 9707522 | Q104034882 | Pegasus Peta | name, operator, owner, build date | - | name, operator, owner, build date |
+| 9960526 | Q141256447 | Pelican I | owner | owner (DNV owner, ship-db owner) | - |
+| 9334521 | Q105764899 | Pontresina | name, operator, owner, build date | - | name, operator, owner, build date |
+| 9481520 | Q84262208 | Porto | name, MMSI, operator, owner, build date | - | name, MMSI, operator, owner, build date |
+| 9158745 | Q117082422 | Ratha Bhum | name, operator, owner, builder, build date | - | name, operator, owner, builder, build date |
+| 9144718 | Q83642582 | Renate P | name, MMSI, operator, owner, deadweight, build date | - | name, MMSI, operator, owner, deadweight, build date |
+| 9398412 | Q84264850 | San Diego | owner | owner (Korean Register owner, ship-db owner) | - |
+| 9290555 | Q6717719 | Santa Linea | owner, build date | owner (ship-db owner); build date (ship-db built year) | - |
+| 9290567 | Q6717715 | Santa Loretta | owner, build date | owner (ship-db owner); build date (ship-db built year) | - |
+| 9250971 | Q117023857 | Savannah | owner, build date | owner (ship-db owner); build date (PSIX build year, ship-db built year) | - |
+| 9383297 | Q84261876 | Seaboard Ranger | name, MMSI, operator, owner, build date | - | name, MMSI, operator, owner, build date |
+| 9014030 | Q117079710 | Seaboard Sun | name, operator, owner, build date | - | name, operator, owner, build date |
+| 9960538 | Q141256448 | Seagull | owner | owner (DNV owner, ship-db owner) | - |
+| 9625920 | Q117027922 | Seamaster | name, operator, owner, builder, build date | - | name, operator, owner, builder, build date |
+| 9632820 | Q117028074 | Seasmile | name, operator, owner, build date | - | name, operator, owner, build date |
+| 9227027 | Q107070006 | Seaspan Dalian | name, MMSI, operator, owner, deadweight, build date | - | name, MMSI, operator, owner, deadweight, build date |
+| 9227039 | Q117023063 | Seaspan Felixstowe | name, operator, owner, builder, build date | - | name, operator, owner, builder, build date |
+| 9437385 | Q84262112 | Seaspan Loncomilla | name, MMSI, operator, owner, build date | - | name, MMSI, operator, owner, build date |
+| 9305570 | Q1024166 | Shanghai | owner, build date | owner (ship-db owner); build date (ship-db built year) | - |
+| 9322322 | Q83488955 | Shekou Star | operator, owner, build date | operator (ship-db operator (not live)); owner (ship-db owner); build date (PSIX build year, ship-db built year) | - |
+| 9461491 | Q83632016 | Shenzhen | owner | owner (BV owner, ship-db owner) | - |
+| 9673185 | Q117110270 | Shinseto | name, operator, owner, build date | - | name, operator, owner, build date |
+| 9209908 | Q117083040 | Sinokor Niigata | name, operator, owner, build date | - | name, operator, owner, build date |
+| 9366512 | Q105766103 | Spirit Of Dubai | name, owner, builder, build date | - | name, owner, builder, build date |
+| 9634646 | Q117028107 | St. John | name, operator, owner, builder, build date | - | name, operator, owner, builder, build date |
+| 9242596 | Q83488881 | Star Comet | name, MMSI, operator, owner, deadweight, build date | - | name, MMSI, operator, owner, deadweight, build date |
+| 9698381 | Q117111018 | Sunny Calla | name, operator, owner, builder, build date | - | name, operator, owner, builder, build date |
+| 9669639 | Q117110156 | Sunny Iris | name, operator, owner, builder, build date | - | name, operator, owner, builder, build date |
+| 9450583 | Q105767910 | Synergy Oakland | name, operator, owner, builder, build date | - | name, operator, owner, builder, build date |
+| 9196840 | Q83488297 | Tampa I | MMSI, owner, deadweight, build date | MMSI (ship-db MMSI (not live)); owner (ship-db owner); deadweight (ship-db deadweight); build date (ship-db built year) | - |
+| 9675834 | Q117110350 | Tampa Trader | name, operator, owner, builder, build date | - | name, operator, owner, builder, build date |
+| 9398462 | Q83632377 | Tianjin | owner | owner (ship-db owner) | - |
+| 9218650 | Q83489284 | Torrance | flag, MMSI, owner, deadweight, build date | flag (ship-db flag (not live)); MMSI (ship-db MMSI (not live)); owner (ship-db owner); deadweight (ship-db deadweight); build date (ship-db built year) | - |
+| 9039028 | Q117080063 | Tropic Tide | name, operator, owner, builder, build date | - | name, operator, owner, builder, build date |
+| 9625906 | Q117027920 | Tzini | name, operator, owner, builder, build date | - | name, operator, owner, builder, build date |
+| 9710220 | Q84264112 | UASC Al Khor | name, operator, owner, build date | name (register name); operator (ship-db operator (not live)); owner (ship-db owner); build date (PSIX build year, ship-db built year) | - |
+| 9629407 | Q84253835 | Vega Sky | name, MMSI, operator, owner, builder, build date | - | name, MMSI, operator, owner, builder, build date |
+| 9406180 | Q84262091 | Vela | owner, builder | owner (DNV owner); builder (DNV yard) | - |
+| 9297606 | Q84260697 | Visitor | name, MMSI, owner, build date | - | name, MMSI, owner, build date |
+| 9430789 | Q83641665 | Vulpecula | owner, builder | owner (DNV owner); builder (DNV yard) | - |
+| 9629419 | Q84253837 | X-Press Moy | name, MMSI, operator, owner, build date | - | name, MMSI, operator, owner, build date |
+| 9305582 | Q52375137 | Yantian I | owner, build date | owner (ship-db owner); build date (ship-db built year) | - |
+| 9322346 | Q105764479 | Yokohama Star | owner, build date | owner (ship-db owner); build date (PSIX build year, ship-db built year) | - |
+| 9677026 | Q83631850 | ZIM Alabama | flag, operator, owner, build date | flag (PSIX flag, ITU flag, ship-db flag (not live)); operator (ship-db operator (not live)); owner (ship-db owner); build date (PSIX build year, ship-db built year) | - |
+| 9464716 | Q84257824 | ZIM Asia | owner | owner (ship-db owner) | - |
+| 9440801 | Q52379110 | ZIM Atlantic | owner | owner (DNV owner, ship-db owner) | - |
+| 9366445 | Q83637752 | ZIM Australia | owner, builder | owner (ship-db owner); builder (ship-db shipyard) | - |
+| 9395953 | Q84264551 | ZIM Baltimore | owner | owner (DNV owner, ship-db owner) | - |
+| 9389382 | Q84258118 | ZIM China | none | - | - |
+| 9431719 | Q84261751 | ZIM Iberia | owner | owner (DNV owner, ship-db owner) | - |
+| 9403229 | Q85981943 | ZIM Luanda | operator, owner, build date | operator (ship-db operator (not live)); owner (DNV owner, ship-db owner); build date (PSIX build year, DNV build date, ship-db built year) | - |
+| 9366471 | Q105766101 | ZIM New Zealand | owner, builder | owner (ship-db owner); builder (ship-db shipyard) | - |
+| 9440837 | Q84262001 | ZIM Pacific | owner | owner (DNV owner, ship-db owner) | - |
+| 9244922 | Q83488333 | ZIM Vietnam | owner | owner (DNV owner, ship-db owner) | - |
+| 9231808 | Q52350963 | ZIM Virginia | owner | owner (ship-db owner) | - |
+| 9318163 | Q105764351 | Zim Qingdao | name, operator, owner, build date | operator (ship-db operator (not live)); owner (ship-db owner); build date (ship-db built year) | name |
+| 9398450 | Q83592471 | Zim Rotterdam | MMSI, owner, deadweight, build date | MMSI (ship-db MMSI (not live)); owner (ship-db owner); deadweight (ship-db deadweight); build date (ship-db built year) | - |
+
+### 9c. Ships with no Wikidata item
+
+| IMO | Ship | Owner or source | Next step |
+|---|---|---|---|
+| 1020629 | - | - | Create item, then add fields |
+| 1056020 | - | - | Create item, then add fields |
+| 1100637 | - | - | Create item, then add fields |
+| 1100649 | - | - | Create item, then add fields |
+| 1132290 | - | - | Create item, then add fields |
+| 7801855 | - | - | Create item, then add fields |
+| 9122332 | - | - | Create item, then add fields |
+| 9164603 | - | - | Create item, then add fields |
+| 9322334 | ZIM Vancouver | - | Create item, then add fields |
+| 9329590 | - | - | Create item, then add fields |
+| 9389708 | ZIM MONACO | - | Create item, then add fields |
+| 9699115 | ZIM Wilmington | - | Create item, then add fields |
+| 9730866 | - | - | Create item, then add fields |
+| 9827334 | - | - | Create item, then add fields |
+| 9923968 | - | - | Create item, then add fields |
+| 9932933 | - | - | Create item, then add fields |
+| 9936525 | ZIM Bangkok | - | Create item, then add fields |
+| 9938949 | - | - | Create item, then add fields |
+| 9938951 | - | - | Create item, then add fields |
+| 9941104 | - | - | Create item, then add fields |
+| 9954187 | Mississippi | - | Create item, then add fields |
+| 9960497 | ZIM Sparrow | - | Create item, then add fields |
+| 9963217 | ZIM Aries | - | Create item, then add fields |
+| 9963229 | ZIM Gemini | - | Create item, then add fields |
+| 9963231 | ZIM Scorpio | - | Create item, then add fields |
+| 9967043 | - | - | Create item, then add fields |
+| 9968114 | - | - | Create item, then add fields |
+| 9968918 | - | - | Create item, then add fields |
+| 9973688 | ZIM MACKENZIE | - | Create item, then add fields |
+| 9973690 | ZIM COLORADO | - | Create item, then add fields |
+| 9974230 | - | - | Create item, then add fields |
+| 9980708 | - | - | Create item, then add fields |
