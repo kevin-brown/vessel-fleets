@@ -109,7 +109,7 @@ ZIM Australia, New Zealand and Asia had ZIM operator lines written from the owne
 |---|---|---|---|
 | STAR VOYAGER | SV1 | 9754795 (KR) and 9968334 (NKK) | Confirmed as 9754795 (stated by the user). KR record shows a container ship, Korea flag, built 2016. VesselFinder also matches 9754795. 9968334 is a bulk carrier (ClassNK, Panama, built 2024). |
 | VALOR | VQL | 9258179 (NV), 9628154 (NV) and 9993717 (BV) | Confirmed as 9628154 (stated by the user). DNV record shows a container ship, Malta flag, built 2013, Costamare-managed. VesselFinder also matches 9628154. 9258179 is a tanker (DNV, Liberia, 2004) and 9993717 a charter yacht (BV, Cayman Islands, 2025). |
-| MACKENZIE | ZB7 | 9703588 (BV) and 9973688 (NV) | Stated by the user as 9703588, which is not yet confirmed. The records point to 9973688: DNV shows a container ship, Madeira flag, built 2024, 65,922 dwt, and ship-db lists it as ZIM Mackenzie. 9703588 is a bulk carrier (BV, Liberia, 2016, Jasmine Shipping). IMO 9973688 has an item, Q143390157 (ZIM Mackenzie). Please confirm which IMO is the ZB7 ship. |
+| MACKENZIE | ZB7 | 9973688 (NV) and 9703588 (BV) | Confirmed as 9973688 (stated by the user). DNV shows a container ship, Madeira flag, built 2024, 65,922 dwt, and ship-db lists it as ZIM Mackenzie. 9703588 is a different ship: a bulk carrier (BV, Liberia, 2016, Jasmine Shipping). IMO 9973688 has an item, Q143390157 (ZIM Mackenzie). |
 | GREEN VIEW | BWX | none | Try AIS, former names or the operator's list. |
 | HONOR GLORY | VSA | none | Try AIS, former names or the operator's list. |
 | JIA DE | ZFY | none | Try AIS, former names or the operator's list. |
