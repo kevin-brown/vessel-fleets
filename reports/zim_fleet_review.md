@@ -982,7 +982,7 @@ Not covered: about 60 items still have no current official name. Their only sour
 
 ## 13. GISIS records supplied 30 December (second set)
 
-Five more GISIS ship particulars pages, all for ships on the fleet list. The GISIS source is Q127514601, retrieved 30 December 2026. These records are not yet in the batch.
+Five more GISIS ship particulars pages, all for ships on the fleet list. The GISIS source is Q127514601, retrieved 30 December 2026. The lines for these records are now in the batch: 258 commands on 57 items, preview clean.
 
 | IMO | Ship (GISIS) | Names (effective) | Flags (effective) | MMSI | Built | GT | Registered owner (effective) |
 |---|---|---|---|---|---|---|---|
@@ -994,9 +994,9 @@ Five more GISIS ship particulars pages, all for ships on the fleet list. The GIS
 
 Notes:
 
-- **1020629 (ECO BORA):** no Wikidata item by IMO or name. This settles the name, flag and build date that section 5a was waiting on.
-- **1056020 (HANSUNG WEIHAI):** has a Wikidata item (Q143390230). Its values have not been compared with the item yet.
-- **1132290 (XIAN FENG JU HE):** no item. GISIS gives three flags; the latest is Jamaica from 2026-08. This is a flag history to settle before any line is written.
-- **7801855 (MADELEINE I):** no item. The GISIS flag list runs from 1980 to 2011, with no current date shown.
-- **9322334 (VANCOUVER STAR, ex Zim Vancouver):** no item. The Zim Vancouver names (2007–2012) support the ZIM name history, but ZIM as operator is still open (section 8b).
+- **1020629 (ECO BORA):** no Wikidata item by IMO or name, so the batch creates one (container ship, IMO, name, Malta flag, MMSI, build date, gross tonnage). This settles the name, flag and build date that section 5a was waiting on.
+- **1056020 (HANSUNG WEIHAI):** has a Wikidata item (Q143390230). The item already has the name, Panama flag and MMSI, each with a reference. The batch adds the build date (2025-07) and gross tonnage (4,867).
+- **1132290 (XIAN FENG JU HE):** no item, so the batch creates one with the current Jamaica flag from 2026-08. GISIS also lists Panama and China from 2025-12, with the same start date, so their order and dates need a decision. Those two flags are not in the batch.
+- **7801855 (MADELEINE I):** no item, so the batch creates one with the Paraguay flag from 2011-09 and the two names (Sibirskiy-2103 to 2013-07, then MADELEINE I). The earlier flag history has entries with the same start dates (Belize and Russian Federation in 2010-03), so those are not in the batch.
+- **9322334 (VANCOUVER STAR, ex Zim Vancouver):** no item, so the batch creates one with the four names, the three flags (Liberia, Israel, Marshall Islands), MMSI, build date and gross tonnage. ZIM as operator is still open (section 8b) and is not in the batch.
 
