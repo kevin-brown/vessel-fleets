@@ -14,22 +14,6 @@ Sources used: IACS vessels in class, DNV, US Coast Guard PSIX, ITU MARS, Bureau 
 
 Open point: PSIX gives the name ZIM BARCELONA for IMO 9280835, which is Four Star. GISIS gives FOUR STAR for the same IMO. No name was added from PSIX. Please confirm which name to use.
 
-### 1b. Hong Kong flags and MMSIs in ship-db for 2023–24 ships
-
-21 ships are listed in ship-db as Hong Kong, with MMSIs starting 477, but PSIX lists Singapore. They are ZIM Sammy Ofer, Mount Everest, Mount Blanc, Mount Rainier, Mount Kilimanjaro, Mount Olympus, Mount Fuji, Mount Elbrus, Mount Vinson, Amber, Coral, Emerald, Opal, Pearl, Sapphire, Topaz, Diamond, Jade, Jasper, Moonstone and Alexandrite.
-
-ship-db is a curated source. Its entries with end dates are reliable, but its current flag and MMSI are not dated and are not live data. So they cannot overrule PSIX or ITU, and they are not used as sources for flags or MMSIs. PSIX and GISIS decide these, and Equasis or MRV would settle the current flag if the GISIS pattern (Hong Kong until 2025, then Singapore) is confirmed.
-
-### 1c. Other flag conflicts in ship-db
-
-Where GISIS has a dated flag history for a ship, GISIS decides the flag, over ship-db and PSIX. Where two GISIS periods share a start date, the order is unknown, so those periods are left for you to decide (the rule in section 1a). The GISIS screenshots are checked by IMO.
-
-| IMO | Ship | ship-db | PSIX | Decision and status |
-|---|---|---|---|---|
-| 9431719 | ZIM Iberia | Antigua & Barbuda | Liberia | Resolved by the same-month rule (batch 95238). Germany is a one-month period in 2009-04 and in 2018-07. Antigua and Barbuda runs 2009-04 to 2018-07, Singapore from 2018-07 to 2021-03, and Liberia from 2021-03 (current). GISIS gives no Singapore end, so 2021-03 is taken from the start of the next period. Wikidata has an unknown end for Singapore; batch 95258 replaced it with 2018-07 to 2021-03 (verified) |
-| 9699115 | ZIM Wilmington | Marshall Island | Singapore | Resolved by the same-month rule (batch 95238): Singapore is current from 2025-02, and Marshall Islands is a one-month period in 2025-02. Every period already matches GISIS on Wikidata, so no date change is needed. Still open: the MMSI and call sign. GISIS and ABS say Singapore, while ITU and ship-db say Marshall Islands |
-| 9954175 | ZIM Yangtze (Nestos) | Portugal (MAR) | Marshall Islands | GISIS (IMO 9954175): Portugal (MAR) 2024-02 to 2025-06, Marshall Islands 2025-06 to 2026-10, Malta from 2026-10 (current). Germany is a one-month period in 2024-02 and in 2025-06. Wikidata already has these periods (batch 95238). batch 95258 removed the Liberia statement on Wikidata (end 2026-10, no start), which GISIS does not show (verified). That statement cited a GISIS page retrieved 2026-12-30, which still needs re-checking |
-
 ### 1d. Other conflicts in ship-db
 
 - **Gross tonnage:** PSIX is the value we use for ZIM Australia and ZIM America. ZIM Australia is 9,978 in ship-db and 10,308 in PSIX; Wikidata already has 10,308, sourced to PSIX. ZIM America is 74,661 in ship-db and 74,656 in PSIX, EconDB and DNV; Wikidata already has 74,656, sourced to GISIS and DNV, and the batch adds PSIX as a second source.
@@ -39,7 +23,7 @@ Where GISIS has a dated flag history for a ship, GISIS decides the flag, over sh
 
 ### 1f. Next steps
 
-1. Confirm the current flag and MMSI for the 21 ships in 1b from Equasis or MRV. Equasis is blocked, so the user's screenshots or MRV are the options.
+1. Confirm the current flag and MMSI for the 21 ships formerly in section 1b (ship-db gives them Hong Kong flags and 477 MMSIs, but PSIX gives Singapore). 17 are in the section 6 GISIS list, which decides their flag. Sapphire, Jade, Jasper and Moonstone are not in that list, so check them another way. Equasis is blocked, and ship-db cannot settle flags or MMSIs.
 2. Settle the charter facts for the 11 operator conflicts from public sources, and check the owner-based ZIM operator lines against them.
 3. Write second-source batch lines only for values that agree with an existing sourced statement, and new lines only for the gaps in item 7.
 4. Clean up Wikidata after the merge from main. The nine value changes brought in by the merge were sourced and are accepted. Still open: ZIM Vietnam, Albatross, Coral and Diamond keep the old DNV values as second statements beside the PSIX values. The Mount Denali and Mount Vinson length of 360.0 m is PSIX's convention length (1181.10 ft), not overall length (1200.80 ft and 1201.00 ft); the old DNV 366.08 m is still there. Deadweight also differs from PSIX: Denali 160978 against 160900, Vinson 161070 against 161002, and Diamond 81593 against 81583.
@@ -49,11 +33,13 @@ Where GISIS has a dated flag history for a ship, GISIS decides the flag, over sh
 
 ### 1g. Name decisions for your call
 
-Open, for your decision (the other ship-db name dates were added in batch 95258):
+Open, for your decision (the other ship-db name dates were added in batch 95258). Section 1c was removed; its two open points are below:
 
 | IMO | Item | Wikidata now | Ship-db | Why |
 |---|---|---|---|---|
 | 9196840 | ZIM Tampa (Q83488297) | TAMPA I from 2024-07 (GISIS), and the undated duplicate is removed in batch 95258 | TAMPA I from 2025 | Start date: GISIS gives 2024-07 and ship-db 2025 (year only). Kept at 2024-07; confirm which to use |
+| 9699115 | ZIM Wilmington (Q143390186) | No MMSI or call sign on Wikidata | MARSHALL ISLANDS / Singapore (ITU and ship-db say Marshall Islands, GISIS and ABS say Singapore) | The flag periods match GISIS. Decide which MMSI and call sign to add, and their source (section 1c, formerly) |
+| 9954175 | ZIM Yangtze (Nestos) (Q138034855) | Liberia statement removed in batch 95258 | Not applicable | Re-check the GISIS page that the removed Liberia statement cited (retrieved 2026-12-30); it does not show Liberia (section 1c, formerly) |
 
 Not covered: about 60 items still have no current official name. Their only source is a current name from ship-db (now usable) or a register, and for most of them neither is on hand.
 
