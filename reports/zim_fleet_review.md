@@ -197,7 +197,7 @@ EconDB lists 140 ships as operated by ZIM. 64 of them have IMOs and were checked
 
 ### 4a. Current status of every ship with an IMO
 
-196 ships have a confirmed IMO: the 195 on the fleet list and GSL Valerie (9315874). Live check after batch 95238: 194 of the 196 have a Wikidata item and 2 do not (9122332 and 9730866, see section 4c). Batch 95238 created nine of the items, listed in section 4a with the batch as their source.
+196 ships have a confirmed IMO: the 195 on the fleet list and GSL Valerie (9315874). Checked live on 31 December, after batches 95238 and 95246: 194 of the 196 have a Wikidata item, and each has one item. Two still need creating (section 4c): **9122332 Phuc Hung**, which needs a new item because the item named Phuc Hung is IMO 9385568, a different ship; and **9730866 Santa Marina**, held until the name (INFINITY or Santa Marina) is decided. Batch 95238 created nine of the items, listed in section 4a with the batch as their source.
 
 Columns: **Registers with a record** are the sources that returned a record for the ship. **Searched, no record** are sources that were searched and returned nothing, so they need no repeat. **Missing, not in batch** are Wikidata fields with no statement and no line in the batch. **In batch** are the fields the batch fills. **Unreferenced** are statements with no source. **IACS** is the class and status from the IACS list (section 4d). Sorted by name.
 
