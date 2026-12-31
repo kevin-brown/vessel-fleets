@@ -4,7 +4,7 @@ Updated 30 December 2026. This report lists only the ships that still have missi
 
 Sources used: IACS vessels in class, DNV, US Coast Guard PSIX, ITU MARS, Bureau Veritas, Lloyd's Register, ABS, Korean Register, ClassNK, RINA, IMO GISIS (user upload), VesselFinder, EU MRV, Wikidata, and EconDB (user upload, used only to fill gaps and marked as a secondary source). Equasis is blocked this week.
 
-> **Status note (31 December):** Batch 95020 (269 commands) has run, and verify finds all 269 on Wikidata. Where the text below says a line is "in the batch", "will follow" or "not yet", that was true before 95020 and the line has since run, unless stated otherwise. Sections 11 to 14 are the current review. They are built from the per-ship data and replace the old per-ship gap lists, the old pull lists and the old section 3 list of EconDB ships. The other sections hold the evidence and decisions behind them, and some of their figures predate later batches. Where they disagree, use sections 11 to 14.
+> **Status note (31 December):** Batch 95020 (269 commands) has run, and verify finds all 269 on Wikidata. Sections that only recorded data now on Wikidata have been removed. Their open items moved to section 1c, section 5d, the end of section 6 and the end of section 7. Where the text says a line is "in the batch", "will follow" or "not yet", that was true before 95020. Sections 6 to 9 are the current review.
 
 ## 1. Conflicting figures
 
@@ -51,9 +51,15 @@ These conflicts were in the table above. The GISIS ship particulars now settle t
 | ZIM Vancouver | 9322334 | name | ZIM Vancouver vs VANCOUVER STAR (Lloyd's) | VANCOUVER STAR from 2023-09; Zim Vancouver earlier | GISIS |
 | ZIM Yokohama | 9322346 | name | ZIM Yokohama vs YOKOHAMA STAR (Lloyd's) | YOKOHAMA STAR from 2023-09; Zim Yokohama earlier | GISIS |
 
+### 1c. Flags and names left for your decision
+
+- **Flags left alone.** GISIS lists two flags with the same start date for DP World Rotterdam, Eco Ponente, Eco Zephyr, Carmel I, Rotterdam Trader and Star Comet. These look like a second register or a dual entry, and I could not tell which is the flag state, so the batch makes no flag change for them. Please say which flag to use for each.
+
+Open point: PSIX gives the name ZIM BARCELONA for IMO 9280835, which is Four Star. GISIS gives FOUR STAR for the same IMO. No name was added from PSIX. Please confirm which name to use.
+
 ## 2. Nine tracker ships still open
 
-These came from a MarineVesselTraffic list of 44 ZIM ships, checked against PSIX, VesselFinder, EU MRV, DNV, Lloyd's Register and Wikidata. Four of the twelve are now resolved and are no longer listed here: ZIM Rotterdam and ZIM Haifa have ZIM as operator on Wikidata, ZIM Qingdao has ZIM as an ended operator (2006 to 2023), and GSL Valerie is in section 11. The nine below still have no ZIM operator on Wikidata. VesselFinder deadweight values are leads only, since trackers are not references. Full check results are in the register section below.
+These came from a MarineVesselTraffic list of 44 ZIM ships, checked against PSIX, VesselFinder, EU MRV, DNV, Lloyd's Register and Wikidata. Four of the twelve are now resolved and are no longer listed here: ZIM Rotterdam and ZIM Haifa have ZIM as operator on Wikidata, ZIM Qingdao has ZIM as an ended operator (2006 to 2023), and GSL Valerie is in section 6. The nine below still have no ZIM operator on Wikidata. VesselFinder deadweight values are leads only, since trackers are not references. Full check results are in the register section below.
 
 | Ship | IMO | Finding | Missing fields |
 |---|---|---|---|
@@ -73,9 +79,9 @@ The DNV vessel records for 9305570 and 9305582 name them SHANGHAI and YANTIAN I,
 
 The 66 ships on the schedule lookup queue have no IMO in any schedule dump. Each was matched by name against the IACS list (87,911 rows). Names were compared exactly, after removing punctuation and IACS date tags such as "(14/12/26)". IACS keeps several rows for one ship, so matches are counted by IMO.
 
-Under the rule for this review, a name that matches exactly one IMO takes that IMO, and the usual register lookups run on it. Ships with several IMOs, or none, are in 4b.
+Under the rule for this review, a name that matches exactly one IMO takes that IMO, and the usual register lookups run on it. Ships with several IMOs, or none, are in 3b.
 
-Result: 50 ships match one IMO. Five of those IMOs are already in our ship lists (JONA SOPHIE, MEDKON PERLA, CONTSHIP ART, CONTSHIP ERA, MARTI CARIBS) and were not looked up again. The other 45 are new and are in 4a. Three ships match several IMOs and 13 match none (4b). The seven EconDB ships also match none (section 3).
+Result: 50 ships match one IMO. Five of those IMOs are already in our ship lists (JONA SOPHIE, MEDKON PERLA, CONTSHIP ART, CONTSHIP ERA, MARTI CARIBS) and were not looked up again. The other 45 are new and are in 3a. Three ships match several IMOs and 13 match none (3b). The seven EconDB ships also match none (section 3).
 
 ### 3a. One IACS match: 45 new ships
 
@@ -184,7 +190,7 @@ Lookups run: VesselFinder (lead only), DNV, Lloyd's Register, US Coast Guard PSI
 | SHUN TAI 18 | UT6 | none | Try AIS, former names or the operator's list. |
 | TAVRIYA 5 | TYI | none | Try AIS, former names or the operator's list. |
 
-The 13 unmatched queue ships include five barges (names ending in BARGE), which may not be class-listed. The seven EconDB ships with no IMO and no IACS match are in section 14c.
+The 13 unmatched queue ships include five barges (names ending in BARGE), which may not be class-listed. The seven EconDB ships with no IMO and no IACS match are in section 9c.
 
 ### 3c. Register records supplied for the GISIS ships
 
@@ -256,52 +262,7 @@ Points for the batch:
 - ZIM Asia's Marshall Islands MMSI (538090522) needs an end date of 2022-03 and an ITU reference. ITU has no page URL on our list, so that line is blocked until a reference is found.
 - The new flag and name periods need the Wikidata items for Panama and for GISIS. The Wikidata API was rate-limited when this was written, so those lines were left out of the batch at the time.
 
-## 4. Register lookups
-
-Each register below has been run for the ships it covers. Bureau Veritas has been run for seven ships and not yet for two. Results that filled a missing field are in the tables in sections 2 to 3. The fields each register filled, and its limits, are summarised here.
-
-| Register | Ships looked up | Missing fields filled | What it returns, and limits |
-|---|---|---|---|
-| DNV vessel register | 88 | 89 fields on 24 ships | Search by IMO gives a DNV id; the vessel record gives class status, owner, manager, builder, deadweight and type. The search alone gives only the name and class relation. 63 ships have no DNV record. |
-| Lloyd's Register public search | 73 | 6 fields on 2 ships | Returns owner, class status and vessel type for the ships it holds. 71 ships had no record; that does not prove a ship is unclassed by Lloyd's. |
-| ClassNK register | 5 | 20 fields on 5 ships | Owner, manager, builder and deadweight from the register page. |
-| ABS Record | 9 | 20 fields on 8 ships | Owner, builder and design deadweight. TVL Keelung (9698381) has no record. EA Breeze deadweight is in conflict and not counted. |
-| Korean Register | 1 | 4 fields on 1 ship | Owner, manager, builder and deadweight. No page URL in the screenshot. |
-| RINA | 2 | 4 fields on 2 ships | Owner, builder and deadweight. No page URL in the screenshot. |
-| VesselFinder | 78 | 0 | Ship tracker. Its deadweight and type values are leads only, not references, so none is counted. Leads are shown in the tables. |
-| US Coast Guard PSIX | ships in sections 2 to 3 | 0 | Returns flag, status and newest certificate date only. None of these fills a missing field. An earlier version of this report said PSIX gives deadweight; that was wrong. |
-| IACS and EU MRV | all | 0 | Already run for every ship. They fill nothing new. |
-
-Counts are for fields that were missing before the lookup. A register's owner is counted unless the owner name is a single-ship company, a ship-lease company or a KG named after one ship; those are not added. The single-ship status of other owners has not been checked.
-
-Section 3a found 14 DNV records, one Lloyd's record, 20 PSIX records and 15 EU MRV records for ships that were not in our fleet lists. They fill no missing field there, so the counts above are unchanged. VesselFinder ran on all 45 as leads only.
-
-Bureau Veritas ship pages were checked for seven ships; their values are in the table at the end of this section. The BV fleet search gives only a BV code, status and type. The two BV-classed ships below still need BV ship pages for builder and deadweight.
-
-### Bureau Veritas (BV-classed ships)
-
-2 ships, 4 fields. Fields: builder / yard, deadweight. The seven ships checked on BV pages are in the table at the end of this section.
-
-| Ship | IMO | Group | Fields it could fill | Count |
-|---|---|---|---|---|
-| Contship Era | 9507702 | EconDB | builder / yard, deadweight | 2 |
-| MTT Bangkok | 9974230 | EconDB | builder / yard, deadweight | 2 |
-
-Seven ships were checked on BV ship pages. The values are below. Each BV owner is a single-ship company, so none is added until a single-ship check is done.
-
-| Ship | IMO | Still missing | BV page values |
-|---|---|---|---|
-| Seamaster | 9625920 | builder, owner | deadweight 24129, yard 4078 from BV page (builder not shown); BV owner PANSY SHIPPING LTD (single-ship check needed) |
-| Tzini | 9625906 | builder, owner | deadweight 24157, yard H4076 from BV page (builder not shown); BV owner SEASHELL SHIPPING LTD. (single-ship check needed) |
-| ST. John | 9634646 | owner | deadweight 21508, builder GUANGZHOU WENCHONG SHIPYARD CO., LTD., yard GWS-418 from BV page; BV owner MARINE VENTURES SHIPPING LTD (single-ship check needed) |
-| Medkon Perla | 9366457 | owner | deadweight 12560, builder Sedef Shipyard, yard 142 from BV page; BV owner WAVE SHIPPING AND TRADE LTD. (single-ship check needed) |
-| Admiral Mars | 9360984 | owner | deadweight 8820, builder PETERS SCHIFFBAU GmbH, yard 684 from BV page; BV owner ADMIRAL MARS (LIBERIA) SHIPPING COMPANY LIMITED (single-ship check needed) |
-| OCEANA | 9667095 | manager (register), owner | deadweight 81594, builder Shanghai Jiangnan Changxing, yard H1294 from BV page; BV owner HELMSMAN NAVIGATION CO.LTD. (single-ship check needed) |
-| PACIFIC TRADER | 9403839 | manager (register), owner | deadweight 16934, builder TUZLA GEMI ENDUSTRISI A.S., yard 38 from BV page; BV owner SOPRAVVENTO SHIPPING S.A. (single-ship check needed) |
-
-Batch 95020 did the following with these values, and verify finds each on Wikidata. OCEANA's deadweight changes from 81,600 t to the BV value of 81,594 t: the old statement is removed and the new one is sourced to BV. The BV fleet page is added as a reference to the existing deadweight for SEAMASTER, TZINI, ST. JOHN, MEDKON PERLA and ADMIRAL MARS (values already matched BV). PACIFIC TRADER gets its deadweight of 16,934 t from BV. No builder or owner line is added in this batch. The BV references point to the BV fleet page, since per-ship page URLs were not recorded.
-
-## 5. Reconciliation with ship-db
+## 4. Reconciliation with ship-db
 
 Source: ship-db detail pages for the 85 ZIM-named IMOs on our list (`reports/shipdb_zim_detail.csv`). Each page has a link we can cite. The full comparison is in `reports/shipdb_reconciliation.csv`: one row per ship and field, showing the ship-db value, the other source and value, and whether they agree.
 
@@ -323,13 +284,13 @@ Source: ship-db detail pages for the 85 ZIM-named IMOs on our list (`reports/shi
 
 Nothing has been changed on Wikidata. The second-source lines in the batch use only ship-db's IMO, deadweight and dated former names, which ship-db is reliable for. Flags and MMSIs are not used.
 
-### 5a. Hong Kong flags and MMSIs in ship-db for 2023–24 ships
+### 4a. Hong Kong flags and MMSIs in ship-db for 2023–24 ships
 
 21 ships are listed in ship-db as Hong Kong, with MMSIs starting 477, but PSIX lists Singapore. They are ZIM Sammy Ofer, Mount Everest, Mount Blanc, Mount Rainier, Mount Kilimanjaro, Mount Olympus, Mount Fuji, Mount Elbrus, Mount Vinson, Amber, Coral, Emerald, Opal, Pearl, Sapphire, Topaz, Diamond, Jade, Jasper, Moonstone and Alexandrite.
 
 ship-db is a curated source. Its entries with end dates are reliable, but its current flag and MMSI are not dated and are not live data. So they cannot overrule PSIX or ITU, and they are not used as sources for flags or MMSIs. PSIX and GISIS decide these, and Equasis or MRV would settle the current flag if the GISIS pattern (Hong Kong until 2025, then Singapore) is confirmed.
 
-### 5b. Other flag conflicts
+### 4b. Other flag conflicts
 
 | IMO | Ship | ship-db | PSIX | Note |
 |---|---|---|---|---|
@@ -345,7 +306,7 @@ ship-db is a curated source. Its entries with end dates are reliable, but its cu
 | 9954175 | ZIM Yangtze | Portugal (MAR) | Marshall Islands | Check |
 | 9945485 | ZIM Canada | Hong Kong | Marshall Islands | Check |
 
-### 5c. Operator conflicts
+### 4c. Operator conflicts
 
 ship-db names a non-ZIM operator for 11 ships, all of which are on our ZIM list. Under the list rule, a charter-in ship joins its operator's list, so these need the charter facts from public sources before any change:
 
@@ -356,14 +317,14 @@ ship-db names a non-ZIM operator for 11 ships, all of which are on our ZIM list.
 
 ZIM Australia, New Zealand and Asia had ZIM operator lines written from the owner rule. Those lines conflict with the ship-db operator above, so the owner-based rule needs a second look for these three.
 
-### 5d. Other conflicts
+### 4d. Other conflicts
 
 - **Gross tonnage:** PSIX is the value we use for ZIM Australia and ZIM America. ZIM Australia is 9,978 in ship-db and 10,308 in PSIX; Wikidata already has 10,308, sourced to PSIX. ZIM America is 74,661 in ship-db and 74,656 in PSIX, EconDB and DNV; Wikidata already has 74,656, sourced to GISIS and DNV, and the batch adds PSIX as a second source.
 - **Build year:** PSIX gives 1 year earlier for several ships, for example ZIM Savannah (2002 vs 2001) and ZIM Charleston (2011 vs 2010). ZIM Iberia has 0 in PSIX.
 - **Owner:** 13 differ, mostly ship-db giving the charter or operating company, for example ZIM Baltimore (ship-db MS "Bonaire" vs DNV Peran Maritime) and ZIM San Diego (Flamingo Navigation vs Korean Register ZIM San Diego LP).
-- **MMSI:** 33 differ. Most are the Hong Kong 477 MMSIs from 7a. The others are one-off spelling or history issues to check one by one.
+- **MMSI:** 33 differ. Most are the Hong Kong 477 MMSIs from 4a. The others are one-off spelling or history issues to check one by one.
 
-### 5e. Gaps ship-db can fill
+### 4e. Gaps ship-db can fill
 
 Where none of the register sources has the field, ship-db is the only source we have. Each value needs its ship-db page as its reference (a second source only where an existing value agrees).
 
@@ -377,13 +338,13 @@ Where none of the register sources has the field, ship-db is the only source we 
 
 The full list is in the reconciliation CSV and the ship-db detail CSV. Deadweight and build year need checking against PSIX before they are used, because PSIX and ship-db differ on several ships.
 
-### 5f. Next steps
+### 4f. Next steps
 
-1. Confirm the current flag and MMSI for the 21 ships in 7a from Equasis or MRV. Equasis is blocked, so the user's screenshots or MRV are the options.
+1. Confirm the current flag and MMSI for the 21 ships in 4a from Equasis or MRV. Equasis is blocked, so the user's screenshots or MRV are the options.
 2. Settle the charter facts for the 11 operator conflicts from public sources, and check the owner-based ZIM operator lines against them.
-3. Write second-source batch lines only for values that agree with an existing sourced statement, and new lines only for the gaps in 7e.
+3. Write second-source batch lines only for values that agree with an existing sourced statement, and new lines only for the gaps in 4e.
 
-### 5g. Flag conflicts: GISIS decides
+### 4g. Flag conflicts: GISIS decides
 
 Where GISIS has a flag history for a ship, GISIS decides the flag, and ship-db and PSIX do not override it. The GISIS-sourced lines for these ships were written into the batches and have since run:
 
@@ -402,11 +363,11 @@ ZIM Spinel has no such statement. Its Hong Kong period is dated, so no removal i
 Not settled by GISIS, so no lines yet:
 
 - **ZIM Qingdao Star (Q105764351):** the item is still to be confirmed, so no lines.
-- **ZIM Torrance / Haifa:** covered in 7h.
+- **ZIM Torrance / Haifa:** covered in 4h.
 - **ZIM Monaco, ZIM Vancouver:** no Wikidata item, so no lines.
-- **The 21 Hong Kong ships in 7a:** no GISIS record, so PSIX stands until GISIS records or Equasis or MRV settle them.
+- **The 21 Hong Kong ships in 4a:** no GISIS record, so PSIX stands until GISIS records or Equasis or MRV settle them.
 
-### 5h. Operator calls, made 30 December
+### 4h. Operator calls, made 30 December
 
 - **ZF counts as ZIM.** ZF Rotterdam LP (ZIM Rotterdam) and ZF Shenzhen LP (ZIM Shenzhen) are treated as ZIM-named owners, so ZIM is the operator.
 - **ZIM Rotterdam (Q83592471):** the Wikidata item has IMO 9398450, so the item is confirmed. The batch adds ZIM as operator from 2024. That start is the earliest MRV year that names ZF Rotterdam LP (the 2024 MRV report). The MRV reports don't give a start date, so 2024 is inferred and the line uses year precision. The 2025 MRV report also names ZF Rotterdam LP.
@@ -418,11 +379,11 @@ Not settled by GISIS, so no lines yet:
 - **Yokohama Star (Q105764479, IMO 9322346):** the batch adds ZIM as operator from 2007, with no end, sourced to the ship-db page you linked (wbn_nr=DNSDC42516330). That page lists ZIM names for 2007–2009 and 2012–2023 and ZIM Integrated as operator with no dates. The owner is Wellington Marine Investments, so the operator rests on your ruling, not the owner rule.
 - **Nestos, ex ZIM Yangtze (Q138034855, IMO 9954175):** the batch adds ZIM as operator from 2024 to 2025, sourced to the ship-db page you linked (wbn_nr=HS%26BSN276010E). That page lists the ZIM Yangtze name for 2024–2025 and Nestos from 2025, with ZIM Integrated as operator and no dates.
 
-## 6. ZIM-named ships without a ZIM operator
+## 5. ZIM-named ships without a ZIM operator
 
 Ships on our list with ZIM in their name, where Wikidata has no current ZIM operator (ZIM Integrated, Q203386). "Open" means no operator line is written yet. The Four Star entry (9280835) is not listed: its ZIM operator line ends in 2019-04, as on Wikidata now.
 
-### 6a. Item exists
+### 5a. Item exists
 
 | IMO | Ship | Wikidata item | Wikidata operator | Owner (ship-db) | Status |
 |---|---|---|---|---|---|
@@ -456,82 +417,20 @@ Ships on our list with ZIM in their name, where Wikidata has no current ZIM oper
 | 9963231 | ZIM Scorpio | Q143390175 | not checked | Solt Holding Liberia 30 S.A. | Open. Item found by IMO search after the earlier check; operator not yet checked |
 | 9699115 | ZIM Wilmington | Q143390186 | not checked | Mainstay LLC | Open. Item found by IMO search after the earlier check; operator not yet checked |
 
-### 6b. No Wikidata item yet
+### 5b. No Wikidata item yet
 
 | IMO | Ship | Owner (ship-db) | Status |
 |---|---|---|---|
 | 9322334 | ZIM Vancouver | ZIM Integrated Shpg. Services Ltd. | Open. Item needed |
 | 9960497 | ZIM Sparrow | Melpomene Shipping Corp. | Open. Item needed |
 
-### 6c. Notes on batch changes
+### 5c. Notes on batch changes
 
 - **ZIM Qingdao / Qingdao Star (Q105764351, IMO 9318163):** the item carries IMO 9318163, so it is confirmed. The batch adds ZIM as operator from 2006 to 2023, sourced to the ship-db page (wbn_nr=DNSDC42509010E). That page lists the ZIM Qingdao name for 2006–2023 and Qingdao Star from 2023.
 - **Unknown end dates (preview check, 30 December):** four flag statements already have an end qualifier marked unknown (somevalue): MSC Matera VI UK, Yantian I Greece, Shenzhen Marshall Islands and Shenzhen Hong Kong. The batch removed each unknown end before adding the dated one, so the statements don't end up with two end dates.
 - **Batch 94941 (run 30 December):** all 160 commands ran, and verify finds all 160 on Wikidata. The batch file has been removed from the repository and is kept in scratch. Two warnings remain. ESL Mundra (Q52349107) has two start dates on the Hanjin Athens name, which was already on the item and isn't from this batch. EA Baru (Q83640973) has two flags with no end date, which still needs a decision.
 
-## 7. GISIS screenshots (30 December)
-
-Twelve GISIS ship particulars pages supplied by the user. All twelve ships are on the fleet list. The batch (98 commands, 12 items, preview clean) added these, each sourced to GISIS (Q127514601), retrieved 30 December 2026:
-
-| IMO | Ship | Added |
-|---|---|---|
-| 1037218 | DP World Rotterdam | Official name, label, MMSI (point in time), build date, gross tonnage |
-| 9509803 | Contship Cup | Official names (Warnow Boatswain, then Contship Cup), label, MMSI, build date, flag start (Cyprus from 2012-03) |
-| 9959541 | Eco Umande | Official name, label, MMSI, build date, flag history (Liberia 2024-03 to 2024-06, Malta from 2024-06) |
-| 9985966 | Eco Ponente | Official name, label, MMSI, build date |
-| 9985978 | Eco Zephyr | Official name, label, MMSI, gross tonnage |
-| 9395927 | Carmel I | Official names (APL Bahrain, Zim Carmel, Carmel I), label, build date |
-| 9255751 | Rotterdam Trader | Ten official names, label, MMSI, build date, gross tonnage |
-| 9528419 | Yong Shun 8 | Five official names, label, MMSI, build date, gross tonnage, flags: Belize ended 2025-05 and Panama from 2025-05, earlier Comoros, India and St Vincent periods |
-| 9177624 | Jin Xiu He | Four official names, label, MMSI, build date, flag history (Bahamas, Singapore, Liberia, Malta, then China from 2016-04) |
-| 9242596 | Star Comet | Five official names, MMSI, build date |
-| 9227027 | Sunny Phoenix | Four official names, label, MMSI, build date, flags: Hong Kong ended 2023-01 and Bahamas from 2023-01 (GISIS decides the conflict), earlier Cyprus period |
-| 9783655 | Seamaster | Official name, label, MMSI, build date, gross tonnage, flag start (Panama from 2018-09) |
-
-Judgement calls:
-
-- **Dates.** GISIS gives the start of each name, flag and period. Where a name or flag has a later entry, its end is the next start date. Report precision: month where GISIS gives a month, year where it gives only a year.
-- **MMSI.** Added as a point in time (P585) of 30 December 2026, the date of the GISIS snapshot.
-- **Owners not added.** The registered owners are single-ship companies, which the skill says not to add. The owners of Contship Cup, Eco Umande, Eco Ponente, Eco Zephyr, Rotterdam Trader, Sunny Phoenix, Yong Shun 8 and Jin Xiu He are not in this batch.
-- **Not in GISIS.** Operator, builder and deadweight are not on these pages, so they are not in this batch.
-- **Flags left alone.** GISIS lists two flags with the same start date for DP World Rotterdam, Eco Ponente, Eco Zephyr, Carmel I, Rotterdam Trader and Star Comet. These look like a second register or a dual entry, and I could not tell which is the flag state, so the batch makes no flag change for them. Please say which flag to use for each.
-- **Names not used.** The "Bermuda" entries in the Carmel I name list look like flag values in the name column, so they are not used as names. The Carmel I label was "Bermuda" and is now "Carmel I".
-- **Comoros.** Q970 is Comoros, as confirmed by the user.
-- **Existing values.** Where an item already had the same value, nothing was added.
-
-## 8. Register sources added to Wikidata statements
-
-That batch had 115 commands on 20 items (preview clean, none would fail). Section 7 covers the GISIS screenshots. This section adds the register data we hold.
-
-- **15 references on existing statements.** Each one is a Wikidata statement with no reference whose value matches a PSIX, Korean Register or DNV record exactly: 6 gross tonnage, 3 deadweight, 2 length, 4 flags. The reference is added to the existing statement; no value changes.
-- **2 new flags, dated by PSIX certificate.** ZIM Alabama (9677026) Liberia, with a point in time of 2021-10-27. ZIM Thailand (9936513) Thailand, with a point in time of 2025-07-27. The PSIX records don't give a start date, so the certificate date is used as a point in time rather than a start.
-- **Not added.** Four Star (9280835) has an Israel flag already, ended, so PSIX's Israel record adds nothing. Nestos (9954175) already has a build event with a date, so no build date is added.
-
-Still unreferenced on Wikidata, and why:
-
-| Property | Unreferenced | Matched by register data | Why not added |
-|---|---|---|---|
-| Flag (P8047) | 75 | 4 (plus 2 new flags above) | Most items have no register record; flag periods need dates the registers don't give |
-| Gross tonnage (P1093) | 55 | 6 | Most items have no PSIX, Korean Register or DNV record |
-| Builder (P176) | 67 | 0 | Shipyard names need matching to shipyard items, which aren't mapped |
-| IMO (P458) | 84 | 0 | No register record for most items; ship-db covers only the ZIM ships already done in section 5 |
-| Length (P2043) | 60 | 2 | As for gross tonnage |
-| Deadweight (P4519) | 46 | 3 | As for gross tonnage |
-| MMSI (P587) | 44 | 0 | ITU and EconDB records have no retrieval date, so a reference can't be dated |
-| Official name (P1448) | 15 | 0 | Register names don't match the official names on the items |
-| Operator (P137) | 8 | 0 | Operators are the user's call (ZIM rules) |
-| Owner (P127) | not counted | 0 | Owners are mostly single-ship companies, which the skill says not to add |
-
-Open point: PSIX gives the name ZIM BARCELONA for IMO 9280835, which is Four Star. GISIS gives FOUR STAR for the same IMO. No name was added from PSIX. Please confirm which name to use.
-
-## 9. Official names and name history from ship-db
-
-That batch had 207 commands on 52 items (preview clean, no new problems). These lines were added to it:
-
-- **75 ended name periods.** Former names and the ZIM name from the ship-db records, with start and end years, for ZIM-named ships already on Wikidata. Each one is sourced to the ship-db page for that ship. Years are used as given (year precision).
-- **2 ongoing names.** Names from ship-db with a start year and no end year, which you approved. Each is dated by its start year and has no end.
-- **15 start dates on existing names.** Where Wikidata already has the same name without a start date, the ship-db start year is added to that statement, so no duplicate is created.
-- **1 label.** ZIM Qingdao's label changed to Qingdao Star, to match its current ship-db name.
+### 5d. Name decisions for your call
 
 Not added, for your decision:
 
@@ -545,31 +444,11 @@ Not added, for your decision:
 
 Not covered: about 60 items still have no current official name. Their only source is a current name from ship-db (now usable) or a register, and for most of them neither is on hand.
 
-## 10. GISIS records supplied 30 December (second set)
-
-Five more GISIS ship particulars pages, all for ships on the fleet list. The GISIS source is Q127514601, retrieved 30 December 2026. The lines for these records were in the batch of 258 commands on 57 items, preview clean.
-
-| IMO | Ship (GISIS) | Names (effective) | Flags (effective) | MMSI | Built | GT | Registered owner (effective) |
-|---|---|---|---|---|---|---|---|
-| 1020629 | ECO BORA | ECO BORA (2025-09) | Malta (2025-09) | 249536000 | 2025-09 | 16,313 | Eco Bora H2509 SAS (2025-09-26) |
-| 1056020 | HANSUNG WEIHAI | HANSUNG WEIHAI (2025-07) | Panama (2025-07) | 352005382 | 2025-07 | 4,867 | Hansung Weihai SA (2025-07-01) |
-| 1132290 | XIAN FENG JU HE | XIAN FENG JU HE (2025-12) | Jamaica (2026-08); Panama (2025-12); China (2025-12) | 339301940 | 2025-12 | 18,637 | Yangzhou Xianfeng Shpg Affairs (2025-12-09) |
-| 7801855 | MADELEINE I | MADELEINE I (2013-07); Sibirskiy-2103 (1980) | Paraguay (2011-09); Belize (2010-06); Russian Federation (2010-03); Belize (2010-03); Russian Federation (2004-01); Russian Federation (1992-01); U.S.S.R. [historical] (1980) | 755003696 | 1980-07 | 3,366 | Martek Shipping SA (2011-06-11) |
-| 9322334 | VANCOUVER STAR | VANCOUVER STAR (2023-09); Zim Vancouver (2012-04); Pearl River I (2007-09); Zim Vancouver (2007-08) | Marshall Islands (2023-09); Israel (2019-04); Liberia (2007-08) | 538010794 | 2007-08 | 39,906 | Union Shipping & Trading Corp (2018-12-17) |
-
-Notes:
-
-- **1020629 (ECO BORA):** no Wikidata item by IMO or name, so batch 95020 created one (container ship, IMO, name, Malta flag, MMSI, build date, gross tonnage).
-- **1056020 (HANSUNG WEIHAI):** has a Wikidata item (Q143390230). The item already has the name, Panama flag and MMSI, each with a reference. The batch adds the build date (2025-07) and gross tonnage (4,867).
-- **1132290 (XIAN FENG JU HE):** no item, so batch 95020 created one with the current Jamaica flag from 2026-08. GISIS also lists Panama and China from 2025-12, with the same start date, so their order and dates need a decision. Those two flags are not in the batch.
-- **7801855 (MADELEINE I):** no item, so batch 95020 created one with the Paraguay flag from 2011-09 and the two names (Sibirskiy-2103 to 2013-07, then MADELEINE I). The earlier flag history has entries with the same start dates (Belize and Russian Federation in 2010-03), so those are not in the batch.
-- **9322334 (VANCOUVER STAR, ex Zim Vancouver):** no item, so batch 95020 created one with the four names, the three flags (Liberia, Israel, Marshall Islands), MMSI, build date and gross tonnage. ZIM as operator is still open (section 6b) and was not in batch 95020.
-
-## 11. Current status of every ship with an IMO
+## 6. Current status of every ship with an IMO
 
 196 ships have a confirmed IMO: the 195 on the fleet list and GSL Valerie (9315874). Before batch 95020, 165 had a Wikidata item and 31 did not. Batch 95020 added four items, so 169 now have one and 27 do not. Batch 95020 created four of those (Eco Bora, Xian Feng Ju He, Madeleine I, Vancouver Star). GSL Valerie has an item (Q105333908), so it is counted in the 165.
 
-Columns: **Registers with a record** are the sources that returned a record for the ship. **Searched, no record** are sources that were searched and returned nothing, so they need no repeat. **Missing, not in batch** are Wikidata fields with no statement and no line in the batch. **In batch** are the fields the batch fills. **Unreferenced** are statements with no source. **IACS** is the class and status from the IACS list (section 13). Sorted by name.
+Columns: **Registers with a record** are the sources that returned a record for the ship. **Searched, no record** are sources that were searched and returned nothing, so they need no repeat. **Missing, not in batch** are Wikidata fields with no statement and no line in the batch. **In batch** are the fields the batch fills. **Unreferenced** are statements with no source. **IACS** is the class and status from the IACS list (section 8). Sorted by name.
 
 | IMO | Ship | Item | IACS | Registers with a record | Searched, no record | Missing, not in batch | In batch | Unreferenced |
 |---|---|---|---|---|---|---|---|---|
@@ -770,9 +649,26 @@ Columns: **Registers with a record** are the sources that returned a record for 
 | 9231808 | ZIM Virginia | Q52350963 | ABS (Delivered) | PSIX, ship-db | ITU, DNV | owner | - | P587, P458 |
 | 9699115 | ZIM Wilmington | none | ABS (Delivered) | PSIX, ITU, ship-db | DNV | all (no item) | - | - |
 
-## 12. Data pulls still needed, by place
+### Unreferenced statements by property
 
-Each row is one place to pull from. The ship list is the IMOs that have no lookup yet on that source. A lookup that returned nothing is in the "Searched, no record" column of section 11 and is not listed again. Counts are ships.
+Still unreferenced on Wikidata, and why:
+
+| Property | Unreferenced | Matched by register data | Why not added |
+|---|---|---|---|
+| Flag (P8047) | 75 | 4 (plus 2 new flags above) | Most items have no register record; flag periods need dates the registers don't give |
+| Gross tonnage (P1093) | 55 | 6 | Most items have no PSIX, Korean Register or DNV record |
+| Builder (P176) | 67 | 0 | Shipyard names need matching to shipyard items, which aren't mapped |
+| IMO (P458) | 84 | 0 | No register record for most items; ship-db covers only the ZIM ships already done in section 4 |
+| Length (P2043) | 60 | 2 | As for gross tonnage |
+| Deadweight (P4519) | 46 | 3 | As for gross tonnage |
+| MMSI (P587) | 44 | 0 | ITU and EconDB records have no retrieval date, so a reference can't be dated |
+| Official name (P1448) | 15 | 0 | Register names don't match the official names on the items |
+| Operator (P137) | 8 | 0 | Operators are the user's call (ZIM rules) |
+| Owner (P127) | not counted | 0 | Owners are mostly single-ship companies, which the skill says not to add |
+
+## 7. Data pulls still needed, by place
+
+Each row is one place to pull from. The ship list is the IMOs that have no lookup yet on that source. A lookup that returned nothing is in the "Searched, no record" column of section 6 and is not listed again. Counts are ships.
 
 | Place | Why | Ships still needing a lookup | Count |
 |---|---|---|---|
@@ -791,9 +687,11 @@ Each row is one place to pull from. The ship list is the IMOs that have no looku
 | ship-db (www.ship-db.de) | Dated names, owners, operators | Done for the 85 ZIM IMOs; no other pull planned | 0 |
 | Wikidata (fix, not a pull) | Ships with no item | 1100637, 1020629, 9968918, 1100649, 9967043, 9923968, 7801855, 9932933, 9954187, 9974230, 9827334, 9980708, 9122332, 9164603, 9730866, 9968114, 9322334, 9329590, 1132290, 9941104, 9938949, 9938951, 9963217, 9936525, 9973690, 9963229, 9973688, 9389708, 9963231, 9960497, 9699115 | 31 |
 
-## 13. IACS check for every ship with an IMO
+Also open: Bureau Veritas ship pages for Contship Era (9507702), MTT Bangkok (9974230). Bureau Veritas has no page for these two yet.
 
-All 196 ships with a confirmed IMO were checked against the IACS list (Equasis export, 17 December 2026). 189 are in the list with one or more class rows; 7 are not. Classes: NV 92, LRS 22, ABS 18, KR 20, NKK 18, BV 14, RINA 14, CCS 5, PRS 1. 55 ships have more than one class row (the full result is in the IACS column of section 11).
+## 8. IACS check for every ship with an IMO
+
+All 196 ships with a confirmed IMO were checked against the IACS list (Equasis export, 17 December 2026). 189 are in the list with one or more class rows; 7 are not. Classes: NV 92, LRS 22, ABS 18, KR 20, NKK 18, BV 14, RINA 14, CCS 5, PRS 1. 55 ships have more than one class row (the full result is in the IACS column of section 6).
 
 | IMO | Ship | Result | Next step |
 |---|---|---|---|
@@ -805,15 +703,15 @@ All 196 ships with a confirmed IMO were checked against the IACS list (Equasis e
 | 9177624 | Pacific Fighter | Not in IACS list | Class and status: a class register |
 | 9673185 | Shinseto | Not in IACS list | Class and status: a class register |
 
-## 14. Ships without an IMO
+## 9. Ships without an IMO
 
-23 ships have no confirmed IMO: 16 in 15b and 7 in 15c. Section 14a records the 45 ships from section 3a, each with a proposed IMO from one IACS name match. All 45 IMOs are now on the fleet list. Nothing from this section has been written to Wikidata.
+23 ships have no confirmed IMO: 16 in 15b and 7 in 15c. Section 9a records the 45 ships from section 3a, each with a proposed IMO from one IACS name match. All 45 IMOs are now on the fleet list. Nothing from this section has been written to Wikidata.
 
-### 14a. One IACS name match
+### 9a. One IACS name match
 
-The 45 ships in section 3a each took the IMO of their single IACS name match. All 45 IMOs are now on the fleet list, so none is missing an IMO. Their register pulls are in section 12.
+The 45 ships in section 3a each took the IMO of their single IACS name match. All 45 IMOs are now on the fleet list, so none is missing an IMO. Their register pulls are in section 7.
 
-### 14b. Several IACS matches, or none
+### 9b. Several IACS matches, or none
 
 | Ship | Code | IACS IMOs | Next step |
 |---|---|---|---|
@@ -834,7 +732,7 @@ The 45 ships in section 3a each took the IMO of their single IACS name match. Al
 | SHUN TAI 18 | UT6 | none | Try AIS, former names or the operator's list. |
 | TAVRIYA 5 | TYI | none | Try AIS, former names or the operator's list. |
 
-### 14c. EconDB ships without an IMO
+### 9c. EconDB ships without an IMO
 
 EconDB lists 140 ships as operated by ZIM. 64 of them have IMOs and were checked against the registers. None shows a ZIM link, so none is added to ZIM's list; the 64 are not repeated here. The seven ships below have no IMO and no IACS match, so none takes one. Zhong Hong 27 needs its MMSI or call sign confirmed on a page that shows it before its IMO is used.
 
