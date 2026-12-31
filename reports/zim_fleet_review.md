@@ -233,7 +233,7 @@ Columns: **Registers with a record** are the sources that returned a record for 
 | 9959541 | ECO UMANDE | Q131937292 | NV (Delivered) | DNV, EU MRV, GISIS | PSIX | operator, owner, builder, deadweight | name, MMSI | P8047, P1093, P2043, P458 |
 | 9985978 | ECO ZEPHYR | Q132133351 | NV (Delivered) | DNV, EU MRV, GISIS | PSIX | flag, operator, owner, builder, deadweight | name, MMSI, GT | P2043, P571, P458 |
 | 9127538 | Egy Future | Q84265715 | NV (Reinstated) | PSIX, DNV | - | name, MMSI, operator, owner | - | P8047, P176, P4519, P1093, P2043, P458 |
-| 9968918 | ELBTOWER | none | ABS (Delivered) | PSIX, EU MRV | DNV | all (no item) | - | - |
+| 9968918 | ELBTOWER | none | ABS (Delivered) | PSIX, EU MRV, ABS | DNV | operator, MMSI | - | - |
 | 9200706 | ESL Mundra | Q52349107 | NV (Reinstated), NV (Reinstated) | ship-db, GISIS | Lloyd's | ZIM operator, owner | - | P1448, P176 |
 | 9293818 | Ever Conquest | Q83602958 | NV, NV | PSIX, DNV | - | flag, MMSI, owner, deadweight | - | P137, P176 |
 | 9249233 | Ever Pride | Q83632074 | NKK (Delivered) | EU MRV | PSIX, DNV | owner, builder, deadweight | - | P1093 |
@@ -247,7 +247,7 @@ Columns: **Registers with a record** are the sources that returned a record for 
 | 9260457 | GSL Alexandra | Q117024061 | RINA | PSIX, EconDB | DNV, Lloyd's | owner | - | P1448, P176, P458 |
 | 9260433 | GSL Effie | Q52353098 | RINA (Delivered) | PSIX | DNV | owner, deadweight | - | P1448, P176, P1093, P2043, P458 |
 | 9315874 | GSL VALERIE | Q105333908 | NV, NV | VesselFinder, batch 94920 | - | - | Done in 95020: 3 reference lines (instance of, IMO, length) | P31, P458, P2043 (221 m), P2049, P2262, P2052, P729, P532, P176, P4519 (39,200 t) |
-| 9967043 | HAIAN ALFA | none | ABS (Delivered) | EconDB | PSIX, DNV, Lloyd's | all (no item) | - | - |
+| 9967043 | HAIAN ALFA | none | ABS (Delivered) | EconDB, ABS | PSIX, DNV, Lloyd's | operator, MMSI (no item) | - | - |
 | 1056020 | Hansung Weihai | Q143390230 | KR (Delivered) | PSIX, GISIS, KR | DNV | operator | GT and build date (2025-07) done in 95020 | - |
 | 9117820 | Harbour Ruby | Q117081859 | KR (Delivered), KR (Delivered) | KR | PSIX, DNV | name, operator | - | P8047, P587, P458 |
 | 9960564 | Hawk I | Q141256450 | NV (Delivered) | PSIX, ITU, DNV, ship-db | - | owner | - | - |
@@ -269,7 +269,7 @@ Columns: **Registers with a record** are the sources that returned a record for 
 | 9894686 | Maersk Noresund | Q142911512 | NKK (Delivered), NKK (Delivered) | none | PSIX, DNV | deadweight | - | - |
 | 9840726 | Maersk Songkhla | Q104379753 | NKK (Delivered) | none | PSIX, DNV | builder | - | P587, P4519, P1093, P2043, P458 |
 | 9710232 | Maira XL | Q84264116 | RINA (Delivered), RINA (Delivered), NV (Withdrawn) | PSIX, ITU, ship-db | DNV | operator, owner | name | P8047, P176, P4519, P1093, P2043, P458 |
-| 9932933 | MARLA TIGER | none | ABS (Delivered) | PSIX, EU MRV, EconDB | DNV, Lloyd's | all (no item) | - | - |
+| 9932933 | MARLA TIGER | none | ABS (Delivered) | PSIX, EU MRV, EconDB, ABS | DNV, Lloyd's | operator, MMSI | - | - |
 | 9634684 | MCC Shanghai | Q84263755 | NV (Delivered) | PSIX, DNV, EconDB | Lloyd's | name, MMSI, operator, owner, builder | - | P8047, P4519, P1093, P2043, P458 |
 | 9401075 | Melina | Q84259696 | RINA (Delivered) | PSIX, EU MRV, EconDB | DNV, Lloyd's | name, MMSI, operator, owner | - | P8047, P176, P4519, P1093, P2043, P458 |
 | 9954187 | Mississippi | none | NV (Delivered) | PSIX, ITU, DNV | - | all (no item) | - | - |
@@ -429,7 +429,6 @@ IACS gives the class society and a name for 23 of them. Three have no IACS match
 | 9699115 | ABS, ZIM WILMINGTON | PSIX: Singapore, 2024-12-10 | Owner and deadweight |
 | 9730866 | ABS, Santa Marina | No PSIX record | Register, flag, owner |
 | 9923968 | NK, KANWAY FORTUNE | ClassNK: Hong Kong, owner Kanway International Logistics Co., manager Han Yao Shipping, deadweight 24,713, built 27 May 2022, length 172.0 m | Operator and builder |
-| 9932933 | ABS, MARLA TIGER | PSIX: Marshall Islands, 2022-09-14 | Owner and deadweight |
 | 9936525 | NK, ZIM BANGKOK | ClassNK: Thailand, owner Thitti Bhum Co., manager RCL Shipmanagement, deadweight 137,022, built 16 Feb 2023. PSIX: Thailand, 2024-02-04 | Operator (ZIM, per the CSV) and builder |
 | 9938949 | CCS, ZHONG GU LAN ZHOU | No PSIX or Lloyd's record | Register, flag, owner |
 | 9938951 | CCS, ZHONG GU XI AN | No PSIX or Lloyd's record | Register, flag, owner |
@@ -439,8 +438,6 @@ IACS gives the class society and a name for 23 of them. Three have no IACS match
 | 9963217 | LRS, ZIM ARIES | Lloyd's: Liberia, owner Solt Holding Liberia 28 SA, built 2024-01-24, container ship. PSIX: Liberia, 2024-06-21 | Deadweight and builder |
 | 9963229 | LRS, ZIM GEMINI | Lloyd's: Liberia, owner Solt Holding Liberia 29 SA, built 2024-03-21, container ship. PSIX: Liberia, 2024-08-21 | Deadweight and builder |
 | 9963231 | LRS, ZIM SCORPIO | Lloyd's: Liberia, owner Solt Holding Liberia 30 SA, built 2024-05-02, container ship. PSIX: Liberia, 2024-09-27 | Deadweight and builder |
-| 9967043 | ABS, HAIAN ALFA | No PSIX or Lloyd's record | Register, flag, owner |
-| 9968918 | ABS, ELBTOWER | PSIX: Portugal, 2026-09-04 | Owner and deadweight |
 | 9974230 | NK, MTT BANGKOK (BV record withdrawn; class transferred to NK) | ClassNK: Panama, owner Lyra Carriers Company S.A., manager MTT Shipping Sdn Bhd, deadweight 24,510.6, built 17 Jul 2024 | Operator and builder |
 
 ClassNK gives flag, owner, manager and deadweight. Lloyd's gives flag and owner, but no manager or deadweight. Neither gives a builder. The Lloyd's pages were reached through its public search, which links to a restricted Class Direct record (classdirect.lr.org). Those records may need a login.
@@ -472,7 +469,7 @@ Each row is one place to pull from. The ship list is the IMOs that have no looku
 | Class register: Lloyd's Register (lr.org) | Class status, owner, yard for LRS-classed ships | Done 31 December: 12 of 13 ships have a record (class status, registered owner, flag, build date, Lloyd's ID). 9619438 (MSC Albany) has none | 1 |
 | Class register: ClassNK | Class status, owner, yard for NKK-classed ships | Done 31 December through the ClassNK ship detail pages (register/regships/one_dsp.aspx?imo=): 17 of 18 ships have a record, with flag, registered owner and manager. No record for 9698381 (TVL Keelung) | 1 |
 | Class register: Korean Register (screenshot) | Owner, GT, dwt for KR-classed ships without a record. 9398400, 9669639 and 9398462 were checked on the KR register and returned no record | 9398400, 9669639, 9398462 | 3 |
-| Class register: ABS (screenshot) | Owner, GT, dwt for ABS-classed ships. ABS lookup: https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=<IMO> | [9968918](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9968918), [9967043](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9967043), [9932933](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9932933), [9398400](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9398400), [9334521](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9334521), [9730866](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9730866), [9366512](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9366512), [9698381](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9698381), [9398462](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9398462), [9677026](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9677026), [9231808](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9231808), [9699115](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9699115) | 12 |
+| Class register: ABS (screenshot) | Owner, GT, dwt for ABS-classed ships. ABS lookup: https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=<IMO> | [9398400](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9398400), [9334521](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9334521), [9730866](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9730866), [9366512](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9366512), [9698381](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9698381), [9398462](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9398462), [9677026](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9677026), [9231808](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9231808), [9699115](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9699115) | 9 |
 | Class register: Bureau Veritas | Owner, yard, dwt for BV-classed ships | Done 31 December through the BV Fleet ship particulars (browser, with retries): 12 of 14 ships with owner, builder, yard number, build date, GT and deadweight. Saved in reports/bv_particulars.csv. Two left: 9507702 (Contship Era, no BV result on 4 tries) and 9255751 (BV lists it as HERMANN SCHEPERS, class withdrawn; its particulars popup did not load on 4 tries) | 2 |
 | Class register: RINA, CCS, PRS | Class status and owner | RINA done (see above). CCS done through the CCS international ship list (ccs.org.cn, IMO search): 5 of 5 CCS-classed ships found, with flag, tonnage and type; owner and manager are not shown there. PRS: the sea-going register is not published online. prs.pl publishes only inland waterways and yacht registers, and neither lists these ships. Rotterdam Trader (9255751) is PRS-classed per IACS and not in the CCS list | 1 |
 | GISIS (user screenshots) | Names, flags, MMSI, owner, GT; decides flag conflicts | 155 ships with no GISIS screenshot yet; request IMOs in short lists | 155 |
@@ -506,7 +503,7 @@ The Ship column uses the current name on the ship's register where it differs fr
 | 5 | 9730866 | INFINITY | none | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 9730866](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9730866) | 130.webp |
 | 6 | 9827334 | OLEANDER | Q143390155 | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 9827334](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9827334) | 131.webp |
 | 7 | 9923968 | KANWAY FORTUNE | Q143390202 | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 9923968](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9923968) | 132.webp |
-| 8 | 9932933 | MARLA TIGER | Q143390190 | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 9932933](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9932933) | 133.webp |
+| 8 | 9932933 | MARLA TIGER | Q143390190 | MMSI | 1 | [search IMO 9932933](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9932933) | 133.webp |
 | 9 | 9936525 | ZIM Bangkok | Q143390178 | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 9936525](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9936525) | 134.webp |
 | 10 | 9938949 | ZHONG GU LAN ZHOU | none | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 9938949](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9938949) | 135.webp |
 | 11 | 9938951 | ZHONG GU XI AN | none | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 9938951](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9938951) | 136.webp |
@@ -515,9 +512,9 @@ The Ship column uses the current name on the ship's register where it differs fr
 | 14 | 9963217 | ZIM Aries | Q143390165 | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 9963217](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9963217) | 36.png |
 | 15 | 9963229 | ZIM Gemini | Q143390169 | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 9963229](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9963229) | 35.png |
 | 16 | 9963231 | ZIM Scorpio | Q143390175 | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 9963231](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9963231) | 34.png |
-| 17 | 9967043 | HAIAN ALFA | none | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 9967043](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9967043) | 139.webp |
+| 17 | 9967043 | HAIAN ALFA | none | MMSI | 1 | [search IMO 9967043](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9967043) | 139.webp |
 | 18 | 9968114 | TOYAMA TRADER | none | MMSI | 1 | [search IMO 9968114](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9968114) | 140.webp |
-| 19 | 9968918 | ELBTOWER | Q143390198 | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 9968918](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9968918) | 141.webp |
+| 19 | 9968918 | ELBTOWER | Q143390198 | MMSI | 1 | [search IMO 9968918](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9968918) | 141.webp |
 | 20 | 9973688 | MACKENZIE | Q143390157 | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 9973688](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9973688) | 142.webp |
 | 21 | 9973690 | COLORADO | Q143390160 | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 9973690](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9973690) | 143.webp |
 | 22 | 9974230 | MTT BANGKOK | none | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 9974230](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9974230) | 144.webp |
