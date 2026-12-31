@@ -561,8 +561,8 @@ Notes:
 
 - **1020629 (ECO BORA):** no Wikidata item by IMO or name, so batch 95020 created one (container ship, IMO, name, Malta flag, MMSI, build date, gross tonnage).
 - **1056020 (HANSUNG WEIHAI):** has a Wikidata item (Q143390230). The item already has the name, Panama flag and MMSI, each with a reference. The batch adds the build date (2025-07) and gross tonnage (4,867).
-- **1132290 (XIAN FENG JU HE):** no item, so the batch creates one with the current Jamaica flag from 2026-08. GISIS also lists Panama and China from 2025-12, with the same start date, so their order and dates need a decision. Those two flags are not in the batch.
-- **7801855 (MADELEINE I):** no item, so the batch creates one with the Paraguay flag from 2011-09 and the two names (Sibirskiy-2103 to 2013-07, then MADELEINE I). The earlier flag history has entries with the same start dates (Belize and Russian Federation in 2010-03), so those are not in the batch.
+- **1132290 (XIAN FENG JU HE):** no item, so batch 95020 created one with the current Jamaica flag from 2026-08. GISIS also lists Panama and China from 2025-12, with the same start date, so their order and dates need a decision. Those two flags are not in the batch.
+- **7801855 (MADELEINE I):** no item, so batch 95020 created one with the Paraguay flag from 2011-09 and the two names (Sibirskiy-2103 to 2013-07, then MADELEINE I). The earlier flag history has entries with the same start dates (Belize and Russian Federation in 2010-03), so those are not in the batch.
 - **9322334 (VANCOUVER STAR, ex Zim Vancouver):** no item, so batch 95020 created one with the four names, the three flags (Liberia, Israel, Marshall Islands), MMSI, build date and gross tonnage. ZIM as operator is still open (section 6b) and was not in batch 95020.
 
 ## 11. Current status of every ship with an IMO
