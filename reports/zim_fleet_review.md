@@ -45,8 +45,8 @@ The counts below are the ships where no register source has the field. Lines for
 
 | Field | Ships | Status |
 |---|---|---|
-| Builder / yard | 25 | Not written. Needs yard QIDs (lookup in progress: 1 of 8 names checked) |
-| Owner | 22 | Not written. Needs owner QIDs (81 names still to check) |
+| Builder / yard | 25 | 15 written in `reports/quickstatements_builders.txt` (ship-db page as reference). ZIM USA and ZIM Canada (Jiangsu New Yangzi Xinfu) and ZIM Sparrow (Zhoushan Changhong) are left out: no Wikidata yard item found for those yards |
+| Owner | 22 | Not written. Owner names do not match Wikidata labels exactly (0 of 81). Fuzzy search has checked 43 of 81 names, results in the scratch folder; 38 still to check. Many owners look like single-ship companies, which the rules exclude |
 | Build year | 6 | 28 written in the batch file, 23 from ship-db and PSIX agreement and 5 from PSIX where they differed |
 | MMSI | 2 | Not written. The ship-db MMSI is not a source for MMSI, so ITU or another source is needed |
 | Deadweight | 1 | 9 written in the batch file, 3 where PSIX agrees or has no value and 6 from PSIX where they differed |
@@ -55,6 +55,8 @@ Where PSIX and ship-db differ, the PSIX value is written:
 
 - **Deadweight:** ZIM Europe 54,622, ZIM Tampa 81,563, ZIM Rotterdam 90,472, ZIM Aries and ZIM Gemini 86,950, ZIM Scorpio 86,951. PSIX gives ZIM Aries and ZIM Gemini the same figure, which may be a copy between sister ships. Check it before the batch runs.
 - **Build year:** MSC Matera VI 1999, ESL Mundra 2000, ZIM Tampa 2000, ZIM Savannah 2001, ZIM Luanda 2008. The PSIX record for ZIM Luanda (IMO 9403229) is named JAMAICA, which is probably a former name. The IMO matches.
+
+Builder QIDs were confirmed by you. For the Mihara yard (ZIM Thailand and ZIM Bangkok), Imabari Shipbuilding Hiroshima Shipyard (Q11484094) was used, the closest of five Imabari items; the other four were not checked against the yard's location.
 
 The batch works from the gap on Wikidata, which is wider than the counts above: 28 of the 85 ZIM ship-db IMOs have no build year on Wikidata, and 9 have no deadweight. The full ship list is in the ship-db detail CSV.
 
