@@ -65,7 +65,7 @@ The batch works from the gap on Wikidata, which is wider than the counts above: 
 1. Confirm the current flag and MMSI for the 21 ships in 1b from Equasis or MRV. Equasis is blocked, so the user's screenshots or MRV are the options.
 2. Settle the charter facts for the 11 operator conflicts from public sources, and check the owner-based ZIM operator lines against them.
 3. Write second-source batch lines only for values that agree with an existing sourced statement, and new lines only for the gaps in 1e.
-4. Clean up Wikidata after the merge from main. The nine changes in 1h were sourced and are accepted. Still open: ZIM Vietnam, Albatross, Coral and Diamond keep the old DNV values as second statements beside the PSIX values. The Mount Denali and Mount Vinson length of 360.0 m is PSIX's convention length (1181.10 ft), not overall length (1200.80 ft and 1201.00 ft); the old DNV 366.08 m is still there. Deadweight also differs from PSIX: Denali 160978 against 160900, Vinson 161070 against 161002, and Diamond 81593 against 81583.
+4. Clean up Wikidata after the merge from main. The nine value changes brought in by the merge were sourced and are accepted. Still open: ZIM Vietnam, Albatross, Coral and Diamond keep the old DNV values as second statements beside the PSIX values. The Mount Denali and Mount Vinson length of 360.0 m is PSIX's convention length (1181.10 ft), not overall length (1200.80 ft and 1201.00 ft); the old DNV 366.08 m is still there. Deadweight also differs from PSIX: Denali 160978 against 160900, Vinson 161070 against 161002, and Diamond 81593 against 81583.
 5. Name case: `reports/quickstatements_name_title.txt` (28 commands, lint and preview clean) switches 14 names to title case. Not run yet.
 
 ### 1g. Name decisions for your call
