@@ -418,26 +418,21 @@ Still unreferenced on Wikidata, and why:
 
 ### 4c. Lookups for ships with no item
 
-IACS gives the class society and a name for 23 of them. Three have no IACS match (1132290, 7801855, 9122332). Register checks: US Coast Guard PSIX for all 26, Lloyd's Register public search (the four LR ships only), and ClassNK (the three NK ships). ABS, KR, CCS and NV pages are not reachable from here, so those ships need screenshots.
+Eleven ships have no Wikidata item. IACS gives the class society and a name for ten of them; 9122332 has no IACS match. Register results come from the checks in sections 4a and 5. The KR and ABS results are from the screenshots. Ships that now have an item are not listed here; their results are in section 4a.
 
 | IMO | IACS (class, name) | Register results | Still needed |
 |---|---|---|---|
-| 1132290 | created in 95020 | PSIX: KEN LOVES HER (United States) and XIAN FENG JU HE (Panama) | IACS and current name |
-| 7801855 | created in 95020 | No PSIX or Lloyd's record | All fields |
 | 9122332 | none | PSIX: VINASHIN LINER 1 (Viet Nam). The Wikidata item named Phuc Hung has IMO 9385568, a different ship | Class, owner, and whether the Wikidata name is the same ship |
-| 9322334 | LRS, ZIM Vancouver | Lloyd's: VANCOUVER STAR, Marshall Islands, owner Union Shipping & Trading Corp, built 2007-08-08, container ship. PSIX: Marshall Islands, 2025-07-01 | Operator (ZIM, per the CSV) |
-| 9699115 | ABS, ZIM WILMINGTON | PSIX: Singapore, 2024-12-10 | Owner and deadweight |
-| 9923968 | NK, KANWAY FORTUNE | ClassNK: Hong Kong, owner Kanway International Logistics Co., manager Han Yao Shipping, deadweight 24,713, built 27 May 2022, length 172.0 m | Operator and builder |
-| 9936525 | NK, ZIM BANGKOK | ClassNK: Thailand, owner Thitti Bhum Co., manager RCL Shipmanagement, deadweight 137,022, built 16 Feb 2023. PSIX: Thailand, 2024-02-04 | Operator (ZIM, per the CSV) and builder |
-| 9938949 | CCS, ZHONG GU LAN ZHOU | No PSIX or Lloyd's record | Register, flag, owner |
-| 9938951 | CCS, ZHONG GU XI AN | No PSIX or Lloyd's record | Register, flag, owner |
-| 9941104 | CCS, XIN AN | No PSIX or Lloyd's record | Register, flag, owner |
-| 9954187 | NV, MISSISSIPPI | PSIX: Portugal, 2024-08-27 | Owner and deadweight |
-| 9960497 | NV, Zim Sparrow | PSIX: Liberia, 2025-05-12 | Owner and deadweight |
-| 9963217 | LRS, ZIM ARIES | Lloyd's: Liberia, owner Solt Holding Liberia 28 SA, built 2024-01-24, container ship. PSIX: Liberia, 2024-06-21 | Deadweight and builder |
-| 9963229 | LRS, ZIM GEMINI | Lloyd's: Liberia, owner Solt Holding Liberia 29 SA, built 2024-03-21, container ship. PSIX: Liberia, 2024-08-21 | Deadweight and builder |
-| 9963231 | LRS, ZIM SCORPIO | Lloyd's: Liberia, owner Solt Holding Liberia 30 SA, built 2024-05-02, container ship. PSIX: Liberia, 2024-09-27 | Deadweight and builder |
+| 9730866 | ABS, Santa Marina (ABS name INFINITY) | ABS: Marshall Islands, owner Continent Maritime S.A., GT 17119, dwt 21512, built 2017-06-27 at CSBC Taiwan (hull 1052) | Name (INFINITY or Santa Marina), operator, MMSI |
+| 9967043 | ABS, HAIAN ALFA | ABS: Viet Nam, owner Hai An Transport and Stevedoring JSC, GT 18852, dwt 24405, built 2023-12-15 at Huanghai Shipbuilding (hull HCY-265) | Operator and MMSI |
 | 9974230 | NK, MTT BANGKOK (BV record withdrawn; class transferred to NK) | ClassNK: Panama, owner Lyra Carriers Company S.A., manager MTT Shipping Sdn Bhd, deadweight 24,510.6, built 17 Jul 2024 | Operator and builder |
+| 9980708 | KR, PEGASUS GLORY | KR: Liberia, owner KMARIN NO.34B S.A., manager Dongyoung Shipping, GT 9908, dwt 13041, built 2024-04-26 at HD Hyundai Mipo (hull 4262) | Operator and MMSI |
+| 9164603 | KR, POS YOKOHAMA (ex STX YOKOHAMA) | KR: Korea, owner Pan Ocean Co., manager POS SM Co., GT 8309, dwt 10279, built 1998-07-11 at Hanjin Busan (hull N-057) | Operator and MMSI |
+| 9968114 | KR, TOYAMA TRADER | KR: Liberia, owner Atlantic No.29 S.A., manager Sinokor Ship Management, GT 9980, dwt 12681, built 2023-12-29 at HD Hyundai Mipo Dockyard (hull 4238) | Operator and MMSI |
+| 9329590 | KR, VOSTOCHNY VOYAGER | KR: Korea, owner Sinokor Merchant Marine, manager Sinokor Ship Management, GT 7447, dwt 8283, built 2005-08-25 at Mawei (hull VMW437-7) | Operator and MMSI |
+| 9938949 | CCS, ZHONG GU LAN ZHOU | CCS list: found (see section 5). No PSIX or Lloyd's record | Owner and manager (not on the CCS list) |
+| 9938951 | CCS, ZHONG GU XI AN | CCS list: found (see section 5). No PSIX or Lloyd's record | Owner and manager (not on the CCS list) |
+| 9941104 | CCS, XIN AN | CCS list: found (see section 5). No PSIX or Lloyd's record | Owner and manager (not on the CCS list) |
 
 ClassNK gives flag, owner, manager and deadweight. Lloyd's gives flag and owner, but no manager or deadweight. Neither gives a builder. The Lloyd's pages were reached through its public search, which links to a restricted Class Direct record (classdirect.lr.org). Those records may need a login.
 
