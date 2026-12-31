@@ -888,3 +888,28 @@ Judgement calls:
 - **Comoros.** Q970 is Comoros, as confirmed by the user.
 - **Existing values.** Where an item already had the same value, nothing was added.
 
+## 11. Register sources added to Wikidata statements
+
+The batch in `reports/next_quickstatements.txt` now has 115 commands on 20 items (preview clean, none would fail). Section 10 covers the GISIS screenshots. This section adds the register data we hold.
+
+- **15 references on existing statements.** Each one is a Wikidata statement with no reference whose value matches a PSIX, Korean Register or DNV record exactly: 6 gross tonnage, 3 deadweight, 2 length, 4 flags. The reference is added to the existing statement; no value changes.
+- **2 new flags, dated by PSIX certificate.** ZIM Alabama (9677026) Liberia, with a point in time of 2021-10-27. ZIM Thailand (9936513) Thailand, with a point in time of 2025-07-27. The PSIX records don't give a start date, so the certificate date is used as a point in time rather than a start.
+- **Not added.** Four Star (9280835) has an Israel flag already, ended, so PSIX's Israel record adds nothing. Nestos (9954175) already has a build event with a date, so no build date is added.
+
+Still unreferenced on Wikidata, and why:
+
+| Property | Unreferenced | Matched by register data | Why not added |
+|---|---|---|---|
+| Flag (P8047) | 75 | 4 (plus 2 new flags above) | Most items have no register record; flag periods need dates the registers don't give |
+| Gross tonnage (P1093) | 55 | 6 | Most items have no PSIX, Korean Register or DNV record |
+| Builder (P176) | 67 | 0 | Shipyard names need matching to shipyard items, which aren't mapped |
+| IMO (P458) | 84 | 0 | No register record for most items; ship-db covers only the ZIM ships already done in section 7 |
+| Length (P2043) | 60 | 2 | As for gross tonnage |
+| Deadweight (P4519) | 46 | 3 | As for gross tonnage |
+| MMSI (P587) | 44 | 0 | ITU and EconDB records have no retrieval date, so a reference can't be dated |
+| Official name (P1448) | 15 | 0 | Register names don't match the official names on the items |
+| Operator (P137) | 8 | 0 | Operators are the user's call (ZIM rules) |
+| Owner (P127) | not counted | 0 | Owners are mostly single-ship companies, which the skill says not to add |
+
+Open point: PSIX gives the name ZIM BARCELONA for IMO 9280835, which is Four Star. GISIS gives FOUR STAR for the same IMO. No name was added from PSIX. Please confirm which name to use.
+

@@ -96,3 +96,20 @@ Q83641450|Aen|"Pacific Fighter"
 Q107070006|Len|"Sunny Phoenix"
 Q107070006|Aen|"Seaspan Dalian"
 Q89893388|Len|"Seamaster"
+Q84264552|P1093|40741|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: Carmel I (IMO 9395927)"|S813|+2026-12-30T00:00:00Z/11
+Q84264552|P4519|52382.8U191118|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: Carmel I (IMO 9395927)"|S813|+2026-12-30T00:00:00Z/11
+Q84264552|P2043|258.89U11573|S854|"https://vesselregister.dnv.com"|S1476|en:"DNV Vessel Register record: Carmel I (IMO 9395927)"|S813|+2026-12-30T00:00:00Z/11
+Q84264552|P8047|Q1014|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: Carmel I (IMO 9395927)"|S813|+2026-12-30T00:00:00Z/11
+Q85981943|P1093|40030|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: Jamaica (ZLD) (IMO 9403229)"|S813|+2026-12-30T00:00:00Z/11
+Q84264112|P1093|94416|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM Norfolk (IMO 9710220)"|S813|+2026-12-30T00:00:00Z/11
+Q84264112|P4519|111029U191118|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM Norfolk (IMO 9710220)"|S813|+2026-12-30T00:00:00Z/11
+Q84264112|P2043|299.95U11573|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM Norfolk (IMO 9710220)"|S813|+2026-12-30T00:00:00Z/11
+Q84264112|P8047|Q1014|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM Norfolk (IMO 9710220)"|S813|+2026-12-30T00:00:00Z/11
+Q117023857|P8047|Q233|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM Savannah (IMO 9250971)"|S813|+2026-12-30T00:00:00Z/11
+Q83488955|P1093|39906|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM Shekou (IMO 9322322)"|S813|+2026-12-30T00:00:00Z/11
+Q84264116|P1093|94416|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM Xiamen (IMO 9710232)"|S813|+2026-12-30T00:00:00Z/11
+Q84264116|P8047|Q1014|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM Xiamen (IMO 9710232)"|S813|+2026-12-30T00:00:00Z/11
+Q105764479|P1093|39906|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM Yokohama (IMO 9322346)"|S813|+2026-12-30T00:00:00Z/11
+Q105764479|P4519|50532U191118|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM Yokohama (IMO 9322346)"|S813|+2026-12-30T00:00:00Z/11
+Q83631850|P8047|Q1014|P585|+2021-10-27T00:00:00Z/11|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM ALABAMA (IMO 9677026)"|S813|+2026-12-30T00:00:00Z/11
+Q141256307|P8047|Q869|P585|+2025-07-27T00:00:00Z/11|S854|"https://cgmix.uscg.mil/PSIX/PSIXSearch.aspx"|S1476|en:"US Coast Guard PSIX vessel summary: ZIM THAILAND (IMO 9936513)"|S813|+2026-12-30T00:00:00Z/11
