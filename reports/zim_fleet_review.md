@@ -107,7 +107,7 @@ EconDB lists 140 ships as operated by ZIM. 64 of them have IMOs and were checked
 
 ### 4a. Current status of every ship with an IMO
 
-208 ships have a confirmed IMO: the 195 on the fleet list, GSL Valerie (9315874), and VALOR (9628154), STAR VOYAGER (9754795), GSL AFRICA (9473626), HELGOLAND TRADER (9266530), MAGELLAN STAR (9437115), HONOR GLORY (9172595), GREEN VIEW (9377145), JIA DE (9419060) and NEW CAMELLIA (9304497) and TAVRIYA 5 (8811651) formerly in section 3a, Zhong Hong 27 (9953171) and Yuan Da Shi Dai (9916056) formerly in section 3b. NEW CAMELLIA is a near-certain name match, not yet confirmed: VesselFinder gives it as a Japanese passenger/Ro-Ro cargo ship, not a container ship. Checked live on 31 December, after batches 95238 and 95246: 203 of the 208 had a Wikidata item. Batch 95281 created the other five (9122332 VINASHIN LINER 1, 9730866 Santa Marina, 9754795 STAR VOYAGER, 9953171 ZHONG HONG 27 and 9916056 YUAN DA SHI DAI), and all 54 of its lines are on Wikidata, so all 208 now have one item each. Batch 95238 created nine of the items, listed in section 4a with the batch as their source.
+208 ships have a confirmed IMO: the 195 on the fleet list, GSL Valerie (9315874), and VALOR (9628154), STAR VOYAGER (9754795), GSL AFRICA (9473626), HELGOLAND TRADER (9266530), MAGELLAN STAR (9437115), HONOR GLORY (9172595), GREEN VIEW (9377145), JIA DE (9419060) and NEW CAMELLIA (9304497) and TAVRIYA 5 (8811651) formerly in section 3a, Zhong Hong 27 (9953171) and Yuan Da Shi Dai (9916056) formerly in section 3b. NEW CAMELLIA is a near-certain name match, not yet confirmed: VesselFinder gives it as a Japanese passenger/Ro-Ro cargo ship, not a container ship. Checked live on 31 December, after batches 95238 and 95246: 203 of the 208 had a Wikidata item. Batch 95281 created the other five (9122332 VINASHIN LINER 1, 9730866 Santa Marina, 9754795 STAR VOYAGER, 9953171 ZHONG HONG 27 and 9916056 YUAN DA SHI DAI), and all 54 of its lines are on Wikidata, so all 208 now have one item each. Batch 95292 then referenced 27 existing MMSIs to their ITU records and added 17 MMSIs from ITU, with ITU's update date as the retrieval date. Batch 95238 created nine of the items, listed in section 4a with the batch as their source.
 
 Columns: **Registers with a record** are the sources that returned a record for the ship. **Searched, no record** are sources that were searched and returned nothing, so they need no repeat. **Missing, not in batch** are Wikidata fields with no statement and no line in the batch. **In batch** are the fields the batch fills. **Unreferenced** are statements with no source. **IACS** is the class and status from the IACS list (section 4d). Sorted by name.
 
@@ -120,13 +120,13 @@ Columns: **Registers with a record** are the sources that returned a record for 
 | 9398448 | Antwerp | Q84264842 | KR (Reassigned) | PSIX, ITU, KR, ship-db | DNV, Lloyd's | owner | - | - |
 | 9968097 | Aquamarine | Q143002963 | NV (Delivered) | PSIX, DNV, ship-db, GISIS | ITU | owner | - | - |
 | 9395109 | AS Fabiana | Q83641594 | ABS (Delivered) | PSIX, EU MRV, ABS | DNV | name, MMSI, owner, build year, builder, deadweight | - | P8047, P137, P2043 |
-| 9395020 | As Felicia | Q84261074 | ABS (Delivered) | PSIX, EconDB, ABS | DNV, Lloyd's | name, MMSI, owner, build year, builder | - | P458, P8047, P137, P1093, P2317, P2043, P4519 |
-| 9395111 | As Fiorella | Q84261081 | ABS (Delivered) | PSIX, EU MRV, EconDB, ABS | DNV, Lloyd's | name, MMSI, owner, build year, builder | - | P458, P8047, P137, P1093, P2317, P2043, P4519 |
+| 9395020 | As Felicia | Q84261074 | ABS (Delivered) | PSIX, EconDB, ABS, ITU | DNV, Lloyd's | name, owner, build year, builder | - | P458, P8047, P137, P1093, P2317, P2043, P4519 |
+| 9395111 | As Fiorella | Q84261081 | ABS (Delivered) | PSIX, EU MRV, EconDB, ABS, ITU | DNV, Lloyd's | name, owner, build year, builder | - | P458, P8047, P137, P1093, P2317, P2043, P4519 |
 | 9366457 | Asiatic Wave | Q84260167 | BV (Delivered), NV (Withdrawn) | PSIX, EU MRV, EconDB | DNV, Lloyd's | name, MMSI, owner, operator, build year, builder | - | P458, P8047, P1093, P2317, P2043 |
 | 9414137 | Atlantic South | Q84259982 | NV | DNV | PSIX | name, MMSI, owner, operator, build year, builder | - | P458, P8047, P1093, P2317, P2043, P4519 |
 | 9453365 | Bella Schulte | Q83647897 | RINA (Delivered), NV (Withdrawn) | PSIX, EU MRV, EconDB | DNV, Lloyd's | flag, MMSI, owner, operator, build year, deadweight | - | P2317, P176 |
 | 9395927 | Bermuda | Q84264552 | NV (Delivered), NV (Delivered) | PSIX, ITU, DNV, ship-db, GISIS | - | owner, operator | - | P458, P2317, P176 |
-| 9733820 | Box Endurance | Q104036045 | LRS (Delivered), LRS (Delivered) | PSIX, Lloyd's, EconDB | DNV | name, owner, operator, build year | - | P458, P8047, P587, P1093, P2317, P2043, P176, P4519 |
+| 9733820 | Box Endurance | Q104036045 | LRS (Delivered), LRS (Delivered) | PSIX, Lloyd's, EconDB, ITU | DNV | name, owner, operator, build year | - | P458, P8047, P1093, P2317, P2043, P176, P4519 |
 | 9216987 | Buenos Aires Express | Q84595025 | RINA (Delivered), RINA (Delivered) | PSIX, EconDB | DNV, Lloyd's | name, flag, MMSI, owner, operator, build year, deadweight | - | P458, P1093, P2317, P2043, P176 |
 | 9664275 | Cap Avatele | Q83637952 | LRS (Withdrawn), RINA (Delivered) | PSIX, EconDB | DNV, Lloyd's | name, MMSI, owner, operator, build year, deadweight | - | P8047, P1093, P2317, P2043, P176 |
 | 9461506 | Charleston | Q105768286 | BV (Delivered), BV (Delivered) | PSIX, ITU, BV, ship-db | DNV | owner | - | - |
@@ -136,7 +136,7 @@ Columns: **Registers with a record** are the sources that returned a record for 
 | 9799915 | Crystal Arrow | Q84257974 | ABS (Delivered) | PSIX, EconDB, ABS | DNV, Lloyd's | name, MMSI, owner, operator, build year, builder | - | P458, P8047, P1093, P2317, P2043, P4519 |
 | 9307229 | CSCL Pusan | Q83631896 | LRS (Delivered), LRS (Delivered) | PSIX, Lloyd's, EU MRV, EconDB | DNV | MMSI, owner, operator, call sign, build year, deadweight | - | P8047, P176 |
 | 9954151 | Danube | Q143128037 | NV (Delivered) | PSIX, ITU, DNV, ship-db | - | owner | - | - |
-| 9615339 | Dongjin Venus | Q117116284 | KR (Delivered), KR (Delivered) | KR | PSIX, DNV | name, owner, operator, call sign, build year, builder | - | P458, P8047, P587 |
+| 9615339 | Dongjin Venus | Q117116284 | KR (Delivered), KR (Delivered) | KR, ITU | PSIX, DNV | name, owner, operator, call sign, build year, builder | - | P458, P8047 |
 | 1037218 | DP WORLD ROTTERDAM | Q141302372 | ABS (Delivered) | PSIX, GISIS, ABS | DNV | owner, operator, call sign, builder, deadweight | - | P458, P2043 |
 | 9295517 | EA Baru | Q83640973 | NV (Reinstated), NV (Reinstated) | PSIX, DNV, EU MRV | - | owner, operator, deadweight | - | P2317, P176 |
 | 1020629 | ECO BORA | created in 95020 | ABS (Delivered) | PSIX, GISIS, ABS | DNV | owner, operator, call sign, length, builder, deadweight | created in 95020 | - |
@@ -146,17 +146,17 @@ Columns: **Registers with a record** are the sources that returned a record for 
 | 9127538 | Egy Future | Q84265715 | NV (Reinstated) | PSIX, DNV | - | name, MMSI, owner, operator, build year | - | P458, P8047, P1093, P2317, P2043, P176, P4519 |
 | 9968918 | ELBTOWER | Q143390198 | ABS (Delivered) | PSIX, EU MRV, ABS | DNV | owner, operator, length, builder, deadweight | - | - |
 | 9200706 | ESL Mundra | Q52349107 | NV (Reinstated), NV (Reinstated) | ship-db, GISIS | Lloyd's | owner | - | P1448, P176 |
-| 9293818 | Ever Conquest | Q83602958 | NV, NV | PSIX, DNV | - | flag, MMSI, owner, build year, deadweight | - | P137, P176 |
+| 9293818 | Ever Conquest | Q83602958 | NV, NV | PSIX, DNV, ITU | - | flag, owner, build year, deadweight | - | P137, P176 |
 | 9249233 | Ever Pride | Q83632074 | NKK (Delivered) | EU MRV | PSIX, DNV | owner, build year, builder, deadweight | - | P1093 |
 | 9280835 | Four Star | Q52354063 | not in IACS | PSIX, ship-db, GISIS | ITU, DNV, Lloyd's | name, flag, owner, operator, call sign | - | - |
 | 9403839 | Gan-Sea | Q83571906 | BV (Delivered) | PSIX, EconDB | DNV, Lloyd's | name, MMSI, owner, operator, call sign, build year, builder | - | P458 |
 | 9954163 | Ganges | Q143128038 | NV (Delivered) | PSIX, ITU, DNV, ship-db | - | owner | - | - |
 | 1100649 | GARNET | Q143390152 | NV (Delivered) | PSIX, DNV, EconDB | Lloyd's | owner, operator, length, builder | - | - |
-| 9742039 | Glory Guandong | Q104097902 | NKK (Delivered) | none | PSIX, DNV | name, owner, operator, build year, builder | - | P458, P8047, P587, P1093, P2317, P2043, P4519 |
-| 9741982 | Glory Guangzhou | Q104097900 | NKK (Delivered), NKK (Delivered) | EconDB | PSIX, DNV, Lloyd's | name, owner, operator, build year, builder | - | P458, P8047, P587, P1093, P2317, P2043, P4519 |
-| 9865984 | Green Earth | Q104380753 | NKK (Delivered), NKK (Delivered) | EconDB | PSIX, DNV, Lloyd's | name, owner, operator, build year | - | P458, P8047, P587, P1093, P2317, P2043, P4519 |
-| 9377145 | GREEN VIEW | Q84261347 | ABS (Delivered) | - | - | name, MMSI, owner, build year | - | P458, P8047, P1093, P2317, P2043, P176, P4519 |
-| 9473626 | GSL AFRICA | Q105768848 | NKK (Delivered), NKK (Delivered) | - | - | name, owner, operator, build year, builder | - | P458, P8047, P587, P1093, P2317, P2043, P4519 |
+| 9742039 | Glory Guandong | Q104097902 | NKK (Delivered) | ITU | PSIX, DNV | name, owner, operator, build year, builder | - | P458, P8047, P1093, P2317, P2043, P4519 |
+| 9741982 | Glory Guangzhou | Q104097900 | NKK (Delivered), NKK (Delivered) | EconDB, ITU | PSIX, DNV, Lloyd's | name, owner, operator, build year, builder | - | P458, P8047, P1093, P2317, P2043, P4519 |
+| 9865984 | Green Earth | Q104380753 | NKK (Delivered), NKK (Delivered) | EconDB, ITU | PSIX, DNV, Lloyd's | name, owner, operator, build year | - | P458, P8047, P1093, P2317, P2043, P4519 |
+| 9377145 | GREEN VIEW | Q84261347 | ABS (Delivered) | ITU | - | name, owner, build year | - | P458, P8047, P1093, P2317, P2043, P176, P4519 |
+| 9473626 | GSL AFRICA | Q105768848 | NKK (Delivered), NKK (Delivered) | ITU | - | name, owner, operator, build year, builder | - | P458, P8047, P1093, P2317, P2043, P4519 |
 | 9260457 | GSL Alexandra | Q117024061 | RINA | PSIX, EconDB | DNV, Lloyd's | owner, build year | - | P458, P1448, P176 |
 | 9260433 | GSL Effie | Q52353098 | RINA (Delivered) | PSIX | DNV | owner, build year, deadweight | - | P458, P1448, P1093, P2043, P176 |
 | 9315874 | GSL VALERIE | Q105333908 | NV, NV | VesselFinder, batch 94920 | - | owner, build year | - | P176, P4519 |
@@ -164,10 +164,10 @@ Columns: **Registers with a record** are the sources that returned a record for 
 | 1056020 | Hansung Weihai | Q143390230 | KR (Delivered) | PSIX, GISIS, KR | DNV | owner, operator, call sign, length, builder, deadweight | - | - |
 | 9117820 | Harbour Ruby | Q117081859 | KR (Delivered), KR (Delivered) | KR | PSIX, DNV | name, owner, operator, call sign, build year | - | P458, P8047, P587 |
 | 9960564 | Hawk I | Q141256450 | NV (Delivered) | PSIX, ITU, DNV, ship-db | - | owner | - | - |
-| 9138252 | He Jin | Q117011982 | CCS (Delivered) | PSIX, EconDB | DNV, Lloyd's | name, owner, operator, call sign, build year | - | P458, P8047, P587, P176 |
-| 9266530 | HELGOLAND TRADER | Q84260548 | NKK (Delivered) | - | - | name, MMSI, owner, operator, build year | - | P458, P8047, P1093, P2317, P2043, P176, P4519 |
+| 9138252 | He Jin | Q117011982 | CCS (Delivered) | PSIX, EconDB, ITU | DNV, Lloyd's | name, owner, operator, call sign, build year | - | P458, P8047, P176 |
+| 9266530 | HELGOLAND TRADER | Q84260548 | NKK (Delivered) | ITU | - | name, owner, operator, build year | - | P458, P8047, P1093, P2317, P2043, P176, P4519 |
 | 9255751 | Hermann Schepers | Q113520593 | PRS (Delivered) | EU MRV, GISIS | PSIX, DNV | owner, operator, call sign, deadweight | - | P458, P2043, P176 |
-| 9693953 | Heung A Akita | Q117110847 | KR (Delivered), KR (Delivered) | KR | PSIX, DNV | name, owner, operator, call sign, build year, builder | - | P458, P8047, P587 |
+| 9693953 | Heung A Akita | Q117110847 | KR (Delivered), KR (Delivered) | KR, ITU | PSIX, DNV | name, owner, operator, call sign, build year, builder | - | P458, P8047 |
 | 9172595 | HONOR GLORY | Q52346170 | KR (Delivered) | - | - | name, owner, operator, build year, builder, deadweight | - | P458, P8047, P587, P1093, P2317, P2043 |
 | 9405100 | Iberian Express | Q105767142 | KR (Delivered) | PSIX, EconDB, KR | DNV, Lloyd's | name, owner, operator, build year | - | P458, P8047, P587, P1093, P2317, P2043, P176, P4519 |
 | 9138367 | IMO 9138367 | Q117082180 | not in IACS | EconDB | PSIX, DNV, Lloyd's | name, owner, operator, call sign, build year | - | P458, P8047, P587, P176 |
@@ -178,45 +178,45 @@ Columns: **Registers with a record** are the sources that returned a record for 
 | 9968061 | Jasper | Q143002955 | NV (Delivered) | PSIX, DNV, ship-db | ITU | owner | - | - |
 | 9419060 | JIA DE | Q85986651 | CCS (Delivered) | - | - | MMSI, owner, operator, build year, builder | - | P458, P1448, P1093, P2317, P2043, P4519 |
 | 9923968 | KANWAY FORTUNE | Q143390202 | NKK (Delivered) | EconDB | PSIX, DNV, Lloyd's | owner, operator, length, builder | - | - |
-| 9389693 | Kingston | Q85978601 | NV | ship-db, GISIS | Lloyd's | MMSI, owner | - | P458, P1093, P2317, P2043, P176, P4519 |
+| 9389693 | Kingston | Q85978601 | NV | ship-db, GISIS, ITU | Lloyd's | owner | - | P458, P1093, P2317, P2043, P176, P4519 |
 | 9326952 | Lucy Borchard | Q83493381 | NV, NV | PSIX, DNV, EU MRV | - | name, MMSI, owner, operator | - | P458, P8047, P1093, P2317, P2043, P176, P4519 |
 | 7801855 | Madeleine I | created in 95020 | not in IACS | EconDB, GISIS | PSIX, DNV, Lloyd's | owner, operator, call sign, length, builder, deadweight | created in 95020 | - |
-| 9894648 | Maersk Narvik | Q110378764 | NKK (Delivered), NKK (Delivered) | none | PSIX, DNV | MMSI, owner, call sign, build year, length, builder, deadweight | - | P458, P8047, P1093 |
+| 9894648 | Maersk Narvik | Q110378764 | NKK (Delivered), NKK (Delivered) | ITU | PSIX, DNV | owner, call sign, build year, length, builder, deadweight | - | P458, P8047, P1093 |
 | 9894686 | Maersk Noresund | Q142911512 | NKK (Delivered), NKK (Delivered) | none | PSIX, DNV | build year, deadweight | - | - |
-| 9840726 | Maersk Songkhla | Q104379753 | NKK (Delivered) | none | PSIX, DNV | build year, builder | - | P458, P587, P1093, P2317, P2043, P4519 |
+| 9840726 | Maersk Songkhla | Q104379753 | NKK (Delivered) | ITU | PSIX, DNV | build year, builder | - | P458, P1093, P2317, P2043, P4519 |
 | 9437115 | MAGELLAN STAR | Q65963092 | ABS (Withdrawn), RINA (Delivered) | - | - | owner, build year, builder, deadweight | - | P458, P1448, P8047, P587, P137, P1093, P2317, P2043 |
 | 9710232 | Maira XL | Q84264116 | RINA (Delivered), RINA (Delivered), NV (Withdrawn) | PSIX, ITU, ship-db | DNV | name, owner, operator | - | P458, P2317, P2043, P176, P4519 |
 | 9932933 | MARLA TIGER | Q143390190 | ABS (Delivered) | PSIX, EU MRV, EconDB, ABS | DNV, Lloyd's | owner, operator, length, builder, deadweight | - | - |
 | 9634684 | MCC Shanghai | Q84263755 | NV (Delivered) | PSIX, DNV, EconDB | Lloyd's | name, MMSI, owner, operator, build year, builder | - | P458, P8047, P1093, P2317, P2043, P4519 |
-| 9401075 | Melina | Q84259696 | RINA (Delivered) | PSIX, EU MRV, EconDB | DNV, Lloyd's | name, MMSI, owner, operator, build year | - | P458, P8047, P1093, P2317, P2043, P176, P4519 |
+| 9401075 | Melina | Q84259696 | RINA (Delivered) | PSIX, EU MRV, EconDB, ITU | DNV, Lloyd's | name, owner, operator, build year | - | P458, P8047, P1093, P2317, P2043, P176, P4519 |
 | 9954187 | Mississippi | Q143390194 | NV (Delivered) | PSIX, ITU, DNV | - | owner, operator, length, builder, deadweight | - | - |
 | 9407134 | MOL Emerald | Q52378348 | NV | PSIX, DNV, EU MRV, EconDB | Lloyd's | name, owner, operator, build year | - | P458, P587, P1093, P2317, P2043, P176 |
 | 9968073 | Moonstone | Q143002990 | NV (Delivered) | PSIX, DNV, ship-db | ITU | owner | - | - |
-| 9619438 | MSC Albany | Q83639830 | LRS (Withdrawn), RINA | PSIX, EU MRV | DNV, Lloyd's | MMSI, owner, operator, build year, deadweight | - | P176 |
-| 9605279 | MSC Amalfi | Q84263723 | NV (Delivered) | PSIX, DNV, EU MRV | - | MMSI, owner, build year, builder | - | P458, P8047, P1093, P2317, P2043, P4519 |
+| 9619438 | MSC Albany | Q83639830 | LRS (Withdrawn), RINA | PSIX, EU MRV, ITU | DNV, Lloyd's | owner, operator, build year, deadweight | - | P176 |
+| 9605279 | MSC Amalfi | Q84263723 | NV (Delivered) | PSIX, DNV, EU MRV, ITU | - | owner, build year, builder | - | P458, P8047, P1093, P2317, P2043, P4519 |
 | 1031226 | MSC Licia X | Q142935814 | LRS (Delivered) | PSIX | DNV | owner, length, builder, deadweight | - | - |
 | 9189354 | MSC Matera VI | Q52347133 | BV (Delivered), BV (Delivered) | ship-db, GISIS | Lloyd's | owner | - | P1448, P587, P2317, P2043, P176 |
 | 9299525 | MSC Toronto VIII | Q84264451 | NV, NV | PSIX, DNV, EU MRV | - | MMSI, owner, build year | - | P458, P1093, P2317, P2043, P176, P4519 |
 | 9974230 | MTT BANGKOK | Q143457571 | BV (Withdrawn), NKK (Delivered) | EconDB | PSIX, DNV, Lloyd's | owner, operator, length, builder, deadweight | created in 95238 | - |
 | 9528419 | MV Jindal Kamakshi | Q20894598 | BV (Delivered) | GISIS | PSIX, DNV | owner, operator, call sign, length, builder, deadweight | - | P458 |
-| 9324875 | Navios Indigo | Q52375742 | NV | PSIX, DNV, EU MRV, EconDB | Lloyd's | owner, operator, build year | - | P1448, P8047, P587, P2317, P176 |
-| 9308003 | Navios Summer | Q84260925 | NV (Reinstated), NV (Reinstated) | PSIX, DNV | - | name, MMSI, owner, operator, build year | - | P458, P8047, P1093, P2317, P2043, P176, P4519 |
+| 9324875 | Navios Indigo | Q52375742 | NV | PSIX, DNV, EU MRV, EconDB, ITU | Lloyd's | owner, operator, build year | - | P1448, P8047, P2317, P176 |
+| 9308003 | Navios Summer | Q84260925 | NV (Reinstated), NV (Reinstated) | PSIX, DNV, ITU | - | name, owner, operator, build year | - | P458, P8047, P1093, P2317, P2043, P176, P4519 |
 | 9954175 | Nestos | Q138034855 | NV (Delivered) | PSIX, ITU, DNV, ship-db | - | owner, operator | - | P458, P2317 |
-| 9304497 | NEW CAMELLIA | Q24866958 | not in IACS | - | - | name, owner, operator, build year | - | P8047, P587, P1093, P2317, P2043 |
-| 9751755 | New Mingzhou 68 | Q104098386 | CCS (Delivered) | EconDB | PSIX, DNV, Lloyd's | name, owner, operator, build year, builder | - | P458, P8047, P587, P1093, P2317, P2043, P4519 |
+| 9304497 | NEW CAMELLIA | Q24866958 | not in IACS | ITU | - | name, owner, operator, build year | - | P8047, P1093, P2317, P2043 |
+| 9751755 | New Mingzhou 68 | Q104098386 | CCS (Delivered) | EconDB, ITU | PSIX, DNV, Lloyd's | name, owner, operator, build year, builder | - | P458, P8047, P1093, P2317, P2043, P4519 |
 | 9398400 | Ningbo | Q84264845 | ABS (Delivered), KR (Withdrawn) | PSIX, ITU, ship-db, ABS | DNV, KR | owner | - | P176 |
 | 9744685 | Nordlily | Q84264263 | NV (Delivered), NV (Delivered) | PSIX, DNV, EconDB | Lloyd's | name, MMSI, owner, operator, build year, builder | - | P458, P8047, P1093, P2317, P2043, P4519 |
 | 9667095 | Oceana | Q117028584 | BV (Delivered) | PSIX, EconDB | DNV, Lloyd's | name, owner, operator, call sign, build year, builder | - | P458, P8047, P587 |
 | 9827334 | OLEANDER | Q143390155 | NV (Delivered) | PSIX, DNV, EconDB | Lloyd's | owner, operator, length, builder | - | - |
-| 9329576 | Osaka Voyager | Q105764699 | KR (Delivered), KR (Delivered) | KR | PSIX, DNV | name, owner, operator, build year | - | P458, P8047, P587, P1093, P2317, P2043, P176, P4519 |
+| 9329576 | Osaka Voyager | Q105764699 | KR (Delivered), KR (Delivered) | KR, ITU | PSIX, DNV | name, owner, operator, build year | - | P458, P8047, P1093, P2317, P2043, P176, P4519 |
 | 9177624 | Pacific Fighter | Q83641450 | not in IACS | PSIX, EconDB, GISIS | DNV, Lloyd's | owner, operator, deadweight | - | P1093, P2317, P176 |
-| 9154828 | Pacific Grace | Q117114085 | NKK (Delivered) | EconDB | PSIX, DNV, Lloyd's | name, owner, operator, call sign, build year, builder | - | P458, P8047, P587 |
+| 9154828 | Pacific Grace | Q117114085 | NKK (Delivered) | EconDB, ITU | PSIX, DNV, Lloyd's | name, owner, operator, call sign, build year, builder | - | P458, P8047 |
 | 9980708 | PEGASUS GLORY | Q143457576 | KR (Delivered) | KR | PSIX, DNV | owner, operator, length, builder, deadweight | created in 95238 | - |
 | 9707522 | Pegasus Peta | Q104034882 | KR (Delivered) | KR | PSIX, DNV | name, owner, operator, build year | - | P458, P8047, P587, P1093, P2317, P2043, P4519 |
 | 9960526 | Pelican I | Q141256447 | NV (Delivered) | PSIX, ITU, DNV, ship-db | - | owner | - | - |
 | 9122332 | VINASHIN LINER 1 | Q143465340 | not in IACS | PSIX, EconDB, GISIS | DNV, Lloyd's | - (created in batch 95281) | - | - |
-| 9334521 | Pontresina | Q105764899 | ABS (Delivered) | PSIX, EconDB, ABS | DNV, Lloyd's | name, owner, operator, build year | - | P458, P8047, P587, P1093, P2317, P2043, P176, P4519 |
-| 9481520 | Porto | Q84262208 | NV (Delivered), NV (Delivered) | PSIX, DNV, EconDB | Lloyd's | name, MMSI, owner, operator, build year | - | P458, P8047, P1093, P2317, P2043, P176, P4519 |
+| 9334521 | Pontresina | Q105764899 | ABS (Delivered) | PSIX, EconDB, ABS, ITU | DNV, Lloyd's | name, owner, operator, build year | - | P458, P8047, P1093, P2317, P2043, P176, P4519 |
+| 9481520 | Porto | Q84262208 | NV (Delivered), NV (Delivered) | PSIX, DNV, EconDB, ITU | Lloyd's | name, owner, operator, build year | - | P458, P8047, P1093, P2317, P2043, P176, P4519 |
 | 9164603 | POS YOKOHAMA | Q143457544 | KR (Delivered) | KR | PSIX, DNV | owner, operator, length, builder, deadweight | created in 95238 | - |
 | 9158745 | Ratha Bhum | Q117082422 | NKK (Delivered) | none | PSIX, DNV | name, owner, operator, call sign, build year, builder | - | P458, P8047, P587 |
 | 9144718 | Renate P | Q83642582 | NV (Reinstated) | DNV, EU MRV, EconDB | PSIX, Lloyd's | name, MMSI, owner, operator, build year, deadweight | - | P8047, P2317, P2043, P176 |
@@ -225,41 +225,41 @@ Columns: **Registers with a record** are the sources that returned a record for 
 | 9290567 | Santa Loretta | Q6717715 | NV, NV | ship-db | Lloyd's | owner | - | P137 |
 | 9730866 | Santa Marina | Q143465332 | ABS (Delivered) | EconDB, ABS, GISIS | PSIX, DNV, Lloyd's | operator (created in batch 95281); name and MMSI from GISIS | - | - |
 | 9968011 | Sapphire | Q143002959 | NV (Delivered) | PSIX, DNV, ship-db | ITU | owner | - | - |
-| 9250971 | Savannah | Q117023857 | NKK (Delivered) | PSIX, ITU, ship-db | DNV | owner | - | P458, P587, P176 |
-| 9383297 | Seaboard Ranger | Q84261876 | NV (Delivered) | PSIX, DNV, EconDB | Lloyd's | name, MMSI, owner, operator, build year | - | P458, P8047, P1093, P2317, P2043, P176, P4519 |
-| 9014030 | Seaboard Sun | Q117079710 | RINA, RINA | PSIX | DNV | name, owner, operator, call sign, build year | - | P458, P8047, P587, P176 |
+| 9250971 | Savannah | Q117023857 | NKK (Delivered) | PSIX, ITU, ship-db | DNV | owner | - | P458, P176 |
+| 9383297 | Seaboard Ranger | Q84261876 | NV (Delivered) | PSIX, DNV, EconDB, ITU | Lloyd's | name, owner, operator, build year | - | P458, P8047, P1093, P2317, P2043, P176, P4519 |
+| 9014030 | Seaboard Sun | Q117079710 | RINA, RINA | PSIX, ITU | DNV | name, owner, operator, call sign, build year | - | P458, P8047, P176 |
 | 9960538 | Seagull | Q141256448 | NV (Delivered) | PSIX, ITU, DNV, ship-db | - | owner | - | - |
-| 9625920 | Seamaster | Q117027922 | BV (Delivered) | PSIX, EU MRV, EconDB | DNV, Lloyd's | name, owner, operator, call sign, build year, builder | - | P458, P8047, P587 |
-| 9632820 | Seasmile | Q117028074 | LRS (Delivered) | PSIX, Lloyd's, EU MRV, EconDB | DNV | name, owner, operator, call sign, build year | - | P458, P8047, P587, P176 |
+| 9625920 | Seamaster | Q117027922 | BV (Delivered) | PSIX, EU MRV, EconDB, ITU | DNV, Lloyd's | name, owner, operator, call sign, build year, builder | - | P458, P8047 |
+| 9632820 | Seasmile | Q117028074 | LRS (Delivered) | PSIX, Lloyd's, EU MRV, EconDB, ITU | DNV | name, owner, operator, call sign, build year | - | P458, P8047, P176 |
 | 9227027 | Seaspan Dalian | Q107070006 | NV | PSIX, DNV, EU MRV, GISIS | - | owner, operator, deadweight | - | P458, P2317, P176 |
 | 9227039 | Seaspan Felixstowe | Q117023063 | NV | PSIX, DNV, EU MRV, EconDB | Lloyd's | name, owner, operator, call sign, build year, builder | - | P458, P8047, P587 |
 | 9437385 | Seaspan Loncomilla | Q84262112 | RINA (Delivered) | PSIX, EconDB | DNV, Lloyd's | name, MMSI, owner, operator, build year | - | P458, P8047, P1093, P2317, P2043, P176, P4519 |
-| 9305570 | Shanghai | Q1024166 | NV, NV | ship-db, GISIS | Lloyd's | owner | - | P587, P1093 |
+| 9305570 | Shanghai | Q1024166 | NV, NV | ship-db, GISIS, ITU | Lloyd's | owner | - | P1093 |
 | 9322322 | Shekou Star | Q83488955 | LRS (Delivered) | PSIX, ITU, ship-db, GISIS | DNV | owner, operator | - | P458, P2317, P2043, P176 |
 | 9461491 | Shenzhen | Q83632016 | BV (Delivered), BV (Delivered) | PSIX, ITU, BV, ship-db, GISIS | DNV | owner | - | - |
-| 9673185 | Shinseto | Q117110270 | not in IACS | EconDB | PSIX, DNV, Lloyd's | name, owner, operator, call sign, build year | - | P458, P8047, P587, P176 |
-| 9209908 | Sinokor Niigata | Q117083040 | KR (Delivered), KR (Delivered) | KR | PSIX, DNV | name, owner, operator, call sign, build year | - | P458, P8047, P587, P176 |
-| 9366512 | Spirit Of Dubai | Q105766103 | ABS (Delivered) | PSIX, EU MRV, EconDB, ABS | DNV, Lloyd's | name, owner, build year, builder | - | P458, P8047, P587, P1093, P2317, P2043 |
-| 9634646 | St. John | Q117028107 | BV (Delivered) | PSIX, EU MRV, EconDB | DNV, Lloyd's | name, owner, operator, call sign, build year, builder | - | P458, P8047, P587 |
+| 9673185 | Shinseto | Q117110270 | not in IACS | EconDB, ITU | PSIX, DNV, Lloyd's | name, owner, operator, call sign, build year | - | P458, P8047, P176 |
+| 9209908 | Sinokor Niigata | Q117083040 | KR (Delivered), KR (Delivered) | KR, ITU | PSIX, DNV | name, owner, operator, call sign, build year | - | P458, P8047, P176 |
+| 9366512 | Spirit Of Dubai | Q105766103 | ABS (Delivered) | PSIX, EU MRV, EconDB, ABS, ITU | DNV, Lloyd's | name, owner, build year, builder | - | P458, P8047, P1093, P2317, P2043 |
+| 9634646 | St. John | Q117028107 | BV (Delivered) | PSIX, EU MRV, EconDB, ITU | DNV, Lloyd's | name, owner, operator, call sign, build year, builder | - | P458, P8047 |
 | 9242596 | Star Comet | Q83488881 | RINA (Delivered) | PSIX, EU MRV, GISIS | DNV | owner, operator, deadweight | - | P458, P2317, P176 |
 | 9754795 | STAR VOYAGER | Q143465343 | KR (Delivered), KR (Delivered) | KR | - | - (created in batch 95281) | - | - |
 | 9698381 | Sunny Calla | Q117111018 | ABS (Withdrawn), KR (Delivered), NKK (Withdrawn) | EconDB, KR | PSIX, DNV, Lloyd's, ClassNK, ABS | name, owner, operator, call sign, build year, builder | - | P458, P8047, P587 |
-| 9669639 | Sunny Iris | Q117110156 | KR (Withdrawn), NKK (Delivered) | none | PSIX, DNV, KR | name, owner, operator, call sign, build year, builder | - | P458, P8047, P587 |
-| 9450583 | Synergy Oakland | Q105767910 | NV | PSIX, DNV, EconDB | Lloyd's | name, owner, operator, build year, builder | - | P458, P8047, P587, P1093, P2317, P2043, P4519 |
-| 9196840 | Tampa I | Q83488297 | LRS (Delivered), LRS (Delivered) | Lloyd's, ship-db, GISIS | - | MMSI, owner | - | P458, P1093, P2043, P176 |
+| 9669639 | Sunny Iris | Q117110156 | KR (Withdrawn), NKK (Delivered) | ITU | PSIX, DNV, KR | name, owner, operator, call sign, build year, builder | - | P458, P8047 |
+| 9450583 | Synergy Oakland | Q105767910 | NV | PSIX, DNV, EconDB, ITU | Lloyd's | name, owner, operator, build year, builder | - | P458, P8047, P1093, P2317, P2043, P4519 |
+| 9196840 | Tampa I | Q83488297 | LRS (Delivered), LRS (Delivered) | Lloyd's, ship-db, GISIS, ITU | - | owner | - | P458, P1093, P2043, P176 |
 | 9675834 | Tampa Trader | Q117110350 | LRS (Delivered), LRS (Delivered) | PSIX, DNV, Lloyd's, EconDB | - | name, owner, operator, call sign, build year, builder | - | P458, P8047, P587 |
 | 8811651 | TAVRIYA 5 | Q117073381 | not in IACS | - | - | name, owner, operator, call sign, build year | - | P458, P8047, P587, P176 |
 | 9398462 | Tianjin | Q83632377 | ABS (Delivered), KR (Withdrawn), KR (Withdrawn) | PSIX, ITU, ship-db | DNV, KR | owner | - | P176 |
-| 9218650 | Torrance | Q83489284 | RINA (Delivered), RINA (Delivered) | ship-db, GISIS | Lloyd's | flag, MMSI, owner, call sign | - | P176 |
+| 9218650 | Torrance | Q83489284 | RINA (Delivered), RINA (Delivered) | ship-db, GISIS, ITU | Lloyd's | flag, owner, call sign | - | P176 |
 | 9968114 | TOYAMA TRADER | Q143457567 | KR (Delivered) | KR | PSIX, DNV | owner, operator, length, builder, deadweight | created in 95238 | - |
 | 9039028 | Tropic Tide | Q117080063 | BV | PSIX, EconDB | DNV, Lloyd's | name, owner, operator, call sign, build year, builder | - | P458, P8047, P587 |
-| 9625906 | Tzini | Q117027920 | BV (Delivered) | PSIX, EU MRV, EconDB | DNV, Lloyd's | name, owner, operator, call sign, build year, builder | - | P458, P8047, P587 |
+| 9625906 | Tzini | Q117027920 | BV (Delivered) | PSIX, EU MRV, EconDB, ITU | DNV, Lloyd's | name, owner, operator, call sign, build year, builder | - | P458, P8047 |
 | 9710220 | UASC Al Khor | Q84264112 | RINA (Delivered), RINA (Delivered), NV (Withdrawn), NV (Withdrawn) | PSIX, ITU, ship-db | DNV | name, owner, operator | - | P458, P2317, P176, P4519 |
-| 9628154 | VALOR | Q84263785 | NV (Delivered) | DNV | - | MMSI, owner, build year | - | P458, P8047, P1093, P2317, P2043, P176, P4519 |
+| 9628154 | VALOR | Q84263785 | NV (Delivered) | DNV, ITU | - | owner, build year | - | P458, P8047, P1093, P2317, P2043, P176, P4519 |
 | 9322334 | Vancouver Star (ex ZIM Vancouver) | created in 95020 | LRS (Delivered) | PSIX, ITU, ship-db, GISIS | DNV | owner, operator, call sign, length | created in 95020 | - |
 | 9629407 | Vega Sky | Q84253835 | NKK (Delivered) | none | PSIX, DNV | name, MMSI, owner, operator, build year, builder | - | P458, P8047, P1093, P2317, P2043, P4519 |
 | 9406180 | Vela | Q84262091 | NV (Delivered) | PSIX, ITU, DNV | - | owner, builder | - | - |
-| 9297606 | Visitor | Q84260697 | NV | PSIX, DNV, EU MRV | - | name, MMSI, owner, build year | - | P458, P8047, P137, P1093, P2317, P2043, P176, P4519 |
+| 9297606 | Visitor | Q84260697 | NV | PSIX, DNV, EU MRV, ITU | - | name, owner, build year | - | P458, P8047, P137, P1093, P2317, P2043, P176, P4519 |
 | 9329590 | VOSTOCHNY VOYAGER | Q143457548 | KR (Delivered), KR (Delivered) | KR | PSIX, DNV | owner, operator, length, builder, deadweight | created in 95238 | - |
 | 9430789 | Vulpecula | Q83641665 | NV (Delivered), NV (Delivered) | PSIX, ITU, DNV | - | owner, builder | - | - |
 | 9509803 | Warnow Boatswain | Q84262132 | NV (Delivered) | PSIX, DNV, EconDB, GISIS | Lloyd's | owner, operator, builder | - | P458, P1093, P2317, P2043, P4519 |
@@ -334,7 +334,7 @@ Still unreferenced on Wikidata, and why:
 | IMO (P458) | 84 | 0 | No register record for most items; ship-db covers only the ZIM ships already done in section 1b |
 | Length (P2043) | 60 | 2 | As for gross tonnage |
 | Deadweight (P4519) | 46 | 3 | As for gross tonnage |
-| MMSI (P587) | 44 | 0 | ITU and EconDB records have no retrieval date, so a reference can't be dated |
+| MMSI (P587) | 22 | 44 (batch 95292: 27 references to ITU, 17 new MMSIs from ITU) | 22 remain: 16 ships have no ITU record for their MMSI, and 6 have an ITU name that differs from the report (see reports/itu_mmsi_lookup.csv). The 44 use ITU's update date as the retrieval date |
 | Official name (P1448) | 15 | 0 | Register names don't match the official names on the items |
 | Operator (P137) | 8 | 0 | Operators are the user's call (ZIM rules) |
 | Owner (P127) | not counted | 0 | Owners are mostly single-ship companies, which the skill says not to add |
