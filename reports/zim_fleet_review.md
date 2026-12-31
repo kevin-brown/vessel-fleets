@@ -66,7 +66,7 @@ Where GISIS has a dated flag history for a ship, GISIS decides the flag, over sh
 | 9366471 | ZIM New Zealand | Liberia | Marshall Islands | GISIS decides: Liberia from 2022-01, Singapore 2016-02 to 2022-01, Marshall Islands 2007-09 to 2016-02. The Singapore and Marshall Islands statements already have GISIS references. The batch adds a GISIS reference to the Liberia statement |
 | 9431719 | ZIM Iberia | Antigua & Barbuda | Liberia | GISIS (IMO 9431719): Liberia from 2021-03 (current); Singapore and Germany both from 2018-07; Antigua and Barbuda and Germany both from 2009-04. The batch adds Liberia from 2021-03. The 2018-07 and 2009-04 pairs have the same start date, so the order is unknown and left for you. The Singapore statement on Wikidata has an unknown end |
 | 9461506 | ZIM Charleston | Hong Kong | Liberia | GISIS (IMO 9461506): Liberia from 2025-04 (current), Hong Kong 2021-11 to 2025-04, Marshall Islands 2017-06 to 2021-11, Panama 2011-01 to 2017-06. The batch adds the GISIS reference and dates to each period, replacing the unknown ends on Hong Kong and Marshall Islands |
-| 9699115 | ZIM Wilmington | Marshall Island | Singapore | GISIS (IMO 9699115): Singapore 2014-07, Marshall Islands 2016-08, Singapore 2024-07, then Singapore and Marshall Islands both from 2025-02. The current flag is open because the 2025-02 pair shares a start date. No Wikidata item exists, so nothing can be written until one is created |
+| 9699115 | ZIM Wilmington | Marshall Island | Singapore | GISIS (IMO 9699115): Singapore 2014-07, Marshall Islands 2016-08, Singapore 2024-07, then Singapore and Marshall Islands both from 2025-02. The current flag is open because the 2025-02 pair shares a start date. The Wikidata item is Q143390186, which has the IMO, ship class and Singapore flag only. Batch file reports/quickstatements_zim_three.txt adds the rest, and the flags are left open |
 | 9954151 | ZIM Danube | Norway | Portugal | GISIS (IMO 9954151): Portugal (MAR) from 2023-09. The batch adds this with the GISIS reference. The ship-db Norway is not used |
 | 9954163 | ZIM Ganges | Portugal (MAR) | Portugal | GISIS (IMO 9954163): Portugal (MAR) from 2023-12. The batch adds this with the GISIS reference |
 | 9954175 | ZIM Yangtze (Nestos) | Portugal (MAR) | Marshall Islands | GISIS (IMO 9954175): Malta from 2026-10 (current); Marshall Islands and Germany both from 2025-06; Portugal (MAR) and Germany both from 2024-02. The batch adds Malta from 2026-10. Wikidata has Liberia on this item with no start date and no reference, and GISIS does not list Liberia. The batch ends it at 2026-10. That end date is inferred from the start of the GISIS Malta period, not shown on GISIS. The 2024-02 to 2026-10 periods are open because of the shared dates |
@@ -188,7 +188,7 @@ ZIM Australia, New Zealand and Asia had ZIM operator lines written from the owne
 | 9973688 | ZIM Mackenzie | Q143390157 | not checked | MPC Container Ships ASA | Open. Item found by IMO search after the earlier check; operator not yet checked |
 | 9963229 | ZIM Gemini | Q143390169 | not checked | Solt Holding Liberia 29 S.A. | Open. Item found by IMO search after the earlier check; operator not yet checked |
 | 9963231 | ZIM Scorpio | Q143390175 | not checked | Solt Holding Liberia 30 S.A. | Open. Item found by IMO search after the earlier check; operator not yet checked |
-| 9699115 | ZIM Wilmington | Q143390186 | not checked | Mainstay LLC | Open. Item found by IMO search after the earlier check; operator not yet checked |
+| 9699115 | ZIM Wilmington | Q143390186 | ZIM operator added in reports/quickstatements_zim_three.txt | Mainstay LLC | Item exists; operator line written, not yet run |
 
 ### 2e. ZIM-named ships with no item
 
@@ -441,7 +441,7 @@ Columns: **Registers with a record** are the sources that returned a record for 
 | 9945473 | ZIM USA | Q143003005 | LRS (Delivered) | PSIX, ITU, ship-db, GISIS | DNV | owner, builder | - | - |
 | 9244922 | ZIM Vietnam | Q83488333 | NV | PSIX, ITU, DNV, ship-db | - | owner | - | P176 |
 | 9231808 | ZIM Virginia | Q52350963 | ABS (Delivered) | PSIX, ship-db | ITU, DNV | owner | - | P587, P458 |
-| 9699115 | ZIM Wilmington | none | ABS (Delivered) | PSIX, ITU, ship-db | DNV | all (no item) | - | - |
+| 9699115 | ZIM Wilmington (Q143390186) | item exists | ABS (Delivered) | PSIX, ITU, ship-db | DNV | see batch reports/quickstatements_zim_three.txt | - | - |
 
 ### 4b. Unreferenced statements by property
 
