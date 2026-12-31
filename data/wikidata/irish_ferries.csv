@@ -1,0 +1,6 @@
+fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
+Irish Ferries,Irish Ferries,Isle of Innisfree,8908466,210321000,France,2021,,1992,,,162,28838,,,https://www.wikidata.org/wiki/Q935964
+Irish Ferries,Irish Ferries,MS Isle of Inishmore,9142605,209093000,Cyprus,,,1996,,,182,34031,,,https://www.wikidata.org/wiki/Q11706355
+Irish Ferries,Irish Ferries,MV Ulysses,9214991,209952000,Cyprus,,,2001,,,209.02,50938,,,https://www.wikidata.org/wiki/Q506847
+Irish Ferries,Irish Ferries,Oscar Wilde,9364722,276672000,Cyprus,2025,,2007,,,186.00,36249,,,https://www.wikidata.org/wiki/Q133606
+Irish Ferries,Irish Ferries,MV W.B. Yeats,9809679,,Cyprus,,,2018,,,194,50400,,,https://www.wikidata.org/wiki/Q50144027

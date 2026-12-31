@@ -1,9 +1,6 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
-United States Navy,United States Navy,SS Black Osprey,2216012,,,,,,,,,,,,https://www.wikidata.org/wiki/Q11705866
-United States Navy,United States Navy,Seisho Maru,2217547,,,,,,,,,,,,https://www.wikidata.org/wiki/Q7446943
 United States Navy,United States Navy,SS West Cheswald,2218797,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q7394530
 United States Navy,United States Navy,SS Papoose,2226583,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q7394180
-United States Navy,United States Navy,SS Hat Creek,5015062,,United States,,,1943,,,159.6,,,,https://www.wikidata.org/wiki/Q7393791
 United States Navy,United States Navy,SS Sackett's Harbor,5017462,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q7394313
 United States Navy,United States Navy,SS Bessemer Victory,5043162,,,,,1945,,,138.8,,,,https://www.wikidata.org/wiki/Q7393255
 United States Navy,United States Navy,USS Acontius,5061035,,,,,,,,,,,,https://www.wikidata.org/wiki/Q7867012
@@ -24,7 +21,6 @@ United States Navy,United States Navy,SS Keystone State,6605022,366565000,United
 United States Navy,United States Navy,Kennedy,6621662,338919000,United States,,,1967,,,164,13886,,,https://www.wikidata.org/wiki/Q7671785
 United States Navy,United States Navy,Schooner Black Douglas,6915946,242890000,Morocco,,,,,,,,,,https://www.wikidata.org/wiki/Q7432739
 United States Navy,United States Navy,SS Cape Mohican,7223314,366386000,United States,,,1973,,,266.99,,,,https://www.wikidata.org/wiki/Q7393327
-United States Navy,United States Navy,GSF Explorer,7233292,,,,,1973,,,188.57,27686,,,https://www.wikidata.org/wiki/Q1564035
 United States Navy,United States Navy,USNS Gyre,7318999,,United States,,,1973,,,48.27,,,,https://www.wikidata.org/wiki/Q7866561
 United States Navy,United States Navy,USS Meeker County,7629893,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q7871686
 United States Navy,United States Navy,Camanche,7730692,,United States,1942,,1943,,,,,,,https://www.wikidata.org/wiki/Q5024924
@@ -43,7 +39,6 @@ United States Navy,United States Navy,Carolyn Chouest,8875384,366404000,United S
 United States Navy,United States Navy,FV Wizard,8992883,,United States,,,1945,,,,371,,,https://www.wikidata.org/wiki/Q5427351
 United States Navy,United States Navy,USS Thunderbolt,9067855,,United States,,,1995,,,51.8,400,,,https://www.wikidata.org/wiki/Q7874739
 United States Navy,United States Navy,USS Washtucna,9068304,,United States,,,,,,32.9,,,,https://www.wikidata.org/wiki/Q7875314
-United States Navy,United States Navy,Sea Slice,9113252,,United States,,,1996,,,29,249,,,https://www.wikidata.org/wiki/Q7440003
 United States Navy,United States Navy,Kellie Chouest,9132179,366331000,United States,,,1996,,,94.4878,2786,1656.715,,https://www.wikidata.org/wiki/Q6719676
 United States Navy,United States Navy,C-Champion,9132284,368227000,United States,,,1998,,,67.0558,2106,2188.632,,https://www.wikidata.org/wiki/Q6719329
 United States Navy,United States Navy,Transatlantic,9148520,366997520,Peru,,,1997,,,100.59,4276,5055,,https://www.wikidata.org/wiki/Q6720132
@@ -803,7 +798,6 @@ United States Navy,United States Navy,USS Magothy,,,United States,,,,,,,,,,https
 United States Navy,United States Navy,USS Marietta,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q7871536
 United States Navy,United States Navy,USS Mariner,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q7871544
 United States Navy,United States Navy,USS Mary,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q7871575
-United States Navy,United States Navy,USS Maui,,,United States,,,1917,,,152.7,9801,,,https://www.wikidata.org/wiki/Q7871611
 United States Navy,United States Navy,USS Merrimac,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q7871744
 United States Navy,United States Navy,USS Metomkin,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q7871766
 United States Navy,United States Navy,USS Michael Monsoor,,,United States,2019,,2019,,,,14564,,,https://www.wikidata.org/wiki/Q7871781

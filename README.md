@@ -26,7 +26,7 @@ Each pull prints the ships it added, removed (with the reason) and renamed, and 
 
 `uv run fleets list` lists the fleets.
 
-A ship is listed when its current `operator (P137)` is one of the fleet's Wikidata items. `owner (P127)` is ignored, so a ship its owner has chartered to someone else is not listed under the owner. Ships are left out once the operator statement has ended (`P582`) or is deprecated, or the ship has a retirement (`P730`) or demolition (`P576`) date. Future ships are left out too: those classed as a watercraft project or proposed entity with no completion, commissioning or service entry yet, and those with a build, service entry or operator start date still to come.
+A ship is listed when its current `operator (P137)` is one of the fleet's Wikidata items. `owner (P127)` is ignored, so a ship its owner has chartered to someone else is not listed under the owner. Ships are left out once the operator statement has ended (`P582`) or is deprecated, or the ship has a retirement (`P730`) or demolition (`P576`) date, or a ship breaking event (`P793`) with no later event. Future ships are left out too: those classed as a watercraft project or proposed entity with no completion, commissioning or service entry yet, and those with a build, service entry or operator start date still to come.
 
 **How it works:** one query to the Wikidata Query Service finds the candidates, and the Wikidata API supplies the details. Items are cached in `.cache/wikidata.sqlite` and only downloaded again after an edit, so the first pull of a large navy takes minutes and later ones are much quicker. Deleting the cache is safe. If Wikidata cannot be read, the CSV is left as it was.
 
@@ -94,7 +94,7 @@ A ship is listed when its current `operator (P137)` is one of the fleet's Wikida
 | Attica Group | `attica_group` | [Q4818342](https://www.wikidata.org/wiki/Q4818342), [Q885881](https://www.wikidata.org/wiki/Q885881), [Q1758918](https://www.wikidata.org/wiki/Q1758918), [Q3129859](https://www.wikidata.org/wiki/Q3129859), [Q295671](https://www.wikidata.org/wiki/Q295671) |
 | TUI Cruises | `tui_cruises` | [Q325780](https://www.wikidata.org/wiki/Q325780), [Q18636345](https://www.wikidata.org/wiki/Q18636345) |
 | Svitzer | `svitzer` | [Q10686364](https://www.wikidata.org/wiki/Q10686364) |
-| Boluda Towage | `boluda_towage` | [Q114508605](https://www.wikidata.org/wiki/Q114508605), [Q113458667](https://www.wikidata.org/wiki/Q113458667), [Q108187167](https://www.wikidata.org/wiki/Q108187167), [Q136311109](https://www.wikidata.org/wiki/Q136311109) |
+| Boluda Towage | `boluda_towage` | [Q108187167](https://www.wikidata.org/wiki/Q108187167), [Q113458667](https://www.wikidata.org/wiki/Q113458667), [Q114508605](https://www.wikidata.org/wiki/Q114508605) |
 | Fairplay Towage | `fairplay_towage` | [Q1393379](https://www.wikidata.org/wiki/Q1393379) |
 | Wan Hai Lines | `wan_hai` | [Q2547786](https://www.wikidata.org/wiki/Q2547786) |
 | X-Press Feeders | `x_press_feeders` | [Q26794611](https://www.wikidata.org/wiki/Q26794611) |
@@ -118,6 +118,8 @@ A ship is listed when its current `operator (P137)` is one of the fleet's Wikida
 | Grimaldi Lines | `grimaldi_lines` | [Q1546804](https://www.wikidata.org/wiki/Q1546804), [Q1057367](https://www.wikidata.org/wiki/Q1057367) |
 | Finnlines | `finnlines` | [Q1418246](https://www.wikidata.org/wiki/Q1418246) |
 | Minoan Lines | `minoan_lines` | [Q1759533](https://www.wikidata.org/wiki/Q1759533) |
+| Brittany Ferries | `brittany_ferries` | [Q2925773](https://www.wikidata.org/wiki/Q2925773) |
+| Irish Ferries | `irish_ferries` | [Q997355](https://www.wikidata.org/wiki/Q997355) |
 | Atlantic Container Line | `atlantic_container_line` | [Q756363](https://www.wikidata.org/wiki/Q756363) |
 | Wallenius Wilhelmsen | `wallenius_wilhelmsen` | [Q2090767](https://www.wikidata.org/wiki/Q2090767), [Q96414217](https://www.wikidata.org/wiki/Q96414217), [Q944620](https://www.wikidata.org/wiki/Q944620), [Q947372](https://www.wikidata.org/wiki/Q947372), [Q43453233](https://www.wikidata.org/wiki/Q43453233) |
 | Hyundai Glovis | `hyundai_glovis` | [Q5962598](https://www.wikidata.org/wiki/Q5962598) |

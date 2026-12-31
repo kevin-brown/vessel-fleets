@@ -1,0 +1,16 @@
+fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
+Brittany Ferries,Brittany Ferries,MV Musthika Kencana II,7108203,525015380,,,,1972,,,116.62,8181,,,https://www.wikidata.org/wiki/Q16219250
+Brittany Ferries,Brittany Ferries,Massalia,9006253,227273000,France,,,1992,,,161.45,27541,,,https://www.wikidata.org/wiki/Q141571150
+Brittany Ferries,Brittany Ferries,MV Barfleur,9007130,227289000,France,,,1992,,,166.65,20133,,,https://www.wikidata.org/wiki/Q3273204
+Brittany Ferries,Brittany Ferries,Norbay,9056595,310362000,Bermuda,,,1994,,,167,17464,,,https://www.wikidata.org/wiki/Q6718127
+Brittany Ferries,Brittany Ferries,GNV Spirit,9198927,226318000,France,,,2001,,,203.9,32728,,,https://www.wikidata.org/wiki/Q6719345
+Brittany Ferries,Brittany Ferries,Commodore Clipper,9201750,308094000,The Bahamas,,,1999,,,129,14000,,,https://www.wikidata.org/wiki/Q21756063
+Brittany Ferries,Brittany Ferries,Mont St Michel,9238337,227023100,France,,,2002,,,173.40,35586,,,https://www.wikidata.org/wiki/Q6719837
+Brittany Ferries,Brittany Ferries,MV Pont-Aven,9268708,228183600,France,,,2004,,,184.3,40859,,,https://www.wikidata.org/wiki/Q3273345
+Brittany Ferries,Brittany Ferries,IMO 9323704,9323704,512002959,The Bahamas,,,2005,,,124.90,13906,,,https://www.wikidata.org/wiki/Q1437508
+Brittany Ferries,Brittany Ferries,Armorique,9364980,228263700,France,,,2009,,,165,29468,,,https://www.wikidata.org/wiki/Q6719253
+Brittany Ferries,Brittany Ferries,Galicia,9856189,228392900,France,,,2020,,,214.5,41671,7700,,https://www.wikidata.org/wiki/Q104380377
+Brittany Ferries,Brittany Ferries,Salamanca,9867592,228408900,,,,2021,,,,,,,https://www.wikidata.org/wiki/Q111211498
+Brittany Ferries,Brittany Ferries,IMO 9886847,9886847,,France,,,2022,,,214.5,41716,,,https://www.wikidata.org/wiki/Q125962508
+Brittany Ferries,Brittany Ferries,Guillaume de Normandie,9946324,228457600,France,,,2024,,,194.7,41716,,,https://www.wikidata.org/wiki/Q139006746
+Brittany Ferries,Brittany Ferries,Saint-Malo,9946336,228457700,France,,,2024,,,194.7,36965,5178,,https://www.wikidata.org/wiki/Q131720673
