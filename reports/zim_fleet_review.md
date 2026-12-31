@@ -501,7 +501,7 @@ These are the 155 ships in section 5 without a GISIS record or GISIS search resu
 
 Five ships were left out of the earlier version of this table because their only gaps were fields GISIS had not shown. Call sign and build year were not in that check, so those five have not been re-checked and may now belong in the table.
 
-The Ship column uses the current name on the ship's register where it differs from the name previously shown: ABS, KR, RINA, BV, ClassNK, DNV and Lloyd's Register, from the register CSVs in `reports/`. Former names are not shown here. Wikidata may still carry the old name for some of these ships; that is a separate correction. The GISIS column links to each ship's GISIS page, in the form https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=<IMO>. The GISIS upload column names the upload screenshot where one exists: 28 of the 150 ships have one. Those rows stay in the table until the user confirms their values.
+The Ship column uses the current name on the ship's register where it differs from the name previously shown: ABS, KR, RINA, BV, ClassNK, DNV and Lloyd's Register, from the register CSVs in `reports/`. Former names are not shown here. Wikidata may still carry the old name for some of these ships; that is a separate correction. The GISIS column links to each ship's GISIS page, in the form https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=<IMO>. The GISIS upload column names the upload screenshot where one exists: 31 of the 150 ships have one. Those rows stay in the table until the user confirms their values.
 
 | # | IMO | Ship | Item | Fields GISIS could fill | Count | GISIS lookup | GISIS upload |
 |---|---|---|---|---|---|---|---|
@@ -525,9 +525,9 @@ The Ship column uses the current name on the ship's register where it differs fr
 | 18 | 9968114 | TOYAMA TRADER | none | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 9968114](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9968114) | 140.webp |
 | 19 | 9968918 | ELBTOWER | none | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 9968918](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9968918) | 141.webp |
 | 20 | 9973688 | MACKENZIE | none | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 9973688](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9973688) | 142.webp |
-| 21 | 9973690 | COLORADO | none | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 9973690](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9973690) |  |
-| 22 | 9974230 | MTT BANGKOK | none | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 9974230](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9974230) |  |
-| 23 | 9980708 | PEGASUS GLORY | none | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 9980708](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9980708) |  |
+| 21 | 9973690 | COLORADO | none | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 9973690](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9973690) | 143.webp |
+| 22 | 9974230 | MTT BANGKOK | none | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 9974230](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9974230) | 144.webp |
+| 23 | 9980708 | PEGASUS GLORY | none | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 9980708](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9980708) | 145.webp |
 | 24 | 9216987 | ZOI | Q84595025 | name, flag, MMSI, owner, build year | 5 | [search IMO 9216987](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9216987) |  |
 | 25 | 9403839 | PACIFIC TRADER | Q83571906 | name, MMSI, owner, call sign, build year | 5 | [search IMO 9403839](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9403839) |  |
 | 26 | 9127538 | Egy Future | Q84265715 | name, MMSI, owner, build year | 4 | [search IMO 9127538](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9127538) |  |
