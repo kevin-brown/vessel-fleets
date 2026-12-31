@@ -631,14 +631,14 @@ Ships on our list with ZIM in their name, where Wikidata has no current ZIM oper
 | 9954175 | ZIM Yangtze (Nestos) | Q138034855 | none | Elbconfidene GmbH & Co KG | In batch: ZIM 2024–2025, ship-db |
 | 9398450 | ZIM Rotterdam | Q83592471 | none | Pelican Maritime S347 Co. Ltd. (ZF Rotterdam LP per MRV) | In batch: ZIM from 2024, MRV 2024 |
 | 9218650 | ZIM Haifa / Torrance | Q83489284 | none | Klaipeda Maritime LLC | In batch: ZIM from 2021, no end, ship-db |
-| 9936525 | ZIM Bangkok | Q143390178 | not checked | Regional Container Lines Pte. | Open. Item created by batch 94920; operator not yet checked |
-| 9389708 | ZIM Monaco | Q143390153 | not checked | Continent Marine Inc. | Open. Item created by batch 94920; operator not yet checked |
-| 9963217 | ZIM Aries | Q143390165 | not checked | Solt Holding Liberia 28 S.A. | Open. Item created by batch 94920; operator not yet checked |
-| 9973690 | ZIM Colorado | Q143390160 | not checked | MPC Container Ships ASA | Open. Item created by batch 94920; operator not yet checked |
-| 9973688 | ZIM Mackenzie | Q143390157 | not checked | MPC Container Ships ASA | Open. Item created by batch 94920; operator not yet checked |
-| 9963229 | ZIM Gemini | Q143390169 | not checked | Solt Holding Liberia 29 S.A. | Open. Item created by batch 94920; operator not yet checked |
-| 9963231 | ZIM Scorpio | Q143390175 | not checked | Solt Holding Liberia 30 S.A. | Open. Item created by batch 94920; operator not yet checked |
-| 9699115 | ZIM Wilmington | Q143390186 | not checked | Mainstay LLC | Open. Item created by batch 94920; operator not yet checked |
+| 9936525 | ZIM Bangkok | Q143390178 | not checked | Regional Container Lines Pte. | Open. Item found by IMO search after the earlier check; operator not yet checked |
+| 9389708 | ZIM Monaco | Q143390153 | not checked | Continent Marine Inc. | Open. Item found by IMO search after the earlier check; operator not yet checked |
+| 9963217 | ZIM Aries | Q143390165 | not checked | Solt Holding Liberia 28 S.A. | Open. Item found by IMO search after the earlier check; operator not yet checked |
+| 9973690 | ZIM Colorado | Q143390160 | not checked | MPC Container Ships ASA | Open. Item found by IMO search after the earlier check; operator not yet checked |
+| 9973688 | ZIM Mackenzie | Q143390157 | not checked | MPC Container Ships ASA | Open. Item found by IMO search after the earlier check; operator not yet checked |
+| 9963229 | ZIM Gemini | Q143390169 | not checked | Solt Holding Liberia 29 S.A. | Open. Item found by IMO search after the earlier check; operator not yet checked |
+| 9963231 | ZIM Scorpio | Q143390175 | not checked | Solt Holding Liberia 30 S.A. | Open. Item found by IMO search after the earlier check; operator not yet checked |
+| 9699115 | ZIM Wilmington | Q143390186 | not checked | Mainstay LLC | Open. Item found by IMO search after the earlier check; operator not yet checked |
 
 ### 8b. No Wikidata item yet
 
@@ -837,7 +837,7 @@ Every ship in the 195-IMO fleet list, checked against its current Wikidata item 
 
 ### 9c. Ships with no Wikidata item
 
-Sixteen of the 32 ships with no item at the first check now have one: searched by IMO, they are in batch 94920 and the 2026 items listed in section 8. The 16 below have no item by IMO, and no item by name for the names searched. Name search (Wikidata label and alias) returned no ship match for these names. Four names failed on rate limits and need a retry. Matches for TOMBOY, SANTA MARINA, XIN AN and SPARROW were unrelated films, places or surnames.
+Sixteen of the 32 ships with no item at the first check now have one: searched by IMO, they now have items (section 8a lists the ZIM-named ones). The 16 below have no item by IMO, and no item by name for the names searched. Name search (Wikidata label and alias) returned no ship match for these names. Four names failed on rate limits and need a retry. Matches for TOMBOY, SANTA MARINA, XIN AN and SPARROW were unrelated films, places or surnames.
 
 | IMO | Ship | Search result | Next step |
 |---|---|---|---|
