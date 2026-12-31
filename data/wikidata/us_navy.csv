@@ -1,18 +1,11 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
-United States Navy,United States Navy,SS West Cheswald,2218797,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q7394530
-United States Navy,United States Navy,SS Papoose,2226583,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q7394180
-United States Navy,United States Navy,SS Sackett's Harbor,5017462,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q7394313
-United States Navy,United States Navy,SS Bessemer Victory,5043162,,,,,1945,,,138.8,,,,https://www.wikidata.org/wiki/Q7393255
-United States Navy,United States Navy,USS Acontius,5061035,,,,,,,,,,,,https://www.wikidata.org/wiki/Q7867012
-United States Navy,United States Navy,USNS Clarksburg,5075579,,,,,,,,138.8,,,,https://www.wikidata.org/wiki/Q11706323
-United States Navy,United States Navy,USNS Courier,5111062,,United States,,,1962,,,150.27,,,,https://www.wikidata.org/wiki/Q7866533
-United States Navy,United States Navy,USNS Milford,5135575,,United States,,,1945,,,138.8,,,,https://www.wikidata.org/wiki/Q11706321
 United States Navy,United States Navy,USNS Rollins,5150288,,United States,,,1945,,,138.8,,,,https://www.wikidata.org/wiki/Q7866701
 United States Navy,United States Navy,John B. Caddell,5173204,367010880,United States,,,1941,,,51,712,,,https://www.wikidata.org/wiki/Q6219861
 United States Navy,United States Navy,USNS Marine Adder,5224728,,United States,,,1945,,,159.4,,,,https://www.wikidata.org/wiki/Q7866605
 United States Navy,United States Navy,SS Marine Electric,5224833,,United States,,,1944,,,159.6,,,,https://www.wikidata.org/wiki/Q7394019
 United States Navy,United States Navy,MS Sunnhordland,5345065,259167000,United States,,,1943,,,57,1105,,,https://www.wikidata.org/wiki/Q1526963
 United States Navy,United States Navy,SS Antigua,5365467,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q16222767
+United States Navy,United States Navy,USS Otsego,5373878,,German Empire,,,,,,113.1,,,,https://www.wikidata.org/wiki/Q786453
 United States Navy,United States Navy,USS Mount Whitney,6191045,111853581,United States,1971,,1971,,,,,,,https://www.wikidata.org/wiki/Q1800244
 United States Navy,United States Navy,USNS Potomac,6504694,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q7866676
 United States Navy,United States Navy,USNS Henry Gibbins,6506551,,United States,,,1943,,,151.1,,,,https://www.wikidata.org/wiki/Q7866569
@@ -151,6 +144,7 @@ United States Navy,United States Navy,USS Benfold,,,United States,1996,,1996,,,,
 United States Navy,United States Navy,USS Michigan,,,United States,1982,,1982,,,170,,,,https://www.wikidata.org/wiki/Q1422734
 United States Navy,United States Navy,USS Ohio,,,United States,1981,,1981,,,,,,,https://www.wikidata.org/wiki/Q1422739
 United States Navy,United States Navy,USS Chung-Hoon,,,United States,2004,,2004,,,,,,,https://www.wikidata.org/wiki/Q1424070
+United States Navy,United States Navy,USS LSM-59,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q143309118
 United States Navy,United States Navy,USS Hopper,,,United States,1997,,1997,,,153.92,,,,https://www.wikidata.org/wiki/Q1443306
 United States Navy,United States Navy,USS Hampton,,,United States,1993,,1993,,,,,,,https://www.wikidata.org/wiki/Q1453075
 United States Navy,United States Navy,USS Kentucky,,,United States,1991,,1991,,,,,,,https://www.wikidata.org/wiki/Q1459982
@@ -572,7 +566,6 @@ United States Navy,United States Navy,USS Castine,,,,,,,,,,,,,https://www.wikida
 United States Navy,United States Navy,Tōfuku Maru,,,Japan,,,,,,,,,,https://www.wikidata.org/wiki/Q7813012
 United States Navy,United States Navy,USS Texas,,,United States,2006,,2005,,,,,,,https://www.wikidata.org/wiki/Q783637
 United States Navy,United States Navy,Tugboat Emily B,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q7851613
-United States Navy,United States Navy,USS General W. C. Gorgas,,,German Empire,,,,,,113.1,,,,https://www.wikidata.org/wiki/Q786453
 United States Navy,United States Navy,USAV Malvern Hill,,,,,,,,,,,,,https://www.wikidata.org/wiki/Q7865779
 United States Navy,United States Navy,USC&GS Arago,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q7865920
 United States Navy,United States Navy,USC&GS Carlile P. Patterson,,,United States,,,,,,,,,,https://www.wikidata.org/wiki/Q7865923

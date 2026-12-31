@@ -1,7 +1,7 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
 COSCO,COSCO Shipping Lines,Songyunhe,9160700,352153000,Panama,,,1998,,,182,16737,24237,,https://www.wikidata.org/wiki/Q117082474
 COSCO,COSCO Shipping Lines,Fengyunhe,9160712,357025000,Panama,,,1998,,,182,16737,24251,,https://www.wikidata.org/wiki/Q117082475
-COSCO,COSCO Shipping Lines,TAMPA I,9196840,,Liberia,,,2000,,,294,74661,,,https://www.wikidata.org/wiki/Q83488297
+COSCO,COSCO Shipping Lines,TAMPA I,9196840,,Liberia,,,2000,,,294,74661,81563,,https://www.wikidata.org/wiki/Q83488297
 COSCO,COSCO Shipping Lines,Qing Yun He,9214513,412148000,People's Republic of China,,,2000,,,179,20624,25645,,https://www.wikidata.org/wiki/Q117022842
 COSCO,COSCO Shipping Lines,COSCO Shanghai,9221097,,United Kingdom,,,2001,,,280,65531,,,https://www.wikidata.org/wiki/Q83583085
 COSCO,COSCO Shipping Lines,Areopolis,9222467,,Liberia,,,2000,,,207.44,25630,33694,,https://www.wikidata.org/wiki/Q84265910
