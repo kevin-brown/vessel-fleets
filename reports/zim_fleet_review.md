@@ -107,9 +107,6 @@ ZIM Australia, New Zealand and Asia had ZIM operator lines written from the owne
 
 | Ship | Code | IACS IMOs | Next step |
 |---|---|---|---|
-| STAR VOYAGER | SV1 | 9754795 (KR) and 9968334 (NKK) | Confirmed as 9754795 (stated by the user). KR record shows a container ship, Korea flag, built 2016. VesselFinder also matches 9754795. 9968334 is a bulk carrier (ClassNK, Panama, built 2024). |
-| VALOR | VQL | 9258179 (NV), 9628154 (NV) and 9993717 (BV) | Confirmed as 9628154 (stated by the user). DNV record shows a container ship, Malta flag, built 2013, Costamare-managed. VesselFinder also matches 9628154. 9258179 is a tanker (DNV, Liberia, 2004) and 9993717 a charter yacht (BV, Cayman Islands, 2025). |
-| MACKENZIE | ZB7 | 9973688 (NV) and 9703588 (BV) | Confirmed as 9973688 (stated by the user). DNV shows a container ship, Madeira flag, built 2024, 65,922 dwt, and ship-db lists it as ZIM Mackenzie. 9703588 is a different ship: a bulk carrier (BV, Liberia, 2016, Jasmine Shipping). IMO 9973688 has an item, Q143390157 (ZIM Mackenzie). |
 | GREEN VIEW | BWX | none | Try AIS, former names or the operator's list. |
 | HONOR GLORY | VSA | none | Try AIS, former names or the operator's list. |
 | JIA DE | ZFY | none | Try AIS, former names or the operator's list. |
@@ -144,7 +141,7 @@ EconDB lists 140 ships as operated by ZIM. 64 of them have IMOs and were checked
 
 ### 4a. Current status of every ship with an IMO
 
-196 ships have a confirmed IMO: the 195 on the fleet list and GSL Valerie (9315874). Checked live on 31 December, after batches 95238 and 95246: 194 of the 196 have a Wikidata item, and each has one item. Two still need creating (section 4c): **9122332 Phuc Hung**, which needs a new item because the item named Phuc Hung is IMO 9385568, a different ship; and **9730866 Santa Marina**, held until the name (INFINITY or Santa Marina) is decided. Batch 95238 created nine of the items, listed in section 4a with the batch as their source.
+198 ships have a confirmed IMO: the 195 on the fleet list, GSL Valerie (9315874), and VALOR (9628154) and STAR VOYAGER (9754795) from section 3a. Checked live on 31 December, after batches 95238 and 95246: 195 of the 198 have a Wikidata item, and each has one item. Three still need creating (section 4c): **9122332 Phuc Hung**, which needs a new item because the item named Phuc Hung is IMO 9385568, a different ship; and **9730866 Santa Marina**, held until the name (INFINITY or Santa Marina) is decided; and **9754795 STAR VOYAGER**, which has no item. Batch 95238 created nine of the items, listed in section 4a with the batch as their source.
 
 Columns: **Registers with a record** are the sources that returned a record for the ship. **Searched, no record** are sources that were searched and returned nothing, so they need no repeat. **Missing, not in batch** are Wikidata fields with no statement and no line in the batch. **In batch** are the fields the batch fills. **Unreferenced** are statements with no source. **IACS** is the class and status from the IACS list (section 4d). Sorted by name.
 
@@ -272,6 +269,7 @@ Columns: **Registers with a record** are the sources that returned a record for 
 | 9366512 | Spirit Of Dubai | Q105766103 | ABS (Delivered) | PSIX, EU MRV, EconDB, ABS | DNV, Lloyd's | name, owner, build year, builder | - | P458, P8047, P587, P1093, P2317, P2043 |
 | 9634646 | St. John | Q117028107 | BV (Delivered) | PSIX, EU MRV, EconDB | DNV, Lloyd's | name, owner, operator, call sign, build year, builder | - | P458, P8047, P587 |
 | 9242596 | Star Comet | Q83488881 | RINA (Delivered) | PSIX, EU MRV, GISIS | DNV | owner, operator, deadweight | - | P458, P2317, P176 |
+| 9754795 | STAR VOYAGER | none | KR (Delivered), KR (Delivered) | KR | - | all (no item) | - | - |
 | 9698381 | Sunny Calla | Q117111018 | ABS (Withdrawn), KR (Delivered), NKK (Withdrawn) | EconDB, KR | PSIX, DNV, Lloyd's, ClassNK, ABS | name, owner, operator, call sign, build year, builder | - | P458, P8047, P587 |
 | 9669639 | Sunny Iris | Q117110156 | KR (Withdrawn), NKK (Delivered) | none | PSIX, DNV, KR | name, owner, operator, call sign, build year, builder | - | P458, P8047, P587 |
 | 9450583 | Synergy Oakland | Q105767910 | NV | PSIX, DNV, EconDB | Lloyd's | name, owner, operator, build year, builder | - | P458, P8047, P587, P1093, P2317, P2043, P4519 |
@@ -283,6 +281,7 @@ Columns: **Registers with a record** are the sources that returned a record for 
 | 9039028 | Tropic Tide | Q117080063 | BV | PSIX, EconDB | DNV, Lloyd's | name, owner, operator, call sign, build year, builder | - | P458, P8047, P587 |
 | 9625906 | Tzini | Q117027920 | BV (Delivered) | PSIX, EU MRV, EconDB | DNV, Lloyd's | name, owner, operator, call sign, build year, builder | - | P458, P8047, P587 |
 | 9710220 | UASC Al Khor | Q84264112 | RINA (Delivered), RINA (Delivered), NV (Withdrawn), NV (Withdrawn) | PSIX, ITU, ship-db | DNV | name, owner, operator | - | P458, P2317, P176, P4519 |
+| 9628154 | VALOR | Q84263785 | NV (Delivered) | DNV | - | MMSI, owner, build year | - | P458, P8047, P1093, P2317, P2043, P176, P4519 |
 | 9322334 | Vancouver Star (ex ZIM Vancouver) | created in 95020 | LRS (Delivered) | PSIX, ITU, ship-db, GISIS | DNV | owner, operator, call sign, length | created in 95020 | - |
 | 9629407 | Vega Sky | Q84253835 | NKK (Delivered) | none | PSIX, DNV | name, MMSI, owner, operator, build year, builder | - | P458, P8047, P1093, P2317, P2043, P4519 |
 | 9406180 | Vela | Q84262091 | NV (Delivered) | PSIX, ITU, DNV | - | owner, builder | - | - |
@@ -366,18 +365,19 @@ Still unreferenced on Wikidata, and why:
 
 ### 4c. Lookups for ships with no item
 
-Two ships have no Wikidata item after batch 95238: 9122332 and 9730866. IACS gives a class for 9730866 (ABS); 9122332 has no IACS match. Register results come from the checks in sections 4a and 5. The KR and ABS results are from the screenshots. Ships that now have an item (the nine created in batch 95238 and the earlier ones) are not listed here; their results are in section 4a.
+Three ships have no Wikidata item: 9122332, 9730866 and 9754795. IACS gives a class for 9730866 (ABS) and 9754795 (KR); 9122332 has no IACS match. Register results come from the checks in sections 4a and 5. The KR and ABS results are from the screenshots. Ships that now have an item (the nine created in batch 95238 and the earlier ones) are not listed here; their results are in section 4a.
 
 | IMO | IACS (class, name) | Register results | Still needed |
 |---|---|---|---|
 | 9122332 | none | PSIX: VINASHIN LINER 1 (Viet Nam). The Wikidata item named Phuc Hung has IMO 9385568, a different ship | Class, owner, and whether the Wikidata name is the same ship |
+| 9754795 | KR, STAR VOYAGER | KR record: container ship, Korea flag, built 2016, Namsung Shipping Co., Busan yard. VesselFinder matches the same IMO | Item, owner, operator, MMSI, call sign |
 | 9730866 | ABS, Santa Marina (ABS name INFINITY) | ABS: Marshall Islands, owner Continent Maritime S.A., GT 17119, dwt 21512, built 2017-06-27 at CSBC Taiwan (hull 1052) | Name (INFINITY or Santa Marina), operator, MMSI |
 
 ClassNK gives flag, owner, manager and deadweight. Lloyd's gives flag and owner, but no manager or deadweight. Neither gives a builder. The Lloyd's pages were reached through its public search, which links to a restricted Class Direct record (classdirect.lr.org). Those records may need a login.
 
 ### 4d. IACS check
 
-All 196 ships with a confirmed IMO were checked against the IACS list (Equasis export, 17 December 2026). 189 are in the list with one or more class rows; 7 are not. Classes: NV 92, LRS 22, ABS 18, KR 20, NKK 18, BV 14, RINA 14, CCS 5, PRS 1. 55 ships have more than one class row (the full result is in the IACS column of section 4a).
+All 198 ships with a confirmed IMO were checked against the IACS list (Equasis export, 17 December 2026). 191 are in the list with one or more class rows; 7 are not. Classes: NV 93, LRS 22, ABS 18, KR 21, NKK 18, BV 14, RINA 14, CCS 5, PRS 1. 56 ships have more than one class row (the full result is in the IACS column of section 4a).
 
 | IMO | Ship | Result | Next step |
 |---|---|---|---|
@@ -408,7 +408,7 @@ Each row is one place to pull from. The ship list is the IMOs that have no looku
 | GISIS (user screenshots) | Names, flags, MMSI, owner, GT; decides flag conflicts | 155 ships with no GISIS screenshot yet; request IMOs in short lists | 155 |
 | Equasis (user login) | Flag and owner history where GISIS has no record | 9415985, 9395109, 9395020, 9395111, 9366457, 9414137, 9453365, 9216987, 9664275, 9450375, 9799915, 9307229, 9127538, 9293818, 9403839, 9936513, 9477359, 9326952, 9894648, 9634684, 9401075, 9619438, 9605279, 9299525, 9308003, 9744685, 9481520, 9144718, 9383297, 9437385, 9629407, 9297606, 9629419 | 33 |
 | ship-db (www.ship-db.de) | Dated names, owners, operators | Done for the 85 ZIM IMOs; no other pull planned | 0 |
-| Wikidata (fix, not a pull) | Ships with no item (after batch 95238 created nine items) | 9122332, 9730866 | 2 |
+| Wikidata (fix, not a pull) | Ships with no item | 9122332, 9730866, 9754795 | 3 |
 
 **ITU MARS note (31 December).** The 83 ITU records cover flag, MMSI and call sign. Comparing the latest ITU record with current Wikidata values gives these results:
 
