@@ -501,7 +501,7 @@ These are the 155 ships in section 5 without a GISIS record or GISIS search resu
 
 Five ships were left out of the earlier version of this table because their only gaps were fields GISIS had not shown. Call sign and build year were not in that check, so those five have not been re-checked and may now belong in the table.
 
-The Ship column uses the current name on the ship's register where it differs from the name previously shown: ABS, KR, RINA, BV, ClassNK, DNV and Lloyd's Register, from the register CSVs in `reports/`. Former names are not shown here. Wikidata may still carry the old name for some of these ships; that is a separate correction. The GISIS column links to each ship's GISIS page, in the form https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=<IMO>. The GISIS upload column names the upload screenshot where one exists: 21 of the 150 ships have one. Those rows stay in the table until the user confirms their values.
+The Ship column uses the current name on the ship's register where it differs from the name previously shown: ABS, KR, RINA, BV, ClassNK, DNV and Lloyd's Register, from the register CSVs in `reports/`. Former names are not shown here. Wikidata may still carry the old name for some of these ships; that is a separate correction. The GISIS column links to each ship's GISIS page, in the form https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=<IMO>. The GISIS upload column names the upload screenshot where one exists: 24 of the 150 ships have one. Those rows stay in the table until the user confirms their values.
 
 | # | IMO | Ship | Item | Fields GISIS could fill | Count | GISIS lookup | GISIS upload |
 |---|---|---|---|---|---|---|---|
@@ -515,9 +515,9 @@ The Ship column uses the current name on the ship's register where it differs fr
 | 8 | 9932933 | MARLA TIGER | none | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 9932933](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9932933) | 133.webp |
 | 9 | 9936525 | ZIM Bangkok | none | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 9936525](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9936525) | 134.webp |
 | 10 | 9938949 | ZHONG GU LAN ZHOU | none | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 9938949](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9938949) | 135.webp |
-| 11 | 9938951 | ZHONG GU XI AN | none | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 9938951](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9938951) |  |
-| 12 | 9941104 | XIN AN | none | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 9941104](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9941104) |  |
-| 13 | 9954187 | Mississippi | none | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 9954187](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9954187) |  |
+| 11 | 9938951 | ZHONG GU XI AN | none | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 9938951](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9938951) | 136.webp |
+| 12 | 9941104 | XIN AN | none | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 9941104](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9941104) | 137.webp |
+| 13 | 9954187 | Mississippi | none | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 9954187](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9954187) | 138.webp |
 | 14 | 9963217 | ZIM Aries | none | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 9963217](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9963217) | 36.png |
 | 15 | 9963229 | ZIM Gemini | none | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 9963229](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9963229) | 35.png |
 | 16 | 9963231 | ZIM Scorpio | none | name, flag, MMSI, owner, GT, call sign, build year | 7 | [search IMO 9963231](https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9963231) | 34.png |
