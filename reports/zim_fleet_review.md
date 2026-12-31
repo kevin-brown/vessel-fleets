@@ -4,58 +4,25 @@ Updated 30 December 2026. This report lists only the ships that still have missi
 
 Sources used: IACS vessels in class, DNV, US Coast Guard PSIX, ITU MARS, Bureau Veritas, Lloyd's Register, ABS, Korean Register, ClassNK, RINA, IMO GISIS (user upload), VesselFinder, EU MRV, Wikidata, and EconDB (user upload, used only to fill gaps and marked as a secondary source). Equasis is blocked this week.
 
-> **Status note (31 December):** Batches 95020 (269 commands), 95026 (26 commands, Wilmington, Vancouver and Sparrow) and 95027 (34 commands, the flag lines and the section 1a changes) have run, and verify finds every line on Wikidata. The report has five sections: open conflicts and decisions (1), ZIM operator calls (2), ships without an IMO (3), current status and IACS check (4), and data pulls (5). Sections that only recorded data now on Wikidata have been removed. Where the text says a line is "in the batch", "will follow" or "not yet", that was true before those batches ran.
+> **Status note (31 December):** Batches 95020 (269 commands), 95026 (26 commands, Wilmington, Vancouver and Sparrow) and 95027 (34 commands, the flag lines and the register figure changes) have run, and verify finds every line on Wikidata. The report has five sections: open conflicts and decisions (1), ZIM operator calls (2), ships without an IMO (3), current status and IACS check (4), and data pulls (5). Sections that only recorded data now on Wikidata have been removed. Where the text says a line is "in the batch", "will follow" or "not yet", that was true before those batches ran.
 
 ## 1. Open conflicts and decisions
 
-### 1a. Register figures that differ
-
-Decisions made for each figure, and their status. The Coast Guard (PSIX) figures were checked against the saved PSIX records,. Deadweight is the PSIX "Dead Weight" type in metric tons. The convention lengths are the PSIX "Convention" dimension in feet, converted to metres.
-
-Antwerp gross tonnage: Wikidata holds the Korean Register value (113980.00) and the Coast Guard value (114044) as two statements. The Korean Register value is kept, and no change is made. Antwerp deadweight: the Korean Register value (116440) is kept, and the Coast Guard figure (90269) is not added.
-
-The convention length is a separate P2043 statement, with the Coast Guard convention length in the reference title. It is written without a P1013 criterion, because the convention-length criterion item is not confirmed. Length overall (Q2358152) remains the criterion on the existing statements.
-
-| Ship | IMO | Field | Decision | Status |
-|---|---|---|---|---|
-| Antwerp | 9398448 | deadweight | Keep KR (116440) | No change |
-| Antwerp | 9398448 | gross tonnage | Keep KR (113980.00) | No change |
-| Ningbo | 9398400 | deadweight | Remove unsourced 108427; add CG 84500 | Done in 95027 |
-| Vela | 9406180 | deadweight | Both sourced, no change | No change |
-| ZIM Albatross | 9960540 | deadweight | Add CG 69000 | Done in 95027 |
-| ZIM Asia | 9464716 | deadweight | Remove unsourced 54308; add CG 52360 | Done in 95027 |
-| ZIM Coral | 9967964 | convention length | Add CG 266.82 | Done in 95027 |
-| ZIM Diamond | 9968047 | convention length | Add CG 266.82 | Done in 95027 |
-| ZIM Falcon | 9960514 | deadweight | Add CG 65275 | Done in 95027 |
-| ZIM Iberia | 9431719 | deadweight | Add CG 39272 | Done in 95027 |
-| ZIM Mount Blanc | 9931111 | deadweight | Add CG 81372 | Done in 95027 |
-| ZIM Mount Denali | 9931123 | convention length | Add CG 360.0 | Done in 95027 |
-| ZIM Mount Vinson | 9932531 | convention length | Add CG 360.0 | Done in 95027 |
-| ZIM New Zealand | 9366471 | deadweight | Remove unsourced 12900; add CG 12595 | Done in 95027 |
-| ZIM USA | 9945473 | convention length | No change | No change |
-| ZIM Vietnam | 9244922 | deadweight | Add CG 81208 | Done in 95027 |
-| EA Breeze | 9366512 | deadweight | Remove unsourced 12900; add ABS design 12900 and ABS freeboard 12485 | Done in 95027 |
-
-Open points from this table:
-
-- **EA Breeze:** the two ABS figures are added as two deadweight statements, each with its own reference title (design or freeboard). The ABS page itself is not saved in this review, so the figures are taken from the earlier notes. Check them against the ABS record. The Wikidata label is "Spirit Of Dubai", so the current name needs checking too.
-- **Convention lengths:** if you want a P1013 criterion on these, the item needs confirming. Until then the convention lengths stand alone without one.
-
-### 1b. Flags and names left for your decision
+### 1a. Flags and names left for your decision
 
 - **Flags left alone.** GISIS lists two flags with the same start date for DP World Rotterdam, Eco Ponente, Eco Zephyr, Carmel I, Rotterdam Trader and Star Comet. These look like a second register or a dual entry, and I could not tell which is the flag state, so the batch makes no flag change for them. Please say which flag to use for each.
 
 Open point: PSIX gives the name ZIM BARCELONA for IMO 9280835, which is Four Star. GISIS gives FOUR STAR for the same IMO. No name was added from PSIX. Please confirm which name to use.
 
-### 1c. Hong Kong flags and MMSIs in ship-db for 2023–24 ships
+### 1b. Hong Kong flags and MMSIs in ship-db for 2023–24 ships
 
 21 ships are listed in ship-db as Hong Kong, with MMSIs starting 477, but PSIX lists Singapore. They are ZIM Sammy Ofer, Mount Everest, Mount Blanc, Mount Rainier, Mount Kilimanjaro, Mount Olympus, Mount Fuji, Mount Elbrus, Mount Vinson, Amber, Coral, Emerald, Opal, Pearl, Sapphire, Topaz, Diamond, Jade, Jasper, Moonstone and Alexandrite.
 
 ship-db is a curated source. Its entries with end dates are reliable, but its current flag and MMSI are not dated and are not live data. So they cannot overrule PSIX or ITU, and they are not used as sources for flags or MMSIs. PSIX and GISIS decide these, and Equasis or MRV would settle the current flag if the GISIS pattern (Hong Kong until 2025, then Singapore) is confirmed.
 
-### 1d. Other flag conflicts in ship-db
+### 1c. Other flag conflicts in ship-db
 
-Where GISIS has a dated flag history for a ship, GISIS decides the flag, over ship-db and PSIX. Where two GISIS periods share a start date, the order is unknown, so those periods are left for you to decide (the rule in section 1b). The GISIS screenshots are checked by IMO.
+Where GISIS has a dated flag history for a ship, GISIS decides the flag, over ship-db and PSIX. Where two GISIS periods share a start date, the order is unknown, so those periods are left for you to decide (the rule in section 1a). The GISIS screenshots are checked by IMO.
 
 | IMO | Ship | ship-db | PSIX | Decision and status |
 |---|---|---|---|---|
@@ -63,14 +30,14 @@ Where GISIS has a dated flag history for a ship, GISIS decides the flag, over sh
 | 9699115 | ZIM Wilmington | Marshall Island | Singapore | GISIS (IMO 9699115): Singapore 2014-07, Marshall Islands 2016-08, Singapore 2024-07, then Singapore and Marshall Islands both from 2025-02. Open: the current flag, because the 2025-02 pair shares a start date. The MMSI and call sign wait on this too: GISIS and ABS say Singapore, while ITU and ship-db say Marshall Islands |
 | 9954175 | ZIM Yangtze (Nestos) | Portugal (MAR) | Marshall Islands | GISIS (IMO 9954175): Malta from 2026-10 (current) and the Liberia end at 2026-10 are in batch 95027. The 2026-10 end is inferred from the start of the GISIS Malta period, so check it. Open: Marshall Islands and Germany both from 2025-06, and Portugal (MAR) and Germany both from 2024-02, because the order of each pair is unknown |
 
-### 1e. Other conflicts in ship-db
+### 1d. Other conflicts in ship-db
 
 - **Gross tonnage:** PSIX is the value we use for ZIM Australia and ZIM America. ZIM Australia is 9,978 in ship-db and 10,308 in PSIX; Wikidata already has 10,308, sourced to PSIX. ZIM America is 74,661 in ship-db and 74,656 in PSIX, EconDB and DNV; Wikidata already has 74,656, sourced to GISIS and DNV, and the batch adds PSIX as a second source.
 - **Build year:** PSIX gives 1 year earlier for several ships, for example ZIM Savannah (2002 vs 2001) and ZIM Charleston (2011 vs 2010). ZIM Iberia has 0 in PSIX.
 - **Owner:** 13 differ, mostly ship-db giving the charter or operating company, for example ZIM Baltimore (ship-db MS "Bonaire" vs DNV Peran Maritime) and ZIM San Diego (Flamingo Navigation vs Korean Register ZIM San Diego LP).
-- **MMSI:** 33 differ. Most are the Hong Kong 477 MMSIs from 1c. The others are one-off spelling or history issues to check one by one.
+- **MMSI:** 33 differ. Most are the Hong Kong 477 MMSIs from 1b. The others are one-off spelling or history issues to check one by one.
 
-### 1f. Gaps ship-db can fill
+### 1e. Gaps ship-db can fill
 
 Where none of the register sources has the field, ship-db is the only source we have. Each value needs its ship-db page as its reference (a second source only where an existing value agrees).
 
@@ -84,13 +51,13 @@ Where none of the register sources has the field, ship-db is the only source we 
 
 The full list is in the reconciliation CSV and the ship-db detail CSV. Deadweight and build year need checking against PSIX before they are used, because PSIX and ship-db differ on several ships.
 
-### 1g. Next steps
+### 1f. Next steps
 
-1. Confirm the current flag and MMSI for the 21 ships in 1c from Equasis or MRV. Equasis is blocked, so the user's screenshots or MRV are the options.
+1. Confirm the current flag and MMSI for the 21 ships in 1b from Equasis or MRV. Equasis is blocked, so the user's screenshots or MRV are the options.
 2. Settle the charter facts for the 11 operator conflicts from public sources, and check the owner-based ZIM operator lines against them.
-3. Write second-source batch lines only for values that agree with an existing sourced statement, and new lines only for the gaps in 1f.
+3. Write second-source batch lines only for values that agree with an existing sourced statement, and new lines only for the gaps in 1e.
 
-### 1h. Name decisions for your call
+### 1g. Name decisions for your call
 
 Not added, for your decision:
 
@@ -430,7 +397,7 @@ Still unreferenced on Wikidata, and why:
 | Flag (P8047) | 75 | 4 (plus 2 new flags above) | Most items have no register record; flag periods need dates the registers don't give |
 | Gross tonnage (P1093) | 55 | 6 | Most items have no PSIX, Korean Register or DNV record |
 | Builder (P176) | 67 | 0 | Shipyard names need matching to shipyard items, which aren't mapped |
-| IMO (P458) | 84 | 0 | No register record for most items; ship-db covers only the ZIM ships already done in section 1c |
+| IMO (P458) | 84 | 0 | No register record for most items; ship-db covers only the ZIM ships already done in section 1b |
 | Length (P2043) | 60 | 2 | As for gross tonnage |
 | Deadweight (P4519) | 46 | 3 | As for gross tonnage |
 | MMSI (P587) | 44 | 0 | ITU and EconDB records have no retrieval date, so a reference can't be dated |
