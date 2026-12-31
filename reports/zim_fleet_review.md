@@ -80,6 +80,25 @@ Not added, for your decision:
 
 Not covered: about 60 items still have no current official name. Their only source is a current name from ship-db (now usable) or a register, and for most of them neither is on hand.
 
+### 1h. Wikidata changes since the 31 December pulls (merge from main)
+
+The merge from main brought in a new `data/wikidata/zim.csv` (52 lines changed). Some of the changes are ours: the batch 95032 deadweight lines (Torrance, ZIM Canada, Rotterdam) and the items created earlier for Wilmington, Sparrow, Aries, Gemini and Vancouver. Others were not in our batches. The nine ships below were checked against PSIX, using the tonnage and dimension records from `psix_new/tonnage.py`:
+
+| IMO | Ship | Field | Before | Now on Wikidata | PSIX | Status |
+|---|---|---|---|---|---|---|
+| 9244922 | ZIM Vietnam | deadweight | 101939 | 81208 | 81208 Dead Weight | Matches PSIX |
+| 9398400 | Ningbo | deadweight | 108427 | 84500 | 84500 Dead Weight | Matches PSIX |
+| 9960540 | ZIM Albatross | deadweight | 63055 | 69000 | 69000 Dead Weight | Matches PSIX |
+| 9366471 | ZIM New Zealand | deadweight | 12900 | 12595 | 12595 Dead Weight | Matches PSIX. PSIX names this IMO ERKAN K, so check the name history |
+| 9464716 | ZIM Asia | deadweight | 54308 | 52360 | 52360 Dead Weight | Matches PSIX |
+| 9967964 | ZIM Coral | length | 272 m | 266.82 m | 875.40 ft (266.8 m) | Matches PSIX |
+| 9968047 | ZIM Diamond | length | 271.98 m | 266.82 m | 875.40 ft (266.8 m) | Matches PSIX. Deadweight is 81593 on Wikidata against 81583 on PSIX: a 10 t difference, not yet changed |
+| 9931123 | ZIM Mount Denali | length | 366.08 m | 360.0 m | 1200.80 ft (366.0 m) | Does not match PSIX. Set back to 366.0 m or check the source of 360.0 |
+| 9932531 | ZIM Mount Vinson | length | 366.08 m | 360.0 m | 1201.00 ft (366.1 m) | Does not match PSIX. Same check as Denali |
+
+Also seen, not changed by the merge: ZIM Mount Denali deadweight 160978 against PSIX 160900, and ZIM Mount Vinson 161070 against PSIX 161002. Several labels were changed to capitals (for example NINGBO, SAN DIEGO, ANTWERP, TIANJIN, CHARLESTON, DANUBE, GANGES). Those labels were not in our batches. Whether to keep them is for you to decide.
+
+
 ## 2. ZIM operator calls
 
 ### 2a. Nine tracker ships still open
@@ -328,7 +347,7 @@ Columns: **Registers with a record** are the sources that returned a record for 
 | 9196840 | Tampa I | Q83488297 | LRS (Delivered), LRS (Delivered) | Lloyd's, ship-db, GISIS | - | ZIM operator, MMSI, owner, deadweight | - | P176, P1093, P2043, P458 |
 | 9675834 | Tampa Trader | Q117110350 | LRS (Delivered), LRS (Delivered) | PSIX, DNV, Lloyd's, EconDB | - | name, operator, owner, builder | - | P8047, P587, P458 |
 | 9398462 | Tianjin | Q83632377 | ABS (Delivered), KR (Withdrawn), KR (Withdrawn) | PSIX, ITU, ship-db | DNV | owner | - | P176 |
-| 9218650 | Torrance | Q83489284 | RINA (Delivered), RINA (Delivered) | ship-db, GISIS | Lloyd's | flag, MMSI, owner, deadweight | - | P176 |
+| 9218650 | Torrance | Q83489284 | RINA (Delivered), RINA (Delivered) | ship-db, GISIS | Lloyd's | flag, MMSI, owner | - | P176 |
 | 9968114 | TOYAMA TRADER | none | KR (Delivered) | none | PSIX, DNV | all (no item) | - | - |
 | 9039028 | Tropic Tide | Q117080063 | BV | PSIX, EconDB | DNV, Lloyd's | name, operator, owner, builder | - | P8047, P587, P458 |
 | 9625906 | Tzini | Q117027920 | BV (Delivered) | PSIX, EU MRV, EconDB | DNV, Lloyd's | name, operator, owner, builder | - | P8047, P587, P458 |
@@ -358,7 +377,7 @@ Columns: **Registers with a record** are the sources that returned a record for 
 | 9366445 | ZIM Australia | Q83637752 | LRS (Delivered) | PSIX, ITU, ship-db, GISIS | DNV | owner, builder | - | - |
 | 9395953 | ZIM Baltimore | Q84264551 | NV (Delivered), NV (Delivered) | PSIX, ITU, DNV, ship-db | - | owner | - | P176 |
 | 9936525 | ZIM Bangkok | none | NKK (Delivered) | PSIX, ship-db | ITU, DNV | all (no item) | - | - |
-| 9945485 | ZIM Canada | Q143003006 | LRS (Delivered) | PSIX, ITU, ship-db | DNV | owner, builder, deadweight | - | - |
+| 9945485 | ZIM Canada | Q143003006 | LRS (Delivered) | PSIX, ITU, ship-db | DNV | owner, builder | - | - |
 | 9389382 | ZIM China | Q84258118 | NV (Delivered) | PSIX, ITU, DNV, ship-db | - | - | - | - |
 | 9973690 | ZIM COLORADO | none | NV (Delivered) | PSIX, DNV, EconDB, ship-db | Lloyd's | all (no item) | - | - |
 | 9967964 | ZIM Coral | Q143002975 | NV (Delivered) | PSIX, DNV, ship-db | ITU | owner | - | - |
@@ -385,11 +404,11 @@ Columns: **Registers with a record** are the sources that returned a record for 
 | 9440837 | ZIM Pacific | Q84262001 | NV (Reinstated) | PSIX, ITU, DNV, ship-db | - | owner | - | P176 |
 | 9967990 | ZIM Pearl | Q143002982 | NV (Delivered) | PSIX, DNV, ship-db | ITU | owner | - | - |
 | 9318163 | Zim Qingdao | Q105764351 | LRS (Delivered), LRS (Delivered) | Lloyd's, ship-db, GISIS | - | operator, owner | name | P8047, P587, P176, P4519, P1093, P2043, P458 |
-| 9398450 | Zim Rotterdam | Q83592471 | KR (Delivered), KR (Delivered) | ship-db, GISIS | Lloyd's | MMSI, owner, deadweight | - | P8047, P176 |
+| 9398450 | Zim Rotterdam | Q83592471 | KR (Delivered), KR (Delivered) | ship-db, GISIS | Lloyd's | MMSI, owner | - | P8047, P176 |
 | 9968009 | ZIM Ruby | Q143002984 | NV (Delivered) | PSIX, DNV, ship-db, GISIS | ITU | owner | - | - |
 | 9931094 | ZIM Sammy Ofer | Q143002991 | NV (Delivered) | PSIX, DNV, ship-db | ITU | owner | - | - |
 | 9963231 | ZIM Scorpio | none | LRS (Delivered) | PSIX, ITU, ship-db | DNV | all (no item) | - | - |
-| 9960497 | ZIM Sparrow | none | NV (Delivered) | PSIX, ITU, DNV, ship-db | - | all (no item) | - | - |
+| 9960497 | ZIM Sparrow | Q143414463 (item exists; flag Liberia, built 2023, dwt 62890 now on Wikidata) | NV (Delivered) | PSIX, ITU, DNV, ship-db | - | owner, builder | - | - |
 | 9968035 | ZIM Spinel | Q143002987 | NV (Delivered) | PSIX, DNV, ship-db, GISIS | ITU | owner | - | - |
 | 9968023 | ZIM Topaz | Q143002985 | NV (Delivered) | PSIX, DNV, ship-db | ITU | owner | - | - |
 | 9945473 | ZIM USA | Q143003005 | LRS (Delivered) | PSIX, ITU, ship-db, GISIS | DNV | owner, builder | - | - |
@@ -482,7 +501,7 @@ Each row is one place to pull from. The ship list is the IMOs that have no looku
 | GISIS (user screenshots) | Names, flags, MMSI, owner, GT; decides flag conflicts | 155 ships with no GISIS screenshot yet; request IMOs in short lists | 155 |
 | Equasis (user login) | Flag and owner history where GISIS has no record | 9415985, 9395109, 9395020, 9395111, 9366457, 9414137, 9453365, 9216987, 9664275, 9450375, 9799915, 9307229, 9127538, 9293818, 9403839, 9936513, 9477359, 9326952, 9894648, 9634684, 9401075, 9619438, 9605279, 9299525, 9308003, 9744685, 9481520, 9144718, 9383297, 9437385, 9629407, 9297606, 9629419 | 33 |
 | ship-db (www.ship-db.de) | Dated names, owners, operators | Done for the 85 ZIM IMOs; no other pull planned | 0 |
-| Wikidata (fix, not a pull) | Ships with no item | 1100637, 1020629, 9968918, 1100649, 9967043, 9923968, 7801855, 9932933, 9954187, 9974230, 9827334, 9980708, 9122332, 9164603, 9730866, 9968114, 9322334, 9329590, 1132290, 9941104, 9938949, 9938951, 9963217, 9936525, 9973690, 9963229, 9973688, 9389708, 9963231, 9960497, 9699115 | 31 |
+| Wikidata (fix, not a pull) | Ships with no item | 1100637, 1020629, 9968918, 1100649, 9967043, 9923968, 7801855, 9932933, 9954187, 9974230, 9827334, 9980708, 9122332, 9164603, 9730866, 9968114, 9329590, 1132290, 9941104, 9938949, 9938951, 9936525, 9973690, 9973688, 9389708 | 25 |
 
 **ITU MARS note (31 December).** The 83 ITU records cover flag, MMSI and call sign. Comparing the latest ITU record with current Wikidata values gives these results:
 
