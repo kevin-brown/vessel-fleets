@@ -31,12 +31,12 @@ Open point: PSIX gives the name ZIM BARCELONA for IMO 9280835, which is Four Sta
 
 ### 1g. Name decisions for your call
 
-Open, for your decision (the other ship-db name dates were added in batch 95258). Section 1c was removed; its two open points are below:
+Open, for your decision (the other ship-db name dates were added in batch 95258). Section 1c was removed; its open points are below:
 
 | IMO | Item | Wikidata now | Ship-db | Why |
 |---|---|---|---|---|
 | 9196840 | ZIM Tampa (Q83488297) | TAMPA I from 2024-07 (GISIS), and the undated duplicate is removed in batch 95258 | TAMPA I from 2025 | Start date: GISIS gives 2024-07 and ship-db 2025 (year only). Kept at 2024-07; confirm which to use |
-| 9699115 | ZIM Wilmington (Q143390186) | No MMSI or call sign on Wikidata | MARSHALL ISLANDS / Singapore (ITU and ship-db say Marshall Islands, GISIS and ABS say Singapore) | The flag periods match GISIS. Decide which MMSI and call sign to add, and their source (section 1c, formerly) |
+| 9699115 | ZIM Wilmington (Q143390186) | No MMSI or call sign on Wikidata. `reports/quickstatements_wilmington.txt` adds MMSI 563233800 and call sign 9V9990 (not yet run) | MARSHALL ISLANDS (ITU: MMSI 538007097, call sign V7EM7; ship-db agrees) | Flag is Singapore from 2025-02 (GISIS, PSIX and ABS), so the MMSI and call sign follow it. GISIS gives both values; PSIX and ABS give call sign 9V9990 |
 | 9954175 | ZIM Yangtze (Nestos) (Q138034855) | Liberia statement removed in batch 95258 | Not applicable | Re-check the GISIS page that the removed Liberia statement cited (retrieved 2026-12-30); it does not show Liberia (section 1c, formerly) |
 
 Not covered: about 60 items still have no current official name. Their only source is a current name from ship-db (now usable) or a register, and for most of them neither is on hand.
