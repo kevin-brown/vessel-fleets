@@ -41,20 +41,20 @@ Where GISIS has a dated flag history for a ship, GISIS decides the flag, over sh
 
 Where none of the register sources has the field, ship-db is the only source we have. Each value needs its ship-db page as its reference (a second source only where an existing value agrees).
 
-The counts below are the ships where no register source has the field. Lines for deadweight and build year are in `reports/quickstatements_dw_year.txt` (26 commands, not yet run). Before writing, each value was checked against the PSIX record for the ship. Where PSIX agrees, the PSIX page is the reference. Where PSIX has no value, the ship-db page is the reference.
+The counts below are the ships where no register source has the field. Lines for deadweight and build year are in `reports/quickstatements_dw_year.txt` (37 commands, not yet run). Where PSIX and ship-db differ, the PSIX value is written, as instructed. Before writing, each value was checked against the PSIX record for the ship. Where PSIX agrees, the PSIX page is the reference. Where PSIX has no value, the ship-db page is the reference.
 
 | Field | Ships | Status |
 |---|---|---|
 | Builder / yard | 25 | Not written. Needs yard QIDs (lookup running in the background) |
 | Owner | 22 | Not written. Needs owner QIDs (lookup running in the background) |
-| Build year | 6 | 23 written in the batch file. 5 held, see below |
+| Build year | 6 | 28 written in the batch file, 23 from ship-db and PSIX agreement and 5 from PSIX where they differed |
 | MMSI | 2 | Not written. The ship-db MMSI is not a source for MMSI, so ITU or another source is needed |
-| Deadweight | 1 | 3 written in the batch file. 6 held, see below |
+| Deadweight | 1 | 9 written in the batch file, 3 where PSIX agrees or has no value and 6 from PSIX where they differed |
 
-Held because PSIX differs from ship-db, so the value needs a decision:
+Where PSIX and ship-db differ, the PSIX value is written:
 
-- **Deadweight:** ZIM Europe (67,902 ship-db, 54,622 PSIX), ZIM Tampa (81,594 vs 81,563), ZIM Rotterdam (116,499 vs 90,472), ZIM Aries and ZIM Gemini (67,632 vs 86,950 PSIX, which is the same value PSIX gives for ZIM Scorpio), ZIM Scorpio (86,950 vs 86,951).
-- **Build year:** MSC Matera VI (2002 vs 1999), ESL Mundra (2005 vs 2000), ZIM Tampa (2004 vs 2000), ZIM Luanda (2009 vs 2008), ZIM Savannah (2002 vs 2001).
+- **Deadweight:** ZIM Europe 54,622, ZIM Tampa 81,563, ZIM Rotterdam 90,472, ZIM Aries and ZIM Gemini 86,950, ZIM Scorpio 86,951. PSIX gives ZIM Aries and ZIM Gemini the same figure, which may be a copy between sister ships. Check it before the batch runs.
+- **Build year:** MSC Matera VI 1999, ESL Mundra 2000, ZIM Tampa 2000, ZIM Savannah 2001, ZIM Luanda 2008. The PSIX record for ZIM Luanda (IMO 9403229) is named JAMAICA, which is probably a former name. The IMO matches.
 
 The batch works from the gap on Wikidata, which is wider than the counts above: 28 of the 85 ZIM ship-db IMOs have no build year on Wikidata, and 9 have no deadweight. The full ship list is in the ship-db detail CSV.
 
