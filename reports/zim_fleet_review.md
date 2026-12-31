@@ -67,7 +67,7 @@ The batch works from the gap on Wikidata, which is wider than the counts above: 
 3. Write second-source batch lines only for values that agree with an existing sourced statement, and new lines only for the gaps in 1e.
 4. Clean up Wikidata after the merge from main. The nine value changes brought in by the merge were sourced and are accepted. Still open: ZIM Vietnam, Albatross, Coral and Diamond keep the old DNV values as second statements beside the PSIX values. The Mount Denali and Mount Vinson length of 360.0 m is PSIX's convention length (1181.10 ft), not overall length (1200.80 ft and 1201.00 ft); the old DNV 366.08 m is still there. Deadweight also differs from PSIX: Denali 160978 against 160900, Vinson 161070 against 161002, and Diamond 81593 against 81583.
 5. Name case: `reports/quickstatements_name_title.txt` (28 commands, lint and preview clean) switches 14 names to title case. Not run yet.
-6. Batch 95020 MMSI qualifiers: 14 MMSI statements carry a run-date point-in-time qualifier (2026-12-30). `reports/mmsi_qualifier_fixes.txt` removes it; not yet run. XIAN FENG JU HE is fixed in batch 95238.
+6. Batch 95020 MMSI qualifiers: done. `reports/mmsi_qualifier_fixes.txt` ran as batch 95246 (14 of 14). Checked live: none of the 14 MMSI statements still has the run-date qualifier (2026-12-30). XIAN FENG JU HE was fixed in batch 95238.
 
 ### 1g. Name decisions for your call
 
