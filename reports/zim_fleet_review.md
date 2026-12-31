@@ -26,9 +26,9 @@ Where GISIS has a dated flag history for a ship, GISIS decides the flag, over sh
 
 | IMO | Ship | ship-db | PSIX | Decision and status |
 |---|---|---|---|---|
-| 9431719 | ZIM Iberia | Antigua & Barbuda | Liberia | Resolved by the same-month rule (batch 95238). Germany is a one-month period in 2009-04 and in 2018-07. Antigua and Barbuda runs 2009-04 to 2018-07, Singapore from 2018-07, and Liberia from 2021-03 (current). The Singapore statement on Wikidata has an unknown end; the start is added, the end is still open |
-| 9699115 | ZIM Wilmington | Marshall Island | Singapore | Resolved by the same-month rule (batch 95238): Singapore is current from 2025-02, and Marshall Islands is a one-month period in 2025-02. Still open: the MMSI and call sign. GISIS and ABS say Singapore, while ITU and ship-db say Marshall Islands |
-| 9954175 | ZIM Yangtze (Nestos) | Portugal (MAR) | Marshall Islands | GISIS (IMO 9954175): Portugal (MAR) 2024-02 to 2025-06, Marshall Islands 2025-06 to 2026-10, Malta from 2026-10 (current). Germany is a one-month period in 2024-02 and in 2025-06. Batch 95238 adds these. Open: the Liberia statement on Wikidata (end 2026-10, no start) is not in GISIS and conflicts with these periods |
+| 9431719 | ZIM Iberia | Antigua & Barbuda | Liberia | Resolved by the same-month rule (batch 95238). Germany is a one-month period in 2009-04 and in 2018-07. Antigua and Barbuda runs 2009-04 to 2018-07, Singapore from 2018-07 to 2021-03, and Liberia from 2021-03 (current). GISIS gives no Singapore end, so 2021-03 is taken from the start of the next period. Wikidata has an unknown end for Singapore; `reports/quickstatements_gisis_dates.txt` replaces it with 2018-07 to 2021-03 (not yet run) |
+| 9699115 | ZIM Wilmington | Marshall Island | Singapore | Resolved by the same-month rule (batch 95238): Singapore is current from 2025-02, and Marshall Islands is a one-month period in 2025-02. Every period already matches GISIS on Wikidata, so no date change is needed. Still open: the MMSI and call sign. GISIS and ABS say Singapore, while ITU and ship-db say Marshall Islands |
+| 9954175 | ZIM Yangtze (Nestos) | Portugal (MAR) | Marshall Islands | GISIS (IMO 9954175): Portugal (MAR) 2024-02 to 2025-06, Marshall Islands 2025-06 to 2026-10, Malta from 2026-10 (current). Germany is a one-month period in 2024-02 and in 2025-06. Wikidata already has these periods (batch 95238). `reports/quickstatements_gisis_dates.txt` removes the Liberia statement on Wikidata (end 2026-10, no start), which GISIS does not show. That statement cites a GISIS page retrieved 2026-12-30, so re-check that page before running the batch |
 
 ### 1d. Other conflicts in ship-db
 
@@ -37,37 +37,15 @@ Where GISIS has a dated flag history for a ship, GISIS decides the flag, over sh
 - **Owner:** 13 differ, mostly ship-db giving the charter or operating company, for example ZIM Baltimore (ship-db MS "Bonaire" vs DNV Peran Maritime) and ZIM San Diego (Flamingo Navigation vs Korean Register ZIM San Diego LP).
 - **MMSI:** 33 differ. Most are the Hong Kong 477 MMSIs from 1b. The others are one-off spelling or history issues to check one by one.
 
-### 1e. Gaps ship-db can fill
-
-Where none of the register sources has the field, ship-db is the only source we have. Each value needs its ship-db page as its reference (a second source only where an existing value agrees).
-
-The counts below are the ships where no register source has the field. Lines for deadweight and build year are in `reports/quickstatements_dw_year.txt` (37 commands, batch 95032, run and verified: 37 on Wikidata, 0 not). Where PSIX and ship-db differ, the PSIX value is written, as instructed. Before writing, each value was checked against the PSIX record for the ship. Where PSIX agrees, the PSIX page is the reference. Where PSIX has no value, the ship-db page is the reference.
-
-| Field | Ships | Status |
-|---|---|---|
-| Builder / yard | 25 | 15 written in `reports/quickstatements_builders.txt` (ship-db page as reference). ZIM USA and ZIM Canada (Jiangsu New Yangzi Xinfu) and ZIM Sparrow (Zhoushan Changhong) are left out: no Wikidata yard item found for those yards |
-| Owner | 22 | Not written. Owner names do not match Wikidata labels exactly (0 of 81). Fuzzy search has checked 43 of 81 names, results in the scratch folder; 38 still to check. Many owners look like single-ship companies, which the rules exclude |
-| Build year | 6 | 28 written in the batch file, 23 from ship-db and PSIX agreement and 5 from PSIX where they differed |
-| MMSI | 2 | Not written. The ship-db MMSI is not a source for MMSI, so ITU or another source is needed |
-| Deadweight | 1 | 9 written in the batch file, 3 where PSIX agrees or has no value and 6 from PSIX where they differed |
-
-Where PSIX and ship-db differ, the PSIX value is written:
-
-- **Deadweight:** ZIM Europe 54,622, ZIM Tampa 81,563, ZIM Rotterdam 90,472, ZIM Aries and ZIM Gemini 86,950, ZIM Scorpio 86,951. PSIX gives ZIM Aries and ZIM Gemini the same figure, which may be a copy between sister ships. Check it before the batch runs.
-- **Build year:** MSC Matera VI 1999, ESL Mundra 2000, ZIM Tampa 2000, ZIM Savannah 2001, ZIM Luanda 2008. The PSIX record for ZIM Luanda (IMO 9403229) is named JAMAICA, which is probably a former name. The IMO matches.
-
-Builder QIDs were confirmed by you. For the Mihara yard (ZIM Thailand and ZIM Bangkok), Imabari Shipbuilding Hiroshima Shipyard (Q11484094) was used, the closest of five Imabari items; the other four were not checked against the yard's location.
-
-The batch works from the gap on Wikidata, which is wider than the counts above: 28 of the 85 ZIM ship-db IMOs have no build year on Wikidata, and 9 have no deadweight. The full ship list is in the ship-db detail CSV.
-
 ### 1f. Next steps
 
 1. Confirm the current flag and MMSI for the 21 ships in 1b from Equasis or MRV. Equasis is blocked, so the user's screenshots or MRV are the options.
 2. Settle the charter facts for the 11 operator conflicts from public sources, and check the owner-based ZIM operator lines against them.
-3. Write second-source batch lines only for values that agree with an existing sourced statement, and new lines only for the gaps in 1e.
+3. Write second-source batch lines only for values that agree with an existing sourced statement, and new lines only for the gaps in item 7.
 4. Clean up Wikidata after the merge from main. The nine value changes brought in by the merge were sourced and are accepted. Still open: ZIM Vietnam, Albatross, Coral and Diamond keep the old DNV values as second statements beside the PSIX values. The Mount Denali and Mount Vinson length of 360.0 m is PSIX's convention length (1181.10 ft), not overall length (1200.80 ft and 1201.00 ft); the old DNV 366.08 m is still there. Deadweight also differs from PSIX: Denali 160978 against 160900, Vinson 161070 against 161002, and Diamond 81593 against 81583.
-5. Name case: `reports/quickstatements_name_title.txt` (28 commands, lint and preview clean) switches 14 names to title case. Not run yet.
+5. Name case: The 14 names are now in title case. Done: batch 95219 ran it (104 of 104 with the builder lines), and all 14 names are live.
 6. Batch 95020 MMSI qualifiers: done. The batch file ran as batch 95246 (14 of 14) and was removed from `reports/` after the run. Checked live: none of the 14 MMSI statements still has the run-date qualifier (2026-12-30). XIAN FENG JU HE was fixed in batch 95238.
+7. Gaps from the ship-db field check (formerly section 1e): owners are not written for 22 ships. 43 of 81 names are checked, 38 are not, and many owners are single-ship companies, which the rules exclude. MMSI is not written for 2 ships, and ITU or another source is needed. Builders are left out for ZIM USA, ZIM Canada and ZIM Sparrow, because no Wikidata yard item was found. ZIM Aries and ZIM Gemini both have deadweight 86,950, which may be copied between sister ships; the check asked for before their batch ran is not confirmed.
 
 ### 1g. Name decisions for your call
 
