@@ -41,15 +41,22 @@ Where GISIS has a dated flag history for a ship, GISIS decides the flag, over sh
 
 Where none of the register sources has the field, ship-db is the only source we have. Each value needs its ship-db page as its reference (a second source only where an existing value agrees).
 
-| Field | Ships |
-|---|---|
-| Builder / yard | 25 |
-| Owner | 22 |
-| Build year | 6 |
-| MMSI | 2 |
-| Deadweight | 1 |
+The counts below are the ships where no register source has the field. Lines for deadweight and build year are in `reports/quickstatements_dw_year.txt` (26 commands, not yet run). Before writing, each value was checked against the PSIX record for the ship. Where PSIX agrees, the PSIX page is the reference. Where PSIX has no value, the ship-db page is the reference.
 
-The full list is in the reconciliation CSV and the ship-db detail CSV. Deadweight and build year need checking against PSIX before they are used, because PSIX and ship-db differ on several ships.
+| Field | Ships | Status |
+|---|---|---|
+| Builder / yard | 25 | Not written. Needs yard QIDs (lookup running in the background) |
+| Owner | 22 | Not written. Needs owner QIDs (lookup running in the background) |
+| Build year | 6 | 23 written in the batch file. 5 held, see below |
+| MMSI | 2 | Not written. The ship-db MMSI is not a source for MMSI, so ITU or another source is needed |
+| Deadweight | 1 | 3 written in the batch file. 6 held, see below |
+
+Held because PSIX differs from ship-db, so the value needs a decision:
+
+- **Deadweight:** ZIM Europe (67,902 ship-db, 54,622 PSIX), ZIM Tampa (81,594 vs 81,563), ZIM Rotterdam (116,499 vs 90,472), ZIM Aries and ZIM Gemini (67,632 vs 86,950 PSIX, which is the same value PSIX gives for ZIM Scorpio), ZIM Scorpio (86,950 vs 86,951).
+- **Build year:** MSC Matera VI (2002 vs 1999), ESL Mundra (2005 vs 2000), ZIM Tampa (2004 vs 2000), ZIM Luanda (2009 vs 2008), ZIM Savannah (2002 vs 2001).
+
+The batch works from the gap on Wikidata, which is wider than the counts above: 28 of the 85 ZIM ship-db IMOs have no build year on Wikidata, and 9 have no deadweight. The full ship list is in the ship-db detail CSV.
 
 ### 1f. Next steps
 
