@@ -172,7 +172,7 @@ Missing does not always mean it should be added: many tugs have no named vessel 
   - Q101822519 Svitzer Trimley → FORTITUDE (IMO 9001693)
   - Q83637868 Venus → SVITZER VENUS (IMO 9681053)
 - **DNV** knows one ship, IMO 9547855: DSG Titan, owned and managed by Doyle Shipping Group. Wikidata calls it Svitzer Nabi.
-- **RINA** has four new Greek-flag tugs (IMO 9957086, 9957098, 9965887, 9965899), owner Svitzer Hellas Maritime Company.
+- **RINA** has four new Greek-flag tugs (IMO 9957086, 9957098, 9965887, 9965899), owner Svitzer Hellas Maritime Company. All four were built in 2023 by Eregli at Zonguldak. Elmina and Evros have MTU engines (5120 kW), Kikonas and Orfeas Caterpillar (4200 kW). Full records and links are in `lookups/rina.csv`.
 - **US Coast Guard** returned 7 false matches: a US official number equals the IMO number. `registries.py uscg` does not filter these out and should be fixed. Many of its other records are years old.
 - **EU MRV** (2024 and 2025) has none of these ships.
 
@@ -614,7 +614,7 @@ In `reports/svitzer/`:
 | `lookups/wikidata.csv` | every ship-property statement on the items, with reference counts |
 | `lookups/iacs.csv` | all class rows for each IMO |
 | `lookups/dnv.csv` | DNV Vessel Register, hits only: every IMO was searched |
-| `lookups/rina.csv` | RINA Register Book, hits only: every IMO was searched |
+| `lookups/rina.csv` | RINA Register Book, hits only, with full records from your screenshots: every IMO was searched |
 | `lookups/abs.csv` | ABS ships awaiting a manual pull, with links |
 | `lookups/bv.csv` | Bureau Veritas, from your screenshots |
 | `lookups/irs.csv` | Indian Register of Shipping ship search, hits only: every IMO was checked against its list |
