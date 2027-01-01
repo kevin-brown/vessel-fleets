@@ -116,218 +116,220 @@ Covers all 210 ships in `data/wikidata/cosco.csv`, as pulled from `main` on 1 Ja
 
 Property numbers are in brackets after each name: operator P137, flag P8047, MMSI P587, call sign P2317, yard no. P617, builder P176, GT P1093, DWT P4519, TEU P1083, length P2043, beam P2049, speed P2052, port P532, official name P1448, service date P729, owner P127, class P31.
 
-| Ship | IMO | Wikidata | Missing | Unsourced |
-|---|---|---|---|---|
-| Areopolis | 9222467 | [Q84265910](https://www.wikidata.org/wiki/Q84265910) | MMSI (P587), TEU (P1083), speed (P2052), owner (P127) | call sign (P2317), yard no. (P617), builder (P176), GT (P1093), DWT (P4519), length (P2043), beam (P2049), port (P532), service date (P729), class (P31) |
-| Beijing | 9308508 | [Q5173862](https://www.wikidata.org/wiki/Q5173862) | TEU (P1083), speed (P2052), owner (P127) | call sign (P2317), builder (P176), port (P532), service date (P729) |
-| Caiyunhe | 9228758 | [Q117023107](https://www.wikidata.org/wiki/Q117023107) | port (P532), owner (P127) | MMSI (P587), yard no. (P617), builder (P176), service date (P729) |
-| COSCO Aden | 9484003 | [Q84262595](https://www.wikidata.org/wiki/Q84262595) | owner (P127) | beam (P2049), port (P532), service date (P729) |
-| COSCO Africa | 9345439 | [Q52376217](https://www.wikidata.org/wiki/Q52376217) | yard no. (P617), owner (P127) | builder (P176), port (P532), service date (P729) |
-| COSCO America | 9345427 | [Q52376205](https://www.wikidata.org/wiki/Q52376205) | yard no. (P617), owner (P127) | builder (P176), port (P532), service date (P729) |
-| COSCO Antwerp | 9246396 | [Q83575554](https://www.wikidata.org/wiki/Q83575554) | MMSI (P587), yard no. (P617), builder (P176), DWT (P4519), TEU (P1083), beam (P2049), speed (P2052), owner (P127) | call sign (P2317), GT (P1093), length (P2043), service date (P729), class (P31) |
-| COSCO Aqaba | 9518359 | [Q117025580](https://www.wikidata.org/wiki/Q117025580) | yard no. (P617), owner (P127) | service date (P729), class (P31) |
-| COSCO Ashdod | 9518335 | [Q117025578](https://www.wikidata.org/wiki/Q117025578) | yard no. (P617), owner (P127) | builder (P176), service date (P729), class (P31) |
-| COSCO Asia | 9345403 | [Q105765296](https://www.wikidata.org/wiki/Q105765296) | yard no. (P617), builder (P176), port (P532), owner (P127) | DWT (P4519), length (P2043), beam (P2049), service date (P729) |
-| COSCO Auckland | 9484261 | [Q84262597](https://www.wikidata.org/wiki/Q84262597) | owner (P127) | beam (P2049), port (P532), service date (P729) |
-| COSCO Belgium | 9516404 | [Q52379880](https://www.wikidata.org/wiki/Q52379880) | yard no. (P617), builder (P176), owner (P127) | port (P532), service date (P729) |
-| COSCO Boston | 9335173 | [Q52375920](https://www.wikidata.org/wiki/Q52375920) | owner (P127) | builder (P176), length (P2043), port (P532), service date (P729) |
-| COSCO Colombo | 9484285 | [Q84262602](https://www.wikidata.org/wiki/Q84262602) | owner (P127) | beam (P2049), port (P532), service date (P729), class (P31) |
-| COSCO Denmark | 9516478 | [Q83490957](https://www.wikidata.org/wiki/Q83490957) | yard no. (P617), builder (P176), owner (P127) | service date (P729) |
-| COSCO Durban | 9484297 | [Q84262603](https://www.wikidata.org/wiki/Q84262603) | owner (P127) | beam (P2049), port (P532), service date (P729) |
-| Cosco England | 9516428 | [Q52379894](https://www.wikidata.org/wiki/Q52379894) | yard no. (P617), builder (P176), owner (P127) | port (P532), service date (P729) |
-| COSCO Europe | 9345415 | [Q83570198](https://www.wikidata.org/wiki/Q83570198) | yard no. (P617), port (P532), owner (P127) | builder (P176), service date (P729) |
-| COSCO Excellence | 9472189 | [Q52379533](https://www.wikidata.org/wiki/Q52379533) | TEU (P1083), beam (P2049), speed (P2052), owner (P127) | builder (P176), service date (P729) |
-| COSCO Faith | 9472141 | [Q52379517](https://www.wikidata.org/wiki/Q52379517) | yard no. (P617), TEU (P1083), beam (P2049), speed (P2052), owner (P127) | builder (P176), port (P532), service date (P729) |
-| Cosco Fortune | 9472127 | [Q52379507](https://www.wikidata.org/wiki/Q52379507) | TEU (P1083), beam (P2049), speed (P2052), owner (P127) | builder (P176), service date (P729) |
-| COSCO Fos | 9484302 | [Q84262605](https://www.wikidata.org/wiki/Q84262605) | owner (P127) | beam (P2049), port (P532), service date (P729) |
-| Cosco France | 9516416 | [Q52379888](https://www.wikidata.org/wiki/Q52379888) | yard no. (P617), builder (P176), owner (P127) | service date (P729) |
-| COSCO Genoa | 9484326 | [Q84262606](https://www.wikidata.org/wiki/Q84262606) | owner (P127) | beam (P2049), port (P532), service date (P729) |
-| COSCO Haifa | 9484338 | [Q83640150](https://www.wikidata.org/wiki/Q83640150) | owner (P127) | yard no. (P617), port (P532), service date (P729) |
-| COSCO Hellas | 9308510 | [Q5173864](https://www.wikidata.org/wiki/Q5173864) | TEU (P1083), speed (P2052), owner (P127) | builder (P176), port (P532), service date (P729) |
-| COSCO Houston | 9484273 | [Q84262599](https://www.wikidata.org/wiki/Q84262599) | owner (P127) | DWT (P4519), beam (P2049), port (P532), service date (P729) |
-| Cosco Indonesia | 9448786 | [Q83632160](https://www.wikidata.org/wiki/Q83632160) | yard no. (P617), DWT (P4519), TEU (P1083), beam (P2049), speed (P2052), owner (P127) | builder (P176), service date (P729) |
-| COSCO Istanbul | 9484340 | [Q105769277](https://www.wikidata.org/wiki/Q105769277) | owner (P127) | yard no. (P617), port (P532), service date (P729) |
-| COSCO Italy | 9516454 | [Q52379900](https://www.wikidata.org/wiki/Q52379900) | yard no. (P617), builder (P176), owner (P127) | port (P532), service date (P729) |
-| COSCO Izmir | 9484508 | [Q105769285](https://www.wikidata.org/wiki/Q105769285) | owner (P127) | yard no. (P617), DWT (P4519), port (P532), service date (P729) |
-| Cosco Japan | 9448748 | [Q83631971](https://www.wikidata.org/wiki/Q83631971) | TEU (P1083), speed (P2052), owner (P127) | builder (P176), beam (P2049), service date (P729) |
-| COSCO Jeddah | 9484352 | [Q105769278](https://www.wikidata.org/wiki/Q105769278) | owner (P127) | yard no. (P617), port (P532), service date (P729) |
-| Cosco Kaohsiung | 9355563 | [Q52377384](https://www.wikidata.org/wiki/Q52377384) | yard no. (P617), builder (P176), owner (P127) | length (P2043), port (P532), official name (P1448), service date (P729) |
-| COSCO Kiku | 9247871 | [Q117103303](https://www.wikidata.org/wiki/Q117103303) | yard no. (P617), builder (P176), port (P532), owner (P127) | service date (P729), class (P31) |
-| COSCO Korea | 9448750 | [Q83639222](https://www.wikidata.org/wiki/Q83639222) | DWT (P4519), TEU (P1083), beam (P2049), speed (P2052), owner (P127) | builder (P176), port (P532), service date (P729) |
-| Cosco Malaysia | 9448774 | [Q86062331](https://www.wikidata.org/wiki/Q86062331) | yard no. (P617), speed (P2052), owner (P127) | builder (P176), DWT (P4519), TEU (P1083), length (P2043), beam (P2049), port (P532), official name (P1448), service date (P729) |
-| Cosco Netherlands | 9516430 | [Q83489287](https://www.wikidata.org/wiki/Q83489287) | yard no. (P617), builder (P176), owner (P127) | service date (P729) |
-| COSCO New York | 9335185 | [Q83632015](https://www.wikidata.org/wiki/Q83632015) | owner (P127) | builder (P176), port (P532), service date (P729) |
-| COSCO Oceania | 9334923 | [Q83632211](https://www.wikidata.org/wiki/Q83632211) | yard no. (P617), builder (P176), owner (P127) | port (P532), service date (P729) |
-| COSCO Pacific | 9355551 | [Q105765722](https://www.wikidata.org/wiki/Q105765722) | yard no. (P617), builder (P176), owner (P127) | port (P532), service date (P729) |
-| Cosco Philippines | 9448762 | [Q86062329](https://www.wikidata.org/wiki/Q86062329) | yard no. (P617), owner (P127) | builder (P176), DWT (P4519), TEU (P1083), length (P2043), beam (P2049), port (P532), official name (P1448), service date (P729) |
-| COSCO Piraeus | 9484364 | [Q143123665](https://www.wikidata.org/wiki/Q143123665) | MMSI (P587), yard no. (P617), service date (P729), owner (P127) | — |
-| COSCO Portugal | 9516466 | [Q83490575](https://www.wikidata.org/wiki/Q83490575) | yard no. (P617), builder (P176), owner (P127) | service date (P729) |
-| Cosco Prince Rupert | 9448803 | [Q83592432](https://www.wikidata.org/wiki/Q83592432) | yard no. (P617), TEU (P1083), beam (P2049), speed (P2052), port (P532), owner (P127) | builder (P176), service date (P729) |
-| COSCO Santos | 9484376 | [Q105769279](https://www.wikidata.org/wiki/Q105769279) | owner (P127) | yard no. (P617), DWT (P4519), port (P532), service date (P729) |
-| COSCO Sao Paulo | 9484388 | [Q105769280](https://www.wikidata.org/wiki/Q105769280) | owner (P127) | yard no. (P617), DWT (P4519), port (P532), service date (P729) |
-| COSCO Shanghai | 9221097 | [Q83583085](https://www.wikidata.org/wiki/Q83583085) | MMSI (P587), yard no. (P617), DWT (P4519), TEU (P1083), beam (P2049), speed (P2052), owner (P127) | builder (P176), length (P2043), service date (P729), class (P31) |
-| COSCO Shipping Alps | 9757864 | [Q83493255](https://www.wikidata.org/wiki/Q83493255) | owner (P127) | yard no. (P617), service date (P729) |
-| Cosco Shipping Andes | 9757888 | [Q83651959](https://www.wikidata.org/wiki/Q83651959) | owner (P127) | yard no. (P617), port (P532), service date (P729) |
-| COSCO Shipping Aquarius | 9789623 | [Q125258030](https://www.wikidata.org/wiki/Q125258030) | yard no. (P617), builder (P176), service date (P729), owner (P127) | — |
-| COSCO Shipping Argentina | 9945849 | [Q143123668](https://www.wikidata.org/wiki/Q143123668) | MMSI (P587), builder (P176), service date (P729), owner (P127) | — |
-| COSCO Shipping Aries | 9783497 | [Q83492965](https://www.wikidata.org/wiki/Q83492965) | yard no. (P617), builder (P176), owner (P127) | service date (P729) |
-| Cosco Shipping Azalea | 9785756 | [Q83493608](https://www.wikidata.org/wiki/Q83493608) | owner (P127) | yard no. (P617), port (P532), service date (P729) |
-| COSCO Shipping Brazil | 9945837 | [Q143123686](https://www.wikidata.org/wiki/Q143123686) | MMSI (P587), builder (P176), service date (P729), owner (P127) | — |
-| COSCO Shipping Camellia | 9785782 | [Q143123663](https://www.wikidata.org/wiki/Q143123663) | MMSI (P587), yard no. (P617), service date (P729), owner (P127) | — |
-| COSCO Shipping Capricorn | 9783514 | [Q83493177](https://www.wikidata.org/wiki/Q83493177) | yard no. (P617), builder (P176), owner (P127) | service date (P729) |
-| COSCO Shipping Carnation | 9945904 | [Q143123651](https://www.wikidata.org/wiki/Q143123651) | MMSI (P587), yard no. (P617), builder (P176), service date (P729), owner (P127) | — |
-| COSCO Shipping Chile | 9945887 | [Q143123676](https://www.wikidata.org/wiki/Q143123676) | MMSI (P587), yard no. (P617), builder (P176), service date (P729), owner (P127) | — |
-| Cosco Shipping Danube | 9731913 | [Q83651939](https://www.wikidata.org/wiki/Q83651939) | MMSI (P587), yard no. (P617), owner (P127) | service date (P729) |
-| Cosco Shipping Denali | 9757876 | [Q83648421](https://www.wikidata.org/wiki/Q83648421) | owner (P127) | yard no. (P617), port (P532), service date (P729) |
-| COSCO Shipping Galaxy | 9795634 | [Q136929228](https://www.wikidata.org/wiki/Q136929228) | yard no. (P617), owner (P127) | service date (P729), class (P31) |
-| COSCO Shipping Gemini | 9783526 | [Q83648424](https://www.wikidata.org/wiki/Q83648424) | owner (P127) | service date (P729) |
-| COSCO Shipping Himalayas | 9757840 | [Q83492888](https://www.wikidata.org/wiki/Q83492888) | owner (P127) | yard no. (P617), service date (P729) |
-| COSCO Shipping Jasmine | 9785768 | [Q143123660](https://www.wikidata.org/wiki/Q143123660) | MMSI (P587), yard no. (P617), service date (P729), owner (P127) | — |
-| COSCO Shipping Kilimanjaro | 9757852 | [Q84255107](https://www.wikidata.org/wiki/Q84255107) | owner (P127) | yard no. (P617), DWT (P4519), beam (P2049), service date (P729) |
-| COSCO Shipping Leo | 9783502 | [Q83493265](https://www.wikidata.org/wiki/Q83493265) | yard no. (P617), builder (P176), owner (P127) | port (P532), service date (P729) |
-| COSCO Shipping Libra | 9783538 | [Q83648427](https://www.wikidata.org/wiki/Q83648427) | owner (P127) | service date (P729) |
-| COSCO Shipping Lily | 9945928 | [Q143123653](https://www.wikidata.org/wiki/Q143123653) | MMSI (P587), yard no. (P617), builder (P176), service date (P729), owner (P127) | — |
-| COSCO Shipping Lotus | 9785811 | [Q143002608](https://www.wikidata.org/wiki/Q143002608) | yard no. (P617), service date (P729), owner (P127) | — |
-| COSCO Shipping Mexico | 9945863 | [Q143123688](https://www.wikidata.org/wiki/Q143123688) | MMSI (P587), yard no. (P617), builder (P176), service date (P729), owner (P127) | — |
-| Cosco Shipping Nebula | 9795622 | [Q83493340](https://www.wikidata.org/wiki/Q83493340) | owner (P127) | yard no. (P617), service date (P729) |
-| COSCO Shipping Orchid | 9785770 | [Q143123690](https://www.wikidata.org/wiki/Q143123690) | MMSI (P587), yard no. (P617), service date (P729), owner (P127) | — |
-| COSCO Shipping Panama | 9945916 | [Q143123681](https://www.wikidata.org/wiki/Q143123681) | MMSI (P587), yard no. (P617), builder (P176), service date (P729), owner (P127) | — |
-| COSCO Shipping Peony | 9785744 | [Q143123657](https://www.wikidata.org/wiki/Q143123657) | MMSI (P587), yard no. (P617), service date (P729), owner (P127) | — |
-| COSCO Shipping Peru | 9945875 | [Q143123674](https://www.wikidata.org/wiki/Q143123674) | MMSI (P587), yard no. (P617), builder (P176), service date (P729), owner (P127) | — |
-| Cosco Shipping Pisces | 9789647 | [Q83493578](https://www.wikidata.org/wiki/Q83493578) | yard no. (P617), builder (P176), owner (P127) | service date (P729) |
-| COSCO Shipping Planet | 9795660 | [Q104378072](https://www.wikidata.org/wiki/Q104378072) | owner (P127) | yard no. (P617), length (P2043), beam (P2049), service date (P729) |
-| COSCO Shipping Rhine | 9731951 | [Q101925008](https://www.wikidata.org/wiki/Q101925008) | yard no. (P617), owner (P127) | port (P532) |
-| Cosco Shipping Rose | 9785809 | [Q83493498](https://www.wikidata.org/wiki/Q83493498) | owner (P127) | yard no. (P617), service date (P729) |
-| COSCO Shipping Sagittarius | 9783473 | [Q63384636](https://www.wikidata.org/wiki/Q63384636) | owner (P127) | service date (P729) |
-| COSCO Shipping Sakura | 9785794 | [Q143002616](https://www.wikidata.org/wiki/Q143002616) | yard no. (P617), service date (P729), owner (P127) | — |
-| COSCO Shipping Scorpio | 9789635 | [Q83648431](https://www.wikidata.org/wiki/Q83648431) | yard no. (P617), owner (P127) | builder (P176), service date (P729) |
-| COSCO Shipping Seine | 9731949 | [Q104035969](https://www.wikidata.org/wiki/Q104035969) | yard no. (P617), owner (P127) | operator (P137), service date (P729), class (P31) |
-| COSCO Shipping Solar | 9795646 | [Q104378070](https://www.wikidata.org/wiki/Q104378070) | — | DWT (P4519), length (P2043), beam (P2049), service date (P729) |
-| COSCO Shipping Star | 9795658 | [Q104378071](https://www.wikidata.org/wiki/Q104378071) | owner (P127) | yard no. (P617), GT (P1093), DWT (P4519), length (P2043), beam (P2049), service date (P729), class (P31) |
-| COSCO Shipping Taurus | 9783459 | [Q83493063](https://www.wikidata.org/wiki/Q83493063) | owner (P127) | service date (P729) |
-| COSCO Shipping Thames | 9731937 | [Q143123692](https://www.wikidata.org/wiki/Q143123692) | MMSI (P587), yard no. (P617), service date (P729), owner (P127) | — |
-| COSCO Shipping Universe | 9795610 | [Q83493201](https://www.wikidata.org/wiki/Q83493201) | owner (P127) | yard no. (P617), port (P532), service date (P729) |
-| COSCO Shipping Uruguay | 9945851 | [Q143123671](https://www.wikidata.org/wiki/Q143123671) | MMSI (P587), builder (P176), service date (P729), owner (P127) | — |
-| COSCO Shipping Virgo | 9783461 | [Q83493137](https://www.wikidata.org/wiki/Q83493137) | owner (P127) | yard no. (P617), port (P532), service date (P729) |
-| COSCO Shipping Volga | 9731925 | [Q104035968](https://www.wikidata.org/wiki/Q104035968) | yard no. (P617), owner (P127) | GT (P1093), DWT (P4519), port (P532), service date (P729) |
-| COSCO Shipping Yangpu | 9945899 | [Q143123679](https://www.wikidata.org/wiki/Q143123679) | MMSI (P587), yard no. (P617), builder (P176), service date (P729), owner (P127) | — |
-| COSCO Spain | 9516442 | [Q52379896](https://www.wikidata.org/wiki/Q52379896) | owner (P127) | builder (P176), length (P2043), port (P532), service date (P729), class (P31) |
-| COSCO Surabaya | 9518347 | [Q117025579](https://www.wikidata.org/wiki/Q117025579) | yard no. (P617), owner (P127) | service date (P729), class (P31) |
-| COSCO Taicang | 9355575 | [Q83638049](https://www.wikidata.org/wiki/Q83638049) | yard no. (P617), builder (P176), DWT (P4519), port (P532), owner (P127) | service date (P729) |
-| COSCO Thailand | 9448798 | [Q52379238](https://www.wikidata.org/wiki/Q52379238) | yard no. (P617), DWT (P4519), TEU (P1083), beam (P2049), owner (P127) | builder (P176), length (P2043), port (P532), service date (P729), class (P31) |
-| COSCO Valencia | 9484390 | [Q105769281](https://www.wikidata.org/wiki/Q105769281) | owner (P127) | yard no. (P617), DWT (P4519), port (P532), service date (P729) |
-| COSCO Venice | 9484405 | [Q105769282](https://www.wikidata.org/wiki/Q105769282) | yard no. (P617), owner (P127) | DWT (P4519), port (P532), service date (P729) |
-| COSCO Vietnam | 9448815 | [Q83641795](https://www.wikidata.org/wiki/Q83641795) | yard no. (P617), TEU (P1083), beam (P2049), speed (P2052), port (P532), owner (P127) | builder (P176), service date (P729) |
-| COSCO Wellington | 9484417 | [Q105769283](https://www.wikidata.org/wiki/Q105769283) | owner (P127) | yard no. (P617), DWT (P4519), port (P532), service date (P729) |
-| CSCL Arctic Ocean | 9695169 | [Q30688907](https://www.wikidata.org/wiki/Q30688907) | owner (P127) | yard no. (P617), port (P532), official name (P1448), service date (P729) |
-| CSCL Asia | 9285976 | [Q2027712](https://www.wikidata.org/wiki/Q2027712) | owner (P127) | builder (P176), port (P532), official name (P1448), service date (P729) |
-| CSCL Atlantic Ocean | 9695145 | [Q52380781](https://www.wikidata.org/wiki/Q52380781) | owner (P127) | yard no. (P617), port (P532), service date (P729), class (P31) |
-| CSCL Autumn | 9645891 | [Q84263862](https://www.wikidata.org/wiki/Q84263862) | yard no. (P617), owner (P127) | length (P2043), beam (P2049), port (P532), service date (P729) |
-| CSCL Bohai Sea | 9645889 | [Q84263886](https://www.wikidata.org/wiki/Q84263886) | yard no. (P617), owner (P127) | length (P2043), beam (P2049), port (P532), service date (P729) |
-| CSCL East China Sea | 9645918 | [Q84263865](https://www.wikidata.org/wiki/Q84263865) | yard no. (P617), owner (P127) | beam (P2049), port (P532), service date (P729) |
-| CSCL Globe | 9695121 | [Q18018931](https://www.wikidata.org/wiki/Q18018931) | owner (P127) | yard no. (P617), GT (P1093), port (P532), official name (P1448), service date (P729) |
-| CSCL Indian Ocean | 9695157 | [Q30688904](https://www.wikidata.org/wiki/Q30688904) | owner (P127) | yard no. (P617), GT (P1093), port (P532), official name (P1448), service date (P729) |
-| CSCL Jupiter | 9467263 | [Q65441135](https://www.wikidata.org/wiki/Q65441135) | yard no. (P617), owner (P127) | service date (P729), class (P31) |
-| CSCL Mars | 9467287 | [Q52379445](https://www.wikidata.org/wiki/Q52379445) | owner (P127) | yard no. (P617), builder (P176), official name (P1448), service date (P729), class (P31) |
-| CSCL Mercury | 9467275 | [Q52379439](https://www.wikidata.org/wiki/Q52379439) | owner (P127) | yard no. (P617), GT (P1093), port (P532), official name (P1448), service date (P729), class (P31) |
-| CSCL Neptune | 9467316 | [Q84262450](https://www.wikidata.org/wiki/Q84262450) | yard no. (P617), owner (P127) | GT (P1093), DWT (P4519), length (P2043), beam (P2049), service date (P729), class (P31) |
-| CSCL Pacific Ocean | 9695133 | [Q52380776](https://www.wikidata.org/wiki/Q52380776) | owner (P127) | yard no. (P617), GT (P1093), port (P532), service date (P729), class (P31) |
-| CSCL Saturn | 9467299 | [Q52379448](https://www.wikidata.org/wiki/Q52379448) | owner (P127) | yard no. (P617), port (P532), official name (P1448), service date (P729), class (P31) |
-| CSCL South China Sea | 9645920 | [Q84263867](https://www.wikidata.org/wiki/Q84263867) | yard no. (P617), owner (P127) | port (P532), service date (P729) |
-| CSCL Spring | 9645853 | [Q84263881](https://www.wikidata.org/wiki/Q84263881) | yard no. (P617), owner (P127) | length (P2043), beam (P2049), port (P532), service date (P729) |
-| CSCL Star | 9466867 | [Q52379429](https://www.wikidata.org/wiki/Q52379429) | owner (P127) | yard no. (P617), builder (P176), GT (P1093), port (P532), official name (P1448), service date (P729), class (P31) |
-| CSCL Summer | 9645865 | [Q83631997](https://www.wikidata.org/wiki/Q83631997) | yard no. (P617), owner (P127) | length (P2043), port (P532), service date (P729) |
-| CSCL Uranus | 9467304 | [Q52379457](https://www.wikidata.org/wiki/Q52379457) | owner (P127) | yard no. (P617), builder (P176), service date (P729), class (P31) |
-| CSCL Venus | 9467251 | [Q52379437](https://www.wikidata.org/wiki/Q52379437) | owner (P127) | yard no. (P617), builder (P176), GT (P1093), port (P532), service date (P729) |
-| CSCL Winter | 9645877 | [Q84263884](https://www.wikidata.org/wiki/Q84263884) | owner (P127) | DWT (P4519), beam (P2049), port (P532), service date (P729) |
-| CSCL Yellow Sea | 9645906 | [Q84263863](https://www.wikidata.org/wiki/Q84263863) | yard no. (P617), owner (P127) | length (P2043), beam (P2049), port (P532), service date (P729) |
-| Fan Ya Guang Zhou | 9302580 | [Q105303472](https://www.wikidata.org/wiki/Q105303472) | owner (P127) | MMSI (P587), yard no. (P617), builder (P176), DWT (P4519), port (P532), service date (P729) |
-| Fan Ya Tian Jin | 9295359 | [Q117024674](https://www.wikidata.org/wiki/Q117024674) | yard no. (P617), port (P532), owner (P127) | MMSI (P587), service date (P729) |
-| Fei Yun He | 9223760 | [Q117023008](https://www.wikidata.org/wiki/Q117023008) | yard no. (P617), builder (P176), port (P532), owner (P127) | MMSI (P587), service date (P729) |
-| Fengyunhe | 9160712 | [Q117082475](https://www.wikidata.org/wiki/Q117082475) | yard no. (P617), port (P532), owner (P127) | MMSI (P587), builder (P176), service date (P729) |
-| Jinyunhe | 9228746 | [Q117023106](https://www.wikidata.org/wiki/Q117023106) | port (P532), owner (P127) | MMSI (P587), yard no. (P617), builder (P176), service date (P729) |
-| Lakonia | 9248679 | [Q83632238](https://www.wikidata.org/wiki/Q83632238) | MMSI (P587), TEU (P1083), speed (P2052), owner (P127) | yard no. (P617), builder (P176), GT (P1093), port (P532), service date (P729) |
-| Ling Yun He | 9223772 | [Q117023009](https://www.wikidata.org/wiki/Q117023009) | yard no. (P617), builder (P176), port (P532), owner (P127) | MMSI (P587), service date (P729) |
-| Miyunhe | 9228772 | [Q117023110](https://www.wikidata.org/wiki/Q117023110) | port (P532), owner (P127) | MMSI (P587), yard no. (P617), builder (P176), service date (P729) |
-| Qing Yun He | 9214513 | [Q117022842](https://www.wikidata.org/wiki/Q117022842) | yard no. (P617), port (P532), owner (P127) | MMSI (P587), service date (P729) |
-| Qiyunhe | 9228760 | [Q117023109](https://www.wikidata.org/wiki/Q117023109) | port (P532), owner (P127) | MMSI (P587), yard no. (P617), builder (P176), service date (P729) |
-| Seaspan Harmony | 9472177 | [Q52379529](https://www.wikidata.org/wiki/Q52379529) | TEU (P1083), beam (P2049), speed (P2052), owner (P127) | builder (P176), port (P532), service date (P729) |
-| Seaspan Hope | 9472165 | [Q52379523](https://www.wikidata.org/wiki/Q52379523) | yard no. (P617), TEU (P1083), beam (P2049), speed (P2052), owner (P127) | builder (P176), service date (P729) |
-| SHANGHAI | 9305570 | [Q1024166](https://www.wikidata.org/wiki/Q1024166) | TEU (P1083), speed (P2052), owner (P127) | yard no. (P617), GT (P1093), port (P532), service date (P729) |
-| Songyunhe | 9160700 | [Q117082474](https://www.wikidata.org/wiki/Q117082474) | yard no. (P617), port (P532), owner (P127) | MMSI (P587), builder (P176), service date (P729) |
-| TAMPA I | 9196840 | [Q83488297](https://www.wikidata.org/wiki/Q83488297) | yard no. (P617), TEU (P1083), beam (P2049), speed (P2052), port (P532), owner (P127) | builder (P176), GT (P1093), length (P2043), service date (P729), class (P31) |
-| Teng Yun He | 9223758 | [Q117023007](https://www.wikidata.org/wiki/Q117023007) | yard no. (P617), builder (P176), owner (P127) | MMSI (P587), service date (P729) |
-| Tian An He | 9400564 | [Q85981183](https://www.wikidata.org/wiki/Q85981183) | yard no. (P617), builder (P176), owner (P127) | DWT (P4519), port (P532), official name (P1448), service date (P729) |
-| Tian Bao He | 9390616 | [Q52378104](https://www.wikidata.org/wiki/Q52378104) | yard no. (P617), owner (P127) | MMSI (P587), builder (P176), port (P532), service date (P729) |
-| Tian Chang He | 9300324 | [Q105303324](https://www.wikidata.org/wiki/Q105303324) | owner (P127) | MMSI (P587), yard no. (P617), length (P2043), port (P532), service date (P729) |
-| Tian Fu He | 9437567 | [Q105767635](https://www.wikidata.org/wiki/Q105767635) | yard no. (P617), builder (P176), owner (P127) | MMSI (P587), DWT (P4519), port (P532), service date (P729) |
-| Tian Jin He | 9437531 | [Q86061184](https://www.wikidata.org/wiki/Q86061184) | yard no. (P617), builder (P176), owner (P127) | DWT (P4519), port (P532), official name (P1448), service date (P729) |
-| Tian Kang He | 9400576 | [Q85981188](https://www.wikidata.org/wiki/Q85981188) | yard no. (P617), builder (P176), owner (P127) | DWT (P4519), port (P532), official name (P1448), service date (P729) |
-| Tian Li He | 9400552 | [Q86059405](https://www.wikidata.org/wiki/Q86059405) | yard no. (P617), builder (P176), owner (P127) | port (P532), official name (P1448), service date (P729) |
-| Tian Long He | 9400538 | [Q83631883](https://www.wikidata.org/wiki/Q83631883) | yard no. (P617), builder (P176), owner (P127) | port (P532), service date (P729) |
-| Tian Qing He | 9437555 | [Q86061189](https://www.wikidata.org/wiki/Q86061189) | yard no. (P617), builder (P176), owner (P127) | DWT (P4519), port (P532), official name (P1448), service date (P729) |
-| Tian Sheng He | 9437543 | [Q86061186](https://www.wikidata.org/wiki/Q86061186) | yard no. (P617), builder (P176), owner (P127) | DWT (P4519), port (P532), official name (P1448), service date (P729) |
-| Tian Shun He | 9300312 | [Q105303321](https://www.wikidata.org/wiki/Q105303321) | owner (P127) | MMSI (P587), yard no. (P617), length (P2043), port (P532), service date (P729) |
-| Tian Xing He | 9400526 | [Q105767074](https://www.wikidata.org/wiki/Q105767074) | yard no. (P617), builder (P176), owner (P127) | MMSI (P587), DWT (P4519), port (P532), service date (P729) |
-| Tian Xiu He | 9400540 | [Q86059403](https://www.wikidata.org/wiki/Q86059403) | yard no. (P617), builder (P176), owner (P127) | DWT (P4519), port (P532), official name (P1448), service date (P729) |
-| Tian You | 9823625 | [Q97578340](https://www.wikidata.org/wiki/Q97578340) | TEU (P1083), speed (P2052), owner (P127) | operator (P137), yard no. (P617), builder (P176), service date (P729), class (P31) |
-| Tian Yun He | 9400514 | [Q105767073](https://www.wikidata.org/wiki/Q105767073) | yard no. (P617), builder (P176), owner (P127) | MMSI (P587), DWT (P4519), port (P532), service date (P729) |
-| Ulsan | 9243306 | [Q84260510](https://www.wikidata.org/wiki/Q84260510) | MMSI (P587), builder (P176), TEU (P1083), owner (P127) | GT (P1093), DWT (P4519), length (P2043), beam (P2049), port (P532), service date (P729) |
-| Volans | 9430777 | [Q84262096](https://www.wikidata.org/wiki/Q84262096) | MMSI (P587), builder (P176), TEU (P1083), speed (P2052), owner (P127) | GT (P1093), DWT (P4519), length (P2043), beam (P2049), port (P532), service date (P729), class (P31) |
-| Xin Bei Lun | 9309966 | [Q105321701](https://www.wikidata.org/wiki/Q105321701) | yard no. (P617), owner (P127) | MMSI (P587), port (P532), service date (P729) |
-| Xin Beijing | 9314246 | [Q8044473](https://www.wikidata.org/wiki/Q8044473) | owner (P127) | yard no. (P617), builder (P176), port (P532), service date (P729) |
-| Xin Cang Zhou | 9523093 | [Q117025648](https://www.wikidata.org/wiki/Q117025648) | yard no. (P617), builder (P176), port (P532), owner (P127) | MMSI (P587), service date (P729), class (P31) |
-| Xin Chang Sha | 9312559 | [Q83489388](https://www.wikidata.org/wiki/Q83489388) | yard no. (P617), port (P532), owner (P127) | official name (P1448), service date (P729) |
-| Xin Chang Shu | 9304813 | [Q83607213](https://www.wikidata.org/wiki/Q83607213) | yard no. (P617), owner (P127) | port (P532), service date (P729) |
-| Xin Chi Wan | 9304772 | [Q105321514](https://www.wikidata.org/wiki/Q105321514) | yard no. (P617), owner (P127) | MMSI (P587), port (P532), service date (P729) |
-| Xin Chong Qing | 9262118 | [Q117024080](https://www.wikidata.org/wiki/Q117024080) | yard no. (P617), port (P532), owner (P127) | MMSI (P587), service date (P729), class (P31) |
-| Xin Da Lian | 9234331 | [Q117023624](https://www.wikidata.org/wiki/Q117023624) | yard no. (P617), port (P532), owner (P127) | MMSI (P587), service date (P729), class (P31) |
-| Xin Da Yang Zhou | 9337949 | [Q83631262](https://www.wikidata.org/wiki/Q83631262) | owner (P127) | yard no. (P617), port (P532), service date (P729) |
-| Xin Dan Dong | 9312597 | [Q105333751](https://www.wikidata.org/wiki/Q105333751) | yard no. (P617), builder (P176), owner (P127) | MMSI (P587), length (P2043), port (P532), service date (P729) |
-| Xin Fang Cheng | 9309930 | [Q105321698](https://www.wikidata.org/wiki/Q105321698) | yard no. (P617), owner (P127) | MMSI (P587), length (P2043), port (P532), service date (P729) |
-| Xin Fei Zhou | 9337937 | [Q105765028](https://www.wikidata.org/wiki/Q105765028) | owner (P127) | MMSI (P587), yard no. (P617), port (P532), service date (P729) |
-| Xin Fu Zhou | 9304796 | [Q52375125](https://www.wikidata.org/wiki/Q52375125) | yard no. (P617), owner (P127) | MMSI (P587), port (P532), service date (P729) |
-| Xin Hai Kou | 9309954 | [Q105321700](https://www.wikidata.org/wiki/Q105321700) | yard no. (P617), owner (P127) | MMSI (P587), length (P2043), port (P532), service date (P729) |
-| Xin Hang Zhou | 9523017 | [Q117025643](https://www.wikidata.org/wiki/Q117025643) | yard no. (P617), builder (P176), port (P532), owner (P127) | MMSI (P587), service date (P729), class (P31) |
-| Xin Hong Kong | 9314222 | [Q83575873](https://www.wikidata.org/wiki/Q83575873) | owner (P127) | yard no. (P617), builder (P176), port (P532), service date (P729) |
-| Xin Huang Pu | 9310044 | [Q83639931](https://www.wikidata.org/wiki/Q83639931) | yard no. (P617), port (P532), owner (P127) | service date (P729) |
-| Xin Hui Zhou | 9523108 | [Q117025649](https://www.wikidata.org/wiki/Q117025649) | yard no. (P617), builder (P176), port (P532), owner (P127) | MMSI (P587), service date (P729), class (P31) |
-| Xin Lan Zhou | 9523031 | [Q117025645](https://www.wikidata.org/wiki/Q117025645) | yard no. (P617), builder (P176), port (P532), owner (P127) | MMSI (P587), service date (P729), class (P31) |
-| Xin Lian Yun Gang | 9234355 | [Q83626433](https://www.wikidata.org/wiki/Q83626433) | yard no. (P617), port (P532), owner (P127) | service date (P729), class (P31) |
-| Xin Los Angeles | 9307217 | [Q4053391](https://www.wikidata.org/wiki/Q4053391) | yard no. (P617), owner (P127) | service date (P729) |
-| Xin Mei Zhou | 9337925 | [Q83631986](https://www.wikidata.org/wiki/Q83631986) | yard no. (P617), port (P532), owner (P127) | service date (P729) |
-| Xin Nan Sha | 9310056 | [Q105333652](https://www.wikidata.org/wiki/Q105333652) | yard no. (P617), owner (P127) | MMSI (P587), length (P2043), port (P532), service date (P729) |
-| Xin Nan Tong | 9262132 | [Q83632012](https://www.wikidata.org/wiki/Q83632012) | MMSI (P587), yard no. (P617), owner (P127) | port (P532), service date (P729) |
-| Xin Ning Bo | 9270464 | [Q117024187](https://www.wikidata.org/wiki/Q117024187) | yard no. (P617), port (P532), owner (P127) | MMSI (P587), service date (P729), class (P31) |
-| Xin Ou Zhou | 9337913 | [Q105765027](https://www.wikidata.org/wiki/Q105765027) | yard no. (P617), owner (P127) | MMSI (P587), DWT (P4519), port (P532), service date (P729) |
-| Xin Pu Dong | 9270440 | [Q117024186](https://www.wikidata.org/wiki/Q117024186) | yard no. (P617), port (P532), owner (P127) | MMSI (P587), service date (P729), class (P31) |
-| Xin Qin Huang Dao | 9304784 | [Q26884315](https://www.wikidata.org/wiki/Q26884315) | port (P532), owner (P127) | MMSI (P587), service date (P729) |
-| Xin Qin Zhou | 9523005 | [Q117025642](https://www.wikidata.org/wiki/Q117025642) | yard no. (P617), builder (P176), port (P532), owner (P127) | MMSI (P587), service date (P729), class (P31) |
-| Xin Qing Dao | 9270452 | [Q52353549](https://www.wikidata.org/wiki/Q52353549) | yard no. (P617), owner (P127) | MMSI (P587), port (P532), service date (P729) |
-| Xin Quan Zhou | 9310032 | [Q105333651](https://www.wikidata.org/wiki/Q105333651) | yard no. (P617), owner (P127) | MMSI (P587), length (P2043), port (P532), service date (P729) |
-| Xin Ri Zhao | 9312561 | [Q105333746](https://www.wikidata.org/wiki/Q105333746) | yard no. (P617), owner (P127) | MMSI (P587), length (P2043), port (P532), service date (P729) |
-| Xin Shan Tou | 9309942 | [Q105321699](https://www.wikidata.org/wiki/Q105321699) | yard no. (P617), owner (P127) | MMSI (P587), length (P2043), port (P532), service date (P729) |
-| Xin Shanghai | 9307231 | [Q52375174](https://www.wikidata.org/wiki/Q52375174) | yard no. (P617), TEU (P1083), speed (P2052), owner (P127) | MMSI (P587), service date (P729) |
-| Xin Su Zhou | 9262144 | [Q83632216](https://www.wikidata.org/wiki/Q83632216) | yard no. (P617), owner (P127) | port (P532), service date (P729) |
-| Xin Tai Cang | 9320465 | [Q105764415](https://www.wikidata.org/wiki/Q105764415) | yard no. (P617), owner (P127) | MMSI (P587), length (P2043), port (P532), service date (P729) |
-| Xin Tian Jin | 9234343 | [Q52351103](https://www.wikidata.org/wiki/Q52351103) | yard no. (P617), owner (P127) | MMSI (P587), port (P532), service date (P729), class (P31) |
-| Xin Wei Hai | 9312573 | [Q105333749](https://www.wikidata.org/wiki/Q105333749) | yard no. (P617), owner (P127) | MMSI (P587), length (P2043), port (P532), service date (P729), class (P31) |
-| Xin Wen Zhou | 9523043 | [Q117025646](https://www.wikidata.org/wiki/Q117025646) | yard no. (P617), builder (P176), port (P532), owner (P127) | MMSI (P587), service date (P729), class (P31) |
-| Xin Wu Han | 9328596 | [Q105764682](https://www.wikidata.org/wiki/Q105764682) | yard no. (P617), owner (P127) | MMSI (P587), DWT (P4519), length (P2043), port (P532), service date (P729) |
-| Xin Xia Men | 9270476 | [Q117024189](https://www.wikidata.org/wiki/Q117024189) | yard no. (P617), port (P532), owner (P127) | MMSI (P587), service date (P729), class (P31) |
-| Xin Xu Zhou | 9523081 | [Q117025647](https://www.wikidata.org/wiki/Q117025647) | yard no. (P617), builder (P176), port (P532), owner (P127) | MMSI (P587), service date (P729), class (P31) |
-| Xin Ya Zhou | 9334935 | [Q52375909](https://www.wikidata.org/wiki/Q52375909) | yard no. (P617), port (P532), owner (P127) | MMSI (P587), service date (P729) |
-| Xin Yan Tai | 9304801 | [Q105321515](https://www.wikidata.org/wiki/Q105321515) | yard no. (P617), owner (P127) | MMSI (P587), DWT (P4519), port (P532), service date (P729), class (P31) |
-| Xin Yan Tian | 9234367 | [Q83626430](https://www.wikidata.org/wiki/Q83626430) | yard no. (P617), owner (P127) | port (P532), service date (P729) |
-| Xin Yang Pu | 9320477 | [Q11082034](https://www.wikidata.org/wiki/Q11082034) | yard no. (P617), port (P532), owner (P127) | — |
-| Xin Yang Shan | 9310020 | [Q105333650](https://www.wikidata.org/wiki/Q105333650) | yard no. (P617), owner (P127) | MMSI (P587), length (P2043), port (P532), service date (P729) |
-| Xin Yang Zhou | 9262120 | [Q83637073](https://www.wikidata.org/wiki/Q83637073) | yard no. (P617), owner (P127) | port (P532), service date (P729) |
-| Xin Ying Kou | 9312585 | [Q105333750](https://www.wikidata.org/wiki/Q105333750) | yard no. (P617), owner (P127) | MMSI (P587), length (P2043), port (P532), service date (P729) |
-| Xin Zhan Jiang | 9378814 | [Q85974098](https://www.wikidata.org/wiki/Q85974098) | yard no. (P617), owner (P127) | port (P532), official name (P1448), service date (P729) |
-| Xin Zhang Zhou | 9328601 | [Q83490074](https://www.wikidata.org/wiki/Q83490074) | yard no. (P617), port (P532), owner (P127) | service date (P729), class (P31) |
-| Xin Zheng Zhou | 9523029 | [Q117025644](https://www.wikidata.org/wiki/Q117025644) | yard no. (P617), builder (P176), port (P532), owner (P127) | MMSI (P587), service date (P729), class (P31) |
-| Yantian | 9305594 | [Q83489987](https://www.wikidata.org/wiki/Q83489987) | MMSI (P587), TEU (P1083), speed (P2052), owner (P127) | builder (P176), port (P532), service date (P729) |
-| YANTIAN I | 9305582 | [Q52375137](https://www.wikidata.org/wiki/Q52375137) | TEU (P1083), speed (P2052), owner (P127) | call sign (P2317), yard no. (P617), builder (P176), port (P532), service date (P729) |
+| Ship | IMO | Wikidata | Missing | Unsourced | Sources checked that have the ship | Sources checked that do not have the ship |
+|---|---|---|---|---|---|---|
+| Areopolis | 9222467 | [Q84265910](https://www.wikidata.org/wiki/Q84265910) | MMSI (P587), TEU (P1083), speed (P2052), owner (P127) | call sign (P2317), yard no. (P617), builder (P176), GT (P1093), DWT (P4519), length (P2043), beam (P2049), port (P532), service date (P729), class (P31) | IACS, DNV register, USCG PSIX | EU MRV 2024/2025 |
+| Beijing | 9308508 | [Q5173862](https://www.wikidata.org/wiki/Q5173862) | TEU (P1083), speed (P2052), owner (P127) | call sign (P2317), builder (P176), port (P532), service date (P729) | IACS, DNV register, USCG PSIX, EU MRV 2024 | — |
+| Caiyunhe | 9228758 | [Q117023107](https://www.wikidata.org/wiki/Q117023107) | port (P532), owner (P127) | MMSI (P587), yard no. (P617), builder (P176), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| COSCO Aden | 9484003 | [Q84262595](https://www.wikidata.org/wiki/Q84262595) | owner (P127) | beam (P2049), port (P532), service date (P729) | IACS, DNV register, USCG PSIX | EU MRV 2024/2025 |
+| COSCO Africa | 9345439 | [Q52376217](https://www.wikidata.org/wiki/Q52376217) | yard no. (P617), owner (P127) | builder (P176), port (P532), service date (P729) | IACS, Lloyd's public list, USCG PSIX | EU MRV 2024/2025 |
+| COSCO America | 9345427 | [Q52376205](https://www.wikidata.org/wiki/Q52376205) | yard no. (P617), owner (P127) | builder (P176), port (P532), service date (P729) | IACS, Lloyd's public list, USCG PSIX | EU MRV 2024/2025 |
+| COSCO Antwerp | 9246396 | [Q83575554](https://www.wikidata.org/wiki/Q83575554) | MMSI (P587), yard no. (P617), builder (P176), DWT (P4519), TEU (P1083), beam (P2049), speed (P2052), owner (P127) | call sign (P2317), GT (P1093), length (P2043), service date (P729), class (P31) | IACS, Lloyd's public list, USCG PSIX, EU MRV 2024/2025 | — |
+| COSCO Aqaba | 9518359 | [Q117025580](https://www.wikidata.org/wiki/Q117025580) | yard no. (P617), owner (P127) | service date (P729), class (P31) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| COSCO Ashdod | 9518335 | [Q117025578](https://www.wikidata.org/wiki/Q117025578) | yard no. (P617), owner (P127) | builder (P176), service date (P729), class (P31) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| COSCO Asia | 9345403 | [Q105765296](https://www.wikidata.org/wiki/Q105765296) | yard no. (P617), builder (P176), port (P532), owner (P127) | DWT (P4519), length (P2043), beam (P2049), service date (P729) | IACS, Lloyd's public list, USCG PSIX | EU MRV 2024/2025 |
+| COSCO Auckland | 9484261 | [Q84262597](https://www.wikidata.org/wiki/Q84262597) | owner (P127) | beam (P2049), port (P532), service date (P729) | IACS, DNV register, USCG PSIX | EU MRV 2024/2025 |
+| COSCO Belgium | 9516404 | [Q52379880](https://www.wikidata.org/wiki/Q52379880) | yard no. (P617), builder (P176), owner (P127) | port (P532), service date (P729) | IACS, USCG PSIX | EU MRV 2024/2025 |
+| COSCO Boston | 9335173 | [Q52375920](https://www.wikidata.org/wiki/Q52375920) | owner (P127) | builder (P176), length (P2043), port (P532), service date (P729) | IACS, DNV register, USCG PSIX | EU MRV 2024/2025 |
+| COSCO Colombo | 9484285 | [Q84262602](https://www.wikidata.org/wiki/Q84262602) | owner (P127) | beam (P2049), port (P532), service date (P729), class (P31) | IACS, DNV register, USCG PSIX | EU MRV 2024/2025 |
+| COSCO Denmark | 9516478 | [Q83490957](https://www.wikidata.org/wiki/Q83490957) | yard no. (P617), builder (P176), owner (P127) | service date (P729) | IACS, USCG PSIX, EU MRV 2024/2025 | — |
+| COSCO Durban | 9484297 | [Q84262603](https://www.wikidata.org/wiki/Q84262603) | owner (P127) | beam (P2049), port (P532), service date (P729) | IACS, DNV register, USCG PSIX | EU MRV 2024/2025 |
+| Cosco England | 9516428 | [Q52379894](https://www.wikidata.org/wiki/Q52379894) | yard no. (P617), builder (P176), owner (P127) | port (P532), service date (P729) | IACS, USCG PSIX, EU MRV 2024/2025 | — |
+| COSCO Europe | 9345415 | [Q83570198](https://www.wikidata.org/wiki/Q83570198) | yard no. (P617), port (P532), owner (P127) | builder (P176), service date (P729) | IACS, Lloyd's public list, USCG PSIX | EU MRV 2024/2025 |
+| COSCO Excellence | 9472189 | [Q52379533](https://www.wikidata.org/wiki/Q52379533) | TEU (P1083), beam (P2049), speed (P2052), owner (P127) | builder (P176), service date (P729) | IACS, USCG PSIX, EU MRV 2025 | — |
+| COSCO Faith | 9472141 | [Q52379517](https://www.wikidata.org/wiki/Q52379517) | yard no. (P617), TEU (P1083), beam (P2049), speed (P2052), owner (P127) | builder (P176), port (P532), service date (P729) | IACS, USCG PSIX, EU MRV 2024 | — |
+| Cosco Fortune | 9472127 | [Q52379507](https://www.wikidata.org/wiki/Q52379507) | TEU (P1083), beam (P2049), speed (P2052), owner (P127) | builder (P176), service date (P729) | IACS, USCG PSIX, EU MRV 2025 | — |
+| COSCO Fos | 9484302 | [Q84262605](https://www.wikidata.org/wiki/Q84262605) | owner (P127) | beam (P2049), port (P532), service date (P729) | IACS, DNV register, USCG PSIX | EU MRV 2024/2025 |
+| Cosco France | 9516416 | [Q52379888](https://www.wikidata.org/wiki/Q52379888) | yard no. (P617), builder (P176), owner (P127) | service date (P729) | IACS, USCG PSIX, EU MRV 2025 | — |
+| COSCO Genoa | 9484326 | [Q84262606](https://www.wikidata.org/wiki/Q84262606) | owner (P127) | beam (P2049), port (P532), service date (P729) | IACS, DNV register, USCG PSIX | EU MRV 2024/2025 |
+| COSCO Haifa | 9484338 | [Q83640150](https://www.wikidata.org/wiki/Q83640150) | owner (P127) | yard no. (P617), port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| COSCO Hellas | 9308510 | [Q5173864](https://www.wikidata.org/wiki/Q5173864) | TEU (P1083), speed (P2052), owner (P127) | builder (P176), port (P532), service date (P729) | IACS, DNV register, USCG PSIX | EU MRV 2024/2025 |
+| COSCO Houston | 9484273 | [Q84262599](https://www.wikidata.org/wiki/Q84262599) | owner (P127) | DWT (P4519), beam (P2049), port (P532), service date (P729) | IACS, DNV register, USCG PSIX | EU MRV 2024/2025 |
+| Cosco Indonesia | 9448786 | [Q83632160](https://www.wikidata.org/wiki/Q83632160) | yard no. (P617), DWT (P4519), TEU (P1083), beam (P2049), speed (P2052), owner (P127) | builder (P176), service date (P729) | IACS, Lloyd's public list, USCG PSIX, EU MRV 2024/2025 | DNV register |
+| COSCO Istanbul | 9484340 | [Q105769277](https://www.wikidata.org/wiki/Q105769277) | owner (P127) | yard no. (P617), port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| COSCO Italy | 9516454 | [Q52379900](https://www.wikidata.org/wiki/Q52379900) | yard no. (P617), builder (P176), owner (P127) | port (P532), service date (P729) | IACS, USCG PSIX | EU MRV 2024/2025 |
+| COSCO Izmir | 9484508 | [Q105769285](https://www.wikidata.org/wiki/Q105769285) | owner (P127) | yard no. (P617), DWT (P4519), port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Cosco Japan | 9448748 | [Q83631971](https://www.wikidata.org/wiki/Q83631971) | TEU (P1083), speed (P2052), owner (P127) | builder (P176), beam (P2049), service date (P729) | IACS, Lloyd's public list, USCG PSIX, EU MRV 2024/2025 | DNV register |
+| COSCO Jeddah | 9484352 | [Q105769278](https://www.wikidata.org/wiki/Q105769278) | owner (P127) | yard no. (P617), port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Cosco Kaohsiung | 9355563 | [Q52377384](https://www.wikidata.org/wiki/Q52377384) | yard no. (P617), builder (P176), owner (P127) | length (P2043), port (P532), official name (P1448), service date (P729) | IACS, USCG PSIX | EU MRV 2024/2025 |
+| COSCO Kiku | 9247871 | [Q117103303](https://www.wikidata.org/wiki/Q117103303) | yard no. (P617), builder (P176), port (P532), owner (P127) | service date (P729), class (P31) | IACS, CCS register | USCG PSIX, EU MRV 2024/2025 |
+| COSCO Korea | 9448750 | [Q83639222](https://www.wikidata.org/wiki/Q83639222) | DWT (P4519), TEU (P1083), beam (P2049), speed (P2052), owner (P127) | builder (P176), port (P532), service date (P729) | IACS, Lloyd's public list, USCG PSIX | DNV register, EU MRV 2024/2025 |
+| Cosco Malaysia | 9448774 | [Q86062331](https://www.wikidata.org/wiki/Q86062331) | yard no. (P617), speed (P2052), owner (P127) | builder (P176), DWT (P4519), TEU (P1083), length (P2043), beam (P2049), port (P532), official name (P1448), service date (P729) | IACS, Lloyd's public list, USCG PSIX | DNV register, EU MRV 2024/2025 |
+| Cosco Netherlands | 9516430 | [Q83489287](https://www.wikidata.org/wiki/Q83489287) | yard no. (P617), builder (P176), owner (P127) | service date (P729) | IACS, USCG PSIX, EU MRV 2025 | — |
+| COSCO New York | 9335185 | [Q83632015](https://www.wikidata.org/wiki/Q83632015) | owner (P127) | builder (P176), port (P532), service date (P729) | IACS, DNV register, USCG PSIX | EU MRV 2024/2025 |
+| COSCO Oceania | 9334923 | [Q83632211](https://www.wikidata.org/wiki/Q83632211) | yard no. (P617), builder (P176), owner (P127) | port (P532), service date (P729) | IACS, USCG PSIX | EU MRV 2024/2025 |
+| COSCO Pacific | 9355551 | [Q105765722](https://www.wikidata.org/wiki/Q105765722) | yard no. (P617), builder (P176), owner (P127) | port (P532), service date (P729) | IACS, USCG PSIX | EU MRV 2024/2025 |
+| Cosco Philippines | 9448762 | [Q86062329](https://www.wikidata.org/wiki/Q86062329) | yard no. (P617), owner (P127) | builder (P176), DWT (P4519), TEU (P1083), length (P2043), beam (P2049), port (P532), official name (P1448), service date (P729) | IACS, Lloyd's public list, USCG PSIX | DNV register, EU MRV 2024/2025 |
+| COSCO Piraeus | 9484364 | [Q143123665](https://www.wikidata.org/wiki/Q143123665) | MMSI (P587), yard no. (P617), service date (P729), owner (P127) | — | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| COSCO Portugal | 9516466 | [Q83490575](https://www.wikidata.org/wiki/Q83490575) | yard no. (P617), builder (P176), owner (P127) | service date (P729) | IACS, USCG PSIX, EU MRV 2025 | — |
+| Cosco Prince Rupert | 9448803 | [Q83592432](https://www.wikidata.org/wiki/Q83592432) | yard no. (P617), TEU (P1083), beam (P2049), speed (P2052), port (P532), owner (P127) | builder (P176), service date (P729) | IACS, Lloyd's public list, USCG PSIX | DNV register, EU MRV 2024/2025 |
+| COSCO Santos | 9484376 | [Q105769279](https://www.wikidata.org/wiki/Q105769279) | owner (P127) | yard no. (P617), DWT (P4519), port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| COSCO Sao Paulo | 9484388 | [Q105769280](https://www.wikidata.org/wiki/Q105769280) | owner (P127) | yard no. (P617), DWT (P4519), port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| COSCO Shanghai | 9221097 | [Q83583085](https://www.wikidata.org/wiki/Q83583085) | MMSI (P587), yard no. (P617), DWT (P4519), TEU (P1083), beam (P2049), speed (P2052), owner (P127) | builder (P176), length (P2043), service date (P729), class (P31) | IACS, Lloyd's public list, USCG PSIX, EU MRV 2024/2025 | — |
+| COSCO Shipping Alps | 9757864 | [Q83493255](https://www.wikidata.org/wiki/Q83493255) | owner (P127) | yard no. (P617), service date (P729) | IACS, CCS register, DNV register, USCG PSIX, EU MRV 2025 | — |
+| Cosco Shipping Andes | 9757888 | [Q83651959](https://www.wikidata.org/wiki/Q83651959) | owner (P127) | yard no. (P617), port (P532), service date (P729) | IACS, CCS register, DNV register, USCG PSIX, EU MRV 2024/2025 | — |
+| COSCO Shipping Aquarius | 9789623 | [Q125258030](https://www.wikidata.org/wiki/Q125258030) | yard no. (P617), builder (P176), service date (P729), owner (P127) | — | IACS, CCS register, Lloyd's public list, USCG PSIX, EU MRV 2024/2025 | — |
+| COSCO Shipping Argentina | 9945849 | [Q143123668](https://www.wikidata.org/wiki/Q143123668) | MMSI (P587), builder (P176), service date (P729), owner (P127) | — | IACS, CCS register, DNV register | USCG PSIX, EU MRV 2024/2025 |
+| COSCO Shipping Aries | 9783497 | [Q83492965](https://www.wikidata.org/wiki/Q83492965) | yard no. (P617), builder (P176), owner (P127) | service date (P729) | IACS, CCS register, Lloyd's public list, EU MRV 2024/2025 | USCG PSIX |
+| Cosco Shipping Azalea | 9785756 | [Q83493608](https://www.wikidata.org/wiki/Q83493608) | owner (P127) | yard no. (P617), port (P532), service date (P729) | IACS, CCS register, Lloyd's public list, USCG PSIX | EU MRV 2024/2025 |
+| COSCO Shipping Brazil | 9945837 | [Q143123686](https://www.wikidata.org/wiki/Q143123686) | MMSI (P587), builder (P176), service date (P729), owner (P127) | — | IACS, CCS register, DNV register | USCG PSIX, EU MRV 2024/2025 |
+| COSCO Shipping Camellia | 9785782 | [Q143123663](https://www.wikidata.org/wiki/Q143123663) | MMSI (P587), yard no. (P617), service date (P729), owner (P127) | — | IACS, CCS register, Lloyd's public list, USCG PSIX | EU MRV 2024/2025 |
+| COSCO Shipping Capricorn | 9783514 | [Q83493177](https://www.wikidata.org/wiki/Q83493177) | yard no. (P617), builder (P176), owner (P127) | service date (P729) | IACS, CCS register, Lloyd's public list, EU MRV 2024/2025 | USCG PSIX |
+| COSCO Shipping Carnation | 9945904 | [Q143123651](https://www.wikidata.org/wiki/Q143123651) | MMSI (P587), yard no. (P617), builder (P176), service date (P729), owner (P127) | — | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| COSCO Shipping Chile | 9945887 | [Q143123676](https://www.wikidata.org/wiki/Q143123676) | MMSI (P587), yard no. (P617), builder (P176), service date (P729), owner (P127) | — | IACS, CCS register | USCG PSIX, EU MRV 2024/2025 |
+| Cosco Shipping Danube | 9731913 | [Q83651939](https://www.wikidata.org/wiki/Q83651939) | MMSI (P587), yard no. (P617), owner (P127) | service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Cosco Shipping Denali | 9757876 | [Q83648421](https://www.wikidata.org/wiki/Q83648421) | owner (P127) | yard no. (P617), port (P532), service date (P729) | IACS, CCS register, DNV register, USCG PSIX | EU MRV 2024/2025 |
+| COSCO Shipping Galaxy | 9795634 | [Q136929228](https://www.wikidata.org/wiki/Q136929228) | yard no. (P617), owner (P127) | service date (P729), class (P31) | IACS, CCS register, Lloyd's public list, EU MRV 2024/2025 | USCG PSIX |
+| COSCO Shipping Gemini | 9783526 | [Q83648424](https://www.wikidata.org/wiki/Q83648424) | owner (P127) | service date (P729) | IACS, CCS register, DNV register, EU MRV 2024/2025 | USCG PSIX |
+| COSCO Shipping Himalayas | 9757840 | [Q83492888](https://www.wikidata.org/wiki/Q83492888) | owner (P127) | yard no. (P617), service date (P729) | IACS, CCS register, DNV register, USCG PSIX, EU MRV 2024/2025 | — |
+| COSCO Shipping Jasmine | 9785768 | [Q143123660](https://www.wikidata.org/wiki/Q143123660) | MMSI (P587), yard no. (P617), service date (P729), owner (P127) | — | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| COSCO Shipping Kilimanjaro | 9757852 | [Q84255107](https://www.wikidata.org/wiki/Q84255107) | owner (P127) | yard no. (P617), DWT (P4519), beam (P2049), service date (P729) | IACS, CCS register, DNV register, USCG PSIX, EU MRV 2024/2025 | — |
+| COSCO Shipping Leo | 9783502 | [Q83493265](https://www.wikidata.org/wiki/Q83493265) | yard no. (P617), builder (P176), owner (P127) | port (P532), service date (P729) | IACS, CCS register, Lloyd's public list, EU MRV 2024/2025 | USCG PSIX |
+| COSCO Shipping Libra | 9783538 | [Q83648427](https://www.wikidata.org/wiki/Q83648427) | owner (P127) | service date (P729) | IACS, CCS register, DNV register, EU MRV 2024/2025 | USCG PSIX |
+| COSCO Shipping Lily | 9945928 | [Q143123653](https://www.wikidata.org/wiki/Q143123653) | MMSI (P587), yard no. (P617), builder (P176), service date (P729), owner (P127) | — | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| COSCO Shipping Lotus | 9785811 | [Q143002608](https://www.wikidata.org/wiki/Q143002608) | yard no. (P617), service date (P729), owner (P127) | — | IACS, CCS register, USCG PSIX, EU MRV 2025 | — |
+| COSCO Shipping Mexico | 9945863 | [Q143123688](https://www.wikidata.org/wiki/Q143123688) | MMSI (P587), yard no. (P617), builder (P176), service date (P729), owner (P127) | — | IACS, CCS register | USCG PSIX, EU MRV 2024/2025 |
+| Cosco Shipping Nebula | 9795622 | [Q83493340](https://www.wikidata.org/wiki/Q83493340) | owner (P127) | yard no. (P617), service date (P729) | IACS, CCS register, Lloyd's public list, EU MRV 2024/2025 | USCG PSIX |
+| COSCO Shipping Orchid | 9785770 | [Q143123690](https://www.wikidata.org/wiki/Q143123690) | MMSI (P587), yard no. (P617), service date (P729), owner (P127) | — | IACS, CCS register, Lloyd's public list, USCG PSIX | EU MRV 2024/2025 |
+| COSCO Shipping Panama | 9945916 | [Q143123681](https://www.wikidata.org/wiki/Q143123681) | MMSI (P587), yard no. (P617), builder (P176), service date (P729), owner (P127) | — | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| COSCO Shipping Peony | 9785744 | [Q143123657](https://www.wikidata.org/wiki/Q143123657) | MMSI (P587), yard no. (P617), service date (P729), owner (P127) | — | IACS, CCS register, Lloyd's public list, USCG PSIX | EU MRV 2024/2025 |
+| COSCO Shipping Peru | 9945875 | [Q143123674](https://www.wikidata.org/wiki/Q143123674) | MMSI (P587), yard no. (P617), builder (P176), service date (P729), owner (P127) | — | IACS, CCS register | USCG PSIX, EU MRV 2024/2025 |
+| Cosco Shipping Pisces | 9789647 | [Q83493578](https://www.wikidata.org/wiki/Q83493578) | yard no. (P617), builder (P176), owner (P127) | service date (P729) | IACS, CCS register, Lloyd's public list, EU MRV 2024/2025 | USCG PSIX |
+| COSCO Shipping Planet | 9795660 | [Q104378072](https://www.wikidata.org/wiki/Q104378072) | owner (P127) | yard no. (P617), length (P2043), beam (P2049), service date (P729) | IACS, CCS register, DNV register | USCG PSIX, EU MRV 2024/2025 |
+| COSCO Shipping Rhine | 9731951 | [Q101925008](https://www.wikidata.org/wiki/Q101925008) | yard no. (P617), owner (P127) | port (P532) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Cosco Shipping Rose | 9785809 | [Q83493498](https://www.wikidata.org/wiki/Q83493498) | owner (P127) | yard no. (P617), service date (P729) | IACS, CCS register, USCG PSIX, EU MRV 2025 | — |
+| COSCO Shipping Sagittarius | 9783473 | [Q63384636](https://www.wikidata.org/wiki/Q63384636) | owner (P127) | service date (P729) | IACS, CCS register, DNV register, EU MRV 2024/2025 | USCG PSIX |
+| COSCO Shipping Sakura | 9785794 | [Q143002616](https://www.wikidata.org/wiki/Q143002616) | yard no. (P617), service date (P729), owner (P127) | — | IACS, CCS register, USCG PSIX, EU MRV 2025 | — |
+| COSCO Shipping Scorpio | 9789635 | [Q83648431](https://www.wikidata.org/wiki/Q83648431) | yard no. (P617), owner (P127) | builder (P176), service date (P729) | IACS, CCS register, Lloyd's public list, EU MRV 2024/2025 | USCG PSIX |
+| COSCO Shipping Seine | 9731949 | [Q104035969](https://www.wikidata.org/wiki/Q104035969) | yard no. (P617), owner (P127) | operator (P137), service date (P729), class (P31) | IACS, CCS register, USCG PSIX, EU MRV 2025 | — |
+| COSCO Shipping Solar | 9795646 | [Q104378070](https://www.wikidata.org/wiki/Q104378070) | — | DWT (P4519), length (P2043), beam (P2049), service date (P729) | IACS, CCS register, DNV register, EU MRV 2024/2025 | USCG PSIX |
+| COSCO Shipping Star | 9795658 | [Q104378071](https://www.wikidata.org/wiki/Q104378071) | owner (P127) | yard no. (P617), GT (P1093), DWT (P4519), length (P2043), beam (P2049), service date (P729), class (P31) | IACS, CCS register, DNV register, EU MRV 2024/2025 | USCG PSIX |
+| COSCO Shipping Taurus | 9783459 | [Q83493063](https://www.wikidata.org/wiki/Q83493063) | owner (P127) | service date (P729) | IACS, CCS register, DNV register, EU MRV 2024/2025 | USCG PSIX |
+| COSCO Shipping Thames | 9731937 | [Q143123692](https://www.wikidata.org/wiki/Q143123692) | MMSI (P587), yard no. (P617), service date (P729), owner (P127) | — | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| COSCO Shipping Universe | 9795610 | [Q83493201](https://www.wikidata.org/wiki/Q83493201) | owner (P127) | yard no. (P617), port (P532), service date (P729) | IACS, CCS register, Lloyd's public list, EU MRV 2024/2025 | USCG PSIX |
+| COSCO Shipping Uruguay | 9945851 | [Q143123671](https://www.wikidata.org/wiki/Q143123671) | MMSI (P587), builder (P176), service date (P729), owner (P127) | — | IACS, CCS register, DNV register | USCG PSIX, EU MRV 2024/2025 |
+| COSCO Shipping Virgo | 9783461 | [Q83493137](https://www.wikidata.org/wiki/Q83493137) | owner (P127) | yard no. (P617), port (P532), service date (P729) | IACS, CCS register, DNV register, EU MRV 2024/2025 | USCG PSIX |
+| COSCO Shipping Volga | 9731925 | [Q104035968](https://www.wikidata.org/wiki/Q104035968) | yard no. (P617), owner (P127) | GT (P1093), DWT (P4519), port (P532), service date (P729) | IACS, CCS register, USCG PSIX, EU MRV 2024/2025 | — |
+| COSCO Shipping Yangpu | 9945899 | [Q143123679](https://www.wikidata.org/wiki/Q143123679) | MMSI (P587), yard no. (P617), builder (P176), service date (P729), owner (P127) | — | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| COSCO Spain | 9516442 | [Q52379896](https://www.wikidata.org/wiki/Q52379896) | owner (P127) | builder (P176), length (P2043), port (P532), service date (P729), class (P31) | IACS, USCG PSIX | EU MRV 2024/2025 |
+| COSCO Surabaya | 9518347 | [Q117025579](https://www.wikidata.org/wiki/Q117025579) | yard no. (P617), owner (P127) | service date (P729), class (P31) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| COSCO Taicang | 9355575 | [Q83638049](https://www.wikidata.org/wiki/Q83638049) | yard no. (P617), builder (P176), DWT (P4519), port (P532), owner (P127) | service date (P729) | IACS, USCG PSIX | EU MRV 2024/2025 |
+| COSCO Thailand | 9448798 | [Q52379238](https://www.wikidata.org/wiki/Q52379238) | yard no. (P617), DWT (P4519), TEU (P1083), beam (P2049), owner (P127) | builder (P176), length (P2043), port (P532), service date (P729), class (P31) | IACS, Lloyd's public list, USCG PSIX | DNV register, EU MRV 2024/2025 |
+| COSCO Valencia | 9484390 | [Q105769281](https://www.wikidata.org/wiki/Q105769281) | owner (P127) | yard no. (P617), DWT (P4519), port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| COSCO Venice | 9484405 | [Q105769282](https://www.wikidata.org/wiki/Q105769282) | yard no. (P617), owner (P127) | DWT (P4519), port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| COSCO Vietnam | 9448815 | [Q83641795](https://www.wikidata.org/wiki/Q83641795) | yard no. (P617), TEU (P1083), beam (P2049), speed (P2052), port (P532), owner (P127) | builder (P176), service date (P729) | IACS, DNV register, Lloyd's public list, USCG PSIX | EU MRV 2024/2025 |
+| COSCO Wellington | 9484417 | [Q105769283](https://www.wikidata.org/wiki/Q105769283) | owner (P127) | yard no. (P617), DWT (P4519), port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| CSCL Arctic Ocean | 9695169 | [Q30688907](https://www.wikidata.org/wiki/Q30688907) | owner (P127) | yard no. (P617), port (P532), official name (P1448), service date (P729) | IACS, CCS register, USCG PSIX, EU MRV 2024/2025 | DNV register |
+| CSCL Asia | 9285976 | [Q2027712](https://www.wikidata.org/wiki/Q2027712) | owner (P127) | builder (P176), port (P532), official name (P1448), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| CSCL Atlantic Ocean | 9695145 | [Q52380781](https://www.wikidata.org/wiki/Q52380781) | owner (P127) | yard no. (P617), port (P532), service date (P729), class (P31) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| CSCL Autumn | 9645891 | [Q84263862](https://www.wikidata.org/wiki/Q84263862) | yard no. (P617), owner (P127) | length (P2043), beam (P2049), port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| CSCL Bohai Sea | 9645889 | [Q84263886](https://www.wikidata.org/wiki/Q84263886) | yard no. (P617), owner (P127) | length (P2043), beam (P2049), port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| CSCL East China Sea | 9645918 | [Q84263865](https://www.wikidata.org/wiki/Q84263865) | yard no. (P617), owner (P127) | beam (P2049), port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| CSCL Globe | 9695121 | [Q18018931](https://www.wikidata.org/wiki/Q18018931) | owner (P127) | yard no. (P617), GT (P1093), port (P532), official name (P1448), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| CSCL Indian Ocean | 9695157 | [Q30688904](https://www.wikidata.org/wiki/Q30688904) | owner (P127) | yard no. (P617), GT (P1093), port (P532), official name (P1448), service date (P729) | IACS, CCS register, USCG PSIX | DNV register, EU MRV 2024/2025 |
+| CSCL Jupiter | 9467263 | [Q65441135](https://www.wikidata.org/wiki/Q65441135) | yard no. (P617), owner (P127) | service date (P729), class (P31) | IACS, CCS register, EU MRV 2024/2025 | USCG PSIX |
+| CSCL Mars | 9467287 | [Q52379445](https://www.wikidata.org/wiki/Q52379445) | owner (P127) | yard no. (P617), builder (P176), official name (P1448), service date (P729), class (P31) | IACS, CCS register, EU MRV 2024/2025 | USCG PSIX |
+| CSCL Mercury | 9467275 | [Q52379439](https://www.wikidata.org/wiki/Q52379439) | owner (P127) | yard no. (P617), GT (P1093), port (P532), official name (P1448), service date (P729), class (P31) | IACS, CCS register, EU MRV 2024/2025 | USCG PSIX |
+| CSCL Neptune | 9467316 | [Q84262450](https://www.wikidata.org/wiki/Q84262450) | yard no. (P617), owner (P127) | GT (P1093), DWT (P4519), length (P2043), beam (P2049), service date (P729), class (P31) | IACS, CCS register, EU MRV 2024/2025 | USCG PSIX |
+| CSCL Pacific Ocean | 9695133 | [Q52380776](https://www.wikidata.org/wiki/Q52380776) | owner (P127) | yard no. (P617), GT (P1093), port (P532), service date (P729), class (P31) | IACS, CCS register, USCG PSIX, EU MRV 2024/2025 | DNV register |
+| CSCL Saturn | 9467299 | [Q52379448](https://www.wikidata.org/wiki/Q52379448) | owner (P127) | yard no. (P617), port (P532), official name (P1448), service date (P729), class (P31) | IACS, CCS register, USCG PSIX, EU MRV 2024/2025 | — |
+| CSCL South China Sea | 9645920 | [Q84263867](https://www.wikidata.org/wiki/Q84263867) | yard no. (P617), owner (P127) | port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| CSCL Spring | 9645853 | [Q84263881](https://www.wikidata.org/wiki/Q84263881) | yard no. (P617), owner (P127) | length (P2043), beam (P2049), port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| CSCL Star | 9466867 | [Q52379429](https://www.wikidata.org/wiki/Q52379429) | owner (P127) | yard no. (P617), builder (P176), GT (P1093), port (P532), official name (P1448), service date (P729), class (P31) | IACS, CCS register, USCG PSIX, EU MRV 2024/2025 | — |
+| CSCL Summer | 9645865 | [Q83631997](https://www.wikidata.org/wiki/Q83631997) | yard no. (P617), owner (P127) | length (P2043), port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| CSCL Uranus | 9467304 | [Q52379457](https://www.wikidata.org/wiki/Q52379457) | owner (P127) | yard no. (P617), builder (P176), service date (P729), class (P31) | IACS, CCS register, EU MRV 2025 | USCG PSIX |
+| CSCL Venus | 9467251 | [Q52379437](https://www.wikidata.org/wiki/Q52379437) | owner (P127) | yard no. (P617), builder (P176), GT (P1093), port (P532), service date (P729) | IACS, CCS register, EU MRV 2024/2025 | USCG PSIX |
+| CSCL Winter | 9645877 | [Q84263884](https://www.wikidata.org/wiki/Q84263884) | owner (P127) | DWT (P4519), beam (P2049), port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| CSCL Yellow Sea | 9645906 | [Q84263863](https://www.wikidata.org/wiki/Q84263863) | yard no. (P617), owner (P127) | length (P2043), beam (P2049), port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Fan Ya Guang Zhou | 9302580 | [Q105303472](https://www.wikidata.org/wiki/Q105303472) | owner (P127) | MMSI (P587), yard no. (P617), builder (P176), DWT (P4519), port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Fan Ya Tian Jin | 9295359 | [Q117024674](https://www.wikidata.org/wiki/Q117024674) | yard no. (P617), port (P532), owner (P127) | MMSI (P587), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Fei Yun He | 9223760 | [Q117023008](https://www.wikidata.org/wiki/Q117023008) | yard no. (P617), builder (P176), port (P532), owner (P127) | MMSI (P587), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Fengyunhe | 9160712 | [Q117082475](https://www.wikidata.org/wiki/Q117082475) | yard no. (P617), port (P532), owner (P127) | MMSI (P587), builder (P176), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Jinyunhe | 9228746 | [Q117023106](https://www.wikidata.org/wiki/Q117023106) | port (P532), owner (P127) | MMSI (P587), yard no. (P617), builder (P176), service date (P729) | IACS, CCS register | USCG PSIX, EU MRV 2024/2025 |
+| Lakonia | 9248679 | [Q83632238](https://www.wikidata.org/wiki/Q83632238) | MMSI (P587), TEU (P1083), speed (P2052), owner (P127) | yard no. (P617), builder (P176), GT (P1093), port (P532), service date (P729) | IACS, DNV register, USCG PSIX | EU MRV 2024/2025 |
+| Ling Yun He | 9223772 | [Q117023009](https://www.wikidata.org/wiki/Q117023009) | yard no. (P617), builder (P176), port (P532), owner (P127) | MMSI (P587), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Miyunhe | 9228772 | [Q117023110](https://www.wikidata.org/wiki/Q117023110) | port (P532), owner (P127) | MMSI (P587), yard no. (P617), builder (P176), service date (P729) | IACS, CCS register | USCG PSIX, EU MRV 2024/2025 |
+| Qing Yun He | 9214513 | [Q117022842](https://www.wikidata.org/wiki/Q117022842) | yard no. (P617), port (P532), owner (P127) | MMSI (P587), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Qiyunhe | 9228760 | [Q117023109](https://www.wikidata.org/wiki/Q117023109) | port (P532), owner (P127) | MMSI (P587), yard no. (P617), builder (P176), service date (P729) | IACS, CCS register | USCG PSIX, EU MRV 2024/2025 |
+| Seaspan Harmony | 9472177 | [Q52379529](https://www.wikidata.org/wiki/Q52379529) | TEU (P1083), beam (P2049), speed (P2052), owner (P127) | builder (P176), port (P532), service date (P729) | IACS, USCG PSIX | EU MRV 2024/2025 |
+| Seaspan Hope | 9472165 | [Q52379523](https://www.wikidata.org/wiki/Q52379523) | yard no. (P617), TEU (P1083), beam (P2049), speed (P2052), owner (P127) | builder (P176), service date (P729) | IACS, USCG PSIX, EU MRV 2024/2025 | — |
+| SHANGHAI | 9305570 | [Q1024166](https://www.wikidata.org/wiki/Q1024166) | TEU (P1083), speed (P2052), owner (P127) | yard no. (P617), GT (P1093), port (P532), service date (P729) | IACS, DNV register, USCG PSIX, EU MRV 2024/2025 | — |
+| Songyunhe | 9160700 | [Q117082474](https://www.wikidata.org/wiki/Q117082474) | yard no. (P617), port (P532), owner (P127) | MMSI (P587), builder (P176), service date (P729) | IACS, CCS register | USCG PSIX, EU MRV 2024/2025 |
+| TAMPA I | 9196840 | [Q83488297](https://www.wikidata.org/wiki/Q83488297) | yard no. (P617), TEU (P1083), beam (P2049), speed (P2052), port (P532), owner (P127) | builder (P176), GT (P1093), length (P2043), service date (P729), class (P31) | IACS, Lloyd's public list, USCG PSIX, EU MRV 2024/2025 | — |
+| Teng Yun He | 9223758 | [Q117023007](https://www.wikidata.org/wiki/Q117023007) | yard no. (P617), builder (P176), owner (P127) | MMSI (P587), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Tian An He | 9400564 | [Q85981183](https://www.wikidata.org/wiki/Q85981183) | yard no. (P617), builder (P176), owner (P127) | DWT (P4519), port (P532), official name (P1448), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Tian Bao He | 9390616 | [Q52378104](https://www.wikidata.org/wiki/Q52378104) | yard no. (P617), owner (P127) | MMSI (P587), builder (P176), port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Tian Chang He | 9300324 | [Q105303324](https://www.wikidata.org/wiki/Q105303324) | owner (P127) | MMSI (P587), yard no. (P617), length (P2043), port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Tian Fu He | 9437567 | [Q105767635](https://www.wikidata.org/wiki/Q105767635) | yard no. (P617), builder (P176), owner (P127) | MMSI (P587), DWT (P4519), port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Tian Jin He | 9437531 | [Q86061184](https://www.wikidata.org/wiki/Q86061184) | yard no. (P617), builder (P176), owner (P127) | DWT (P4519), port (P532), official name (P1448), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Tian Kang He | 9400576 | [Q85981188](https://www.wikidata.org/wiki/Q85981188) | yard no. (P617), builder (P176), owner (P127) | DWT (P4519), port (P532), official name (P1448), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Tian Li He | 9400552 | [Q86059405](https://www.wikidata.org/wiki/Q86059405) | yard no. (P617), builder (P176), owner (P127) | port (P532), official name (P1448), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Tian Long He | 9400538 | [Q83631883](https://www.wikidata.org/wiki/Q83631883) | yard no. (P617), builder (P176), owner (P127) | port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Tian Qing He | 9437555 | [Q86061189](https://www.wikidata.org/wiki/Q86061189) | yard no. (P617), builder (P176), owner (P127) | DWT (P4519), port (P532), official name (P1448), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Tian Sheng He | 9437543 | [Q86061186](https://www.wikidata.org/wiki/Q86061186) | yard no. (P617), builder (P176), owner (P127) | DWT (P4519), port (P532), official name (P1448), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Tian Shun He | 9300312 | [Q105303321](https://www.wikidata.org/wiki/Q105303321) | owner (P127) | MMSI (P587), yard no. (P617), length (P2043), port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Tian Xing He | 9400526 | [Q105767074](https://www.wikidata.org/wiki/Q105767074) | yard no. (P617), builder (P176), owner (P127) | MMSI (P587), DWT (P4519), port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Tian Xiu He | 9400540 | [Q86059403](https://www.wikidata.org/wiki/Q86059403) | yard no. (P617), builder (P176), owner (P127) | DWT (P4519), port (P532), official name (P1448), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Tian You | 9823625 | [Q97578340](https://www.wikidata.org/wiki/Q97578340) | TEU (P1083), speed (P2052), owner (P127) | operator (P137), yard no. (P617), builder (P176), service date (P729), class (P31) | IACS, CCS register, EU MRV 2024/2025 | USCG PSIX |
+| Tian Yun He | 9400514 | [Q105767073](https://www.wikidata.org/wiki/Q105767073) | yard no. (P617), builder (P176), owner (P127) | MMSI (P587), DWT (P4519), port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Ulsan | 9243306 | [Q84260510](https://www.wikidata.org/wiki/Q84260510) | MMSI (P587), builder (P176), TEU (P1083), owner (P127) | GT (P1093), DWT (P4519), length (P2043), beam (P2049), port (P532), service date (P729) | IACS, DNV register, USCG PSIX, EU MRV 2024 | — |
+| Volans | 9430777 | [Q84262096](https://www.wikidata.org/wiki/Q84262096) | MMSI (P587), builder (P176), TEU (P1083), speed (P2052), owner (P127) | GT (P1093), DWT (P4519), length (P2043), beam (P2049), port (P532), service date (P729), class (P31) | IACS, DNV register, USCG PSIX | EU MRV 2024/2025 |
+| Xin Bei Lun | 9309966 | [Q105321701](https://www.wikidata.org/wiki/Q105321701) | yard no. (P617), owner (P127) | MMSI (P587), port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Xin Beijing | 9314246 | [Q8044473](https://www.wikidata.org/wiki/Q8044473) | owner (P127) | yard no. (P617), builder (P176), port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Xin Cang Zhou | 9523093 | [Q117025648](https://www.wikidata.org/wiki/Q117025648) | yard no. (P617), builder (P176), port (P532), owner (P127) | MMSI (P587), service date (P729), class (P31) | IACS, CCS register | USCG PSIX, EU MRV 2024/2025 |
+| Xin Chang Sha | 9312559 | [Q83489388](https://www.wikidata.org/wiki/Q83489388) | yard no. (P617), port (P532), owner (P127) | official name (P1448), service date (P729) | IACS, CCS register, USCG PSIX, EU MRV 2024/2025 | — |
+| Xin Chang Shu | 9304813 | [Q83607213](https://www.wikidata.org/wiki/Q83607213) | yard no. (P617), owner (P127) | port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Xin Chi Wan | 9304772 | [Q105321514](https://www.wikidata.org/wiki/Q105321514) | yard no. (P617), owner (P127) | MMSI (P587), port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Xin Chong Qing | 9262118 | [Q117024080](https://www.wikidata.org/wiki/Q117024080) | yard no. (P617), port (P532), owner (P127) | MMSI (P587), service date (P729), class (P31) | IACS, CCS register, USCG PSIX, EU MRV 2024/2025 | — |
+| Xin Da Lian | 9234331 | [Q117023624](https://www.wikidata.org/wiki/Q117023624) | yard no. (P617), port (P532), owner (P127) | MMSI (P587), service date (P729), class (P31) | IACS, CCS register, USCG PSIX, EU MRV 2024/2025 | — |
+| Xin Da Yang Zhou | 9337949 | [Q83631262](https://www.wikidata.org/wiki/Q83631262) | owner (P127) | yard no. (P617), port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Xin Dan Dong | 9312597 | [Q105333751](https://www.wikidata.org/wiki/Q105333751) | yard no. (P617), builder (P176), owner (P127) | MMSI (P587), length (P2043), port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Xin Fang Cheng | 9309930 | [Q105321698](https://www.wikidata.org/wiki/Q105321698) | yard no. (P617), owner (P127) | MMSI (P587), length (P2043), port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Xin Fei Zhou | 9337937 | [Q105765028](https://www.wikidata.org/wiki/Q105765028) | owner (P127) | MMSI (P587), yard no. (P617), port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Xin Fu Zhou | 9304796 | [Q52375125](https://www.wikidata.org/wiki/Q52375125) | yard no. (P617), owner (P127) | MMSI (P587), port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Xin Hai Kou | 9309954 | [Q105321700](https://www.wikidata.org/wiki/Q105321700) | yard no. (P617), owner (P127) | MMSI (P587), length (P2043), port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Xin Hang Zhou | 9523017 | [Q117025643](https://www.wikidata.org/wiki/Q117025643) | yard no. (P617), builder (P176), port (P532), owner (P127) | MMSI (P587), service date (P729), class (P31) | IACS, CCS register | USCG PSIX, EU MRV 2024/2025 |
+| Xin Hong Kong | 9314222 | [Q83575873](https://www.wikidata.org/wiki/Q83575873) | owner (P127) | yard no. (P617), builder (P176), port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Xin Huang Pu | 9310044 | [Q83639931](https://www.wikidata.org/wiki/Q83639931) | yard no. (P617), port (P532), owner (P127) | service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Xin Hui Zhou | 9523108 | [Q117025649](https://www.wikidata.org/wiki/Q117025649) | yard no. (P617), builder (P176), port (P532), owner (P127) | MMSI (P587), service date (P729), class (P31) | IACS, CCS register | USCG PSIX, EU MRV 2024/2025 |
+| Xin Lan Zhou | 9523031 | [Q117025645](https://www.wikidata.org/wiki/Q117025645) | yard no. (P617), builder (P176), port (P532), owner (P127) | MMSI (P587), service date (P729), class (P31) | IACS, CCS register | USCG PSIX, EU MRV 2024/2025 |
+| Xin Lian Yun Gang | 9234355 | [Q83626433](https://www.wikidata.org/wiki/Q83626433) | yard no. (P617), port (P532), owner (P127) | service date (P729), class (P31) | IACS, CCS register, USCG PSIX, EU MRV 2024/2025 | — |
+| Xin Los Angeles | 9307217 | [Q4053391](https://www.wikidata.org/wiki/Q4053391) | yard no. (P617), owner (P127) | service date (P729) | IACS, CCS register, USCG PSIX, EU MRV 2024/2025 | — |
+| Xin Mei Zhou | 9337925 | [Q83631986](https://www.wikidata.org/wiki/Q83631986) | yard no. (P617), port (P532), owner (P127) | service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Xin Nan Sha | 9310056 | [Q105333652](https://www.wikidata.org/wiki/Q105333652) | yard no. (P617), owner (P127) | MMSI (P587), length (P2043), port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Xin Nan Tong | 9262132 | [Q83632012](https://www.wikidata.org/wiki/Q83632012) | MMSI (P587), yard no. (P617), owner (P127) | port (P532), service date (P729) | IACS, CCS register, USCG PSIX, EU MRV 2024/2025 | — |
+| Xin Ning Bo | 9270464 | [Q117024187](https://www.wikidata.org/wiki/Q117024187) | yard no. (P617), port (P532), owner (P127) | MMSI (P587), service date (P729), class (P31) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Xin Ou Zhou | 9337913 | [Q105765027](https://www.wikidata.org/wiki/Q105765027) | yard no. (P617), owner (P127) | MMSI (P587), DWT (P4519), port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Xin Pu Dong | 9270440 | [Q117024186](https://www.wikidata.org/wiki/Q117024186) | yard no. (P617), port (P532), owner (P127) | MMSI (P587), service date (P729), class (P31) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Xin Qin Huang Dao | 9304784 | [Q26884315](https://www.wikidata.org/wiki/Q26884315) | port (P532), owner (P127) | MMSI (P587), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Xin Qin Zhou | 9523005 | [Q117025642](https://www.wikidata.org/wiki/Q117025642) | yard no. (P617), builder (P176), port (P532), owner (P127) | MMSI (P587), service date (P729), class (P31) | IACS, CCS register | USCG PSIX, EU MRV 2024/2025 |
+| Xin Qing Dao | 9270452 | [Q52353549](https://www.wikidata.org/wiki/Q52353549) | yard no. (P617), owner (P127) | MMSI (P587), port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Xin Quan Zhou | 9310032 | [Q105333651](https://www.wikidata.org/wiki/Q105333651) | yard no. (P617), owner (P127) | MMSI (P587), length (P2043), port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Xin Ri Zhao | 9312561 | [Q105333746](https://www.wikidata.org/wiki/Q105333746) | yard no. (P617), owner (P127) | MMSI (P587), length (P2043), port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Xin Shan Tou | 9309942 | [Q105321699](https://www.wikidata.org/wiki/Q105321699) | yard no. (P617), owner (P127) | MMSI (P587), length (P2043), port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Xin Shanghai | 9307231 | [Q52375174](https://www.wikidata.org/wiki/Q52375174) | yard no. (P617), TEU (P1083), speed (P2052), owner (P127) | MMSI (P587), service date (P729) | IACS, CCS register, USCG PSIX, EU MRV 2024/2025 | — |
+| Xin Su Zhou | 9262144 | [Q83632216](https://www.wikidata.org/wiki/Q83632216) | yard no. (P617), owner (P127) | port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Xin Tai Cang | 9320465 | [Q105764415](https://www.wikidata.org/wiki/Q105764415) | yard no. (P617), owner (P127) | MMSI (P587), length (P2043), port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Xin Tian Jin | 9234343 | [Q52351103](https://www.wikidata.org/wiki/Q52351103) | yard no. (P617), owner (P127) | MMSI (P587), port (P532), service date (P729), class (P31) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Xin Wei Hai | 9312573 | [Q105333749](https://www.wikidata.org/wiki/Q105333749) | yard no. (P617), owner (P127) | MMSI (P587), length (P2043), port (P532), service date (P729), class (P31) | IACS, CCS register, USCG PSIX, EU MRV 2024/2025 | — |
+| Xin Wen Zhou | 9523043 | [Q117025646](https://www.wikidata.org/wiki/Q117025646) | yard no. (P617), builder (P176), port (P532), owner (P127) | MMSI (P587), service date (P729), class (P31) | IACS, CCS register | USCG PSIX, EU MRV 2024/2025 |
+| Xin Wu Han | 9328596 | [Q105764682](https://www.wikidata.org/wiki/Q105764682) | yard no. (P617), owner (P127) | MMSI (P587), DWT (P4519), length (P2043), port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Xin Xia Men | 9270476 | [Q117024189](https://www.wikidata.org/wiki/Q117024189) | yard no. (P617), port (P532), owner (P127) | MMSI (P587), service date (P729), class (P31) | IACS, CCS register, USCG PSIX, EU MRV 2024/2025 | — |
+| Xin Xu Zhou | 9523081 | [Q117025647](https://www.wikidata.org/wiki/Q117025647) | yard no. (P617), builder (P176), port (P532), owner (P127) | MMSI (P587), service date (P729), class (P31) | IACS, CCS register | USCG PSIX, EU MRV 2024/2025 |
+| Xin Ya Zhou | 9334935 | [Q52375909](https://www.wikidata.org/wiki/Q52375909) | yard no. (P617), port (P532), owner (P127) | MMSI (P587), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Xin Yan Tai | 9304801 | [Q105321515](https://www.wikidata.org/wiki/Q105321515) | yard no. (P617), owner (P127) | MMSI (P587), DWT (P4519), port (P532), service date (P729), class (P31) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Xin Yan Tian | 9234367 | [Q83626430](https://www.wikidata.org/wiki/Q83626430) | yard no. (P617), owner (P127) | port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Xin Yang Pu | 9320477 | [Q11082034](https://www.wikidata.org/wiki/Q11082034) | yard no. (P617), port (P532), owner (P127) | — | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Xin Yang Shan | 9310020 | [Q105333650](https://www.wikidata.org/wiki/Q105333650) | yard no. (P617), owner (P127) | MMSI (P587), length (P2043), port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Xin Yang Zhou | 9262120 | [Q83637073](https://www.wikidata.org/wiki/Q83637073) | yard no. (P617), owner (P127) | port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Xin Ying Kou | 9312585 | [Q105333750](https://www.wikidata.org/wiki/Q105333750) | yard no. (P617), owner (P127) | MMSI (P587), length (P2043), port (P532), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Xin Zhan Jiang | 9378814 | [Q85974098](https://www.wikidata.org/wiki/Q85974098) | yard no. (P617), owner (P127) | port (P532), official name (P1448), service date (P729) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Xin Zhang Zhou | 9328601 | [Q83490074](https://www.wikidata.org/wiki/Q83490074) | yard no. (P617), port (P532), owner (P127) | service date (P729), class (P31) | IACS, CCS register, USCG PSIX | EU MRV 2024/2025 |
+| Xin Zheng Zhou | 9523029 | [Q117025644](https://www.wikidata.org/wiki/Q117025644) | yard no. (P617), builder (P176), port (P532), owner (P127) | MMSI (P587), service date (P729), class (P31) | IACS, CCS register | USCG PSIX, EU MRV 2024/2025 |
+| Yantian | 9305594 | [Q83489987](https://www.wikidata.org/wiki/Q83489987) | MMSI (P587), TEU (P1083), speed (P2052), owner (P127) | builder (P176), port (P532), service date (P729) | IACS, DNV register, USCG PSIX, EU MRV 2025 | — |
+| YANTIAN I | 9305582 | [Q52375137](https://www.wikidata.org/wiki/Q52375137) | TEU (P1083), speed (P2052), owner (P127) | call sign (P2317), yard no. (P617), builder (P176), port (P532), service date (P729) | IACS, DNV register, USCG PSIX, EU MRV 2024 | — |
+
+**Source columns:** the two right-hand columns cover the registers and registries saved in `reports/registers/`. IACS covers all 210 ships. CCS, DNV and Lloyd's were searched only for ships their society classes (per IACS). USCG PSIX and EU MRV 2024/2025 were searched for every ship. Not included: ABS (not searched), ITU MARS (an attempt was stopped partway, with no saved results), VesselFinder (not saved in the repo) and Equasis (no access).
 
 ## Where a source disagrees with Wikidata (nothing changed)
 | IMO | Ship | Field | Wikidata | Source says | Source |
