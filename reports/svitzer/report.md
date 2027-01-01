@@ -178,31 +178,31 @@ Missing does not always mean it should be added: many tugs have no named vessel 
 
 ## Bureau Veritas results
 
-From your screenshots. Full fields are in `lookups/bv.csv`.
+From your screenshots. Full fields are in `lookups/bv.csv`. Former names and their years are as BV shows them.
 
-| | Svitzer Estelle | Lyndhurst |
-|---|---|---|
-| IMO | 9984144 | 9129495 |
-| Owner | Svitzer Marine Limited | Targe Towing Ltd. |
-| Flag / port | United Kingdom / Middlesbrough | United Kingdom / Southampton |
-| Call sign | MOOL2 | MVCY8 |
-| Built | 17 Nov 2023, Uzmar (yard no. 155) | McTay Marine (no date shown) |
-| GT / NT / deadweight | 499 / 149 / 326 t | not shown / not shown / 174 t |
-| Length / breadth / draught | 32 / 13.2 / 6.13 m | 30 / 11 / 5.5 m |
-| Power / speed | 5050 kW / 12 kn | 2298 kW / not shown |
+| Name | IMO | Former names | Owner | Flag / port | Built | GT | Length (m) | Power (kW) |
+|---|---|---|---|---|---|---|---|---|
+| Svitzer Estelle | 9984144 | none shown | Svitzer Marine Limited | United Kingdom / Middlesbrough | 17 Nov 2023, Uzmar, yard 155 | 499 | 32 | 5050 |
+| Lyndhurst | 9129495 | none shown | Targe Towing Ltd. | United Kingdom / Southampton | McTay Marine, no date | not shown | 30 | 2298 |
+| Fairplay-39 | 9557927 | Pembroke (2025), Svitzer Pembroke (2022), Boa Odin (2010) | Svitzer Marine Limited | Portugal / Madeira | Zamakona, yard 686, no date | 734 | 35.8 | 6102 |
+| DY Pentagon | 9385283 | AOS Phuket (2015), Uniwise Phuket (2007), Svitzer Merlion (2005) | Dongyang Co., Ltd. | South Korea / Yeosu | 15 Nov 2006, Guangzhou Panyu Lingshan, yard LS143 | 499 | 45 | 2610 |
+| Fugro Meridian | 8101331 | Svitzer Meridian (1999), Rig Seismic (1982) | Agung Shipping B.V. | No flag | Flekkefjord, yard 130, no date | 2255 | 72.5 | 1940 |
+| Megalochari VII | 9354985 | Svitzer Muscat (2006) | Dolphin I Maritime Company | Greece / Piraeus | Yard 508, no builder or date | 436 | 30.8 | 3676 |
 
 - **Lyndhurst may have left the fleet.** BV lists it without "Svitzer", owned by Targe Towing Ltd., and the Lloyd's record under Svitzer Lyndhurst is withdrawn. Confirm before adding Svitzer as its operator (Wikidata Q52344008 still uses the old name).
+- **Fairplay-39 is owned by a Svitzer company but may be run by another.** Its name suggests Fairplay Towage. Do not add Svitzer as operator without a source. Wikidata Q83594825 still calls it Boa Odin.
+- **Fugro Meridian's flag conflicts.** BV says no flag, Wikidata says Bahamas, and EU MRV 2025 gives Nassau as its port. It may have left the Bahamas register since.
 
 ### Also in your "Svitzer" search
 
-These may be Svitzer ships or former ones. The search results do not say which, or why they matched.
+The full records show why each matched: a former Svitzer name, or for Svitzer Tiger, its current BV name.
 
 | Name | IMO | Wikidata | Note |
 |---|---|---|---|
-| DY Pentagon | 9385283 | none | Not checked further |
-| Fairplay-39 | 9557927 | Q83594825 | Already in the roster as Boa Odin |
+| DY Pentagon | 9385283 | none | Former Svitzer Merlion |
+| Fairplay-39 | 9557927 | Q83594825 | Former Svitzer Pembroke. Already in the roster as Boa Odin |
 | Fugro Meridian | 8101331 | Q52508334, Q83601166 | Two items: please merge. Q52508334 has the former name Svitzer Meridian. In EU MRV 2025, company Fugro Marine Service B.V. |
-| Megalochari VII | 9354985 | none | Not checked further |
+| Megalochari VII | 9354985 | none | Former Svitzer Muscat |
 | Svitzer Tiger | 1040502 | none | IACS has it as Tiger, classed by BV. The US Coast Guard hit is a false match |
 
 ## Ships needing a manual data pull
@@ -261,16 +261,12 @@ Ships with an active ABS class entry in IACS. Screenshots of each result are eno
 | Svitzer Zoe | 9787857 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9787857) |
 | Twc Artemis | 9765172 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9765172) |
 
-### Bureau Veritas (6 ships)
+### Bureau Veritas (2 ships)
 
 Its search returned server errors to scripted requests. There is no per-ship link, so search by IMO. Open each ship's full record. Svitzer Thames did not come up in your "Svitzer" search, so BV may no longer class it.
 
 | Name | IMO | Link |
 |---|---|---|
-| DY Pentagon | 9385283 | [open](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| Fairplay-39 | 9557927 | [open](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| Fugro Meridian | 8101331 | [open](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| Megalochari VII | 9354985 | [open](https://marine-offshore.bureauveritas.com/bv-fleet) |
 | Svitzer Tiger | 1040502 | [open](https://marine-offshore.bureauveritas.com/bv-fleet) |
 | Svitzer Thames | 9795804 | [open](https://marine-offshore.bureauveritas.com/bv-fleet) |
 
