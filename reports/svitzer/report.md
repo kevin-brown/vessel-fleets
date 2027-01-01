@@ -256,10 +256,19 @@ From your three searches: 56 ships by name, 7 with Svitzer as operator and 49 wi
 
 ## ABS full records
 
-9 ships, from your screenshots. All fields are in `lookups/abs.csv`.
+18 ships, from your screenshots. All fields are in `lookups/abs.csv`.
 
 | Name | IMO | Flag / port | Registered owner | Built | GT | LOA (m) |
 |---|---|---|---|---|---|---|
+| Apex | 9408035 | United Kingdom of Great Britain and Northern Ireland / Southampton | SVITZER EUROPE HOLDING BV | 2008-04-17, Astilleros Gondan S.A. | 643 | 37 |
+| Isla Popa | 1073236 | Republic of Panama / Panama | SVITZER PANAMA INC. | 2025-08-29, Eregli Gemi Insa Sanayi Ve Ticaret A.S. | 392 | 25.9 |
+| Isla Uva | 1073224 | Republic of Panama / Panama | SVITZER PANAMA INC. | 2025-08-28, Eregli Gemi Insa Sanayi Ve Ticaret A.S. | 392 | 25.9 |
+| Lomax | 9657832 | United Kingdom of Great Britain and Northern Ireland / Southampton | SVITZER EUROPE HOLDING BV | 2012-12-21, Sanmar Denizcilik Mak.Ve Tic.A.S. Shipyard | 426 | 28.2 |
+| Patriot | 9412189 | Republic of Georgia / Poti | SVITZER GEORGIA LLC | 2008-03-01, Damen Shipbuilding & Cooperation B.V. | 186 | 26.16 |
+| Phenix | 9408023 | United Kingdom of Great Britain and Northern Ireland / Southampton | SVITZER EUROPE HOLDING BV | 2007-12-18, Astilleros Gondan S.A. | 643 | 37 |
+| Portgarth | 9067685 | Republic of Georgia / Poti | SVITZER GEORGIA LLC | 1995-03-28, Damen Shipbuilding & Cooperation B.V. | 262 | 30.7 |
+| Simson | 9054365 | Republic of Georgia / Poti | SVITZER GEORGIA LLC | 1993-09-20, Construcciones Navales P. Freire, S.A | 314 | 30 |
+| Statia Express | 9417971 | British Virgin Islands / Road Harbour | SEABULK TOWING, INC. | 2007-12-18, Astilleros Zamacona S.A. | hidden in screenshot | 28 |
 | Svitzer Amstel | 9771133 | Republic of Malta / Valletta | not in screenshots | 2015-08-24, Sanmar Denizcilik Makina Ve Ticaret A.S. | 247.5 | 24.4 |
 | Svitzer Arthur | 9956226 | Federative Republic of Brazil / Rio de Janeiro | SVITZER BRASIL SERVICOS MARITIMOS LTDA. | 2023-04-26, Estaleiro Rio Maguari S/A | 298 | 23.2 |
 | Svitzer Atanásio | 9956240 | Federative Republic of Brazil / Rio de Janeiro | not in screenshots | 2023-08-22, Estaleiro Rio Maguari S/A | 298 | 23.2 |
@@ -273,6 +282,8 @@ From your three searches: 56 ships by name, 7 with Svitzer as operator and 49 wi
 - **Do not use:** Arthur and Atanásio show a design deadweight of 1893 t against about 120 t assigned, and Atanásio a design draft of 5.8 m on a 4.4 m depth.
 - **Svitzer Bolbok:** ABS and VesselFinder give the flag as Philippines, but ABS still shows the call sign J8B6391, a Saint Vincent one. Check the call sign before using it.
 - **Svitzer Balder:** class state is "Class Contemplated", not yet "Classed".
+- **Portgarth and Statia Express:** Portgarth shows a design deadweight of 575 t against 189 t assigned. Statia Express shows a design draft equal to its depth (3.3 m). Do not use either value.
+- **Statia Express:** the registered owner is Seabulk Towing, Inc. and the operating company is Svitzer Somara Caribbean Ltd. It is Svitzer's by operator, not owner.
 
 ## Svitzer Echo is now OSL Stellar
 
@@ -280,22 +291,13 @@ The IRClass record (IMO 9592513) shows it as OSL Stellar, Indian flag, port of M
 
 ## Ships needing a manual data pull
 
-### ABS (65 ships)
+### ABS (56 ships)
 
 The search results give only name, class number, IMO number and type, so each ship still needs its full record. Screenshots are enough. Ships with no IMO number have no link: search by class number.
 
 | Name | IMO | Class number | Found in ABS search for Svitzer as | Link |
 |---|---|---|---|---|
-| Apex | 9408035 | 08289705 | owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9408035) |
-| Isla Popa | 1073236 | 25300924 | owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1073236) |
-| Isla Uva | 1073224 | 25300925 | owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1073224) |
-| Lomax | 9657832 | 12189167 | owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9657832) |
 | Lynx | 9804045 | 18281953 | owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9804045) |
-| Patriot | 9412189 | 08287673 | owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9412189) |
-| Phenix | 9408023 | 07289704 | owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9408023) |
-| Portgarth | 9067685 | 95287675 | owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9067685) |
-| Simson | 9054365 | 93287676 | owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9054365) |
-| Statia Express | 9417971 | 07200407 | operator | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9417971) |
 | Statia Glory | 9417995 | 08204455 | operator | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9417995) |
 | Statia Navigator | none | 07187725 | operator | none |
 | Statia Reliant | 9417983 | 08202899 | operator | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9417983) |
