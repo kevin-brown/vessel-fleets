@@ -149,18 +149,16 @@ Missing does not always mean it should be added: many tugs have no named vessel 
 
 ## Things to look at
 
-- **Wikidata name differs from the IACS name.** These are likely renames or sales, but could be a wrong IMO number on the item. Spelling-only differences are included.
+- **Wikidata name differs from the IACS name.** These are likely renames or sales, but could be a wrong IMO number on the item. Spelling-only differences are included. Svitzer Amstel and Svitzer Ingrid are left out: ABS shows those names as current, so the IACS record is out of date.
   - Q83652458 Aliança Minuano → SVITZER DENISE (IMO 9819624)
   - Q83651703 Innovation → SVITZER ELEANOR (IMO 9820623)
   - Q83639350 Mercurius → SVITZER MERCURIUS (IMO 9695523)
   - Q83582878 R Catalunya → SVITZER VIDAR (IMO 9319181)
   - Q111049912 SL Plenty → PB PLENTY (IMO 9530498)
-  - Q83637603 Svitzer Amstel → Bogacay XII (IMO 9771133)
   - Q83638558 Svitzer Bjørn → BJORN (IMO 9008665)
   - Q114353922 Svitzer Heimdahl → SVITZER HEIMDAL (IMO 9788174)
   - Q52315249 Svitzer Helios → VICTORIA (IMO 7321659)
   - Q83648486 Svitzer Hermod → Sanmar Terminal Xv (IMO 9788124)
-  - Q140780781 Svitzer Ingrid → Dinamo Iii (IMO 1037311)
   - Q52375534 Svitzer Mallaig → VB SIRIUS (IMO 9317901)
   - Q83594631 Svitzer Medemblik → SVITZER MADEIRA (IMO 9292905)
   - Q83628620 Svitzer Mercia → MERCIA (IMO 8914685)
@@ -246,9 +244,33 @@ From your three searches: 56 ships by name, 7 with Svitzer as operator and 49 wi
 - **Statia ships:** ABS gives Svitzer as their operating company, and the fleet list goes by operator. Check this against a second source before adding it to Wikidata.
 - **Owner-only results** (such as Lynx, Apex or Portgarth) show ownership, which does not put a ship in the fleet.
 
+## ABS full records
+
+9 ships, from your screenshots. All fields are in `lookups/abs.csv`.
+
+| Name | IMO | Flag / port | Registered owner | Built | GT | LOA (m) |
+|---|---|---|---|---|---|---|
+| Svitzer Amstel | 9771133 | Republic of Malta / Valletta | not in screenshots | 2015-08-24, Sanmar Denizcilik Makina Ve Ticaret A.S. | 247.5 | 24.4 |
+| Svitzer Arthur | 9956226 | Federative Republic of Brazil / Rio de Janeiro | SVITZER BRASIL SERVICOS MARITIMOS LTDA. | 2023-04-26, Estaleiro Rio Maguari S/A | 298 | 23.2 |
+| Svitzer Atanásio | 9956240 | Federative Republic of Brazil / Rio de Janeiro | not in screenshots | 2023-08-22, Estaleiro Rio Maguari S/A | 298 | 23.2 |
+| Svitzer Avon | 9788162 | United Kingdom of Great Britain and Northern Ireland / Bristol | SVITZER EUROMED BV | 2017-07-18, Sanmar Denizcilik Makina Ve Ticaret A.S. | 461 | 28.2 |
+| Svitzer Babitonga | 9997414 | Federative Republic of Brazil / Recife | SVITZER BRASIL SERVICOS MARITIMOS LTDA. | 2024-04-23, Estaleiro Rio Maguari S/A | 298 | 23.2 |
+| Svitzer Balder | 1101148 | The Faroe Islands - The Kingdom of Denmark / Hosvik | P/F SVITZER FAROE ISLANDS | 2026-07-03, Uzmar Gemi Insa San. Ve Tic. As | 812 | 34.9 |
+| Svitzer Barka | 9873876 | Oman / Suhar | SVITZER SOHAR LLC | 2020-01-14, Sanmar Denizcilik Mak.Ve Tic.A.S. Shipyard | 288 | 22.4 |
+| Svitzer Bolbok | 9950155 | Republic of the Philippines / Manila | SVITZER BAHRAIN W.L.L | 2022-12-07, Cheoy Lee Shipyards Limited | 433 | 28.4 |
+| Svitzer Ingrid | 1037311 | The Kingdom of Denmark / Marstal | not in screenshots | 2025-07-11, Sanmar Denizcilik Makina Ve Ticaret A.S. | 382 | 25.4 |
+
+- **Do not use:** Arthur and Atanásio show a design deadweight of 1893 t against about 120 t assigned, and Atanásio a design draft of 5.8 m on a 4.4 m depth.
+- **Svitzer Bolbok:** ABS and VesselFinder give the flag as Philippines, but ABS still shows the call sign J8B6391, a Saint Vincent one. Check the call sign before using it.
+- **Svitzer Balder:** class state is "Class Contemplated", not yet "Classed".
+
+## Svitzer Echo is now OSL Stellar
+
+The IRClass record (IMO 9592513) shows it as OSL Stellar, Indian flag, port of Mumbai, owned by Ocean Sparkle Limited. It has probably left the fleet. The record does not give the date of the sale or rename.
+
 ## Ships needing a manual data pull
 
-### ABS (74 ships)
+### ABS (65 ships)
 
 The search results give only name, class number, IMO number and type, so each ship still needs its full record. Screenshots are enough. Ships with no IMO number have no link: search by class number.
 
@@ -270,14 +292,6 @@ The search results give only name, class number, IMO number and type, so each sh
 | Statia Salute | none | 08188687 | operator | none |
 | Statia Sunrise | 9418004 | 08205238 | operator | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9418004) |
 | Statia Victory | none | 09212123 | operator | none |
-| Svitzer Amstel | 9771133 | 15259054 | name | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9771133) |
-| Svitzer Arthur | 9956226 | 23285542 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9956226) |
-| Svitzer Atanásio | 9956240 | 23285543 | name | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9956240) |
-| Svitzer Avon | 9788162 | 17265812 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9788162) |
-| Svitzer Babitonga | 9997414 | 24288176 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9997414) |
-| Svitzer Balder | 1101148 | 26293357 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1101148) |
-| Svitzer Barka | 9873876 | 20281795 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9873876) |
-| Svitzer Bolbok | 9950155 | 22287956 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9950155) |
 | Svitzer Cassino | 1070868 | 26292255 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1070868) |
 | Svitzer Catuan I | 9788253 | 16265823 | name | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9788253) |
 | Svitzer Chirripo | 9788136 | 17265811 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9788136) |
@@ -291,7 +305,6 @@ The search results give only name, class number, IMO number and type, so each sh
 | Svitzer Genaro | 9819636 | 17268849 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9819636) |
 | Svitzer Hanne | 9688609 | 13202962 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9688609) |
 | Svitzer Heimdal | 9788174 | 17265813 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9788174) |
-| Svitzer Ingrid | 1037311 | 25289483 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1037311) |
 | Svitzer Irlanda D. | 9819648 | 18268850 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9819648) |
 | Svitzer Isabela | 9945370 | 22278066 | name | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9945370) |
 | Svitzer Jamil Darian | 9787869 | 17265838 | name | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9787869) |
@@ -336,14 +349,6 @@ Its search returned server errors to scripted requests. There is no per-ship lin
 | Name | IMO | Link |
 |---|---|---|
 | Svitzer Thames | 9795804 | [open](https://marine-offshore.bureauveritas.com/bv-fleet) |
-
-### Indian Register of Shipping (1 ship)
-
-On the IRS ship list, but the record was not retrieved.
-
-| Name | IMO | Link |
-|---|---|---|
-| Svitzer Echo | 9592513 | [open](https://eplan.irclass.org:8090/IRS_Ship_Info.aspx?Imo_no=9592513) |
 
 ### ITU MARS (166 ships and 7 names)
 
