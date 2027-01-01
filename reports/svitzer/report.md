@@ -507,6 +507,7 @@ In `reports/svitzer/`:
 | `lookups/iacs.csv` | all class rows for each IMO |
 | `lookups/dnv.csv` | DNV Vessel Register |
 | `lookups/rina.csv` | RINA Register Book |
+| `lookups/irs.csv` | Indian Register of Shipping ship search |
 | `lookups/uscg.csv` | US Coast Guard PSIX, false matches marked |
 | `lookups/eu_mrv.csv` | EU THETIS-MRV, 2024 and 2025 |
 
