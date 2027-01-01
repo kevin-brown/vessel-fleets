@@ -375,12 +375,11 @@ Length, beam, deadweight and speed also differ on some ships, mostly by rounding
 [COSCO Shipping Lines' vessel list](https://lines.coscoshipping.com/home/Services/ship/0) and [Seaspan's fleet page](https://www.seaspancorp.com/operating-fleet/), matched to IMO numbers by name and checked against build year and length. Particulars came from ITU, US Coast Guard, EU MRV, CCS and DNV records.
 
 ## Ships that need data lookups
-Class societies are from the [IACS ships-in-class file](https://iacs.org.uk/membership/vessels-in-class/) of 17 December. Ships in two registers are listed once, under the one that gives most. Gaps are what will still be missing after the batch is run. CCS and DNV lookups are done and have no list: those registers cannot fill what is left.
+Class societies are from the [IACS ships-in-class file](https://iacs.org.uk/membership/vessels-in-class/) of 17 December. Ships in two registers are listed once, under the one that gives most. Gaps are what will still be missing after the batch is run. CCS and DNV lookups are done and have no list: those registers cannot fill what is left. Lloyd's Register is also not on the list: ClassDirect is a paid source, so only the public results are used.
 
 | Register | Ships | Still with gaps | Who looks it up |
 |---|---|---|---|
 | CCS | 161 | 116 | Done |
-| Lloyd's Register | 12 | 12 | Public list done; details need your login |
 | DNV | 9 | 0 | Done |
 | ABS | 17 | 17 | **You: screenshots** |
 | No current class | 2 | 2 | **You: Equasis screenshots** |
@@ -409,24 +408,6 @@ No register gives MMSI (use [ITU MARS](https://www.itu.int/mmsapp/ShipStation/li
 | 9516466 | COSCO Portugal | builder, yard no. |
 | 9516442 | Cosco Spain | nothing; screenshot would add a reference |
 | 9355575 | COSCO Taicang | port, DWT, builder, yard no. |
-
-### Lloyd's Register: screenshots needed for details
-The [public list](https://www.lr.org/en/about-us/who-we-are/lr-ships-in-class/) gives only name, flag, owner and build date. [Class Direct](https://classdirect.lr.org) needs a login: screenshot the particulars page (`classdirect.lr.org/lros?lrno=<IMO>`) if you have one.
-
-| IMO | Ship | Still missing |
-|---|---|---|
-| 9345439 | Cosco Africa | yard no. |
-| 9345427 | Cosco America | yard no. |
-| 9345403 | Cosco Asia | port, builder, yard no. |
-| 9345415 | COSCO Europe | port, yard no. |
-| 9448786 | Cosco Indonesia | beam, DWT, TEU, yard no., speed |
-| 9448748 | Cosco Japan | TEU, speed |
-| 9448750 | COSCO Korea | beam, DWT, TEU, speed |
-| 9448774 | Cosco Malaysia | yard no., speed |
-| 9448762 | Cosco Philippines | yard no. |
-| 9448803 | Cosco Prince Rupert | port, beam, TEU, yard no., speed |
-| 9448798 | COSCO Thailand | beam, DWT, TEU, yard no. |
-| 9448815 | COSCO Vietnam | port, beam, TEU, yard no., speed |
 
 ### No current class: screenshots needed
 Equasis ship info and history, please.
