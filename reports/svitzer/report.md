@@ -613,7 +613,7 @@ In `reports/svitzer/`:
 | `ships.csv` | one row per ship, with the gap lists |
 | `lookups/wikidata.csv` | every ship-property statement on the items, with reference counts |
 | `lookups/iacs.csv` | all class rows for each IMO |
-| `lookups/dnv.csv` | DNV Vessel Register |
+| `lookups/dnv.csv` | DNV Vessel Register, hits only: every IMO was searched |
 | `lookups/rina.csv` | RINA Register Book |
 | `lookups/abs.csv` | ABS ships awaiting a manual pull, with links |
 | `lookups/bv.csv` | Bureau Veritas, from your screenshots |
