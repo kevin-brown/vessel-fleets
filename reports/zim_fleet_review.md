@@ -390,7 +390,7 @@ Also open: Bureau Veritas ship pages for Contship Era (9507702), MTT Bangkok (99
 
 ## 6. Ships needing a GISIS lookup
 
-These are the 53 ships in section 5 without a GISIS record or GISIS search result. The table keeps the 52 where GISIS could fill at least one gap, sorted by count, highest first, then by IMO. The fields are the seven that GISIS pages in the uploads show and the report uses: name, flag, MMSI, owner, GT, call sign and build year. Call sign and build year are counted only where Wikidata lacks them (call sign: P2317; build year: P571). Operator, builder, deadweight and length are left out because no GISIS screenshot has shown them. The gaps come from the Missing column of section 4a, which was checked against live Wikidata on 31 December.
+These are the 53 ships in section 5 without a GISIS record or GISIS search result. The table keeps the 52 where GISIS could fill at least one gap, sorted by count, highest first, then by IMO. The fields are the seven that GISIS pages in the uploads show and the report uses: name, flag, MMSI, owner, GT, call sign and build year. Call sign and build year are counted only where Wikidata lacks them (call sign: P2317; build year: P571). Operator, builder, deadweight and length are left out because no GISIS screenshot has shown them. The gaps were rechecked live against Wikidata on 1 January for all seven fields: name (P1448), flag (P8047), MMSI (P587), owner (P127), GT (P1093), call sign (P2317) and build year (P571). GT had no gap in any of the 53 ships. Ships that have a register value in the pending reconciliation file (`reports/next_quickstatements.txt`) stay in the table until a GISIS pull confirms the value.
 
 Not in the table, because GISIS could fill no gap: ZIM China (9389382).
 
