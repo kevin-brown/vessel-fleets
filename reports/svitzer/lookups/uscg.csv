@@ -2,6 +2,7 @@ queried_imo,result,name,flag,status,newest_certificate,note,retrieved
 1022627,false match,MISS CAMERON,UNITED STATES,Active,2026-07-06,US official number equals the IMO number; a different vessel,2027-01-01
 1022639,false match,CARPE DIEM,UNITED STATES,Active,none,US official number equals the IMO number; a different vessel,2027-01-01
 1037311,false match,RED HOT SHOT,UNITED STATES,Active,none,US official number equals the IMO number; a different vessel,2027-01-01
+1040502,false match,LUCKY 13,UNITED STATES,Active,2026-12-15,US official number equals the IMO number; a different vessel,2027-01-01
 1070856,false match,GD 981,UNITED STATES,Active,none,US official number equals the IMO number; a different vessel,2027-01-01
 1070868,false match,JEFCIN,UNITED STATES,Active,none,US official number equals the IMO number; a different vessel,2027-01-01
 1093872,false match,IRIS,UNITED STATES,Active,2026-08-07,US official number equals the IMO number; a different vessel,2027-01-01
@@ -9,6 +10,7 @@ queried_imo,result,name,flag,status,newest_certificate,note,retrieved
 7321659,not found,,,,,,2027-01-01
 8000848,not found,,,,,,2027-01-01
 8003644,not found,,,,,,2027-01-01
+8101331,not found,,,,,,2027-01-01
 8102141,not found,,,,,,2027-01-01
 8104292,not found,,,,,,2027-01-01
 8113657,not found,,,,,,2027-01-01
@@ -87,6 +89,7 @@ queried_imo,result,name,flag,status,newest_certificate,note,retrieved
 9342334,not found,,,,,,2027-01-01
 9342451,not found,,,,,,2027-01-01
 9352793,not found,,,,,,2027-01-01
+9354985,not found,,,,,,2027-01-01
 9355006,not found,,,,,,2027-01-01
 9357834,not found,,,,,,2027-01-01
 9359430,found,SVITZER GRAND BAHAMA,BAHAMAS,Active,none,,2027-01-01
@@ -109,6 +112,7 @@ queried_imo,result,name,flag,status,newest_certificate,note,retrieved
 9380116,not found,,,,,,2027-01-01
 9380128,not found,,,,,,2027-01-01
 9380130,not found,,,,,,2027-01-01
+9385283,not found,,,,,,2027-01-01
 9389590,not found,,,,,,2027-01-01
 9389796,not found,,,,,,2027-01-01
 9389801,not found,,,,,,2027-01-01
