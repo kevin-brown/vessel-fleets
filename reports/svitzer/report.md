@@ -147,6 +147,16 @@ Of the 164 items:
 A property counts as unreferenced when any of its statements has no reference. A reference that only says "imported from Wikipedia" counts as a reference here.
 Missing does not always mean it should be added: many tugs have no named vessel class (P289). Retirement (P730), demolition (P576) and events (P793) are not counted as missing.
 
+## Wikidata name search
+
+I searched Wikidata by exact name, including former names, for the 165 ships with no item for their IMO number and the 11 names without one.
+
+- **Ships with an IMO number:** no missing items found. The name matches are for other ships (a different IMO number) or historic vessels.
+- **Wonga** (no IMO on svitzer.com, listed at Adelaide): likely [Q84255748](https://www.wikidata.org/wiki/Q84255748), a tug built in 1983, IMO 8116465. VesselFinder shows an Australian tug of that name and number. Confirm before adding Svitzer as its operator.
+- **Mersey** is listed as a pilot boat at Eden. None of the items of that name fits.
+
+This search would miss an item that spells the name differently.
+
 ## Things to look at
 
 - **Wikidata name differs from the IACS name.** These are likely renames or sales, but could be a wrong IMO number on the item. Spelling-only differences are included. Svitzer Amstel and Svitzer Ingrid are left out: ABS shows those names as current, so the IACS record is out of date.
