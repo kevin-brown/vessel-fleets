@@ -82,7 +82,7 @@ No new COSCO SHIPPING Lines ship came out of these.
 | [Tokyo MOU](https://apcis.tmou.org) | Needs a CAPTCHA, so you would have to search it |
 | [Paris MOU](https://parismou.org/inspection-database/inspection-search) | Has an anti-bot check, so you would have to search it |
 
-ITU was not searched again: its records carry no IMO number.
+ITU MARS does accept IMO numbers. An attempt to look up all 210 ships was stopped at ship 136 of 210 (27 December) when ITU began refusing automated requests with HTTP 403. No ITU CSV was saved, because the script writes its results only at the end. The earlier note that ITU records carry no IMO number was wrong. ITU results for the remaining ships need to be run from a browser or after ITU lifts the refusal.
 
 ## Register lookups (CSV files)
 All 210 ships are in `reports/registers/`. Each file has one row per ship and, where it was looked up, a `lookup_status` column.
