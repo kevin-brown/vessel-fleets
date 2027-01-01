@@ -1,7 +1,7 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
 COSCO,COSCO Shipping Lines,Songyunhe,9160700,352153000,Panama,,,1998,,,182,16737,24237,,https://www.wikidata.org/wiki/Q117082474
 COSCO,COSCO Shipping Lines,Fengyunhe,9160712,357025000,Panama,,,1998,,,182,16737,24251,,https://www.wikidata.org/wiki/Q117082475
-COSCO,COSCO Shipping Lines,TAMPA I,9196840,,Liberia,,,2000,,,294,74661,81563,,https://www.wikidata.org/wiki/Q83488297
+COSCO,COSCO Shipping Lines,TAMPA I,9196840,636019355,Liberia,,,2000,,,294,74661,81563,,https://www.wikidata.org/wiki/Q83488297
 COSCO,COSCO Shipping Lines,Qing Yun He,9214513,412148000,People's Republic of China,,,2000,,,179,20624,25645,,https://www.wikidata.org/wiki/Q117022842
 COSCO,COSCO Shipping Lines,COSCO Shanghai,9221097,,United Kingdom,,,2001,,,280,65531,,,https://www.wikidata.org/wiki/Q83583085
 COSCO,COSCO Shipping Lines,Areopolis,9222467,,Liberia,,,2000,,,207.44,25630,33694,,https://www.wikidata.org/wiki/Q84265910
@@ -39,7 +39,7 @@ COSCO,COSCO Shipping Lines,Xin Fu Zhou,9304796,413076000,People's Republic of Ch
 COSCO,COSCO Shipping Lines,Xin Yan Tai,9304801,413125000,People's Republic of China,,,2005,,,279.9,66452,69225,,https://www.wikidata.org/wiki/Q105321515
 COSCO,COSCO Shipping Lines,Xin Chang Shu,9304813,413133000,People's Republic of China,,,2005,,,279.90,69229,69229,,https://www.wikidata.org/wiki/Q83607213
 COSCO,COSCO Shipping Lines,SHANGHAI,9305570,256940000,Malta,,,2006,,,350.56,99833,113939,,https://www.wikidata.org/wiki/Q1024166
-COSCO,COSCO Shipping Lines,YANTIAN I,9305582,240499000,Malta,,,2006,,,350.56,109149,113939,,https://www.wikidata.org/wiki/Q52375137
+COSCO,COSCO Shipping Lines,YANTIAN I,9305582,256938000,Malta,,,2006,,,350.56,109149,113939,,https://www.wikidata.org/wiki/Q52375137
 COSCO,COSCO Shipping Lines,Yantian,9305594,,Malta,,,2006,,,350.56,109149,113939,,https://www.wikidata.org/wiki/Q83489987
 COSCO,COSCO Shipping Lines,Xin Los Angeles,9307217,477158700,Hong Kong,,,2006,,,337,108069,111889.4,,https://www.wikidata.org/wiki/Q4053391
 COSCO,COSCO Shipping Lines,Xin Shanghai,9307231,477282900,Hong Kong,,,2006,,,336.70,108069,111737,,https://www.wikidata.org/wiki/Q52375174

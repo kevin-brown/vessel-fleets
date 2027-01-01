@@ -1,4 +1,5 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
+Royal Caribbean Group,Royal Caribbean International,Hero of the Seas,1083023,,The Bahamas,,,2027,,,365,250800,21513,,https://www.wikidata.org/wiki/Q139546221
 Royal Caribbean Group,Royal Caribbean International,Grandeur of the Seas,9102978,311315000,The Bahamas,,,1996,,,279.0,73817,,,https://www.wikidata.org/wiki/Q2635563
 Royal Caribbean Group,Royal Caribbean International,Enchantment of the Seas,9111802,311733000,The Bahamas,,,1997,,,279.60,82910,,,https://www.wikidata.org/wiki/Q1340017
 Royal Caribbean Group,Royal Caribbean International,Rhapsody of the Seas,9116864,311805000,The Bahamas,,,1997,,,279,78878,,,https://www.wikidata.org/wiki/Q2016648
