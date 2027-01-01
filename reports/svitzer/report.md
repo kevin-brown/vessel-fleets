@@ -617,8 +617,7 @@ In `reports/svitzer/`:
 | `lookups/rina.csv` | RINA Register Book |
 | `lookups/abs.csv` | ABS ships awaiting a manual pull, with links |
 | `lookups/bv.csv` | Bureau Veritas, from your screenshots |
-| `lookups/irs.csv` | Indian Register of Shipping ship search |
-| `lookups/irs.csv` | Indian Register of Shipping ship search |
+| `lookups/irs.csv` | Indian Register of Shipping ship search, hits only: every IMO was checked against its list |
 | `lookups/uscg.csv` | US Coast Guard PSIX, false matches marked |
 | `lookups/eu_mrv.csv` | EU THETIS-MRV, 2024 and 2025 |
 
