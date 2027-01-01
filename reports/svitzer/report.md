@@ -279,6 +279,163 @@ On the IRS ship list, but the record was not retrieved.
 |---|---|---|
 | Svitzer Echo | 9592513 | [open](https://eplan.irclass.org:8090/IRS_Ship_Info.aspx?Imo_no=9592513) |
 
+### ITU MARS (143 ships and 7 names)
+
+The site refused a request (HTTP 403) partway through the run, so the search stopped and was not retried. There is no per-ship link until a ship has been searched: open the [ship station search](https://mmsapp.itu.int/mmsapp/ShipStation/list) and enter the IMO number under Vessel ID Number, or the name.
+
+| Name | IMO |
+|---|---|
+| Bogacay XII | 9771133 |
+| Dy Pentagon | 9385283 |
+| Fugro Meridian | 8101331 |
+| Megalochari Vii | 9354985 |
+| Sanmar Terminal Xv | 9788124 |
+| Sprightly | 9654139 |
+| Svitzer Abaco | 9949338 |
+| Svitzer Abrolhos | 9881275 |
+| Svitzer Adira | 9788112 |
+| Svitzer Angola | 9581564 |
+| Svitzer Aplaya | 9944106 |
+| Svitzer Arthur | 9956226 |
+| Svitzer Atanasio | 9956240 |
+| Svitzer Avon | 9788162 |
+| Svitzer Babitonga | 9997414 |
+| Svitzer Bargate | 9701970 |
+| Svitzer Barka | 9873876 |
+| Svitzer Barracuda | 9627198 |
+| Svitzer Bass | 9783100 |
+| Svitzer Beata | 9760835 |
+| Svitzer Beta | 9592410 |
+| Svitzer Bilby | 9965150 |
+| Svitzer Bolbok | 9950155 |
+| Svitzer Bondi | 9735086 |
+| Svitzer Boodie | 9673953 |
+| Svitzer Chittagong | 9843493 |
+| Svitzer Deben | 9695585 |
+| Svitzer Denise | 9819624 |
+| Svitzer Dhaka | 9820556 |
+| Svitzer Dilmun | 9736274 |
+| Svitzer Dorado | 9965162 |
+| Svitzer Dragon | 9965174 |
+| Svitzer Dugite | 9768411 |
+| Svitzer Dugong | 9673965 |
+| Svitzer Echo | 9592513 |
+| Svitzer Edda | 9898929 |
+| Svitzer Eduardo | 9840960 |
+| Svitzer Eleanor | 9820623 |
+| Svitzer Elias D | 9840946 |
+| Svitzer Elizabeth | 9965136 |
+| Svitzer Elmina | 9957086 |
+| Svitzer Embla | 9898917 |
+| Svitzer Estelle | 9984144 |
+| Svitzer Eston | 9701968 |
+| Svitzer Eureka | 9783083 |
+| Svitzer Euro | 9673941 |
+| Svitzer Evros | 9957098 |
+| Svitzer Flinders | 9783095 |
+| Svitzer Foxtrot | 9592525 |
+| Svitzer Freeport | 9681027 |
+| Svitzer Gaia | 9602447 |
+| Svitzer Ganges | 9756468 |
+| Svitzer Genaro | 9819636 |
+| Svitzer Geo | 9602459 |
+| Svitzer Glenrock | 9795866 |
+| Svitzer Gwardar | 9768435 |
+| Svitzer Hanne | 9688609 |
+| Svitzer Heimdal | 9788174 |
+| Svitzer Heron | 9578581 |
+| Svitzer Irlanda D | 9819648 |
+| Svitzer Jamil Darian | 9787869 |
+| Svitzer Joaquim R | 9840958 |
+| Svitzer Jorge D. | 9956238 |
+| Svitzer Jubilee | 9963920 |
+| Svitzer Jupiter | 9878254 |
+| Svitzer Kadala | 9768409 |
+| Svitzer Karsada | 9944120 |
+| Svitzer Kent | 9695602 |
+| Svitzer Khulna | 9820568 |
+| Svitzer Kikonas | 9965887 |
+| Svitzer Kingfisher | 9965186 |
+| Svitzer Koombana | 9905461 |
+| Svitzer Liwa | 9861158 |
+| Svitzer London | 9695511 |
+| Svitzer Lynx | 9578555 |
+| Svitzer Macquarie | 9581631 |
+| Svitzer Maimon | 9760823 |
+| Svitzer Maria Darian | 9727742 |
+| Svitzer Marlston | 9920473 |
+| Svitzer Mercurius | 9695523 |
+| Svitzer Meridian | 9834167 |
+| Svitzer Monarch | 9756470 |
+| Svitzer Monte Cristi | 9788241 |
+| Svitzer Monte K.T. | 9956252 |
+| Svitzer Mulga | 9768423 |
+| Svitzer Naiad | 9581629 |
+| Svitzer Nana | 9581643 |
+| Svitzer Nereid | 9581617 |
+| Svitzer Newton | 9819246 |
+| Svitzer North | 9881263 |
+| Svitzer Orfeas | 9965899 |
+| Svitzer Otway | 9679828 |
+| Svitzer Pacuare | 9788148 |
+| Svitzer Padrao | 9581590 |
+| Svitzer Palmerston | 9803857 |
+| Svitzer Perentie | 9673977 |
+| Svitzer Pinda | 9581605 |
+| Svitzer Port Said 1 | 9858125 |
+| Svitzer Port Said 2 | 9858137 |
+| Svitzer Port Said 3 | 9930703 |
+| Svitzer Ran | 9760847 |
+| Svitzer Rangpur | 9820570 |
+| Svitzer Redhead | 9848182 |
+| Svitzer Reventazon | 9788150 |
+| Svitzer Roberto M | 9840934 |
+| Svitzer Rocha Pedro | 9997402 |
+| Svitzer Rota | 9760859 |
+| Svitzer Rowley | 9965198 |
+| Svitzer Ruby | 9851000 |
+| Svitzer Saham | 9873539 |
+| Svitzer Sahwa | 9765237 |
+| Svitzer Santa Clara | 9944118 |
+| Svitzer Santo Nino | 9965904 |
+| Svitzer Setimio | 9787871 |
+| Svitzer Shinas | 9873527 |
+| Svitzer Sohar | 9844320 |
+| Svitzer Sonia | 9787883 |
+| Svitzer Soyo | 9581588 |
+| Svitzer Stockton | 9581655 |
+| Svitzer Stokes | 9803845 |
+| Svitzer Suez 1 | 9892913 |
+| Svitzer Suez 2 | 9892925 |
+| Svitzer Suez 3 | 9930715 |
+| Svitzer Sutor | 9765249 |
+| Svitzer Swift | 9578579 |
+| Svitzer Tempest | 9793076 |
+| Svitzer Thames | 9795804 |
+| Svitzer Titan | 9780055 |
+| Svitzer Trident | 9769398 |
+| Svitzer Tylos | 9736262 |
+| Svitzer Typhoon | 9780067 |
+| Svitzer Vale | 9831921 |
+| Svitzer Venture | 9650107 |
+| Svitzer Venus | 9681053 |
+| Svitzer Vestri | 9898905 |
+| Svitzer Vision | 9650092 |
+| Svitzer Waratah | 9667801 |
+| Svitzer Wilu | 9881287 |
+| Svitzer Zaire | 9581576 |
+| Svitzer Zoe | 9787857 |
+| Tancred | 9654127 |
+| Tiger | 1040502 |
+| Twc Artemis | 9765172 |
+| Mersey | none |
+| Wonga | none |
+| Svitzer Seara | none |
+| Svitzer Osprey | none |
+| Svitzer Emma | none |
+| Stirling Osprey | none |
+| Svitzer Marlin | none |
+
 ## All ships
 
 305 ships with an IMO number, plus 7 names from svitzer.com with no single IMO number.
@@ -617,6 +774,7 @@ In `reports/svitzer/`:
 | `lookups/rina.csv` | RINA Register Book, hits only, with full records from your screenshots: every IMO was searched |
 | `lookups/abs.csv` | ABS ships awaiting a manual pull, with links |
 | `lookups/bv.csv` | Bureau Veritas, from your screenshots |
+| `lookups/itu_mars.csv` | ITU MARS ship station records: 162 of 305 IMO numbers searched, 96 with a record |
 | `lookups/irs.csv` | Indian Register of Shipping ship search, hits only: every IMO was checked against its list |
 | `lookups/uscg.csv` | US Coast Guard PSIX, hits only: every IMO was searched |
 | `lookups/eu_mrv.csv` | EU THETIS-MRV, hits only: every IMO was checked for 2024 and 2025 |
