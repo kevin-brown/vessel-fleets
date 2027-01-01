@@ -188,7 +188,9 @@ From your screenshots. Full fields are in `lookups/bv.csv`. Former names and the
 | DY Pentagon | 9385283 | AOS Phuket (2015), Uniwise Phuket (2007), Svitzer Merlion (2005) | Dongyang Co., Ltd. | South Korea / Yeosu | 15 Nov 2006, Guangzhou Panyu Lingshan, yard LS143 | 499 | 45 | 2610 |
 | Fugro Meridian | 8101331 | Svitzer Meridian (1999), Rig Seismic (1982) | Agung Shipping B.V. | No flag | Flekkefjord, yard 130, no date | 2255 | 72.5 | 1940 |
 | Megalochari VII | 9354985 | Svitzer Muscat (2006) | Dolphin I Maritime Company | Greece / Piraeus | Yard 508, no builder or date | 436 | 30.8 | 3676 |
+| Svitzer Tiger | 1040502 | Tiger (2023) | Ocean S.r.l. Unipersonale | United Kingdom / Middlesbrough | 16 Jan 2025, Uzmar, yard 166 | 499 | 32 | 4700 |
 
+- **Svitzer Tiger's owner is not a Svitzer company.** BV gives Ocean S.r.l. Unipersonale. IACS still calls the ship Tiger. BV also shows its draught as 425 m, which must be an error; `bv.csv` keeps it as shown.
 - **Lyndhurst may have left the fleet.** BV lists it without "Svitzer", owned by Targe Towing Ltd., and the Lloyd's record under Svitzer Lyndhurst is withdrawn. Confirm before adding Svitzer as its operator (Wikidata Q52344008 still uses the old name).
 - **Fairplay-39 is owned by a Svitzer company but may be run by another.** Its name suggests Fairplay Towage. Do not add Svitzer as operator without a source. Wikidata Q83594825 still calls it Boa Odin.
 - **Fugro Meridian's flag conflicts.** BV says no flag, Wikidata says Bahamas, and EU MRV 2025 gives Nassau as its port. It may have left the Bahamas register since.
@@ -203,7 +205,7 @@ The full records show why each matched: a former Svitzer name, or for Svitzer Ti
 | Fairplay-39 | 9557927 | Q83594825 | Former Svitzer Pembroke. Already in the roster as Boa Odin |
 | Fugro Meridian | 8101331 | Q52508334, Q83601166 | Two items: please merge. Q52508334 has the former name Svitzer Meridian. In EU MRV 2025, company Fugro Marine Service B.V. |
 | Megalochari VII | 9354985 | none | Former Svitzer Muscat |
-| Svitzer Tiger | 1040502 | none | IACS has it as Tiger, classed by BV. The US Coast Guard hit is a false match |
+| Svitzer Tiger | 1040502 | none | BV calls it Svitzer Tiger, IACS still Tiger. The US Coast Guard hit is a false match |
 
 ## Ships needing a manual data pull
 
@@ -261,13 +263,12 @@ Ships with an active ABS class entry in IACS. Screenshots of each result are eno
 | Svitzer Zoe | 9787857 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9787857) |
 | Twc Artemis | 9765172 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9765172) |
 
-### Bureau Veritas (2 ships)
+### Bureau Veritas (1 ship)
 
 Its search returned server errors to scripted requests. There is no per-ship link, so search by IMO. Open each ship's full record. Svitzer Thames did not come up in your "Svitzer" search, so BV may no longer class it.
 
 | Name | IMO | Link |
 |---|---|---|
-| Svitzer Tiger | 1040502 | [open](https://marine-offshore.bureauveritas.com/bv-fleet) |
 | Svitzer Thames | 9795804 | [open](https://marine-offshore.bureauveritas.com/bv-fleet) |
 
 ### Indian Register of Shipping (1 ship)
