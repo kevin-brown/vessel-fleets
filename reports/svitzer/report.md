@@ -174,6 +174,7 @@ Missing does not always mean it should be added: many tugs have no named vessel 
 - **DNV** knows one ship, IMO 9547855: DSG Titan, owned and managed by Doyle Shipping Group. Wikidata calls it Svitzer Nabi.
 - **RINA** has four new Greek-flag tugs (IMO 9957086, 9957098, 9965887, 9965899), owner Svitzer Hellas Maritime Company. All four were built in 2023 by Eregli at Zonguldak. Elmina and Evros have MTU engines (5120 kW), Kikonas and Orfeas Caterpillar (4200 kW). Full records and links are in `lookups/rina.csv`.
 - **US Coast Guard** returned 8 false matches: a US official number equals the IMO number. `registries.py uscg` does not filter these out and should be fixed. Many of its other records are years old.
+- **VesselFinder** shows 62 of the 304 IMO numbers under a name without "Svitzer", which may mean a sale, a rename or just a local naming habit. Its pages for the 7 names without an IMO number include unrelated ships.
 - **EU MRV** (2024 and 2025) has one of these ships: Fugro Meridian (IMO 8101331), in 2025.
 
 ## Bureau Veritas results
@@ -435,6 +436,14 @@ The site refused a request (HTTP 403) partway through the run, so the search sto
 | Svitzer Emma | none |
 | Stirling Osprey | none |
 | Svitzer Marlin | none |
+
+### VesselFinder (1 ship)
+
+No page for the IMO number.
+
+| Name | IMO | Link |
+|---|---|---|
+| Svitzer Bison | 8982163 | [open](https://www.vesselfinder.com/vessels/details/8982163) |
 
 ## All ships
 
@@ -774,6 +783,7 @@ In `reports/svitzer/`:
 | `lookups/rina.csv` | RINA Register Book, hits only, with full records from your screenshots: every IMO was searched |
 | `lookups/abs.csv` | ABS ships awaiting a manual pull, with links |
 | `lookups/bv.csv` | Bureau Veritas, from your screenshots |
+| `lookups/vesselfinder.csv` | VesselFinder pages: 304 IMO numbers and 12 pages matching the 7 names without one. Leads only, not references |
 | `lookups/itu_mars.csv` | ITU MARS ship station records: 162 of 305 IMO numbers searched, 96 with a record |
 | `lookups/irs.csv` | Indian Register of Shipping ship search, hits only: every IMO was checked against its list |
 | `lookups/uscg.csv` | US Coast Guard PSIX, hits only: every IMO was searched |
