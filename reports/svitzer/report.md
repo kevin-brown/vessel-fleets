@@ -1,6 +1,6 @@
 # Svitzer fleet review, 2027-01-01
 
-**305 ships looked at.** 153 have a Wikidata item and 152 do not. Only 8 of the items name Svitzer (Q10686364) as operator, so `data/wikidata/svitzer.csv` lists 8 ships.
+**328 ships looked at.** 163 have a Wikidata item and 165 do not. Only 8 of the items name Svitzer (Q10686364) as operator, so `data/wikidata/svitzer.csv` lists 8 ships.
 
 ## Where this stands
 
@@ -106,9 +106,9 @@ These pages are a source for operator (P137). The IMO number still rests on a na
 | Status | All ships | Without a Wikidata item |
 |---|---|---|
 | in class under a Svitzer name | 236 | 133 |
-| now classed under another name | 27 | 6 |
+| now classed under another name | 48 | 18 |
 | candidate IMO for a listed name | 21 | 9 |
-| not in IACS snapshot | 11 | 0 |
+| not in IACS snapshot | 13 | 1 |
 | Svitzer name | 9 | 3 |
 | class withdrawn: sold for recycling | 2 | 1 |
 
@@ -116,32 +116,32 @@ These pages are a source for operator (P137). The IMO number still rests on a na
 
 ## Gaps across the items
 
-Of the 154 items:
+Of the 164 items:
 
 | Property | Items missing it | Items with it but unreferenced |
 |---|---|---|
-| instance of (P31) | 0 | 100 |
-| IMO ship number (P458) | 0 | 97 |
-| MMSI (P587) | 113 | 39 |
-| call sign (P2317) | 96 | 47 |
-| country of registry (P8047) | 18 | 113 |
-| port of registry (P532) | 111 | 43 |
-| operator (P137) | 145 | 8 |
-| owned by (P127) | 153 | 1 |
-| official name (P1448) | 133 | 16 |
-| manufacturer (P176) | 91 | 53 |
-| yard number (P617) | 112 | 34 |
-| vessel class (P289) | 154 | 0 |
-| inception (P571) | 154 | 0 |
-| service entry (P729) | 7 | 144 |
-| gross tonnage (P1093) | 19 | 85 |
-| net tonnage (P2790) | 154 | 0 |
-| length (P2043) | 24 | 77 |
-| beam (P2261) | 152 | 2 |
-| draft (P2262) | 137 | 16 |
-| powered by (P516) | 154 | 0 |
-| nominal power output (P2109) | 154 | 0 |
-| speed (P2052) | 154 | 0 |
+| instance of (P31) | 0 | 109 |
+| IMO ship number (P458) | 0 | 105 |
+| MMSI (P587) | 122 | 40 |
+| call sign (P2317) | 97 | 54 |
+| country of registry (P8047) | 19 | 114 |
+| port of registry (P532) | 117 | 47 |
+| operator (P137) | 155 | 8 |
+| owned by (P127) | 163 | 1 |
+| official name (P1448) | 136 | 23 |
+| manufacturer (P176) | 101 | 53 |
+| yard number (P617) | 118 | 38 |
+| vessel class (P289) | 164 | 0 |
+| inception (P571) | 164 | 0 |
+| service entry (P729) | 7 | 154 |
+| gross tonnage (P1093) | 19 | 94 |
+| net tonnage (P2790) | 164 | 0 |
+| length (P2043) | 24 | 87 |
+| beam (P2261) | 162 | 2 |
+| draft (P2262) | 147 | 16 |
+| powered by (P516) | 164 | 0 |
+| nominal power output (P2109) | 164 | 0 |
+| speed (P2052) | 164 | 0 |
 | significant event (P793) | n/a | 1 |
 
 A property counts as unreferenced when any of its statements has no reference. A reference that only says "imported from Wikipedia" counts as a reference here.
@@ -174,7 +174,7 @@ Missing does not always mean it should be added: many tugs have no named vessel 
 - **DNV** knows one ship, IMO 9547855: DSG Titan, owned and managed by Doyle Shipping Group. Wikidata calls it Svitzer Nabi.
 - **RINA** has four new Greek-flag tugs (IMO 9957086, 9957098, 9965887, 9965899), owner Svitzer Hellas Maritime Company. All four were built in 2023 by Eregli at Zonguldak. Elmina and Evros have MTU engines (5120 kW), Kikonas and Orfeas Caterpillar (4200 kW). Full records and links are in `lookups/rina.csv`.
 - **US Coast Guard** returned 8 false matches: a US official number equals the IMO number. `registries.py uscg` does not filter these out and should be fixed. Many of its other records are years old.
-- **VesselFinder** shows 62 of the 304 IMO numbers under a name without "Svitzer", which may mean a sale, a rename or just a local naming habit. Its pages for the 7 names without an IMO number include unrelated ships.
+- **VesselFinder** shows 77 of the 326 IMO numbers under a name without "Svitzer", which may mean a sale, a rename or just a local naming habit. Its pages for the 7 names without an IMO number include unrelated ships.
 - **Svitzer Bison** (IMO 8982163) has no VesselFinder page. BalticShipping shows it as an active tug, built 2003 by Gemsan in Istanbul, formerly Aytak (2008), 78 GT.
 - **EU MRV** (2024 and 2025) has one of these ships: Fugro Meridian (IMO 8101331), in 2025.
 
@@ -209,61 +209,125 @@ The full records show why each matched: a former Svitzer name, or for Svitzer Ti
 | Megalochari VII | 9354985 | none | Former Svitzer Muscat |
 | Svitzer Tiger | 1040502 | none | BV calls it Svitzer Tiger, IACS still Tiger. The US Coast Guard hit is a false match |
 
+## ABS search results
+
+From your three searches: 56 ships by name, 7 with Svitzer as operator and 49 with Svitzer as owner, 74 in all. 27 were new to this review:
+
+| Name | IMO | Type | Previous name | Found as | Wikidata |
+|---|---|---|---|---|---|
+| Svitzer Catuan I | 9788253 | Tug | BOGACAY XXIII | name | none found |
+| Svitzer Chirripo | 9788136 | Tug | SANMAR TERMINAL XVI | name, owner | none found |
+| Svitzer Encantadas | 1070870 | Tug | ERM 2168 | name, owner | none found |
+| Svitzer Isabela | 9945370 | Tug | BOGACAY XLIV | name | none found |
+| Svitzer Kane | none | Special Purpose Vessel |  | name, owner | not searched |
+| Svitzer Manzanillo | 1097751 | Tug |  | name | none found |
+| Svitzer Pontoon | 9841720 | Barge |  | name, owner | none found |
+| Svitzer Rivas | 9931434 | Tug | BOGACAY XLVI | name | none found |
+| Svitzer Taurus | 9960409 | Tug | TRANSVERSE 2600 | name, owner | none found |
+| Statia Express | 9417971 | Tug |  | operator | Q85986334 |
+| Statia Glory | 9417995 | Tug |  | operator | Q85986343 |
+| Statia Navigator | none | Tank Barge |  | operator | not searched |
+| Statia Reliant | 9417983 | Tug |  | operator | Q86060167 |
+| Statia Salute | none | Tank Barge |  | operator | not searched |
+| Statia Sunrise | 9418004 | Tug |  | operator | Q85986350 |
+| Statia Victory | none | Tank Barge |  | operator | not searched |
+| Apex | 9408035 | Tug |  | owner | Q85983443 |
+| Isla Popa | 1073236 | Tug |  | owner | none found |
+| Isla Uva | 1073224 | Tug |  | owner | none found |
+| Lomax | 9657832 | Tug | SANMAR TERMINAL VII | owner | Q83643127 |
+| Lynx | 9804045 | Tug |  | owner | none found |
+| Patriot | 9412189 | Tug |  | owner | none found |
+| Phenix | 9408023 | Tug |  | owner | Q85983435 |
+| Portgarth | 9067685 | Tug |  | owner | none found |
+| Simson | 9054365 | Tug |  | owner | Q83586645 |
+| Telstar | 9796066 | Tug |  | owner | Q83638760 |
+| Triton | 9451537 | Tug |  | owner | Q52379256 |
+
+- **Statia ships:** ABS gives Svitzer as their operating company, and the fleet list goes by operator. Check this against a second source before adding it to Wikidata.
+- **Owner-only results** (such as Lynx, Apex or Portgarth) show ownership, which does not put a ship in the fleet.
+
 ## Ships needing a manual data pull
 
-### ABS (47 ships)
+### ABS (74 ships)
 
-Ships with an active ABS class entry in IACS. Screenshots of each result are enough.
+The search results give only name, class number, IMO number and type, so each ship still needs its full record. Screenshots are enough. Ships with no IMO number have no link: search by class number.
 
-| Name | IMO | Link |
-|---|---|---|
-| Bogacay XII | 9771133 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9771133) |
-| Dinamo Iii | 1037311 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1037311) |
-| Svitzer Arthur | 9956226 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9956226) |
-| Svitzer Atanasio | 9956240 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9956240) |
-| Svitzer Avon | 9788162 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9788162) |
-| Svitzer Babitonga | 9997414 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9997414) |
-| Svitzer Balder | 1101148 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1101148) |
-| Svitzer Barka | 9873876 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9873876) |
-| Svitzer Bolbok | 9950155 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9950155) |
-| Svitzer Cassino | 1070868 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1070868) |
-| Svitzer Copacabana | 1070856 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1070856) |
-| Svitzer Denise | 9819624 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9819624) |
-| Svitzer Edda | 9898929 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9898929) |
-| Svitzer Eduardo | 9840960 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9840960) |
-| Svitzer Elias D | 9840946 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9840946) |
-| Svitzer Embla | 9898917 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9898917) |
-| Svitzer Genaro | 9819636 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9819636) |
-| Svitzer Hanne | 9688609 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9688609) |
-| Svitzer Heimdal | 9788174 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9788174) |
-| Svitzer Irlanda D | 9819648 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9819648) |
-| Svitzer Jamil Darian | 9787869 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9787869) |
-| Svitzer Joaquim R | 9840958 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9840958) |
-| Svitzer Jorge D. | 9956238 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9956238) |
-| Svitzer Jupiter | 9878254 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9878254) |
-| Svitzer Karsada | 9944120 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9944120) |
-| Svitzer Liwa | 9861158 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9861158) |
-| Svitzer Meridian | 9834167 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9834167) |
-| Svitzer Monte Cristi | 9788241 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9788241) |
-| Svitzer Monte K.T. | 9956252 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9956252) |
-| Svitzer Nereid | 9581617 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9581617) |
-| Svitzer Pacuare | 9788148 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9788148) |
-| Svitzer Reventazon | 9788150 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9788150) |
-| Svitzer Roberto M | 9840934 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9840934) |
-| Svitzer Rocha Pedro | 9997402 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9997402) |
-| Svitzer Saham | 9873539 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9873539) |
-| Svitzer Santa Clara | 9944118 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9944118) |
-| Svitzer Santo Nino | 9965904 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9965904) |
-| Svitzer Setimio | 9787871 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9787871) |
-| Svitzer Shinas | 9873527 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9873527) |
-| Svitzer Sohar | 9844320 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9844320) |
-| Svitzer Sonia | 9787883 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9787883) |
-| Svitzer Tempest | 9793076 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9793076) |
-| Svitzer Thames | 9795804 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9795804) |
-| Svitzer Vale | 9831921 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9831921) |
-| Svitzer Vestri | 9898905 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9898905) |
-| Svitzer Zoe | 9787857 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9787857) |
-| Twc Artemis | 9765172 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9765172) |
+| Name | IMO | Class number | Found in ABS search for Svitzer as | Link |
+|---|---|---|---|---|
+| Apex | 9408035 | 08289705 | owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9408035) |
+| Isla Popa | 1073236 | 25300924 | owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1073236) |
+| Isla Uva | 1073224 | 25300925 | owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1073224) |
+| Lomax | 9657832 | 12189167 | owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9657832) |
+| Lynx | 9804045 | 18281953 | owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9804045) |
+| Patriot | 9412189 | 08287673 | owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9412189) |
+| Phenix | 9408023 | 07289704 | owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9408023) |
+| Portgarth | 9067685 | 95287675 | owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9067685) |
+| Simson | 9054365 | 93287676 | owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9054365) |
+| Statia Express | 9417971 | 07200407 | operator | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9417971) |
+| Statia Glory | 9417995 | 08204455 | operator | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9417995) |
+| Statia Navigator | none | 07187725 | operator | none |
+| Statia Reliant | 9417983 | 08202899 | operator | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9417983) |
+| Statia Salute | none | 08188687 | operator | none |
+| Statia Sunrise | 9418004 | 08205238 | operator | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9418004) |
+| Statia Victory | none | 09212123 | operator | none |
+| Svitzer Amstel | 9771133 | 15259054 | name | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9771133) |
+| Svitzer Arthur | 9956226 | 23285542 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9956226) |
+| Svitzer Atanásio | 9956240 | 23285543 | name | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9956240) |
+| Svitzer Avon | 9788162 | 17265812 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9788162) |
+| Svitzer Babitonga | 9997414 | 24288176 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9997414) |
+| Svitzer Balder | 1101148 | 26293357 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1101148) |
+| Svitzer Barka | 9873876 | 20281795 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9873876) |
+| Svitzer Bolbok | 9950155 | 22287956 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9950155) |
+| Svitzer Cassino | 1070868 | 26292255 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1070868) |
+| Svitzer Catuan I | 9788253 | 16265823 | name | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9788253) |
+| Svitzer Chirripo | 9788136 | 17265811 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9788136) |
+| Svitzer Copacabana | 1070856 | 25292254 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1070856) |
+| Svitzer Denise | 9819624 | 17268848 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9819624) |
+| Svitzer Edda | 9898929 | 21280083 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9898929) |
+| Svitzer Eduardo | 9840960 | 18271831 | name | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9840960) |
+| Svitzer Elias D. | 9840946 | 18271829 | name | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9840946) |
+| Svitzer Embla | 9898917 | 21280084 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9898917) |
+| Svitzer Encantadas | 1070870 | 26292256 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1070870) |
+| Svitzer Genaro | 9819636 | 17268849 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9819636) |
+| Svitzer Hanne | 9688609 | 13202962 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9688609) |
+| Svitzer Heimdal | 9788174 | 17265813 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9788174) |
+| Svitzer Ingrid | 1037311 | 25289483 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1037311) |
+| Svitzer Irlanda D. | 9819648 | 18268850 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9819648) |
+| Svitzer Isabela | 9945370 | 22278066 | name | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9945370) |
+| Svitzer Jamil Darian | 9787869 | 17265838 | name | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9787869) |
+| Svitzer Joaquim R. | 9840958 | 18271830 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9840958) |
+| Svitzer Jorge D. | 9956238 | 23285541 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9956238) |
+| Svitzer Jupiter | 9878254 | 20293798 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9878254) |
+| Svitzer Kane | none | 17272473 | name; owner | none |
+| Svitzer Karsada | 9944120 | 22287951 | name | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9944120) |
+| Svitzer Liwa | 9861158 | 19281794 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9861158) |
+| Svitzer Manzanillo | 1097751 | 26305591 | name | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1097751) |
+| Svitzer Meridian | 9834167 | 18268980 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9834167) |
+| Svitzer Monte Cristi | 9788241 | 16265822 | name | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9788241) |
+| Svitzer Monte K.T. | 9956252 | 23285544 | name | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9956252) |
+| Svitzer Nereid | 9581617 | 12287655 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9581617) |
+| Svitzer Pacuare | 9788148 | 17265809 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9788148) |
+| Svitzer Pontoon | 9841720 | 17278297 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9841720) |
+| Svitzer Reventazon | 9788150 | 17265810 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9788150) |
+| Svitzer Rivas | 9931434 | 22278069 | name | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9931434) |
+| Svitzer Roberto M. | 9840934 | 18271828 | name | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9840934) |
+| Svitzer Rocha Pedro | 9997402 | 24288175 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9997402) |
+| Svitzer Saham | 9873539 | 20271929 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9873539) |
+| Svitzer Santa Clara | 9944118 | 22287952 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9944118) |
+| Svitzer Santo Nino | 9965904 | 23291153 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9965904) |
+| Svitzer Setimio | 9787871 | 17265839 | name | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9787871) |
+| Svitzer Shinas | 9873527 | 20271928 | name | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9873527) |
+| Svitzer Sohar | 9844320 | 20271927 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9844320) |
+| Svitzer Sonia | 9787883 | 18265840 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9787883) |
+| Svitzer Taurus | 9960409 | 24286984 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9960409) |
+| Svitzer Tempest | 9793076 | 16281979 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9793076) |
+| Svitzer Thames | 9795804 | 21285249 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9795804) |
+| Svitzer Vale | 9831921 | 18268979 | name | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9831921) |
+| Svitzer Vestri | 9898905 | 20284359 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9898905) |
+| Svitzer Zoe | 9787857 | 17265837 | name | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9787857) |
+| Telstar | 9796066 | 16281975 | owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9796066) |
+| Triton | 9451537 | 08281978 | owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9451537) |
+| Twc Artemis | 9765172 | 15288851 | name | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9765172) |
 
 ### Bureau Veritas (1 ship)
 
@@ -281,18 +345,36 @@ On the IRS ship list, but the record was not retrieved.
 |---|---|---|
 | Svitzer Echo | 9592513 | [open](https://eplan.irclass.org:8090/IRS_Ship_Info.aspx?Imo_no=9592513) |
 
-### ITU MARS (143 ships and 7 names)
+### ITU MARS (166 ships and 7 names)
 
 The site refused a request (HTTP 403) partway through the run, so the search stopped and was not retried. There is no per-ship link until a ship has been searched: open the [ship station search](https://mmsapp.itu.int/mmsapp/ShipStation/list) and enter the IMO number under Vessel ID Number, or the name.
 
 | Name | IMO |
 |---|---|
+| Apex | 9408035 |
 | Bogacay XII | 9771133 |
+| Bogacay XLIV | 9945370 |
+| Bogacay XLVI | 9931434 |
+| Bogacay XXIII | 9788253 |
 | Dy Pentagon | 9385283 |
 | Fugro Meridian | 8101331 |
+| Isla Popa | 1073236 |
+| Isla Uva | 1073224 |
+| Kocacay X | 1097751 |
+| Lomax | 9657832 |
+| Lynx | 9804045 |
 | Megalochari Vii | 9354985 |
+| Patriot | 9412189 |
+| Phenix | 9408023 |
+| Portgarth | 9067685 |
 | Sanmar Terminal Xv | 9788124 |
+| Sanmar Terminal XVI | 9788136 |
+| Simson | 9054365 |
 | Sprightly | 9654139 |
+| Statia Express | 9417971 |
+| Statia Glory | 9417995 |
+| Statia Reliant | 9417983 |
+| Statia Sunrise | 9418004 |
 | Svitzer Abaco | 9949338 |
 | Svitzer Abrolhos | 9881275 |
 | Svitzer Adira | 9788112 |
@@ -329,6 +411,7 @@ The site refused a request (HTTP 403) partway through the run, so the search sto
 | Svitzer Elizabeth | 9965136 |
 | Svitzer Elmina | 9957086 |
 | Svitzer Embla | 9898917 |
+| Svitzer Encantadas | 1070870 |
 | Svitzer Estelle | 9984144 |
 | Svitzer Eston | 9701968 |
 | Svitzer Eureka | 9783083 |
@@ -384,6 +467,7 @@ The site refused a request (HTTP 403) partway through the run, so the search sto
 | Svitzer Palmerston | 9803857 |
 | Svitzer Perentie | 9673977 |
 | Svitzer Pinda | 9581605 |
+| Svitzer Pontoon | 9841720 |
 | Svitzer Port Said 1 | 9858125 |
 | Svitzer Port Said 2 | 9858137 |
 | Svitzer Port Said 3 | 9930703 |
@@ -428,7 +512,10 @@ The site refused a request (HTTP 403) partway through the run, so the search sto
 | Svitzer Zaire | 9581576 |
 | Svitzer Zoe | 9787857 |
 | Tancred | 9654127 |
+| Telstar | 9796066 |
 | Tiger | 1040502 |
+| Transverse 2600 | 9960409 |
+| Triton | 9451537 |
 | Twc Artemis | 9765172 |
 | Mersey | none |
 | Wonga | none |
@@ -438,9 +525,17 @@ The site refused a request (HTTP 403) partway through the run, so the search sto
 | Stirling Osprey | none |
 | Svitzer Marlin | none |
 
+### VesselFinder (1 ship)
+
+No page for the IMO number.
+
+| Name | IMO | Link |
+|---|---|---|
+| Svitzer Pontoon | 9841720 | [open](https://www.vesselfinder.com/vessels/details/9841720) |
+
 ## All ships
 
-305 ships with an IMO number, plus 7 names from svitzer.com with no single IMO number.
+328 ships with an IMO number, plus 7 names from svitzer.com with no single IMO number.
 
 - **all 22**: no item was found by IMO number, so every property checked is missing: instance of (P31), IMO ship number (P458), MMSI (P587), call sign (P2317), country of registry (P8047), port of registry (P532), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), service entry (P729), gross tonnage (P1093), net tonnage (P2790), length (P2043), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052).
 - **†**: the IMO number is an unconfirmed match on the name alone.
@@ -448,12 +543,16 @@ The site refused a request (HTTP 403) partway through the run, so the search sto
 
 | Name | IMO | Wikidata | Missing properties | Properties without references |
 |---|---|---|---|---|
+| Apex | 9408035 | [Q85983443](https://www.wikidata.org/wiki/Q85983443) | MMSI (P587), operator (P137), owned by (P127), manufacturer (P176), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), call sign (P2317), port of registry (P532), official name (P1448), yard number (P617), service entry (P729), gross tonnage (P1093), length (P2043) |
 | Baraka 6 | 9380128 | none | all 22 | n/a |
 | Barunga † | 9277606 | none | all 22 | n/a |
 | Beltana † | 9185633 | [Q84255754](https://www.wikidata.org/wiki/Q84255754) | MMSI (P587), port of registry (P532), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), call sign (P2317), country of registry (P8047), service entry (P729), gross tonnage (P1093), length (P2043), draft (P2262) |
 | Bjorn (Wikidata: Svitzer Bjørn) | 9008665 | [Q83638558](https://www.wikidata.org/wiki/Q83638558) | MMSI (P587), call sign (P2317), port of registry (P532), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | service entry (P729), length (P2043) |
 | Boa Odin | 9557927 | [Q83594825](https://www.wikidata.org/wiki/Q83594825) | MMSI (P587), operator (P137), owned by (P127), official name (P1448), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), call sign (P2317), country of registry (P8047), port of registry (P532), manufacturer (P176), yard number (P617), service entry (P729), gross tonnage (P1093), length (P2043) |
 | Bogacay XII (Wikidata: Svitzer Amstel) | 9771133 | [Q83637603](https://www.wikidata.org/wiki/Q83637603) | MMSI (P587), call sign (P2317), port of registry (P532), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | country of registry (P8047), service entry (P729), gross tonnage (P1093) |
+| Bogacay XLIV | 9945370 | none | all 22 | n/a |
+| Bogacay XLVI | 9931434 | none | all 22 | n/a |
+| Bogacay XXIII | 9788253 | none | all 22 | n/a |
 | Bullara † | 9185621 | [Q83610239](https://www.wikidata.org/wiki/Q83610239) | MMSI (P587), port of registry (P532), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), call sign (P2317), country of registry (P8047), service entry (P729), gross tonnage (P1093), length (P2043), draft (P2262) |
 | Bunbury † | 9185607 | [Q84255758](https://www.wikidata.org/wiki/Q84255758) | MMSI (P587), port of registry (P532), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), call sign (P2317), country of registry (P8047), service entry (P729), gross tonnage (P1093), length (P2043), draft (P2262) |
 | Burra † | 9185657 | [Q83569118](https://www.wikidata.org/wiki/Q83569118) | MMSI (P587), port of registry (P532), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), call sign (P2317), country of registry (P8047), service entry (P729), gross tonnage (P1093), length (P2043), draft (P2262) |
@@ -471,26 +570,40 @@ The site refused a request (HTTP 403) partway through the run, so the search sto
 | Fugro Meridian | 8101331 | [Q83601166](https://www.wikidata.org/wiki/Q83601166) | MMSI (P587), call sign (P2317), port of registry (P532), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), length (P2043), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), country of registry (P8047), service entry (P729), gross tonnage (P1093) |
 | Imo 8420945 | 8420945 | [Q124356182](https://www.wikidata.org/wiki/Q124356182) | MMSI (P587), call sign (P2317), country of registry (P8047), port of registry (P532), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), gross tonnage (P1093), net tonnage (P2790), length (P2043), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), service entry (P729) |
 | Imo 8919178 | 8919178 | [Q83632419](https://www.wikidata.org/wiki/Q83632419) | MMSI (P587), call sign (P2317), port of registry (P532), operator (P137), owned by (P127), official name (P1448), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | manufacturer (P176), yard number (P617), service entry (P729), gross tonnage (P1093) |
+| Isla Popa | 1073236 | none | all 22 | n/a |
+| Isla Uva | 1073224 | none | all 22 | n/a |
+| Kocacay X | 1097751 | none | all 22 | n/a |
 | Lady Sarah | 8919192 | [Q83583466](https://www.wikidata.org/wiki/Q83583466) | MMSI (P587), call sign (P2317), operator (P137), owned by (P127), official name (P1448), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), port of registry (P532), manufacturer (P176), service entry (P729), gross tonnage (P1093), length (P2043) |
+| Lomax | 9657832 | [Q83643127](https://www.wikidata.org/wiki/Q83643127) | MMSI (P587), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | port of registry (P532), yard number (P617), service entry (P729), gross tonnage (P1093), length (P2043) |
 | Lyboussakis Leon (Wikidata: Svitzer Morag) | 8312007 | [Q52329060](https://www.wikidata.org/wiki/Q52329060) | port of registry (P532), operator (P137), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), MMSI (P587), call sign (P2317), country of registry (P8047), official name (P1448), service entry (P729), gross tonnage (P1093), length (P2043) |
+| Lynx | 9804045 | none | all 22 | n/a |
 | Mataranka † | 9366914 | none | all 22 | n/a |
 | Megalochari VII | 9354985 | none | all 22 | n/a |
 | Mercia (Wikidata: Svitzer Mercia) | 8914685 | [Q83628620](https://www.wikidata.org/wiki/Q83628620) | MMSI (P587), call sign (P2317), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | country of registry (P8047), port of registry (P532), service entry (P729), length (P2043) |
 | Mersey | not identified | not checked | not checked | not checked |
 | Ocean Raynald T. (Wikidata: Svitzer Nerthus) | 9533048 | [Q83628633](https://www.wikidata.org/wiki/Q83628633) | MMSI (P587), call sign (P2317), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | country of registry (P8047), port of registry (P532), service entry (P729), length (P2043) |
+| Patriot | 9412189 | none | all 22 | n/a |
 | Pb Darling † | 9389801 | none | all 22 | n/a |
 | PB Murray † | 9389796 | [Q83638447](https://www.wikidata.org/wiki/Q83638447) | MMSI (P587), call sign (P2317), port of registry (P532), operator (P137), owned by (P127), official name (P1448), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | country of registry (P8047), manufacturer (P176), service entry (P729) |
 | Pb Plenty (Wikidata: SL Plenty) † | 9530498 | [Q111049912](https://www.wikidata.org/wiki/Q111049912) | MMSI (P587), call sign (P2317), country of registry (P8047), port of registry (P532), operator (P137), owned by (P127), official name (P1448), yard number (P617), vessel class (P289), inception (P571), gross tonnage (P1093), net tonnage (P2790), length (P2043), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), service entry (P729) |
+| Phenix | 9408023 | [Q85983435](https://www.wikidata.org/wiki/Q85983435) | MMSI (P587), operator (P137), owned by (P127), manufacturer (P176), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), call sign (P2317), port of registry (P532), official name (P1448), yard number (P617), service entry (P729), gross tonnage (P1093), length (P2043) |
+| Portgarth | 9067685 | none | all 22 | n/a |
 | Portugs Cascais | 8113657 | [Q52325898](https://www.wikidata.org/wiki/Q52325898) | operator (P137), owned by (P127), official name (P1448), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), MMSI (P587), call sign (P2317), country of registry (P8047), port of registry (P532), manufacturer (P176), yard number (P617), service entry (P729), gross tonnage (P1093), length (P2043), draft (P2262) |
 | Portugs Leixoes | 8000848 | [Q83642080](https://www.wikidata.org/wiki/Q83642080) | MMSI (P587), call sign (P2317), port of registry (P532), operator (P137), owned by (P127), vessel class (P289), inception (P571), gross tonnage (P1093), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | country of registry (P8047), manufacturer (P176), yard number (P617), service entry (P729) |
 | Portugs Lisboa | 8117495 | [Q83638793](https://www.wikidata.org/wiki/Q83638793) | MMSI (P587), call sign (P2317), port of registry (P532), operator (P137), owned by (P127), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | country of registry (P8047), manufacturer (P176), yard number (P617), service entry (P729) |
 | Portugs Viana | 8117483 | [Q83599635](https://www.wikidata.org/wiki/Q83599635) | MMSI (P587), call sign (P2317), port of registry (P532), operator (P137), owned by (P127), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), country of registry (P8047), manufacturer (P176), service entry (P729), gross tonnage (P1093) |
 | Rooke | 8003644 | [Q83641210](https://www.wikidata.org/wiki/Q83641210) | MMSI (P587), call sign (P2317), port of registry (P532), operator (P137), owned by (P127), official name (P1448), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | manufacturer (P176), service entry (P729), gross tonnage (P1093), length (P2043) |
 | Sanmar Terminal Xv (Wikidata: Svitzer Hermod) | 9788124 | [Q83648486](https://www.wikidata.org/wiki/Q83648486) | MMSI (P587), call sign (P2317), operator (P137), owned by (P127), official name (P1448), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | country of registry (P8047), port of registry (P532), manufacturer (P176), service entry (P729) |
+| Sanmar Terminal XVI | 9788136 | none | all 22 | n/a |
+| Simson | 9054365 | [Q83586645](https://www.wikidata.org/wiki/Q83586645) | MMSI (P587), call sign (P2317), port of registry (P532), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), service entry (P729), length (P2043) |
 | Sl Daintree † | 9530474 | none | all 22 | n/a |
 | Sl Endeavour † | 9530486 | none | all 22 | n/a |
 | Sl Murrumbidgee † | 9530503 | none | all 22 | n/a |
 | Sprightly † | 9654139 | none | all 22 | n/a |
+| Statia Express | 9417971 | [Q85986334](https://www.wikidata.org/wiki/Q85986334) | MMSI (P587), port of registry (P532), operator (P137), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), call sign (P2317), official name (P1448), service entry (P729), gross tonnage (P1093), length (P2043) |
+| Statia Glory | 9417995 | [Q85986343](https://www.wikidata.org/wiki/Q85986343) | MMSI (P587), port of registry (P532), operator (P137), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), call sign (P2317), official name (P1448), service entry (P729), gross tonnage (P1093), length (P2043) |
+| Statia Reliant | 9417983 | [Q86060167](https://www.wikidata.org/wiki/Q86060167) | MMSI (P587), port of registry (P532), operator (P137), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), call sign (P2317), official name (P1448), service entry (P729), gross tonnage (P1093), length (P2043) |
+| Statia Sunrise | 9418004 | [Q85986350](https://www.wikidata.org/wiki/Q85986350) | MMSI (P587), port of registry (P532), operator (P137), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), call sign (P2317), official name (P1448), service entry (P729), gross tonnage (P1093), length (P2043) |
 | Stirling Osprey | not identified | not checked | not checked | not checked |
 | Svezia | 8521141 | [Q83597442](https://www.wikidata.org/wiki/Q83597442) | MMSI (P587), port of registry (P532), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), call sign (P2317), country of registry (P8047), yard number (P617), service entry (P729), gross tonnage (P1093), length (P2043), draft (P2262) |
 | Svitzer Abaco | 9949338 | none | all 22 | n/a |
@@ -561,6 +674,7 @@ The site refused a request (HTTP 403) partway through the run, so the search sto
 | Svitzer Elmina | 9957086 | none | all 22 | n/a |
 | Svitzer Embla | 9898917 | [Q112863309](https://www.wikidata.org/wiki/Q112863309) | MMSI (P587), call sign (P2317), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), gross tonnage (P1093), net tonnage (P2790), length (P2043), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), country of registry (P8047), port of registry (P532), service entry (P729) |
 | Svitzer Emma | not identified | not checked | not checked | not checked |
+| Svitzer Encantadas | 1070870 | none | all 22 | n/a |
 | Svitzer Endeavour | 9355006 | none | all 22 | n/a |
 | Svitzer Estelle | 9984144 | none | all 22 | n/a |
 | Svitzer Eston | 9701968 | [Q83640107](https://www.wikidata.org/wiki/Q83640107) | MMSI (P587), call sign (P2317), port of registry (P532), operator (P137), owned by (P127), official name (P1448), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | country of registry (P8047), manufacturer (P176), service entry (P729) |
@@ -682,6 +796,7 @@ The site refused a request (HTTP 403) partway through the run, so the search sto
 | Svitzer Perentie | 9673977 | [Q117110298](https://www.wikidata.org/wiki/Q117110298) | call sign (P2317), port of registry (P532), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), MMSI (P587), country of registry (P8047), service entry (P729) |
 | Svitzer Pinda | 9581605 | [Q117103947](https://www.wikidata.org/wiki/Q117103947) | call sign (P2317), port of registry (P532), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), MMSI (P587), country of registry (P8047), service entry (P729) |
 | Svitzer Pisco | 9542312 | [Q117102835](https://www.wikidata.org/wiki/Q117102835) | call sign (P2317), port of registry (P532), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), MMSI (P587), country of registry (P8047), service entry (P729) |
+| Svitzer Pontoon | 9841720 | none | all 22 | n/a |
 | Svitzer Port Said 1 | 9858125 | none | all 22 | n/a |
 | Svitzer Port Said 2 | 9858137 | none | all 22 | n/a |
 | Svitzer Port Said 3 | 9930703 | none | all 22 | n/a |
@@ -753,7 +868,10 @@ The site refused a request (HTTP 403) partway through the run, so the search sto
 | Svitzer Zaire | 9581576 | [Q117103944](https://www.wikidata.org/wiki/Q117103944) | call sign (P2317), port of registry (P532), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), MMSI (P587), country of registry (P8047), service entry (P729) |
 | Svitzer Zoe | 9787857 | none | all 22 | n/a |
 | Tancred † | 9654127 | [Q141967885](https://www.wikidata.org/wiki/Q141967885) | MMSI (P587), call sign (P2317), country of registry (P8047), port of registry (P532), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), service entry (P729), gross tonnage (P1093), net tonnage (P2790), length (P2043), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458) |
+| Telstar | 9796066 | [Q83638760](https://www.wikidata.org/wiki/Q83638760) | MMSI (P587), country of registry (P8047), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), port of registry (P532), service entry (P729), gross tonnage (P1093), length (P2043) |
 | Tingari † | 9185619 | [Q52346948](https://www.wikidata.org/wiki/Q52346948) | port of registry (P532), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), MMSI (P587), call sign (P2317), country of registry (P8047), yard number (P617), service entry (P729), gross tonnage (P1093), length (P2043) |
+| Transverse 2600 | 9960409 | none | all 22 | n/a |
+| Triton | 9451537 | [Q52379256](https://www.wikidata.org/wiki/Q52379256) | port of registry (P532), operator (P137), owned by (P127), manufacturer (P176), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), MMSI (P587), call sign (P2317), country of registry (P8047), official name (P1448), yard number (P617), service entry (P729), gross tonnage (P1093), length (P2043) |
 | Tusker † | 8116453 | [Q84256799](https://www.wikidata.org/wiki/Q84256799) | MMSI (P587), port of registry (P532), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), call sign (P2317), country of registry (P8047), yard number (P617), service entry (P729), gross tonnage (P1093), length (P2043), draft (P2262) |
 | Twc Artemis | 9765172 | none | all 22 | n/a |
 | Vb Sirius (Wikidata: Svitzer Mallaig) | 9317901 | [Q52375534](https://www.wikidata.org/wiki/Q52375534) | port of registry (P532), operator (P137), owned by (P127), official name (P1448), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), MMSI (P587), call sign (P2317), country of registry (P8047), manufacturer (P176), yard number (P617), service entry (P729), gross tonnage (P1093), length (P2043) |
@@ -761,6 +879,10 @@ The site refused a request (HTTP 403) partway through the run, so the search sto
 | Walan † | 8510893 | [Q84255752](https://www.wikidata.org/wiki/Q84255752) | MMSI (P587), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), call sign (P2317), country of registry (P8047), port of registry (P532), yard number (P617), service entry (P729), gross tonnage (P1093), length (P2043), draft (P2262) |
 | Waree † | 9553921 | none | all 22 | n/a |
 | Wonga | not identified | not checked | not checked | not checked |
+| Svitzer Kane | none | not checked | not checked | not checked |
+| Statia Navigator | none | not checked | not checked | not checked |
+| Statia Victory | none | not checked | not checked | not checked |
+| Statia Salute | none | not checked | not checked | not checked |
 
 ## Data files
 
@@ -774,11 +896,11 @@ In `reports/svitzer/`:
 | `lookups/iacs.csv` | all class rows for each IMO |
 | `lookups/dnv.csv` | DNV Vessel Register, hits only: every IMO was searched |
 | `lookups/rina.csv` | RINA Register Book, hits only, with full records from your screenshots: every IMO was searched |
-| `lookups/abs.csv` | ABS ships awaiting a manual pull, with links |
+| `lookups/abs.csv` | ABS search results and ships awaiting a full record, with links |
 | `lookups/bv.csv` | Bureau Veritas, from your screenshots |
 | `lookups/balticshipping.csv` | BalticShipping, from your PDF. A lead only, not a reference |
-| `lookups/vesselfinder.csv` | VesselFinder pages: 304 IMO numbers and 12 pages matching the 7 names without one. Leads only, not references |
-| `lookups/itu_mars.csv` | ITU MARS ship station records: 162 of 305 IMO numbers searched, 96 with a record |
+| `lookups/vesselfinder.csv` | VesselFinder pages: 326 IMO numbers and 12 pages matching the 7 names without one. Leads only, not references |
+| `lookups/itu_mars.csv` | ITU MARS ship station records: 162 of 328 IMO numbers searched, 96 with a record |
 | `lookups/irs.csv` | Indian Register of Shipping ship search, hits only: every IMO was checked against its list |
 | `lookups/uscg.csv` | US Coast Guard PSIX, hits only: every IMO was searched |
 | `lookups/eu_mrv.csv` | EU THETIS-MRV, hits only: every IMO was checked for 2024 and 2025 |
