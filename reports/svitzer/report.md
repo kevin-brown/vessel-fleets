@@ -1,14 +1,105 @@
 # Svitzer fleet review, 2027-01-01
 
-**280 ships looked at.** 140 have a Wikidata item and 140 do not. Only 8 of the items name Svitzer (Q10686364) as operator, so `data/wikidata/svitzer.csv` lists 8 ships.
+**301 ships looked at.** 152 have a Wikidata item and 149 do not. Only 8 of the items name Svitzer (Q10686364) as operator, so `data/wikidata/svitzer.csv` lists 8 ships.
 
 ## Where this stands
 
+Svitzer says it has **446 vessels** ([About us](https://svitzer.com/who-we-are/about-us/), read 2027-01-01), so this review does not cover the whole fleet.
+
 This is the first pass: roster, lookups and gap list. No QuickStatements batch has been written and nothing on Wikidata was changed.
 
-- **Who operates these ships is not settled.** The roster is every IMO number in the IACS class snapshot under a Svitzer name, plus vessel items on Wikidata that mention Svitzer. A name is not proof that Svitzer operates a ship today.
-- **The roster is incomplete.** Ships without an IMO number or IACS class, and ships trading under other names with no Wikidata mention of Svitzer, are not in it. The company's own site has not been read.
+- **Who operates these ships is not settled.** The roster is every IMO number in the IACS class snapshot under a Svitzer name, vessel items on Wikidata that mention Svitzer, and likely matches for other names Svitzer lists. A name is not proof that Svitzer operates a ship today.
+- **The roster is incomplete.** Ships without an IMO number or IACS class, and ships trading under other names with no Wikidata mention of Svitzer, are not in it. The company's site names tugs only on its Australia and Papua New Guinea pages.
 - **Flags and owners are not checked.** Equasis needs your login. No flag or owner here should be treated as confirmed.
+
+## What Svitzer lists (Australia and Papua New Guinea)
+
+The port pages name 85 different vessels. **57** match a roster ship by name. 28 of those have a Wikidata item, and 1 name Svitzer as operator.
+Another 21 have exactly one ship of that name in the IACS snapshot. Treat those IMO numbers as unconfirmed.
+No single IMO number was found for: Mersey, Wonga, Svitzer Seara, Svitzer Osprey, Svitzer Emma, Stirling Osprey, Svitzer Marlin.
+
+These pages are a source for operator (P137). The IMO number still rests on a name match.
+
+| Listed name | Port | IMO | Wikidata | Operator set | IMO basis |
+|---|---|---|---|---|---|
+| Barunga | Adelaide | 9277606 | none | - | unconfirmed |
+| Burra | Adelaide | 9185657 | Q83569118 | no | unconfirmed |
+| SL Endeavour | Adelaide | 9530486 | none | - | unconfirmed |
+| Svitzer Heron | Adelaide | 9578581 | Q141253342 | no | name |
+| Svitzer Karoline | Albany | 9526356 | none | - | name |
+| Svitzer Maryon | Albany | 9526344 | none | - | name |
+| Svitzer Dugite | Ashburton | 9768411 | none | - | name |
+| Svitzer Gwardar | Ashburton | 9768435 | none | - | name |
+| Svitzer Kadala | Ashburton | 9768409 | none | - | name |
+| Svitzer Mulga | Ashburton | 9768423 | none | - | name |
+| Svitzer Boodie | Barrow Island | 9673953 | Q117110293 | no | name |
+| Svitzer Dugong | Barrow Island | 9673965 | Q117110295 | no | name |
+| Svitzer Euro | Barrow Island | 9673941 | Q117110291 | no | name |
+| Svitzer Perentie | Barrow Island | 9673977 | Q117110298 | no | name |
+| Beltana | Brisbane | 9185633 | Q84255754 | no | unconfirmed |
+| Clontarf | Brisbane | 9185645 | Q84255760 | no | unconfirmed |
+| SL Murrumbidgee | Brisbane | 9530503 | none | - | unconfirmed |
+| Svitzer Colmslie | Brisbane | 9366885 | none | - | name |
+| Svitzer Newstead | Brisbane | 9366897 | none | - | name |
+| Mataranka | Darwin | 9366914 | none | - | unconfirmed |
+| Sprightly | Darwin | 9654139 | none | - | unconfirmed |
+| Svitzer Macquarie | Darwin | 9581631 | Q84258220 | no | name |
+| Svitzer Palmerston | Darwin | 9803857 | Q84257882 | no | name |
+| Svitzer Stockton | Darwin | 9581655 | Q84258222 | no | name |
+| Svitzer Stokes | Darwin; Port of Dampier | 9803845 | Q84257877 | no | name |
+| Cooma | Eden | 8222082 | Q122797957 | no | unconfirmed |
+| Walan | Eden | 8510893 | Q84255752 | no | unconfirmed |
+| Svitzer Falcon | Fremantle | 9431082 | Q52378980 | no | name |
+| Svitzer Fiona | Fremantle | 9526368 | Q138756634 | no | name |
+| Svitzer Redhead | Fremantle | 9848182 | Q101934226 | no | name |
+| Svitzer Albatross | Geelong | 9554315 | Q83640340 | no | name |
+| Svitzer Harrier | Geelong | 9554327 | Q83646718 | no | name |
+| Svitzer Abrolhos | Geraldton | 9881275 | none | - | name |
+| Svitzer North | Geraldton | 9881263 | none | - | name |
+| Svitzer Wilu | Geraldton | 9881287 | none | - | name |
+| Bondi | Kwinana | 9735086 | Q84256993 | no | name |
+| Bunbury | Kwinana | 9185607 | Q84255758 | no | unconfirmed |
+| Svitzer Eagle | Kwinana | 9431070 | Q52378977 | no | name |
+| Tancred | Kwinana | 9654127 | Q141967885 | no | unconfirmed |
+| SL Daintree | Melbourne | 9530474 | none | - | unconfirmed |
+| Svitzer Eureka | Melbourne | 9783083 | none | - | name |
+| Svitzer Marysville | Melbourne | 9540443 | none | - | name |
+| Svitzer Meringa | Melbourne | 9357834 | Q83578964 | no | name |
+| Svitzer Otway | Melbourne | 9679828 | Q116951970 | no | name |
+| Tingari | Melbourne | 9185619 | Q52346948 | no | unconfirmed |
+| PB Darling | Newcastle | 9389801 | none | - | unconfirmed |
+| PB Murray | Newcastle | 9389796 | Q83638447 | no | unconfirmed |
+| PB Plenty | Newcastle | 9530498 | Q111049912 | no | unconfirmed |
+| Svitzer Glenrock | Newcastle | 9795866 | Q110961708 | yes | name |
+| Svitzer Kiama | Newcastle | 9371737 | none | - | name |
+| Svitzer Maitland | Newcastle | 9324796 | Q83627762 | no | name |
+| Svitzer Marloo | Newcastle | 9391737 | Q85979008 | no | name |
+| Svitzer Myall | Newcastle | 9317896 | none | - | name |
+| Svitzer Newton | Newcastle | 9819246 | Q83647531 | no | name |
+| Svitzer Edwina | Onslow | 8806981 | none | - | name |
+| Bullara | Port Botany (Sydney); Port Jackson (Sydney) | 9185621 | Q83610239 | no | unconfirmed |
+| Elwing | Port Botany (Sydney); Port Jackson (Sydney) | 9553919 | none | - | unconfirmed |
+| Svitzer Swift | Port Botany (Sydney); Port Jackson (Sydney) | 9578579 | none | - | name |
+| Svitzer Warang | Port Botany (Sydney); Port Jackson (Sydney) | 9366689 | none | - | name |
+| Svitzer Waratah | Port Botany (Sydney); Port Jackson (Sydney) | 9667801 | none | - | name |
+| Svitzer Warrawee | Port Botany (Sydney); Port Jackson (Sydney) | 9366691 | none | - | name |
+| Waree | Port Botany (Sydney); Port Jackson (Sydney) | 9553921 | none | - | unconfirmed |
+| Svitzer Bass | Port Kembla | 9783100 | none | - | name |
+| Svitzer Flinders | Port Kembla | 9783095 | Q111961840 | no | name |
+| Svitzer Ruby | Port Kembla | 9851000 | none | - | name |
+| Svitzer Venture | Port Moresby | 9650107 | Q117109538 | no | name |
+| Svitzer Vision | Port Moresby | 9650092 | Q117109535 | no | name |
+| Tusker | Port Moresby | 8116453 | Q84256799 | no | unconfirmed |
+| Svitzer Ginga | Port Pirie | 9373682 | Q83627777 | no | name |
+| Svitzer Larrakia | Port Pirie | 9373670 | Q83627786 | no | name |
+| Svitzer Bilby | Port of Dampier | 9965150 | none | - | name |
+| Svitzer Dorado | Port of Dampier | 9965162 | none | - | name |
+| Svitzer Dragon | Port of Dampier | 9965174 | none | - | name |
+| Svitzer Kingfisher | Port of Dampier | 9965186 | none | - | name |
+| Svitzer Nana | Port of Dampier | 9581643 | Q117103950 | no | name |
+| Svitzer Rowley | Port of Dampier | 9965198 | none | - | name |
+| Svitzer Lynx | Westernport | 9578555 | none | - | name |
+| Svitzer Oryx | Westernport | 9554341 | none | - | name |
 
 ## IACS status (snapshot 2026-12-17)
 
@@ -16,6 +107,7 @@ This is the first pass: roster, lookups and gap list. No QuickStatements batch h
 |---|---|---|
 | in class under a Svitzer name | 236 | 133 |
 | now classed under another name | 22 | 3 |
+| candidate IMO for a listed name | 21 | 9 |
 | not in IACS snapshot | 11 | 0 |
 | Svitzer name | 9 | 3 |
 | class withdrawn: sold for recycling | 2 | 1 |
@@ -24,32 +116,32 @@ This is the first pass: roster, lookups and gap list. No QuickStatements batch h
 
 ## Gaps across the items
 
-Of the 140 items:
+Of the 152 items:
 
 | Property | Items missing it | Items with it but unreferenced |
 |---|---|---|
-| instance of (P31) | 0 | 87 |
-| IMO ship number (P458) | 0 | 85 |
-| MMSI (P587) | 101 | 37 |
-| call sign (P2317) | 91 | 38 |
-| country of registry (P8047) | 16 | 101 |
-| port of registry (P532) | 99 | 41 |
-| operator (P137) | 131 | 8 |
-| owned by (P127) | 140 | 0 |
-| official name (P1448) | 120 | 15 |
-| manufacturer (P176) | 80 | 51 |
-| yard number (P617) | 102 | 30 |
-| vessel class (P289) | 140 | 0 |
-| inception (P571) | 140 | 0 |
-| service entry (P729) | 6 | 132 |
-| gross tonnage (P1093) | 17 | 74 |
-| net tonnage (P2790) | 140 | 0 |
-| length (P2043) | 21 | 67 |
-| beam (P2261) | 138 | 2 |
-| draft (P2262) | 130 | 9 |
-| powered by (P516) | 140 | 0 |
-| nominal power output (P2109) | 140 | 0 |
-| speed (P2052) | 140 | 0 |
+| instance of (P31) | 0 | 98 |
+| IMO ship number (P458) | 0 | 96 |
+| MMSI (P587) | 112 | 38 |
+| call sign (P2317) | 95 | 46 |
+| country of registry (P8047) | 18 | 111 |
+| port of registry (P532) | 110 | 42 |
+| operator (P137) | 143 | 8 |
+| owned by (P127) | 152 | 0 |
+| official name (P1448) | 132 | 15 |
+| manufacturer (P176) | 90 | 52 |
+| yard number (P617) | 111 | 33 |
+| vessel class (P289) | 152 | 0 |
+| inception (P571) | 152 | 0 |
+| service entry (P729) | 7 | 142 |
+| gross tonnage (P1093) | 19 | 83 |
+| net tonnage (P2790) | 152 | 0 |
+| length (P2043) | 23 | 76 |
+| beam (P2261) | 150 | 2 |
+| draft (P2262) | 135 | 16 |
+| powered by (P516) | 152 | 0 |
+| nominal power output (P2109) | 152 | 0 |
+| speed (P2052) | 152 | 0 |
 | significant event (P793) | n/a | 1 |
 
 A property counts as unreferenced when any of its statements has no reference. A reference that only says "imported from Wikipedia" counts as a reference here.
@@ -62,6 +154,7 @@ Missing does not always mean it should be added: many tugs have no named vessel 
   - Q83651703 Innovation → SVITZER ELEANOR (IMO 9820623)
   - Q83639350 Mercurius → SVITZER MERCURIUS (IMO 9695523)
   - Q83582878 R Catalunya → SVITZER VIDAR (IMO 9319181)
+  - Q111049912 SL Plenty → PB PLENTY (IMO 9530498)
   - Q83637603 Svitzer Amstel → Bogacay XII (IMO 9771133)
   - Q83638558 Svitzer Bjørn → BJORN (IMO 9008665)
   - Q114353922 Svitzer Heimdahl → SVITZER HEIMDAL (IMO 9788174)
@@ -89,13 +182,37 @@ Missing does not always mean it should be added: many tugs have no named vessel 
 - Missing: MMSI (P587), call sign (P2317), port of registry (P532), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052)
 - No reference: service entry (P729), gross tonnage (P1093), length (P2043)
 
+### Beltana: IMO 9185633, [Q84255754](https://www.wikidata.org/wiki/Q84255754)
+- Missing: MMSI (P587), port of registry (P532), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), powered by (P516), nominal power output (P2109), speed (P2052)
+- No reference: instance of (P31), IMO ship number (P458), call sign (P2317), country of registry (P8047), service entry (P729), gross tonnage (P1093), length (P2043), draft (P2262)
+
 ### Boa Odin: IMO 9557927, [Q83594825](https://www.wikidata.org/wiki/Q83594825)
 - Missing: MMSI (P587), operator (P137), owned by (P127), official name (P1448), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052)
 - No reference: instance of (P31), IMO ship number (P458), call sign (P2317), country of registry (P8047), port of registry (P532), manufacturer (P176), yard number (P617), service entry (P729), gross tonnage (P1093), length (P2043)
 
+### Bullara: IMO 9185621, [Q83610239](https://www.wikidata.org/wiki/Q83610239)
+- Missing: MMSI (P587), port of registry (P532), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), powered by (P516), nominal power output (P2109), speed (P2052)
+- No reference: instance of (P31), IMO ship number (P458), call sign (P2317), country of registry (P8047), service entry (P729), gross tonnage (P1093), length (P2043), draft (P2262)
+
+### Bunbury: IMO 9185607, [Q84255758](https://www.wikidata.org/wiki/Q84255758)
+- Missing: MMSI (P587), port of registry (P532), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), powered by (P516), nominal power output (P2109), speed (P2052)
+- No reference: instance of (P31), IMO ship number (P458), call sign (P2317), country of registry (P8047), service entry (P729), gross tonnage (P1093), length (P2043), draft (P2262)
+
+### Burra: IMO 9185657, [Q83569118](https://www.wikidata.org/wiki/Q83569118)
+- Missing: MMSI (P587), port of registry (P532), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), powered by (P516), nominal power output (P2109), speed (P2052)
+- No reference: instance of (P31), IMO ship number (P458), call sign (P2317), country of registry (P8047), service entry (P729), gross tonnage (P1093), length (P2043), draft (P2262)
+
 ### Cannis: IMO 8102141, [Q83640319](https://www.wikidata.org/wiki/Q83640319)
 - Missing: MMSI (P587), port of registry (P532), operator (P137), owned by (P127), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), powered by (P516), nominal power output (P2109), speed (P2052)
 - No reference: country of registry (P8047), manufacturer (P176), service entry (P729), gross tonnage (P1093), length (P2043)
+
+### Clontarf: IMO 9185645, [Q84255760](https://www.wikidata.org/wiki/Q84255760)
+- Missing: MMSI (P587), port of registry (P532), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), powered by (P516), nominal power output (P2109), speed (P2052)
+- No reference: instance of (P31), IMO ship number (P458), call sign (P2317), country of registry (P8047), service entry (P729), gross tonnage (P1093), length (P2043), draft (P2262)
+
+### Cooma: IMO 8222082, [Q122797957](https://www.wikidata.org/wiki/Q122797957)
+- Missing: MMSI (P587), call sign (P2317), port of registry (P532), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052)
+- No reference: instance of (P31), IMO ship number (P458), country of registry (P8047), gross tonnage (P1093), length (P2043)
 
 ### FFS Achilles: IMO 8224523, [Q122798065](https://www.wikidata.org/wiki/Q122798065)
 - Missing: MMSI (P587), call sign (P2317), port of registry (P532), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052)
@@ -121,6 +238,10 @@ Missing does not always mean it should be added: many tugs have no named vessel 
 - Missing: MMSI (P587), call sign (P2317), operator (P137), owned by (P127), official name (P1448), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052)
 - No reference: country of registry (P8047), port of registry (P532), manufacturer (P176), service entry (P729), gross tonnage (P1093), length (P2043)
 
+### PB Murray: IMO 9389796, [Q83638447](https://www.wikidata.org/wiki/Q83638447)
+- Missing: MMSI (P587), call sign (P2317), port of registry (P532), operator (P137), owned by (P127), official name (P1448), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052)
+- No reference: country of registry (P8047), manufacturer (P176), service entry (P729)
+
 ### Portugs Cascais: IMO 8113657, [Q52325898](https://www.wikidata.org/wiki/Q52325898)
 - Missing: operator (P137), owned by (P127), official name (P1448), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), powered by (P516), nominal power output (P2109), speed (P2052)
 - No reference: instance of (P31), IMO ship number (P458), MMSI (P587), call sign (P2317), country of registry (P8047), port of registry (P532), manufacturer (P176), yard number (P617), service entry (P729), gross tonnage (P1093), length (P2043), draft (P2262)
@@ -144,6 +265,10 @@ Missing does not always mean it should be added: many tugs have no named vessel 
 ### Rooke: IMO 8003644, [Q83641210](https://www.wikidata.org/wiki/Q83641210)
 - Missing: MMSI (P587), call sign (P2317), port of registry (P532), operator (P137), owned by (P127), official name (P1448), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052)
 - No reference: manufacturer (P176), service entry (P729), gross tonnage (P1093), length (P2043)
+
+### Pb Plenty (Wikidata: SL Plenty): IMO 9530498, [Q111049912](https://www.wikidata.org/wiki/Q111049912)
+- Missing: MMSI (P587), call sign (P2317), country of registry (P8047), port of registry (P532), operator (P137), owned by (P127), official name (P1448), yard number (P617), vessel class (P289), inception (P571), gross tonnage (P1093), net tonnage (P2790), length (P2043), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052)
+- No reference: instance of (P31), IMO ship number (P458), service entry (P729)
 
 ### Svezia: IMO 8521141, [Q83597442](https://www.wikidata.org/wiki/Q83597442)
 - Missing: MMSI (P587), port of registry (P532), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), powered by (P516), nominal power output (P2109), speed (P2052)
@@ -641,9 +766,25 @@ Missing does not always mean it should be added: many tugs have no named vessel 
 - Missing: call sign (P2317), port of registry (P532), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052)
 - No reference: instance of (P31), IMO ship number (P458), MMSI (P587), country of registry (P8047), service entry (P729)
 
+### Tancred: IMO 9654127, [Q141967885](https://www.wikidata.org/wiki/Q141967885)
+- Missing: MMSI (P587), call sign (P2317), country of registry (P8047), port of registry (P532), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), service entry (P729), gross tonnage (P1093), net tonnage (P2790), length (P2043), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052)
+- No reference: instance of (P31), IMO ship number (P458)
+
+### Tingari: IMO 9185619, [Q52346948](https://www.wikidata.org/wiki/Q52346948)
+- Missing: port of registry (P532), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052)
+- No reference: instance of (P31), IMO ship number (P458), MMSI (P587), call sign (P2317), country of registry (P8047), yard number (P617), service entry (P729), gross tonnage (P1093), length (P2043)
+
+### Tusker: IMO 8116453, [Q84256799](https://www.wikidata.org/wiki/Q84256799)
+- Missing: MMSI (P587), port of registry (P532), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), powered by (P516), nominal power output (P2109), speed (P2052)
+- No reference: instance of (P31), IMO ship number (P458), call sign (P2317), country of registry (P8047), yard number (P617), service entry (P729), gross tonnage (P1093), length (P2043), draft (P2262)
+
 ### Svitzer Venus (Wikidata: Venus): IMO 9681053, [Q83637868](https://www.wikidata.org/wiki/Q83637868)
 - Missing: MMSI (P587), port of registry (P532), operator (P137), owned by (P127), official name (P1448), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052)
 - No reference: country of registry (P8047), manufacturer (P176), service entry (P729), gross tonnage (P1093), length (P2043)
+
+### Walan: IMO 8510893, [Q84255752](https://www.wikidata.org/wiki/Q84255752)
+- Missing: MMSI (P587), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), powered by (P516), nominal power output (P2109), speed (P2052)
+- No reference: instance of (P31), IMO ship number (P458), call sign (P2317), country of registry (P8047), port of registry (P532), yard number (P617), service entry (P729), gross tonnage (P1093), length (P2043), draft (P2262)
 
 ## Ships with no Wikidata item found
 
@@ -652,7 +793,15 @@ No item was found by IMO number, so every ship property is missing: instance of 
 | Name | IMO | Wikidata | IACS status |
 |---|---|---|---|
 | Baraka 6 | 9380128 | none | now classed under another name |
+| Barunga | 9277606 | none | candidate IMO for a listed name |
 | Casa Chail | 9380130 | none | now classed under another name |
+| Elwing | 9553919 | none | candidate IMO for a listed name |
+| Mataranka | 9366914 | none | candidate IMO for a listed name |
+| Pb Darling | 9389801 | none | candidate IMO for a listed name |
+| Sl Daintree | 9530474 | none | candidate IMO for a listed name |
+| Sl Endeavour | 9530486 | none | candidate IMO for a listed name |
+| Sl Murrumbidgee | 9530503 | none | candidate IMO for a listed name |
+| Sprightly | 9654139 | none | candidate IMO for a listed name |
 | Svitzer Abaco | 9949338 | none | in class under a Svitzer name |
 | Svitzer Abrolhos | 9881275 | none | in class under a Svitzer name |
 | Svitzer Adira | 9788112 | none | in class under a Svitzer name |
@@ -791,6 +940,7 @@ No item was found by IMO number, so every ship property is missing: instance of 
 | Svitzer Wilu | 9881287 | none | in class under a Svitzer name |
 | Svitzer Zoe | 9787857 | none | in class under a Svitzer name |
 | Twc Artemis | 9765172 | none | now classed under another name |
+| Waree | 9553921 | none | candidate IMO for a listed name |
 
 ## Data files
 
@@ -798,6 +948,7 @@ In `reports/svitzer/`:
 
 | File | Holds |
 |---|---|
+| `lookups/svitzer_website.csv` | names and ports from svitzer.com |
 | `ships.csv` | one row per ship, with the gap lists |
 | `lookups/wikidata.csv` | every ship-property statement on the items, with reference counts |
 | `lookups/iacs.csv` | all class rows for each IMO |

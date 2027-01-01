@@ -12,12 +12,15 @@ queried_imo,result,name,flag,status,newest_certificate,note,retrieved
 8102141,not found,,,,,,2027-01-01
 8104292,not found,,,,,,2027-01-01
 8113657,not found,,,,,,2027-01-01
+8116453,not found,,,,,,2027-01-01
 8117483,not found,,,,,,2027-01-01
 8117495,not found,,,,,,2027-01-01
+8222082,not found,,,,,,2027-01-01
 8224523,not found,,,,,,2027-01-01
 8312007,not found,,,,,,2027-01-01
 8415146,found,SVITZER ANGLIA,VENEZUELA,Active,2016-02-17,,2027-01-01
 8420945,not found,,,,,,2027-01-01
+8510893,not found,,,,,,2027-01-01
 8521141,not found,,,,,,2027-01-01
 8668250,not found,,,,,,2027-01-01
 8714255,not found,,,,,,2027-01-01
@@ -43,9 +46,16 @@ queried_imo,result,name,flag,status,newest_certificate,note,retrieved
 9157997,not found,,,,,,2027-01-01
 9185229,not found,,,,,,2027-01-01
 9185231,not found,,,,,,2027-01-01
+9185607,not found,,,,,,2027-01-01
+9185619,not found,,,,,,2027-01-01
+9185621,not found,,,,,,2027-01-01
+9185633,not found,,,,,,2027-01-01
+9185645,not found,,,,,,2027-01-01
+9185657,not found,,,,,,2027-01-01
 9193020,not found,,,,,,2027-01-01
 9234147,not found,,,,,,2027-01-01
 9273753,not found,,,,,,2027-01-01
+9277606,not found,,,,,,2027-01-01
 9277618,not found,,,,,,2027-01-01
 9280005,not found,,,,,,2027-01-01
 9286683,not found,,,,,,2027-01-01
@@ -90,6 +100,7 @@ queried_imo,result,name,flag,status,newest_certificate,note,retrieved
 9366885,not found,,,,,,2027-01-01
 9366897,not found,,,,,,2027-01-01
 9366902,not found,,,,,,2027-01-01
+9366914,not found,,,,,,2027-01-01
 9367487,not found,,,,,,2027-01-01
 9370886,not found,,,,,,2027-01-01
 9371737,not found,,,,,,2027-01-01
@@ -99,6 +110,8 @@ queried_imo,result,name,flag,status,newest_certificate,note,retrieved
 9380128,not found,,,,,,2027-01-01
 9380130,not found,,,,,,2027-01-01
 9389590,not found,,,,,,2027-01-01
+9389796,not found,,,,,,2027-01-01
+9389801,not found,,,,,,2027-01-01
 9391737,not found,,,,,,2027-01-01
 9396907,not found,,,,,,2027-01-01
 9396919,not found,,,,,,2027-01-01
@@ -125,6 +138,10 @@ queried_imo,result,name,flag,status,newest_certificate,note,retrieved
 9526356,not found,,,,,,2027-01-01
 9526368,not found,,,,,,2027-01-01
 9526370,not found,,,,,,2027-01-01
+9530474,not found,,,,,,2027-01-01
+9530486,not found,,,,,,2027-01-01
+9530498,not found,,,,,,2027-01-01
+9530503,not found,,,,,,2027-01-01
 9533048,not found,,,,,,2027-01-01
 9540443,not found,,,,,,2027-01-01
 9542300,found,SVITZER CANETE,PERU,Active,2009-12-17,,2027-01-01
@@ -134,6 +151,8 @@ queried_imo,result,name,flag,status,newest_certificate,note,retrieved
 9548342,found,SVITZER TYR,DENMARK,Active,2010-11-23,,2027-01-01
 9548354,found,SVITZER TRYM,DENMARK,Active,2010-11-01,,2027-01-01
 9548366,found,SVITZER THOR,DENMARK,Active,2011-03-22,,2027-01-01
+9553919,not found,,,,,,2027-01-01
+9553921,not found,,,,,,2027-01-01
 9554298,found,SVITZER NASSAU,SAINT VINCENT AND THE GRENADINES,Active,2011-06-24,,2027-01-01
 9554303,found,SVITZER LUCAYA,SAINT VINCENT AND THE GRENADINES,Active,2011-07-15,,2027-01-01
 9554315,not found,,,,,,2027-01-01
@@ -163,6 +182,8 @@ queried_imo,result,name,flag,status,newest_certificate,note,retrieved
 9627198,not found,,,,,,2027-01-01
 9650092,not found,,,,,,2027-01-01
 9650107,not found,,,,,,2027-01-01
+9654127,not found,,,,,,2027-01-01
+9654139,not found,,,,,,2027-01-01
 9667801,not found,,,,,,2027-01-01
 9673941,not found,,,,,,2027-01-01
 9673953,not found,,,,,,2027-01-01
