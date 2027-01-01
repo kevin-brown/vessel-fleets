@@ -176,6 +176,23 @@ Missing does not always mean it should be added: many tugs have no named vessel 
 - **US Coast Guard** returned 7 false matches: a US official number equals the IMO number. `registries.py uscg` does not filter these out and should be fixed. Many of its other records are years old.
 - **EU MRV** (2024 and 2025) has none of these ships.
 
+## Bureau Veritas results
+
+From your screenshots. Full fields are in `lookups/bv.csv`.
+
+| | Svitzer Estelle | Lyndhurst |
+|---|---|---|
+| IMO | 9984144 | 9129495 |
+| Owner | Svitzer Marine Limited | Targe Towing Ltd. |
+| Flag / port | United Kingdom / Middlesbrough | United Kingdom / Southampton |
+| Call sign | MOOL2 | MVCY8 |
+| Built | 17 Nov 2023, Uzmar (yard no. 155) | McTay Marine (no date shown) |
+| GT / NT / deadweight | 499 / 149 / 326 t | not shown / not shown / 174 t |
+| Length / breadth / draught | 32 / 13.2 / 6.13 m | 30 / 11 / 5.5 m |
+| Power / speed | 5050 kW / 12 kn | 2298 kW / not shown |
+
+- **Lyndhurst may have left the fleet.** BV lists it without "Svitzer", owned by Targe Towing Ltd., and the Lloyd's record under Svitzer Lyndhurst is withdrawn. Confirm before adding Svitzer as its operator (Wikidata Q52344008 still uses the old name).
+
 ## Ships needing a manual data pull
 
 ### ABS (47 ships)
@@ -232,14 +249,12 @@ Ships with an active ABS class entry in IACS. Screenshots of each result are eno
 | Svitzer Zoe | 9787857 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9787857) |
 | Twc Artemis | 9765172 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9765172) |
 
-### Bureau Veritas (3 ships)
+### Bureau Veritas (1 ship)
 
 Its search returned server errors to scripted requests. There is no per-ship link, so search by IMO.
 
 | Name | IMO | Link |
 |---|---|---|
-| Svitzer Estelle | 9984144 | [open](https://marine-offshore.bureauveritas.com/bv-fleet) |
-| Svitzer Lyndhurst | 9129495 | [open](https://marine-offshore.bureauveritas.com/bv-fleet) |
 | Svitzer Thames | 9795804 | [open](https://marine-offshore.bureauveritas.com/bv-fleet) |
 
 ### Indian Register of Shipping (1 ship)
@@ -582,6 +597,7 @@ In `reports/svitzer/`:
 | `lookups/dnv.csv` | DNV Vessel Register |
 | `lookups/rina.csv` | RINA Register Book |
 | `lookups/abs.csv` | ABS ships awaiting a manual pull, with links |
+| `lookups/bv.csv` | Bureau Veritas, from your screenshots |
 | `lookups/irs.csv` | Indian Register of Shipping ship search |
 | `lookups/uscg.csv` | US Coast Guard PSIX, false matches marked |
 | `lookups/eu_mrv.csv` | EU THETIS-MRV, 2024 and 2025 |
