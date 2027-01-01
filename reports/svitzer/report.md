@@ -176,6 +176,80 @@ Missing does not always mean it should be added: many tugs have no named vessel 
 - **US Coast Guard** returned 7 false matches: a US official number equals the IMO number. `registries.py uscg` does not filter these out and should be fixed. Many of its other records are years old.
 - **EU MRV** (2024 and 2025) has none of these ships.
 
+## Ships needing a manual data pull
+
+### ABS (47 ships)
+
+Ships with an active ABS class entry in IACS. Screenshots of each result are enough.
+
+| Name | IMO | Link |
+|---|---|---|
+| Bogacay XII | 9771133 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9771133) |
+| Dinamo Iii | 1037311 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1037311) |
+| Svitzer Arthur | 9956226 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9956226) |
+| Svitzer Atanasio | 9956240 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9956240) |
+| Svitzer Avon | 9788162 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9788162) |
+| Svitzer Babitonga | 9997414 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9997414) |
+| Svitzer Balder | 1101148 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1101148) |
+| Svitzer Barka | 9873876 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9873876) |
+| Svitzer Bolbok | 9950155 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9950155) |
+| Svitzer Cassino | 1070868 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1070868) |
+| Svitzer Copacabana | 1070856 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1070856) |
+| Svitzer Denise | 9819624 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9819624) |
+| Svitzer Edda | 9898929 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9898929) |
+| Svitzer Eduardo | 9840960 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9840960) |
+| Svitzer Elias D | 9840946 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9840946) |
+| Svitzer Embla | 9898917 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9898917) |
+| Svitzer Genaro | 9819636 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9819636) |
+| Svitzer Hanne | 9688609 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9688609) |
+| Svitzer Heimdal | 9788174 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9788174) |
+| Svitzer Irlanda D | 9819648 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9819648) |
+| Svitzer Jamil Darian | 9787869 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9787869) |
+| Svitzer Joaquim R | 9840958 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9840958) |
+| Svitzer Jorge D. | 9956238 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9956238) |
+| Svitzer Jupiter | 9878254 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9878254) |
+| Svitzer Karsada | 9944120 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9944120) |
+| Svitzer Liwa | 9861158 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9861158) |
+| Svitzer Meridian | 9834167 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9834167) |
+| Svitzer Monte Cristi | 9788241 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9788241) |
+| Svitzer Monte K.T. | 9956252 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9956252) |
+| Svitzer Nereid | 9581617 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9581617) |
+| Svitzer Pacuare | 9788148 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9788148) |
+| Svitzer Reventazon | 9788150 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9788150) |
+| Svitzer Roberto M | 9840934 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9840934) |
+| Svitzer Rocha Pedro | 9997402 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9997402) |
+| Svitzer Saham | 9873539 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9873539) |
+| Svitzer Santa Clara | 9944118 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9944118) |
+| Svitzer Santo Nino | 9965904 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9965904) |
+| Svitzer Setimio | 9787871 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9787871) |
+| Svitzer Shinas | 9873527 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9873527) |
+| Svitzer Sohar | 9844320 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9844320) |
+| Svitzer Sonia | 9787883 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9787883) |
+| Svitzer Tempest | 9793076 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9793076) |
+| Svitzer Thames | 9795804 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9795804) |
+| Svitzer Vale | 9831921 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9831921) |
+| Svitzer Vestri | 9898905 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9898905) |
+| Svitzer Zoe | 9787857 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9787857) |
+| Twc Artemis | 9765172 | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9765172) |
+
+### Bureau Veritas (3 ships)
+
+Its search returned server errors to scripted requests. There is no per-ship link, so search by IMO.
+
+| Name | IMO | Link |
+|---|---|---|
+| Svitzer Estelle | 9984144 | [open](https://marine-offshore.bureauveritas.com/bv-fleet) |
+| Svitzer Lyndhurst | 9129495 | [open](https://marine-offshore.bureauveritas.com/bv-fleet) |
+| Svitzer Thames | 9795804 | [open](https://marine-offshore.bureauveritas.com/bv-fleet) |
+
+### Indian Register of Shipping (1 ship)
+
+On the IRS ship list, but the record was not retrieved.
+
+| Name | IMO | Link |
+|---|---|---|
+| Svitzer Echo | 9592513 | [open](https://eplan.irclass.org:8090/IRS_Ship_Info.aspx?Imo_no=9592513) |
+
 ## All ships
 
 301 ships with an IMO number, plus 7 names from svitzer.com with no single IMO number.
@@ -507,6 +581,7 @@ In `reports/svitzer/`:
 | `lookups/iacs.csv` | all class rows for each IMO |
 | `lookups/dnv.csv` | DNV Vessel Register |
 | `lookups/rina.csv` | RINA Register Book |
+| `lookups/abs.csv` | ABS ships awaiting a manual pull, with links |
 | `lookups/irs.csv` | Indian Register of Shipping ship search |
 | `lookups/uscg.csv` | US Coast Guard PSIX, false matches marked |
 | `lookups/eu_mrv.csv` | EU THETIS-MRV, 2024 and 2025 |
