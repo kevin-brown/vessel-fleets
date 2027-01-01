@@ -256,7 +256,7 @@ From your three searches: 56 ships by name, 7 with Svitzer as operator and 49 wi
 
 ## ABS full records
 
-39 ships, from your screenshots. All fields are in `lookups/abs.csv`.
+43 ships, from your screenshots. All fields are in `lookups/abs.csv`.
 
 | Name | IMO | Flag / port | Registered owner | Built | GT | LOA (m) |
 |---|---|---|---|---|---|---|
@@ -299,9 +299,16 @@ From your three searches: 56 ships by name, 7 with Svitzer as operator and 49 wi
 | Svitzer Isabela | 9945370 | Dominican Republic / Boca Chica | CAUCEDO MARINE SERVICE S.A | 2022-11-25, Sanmar Denizcilik Makina Ve Ticaret A.S. | 312 | 24.4 |
 | Svitzer Jamil Darian | 9787869 | Federative Republic of Brazil / Rio de Janeiro | not in screenshots | 2017-09-13, Inace Industria Naval Do Ceara S/A | 235 | 23.8 |
 | Svitzer Joaquim R. | 9840958 | Federative Republic of Brazil / Santos | SVITZER BRASIL SERVICOS MARITIMOS LTDA. | 2018-11-07, Detroit Brasil Ltda | 478 | 32 |
+| Svitzer Jorge D. | 9956238 | Federative Republic of Brazil / Rio de Janeiro | SVITZER BRASIL SERVICOS MARITIMOS LTDA. | 2023-06-30, Estaleiro Rio Maguari S/A | 298 | 23.2 |
+| Svitzer Jupiter | 9878254 | Netherlands / Ijmuiden | SVITZER NETHERLANDS B.V. | 2020-03-31, Damen Shipbuilding & Cooperation B.V. | 266 | 22.81 |
+| Svitzer Karsada | 9944120 | Republic of the Philippines / Manila | THERMAFINA TOWAGE, INC. | 2022-11-23, Cheoy Lee Shipyards Limited | hidden in screenshot | 28.4 |
+| Svitzer Liwa | 9861158 | Oman / Suhar | SVITZER SOHAR LLC | 2019-12-13, Sanmar Denizcilik Mak.Ve Tic.A.S. Shipyard | 288 | 22.4 |
 
-- **Do not use:** Arthur, Atanásio, Cassino, Copacabana and Encantadas show a design deadweight of 1893 t against about 105–121 t assigned, and Catuan I shows 1 t. Atanásio shows a design draft of 5.8 m on a 4.4 m depth.
-- **Svitzer Bolbok:** ABS and VesselFinder give the flag as Philippines, but ABS still shows the call sign J8B6391, a Saint Vincent one. Check the call sign before using it.
+- **Do not use:** Arthur, Atanásio, Cassino, Copacabana and Encantadas show a design deadweight of 1893 t against about 105–121 t assigned, Jorge D. shows 1823 t against 120 t, Karsada 480 t against 260 t, and Catuan I shows 1 t. Atanásio shows a design draft of 5.8 m on a 4.4 m depth.
+- **Svitzer Bolbok:** ABS and VesselFinder give the flag as Philippines, but ABS still shows the call sign J8B6391, a Saint Vincent one. Check the call sign before using it. Svitzer Karsada is the same: flag Philippines since 30 December 2023, call sign J8B6392.
+- **Svitzer Karsada:** the registered owner is Thermafina Towage, Inc., and the owner page names no operating company.
+- **Svitzer Jorge D.:** the ABS history first has the spelling Switzer, for one day in May 2021.
+- **Fields hidden by the page footer:** number of crew for Jupiter and Karsada, net tonnage for Jupiter, gross tonnage for Karsada and breadth for Liwa are left blank.
 - **Svitzer Balder:** class state is "Class Contemplated", not yet "Classed". The same applies to Svitzer Encantadas.
 - **Portgarth:** design deadweight of 575 t against 189 t assigned. Do not use it.
 - **Statia Express, Glory and Reliant:** design draft equal to the depth (3.3 m). Do not use it. Glory's date of build is also the same as its contract date.
@@ -321,7 +328,7 @@ The IRClass record (IMO 9592513) shows it as OSL Stellar, Indian flag, port of M
 
 ## Ships needing a manual data pull
 
-### ABS (35 ships)
+### ABS (31 ships)
 
 The search results give only name, class number, IMO number and type, so each ship still needs its full record. Screenshots are enough. Ships with no IMO number have no link: search by class number.
 
@@ -330,11 +337,7 @@ The search results give only name, class number, IMO number and type, so each sh
 | Statia Navigator | none | 07187725 | operator | none |
 | Statia Salute | none | 08188687 | operator | none |
 | Statia Victory | none | 09212123 | operator | none |
-| Svitzer Jorge D. | 9956238 | 23285541 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9956238) |
-| Svitzer Jupiter | 9878254 | 20293798 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9878254) |
 | Svitzer Kane | none | 17272473 | name; owner | none |
-| Svitzer Karsada | 9944120 | 22287951 | name | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9944120) |
-| Svitzer Liwa | 9861158 | 19281794 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9861158) |
 | Svitzer Manzanillo | 1097751 | 26305591 | name | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1097751) |
 | Svitzer Meridian | 9834167 | 18268980 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9834167) |
 | Svitzer Monte Cristi | 9788241 | 16265822 | name | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9788241) |
