@@ -389,25 +389,25 @@ No register gives MMSI (use [ITU MARS](https://www.itu.int/mmsapp/ShipStation/li
 ### ABS: screenshots needed
 [ABS Record](https://absrecord.eagle.org) asks you to accept its terms of use before searching, so I did not use it. Search by IMO number, open the ship, and screenshot the page with flag, port, call sign, builder, hull number, dimensions, gross tonnage and deadweight.
 
-| IMO | Ship | Still missing |
-|---|---|---|
-| 9516404 | COSCO Belgium | builder, yard no. |
-| 9516478 | COSCO Denmark | builder, yard no. |
-| 9516428 | Cosco England | builder, yard no. |
-| 9472189 | Cosco Excellence | beam, TEU, speed |
-| 9472141 | Cosco Faith | beam, TEU, yard no., speed |
-| 9472127 | Cosco Fortune | beam, TEU, speed |
-| 9516416 | Cosco France | builder, yard no. |
-| 9472177 | Cosco Harmony | beam, TEU, speed |
-| 9472165 | Cosco Hope | beam, TEU, yard no., speed |
-| 9516454 | Cosco Italy | builder, yard no. |
-| 9355563 | Cosco Kaohsiung | builder, yard no. |
-| 9516430 | Cosco Netherlands | builder, yard no. |
-| 9334923 | COSCO Oceania | builder, yard no. |
-| 9355551 | Cosco Pacific | builder, yard no. |
-| 9516466 | COSCO Portugal | builder, yard no. |
-| 9516442 | Cosco Spain | nothing; screenshot would add a reference |
-| 9355575 | COSCO Taicang | port, DWT, builder, yard no. |
+| IMO | Ship | ABS search | Still missing |
+|---|---|---|---|
+| 9516404 | COSCO Belgium | [ABS search](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9516404) | builder, yard no. |
+| 9516478 | COSCO Denmark | [ABS search](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9516478) | builder, yard no. |
+| 9516428 | Cosco England | [ABS search](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9516428) | builder, yard no. |
+| 9472189 | Cosco Excellence | [ABS search](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9472189) | beam, TEU, speed |
+| 9472141 | Cosco Faith | [ABS search](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9472141) | beam, TEU, yard no., speed |
+| 9472127 | Cosco Fortune | [ABS search](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9472127) | beam, TEU, speed |
+| 9516416 | Cosco France | [ABS search](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9516416) | builder, yard no. |
+| 9472177 | Cosco Harmony | [ABS search](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9472177) | beam, TEU, speed |
+| 9472165 | Cosco Hope | [ABS search](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9472165) | beam, TEU, yard no., speed |
+| 9516454 | Cosco Italy | [ABS search](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9516454) | builder, yard no. |
+| 9355563 | Cosco Kaohsiung | [ABS search](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9355563) | builder, yard no. |
+| 9516430 | Cosco Netherlands | [ABS search](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9516430) | builder, yard no. |
+| 9334923 | COSCO Oceania | [ABS search](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9334923) | builder, yard no. |
+| 9355551 | Cosco Pacific | [ABS search](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9355551) | builder, yard no. |
+| 9516466 | COSCO Portugal | [ABS search](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9516466) | builder, yard no. |
+| 9516442 | Cosco Spain | [ABS search](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9516442) | nothing; screenshot would add a reference |
+| 9355575 | COSCO Taicang | [ABS search](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9355575) | port, DWT, builder, yard no. |
 
 ### No current class: screenshots needed
 Equasis ship info and history, please.

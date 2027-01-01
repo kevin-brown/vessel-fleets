@@ -1,20 +1,20 @@
-imo,fleet_ship_name,lookup_status,iacs_ship_name
-9516404,COSCO Belgium,not looked up: ABS Record requires accepting its terms of use; screenshot needed,COSCO BELGIUM(16/12/26)
-9516478,COSCO Denmark,not looked up: ABS Record requires accepting its terms of use; screenshot needed,COSCO DENMARK(16/12/26)
-9516428,Cosco England,not looked up: ABS Record requires accepting its terms of use; screenshot needed,COSCO ENGLAND(16/12/26)
-9472189,COSCO Excellence,not looked up: ABS Record requires accepting its terms of use; screenshot needed,COSCO EXCELLENCE(16/12/26)
-9472141,COSCO Faith,not looked up: ABS Record requires accepting its terms of use; screenshot needed,COSCO FAITH(16/12/26)
-9472127,Cosco Fortune,not looked up: ABS Record requires accepting its terms of use; screenshot needed,COSCO FORTUNE(16/12/26)
-9516416,Cosco France,not looked up: ABS Record requires accepting its terms of use; screenshot needed,COSCO FRANCE(16/12/26)
-9516454,COSCO Italy,not looked up: ABS Record requires accepting its terms of use; screenshot needed,COSCO ITALY(16/12/26)
-9355563,Cosco Kaohsiung,not looked up: ABS Record requires accepting its terms of use; screenshot needed,COSCO KAOHSIUNG(16/12/26)
-9516430,Cosco Netherlands,not looked up: ABS Record requires accepting its terms of use; screenshot needed,COSCO NETHERLANDS(16/12/26)
-9334923,COSCO Oceania,not looked up: ABS Record requires accepting its terms of use; screenshot needed,COSCO OCEANIA(16/12/26)
-9355551,COSCO Pacific,not looked up: ABS Record requires accepting its terms of use; screenshot needed,COSCO PACIFIC(16/12/26)
-9516466,COSCO Portugal,not looked up: ABS Record requires accepting its terms of use; screenshot needed,COSCO PORTUGAL(16/12/26)
-9945904,COSCO Shipping Carnation,not looked up: ABS Record requires accepting its terms of use; screenshot needed,COSCO SHIPPING CARNATION(16/12/26)
-9945899,COSCO Shipping Yangpu,not looked up: ABS Record requires accepting its terms of use; screenshot needed,COSCO SHIPPING YANGPU(16/12/26)
-9516442,COSCO Spain,not looked up: ABS Record requires accepting its terms of use; screenshot needed,COSCO SPAIN(16/12/26)
-9355575,COSCO Taicang,not looked up: ABS Record requires accepting its terms of use; screenshot needed,COSCO TAICANG(16/12/26)
-9472177,Seaspan Harmony,not looked up: ABS Record requires accepting its terms of use; screenshot needed,SEASPAN HARMONY(16/12/26)
-9472165,Seaspan Hope,not looked up: ABS Record requires accepting its terms of use; screenshot needed,Cosco Hope(16/12/26)
+imo,fleet_ship_name,lookup_status,iacs_ship_name,abs_search_url
+9516404,COSCO Belgium,not looked up: ABS Record requires accepting its terms of use; screenshot needed,COSCO BELGIUM(16/12/26),https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9516404
+9516478,COSCO Denmark,not looked up: ABS Record requires accepting its terms of use; screenshot needed,COSCO DENMARK(16/12/26),https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9516478
+9516428,Cosco England,not looked up: ABS Record requires accepting its terms of use; screenshot needed,COSCO ENGLAND(16/12/26),https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9516428
+9472189,COSCO Excellence,not looked up: ABS Record requires accepting its terms of use; screenshot needed,COSCO EXCELLENCE(16/12/26),https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9472189
+9472141,COSCO Faith,not looked up: ABS Record requires accepting its terms of use; screenshot needed,COSCO FAITH(16/12/26),https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9472141
+9472127,Cosco Fortune,not looked up: ABS Record requires accepting its terms of use; screenshot needed,COSCO FORTUNE(16/12/26),https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9472127
+9516416,Cosco France,not looked up: ABS Record requires accepting its terms of use; screenshot needed,COSCO FRANCE(16/12/26),https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9516416
+9516454,COSCO Italy,not looked up: ABS Record requires accepting its terms of use; screenshot needed,COSCO ITALY(16/12/26),https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9516454
+9355563,Cosco Kaohsiung,not looked up: ABS Record requires accepting its terms of use; screenshot needed,COSCO KAOHSIUNG(16/12/26),https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9355563
+9516430,Cosco Netherlands,not looked up: ABS Record requires accepting its terms of use; screenshot needed,COSCO NETHERLANDS(16/12/26),https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9516430
+9334923,COSCO Oceania,not looked up: ABS Record requires accepting its terms of use; screenshot needed,COSCO OCEANIA(16/12/26),https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9334923
+9355551,COSCO Pacific,not looked up: ABS Record requires accepting its terms of use; screenshot needed,COSCO PACIFIC(16/12/26),https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9355551
+9516466,COSCO Portugal,not looked up: ABS Record requires accepting its terms of use; screenshot needed,COSCO PORTUGAL(16/12/26),https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9516466
+9945904,COSCO Shipping Carnation,not looked up: ABS Record requires accepting its terms of use; screenshot needed,COSCO SHIPPING CARNATION(16/12/26),https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9945904
+9945899,COSCO Shipping Yangpu,not looked up: ABS Record requires accepting its terms of use; screenshot needed,COSCO SHIPPING YANGPU(16/12/26),https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9945899
+9516442,COSCO Spain,not looked up: ABS Record requires accepting its terms of use; screenshot needed,COSCO SPAIN(16/12/26),https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9516442
+9355575,COSCO Taicang,not looked up: ABS Record requires accepting its terms of use; screenshot needed,COSCO TAICANG(16/12/26),https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9355575
+9472177,Seaspan Harmony,not looked up: ABS Record requires accepting its terms of use; screenshot needed,SEASPAN HARMONY(16/12/26),https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9472177
+9472165,Seaspan Hope,not looked up: ABS Record requires accepting its terms of use; screenshot needed,Cosco Hope(16/12/26),https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9472165
