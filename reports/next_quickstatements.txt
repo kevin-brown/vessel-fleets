@@ -1,49 +1,24 @@
--STATEMENT|Q83626433$4CF1B5CE-404E-4421-BF9A-0ABF73A6420D
 Q83626433|P1093|66433|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=03H3012"|S1476|en:"CCS Register of Ships: XIN LIAN YUN GANG"|S813|+2026-12-25T00:00:00Z/11
--STATEMENT|Q105321514$DD5D194D-6A33-476C-BFC5-4316660D72CE
 Q105321514|P1093|66452|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=04T2015"|S1476|en:"CCS Register of Ships: XIN CHI WAN"|S813|+2026-12-25T00:00:00Z/11
--STATEMENT|Q83490074$259ECB2A-AEF3-47FC-8D33-43F835B14800
 Q83490074|P1093|41482|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=08M0166"|S1476|en:"CCS Register of Ships: XIN ZHANG ZHOU"|S813|+2026-12-25T00:00:00Z/11
--STATEMENT|Q105767073$87F09F54-EBCC-4A33-8690-69523CCF9B0C
 Q105767073|P1093|54005|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=09Y0159"|S1476|en:"CCS Register of Ships: TIAN YUN HE"|S813|+2026-12-25T00:00:00Z/11
--STATEMENT|Q105767074$39DC703C-067C-4F53-B24B-29312388CCDE
 Q105767074|P1093|54005|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=09L0262"|S1476|en:"CCS Register of Ships: TIAN XING HE"|S813|+2026-12-25T00:00:00Z/11
--STATEMENT|Q83631883$3A984173-8689-4CDB-A5A7-FE6D106DA469
 Q83631883|P1093|54005|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=10J0012"|S1476|en:"CCS Register of Ships: TIAN LONG HE"|S813|+2026-12-25T00:00:00Z/11
--STATEMENT|Q84262595$5920C518-302E-47C6-8CD0-B450264A7594
 Q84262595|P1093|40447|S854|"https://vesselregister.dnv.com/vesselregister/details/G115320"|S1476|en:"DNV Vessel Register: COSCO ADEN"|S813|+2026-12-25T00:00:00Z/11
--STATEMENT|Q84262603$41C8296A-FE3E-4AB5-9F2E-9BC17CE020D6
 Q84262603|P1093|40447|S854|"https://vesselregister.dnv.com/vesselregister/details/G115324"|S1476|en:"DNV Vessel Register: COSCO DURBAN"|S813|+2026-12-25T00:00:00Z/11
--STATEMENT|Q104035969$7AD998AB-557D-4C22-B0B8-403B2A9D35A8
 Q104035969|P1093|94623|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=17M0096"|S1476|en:"CCS Register of Ships: COSCO SHIPPING SEINE"|S813|+2026-12-25T00:00:00Z/11
--STATEMENT|Q63384636$8CF477A3-7B36-4666-BB1A-431B328AC3D4
 Q63384636|P1093|194864|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=18W0133"|S1476|en:"CCS Register of Ships: COSCO SHIPPING SAGITTARIUS"|S813|+2026-12-25T00:00:00Z/11
--STATEMENT|Q83492965$BC3532C3-45F1-4FC1-9F2D-90E7054C5005
 Q83492965|P1093|196670|S854|"https://www.ccs.org.cn/ccswzen/internationalShipDetail?ccsno=18F0003"|S1476|en:"CCS Register of Ships: COSCO SHIPPING ARIES"|S813|+2026-12-25T00:00:00Z/11
--STATEMENT|Q104378072$A136E345-D696-457A-9495-CDAB89C7DC1D
-Q83602247|P137|Q2677734|S854|"https://www.lr.org/en/about-us/who-we-are/lr-ships-in-class/"|S1476|en:"Lloyd's Register ships in class: COSCO FELIXSTOWE"|S813|+2026-12-27T00:00:00Z/11
-Q83602247|P31|Q17210|S854|"https://www.lr.org/en/about-us/who-we-are/lr-ships-in-class/"|S1476|en:"Lloyd's Register ships in class: COSCO FELIXSTOWE"|S813|+2026-12-27T00:00:00Z/11
-Q83602247|P8047|Q145|S854|"https://www.lr.org/en/about-us/who-we-are/lr-ships-in-class/"|S1476|en:"Lloyd's Register ships in class: COSCO FELIXSTOWE"|S813|+2026-12-27T00:00:00Z/11
-Q83602247|P1448|en:"COSCO Felixstowe"|S854|"https://www.lr.org/en/about-us/who-we-are/lr-ships-in-class/"|S1476|en:"Lloyd's Register ships in class: COSCO FELIXSTOWE"|S813|+2026-12-27T00:00:00Z/11
-Q83602247|Len|"COSCO Felixstowe"
-Q83602247|Lnb|"COSCO Felixstowe"
-Q83602247|Lpap|"COSCO Felixstowe"
-Q83602247|Aen|"COSCO Felixtowe"
-Q83602247|Anb|"COSCO Felixtowe"
-Q83602247|Apap|"COSCO Felixtowe"
-Q83632000|P137|Q2677734|S854|"https://www.lr.org/en/about-us/who-we-are/lr-ships-in-class/"|S1476|en:"Lloyd's Register ships in class: COSCO HAMBURG"|S813|+2026-12-27T00:00:00Z/11
-Q83632000|P31|Q17210|S854|"https://www.lr.org/en/about-us/who-we-are/lr-ships-in-class/"|S1476|en:"Lloyd's Register ships in class: COSCO HAMBURG"|S813|+2026-12-27T00:00:00Z/11
-Q83632000|P8047|Q145|S854|"https://www.lr.org/en/about-us/who-we-are/lr-ships-in-class/"|S1476|en:"Lloyd's Register ships in class: COSCO HAMBURG"|S813|+2026-12-27T00:00:00Z/11
-Q83632000|P1448|en:"COSCO Hamburg"|S854|"https://www.lr.org/en/about-us/who-we-are/lr-ships-in-class/"|S1476|en:"Lloyd's Register ships in class: COSCO HAMBURG"|S813|+2026-12-27T00:00:00Z/11
-Q83632267|P137|Q2677734|S854|"https://www.lr.org/en/about-us/who-we-are/lr-ships-in-class/"|S1476|en:"Lloyd's Register ships in class: COSCO HONG KONG"|S813|+2026-12-27T00:00:00Z/11
-Q83632267|P31|Q17210|S854|"https://www.lr.org/en/about-us/who-we-are/lr-ships-in-class/"|S1476|en:"Lloyd's Register ships in class: COSCO HONG KONG"|S813|+2026-12-27T00:00:00Z/11
-Q83632267|P8047|Q145|S854|"https://www.lr.org/en/about-us/who-we-are/lr-ships-in-class/"|S1476|en:"Lloyd's Register ships in class: COSCO HONG KONG"|S813|+2026-12-27T00:00:00Z/11
-Q83632267|P1448|en:"COSCO Hong Kong"|S854|"https://www.lr.org/en/about-us/who-we-are/lr-ships-in-class/"|S1476|en:"Lloyd's Register ships in class: COSCO HONG KONG"|S813|+2026-12-27T00:00:00Z/11
-Q52350355|P137|Q2677734|S854|"https://www.lr.org/en/about-us/who-we-are/lr-ships-in-class/"|S1476|en:"Lloyd's Register ships in class: COSCO ROTTERDAM"|S813|+2026-12-27T00:00:00Z/11
-Q52350355|P31|Q17210|S854|"https://www.lr.org/en/about-us/who-we-are/lr-ships-in-class/"|S1476|en:"Lloyd's Register ships in class: COSCO ROTTERDAM"|S813|+2026-12-27T00:00:00Z/11
-Q52350355|P8047|Q145|S854|"https://www.lr.org/en/about-us/who-we-are/lr-ships-in-class/"|S1476|en:"Lloyd's Register ships in class: COSCO ROTTERDAM"|S813|+2026-12-27T00:00:00Z/11
-Q52350355|P1448|en:"COSCO Rotterdam"|S854|"https://www.lr.org/en/about-us/who-we-are/lr-ships-in-class/"|S1476|en:"Lloyd's Register ships in class: COSCO ROTTERDAM"|S813|+2026-12-27T00:00:00Z/11
-Q101847654|P137|Q2677734|S854|"https://www.lr.org/en/about-us/who-we-are/lr-ships-in-class/"|S1476|en:"Lloyd's Register ships in class: COSCO SINGAPORE"|S813|+2026-12-27T00:00:00Z/11
-Q101847654|P31|Q17210|S854|"https://www.lr.org/en/about-us/who-we-are/lr-ships-in-class/"|S1476|en:"Lloyd's Register ships in class: COSCO SINGAPORE"|S813|+2026-12-27T00:00:00Z/11
-Q101847654|P8047|Q145|S854|"https://www.lr.org/en/about-us/who-we-are/lr-ships-in-class/"|S1476|en:"Lloyd's Register ships in class: COSCO SINGAPORE"|S813|+2026-12-27T00:00:00Z/11
-Q101847654|P1448|en:"COSCO Singapore"|S854|"https://www.lr.org/en/about-us/who-we-are/lr-ships-in-class/"|S1476|en:"Lloyd's Register ships in class: COSCO SINGAPORE"|S813|+2026-12-27T00:00:00Z/11
+Q104378072|P1093|215553|S854|"https://www.ccs.org.cn/ccswz/internationalShipDetail?ccsno=15M0270"|S1476|en:"CCS register: COSCO SHIPPING PLANET (IMO 9795660)"|S813|+2026-12-26T00:00:00Z/11
+-STATEMENT|Q104035969$EECFE6A1-0767-44C3-8F34-CE9EB892B6A6
+-STATEMENT|Q104378072$C7F78DD3-4BE7-4DC0-84AC-2B185B2CEB12
+-STATEMENT|Q105321514$CAFE36FE-3755-4A16-9B51-F82C9429318F
+-STATEMENT|Q105767073$55704042-F0D4-4F5F-B223-D85AA47ECABD
+-STATEMENT|Q105767074$35CF5E2A-FB03-4D73-9C5A-E49DFD125B2E
+-STATEMENT|Q63384636$B1ACA345-30CE-4C03-B220-A1E45F9A176A
+-STATEMENT|Q83490074$A10085FA-5DA6-478E-9DDC-F7E40187F783
+-STATEMENT|Q83492965$CBA6CA80-F5FE-4948-AC0D-D880F5F04893
+-STATEMENT|Q83626433$23E3F63F-C353-4934-AAA5-FE65CBA58C47
+-STATEMENT|Q83631883$62E91C43-B8A1-409C-BF4C-500A50A037EC
+-STATEMENT|Q84262595$88ACEBE9-E0E4-44D1-A765-4E4BA9EA8522
+-STATEMENT|Q84262603$1AA9DD48-85B7-464C-A63B-378A4CD0571D

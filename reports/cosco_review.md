@@ -110,6 +110,14 @@ Searched all 210 ships. Files are in `reports/registers/`.
 
 **Caution on USCG:** PSIX keeps old records. Of the 168 matched ships, 54 have a certificate issued since 2024 and 85 have a newest certificate from before 2020. Many matches are under former names (for example Areopolis shows as E.R. LUBECK), so a USCG match shows a ship was once in US waters, not that it is current.
 
+## Batch 95853: result and correction
+Batch 95853 ran to 49 of 49 with no errors, and `fleet.py verify` reported all 49 lines on Wikidata. A direct check found that is wrong for the 23-line cleanup:
+- Each of the 12 items has **no unitless tonnage statement** now. The 12 original unitless statements were removed, and the unit-Q199 copies remain. Q199 is Wikidata's "1" unit.
+- The 11 re-add lines did not create unitless statements. The removal GUIDs in the batch were the unitless originals, so my earlier GUID mapping was backwards.
+- `fleet.py verify` and `preview` match quantities without checking the unit, which is why they passed these lines.
+
+A corrective file is in `reports/next_quickstatements.txt` (24 lines, not yet run): 12 unitless additions, one for Q104378072 from its existing CCS reference, then removal of the 12 unit-Q199 statements by their current GUIDs. Lint passes with no errors. The preview wrongly flags the 12 additions as already present, because of the unit-blind check.
+
 ## Wikidata status of every covered ship
 
 Covers all 210 ships in `data/wikidata/cosco.csv`, as pulled from `main` on 1 January 2027. **Missing** means Wikidata has no statement for the property. **Unsourced** means it has one or more values, none with a reference. Ended statements and deprecated ranks are counted as present.
