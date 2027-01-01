@@ -1,0 +1,5 @@
+fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
+Wallenius Wilhelmsen,Wilh. Wilhelmsen,Heroic Ace,9252216,352915000,Panama,,,2003,,,198,56439,19879,,https://www.wikidata.org/wiki/Q11707633
+Wallenius Wilhelmsen,Wilh. Wilhelmsen,LPGC Ayame,9415662,565238000,Singapore,,,2010,,,230,47985,,,https://www.wikidata.org/wiki/Q6459702
+Wallenius Wilhelmsen,Wallenius Wilhelmsen,Morning Lady,9445980,441467000,South Korea,,,2010,,,232.3,70853,27343,,https://www.wikidata.org/wiki/Q105767821
+Wallenius Wilhelmsen,EUKOR Car Carriers,IMO 9519133,9519133,,Panama,,,2009,,,,,,,https://www.wikidata.org/wiki/Q88079332

@@ -1,0 +1,5 @@
+fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
+Spliethoff,Spliethoff Group,Saimaagracht,9288069,246293000,Netherlands,,,2005,,,185,18321,23660,,https://www.wikidata.org/wiki/Q5397429
+Spliethoff,Spliethoff Group,IMO 9448358,9448358,,Netherlands,,,2011,,,168.6,17644,19379,,https://www.wikidata.org/wiki/Q83642288
+Spliethoff,Spliethoff Group,IMO 9571545,9571545,246771000,Netherlands,,,2012,,,142,9524,11744,,https://www.wikidata.org/wiki/Q117115986
+Spliethoff,Spliethoff Group,IMO 9896282,9896282,,Netherlands,,,2023,,,141.3,14498,,,https://www.wikidata.org/wiki/Q141264177

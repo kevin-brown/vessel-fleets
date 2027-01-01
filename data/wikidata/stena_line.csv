@@ -1,7 +1,6 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
 Stena Line,Stena Line,Stena Futura,1033054,212363000,Cyprus,2025,,2025,,,147,20835,,,https://www.wikidata.org/wiki/Q136402279
 Stena Line,Stena Line,Stena Connecta,1033133,212362000,Cyprus,2025,,2025,,,147,20924,,,https://www.wikidata.org/wiki/Q137163556
-Stena Line,Stena Line,Stena Danica,7907245,265177000,Sweden,,,1983,,,154.89,29289,,,https://www.wikidata.org/wiki/Q1776460
 Stena Line,Stena Line,Stena Spirit,7907661,219031605,Denmark,,,1988,,,175.37,39193,,,https://www.wikidata.org/wiki/Q553675
 Stena Line,Stena Line,Stena Scotia,9121625,232018002,Isle of Man,,,1996,,,143,13017,,,https://www.wikidata.org/wiki/Q11708105
 Stena Line,Stena Line,Stena Hibernia,9121637,235102224,United Kingdom,,,1996,,,142,13017,,,https://www.wikidata.org/wiki/Q52343516

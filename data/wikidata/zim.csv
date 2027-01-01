@@ -1,47 +1,62 @@
 fleet,operator,ship_name,imo,mmsi,flag,operator_start,operator_end,year_built,year_demolished,year_out_of_service,length_overall,gross_tonnage,deadweight,vessel_type,source_url
-ZIM,ZIM,ZIM Virginia,9231808,428002000,Israel,,,2002,,,294.13,53453,,,https://www.wikidata.org/wiki/Q52350963
-ZIM,ZIM,ZIM Vietnam,9244922,636022113,Liberia,,,2003,,,303.84,74656,101939,,https://www.wikidata.org/wiki/Q83488333
-ZIM,ZIM,ZIM America,9244934,636022112,Liberia,,,2003,,,303.82,74656,101872,,https://www.wikidata.org/wiki/Q84260493
-ZIM,ZIM,Four Star,9280835,428010000,,,,2004,,,294,53453,66597,,https://www.wikidata.org/wiki/Q52354063
-ZIM,ZIM,ZIM Australia,9366445,636021396,Liberia,,,2007,,,149.6,10308,,,https://www.wikidata.org/wiki/Q83637752
-ZIM,ZIM,ZIM New Zealand,9366471,636021506,Liberia,,,2007,,,149.6,10308,12900,,https://www.wikidata.org/wiki/Q105766101
-ZIM,ZIM,ZIM China,9389382,636021739,Liberia,2022,,2008,,,261.4,40487,51733,,https://www.wikidata.org/wiki/Q84258118
-ZIM,ZIM,Ningbo,9398400,636014219,Liberia,,,2009,,,334,91092,108427,,https://www.wikidata.org/wiki/Q84264845
-ZIM,ZIM,San Diego,9398412,636014221,Liberia,,,2010,,,334,91092,108574,,https://www.wikidata.org/wiki/Q84264850
-ZIM,ZIM,Antwerp,9398448,636014220,Liberia,,,2009,,,349,114044,116440,,https://www.wikidata.org/wiki/Q84264842
-ZIM,ZIM,Tianjin,9398462,636014224,Liberia,,,2010,,,349.00,113980,,,https://www.wikidata.org/wiki/Q83632377
-ZIM,ZIM,Vela,9406180,636019716,Liberia,,,2009,,,265.03,41225,50420.12,,https://www.wikidata.org/wiki/Q84262091
-ZIM,ZIM,Vulpecula,9430789,636019718,Liberia,,,2010,,,265.00,41225,56360,,https://www.wikidata.org/wiki/Q83641665
-ZIM,ZIM,ZIM Iberia,9431719,636020648,Liberia,,,2009,,,261.05,40541,50300,,https://www.wikidata.org/wiki/Q84261751
-ZIM,ZIM,ZIM Atlantic,9440801,636021472,Liberia,,,2009,,,262.06,41358,51744,,https://www.wikidata.org/wiki/Q52379110
-ZIM,ZIM,ZIM Pacific,9440837,636021362,Liberia,,,2009,,,262.07,41358,51701,,https://www.wikidata.org/wiki/Q84262001
-ZIM,ZIM,Shenzhen,9461491,636024949,Liberia,,,2011,,,335,91761,102517,,https://www.wikidata.org/wiki/Q83632016
-ZIM,ZIM,Charleston,9461506,636025061,Liberia,,,2010,,,335.63,91761,102517,,https://www.wikidata.org/wiki/Q105768286
-ZIM,ZIM,ZIM Asia,9464716,636021664,Liberia,,,2010,,,260,42110,54308,,https://www.wikidata.org/wiki/Q84257824
-ZIM,ZIM,ZIM Sammy Ofer,9931094,563293600,Singapore,,,2023,,,366.08,152204,160978,,https://www.wikidata.org/wiki/Q143002991
-ZIM,ZIM,ZIM Mount Everest,9931109,563292600,Singapore,,,2023,,,366.08,152204,160978,,https://www.wikidata.org/wiki/Q143002992
-ZIM,ZIM,ZIM Mount Blanc,9931111,563292300,Singapore,,,2023,,,366.08,152204,160978,,https://www.wikidata.org/wiki/Q143002994
-ZIM,ZIM,ZIM Mount Denali,9931123,563292400,Singapore,,,2023,,,366.08,152204,160978,,https://www.wikidata.org/wiki/Q143002995
-ZIM,ZIM,ZIM Mount Rainier,9931135,563293100,Singapore,,,2023,,,366.08,152204,160978,,https://www.wikidata.org/wiki/Q143002997
-ZIM,ZIM,ZIM Mount Kilimanjaro,9932490,563292800,Singapore,,,2023,,,366.08,152204,161069,,https://www.wikidata.org/wiki/Q143002998
-ZIM,ZIM,ZIM Mount Olympus,9932505,563292900,Singapore,,,2024,,,366.08,152204,161070,,https://www.wikidata.org/wiki/Q143002999
-ZIM,ZIM,ZIM Mount Fuji,9932517,563292700,Singapore,,,2023,,,366.08,152204,160978,,https://www.wikidata.org/wiki/Q143003001
-ZIM,ZIM,ZIM Mount Elbrus,9932529,563292500,Singapore,,,2024,,,366.08,152204,160978,,https://www.wikidata.org/wiki/Q143003002
-ZIM,ZIM,ZIM Mount Vinson,9932531,563293200,Singapore,,,2024,,,366.08,152204,161070,,https://www.wikidata.org/wiki/Q143003004
-ZIM,ZIM,ZIM USA,9945473,538012001,Marshall Islands,,,2022,,,329.85,114643,132313,,https://www.wikidata.org/wiki/Q143003005
-ZIM,ZIM,ZIM Canada,9945485,538012002,Marshall Islands,,,2022,,,329.85,114643,,,https://www.wikidata.org/wiki/Q143003006
-ZIM,ZIM,ZIM Amber,9967952,563291500,Singapore,,,2023,,,272,74693,81816,,https://www.wikidata.org/wiki/Q143002971
-ZIM,ZIM,ZIM Coral,9967964,563291700,Singapore,,,2023,,,272,74693,81643,,https://www.wikidata.org/wiki/Q143002975
-ZIM,ZIM,ZIM Emerald,9967976,563291900,Singapore,,,2023,,,271.93,74693,81784,,https://www.wikidata.org/wiki/Q143002979
-ZIM,ZIM,ZIM Opal,9967988,563293300,Singapore,,,2024,,,272.01,74693,81770,,https://www.wikidata.org/wiki/Q143002983
-ZIM,ZIM,ZIM Pearl,9967990,563293400,Singapore,,,2024,,,271.94,74693,81612,,https://www.wikidata.org/wiki/Q143002982
-ZIM,ZIM,ZIM Ruby,9968009,563293500,Singapore,,,2024,,,271.98,74693,81583,,https://www.wikidata.org/wiki/Q143002984
-ZIM,ZIM,Sapphire,9968011,563293700,Singapore,,,2024,,,271.94,74693,81643,,https://www.wikidata.org/wiki/Q143002959
-ZIM,ZIM,ZIM Topaz,9968023,563293900,Singapore,,,2024,,,271.95,74693,81950,,https://www.wikidata.org/wiki/Q143002985
-ZIM,ZIM,ZIM Spinel,9968035,563293800,Singapore,,,2024,,,271.94,74693,81609,,https://www.wikidata.org/wiki/Q143002987
-ZIM,ZIM,ZIM Diamond,9968047,563291800,Singapore,,,2024,,,271.98,74693,81593,,https://www.wikidata.org/wiki/Q143002988
-ZIM,ZIM,Jade I,9968059,563290300,Singapore,,,2024,,,271.96,74693,81591,,https://www.wikidata.org/wiki/Q143002950
-ZIM,ZIM,Jasper,9968061,563292100,Singapore,,,2024,,,272,74693,82012,,https://www.wikidata.org/wiki/Q143002955
-ZIM,ZIM,Moonstone,9968073,563292200,Singapore,,,2024,,,271.96,74693,81855,,https://www.wikidata.org/wiki/Q143002990
-ZIM,ZIM,ZIM Alexandrite,9968085,563291400,Singapore,,,2024,,,271.98,74693,81664,,https://www.wikidata.org/wiki/Q143002967
-ZIM,ZIM,Aquamarine,9968097,563291600,Singapore,,,2025,,,271.95,74693,81681,,https://www.wikidata.org/wiki/Q143002963
+ZIM,Zim Integrated Shipping Services Ltd,TORRANCE,9218650,636020351,,2021,,2001,,,277.00,65792,67500,,https://www.wikidata.org/wiki/Q83489284
+ZIM,Zim Integrated Shipping Services Ltd,ZIM Virginia,9231808,428002000,Israel,,,2002,,,294.13,53453,66685,,https://www.wikidata.org/wiki/Q52350963
+ZIM,Zim Integrated Shipping Services Ltd,ZIM Vietnam,9244922,636022113,Liberia,,,2003,,,303.84,74656,81208,,https://www.wikidata.org/wiki/Q83488333
+ZIM,Zim Integrated Shipping Services Ltd,ZIM America,9244934,636022112,Liberia,,,2003,,,303.82,74656,101872,,https://www.wikidata.org/wiki/Q84260493
+ZIM,Zim Integrated Shipping Services Ltd,GSL Valerie,9315874,636018693,Liberia,,,2005,,,221.00,28927,39418,,https://www.wikidata.org/wiki/Q105333908
+ZIM,Zim Integrated Shipping Services Ltd,YOKOHAMA STAR,9322346,538010808,Marshall Islands,2007,,2007,,,261,39906,50532,,https://www.wikidata.org/wiki/Q105764479
+ZIM,Zim Integrated Shipping Services Ltd,ZIM AUSTRALIA,9366445,636021396,Liberia,2021,,2007,,,149.6,10308,12477,,https://www.wikidata.org/wiki/Q83637752
+ZIM,Zim Integrated Shipping Services Ltd,ZIM NEW ZEALAND,9366471,636021506,Liberia,2022,,2007,,,149.6,10308,12595,,https://www.wikidata.org/wiki/Q105766101
+ZIM,Zim Integrated Shipping Services Ltd,ZIM China,9389382,636021739,Liberia,2022,,2008,,,261.4,40487,51733,,https://www.wikidata.org/wiki/Q84258118
+ZIM,Zim Integrated Shipping Services Ltd,ZIM Baltimore,9395953,636018471,Liberia,,,2010,,,258.89,40741,52360,,https://www.wikidata.org/wiki/Q84264551
+ZIM,Zim Integrated Shipping Services Ltd,Ningbo,9398400,636014219,Liberia,,,2009,,,334,91092,84500,,https://www.wikidata.org/wiki/Q84264845
+ZIM,Zim Integrated Shipping Services Ltd,San Diego,9398412,636014221,Liberia,,,2010,,,334,91092,108574,,https://www.wikidata.org/wiki/Q84264850
+ZIM,Zim Integrated Shipping Services Ltd,Antwerp,9398448,636014220,Liberia,,,2009,,,349,114044,116440,,https://www.wikidata.org/wiki/Q84264842
+ZIM,Zim Integrated Shipping Services Ltd,ROTTERDAM,9398450,,Liberia,2024,,2010,,,349.00,114044,90472,,https://www.wikidata.org/wiki/Q83592471
+ZIM,Zim Integrated Shipping Services Ltd,Tianjin,9398462,636014224,Liberia,,,2010,,,349.00,113980,116440,,https://www.wikidata.org/wiki/Q83632377
+ZIM,Zim Integrated Shipping Services Ltd,Vela,9406180,636019716,Liberia,,,2009,,,265.03,41225,50420.12,,https://www.wikidata.org/wiki/Q84262091
+ZIM,Zim Integrated Shipping Services Ltd,Vulpecula,9430789,636019718,Liberia,,,2010,,,265.00,41225,56360,,https://www.wikidata.org/wiki/Q83641665
+ZIM,Zim Integrated Shipping Services Ltd,ZIM Iberia,9431719,636020648,Liberia,,,2009,,,261.05,40541,50300,,https://www.wikidata.org/wiki/Q84261751
+ZIM,Zim Integrated Shipping Services Ltd,ZIM Atlantic,9440801,636021472,Liberia,,,2009,,,262.06,41358,51744,,https://www.wikidata.org/wiki/Q52379110
+ZIM,Zim Integrated Shipping Services Ltd,ZIM Pacific,9440837,636021362,Liberia,,,2009,,,262.07,41358,51701,,https://www.wikidata.org/wiki/Q84262001
+ZIM,Zim Integrated Shipping Services Ltd,SHENZHEN,9461491,636024949,Liberia,,,2011,,,335,91761,102517,,https://www.wikidata.org/wiki/Q83632016
+ZIM,Zim Integrated Shipping Services Ltd,Charleston,9461506,636025061,Liberia,,,2010,,,335.63,91761,102517,,https://www.wikidata.org/wiki/Q105768286
+ZIM,Zim Integrated Shipping Services Ltd,ZIM ASIA,9464716,636021664,Liberia,2022,,2010,,,260,42110,52360,,https://www.wikidata.org/wiki/Q84257824
+ZIM,Zim Integrated Shipping Services Ltd,ZIM WILMINGTON,9699115,563233800,Singapore,2021,,2014,,,299.92,94784,112196,,https://www.wikidata.org/wiki/Q143390186
+ZIM,Zim Integrated Shipping Services Ltd,ZIM Sammy Ofer,9931094,563293600,Singapore,,,2023,,,366.08,152204,160978,,https://www.wikidata.org/wiki/Q143002991
+ZIM,Zim Integrated Shipping Services Ltd,ZIM Mount Everest,9931109,563292600,Singapore,,,2023,,,366.08,152204,160978,,https://www.wikidata.org/wiki/Q143002992
+ZIM,Zim Integrated Shipping Services Ltd,ZIM Mount Blanc,9931111,563292300,Singapore,,,2023,,,366.08,152204,160978,,https://www.wikidata.org/wiki/Q143002994
+ZIM,Zim Integrated Shipping Services Ltd,ZIM MOUNT DENALI,9931123,563292400,Singapore,,,2023,,,360.0,152204,160978,,https://www.wikidata.org/wiki/Q143002995
+ZIM,Zim Integrated Shipping Services Ltd,ZIM Mount Rainier,9931135,563293100,Singapore,,,2023,,,366.08,152204,160978,,https://www.wikidata.org/wiki/Q143002997
+ZIM,Zim Integrated Shipping Services Ltd,ZIM Mount Kilimanjaro,9932490,563292800,Singapore,,,2023,,,366.08,152204,161069,,https://www.wikidata.org/wiki/Q143002998
+ZIM,Zim Integrated Shipping Services Ltd,ZIM Mount Olympus,9932505,563292900,Singapore,,,2024,,,366.08,152204,161070,,https://www.wikidata.org/wiki/Q143002999
+ZIM,Zim Integrated Shipping Services Ltd,ZIM Mount Fuji,9932517,563292700,Singapore,,,2023,,,366.08,152204,160978,,https://www.wikidata.org/wiki/Q143003001
+ZIM,Zim Integrated Shipping Services Ltd,ZIM Mount Elbrus,9932529,563292500,Singapore,,,2024,,,366.08,152204,160978,,https://www.wikidata.org/wiki/Q143003002
+ZIM,Zim Integrated Shipping Services Ltd,ZIM Mount Vinson,9932531,563293200,Singapore,,,2024,,,360.0,152204,161070,,https://www.wikidata.org/wiki/Q143003004
+ZIM,Zim Integrated Shipping Services Ltd,ZIM USA,9945473,538012001,Marshall Islands,,,2022,,,329.85,114643,132313,,https://www.wikidata.org/wiki/Q143003005
+ZIM,Zim Integrated Shipping Services Ltd,ZIM Canada,9945485,538012002,Marshall Islands,,,2022,,,329.85,114643,132069,,https://www.wikidata.org/wiki/Q143003006
+ZIM,Zim Integrated Shipping Services Ltd,Danube,9954151,255903590,Portugal,,,2023,,,255,52228,65907,,https://www.wikidata.org/wiki/Q143128037
+ZIM,Zim Integrated Shipping Services Ltd,Ganges,9954163,255994000,Portugal,,,2023,,,255,52228,65949,,https://www.wikidata.org/wiki/Q143128038
+ZIM,Zim Integrated Shipping Services Ltd,ZIM SPARROW,9960497,636023074,Liberia,2023,,2023,,,237.8,49877,62890,,https://www.wikidata.org/wiki/Q143414463
+ZIM,Zim Integrated Shipping Services Ltd,ZIM Eagle,9960502,636023175,Liberia,,,2024,,,237.8,49877,62857,,https://www.wikidata.org/wiki/Q135904975
+ZIM,Zim Integrated Shipping Services Ltd,ZIM Falcon,9960514,636024201,Liberia,,,2024,,,237.8,49877,63027,,https://www.wikidata.org/wiki/Q143128035
+ZIM,Zim Integrated Shipping Services Ltd,Pelican I,9960526,636024289,Liberia,,,2024,,,237.8,49877,63002,,https://www.wikidata.org/wiki/Q141256447
+ZIM,Zim Integrated Shipping Services Ltd,Seagull,9960538,636024353,Liberia,,,2024,,,237.8,49877,63028,,https://www.wikidata.org/wiki/Q141256448
+ZIM,Zim Integrated Shipping Services Ltd,ZIM Albatross,9960540,636024654,Liberia,,,2024,,,237.8,49877,69000,,https://www.wikidata.org/wiki/Q135750600
+ZIM,Zim Integrated Shipping Services Ltd,Condor,9960552,636023747,Liberia,,,2024,,,237.8,49877,62999,,https://www.wikidata.org/wiki/Q135905123
+ZIM,Zim Integrated Shipping Services Ltd,Hawk I,9960564,636023874,Liberia,,,2024,,,237.8,49877,62934,,https://www.wikidata.org/wiki/Q141256450
+ZIM,Zim Integrated Shipping Services Ltd,ZIM Amber,9967952,563291500,Singapore,,,2023,,,272,74693,81816,,https://www.wikidata.org/wiki/Q143002971
+ZIM,Zim Integrated Shipping Services Ltd,ZIM Coral,9967964,563291700,Singapore,,,2023,,,266.82,74693,81643,,https://www.wikidata.org/wiki/Q143002975
+ZIM,Zim Integrated Shipping Services Ltd,ZIM Emerald,9967976,563291900,Singapore,,,2023,,,271.93,74693,81784,,https://www.wikidata.org/wiki/Q143002979
+ZIM,Zim Integrated Shipping Services Ltd,ZIM Opal,9967988,563293300,Singapore,,,2024,,,272.01,74693,81770,,https://www.wikidata.org/wiki/Q143002983
+ZIM,Zim Integrated Shipping Services Ltd,ZIM Pearl,9967990,563293400,Singapore,,,2024,,,271.94,74693,81612,,https://www.wikidata.org/wiki/Q143002982
+ZIM,Zim Integrated Shipping Services Ltd,ZIM RUBY,9968009,563293500,Singapore,,,2024,,,271.98,74693,81583,,https://www.wikidata.org/wiki/Q143002984
+ZIM,Zim Integrated Shipping Services Ltd,Sapphire,9968011,563293700,Singapore,,,2024,,,271.94,74693,81643,,https://www.wikidata.org/wiki/Q143002959
+ZIM,Zim Integrated Shipping Services Ltd,ZIM Topaz,9968023,563293900,Singapore,,,2024,,,271.95,74693,81950,,https://www.wikidata.org/wiki/Q143002985
+ZIM,Zim Integrated Shipping Services Ltd,ZIM SPINEL,9968035,563293800,Singapore,,,2024,,,271.94,74693,81609,,https://www.wikidata.org/wiki/Q143002987
+ZIM,Zim Integrated Shipping Services Ltd,ZIM Diamond,9968047,563291800,Singapore,,,2024,,,266.82,74693,81593,,https://www.wikidata.org/wiki/Q143002988
+ZIM,Zim Integrated Shipping Services Ltd,Jade I,9968059,563290300,Singapore,,,2024,,,271.96,74693,81591,,https://www.wikidata.org/wiki/Q143002950
+ZIM,Zim Integrated Shipping Services Ltd,Jasper,9968061,563292100,Singapore,,,2024,,,272,74693,82012,,https://www.wikidata.org/wiki/Q143002955
+ZIM,Zim Integrated Shipping Services Ltd,Moonstone,9968073,563292200,Singapore,,,2024,,,271.96,74693,81855,,https://www.wikidata.org/wiki/Q143002990
+ZIM,Zim Integrated Shipping Services Ltd,ZIM Alexandrite,9968085,563291400,Singapore,,,2024,,,271.98,74693,81664,,https://www.wikidata.org/wiki/Q143002967
+ZIM,Zim Integrated Shipping Services Ltd,AQUAMARINE,9968097,563291600,Singapore,,,2025,,,271.95,74693,81681,,https://www.wikidata.org/wiki/Q143002963
