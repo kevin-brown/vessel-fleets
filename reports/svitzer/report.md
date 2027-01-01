@@ -618,7 +618,7 @@ In `reports/svitzer/`:
 | `lookups/abs.csv` | ABS ships awaiting a manual pull, with links |
 | `lookups/bv.csv` | Bureau Veritas, from your screenshots |
 | `lookups/irs.csv` | Indian Register of Shipping ship search, hits only: every IMO was checked against its list |
-| `lookups/uscg.csv` | US Coast Guard PSIX, false matches marked |
-| `lookups/eu_mrv.csv` | EU THETIS-MRV, 2024 and 2025 |
+| `lookups/uscg.csv` | US Coast Guard PSIX, hits only: every IMO was searched |
+| `lookups/eu_mrv.csv` | EU THETIS-MRV, hits only: every IMO was checked for 2024 and 2025 |
 
 Wikidata was read from the Query Service because its main API was rate-limiting this connection, so very recent edits may be missing.
