@@ -97,6 +97,19 @@ All 210 ships are in `reports/registers/`. Each file has one row per ship and, w
 
 The register records have no owner information beyond the register's own; the owner and operator columns show what each register holds, not a verified operator.
 
+## USCG and EU MRV lookups (CSV files)
+Searched all 210 ships. Files are in `reports/registers/`.
+
+| File | Rows | Coverage | Notes |
+|---|---|---|---|
+| `cosco_uscg_psix.csv` | 211 | 168 ships matched, 42 with no record | One row per USCG vessel record with flag, status, newest certificate date and certificate types. IMO 9310056 matches two records |
+| `cosco_uscg_documents.csv` | 3,756 | 156 ships | Every certificate on each USCG record |
+| `cosco_uscg_tonnage.csv` | 602 | 157 ships | Tonnage records from USCG |
+| `cosco_uscg_dimensions.csv` | 626 | 157 ships | Dimension records from USCG |
+| `cosco_eu_mrv.csv` | 112 | 64 ships (52 in 2024, 60 in 2025) | All EU MRV columns for COSCO ships in the 2024 and 2025 reporting periods, including both company-name columns |
+
+**Caution on USCG:** PSIX keeps old records. Of the 168 matched ships, 54 have a certificate issued since 2024 and 85 have a newest certificate from before 2020. Many matches are under former names (for example Areopolis shows as E.R. LUBECK), so a USCG match shows a ship was once in US waters, not that it is current.
+
 ## Wikidata status of every covered ship
 
 Covers all 210 ships in `data/wikidata/cosco.csv`, as pulled from `main` on 1 January 2027. **Missing** means Wikidata has no statement for the property. **Unsourced** means it has one or more values, none with a reference. Ended statements and deprecated ranks are counted as present.
