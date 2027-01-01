@@ -93,7 +93,7 @@ All 210 ships are in `reports/registers/`. Each file has one row per ship and, w
 | `cosco_ccs.csv` | 160 | 160 | Full particulars from the CCS register (owner, operator, flag, dimensions, builder) |
 | `cosco_dnv.csv` | 45 | 35 | Full particulars from the DNV register. The 10 not found are listed in the file |
 | `cosco_lloyds_register.csv` | 28 | 28 | Summary only (class status, owner, build date, flag). Lloyd's does not publish more |
-| `cosco_abs.csv` | 19 | 17 | ABS Record requires accepting its terms of use, so it was not searched directly. Details from screenshots for 17 ships. COSCO Shipping Yangpu and COSCO Shipping Carnation have only class number, type and previous name, from the ABS search results |
+| `cosco_abs.csv` | 19 | 19 | ABS Record requires accepting its terms of use, so it was not searched directly. Details from screenshots for all 19 ships |
 
 The register records have no owner information beyond the register's own; the owner and operator columns show what each register holds, not a verified operator.
 
@@ -340,7 +340,7 @@ Property numbers are in brackets after each name: operator P137, flag P8047, MMS
 **Source columns:** the two right-hand columns cover the registers and registries saved in `reports/registers/`. IACS covers all 210 ships. CCS, DNV and Lloyd's were searched only for ships their society classes (per IACS). USCG PSIX and EU MRV 2024/2025 were searched for every ship. Not included: ABS (not searched), ITU MARS (an attempt was stopped partway, with no saved results), VesselFinder (not saved in the repo) and Equasis (no access).
 
 ## Where a source disagrees with Wikidata (nothing changed)
-- **ABS screenshots, 17 ships:** the fleet file's gross tonnage matches ABS's "Estimated Gross Tonnage" for most ships, not its registered (ITC) figure. For example, COSCO Belgium is 153666 in the file and ABS estimated 153666, while ABS ITC is 154592. This is a basis difference, not a data error. COSCO Taicang (115933 in the file, ITC 116897), COSCO Kaohsiung (115776, ITC 116739) and COSCO Oceania (115776, ITC 116739) match neither ABS figure. The file's deadweight differs from ABS design deadweight for most of these ships, and ABS shows several deadweights per ship. Seaspan Hope's deadweight in the file (141823) equals its gross tonnage; ABS shows design deadweight 159522. COSCO Pacific: the file has 115776 and its deadweight (111315) matches ABS design deadweight. ABS estimated GT is 119031.05 and ITC is 116739, so the file matches neither. COSCO Portugal: the file's 153666 matches ABS estimated GT; its deadweight is 156610, against ABS design 157000.
+- **ABS screenshots, 19 ships:** the fleet file's gross tonnage matches ABS's "Estimated Gross Tonnage" for most ships, not its registered (ITC) figure. For example, COSCO Belgium is 153666 in the file and ABS estimated 153666, while ABS ITC is 154592. This is a basis difference, not a data error. COSCO Taicang (115933 in the file, ITC 116897), COSCO Kaohsiung (115776, ITC 116739) and COSCO Oceania (115776, ITC 116739) match neither ABS figure. The file's deadweight differs from ABS design deadweight for most of these ships, and ABS shows several deadweights per ship. Seaspan Hope's deadweight in the file (141823) equals its gross tonnage; ABS shows design deadweight 159522. COSCO Pacific: the file has 115776 and its deadweight (111315) matches ABS design deadweight. ABS estimated GT is 119031.05 and ITC is 116739, so the file matches neither. COSCO Portugal: the file's 153666 matches ABS estimated GT; its deadweight is 156610, against ABS design 157000. COSCO Shipping Carnation: the file's deadweight is 131016, against ABS design deadweight 163651 (the same as its freeboard deadweight). COSCO Shipping Yangpu's deadweight (163684) matches ABS.
 
 | IMO | Ship | Field | Wikidata | Source says | Source |
 |---|---|---|---|---|---|
@@ -393,20 +393,15 @@ Class societies are from the [IACS ships-in-class file](https://iacs.org.uk/memb
 |---|---|---|---|
 | CCS | 161 | 116 | Done |
 | DNV | 9 | 0 | Done |
-| ABS | 19 | 2 | **You: screenshots** for Yangpu and Carnation (17 received, see below) |
+| ABS | 19 | 0 | All 19 received (see below) |
 | No current class | 2 | 2 | **You: Equasis screenshots** |
 
 No register gives MMSI (use [ITU MARS](https://www.itu.int/mmsapp/ShipStation/list)), and none gave TEU or a service date (try the owner's or builder's delivery releases).
 
 ### ABS: screenshots needed
-[ABS Record](https://absrecord.eagle.org) asks you to accept its terms of use before searching, so I did not use it. Search by IMO number, open the ship, and screenshot the page with flag, port, call sign, builder, hull number, dimensions, gross tonnage and deadweight. Screenshots for 17 ships have been received (below). The other two, COSCO Shipping Yangpu and COSCO Shipping Carnation, still need them.
+None. All 19 ABS ships have screenshots. Search links are in `reports/registers/cosco_abs.csv`.
 
-| IMO | Ship | ABS search | Still missing |
-|---|---|---|---|
-| 9945899 | COSCO Shipping Yangpu | [ABS search](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9945899) | everything except class number (25286186), type (container carrier) and previous name (TBN) |
-| 9945904 | COSCO Shipping Carnation | [ABS search](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9945904) | everything except class number (25286187), type (container carrier) and previous name (TBN) |
-
-### ABS screenshots received (17 ships)
+### ABS screenshots received (19 ships)
 Details below are from the ABS Record screenshots you supplied, retrieved the same day. Each ABS record is the source for the values quoted. The "Still missing" column shows what remains on the Wikidata gap list after ABS.
 
 | IMO | Ship | ABS fills (gap, value) | Still missing after ABS | Notes |
@@ -424,6 +419,8 @@ Details below are from the ABS Record screenshots you supplied, retrieved the sa
 | 9334923 | COSCO OCEANIA | builder NANTONG COSCO KHI SHIP ENGINEERING CO., LTD.; yard no. NE048 | none | Owner not shown on the screenshots |
 | 9355551 | COSCO PACIFIC | builder NANTONG COSCO KHI SHIP ENGINEERING CO., LTD.; yard no. NE049; owner COSCO PACIFIC SHIPPING LIMITED | none | Port Hong Kong. ABS timeline: COSCO PACIFIC 2008-07-09, HANJIN BILBAO 2009-06-06, COSCO PACIFIC again 2011-04-17 |
 | 9516466 | COSCO PORTUGAL | builder NANTONG COSCO KHI SHIP ENGINEERING CO., LTD.; yard no. NE117; owner COSCO PORTUGAL SHIPPING LIMITED | none | Name and flag Hong Kong changed 2014-07-07 |
+| 9945899 | COSCO SHIPPING YANGPU (was TBN, then N1071) | builder COSCO SHIPPING HEAVY INDUSTRY (YANGZHOU) CO., LTD.; yard no. N1071; owner COSCO SHIPPING TULIP LIMITED | MMSI, service date | Gross tonnage 157741 and design DWT 163684 match the fleet file. Name changed 2025-03-26. Dual class: China Classification Society. ABS owner is Tulip, not COSCO |
+| 9945904 | COSCO SHIPPING CARNATION (was TBN, then N1072) | builder COSCO SHIPPING HEAVY INDUSTRY (YANGZHOU) CO., LTD.; yard no. N1072; owner COSCO SHIPPING CARNATION LIMITED | MMSI, service date | Gross tonnage 157741 matches the fleet file. Design DWT 163651 against 131016 in the file. Name changed 2025-03-26. Dual class: China Classification Society |
 | 9472165 | SEASPAN HOPE (was COSCO HOPE) | yard no. S452; TEU 13114; beam 48.2 m; owner SEASPAN CONTAINERSHIP S452 LTD | speed, service date | Supports as reference: builder HYUNDAI SAMHO HEAVY INDUSTRIES CO., LTD. ABS records a rename to SEASPAN HOPE on 2026-08-20. ABS gives the owner, not the operator |
 | 9516442 | COSCO SPAIN | owner COSCO (CAYMAN) MERCURY CO. LTD. | service date | Supports as reference: builder NANTONG COSCO KHI SHIP ENGINEERING CO., LTD., length 365.9 m, port Hong Kong, container ship class. ABS build date 2014-02-14 is not a service date |
 | 9355575 | COSCO TAICANG | yard no. NE051; builder NANTONG COSCO KHI SHIP ENGINEERING CO., LTD.; design DWT 111499; port Hong Kong; owner COSCO ATLANTIC SHIPPING LIMITED | service date | Gross tonnage does not match either ABS figure (see disagreements) |
