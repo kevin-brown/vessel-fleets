@@ -84,6 +84,19 @@ No new COSCO SHIPPING Lines ship came out of these.
 
 ITU was not searched again: its records carry no IMO number.
 
+## Register lookups (CSV files)
+All 210 ships are in `reports/registers/`. Each file has one row per ship and, where it was looked up, a `lookup_status` column.
+
+| File | Rows | Found | Notes |
+|---|---|---|---|
+| `cosco_iacs.csv` | 314 (210 ships) | all | From the IACS compressed file. One row per class society per ship, with survey dates and status. Some ships have more than one class society |
+| `cosco_ccs.csv` | 160 | 160 | Full particulars from the CCS register (owner, operator, flag, dimensions, builder) |
+| `cosco_dnv.csv` | 45 | 35 | Full particulars from the DNV register. The 10 not found are listed in the file |
+| `cosco_lloyds_register.csv` | 28 | 28 | Summary only (class status, owner, build date, flag). Lloyd's does not publish more |
+| `cosco_abs.csv` | 19 | 0 | Not looked up. ABS Record requires accepting its terms of use, so these need screenshots |
+
+The register records have no owner information beyond the register's own; the owner and operator columns show what each register holds, not a verified operator.
+
 ## Wikidata status of every covered ship
 
 Covers all 210 ships in `data/wikidata/cosco.csv`, as pulled from `main` on 1 January 2027. **Missing** means Wikidata has no statement for the property. **Unsourced** means it has one or more values, none with a reference. Ended statements and deprecated ranks are counted as present.
