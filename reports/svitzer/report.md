@@ -614,7 +614,7 @@ In `reports/svitzer/`:
 | `lookups/wikidata.csv` | every ship-property statement on the items, with reference counts |
 | `lookups/iacs.csv` | all class rows for each IMO |
 | `lookups/dnv.csv` | DNV Vessel Register, hits only: every IMO was searched |
-| `lookups/rina.csv` | RINA Register Book |
+| `lookups/rina.csv` | RINA Register Book, hits only: every IMO was searched |
 | `lookups/abs.csv` | ABS ships awaiting a manual pull, with links |
 | `lookups/bv.csv` | Bureau Veritas, from your screenshots |
 | `lookups/irs.csv` | Indian Register of Shipping ship search, hits only: every IMO was checked against its list |
