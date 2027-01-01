@@ -256,7 +256,7 @@ From your three searches: 56 ships by name, 7 with Svitzer as operator and 49 wi
 
 ## ABS full records
 
-28 ships, from your screenshots. All fields are in `lookups/abs.csv`.
+39 ships, from your screenshots. All fields are in `lookups/abs.csv`.
 
 | Name | IMO | Flag / port | Registered owner | Built | GT | LOA (m) |
 |---|---|---|---|---|---|---|
@@ -287,15 +287,31 @@ From your three searches: 56 ships by name, 7 with Svitzer as operator and 49 wi
 | Svitzer Copacabana | 1070856 | Federative Republic of Brazil / Salvador | SVITZER BRASIL SERVICOS MARITIMOS LTDA. | 2025-12-16, Estaleiro Rio Maguari S/A | 298 | 23.2 |
 | Svitzer Denise | 9819624 | Federative Republic of Brazil / Santos | SVITZER BRASIL SERVICOS MARITIMOS LTDA. | 2017-08-17, Detroit Brasil Ltda | 478 | 32 |
 | Svitzer Edda | 9898929 | The Kingdom of Denmark / Svendborg | EM.Z. SVITZER A/S | 2021-05-06, Eregli Gemi Insa Sanayi Ve Ticaret A.S. | 499 | 30 |
+| Svitzer Eduardo | 9840960 | Federative Republic of Brazil / Santos | not in screenshots | 2018-12-11, Detroit Brasil Ltda | 478 | 32 |
+| Svitzer Elias D. | 9840946 | Federative Republic of Brazil / Santos | not in screenshots | 2018-09-28, Detroit Brasil Ltda | 478 | 32 |
+| Svitzer Embla | 9898917 | The Faroe Islands - The Kingdom of Denmark / Hosvik | P/F SVITZER FAROE ISLANDS | 2021-03-25, Eregli Gemi Insa Sanayi Ve Ticaret A.S. | 499 | 30 |
+| Svitzer Encantadas | 1070870 | Federative Republic of Brazil / Rio de Janeiro | SVITZER BRASIL SERVICOS MARITIMOS LTDA. | 2026-09-25, Estaleiro Rio Maguari S/A | 298 | 23.2 |
+| Svitzer Genaro | 9819636 | Federative Republic of Brazil / Santos | SVITZER BRASIL SERVICOS MARITIMOS LTDA. | 2017-11-27, Detroit Brasil Ltda | 478 | 32 |
+| Svitzer Hanne | 9688609 | Saint Vincent and the Grenadines / Kingstown | SVITZER AMERICAS COMPANY, S.A. | 2013-06-28, Sanmar Denizcilik Mak.Ve Tic.A.S. Shipyard | 285 | 24.4 |
+| Svitzer Heimdal | 9788174 | The Kingdom of Denmark / Esbjerg | EM.Z. SVITZER A/S | 2017-08-24, Sanmar Denizcilik Makina Ve Ticaret A.S. | 461 | 28.2 |
 | Svitzer Ingrid | 1037311 | The Kingdom of Denmark / Marstal | not in screenshots | 2025-07-11, Sanmar Denizcilik Makina Ve Ticaret A.S. | 382 | 25.4 |
+| Svitzer Irlanda D. | 9819648 | Federative Republic of Brazil / Santos | SVITZER BRASIL SERVICOS MARITIMOS LTDA. | 2018-04-02, Detroit Brasil Ltda | 478 | 32 |
+| Svitzer Isabela | 9945370 | Dominican Republic / Boca Chica | CAUCEDO MARINE SERVICE S.A | 2022-11-25, Sanmar Denizcilik Makina Ve Ticaret A.S. | 312 | 24.4 |
+| Svitzer Jamil Darian | 9787869 | Federative Republic of Brazil / Rio de Janeiro | not in screenshots | 2017-09-13, Inace Industria Naval Do Ceara S/A | 235 | 23.8 |
+| Svitzer Joaquim R. | 9840958 | Federative Republic of Brazil / Santos | SVITZER BRASIL SERVICOS MARITIMOS LTDA. | 2018-11-07, Detroit Brasil Ltda | 478 | 32 |
 
-- **Do not use:** Arthur, Atanásio, Cassino and Copacabana show a design deadweight of 1893 t against about 106–121 t assigned, and Catuan I shows 1 t. Atanásio shows a design draft of 5.8 m on a 4.4 m depth.
+- **Do not use:** Arthur, Atanásio, Cassino, Copacabana and Encantadas show a design deadweight of 1893 t against about 105–121 t assigned, and Catuan I shows 1 t. Atanásio shows a design draft of 5.8 m on a 4.4 m depth.
 - **Svitzer Bolbok:** ABS and VesselFinder give the flag as Philippines, but ABS still shows the call sign J8B6391, a Saint Vincent one. Check the call sign before using it.
-- **Svitzer Balder:** class state is "Class Contemplated", not yet "Classed".
+- **Svitzer Balder:** class state is "Class Contemplated", not yet "Classed". The same applies to Svitzer Encantadas.
 - **Portgarth:** design deadweight of 575 t against 189 t assigned. Do not use it.
 - **Statia Express, Glory and Reliant:** design draft equal to the depth (3.3 m). Do not use it. Glory's date of build is also the same as its contract date.
 - **Statia tugs (Express, Glory, Reliant, Sunrise):** Seabulk companies are the registered owners and Svitzer Somara Caribbean Ltd is the operating company, so they are Svitzer's by operator. Sunrise is laid up.
-- **Svitzer Catuan I:** the registered owner is Caucedo Marine Service S.A, and the owner page names no operating company.
+- **Svitzer Catuan I and Svitzer Isabela:** the registered owner is Caucedo Marine Service S.A, and their owner pages name no operating company.
+- **Former Aliança tugs:** ABS dates the Svitzer names to 2019: Eduardo (was Alianca Bora), Elias D. (Levante), Genaro (Aracati), Irlanda D. (Pampeiro), Joaquim R. (Tramontano).
+- **Svitzer Eduardo and Joaquim R.:** length between perpendiculars equals the length overall (32 m); the other ships of the class show 29.7 m. Do not use it.
+- **Svitzer Hanne:** net tonnage of 228 against a gross of 285 looks wrong. Do not use it.
+- **Svitzer Heimdal:** ABS and IACS spell it Heimdal; Q114353922 has Heimdahl.
+- **Svitzer Isabela:** the ABS flag history goes from the Commonwealth of Dominica (2022) to the Dominican Republic (2025). Confirm the first with a second source.
 - **Svitzer Denise:** ABS shows the rename from Alianca Minuano on 23 April 2019. Q83652458 still has the old name.
 - **Svitzer Cassino:** the ABS name history also has the spellings "Casino" and "Cassino.", which look like typing errors.
 
@@ -305,7 +321,7 @@ The IRClass record (IMO 9592513) shows it as OSL Stellar, Indian flag, port of M
 
 ## Ships needing a manual data pull
 
-### ABS (46 ships)
+### ABS (35 ships)
 
 The search results give only name, class number, IMO number and type, so each ship still needs its full record. Screenshots are enough. Ships with no IMO number have no link: search by class number.
 
@@ -314,17 +330,6 @@ The search results give only name, class number, IMO number and type, so each sh
 | Statia Navigator | none | 07187725 | operator | none |
 | Statia Salute | none | 08188687 | operator | none |
 | Statia Victory | none | 09212123 | operator | none |
-| Svitzer Eduardo | 9840960 | 18271831 | name | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9840960) |
-| Svitzer Elias D. | 9840946 | 18271829 | name | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9840946) |
-| Svitzer Embla | 9898917 | 21280084 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9898917) |
-| Svitzer Encantadas | 1070870 | 26292256 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=1070870) |
-| Svitzer Genaro | 9819636 | 17268849 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9819636) |
-| Svitzer Hanne | 9688609 | 13202962 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9688609) |
-| Svitzer Heimdal | 9788174 | 17265813 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9788174) |
-| Svitzer Irlanda D. | 9819648 | 18268850 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9819648) |
-| Svitzer Isabela | 9945370 | 22278066 | name | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9945370) |
-| Svitzer Jamil Darian | 9787869 | 17265838 | name | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9787869) |
-| Svitzer Joaquim R. | 9840958 | 18271830 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9840958) |
 | Svitzer Jorge D. | 9956238 | 23285541 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9956238) |
 | Svitzer Jupiter | 9878254 | 20293798 | name; owner | [open](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9878254) |
 | Svitzer Kane | none | 17272473 | name; owner | none |
