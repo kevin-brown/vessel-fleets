@@ -93,7 +93,7 @@ All 210 ships are in `reports/registers/`. Each file has one row per ship and, w
 | `cosco_ccs.csv` | 160 | 160 | Full particulars from the CCS register (owner, operator, flag, dimensions, builder) |
 | `cosco_dnv.csv` | 45 | 35 | Full particulars from the DNV register. The 10 not found are listed in the file |
 | `cosco_lloyds_register.csv` | 28 | 28 | Summary only (class status, owner, build date, flag). Lloyd's does not publish more |
-| `cosco_abs.csv` | 19 | 0 | Not looked up. ABS Record requires accepting its terms of use, so these need screenshots |
+| `cosco_abs.csv` | 19 | 4 | ABS Record requires accepting its terms of use, so it was not searched directly. Details from screenshots for 4 ships; the other 15 still need screenshots |
 
 The register records have no owner information beyond the register's own; the owner and operator columns show what each register holds, not a verified operator.
 
@@ -340,6 +340,8 @@ Property numbers are in brackets after each name: operator P137, flag P8047, MMS
 **Source columns:** the two right-hand columns cover the registers and registries saved in `reports/registers/`. IACS covers all 210 ships. CCS, DNV and Lloyd's were searched only for ships their society classes (per IACS). USCG PSIX and EU MRV 2024/2025 were searched for every ship. Not included: ABS (not searched), ITU MARS (an attempt was stopped partway, with no saved results), VesselFinder (not saved in the repo) and Equasis (no access).
 
 ## Where a source disagrees with Wikidata (nothing changed)
+- **ABS screenshots, 4 ships:** ITC gross tonnage differs from Wikidata for COSCO Taicang (ABS 116897, Wikidata 115933) and COSCO Spain (ABS 154592, Wikidata 153666). Seaspan Hope's deadweight in the fleet file (141823) equals its gross tonnage; ABS shows design deadweight 159522. COSCO Faith's ABS screenshot shows several deadweight values, so it is not a clear conflict.
+
 | IMO | Ship | Field | Wikidata | Source says | Source |
 |---|---|---|---|---|---|
 | 9472189 | COSCO Excellence | gross tonnage | 141823 | 141832 | USCG |
@@ -391,13 +393,13 @@ Class societies are from the [IACS ships-in-class file](https://iacs.org.uk/memb
 |---|---|---|---|
 | CCS | 161 | 116 | Done |
 | DNV | 9 | 0 | Done |
-| ABS | 17 | 17 | **You: screenshots** |
+| ABS | 17 | 13 | **You: screenshots** (4 received, see below) |
 | No current class | 2 | 2 | **You: Equasis screenshots** |
 
 No register gives MMSI (use [ITU MARS](https://www.itu.int/mmsapp/ShipStation/list)), and none gave TEU or a service date (try the owner's or builder's delivery releases).
 
 ### ABS: screenshots needed
-[ABS Record](https://absrecord.eagle.org) asks you to accept its terms of use before searching, so I did not use it. Search by IMO number, open the ship, and screenshot the page with flag, port, call sign, builder, hull number, dimensions, gross tonnage and deadweight.
+[ABS Record](https://absrecord.eagle.org) asks you to accept its terms of use before searching, so I did not use it. Search by IMO number, open the ship, and screenshot the page with flag, port, call sign, builder, hull number, dimensions, gross tonnage and deadweight. Screenshots for four ships have been received (below). The other 13 still need them.
 
 | IMO | Ship | ABS search | Still missing |
 |---|---|---|---|
@@ -405,19 +407,25 @@ No register gives MMSI (use [ITU MARS](https://www.itu.int/mmsapp/ShipStation/li
 | 9516478 | COSCO Denmark | [ABS search](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9516478) | builder, yard no. |
 | 9516428 | Cosco England | [ABS search](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9516428) | builder, yard no. |
 | 9472189 | Cosco Excellence | [ABS search](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9472189) | beam, TEU, speed |
-| 9472141 | Cosco Faith | [ABS search](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9472141) | beam, TEU, yard no., speed |
 | 9472127 | Cosco Fortune | [ABS search](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9472127) | beam, TEU, speed |
 | 9516416 | Cosco France | [ABS search](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9516416) | builder, yard no. |
 | 9472177 | Cosco Harmony | [ABS search](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9472177) | beam, TEU, speed |
-| 9472165 | Cosco Hope | [ABS search](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9472165) | beam, TEU, yard no., speed |
 | 9516454 | Cosco Italy | [ABS search](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9516454) | builder, yard no. |
 | 9355563 | Cosco Kaohsiung | [ABS search](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9355563) | builder, yard no. |
 | 9516430 | Cosco Netherlands | [ABS search](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9516430) | builder, yard no. |
 | 9334923 | COSCO Oceania | [ABS search](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9334923) | builder, yard no. |
 | 9355551 | Cosco Pacific | [ABS search](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9355551) | builder, yard no. |
 | 9516466 | COSCO Portugal | [ABS search](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9516466) | builder, yard no. |
-| 9516442 | Cosco Spain | [ABS search](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9516442) | nothing; screenshot would add a reference |
-| 9355575 | COSCO Taicang | [ABS search](https://absrecord.eagle.org/#/absrecord/extSearch?ImoNum=9355575) | port, DWT, builder, yard no. |
+
+### ABS screenshots received (4 ships)
+Details below are from the ABS Record screenshots supplied by you. The capture date is not shown on the screenshots. Each ABS record is the source for the values quoted.
+
+| IMO | Ship | ABS fills (gap, value) | Still missing after ABS | Notes |
+|---|---|---|---|---|
+| 9516442 | COSCO SPAIN | owner: COSCO (CAYMAN) MERCURY CO. LTD. | service date | Supports as reference: builder NANTONG COSCO KHI SHIP ENGINEERING CO., LTD., length 365.9 m, port Hong Kong, container ship class. ABS build date 2014-02-14 is not a service date |
+| 9355575 | COSCO TAICANG | yard no. NE051; builder NANTONG COSCO KHI SHIP ENGINEERING CO., LTD.; DWT 111499 (design); port Hong Kong; owner COSCO ATLANTIC SHIPPING LIMITED | service date | GT differs from Wikidata (see disagreements) |
+| 9472141 | COSCO FAITH | yard no. 2180; TEU 13100; beam 48.2 m; owner SEASPAN 2180 LTD. | speed, service date | Supports as reference: builder HD HYUNDAI HEAVY INDUSTRIES CO., LTD., port Singapore. Screenshot does not show design speed. Owner is Seaspan, not COSCO |
+| 9472165 | Seaspan Hope (was COSCO HOPE) | yard no. S452; TEU 13114; beam 48.2 m; owner SEASPAN CONTAINERSHIP S452 LTD | speed, service date | Supports as reference: builder HYUNDAI SAMHO HEAVY INDUSTRIES CO., LTD. ABS records a rename to SEASPAN HOPE on 2026-08-20 and a Singapore flag from 2025-09-11. Whether COSCO still operates it is not settled by ABS, which gives the owner only |
 
 ### No current class: screenshots needed
 Equasis ship info and history, please.
