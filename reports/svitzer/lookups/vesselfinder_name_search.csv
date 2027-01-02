@@ -1,0 +1,51 @@
+queried_name,match_basis,imo,imo_mmsi,flag,ship_type,year_of_build,ais_last_position,callsign,retrieved,vesselfinder_url
+SVITZER AL BATEEL,name only,,,Oman,Pilot,,"May 12, 2025 03:30",A4DX7,2027-01-02,https://www.vesselfinder.com/vessels/details/461001023
+SVITZER AL HOCEIMA,MMSI,9831919,9831919 / 242785300,Morocco,Tug,2018,"Jan 2, 2027 16:14",CNA5370,2027-01-02,https://www.vesselfinder.com/vessels/details/9831919
+SVITZER AWAL,MMSI,1057763,1057763 / 408201149,Bahrain,Tug,2025,"Jan 2, 2027 16:31",A9D3721,2027-01-02,https://www.vesselfinder.com/vessels/details/1057763
+SVITZER CAROLINA,MMSI,9727730,9727730 / 710030680,Brazil,Tug,2016,"Jan 2, 2027 16:33",PV2978,2027-01-02,https://www.vesselfinder.com/vessels/details/9727730
+SVITZER CHEFCHAOUEN,MMSI,9831907,9831907 / 242784300,Morocco,Tug,2018,"Jan 2, 2027 15:58",CNA5369,2027-01-02,https://www.vesselfinder.com/vessels/details/9831907
+SVITZER CONDA,name only,,,St Vincent & Grenadines,Pilot,,"Jan 2, 2027 16:34",J8B4400,2027-01-02,https://www.vesselfinder.com/vessels/details/376288000
+SVITZER EIHORYA,name only,,,,,,,,2027-01-02,https://www.vesselfinder.com/vessels/details/622166807
+SVITZER ELNASR,name only,,,Egypt,Unknown,,"Oct 24, 2026 09:55",6ADN,2027-01-02,https://www.vesselfinder.com/vessels/details/622166805
+SVITZER FIGO,MMSI,9621845,9621845 / 375519000,St Vincent & Grenadines,Tug,2011,"Jan 2, 2027 16:36",J8B4401,2027-01-02,https://www.vesselfinder.com/vessels/details/9621845
+SVITZER JUNO,IMO,1122386,,St Vincent & Grenadines,Tug,2026,,,2027-01-02,https://www.vesselfinder.com/vessels/details/1122386
+SVITZER LEVEN,name only,,,United Kingdom (UK),Port tender,,"Jan 2, 2027 13:17",2HEO4,2027-01-02,https://www.vesselfinder.com/vessels/details/235103029
+SVITZER LULU,MMSI,9619359,9619359 / 461000167,Oman,Tug,2011,"Dec 15, 2026 22:03",A4DF5,2027-01-02,https://www.vesselfinder.com/vessels/details/9619359
+SVITZER MAJAN,name only,,,Oman,Pilot,,"Mar 5, 2026 16:41",A4DY3,2027-01-02,https://www.vesselfinder.com/vessels/details/461001026
+SVITZER MANAMA,MMSI,1057751,1057751 / 408201150,Bahrain,Tug,2025,"Jan 2, 2027 16:38",A9D3722,2027-01-02,https://www.vesselfinder.com/vessels/details/1057751
+SVITZER MERLIN,name only,,,United Kingdom (UK),Port tender,,"Jan 2, 2027 16:37",MBVD5,2027-01-02,https://www.vesselfinder.com/vessels/details/232011071
+SVITZER MOIN,name only,,,St Vincent & Grenadines,Pilot,,"May 10, 2023 07:25",J8B6389,2027-01-02,https://www.vesselfinder.com/vessels/details/375182000
+SVITZER OUED ALIANE,name only,,,Morocco,Pilot,,"Jan 2, 2027 09:23",CNA5372,2027-01-02,https://www.vesselfinder.com/vessels/details/242787300
+SVITZER OUED LAOU,name only,,,Morocco,Pilot,,"Jan 2, 2027 16:39",CNA5990,2027-01-02,https://www.vesselfinder.com/vessels/details/242418400
+SVITZER OUED RMEL,name only,,,Morocco,Pilot,,"Jan 2, 2027 16:36",CNA5371,2027-01-02,https://www.vesselfinder.com/vessels/details/242786300
+SVITZER PULULU,MMSI,9621857,9621857 / 377156000,St Vincent & Grenadines,Tug,2011,"Jan 2, 2027 14:51",J8B4403,2027-01-02,https://www.vesselfinder.com/vessels/details/9621857
+SVITZER RESOLVE,MMSI,1112159,1112159 / 232068668,United Kingdom,Tug,2026,"Jan 2, 2027 16:41",MTWI9,2027-01-02,https://www.vesselfinder.com/vessels/details/1112159
+SVITZER ROWAN,MMSI,9600229,9600229 / 503632000,Australia,Tug,2012,"Jan 2, 2027 16:41",VHHW,2027-01-02,https://www.vesselfinder.com/vessels/details/9600229
+SVITZER SEA DART,name only,,,United Kingdom (UK),Local type,,"Dec 6, 2026 14:11",MENN6,2027-01-02,https://www.vesselfinder.com/vessels/details/232019965
+SVITZER SKYE,name only,,,United Kingdom (UK),Local type,,"Dec 21, 2026 15:23",MENN5,2027-01-02,https://www.vesselfinder.com/vessels/details/232019964
+SVITZER SOHAL,MMSI,,9758947 / 461000179,Oman,Pilot,,"Dec 12, 2026 18:48",A4DG6,2027-01-02,https://www.vesselfinder.com/vessels/details/9758947
+SVITZER TAKU,name only,,,United Kingdom (UK),Port tender,,"Dec 12, 2026 23:59",2A103,2027-01-02,https://www.vesselfinder.com/vessels/details/235059964
+SVITZER TANGER,MMSI,9831880,9831880 / 242783300,Morocco,Tug,2018,"Jan 2, 2027 16:31",CNA5368,2027-01-02,https://www.vesselfinder.com/vessels/details/9831880
+SVITZER TETOUAN,MMSI,9831892,9831892 / 242782300,Morocco,Tug,2018,"Jan 2, 2027 15:41",CNA5367,2027-01-02,https://www.vesselfinder.com/vessels/details/9831892
+SVITZER THAW,name only,,,United Kingdom (UK),Port tender,,"Jan 2, 2027 16:45",2A109,2027-01-02,https://www.vesselfinder.com/vessels/details/235059973
+SVITZER THUNDER,name only,,,United Kingdom (UK),Port tender,,"Jan 2, 2027 08:14",MGDV,2027-01-02,https://www.vesselfinder.com/vessels/details/235051181
+SVITZER TORNADO,name only,,,United Kingdom (UK),Port tender,,"Dec 28, 2026 01:17",MGEF,2027-01-02,https://www.vesselfinder.com/vessels/details/235051182
+SVITZER TORRENT,name only,,,United Kingdom (UK),Port tender,,"Jan 2, 2027 15:15",2ADM3,2027-01-02,https://www.vesselfinder.com/vessels/details/235058809
+SVITZER TWISTER,name only,,,United Kingdom (UK),Port tender,,"Jan 2, 2027 15:20",2ADL8,2027-01-02,https://www.vesselfinder.com/vessels/details/235058808
+SVITZER TYNE,MMSI,9714111,9714111 / 235108271,United Kingdom,Tug,2014,"Jan 2, 2027 16:41",2IBF3,2027-01-02,https://www.vesselfinder.com/vessels/details/9714111
+FENJA,name only,9287716,9287716 / 246191000,Netherlands,Container Ship,2003,"Jan 2, 2027 15:30",PHHT,2027-01-02,https://www.vesselfinder.com/vessels/details/9287716
+FENJA,call sign,9192076,9192076 / 219159000,Denmark,Tug,1999,"Jan 2, 2027 16:47",OYVA2,2027-01-02,https://www.vesselfinder.com/vessels/details/9192076
+FENJA,name only,,,Denmark,Sailing vessel,,"Nov 24, 2026 16:43",XPH6660,2027-01-02,https://www.vesselfinder.com/vessels/details/219028101
+FRIGGA,name only,,,Netherlands,Pleasure craft,,"Oct 9, 2026 09:24",PF8451,2027-01-02,https://www.vesselfinder.com/vessels/details/244865312
+FRIGGA,name only,,,Denmark,Pleasure craft,,"Jan 2, 2027 16:47",XPH8851,2027-01-02,https://www.vesselfinder.com/vessels/details/219030449
+FRIGGA,name only,,,Singapore,Unknown,,"Sep 9, 2026 17:00",,2027-01-02,https://www.vesselfinder.com/vessels/details/563024140
+GARM,call sign,,,Denmark,Towing vessel,,"Jan 2, 2027 16:43",XP3136,2027-01-02,https://www.vesselfinder.com/vessels/details/219005787
+GARM,name only,5126342,,Russia,Tug,1957,,,2027-01-02,https://www.vesselfinder.com/vessels/details/5126342
+HUGIN,name only,,,Germany,Pleasure craft,,"Oct 4, 2026 12:10",0000,2027-01-02,https://www.vesselfinder.com/vessels/details/218021210
+HUGIN,name only,,,Norway,Towing vessel,,"Jan 2, 2027 16:48",LM5387,2027-01-02,https://www.vesselfinder.com/vessels/details/257069900
+HUGIN,name only,,,Norway,Pleasure craft,,"Sep 5, 2026 10:36",LL4028,2027-01-02,https://www.vesselfinder.com/vessels/details/259019700
+SIGYN,name only,,,Tanzania,Cargo ship,,"Sep 7, 2026 11:30",5IM372,2027-01-02,https://www.vesselfinder.com/vessels/details/677027200
+SIGYN,name only,6606260,,Tanzania,General Cargo Ship,1966,,,2027-01-02,https://www.vesselfinder.com/vessels/details/6606260
+SIGYN,name only,,,Sweden,Pleasure craft,,"Oct 12, 2026 13:29",SE8986,2027-01-02,https://www.vesselfinder.com/vessels/details/265752860
+SVAVA,name only,,,Iceland,Fishing vessel,,"Oct 13, 2026 07:48",6085,2027-01-02,https://www.vesselfinder.com/vessels/details/251208740
+SVAVA,call sign,7637228,7637228 / 219001239,Denmark,Tug,1977,"Jan 2, 2027 16:50",OXYD,2027-01-02,https://www.vesselfinder.com/vessels/details/7637228

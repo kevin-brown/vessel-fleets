@@ -1067,6 +1067,95 @@ Ships whose Wikidata item lacks something GISIS holds, sorted by how many of the
 | Statia Salute | none | [Q143571187](https://www.wikidata.org/wiki/Q143571187) | port of registry (P532), operator (P137), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729), gross tonnage (P1093), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | none | Wikidata, ABS | svitzer.com |
 | Statia Factor | none | [Q143583285](https://www.wikidata.org/wiki/Q143583285) | MMSI (P587), port of registry (P532), operator (P137), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | none | Wikidata, USCG, Vitol Bunkers, Wikidata | ABS (search), svitzer.com |
 
+## Possible missing ships
+
+Svitzer says it operates more vessels than this report lists. These were found by searching sources by name and owner rather than by IMO number. None is in the list or the table below yet. A radio licence or registry entry shows a link to Svitzer, not that the ship is still operated.
+
+### ITU MARS name search: updated 2025 or 2026 (32)
+
+| ITU station | IMO | MMSI | Call sign | ITU updated | VesselFinder last AIS | Matched to ITU by | Wikidata |
+|---|---|---|---|---|---|---|---|
+| [Svitzer 1](https://mmsapp.itu.int/mmsapp/shipstation/one/2010626) |  |  | DB6539 | 2025 | not found |  |  |
+| [Svitzer 2](https://mmsapp.itu.int/mmsapp/shipstation/one/2010629) |  |  | DB6551 | 2025 | not found |  |  |
+| [Svitzer 3](https://mmsapp.itu.int/mmsapp/shipstation/one/2010631) |  |  | DB6568 | 2025 | not found |  |  |
+| [Svitzer 4](https://mmsapp.itu.int/mmsapp/shipstation/one/2010560) |  |  | DB6575 | 2025 | not found |  |  |
+| [Svitzer 5](https://mmsapp.itu.int/mmsapp/shipstation/one/2010561) |  |  | DB6646 | 2025 | not found |  |  |
+| [Svitzer Al Bateel](https://mmsapp.itu.int/mmsapp/shipstation/one/2075097) |  | 461001023 | A4DX7 | 2026 | [May 12, 2025](https://www.vesselfinder.com/vessels/details/461001023) | name only |  |
+| [Svitzer Awal](https://mmsapp.itu.int/mmsapp/shipstation/one/1967130) | 1057763 | 408201149 | A9D3721 | 2025 | [Jan 2, 2027](https://www.vesselfinder.com/vessels/details/1057763) | MMSI |  |
+| [Svitzer Carolina](https://mmsapp.itu.int/mmsapp/shipstation/one/1958508) | 9727730 | 710030680 | PV2978 | 2025 | [Jan 2, 2027](https://www.vesselfinder.com/vessels/details/9727730) | MMSI |  |
+| [Svitzer Conda](https://mmsapp.itu.int/mmsapp/shipstation/one/1926057) |  | 376288000 | J8B4400 | 2025 | [Jan 2, 2027](https://www.vesselfinder.com/vessels/details/376288000) | name only |  |
+| [Svitzer Cunene](https://mmsapp.itu.int/mmsapp/shipstation/one/1926060) |  | 376813000 | J8B4405 | 2025 | not found |  |  |
+| [Svitzer Eihorya](https://mmsapp.itu.int/mmsapp/shipstation/one/2053394) |  | 622166807 | 6ADM | 2025 | [no date](https://www.vesselfinder.com/vessels/details/622166807) | name only |  |
+| [Svitzer Elamal](https://mmsapp.itu.int/mmsapp/shipstation/one/2053395) |  | 622166806 | 6ADO | 2025 | not found |  |  |
+| [Svitzer Elnasr](https://mmsapp.itu.int/mmsapp/shipstation/one/2053396) |  | 622166805 | 6ADN | 2025 | [Oct 24, 2026](https://www.vesselfinder.com/vessels/details/622166805) | name only |  |
+| [Svitzer Figo](https://mmsapp.itu.int/mmsapp/shipstation/one/1926058) | 9621845 | 375519000 | J8B4401 | 2025 | [Jan 2, 2027](https://www.vesselfinder.com/vessels/details/9621845) | MMSI |  |
+| [Svitzer Juno](https://mmsapp.itu.int/mmsapp/shipstation/one/2341624) | 1122386 | 232069394 | MTZW5 | 2026 | [no date](https://www.vesselfinder.com/vessels/details/1122386) | IMO |  |
+| [Svitzer Leven](https://mmsapp.itu.int/mmsapp/shipstation/one/1051896) |  | 235103029 | 2HEO4 | 2026 | [Jan 2, 2027](https://www.vesselfinder.com/vessels/details/235103029) | name only |  |
+| [Svitzer Lulu](https://mmsapp.itu.int/mmsapp/shipstation/one/2075031) | 9619359 | 461000167 | A4DF5 | 2026 | [Dec 15, 2026](https://www.vesselfinder.com/vessels/details/9619359) | MMSI |  |
+| [Svitzer Majan](https://mmsapp.itu.int/mmsapp/shipstation/one/2075092) |  | 461001026 | A4DY3 | 2026 | [Mar 5, 2026](https://www.vesselfinder.com/vessels/details/461001026) | name only |  |
+| [Svitzer Manama](https://mmsapp.itu.int/mmsapp/shipstation/one/1967129) | 1057751 | 408201150 | A9D3722 | 2025 | [Jan 2, 2027](https://www.vesselfinder.com/vessels/details/1057751) | MMSI |  |
+| [Svitzer Merlin](https://mmsapp.itu.int/mmsapp/shipstation/one/1051904) |  | 232011071 | MBVD5 | 2026 | [Jan 2, 2027](https://www.vesselfinder.com/vessels/details/232011071) | name only |  |
+| [Svitzer Moin](https://mmsapp.itu.int/mmsapp/shipstation/one/1926151) |  | 375182000 | J8B6389 | 2025 | [May 10, 2023](https://www.vesselfinder.com/vessels/details/375182000) | name only |  |
+| [Svitzer Pululu](https://mmsapp.itu.int/mmsapp/shipstation/one/1926059) | 9621857 | 377156000 | J8B4403 | 2025 | [Jan 2, 2027](https://www.vesselfinder.com/vessels/details/9621857) | MMSI |  |
+| [Svitzer Resolve](https://mmsapp.itu.int/mmsapp/shipstation/one/2226513) | 1112159 | 232068668 | MTWI9 | 2026 | [Jan 2, 2027](https://www.vesselfinder.com/vessels/details/1112159) | MMSI |  |
+| [Svitzer Rowan](https://mmsapp.itu.int/mmsapp/shipstation/one/2232169) | 9600229 | 503632000 | VHHW | 2026 | [Jan 2, 2027](https://www.vesselfinder.com/vessels/details/9600229) | MMSI | [Q141253631](https://www.wikidata.org/wiki/Q141253631) |
+| [Svitzer Sohal](https://mmsapp.itu.int/mmsapp/shipstation/one/2074990) | 9758947 | 461000179 | A4DG6 | 2026 | [Dec 12, 2026](https://www.vesselfinder.com/vessels/details/9758947) | MMSI |  |
+| [Svitzer Taku](https://mmsapp.itu.int/mmsapp/shipstation/one/1044466) |  | 235059964 | 2AIO3 | 2026 | [Dec 12, 2026](https://www.vesselfinder.com/vessels/details/235059964) | name only |  |
+| [Svitzer Thaw](https://mmsapp.itu.int/mmsapp/shipstation/one/1051917) |  | 235059973 | 2AIO9 | 2026 | [Jan 2, 2027](https://www.vesselfinder.com/vessels/details/235059973) | name only |  |
+| [Svitzer Thunder](https://mmsapp.itu.int/mmsapp/shipstation/one/1044467) |  | 235051181 | MGDV | 2026 | [Jan 2, 2027](https://www.vesselfinder.com/vessels/details/235051181) | name only |  |
+| [Svitzer Tornado](https://mmsapp.itu.int/mmsapp/shipstation/one/1044468) |  | 235051182 | MGEF | 2026 | [Dec 28, 2026](https://www.vesselfinder.com/vessels/details/235051182) | name only |  |
+| [Svitzer Torrent](https://mmsapp.itu.int/mmsapp/shipstation/one/1044469) |  | 235058809 | 2ADM3 | 2026 | [Jan 2, 2027](https://www.vesselfinder.com/vessels/details/235058809) | name only |  |
+| [Svitzer Twister](https://mmsapp.itu.int/mmsapp/shipstation/one/1044470) |  | 235058808 | 2ADL8 | 2026 | [Jan 2, 2027](https://www.vesselfinder.com/vessels/details/235058808) | name only |  |
+| [Svitzer Tyne](https://mmsapp.itu.int/mmsapp/shipstation/one/1051919) | 9714111 | 235108271 | 2IBF3 | 2025 | [Jan 2, 2027](https://www.vesselfinder.com/vessels/details/9714111) | MMSI |  |
+
+### ITU MARS name search: last updated before 2025 (22)
+
+Treat these as possibly gone.
+
+| ITU station | IMO | MMSI | Call sign | ITU updated | VesselFinder last AIS | Matched to ITU by | Wikidata |
+|---|---|---|---|---|---|---|---|
+| [Svitzer Al Hoceima](https://mmsapp.itu.int/mmsapp/shipstation/one/1236980) | 9831919 | 242785300 | CNA5370 | 2020 | [Jan 2, 2027](https://www.vesselfinder.com/vessels/details/9831919) | MMSI |  |
+| [Svitzer Bevois](https://mmsapp.itu.int/mmsapp/shipstation/one/1051877) | 8414166 | 235064905 | MDWA8 | 2018 | not found |  | [Q83648537](https://www.wikidata.org/wiki/Q83648537) |
+| [Svitzer Brightwell](https://mmsapp.itu.int/mmsapp/shipstation/one/1051879) |  | 235070877 | GHRB | 2018 | not found |  |  |
+| [Svitzer Celeste](https://mmsapp.itu.int/mmsapp/shipstation/one/268207) |  |  | V8V2005 | 2020 | not found |  |  |
+| [Svitzer Chefchaouen](https://mmsapp.itu.int/mmsapp/shipstation/one/1236981) | 9831907 | 242784300 | CNA5369 | 2020 | [Jan 2, 2027](https://www.vesselfinder.com/vessels/details/9831907) | MMSI |  |
+| [Svitzer Keelby](https://mmsapp.itu.int/mmsapp/shipstation/one/1051891) |  | 235006240 | MAYP7 | 2018 | not found |  |  |
+| [Svitzer Krilyon](https://mmsapp.itu.int/mmsapp/shipstation/one/190804) |  | 375747000 | J8B3715 | 2007 | not found |  |  |
+| [Svitzer Krilyon](https://mmsapp.itu.int/mmsapp/shipstation/one/827856) | 9455636 | 273313760 | UFYK | 2017 | not found |  |  |
+| [Svitzer Moneron](https://mmsapp.itu.int/mmsapp/shipstation/one/827857) | 9455624 | 273312760 | UFDV | 2017 | not found |  |  |
+| [Svitzer Nari](https://mmsapp.itu.int/mmsapp/shipstation/one/1077256) |  | 235090532 | 2FEI4 | 2018 | not found |  |  |
+| [Svitzer Oued Aliane](https://mmsapp.itu.int/mmsapp/shipstation/one/1236982) |  | 242787300 | CNA5372 | 2020 | [Jan 2, 2027](https://www.vesselfinder.com/vessels/details/242787300) | name only |  |
+| [Svitzer Oued Laou](https://mmsapp.itu.int/mmsapp/shipstation/one/1776941) |  | 242418400 | CNA5990 | 2024 | [Jan 2, 2027](https://www.vesselfinder.com/vessels/details/242418400) | name only |  |
+| [Svitzer Oued Martil](https://mmsapp.itu.int/mmsapp/shipstation/one/1477116) |  | 242115400 | CNA5705 | 2022 | not found |  |  |
+| [Svitzer Oued Rmel](https://mmsapp.itu.int/mmsapp/shipstation/one/1236983) |  | 242786300 | CNA5371 | 2020 | [Jan 2, 2027](https://www.vesselfinder.com/vessels/details/242786300) | name only |  |
+| [Svitzer Polaris](https://mmsapp.itu.int/mmsapp/shipstation/one/1128610) |  | 232020173 | MEOS6 | 2019 | not found |  |  |
+| [Svitzer Sea Dart](https://mmsapp.itu.int/mmsapp/shipstation/one/1121046) |  | 232019965 | MENN6 | 2024 | [Dec 6, 2026](https://www.vesselfinder.com/vessels/details/232019965) | name only |  |
+| [Svitzer Sea Eagle](https://mmsapp.itu.int/mmsapp/shipstation/one/1128612) |  | 232020175 | MEOS8 | 2019 | not found |  |  |
+| [Svitzer Sea Viper](https://mmsapp.itu.int/mmsapp/shipstation/one/1128613) |  | 232020174 | MEOS7 | 2024 | not found |  |  |
+| [Svitzer Sea Wolf](https://mmsapp.itu.int/mmsapp/shipstation/one/1121048) |  | 232019966 | MENN7 | 2024 | not found |  |  |
+| [Svitzer Skye](https://mmsapp.itu.int/mmsapp/shipstation/one/1121049) |  | 232019964 | MENN5 | 2024 | [Dec 21, 2026](https://www.vesselfinder.com/vessels/details/232019964) | name only |  |
+| [Svitzer Tanger](https://mmsapp.itu.int/mmsapp/shipstation/one/1236984) | 9831880 | 242783300 | CNA5368 | 2020 | [Jan 2, 2027](https://www.vesselfinder.com/vessels/details/9831880) | MMSI |  |
+| [Svitzer Tetouan](https://mmsapp.itu.int/mmsapp/shipstation/one/1236985) | 9831892 | 242782300 | CNA5367 | 2020 | [Jan 2, 2027](https://www.vesselfinder.com/vessels/details/9831892) | MMSI |  |
+
+### Danish Register of Shipping: current Svitzer ships not in the list (7)
+
+| Ship | IMO | Call sign | Owner | VesselFinder (matched by call sign) | Wikidata |
+|---|---|---|---|---|---|
+| [Fenja](https://shipregister.dma.dk/ship/f85c7976-052d-ec11-8128-0050569a1acd) | 9192076 | OYVA2 | EM. Z. SVITZER A/S | [Tug, 1999](https://www.vesselfinder.com/vessels/details/9192076) |  |
+| [Frigga](https://shipregister.dma.dk/ship/84283d6f-052d-ec11-8128-0050569a1acd) |  | OXCU2 | EM. Z. SVITZER A/S | not matched |  |
+| [Garm](https://shipregister.dma.dk/ship/12a0d5a3-052d-ec11-8128-0050569a1acd) |  | XP3136 | EM. Z. SVITZER A/S | [Towing vessel](https://www.vesselfinder.com/vessels/details/219005787) |  |
+| [Hugin](https://shipregister.dma.dk/ship/0f12747c-052d-ec11-8128-0050569a1acd) |  | OYOV | EM. Z. SVITZER A/S | not matched |  |
+| [Sigyn](https://shipregister.dma.dk/ship/505d7976-052d-ec11-8128-0050569a1acd) |  | OZHB2 | EM. Z. SVITZER A/S | not matched |  |
+| [Svava](https://shipregister.dma.dk/ship/a26ad85b-052d-ec11-8128-0050569a1acd) | 7637228 | OXYD | EM. Z. SVITZER A/S | [Tug, 1977](https://www.vesselfinder.com/vessels/details/7637228) | [Q83574973](https://www.wikidata.org/wiki/Q83574973) |
+| [Svitzer Brage](https://shipregister.dma.dk/ship/9802af4a-6959-4553-8105-3e03053499c6) | 9098579 | OUHK2 | not read (found by ship name) | not matched |  |
+
+### Not searched yet
+
+- **Faroe register:** `www.fas.fo` redirects to `fas.fo`, which this environment does not allow.
+- **Australia (AMSA):** the site refuses automated requests. Its registered-ships XLSX can be downloaded by hand.
+- **Canada and Brazil (ANTAQ):** Canada's large-vessel file has no owner column, and its one Svitzer name (Montreal) is already listed. The Canadian and ANTAQ search sites disallow automated requests.
+- **Joint ventures:** ships under partner names (the 2024 annual report counts 446 vessels including these and unpowered craft).
+
 ## Data files
 
 In `reports/svitzer/`:
@@ -1093,5 +1182,8 @@ In `reports/svitzer/`:
 | `lookups/irs.csv` | Indian Register of Shipping ship search, hits only: every IMO was checked against its list |
 | `lookups/uscg.csv` | US Coast Guard PSIX, hits only: every IMO was searched |
 | `lookups/eu_mrv.csv` | EU THETIS-MRV, hits only: every IMO was checked for 2024 and 2025 |
+| `lookups/itu_mars_name_search.csv` | ITU MARS stations named Svitzer that match nothing in the list |
+| `lookups/dma_register.csv` | Danish Register of Shipping, current and Svitzer-named ships |
+| `lookups/vesselfinder_name_search.csv` | VesselFinder name search for the candidates. Leads only |
 
 Wikidata was read from the Query Service because its main API was rate-limiting this connection, so very recent edits may be missing.
