@@ -8,7 +8,7 @@
 
 ## Gaps
 - **Charters.** Seaspan's page still names COSCO as charterer, but ITU has Seaspan names for Harmony, Hope, Glory, Development and Pride. Their operator is not changed.
-- **Full City (IMO 9073672)** is still listed under COSCO. It appears to have been renamed Rising Eagle under new owners in 2011, but I only found that on a ship-photo site, so nothing is changed. Wikidata also records a 2025 scrapping, sourced to a forum.
+- **Full City (IMO 9073672)** is still listed under COSCO on Wikidata. GISIS (your screenshots) shows it as RISING EAGLE since 2011-11, status Broken Up from 2025-09-25, with registered owner Fleet Management Inc (Marshall Islands) since 1995. GISIS lists no COSCO company for this ship. Nothing is changed yet.
 - **Old names on COSCO Boston, America and Africa** carry two start or end dates on one statement. This predates the review and there is no source for the correct periods.
 - Four ships still have an older China Ocean Shipping or China Shipping Container Lines operator statement open.
 - Earlier flags and start dates need Equasis histories.
@@ -23,10 +23,10 @@ Equasis ship folder screenshots (name, flag and company history), when convenien
 | 9472153 | Cosco / Seaspan Pride | Same |
 | 9472177 | Seaspan Harmony | Is COSCO still the charterer? |
 | 9472165 | Seaspan Hope | Same |
-| 9073672 | Full City / Rising Eagle | When did COSCO stop operating it, and was it scrapped? |
+| 9073672 | Full City / Rising Eagle | GISIS shows it broken up on 2025-09-25 and lists no COSCO company. When did COSCO stop operating it? |
 | 9300300 | Tian Xiang He | CCS gives this name; Wikidata still says Cosco Xiamen. When was it renamed? |
 | 9302554 | Fan Ya Ning De | CCS gives this name; Wikidata still says SCT Chile. When was it renamed? |
-| 9290529 | Fan Ya Shang Hai | Not in the IACS file, and the IMO number rests on VesselFinder |
+| 9290529 | Fan Ya Shang Hai | GISIS confirms IMO 9290529 and the name FAN YA SHANGHAI, in service, owner PanAsia Shipping Co Ltd since 2017-11-24. Still not in the IACS file |
 
 ## Charter sources
 About 280 of the company's 466 ships are not on its public list, mostly charters.
@@ -93,6 +93,7 @@ All 210 ships are in `reports/registers/`. Each file has one row per ship and, w
 | `cosco_ccs.csv` | 160 | 160 | Full particulars from the CCS register (owner, operator, flag, dimensions, builder) |
 | `cosco_dnv.csv` | 45 | 35 | Full particulars from the DNV register. The 10 not found are listed in the file |
 | `cosco_lloyds_register.csv` | 28 | 28 | Summary only (class status, owner, build date, flag). Lloyd's does not publish more |
+| `cosco_gisis.csv` | 2 | 2 | IMO GISIS public ship particulars, from screenshots you supplied. Gives status, flag and owner history and the registered owner's IMO company number. Not a class register |
 | `cosco_abs.csv` | 19 | 19 | ABS Record requires accepting its terms of use, so it was not searched directly. Details from screenshots for all 19 ships |
 
 The register records have no owner information beyond the register's own; the owner and operator columns show what each register holds, not a verified operator.
@@ -553,10 +554,10 @@ After the batch. A screenshot or register for the ship's class, above, may suppo
 | 9295359 | Fan Ya Tian Jin | MMSI, service date |
 | 9223760 | Fei Yun He | MMSI, service date |
 | 9160712 | Fengyunhe | MMSI, builder, service date |
-| 9073672 | Full City | MMSI, call sign, port, builder, service date, flag |
+| 9073672 | Full City | MMSI, port, builder, service date |
 | 9228746 | Jinyunhe | MMSI, builder, yard no., service date |
 | 9223772 | Ling Yun He | MMSI, service date |
-| 9290529 | Maxine | MMSI, call sign, length, GT, builder, service date, official name, flag |
+| 9290529 | Maxine | length, builder, service date, official name |
 | 9228772 | Miyunhe | MMSI, builder, yard no., service date |
 | 9214513 | Qing Yun He | MMSI, service date |
 | 9228760 | Qiyunhe | MMSI, builder, yard no., service date |
