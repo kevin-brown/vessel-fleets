@@ -82,7 +82,7 @@ No new COSCO SHIPPING Lines ship came out of these.
 | [Tokyo MOU](https://apcis.tmou.org) | Needs a CAPTCHA, so you would have to search it |
 | [Paris MOU](https://parismou.org/inspection-database/inspection-search) | Has an anti-bot check, so you would have to search it |
 
-ITU MARS does accept IMO numbers. An attempt to look up all 210 ships was stopped at ship 136 of 210 (27 December) when ITU began refusing automated requests with HTTP 403. No ITU CSV was saved, because the script writes its results only at the end. The earlier note that ITU records carry no IMO number was wrong. ITU results for the remaining ships need to be run from a browser or after ITU lifts the refusal.
+ITU MARS accepts IMO numbers. The 27 December attempt stopped at ship 136 of 210 when ITU began refusing automated requests with HTTP 403. On 2 January the full run completed with no refusals: all 210 ships were searched by IMO, 10 seconds apart, and ITU found 128 of them (see `reports/registers/cosco_itu_mars.csv`). The earlier note that ITU records carry no IMO number was wrong.
 
 ## Register lookups (CSV files)
 All 210 ships are in `reports/registers/`. Each file has one row per ship and, where it was looked up, a `lookup_status` column.
@@ -93,6 +93,8 @@ All 210 ships are in `reports/registers/`. Each file has one row per ship and, w
 | `cosco_ccs.csv` | 160 | 160 | Full particulars from the CCS register (owner, operator, flag, dimensions, builder) |
 | `cosco_dnv.csv` | 45 | 35 | Full particulars from the DNV register. The 10 not found are listed in the file |
 | `cosco_lloyds_register.csv` | 28 | 28 | Summary only (class status, owner, build date, flag). Lloyd's does not publish more |
+| `cosco_itu_mars.csv` | 211 | 128 of 210 by IMO | ITU MARS search by IMO for all 210 ships, with the search row and every detail field for each hit. The last row is a name search for XIN China, which found nothing. Also keeps ITU's update date for each record |
+| `cosco_vesselfinder.csv` | 211 | 210 of 210 | VesselFinder details page by IMO for all 210 ships, with the AIS capture date ("Position Received") and the vessel's history. Owner and builder are hidden on the free page, so those fields are blank |
 | `cosco_gisis.csv` | 2 | 2 | IMO GISIS public ship particulars, from screenshots you supplied. Gives status, flag and owner history and the registered owner's IMO company number. Not a class register |
 | `cosco_abs.csv` | 19 | 19 | ABS Record requires accepting its terms of use, so it was not searched directly. Details from screenshots for all 19 ships |
 
@@ -435,7 +437,7 @@ Equasis ship info and history, please.
 | 9073672 | Full City | beam, DWT, TEU, official name, speed |
 | 9290529 | Maxine | port, beam, DWT, TEU, yard no. |
 
-XIN China is on COSCO's list, but I found no IMO number in the IACS file or on VesselFinder. An Equasis search by name may find it.
+XIN China is on COSCO's list, but I found no IMO number in the IACS file or on VesselFinder. Name searches for "XIN CHINA" on ITU MARS and VesselFinder returned no results either. An Equasis search by name may find it.
 
 ## Ships that need a second source
 VesselFinder agrees with all 10 IMO numbers that were matched by name only, and all 36 MMSI numbers taken from ITU records with no IMO number. Still resting on one source:
