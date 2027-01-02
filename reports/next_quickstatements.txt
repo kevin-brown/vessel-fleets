@@ -1,41 +1,5 @@
-CREATE
-LAST|Len|"Shanghai Xin Yuan Hai Ji"
-LAST|Aen|"Shanghai Xinyuan Haiji Financial Leasing Co., Ltd."
-LAST|Den|"Chinese vessel leasing company"
-LAST|P31|Q4830453|S854|"http://en.development.coscoshipping.com/col/col7556/index.html"|S1476|en:"Shipping leasing"|S577|+2026-05-26T00:00:00Z/11|S813|+2027-01-02T00:00:00Z/11
-LAST|P17|Q148|S854|"http://en.development.coscoshipping.com/col/col7556/index.html"|S1476|en:"Shipping leasing"|S577|+2026-05-26T00:00:00Z/11|S813|+2027-01-02T00:00:00Z/11
-LAST|P571|+2021-01-28T00:00:00Z/11|S854|"http://en.development.coscoshipping.com/col/col7556/index.html"|S1476|en:"Shipping leasing"|S577|+2026-05-26T00:00:00Z/11|S813|+2027-01-02T00:00:00Z/11
-CREATE
-LAST|Len|"COSCO SHIPPING Green Water (Shanghai) Shipping Co., Ltd."
-LAST|Den|"Chinese ship operating leasing company"
-LAST|P31|Q4830453|S854|"http://en.development.coscoshipping.com/col/col7556/index.html"|S1476|en:"Shipping leasing"|S577|+2026-05-26T00:00:00Z/11|S813|+2027-01-02T00:00:00Z/11
-LAST|P17|Q148|S854|"http://en.development.coscoshipping.com/col/col7556/index.html"|S1476|en:"Shipping leasing"|S577|+2026-05-26T00:00:00Z/11|S813|+2027-01-02T00:00:00Z/11
-LAST|P571|+2022-12-02T00:00:00Z/11|S854|"http://en.development.coscoshipping.com/col/col7556/index.html"|S1476|en:"Shipping leasing"|S577|+2026-05-26T00:00:00Z/11|S813|+2027-01-02T00:00:00Z/11
-CREATE
-LAST|Len|"Shanghai Ocean Shipping Co Ltd"
-LAST|Aen|"Shanghai Ocean Shipping Co"
-LAST|Den|"Chinese ship-owning company"
-LAST|P31|Q4830453|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9437567"|S1476|en:"GISIS ship particulars: Tian Fu He (IMO 9437567)"|S813|+2027-01-02T00:00:00Z/11
-LAST|P17|Q148|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9437567"|S1476|en:"GISIS ship particulars: Tian Fu He (IMO 9437567)"|S813|+2027-01-02T00:00:00Z/11
-CREATE
-LAST|Len|"COSCO Shipholdings UK Ltd"
-LAST|Den|"British ship-owning company in the COSCO group"
-LAST|P31|Q4830453|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9246396"|S1476|en:"GISIS ship particulars: COSCO Antwerp (IMO 9246396)"|S813|+2027-01-02T00:00:00Z/11
-LAST|P17|Q145|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9246396"|S1476|en:"GISIS ship particulars: COSCO Antwerp (IMO 9246396)"|S813|+2027-01-02T00:00:00Z/11
-CREATE
-LAST|Len|"Hainan COSCO Shipping"
-LAST|Aen|"Hainan COSCO Shipping Ltd"
-LAST|Den|"Chinese ship-owning company"
-LAST|P31|Q4830453|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9400526"|S1476|en:"GISIS ship particulars: Tian Xing He (IMO 9400526)"|S813|+2027-01-02T00:00:00Z/11
-LAST|P17|Q148|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9400526"|S1476|en:"GISIS ship particulars: Tian Xing He (IMO 9400526)"|S813|+2027-01-02T00:00:00Z/11
-CREATE
-LAST|Len|"PanAsia Shipping Co Ltd"
-LAST|Aen|"Shanghai PanAsia Shipping Co Ltd"
-LAST|Den|"Chinese ship-owning company"
-LAST|P31|Q4830453|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9300324"|S1476|en:"GISIS ship particulars: Tian Chang He (IMO 9300324)"|S813|+2027-01-02T00:00:00Z/11
-LAST|P17|Q148|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9300324"|S1476|en:"GISIS ship particulars: Tian Chang He (IMO 9300324)"|S813|+2027-01-02T00:00:00Z/11
-Q84265910|P127|Q1136433|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9222467"|S1476|en:"GISIS ship particulars: Areopolis (IMO 9222467)"|S813|+2027-01-02T00:00:00Z/11
-Q83632238|P127|Q1136433|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9248679"|S1476|en:"GISIS ship particulars: Lakonia (IMO 9248679)"|S813|+2027-01-02T00:00:00Z/11
-Q84260510|P127|Q1136433|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9243306"|S1476|en:"GISIS ship particulars: Ulsan (IMO 9243306)"|S813|+2027-01-02T00:00:00Z/11
-Q84262096|P127|Q1136433|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9430777"|S1476|en:"GISIS ship particulars: Volans (IMO 9430777)"|S813|+2027-01-02T00:00:00Z/11
-Q117025648|P127|Q1013412|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9523093"|S1476|en:"GISIS ship particulars: Xin Cang Zhou (IMO 9523093)"|S813|+2027-01-02T00:00:00Z/11
+Q105767635|P127|Q143581062|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9437567"|S1476|en:"GISIS ship particulars: Tian Fu He (IMO 9437567)"|S813|+2027-01-02T00:00:00Z/11
+Q105303324|P127|Q143581066|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9300324"|S1476|en:"GISIS ship particulars: Tian Chang He (IMO 9300324)"|S813|+2027-01-02T00:00:00Z/11
+Q105303321|P127|Q143581066|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9300312"|S1476|en:"GISIS ship particulars: Tian Shun He (IMO 9300312)"|S813|+2027-01-02T00:00:00Z/11
+Q105767074|P127|Q143581065|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9400526"|S1476|en:"GISIS ship particulars: Tian Xing He (IMO 9400526)"|S813|+2027-01-02T00:00:00Z/11
+Q83575554|P127|Q143581064|S854|"https://gisis.imo.org/Public/SHIPS/ShipDetails.aspx?IMONumber=9246396"|S1476|en:"GISIS ship particulars: COSCO Antwerp (IMO 9246396)"|S813|+2027-01-02T00:00:00Z/11
