@@ -1,12 +1,12 @@
 # Svitzer fleet review, 2027-01-01
 
-**329 ships looked at.** 328 have a Wikidata item and 1 does not: Svitzer Emma (IMO 9600205), added since the batch. Ten more names have no IMO number and no item. 165 of the items were created on 2027-01-02 by [batch 95881](https://qs-dev.toolforge.org/batch/95881/). 37 IMO entries in this review have an item naming Svitzer (Q10686364) as operator.
+**329 ships looked at.** All 329 with an IMO number have a Wikidata item, as do 8 vessels without one. 174 of the items were created on 2027-01-02, by batches [95881](https://qs-dev.toolforge.org/batch/95881/) and [95919](https://qs-dev.toolforge.org/batch/95919/). 38 IMO entries in this review have an item naming Svitzer (Q10686364) as operator.
 
 ## Where this stands
 
 Svitzer says it has **446 vessels** ([About us](https://svitzer.com/who-we-are/about-us/), read 2027-01-01), so this review does not cover the whole fleet.
 
-Batch 95881 (2,346 commands) created the missing items and was verified against Wikidata. Older items have not been edited.
+Batches 95881 (2,346 commands) and 95919 (107 commands) created the missing items and added four MMSI numbers. Both were verified against Wikidata. Items that existed before this review have not been edited.
 
 - **Who operates these ships is not settled.** The roster is every IMO number in the IACS class snapshot under a Svitzer name, vessel items on Wikidata that mention Svitzer, likely matches for other names Svitzer lists, and your Bureau Veritas search for "Svitzer". A name is not proof that Svitzer operates a ship today.
 - **The roster is incomplete.** Ships without an IMO number or IACS class, and ships trading under other names with no Wikidata mention of Svitzer, are not in it. The company's site names tugs only on its Australia and Papua New Guinea pages.
@@ -49,7 +49,7 @@ These pages are a source for operator (P137). The IMO number still rests on a na
 | Svitzer Stokes | Darwin; Port of Dampier | 9803845 | Q84257877 | no | name |
 | Cooma | Eden | 8222082 | Q122797957 | no | unconfirmed |
 | Walan | Eden | 8510893 | Q84255752 | no | unconfirmed |
-| Svitzer Emma | Fremantle | 9600205 | none | - | unconfirmed |
+| Svitzer Emma | Fremantle | 9600205 | Q143571176 | yes | unconfirmed |
 | Svitzer Falcon | Fremantle | 9431082 | Q52378980 | no | name |
 | Svitzer Fiona | Fremantle | 9526368 | Q138756634 | no | name |
 | Svitzer Redhead | Fremantle | 9848182 | Q101934226 | no | name |
@@ -107,7 +107,7 @@ These pages are a source for operator (P137). The IMO number still rests on a na
 | Status | All ships | Without a Wikidata item |
 |---|---|---|
 | in class under a Svitzer name | 236 | 0 |
-| now classed under another name | 49 | 1 |
+| now classed under another name | 49 | 0 |
 | candidate IMO for a listed name | 21 | 0 |
 | not in IACS snapshot | 13 | 0 |
 | Svitzer name | 9 | 0 |
@@ -117,32 +117,32 @@ These pages are a source for operator (P137). The IMO number still rests on a na
 
 ## Gaps across the items
 
-Of the 329 items:
+Of the 330 items:
 
 | Property | Items missing it | Items with it but unreferenced |
 |---|---|---|
 | instance of (P31) | 0 | 109 |
 | IMO ship number (P458) | 0 | 105 |
-| MMSI (P587) | 131 | 40 |
+| MMSI (P587) | 127 | 40 |
 | call sign (P2317) | 105 | 54 |
 | country of registry (P8047) | 32 | 114 |
-| port of registry (P532) | 246 | 47 |
+| port of registry (P532) | 247 | 47 |
 | operator (P137) | 291 | 8 |
-| owned by (P127) | 294 | 1 |
+| owned by (P127) | 295 | 1 |
 | official name (P1448) | 146 | 23 |
-| manufacturer (P176) | 244 | 53 |
-| yard number (P617) | 261 | 38 |
-| vessel class (P289) | 329 | 0 |
+| manufacturer (P176) | 245 | 53 |
+| yard number (P617) | 262 | 38 |
+| vessel class (P289) | 330 | 0 |
 | inception (P571) | 165 | 0 |
-| service entry (P729) | 172 | 154 |
+| service entry (P729) | 173 | 154 |
 | gross tonnage (P1093) | 25 | 94 |
-| net tonnage (P2790) | 295 | 0 |
+| net tonnage (P2790) | 296 | 0 |
 | length (P2043) | 25 | 87 |
 | beam (P2261) | 163 | 2 |
-| draft (P2262) | 291 | 16 |
-| powered by (P516) | 321 | 0 |
-| nominal power output (P2109) | 321 | 0 |
-| speed (P2052) | 322 | 0 |
+| draft (P2262) | 292 | 16 |
+| powered by (P516) | 322 | 0 |
+| nominal power output (P2109) | 322 | 0 |
+| speed (P2052) | 323 | 0 |
 | significant event (P793) | n/a | 1 |
 
 A property counts as unreferenced when any of its statements has no reference. A reference that only says "imported from Wikipedia" counts as a reference here.
@@ -160,7 +160,7 @@ This search would miss an item that spells the name differently.
 
 ## Things to look at
 
-- **Wikidata name differs from the IACS name.** These are likely renames or sales, but could be a wrong IMO number on the item. Spelling-only differences are included. Svitzer Amstel and Svitzer Ingrid are left out: ABS shows those names as current, so the IACS record is out of date. Items created by batch 95881 are left out.
+- **Wikidata name differs from the IACS name.** These are likely renames or sales, but could be a wrong IMO number on the item. Spelling-only differences are included. Svitzer Amstel and Svitzer Ingrid are left out: ABS shows those names as current, so the IACS record is out of date. Items created by this review are left out.
   - Q83652458 Aliança Minuano → SVITZER DENISE (IMO 9819624)
   - Q83651703 Innovation → SVITZER ELEANOR (IMO 9820623)
   - Q83639350 Mercurius → SVITZER MERCURIUS (IMO 9695523)
@@ -332,7 +332,7 @@ The IRClass record (IMO 9592513) shows it as OSL Stellar, Indian flag, port of M
 
 ## Statia barges with no IMO number
 
-USCG PSIX has all three (read 2027-01-02). ABS lists Svitzer as their operator. All are US-flag tank barges.
+USCG PSIX has all three (read 2027-01-02). Navigator and Salute now have items; Victory does not. ABS lists Svitzer as their operator. All are US-flag tank barges.
 
 | Name | US official number | Call sign | Built | Hull number | Length × breadth × depth (ft) |
 |---|---|---|---|---|---|
@@ -342,9 +342,9 @@ USCG PSIX has all three (read 2027-01-02). ABS lists Svitzer as their operator. 
 
 - **[Gard](https://gard.no/vessels/76605/) shows 1220619 as Statia Victory's IMO number. It is not one:** USCG labels it "Official Number (U.S.)". Do not put it in P458.
 - Deadweight conflicts for Statia Victory: Gard shows 6046, USCG 7013.
-- **Statia Salute's MMSI is 367397350**, from a [ShipSpotting photo page](https://www.shipspotting.com/photos/3638099) (photo of 18 February 2023). VesselFinder has no page for it, so confirm it on ITU MARS if you can (call sign WDE7765). It is now eligible for a new item.
+- **Statia Salute's MMSI is 367397350**, from a [ShipSpotting photo page](https://www.shipspotting.com/photos/3638099) (photo of 18 February 2023). VesselFinder has no page for it, so confirm it on ITU MARS if you can (call sign WDE7765). Its item is Q143571187.
 - The same page gives ENI 36739735. Do not use it: it is the MMSI without its last digit, and ENI is for European inland vessels.
-- **Statia Navigator's MMSI is 367397330**, from [MarineTraffic](https://www.marinetraffic.com/en/ais/details/ships/shipid:443558/mmsi:367397330/imo:0/vessel:STATIA%20NAVIGATOR) (your screenshot), with call sign WDE7764, matching USCG. It gives length 110 m and width 19 m. Its last AIS position is about 17 years old. It is now eligible for a new item.
+- **Statia Navigator's MMSI is 367397330**, from [MarineTraffic](https://www.marinetraffic.com/en/ais/details/ships/shipid:443558/mmsi:367397330/imo:0/vessel:STATIA%20NAVIGATOR) (your screenshot), with call sign WDE7764, matching USCG. It gives length 110 m and width 19 m. Its last AIS position is about 17 years old. Its item is Q143571183.
 - No MMSI was found for Statia Victory, and no IMO number for any of the three.
 
 ### Vitol Bunkers fleet page
@@ -611,7 +611,7 @@ No page for the IMO number.
 - **all 22**: no item was found by IMO number, so every property checked is missing: instance of (P31), IMO ship number (P458), MMSI (P587), call sign (P2317), country of registry (P8047), port of registry (P532), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), service entry (P729), gross tonnage (P1093), net tonnage (P2790), length (P2043), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052).
 - **†**: the IMO number is an unconfirmed match on the name alone.
 - Search Wikidata by name before creating an item for a ship marked "none".
-- Items created by batch 95881 show **Wikidata** under "Found in". Their values came from the other sources listed.
+- Items created by batches 95881 and 95919 show **Wikidata** under "Found in". Their values came from the other sources listed.
 - **Found in** and **Not found in** list the sources searched for the ship, by IMO number unless marked otherwise. A source in neither column was not checked for that ship.
   - **ABS** and **BV** were only searched for "Svitzer" and looked up ship by ship from your screenshots, so they never appear as "not found".
   - **ITU MARS** refused requests partway through both runs, so it is missing for the ships it did not reach.
@@ -651,9 +651,9 @@ No page for the IMO number.
 | Mataranka † | 9366914 | [Q143566382](https://www.wikidata.org/wiki/Q143566382) | port of registry (P532), operator (P137), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, IACS, ITU MARS, VesselFinder, svitzer.com † | DNV, RINA, IRS, USCG, EU MRV |
 | Megalochari VII | 9354985 | [Q143566383](https://www.wikidata.org/wiki/Q143566383) | operator (P137), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729) | none | Wikidata, IACS, BV, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, ITU MARS, svitzer.com |
 | Mercia (Wikidata: Svitzer Mercia) | 8914685 | [Q83628620](https://www.wikidata.org/wiki/Q83628620) | MMSI (P587), call sign (P2317), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | country of registry (P8047), port of registry (P532), service entry (P729), length (P2043) | Wikidata, IACS, ITU MARS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, svitzer.com |
-| Mersey | not identified | none found by name | not checked | not checked | svitzer.com, IACS (several ships of this name), VesselFinder (name match) | Wikidata (name) |
+| Mersey | not identified | [Q143571165](https://www.wikidata.org/wiki/Q143571165) | port of registry (P532), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), service entry (P729), gross tonnage (P1093), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, svitzer.com, IACS (several ships of this name), VesselFinder (name match) | none |
 | Ocean Raynald T. (Wikidata: Svitzer Nerthus) | 9533048 | [Q83628633](https://www.wikidata.org/wiki/Q83628633) | MMSI (P587), call sign (P2317), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | country of registry (P8047), port of registry (P532), service entry (P729), length (P2043) | Wikidata, IACS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, ITU MARS, svitzer.com |
-| Patriot | 9412189 | [Q143566384](https://www.wikidata.org/wiki/Q143566384) | MMSI (P587), operator (P137), vessel class (P289), service entry (P729), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, IACS, ABS, ITU MARS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, svitzer.com |
+| Patriot | 9412189 | [Q143566384](https://www.wikidata.org/wiki/Q143566384) | operator (P137), vessel class (P289), service entry (P729), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, IACS, ABS, ITU MARS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, svitzer.com |
 | PB Darling † | 9389801 | [Q143566386](https://www.wikidata.org/wiki/Q143566386) | port of registry (P532), operator (P137), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, IACS, VesselFinder, svitzer.com † | DNV, RINA, IRS, USCG, EU MRV, ITU MARS |
 | PB Murray † | 9389796 | [Q83638447](https://www.wikidata.org/wiki/Q83638447) | MMSI (P587), call sign (P2317), port of registry (P532), operator (P137), owned by (P127), official name (P1448), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | country of registry (P8047), manufacturer (P176), service entry (P729) | Wikidata, IACS, ITU MARS, VesselFinder, svitzer.com † | DNV, RINA, IRS, USCG, EU MRV |
 | Pb Plenty (Wikidata: SL Plenty) † | 9530498 | [Q111049912](https://www.wikidata.org/wiki/Q111049912) | MMSI (P587), call sign (P2317), country of registry (P8047), port of registry (P532), operator (P137), owned by (P127), official name (P1448), yard number (P617), vessel class (P289), inception (P571), gross tonnage (P1093), net tonnage (P2790), length (P2043), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), service entry (P729) | Wikidata, IACS, VesselFinder, svitzer.com † | DNV, RINA, IRS, USCG, EU MRV, ITU MARS |
@@ -663,7 +663,6 @@ No page for the IMO number.
 | Portugs Leixoes | 8000848 | [Q83642080](https://www.wikidata.org/wiki/Q83642080) | MMSI (P587), call sign (P2317), port of registry (P532), operator (P137), owned by (P127), vessel class (P289), inception (P571), gross tonnage (P1093), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | country of registry (P8047), manufacturer (P176), yard number (P617), service entry (P729) | Wikidata, IACS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, ITU MARS, svitzer.com |
 | Portugs Lisboa | 8117495 | [Q83638793](https://www.wikidata.org/wiki/Q83638793) | MMSI (P587), call sign (P2317), port of registry (P532), operator (P137), owned by (P127), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | country of registry (P8047), manufacturer (P176), yard number (P617), service entry (P729) | Wikidata, IACS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, ITU MARS, svitzer.com |
 | Portugs Viana | 8117483 | [Q83599635](https://www.wikidata.org/wiki/Q83599635) | MMSI (P587), call sign (P2317), port of registry (P532), operator (P137), owned by (P127), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), country of registry (P8047), manufacturer (P176), service entry (P729), gross tonnage (P1093) | Wikidata, IACS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, ITU MARS, svitzer.com |
-| Riverwijs Emma † | 9600205 | none | all 22 | n/a | IACS, ITU MARS, VesselFinder, svitzer.com † | Wikidata, DNV, RINA, IRS, USCG, EU MRV |
 | Rooke | 8003644 | [Q83641210](https://www.wikidata.org/wiki/Q83641210) | MMSI (P587), call sign (P2317), port of registry (P532), operator (P137), owned by (P127), official name (P1448), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | manufacturer (P176), service entry (P729), gross tonnage (P1093), length (P2043) | Wikidata, IACS, ITU MARS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, svitzer.com |
 | Sanmar Terminal Xv (Wikidata: Svitzer Hermod) | 9788124 | [Q83648486](https://www.wikidata.org/wiki/Q83648486) | MMSI (P587), call sign (P2317), operator (P137), owned by (P127), official name (P1448), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | country of registry (P8047), port of registry (P532), manufacturer (P176), service entry (P729) | Wikidata, IACS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, svitzer.com |
 | Simson | 9054365 | [Q83586645](https://www.wikidata.org/wiki/Q83586645) | MMSI (P587), call sign (P2317), port of registry (P532), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), service entry (P729), length (P2043) | Wikidata, IACS, ABS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, ITU MARS, svitzer.com |
@@ -675,7 +674,7 @@ No page for the IMO number.
 | Statia Glory | 9417995 | [Q85986343](https://www.wikidata.org/wiki/Q85986343) | MMSI (P587), port of registry (P532), operator (P137), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), call sign (P2317), official name (P1448), service entry (P729), gross tonnage (P1093), length (P2043) | Wikidata, IACS, ABS, USCG, VesselFinder | DNV, RINA, IRS, EU MRV, svitzer.com |
 | Statia Reliant | 9417983 | [Q86060167](https://www.wikidata.org/wiki/Q86060167) | MMSI (P587), port of registry (P532), operator (P137), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), call sign (P2317), official name (P1448), service entry (P729), gross tonnage (P1093), length (P2043) | Wikidata, IACS, ABS, USCG, VesselFinder | DNV, RINA, IRS, EU MRV, svitzer.com |
 | Statia Sunrise | 9418004 | [Q85986350](https://www.wikidata.org/wiki/Q85986350) | MMSI (P587), port of registry (P532), operator (P137), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), call sign (P2317), official name (P1448), service entry (P729), gross tonnage (P1093), length (P2043) | Wikidata, ABS, USCG, VesselFinder | IACS, DNV, RINA, IRS, EU MRV, svitzer.com |
-| Stirling Osprey | not identified | none found by name | not checked | not checked | svitzer.com, VesselFinder (name match) | Wikidata (name), IACS (name) |
+| Stirling Osprey | not identified | [Q143571168](https://www.wikidata.org/wiki/Q143571168) | port of registry (P532), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), service entry (P729), gross tonnage (P1093), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, svitzer.com, VesselFinder (name match) | IACS (name) |
 | Svezia | 8521141 | [Q83597442](https://www.wikidata.org/wiki/Q83597442) | MMSI (P587), port of registry (P532), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), call sign (P2317), country of registry (P8047), yard number (P617), service entry (P729), gross tonnage (P1093), length (P2043), draft (P2262) | Wikidata, ITU MARS, VesselFinder | IACS, DNV, RINA, IRS, USCG, EU MRV, svitzer.com |
 | Svitzer Abaco | 9949338 | [Q143566394](https://www.wikidata.org/wiki/Q143566394) | country of registry (P8047), port of registry (P532), operator (P137), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, IACS, USCG, VesselFinder | DNV, RINA, IRS, EU MRV, svitzer.com |
 | Svitzer Abrolhos | 9881275 | [Q143566395](https://www.wikidata.org/wiki/Q143566395) | port of registry (P532), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, IACS, VesselFinder, svitzer.com | DNV, RINA, IRS, USCG, EU MRV |
@@ -709,7 +708,7 @@ No page for the IMO number.
 | Svitzer Bondi | 9735086 | [Q84256993](https://www.wikidata.org/wiki/Q84256993) | MMSI (P587), operator (P137), owned by (P127), official name (P1448), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), call sign (P2317), country of registry (P8047), port of registry (P532), yard number (P617), service entry (P729), gross tonnage (P1093), length (P2043), draft (P2262) | Wikidata, IACS, VesselFinder, svitzer.com | DNV, RINA, IRS, USCG, EU MRV |
 | Svitzer Boodie | 9673953 | [Q117110293](https://www.wikidata.org/wiki/Q117110293) | call sign (P2317), port of registry (P532), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), MMSI (P587), country of registry (P8047), service entry (P729) | Wikidata, IACS, VesselFinder, svitzer.com | DNV, RINA, IRS, USCG, EU MRV |
 | Svitzer Bootle | 9286683 | [Q83631522](https://www.wikidata.org/wiki/Q83631522) | MMSI (P587), call sign (P2317), operator (P137), owned by (P127), official name (P1448), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | port of registry (P532), manufacturer (P176), yard number (P617), service entry (P729), length (P2043) | Wikidata, IACS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, ITU MARS, svitzer.com |
-| Svitzer Boxer | 9577989 | [Q143566415](https://www.wikidata.org/wiki/Q143566415) | MMSI (P587), call sign (P2317), country of registry (P8047), port of registry (P532), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729), gross tonnage (P1093), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, IACS, ITU MARS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, svitzer.com |
+| Svitzer Boxer | 9577989 | [Q143566415](https://www.wikidata.org/wiki/Q143566415) | call sign (P2317), country of registry (P8047), port of registry (P532), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729), gross tonnage (P1093), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, IACS, ITU MARS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, svitzer.com |
 | Svitzer Bristol | 9280005 | [Q143566416](https://www.wikidata.org/wiki/Q143566416) | port of registry (P532), operator (P137), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, IACS, ITU MARS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, svitzer.com |
 | Svitzer Brunel | 9273753 | [Q101854682](https://www.wikidata.org/wiki/Q101854682) | MMSI (P587), call sign (P2317), port of registry (P532), owned by (P127), official name (P1448), vessel class (P289), inception (P571), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), country of registry (P8047), operator (P137), manufacturer (P176), yard number (P617), service entry (P729), gross tonnage (P1093), length (P2043), beam (P2261) | Wikidata, IACS, ITU MARS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, svitzer.com |
 | Svitzer Caldey | 9440887 | [Q143566417](https://www.wikidata.org/wiki/Q143566417) | port of registry (P532), operator (P137), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729), gross tonnage (P1093), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, IACS, ITU MARS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, svitzer.com |
@@ -747,6 +746,7 @@ No page for the IMO number.
 | Svitzer Ellerby | 9185231 | [Q143566444](https://www.wikidata.org/wiki/Q143566444) | port of registry (P532), operator (P137), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, IACS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, ITU MARS, svitzer.com |
 | Svitzer Elmina | 9957086 | [Q143566446](https://www.wikidata.org/wiki/Q143566446) | operator (P137), vessel class (P289), service entry (P729), speed (P2052) | none | Wikidata, IACS, RINA, VesselFinder | DNV, IRS, USCG, EU MRV, svitzer.com |
 | Svitzer Embla | 9898917 | [Q112863309](https://www.wikidata.org/wiki/Q112863309) | MMSI (P587), call sign (P2317), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), gross tonnage (P1093), net tonnage (P2790), length (P2043), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), country of registry (P8047), port of registry (P532), service entry (P729) | Wikidata, IACS, ABS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, svitzer.com |
+| Svitzer Emma † | 9600205 | [Q143571176](https://www.wikidata.org/wiki/Q143571176) | port of registry (P532), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, IACS, ITU MARS, VesselFinder, svitzer.com † | DNV, RINA, IRS, USCG, EU MRV |
 | Svitzer Encantadas | 1070870 | [Q143566447](https://www.wikidata.org/wiki/Q143566447) | operator (P137), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, ABS, VesselFinder | IACS, DNV, RINA, IRS, USCG, EU MRV, ITU MARS, svitzer.com |
 | Svitzer Endeavour | 9355006 | [Q143566448](https://www.wikidata.org/wiki/Q143566448) | port of registry (P532), operator (P137), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, IACS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, ITU MARS, svitzer.com |
 | Svitzer Estelle | 9984144 | [Q143566449](https://www.wikidata.org/wiki/Q143566449) | operator (P137), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729) | none | Wikidata, IACS, BV, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, svitzer.com |
@@ -789,7 +789,7 @@ No page for the IMO number.
 | Svitzer Jamil Darian | 9787869 | [Q143566474](https://www.wikidata.org/wiki/Q143566474) | operator (P137), owned by (P127), vessel class (P289), service entry (P729), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, IACS, ABS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, svitzer.com |
 | Svitzer Joaquim R. | 9840958 | [Q143566475](https://www.wikidata.org/wiki/Q143566475) | operator (P137), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, IACS, ABS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, svitzer.com |
 | Svitzer Jorge D. | 9956238 | [Q143566476](https://www.wikidata.org/wiki/Q143566476) | operator (P137), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, IACS, ABS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, svitzer.com |
-| Svitzer Josephine | 8919219 | [Q143566477](https://www.wikidata.org/wiki/Q143566477) | MMSI (P587), call sign (P2317), country of registry (P8047), port of registry (P532), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, IACS, ITU MARS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, svitzer.com |
+| Svitzer Josephine | 8919219 | [Q143566477](https://www.wikidata.org/wiki/Q143566477) | call sign (P2317), country of registry (P8047), port of registry (P532), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, IACS, ITU MARS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, svitzer.com |
 | Svitzer Jubilee | 9963920 | [Q141256504](https://www.wikidata.org/wiki/Q141256504) | MMSI (P587), call sign (P2317), country of registry (P8047), port of registry (P532), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), service entry (P729), gross tonnage (P1093), net tonnage (P2790), length (P2043), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458) | Wikidata, IACS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, svitzer.com |
 | Svitzer Jupiter | 9878254 | [Q143566478](https://www.wikidata.org/wiki/Q143566478) | operator (P137), vessel class (P289), service entry (P729), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, IACS, ABS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, svitzer.com |
 | Svitzer Kadala | 9768409 | [Q143566480](https://www.wikidata.org/wiki/Q143566480) | port of registry (P532), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, IACS, VesselFinder, svitzer.com | DNV, RINA, IRS, USCG, EU MRV |
@@ -824,7 +824,7 @@ No page for the IMO number.
 | Svitzer Maria | 9526370 | [Q143566502](https://www.wikidata.org/wiki/Q143566502) | port of registry (P532), operator (P137), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, IACS, ITU MARS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, svitzer.com |
 | Svitzer Maria Darian | 9727742 | [Q143566504](https://www.wikidata.org/wiki/Q143566504) | MMSI (P587), call sign (P2317), port of registry (P532), operator (P137), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, IACS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, svitzer.com |
 | Svitzer Marken | 9292890 | [Q52354711](https://www.wikidata.org/wiki/Q52354711) | port of registry (P532), operator (P137), owned by (P127), official name (P1448), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), MMSI (P587), call sign (P2317), country of registry (P8047), manufacturer (P176), yard number (P617), service entry (P729), gross tonnage (P1093), length (P2043) | Wikidata, IACS, USCG, VesselFinder | DNV, RINA, IRS, EU MRV, ITU MARS, svitzer.com |
-| Svitzer Marlin | not identified | none found by name | not checked | not checked | svitzer.com, VesselFinder (name match) | Wikidata (name), IACS (name) |
+| Svitzer Marlin | not identified | [Q143571170](https://www.wikidata.org/wiki/Q143571170) | call sign (P2317), port of registry (P532), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), service entry (P729), gross tonnage (P1093), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, svitzer.com, VesselFinder (name match) | IACS (name) |
 | Svitzer Marloo | 9391737 | [Q85979008](https://www.wikidata.org/wiki/Q85979008) | MMSI (P587), port of registry (P532), operator (P137), owned by (P127), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), call sign (P2317), official name (P1448), manufacturer (P176), service entry (P729), gross tonnage (P1093), length (P2043) | Wikidata, IACS, ITU MARS, VesselFinder, svitzer.com | DNV, RINA, IRS, USCG, EU MRV |
 | Svitzer Marlston | 9920473 | [Q143566505](https://www.wikidata.org/wiki/Q143566505) | port of registry (P532), operator (P137), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, IACS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, svitzer.com |
 | Svitzer Mars | 9292852 | [Q52354703](https://www.wikidata.org/wiki/Q52354703) | operator (P137), owned by (P127), official name (P1448), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), MMSI (P587), call sign (P2317), country of registry (P8047), port of registry (P532), manufacturer (P176), yard number (P617), service entry (P729), gross tonnage (P1093), length (P2043) | Wikidata, IACS, ITU MARS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, svitzer.com |
@@ -862,7 +862,7 @@ No page for the IMO number.
 | Svitzer Olivia | 8806979 | [Q143566528](https://www.wikidata.org/wiki/Q143566528) | port of registry (P532), operator (P137), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, IACS, ITU MARS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, svitzer.com |
 | Svitzer Orfeas | 9965899 | [Q143566529](https://www.wikidata.org/wiki/Q143566529) | operator (P137), vessel class (P289), service entry (P729), speed (P2052) | none | Wikidata, IACS, RINA, VesselFinder | DNV, IRS, USCG, EU MRV, svitzer.com |
 | Svitzer Oryx | 9554341 | [Q143566532](https://www.wikidata.org/wiki/Q143566532) | port of registry (P532), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, IACS, ITU MARS, VesselFinder, svitzer.com | DNV, RINA, IRS, USCG, EU MRV |
-| Svitzer Osprey | not identified | none found by name | not checked | not checked | svitzer.com, VesselFinder (name match) | Wikidata (name), IACS (name) |
+| Svitzer Osprey | not identified | [Q143571171](https://www.wikidata.org/wiki/Q143571171) | port of registry (P532), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), service entry (P729), gross tonnage (P1093), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, svitzer.com, VesselFinder (name match) | IACS (name) |
 | Svitzer Otway | 9679828 | [Q116951970](https://www.wikidata.org/wiki/Q116951970) | MMSI (P587), call sign (P2317), country of registry (P8047), port of registry (P532), operator (P137), owned by (P127), official name (P1448), yard number (P617), vessel class (P289), inception (P571), service entry (P729), gross tonnage (P1093), net tonnage (P2790), length (P2043), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458) | Wikidata, IACS, VesselFinder, svitzer.com | DNV, RINA, IRS, USCG, EU MRV |
 | Svitzer Ouezzane | 1093872 | [Q143566534](https://www.wikidata.org/wiki/Q143566534) | port of registry (P532), operator (P137), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, IACS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, ITU MARS, svitzer.com |
 | Svitzer Pacuare | 9788148 | [Q143566535](https://www.wikidata.org/wiki/Q143566535) | port of registry (P532), operator (P137), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, IACS, ABS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, svitzer.com |
@@ -894,7 +894,7 @@ No page for the IMO number.
 | Svitzer Sahwa (Wikidata: Svitzer Sorrah) | 9765237 | [Q83641799](https://www.wikidata.org/wiki/Q83641799) | MMSI (P587), port of registry (P532), operator (P137), owned by (P127), official name (P1448), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | country of registry (P8047), manufacturer (P176), service entry (P729), gross tonnage (P1093), length (P2043) | Wikidata, IACS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, svitzer.com |
 | Svitzer Santa Clara | 9944118 | [Q143566558](https://www.wikidata.org/wiki/Q143566558) | port of registry (P532), operator (P137), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, IACS, ABS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, svitzer.com |
 | Svitzer Santo Nino | 9965904 | [Q143566561](https://www.wikidata.org/wiki/Q143566561) | port of registry (P532), operator (P137), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, IACS, ABS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, svitzer.com |
-| Svitzer Seara | not identified | none found by name | not checked | not checked | svitzer.com, VesselFinder (name match) | Wikidata (name), IACS (name) |
+| Svitzer Seara | not identified | [Q143571173](https://www.wikidata.org/wiki/Q143571173) | port of registry (P532), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), service entry (P729), gross tonnage (P1093), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, svitzer.com, VesselFinder (name match) | IACS (name) |
 | Svitzer Setimio | 9787871 | [Q143566562](https://www.wikidata.org/wiki/Q143566562) | port of registry (P532), operator (P137), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, IACS, ABS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, svitzer.com |
 | Svitzer Shinas | 9873527 | [Q143566563](https://www.wikidata.org/wiki/Q143566563) | port of registry (P532), operator (P137), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, IACS, ABS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, svitzer.com |
 | Svitzer Shotley | 9366873 | [Q104626689](https://www.wikidata.org/wiki/Q104626689) | MMSI (P587), call sign (P2317), port of registry (P532), operator (P137), owned by (P127), official name (P1448), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), length (P2043), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), country of registry (P8047), service entry (P729), gross tonnage (P1093) | Wikidata, IACS, ITU MARS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, svitzer.com |
@@ -935,7 +935,7 @@ No page for the IMO number.
 | Svitzer Victory | 9193020 | [Q52347401](https://www.wikidata.org/wiki/Q52347401) | operator (P137), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), MMSI (P587), call sign (P2317), country of registry (P8047), port of registry (P532), official name (P1448), service entry (P729), gross tonnage (P1093), length (P2043) | Wikidata, IACS, ITU MARS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, svitzer.com |
 | Svitzer Vidar (Wikidata: R Catalunya) | 9319181 | [Q83582878](https://www.wikidata.org/wiki/Q83582878) | MMSI (P587), call sign (P2317), country of registry (P8047), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), port of registry (P532), service entry (P729), gross tonnage (P1093), length (P2043) | Wikidata, IACS, ITU MARS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, svitzer.com |
 | Svitzer Vision | 9650092 | [Q117109535](https://www.wikidata.org/wiki/Q117109535) | call sign (P2317), port of registry (P532), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), MMSI (P587), country of registry (P8047), service entry (P729) | Wikidata, IACS, VesselFinder, svitzer.com | DNV, RINA, IRS, USCG, EU MRV |
-| Svitzer Warang | 9366689 | [Q143566584](https://www.wikidata.org/wiki/Q143566584) | MMSI (P587), port of registry (P532), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, IACS, ITU MARS, VesselFinder, svitzer.com | DNV, RINA, IRS, USCG, EU MRV |
+| Svitzer Warang | 9366689 | [Q143566584](https://www.wikidata.org/wiki/Q143566584) | port of registry (P532), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, IACS, ITU MARS, VesselFinder, svitzer.com | DNV, RINA, IRS, USCG, EU MRV |
 | Svitzer Waratah | 9667801 | [Q143566585](https://www.wikidata.org/wiki/Q143566585) | port of registry (P532), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, IACS, VesselFinder, svitzer.com | DNV, RINA, IRS, USCG, EU MRV |
 | Svitzer Warden | 9366859 | [Q52377791](https://www.wikidata.org/wiki/Q52377791) | port of registry (P532), operator (P137), owned by (P127), yard number (P617), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), MMSI (P587), call sign (P2317), country of registry (P8047), official name (P1448), manufacturer (P176), service entry (P729), gross tonnage (P1093), length (P2043) | Wikidata, IACS, ITU MARS, VesselFinder | DNV, RINA, IRS, USCG, EU MRV, svitzer.com |
 | Svitzer Warrawee | 9366691 | [Q143566586](https://www.wikidata.org/wiki/Q143566586) | port of registry (P532), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, IACS, ITU MARS, VesselFinder, svitzer.com | DNV, RINA, IRS, USCG, EU MRV |
@@ -956,17 +956,16 @@ No page for the IMO number.
 | Walan † | 8510893 | [Q84255752](https://www.wikidata.org/wiki/Q84255752) | MMSI (P587), operator (P137), owned by (P127), official name (P1448), manufacturer (P176), vessel class (P289), inception (P571), net tonnage (P2790), beam (P2261), powered by (P516), nominal power output (P2109), speed (P2052) | instance of (P31), IMO ship number (P458), call sign (P2317), country of registry (P8047), port of registry (P532), yard number (P617), service entry (P729), gross tonnage (P1093), length (P2043), draft (P2262) | Wikidata, IACS, VesselFinder, svitzer.com † | DNV, RINA, IRS, USCG, EU MRV, ITU MARS |
 | Waree † | 9553921 | [Q143566592](https://www.wikidata.org/wiki/Q143566592) | country of registry (P8047), port of registry (P532), operator (P137), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, IACS, VesselFinder, svitzer.com † | DNV, RINA, IRS, USCG, EU MRV, ITU MARS |
 | Wonga | not identified | likely [Q84255748](https://www.wikidata.org/wiki/Q84255748) | not checked | not checked | svitzer.com, Wikidata (likely), VesselFinder (name match) | IACS (name) |
-| Svitzer Kane | none | none found by name | not checked | not checked | ABS | Wikidata (name), svitzer.com |
-| Statia Navigator | none | none found by name | not checked | not checked | ABS | Wikidata (name), svitzer.com |
+| Svitzer Kane | none | [Q143571181](https://www.wikidata.org/wiki/Q143571181) | country of registry (P8047), port of registry (P532), operator (P137), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, ABS | svitzer.com |
+| Statia Navigator | none | [Q143571183](https://www.wikidata.org/wiki/Q143571183) | port of registry (P532), operator (P137), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729), gross tonnage (P1093), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, ABS | svitzer.com |
 | Statia Victory | none | none found by name | not checked | not checked | ABS | Wikidata (name), svitzer.com |
-| Statia Salute | none | none found by name | not checked | not checked | ABS | Wikidata (name), svitzer.com |
+| Statia Salute | none | [Q143571187](https://www.wikidata.org/wiki/Q143571187) | port of registry (P532), operator (P137), owned by (P127), manufacturer (P176), yard number (P617), vessel class (P289), service entry (P729), gross tonnage (P1093), net tonnage (P2790), draft (P2262), powered by (P516), nominal power output (P2109), speed (P2052) | none | Wikidata, ABS | svitzer.com |
 
 ## Ships without a Wikidata item: what can be filled
 
-11 ships: 1 with an IMO number (P458) and 10 without. Wonga is left out, since it probably has an item. Every value from every source, with its URL, is in `new_item_properties.csv`. The 165 ships with an IMO number got items in batch 95881, and their rows are no longer here.
+2 ships: 0 with an IMO number (P458) and 2 without. Wonga is left out, since it probably has an item. Every value from every source, with its URL, is in `new_item_properties.csv`. Ships that got items in batches 95881 and 95919 are no longer here. These two have neither an IMO nor an MMSI number, so they are left for later.
 
-- **Names without an IMO number:** VesselFinder pages you linked give an MMSI for Mersey, Stirling Osprey, Svitzer Kane, Marlin, Osprey and Seara, so all six can be created. Kane conflicts: VesselFinder calls it a pilot boat under Saint Vincent, Gard a barge under the British Virgin Islands. Marlin's VesselFinder call sign is all digits (461351), which is not a call sign, so it is left out.
-- **Statia barges:** Navigator and Salute have an MMSI, so they can be created. Their operator is marked ‡ because ABS says Svitzer and Vitol Bunkers lists them as its fleet. Gross and net tonnage are the two convention tonnages USCG gives, read as the larger and smaller; Gard agrees for Victory. Length is Vitol Bunkers' LOA (110.51 for Navigator, shown there as "1,10.51m"). US official numbers have no column: see the Statia section above.
+- **Statia barges:** operator is marked ‡ for Victory because ABS says Svitzer and Vitol Bunkers lists it as its fleet. Gross and net tonnage are the two convention tonnages USCG gives, read as the larger and smaller; Gard agrees for Victory. US official numbers have no column: see the Statia section above.
 - The letter after a value is its source: **A** ABS Record, **B** Bureau Veritas, **R** RINA Register Book, **I** IRClass, **M** ITU MARS, **C** IACS class snapshot, **U** US Coast Guard PSIX, **W** svitzer.com, **V** VesselFinder, **S** BalticShipping, **G** Gard, **T** Vitol Bunkers, **P** ShipSpotting, **N** MarineTraffic.
 - *Italic* values (**V**, **S**, **P**, **N**) come only from trackers and photo sites. They are leads and cannot be used as a reference.
 - **‡** means another source gives a different value. Settle it before using the value.
@@ -977,21 +976,21 @@ No page for the IMO number.
 
 | Property | Ships it can be filled for | Of those, tracker only |
 |---|---|---|
-| instance of (P31) | 11 | 7 |
-| MMSI (P587) | 9 | 8 |
-| call sign (P2317) | 10 | 5 |
-| country of registry (P8047) | 11 | 6 |
+| instance of (P31) | 2 | 0 |
+| MMSI (P587) | 0 | 0 |
+| call sign (P2317) | 2 | 0 |
+| country of registry (P8047) | 2 | 0 |
 | port of registry (P532) | 0 | 0 |
-| operator (P137) | 10 | 0 |
+| operator (P137) | 2 | 0 |
 | owned by (P127) | 0 | 0 |
-| official name (P1448) | 11 | 0 |
+| official name (P1448) | 2 | 0 |
 | manufacturer (P176) | 0 | 0 |
-| yard number (P617) | 4 | 0 |
-| inception (P571) | 6 | 1 |
-| gross tonnage (P1093) | 6 | 1 |
-| net tonnage (P2790) | 4 | 0 |
-| length (m) (P2043) | 11 | 7 |
-| beam (m) (P2261) | 11 | 7 |
+| yard number (P617) | 2 | 0 |
+| inception (P571) | 2 | 0 |
+| gross tonnage (P1093) | 2 | 0 |
+| net tonnage (P2790) | 2 | 0 |
+| length (m) (P2043) | 2 | 0 |
+| beam (m) (P2261) | 2 | 0 |
 | draft (m) (P2262) | 0 | 0 |
 | powered by (P516) | 0 | 0 |
 | power (kW) (P2109) | 0 | 0 |
@@ -999,17 +998,8 @@ No page for the IMO number.
 
 | Name | IMO (P458) | instance of (P31) | MMSI (P587) | call sign (P2317) | country of registry (P8047) | port of registry (P532) | operator (P137) | owned by (P127) | official name (P1448) | manufacturer (P176) | yard number (P617) | inception (P571) | gross tonnage (P1093) | net tonnage (P2790) | length (m) (P2043) | beam (m) (P2261) | draft (m) (P2262) | powered by (P516) | power (kW) (P2109) | speed (kn) (P2052) |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Mersey | none | *pilot boat* (V) | *503568900* (V) | *VNZ3396* (V) | *Australia* (V) |  | Svitzer (W) |  | Mersey (W) |  |  |  |  |  | *13* (V) | *3* (V) |  |  |  |  |
-| Riverwijs Emma † | 9600205 | *tugboat* (V) | 503631000 (M) | VHHX (M) | Australia (M) |  | Svitzer † (W) |  | Riverwijs Emma (C) ‡ |  |  | *2012* (V) | *494* (V) |  | *32.55* (V) | *13.20* (V) |  |  |  |  |
 | Statia Factor | none | tank barge (U) |  | WDE9102 (T) | United States (U) |  | Vitol Bunkers (T) |  | Statia Factor (U) |  | 06-2810 (U) | 2009 (U) | 2391 (U) | 1377 (U) | 91.46 (T) | 16.5 (U) |  |  |  |  |
-| Statia Navigator | none | tank barge (U) | *367397330* (N) | WDE7764 (U) | United States (U) |  | Svitzer (A) ‡ |  | Statia Navigator (U) |  | 06-2812 (U) | 2007 (U) | 4249 (U) | 2521 (U) | 110.51 (T) | 18.9 (U) |  |  |  |  |
-| Statia Salute | none | tank barge (U) | *367397350* (P) | WDE7765 (U) | United States (U) |  | Svitzer (A) ‡ |  | Statia Salute (U) |  | 06-2809 (U) | 2008 (U) ‡ | 2391 (U) | 1377 (U) | 91.46 (T) | 16.5 (U) |  |  |  |  |
 | Statia Victory | none | tank barge (U) |  | WDE9520 (T) | United States (U) |  | Svitzer (A) ‡ |  | Statia Victory (U) |  | H-403 (U) | 2009 (U) | 2655 (U) | 1548 (U) | 88.41 (T) | 18.9 (U) |  |  |  |  |
-| Stirling Osprey | none | *tugboat* (V) | *503013030* (V) | *VLW4834* (V) | *Australia* (V) |  | Svitzer (W) |  | Stirling Osprey (W) |  |  |  |  |  | *19* (V) | *6* (V) |  |  |  |  |
-| Svitzer Kane | none | *pilot boat* (V) ‡ | *377023000* (V) | *J8B6623* (V) | *Saint Vincent and the Grenadines* (V) ‡ |  |  |  | SVITZER KANE (A) |  |  | 2017 (G) | 46 (G) |  | *16* (V) | *4* (V) |  |  |  |  |
-| Svitzer Marlin | none | *pilot boat* (V) | *503153540* (V) |  | *Australia* (V) |  | Svitzer (W) |  | Svitzer Marlin (W) |  |  |  |  |  | *17* (V) | *5* (V) |  |  |  |  |
-| Svitzer Osprey | none | *pilot boat* (V) | *503017430* (V) | *VJN4774* (V) | *Australia* (V) |  | Svitzer (W) |  | Svitzer Osprey (W) |  |  |  |  |  | *16* (V) | *5* (V) |  |  |  |  |
-| Svitzer Seara | none | *pilot boat* (V) | *503048810* (V) | *VZTO* (V) | *Australia* (V) |  | Svitzer (W) |  | Svitzer Seara (W) |  |  |  |  |  | *17* (V) | *5* (V) |  |  |  |  |
 
 ## Data files
 
