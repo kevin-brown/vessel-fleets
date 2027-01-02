@@ -463,14 +463,6 @@ The search results give only name, class number, IMO number and type, so each sh
 | Statia Victory | none | 09212123 | operator | none |
 | Svitzer Kane | none | 17272473 | name; owner | none |
 
-### Bureau Veritas (1 ship)
-
-Its search returned server errors to scripted requests. There is no per-ship link, so search by IMO. Open each ship's full record. Svitzer Thames did not come up in your "Svitzer" search, so BV may no longer class it.
-
-| Name | IMO | Link |
-|---|---|---|
-| Svitzer Thames | 9795804 | [open](https://marine-offshore.bureauveritas.com/bv-fleet) |
-
 ### ITU MARS (nothing left to search)
 
 Every IMO number has been searched, and so have the names with no IMO number, by name (2027-01-02, one request every 20 seconds).
