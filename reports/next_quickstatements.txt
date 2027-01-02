@@ -4,3 +4,7 @@ Q83648486|P587|"219022265"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/7
 Q85986343|P587|"538003938"|P585|+2015-00-00T00:00:00Z/9|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/337053"|S1476|en:"ITU MARS ship station: Statia Glory (IMO 9417995)"|S813|+2027-01-02T00:00:00Z/11
 Q86060167|P587|"538003903"|P585|+2015-00-00T00:00:00Z/9|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/336995"|S1476|en:"ITU MARS ship station: Statia Reliant (IMO 9417983)"|S813|+2027-01-02T00:00:00Z/11
 Q85986350|P587|"538003984"|P585|+2015-00-00T00:00:00Z/9|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/338527"|S1476|en:"ITU MARS ship station: Statia Sunrise (IMO 9418004)"|S813|+2027-01-02T00:00:00Z/11
+Q83637603|P587|"249005000"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/574618"|S1476|en:"ITU MARS ship station: Svitzer Amstel (IMO 9771133)"|S813|+2027-01-02T00:00:00Z/11
+Q83640112|P587|"235108268"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1051875"|S1476|en:"ITU MARS ship station: Svitzer Bargate (IMO 9701970)"|S813|+2027-01-02T00:00:00Z/11
+Q83642047|P587|"235113128"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1051882"|S1476|en:"ITU MARS ship station: Svitzer Deben (IMO 9695585)"|S813|+2027-01-02T00:00:00Z/11
+Q114993152|P587|"710005040"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1954701"|S1476|en:"ITU MARS ship station: Svitzer Elias D (IMO 9840946)"|S813|+2027-01-02T00:00:00Z/11
