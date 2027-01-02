@@ -1,2 +1,6 @@
 Q85986334|P587|"538003879"|P585|+2015-00-00T00:00:00Z/9|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/337006"|S1476|en:"ITU MARS ship station: Statia Express (IMO 9417971)"|S813|+2027-01-02T00:00:00Z/11
 Q83643127|P587|"235096265"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/1012932"|S1476|en:"ITU MARS ship station: Lomax (IMO 9657832)"|S813|+2027-01-02T00:00:00Z/11
+Q83648486|P587|"219022265"|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/712629"|S1476|en:"ITU MARS ship station: Svitzer Hermod (IMO 9788124)"|S813|+2027-01-02T00:00:00Z/11
+Q85986343|P587|"538003938"|P585|+2015-00-00T00:00:00Z/9|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/337053"|S1476|en:"ITU MARS ship station: Statia Glory (IMO 9417995)"|S813|+2027-01-02T00:00:00Z/11
+Q86060167|P587|"538003903"|P585|+2015-00-00T00:00:00Z/9|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/336995"|S1476|en:"ITU MARS ship station: Statia Reliant (IMO 9417983)"|S813|+2027-01-02T00:00:00Z/11
+Q85986350|P587|"538003984"|P585|+2015-00-00T00:00:00Z/9|S854|"https://mmsapp.itu.int/mmsapp/shipstation/one/338527"|S1476|en:"ITU MARS ship station: Statia Sunrise (IMO 9418004)"|S813|+2027-01-02T00:00:00Z/11
