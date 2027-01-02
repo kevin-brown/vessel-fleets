@@ -1,6 +1,0 @@
-Q83583085|P587|"235067987"|S854|"https://www.vesselfinder.com/vessels/details/9221097"|S1476|en:"VesselFinder: COSCO Shanghai (IMO 9221097)"|S813|+2027-01-02T00:00:00Z/11
-Q83575554|P587|"235068025"|S854|"https://www.vesselfinder.com/vessels/details/9246396"|S1476|en:"VesselFinder: COSCO Antwerp (IMO 9246396)"|S813|+2027-01-02T00:00:00Z/11
-Q83632012|P587|"413063000"|S854|"https://www.vesselfinder.com/vessels/details/9262132"|S1476|en:"VesselFinder: Xin Nan Tong (IMO 9262132)"|S813|+2027-01-02T00:00:00Z/11
-Q83651939|P587|"477858800"|S854|"https://www.vesselfinder.com/vessels/details/9731913"|S1476|en:"VesselFinder: Cosco Shipping Danube (IMO 9731913)"|S813|+2027-01-02T00:00:00Z/11
-Q143123690|P587|"477286200"|S854|"https://www.vesselfinder.com/vessels/details/9785770"|S1476|en:"VesselFinder: COSCO Shipping Orchid (IMO 9785770)"|S813|+2027-01-02T00:00:00Z/11
-Q143123651|P587|"477145900"|S854|"https://www.vesselfinder.com/vessels/details/9945904"|S1476|en:"VesselFinder: COSCO Shipping Carnation (IMO 9945904)"|S813|+2027-01-02T00:00:00Z/11
