@@ -919,6 +919,218 @@ No page for the IMO number.
 | Statia Victory | none | none found by name | not checked | not checked | ABS | Wikidata (name), svitzer.com |
 | Statia Salute | none | none found by name | not checked | not checked | ABS | Wikidata (name), svitzer.com |
 
+## Ships without a Wikidata item: what can be filled
+
+175 ships: 165 with an IMO number (P458) and 10 without. Wonga is left out, since it probably has an item. Every value from every source, with its URL, is in `new_item_properties.csv`.
+
+- The letter after a value is its source: **A** ABS Record, **B** Bureau Veritas, **R** RINA Register Book, **I** IRClass, **M** ITU MARS, **C** IACS class snapshot, **U** US Coast Guard PSIX, **W** svitzer.com, **V** VesselFinder, **S** BalticShipping.
+- *Italic* values (**V**, **S**) come only from trackers. They are leads and cannot be used as a reference.
+- **‡** means another source gives a different value. Settle it before using the value.
+- **†** is an unconfirmed match on the name alone. For operator (P137), **W** means a port page lists that name; a Svitzer name by itself is not counted.
+- Owner (P127) is the registered owner as the source gives it. The review rules skip leasing and single-ship companies, so check each one before adding it.
+- Values the report marks as wrong are left out. Check the two call signs marked ‡ for Bolbok and Karsada: they look left over from the Saint Vincent flag.
+- **Not filled for any ship:** vessel class (P289) and service entry (P729). Speed (P2052) from ABS covers only Hanne, Isabela and Meridian; other ABS screenshots may show a speed I did not copy.
+
+| Property | Ships it can be filled for | Of those, tracker only |
+|---|---|---|
+| instance of (P31) | 164 | 89 |
+| MMSI (P587) | 159 | 121 |
+| call sign (P2317) | 162 | 91 |
+| country of registry (P8047) | 159 | 80 |
+| port of registry (P532) | 38 | 0 |
+| operator (P137) | 47 | 0 |
+| owned by (P127) | 42 | 0 |
+| official name (P1448) | 175 | 0 |
+| manufacturer (P176) | 37 | 0 |
+| yard number (P617) | 38 | 0 |
+| inception (P571) | 164 | 126 |
+| gross tonnage (P1093) | 164 | 106 |
+| net tonnage (P2790) | 34 | 0 |
+| length (m) (P2043) | 164 | 126 |
+| beam (m) (P2261) | 164 | 127 |
+| draft (m) (P2262) | 21 | 0 |
+| powered by (P516) | 8 | 0 |
+| power (kW) (P2109) | 8 | 0 |
+| speed (kn) (P2052) | 7 | 0 |
+
+| Name | IMO (P458) | instance of (P31) | MMSI (P587) | call sign (P2317) | country of registry (P8047) | port of registry (P532) | operator (P137) | owned by (P127) | official name (P1448) | manufacturer (P176) | yard number (P617) | inception (P571) | gross tonnage (P1093) | net tonnage (P2790) | length (m) (P2043) | beam (m) (P2261) | draft (m) (P2262) | powered by (P516) | power (kW) (P2109) | speed (kn) (P2052) |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Baraka 6 | 9380128 | *tugboat* (V) | *471251000* (V) | *A6E2829* (V) | *United Arab Emirates* (V) |  |  |  | BARAKA 6 (C) |  |  | *2006* (V) | *171* (V) |  | *31.00* (V) | *7.50* (V) |  |  |  |  |
+| Barunga † | 9277606 | *tugboat* (V) | 503090600 (M) | VNFS (M) | Australia (M) |  | Svitzer † (W) |  | BARUNGA (C) |  |  | *2003* (V) | *243* (V) |  | *24.55* (V) | *11.50* (V) |  |  |  |  |
+| Casa Chail | 9380130 | *tugboat* (V) | *511102116* (V) | *T8A5656* (V) | *Palau* (V) |  |  |  | Casa Chail (C) ‡ |  |  | *2006* (V) | *171* (V) |  | *31.00* (V) | *7.50* (V) |  |  |  |  |
+| Dy Pentagon | 9385283 | tugboat (B) |  |  | South Korea (B) | Yeosu (B) |  | DONGYANG CO., LTD. (B) | DY PENTAGON (B) | Guangzhou Panyu Lingshan Shipyard Co., Ltd (B) | LS143 (B) | 2006-11-15 (B) | 499 (B) | 149 (B) | 45 (B) | 11 (B) | 3.4 (B) | diesel engine (CATERPILLAR Inc.) (B) | 2610 (B) | 12.05 (B) |
+| Elwing † | 9553919 | *tugboat* (V) | *503702600* (V) | *VJN4092* (V) |  |  | Svitzer † (W) |  | ELWING (C) |  |  | *2012* (V) | *250* (V) |  | *24.47* (V) | *11.33* (V) |  |  |  |  |
+| Isla Popa | 1073236 | tugboat (A) | *352006039* (V) | HOA7547 (A) | Panama (A) | Panama (A) |  | SVITZER PANAMA INC. (A) | ISLA POPA (A) | Eregli Gemi Insa Sanayi Ve Ticaret A.S. (A) | ER174 (A) | 2025-08-29 (A) | 392 (A) | 117 (A) | 25.9 (A) | 12.8 (A) |  |  |  |  |
+| Isla Uva | 1073224 | tugboat (A) | *352006038* (V) | HOA7545 (A) | Panama (A) | Panama (A) |  | SVITZER PANAMA INC. (A) | ISLA UVA (A) | Eregli Gemi Insa Sanayi Ve Ticaret A.S. (A) | ER173 (A) | 2025-08-28 (A) | 392 (A) ‡ | 117 (A) | 25.9 (A) | 12.8 (A) |  |  |  |  |
+| Lynx | 9804045 | tugboat (A) | *244150566* (V) | PCNA (A) | Netherlands (A) | Delfzijl (A) |  | SVITZER NETHERLANDS B.V. (A) | LYNX (A) | Damen Song Cam Shipyard (A) | 513506 (A) | 2018-01-12 (A) | 293 (A) | 87 (A) | 28.67 (A) | 9.8 (A) | 3.7 (A) |  |  |  |
+| Mataranka † | 9366914 | *tugboat* (V) | 503544000 (M) | *VJSH* (V) | Australia (M) |  | Svitzer † (W) |  | MATARANKA (C) |  |  | *2007* (V) | *250* (V) |  | *24.47* (V) | *11.33* (V) |  |  |  |  |
+| Megalochari VII | 9354985 | tugboat (B) | *241527000* (V) | SVA7807 (B) | Greece (B) | Piraeus (B) |  | DOLPHIN I MARITIME COMPANY (B) | MEGALOCHARI VII (B) |  | 508 (B) | *2006* (V) | 436 (B) | 130 (B) | 30.8 (B) | 11 (B) | 5.12 (B) | diesel engine (NIGATA POWER SYSTEM Co. Ltd.) (B) | 3676 (B) | 12.5 (B) |
+| Mersey | none |  |  |  |  |  | Svitzer (W) |  | Mersey (W) |  |  |  |  |  |  |  |  |  |  |  |
+| Patriot | 9412189 | tugboat (A) |  | 4LRI (A) | Georgia (A) | Poti (A) |  | SVITZER GEORGIA LLC (A) | PATRIOT (A) | Damen Shipbuilding & Cooperation B.V. (A) | 509813 (A) | 2008-03-01 (A) | 186 (A) |  | 26.16 (A) | 7.94 (A) |  |  |  |  |
+| Pb Darling † | 9389801 | *tugboat* (V) | *503226300* (V) | *VKV7143* (V) | *Australia* (V) |  | Svitzer † (W) |  | PB DARLING (C) |  |  | *2008* (V) | *298* (V) |  | *24.00* (V) | *10.00* (V) |  |  |  |  |
+| Portgarth | 9067685 | tugboat (A) | *213447000* (V) | 4LSL2 (A) | Georgia (A) | Poti (A) |  | SVITZER GEORGIA LLC (A) | PORTGARTH (A) | Damen Shipbuilding & Cooperation B.V. (A) | 7901 (A) | 1995-03-28 (A) | 262 (A) |  | 30.7 (A) | 10.04 (A) |  |  |  |  |
+| Sl Daintree † | 9530474 | *tugboat* (V) | *503384100* (V) | *VJN3445* (V) | *Australia* (V) |  | Svitzer † (W) |  | SL DAINTREE (C) |  |  | *2010* (V) | *250* (V) |  | *24.55* (V) | *11.49* (V) |  |  |  |  |
+| Sl Endeavour † | 9530486 | *tugboat* (V) | *503384200* (V) | *VJN3446* (V) | *Australia* (V) |  | Svitzer † (W) |  | SL ENDEAVOUR (C) |  |  | *2010* (V) | *250* (V) |  | *24.55* (V) | *11.49* (V) |  |  |  |  |
+| Sl Murrumbidgee † | 9530503 | *tugboat* (V) | 503384400 (M) | VJN3448 (M) | Australia (M) |  | Svitzer † (W) |  | SL MURRUMBIDGEE (C) ‡ |  |  | *2010* (V) | *250* (V) |  | *24.00* (V) | *11.00* (V) |  |  |  |  |
+| Sprightly † | 9654139 | *tugboat* (V) | *503778700* (V) | *VNJ4295* (V) | *Australia* (V) |  | Svitzer † (W) |  | SPRIGHTLY (C) |  |  | *2013* (V) | *146* (V) |  | *21.19* (V) | *9.43* (V) |  |  |  |  |
+| Statia Navigator | none |  |  |  |  |  | Svitzer (A) |  | STATIA NAVIGATOR (A) |  |  |  |  |  |  |  |  |  |  |  |
+| Statia Salute | none |  |  |  |  |  | Svitzer (A) |  | STATIA SALUTE (A) |  |  |  |  |  |  |  |  |  |  |  |
+| Statia Victory | none |  |  |  |  |  | Svitzer (A) |  | STATIA VICTORY (A) |  |  |  |  |  |  |  |  |  |  |  |
+| Stirling Osprey | none |  |  |  |  |  | Svitzer (W) |  | Stirling Osprey (W) |  |  |  |  |  |  |  |  |  |  |  |
+| Svitzer Abaco | 9949338 | *tugboat* (V) | *378113846* (V) | *ZJL2966* (V) | *Virgin Islands* (V) |  |  |  | SVITZER ABACO (C) |  |  | *2022* (V) | *263* (V) |  | *23* (V) | *12* (V) |  |  |  |  |
+| Svitzer Abrolhos | 9881275 | *tugboat* (V) | *503658000* (V) | *VMKL* (V) | *Australia* (V) |  | Svitzer (W) |  | SVITZER ABROLHOS (C) |  |  | *2020* (V) | *443* (V) |  | *27.60* (V) | *12.60* (V) |  |  |  |  |
+| Svitzer Adira | 9788112 | *tugboat* (V) | *232008120* (V) | *MBAX8* (V) | *United Kingdom* (V) |  |  |  | SVITZER ADIRA (C) |  |  | *2016* (V) | *461* (V) |  | *28.20* (V) | *12.60* (V) |  |  |  |  |
+| Svitzer Al Safliya | 9380116 | *tugboat* (V) | *657996050* (V) | *5NA2058* (V) |  |  |  |  | Svitzer Al Safliya (C) ‡ |  |  | *2006* (V) | *171* (V) |  | *31.00* (V) | *7.50* (V) |  |  |  |  |
+| Svitzer Aplaya | 9944106 | *tugboat* (V) | *503174210* (V) | *VMMN* (V) | *Australia* (V) |  |  |  | SVITZER APLAYA (C) |  |  | *2022* (V) | *433* (V) |  | *29* (V) | *13* (V) |  |  |  |  |
+| Svitzer Arthur | 9956226 | tugboat (A) | *710006194* (V) | PU7599 (A) | Brazil (A) | Rio de Janeiro (A) |  | SVITZER BRASIL SERVICOS MARITIMOS LTDA. (A) | SVITZER ARTHUR (A) | Estaleiro Rio Maguari S/A (A) | 2097 (A) | 2023-04-26 (A) | 298 (A) | 89 (A) | 23.2 (A) | 11.4 (A) |  |  |  |  |
+| Svitzer Atanásio | 9956240 | tugboat (A) | *710006712* (V) | PU8149 (A) | Brazil (A) | Rio de Janeiro (A) |  |  | SVITZER ATANÁSIO (A) ‡ | Estaleiro Rio Maguari S/A (A) | 2099 (A) | 2023-08-22 (A) | 298 (A) | 89 (A) | 23.2 (A) | 11.4 (A) |  |  |  |  |
+| Svitzer Avon | 9788162 | tugboat (A) | *232011021* (V) | MBUT4 (A) | United Kingdom (A) | Bristol (A) |  | SVITZER EUROMED BV (A) | SVITZER AVON (A) | Sanmar Denizcilik Makina Ve Ticaret A.S. (A) | 89 (A) | 2017-07-18 (A) | 461 (A) | 138 (A) | 28.2 (A) | 12.6 (A) | 4.011 (A) |  |  |  |
+| Svitzer Babitonga | 9997414 | tugboat (A) | *710007272* (V) | PU8675 (A) | Brazil (A) | Recife (A) |  | SVITZER BRASIL SERVICOS MARITIMOS LTDA. (A) | SVITZER BABITONGA (A) | Estaleiro Rio Maguari S/A (A) | 2137 (A) | 2024-04-23 (A) | 298 (A) | 89 (A) | 23.2 (A) | 11.4 (A) |  |  |  |  |
+| Svitzer Balder | 1101148 | tugboat (A) | 231924000 (M) | OZ2241 (A) | Faroe Islands (A) ‡ | Hosvik (A) |  | P/F SVITZER FAROE ISLANDS (A) | SVITZER BALDER (A) | Uzmar Gemi Insa San. Ve Tic. As (A) | 199 (A) | 2026-07-03 (A) | 812 (A) | 243 (A) | 34.9 (A) | 15.5 (A) |  |  |  |  |
+| Svitzer Barka | 9873876 | tugboat (A) | *461001039* (V) | *A4FA7* (V) | Oman (A) | Suhar (A) |  | SVITZER SOHAR LLC (A) | SVITZER BARKA (A) | Sanmar Denizcilik Mak.Ve Tic.A.S. Shipyard (A) | 194 (A) | 2020-01-14 (A) | 288 (A) | 86 (A) | 22.4 (A) | 10.84 (A) | 3.22 (A) |  |  |  |
+| Svitzer Barracuda | 9627198 | *tugboat* (V) | *376236000* (V) | *J8B6147* (V) | *Saint Vincent and the Grenadines* (V) |  |  |  | SVITZER BARRACUDA (C) |  |  | *2011* (V) | *340* (V) |  | *29.00* (V) | *10.50* (V) |  |  |  |  |
+| Svitzer Barrington | 1022627 | *tugboat* (V) | 503185060 (M) | VKAP (M) | Australia (M) |  |  |  | SVITZER BARRINGTON (C) |  |  | *2025* (V) | *494* (V) |  | *32* (V) | *13* (V) |  |  |  |  |
+| Svitzer Bass | 9783100 | *tugboat* (V) | *503052640* (V) | *VMMP* (V) | *Australia* (V) |  | Svitzer (W) |  | SVITZER BASS (C) |  |  | *2017* (V) | *299* (V) |  | *24.74* (V) | *12.00* (V) |  |  |  |  |
+| Svitzer Beata | 9760835 | *tugboat* (V) | *327801010* (V) | *HI-AA37* (V) | *Dominica* (V) |  |  |  | SVITZER BEATA (C) |  |  | *2016* (V) | *299* (V) |  | *24.85* (V) | *12.00* (V) |  |  |  |  |
+| Svitzer Bilby | 9965150 | *tugboat* (V) | *503153030* (V) | *VMMX* (V) | *Australia* (V) |  | Svitzer (W) |  | SVITZER BILBY (C) |  |  | *2023* (V) | *433* (V) |  | *29* (V) | *13* (V) |  |  |  |  |
+| Svitzer Bolbok | 9950155 | tugboat (A) | *548401700* (V) | J8B6391 (A) ‡ | Philippines (A) | Manila (A) |  | SVITZER BAHRAIN W.L.L (A) | SVITZER BOLBOK (A) | Cheoy Lee Shipyards Limited (A) | 5234 (A) | 2022-12-07 (A) | 433 (A) | 129 (A) | 28.4 (A) | 12.98 (A) |  |  |  |  |
+| Svitzer Boxer | 9577989 | tugboat (M) | 235076759 (M) ‡ | 2CXR4 (M) ‡ | United Kingdom (M) ‡ |  |  | MRS OSPREY SHIPPING SUSAN LIVELY (M) | SVITZER BOXER (C) ‡ |  |  | *2010* (V) | 142 (M) ‡ |  | *23.00* (V) | *8.00* (V) |  |  |  |  |
+| Svitzer Bristol | 9280005 | tugboat (M) | 235011376 (M) | MAPN5 (M) | United Kingdom (M) |  |  |  | SVITZER BRISTOL (C) |  |  | *2003* (V) | 366 (M) |  | *20.00* (V) | *6.00* (V) |  |  |  |  |
+| Svitzer Caldey | 9440887 | tugboat (M) | 235068112 (M) | 2BPD3 (M) | United Kingdom (M) |  |  |  | SVITZER CALDEY (C) |  |  | *2009* (V) | 686 (M) ‡ |  | *34.00* (V) | *15.00* (V) |  |  |  |  |
+| Svitzer Cassino | 1070868 | tugboat (A) | *710400082* (V) | PV5103 (A) ‡ | Brazil (A) | Rio de Janeiro (A) |  | SVITZER BRASIL SERVICOS MARITIMOS LTDA. (A) | SVITZER CASSINO (A) | Estaleiro Rio Maguari S/A (A) | 2167 (A) | 2026-02-19 (A) | 298 (A) | 89 (A) | 23.2 (A) | 11.4 (A) |  |  |  |  |
+| Svitzer Castle | 9316397 | tugboat (M) | 235023043 (M) | MGVY3 (M) | United Kingdom (M) |  |  |  | SVITZER CASTLE (C) |  |  | *2005* (V) | 374 (M) |  | *32.50* (V) | *10.64* (V) |  |  |  |  |
+| Svitzer Catuan I | 9788253 | tugboat (A) |  | HI-AA34 (A) | Dominican Republic (A) | Boca Chica (A) |  | CAUCEDO MARINE SERVICE S.A (A) | SVITZER CATUAN I (A) ‡ | Sanmar Denizcilik Makina Ve Ticaret A.S. (A) | 108 (A) | 2016-10-17 (A) | 312 (A) | 94 (A) | 24.4 (A) | 11.25 (A) | 3.05 (A) |  |  |  |
+| Svitzer Cestos | 9334650 | *tugboat* (V) | *636083813* (V) | *6ZAA6* (V) |  |  |  |  | SVITZER CESTOS (C) |  |  | *2004* (V) | *318* (V) |  | *28.00* (V) | *9.80* (V) |  |  |  |  |
+| Svitzer Chemul | 9324409 | *tugboat* (V) | *345090020* (V) | *XCEP3* (V) | *Mexico* (V) |  |  |  | SVITZER CHEMUL (C) |  |  | *2004* (V) | *318* (V) |  | *28.00* (V) | *9.81* (V) |  |  |  |  |
+| Svitzer Chirripo | 9788136 | tugboat (A) | *376256000* (V) | J8B6604 (A) | Saint Vincent and the Grenadines (A) | Kingstown (A) |  | SVITZER AMERICAS LTD (A) | SVITZER CHIRRIPO (A) ‡ | Sanmar Denizcilik Makina Ve Ticaret A.S. (A) | 86 (A) | 2017-02-08 (A) | 461 (A) | 138 (A) | 28.2 (A) | 12.6 (A) | 4.011 (A) |  |  |  |
+| Svitzer Chittagong | 9843493 | *tugboat* (V) | *372529000* (V) | *3EBK3* (V) | *Panama* (V) |  |  |  | SVITZER CHITTAGONG (C) |  |  | *2018* (V) | *246* (V) |  | *36.00* (V) | *7.60* (V) |  |  |  |  |
+| Svitzer Colmslie | 9366885 | *tugboat* (V) | *503194500* (V) | *VJN3166* (V) | *Australia* (V) |  | Svitzer (W) |  | SVITZER COLMSLIE (C) |  |  | *2007* (V) | *250* (V) |  | *24.47* (V) | *11.33* (V) |  |  |  |  |
+| Svitzer Copacabana | 1070856 | tugboat (A) | *710400189* (V) | PV4164 (A) | Brazil (A) | Salvador (A) |  | SVITZER BRASIL SERVICOS MARITIMOS LTDA. (A) | SVITZER COPACABANA (A) | Estaleiro Rio Maguari S/A (A) | 2166 (A) | 2025-12-16 (A) | 298 (A) | 89 (A) | 23.2 (A) | 11.4 (A) |  |  |  |  |
+| Svitzer Damka | 9300738 | *tugboat* (V) | *701006702* (V) | *LW3341* (V) | *Argentina* (V) |  |  |  | SVITZER DAMKA (C) |  |  | *2004* (V) | *397* (V) |  | *32.00* (V) | *11.00* (V) |  |  |  |  |
+| Svitzer Delta | 9314337 | *tugboat* (V) | *622166804* (V) | *6ADY* (V) | *Egypt* (V) |  |  |  | SVITZER DELTA (C) |  |  | *2005* (V) | *439* (V) |  | *31.92* (V) | *10.54* (V) |  |  |  |  |
+| Svitzer Dhaka | 9820556 | *tugboat* (V) | *563043100* (V) | *9V5808* (V) | *Singapore* (V) |  |  |  | SVITZER DHAKA (C) |  |  | *2017* (V) | *492* (V) |  | *32.00* (V) | *12.80* (V) |  |  |  |  |
+| Svitzer Dorado | 9965162 | *tugboat* (V) | *503155260* (V) | *VMNE* (V) | *Australia* (V) |  | Svitzer (W) |  | SVITZER DORADO (C) |  |  | *2023* (V) | *433* (V) |  | *28* (V) | *13* (V) |  |  |  |  |
+| Svitzer Dragon | 9965174 | *tugboat* (V) | *503155250* (V) | *VMNF* (V) | *Australia* (V) |  | Svitzer (W) |  | SVITZER DRAGON (C) |  |  | *2023* (V) | *433* (V) |  | *28* (V) | *13* (V) |  |  |  |  |
+| Svitzer Dugite | 9768411 | *tugboat* (V) | *503000106* (V) | *VZTJ* (V) | *Australia* (V) |  | Svitzer (W) |  | SVITZER DUGITE (C) |  |  | *2016* (V) | *678* (V) |  | *33.30* (V) | *13.00* (V) |  |  |  |  |
+| Svitzer Eduardo | 9840960 | tugboat (A) | *710003194* (V) | PU3506 (A) | Brazil (A) | Santos (A) |  |  | SVITZER EDUARDO (A) | Detroit Brasil Ltda (A) | C-406 (A) | 2018-12-11 (A) | 478 (A) | 143 (A) | 32 (A) | 11.6 (A) | 4.344 (A) |  |  |  |
+| Svitzer Edwina | 8806981 | *tugboat* (V) | 503636000 (M) | VNWT (M) | Australia (M) |  | Svitzer (W) |  | SVITZER EDWINA (C) |  |  | *1989* (V) | *472* (V) |  | *33.00* (V) | *10.90* (V) |  |  |  |  |
+| Svitzer Elbeheira | 9314325 | *tugboat* (V) | *622166801* (V) | *6ADZ* (V) | *Egypt* (V) |  |  |  | SVITZER ELBEHEIRA (C) |  |  | *2005* (V) | *439* (V) |  | *31.92* (V) | *10.54* (V) |  |  |  |  |
+| Svitzer Elizabeth | 9965136 | *tugboat* (V) | *232048132* (V) | *MAXB4* (V) | *United Kingdom* (V) |  |  |  | SVITZER ELIZABETH (C) |  |  | *2023* (V) | *499* (V) |  | *32* (V) | *14* (V) |  |  |  |  |
+| Svitzer Ellerby | 9185231 | *tugboat* (V) | *232003503* (V) | *MYSV5* (V) | *United Kingdom* (V) |  |  |  | SVITZER ELLERBY (C) |  |  | *1998* (V) | *267* (V) |  | *29.70* (V) | *9.60* (V) |  |  |  |  |
+| Svitzer Elmina | 9957086 | tugboat (R) | *241888000* (V) | SVB4398 (R) | Greece (R) | Piraeus (R) |  | SVITZER HELLAS MARITIME COMPANY (R) | SVITZER ELMINA (R) | Eregli Gemi Insaa San. Ve Tic. A.S. (R) | 111 (R) | 2023 (R) | 434 (R) | 130 (R) | 28.4 (R) | 13 (R) | 4.175 (R) | diesel engine (MTU) (R) | 5120 (R) |  |
+| Svitzer Emma | none |  |  |  |  |  | Svitzer (W) |  | Svitzer Emma (W) |  |  |  |  |  |  |  |  |  |  |  |
+| Svitzer Encantadas | 1070870 | tugboat (A) | *710400798* (V) | PYZF (A) | Brazil (A) | Rio de Janeiro (A) |  | SVITZER BRASIL SERVICOS MARITIMOS LTDA. (A) | SVITZER ENCANTADAS (A) | Estaleiro Rio Maguari S/A (A) | 2168 (A) | 2026-09-25 (A) | 298 (A) | 89 (A) | 23.2 (A) | 11.4 (A) |  |  |  |  |
+| Svitzer Endeavour | 9355006 | *tugboat* (V) | *701006709* (V) | *LW3345* (V) | *Argentina* (V) |  |  |  | SVITZER ENDEAVOUR (C) |  |  | *2006* (V) | *412* (V) |  | *31.34* (V) | *11.02* (V) |  |  |  |  |
+| Svitzer Estelle | 9984144 | tugboat (B) | *232052057* (V) | MOOL2 (B) | United Kingdom (B) | Middlesbrough (B) |  | Svitzer Marine Limited (B) | SVITZER ESTELLE (B) | Uzmar Gemi Insa San. Ve Tic. A.S. (B) | 155 (B) | 2023-11-17 (B) | 499 (B) | 149 (B) | 32 (B) | 13.2 (B) | 6.13 (B) | diesel engine (CATERPILLAR Inc.) (B) | 5050 (B) | 12 (B) |
+| Svitzer Eureka | 9783083 | *tugboat* (V) | *503049120* (V) | *VZSM* (V) | *Australia* (V) |  | Svitzer (W) |  | SVITZER EUREKA (C) |  |  | *2016* (V) | *299* (V) |  | *24.74* (V) | *12.00* (V) |  |  |  |  |
+| Svitzer Evros | 9957098 | tugboat (R) | *241887000* (V) | SVB4397 (R) | Greece (R) | Piraeus (R) |  | SVITZER HELLAS MARITIME COMPANY (R) | SVITZER EVROS (R) | Eregli Gemi Insaa San. Ve Tic. A.S. (R) | 112 (R) | 2023 (R) | 434 (R) | 130 (R) | 28.4 (R) | 13 (R) | 4.175 (R) | diesel engine (MTU) (R) | 5120 (R) |  |
+| Svitzer Ferriby | 9277618 | tugboat (M) | 235025323 (M) | MHMR3 (M) | United Kingdom (M) |  |  |  | SVITZER FERRIBY (C) |  |  | *2005* (V) | 207 (M) |  | *24.55* (V) | *11.50* (V) |  |  |  |  |
+| Svitzer Freeport | 9681027 | *tugboat* (V) | *375385000* (V) | *J8B6773* (V) | *Saint Vincent and the Grenadines* (V) |  |  |  | SVITZER FREEPORT (C) |  |  | *2015* (V) | *268* (V) |  | *24.00* (V) | *11.00* (V) |  |  |  |  |
+| Svitzer Ganges | 9756468 | *tugboat* (V) | *232007488* (V) | *MAW08* (V) | *United Kingdom* (V) |  |  |  | SVITZER GANGES (C) |  |  | *2016* (V) | *492* (V) |  | *32.00* (V) | *12.80* (V) |  |  |  |  |
+| Svitzer Gelliswick | 9412373 | *tugboat* (V) | 235063849 (M) | 2AXZ5 (M) | United Kingdom (M) |  |  |  | SVITZER GELLISWICK (C) |  |  | *2008* (V) | 491 (M) ‡ |  | *32.60* (V) | *12.10* (V) |  |  |  |  |
+| Svitzer Genaro | 9819636 | tugboat (A) |  | PPYB (A) | Brazil (A) | Santos (A) |  | SVITZER BRASIL SERVICOS MARITIMOS LTDA. (A) | SVITZER GENARO (A) | Detroit Brasil Ltda (A) | C-401 (A) | 2017-11-27 (A) | 478 (A) | 143 (A) | 32 (A) | 11.6 (A) | 3.984 (A) |  |  |  |
+| Svitzer Grand Bahama | 9359430 | *tugboat* (V) | *701006712* (V) | *LW3347* (V) | Bahamas (U) ‡ |  |  |  | SVITZER GRAND BAHAMA (C) |  |  | *2007* (V) | *275* (V) |  | *28.00* (V) | *9.50* (V) |  |  |  |  |
+| Svitzer Gwardar | 9768435 | *tugboat* (V) | *503000104* (V) | *VZTH* (V) | *Australia* (V) |  | Svitzer (W) |  | SVITZER GWARDAR (C) |  |  | *2016* (V) | *678* (V) |  | *33.30* (V) | *13.00* (V) |  |  |  |  |
+| Svitzer Hanne | 9688609 | tugboat (A) | *376433000* (V) | J8B6670 (A) | Saint Vincent and the Grenadines (A) | Kingstown (A) |  | SVITZER AMERICAS COMPANY, S.A. (A) | SVITZER HANNE (A) | Sanmar Denizcilik Mak.Ve Tic.A.S. Shipyard (A) | 8 (A) | 2013-06-28 (A) | 285 (A) |  | 24.4 (A) | 11.25 (A) | 3.05 (A) |  |  | 12 (A) |
+| Svitzer Harty | 9366861 | tugboat (M) | 235032474 (M) | MLES7 (M) | United Kingdom (M) |  |  |  | SVITZER HARTY (C) |  |  | *2006* (V) | 207 (M) |  | *24.55* (V) | *11.50* (V) |  |  |  |  |
+| Svitzer Honesty | 9517850 | tugboat (M) | 376099000 (M) | J8B6826 (M) | Saint Vincent and the Grenadines (M) |  |  | SVITZER BAHAMAS LTD (M) | SVITZER HONESTY (C) |  |  | *2010* (V) | 472 (M) |  | *32.00* (V) | *12.23* (V) |  |  |  |  |
+| Svitzer Honour | 9517836 | *tugboat* (V) | *701006710* (V) | *LW3346* (V) | *Argentina* (V) |  |  |  | SVITZER HONOUR (C) |  |  | *2010* (V) | *436* (V) |  | *32.00* (V) | *12.23* (V) |  |  |  |  |
+| Svitzer Idku | 9314301 | *tugboat* (V) | *622166803* (V) | *6ADW* (V) | *Egypt* (V) |  |  |  | SVITZER IDKU (C) |  |  | *2005* (V) | *439* (V) |  | *31.92* (V) | *10.54* (V) |  |  |  |  |
+| Svitzer Irlanda D. | 9819648 | tugboat (A) | *710007000* (V) | PPYH (A) | Brazil (A) | Santos (A) |  | SVITZER BRASIL SERVICOS MARITIMOS LTDA. (A) | SVITZER IRLANDA D. (A) | Detroit Brasil Ltda (A) | C-402 (A) | 2018-04-02 (A) | 478 (A) | 143 (A) | 32 (A) | 11.6 (A) | 3.984 (A) |  |  |  |
+| Svitzer Isabela | 9945370 | tugboat (A) | *327801036* (V) | HIAA64 (A) | Dominican Republic (A) ‡ | Boca Chica (A) |  | CAUCEDO MARINE SERVICE S.A (A) | SVITZER ISABELA (A) ‡ | Sanmar Denizcilik Makina Ve Ticaret A.S. (A) | 222 (A) | 2022-11-25 (A) | 312 (A) | 94 (A) | 24.4 (A) | 11.25 (A) | 3.05 (A) |  |  | 16 (A) |
+| Svitzer Jamil Darian | 9787869 | tugboat (A) | *710002572* (V) | PU2330 (A) | Brazil (A) | Rio de Janeiro (A) |  |  | SVITZER JAMIL DARIAN (A) | Inace Industria Naval Do Ceara S/A (A) | 605 (A) | 2017-09-13 (A) | 235 (A) | 70 (A) | 23.8 (A) | 11 (A) | 3.22 (A) |  |  |  |
+| Svitzer Joaquim R. | 9840958 | tugboat (A) | *710003185* (V) | PU3490 (A) | Brazil (A) | Santos (A) |  | SVITZER BRASIL SERVICOS MARITIMOS LTDA. (A) | SVITZER JOAQUIM R. (A) | Detroit Brasil Ltda (A) | C-405 (A) | 2018-11-07 (A) | 478 (A) | 143 (A) | 32 (A) | 11.6 (A) | 4.344 (A) |  |  |  |
+| Svitzer Jorge D. | 9956238 | tugboat (A) | *710006379* (V) | *PU7819* (V) | Brazil (A) | Rio de Janeiro (A) |  | SVITZER BRASIL SERVICOS MARITIMOS LTDA. (A) | SVITZER JORGE D. (A) | Estaleiro Rio Maguari S/A (A) | 2098 (A) | 2023-06-30 (A) | 298 (A) | 89 (A) | 23.2 (A) | 11.4 (A) | 3.25 (A) |  |  |  |
+| Svitzer Josephine | 8919219 | *tugboat* (V) | 232003118 (M) ‡ | MPGP3 (M) ‡ | United Kingdom (M) ‡ |  |  |  | Svitzer Josephine (C) ‡ |  |  | *1991* (V) | *364* (V) |  | *30.58* (V) | *11.50* (V) |  |  |  |  |
+| Svitzer Jupiter | 9878254 | tugboat (A) | *245217000* (V) | PDSK (A) | Netherlands (A) | Ijmuiden (A) |  | SVITZER NETHERLANDS B.V. (A) | SVITZER JUPITER (A) | Damen Shipbuilding & Cooperation B.V. (A) | 513601 (A) | 2020-03-31 (A) | 266 (A) |  | 22.81 (A) | 12.03 (A) |  |  |  |  |
+| Svitzer Kadala | 9768409 | *tugboat* (V) | *503000103* (V) | *VZTI* (V) | *Australia* (V) |  | Svitzer (W) |  | SVITZER KADALA (C) |  |  | *2016* (V) | *678* (V) |  | *33.30* (V) | *13.00* (V) |  |  |  |  |
+| Svitzer Kane | none |  |  |  |  |  |  |  | SVITZER KANE (A) |  |  |  |  |  |  |  |  |  |  |  |
+| Svitzer Karoline | 9526356 | *tugboat* (V) | 503592000 (M) | VHHM (M) | Australia (M) |  | Svitzer (W) |  | SVITZER KAROLINE (C) |  |  | *2009* (V) | *446* (V) |  | *30.80* (V) | *11.70* (V) |  |  |  |  |
+| Svitzer Karsada | 9944120 | tugboat (A) | *548412700* (V) | J8B6392 (A) ‡ | Philippines (A) | Manila (A) |  | THERMAFINA TOWAGE, INC. (A) | SVITZER KARSADA (A) | Cheoy Lee Shipyards Limited (A) | 5233 (A) | 2022-11-23 (A) | *433* (V) | 129 (A) | 28.4 (A) | 12.99 (A) |  |  |  |  |
+| Svitzer Kathleen | 8919180 | tugboat (M) | 232003120 (M) | MMWE7 (M) | United Kingdom (M) |  |  |  | SVITZER KATHLEEN (C) ‡ |  |  | *1991* (V) | 364 (M) |  | *30.00* (V) | *11.00* (V) |  |  |  |  |
+| Svitzer Khulna | 9820568 | *tugboat* (V) | *563044100* (V) | *9V5819* (V) | *Singapore* (V) |  |  |  | SVITZER KHULNA (C) |  |  | *2018* (V) | *492* (V) |  | *32.00* (V) | *12.80* (V) |  |  |  |  |
+| Svitzer Kiama | 9371737 | *tugboat* (V) | 503045230 (M) | VJN4690 (M) | Australia (M) |  | Svitzer (W) |  | SVITZER KIAMA (C) |  |  | *2006* (V) | *327* (V) |  | *27.40* (V) | *11.52* (V) |  |  |  |  |
+| Svitzer Kikonas | 9965887 | tugboat (R) | *241889000* (V) | SVB4399 (R) | Greece (R) | Piraeus (R) |  | SVITZER HELLAS MARITIME COMPANY (R) | SVITZER KIKONAS (R) | Eregli Gemi Insaa San. Ve Tic. A.S. (R) | 120 (R) | 2023 (R) | 434 (R) | 130 (R) | 28.4 (R) | 13 (R) | 4.175 (R) | diesel engine (Caterpillar Inc. - USA) (R) | 4200 (R) |  |
+| Svitzer Kingfisher | 9965186 | *tugboat* (V) | *503156380* (V) | *VMNM* (V) | *Australia* (V) |  | Svitzer (W) |  | SVITZER KINGFISHER (C) |  |  | *2023* (V) | *433* (V) |  | *28* (V) | *13* (V) |  |  |  |  |
+| Svitzer Koombana | 9905461 | *tugboat* (V) | *503129910* (V) | *VMMW* (V) | *Australia* (V) |  |  |  | SVITZER KOOMBANA (C) |  |  | *2022* (V) | *353* (V) |  | *25* (V) | *13* (V) |  |  |  |  |
+| Svitzer Laura | 9234147 | tugboat (M) | 235001135 (M) | ZQZV8 (M) | United Kingdom (M) |  |  |  | SVITZER LAURA (C) |  |  | *2001* (V) | 353 (M) |  | *30.60* (V) | *11.20* (V) |  |  |  |  |
+| Svitzer Lindsway | 9440758 | tugboat (M) | 235066014 (M) | 2BGW7 (M) | United Kingdom (M) |  |  |  | SVITZER LINDSWAY (C) |  |  | *2008* (V) | 686 (M) ‡ |  | *34.00* (V) | *15.20* (V) |  |  |  |  |
+| Svitzer Liwa | 9861158 | tugboat (A) | *461001038* (V) | A4FA4 (A) ‡ | Oman (A) | Suhar (A) |  | SVITZER SOHAR LLC (A) | SVITZER LIWA (A) | Sanmar Denizcilik Mak.Ve Tic.A.S. Shipyard (A) | 193 (A) | 2019-12-13 (A) | 288 (A) | 86 (A) | 22.4 (A) | *10.85* (V) |  |  |  |  |
+| Svitzer Lofa | 9324526 | *tugboat* (V) | *636083814* (V) | *6ZAA5* (V) |  |  |  |  | SVITZER LOFA (C) |  |  | *2004* (V) | *318* (V) |  | *28.00* (V) | *9.80* (V) |  |  |  |  |
+| Svitzer Lucaya | 9554303 | tugboat (M) | 376905000 (M) | J8B6889 (M) | Saint Vincent and the Grenadines (M) |  |  | SVITZER BAHAMAS LTD (M) | SVITZER LUCAYA (C) |  |  | *2011* (V) | 442 (M) |  | *30.00* (V) | *11.32* (V) |  |  |  |  |
+| Svitzer Lynx | 9578555 | *tugboat* (V) | *503115520* (V) | *VZTF* (V) | *Australia* (V) |  | Svitzer (W) |  | SVITZER LYNX (C) |  |  | *2012* (V) | *442* (V) |  | *31.00* (V) | *11.00* (V) |  |  |  |  |
+| Svitzer Madeleine | 9127368 | tugboat (M) | 232002622 (M) | MWVH2 (M) | United Kingdom (M) |  |  |  | SVITZER MADELEINE (C) |  |  | *1996* (V) | 381 (M) |  | *32.00* (V) | *12.00* (V) |  |  |  |  |
+| Svitzer Maimon | 9760823 | *tugboat* (V) | *327801009* (V) | *HIAA36* (V) | *Dominica* (V) |  |  |  | SVITZER MAIMON (C) |  |  | *2016* (V) | *299* (V) |  | *24.85* (V) | *12.00* (V) |  |  |  |  |
+| Svitzer Manzanillo | 1097751 | tugboat (A) | *327801053* (V) | HI-AA88 (A) | Dominican Republic (A) ‡ | Santo Domingo (A) |  | CAUCEDO MARINE SERVICE S.A (A) | SVITZER MANZANILLO (A) ‡ | Sanmar Denizcilik Mak.Ve Tic.A.S. Shipyard (A) | H387 (A) | 2026-04-28 (A) | 497 (A) | 149 (A) | 32 (A) | 13 (A) |  |  |  |  |
+| Svitzer Maria | 9526370 | *tugboat* (V) | 503594000 (M) | VHHN (M) | Australia (M) |  |  |  | SVITZER MARIA (C) |  |  | *2010* (V) | *446* (V) |  | *30.80* (V) | *11.70* (V) |  |  |  |  |
+| Svitzer Maria Darian | 9727742 | *tugboat* (V) |  |  | *Peru* (V) |  |  |  | SVITZER MARIA DARIAN (C) |  |  | *2016* (V) | *493* (V) |  | *32.00* (V) | *13.00* (V) |  |  |  |  |
+| Svitzer Marlin | none |  |  |  |  |  | Svitzer (W) |  | Svitzer Marlin (W) |  |  |  |  |  |  |  |  |  |  |  |
+| Svitzer Marlston | 9920473 | *tugboat* (V) | *503133520* (V) | *VMMV* (V) | *Australia* (V) |  |  |  | SVITZER MARLSTON (C) |  |  | *2022* (V) | *353* (V) |  | *25* (V) | *13* (V) |  |  |  |  |
+| Svitzer Maryon | 9526344 | *tugboat* (V) | 503591000 (M) | VHHP (M) | Australia (M) |  | Svitzer (W) |  | SVITZER MARYON (C) |  |  | *2009* (V) | *446* (V) |  | *30.80* (V) | *11.70* (V) |  |  |  |  |
+| Svitzer Marysville | 9540443 | *tugboat* (V) | *503546100* (V) | *VHDP* (V) | *Australia* (V) |  | Svitzer (W) |  | SVITZER MARYSVILLE (C) |  |  | *2011* (V) | *250* (V) |  | *24.47* (V) | *11.33* (V) |  |  |  |  |
+| Svitzer Meridian | 9834167 | tugboat (A) | *232018799* (V) | MECW9 (A) | United Kingdom (A) | London (A) |  | SVITZER MARINE LTD. (A) | SVITZER MERIDIAN (A) | Sanmar Denizcilik Makina Ve Ticaret A.S. (A) | 143 (A) | 2018-10-01 (A) | 339 (A) | 102 (A) | 25.3 (A) | 12 (A) | 3.4 (A) |  |  | 12 (A) |
+| Svitzer Moira | 9185229 | *tugboat* (V) | *275031200* (V) | *YLSV* (V) | *Latvia* (V) |  |  |  | Svitzer Moira (C) ‡ |  |  | *1998* (V) | *267* (V) |  | *29.70* (V) | *9.60* (V) |  |  |  |  |
+| Svitzer Monarch | 9756470 | *tugboat* (V) | *232007487* (V) | *MAW07* (V) | *United Kingdom* (V) |  |  |  | SVITZER MONARCH (C) |  |  | *2016* (V) | *492* (V) |  | *32.00* (V) | *13.00* (V) |  |  |  |  |
+| Svitzer Monte Cristi | 9788241 | tugboat (A) | *327801008* (V) | *HI-AA35* (V) | Dominican Republic (U) ‡ |  |  |  | SVITZER MONTE CRISTI (C) |  |  | *2016* (V) | *312* (V) |  | *24.40* (V) | *11.25* (V) |  |  |  |  |
+| Svitzer Monte K.T. | 9956252 | tugboat (A) | *710006591* (V) | *PU8019* (V) | *Brazil* (V) |  |  |  | SVITZER MONTE K.T. (C) |  |  | *2023* (V) | *298* (V) |  | *23* (V) | *11* (V) |  |  |  |  |
+| Svitzer Mora | 9300740 | *tugboat* (V) | *701006706* (V) | *LW3334* (V) | *Argentina* (V) |  |  |  | SVITZER MORA (C) |  |  | *2004* (V) | *397* (V) |  | *32.00* (V) | *11.00* (V) |  |  |  |  |
+| Svitzer Mulga | 9768423 | *tugboat* (V) | *503000105* (V) | *VZTK* (V) | *Australia* (V) |  | Svitzer (W) |  | SVITZER MULGA (C) |  |  | *2016* (V) | *678* (V) |  | *33.30* (V) | *13.00* (V) |  |  |  |  |
+| Svitzer Myall | 9317896 | *tugboat* (V) | 503625000 (M) | VHDJ (M) | Australia (M) |  | Svitzer (W) |  | SVITZER MYALL (C) |  |  | *2005* (V) | *385* (V) |  | *30.30* (V) | *11.50* (V) |  |  |  |  |
+| Svitzer Nacala | 9362499 | tugboat (M) | 375635000 (M) | J8B6012 (M) | Saint Vincent and the Grenadines (M) |  |  | SVITZER MIDDLE EAST LIMITED (M) | SVITZER NACALA (C) |  |  | *2006* (V) | 436 (M) |  | *31.50* (V) | *11.50* (V) |  |  |  |  |
+| Svitzer Nampula | 9362528 | tugboat (M) | 375367000 (M) | J8B6011 (M) | Saint Vincent and the Grenadines (M) |  |  | SVITZER MIDDLE EAST LIMITED (M) | SVITZER NAMPULA (C) |  |  | *2007* (V) | 436 (M) |  | *31.00* (V) | *11.00* (V) |  |  |  |  |
+| Svitzer Nassau | 9554298 | tugboat (M) | 375481000 (M) | J8B6890 (M) | Saint Vincent and the Grenadines (M) |  |  | SVITZER BAHAMAS LTD (M) | SVITZER NASSAU (C) |  |  | *2011* (V) | 442 (M) |  | *30.00* (V) | *11.32* (V) |  |  |  |  |
+| Svitzer Newstead | 9366897 | *tugboat* (V) | *503194600* (V) | *VJN3167* (V) | *Australia* (V) |  | Svitzer (W) |  | SVITZER NEWSTEAD (C) |  |  | *2007* (V) | *250* (V) |  | *22.00* (V) | *10.00* (V) |  |  |  |  |
+| Svitzer Nobbys | 1022639 | *tugboat* (V) | 503187210 (M) | VKAM (M) | Australia (M) |  |  |  | SVITZER NOBBYS (C) |  |  | *2025* (V) | *494* (V) |  | *32* (V) | *13* (V) |  |  |  |  |
+| Svitzer North | 9881263 | *tugboat* (V) | *503108490* (V) | *VMKK* (V) | *Australia* (V) |  | Svitzer (W) |  | SVITZER NORTH (C) |  |  | *2020* (V) | *489* (V) |  | *30.00* (V) | *13.20* (V) |  |  |  |  |
+| Svitzer Olivia | 8806979 | *tugboat* (V) | 503637000 (M) | VNWR (M) | Australia (M) |  |  |  | SVITZER OLIVIA (C) |  |  | *1989* (V) | *470* (V) |  | *33.00* (V) | *10.90* (V) |  |  |  |  |
+| Svitzer Orfeas | 9965899 | tugboat (R) | *241892000* (V) | SVB4744 (R) | Greece (R) | Piraeus (R) |  | SVITZER HELLAS MARITIME COMPANY (R) | SVITZER ORFEAS (R) | Eregli Gemi Insaa San. Ve Tic. A.S. (R) | 121 (R) | 2023 (R) | 434 (R) | 130 (R) | 28.4 (R) | 13 (R) | 4.175 (R) | diesel engine (Caterpillar Inc. - USA) (R) | 4200 (R) |  |
+| Svitzer Oryx | 9554341 | *tugboat* (V) | 503115530 (M) | VZSH (M) | Australia (M) |  | Svitzer (W) |  | SVITZER ORYX (C) |  |  | *2012* (V) | *442* (V) |  | *31.00* (V) | *11.00* (V) |  |  |  |  |
+| Svitzer Osprey | none |  |  |  |  |  | Svitzer (W) |  | Svitzer Osprey (W) |  |  |  |  |  |  |  |  |  |  |  |
+| Svitzer Ouezzane | 1093872 | *tugboat* (V) | *242566400* (V) | *CNA6137* (V) | *Morocco* (V) |  |  |  | SVITZER OUEZZANE (C) |  |  | *2025* (V) | *499* (V) |  | *32* (V) | *14* (V) |  |  |  |  |
+| Svitzer Pacuare | 9788148 | tugboat (A) | *376468000* (V) | *J8B6620* (V) | *Saint Vincent and the Grenadines* (V) |  |  |  | SVITZER PACUARE (C) |  |  | *2017* (V) | *461* (V) |  | *28.20* (V) | *12.60* (V) |  |  |  |  |
+| Svitzer Pella | 9396907 | *tugboat* (V) | *408317000* (V) | *A9D2927* (V) | *Bahrain* (V) |  |  |  | SVITZER PELLA (C) |  |  | *2006* (V) | *318* (V) |  | *27.70* (V) | *12.00* (V) |  |  |  |  |
+| Svitzer Pontoon | 9841720 |  |  |  |  |  |  |  | SVITZER PONTOON (A) |  |  |  |  |  |  |  |  |  |  |  |
+| Svitzer Port Said 1 | 9858125 | *tugboat* (V) | *622166808* (V) | *6BBM* (V) | *Egypt* (V) |  |  |  | SVITZER PORT SAID 1 (C) |  |  | *2019* (V) | *492* (V) |  | *32.00* (V) | *13.00* (V) |  |  |  |  |
+| Svitzer Port Said 2 | 9858137 | *tugboat* (V) | *622166810* (V) | *6BBN* (V) | *Egypt* (V) |  |  |  | SVITZER PORT SAID 2 (C) |  |  | *2019* (V) | *492* (V) |  | *32.00* (V) | *12.80* (V) |  |  |  |  |
+| Svitzer Port Said 3 | 9930703 | *tugboat* (V) | *622166809* (V) | *6BGP* (V) | *Egypt* (V) |  |  |  | SVITZER PORT SAID 3 (C) |  |  | *2022* (V) | *434* (V) |  | *28.00* (V) | *13.00* (V) |  |  |  |  |
+| Svitzer Portimao | 9554339 | *tugboat* (V) | *461000169* (V) | *A4FC9* (V) | Mexico (U) ‡ |  |  |  | Svitzer Portimao (C) ‡ |  |  | *2011* (V) | *442* (V) |  | *30.80* (V) | *11.32* (V) |  |  |  |  |
+| Svitzer Ramsey | 9440899 | tugboat (M) | 235068109 (M) | 2BPD2 (M) | United Kingdom (M) |  |  |  | SVITZER RAMSEY (C) |  |  | *2009* (V) | 686 (M) ‡ |  | *34.00* (V) | *15.20* (V) |  |  |  |  |
+| Svitzer Rangpur | 9820570 | *tugboat* (V) | *563047400* (V) | *9V9666* (V) | *Singapore* (V) |  |  |  | SVITZER RANGPUR (C) |  |  | *2018* (V) | *492* (V) |  | *32.00* (V) | *12.80* (V) |  |  |  |  |
+| Svitzer Rasheed | 9314313 | *tugboat* (V) | *622166802* (V) | *6ADX* (V) | *Egypt* (V) |  |  |  | SVITZER RASHEED (C) |  |  | *2005* (V) | *439* (V) |  | *31.92* (V) | *10.54* (V) |  |  |  |  |
+| Svitzer Reventazon | 9788150 | tugboat (A) | *376634000* (V) | *J8B6622* (V) | *Saint Vincent and the Grenadines* (V) |  |  |  | SVITZER REVENTAZON (C) |  |  | *2017* (V) | *461* (V) |  | *28.20* (V) | *12.60* (V) |  |  |  |  |
+| Svitzer Rivas | 9931434 | tugboat (A) | *327801034* (V) | *HI-AA62* (V) | Dominican Republic (U) ‡ |  |  |  | Bogacay XLVI (C) ‡ |  |  | *2022* (V) | *312* (V) |  | *24.00* (V) | *11.00* (V) |  |  |  |  |
+| Svitzer Roberto M. | 9840934 | tugboat (A) | *710000187* (V) | *PPYE* (V) | *Brazil* (V) |  |  |  | SVITZER ROBERTO M (C) |  |  | *2018* (V) | *478* (V) |  | *32.00* (V) | *11.60* (V) |  |  |  |  |
+| Svitzer Rocha Pedro | 9997402 | tugboat (A) | *710007151* (V) | *PP7007* (V) | *Brazil* (V) |  |  |  | SVITZER ROCHA PEDRO (C) |  |  | *2024* (V) | *298* (V) |  | *23* (V) | *11* (V) |  |  |  |  |
+| Svitzer Rowley | 9965198 | *tugboat* (V) | *503157250* (V) | *VMNB* (V) | *Australia* (V) |  | Svitzer (W) |  | SVITZER ROWLEY (C) |  |  | *2023* (V) | *433* (V) |  | *28* (V) | *13* (V) |  |  |  |  |
+| Svitzer Ruby | 9851000 | *tugboat* (V) | *503000148* (V) | *VMHM* (V) | *Australia* (V) |  | Svitzer (W) |  | SVITZER RUBY (C) |  |  | *2019* (V) | *499* (V) |  | *32.00* (V) | *12.80* (V) |  |  |  |  |
+| Svitzer Saham | 9873539 | tugboat (A) | *461000057* (V) | *A4FB1* (V) | *Oman* (V) |  |  |  | SVITZER SAHAM (C) |  |  | *2020* (V) | *499* (V) |  | *29.40* (V) | *13.30* (V) |  |  |  |  |
+| Svitzer Santa Clara | 9944118 | tugboat (A) | *548388700* (V) | *DUA3801* (V) | *Philippines* (V) |  |  |  | SVITZER SANTA CLARA (C) |  |  | *2022* (V) | *433* (V) |  | *29.00* (V) | *13.00* (V) |  |  |  |  |
+| Svitzer Santo Nino | 9965904 | tugboat (A) | *548057207* (V) | *DUE4793* (V) | *Philippines* (V) |  |  |  | SVITZER SANTO NINO (C) |  |  | *2023* (V) | *434* (V) |  | *28* (V) | *12* (V) |  |  |  |  |
+| Svitzer Seara | none |  |  |  |  |  | Svitzer (W) |  | Svitzer Seara (W) |  |  |  |  |  |  |  |  |  |  |  |
+| Svitzer Setimio | 9787871 | tugboat (A) | *710002576* (V) | *PU2339* (V) | *Brazil* (V) |  |  |  | SVITZER SETIMIO (C) |  |  | *2017* (V) | *235* (V) |  | *23.80* (V) | *11.00* (V) |  |  |  |  |
+| Svitzer Shinas | 9873527 | tugboat (A) | *461001043* (V) | *A4FB0* (V) | *Oman* (V) |  |  |  | SVITZER SHINAS (C) |  |  | *2020* (V) | *499* (V) |  | *29.40* (V) | *13.30* (V) |  |  |  |  |
+| Svitzer Sky | 9460708 | tugboat (M) | 235069704 (M) | 2BVO7 (M) ‡ | United Kingdom (M) |  |  |  | SVITZER SKY (C) |  |  | *2008* (V) | 203 (M) |  | *24.47* (V) | *11.33* (V) |  |  |  |  |
+| Svitzer Sohar | 9844320 | tugboat (A) | *461001042* (V) | *A4FA9* (V) | *Oman* (V) |  |  |  | SVITZER SOHAR (C) |  |  | *2020* (V) | *499* (V) |  | *29.40* (V) | *13.30* (V) |  |  |  |  |
+| Svitzer Sonia | 9787883 | tugboat (A) | *710002788* (V) | *SSD* (V) | *Brazil* (V) |  |  |  | SVITZER SONIA (C) |  |  | *2018* (V) | *235* (V) |  | *23.80* (V) | *11.00* (V) |  |  |  |  |
+| Svitzer Stanford | 9316402 | tugboat (M) | 235023045 (M) | MGVF5 (M) | United Kingdom (M) |  |  |  | SVITZER STANFORD (C) |  |  | *2005* (V) | 374 (M) |  | *32.50* (V) | *10.64* (V) |  |  |  |  |
+| Svitzer Suez 1 | 9892913 | *tugboat* (V) | *375197000* (V) | *J8B6991* (V) | *Saint Vincent and the Grenadines* (V) |  |  |  | SVITZER SUEZ 1 (C) |  |  | *2021* (V) | *433* (V) |  | *28.00* (V) | *13.00* (V) |  |  |  |  |
+| Svitzer Suez 2 | 9892925 | *tugboat* (V) | *375835000* (V) | *J8B6974* (V) | *Saint Vincent and the Grenadines* (V) |  |  |  | SVITZER SUEZ 2 (C) |  |  | *2021* (V) | *433* (V) |  | *28.00* (V) | *13.00* (V) |  |  |  |  |
+| Svitzer Suez 3 | 9930715 | *tugboat* (V) | *622166813* (V) | *6BGY* (V) | *Egypt* (V) |  |  |  | SVITZER SUEZ 3 (C) |  |  | *2022* (V) | *434* (V) |  | *28.00* (V) | *13.00* (V) |  |  |  |  |
+| Svitzer Sutor | 9765249 | *tugboat* (V) | *461000265* (V) | *A4DI7* (V) | *Oman* (V) |  |  |  | SVITZER SUTOR (C) |  |  | *2015* (V) | *140* (V) |  | *22.53* (V) | *7.80* (V) |  |  |  |  |
+| Svitzer Swift | 9578579 | *tugboat* (V) | *503783000* (V) | *VJN4314* (V) | *Australia* (V) |  | Svitzer (W) |  | SVITZER SWIFT (C) |  |  | *2012* (V) | *442* (V) |  | *31.50* (V) | *11.53* (V) |  |  |  |  |
+| Svitzer Taurus | 9960409 | tugboat (A) | *244470000* (V) | *PHAB* (V) | *Netherlands* (V) |  |  |  | Transverse 2600 (C) ‡ |  |  | *2024* (V) | *362* (V) |  | *26* (V) | *12* (V) |  |  |  |  |
+| Svitzer Tiger (IACS: Tiger) | 1040502 | tugboat (B) | *232059673* (V) | 2155 (B) ‡ | United Kingdom (B) | Middlesbrough (B) |  | OCEAN S.R.L UNIPERSONALE (B) | SVITZER TIGER (B) ‡ | Uzmar Gemi Insa San. Ve Tic. A.S. (B) | 166 (B) | 2025-01-16 (B) | 499 (B) | 149 (B) | 32 (B) | 13.2 (B) |  | diesel engine (Caterpillar Inc.) (B) | 4700 (B) | 12 (B) |
+| Svitzer Typhoon | 9780067 | *tugboat* (V) | *244050197* (V) | *PCYW* (V) | *Netherlands* (V) |  |  |  | SVITZER TYPHOON (C) |  |  | *2017* (V) | *264* (V) |  | *24.55* (V) | *10.70* (V) |  |  |  |  |
+| Svitzer Valiant | 9366902 | tugboat (M) | 235059532 (M) | 2AGX6 (M) | United Kingdom (M) |  |  |  | SVITZER VALIANT (C) |  |  | *2007* (V) | 250 (M) |  | *24.47* (V) | *11.33* (V) |  |  |  |  |
+| Svitzer Warang | 9366689 | *tugboat* (V) | 503056740 (M) ‡ | VJN3152 (M) | Australia (M) |  | Svitzer (W) |  | SVITZER WARANG (C) |  |  | *2006* (V) | *294* (V) |  | *28.67* (V) | *10.42* (V) |  |  |  |  |
+| Svitzer Waratah | 9667801 | *tugboat* (V) | *503004360* (V) | *VHOB* (V) | *Australia* (V) |  | Svitzer (W) |  | SVITZER WARATAH (C) |  |  | *2013* (V) | *294* (V) |  | *28.67* (V) | *10.43* (V) |  |  |  |  |
+| Svitzer Warrawee | 9366691 | *tugboat* (V) | 503056750 (M) | VJN3151 (M) | Australia (M) |  | Svitzer (W) |  | SVITZER WARRAWEE (C) |  |  | *2006* (V) | *294* (V) |  | *29.00* (V) | *10.00* (V) |  |  |  |  |
+| Svitzer Warunda | 8668250 | tugboat (I) | 419001616 (M) | VTJS (M) | India (I) |  |  | SVITZER HAZIRA PVT LTD MUMBAI (M) | SVITZER WARUNDA (I) |  |  | 2007-11-28 (I) | 350 (I) |  | *30.00* (V) | *11.00* (V) |  |  |  |  |
+| Svitzer Wilu | 9881287 | *tugboat* (V) | *503114450* (V) | *VMKM* (V) | *Australia* (V) |  | Svitzer (W) |  | SVITZER WILU (C) |  |  | *2021* (V) | *443* (V) |  | *28.40* (V) | *12.60* (V) |  |  |  |  |
+| Svitzer Zoe | 9787857 | tugboat (A) | *710002494* (V) | *PU2161* (V) | *Brazil* (V) |  |  |  | SVITZER ZOE (C) |  |  | *2017* (V) | *235* (V) |  | *23.00* (V) | *10.00* (V) |  |  |  |  |
+| Twc Artemis | 9765172 | tugboat (A) | *316052473* (V) | *CFA4125* (V) | *Canada* (V) |  |  |  | TWC ARTEMIS (C) |  |  | *2015* (V) | *155* (V) |  | *22.73* (V) | *10.43* (V) |  |  |  |  |
+| Waree † | 9553921 | *tugboat* (V) | *503702700* (V) | *VJN4093* (V) |  |  | Svitzer † (W) |  | WAREE (C) |  |  | *2012* (V) | *250* (V) |  | *24.47* (V) | *11.33* (V) |  |  |  |  |
+
 ## Data files
 
 In `reports/svitzer/`:
@@ -927,6 +1139,7 @@ In `reports/svitzer/`:
 |---|---|
 | `lookups/svitzer_website.csv` | names and ports from svitzer.com |
 | `ships.csv` | one row per ship, with the gap lists |
+| `new_item_properties.csv` | every value for the ships with no Wikidata item, one row per ship, property and source |
 | `lookups/wikidata.csv` | every ship-property statement on the items, with reference counts |
 | `lookups/iacs.csv` | all class rows for each IMO |
 | `lookups/dnv.csv` | DNV Vessel Register, hits only: every IMO was searched |
