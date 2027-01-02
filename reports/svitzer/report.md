@@ -329,6 +329,20 @@ From your three searches: 56 ships by name, 7 with Svitzer as operator and 49 wi
 
 The IRClass record (IMO 9592513) shows it as OSL Stellar, Indian flag, port of Mumbai, owned by Ocean Sparkle Limited. It has probably left the fleet. The record does not give the date of the sale or rename.
 
+## Statia barges with no IMO number
+
+USCG PSIX has all three (read 2027-01-02). ABS lists Svitzer as their operator. All are US-flag tank barges.
+
+| Name | US official number | Call sign | Built | Hull number | Length × breadth × depth (ft) |
+|---|---|---|---|---|---|
+| Statia Navigator | 1197790 | WDE7764 | 2007 | 06-2812 | 348 × 62 × 24.5 |
+| Statia Salute | 1197792 | WDE7765 | 2008 | 06-2809 | 288 × 54 × 19 |
+| Statia Victory | 1220619 | none shown | 2009 | H-403 | 277.3 × 62 × 18.5 |
+
+- **[Gard](https://gard.no/vessels/76605/) shows 1220619 as Statia Victory's IMO number. It is not one:** USCG labels it "Official Number (U.S.)". Do not put it in P458.
+- Deadweight conflicts for Statia Victory: Gard shows 6046, USCG 7013.
+- No MMSI or IMO number was found, so these are still left for later.
+
 ## Ships needing a manual data pull
 
 ### ABS (29 ships)
@@ -983,6 +997,8 @@ In `reports/svitzer/`:
 |---|---|
 | `lookups/svitzer_website.csv` | names and ports from svitzer.com |
 | `ships.csv` | one row per ship, with the gap lists |
+| `lookups/gard.csv` | the Gard page for Statia Victory |
+| `lookups/uscg_official_numbers.csv` | US Coast Guard records for the three Statia barges |
 | `new_item_properties.csv` | every value for the ships with no Wikidata item, one row per ship, property and source |
 | `lookups/wikidata.csv` | every ship-property statement on the items, with reference counts |
 | `lookups/iacs.csv` | all class rows for each IMO |
